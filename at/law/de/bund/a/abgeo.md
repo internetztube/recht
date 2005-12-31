@@ -154,7 +154,7 @@ language_status: "official"
 (2) Außerdem ist die Vollstreckung einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung notwendig ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12042254","since":"1950-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40072309","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 18. Die Aufschiebung der Vollstreckung kann auf Antrag bewilligt werden
 - 1. wenn die Aufhebung des über den Abgabenanspruch ausgestellten Exekutionstitels beantragt wird;
@@ -163,7 +163,7 @@ language_status: "official"
 - 4. wenn gemäß §§ 12 oder 13 Einwendungen erhoben werden;
 - 5. wenn gegen einen Vorgang des Vollstreckungsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderlichen Erhebungen nicht unverzüglich stattfinden können;
 - 6. wenn ein Antrag gemäß § 15 eingebracht wurde;
-- 7. wenn nach Beginn des Vollzuges der Vollstreckung ein Ansuchen um Stundung (Ratenbewilligung) eingebracht wird [§ 8 des Bundesgesetzes vom 30. März 1949, B. G. Bl. Nr. 103, über die Voraussetzungen der Einhebung der öffentlichen Abgaben (Abgabeneinhebungsgesetz – Abg.E.G.)].
+- 7. wenn nach Beginn des Vollzuges der Vollstreckung ein Ansuchen um Zahlungserleichterung (§ 212 der Bundesabgabenordnung) eingebracht wird.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12042255","since":"1950-01-01"} -->
@@ -185,9 +185,9 @@ language_status: "official"
 (2) Die Niederschrift hat Ort und Zeit der Aufnahme, die Namen des Abgabenschuldners und der bei der Vollstreckungshandlung anwesenden beteiligten Personen, den Gegenstand und eine Angabe der wesentlichen Vorgänge zu enthalten. Insbesondere ist jede bei Vornahme einer Vollstreckungshandlung vom Abgabenschuldner oder für denselben geleistete Zahlung in der Niederschrift zu beurkunden. Die Niederschrift ist vom Vollstrecker zu unterschreiben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12042258","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+<!-- {"label":"§ 22","id":"NOR40072310","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-§ 22. Im Vollstreckungsverfahren ergehende Erledigungen können dem Abgabenschuldner wirksam auch dann unmittelbar zugestellt werden, wenn er eine im Inland wohnhafte Person zum Empfang von Schriftstücken bevollmächtigt hat.
+§ 22. Im Vollstreckungsverfahren ergehende Erledigungen können dem Abgabenschuldner wirksam auch dann unmittelbar zugestellt werden, wenn er einen Zustellungsbevollmächtigten namhaft gemacht hat.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12042259","since":"1950-01-01"} -->
@@ -214,7 +214,7 @@ language_status: "official"
 (2) Ist der Abgabenschuldner blind oder hochgradig sehbehindert und nicht vertreten (§§ 80 ff BAO), so ist ihm auf Verlangen der Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40024937","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40072311","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Gebühren und Auslagenersätze.**
 § 26. (1) Der Abgabenschuldner hat für Amtshandlungen des Vollstreckungsverfahrens nachstehende Gebühren zu entrichten:
@@ -223,7 +223,7 @@ language_status: "official"
 Das Mindestmaß dieser Gebühren beträgt 7,20 Euro.
 (2) Die im Abs. 1 genannten Gebühren sind auch dann zu entrichten, wenn die Amtshandlung erfolglos verlief oder nur deshalb unterblieb, weil der Abgabenschuldner die Schuld erst unmittelbar vor Beginn der Amtshandlung an den Vollstrecker bezahlt hat.
 (3) Außer den gemäß Abs. 1 zu entrichtenden Gebühren hat der Abgabenschuldner auch die durch die Vollstreckungsmaßnahmen verursachten Barauslagen zu ersetzen. Zu diesen zählen auch die Entlohnung der bei der Durchführung des Vollstreckungsverfahrens verwendeten Hilfspersonen, wie Schätzleute und Verwahrer, ferner bei Durchführung der Versteigerung in einer öffentlichen Versteigerungsanstalt (§ 43 Abs. 2) die dieser Anstalt zukommenden Gebühren und Kostenersätze.
-(4) Bei der Festsetzung der gemäß Abs. 3 zu entrichtenden Gebühren und Barauslagenersätze findet § 204 Abs. 1 BAO nicht Anwendung.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 161/2005)
 (5) Gebühren und Auslagenersätze werden mit Beginn der jeweiligen Amtshandlung fällig und können gleichzeitig mit dem einzubringenden Abgabenbetrag vollstreckt werden; sie sind mit Bescheid festzusetzen, wenn sie nicht unmittelbar aus einem Verkaufserlös beglichen werden (§ 51).
 (6) Im Falle einer Abänderung oder Aufhebung eines Abgaben- oder Haftungsbescheides sind die nach Abs. 1 festgesetzten Gebühren über Antrag des Abgabepflichtigen insoweit herabzusetzen, als sie bei Erlassung des den Abgaben- oder Haftungsbescheid abändernden oder aufhebenden Bescheides vor Beginn der jeweiligen Amtshandlung (Abs. 5) nicht angefallen wären; hätten die Gebühren zur Gänze wegzufallen, so ist der Bescheid, mit dem sie festgesetzt wurden, aufzuheben. Dem Antrag ist nur stattzugeben, wenn er folgende Angaben enthält:
 - a) Bezeichnung des abgeänderten oder aufgehobenen Abgaben- oder Haftungsbescheides,
@@ -245,23 +245,19 @@ Das Mindestmaß dieser Gebühren beträgt 7,20 Euro.
 § 28. Auf Gegenstände, welche zur Ausübung des Gottesdienstes einer gesetzlich anerkannten Kirche oder Religionsgenossenschaft verwendet werden, sowie auf Kreuzpartikeln und Reliquien, mit Ausnahme ihrer Fassung, kann Vollstreckung nicht geführt werden. Bei einer Vollstreckung auf die Fassung von Kreuzpartikeln und Reliquien darf die Authentika nicht verletzt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40018907","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40072312","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-§ 29. Der Vollstreckung sind ferner entzogen:
-- 1. die Kleidungsstücke, die Betten, die Wäsche, die Haus- und Küchengeräte, insbesondere die Heiz- und Kochöfen, soweit diese Gegenstände für den Abgabenschuldner und für dessen im gemeinsamen Haushalte mit ihm lebenden Familienglieder und Dienstleute unentbehrlich sind, sowie Gegenstände, die zum gewöhnlichen Hausrat gehören und im Haushalte des Abgabenschuldners gebraucht werden, wenn ohneweiters ersichtlich ist, daß durch deren Verwertung nur ein Erlös erzielt werden würde, der zum Werte außer allem Verhältnis steht;
-- 2. die für den Abgabenschuldner und dessen im gemeinsamen Haushalte mit ihm lebenden Familienglieder und Dienstleute auf vierzehn Tage erforderlichen Nahrungs- und Feuerungsmittel;
-- 3. eine Milchkuh oder nach der Wahl des Abgabenschuldners zwei Ziegen oder drei Schafe nebst den zum Unterhalte und zur Streu bis zur Zeit der nächsten Ernte erforderlichen Futter- und Streuvorräten, sofern die bezeichneten Tiere für die Ernährung des Abgabenschuldners und seiner im gemeinsamen Haushalte mit ihm lebenden Familienglieder und Dienstleute unentbehrlich sind;
-- 4. die Unterstützungen an Naturalien, welche dem Abgabenschuldner im Falle eines Notstandes aus öffentlichen oder privaten Mitteln gewährt wurden;
-- 5. bei Beamten, Geistlichen, Lehrern, Rechtsanwälten, Notaren, Ärzten und Künstlern sowie bei anderen Personen, welche einen geistigen Beruf persönlich ausüben oder sich auf einen solchen vorbereiten, die zur Verwaltung des Dienstes oder Vorbereitung und Ausübung des Berufes erforderlichen Gegenstände sowie die anständige Kleidung, desgleichen bei öffentlichen Sicherheitsorganen alle zur Versehung des Dienstes erforderlichen Gegenstände;
-- 6. bei Handwerkern und Kleingewerbetreibenden, weiters bei Hand- und Fabriksarbeitern und anderen Personen, die aus Handleistungen ihren Erwerb ziehen, sowie bei Hebammen die zur persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände, desgleichen die zur Aufarbeitung bestimmten Rohmaterialien nach Wahl des Abgabenschuldners bis zum Höchstwerte von 1 000 Euro;
-- 7. bei Personen, deren Geldbezüge durch Gesetz oder Privileg der Vollstreckung ganz oder teilweise entzogen sind, derjenige Teilbetrag des vorgefundenen Bargeldes, welcher dem der Vollstreckung nicht unterworfenen, auf die Zeit von der Vornahme der Pfändung bis zum nächsten Zahlungstermine des Bezuges entfallenden Einkommen entspricht;
-- 8. bares Geld, welches offenbar aus einer dem Abgabenschuldner anläßlich eines Notstandes (Z. 4) aus öffentlichen Mitteln verabfolgten Unterstützung oder aus einem unter gleicher Voraussetzung aus öffentlichen Fonds gewährten rückzahlbaren Vorschusse herrührt;
-- 9. die zum Betriebe einer Apotheke unentbehrlichen Geräte, Gefäße und Warenvorräte;
-- 10. die Bücher, welche zum Gebrauche des Abgabenschuldners und seiner im gemeinsamen Haushalte mit ihm lebenden Familienglieder in der Kirche oder Schule bestimmt sind;
-- 11. der Ehering des Abgabenschuldners, Briefe und andere Schriften des Abgabenschuldners und die Familienbilder mit Ausnahme der Rahmen;
-- 12. Orden und Ehrenzeichen;
-- 13. künstliche Gliedmaßen, Brillen und andere wegen körperlicher Gebrechen notwendige Hilfsmittel, soweit diese Gegenstände zum Gebrauche des Abgabenschuldners und seiner Familie bestimmt sind;
-- 14. die zur Bekämpfung einer Krankheit aus öffentlichen oder privaten Mitteln gewährten Arzneien, Apparate, Nahrungsmittel und sonstigen Gegenstände.
+§ 29. (1) Der Vollstreckung sind ferner entzogen:
+- 1. die dem persönlichen Gebrauch oder dem Haushalt dienenden Gegenstände, soweit sie einer bescheidenen Lebensführung des Abgabenschuldners und der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder entsprechen oder wenn ohne weiteres ersichtlich ist, dass durch deren Verwertung nur ein Erlös erzielt werden würde, der zum Wert außer allem Verhältnis steht;
+- 2. bei Personen, die aus persönlichen Leistungen ihren Erwerb ziehen, sowie bei Kleingewerbetreibenden und Kleinlandwirten die zur Berufsausübung bzw. persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände sowie nach Wahl des Abgabenschuldners bis zum Wert von 750 Euro die zur Aufarbeitung bestimmten Rohmaterialien;
+- 3. die für den Abgabenschuldner und die mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder auf vier Wochen erforderlichen Nahrungsmittel und Heizstoffe;
+- 4. nicht zur Veräußerung bestimmte Haustiere, zu denen eine gefühlsmäßige Bindung besteht, bis zum Wert von 750 Euro sowie eine Milchkuh oder nach Wahl des Verpflichteten zwei Schweine, Ziegen oder Schafe, wenn diese Tiere für die Ernährung des Abgabenschuldners oder der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder erforderlich sind, ferner die Futter- und Streuvorräte auf vier Wochen;
+- 5. bei Personen, deren Geldbezug durch Gesetz unpfändbar oder beschränkt pfändbar ist, der Teil des vorgefundenen Bargelds, der dem unpfändbaren, auf die Zeit von der Vornahme der Pfändung bis zum nächsten Zahlungstermin des Bezugs entfallenden Einkommen entspricht;
+- 6. die zur Vorbereitung eines Berufs erforderlichen Gegenstände sowie die Lernbehelfe, die zum Gebrauch des Abgabenschuldners und seiner im gemeinsamen Haushalt mit ihm lebenden Familienmitglieder in der Schule bestimmt sind;
+- 7. die zum Betrieb einer Apotheke unentbehrlichen Geräte, Gefäße und Warenvorräte;
+- 8. Hilfsmittel zum Ausgleich einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung und Hilfsmittel zur Pflege des Abgabenschuldners oder der mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder sowie Therapeutika und Hilfsgeräte, die im Rahmen einer medizinischen Therapie benötigt werden;
+- 9. Familienbilder mit Ausnahme der Rahmen, Briefe und andere Schriften sowie der Ehering des Verpflichteten.
+(2) Der Vollstrecker hat Gegenstände geringen Werts auch dann nicht zu pfänden, wenn offenkundig ist, dass die Fortsetzung oder Durchführung der Exekution einen die Kosten dieser Exekution übersteigenden Ertrag nicht ergeben wird.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12042266","since":"1950-01-01"} -->
@@ -285,10 +281,10 @@ Das Mindestmaß dieser Gebühren beträgt 7,20 Euro.
 § 31a. Der Abgabenschuldner hat dem Vollstrecker über dessen Aufforderung am Vollzugsort ein Vermögensverzeichnis vorzulegen und zu unterfertigen, wenn der Vollzug erfolglos geblieben ist, weil beim Abgabenschuldner keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zugunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder welche von dritten Personen in Anspruch genommen werden; § 47 Abs. 2 EO ist anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12042268","since":"1950-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40072313","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 32. (1) Durch die Pfändung wird für die vollstreckbare Abgabenforderung ein Pfandrecht an den im Pfändungsprotokoll verzeichneten und beschriebenen körperlichen Sachen erworben.
-(2) Die Pfändung von körperlichen Sachen, welche bereits zugunsten einer anderen vollstreckbaren Abgabenforderung pfandweise verzeichnet und beschrieben sind, geschieht durch Anmerkung auf dem vorhandenen Pfändungsprotokoll. Wird ausschließlich die Pfändung körperlicher Sachen begehrt, die bereits gepfändet sind, so kann die Anmerkung ohne neuerliche Erhebungen vollzogen werden.
+(2) Die Pfändung von körperlichen Sachen, welche bereits zugunsten einer anderen vollstreckbaren Abgabenforderung pfandweise verzeichnet und beschrieben sind, geschieht durch Anmerkung auf dem vorhandenen Pfändungsprotokoll.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12042269","since":"1950-01-01"} -->
@@ -413,12 +409,13 @@ Das Mindestmaß dieser Gebühren beträgt 7,20 Euro.
 §49. Über den Versteigerungstermin ist ein Protokoll aufzunehmen; es hat insbesondere den Namen des Vollstreckers sowie die Zeit des Beginnes des Termines, der Aufforderung zur Abgabe von Anboten und des Schlusses der Versteigerung zu enthalten. Außerdem sind nebst den Ausrufspreisen die erzielten Meistbote und die Käufer anzugeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12042286","since":"1950-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40072314","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 50. (1) Das Finanzamt kann, wenn dies allen Beteiligten offenbar zum Vorteile gereicht, auf Antrag des Abgabenschuldners oder von Amts wegen anordnen, daß die gepfändeten Sachen, die nicht zu den im § 38 bezeichneten Gegenständen gehören und hinsichtlich deren auch kein Übernahmsantrag nach § 40 vorliegt, in anderer Weise als durch öffentliche Versteigerung verwertet werden; doch muß der Antrag spätestens drei Tage vor dem Versteigerungstermin gestellt werden. Der Verkauf aus freier Hand darf überdies nur gegen entsprechende Sicherheitsleistung und bei Zusicherung des namhaft gemachten Käufers, den bestimmten Kaufpreis zu bezahlen, angeordnet werden. Wird die Sicherheit erlegt, so ist der Versteigerungstermin abzusetzen. Hinsichtlich der Sicherheitsleistung sind die Bestimmungen des § 40 sinngemäß anzuwenden.
 (2) Das Finanzamt kann weiters von Amts wegen oder auf Antrag anordnen, daß Sachen, für die bei der Versteigerung das geringste Gebot nicht erreicht wurde, in anderer Weise als durch öffentliche Versteigerung verwertet werden. Jedoch darf bei dieser Verwertung nicht unter die Hälfte des Schätzungswertes und bei Gold- und Silbersachen, falls der Metallwert höher ist, nicht unter diesen herabgegangen werden.
-(3) Durch Verordnung können besondere Einrichtungen behufs Verwertung von Pfandstücken getroffen werden, für die bei der Versteigerung ein den Ausrufspreis erreichendes Anbot nicht abgegeben wurde.
-(4) Das Finanzamt kann auf Antrag oder von Amts wegen verfügen, daß Pfandgegenstände geringeren Wertes ohne vorausgegangene besondere Bekanntmachung ihrer Versteigerung bei einer gegen einen anderen Abgabenschuldner anberaumten und bekanntgemachten Versteigerung versteigert werden.
+(3) Können Gegenstände nicht verkauft werden, so ist der Abgabenschuldner schriftlich aufzufordern, diese binnen zwei Wochen abzuholen. Die Gegenstände sind ihm auszufolgen, wenn er die entstandenen Kosten bezahlt.
+(4) Wenn der Abgabenschuldner die Sachen nicht innerhalb der Frist des Abs. 3 abholt oder die Kosten nach Abs. 3 nicht bezahlt, können die Gegenstände auch zu einem die Hälfte des Schätzwertes nicht erreichenden Preis verkauft werden.
+(5) Das Finanzamt kann auf Antrag oder von Amts wegen verfügen, daß Pfandgegenstände geringeren Wertes ohne vorausgegangene besondere Bekanntmachung ihrer Versteigerung bei einer gegen einen anderen Abgabenschuldner anberaumten und bekanntgemachten Versteigerung versteigert werden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12042287","since":"1950-01-01"} -->
@@ -436,12 +433,12 @@ Das Mindestmaß dieser Gebühren beträgt 7,20 Euro.
 § 52. Gegen Bescheide und Verfügungen, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Bescheid, welcher den Versteigerungstermin bestimmt, findet ein Rechtsmittel nicht statt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12051706","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
+<!-- {"label":"§ 53","id":"NOR40072315","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **III. Abschnitt.**
 **Vollstreckung auf grundbücherlich nicht sichergestellte Geldforderungen.**
 **Arbeitseinkommen.**
-§ 53. Im abgabenbehördlichen Forderungspfändungsverfahren sind die Bestimmungen der §§ 290 bis einschließlich 291a, der §§ 291d, 291e, 292, 292d, 292e, 292f, 292g, 292h Abs. 1, 292j Abs. 2 bis Abs. 5 und 299a der EO anzuwenden.
+§ 53. Im abgabenbehördlichen Vollstreckungsverfahren sind die Bestimmungen der §§ 290 bis einschließlich 291a, der §§ 291d, 291e, 292, 292d, 292e, 292f, 292g, 292h Abs. 1, 292j und 299a der EO sinngemäß anzuwenden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12053054","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -503,18 +500,19 @@ Anm. 1: Die Novellierungsanweisung des Z 14 erster Halbsatz, BGBl. Nr. 457/1992 
 (5) Wenn die Einklagung der Forderung zur Unterbrechung der Verjährung oder zur Vermeidung sonstiger Nachteile nötig erscheint, hat das Bezirksgericht, in dessen Sprengel das die Vollstreckung führende Finanzamt liegt, auf dessen Antrag zu diesem Zweck einen Kurator zu bestellen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12051714","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
+<!-- {"label":"§ 68","id":"NOR40072316","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-§ 68. (1) Das Pfandrecht, welches durch die Pfändung einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erworben wird, erstreckt sich auch auf die nach der Pfändung fällig werdenden Bezüge, das an einer verzinslichen Forderung erwirkte Pfandrecht auf die nach der Pfändung fällig werdenden Zinsen. Wird ein Arbeitsverhältnis nicht mehr als sechs Monate oder werden Bezüge nach § 290a Abs. 1 Z 7 und 8 EO und die nicht vom Pensionsversicherungsträger gewährten gesetzlichen Pensionsvorschüsse nicht mehr als zwei Monate unterbrochen, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die gegen denselben Drittschuldner nach der Unterbrechung entstehenden und fällig werdenden Forderungen.
-(2) Durch Pfändung eines Diensteinkommens wird insbesondere auch dasjenige Einkommen getroffen, welches der Abgabenschuldner infolge einer Erhöhung seiner Bezüge, infolge Übertragung eines neuen Amtes, Versetzung in ein anderes Amt oder infolge Versetzung in den Ruhestand erhält. Diese Bestimmung findet jedoch auf den Fall der Änderung des Dienstgebers keine Anwendung. Sinkt das Diensteinkommen unter den unpfändbaren Betrag, erreicht es aber innerhalb von drei Jahren wieder diesen Betrag, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die erhöhten Bezüge. Diese Bestimmungen gelten hinsichtlich der Erhöhung der Bezüge und des dritten Satzes auch für andere Forderungen, die in fortlaufenden Bezügen bestehen.
-(3) Ein Pfandrecht wird auch dann begründet, wenn eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung zwar nicht im Zeitpunkt der Zustellung des Zahlungsverbotes, aber innerhalb von drei Jahren danach den unpfändbaren Betrag überschreitet.
+§ 68. (1) Das Pfandrecht, welches durch die Pfändung einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erworben wird, erstreckt sich auch auf die nach der Pfändung fällig werdenden Bezüge, das an einer verzinslichen Forderung erwirkte Pfandrecht auf die nach der Pfändung fällig werdenden Zinsen. Wird ein Arbeitsverhältnis oder ein anderes Rechtsverhältnis, das einer in fortlaufenden Bezügen bestehenden Forderung zugrunde liegt, nicht mehr als ein Jahr unterbrochen, so erstreckt sich die Wirksamkeit des Pfandrechtes auch auf die gegen denselben Drittschuldner nach der Unterbrechung entstehenden und fällig werdenden Forderungen. Es gilt auch als Unterbrechung, wenn der Anspruch neuerlich geltend zu machen ist, nicht jedoch, wenn das Arbeitsverhältnis oder sonstige Rechtsverhältnis aufrecht bleibt. Eine Karenzierung ist jedoch keine Unterbrechung.
+(2) Durch Pfändung eines Diensteinkommens wird insbesondere auch dasjenige Einkommen getroffen, welches der Abgabenschuldner infolge einer Erhöhung seiner Bezüge, infolge Übertragung eines neuen Amtes, Versetzung in ein anderes Amt oder infolge Versetzung in den Ruhestand erhält. Diese Bestimmung findet jedoch auf den Fall der Änderung des Dienstgebers keine Anwendung. Sinkt das Arbeitseinkommen unter den unpfändbaren Betrag, übersteigt es aber wieder diesen Betrag, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die erhöhten Bezüge. Diese Bestimmungen gelten hinsichtlich der Erhöhung der Bezüge und des Satzes 3 auch für andere Forderungen, die in fortlaufenden Bezügen bestehen.
+(3) Ein Pfandrecht wird auch dann begründet, wenn eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung zwar nicht im Zeitpunkt der Zustellung des Zahlungsverbots, aber später den unpfändbaren Betrag übersteigt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12051715","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
+<!-- {"label":"§ 69","id":"NOR40072317","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 69. (1) Wird zu verschiedenen Zeiten die Pfändung derselben Forderung erwirkt, so ist für die Beurteilung der Priorität der hiedurch erworbenen Rechte bei Forderungen aus den im § 67 bezeichneten Papieren der Zeitpunkt maßgebend, in dem das Papier vom Vollstrecker in Verwahrung genommen oder die spätere Pfändung auf dem bereits vorhandenen Pfändungsprotokolle angemerkt wurde.
 (2) In allen übrigen Fällen richtet sich die Rangordnung der Pfandrechte nach dem Zeitpunkte, in welchem die zugunsten der einzelnen Forderungen erlassenen Zahlungsverbote an den Drittschuldner oder bei Forderungen an die Republik Österreich oder gegen eine andere juristische Person des öffentlichen Rechts an die Stelle gelangt sind, welche zur Anweisung der betreffenden Zahlung berufen ist.
 (3) Erfolgt die Besitznahme der im Abs. 1 bezeichneten Papiere gleichzeitig zugunsten mehrerer Forderungen oder kommen mehrere Zahlungsverbote dem Drittschuldner oder bei Forderungen gegen eine juristische Person des öffentlichen Rechts der anweisenden Stelle am nämlichen Tage zu, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Bei Unzulänglichkeit des gepfändeten Anspruchs sind sodann die zu vollstreckenden Forderungen samt Nebengebühren nach Verhältnis ihrer Gesamtbeträge zu berichtigen.
+(4) Die Verpfändung einer Forderung steht der Begründung eines finanzbehördlichen Pfandrechtes nicht entgegen. Die Abs. 2 und 3 über die Rangordnung der Pfandrechte sind sinngemäß anzuwenden. Bei einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erfasst das vertragliche Pfandrecht nur die Bezüge, die fällig werden, sobald der Anspruch gerichtlich geltend gemacht oder ein Anspruch auf Verwertung besteht und die gerichtliche Geltendmachung bzw. der Verwertungsanspruch dem Drittschuldner angezeigt wurde. Der Drittschuldner hat Zahlungen auf Grund des vertraglichen Pfandrechts erst vorzunehmen, sobald dessen Gläubiger einen Anspruch auf Verwertung hat und dies dem Drittschuldner angezeigt wurde. Die Bestimmungen des § 72 gelten sinngemäß.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12051716","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
@@ -592,11 +590,11 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) In betreff der Beschlüsse, durch welche die Verwahrung von Gegenständen angeordnet oder ein Verwahrer ernannt wird, gelten die Bestimmungen des § 52.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12042313","since":"1950-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40072318","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-II. TEIL.
+**II. TEIL.**
 **Sicherung.**
-§ 78. (1) Auf Grund eines Sicherstellungsauftrages [§ 16 des Bundesgesetzes vom 30. März 1949, B. G. Bl. Nr. 103, über die Voraussetzungen der Einhebung von Abgaben (Abgabeneinhebungsgesetz – Abg. E. G.)] kann zur Sicherung von Abgaben und Abgabenstrafen schon vor Eintritt der Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist die Vornahme von Vollstreckungshandlungen angeordnet werden.
+§ 78. (1) Auf Grund eines Sicherstellungsauftrages (§ 232 der Bundesabgabenordnung) kann zur Sicherung von Abgaben und Abgabenstrafen schon vor Eintritt der Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist die Vornahme von Vollstreckungshandlungen angeordnet werden.
 (2) Zur Sicherung kann nur die Pfändung und Verwahrung beweglicher körperlicher Sachen und die Pfändung grundbücherlich nicht sichergestellter Geldforderungen und von Ansprüchen auf Herausgabe und Leistung beweglicher körperlicher Sachen vorgenommen werden.
 (3) Im übrigen sind die Bestimmungen des I. Teiles sinngemäß anzuwenden. Das Bundesministerium für Finanzen kann hinsichtlich der Gebühren und Kosten des Sicherstellungsverfahrens von den Grundsätzen des § 26 abweichende Anordnungen über die Voraussetzungen des Eintrittes der Zahlungspflicht treffen.
 
@@ -706,12 +704,15 @@ II. TEIL.
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40024938","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 90a","id":"NOR40072319","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
 (3) Vollstreckungsverfahren, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 457/1992 anhängig sind, sind nach den Vorschriften dieses Bundesgesetzes weiterzuführen.
 (4) § 26 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001 ist anzuwenden, wenn der Anspruch auf die Gebühren nach § 26 Abs. 1 nach dem 31. Dezember 2001 entstanden ist. § 29 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2001 ist anzuwenden, wenn Vollstreckungshandlungen nach dem 31. Dezember 2001 gesetzt werden.
+(5) § 68 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn das Arbeitsverhältnis oder sonstige Rechtsverhältnis, das einer in fortlaufenden Bezügen bestehenden Forderung zugrunde liegt, nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 beendet wird oder die Karenz nach diesem Zeitpunkt beginnt.
+(6) § 68 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn das Arbeitseinkommen nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 absinkt.
+(7) § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn die Zustellung des Zahlungsverbotes nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 161/2005 erfolgt.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
