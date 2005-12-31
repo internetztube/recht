@@ -1572,7 +1572,7 @@ Strafen, Verwalterbestellung
 (3) Die Kosten der Verwaltung sind vom Eisenbahnunternehmen zu tragen. Die Bestellung eines Verwalters schließt die Verhängung von Strafen nicht aus. Die Verwaltung ist aufzuheben, wenn eine ordentliche Verwaltung durch die Organe des Eisenbahnunternehmens gewährleistet ist.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40051798","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 130","id":"NOR40071749","since":"2005-12-31","amended_by":"BGBl. I Nr. 163/2005"} -->
 
 2. Hauptstück
 Verhältnis zu anderen und Aufhebung von Rechtsvorschriften
@@ -1585,7 +1585,7 @@ Verhältnis zu anderen Rechtsvorschriften
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 38/2004)
 (7) Die Aufgaben und Befugnisse des Verkehrs-Arbeitsinspektorates nach dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, insbesondere die Überwachung der Einhaltung der zum Schutz der Arbeitnehmer erlassenen Rechtsvorschriften und behördlichen Verfügungen, erstrecken sich auch auf Zugangsberechtigte mit Sitz im Ausland, insoweit Tätigkeiten nach diesem Bundesgesetz in Österreich ausgeübt werden.
 (8) Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
-- 1. Richtlinie 91/440/EWG zur Entwicklung der Eisenbahnunternehmen der Gemeinschaft in der Fassung der Richtlinie 2001/12/EG;
+- 1. Richtlinie 91/440/EWG zur Entwicklung der Eisenbahnunternehmen der Gemeinschaft in der Fassung der Richtlinie 2004/51/EG;
 - 2. Richtlinie 95/18/EG über die Erteilung von Genehmigungen an Eisenbahnunternehmen in der Fassung der Richtlinie 2001/13/EG;
 - 3. Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung;
 - 4. Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems;
@@ -1658,7 +1658,7 @@ BGBl. I Nr. 151/2001 und BGBl. I Nr. 67/2002
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 38/2004)
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40051801","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 133","id":"NOR40071752","since":"2005-12-31","amended_by":"BGBl. I Nr. 163/2005"} -->
 
 Übergangsbestimmungen zum Bundesgesetz BGBl. I Nr. 38/2004
 § 133. (1) Zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 38/2004 zum Bau und zum Betrieb von Straßenbahnen und Nebenbahnen, die nicht mit anderen Haupt- oder Nebenbahnen vernetzt sind, verliehene Konzessionen berechtigen weiterhin zur Erbringung von Eisenbahnverkehrsleistungen auf den in diesen Konzessionen ausgewiesenen Eisenbahnen.
@@ -1671,7 +1671,7 @@ BGBl. I Nr. 151/2001 und BGBl. I Nr. 67/2002
 (8) Vor dem Zeitpunkt des In-Kraft-Tretens des § 14 Abs. 1 bis 2 sowie 5 und 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2004 beim Bundesminister für Verkehr, Innovation und Technologie nach § 17 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 15/1998 eingebrachte Anträge um Verleihung der Konzession als Eisenbahnverkehrsunternehmen können von den Antragstellern innerhalb eines Monates ab In-Kraft-Treten des § 14 Abs. 1 bis 2 sowie 5 und 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2004 unter Vorlage sämtlicher gemäß § 17a vorzulegender Unterlagen in Anträge um Erteilung einer Verkehrsgenehmigung oder unter Vorlage sämtlicher gemäß § 17l vorzulegender Unterlagen in Anträge um Erteilung einer Verkehrskonzession umgewandelt werden.
 (9) Vor dem Zeitpunkt des In-Kraft-Tretens des § 14 Abs. 1 bis 2 sowie 5 und 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2004 beim Bundesminister für Verkehr, Innovation und Technologie eingebrachte Anträge um Verleihung der Europakonzession können von den Antragstellern innerhalb eines Monates ab In-Kraft-Treten des § 14 Abs. 1 bis 2 sowie 5 und 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2004 unter Vorlage sämtlicher gemäß § 17a vorzulegender Unterlagen in Anträge um Erteilung einer Verkehrsgenehmigung umgewandelt werden.
 (10) § 57 Z 2 bis 4 und § 58 sind auf Eisenbahnverkehrsunternehmen mit dem Sitz in der Schweizerischen Eidgenossenschaft nur anzuwenden, soweit die Gegenseitigkeit gewährleistet ist.
-(11) Bis zum Ablauf des 15. März 2008 ist § 57 Z 4 mit der Maßgabe anzuwenden, dass Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum für sonstige grenzüberschreitende Eisenbahnverkehrsleistungen im Güterverkehr nur auf dem Transeuropäischen Schienengüternetz im Sinne des Artikels 10a und des Anhanges I der Richtlinie 91/440/EG zur Entwicklung der Eisenbahnunternehmen in der Gemeinschaft in der Fassung der Richtlinie 2001/12/EG zugangsberechtigt sind.
+(11) Bis zum Ablauf des 31. Dezember 2005 ist § 57 Z 4 mit der Maßgabe anzuwenden, dass Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum für sonstige grenzüberschreitende Eisenbahnverkehrsleistungen im Güterverkehr nur auf dem Transeuropäischen Schienengüternetz im Sinne des Artikels 10a und des Anhanges I der Richtlinie 91/440/EG zur Entwicklung der Eisenbahnunternehmen in der Gemeinschaft in der Fassung der Richtlinie 2001/12/EG zugangsberechtigt sind.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40051802","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
