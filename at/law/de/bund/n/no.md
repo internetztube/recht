@@ -1974,6 +1974,12 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 **(Anm.: aus BGBl. I Nr. 164/2005, zu § 19, RGBl. Nr. 75/1871)**
 § 8. § 19 Abs. 2 NO (Art. I) ist in Ansehung jener Erlöschensgründe anzuwenden, die sich nach § 19 Abs. 1 lit. a und d NO in der Fassung dieses Bundesgesetzes bestimmen. Gleiches gilt, wenn der Notar das 70. Lebensjahr nach dem 31. Dezember 2005 vollendet.
 
+## Art. 13 § 9
+<!-- {"label":"Art. 13 § 9","id":"NOR40072242","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu den §§ 22, 23 und 25 RGBl. Nr. 75/1871)**
+§ 9. Für Notar-Partnerschaften und Gesellschaften zur Ausübung der Rechtsanwaltschaft sind in Ansehung von §§ 22, 23 und 25 NO (Art. I) und §§ 1a, 1b und 21c RAO (Art. II) die Übergangsvorschriften des § 907 UGB sinngemäß anzuwenden.
+
 ## Art. 13 § 10
 <!-- {"label":"Art. 13 § 10","id":"NOR40072243","since":"2005-12-31"} -->
 
