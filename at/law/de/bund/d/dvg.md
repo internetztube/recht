@@ -22,7 +22,7 @@ language_status: "official"
 (4) Das Recht des Vorgesetzten, dienstliche Anweisungen (Dienstaufträge) zu erteilen, wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40035442","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40072839","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 **Zu den §§ 2 bis 6 AVG**
 § 2. (1) Die Zuständigkeit in Dienstrechtsangelegenheiten richtet sich nach den einschlägigen Gesetzen und Verordnungen. Soweit in diesen Rechtsvorschriften keine Bestimmungen über die Zuständigkeit enthalten sind, gelten die folgenden Absätze.
@@ -34,7 +34,7 @@ language_status: "official"
 (6a) Für Bundesbedienstete, für deren Pensionsaufwand ein Land aufzukommen hat, ist in allen Dienstrechtsangelegenheiten die Dienstbehörde im Sinne des Abs. 6 erster Satz zuständig.
 (7) Wird ein Bediensteter während eines laufenden Dienstrechtsverfahrens in den Personalstand eines anderen Ressorts übernommen, so hat die gemäß Abs. 2 zuständige Dienstbehörde jenes Ressorts das Verfahren fortzuführen, in deren Personalstand der Bedienstete übernommen wird.
 (8) Die Abs. 2 und 3 sind auch in den Fällen der Abs. 6 und 7 anwendbar.
-(9) Läßt sich nach den Vorschriften der Abs. 1 bis 7 eine zuständige Dienstbehörde nicht ermitteln, so ist in Dienstrechtsangelegenheiten des Bundes der Bundesminister für öffentliche Leistung und Sport in erster und letzter Instanz zuständig.
+(9) Läßt sich nach den Vorschriften der Abs. 1 bis 7 eine zuständige Dienstbehörde nicht ermitteln, so ist in Dienstrechtsangelegenheiten des Bundes der Bundeskanzler in erster und letzter Instanz zuständig.
 (BGBl Nr. 116/1978, Art. I Z 2)
 
 ## § 3
@@ -75,6 +75,15 @@ language_status: "official"
 § 8. (1) Die Behörde hat im Dienstrechtsverfahren die zum Vorteil und Nachteil der Partei dienenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
 (2) Im Dienstrechtsverfahren hat die Partei nur insoweit Anspruch darauf, daß ihr Gelegenheit gegeben wird, von den Ergebnissen amtlicher Erhebungen und Beweisaufnahmen Kenntnis und zu ihnen Stellung zu nehmen, als diese Ergebnisse von dem bisherigen für den Bescheid maßgebenden Vorbringen der Partei abweichen.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40072840","since":"2005-12-31"} -->
+
+**Zu § 38 AVG**
+§ 8a. (1) Die zur Entscheidung in letzter Instanz berufene Behörde kann das Dienstrechtsverfahren auch dann aussetzen, wenn
+- 1. sie dieselbe Rechtsfrage zu beurteilen hat wie in einem bereits von ihr erlassenen Bescheid und beim Verwaltungsgerichtshof ein Verfahren über eine Beschwerde gegen diesen Bescheid anhängig ist, in der die Unrichtigkeit der rechtlichen Beurteilung behauptet wird, und
+- 2. überwiegende Interessen der Partei nicht entgegenstehen.
+(2) Mit Abschluss des Verfahrens vor dem Verwaltungsgerichtshof ist das Dienstrechtsverfahren von Amts wegen fortzusetzen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12105321","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
 
@@ -92,10 +101,10 @@ language_status: "official"
 § 10. Ernennungen, Verleihungen von Amtstiteln, Verständigungen über solche Ernennungen und Verleihungen sowie die mit Ernennungen und Verleihungen von Amtstiteln zusammenhängenden und gleichzeitig getroffenen Feststellungen und Verfügungen bedürfen weder der Bezeichnung als Bescheid, noch einer Begründung, noch einer Rechtsmittelbelehrung. In diesen Fällen ist auch ein Hinweis gemäß § 61a AVG nicht erforderlich.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12105323","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 11","id":"NOR40072841","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Zu § 62 AVG
-§ 11. (1) Bescheide in Dienstrechtsangelegenheiten sind, abgesehen von den Fällen des § 9, schriftlich oder telegraphisch zu erlassen und, wenn sie an Beamte des Dienststandes gerichtet sind, jedenfalls zu eigenen Handen zuzustellen.
+**Zu § 62 AVG**
+§ 11. (1) Bescheide in Dienstrechtsangelegenheiten sind, abgesehen von den Fällen des § 9, schriftlich zu erlassen und, wenn sie an Beamte des Dienststandes gerichtet sind, jedenfalls zu eigenen Handen zuzustellen.
 (2) Soweit es die Gesetze und Verordnungen vorsehen, können Ernennungen mit Ausnahme der Anstellungen auch durch Verlautbarung in den dafür bestimmten Verkündungsblättern mit der Wirkung bekanntgegeben werden, daß die Zustellung des Bescheides nach Ablauf des Tages der Bekanntmachung als vollzogen gilt. Als Tag der Bekanntmachung gilt der Tag, an dem das Verkündungsblatt herausgegeben ist und versendet wird.
 
 ## § 12
@@ -107,7 +116,7 @@ Zu § 62 AVG
 (3) Wird der angefochtene Bescheid zugunsten des Berufungswerbers abgeändert, so kann in der Berufungsentscheidung ausgesprochen werden, daß die Entscheidung auf den Zeitpunkt der Erlassung des angefochtenen Bescheides zurückwirkt. Die Rückwirkung ist auszusprechen, wenn sich dies zugunsten der Partei auswirkt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12109536","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 13","id":"NOR40072842","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 **Zu § 68 AVG**
 § 13. (1) In Dienstrechtsangelegenheiten ist eine Aufhebung oder Abänderung von rechtskräftigen Bescheiden von Amts wegen auch dann zulässig, wenn die Partei wußte oder wissen mußte, daß der Bescheid gegen zwingende gesetzliche Vorschriften verstößt.
@@ -117,7 +126,7 @@ Zu § 62 AVG
 angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und gehört der betreffende Bedienstete weiterhin dem Personalstand dieser nachgeordneten Dienstbehörde an, kann auch sie diesen Bescheid gemäß § 68 Abs. 2 AVG – ausgenommen in den Fällen des Abs. 1 – abändern oder aufheben.
 (3) Zur Erlassung von Bescheiden gemäß Abs. 2 ist, soweit es sich um Angelegenheiten im Sinne des § 2 Abs. 6 zweiter Satz handelt, die Dienststelle zuständig, die über den Pensionsaufwand verfügt.
 (4) Die Nichtigerklärung im Sinne des § 68 Abs. 4 Z 1 AVG ist jedenfalls innerhalb eines Jahres von dem Zeitpunkt an zulässig, in dem der zuständigen Dienstbehörde der von der unzuständigen Behörde erlassene Bescheid bekanntgeworden ist, längstens jedoch innerhalb von zehn Jahren seit der Erlassung des Bescheides. (BGBl. Nr. 116/1978, Art. I Z 5)
-(5) Die Nichtigerklärung nach § 68 Abs. 4 AVG reicht auf den Zeitpunkt zurück, in dem der nichtigerklärte Bescheid zugestellt worden ist. (BGBl. Nr. 116/1978, Art. I Z 5)
+(5) Die Nichtigerklärung nach § 68 Abs. 4 AVG reicht auf den Zeitpunkt zurück, in dem der nichtigerklärte Bescheid erlassen worden ist. (BGBl. Nr. 116/1978, Art. I Z 5)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12105327","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -134,21 +143,11 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 **Zu den §§ 71 und 72 AVG**
 § 15. Für die Wiedereinsetzung in den vorigen Stand gilt, sofern das Dienstrechtsverfahren durch Bescheid abgeschlossen ist, § 14 sinngemäß.
 
-## § 15a
-<!-- {"label":"§ 15a","id":"NOR12108287","since":"1994-01-01"} -->
-
-Zu § 73 AVG
-§ 15a. (1) Ist bei der obersten Dienstbehörde eine Berufung anhängig, so kann diese das Berufungsverfahren aussetzen, wenn
-- 1. wegen derselben Rechtsfrage eine Beschwerde beim Verwaltungsgerichtshof anhängig ist, in der die Rechtswidrigkeit des Inhaltes eines Berufungsbescheides der obersten Dienstbehörde behauptet wird, und
-- 2. überwiegende Interessen des Berufungswerbers nicht entgegenstehen.
-Der Lauf der Frist gemäß § 73 Abs. 1 AVG wird für die Dauer der Aussetzung des Berufungsverfahrens gehemmt.
-(2) Nach Abschluß des Verfahrens beim Verwaltungsgerichtshof, das Anlaß zur Aussetzung gemäß Abs. 1 gegeben hat, ist das Berufungsverfahren von Amts wegen fortzusetzen.
-
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12105328","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 16","id":"NOR40072843","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Zu den §§ 77 bis 80 AVG
-§ 16. Die §§ 77 bis 80 AVG sind im Dienstrechtsverfahren nicht anzuwenden.
+**Zu den §§ 77, 78 und 79 AVG**
+§ 16. Die §§ 77 und 78 AVG sowie § 79 AVG, soweit er sich auf diese Paragraphen bezieht, sind im Dienstrechtsverfahren nicht anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12105329","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
