@@ -1065,11 +1065,11 @@ Zentrale Gewaltschutzdatei
 (3) Die Daten sind zu löschen, wenn ein Betretungsverbot gemäß § 38a Abs. 6 aufgehoben wurde. Sonst sind die Daten von Personen, gegen die sich eine Maßnahme nach § 38a richtet, und der jeweils Gefährdeteten ein Jahr nach Aufnahme in die zentrale Gewaltschutzdatei zu löschen, im Falle mehrerer Speicherungen ein Jahr nach der letzten.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40060702","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 81","id":"NOR40071712","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
 
-7. Teil
-Strafbestimmungen
-Störung der öffentlichen Ordnung
+**5. Teil**
+**Strafbestimmungen**
+**Störung der öffentlichen Ordnung**
 § 81. (1) Wer durch besonders rücksichtsloses Verhalten die öffentliche Ordnung ungerechtfertigt stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
 (2) Von der Festnahme eines Menschen, der bei einer Störung der öffentlichen Ordnung auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn die Fortsetzung oder Wiederholung der Störung durch Anwendung eines oder beider gelinderer Mittel (Abs. 3) verhindert werden kann.
 (3) Als gelindere Mittel kommen folgende Maßnahmen der unmittelbaren Befehls- und Zwangsgewalt in Betracht:
@@ -1128,10 +1128,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im F
 (2) Organe des öffentlichen Sicherheitsdienstes, die für den Bundesminister für Inneres oder die Sicherheitsdirektion Exekutivdienst versehen, sind ermächtigt, Maßnahmen zur Verhinderung von Verwaltungsübertretungen nach diesem Teil oder zur Einleitung von Verwaltungsstrafverfahren zu setzen; sie schreiten hiebei als Organe der zuständigen Bezirksverwaltungsbehörde oder Bundespolizeibehörde ein.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40060706","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 87","id":"NOR40071714","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
 
-**8. Teil**
-**Besonderer Rechtsschutz**
+**6. Teil**
+**Rechtsschutz**
+**1. Abschnitt Subjektiver Rechtsschutz**
 **Recht auf Gesetzmäßigkeit sicherheitspolizeilicher Maßnahmen**
 § 87. Jedermann hat Anspruch darauf, daß ihm gegenüber sicherheitspolizeiliche Maßnahmen nur in den Fällen und der Art ausgeübt werden, die dieses Bundesgesetz vorsieht.
 
@@ -1162,9 +1163,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im F
 § 90. Die Datenschutzkommission entscheidet gemäß § 31 des Datenschutzgesetzes 2000 über Beschwerden wegen Verletzung von Rechten durch Verwenden personenbezogener Daten in Angelegenheiten der Sicherheitsverwaltung entgegen den Bestimmungen des Datenschutzgesetzes. Davon ausgenommen ist die Beurteilung der Rechtmäßigkeit der Ermittlung von Daten durch die Ausübung verwaltungsbehördlicher Befehls- und Zwangsgewalt.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12065564","since":"1996-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 91","id":"NOR40071716","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
 
-Amtsbeschwerde
+**2. Abschnitt**
+**Objektiver Rechtsschutz**
+**Amtsbeschwerde**
 § 91. (1) Der Bundesminister für Inneres kann gegen
 - 1. Entscheidungen der unabhängigen Verwaltungssenate über Beschwerden gemäß den §§ 88 und 89 oder
 - 2. Entscheidungen der Datenschutzkommission über Beschwerden gemäß § 90
@@ -1172,9 +1175,11 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 (2) Das oberste, mit der Führung der Organe des öffentlichen Sicherheitsdienstes betraute Organ kann gegen Bescheide gemäß § 5b, die der Abänderung im Instanzenzug nicht mehr unterliegen, wegen Rechtswidrigkeit Beschwerde an den Verwaltungsgerichtshof erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die Behörde.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12066017","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 92","id":"NOR40071721","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
 
-Schadenersatz
+**7. Teil**
+**Schadenersatz und Kostenersatzpflicht**
+**Schadenersatz**
 § 92. Der Bund haftet für Schäden,
 - 1. die entstehen, weil eine Sicherheitsbehörde das Einschreiten aufgeschoben hat (§ 23), soweit die Schäden sonst verhindert hätten werden können;
 - 2. die beim Gebrauch in Anspruch genommener Sachen zur Abwehr eines gefährlichen Angriffes an diesen Sachen entstehen;
@@ -1189,11 +1194,11 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (2) Die Gebühren sind, soferne sie nicht ohne weiteres entrichtet werden, von den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion von dieser vorzuschreiben.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40060707","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 93","id":"NOR40071722","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
 
-9. Teil
-Informationspflichten
-Sicherheitsbericht
+**8. Teil**
+**Informationspflichten**
+**Sicherheitsbericht**
 § 93. (1) Die Bundesregierung hat dem National- und dem Bundesrat jährlich den Bericht über die innere Sicherheit zu erstatten.
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden, der Sicherheitsakademie und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, das Ergebnis der stichprobenweise vorgenommenen Überprüfung der Gesetzmäßigkeit einzelner DNA-Untersuchungen (§ 67), statistische Angaben über die in diesem Jahr gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht. Schließlich enthält der Sicherheitsbericht die in diesem Jahr vom Menschenrechtsbeirat erstatteten Empfehlungen samt den zugehörigen qualifizierten Mindermeinungen und den in diesem Zusammenhang getroffenen Maßnahmen.
 
@@ -1206,9 +1211,9 @@ Sicherheitsbericht
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40068107","since":"2005-08-17","amended_by":"BGBl. I Nr. 100/2005"} -->
+<!-- {"label":"§ 94","id":"NOR40071723","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
 
-**10. Teil**
+**9. Teil**
 **Schlußbestimmungen**
 **Inkrafttreten**
 § 94. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft, § 62 tritt mit 1. Jänner 1994 in Kraft.
@@ -1229,6 +1234,8 @@ Sicherheitsbericht
 (16) Die §§ 16 Abs. 2 Z 1, 35 Abs. 1 Z 7 und 8, 36a, 38a Abs. 4, 53 Abs. 1 Z 2a, 54 Abs. 4b und 6, 56 Abs. 1 Z 3 und Abs. 2, 57 Abs. 3, 59 Abs. 2, 62, 62a Abs. 1, 3 und 7, 80b, 83a, 84 Abs. 1 Z 3 und 4 und 94a in der Fassung BGBl. I Nr. 151/2004 treten mit 1. Jänner 2005 in Kraft. Die §§ 5 Abs. 2, 5a Abs. 3, 7 Abs. 2 und 4a, 8 Abs. 1 und 2, 9 Abs. 1 und 4, 10, 11, 13, 14 Abs. 4, 96 Abs. 6 sowie 97 Abs. 3 in der Fassung des BGBl. I Nr. 151/2004 sowie das Inhaltsverzeichnis treten mit 1. Juli 2005 in Kraft. Die §§ 10a und 10b treten mit Ablauf des 30. Juni 2005 außer Kraft.
 (17) § 83a in der Fassung des Artikels 2 des Bundesgesetzes BGBl. I Nr. 151/2004 tritt mit 1. Juli 2005 in Kraft.
 (18) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005 tritt am 1. Jänner 2006 in Kraft.
+(19) Die §§ 35 Abs. 1 Z 8 und 9, 36b und 36c, 53 Abs. 1 Z 2a, 3 und Abs. 5, 53a samt Überschrift, 54 Abs. 3, 4 und 7, 57 Abs. 1 Z 11a und Abs. 3, 58 Abs. 1 Z 9 und 10, 58a bis c samt Überschriften, 59 samt Überschrift, 84 Abs. 1 Z 4 und 5, 91b bis d sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2005 treten mit 1. Jänner 2006 in Kraft. Die §§ 53 Abs. 4 letzter Satz, 62, 62a sowie 80a und b treten mit Ablauf des 31. Dezember 2005 außer Kraft.
+(20) (Verfassungsbestimmung) § 91a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2005 tritt mit 1. Jänner 2006 in Kraft. Der zu diesem Zeitpunkt bestellte Rechtsschutzbeauftragte und seine Stellvertreter gelten bis zur Neu- oder Wiederbestellung als nach § 91a bestellt; bis spätestens 1. Jänner 2007 ist eine Neu- oder Wiederbestellung des Rechtsschutzbeauftragten und seiner Stellvertreter gemäß § 91a Abs. 2 vorzunehmen.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
