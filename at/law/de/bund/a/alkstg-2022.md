@@ -124,7 +124,7 @@ Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebi
 (4) Wer für Aromen eine Steuervergütung oder Steuerbefreiung beanspruchen will, ist verpflichtet, bei ihrer Weitergabe die Handelspapiere mit folgender Aufschrift zu kennzeichnen: „Die Aromen dürfen ohne alkoholsteuerrechtliche Nachteile nur zur Herstellung von Lebensmitteln, ausgenommen alkoholhaltige Getränke, verwendet werden.``
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12055395","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40072373","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Steuerschuld**
 **Entstehen der Steuerschuld**
@@ -132,7 +132,7 @@ Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebi
 - 1. Erzeugnisse aus einem Steuerlager weggebracht werden, ohne daß sich ein weiteres Steueraussetzungsverfahren (§ 19), Zollverfahren (§ 38 Abs. 1 Z 3) oder Austauschverfahren (§ 31 Abs. 4) anschließt, oder dadurch, daß sie in einem Steuerlager zum Verbrauch entnommen werden (Entnahme in den freien Verkehr),
 - 2. mit der Herstellung von Alkohol unter Abfindung begonnen wird,
 - 3. Alkohol aus einem Verwendungsbetrieb weggebracht wird,
-- 4. Alkohol in anderer Weise als nach Z 2 außerhalb des Steuerlagers gewerblich hergestellt wird,
+- 4. Alkohol in anderer Weise als nach Z 2 außerhalb des Steuerlagers hergestellt wird und als solcher als gewerblich hergestellt gilt,
 - 5. einem unversteuerten Erzeugnis außerhalb des Steuerlagers das Vergällungsmittel entzogen wird oder Stoffe beigefügt werden, die die Wirkung des Vergällungsmittels beeinträchtigen,
 - 6. Brennwein verbraucht oder zu anderen Zwecken als zur Herstellung von Alkohol verwendet wird,
 - 7. Alkohol zur Herstellung von Getränken außerhalb des Steuerlagers zu gewerblichen Zwecken hergestellt wird und der in dem Erzeugnis enthaltene Alkohol zuvor nicht oder nicht vollständig nach § 2 versteuert wurde. Die Steuer entsteht jedoch nicht, wenn die nichtversteuerte Alkoholmenge aus der Verwendung anderer Erzeugnisse stammt und 1% der Gesamtalkoholmenge nicht übersteigt,
@@ -394,7 +394,7 @@ Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
 (2) Die Verwendung von Sammelgefäßen ist zu gestatten, wenn nur unter erheblichen Kosten ein Spirituskontrollmeßapparat installiert werden kann, sofern die Gefäße die Alkoholmenge fassen, die in der Verschlußbrennerei innerhalb eines Kalendermonats gewonnen werden kann. Das Zollamt, in dessen Bereich der Betrieb gelegen ist, dessen Herstellungsanlage verschlußsicher eingerichtet werden soll, kann die Verwendung von Sammelgefäßen mit kleinerem Rauminhalt zulassen, wenn dies mit dem Umfang des Brennereibetriebes und mit den Grundsätzen einer sparsamen Verwaltung vereinbar ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40014306","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40072375","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Alkohollager**
 § 31. (1) Alkohollager im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe oder Teile von betrieben, in denen unter Steueraussetzung
@@ -413,7 +413,7 @@ Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
 - 3. in dem Alkohollager nicht selbsthergestellter oder abgefüllter Alkohol gelagert werden soll, dessen Lagerdauer über zwei Monate im Jahresdurchschnitt beträgt oder
 - 4. das Alkohollager der unversteuerten Abgabe oder der Erzeugung, Behandlung oder Verarbeitung von Erzeugnissen dient und der jährliche Lagerumschlag voraussichtlich über 500 l A liegt.
 (4) Es ist zulässig, nachweislich auf Grund einer Abfindungsanmeldung hergestellten Alkohol in ein Alkohollager aufzunehmen und bei der Aufnahme bis zur Höhe der eingebrachten Alkoholmenge steuerfrei aus dem Alkohollager wegzubringen, wenn
-- 1. der aufgenommene Alkohol im Alkohollager Alkohol aus Stein- oder Kernobst aus einer Verschlußbrennerei desselben Inhabers beigesetzt wird und
+- 1. der aufgenommene Alkohol im Alkohollager Alkohol aus einer Verschlussbrennerei desselben Inhabers beigesetzt wird und
 - 2. der Anteil des beigesetzten Alkohols 25 Hundertteile nicht übersteigt.
 (5) Wer Erzeugnisse gewerblich unter Steueraussetzung lagern, reinigen, bearbeiten, verarbeiten oder vergällen will, bedarf einer Bewilligung (Lagerbewilligung). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen, für offene Alkohollager Sicherheit gemäß § 33 Abs. 2 leisten, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und kein Ausschließungsgrund (§ 33 Abs. 5) vorliegt. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Zollamt auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
 (6) Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen kann das Zollamt in Einzelfällen, in denen Erzeugnisse ausschließlich verarbeitet werden und der voraussichtliche jährliche Lagerumschlag weniger als 500 l A beträgt, auf Antrag ein offenes Alkohollager zulassen, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
@@ -690,11 +690,11 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 (6) Die Erstattung oder Vergütung der Alkoholsteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen dem Zollamt Innsbruck.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12053383","since":"1995-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40072376","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Abfindung**
 **Begriff**
-§ 55. (1) Bei der Herstellung von Alkohol unter Abfindung werden selbstgewonnene alkoholbildende Stoffe (§ 58) auf einem zugelassenen einfachen Brenngerät (§ 61) verarbeitet. Die Alkoholmenge, die der Steuer unterliegt (Abfindungsmenge), und der Zeitraum, der zum Herstellen der Abfindungsmenge erforderlich ist (Brenndauer), werden pauschal nach Durchschnittswerten bestimmt, die der Bundesminister für Finanzen durch Verordnung festzusetzen hat.
+§ 55. (1) Bei der Herstellung von Alkohol unter Abfindung werden selbstgewonnene alkoholbildende Stoffe (§ 58) auf einem zugelassenen einfachen Brenngerät (§ 61) verarbeitet. Die Alkoholmenge, die der Steuer unterliegt (Abfindungsmenge), und der Zeitraum, der zum Herstellen der Abfindungsmenge erforderlich ist (Brenndauer), werden pauschal nach Durchschnittswerten bestimmt, die der Bundesminister für Finanzen durch Verordnung festzusetzen hat. Eine von den Bestimmungen des Alkoholsteuergesetzes abweichende Herstellung von Alkohol gilt als gewerbliche Herstellung.
 (2) Die Durchschnittswerte sind
 - 1. für die Abfindungsmenge auf Grund von Erfahrungen über die tatsächlich erzielbaren Alkoholausbeuten für alkoholbildende Stoffe (Ausbeutesätze) und
 - 2. für die Brenndauer auf Grund von Erfahrungen über die Herstellung von Alkohol in einfachen Brenngeräten (§ 61) unter Bedachtnahme auf die üblichen Herstellverfahren
@@ -708,18 +708,18 @@ bestimmt.
 (4) Abfindungsberechtigter ist die Person oder Personenvereinigung, die die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40014346","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40072377","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Verbotene Reinigung**
-§ 56. Es ist verboten, Alkohol, der unter Abfindung hergestellt wird, bis zu einem Grad einer Reinigung zu unterziehen, daß die kennzeichnenden Eigenschaften des zu seiner Gewinnung verwendeten Rohstoffs nicht mehr in ausreichendem Maße erkennbar sind. Für die Reinigung von verunreinigtem Alkohol gelten die im § 84 geregelten Anzeigepflichten sinngemäß.
+§ 56. Es ist verboten, Alkohol, der unter Abfindung hergestellt wird, einer derart hochprozentigen Rektifikation zu unterziehen, dass die kennzeichnenden Aromastoffe des zu seiner Gewinnung verwendeten Rohstoffs nicht mehr in ausreichendem Maße erkennbar sind. Für die Reinigung von verunreinigtem Alkohol gelten die im § 84 geregelten Anzeigepflichten sinngemäß.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40032810","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
+<!-- {"label":"§ 57","id":"NOR40072378","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Verkehrsbeschränkungen**
 § 57. (1) Der Handel mit Alkohol, der unter Abfindung hergestellt worden ist, ist verboten, ausgenommen der Handel zwischen dem Abfindungsberechtigten und
 - 1. einem Inhaber eines Alkohollagers, zur Aufnahme in das Lager gemäß § 31 Abs. 4,
-- 2. einem Gast- und Schankgewerbetreibenden, in Kleingebinden mit einem deutlich sichtbaren Vermerk, daß der Inhalt unter Abfindung hergestellt worden ist, zur Weiterveräußerung im Gast- und Schankbetrieb,
+- 2. einem Gast- und Schankgewerbetreibenden, in Kleingebinden mit einem deutlich sichtbaren Vermerk, daß der Inhalt unter Abfindung hergestellt worden ist, zur Weiterveräußerung durch Ausschank im Gast- und Schankbetrieb,
 - 3. einem Letztverbraucher durch Ausschank oder in Kleingebinden mit einem deutlich sichtbaren Vermerk, daß der Inhalt unter Abfindung hergestellt worden ist.
 (2) Das Verbringen oder das Verbringen lassen von Alkohol, der unter Abfindung hergestellt worden ist, durch den Abfindungsberechtigten außerhalb des Steuergebiets ist verboten.
 
@@ -829,10 +829,10 @@ Auf diese Unterlagen kann in späteren Eingaben des Antragstellers Bezug genomme
 (2) Der Abfindungsberechtigte kann über die jährliche Erzeugungsmenge hinaus 100 l A zum Steuersatz gemäß § 2 Abs. 3 herstellen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12053394","since":"1995-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR40072381","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 **Brennfrist**
-§ 66. Die erforderliche Zeit zur Herstellung von Alkohol in Stunden (Brenndauer) ist auf eine Folge von Tagen zu verteilen. Die Brenndauer kann durch Sonntage, gesetzliche Feiertage oder Stunden zwischen 18 und 6 Uhr, in besonders begründeten Fällen auch in anderer Weise unterbrochen werden. Brennfrist ist der Zeitraum, innerhalb welchem an einem Tag Alkohol hergestellt wird. Das einfache Brenngerät darf vor Beginn der Brennfrist nicht befüllt und muß vor Ablauf der Brennfrist entleert sein.
+§ 66. Die erforderliche Zeit zur Herstellung von Alkohol in Stunden (Brenndauer) ist auf eine Folge von Tagen möglichst gleichmäßig zu verteilen. Brennfrist ist der Zeitraum, innerhalb welchem an einem Tag Alkohol hergestellt wird. Das einfache Brenngerät darf vor Beginn der Brennfrist nicht befüllt und muß vor Ablauf der Brennfrist entleert sein.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12053395","since":"1995-01-01"} -->
@@ -966,11 +966,11 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
 (2) Wird im Alkohollager Alkohol vergällt, so gilt Abs. 1 Z 2 und 3 sinngemäß.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12053406","since":"1995-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40072382","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 78. (1) Der Abfindungsberechtigte hat ein Überwachungsbuch zu führen, in dem Art und Menge der zur Herstellung von Alkohol bestimmten alkoholbildenden Stoffe unverzüglich aufzuzeichnen sind.
 (2) Aus dem Überwachungsbuch muß zu ersehen sein:
-- 1. in welchen Behältern sich die Waren befinden,
+- 1. in welchen fortlaufend nummerierten Behältern sich die Waren befinden,
 - 2. der Tag, an dem
   - a) mit der Herstellung von Alkohol begonnen wird,
   - b) über die Stoffe verfügt wird,
@@ -981,7 +981,7 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
 - 1. die Alkoholmenge, die veräußert wurde, und deren Alkoholgehalt,
 - 2. den Tag der Veräußerung,
 - 3. die Bezeichnung und die Anschrift des Alkohollagers, in das der Alkohol aufgenommen werden soll.
-(5) Der Abfindungsberechtigte hat dem Zollamt unverzüglich anzuzeigen, an welchem Ort das Überwachungsbuch geführt und aufbewahrt wird.
+(5) Der Abfindungsberechtigte hat dem Zollamt unverzüglich anzuzeigen, wenn das Überwachungsbuch in Verlust geraten ist.
 (6) Der Eigentümer eines einfachen Brenngeräts hat Aufzeichnungen zu führen, aus welchen
 - 1. der Tag des Wegbringens des Brenngeräts vom Aufbewahrungsort,
 - 2. der Tag des Wiedereinlangens des Brenngeräts am Aufbewahrungsort,
@@ -1209,6 +1209,11 @@ ______________________________________
 <!-- {"label":"§ 116d","id":"NOR40047854","since":"2003-12-20"} -->
 
 § 116d. § 30 Abs. 2 in der Fassung des BGBl. I Nr. 124/2003 tritt mit 1. Mai 2004 in Kraft.
+
+## § 116e
+<!-- {"label":"§ 116e","id":"NOR40072383","since":"2005-12-31"} -->
+
+§ 116e. § 10 Abs. 5, § 62 Abs. 1 und 3 sowie § 64 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 treten mit 1. April 2006 in Kraft.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
