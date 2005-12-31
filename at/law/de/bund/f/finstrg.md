@@ -22,17 +22,17 @@ language_status: "official"
 - 2. Der 2. Teil dieses Bundesgesetzes ist, wenn die Steuern veranlagt werden, erstmalig bei der Veranlagung für das Kalenderjahr 1992 anzuwenden.
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12043032","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40072320","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-ARTIKEL I.
-Strafrecht und Strafverfahrensrecht in Angelegenheiten der
-bundesrechtlich geregelten Abgaben und der Monopole.
-ERSTER ABSCHNITT.
-Finanzstrafrecht.
-I. Hauptstück.
-Allgemeiner Teil.
-Allgemeine Bestimmungen.
-§ 1. Finanzvergehen sind die in den §§ 33 bis 52 mit Strafe bedrohten Taten (Handlungen oder Unterlassungen) natürlicher Personen. Finanzvergehen sind auch andere ausdrücklich mit Strafe bedrohte Taten, wenn sie in einem Bundesgesetz als Finanzvergehen oder als Finanzordnungswidrigkeiten bezeichnet sind.
+**ARTIKEL I.**
+**Strafrecht und Strafverfahrensrecht in Angelegenheiten der bundesrechtlich geregelten Abgaben und der Monopole.**
+**ERSTER ABSCHNITT.**
+**Finanzstrafrecht.**
+**I. Hauptstück.**
+**Allgemeiner Teil.**
+**Allgemeine Bestimmungen.**
+§1. (1) Finanzvergehen sind die in den §§33 bis 52 mit Strafe bedrohten Taten (Handlungen oder Unterlassungen) natürlicher Personen. Finanzvergehen sind auch andere ausdrücklich mit Strafe bedrohte Taten, wenn sie in einem Bundesgesetz als Finanzvergehen oder als Finanzordnungswidrigkeiten bezeichnet sind.
+(2) Nach Maßgabe des §28a sind auch Verbände im Sinne des Verbandsverantwortlichkeitsgesetzes für Finanzvergehen verantwortlich.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12054007","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
@@ -250,20 +250,28 @@ Strafwürdigkeit der Tat.
 § 27. Wird wegen eines Finanzvergehens vom Gericht eine Freiheitsstrafe verhängt, so kann dem Bestraften eine auf Grund eines Bundesgesetzes erlangte Berechtigung zur Ausübung einer wirtschaftlichen Tätigkeit von der auch sonst für die Entziehung einer solchen Berechtigung zuständigen Behörde für eine bestimmte Zeit oder auf Dauer entzogen werden, wenn die Berechtigung zur Begehung der Tat mißbraucht worden ist. Der in anderen Bundesgesetzen auf Grund einer Bestrafung wegen eines Finanzvergehens vorgesehene Entzug von Berechtigungen wird hiedurch nicht berührt.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR12051328","since":"1991-12-31","amended_by":"BGBl. Nr. 699/1991"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR40072321","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-Haftung.
-§ 28. (1) Juristische Personen und Vermögensmassen, die keine eigene Rechtspersönlichkeit besitzen, aber abgabepflichtig sind, haften für Geldstrafen und Wertersätze, die über Mitglieder ihrer Organe wegen eines Finanzvergehens verhängt worden sind, zur ungeteilten Hand mit dem Bestraften, wenn dieser das Vergehen in Ausübung seiner Organfunktion hinsichtlich der Abgabepflicht, Abgabenabfuhrpflicht oder monopolrechtlichen Verpflichtungen der vorgenannten Rechtsgebilde begangen hat. Das gleiche gilt für Personenvereinigungen, die keine Rechtspersönlichkeit besitzen, aber abgabepflichtig sind, wenn ein zur Geschäftsführung berufenes Mitglied der Personenvereinigung in Ausübung der Geschäftsführungsbefugnis ein Finanzvergehen begangen hat.
+**Haftung.**
+§ 28. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 161/2005)
 (2) Wurde in Vertretungsfällen von einem gesetzlichen oder von einem behördlich oder rechtsgeschäftlich bestellten Vertreter im Rahmen seiner Tätigkeit für den Vertretenen ein Finanzvergehen begangen, so haftet der Vertretene für die über den Vertreter verhängte Geldstrafe und den ihm auferlegten Wertersatz nur dann, wenn ihn ein Verschulden im Sinne des Abs. 4 trifft.
 (3) Dienstgeber haften für Geldstrafen und Wertersätze, die einem ihrer Dienstnehmer wegen eines Finanzvergehens auferlegt werden, wenn der Dienstnehmer das Vergehen im Rahmen seiner dienstlichen Obliegenheiten begangen hat und den Dienstgeber hieran ein Verschulden (Abs. 4) trifft.
 (4) Ein Verschulden nach Abs. 2 und 3 liegt vor, wenn der Vertretene oder der Dienstgeber
 - a) sich bei der Auswahl oder Beaufsichtigung des Vertreters oder Dienstnehmers auffallender Sorglosigkeit schuldig machte,
 - b) vom Finanzvergehen des Vertreters oder Dienstnehmers wußte und es nicht verhinderte, obwohl ihm die Verhinderung zuzumuten war, oder
 - c) vom Finanzvergehen, dessen Verhinderung ihm zuzumuten gewesen wäre, aus auffallender Sorglosigkeit nicht wußte.
-(5) Die Haftung gemäß Abs. 2 und 3 wird bei juristischen Personen und Vermögensmassen durch das Verschulden (Abs. 4) auch nur einer Person begründet, die einem mit der Geschäftsführung oder mit der Überwachung der Geschäftsführung betrauten Organ angehört; bei Personenvereinigungen genügt das Verschulden eines Mitglieds der Vereinigung, das durch Gesetz oder Vertrag zur Führung der Geschäfte berufen ist. Die Haftung tritt auch dann ein, wenn das Verschulden jemanden trifft, der nicht dem vorgenannten Personenkreis angehört, dem aber für den Gesamtbetrieb oder für das betreffende Sachgebiet die Verantwortung übertragen ist.
-(6) Die Personenvereinigung haftet gemäß Abs. 1 bis 3 mit ihrem Vermögen. Soweit Wertersätze in diesem Vermögen nicht Deckung finden, haftet darüber hinaus jedes Mitglied der Personenvereinigung mit seinem privaten Vermögen für den Teil des Wertersatzes, der seiner Beteiligung an der Personenvereinigung anteilsmäßig entspricht.
+(5) Die Haftung gemäß Abs. 2 und 3 wird bei juristischen Personen und Vermögensmassen, die keine eigene Rechtspersönlichkeit besitzen, aber abgabepflichtig sind, durch das Verschulden (Abs. 4) auch nur einer Person begründet, die einem mit der Geschäftsführung oder mit der Überwachung der Geschäftsführung betrauten Organ angehört; bei Personenvereinigungen genügt das Verschulden eines Mitglieds der Vereinigung, das durch Gesetz oder Vertrag zur Führung der Geschäfte berufen ist. Die Haftung tritt auch dann ein, wenn das Verschulden jemanden trifft, der nicht dem vorgenannten Personenkreis angehört, dem aber für den Gesamtbetrieb oder für das betreffende Sachgebiet die Verantwortung übertragen ist.
+(6) Die Personenvereinigung haftet gemäß Abs. 2 und 3 mit ihrem Vermögen. Soweit Wertersätze in diesem Vermögen nicht Deckung finden, haftet darüber hinaus jedes Mitglied der Personenvereinigung mit seinem privaten Vermögen für den Teil des Wertersatzes, der seiner Beteiligung an der Personenvereinigung anteilsmäßig entspricht.
 (7) Die Haftung nach den Abs. 2 und 3 darf nur in Anspruch genommen werden, wenn die Geldstrafen oder Wertersätze aus dem beweglichen Vermögen des Bestraften nicht eingebracht werden können. Der Einbringungsversuch kann unterbleiben, wenn Einbringungsmaßnahmen offenkundig aussichtlos sind. Insoweit Einbringungsmaßnahmen beim Haftenden erfolglos blieben, sind die entsprechenden Ersatzfreiheitsstrafen am Bestraften zu vollziehen.
-(8) Bei Gesamtrechtsnachfolge geht die Haftung nach Abs. 1 bis 3 und die sich daraus ergebenden Rechte und Pflichten auf den Rechtsnachfolger über. Ein solcher Haftungsübergang tritt auch bei den keine Gesamtrechtsnachfolge begründenden Umgründungen nach dem Umgründungssteuergesetz ein.
+(8) Bei Gesamtrechtsnachfolge geht die Haftung nach Abs. 2 und 3 und die sich daraus ergebenden Rechte und Pflichten auf den Rechtsnachfolger über. Ein solcher Haftungsübergang tritt auch bei den keine Gesamtrechtsnachfolge begründenden Umgründungen nach dem Umgründungssteuergesetz ein.
+(9) Die Haftung nach Abs. 2 und 3 darf nur in Anspruch genommen werden, wenn keine Verbandsgeldbuße nach § 28a zu verhängen ist.
+
+## Art. 1 § 28a
+<!-- {"label":"Art. 1 § 28a","id":"NOR40072322","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+
+**Verantwortlichkeit von Verbänden**
+§28a. (1) Für vom Gericht zu ahndende Finanzvergehen von Verbänden (§1 Abs.2) gelten die Bestimmungen des 1. und 2. Abschnittes des Verbandsverantwortlichkeitsgesetzes; die Verbandsgeldbuße ist jedoch nach der für das Finanzvergehen, für das der Verband verantwortlich ist, angedrohten Geldstrafe zu bemessen. Im Übrigen gelten die Bestimmungen dieses Abschnittes, soweit sie nicht ausschließlich auf natürliche Personen anwendbar sind.
+(2) Für von der Finanzstrafbehörde zu ahndende Finanzvergehen von Verbänden sind die §§2, 3, 4 Abs.1, 5, 10, 11 und 12 Abs.2 des Verbandsverantwortlichkeitsgesetzes sinngemäß anzuwenden. Die Verbandsgeldbuße ist nach der für das Finanzvergehen, für das der Verband verantwortlich ist, angedrohten Geldstrafe zu bemessen. Im Übrigen gelten die Bestimmungen dieses Abschnittes, soweit sie nicht ausschließlich auf natürliche Personen anwendbar sind.
 
 ## Art. 1 § 29
 <!-- {"label":"Art. 1 § 29","id":"NOR12054011","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
@@ -543,16 +551,21 @@ finanzstrafbehördlichen Zuständigkeit.
 (6) Wird das gerichtliche Verfahren anders als durch Unzuständigkeitsentscheidung rechtskräftig beendet, so hat die Finanzstrafbehörde ihr Verfahren und den Strafvollzug endgültig einzustellen und eine bereits ergangene Entscheidung außer Kraft zu setzen. Eine bereits vollstreckte Strafe hat das Gericht auf die gerichtliche Strafe wegen des Finanzvergehens anzurechnen.
 
 ## Art. 1 § 56
-<!-- {"label":"Art. 1 § 56","id":"NOR12043087","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"Art. 1 § 56","id":"NOR40072323","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 ZWEITER UNTERABSCHNITT.
 Verwaltungsbehördliches Finanzstrafverfahren.
-I. Hauptstück.
-Allgemeine Bestimmungen.
-§ 56. (1) Eine Bestrafung wegen eines Finanzvergehens, ein Verfall im selbständigen Verfahren (§ 18) und eine Inanspruchnahme aus der Haftung gemäß § 28 dürfen nur auf Grund eines nach den folgenden Vorschriften durchgeführten Verfahrens erfolgen.
+**I. Hauptstück.**
+**Allgemeine Bestimmungen.**
+§ 56. (1) Eine Bestrafung wegen eines Finanzvergehens, ein Verfall im selbständigen Verfahren (§ 18), eine Inanspruchnahme aus der Haftung gemäß § 28 und eine Verhängung einer Verbandsgeldbuße gemäß § 28a dürfen nur auf Grund eines nach den folgenden Vorschriften durchgeführten Verfahrens erfolgen.
 (2) Für Anbringen, Niederschriften, Aktenvermerke, Vorladungen, Erledigungen, Fristen sowie Zwangs- und Ordnungsstrafen gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bestimmungen des 3. Abschnittes der Bundesabgabenordnung sinngemäß.
 (3) Für Zustellungen gelten das Zustellgesetz, BGBl. Nr. 200/1982, und sinngemäß die Bestimmungen des 3. Abschnittes der Bundesabgabenordnung. Zustellungen in Verfahren nach den §§ 147 und 148 können auch durch öffentliche Bekanntmachung nach § 25 des Zustellgesetzes erfolgen.
 (4) Zwangs- und Ordnungsstrafen fließen dem Bund zu.
+(5) Für Verfahren wegen Finanzvergehen gegen Verbände gelten die Bestimmungen über das verwaltungsbehördliche Finanzstrafverfahren, soweit sie nicht ausschließlich auf natürliche Personen anwendbar sind, mit folgender Maßgabe:
+- 1. Der Verband hat in dem gegen ihn und auch in dem gegen den beschuldigten Entscheidungsträger oder Mitarbeiter geführten Verfahren die Rechte eines Beschuldigten (belangter Verband); auch die der Tat verdächtigen Entscheidungsträger und Mitarbeiter haben in beiden Verfahren die Rechtsstellung eines Beschuldigten.
+- 2. Soweit sich die im ersten Satz dieses Absatzes genannten Verfahrensvorschriften auf Verdächtige, Beschuldigte oder Strafen beziehen, sind darunter der belangte Verband oder die Verbandsgeldbuße zu verstehen.
+- 3. Die Zuständigkeit der Finanzstrafbehörde zur Durchführung des Finanzstrafverfahrens gegen den Beschuldigten begründet auch die Zuständigkeit für das Verfahren gegen den belangten Verband; die Verfahren sind in der Regel gemeinsam zu führen.
+- 4. Die Finanzstrafbehörde kann von der Verfolgung eines Verbandes absehen, wenn in Abwägung der Schwere der Tat, des Gewichts der Pflichtverletzung oder des Sorgfaltsverstoßes, der Folgen der Tat und der zu erwartenden Höhe der Verbandsgeldbuße eine Verfolgung und Sanktionierung verzichtbar erscheint, es sei denn, dass die Verfolgung geboten ist, um der Begehung von Taten im Rahmen der Tätigkeit anderer Verbände entgegenzuwirken oder wegen eines sonstigen besonderen öffentlichen Interesses.
 
 ## Art. 1 § 57
 <!-- {"label":"Art. 1 § 57","id":"NOR12043088","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1710,17 +1723,18 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt Wien 1/23 als Finanzstrafbehörde erster Instanz für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
 
 ## Art. 1 § 194b
-<!-- {"label":"Art. 1 § 194b","id":"NOR12055230","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+<!-- {"label":"Art. 1 § 194b","id":"NOR40072326","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-§ 194b. (1) In das Finanzstrafregister sind aufzunehmen:
+§194b. (1) In das Finanzstrafregister sind aufzunehmen:
 - - die persönlichen Daten des Beschuldigten, das sind Namen, frühere Namen und Aliasnamen, Titel, Anschrift, Geburtsdatum und -ort, Staatsangehörigkeit, Geschlecht, Beruf bzw. Tätigkeit, Sozialversicherungsnummer,
+- - die Daten des belangten Verbandes,
 - - die Daten des Finanzvergehens,
 - - die Daten der Verfahrenseinleitung, der Abtretung an eine andere Finanzstrafbehörde und der Anzeige an die Staatsanwaltschaft,
 - - die Daten der das Strafverfahren abschließenden Entscheidung,
 - - die Daten des Strafvollzuges und der Ausübung des Gnadenrechts,
 - - das Datum des Tilgungseintritts.
-(2) Die Finanzstrafbehörden haben die nach Abs. 1 erforderlichen Daten der von ihnen geführten Verfahren laufend dem Finanzstrafregister zu übermitteln.
-(3) Vor Beginn der Führung des Finanzstrafregisters (§ 194e Abs. 1) angefallene Daten nach Abs. 1 sind nur dann in das Finanzstrafregister aufzunehmen, wenn zu diesem Zeitpunkt die ab der Rechtskraft der Strafentscheidung zu berechnenden Tilgungsfristen nach § 186 Abs. 3 und 4 noch nicht abgelaufen sind.
+(2) Die Finanzstrafbehörden haben die nach Abs.1 erforderlichen Daten der von ihnen geführten Verfahren laufend dem Finanzstrafregister zu übermitteln.
+(3) Vor Beginn der Führung des Finanzstrafregisters (§194e Abs.1) angefallene Daten nach Abs.1 sind nur dann in das Finanzstrafregister aufzunehmen, wenn zu diesem Zeitpunkt die ab der Rechtskraft der Strafentscheidung zu berechnenden Tilgungsfristen nach §186 Abs.3 und 4 noch nicht abgelaufen sind.
 
 ## Art. 1 § 194c
 <!-- {"label":"Art. 1 § 194c","id":"NOR12055231","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
@@ -1742,7 +1756,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2) Bei der Führung des Finanzstrafregisters ist die Bundesrechenzentrum GmbH als Dienstleister heranzuziehen. Die Bundesrechenzentrum GmbH hat den Finanzstrafbehörden und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
 
 ## Art. 1 § 195
-<!-- {"label":"Art. 1 § 195","id":"NOR12043225","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 195","id":"NOR40072327","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 DRITTER UNTERABSCHNITT.
 Sonderbestimmungen für das gerichtliche Verfahren
@@ -1750,6 +1764,7 @@ wegen Finanzvergehen.
 1. Allgemeines.
 § 195. (1) Soweit im folgenden nicht etwas Besonderes vorgeschrieben ist, gelten für das strafgerichtliche Verfahren wegen Finanzvergehen die allgemeinen Vorschriften über das strafgerichtliche Verfahren.
 (2) Die besonderen Vorschriften dieses Unterabschnittes gelten auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand eines Finanzvergehens und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
+(3) Für Verfahren wegen Finanzvergehen gegen Verbände gelten, soweit im Folgenden nicht etwas Besonderes vorgeschrieben ist, die Bestimmungen des 3. Abschnittes des Verbandsverantwortlichkeitsgesetzes.
 
 ## Art. 1 § 196
 <!-- {"label":"Art. 1 § 196","id":"NOR12043226","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -2235,7 +2250,7 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40068104","since":"2005-08-20","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40072328","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2245,6 +2260,7 @@ ARTIKEL III.
 (1e) § 48b und § 146 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2004 treten mit 1. Mai 2004 in Kraft.
 (1f) § 65 Abs. 1 lit. a und § 194a in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 treten mit 1. Jänner 2005 in Kraft.
 (1g) § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2005 tritt mit 1. Jänner 2006 in Kraft.
+(1h) Die §§ 68 und 99 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 treten mit 1. Jänner 2006 in Kraft. § 28 Abs. 1 in der vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 geltenden Fassung ist auf vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 begangene Finanzvergehen weiter anzuwenden.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (4) (Verfassungsbestimmung). Soweit die Regelung der Abs. 1 und 3 den § 429 Abs. 1 der Abgabenordnung vom 22. Mai 1931, Deutsches RGBl. I S. 161 (in Österreich eingeführt durch die Verordnung vom 14. April 1938, Deutsches RGBl. I S. 389), in der Fassung des Bundesgesetzes vom 17. Dezember 1956, BGBl. Nr. 248, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geändert wird, betrifft, gilt sie als Verfassungsbestimmung.
