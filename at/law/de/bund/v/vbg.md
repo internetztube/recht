@@ -540,7 +540,7 @@ Vorschuß und Geldaushilfe
 worden ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40121133","since":"2004-05-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40121132","since":"2005-12-31","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -1071,7 +1071,7 @@ nach Anhörung der Gewerkschaft Öffentlicher Dienst.
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40047679","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 36a","id":"NOR40072733","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Abschnitt Ia
 Verwaltungspraktikum
@@ -1079,7 +1079,7 @@ Allgemeines
 § 36a. (1) Um Personen die Möglichkeit einzuräumen, ihre Berufsvorbildung durch eine entsprechende praktische Tätigkeit in der Bundesverwaltung zu ergänzen und zu vertiefen und auf diese Weise die Verwendungen im Bundesdienst kennen zu lernen, kann mit ihnen ein Ausbildungsverhältnis als Verwaltungspraktikant (Verwaltungspraktikum) begründet werden. Durch das Eingehen dieses Ausbildungsverhältnisses wird kein Dienstverhältnis begründet. Der Zugang zum Verwaltungspraktikum ist mit nachstehender Vorbildung möglich:
 - 1. Abschluss eines Universitätsstudiums,
 - 2. Abschluss einer Fachhochschule,
-- 3. Abschluss einer höheren Schule (Reifeprüfung),
+- 3. Abschluss einer höheren Schule (Reife- und Diplomprüfung bzw. Reifeprüfung),
 - 4. Abschluss einer mittleren Schule oder
 - 5. Lehrabschluss nach dem Berufsausbildungsgesetz.
 (2) Das Verwaltungspraktikum umfasst eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung sowie die praktische Erprobung auf einem Arbeitsplatz. Das Verwaltungspraktikum endet spätestens nach einer Gesamtdauer von zwölf Monaten.
@@ -1167,7 +1167,7 @@ Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 (3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40060261","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 40","id":"NOR40072735","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
@@ -1187,7 +1187,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder die Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder die Befähigungsprüfung für Erzieher oder die Reife- und Befähigungsprüfung für Erzieher aufweisen.
 (4) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2a 1 einzureihen, wenn sie
 - 1. als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten verwendet werden und
-  - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
+  - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
   - b) eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung
 aufweisen.
 (5) Die Nichterfüllung nachstehender gemäß Abs. 2 vorgeschriebener Voraussetzungen für die Einreihung in die Entlohnungsgruppen kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist:
@@ -1198,7 +1198,7 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40060262","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40072737","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1260,7 +1260,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach den 
 - 2. als Sondererzieher mit Befähigungsprüfung für Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher verwendet werden,
 gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage im Ausmaß von 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage. Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind anzuwenden. Abs. 2 ist nicht anzuwenden.
 (9) Kindergärtnerinnen der Entlohnungsgruppe l 2a 1, die
-  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reifeprüfung an einer höheren Schule oder
+  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
   - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) aufweisen,
 - 2. eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung abgelegt haben und
   - 3. a) als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung (mit ausbildender Tätigkeit jeweils im Mindestausmaß von zwölf Wochenstunden) oder
@@ -1272,7 +1272,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach Abs.
 - 2. 100% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Erfordernisse der Z 1 nicht erfüllt werden,
 wobei an die Stelle der Gehaltsstufen 1 bis 5 die Entlohnungsstufen 1 bis 4, an die Stelle der Gehaltsstufen 6 bis 11 die Entlohnungsstufen 5 bis 10 und an die Stelle der Gehaltsstufe 12 die Entlohnungsstufe 11 treten.
 (11) Erziehern der Entlohnungsgruppe l 2a 1, die
-  - 1. a) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reifeprüfung an einer höheren Schule oder
+  - 1. a) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
   - b) eine Reife- und Befähigungsprüfung für Erzieher aufweisen,
 - 2. eine Befähigungsprüfung für Sondererzieher abgelegt haben,
   - 3. a) als Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher oder
@@ -2406,10 +2406,10 @@ angerechnet werden, soweit sie für die Verwendung des Vertragsbediensteten von 
 - 2. Vertragsbedienstete während ihrer Verwendung im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40034710","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 67","id":"NOR40072798","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Dienstliche Ausbildung
-§ 67. (1) Der 3. Abschnitt des Allgemeinen Teils des BDG 1979 ist nach Maßgabe der Abs. 2 bis 4 auf Vertragsbedienstete anzuwenden. Nicht anzuwenden sind die Bestimmungen, die für die Zuweisung zur Grundausbildung oder für die Zulassung zur Dienstprüfung die Absolvierung ausbildungsbezogener Ernennungserfordernisse (zB den Abschluss eines Hochschulstudiums oder die Ablegung der Reifeprüfung) oder die Zurücklegung von Zeiten im Dienstverhältnis oder in einer bestimmten Verwendung erfordern.
+§ 67. (1) Der 3. Abschnitt des Allgemeinen Teils des BDG 1979 ist nach Maßgabe der Abs. 2 bis 4 auf Vertragsbedienstete anzuwenden. Nicht anzuwenden sind die Bestimmungen, die für die Zuweisung zur Grundausbildung oder für die Zulassung zur Dienstprüfung die Absolvierung ausbildungsbezogener Ernennungserfordernisse (zB den Abschluss eines Hochschulstudiums oder die Ablegung der Reife- und Diplomprüfung bzw. Reifeprüfung) oder die Zurücklegung von Zeiten im Dienstverhältnis oder in einer bestimmten Verwendung erfordern.
 (2) Die Vertragsbediensteten der Entlohnungsschemata v und h sind verpflichtet, jene Grundausbildung zu absolvieren, die nach dem BDG 1979 und den auf Grund des BDG 1979 erlassenen Grundausbildungsverordnungen als Ernennungs- oder Definitivstellungserfordernis für einen Beamten vorgesehen ist, der auf dem betreffenden Arbeitsplatz verwendet wird oder verwendet werden soll. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag erstreckt werden. Der Dienstgeber hat dafür zu sorgen, dass dem Vertragsbediensteten der Entlohnungsschemata v oder h die Grundausbildung so rechtzeitig vermittelt wird, dass er die Dienstprüfung innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Ausbildungsphase ablegen kann.
 (3) Der Dienstgeber hat den Vertragsbediensteten der nach Abs. 2 in Betracht kommenden Grundausbildung zuzuweisen. Erfolgt die Zuweisung nicht so rechtzeitig, dass der Vertragsbedienstete die Grundausbildung innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Frist abschließen kann, gilt die Ausbildungsphase abweichend von § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
 (4) Würde die Ausbildungsphase wegen Anrechnung von Zeiten nach § 66 Abs. 3 vor dem Tag enden, an dem die einjährige Dauer des gegenwärtigen Dienstverhältnisses vollendet wird, hat die Zuweisung abweichend vom Abs. 3 zweiter Satz so rechtzeitig zu erfolgen, daß sie der Vertragsbedienstete spätestens nach einjähriger Dauer des Dienstverhältnisses abschließen kann. Wird in diesem Fall die Dienstprüfung innerhalb dieses Jahres erfolgreich abgelegt oder ist die Zuweisung so spät erfolgt, daß der Vertragsbedienstete die Dienstprüfung nicht innerhalb dieses Jahres erfolgreich ablegen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
@@ -2807,14 +2807,14 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 - 2. ist §26 Abs.1a anzuwenden.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR40060299","since":"2004-05-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 82a","id":"NOR40072804","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Vorrückungsstichtag und europäische Integration
 § 82a. (1) Weist ein Vertragsbediensteter Vordienstzeiten
 - 1. gemäß § 26 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat, oder
 - 2. gemäß § 26 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001, oder
 - 3. gemäß § 26 Abs. 2f Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003, oder
-- 4. gemäß § 26 Abs. 2f Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004
+- 4. gemäß § 26 Abs. 2f Z 1
 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, und die nun auf Grund des jeweils angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern.
 (2) Antragsberechtigt sind weiters
 - 1. bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete und
@@ -2823,7 +2823,7 @@ Zuständig ist in beiden Fällen jene Personalstelle, die zuletzt für die Vertr
 (3) Rechtswirksam sind Anträge
 - 1. gemäß Abs. 1 Z 1, wenn sie vor Ablauf des 31. Juli 2003,
 - 2. gemäß Abs. 1 Z 2, wenn sie vor Ablauf des 31. Juli 2002,
-- 3. gemäß Abs. 1 Z 3 oder Z 4, wenn sie vor Ablauf des 31. Dezember 2005
+- 3. gemäß Abs. 1 Z 3 oder Z 4, wenn sie vor Ablauf des 31. Dezember 2006
 gestellt werden.
 (4) Eine Verbesserung des Vorrückungsstichtages wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit nachstehendem Datum wirksam:
 - 1. in den Fällen des Abs. 1 Z 1 mit 1. Jänner 1994,
@@ -3227,7 +3227,7 @@ Sonderverträge und Teuerungszulage
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40066765","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 100","id":"NOR40072808","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3393,6 +3393,14 @@ mit 30. September 2001,
 - 1. § 22a mit 1. Jänner 2005,
 - 2. § 27a Abs. 9, § 29g Abs. 3, § 42c Abs. 1 Z 1, § 84 Abs. 3 Z 4 und § 84 Abs. 4a mit 1. Juli 2005,
 - 3. § 78a Abs. 1 Z 8 und Abs. 5 mit 1. Jänner 2006. Der Wirksamkeitsbeginn der Einbeziehung der Vertragsbediensteten nach § 78a Abs. 1 Z 8 in die Pensionskassenvorsorge ist im Kollektivvertrag nach § 78a Abs. 2 zu vereinbaren.
+(41) In der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten in Kraft:
+- 1. § 84 Abs. 3b mit 1. Jänner 2005,
+- 2. § 22 Abs. 1 mit 1. Juli 2005,
+- 3. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 29f Abs. 5, § 29k Abs.1 und 4, § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 84 Abs. 3b (Anm.: vgl. Z 1), § 95 Abs. 1 und 1a mit 1. Jänner 2006,
+- 4. § 27c Abs. 2 mit 1. Jänner 2007,
+- 5. § 15 Abs. 2 Z 3, § 37a Abs. 5, § 40 Abs. 1 und 2, § 41 Abs. 1, § 43 Abs. 1, § 44 und § 92a Abs. 1 mit 1. Oktober 2007.
+§ 29k Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 gilt für eine Betreuung von schwersterkrankten Kindern, die nach dem 31. Dezember 2005 gewährt wird. Vertragsbediensteten ist auf ihr Ansuchen bei einer Betreuung von schwersterkrankten Kindern, die vor dem 1. Jänner 2006 gewährt wurde, eine Verlängerung der Maßnahme auf insgesamt höchstens neun Monate zu gewähren.
+(42) § 73 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft und mit Ablauf des 31. Dezember 2007 außer Kraft. Erklärungen für das Kalenderjahr 2006 können bis zum 31. März 2006 abgegeben werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
