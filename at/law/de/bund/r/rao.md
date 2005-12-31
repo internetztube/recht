@@ -801,6 +801,24 @@ Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs
 **(Anm.: aus BGBl. I Nr. 76/2002, zu § 59, RGBl. Nr. 96/1868)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
 
+## Art. 13 § 9
+<!-- {"label":"Art. 13 § 9","id":"NOR40072094","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu den §§ 1a, 1b und 21c, RGBl. Nr. 96/1868)**
+§ 9. Für Notar-Partnerschaften und Gesellschaften zur Ausübung der Rechtsanwaltschaft sind in Ansehung von §§ 22, 23 und 25 NO (Art. I) und §§ 1a, 1b und 21c RAO (Art. II) die Übergangsvorschriften des § 907 UGB sinngemäß anzuwenden.
+
+## Art. 13 § 12
+<!-- {"label":"Art. 13 § 12","id":"NOR40072095","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 34, RGBl. Nr. 96/1868)**
+§ 12. § 34 Abs. 1 Z 2 und 4 RAO (Art. II) ist in Ansehung von rechtskräftigen Entscheidungen anzuwenden, deren Entscheidungsdatum nach dem 31. Dezember 2005 liegt.
+
+## Art. 13 § 13
+<!-- {"label":"Art. 13 § 13","id":"NOR40072096","since":"2005-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 164/2005, zu § 34, RGBl. Nr. 96/1868)**
+§ 13. § 34 Abs. 2 Z 3 RAO (Art. II) ist auch in Ansehung von am 31. Dezember 2005 bereits anhängigen Gerichtsverfahren anwendbar.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40058244","since":"2005-01-01"} -->
 
