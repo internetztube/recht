@@ -75,14 +75,14 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (2) Hat das Mitglied noch keinen Anspruch auf Ruhebezug im Sinne des § 5b erworben, jedoch zumindest drei Jahre Funktionen nach Abs. 1 innegehabt, so ist ihm auf Antrag ein monatlicher Ruhebezug in Höhe der Zulage zuzuerkennen.
 
 ## § 5e
-<!-- {"label":"§ 5e","id":"NOR40014184","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5e","id":"NOR40072835","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-§ 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 22,79% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
+§ 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug nach § 5b, auf die Anwartschaft auf Zulage nach § 5c oder auf beide Anwartschaften verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 22,79% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
 
 ## § 5f
-<!-- {"label":"§ 5f","id":"NOR40067173","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 5f","id":"NOR40072836","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, erhalten seine Hinterbliebenen eine Versorgung. Auf die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen. Den Hinterbliebenen eines verstorbenen Empfängers eines Ruhebezuges nach § 5b kann ein Sterbekostenbeitrag unter Anwendung der für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen gewährt werden.
+§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, erhalten seine Hinterbliebenen eine Versorgung. Auf die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen. Den Hinterbliebenen eines verstorbenen Mitglieds oder Empfängers eines Ruhebezuges nach § 5b kann ein Sterbekostenbeitrag unter Anwendung der für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen gewährt werden.
 
 ## § 5g
 <!-- {"label":"§ 5g","id":"NOR40067175","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
