@@ -197,11 +197,11 @@ language_status: "official"
 § 19. Mit dem Tag der ordnungsgemäßen Anmeldung eines Musters erlangt der Anmelder das Prioritätsrecht.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40059604","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40070570","since":"2006-01-01","amended_by":"BGBl. I Nr. 131/2005"} -->
 
 § 20. (1) Die auf Grund von zwischenstaatlichen Vereinbarungen oder des § 20a eingeräumten Prioritätsrechte sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen der Anmeldung anzuführen.
 (2) Die Prioritätserklärung ist innerhalb von zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die beanspruchte Priorität berichtigt werden.
-(3) Hängt die Aufrechterhaltung des Musterrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
+(3) Hängt die Aufrechterhaltung des Musterrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
 (4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, auf amtliche Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
 ## § 20a
@@ -331,7 +331,7 @@ language_status: "official"
 § 34. Wer in seinem Musterrecht verletzt worden ist, hat Anspruch auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe des Gewinnes, Rechnungslegung und Anspruch auf Auskunft über die Herkunft und den Vertriebsweg. Auch wer eine solche Verletzung zu besorgen hat, hat Anspruch auf Unterlassung. Die §§ 147 bis 154 des Patentgesetzes 1970 gelten sinngemäß.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40059613","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40071373","since":"2006-01-01","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 § 35. (1) Wer ein Musterrecht verletzt, ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat gewerbsmäßig begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist der Inhaber oder Leiter eines Unternehmens zu bestrafen, der eine im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangene Musterrechtsverletzung nicht verhindert.
