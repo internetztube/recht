@@ -2218,8 +2218,8 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 - 5. Anspruch auf eine Leistung aus den Versicherungsfällen des Alters und nach deren Anfall weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, die unter Anwendung des § 143 zum Zeitpunkt des Todes zu ermittelnde Pension.
 Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein besonderer Steigerungsbetrag (§ 141) außer Ansatz zu bleiben. Zu der so bemessenen Witwen(Witwer)pension sind 60 vH des besonderen Steigerungsbetrages (§ 141) zuzuschlagen.
 (2) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage der Witwe (des Witwers) in Prozent an der Berechnungsgrundlage des (der) Verstorbenen errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden Prozentpunkt des Anteiles, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach unten hin mit Null und nach oben hin mit 60 begrenzt. Teile von Prozentpunkten des Anteiles sind verhältnismäßig zu berücksichtigen.
-(3) Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 ist das Einkommen nach Abs. 5 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten.
-(4) Berechnungsgrundlage des (der) Verstorbenen im Sinne des Abs. 2 ist das Einkommen nach Abs. 5 in den letzten zwei Kalenderjahren vor dem Zeitpunkt seines (ihres) Todes.
+(3) Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 ist das Einkommen nach Abs. 5 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten, geteilt durch 24.
+(4) Berechnungsgrundlage des (der) Verstorbenen im Sinne des Abs. 2 ist das Einkommen nach Abs. 5 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes, geteilt durch 24. Abweichend davon ist die Berechnungsgrundlage das Einkommen nach Abs. 5 der letzten vier Kalenderjahre vor dem Zeitpunkt des Todes, geteilt durch 48, wenn die Verminderung des Einkommens in den letzten beiden Kalenderjahren vor dem Tod des (der) Versicherten auf Krankheit oder Arbeitslosigkeit zurückzuführen ist oder in dieser Zeit die selbständige oder unselbständige Erwerbstätigkeit wegen Krankheit, Gebrechen oder Schwäche eingeschränkt wurde und dies für die Witwe (den Witwer) günstiger ist.
 (5) Als Einkommen im Sinne der Abs. 3 und 4 gelten:
 - 1. Erwerbseinkommen im Sinne des § 60 Abs. 1,
 - 2. wiederkehrende Geldleistungen
@@ -2240,8 +2240,9 @@ Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein bes
     - – Fonds, Stiftungen, Anstalten und Betrieben, die von den Organen einer Gebietskörperschaft verwaltet werden,
   - k) sonstiger nach § 5 Abs. 1 Z 3 ASVG pensionsversicherungsfreier Dienstverhältnisse,
   - l) vertraglicher Pensionszusagen einer Gebietskörperschaft,
-- 4. außerordentliche Versorgungsbezüge,
+- 4. außerordentliche Versorgungsbezüge, Administrativpensionen und laufende Überbrückungszahlungen auf Grund von Sozialplänen, die einer Administrativpension entsprechen,
 - 5. Pensionen auf Grund ausländischer Versicherungs- oder Versorgungssysteme (mit Ausnahme eines Kinderzuschusses), soweit es sich nicht um Hinterbliebenenleistungen aus dem gleichen Versicherungsfall handelt.
+(5a) Ist die Summe der Beitragsgrundlagen einer Selbst- oder Weiterversicherung in der Pensionsversicherung, die zum Zeitpunkt des Todes bereits seit mindestens einem Jahr bestanden hat, höher als das gleichzeitig bezogene Einkommen des (der) verstorbenen Versicherten nach Abs. 5 innerhalb der letzten zwei (vier) Kalenderjahre vor dem Zeitpunkt seines (ihres) Todes, so tritt für die Ermittlung der Berechnungsgrundlage nach Abs. 4 der im genannten Zeitraum als Summe der Beitragsgrundlagen ausgewiesene Betrag an die Stelle des gleichzeitig bezogenen Einkommens nach Abs. 5.
 (6) Erreicht die Summe aus dem eigenem Einkommen der Witwe (des Witwers) nach Abs. 5 und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), nicht den Betrag von 1 503,50 € (Anm. 1) monatlich, so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, dass die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), den Betrag von 1 503,50 € (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 1 503,50 € (Anm. 1). An die Stelle des Betrages von 1 503,50 € (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
 (6a) Überschreitet in einem Kalendermonat die Summe aus
 - 1. eigenem Einkommen der Witwe (des Witwers) nach Abs. 5 und
@@ -2258,8 +2259,10 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
-(_______________
-Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 1 526,05 €)
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 446/2005 für 2006: 1 564,20 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 1 589,23 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 1 616,25 €)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12098642","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
@@ -4584,6 +4587,12 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 
 **Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 155/2005**
 § 311. Die §§ 92 Abs. 2, 94 Abs. 2 und 193 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
+
+## § 312
+<!-- {"label":"§ 312","id":"NOR40080781","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+
+**Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 155/2005**
+§ 312. Die §§ 92 Abs. 2, 94 Abs. 2 und 193 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
