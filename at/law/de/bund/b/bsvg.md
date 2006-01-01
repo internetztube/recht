@@ -4908,6 +4908,12 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 **Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 155/2005**
 § 300. Die §§ 80 Abs. 2, 88 Abs. 1, 95 Abs. 2 und 4 sowie 181 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 
+## § 301
+<!-- {"label":"§ 301","id":"NOR40077449","since":"2006-01-01","amended_by":"BGBl. I Nr. 60/2006"} -->
+
+**Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 155/2005**
+§ 301. Die §§ 80 Abs. 2, 88 Abs. 1, 95 Abs. 2 und 4 sowie 181 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
