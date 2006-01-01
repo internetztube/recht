@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12116965","since":"1999-01-13","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40068113","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -48,7 +48,7 @@ language_status: "official"
 Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen gemeinsamen Haushalt führen, dem das Kind angehört.
 (6) Bezieht ein Kind Einkünfte, die durch Gesetz als einkommensteuerfrei erklärt sind, ist bei Beurteilung der Frage, ob ein Kind auf Kosten einer Person unterhalten wird, von dem um jene Einkünfte geminderten Betrag der Kosten des Unterhalts auszugehen; in diesen Fällen trägt eine Person die Kosten des Unterhalts jedoch nur dann überwiegend, wenn sie hiezu monatlich mindestens in einem Ausmaß beiträgt, das betragsmäßig der Familienbeihilfe für ein Kind (§ 8 Abs. 2) oder, wenn es sich um ein erheblich behindertes Kind handelt, der Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 2 und 4) entspricht.
 (7) Unterhaltsleistungen auf Grund eines Ausgedinges gelten als auf Kosten des Unterhaltsleistenden erbracht, wenn der Unterhaltsleistende mit dem Empfänger der Unterhaltsleistungen verwandt oder verschwägert ist; solche Unterhaltsleistungen zählen für den Anspruch auf Familienbeihilfe auch nicht als eigene Einkünfte des Kindes.
-(8) Personen, die sowohl im Bundesgebiet als auch im Ausland einen Wohnsitz haben, haben nur dann Anspruch auf Familienbeihilfe, wenn sie den Mittelpunkt ihrer Lebensinteressen im Bundesgebiet haben und sich die Kinder ständig im Bundesgebiet aufhalten. Eine Person hat den Mittelpunkt ihrer Lebensinteressen in dem Staat, zu dem sie die engeren persönlichen und wirtschaftlichen Beziehungen hat.
+(8) Personen haben nur dann Anspruch auf Familienbeihilfe, wenn sie den Mittelpunkt der Lebensinteressen im Bundesgebiet haben. Eine Person hat den Mittelpunkt ihrer Lebensinteressen in dem Staat, zu dem sie die engeren persönlichen und wirtschaftlichen Beziehungen hat.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12095458","since":"1995-07-01","amended_by":"BGBl. Nr. 367/1991"} -->
@@ -58,11 +58,11 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (Anm.: Abs. 3 aufgehoben durch § 50a Abs. 7 idF BGBl. Nr. 511/1994)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40059683","since":"2004-05-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40068114","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
-§ 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie im Bundesgebiet bei einem Dienstgeber beschäftigt sind und aus dieser Beschäftigung Einkünfte aus nichtselbständiger Arbeit oder zufolge einer solchen Beschäftigung Bezüge aus der gesetzlichen Krankenversicherung im Bundesgebiet beziehen; kein Anspruch besteht jedoch, wenn die Beschäftigung nicht länger als drei Monate dauert. Kein Anspruch besteht außerdem, wenn die Beschäftigung gegen bestehende Vorschriften über die Beschäftigung ausländischer Arbeitnehmer verstößt.
-(2) Abs. 1 gilt nicht für Personen, die sich seit mindestens sechzig Kalendermonaten ständig im Bundesgebiet aufhalten, sowie für Staatenlose und Personen, denen Asyl nach dem Asylgesetz 1997 gewährt wurde.
-(3) Ist der Elternteil, der den Haushalt überwiegend führt (§ 2a Abs. 1), nicht österreichischer Staatsbürger, genügt für dessen Anspruch auf Familienbeihilfe, wenn der andere Elternteil österreichischer Staatsbürger ist oder die Voraussetzungen nach Abs. 1 oder 2 erfüllt.
+§ 3 (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, rechtmäßig in Österreich aufhalten.
+(2) Anspruch auf Familienbeihilfe besteht für Kinder, die nicht österreichische Staatsbürger sind, sofern sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes rechtmäßig in Österreich aufhalten.
+(3) Abweichend von Abs. 1 haben Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde, Anspruch auf Familienbeihilfe. Anspruch besteht auch für Kinder, denen nach dem Asylgesetz 2005 Asyl gewährt wurde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12111637","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -673,7 +673,7 @@ gewährleisten, auf Ansuchen fördern.
 § 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2005 und 2006 je ein Betrag von 14 535 000 Euro zu zahlen.
 
 ## § 39i
-<!-- {"label":"§ 39i","id":"NOR40013684","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
 
 § 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
@@ -703,7 +703,7 @@ gewährleisten, auf Ansuchen fördern.
 § 391. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der Krankenversicherung die Abfertigungsbeiträge für Arbeitnehmer oder ehemalige Arbeitnehmer, soweit diese bei Beginn des Kinderbetreuungsgeldbezuges abgesehen vom Geschlecht die Anspruchsvoraussetzungen für Wochengeld gemäß § 162 ASVG (fiktiv) erfüllt haben, für Zeiten des Kinderbetreuungsgeldbezuges im Sinne des § 7 Abs. 4 des Betrieblichen Mitarbeitervorsorgegesetzes, BGBl. I Nr. 100/2002, oder gleichartiger österreichischer Rechtsvorschriften, zu ersetzen. Gleiches gilt für Arbeitnehmer für die Dauer einer Bildungskarenz, einer Freistellung gegen Entfall des Entgelts oder einer Herabsetzung der Normalarbeitszeit nach den §§ 11, 14a oder 14b des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, oder gleichartigen österreichischen Rechtsvorschriften.
 
 ## § 39m
-<!-- {"label":"§ 39m","id":"NOR40044079","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 39m","id":"NOR40073548","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
 
 § 39m. (1) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz kann Maßnahmen im Bereich Vereinbarkeit von Familie und Beruf auf Ansuchen fördern.
 (2) Förderungen können nur auf Grund von Richtlinien erfolgen, die im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen und im Amtsblatt zur Wiener Zeitung zu veröffentlichen sind.
