@@ -672,17 +672,30 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (4) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, von den Pensionskassen Auskünfte einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen. Sie hat der FMA den jederzeitigen automationsunterstützten Zugriff auf die von ihr erhobenen und verarbeiteten Daten über Pensionskassen zu ermöglichen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40064728","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40065516","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Abschlußprüfer**
-§ 31. (1) Zu Abschlussprüfern von Pensionskassen dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht bestellt werden. Ausschließunggründe liegen neben den in § 271 HGB normierten Ausschließungsgründen insbesondere dann vor, wenn der Abschlussprüfer schon in den dem zu prüfenden Geschäftsjahr vorhergehenden sechs Geschäftsjahren die Pensionskasse als Abschlussprüfer geprüft hat; dies gilt in den Fällen, in denen die Prüfung nicht von einer natürlichen Person durchgeführt wird, auch für den Prüfungsleiter und diejenige Person, die den Bestätigungsvermerk unterfertigt hat.
-(2) Die Bestellung des Abschlußprüfers ist der FMA unverzüglich schriftlich anzuzeigen. Diese kann binnen eines Monats Widerspruch im Sinne des § 270 Abs. 3 HGB gegen die Bestellung des Abschlußprüfers erheben, wenn gesetzlich normierte Ausschließungsgründe vorliegen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
+§ 31. (1) Zu Abschlussprüfern von Pensionskassen dürfen Personen, bei denen Ausschlussgründe gemäß § 271 und § 271a HGB vorliegen, nicht bestellt werden. Die Ausschlussgründe gemäß § 271a HGB sind ohne Berücksichtigung von Größenmerkmalen anwendbar.
+(2) Die Bestellung des Abschlussprüfers hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen. Diese kann binnen eines Monats Widerspruch im Sinne des § 270 Abs. 3 HGB gegen die Bestellung des Abschlussprüfers erheben, wenn Ausschlussgründe vorliegen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschlussgründe zu entscheiden.
 (3) Werden vom Abschlussprüfer bei seiner Prüfungstätigkeit Tatsachen festgestellt, die den Bestand der geprüften Pensionskasse oder die Erfüllbarkeit von deren Verpflichtungen für gefährdet oder die für die Pensionskassenaufsicht maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen oder der FMA für verletzt erkennen lassen, so hat er diese Tatsachen unbeschadet § 273 Abs. 2 HGB mit Erläuterungen auch der FMA unverzüglich schriftlich zu berichten. Handelt es sich jedoch um kurzfristig behebbare, geringfügige Mängel, so ist erst dann zu berichten, wenn die Pensionskasse nicht binnen längstens drei Monaten die festgestellten Mängel behoben hat. Zu berichten ist auch dann, wenn die Vorstandsmitglieder eine vom Abschlussprüfer geforderte Auskunft innerhalb einer angemessenen Frist nicht ordnungsgemäß erteilen.
 (4) Der Abschlußprüfer hat die Gesetzmäßigkeit des Jahresabschlusses und der Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften zu prüfen. Die Prüfung hat auch zu umfassen:
 - 1. Die Richtigkeit der Bewertung des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens;
 - 2. die Beachtung der §§ 7, 12 und 18;
 - 3. die Beachtung des § 25;
 - 4. die Beachtung der sonstigen Vorschriften dieses Bundesgesetzes.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40065517","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+
+§ 31a. Die Ersatzpflicht des Abschlussprüfers beschränkt sich bei Pensionskassen mit einer Bilanzsumme
+- 1. bis zu 200 Millionen Euro auf 2 Millionen Euro,
+- 2. bis zu 400 Millionen Euro auf 3 Millionen Euro,
+- 3. bis zu einer Milliarde Euro auf 4 Millionen Euro,
+- 4. bis zu zwei Milliarden Euro auf 6 Millionen Euro,
+- 5. bis zu 5 Milliarden Euro auf 9 Millionen Euro,
+- 6. bis zu 15 Milliarden Euro auf 12 Millionen Euro,
+- 7. von mehr als 15 Milliarden Euro auf 18 Millionen Euro
+je geprüfter Pensionskasse. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Abschlussprüfern § 275 Abs. 2 HGB anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40062625","since":"2005-09-23"} -->
@@ -994,7 +1007,7 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 - 5. Durch die Überleitung werden die bisherigen Arbeitgeberbeiträge in Arbeitnehmerbeiträge (§ 25 Abs. 1 Z 2 lit. a EStG 1988) umgewandelt. Übergeleitete Arbeitgeberbeiträge unterliegen einer pauschalen Einkommensteuer von 25 vH. Die Pensionskasse hat die Steuer im Zuge der Überleitung einzubehalten und spätestens am 15. Tag nach Ablauf des Kalendermonats, in dem die Überleitung durchgeführt wurde, an das Finanzamt der Betriebsstätte abzuführen. Diese Umwandlung von Arbeitgeberbeiträgen in Arbeitnehmerbeiträge gilt als Zufluss eines Ruhe- und Versorgungsbezuges.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40065518","since":"2005-09-24","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 49","id":"NOR40065519","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Übergangsbestimmungen**
 § 49. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
