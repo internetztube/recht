@@ -88,11 +88,11 @@ language_status: "official"
 (2) Der vom Gericht bestellte Revisor hat Anspruch auf Ersatz der notwendigen baren Auslagen und auf angemessene Entlohnung für seine Tätigkeit. Diese von der geprüften Genossenschaft zu entrichtenden Beträge bestimmt das Gericht unter Bedachtnahme auf die Honorarempfehlungen der Kammer der Wirtschaftstreuhänder (§ 17 Abs. 2 des Wirtschaftstreuhänder-Kammergesetzes, BGBl. Nr. 20/1948).
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR40032807","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40065522","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Verantwortlichkeit des Revisors und des Revisionsverbands**
 § 10. (1) Der Revisor, der Revisionsverband und ihre Gehilfen sowie die bei der Revision mitwirkenden gesetzlichen Vertreter des Revisionsverbands oder einer Prüfungsgesellschaft sind zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die sie bei ihrer Tätigkeit erfahren haben. Ist eine Prüfungsgesellschaft Revisor, so besteht die Verpflichtung zur Verschwiegenheit auch gegenüber dem Aufsichtsrat der Prüfungsgesellschaft und dessen Mitgliedern. Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstehenden Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner.
-(2) Der Revisor ist zur gewissenhaften und unparteiischen Revision verpflichtet. Verletzt er vorsätzlich oder fahrlässig diese Pflicht, so ist er der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstandenen Schadens verpflichtet. Mehrere Revisoren haften als Gesamtschuldner. Die Ersatzpflicht aus der Revision abschlussprüfungspflichtiger Genossenschaften (§ 22 Abs. 6 GenG) richtet sich nach § 275 Abs. 2 HGB, bei der Revision anderer Genossenschaften ist sie mit 350 000 Euro bei leichter und mit dem Fünffachen dieses Betrags bei grober Fahrlässigkeit beschränkt. Diese Beschränkungen gelten auch, wenn an der Revision mehrere Revisoren beteiligt waren, mehrere zum Ersatz verpflichtende Handlungen begangen wurden oder durch diese Handlungen auch Pflichten gemäß § 275 Abs. 2 HGB verletzt wurden, und ohne Rücksicht darauf, ob einen der Revisoren ein schwereres Verschulden trifft. Ergibt sich die Haftung des Revisors auch aus seiner Tätigkeit als Bankprüfer, so bestimmt sich die Beschränkung der Ersatzpflicht nach § 62a BWG.
+(2) Der Revisor ist zur gewissenhaften und unparteiischen Revision verpflichtet. Verletzt er vorsätzlich oder fahrlässig diese Pflicht, so ist er der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstandenen Schadens verpflichtet. Mehrere Revisoren haften als Gesamtschuldner. Die Ersatzpflicht aus der Revision abschlussprüfungspflichtiger Genossenschaften (§ 22 Abs. 6 GenG) richtet sich nach § 275 Abs. 2 HGB, bei der Revision anderer Genossenschaften ist sie mit 350 000 Euro bei Fahrlässigkeit beschränkt. Diese Beschränkungen gelten auch, wenn an der Revision mehrere Revisoren beteiligt waren, mehrere zum Ersatz verpflichtende Handlungen begangen wurden oder durch diese Handlungen auch Pflichten gemäß § 275 Abs. 2 HGB verletzt wurden, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich gehandelt haben. Ergibt sich die Haftung des Revisors auch aus seiner Tätigkeit als Bankprüfer, so bestimmt sich die Beschränkung der Ersatzpflicht nach § 62a BWG.
 (3) Für Ersatzansprüche gegen einen Revisor aus der Revision (Abs. 2), der Abschlussprüfung (§ 275 Abs. 2 HGB) und der Bankprüfung haftet der Revisionsverband als Ausfallsbürge. Auch soweit der Revisionsverband aus der Verletzung ihn selbst treffender Pflichten haftet, gilt für ihn die jeweilige Beschränkung dieser Ersatzansprüche.
 (4) Wenn Ersatzansprüche gegen einen Revisor (Abs. 3) nicht durch einen Revisionsverband ausreichend sichergestellt sind, gilt für den Revisor § 88 Abs. 1 zweiter Satz WTBG sinngemäß.
 (5) Die Ersatzpflicht kann durch Vertrag weder ausgeschlossen noch beschränkt werden. Sie verjährt in fünf Jahren ab Schadenseintritt.
@@ -111,14 +111,14 @@ language_status: "official"
 (2) Kommen die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe bis zu 3 500 Euro zu verhängen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12039189","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR40065523","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Zweiter Abschnitt**
 **Zulassung als Revisor**
 **Zulassung als Revisor, Voraussetzungen und Zuständigkeit**
-§ 13. (1) Der Bundesminister für Justiz hat eine Person als Revisor zuzulassen, wenn sie den Nachweis der Hochschulreife erbringt sowie über ausreichende praktische Erfahrung und fachliche Befähigung verfügt. Die fachliche Befähigung ist durch eine Fachprüfung nachzuweisen. Die praktische Erfahrung ist mit einer zumindest dreijährigen Tätigkeit bei einem Revisionsverband oder bei einem Wirtschaftsprüfer und Steuerberater oder einer Wirtschaftsprüfungs- und Steuerberatungsgesellschaft oder bei einem Buchprüfer und Steuerberater oder einer Buchprüfungs- und Steuerberatungsgesellschaft als gegeben anzusehen, wenn sich die Tätigkeit insbesondere auf die Prüfung von Jahresabschlüssen und der Gebarung von Genossenschaften oder Kapitalgesellschaften erstreckt.
-(2) Das Bundesministerium für Justiz hat im Rahmen der Firmenbuchdatenbank eine Liste der zugelassenen Revisoren zu führen. §§ 33 und 34 FBG sind sinngemäß anzuwenden. Eine Abfrage über Namen ist erlaubt.
-(3) Der Bundesminister für Justiz hat eine Person, die die Fachprüfung zum Genossenschaftsrevisor erfolgreich abgelegt hat, auf deren Antrag in die Liste aufzunehmen. In die Liste sind der Name und das Geburtsdatum des Revisors, die Anschrift seines Arbeitsplatzes, das Datum der Zulassung und, wenn er bei einem Revisionsverband angestellt ist, Name und Anschrift dieses Revisionsverbands einzutragen. Änderungen dieser Daten sind dem Bundesministerium für Justiz zur amtswegigen Richtigstellung der Liste unverzüglich bekanntzugeben.
+§ 13. (1) Die Vereinigung österreichischer Revisionsverbände hat eine Person als Revisor zuzulassen, wenn sie den Nachweis der Hochschulreife erbringt sowie über ausreichende praktische Erfahrung und fachliche Befähigung verfügt. Die fachliche Befähigung ist durch eine Fachprüfung nachzuweisen. Die praktische Erfahrung ist mit einer zumindest dreijährigen Tätigkeit bei einem Revisionsverband oder bei einem Wirtschaftsprüfer und Steuerberater oder einer Wirtschaftsprüfungs- und Steuerberatungsgesellschaft oder bei einem Buchprüfer und Steuerberater oder einer Buchprüfungs- und Steuerberatungsgesellschaft als gegeben anzusehen, wenn sich die Tätigkeit insbesondere auf die Prüfung von Jahresabschlüssen und der Gebarung von Genossenschaften oder Kapitalgesellschaften erstreckt.
+(2) Die Vereinigung österreichischer Revisionsverbände hat unter Aufsicht des Bundesministers für Wirtschaft und Arbeit eine öffentlich zugängliche Liste der zugelassenen Revisoren zu führen.
+(3) Die Vereinigung österreichischer Revisionsverbände hat eine Person, die die Fachprüfung zum Genossenschaftsrevisor erfolgreich abgelegt hat, auf deren Antrag in die Liste aufzunehmen. In die Liste sind der Name und das Geburtsdatum des Revisors, die Anschrift seines Arbeitsplatzes, das Datum der Zulassung und, wenn er bei einem Revisionsverband angestellt ist, Name und Anschrift dieses Revisionsverbands einzutragen. Änderungen dieser Daten sind der Vereinigung österreichischer Revisionsverbände zur amtswegigen Richtigstellung der Liste unverzüglich bekanntzugeben.
 
 ## Art. 1 § 14
 <!-- {"label":"Art. 1 § 14","id":"NOR12039190","since":"1998-01-01"} -->
@@ -163,17 +163,18 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 (4) Über die bestandene Prüfung ist dem Prüfungskandidaten ein Zeugnis auszustellen, das von allen Ausschußmitgliedern zu unterfertigen ist.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12039193","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR40065524","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Prüfungsverordnung**
-§ 17. (1) Der Bundesminister für Justiz hat die Einzelheiten des Prüfungsverfahrens nach Anhörung der in § 15 genannten Verbände mit Verordnung zu regeln.
+§ 17. (1) Der Bundesminister für Wirtschaft und Arbeit hat die Einzelheiten des Prüfungsverfahrens nach Anhörung der in § 15 genannten Verbände mit Verordnung zu regeln.
 (2) Diese Verordnung hat insbesondere Bestimmungen über die Pflicht der Mitglieder der Prüfungsausschüsse zur Gewährleistung eines unparteiischen und sachgerechten Prüfungsverfahrens, über die Durchführung und die Dauer der schriftlichen und mündlichen Prüfung, über die den Prüfungsverlauf darlegende Niederschrift sowie über die Höhe der Entschädigung für die Mitglieder der Prüfungsausschüsse und der von den Prüfungskandidaten dem Revisionsverband zu entrichtenden Prüfungsgebühren zu enthalten.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR12039194","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40065525","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Widerruf der Zulassung**
-§ 18. Der Bundesminister für Justiz hat die Zulassung als Revisor auf dessen Antrag oder, wenn Umstände eintreten, auf Grund derer die ordnungsgemäße Erfüllung seiner Aufgaben nicht mehr gewährleistet ist, von Amts wegen zu widerrufen und den Revisor aus der Liste der zugelassenen Revisoren zu streichen; Revisionsverbände und Gerichte haben das Bundesministerium für Justiz von derartigen Umständen unverzüglich in Kenntnis zu setzen.
+§ 18. (1) Die Vereinigung österreichischer Revisionsverbände (§ 23 Abs. 2 und 3) hat die Zulassung zum Revisor auf Antrag des Revisors oder, wenn Umstände eintreten, derentwegen die ordnungsgemäße Erfüllung seiner Aufgaben nicht mehr gewährleistet ist, von Amts wegen zu widerrufen und den Revisor aus der Liste der zugelassenen Revisoren zu streichen; die Revisionsverbände haben die Vereinigung österreichischer Revisionsverbände von derartigen Umständen unverzüglich in Kenntnis zu setzen.
+(2) Eingetragene Revisoren, die keinem Revisionsverband angehören, haben der Vereinigung österreichischer Revisionsverbände in jedem dritten Kalenderjahr nach ihrem Ausscheiden aus einem Revisionsverband unaufgefordert zu bescheinigen, dass sie in den letzten drei Jahren einer facheinschlägigen Tätigkeit in einem Umfang nachgegangen sind, der das Fortbestehen ihrer fachlichen Befähigung sichert. Unterbleibt diese Bescheinigung, so erlischt die Zulassung zum Revisor und die Person ist aus der Liste der zugelassenen Revisoren zu streichen. Bei einem Antrag auf Wiedereintragung ist zu bescheinigen, dass die ordnungsgemäße Erfüllung der Aufgaben eines Revisors durch den Antragsteller nach wie vor gewährleistet ist.
 
 ## Art. 1 § 19
 <!-- {"label":"Art. 1 § 19","id":"NOR40053040","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
@@ -221,12 +222,13 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 - 4. wenn der Verband Auflagen der für die Anerkennung zuständigen Behörde nicht erfüllt.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR12039199","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40065526","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
-**Zuständige Behörde**
-§ 23. Für die Anerkennung der Berechtigung von Revisionsverbänden, für die ihnen angehörigen Genossenschaften Revisoren zu bestellen, ist der Bundesminister für Justiz zuständig, und zwar im Einvernehmen mit
-- 1. dem Bundesminister für Finanzen, wenn der Revisionsverband nach seinem Statut die Bestellung von Revisoren für Kredit- oder Finanzinstitute bezweckt, beziehungsweise
-- 2. dem Bundesminister für wirtschaftliche Angelegenheiten, wenn der Revisionsverband nach seinem Statut die Revision von Wohnungsgenossenschaften, die als gemeinnützige Bauvereinigungen anerkannt sind, bezweckt.
+**Zuständige Behörden**
+§ 23. (1) Für die Anerkennung der Berechtigung von Revisionsverbänden, für die ihnen angehörigen Genossenschaften Revisoren zu bestellen, ist der Bundesminister für Wirtschaft und Arbeit zuständig. Bezweckt der Revisionsverband nach seinem Statut die Bestellung von Revisoren für Kredit- oder Finanzinstitute, so ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
+(2) Soweit der Vereinigung österreichischer Revisionsverbände in diesem Gesetz behördliche Aufgaben übertragen werden (§§ 13 und 18), unterliegt sie der Aufsicht und Weisungsbefugnis des Bundesministers für Wirtschaft und Arbeit. Gegen Bescheide dieser Vereinigung in dem ihr übertragenen Wirkungsbereich ist die Berufung an den Bundesminister für Wirtschaft und Arbeit zulässig.
+(3) Anerkannte Revisionsverbände haben Anspruch auf Aufnahme in den Verein „Vereinigung österreichischer Revisionsverbände“.
+(4) Die Tätigkeit der jeweils zuständigen Behörde betreffend die Zulassung zum Revisor und deren Widerruf sowie die Anerkennung als Revisionsverband und deren Entzug erfolgt nur im öffentlichen Interesse.
 
 ## Art. 1 § 24
 <!-- {"label":"Art. 1 § 24","id":"NOR12039200","since":"1998-01-01"} -->
@@ -388,7 +390,7 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 - 4. das Bundesgesetz, womit die Genossenschaftsnovelle 1934 ergänzt wird, BGBl. Nr. 386/1936.
 
 ## Art. 5 § 13
-<!-- {"label":"Art. 5 § 13","id":"NOR12039220","since":"1998-01-01"} -->
+<!-- {"label":"Art. 5 § 13","id":"NOR40065529","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Vollziehung**
-§ 13. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des Artikels I §§ 1 bis 18 sowie 21 und §§ 24 bis 30 und der Artikel II und III der Bundesminister für Justiz, hinsichtlich der Artikel I §§ 19, 20, 22 und 23 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen beziehungsweise dem Bundesminister für wirtschaftliche Angelegenheiten und hinsichtlich des Art. IV sowie Art. V § 11 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 13. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des Artikels I §§ 1 bis 12 sowie 21 und §§ 24 bis 30 und der Artikel II und III der Bundesminister für Justiz, hinsichtlich des Artikels I §§ 13 bis 18 der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des Artikels I §§ 19, 20, 22 und 23 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der Artikel IV sowie V § 11 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
