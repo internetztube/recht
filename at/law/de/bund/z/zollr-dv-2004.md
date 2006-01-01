@@ -245,12 +245,12 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 (2) Für die Einreihung bestimmter Waren zur Verwendung als Saatgut (ex Pos. 0701 und 0712 sowie ex Kap. 10 und 12) ist vom Antragsteller als Nachweis eine vom Bundesamt für Ernährungssicherheit bestätigte Einfuhranzeige gemäß Saatgutgesetz 1997 vorzulegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40051827","since":"2004-05-01"} -->
+<!-- {"label":"§ 25","id":"NOR40066465","since":"2006-01-01","amended_by":"BGBl. II Nr. 215/2005"} -->
 
 Abschnitt G
 Gesonderte Feststellung der Einfuhrabgabenfreiheit (§ 87 Abs. 2 ZollR-DG)
 § 25. (1) Die Feststellung der Einfuhrabgabenfreiheit erfolgt bei nachstehenden Titeln des Kapitels I ZBefrVO mit gesonderter Entscheidung (§ 87 Abs. 1 Z 1 lit. a ZollR-DG):
-- 1. Titel I, soweit es sich um motorisierte Beförderungsmittel handelt oder der Antrag durch den Beteiligten vor Begründung des gewöhnlichen Wohnsitzes im Anwendungsgebiet gestellt wird;
+- 1. Titel I, soweit der Antrag durch den Beteiligten vor Begründung des gewöhnlichen Wohnsitzes im Anwendungsgebiet gestellt wird;
 - 2. Titel II, III und IV;
 - 3. Titel V, soweit es sich um Waren handelt, deren Gesamtwert pro Sendung die Wertschwelle für die Abgabe einer statistischen Anmeldung in der Einfuhr übersteigt;
 - 4. Titel VIII;
@@ -271,11 +271,14 @@ Gesonderte Feststellung der Einfuhrabgabenfreiheit (§ 87 Abs. 2 ZollR-DG)
 - 6. die in internationalen Vereinbarungen im Sinne von Art. 133 Abs. 2 ZBefrVO oder in anderen völkerrechtlichen Verträgen vorgesehenen Einfuhrabgabenbefreiungen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40051828","since":"2004-05-01"} -->
+<!-- {"label":"§ 26","id":"NOR40066466","since":"2006-01-01","amended_by":"BGBl. II Nr. 215/2005"} -->
 
-§ 26. (1) Eine gesonderte Entscheidung nach § 25 Abs. 1 Z 1 ist nicht erforderlich, wenn der gewöhnliche Wohnsitz im Zollgebiet der Gemeinschaft außerhalb des Anwendungsgebiets begründet wird. Die zuständigen Behörden jenes Mitgliedstaats, in dem der gewöhnliche Wohnsitz begründet wird, sind von der Gewährung der Einfuhrabgabenfreiheit in Kenntnis zu setzen.
+§ 26. (1) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 1 und 4 ist nicht erforderlich für Waren, die zum Verkauf in Commissary shops an zutrittsberechtigte Personen bestimmt sind.
 (2) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 ist nicht erforderlich für Waren zum dienstlichen Gebrauch von internationalen Organisationen mit Sitz im Anwendungsgebiet, ausgenommen motorisierte Beförderungsmittel.
 (3) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 und 6 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch von Angehörigen internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet, denen Einfuhrabgabenfreiheit im Umfang von § 89 Abs. 1 lit. b ZollR-DG zusteht, soweit es sich nicht um Waren im Sinne von Art. 1 Abs. 2 Buchstabe c zweiter Anstrich ZBefrVO, ausgenommen Fahrräder, handelt.
+(4) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch anderer als in Abs. 3 genannter Angehöriger internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet hinsichtlich folgender, in den jeweiligen Amtssitzabkommen enthaltener Befreiungen für:
+- 1. Einrichtungsgegenstände und persönliche Habe (Hausrat im Sinne von Art. 1 Abs. 2 Buchstabe c erster Anstrich bzw. Buchstabe d ZBefrVO) in einem oder mehreren getrennten Transporten innerhalb von 12 Monaten seit dem ersten Dienstantritt,
+- 2. nach Ablauf der in Z 1 genannten Frist notwendige Ergänzungen des Hausrates im Sinne von Z 1.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40051829","since":"2004-05-01"} -->
