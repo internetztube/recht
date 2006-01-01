@@ -20,12 +20,13 @@ language_status: "official"
 (2) In der Landeshauptstadt eines jeden Bundeslandes ist eine Landesstelle einzurichten. Außenstellen können mit Zustimmung des Bundesministers für soziale Sicherheit und Generationen eingerichtet werden, soweit dies zur Erfüllung der Aufgaben zweckmäßig ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40035689","since":"2003-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40066939","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Aufgaben**
 § 2. (1) Dem Bundesamt für Soziales und Behindertenwesen obliegen die Aufgaben und Befugnisse, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes von den Bundesämtern für Soziales und Behindertenwesen (BGBl. Nr. 314/1994) wahrgenommen werden.
 (2) Das Bundesamt für Soziales und Behindertenwesen tritt in alle Rechte und Pflichten der Bundesämter für Soziales und Behindertenwesen zum jeweiligen Wirksamkeitszeitpunkt ein; insbesondere sind offene Verfahren fortzuführen.
-(3) Bei der Erfüllung dieser Aufgaben hat sich das Bundesamt für Soziales und Behindertenwesen nach Maßgabe der Bestimmungen der §§ 4 und 5 der Landesstellen zu bedienen.
+(3) Das Bundesamt für Soziales und Behindertenwesen hat das Schlichtungsverfahren gemäß §§ 14 ff des Bundes-Behindertengleichstellungsgesetzes (BGStG), BGBl. I Nr. 82/2005, durchzuführen.
+(4) Bei der Erfüllung dieser Aufgaben hat sich das Bundesamt für Soziales und Behindertenwesen nach Maßgabe der Bestimmungen der §§ 4 und 5 der Landesstellen zu bedienen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40059700","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
@@ -47,7 +48,7 @@ language_status: "official"
 - 4. Maßnahmen der Qualitätssicherung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40035692","since":"2003-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40066941","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Aufgaben des Landesstellenleiters/der Landesstellenleiterin**
 § 5. (1) Die Aufgaben gemäß § 2 obliegen dem Landesstellenleiter/der Landesstellenleiterin, soweit sie nicht gemäß § 4 dem Amtsleiter/der Amtsleiterin vorbehalten sind.
@@ -56,7 +57,8 @@ language_status: "official"
 - 2. eigenständige Planung, Erarbeitung und Umsetzung von regionalen arbeitsmarktpolitischen Programmen für behinderte Menschen einschließlich des eigenverantwortlichen Abschlusses entsprechender Verträge,
 - 3. Führung der laufenden Geschäfte wie zB die Organisation der ärztlichen Begutachtung,
 - 4. Vertretung der Landesstelle nach außen,
-- 5. Wahrnehmung der Aufgaben im Zusammenhang mit dem laufenden Betrieb von Integrativen Betrieben im Sinne des § 11 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung.
+- 5. Wahrnehmung der Aufgaben im Zusammenhang mit dem laufenden Betrieb von Integrativen Betrieben im Sinne des § 11 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970,
+- 6. Wahrnehmung der Aufgaben im Zusammenhang mit den Schlichtungsverfahren gemäß §§ 14 ff BGStG.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40035693","since":"2003-01-01"} -->
@@ -79,10 +81,11 @@ language_status: "official"
 (3) Die gewählten Personalvertretungsorgane der Bundessozialämter werden zu Personalvertretungsorganen der Landesstellen des Bundessozialamtes. Hinsichtlich der Bediensteten jener Organisationseinheiten, die dem Amtsleiter/der Amtsleiterin unmittelbar unterstellt werden, ist das Personalvertretungsorgan der Landesstelle zuständig, an der der jeweilige Arbeitsplatz dieser Bediensteten eingerichtet ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40035696","since":"2003-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40066943","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Bezugnahmen in anderen Bundesgesetzen**
-§ 9. Soweit in anderen Rechtsvorschriften auf die Bundesämter für Soziales und Behindertenwesen oder auf ein bestimmtes Bundesamt für Soziales und Behindertenwesen Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen im Sinne dieses Bundesgesetzes.
+§ 9. (1) Soweit in anderen Rechtsvorschriften auf die Bundesämter für Soziales und Behindertenwesen oder auf ein bestimmtes Bundesamt für Soziales und Behindertenwesen Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen im Sinne dieses Bundesgesetzes.
+(2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40066945","since":"2005-08-11","amended_by":"BGBl. I Nr. 82/2005"} -->
