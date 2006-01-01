@@ -1256,17 +1256,29 @@ Such- und Rettungsmaßnahmen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie hat die näheren Vorschriften über den Such- und Rettungsdienst und die Such- und Rettungsmaßnahmen innerhalb des Flugplatzrettungsbereiches nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt durch Verordnung zu erlassen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12157696","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 136","id":"NOR40067378","since":"2006-01-01","amended_by":"BGBl. I Nr. 98/2005"} -->
 
-§ 136. Meldepflicht.
-Die Verpflichtung, wahrgenommene Unfälle und Störungen in der Zivilluftfahrt unverzüglich der Austro Control GmbH zu melden, obliegt:
-- a) den verantwortlichen Piloten,
-- b) den Haltern von Zivilluftfahrzeugen,
-- c) den Zivilflugplatzhaltern,
-- d) den Organen des öffentlichen Sicherheitsdienstes.
+Meldepflichten
+§ 136. (1) Wahrgenommene Unfälle, Störungen und, soweit dies in einer Verordnung gemäß Abs. 2 festgelegt ist, Ereignisse in der Zivilluftfahrt sind unverzüglich der Austro Control GmbH zu melden.
+Diese Meldungen obliegen, unbeschadet anderer Bestimmungen, den:
+- 1. Haltern von Zivilluftfahrzeugen,
+- 2. Zivilflugplatzhaltern,
+- 3. Organen des öffentlichen Sicherheitsdienstes,
+- 4. verantwortlichen Piloten,
+- 5. Personen, die Zivilluftfahrzeuge oder deren Ausrüstungs-, Bau oder Bestandteile entwickeln, herstellen, instandhalten oder verändern,
+- 6. Personen, die eine Nachprüfungsbescheinigung oder Freigabebescheinigung für ein Zivilluftfahrzeug oder dessen Ausrüstungs-, Bau oder Bestandteile unterzeichnen,
+- 7. gemäß § 120 mit der Wahrnehmung des Flugverkehrskontrolldienstes oder des Fluginformationsdienstes betrauten Organen,
+- 8. Personen, die eine Funktion in Zusammenhang mit dem Einbau, der Veränderung, Instandhaltung, Reparatur, Überholung, Flugprüfung oder Kontrolle von Flugsicherungseinrichtungen auf Zivilflugplätzen ausüben, und
+- 9. Personen, die auf einem Flugplatz eine Funktion im Zusammenhang mit der Abfertigung von Luftfahrzeugen am Boden ausüben, einschließlich Betankung, Servicearbeiten, Erstellung des Massen- und Schwerpunktnachweises sowie Beladen, Enteisen und Schleppen des Luftfahrzeugs.
+(2) Ein Ereignis ist eine Betriebsunterbrechung, ein Mangel, eine Fehlfunktion oder eine andere regelwidrige Gegebenheit mit tatsächlichem oder potentiellem Einfluss auf die Sicherheit der Luftfahrt, jedoch ohne die Folge eines Unfalls oder einer schweren Störung gemäß § 2 Z 1 und 3 FlUG. Der Bundesminister für Verkehr, Innovation und Technologie hat unter Berücksichtigung des öffentlichen Interesses der Sicherheit der Luftfahrt mit Verordnung ein Verzeichnis der meldepflichtigen Ereignisse im Sinne des Anhanges I und II der Richtlinie 2003/42/EG über die Meldung von Ereignissen in der Zivilluftfahrt, ABl. Nr. L 167 vom 4.7.2003 S. 23, sowie den Umfang der diesbezüglichen Meldepflichten festzulegen.
+(3) Die Austro Control GmbH ist verpflichtet, alle bei ihr eingelangten Meldungen unverzüglich an die Flugunfalluntersuchungsstelle (§ 4 FlUG) sowie die sicherheitsrelevanten Meldungen an die jeweilige Aufsichtsbehörde gemäß § 120 sowie § 141 und, soweit diese Meldungen den Zuständigkeitsbereich einer gemäß § 140b betrauten Behörde berühren, auch an diese weiterzuleiten.
+(4) Alle Informationen aus Meldungen gemäß Abs. 1 sind unter Verwendung der von der Europäischen Kommission beigestellten Software von der Flugunfalluntersuchungsstelle in einer Datenbank nach Tilgung aller auf den Meldenden bezogenen persönlichen Angaben und jener technischen Angaben, die Rückschlüsse auf die Identität des Meldenden oder Dritter ermöglichen könnten, zu speichern, auszuwerten und zu verarbeiten.
+(5) Die Flugunfalluntersuchungsstelle ist Ansprechstelle für den Austausch der sicherheitsrelevanten Informationen aus meldepflichtigen Ereignissen mit den anderen Mitgliedstaaten der Europäischen Gemeinschaft. Zu diesem Zweck sind der Europäischen Kommission und den anderen Mitgliedstaaten alle sicherheitsrelevanten, in der Datenbank gemäß Abs. 4 gespeicherten Informationen über die meldepflichtigen Ereignisse zugänglich zu machen.
+(6) Die Informationen gemäß Abs. 4 und 5 sind der Austro Control GmbH, dem Bundesminister für Verkehr, Innovation und Technologie sowie den Aufsichtsbehörden gemäß § 120 und § 141 und der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde zugänglich zu machen, damit diese daraus sicherheitstechnische Lehren ziehen können.
+(7) Der Bundesminister für Verkehr, Innovation und Technologie hat die näheren Bestimmungen zu Umfang und Form der Meldungen sowie zur Erfassung, Auswertung, Verarbeitung und Speicherung der sicherheitsrelevanten Informationen und zum Informationsaustausch gemäß Abs. 4 und 5 mit Verordnung festzulegen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40059844","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 137","id":"NOR40069577","since":"2006-01-01","amended_by":"BGBl. I Nr. 123/2005"} -->
 
 Flugunfalluntersuchungen
 § 137. (1) Die Untersuchung von Unfällen und schweren Störungen ziviler Luftfahrzeuge ist gemäß dem Flugunfall-Untersuchungs-Gesetz, BGBl. I Nr. 105/1999, durchzuführen.
@@ -1610,7 +1622,7 @@ Versicherungsnachweis
 (2) Der Versicherungsnachweis über die aufrechte Versicherung gemäß den §§ 163 bis 165 ist in den Luftfahrzeugen mitzuführen und jederzeit auf Verlangen den Organen der Aufsichtsbehörde, den Organen der Austro Control GmbH und sonstigen, mit der Überwachung der Einhaltung der in der Luftfahrt geltenden Rechts- und Sicherheitsvorschriften (§ 119 lit. e) betrauten Personen (§ 120) vorzulegen.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40067380","since":"2005-08-01","amended_by":"BGBl. I Nr. 98/2005"} -->
+<!-- {"label":"§ 169","id":"NOR40067381","since":"2006-01-01","amended_by":"BGBl. I Nr. 98/2005"} -->
 
 XI. Teil
 Strafbestimmungen und einstweilige Zwangs- und Sicherheitsmaßnahmen
@@ -1700,10 +1712,13 @@ S 1387, und vom 30. September 1938, Deutsches RGBl. I S 1327,
 (3) Die Verordnung über die Unfallversicherung der Luftausbildungsunternehmen vom 28. Jänner 1943, DRGBl. I 1943, in der Fassung des Luftfahrtgesetzes vom 2. Dezember 1957, BGBl. Nr. 253, und die Verordnung des Bundesministeriums für Verkehr und verstaatlichte Betriebe vom 12. März 1951, womit die Verordnung über die Unfallversicherung der Luftausbildungsunternehmen abgeändert wird, BGBl. Nr. 95/1951, treten mit Ablauf des 31. Dezember 1997 außer Kraft.
 
 ## § 174a
-<!-- {"label":"§ 174a","id":"NOR40059860","since":"2004-12-31","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 174a","id":"NOR40067383","since":"2006-01-01","amended_by":"BGBl. I Nr. 98/2005"} -->
 
 Bezugnahme auf Richtlinien
-§ 174a. Mit diesem Bundesgesetz wird die Richtlinie 96/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 10 vom 14. Jänner 1997, S 13, umgesetzt.
+§ 174a. Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 96/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 10 vom 14.01.1997 S.13,
+- 2. die Richtlinie 2003/42/EG über die Meldung von Ereignissen in der Zivilluftfahrt, ABl. Nr. L 167 vom 4.7.2003 S. 23,
+umgesetzt.
 
 ## § 175
 <!-- {"label":"§ 175","id":"NOR40059861","since":"2005-03-01","amended_by":"BGBl. I Nr. 173/2004"} -->
