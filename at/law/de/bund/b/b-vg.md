@@ -74,7 +74,7 @@ Artikel 9. (1) Die allgemein anerkannten Regeln des Völkerrechtes gelten als Be
 (2) Durch Gesetz oder durch einen gemäß Art. 50 Abs. 1 zu genehmigenden Staatsvertrag können einzelne Hoheitsrechte des Bundes auf zwischenstaatliche Einrichtungen und ihre Organe übertragen und kann die Tätigkeit von Organen fremder Staaten im Inland sowie die Tätigkeit österreichischer Organe im Ausland im Rahmen des Völkerrechtes geregelt werden.
 
 ## Art. 9a
-<!-- {"label":"Art. 9a","id":"NOR40045734","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 9a","id":"NOR40068035","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
 Artikel 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre Aufgabe ist es, die Unabhängigkeit nach außen sowie die Unverletzlichkeit und Einheit des Bundesgebietes zu bewahren, insbesondere zur Aufrechterhaltung und Verteidigung der immerwährenden Neutralität. Hiebei sind auch die verfassungsmäßigen Einrichtungen und ihre Handlungsfähigkeit sowie die demokratischen Freiheiten der Einwohner vor gewaltsamen Angriffen von außen zu schützen und zu verteidigen.
 (2) Zur umfassenden Landesverteidigung gehören die militärische, die geistige, die zivile und die wirtschaftliche Landesverteidigung.
@@ -82,7 +82,7 @@ Artikel 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihr
 (4) Österreichische Staatsbürgerinnen können freiwillig Dienst im Bundesheer als Soldatinnen leisten und haben das Recht, diesen Dienst zu beenden.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40058770","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"Art. 10","id":"NOR40068036","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -1108,7 +1108,7 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR40045812","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 102","id":"NOR40068037","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeidirektionen, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Art. 20 Abs. 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Abs. 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden versehen werden:
@@ -1386,7 +1386,7 @@ Garantien der Verfassung und Verwaltung
 Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung sind die unabhängigen Verwaltungssenate und der Verwaltungsgerichtshof in Wien berufen.
 
 ## Art. 129a
-<!-- {"label":"Art. 129a","id":"NOR40045840","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 129a","id":"NOR40068038","since":"2006-01-01"} -->
 
 A. Unabhängige Verwaltungssenate in den Ländern
 Artikel 129a. (1) Die unabhängigen Verwaltungssenate erkennen nach Erschöpfung des administrativen Instanzenzuges, sofern ein solcher in Betracht kommt,
@@ -1398,7 +1398,7 @@ Artikel 129a. (1) Die unabhängigen Verwaltungssenate erkennen nach Erschöpfung
 (3) Art. 89 gilt sinngemäß auch für die unabhängigen Verwaltungssenate.
 
 ## Art. 129b
-<!-- {"label":"Art. 129b","id":"NOR40045841","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 129b","id":"NOR40068039","since":"2006-01-01"} -->
 
 Artikel 129b. (1) Die unabhängigen Verwaltungssenate bestehen aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Ihre Mitglieder werden von der Landesregierung für mindestens sechs Jahre ernannt. Wenigstens der vierte Teil der Mitglieder soll aus Berufsstellungen im Bund entnommen werden.
 (2) Die Mitglieder der unabhängigen Verwaltungssenate sind bei Besorgung der ihnen nach den Art. 129a und 129b zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind auf die Mitglieder der unabhängigen Verwaltungssenate für die landesgesetzlich bestimmte Zeit im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied eines unabhängigen Verwaltungssenates zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
@@ -1408,16 +1408,18 @@ Artikel 129b. (1) Die unabhängigen Verwaltungssenate bestehen aus einem Vorsitz
 (6) Die Organisation der unabhängigen Verwaltungssenate sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
 
 ## Art. 129c
-<!-- {"label":"Art. 129c","id":"NOR40046320","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 129c","id":"NOR40068040","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 B. Unabhängiger Bundesasylsenat
-Artikel 129c. (1) Durch Bundesgesetz kann ein weiterer unabhängiger Verwaltungssenat als oberste Berufungsbehörde in Asylsachen eingerichtet werden (unabhängiger Bundesasylsenat).
+Artikel 129c. (1) Durch Bundesgesetz kann ein weiterer unabhängiger Verwaltungssenat (unabhängiger Bundesasylsenat) eingerichtet werden. Dieser erkennt nach Erschöpfung des administrativen Instanzenzuges, sofern ein solcher in Betracht kommt,
+- 1. über Beschwerden in Asylsachen und
+- 2. über Beschwerden wegen Verletzung der Entscheidungspflicht in Angelegenheiten der Z 1.
 (2) Der unabhängige Bundesasylsenat besteht aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Die Mitglieder werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung ist eine solche auf unbestimmte Dauer.
-(3) Die Mitglieder des Senates sind bei Besorgung der ihnen zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind vom unabhängigen Bundesasylsenat als Kollegium auf die Mitglieder jährlich im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
+(3) Die Mitglieder des unabhängigen Bundesasylsenates sind bei Besorgung der ihnen zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind vom unabhängigen Bundesasylsenat als Kollegium auf die Mitglieder jährlich im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
 (4) Durch Gesetz wird eine Altersgrenze bestimmt, nach deren Erreichung die Mitglieder des unabhängigen Bundesasylsenates in den Ruhestand treten. Im Übrigen dürfen sie nur in den gesetzlich bestimmten Fällen und nur auf Grund eines Beschlusses des unabhängigen Bundesasylsenates ihres Amtes enthoben werden.
-(5) Die Mitglieder des Senates müssen rechtskundig sein. Sie dürfen während der Ausübung ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
+(5) Die Mitglieder des unabhängigen Bundesasylsenates müssen rechtskundig sein. Sie dürfen während der Ausübung ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
 (6) Art. 89 gilt sinngemäß auch für den unabhängigen Bundesasylsenat.
-(7) Die näheren Bestimmungen werden durch Bundesgesetz getroffen. Darin wird insbesondere geregelt, in welchen Angelegenheiten der Senat durch mehrere und in welchen Angelegenheiten er durch einzelne Mitglieder entscheidet.
+(7) Die näheren Bestimmungen werden durch Bundesgesetz getroffen. Darin wird insbesondere geregelt, in welchen Angelegenheiten der unabhängige Bundesasylsenat durch mehrere und in welchen Angelegenheiten er durch einzelne Mitglieder entscheidet.
 
 ## Art. 130
 <!-- {"label":"Art. 130","id":"NOR40045842","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
