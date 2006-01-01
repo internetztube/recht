@@ -21,13 +21,16 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Kranken-, Unfall- und Pensionsversicherung einiger Gruppen im Inland freiberuflich selbständig Erwerbstätiger nach Maßgabe der folgenden Bestimmungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40028423","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40071657","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **Pflichtversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
 - 1. die Mitglieder der Österreichischen Apothekerkammer in der Abteilung für selbständige Apotheker;
 - 2. die Mitglieder der Österreichischen Patentanwaltskammer.
-(2) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Unfall- und Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen die ordentlichen Kammerangehörigen einer Ärztekammer pflichtversichert, sofern sie freiberuflich tätig sind und nicht als Wohnsitzärzte (§ 47 Ärztegesetz 1998, BGBl. I Nr. 169) in der Ärzteliste eingetragen sind. Als freiberufliche Tätigkeit gilt auch die Behandlung von Pfleglingen der Sonderklasse im Sinne des § 49 Abs. 3 Z 26 ASVG.
+(2) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Unfall- und Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
+- 1. die ordentlichen Kammerangehörigen einer Ärztekammer, wenn sie freiberuflich tätig und nicht als Wohnsitzärzte (§ 47 des Ärztegesetzes 1998, BGBl. I Nr. 169) in die Ärzteliste eingetragen sind;
+- 2. die Mitglieder der Österreichischen Zahnärztekammer, ausgenommen Angehörige des Dentistenberufs, wenn sie freiberuflich tätig und nicht als Wohnsitzzahnärzte/Wohnsitzzahnärztinnen (§ 29 des Zahnärztegesetzes, BGBl. I Nr. 126/2005) in die Zahnärzteliste eingetragen sind.
+Als freiberufliche Tätigkeit gilt auch die Behandlung von Pfleglingen der Sonderklasse im Sinne des § 49 Abs. 3 Z 26 ASVG.
 (3) Die Pflichtversicherung in der Pensionsversicherung besteht nur, wenn sie das 15. Lebensjahr vollendet haben.
 
 ## § 3
@@ -50,11 +53,11 @@ language_status: "official"
 (3) Dem Einbehalt nach § 29 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat der Versicherungsträger in den Fällen des Abs. 1 Z. 1 die gesamte Pension (Pensionssonderzahlung) zugrunde zu legen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12112664","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40071658","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **Ausnahmen von der Pflichtversicherung in der Pensionsversicherung**
 § 5. Von der Pflichtversicherung in der Pensionsversicherung nach § 2 sind ausgenommen
-- 1. Personen im Sinne des § 2 Abs. 2, die die Nichtausübung ihrer freiberuflichen Tätigkeit (Schließung der Ordination) der Ärztekammer angezeigt haben;
+- 1. Personen im Sinne des § 2 Abs. 2, die die Nichtausübung ihrer freiberuflichen Tätigkeit (Schließung der Ordination) der Ärztekammer oder der Österreichischen Zahnärztekammer angezeigt haben;
 - 2. Personen, die auf Grund einer Beschäftigung in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft oder zu von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds stehen, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenuß zusteht, oder die auf Grund eines solchen Dienstverhältnisses einen Ruhegenuß beziehen;
 - 3. Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie.
 
@@ -125,13 +128,13 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 § 15. Unbeschadet der Bestimmungen des § 216 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Krankenversicherung und Pensionsversicherung nach diesem Bundesgesetz pflichtversicherten Personen für jede der im § 2 bezeichneten Gruppen zu führen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12098453","since":"1998-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40071659","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **Abschnitt III**
 **ÜBERGANGSBESTIMMUNGEN**
 **Erstmalige Meldungen**
 § 17. (1) Personen, die nach den Bestimmungen dieses Bundesgesetzes in die Pflichtversicherung einbezogen werden, haben sich innerhalb von sechs Monaten nach ihrer Einbeziehung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft anzumelden und den für die Feststellung der Beitragsgrundlage maßgebenden rechtskräftigen Einkommensteuerbescheid vorzulegen.
-(2) Die gesetzlichen beruflichen Vertretungen der in die Pflichtversicherung einbezogenen Personen haben innerhalb von zwei Monaten nach Einbeziehung in die Pflichtversicherung dem zuständigen Versicherungsträger Verzeichnisse aller ihrer Mitglieder – die Österreichische Ärztekammer nur ein Verzeichnis der freiberuflich tätigen Ärzte, die Österreichische Apothekerkammer nur ein Verzeichnis ihrer Mitglieder in der Abteilung für selbständige Apotheker – nach dem Stande zum Zeitpunkt der Einbeziehung in die Pflichtversicherung zu übergeben.
+(2) Die gesetzlichen beruflichen Vertretungen der in die Pflichtversicherung einbezogenen Personen haben innerhalb von zwei Monaten nach Einbeziehung in die Pflichtversicherung dem zuständigen Versicherungsträger Verzeichnisse aller ihrer Mitglieder – die Österreichische Ärztekammer nur ein Verzeichnis der freiberuflich tätigen Ärzte, die Österreichische Zahnärztekammer nur ein Verzeichnis der freiberuflich tätigen Angehörigen des zahnärztlichen Berufs die Österreichische Apothekerkammer nur ein Verzeichnis ihrer Mitglieder in der Abteilung für selbständige Apotheker – nach dem Stande zum Zeitpunkt der Einbeziehung in die Pflichtversicherung zu übergeben.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098454","since":"1979-01-01"} -->
