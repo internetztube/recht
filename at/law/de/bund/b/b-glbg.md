@@ -357,7 +357,7 @@ Beendigung des Dienst- oder Ausbildungsverhältnisses
 (3) Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat die Dienstnehmerin oder der Dienstnehmer zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf einen Schadenersatz von 720 Euro.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40066911","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 20","id":"NOR40066912","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 2. Abschnitt
 Geltendmachung von Ansprüchen
@@ -396,7 +396,7 @@ Einteilung
 - 5. die Kontaktfrauen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40052851","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40072903","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 1. Abschnitt
 Gleichbehandlungskommission
@@ -405,7 +405,7 @@ Einrichtung
 (2) Der Kommission gehören als Mitglieder an:
 - 1. eine Vertreterin oder ein Vertreter des Bundesministeriums für Gesundheit und Frauen, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. zwei Personen, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben haben,
-- 3. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige einschlägige Tätigkeit in einer Dienstrechtsabteilung des Bundes verfügt,
+- 3. eine auf Vorschlag des Bundeskanzlers bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
 - 4. zwei Vertreterinnen oder Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 5. je vier Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
@@ -427,14 +427,14 @@ Die Mitglieder (Ersatzmitglieder) nach Z 1 bis 3 müssen den Abschluss der recht
 (2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der Rasse oder ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40052853","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 22b","id":"NOR40072904","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Zusammensetzung der Senate
 § 22b. (1) Jeder Senat hat aus der oder dem Vorsitzenden oder deren oder dessen Stellvertreterin oder Stellvertreter und weiteren Mitgliedern zu bestehen. Ein Mitglied kann auch beiden Senaten angehören.
 (2) Jedem Senat gehören als Mitglieder an:
 - 1. eine Vertreterin oder ein Vertreter des Bundesministeriums für Gesundheit und Frauen, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. eine Person, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben hat,
-- 3. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige einschlägige Tätigkeit in einer Dienstrechtsabteilung des Bundes verfügt,
+- 3. eine auf Vorschlag des Bundeskanzlers bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
 - 4. eine Vertreterin oder ein Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 5. zwei Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
