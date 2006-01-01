@@ -776,6 +776,7 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistun
 - 2. Wurde der Karenzurlaub auf Antrag gewährt, so bildet
   - a) für Beamte der Besoldungsgruppen des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes und des Militärischen Dienstes derjenige Monatsbezug die Bemessungsgrundlage für den Pensionsbeitrag, der dem Beamten im Fall der von ihm selbst zu vertretenden Abberufung von seinem Arbeitsplatz gebühren würde,
   - b) für die übrigen Beamten derjenige Monatsbezug die Bemessungsgrundlage für den Pensionsbeitrag, der dem Beamten gebühren würde, wenn er ohne Zuweisung einer neuen Verwendung von seinem bisherigen Arbeitsplatz abberufen worden wäre.
+- 3. Im Fall der Berücksichtigung der Zeit eines Karenzurlaubes für zeitabhängige Rechte nach § 75a Abs. 2 Z 2 BDG 1979 ist abweichend von Z 2 lit. a ab dem dem Antrag auf Berücksichtigung folgenden Monatsersten diejenige Einstufung für die Bemessungsgrundlage des Pensionsbeitrages maßgebend, die dem Beamten nach den §§ 141, 141a, 145b, 152b oder 152c BDG 1979 im Fall einer von ihm nicht zu vertretenden Abberufung von seinem Arbeitsplatz gebühren würde.
 (10) Für jene Kalendermonate der ruhegenussfähigen Bundesdienstzeit, in denen der Beamte wegen
 - 1. Karenz nach dem MSchG oder dem VKG oder Karenzurlaub nach § 75c BDG 1979 oder
 - 2. gänzlicher Dienstfreistellung nach § 78d Abs. 1 Z 3 BDG 1979 oder 3. Präsenz- oder Ausbildungsdienst nach dem Wehrgesetz 2001 oder
@@ -1335,22 +1336,22 @@ Richteramtsanwärter und Richter
 **Staatsanwälte**
 **Gehalt des Staatsanwaltes**
 §42. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-_____________________________________________________
-In der Gehaltsgruppe
-in der __________________________________________
-Gehalts- St 1 St 2 St 3
-stufe __________________________________________
+_________________________________________________
+in der in der Gehaltsgruppe
+Gehalts- ________________________________
+stufe St 1 St 2 St 3
+________________________________
 Euro
-_____________________________________________________
-1 3204,4 -- --
-2 3650,4 -- --
-3 4055,7 -- --
-4 4461,1 4761,0 --
-5 4866,5 5247,5 6382,4
-6 5231,2 5733,9 6950,0
-7 5515,0 6220,4 7517,6
-8 5758,3 6666,3 8431,2
-Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 486,1 Euro.
+_________________________________________________
+1 3290,9 -- --
+2 3749,0 -- --
+3 4165,2 -- --
+4 4581,5 4889,5 --
+5 4997,9 5389,2 6554,7
+6 5372,4 5888,7 7137,7
+7 5663,9 6388,4 7720,6
+8 5913,8 6846,3 8658,8
+Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 742,2€.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -1838,7 +1839,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 <!-- {"label":"§ 59","id":"NOR40072603","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
-(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 212,7 Euro.
+(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 218,4 €.
 (3) Lehrern der Verwendungsgruppe L 1, die an Akademien in Lehrveranstaltungen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PA (Anlage 1 Z 22 zum Beamten-Dienstrechtsgesetz) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PA erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PA in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
 (4) Lehrern der Verwendungsgruppe L 2a 2, die
 - 1. an Pädagogischen Akademien, Religionspädagogischen Akademien oder Berufspädagogischen Akademien in den Fachdidaktischen Studienveranstaltungen und Schulpraktische Studien sowie in ergänzenden Studienveranstaltungen,
@@ -2327,10 +2328,10 @@ L 3.
 Vergütung für die schulpraktische Ausbildung
 § 62. (1) Dem Lehrer der Verwendungsgruppe L1, der mit der Betreuung von Studierenden im Rahmen der schulpraktischen Ausbildung des Lehramtsstudiums betraut ist, gebührt für diese Tätigkeit eine Vergütung nach Maßgabe der folgenden Absätze. Die genannten Vergütungen gebühren grundsätzlich für eine maximale Höchstgesamtdauer der schulpraktischen Ausbildung von 150 Stunden. Für die Betreuung von Studierenden der Wirtschaftspädagogischen Studienrichtung im Rahmen der schulpraktischen Ausbildung gebührt dem Lehrer der Verwendungsgruppe L1 für diese Tätigkeit die Vergütung grundsätzlich für eine Höchstgesamtdauer der schulpraktischen Ausbildung von 180 Stunden.
 (2) Für die schulpraktische Ausbildung gebühren für die Betreuung
-1. eines Studierenden .................................. 9,0 Euro,
-2. von zwei Studierenden .............................. 13,0 Euro,
-3. von drei Studierenden .............................. 17,0 Euro,
-4. ab vier Studierenden ................................ 19,0 Euro
+1. eines Studierenden .................................. 9,2 €,
+2. von zwei Studierenden .............................. 13,4 €,
+3. von drei Studierenden .............................. 17,5 €,
+4. ab vier Studierenden ................................ 19,5 €
 pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studierenden sind alle Studierenden der Gruppe anzurechnen, die zumindest während des gesamten ersten Viertels der jeweiligen Phase der schulpraktischen Ausbildung tatsächlich teilnehmen.
 (3) Sofern in einzelnen Studienplänen bzw. Curricula vorgesehen ist, dass die schulpraktische Ausbildung auch eine begleitende Orientierungs- und Reflexionseinheit jeweils unter kooperativer Leitung mit Universitätslehrern umfasst, sind diese auf die jeweilige Höchstgesamtdauer gemäß Abs. 1 anzurechnen.
 (4) Die Vergütungen für die schulpraktische Ausbildung sind semesterweise im Nachhinein abzurechnen.
@@ -5254,29 +5255,29 @@ Erster Stellvertreter des Leiters der
 Generalprokuratur
 (2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 Es beträgt:
-_____________________________________________________
-in der Gehaltsgruppe
-in der __________________________________________
-Gehalts- I II III
-stufe __________________________________________
+____________________________________________________
+in der in der Gehaltsgruppe
+Gehalts- ______________________________________
+stufe I II III
+______________________________________
 Euro
-_____________________________________________________
-1 2074,5 -- --
-2 2291,9 -- --
-3 2509,7 -- --
-4 2727,1 -- --
-5 2944,7 -- --
-6 3162,5 -- --
-7 3380,3 -- --
-8 3523,1 3705,6 --
-9 3729,8 3923,2 3974,0
-10 3936,8 4140,8 4191,5
-11 4144,1 4358,4 4627,1
-12 4350,9 4576,2 5279,9
-13 4557,7 4793,5 5497,5
-14 4775,4 5228,7 5715,3
-15 4993,1 5663,9 5932,7
-16 5210,8 5881,7 6150,4
+____________________________________________________
+1 2130,5 -- --
+2 2353,8 -- --
+3 2577,5 -- --
+4 2800,7 -- --
+5 3024,2 -- --
+6 3247,9 -- --
+7 3471,6 -- --
+8 3618,2 3805,7 --
+9 3830,5 4029,1 4081,3
+10 4043,1 4252,6 4304,7
+11 4256,0 4476,1 4752,0
+12 4468,4 4699,8 5422,5
+13 4680,8 4922,9 5645,9
+14 4904,3 5369,9 5869,6
+15 5127,9 5816,8 6092,9
+16 5351,5 6040,5 6316,5
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 anzuwenden.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs.4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
