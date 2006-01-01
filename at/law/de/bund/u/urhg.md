@@ -148,6 +148,24 @@ language_status: "official"
 - 2. für Werke der angewandten Kunst (des Kunstgewerbes).
 (5) Gestattet ein Werknutzungsberechtigter oder der nach § 38 Abs. 1 berechtigte Filmhersteller gegen Entgelt anderen das Vermieten oder Verleihen von Werkstücken, so hat der Urheber gegen den Werknutzungsberechtigten beziehungsweise den Filmhersteller einen unverzichtbaren Anspruch auf einen angemessenen Anteil an diesem Entgelt. Steht der Vergütungsanspruch für das Verleihen von Werkstücken nach dem Gesetz oder auf Grund eines Vertrages einem anderen zu, so hat der Urheber einen unverzichtbaren Anspruch auf einen angemessenen Anteil an der Vergütung.
 
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40074742","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
+
+**Folgerecht**
+§16b. (1) §16 Abs.3 gilt für die Weiterveräußerung des Originals eines Werkes der bildenden Künste nach der ersten Veräußerung durch den Urheber mit der Maßgabe, dass der Urheber gegen den Veräußerer einen Anspruch auf eine Vergütung in der Höhe des folgenden Anteils am Verkaufspreis ohne Steuern (Folgerechtsvergütung) hat:
+4% von den ersten 50.000 EUR,
+3% von den weiteren 150.000 EUR,
+1% von den weiteren 150.000 EUR,
+0,5% von den weiteren 150.000 EUR,
+0,25% von allen weiteren Beträgen;
+die Vergütung beträgt insgesamt jedoch höchstens 12.500 EUR.
+(2) Der Anspruch auf Folgerechtsvergütung steht nur zu, wenn der Verkaufspreis mindestens 3.000EUR beträgt und an der Veräußerung ein Vertreter des Kunstmarkts – wie ein Auktionshaus, eine Kunstgalerie oder ein sonstiger Kunsthändler - als Verkäufer, Käufer oder Vermittler beteiligt ist; diese Personen haften als Bürge und Zahler, soweit sie nicht selbst zahlungspflichtig sind. Auf den Anspruch kann im Voraus nicht verzichtet werden. Der Anspruch kann auch durch Verwertungsgesellschaften geltend gemacht werden; im Übrigen ist der Anspruch unveräußerlich. §23 Abs.1 gilt sinngemäß.
+(3) Als Originale im Sinn des Abs.1 gelten Werkstücke,
+- 1. die vom Urheber selbst geschaffen worden sind,
+- 2. die vom Urheber selbst oder unter seiner Leitung in begrenzter Auflage hergestellt und in der Regel nummeriert sowie vom Urheber signiert oder auf andere geeignete Weise autorisiert worden sind,
+- 3. die sonst als Originale angesehen werden.
+(4) Ein Anspruch auf Folgerechtsvergütung steht nicht zu, wenn der Verkäufer das Werk vor weniger als drei Jahren vom Urheber erworben hat und der Verkaufspreis 10.000EUR nicht übersteigt.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024418","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
 
@@ -336,13 +354,13 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 § 37. Nimmt der Herausgeber oder Verleger einer periodisch erscheinenden Sammlung ein Werk als Beitrag an und wird über die Zeit nichts vereinbart, wann der Beitrag in der Sammlung zu vervielfältigen und zu verbreiten ist, so ist der Herausgeber oder Verleger im Zweifel dazu nicht verpflichtet. Der Urheber kann aber in diesem Falle das Recht des Herausgebers oder Verlegers für erloschen erklären, wenn der Beitrag nicht binnen einem Jahre nach der Ablieferung in der Sammlung erscheint; der Anspruch des Urhebers auf das Entgelt bleibt unberührt. § 29, Absatz 4, gilt entsprechend.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12038396","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 38","id":"NOR40074743","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
 
-VI. Abschnitt
-Sondervorschriften für gewerbsmäßig hergestellte
-Filmwerke.
-Filmhersteller.
+**VI. Abschnitt**
+**Sondervorschriften für gewerbsmäßig hergestellte Filmwerke.**
+**Filmhersteller.**
 § 38. (1) Die Verwertungsrechte an gewerbsmäßig hergestellten Filmwerken stehen mit der im § 39, Absatz 4, enthaltenen Beschränkung dem Inhaber des Unternehmens (Filmhersteller) zu. Die gesetzlichen Vergütungsansprüche des Urhebers stehen dem Filmhersteller und dem Urheber je zur Hälfte zu, soweit sie nicht unverzichtbar sind und der Filmhersteller mit dem Urheber nichts anderes vereinbart hat. Durch diese Vorschrift werden Urheberrechte, die an den bei der Schaffung des Filmwerkes benutzten Werken bestehen, nicht berührt.
+(1a) Gestattet der nach Abs. 1 berechtigte Filmhersteller oder ein Werknutzungsberechtigter gegen Entgelt anderen die Benutzung eines Filmwerks zur gleichzeitigen, vollständigen und unveränderten Weitersendung mit Hilfe von Leitungen, so hat der Urheber Anspruch auf einen Anteil an diesem Entgelt; dieser Anteil beträgt ein Drittel, soweit der Filmhersteller mit dem Urheber nichts anderes vereinbart hat. Gestattet der Filmhersteller oder Werknutzungsberechtigte die Benutzung auch als Inhaber anderer Ausschließungsrechte und wird hiefür ein pauschales Entgelt vereinbart, so steht dem Urheber der Anspruch nach dieser Bestimmung nur an dem Teil des Entgelts zu, der auf die Abgeltung des Werknutzungsrechts am Filmwerk entfällt. Der Urheber kann den Anspruch nach dieser Bestimmung unmittelbar gegenüber demjenigen geltend machen, der zur Zahlung des Entgelts verpflichtet ist, wenn er diesem gegenüber nachweist, dass der Anspruch vom Filmhersteller beziehungsweise Werknutzungsberechtigten anerkannt oder gegen diesen gerichtlich festgestellt ist. Der Anspruch des Urhebers nach dieser Bestimmung kann nur durch Verwertungsgesellschaften geltend gemacht werden.
 (2) Änderungen des Filmwerkes, seines Titels und der Bezeichnung des Filmherstellers dürfen, unbeschadet der Vorschrift des § 39, Absatz 3, ohne Einwilligung des Filmherstellers nur vorgenommen werden, soweit sie nach der auf den Filmhersteller entsprechend anzuwendenden Vorschrift des § 21, Absatz 1, zulässig sind.
 (3) Bis zum Beweis des Gegenteils gilt als Filmhersteller, wer als solcher auf den Vervielfältigungsstücken eines Filmwerkes in der üblichen Weise durch Angabe seines wahren Namens, seiner Firma oder eines von ihm bekanntermaßen gebrauchten Decknamens oder Unternehmenskennzeichens bezeichnet wird. Dasselbe gilt von dem, der bei einer öffentlichen Aufführung oder bei einer Rundfunksendung des Filmwerkes auf die angegebene Art als Filmhersteller bezeichnet wird, sofern nicht die im vorigen Satz aufgestellte Vermutung dafür spricht, daß Filmhersteller ein anderer ist.
 
@@ -455,19 +473,19 @@ Filmhersteller.
 - 4. wenn sie keine eigenständige wirtschaftliche Bedeutung hat.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40041616","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 42","id":"NOR40074744","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
 
-Vervielfältigung zum eigenen und zum privaten Gebrauch
+**Vervielfältigung zum eigenen und zum privaten Gebrauch**
 § 42. (1) Jedermann darf von einem Werk einzelne Vervielfältigungsstücke auf Papier oder einem ähnlichen Träger zum eigenen Gebrauch herstellen.
 (2) Jedermann darf von einem Werk einzelne Vervielfältigungstücke auf anderen als den in Abs. 1 genannten Trägern zum eigenen Gebrauch zu Zwecken der Forschung herstellen, soweit dies zur Verfolgung nicht kommerzieller Zwecke gerechtfertigt ist.
 (3) Jedermann darf von Werken, die im Rahmen der Berichterstattung über Tagesereignisse veröffentlicht werden, einzelne Vervielfältigungsstücke zum eigenen Gebrauch herstellen, sofern es sich nur um eine analoge Nutzung handelt.
 (4) Jede natürliche Person darf von einem Werk einzelne Vervielfältigungsstücke auf anderen als den in Abs. 1 genannten Trägern zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke herstellen.
 (5) Eine Vervielfältigung zum eigenen oder privaten Gebrauch liegt vorbehaltlich der Abs. 6 und 7 nicht vor, wenn sie zu dem Zweck vorgenommen wird, das Werk mit Hilfe des Vervielfältigungsstückes der Öffentlichkeit zugänglich zu machen. Zum eigenen oder privaten Gebrauch hergestellte Vervielfältigungsstücke dürfen nicht dazu verwendet werden, das Werk damit der Öffentlichkeit zugänglich zu machen.
-(6) Schulen und Universitäten dürfen für Zwecke des Unterrichts beziehungsweise der Lehre in dem dadurch gerechtfertigten Umfang Vervielfältigungsstücke in der für eine bestimmte Schulklasse beziehungsweise Lehrveranstaltung erforderlichen Anzahl herstellen (Vervielfältigung zum eigenen Schulgebrauch) und verbreiten, auf anderen als den im Abs. 1 genannten Trägern aber nur zur Verfolgung nicht kommerzieller Zwecke. Die Befugnis zur Vervielfältigung zum eigenen Schulgebrauch gilt nicht für Werke, die ihrer Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmt sind.
+(6) Schulen und Universitäten dürfen für Zwecke des Unterrichts beziehungsweise der Lehre in dem dadurch gerechtfertigten Umfang Vervielfältigungsstücke in der für eine bestimmte Schulklasse beziehungsweise Lehrveranstaltung erforderlichen Anzahl herstellen (Vervielfältigung zum eigenen Schulgebrauch) und verbreiten; dies gilt auch für Musiknoten. Auf anderen als den im Abs. 1 genannten Trägern ist dies aber nur zur Verfolgung nicht kommerzieller Zwecke zulässig. Die Befugnis zur Vervielfältigung zum eigenen Schulgebrauch gilt nicht für Werke, die ihrer Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmt sind.
 (7) Der Öffentlichkeit zugängliche Einrichtungen, die Werkstücke sammeln, dürfen Vervielfältigungsstücke herstellen, auf anderen als den im Abs. 1 genannten Trägern aber nur, wenn sie damit keinen unmittelbaren oder mittelbaren wirtschaftlichen oder kommerziellen Zweck verfolgen (Vervielfältigung zum eigenen Gebrauch von Sammlungen), und zwar
 - 1. von eigenen Werkstücken jeweils ein Vervielfältigungsstück; ein solches Vervielfältigungsstück darf statt des vervielfältigten Werkstücks unter denselben Voraussetzungen wie dieses ausgestellt (§ 16 Abs. 2), verliehen (§ 16a) und nach § 56b benützt werden;
 - 2. von veröffentlichten, aber nicht erschienenen oder vergriffenen Werken einzelne Vervielfältigungsstücke; solange das Werk nicht erschienen beziehungsweise vergriffen ist, dürfen solche Vervielfältigungsstücke ausgestellt (§ 16 Abs. 2), nach § 16a verliehen und nach § 56b benützt werden.
-(8) Die folgenden Vervielfältigungen sind jedoch stets nur mit Einwilligung des Berechtigten zulässig:
+(8) Die folgenden Vervielfältigungen sind – unbeschadet des Abs. 6 – jedoch stets nur mit Einwilligung des Berechtigten zulässig:
 - 1. die Vervielfältigung ganzer Bücher, ganzer Zeitschriften oder von Musiknoten; dies gilt auch dann, wenn als Vervielfältigungsvorlage nicht das Buch, die Zeitschrift oder die Musiknoten selbst, sondern eine gleichviel in welchem Verfahren hergestellte Vervielfältigung des Buches, der Zeitschrift oder der Musiknoten verwendet wird; jedoch ist auch in diesen Fällen die Vervielfältigung durch Abschreiben, die Vervielfältigung nicht erschienener oder vergriffener Werke sowie die Vervielfältigung unter den Voraussetzungen des Abs. 7 Z 1 zulässig;
 - 2. die Ausführung eines Werkes der Baukunst nach einem Plan oder Entwurf oder der Nachbau eines solchen Werkes.
 
@@ -480,14 +498,14 @@ Vervielfältigung zum eigenen und zum privaten Gebrauch
 - 3. wenn es sich um eine Vervielfältigung nach § 42 Abs. 3 handelt.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40041618","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 42b","id":"NOR40074745","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
 
 § 42b. (1) Ist von einem Werk, das durch Rundfunk gesendet, der Öffentlichkeit zur Verfügung gestellt oder auf einem zu Handelszwecken hergestellten Bild- oder Schallträger festgehalten worden ist, seiner Art nach zu erwarten, dass es durch Festhalten auf einem Bild- oder Schallträger nach § 42 Abs. 2 bis 7 zum eigenen oder privaten Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Leerkassettenvergütung), wenn Trägermaterial im Inland gewerbsmäßig entgeltlich in den Verkehr kommt; als Trägermaterial gelten unbespielte Bild- oder Schallträger, die für solche Vervielfältigungen geeignet sind, oder andere Bild- oder Schallträger, die hiefür bestimmt sind.
 (2) Ist von einem Werk seiner Art nach zu erwarten, daß es mit Hilfe reprographischer oder ähnlicher Verfahren zum eigenen Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Reprographievergütung),
 - 1. wenn ein Gerät, das seiner Art nach zur Vornahme solcher Vervielfältigungen bestimmt ist (Vervielfältigungsgerät), im Inland gewerbsmäßig entgeltlich in den Verkehr kommt (Gerätevergütung) und
 - 2. wenn ein Vervielfältigungsgerät in Schulen, Hochschulen, Einrichtungen der Berufsbildung oder der sonstigen Aus- und Weiterbildung, Forschungseinrichtungen, öffentlichen Bibliotheken oder in Einrichtungen betrieben wird, die Vervielfältigungsgeräte entgeltlich bereithalten (Betreibervergütung).
 (3) Folgende Personen haben die Vergütung zu leisten:
-- 1. die Leerkassetten- beziehungsweise Gerätevergütung derjenige, der das Trägermaterial beziehungsweise das Vervielfältigungsgerät im Inland als erster gewerbsmäßig entgeltlich in den Verkehr bringt; wer das Trägermaterial beziehungsweise das Vervielfältigungsgerät im Inland gewerbsmäßig entgeltlich, jedoch nicht als erster in den Verkehr bringt oder feilhält, haftet wie ein Bürge und Zahler; von der Haftung für die Leerkassettenvergütung ist jedoch ausgenommen, wer im Halbjahr Schallträger mit nicht mehr als 5 000 Stunden Spieldauer und Bildträger mit nicht mehr als 10 000 Stunden Spieldauer bezieht;
+- 1. die Leerkassetten- beziehungsweise Gerätevergütung derjenige, der das Trägermaterial beziehungsweise das Vervielfältigungsgerät von einer im In- oder im Ausland gelegenen Stelle aus als erster gewerbsmäßig entgeltlich in den Verkehr bringt; wer das Trägermaterial beziehungsweise das Vervielfältigungsgerät im Inland gewerbsmäßig entgeltlich, jedoch nicht als erster in den Verkehr bringt oder feil hält, haftet wie ein Bürge und Zahler; von der Haftung für die Leerkassettenvergütung ist jedoch ausgenommen, wer im Halbjahr Schallträger mit nicht mehr als 5.000 Stunden Spieldauer und Bildträger mit nicht mehr als 10.000 Stunden Spieldauer bezieht; hat der Beklagte im Inland keinen allgemeinen Gerichtsstand, so sind die Gerichte, in deren Sprengel der erste Wiener Gemeindebezirk liegt, zuständig;
 - 2. die Betreibervergütung der Betreiber des Vervielfältigungsgeräts.
 (4) Bei der Bemessung der Vergütung ist insbesondere auf die folgenden Umstände Bedacht zu nehmen:
 - 1. bei der Leerkassettenvergütung auf die Spieldauer;
@@ -702,13 +720,13 @@ Vervielfältigung zum eigenen und zum privaten Gebrauch
 § 59c. Die in § 45 Abs. 1 und 2, in § 51 Abs. 1 und in § 54 Abs. 1 Z 3 bezeichneten Werknutzungen sind auch zur Verfolgung kommerzieller Zwecke zulässig, wenn der Nutzer die hiefür erforderlichen Rechte von der zuständigen Verwertungsgesellschaft (§ 3 VerwGesG, BGBl. Nr. 112/1936) erworben hat. Mit Beziehung auf diese Bewilligung haben auch die Urheber, die mit der Verwertungsgesellschaft keinen Wahrnehmungsvertrag geschlossen haben und deren Rechte auch nicht auf Grund eines Gegenseitigkeitsvertrags mit einer ausländischen Verwertungsgesellschaft wahrgenommen werden, dieselben Rechte und Pflichten wie die Bezugsberechtigten der Verwertungsgesellschaft.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12024463","since":"1972-12-31","amended_by":"BGBl. Nr. 492/1972"} -->
+<!-- {"label":"§ 60","id":"NOR40074748","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
 
-VIII. Abschnitt.
+**VIII. Abschnitt.**
 Dauer des Urheberrechtes.
-Werke der Literatur, der Tonkunst
-und der bildenden Künste.
-§ 60. Das Urheberrecht an Werken der Literatur, der Tonkunst und der bildenden Künste, deren Urheber (§ 10 Abs. 1) auf eine Art bezeichnet worden ist, die nach § 12 die Vermutung der Urheberschaft begründet, endet siebzig Jahre nach dem Tode des Urhebers (§ 10 Abs. 1), bei einem von mehreren Urhebern gemeinsam geschaffenen Werke (§ 11) endet das Urheberrecht siebzig Jahre nach dem Tode des letztlebenden Miturhebers (§ 10 Abs. 1).
+**Werke der Literatur, der Tonkunst und der bildenden Künste.**
+§60. (1) Das Urheberrecht an Werken der Literatur, der Tonkunst und der bildenden Künste, deren Urheber (§10 Abs.1) auf eine Art bezeichnet worden ist, die nach §12 die Vermutung der Urheberschaft begründet, endet siebzig Jahre nach dem Tode des Urhebers (§10 Abs.1), bei einem von mehreren Urhebern gemeinsam geschaffenen Werke (§11) endet das Urheberrecht siebzig Jahre nach dem Tode des letztlebenden Miturhebers (§10 Abs.1).
+(2) Abweichend von Abs.1 endet das Folgerecht nach §16b mit dem Tod des Urhebers, bei einem von mehreren Urhebern geschaffenen Werk jedoch mit dem Tod des letztlebenden Miturhebers.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12038412","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
@@ -790,10 +808,10 @@ und der bildenden Künste.
 (3) Die Abs. 1, 1a und 2 gelten für diejenigen Personen, die bloß im Chor oder Orchester oder auf ähnliche Art mitwirken, mit der Maßgabe, dass anstelle des Namens des Verwertungsberechtigten der Name des Chores oder Orchesters anzugeben ist und dass diese Rechte gemeinsam mit den Verwertungsrechten erlöschen; § 66 Abs. 2 bis 4 gilt sinngemäß.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40041636","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 69","id":"NOR40074749","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
 
-Ausnahmen.
-§ 69. (1) Zur Vervielfältigung und Verbreitung gewerbsmäßig hergestellter Filmwerke und anderer kinematographischer Erzeugnisse bedarf es der sonst nach § 66 Abs. 1 erforderlichen Einwilligung der Personen nicht, die an den zum Zweck der Herstellung des Filmwerkes oder des kinematographischen Erzeugnisses vorgenommenen Vorträgen oder Aufführungen in Kenntnis dieses Zweckes mitgewirkt haben.
+**Ausnahmen.**
+§ 69. (1) Die Verwertungsrechte der in § 66 Abs. 1 genannten Personen, die an den zum Zweck der Herstellung eines gewerbsmäßig hergestellten Filmwerks oder anderen kinematographischen Erzeugnisses vorgenommenen Vorträgen oder Aufführungen in Kenntnis dieses Zwecks mitgewirkt haben, stehen dem Inhaber des Unternehmens (Filmhersteller beziehungsweise Hersteller) zu. Die gesetzlichen Vergütungsansprüche dieser Personen stehen ihnen und dem Filmhersteller beziehungsweise Hersteller je zur Hälfte zu, soweit sie nicht unverzichtbar sind und der Filmhersteller beziehungsweise Hersteller mit diesen Personen nichts anderes vereinbart hat.
 (2) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person durch Rundfunk gesendete Vorträge oder Aufführungen sowie die mit Hilfe eines Bild- oder Schallträgers bewirkte Wiedergabe eines Vortrages oder einer Aufführung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a, § 42b Abs. 1 und 3 bis 6 gelten entsprechend.
 (3) § 56 Abs. 1 und 3 und § 56a gelten entsprechend.
 
@@ -1028,12 +1046,13 @@ Unterlassungsanspruch.
 (3) Die Abs. 1 und 2 gelten sinngemäß auch für denjenigen, der nach § 42b Abs. 3 Z 1 von der Haftung ausgenommen ist.
 
 ## § 87b
-<!-- {"label":"§ 87b","id":"NOR40041651","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 87b","id":"NOR40074750","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
 
 Anspruch auf Auskunft
 § 87b. (1) Wer im Inland Werkstücke verbreitet, an denen das Verbreitungsrecht durch In-Verkehr-Bringen in einem Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des Europäischen Wirtschaftsraums erloschen ist (§ 16 Abs. 3), hat dem Berechtigten auf Verlangen richtig und vollständig Auskunft über Hersteller, Inhalt, Herkunftsland und Menge der verbreiteten Werkstücke zu geben. Anspruch auf Auskunft hat, wem das Recht, die Werkstücke im Inland zu verbreiten, im Zeitpunkt des Erlöschens zugestanden ist.
 (2) Wer im geschäftlichen Verkehr durch die Herstellung oder Verbreitung von Vervielfältigungsstücken unbefugt ein Werk der Literatur oder Kunst oder einen sonstigen Schutzgegenstand auf eine nach diesem Bundesgesetz dem Rechteinhaber vorbehaltene Verwertungsart benutzt, hat dem Verletzten über die Identität Dritter (Name und Anschrift), die an der Herstellung oder am Vertrieb der Vervielfältigungsstücke beteiligt waren, und über ihre Vertriebswege Auskunft zu geben, sofern dies nicht unverhältnismäßig im Vergleich zur Schwere der Verletzung wäre.
 (3) Vermittler im Sinne des § 81 Abs. 1a haben dem Verletzten Auskunft über die Identität des Verletzers (Name und Anschrift) zu geben.
+(4) Vertreter des Kunstmarkts, die an einer dem Folgerecht unterliegenden Veräußerung im Sinn des § 16b Abs. 2 beteiligt waren, haben dem Berechtigten auf Verlangen richtig und vollständig alle Auskünfte zu geben, die für die Sicherung der Zahlung aus dieser Veräußerung erforderlich sein können. Der Anspruch erlischt, wenn die Auskünfte nicht in einem Zeitraum von drei Jahren nach der Weiterveräußerung verlangt werden.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12024496","since":"1936-07-01"} -->
@@ -1300,12 +1319,12 @@ Anspruch auf Auskunft
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40041659","since":"2003-07-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40074751","since":"2006-01-01"} -->
 
 **Artikel II**
 **Beziehung zum Gemeinschaftsrecht**
-**(Anm.: aus BGBl. I Nr. 32/2003, zu den §§ 12, 15, 16, 18, 18a, 24, 40h, 41, 41a, 42, 42a, 42b, 42c, 42d, 43, 44, 45, 46, 47, 51, 52, 54, 56a, 56c, 57, 59c, 68, 69, 71a, 72, 74, 76, 76a, 76d, 81, 82, 86, 87, 87a, 87b, 90a, 90b, 90c, 90d, 91, 92 und 93, BGBl. Nr. 111/1936)**
-Mit diesem Bundesgesetz wird das Urheberrechtsgesetz an die Richtlinie 2001/29/EG des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Aspekte des Urheberrechts und der verwandten Schutzrechte in der Informationsgesellschaft, ABl. Nr. L 167 vom 22. Juni 2001, S 10, angepasst.
+**(Anm.: aus BGBl. I Nr. 22/2006, zu den §§ 16b, 60 und 87b, BGBl. Nr. 111/1936)**
+Mit Art. I Z 1, 7 und 9 wird das Urheberrechtsgesetz an die Richtlinie 2001/84/EG des Europäischen Parlaments und des Rates über das Folgerecht des Urhebers des Originals eines Kunstwerks, ABl. Nr. L 272 vom 13. 10. 2001, Seite 32, angepasst.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160192","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
@@ -1316,9 +1335,12 @@ Mit diesem Bundesgesetz wird das Urheberrechtsgesetz an die Richtlinie 2001/29/E
 (3) Hat der Urheber (§ 10 Abs. 2 Urheberrechtsgesetz) vor dem Inkrafttreten dieses Bundesgesetzes ein Werknutzungsrecht begründet oder eine Werknutzungsbewilligung erteilt, so erstreckt sich diese Verfügung im Zweifel nicht auf den Zeitraum der durch Abs. 1 bewirkten Verlängerung der Schutzfristen; wer jedoch ein Werknutzungsrecht oder eine Werknutzungsbewilligung gegen Entgelt erworben hat, bleibt gegen Bezahlung einer angemessenen Vergütung zur Werknutzung auch während dieser Verlängerung berechtigt. Dies gilt entsprechend für Verfügungen über die geschützten Rechte an den im Abs. 1 lit. b bis d genannten Vorträgen und Aufführungen, Lichtbildern und Schallträgern.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40041660","since":"2003-07-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40074752","since":"2006-01-01"} -->
 
 **Artikel IV**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. I Nr. 32/2003, zu den §§ 12, 15, 16, 18, 18a, 24, 40h, 41, 41a, 42, 42a, 42b, 42c, 42d, 43, 44, 45, 46, 47, 51, 52, 54, 56a, 56c, 57, 59c, 68, 69, 71a, 72, 74, 76, 76a, 76d, 81, 82, 86, 87, 87a, 87b, 90a, 90b, 90c, 90d, 91, 92 und 93, BGBl. Nr. 111/1936)**
-Die Gesetzmäßigkeit von Vervielfältigungsstücken eines Werks, der Aufzeichnung eines Vortrags oder einer Aufführung, eines Lichtbildes, eines Schallträgers oder der Aufzeichnung einer Rundfunksendung, die vor dem In-Kraft-Treten dieses Gesetzes hergestellt worden sind, ist nach der bisher geltenden Rechtslage zu beurteilen. Soweit die Verbreitung von Vervielfältigungsstücken nach der bisher geltenden Rechtslage zulässig ist, dürfen sie auch weiterhin frei verbreitet werden.
+**(Anm.: aus BGBl. I Nr. 22/2006, zu den §§ 16b, 38 und 69, BGBl. Nr. 111/1936)**
+(1) § 16b UrhG in der Fassung dieses Bundesgesetzes gilt auch für Werke, die vor dem In-Kraft-Treten dieses Bundesgesetzes geschaffen worden sind.
+(2) § 38 Abs. 1a in der Fassung dieses Bundesgesetzes gilt für gewerbsmäßig hergestellte Filmwerke und § 69 Abs. 1 in der Fassung dieses Bundesgesetzes für gewerbsmäßig hergestellte Filmwerke und andere kinematographische Erzeugnisse, mit deren Aufnahme jeweils nach dem 31. 12. 2005 begonnen worden ist.
+(3) § 38 Abs. 1a zweiter bis vierter Satz in der Fassung dieses Bundesgesetzes gilt sinngemäß auch für den Anspruch des Urhebers nach Art. VI Abs. 3 Urheberrechtsgesetz-Novelle 1996, BGBl. Nr. 151/1996.
+(4) § 38 Abs. 1 erster Satz UrhG und § 69 Abs. 1 erster Satz UrhG in der Fassung dieses Bundesgesetzes gelten auch für den Zeitraum der durch die Urheberrechtsgesetznovelle 1972, BGBl. Nr. 492/1972, und die Urheberrechtsgesetz-Novelle 1996, BGBl. Nr. 151/1996, bewirkte Verlängerung der Schutzfrist; dem Urheber und den in § 69 Abs. 1 UrhG genannten Personen steht hiefür kein Vergütungsanspruch im Sinn des Art. II Abs. 3 UrhGNov 1972 beziehungsweise Art. VIII Abs. 3 UrhG-Nov 1996 zu.
