@@ -692,18 +692,24 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Anstelle schriftlicher Ausfertigungen gerichtlicher Erledigungen sowie anstelle von Gleichschriften und Rubriken von Eingaben, die elektronisch angebracht worden sind, kann das Gericht die darin enthaltenen Daten an Einschreiter, die Eingaben elektronisch anbringen (Abs.1), auch elektronisch übermitteln.
 
 ## § 89b
-<!-- {"label":"§ 89b","id":"NOR40007672","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 89b","id":"NOR40072333","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 89b. (1) Der Bundesminister für Justiz hat nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch
 - 1. die Eingaben zu bestimmen, die elektronisch angebracht werden dürfen,
 - 2. die gerichtlichen Erledigungen zu bestimmen, deren Inhalt anstatt in der Form schriftlicher Ausfertigungen elektronisch übermittelt werden darf.
-(2) Die nähere Vorgangsweise bei diesen elektronischen Übermittlungen ist durch Verordnung des Bundesministers für Justiz zu regeln. In der Regelung kann vorgeschrieben werden, daß sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
+(2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR12012875","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89c","id":"NOR40072334","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 89c. (1) Für elektronische Eingaben gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen weder einer Unterschrift, noch der Gleichschriften und Rubriken. Soweit Gleichschriften und Rubriken einer Eingabe benötigt werden, hat das Gericht Ausdrucke herzustellen. Beilagen der elektronischen Eingabe, die nicht im Original vorgelegt werden müssen, dürfen elektronisch übermittelt werden, wenn die technischen Voraussetzungen dafür bei Gericht gegeben sind; in den anderen Fällen sind die sonstigen Bestimmungen über Beilagen anzuwenden.
-(2) Für elektronisch übermittelte gerichtliche Erledigungen gelten die Bestimmungen über den Inhalt schriftlicher Ausfertigungen gerichtlicher Erledigungen; sie bedürfen weder einer Unterschrift noch einer Beglaubigung. Der Name des Richters oder Rechtspflegers, der die Entscheidung getroffen hat, ist anzuführen.
+§ 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB; § 4 Abs. 2 SigG ist insoweit nicht anzuwenden.
+(2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
+- 1. sind die Eingaben mit einer geeigneten elektronischen Signatur zu unterschreiben;
+- 2. kann auch ein anderes sicheres Verfahren, das die Authentizität und die Integrität des übermittelten elektronischen Dokuments sicherstellt, angewandt werden;
+- 3. sind Beilagen zu elektronischen Eingaben in Form von elektronischen Urkunden (Urschriften oder elektronischen Abschriften von Papierurkunden) anzuschließen.
+(3) Für elektronisch übermittelte gerichtliche Erledigungen gelten die Bestimmungen über den Inhalt schriftlicher Ausfertigungen gerichtlicher Erledigungen. In der Ausfertigung ist zwingend der Name des Entscheidungsorgans anzuführen. Die Ausfertigungen gerichtlicher Erledigungen sind mit der elektronischen Signatur der Justiz zu versehen, soweit dies in der Verordnung nach § 89b Abs. 2 vorgesehen ist. Die elektronische Signatur der Justiz ist eine Signatur, die den Erfordernissen des § 2 Z 3 lit. a bis d SigG entspricht. Soweit die Rückführung der Ansicht des gesamten Dokuments in eine Form, die die Signaturprüfung zulässt, möglich ist, gelten für die Prüfbarkeit der elektronischen Signatur der Justiz und die Rückführbarkeit von Ausdrucken § 19 Abs. 3 und § 20 E-GovG. Im Übrigen sind die Bestimmungen des SigG anzuwenden.
+(4) Der Bundesminister für Justiz hat die notwendigen Zertifizierungsdienste für die elektronische Signatur der Justiz sowie die sicheren elektronischen Signaturen der zur Überbeglaubigung berechtigten Organe sicherzustellen. Jede Verwendung der elektronischen Signatur der Justiz ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
+(5) (Anm.: Tritt mit 1.7.2007 in Kraft.)
 
 ## § 89d
 <!-- {"label":"§ 89d","id":"NOR12016061","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
@@ -796,6 +802,43 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Verwendung technischer Einrichtungen zur Wort- und Bildübertragung
 bei der Beweisaufnahme
 § 91a. Das Gericht kann in zivilgerichtlichen Verfahren nach Maßgabe der technischen Möglichkeiten und unter Berücksichtigung der Verfahrensökonomie statt der Einvernahme durch einen ersuchten Richter eine unmittelbare Beweisaufnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen.
+
+## § 91b
+<!-- {"label":"§ 91b","id":"NOR40072336","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+
+Archive
+Beglaubigungsarchiv der Justiz
+§ 91b. (1) Der Bundesminister für Justiz hat ein Archiv zur Speicherung von Urkunden, die Gegenstand einer Beglaubigung oder Überbeglaubigung nach §§ 187 bis 189 AußStrG waren, einzurichten (Beglaubigungsarchiv der Justiz). Stimmt die Partei der Aufnahme der beglaubigten Urkunde in das Beglaubigungsarchiv der Justiz nicht zu, so hat diese zu unterbleiben. Die Gebührenpflicht bleibt davon jedoch unberührt.
+(2) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+(3) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+(4) Für das Beglaubigungsarchiv der Justiz ist die erforderliche, dem jeweiligen Stand der Technik entsprechende Datensicherheit zu gewährleisten. Die Heranziehung Dritter zu Dienstleistungen im Datenverkehr ist zulässig, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist. Wird zur Gewährleistung der dem jeweiligen Stand der Technik entsprechenden Datensicherheit ein Nachsignieren oder eine Konvertierung der im Beglaubigungsarchiv der Justiz gespeicherten Urkunden erforderlich, so kann dies für alle Urkunden gemeinsam technisch in einem Vorgang erfolgen. Für den Fall einer Konvertierung sind die ursprünglichen Daten jedenfalls aufzubewahren.
+(5) Der Bundesminister für Justiz wird ermächtigt, im Rahmen des elektronischen Rechtsverkehrs nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung mit Verordnung nähere Regelungen festzulegen für
+- 1. die Einrichtung und Führung des Beglaubigungsarchivs der Justiz,
+- 2. die von den Urkundenarchiven nach § 91c zu erfüllenden technischen Bedingungen einschließlich der zu verwendenden Signaturen,
+- 3. die Gewährleistung der dem Stand der Technik entsprechenden Datensicherheit für ein Langzeitarchiv und der Konvertierung von Urkunden einschließlich der Aufbewahrung und Sicherstellung der Lesbarkeit der von der Konvertierung betroffenen Urkunden,
+- 4. die Modalitäten für den - nach Maßgabe der technischen und personellen Möglichkeiten zu gewährleistenden - Zugang zur Urkunde (einschließlich der Bereitstellung einer vom Archiv signierten verkehrsfähigen Version der Urkunde) sowie für die Einstellung der Urkunde durch das Organ,
+- 5. die Modalitäten für den elektronischen Zugang der Gerichte zu den gespeicherten Urkunden, soweit das Gesetz einen solchen erlaubt,
+- 6. die Aufbewahrungsdauer für die eingestellten Urkunden und die über die Einstellung verfügbaren Protokolle.
+(6) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+(7) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+(8) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+
+## § 91c
+<!-- {"label":"§ 91c","id":"NOR40072338","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+
+Urkundenarchive von Körperschaften öffentlichen Rechts
+§ 91c. (1) Die Körperschaften öffentlichen Rechts werden ermächtigt, im eigenen Wirkungsbereich Archive zur Speicherung von Urkunden (Urkundenarchive) einzurichten, die für den elektronischen Urkundenverkehr mit den Gerichten bestimmt sind. Urkunden- und Protokolldaten sind in die Urkundenarchive nur auf Grund gesetzlicher Anordnung oder Ermächtigung einzustellen. Die Urkundenarchive haben den Anforderungen der Verordnung nach § 91b Abs. 5 Z 2 bis 5 zu entsprechen.
+(2) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+(3) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+(4) Die Rechtsträger haben in einer Verordnung die näheren Vorschriften über die Führung der Urkundenarchive (Richtlinien) zu erlassen, die insbesondere die Gestaltung und die Form der Eintragungen und deren Protokollierung, die Gestaltung und die Form der Abfragen und der zu erteilenden Auskünfte, ferner die Modalitäten des elektronischen Zugangs und der Einsichtnahme einschließlich der Erteilung und zeitlichen Ausgestaltung der Einsichtsberechtigungen der Parteien und der von diesen ermächtigten Personen sowie Zeiträume und Verfahren, nach denen eine neue elektronische Signatur angebracht werden sollte (Nachsignieren), und die Höhe und die Art der Entrichtung der dafür notwendigen Gebühren regeln.
+
+## § 91d
+<!-- {"label":"§ 91d","id":"NOR40072340","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+
+**Führung der Archive**
+§ 91d. (1) Der Bundesminister für Justiz führt das Justizarchiv, das das Beglaubigungsarchiv der Justiz sowie die Urkundensammlungen des Grundbuchs und des Firmenbuchs umfasst (Urkundenarchiv der Justiz) und ferner der Speicherung des Inhalts von Akten dient (§ 80 Abs. 2). § 89f ist sinngemäß anzuwenden.
+(2) Die Führung des Justizarchivs und der Archive nach § 91c erfolgt in Vollziehung der Gesetze. Jene Personen, die zur Einstellung von Urkunden in die Urkundenarchive berechtigt sind, handeln als Organe des zur Führung des jeweiligen Urkundenarchivs berufenen Rechtsträgers. Jede Einstellung von Urkunden und Verwendung von Daten ist automationsunterstützt in einem Protokoll, das den Namen des Organs ausweist, festzuhalten. Für den Inhalt der Urkunde oder die Berechtigung der Partei ist der Rechtsträger nicht verantwortlich.
+(3) Zur Einrichtung und Führung der Datenbanken der Archive dürfen Dienstleister in Anspruch genommen werden, wenn diese ausreichende Gewähr für eine rechtmäßige und sichere Datenverwendung bieten. § 10 Abs. 1 DSG 2000 gilt sinngemäß.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12014802","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
