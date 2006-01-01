@@ -384,10 +384,18 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 - 3. Zur Hauptverhandlung wird der Privatbeteiligte mit dem Beisatze geladen, daß im Falle seines Nichterscheinens die Verhandlung dennoch vor sich gehen werde und daß seine Anträge aus den Akten vorgelesen werden würden. Er kann an den Angeklagten, an Zeugen und Sachverständige Fragen stellen oder, um andere Bemerkungen zu machen, schon während der Verhandlung das Wort erhalten. Am Schlusse der Verhandlung erhält er unmittelbar, nachdem der Staatsanwalt seinen Schlußantrag gestellt und begründet hat, das Wort, um seine Ansprüche auszuführen und zu begründen und die Anträge zu stellen, über die er im Haupterkenntnisse mitentschieden haben will.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR12030344","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 47a","id":"NOR40069517","since":"2006-01-01"} -->
 
-§ 47a. (1) Alle im Strafverfahren tätigen Behörden sind verpflichtet, den Verletzten über seine Rechte im Strafverfahren zu belehren, soweit dies den Umständen nach erforderlich erscheint.
-(2) Alle im Strafverfahren tätigen Behörden haben bei ihren Amtshandlungen wie auch bei der Auskunftserteilung gegenüber Dritten die berechtigten Interessen der durch eine strafbare Handlung verletzten Personen an der Wahrung ihres höchstpersönlichen Lebensbereiches zu beachten. Dies gilt besonders für die Weitergabe von Lichtbildern und die Mitteilung von Angaben zur Person, die zu einem Bekanntwerden ihrer Identität in einem größeren Personenkreis führen können, ohne daß dies durch Zwecke der Strafrechtspflege geboten ist.
+§ 47a. (1) Alle im Strafverfahren tätigen Behörden sind verpflichtet,
+- 1. auf die Rechte und Interessen der durch eine strafbare Handlung verletzten Person angemessen Bedacht zu nehmen und sie über ihre Rechte im Strafverfahren sowie über die Möglichkeit zu belehren, Entschädigungs- oder Hilfeleistungen zu erhalten, soweit dies den Umständen nach erforderlich erscheint,
+- 2. die in § 49a Abs. 1 genannten Personen spätestens vor ihrer ersten Befragung über die Voraussetzungen der Prozessbegleitung und in Betracht kommende Einrichtungen zu informieren,
+- 3. die durch eine strafbare Handlung verletzten Personen während des Verfahrens mit Achtung ihrer persönlichen Würde zu behandeln und bei ihren Amtshandlungen wie auch bei der Auskunftserteilung gegenüber Dritten deren berechtigte Interessen an der Wahrung ihres höchstpersönlichen Lebensbereiches zu beachten. Dies gilt besonders für die Weitergabe von Lichtbildern und die Mitteilung von Angaben zur Person, die zu einem Bekanntwerden ihrer Identität in einem größeren Personenkreis führen können, ohne dass dies durch Zwecke der Strafrechtspflege geboten ist.
+(2) Personen, die durch eine strafbare Handlung in ihrer sexuellen Integrität verletzt worden sein könnten, sind überdies über die folgenden, ihnen zustehenden Rechte zu informieren:
+- 1. die Beantwortung von Fragen nach Umständen aus ihrem höchstpersönlichen Lebensbereich oder nach Einzelheiten der strafbaren Handlung, deren Schilderung sie für unzumutbar halten, zu verweigern (§ 153 Abs. 2),
+- 2. zu verlangen, im Vorverfahren und in der Hauptverhandlung auf schonende Weise vernommen zu werden (§§ 162a, 250 Abs. 3),
+- 3. zu verlangen, die Öffentlichkeit der Hauptverhandlung auszuschließen (§ 229 Abs. 2).
+(3) Von jedem Rücktritt von der Verfolgung oder der Einstellung des Verfahrens sowie der Abbrechung des Verfahrens gegen einen bekannten Täter und dessen Fortsetzung ist die verletzte Person zu verständigen. § 83a zweiter Satz gilt sinngemäß.
+(4) Der durch eine strafbare Handlung verletzten Person ist nach Maßgabe der Voraussetzungen des § 38a Abs. 1 Übersetzungshilfe zu leisten, soweit dies zur Wahrung ihrer Rechte im Strafverfahren, insbesondere des Rechts, sich dem Verfahren wegen ihrer privatrechtlichen Ansprüche anzuschließen, erforderlich ist.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12040841","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
@@ -414,10 +422,17 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 526/1993)
 (3) In den Fällen des § 48 Z 2 und 3 darf die Entlassung des verhafteten Beschuldigten (Angeklagten) wegen der dem Privatbeteiligten zustehenden Rechte nicht aufgehalten werden.
 
-## § 50
-<!-- {"label":"§ 50","id":"NOR12039095","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR40069518","since":"2006-01-01"} -->
 
-§ 50. (1) Der Privatankläger, der Privatbeteiligte, Personen, die für Geldstrafen, Geldbußen oder für die Kosten des Strafverfahrens haften oder die, ohne selbst beschuldigt oder angeklagt zu sein, von der Abschöpfung der Bereicherung, vom Verfall oder von der Einziehung einer Sache bedroht sind, sowie die gesetzlichen Vertreter dieser Personen können ihre Sache selbst führen; sie können sich auch eines in der Verteidigerliste eingetragenen Rechtsbeistandes oder eines anderen Bevollmächtigten bedienen.
+§ 49a. (1) Personen, die durch die dem Beschuldigten zur Last gelegte, vorsätzlich begangene Tat Gewalt oder gefährlicher Drohung ausgesetzt oder in ihrer sexuellen Integrität beeinträchtigt worden sein könnten, sowie der Ehegatte, der Lebensgefährte, Verwandte in gerader Linie, der Bruder oder die Schwester einer Person, deren Tod durch eine Straftat herbeigeführt worden sein könnte, oder andere Angehörige, die Zeugen der Tat waren, haben Anspruch auf psychosoziale und juristische Prozessbegleitung, soweit dies zur Wahrung ihrer Rechte und im Hinblick auf ihre persönliche Betroffenheit erforderlich ist. Sie sind überdies berechtigt, in die Akten in sinngemäßer Anwendung des § 47 Abs. 2 Z 2 Einsicht zu nehmen.
+(2) Psychosoziale Prozessbegleitung umfasst die Vorbereitung der Betroffenen auf das Verfahren und die mit ihm verbundenen emotionalen Belastungen sowie die Begleitung zu Vernehmungen im Vor- und Hauptverfahren, juristische Prozessbegleitung, die rechtliche Beratung und Vertretung durch einen Rechtsanwalt.
+(3) Die Bundesministerin für Justiz ist ermächtigt, bewährte geeignete Einrichtungen vertraglich mit der Gewährung von Prozessbegleitung im Sinne der vorstehenden Absätze zu beauftragen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40069519","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
+
+§ 50. (1) Der Privatankläger, der Privatbeteiligte, Personen, die für Geldstrafen, Geldbußen oder für die Kosten des Strafverfahrens haften oder die, ohne selbst beschuldigt oder angeklagt zu sein, von der Abschöpfung der Bereicherung, vom Verfall oder von der Einziehung einer Sache bedroht sind, sowie die gesetzlichen Vertreter dieser Personen können ihre Sache selbst führen; sie können sich auch eines in der Verteidigerliste eingetragenen Rechtsbeistandes, einer nach § 25 Abs. 3 SPG anerkannten Opferschutzeinrichtung oder eines anderen Bevollmächtigten bedienen.
 (2) Wenn es dem Gericht angemessen scheint, kann es dem vom Gerichtsort abwesenden Privatankläger, Privatbeteiligten, Haftungspflichtigen und dem vom Verfall oder von der Einziehung Bedrohten auftragen, einen an diesem Orte wohnenden Bevollmächtigten zu bestellen, und anweisen, sich eines in der Verteidigerliste eingetragenen Rechtsbeistandes zu bedienen.
 (3) Für die Bevollmächtigung und die Vertretung eines in der Verteidigerliste eingetragenen Rechtsbeistandes gelten die §§ 44 Abs. 1 und 45b Abs. 1.
 
@@ -1062,7 +1077,7 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Der Arzt, der den Verstorbenen in der dessen Tod allenfalls vorhergegangenen Krankheit behandelt hat, ist, wenn es zur Aufklärung des Sachverhaltes beitragen und ohne Verzögerung geschehen kann, zur Gegenwart bei der Leichenbeschau aufzufordern.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12030428","since":"1975-12-31"} -->
+<!-- {"label":"§ 129","id":"NOR40069520","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
 
 § 129. (1) Das Gutachten hat sich darüber auszusprechen, was im vorliegenden Falle die den eingetretenen Tod zunächst bewirkende Ursache gewesen und wodurch sie erzeugt worden ist.
 (2) Werden Verletzungen wahrgenommen, so ist insbesondere zu erörtern:
@@ -1074,6 +1089,7 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
   - d) wegen zufällig hinzugekommener, jedoch durch sie veranlaßter oder aus ihr entstandener Zwischenursachen den Tod herbeigeführt habe, und ob endlich
   - e) der Tod durch rechtzeitige und zweckmäßige Hilfe hätte abgewendet werden können.
 (3) Insofern sich das Gutachten nicht über alle für die Entscheidung erheblichen Umstände verbreitet, sind hierüber vom Untersuchungsrichter besondere Fragen an die Sachverständigen zu stellen.
+(4) Wird für die Beurteilung einer Körperverletzung oder Gesundheitsschädigung ein Sachverständiger bestellt, so ist ihm auch die Feststellung der Schmerzperioden aufzutragen.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12030429","since":"1975-12-31"} -->
@@ -1508,10 +1524,10 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 § 161. Die Mitglieder der Bundespolizei sind, wenn sie als Zeugen zu vernehmen sind, immer wie Personen aus dem Zivilstande zu behandeln. Die Vorladungen an sie sind jedoch nur den selbständigen Kommandanten unmittelbar, den übrigen Mitgliedern dieser Körper aber immer durch ihre Vorgesetzten zuzustellen; diesen obliegt es, das Erscheinen des Vorgeladenen vor dem Gericht anzuordnen.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12036864","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 162","id":"NOR40069521","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
 
 § 162. (1) Jeder Zeuge wird vom Untersuchungsrichter in der Regel ohne Beisein des Anklägers, des Privatbeteiligten, des Beschuldigten, ihrer Vertreter oder anderer Zeugen einzeln vernommen.
-(2) Auf Verlangen des Zeugen ist jedoch einer Person seines Vertrauens die Anwesenheit bei der Vernehmung zu gestatten. Auf dieses Recht ist in der Vorladung hinzuweisen. Als Vertrauensperson kann ausgeschlossen werden, wer der Mitwirkung an der strafbaren Handlung verdächtig oder am Verfahren beteiligt ist oder besorgen läßt, daß seine Anwesenheit den Zeugen bei der Ablegung einer freien und vollständigen Aussage beeinflussen könnte.
+(2) Auf Verlangen des Zeugen ist jedoch einer Person seines Vertrauens die Anwesenheit bei der Vernehmung zu gestatten. Auf dieses Recht und den Anspruch auf psychosoziale und juristische Prozessbegleitung (§ 49a) ist in der Vorladung unter Bekanntgabe geeigneter Opferschutzeinrichtungen hinzuweisen. Als Vertrauensperson kann ausgeschlossen werden, wer der Mitwirkung an der strafbaren Handlung verdächtig oder am Verfahren beteiligt ist oder besorgen läßt, daß seine Anwesenheit den Zeugen bei der Ablegung einer freien und vollständigen Aussage beeinflussen könnte.
 (3) Der Vernehmung eines noch nicht Vierzehnjährigen, eines psychisch Kranken oder geistig Behinderten ist, soweit es in dessen Interesse zweckmäßig ist, jedenfalls eine Person seines Vertrauens beizuziehen.
 
 ## § 162a
@@ -1622,12 +1638,12 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Vom Vollzug des Haftbefehls ist das Gericht, das ihn erlassen hat, sogleich zu verständigen; der Verdächtige ist dem zuständigen Gericht unverzüglich, längstens aber binnen 48 Stunden nach der Festnahme einzuliefern.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12036870","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 177","id":"NOR40069522","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
 
 § 177. (1) Ausnahmsweise kann die vorläufige Verwahrung des eines Verbrechens oder Vergehens Verdächtigen zum Zwecke der Vorführung vor den Untersuchungsrichter auch durch Organe der Sicherheitsbehörden ohne schriftliche Anordnung vorgenommen werden:
 - 1. in den Fällen des § 175 Abs. 1 Z. 1 sowie
 - 2. in den Fällen des § 175 Abs. 1 Z. 2 bis 4 und Abs. 2, wenn die Einholung des richterlichen Befehls wegen Gefahr im Verzug nicht tunlich ist.
-(2) Der Festgenommene ist unverzüglich zur Sache sowie zu den Voraussetzungen der Verwahrungshaft zu vernehmen und, wenn sich dabei ergibt, daß kein Grund zur weiteren Anhaltung vorhanden ist, sogleich freizulassen. Ist jedoch die weitere Anhaltung des Festgenommenen erforderlich, so ist er ohne unnötigen Aufschub, längstens aber binnen 48 Stunden nach der Festnahme dem zuständigen Gericht einzuliefern. In diesem Fall ist rechtzeitig der Staatsanwalt zu verständigen; erklärt dieser, daß er keinen Antrag auf Verhängung der Untersuchungshaft stellen werde, so ist der Festgenommene sogleich freizulassen.
+(2) Der Festgenommene ist unverzüglich zur Sache sowie zu den Voraussetzungen der Verwahrungshaft zu vernehmen und, wenn sich dabei ergibt, daß kein Grund zur weiteren Anhaltung vorhanden ist, sogleich freizulassen. Ist jedoch die weitere Anhaltung des Festgenommenen erforderlich, so ist er ohne unnötigen Aufschub, längstens aber binnen 48 Stunden nach der Festnahme dem zuständigen Gericht einzuliefern. In diesem Fall ist rechtzeitig der Staatsanwalt zu verständigen; erklärt dieser, daß er keinen Antrag auf Verhängung der Untersuchungshaft stellen werde, so ist der Festgenommene sogleich freizulassen; die im § 49a Abs. 1 genannten Personen sind zu verständigen.
 (3) Die Einlieferung des Verdächtigen bei Gericht darf nicht erfolgen, wenn der Zweck der weiteren Anhaltung durch die vorläufige Abnahme der Reisepapiere oder der zur Führung eines Fahrzeuges erforderlichen Papiere (§ 180 Abs. 5 Z 5 und 6) erreicht werden kann. In diesem Fall hat die Sicherheitsbehörde, sofern der Staatsanwalt dem zustimmt, unverzüglich die Papiere abzunehmen und den Verdächtigen freizulassen. Die Papiere sind dem Staatsanwalt mit den Erhebungsergebnissen binnen 48 Stunden nach der Festnahme zu übermitteln. Über die Aufrechterhaltung dieser gelinderen Mittel entscheidet der Untersuchungsrichter mit Beschluß.
 (4) Festnahme und Anhaltung nach Abs. 1 und 2 sind nicht zulässig, soweit sie zur Bedeutung der Sache außer Verhältnis stehen.
 
@@ -1793,6 +1809,11 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (3) Über sechs Monate hinaus darf die Untersuchungshaft nur dann aufrechterhalten werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Untersuchung im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist.
 (4) Muß ein in Vollziehung der vorstehenden Bestimmungen aus der Untersuchungshaft entlassener Beschuldigter zum Zwecke der Durchführung der Hauptverhandlung neuerlich in Haft genommen werden, so darf dies jeweils höchstens für die Dauer von weiteren sechs Wochen geschehen.
 
+## § 195
+<!-- {"label":"§ 195","id":"NOR40069523","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
+
+§ 195. Das Gericht hat die in § 49a Abs. 1 genannten Personen und die Sicherheitsbehörde ihres Aufenthaltsortes von einer Freilassung des Beschuldigten vor Fällung des Urteils erster Instanz, gegebenenfalls unter Angabe der dem Beschuldigten auferlegten gelinderen Mittel, unverzüglich von Amts wegen zu verständigen.
+
 ## § 197
 <!-- {"label":"§ 197","id":"NOR12039107","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
@@ -1898,10 +1919,10 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Der Ankläger hat hierauf binnen vierzehn Tagen seine allfälligen Anträge an den Untersuchungsrichter zu stellen oder eine Anklageschrift neuerlich zu überreichen (§§ 27 und 46).
 
 ## § 211a
-<!-- {"label":"§ 211a","id":"NOR12040863","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 211a","id":"NOR40069524","since":"2006-01-01"} -->
 
-§ 211a. (1) Erachtet der Gerichtshof zweiter Instanz, daß die Voraussetzungen für eine Einstellung des Verfahrens nach dem IXa. Hauptstück vorliegen, so weist er die Anklageschrift an den Untersuchungsrichter mit dem Auftrag zurück, nach den Bestimmungen dieses Hauptstückes vorzugehen.
-(2) Kommt eine Einstellung des Verfahrens nach den §§ 90c Abs. 1, 90d Abs. 5, 90f Abs. 4 oder 90g Abs. 1 in Verbindung mit § 90b nicht zustande oder ist das Verfahren nachträglich einzuleiten oder fortzusetzen (§ 90h), so hat der Ankläger neuerlich die Anklageschrift einzubringen oder sonst die zur Fortführung oder Beendigung des Strafverfahrens notwendigen Anträge zu stellen.
+§ 211a. (1) Erachtet der Gerichtshof, dass die Voraussetzungen für eine Einstellung des Verfahrens gemäß § 90b, anderen auf ihn verweisenden gesetzlichen Bestimmungen oder gemäß § 37 des Suchtmittelgesetzes (SMG), BGBl. I Nr. 112/1997, vorliegen, so weist er die Anklageschrift an den Untersuchungsrichter mit dem Auftrag zurück, nach diesen Bestimmungen vorzugehen.
+(2) Kommt eine Einstellung des Verfahrens nach den in Abs. 1 genannten Bestimmungen nicht zustande oder ist das Verfahren nachträglich einzuleiten oder fortzusetzen (§ 90h; § 38 SMG), so hat der Ankläger neuerlich die Anklageschrift einzubringen oder sonst die zur Fortführung oder Beendigung des Strafverfahrens notwendigen Anträge zu stellen.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR12030515","since":"1975-12-31"} -->
@@ -2430,7 +2451,7 @@ Den Parteien steht es frei, die Feststellung einzelner Punkte im Protokoll zur W
 § 280. Gegen die Urteile der Gerichtshöfe erster Instanz stehen nur die Rechtsmittel der Nichtigkeitsbeschwerde und der Berufung offen. Die Nichtigkeitsbeschwerde geht an den Obersten Gerichtshof, die Berufung an den Gerichtshof zweiter Instanz.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR12040864","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 281","id":"NOR40069525","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
 
 § 281. (1) Die Nichtigkeitsbeschwerde kann gegen ein freisprechendes Urteil nur zum Nachteile, gegen ein verurteilendes sowohl zum Vorteile als auch zum Nachteile des Angeklagten ergriffen werden, jedoch, sofern sie nicht nach besonderen gesetzlichen Vorschriften auch in anderen Fällen zugelassen ist, nur wegen eines der folgenden Nichtigkeitsgründe:
 - 1. wenn der Gerichtshof nicht gehörig besetzt war, wenn nicht alle Richter der ganzen Verhandlung beiwohnten oder wenn sich ein ausgeschlossener Richter (§§ 67 und 68) an der Entscheidung beteiligte; es sei denn, daß der die Nichtigkeit begründende Tatumstand dem Beschwerdeführer noch vor oder während der Hauptverhandlung bekannt und von ihm nicht gleich beim Beginne der Hauptverhandlung oder sofort, nachdem er in dessen Kenntnis gelangt war, geltend gemacht wurde;
@@ -2449,7 +2470,7 @@ Den Parteien steht es frei, die Feststellung einzelner Punkte im Protokoll zur W
   - c) ob die nach dem Gesetz erforderliche Anklage fehle,
 ein Gesetz verletzt oder unrichtig angewendet wurde;
 - 10. wenn die der Entscheidung zugrunde liegende Tat durch unrichtige Gesetzesauslegung einem Strafgesetz unterzogen wurde, das darauf nicht anzuwenden ist;
-- 10a. wenn nach dem IXa. Hauptstück vorzugehen gewesen wäre;
+- 10a. wenn nach der Bestimmung des § 90b über die Einstellung des Verfahrens, anderen auf sie verweisenden Vorschriften oder nach § 37 SMG vorzugehen gewesen wäre;
 - 11. wenn der Gerichtshof seine Strafbefugnis überschritten oder bei dem Ausspruch über die Strafe für die Strafbemessung maßgebende entscheidende Tatsachen offenbar unrichtig beurteilt oder in unvertretbarer Weise gegen Bestimmungen über die Strafbemessung verstoßen hat.
 (2) Die im Abs. 1 Z. 1a und 5a erwähnten Nichtigkeitsgründe können zum Nachteil des Angeklagten nicht geltend gemacht werden.
 (3) Die unter Abs. 1 Z. 2, 3 und 4 erwähnten Nichtigkeitsgründe können zum Vorteile des Angeklagten nicht geltend gemacht werden, wenn unzweifelhaft erkennbar ist, daß die Formverletzung auf die Entscheidung keinen dem Angeklagten nachteiligen Einfluß üben konnte. Zum Nachteile des Angeklagten können sie nur geltend gemacht werden, wenn erkennbar ist, daß die Formverletzung einen die Anklage beeinträchtigenden Einfluß auf die Entscheidung zu üben vermochte, und wenn außerdem der Ankläger sich ihr widersetzt, die Entscheidung des Gerichtshofes begehrt und sich sofort nach der Verweigerung oder Verkündung dieser Entscheidung die Nichtigkeitsbeschwerde vorbehalten hat.
@@ -2950,7 +2971,7 @@ Die Geschworenen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflic
 § 344. Gegen die Urteile der Geschworenengerichte stehen die Rechtsmittel der Nichtigkeitsbeschwerde und der Berufung offen. Die für Rechtsmittel gegen Urteile der Schöffengerichte und für das Verfahren über solche Rechtsmittel geltenden Vorschriften (§§ 280 bis 296a) sind auf Rechtsmittel gegen Urteile der Geschworenengerichte dem Sinne nach anzuwenden, soweit im folgenden nichts anderes bestimmt ist. An die Stelle der in den §§ 285a und 285d bezeichneten Nichtigkeitsgründe treten die folgenden Nichtigkeitsgründe des § 345 Abs. 1, und zwar im § 285a die der Z. 1 bis 13 und im § 285d die der Z. 1 bis 5, 10a und 13.
 
 ## § 345
-<!-- {"label":"§ 345","id":"NOR12040868","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 345","id":"NOR40069526","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
 
 § 345. (1) Die Nichtigkeitsbeschwerde kann, sofern sie nicht nach besonderen gesetzlichen Vorschriften auch in anderen Fällen zugelassen ist, nur wegen eines der folgenden Nichtigkeitsgründe ergriffen werden:
 - 1. wenn der Schwurgerichtshof oder die Geschworenenbank nicht gehörig besetzt war, wenn nicht alle Richter und Geschworenen der ganzen Verhandlung beigewohnt haben oder wenn sich ein ausgeschlossener Richter oder Geschworener (§§ 67, 68) an der Verhandlung beteiligt hat; als nicht gehörig besetzt gilt die Geschworenenbank auch dann, wenn in einer Jugendstrafsache nicht Geschworene für Jugendstrafsachen oder nicht mindestens zwei im Lehrberufe tätige oder tätig gewesene Personen der Geschworenenbank angehört haben;
@@ -2969,7 +2990,7 @@ Die Geschworenen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflic
   - b) ob die Verfolgung der Tat aus Gründen des Prozeßrechtes ausgeschlossen ist,
 ein Gesetz verletzt oder unrichtig angewendet worden ist;
 - 12. wenn die der Entscheidung zugrunde liegende Tat durch unrichtige Gesetzesauslegung einem Strafgesetz unterzogen worden ist, das darauf nicht anzuwenden ist;
-- 12a. wenn nach dem IXa. Hauptstück vorzugehen gewesen wäre;
+- 12a. wenn nach der Bestimmung des § 90b über die Einstellung des Verfahrens, anderen auf sie verweisenden Vorschriften oder nach § 37 SMG vorzugehen gewesen wäre;
 - 13. wenn das Geschworenengericht seine Strafbefugnis überschritten oder bei dem Ausspruch über die Strafe für die Strafbemessung maßgebende entscheidende Tatsachen offenbar unrichtig beurteilt oder in unvertretbarer Weise gegen Bestimmungen über die Strafbemessung verstoßen hat.
 (2) Die in der Z. 1 des Abs. 1 angeführten Nichtigkeitsgründe können nur dann geltend gemacht werden, wenn der Beschwerdeführer den die Nichtigkeit begründenden Umstand gleich bei Beginn der Verhandlung oder, wenn er ihm erst später bekanntgeworden ist, sogleich, nachdem er ihm zur Kenntnis gekommen war, geltend gemacht hat.
 (3) Die unter Abs. 1 Z. 3 bis 6 und 10 erwähnten Nichtigkeitsgründe können zum Vorteile des Angeklagten nicht geltend gemacht werden, wenn unzweifelhaft erkennbar ist, daß die Formverletzung auf die Entscheidung keinen dem Angeklagten nachteiligen Einfluß üben konnte.
@@ -3261,7 +3282,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Werden Beschuldigte zu Wagen befördert, so haben die Gemeinden den nötigen Vorspann beizuschaffen und dafür die Vergütung nach den für den Vorspann bestehenden Vorschriften anzusprechen.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR40059300","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 381","id":"NOR40069527","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
 
 § 381. (1) Die Kosten des Strafverfahrens, die von der zum Kostenersatze verpflichteten Partei zu ersetzen sind, umfassen:
 - 1. einen Pauschalbetrag als Anteil an den im folgenden nicht besonders angeführten Kosten der Strafrechtspflege einschließlich der Kosten von Amtshandlungen der Sicherheitsbehörden und ihrer Organe im Dienste der Strafjustiz (Pauschalkostenbeitrag);
@@ -3271,8 +3292,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 - 5. die durch die Beschlagnahme von Sachen oder Durchsuchung von Papieren, ein Vorgehen gemäß § 145a oder die Mitwirkung eines Betreibers an der Überwachung einer Telekommunikation verursachten Kosten (§ 149c Abs. 1 zweiter Satz), es sei denn, dass dies im Hinblick auf die Tat oder die Strafe eine unverhältnismäßige Härte bedeuten würde;
 - 6. die Kosten der Vollstreckung des Strafurteiles, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe;
 - 7. die im Strafverfahren zu entrichtenden Gerichtsgebühren;
-- 8. die Kosten der Verteidiger und anderer Parteienvertreter.
-(2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3, 7 und 8 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391.
+- 8. die Kosten der Verteidiger und anderer Parteienvertreter;
+- 9. die Kosten der Prozessbegleitung (§ 49a) in der Höhe, wie sie durch das Bundesministerium für Justiz abgegolten werden.
+(2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3 und 7 bis 9 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391.
 (3) Der Pauschalkostenbeitrag (Abs. 1 Z 1) darf folgende Beträge nicht übersteigen:
 - 1. im Verfahren vor den Geschworenengerichten 5 000 Euro,
 - 2. im Verfahren vor den Schöffengerichten 2 500 Euro,
