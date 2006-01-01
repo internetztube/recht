@@ -611,13 +611,11 @@ Der Bundesminister für Finanzen kann mit der in Abs. 1 genannten Verordnung Aus
 § 58. Wenn Waren dem Anmelder aus den in Artikel 75 ZK angeführten Gründen nicht überlassen werden können, gilt § 51 sinngemäß, sofern keine andere zollrechtliche Verfügung über die Waren zulässig ist.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40047815","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 59","id":"NOR40064729","since":"2006-01-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-Zu Art. 76 ZK
-§ 59. (1) In Bewilligungen für vereinfachte Anmeldeverfahren oder Anschreibeverfahren kann zugelassen werden, dass die ergänzenden Anmeldungen als globale Anmeldung für alle in einem Kalendermonat in ein Zollverfahren übergeführte Waren gesammelt abgegeben werden (Sammelanmeldung).
-(2) Sammelanmeldungen sind bis zum 12. Tag des folgenden Kalendermonats dem Zollamt abzugeben, das die Bewilligung erteilt hat. Die Abgabe der Sammelanmeldung kann in einem nach § 55 zugelassenen Informatikverfahren erfolgen. In der Sammelanmeldung hat der Inhaber der Bewilligung die Einfuhr- oder Ausfuhrabgaben selbst zu berechnen und den berechneten Betrag innerhalb der nach § 77 bestimmten Frist zu entrichten. Ebenso hat er solche Abgaben, die im Rahmen eines ihm bewilligten vereinfachten Verfahrens zu vergüten sind, selbst zu berechnen.
-(3) In einer Bewilligung, die zur Verpflichtung zur Selbstberechnung führt, kann zur Vereinfachung des Verfahrens auf Antrag zugelassen werden, dass auch Abgaben und sonstige Geldleistungen, die im Zusammenhang mit diesem Zollverfahren anfallen und keine Eingangs- oder Ausgangsabgaben sind, im Weg der Selbstberechnung erhoben werden.
-(4) Ein Bescheid nach § 201 BAO ist nicht zu erlassen, wenn der Inhaber der Bewilligung zur Sammelanmeldung von sich aus die Unrichtigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung spätestens anlässlich der darauffolgenden Sammelanmeldung berücksichtigt.
+**Zu Art.76 ZK**
+§59. (1) Die Abgabe der ergänzenden Anmeldungen für zuvor im vereinfachten Anmeldeverfahren oder Anschreibeverfahren angemeldete Waren hat in einem nach §55 zugelassenen Informatikverfahren zu erfolgen.
+(2) Form und Inhalt der ergänzenden Anmeldung richten sich nach den Bestimmungen des §54a Abs.1. Die Frist, innerhalb derer die ergänzende Anmeldung abzugeben ist, wird in der Bewilligung des vereinfachten Anmelde- oder Anschreibeverfahrens nach Maßgabe des Zollrechts der Europäischen Gemeinschaften sowie unter Berücksichtigung der individuellen wirtschaftlichen Bedürfnisse festgelegt.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12053864","since":"1995-01-01"} -->
@@ -763,10 +761,10 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 (2) Die Aufrechnung nach Artikel 223 ZK hat nach § 215 Abs. 1 und 2 der Bundesabgabenordnung zu erfolgen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40047820","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 77","id":"NOR40064733","since":"2006-01-01","amended_by":"BGBl. I Nr. 34/2005"} -->
 
-§ 77. (1) Für die Gewährung eines Zahlungsaufschubes nach Artikel 226 ZK ist das Zollamt zuständig, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
-(2) Der Zahlungsaufschub nach Artikel 226 ZK ist, sofern nach dem Zollrecht eine Verpflichtung zur Selbstberechnung besteht, nach den Modalitäten des Buchstabens c, im übrigen nach denen des Buchstabens b zu gewähren.
+§ 77. (1) Der Zahlungsaufschub ist nach den Modalitäten des Artikels 226 ZK zu gewähren.
+(2) Für die Gewährung des Zahlungsaufschubs ist das Zollamt zuständig, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
 (3) Der Zahlungsaufschub endet im Sinn des Artikels 227 Abs. 3 Buchstabe b ZK am 15. Tag.
 (4) Dem Zollschuldner ist der Gesamtrückstand an Einfuhr- und Ausfuhrabgaben, an Nebenansprüchen sowie an sonstigen Abgaben und dessen Zusammensetzung von der Zollstelle, die für die Einhebung zuständig ist, zum 1. Oktober eines jeden Jahres mitzuteilen (Rückstandsaufgliederung).
 (5) Besteht zwischen dem Zollschuldner und der Zollstelle eine Meinungsverschiedenheit in bezug auf die Höhe des Rückstandes oder in bezug auf dessen Zusammensetzung, so kann der Zollschuldner innerhalb von zwei Monaten nach Erhalt der Rückstandsaufgliederung einen Abrechnungsbescheid gemäß § 216 BAO beantragen.
