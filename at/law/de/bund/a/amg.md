@@ -89,7 +89,7 @@ der ein im Ausland hergestelltes Arzneimittel in seinem Namen in den inländisch
 (20) “Zentrales Verfahren” ist ein für die Mitgliedstaaten der Europäischen Union durch die Verordnung (EWG) Nr. 2309/93, ABl. Nr. L 214/1 vom 24. 8. 93, festgelegtes Verfahren für die Zulassung bestimmter Arzneispezialitäten, das für unter Teil A des Anhanges der Verordnung (EWG) Nr. 2309/93 fallende Arzneispezialitäten verpflichtend, für unter Teil B des Anhanges der Verordnung (EWG) Nr. 2309/93 fallende Arzneispezialitäten auf Antrag nach Maßgabe des Art. 3.2 der Verordnung (EWG) Nr. 2309/93 zur Anwendung gelangt.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40051340","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 2a","id":"NOR40068740","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Begriffsbestimmungen betreffend klinische Prüfungen**
 § 2a. (1) „Klinische Prüfung“ ist eine systematische Untersuchung eines Arzneimittels an einem Prüfungsteilnehmer, die mit dem Ziel durchgeführt wird,
@@ -107,7 +107,7 @@ Zur Analyse der gesammelten Daten werden epidemiologische Methoden angewendet.
 (4) „Abschlussbericht“ ist eine vollständige und eingehende Darstellung der klinischen Prüfung nach deren Beendigung.
 (5) „Audit“ ist der Vergleich der Rohdaten mit den hiezu gehörigen Niederschriften in den Prüfbögen mit dem Ziel festzustellen, ob die Rohdaten korrekt berichtet wurden und die Durchführung der klinischen Prüfung in Übereinstimmung mit dem Prüfplan und den Standard Operating Procedures (SOPs) vorgenommen wurde. Ein Audit muss entweder durch eine interne Einheit des Sponsors, die jedoch unabhängig von jener Einheit tätig wird, die verantwortlich für die klinische Forschung ist, oder durch eine externe wissenschaftliche Einrichtung durchgeführt werden.
 (6) „Ethikkommission“ ist ein unabhängiges Gremium, das sich aus Angehörigen von Gesundheitsberufen und in nichtmedizinischen Bereichen tätigen Personen zusammensetzt und dessen Aufgabe es ist, den Schutz der Rechte, die Sicherheit und das Wohlergehen der Prüfungsteilnehmer zu sichern und diesbezüglich Vertrauen der Öffentlichkeit zu schaffen.
-(7) „Inspektion“ ist eine durch das Bundesministerium für Gesundheit und Frauen oder durch einen von ihm beauftragten Sachverständigen oder durch eine ausländische Gesundheitsbehörde durchgeführte Überprüfung von Unterlagen, Einrichtungen, Aufzeichnungen, Qualitätssicherungssystemen und allen sonstigen Ressourcen, die nach Ansicht des Bundesministeriums für Gesundheit und Frauen oder einer ausländischen Gesundheitsbehörde im Zusammenhang mit der klinischen Prüfung stehen. Diese können sich in dem Prüfzentrum, in den Einrichtungen des Sponsors oder des Auftragsforschungsinstituts oder in sonstigen Einrichtungen (zB in Labors, bei Ethikkommissionen), die nach Ansicht des Bundesministeriums für Gesundheit und Frauen oder einer ausländischen Gesundheitsbehörde zu inspizieren sind, befinden.
+(7) “Inspektion” ist eine durch das Bundesamt für Sicherheit im Gesundheitswesen oder durch einen von ihm beauftragten Sachverständigen oder durch eine ausländische Gesundheitsbehörde durchgeführte Überprüfung von Unterlagen, Einrichtungen, Aufzeichnungen, Qualitätssicherungssystemen und allen sonstigen Ressourcen, die nach Ansicht des Bundesamtes für Sicherheit im Gesundheitswesen oder einer ausländischen Gesundheitsbehörde im Zusammenhang mit der klinischen Prüfung stehen. Diese können sich in dem Prüfzentrum, in den Einrichtungen des Sponsors oder des Auftragsforschungsinstituts oder in sonstigen Einrichtungen (zB in Labors, bei Ethikkommissionen), die nach Ansicht des Bundesamtes für Sicherheit im Gesundheitswesen oder einer ausländischen Gesundheitsbehörde zu inspizieren sind, befinden.
 (8) „Monitor“ ist eine Person, die vom Sponsor oder einem Auftragsforschungsinstitut angestellt oder beauftragt und für die Überwachung und den Bericht über den Fortgang der Studie und die Überprüfung der Daten verantwortlich ist.
 (9) „Ordnungsgemäßer Genehmigungsantrag und ordnungsgemäßer Änderungsantrag“ ist ein Genehmigungs- oder Änderungsantrag, der den allgemein anerkannten wissenschaftlichen Grundsätzen und Anforderungen entspricht. Diese allgemein anerkannten wissenschaftlichen Grundsätze und Anforderungen finden sich in den gemäß Art. 9 der Richtlinie 2001/20/EG von der Kommission erlassenen ausführlichen Anleitungen zur Antragstellung.
 (10) „Prüfbogen“ ist ein Dokument, das entsprechend dem Prüfplan Daten und andere Informationen über jeden einzelnen in die klinische Prüfung einbezogenen Prüfungsteilnehmer enthält.
@@ -326,10 +326,10 @@ Außer den unter Z 1 bis 14 genannten Angaben darf die Kennzeichnung keine Angab
 (5) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung zu bestimmen, welche weiteren Informationen, die für die Anwendung von Bedeutung sind, in die Fachinformation aufzunehmen sind, und nähere Bestimmungen über die Art der Veröffentlichung und die Verfügbarkeit der Fachinformation sowie über Änderungen derselben und, sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, über Inhalt, Art und Form der in Abs. 2 und 3 genannten Angaben zu erlassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40051344","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40068743","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Zulassung von Arzneispezialitäten**
-§ 11. (1) Arzneispezialitäten dürfen im Inland erst abgegeben oder für die Abgabe im Inland bereitgehalten werden, wenn sie vom Bundesminister für Gesundheit und Konsumentenschutz zugelassen sind, es sei denn, es handelt sich um
+§ 11. (1) Arzneispezialitäten dürfen im Inland erst abgegeben oder für die Abgabe im Inland bereitgehalten werden, wenn sie nach der Rechtslage vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 107/2005 vom Bundesminister für Gesundheit und Frauen oder ab 1. Jänner 2006 vom Bundesamt für Sicherheit im Gesundheitswesen zugelassen sind, es sei denn, es handelt sich um
 - 1. gemäß der Verordnung (EWG) Nr. 2309/93 zugelassene Arzneispezialitäten,
 - 2. Arzneispezialitäten, für die eine Bewilligung (einschließlich einer vereinfachten Genehmigung im Meldeverfahren für die Einfuhr von Tierarzneispezialitäten, die in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind und im Bundesgebiet zugelassenen Tierarzneispezialitäten entsprechen, durch hausapothekenführende Tierärzte für den Eigenverbrauch einschließlich der Abgabe im Rahmen eines ständigen Betreuungsverhältnisses im Sinne des § 24 Abs. 3 Tierärztegesetz bzw. des § 7 Tierarzneimittelkontrollgesetz) nach dem Arzneiwareneinfuhrgesetz 2002, BGBl. I Nr. 28, erteilt worden ist oder deren Einfuhr nach § 5 Arzneiwareneinfuhrgesetz 2002 nicht bewilligungspflichtig ist, oder
 - 3. Arzneispezialitäten, für die eine Bewilligung gemäß § 12 Tierseuchengesetz, RGBl. Nr. 177/1909, erteilt wurde.
@@ -339,7 +339,7 @@ Außer den unter Z 1 bis 14 genannten Angaben darf die Kennzeichnung keine Angab
 - 2. zur äußerlichen oder oralen Anwendung am Menschen oder zur Anwendung an Heimtieren oder Tieren exotischer Arten bestimmt sind, deren Fleisch oder Erzeugnisse nicht zur Lebensmittelgewinnung bestimmt sind,
 - 3. keine bestimmte therapeutische Indikation in der Bezeichnung, auf der Kennzeichnung oder in der Gebrauchsinformation aufweisen, und
 - 4. nur in Verdünnungen abgegeben werden, bei denen nach dem Stand der Wissenschaften auch ohne Beurteilung im Einzelfall die Voraussetzungen dieses Bundesgesetzes für die Abgabe der Arzneispezialität gewährleistet erscheinen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung zu bestimmen, in welchen Verdünnungsgraden homöopathische Arzneispezialitäten diese Voraussetzungen erfüllen.
-Diese homöopathischen Arzneispezialitäten dürfen im Inland nur abgegeben oder für die Abgabe bereitgehalten werden, wenn sie beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz angemeldet und gemäß § 27 registriert wurden.
+Diese homöopathischen Arzneispezialitäten dürfen im Inland nur abgegeben oder für die Abgabe bereitgehalten werden, wenn sie nach der Rechtslage vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 107/2005 beim Bundesministerium für Gesundheit und Frauen oder ab 1. Jänner 2006 beim Bundesamt für Sicherheit im Gesundheitswesen angemeldet und gemäß § 27 registriert wurden.
 (3) Die Abs. 2 und 2a gelten nicht für
 - 1. Arzneispezialitäten im Sinne des § 26,
 - 2. Arzneispezialitäten zur Injektion,
@@ -351,7 +351,7 @@ Diese homöopathischen Arzneispezialitäten dürfen im Inland nur abgegeben oder
 (6) Arzneispezialitäten, die Fütterungsarzneimittel sind, bedürfen keiner Zulassung, sofern sie ausschließlich aus einer zugelassenen Fütterungsarzneimittel-Vormischung und einem Futtermittel im Sinne des Futtermittelgesetzes zusammengesetzt sind.
 (7) Nicht als Arzneispezialitäten, die gemäß Abs. 1 der Zulassung unterliegen, gelten Arzneimittel, die in einer Apotheke auf Grund der Herstellungsanweisung eines zur selbständigen Berufsausübung im Inland berechtigten Arztes, Zahnarztes oder Tierarztes hergestellt und dort wegen eines vorhersehbar wiederkehrenden Bedarfes bereitgehalten werden, um über besondere Anordnung dieses Arztes, Zahnarztes oder Tierarztes an Anwender oder Verbraucher abgegeben zu werden.
 (8) Als radioaktive Arzneispezialitäten, die gemäß Abs. 1 der Zulassung unterliegen, gelten auch Generatoren, Kits und Vorstufen von radioaktiven Arzneimitteln.
-(9) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat im Einzelfall durch Bescheid festzustellen, daß eine radioaktive Arzneispezialität keiner Zulassung bedarf, wenn der pharmazeutische Unternehmer belegt, daß diese
+(9) Das Bundesamt für Sicherheit im Gesundheitswesen hat im Einzelfall durch Bescheid festzustellen, daß eine radioaktive Arzneispezialität keiner Zulassung bedarf, wenn der pharmazeutische Unternehmer belegt, daß diese
 - 1. in einer Vertragspartei zum Abkommen über den Europäischen Wirtschaftsraum behördlich zugelassen ist oder einer Monographie des Arzneibuches im Sinne des § 1 des Arzneibuchgesetzes entspricht,
 - 2. für die ärztliche Behandlung erforderlich ist und eine gleichwertige Arzneispezialität zum Zeitpunkt der Antragstellung in Österreich nicht zugelassen und verfügbar ist,
 - 3. auf Grund der vorgesehenen Indikation voraussichtlich selten angewendet wird,
@@ -359,20 +359,20 @@ Diese homöopathischen Arzneispezialitäten dürfen im Inland nur abgegeben oder
 - 5. strahlenhygienisch unbedenklich ist,
 - 6. keine monoklonalen Antikörper enthält und
 - 7. nicht für eine intrathekale Anwendung vorgesehen ist.
-Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann diesen Bescheid aufheben, wenn eine dieser Voraussetzungen nicht mehr gegeben ist. Die Häufigkeit der Anwendung ist dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz vom pharmazeutischen Unternehmer jährlich zu dokumentieren.
+Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann diesen Bescheid aufheben, wenn eine dieser Voraussetzungen nicht mehr gegeben ist. Die Häufigkeit der Anwendung ist dem Bundesamt für Sicherheit im Gesundheitswesen vom pharmazeutischen Unternehmer jährlich zu dokumentieren.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40051345","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 11a","id":"NOR40068744","since":"2006-01-01"} -->
 
-§ 11a. (1) Arzneimittel, die Antigene oder Halbantigene enthalten und der Erkennung von spezifischen Abwehr- und Schutzstoffen, der Desensibilisierung oder der Hyposensibilisierung dienen, dürfen, sofern es sich nicht um zulassungspflichtige Arzneispezialitäten handelt, im Inland nur abgegeben oder für die Abgabe im Inland bereitgehalten werden, wenn der Bundesminister für Gesundheit und Frauen das bei diesem Arzneimittel zur Anwendung zu bringende Herstellungsverfahren einschließlich der chemisch pharmazeutischen Dokumentation durch Bescheid zugelassen hat.
+§ 11a. (1) Arzneimittel, die Antigene oder Halbantigene enthalten und der Erkennung von spezifischen Abwehr- und Schutzstoffen, der Desensibilisierung oder der Hyposensibilisierung dienen, dürfen, sofern es sich nicht um zulassungspflichtige Arzneispezialitäten handelt, im Inland nur abgegeben oder für die Abgabe im Inland bereitgehalten werden, wenn das Bundesamt für Sicherheit im Gesundheitswesen das bei diesem Arzneimittel zur Anwendung zu bringende Herstellungsverfahren einschließlich der chemisch pharmazeutischen Dokumentation durch Bescheid zugelassen hat.
 (2) Für Verfahren gemäß Abs. 1 gelten die §§ 12 bis 25 sinngemäß mit der Maßgabe, daß einem Antrag jene Unterlagen beizufügen sind, die für die Beurteilung der vorgesehenen Endprodukte ausreichen.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR12139682","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 11c","id":"NOR40068745","since":"2006-01-01"} -->
 
-§ 11c. (1) Stoffe oder Zubereitungen aus Stoffen im Sinne des § 1 Abs. 3 Z 9 dürfen, sofern diese im voraus stets in gleicher Zusammensetzung hergestellt und unter der gleichen Bezeichnung in einer zur Abgabe im Kleinverkauf bestimmten Form in Verkehr gebracht werden, im Inland nur abgegeben oder für die Abgabe im Inland bereitgehalten werden, wenn dies dem Bundesministerium für Gesundheit und Konsumentenschutz gemeldet und die Entgegennahme der Meldung durch den Bundesminister für Gesundheit und Konsumentenschutz unter Vergabe einer fortlaufenden Nummer bestätigt wurde. Der Meldung sind jene Muster und Unterlagen beizufügen, die für die Beurteilung von Qualität und Unbedenklichkeit erforderlich sind. Der Bundesminister für Gesundheit und Konsumentenschutz kann durch Verordnung nähere Bestimmungen über die der Meldung anzuschließenden Muster und Unterlagen erlassen.
+§ 11c. (1) Stoffe oder Zubereitungen aus Stoffen im Sinne des § 1 Abs. 3 Z 9 dürfen, sofern diese im voraus stets in gleicher Zusammensetzung hergestellt und unter der gleichen Bezeichnung in einer zur Abgabe im Kleinverkauf bestimmten Form in Verkehr gebracht werden, im Inland nur abgegeben oder für die Abgabe im Inland bereitgehalten werden, wenn dies dem Bundesamt für Sicherheit im Gesundheitswesen gemeldet und die Entgegennahme der Meldung durch das Bundesamt für Sicherheit im Gesundheitswesen unter Vergabe einer fortlaufenden Nummer bestätigt wurde. Der Meldung sind jene Muster und Unterlagen beizufügen, die für die Beurteilung von Qualität und Unbedenklichkeit erforderlich sind. Der Bundesminister für Gesundheit und Frauen kann durch Verordnung nähere Bestimmungen über die der Meldung anzuschließenden Muster und Unterlagen erlassen.
 (2) Stoffe und Zubereitungen aus Stoffen gemäß Abs. 1 sind in sinngemäßer Anwendung des § 7 Abs. 1 unter Angabe der anläßlich der Meldung vergebenen Nummer zu kennzeichnen.
-(3) § 3 gilt sinngemäß für Stoffe und Zubereitungen aus Stoffen im Sinne des § 1 Abs. 3 Z 9. Der Bundesminister für Gesundheit und Konsumentenschutz hat das Inverkehrbringen dieser Stoffe und Zubereitungen aus Stoffen zu untersagen, wenn es nach dem jeweiligen Stand der Wissenschaften nicht als gesichert erscheint, daß sie bei einem Gebrauch, mit dem billigerweise gerechnet werden muß, keine schädlichen Wirkungen haben.
+(3) § 3 gilt sinngemäß für Stoffe und Zubereitungen aus Stoffen im Sinne des § 1 Abs. 3 Z 9. Das Bundesamt für Sicherheit im Gesundheitswesen hat das Inverkehrbringen dieser Stoffe und Zubereitungen aus Stoffen zu untersagen, wenn es nach dem jeweiligen Stand der Wissenschaften nicht als gesichert erscheint, daß sie bei einem Gebrauch, mit dem billigerweise gerechnet werden muß, keine schädlichen Wirkungen haben.
 (4) Die Abgabe von Stoffen und Zubereitungen aus Stoffen im Sinne des § 1 Abs. 3 Z 9 in Selbstbedienung oder durch Versandhandel ist verboten.
 
 ## § 12
@@ -495,13 +495,13 @@ anzuschließen.
 (2) Einem Antrag im Sinne des Abs. 1 sind Unterlagen gemäß § 15 Abs. 1 Z 5 nur anzuschließen, wenn für die homöopathische Arzneispezialität eine Gebrauchsinformation vorgesehen ist.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12139687","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 16a","id":"NOR40068747","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 § 16a. (1) Einer Anmeldung gemäß § 11 Abs. 2a sind Unterlagen gemäß § 15 Abs. 1 Z 1, 2, 3, 4, 7 bis 9, 11, 15 sowie
 - 1. Unterlagen über den homöopathischen Charakter der Ursubstanz oder der Ursubstanzen anhand entsprechender homöopathischer Literatur und
 - 2. gegebenenfalls der Nachweis der in anderen Staaten für dieselbe Zubereitung erhaltenen Registrierung oder Zulassung
 anzuschließen. Für homöopathische Arzneispezialitäten, die durch Verdünnung von nur einem Stoff hergestellt werden, ist für den Stoff und seine Verdünnungen eine einzige Anmeldung ausreichend.
-(2) Entspricht die homöopathische Arzneispezialität nicht diesem Bundesgesetz oder sind die Unterlagen im Sinne des Abs. 1 offensichtlich unvollständig oder fehlerhaft, so hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz die Registrierung durch Bescheid abzulehnen.
+(2) Entspricht die homöopathische Arzneispezialität nicht diesem Bundesgesetz oder sind die Unterlagen im Sinne des Abs. 1 offensichtlich unvollständig oder fehlerhaft, so hat das Bundesamt für Sicherheit im Gesundheitswesen die Registrierung durch Bescheid abzulehnen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12139688","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
@@ -541,9 +541,9 @@ anzuschließen. Für homöopathische Arzneispezialitäten, die durch Verdünnung
 (2) Einem Antrag auf Zulassung einer Arzneispezialität im Sinne des § 18 müssen Substanzproben gemäß § 15 Abs. 1 Z 12 nicht beigefügt werden, sofern diese Radionuklide enthalten.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40068748","since":"2005-09-15","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 19a","id":"NOR40068749","since":"2006-01-01"} -->
 
-§ 19a. (1) Der Zulassungsinhaber hat dem Bundesminister für Gesundheit und Konsumentenschutz drei bis sechs Monate vor Ablauf von fünf Jahren nach Rechtskraft des Zulassungsbescheides und in der Folge vor Ablauf von jeweils weiteren fünf Jahren nachzuweisen, daß die Zulassungsvoraussetzungen nach dem letzten Stand der Wissenschaften gegeben sind. Darüber hinaus sind vorzulegen
+§ 19a. (1) Der Zulassungsinhaber hat dem Bundesamt für Sicherheit im Gesundheitswesen drei bis sechs Monate vor Ablauf von fünf Jahren nach Rechtskraft des Zulassungsbescheides und in der Folge vor Ablauf von jeweils weiteren fünf Jahren nachzuweisen, daß die Zulassungsvoraussetzungen nach dem letzten Stand der Wissenschaften gegeben sind. Darüber hinaus sind vorzulegen
 - 1. ein Bericht darüber, ob und in welchem Umfang sich die Beurteilungsmerkmale für die Arzneispezialität geändert haben, sowie
 - 2. eine Übersicht über den Stand der Angaben zur Arzneimittelüberwachung (Pharmakovigilanz) und alle für die Arzneimittelüberwachung maßgebenden Informationen.
 (2) Die erstmalige Vorlage gemäß Abs. 1 kann auch vor dem in Abs. 1 genannten Zeitpunkt durchgeführt werden. In diesem Fall hat die zweite Vorlage drei bis sechs Monate vor Ablauf von fünf Jahren nach dem für die erste Vorlage gewählten Zeitpunkt, jede weitere vor Ablauf von jeweils weiteren fünf Jahren stattzufinden.
@@ -556,14 +556,14 @@ anzuschließen. Für homöopathische Arzneispezialitäten, die durch Verdünnung
 § 20. Der Bundeskanzler hat unter Bedachtnahme auf die Erfordernisse einer eingehenden und raschen Prüfung des Antrages und der Zulassungsunterlagen durch Verordnung nähere Bestimmungen über die Anträge und Mitteilungen gemäß §§ 11a, 13 und 24 sowie über Inhalt, Umfang, Form, Beschaffenheit und Vorlage der Muster und Unterlagen gemäß §§ 15 bis 18 und 24 zu erlassen.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40027560","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 20a","id":"NOR40068751","since":"2006-01-01"} -->
 
 **Genehmigung für den Vertrieb im Parallelimport**
 § 20a. (1) Arzneispezialitäten, die
 - 1. einer in Österreich auf der Grundlage dieses Bundesgesetzes zugelassenen Arzneispezialität (Bezugszulassung) entsprechen,
 - 2. von Unternehmen derselben Unternehmensgruppe wie die Arzneispezialität im Sinne der Z 1 hergestellt werden oder auch von voneinander unabhängigen Unternehmen, wenn sie auf Grund von Verträgen mit ein und demselben Lizenzgeber hergestellt werden, und
 - 3. aus einer anderen Vertragspartei des Europäischen Wirtschaftsraumes eingeführt werden,
-dürfen nur in Verkehr gebracht werden, wenn der Bundesminister für soziale Sicherheit und Generationen eine Genehmigung für den Vertrieb im Parallelimport erteilt hat.
+dürfen nur in Verkehr gebracht werden, wenn das Bundesamt für Sicherheit im Gesundheitswesen eine Genehmigung für den Vertrieb im Parallelimport erteilt hat.
 (2) Hinsichtlich des Antrags auf Genehmigung für den Vertrieb im Parallelimport gelten die §§ 13 und 14 sinngemäß.
 (3) Der Antrag auf Genehmigung für den Vertrieb im Parallelimport hat zu enthalten:
 - 1. den Nachweis der Berechtigung zur Antragstellung gemäß § 14,
@@ -578,7 +578,8 @@ dürfen nur in Verkehr gebracht werden, wenn der Bundesminister für soziale Sic
 - 10. die Beschreibung des Vorgangs der Umetikettierung beziehungsweise Umpackung,
 - 11. den Namen und die Adresse des die Umetikettierung beziehungsweise Umpackung durchführenden Unternehmens und
 - 12. eine Erklärung, dass die Texte für äußere Umhüllung, Behältnis, Packungsbeilage und Fachinformation außer firmenspezifischen Angaben sowie Angaben zur Vermeidung von Sinnwidrigkeiten keine textlichen Abweichungen zu der Kennzeichnung, Gebrauchsinformation und Fachinformation der in Österreich zugelassenen Arzneispezialität aufweisen.
-(4) Arzneispezialitäten, die einer gemäß der Verordnung (EWG) Nr. 2309/93 erteilten Zulassung sowie Abs. 1 Z 2 und 3 entsprechen, dürfen nur in Verkehr gebracht werden, wenn sie mit einer deutschsprachigen Kennzeichnung und Gebrauchsinformation versehen sind und vorher eine Meldung an die Europäische Arzneimittelagentur und das Bundesministerium für soziale Sicherheit und Generationen erfolgt ist. Diese Meldung hat zu enthalten:
+(4) Arzneispezialitäten, die einer gemäß der Verordnung (EWG) Nr. 2309/93 erteilten Zulassung sowie Abs. 1 Z 2 und 3 entsprechen, dürfen nur in Verkehr gebracht werden, wenn sie mit einer deutschsprachigen Kennzeichnung und Gebrauchsinformation versehen sind und vorher eine Meldung an die Europäische Arzneimittelagentur und das Bundesamt für Sicherheit im Gesundheitswesen erfolgt ist.
+Diese Meldung hat zu enthalten:
 - 1. den Nachweis der Berechtigung zur Antragstellung gemäß § 14,
 - 2. die Bezeichnung und Zulassungsnummer der gemäß der Verordnung (EWG) Nr. 2309/93 zugelassenen Arzneispezialität,
 - 3. die Vertragspartei des Europäischen Wirtschaftsraumes, in der die importierte Arzneispezialität vertrieben wird (Herkunftsmitgliedstaat),
@@ -588,9 +589,9 @@ dürfen nur in Verkehr gebracht werden, wenn der Bundesminister für soziale Sic
 - 7. eine Erklärung, dass die Texte für äußere Umhüllung, Behältnis, Packungsbeilage und Fachinformation außer firmenspezifischen Angaben keine textlichen Abweichungen zu der Kennzeichnung, Gebrauchsinformation und Fachinformation der gemäß der Verordnung (EWG) Nr. 2309/93 zugelassenen Arzneispezialität aufweisen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40027561","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40068752","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 21. (1) Unter Bedachtnahme auf die Erfordernisse einer umgehenden und raschen Prüfung von Anträgen auf Genehmigung für das Inverkehrbringen von Arzneispezialitäten hat der Bundesminister für soziale Sicherheit und Generationen ohne unnötigen Aufschub, spätestens aber
+§ 21. (1) Unter Bedachtnahme auf die Erfordernisse einer umgehenden und raschen Prüfung von Anträgen auf Genehmigung für das Inverkehrbringen von Arzneispezialitäten hat das Bundesamt für Sicherheit im Gesundheitswesen ohne unnötigen Aufschub, spätestens aber
 - 1. sieben Monate nach Einlangen des Antrages auf Zulassung einer Arzneispezialität beziehungsweise
 - 2. 45 Tage nach Einlagen eines Antrages auf Genehmigung für den Vertrieb im Parallelimport
 einen Bescheid zu erlassen.
@@ -608,9 +609,9 @@ einen Bescheid zu erlassen.
 § 21b. Zuständige nationale Behörde im Sinne der Verordnung (EWG) Nr. 2309/93 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Schaffung einer Europäischen Agentur für die Beurteilung von Arzneimitteln ist der Bundesminister für Gesundheit und Konsumentenschutz.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40027562","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40068753","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 22. (1) Der Bundesminister für Gesundheit und Umweltschutz hat einem Antrag auf Zulassung einer Arzneispezialität dann nicht stattzugeben, wenn
+§ 22. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat einem Antrag auf Zulassung einer Arzneispezialität dann nicht stattzugeben, wenn
 - 1. der Antragsteller gemäß § 14 zur Antragstellung nicht berechtigt ist,
 - 2. der Antrag unrichtige oder unvollständige Angaben enthält oder die gemäß §§ 15 bis 18 beizubringenden Zulassungsunterlagen unrichtige Angaben enthalten, sich als unvollständig oder für die Beurteilung der Arzneispezialität als nicht zureichend erweisen,
 - 3. nach dem jeweiligen Stand der wissenschaftlichen Erkenntnisse und nach den praktischen Erfahrungen nicht als gesichert erscheint, daß die Arzneispezialität auch bei bestimmungsgemäßem Gebrauch keine schädliche Wirkung hat, die über ein nach den Erkenntnissen der medizinischen Wissenschaft vertretbares Maß hinausgeht,
@@ -628,12 +629,12 @@ einen Bescheid zu erlassen.
 - 15. die nichtklinischen Prüfungen, deren Ergebnisse dem Antrag beigefügt sind, nicht entsprechend dem jeweiligen Stand der Wissenschaften oder einer gemäß § 48 erlassenen Verordnung durchgeführt wurden oder
 - 16. die klinischen Daten für die Beurteilung der Arzneispezialität nicht geeignet sind oder nicht dem jeweiligen Stand der Wissenschaften entsprechen.
 (2) Die Zulassung einer Arzneispezialität ist erforderlichenfalls unter Vorschreibung solcher Auflagen zu erteilen, deren Erfüllung den Schutz der Gesundheit von Mensch oder Tier, die Arzneimittelsicherheit oder eine wirksame Seuchenbekämpfung gewährleisten soll. Diese Auflagen können auch nachträglich vorgeschrieben werden.
-(3) Sollte dies im Hinblick auf eine therapiegerechte Anwendung erforderlich sein, kann der Bundesminister für Gesundheit, Sport und Konsumentenschutz durch Auflagen vorschreiben, daß der Zulassungsinhaber die Arzneispezialität binnen eines bestimmten Zeitraumes auch in bestimmten Packungsgrößen in Verkehr zu bringen hat.
-(4) Bei sinngemäßer Geltung des Abs. 1 hat der Bundesminister für soziale Sicherheit und Generationen einem Antrag auf Genehmigung für den Vertrieb im Parallelimport auch dann nicht stattzugeben, wenn die beantragte Arzneispezialität nicht der in Österreich zugelassenen Arzneispezialität entspricht, insbesondere weil die Zusammensetzung nach Art und Menge der wirksamen Bestandteile nicht mit der in Österreich zugelassenen Arzneispezialität übereinstimmt, die Zusammensetzung (nach Art und Menge) der Hilfsstoffe nicht mit der in Österreich zugelassenen Arzneispezialität übereinstimmt und das Auswirkungen auf die Wirksamkeit, Qualität und Unbedenklichkeit hat, sonstige Unterschiede zu der in Österreich zugelassenen Arzneispezialität bestehen, die therapeutisch relevant sind, oder die übrigen Voraussetzungen des § 20a nicht erfüllt sind.
+(3) Sollte dies im Hinblick auf eine therapiegerechte Anwendung erforderlich sein, kann das Bundesamt für Sicherheit im Gesundheitswesen durch Auflagen vorschreiben, daß der Zulassungsinhaber die Arzneispezialität binnen eines bestimmten Zeitraumes auch in bestimmten Packungsgrößen in Verkehr zu bringen hat.
+(4) Bei sinngemäßer Geltung des Abs. 1 hat das Bundesamt für Sicherheit im Gesundheitswesen einem Antrag auf Genehmigung für den Vertrieb im Parallelimport auch dann nicht stattzugeben, wenn die beantragte Arzneispezialität nicht der in Österreich zugelassenen Arzneispezialität entspricht, insbesondere weil die Zusammensetzung nach Art und Menge der wirksamen Bestandteile nicht mit der in Österreich zugelassenen Arzneispezialität übereinstimmt, die Zusammensetzung (nach Art und Menge) der Hilfsstoffe nicht mit der in Österreich zugelassenen Arzneispezialität übereinstimmt und das Auswirkungen auf die Wirksamkeit, Qualität und Unbedenklichkeit hat, sonstige Unterschiede zu der in Österreich zugelassenen Arzneispezialität bestehen, die therapeutisch relevant sind, oder die übrigen Voraussetzungen des § 20a nicht erfüllt sind.
 (5) Die Genehmigung für den Parallelimport ist erforderlichenfalls unter Vorschreibung solcher Auflagen zu erteilen, deren Erfüllung den Schutz der Gesundheit von Mensch oder Tier, die Arzneimittelsicherheit oder die Übereinstimmung mit der in Österreich gemäß § 11 zugelassenen Arzneispezialität sicherstellen soll. Diese Auflagen können auch nachträglich vorgeschrieben werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40027563","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40068754","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Aufhebung**
 § 23. (1) Die Zulassung einer Arzneispezialität ist aufzuheben, wenn
@@ -641,17 +642,17 @@ einen Bescheid zu erlassen.
 - 2. die Arzneispezialität ohne Erfüllung der gemäß § 22 Abs. 2 oder § 25 Abs. 2 erteilten Auflagen vom Zulassungsinhaber in Verkehr gebracht wird und eine Aufhebung der Zulassung zum Schutz der Gesundheit von Mensch oder Tier geboten erscheint,
 - 3. der Zulassungsinhaber auf die Zulassung verzichtet oder
 - 4. der Zulassungsinhaber seiner Verpflichtung gemäß § 19a nicht nachkommt.
-(2) Wenn ein Aufhebungsgrund gemäß Abs. 1 Z 1 oder 2 vorliegt, dieser jedoch möglicherweise innerhalb angemessener Zeit durch den Zulassungsinhaber beseitigt werden kann, kann der Bundesminister für soziale Sicherheit und Generationen das Ruhen der Zulassung verfügen. Ebenso kann das Ruhen der Zulassung verfügt werden, wenn der Zulassungsinhaber seiner Verpflichtung gemäß § 19a nicht nachkommen kann, weil die jeweilige Arzneispezialität in Österreich nicht in Verkehr gebracht ist.
+(2) Wenn ein Aufhebungsgrund gemäß Abs. 1 Z 1 oder 2 vorliegt, dieser jedoch möglicherweise innerhalb angemessener Zeit durch den Zulassungsinhaber beseitigt werden kann, kann das Bundesamt für Sicherheit im Gesundheitswesen das Ruhen der Zulassung verfügen. Ebenso kann das Ruhen der Zulassung verfügt werden, wenn der Zulassungsinhaber seiner Verpflichtung gemäß § 19a nicht nachkommen kann, weil die jeweilige Arzneispezialität in Österreich nicht in Verkehr gebracht ist.
 (3) Die Genehmigung für den Vertrieb im Parallelimport ist aufzuheben, wenn
 - 1. bekannt wird, dass bei der Erteilung der Genehmigung ein Versagungsgrund gemäß § 22 Abs. 4 vorgelegen hat oder nachträglich eingetreten ist,
 - 2. die Arzneispezialität ohne Erfüllung der gemäß § 22 Abs. 5 erteilten Auflagen in Verkehr gebracht wird, oder
 - 3. der Inhaber der Genehmigung auf die Genehmigung verzichtet.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40051358","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40068757","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Änderungen**
-§ 24. (1) Jede Änderung der Daten, die für die Zulassung maßgebend waren, ist dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz unverzüglich mitzuteilen.
+§ 24. (1) Jede Änderung der Daten, die für die Zulassung maßgebend waren, ist dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich mitzuteilen.
 (2) Änderungen an einer Arzneispezialität hinsichtlich
 - 1. Bezeichnung,
 - 2. Zusammensetzung,
@@ -659,7 +660,7 @@ einen Bescheid zu erlassen.
 - 4. Anwendungsgebiete ausgenommen deren Einschränkungen,
 - 5. Art der Anwendung und
 - 6. Dosierung
-bedürfen der Zulassung durch den Bundesminister für Gesundheit, Sport und Konsumentenschutz.
+bedürfen der Zulassung durch das Bundesamt für Sicherheit im Gesundheitswesen.
 (3) Änderungen der Abpackung einer Arzneispezialität, wenn die zu ändernden Packungselemente mit der Arzneispezialität voll anliegend in dauernder Berührung stehen sowie Änderungen der Kennzeichnung, Gebrauchsinformation oder Fachinformation einer Arzneispezialität hinsichtlich
 - 1. Eigenschaften und Wirksamkeit,
 - 2. Gegenanzeigen,
@@ -668,9 +669,9 @@ bedürfen der Zulassung durch den Bundesminister für Gesundheit, Sport und Kons
 - 5. Gewöhnungseffekte,
 - 6. besonderer Warnhinweise zur sicheren Anwendung und
 - 7. Wartezeit
-bedürfen der Zustimmung durch den Bundesminister für Gesundheit, Sport und Konsumentenschutz, es sei denn, diese Änderungen der Kennzeichnung, Gebrauchsinformation oder Fachinformation sind ausschließlich im Hinblick auf eine verbesserte Produktsicherheit erforderlich.
+bedürfen der Zustimmung durch das Bundesamt für Sicherheit im Gesundheitswesen, es sei denn, diese Änderungen der Kennzeichnung, Gebrauchsinformation oder Fachinformation sind ausschließlich im Hinblick auf eine verbesserte Produktsicherheit erforderlich.
 (4) Die Zustimmung nach Abs. 3 gilt als erteilt, wenn der Änderung nicht innerhalb einer Frist von 6 Monaten widersprochen worden ist.
-(5) Änderungen an einer Arzneispezialität, die nicht unter Abs. 2 oder 3 fallen, sind dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz zu melden.
+(5) Änderungen an einer Arzneispezialität, die nicht unter Abs. 2 oder 3 fallen, sind dem Bundesamt für Sicherheit im Gesundheitswesen zu melden.
 (6) Einem Antrag gemäß Abs. 2 oder 3 und einer Meldung gemäß Abs. 5 sind jene Unterlagen anzuschließen, die eine Beurteilung der Änderung ermöglichen.
 (7) Arzneispezialitäten, an denen Änderungen gemäß Abs. 2, 3 oder 5 oder gemäß § 24a durchgeführt werden, dürfen ohne diese Änderungen
 - 1. vom pharmazeutischen Unternehmer innerhalb eines Jahres nach der Zulassung gemäß Abs. 2, der Zustimmung gemäß Abs. 3 oder der Meldung gemäß Abs. 5,
@@ -678,19 +679,19 @@ bedürfen der Zustimmung durch den Bundesminister für Gesundheit, Sport und Kon
 in Verkehr gebracht werden, es sei denn, diese Übergangsfrist ist aus Gründen der Arzneimittelsicherheit nicht vertretbar.
 (7a) Inhaber einer Genehmigung für den Parallelimport haben alle zur Wahrung der Übereinstimmung im Sinne des § 20a notwendigen Änderungen innerhalb der Frist, die dem pharmazeutischen Unternehmer gemäß Abs. 7 eingeräumt ist, nachzuvollziehen.
 (8) Die Abs. 1 bis 6 gelten nicht für Arzneispezialitäten, die der Verordnung (EG) Nr. 541/95 über die Prüfung von Änderungen einer Zulassung, die von einer zuständigen Behörde eines Mitgliedstaates erteilt wurde, oder der Verordnung (EG) Nr. 542/95 über die Prüfung von Änderungen einer Zulassung gemäß der Verordnung (EWG) Nr. 2309/93 unterliegen.
-(9) Änderungen homöopathischer Arzneispezialitäten im Sinne des § 11 Abs. 2a sind dem Bundesministerium für Gesundheit und Frauen zu melden, es sei denn, es handelt sich um Änderungen der Zusammensetzung oder um Änderungen der Bezeichnung. Einer Meldung sind jene Unterlagen anzuschließen, die eine Beurteilung der Änderung ermöglichen. Änderungen der Zusammensetzung oder der Bezeichnung unterliegen einer Neuanmeldung gemäß § 11 Abs. 2a und einer Registrierung gemäß § 27.
+(9) Änderungen homöopathischer Arzneispezialitäten im Sinne des § 11 Abs. 2a sind dem Bundesamt für Sicherheit im Gesundheitswesen zu melden, es sei denn, es handelt sich um Änderungen der Zusammensetzung oder um Änderungen der Bezeichnung. Einer Meldung sind jene Unterlagen anzuschließen, die eine Beurteilung der Änderung ermöglichen. Änderungen der Zusammensetzung oder der Bezeichnung unterliegen einer Neuanmeldung gemäß § 11 Abs. 2a und einer Registrierung gemäß § 27.
 (9a) Homöopathische Arzneispezialitäten im Sinne des § 11 Abs. 2a, an denen Änderungen gemäß Abs. 9 durchgeführt werden, dürfen ohne diese Änderungen
 - 1. vom pharmazeutischen Unternehmer innerhalb eines Jahres nach der Meldung gemäß Abs. 9,
 - 2. von anderen zur Abgabe Berechtigten bis zum jeweiligen Verfalldatum der Arzneispezialität
 in Verkehr gebracht werden, es sei denn, diese Übergangsfrist ist aus Gründen der Arzneimittelsicherheit nicht vertretbar.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR12133195","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
+<!-- {"label":"§ 24a","id":"NOR40069535","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 24a. Gehen die Rechte an einer zugelassenen Arzneispezialität durch Rechtsgeschäft unter Lebenden oder im Erbwege vom Zulassungsinhaber auf einen anderen gemäß § 14 zur Antragstellung auf Zulassung dieser Arzneispezialität Berechtigten über, so sind dem Bundeskanzleramt
+§ 24a. Gehen die Rechte an einer zugelassenen Arzneispezialität durch Rechtsgeschäft unter Lebenden oder im Erbwege vom Zulassungsinhaber auf einen anderen gemäß § 14 zur Antragstellung auf Zulassung dieser Arzneispezialität Berechtigten über, so sind dem Bundesamt für Sicherheit im Gesundheitswesen
 - 1. sofern es sich um ein Rechtsgeschäft unter Lebenden handelt, vom bisherigen Zulassungsinhaber eine Verzichtserklärung auf die Zulassung der Arzneispezialität und
 - 2. von demjenigen, auf den die Rechte an der Arzneispezialität übergegangen sind, eine Übernahmeerklärung sowie alle gemäß § 24 erforderlichen Mitteilungen
-vorzulegen. Nach Einlangen dieser Erklärungen im Bundeskanzleramt gilt der Berechtigte im Sinne der Z 2 als Zulassungsinhaber der Arzneispezialität. Er tritt in alle Rechte und Pflichten ein, die im Zusammenhang mit der Zulassung der Arzneispezialität stehen.
+vorzulegen. Nach Einlangen dieser Erklärungen im Bundesamt für Sicherheit im Gesundheitswesen gilt der Berechtigte im Sinne der Z 2 als Zulassungsinhaber der Arzneispezialität. Er tritt in alle Rechte und Pflichten ein, die im Zusammenhang mit der Zulassung der Arzneispezialität stehen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12139699","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
@@ -701,7 +702,7 @@ vorzulegen. Nach Einlangen dieser Erklärungen im Bundeskanzleramt gilt der Bere
 (2) Die Zulassung der Änderung einer Arzneispezialität ist erforderlichenfalls unter Vorschreibung solcher Auflagen zu erteilen, deren Erfüllung den Schutz der Gesundheit von Mensch oder Tier oder die Arzneimittelsicherheit gewährleisten soll.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40051359","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40068766","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Chargenfreigabe**
 § 26. (1) Der Chargenfreigabe unterliegen folgende für die Anwendung am oder im Menschen bestimmte Arzneispezialitäten:
@@ -711,14 +712,14 @@ vorzulegen. Nach Einlangen dieser Erklärungen im Bundeskanzleramt gilt der Bere
   - b) für die Primärimmunisierung von Kleinkindern oder anderen Risikogruppen verwendete Arzneimittel,
   - c) bei Immunisierungsprogrammen im Rahmen des öffentlichen Gesundheitswesens verwendete Arzneimittel, oder um
   - d) Arzneispezialitäten handelt, die neu zugelassen oder mit Hilfe neuartiger Techniken hergestellt werden oder für einen bestimmten Hersteller neu sind. Diese Arzneispezialitäten unterliegen der Chargenfreigabe für einen näher zu bestimmenden Übergangszeitraum.
-Bei Arzneispezialitäten der Z 2 lit. d hat der Bundesminister für Gesundheit und Konsumentenschutz durch Bescheid festzulegen, ob die jeweiligen Arzneispezialitäten neu sind und für welchen Zeitraum oder welche Anzahl von Chargen sie der Chargenprüfung unterliegen.
+Bei Arzneispezialitäten der Z 2 lit. d hat das Bundesamt für Sicherheit im Gesundheitswesen durch Bescheid festzulegen, ob die jeweiligen Arzneispezialitäten neu sind und für welchen Zeitraum oder welche Anzahl von Chargen sie der Chargenprüfung unterliegen.
 (2) Der Chargenfreigabe unterliegen für die Anwendung am oder im Tier bestimmte immunologische Arzneispezialitäten, die aus Impfstoffen, Toxinen, Sera oder Allergenen bestehen und zur Abwehr von anzeigepflichtigen Tierseuchen gemäß § 16 Tierseuchengesetz, RGBl. Nr. 177/1909, bestimmt sind.
-(3) Arzneispezialitäten gemäß Abs. 1 und 2 dürfen unbeschadet der Bestimmungen über die Zulassung von Arzneispezialitäten im Inland nur abgegeben oder zur Abgabe bereitgehalten werden, wenn durch ein durch Verordnung des Bundesministers für soziale Sicherheit und Generationen benanntes Prüfinstitut festgestellt wurde, dass die Charge den im Rahmen der Zulassung genehmigten Spezifikationen, bei nicht zugelassenen Arzneispezialitäten dem Stand von Wissenschaft und Technik entspricht. Die Entscheidung darüber hat durch das benannte Institut binnen 60 Tagen nach Einreichung eines entsprechenden Antrags sowie der erforderlichen Unterlagen zu erfolgen. Sie ist dem Antragsteller unverzüglich zur Kenntnis zu bringen. Kommt es binnen 60 Tagen zu keiner positiven Stellungnahme, kann der Antragsteller binnen 14 Tagen beim Bundesministerium für soziale Sicherheit und Generationen einen Antrag auf Entscheidung durch den Bundesminister für soziale Sicherheit und Generationen stellen.
-(4) Der Bundesminister für soziale Sicherheit und Generationen hat über Antrag eine Ausnahme vom Erfordernis der Chargenfreigabe im Sinne des Abs. 3 zu verfügen, wenn dies im Hinblick auf die besondere Beschaffenheit, die Art der Anwendung oder das Anwendungsgebiet dieser Arzneispezialität ohne Beeinträchtigung der Arzneimittelsicherheit gerechtfertigt ist. Die Ausnahme ist zu widerrufen, wenn die Voraussetzungen dafür nicht vorliegen. Ausländische Arzneispezialitäten, die für eine Zweckbestimmung im Sinne des § 5 Abs. 1 Z 6 bis 11 und Z 13 bis 15 Arzneiwareneinfuhrgesetz eingeführt werden, unterliegen nicht der Chargenfreigabe. Arzneispezialitäten, die durch die staatliche Prüfstelle einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum geprüft und mit der in Österreich genehmigten Spezifikationen konform sind, unterliegen ebenfalls nicht der Chargenprüfung.
+(3) Arzneispezialitäten gemäß Abs. 1 und 2 dürfen unbeschadet der Bestimmungen über die Zulassung von Arzneispezialitäten im Inland nur abgegeben oder zur Abgabe bereitgehalten werden, wenn durch ein durch Verordnung des Bundesministers für soziale Sicherheit und Generationen benanntes Prüfinstitut festgestellt wurde, dass die Charge den im Rahmen der Zulassung genehmigten Spezifikationen, bei nicht zugelassenen Arzneispezialitäten dem Stand von Wissenschaft und Technik entspricht. Die Entscheidung darüber hat durch das benannte Institut binnen 60 Tagen nach Einreichung eines entsprechenden Antrags sowie der erforderlichen Unterlagen zu erfolgen. Sie ist dem Antragsteller unverzüglich zur Kenntnis zu bringen. Kommt es binnen 60 Tagen zu keiner positiven Stellungnahme, kann der Antragsteller binnen 14 Tagen beim Bundesamt für Sicherheit im Gesundheitswesen einen Antrag auf Entscheidung durch dieses stellen.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat über Antrag eine Ausnahme vom Erfordernis der Chargenfreigabe im Sinne des Abs. 3 zu verfügen, wenn dies im Hinblick auf die besondere Beschaffenheit, die Art der Anwendung oder das Anwendungsgebiet dieser Arzneispezialität ohne Beeinträchtigung der Arzneimittelsicherheit gerechtfertigt ist. Die Ausnahme ist zu widerrufen, wenn die Voraussetzungen dafür nicht vorliegen. Ausländische Arzneispezialitäten, die für eine Zweckbestimmung im Sinne des § 5 Abs. 1 Z 6 bis 11 und Z 13 bis 15 Arzneiwareneinfuhrgesetz eingeführt werden, unterliegen nicht der Chargenfreigabe. Arzneispezialitäten, die durch die staatliche Prüfstelle einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum geprüft und mit der in Österreich genehmigten Spezifikationen konform sind, unterliegen ebenfalls nicht der Chargenprüfung.
 (5) Bei der Beurteilung der Charge finden folgende Grundsätze Anwendung:
 - 1. Das durch Verordnung des Bundesministers für Gesundheit, Sport und Konsumentenschutz benannte Prüfinstitut kann eine Beurteilung ohne Durchführung einer zusätzlichen analytischen Prüfung abgeben, wenn Herstellungs- und Kontrollmethoden die erforderliche Qualität, Sicherheit und Unbedenklichkeit gewährleisten.
 - 2. Führt ein benanntes Prüfinstitut eine analytische Prüfung durch, so ist diese anhand der im Rahmen des Zulassungsverfahrens festgelegten und im Zuge der Antragstellung gegebenenfalls zur Verfügung gestellten Proben des Endproduktes bzw. der Proben von bestimmten Zwischenprodukten (Bulk-Chargen) durchzuführen. Es ist sicherzustellen, daß das Produkt den im Rahmen der Zulassung genehmigten Spezifikationen entspricht.
-- 3. Kann das vom Bundesminister für Gesundheit, Sport und Konsumentenschutz benannte Prüfinstitut aufgrund der vorgelegten Kontrollberichte und gegebenenfalls der erhobenen analytischen Ergebnisse die in den Zulassungsunterlagen definierte Qualität nicht bestätigen, so hat das Institut den Prüfbericht mit Begründung umgehend an den Bundesminister für Gesundheit, Sport und Konsumentenschutz weiterzuleiten. Dieser hat im Falle eines Antrags auf Entscheidung durch den Bundesminister für Gesundheit, Sport und Konsumentenschutz den Antragsteller anzuhören und binnen 30 Tagen nach Einlangen des Antrages über die Chargenfreigabe durch Bescheid zu entscheiden; Ergibt sich aus dem Prüfbericht und der Begründung die Notwendigkeit der Durchführung einer zusätzlichen analytischen Prüfung, so wird diese 30-Tage-Frist für die Dauer dieser Prüfung gehemmt.
+- 3. Kann das vom Bundesminister für Gesundheit und Frauen benannte Prüfinstitut aufgrund der vorgelegten Kontrollberichte und gegebenenfalls der erhobenen analytischen Ergebnisse die in den Zulassungsunterlagen definierte Qualität nicht bestätigen, so hat das Institut den Prüfbericht mit Begründung umgehend an das Bundesamt für Sicherheit im Gesundheitswesen weiterzuleiten. Dieses hat im Falle eines Antrags auf Entscheidung durch das Bundesamt den Antragsteller anzuhören und binnen 30 Tagen nach Einlangen des Antrages über die Chargenfreigabe durch Bescheid zu entscheiden; ergibt sich aus dem Prüfbericht und der Begründung die Notwendigkeit der Durchführung einer zusätzlichen analytischen Prüfung, so wird der Ablauf dieser 30-Tage-Frist für die Dauer dieser Prüfung gehemmt.
 (6) Die Ausfuhr von Arzneispezialitäten, für die keine Prüfung gemäß Abs. 3 bis 5 beantragt wurde, ist nur dann zulässig, wenn die Gesundheitsbehörde des Bestimmungslandes über das Absehen von einer Chargenprüfung in Österreich informiert wurde und diesen Umstand nachweislich zur Kenntnis nimmt.
 (7) Der Bundesminister für Gesundheit und Konsumentenschutz kann unter Bedachtnahme auf die Arzneimittelsicherheit nähere Bestimmungen über die Chargenfreigabe erlassen.
 (8) Wenn dies unter Bedachtnahme auf die Arzneimittelsicherheit erforderlich erscheint, hat der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung Arzneispezialitäten gemäß Abs. 1 und 2 zu bestimmen, die nur in Verkehr gebracht werden dürfen, wenn der Handelspackung eine der darin enthaltenen Arzneimittelstückzahl entsprechende Anzahl von Klebeetiketten beigefügt ist, die die Identifizierung der Arzneispezialität und der jeweiligen Charge ermöglichen. Die Verordnung hat auch nähere Bestimmungen über Inhalt, Form, Größe und Beschaffenheit sowie Art der Beifügung der Klebeetiketten zu enthalten.
@@ -732,10 +733,10 @@ Bei Arzneispezialitäten der Z 2 lit. d hat der Bundesminister für Gesundheit u
 (3) Wenn zwischen der Europäischen Union und dem Ausfuhrland entsprechende Vereinbarungen getroffen worden sind, die gewährleisten, daß der Hersteller des Arzneimittels bei der Herstellung Vorschriften befolgt, die mindestens den im Rahmen der Europäischen Union gemeinschaftsrechtlich festgelegten Vorschriften entsprechen, und daß die Kontrollen im Sinne des Abs. 1 bereits im Ausfuhrland durchgeführt worden sind, so ist der pharmazeutische Unternehmer von der Verpflichtung im Sinne des Abs. 1 befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40027567","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 27","id":"NOR40068775","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Arzneispezialitätenregister**
-§ 27. (1) In ein beim Bundesministerium für soziale Sicherheit und Generationen zu führendes Register (Arzneispezialitätenregister) sind
+§ 27. (1) In ein beim Bundesamt für Sicherheit im Gesundheitswesen zu führendes Register (Arzneispezialitätenregister) sind
 - 1. zugelassene Arzneispezialitäten und
 - 2. homöopathische Arzneispezialitäten im Sinne des § 11 Abs. 2a, sofern deren Registrierung nicht gemäß § 16a Abs. 2 abzulehnen ist,
 unter einer fortlaufenden Nummer (Zulassungs- oder Registernummer) einzutragen. Arzneispezialitäten, die auf der Grundlage einer Genehmigung gemäß § 20a in Verkehr gebracht werden, sind unter der Zulassungsnummer der entsprechenden gemäß § 11 zugelassenen Arzneispezialität (Bezugszulassung) aufzunehmen. Diese ist jedoch durch einen Hinweis auf die Tatsache des Parallelimports sowie dessen Reihung zu ergänzen.
@@ -779,14 +780,14 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 § 31. Der Sponsor hat detaillierte Verfahrensvorschriften (SOPs) zu erarbeiten und für deren Einhaltung Sorge zu tragen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40051363","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40068776","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 § 32. (1) Der Sponsor hat
 - 1. den Prüfer unter Berücksichtigung seiner Eignung und der örtlichen Gegebenheiten und Möglichkeiten der Prüfstelle auszuwählen,
 - 2. sich der Zustimmung des Prüfers zu versichern, die klinische Prüfung gemäß dem Prüfplan und den Bestimmungen dieses Bundesgesetzes durchzuführen,
 - 3. den Prüfplan zu beurteilen und gegebenenfalls durch seine Unterschrift zu bestätigen sowie bei allfälligen Änderungen im Sinne des § 37a vorzugehen,
 - 4. den Prüfer über nichtklinische und gegebenenfalls vorhandene klinische Daten und Ergebnisse auch in schriftlicher Form zu informieren, wobei die Pflicht zur unverzüglichen Information auch hinsichtlich jeder relevanten neuen Information, die während des Verlaufs der klinischen Prüfung verfügbar wird, besteht,
-- 5. vor Beginn der klinischen Prüfung einen ordnungsgemäßen Antrag auf Genehmigung der klinischen Prüfung gemäß § 40 Abs. 1 zu stellen, die Ethikkommission zu befassen und die Beendigung der klinischen Prüfung dem Bundesministerium für Gesundheit und Frauen und der Ethikkommission innerhalb von 90 Tagen, bei vorzeitiger Beendigung innerhalb von 15 Tagen unter eindeutiger Angabe aller Gründe für den Abbruch, zu melden,
+- 5. vor Beginn der klinischen Prüfung einen ordnungsgemäßen Antrag auf Genehmigung der klinischen Prüfung gemäß § 40 Abs. 1 zu stellen, die Ethikkommission zu befassen und die Beendigung der klinischen Prüfung dem Bundesamt für Sicherheit im Gesundheitswesen und der Ethikkommission innerhalb von 90 Tagen, bei vorzeitiger Beendigung innerhalb von 15 Tagen unter eindeutiger Angabe aller Gründe für den Abbruch, zu melden,
 - 6. die Durchführung der klinischen Prüfung an einer Krankenanstalt vor deren Beginn sowie deren Beendigung dem ärztlichen Leiter der Krankenanstalt zu melden,
 - 7. das ausreichend charakterisierte und gekennzeichnete Prüfpräparat, dessen Herstellung nach einer Betriebsordnung gemäß § 62 oder, sofern die Prüfsubstanz nicht in Österreich hergestellt wurde, jedenfalls den international anerkannten Standards entsprechend erfolgt ist, nach Maßgabe des Abs. 3 zur Verfügung zu stellen,
 - 8. dafür zu sorgen, daß fachlich qualifizierte Monitore und erforderlichenfalls unterstützendes Forschungspersonal zur Verfügung stehen,
@@ -794,7 +795,7 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 - 10. die Fertigstellung eines zusammenfassenden Abschlußberichtes der klinischen Prüfung sicherzustellen,
 - 11. unter Bedachtnahme auf Abs. 2 eine Personenschadenversicherung abzuschließen, die alle Schäden abdeckt, die an Leben und Gesundheit des Prüfungsteilnehmers durch die an ihm durchgeführten Maßnahmen der klinischen Prüfung verursacht werden können und für die der Prüfer zu haften hätte, wenn ihn Verschulden (§ 1295 ABGB) träfe, mit Ausnahme von Schäden auf Grund von Veränderungen des Erbmaterials in Zellen der Keimbahn,
 - 12. für den Fall, daß der Sponsor nicht gleichzeitig der Prüfer ist, zu klären, ob der Prüfer eine ausreichende Haftpflicht und Rechtsschutzversicherung hat, erforderlichenfalls dem Prüfer aus der mit der klinischen Prüfung verbundenen Gefahrenerhöhung erwachsende Mehrkosten für eigene Versicherungen angemessen zu ersetzen oder auf eigene Rechnung geeignete Versicherungen zugunsten des Prüfers abzuschließen,
-- 13. mit dem Prüfer über die Verteilung der Verantwortlichkeiten hinsichtlich der Befassung der Ethikkommission, der Datenübermittlung und -aufbewahrung, biometrischen Auswertung, Berichterstellung und Veröffentlichungsmodalitäten entsprechende Vereinbarungen zu treffen und
+- 13. mit dem Prüfer über die Verteilung der Verantwortlichkeiten hinsichtlich der Befassung der Ethikkommission, der Datenübermittlung und aufbewahrung, biometrischen Auswertung, Berichterstellung und Veröffentlichungsmodalitäten entsprechende Vereinbarungen zu treffen und
 - 14. dafür zu sorgen, dass dem Prüfungsteilnehmer eine Kontaktstelle zur Verfügung steht, bei welcher der Prüfungsteilnehmer selbständig oder unter Mithilfe des Patientenanwalts weitere Informationen einholen kann, und
 - 15. für die von der Ethikkommission vorzunehmende Beurteilung einen Kostenbeitrag zu entrichten.
 (2) Die Personenschadenversicherung (Abs. 1 Z 11) ist unter Beachtung folgender Grundsätze abzuschließen:
@@ -828,14 +829,14 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 - 6. einen schriftlichen Bericht an den Sponsor nach jedem Besuch beim Prüfer sowie über jeden im Zusammenhang mit der klinischen Prüfung wesentlichen Kontakt zu übermitteln.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40051365","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40068777","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Prüfer**
 § 35. (1) Prüfer darf nur ein Arzt oder Zahnarzt sein, der zur selbständigen Ausübung seines Berufes in Österreich berechtigt ist, und
 - 1. über entsprechende Kenntnisse und Erfahrungen auf dem Gebiet der klinischen Prüfung von Arzneimitteln verfügt,
 - 2. über entsprechende Kenntnisse und Erfahrungen auf dem vorgesehenen Indikationsgebiet und
 - 3. über Kenntnisse auf den einschlägigen Gebieten der nichtklinischen Medizin, insbesondere auch über Biometrie, verfügt.
-(2) Der Nachweis über die genannten Eignungskriterien ist seitens des Prüfers dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz sowie dem Sponsor zu erbringen. Falls der Prüfer auf einem der Teilgebiete gemäß Abs. 1 Z 3 nicht die entsprechenden Kenntnisse und Erfahrungen besitzt, sind von ihm einschlägige Fachkräfte mitverantwortlich beizuziehen.
+(2) Der Nachweis über die genannten Eignungskriterien ist seitens des Prüfers dem Bundesamt für Sicherheit im Gesundheitswesen sowie dem Sponsor zu erbringen. Falls der Prüfer auf einem der Teilgebiete gemäß Abs. 1 Z 3 nicht die entsprechenden Kenntnisse und Erfahrungen besitzt, sind von ihm einschlägige Fachkräfte mitverantwortlich beizuziehen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40051366","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
@@ -872,13 +873,13 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 (7) Jede Publikation einer klinischen Prüfung hat Angaben darüber zu enthalten; wer Sponsor dieser klinischen Prüfung war.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40051367","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 37a","id":"NOR40068778","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Änderungen am Prüfplan**
-§ 37a. (1) Nach dem Beginn der klinischen Prüfung kann der Sponsor am Prüfplan Änderungen vornehmen. Wenn diese Änderungen bedeutsam sind und sich auf die Sicherheit der Prüfungsteilnehmer auswirken oder die Auslegung der wissenschaftlichen Dokumente, auf die die Durchführung der Prüfung gestützt wird, beeinflussen können oder wenn sie unter irgendeinem anderen Gesichtspunkt von Bedeutung sind, hat der Sponsor das Bundesministerium für Gesundheit und Frauen und die zuständige Ethikkommission über sämtliche Gründe und den Inhalt der Änderungen zu informieren.
+§ 37a. (1) Nach dem Beginn der klinischen Prüfung kann der Sponsor am Prüfplan Änderungen vornehmen. Wenn diese Änderungen bedeutsam sind und sich auf die Sicherheit der Prüfungsteilnehmer auswirken oder die Auslegung der wissenschaftlichen Dokumente, auf die die Durchführung der Prüfung gestützt wird, beeinflussen können oder wenn sie unter irgendeinem anderen Gesichtspunkt von Bedeutung sind, hat der Sponsor das Bundesamt für Sicherheit im Gesundheitswesen und die zuständige Ethikkommission über sämtliche Gründe und den Inhalt der Änderungen zu informieren.
 (2) Die zuständige Ethikkommission hat auf der Grundlage der in § 41a Abs. 1 angeführten Kriterien und in Übereinstimmung mit § 41b innerhalb von höchstens 35 Tagen ab dem Zeitpunkt des Eingangs des ordnungsgemäßen Änderungsvorschlags eine Stellungnahme abzugeben.
-(3) Gibt die Ethikkommission keine befürwortende Stellungnahme ab oder bestehen aus Sicht des Bundesministeriums für Gesundheit und Frauen andere Einwände gegen die geplanten Änderungen am Prüfplan, so hat der Bundesminister für Gesundheit und Frauen die Änderung des Prüfplans für den Fall zu untersagen, dass der Sponsor die Einwände nicht berücksichtigt.
-(4) Unbeschadet der Abs. 1 bis 3 haben der Sponsor und der Prüfer unter bestimmten Umständen, insbesondere bei jeglichem neuen Umstand betreffend den Ablauf der Prüfung oder die Entwicklung eines Prüfpräparates, der die Sicherheit der Prüfungsteilnehmer beeinträchtigen kann, die dringend gebotenen Sicherheitsmaßnahmen zu ergreifen, um die Prüfungsteilnehmer vor unmittelbarer Gefahr zu schützen. Der Sponsor hat unverzüglich das Bundesministerium für Gesundheit und Frauen über diese neuen Umstände und die getroffenen Maßnahmen zu unterrichten und dafür zu sorgen, dass gleichzeitig die zuständige Ethikkommission unterrichtet wird.
+(3) Gibt die Ethikkommission keine befürwortende Stellungnahme ab oder bestehen aus Sicht des Bundesamtes für Sicherheit im Gesundheitswesen andere Einwände gegen die geplanten Änderungen am Prüfplan, so hat das Bundesamt für Sicherheit im Gesundheitswesen die Änderung des Prüfplans für den Fall zu untersagen, dass der Sponsor die Einwände nicht berücksichtigt.
+(4) Unbeschadet der Abs. 1 bis 3 haben der Sponsor und der Prüfer unter bestimmten Umständen, insbesondere bei jeglichem neuen Umstand betreffend den Ablauf der Prüfung oder die Entwicklung eines Prüfpräparates, der die Sicherheit der Prüfungsteilnehmer beeinträchtigen kann, die dringend gebotenen Sicherheitsmaßnahmen zu ergreifen, um die Prüfungsteilnehmer vor unmittelbarer Gefahr zu schützen. Der Sponsor hat unverzüglich das Bundesamt für Sicherheit im Gesundheitswesen über diese neuen Umstände und die getroffenen Maßnahmen zu unterrichten und dafür zu sorgen, dass gleichzeitig die zuständige Ethikkommission unterrichtet wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40051368","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
@@ -896,17 +897,18 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 (4) Die Prüfungsteilnehmer, gegebenenfalls die Erziehungsberechtigten bzw. Sachwalter, müssen über den Versicherungsschutz im Sinne des § 32 Abs. 1 Z 11 informiert werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40051370","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 40","id":"NOR40068779","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Beginn der klinischen Prüfung**
-§ 40. (1) Vor Beginn einer klinischen Prüfung hat der Sponsor beim Bundesministerium für Gesundheit und Frauen einen ordnungsgemäßen Genehmigungsantrag zu stellen und dabei alle für die Beurteilung der klinischen Prüfung erforderlichen Unterlagen vorzulegen. Weiters hat der Sponsor die Stellungnahme einer Ethikkommission einzuholen. Die Befassung der Ethikkommission kann nach Wahl des Sponsors vor der Antragstellung an das Bundesministerium für Gesundheit und Frauen oder gleichzeitig mit dieser erfolgen.
-(2) Die Prüfung eines Antrags durch den Bundesminister für Gesundheit und Frauen hat ohne unnötigen Aufschub, spätestens aber innerhalb von 35 Tagen zu erfolgen. Der Bundesminister für Gesundheit und Frauen hat dabei die Ordnungsgemäßheit des Antrags und die grundsätzliche Rechtfertigung und Relevanz des Vorhabens zu überprüfen. Äußert sich der Bundesminister für Gesundheit und Frauen nicht innerhalb von 35 Tagen, so gilt der Antrag vorbehaltlich des Abs. 4 als genehmigt. Diese Fristen gelten nicht für klinische Prüfungen im Sinne des Abs. 5.
-(3) Teilt der Bundesminister für Gesundheit und Frauen dem Sponsor mit Bescheid einen begründeten Einwand mit, kann dieser ein einziges Mal den Antrag inhaltlich ändern, um den vorgebrachten Einwand zu berücksichtigen. Dafür ist eine angemessene Frist einzuräumen. Ändert der Sponsor den Antrag nicht entsprechend ab, ist der Antrag mit dem Bescheid des Bundesministers für Gesundheit und Frauen abgelehnt.
-(4) Hat die Ethikkommission im Verfahren gemäß §§ 41a und 41b keine befürwortende Stellungnahme abgegeben, so hat der Bundesminister für Gesundheit und Frauen die Durchführung der klinischen Prüfung für den Fall zu untersagen, dass der Sponsor die Einwände der Ethikkommission nicht berücksichtigt. Die Untersagung der klinischen Prüfung hat innerhalb von 60 Tagen nach Eingang des Antrags zu erfolgen. Von einer Untersagung kann der Bundesminister für Gesundheit und Frauen nur Abstand nehmen, sofern er den Arzneimittelbeirat mit der klinischen Prüfung befasst und dieser die Durchführung der klinischen Prüfung befürwortet.
-(5) Einer Genehmigung durch Bescheid des Bundesministers für Gesundheit und Frauen bedarf der Beginn einer klinischen Prüfung im Zusammenhang mit Arzneimitteln für Gentherapie, für somatische Zelltherapie, einschließlich der xenogenen Zelltherapie, sowie mit allen Arzneimitteln, die gentechnisch veränderte Organismen im Sinne des § 4 Z 3 des Gentechnikgesetzes, BGBl. Nr. 510/1994, enthalten.
-(6) Der Bundesminister für Gesundheit und Frauen hat über Anträge gemäß Abs. 5 ohne unnötigen Aufschub, spätestens aber innerhalb von 90 Tagen nach Einlangen des Antrages zu entscheiden. In Fällen, in denen ein beratendes Gremium befasst wird, verlängert sich diese Frist um weitere 90 Tage.
-(7) Für eine klinische Prüfung im Zusammenhang mit Arzneimitteln für Gentherapie gelten neben den Bestimmungen dieses Gesetzes die Genehmigungserfordernisse der §§ 74 bis 79 des Gentechnikgesetzes. Eine nach diesen Bestimmungen erteilte Genehmigung ersetzt im Rahmen ihres Geltungsumfanges die Genehmigung gemäß Abs. 5.
-(8) Für die Genehmigung einer klinischen Prüfung von Arzneimitteln, die gentechnisch veränderte Organismen enthalten, sind die §§ 76 bis 79 des Gentechnikgesetzes mit der Maßgabe anzuwenden, dass auch die klinische Prüfung solcher Arzneimittel diesbezüglich wie eine Gentherapie behandelt wird. Eine nach den Bestimmungen des Gentechnikgesetzes erteilte Genehmigung ersetzt im Rahmen ihres Geltungsumfanges die Genehmigung gemäß Abs. 5.
+§ 40. (1) Vor Beginn einer klinischen Prüfung hat der Sponsor beim Bundesamt für Sicherheit im Gesundheitswesen einen ordnungsgemäßen Genehmigungsantrag zu stellen und dabei alle für die Beurteilung der klinischen Prüfung erforderlichen Unterlagen vorzulegen. Weiters hat der Sponsor die Stellungnahme einer Ethikkommission einzuholen. Die Befassung der Ethikkommission kann nach Wahl des Sponsors vor der Antragstellung an das Bundesamt oder gleichzeitig mit dieser erfolgen.
+(2) Die Prüfung eines Antrags durch das Bundesamt für Sicherheit im Gesundheitswesen hat ohne unnötigen Aufschub, spätestens aber innerhalb von 35 Tagen zu erfolgen. Das Bundesamt für Sicherheit im Gesundheitswesen hat dabei die Ordnungsgemäßheit des Antrags und die grundsätzliche Rechtfertigung und Relevanz des Vorhabens zu überprüfen. Äußert sich das Bundesamt für Sicherheit im Gesundheitswesen nicht innerhalb von 35 Tagen, so gilt der Antrag vorbehaltlich des Abs. 4 als genehmigt. Diese Fristen gelten nicht für klinische Prüfungen im Sinne des Abs. 5.
+(3) Teilt das Bundesamt für Sicherheit im Gesundheitswesen dem Sponsor mit Bescheid einen begründeten Einwand mit, kann dieser ein einziges Mal den Antrag inhaltlich ändern, um den vorgebrachten Einwand zu berücksichtigen. Dafür ist eine angemessene Frist einzuräumen. Ändert der Sponsor den Antrag nicht entsprechend ab, ist der Antrag mit dem Bescheid des Bundesamtes abgelehnt.
+(4) Hat die Ethikkommission im Verfahren gemäß §§ 41a und 41b keine befürwortende Stellungnahme abgegeben, so hat das Bundesamt für Sicherheit im Gesundheitswesen die Durchführung der klinischen Prüfung für den Fall zu untersagen, dass der Sponsor die Einwände der Ethikkommission nicht berücksichtigt. Die Untersagung der klinischen Prüfung hat innerhalb von 60 Tagen nach Eingang des Antrags zu erfolgen. Von einer Untersagung kann das Bundesamt für Sicherheit im Gesundheitswesen nur Abstand nehmen, sofern es den Arzneimittelbeirat mit der klinischen Prüfung befasst und dieser die Durchführung der klinischen Prüfung befürwortet.
+(5) Einer Genehmigung durch Bescheid des Bundesamtes für Sicherheit im Gesundheitswesen bedarf der Beginn einer klinischen Prüfung im Zusammenhang mit Arzneimitteln für somatische Zelltherapie einschließlich der xenogenen Zelltherapie.
+(6) Einer Genehmigung durch Bescheid des Bundesministers für Gesundheit und Frauen bedarf der Beginn einer klinischen Prüfung im Zusammenhang mit Arzneimitteln für Gentherapie und mit allen Arzneimitteln, die gentechnisch veränderte Organismen im Sinne des § 4 Z 3 des Gentechnikgesetzes, BGBl. Nr. 510/1994, enthalten.
+(7) Das Bundesamt für Sicherheit im Gesundheitswesen hat über Anträge gemäß Abs. 5 und der Bundesminister für Gesundheit und Frauen hat über Anträge gemäß Abs. 6 ohne unnötigen Aufschub, spätestens aber innerhalb von 90 Tagen nach Einlangen des Antrages zu entscheiden. In Fällen, in denen ein beratendes Gremium befasst wird, verlängert sich diese Frist um weitere 90 Tage.
+(8) Für eine klinische Prüfung im Zusammenhang mit Arzneimitteln für Gentherapie gelten neben den Bestimmungen dieses Gesetzes die Genehmigungserfordernisse der §§ 74 bis 79 des Gentechnikgesetzes. Eine nach diesen Bestimmungen erteilte Genehmigung ersetzt im Rahmen ihres Geltungsumfanges die Genehmigung gemäß Abs. 6.
+(9) Für die Genehmigung einer klinischen Prüfung von Arzneimitteln, die gentechnisch veränderte Organismen enthalten, sind die §§ 76 bis 79 des Gentechnikgesetzes mit der Maßgabe anzuwenden, dass auch die klinische Prüfung solcher Arzneimittel diesbezüglich wie eine Gentherapie behandelt wird. Eine nach den Bestimmungen des Gentechnikgesetzes erteilte Genehmigung ersetzt im Rahmen ihres Geltungsumfanges die Genehmigung gemäß Abs. 6.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40051371","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
@@ -927,7 +929,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Der Landeshauptmann ist berechtigt, vom Sponsor einen Kostenbeitrag entsprechend der erfahrungsgemäß im Durchschnitt erwachsenden Kosten einer Beurteilung im Rahmen einer klinischen Prüfung zu verlangen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40051372","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 41a","id":"NOR40068780","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 § 41a. (1) Die in Ausführung des § 8c des Bundesgesetzes über Krankenanstalten und Kuranstalten nach landesrechtlichen Bestimmungen, die nach universitätsrechtlichen Bestimmungen und die gemäß § 41 eingerichteten Ethikkommissionen haben die in den Abs. 2 bis 7 enthaltenen Regelungen über das Verfahren einzuhalten und in ihrer Stellungnahme insbesondere zu berücksichtigen:
 - 1. die Relevanz der klinischen Prüfung und ihre Planung,
@@ -944,7 +946,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Nach Eingang eines Antrags hat die Ethikkommission zu überprüfen, ob ein ordnungsgemäßer Genehmigungsantrag vorliegt und den Sponsor unverzüglich, spätestens aber innerhalb von fünf Werktagen nach Eingang des Antrags, darüber zu informieren.
 (4) Die Ethikkommission hat dem Sponsor Gelegenheit zu geben, im Rahmen der Sitzung zu den in Abs. 1 genannten Beurteilungsfeldern eine Stellungnahme abzugeben.
 (5) Die Ethikkommission hat ihre mit Gründen versehene Stellungnahme dem Sponsor innerhalb von 35 Tagen ab dem Stichtag zu übermitteln. Die Ethikkommission hat dabei darauf zu achten, dass auch die in Abs. 6 genannte Frist eingehalten wird. Dies gilt nicht bei Anträgen im Sinne des § 40 Abs. 5.
-(6) Die Ethikkommission hat dem Sponsor jedenfalls innerhalb von 60 Tagen und dem Bundesministerium für Gesundheit und Frauen innerhalb von 50 Tagen nach Eingang des ordnungsgemäßen Antrags eine mit Gründen versehene Stellungnahme zu übermitteln. Bei Anträgen im Sinne des § 40 Abs. 5 gelten die Fristen gemäß § 40 Abs. 6.
+(6) Die Ethikkommission hat dem Sponsor jedenfalls innerhalb von 60 Tagen und dem Bundesamt für Sicherheit im Gesundheitswesen innerhalb von 50 Tagen nach Eingang des ordnungsgemäßen Antrags eine mit Gründen versehene Stellungnahme zu übermitteln. Bei Anträgen im Sinne des § 40 Abs. 5 gelten die Fristen gemäß § 40 Abs. 6.
 (7) Während der Prüfung des Antrages kann die Ethikkommission nur ein einziges Mal zusätzliche Informationen zu den vom Antragsteller bereits vorgelegten Informationen anfordern. Die in den Abs. 5 und 6 vorgesehenen Fristen werden bis zum Eingang der zusätzlichen Information gehemmt.
 
 ## § 41b
@@ -962,13 +964,13 @@ zu berücksichtigen.
 (5) Der Sponsor hat den Ethikkommissionen, die für die in Aussicht genommenen Prüfzentren im Falle einer monozentrischen klinischen Prüfung lokal zuständig wären, alle Unterlagen gleichzeitig mit der Antragstellung bei der nach Abs. 2 kundgemachten Ethikkommission zu übermitteln.
 
 ## § 41c
-<!-- {"label":"§ 41c","id":"NOR40051374","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 41c","id":"NOR40068781","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Aussetzung und Untersagung der klinischen Prüfung**
-§ 41c. (1) Sofern der Bundesminister für Gesundheit und Frauen objektive Gründe zu der Annahme hat, dass die Voraussetzungen des Genehmigungsantrages gemäß § 40 Abs. 1 nicht mehr gegeben sind, oder über Informationen verfügt, die hinsichtlich der Unbedenklichkeit oder der wissenschaftlichen Grundlage der klinischen Prüfung Bedenken hervorrufen, kann dieser die klinische Prüfung aussetzen oder untersagen.
+§ 41c. (1) Sofern das Bundesamt für Sicherheit im Gesundheitswesen objektive Gründe zu der Annahme hat, dass die Voraussetzungen des Genehmigungsantrages gemäß § 40 Abs. 1 nicht mehr gegeben sind, oder über Informationen verfügt, die hinsichtlich der Unbedenklichkeit oder der wissenschaftlichen Grundlage der klinischen Prüfung Bedenken hervorrufen, kann dieser die klinische Prüfung aussetzen oder untersagen.
 (2) Vor der Entscheidung gemäß Abs. 1 ist, außer bei Gefahr in Verzug, der Sponsor zu hören und der Prüfer zu informieren. Der Sponsor muss seine Stellungnahme innerhalb einer Woche abgeben.
-(3) Der Bundesminister für Gesundheit und Frauen hat die anderen zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, die betreffende Ethikkommission, die Europäische Agentur zur Beurteilung von Arzneimitteln und die Kommission unter Angabe der Gründe über seine Entscheidung, die klinische Prüfung auszusetzen oder zu untersagen, zu informieren.
-(4) Hat der Bundesminister für Gesundheit und Frauen objektive Gründe für die Annahme, dass der Sponsor oder der Prüfer oder jeder sonstige an der klinischen Prüfung Beteiligte seine Verpflichtungen nicht mehr erfüllt, so hat es den Betreffenden umgehend zu informieren, ihm Gelegenheit zur Stellungnahme zu geben und ihm sodann einen Aktionsplan mitzuteilen, den er durchführen muss, um Abhilfe zu schaffen. Der Bundesminister für Gesundheit und Frauen hat die anderen zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, die Ethikkommission und die Kommission unverzüglich über diesen Aktionsplan zu unterrichten.
+(3) Das Bundesamt für Sicherheit im Gesundheitswesen hat die anderen zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, die betreffende Ethikkommission, die Europäische Agentur zur Beurteilung von Arzneimitteln und die Kommission unter Angabe der Gründe über seine Entscheidung, die klinische Prüfung auszusetzen oder zu untersagen, zu informieren.
+(4) Hat das Bundesamt für Sicherheit im Gesundheitwesen (Anm.: richtig: Gesundheitswesen) objektive Gründe für die Annahme, dass der Sponsor oder der Prüfer oder jeder sonstige an der klinischen Prüfung Beteiligte seine Verpflichtungen nicht mehr erfüllt, so hat es den Betreffenden umgehend zu informieren, ihm Gelegenheit zur Stellungnahme zu geben und ihm sodann einen Aktionsplan mitzuteilen, den er durchführen muss, um Abhilfe zu schaffen. Das Bundesamt für Sicherheit im Gesundheitswesen hat die anderen zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, die Ethikkommission und die Kommission unverzüglich über diesen Aktionsplan zu unterrichten.
 
 ## § 41d
 <!-- {"label":"§ 41d","id":"NOR40051375","since":"2004-05-01"} -->
@@ -980,10 +982,10 @@ zu berücksichtigen.
 (4) Der Sponsor hat alle unerwünschten Ereignisse ausführlich zu dokumentieren, die ihm von den Prüfern mitgeteilt werden. Diese Aufzeichnungen sind den zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, über deren Anforderung vorzulegen.
 
 ## § 41e
-<!-- {"label":"§ 41e","id":"NOR40051376","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 41e","id":"NOR40068782","since":"2006-01-01"} -->
 
 **Meldungen über schwerwiegende Nebenwirkungen**
-§ 41e. (1) Der Sponsor hat dafür zu sorgen, dass alle wichtigen Informationen über mutmaßliche unerwartete schwerwiegende Nebenwirkungen, die im Rahmen der selben klinischen Prüfung im Inland oder im Ausland aufgetreten sind und die zu einem Todesfall geführt haben oder lebensbedrohlich sind, aufgezeichnet und dem Bundesministerium für Gesundheit und Frauen und den zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, und den betreffenden Ethikkommissionen so rasch wie möglich, auf jeden Fall aber binnen sieben Tagen, nachdem der Sponsor von dem betreffenden Fall Kenntnis erhalten hat, mitgeteilt werden und dass anschließend innerhalb einer erneuten Frist von acht Tagen entsprechende Auskünfte über die weiteren Maßnahmen übermittelt werden.
+§ 41e. (1) Der Sponsor hat dafür zu sorgen, dass alle wichtigen Informationen über mutmaßliche unerwartete schwerwiegende Nebenwirkungen, die im Rahmen der selben klinischen Prüfung im Inland oder im Ausland aufgetreten sind und die zu einem Todesfall geführt haben oder lebensbedrohlich sind, aufgezeichnet und dem Bundesamt für Sicherheit im Gesundheitswesen und den zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, und den betreffenden Ethikkommissionen so rasch wie möglich, auf jeden Fall aber binnen sieben Tagen, nachdem der Sponsor von dem betreffenden Fall Kenntnis erhalten hat, mitgeteilt werden und dass anschließend innerhalb einer erneuten Frist von acht Tagen entsprechende Auskünfte über die weiteren Maßnahmen übermittelt werden.
 (2) Alle anderen mutmaßlichen unerwarteten schwerwiegenden Nebenwirkungen, die im Rahmen der selben klinischen Prüfung im Inland oder Ausland aufgetreten sind, sind den im Abs. 1 genannten Behörden sowie den betreffenden Ethikkommissionen so rasch wie möglich, auf jeden Fall aber binnen 15 Tagen von dem Zeitpunkt an gerechnet, zu dem der Sponsor zuerst davon Kenntnis erhalten hat, mitzuteilen.
 (3) Der Sponsor hat auch den übrigen Prüfern der selben klinischen Prüfung Informationen im Sinne der Abs. 1 und 2 zu geben. Einmal jährlich während der gesamten Dauer der klinischen Prüfung hat der Sponsor den im Abs. 1 genannten Behörden und den betreffenden Ethikkommissionen eine Liste mit allen mutmaßlichen schwerwiegenden Nebenwirkungen, die während der gesamten Prüfungsdauer aufgetreten sind, sowie einen Bericht über die Sicherheit der Prüfungsteilnehmer vorzulegen.
 
@@ -1053,14 +1055,14 @@ zu berücksichtigen.
 (2) Die klinische Prüfung eines Arzneimittels darf an Personen, die auf gerichtliche oder behördliche Anordnung angehalten oder gemäß dem Unterbringungsgesetz untergebracht sind, nicht durchgeführt werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12137139","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
+<!-- {"label":"§ 46","id":"NOR40068783","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Umgang mit Daten**
 § 46. (1) Von Seiten des Sponsors, Monitors und Prüfers sind geeignete Maßnahmen für eine sorgfältige und vertrauliche Handhabung aller im Rahmen einer klinischen Prüfung anfallenden Daten zu setzen.
 (2) Der Prüfplan, die Dokumentation, die zwischen Prüfer und Sponsor getroffenen Vereinbarungen und alle anderen Dokumente, die im Zusammenhang mit der klinischen Prüfung erstellt wurden, müssen durch den Sponsor für einen Zeitraum von 15 Jahren nach Abschluß oder Abbruch der klinischen Prüfung aufbewahrt werden.
 (3) Der Prüfer hat dafür Sorge zu tragen, daß die Unterlagen betreffend die verschlüsselte Zuordnung zu den einzelnen Behandlungsgruppen für einen Zeitraum von 15 Jahren nach Abschluß oder Abbruch der klinischen Prüfung aufbewahrt werden.
 (4) Unbeschadet der Aufbewahrungspflicht gemäß Abs. 2 muß der Abschlußbericht durch den Sponsor oder späteren Zulassungsinhaber, 5 Jahre länger aufbewahrt werden als die Arzneispezialität in Österreich zugelassen ist.
-(5) Alle für die klinische Prüfung relevanten Daten und Dokumente müssen auf Anforderung dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz verfügbar gemacht werden.
+(5) Alle für die klinische Prüfung relevanten Daten und Dokumente müssen auf Anforderung dem Bundesministerium für Gesundheit und Frauen und dem Bundesamt für Sicherheit im Gesundheitswesen verfügbar gemacht werden.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR12133218","since":"1989-01-01"} -->
@@ -1068,7 +1070,7 @@ zu berücksichtigen.
 § 46a. Die klinische Prüfung eines Arzneimittels darf an Wehrpflichtigen, die einen Präsenzdienst leisten, nicht durchgeführt werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40051381","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 47","id":"NOR40068784","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Qualitätskontrolle und Qualitätssicherung**
 § 47. (1) Um das Ziel einer im Interesse aller Beteiligten optimal durchgeführten klinischen Prüfung zu erreichen, hat der Sponsor sich in einer Weise zu organisieren, daß die technischen, administrativen und ethischen Faktoren, welche die Qualität der klinischen Prüfung beeinflussen, beherrscht werden. Alle Lenkungsmaßnahmen müssen auf die Verhütung unzulänglicher Qualität abzielen. Verantwortung und Befugnis hinsichtlich jeder qualitätswirksamen Tätigkeit sind klar festzulegen. Der Sponsor hat ein adäquates System der Qualitätssicherung in Kraft zu setzen und anzuwenden.
@@ -1078,7 +1080,7 @@ zu berücksichtigen.
 (5) Ein vom Sponsor veranlaßtes Audit hat durch Stellen zu erfolgen, die unabhängig von den für die klinische Prüfung verantwortlichen sind.
 (6) Darüber hinaus sind alle in § 2a Abs. 7 zweiter Satz genannten Einrichtungen sowie jede Art von Daten für eine Inspektion jederzeit zugänglich zu machen. Prüfzentren einschließlich Laboratorien sowie jede Art von Daten sind auch für ein Audit jederzeit zugänglich zu machen.
 (7) Ziel einer Inspektion ist es, mittels objektiver, unabhängiger Überprüfung festzustellen, ob der in diesem Bundesgesetz vorgeschriebene Standard hinsichtlich der Planung, Durchführung und Auswertung klinischer Prüfungen eingehalten wird.
-(8) Entstehen dem Bundesministerium für Gesundheit und Konsumentenschutz anläßlich der Inspektion einer klinischen Prüfung Barauslagen, so sind diese dem Sponsor in Rechnung zu stellen, es sei denn, der Prüfer nimmt im Sinne des § 2a Abs. 15 die Aufgaben des Sponsors wahr.
+(8) Entstehen dem Bundesamt für Sicherheit im Gesundheitswesen anläßlich der Inspektion einer klinischen Prüfung Barauslagen, so sind diese dem Sponsor in Rechnung zu stellen, es sei denn, der Prüfer nimmt im Sinne des § 2a Abs. 15 die Aufgaben des Sponsors wahr.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12139705","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
@@ -1088,11 +1090,11 @@ zu berücksichtigen.
 (2) Der Bundesminister für Gesundheit und Konsumentenschutz hat unbeschadet des Tierversuchsgesetzes 1988, BGBl. Nr. 501/1989, unter Bedachtnahme auf die Richtlinie 81/852/EWG nähere Bestimmungen über die klinische Erprobung am Tier zu erlassen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40051382","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 49","id":"NOR40068785","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **IV. ABSCHNITT**
 **Arzneimittelbeirat**
-§ 49. (1) Zur Beratung des Bundesministers für Gesundheit und Frauen in allen Fragen des Arzneimittelwesens sowie zur Erstellung von Gutachten in Angelegenheiten dieses Bundesgesetzes ist beim Bundesministerium für Gesundheit und Frauen eine Kommission (Arzneimittelbeirat) einzurichten.
+§ 49. (1) Zur Beratung des Bundesministers für Gesundheit und Frauen und des Bundesamtes für Sicherheit im Gesundheitswesen in allen Fragen des Arzneimittelwesens sowie zur Erstellung von Gutachten in Angelegenheiten dieses Bundesgesetzes ist beim Bundesministerium für Gesundheit und Frauen eine Kommission (Arzneimittelbeirat) einzurichten.
 (2) Dem Arzneimittelbeirat haben als ständige Mitglieder anzugehören: je ein Vertreter aus den Gebieten
 - 1. Pharmazeutische Technologie,
 - 2. Innere Medizin,
@@ -1141,7 +1143,7 @@ beigezogen werden.
 (8) Zur Bearbeitung einzelner Sachgebiete kann der Arzneimittelbeirat fallweise Sachverständige beiziehen. Bestimmte Aufgaben können Ausschüssen zugewiesen werden. Sachverständige, die einem Ausschuß des Arzneimittelbeirates ständig angehören, ohne Mitglieder gemäß Abs. 2 oder 3 zu sein, sind vom Bundeskanzler für die in Abs. 4 genannte Zeit als Ausschußmitglieder zu bestellen.
 (9) Die Beratungen des Arzneimittelbeirates sind nach einer vom Bundesminister für Gesundheit und Umweltschutz zu erlassenden Geschäftsordnung zu führen.
 (10) Die Tätigkeit im Arzneimittelbeirat ist unbeschadet des Abs. 11 ehrenamtlich. Allfällige Reisekosten sind den Mitgliedern des Arzneimittelbeirates, deren Stellvertretern und den Sachverständigen, die gemäß Abs. 8 beigezogen werden, nach der höchsten Gebührenstufe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen.
-(11) Den Mitgliedern des Arzneimittelbeirates, die durch das Bundesministerium für Gesundheit und Frauen mit der Erstellung von Gutachten im Zusammenhang mit der Beurteilung von klinischen Prüfungen in Verfahren gemäß § 40 betraut wurden, gebührt eine in Bezug auf die Mühewaltung und den Zeitaufwand angemessene Entschädigung, welche der Sponsor der klinischen Prüfung zu tragen hat.
+(11) Den Mitgliedern des Arzneimittelbeirates, die durch das Bundesamt für Sicherheit im Gesundheitswesen mit der Erstellung von Gutachten im Zusammenhang mit der Beurteilung von klinischen Prüfungen in Verfahren gemäß § 40 betraut wurden, gebührt eine in Bezug auf die Mühewaltung und den Zeitaufwand angemessene Entschädigung, welche der Sponsor der klinischen Prüfung zu tragen hat.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12133222","since":"1984-04-01"} -->
@@ -1260,32 +1262,32 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (10) Rettungs- und Krankenbeförderungsdienste einer Gebietskörperschaft dürfen Arzneimittel, die sie zur Erfüllung ihrer Aufgaben im Rahmen der Rettung und Krankenbeförderung benötigen, aus jenen Anstaltsapotheken beziehen, die von Krankenanstalten betrieben werden, deren Träger diese Gebietskörperschaft ist.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40051385","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 58","id":"NOR40068786","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Abgabe von Ärztemustern**
 § 58. (1) Zulassungsinhaber dürfen Muster von zugelassenen Arzneispezialitäten an Ärzte, Zahnärzte, Tierärzte und Dentisten nur über deren schriftliche Anforderung, ausschließlich unentgeltlich und nach Aufbringung des deutlich lesbaren und nicht entfernbaren Hinweises “Unverkäufliches Ärztemuster” in der kleinsten Handelspackung nach Maßgabe des Abs. 2 abgeben. Diese Muster dürfen auch von den Empfängern nur unentgeltlich weitergegeben werden. Die Abgabe von Ärztemustern von Arzneispezialitäten, die psychotrope Substanzen oder Suchtstoffe enthalten, ist verboten.
 (2) Die Abgabe von unverkäuflichen Ärztemustern darf an Empfänger gemäß Abs. 1
 - 1. innerhalb eines Zeitraumes von einem Jahr nach erstmaliger Abgabe der Arzneispezialität im Sinne des § 57 in einer Anzahl, die zur Beurteilung des Behandlungserfolges bei höchstens zehn Patienten ausreicht, insgesamt jedoch höchstens im Ausmaß von 30 Ärztemustern einer Arzneispezialität je Empfänger, und
 - 2. nach Ablauf des in Z 1 genannten Zeitraumes pro Anforderung höchstens im Ausmaß von 2 Ärztemustern, an einen Empfänger jedoch höchstens im Ausmaß von fünf Ärztemustern einer Arzneispezialität im Jahr erfolgen.
-(3) Über die Empfänger von unverkäuflichen Ärztemustern sowie über Art, Umfang und Zeitpunkt der Abgabe derselben sind Nachweise zu führen und auf Verlangen dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz vorzulegen. Der Bundesminister hat durch Verordnung nähere Bestimmungen über Art und Form der Nachweise zu erlassen.
+(3) Über die Empfänger von unverkäuflichen Ärztemustern sowie über Art, Umfang und Zeitpunkt der Abgabe derselben sind Nachweise zu führen und auf Verlangen dem Bundesamt für Sicherheit im Gesundheitswesen vorzulegen. Der Bundesminister hat durch Verordnung nähere Bestimmungen über Art und Form der Nachweise zu erlassen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40051386","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 59","id":"NOR40068787","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Abgabe im Kleinen**
 § 59. (1) Arzneimittel dürfen nur durch Apotheken abgegeben werden, sofern in den §§ 57 und 58 oder im folgenden nichts anderes bestimmt ist.
 (2) Apothekeneigene Arzneispezialitäten dürfen nur durch die Apotheke abgegeben werden, in der sie ganz oder überwiegend hergestellt werden und deren Betreiber Zulassungsinhaber dieser apothekeneigenen Arzneispezialität ist.
 (3) Der Bundesminister für Gesundheit und Frauen hat im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit durch Verordnung jene Arzneimittel zu bestimmen, die selbst bei einer nach den Erfahrungen des täglichen Lebens vorhersehbaren nicht bestimmungsgemäßen Verwendung keine Gefährdung der Gesundheit oder des Lebens von Mensch oder Tier besorgen lassen und daher durch Drogisten oder durch Gewerbetreibende, die gemäß Gewerbeordnung 1994 zur Herstellung von Arzneimitteln berechtigt sind, abgegeben werden dürfen.
 (4) Soweit es sich bei Arzneimitteln gemäß Abs. 3 um Kontaktlinsenflüssigkeiten handelt, dürfen diese auch durch Gewerbetreibende abgegeben werden, die gemäß der Gewerbeordnung 1994 zum Kleinhandel mit Kontaktlinsen und der Anpassung von Kontaktlinsen berechtigt sind.
-(5) Arzneispezialitäten, die ausschließlich wirksame Bestandteile enthalten, die in einer Verordnung gemäß Abs. 3 angeführt sind, dürfen gemäß Abs. 3 und 4 abgegeben werden, es sei denn, der Bundesminister für Gesundheit, Sport und Konsumentenschutz bestimmt durch Bescheid, daß diese wegen einer Gefährdungsmöglichkeit, die sich aufgrund der besonderen Zusammensetzung oder einer bestimmten Indikation ergibt, im Kleinverkauf den Apotheken vorbehalten ist.
-(6) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann über Antrag des Zulassungsinhabers durch Bescheid Arzneispezialitäten, die dem Abs. 5 nicht entsprechen, vom Apothekenvorbehalt ausnehmen, wenn eine Gefährdung auf Grund der besonderen Zusammensetzung oder der vorgesehenen Indikation nicht zu besorgen ist. Ein solcher Bescheid ist zu widerrufen, wenn nachträglich bekannt wird, daß die Voraussetzungen hierfür nicht gegeben sind.
+(5) Arzneispezialitäten, die ausschließlich wirksame Bestandteile enthalten, die in einer Verordnung gemäß Abs. 3 angeführt sind, dürfen gemäß Abs. 3 und 4 abgegeben werden, es sei denn, das Bundesamt für Sicherheit im Gesundheitswesen bestimmt durch Bescheid, daß diese wegen einer Gefährdungsmöglichkeit, die sich aufgrund der besonderen Zusammensetzung oder einer bestimmten Indikation ergibt, im Kleinverkauf den Apotheken vorbehalten ist.
+(6) Das Bundesamt für Sicherheit im Gesundheitswesen kann über Antrag des Zulassungsinhabers durch Bescheid Arzneispezialitäten, die dem Abs. 5 nicht entsprechen, vom Apothekenvorbehalt ausnehmen, wenn eine Gefährdung auf Grund der besonderen Zusammensetzung oder der vorgesehenen Indikation nicht zu besorgen ist. Ein solcher Bescheid ist zu widerrufen, wenn nachträglich bekannt wird, daß die Voraussetzungen hierfür nicht gegeben sind.
 (7) Die Abs. 1 bis 6 gelten nicht für Arzneimittel im Sinne des § 11 Abs. 4.
-(7a) Wenn es sich um Arzneispezialitäten für Tiere, die zur äußeren Anwendung an der Haut bestimmt sind, oder um Arzneispezialitäten für Bienen handelt, kann auf Grund der besonderen Zusammensetzung oder der vorgesehenen Indikationen dieser Arzneispezialitäten über Antrag des Zulassungsinhabers der Bundesminister für Gesundheit und Frauen durch Bescheid eine Abgabe außerhalb von Apotheken und Drogerien vorsehen. Ein solcher Bescheid ist zu widerrufen, wenn nachträglich bekannt wird, dass die Voraussetzungen hierfür nicht gegeben sind.
+(7a) Wenn es sich um Arzneispezialitäten für Tiere, die zur äußeren Anwendung an der Haut bestimmt sind, oder um Arzneispezialitäten für Bienen handelt, kann auf Grund der besonderen Zusammensetzung oder der vorgesehenen Indikationen dieser Arzneispezialitäten über Antrag des Zulassungsinhabers das Bundesamt für Sicherheit im Gesundheitswesen durch Bescheid eine Abgabe außerhalb von Apotheken und Drogerien vorsehen. Ein solcher Bescheid ist zu widerrufen, wenn nachträglich bekannt wird, dass die Voraussetzungen hierfür nicht gegeben sind.
 (8) Medizinische Gase dürfen auch durch Gewerbetreibende abgegeben werden, die gemäß der Gewerbeordnung 1994 zur Abgabe von komprimierten technischen Gasen im Kleinverkauf berechtigt sind.
 (9) Die Abgabe von Arzneimitteln in Selbstbedienung oder durch Versandhandel ist verboten.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40051387","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 60","id":"NOR40068828","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Abgrenzungskommission**
 § 60. (1) Zur Beratung des Bundesministers für Gesundheit und Umweltschutz und des Bundesministers für Handel, Gewerbe und Industrie in Fragen der Abgrenzung der Verkaufsrechte im Sinne des § 59 ist beim Bundesministerium für Gesundheit und Umweltschutz eine Kommission (Abgrenzungskommission) einzurichten.
@@ -1298,7 +1300,7 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 - 6. ein Vertreter der Bundeskammer der Tierärzte Österreichs,
 - 7. ein Vertreter der Bundesarbeitskammer,
 - 8. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger und
-- 9. ein fachkundiger Bediensteter des Bundesinstituts für Arzneimittel.
+- 9. ein fachkundiger Bediensteter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit.
 (3) Die Mitglieder der Abgrenzungskommission sind vom Bundesminister für Gesundheit und Umweltschutz für die Dauer von fünf Jahren zu bestellen. Hinsichtlich der in Abs. 2 Z 3 bis 8 genannten Vertreter steht den betreffenden Institutionen das Vorschlagsrecht zu.
 (4) Der Bundesminister für Gesundheit und Umweltschutz hat für die in Abs. 3 genannte Zeit einen Beamten seines Ministeriums mit dem Vorsitz in der Abgrenzungskommission zu betrauen.
 (5) Für jedes Mitglied der Abgrenzungskommission sowie für den Vorsitzenden ist ein Stellvertreter zu bestellen.
@@ -1363,10 +1365,10 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (2) Die Verordnung gemäß Abs. 1 hat im Hinblick auf ein hohes Gesundheitsschutzniveau für Spender und Empfänger insbesondere die Anforderungen an die personelle Ausstattung sowie die Qualitäts- und Sicherheitsanforderungen zu regeln.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12133236","since":"1984-04-01"} -->
+<!-- {"label":"§ 63","id":"NOR40068829","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Bewilligung**
-§ 63. (1) In Betrieben im Sinne des § 62 Abs. 1 dürfen das Herstellen, das Inverkehrbringen und die Kontrolle von Arzneimitteln erst auf Grund einer Bewilligung des Bundesministers für Gesundheit und Umweltschutz aufgenommen werden.
+§ 63. (1) In Betrieben im Sinne des § 62 Abs. 1 dürfen das Herstellen, das Inverkehrbringen und die Kontrolle von Arzneimitteln erst auf Grund einer Bewilligung des Bundesamtes für Sicherheit im Gesundheitswesen aufgenommen werden.
 (2) Dem Ansuchen auf Erteilung der Bewilligung sind alle zur Beurteilung des Vorliegens der Voraussetzungen im Sinne des § 64 Abs. 1 erforderlichen Unterlagen, insbesondere über
 - 1. Art und Umfang der beabsichtigten Tätigkeit,
 - 2. Beschaffenheit, Größe, Ausstattung, Widmung und Lage der Betriebsräume sowie deren Einrichtung und
@@ -1374,12 +1376,12 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 anzuschließen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12133237","since":"1984-04-01"} -->
+<!-- {"label":"§ 64","id":"NOR40068830","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 § 64. (1) Die Bewilligung gemäß § 63 Abs. 1 ist zu erteilen, wenn der Betriebsordnung entsprochen wird und auf Grund der Ausstattung die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleistet ist.
-(2) Der Bundesminister für Gesundheit und Umweltschutz kann auch einen Probebetrieb anordnen, wenn dies zur Beurteilung des Vorliegens der Voraussetzungen im Sinne des Abs. 1 erforderlich ist.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen kann auch einen Probebetrieb anordnen, wenn dies zur Beurteilung des Vorliegens der Voraussetzungen im Sinne des Abs. 1 erforderlich ist.
 (3) Die Bewilligung ist erforderlichenfalls unter Vorschreibung solcher Auflagen zu erteilen, deren Erfüllung die für den Schutz der Gesundheit und des Lebens von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleisten soll.
-(4) Der Bundesminister für Gesundheit und Umweltschutz kann auch eine eingeschränkte Bewilligung im Sinne des § 63 Abs. 1 erteilen, wenn die Voraussetzungen für die Erteilung einer solchen Bewilligung nur in diesem eingeschränkten Ausmaß vorliegen.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen kann auch eine eingeschränkte Bewilligung im Sinne des § 63 Abs. 1 erteilen, wenn die Voraussetzungen für die Erteilung einer solchen Bewilligung nur in diesem eingeschränkten Ausmaß vorliegen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12133238","since":"1984-04-01"} -->
@@ -1387,22 +1389,23 @@ anzuschließen.
 § 65. Soll nach Erteilung der Bewilligung gemäß § 63 Abs. 1 eine Änderung hinsichtlich des Herstellens, des Inverkehrbringens oder der Kontrolle der Arzneimittel vorgenommen werden, die Auswirkungen auf die Beschaffenheit der Arzneimittel oder das Produktions- oder Vertriebsprogramm haben kann, so bedarf auch diese Änderung einer Bewilligung im Sinne des § 63 Abs. 1.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12133239","since":"1984-04-01"} -->
+<!-- {"label":"§ 66","id":"NOR40068831","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 66. Ergibt sich nach Erteilung der Bewilligung gemäß § 63 Abs. 1 oder § 65, daß trotz Einhaltung der vorgeschriebenen Auflagen die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel nicht ausreichend gewährleistet ist, so hat der Bundesminister für Gesundheit und Umweltschutz andere oder zusätzliche Auflagen vorzuschreiben.
+§ 66. Ergibt sich nach Erteilung der Bewilligung gemäß § 63 Abs. 1 oder § 65, daß trotz Einhaltung der vorgeschriebenen Auflagen die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel nicht ausreichend gewährleistet ist, so hat das Bundesamt für Sicherheit im Gesundheitswesen andere oder zusätzliche Auflagen vorzuschreiben.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40061675","since":"2004-12-31","amended_by":"BGBl. I Nr. 168/2004"} -->
+<!-- {"label":"§ 67","id":"NOR40068832","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Betriebsüberprüfung**
-§ 67. (1) Der Bundeskanzler hat Betriebe im Sinne des § 62 Abs. 1 periodisch im Hinblick darauf zu überprüfen, ob der Betriebsordnung entsprochen wird und die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleistet ist. Der Bundeskanzler kann durch Verordnung die Landeshauptmänner ermächtigen, solche Arten von Betrieben im betreffenden Bundesland zu überprüfen, bei denen dies auf Grund der Produktpalette im Hinblick auf die Arzneimittelsicherheit gerechtfertigt erscheint.
+§ 67. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat Betriebe im Sinne des § 62 Abs. 1 periodisch im Hinblick darauf zu überprüfen, ob der Betriebsordnung entsprochen wird und die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleistet ist. Der Bundeskanzler kann durch Verordnung die Landeshauptmänner ermächtigen, solche Arten von Betrieben im betreffenden Bundesland zu überprüfen, bei denen dies auf Grund der Produktpalette im Hinblick auf die Arzneimittelsicherheit gerechtfertigt erscheint.
+(1a) Der Bundesminister für Gesundheit und Frauen hat unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle und unter Berücksichigung der in Abs. 2 vorgegebenen Zeiträume jeweils für das folgende Kalenderjahr eine Richtlinie über die Durchführung der Betriebsüberprüfungen und über die Kontrollen nach § 76 (Inspektions- und Probenplan) zu erlassen. Das Bundesamt für Sicherheit im Gesundheitswesen hat unter Beachtung dieser Richtlinie vorzugehen und dem Bundesministerium für Gesundheit und Frauen bis zum 31. März des folgenden Kalenderjahres über den Vollzug zu berichten.
 (2) Die Überprüfungen sind wenigstens einmal in drei Jahren, bei Betrieben, die menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeiten, lagern oder verteilen, einmal in zwei Jahren durchzuführen. Sie sind, außer bei Gefahr im Verzug oder wenn die begründete Annahme besteht, daß die Wirksamkeit der Amtshandlung dadurch beeinträchtigt wird, vorher anzukündigen.
 (3) Der Bundesminister für Gesundheit und Umweltschutz ist ermächtigt, mit den obersten Gesundheitsbehörden jener Staaten, in die Arzneimittel exportiert oder aus denen Arzneimittel importiert werden sollen, Verwaltungsübereinkommen hinsichtlich der Überprüfung der Betriebe, in denen diese Arzneimittel hergestellt werden, der gegenseitigen Anerkennung dieser Überprüfungen und des Austausches von Informationen über diese Betriebe abzuschließen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40051401","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40068833","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 68. (1) Die Organe des Bundesministeriums für Gesundheit und Frauen und des gemäß § 67 Abs. 1 ermächtigten Landeshauptmannes sowie die vom Bundesminister für Gesundheit und Frauen beauftragten Sachverständigen sind berechtigt,
+§ 68. (1) Die Organe des Bundesministeriums für Gesundheit und Frauen und des gemäß § 67 Abs. 1 ermächtigten Landeshauptmannes, die Organe des Bundesamts für Sicherheit im Gesundheitswesen sowie die vom Bundesminister für Gesundheit und Frauen oder vom Bundesamt für Sicherheit im Gesundheitswesen beauftragten Sachverständigen sind berechtigt,
 - 1. Betriebe im Sinne des § 62 Abs. 1 und
 - 2. Einrichtungen und Beförderungsmittel solcher Betriebe, die von Betrieben im Sinne des § 62 Abs. 1 mit der Lagerung und dem Transport beauftragt worden sind, sofern diese zur Lagerung oder zum Transport von Arzneimitteln dienen können,
 zu betreten, zu besichtigen, zu überprüfen sowie Proben in der für eine Untersuchung erforderlichen Menge und Einsicht in die Aufzeichnungen des Betriebes zu nehmen, die nach arzneimittelrechtlichen Bestimmungen zu führen sind, und hievon Kopien sowie Fotografien und Videoaufzeichnungen im Betrieb anzufertigen, sofern dies zur Beweissicherung erforderlich ist. Diese Amtshandlungen sind, außer bei Gefahr im Verzug, während der Betriebszeiten durchzuführen.
@@ -1419,9 +1422,9 @@ zu betreten, zu besichtigen, zu überprüfen sowie Proben in der für eine Unter
 (5) Für gemäß Abs. 3 entnommene Proben gebührt keine Entschädigung.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12133242","since":"1984-04-01"} -->
+<!-- {"label":"§ 69","id":"NOR40068834","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 69. (1) In Fällen drohender Gefahr für die Gesundheit von Mensch oder Tier durch Arzneimittel hat der Bundesminister für Gesundheit und Umweltschutz entsprechend dem Ausmaß der Gefährdung
+§ 69. (1) In Fällen drohender Gefahr für die Gesundheit von Mensch oder Tier durch Arzneimittel hat das Bundesamt für Sicherheit im Gesundheitswesen entsprechend dem Ausmaß der Gefährdung
 - 1. die gänzliche oder teilweise Schließung des Betriebes, die Stillegung technischer Einrichtungen oder sonstige, das Inverkehrbringen von Arzneimitteln oder Stoffen hindernde Maßnahmen zu verfügen oder
 - 2. Auflagen vorzuschreiben, um die Einhaltung der Vorschriften dieses Bundesgesetzes oder auf Grund dieses Bundesgesetzes erlassener Verordnungen zu gewährleisten.
 (2) In Fällen unmittelbar drohender Gefahr durch Arzneimittel können Maßnahmen gemäß Abs. 1 auch ohne vorausgegangenes Verfahren oder vor Erlassung eines Bescheides an Ort und Stelle getroffen werden; hierüber ist jedoch binnen zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt.
@@ -1437,13 +1440,10 @@ zu betreten, zu besichtigen, zu überprüfen sowie Proben in der für eine Unter
 (5) Die Abs. 1 bis 4 gelten nicht für Personen, die vor dem 1. Jänner 1994 als Herstellungsleiter tätig waren.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12133243","since":"1984-04-01"} -->
+<!-- {"label":"§ 70","id":"NOR40068836","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 70. (1) Mit der Leitung eines Kontrollabors im Sinne des § 62 Abs. 3 Z 2 dürfen nur Personen betraut werden, welche die hiefür erforderliche wissenschaftliche Berufsvorbildung erlangt und eine entsprechende praktische Ausbildung absolviert haben.
-(2) Der Bundesminister für Gesundheit und Umweltschutz hat durch Verordnung nähere Vorschriften darüber zu erlassen, welche wissenschaftliche Berufsvorbildung und praktische Ausbildung der Leiter eines Kontrollabors nachzuweisen hat.
-(3) In der Verordnung nach Abs. 2 ist für die wissenschaftliche Berufsvorbildung jedenfalls zu bestimmen, daß der Leiter eines Kontrollabors ein Universitätsstudium aus den Studienrichtungen Pharmazie, Chemie, Biologie, Medizin, Veterinärmedizin, Lebensmitteltechnologie oder Gärungstechnik erfolgreich abgeschlossen haben muß.
-(4) In der Verordnung nach Abs. 2 ist für die praktische Ausbildung jedenfalls zu bestimmen, daß eine zwei- bis fünfjährige Tätigkeit auf dem Gebiet der Arzneimittelprüfung nachzuweisen ist.
-(5) Der Bundesminister für Gesundheit und Umweltschutz kann auf Antrag von dem Erfordernis der Bestellung des Leiters eines Kontrollabors im Sinne des § 62 Abs. 3 Z 2 Ausnahmen gewähren, wenn dies auf Grund der Betriebsgröße und der Produktpalette im Hinblick auf die Arzneimittelsicherheit und den Schutz von Gesundheit von Mensch oder Tier gerechtfertigt erscheint.
+§ 70. (1) Mit der Leitung eines Kontrolllabors im Sinne des § 62 Abs. 3 Z 2 dürfen nur Personen betraut werden, welche die hiefür erforderliche wissenschaftliche Berufsvorbildung erlangt und eine entsprechende praktische Ausbildung absolviert haben.
+(2) Der Bundesminister für Gesundheit und Frauen hat unter Berücksichtigung der erforderlichen Kenntnisse und Erfahrungen im Hinblick auf die Arzneimittelsicherheit durch Verordnung nähere Vorschriften darüber zu erlassen, welche wissenschaftliche Berufsvorbildung und praktische Ausbildung der Leiter eines Kontrolllabors nachzuweisen hat.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40027572","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
@@ -1497,7 +1497,7 @@ zu umfassen hat, und
 § 74. Pharmareferenten dürfen bei Ausübung ihrer Tätigkeit keine Bestellungen von Arzneimitteln entgegennehmen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40051841","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 75","id":"NOR40068837","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **IX. ABSCHNITT**
 **Arzneimittelüberwachung (Pharmakovigilanz)**
@@ -1505,29 +1505,29 @@ zu umfassen hat, und
 - 1. unerwünschte Arzneimittelwirkungen (UAW),
 - 2. häufig beobachteten unsachgemäßen Gebrauch und schwerwiegenden Mißbrauch von Arzneimitteln sowie
 - 3. Qualitätsmängel,
-die im Inland aufgetreten sind und ihnen auf Grund ihrer beruflichen Tätigkeit bekanntgeworden sind, nach Maßgabe einer Verordnung gemäß Abs. 4 unverzüglich dem Bundesministerium für Gesundheit und Konsumentenschutz zu melden.
-(2) Die gemäß Abs. 1 Meldepflichtigen haben dem Bundesministerium für Gesundheit und Konsumentenschutz alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
-(3) Betrifft die Meldung eine zugelassene Arzneispezialität, so hat das Bundesministerium für soziale Sicherheit und Generationen den Zulassungsinhaber darüber zu informieren. Handelt es sich dabei um eine Arzneispezialität, die auf Grund einer Genehmigung für den Vertrieb im Parallelimport nach Österreich verbracht wurde, so ist auch der Inhaber der Genehmigung für den Vertrieb im Parallelimport zu informieren. Diese Informationen haben in anonymisierter Form zu erfolgen.
+die im Inland aufgetreten sind und ihnen auf Grund ihrer beruflichen Tätigkeit bekanntgeworden sind, nach Maßgabe einer Verordnung gemäß Abs. 4 unverzüglich dem Bundesamt für Sicherheit im Gesundheitswesen zu melden.
+(2) Die gemäß Abs. 1 Meldepflichtigen haben dem Bundesamt für Sicherheit im Gesundheitswesen alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
+(3) Betrifft die Meldung eine zugelassene Arzneispezialität, so hat das Bundesamt für Sicherheit im Gesundheitswesen den Zulassungsinhaber darüber zu informieren. Handelt es sich dabei um eine Arzneispezialität, die auf Grund einer Genehmigung für den Vertrieb im Parallelimport nach Österreich verbracht wurde, so ist auch der Inhaber der Genehmigung für den Vertrieb im Parallelimport zu informieren. Diese Informationen haben in anonymisierter Form zu erfolgen.
 (4) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die im Hinblick auf die Häufigkeit, Schwere und wissenschaftliche Relevanz zu meldenden Kategorien von unerwünschten Arzneimittelwirkungen festzulegen und soweit dies im Hinblick auf die Einheitlichkeit und zur Sicherung des Informationsgehalts der Meldung geboten ist, unter Bedachtnahme auf die Erfordernisse eingehender und rascher Information nähere Bestimmungen über Inhalt, Umfang und Form der Meldung sowie der zu verwendenden Vordrucke zu erlassen. Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, kann der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung Angehörigen der Gesundheitsberufe, die nicht in Abs. 1 genannt sind, die Wahrnehmung bestimmter Aufgaben im Zusammenhang mit der Meldepflicht auferlegen.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR12139715","since":"2003-01-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 75a","id":"NOR40068839","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 § 75a. (1) Der Zulassungsinhaber einer Arzneispezialität hat
 - 1. unerwünschte Arzneimittelwirkungen (UAW),
 - 2. häufig beobachteten unsachgemäßen Gebrauch und schwerwiegenden Mißbrauch von Arzneimitteln sowie
 - 3. Qualitätsmängel,
-die ihm auf Grund einer Meldung durch Angehörige der Gesundheitsberufe zur Kenntnis gebracht worden sind, nach Maßgabe einer Verordnung gemäß Abs. 6 zu erfassen und dem Bundesministerium für Gesundheit und Konsumentenschutz und der Europäischen Agentur zur Bewertung von Arzneimitteln zu melden.
-(2) Der Zulassungsinhaber einer Arzneispezialität hat dem Bundesministerium für Gesundheit und Konsumentenschutz alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
-(3) Der Zulassungsinhaber einer Arzneispezialität hat alle an das Bundesministerium für Gesundheit und Konsumentenschutz gemeldeten Sachverhalte kommentierend zu bewerten. Die Bewertung hat jedenfalls Aussagen über
+die ihm auf Grund einer Meldung durch Angehörige der Gesundheitsberufe zur Kenntnis gebracht worden sind, nach Maßgabe einer Verordnung gemäß Abs. 6 zu erfassen und dem Bundesamt für Sicherheit im Gesundheitswesen und der Europäischen Agentur zur Bewertung von Arzneimitteln zu melden.
+(2) Der Zulassungsinhaber einer Arzneispezialität hat dem Bundesamt für Sicherheit im Gesundheitswesen alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
+(3) Der Zulassungsinhaber einer Arzneispezialität hat alle an das Bundesamt für Sicherheit im Gesundheitswesen gemeldeten Sachverhalte kommentierend zu bewerten. Die Bewertung hat jedenfalls Aussagen über
 - 1. die Nutzen-/Risikobewertung des Arzneimittels gemäß § 3 und
 - 2. die erforderlichen Maßnahmen
-auf Grund des gemeldeten Sachverhaltes zu enthalten und muß dem zum Zeitpunkt der Meldung vorliegenden Datenmaterial und dem jeweiligen wissenschaftlichen Erkenntnisstand entsprechen. Daten und Erkenntnisse, die erst nach dem Zeitpunkt der Meldung verfügbar sind, sind dem Bundesministerium für Gesundheit und Konsumentenschutz unverzüglich nachzumelden.
-(4) Der Zulassungsinhaber einer Arzneispezialität hat hinsichtlich dieser ausführliche Aufzeichungen (richtig: ausführlichen Aufzeichnungen) über unerwünschte Arzneimittelwirkungen zu führen. Diese Aufzeichnungen sind dem Bundesministerium für Gesundheit und Konsumentenschutz unmittelbar nach Aufforderung oder mindestens alle sechs Monate während der ersten beiden Jahre nach der Zulassung und einmal jährlich in den folgenden drei Jahren vorzulegen. Danach sind die Aufzeichnungen in Abständen von fünf Jahren zusammen mit der Vorlage gemäß § 19a oder unmittelbar nach Aufforderung vorzulegen. Diesen Aufzeichnungen ist eine wissenschaftliche Beurteilung beizufügen.
+auf Grund des gemeldeten Sachverhaltes zu enthalten und muß dem zum Zeitpunkt der Meldung vorliegenden Datenmaterial und dem jeweiligen wissenschaftlichen Erkenntnisstand entsprechen. Daten und Erkenntnisse, die erst nach dem Zeitpunkt der Meldung verfügbar sind, sind dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich nachzumelden.
+(4) Der Zulassungsinhaber einer Arzneispezialität hat hinsichtlich dieser ausführliche Aufzeichungen (richtig: ausführlichen Aufzeichnungen) über unerwünschte Arzneimittelwirkungen zu führen. Diese Aufzeichnungen sind dem Bundesamt für Sicherheit im Gesundheitswesen unmittelbar nach Aufforderung oder mindestens alle sechs Monate während der ersten beiden Jahre nach der Zulassung und einmal jährlich in den folgenden drei Jahren vorzulegen. Danach sind die Aufzeichnungen in Abständen von fünf Jahren zusammen mit der Vorlage gemäß § 19a oder unmittelbar nach Aufforderung vorzulegen. Diesen Aufzeichnungen ist eine wissenschaftliche Beurteilung beizufügen.
 (5) Erfolgen auf Grund von unerwünschten Arzneimittelwirkungen wesentliche Änderungen im Hinblick auf die für die Sicherheit der Arzneispezialität bedeutenden Angaben in Kennzeichnung, Fach- oder Gebrauchsinformation, so hat der Zulassungsinhaber die Anwender und Apotheker unverzüglich davon in Kenntnis zu setzen.
 (6) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die im Hinblick auf die Häufigkeit, Schwere und wissenschaftliche Relevanz zu erfassenden und zu meldenden Kategorien von unerwünschten Arzneimittelwirkungen sowie die einzuhaltenden Meldefristen festzulegen und soweit dies im Hinblick auf die Einheitlichkeit und zur Sicherung des Informationsgehalts der Meldung geboten ist, unter Bedachtnahme auf die Erfordernisse eingehender und rascher Information nähere Bestimmungen über Inhalt, Umfang und Form der Meldung sowie der zu verwendenden Vordrucke zu erlassen.
 (7) Der Bundesminister für Gesundheit und Konsumentenschutz hat in einer Verordnung gemäß Abs. 6 nähere Bestimmungen über das Erfordernis einer für die Arzneimittelüberwachung verantwortlichen und qualifizierten Person, insbesondere im Hinblick auf ihre Aufgaben und ihre Qualifikationen und Erreichbarkeit, über die Erfordernisse im Zusammenhang mit Inhalt sowie Art und Weise der Durchführung von Anwendungsbeobachtungen, und soweit dies unter Bedachtnahme auf die Arzneimittelsicherheit oder zur Gewährleistung des Informationsgehalts der vorgelegten Aufzeichnungen geboten erscheint, über die Berichtspflicht gemäß Abs. 4, insbesondere im Hinblick auf die Abfassung der Unterlagen und die Anforderungen an die ihnen beizufügende wissenschaftliche Beurteilung sowie über die Art und Weise der Informationsübermittlung bei Vorliegen von Änderungen im Sinne des Abs. 5 zu treffen.
-(8) Die Abs. 1 und 2 gelten sinngemäß auch für den Inhaber einer Genehmigung für den Vertrieb im Parallelimport gemäß § 20a. Dieser hat darüber hinaus ausführliche Aufzeichnungen über die ihm zur Kenntnis gelangten unerwünschten Arzneimittelwirkungen zu führen. Diese Aufzeichnungen sind dem Bundesministerium für soziale Sicherheit und Generationen unmittelbar nach Aufforderung vorzulegen.
+(8) Die Abs. 1 und 2 gelten sinngemäß auch für den Inhaber einer Genehmigung für den Vertrieb im Parallelimport gemäß § 20a. Dieser hat darüber hinaus ausführliche Aufzeichnungen über die ihm zur Kenntnis gelangten unerwünschten Arzneimittelwirkungen zu führen. Diese Aufzeichnungen sind dem Bundesamt für Sicherheit im Gesundheitswesen unmittelbar nach Aufforderung vorzulegen.
 
 ## § 75b
 <!-- {"label":"§ 75b","id":"NOR40061676","since":"2004-12-31","amended_by":"BGBl. I Nr. 168/2004"} -->
@@ -1540,10 +1540,10 @@ auf Grund des gemeldeten Sachverhaltes zu enthalten und muß dem zum Zeitpunkt d
 (5) Betrifft eine Meldung gemäß Abs. 1 eine bestimmte Blutspendeeinrichtung, so hat der Bundesminister für Gesundheit und Frauen die betreffende Blutspendeeinrichtung darüber zu informieren.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12133249","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
+<!-- {"label":"§ 76","id":"NOR40068843","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Probennahme**
-§ 76. (1) Arzneimittel sind von Organen des Bundesministeriums für Gesundheit und Umweltschutz oder von durch den Bundesminister für Gesundheit und Umweltschutz beauftragten Sachverständigen zu kontrollieren.
+§ 76. (1) Arzneimittel sind von Organen des Bundesministeriums für Gesundheit und Frauen, durch Organe des Bundesamtes für Sicherheit im Gesundheitswesen oder von diesen beauftragten Sachverständigen zu kontrollieren.
 (2) Die Kontrolle hat durch stichprobenartige Probennahme im Betrieb des 1. Herstellers,
 - 2. Depositeurs,
 - 3. Arzneimittel-Großhändlers oder
@@ -1551,7 +1551,7 @@ auf Grund des gemeldeten Sachverhaltes zu enthalten und muß dem zum Zeitpunkt d
 während der Betriebszeiten zu erfolgen.
 (3) Die Kontrolle von Fütterungsarzneimitteln kann auch beim Verbraucher erfolgen.
 (3a) Die Kontrolle von radioaktiven Arzneimitteln kann auch beim Anwender erfolgen.
-(4) Zur Durchführung der Kontrolle ist den Organen des Bundesministeriums für Gesundheit und Umweltschutz oder den durch den Bundesminister für Gesundheit und Umweltschutz beauftragten Sachverständigen der Zutritt zu den im Abs. 2 genannten Betrieben sowie die erforderliche Probennahme zu gewähren. Dies gilt sinngemäß auch für die Kontrolle von Fütterungsarzneimitteln beim Verbraucher. Dies gilt sinngemäß auch für die Kontrolle von Fütterungsarzneimitteln beim Verbraucher und von radioaktiven Arzneimitteln beim Anwender.
+(4) Zur Durchführung der Kontrolle ist den Organen des Bundesministeriums für Gesundheit und Frauen und des Bundesamtes für Sicherheit im Gesundheitswesen oder durch diese beauftragte Sachverständige der Zutritt zu den im Abs. 2 genannten Betrieben sowie die erforderliche Probennahme zu gewähren. Dies gilt sinngemäß auch für die Kontrolle von Fütterungsarzneimitteln beim Verbraucher und von radioaktiven Arzneimitteln beim Anwender.
 (5) Die genommene Probe ist, soweit dies ihrer Natur nach möglich ist und hiedurch nicht ihre einwandfreie Beurteilung vereitelt wird, in zwei gleiche Teile zu teilen, die amtlich zu verschließen sind. Ein Teil ist der Partei zu Beweiszwecken zurückzulassen.
 (6) Für die genommenen Proben gebührt keine Entschädigung. Werden die Proben in Betrieben gemäß Abs. 2 Z 3 oder 4, beim Verbraucher gemäß Abs. 3 oder beim Anwender gemäß Abs. 3a genommen, so hat der Hersteller oder Depositeur dafür durch Überlassung gleicher Stücke Ersatz zu leisten.
 
@@ -1577,16 +1577,16 @@ während der Betriebszeiten zu erfolgen.
 (4) Hinsichtlich der Kosten einer Untersuchung gilt im Strafverfahren § 381 Abs. 1 Z 3 StPO. Im Verwaltungsstrafverfahren ist im Straferkenntnis dem Bestraften der Ersatz der Kosten der Untersuchung an die jeweilige Untersuchungsanstalt vorzuschreiben.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12133250","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
+<!-- {"label":"§ 77","id":"NOR40069536","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Schutzmaßnahmen**
-§ 77. Wird bei einer Kontrolle gemäß § 76 festgestellt oder erhält das Bundeskanzleramt sonst davon Kenntnis, daß ein Arzneimittel diesem Bundesgesetz nicht entspricht, kann der Bundeskanzler Maßnahmen verfügen, die das Inverkehrbringen dieses Arzneimittels hindern oder beschränken.
+§ 77. Wird bei einer Kontrolle gemäß § 76 festgestellt oder erhält das Bundesamt für Sicherheit im Gesundheitswesen sonst davon Kenntnis, daß ein Arzneimittel diesem Bundesgesetz nicht entspricht, kann das Bundesamt für Sicherheit im Gesundheitswesen Maßnahmen verfügen, die das Inverkehrbringen dieses Arzneimittels hindern oder beschränken.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12133251","since":"1984-04-01"} -->
+<!-- {"label":"§ 78","id":"NOR40068845","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 78. (1) Kommen dem Bundesministerium für Gesundheit und Umweltschutz Tatsachen zur Kenntnis, auf Grund derer zu besorgen ist, daß ein im Verkehr befindliches Arzneimittel eine Gefährdung von Leben oder Gesundheit von Mensch oder Tier darstellt, hat der Bundesminister für Gesundheit und Umweltschutz entsprechend dem Ausmaß der Gefährdung alle notwendigen Maßnahmen zu verfügen, die das Inverkehrbringen oder die Verwendung dieses Arzneimittels hindern oder beschränken.
-(2) Der Bundesminister für Gesundheit und Umweltschutz kann Maßnahmen gemäß Abs. 1 auch ohne vorausgegangenes Verfahren oder vor Erlassen eines Bescheides treffen; hierüber ist jedoch innerhalb von zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt.
+§ 78. (1) Kommen dem Bundesamt für Sicherheit im Gesundheitswesen Tatsachen zur Kenntnis, auf Grund derer zu besorgen ist, daß ein im Verkehr befindliches Arzneimittel eine Gefährdung von Leben oder Gesundheit von Mensch oder Tier darstellt, hat das Bundesamt für Sicherheit im Gesundheitswesen entsprechend dem Ausmaß der Gefährdung alle notwendigen Maßnahmen zu verfügen, die das Inverkehrbringen oder die Verwendung dieses Arzneimittels hindern oder beschränken.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen kann Maßnahmen gemäß Abs. 1 auch ohne vorausgegangenes Verfahren oder vor Erlassen eines Bescheides treffen; hierüber ist jedoch innerhalb von zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12139716","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
@@ -1603,22 +1603,22 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 (4) Für Barauslagen hat die Partei unabhängig von den im Tarif festgelegten Gebühren gemäß § 76 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, aufzukommen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40051406","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 80","id":"NOR40068870","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **XI. ABSCHNITT**
 **Automationsunterstützter Datenverkehr**
 § 80. (1) Zur Gewährleistung der Arzneimittelsicherheit sowie zur Gewährleistung des Schutzes von Leben und Gesundheit von Mensch und Tier dürfen die für die Vollziehung dieses Bundesgesetzes benötigten Daten (§ 4 Z 1 Datenschutzgesetz, BGBl. I Nr. 165/1999) über pharmazeutische Unternehmer und Anwender von Arzneimitteln im Zusammenhang mit der Herstellung, dem Vertrieb und der Anwendung von Arzneimitteln verarbeitet und in einem Informationsverbundsystem gespeichert werden.
 (2) Zur Gewährleistung der Arzneimittelsicherheit sowie zur Gewährleistung des Schutzes von Leben und Gesundheit von Mensch und Tier dürfen die für die Vollziehung dieses Bundesgesetzes im Hinblick auf die Arzneimittelüberwachung benötigten Daten (§ 4 Z 1 Datenschutzgesetz, BGBl. I Nr. 165/1999) von Patienten im Zusammenhang mit der Anwendung von Arzneimitteln verarbeitet und in einem Informationsverbundsystem gespeichert werden. Diese Verarbeitung hat in anonymisierter Form zu erfolgen.
-(3) Der Bundesminister für soziale Sicherheit und Generationen ist ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten im Sinne der Abs. 1 und 2 zu übermitteln an
-- 1. die Dienststellen des Bundesministeriums für soziale Sicherheit und Generationen für Zwecke im Sinne der Abs. 1 und 2,
-- 2. den Arzneimittelbeirat, die Abgrenzungskommission sowie Sachverständige, soweit ihnen in Vollziehung dieses Bundesgesetzes Aufgaben zugewiesen werden, die der Zweckbestimmung der Abs. 1 und 2 entsprechen,
+(3) Das Bundesamt für Sicherheit im Gesundheitswesen ist ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten im Sinne der Abs. 1 und 2 zu übermitteln an
+- 1. das Bundesministerium für Gesundheit und Frauen und nachgeordnete Behörden für Zwecke im Sinne der Abs. 1 und 2,
+- 2. die Österreichischen Agentur für Gesundheit und Ernährungssicherheit, den Arzneimittelbeirat, die Abgrenzungskommission sowie Sachverständige, soweit ihnen in Vollziehung dieses Bundesgesetzes Aufgaben zugewiesen werden, die der Zweckbestimmung der Abs. 1 und 2 entsprechen,
 - 3. das Österreichische Bundesinstitut für Gesundheitswesen, Universitätsinstitute und sonstige der Forschung dienende Institutionen, soweit sie im Interesse der Volksgesundheit tätig sind, für Aufgaben im Sinne der Zweckbestimmung der Abs. 1 und 2,
-- 4. die Österreichische Apothekerkammer, die Österreichische Ärztekammer und den Hauptverband der österreichischen Sozialversicherungsträger, soweit diese Daten eine wesentliche Voraussetzung für die ihnen gesetzlich übertragenen Aufgaben bilden, und
+- 4. die Österreichische Apothekerkammer, die Österreichische Ärztekammer und den Hauptverband der österreichischen Sozialversicherungsträger, soweit diese Daten eine wesentliche Voraussetzung für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben bilden, und
 - 5. die Weltgesundheitsorganisation im Sinne der in Abs. 1 und 2 angeführten Zweckbestimmung.
-(4) Der Bundesminister für soziale Sicherheit und Generationen ist ferner ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten im Sinne des § 4 Z 1 Datenschutzgesetz zu übermitteln an
-- 1. Krankenanstalten, Ärzte, Tierärzte, Dentisten und Apotheker, soweit sie Arzneimittel in Verkehr bringen oder anwenden und die sichere Anwendung oder der Schutz des Lebens oder der Gesundheit von Mensch oder Tier es erfordern, und
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen ist ferner ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten im Sinne des § 4 Z 1 Datenschutzgesetz zu übermitteln an
+- 1. Krankenanstalten, Kuranstalten, Ärzte, Tierärzte, Zahnärzte und sonstige freiberuflich tätige Angehörige der Gesundheitsberufe sowie Apotheker, soweit sie Arzneimittel in Verkehr bringen oder anwenden und die sichere Anwendung oder der Schutz des Lebens oder der Gesundheit von Mensch oder Tier es erfordern, und
 - 2. internationale Organisationen, sofern eine völkerrechtliche Verpflichtung zur Übermittlung der Daten an diese besteht.
-(5) Der Bundesminister für Gesundheit und Frauen ist ferner ermächtigt, Daten im Sinne der Art. 11 Abs. 1 und 17 Abs. 3 der Richtlinie 2001/20/EG in die dort vorgesehene europäische Datenbank einzugeben und die Informationen gemäß Art. 11 Abs. 2 der Richtlinie 2001/20/EG den zuständigen Behörden der Mitgliedstaaten der Europäischen Union, der Europäischen Agentur für die Beurteilung von Arzneimitteln oder der Europäischen Kommission zu übermitteln.
+(5) Das Bundesamt für Sicherheit im Gesundheitswesen und das Bundesministerium für Gesundheit und Frauen sind ferner ermächtigt, Daten im Sinne der Art. 11 Abs. 1 und 17 Abs. 3 der Richtlinie 2001/20/EG in die dort vorgesehene europäische Datenbank einzugeben und die Informationen gemäß Art. 11 Abs. 2 der Richtlinie 2001/20/EG den zuständigen Behörden der Mitgliedstaaten der Europäischen Union, der Europäischen Arzneimittel-Agentur oder der Europäischen Kommission zu übermitteln.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12133254","since":"1984-04-01"} -->
@@ -1700,10 +1700,10 @@ zu bestrafen.
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 40 000 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12133258","since":"1984-04-01"} -->
+<!-- {"label":"§ 85","id":"NOR40068871","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 85. (1) Der Bundesminister für Gesundheit und Umweltschutz kann die Zulassung einer Arzneispezialität aufheben, wenn der Zulassunginhaber mindestens dreimal wegen ein und derselben im § 83 Z 1 und 2 und § 84 Z 4, 6, 7 und 9 genannten Übertretung bestraft wurde.
-(2) Der Bundesminister für Gesundheit und Umweltschutz kann eine Bewilligung gemäß § 63 Abs. 1 aufheben, wenn der Bewilligungsinhaber mindestens dreimal wegen ein und derselben im § 84 Z 10 bis 14 und 18 genannten Übertretung bestraft wurde.
+§ 85. (1) Das Bundesamt für Sicherheit im Gesundheitswesen kann die Zulassung einer Arzneispezialität aufheben, wenn der Zulassunginhaber mindestens dreimal wegen ein und derselben im § 83 Z 1 und 2 und § 84 Z 4, 6, 7 und 9 genannten Übertretung bestraft wurde.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen kann eine Bewilligung gemäß § 63 Abs. 1 aufheben, wenn der Bewilligungsinhaber mindestens dreimal wegen ein und derselben im § 84 Z 10 bis 14 und 18 genannten Übertretung bestraft wurde.
 
 ## § 85a
 <!-- {"label":"§ 85a","id":"NOR40027588","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
@@ -1751,9 +1751,9 @@ außer Kraft.
 - 19. das Biozid-Produkte-Gesetz, BGBl. I Nr. 105/2000.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40027590","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 87","id":"NOR40068872","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
-§ 87. Untersuchungen und Begutachtungen nach diesem Bundesgesetz - mit Ausnahme solcher nach § 5a und § 68a - sind durch das Bundesinstitut für Arzneimittel oder durch sonstige Sachverständige vorzunehmen, die durch das Bundesministerium für soziale Sicherheit und Generationen beauftragt werden.
+§ 87. Untersuchungen und Begutachtungen nach diesem Bundesgesetz - mit Ausnahme solcher nach § 5a und § 68a - sind durch die Österreichische Agentur für Gesundheit und Ernährungssicherheit oder durch sonstige Sachverständige vorzunehmen, die durch das Bundesamt für Sicherheit im Gesundheitswesen oder das Bundesministerium für Gesundheit und Frauen beauftragt werden.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12133261","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
