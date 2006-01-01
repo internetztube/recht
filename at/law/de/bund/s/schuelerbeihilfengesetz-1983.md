@@ -40,14 +40,14 @@ Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowi
 (2) Die Gewährung von Beihilfen berührt den Anspruch auf Unterhalt weder dem Grunde noch der Höhe nach.
 
 ## Art. 2 § 1a
-<!-- {"label":"Art. 2 § 1a","id":"NOR12128486","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 1a","id":"NOR40074716","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **Anspruchsberechtigte**
-§1a. Zur Gewährung von Schülerbeihilfen sind nach Maßgabe dieses Bundesgesetzes anspruchsberechtigt:
+§ 1a. Zur Gewährung von Schülerbeihilfen sind nach Maßgabe dieses Bundesgesetzes anspruchsberechtigt:
 - 1. österreichische Staatsbürger,
-- 2. Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR) mit Wohnsitz in Österreich sowie deren Kinder, soweit es sich aus diesem Übereinkommen ergibt,
-- 3. nicht vom Anwendungsbereich der Z1 und 2 erfasste Schüler, wenn zumindest ein Elternteil in Österreich durch wenigstens fünf Jahre einkommensteuerpflichtig war und in Österreich den Mittelpunkt seiner Lebensbeziehungen hatte, und
-- 4. Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr.55/1955.
+- 2. Staatsbürger von Vertragsparteien des Übereinkommens zur Schaffung des Europäischen Wirtschaftsraumes (EWR) und von Vertragsparteien des Vertrages zur Gründung der Europäischen Gemeinschaft sowie Drittstaatsangehörige, soweit es sich aus diesen Übereinkommen ergibt,
+- 3. nicht vom Anwendungsbereich der Z 1 und 2 erfasste Schüler, wenn zumindest ein Elternteil in Österreich durch wenigstens fünf Jahre einkommensteuerpflichtig war und in Österreich den Mittelpunkt seiner Lebensbeziehungen hatte, und
+- 4. Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955.
 
 ## Art. 2 § 1b
 <!-- {"label":"Art. 2 § 1b","id":"NOR12128487","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
