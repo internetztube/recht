@@ -296,16 +296,19 @@ durch Verordnung für einzelne Bundesländer Höchstzahlen für die beschäftigt
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40067694","since":"2006-01-01"} -->
 
-Abschnitt IIc
-Arbeitserlaubnis
-Voraussetzungen und Geltungsbereich
-§ 14a. (1) Einem Ausländer ist auf Antrag eine Arbeitserlaubnis auszustellen, wenn der Ausländer in den letzten 14 Monaten insgesamt 52 Wochen im Bundesgebiet im Sinne des § 2 Abs. 2 mit einer dem Geltungsbereich dieses Bundesgesetzes unterliegenden Tätigkeit erlaubt beschäftigt war. Zeiten einer Beschäftigung
+**Abschnitt IIc**
+**Arbeitserlaubnis**
+**Voraussetzungen und Geltungsbereich**
+§ 14a. (1) Einem Ausländer ist auf Antrag eine Arbeitserlaubnis auszustellen, wenn er
+- 1. in den letzten 14 Monaten insgesamt 52 Wochen im Bundesgebiet im Sinne des § 2 Abs. 2 mit einer dem Geltungsbereich dieses Bundesgesetzes unterliegenden Tätigkeit erlaubt beschäftigt war und rechtmäßig niedergelassen ist oder
+- 2. Ehegatte oder unverheiratetes minderjähriges Kind (einschließlich Stief- und Adoptivkind) eines Ausländers gemäß Z 1 und bereits zwölf Monate rechtmäßig im Bundesgebiet niedergelassen ist.
+(1a) Zeiten einer Beschäftigung
 - 1. gemäß § 3 Abs. 5 oder
 - 2. gemäß § 18 oder
 - 3. im Rahmen eines Kontingents gemäß § 5 oder
 - 4. als Grenzgänger (§ 2 Abs. 7) oder
-- 5. auf Grund einer Beschäftigungsbewilligung für Künstler gemäß § 4a,
-werden nicht berücksichtigt.
+- 5. auf Grund einer Beschäftigungsbewilligung für Künstler gemäß § 4a
+werden nicht als Beschäftigungszeiten gemäß Abs. 1 Z 1 berücksichtigt.
 (2) Die Arbeitserlaubnis berechtigt den Ausländer zur Aufnahme einer Beschäftigung im Sinne des § 2 Abs. 2 in jenem Bundesland, für welches die Arbeitserlaubnis ausgestellt wurde, es sei denn, der Geltungsbereich ist durch eine Verordnung gemäß § 14b eingeschränkt. Der örtliche Geltungsbereich der Arbeitserlaubnis erfaßt bei wechselnden Beschäftigungsorten bei einem Arbeitgeber alle betroffenen Bundesländer.
 (3) Die Arbeitserlaubnis ist für den Bereich jenes Bundeslandes auszustellen, in welchem die letzte Beschäftigungsbewilligung erteilt oder die erlaubte Beschäftigung zuletzt ausgeübt wurde. Der örtliche Geltungsbereich kann bei saisonal bedingten unterschiedlichen Beschäftigungsorten auf den Bereich mehrerer Bundesländer ausgedehnt werden.
 (4) Die Arbeitserlaubnis darf für höchstens zwei Jahre ausgestellt werden. Der Ablauf der Arbeitserlaubnis wird während der Dauer eines Lehrverhältnisses und der gesetzlichen oder kollektivvertraglichen Verpflichtung zur Weiterverwendung gehemmt. § 7 Abs. 5 gilt entsprechend.
@@ -341,10 +344,10 @@ Beschäftigungsmeldung bei Arbeitserlaubnis
 ## § 14e
 <!-- {"label":"§ 14e","id":"NOR40067695","since":"2006-01-01"} -->
 
-Verlängerung der Arbeitserlaubnis
+**Verlängerung der Arbeitserlaubnis**
 § 14e. (1) Die Arbeitserlaubnis gemäß § 14a ist zu verlängern, wenn
 - 1. die Anspruchsvoraussetzungen nach § 14a gegeben sind oder
-- 2. der Ausländer während der letzten zwei Jahre mindestens 18 Monate nach diesem Bundesgesetz beschäftigt war.
+- 2. der Ausländer während der letzten zwei Jahre mindestens 18 Monate nach diesem Bundesgesetz beschäftigt war und rechtmäßig niedergelassen ist.
 (2) § 7 Abs. 7 und 8 gilt entsprechend.
 
 ## § 14f
@@ -387,8 +390,9 @@ Voraussetzungen
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40067697","since":"2006-01-01"} -->
 
-Verlängerung
-§ 15a. Der Befreiungsschein gemäß § 15 ist zu verlängern, wenn der Ausländer während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet gemäß diesem Bundesgesetz beschäftigt (§ 2 Abs. 2) war. Es gelten die Hemmungsgründe des § 15 Abs. 2. Der Befreiungsschein ist nicht zu verlängern, wenn der Ausländer über einen Niederlassungsnachweis verfügt.
+**Verlängerung**
+§ 15a. (1) Der Befreiungsschein ist zu verlängern, wenn die Anspruchsvoraussetzungen gemäß § 15 Abs. 1 vorliegen oder der Ausländer während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet gemäß diesem Bundesgesetz beschäftigt (§ 2 Abs. 2) war und rechtmäßig niedergelassen ist. Es gelten die Hemmungsgründe des § 15 Abs. 2.
+(2) Wird ein Antrag auf Verlängerung eines Befreiungsscheines vor dessen Ablauf eingebracht, gilt dieser bis zur rechtskräftigen Entscheidung über den Antrag als verlängert.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12109365","since":"1994-07-01"} -->
