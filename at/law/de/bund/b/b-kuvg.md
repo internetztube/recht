@@ -67,7 +67,7 @@ solange sie ihren Wohnsitz im Inland haben;
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40066219","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40071319","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet Abs. 2 – jeweils nur hinsichtlich der, von den folgenden Ausnahmetatbeständen umfassten Tätigkeiten ausgenommen:
@@ -117,7 +117,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40050203","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40066221","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
@@ -131,7 +131,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40066222","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40066223","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
@@ -156,7 +156,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Eine Unterbrechung der Unfallversicherung tritt nicht ein für den Zeitraum, in dem Versicherte während einer Karenz nach dem MSchG, nach dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder nach gleichartigen landesgesetzlichen Regelungen an beruflichen Aus- und Fortbildungsveranstaltungen teilnehmen, soweit dieser Besuch geeignet ist, das berufliche Fortkommen der (des) Versicherten zu fördern.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12095348","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
+<!-- {"label":"§ 8","id":"NOR40066225","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Formalversicherung**
 § 8. (1) Hat die Versicherungsanstalt bei einer nicht der Versicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihr vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Versicherung als gegeben angesehen und für den vermeintlich Versicherten sechs Monate ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung.
@@ -241,7 +241,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 16. Die Dienstgeber (§ 13) haben der Versicherungsanstalt über alle für das Versicherungsverhältnis maßgebenden Umstände auf Anfrage längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen und den gehörig ausgewiesenen Bediensteten der Versicherungsanstalt während der Dienstzeit Einsicht in alle Bücher und Belege sowie sonstige Aufzeichnungen zu gewähren, die für das Versicherungsverhältnis von Bedeutung sind. Die Versicherungsanstalt ist ermächtigt, den Dienstgebern alle Informationen über die bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer zu erteilen, soweit die Dienstgeber diese Information für die Erfüllung der Verpflichtungen benötigen, die ihnen in sozialversicherungs- und arbeitsrechtlicher Hinsicht aus dem Beschäftigungsverhältnis der bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer erwachsen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40016201","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40066226","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
 § 17. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, der Versicherungsanstalt über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 125ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
@@ -258,7 +258,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40120562","since":"2005-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40120561","since":"2006-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -289,7 +289,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 Anm. 1: Ab 1.1.2005 beträgt die monatliche Höchstbeitragsgrundlage 3 630,00 € und die monatliche Mindestbeitragsgrundlage 544,50 € (Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen, BGBl. II Nr. 530/2004).)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40062234","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40071320","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,7% der Beitragsgrundlage (§ 19) zu leisten.
@@ -326,14 +326,14 @@ der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12095484","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40094916","since":"2006-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Sonderbeiträge**
 § 21. (1) Von den Sonderzahlungen, das sind Zahlungen, die in größeren Zeiträumen als Kalendermonaten gewährt werden, wie zum Beispiel ein 13. oder 14. Monatsbezug, Weihnachts- oder Urlaubsgeld, Gewinnanteile oder Bilanzgeld, sind unbeschadet der Bestimmung des § 19 Abs. 3 Beiträge mit dem gleichen Hundertsatz wie für die allgemeinen Beiträge (§ 20) zu leisten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum doppelten Betrag der für Jänner dieses Jahres geltenden Höchstbeitragsgrundlage (§ 19 Abs. 6) zu berücksichtigen. § 19 Abs. 7 gilt entsprechend.
 (2) Der Zusatzbeitrag nach § 20a ist unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40062236","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40066232","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,95% der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -351,7 +351,7 @@ der Beitragsgrundlage.
 (2) Der Bund hat an die Versicherungsanstalt für jeden Angehörigen (§ 56) des im Präsenz- oder Ausbildungsdienst stehenden Versicherten einen Pauschalbetrag in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe zu leisten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12117790","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 23","id":"NOR40066234","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Einzahlung der Beiträge**
 § 23. Die Versicherungsbeiträge samt den Zuschlägen des Dienstgebers sind von diesem bei der Versicherungsanstalt bis zum 15. eines jeden Kalendermonates einzuzahlen, die Sonderbeiträge samt den Zuschlägen des Dienstgebers binnen 14 Tagen nach dem Fälligwerden der Sonderzahlungen. Für nicht rechtzeitig eingezahlte Beiträge und Zuschläge sind Verzugszinsen in der sich nach § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Höhe zu entrichten. Soweit die Versicherungsanstalt Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen ua.) einhebt, wird sie auch dann als deren Vertreter tätig, wenn sie alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren, Gerichts- und Justizverwaltungsgebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden.
@@ -363,7 +363,7 @@ der Beitragsgrundlage.
 § 24. Der auf den Versicherten entfallende Beitragsteil ist vom Dienstgeber monatlich von den Bezügen des Versicherten abzuziehen. Soweit die Beiträge des Versicherten auf diesem Wege nicht eingebracht werden können, belasten sie den Dienstgeber. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Bezugszahlung nicht mehr Beiträge abgezogen werden, als auf zwei Kalendermonate entfallen.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40016204","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 24b","id":"NOR40071322","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 24b. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 20b geleistet wurde, mit 7,4% zu erstatten.
@@ -484,7 +484,7 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40050212","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 30a","id":"NOR40066235","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Abschnitt VI**
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22**
@@ -814,7 +814,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40021501","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 60","id":"NOR40071324","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten) oder mit den Gruppenpraxen**
 § 60. Stehen Vertragsärzte (Vertragsdentisten) oder Vertrags-Gruppenpraxen infolge des Fehlens einer Regelung durch Verträge nicht zur Verfügung, so hat die Versicherungsanstalt dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) oder einer Wahl-Gruppenpraxis zu leisten gewesen wäre. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bei Inanspruchnahme der ärztlichen Hilfe als Sachleistung zu leisten gewesen wäre. Die Versicherungsanstalt kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit erhöhen.
@@ -861,7 +861,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Die Versicherungsanstalt hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten als Leistung der Krankenbehandlung zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung geregelt; dabei kann die Versicherungsanstalt unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40062248","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 63","id":"NOR40062249","since":"2006-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Ärztliche Hilfe**
 § 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 59 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsanstalt gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -874,7 +874,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
 - 4. eine auf Grund ärztlicher Verschreibung erforderliche Leistung eines Heilmasseurs, der nach § 46 des Medizinischer Masseur- und Heilmasseurgesetzes, BGBl. I Nr. 169/2002, zur freiberuflichen Berufsausübung berechtigt ist.
 (2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Bestehen bei der Versicherungsanstalt eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
-(3) Bei Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt, in einer Vertrags-Gruppenpraxis oder in einer eigenen Einrichtung (Vertragseinrichtung) der Versicherungsanstalt hat der Erkrankte einen Behandlungsschein vorzulegen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 171/2004)
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 6 erster Satz gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesgesundheitsfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
@@ -913,7 +913,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 (9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden. Die Gebrauchsdauer darf für Brillen drei Jahre nicht unterschreiten.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40061037","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 65a","id":"NOR40071326","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 62 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -968,7 +968,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 § 68a. Zu den Kosten einer anderweitigen Inanspruchnahme der Anstaltspflege gebührt ein Pflegekostenzuschuss. Dieser ist für Versicherte, die in einer Krankenanstalt nach § 149 Abs. 3 erster Satz ASVG, mit der kein Vertrag besteht, aufgenommen wurden, vom Fonds nach § 149 Abs. 3 zweiter Satz ASVG im Namen der Sozialversicherung in der Höhe zu leisten, die sich aus der Anwendung des § 149 Abs. 3 vorletzter Satz ASVG ergibt. In allen übrigen Fällen ist der Pflegekostenzuschuss in der Satzung der Versicherungsanstalt in dem Ausmaß festzusetzen, der dem Durchschnitt der vom Fonds pro Verpflegstag aufzuwendenden Mittel entspricht.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40021529","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 69","id":"NOR40071327","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 69. (1) Zahnbehandlung ist nach Maßgabe der Bestimmungen der Satzung zu gewähren. Als Leistungen der Zahnbehandlung kommen chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen, letztere soweit sie zur Verhütung von schweren Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind, in Betracht.
@@ -986,7 +986,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40061038","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 70a","id":"NOR40071328","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1083,7 +1083,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (5) Durch die Satzung kann im Zusammenhang mit medizinischen Maßnahmen der Rehabilitation (§ 65a Abs. 2), mit Maßnahmen der erweiterten Heilbehandlung (§§ 70a Abs. 2 und 70b Abs. 1) und Maßnahmen der Krankheitsverhütung (§ 72 Abs. 1) die Übernahme von Reise-(Fahrt-) und Transportkosten als freiwillige Leistung unter Bedachtnahme auf Abs. 1 bis 3 sowie auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen vorgesehen werden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40050220","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 84","id":"NOR40066236","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22**
@@ -1564,7 +1564,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 127. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40037337","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 128","id":"NOR40071329","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **ABSCHNITT III**
 **Beziehungen zu den Vertragspartnern**
