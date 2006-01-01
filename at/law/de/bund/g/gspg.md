@@ -235,10 +235,10 @@ für alle weiteren Beträge ...................... 27,5vH
 (5) Der Konzessionär hat den öffentlichen Notar nach §16 Abs.8 und 9 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40059755","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40071097","since":"2006-01-01","amended_by":"BGBl. I Nr. 143/2005"} -->
 
-Sportförderung
-§ 20. Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der jeweils geltenden Fassung, jährlich einen Betrag in der Höhe von 3 vH der Umsatzerlöse (§ 232 Abs. 1 HGB) der Österreichischen Lotterien aus den Ausspielungen gemäß den §§ 6 bis 12b zur Verfügung. Dieser Betrag darf jährlich 40 Millionen Euro nicht unterschreiten. Als Umsatzerlöse sind jeweils die in der Bilanz des Vorjahres der Österreichischen Lotterien ausgewiesenen Umsätze heranzuziehen. Bis zum Vorliegen der jeweiligen Vorjahresbilanz wird der Betrag von 40 Millionen Euro in monatlich gleichbleibenden Raten an die Subventionsempfänger akontiert. Danach erhöht sich die monatliche Zuteilung umgehend auf den neu errechneten Betrag.
+**Sportförderung**
+§20. Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr.2/1970, in der jeweils geltenden Fassung, jährlich einen Betrag in der Höhe von 3vH der Umsatzerlöse (§232 Abs.1 HGB) der Österreichischen Lotterien aus den Ausspielungen gemäß den §§6 bis 12b zur Verfügung. Dieser Betrag darf jährlich 40 MillionenEuro nicht unterschreiten. Als Umsatzerlöse sind jeweils die in der Bilanz des Vorjahres der Österreichischen Lotterien ausgewiesenen Umsätze heranzuziehen. Bis zum Vorliegen der jeweiligen Vorjahresbilanz wird als Basis der Betrag der jeweiligen Vorvorjahresbilanz in monatlich gleich bleibenden Raten an die Subventionsempfänger akontiert. Nach dem Vorliegen der Bilanz des Vorjahres der Österreichischen Lotterien sind die monatlichen gleich bleibenden Raten neu zu berechnen und festzulegen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40018941","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
