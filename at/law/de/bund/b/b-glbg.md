@@ -367,6 +367,7 @@ Fristen
 (3) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c oder § 20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
 (4) Das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
 (5) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 3.
+(6) Ansprüche nach §§ 17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR40066914","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
