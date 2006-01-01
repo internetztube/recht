@@ -386,15 +386,15 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (5) Die Abgabenhehlerei ist auch dann strafbar, wenn die Person, die den Schmuggel, die Verzollungsumgehung oder die Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen hat, nicht bestraft werden kann.
 
 ## Art. 1 § 38
-<!-- {"label":"Art. 1 § 38","id":"NOR40051966","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
+<!-- {"label":"Art. 1 § 38","id":"NOR40068103","since":"2006-01-01","amended_by":"BGBl. I Nr. 103/2005"} -->
 
-Strafe bei Vorliegen erschwerender Umstände.
-§ 38. (1) Mit Geldstrafe bis zum Dreifachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen,
-- a) wer einen Schmuggel, eine Abgabenhinterziehung oder eine Hinterziehung von Eingangs- oder Ausgangsabgaben oder eine Abgabenhehlerei nach § 37 Abs. 1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung);
-- b) wer den Schmuggel als Mitglied einer Bande von mindestens drei Personen, die sich zum Schmuggeln verbunden haben, unter Mitwirkung (§ 11) eines anderen Bandenmitglieds begeht;
+**Strafe bei Vorliegen erschwerender Umstände.**
+§38. (1) Mit Geldstrafe bis zum Dreifachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen,
+- a) wer einen Schmuggel, eine Abgabenhinterziehung oder eine Hinterziehung von Eingangs- oder Ausgangsabgaben oder eine Abgabenhehlerei nach §37 Abs.1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung);
+- b) wer den Schmuggel als Mitglied einer Bande von mindestens drei Personen, die sich zum Schmuggeln verbunden haben, unter Mitwirkung (§11) eines anderen Bandenmitglieds begeht;
 - c) wer einen Schmuggel begeht, bei dem er oder mit seinem Wissen ein anderer an der Tat Beteiligter eine Waffe oder ein anderes Mittel bei sich führt, wobei es ihm darauf ankommt, damit den Widerstand einer Person zu überwinden oder zu verhindern.
-Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren, beträgt der strafbestimmende Wertbetrag jedoch mehr als 500.000 Euro, auf Freiheitsstrafe bis zu fünf Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfaßt auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
-(2) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs. 1 bezeichneten erschwerenden Umstände umfaßt.
+Daneben ist nach Maßgabe des §15 auf Freiheitsstrafe bis zu drei Jahren, bei einem strafbestimmenden Wertbetrag von mehr als 500000Euro auf Freiheitsstrafe bis zu fünf Jahren und bei einem strafbestimmenden Wertbetrag von mehr als drei MillionenEuro auf Freiheitsstrafe bis zu sieben Jahren zu erkennen. Außerdem sind die Bestimmungen der §§33, 35 und 37 über den Verfall anzuwenden; der Verfall umfaßt auch die Beförderungsmittel im Sinne des §17 Abs.2 lit.c Z3.
+(2) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs.1 bezeichneten erschwerenden Umstände umfaßt.
 
 ## Art. 1 § 39
 <!-- {"label":"Art. 1 § 39","id":"NOR40024954","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
@@ -666,7 +666,7 @@ beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlber
 (3) Die Bestellung gemäß Abs. 1 erster und zweiter Satz gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
 
 ## Art. 1 § 68
-<!-- {"label":"Art. 1 § 68","id":"NOR40047376","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 68","id":"NOR40072324","since":"2006-01-01","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 68. (1) Vor Ablauf jedes Jahres sind für die Dauer des nächsten Jahres unter Berücksichtigung des voraussichtlichen Bedarfes die Anzahl der Spruchsenate und der Berufungssenate, deren Vorsitzende und die übrigen Mitglieder sowie die Reihenfolge, in der diese im Falle der Verhinderung des zunächst berufenen Senatsmitgliedes einzutreten haben, zu bestimmen. Jedes Mitglied kann auch mehreren Senaten angehören.
 (2) Bei der Einrichtung der Spruchsenate und der Berufungssenate ist jeweils vorzusehen
@@ -946,7 +946,7 @@ A. Beweismittel.
 (4) Beweismittel, die unter Verletzung der Bestimmungen des § 84 Abs. 2 erster und letzter Satz, des § 89 Abs. 3, 4, 8 oder 9, des § 103 lit. a bis c oder des § 106 Abs. 2 gewonnen wurden, dürfen zur Fällung des Erkenntnisses (der Strafverfügung) zum Nachteil des Beschuldigten oder der Nebenbeteiligten nicht herangezogen werden.
 
 ## Art. 1 § 99
-<!-- {"label":"Art. 1 § 99","id":"NOR40032075","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 99","id":"NOR40072325","since":"2006-01-01","amended_by":"BGBl. I Nr. 161/2005"} -->
 
 § 99. (1) Die Finanzstrafbehörde ist berechtigt, von jedermann Auskunft für Zwecke des Finanzstrafverfahrens zu verlangen. Die Auskunft ist wahrheitsgemäß nach bestem Wissen und Gewissen zu erteilen. Die Verpflichtung zur Auskunftserteilung schließt die Verbindlichkeit in sich, Urkunden und andere Unterlagen, die für das Finanzstrafverfahren von Bedeutung sind, vorzulegen oder die Einsichtnahme in diese zu gestatten. Im übrigen gelten die §§ 102 bis 106 und § 108 sinngemäß.
 (2) Die Finanzstrafbehörde ist auch befugt, zur Klärung des Sachverhaltes Nachschauen und Prüfungen im Sinne der Abgaben- oder Monopolvorschriften vornehmen zu lassen. Die einschränkenden Bestimmungen des § 148 Abs. 3 und 5 BAO gelten für solche Prüfungen nicht.
