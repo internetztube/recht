@@ -633,7 +633,7 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zwe
 (3) Betrifft das Verfahren gemäß Abs. 1 den Besitzer einer in einem EWR-Staat erteilten Lenkberechtigung, der seinen Hauptwohnsitz nach Österreich verlegt hat, so hat die Behörde eine Entziehung auszusprechen und den Führerschein des Betroffenen einzuziehen und der Ausstellungsbehörde zurückzustellen. Nach Ablauf der Entziehungsdauer hat der Betroffene einen Antrag auf Ausstellung und Ausfolgung eines österreichischen Führerscheines gemäß § 15 Abs. 3 zu stellen, oder, falls die Entziehungsdauer mehr als 18 Monate war, auf Erteilung einer österreichischen Lenkberechtigung.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40063416","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 30a","id":"NOR40071556","since":"2006-01-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **6. Abschnitt**
 **Vormerksystem - Maßnahmen gegen Risikolenker**
@@ -652,7 +652,7 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zwe
 - 10. Übertretungen der Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln, BGBl. II Nr. 395/2001;
 - 11. Übertretungen des § 16 Abs. 2 lit. e und f und § 19 Abs. 1 erster Satz der Eisenbahn-Kreuzungsverordnung 1961, BGBl. Nr. 2/1961 idF BGBl. Nr. 123/1988;
 - 12. Übertretungen des § 102 Abs. 1 KFG 1967, wenn ein Fahrzeug gelenkt wird, dessen technischer Zustand oder dessen nicht entsprechend gesicherte Beladung eine Gefährdung der Verkehrssicherheit darstellt, sofern die technischen Mängel oder die nicht entsprechend gesicherte Beladung dem Lenker vor Fahrtantritt auffallen hätten müssen;
-- 13. Übertretungen des § 106 Abs. 1a und 1b KFG 1967.
+- 13. Übertretungen des § 106 Abs. 5 Z 1 und 2, § 106 Abs. 5 dritter Satz und § 106 Abs. 6 letzter Satz KFG 1967.
 (3) Werden zwei oder mehrere der in Abs. 2 angeführten Delikte in Tateinheit begangen, so zählt die Eintragung in das Örtliche Führerscheinregister als eine Vormerkung.
 (4) Die in den § 7 Abs. 3 Z 14 oder 15, § 25 Abs. 3 zweiter Satz oder § 30b genannten Rechtsfolgen treten nur dann ein, wenn die die jeweiligen Rechtsfolgen auslösenden Delikte innerhalb von zwei Jahren begangen wurden. Wurde eine Entziehung gemäß § 7 Abs. 3 Z 14 oder 15 ausgesprochen, so sind die dieser Entziehung zugrunde liegenden Vormerkungen künftig nicht mehr zu berücksichtigen. Wurde die Entziehung der Lenkberechtigung wegen einer der in § 7 Abs. 3 genannten bestimmten Tatsache ausgesprochen, so sind später eingetragene Vormerkungen aufgrund von Delikten, die vor dem Zeitpunkt der Entziehung der Lenkberechtigung begangen wurden, hinsichtlich der Rechtsfolgen des § 25 Abs. 3 zweiter Satz, des § 30b oder hinsichtlich der sonstigen Entziehungsdauer nicht mehr zu berücksichtigen.
 (5) Wenn sich ergibt, dass eine Vormerkung gemäß Abs. 1 zu Unrecht erfolgte, so ist diese Eintragung unverzüglich zu löschen.
