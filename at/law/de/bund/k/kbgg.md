@@ -22,25 +22,21 @@ language_status: "official"
 - 2. der Zuschuss zum Kinderbetreuungsgeld.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40042974","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40068116","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 **Abschnitt 2**
 **Kinderbetreuungsgeld**
 **Anspruchsberechtigung**
 § 2. (1) Anspruch auf Kinderbetreuungsgeld hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind), sofern
 - 1. für dieses Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, besteht oder für dieses Kind nur deswegen nicht besteht, weil Anspruch auf eine gleichartige ausländische Leistung besteht,
-- 2. der Elternteil mit diesem Kind im gemeinsamen Haushalt lebt und
-- 3. der maßgebliche Gesamtbetrag der Einkünfte (§ 8) des Elternteiles im Kalenderjahr den Grenzbetrag von 14 600 Euro nicht übersteigt.
-(2) Unbeschadet des Abs. 1 Z 1 hat Anspruch auf Kinderbetreuungsgeld ein Elternteil, für dessen Kind kein Anspruch auf Familienbeihilfe besteht, der
-- 1. die Anwartschaft gemäß § 3 in Verbindung mit § 4 des Karenzgeldgesetzes (KGG), BGBl. I Nr. 47/1997 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, erfüllt oder
-- 2. die Voraussetzungen für den Anspruch auf Teilzeitbeihilfe gemäß § 14 KGG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 erfüllt oder
-- 3. die Voraussetzungen für den Anspruch auf Teilzeitbeihilfe gemäß § 102b Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001 oder gemäß § 99 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001 erfüllt.
-Vom Erfordernis der Erfüllung der Anwartschaft gemäß Z 1 ist abzusehen, wenn die Voraussetzungen gemäß § 2 Abs. 1 Z 2 bis 4 oder § 5 Abs. 1 Z 2 bis 4 KGG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 erfüllt sind. Kein Anspruch auf Kinderbetreuungsgeld besteht für Kinder, die sich ständig im Ausland aufhalten.
-(3) Zeiten der Pflichtversicherung in der Krankenversicherung nach dem GSVG bzw. nach dem BSVG sind Zeiten gemäß Abs. 2 Z 1 gleichzuhalten.
-(4) Für ein Kind ist ein gleichzeitiger Bezug von Kinderbetreuungsgeld durch beide Elternteile ausgeschlossen.
-(5) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
-(6) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
-(7) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden (§ 5 Abs. 6), wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich.
+- 2. der Elternteil mit diesem Kind im gemeinsamen Haushalt lebt,
+- 3. der maßgebliche Gesamtbetrag der Einkünfte (§ 8) des Elternteiles im Kalenderjahr den Grenzbetrag von 14 600 Euro nicht übersteigt,
+- 4. der Elternteil und das Kind den Mittelpunkt der Lebensinteressen im Bundesgebiet haben und
+- 5. der Elternteil und das Kind sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich um österreichische Staatsbürger oder Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde.
+(2) Für ein Kind ist ein gleichzeitiger Bezug von Kinderbetreuungsgeld durch beide Elternteile ausgeschlossen.
+(3) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
+(4) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
+(5) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden (§ 5 Abs. 6), wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40021454","since":"2002-01-01"} -->
@@ -64,7 +60,7 @@ Vom Erfordernis der Erfüllung der Anwartschaft gemäß Z 1 ist abzusehen, wenn 
 (2) Wird der Antrag erst später gestellt, so gebührt das Kinderbetreuungsgeld rückwirkend bis zum Höchstausmaß von sechs Monaten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40027377","since":"2002-01-09","amended_by":"BGBl. I Nr. 20/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40068117","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 **Anspruchsdauer**
 § 5. (1) Das Kinderbetreuungsgeld gebührt längstens bis zur Vollendung des 36. Lebensmonates des Kindes, soweit im Folgenden nicht anderes bestimmt ist.
@@ -72,17 +68,14 @@ Vom Erfordernis der Erfüllung der Anwartschaft gemäß Z 1 ist abzusehen, wenn 
 (3) Der Bezug von Kinderbetreuungsgeld kann abwechselnd durch beide Elternteile erfolgen, wobei ein zweimaliger Wechsel pro Kind zulässig ist.
 (4) Das Kinderbetreuungsgeld kann jeweils nur in Blöcken von mindestens drei Monaten beansprucht werden, es sei denn, dass der beziehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen. In diesem Fall kann ein Wechsel über das in Abs. 3 angeführte Ausmaß erfolgen.
 (5) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit einem neuen Anspruch für ein weiteres Kind. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
-(6) Der Anspruch auf Kinderbetreuungsgeld endet vorübergehend bzw. vorzeitig mit einem für einen bestimmten Zeitraum ausgesprochenen Verzicht (§ 2 Abs. 7). Zeitpunkt und Dauer müssen im Vorhinein zu Beginn eines Kalendermonats bekanntgegeben werden.
+(6) Der Anspruch auf Kinderbetreuungsgeld endet vorübergehend bzw. vorzeitig mit einem für einen bestimmten Zeitraum ausgesprochenen Verzicht (§ 2 Abs. 5). Zeitpunkt und Dauer müssen im Vorhinein zu Beginn eines Kalendermonats bekanntgegeben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40027379","since":"2002-01-09","amended_by":"BGBl. I Nr. 20/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40068118","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 **Ruhen**
-§ 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht,
-- 1. sofern ein Anspruch auf Wochengeld gemäß § 162 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955 oder gleichartige Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften oder ein Anspruch auf Wochengeld gemäß § 102a GSVG oder § 98 BSVG besteht, in der Höhe des Wochengeldes oder
-- 2. während eines Auslandsaufenthaltes eines Leistungsbeziehers gem. § 2 Abs. 2, soweit er drei Monate übersteigt.
-Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspruch gemäß Z 1 anlässlich der Geburt eines weiteren Kindes besteht.
-(2) Abs. 1 Z 2 findet keine Anwendung, soweit der Krankenversicherungsträger auf Antrag des Leistungsbeziehers das Ruhen aus berücksichtigungswürdigen Gründen, wie insbesondere aus gesundheitlichen, familiären oder partnerschaftlichen Gründen, nachsieht.
+§ 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf Wochengeld gemäß § 162 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, oder gleichartige Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften oder ein Anspruch auf Wochengeld gemäß § 102a des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 98 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, besteht, in der Höhe des Wochengeldes.
+(2) Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspruch gemäß Abs. 1 anlässlich der Geburt eines weiteren Kindes besteht.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40047004","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
@@ -95,13 +88,13 @@ Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspr
 - 2. der Nachweis bis spätestens zur Vollendung des dritten Lebensjahres des Kindes nachgebracht wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40047006","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
+<!-- {"label":"§ 8","id":"NOR40068119","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 **Gesamtbetrag der Einkünfte**
 § 8. (1) Der maßgebliche Gesamtbetrag der Einkünfte (§ 2 Abs. 1 Z 3) ist wie folgt zu ermitteln:
 - 1. Soweit im Gesamtbetrag der Einkünfte gemäß § 2 Abs. 2 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, solche aus nichtselbstständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die während der Kalendermonate mit Anspruch auf Auszahlung des Kinderbetreuungsgeldes (Anspruchszeitraum) zugeflossen sind. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30% zu erhöhen und sodann auf einen Jahresbetrag umzurechnen. Besteht der Anspruch auf die Auszahlung des Kinderbetreuungsgeldes für mehr als die Hälfte des Kalendermonates, zählt dieser Kalendermonat zur Gänze zum Anspruchszeitraum, andernfalls ist dieser Kalendermonat nicht in den Anspruchszeitraum einzubeziehen. Das Arbeitslosengeld und die Notstandshilfe gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom vorletzten Satz ist der ermittelte Betrag um 15% zu erhöhen.
 - 2. Andere Einkünfte (§§ 21 bis 23 sowie §§ 27 bis 29 EStG 1988) einschließlich jener, die der Steuerabgeltung nach § 97 EStG 1988 unterliegen, sind mit jenem Betrag zu berücksichtigen, der in die Ermittlung des Einkommens für das betreffende Kalenderjahr eingeht. Einkünfte aus Betätigungen, die Grundlage für Pflichtbeiträge in der gesetzlichen Sozialversicherung darstellen, sind um die darauf entfallenden vorgeschriebenen Beiträge zur gesetzlichen Sozialversicherung zu erhöhen. Wird eine Betätigung vor Beginn des Anspruchszeitraumes (Z 1) beendet oder nach Ablauf des Anspruchszeitraumes begonnen, bleiben die aus einer solchen Betätigung bezogenen Einkünfte außer Ansatz. Wird nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder nach Ende des Anspruchszeitraumes angefallen sind, sind nur jene Einkünfte zu berücksichtigen, die während des Anspruchszeitraumes angefallen sind. Im Falle eines derartigen Nachweises sind die während des Anspruchszeitraumes angefallenen Einkünfte auf einen Jahresbetrag umzurechnen. Z 1 vorletzter Satz ist anzuwenden.
-(2) Wird auf den Anspruch auf Kinderbetreuungsgeld oder auf den Anspruch auf Zuschuss zum Kinderbetreuungsgeld verzichtet (§ 2 Abs. 7 und § 9 Abs. 4), so bleiben die während der Dauer des Verzichtes erzielten Einkünfte bei der Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte gemäß Abs. 1 außer Ansatz.
+(2) Wird auf den Anspruch auf Kinderbetreuungsgeld oder auf den Anspruch auf Zuschuss zum Kinderbetreuungsgeld verzichtet (§ 2 Abs. 5 und § 9 Abs. 4), so bleiben die während der Dauer des Verzichtes erzielten Einkünfte bei der Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte gemäß Abs. 1 außer Ansatz.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40047007","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
