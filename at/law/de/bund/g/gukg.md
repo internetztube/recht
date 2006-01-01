@@ -1621,12 +1621,12 @@ sind zur Ausübung der allgemeinen Gesundheits- und Krankenpflege im Rahmen von 
 festzulegen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40066091","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 108","id":"NOR40078473","since":"2006-01-01","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 § 108. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung für Spezialaufgaben erfolgreich absolviert haben, sind berechtigt, die entsprechenden Spezialaufgaben auszuüben.
 (2) Der Landeshauptmann hat Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, die in den letzten acht Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens fünf Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne eine entsprechende Sonderausbildung absolviert zu haben, auf Antrag eine Bestätigung über die absolvierte Berufspraxis auszustellen. Diese Bestätigung berechtigt zur Ausübung der entsprechenden Spezialaufgaben.
 (3) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die in den letzten fünf Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens drei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne eine entsprechende Sonderausbildung absolviert zu haben, sind berechtigt, diese Aufgaben bis 31. Dezember 2006 auszuüben. Ab 1. Jänner 2007 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden kommissionellen Prüfung gemäß § 65 Abs. 7 ausüben.
-(4) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne die Voraussetzungen der Abs. 1 bis 3 zu erfüllen, sind berechtigt, diese Aufgaben bis 31. Dezember 2005 auszuüben. Ab 1. Jänner 2006 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden Sonderausbildung ausüben.
+(4) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne die Voraussetzungen der Abs. 1 bis 3 zu erfüllen, sind berechtigt, diese Aufgaben bis 31. Dezember 2008 auszuüben. Ab 1. Jänner 2009 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden Sonderausbildung ausüben.
 (5) Zeiten
 - 1. der Beschäftigungsverbote nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221,
 - 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Väter-Karenzgesetz, BGBl. Nr. 651/1989,
