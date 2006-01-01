@@ -48,7 +48,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40068141","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
-§ 4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann als Träger des Zivildienstes anerkannt sind. Im Anerkennungsbescheid ist anzugeben,
+§4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann als Träger des Zivildienstes anerkannt sind. Im Anerkennungsbescheid ist anzugeben,
 - 1. welche Tätigkeiten die Zivildienstpflichtigen bei der Einrichtung zu verrichten haben und
 - 2. wie viele Zivildienstplätze in der Einrichtung zugelassen werden.
 (2) In Betracht kommen Einrichtungen
@@ -56,24 +56,24 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 - 2. sonstiger öffentlich-rechtlicher Körperschaften oder
 - 3. sonstiger juristischer Personen, die nicht auf Gewinn berechnet sind und ihre Geschäftsleitung oder ihren Sitz im Inland haben.
 (3) Geeignet ist eine Einrichtung, wenn sie
-- 1. überwiegend einer Tätigkeit im Sinne des § 3 dient und
+- 1. überwiegend einer Tätigkeit im Sinne des §3 dient und
 - 2. eine dem Wesen des Zivildienstes entsprechende Einschulung, Beschäftigung, Leitung und Betreuung der Zivildienstpflichtigen gewährleistet.
-(4) Die Anerkennung nach Abs. 1 ist vom Landeshauptmann zu widerrufen, wenn
+(4) Die Anerkennung nach Abs.1 ist vom Landeshauptmann zu widerrufen, wenn
 - 1. dies der Rechtsträger der Einrichtung beantragt,
-- 2. die Einrichtung den in den Abs. 2 und 3 festgelegten Voraussetzungen nicht mehr entspricht oder
+- 2. die Einrichtung den in den Abs.2 und 3 festgelegten Voraussetzungen nicht mehr entspricht oder
 - 3. der Rechtsträger der Einrichtung die ihm obliegenden Pflichten nicht erfüllt.
-(5) Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem Sitz der Einrichtung. Der Landeshauptmann hat vor Erlassung der Bescheide nach Abs. 1 und 4 Z 2 und 3 ein Gutachten des Zivildienstrates einzuholen. Im Anerkennungsverfahren hat sich der Zivildienstrat zur Eignung der Einrichtung als Träger des Zivildienstes, im Widerrufsverfahren zur Frage zu äußern, ob auf Grund bestehender Mängel oder wegen Verletzung der dem Rechtsträger obliegenden Pflichten die Anerkennung der Einrichtung widerrufen werden soll. Wird dieses Gutachten nicht binnen drei Monaten erstattet, so ist der Landeshauptmann berechtigt, seine Entscheidung zu treffen, ohne das Gutachten abzuwarten.
-(5a) Sofern sich der Antrag eines Rechtsträgers auf die Erhöhung der Anzahl bereits zugelassener Zivildienstplätze bezieht, kann der Landeshauptmann, wenn er am Vorliegen der Voraussetzungen gemäß Abs. 3 nicht zweifelt, von der Einholung eines Gutachtens des Zivildienstrates absehen, den Bescheid gemäß Abs. 1 ohne weiteres Verfahren erlassen und dem Bundesminister für Inneres zur Kenntnis bringen. Dieser kann, wenn er das Vorliegen der Voraussetzungen des Abs. 3 für zweifelhaft hält, hierüber ein Gutachten des Zivildienstrates einholen.
-(6) Die Zivildienstserviceagentur hat mindestens einmal jährlich im Amtsblatt zur Wiener Zeitung oder in anderer geeigneter Weise, insbesondere in einem Verlautbarungsblatt für den Zivildienst ein Verzeichnis der als geeignete Träger des Zivildienstes anerkannten Einrichtungen zu veröffentlichen. In das Verzeichnis sind nur solche Einrichtungen aufzunehmen, für die der Rechtsträger der Zivildienstserviceagentur eine Bedarfsanmeldung im Sinne des § 8 Abs. 3 erstattet hat. In das Verzeichnis sind insbesondere der Name des Rechtsträgers und der Einrichtung, die Anzahl der bei der Einrichtung zur Verfügung stehenden Zivildienstplätze und die von den Zivildienstpflichtigen bei der Einrichtung zu erbringenden Tätigkeiten aufzunehmen.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
+(5) Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem Sitz der Einrichtung. Der Landeshauptmann hat vor Erlassung der Bescheide nach Abs.1 und 4 Z2 und 3 ein Gutachten des Zivildienstbeschwerderates einzuholen. Im Anerkennungsverfahren hat sich der Zivildienstbeschwerderat zur Eignung der Einrichtung als Träger des Zivildienstes, im Widerrufsverfahren zur Frage zu äußern, ob auf Grund bestehender Mängel oder wegen Verletzung der dem Rechtsträger obliegenden Pflichten die Anerkennung der Einrichtung widerrufen werden soll. Wird dieses Gutachten nicht binnen drei Monaten erstattet, so ist der Landeshauptmann berechtigt, seine Entscheidung zu treffen, ohne das Gutachten abzuwarten.
+(5a) Sofern sich der Antrag eines Rechtsträgers auf die Erhöhung der Anzahl bereits zugelassener Zivildienstplätze bezieht, kann der Landeshauptmann, wenn er am Vorliegen der Voraussetzungen gemäß Abs.3 nicht zweifelt, von der Einholung eines Gutachtens des Zivildienstbeschwerderates absehen, den Bescheid gemäß Abs.1 ohne weiteres Verfahren erlassen und dem Bundesminister für Inneres zur Kenntnis bringen. Dieser kann, wenn er das Vorliegen der Voraussetzungen des Abs.3 für zweifelhaft hält, hierüber ein Gutachten des Zivildienstbeschwerderates einholen.
+(6) Die Zivildienstserviceagentur hat mindestens einmal jährlich im Amtsblatt zur Wiener Zeitung oder in anderer geeigneter Weise, insbesondere in einem Verlautbarungsblatt für den Zivildienst ein Verzeichnis der als geeignete Träger des Zivildienstes anerkannten Einrichtungen zu veröffentlichen. In das Verzeichnis sind nur solche Einrichtungen aufzunehmen, für die der Rechtsträger der Zivildienstserviceagentur eine Bedarfsanmeldung im Sinne des §8 Abs.3 erstattet hat. In das Verzeichnis sind insbesondere der Name des Rechtsträgers und der Einrichtung, die Anzahl der bei der Einrichtung zur Verfügung stehenden Zivildienstplätze und die von den Zivildienstpflichtigen bei der Einrichtung zu erbringenden Tätigkeiten aufzunehmen.
+(7) (Anm.: aufgehoben durch BGBl.I Nr.71/2003)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40068144","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
 **Abschnitt II**
 **Befreiung von der Wehrpflicht und Widerruf der Befreiung**
-§ 5. (1) Die Wehrpflichtigen sind im Zuge des Stellungsverfahrens (§ 18 WG 2001) über das Recht und die Möglichkeiten, eine Zivildiensterklärung abzugeben, zu informieren. Die Bescheinigung über den Beschluß der Tauglichkeit (§ 17 Abs. 6 WG 2001) hat schriftliche Hinweise darüber zu enthalten, innerhalb welchen Zeitraumes der Wehrpflichtige mit einer Einberufung zu rechnen hat sowie über das Recht, allenfalls auch nach einem Verzicht (§ 2 Abs. 2), eine Zivildiensterklärung abzugeben, über den Inhalt und die Voraussetzungen für die Zulässigkeit einer Zivildiensterklärung und über die Behörde, bei der die Zivildiensterklärung einzubringen ist.
-(2) Die Zivildiensterklärung ist in unmittelbarem Anschluß an das Stellungsverfahren bei der Stellungskommission, sonst bei dem nach dem Hauptwohnsitz des Wehrpflichtigen zuständigen Militärkommando schriftlich einzubringen oder mündlich zu Protokoll zu geben. Wird eine Zivildiensterklärung innerhalb der Frist des § 2 Abs. 2 bei der Zivildienstserviceagentur eingebracht, so gilt dies als rechtzeitige Einbringung. Mit dem Eintritt der Zivildienstpflicht wird eine bestehende Einberufung unwirksam. Ab dem Zeitpunkt der Abgabe der Zivildiensterklärung kann ein Wunsch auf Zuweisung zu einer bestimmten gemäß § 4 anerkannten Einrichtung geäußert werden. Dieser Wunsch ist nach Maßgabe der Erfordernisse des Zivildienstes zu berücksichtigen.
+§ 5. (1) Die Wehrpflichtigen sind im Zuge des Stellungsverfahrens (§ 18 WG 2001) über das Recht und die Möglichkeiten, eine Zivildiensterklärung abzugeben, zu informieren. Die Bescheinigung über den Beschluß der Tauglichkeit (§ 17 Abs. 6 WG 2001) hat schriftliche Hinweise darüber zu enthalten, innerhalb welchen Zeitraumes der Wehrpflichtige mit einer Einberufung zu rechnen hat sowie über das Recht, allenfalls auch nach einem Verzicht (§ 1 Abs. 2), eine Zivildiensterklärung abzugeben, über den Inhalt und die Voraussetzungen für die Zulässigkeit einer Zivildiensterklärung und über die Behörde, bei der die Zivildiensterklärung einzubringen ist.
+(2) Die Zivildiensterklärung ist in unmittelbarem Anschluß an das Stellungsverfahren bei der Stellungskommission, sonst bei dem nach dem Hauptwohnsitz des Wehrpflichtigen zuständigen Militärkommando schriftlich einzubringen oder mündlich zu Protokoll zu geben. Wird eine Zivildiensterklärung innerhalb der Frist des § 1 Abs. 2 bei der Zivildienstserviceagentur eingebracht, so gilt dies als rechtzeitige Einbringung. Mit dem Eintritt der Zivildienstpflicht wird eine bestehende Einberufung unwirksam. Ab dem Zeitpunkt der Abgabe der Zivildiensterklärung kann ein Wunsch auf Zuweisung zu einer bestimmten gemäß § 4 anerkannten Einrichtung geäußert werden. Dieser Wunsch ist nach Maßgabe der Erfordernisse des Zivildienstes zu berücksichtigen.
 (3) Die Einbringungsbehörde hat die Zivildiensterklärung unverzüglich an den Bundesminister für Inneres weiterzuleiten und mitzuteilen, ob der Wehrpflichtige einberufen ist. In den Fällen, in denen die Zivildiensterklärung erst nach Ablauf eines Jahres wirksam wird, darf ein Wehrpflichtiger, der eine mängelfreie Zivildiensterklärung abgegeben hat, nur zu Einsatzpräsenzdienst oder zu außerordentlichen Übungen einberufen werden. Die Einbringungsbehörde hat solche Zivildiensterklärungen erst mit Eintritt der Wirksamkeit an den Bundesminister für Inneres weiterzuleiten. In beiden Fällen hat die Einbringungsbehörde den Stammdatensatz (§ 57a Abs. 2) des Zivildienstwerbers sowie sein Religionsbekenntnis, die Vornamen seiner Eltern, seine Schulbildung, seinen Beruf sowie seine besonderen Kenntnisse, das Ergebnis des Stellungsverfahrens und die in diesem Verfahren festgestellten Untersuchungsergebnisse (§ 17 Abs. 2 WG 2001) zu übermitteln. In diesen Fällen ist § 17 Abs. 7 Z 1 und 2 WG 2001 über die Weitergabe und Verwendung der dort angeführten Unterlagen auch auf Zivildienstpflichtige anzuwenden.
 (4) Die Zivildienstserviceagentur hat ohne unnötigen Aufschub mit Bescheid festzustellen, ob Zivildienstpflicht eingetreten ist. Für Formgebrechen der Erklärung oder fehlende Angaben zum Lebenslauf gilt § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51. Der Feststellungsbescheid ist innerhalb von zwei Wochen nach Erlassung unter Angabe des Rechtskraftdatums dem Militärkommando (Abs. 2) zur Kenntnis zu bringen.
 (5) (Verfassungsbestimmung) Zivildienstpflichtigen, für die nach dem 30. September 2005 eine Feststellung gemäß Abs. 4 getroffen wird, sind der Erwerb und der Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie das Führen von Schusswaffen für die Dauer von 15 Jahren untersagt. Die Frist beginnt mit Eintritt der Zivildienstpflicht.
@@ -84,21 +84,21 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 § 5a. (1) Das Recht, eine Zivildiensterklärung abzugeben, ist ausgeschlossen,
 - 1. wenn der Wehrpflichtige wegen einer mit Vorsatz begangenen gerichtlich strafbaren Handlung, bei der Waffengewalt gegen Menschen angewendet oder angedroht wurde oder die im Zusammenhang mit Waffen oder Sprengstoff begangen wurde, zu einer Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt wurde, es sei denn, daß die Verurteilung getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt. Eine Anwendung oder Androhung von Waffengewalt nach dieser Bestimmung liegt vor, wenn dabei eine Waffe im Sinne des § 1 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, oder ein anderes gleichwertiges Mittel verwendet wurde, oder
 - 2. wenn der Wehrpflichtige einem Wachkörper (Art. 78d B-VG) angehört, oder
-- 3. während es gemäß § 2 Abs. 2, § 6 Abs. 6 oder § 76a ruht.
+- 3. während es gemäß § 1 Abs. 2, § 6 Abs. 6 oder § 76a ruht.
 (2) Ist der Zivildienstwerber nicht ausschließlich wegen einer der im Abs. 1 Z 1 genannten strafbaren Handlungen verurteilt worden, so hat das Gericht auf Antrag der Zivildienstserviceagentur mit Beschluß festzustellen, ob auf eine solche strafbare Handlung eine mehr als sechsmonatige Freiheitsstrafe entfallen ist. Gegen diesen Beschluß steht dem Zivildienstwerber und dem Staatsanwalt die binnen zwei Wochen einzubringende Beschwerde an den übergeordneten Gerichtshof zu.
 (3) Eine Zivildiensterklärung ist mangelhaft, wenn
-- 1. feststeht, daß der Wehrpflichtige für den Wehrdienst nicht tauglich ist (§ 2 Abs. 1), oder
-- 2. die Zivildiensterklärung unvollständig ist (§ 2 Abs. 1 und 3), oder
-- 3. die Zivildiensterklärung unter Vorbehalten oder Bedingungen abgegeben wird (§ 2 Abs. 3), oder
+- 1. feststeht, daß der Wehrpflichtige für den Wehrdienst nicht tauglich ist (§ 1 Abs. 1), oder
+- 2. die Zivildiensterklärung unvollständig ist (§ 1 Abs. 1 und 3), oder
+- 3. die Zivildiensterklärung unter Vorbehalten oder Bedingungen abgegeben wird (§ 1 Abs. 3), oder
 - 4. ein Ausschlußgrund nach Abs. 1 vorliegt.
 (4) Weist eine Zivildiensterklärung Mängel auf, ist mit Bescheid festzustellen (§ 5 Abs. 4), daß die Zivildienstpflicht nicht eingetreten ist. Für unvollständige Zivildiensterklärungen (Abs. 3 Z 2) gilt dies nur, wenn der Wehrpflichtige sie nicht innerhalb einer von der Behörde bestimmten Frist vervollständigt hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40068148","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
-§ 6. (1) Der Zivildienstpflichtige kann die Zivildiensterklärung widerrufen. Hiezu muß er erklären, daß er die Erfüllung der Wehrpflicht nicht mehr aus den in § 2 Abs. 1 genannten Gründen verweigere. Die Widerrufserklärung ist schriftlich oder mündlich bei der Zivildienstserviceagentur oder beim Militärkommando einzubringen. Das Recht, die Widerrufserklärung abzugeben ruht ab dem 15. Tag nach Zustellung eines Zuweisungsbescheides zum Zivildienst bis zu dessen vorzeitiger Beendigung und ist nach vollständiger Ableistung des ordentlichen Zivildienstes ausgeschlossen.
+§ 6. (1) Der Zivildienstpflichtige kann die Zivildiensterklärung widerrufen. Hiezu muss er erklären, dass er die Erfüllung der Wehrpflicht nicht mehr aus den in § 1 Abs. 1 genannten Gründen verweigere. Die Widerrufserklärung ist schriftlich oder mündlich bei der Zivildienstserviceagentur oder beim Militärkommando einzubringen. Das Recht, die Widerrufserklärung abzugeben ruht ab dem 15. Tag nach Zustellung eines Zuweisungsbescheides zum Zivildienst bis zu dessen vorzeitiger Beendigung und ist nach vollständiger Ableistung des ordentlichen Zivildienstes ausgeschlossen.
 (2) Mit Einbringung einer Widerrufserklärung gemäß Abs. 1 erlischt die Zivildienstpflicht. Der Bundesminister für Inneres hat mit Bescheid festzustellen, ob die Zivildienstpflicht erloschen ist.
-(3) Der Zivildienstrat hat die Zivildienstpflicht aufzuheben, wenn ein Zivildienstpflichtiger
+(3) Der Zivildienstbeschwerderat hat die Zivildienstpflicht aufzuheben, wenn ein Zivildienstpflichtiger
 - 1. wegen einer in § 5a Abs. 1 Z 1 genannten strafbaren Handlung rechtskräftig zu einer Freiheitsstrafe von mehr als sechs Monaten verurteilt worden ist, oder
 - 2. einem Wachkörper des Bundes oder einer Gemeinde angehört, oder
 - 3. dem Verbot, verbotene Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen zu erwerben oder zu besitzen oder Schusswaffen zu führen, zuwidergehandelt hat.
@@ -503,7 +503,7 @@ Zuschlag: € 144,00)
   - 7. die täglichen Fahrten nach § 27 Abs. 2,
   - 8. Reisen im Auftrag der Einrichtung.
 (2) Notwendige Fahrtkosten im Sinne des Abs. 1 sind jene Kosten, die bei Benützung eines Massenbeförderungsmittels unter Bedachtnahme auf die den Zivildienstpflichtigen zumutbare sowie den dienstlichen Erfordernissen entsprechende Fahrtdauer den geringsten Aufwand verursachen. § 6 der Reisegebührenvorschrift 1955 ist sinngemäß anzuwenden.
-(3) Der Bundesminister für Inneres kann für die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen nach Anhörung des Zivildienstrates durch Verordnung Pauschalsätze und den Auszahlungstermin festlegen. Bei Festsetzung dieser Vergütungen ist auf Abs. 2 Bedacht zu nehmen.
+(3) Der Bundesminister für Inneres kann für die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen nach Anhörung des Zivildienstbeschwerderates durch Verordnung Pauschalsätze und den Auszahlungstermin festlegen. Bei Festsetzung dieser Vergütungen ist auf Abs. 2 Bedacht zu nehmen.
 (4) Der Anspruch auf die pauschalierte Fahrtkostenvergütung nach Abs. 3 wird durch eine Dienstverhinderung infolge Krankheit oder eine Dienstfreistellung nach § 23a nicht berührt. Ist der Zivildienstleistende länger als einen Monat vom Dienst abwesend, hat die Zivildienstserviceagentur die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum letzten Tag des Monats, in dem der Zivildienstleistende den Dienst wieder antritt, einzustellen.
 (5) Sofern es im Interesse der Einfachheit und Zweckmäßigkeit gelegen ist, sind dem Zivildienstpflichtigen für die Fahrten nach Abs. 1 Z 1 bis 5 Fahrscheine (Gutscheine) für die Benützung der jeweils in Betracht kommenden Massenbeförderungsmittel (Abs. 2) zur Verfügung zu stellen. Werden Fahrscheine nicht zur Verfügung gestellt, sind die notwendigen Fahrtkosten in den Fällen des Abs. 1 Z 1, 3, 4 und 5 innerhalb von drei Tagen nach Beendigung der Reise bei der Einrichtung (Dienstverrichtungsstelle) nachzuweisen. Wird der Nachweis innerhalb der genannten Frist unterlassen, so erlischt der Anspruch auf Reisekostenvergütung.
 (6) Die Reisekostenvergütung nach Abs. 1 Z 1 bis 5 ist, sofern nicht Fahrscheine (Gutscheine) zur Verfügung gestellt werden, innerhalb von zwei Monaten nach Beendigung der Reise auszuzahlen.
@@ -615,20 +615,20 @@ zu wählen.
 ## § 37d
 <!-- {"label":"§ 37d","id":"NOR40068465","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
-§ 37d. (1) Die Wahl zur Vertrauensperson (Stellvertreter) ist auf der Grundlage des unmittelbaren, gleichen, geheimen und persönlichen Wahlrechtes durchzuführen. Das Wahlrecht kann auch durch Abgabe der Stimme im Wege der Post (Briefwahl) ausgeübt werden.
+§37d. (1) Die Wahl zur Vertrauensperson (Stellvertreter) ist auf der Grundlage des unmittelbaren, gleichen, geheimen und persönlichen Wahlrechtes durchzuführen. Das Wahlrecht kann auch durch Abgabe der Stimme im Wege der Post (Briefwahl) ausgeübt werden.
 (2) Zivildienstpflichtige, die einen ordentlichen Zivildienst leisten, haben die Vertrauensperson (Stellvertreter) jeweils sobald als möglich, spätestens jedoch innerhalb von fünf Wochen nach den von der Zivildienstserviceagentur festgelegten allgemeinen Zuweisungsterminen zu wählen.
-(3) Verlangt mehr als die Hälfte der Wahlberechtigten die Abberufung der Vertrauensperson (des Stellvertreters), so ist darüber abzustimmen und - falls erforderlich - für den Rest der Funktionsperiode eine Neuwahl nach den Grundsätzen der Abs. 1, 5 und 7 durchzuführen. Dasselbe gilt, wenn sowohl die Funktion der Vertrauensperson als auch die der Stellvertreter aus den in Abs. 4 Z 1 und 3 bis 5 genannten Gründen erloschen ist.
+(3) Verlangt mehr als die Hälfte der Wahlberechtigten die Abberufung der Vertrauensperson (des Stellvertreters), so ist darüber abzustimmen und - falls erforderlich - für den Rest der Funktionsperiode eine Neuwahl nach den Grundsätzen der Abs.1, 5 und 7 durchzuführen. Dasselbe gilt, wenn sowohl die Funktion der Vertrauensperson als auch die der Stellvertreter aus den in Abs.4 Z1 und 3 bis 5 genannten Gründen erloschen ist.
 (4) Die Funktion der Vertrauensperson (Stellvertreters) erlischt mit
 - 1. dem Ausscheiden des Zivildienstpflichtigen aus dem ordentlicher (Anm.: richtig: ordentlichen) Zivildienst,
 - 2. der Wahl einer neuen Vertrauensperson (Stellvertreters),
-- 3. dem gegenüber der Bezirksverwaltungsbehörde (Abs. 5) schriftlich erklärten Verzicht auf diese Funktion,
-- 4. der Abberufung (Abs. 3),
+- 3. dem gegenüber der Bezirksverwaltungsbehörde (Abs.5) schriftlich erklärten Verzicht auf diese Funktion,
+- 4. der Abberufung (Abs.3),
 - 5. der Versetzung zu einer anderen Einrichtung oder
 - 6. der Zuteilung zu einer anderen Einsatzstelle, zur Einrichtung selbst oder von dieser zu einer Einsatzstelle.
-(5) Die Wahl zur Vertrauensperson (Stellvertreter) ist von der nach dem Sitz der Einrichtung (Einsatzstelle) zuständigen Bezirksverwaltungsbehörde durchzuführen. Bei Einrichtungen (Einsatzstellen), die ihren Sitz in Wien, ihren örtlichen Wirkungsbereich jedoch außerhalb dieses Bundeslandes haben, ist für die Wahl der Vertrauensperson (Stellvertreters) die Bezirkshauptmannschaft Wien-Umgebung zuständig.
+(5) Die Wahl zur Vertrauensperson (Stellvertreter) ist von der Einrichtung (Einsatzstelle) durchzuführen. Der an Lebensjahren älteste Zivildienstleistende der Einrichtung (Einsatzstelle) hat die Wahlhandlung zu leiten und das Wahlergebnis festzustellen. Das Ergebnis der Wahl ist durch den Rechtsträger der Bezirksverwaltungsbehörde anzuzeigen. Über Wahlanfechtungen entscheidet die Bezirksverwaltungsbehörde.
 (6) Zur Vertrauensperson ist gewählt, wer die meisten der abgegebenen gültigen Stimmen auf sich vereinigt. Zum Stellvertreter ist jener Zivildienstleistende gewählt, der die nächstniedrigere Zahl der gültigen abgegebenen Stimmen erhalten hat. Dies gilt sinngemäß für die Wahl eines weiteren Stellvertreters. Bei Stimmengleichheit entscheidet das Los.
-(7) Der Rechtsträger der Einrichtung hat bei der Vollziehung des § 37d mitzuwirken, und zwar insbesondere bei der Festsetzung des Wahltermines, der Erstellung der Wählerliste und des Wahlvorschlages und der Bekanntgabe des Wahlergebnisses.
-(8) Der Bundesminister für Inneres hat durch Verordnung nähere Bestimmungen über die Durchführung der Wahl, insbesondere über die Mitwirkung des Rechtsträgers bei dieser (Abs. 7), sowie über die Vorgangsweise und die Abstimmung im Falle einer Abberufung der Vertrauensperson (Stellvertreters) zu erlassen.
+(7) Der Rechtsträger der Einrichtung hat bei der Vollziehung des §37d mitzuwirken, und zwar insbesondere bei der Festsetzung des Wahltermines, der Erstellung der Wählerliste und des Wahlvorschlages und der Bekanntgabe des Wahlergebnisses.
+(8) Der Bundesminister für Inneres hat durch Verordnung nähere Bestimmungen über die Durchführung der Wahl, insbesondere über die Mitwirkung des Rechtsträgers bei dieser (Abs.7), sowie über die Vorgangsweise und die Abstimmung im Falle einer Abberufung der Vertrauensperson (Stellvertreters) zu erlassen.
 
 ## § 37e
 <!-- {"label":"§ 37e","id":"NOR12062065","since":"1989-10-01"} -->
@@ -744,7 +744,7 @@ zu wählen.
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40068477","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
-§ 51. (1) Der Senatsvorsitzende und der Berichterstatter haben Anspruch auf Vergütung der Reise(Fahrt)Auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Der Senatsvorsitzende hat ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung. Dem Vorsitzenden des Zivildienstrates und seinem an Jahren ältesten Stellvertreter steht für den mit der Leitung des Zivildienstrates verbundenen notwendigen Zeit- und Arbeitsaufwand eine Pauschalvergütung zu. Die Vergütungen für Zeit- und Arbeitsaufwand sind vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+§ 51. (1) Der Senatsvorsitzende und der Berichterstatter haben Anspruch auf Vergütung der Reise(Fahrt)Auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Der Senatsvorsitzende hat ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung. Dem Vorsitzenden des Zivildienstbeschwerderates und seinem an Jahren ältesten Stellvertreter steht für den mit der Leitung des Zivildienstbeschwerderates verbundenen notwendigen Zeit- und Arbeitsaufwand eine Pauschalvergütung zu. Die Vergütungen für Zeit- und Arbeitsaufwand sind vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 (2) Die übrigen Ratsmitglieder haben Anspruch auf Vergütung der Reise(Fahrt)auslagen, wie sie einem auf Dienstreise befindlichen Bundesbeamten der Gebührenstufe 3 nach der Reisegebührenvorschrift 1955 zusteht. Ferner haben sie für die Teilnahme an einem Verhandlungs- bzw. Sitzungstag Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Sitzungsgebühr, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist. Darüber hinaus gebührt ihnen eine Entschädigung für Zeitversäumnis nach dem Gebührenanspruchsgesetz 1975 (GebAG), BGBl. Nr. 136, wie sie Vertrauenspersonen in den im Geschwornen- und Schöffenlistengesetz zur Bildung der Jahreslisten berufenen Kommissionen zusteht.
 (3) Über die Ansprüche nach Abs. 1 und 2 hat der Bundesminister für Inneres zu entscheiden. Die Auszahlung der Vergütungen obliegt der Zivildienstserviceagentur.
 
@@ -797,16 +797,17 @@ Behördliche Überwachung
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40068483","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
 
-Abschnitt IXa
-Verwendung personenbezogener Daten
-§ 57a. (1) Der Bundesminister für Inneres und die Zivildienstserviceagentur dürfen personenbezogene Daten nur verwenden, wenn es zur Vollziehung des Zivildienstgesetzes erforderlich ist. Insbesondere dürfen sie Daten von Zivildienstwerbern und Zivildienstpflichtigen sowie von Rechtsträgern und Einrichtungen nur verarbeiten, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
-(2) Der Bundesminister für Inneres und die Zivildienstserviceagentur sind ermächtigt, an die in Abs. 3 genannten Empfänger folgende Daten zu übermitteln, soweit dies für die Erfüllung der diesen Empfängern jeweils übertragenen Aufgaben erforderlich ist: Name, Geburtsdatum, Sozialversicherungsnummer, Geburtsort und Adresse des Zivildienstwerbers und des Zivildienstpflichtigen (Stammdatensatz), Daten des Bescheides gemäß § 5 Abs. 4 sowie des Zuweisungsbescheides, Dauer des Zivildienstes und Art der vom Zivildienstleistenden zu erbringenden Tätigkeiten, Bezeichnung und Adresse von Rechtsträgern und Einrichtungen.
+**Abschnitt IXa**
+**Verwendung personenbezogener Daten**
+§57a. (1) Der Bundesminister für Inneres und die Zivildienstserviceagentur dürfen personenbezogene Daten nur verwenden, wenn es zur Vollziehung des Zivildienstgesetzes erforderlich ist. Insbesondere dürfen sie Daten von Zivildienstwerbern und Zivildienstpflichtigen sowie von Rechtsträgern und Einrichtungen nur verarbeiten, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
+(2) Der Bundesminister für Inneres und die Zivildienstserviceagentur sind ermächtigt, an die in Abs.3 genannten Empfänger folgende Daten zu übermitteln, soweit dies für die Erfüllung der diesen Empfängern jeweils übertragenen Aufgaben erforderlich ist: Name, Geburtsdatum, Sozialversicherungsnummer, Geburtsort und Adresse des Zivildienstwerbers und des Zivildienstpflichtigen (Stammdatensatz), Daten des Bescheides gemäß §5 Abs.4 sowie des Zuweisungsbescheides, Dauer des Zivildienstes und Art der vom Zivildienstleistenden zu erbringenden Tätigkeiten, Bezeichnung und Adresse von Rechtsträgern und Einrichtungen.
 (3) Die Empfänger der Daten sind:
 - 1. die Rechtsträger und ihre Einrichtungen;
 - 2. die Landeshauptmänner, Bezirksverwaltungsbehörden und Bundespolizeidirektionen;
-- 3. die Militärkommanden;
-- 4. der Zivildienstrat;
-- 5. der Hauptverband der österreichischen Sozialversicherungsträger und die Träger der Sozialversicherung.
+- 3. die Unabhängigen Verwaltungssenate in den Ländern, soweit sie als Berufungsbehörde tätig werden;
+- 4. die Militärkommanden;
+- 5. der Zivildienstbeschwerderat;
+- 6. der Hauptverband der österreichischen Sozialversicherungsträger und die Träger der Sozialversicherung.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, dem Bundesministerium für Inneres und der Zivildienstserviceagentur auf Anfrage die Sozialversicherungsnummer von Zivildienstpflichtigen bekannt zu geben.
 
 ## § 58
