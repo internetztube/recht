@@ -13,12 +13,13 @@ language_status: "official"
 # Dienstgeberabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041177","since":"2003-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40066311","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Dienstgeberabgabe**
 § 1. (1) Die Dienstgeber haben für alle bei ihnen nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, beschäftigten Personen eine pauschalierte Abgabe in der Höhe von 16,4% der Beitragsgrundlage nach Abs. 3 zu entrichten (Dienstgeberabgabe), sofern die Summe der monatlichen allgemeinen Beitragsgrundlagen (Entgelt ohne Sonderzahlungen) dieser Personen das Eineinhalbfache des Betrages nach § 5 Abs. 2 ASVG übersteigt.
 (2) Die Dienstgeberabgabe ist eine ausschließliche Bundesabgabe, die von den Krankenversicherungsträgern im übertragenen Wirkungsbereich einzuheben ist. Diese haben dabei die für Verwaltungssachen geltenden verfahrensrechtlichen Bestimmungen des ASVG (Siebenter Teil) anzuwenden.
 (3) Grundlage für die Bemessung der Dienstgeberabgabe ist die Summe der Entgelte (einschließlich der Sonderzahlungen) nach § 49 ASVG, die der Dienstgeber jeweils in einem Kalendermonat an die im Abs. 1 genannten Personen zu zahlen hat.
+(4) Die Abs. 1 und 2 gelten für Dienstverhältnisse nach § 1 Abs. 1 Z 5, 17, 21 und 22 des Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967, bei denen die Beitragsgrundlage nach § 19 B-KUVG den Betrag nach § 5 Abs. 2 Z 2 ASVG nicht überschreitet, mit der Maßgabe, dass die pauschalierte Abgabe 16,15% der Summe der monatlichen Beitragsgrundlagen nach § 19 Abs. 1 und § 21 B-KUVG beträgt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40041178","since":"2003-06-01"} -->
@@ -29,17 +30,17 @@ language_status: "official"
 (3) Dienstgeberabgabepflichtigen, die den Meldepflichten nach § 33 Abs. 2 ASVG nicht rechtzeitig nachkommen, kann der Krankenversicherungsträger einen Zuschlag bis zu 10% der festgesetzten Dienstgeberabgabe auferlegen (Verspätungszuschlag), wenn die Verspätung nicht entschuldbar ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40066313","since":"2005-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40066314","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Zweckwidmung**
 § 3. (1) 23,5% der Erträge aus der Dienstgeberabgabe dienen der Finanzierung der Krankenversicherung der geringfügig beschäftigten Personen und sind vom einhebenden Krankenversicherungsträger an den Ausgleichsfonds der Krankenversicherungsträger (§ 447a ASVG) zu überweisen; ergibt sich gemäß § 26 Abs. 1 Z 4 ASVG die Zuständigkeit der Versicherungsanstalt für Eisenbahnen und Bergbau in der Krankenversicherung, so sind diese Erträge von der Versicherungsanstalt für Eisenbahnen und Bergbau direkt einzubehalten. 76,5% der Erträge aus der Dienstgeberabgabe dienen der Finanzierung der Pensionsversicherung und sind vom einhebenden Krankenversicherungsträger an die Pensionsversicherungsanstalt zu überweisen; ergibt sich gemäß § 29 Z 2 lit. a ASVG die Zuständigkeit der Versicherungsanstalt für Eisenbahnen und Bergbau in der Pensionsversicherung, so sind diese Erträge von der Versicherungsanstalt für Eisenbahnen und Bergbau direkt einzubehalten.
 (2) (Anm.: Tritt mit 1.1.2006 in Kraft)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041180","since":"2003-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40066317","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Verweisungen**
-§ 4. Soweit in diesem Bundesgesetz auf Bestimmungen des ASVG verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+§ 4. Soweit in diesem Bundesgesetz auf Bestimmungen des ASVG und B-KUVG verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40041181","since":"2003-06-01"} -->
