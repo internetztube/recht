@@ -139,7 +139,7 @@ Ernennungserfordernisse
 § 12. Zum Staatsanwalt kann nur ernannt werden, wer die Ernennungserfordernisse nach § 26 des Richterdienstgesetzes, BGBl. Nr. 305/1961, erfüllt und eine zumindest einjährige Praxis als Richter bei einem Gericht oder als Staatsanwalt aufweist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12017344","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 13","id":"NOR40069528","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
 
 Planstellen und Amtstitel
 § 13. (1) Für Staatsanwälte sind nachstehende Planstellen und Amtstitel vorgesehen:
@@ -164,8 +164,7 @@ Staatsanwalt
 Oberstaatsanwaltschaft
 --------------------------------------------------------------------
 7. Erster Stellvertreter des Leiters der Erster
-Oberstaatsanwaltschaft
-Oberstaatsanwalt
+Oberstaatsanwaltschaft Oberstaatsanwalt
 --------------------------------------------------------------------
 8. Leiter der Oberstaatsanwaltschaft Leitender
 Oberstaatsanwalt
@@ -177,7 +176,7 @@ Generalprokuratur
 Generalprokuratur Generalanwalt
 --------------------------------------------------------------------
 11. Leiter der Generalprokuratur Generalprokurator
-(2) Die Zahl der Sprengelstaatsanwälte darf 5 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
+(2) Die Zahl der Sprengelstaatsanwälte darf 6 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
 - 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Staatsanwälten,
 - 2. Entlastung von Staatsanwälten, in deren Referaten Rückstände bestehen oder zu entstehen drohen,
 - 3. Vertretung von Staatsanwälten hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
@@ -352,6 +351,26 @@ Tagebuch
 (2) Die Gründe für die Zurücklegung einer Anzeige, für einen Einstellungsantrag oder die Zurückziehung eines Strafantrages, einer Anklage, eines Antrages auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder eines anderen selbständigen Antrages sind in das Tagebuch einzutragen.
 (3) Von Strafanträgen, Anklageschriften, Anträgen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher sowie von Rechtsmittelschriften ist die Urschrift, von Berichten eine Ausfertigung dem Tagebuch anzuschließen. Die Ergebnisse der Hauptverhandlung sowie allfällige Rechtsmittelerklärungen sind im Tagebuch festzuhalten.
 (4) Bei Einbringung eines Strafantrages sind Umstände, die für die Anklageerhebung, die Beweisführung und die Strafzumessung wichtig sind, stichwortartig zu vermerken.
+
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40069530","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
+
+Register, sonstige Geschäftsbehelfe und elektronischer
+Rechtsverkehr
+§ 34a. (1) Bei jeder Staatsanwaltschaft sind Register und sonstige Geschäftsbehelfe zu führen, um einen Überblick über die Gesamtheit der angefallenen Sachen, deren Auffindbarkeit und den Stand der einzelnen Angelegenheiten zu bieten, die für die Erledigung der einzelnen Strafsache nötige Übersicht zu erhalten und zugleich die unentbehrlichen Anhaltspunkte für die Überwachung des gesamten Geschäftsganges und der Vollziehung der einzelnen staatsanwaltschaftlichen Verfügungen, Anträge und Aufträge zu sichern.
+(2) In die Register und Geschäftsbehelfe sowie Tagebücher dürfen nur solche Daten aufgenommen werden, die erforderlich sind, um den Zweck des Registers, Geschäftsbehelfs oder Tagebuchs zu erfüllen. Die Führung der Register, Tagebücher und sonstigen Geschäftsbehelfe sowie die Speicherung des Inhalts der staatsanwaltschaftlichen Tagebücher, Aktenbestandteile, Behelfe und sonstigen Unterlagen haben nach Maßgabe der technischen und personellen Möglichkeiten mit Hilfe der Verfahrensautomation Justiz (VJ) zu erfolgen. Die Daten der Register und sonstigen Geschäftsbehelfe dürfen vom Inhalt der Tagebücher und den sonstigen Geschäftsbehelfen nicht abweichen.
+(3) Der Bundesminister für Justiz hat durch Verordnung zu bestimmen, welche Register und Geschäftsbehelfe bei den staatsanwaltschaftlichen Behörden zu führen sowie welche Gattungen von Angelegenheiten darin einzutragen sind, welche Organe sie zu führen haben und wie lange sie aufzubewahren oder verfügbar zu halten sind. Die Form und Einrichtung der Register und Geschäftsbehelfe und wie bei deren Führung im Einzelnen zu verfahren ist, ist im VJ-Online-Handbuch oder in sonstigen Erlässen zu regeln. Das VJ-Online-Handbuch ist in der jeweils aktuellen Fassung über die Intranethomepage der Justiz abrufbar zu halten; die sonstigen Erlässe sind dort zu verlautbaren.
+(4) Soweit Parteien und Beteiligten ein Recht auf Einsicht in das Tagebuch zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen oder Ausdrucke der ihre Sache betreffenden Akten und Aktenteile zu erhalten. Den Parteien kann unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen auch elektronische Einsicht in sämtliche gemäß § 35 Abs. 4 zugängliche, ihre Sache betreffende Daten, die in der Verfahrensautomation Justiz gespeichert sind, ermöglicht werden.
+(5) Für den elektronischen Rechtsverkehr mit den Staatsanwaltschaften sind die §§ 89a bis 89g GOG anzuwenden.
+
+## § 34b
+<!-- {"label":"§ 34b","id":"NOR40069531","since":"2006-01-01","amended_by":"BGBl. I Nr. 119/2005"} -->
+
+**Haftung für IT-Einsatz**
+§ 34b. (1) Für die durch den Einsatz der Informations- und Kommunikationstechnik verursachten Schäden aus Fehlern bei der Führung staatsanwaltschaftlicher Geschäfte einschließlich der Justizverwaltungsgeschäfte sowie der dafür notwendigen Register und sonstigen Geschäftsbehelfe und der öffentlichen Register haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im Übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+(2) Bei der elektronischen Übermittlung von Eingaben und Erledigungen haftet der Bund nach Abs. 1, sofern der Fehler entstanden ist
+- 1. bei Daten, die an die Staatsanwaltschaft übermittelt worden sind, ab ihrem Einlangen bei der Bundesrechenzentrum GmbH;
+- 2. bei Daten, die von der Staatsanwaltschaft zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40059115","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
