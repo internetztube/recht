@@ -13,17 +13,16 @@ language_status: "official"
 # Ärztegesetz 1998
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12142639","since":"1998-11-11"} -->
+<!-- {"label":"§ 1","id":"NOR40071960","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **1. Hauptstück**
 **Ärzteordnung**
 **1. Abschnitt**
-**Berufsordnung für Ärzte für Allgemeinmedizin, approbierte Ärzte, Fachärzte und Turnusärzte mit Ausnahme der Fachärzte für Zahn-,**
-Mund- und Kieferheilkunde sowie der Turnusärzte in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde
+**Berufsordnung für Ärzte**
 **Begriffsbestimmung**
-§ 1. Soweit in den einzelnen Vorschriften nicht anderes bestimmt ist, bezieht sich in diesem Abschnitt 1. die allgemeine Bezeichnung „Arzt“ („ärztlich“) auf alle
-Ärzte, die über eine Berufsberechtigung als „Arzt für Allgemeinmedizin“, „approbierter Arzt“, „Facharzt“ oder „Turnusarzt“ verfügen, jedoch mit Ausnahme der Fachärzte für Zahn-, Mund- und Kieferheilkunde sowie der Turnusärzte in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde,
-2. die Bezeichnung „Facharzt“ oder „Turnusarzt“ auf alle Fachärzte oder Turnusärzte in Ausbildung zum Facharzt mit Ausnahme der Fachärzte für Zahn-, Mund- und Kieferheilkunde sowie der Turnusärzte in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde.
+§ 1. Soweit in den einzelnen Vorschriften nicht anderes bestimmt ist, bezieht sich in diesem Bundesgesetz
+- 1. die allgemeine Bezeichnung „Arzt“ („ärztlich“) auf alle Ärzte, die über eine Berufsberechtigung als „Arzt für Allgemeinmedizin“, „approbierter Arzt“, „Facharzt“ oder „Turnusarzt“ verfügen,
+- 2. die Bezeichnung „Turnusarzt“ auf alle Turnusärzte in Ausbildung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12142640","since":"1998-11-11"} -->
@@ -50,7 +49,7 @@ Mund- und Kieferheilkunde sowie der Turnusärzte in Ausbildung zum Facharzt für
 (4) Anderen als den in den Abs. 1 und 3 Genannten ist jede Ausübung des ärztlichen Berufes verboten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40050129","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40071961","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als Facharzt bedarf es, unbeschadet der §§ 5, 5a, 32 bis 34, 36 und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen Erfordernisse, der für den Arzt für Allgemeinmedizin oder für den Facharzt vorgeschriebenen besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -62,7 +61,7 @@ Mund- und Kieferheilkunde sowie der Turnusärzte in Ausbildung zum Facharzt für
 - 5. ausreichende Kenntnisse der deutschen Sprache.
 (3) Besondere Erfordernisse im Sinne des Abs. 1 sind
 - 1. das an einer Universität in der Republik Österreich erworbene Doktorat der gesamten Heilkunde oder ein gleichwertiger, im Ausland erworbener und in Österreich als Doktorat der gesamten Heilkunde nostrifizierter akademischer Grad und
-- 2. im Falle des Facharztes für Mund-, Kiefer- und Gesichtschirurgie das an einer Universität in der Republik Österreich erworbene Doktorat der Zahnheilkunde oder ein gleichwertiger, im Ausland erworbener und in Österreich als Doktorat der Zahnheilkunde nostrifizierter akademischer Grad (§ 18 Abs. 3) und
+- 2. im Falle des Facharztes für Mund-, Kiefer- und Gesichtschirurgie ein Qualifikationsnachweis zur Ausübung des zahnärztlichen Berufs nach den Bestimmungen des Zahnärztegesetzes, BGBl. I Nr. 126/2005, und
 - 3. das von der Österreichischen Ärztekammer gemäß § 15 Abs. 1 ausgestellte Diplom über die erfolgreiche Absolvierung einer praktischen Ausbildung nach den für den Arzt für Allgemeinmedizin oder Facharzt geltenden Ausbildungserfordernissen.
 (4) Ausbildungserfordernisse für den Arzt für Allgemeinmedizin im Sinne des Abs. 3 Z 3 sind
 - 1. die mindestens dreijährige praktische, mit Erfolg zurückgelegte Ausbildung in der in diesem Bundesgesetz umschriebenen Art sowie
@@ -72,7 +71,7 @@ Mund- und Kieferheilkunde sowie der Turnusärzte in Ausbildung zum Facharzt für
 - 2. die mit Erfolg abgelegte Facharztprüfung.
 Der Bundesminister für Arbeit, Gesundheit und Soziales kann hinsichtlich der praktischen Ausbildung zum Facharzt für Mund-, Kiefer- und Gesichtschirurgie unter Bedachtnahme auf die im Rahmen der Universitätsstudien der gesamten Heilkunde und der Zahnheilkunde (Abs. 3 Z 1 und 2) vorgesehenen Ausbildungsinhalte mit Verordnung eine kürzere als die in der Z 1 vorgesehene Ausbildungsdauer vorsehen, soweit dies mit der Erreichung des Ausbildungszieles vereinbar ist.
 (6) Erfordernis für eine unselbständige Ausübung des ärztlichen Berufes als Turnusarzt (§ 3 Abs. 3) ist der Nachweis der Erfüllung der allgemeinen Erfordernisse (Abs. 2) und der besonderen Erfordernisse gemäß Abs. 3 Z 1 oder, im Falle einer Ausbildung zum Facharzt für Mund-, Kiefer- und Gesichtschirurgie, Abs. 3 Z 1 und
-2. Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur selbständigen Ausübung als Arzt gemäß § 5 Abs. 1 oder - soweit eine unselbständige Ausübung des ärztlichen Berufes als Turnusarzt in Ausbildung zum Facharzt für Mund-, Kiefer- und Gesichtschirurgie beabsichtigt ist - zur selbständigen Berufsausübung als Arzt gemäß § 5 Abs. 1 und als Zahnarzt gemäß § 19 berechtigt sind, sind ungeachtet des Mangels der Erfordernisse gemäß Abs. 3 Z 1 oder Abs. 3 Z 1 und 2 zur unselbständigen Ausübung des ärztlichen Berufes als Turnusärzte befugt und diesbezüglich diesen gleichgestellt. Solche Ärzte bedürfen auch nach Absolvierung des Turnus für die selbständige Berufsausübung als Arzt für Allgemeinmedizin oder Facharzt nicht des Nachweises gemäß Abs. 3 Z 1 bzw. Abs. 3 Z 1 und 2.
+2. Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur selbständigen Ausübung als Arzt gemäß § 5 Abs. 1 oder - soweit eine unselbständige Ausübung des ärztlichen Berufes als Turnusarzt in Ausbildung zum Facharzt für Mund-, Kiefer- und Gesichtschirurgie beabsichtigt ist - zur selbständigen Berufsausübung als Arzt gemäß § 5 Abs. 1 und als Zahnarzt nach den Bestimmungen des Zahnärztegesetzes berechtigt sind, sind ungeachtet des Mangels der Erfordernisse gemäß Abs. 3 Z 1 oder Abs. 3 Z 1 und 2 zur unselbständigen Ausübung des ärztlichen Berufes als Turnusärzte befugt und diesbezüglich diesen gleichgestellt. Solche Ärzte bedürfen auch nach Absolvierung des Turnus für die selbständige Berufsausübung als Arzt für Allgemeinmedizin oder Facharzt nicht des Nachweises gemäß Abs. 3 Z 1 bzw. Abs. 3 Z 1 und 2.
 (7) Für Staatsangehörige eines Vertragsstaates eines Abkommens mit den Europäischen Gemeinschaften und ihren Mitgliedstaaten, welches die Mitgliedstaaten zur Inländergleichbehandlung hinsichtlich des Niederlassungsrechts und des Dienstleistungsverkehrs verpflichtet, entfällt das Erfordernis des Abs. 2 Z 1 für die freiberufliche Berufsausübung. Für Flüchtlinge, denen nach dem Asylgesetz 1997, BGBl. I Nr. 76, Asyl gewährt worden ist, entfällt das Erfordernis des Abs. 2 Z 1; ist die Vorlage von Nachweisen gemäß Abs. 3 nicht möglich, so ist der Nachweis der gleichwertigen Qualifikation durch eine mit Erfolg abgelegte Prüfung zum Arzt für Allgemeinmedizin oder durch eine mit Erfolg abgelegte Facharztprüfung zu erbringen.
 (8) Für Personen, die selbst keine Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, entfällt das Erfordernis des Abs. 2 Z 1 für die selbstständige Berufsausübung im Rahmen eines Dienstverhältnisses und für die unselbstständige Berufsausübung als Turnusarzt, wenn sie Ehegatten eines im Rahmen der Freizügigkeit in Österreich im Lohn- oder Gehaltsverhältnis oder selbstständig tätigen Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind. Weiters entfällt das Erfordernis des Abs. 2 Z 1 für die unselbständige Berufsausübung als Turnusarzt für Personen, die selbst keine Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, wenn sie Kinder eines im Rahmen der Freizügigkeit in Österreich beschäftigten oder beschäftigt gewesenen Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind und ihr Hauptwohnsitz in Österreich liegt.
 
@@ -289,113 +288,12 @@ Anrechnung fachärztlicher Aus- oder Weiterbildungszeiten gemäß
 (3) Liegen die Voraussetzungen der Abs. 1 oder 2 nicht vor, so hat die Österreichische Ärztekammer die Ausstellung des Diplomes oder der Bescheinigung mit Bescheid zu versagen.
 (4) Gegen Bescheide der Österreichischen Ärztekammer gemäß Abs. 3 steht die Berufung an den Landeshauptmann offen, in dessen Bereich der Hauptwohnsitz oder, wenn der Arzt keinen Hauptwohnsitz in Österreich hat, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt des Arztes in Österreich gelegen ist.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR40022837","since":"2001-08-11"} -->
-
-**2. Abschnitt**
-**Berufsordnung für Zahnärzte, Fachärzte für Zahn-, Mund- und Kieferheilkunde und Turnusärzte in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde**
-**Der zahnärztliche Beruf**
-§ 16. (1) Die Ausübung des zahnärztlichen Berufes umfaßt jede auf zahnmedizinisch-wissenschaftlichen Erkenntnissen begründete Tätigkeit, die unmittelbar am Menschen oder mittelbar für den Menschen ausgeführt wird, insbesondere
-- 1. die Untersuchung auf das Vorliegen oder Nichtvorliegen von Krankheiten und Anomalien der Zähne, des Mundes und der Kiefer einschließlich des dazugehörigen Gewebes;
-- 2. die Beurteilung von in Z 1 angeführten Zuständen bei Verwendung zahnmedizinisch-diagnostischer Hilfsmittel;
-- 3. die Behandlung solcher Zustände (Z 1);
-- 4. die Vornahme operativer Eingriffe im Zusammenhang mit den in Z 1 angeführten Zuständen;
-- 5. die Vorbeugung von Erkrankungen der Zähne, des Mundes und der Kiefer einschließlich des dazugehörigen Gewebes;
-- 6. die Verordnung von Heilmitteln, Heilbehelfen und zahnmedizinisch-diagnostischen Hilfsmitteln im Zusammenhang mit den in Z 1 angeführten Zuständen.
-(2) Jeder zur selbständigen Ausübung des zahnärztlichen Berufes Berechtigte ist befugt, zahnärztliche Zeugnisse auszustellen und zahnärztliche Gutachten zu erstatten.
-(3) Personen, die zur Ausübung des zahnärztlichen Berufes berechtigt sind, sind mit Beschränkung auf den Kreis der in ihrer Behandlung stehenden Personen befugt,
-- 1. Zahnersatzstücke für den Gebrauch im menschlichen Mund herzustellen und technisch-mechanische Arbeiten zwecks Ausbesserung solcher Zahnersatzstücke auszuführen und
-- 2. künstliche Zähne und sonstige Bestandteile von Zahnersatzstücken zu erzeugen.
-Diese Tätigkeiten sind, sofern sie für eigene Patienten vorgenommen werden, von den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, ausgenommen.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40031585","since":"2002-06-26"} -->
-
-§ 17. (1) Die selbständige Ausübung des zahnärztlichen Berufes ist ausschließlich
-- 1. Zahnärzten und
-- 2. Fachärzten für Zahn-, Mund- und Kieferheilkunde, die das Studium der gesamten Heilkunde vor dem 1. Jänner 1994 begonnen haben,
-vorbehalten. Die selbstständige Ausübung des
-zahnärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform der eingetragenen Erwerbsgesellschaft zulässig. Tätigkeiten gemäß § 16 Abs. 3 Z 1 und 2 sind auch in zahnärztlichen Gruppenpraxen auf Patienten der jeweiligen Gruppenpraxis beschränkt. Ärzte für Allgemeinmedizin dürfen zahnärztliche Tätigkeiten nur in dringenden Fällen ausüben.
-(2) Die selbständige Ausübung des zahnärztlichen Berufes besteht in der eigenverantwortlichen Ausführung der im § 16 Abs. 1 und 2 umschriebenen Tätigkeiten, gleichgültig, ob solche Tätigkeiten freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt werden.
-(3) Die in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde befindlichen Ärzte (Turnusärzte in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde) sind lediglich zur unselbständigen Ausübung der im § 16 Abs. 1 und 2 umschriebenen Tätigkeiten unter Anleitung und Aufsicht der ausbildenden, zur selbständigen Ausübung zahnärztlicher Tätigkeiten berechtigten Ärzte berechtigt.
-(4) Anderen als den in den Abs. 1 und 3 genannten Personen ist jede Ausübung des zahnärztlichen Berufes verboten.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40050130","since":"2003-12-31"} -->
-
-**Erfordernisse zur Berufsausübung**
-§ 18. (1) Zur selbständigen Ausübung des zahnärztlichen Berufes bedarf es, unbeschadet der §§ 19, 19a, 32 bis 34, 36 und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
-(2) Allgemeine Erfordernisse im Sinne des Abs. 1 sind
-- 1. die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft,
-- 2. die Eigenberechtigung,
-- 3. die Vertrauenswürdigkeit,
-- 4. die gesundheitliche Eignung sowie
-- 5. ausreichende Kenntnisse der deutschen Sprache.
-(3) Besonderes Erfordernis im Sinne des Abs. 1 ist für den Zahnarzt das an einer Universität in der Republik Österreich erworbene Doktorat der Zahnheilkunde oder ein gleichwertiger im Ausland erworbener und in Österreich als Doktorat der Zahnheilkunde nostrifizierter akademischer Grad.
-(4) Besondere Erfordernisse im Sinne des Abs. 1 sind für den Facharzt für Zahn-, Mund- und Kieferheilkunde
-- 1. das an einer Universität in der Republik Österreich erworbene Doktorat der gesamten Heilkunde oder ein gleichwertiger im Ausland erworbener und in Österreich als Doktorat der gesamten Heilkunde nostrifizierter akademischer Grad und
-- 2. das Zeugnis über die zahnärztliche Fachprüfung gemäß der Verordnung betreffend die Ausbildung zum Zahnarzt BGBl. Nr. 381/1925.
-(5) Zur unselbständigen Ausübung des zahnärztlichen Berufes als Turnusarzt in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde bedarf es des Nachweises der Erfüllung der im Abs. 2 und Abs. 4 Z 1 angeführten Erfordernisse sowie der Eintragung in die Ärzteliste.
-(6) Für Staatsangehörige eines Vertragsstaates eines Abkommens mit den Europäischen Gemeinschaften und ihren Mitgliedstaaten, welches die Mitgliedstaaten zur Inländergleichbehandlung hinsichtlich des Niederlassungsrechts und des Dienstleistungsverkehrs verpflichtet, entfällt das Erfordernis des Abs. 2 Z 1 für die freiberufliche Berufsausübung. Für Flüchtlinge, denen nach dem Asylgesetz 1997, BGBl. I Nr. 76, Asyl gewährt worden ist, entfällt das Erfordernis des Abs. 2 Z 1; ist die Vorlage von Nachweisen gemäß Abs. 3 oder 4 nicht möglich, so ist der Nachweis der gleichwertigen Qualifikation durch eine mit Erfolg abgelegte Prüfung, vergleichbar einer mit Erfolg abgelegten Facharztprüfung, zu erbringen.
-(7) Für Personen, die selbst keine Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, entfällt das Erfordernis des Abs. 2 Z 1 für die selbstständige Berufsausübung im Rahmen eines Dienstverhältnisses, wenn sie Ehegatten eines im Rahmen der Freizügigkeit in Österreich im Lohn- oder Gehaltsverhältnis oder selbstständig tätigen Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40061482","since":"2004-05-01"} -->
-
-§ 19. Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind zur selbständigen Berufsausübung als Zahnarzt berechtigt, wenn sie
-- 1. die im § 18 Abs. 2 angeführten allgemeinen Erfordernisse erfüllen und
-- 2. im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Zahnarztes gemäß Anhang A der Richtlinie 78/686/EWG für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Zahnarztes und für Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. Nr. 233 vom 24. 7. 1978 S 109) oder
-- 3. im Besitz eines Diploms, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Zahnarztes einschließlich einer Bescheinigung gemäß Artikel 7 Abs. 1 oder 3, Artikel 7a Abs. 1 oder Artikel 7b Abs. 1, 2, 3 oder 4 der Richtlinie 78/686/EWG oder
-- 4. im Besitz eines Diploms, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Arztes einschließlich einer Bescheinigung gemäß Artikel 19, 19a, 19c oder 19d der Richtlinie 78/686/EWG oder
-- 4a. im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Zahnarztes einschließlich einer Bescheinigung gemäß Artikel 23b der Richtlinie 78/686/EWG oder
-- 5. im Besitz eines zahnärztlichen Diplomes, Prüfungszeugnisses oder sonstigen zahnärztlichen Befähigungsnachweises im Sinne des Artikels 1 der Richtlinie 81/1057/EWG (ABl. Nr. 385 vom 31. 12. 1981 S 25) sind und
-- 6. in die Ärzteliste eingetragen worden sind.
-
-## § 19a
-<!-- {"label":"§ 19a","id":"NOR40049081","since":"2003-12-31"} -->
-
-§ 19a. Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind ungeachtet des Mangels der in § 18 Abs. 3 oder Abs. 4 Z 1 bzw. § 19 Z 2 bis 5 genannten Erfordernisse zur selbstständigen Berufsausübung als Zahnarzt berechtigt, wenn
-- 1. sie die im § 18 Abs. 2 angeführten allgemeinen Erfordernisse erfüllen,
-- 2. sie im Besitz eines außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellten zahnärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises sind und in einem der übrigen Mitgliedstaaten des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft zur selbstständigen Ausübung des zahnärztlichen Berufes berechtigt sind,
-- 3. von der Österreichischen Ärztekammer die Gleichwertigkeit der Qualifikation unter Berücksichtigung der erworbenen zahnärztlichen Berufserfahrung und Ausbildung festgestellt wurde und
-- 4. sie in die Ärzteliste eingetragen worden sind.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR12142658","since":"1998-11-11"} -->
-
-§ 20. Der Bundesminister für Arbeit, Gesundheit und Soziales hat mit Verordnung nähere Bestimmungen über die zum Nachweis der fachlichen Qualifikation gemäß § 19 Z 2 bis 5 erforderlichen Diplome, Prüfungszeugnisse, Befähigungsnachweise oder sonstigen Bescheinigungen zu erlassen.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40022840","since":"2001-08-11"} -->
-
-§ 21. Die Österreichische Ärztekammer hat Personen, die
-- 1. die im § 18 Abs. 2 angeführten allgemeinen Erfordernisse erfüllen,
-- 2. im Ausland ein Studium der Zahnmedizin absolviert haben,
-- 3. zum Zwecke des Erwerbes der Berufsberechtigung als Facharzt für Zahn-, Mund- und Kieferheilkunde in Österreich das Studium der gesamten Heilkunde vor dem 1. Jänner 2001 erfolgreich abgeschlossen oder nostrifiziert haben und
-- 4. die zur Berufsausübung erforderlichen Kenntnisse und Fertigkeiten nachgewiesen haben
-als Zahnärzte in die Ärzteliste gemäß § 27 einzutragen.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40029481","since":"2002-08-01"} -->
-
-**Bescheinigungen**
-§ 22. (1) Die Österreichische Ärztekammer hat Fachärzten für Zahn-, Mund- und Kieferheilkunde, die
-- 1. das Studium der gesamten Heilkunde vor dem 1. Jänner 1994 begonnen haben und
-- 2. die allgemeinen und besonderen Erfordernisse gemäß § 18 Abs. 2 und 4 erfüllen und
-- 3. während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang ununterbrochen, tatsächlich, rechtmäßig und hauptsächlich eine zahnärztliche Tätigkeit ausgeübt haben,
-auf Antrag eine Bescheinigung gemäß Artikel 19b der Richtlinie 78/686/EWG über diese Tatsachen auszustellen, aus der weiters hervorgeht, daß sie berechtigt sind, diese Tätigkeit unter denselben Bedingungen auszuüben wie die in die Ärzteliste eingetragenen Inhaber eines an einer Universität der Republik Österreich erworbenen Doktorates der Zahnheilkunde. Vom Nachweis gemäß Z 3 sind Personen befreit, die eine dreijährige Ausbildung nach der Verordnung betreffend die Regelung der Ausbildung zum Zahnarzt, BGBl. Nr. 381/1925, in der Fassung des Bundesgesetzes BGBl. Nr. 829/1995, absolviert haben und eine Bescheinigung des Dekanates einer medizinischen Fakultät einer österreichischen Universität vorlegen, wonach diese Ausbildung der im Artikel 1 der Richtlinie 78/687/EWG genannten Ausbildung gleichwertig ist.
-(2) Liegen die Voraussetzungen des Abs. 1 nicht vor, so hat die Österreichische Ärztekammer die Ausstellung der Bescheinigung mit Bescheid zu versagen.
-(3) Gegen Bescheide der Österreichischen Ärztekammer gemäß Abs. 2 steht die Berufung an den Landeshauptmann offen, in dessen Bereich der Hauptwohnsitz oder, wenn ein Hauptwohnsitz in Österreich nicht besteht, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt des Facharztes für Zahn-, Mund- und Kieferheilkunde in Österreich gelegen ist.
-
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12142661","since":"1998-11-11"} -->
+<!-- {"label":"§ 23","id":"NOR40073124","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **3. Abschnitt**
 **Gemeinsame Vorschriften für alle Ärzte**
-**Begriffsbestimmung**
-§ 23. Soweit in den einzelnen Vorschriften nicht anderes bestimmt ist, bezieht sich in diesem Abschnitt 1. die allgemeine Bezeichnung „Arzt” („ärztlich”) auf alle
-Ärzte, unabhängig davon, ob sie über eine Berufsberechtigung als „Arzt für Allgemeinmedizin”, „approbierter Arzt”, „Facharzt”, „Zahnarzt” oder „Turnusarzt” verfügen,
-2. die Bezeichnung „Facharzt” auf alle Fachärzte einschließlich des Facharztes für Zahn-, Mund- und Kieferheilkunde.
+(Anm.: § 23 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40049082","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
@@ -410,10 +308,10 @@ auf Antrag eine Bescheinigung gemäß Artikel 19b der Richtlinie 78/686/EWG übe
 (2) Über die für die Ausbildungsfächer in der Ausbildung zum Arzt für Allgemeinmedizin, für die Hauptfächer der Sonderfächer und für die Additivfächer erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten sowie über die nähere Ausgestaltung der Nebenfächer der Sonderfächer hat die Österreichische Ärztekammer unter Beachtung des aktuellen Standes der medizinischen Wissenschaft und der internationalen Entwicklung der Allgemeinmedizin eine Verordnung zu erlassen und regelmäßig anzupassen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40029483","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40071962","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Lehr- und Lernzielkatalog**
-§ 25. Die Österreichische Ärztekammer kann unter Beachtung der Bestimmungen über die Ärzteausbildung Näheres über die von den Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien nach Inhalt und Umfang zu erbringenden medizinischen bzw. zahnmedizinischen Leistungen bestimmen (Lehr- und Lernzielkatalog).
+§ 25. Die Österreichische Ärztekammer kann unter Beachtung der Bestimmungen über die Ärzteausbildung Näheres über die von den Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien nach Inhalt und Umfang zu erbringenden medizinischen Leistungen bestimmen (Lehr- und Lernzielkatalog).
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40049268","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
@@ -424,12 +322,12 @@ auf Antrag eine Bescheinigung gemäß Artikel 19b der Richtlinie 78/686/EWG übe
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40061484","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40071963","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Ärzteliste**
 § 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) zu führen. Die Liste ist hinsichtlich Namen, Berufsbezeichnungen samt allfälligen amtlich verliehenen Titeln und Zusätzen gemäß § 43 Abs. 4, Diplomen der Ärztekammern in den Bundesländern, Verträgen mit Sozialversicherungsträgern und Krankenfürsorgeanstalten sowie Eintragungsnummer, Berufssitz, Dienstort, Zustelladresse oder – bei Ärzten gemäß § 47 – Wohnadresse öffentlich. Die Einsichtnahme in den öffentlichen Teil der Liste sowie die Anfertigung von Abschriften ist jedermann gestattet; für Kopien ist ein von der Österreichischen Ärztekammer festzusetzender Kostenersatz zu leisten. In Ärzteverzeichnissen und bei Auskünften aus der Ärzteliste können von den Ärzten bekannt gegebene medizinische Tätigkeitsbereiche sowie über die Ordinationstelefonnummer hinausgehende Kommunikationseinrichtungen veröffentlicht werden.
-(2) Personen, die die §§ 4, 5, 5a oder 18, 19 oder 19a für die selbständige oder für die unselbständige Ausübung des ärztlichen Berufes vorgeschriebenen Erfordernisse erfüllen und den ärztlichen Beruf als Arzt für Allgemeinmedizin, approbierter Arzt, Facharzt, Zahnarzt oder Turnusarzt auszuüben beabsichtigen, haben sich vor Aufnahme ihrer ärztlichen Tätigkeit bei der Österreichischen Ärztekammer im Wege der Landesärztekammern zu melden und die erforderlichen Personal- und Ausbildungsnachweise vorzulegen. Vor Aufnahme einer unselbständigen Ausübung des ärztlichen Berufes ist vom Dienstgeber auf dieses Erfordernis hinzuweisen.
-(2a) Staatsangehörige der Republik Estland, der Republik Lettland, der Republik Litauen, der Republik Polen, der Slowakischen Republik, der Republik Slowenien, der Tschechischen Republik und der Republik Ungarn, die eine Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin, approbierter Arzt, Facharzt, Zahnarzt oder Turnusarzt im Rahmen eines Dienstverhältnisses anstreben, haben bei der Anmeldung zur Eintragung in die Ärzteliste die Erfüllung der Voraussetzungen für eine Beschäftigung gemäß § 3 in Verbindung mit § 32a des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, nachzuweisen. Dieser Nachweis gilt als ein Erfordernis gemäß §§ 4 Abs. 2 oder 18 Abs. 2 für die Ausübung des ärztlichen Berufes.
+(2) Personen, die die in §§ 4, 5 oder 5a für die selbständige oder für die unselbständige Ausübung des ärztlichen Berufes vorgeschriebenen Erfordernisse erfüllen und den ärztlichen Beruf als Arzt für Allgemeinmedizin, approbierter Arzt, Facharzt oder Turnusarzt auszuüben beabsichtigen, haben sich vor Aufnahme ihrer ärztlichen Tätigkeit bei der Österreichischen Ärztekammer im Wege der Landesärztekammern zu melden und die erforderlichen Personal- und Ausbildungsnachweise vorzulegen. Vor Aufnahme einer unselbständigen Ausübung des ärztlichen Berufes ist vom Dienstgeber auf dieses Erfordernis hinzuweisen.
+(2a) Staatsangehörige der Republik Estland, der Republik Lettland, der Republik Litauen, der Republik Polen, der Slowakischen Republik, der Republik Slowenien, der Tschechischen Republik und der Republik Ungarn, die eine Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin, approbierter Arzt, Facharzt oder Turnusarzt im Rahmen eines Dienstverhältnisses anstreben, haben bei der Anmeldung zur Eintragung in die Ärzteliste die Erfüllung der Voraussetzungen für eine Beschäftigung gemäß § 3 in Verbindung mit § 32a des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, nachzuweisen. Dieser Nachweis gilt als ein Erfordernis gemäß § 4 Abs. 2 für die Ausübung des ärztlichen Berufes.
 (3) Der Nachweis der gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch eine Strafregisterbescheinigung oder eine vergleichbare Bescheinigung zu erbringen, in der keine Verurteilung aufscheint, die eine verlässliche Berufsausübung nicht erwarten lässt. Soweit die entsprechenden Rechts- und Verwaltungsvorschriften des betreffenden Heimat- oder Herkunftsstaates die Ausstellung einer Disziplinarstrafregisterbescheinigung oder einer vergleichbaren Bescheinigung vorsehen, ist der Nachweis der Vertrauenswürdigkeit auch durch eine solche Bescheinigung zu erbringen, in der keine Verurteilung aufscheint, die eine verlässliche Berufsausübung nicht erwarten lässt. Die Nachweise der gesundheitlichen Eignung und der Vertrauenswürdigkeit dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (4) Staatsangehörige der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum können den Nachweis der Vertrauenswürdigkeit auch durch eine von der zuständigen Behörde des Heimat- oder Herkunftstaates ausgestellte entsprechende Bescheinigung, aus der die Vertrauenswürdigkeit hervorgeht, erbringen. Wird in diesem Staat ein solcher Nachweis nicht verlangt, so ist, wenn ein Strafregisterauszug nicht beigebracht werden kann, ein gleichwertiger Nachweis zu erbringen. Der Nachweis der gesundheitlichen Eignung kann auch durch Vorlage einer entsprechenden, im Heimat- oder Herkunftstaat erforderlichen Bescheinigung oder, wenn in diesem Staat ein derartiger Nachweis nicht verlangt wird, durch Vorlage eines im Heimat- oder Herkunftstaat ausgestellten ärztlichen Zeugnisses erbracht werden. Die Nachweise der Vertrauenswürdigkeit und der gesundheitlichen Eignung dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (5) Hat die Österreichische Ärztekammer von einem Sachverhalt Kenntnis, der außerhalb des Geltungsbereiches dieses Bundesgesetzes in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum eingetreten sein soll und der geeignet wäre, Zweifel im Hinblick auf die Vertrauenswürdigkeit des Eintragungswerbers zu begründen, so kann sie die zuständige Stelle dieses Staates davon unterrichten und sie ersuchen, den Sachverhalt zu prüfen und ihr binnen längstens drei Monaten mitzuteilen, ob wegen dieses Sachverhaltes gegen die betreffende Person in diesem Staat ermittelt wird oder eine disziplinarrechtliche, administrative oder justizstrafrechtliche Maßnahme verhängt wurde.
@@ -472,32 +370,30 @@ auf Antrag eine Bescheinigung gemäß Artikel 19b der Richtlinie 78/686/EWG übe
 (2) Im Rahmen der Prüfung ist nach Einholung einer Stellungnahme des betroffenen Arztes festzustellen, ob gegen ihn wegen dieses Sachverhaltes in Österreich ermittelt wird oder eine disziplinarrechtliche, verwaltungs- oder verwaltungsstrafrechtliche oder justizstrafrechtliche Maßnahme verhängt wurde. Das Ergebnis dieser Prüfung ist der im ersuchenden Staat zuständigen Stelle samt einer Beurteilung, ob die verhängte Maßnahme geeignet ist, die Vertrauenswürdigkeit der Person im Hinblick auf die ärztliche Berufsausübung in Zweifel zu ziehen, binnen drei Monaten zu übermitteln.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40022848","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40071964","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Selbständige Berufsausübung**
 § 31. (1) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als approbierter Arzt erfüllt haben, sind zur selbständigen Ausübung einer allgemeinärztlichen Berufstätigkeit als Arzt für Allgemeinmedizin oder als approbierter Arzt berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
-(2) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Facharzt für ein Sonderfach der Heilkunde - mit Ausnahme der Zahn-, Mund- und Kieferheilkunde (Abs. 4) - erfüllt haben, sind zur selbständigen Ausübung des ärztlichen Berufes als Facharzt auf diesem Teilgebiet der Heilkunde als Sonderfach berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
-(3) Fachärzte - ausgenommen Fachärzte für Zahn-, Mund- und Kieferheilkunde (Abs. 5) - haben ihre fachärztliche Berufstätigkeit auf ihr Sonderfach zu beschränken. Dies gilt nicht für
+(2) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Facharzt für ein Sonderfach der Heilkunde erfüllt haben, sind zur selbständigen Ausübung des ärztlichen Berufes als Facharzt auf diesem Teilgebiet der Heilkunde als Sonderfach berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
+(3) Fachärzte haben ihre fachärztliche Berufstätigkeit auf ihr Sonderfach zu beschränken. Dies gilt nicht für
 - 1. Tätigkeiten als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes,
 - 2. Fachärzte, die unter den Voraussetzungen des § 40 in organisierten Notarztdiensten (Notarztwagen bzw. Notarzthubschrauber) fächerüberschreitend tätig werden, sowie für
 - 3. Fachärzte für Anästhesiologie und Intensivmedizin, Chirurgie, Innere Medizin und Unfallchirurgie, sofern diese auf Grund krankenanstaltenrechtlicher Organisationsvorschriften im Rahmen sofortiger notfallmedizinischer Versorgung tätig werden und eine Fortbildung gemäß § 40 absolviert haben.
-(4) Personen, die die Erfordernisse für die Berufsausübung als Zahnarzt oder Facharzt für Zahn-, Mund- und Kieferheilkunde erfüllt haben, sind zur selbständigen zahnärztlichen Berufsausübung berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
-(5) Zahnärzte sowie Fachärzte für Zahn-, Mund- und Kieferheilkunde haben ihre ärztliche Berufstätigkeit auf die Ausübung des zahnärztlichen Berufes zu beschränken. Dies gilt nicht für
-- 1. Tätigkeiten von Fachärzten für Zahn-, Mund- und Kieferheilkunde als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes,
-- 2. Fachärzte für Zahn-, Mund- und Kieferheilkunde, die unter den Voraussetzungen des § 40 in organisierten Notarztdiensten (Notarztwagen bzw. Notarzthubschrauber) fächerüberschreitend tätig werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 156/2005)
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40061485","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40071965","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Selbstständige Berufsausübung auf Grund einer Bewilligung**
 § 32. (1) Die Österreichische Ärztekammer hat Personen, die
 - 1. im Ausland eine Berechtigung zur selbständigen Ausübung des ärztlichen Berufes erworben haben,
-- 2. nicht gemäß den §§ 4, 5, 5a, 18, 19 oder 19a zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind,
-- 3. die allgemeinen Erfordernisse des § 4 Abs. 2 Z 2 bis 5 oder des § 18 Abs. 2 Z 2 bis 5 erfüllen und
-- 4. einen Qualifikationsnachweis gemäß § 4 Abs. 3 in Verbindung mit § 4 Abs. 4 Z 2 oder § 4 Abs. 5 Z 2 oder gemäß den §§ 5, 5a, 18 Abs. 3 oder 4, 19 oder 19a erbringen,
-eine auf höchstens drei Jahre befristete Bewilligung zur selbständigen Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses als Arzt für Allgemeinmedizin, Facharzt oder Zahnarzt in Krankenanstalten oder Justizanstalten zu erteilen.
+- 2. nicht gemäß §§ 4, 5 oder 5a zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind,
+- 3. die allgemeinen Erfordernisse des § 4 Abs. 2 Z 2 bis 5 erfüllen und
+- 4. einen Qualifikationsnachweis gemäß § 4 Abs. 3 in Verbindung mit § 4 Abs. 4 Z 2 oder § 4 Abs. 5 Z 2 erbringen,
+eine auf höchstens drei Jahre befristete Bewilligung zur selbständigen Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses als Arzt für Allgemeinmedizin oder Facharzt in Krankenanstalten oder Justizanstalten zu erteilen.
 (2) Voraussetzung für die Erteilung einer Bewilligung gemäß Abs. 1 ist
-- 1. der Nachweis, dass die Bewilligung zur Aufrechterhaltung einer ausreichenden allgemein ärztlichen, fachärztlichen oder zahnärztlichen Betreuung der Patienten erforderlich ist und ein gemäß § 31 zur selbstständigen Berufsausübung in Österreich berechtigter Arzt trotz Ausschreibung im jeweiligen offiziellen Presseorgan der Österreichischen Ärztekammer und des Hauptverbandes der österreichischen Sozialversicherungsträger nicht zur Verfügung steht, und
+- 1. der Nachweis, dass die Bewilligung zur Aufrechterhaltung einer ausreichenden allgemein ärztlichen oder fachärztlichen Betreuung der Patienten erforderlich ist und ein gemäß § 31 zur selbstständigen Berufsausübung in Österreich berechtigter Arzt trotz Ausschreibung im jeweiligen offiziellen Presseorgan der Österreichischen Ärztekammer und des Hauptverbandes der österreichischen Sozialversicherungsträger nicht zur Verfügung steht, und
 - 2. die Bestätigung des Dienstgebers über den beabsichtigten Abschluss eines Dienstverhältnisses mit dem Antragsteller.
 (3) Personen, denen eine Bewilligung gemäß Abs. 1 erteilt worden ist, sind nicht berechtigt, den ärztlichen Beruf freiberuflich außerhalb der im Bewilligungsbescheid genannten Krankenanstalt oder Justizanstalt auszuüben. Eine selbstständige Ausübung des ärztlichen Berufes in einer anderen als der im Bewilligungsbescheid genannten Krankenanstalt oder Justizanstalt ist nur zum Zwecke von kurzfristigen Urlaubs- oder Krankheitsvertretungen im Falle eines identen Rechtsträgers zulässig.
 (4) Die Bewilligung ist
@@ -511,18 +407,18 @@ in Abschrift zur Kenntnis zu bringen.
 (7) Personen, denen eine Bewilligung gemäß Abs. 1 erteilt wurde, sind unter Hinweis auf die Bewilligung in die Ärzteliste gemäß § 27 einzutragen, ein Ärzteausweis gemäß § 27 Abs. 7 ist nicht auszustellen.
 (8) Eine Bewilligung gemäß Abs. 1 erlischt, wenn
 - 1. die ärztliche Tätigkeit in der Krankenanstalt oder Justizanstalt, für die die Bewilligung erteilt worden ist, vor Fristablauf beendet worden ist oder
-- 2. das allgemeine Erfordernis gemäß § 4 Abs. 2 oder § 18 Abs. 2 erfüllt und eine Eintragung in die Ärzteliste gemäß § 27 als Arzt für Allgemeinmedizin, Facharzt oder Zahnarzt erfolgt ist.
+- 2. das allgemeine Erfordernis gemäß § 4 Abs. 2 erfüllt und eine Eintragung in die Ärzteliste gemäß § 27 als Arzt für Allgemeinmedizin oder Facharzt erfolgt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40061488","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40071966","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 33. (1) Die Österreichische Ärztekammer hat Personen, die
 - 1. im Ausland eine Berechtigung zur selbständigen Ausübung des ärztlichen Berufes erworben haben,
-- 2. nicht gemäß den §§ 4, 5, 5a, 18, 19 oder 19a zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind,
-- 3. die allgemeinen Erfordernisse des § 4 Abs. 2 Z 2 bis 5 oder des § 18 Abs. 2 Z 2 bis 5 erfüllen und
-- 4. einen Qualifikationsnachweis gemäß § 4 Abs. 3 in Verbindung mit § 4 Abs. 4 Z 2 oder § 4 Abs. 5 Z 2 oder gemäß den §§ 5, 5a, 18 Abs. 3 oder 4, 19 oder 19a erbringen,
-eine auf höchstens drei Jahre befristete Bewilligung zur freiberuflichen Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin, Facharzt oder Zahnarzt zu erteilen.
-(2) Voraussetzung für die Erteilung einer Bewilligung gemäß Abs. 1 ist der Nachweis, dass die Bewilligung zur Aufrechterhaltung einer ausreichenden allgemein ärztlichen, fachärztlichen oder zahnärztlichen Betreuung der Patienten in dem für den Berufssitz in Aussicht genommenen Ort und dessen Einzugsgebiet erforderlich ist und ein gemäß § 31 zur selbstständigen Berufsausübung in Österreich berechtigter Arzt trotz Ausschreibung im jeweiligen offiziellen Presseorgan der Österreichischen Ärztekammer und des Hauptverbandes der österreichischen Sozialversicherungsträger nicht zur Verfügung steht.
+- 2. nicht gemäß §§ 4, 5 oder 5a zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind,
+- 3. die allgemeinen Erfordernisse des § 4 Abs. 2 Z 2 bis 5 erfüllen und
+- 4. einen Qualifikationsnachweis gemäß § 4 Abs. 3 in Verbindung mit § 4 Abs. 4 Z 2 oder § 4 Abs. 5 Z 2 erbringen,
+eine auf höchstens drei Jahre befristete Bewilligung zur freiberuflichen Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder Facharzt zu erteilen.
+(2) Voraussetzung für die Erteilung einer Bewilligung gemäß Abs. 1 ist der Nachweis, dass die Bewilligung zur Aufrechterhaltung einer ausreichenden allgemein ärztlichen oder fachärztlichen Betreuung der Patienten in dem für den Berufssitz in Aussicht genommenen Ort und dessen Einzugsgebiet erforderlich ist und ein gemäß § 31 zur selbstständigen Berufsausübung in Österreich berechtigter Arzt trotz Ausschreibung im jeweiligen offiziellen Presseorgan der Österreichischen Ärztekammer und des Hauptverbandes der österreichischen Sozialversicherungsträger nicht zur Verfügung steht.
 (3) Personen, denen eine Bewilligung gemäß Abs. 1 erteilt worden ist, sind berechtigt, den ärztlichen Beruf auch im Rahmen konsiliarärztlicher Tätigkeiten auszuüben.
 (4) Die Bewilligung ist
 - 1. der nach dem Berufssitz zuständigen Bezirksverwaltungsbehörde sowie
@@ -535,28 +431,27 @@ in Abschrift zur Kenntnis zu bringen.
 (7) Personen, denen eine Bewilligung gemäß Abs. 1 erteilt wurde, sind unter Hinweis auf die Bewilligung in die Ärzteliste gemäß § 27 einzutragen, ein Ärzteausweis gemäß § 27 Abs. 7 ist nicht auszustellen.
 (8) Eine Bewilligung gemäß Abs. 1 erlischt, wenn
 - 1. die ärztliche Tätigkeit in dem Ort oder dessen Einzugsgebiet, für den die Bewilligung erteilt worden ist, vor Fristablauf beendet worden ist oder
-- 2. das allgemeine Erfordernis gemäß § 4 Abs. 2 oder § 18 Abs. 2 erfüllt und eine Eintragung in die Ärzteliste gemäß § 27 als Arzt für Allgemeinmedizin, Facharzt oder Zahnarzt erfolgt ist.
+- 2. das allgemeine Erfordernis gemäß § 4 Abs. 2 erfüllt und eine Eintragung in die Ärzteliste gemäß § 27 als Arzt für Allgemeinmedizin oder Facharzt erfolgt ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40049271","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 34","id":"NOR40071967","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-**Professoren mit ausländischen medizinischen oder zahnmedizinischen**
-**Doktoraten**
-§ 34. Die im Ausland erworbenen medizinischen oder zahnmedizinischen Doktorate der Professoren eines medizinischen oder zahnmedizinischen Faches, die aus dem Ausland berufen und an einer österreichischen Universität zu Universitätsprofessoren ernannt sind, gelten als in Österreich nostrifizierte Doktorate. Besitzen diese Professoren die venia docendi für das gesamte Gebiet eines medizinischen Sonderfaches, gelten sie als Fachärzte dieses Sonderfaches. Ist ihre venia docendi auf ein Teilgebiet des Sonderfaches beschränkt, so sind sie nur zur selbständigen Ausübung des ärztlichen Berufes in Universitätskliniken, Klinischen Instituten und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten auf jenem Gebiet berechtigt, für das sie die venia docendi besitzen.
+**Professoren mit ausländischen medizinischen Doktoraten**
+§ 34. Die im Ausland erworbenen medizinischen Doktorate der Professoren eines medizinischen Faches, die aus dem Ausland berufen und an einer österreichischen Universität zu Universitätsprofessoren ernannt sind, gelten als in Österreich nostrifizierte Doktorate. Besitzen diese Professoren die venia docendi für das gesamte Gebiet eines medizinischen Sonderfaches, gelten sie als Fachärzte dieses Sonderfaches. Ist ihre venia docendi auf ein Teilgebiet des Sonderfaches beschränkt, so sind sie nur zur selbständigen Ausübung des ärztlichen Berufes in Universitätskliniken, Klinischen Instituten und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten auf jenem Gebiet berechtigt, für das sie die venia docendi besitzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40061489","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40071968","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 Ärztliche Tätigkeit in unselbstständiger Stellung zu Studienzwecken
 § 35. (1) Eine ärztliche Tätigkeit nur in unselbstständiger Stellung und nur zu Studienzwecken dürfen ausüben
 - 1. Ärzte, die nicht österreichische Staatsbürger oder Staatsangehörige der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, sofern sie nicht über eine Berechtigung gemäß den §§ 32 oder 33 verfügen, sowie
-- 2. Ärzte, die österreichische Staatsbürger oder Staatsangehörige einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, jedoch nicht gemäß den §§ 4, 5, 5a, 18, 19 oder 19a zur ärztlichen Berufsausübung berechtigt sind oder deren medizinische oder zahnmedizinische Doktorate nicht den Erfordernissen des § 4 Abs. 3 Z 1 oder Abs. 3 Z 1 und 2 oder des § 18 Abs. 3 oder 4 Z 1 entsprechen.
+- 2. Ärzte, die österreichische Staatsbürger oder Staatsangehörige einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, jedoch nicht gemäß den §§ 4, 5 oder 5a zur ärztlichen Berufsausübung berechtigt sind oder deren medizinische Doktorate nicht den Erfordernissen des § 4 Abs. 3 Z 1 oder Abs. 3 Z 1 und 2 entsprechen.
 (2) Die im Abs. 1 genannten Ärzte dürfen in unselbstständiger Stellung und zu Studienzwecken tätig werden
 - 1. in Universitätskliniken, Klinischen Instituten oder sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten im Rahmen der ihnen zugewiesenen Obliegenheiten mit Bewilligung des Leiters der betreffenden Organisationseinheit oder allfälligen Untereinheit jeweils bis zur Dauer eines Jahres;
 - 2. an allen übrigen Krankenanstalten bzw. medizinisch-wissenschaftlichen Anstalten, die Ausbildungsstätten im Sinne der §§ 9, 10 oder 11 sind, im Rahmen der ihnen zugewiesenen Obliegenheiten mit Bewilligung der Österreichischen Ärztekammer jeweils bis zur Dauer eines Jahres.
 (3) Bewilligungen gemäß Abs. 2, die Ärzten, die am 31. Dezember 1995 bereits seit mindestens sechs Jahren eine entsprechende Tätigkeit ausgeübt haben und die zu diesem Zeitpunkt das 45. Lebensjahr vollendet haben, erteilt worden sind, können zeitlich unbefristet verlängert werden. Voraussetzung hiefür ist, dass keine Bedenken hinsichtlich der fachlichen Eignung vorliegen. Über Anträge auf zeitlich unbefristete Verlängerung entscheidet die Österreichische Ärztekammer, hinsichtlich der Ärzte, die in Universitätskliniken, Klinischen Instituten oder sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten tätig sind, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur.
 (4) In allen anderen als den im Abs. 3 genannten Fällen kann die Verlängerung einer Bewilligung gemäß Abs. 2 durch den Klinik- bzw. Institutsvorstand oder durch die Österreichische Ärztekammer nur bis zur Dauer eines Jahres oder bis zum Abschluss einer wissenschaftlichen Arbeit, längstens aber bis zur Dauer von drei Jahren, erfolgen. Die Erteilung einer neuen Bewilligung ist frühestens nach Ablauf von fünf Jahren, gerechnet vom Ablauf einer vorangegangenen Bewilligung, möglich.
-(5) Den im Abs. 1 angeführten Ärzten sind auch Personen mit abgeschlossener medizinischer oder zahnmedizinischer Hochschulbildung gleichgestellt, die ihre Studien in Ländern zurückgelegt haben, in denen der Erwerb des akademischen Grades eines “Doctor medicinae universae” oder “Doctor medicinae dentalis” zur Erlangung der Berechtigung zur Ausübung des ärztlichen Berufes nicht erforderlich ist. In solchen Fällen ist jedoch von den in Betracht kommenden Personen der Nachweis zu erbringen, dass sie die fachlichen Erfordernisse zur Ausübung des ärztlichen Berufes in jenem Land besitzen, in dem sie die Berechtigung erworben haben.
+(5) Den im Abs. 1 angeführten Ärzten sind auch Personen mit abgeschlossener medizinischer Hochschulbildung gleichgestellt, die ihre Studien in Ländern zurückgelegt haben, in denen der Erwerb des akademischen Grades eines “Doctor medicinae universae” zur Erlangung der Berechtigung zur Ausübung des ärztlichen Berufes nicht erforderlich ist. In solchen Fällen ist jedoch von den in Betracht kommenden Personen der Nachweis zu erbringen, dass sie die fachlichen Erfordernisse zur Ausübung des ärztlichen Berufes in jenem Land besitzen, in dem sie die Berechtigung erworben haben.
 (6) Eine Bewilligung gemäß Abs. 2 oder eine Verlängerung gemäß Abs. 3 oder 4 ist zu versagen, wenn durch die Tätigkeit des Arztes die postpromotionelle Ausbildung (Turnus) österreichischer Ärzte oder von Ärzten, die Staatsangehörige einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, gefährdet wird. Vor Erteilung einer Bewilligung gemäß Abs. 2 oder einer Verlängerung gemäß Abs. 3 oder 4 ist die Ärztekammer des Bundeslandes, in dem die ärztliche Tätigkeit ausgeübt wird, zu hören. Die Verlängerung einer gemäß Abs. 2 Z 1 erteilten Bewilligung bedarf der Zustimmung des Bundesministers für Bildung, Wissenschaft und Kultur. Jede Bewilligung gemäß Abs. 2 und jede Verlängerung gemäß Abs. 3 oder 4 ist der nach dem Dienstort zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann jenes Bundeslandes, in dem der Arzt seine Tätigkeit ausübt, zur Kenntnis zu bringen.
 (7) Ärzte, denen eine Bewilligung gemäß Abs. 2 oder eine Verlängerung gemäß Abs. 3 oder 4 erteilt worden ist, sind nicht berechtigt, ärztliche Tätigkeiten außerhalb der Einrichtung, für die die Bewilligung erteilt worden ist, oder ärztliche Tätigkeiten, die den Rahmen der ihnen in dieser Einrichtung zugewiesenen Obliegenheiten überschreiten, auszuüben.
 (8) § 27 über die Eintragung in die Ärzteliste und § 59 über das Erlöschen der Berechtigung zur Berufsausübung sind auf die im Abs. 1 genannten Ärzte sinngemäß anzuwenden.
@@ -569,23 +464,23 @@ in Abschrift zur Kenntnis zu bringen.
 § 35a. Bescheide der Österreichischen Ärztekammer in den Angelegenheiten der §§ 32, 33 und 35 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat des Landes, in dessen Bereich die Ausübung der ärztlichen Tätigkeit beabsichtigt ist, angefochten werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12142674","since":"1998-11-11"} -->
+<!-- {"label":"§ 36","id":"NOR40071969","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Ärzte mit ausländischem Berufssitz oder Dienstort**
-§ 36. (1) Ärzte für Allgemeinmedizin, approbierte Ärzte, Fachärzte und Zahnärzte, deren Berufssitz oder Dienstort im Ausland gelegen ist, dürfen, sofern nicht § 37 anzuwenden ist, ungeachtet des Mangels der in den §§ 4, 5, 18 oder 19 angegebenen Erfordernisse, den ärztlichen Beruf im Inland nur ausüben
+§ 36. (1) Ärzte für Allgemeinmedizin, approbierte Ärzte und Fachärzte, deren Berufssitz oder Dienstort im Ausland gelegen ist, dürfen, sofern nicht § 37 anzuwenden ist, ungeachtet des Mangels der in den §§ 4, 5 oder 5a angegebenen Erfordernisse, den ärztlichen Beruf im Inland nur ausüben
 - 1. im Einzelfall zu ärztlichen Konsilien oder zu einer mit einem solchen im Zusammenhang stehenden Behandlung einzelner Krankheitsfälle, jedoch nur in Zusammenarbeit mit einem im Inland zur selbständigen Berufsausübung berechtigten Arzt,
 - 2. nach Maßgabe zwischenstaatlicher Übereinkommen,
-- 3. vorübergehend zu Zwecken der fachlichen Fortbildung in Österreich tätiger Ärzte oder der medizinischen bzw. zahnmedizinischen Lehre und Forschung.
+- 3. vorübergehend zu Zwecken der fachlichen Fortbildung in Österreich tätiger Ärzte oder der medizinischen Lehre und Forschung.
 (2) Tätigkeiten gemäß Abs. 1 sind der Österreichischen Ärztekammer zu melden.
 (3) Ärzte gemäß Abs. 1 unterliegen bei ihrer Tätigkeit im Inland den im Geltungsbereich dieses Bundesgesetzes geltenden Berufspflichten und Disziplinarvorschriften. Verstößt ein Arzt gemäß Abs. 1 gegen diese Pflichten, so hat die Österreichische Ärztekammer unverzüglich die zuständige Behörde seines Herkunftstaates zu unterrichten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40049273","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 37","id":"NOR40071970","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Freier Dienstleistungsverkehr**
 § 37. (1) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die den ärztlichen Beruf in einem der übrigen Mitgliedstaaten des Europäischen Wirtschaftsraumes oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen, soweit sie Dienstleistungen im Sinne des Artikels 37 des Abkommens über den Europäischen Wirtschaftsraum erbringen, im Geltungsbereich dieses Bundesgesetzes von ihrem ausländischen Berufssitz oder Dienstort aus vorübergehend in Österreich wie ein in die Ärzteliste eingetragener, zur selbständigen Berufsausübung berechtigter Arzt tätig werden. Eine Eintragung in die Ärzteliste hat nicht zu erfolgen.
 (2) Vor Ausübung einer Tätigkeit im Sinne des Abs. 1, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der Arzt die Österreichische Ärztekammer im Wege der Ärztekammer jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, schriftlich zu verständigen. Die Verständigung hat mittels eines von der Ärztekammer aufzulegenden Formblatts zu erfolgen und zumindest den Zeitpunkt, die Dauer und den Ort der Tätigkeit zu beinhalten. Sofern eine vorherige Anzeige wegen der Dringlichkeit des Tätigwerdens nicht möglich ist, hat die Verständigung ehestmöglich zu erfolgen.
-(3) Zugleich mit der Verständigung ist eine Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftstaates vorzulegen, aus der sich ergibt, daß der Dienstleistungserbringer die für die Erbringung der betreffenden Dienstleistung erforderlichen Diplome, Prüfungszeugnisse oder sonstigen Befähigungsnachweise im Sinne der §§ 4, 5, 18 oder 19 besitzt und den jeweiligen ärztlichen Beruf im Herkunftstaat rechtmäßig ausübt. Diese Bescheinigung darf bei Vorlage nicht älter als zwölf Monate sein.
+(3) Zugleich mit der Verständigung ist eine Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftstaates vorzulegen, aus der sich ergibt, daß der Dienstleistungserbringer die für die Erbringung der betreffenden Dienstleistung erforderlichen Diplome, Prüfungszeugnisse oder sonstigen Befähigungsnachweise im Sinne der §§ 4 oder 5 besitzt und den jeweiligen ärztlichen Beruf im Herkunftstaat rechtmäßig ausübt. Diese Bescheinigung darf bei Vorlage nicht älter als zwölf Monate sein.
 (4) Ärzte unterliegen bei Erbringung der Dienstleistung den im Geltungsbereich dieses Bundesgesetzes geltenden Berufspflichten und Disziplinarvorschriften. Verstößt der Dienstleistungserbringer gegen diese Pflichten, so hat die Österreichische Ärztekammer unverzüglich die zuständige Behörde seines Herkunftstaates zu unterrichten.
 (5) Die Österreichische Ärztekammer hat österreichischen Ärzten sowie Staatsangehörigen der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die den ärztlichen Beruf im Geltungsbereich dieses Bundesgesetzes ausüben und in die Ärzteliste eingetragen worden sind, auf Antrag für Zwecke der Dienstleistungserbringung in den anderen Mitgliedstaaten des Europäischen Wirtschaftsraumes eine Bescheinigung darüber auszustellen, daß der jeweilige ärztliche Beruf im Geltungsbereich dieses Bundesgesetzes rechtmäßig ausgeübt wird und daß die betreffende Person den erforderlichen Ausbildungsnachweis besitzt. Wird der betreffenden Person das Recht auf selbständige Ausübung des ärztlichen Berufes untersagt oder wird sie aus der Ärzteliste gestrichen, so ist die Bescheinigung für die Dauer der Untersagung oder der Streichung aus der Ärzteliste einzuziehen.
 
@@ -642,14 +537,14 @@ in Abschrift zur Kenntnis zu bringen.
 (9) Der „Leitende Notarzt“ ist gegenüber den am Einsatz beteiligten Ärzten und Sanitätspersonen weisungsbefugt und hat zur Kennzeichnung Schutzkleidung mit der Aufschrift „Leitender Notarzt“ zu tragen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40022854","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 41","id":"NOR40071971","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Amtsärzte, Polizeiärzte, Militärärzte**
 § 41. (1) Amtsärzte sind die bei den Sanitätsbehörden hauptberuflich tätigen Ärzte, die behördliche Aufgaben zu vollziehen haben. Als Amtsärzte gelten auch die Arbeitsinspektionsärzte gemäß § 17 Abs. 1 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27.
 (2) Polizeiärzte sind Amtsärzte, die für eine Bundespolizeidirektion, eine Sicherheitsdirektion oder das Bundesministerium für Inneres auf Grund einer vertraglichen Vereinbarung oder eines öffentlichen rechtlichen Dienstverhältnisses tätig werden.
 (3) Militärärzte sind die als Offiziere des militärmedizinischen Dienstes sowie die auf Grund eines Vertrages oder auf Grund einer Einberufung zum Präsenz- oder Ausbildungsdienst beim Bundesheer tätigen Ärzte.
 (4) Dieses Bundesgesetz ist auf Amtsärzte hinsichtlich ihrer amtsärztlichen Tätigkeit nicht anzuwenden.
-(5) Übt ein Amtsarzt neben seinem amtsärztlichen Beruf eine ärztliche Tätigkeit als Arzt für Allgemeinmedizin oder approbierter Arzt, Facharzt oder Zahnarzt aus, so unterliegt er hinsichtlich dieser Tätigkeit diesem Bundesgesetz.
+(5) Übt ein Amtsarzt neben seinem amtsärztlichen Beruf eine ärztliche Tätigkeit als Arzt für Allgemeinmedizin, approbierter Arzt oder Facharzt aus, so unterliegt er hinsichtlich dieser Tätigkeit diesem Bundesgesetz.
 (6) Die Dienstbehörde ist verpflichtet, die Namen sämtlicher in ihrem Bereich tätigen Amtsärzte sowie auch jede nicht nur vorübergehende Änderung des Dienstortes von Amtsärzten der Ärztekammer mitzuteilen.
 (7) Militärärzte sind hinsichtlich der Anwendung dieses Bundesgesetzes den Amtsärzten insoweit gleichgestellt, als sie als Amtssachverständige der Militärbehörden tätig sind; Abs. 6 ist jedoch auf Militärärzte im Falle eines Einsatzes des Bundesheeres gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden.
 
@@ -661,12 +556,11 @@ in Abschrift zur Kenntnis zu bringen.
 (2) Die Tätigkeit gemäß Abs. 1 darf sich längstens über sechs Monate erstrecken. Eine Verlängerung ist nicht zulässig. Nach Beendigung einer solchen Tätigkeit kann von einer weiteren Einladung im Sinne des Abs. 1 erst nach Ablauf eines Jahres Gebrauch gemacht werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40022859","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40071972","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Berufsbezeichnungen**
 § 43. (1) Ärztliche Berufsbezeichnungen dürfen - unbeschadet der besonderen Vorschriften über die Führung solcher Berufsbezeichnungen als Amtstitel - nur nach Maßgabe der nachfolgenden Bestimmungen geführt werden.
-(2) Die Berufsbezeichnungen „Arzt für Allgemeinmedizin”, „approbierter Arzt”, „Facharzt”, „Zahnarzt” oder
-„Turnusarzt” sowie sonstige Berufsbezeichnungen dürfen nur nach Erfüllung der hiefür geltenden Voraussetzungen (§§ 4, 5, 18, 19, 21, 27, 32, 33, 44 und 211) geführt werden.
+(2) Die Berufsbezeichnungen “Arzt für Allgemeinmedizin”, “approbierter Arzt”, “Facharzt” oder “Turnusarzt” sowie sonstige Berufsbezeichnungen dürfen nur nach Erfüllung der hiefür geltenden Voraussetzungen (§§ 4, 5, 5a, 27, 32, 33 und 44) geführt werden.
 (3) Jede Bezeichnung oder Titelführung im allgemeinen Verkehr, die geeignet ist, die Berechtigung zur Ausübung des ärztlichen Berufes oder einzelner Zweige dieses Berufes vorzutäuschen, ist verboten.
 (4) Der Bezeichnung der ärztlichen Berufstätigkeit dürfen neben den amtlich verliehenen Titeln nur nachstehende, der Wahrheit entsprechende Zusätze beigefügt werden:
 - 1. auf die gegenwärtige Verwendung hinweisende Zusätze,
@@ -674,25 +568,25 @@ in Abschrift zur Kenntnis zu bringen.
 - 3. von der Österreichischen Ärztekammer verliehene oder anerkannte Diplome über die erfolgreiche Absolvierung einer fachlichen Fortbildung,
 - 4. in- und ausländische Titel und Würden, sofern sie zur Verwechslung mit inländischen Amts- oder Berufstiteln geeignet sind, jedoch nur mit Bewilligung des zuständigen Bundesministers oder in der von diesem festgelegten Form.
 (5) Die Abs. 1 und 2 gelten nicht für im Ausland zur Ausübung des ärztlichen Berufes Berechtigte, die sich nur vorübergehend und nicht zum Zweck der Ausübung des ärztlichen Berufes im Inland aufhalten.
-(6) Die Berufsbezeichnung „Primararzt” oder „Primarius” dürfen nur Fachärzte unter der Voraussetzung führen, daß sie in Krankenanstalten dauernd mit der ärztlichen Leitung einer Krankenabteilung, die mindestens 15 systemisierte Betten aufweist, betraut sind, und ihnen mindestens ein Arzt unterstellt ist. Zur Führung der genannten Berufsbezeichnung sind auch die mit der dauernden Leitung eines im Rahmen einer Krankenanstalt geführten Instituts oder eines selbständigen Ambulatoriums betrauten Fachärzte und Zahnärzte berechtigt, denen mindestens zwei zur selbständigen Berufsausübung berechtigte, hauptberuflich tätige Ärzte unterstellt sind.
-(7) Fachärzte für Zahn-, Mund- und Kieferheilkunde sind berechtigt, entweder die Berufsbezeichnung “Facharzt für Zahn-, Mund- und Kieferheilkunde” oder “Zahnarzt” zu führen.
+(6) Die Berufsbezeichnung “Primararzt” oder “Primarius” dürfen nur Fachärzte unter der Voraussetzung führen, daß sie in Krankenanstalten dauernd mit der ärztlichen Leitung einer Krankenabteilung, die mindestens 15 systemisierte Betten aufweist, betraut sind, und ihnen mindestens ein Arzt unterstellt ist. Zur Führung der genannten Berufsbezeichnung sind auch die mit der dauernden Leitung eines im Rahmen einer Krankenanstalt geführten Instituts oder eines selbständigen Ambulatoriums betrauten Fachärzte berechtigt, denen mindestens zwei zur selbständigen Berufsausübung berechtigte, hauptberuflich tätige Ärzte unterstellt sind.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40049275","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 44","id":"NOR40071973","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 44. (1) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur Ausübung des ärztlichen Berufes gemäß § 5 Abs. 1 berechtigt sind oder im Geltungsbereich dieses Bundesgesetzes Dienstleistungen (§ 37) auf Grundlage eines Qualifikationsnachweises gemäß § 5 Abs. 1 erbringen, haben die Berufsbezeichnung „approbierter Arzt” zu führen.
-(2) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die im Besitz eines von der zuständigen Stelle einer Vertragspartei ausgestellten Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises über die Absolvierung einer spezifischen Ausbildung in der Allgemeinmedizin im Sinne des Artikels 30 der Richtlinie 93/16/EWG oder eines von der zuständigen Stelle einer Vertragspartei ausgestellten Nachweises gemäß Artikel 36 Abs. 4 dieser Richtlinie sind, mit dem das Recht zur Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin im Rahmen des Sozialversicherungssystems dieses Staates bescheinigt wird, haben die Berufsbezeichnung „Arzt für Allgemeinmedizin” zu führen.
-(3) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur Ausübung des ärztlichen Berufes als Facharzt gemäß § 5 Abs. 2 oder § 5a berechtigt sind oder im Bundesgebiet Dienstleistungen (§ 37) auf Grundlage eines Qualifikationsnachweises gemäß § 5 Abs. 2 oder § 5a erbringen, haben die Berufsbezeichnung “Facharzt” in Verbindung mit jener Sonderfachbezeichnung zu führen, die im Hinblick auf die absolvierte fachärztliche Ausbildung dem betreffenden Sonderfach der Heilkunde nach den in Österreich geltenden Bestimmungen über die Ärzteausbildung entspricht.
-(4) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur Ausübung des zahnärztlichen Berufes gemäß § 19 oder § 19a berechtigt sind oder im Bundesgebiet Dienstleistungen (§ 37) auf Grundlage eines Qualifikationsnachweises gemäß § 19 oder § 19a erbringen, haben die Berufsbezeichnung “Zahnarzt” zu führen.
-(5) Unbeschadet der Abs. 1 bis 4 können Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur selbständigen Ausübung des ärztlichen Berufes oder zur Erbringung von ärztlichen Dienstleistungen im Bundesgebiet berechtigt sind, die im Heimat- oder Herkunftstaat rechtmäßige Ausbildungsbezeichnung in der jeweiligen Sprache dieses Staates in Verbindung mit einem den Namen und Ort der Ausbildungsstätte, bei der die Ausbildung absolviert worden ist, bezeichnenden Zusatz führen. Ist diese Bezeichnung geeignet, die Berechtigung zur Ausübung einzelner Zweige des ärztlichen Berufes oder anderer Gesundheitsberufe vorzutäuschen, für deren Ausübung die betreffende Person eine Berechtigung nicht besitzt, so darf die Ausbildungsbezeichnung nur in einer vom Bundesminister für Arbeit, Gesundheit und Soziales mit Bescheid festgelegten Form geführt werden.
+§ 44. (1) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur Ausübung des ärztlichen Berufes gemäß § 5 Abs. 1 berechtigt sind oder im Geltungsbereich dieses Bundesgesetzes Dienstleistungen (§ 37) auf Grundlage eines Qualifikationsnachweises gemäß § 5 Abs. 1 erbringen, haben die Berufsbezeichnung „approbierter Arzt“ zu führen.
+(2) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die im Besitz eines von der zuständigen Stelle einer Vertragspartei ausgestellten Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises über die Absolvierung einer spezifischen Ausbildung in der Allgemeinmedizin im Sinne des Artikels 30 der Richtlinie 93/16/EWG oder eines von der zuständigen Stelle einer Vertragspartei ausgestellten Nachweises gemäß Artikel 36 Abs. 4 dieser Richtlinie sind, mit dem das Recht zur Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin im Rahmen des Sozialversicherungssystems dieses Staates bescheinigt wird, haben die Berufsbezeichnung „Arzt für Allgemeinmedizin“ zu führen.
+(3) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur Ausübung des ärztlichen Berufes als Facharzt gemäß § 5 Abs. 2 oder § 5a berechtigt sind oder im Bundesgebiet Dienstleistungen (§ 37) auf Grundlage eines Qualifikationsnachweises gemäß § 5 Abs. 2 oder § 5a erbringen, haben die Berufsbezeichnung „Facharzt“ in Verbindung mit jener Sonderfachbezeichnung zu führen, die im Hinblick auf die absolvierte fachärztliche Ausbildung dem betreffenden Sonderfach der Heilkunde nach den in Österreich geltenden Bestimmungen über die Ärzteausbildung entspricht.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 156/2005)
+(5) Unbeschadet der Abs. 1 bis 3 können Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die zur selbständigen Ausübung des ärztlichen Berufes oder zur Erbringung von ärztlichen Dienstleistungen im Bundesgebiet berechtigt sind, die im Heimat- oder Herkunftstaat rechtmäßige Ausbildungsbezeichnung in der jeweiligen Sprache dieses Staates in Verbindung mit einem den Namen und Ort der Ausbildungsstätte, bei der die Ausbildung absolviert worden ist, bezeichnenden Zusatz führen. Ist diese Bezeichnung geeignet, die Berechtigung zur Ausübung einzelner Zweige des ärztlichen Berufes oder anderer Gesundheitsberufe vorzutäuschen, für deren Ausübung die betreffende Person eine Berechtigung nicht besitzt, so darf die Ausbildungsbezeichnung nur in einer vom Bundesminister für Arbeit, Gesundheit und Soziales mit Bescheid festgelegten Form geführt werden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12142683","since":"1998-11-11"} -->
+<!-- {"label":"§ 45","id":"NOR40071974","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Berufssitz**
 § 45. (1) Jeder Arzt, mit Ausnahme der Ärzte gemäß den §§ 32, 33, 34 letzter Satz und 35, hat nach Maßgabe dieses Bundesgesetzes das Recht, seinen Beruf im ganzen Bundesgebiet auszuüben.
-(2) Der Arzt für Allgemeinmedizin, approbierte Arzt, Facharzt, oder Zahnarzt, der seinen Beruf als freien Beruf auszuüben beabsichtigt, hat anläßlich der Anmeldung bei der Österreichischen Ärztekammer (§ 27) frei seinen Berufssitz oder seine Berufssitze (Abs. 3) im Bundesgebiet zu bestimmen. Berufssitz ist der Ort, an dem sich die Ordinationsstätte befindet, in der und von der aus der Arzt für Allgemeinmedizin, approbierte Arzt, Facharzt oder Zahnarzt seine freiberufliche Tätigkeit ausübt.
-(3) Der Arzt für Allgemeinmedizin, approbierte Arzt, Facharzt oder Zahnarzt darf nur zwei Berufssitze im Bundesgebiet haben. Die Tätigkeit im Rahmen von ärztlichen Nacht-, Wochenend- oder Feiertagsdiensten, in einer Einrichtung der Jugendwohlfahrt oder der Mutterschafts- und Säuglingsfürsorge im Sinne des Jugendwohlfahrtsgesetzes 1989 (JWG), BGBl. Nr. 161, als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes, in einer nach den Bestimmungen des Familienberatungsförderungsgesetzes, BGBl. Nr. 80/1974, geförderten Beratungsstelle oder in vergleichbaren Einrichtungen, insbesondere in im Interesse der Volksgesundheit gelegenen Einrichtungen, wird davon nicht berührt.
+(2) Der Arzt für Allgemeinmedizin, approbierte Arzt oder Facharzt, der seinen Beruf als freien Beruf auszuüben beabsichtigt, hat anläßlich der Anmeldung bei der Österreichischen Ärztekammer (§ 27) frei seinen Berufssitz oder seine Berufssitze (Abs. 3) im Bundesgebiet zu bestimmen. Berufssitz ist der Ort, an dem sich die Ordinationsstätte befindet, in der und von der aus der Arzt für Allgemeinmedizin, approbierte Arzt oder Facharzt seine freiberufliche Tätigkeit ausübt.
+(3) Der Arzt für Allgemeinmedizin, approbierte Arzt oder Facharzt darf nur zwei Berufssitze im Bundesgebiet haben. Die Tätigkeit im Rahmen von ärztlichen Nacht-, Wochenend- oder Feiertagsdiensten, in einer Einrichtung der Jugendwohlfahrt oder der Mutterschafts- und Säuglingsfürsorge im Sinne des Jugendwohlfahrtsgesetzes 1989 (JWG), BGBl. Nr. 161, als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes, in einer nach den Bestimmungen des Familienberatungsförderungsgesetzes, BGBl. Nr. 80/1974, geförderten Beratungsstelle oder in vergleichbaren Einrichtungen, insbesondere in im Interesse der Volksgesundheit gelegenen Einrichtungen, wird davon nicht berührt.
 (4) Die freiberufliche Ausübung des ärztlichen Berufes ohne bestimmten Berufssitz (Wanderpraxis) ist verboten.
 
 ## § 46
@@ -716,7 +610,7 @@ in Abschrift zur Kenntnis zu bringen.
 § 48. Der Arzt darf die Erste Hilfe im Falle drohender Lebensgefahr nicht verweigern.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40049277","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 49","id":"NOR40071975","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Behandlung der Kranken und Betreuung der Gesunden**
 § 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen anerkannter Fortbildungsprogramme der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer oder im Rahmen anerkannter ausländischer Fortbildungsprogramme fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften und der fachspezifischen Qualitätsstandards das Wohl der Kranken und den Schutz der Gesunden zu wahren.
@@ -731,7 +625,7 @@ in Abschrift zur Kenntnis zu bringen.
 - 3. Blutabnahme aus der Vene,
 - 4. die Vornahme intramuskulärer und subkutaner Injektionen und
 - 5. Hilfeleistung bei anderen ärztlichen Tätigkeiten.
-(6) Die in Ausbildung stehenden Studenten der Zahnmedizin sind zur unselbständigen Ausübung zahnärztlicher Tätigkeiten unter Anleitung und Aufsicht der ausbildenden Ärzte berechtigt. Eine Vertretung dieser Ärzte durch Turnusärzte ist zulässig, wenn der Leiter der Abteilung, in deren Bereich die Ausbildung der Turnusärzte erfolgt, schriftlich bestätigt, daß diese über die hiefür erforderlichen zahnmedizinischen Kenntnisse und Erfahrungen verfügen.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12142688","since":"1998-11-11"} -->
@@ -773,19 +667,19 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 (3) Ordinations- und Apparategemeinschaften dürfen unbeschadet von Abs. 2 darüber hinaus auch zwischen den im Abs. 1 genannten Ärzten und einer Gruppenpraxis in der Rechtsform einer offenen Erwerbsgesellschaft begründet werden.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40022867","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 52a","id":"NOR40071976","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Gruppenpraxen**
-§ 52a. (1) Die Zusammenarbeit von Ärzten kann weiters auch als selbstständig berufsbefugte (§ 3 Abs. 1 bzw. § 17 Abs. 1) Gruppenpraxis erfolgen. Eine Gruppenpraxis kann auch mit einem Dentisten errichtet werden; in diesem Fall richtet sich die Frage der Berufsbefugnis auch nach dem Dentistengesetz, BGBl. Nr. 90/1949.
-(2) Die Berufsbefugnis einer Gruppenpraxis ergibt sich aus der Berufsbefugnis der an der Gruppenpraxis als persönlich haftende Gesellschafter beteiligten Ärzte und Dentisten. Unter den Gesellschaftern mit gleicher Fachrichtung ist die freie Arztwahl des Patienten zu gewährleisten.
+§ 52a. (1) Die Zusammenarbeit von Ärzten kann weiters auch als selbstständig berufsbefugte (§ 3 Abs. 1) Gruppenpraxis erfolgen. Eine Gruppenpraxis kann auch mit einem Angehörigen des zahnärztlichen Berufs oder Dentistenberufs errichtet werden; in diesem Fall richtet sich die Frage der Berufsberechtigung auch nach dem Zahnärztegesetz.
+(2) Die Berufsbefugnis einer Gruppenpraxis ergibt sich aus der Berufsbefugnis der an der Gruppenpraxis als persönlich haftende Gesellschafter beteiligten Ärzte, Zahnärzte und Dentisten. Unter den Gesellschaftern mit gleicher Fachrichtung ist die freie Arztwahl des Patienten zu gewährleisten.
 (3) Die Zusammenarbeit als Gruppenpraxis hat in der Rechtsform einer offenen Erwerbsgesellschaft im Sinne des § 1 Erwerbsgesellschaftengesetz (EGG), BGBl. Nr. 257/1990, zu erfolgen.
-(4) Der Gruppenpraxis dürfen nur zur selbstständigen Berufsausübung berechtigte Ärzte sowie Dentisten als persönlich haftende Gesellschafter angehören. Andere Personen dürfen der Gruppenpraxis nicht als Gesellschafter angehören und daher am Umsatz oder Gewinn nicht beteiligt sein.
+(4) Der Gruppenpraxis dürfen nur zur selbstständigen Berufsausübung berechtigte Ärzte, Zahnärzte und Dentisten als persönlich haftende Gesellschafter angehören. Andere Personen dürfen der Gruppenpraxis nicht als Gesellschafter angehören und daher am Umsatz oder Gewinn nicht beteiligt sein.
 (5) Jeder Gesellschafter ist allein zur Geschäftsführung und Vertretung befugt. Die vorübergehende Einstellung oder Untersagung der Berufsausübung bis zur Dauer von sechs Monaten hindert Ärzte nicht an der Zugehörigkeit zur Gesellschaft, wohl aber an der Vertretung und an der Geschäftsführung.
 (6) Über Fragen der Ausübung eines bestimmten Berufes (Abs. 2) entscheiden ausschließlich die entsprechend berufsbefugten Gesellschafter. Gegen den Willen jener Gesellschafter, die über die den Gegenstand einer Entscheidung überwiegend betreffende Berufsberechtigung verfügen, darf keine Entscheidung getroffen werden. Alle Gesellschafter müssen ihre Rechte in eigenem Namen und für eigene Rechnung innehaben. Die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig. Die selbstständige Ausübung des ärztlichen Berufes darf nicht an eine Weisung oder Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
-(7) Die Tätigkeit der Gesellschaft muss auf die Ausübung des ärztlichen bzw. Dentistenberufes einschließlich der erforderlichen Hilfstätigkeiten und die Verwaltung des Gesellschaftervermögens beschränkt sein.
+(7) Die Tätigkeit der Gesellschaft muss auf die Ausübung des ärztlichen, zahnärztlichen oder Dentistenberufes einschließlich der erforderlichen Hilfstätigkeiten und die Verwaltung des Gesellschaftervermögens beschränkt sein.
 (8) Eine Gruppenpraxis kann nur einen Berufssitz im Bundesgebiet haben. Jeder Sitz einer Gruppenpraxis ist auch gleichzeitig Berufssitz der an ihr beteiligten Ärzte.
 (9) In der Firma der Gruppenpraxis sind jedenfalls der Name eines Gesellschafters und die in der Gruppenpraxis vertretenen Fachrichtungen anzuführen.
-(10) Soweit in diesem Bundesgesetz auf Ärzte bzw. Ärzte für Allgemeinmedizin, approbierte Ärzte, Fachärzte, Fachärzte für Zahn-, Mund- und Kieferheilkunde bzw. Zahnärzte abgestellt wird, sind die jeweiligen Bestimmungen auf Gruppenpraxen gegebenenfalls sinngemäß anzuwenden.
+(10) Soweit in diesem Bundesgesetz auf Ärzte bzw. Ärzte für Allgemeinmedizin, approbierte Ärzte bzw. Fachärzte abgestellt wird, sind die jeweiligen Bestimmungen auf Gruppenpraxen gegebenenfalls sinngemäß anzuwenden.
 
 ## § 52b
 <!-- {"label":"§ 52b","id":"NOR40022869","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -858,7 +752,7 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 (2) Für den Fall des Bestehens einer Haftpflichtversicherung begründet die Mitwirkung des ersatzpflichtigen Versicherungsnehmers an der objektiven Sachverhaltsfeststellung keine Obliegenheitsverletzung, die zur Leistungsfreiheit des Versicherers führt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40022873","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 59","id":"NOR40071977","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 Erlöschen und Ruhen der Berechtigung zur Berufsausübung, Streichung
 aus der Ärzteliste
@@ -871,10 +765,10 @@ aus der Ärzteliste
 - 6. auf Grund eines Verzichtes auf die Berufsausübung.
 (2) Die Gründe für das Erlöschen der Berechtigung nach Abs. 1 sind auch von Amts wegen wahrzunehmen.
 (3) In den Fällen des Abs. 1 Z 1, 2 und 5 sowie im Fall der Z 4, wenn die Berufsausübung für eine Frist von mehr als drei Monaten untersagt worden ist, hat die Österreichische Ärztekammer die Streichung aus der Ärzteliste durchzuführen und mit Bescheid festzustellen, daß eine Berechtigung zur Ausübung des ärztlichen Berufes nicht besteht. In Fällen des Abs. 1 Z 3 und 6 hat die Österreichische Ärztekammer die Streichung aus der Ärzteliste durchzuführen und den Arzt von der Streichung zu verständigen. Wird der ursprünglich bestandene Mangel einer für die ärztliche Berufsausübung erforderlichen Voraussetzung nachträglich offenbar, ist mit Bescheid festzustellen, daß eine Berechtigung zur Ausübung des ärztlichen Berufes nicht bestanden hat. Gegen den Bescheid der Österreichischen Ärztekammer steht die Berufung an den Landeshauptmann offen, in dessen Bereich die ärztliche Tätigkeit ausgeübt worden ist.
-(4) Sofern Verfahren gemäß Abs. 3 die Erfordernisse des Abs. 1 Z 1 und 2 betreffen, ist bei Ärzten für Allgemeinmedizin, approbierten Ärzten, Fachärzten sowie Zahnärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören.
+(4) Sofern Verfahren gemäß Abs. 3 die Erfordernisse des Abs. 1 Z 1 und 2 betreffen, ist bei Ärzten für Allgemeinmedizin, approbierten Ärzten sowie Fachärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören.
 (5) Wer die Berechtigung zur Ausübung des ärztlichen Berufes nicht mehr besitzt, kann, sobald er die Erfordernisse gemäß den §§ 4 oder 5 oder 18 oder 19 neuerlich nachzuweisen in der Lage ist, die Wiederaufnahme der Berufsausübung unter Einhaltung des § 29 anmelden.
 (6) Das Erlöschen der Berechtigung zur Ausübung des ärztlichen Berufes hat auch das Erlöschen der Bewilligung zur Haltung einer ärztlichen Hausapotheke zur Folge.
-(7) In den Fällen des Abs. 1 Z 3 bis 6 bleibt der Arzt zur Ausübung der Medizin bzw. Zahnmedizin bezüglich seiner eigenen Person und seines Ehegatten oder Lebensgefährten, der Familienmitglieder in auf- und absteigender Linie samt ihren Ehegatten oder Lebensgefährten sowie der sonstigen Familienmitglieder samt deren Ehegatten oder Lebensgefährten, sofern sie im gemeinsamen Haushalt leben, befugt.
+(7) In den Fällen des Abs. 1 Z 3 bis 6 bleibt der Arzt zur Ausübung der Medizin bezüglich seiner eigenen Person und seines Ehegatten oder Lebensgefährten, der Familienmitglieder in auf- und absteigender Linie samt ihren Ehegatten oder Lebensgefährten sowie der sonstigen Familienmitglieder samt deren Ehegatten oder Lebensgefährten, sofern sie im gemeinsamen Haushalt leben, befugt.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12142698","since":"1998-11-11"} -->
@@ -911,24 +805,22 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Ebenso sind d
 § 63. Wer die Berechtigung zur Ausübung des ärztlichen Berufes infolge Erlöschens dieser Berechtigung (§ 59) oder durch Untersagung der Berufsausübung (§§ 61, 62 oder 138) verloren hat, ist verpflichtet, eine gemäß § 37 Abs. 5 ausgestellte Bescheinigung sowie den Ärzteausweis (§ 27 Abs. 7) der Österreichischen Ärztekammer unverzüglich abzuliefern. Die Verpflichtung zur Ablieferung des Ausweises trifft weiters Personen, bei denen der ursprünglich bestandene Mangel der Erfordernisse zur ärztlichen Berufsausübung nachträglich hervorgekommen ist und die daher aus der Ärzteliste gestrichen worden sind (§ 59 Abs. 3). Wird die Bescheinigung oder der Ausweis nicht abgeliefert, so hat die nach dem letzten Berufssitz, Dienstort oder Wohnsitz (§ 47) zuständige Bezirksverwaltungsbehörde auf Antrag der Österreichischen Ärztekammer den Ärzteausweis zwangsweise einzuziehen und dieser zu übersenden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12142702","since":"1998-11-11"} -->
+<!-- {"label":"§ 64","id":"NOR40073125","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **2. Hauptstück**
 **Kammerordnung**
 **1. Abschnitt**
-**Begriffsbestimmung**
-§ 64. (1) Soweit im Abs. 2 oder in einzelnen Vorschriften nicht anderes bestimmt ist, bezieht sich in diesem Hauptstück die allgemeine Bezeichnung „Arzt” („ärztlich”) auf alle Ärzte, unabhängig davon, ob sie über eine Berufsberechtigung als „Arzt für Allgemeinmedizin”, „approbierter Arzt”, „Facharzt”, „Zahnarzt” oder „Turnusarzt” verfügen.
-(2) Im Zusammenhang mit der Kurienorganisation der Ärztekammern in den Bundesländern und der Österreichischen Ärztekammer gelten als „Ärzte” die im § 1 Z 1 und als „Zahnärzte” die im § 71 Abs. 5 genannten Ärzte.
+(Anm.: § 64 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12142703","since":"1998-11-11"} -->
+<!-- {"label":"§ 65","id":"NOR40071979","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **2. Abschnitt**
 **Ärztekammern in den Bundesländern**
 **Einrichtung der Ärztekammern**
 § 65. (1) Zur Vertretung des Ärztestandes ist für den räumlichen Bereich eines jeden Bundeslandes eine Ärztekammer eingerichtet. Diese Ärztekammern führen die Bezeichnung „Ärztekammer für ...“ mit einem auf das jeweilige Bundesland hinweisenden Zusatz.
 (2) Die Ärztekammern in den Bundesländern sind Körperschaften öffentlichen Rechtes.
-(3) Den Kurienversammlungen (§ 84) kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten (§ 84 Abs. 3 bis 5) in eigenem Namen wahrzunehmen. Die Kurienversammlungen sind berechtigt, in diesen Angelegenheiten die Bezeichnung „Ärztekammer für“ in Verbindung mit einem auf das jeweilige Bundesland hinweisenden sowie einen die jeweilige Kurienversammlung bezeichnenden Zusatz zu führen.
+(3) Den Kurienversammlungen (§ 84) kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten (§ 84 Abs. 3 und 4) in eigenem Namen wahrzunehmen. Die Kurienversammlungen sind berechtigt, in diesen Angelegenheiten die Bezeichnung „Ärztekammer für“ in Verbindung mit einem auf das jeweilige Bundesland hinweisenden sowie einen die jeweilige Kurienversammlung bezeichnenden Zusatz zu führen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40061490","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
@@ -966,15 +858,15 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Ebenso sind d
 (3) Gesetzes- oder Verordnungsentwürfe, die Interessen berühren, deren Vertretung den Ärztekammern zukommt, sind den Ärztekammern unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40061491","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40071980","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Kammerangehörige**
 § 68. (1) Einer Ärztekammer gehört als ordentlicher Kammerangehöriger jeder Arzt an, der
-- 1. in die von der Österreichischen Ärztekammer geführte Ärzteliste gemäß den §§ 4, 5 oder 5a oder §§ 18, 19 oder 19a eingetragen worden ist und
+- 1. in die von der Österreichischen Ärztekammer geführte Ärzteliste gemäß den §§ 4, 5 oder 5a eingetragen worden ist und
 - 2. seinen Beruf im Bereich dieser Ärztekammer ausübt und
 - 3. keine Alters- oder ständige Invaliditätsversorgung aus dem Wohlfahrtsfonds bezieht.
 Bezieher einer Alters- oder ständigen Invaliditätsversorgung aus dem Wohlfahrtsfonds sind ordentliche Kammerangehörige, wenn sie auf Grund regelmäßiger ärztlicher Tätigkeit fortlaufend Beiträge zum Wohlfahrtsfonds und die Kammerumlage entrichten.
-(2) Ordentliche Angehörige einer Ärztekammer sind ferner Ärzte, die gemäß §§ 21, 34, 35 Abs. 3 in Verbindung mit Abs. 8 oder 211 in die Ärzteliste eingetragen worden sind und ihren Beruf im Bereich dieser Ärztekammer ausüben.
+(2) Ordentliche Angehörige einer Ärztekammer sind ferner Ärzte, die gemäß §§ 34 oder 35 Abs. 3 in Verbindung mit Abs. 8 in die Ärzteliste eingetragen worden sind und ihren Beruf im Bereich dieser Ärztekammer ausüben.
 (3) Ärzte gemäß Abs. 1 und 2 haben sich zwecks Feststellung der Kammerzugehörigkeit innerhalb von vier Wochen nach Erhalt der Bestätigung über die Eintragung bei ihrer Ärztekammer zu melden.
 (4) Die Zugehörigkeit zu einer Ärztekammer erlischt, wenn der Arzt
 - 1. seinen Berufssitz (seine Berufssitze), seinen Dienstort (seine Dienstorte) oder, sofern es sich um einen Wohnsitzarzt handelt, seinen Wohnsitz (§ 47) in den Bereich einer anderen Ärztekammer verlegt hat oder
@@ -999,27 +891,27 @@ Eine Verlegung des Dienstortes gemäß Z 1 liegt nicht vor, wenn der Arzt auf Gr
 (5) Jeder Kammerangehörige hat Anspruch auf Ausstellung eines Ärzteausweises. Die Ausstellung der Ärzteausweise für außerordentliche Kammerangehörige obliegt der nach dem Hauptwohnsitz des Kammerangehörigen zuständigen Ärztekammer.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40049283","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 71","id":"NOR40071981","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Kurien**
-§ 71. (1) In den Ärztekammern sind eingerichtet
-- 1. die Kurie der angestellten Ärzte (Abs. 2),
-- 2. die Kurie der niedergelassenen Ärzte (Abs. 3) sowie
-- 3. die Kurie der Zahnärzte (Abs. 5).
-(2) Der Kurie der angestellten Ärzte gehören an
-- 1. Abteilungsleiter und nach dem Krankenanstalten-Arbeitszeitgesetz, BGBl. I Nr. 8/1997, oder nach sonstigen die Arbeitszeit regelnden Vorschriften vollzeitbeschäftigte Ärzte unabhängig davon, ob sie ihren ärztlichen Beruf auch freiberuflich ausüben; bei freiberuflicher Tätigkeit als Vertragsarzt einer Gebietskrankenkasse oder von zumindest drei anderen Krankenkassen jedoch nur, sofern keine Erklärung gemäß Abs. 4 erster Satz vorliegt;
-- 2. teilzeitbeschäftigte Ärzte, die ihren ärztlichen Beruf nicht auch freiberuflich ausüben.
-(3) Der Kurie der niedergelassenen Ärzte gehören an
-- 1. ausschließlich freiberuflich tätige Ärzte und persönlich haftende ärztliche Gesellschafter einer Gruppenpraxis;
-- 2. Vertragsärzte der Gebietskrankenkasse oder von zumindest drei anderen Krankenkassen unabhängig davon, ob sie ihren ärztlichen Beruf auch teilzeitbeschäftigt ausüben;
-- 3. freiberuflich tätige Ärzte ohne Kassenvertrag im Sinne der Z 2, die ihren ärzlichen Beruf auch teilzeitbeschäftigt ausüben, sofern keine Erklärung gemäß Abs. 4 zweiter Satz vorliegt.
-(4) Ein Arzt gemäß Abs. 2 Z 1 zweiter Halbsatz ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum Tag vor der Wahlausschreibung (Stichtag) eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will. Ein Arzt gemäß Abs. 3 Z 3 ist an Stelle der Kurie der niedergelassenen Ärzte der Kurie der angestellten Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum Tag vor der Wahlausschreibung (Stichtag) eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der angestellten Ärzte angehören will. Die Ärztekammer hat rechtzeitig vor der Wahlausschreibung, spätestens aber acht Wochen vorher, den Mitgliedern ihre Zuordnung zu den Kurien bekannt zu geben und sie über allfällige Möglichkeiten, durch Erklärung ihre Kurienzuordnung zu ändern, zu informieren.
-(5) Der Kurie der Zahnärzte gehören an alle
-- 1. Zahnärzte (§ 18 Abs. 3) und die persönlich haftenden zahnärztlichen Gesellschafter einer Gruppenpraxis,
-- 2. Fachärzte für Zahn-, Mund- und Kieferheilkunde (§ 18 Abs. 4) und Fachärzte dieses Sonderfaches, die persönlich haftende ärztliche Gesellschafter einer Gruppenpraxis sind, sowie
-- 3. Turnusärzte in Ausbildung zum Facharzt für Zahn-, Mund- und Kieferheilkunde (§ 18 Abs. 5).
-(6) Ein Arzt gemäß Abs. 5, der neben seiner zahnärztlichen Tätigkeit eine Tätigkeit als Arzt für Allgemeinmedizin oder approbierter Arzt, als Facharzt oder als Turnusarzt in Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt eines Sonderfaches der Heilkunde ausübt, ist an Stelle der Kurie der Zahnärzte der Kurie der angestellten Ärzte oder der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder innerhalb eines Monats vor dem Tag der Wahlausschreibung (Stichtag) eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der angestellten Ärzte oder der Kurie der niedergelassenen Ärzte angehören will. Abs. 4 letzter Satz ist anzuwenden.
-(7) Jeder Kammerangehörige darf nur einer Kurie angehören. Im Zweifel entscheidet der Vorstand der Ärztekammer über die Kurienzugehörigkeit.
+§ 71. (1) In den Ärztekammern sind eingerichtet:
+- 1. die Kurie der angestellten Ärzte (Abs. 2) sowie
+- 2. die Kurie der niedergelassenen Ärzte (Abs. 3).
+(2) Der Kurie der angestellten Ärzte gehören an:
+- 1. Ärzte, die ihren Beruf
+  - a) ausschließlich im Rahmen eines Dienstverhältnisses,
+  - b) im Rahmen eines Dienstverhältnisses und zusätzlich freiberuflich ohne Begründung eines Berufssitzes oder
+  - c) als Arzt mit Leitungsfunktion in einer Krankenanstalt im Rahmen eines Dienstverhältnisses und zusätzlich freiberuflich, sofern keine Erklärung gemäß Abs. 4 erster Satz vorliegt,
+ausüben, sowie
+- 2. Ärzte gemäß Abs. 3 Z 3, die keine Erklärung gemäß Abs. 4 zweiter Satz abgegeben haben.
+(3) Der Kurie der niedergelassenen Ärzte gehören an:
+- 1. ausschließlich freiberuflich tätige Ärzte sowohl einschließlich Gesellschafter von Gruppenpraxen als auch einschließlich Wohnsitzärzte,
+- 2. Vertragsärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, einer Gebietskrankenkasse oder von zumindest zwei anderen gesetzlichen Krankenversicherungsträgern, unabhängig davon, ob sie ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben,
+- 3. Ärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, die sonst freiberuflich mit Berufssitz tätig sind und ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben, sofern eine Erklärung gemäß Abs. 4 zweiter Satz vorliegt, sowie
+- 4. Ärzte, die eine Erklärung gemäß Abs. 4 erster Satz abgegeben haben.
+(4) Ein Arzt gemäß Abs. 2 Z 1 lit. c ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er auch Vertragsarzt eines gesetzlichen Krankenversicherungsträgers oder einer Krankenfürsorgeeinrichtung ist und sofern er bei Eintragung in die Ärzteliste oder bis zum dreißigsten Tag vor dem Tag der Wahlausschreibung (Stichtag) eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will. Ein Arzt gemäß Abs. 3 Z 3 ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum dreißigsten Tag vor dem Tag der Wahlausschreibung (Stichtag) eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will.
+(5) Überdies hat die Ärztekammer aufgrund einer Meldung gemäß § 29, die eine Änderung in der Kurienzuordnung bewirkt oder bewirken könnte, dem Arzt unverzüglich, längstens jedoch innerhalb von vier Wochen ab dem Tag des Einlangens der Meldung, seine Kurienzuordnung schriftlich bekannt zu geben und ihn auf die Möglichkeit, eine schriftliche Erklärung bei der zuständigen Ärztekammer gemäß Abs. 4 erster oder zweiter Satz zum Zweck eines Kurienwechsels zu hinterlegen, hinzuweisen.
+(6) Jeder Kammerangehörige darf nur einer Kurie angehören. Im Zweifel entscheidet der Vorstand der Ärztekammer über die Kurienzugehörigkeit.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40022879","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -1033,47 +925,48 @@ zu bilden. In Ärztekammern mit weniger als 3 000 Kammerangehörigen können ent
 (4) Nähere Vorschriften über die örtliche und fachliche Gliederung können durch Satzung erlassen werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40022880","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 73","id":"NOR40071982","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Organe der Ärztekammern**
 § 73. (1) Organe der Ärztekammern sind:
 - 1. die Vollversammlung (§§ 74 bis 80),
 - 2. der Kammervorstand (§ 81),
-- 3. der Präsident und der (die) Vizepräsident(en) (§ 83),
+- 3. der Präsident und die Vizepräsidenten (§ 83),
 - 4. die Kurienversammlungen (§ 84),
 - 5. die Kurienobmänner und ihre Stellvertreter (§ 85),
-- 6. der Präsidialausschuß (§ 86),
-- 7. der Verwaltungsausschuß des Wohlfahrtsfonds (§ 113),
-- 8. der Beschwerdeausschuß des Wohlfahrtsfonds (§ 113).
-(2) In jeder Ärztekammer sind ein bis drei Vizepräsidenten zu wählen, sofern nicht in der Satzung vorgesehen ist, dass die Kurienobmänner die Funktion der Vizepräsidenten ausüben. Die Anzahl der Vizepräsidenten ist durch die Satzung festzulegen.
+- 6. das Präsidium (§ 86),
+- 7. die Erweiterte Vollversammlung (§§ 80a und 80b),
+- 8. der Verwaltungsausschuss des Wohlfahrtsfonds (§ 113) sowie
+- 9. der Beschwerdeausschuss des Wohlfahrtsfonds (§ 113).
+(2) Vizepräsidenten sind jedenfalls die Kurienobmänner. Darüber hinaus kann die Satzung die Wahl eines zusätzlichen Vizepräsidenten vorsehen, wobei festzulegen ist, dass zum Vizepräsidenten nur wählbar ist, wer nicht derselben Kurie zugeordnet ist, der der Präsident angehört.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40022882","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 74","id":"NOR40071983","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Vollversammlung**
 § 74. (1) Die Vollversammlung besteht aus mindestens zwölf und höchstens 100 Kammerräten. Die Vollversammlung legt bei Beschluß über die Anordnung der Wahl die Zahl der Kammerräte und deren Verteilung auf die Kurienversammlungen unter Berücksichtigung auf die Zahl der der Kammer angehörenden Kurienangehörigen zueinander fest.
-(2) Die Kammerräte werden durch allgemeine und gleiche Wahl nach den Grundsätzen des Verhältniswahlrechtes für die Dauer von vier Jahren berufen. Das Wahlrecht ist durch geheime und persönliche Abgabe der Stimme oder durch Übermittlung des Stimmzettels auszuüben. Die Funktionsperiode der Vollversammlung endet mit der Konstituierung der neu gewählten Vollversammlung.
+(2) Die Kammerräte werden durch allgemeine und gleiche Wahl nach den Grundsätzen des Verhältniswahlrechtes für die Dauer von fünf Jahren berufen. Das Wahlrecht ist durch geheime und persönliche Abgabe der Stimme oder durch Übermittlung des Stimmzettels auszuüben. Die Funktionsperiode der Vollversammlung endet mit der Konstituierung der neu gewählten Vollversammlung.
 (3) Kammerräten darf in pflichtgemäßer Ausübung ihres Mandates kein Nachteil erwachsen. Die Dienstgeber von in unselbständiger Stellung tätigen Kammerangehörigen haben diesen die erforderliche Freizeit zur Ausübung ihres Mandates zu gewähren.
 (4) Vom Kammervorstand bestellte Referenten sind den Kammerräten gleichzuhalten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12142713","since":"1998-11-11"} -->
+<!-- {"label":"§ 75","id":"NOR40071984","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Durchführung der Wahlen in die Vollversammlung**
-§ 75. (1) Die Vollversammlung der Ärztekammer hat vor Ablauf der vierjährigen Funktionsperiode (§ 74 Abs. 2) oder mit dem Beschluß auf Auflösung der Vollversammlung die Wahl der Vollversammlung anzuordnen.
+§ 75. (1) Die Vollversammlung der Ärztekammer hat vor Ablauf der fünfjährigen Funktionsperiode (§ 74 Abs. 2) oder mit dem Beschluß auf Auflösung der Vollversammlung die Wahl der Vollversammlung anzuordnen.
 (2) In Ärztekammern, in denen gemäß § 72 Abs. 1 Sektionen eingerichtet sind, ist für jede Sektion ein Wahlkörper zu bilden. Sind in einer Ärztekammer keine Sektionen eingerichtet (§ 72 Abs. 1 zweiter Satz), so ist für die Kurie der angestellten Ärzte und für die Kurie der niedergelassenen Ärzte je ein Wahlkörper zu bilden.
 (3) Wahlvorschläge sind schriftlich einzubringen. Sie dürfen nicht mehr als die doppelte Anzahl Namen von Wahlwerbern enthalten, als Kammerräte für den betreffenden Wahlkörper wählbar sind. Der Wahlvorschlag muß, sofern eine wahlwerbende Gruppe in sämtlichen Wahlkörpern kandidiert, von mindestens halb so vielen Wahlberechtigten unterschrieben sein, als Kammerräte in die Vollversammlung zu wählen sind; sofern eine wahlwerbende Gruppe nur in einzelnen Wahlkörpern kandidiert, muß der Wahlvorschlag von mindestens so vielen Wahlberechtigten unterschrieben sein, als Kammerräte in den betreffenden Wahlkörper zu wählen sind.
 (4) Die Stimmabgabe erfolgt mittels eines amtlichen Stimmzettels in einem amtlichen Wahlkuvert. Der amtliche Stimmzettel und das amtliche Wahlkuvert sind von der Ärztekammer aufzulegen. Für jeden Wahlkörper ist ein amtlicher Stimmzettel aufzulegen, der die Bezeichnung der wahlwerbenden Gruppen zu enthalten hat. Wird bei der Stimmabgabe ein anderer Stimmzettel als der amtlich aufgelegte verwendet, so ist diese Stimme ungültig. Die Stimme ist auch dann ungültig, wenn aus der Kennzeichnung des amtlichen Stimmzettels der Wille des Wählers nicht eindeutig erkennbar ist.
 (5) Die Gültigkeit der Wahl kann innerhalb von zwei Wochen nach Kundmachung des Wahlergebnisses von jeder wahlwerbenden Gruppe bei der Landesregierung angefochten werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12142714","since":"1998-11-11"} -->
+<!-- {"label":"§ 76","id":"NOR40071985","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Wahlordnung**
-§ 76. Der Bundesminister für Arbeit, Gesundheit und Soziales hat nach Anhörung der Österreichischen Ärztekammer eine Wahlordnung zu erlassen. Diese hat Näheres zu regeln über
+§ 76. Der Bundesminister für Arbeit, Gesundheit und Soziales hat nach Anhörung der Österreichischen Ärztekammer eine Wahlordnung zu erlassen. Diese hat insbesondere Näheres zu regeln über:
 - 1. das Wahlverfahren für die Wahlen in die Vollversammlung, insbesondere über die Ausschreibung der Wahlen, die Erfassung und Verzeichnung der Wahlberechtigten, die Wahlbehörden, den amtlichen Stimmzettel, das amtliche Wahlkuvert, das Abstimmungs- und Ermittlungsverfahren, die Einberufung der gewählten Kammerräte,
 - 2. die Wahl des Präsidenten durch die Vollversammlung,
-- 3. die Wahl des oder der Vizepräsidenten durch die Vollversammlung, sofern nicht die Kurienobmänner die Funktion der Vizepräsidenten ausüben (§ 73 Abs. 2),
+- 3. die Wahl des Vizepräsidenten gemäß § 73 Abs. 2,
 - 4. die Wahl der weiteren Kammerräte im Kammervorstand (§ 81 Abs. 1),
 - 5. die Wahl der Kurienobmänner und deren Stellvertreter durch die Kurienversammlung,
 - 6. allenfalls erforderliche Nachwahlen und Nachbesetzungen (§§ 83 Abs. 10, 125 Abs. 12, 127 Abs. 3).
@@ -1093,149 +986,183 @@ zu bilden. In Ärztekammern mit weniger als 3 000 Kammerangehörigen können ent
 (2) Die Vollversammlung ist vom Präsidenten mindestens zweimal jährlich, jeweils im ersten und zweiten Halbjahr, einzuberufen. Außerordentliche Vollversammlungen sind einzuberufen, wenn dies von mindestens einem Drittel der Kammerräte oder von sämtlichen Kammerräten einer Kurienversammlung schriftlich unter Bekanntgabe des Grundes verlangt wird. Außerordentliche Vollversammlungen sind innerhalb von drei Wochen, nachdem der Antrag bei der Ärztekammer eingelangt ist, abzuhalten. Der Präsident ist berechtigt, von sich aus jederzeit eine außerordentliche Vollversammlung einzuberufen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12142717","since":"1998-11-11"} -->
+<!-- {"label":"§ 79","id":"NOR40071986","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 79. (1) In der Eröffnungssitzung wählt die Vollversammlung mit absoluter Mehrheit der abgegebenen gültigen Stimmen aus ihrer Mitte den Präsidenten. Die Wahl des Vizepräsidenten hat in gleicher Weise zu erfolgen, sofern nur ein Vizepräsident zu wählen ist und nicht auf Grund der Satzung die Kurienobmänner zu Vizepräsidenten bestellt werden. Wird bei der ersten Wahl des Präsidenten oder des Vizepräsidenten keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
-(2) Hat die Vollversammlung mehr als nur einen Vizepräsidenten zu wählen, so sind diese in einem Wahlgang nach den Grundsätzen des Verhältniswahlrechtes zu wählen.
-(3) Die Verhandlungen der Vollversammlung sind in der Regel für Kammerangehörige öffentlich. Ausnahmen können im Einzelfall von der Vollversammlung beschlossen werden.
-(4) Die Tagesordnung bestimmt der Präsident. Sie ist den Kammerräten vor jeder ordentlichen Vollversammlung, spätestens zwei Wochen vor Sitzungsbeginn, schriftlich mit der Einladung zur Teilnahme bekanntzugeben. Angelegenheiten, die durch Beschluß der Vollversammlung als dringlich erklärt wurden, können ohne vorherige Bekanntmachung in Verhandlung gezogen werden.
-(5) Die Vollversammlung ist beschlußfähig, wenn mindestens die Hälfte der Kammerräte anwesend ist. Ihre Beschlüsse werden, soweit Abs. 6 nicht anderes bestimmt, mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefaßt, wobei über jeden Antrag gesondert abzustimmen ist. Der jeweilige Vorsitzende stimmt mit. Bei gleichgeteilten Stimmen, ausgenommen bei geheimer Abstimmung, gilt jene Meinung als angenommen, für die der Vorsitzende gestimmt hat. Stimmenthaltungen, leere und ungültige Stimmzettel sind bei der Ermittlung des Abstimmungsergebnisses nicht zu berücksichtigen.
-(6) Der Zweidrittelmehrheit der abgegebenen gültigen Stimmen bei Anwesenheit von mindestens der Hälfte der Kammerräte bedürfen der Beschluß auf Auflösung der Vollversammlung, der Beschluß, mit dem dem Präsidenten oder dem (den) Vizepräsidenten das Vertrauen entzogen wird (§ 83 Abs. 10) sowie die Beschlußfassung über eine von einer Kurienversammlung an die Vollversammlung herangetragene Angelegenheit.
-(7) In dringenden Fällen, insbesondere bei Gefahr im Verzug, können die Geschäfte der Vollversammlung vom Präsidialausschuß (§ 86) besorgt werden.
-(8) Über alle Beratungen ist ein Protokoll aufzunehmen, das vom Vorsitzenden zu zeichnen ist. Das Protokoll ist in der nächstfolgenden Sitzung durch Beschluß zu verifizieren.
+§ 79. (1) In der Eröffnungssitzung wählt die Vollversammlung aus ihrer Mitte den Präsidenten. Als Präsident gilt gewählt, wer
+- 1. die absolute Mehrheit der abgegebenen gültigen Stimmen der Mitglieder der Vollversammlung und
+- 2. zugleich die Zustimmung von zumindest einem Viertel der Mitglieder jeder Kurienversammlung erhält. Maßgeblich sind die abgegebenen gültigen Stimmen.
+Erhält im ersten Wahlgang keiner der Kandidaten die notwendigen Stimmenmehrheiten, so ist die Wahl so oft zu wiederholen, bis ein Kandidat die notwendigen Stimmenmehrheiten erreicht hat.
+(2) Sieht die Satzung die Wahl eines zusätzlichen Vizepräsidenten gemäß § 73 Abs. 2 vor, ist dieser durch die Vollversammlung aus dem Kreis der Kammerräte jener Kurienversammlung zu wählen, der der Präsident nicht angehört. Als Vizepräsident gilt gewählt, wer
+- 1. die absolute Mehrheit der abgegebenen gültigen Stimmen der Mitglieder der Vollversammlung und
+- 2. zugleich die Zustimmung von zumindest einem Viertel der Mitglieder jeder Kurienversammlung erhält. Maßgeblich sind die abgegebenen gültigen Stimmen.
+Erhält im ersten Wahlgang keiner der Kandidaten die notwendigen Stimmenmehrheiten, so ist die Wahl so oft zu wiederholen, bis ein Kandidat die notwendigen Stimmenmehrheiten erreicht hat.
+(3) Die Verhandlungen der Vollversammlung sind für Kammerangehörige öffentlich. Ausnahmen können im Einzelfall von der Vollversammlung beschlossen werden.
+(4) Die Tagesordnung bestimmt der Präsident. Sie ist den Kammerräten vor jeder ordentlichen Vollversammlung, spätestens zwei Wochen vor Sitzungsbeginn, schriftlich mit der Einladung zur Teilnahme bekannt zu geben. Angelegenheiten gemäß § 80, ausgenommen Anträge auf Auflösung der Vollversammlung, die durch Beschluss der Vollversammlung als dringlich erklärt wurden, können ohne vorherige Bekanntmachung in Verhandlung gezogen werden.
+(5) Die Vollversammlung ist beschlussfähig, wenn mindestens die Hälfte der Kammerräte anwesend ist. Ihre Beschlüsse werden, soweit Abs. 6 nicht anderes bestimmt, mit absoluter Mehrheit der abgegeben gültigen Stimmen gefasst, wobei über jeden Antrag gesondert abzustimmen ist. Der jeweilige Vorsitzende stimmt mit. Bei gleichgeteilten Stimmen, ausgenommen bei geheimer Abstimmung, gilt jene Meinung als angenommen, für die der Vorsitzende gestimmt hat. Stimmenthaltungen, leere und ungültige Stimmzettel sind bei der Ermittlung des Abstimmungsergebnisses nicht zu berücksichtigen.
+(6) Der Beschluss auf Auflösung der Vollversammlung bedarf der Zweidrittelmehrheit der abgegeben gültigen Stimmen bei Anwesenheit von zumindest der Hälfte der Kammerräte. Dieser Antrag muss von zumindest einem Viertel der Mitglieder der Vollversammlung eingebracht werden.
+(7) Über alle Beratungen ist ein Protokoll aufzunehmen, das vom Vorsitzenden zu zeichnen ist. Das Protokoll ist in der nächstfolgenden Sitzung durch Beschluss zu verifizieren.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40022899","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 80","id":"NOR40071987","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Aufgaben der Vollversammlung**
 § 80. Der Vollversammlung obliegt
-- 1. die Anordnung der Wahlen in die Vollversammlung und die Festsetzung der Zahl der Kammerräte,
-- 2. die Wahl des Präsidenten und des oder der Vizepräsidenten, sofern nicht auf Grund der Satzung die Funktion der Vizepräsidenten von den Kurienobmännern ausgeübt wird (§ 73 Abs. 2),
+- 1. die Anordnung der Wahl in die Vollversammlung und die Festsetzung der Zahl der Kammerräte,
+- 2. die Wahl des Präsidenten und eines zusätzlichen Vizepräsidenten, sofern ein solcher in der Satzung vorgesehen ist (§ 73 Abs. 2),
 - 3. die Festsetzung der Zahl der weiteren Vorstandsmitglieder (§ 81 Abs. 1),
-- 4. die Wahl des Verwaltungsausschusses, des Beschwerdeausschusses und des Überprüfungsausschusses des Wohlfahrtsfonds,
-- 5. die Beschlußfassung über den Jahresvoranschlag und den Rechnungsabschluß,
+- 4. die Wahl der übrigen ärztlichen Mitglieder des Verwaltungsausschusses (§ 113 Abs. 2 Z 2) und des Beschwerdeausschusses (§ 113 Abs. 5 vorletzter Satz) sowie der beiden ärztlichen Rechnungsprüfer des Überprüfungsausschusses des Wohlfahrtsfonds (§ 114 Abs. 1 Z 2),
+- 5. die Beschlussfassung über den Jahresvoranschlag und den Rechnungsabschluss,
 - 6. die Erlassung einer Umlagenordnung,
-- 7. die Erlassung einer Wohlfahrtsfondsbeitragsordnung sowie einer Satzung des Wohlfahrtsfonds,
-- 8. die Erlassung einer Diäten- und Reisegebührenordnung (Tag- und Nächtigungsgelder, Fahrtkostenersatz) einschließlich Gebühren (insbesondere feste Aufwandsentschädigungen, Sitzungsgelder, Bearbeitungsgebühren) für Funktionäre, Referenten und sonstige Beauftragte der Ärztekammern mit Ausnahme jener Referenten, die von den Kurienversammlungen bestellt werden,
-- 9. die Erlassung der Satzung,
-- 10. die Erlassung der Geschäftsordnung,
-- 11. die Erlassung der Dienstordnung für das Personal der Ärztekammer,
-- 12. die Beschlussfassung in allen Angelegenheiten, die in die Zuständigkeit des Vorstandes gemäß § 81 Abs. 4 fallen und deren Entscheidung sich die Vollversammlung vorbehalten hat oder die der Kammervorstand der Vollversammlung auf Grund ihrer besonderen Wichtigkeit vorlegt.
+- 7. die Erlassung einer Diäten- und Reisegebührenordnung (Tag- und Nächtigungsgelder, Fahrtkostenersatz) einschließlich Gebühren (insbesondere feste Aufwandsentschädigungen, Sitzungsgelder, Bearbeitungsgebühren) für Funktionäre, Referenten und sonstige Beauftragte der Ärztekammern mit Ausnahme jener Referenten, die von den Kurienversammlungen bestellt werden,
+- 8. die Erlassung der Satzung,
+- 9. die Erlassung der Geschäftsordnung sowie
+- 10. die Erlassung der Dienstordnung für das Personal der Ärztekammer.
+
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR40071988","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+**Erweiterte Vollversammlung**
+§ 80a. (1) Die Erweiterte Vollversammlung besteht aus
+- 1. den Mitgliedern der Vollversammlung und
+- 2. den von der jeweiligen Landeszahnärztekammer aus dem Kreis der Mitglieder des jeweiligen Landesausschusses entsandten Mitgliedern, deren Anzahl sich aus dem Verhältnis der Anzahl der Kammerangehörigen der Ärztekammer gegenüber der Anzahl der der jeweiligen Landeszahnärztekammer zugeordneten Kammermitglieder der Österreichischen Zahnärztekammer, ausgenommen der Angehörigen des Dentistenberufs, ergibt. Näheres ist in der Wahlordnung zu bestimmen.
+(2) Für die Erweiterte Vollversammlung sind die Bestimmungen dieses Bundesgesetzes über die Vollversammlung anzuwenden.
+
+## § 80b
+<!-- {"label":"§ 80b","id":"NOR40071989","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+Aufgaben der Erweiterten Vollversammlung
+§ 80b. Der Erweiterten Vollversammlung obliegt
+- 1. die Erlassung einer Satzung des Wohlfahrtsfonds, deren Beschlussfassung und deren Änderung der Zweidrittelmehrheit bei Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder bedarf,
+- 2. die Erlassung einer Wohlfahrtsfondsbeitragsordnung,
+- 3. die Festlegung der Anzahl der weiteren Mitglieder des Verwaltungsausschusses und die Wahl des Vorsitzenden des Beschwerdeausschusses sowie
+- 4. die Beschlussfassung über den Jahresvoranschlag und den Rechnungsabschluss des Wohlfahrtsfonds.
+
+## § 80c
+<!-- {"label":"§ 80c","id":"NOR40071990","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+**Wohlerworbene Rechte und Vertrauensschutz**
+§ 80c. Änderungen der Satzung des Wohlfahrtsfonds sowie der Wohlfahrtsfondsbeitragsordnung sind unter Berücksichtigung wohlerworbener Rechte und unter Wahrung des Vertrauensschutzes vorzunehmen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40022900","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 81","id":"NOR40071991","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-**Kammervorstand**
-§ 81. (1) Der Kammervorstand wird aus dem Präsidenten, dem oder den Vizepräsidenten, den Kurienobmännern und ihren Stellvertretern, dem Vorsitzenden des Verwaltungsausschusses des Wohlfahrtsfonds sowie weiteren Kammerräten gebildet. Der Vorsitzende des Verwaltungsausschusses des Wohlfahrtsfonds gehört erst ab seiner Wahl im Verwaltungsausschuss dem Vorstand an. Die von der Vollversammlung vor jeder Wahl festzulegende Zahl der weiteren Kammerräte hat mindestens fünf und höchstens 25 zu betragen. Die Zahl der auf die einzelnen Kurien entfallenden weiteren Kammerräte wird von der Vollversammlung nach dem zahlenmäßigen Verhältnis festgelegt, in dem die Kurien in der Vollversammlung vertreten sind. Aus dem Kreis der weiteren Kammerräte sind der Finanzreferent sowie sein Stellvertreter zu bestellen.
-(2) Die Funktionsperiode des Kammervorstandes endet mit der Konstituierung des neu bestellten Vorstandes, der jedenfalls binnen acht Wochen nach der konstituierenden Vollversammlung zu tagen hat.
-(3) Der Kammervorstand wird vom Präsidenten, im Falle seiner Verhinderung vom geschäftsführenden Vizepräsidenten, mindestens einmal im Vierteljahr einberufen. Der Kammervorstand ist binnen zwei Wochen einzuberufen, wenn mindestens ein Viertel der Vorstandsmitglieder oder sämtliche von einer Kurienversammlung entsandten Vorstandsmitglieder unter Bekanntgabe des Grundes beim Präsidenten schriftlich die Einberufung verlangen; in einem solchen Fall ist die Sitzung vom Präsidenten längstens innerhalb von drei Wochen nach Einlangen des Antrages abzuhalten.
-(4) Der Kammervorstand ist zur Wahrung der gemeinsamen Belange der Ärzteschaft berufen. Ihm obliegt insbesondere
-- 1. die Durchführung der der Ärztekammer gemäß § 66 dieses Bundesgesetzes oder nach anderen Vorschriften übertragenen Aufgaben, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind,
-- 2. die Verwaltung des Vermögens der Ärztekammer mit Ausnahme des Vermögens des Wohlfahrtsfonds sowie des aus den Kurienumlagen (§ 91 Abs. 2) gebildeten Vermögens,
-- 3. die Bestellung des Finanzreferenten, des stellvertretenden Finanzreferenten sowie allfälliger weiterer Referenten für bestimmte Aufgaben.
-(5) Den Vorsitz bei den Beratungen des Kammervorstandes führt der Präsident. Der Kammervorstand ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist. Er fasst seine Beschlüsse, sofern im Abs. 6 nicht anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen gültigen Stimmen, wobei über jeden Antrag gesondert abzustimmen ist. Jedes Mitglied hat eine Stimme. Der Präsident stimmt mit. Bei gleichgeteilten Stimmen, ausgenommen bei geheimer Abstimmung, gilt jener Antrag zum Beschluss erhoben, dem der Präsident beigetreten ist. Stimmenthaltungen werden bei Ermittlung der für die Annahme eines Antrages erforderlichen Mehrheit nicht mitgezählt. Als Stimmenthaltung gilt auch die Abgabe eines leeren Stimmzettels.
-(6) Die Beschlußfassung über eine von einer Kurienversammlung an den Vorstand herangetragene Angelegenheit bedarf der Zweidrittelmehrheit der abgegebenen gültigen Stimmen.
-(7) In dringenden Fällen, insbesondere bei Gefahr im Verzug, können die Geschäfte des Vorstandes vom Präsidialausschuß (§ 86) besorgt werden.
-(8) Scheidet ein Vorstandsmitglied aus dem Kreis der weiteren Kammerräte (§ 81 Abs. 1) aus, so hat die Gruppe, aus der das scheidende Vorstandsmitglied stammt, unverzüglich die Nominierung seines Nachfolgers vorzunehmen. Mit der Nominierung vor dem Kammervorstand gilt das betreffende Vorstandsmitglied als gewählt.
-(9) Auf die Protokollführung bei den Sitzungen des Kammervorstandes ist § 79 Abs. 8 sinngemäß anzuwenden.
+§ 81. (1) Der Kammervorstand besteht aus
+- 1. dem Präsidenten,
+- 2. den Vizepräsidenten,
+- 3. den Stellvertretern des Kurienobmannes der Kurienversammlung der angestellten Ärzte,
+- 4. den Stellvertretern des Kurienobmannes der Kurienversammlung der niedergelassenen Ärzte sowie
+- 5. weiteren, jeweils von der Kurienversammlung der angestellten Ärzte und der Kurienversammlung der niedergelassenen Ärzte nach den Grundsätzen des Verhältniswahlrechts gewählten, Mitgliedern.
+Die von der Vollversammlung vor jeder Wahl festzulegende gerade Anzahl der zu wählenden Vorstandsmitglieder gemäß Z 5 hat mindestens vier und höchstens 26 zu betragen und ist den Kurien zu gleichen Anteilen zuzuteilen.
+(2) Der Vorsitzende des Verwaltungsausschusses nimmt an den Sitzungen des Kammervorstandes ohne Stimmrecht teil. Ist der Vorsitzende ein Zahnarzt, so hat sein Stellvertreter an den Sitzungen teilzunehmen. Ist auch dieser ein Zahnarzt, so hat der Verwaltungsausschuss aus seiner Mitte aus dem Kreis der Ärzte einen Vertreter für den Vorstand mit absoluter Mehrheit zu wählen.
+(3) Der Kammervorstand wählt weiters in seiner Eröffnungssitzung aus seiner Mitte den Finanzreferenten und dessen Stellvertreter in getrennten Wahlgängen. Als Finanzreferent nicht wählbar sind der Präsident und die Kurienobmänner.
+(4) Die Funktionsperiode des Kammervorstandes endet mit der Konstituierung des neu bestellten Kammervorstandes.
+(5) Der Kammervorstand wird vom Präsidenten, im Falle seiner Verhinderung vom geschäftsführenden Vizepräsidenten, mindestens einmal im Vierteljahr einberufen. Der Kammervorstand ist binnen zwei Wochen einzuberufen, wenn mindestens ein Viertel der Vorstandsmitglieder unter Bekanntgabe des Grundes beim Präsidenten schriftlich die Einberufung verlangen; in einem solchen Fall ist die Sitzung vom Präsidenten längstens innerhalb von drei Wochen nach Einlangen des Antrages abzuhalten.
+(6) Dem Kammervorstand obliegt die Durchführung aller der Ärztekammer gemäß § 66 dieses Bundesgesetzes oder nach anderen Vorschriften übertragenen Aufgaben, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind.
+Dazu gehören auch:
+- 1. die Wahrnehmung der Interessen der Ärzteschaft im Zusammenhang mit Vereinbarungen gemäß Artikel 15a B-VG, die das Gesundheitswesen, im Speziellen die Organisation und Finanzierung, betreffen, insbesondere mit der Vereinbarung gemäß Artikel 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 73/2005, sowie
+- 2. die Erstattung von koordinierenden Empfehlungen gemäß § 83 Abs. 5.
+Der Kammervorstand kann einer Kurienversammlung einzelne Angelegenheiten mit einer Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen zur Entscheidung zuweisen.
+(7) Den Vorsitz bei den Beratungen des Kammervorstandes führt der Präsident. Der Kammervorstand ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist. Er fasst seine Beschlüsse, sofern nicht anderes bestimmt ist, mit absoluter Mehrheit der abgegeben gültigen Stimmen, wobei über jeden Antrag gesondert abzustimmen ist. Jedes Mitglied hat eine Stimme. Der Präsident stimmt mit. Bei gleichgeteilten Stimmen, ausgenommen bei geheimer Abstimmung, gilt jener Antrag zum Beschluss erhoben, dem der Präsident beigetreten ist. Stimmenthaltungen werden bei Ermittlung der für die Annahme eines Antrages erforderlichen Mehrheit nicht mitgezählt. Als Stimmenthaltung gilt auch die Abgabe eines leeren Stimmzettels.
+(8) In dringenden Fällen, insbesondere bei Gefahr in Verzug, können die Geschäfte des Kammervorstandes vom Präsidium besorgt werden.
+(9) Scheidet ein Vorstandsmitglied aus dem Kreis der weiteren Kammerräte (Abs. 1 Z 5) aus, so hat die Gruppe, aus der das scheidende Vorstandsmitglied stammt, unverzüglich die Nominierung seines Nachfolgers vorzunehmen. Mit der Nominierung vor dem Kammervorstand gilt das betreffende Vorstandsmitglied als gewählt.
+(10) Auf die Protokollführung bei den Sitzungen des Kammervorstandes ist § 79 Abs. 7 sinngemäß anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40049284","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 82","id":"NOR40071992","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Ausschüsse**
 § 82. (1) Der Vorstand und die Kurienversammlungen können beratende Ausschüsse für bestimmte Angelegenheiten einrichten.
-(2) Für alle mit der Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt, in einem Additivfach oder zum Arbeitsmediziner gemäß § 38 zusammenhängenden Fragen ist vom Vorstand jedenfalls eine Ausbildungskommission einzurichten. Mitglieder der Ausbildungskommission können nur ordentliche Kammermitglieder sein.
+(2) Für alle mit der Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt, in einem Additivfach oder zum Arbeitsmediziner gemäß § 38 zusammenhängenden Fragen ist vom Kammervorstand jedenfalls eine Ausbildungskommission einzurichten. Mitglieder der Ausbildungskommission können nur ordentliche Kammermitglieder sein. Durch Beschluss des Kammervorstandes sind auch
+- 1. die Anzahl der Mitglieder und
+- 2. die Verteilung der Mitglieder auf die Kurie der angestellten Ärzte und der Kurie der niedergelassenen Ärzte
+festzulegen, wobei jedenfalls der Vorsitzende und zumindest die Hälfte der Anzahl der Mitglieder der Kurie der angestellten Ärzte anzugehören haben und möglichst gleich viele Turnusärzte wie zur selbstständigen Berufsausübung berechtigte Ärzte zu wählen sind. Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimmen. In Angelegenheiten der §§ 12 und 12a ist das Einvernehmen mit den von der Kurienversammlung der niedergelassenen Ärzte entsendeten Mitgliedern herzustellen.
 (3) Mitgliedern der Ausbildungskommission gemäß Abs. 2 obliegt die Überprüfung der Qualität der Ausbildung von Ärzten in anerkannten Ausbildungsstätten und der Ausbildung zum Arbeitsmediziner gemäß § 38 in anerkannten Ausbildungslehrgängen an Ort und Stelle (Visitation). Zum Zweck der Visitation haben die zur Ausbildung von Ärzten und Arbeitsmedizinern gemäß § 38 berechtigten Einrichtungen und Personen Mitgliedern der Ausbildungskommissionen Zutritt zu gestatten, in alle Unterlagen, die die Ausbildung der Ärzte betreffen, Einsicht zu gewähren und alle erforderlichen Auskünfte zu erteilen.
 (4) Die Visitation ist nach einheitlichen Grundsätzen durchzuführen, die von der Österreichischen Ärztekammer festzusetzen sind.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40022902","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 83","id":"NOR40071993","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Präsident und Vizepräsidenten**
-§ 83. (1) Der Präsident vertritt die Ärztekammer nach außen. Er hat die Einheit des Standes zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Kurienversammlungen (§ 84), die Durchführung der Beschlüsse der Organe der Kammer, soweit sie nicht dem Kammervorstand vorbehalten sind. Der Präsident leitet die Geschäfte und fertigt alle Geschäftsstücke. Jede Ausfertigung eines Geschäftsstückes der Kammer, das eine finanzielle Angelegenheit der Kammer betrifft, ist vom Finanzreferenten unter Beisetzung der Funktionsbezeichnung „Finanzreferent” mitzuzeichnen. Überdies obliegt dem Präsidenten der Abschluß von Kollektivverträgen (§ 66 Abs. 2 Z 11) gemeinsam mit der Kurienversammlung der niedergelassenen Ärzte bzw. der Kurie der Zahnärzte.
-(2) Geschäftsstücke der Kurienversammlungen sind vom Präsidenten gegenzuzeichnen. Der Präsident kann die Gegenzeichnung nur ablehnen, wenn der dem Geschäftsstück zugrunde liegende Beschluß die Kompetenz der Kurienversammlung überschreitet, rechtswidrig zustandegekommen ist oder binnen zwei Wochen nach Vorlage zur Unterschrift des Präsidenten das Verfahren nach Abs. 3 oder 4 eingeleitet wird.
-(3) Bei ausschließlich für die Kurie wirksamen, grundsätzlichen und autonomen Beschlüssen einer Kurienversammlung, mit Ausnahme von Beschlüssen, die arbeits- oder dienstrechtliche Angelegenheiten betreffen, kann der Präsident den Beschluß durch Veto mit der Wirkung aussetzen, daß die Angelegenheit nochmals in der Kurienversammlung zu beraten ist. Beharrt die Kurienversammlung auf ihrem Beschluß, so hat sie auf Verlangen des Präsidenten eine Abstimmung unter den Mitgliedern der Kurie mit der Wirkung durchzuführen, daß der beeinspruchte Beschluß vor Zustimmung durch die Kurienmitglieder nicht wirksam werden kann. Die Zustimmung gilt als erteilt, wenn der Beschluß die einfache Mehrheit aller in der betreffenden Kurie abgegebenen gültigen Stimmen erzielt.
-(4) Der Präsident kann bei Beschlüssen einer Kurienversammlung, die die Interessen einer anderen Kurie wesentlich berühren, den Beschluß durch Veto aussetzen und die Angelegenheit dem Präsidialausschuß (§ 86) zur endgültigen Entscheidung vorlegen. Dies gilt nicht für Beschlüsse, die arbeits- oder dienstrechtliche Angelegenheiten betreffen.
-(5) Dem Präsidenten sind alle Kurienversammlungsbeschlüsse binnen vier Wochen ab Beschlußfassung vorzulegen. Der Präsident kann von seinem Recht gemäß Abs. 3 oder Abs. 4 innerhalb zweier Wochen ab Vorlage bei sonstigem Verlust Gebrauch machen.
-(6) Ist zweifelhaft, ob eine Angelegenheit in die Kompetenz des Vorstandes oder einer Kurienversammlung bzw. welcher Kurienversammlung fällt, so entscheidet der Präsident hierüber.
-(7) Der Präsident schließt und löst die Dienstverträge mit den Kammerangestellten nach Maßgabe der Beschlußfassung des Präsidialausschusses.
-(8) Der Präsident beruft die Sitzungen der Vollversammlung, des Vorstandes und des Präsidialausschusses ein und führt bei diesen Sitzungen den Vorsitz.
-(9) Der Präsident wird im Falle seiner Verhinderung vom Vizepräsidenten vertreten. Wurden bei einer Ärztekammer zwei oder drei Vizepräsidenten gewählt, so erfolgt die Vertretung in der durch die Wahl festgelegten Reihenfolge mit der Bezeichnung „geschäftsführender Vizepräsident”. Sieht die Satzung vor, dass die Kurienobmänner die Funktion der Vizepräsidenten ausüben (§ 73 Abs. 2), so hat die Satzung auch die Reihenfolge der Vertretung zu bestimmen. Im Falle der Verhinderung des Präsidenten und sämtlicher Vizepräsidenten geht das Recht der Vertretung des Präsidenten auf den an Lebensjahren ältesten Kammerrat über.
-(10) Entzieht die Vollversammlung dem Präsidenten das Vertrauen, so hat der Vizepräsident die Geschäfte weiterzuführen. Wird auch dem oder allen Vizepräsidenten das Vertrauen entzogen, so hat der an Lebensjahren älteste Kammerrat die Geschäfte weiterzuführen. Näheres über den Vertrauensentzug sowie über die Nachwahlen oder Nachbesetzungen ist in der Wahlordnung zu regeln.
-(11) Der Präsident kann an allen Sitzungen der Kurienversammlungen teilnehmen. Er kann Anträge stellen, hat jedoch, sofern er nicht Mitglied der Kurienversammlung ist, kein Stimmrecht. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Kurienversammlungen setzen.
+§ 83. (1) Der Präsident vertritt die Ärztekammer nach außen. Er hat die Einheit des Standes zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Kurienversammlungen (§ 84) die Durchführung der Beschlüsse der Organe der Kammer. Der Präsident leitet die Geschäfte und fertigt alle Geschäftsstücke. Jede Ausfertigung eines Geschäftsstückes der Kammer, das eine finanzielle Angelegenheit der Kammer betrifft, ist vom Finanzreferenten unter Beisetzung der Funktionsbezeichnung „Finanzreferent“ mitzuzeichnen.
+(2) Geschäftsstücke der Kurienversammlungen sind vom Präsidenten gegenzuzeichnen. Der Präsident kann die Gegenzeichnung nur ablehnen, wenn der dem Geschäftsstück zu Grunde liegende Beschluss
+- 1. die Kompetenz der Kurienversammlung überschreitet,
+- 2. rechtswidrig zustande gekommen ist oder
+- 3. binnen zwei Wochen nach Vorlage zur Unterschrift des Präsidenten das Verfahren gemäß Abs. 3 eingeleitet wird.
+(3) Der Präsident kann bei Beschlüssen einer Kurienversammlung, die die Interessen der anderen Kurie wesentlich berühren, den Beschluss durch Veto aussetzen und die Angelegenheit dem Kammervorstand zur endgültigen Entscheidung vorlegen. Dies gilt nicht für Beschlüsse, die arbeits- oder dienstrechtliche Angelegenheiten betreffen.
+(4) Dem Präsidenten sind alle Beschlüsse der Kurienorgane sowie deren Protokolle binnen vier Wochen ab Beschlussfassung vorzulegen. Der Präsident kann von seinem Recht gemäß Abs. 3 innerhalb zweier Wochen ab Vorlage bei sonstigem Verlust Gebrauch machen.
+(5) Ist zweifelhaft, ob eine Angelegenheit in die Kompetenz des Kammervorstandes oder einer Kurienversammlung bzw. welcher Kurienversammlung fällt, so entscheidet der Präsident hierüber. Kurienangelegenheiten, die die Interessen der anderen Kurie wesentlich berühren, kann der Präsident vor Beschlussfassung in der Kurienversammlung dem Vorstand zur Erstattung einer koordinierenden Empfehlung vorlegen.
+(6) Der Präsident schließt und löst die Dienstverträge mit den Kammerangestellten nach Maßgabe der Beschlussfassung des Präsidiums.
+(7) Der Präsident beruft die Sitzungen der Vollversammlung, des Kammervorstandes und des Präsidiums ein und führt bei diesen Sitzungen den Vorsitz.
+(8) Der Präsident wird im Falle seiner Verhinderung von den Vizepräsidenten in der in der Satzung festgelegten Reihenfolge vertreten. Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Recht der Vertretung des Präsidenten auf das an Lebensjahren älteste Vorstandsmitglied über.
+(9) Die Vollversammlung kann dem Präsidenten und einem von ihr gewählten Vizepräsidenten das Vertrauen entziehen. Hiezu bedarf es bei Anwesenheit zumindest der Hälfte der Mitglieder der Vollversammlung eines Beschlusses mit Zweidrittelmehrheit und zugleich der Zustimmung von zumindest einem Viertel der Mitglieder jeder Kurienversammlung. Maßgeblich sind die abgegebenen gültigen Stimmen.
+(10) Entzieht die Vollversammlung dem Präsidenten das Vertrauen, so hat die Satzung die Reihenfolge festzulegen, in der die Vizepräsidenten die Geschäfte weiter zu führen haben. Wird nicht nur dem Präsidenten sondern auch allen Vizepräsidenten das Vertrauen entzogen, so hat das an Lebensjahren älteste Vorstandsmitglied die Geschäfte weiter zu führen. Näheres über den Vertrauensentzug sowie über die Nachwahlen oder Nachbesetzungen ist in der Wahlordnung zu regeln.
+(11) Der Präsident kann an allen Sitzungen der Kurienversammlungen teilnehmen. Er kann Anträge stellen, hat jedoch nur Stimmrecht in der Kurienversammlung, der er angehört. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Kurienversammlungen setzen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40049285","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 84","id":"NOR40071994","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Kurienversammlungen**
-§ 84. (1) Die von den Mitgliedern einer Kurie gewählten Kammerräte bilden die Kurienversammlung. Diese wird erstmals vom Präsidenten einberufen.
-(2) Die Kurienversammlung wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen den Kurienobmann und seinen Stellvertreter. Wird bei der ersten Wahl des Kurienobmannes oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. In der Kurienversammlung der angestellten Ärzte ist im Falle der Wahl eines ausschließlich den ärztlichen Beruf selbstständig ausübenden Arztes zum Kurienobmann der Stellvertreter aus dem Kreis der Turnusärzte zu wählen und umgekehrt. In der Kurienversammlung der niedergelassenen Ärzte ist im Falle der Wahl eines Arztes für Allgemeinmedizin zum Kurienobmann der Stellvertreter aus dem Kreis der Fachärzte zu wählen und umgekehrt. Der Präsident darf nicht Kurienobmann oder Kurienobmannstellvertreter sein. Die Kurienversammlung wählt weiters nach den Grundsätzen des Verhältniswahlrechtes für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte die auf die Kurie entfallenden weiteren Kammerräte des Vorstandes (§ 81 Abs. 1). Beschlüsse auf Vorlage einer Kurienangelegenheit bei der Vollversammlung oder beim Vorstand der Ärztekammer sowie Beschlüsse, mit denen dem Kurienobmann oder seinem Stellvertreter das Vertrauen entzogen wird (§ 85 Abs. 3), bedürfen der Zweidrittelmehrheit der abgegebenen gültigen Stimmen. Im Übrigen gilt hinsichtlich der Beschlussfassung in der Kurienversammlung § 79 Abs. 5 sinngemäß. In dringenden Fällen können Beschlüsse der Kurienversammlung auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder der Kurienversammlung anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mindestens der Hälfte der Kammerräte bei der Ärztekammer eingelangt ist. Solche Beschlüsse werden mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst.
-(3) Der Kurienversammlung der angestellten Ärzte obliegt die Wahrnehmung und Förderung der gemeinsamen beruflichen, wirtschaftlichen und sozialen Interessen der angestellten Ärzte, wobei Verhandlungs- und Abschlußbefugnisse der jeweiligen freiwilligen Berufsvereinigung der Arbeitnehmer sowie der Organe der Arbeitnehmerschaft (§ 40 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974) und der Personalvertretungen unberührt bleiben. Dazu zählen insbesondere
-- 1. die Begutachtung einschlägiger Gesetzes- und Verordnungsentwürfe,
-- 2. die Beratung der angestellten Ärzte in arbeits-, dienst- und sozialrechtlichen Belangen,
-- 3. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Ärztekammer,
-- 4. die Festsetzung einer Kurienumlage zur Bestreitung der kurienspezifischen Maßnahmen (§ 91 Abs. 2),
-- 5. die Bestellung von Referenten für bestimmte Kurienaufgaben,
-- 6. Mitwirkung an Maßnahmen zur Qualitätssicherung.
-(4) Der Kurienversammlung der niedergelassenen Ärzte obliegt die Wahrnehmung und Förderung der gemeinsamen beruflichen, wirtschaftlichen und sozialen Interessen der niedergelassenen Ärzte, insbesondere
-- 1. die Vertretung der Arbeitgeberinteressen der kurienangehörigen Ärzte, insbesondere der Abschluß von Kollektivverträgen gemeinsam mit dem Präsidenten (§ 66 Abs. 2 Z 11),
-- 2. der Abschluß und die Lösung von Gesamtverträgen mit den Trägern der Sozialversicherung und Krankenfürsorge einschließlich Vereinbarungen über die Zahl und Verteilung der Vertragsärzte,
-- 2a. der Abschluss und die Lösung von Gesamtverträgen mit den Trägern der Sozialversicherung und Krankenfürsorge für hausapothekenführende Ärzte,
-- 3. der Abschluß und die Lösung von Vereinbarungen über die Honorierung vorübergehender ärztlicher Leistungen in Krankenanstalten,
-- 4. die Erlassung von Honorarrichtlinien für privatärztliche Leistungen,
-- 5. die Erlassung von Richtlinien betreffend Maßnahmen zur Qualitätssicherung ärztlicher Versorgung durch niedergelassene Ärzte, sofern keine durch die Österreichische Ärztekammer erlassenen bundeseinheitlichen Richtlinien bestehen,
-- 6. die Schaffung von Einrichtungen zur Schulung des ärztlichen Hilfspersonals,
-- 7. die Einrichtung eines ärztlichen Notdienstes,
-- 8. die Begutachtung einschlägiger Gesetzes- und Verordnungsentwürfe,
-- 9. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Ärztekammer,
-- 10. die Bestellung von Referenten für bestimmte Kurienaufgaben,
-- 11. die Festsetzung einer Kurienumlage zur Bestreitung der kurienspezifischen Maßnahmen (§ 91 Abs. 2).
-(5) Der Kurienversammlung der Zahnärzte obliegt die Wahrnehmung und Förderung der gemeinsamen beruflichen, wirtschaftlichen und sozialen Interessen der Zahnärzte, wobei in den Belangen der angestellten Zahnärzte die Verhandlungs- und Abschlußbefugnisse der jeweiligen freiwilligen Berufsvereinigung der Arbeitnehmer sowie der Organe der Arbeitnehmerschaft (§ 40 Arbeitsverfassungsgesetz) und der Personalvertretungen unberührt bleiben. Dazu zählen insbesondere
-- 1. die Vertretung der Arbeitgeberinteressen der kurienangehörigen Zahnärzte, insbesondere der Abschluß von Kollektivverträgen gemeinsam mit dem Präsidenten (§ 66 Abs. 2 Z 11),
-- 2. der Abschluß und die Lösung von Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorge, soweit sich diese auf die Festsetzung der Zahl und die örtliche Verteilung sowie die Auswahl der Vertragszahnärzte und den Abschluß oder die Lösung von Einzelverträgen beziehen,
-- 3. die zustimmende oder ablehnende Stellungnahme zu beabsichtigten Vertragsabschlüssen der Österreichischen Ärztekammer mit den Trägern der Sozialversicherung und Krankenfürsorge,
-- 4. der Abschluß und die Lösung von Vereinbarungen über die Honorierung vorübergehender zahnärztlicher Leistungen in Krankenanstalten,
-- 5. die Erlassung von Honorarrichtlinien für privatzahnärztliche Leistungen, sofern keine durch die Österreichische Ärztekammer erlassenen bundeseinheitlichen Honorarrichtlinien bestehen,
-- 6. die Erlassung von Richtlinien betreffend Maßnahmen zur Qualitätssicherung zahnärztlicher Versorgung durch niedergelassene Zahnärzte, sofern keine durch die Österreichische Ärztekammer erlassenen bundeseinheitlichen Richtlinien bestehen,
-- 7. die Begutachtung einschlägiger Gesetzes- und Verordnungsentwürfe,
-- 8. die Beratung der angestellten Zahnärzte in arbeits-, dienst- und sozialrechtlichen Belangen,
-- 9. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Ärztekammer,
-- 10. die Einrichtung eines zahnärztlichen Notdienstes,
-- 11. die fachspezifische Fortbildung der Kurienmitglieder,
-- 12. die Schaffung von Einrichtungen zur Schulung des zahnärztlichen Hilfspersonals,
-- 13. die Bestellung von Referenten für bestimmte Kurienaufgaben,
-- 14. die Festsetzung einer Kurienumlage zur Bestreitung der kurienspezifischen Maßnahmen (§ 91 Abs. 2).
+§ 84. (1) Die von den Mitgliedern einer Kurie gewählten Kammerräte bilden die Kurienversammlung. Diese wird erstmals in der Funktionsperiode vom bisherigen Präsidenten einberufen.
+(2) Die Kurienversammlung wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen den Kurienobmann und zwei Stellvertreter. Wird bei der ersten Wahl des Kurienobmannes oder seiner Stellvertreter keine absolute Mehrheit der abgegebenen gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. In der Kurienversammlung der angestellten Ärzte ist im Fall der Wahl eines den ärztlichen Beruf ausschließlich selbständig ausübenden Arztes zum Kurienobmann der erste Stellvertreter aus dem Kreis der Turnusärzte zu wählen und umgekehrt. Sofern nicht bereits der Kurienobmann oder der erste Stellvertreter ein Arzt mit Leitungsfunktion in einer Krankenanstalt ist, ist jedenfalls ein solcher Arzt, sofern ein solcher zur Verfügung steht, zum zweiten Stellvertreter zu wählen. Steht nur ein einziger Arzt mit Leitungsfunktion in einer Krankenanstalt hiefür zur Verfügung, so gilt dieser als zweiter Stellvertreter gewählt, sofern er auf diese Funktion nicht verzichtet. In der Kurienversammlung der niedergelassenen Ärzte ist im Falle der Wahl eines Arztes für Allgemeinmedizin zum Kurienobmann der erste Stellvertreter aus dem Kreis der Fachärzte zu wählen und umgekehrt. Der Präsident darf nicht Kurienobmann oder Kurienobmannstellvertreter sein. Die Kurienversammlung wählt weiters nach den Grundsätzen des Verhältniswahlrechtes für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte die auf die Kurie entfallenden weiteren Kammerräte des Kammervorstandes (§ 81 Abs. 1 Z 5). Beschlüsse, mit denen dem Kurienobmann oder einem seiner Stellvertreter das Vertrauen entzogen wird (§ 85 Abs. 3), bedürfen der Zweidrittelmehrheit der abgegebenen gültigen Stimmen. Im Übrigen gilt hinsichtlich der Beschlussfassung in der Kurienversammlung § 79 Abs. 5 sinngemäß. In dringenden Fällen können Beschlüsse der Kurienversammlung auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder der Kurienversammlung anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mindestens der Hälfte der Kammerräte bei der Ärztekammer eingelangt ist. Solche Beschlüsse werden mit absoluter Mehrheit der abgegebenen gültigen Stimmen gefasst.
+(3) Der Kurienversammlung der angestellten Ärzte obliegen ausschließlich folgende Angelegenheiten, wobei Verhandlungs- und Abschlussbefugnisse der jeweiligen freiwilligen Berufsvereinigung der Arbeitnehmer (§ 4 Abs. 2 Arbeitsverfassungsgesetz – ArbVG, BGBl. Nr. 22/1974) sowie der Organe der Arbeitnehmerschaft (§ 40 ArbVG) und der Personalvertretungen unberührt bleiben:
+- 1. die Wahrnehmung und Förderung der beruflichen, wirtschaftlichen und sozialen Interessen der angestellten Ärzte, insbesondere der Abschluss und die Lösung von Vereinbarungen, die Entgelte (im Speziellen Gehälter und Zulagen) der angestellten Ärzte betreffen,
+- 2. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Ärztekammer, insbesondere Stellungnahmen zu Anträgen gemäß den §§ 32 und 35,
+- 3. die Begutachtung von Gesetzesentwürfen, die ausschließlich angestellte Ärzte betreffen,
+- 4. die Beratung der angestellten Ärzte in arbeits-, dienst- und sozialrechtlichen Belangen,
+- 5. die Festsetzung einer Kurienumlage zur Bestreitung kurienspezifischer Angelegenheiten (§ 91 Abs. 2),
+- 6. die Bestellung von Referenten für bestimmte Kurienaufgaben sowie
+- 7. die Entscheidung in gemäß § 81 Abs. 6 übertragenen Angelegenheiten.“
+(4) Der Kurienversammlung der niedergelassenen Ärzte obliegen mit dem Ziel der Wahrnehmung und Förderung der beruflichen, wirtschaftlichen und sozialen Interessen der niedergelassenen Ärzte ausschließlich folgende Angelegenheiten:
+- 1. die Vertretung der Arbeitgeberinteressen der kurienangehörigen Ärzte durch den Abschluss von Kollektivverträgen (§ 66 Abs. 2 Z 11),
+- 2. der Abschluss und die Lösung von Gesamtverträgen und sonstigen Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorgeanstalten einschließlich Vereinbarungen über die Zahl und Verteilung der Vertragsärzte (nicht aber Vereinbarungen über die Auswahl von Bewerbern um Kassenstellen),
+- 3. die Wahrnehmung von Angelegenheiten der hausapothekenführenden Ärzte, insbesondere der Abschluss und die Lösung von Gesamtverträgen und sonstigen Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorgeeinrichtungen,
+- 4. der Abschluss und die Lösung von Vereinbarungen über die Honorierung vorübergehender ärztlicher Leistungen in Krankenanstalten,
+- 5. die Erlassung von Honorarrichtlinien für privatärztliche Leistungen,
+- 6. die Durchführung von Ausbildungen und Schulungen des ärztlichen Hilfspersonals,
+- 7. die Einrichtung eines ärztlichen Not- und Bereitschaftsdienstes,
+- 8. die Wahrnehmung von Angelegenheiten der Wahlärzte,
+- 9. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Ärztekammer, insbesondere Stellungnahmen zu Anträgen gemäß § 33,
+- 10. die Wahrnehmung von Angelegenheiten der Distrikts-, Gemeinde-, Kreis- und Sprengelärzte,
+- 11. die Begutachtung von Gesetzesentwürfen, die ausschließlich niedergelassene Ärzte betreffen,
+- 12. die Festsetzung einer Kurienumlage zur Bestreitung kurienspezifischer Angelegenheiten (§ 91 Abs. 2),
+- 13. die Bestellung von Referenten für bestimmte Kurienaufgaben sowie
+- 14. die Entscheidung in gemäß § 81 Abs. 6 übertragenen Angelegenheiten.
 
 ## § 84a
-<!-- {"label":"§ 84a","id":"NOR40022904","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 84a","id":"NOR40071995","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Kurienausschuss**
-§ 84a. (1) Für jede Kurie kann durch Beschluss der Kurienversammlung ein Kurienausschuss eingerichtet werden. Mitglieder sind der Kurienobmann, sein Stellvertreter und ein weiteres Mitglied der Kurienversammlung, das von dieser mit absoluter Mehrheit der abgegebenen gültigen Stimmen gewählt wird. Der Präsident ist dem Kurienausschuss beizuziehen.
+§ 84a. (1) Für jede Kurie kann durch Beschluss der Kurienversammlung ein Kurienausschuss eingerichtet werden, dem jedenfalls der Kurienobmann und seine Stellvertreter anzugehören haben. Die Kurienversammlung hat gleichzeitig zu beschließen, aus wie vielen sonstigen Mitgliedern der Kurienausschuss besteht. Näheres über die Wahl dieser Mitglieder hat die Satzung zu bestimmen. Der Präsident ist unter Bekanntgabe des Anlassfalles und der Tagesordnung zur Sitzung des Kurienausschusses einzuladen.
 (2) Dem Kurienausschuss obliegt die Entscheidung in dringenden Angelegenheiten der Kurienversammlung. Die gefassten Beschlüsse sind in der nächsten Sitzung der Kurienversammlung zu berichten.
-(3) Hinsichtlich der Beschlussfassung im Kurienausschuss ist § 79 Abs. 5 sinngemäß mit der Maßgabe anzuwenden, dass der Präsident kein Stimmrecht hat, allerdings im Kurienausschuss seine Rechte nach § 83 - abweichend von § 83 Abs. 5 - unverzüglich wahrnimmt.
+(3) Hinsichtlich der Beschlussfassung im Kurienausschuss ist § 79 Abs. 5 sinngemäß mit der Maßgabe anzuwenden, dass der Präsident kein Stimmrecht hat, allerdings im Kurienausschuss seine Rechte nach § 83 abweichend von § 83 Abs. 5 unverzüglich wahrnimmt.
+
+## § 84b
+<!-- {"label":"§ 84b","id":"NOR40071996","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+**Niederlassungsausschuss**
+§ 84b. Als beratendes Organ des Kammervorstandes in Fragen der Auswahl der Vertragsärzte und Vertragsgruppenpraxen hat die Satzung der Ärztekammer die Einrichtung eines Niederlassungsausschusses vorzusehen, wobei
+- 1. dieser paritätisch mit Mitgliedern der Kurie der niedergelassenen Ärzte und der Kurie der angestellten Ärzte zu besetzen ist und
+- 2. die Anzahl der Mitglieder vom Kammervorstand festzulegen ist.
+Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimmen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40022905","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 85","id":"NOR40071997","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Kurienobmann und Stellvertreter**
-§ 85. (1) Dem Kurienobmann obliegt die Durchführung der Beschlüsse der Kurienversammlung und die Leitung der Geschäfte der Kurie. Er beruft mindestens zweimal im Jahr die Kurienversammlung ein, setzt die Tagesordnung fest und führt den Vorsitz. Der Kurienobmann wird im Fall seiner Verhinderung durch den Stellvertreter vertreten. Ist auch dieser verhindert, tritt für die Dauer der Verhinderung das an Jahren älteste Mitglied der Kurienversammlung in die Obmannfunktion ein.
+§ 85. (1) Dem Kurienobmann obliegt die Durchführung der Beschlüsse der Kurienversammlung und die Leitung der Geschäfte der Kurie. Er beruft zumindest viermal im Jahr die Kurienversammlung ein, setzt die Tagesordnung fest und führt den Vorsitz. Der Kurienobmann wird im Fall seiner Verhinderung durch seine Stellvertreter in der in § 84 Abs. 2 festgelegten Reihenfolge vertreten. Sind auch diese verhindert, tritt für die Dauer der Verhinderung das an Jahren älteste Mitglied der Kurienversammlung in die Obmannfunktion ein.
 (2) Geschäftsstücke der Kurienversammlungen sind vom betreffenden Kurienobmann oder seinem Stellvertreter und, soweit finanzielle Angelegenheiten betroffen sind, von einem weiteren dazu bestellten Mitglied der Kurienversammlung zu fertigen sowie in jedem Fall vom Präsidenten gegenzuzeichnen (§ 83 Abs. 2).
-(3) Entzieht die Kurie dem Kurienobmann das Vertrauen, so hat sein Stellvertreter die Geschäfte weiterzuführen. Der Stellvertreter ist verpflichtet, binnen zwei Wochen eine außerordentliche Tagung der Kurie zur Neuwahl des Kurienobmannes einzuberufen. Diese muss binnen zwei Wochen abgehalten werden. Wird auch dem Stellvertreter das Vertrauen entzogen, so tritt an die Stelle des Kurienobmannes das an Lebensjahren älteste Mitglied der Kurie. Näheres über den Vertrauensentzug sowie über Nachwahlen und Nachbesetzungen ist in der Wahlordnung zu regeln.
+(3) Entzieht die Kurie dem Kurienobmann das Vertrauen, so hat sein Stellvertreter die Geschäfte weiterzuführen. Der Stellvertreter ist verpflichtet, binnen zwei Wochen eine außerordentliche Tagung der Kurie zur Neuwahl des Kurienobmannes einzuberufen. Diese muss binnen zwei Wochen abgehalten werden. Wird beiden Stellvertretern das Vertrauen entzogen, so tritt an die Stelle des Kurienobmannes das an Lebensjahren älteste Mitglied der Kurie. Näheres über den Vertrauensentzug sowie über Nachwahlen und Nachbesetzungen ist in der Wahlordnung zu regeln.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40022909","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 86","id":"NOR40071998","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-**Präsidialausschuß**
-§ 86. (1) Der Präsidialausschuß besteht aus dem Präsidenten, dem oder den Vizepräsidenten, den Kurienobmännern und dem Finanzreferenten. Er wird vom Präsidenten einberufen und geleitet.
-(2) Dem Präsidialausschuß obliegt
-- 1. die Entscheidung in dringenden Angelegenheiten der Vollversammlung oder des Vorstandes,
-- 2. die Koordinierung im Falle eines Präsidentenvetos gemäß § 83 Abs. 4,
-- 3. die Koordinierung von Kurienangelegenheiten, sofern diese die Interessen von mehr als einer Kurie wesentlich berühren,
-- 4. die Beschlußfassung in Personalangelegenheiten.
-(3) Jedes Mitglied des Präsidialausschusses hat das Recht, in Angelegenheiten, die die Interessen einer anderen Kurie berühren könnten, den Präsidialausschuß zu befassen (Abs. 2 Z 3).
-(4) Der Präsident hat binnen kürzestmöglicher Zeit, im Falle eines Vetos gemäß § 83 Abs. 4 oder einer Befassung gemäß Abs. 3 längstens innerhalb von vier Wochen, den Präsidialausschuß einzuberufen. Der Präsident hat darauf hinzuwirken, daß ein gemeinsamer Standpunkt der betroffenen Kurienversammlungen erreicht wird.
-(5) Der Präsidialausschuß entscheidet über den Abschluß und die Lösung von Dienstverträgen und ist für alle dienstrechtlichen Angelegenheiten und Besoldungsangelegenheiten des Personals zuständig.
-(6) Hinsichtlich der Beschlussfassung im Präsidialausschuss ist § 79 Abs. 5 sinngemäß anzuwenden. Beschlüsse des Präsidialausschusses sind dem Vorstand in seiner nächsten Sitzung zur Kenntnis zu bringen.
+**Präsidium**
+§ 86. (1) Das Präsidium besteht aus dem Präsidenten, den Vizepräsidenten und dem Finanzreferenten. Es wird vom Präsidenten einberufen und geleitet.
+(2) Dem Präsidium obliegt
+- 1. die Entscheidung in dringenden Angelegenheiten des Kammervorstandes sowie
+- 2. die Beschlussfassung in Personalangelegenheiten.
+(3) Das Präsidium entscheidet über den Abschluss und die Lösung von Dienstverträgen und ist für alle dienstrechtlichen Angelegenheiten und Besoldungsangelegenheiten des Personals zuständig.
+(4) Hinsichtlich der Beschlussfassung im Präsidium ist § 79 Abs. 5 sinngemäß anzuwenden. Beschlüsse des Präsidiums sind dem Vorstand in seiner nächsten Sitzung zur Kenntnis zu bringen. Ein von der Vollversammlung gewählter Vizepräsident hat nur dann ein Stimmrecht, wenn der Präsident an der Sitzung nicht teilnimmt.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12142725","since":"1998-11-11"} -->
@@ -1276,37 +1203,30 @@ vorzulegen. Zur administrativen Vorbereitung und Durchführung der Rechtsakte im
 Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstgrenzen der zulässigen Ausgaben, wobei für jeden Monat ein Zwölftel dieser Ausgabenansätze als Grundlage dient. Die zur Erfüllung von Verpflichtungen erforderlichen Ausgaben sind jedoch nach Maßgabe ihrer Fälligkeit zu leisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40061492","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 91","id":"NOR40071999","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 91. (1) Zur Bestreitung des Sachaufwandes, des Aufwandes für die Organe, des Personalaufwandes und der anderen finanziellen Erfordernisse für die Durchführung der den Ärztekammern übertragenen Aufgaben (§ 84), ausgenommen für den Wohlfahrtsfonds, sowie zur Erfüllung der gegenüber der Österreichischen Ärztekammer bestehenden Umlageverpflichtung heben die Ärztekammern von sämtlichen Kammerangehörigen die Kammerumlage ein.
 (2) Die Kurienversammlung kann zur Bestreitung der finanziellen Erfordernisse für kurienspezifische Maßnahmen eine Kurienumlage von den Kurienmitgliedern einheben.
 (3) Die Umlagen sind unter Bedachtnahme auf die wirtschaftliche Leistungsfähigkeit und unter Berücksichtigung der Art der Berufsausübung der Kammerangehörigen festzusetzen. Die Höchstgrenze der Kammerumlage beträgt 3 vH der Einnahmen aus ärztlicher Tätigkeit. Die Umlagenordnung kann einen Mindestsatz für die Kammerumlage vorsehen.
 (4) Die Umlagenordnung hat nähere Bestimmungen, insbesondere über die Festsetzung und Entrichtung der Kammerumlage und der monatlichen oder vierteljährlichen Vorauszahlungen sowie über die Einbehalte der Kammerumlage und Vorauszahlungen vom Kassenhonorar durch die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten bei Vertragsärzten, vorzusehen. Die Umlagenordnung kann vorsehen, daß Kammerangehörige, die den ärztlichen Beruf nicht ausschließlich in einem Dienstverhältnis ausüben, verpflichtet sind, alljährlich bis zu einem in der Umlagenordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung der Kammerumlage erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise über die Richtigkeit dieser Erklärung vorzulegen; wenn dieser Verpflichtung nicht rechtzeitig und vollständig entsprochen wird, erfolgt die Vorschreibung auf Grund einer Schätzung; diese ist unter Berücksichtigung aller für die Errechnung der Kammerumlage bedeutsamen Umstände vorzunehmen. Für diesen Fall kann die Umlagenordnung die Zahlung eines einmaligen Säumniszuschlages, der 10 vH der festzusetzenden Kammerumlage nicht übersteigen darf und bei dessen Festsetzung alle bedeutsamen Umstände, insbesondere die wirtschaftliche Leistungsfähigkeit des Kammerangehörigen, zu berücksichtigen sind, vorsehen.
 (5) Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten haben die Kammerumlagen, die in der jeweiligen Umlagenordnung als Eurobeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und sie längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die zuständige Ärztekammer abzuführen, sofern dies in der Umlagenordnung vorgesehen ist. Sie haben den Ärztekammern über deren Verlangen zur Überprüfung der Berechnung der Kammerumlagen im Einzelfall das arztbezogene Kassenhonorar, die arztbezogenen Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Arztes nach den jeweiligen Einzelleistungen zu übermitteln. Eine Übermittlung dieser Daten durch die Ärztekammer ist unzulässig.
-(6) Die Kammerumlagen sind bei Kammerangehörigen, die den ärztlichen Beruf ausschließlich im Dienstverhältnis ausüben, vom Dienstgeber einzubehalten und spätestens bis zum 15. Tag nach Ablauf des Kalendermonates an die zuständige Ärztekammer abzuführen. Dies gilt sinngemäß für Teilnehmer an zahnärztlichen Lehrgängen gemäß der Verordnung betreffend Regelung der Ausbildung zum Zahnarzt in der jeweils geltenden Fassung des Bundesgesetzes BGBl. Nr. 184/1986. Über Verlangen der Ärztekammer sind vom Dienstgeber die zur Feststellung der Bemessungsgrundlage der Kammerumlage erforderlichen Daten zu übermitteln. Eine Weitergabe dieser Daten durch die Ärztekammer an Dritte ist unzulässig.
+(6) Die Kammerumlagen sind bei Kammerangehörigen, die den ärztlichen Beruf ausschließlich im Dienstverhältnis ausüben, vom Dienstgeber einzubehalten und spätestens bis zum 15. Tag nach Ablauf des Kalendermonates an die zuständige Ärztekammer abzuführen. Über Verlangen der Ärztekammer sind vom Dienstgeber die zur Feststellung der Bemessungsgrundlage der Kammerumlage erforderlichen Daten zu übermitteln. Eine Weitergabe dieser Daten durch die Ärztekammer an Dritte ist unzulässig.
 (7) Erste Instanz für das Verfahren über die Kammerumlage gemäß Abs. 1 ist der Präsident. Gegen Beschlüsse des Präsidenten steht den Betroffenen das Recht der Beschwerde an den Vorstand zu.
 (8) Erste Instanz für das Verfahren über die Kurienumlage gemäß Abs. 2 ist der Kurienobmann. Gegen Beschlüsse des Kurienobmannes steht den Betroffenen das Recht der Beschwerde an die Kurienversammlung zu.
 (9) Für Verfahren gemäß Abs. 7 und 8 ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
-(10) Die mit dem Betrieb des Wohlfahrtsfonds und der wirtschaftlichen Einrichtungen verbundenen Verwaltungskosten sind aus den Mitteln dieser Einrichtungen aufzubringen.
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR40022919","since":"2001-08-11"} -->
-
-§ 92. (1) Für die finanzielle Sicherstellung der Leistungen aus dem Wohlfahrtsfonds sind unter Berücksichtigung seiner Erfordernisse, seines dauernden Bestandes und seiner Leistungsfähigkeit Wohlfahrtsfondsbeiträge einzuheben.
-(2) Neben den Beiträgen nach Abs. 1 fließen dem Wohlfahrtsfonds seine Erträgnisse, Zuwendungen aus Erbschaften, Stiftungen und anderen Fonds, Vermächtnisse sowie Schenkungen und sonstige Zweckwidmungen zu.
-(3) Die Finanzierung der Versorgungsleistungen ist nach dem Umlageverfahren, dem Kapitaldeckungsverfahren, dem Anwartschaftsdeckungsverfahren oder nach anderen anerkannten versicherungsmathematischen Verfahren auszurichten.
+(10) Die mit dem Betrieb von wirtschaftlichen Einrichtungen verbundenen Verwaltungskosten sind aus deren Mitteln aufzubringen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40022922","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 93","id":"NOR40072001","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 93. (1) Rückständige Umlagen und Wohlfahrtsfondsbeiträge nach den §§ 91 und 92 können nach dem Verwaltungsvollstreckungsgesetz 1991, BGBl. Nr. 53, eingebracht werden. Für Beitragsrückstände zum Wohlfahrtsfonds und für rückständige Kammerumlagen können die Beitragsordnung und die Umlagenordnung Verzugszinsen vorsehen. Die Verzugszinsen können bis zu 8 vH p.a. betragen.
-(2) Die Beitragsordnung und die Umlagenordnung können bestimmen, daß fällige Beiträge und Umlagen von den beanspruchten und gewährten Leistungen abgezogen werden, unabhängig davon, wem oder aus welchem Titel diese Leistung zusteht.
+§ 93. (1) Rückständige Umlagen nach § 91 können nach dem Verwaltungsvollstreckungsgesetz 1991, BGBl. Nr. 53, eingebracht werden. Für rückständige Kammerumlagen kann die Umlagenordnung Verzugszinsen vorsehen, die bis zu 8vH p.a. betragen können.
+(2) Die Umlagenordnung kann bestimmen, dass fällige Umlagen von den beanspruchten und gewährten Leistungen abgezogen werden, unabhängig davon, wem oder aus welchem Titel diese Leistung zusteht.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12142732","since":"1998-11-11"} -->
+<!-- {"label":"§ 94","id":"NOR40072002","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Schlichtungsverfahren**
-§ 94. (1) Die Kammerangehörigen sind verpflichtet, vor Einbringung einer zivilgerichtlichen Klage oder Erhebung einer Privatanklage alle sich zwischen ihnen bei Ausübung des ärztlichen Berufes oder im Rahmen ihrer Tätigkeit in der Standesvertretung ergebenden Streitigkeiten einem Schlichtungsausschuß der Ärztekammer zur Schlichtung vorzulegen. Diese Bestimmung ist auf Ärzte für Allgemeinmedizin, approbierte Ärzte, Fachärzte und Zahnärzte, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, nur insoweit anzuwenden, als sich die Streitigkeiten nicht auf das Dienstverhältnis oder die Dienststellung des Arztes beziehen.
+§ 94. (1) Die Kammerangehörigen sind verpflichtet, vor Einbringung einer zivilgerichtlichen Klage oder Erhebung einer Privatanklage alle sich zwischen ihnen bei Ausübung des ärztlichen Berufes oder im Rahmen ihrer Tätigkeit in der Standesvertretung ergebenden Streitigkeiten einem Schlichtungsausschuß der Ärztekammer zur Schlichtung vorzulegen. Diese Bestimmung ist auf Ärzte für Allgemeinmedizin, approbierte Ärzte und Fachärzte, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, nur insoweit anzuwenden, als sich die Streitigkeiten nicht auf das Dienstverhältnis oder die Dienststellung des Arztes beziehen.
 (2) Gehören die Streitteile verschiedenen Ärztekammern an, so ist die zuerst angerufene Ärztekammer zuständig.
 (3) Die Zeit, während der die Ärztekammer oder der Schlichtungsausschuß mit der Sache befaßt ist, wird in die Verjährungsfrist sowie in andere Fristen für die Geltendmachung des Anspruches bis zur Dauer von drei Monaten nicht eingerechnet.
 (4) Eine zivilgerichtliche Klage darf erst eingebracht und eine Privatanklage darf erst erhoben werden, sobald entweder die im Abs. 3 genannte Zeit verstrichen oder noch vor Ablauf dieser Zeit das Schlichtungsverfahren beendet ist.
@@ -1321,28 +1241,34 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (4) Die gemäß Abs. 1 verhängten Ordnungsstrafen fließen der Ärztekammer zu, in deren Bereich sie verhängt wurden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12142734","since":"1998-11-11"} -->
+<!-- {"label":"§ 96","id":"NOR40072003","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **3. Abschnitt**
 **Wohlfahrtsfonds**
 **Sondervermögen für Versorgungs- und Unterstützungszwecke**
-§ 96. (1) Der Wohlfahrtsfonds bildet ein zweckgebundenes Sondervermögen der Ärztekammer. Die Beschlußfassung über den Wohlfahrtsfonds obliegt der Vollversammlung.
-(2) Der Beschluß der Vollversammlung über den Erlaß der Satzung und deren Änderung bedarf der Zweidrittelmehrheit bei Anwesenheit von mindestens zwei Dritteln der Kammerräte.
+§ 96. (1) Der Wohlfahrtsfonds bildet ein zweckgebundenes Sondervermögen der Ärztekammer. Die Beschlussfassung über den Wohlfahrtsfonds obliegt der Erweiterten Vollversammlung.
+(2) Soweit in den einzelnen Vorschriften nicht anderes bestimmt ist, bezieht sich in diesem Abschnitt die Bezeichnung „Kammerangehörige“ sowohl auf Kammerangehörige der Ärztekammer als auch auf der jeweiligen Landeszahnärztekammer zugeordnete Kammermitglieder der Österreichischen Zahnärztekammer, ausgenommen der Angehörigen des Dentistenberufs.
 (3) Aus den Mitteln des Wohlfahrtsfonds sind den Kammerangehörigen nach Maßgabe der folgenden Bestimmungen Versorgungs- und Unterstützungsleistungen zu gewähren.
 (4) Können Personen, denen Leistungen aus dem Wohlfahrtsfonds zustehen, den Ersatz des Schadens, der ihnen aus dem gleichen Anlaß erwachsen ist, auf Grund anderer gesetzlicher Vorschriften, ausgenommen nach sozialversicherungsrechtlichen Vorschriften, beanspruchen, so geht der Anspruch auf die Ärztekammer insoweit über, als diese Leistungen zu erbringen hat. Ansprüche auf Schmerzengeld gehen auf die Ärztekammer nicht über.
 
+## § 96a
+<!-- {"label":"§ 96a","id":"NOR40072004","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+§ 96a. In der Satzung des Wohlfahrtsfonds und in der Wohlfahrtsfondsbeitragsordnung ist festzulegen, welche beitrags- und leistungsrelevanten Daten von Kammerangehörigen unverzüglich zu melden sind. Für den Fall, dass diese Daten trotz nachweislicher Aufforderung nach Ablauf einer angemessen gesetzten Nachfrist nicht oder nicht vollständig an den Wohlfahrtsfonds übermittelt werden, kann für den Zeitraum bis zur Nachreichung der beitrags- und leistungsrelevanten Daten der entsprechende Höchstbeitrag vorgeschrieben werden.
+
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40061493","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 97","id":"NOR40072005","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Versorgungsleistungen**
-§ 97. Aus den Mitteln des Wohlfahrtsfonds sind Leistungen zu gewähren
+§ 97. (1) Aus den Mitteln des Wohlfahrtsfonds sind Leistungen zu gewähren
 - 1. an anspruchsberechtigte Kammerangehörige für den Fall des Alters, der vorübergehenden oder dauernden Berufsunfähigkeit,
 - 2. an Kinder von Empfängern einer Alters- oder Invaliditätsversorgung,
 - 3. an Hinterbliebene im Falle des Ablebens eines anspruchsberechtigten Kammerangehörigen sowie
 - 4. an ehemalige Kammerangehörige und Hinterbliebene von Kammerangehörigen, soweit deren Beiträge weder an eine andere Ärztekammer überwiesen noch dem Kammerangehörigen rückerstattet worden sind (§ 115).
+(2) Die mit dem Betrieb des Wohlfahrtsfonds verbundenen Verwaltungskosten sind aus den Mitteln des Wohlfahrtsfonds aufzubringen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40061494","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 98","id":"NOR40072006","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 98. (1) Aus den Mitteln des Wohlfahrtsfonds sind im einzelnen folgende Versorgungsleistungen zu gewähren:
 - 1. Altersversorgung,
@@ -1350,10 +1276,11 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 - 3. Kinderunterstützung,
 - 4. Hinterbliebenenversorgung:
   - a) Witwen- und Witwerversorgung,
-  - b) Waisenversorgung,
-  - c) Hinterbliebenenunterstützung,
-- 5. Bestattungsbeihilfe.
-(2) Die im Abs. 1 Z 1 und 2 genannten Leistungen setzen sich aus der Grundleistung und der Zusatzleistung zusammen. Die Satzung kann unter Berücksichtigung des Beitragsaufkommens Ergänzungsleistungen zur Grundleistung vorsehen. Die Satzung kann unter Bedachtnahme auf § 92 Abs. 1 auch für die im Abs. 1 Z 3, 4 lit. a und b genannten Versorgungsleistungen eine Zusatzleistung vorsehen.
+  - b) Waisenversorgung.
+(1a) Aus den Mitteln des Wohlfahrtsfonds können folgende zusätzliche Versorgungsleistungen gewährt werden:
+- 1. Bestattungsbeihilfe,
+- 2. Hinterbliebenenunterstützung.
+(2) Die im Abs. 1 Z 1 und 2 genannten Leistungen setzen sich aus der Grundleistung und der Zusatzleistung zusammen. Die Satzung kann unter Berücksichtigung des Beitragsaufkommens Ergänzungsleistungen zur Grundleistung vorsehen. Die Satzung kann unter Bedachtnahme auf § 108a Abs. 1 auch für die im Abs. 1 Z 3, 4 lit. a und b genannten Versorgungsleistungen eine Zusatzleistung vorsehen.
 (3) Die Grundleistung wird im Falle des Alters oder der vorübergehenden oder dauernden Berufsunfähigkeit in der Höhe von 716,55 Euro monatlich gewährt. Die Leistungen nach Abs. 1 Z 1 bis 3, 4 lit. a und b können bis zu vierzehnmal jährlich gewährt werden.
 (4) Erreichen im Einzelfall die Beiträge nicht das zur finanziellen Sicherstellung der vorgesehenen Leistungen erforderliche Ausmaß, kann die Satzung bestimmen, ob und in welchem Umfang diese Leistungen dem tatsächlich geleisteten Beitrag angepasst werden. Dies gilt auch für die Grundleistung. Ferner kann in der Satzung eine Herabsetzung der Grundleistung nach Abs. 3 vorgesehen werden, wenn gleichzeitig die hierfür bestimmten Beiträge oder Teile dieser Beiträge für den Aufbau von Leistungsansprüchen nach dem Anwartschaftsdeckungsverfahren oder nach dem Kapitaldeckungsverfahren verwendet werden.
 (5) Die Leistungen gemäß Abs. 1 sind von der Satzung so festzusetzen, dass die Summe der Beitragszahlungen unter Zugrundelegung einer durchschnittlichen statistischen Lebenserwartung der Leistungsempfänger unter Anwendung versicherungsmathematischer Grundsätze langfristig der Summe der Leistungen entspricht. Bei der Festsetzung der individuellen Leistungsansprüche ist die Höhe der geleisteten Beiträge zu berücksichtigen. Abweichungen von diesen Grundsätzen sind zulässig, soweit sie zur Finanzierung bereits zuerkannter Leistungen notwendig sind. Erreichen die Leistungen gemäß Abs. 1 Z 1 bis 3, 4 lit. a und b weniger als ein Zehntel der in Abs. 3 angeführten Grundleistung, so kann die Satzung eine einmalige, nach versicherungsmathematischen Grundsätzen errechnete, Kapitalabfindung vorsehen.
@@ -1362,9 +1289,9 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (7) Die Satzung kann bestimmen, dass unter Bedachtnahme auf § 92 einzelne oder alle Versorgungsleistungen in ihrem Wert gesichert werden.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40022926","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 99","id":"NOR40072007","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 99. (1) Die Altersversorgung wird mit Vollendung des 65. Lebensjahres gewährt, wobei die Satzung vorsehen kann, dass die auf Grund von Kassen- oder sonstigen zivilrechtlichen Verträgen oder Dienstverhältnissen ausgeübte ärztliche Tätigkeit eingestellt wird. Unter Bedachtnahme auf § 92 Abs. 3 kann die Satzung ein niedrigeres oder höheres Anfallsalter sowie bei früherer oder späterer Inanspruchnahme eine entsprechende Minderung oder Erhöhung der Leistung vorsehen.
+§ 99. (1) Die Altersversorgung wird mit Vollendung des 65. Lebensjahres gewährt, wobei die Satzung vorsehen kann, dass die auf Grund von Kassen- oder sonstigen zivilrechtlichen Verträgen oder Dienstverhältnissen ausgeübte ärztliche oder zahnärztliche Tätigkeit eingestellt wird. Unter Bedachtnahme auf § 108a Abs. 3 kann die Satzung ein niedrigeres oder höheres Anfallsalter sowie bei früherer oder späterer Inanspruchnahme eine entsprechende Minderung oder Erhöhung der Leistung vorsehen.
 (2) Abs. 1 gilt für die Gewährung der Zusatzleistung sinngemäß.
 
 ## § 100
@@ -1414,13 +1341,13 @@ der Alters- oder Invaliditätsversorgung, die dem Verstorbenen im Zeitpunkt sein
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 110/2001)
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40061495","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 104","id":"NOR40072009","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 104. (1) Beim Tod eines Kammerangehörigen oder Empfängers einer Alters- oder Invaliditätsversorgung ist
-- 1. die Bestattungsbeihilfe und
-- 2. die Hinterbliebenenunterstützung
-zu gewähren. Die Bestattungsbeihilfe dient der Abdeckung der mit der Bestattung verbundenen Kosten. Die Hinterbliebenenunterstützung ist Teil der Hinterbliebenenversorgung und dient den Hinterbliebenen als einmalige finanzielle Sofortversorgung.
-(2) Das Ausmaß der Bestattungsbeihilfe und der Hinterbliebenenunterstützung ist unter Bedachtnahme auf § 92 Abs. 1 in der Satzung festzulegen.
+§ 104. (1) Beim Tod eines Kammerangehörigen oder eines Empfängers einer Alters- oder Invaliditätsversorgung kann die Satzung des Wohlfahrtsfonds unter Berücksichtigung des Beitragsaufkommens für alle oder einzelne Gruppen von Hinterbliebenen von Kammerangehörigen oder Empfängern einer Alters- oder Invaliditätsversorgung die Gewährung
+- 1. einer Bestattungsbeihilfe,
+- 2. einer Hinterbliebenenunterstützung
+vorsehen.
+(2) Das Ausmaß von Leistungen gemäß Abs. 1 ist in der Satzung des Wohlfahrtsfonds festzulegen und kann hinsichtlich der Hinterbliebenenunterstützung je nach Berufsausübung für Kammerangehörige und Empfänger einer Alters- oder Invaliditätsversorgung unterschiedlich sein.
 (3) Auf die Bestattungsbeihilfe und die Hinterbliebenenunterstützung haben, sofern der verstorbene Kammerangehörige oder Empfänger einer Alters- oder Invaliditätsversorgung nicht einen anderen Zahlungsempfänger namhaft gemacht und hierüber eine schriftliche, eigenhändig unterschriebene Erklärung beim Wohlfahrtsfonds hinterlegt hat, nacheinander Anspruch:
 - 1. die Witwe (der Witwer),
 - 2. die Waisen und
@@ -1435,48 +1362,62 @@ zu gewähren. Die Bestattungsbeihilfe dient der Abdeckung der mit der Bestattung
 § 105. Aus dem Wohlfahrtsfonds sind neben den im § 98 Abs. 1 angeführten Versorgungsleistungen Krankenunterstützung und sonstige Unterstützungsleistungen zu gewähren.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40022932","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 106","id":"NOR40072010","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 106. (1) Kammerangehörigen, die durch Krankheit oder Unfall unfähig sind, den ärztlichen Beruf auszuüben, wird eine Krankenunterstützung, die sich nach der Dauer der Krankheit richtet, gewährt.
+§ 106. (1) Kammerangehörigen, die durch Krankheit oder Unfall unfähig sind, den ärztlichen oder zahnärztlichen Beruf auszuüben, wird eine Krankenunterstützung, die sich nach der Dauer der Krankheit richtet, gewährt.
 (2) Die Höhe der Krankenunterstützung und die Anspruchsvoraussetzungen sind in der Satzung festzusetzen.
 (3) Die Krankenunterstützung wird für die in der Satzung festgesetzte Dauer, höchstens jedoch für einen Zeitraum von 52 Wochen, berechnet.
 (4) Die Ärztekammern können zur Versorgung der Kammerangehörigen und deren Angehörigen für den Fall der Krankheit Vereinbarungen mit privaten Versicherungsunternehmen abschließen.
 Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, erfüllen, sind zulässig.
-(5) Bei weiblichen Kammerangehörigen, die den ärztlichen Beruf nicht in einem Anstellungsverhältnis ausüben (§ 45 Abs. 2 und § 47 Abs. 1), ist die Zeit des Beschäftigungsverbotes gemäß den §§ 3 und 5 des Mutterschutzgesetzes bis zur Höchstdauer von 20 Wochen einer Berufsunfähigkeit im Sinne des Abs. 1 gleichzuhalten.
+(5) Bei weiblichen Kammerangehörigen, die den ärztlichen oder zahnärztlichen Beruf nicht in einem Anstellungsverhältnis ausüben (§ 45 Abs. 2 und § 47 Abs. 1), ist die Zeit des Beschäftigungsverbotes gemäß den §§ 3 und 5 des Mutterschutzgesetzes bis zur Höchstdauer von 20 Wochen einer Berufsunfähigkeit im Sinne des Abs. 1 gleichzuhalten.
 (6) Bei Erkrankung des Ehegatten oder eines Kindes, die mit einer Behandlung in einer Krankenanstalt verbunden ist, erhält der Kammerangehörige, sofern dies in der Satzung vorgesehen wird, einen Kostenbeitrag bis zur Höhe der Krankenunterstützung.
-(7) In der Satzung kann der volle oder teilweise Ersatz der mit einer Erkrankung verbundenen Kosten, und zwar der notwendigen ärztlichen Behandlung und Geburtshilfe, der Heilmittel und Heilbehelfe, des Krankenhaustransportes sowie eines Kuraufenthaltes vorgesehen werden.
+(7) In der Satzung kann der volle oder teilweise Ersatz der mit einer Erkrankung verbundenen Kosten, und zwar der notwendigen ärztlichen oder zahnärztlichen Behandlung und Geburtshilfe, der Heilmittel und Heilbehelfe, des Krankenhaustransportes sowie eines Kuraufenthaltes vorgesehen werden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40022933","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 107","id":"NOR40072011","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 107. (1) Aus dem Wohlfahrtsfonds können ferner einmalige oder wiederkehrende Leistungen für die Erziehung, Ausbildung oder Fortbildung der Kinder von Kammerangehörigen und von Empfängern einer Alters- oder Invaliditätsversorgung und Waisen unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse nach Maßgabe der in der Satzung zu erlassenden Richtlinien gewährt werden.
-(2) Aus dem Wohlfahrtsfonds können weiters im Falle eines wirtschaftlich bedingten Notstandes Kammerangehörigen, ehemaligen Kammerangehörigen oder Hinterbliebenen nach Ärzten, die mit diesen in Hausgemeinschaft gelebt haben, sowie dem geschiedenen Ehegatten (der geschiedenen Ehegattin) einmalige oder wiederkehrende Leistungen gewährt werden. Das Gleiche gilt für Ärzte, die aus dem Wohlfahrtsfonds eine Alters- oder Invaliditätsversorgung beziehen.
+(2) Aus dem Wohlfahrtsfonds können weiters im Falle eines wirtschaftlich bedingten Notstandes Kammerangehörigen, ehemaligen Kammerangehörigen oder Hinterbliebenen nach Ärzten oder Zahnärzten, die mit diesen in Hausgemeinschaft gelebt haben, sowie dem geschiedenen Ehegatten (der geschiedenen Ehegattin) einmalige oder wiederkehrende Leistungen gewährt werden. Das Gleiche gilt für Ärzte und Zahnärzte, die aus dem Wohlfahrtsfonds eine Alters- oder Invaliditätsversorgung beziehen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40022934","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 108","id":"NOR40072012","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Veranlagung**
-§ 108. (1) Die Satzung kann Richtlinien für die Veranlagung des Wohlfahrtsfondsvermögens vorsehen. Werden keine Richtlinien in der Satzung erlassen, so sind in der Veranlagung die Grundsätze des § 25 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, sinngemäß anzuwenden.
+§ 108. (1) Die Satzung des Wohlfahrtsfonds kann Richtlinien für die Veranlagung des Wohlfahrtsfondsvermögens vorsehen. Werden keine Richtlinien in der Satzung des Wohlfahrtsfonds erlassen, so sind in der Veranlagung die Grundsätze des § 25 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, in der Fassung BGBl. I Nr. 80/2003, unter Außerachtlassung des § 203 sinngemäß anzuwenden.
 (2) Bei Erfüllung seiner Aufgaben kann sich der Verwaltungsausschuss sachverständiger externer Berater bedienen und diese als unabhängige Experten bei seinen die Vermögensveranlagung betreffenden Beratungen beiziehen.
 
-## § 109
-<!-- {"label":"§ 109","id":"NOR40061496","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+## § 108a
+<!-- {"label":"§ 108a","id":"NOR40072000","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Beiträge zum Wohlfahrtsfonds**
-§ 109. (1) Die Kammerangehörigen sind nach Maßgabe der folgenden Bestimmungen verpflichtet, Beiträge zum Wohlfahrtsfonds jener Ärztekammer zu leisten, in deren Bereich sie zuerst den ärztlichen Beruf aufgenommen haben, solange diese Tätigkeit aufrecht ist. Übt ein Kammerangehöriger seinen Beruf im Bereich mehrerer Ärztekammern aus, so bleibt er Mitglied im Wohlfahrtsfonds jener Ärztekammer, in deren Bereich er zuerst die Berufstätigkeit aufgenommen hat, solange diese Tätigkeit in dem betreffenden Bundesland aufrecht ist. Eine Unterbrechung dieser Tätigkeit für weniger als sechs Monate sowie eine ärztliche Tätigkeit im Bereich einer anderen Ärztekammer oder im Ausland auf Grund dienstrechtlicher Vorschriften (§ 68 Abs. 4 letzter Satz) gilt diesbezüglich als ununterbrochene Berufsausübung. Nimmt er seine ärztliche Tätigkeit gleichzeitig im Bereich mehrerer Ärztekammern auf, so obliegt ihm die Wahl, zu welchem Wohlfahrtsfonds er seine Beiträge leistet.
+§ 108a. (1) Für die finanzielle Sicherstellung der Leistungen aus dem Wohlfahrtsfonds sind unter Berücksichtigung seiner Erfordernisse, seines dauernden Bestandes und seiner Leistungsfähigkeit Wohlfahrtsfondsbeiträge einzuheben.
+(2) Neben den Beiträgen nach Abs. 1 fließen dem Wohlfahrtsfonds seine Erträgnisse, Zuwendungen aus Erbschaften, Stiftungen und anderen Fonds, Vermächtnisse sowie Schenkungen und sonstige Zweckwidmungen zu.
+(3) Die Finanzierung der Versorgungsleistungen ist nach dem Umlageverfahren, dem Kapitaldeckungsverfahren, dem Anwartschaftsdeckungsverfahren oder nach anderen anerkannten versicherungsmathematischen Verfahren auszurichten.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR40072013","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+§ 109. (1) Die Kammerangehörigen sind nach Maßgabe der folgenden Bestimmungen verpflichtet, Beiträge zum Wohlfahrtsfonds jener Ärztekammer zu leisten, in deren Bereich sie zuerst den ärztlichen oder zahnärztlichen Beruf aufgenommen haben, solange diese Tätigkeit aufrecht ist. Übt ein Kammerangehöriger seinen Beruf im Bereich mehrerer Ärztekammern aus, so bleibt er Mitglied im Wohlfahrtsfonds jener Ärztekammer, in deren Bereich er zuerst die Berufstätigkeit aufgenommen hat, solange diese Tätigkeit in dem betreffenden Bundesland aufrecht ist. Eine Unterbrechung dieser Tätigkeit für weniger als sechs Monate sowie eine ärztliche Tätigkeit im Bereich einer anderen Ärztekammer oder im Ausland auf Grund dienstrechtlicher Vorschriften (§ 68 Abs. 4 letzter Satz) gilt diesbezüglich als ununterbrochene Berufsausübung. Nimmt er seine ärztliche Tätigkeit gleichzeitig im Bereich mehrerer Ärztekammern auf, so obliegt ihm die Wahl, zu welchem Wohlfahrtsfonds er seine Beiträge leistet.
 (2) Bei der Festsetzung der Höhe der für den Wohlfahrtsfonds bestimmten Beiträge ist auf die wirtschaftliche Leistungsfähigkeit sowie auf die Art der Berufsausübung der beitragspflichtigen Kammerangehörigen Bedacht zu nehmen. Die Höhe der Beiträge kann betragsmäßig oder in Relation zu einer Bemessungsgrundlage festgesetzt werden. Als Bemessungsgrundlage können die Einnahmen, die Einkünfte oder beides herangezogen werden. Näheres ist in der Beitragsordnung zu regeln.
-(3) Die Höhe der Beiträge zum Wohlfahrtsfonds darf 18 vH der jährlichen Einnahmen aus ärztlicher Tätigkeit nicht übersteigen.
+(3) Die Höhe der Beiträge zum Wohlfahrtsfonds darf 18 vH der jährlichen Einnahmen aus ärztlicher oder zahnärztlicher Tätigkeit nicht übersteigen.
 (4) Die Satzung kann vorsehen, daß ein Kammerangehöriger durch Übernahme der Verpflichtung zur Leistung von höheren als in der Beitragsordnung oder im Abs. 3 vorgesehenen Beiträgen den Anspruch auf entsprechend höhere Leistungen erwerben kann.
-(5) Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten haben die Wohlfahrtsfondsbeiträge, die in der jeweiligen Beitragsordnung als Eurobeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und sie personenbezogen längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die zuständige Ärztekammer abzuführen, sofern dies in der Beitragsordnung vorgesehen ist. Die Beitragsordnung hat nähere Bestimmungen, insbesondere über die Festsetzung und Entrichtung der Wohlfahrtsfondsbeiträge und der monatlichen oder vierteljährlichen Vorauszahlungen sowie über die Einbehalte der Wohlfahrtsfondsbeiträge und Vorauszahlungen vom Kassenhonorar durch die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten bei Vertragsärzten, vorzusehen. Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten haben den Ärztekammern über deren Verlangen zur Überprüfung der Berechnung der Wohlfahrtsfondsbeiträge im Einzelfall das arztbezogene Kassenhonorar, die arztbezogenen Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Arztes nach den jeweiligen Einzelleistungen zu übermitteln. Eine Übermittlung dieser Daten durch die Ärztekammern an Dritte ist unzulässig. Die Beitragsordnung kann nähere Bestimmungen vorsehen, daß Kammerangehörige, die den ärztlichen Beruf nicht ausschließlich in einem Dienstverhältnis ausüben, verpflichtet sind, alljährlich bis zu einem in der Beitragsordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung der Beiträge zum Wohlfahrtsfonds erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise über die Richtigkeit dieser Erklärung vorzulegen. Wenn dieser Verpflichtung nicht zeitgerecht und vollständig entsprochen wird, erfolgt die Vorschreibung auf Grund einer Schätzung. Diese ist unter Berücksichtigung aller für die Errechnung der Wohlfahrtsfondsbeiträge bedeutsamen Umstände vorzunehmen. Für diesen Fall kann die Beitragsordnung die Zahlung eines einmaligen Säumniszuschlages, der 10 vH des festzusetzenden Wohlfahrtsfondsbeitrages nicht übersteigen darf und bei dessen Festsetzung alle bedeutsamen Umstände, insbesondere die wirtschaftliche Leistungsfähigkeit des Kammerangehörigen, zu berücksichtigen sind, vorsehen.
-(6) Bei der Festsetzung des Wohlfahrtsfondsbeitrages für Kammerangehörige, die den ärztlichen Beruf in einem Dienstverhältnis ausüben, dient als Bemessungsgrundlage jedenfalls der monatliche Bruttogrundgehalt. Zu diesem gehören nicht die Zulagen und Zuschläge im Sinne des § 68 EStG 1988 und die sonstigen Bezüge nach § 67 EStG 1988.
-(7) Die Beiträge nach Abs. 6 sind vom Dienstgeber einzubehalten und spätestens bis zum 15. Tag nach Ablauf des Kalendermonats an die zuständige Ärztekammer abzuführen. Dies gilt sinngemäß für Teilnehmer an zahnärztlichen Lehrgängen gemäß der Verordnung betreffend Regelung der Ausbildung zum Zahnarzt in der geltenden Fassung des Bundesgesetzes BGBl. Nr. 184/1986. Über Verlangen der Ärztekammer sind vom Dienstgeber die zur Feststellung der Bemessungsgrundlage des Wohlfahrtsfondsbeitrages erforderlichen Daten zu übermitteln. Eine Weitergabe dieser Daten durch die Ärztekammer an Dritte ist unzulässig.
+(5) Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben die Wohlfahrtsfondsbeiträge, die in der jeweiligen Beitragsordnung als Eurobeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und sie personenbezogen längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die zuständige Ärztekammer abzuführen, sofern dies in der Beitragsordnung vorgesehen ist. Die Beitragsordnung hat nähere Bestimmungen, insbesondere über die Festsetzung und Entrichtung der Wohlfahrtsfondsbeiträge und der monatlichen oder vierteljährlichen Vorauszahlungen sowie über die Einbehalte der Wohlfahrtsfondsbeiträge und Vorauszahlungen vom Kassenhonorar durch die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeeinrichtungen bei Vertragsärzten oder Vertragszahnärzten, vorzusehen. Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben den Ärztekammern über deren Verlangen zur Überprüfung der Berechnung der Wohlfahrtsfondsbeiträge im Einzelfall das arzt- oder zahnarztbezogene Kassenhonorar, die arzt- oder zahnarztbezogenen Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Arztes oder Zahnarztes nach den jeweiligen Einzelleistungen zu übermitteln. Eine Übermittlung dieser Daten durch die Ärztekammern an Dritte ist unzulässig. Die Beitragsordnung kann nähere Bestimmungen vorsehen, dass die Kammerangehörigen verpflichtet sind, alljährlich bis zu einem in der Beitragsordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung der Beiträge zum Wohlfahrtsfonds erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise über die Richtigkeit dieser Erklärung vorzulegen.
+(6) Bei der Festsetzung des Wohlfahrtsfondsbeitrages für Kammerangehörige, die den ärztlichen oder zahnärztlichen Beruf in einem Dienstverhältnis ausüben, dient als Bemessungsgrundlage jedenfalls der monatliche Bruttogrundgehalt. Zu diesem gehören nicht die Zulagen und Zuschläge im Sinne des § 68 EStG 1988 und die sonstigen Bezüge nach § 67 EStG 1988.
+(7) Die Beiträge nach Abs. 6 sind vom Dienstgeber einzubehalten und spätestens bis zum 15. Tag nach Ablauf des Kalendermonats an die zuständige Ärztekammer abzuführen. Über Verlangen der Ärztekammer sind vom Dienstgeber die zur Feststellung der Bemessungsgrundlage des Wohlfahrtsfondsbeitrages erforderlichen Daten zu übermitteln. Eine Weitergabe dieser Daten durch die Ärztekammer an Dritte ist unzulässig.
 (8) Für den Fall, dass die versicherungsmathematische Deckung einzelner Gruppen von Versorgungsleistungen, berechnet nach den anerkannten Regeln der Versicherungsmathematik, nicht gegeben ist, kann die Satzung Empfängern von Versorgungsleistungen der jeweils betroffenen Gruppe einen Pensionssicherungsbeitrag so lange vorschreiben, bis die versicherungsmathematische erforderliche Deckung erreicht ist. Der Pensionssicherungsbeitrag darf jenen Prozentsatz nicht übersteigen, den die Kammerangehörigen zur Anhebung der versicherungsmathematischen Deckung des Fonds nicht pensionswirksam leisten, und darf höchstens 20 vH der Pensionsleistung der jeweils betroffenen Gruppe betragen. Die Unterdeckung ist durch das Vorliegen von zwei voneinander unabhängigen Gutachten von versicherungsmathematischen Sachverständigen (Aktuare) festzustellen. Trotz Vorliegens dieser Voraussetzungen darf ein Pensionssicherungsbeitrag nicht eingehoben werden, wenn der in der Beitragsordnung vorgesehene Beitrag, der von den Kammerangehörigen für die Leistungen der jeweils betroffenen Gruppe der Versorgungsleistungen jährlich zu bezahlen ist, in den letzten fünf Jahren vor Beschlussfassung über den Pensionssicherungsbeitrag abgesenkt wurde.
+(9) Sofern die Satzung des Wohlfahrtsfonds Leistungen gemäß § 104 an alle oder eine Gruppe von Empfängern einer Alters- oder Invaliditätsversorgung vorsieht, kann die Satzung des Wohlfahrtsfonds diesen Empfänger einer Alters- oder Invaliditätsversorgung verpflichten, Beiträge zur Finanzierung der Leistungen gemäß § 104 zu leisten, jedoch höchstens im Ausmaß der in der Wohlfahrtsfondsbeitragsordnung für ordentliche Kammerangehörige festgelegten Beiträge.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40022937","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 110","id":"NOR40072014","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 110. (1) Die im § 68 Abs. 5 bezeichneten außerordentlichen Kammerangehörigen können vom Verwaltungsausschuss über Antrag als außerordentliche Wohlfahrtsfondsmitglieder aufgenommen werden.
-(2) Die Wohlfahrtsfondsbeiträge für die gemäß Abs. 1 angeführten Kammerangehörigen sind in der Beitragsordnung festzusetzen.
+§ 110. (1) Personen gemäß § 68 Abs. 5 dieses Bundesgesetzes sowie gemäß § 10 Abs. 2 des Zahnärztekammergesetzes (ZÄKG), BGBl. I Nr. 154/2005, können vom Verwaltungsausschuss über Antrag als außerordentliche Wohlfahrtsfondsmitglieder aufgenommen werden.
+(2) Die Wohlfahrtsfondsbeiträge für die in Abs. 1 angeführten Personen sind in der Wohlfahrtsfondsbeitragsordnung festzusetzen.
+
+## § 110a
+<!-- {"label":"§ 110a","id":"NOR40072015","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+§ 110a. (1) Rückständige Wohlfahrtsfondsbeiträge können nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden. Für Beitragsrückstände zum Wohlfahrtsfonds kann die Wohlfahrtsfondsbeitragsordnung Verzugszinsen vorsehen, die bis zu 8vH p.a. betragen können.
+(2) Die Wohlfahrtsfondsbeitragsordnung kann bestimmen, dass fällige Beiträge von den beanspruchten und gewährten Leistungen abgezogen werden, unabhängig davon, wem oder aus welchem Titel diese Leistung zusteht.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40022938","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -1485,45 +1426,56 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 § 111. Die Satzung kann bei Vorliegen berücksichtigungswürdiger Umstände auf Antrag des Kammerangehörigen oder des Pensionsleistungsempfängers (§ 109 Abs. 8) nach Billigkeit eine Ermäßigung oder in Härtefällen den Nachlass der Wohlfahrtsfonds- oder Pensionssicherungsbeiträge vorsehen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40061497","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 112","id":"NOR40072016","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Befreiung von der Beitragspflicht**
-§ 112. (1) Erbringt ein ordentlicher Kammerangehöriger den Nachweis darüber, dass ihm und seinen Hinterbliebenen ein gleichwertiger Anspruch auf Ruhe(Versorgungs)genuss auf Grund eines unkündbaren Dienstverhältnisses zu einer Gebietskörperschaft oder einer sonstigen öffentlich-rechtlichen Körperschaft nach einem Gesetz oder den Pensionsvorschriften einer Dienstordnung gegenüber einer solchen Körperschaft zusteht, wie dieser gegenüber dem Wohlfahrtsfonds besteht, ist er auf Antrag nach Maßgabe des Antragsbegehrens und der folgenden Bestimmungen von der Verpflichtung nach § 109 zu befreien. Übt der Antragsteller keine ärztliche Tätigkeit im Sinne des § 45 Abs. 2 aus, kann die Satzung vorsehen, dass die Beitragspflicht zur Todesfallbeihilfe und zu den Unterstützungsleistungen bestehen bleibt. Übt der Antragsteller eine ärztliche Tätigkeit im Sinne des § 45 Abs. 2 aus, bleibt jedenfalls die Beitragspflicht zur Grundleistung bestehen. Die Satzung kann vorsehen, dass die Beitragspflicht darüber hinaus auch für die Ergänzungsleistungen, die Todesfallbeihilfe und die Unterstützungsleistungen bestehen bleibt.
-(2) Erbringt ein ordentlicher Kammerangehöriger den Nachweis darüber, dass ihm und seinen Hinterbliebenen ein gleichartiger Anspruch auf Ruhe(Versorgungs)genuss auf Grund der Zugehörigkeit zum Wohlfahrtsfonds einer anderen Ärztekammer zusteht, wie dieser gegenüber dem Wohlfahrtsfonds besteht, wird er auf Antrag zur Gänze von der Beitragspflicht nach § 109 befreit.
+§ 112. (1) Erbringt ein ordentlicher Kammerangehöriger den Nachweis darüber, dass ihm und seinen Hinterbliebenen ein gleichwertiger Anspruch auf Ruhe(Versorgungs)genuss auf Grund eines unkündbaren Dienstverhältnisses zu einer Gebietskörperschaft oder einer sonstigen öffentlich-rechtlichen Körperschaft nach einem Gesetz oder den Pensionsvorschriften einer Dienstordnung gegenüber einer solchen Körperschaft zusteht, wie dieser gegenüber dem Wohlfahrtsfonds besteht, ist er auf Antrag nach Maßgabe des Antragsbegehrens und der folgenden Bestimmungen von der Verpflichtung nach § 109 zu befreien. Übt der Antragsteller keine ärztliche oder zahnärztliche Tätigkeit im Sinne des § 45 Abs. 2 dieses Bundesgesetzes oder § 23 Z 1 Zahnärztegesetz aus, kann die Satzung vorsehen, dass die Beitragspflicht zur Todesfallbeihilfe und zu den Unterstützungsleistungen bestehen bleibt. Übt der Antragsteller eine ärztliche oder zahnärztliche Tätigkeit im Sinne des § 45 Abs. 2 dieses Bundesgesetzes oder § 23 Z 1 Zahnärztegesetz aus, bleibt jedenfalls die Beitragspflicht zur Grundleistung bestehen. Die Satzung kann vorsehen, dass die Beitragspflicht darüber hinaus auch für die Ergänzungsleistungen, die Todesfallbeihilfe und die Unterstützungsleistungen bestehen bleibt.
+(2) Erbringt ein ordentlicher Kammerangehöriger den Nachweis darüber, dass ihm und seinen Hinterbliebenen ein gleichwertiger Anspruch auf Ruhe(Versorgungs)Genuss aufgrund der Zugehörigkeit zum Wohlfahrtsfonds einer anderen Ärztekammer des Bundesgebietes oder ein zumindest annähernd gleichwertiger Anspruch auf Ruhe(Versorgungs) Genuss aufgrund der Zugehörigkeit zu einem berufsständischen Versorgungswerk im Gebiet einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zusteht, wie dieser gegenüber dem Wohlfahrtsfonds besteht, wird er auf Antrag zur Gänze von der Beitragspflicht nach § 109 befreit.
 (3) Kammerangehörige, die erst nach Vollendung des 35. Lebensjahres beitragspflichtig werden, sind, sofern dies die Satzung vorsieht, ab Vollendung des 35. Lebensjahres zu einer Nachzahlung im Sinne des Abs. 4 verpflichtet. Diese Nachzahlungsverpflichtung entfällt für jene Zeiträume, in denen der Kammerangehörige in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft in einem gesetzlich vorgesehenen System der sozialen Sicherheit in einem Zweig versichert war, der Leistungen für den Fall der Invalidität, des Alters oder an Hinterbliebene vorsieht.
-(4) Für die Berechnung des Nachzahlungsbetrages ist der auf einen Kammerangehörigen entfallende Durchschnittsbeitrag der einzelnen Kalenderjahre heranzuziehen. Weiters hat die Satzung zu bestimmen, ob bei der Berechnung des Nachzahlungsbetrages auf das Beitragsniveau des laufenden Kalenderjahres aufzuwerten ist, oder ob mit dem Prozentsatz der durchschnittlichen Rendite des Fondsvermögens während des Nachzahlungszeitraumes nach den Grundsätzen einer Zinseszinsrechnung zu verzinsen ist. Außer Ansatz bleiben jedoch die während des Nachzahlungszeitraumes eingehobenen Beitragsanteile für die Bestattungsbeihilfe und die Unterstützungsleistungen.
+(4) Für die Berechnung des Nachzahlungsbetrages ist der auf einen Kammerangehörigen entfallende Durchschnittsbeitrag der einzelnen Kalenderjahre heranzuziehen. Weiters hat die Satzung zu bestimmen, ob bei der Berechnung des Nachzahlungsbetrages auf das Beitragsniveau des laufenden Kalenderjahres aufzuwerten ist, oder ob mit dem Prozentsatz der durchschnittlichen Rendite des Fondsvermögens während des Nachzahlungszeitraumes nach den Grundsätzen einer Zinseszinsrechnung zu verzinsen ist. Außer Ansatz bleiben jedoch die während des Nachzahlungszeitraumes eingehobenen Beitragsanteile für die Leistungen gemäß § 104 und die Unterstützungsleistungen.
 (5) Für den Fall der Befreiung von der Beitragspflicht ist die Gewährung von Leistungen entsprechend dem Ausmaß der Befreiung ganz oder teilweise ausgeschlossen.
 (6) Die Beitragsordnung hat zu regeln, wie die nach Maßgabe der Bestimmungen des § 115 nicht rückerstatteten Beiträge verwendet werden, wenn die Kammerangehörigkeit oder Beitragspflicht wieder entsteht. Bei Zuständigkeit und Leistungsverpflichtung einer anderen Ärztekammer gelten die Überweisungsbestimmungen des § 115 sinngemäß.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40022940","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 113","id":"NOR40072017","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Verwaltung des Wohlfahrtsfonds**
 § 113. (1) Die Verwaltung des Wohlfahrtsfonds ist von der Verwaltung des übrigen Kammervermögens getrennt zu führen und obliegt einem Verwaltungsausschuß, der sich zur administrativen Vorbereitung und Durchführung seiner Rechtsakte eines Dritten bedienen darf. Die Betrauung eines Dritten ist in der Satzung des Wohlfahrtsfonds zu regeln.
-(2) Der Verwaltungsausschuß besteht aus dem Präsidenten, dem Finanzreferenten (stellvertretenden Finanzreferenten) sowie aus mindestens zwei weiteren Kammerräten. Die Zahl der weiteren Kammerräte wird vom Kammervorstand festgesetzt. Die Kammerräte werden von der Vollversammlung für die Dauer ihrer Funktionsperiode nach den Grundsätzen des Verhältniswahlrechts gewählt. Scheidet einer der weiteren Kammerräte aus, so hat die Gruppe, aus der das scheidende Mitglied stammt, unverzüglich die Nominierung eines Nachfolgers vorzunehmen. Mit der Nominierung vor dem Verwaltungsausschuss gilt das betreffende Verwaltungsausschussmitglied als gewählt.
+(2) Der Verwaltungsausschuss besteht aus dem Präsidenten und Finanzreferenten (stellvertretenden Finanzreferenten) der Ärztekammer, einem Mitglied des Landesvorstands der jeweiligen Landeszahnärztekammer sowie aus mindestens drei weiteren Mitgliedern der Erweiterten Vollversammlung, von denen mindestens einer ein Zahnarzt sein muss. Die Zahl der weiteren Mitglieder wird von der Erweiterten Vollversammlung festgesetzt. Die weiteren Mitglieder werden für die Dauer ihrer Funktionsperiode
+- 1. hinsichtlich der zahnärztlichen Vertreter von der zuständigen Landeszahnärztekammer nach den Bestimmungen des ZÄKG bestellt und
+- 2. hinsichtlich der übrigen Mitglieder von der Vollversammlung aus dem Kreis der Kammerräte der Ärztekammer nach den Grundsätzen des Verhältniswahlrechts gewählt.
+Scheidet eines der weiteren Mitglieder aus dem Verwaltungsausschuss aus, so hat die Gruppe, aus der das scheidende Mitglied stammt, unverzüglich die Nominierung eines Nachfolgers vorzunehmen. Mit der Nominierung vor dem Verwaltungsausschuss gilt das betreffende Verwaltungsausschussmitglied als bestellt.
 (3) Die Mitglieder des Verwaltungsausschusses wählen aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen den Vorsitzenden und seinen Stellvertreter. Wird bei der ersten Wahl des Vorsitzenden oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. Der Vorsitzende hat die Verwaltungsgeschäfte nach den Beschlüssen des Verwaltungsausschusses zu führen. Der Verwaltungsausschuss ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist. Die Bestimmungen des § 83 Abs. 10 sind sinngemäß anzuwenden.
-(4) Die Beschlüsse des Verwaltungsausschusses werden mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst. Gegen Beschlüsse des Verwaltungsausschusses steht den Betroffenen das Recht der Beschwerde an einen von der Vollversammlung bestellten Beschwerdeausschuss zu.
-(5) Der Beschwerdeausschuss besteht aus einem Vorsitzenden und vier weiteren Mitgliedern. Wenn zum Vorsitzenden ein Kammerangehöriger bestellt wird, ist den Sitzungen des Beschwerdeausschusses eine rechtskundige Person beizuziehen. Für den Vorsitzenden und die Mitglieder sind Stellvertreter zu bestellen. Von der Vollversammlung sind für die Dauer ihrer Funktionsperiode der Vorsitzende und sein Stellvertreter, die nicht Kammerangehörige sein müssen, mit absoluter Stimmenmehrheit zu bestellen oder in getrennten Wahlgängen aus dem Kreis der Kammerangehörigen zu wählen. Wird bei der ersten Wahl des Vorsitzenden oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. Die weiteren Mitglieder und deren Stellvertreter sind in je einem Wahlgang nach den Grundsätzen des Verhältniswahlrechtes jeweils aus dem Kreis der Kammerangehörigen zu wählen. Die Mitglieder des Beschwerdeausschusses dürfen dem Kammervorstand, dem Verwaltungsausschuss und dem Überprüfungsausschuss nicht angehören.
+(4) Die Beschlüsse des Verwaltungsausschusses werden mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst. Gegen Beschlüsse des Verwaltungsausschusses steht den Betroffenen das Recht der Beschwerde an einen von der Erweiterten Vollversammlung bestellten Beschwerdeausschuss zu.
+(5) Der Beschwerdeausschuss besteht aus einem Vorsitzenden und vier weiteren Mitgliedern. Wenn zum Vorsitzenden ein Kammerangehöriger bestellt wird, ist den Sitzungen des Beschwerdeausschusses eine rechtskundige Person beizuziehen. Für den Vorsitzenden und die Mitglieder sind Stellvertreter zu bestellen. Ein Mitglied und dessen Stellvertreter ist von der zuständigen Landeszahnärztekammer nach den Bestimmungen des ZÄKG zu bestellen. Von der Erweiterten Vollversammlung sind für die Dauer ihrer Funktionsperiode der Vorsitzende und sein Stellvertreter, die nicht Kammerangehörige sein müssen, mit absoluter Stimmenmehrheit zu bestellen oder in getrennten Wahlgängen aus dem Kreis der Kammerangehörigen zu wählen. Wird bei der ersten Wahl des Vorsitzenden oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden. Die weiteren Mitglieder und deren Stellvertreter – mit Ausnahme der von der Landeszahnärztekammer bestellten – sind von der Vollversammlung in je einem Wahlgang nach den Grundsätzen des Verhältniswahlrechtes jeweils aus dem Kreis der Kammerangehörigen der Ärztekammer zu wählen. Die Mitglieder des Beschwerdeausschusses dürfen dem Kammervorstand der Ärztekammer oder der jeweiligen Landeszahnärztekammer, dem Verwaltungsausschuss und dem Überprüfungsausschuss nicht angehören.
 (6) Der Beschwerdeausschuss entscheidet mit einfacher Mehrheit der abgegebenen gültigen Stimmen. Für die Beschlussfähigkeit ist die Anwesenheit von zumindest drei Mitgliedern erforderlich. Eine Stimmenthaltung ist nicht zulässig, der Vorsitzende stimmt zuletzt ab. Die Entscheidungen des Beschwerdeausschusses sind endgültig und können durch ein ordentliches Rechtsmittel nicht angefochten werden.
 (7) Für das Verfahren vor dem Verwaltungsausschuß und dem Beschwerdeausschuß ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40022941","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 114","id":"NOR40072018","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 114. (1) Die Geschäftsführung des Wohlfahrtsfonds ist von einem Überprüfungsausschuss mindestens einmal jährlich zu überprüfen. Der Überprüfungsausschuss besteht aus zwei von der Vollversammlung für die Dauer eines Jahres aus dem Kreis der Kammerangehörigen nach den Grundsätzen des Verhältniswahlrechts zu wählenden Rechnungsprüfern. Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
+§ 114. (1) Die Geschäftsführung des Wohlfahrtsfonds ist von einem Überprüfungsausschuss mindestens einmal jährlich zu überprüfen. Der Überprüfungsausschuss besteht aus drei Rechnungsprüfern, von denen für die Dauer eines Jahres
+- 1. einer von der zuständigen Landeszahnärztekammer nach den Bestimmungen des ZÄKG zu bestellen ist und
+- 2. die beiden anderen von der Vollversammlung aus dem Kreis der Kammerangehörigen der Ärztekammer nach den Grundsätzen des Verhältniswahlrechts zu wählen sind.
+Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (2) Die Rechnungsprüfer und ihre Stellvertreter dürfen dem Verwaltungsausschuss und dem Beschwerdeausschuss nicht angehören.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40061498","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 115","id":"NOR40072019","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 115. (1) Verlegt ein Kammerangehöriger seinen Berufssitz (Dienstort) dauernd in den Bereich einer anderen Ärztekammer, ist ein Betrag in der Höhe von mindestens 70 vH der von ihm zum Wohlfahrtsfonds der bis her zuständigen Ärztekammer entrichteten Beiträge der nunmehr zuständigen Ärztekammer zu überweisen. Die für bestimmte Zwecke, insbesondere Bestattungsbeihilfe, Hinterbliebenenunterstützung und Krankenunterstützung, satzungsgemäß vorgesehenen Beitragsteile bleiben bei der Berechnung des Überweisungsbetrages außer Betracht. Bei Streichung eines Kammerangehörigen aus der Ärzteliste (§ 59 Abs. 3) gebührt ihm der Rückersatz in sinngemäßer Anwendung der vorstehenden Bestimmungen in Höhe von mindestens 50 vH; erfolgt die Streichung gemäß § 59 Abs. 1 Z 3 oder 6, gebührt dieser Rückersatz nach Ablauf von drei Jahren ab dem Verzicht bzw. der Einstellung der Berufsausübung, sofern nicht zwischenzeitlich eine neuerliche Eintragung in die Ärzteliste erfolgt oder ein Anspruch auf Leistungen aus dem Wohlfahrtsfonds besteht.
+§ 115. (1) Verlegt ein Kammerangehöriger seinen Berufssitz (Dienstort) dauernd in den Bereich einer anderen Ärztekammer oder Landeszahnärztekammer, ist ein Betrag in der Höhe von mindestens 70 vH der von ihm zum Wohlfahrtsfonds der bis her zuständigen Ärztekammer entrichteten Beiträge der nunmehr zuständigen Ärztekammer zu überweisen. Die für bestimmte Zwecke, insbesondere Bestattungsbeihilfe, Hinterbliebenenunterstützung und Krankenunterstützung, satzungsgemäß vorgesehenen Beitragsteile bleiben bei der Berechnung des Überweisungsbetrages außer Betracht. Bei Streichung eines Kammerangehörigen aus der Ärzteliste (§ 59 Abs. 3) oder Zahnärzteliste gebührt ihm der Rückersatz in sinngemäßer Anwendung der vorstehenden Bestimmungen in Höhe von mindestens 50 vH; erfolgt die Streichung gemäß § 59 Abs. 1 Z 3 oder 6, gebührt dieser Rückersatz nach Ablauf von drei Jahren ab dem Verzicht bzw. der Einstellung der Berufsausübung, sofern nicht zwischenzeitlich eine neuerliche Eintragung in die Ärzteliste oder Zahnärzteliste erfolgt oder ein Anspruch auf Leistungen aus dem Wohlfahrtsfonds besteht.
 (2) Während der Zeit der Ausbildung eines Kammerangehörigen zum Arzt für Allgemeinmedizin oder Facharzt hat keine Überweisung zu erfolgen. Diese ist erst nach Eintragung in die Ärzteliste als Arzt für Allgemeinmedizin oder Facharzt durchzuführen. In diesem Fall erhöht sich der Überweisungsbetrag auf mindestens 90 vH.
 (3) Ein Rückersatz von Beiträgen nach Abs. 1 oder 2 ist nur dann möglich, wenn der Kammerangehörige schriftlich bestätigt, dass er nicht in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft von einem Zweig eines gesetzlich vorgesehenen Systems der sozialen Sicherheit für Arbeitnehmer oder Selbständige erfasst wird, der Leistungen für den Fall der Invalidität, des Alters oder an Hinterbliebene vorsieht.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40022942","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 116","id":"NOR40072020","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 116. In der Satzung sind auf Grund der §§ 92, 93 und 96 bis 115 nähere Vorschriften über die Verwaltung der Fondsmittel, die Zusammensetzung des Verwaltungsausschusses, des Beschwerdeausschusses, die Tätigkeit des Überprüfungsausschusses und schließlich über die Höhe, die Festlegung der Voraussetzungen und das Verfahren für die Gewährung der vorgesehenen Versorgungs- und Unterstützungsleistungen zu treffen. Nähere Vorschriften über die Aufbringung der Wohlfahrtsfondsbeiträge sind in der Beitragsordnung für den Wohlfahrtsfonds zu treffen.
+§ 116. In der Satzung sind auf Grund der §§ 96 bis 115 nähere Vorschriften über die Verwaltung der Fondsmittel, die Zusammensetzung des Verwaltungsausschusses, des Beschwerdeausschusses, die Tätigkeit des Überprüfungsausschusses und schließlich über die Höhe, die Festlegung der Voraussetzungen und das Verfahren für die Gewährung der vorgesehenen Versorgungs- und Unterstützungsleistungen zu treffen. Nähere Vorschriften über die Aufbringung der Wohlfahrtsfondsbeiträge sind in der Beitragsordnung für den Wohlfahrtsfonds zu treffen.
+
+## § 116a
+<!-- {"label":"§ 116a","id":"NOR40072021","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+§ 116a. Die Ärztekammer ist verpflichtet, der zuständigen Landeszahnärztekammer Auskünfte aus dem Wohlfahrtsfonds betreffend Krankmeldungen und Einkommensstatistiken, soweit diese geführt werden, zu erteilen.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12142755","since":"1998-11-11"} -->
@@ -1537,7 +1489,7 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 (4) Den Bundeskurien kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten (§ 126 Abs. 3 bis 5) in eigenem Namen wahrzunehmen. Die Bundeskurien sind berechtigt, in diesen Angelegenheiten das Bundeswappen mit der Überschrift „Österreichische Ärztekammer“ in Verbindung mit dem die jeweilige Bundeskurie bezeichnenden Zusatz zu führen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40049286","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 118","id":"NOR40072022","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Wirkungskreis**
 § 118. (1) In den Wirkungskreis der Österreichischen Ärztekammer fallen alle Angelegenheiten, die die gemeinsamen beruflichen, sozialen und wirtschaftlichen Interessen der Kammerangehörigen von zwei oder mehr Ärztekammern berühren.
@@ -1568,9 +1520,9 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 - 1. die Entgegennahme der Anmeldungen für die Ausübung des ärztlichen Berufes und die Führung der Liste der zur Berufsausübung berechtigten Ärzte (§ 27 Abs. 1),
 - 2. die Ausstellung von Bestätigungen (Ärzteausweise) über die Eintragung in die Liste der zur Berufsausübung berechtigten Ärzte (§ 27 Abs. 7),
 - 3. die Ausstellung von Diplomen über die erfolgreiche Absolvierung einer praktischen Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt (§ 15 Abs. 1),
-- 4. die Ausstellung von Bescheinigungen im Sinne des Artikels 9 Abs. 5 der Richtlinie 93/16/EWG (§ 15 Abs. 2) und des Artikels 19b der Richtlinie 78/686/EWG (§ 22 Abs. 1),
-- 5. die Ausstellung von Bescheinigungen gemäß Artikel 17 Abs. 3 der Richtlinie 93/16/EWG und Artikel 15 Abs. 3 der Richtlinie 78/686/EWG (§ 37 Abs. 5),
-- 6. die Durchführung von Sachverhaltsprüfungen gemäß den Artikeln 11 Abs. 3 und 12 Abs. 2 der Richtlinie 93/16/EWG sowie 9 Abs. 3 und 10 Abs. 2 der Richtlinie 78/686/EWG (§§ 27 Abs. 5 und 30),
+- 4. die Ausstellung von Bescheinigungen im Sinne des Artikels 9 Abs. 5 der Richtlinie 93/16/EWG (§ 15 Abs. 2),
+- 5. die Ausstellung von Bescheinigungen gemäß Artikel 17 Abs. 3 der Richtlinie 93/16/EWG (§ 37 Abs. 5),
+- 6. die Durchführung von Sachverhaltsprüfungen gemäß den Artikeln 11 Abs. 3 und 12 Abs. 2 der Richtlinie 93/16/EWG (§§ 27 Abs. 5 und 30),
 - 7. die Beschlußfassung über die Einrichtung einer angemessenen Zahl von Informationsstellen für die Erteilung von Auskünften über die für die ärztliche Berufsausübung maßgeblichen gesundheits- und sozialrechtlichen Vorschriften,
 - 8. die Durchführung aller Maßnahmen, die diese Aufgaben und die damit im Zusammenhang stehenden Angelegenheiten sowie insbesondere die Angelegenheiten gemäß §§ 9, 10, 11, 12, 12a, 13, 32, 33, 35 und 39 Abs. 2 und 3 betreffen, nach Maßgabe dieses Bundesgesetzes. Bei Besorgung dieser Angelegenheiten hat die Österreichische Ärztekammer das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
 (4) In der Schlichtungsordnung (Abs. 2 Z 6) sind die unter Bedachtnahme auf das Ansehen der österreichischen Ärzteschaft erforderlichen näheren Vorschriften über das Schlichtungsverfahren (§ 94), über die Aufgaben des Schlichtungsausschusses, seine Zusammensetzung und die Bestellung seiner Mitglieder, ferner über die Funktionsdauer und örtliche Zuständigkeit des Schlichtungsausschusses zu treffen.
@@ -1580,7 +1532,7 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 (8) Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung der Österreichischen Ärztekammer zukommt, sind dieser unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR40049287","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 118a","id":"NOR40072024","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Gesellschaft für Qualitätssicherung**
 § 118a. (1) Die Österreichische Ärztekammer hat eine Gesellschaft für Qualitätssicherung zu errichten, die in der Rechtsform einer Gesellschaft mit beschränkter Haftung nach dem Gesetz vom 6. März 1906 über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz - GmbHG), RGBl. Nr. 58/1906, zu führen ist.
@@ -1590,8 +1542,8 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 - 3. die Qualitätskontrolle sowie
 - 4. die Führung eines Qualitätsregisters.
 (3) Die Meldungen gemäß § 49 Abs. 2a sowie die Ergebnisse der Evaluierung und Kontrolle sind in ein Qualitätsregister aufzunehmen und zu anonymisieren.
-(4) Wird im Rahmen der Qualitätsevaluierung ein Mangel festgestellt, so hat die Gesellschaft für Qualitätssicherung - erforderlichenfalls unter Setzung einer angemessenen Frist - den Arzt, Zahnarzt oder die Gruppenpraxis zur Behebung des Mangels aufzufordern. Die Landesärztekammern haben die Gesellschaft bei der anschließenden Kontrolle der Mängelbehebung zu unterstützen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Gesellschaft Disziplinaranzeige beim Disziplinaranwalt der Österreichischen Ärztekammer zu erstatten.
-(5) Auf Anfrage eines gesetzlichen Krankenversicherungsträgers sowie einer Krankenfürsorgeeinrichtung sind die Ergebnisse der Evaluierung eines Vertragsarztes, Vertragszahnarztes oder einer Vertragsgruppenpraxis dem anfragenden Vertragspartner bekannt zu geben. Von Kontrollen ärztlicher bzw. zahnärztlicher Ordinationsstätten oder Gruppenpraxen sind der anfragende gesetzliche Krankenversicherungsträger oder die anfragende Krankenfürsorgeeinrichtung zu informieren, wobei diesen das Recht zusteht, einen Arzt der betreffenden Fachrichtung bzw. einen Zahnarzt zur Teilnahme an der Kontrolle zu bestimmen. Im Falle mehrerer anfragenden gesetzlichen Krankenversicherungsträger bzw. Krankenfürsorgeeinrichtungen steht diesen das Recht zu, gemeinsam einen Arzt der betreffenden Fachrichtung bzw. einen Zahnarzt zur Teilnahme an der Kontrolle zu bestimmen.
+(4) Wird im Rahmen der Qualitätsevaluierung ein Mangel festgestellt, so hat die Gesellschaft für Qualitätssicherung - erforderlichenfalls unter Setzung einer angemessenen Frist - den Arzt oder die Gruppenpraxis zur Behebung des Mangels aufzufordern. Die Landesärztekammern haben die Gesellschaft bei der anschließenden Kontrolle der Mängelbehebung zu unterstützen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Gesellschaft Disziplinaranzeige beim Disziplinaranwalt der Österreichischen Ärztekammer zu erstatten.
+(5) Auf Anfrage eines gesetzlichen Krankenversicherungsträgers sowie einer Krankenfürsorgeeinrichtung sind die Ergebnisse der Evaluierung eines Vertragsarztes oder einer Vertragsgruppenpraxis dem anfragenden Vertragspartner bekannt zu geben. Von Kontrollen ärztlicher Ordinationsstätten oder Gruppenpraxen sind der anfragende gesetzliche Krankenversicherungsträger oder die anfragende Krankenfürsorgeeinrichtung zu informieren, wobei diesen das Recht zusteht, einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen. Im Falle mehrerer anfragenden gesetzlichen Krankenversicherungsträger bzw. Krankenfürsorgeeinrichtungen steht diesen das Recht zu, gemeinsam einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen.
 (6) Die Ergebnisse der Evaluierung und Kontrolle sind dem Bundesminister für Gesundheit und Frauen anonymisiert zur Verfügung zu stellen.
 
 ## § 118b
@@ -1604,10 +1556,10 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 (4) Der Vorsitzende des wissenschaftlichen Beirats ist den Sitzungen der Generalversammlung der Gesellschaft beizuziehen. Dabei kommt ihm ein Antragsrecht aber kein Stimmrecht zu.
 
 ## § 118c
-<!-- {"label":"§ 118c","id":"NOR40061499","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 118c","id":"NOR40072026","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-**Verordnung zur Qualitätssicherung der ärztlichen und zahnärztlichen Versorgung**
-§ 118c. (1) Die Österreichische Ärztekammer hat nach Befassung des wissenschaftlichen Beirats für Qualitätssicherung, der Bundeskurie der niedergelassenen Ärzte sowie der Bundeskurie der Zahnärzte die zu evaluierenden Kriterien (§ 118a Abs. 2 Z 1), die Kontrolle der Evaluierungsergebnisse, die Kriterien für die diesbezügliche elektronische Datenübermittlung sowie das von der Gesellschaft zu führende Qualitätsregister durch Verordnung jeweils für eine Geltungsdauer von fünf Jahren zu regeln. Diese Verordnung ist im Sinne des § 49 laufend weiter zu entwickeln. Die Verordnung ist bis spätestens 1. Jänner 2005 erstmals zur Genehmigung vorzulegen und in der Folge regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die genannten Erfordernisse anzupassen.
+**Verordnung zur Qualitätssicherung der ärztlichen Versorgung**
+§ 118c. (1) Die Österreichische Ärztekammer hat nach Befassung des wissenschaftlichen Beirats für Qualitätssicherung sowie der Bundeskurie der niedergelassenen Ärzte die zu evaluierenden Kriterien (§ 118a Abs. 2 Z 1), die Kontrolle der Evaluierungsergebnisse, die Kriterien für die diesbezügliche elektronische Datenübermittlung sowie das von der Gesellschaft zu führende Qualitätsregister durch Verordnung jeweils für eine Geltungsdauer von fünf Jahren zu regeln. Diese Verordnung ist im Sinne des § 49 laufend weiter zu entwickeln. Die Verordnung ist bis spätestens 1. Jänner 2005 erstmals zur Genehmigung vorzulegen und in der Folge regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die genannten Erfordernisse anzupassen.
 (2) Die Verordnung ist dem Bundesminister für Gesundheit und Frauen spätestens drei Monate vor Ablauf der fünfjährigen Geltungsdauer (Abs. 1) zur aufsichtsbehördlichen Genehmigung vorzulegen.
 
 ## § 119
@@ -1617,7 +1569,7 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 § 119. Mitglieder der Österreichischen Ärztekammer sind die Ärztekammern in den Bundesländern.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40061500","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 120","id":"NOR40072028","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Organe**
 § 120. Organe der Österreichischen Ärztekammer sind
@@ -1626,16 +1578,16 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 - 3. der Präsident und drei Vizepräsidenten (§ 125),
 - 4. die Bundeskurien (§ 126),
 - 5. die Bundeskurienobmänner und ihre Stellvertreter (§ 127),
-- 6. der Präsidialausschuß (§ 128),
+- 6. das Präsidium (§ 128),
 - 6a. die Ausbildungskommission (§ 128a),
 - 7. der Verwaltungsausschuß und der Berufungsausschuß eines gemeinsamen Wohlfahrtsfonds (§ 134),
 - 8. der Disziplinarrat (§ 140).
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40049290","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 121","id":"NOR40072029","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Vollversammlung**
-§ 121. (1) Die Vollversammlung besteht aus den Präsidenten, Vizepräsidenten und Kurienobmännern aller Ärztekammern in den Bundesländern sowie den Bundeskurienobmännern und ihren Stellvertretern.
+§ 121. (1) Die Vollversammlung besteht aus den Präsidenten und Kurienobmännern aller Ärztekammern in den Bundesländern sowie den Bundeskurienobmännern und ihren Stellvertretern. Stellvertreter der Kurienobmänner der Ärztekammern und von den Vollversammlungen der Ärztekammern gewählte Vizepräsidenten haben ein Sitzrecht.
 (2) Die Vollversammlung wird vom Präsidenten der Österreichischen Ärztekammer einberufen.
 (3) Die Vollversammlung tritt regelmäßig im Frühjahr und im Herbst eines jeden Jahres zu ordentlichen Tagungen zusammen. Außerordentliche Tagungen der Vollversammlung sind einzuberufen, wenn dies von wenigstens zwei Ärztekammern unter Bekanntgabe der Beratungsgegenstände verlangt wird. Derartige Verlangen sind von den Präsidenten der antragstellenden Ärztekammern bei Gegenzeichnung des Vizepräsidenten schriftlich beim Präsidenten der Österreichischen Ärztekammer zu stellen. Solche Vollversammlungen sind innerhalb von drei Wochen nach Einlangen des Antrages bei der Österreichischen Ärztekammer abzuhalten. Der Präsident der Österreichischen Ärztekammer ist berechtigt, von sich aus jederzeit eine außerordentliche Tagung der Vollversammlung einzuberufen.
 (4) Den Vorsitz in der Vollversammlung führt der Präsident der Österreichischen Ärztekammer.
@@ -1646,16 +1598,16 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 - 2. auf acht Stimmen bei 1 100 bis 1 599 Kammerangehörigen,
 - 3. auf zehn Stimmen bei 1 600 bis 2 099 Kammerangehörigen,
 - 4. auf zwölf Stimmen bei 2 100 bis 2 599 Kammerangehörigen usw.
-(8) Dem Präsidenten, im Falle seiner Verhinderung dem geschäftsführenden Vizepräsidenten, steht die Hälfte des auf die von ihm vertretene Landesärztekammer fallenden Stimmgewichtes zu. Die zweite Hälfte des auf die jeweilige Landesärztekammer fallenden Stimmgewichtes wird auf die Landeskurienobmänner im Verhältnis der von ihnen vertretenen Kurienmitglieder aufgeteilt. Das auf die Landeskurienobmänner entfallende Stimmgewicht wird von diesen selbst ausgeübt. Kurienobmännern einer Ärztekammer, die auf Grund dieser Berechnung über keine Stimme in der Vollversammlung der Österreichischen Ärztekammer verfügen, ist zusätzlich eine Stimme zu gewähren.
-(9) Der Wertung des Stimmengewichtes der Vertretungen der einzelnen Ärztekammern sind jene Zahlen zugrunde zu legen, die aus der von der Österreichischen Ärztekammer zu führenden Ärzteliste am Tag der Beschlußfassung ersichtlich sind.
-(10) Die Obmänner der Bundessektionen (§ 129) sind berechtigt, an den Vollversammlungen teilzunehmen und Anträge zu stellen.
-(11) In dringenden Fällen, insbesondere bei Gefahr im Verzug, können die Geschäfte der Vollversammlung vom Präsidialausschuß (§ 128) besorgt werden.
+(8) Dem Präsidenten steht die Hälfte des auf die von ihm vertretene Ärztekammer fallenden Stimmgewichtes zu. Ist der Präsident verhindert, so wird er von einem Vizepräsidenten seiner Ärztekammer in der Reihenfolge vertreten, die die Satzung der jeweiligen Ärztekammer bestimmt. Die zweite Hälfte des auf die jeweilige Ärztekammer fallenden Stimmgewichtes wird auf die Landeskurienobmänner im Verhältnis der von ihnen vertretenen Kurienmitglieder aufgeteilt. Ist der Kurienobmann verhindert, so wird er von seinen Stellvertretern in der Reihenfolge gemäß § 85 Abs. 1 vertreten.
+(9) Der Wertung des Stimmengewichtes der Vertretungen der einzelnen Ärztekammern sind jene Zahlen zugrunde zu legen, die aus der von der Österreichischen Ärztekammer zu führenden Ärzteliste am siebenten Tag vor dem Tag der Beschlussfassung ersichtlich sind.
+(10) In dringenden Fällen, insbesondere bei Gefahr in Verzug, können die Geschäfte der Vollversammlung vom Präsidium (§ 128) besorgt werden.
+(Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40049291","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 122","id":"NOR40072030","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 122. Der Vollversammlung obliegt
-- 1. die Wahl des Präsidenten, der Vizepräsidenten, des Finanzreferenten und des stellvertretenden Finanzreferenten,
+- 1. die Wahl des Präsidenten, des ersten Vizepräsidenten, des Finanzreferenten und des stellvertretenden Finanzreferenten, jeweils aus dem Kreis der Präsidenten der Ärztekammern,
 - 2. die Beschlußfassung über den Rechenschaftsbericht des Präsidenten und des Vorstandes sowie über den Jahresvoranschlag und den Rechnungsabschluß,
 - 3. die Festsetzung einer Schlichtungsordnung,
 - 4. die Festsetzung der Satzung, einer Geschäftsordnung, einer Umlagenordnung sowie einer Dienstordnung für das Personal der Österreichischen Ärztekammer,
@@ -1664,120 +1616,113 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 - 7. die Beschlussfassung in allen Angelegenheiten, die in die Zuständigkeit des Vorstandes gemäß § 123 Abs. 3 fallen und deren Entscheidung sich die Vollversammlung vorbehalten hat, oder die der Kammervorstand der Vollversammlung auf Grund ihrer besonderen Wichtigkeit vorlegt.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40049292","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 123","id":"NOR40072031","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Vorstand**
-§ 123. (1) Der Vorstand der Österreichischen Ärztekammer besteht aus dem Präsidenten und den Vizepräsidenten der Österreichischen Ärztekammer, den Präsidenten der Landesärztekammern sowie den Bundeskurienobmännern und ihren Stellvertretern. Im Falle seiner Verhinderung ist der Präsident einer Landesärztekammer berechtigt, aus dem Kreis der Vizepräsidenten einen Stellvertreter namhaft zu machen. Die Obmänner der Bundessektionen (§ 129) sind berechtigt, an den Vorstandssitzungen teilzunehmen und Anträge zu stellen.
-(2) Die Sitzungen des Vorstandes werden vom Präsidenten der Österreichischen Ärztekammer einberufen und geleitet. Der Vorstand ist beschlußfähig, wenn mindestens zwei Drittel seiner Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme. Für die Beschlüsse des Vorstandes ist die Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich. Wenn ein Beschluß nicht stimmeneinhellig gefaßt wurde, hat jedes Mitglied bis zum Schluß der Sitzung das Recht, die Vorlage der behandelten Angelegenheit an die nächste Vollversammlung der Österreichischen Ärztekammer zur endgültigen Entscheidung zu verlangen. Dieses Verlangen kann das Mitglied, das das Verlangen zur Vorlage an die Vollversammlung gestellt hat, bis zur Aufnahme der Beratungen durch die Vollversammlung zurückziehen.
-(3) Dem Vorstand obliegt
-- 1. die Einsetzung beratender Ausschüsse,
-- 2. die Bestellung von Referenten,
-- 3. die Verwaltung des Vermögens der Österreichischen Ärztekammer mit Ausnahme des Vermögens des Wohlfahrtsfonds und des aus den Bundeskurienumlagen gemäß § 132 Abs. 2 gebildeten Vermögens,
-- 4. die Durchführung der der Österreichischen Ärztekammer gemäß § 118 und nach anderen Vorschriften übertragenen Aufgaben, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind.
-(4) Hinsichtlich der Einberufung des Vorstandes und der Besorgung von dringenden Geschäften des Vorstandes ist § 81 Abs. 3 und 7, hinsichtlich der Protokollführung § 79 Abs. 8 sinngemäß anzuwenden.
+§ 123. (1) Der Vorstand der Österreichischen Ärztekammer besteht aus den Präsidenten der Ärztekammern sowie den Bundeskurienobmännern und deren beiden Stellvertretern. Im Falle seiner Verhinderung ist der Präsident einer Ärztekammer berechtigt, aus dem Kreis seiner Vizepräsidenten einen Stellvertreter namhaft zu machen.
+(2) Die Sitzungen des Vorstandes werden vom Präsidenten der Österreichischen Ärztekammer einberufen und geleitet. Der Vorstand ist beschlussfähig, wenn mindestens zwei Drittel seiner Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme. Für die Beschlüsse des Vorstandes ist die Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich.
+(3) Dem Vorstand obliegt die Durchführung aller der Österreichischen Ärztekammer gemäß § 118 dieses Bundesgesetzes oder nach anderen Vorschriften übertragenen Aufgaben, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind. Dazu gehören auch:
+- 1. die Wahrnehmung der Interessen der Ärzteschaft im Zusammenhang mit Vereinbarungen gemäß Artikel 15a B-VG, die das Gesundheitswesen, im Speziellen die Organisation und Finanzierung, betreffen, insbesondere mit der Vereinbarung gemäß Artikel 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 73/2005, sowie
+- 2. die Erstattung von koordinierenden Empfehlungen gemäß § 125 Abs. 7.
+(4) Der Vorstand kann einer Kurienversammlung einzelne Angelegenheiten mit einer Mehrheit von Zweidrittel der abgegebenen gültigen Stimmen zur Entscheidung zuweisen.
+(5) Der Vorstand ist mindestens sechsmal pro Jahr einzuberufen. Hinsichtlich der Besorgung von dringenden Geschäften ist § 81 Abs. 8, hinsichtlich der Protokollführung § 79 Abs. 7 sinngemäß anzuwenden.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR12142762","since":"1998-11-11"} -->
+<!-- {"label":"§ 124","id":"NOR40072033","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Ausschüsse**
 § 124. (1) Der Vorstand kann beratende Ausschüsse für bestimmte Angelegenheiten einrichten.
-(2) Für alle mit der Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt oder zum Zahnarzt und deren Fortbildung zusammenhängenden Fragen ist jedenfalls vom Vorstand ein Bildungsausschuß einzurichten. Mitglieder dieses Ausschusses können nur ordentliche Mitglieder einer Ärztekammer sein. Die Festsetzung der Zahl der Ausschußmitglieder erfolgt durch den Vorstand. Nähere Vorschriften über die Struktur und Aufgaben des Bildungsausschusses sind durch die Satzung festzulegen.
+(2) Für alle mit der Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt und deren Fortbildung zusammenhängenden Fragen ist jedenfalls vom Vorstand ein Bildungsausschuß einzurichten. Mitglieder dieses Ausschusses können nur ordentliche Mitglieder einer Ärztekammer sein. Die Festsetzung der Zahl der Ausschußmitglieder erfolgt durch den Vorstand. Nähere Vorschriften über die Struktur und Aufgaben des Bildungsausschusses sind durch die Satzung festzulegen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40022947","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 125","id":"NOR40072034","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Präsident und Vizepräsidenten**
-§ 125. (1) Der Präsident vertritt die Österreichische Ärztekammer nach außen. Er hat die Einheit des Standes, insbesondere durch Koordinierung der Bundeskurien, zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Bundeskurien, die Durchführung der Beschlüsse der Organe der Österreichischen Ärztekammer. Überdies obliegt dem Präsidenten der Abschluß von Kollektivverträgen (§ 118 Abs. 2 Z 18) gemeinsam mit der Bundeskurie der niedergelassenen Ärzte bzw. der Bundeskurie der Zahnärzte.
-(2) Der Präsident, die Vizepräsidenten sowie der Finanzreferent und sein Stellvertreter werden von der Vollversammlung aus dem Kreis der Präsidenten der Landesärztekammern in je einem Wahlgang für die Dauer von vier Jahren gewählt. Hierbei sind der Präsident, der Finanzreferent und dessen Stellvertreter in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen, die Vizepräsidenten nach den Grundsätzen des Verhältniswahlrechtes zu wählen. Wird bei der ersten Wahl des Präsidenten, des Finanzreferenten und dessen Stellvertreter keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
-(3) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Jede Ausfertigung von Geschäftsstücken der Kammer, die eine finanzielle Angelegenheit betrifft, ist vom Finanzreferenten unter Beisetzung der Funktionsbezeichnung „Finanzreferent” mitzuzeichnen.
-(4) Geschäftsstücke der Bundeskurien sind vom Präsidenten gegenzuzeichnen. Der Präsident kann die Gegenzeichnung nur ablehnen, wenn der dem Geschäftsstück zugrunde liegende Beschluß der Bundeskurie die Kurienkompetenzen übersteigt, rechtswidrig zustandegekommen ist oder binnen zwei Wochen nach Vorlage das Verfahren nach Abs. 5 oder 6 eingeleitet wird.
-(5) Bei ausschließlich für die Kurie wirksamen, grundsätzlichen und autonomen Bundeskurienbeschlüssen, mit Ausnahme von Beschlüssen, die arbeits- oder dienstrechtliche Angelegenheiten betreffen, kann der Präsident den Beschluß durch Veto mit der Wirkung aussetzen, daß die Angelegenheit nochmals in der Bundeskurie zu beraten ist. Beharrt die Bundeskurie auf ihrem Beschluß, so hat sie auf Verlangen des Präsidenten eine Abstimmung unter den Mitgliedern der betreffenden Kurien aller Landesärztekammern mit der Wirkung durchzuführen, daß der beeinspruchte Beschluß vor Zustimmung der betreffenden Landeskurienmitglieder nicht wirksam werden kann. Die Zustimmung gilt als erteilt, wenn der Beschluß in allen betreffenden Landeskurien die absolute Mehrheit der abgegebenen gültigen Stimmen erzielt.
-(6) Der Präsident kann bei Bundeskurienbeschlüssen, die die Interessen einer anderen Bundeskurie wesentlich berühren, den Beschluß durch Veto aussetzen und die Angelegenheit dem Präsidialausschuß (§ 128) zur endgültigen Entscheidung vorlegen. Dies gilt nicht für Beschlüsse über arbeits- oder dienstrechtliche Angelegenheiten.
-(7) Dem Präsidenten sind alle Bundeskurienbeschlüsse binnen vier Wochen ab Beschlußfassung vorzulegen. Der Präsident kann von seinem Recht gemäß Abs. 5 oder Abs. 6 innerhalb zweier Wochen ab Vorlage bei sonstigem Verlust Gebrauch machen.
-(8) Ist zweifelhaft, ob eine Angelegenheit in die Kompetenz des Vorstandes oder einer Kurienversammlung bzw. welcher Kurienversammlung fällt, so entscheidet der Präsident hierüber.
-(9) Der Präsident wird im Falle seiner Verhinderung von den Vizepräsidenten in der Folge ihrer Wahl vertreten. Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Recht zur Vertretung des Präsidenten auf den an Lebensjahren ältesten Präsidenten der Landesärztekammern über.
-(10) Endet die Funktion des Präsidenten, Finanzreferenten oder stellvertretenden Finanzreferenten der Österreichischen Ärztekammer als Präsident einer Ärztekammer, so hat die Vollversammlung aus ihrer Mitte mit absoluter Mehrheit der abgegebenen gültigen Stimmen vor Ablauf der Funktionsdauer für die restliche Dauer erneut einen Präsidenten, Finanzreferenten oder stellvertretenden Finanzreferenten zu wählen. Endet die Funktion eines Vizepräsidenten der Österreichischen Ärztekammer als Präsident einer Ärztekammer, so tritt an seine Stelle für die restliche Funktionsdauer der in der jeweiligen Ärztekammer folgende Präsident.
-(11) Der Präsident und die Vizepräsidenten der Österreichischen Ärztekammer haben nach ihrer Wahl in die Hand des Bundesministers für Arbeit, Gesundheit und Soziales das Gelöbnis auf Einhaltung der Gesetze und die getreue Erfüllung ihrer Obliegenheiten abzulegen.
-(12) Entzieht die Vollversammlung dem Präsidenten das Vertrauen, so haben die Vizepräsidenten in der Reihenfolge ihrer Wahl die Geschäfte weiterzuführen. Der geschäftsführende Vizepräsident ist verpflichtet, binnen vier Wochen eine außerordentliche Vollversammlung zur Neuwahl des Präsidenten einzuberufen. Die Vollversammlung muss binnen zwei Monaten ab Vertrauensentzug abgehalten werden. Wird auch dem oder den Vizepräsidenten das Vertrauen entzogen, so tritt an die Stelle des Vizepräsidenten der an Lebensjahren älteste Präsident der Landesärztekammern. Die näheren Bestimmungen über den Vertrauensentzug sowie über die Nachwahlen und Nachbesetzungen sind in der Wahlordnung zu regeln.
-(13) Hinsichtlich des Abschlusses und der Lösung von Dienstverträgen und der Einberufung von und der Vorsitzführung bei Sitzungen des Vorstandes und der Vollversammlung gilt § 83 Abs. 7 und 8 sinngemäß.
+§ 125. (1) Der Präsident vertritt die Österreichische Ärztekammer nach außen. Er hat die Einheit des Standes, insbesondere durch Koordinierung der Bundeskurien, zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Bundeskurien, die Durchführung der Beschlüsse der Organe der Österreichischen Ärztekammer.
+(2) Der Präsident, ein Vizepräsident sowie der Finanzreferent und sein Stellvertreter werden von der Vollversammlung aus dem Kreis der Präsidenten der Ärztekammern in je einem Wahlgang für die Dauer von fünf Jahren gewählt. Hiebei sind der Präsident, ein Vizepräsident, der Finanzreferent und dessen Stellvertreter in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen zu wählen. Wird bei der ersten Wahl des Präsidenten, des zu wählenden Vizepräsidenten, des Finanzreferenten und dessen Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
+(3) Die Obmänner der Bundeskurien sind Vizepräsidenten.
+(4) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Jede Ausfertigung von Geschäftsstücken der Österreichischen Ärztekammer, die eine finanzielle Angelegenheit betrifft, ist vom Finanzreferenten unter Beisetzung der Funktionsbezeichnung „Finanzreferent“ mitzuzeichnen. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei der Finanzreferent beratend beizuziehen ist. Sofern der Präsident und der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
+(5) Geschäftsstücke der Bundeskurien sind vom Präsidenten gegenzuzeichnen. Der Präsident kann die Gegenzeichnung nur ablehnen, wenn der dem Geschäftsstück zu Grunde liegende Beschluss
+- 1. die Kurienkompetenzen übersteigt,
+- 2. rechtswidrig zustande gekommen ist oder
+- 3. binnen zwei Wochen nach Vorlage das Verfahrens gemäß Abs. 6 eingeleitet wird.
+(6) Dem Präsidenten sind alle Bundeskurienbeschlüsse binnen vier Wochen ab Beschlussfassung vorzulegen. Der Präsident kann bei Bundeskurienbeschlüssen, die die Interessen der anderen Bundeskurie wesentlich berühren, den Beschluss durch Veto aussetzen und die Angelegenheit dem Kammervorstand zur endgültigen Entscheidung vorlegen. Dies gilt nicht für Beschlüsse, die arbeits- oder dienstrechtliche Angelegenheiten betreffen. Der Präsident kann von seinem Recht innerhalb zweier Wochen ab Vorlage bei sonstigem Verlust Gebrauch machen.
+(7) Ist zweifelhaft, ob eine Angelegenheit in die Kompetenz des Vorstandes oder einer Bundeskurie bzw. welcher Bundeskurie fällt, so entscheidet der Präsident hierüber. Kurienangelegenheiten, die die Interessen der anderen Bundeskurie wesentlich berühren, kann der Präsident vor Beschlussfassung in der Bundeskurie dem Vorstand zur Erstattung einer koordinierenden Empfehlung vorlegen.
+(8) Der Präsident wird im Falle seiner Verhinderung von den Vizepräsidenten in folgender Reihenfolge vertreten:
+- 1. von dem von der Vollversammlung gewählten Vizepräsidenten,
+- 2. vom Vizepräsidenten, der jener Kurie zugeordnet ist, der der Präsident nicht angehört,
+- 3. vom Vizepräsidenten, der jener Kurie zugeordnet ist, der der Präsident angehört.
+Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Recht der Vertretung des Präsidenten auf den an Lebensjahren ältesten Präsidenten einer Ärztekammer, der keine Funktion gemäß Z 1 bis 3 innehat, über.
+(9) Endet die Funktion des Präsidenten, des von der Vollversammlung gewählten Vizepräsidenten, Finanzreferenten oder stellvertretenden Finanzreferenten der Österreichischen Ärztekammer als Präsident einer Ärztekammer, so hat die Vollversammlung aus ihrer Mitte mit absoluter Mehrheit der abgegebenen gültigen Stimmen vor Ablauf der Funktionsdauer für die restliche Dauer erneut einen Präsidenten, einen Vizepräsidenten, den Finanzreferenten oder stellvertretenden Finanzreferenten zu wählen.
+(10) Der Präsident und die Vizepräsidenten der Österreichischen Ärztekammer haben nach ihrer Wahl in die Hand des Bundesministers für Gesundheit und Frauen das Gelöbnis auf Einhaltung der Gesetze und die getreue Erfüllung ihrer Obliegenheiten abzulegen.
+(11) Entzieht die Vollversammlung dem Präsidenten das Vertrauen, so hat die Satzung die Reihenfolge festzulegen, in der die Vizepräsidenten die Geschäfte weiter zu führen haben. Der geschäftsführende Vizepräsident ist verpflichtet, binnen vier Wochen eine außerordentliche Vollversammlung zur Neuwahl des Präsidenten einzuberufen. Die Vollversammlung muss binnen zwei Monaten ab Vertrauensentzug abgehalten werden. Wird nicht nur dem Präsidenten sondern auch allen Vizepräsidenten das Vertrauen entzogen, so hat der an Lebensjahren älteste Präsident der Ärztekammern die Geschäfte weiter zu führen. Näheres über den Vertrauensentzug sowie über die Nachwahlen oder Nachbesetzungen ist in der Wahlordnung zu regeln.
+(12) Der Präsident kann an allen Sitzungen der Bundeskurien mit Antrags- aber ohne Stimmrecht teilnehmen. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Bundeskurien setzen.
+(13) Der Präsident schließt und löst die Dienstverträge mit den Kammerangestellten nach Maßgabe der Beschlussfassung des Präsidiums.
+(14) Der Präsident beruft die Sitzungen der Vollversammlung, des Vorstandes und des Präsidiums ein und führt den Vorsitz.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40049293","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 126","id":"NOR40072045","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Bundeskurien**
-§ 126. (1) Die Obmänner und Obmannstellvertreter der Kurienversammlungen der Landesärztekammern bilden jeweils die Bundeskurie der angestellten Ärzte, der niedergelassenen Ärzte und der Zahnärzte. Die Bundeskurien werden erstmals vom Präsidenten einberufen. Jede Bundeskurie wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen einen Bundeskurienobmann und dessen Stellvertreter. In der Bundeskurie der angestellten Ärzte ist im Fall der Wahl eines ausschließlich den ärztlichen Beruf selbstständig ausübenden Arztes zum Bundeskurienobmann der Bundeskurienobmannstellvertreter aus dem Kreis der Turnusärzte zu wählen und umgekehrt. In der Bundeskurie der niedergelassenen Ärzte ist im Fall der Wahl eines Arztes für Allgemeinmedizin oder approbierten Arztes zum Bundeskurienobmann der Bundeskurienobmannstellvertreter aus dem Kreis der Fachärzte zu wählen und umgekehrt. Wird bei der ersten Wahl des Bundeskurienobmannes oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
-(2) Die Bundeskurie ist beschlußfähig, wenn die Obmänner oder Stellvertreter von mindestens sechs Landeskurien anwesend sind. Beschlüsse auf Vorlage einer Kurienangelegenheit bei der Vollversammlung oder beim Vorstand der Österreichischen Ärztekammer sowie Beschlüsse, mit denen dem Bundeskurienobmann oder seinem Stellvertreter das Vertrauen entzogen wird (§ 127 Abs. 3), bedürfen der Zweidrittelmehrheit der abgegebenen gültigen Stimmen. Im übrigen ist für Beschlüsse der Bundeskurie die einfache Mehrheit der abgegebenen gültigen Stimmen erforderlich, wobei über jeden Antrag gesondert abzustimmen ist. In dringenden Fällen können Beschlüsse der Kurie auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder der Kurienversammlung anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mindestens der Hälfte der Kammerräte bei der Österreichischen Ärztekammer eingelangt ist. Solche Beschlüsse werden mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst.
-(3) Der Bundeskurie der angestellten Ärzte obliegt, sofern die Interessen der Angehörigen von zwei oder mehr Landeskurien der angestellten Ärzte berührt sind, die Wahrnehmung und Förderung der gemeinsamen beruflichen, wirtschaftlichen und sozialen Interessen der angestellten Ärzte, wobei Verhandlungs- und Abschlußbefugnisse der jeweiligen freiwilligen Berufsvereinigung der Arbeitnehmer sowie der Organe der Arbeitnehmerschaft (§ 40 Arbeitsverfassungsgesetz) und der Personalvertretungen unberührt bleiben. Dazu zählen insbesondere
-- 1. die Begutachtung einschlägiger Gesetzes- und Verordnungsentwürfe,
-- 2. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Österreichischen Ärztekammer,
-- 3. die Festsetzung einer Bundeskurienumlage zur Bestreitung der kurienspezifischen Maßnahmen der Bundeskurie (§ 132 Abs. 2),
-- 4. die Bestellung von Referenten für bestimmte Bundeskurienaufgaben,
-- 5. Mitwirkung an Maßnahmen zur Qualitätssicherung.
-(4) Der Bundeskurie der niedergelassenen Ärzte obliegt, sofern die Interessen der Angehörigen von zwei oder mehr Landeskurien der niedergelassenen Ärzte berührt sind, die Wahrnehmung und Förderung der gemeinsamen beruflichen, wirtschaftlichen und sozialen Interessen der niedergelassenen Ärzte. Dazu zählen insbesondere
-- 1. die Vertretung der Arbeitgeberinteressen der niedergelassenen Ärzte, insbesondere der Abschluß von Kollektivverträgen gemeinsam mit dem Präsidenten (§ 118 Abs. 2 Z 18),
-- 2. der Abschluß und die Lösung von Gesamtverträgen mit den Trägern der Sozialversicherung und Krankenfürsorge einschließlich der Vereinbarungen über die Zahl und Verteilung der Vertragsärzte,
-- 2a. der Abschluss und die Lösung von Gesamtverträgen mit den Trägern der Sozialversicherung und Krankenfürsorge für hausapothekenführende Ärzte,
-- 3. der Abschluß und die Lösung von Vereinbarungen über die Honorierung vorübergehender ärztlicher Leistungen in Krankenanstalten und gegebenenfalls deren Aufteilung,
-- 4. die Mitwirkung bei der Erarbeitung einer Verordnung zur Qualitätssicherung der ärztlichen Versorgung durch niedergelassene Ärzte,
+§ 126. (1) Die Obmänner und Obmannstellvertreter der Kurienversammlungen der Ärztekammern bilden jeweils die Bundeskurie der angestellten Ärzte und der niedergelassenen Ärzte. Die Bundeskurien werden erstmals in der Funktionsperiode vom Präsidenten einberufen. Jede Bundeskurie wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen einen Bundeskurienobmann sowie zwei Stellvertreter. In der Bundeskurie der angestellten Ärzte ist im Falle der Wahl eines den ärztlichen Beruf ausschließlich selbständig ausübenden Arztes zum Bundeskurienobmann der erste Stellvertreter aus dem Kreis der Turnusärzte zu wählen und umgekehrt. Sofern nicht bereits der Bundeskurienobmann oder der erste Stellvertreter ein Arzt mit Leitungsfunktion in einer Krankenanstalt ist, ist jedenfalls ein solcher Arzt, sofern ein solcher zur Verfügung steht, zum zweiten Stellvertreter zu wählen. Steht nur ein einziger Arzt mit Leitungsfunktion in einer Krankenanstalt hiefür zur Verfügung, so gilt dieser als zweiter Stellvertreter gewählt, sofern er auf diese Funktion nicht verzichtet. In der Bundeskurie der niedergelassenen Ärzte ist im Falle der Wahl eines Arztes für Allgemeinmedizin oder approbierten Arztes zum Bundeskurienobmann der erste Stellvertreter aus dem Kreis der Fachärzte zu wählen und umgekehrt. Wird bei der ersten Wahl des Bundeskurienobmannes oder seiner Stellvertreter keine absolute Mehrheit der abgegebenen gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
+(2) Die Bundeskurie ist beschlussfähig, wenn die Obmänner oder zumindest ein Stellvertreter von mindestens sechs Landeskurien anwesend sind. Beschlüsse, mit denen dem Bundeskurienobmann oder einem seiner Stellvertreter das Vertrauen entzogen wird (§ 127 Abs. 3), bedürfen der Zweidrittelmehrheit der abgegebenen gültigen Stimmen. Im Übrigen ist für Beschlüsse der Bundeskurie die absolute Mehrheit der abgegebenen gültigen Stimmen erforderlich, wobei über jeden Antrag gesondert abzustimmen ist. In dringenden Fällen können Beschlüsse der Kurie auch durch schriftliche Abstimmung gefasst werden. Dazu sind alle Mitglieder der Kurienversammlung anzuschreiben. Ein Beschluss kommt gültig zustande, wenn die Antwort von mindestens der Hälfte der Kammerräte bei der Österreichischen Ärztekammer eingelangt ist. Solche Beschlüsse werden mit absoluter Mehrheit der abgegebenen gültigen Stimmen gefasst.
+(3) Der Bundeskurie der angestellten Ärzte obliegen ausschließlich folgende Angelegenheiten, wobei Verhandlungs- und Abschlussbefugnisse der jeweiligen freiwilligen Berufsvereinigung der Arbeitnehmer (§ 4 Abs. 2 ArbVG) sowie der Organe der Arbeitnehmerschaft (§ 40 ArbVG) und der Personalvertretungen unberührt bleiben:
+- 1. die Wahrnehmung und Förderung der beruflichen, wirtschaftlichen und sozialen Interessen der angestellten Ärzte, insbesondere der Abschluss und die Lösung von Vereinbarungen, die Entgelte (im Speziellen Gehälter und Zulagen) der angestellten Ärzte betreffen,
+- 2. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Österreichischen Ärztekammer, insbesondere Stellungnahmen zu Anträgen gemäß den §§ 32 und 35,
+- 3. die Begutachtung von Gesetzesentwürfen, die ausschließlich angestellte Ärzte betreffen,
+- 4. die Festsetzung einer Bundeskurienumlage zur Bestreitung kurienspezifischer Angelegenheiten (§ 132 Abs. 2),
+- 5. die Bestellung von Referenten für bestimmte Kurienaufgaben sowie
+- 6. die Entscheidung in gemäß § 123 Abs. 4 übertragenen Angelegenheiten.
+(4) Der Bundeskurie der niedergelassenen Ärzte obliegen mit dem Ziel der Wahrnehmung und Förderung der beruflichen, wirtschaftlichen und sozialen Interessen der niedergelassenen Ärzte ausschließlich folgende Angelegenheiten:
+- 1. die Vertretung der Arbeitgeberinteressen der niedergelassenen Ärzte, insbesondere der Abschluss von Kollektivverträgen (§ 118 Abs. 2 Z 18),
+- 2. der Abschluss und die Lösung von Gesamtverträgen und sonstigen Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorgeanstalten einschließlich Vereinbarungen über die Zahl und Verteilung der Vertragsärzte (nicht aber Vereinbarungen über die Auswahl von Bewerbern um Kassenstellen),
+- 3. die Wahrnehmung von Angelegenheiten der hausapothekenführenden Ärzte, insbesondere der Abschluss und die Lösung von Gesamtverträgen und sonstigen Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorgeeinrichtungen,
+- 4. der Abschluss und die Lösung von Vereinbarungen über die Honorierung vorübergehender ärztlicher Leistungen in Krankenanstalten,
 - 5. die Erlassung von Honorarrichtlinien für privatärztliche Leistungen,
-- 6. die Begutachtung einschlägiger Gesetzes- und Verordnungsentwürfe,
-- 7. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Österreichischen Ärztekammer,
-- 8. die Festsetzung einer Bundeskurienumlage zur Bestreitung der kurienspezifischen Maßnahmen der Bundeskurie (§ 132 Abs. 2),
-- 9. die Bestellung von Referenten für bestimmte Bundeskurienaufgaben,
-- 10. die Schaffung von Einrichtungen zur Schulung des ärztlichen Hilfspersonals.
-(5) Der Bundeskurie der Zahnärzte obliegt, sofern die Interessen der Angehörigen von zwei oder mehr Landeskurien der Zahnärzte berührt sind, die Wahrnehmung und Förderung der gemeinsamen beruflichen, wirtschaftlichen und sozialen Interessen der Zahnärzte, wobei in den Belangen der angestellten Zahnärzte die Verhandlungs- und Abschlußbefugnisse der jeweiligen freiwilligen Berufsvereinigung der Arbeitnehmer sowie der Organe der Arbeitnehmerschaft (§ 40 Arbeitsverfassungsgesetz) und der Personalvertretungen unberührt bleiben. Dazu zählen insbesondere
-- 1. die Vertretung der Arbeitgeberinteressen der niedergelassenen Zahnärzte, insbesondere der Abschluß von Kollektivverträgen gemeinsam mit dem Präsidenten (§ 118 Abs. 2 Z 18),
-- 2. der Abschluß und die Lösung von Verträgen zur Regelung der Beziehungen der Zahnärzte zu den Trägern der Sozialversicherung und Krankenfürsorge,
-- 3. die Erlassung von Honorarrichtlinien für privatzahnärztliche Leistungen,
-- 4. die Mitwirkung bei der Erarbeitung einer Verordnung zur Qualitätssicherung der zahnärztlichen Versorgung durch niedergelassene Zahnärzte,
-- 5. die Erlassung von Richtlinien in den im § 84 Abs. 5 Z 10 bis 12 genannten Angelegenheiten,
-- 6. die Beschlußfassung in sonstigen Angelegenheiten, die von einer Ärztekammer in den Bundesländern oder von der Österreichischen Ärztekammer an die Bundeskurie der Zahnärzte herangetragen werden,
-- 7. die Begutachtung einschlägiger Gesetzes- und Verordnungsentwürfe,
-- 8. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Österreichischen Ärztekammer,
-- 9. die Erstattung eines Jahresberichtes an das Bundesministerium für Arbeit, Gesundheit und Soziales,
-- 10. die Mitwirkung bei den Einrichtungen der medizinischen Universitäten zur fachlichen Fortbildung der Zahnärzte,
-- 11. die Festsetzung einer Bundeskurienumlage zur Bestreitung der kurienspezifischen Maßnahmen der Bundeskurie (§ 132 Abs. 2),
-- 12. die Bestellung von Referenten für bestimmte Bundeskurienaufgaben,
-- 13. die Vertretung der österreichischen Zahnärzteschaft gegenüber ausländischen zahnärztlichen Berufsorganisationen auch hinsichtlich der Beratung von Berufsfragen.
-(6) Bei Abstimmungen in den Bundeskurien stehen den Vertretern der einzelnen Landeskurienversammlungen zumindest zwei Stimmen zu. Das Stimmgewicht der Vertreter der einzelnen Landeskurienversammlungen erhöht sich
+- 6. die Durchführung von Ausbildungen und Schulungen des ärztlichen Hilfspersonals,
+- 7. die Einrichtung eines ärztlichen Not- und Bereitschaftsdienstes,
+- 8. die Wahrnehmung von Angelegenheiten der Wahlärzte,
+- 9. die Erstattung von Berichten und Vorschlägen an die gemeinsamen Organe der Ärztekammer, insbesondere Stellungnahmen zu Anträgen gemäß § 33,
+- 10. die Wahrnehmung von Angelegenheiten der Distrikts-, Gemeinde-, Kreis- und Sprengelärzte,
+- 11. die Begutachtung von Gesetzesentwürfen, die ausschließlich niedergelassene Ärzte betreffen,
+- 12. die Festsetzung einer Bundeskurienumlage zur Bestreitung kurienspezifischer Angelegenheiten (§ 132 Abs. 2),
+- 13. die Bestellung von Referenten für bestimmte Kurienaufgaben sowie
+- 14. die Entscheidung in gemäß § 123 Abs. 4 übertragenen Angelegenheiten.
+(5) Bei Abstimmungen in den Bundeskurien stehen den Vertretern der einzelnen Landeskurienversammlungen zumindest zwei Stimmen zu. Das Stimmgewicht der Vertreter der einzelnen Landeskurienversammlungen erhöht sich
 - 1. auf drei Stimmen bei 300 bis 599 Kurienangehörigen,
 - 2. auf vier Stimmen bei 600 bis 899 Kurienangehörigen usw.
-(7) Die der Landeskurienversammlung der angestellten Ärzte zustehenden Stimmen können entsprechend der von der Landeskurienversammlung vertretenen Turnusärzte zur Anzahl der von der Landeskurienversammlung vertretenen, ihren Beruf ausschließlich selbständig ausübenden angestellten Ärzte auf den Landeskurienobmann und seinen Stellvertreter verteilt werden. Die der Landeskurienversammlung der niedergelassenen Ärzte zustehenden Stimmen können entsprechend der Anzahl der von der Landeskurienversammlung vertretenen Ärzte für Allgemeinmedizin und approbierten Ärzte zur Anzahl der von der Landeskurienversammlung vertretenen Fachärzte auf den Landeskurienobmann und seinen Stellvertreter verteilt werden.
-(8) Der Präsident kann an allen Sitzungen der Bundeskurien teilnehmen. Er kann Anträge stellen, hat jedoch kein Stimmrecht. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Bundeskurien setzen.
+(6) Die der Landeskurienversammlung der angestellten Ärzte zustehenden Stimmen können entsprechend der von der Landeskurienversammlung vertretenen Turnusärzte zur Anzahl der von der Landeskurienversammlung vertretenen, ihren Beruf ausschließlich selbständig ausübenden angestellten Ärzte auf den Landeskurienobmann und seinen ersten Stellvertreter verteilt werden. Die der Landeskurienversammlung der niedergelassenen Ärzte zustehenden Stimmen können entsprechend der Anzahl der von der Landeskurienversammlung vertretenen Ärzte für Allgemeinmedizin und approbierten Ärzte zur Anzahl der von der Landeskurienversammlung vertretenen Fachärzte auf den Landeskurienobmann und seinen ersten Stellvertreter verteilt werden.
+(7) Der Präsident kann an allen Sitzungen der Bundeskurien teilnehmen. Er kann Anträge stellen, hat jedoch kein Stimmrecht. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Bundeskurien setzen.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40022949","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 127","id":"NOR40072046","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Bundeskurienobmann und Stellvertreter**
-§ 127. (1) Dem Bundeskurienobmann obliegt die Durchführung der Beschlüsse und die Leitung der Geschäfte der Bundeskurie. Er beruft mindestens zweimal im Jahr die Bundeskurie ein, setzt die Tagesordnung fest und führt den Vorsitz. Der Bundeskurienobmann wird im Falle seiner Verhinderung durch den Stellverteter vertreten. Ist auch dieser verhindert, tritt für die Dauer der Verhinderung das an Jahren älteste Mitglied der Bundeskurie in die Obmannfunktionen ein.
+§ 127. (1) Dem Bundeskurienobmann obliegt die Durchführung der Beschlüsse und die Leitung der Geschäfte der Bundeskurie. Er beruft mindestens viermal im Jahr die Bundeskurie ein, setzt die Tagesordnung fest und führt den Vorsitz. Der Bundeskurienobmann wird im Falle seiner Verhinderung durch seine Stellvertreter in der in § 126 Abs. 1 festgelegten Reihenfolge vertreten. Sind auch diese verhindert, tritt für die Dauer der Verhinderung das an Jahren älteste Mitglied der Bundeskurie in die Obmannfunktionen ein.
 (2) Geschäftsstücke der Bundeskurien sind vom betreffenden Bundeskurienobmann oder seinem Stellvertreter und, soweit finanzielle Angelegenheiten betroffen sind, von einem weiteren dazu bestellten Mitglied der Bundeskurie zu fertigen sowie in jedem Fall vom Präsidenten der Österreichischen Ärztekammer gegenzuzeichnen (§ 125 Abs. 4).
 (3) Entzieht die Bundeskurie dem Bundeskurienobmann das Vertrauen, so hat sein Stellvertreter die Geschäfte weiterzuführen. Der Stellvertreter ist verpflichtet, binnen vier Wochen eine außerordentliche Tagung der Bundeskurie zur Neuwahl des Bundeskurienobmannes einzuberufen. Diese muss binnen zwei Monaten ab Vertrauensentzug abgehalten werden. Wird auch dem Stellvertreter das Vertrauen entzogen, so tritt an die Stelle des Bundeskurienobmannes das an Lebensjahren älteste Mitglied der Bundeskurie. Näheres über den Vertrauensentzug sowie über Nachwahlen und Nachbesetzungen ist in der Wahlordnung zu regeln.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40022950","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 128","id":"NOR40072047","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-**Präsidialausschuß**
-§ 128. (1) Der Präsidialausschuß besteht aus dem Präsidenten und den Vizepräsidenten der Österreichischen Ärztekammer, den Bundeskurienobmännern und dem Finanzreferenten und wird vom Präsidenten einberufen und geleitet.
-(2) Dem Präsidialausschuß obliegt
-- 1. die Entscheidung in dringenden Angelegenheiten der Vollversammlung oder des Vorstandes,
-- 2. die Entscheidung im Falle eines Präsidentenvetos gemäß § 125 Abs. 6,
-- 3. die Koordinierung von Bundeskurienangelegenheiten, sofern diese die Interessen von mehr als einer Bundeskurie wesentlich berühren,
-- 4. die Beschlußfassung in Personalangelegenheiten.
-(3) Jedes Mitglied des Präsidialausschusses hat das Recht, in Angelegenheiten des Abs. 2 Z 3 den Präsidialausschuß zu befassen.
-(4) Der Präsident hat binnen kürzestmöglicher Zeit, im Falle eines Vetos gemäß § 125 Abs. 6 oder einer Befassung gemäß Abs. 3 längstens innerhalb von vier Wochen, den Präsidialausschuß einzuberufen. Der Präsident hat darauf hinzuwirken, daß ein gemeinsamer Standpunkt der betroffenen Bundeskurien erreicht wird.
-(5) Der Präsidialausschuß entscheidet über den Abschluß und die Lösung von Dienstverträgen und ist für alle dienstrechtlichen Angelegenheiten und Besoldungsangelegenheiten des Personals zuständig.
-(6) Für die gültige Beschlussfassung im Präsidialausschuss ist die Stimmabgabe von mindestens vier Mitgliedern des Präsidialausschusses erforderlich. Der Präsidialausschuss entscheidet mit absoluter Mehrheit der abgegebenen gültigen Stimmen, wobei über jeden Antrag gesondert abzustimmen ist. Bei Stimmengleichheit hat der Präsident das Dirimierungsrecht. Beschlüsse in Personalangelegenheiten sind auf Verlangen eines Vorstandsmitgliedes vorzulegen. Alle anderen Beschlüsse sind vom Präsidenten ohne Verzug dem Vorstand zur Kenntnis zu bringen.
+**Präsidium**
+§ 128. (1) Das Präsidium besteht aus dem Präsidenten, den Vizepräsidenten und dem Finanzreferenten. Es wird vom Präsidenten einberufen und geleitet.
+(2) Dem Präsidium obliegt
+- 1. die Entscheidung in dringenden Angelegenheiten des Vorstandes sowie
+- 2. die Beschlussfassung in Personalangelegenheiten.
+(3) Das Präsidium entscheidet über den Abschluss und die Lösung von Dienstverträgen und ist für alle dienstrechtlichen Angelegenheiten und Besoldungsangelegenheiten des Personals zuständig.
+(4) Für die gültige Beschlussfassung im Präsidium ist die Stimmabgabe von mindestens drei Mitgliedern des Präsidiums erforderlich. Das Präsidium entscheidet mit absoluter Mehrheit der abgegebenen gültigen Stimmen, wobei über jeden Antrag gesondert abzustimmen ist. Bei Stimmengleichheit hat der Präsident das Dirimierungsrecht. Beschlüsse in Personalangelegenheiten sind auf Verlangen eines Vorstandsmitgliedes vorzulegen. Alle anderen Beschlüsse sind vom Präsidenten ohne Verzug dem Vorstand zur Kenntnis zu bringen.
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40061501","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 128a","id":"NOR40072048","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Ausbildungskommission**
-§ 128a. (1) Die Ausbildungskommission besteht aus je einem Vertreter der in den Ärztekammern in den Bundesländern eingerichteten Ausbildungskommissionen (§ 82 Abs. 2) sowie aus zwei vom Vorstand der Österreichischen Ärztekammer aus seiner Mitte nominierten Mitgliedern. Der Vorsitzende der Ausbildungskommission und dessen Stellvertreter werden vom Vorstand nominiert. Für jedes weitere Mitglied ist ein entsprechendes Ersatzmitglied zu bestellen.
+§ 128a. (1) Die Ausbildungskommission besteht aus den Vorsitzenden der in den Ärztekammern in den Bundesländern eingerichteten Ausbildungskommissionen (§ 82 Abs. 2) sowie aus zwei vom Vorstand der Österreichischen Ärztekammer aus seiner Mitte nominierten Mitgliedern. Die Ausbildungskommission wählt für die Dauer der Funktionsperiode der Vollversammlung aus der Mitte der Vorsitzenden der Ausbildungskommissionen der Ärztekammern in den Bundesländern in getrennten Wahlgängen mit einfacher Mehrheit der abgegebenen gültigen Stimmen den Vorsitzenden und seinen Stellvertreter.
 (2) Der Vorsitzende beruft die Sitzungen der Ausbildungskommission ein, setzt die Tagesordnung fest und leitet die Sitzungen. Im Falle der Verhinderung des Vorsitzenden und des Stellvertreters tritt für die Dauer der Verhinderung das an Jahren älteste Mitglied der Ausbildungskommission in die Funktion des Vorsitzenden ein.
 (3) Der Präsident der Österreichischen Ärztekammer und der Vorsitzende des Bildungsausschusses sind berechtigt, an den Sitzungen der Ausbildungskommission teilzunehmen und Anträge zu stellen.
 (4) Der Ausbildungskommission obliegt
 - 1. die Entscheidung in Verfahren gemäß §§ 9 bis 13, 14, 14a, 15, 32, 33 und 35,
-- 2. die Feststellung der Gleichwertigkeit gemäß §§ 5a Z 3, 19a Z 3 und 39 Abs. 2,
+- 2. die Feststellung der Gleichwertigkeit gemäß §§ 5a Z 3 und 39 Abs. 2,
 - 3. die Beantwortung von individuellen an die Ausbildungskommission herangetragenen Anfragen, sofern sie über den Einzelfall hinausgehende Bedeutung haben, sowie
 - 4. die Erstattung von Berichten und Vorschlägen an andere Organe der Österreichischen Ärztekammer.
 (5) Die Ausbildungskommission ist beschlussfähig, wenn zumindest sieben Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme.
@@ -1785,18 +1730,19 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 (7) Nähere Vorschriften über die Struktur und Aufgaben der Ausbildungskommission sind von der Österreichischen Ärztekammer durch Geschäftsordnung festzulegen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40049294","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 129","id":"NOR40072049","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **Bundessektionen und Bundesfachgruppen**
-§ 129. (1) Zur Förderung der beruflichen, sozialen und wirtschaftlichen Interessen der Ärzteschaft können Bundessektionen für die Turnusärzte, die Ärzte für Allgemeinmedizin und approbierten Ärzte sowie für die Fachärzte (§ 1 Z 2) errichtet werden. Ebenso können im Rahmen der Bundessektion Fachärzte jeweils Bundesfachgruppen für einzelne Gruppen von Sonderfächern gebildet werden.
-(2) Die Aufgaben der Bundessektionen bestehen in der Beratung der Organe der Österreichischen Ärztekammer sowie in der Erstattung von Gutachten an diese Organe in allen Angelegenheiten, die die beruflichen, sozialen und wirtschaftlichen Belange der betreffenden Ärzte berühren, insbesondere auch in den Angelegenheiten der Qualitätssicherung.
-(3) Mitglieder der Bundessektionen sind die Sektionsobmänner der jeweiligen Landessektionen. Mitglieder der Bundessektion Fachärzte sind außerdem die Bundesfachgruppenobmänner. Die Ärztekammern haben, sofern bei ihnen entsprechende Fachgruppen eingerichtet sind, in jede Bundesfachgruppe aus dem Kreis der Fachärzte eines Sonderfaches je ein Mitglied zu entsenden.
-(4) Die Mitglieder einer jeden Bundessektion wählen in gesonderten Wahlgängen je aus ihrer Mitte mit absoluter Mehrheit der abgegebenen gültigen Stimmen den Obmann der Bundessektion und einen oder mehrere Stellvertreter. In gleicher Weise ist bei der Bildung der zusammengefassten Bundesfachgruppen vorzugehen. Wird bei der ersten Wahl des Obmannes der Bundessektion oder seines Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
-(5) Nähere Vorschriften über die Bildung von Bundessektionen und Bundesfachgruppen bei der Österreichischen Ärztekammer sind durch die Satzung zu erlassen. In der Satzung ist insbesondere zu regeln
+§ 129. (1) Zur medizinisch-fachlichen Beratung der Organe der Österreichischen Ärztekammer sowie zur Erstattung von medizinisch-fachlichen Gutachten an diese Organe, insbesondere auch in den Angelegenheiten der Qualitätssicherung, können Bundessektionen für die Turnusärzte, die Ärzte für Allgemeinmedizin und approbierten Ärzte sowie für die Fachärzte errichtet werden. Im Rahmen der Bundessektion Fachärzte können zur medizinisch-fachspezifischen Beratung jeweils Bundesfachgruppen für einzelne Sonderfächer oder Gruppen von Sonderfächern gebildet werden.
+(2) Mitglieder der Bundessektionen sind die Sektionsobmänner der jeweiligen Landessektionen. Mitglieder der Bundessektion Fachärzte sind außerdem die Bundesfachgruppenobmänner. Die Ärztekammern haben, sofern bei ihnen entsprechende Fachgruppen eingerichtet sind, in jede Bundesfachgruppe aus dem Kreis der Fachärzte eines Sonderfaches je ein Mitglied zu entsenden.
+(3) Die Vollversammlung der Österreichischen Ärztekammer wählt aus dem Kreis der Vorstandsmitglieder
+- 1. für die Bundessektion Fachärzte einen Obmann und einen Stellvertreter des Obmanns, wobei diese nicht derselben Bundeskurie angehören dürfen, und
+- 2. für die Bundessektion Turnusärzte sowie die Bundessektion Ärzte für Allgemeinmedizin und approbierte Ärzte je einen Obmann.
+(4) Nähere Vorschriften über die Bildung von Bundessektionen und Bundesfachgruppen bei der Österreichischen Ärztekammer sind durch die Satzung zu erlassen. In der Satzung ist insbesondere zu regeln:
 - 1. der organisatorische Aufbau, die Bildung der Delegiertenversammlungen und das Stimmengewicht der Delegierten der einzelnen Ärztekammern,
-- 2. die Zahl der Stellvertreter des Obmannes der Bundessektionen und Bundesfachgruppen,
+- 2. die Zahl der Stellvertreter des Obmannes der Bundessektionen Turnusärzte sowie Ärzte für Allgemeinmedizin und der Bundesfachgruppen,
 - 3. die Aufgabenkreise der Bundessektionen und der Bundesfachgruppen,
-- 4. die Wahl der Organe,
+- 4. die Wahl der Organe sowie
 - 5. die Deckung der Kosten.
 
 ## § 130
@@ -1827,13 +1773,13 @@ vorzulegen.
 Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstgrenzen der zulässigen Ausgaben, wobei für jeden Monat ein Zwölftel dieser Ausgabenansätze als Grundlage dient. Die zur Erfüllung von Verpflichtungen erforderlichen Ausgaben sind jedoch nach Maßgabe ihrer Fälligkeit zu leisten.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12142770","since":"1998-11-11"} -->
+<!-- {"label":"§ 132","id":"NOR40072050","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 132. (1) Zur Bestreitung des Sachaufwandes, des Aufwandes für die Organe, des Personalaufwandes und der anderen finanziellen Erfordernisse für die Durchführung der der Österreichischen Ärztekammer übertragenen Aufgaben, ausgenommen für den Wohlfahrtsfonds, hebt die Österreichische Ärztekammer von den Landesärztekammern Kammerumlagen ein. Die notwendigen Kosten aus der Geschäftsführung der Österreichischen Ärztekammer sind von den Landesärztekammern im Verhältnis der Anzahl der bei ihnen gemeldeten Kammerangehörigen zu tragen. Bei der Festsetzung der Kammerumlage ist auf die wirtschaftliche Leistungsfähigkeit und die Art der Berufsausübung der Kammerangehörigen Bedacht zu nehmen.
 (2) Die Bundeskurien können zur Bestreitung der kurienspezifischen Maßnahmen eine Bundeskurienumlage von den Landeskurien einheben.
 (3) Erste Instanz für Verfahren über Umlagen gemäß Abs. 1 ist der Präsident. Gegen Beschlüsse des Präsidenten steht das Recht der Beschwerde an den Vorstand zu.
 (4) Erste Instanz für Verfahren über die Kammerumlage gemäß Abs. 2 ist der Bundeskurienobmann. Gegen Beschlüsse des Bundeskurienobmannes steht das Recht der Beschwerde an die Bundeskurie zu.
-(5) Für Verfahren gemäß Abs. 3 und 4 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
+(5) Für Verfahren gemäß Abs. 3 und 4 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden. Rückständige Kammerumlagen können nach Ausstellung eines Rückstandsausweises durch den Präsidenten nach dem Verwaltungsvollstreckungsgesetz 1991 eingebracht werden. Für rückständige Kammerumlagen kann die Umlagenordnung die Einhebung von Verzugszinsen vorsehen. Die Verzugszinsen können bis zu 8 vH p.a. betragen.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40022953","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -1865,13 +1811,13 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Außerordentliche Kammerangehörige sind hinsichtlich der disziplinarrechtlichen Bestimmungen den Ärzten gemäß Abs. 1 gleichgestellt.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40023184","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 136","id":"NOR40072051","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **2. Abschnitt**
 **Disziplinarvergehen**
 § 136. (1) Ärzte machen sich eines Disziplinarvergehens schuldig, wenn sie im Inland oder im Ausland
 - 1. das Ansehen der in Österreich tätigen Ärzteschaft durch ihr Verhalten der Gemeinschaft, den Patienten oder den Kollegen gegenüber beeinträchtigen oder
-- 2. die Berufspflichten verletzen, zu deren Einhaltung sie sich anläßlich der Promotion zum Doctor medicinae universae oder zum Doctor medicinae dentalis verpflichtet haben oder zu deren Einhaltung sie nach diesem Bundesgesetz oder nach anderen Vorschriften verpflichtet sind.
+- 2. die Berufspflichten verletzen, zu deren Einhaltung sie sich anläßlich der Promotion zum Doctor medicinae universae verpflichtet haben oder zu deren Einhaltung sie nach diesem Bundesgesetz oder nach anderen Vorschriften verpflichtet sind.
 (2) Ärzte machen sich jedenfalls eines Disziplinarvergehens nach Abs. 1 Z 1 oder Z 2 schuldig, wenn sie
 - 1. den ärztlichen Beruf ausüben, obwohl über sie rechtskräftig die Disziplinarstrafe der befristeten Untersagung der Berufsausübung (§ 139 Abs. 1 Z 3) verhängt worden ist oder
 - 2. eine oder mehrere strafbare Handlungen vorsätzlich begangen haben und deswegen von einem in- oder ausländischen Gericht zu einer Freiheitsstrafe von mehr als sechs Monaten oder zu einer Geldstrafe von zumindest 360 Tagessätzen oder zu einer Geldstrafe von mehr als 36 340 Euro verurteilt worden sind.
@@ -2325,7 +2271,7 @@ insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des dritten Haupt
 § 194. Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidungen sind, soweit das Verfahren nicht öffentlich ist (§ 172 Abs. 1) und außer im Falle des § 139 Abs. 10, untersagt. Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40061502","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 195","id":"NOR40072052","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **4. Hauptstück**
 **Aufsichtsrecht**
@@ -2341,7 +2287,7 @@ insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des dritten Haupt
 (6c) Die Verordnungen gemäß § 24 Abs. 2 und § 26 Abs. 3 sind von der Österreichischen Ärztekammer nach Kundmachung der Erlassung der Verordnung gemäß § 24 Abs. 1 des Bundesministers für Gesundheit und Frauen gemäß Abs. 6d kundzumachen.
 (6d) Die Hinweise auf die Beschlussfassungen der Verordnungen gemäß § 24 Abs. 2 und § 26 Abs. 3 sind in der Österreichischen Ärztezeitung kundzumachen. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung sind die Verordnungen durch die Österreichische Ärztekammer im Volltext im Internet allgemein zugänglich kundzumachen. Die Verordnungen gemäß § 24 Abs. 2 und § 26 Abs. 3 treten zum Zeitpunkt des In-Kraft-Tretens der Verordnung gemäß § 24 Abs. 1 in Kraft. Änderungen dieser Verordnungen treten, sofern kein späteres In-Kraft-Treten vorgesehen wird, nach Ablauf des Tages der Kundmachung im Internet in Kraft.
 (6e) Die Erlassung der Ärzteliste-Verordnung gemäß § 29 Abs. 3 (§ 118 Abs. 2 Z 13a) bedarf der Genehmigung des Bundesministers für Gesundheit und Frauen. Die Genehmigung ist zu erteilen, wenn die zu genehmigende Verordnung diesem Bundesgesetz nicht widerspricht. Die Genehmigung gilt als erteilt, wenn die Aufsichtsbehörde nicht innerhalb von drei Monaten nach Einlangen hierüber entscheidet. Der Hinweis auf die Beschlussfassung der Verordnung gemäß § 29 Abs. 3 ist in der Österreichischen Ärztezeitung kundzumachen. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung ist die Verordnung durch die Österreichische Ärztekammer im Volltext im Internet allgemein zugänglich kundzumachen. Soweit die Verordnung keinen späteren In-Kraft-Tretens-Zeitpunkt vorsieht, tritt die Verordnung nach Ablauf des Tages der Kundmachung im Internet in Kraft.
-(6f) Die Erlassung einer Verordnung gemäß § 118c bedarf der Genehmigung des Bundesministers für Gesundheit und Frauen. Die Genehmigung ist zu erteilen, wenn die zu genehmigende Verordnung diesem Bundesgesetz, insbesondere den in § 49 festgelegten Pflichten des Arztes oder Zahnarztes, entspricht. Der Hinweis auf die Beschlussfassung der Verordnung gemäß § 118c ist in der Österreichischen Ärztezeitung kundzumachen. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung ist die Verordnung durch die Österreichische Ärztekammer im Volltext im Internet allgemein zugänglich kundzumachen. Soweit die Verordnung keinen späteren In-Kraft-Tretens-Zeitpunkt vorsieht, tritt die Verordnung nach Ablauf des Tages der Kundmachung im Internet in Kraft.
+(6f) Die Erlassung einer Verordnung gemäß § 118c bedarf der Genehmigung des Bundesministers für Gesundheit und Frauen. Die Genehmigung ist zu erteilen, wenn die zu genehmigende Verordnung diesem Bundesgesetz, insbesondere den in § 49 festgelegten Pflichten des Arztes, entspricht. Der Hinweis auf die Beschlussfassung der Verordnung gemäß § 118c ist in der Österreichischen Ärztezeitung kundzumachen. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung ist die Verordnung durch die Österreichische Ärztekammer im Volltext im Internet allgemein zugänglich kundzumachen. Soweit die Verordnung keinen späteren In-Kraft-Tretens-Zeitpunkt vorsieht, tritt die Verordnung nach Ablauf des Tages der Kundmachung im Internet in Kraft.
 (7) Der Genehmigung des Bundesministers für Arbeit, Gesundheit und Soziales bedarf die Bestellung
 - 1. der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreter (§ 140 Abs. 3);
 - 2. des Disziplinaranwaltes und seiner Stellvertreter beim Disziplinarrat (§ 141);
@@ -2373,13 +2319,13 @@ Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht w
 § 198. Die Ausführungsgesetze zu § 196 sind binnen sechs Monaten zu erlassen (Art. 15 Abs. 6 B-VG).
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40049301","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 199","id":"NOR40072053","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 **6. Hauptstück**
 **Strafbestimmungen**
-§ 199. (1) Wer eine in den §§ 2 Abs. 2 und 3 oder 16 Abs. 1 und 2 umschriebene Tätigkeit ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 630 Euro zu bestrafen. Der Versuch ist strafbar.
+§ 199. (1) Wer eine in den §§ 2 Abs. 2 und 3 umschriebene Tätigkeit ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 630 Euro zu bestrafen. Der Versuch ist strafbar.
 (2) Sofern aus der Tat (Abs. 1) eine schwer wiegende Gefahr für Leib, Leben oder Gesundheit einer Person entstanden ist oder der Täter bereits zweimal wegen unbefugter ärztlicher Tätigkeit bestraft worden ist, ist der Täter mit Geldstrafe bis zu 21 800 Euro zu bestrafen.
-(3) Wer den im § 3 Abs. 1 oder 3, § 12 Abs. 3, § 12a Abs. 4, § 17 Abs. 1 oder 3, § 27 Abs. 2 oder Abs. 7 zweiter Satz, § 29 Abs. 1, § 31 Abs. 3, § 32 Abs. 3, § 35 Abs. 7, § 36, § 37 Abs. 1 letzter Satz oder 2, § 43 Abs. 2, 3, 4 oder 6, § 44, § 45 Abs. 3 oder 4, § 46, § 47 Abs. 1, § 48, § 49, § 50 Abs. 1 oder 3, § 50a, § 51, § 52 Abs. 2, § 53 Abs. 1 bis 3, § 54 Abs. 1, § 55, § 56 Abs. 1, § 57 Abs. 1, § 63, § 89 oder § 194 erster Satz enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
+(3) Wer den im § 3 Abs. 1 oder 3, § 12 Abs. 3, § 12a Abs. 4, § 27 Abs. 2 oder Abs. 7 zweiter Satz, § 29 Abs. 1, § 31 Abs. 3, § 32 Abs. 3, § 35 Abs. 7, § 36, § 37 Abs. 1 letzter Satz oder 2, § 43 Abs. 2, 3, 4 oder 6, § 44, § 45 Abs. 3 oder 4, § 46, § 47 Abs. 1, § 48, § 49, § 50 Abs. 1 oder 3, § 50a, § 51, § 52 Abs. 2, § 53 Abs. 1 bis 3, § 54 Abs. 1, § 55, § 56 Abs. 1, § 57 Abs. 1, § 63, § 89 oder § 194 erster Satz enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
 (4) Wer den Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
 
 ## § 200
@@ -2405,10 +2351,10 @@ Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht w
 § 203. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Gemeinschaft verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40049302","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 204","id":"NOR40072054","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 204. Durch dieses Bundesgesetz werden
-- 1. das Dentistengesetz, BGBl. Nr. 90/1949,
+- 1. das Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
 - 2. das Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997,
 - 3. das Hebammengesetz, BGBl. Nr. 310/1994,
 - 4. das Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
@@ -2434,7 +2380,7 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 § 207. Auf Turnusärzte, die ihre praktische Ausbildung zum Arzt für Allgemeinmedizin oder Facharzt eines Sonderfaches der Heilkunde vor dem 1. Jänner 1997 begonnen haben und diese vor dem 31. Dezember 2006 beenden, sind die Ausbildungserfordernisse gemäß § 4 Abs. 4 Z 2 und Abs. 5 Z 2 nicht anzuwenden. Dies gilt nicht für Personen, die den ärztlichen Beruf gemäß §§ 4 Abs. 7, 32 und 33 auszuüben beabsichtigen.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40072056","since":"2005-12-29","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 208","id":"NOR40072055","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 208. (1) Ausbildungsstätten, die die Voraussetzungen der §§ 6a Abs. 2 Z 5 und Abs. 4 oder 6b Abs. 2 Z 5 und Abs. 4 des Ärztegesetzes 1984 mit Ablauf des 31. Dezember 1997 nicht erfüllt haben, gelten hinsichtlich Ärzten, die ihre Ausbildung auf einer genehmigten Ausbildungsstelle in der betreffenden Einrichtung vor diesem Zeitpunkt begonnen haben, bis zur Beendigung der Ausbildung durch diese Ärzte, unabhängig vom Mangel der Voraussetzungen gemäß § 10 Abs. 2 Z 5 oder Abs. 4 oder § 11 Abs. 2 Z 5 dieses Bundesgesetzes, als anerkannte Ausbildungsstätten weiter.
 (2) §§ 10 Abs. 3 und 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2003 (5. Ärztegesetz-Novelle) treten mit 1. Jänner 2005 in Kraft.
@@ -2443,32 +2389,22 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 (5) Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher bestimmt sind, sowie Krankenabteilungen in Justizanstalten können von der Österreichischen Ärztekammer als Ausbildungsstätten für die Ausbildung auf dem Gebiet der Psychiatrie sowie auf dem Gebiet der Kinder- und Jugend(neuro)psychiatrie anerkannt werden; dies gilt sowohl für eine Ausbildung zum Facharzt als auch für eine Ausbildung im Rahmen eines Additivfaches. Die Anerkennung kann auch rückwirkend erfolgen, wenn die vermittelten Kenntnisse und Fertigkeiten oder Erfahrungen einer Ausbildung in einer anerkannten Ausbildungsstätte gleichwertig sind. Im Übrigen sind § 10, ausgenommen Abs. 2 erster Teilsatz, und § 11, ausgenommen Abs. 2 erster Teilsatz, anzuwenden.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR12142847","since":"1998-11-11"} -->
+<!-- {"label":"§ 209","id":"NOR40072057","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
-§ 209. (1) Zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 bestehende Berechtigungen zur Ausübung des ärztlichen Berufes bleiben, soweit § 210 nicht anderes bestimmt, unberührt. Soweit Ärzte für Allgemeinmedizin nach dem Ärztegesetz 1984 zahnärztliche Tätigkeiten ausgeübt haben, bleibt die Berechtigung zur Ausübung zahnärztlicher Tätigkeiten auch nach Inkrafttreten dieses Bundesgesetzes unberührt.
+§ 209. (1) Zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 bestehende Berechtigungen zur Ausübung des ärztlichen Berufes bleiben, soweit § 210 nicht anderes bestimmt, unberührt.
 (2) Einrichtungen, die zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt oder für die ergänzende spezielle Ausbildung auf einem Teilgebiet eines Sonderfaches, als Lehrpraxen oder als Lehrambulatorien anerkannt sind, gelten als anerkannte Aubildungsstätten, Lehrpraxen oder Lehrambulatorien im Sinne der §§ 9 bis 13 dieses Bundesgesetzes.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40061505","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 210","id":"NOR40072058","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
 
 § 210. (1) Zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 in Kraft stehende Bewilligungen gemäß § 16 Abs. 3 des Ärztegesetzes 1984 gelten mit Inkrafttreten dieses Bundesgesetzes als Bewilligungen gemäß § 35 Abs. 2 dieses Bundesgesetzes. Zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 in Kraft stehende Verlängerungen gemäß § 16 Abs. 5 des Ärztegesetzes 1984 gelten mit Inkrafttreten dieses Bundesgesetzes für die in der Verlängerung vorgesehene Dauer als Verlängerungen im Sinne des § 35 Abs. 4.
 (2) Zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 in Kraft stehende Bewilligungen gemäß § 16a oder 17 des Ärztegesetzes 1984 bleiben unberührt. Die §§ 16a und 17 des Ärztegesetzes 1984 sind für diese Bescheide mit der Maßgabe anzuwenden, dass der Erwerb der österreichischen Staatsbürgerschaft kein Anlass zur Zurücknahme der Bewilligung ist.
 (3) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren gemäß § 16 des Ärztegesetzes 1984 sind als Verfahren gemäß § 35 dieses Bundesgesetzes fortzusetzen. Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren gemäß den §§ 16a oder 17 des Ärztegesetzes 1984 sind als Verfahren gemäß den §§ 32 oder 33 dieses Bundesgesetzes fortzusetzen.
 (4) Zum Zeitpunkt vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle) in Kraft stehende Bewilligungen gemäß §§ 32 und 33 des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 169 bleiben unberührt.
-(5) Zum Zeitpunkt vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle) bestehende Berechtigungen zur Ausübung des ärztlichen Berufes gemäß § 4 Abs. 7 des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 169 sowie des zahnärztlichen Berufes gemäß § 18 Abs. 6 des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 169 bleiben unberührt.
+(5) Zum Zeitpunkt vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle) bestehende Berechtigungen zur Ausübung des ärztlichen Berufes gemäß § 4 Abs. 7 des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 169 bleiben unberührt.
 (6) Die zum 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten anhängigen Verfahren gemäß den §§ 9, 10, 11, 12, 12a, 13, 32, 33, 35 und 39 Abs. 2 und 3 sind nach der vor diesem Zeitpunkt geltenden Rechtslage durchzuführen und abzuschließen.
 (7) Am 1. Mai 2004 in Kraft stehende Bewilligungen gemäß §§ 32, 33 und 35 für Staatsangehörige der Republik Estland, der Republik Lettland, der Republik Litauen, der Republik Malta, der Republik Polen, der Slowakischen Republik, der Republik Slowenien, der Tschechischen Republik, der Republik Ungarn und der Republik Zypern, bleiben ungeachtet einer möglichen Berechtigung zur Berufsausübung gemäß §§ 4, 5, 5a, 18, 19 oder 19a unberührt.
 (8) Staatsangehörige der Republik Estland, der Republik Lettland, der Republik Litauen, der Republik Malta, der Republik Polen, der Slowakischen Republik, der Republik Slowenien, der Tschechischen Republik, der Republik Ungarn und der Republik Zypern, die am 1. Mai 2004 gemäß §§ 7 Abs. 6 und 8 Abs. 4 und 5 in Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt, im Hauptfach eines Sonderfaches oder in einem Additivfach stehen, sind berechtigt, ihre Ausbildung nach der vor diesem Zeitpunkt geltenden Rechtslage abzuschließen.
-
-## § 211
-<!-- {"label":"§ 211","id":"NOR40022975","since":"2001-08-11"} -->
-
-§ 211. (1) Personen, die zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 auf Grund einer Bewilligung gemäß § 16b des Ärztegesetzes 1984 zur selbständigen Ausübung des ärztlichen Berufes als Facharzt für Zahn-, Mund- und Kieferheilkunde im Rahmen eines Dienstverhältnisses in Krankenanstalten berechtigt sind, sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 nach diesem Zeitpunkt zur selbständigen Berufsausübung als Zahnarzt im gesamten Bundesgebiet ohne Befristung und ohne Beschränkung auf den in der Bewilligung genannten Dienstort berechtigt. Diese Ärzte sind von der Österreichischen Ärztekammer als Zahnärzte in die Ärzteliste gemäß § 27 einzutragen.
-(2) Personen, die
-- 1. im Ausland ein Studium der Zahnmedizin, das einer Ausbildung nach der Richtlinie 78/687/EWG gleichwertig ist, absolviert haben,
-- 2. spätestens seit dem 1. Jänner 1996 in Österreich im Rahmen eines Dienstverhältnisses eine zahnärztliche Tätigkeit in einer Krankenanstalt ausgeübt haben und
-- 3. die österreichische Staatsbürgerschaft vor In-Kraft-Treten des Ärztegesetzes 1998 erworben haben,
-sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 nach diesem Zeitpunkt zur selbstständigen Berufsausübung als Zahnarzt im gesamten Bundesgebiet ohne Befristung und ohne Beschränkung auf den Dienstort berechtigt. Diese Personen sind von der Österreichischen Ärztekammer als Zahnärzte in die Ärzteliste gemäß § 27 einzutragen.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR12142850","since":"1998-11-11"} -->
@@ -2524,6 +2460,43 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 betraut.
 (2) Mit der Vollziehung aller Angelegenheiten, die gemäß Art. 11 Abs. 1 Z 2 B-VG und Art. 12 Abs. 1 Z 1 B-VG in die Kompetenz der Länder fallen, ist die zuständige Landesregierung betraut.
 (3) Hinsichtlich der §§ 196 und 198 ist der Bundesminister für Arbeit, Gesundheit und Soziales mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG betraut.
+
+## § 219
+<!-- {"label":"§ 219","id":"NOR40072059","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+**Übergangsbestimmungen und In-Kraft-Treten der 7. Ärztegesetz-Novelle**
+§ 219. (1) Mit 1. Jänner 2006 haben die Österreichische Ärztekammer sowie die Ärztekammern in den Bundesländern im Wege der Österreichischen Ärztekammer alle Daten betreffend die mit Ablauf des 31. Dezember 2005 in die Ärzteliste als Zahnärzte oder Fachärzte für Zahn-, Mund- und Kieferheilkunde eingetragenen Angehörigen des zahnärztlichen Berufs an die Österreichische Zahnärztekammer zu übermitteln.
+(2) Bis 31. Jänner 2006 haben die Ärztekammern in den Bundesländern die Aufzeichnungen und Unterlagen betreffend die in Abs. 1 genannten Personen an die jeweilige Landeszahnärztekammer auszufolgen.
+
+## § 220
+<!-- {"label":"§ 220","id":"NOR40072060","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+§ 220. (1) Angehörige des zahnärztlichen Berufs, die mit Ablauf des 31. Dezember 2005 auch als Arzt für Allgemeinmedizin, als approbierter Arzt, als Facharzt, als Turnusarzt in Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt eines Sonderfaches der Heilkunde, als Arbeitsmediziner oder als Notarzt in die Ärzteliste eingetragen sind, bleiben unbeschadet der Kammermitgliedschaft in der Österreichischen Zahnärztekammer weiterhin ordentliche Kammerangehörige der jeweiligen Ärztekammer und gehören gemäß § 71 der Kurie der angestellten Ärzte oder der Kurie der niedergelassenen Ärzte an.
+(2) Für Angehörige des zahnärztlichen Berufs, die mit Ablauf des 31. Dezember 2005 nicht gemäß Abs. 1 als Arzt in die Ärzteliste eingetragen sind, erlischt die Kammerangehörigkeit zur Ärztekammer zu diesem Zeitpunkt.
+(3) Für Angehörige des zahnärztlichen Berufs, die mit Ablauf des 31. Dezember 2005
+- 1. auf Grund einer Bewilligung gemäß §§ 32, 33, 35 oder 210 zur Ausübung des zahnärztlichen Berufs berechtigt und
+- 2. gemäß § 68 Abs. 5 in der Fassung der 6. Ärztegesetz-Novelle als außerordentliche Kammerangehörige einer Ärztekammer eingetragen
+sind, erlischt die außerordentliche Kammerangehörigkeit zur Ärztekammer zu diesem Zeitpunkt.
+(4) Angehörige des zahnärztlichen Berufs, die mit Ablauf des 31. Dezember 2005 gemäß § 68 Abs. 5 in der Fassung der 6. Ärztegesetz-Novelle als außerordentliche Kammerangehörige einer Ärztekammer eingetragen sind, ausgenommen Personen gemäß Abs. 3, bleiben vorbehaltlich eines Austritts des Betroffenen weiterhin außerordentliche Kammerangehörige der jeweiligen Ärztekammer.
+(5) Die Österreichische Ärztekammer sowie die Ärztekammern in den Bundesländern haben bis spätestens 30. Juni 2006 die Angehörigen des zahnärztlichen Berufs, die nicht mehr Kammerangehörige der Ärztekammer sind, aus der Ärzteliste zu streichen und ihre Daten, soweit sie nicht für die Verwaltung der Wohlfahrtsfonds erforderlich sind, zu löschen.
+
+## § 221
+<!-- {"label":"§ 221","id":"NOR40072061","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+§ 221. (1) Die Konstituierung der Organe der Ärztekammern in den Bundesländern nach den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2005 hat bis spätestens zum Ablauf der zum Zeitpunkt des 1. August 2005 bestehenden Funktionsperiode der Österreichischen Ärztekammer zu erfolgen. Die Konstituierung der Organe der Österreichischen Ärztekammer erfolgt nach Konstituierung der Organe in allen Ärztekammern in den Bundesländern, spätestens bis 31. Juli 2007.
+(2) Die mit Ablauf des 31. Dezember 2005 bestehenden Organe der Ärztekammern in den Bundesländern und der Österreichischen Ärztekammer, mit Ausnahme jener Organe, deren Aufgaben durch die Organe nach dem ZÄKG mit 1. Jänner 2006 übernommen werden, bleiben von diesem Bundesgesetz insofern unberührt, als sie bis zur Konstituierung gemäß Abs. 1 für ihre Tätigkeit die entsprechenden organisationsrechtlichen Bestimmungen der Kammerordnung des Ärztegesetzes 1998, in der Fassung des Gesundheitsreformgesetzes 2005, BGBl. I Nr. 179/2004, anzuwenden haben, wobei ab 1. Jänner 2006 bis zur Konstituierung gemäß Abs. 1 die mit Ablauf des 31. Dezember 2005 amtierenden Mitglieder der Organe der Ärztekammern in den Bundesländern und der Österreichischen Ärztekammer vorbehaltlich der Bestimmungen des § 222 in den betreffenden Funktionen verbleiben. Unverzüglich, längstens jedoch bis 30. September 2006, ist die Kurienzuordnung gemäß § 71 in der Fassung dieses Bundesgesetzes von den Ärztekammern in den Bundesländern von Amts wegen durchzuführen und diese Kurienzuordnung jenen Ärzten, denen ein Recht auf Abgabe einer Erklärung zum Zweck eines Kurienwechsels zukommt, mitzuteilen.
+(3) Die mit Ablauf des 31. Dezember 2005 amtierenden zahnärztlichen Mitglieder der Disziplinarorgane nach diesem Bundesgesetz verbleiben bis spätestens 30. Juni 2006 in diesen Funktionen.
+(4) Die zum Zeitpunkt des 1. August 2005 bestehenden Funktionsperioden der Organe der Ärztekammern in den Bundesländern und der Österreichischen Ärztekammer bleiben von den §§ 74 Abs. 2 erster Satz, 75 Abs. 1 und 125 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2005 unberührt.
+
+## § 222
+<!-- {"label":"§ 222","id":"NOR40072062","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+
+§ 222. (1) Allfällige, aufgrund eines im Zeitraum 1. August 2005 bis 30. November 2006 gefassten Beschlusses auf Auflösung der Vollversammlung gemäß § 79 Abs. 6 notwendige, vorzeitige Wahlen in die Vollversammlung einer Ärztekammer in einem Bundesland sind mit der Maßgabe vorzubereiten und durchzuführen, dass
+- 1. der Beschluss der Vollversammlung auf Anordnung der Wahlen frühestens drei Monate nach dem Zeitpunkt des Beschlusses gemäß § 79 Abs. 6 zu erfolgen hat;
+- 2. die Funktionsperiode der neu gewählten Kammerräte und Organe zu jenem Zeitpunkt endet, zu dem die zum Zeitpunkt des 1. August 2005 bestehende Funktionsperiode ohne Beschlussfassung gemäß § 79 Abs. 6 geendet hätte;
+- 3. nur die Kammerangehörigen der Ärztekammern in den Bundesländern wahlberechtigt sind.
+(2) Die Ärztekammern in den Bundesländern haben einen gefassten Beschluss auf Auflösung der Vollversammlung gemäß Abs. 1 im Wege der Österreichischen Ärztekammer der Bundesministerin für Gesundheit und Frauen unverzüglich, jedoch längstens binnen drei Tagen, nach Beschlussfassung schriftlich mitzuteilen.
+(3) Nach Abschluss vorzeitiger Wahlen gemäß Abs. 1 ist unverzüglich auch die Erweiterte Vollversammlung zu konstituieren.
 
 ## § 223
 <!-- {"label":"§ 223","id":"NOR40072063","since":"2005-12-29","amended_by":"BGBl. I Nr. 156/2005"} -->
