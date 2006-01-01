@@ -500,21 +500,27 @@ Die vorläufige Beitragsgrundlage darf die in § 25 Abs. 4 und 5 genannten Betr�
 <!-- {"label":"§ 26","id":"NOR40071077","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Beitragsgrundlage in besonderen Fällen**
-§ 26. (1) Ist in einem Jahr durch ein Elementarereignis wie Hochwasser, Erdrutsch, Vermurung oder Lawinen oder auf Grund von Maßnahmen der Gebietskörperschaften auf dem Gebiete des Bauwesens, insbesondere im Zuge des Ausbaues des Straßen-, Verkehrs- oder Kanalnetzes oder auf Grund von Maßnahmen nach dem Epidemiegesetz 1950, BGBl. Nr. 186, bzw. nach dem Tierseuchengesetz, RGBl. Nr. 177/1909, ein Entfall oder eine Minderung der Einkünfte unter den Durchschnitt der Einkünfte (§ 25) der letzten drei Kalenderjahre vor dem erstmaligen Entfall oder der erstmaligen Minderung eingetreten, so ist über Antrag dieser Durchschnitt der Ermittlung der Beitragsgrundlage zugrunde zu legen.
+§ 26. (1) Ist in einem Jahr durch ein Elementarereignis wie Hochwasser, Erdrutsch, Vermurung oder Lawinen oder auf Grund von Maßnahmen der Gebietskörperschaften auf dem Gebiete des Bauwesens, insbesondere im Zuge des Ausbaues des Straßen-, Verkehrs- oder Kanalnetzes oder auf Grund von Maßnahmen nach dem Epidemiegesetz 1950, BGBl. Nr. 186, bzw. nach dem Tierseuchengesetz, RGBl. Nr. 177/1909, ein Entfall oder eine Minderung der Einkünfte unter den Durchschnitt der Einkünfte (§ 25) der letzten drei Kalenderjahre vor dem erstmaligen Entfall oder der erstmaligen Minderung eingetreten, so ist über Antrag dieser Durchschnitt der Ermittlung der Beitragsgrundlage in der Pensionsversicherung zugrunde zu legen.
 (2) Der Antrag gemäß Abs. 1 ist binnen einem Jahr ab dem Zeitpunkt des Eintrittes der Fälligkeit der Beiträge für den ersten Kalendermonat jenes Zeitraumes, für den die Berücksichtigung des Entfalles oder der Minderung der Einkünfte begehrt wird, zu stellen.
 (3) Übt ein nach den Bestimmungen dieses Bundesgesetzes Pflichtversicherter auch eine oder mehrere Erwerbstätigkeiten aus, die
 - 1. die Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz oder
+- 1a. die Pflichtversicherung nach dem B KUVG oder
 - 2. die Pflichtversicherung nach dem Freiberuflichen-Sozialversicherungsgesetz oder
-- 3. die Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Freiberuflichen-Sozialversicherungsgesetz begründen, so sind bei Ermittlung der Beitragsgrundlage gemäß § 25 und § 25a die Vorschriften des § 25 Abs. 4 bzw. § 236 lit. a nicht anzuwenden.
+- 3. die Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Freiberuflichen-Sozialversicherungsgesetz begründen, so sind bei Ermittlung der Beitragsgrundlage gemäß § 25 und § 25a die Vorschriften des § 25 Abs. 4 und des § 236 nicht anzuwenden.
 (4) Erreicht in den Fällen des Abs. 3 Z 1 die Summe
 - 1. aus dem Teil der Beitragsgrundlagensumme für Zeiten einer Pflichtversicherung auf Grund einer Erwerbstätigkeit nach dem ASVG (§ 11 Abs. 1 Z 1 APG), der auf einen Beitragsmonat der Pflichtversicherung auf Grund einer Erwerbstätigkeit entfällt (anteilige Beitragsgrundlage nach dem ASVG), und
 - 2. aus der Beitragsgrundlage nach § 25 Abs. 2
-nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. a, so ist Beitragsgrundlage nach diesem Bundesgesetz der Unterschiedsbetrag zwischen der anteiligen Beitragsgrundlage nach dem ASVG und dem Betrag nach § 25 Abs. 4 oder nach § 236 lit. a.
+nicht den Betrag nach § 25 Abs. 4 oder nach § 236, so ist Beitragsgrundlage nach diesem Bundesgesetz der Unterschiedsbetrag zwischen der anteiligen Beitragsgrundlage nach dem ASVG und dem Betrag nach § 25 Abs. 4 oder nach § 236.
 (5) Erreicht in den Fällen des Abs. 3 Z 2 und 3 die Summe
 - 1. aus der Beitragsgrundlage nach diesem Bundesgesetz nach § 25 Abs. 2,
 - 2. aus der Beitragsgrundlage nach dem FSVG und
-- 3. aus dem Teil der anteiligen Beitragsgrundlage nach dem ASVG (Abs. 4 Z 2)
+- 3. aus dem Teil der anteiligen Beitragsgrundlage nach dem ASVG (Abs. 4 Z 1)
 nicht den in Betracht kommenden Betrag nach § 25 Abs. 4, so sind die Beitragsgrundlage nach diesem Bundesgesetz nach § 25 Abs. 2 und die Beitragsgrundlage nach dem FSVG verhältnismäßig entsprechend dem Anteil der maßgeblichen Einkünfte aus diesen versicherungspflichtigen Erwerbstätigkeiten so weit zu erhöhen, bis die Summe aller Beitragsgrundlagen den in Betracht kommenden Betrag nach § 25 Abs. 4 ergibt. Für die Ermittlung dieser Erhöhung ist der Betrag nach § 25 Abs. 4 heranzuziehen, wenn er auch nur in einer der beteiligten Versicherungen anzuwenden war. Beitragsgrundlage nach diesem Bundesgesetz und nach dem FSVG ist der anteilsmäßig erhöhte Betrag.
+(6) Erreicht in den Fällen des Abs. 3 Z 1a die Summe
+- 1. aus der Beitragsgrundlage nach dem B-KUVG und
+- 2. aus der Beitragsgrundlage nach § 25 Abs. 2
+nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. b, so ist Beitragsgrundlage in der Krankenversicherung nach diesem Bundesgesetz der Unterschiedsbetrag zwischen der Beitragsgrundlage nach dem B-KUVG und dem Betrag nach § 25 Abs. 4 oder nach § 236 lit. b.
+(7) Bezieht eine nach diesem Bundesgesetz pflichtversicherte Person auch eine Pension nach dem ASVG oder diesem Bundesgesetz oder eine der in § 1 Abs. 1 Z 7, 12 und 14 lit. b B-KUVG genannten Leistungen, so sind bei der Ermittlung der Beitragsgrundlage in der Krankenversicherung nach § 25 und § 25a die Vorschriften des § 25 Abs. 4 und des § 236 lit. b nicht anzuwenden. Die Abs. 4 und 6 sind so anzuwenden, dass als Beitragsgrundlage nach dem ASVG die Pension nach § 73 ASVG und nach diesem Bundesgesetz die Pension nach § 29 heranzuziehen ist.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40088270","since":"2006-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
@@ -1678,13 +1684,13 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 
 **Beitragszeiten**
 § 115. (1) Als Beitragszeiten sind anzusehen:
-- 1. Zeiten der Beitragspflicht nach diesem Bundesgesetz oder nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz, wenn die Beiträge innerhalb von fünf Jahren nach Ablauf des Kalendermonates, für den sie gelten sollen, die Beiträge gemäß § 35 Abs. 2, 3 oder 4 innerhalb von fünf Jahren nach Feststellung der endgültigen Beitragsgrundlage wirksam (§ 118) entrichtet worden sind;
+- 1. Zeiten der Beitragspflicht nach diesem Bundesgesetz oder nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz, wenn die Beiträge wirksam (§ 118) entrichtet worden sind;
 - 2. Zeiten, für die Beiträge nach dem Handelskammer-Altersunterstützungsgesetz, BGBl. Nr. 115/1953, in der Fassung der Handelskammer-Altersunterstützungsgesetz-Novelle, BGBl. Nr. 188/1955, bis 31. Dezember 1959 entrichtet worden sind;
 - 3. Zeiten einer freiwilligen Versicherung, wenn die Beiträge innerhalb von zwölf Monaten nach Ablauf des Kalendermonates, für den sie gelten sollen, oder auf Grund einer nachträglichen Selbstversicherung nach § 13a wirksam (§ 118) entrichtet worden sind;
 - 4. Zeiten, für die ein Überweisungsbetrag oder erstattete Beiträge gemäß § 175 dieses Bundesgesetzes bzw. gemäß § 101d des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, gemäß § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. gemäß § 167 des Bauern-Sozialversicherungsgesetzes bzw. gemäß § 99d des Bauern-Pensionsversicherungsgesetzes zurückgezahlt worden sind, sofern diese Zeiten in dem Überweisungsbetrag bzw. bei der Erstattung der Beiträge als Beitragszeiten im Sinne dieses Bundesgesetzes berücksichtigt worden waren;
 - 5. Zeiten, für die ein Anrechnungsbetrag gemäß § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, oder ein Überweisungsbetrag gemäß § 49h Abs. 3 des Bezügegesetzes, BGBl. Nr. 273/1972, geleistet worden ist.
 (2) Die im Abs. 1 für die Entrichtung von Beiträgen gesetzten Fristen verlängern sich um die Zeit eines Verfahrens, das zur Entscheidung über die Versicherungspflicht oder über die Berechtigung zur Weiterversicherung für den Zeitraum, für den die Beiträge entrichtet werden, eingeleitet worden ist.
-(3) In Fällen besonderer Härte kann der Bundesminister für soziale Verwaltung auch Beiträge als wirksam entrichtet anerkennen, die für Zeiten gemäß Abs. 1 Z. 1 nach Ablauf des dort bezeichneten Zeitraumes entrichtet werden. Ein Fall besonderer Härte ist insbesondere dann anzunehmen, wenn dem Versicherten ansonst ein Nachteil in seinen versicherungsrechtlichen Verhältnissen erwächst, der unter Berücksichtigung seiner Familien- und Einkommensverhältnisse von wesentlicher Bedeutung ist, und der Versicherte seine Anmeldung zur Versicherung nicht vorsätzlich unterlassen hat, oder wenn die rechtzeitige Beitragsentrichtung infolge unverschuldet eingetretener ungünstiger wirtschaftlicher Verhältnisse des Versicherten unterblieben ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 132/2005)
 (4) Witwen (Witwer), die den Betrieb des versicherten Ehegatten (der versicherten Ehegattin) fortführen, können für die Dauer des Verlassenschaftsverfahrens wirksam Beiträge zur Pflichtversicherung entrichten, sofern nicht schon auf Grund dieser Fortführung Pflichtversicherung bestanden hat. Für die Bemessung dieser Beiträge, die innerhalb von zwei Jahren nach dem Ende des Verlassenschaftsverfahrens einzuzahlen sind, ist § 25a entsprechend anzuwenden.
 (5) In den Kalenderjahren 1956 und 1957 erworbene Beitragszeiten der Pensionsversicherung selbständiger bildender Künstler nach dem Allgemeinen Sozialversicherungsgesetz werden in die Pensionsversicherung nach diesem Bundesgesetz übernommen.
 
@@ -1799,7 +1805,7 @@ und die nicht schon auf Grund anderer Bestimmungen als Versicherungszeiten erwor
 § 118. (1) Beiträge, die nach dem Stichtag (§ 113 Abs. 2) für einen anderen Zeitraum als für das letzte dem Stichtag unmittelbar vorangehende Kalendervierteljahr und für das Kalendervierteljahr, in das der Stichtag fällt, geleistet werden, sind für die Leistung aus dem eingetretenen Versicherungsfall unwirksam.
 (2) Abs. 1 ist nicht anzuwenden
 - a) auf Beiträge für Zeiträume, für welche die Versicherungspflicht in der Pensionsversicherung oder die Berechtigung zur Selbst- oder Weiterversicherung erst nach dem Stichtag (§ 113 Abs. 2) in einem schon vorher eingeleiteten Verfahren festgestellt wurde;
-- b) auf Beiträge, die nach der Vorschrift des § 115 Abs. 3 als wirksam entrichtet anerkannt wurden;
+- b) auf Beiträge nach § 40a, wenn sie innerhalb von drei Monaten ab Vorschreibung nachentrichtet wurden;
 - c) auf Beiträge, die nach der Vorschrift des § 115 Abs. 4 entrichtet wurden;
 - d) in den Fällen des § 175 dieses Bundesgesetzes bzw. des § 101d des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, des § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. des § 167 des Bauern-Sozialversicherungsgesetzes bzw. des § 99d des Bauern-Pensionsversicherungsgesetzes sowie des § 13 Abs. 3 des Bundesbezügegesetzes und des § 49h Abs. 3 des Bezügegesetzes;
 - e) auf Beiträge, die gemäß § 33 Abs. 9 aus Mitteln des Bundes zu tragen sind;
@@ -1955,7 +1961,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 <!-- {"label":"§ 127b","id":"NOR40071094","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
-§ 127b. (1) Überschreitet in einem Kalenderjahr bei einer oder mehreren die Pflichtversicherung nach dem ASVG begründenden Beschäftigungen und einer oder mehreren die Pflichtversicherung begründenden selbständigen Erwerbstätigkeiten nach diesem Bundesgesetz die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach den Abs. 2 und 3.
+§ 127b. (1) Überschreitet in einem Kalenderjahr bei einer oder mehreren die Pflichtversicherung nach dem ASVG begründenden Beschäftigungen und einer oder mehreren die Pflichtversicherung begründenden selbständigen Erwerbstätigkeiten nach diesem Bundesgesetz die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach den Abs. 2 und 3. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG.
 (2) Bei Anfall einer Leistung aus den Versicherungsfällen des Alters oder der Erwerbsunfähigkeit sind der versicherten Person von Amts wegen zu erstatten:
 - 1. die auf den Überschreitungsbetrag entfallenden Beiträge nach dem ASVG in halber Höhe und
 - 2. die auf den Überschreitungsbetrag entfallenden Beiträge nach § 27 Abs. 2 Z 1 dieses Bundesgesetzes oder nach § 8 FSVG in voller Höhe,
