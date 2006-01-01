@@ -13,10 +13,11 @@ language_status: "official"
 # Ausbildungsvorbehaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40037542","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40071655","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
-§ 1. (1) Die Ausbildung zu Tätigkeiten, die durch das 1. Bundesgesetz über die Ausübung des ärztlichen Berufes und die Standesvertretung der Ärzte (Ärztegesetz 1998 - ÄrzteG 1998), BGBl. I Nr. 169/1998,
-- 2. Bundesgesetz betreffend die Regelung des Dentistenberufes (Dentistengesetz), BGBl. Nr. 90/1949,
+§ 1. (1) Die Ausbildung zu Tätigkeiten, die durch das
+- 1. Bundesgesetz über die Ausübung des ärztlichen Berufes und die Standesvertretung der Ärzte (Ärztegesetz 1998 - ÄrzteG 1998), BGBl. I Nr. 169/1998,
+- 2. Bundesgesetz über die Ausübung des zahnärztlichen Berufs (Zahnärztegesetz – ZÄG), BGBl. I Nr. 126/2005,
 - 3. Bundesgesetz über den Hebammenberuf (Hebammengesetz - HebG), BGBl. Nr. 310/1994,
 - 4. Bundesgesetz über Gesundheits- und Krankenpflegeberufe (Gesundheits- und Krankenpflegegesetz - GuKG), BGBl. I Nr. 108/1997,
 - 5. Bundesgesetz betreffend die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
