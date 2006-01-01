@@ -1,0 +1,190 @@
+---
+title: "Bundes-Behindertengleichstellungsgesetz"
+short: "BGStG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 82/2005"
+source_id: "20004228"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundes-Behindertengleichstellungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40066738","since":"2006-01-01"} -->
+
+**1. Abschnitt**
+**Schutz vor Diskriminierung**
+**Gesetzesziel**
+§ 1. Ziel dieses Bundesgesetzes ist es, die Diskriminierung von Menschen mit Behinderungen zu beseitigen oder zu verhindern und damit die gleichberechtigte Teilhabe von Menschen mit Behinderungen am Leben in der Gesellschaft zu gewährleisten und ihnen eine selbstbestimmte Lebensführung zu ermöglichen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40066739","since":"2006-01-01"} -->
+
+**Geltungsbereich**
+§ 2. (1) Die Bestimmungen dieses Bundesgesetzes gelten für die Verwaltung des Bundes einschließlich dessen Tätigkeit als Träger von Privatrechten.
+(2) Die Bestimmungen dieses Bundesgesetzes gelten weiters für Rechtsverhältnisse einschließlich deren Anbahnung und Begründung sowie für die Inanspruchnahme oder Geltendmachung von Leistungen außerhalb eines Rechtsverhältnisses, soweit es jeweils um den Zugang zu und die Versorgung mit Gütern und Dienstleistungen geht, die der Öffentlichkeit zur Verfügung stehen, und die unmittelbare Regelungskompetenz des Bundes gegeben ist.
+(3) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes ist der in § 7a des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, geregelte Schutz vor Diskriminierung in der Arbeitswelt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40066740","since":"2006-01-01"} -->
+
+**Behinderung**
+§ 3. Behinderung im Sinne dieses Bundesgesetzes ist die Auswirkung einer nicht nur vorübergehenden körperlichen, geistigen oder psychischen Funktionsbeeinträchtigung oder Beeinträchtigung der Sinnesfunktionen, die geeignet ist, die Teilhabe am Leben in der Gesellschaft zu erschweren. Als nicht nur vorübergehend gilt ein Zeitraum von mehr als voraussichtlich sechs Monaten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40066741","since":"2006-01-01"} -->
+
+**Diskriminierungsverbot**
+§ 4. (1) Auf Grund einer Behinderung darf niemand unmittelbar oder mittelbar diskriminiert werden.
+(2) Das Diskriminierungsverbot des Abs. 1 ist auch auf jeden Elternteil anzuwenden, der auf Grund der Behinderung eines Kindes (Stief-, Wahl-, Pflegekindes) diskriminiert wird, dessen behinderungsbedingt erforderliche Betreuung er wahrnimmt.
+(3) Das Diskriminierungsverbot des Abs. 1 ist weiters auf Angehörige anzuwenden, die auf Grund der Behinderung einer Person diskriminiert werden, deren behinderungsbedingt erforderliche Betreuung sie überwiegend wahrnehmen. Als Angehörige gelten Verwandte in gerader Linie mit Ausnahme der Eltern (Abs. 2), Geschwister sowie Ehe- und Lebenspartner.
+(4) Das Diskriminierungsverbot des Abs. 1 ist im Falle der Belästigung gemäß § 5 Abs. 3 auf Verwandte in gerader Linie, Geschwister sowie Ehe- und Lebenspartner von Menschen mit Behinderungen anzuwenden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40066742","since":"2006-01-01"} -->
+
+**Diskriminierung**
+§ 5. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund einer Behinderung in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
+(2) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren sowie Merkmale gestalteter Lebensbereiche Menschen mit Behinderungen gegenüber anderen Personen in besonderer Weise benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sowie Merkmale gestalteter Lebensbereiche sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
+(3) Eine Diskriminierung liegt auch bei Belästigung vor. Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung unerwünschte, unangebrachte oder anstößige Verhaltensweisen gesetzt werden, die bezwecken oder bewirken, dass die Würde der betroffenen Person verletzt und ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person geschaffen wird.
+(4) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung aus dem Grund einer Behinderung sowie bei Anweisung einer Person zur Belästigung vor.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40066743","since":"2006-01-01"} -->
+
+**Unverhältnismäßige Belastungen**
+§ 6. (1) Eine mittelbare Diskriminierung im Sinne von § 5 Abs. 2 liegt nicht vor, wenn die Beseitigung von Bedingungen, die eine Benachteiligung begründen, insbesondere von Barrieren, rechtswidrig oder wegen unverhältnismäßiger Belastungen unzumutbar wäre.
+(2) Bei der Prüfung, ob Belastungen unverhältnismäßig sind, sind insbesondere zu berücksichtigen:
+- 1. der mit der Beseitigung der die Benachteiligung begründenden Bedingungen verbundene Aufwand,
+- 2. die wirtschaftliche Leistungsfähigkeit der eine Diskriminierung bestreitenden Partei,
+- 3. Förderungen aus öffentlichen Mitteln für die entsprechenden Maßnahmen,
+- 4. die zwischen dem In-Kraft-Treten dieses Bundesgesetzes und der behaupteten Diskriminierung vergangene Zeit,
+- 5. die Auswirkung der Benachteiligung auf die allgemeinen Interessen des durch dieses Gesetz geschützten Personenkreises,
+- 6. beim Zugang zu Wohnraum der von der betroffenen Person darzulegende Bedarf an der Benutzung der betreffenden Wohnung.
+(3) Erweist sich die Beseitigung von Bedingungen, die eine Benachteiligung begründen, als unverhältnismäßige Belastung im Sinne des Abs. 1, liegt dann eine Diskriminierung vor, wenn verabsäumt wurde, durch zumutbare Maßnahmen zumindest eine maßgebliche Verbesserung der Situation der betroffenen Person im Sinne einer größtmöglichen Annäherung an eine Gleichbehandlung zu bewirken. Bei der Prüfung der Zumutbarkeit ist Abs. 2 heranzuziehen.
+(4) Bei der Beurteilung des Vorliegens einer mittelbaren Diskriminierung durch Barrieren ist auch zu prüfen, ob einschlägige auf den gegenständlichen Fall anwendbare Rechtsvorschriften zur Barrierefreiheit vorliegen und ob und inwieweit diese eingehalten wurden.
+(5) Barrierefrei sind bauliche und sonstige Anlagen, Verkehrsmittel, technische Gebrauchsgegenstände, Systeme der Informationsverarbeitung sowie andere gestaltete Lebensbereiche, wenn sie für Menschen mit Behinderungen in der allgemein üblichen Weise, ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe zugänglich und nutzbar sind.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40066744","since":"2006-01-01"} -->
+
+**Positive Maßnahmen**
+§ 7. Spezielle Maßnahmen zur Herbeiführung der gleichberechtigten Teilhabe von Menschen mit Behinderungen am Leben in der Gesellschaft gelten nicht als Diskriminierung im Sinne dieses Bundesgesetzes.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40066745","since":"2006-01-01"} -->
+
+**Verpflichtung des Bundes**
+§ 8. (1) Auf das Diskriminierungsverbot des § 4 Abs. 1 ist in jeder Lage des Verwaltungsverfahrens Bedacht zu nehmen. Aus einer rechtskonformen Anwendung materiellrechtlicher Vorschriften allein kann keinesfalls eine Verletzung des Diskriminierungsverbots abgeleitet werden. Jede Verletzung des Diskriminierungsverbots durch eine Bedienstete oder einen Bediensteten des Bundes verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
+(2) Der Bund verpflichtet sich, die geeigneten und konkret erforderlichen Maßnahmen zu ergreifen, um Menschen mit Behinderungen den Zugang zu seinen Leistungen und Angeboten zu ermöglichen. Insbesondere hat er bis zum 31. Dezember 2006 nach Anhörung der Österreichischen Arbeitsgemeinschaft für Rehabilitation einen Plan zum Abbau baulicher Barrieren für die von ihm genutzten Gebäude zu erstellen und die etappenweise Umsetzung vorzusehen (Etappenplan Bundesbauten).
+(3) Die Richtlinien über die Vergabe von Förderungen des Bundes haben vorzusehen, dass bei der Vergabe von Förderungen an natürliche oder juristische Personen die Beachtung dieses Bundesgesetzes sowie des Diskriminierungsverbots gemäß § 7b BEinstG durch die Förderungswerberin oder den Förderungswerber zu berücksichtigen ist, und sichergestellt ist, dass das geförderte Vorhaben den Grundsätzen dieses Bundesgesetzes nicht widerspricht.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40066746","since":"2006-01-01"} -->
+
+**Rechtsfolgen bei Verletzung des Diskriminierungsverbots**
+§ 9. (1) Bei Verletzung des Diskriminierungsverbots gemäß § 4 Abs. 1 hat die betroffene Person jedenfalls Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(2) Bei einer Belästigung gemäß § 5 Abs. 3 hat die betroffene Person gegenüber der Belästigerin oder dem Belästiger jedenfalls Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf 400 Euro.
+(3) Ist die Belästigung in Vollziehung der Gesetze erfolgt, besteht der Anspruch auch gegen den zuständigen Rechtsträger.
+(4) Bei der Bemessung der Höhe des immateriellen Schadenersatzes ist insbesondere auf die Dauer der Diskriminierung, die Schwere des Verschuldens, die Erheblichkeit der Beeinträchtigung und Mehrfachdiskriminierungen Bedacht zu nehmen.
+(5) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots darf die betroffene Person nicht benachteiligt werden. Auch eine andere Person, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer betroffenen Person unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht benachteiligt werden. Abs. 1 und 2 sowie §§ 12 und 14 ff gelten sinngemäß.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40066747","since":"2006-01-01"} -->
+
+**2. Abschnitt**
+**Verfahren**
+**Geltendmachung von Ansprüchen**
+§ 10. (1) Ansprüche aus Diskriminierungen in Vollziehung der Gesetze können nach dem Amtshaftungsgesetz (AHG), BGBl. Nr. 20/1949, geltend gemacht werden. Das Schlichtungsverfahren gemäß §§ 14 ff ersetzt dabei das Aufforderungsverfahren gemäß § 8 AHG.
+(2) Sonstige Ansprüche nach diesem Bundesgesetz können bei den ordentlichen Gerichten nur geltend gemacht werden, wenn in der Sache vorher beim Bundessozialamt ein Schlichtungsverfahren gemäß §§ 14 ff durchgeführt wurde. Die Klage ist nur zulässig, wenn nicht längstens innerhalb von drei Monaten ab Einleitung des Schlichtungsverfahrens eine gütliche Einigung erzielt worden ist. Die klagende Partei hat der Klage eine Bestätigung des Bundessozialamts darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
+(3) Die Klage gemäß Abs. 2 kann auch bei dem Gericht eingebracht werden, in dessen Sprengel sich der Wohnsitz oder der gewöhnlichen Aufenthalt der betroffenen Person befindet. Für die gerichtliche Geltendmachung eines Anspruchs aus einer Belästigung gilt eine Verjährungsfrist von sechs Monaten, für alle anderen Ansprüche eine Frist von drei Jahren.
+(4) Die Einleitung des Schlichtungsverfahrens (§ 14 Abs. 2) bewirkt die Hemmung der Fristen zur gerichtlichen Geltendmachung. Die Zustellung der Bestätigung des Bundessozialamts an die eine Diskriminierung behauptende Person, dass keine gütliche Einigung erzielt werden konnte (§ 14 Abs. 3), beendet die Hemmung. Die Bestätigung ist auf Antrag oder, wenn nach Ablauf der Frist gemäß Abs. 2 eine Einigung nicht mehr zu erwarten ist, amtswegig auszustellen.
+(5) Nach Zustellung der Bestätigung steht der betroffenen Person zumindest noch eine Frist von drei Monaten zur gerichtlichen Geltendmachung offen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40066748","since":"2006-01-01"} -->
+
+**Zuständigkeit bei Mehrfachdiskriminierung**
+§ 11. Macht eine betroffene Person sowohl eine Verletzung des Diskriminierungsverbots nach diesem Bundesgesetz als auch eine Verletzung des Gebots der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen nach dem Gleichbehandlungsgesetz, BGBl. I Nr. 66/2004, bzw. dem Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, geltend, so sind alle Diskriminierungstatbestände im Schlichtungsverfahren abzuhandeln und können nur gemäß § 10 dieses Bundesgesetzes geltend gemacht werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40066749","since":"2006-01-01"} -->
+
+**Beweislast**
+§ 12. (1) Wenn sich eine betroffene Person vor Gericht auf eine ihr zugefügte Diskriminierung im Sinne dieses Bundesgesetzes beruft, so hat sie diesen Umstand glaubhaft zu machen. Der beklagten Partei obliegt es außer in den Fällen des Abs. 2 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes von ihr glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war.
+(2) Bei Berufung auf eine Belästigung sowie bei Berufung auf eine Diskriminierung, die durch Barrieren verursacht wird, obliegt es der beklagten Partei zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die von ihr glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40066750","since":"2006-01-01"} -->
+
+**Verbandsklage**
+§ 13. (1) Wird gegen die in diesem Bundesgesetz geregelten gesetzlichen Gebote oder Verbote verstoßen, und werden dadurch die allgemeinen Interessen des durch dieses Gesetz geschützten Personenkreises wesentlich und dauerhaft beeinträchtigt, kann die Österreichische Arbeitsgemeinschaft für Rehabilitation eine Klage auf Feststellung einer Diskriminierung aus dem Grund einer Behinderung einbringen.
+(2) Die Klage kann nur auf Grund einer Empfehlung des Bundesbehindertenbeirats (§ 8 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990) eingebracht werden. Der diesbezügliche Beschluss ist mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen zu fassen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40066751","since":"2006-01-01"} -->
+
+**3. Abschnitt**
+**Schlichtung**
+**Schlichtungsverfahren**
+§ 14. (1) Bei jeder Landesstelle des Bundessozialamts sind in Angelegenheiten der Gleichstellung von Menschen mit Behinderungen im Sinne dieses Bundesgesetzes sowie der Gleichbehandlung von Menschen mit Behinderungen in der Arbeitswelt (§§ 7a bis 7q BEinstG) Schlichtungsverfahren durchzuführen.
+(2) Das Schlichtungsverfahren beginnt mit der Einbringung des Anbringens, mit dem Schlichtung begehrt wird, durch die eine Diskriminierung behauptende Person. Auf die Einbringung ist § 13 AVG mit der Maßgabe anzuwenden, dass das Anbringen schriftlich oder mündlich zu Protokoll eingebracht werden muss. §§ 32 und 33 AVG sind anzuwenden.
+(3) Das Schlichtungsverfahren endet mit der Einigung oder mit der Zustellung der Bestätigung des Bundessozialamts, dass keine gütliche Einigung erzielt werden konnte, an die eine Diskriminierung behauptende Person. § 8 des Zustellgesetzes, BGBl. Nr. 200/1982, ist anzuwenden.
+(4) Das Bundessozialamt hat den Behindertenanwalt (§ 13b des Bundesbehindertengesetzes) vom Ergebnis des Schlichtungsverfahrens in Kenntnis zu setzen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40066752","since":"2006-01-01"} -->
+
+**Mediation**
+§ 15. (1) Das Bundessozialamt hat unter Einbeziehung einer Prüfung des Einsatzes möglicher Förderungen nach bundes- oder landesgesetzlichen Vorschriften zu versuchen, einen einvernehmlichen Ausgleich der Interessensgegensätze zwischen den Parteien herbeizuführen.
+(2) Der Einsatz von Mediation ist anzubieten. Mediation ist durch externe Mediatorinnen und Mediatoren im Sinne des Bundesgesetzes über Mediation in Zivilrechtssachen, BGBl. I Nr. 29/2003, zu erbringen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40066753","since":"2006-01-01"} -->
+
+**Kosten der Schlichtung**
+§ 16. (1) Die Kosten für die Mediation und eine allfällige Beiziehung von Sachverständigen, Dolmetscherinnen und Dolmetschern sowie sonstigen Fachleuten trägt der Bund nach Maßgabe der von der Bundesministerin bzw. vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu erlassenden Richtlinien.
+(2) Personen, die einer Einladung des Bundessozialamts oder des Mediators/der Mediatorin im Rahmen des Schlichtungsverfahrens nachkommen, haben auf Antrag Anspruch auf die Zeuginnen und Zeugen zustehenden Gebühren (§ 3 des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136). Die Kosten trägt der Bund.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40066754","since":"2006-01-01"} -->
+
+**4. Abschnitt**
+**Schlussbestimmungen**
+**Gebührenfreiheit**
+§ 17. Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von den Verwaltungsabgaben befreit.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40066755","since":"2006-01-01"} -->
+
+**Verweise auf andere Bundesgesetze**
+§ 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40066756","since":"2006-01-01"} -->
+
+**In-Kraft-Treten und Übergangsbestimmungen**
+§ 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+(2) Die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren im Zusammenhang mit Bauwerken, die auf Grund einer vor dem 1. Jänner 2006 erteilten Baubewilligung errichtet wurden, sind bis zum 31. Dezember 2015 nur insoweit anzuwenden, als eine bauliche Barriere rechtswidrig errichtet wurde.
+(3) Die Bestimmungen dieses Bundesgesetzes hinsichtlich Barrieren im Zusammenhang mit Verkehrsanlagen, Verkehrseinrichtungen und Schienenfahrzeugen, die vor dem 1. Jänner 2006 auf Grund der entsprechenden gesetzlichen Bestimmungen genehmigt bzw. bewilligt wurden, sind bis zum 31. Dezember 2015 nur insoweit anzuwenden, als eine Barriere rechtswidrig errichtet wurde.
+(4) Die Bestimmungen dieses Bundesgesetzes hinsichtlich Barrieren im Zusammenhang mit öffentlichen Verkehrsmitteln mit Ausnahme von Schienenfahrzeugen (Abs. 3), die vor dem 1. Jänner 2006 auf Grund der entsprechenden gesetzlichen Bestimmungen zugelassen wurden, sind bis zum 31. Dezember 2008 nur insoweit anzuwenden, als eine Barriere rechtswidrig errichtet wurde.
+(5) Abs. 2 bis 4 sind nicht anzuwenden, wenn die behauptete Diskriminierung nach dem 1. Jänner 2007 erfolgt ist, und der zur Beseitigung der in den Abs. 2 bis 4 genannten Barrieren erforderliche Aufwand den Betrag von 1 000 Euro nicht übersteigt.
+(6) Abs. 2 und 3 sind nicht anzuwenden,
+- 1. wenn die behauptete Diskriminierung nach dem 1. Jänner 2010 erfolgt ist, und der zur Beseitigung der in den Abs. 2 und 3 genannten Barrieren erforderliche Aufwand den Betrag von 3 000 Euro nicht übersteigt,
+- 2. wenn die behauptete Diskriminierung nach dem 1. Jänner 2013 erfolgt ist, und der zur Beseitigung der in den Abs. 2 und 3 genannten Barrieren erforderliche Aufwand den Betrag von 5 000 Euro nicht übersteigt.
+(7) Die in Abs. 5 und 6 genannten Betragsgrenzen beziehen sich auf alle Aufwendungen für Maßnahmen zur Beseitigung von Barrieren jeweils im Bereich einer funktionalen Einheit. Eine funktionale Einheit ist jene abgrenzbare Wirkungseinheit im Bereich eines Bauwerks, einer Verkehrsanlage oder eines Verkehrsmittels, deren Umgestaltung für die barrierefreie Inanspruchnahme der nachgefragten Leistung erforderlich ist.
+(8) Wird ein Bauwerk, eine Verkehrsanlage, eine Verkehrseinrichtung oder ein Schienenfahrzeug auf Grund einer nach dem In-Kraft-Treten dieses Bundesgesetzes erteilten Bewilligung generalsaniert, sind die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren bzw. Barrieren betreffend Verkehrsanlagen, Verkehrseinrichtungen oder Schienenfahrzeuge ab dem Zeitpunkt des Abschlusses der Generalsanierung anzuwenden.
+(9) Wird ein Bauwerk auf Grund einer nach dem In-Kraft-Treten dieses Bundesgesetzes erteilten Baubewilligung unter Inanspruchnahme von Förderungen aus öffentlichen Mitteln umgebaut, sind die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren auf die umgebauten Teile des Bauwerks ab 1. Jänner 2008 anzuwenden.
+(10) Betreiber von Verkehrseinrichtungen, Verkehrsanlagen oder öffentlichen Verkehrsmitteln sind verpflichtet, bis zum 31. Dezember 2006 nach Anhörung der Österreichischen Arbeitsgemeinschaft für Rehabilitation einen Plan zum Abbau von Barrieren für die von ihnen genutzten Einrichtungen, Anlagen und öffentlichen Verkehrsmittel zu erstellen und die etappenweise Umsetzung vorzusehen (Etappenplan Verkehr).
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40066757","since":"2006-01-01"} -->
+
+**Vollziehung**
+§ 20. Mit der Vollziehung dieses Bundesgesetzes sind betraut
+- 1. hinsichtlich des § 8, des § 10 Abs. 1 und des § 19 Abs. 7 die Bundesregierung,
+- 2. hinsichtlich des § 17 die Bundeskanzlerin bzw. der Bundeskanzler,
+- 3. im Übrigen die Bundesministerin bzw. der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.

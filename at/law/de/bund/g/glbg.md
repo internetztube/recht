@@ -161,7 +161,7 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 § 14. Die Richtlinien über die Vergabe von Förderungen des Bundes an Unternehmen haben Förderungen nur für Unternehmen vorzusehen, die die Bestimmungen des I. Teiles beachten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40052895","since":"2004-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40066949","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Fristen für die Geltendmachung von Ansprüchen**
 § 15. (1) Ansprüche nach § 12 Abs. 1 und 5 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 12 Abs. 1 und 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Ansprüche nach § 12 Abs. 11 sind binnen eines Jahres gerichtlich geltend zu machen. Eine Kündigung oder Entlassung gemäß § 12 Abs. 7 oder § 13 ist binnen 14 Tagen ab ihrem Zugang beim Gericht anzufechten. Für Ansprüche nach § 12 Abs. 2, 3, 4, 6, 8, 9 und 10 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches, soweit für diese Ansprüche durch Kollektivverträge, die nach dem 1. Juli 2004 abgeschlossen werden, nicht anderes bestimmt wird.
@@ -170,6 +170,7 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 1. ein Prüfungsergebnis der Kommission im Einzelfall oder
 - 2. ein Schreiben der Geschäftsführung der Kommission, aus dem hervorgeht, dass die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes im Einzelfall nicht bzw. nicht mehr vorliegen,
 zugestellt, beendet die Zustellung die Hemmung der Fristen zur gerichtlichen Geltendmachung. Nach der Zustellung steht dem/der Arbeitnehmer/in zur Erhebung der Klage zumindest noch eine Frist von drei Monaten offen. War die ursprüngliche Frist kürzer, so steht dem/der Arbeitnehmer/in nur diese offen.
+(4) Ansprüche nach § 12, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen gerichtlich geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k, 7n und 7o Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40052896","since":"2004-07-01"} -->
@@ -318,7 +319,7 @@ Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
 § 28. Die Richtlinien über die Vergabe von Förderungen des Bundes an Unternehmen haben Förderungen nur für Unternehmen vorzusehen, die die Bestimmungen des II. Teils beachten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40052909","since":"2004-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR40066953","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Fristen für die Geltendmachung von Ansprüchen**
 § 29. (1) Ansprüche nach § 26 Abs. 1 und 5 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 26 Abs. 1 und 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Ansprüche nach § 26 Abs. 11 sind binnen sechs Monaten gerichtlich geltend zu machen. Eine Kündigung oder Entlassung gemäß § 26 Abs. 7 oder § 27 ist binnen 14 Tagen ab ihrem Zugang beim Gericht anzufechten. Für Ansprüche nach § 26 Abs. 2, 3, 4, 6, 8, 9 und 10 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches, soweit für diese Ansprüche durch Kollektivverträge, die nach dem 1. Juli 2004 abgeschlossen werden, nicht anderes bestimmt wird.
@@ -327,6 +328,7 @@ Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
 - 1. ein Prüfungsergebnis der Kommission im Einzelfall oder
 - 2. ein Schreiben der Geschäftsführung der Kommission, aus dem hervorgeht, dass die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes im Einzelfall nicht bzw. nicht mehr vorliegen,
 zugestellt, beendet die Zustellung die Hemmung der Fristen zur gerichtlichen Geltendmachung. Nach der Zustellung steht dem/der Arbeitnehmer/in zur Erhebung der Klage zumindest noch eine Frist von drei Monaten offen. War die ursprüngliche Frist kürzer, so steht dem/der Arbeitnehmer/in nur diese offen.
+(4) Ansprüche nach § 26, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen gerichtlich geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k, 7n und 7o Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40052910","since":"2004-07-01"} -->
@@ -379,7 +381,7 @@ gelten als Diskriminierung.
 (2) Eine Diskriminierung liegt auch bei Anweisung zur Belästigung einer Person nach Abs. 1 vor.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40066954","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40066955","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **„Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 35. (1) Bei Verletzung des Gleichbehandlungsgebotes des § 31 hat die betroffene Person Anspruch auf Ersatz des Vermögensschadens und eine Entschädigung für die erlittene persönliche Beeinträchtigung
