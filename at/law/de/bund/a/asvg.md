@@ -1848,7 +1848,8 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 **ABSCHNITT VI.**
 **Leistungsansprüche.**
 **Entstehen der Leistungsansprüche.**
-§ 85. Die Ansprüche auf die Leistungen aus der Kranken-, Unfall- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die im Zweiten, Dritten und Vierten Teil dieses Bundesgesetzes hiefür vorgesehenen Voraussetzungen erfüllt werden.
+§ 85. (1) Die Ansprüche auf die Leistungen aus der Kranken-, Unfall- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die im Zweiten, Dritten und Vierten Teil dieses Bundesgesetzes hiefür vorgesehenen Voraussetzungen erfüllt werden.
+(2) Bei Personen, die mit Dienstleistungsscheck entlohnt werden, entsteht ein Anspruch auf Leistungen der Krankenversicherung nur dann, wenn die für das Bestehen der Pflichtversicherung maßgeblichen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates an die zuständige Gebietskrankenkasse übermittelt wurden, es sei denn, dass der Dienstnehmer/die Dienstnehmerin schwer wiegende Gründe für die verspätete Übermittlung nachweist.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40049385","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -6922,16 +6923,16 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 <!-- {"label":"§ 471g","id":"NOR40064797","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->
 
 **Besondere Formalversicherung**
-§ 471g. Hat eine nach Anwendung des § 44a nicht der Vollversicherung unterliegende Person dem Versicherungsträger glaubhaft mitgeteilt, daß ihre monatlichen allgemeinen Beitragsgrundlagen aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen den im § 5 Abs. 2 Z 2 angeführten Betrag im monatlichen Durchschnitt voraussichtlich übersteigen werden, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine besondere Formalversicherung. § 21 Abs. 2 und 3 sind mit der Maßgabe anzuwenden, daß die besondere Formalversicherung
+§ 471g. Hat eine nach Anwendung des § 44a nicht der Vollversicherung unterliegende Person dem Versicherungsträger glaubhaft mitgeteilt, daß ihre monatlichen allgemeinen Beitragsgrundlagen aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz den im § 5 Abs. 2 Z 2 angeführten Betrag im monatlichen Durchschnitt voraussichtlich übersteigen werden, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine besondere Formalversicherung. § 21 Abs. 2 und 3 sind mit der Maßgabe anzuwenden, daß die besondere Formalversicherung
 - 1. auch dann endet, wenn die formalversicherte Person die im ersten Satz genannte Mitteilung widerruft;
 - 2. auch der Pflichtversicherung nach diesem Abschnitt gleichzuhalten ist.
-Die Mitteilung ist einer Meldung gemäß § 56 gleichzuhalten.
+Die Mitteilung ist einer Meldung gemäß § 56 gleichzuhalten. Für Personen, die mit Dienstleistungsscheck entlohnt werden, endet die besondere Formalversicherung mit Ablauf des ersten Kalendermonates, wenn für zwei aufeinander folgende Kalendermonate kein Dienstleistungsscheck eingelöst wird.
 
 ## § 471h
 <!-- {"label":"§ 471h","id":"NOR40064798","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->
 
 **Beginn und Ende der Pflichtversicherung**
-§ 471h. (1) Die Pflichtversicherung beginnt in dem Kalendermonat, in dem die Voraussetzungen hiefür erfüllt sind, und zwar rückwirkend mit jenem Tag, an dem in diesem Kalendermonat erstmalig eine geringfügige Beschäftigung aufgenommen worden ist.
+§ 471h. (1) Die Pflichtversicherung beginnt in dem Kalendermonat, in dem die Voraussetzungen hiefür erfüllt sind, und zwar rückwirkend mit jenem Tag, an dem in diesem Kalendermonat erstmalig eine geringfügige Beschäftigung nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz aufgenommen worden ist.
 (2) Die Pflichtversicherung endet mit dem Ablauf des Kalendermonates, in dem die Voraussetzungen hiefür wegfallen.
 
 ## § 471i
@@ -6964,6 +6965,12 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 **Bemessungsgrundlage für Barleistungen**
 § 471l. (1) Bemessungsgrundlage für Barleistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit ist die Summe der Entgelte aus allen die Pflichtversicherung begründenden Beschäftigungsverhältnissen nach diesem Abschnitt.
 (2) Der Anspruch auf Krankengeld ruht, solange der Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Weiterleistung von mehr als 50% der Bemessungsgrundlage im Sinne des Abs. 1 vor dem Eintritt der Arbeitsunfähigkeit hat; besteht Anspruch auf Weiterleistung von 50% dieser Bemessungsgrundlage, so ruht das Krankengeld zur Hälfte.
+
+## § 471m
+<!-- {"label":"§ 471m","id":"NOR40064799","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->
+
+**Beiträge für Personen, die dem Dienstleistungsscheckgesetz unterliegen**
+§ 471m. Bei Personen, die dem Dienstleistungsscheckgesetz unterliegen und bei denen das Entgelt den Betrag nach § 5 Abs. 2 Z 2 überschreitet, sind die Beiträge auf Grund der vorgelegten Dienstleistungsschecks vom zuständigen Krankenversicherungsträger monatlich vorzuschreiben.
 
 ## § 472
 <!-- {"label":"§ 472","id":"NOR40055159","since":"2005-01-01","amended_by":"BGBl. I Nr. 106/2004"} -->
