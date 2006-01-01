@@ -361,10 +361,10 @@ Erneuerungsgebühren
 § 29. Mit Verordnung können besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Beglaubigungen, Patent- und Gebrauchsmusterurkunden, Musterzertifikate, Registerauszüge, Prioritätsbelege und Amtszeugnisse festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 80 Euro nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40059737","since":"2005-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40070580","since":"2006-01-01","amended_by":"BGBl. I Nr. 131/2005"} -->
 
 **Art der Gebühreneinzahlung**
-§ 30. Die Art der Zahlung der im Wirkungsbereich des Patentamtes zu zahlenden Gebühren ist mit Verordnung festzulegen. In der Verordnung ist insbesondere zu bestimmen, wann eine Zahlung als rechtzeitig gilt, wie gegebenenfalls der Nachweis der erfolgten Zahlung zu erbringen ist und in welchen Fällen eine Zahlung erst nach Aufforderung durch das Patentamt zu erfolgen hat. Bei der Erlassung dieser Verordnung ist einerseits auf die den Einzahlern anstelle der Barzahlung zur Verfügung stehenden Zahlungsformen und anderseits auf eine einfache und kostensparende Kontrollmöglichkeit durch das Patentamt Bedacht zu nehmen.
+§ 30. Die Art der Zahlung der im Wirkungsbereich des Patentamtes zu zahlenden Gebühren ist mit Verordnung des Präsidenten des Patentamtes festzulegen. In der Verordnung ist insbesondere zu bestimmen, wann eine Zahlung als rechtzeitig gilt, wie gegebenenfalls der Nachweis der erfolgten Zahlung zu erbringen ist und in welchen Fällen eine Zahlung erst nach Aufforderung durch das Patentamt zu erfolgen hat. Bei der Erlassung dieser Verordnung ist einerseits auf die den Einzahlern anstelle der Barzahlung zur Verfügung stehenden Zahlungsformen und anderseits auf eine einfache und Kosten sparende Kontrollmöglichkeit durch das Patentamt Bedacht zu nehmen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40059738","since":"2005-07-01"} -->
