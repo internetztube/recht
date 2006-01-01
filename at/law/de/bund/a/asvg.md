@@ -9369,13 +9369,6 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 - 6. rückwirkend mit 1. Jänner 2000 der § 77 Abs. 1 zweiter Satz in der Fassung der Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005.
 (2) § 162 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist auf Versicherungsfälle der Mutterschaft anzuwenden, die nach dem 30. Juni 2005 eintreten. § 162 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist darüber hinaus dann anzuwenden, wenn eine Neuberechnung des Wochengeldes spätestens bis zum Ablauf des 31. Dezember 2005 beantragt wird.
 
-## § 625
-<!-- {"label":"§ 625","id":"NOR40095020","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
-
-**Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 155/2005**
-§ 625. (1) Die §§ 131 Abs. 3, 131a samt Überschrift, 138 Abs. 3, 153 Abs. 3, die Überschrift des Sechsten Teiles, 338 Abs. 1, 339 Abs. 1, 343c Abs. 1 und 2, 343d samt Überschrift, 349 Abs. 1 und 3 sowie 350 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
-(2) In den zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängigen Verfahren nach den §§ 344 bis 346, die Angehörige des zahnärztlichen Berufs und des Dentistenberufs (§ 351) betreffen, wird die personelle Zusammensetzung der Kommissionen durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
-
 ## § 626
 <!-- {"label":"§ 626","id":"NOR40080736","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
