@@ -4582,12 +4582,6 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 71/2005**
 § 310. Die §§ 7 Abs. 1 Z 5 und 149 Abs. 4 lit. m in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 treten mit 1. Juli 2005 in Kraft.
 
-## § 311
-<!-- {"label":"§ 311","id":"NOR40071110","since":"2005-11-19","amended_by":"BGBl. I Nr. 132/2005"} -->
-
-**Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 155/2005**
-§ 311. Die §§ 92 Abs. 2, 94 Abs. 2 und 193 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
-
 ## § 312
 <!-- {"label":"§ 312","id":"NOR40080781","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
