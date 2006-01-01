@@ -353,17 +353,3 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 
 **Vollziehung**
 § 26. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, soweit es sich um Diplomatenpässe handelt, der Bundesminister für auswärtige Angelegenheiten, hinsichtlich des § 23 die Bundesregierung betraut.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12063619","since":"1993-01-01"} -->
-
-**Anlage 1**
-------------
-(Anm.: Anlage 1 kann nicht dargestellt werden, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
-
-## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR12063620","since":"1993-01-01"} -->
-
-**Anlage 1a**
--------------
-(Anm.: Anlage 1a kann nicht dargestellt werden, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
