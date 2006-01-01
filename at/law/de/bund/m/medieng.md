@@ -490,15 +490,6 @@ Urteilsveröffentlichung
 (5) Auf Veröffentlichung in einem anderen periodischen Medium ist zu erkennen, wenn das periodische Medium, in dem das Medieninhaltsdelikt begangen worden ist, nicht mehr besteht oder wenn das Medieninhaltsdelikt in einem anderen als einem periodischen oder in einem ausländischen Medium begangen worden ist. Die Kosten einer solchen Urteilsveröffentlichung gehören zu den Kosten des Strafverfahrens. Hinsichtlich der Durchsetzung gilt § 46.
 (6) Wird auf Urteilsveröffentlichung im selbständigen Verfahren erkannt, so treffen die Kosten des Verfahrens den Medieninhaber (Verleger).
 
-## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR40065025","since":"2005-07-01"} -->
-
-Haftung
-§ 35. (1) Im Strafurteil wegen eines Medieninhaltsdelikts ist die Haftung des Medieninhabers eines periodischen Mediums zur ungeteilten Hand mit dem Verurteilten für die Geldstrafe und die Kosten des Verfahrens einschließlich der Kosten der Urteilsveröffentlichung auszusprechen.
-(2) Wenn nach Fällung des Urteils, mit dem diese Haftung ausgesprochen wird, oder eines Urteils im selbständigen Entschädigungsverfahren in der Person des Medieninhabers ein Wechsel eintritt, haftet der neue Medieninhaber zur ungeteilten Hand mit dem früheren.
-(3) Eine Ersatzfreiheitsstrafe (§ 19 Abs. 3 StGB) ist nur zu vollziehen, soweit die Geldstrafe auch bei dem Medieninhaber nicht eingebracht werden kann.
-(4) Keine Haftung nach Abs. 1 besteht, wenn es sich um die Wiedergabe der Äußerung eines Dritten im Sinn des § 6 Abs. 2 Z 4 gehandelt hat.
-
 ## Art. 1 § 36
 <!-- {"label":"Art. 1 § 36","id":"NOR40065026","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
 
@@ -532,7 +523,7 @@ Entschädigung für ungerechtfertigte Beschlagnahme
 (3) Handelt es sich um einen an bestimmten Orten vorgeführten Film, so ist jedes Gericht zuständig, in dessen Sprengel der Film öffentlich vorgeführt wurde.
 
 ## Art. 1 § 41
-<!-- {"label":"Art. 1 § 41","id":"NOR40065032","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
+<!-- {"label":"Art. 1 § 41","id":"NOR40071362","since":"2006-01-01","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 Ergänzende Verfahrensbestimmungen
 § 41. (1) Für Strafverfahren wegen eines Medieninhaltsdeliktes und für selbstständige Verfahren (§§ 8a, 33 Abs. 2, 34 Abs. 3) gelten, soweit in diesem Bundesgesetz nichts Anderes bestimmt ist, die Bestimmungen der Strafprozessordnung 1975.
@@ -541,7 +532,7 @@ Ergänzende Verfahrensbestimmungen
 (4) In jedem Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz ist § 455 Abs. 2 StPO anwendbar.
 (5) Eine Voruntersuchung findet im Verfahren auf Grund einer Privatanklage und im selbstständigen Verfahren (§§ 8a, 33 Abs. 2, 34 Abs. 3) nicht statt. Die sonst der Ratskammer nach den §§ 485 und 486 StPO zukommenden Entscheidungen hat der Einzelrichter zu treffen. Gegen eine Entscheidung, mit der das Verfahren eingestellt wird, steht dem Ankläger oder Antragsteller die Beschwerde an den übergeordneten Gerichtshof zu. In den Fällen des § 485 Abs. 1 Z 4 bis 6 StPO ist jedoch nach öffentlicher mündlicher Verhandlung zu entscheiden. In einem Verfahren auf Grund einer Privatanklage und in einem selbstständigen Verfahren kann das Gericht in diesen Fällen von der Durchführung einer Verhandlung absehen, wenn der Privatankläger oder Antragsteller ausdrücklich darauf verzichtet.
 (6) In den im Abs. 1 bezeichneten Verfahren ist der Medieninhaber zur Hauptverhandlung zu laden. Er hat die Rechte des Beschuldigten; insbesondere steht ihm das Recht zu, alle Verteidigungsmittel wie der Beschuldigte vorzubringen und das Urteil in der Hauptsache anzufechten. Doch werden das Verfahren und die Urteilsfällung durch sein Nichterscheinen nicht gehemmt; auch kann er gegen ein in seiner Abwesenheit gefälltes Urteil keinen Einspruch erheben.
-(7) Die Entscheidungen über die Einziehung, die Urteilsveröffentlichung und die Haftung bilden Teile des Ausspruches über die Strafe und können zugunsten und zum Nachteil des Verurteilten oder des Medieninhabers mit Berufung angefochten werden.
+(7) Die Entscheidungen über die Einziehung und die Urteilsveröffentlichung bilden Teile des Ausspruches über die Strafe und können zugunsten und zum Nachteil des Verurteilten oder des Medieninhabers mit Berufung angefochten werden.
 
 ## Art. 1 § 42
 <!-- {"label":"Art. 1 § 42","id":"NOR12010122","since":"1982-01-01"} -->
