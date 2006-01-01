@@ -325,10 +325,11 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (2) Die Rechtsanwaltskammern sind Körperschaften des öffentlichen Rechtes; sie sind berechtigt, das Staatswappen zu führen. Das Amtssiegel einer Rechtsanwaltskammer hat das Staatswappen und als Umschrift die Bezeichnung der Rechtsanwaltskammer zu enthalten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40045406","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40072085","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte, die in die Liste dieser Rechtsanwaltkammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
+§23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte, die in die Liste dieser Rechtsanwaltkammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
 (2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens, der Rechte und der Unabhängigkeit sowie die Überwachung der Pflichten des Rechtsanwaltsstandes.
+(3) Die Rechtsanwaltskammer kann den ihr angehörenden Rechtsanwälten Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammermitglieder, die der Erfüllung der der Rechtsanwaltskammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach §107 TKG.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40012463","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -373,18 +374,18 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (5) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie die Satzungen der Versorgungseinrichtungen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen und die Satzungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40045407","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 28","id":"NOR40072086","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 28. (1) Zu dem Wirkungskreise des Ausschusses gehören:
-- a) die Führung der Rechtsanwaltsliste, insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
-- b) die Führung der Liste der Rechtsanwaltsanwärter, die Bestätigung der Rechtsanwaltspraxis, sowie die Ausfertigung der Legitimation zur Substituirung an dieselben und der Beglaubigungsurkunde für Kanzleibeamte (§ 31 Abs. 3 ZPO);
+- a) die Führung der Rechtsanwaltsliste (§§1 und 5 ff), insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes, die Ausstellung der Ausweiskarte für die elektronische Anwaltssignatur der Mitglieder (amtliche Lichtbildausweise), die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarte und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
+- b) die Führung der Liste der Rechtsanwaltsanwärter, die Bestätigung der Rechtsanwaltspraxis, sowie die Ausfertigung der Legitimation zur Substituirung an dieselben und der Beglaubigungsurkunde für Kanzleibeamte (§31 Abs.3 ZPO);
 - c) die Ausführung der Beschlüsse der Rechtsanwaltskammer;
 - d) die Besorgung der ökonomischen Geschäfte der Rechtsanwaltskammer und Einbringung der Jahresbeiträge;
 - e) der Verkehr mit den Behörden und den außerhalb der Kammer stehenden Personen;
 - f) die Erstattung von Gutachten über die Angemessenheit des Honorars und Vergütung für Dienstleistungen des Rechtsanwalts, sowie die angesuchte gütliche Beilegung des Streites über selbe (§. 19);
 - g) die Vermittlung entstandener Irrungen zwischen Mitgliedern der Kammer in dienstlicher Beziehung;
 - h) die Bestellung eines mittlerweiligen Stellvertreters in den von diesem Gesetz oder dem Disziplinarstatut angeordneten Fällen;
-- i) die Bestellung eines Rechtsanwalts nach den §§ 45 oder 45a und die Entscheidung über Ansprüche nach § 16 Abs. 4;
+- i) die Bestellung eines Rechtsanwalts nach den §§45 oder 45a und die Entscheidung über Ansprüche nach §16 Abs.4;
 - k) die Einberufung der ordentlichen und außerordentlicher Plenarversammlungen der Rechtsanwaltskammer;
 - l) bezogen auf das Bundesland, für das die Rechtsanwaltskammer errichtet wurde, die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen; bezogen auf andere Bundesländer bzw. das ganze Bundesgebiet die Erstattung derartiger Äußerungen an den Österreichischen Rechtsanwaltskammertag;
 - m) die Durchführung, gegebenenfalls die Anerkennung von für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen gemäß den vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien.
@@ -416,21 +417,21 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (5) Das in den bestehenden Gesetzen über das Civil- und Strafverfahren begründete Recht zur Verhängung von Geldstrafen kann auch gegen Rechtsanwälte geübt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40022106","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40073968","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 IV. Abschnitt.
 Erlöschung der Rechtsanwaltschaft.
 § 34. (1) Die Berechtigung zur Ausübung der Rechtsanwaltschaft erlischt:
 - 1. bei Verlust der österreichischen Staatsbürgerschaft;
-- 2. bei Verlust der Eigenberechtigung;
+- 2. bei rechtskräftiger Bestellung eines Sachwalters;
 - 3. bei Verzicht;
-- 4. bei rechtskräftiger Eröffnung des Konkurses oder rechtskräftiger Abweisung eines Konkursantrags mangels kostendeckenden Vermögens;
+- 4. bei rechtskräftiger Eröffnung eines Insolvenzverfahrens oder rechtskräftiger Abweisung eines Antrags auf Eröffnung eines Konkursverfahrens mangels kostendeckenden Vermögens;
 - 5. bei Streichung von der Liste auf Grund eines Disziplinarerkenntnisses;
 - 6. durch Tod.
 (2) Die Berechtigung zur Ausübung der Rechtsanwaltschaft ruht:
 - 1. in den Fällen des § 20;
 - 2. bei Untersagung der Ausübung der Rechtsanwaltschaft im Rahmen eines Disziplinarverfahrens oder durch den Ausschuß mangels Aufrechterhaltung der Haftpflichtversicherung nach § 21a Abs. 2;
-- 3. wenn über einen Rechtsanwalt das Verfahren zur Bestellung eines Sachwalters eingeleitet und nach § 238 AußStrG fortgesetzt wird und ihm der Ausschuß wegen zu besorgender schwerer Nachteile für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes die Ausübung der Rechtsanwaltschaft bis zur rechtskräftigen Beendigung des Sachwalterbestellungsverfahrens untersagt.
+- 3. wenn in Ansehung eines Rechtsanwalts ein Verfahren zur Bestellung eines Sachwalters eingeleitet und auf Grund der Ergebnisse der Erstanhörung fortgesetzt wird und der Ausschuss dem Rechtsanwalt wegen zu besorgender schwerer Nachteile für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes die Ausübung der Rechtsanwaltschaft bis zur rechtskräftigen Beendigung des Sachwalterbestellungsverfahrens untersagt.
 (3) Gegen Entscheidungen nach Abs. 1 und 2, soweit sie nicht auf Grund eines Disziplinarerkenntnisses oder im Rahmen eines Disziplinarverfahrens ergehen, steht dem Rechtsanwalt das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (§§ 59 ff DSt) zu. In den Fällen des Abs. 1 Z 2 und 4 und des Abs. 2 Z 2 und 3 hat die Berufung keine aufschiebende Wirkung.
 (4) Dem Rechtsanwalt ist in den Fällen des Abs. 1 und 2 ein mittlerweiliger Stellvertreter zu bestellen. Ein mittlerweiliger Stellvertreter ist auch bei Erkrankung oder Abwesenheit eines Rechtsanwalts für die Dauer der Verhinderung zu bestellen, wenn der Rechtsanwalt nicht selbst einen Substituten nach § 14 namhaft gemacht hat oder namhaft machen konnte; in diesem Fall kommt dem mittlerweiligen Stellvertreter die Stellung eines Substituten nach § 14 zu.
 (5) Rechtsanwaltsanwärter, die die österreichische Staatsbürgerschaft verloren haben, sind in der Liste zu löschen.
@@ -446,29 +447,34 @@ V. ABSCHNITT
 (3) Der Österreichische Rechtsanwaltskammertag ist, soweit die österreichische Rechtsanwaltschaft in ihrer Gesamtheit oder über den Wirkungsbereich einer einzelnen Rechtsanwaltskammer hinaus betroffen ist, zur Wahrung ihrer Rechte und Angelegenheiten sowie zu ihrer Vertretung berufen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40045409","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 36","id":"NOR40072090","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 36. (1) Dem Österreichischen Rechtsanwaltskammertag obliegen besonders
+§36. (1) Dem Österreichischen Rechtsanwaltskammertag obliegen besonders
 - 1. die Erstattung von Gesetzesvorschlägen und Gutachten zu Gesetzesentwürfen sowie die Anzeige von Mängeln der Rechtspflege und Verwaltung bei der zuständigen Stelle und die Erstattung von Vorschlägen zur Verbesserung von Rechtspflege und Verwaltung;
 - 2. die Beschlussfassung über Maßnahmen zur Förderung der Ausübung des Rechtsanwaltsberufs, insbesondere
   - a) zur Erhaltung der Unabhängigkeit des Rechtsanwaltsstandes sowie
   - b) zur Aus- und Fortbildung;
-- 3. die Vertretung der österreichischen Rechtsanwaltschaft gegenüber anderen Berufsorganisationen des In- und Auslandes mit gleichem oder ähnlichem Aufgabenbereich.
+- 3. die Vertretung der österreichischen Rechtsanwaltschaft gegenüber anderen Berufsorganisationen des In- und Auslandes mit gleichem oder ähnlichem Aufgabenbereich;
+- 4. die Errichtung und Führung eines anwaltlichen Urkundenarchivs (§91c und §91d GOG) für die Speicherung von öffentlichen und privaten Urkunden sowie des zugehörigen Registers und die Regelung der Voraussetzungen für die Einstellung, den Zugang und die Löschung von Urkunden sowie der Dauer ihrer Aufbewahrung, ferner die Festlegung der zur Deckung des Aufwands für die Eintragung, die Gewährung des Zugangs und die Löschung notwendigen Gebühren;
+- 5. die Führung eines elektronischen Verzeichnisses für die Anwaltssignaturen, das auch im Rahmen eines elektronischen Anwaltsverzeichnisses geführt werden kann, über die Homepage des Österreichischen Rechtsanwaltskammertags zugänglich sein muss und aus dem die Berechtigungen für die elektronischen Anwaltssignaturen ersichtlich sind.
 (2) Hierdurch werden Rechte der Rechtsanwaltskammern nicht berührt.
 (3) Jede Rechtsanwaltskammer kann dem Österreichischen Rechtsanwaltskammertag mit dessen Zustimmung in ihren Aufgabenbereich fallende Angelegenheiten zur Wahrnehmung übertragen, und zwar die Verwaltung der Versorgungseinrichtung der Rechtsanwaltskammer, die Durchführung und Anerkennung der für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen, die Verhandlung und den Abschluss von Versicherungsverträgen und die Führung von Treuhandbüchern.
+(4) Der Österreichische Rechtsanwaltskammertag kann den Rechtsanwälten Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Rechtsanwälte, die der Erfüllung der dem Österreichischen Rechtsanwaltskammertag übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach §107 TKG.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40045410","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 37","id":"NOR40072091","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 37. (1) Der Österreichische Rechtsanwaltskammertag kann Richtlinien erlassen
 - 1. zur Ausübung des Rechtsanwaltsberufs;
+- 1a. für die Ausstellung und die Ausgabe der Ausweiskarten mit elektronischer Anwaltssignatur sowie die Überwachung ihrer Verwendung einschließlich der Höhe und der Art der notwendigen Gebühren;
 - 2. zur Überwachung der Pflichten des Rechtsanwalts;
 - 2a. für die Ausübung der Tätigkeit eines mittlerweiligen Stellvertreters, insbesondere über seine Rechte und Pflichten dem Rechtsanwalt, dem ehemaligen Rechtsanwalt oder dessen Rechtsnachfolger gegenüber sowie über seine Entlohnung, zur Wahrung der Interessen der betroffenen Parteien und über die Führung der Kanzlei;
 - 2b. für die Festlegung von Pflichten im Zusammenhang mit der Übernahme und Durchführung von Treuhandschaften, insbesondere von Melde-, Auskunfts- und Versicherungspflichten, sowie für die Schaffung und Führung von verbindlichen Einrichtungen, die der Sicherung und Überwachung der Erfüllung dieser Pflichten dienen und die auch mittels automationsunterstütztem Datenverkehr geführt werden können;
 - 3. für die Ausbildung von Rechtsanwaltsanwärtern, im besonderen über Art, Umfang und Gegenstand von Ausbildungsveranstaltungen, an denen der Rechtsanwaltsanwärter als Voraussetzung für die Zulassung zur Rechtsanwaltsprüfung teilzunehmen hat, sowie für die Anrechenbarkeit ihrer praktischen Verwendung; in den Richtlinien kann den Rechtsanwaltsanwärtern auch die Möglichkeit eingeräumt werden, an einem Teil der Ausbildungsveranstaltungen erst nach Ablegung der Rechtsanwaltsprüfung und vor Eintragung in die Liste der Rechtsanwälte teilzunehmen;
-- 4. für die von den Rechtsanwälten für ihre Leistungen zu vereinbarenden Entlohnungen;
+- 4. zu den Kriterien für die Ermittlung des angemessenen Honorars;
 - 5. für die Vergabe von Standesauszeichnungen;
-- 6. zur Festlegung der Verpflichtung nach § 9 Abs. 1a.
+- 6. zur Festlegung der Verpflichtung nach § 9 Abs. 1a;
+- 7. für die Errichtung und die Führung eines anwaltlichen Urkundenarchivs (§ 91c und § 91d GOG) und des elektronischen Verzeichnisses für die Anwaltssignaturen, insbesondere über Gestaltung und Form der Eintragungen, der Protokollierung in Ansehung der Speichervorgänge, der Abfrage und der zu erteilenden Auskünfte sowie die Modalitäten des elektronischen Zugangs und der Einsichtnahme einschließlich der Erteilung und zeitlichen Ausgestaltung der Einsichtsberechtigungen der Parteien und der von diesen ermächtigten Personen und die Höhe und die Art der Entrichtung der dafür notwendigen Gebühren; die Richtlinien haben allen Anforderungen der Verordnung nach § 91b Abs. 5 Z 2 bis 5 GOG zu entsprechen.
 (2) Die vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien sind im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) dauerhaft bereitzustellen.
 
 ## § 38
@@ -565,10 +571,10 @@ V. ABSCHNITT
 § 45a. Für die Bestellung eines Rechtsanwalts im Rahmen der Verfahrenshilfe vor den unabhängigen Verwaltungssenaten gilt § 45 sinngemäß.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40012486","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 46","id":"NOR40072093","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 46. (1) Die Ausschüsse der Rechtsanwaltskammern haben bei der Bestellung nach festen Regeln vorzugehen; diese haben eine möglichst gleichmäßige Heranziehung und Belastung der der betreffenden Kammer angehörenden Rechtsanwälte unter besonderer Berücksichtigung der örtlichen Verhältnisse zu gewährleisten. Diese Regeln sind in den Geschäftsordnungen der Ausschüsse festzulegen.
-(2) Die Geschäftsordnungen können jedoch allgemeine Gesichtspunkte festlegen, nach denen Rechtsanwälte aus wichtigen Gründen von der Heranziehung ganz oder teilweise befreit sind. Als wichtige Gründe sind besonders die Ausübung einer mit erheblichem Zeitaufwand verbundenen Tätigkeit im Dienst der Rechtsanwaltschaft oder persönliche Umstände anzusehen, die die Heranziehung als besondere Härte erscheinen ließen.
+(2) Die Geschäftsordnungen können jedoch allgemeine Gesichtspunkte festlegen, nach denen Rechtsanwälte aus wichtigen Gründen von der Heranziehung ganz oder teilweise befreit sind. Als wichtige Gründe sind besonders die Ausübung einer mit erheblichem Zeitaufwand verbundenen Tätigkeit im Dienst der Rechtsanwaltschaft oder persönliche Umstände anzusehen, die die Heranziehung als besondere Härte erscheinen ließen. Die Mitglieder des Präsidiums des Österreichischen Rechtsanwaltskammertags sind jedenfalls von der Heranziehung befreit.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40012487","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
