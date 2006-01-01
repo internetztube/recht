@@ -957,7 +957,7 @@ bestanden hat.
 (6) Der Bund ersetzt ab dem Zeitpunkt, in dem für das betreffende Land § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung des BGBl. Nr. 368/1925, außer Kraft tritt, dem jeweiligen Land monatlich im vorhinein den Aufwand für den Bezug und allfälligen Ruhebezug des Landeshauptmannes und einen allfälligen Versorgungsbezug nach dem Landeshauptmann sowie den Bezug für einen (den ersten) Stellvertreter des Landeshauptmannes in der vom Land zu leistenden Höhe.
 
 ## Art. 8a § 49l
-<!-- {"label":"Art. 8a § 49l","id":"NOR40058647","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 8a § 49l","id":"NOR40072900","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Artikel VIIIa
 Sonderbestimmungen für nach dem 31. Dezember 1954 geborene oberste
@@ -969,7 +969,7 @@ Parallelrechnung
 (4) Eine Parallelrechnung ist nicht durchzuführen, wenn
 - 1. der Anteil der ab 1. Jänner 2005 erworbenen ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an der ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer oder
 - 2. der Anteil der bis zum 31. Dezember 2004 zurück gelegten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an der gesamten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer
-weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist im Fall der Z 1 nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Artikels, im Fall der Z 2 nach dem APG zu bemessen.
+weniger als 5% oder weniger als 24 Monate beträgt. Der Ruhebezug ist im Fall der Z 1 nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Artikels, im Fall der Z 2 nach dem APG zu bemessen.
 
 ## Art. 8a § 49m
 <!-- {"label":"Art. 8a § 49m","id":"NOR40072901","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
