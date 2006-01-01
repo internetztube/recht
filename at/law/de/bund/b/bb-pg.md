@@ -231,7 +231,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 **Ausmaß des Witwen- und Witwerversorgungsgenusses**
 § 14. (1) Das Ausmaß des Witwen- und Witwerversorgungsgenusses ergibt sich aus einem Prozentsatz des Ruhegenusses, der dem Beamten oder der Beamtin gebührte oder im Falle seines oder ihres Todes im Dienststand gebührt hätte, wenn er oder sie an seinem oder ihrem Todestag in den Ruhestand versetzt worden wäre. Ein gänzliches oder teilweises Ruhen des Ruhegenusses ist dabei außer Acht zu lassen.
 (2) Zur Ermittlung des Prozentsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten oder der überlebenden Ehegattin in Prozent an der Berechnungsgrundlage des verstorbenen Beamten oder der verstorbenen Beamtin errechnet. Bei einem Anteil von 100% beträgt der Prozentsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt.
-(3) Berechnungsgrundlage des überlebenden oder verstorbenen Ehegatten oder der überlebenden oder verstorbenen Ehegattin ist jeweils das Einkommen nach Abs. 4 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des Beamten oder der Beamtin.
+(3) Berechnungsgrundlage des überlebenden oder verstorbenen Ehegatten oder der überlebenden oder verstorbenen Ehegattin ist jeweils das Einkommen nach Abs. 4 in den letzten zwei Kalenderjahren vor dem Todestag des Beamten oder der Beamtin, geteilt durch 24. Abweichend davon ist die Berechnungsgrundlage des verstorbenen Ehegatten oder der verstorbenen Ehegattin das Einkommen nach Abs. 4 der letzten vier Kalenderjahre vor dem Todestag, geteilt durch 48, wenn die Verminderung des Einkommens in den letzten beiden Kalenderjahren vor dem Tod auf Krankheit oder Arbeitslosigkeit zurückzuführen ist oder in dieser Zeit die selbständige oder unselbständige Erwerbstätigkeit wegen Krankheit, Gebrechen oder Schwäche eingeschränkt wurde und dies für die Witwe (den Witwer) günstiger ist.
 (4) Als Einkommen nach Abs. 3 gelten:
 - 1. Erwerbseinkommen nach § 55 Abs. 2 Z 4 lit. a bis c,
 - 2. wiederkehrende Geldleistungen
@@ -251,7 +251,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
     - bb) Fonds, Stiftungen, Anstalten und Betrieben, die von einer Gebietskörperschaft oder von Personen verwaltet werden, die hiezu von Organen einer Gebietskörperschaft bestellt sind,
   - j) sonstiger gemäß § 5 Abs. 1 Z 3 ASVG pensionsversicherungsfreier Dienstverhältnisse,
   - k) vertraglicher Pensionszusagen einer Gebietskörperschaft,
-- 4. außerordentliche Versorgungsbezüge und
+- 4. außerordentliche Versorgungsbezüge, Administrativpensionen und laufende Überbrückungszahlungen auf Grund von Sozialplänen, die einer Administrativpension entsprechen, und
 - 5. Pensionen auf Grund ausländischer Versicherungs- und Versorgungssysteme (mit Ausnahme einer Kinderzulage oder einer vergleichbaren Leistung), soweit es sich nicht um Hinterbliebenenleistungen nach dem verstorbenen Beamten oder der verstorbenen Beamtin handelt.
 (5) Solange das Einkommen eines Kalenderjahres nicht feststeht, ist vorläufig das letzte feststehende Einkommen heranzuziehen.
 
