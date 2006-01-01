@@ -1,0 +1,109 @@
+---
+title: "Dienstleistungsscheckgesetz"
+short: "DLSG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 45/2005"
+source_id: "20004105"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Dienstleistungsscheckgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40064822","since":"2006-01-01"} -->
+
+**Geltungsbereich**
+§ 1. (1) Dieses Gesetz regelt die Ansprüche und Verpflichtungen aus Arbeitsverhältnissen, die von arbeitsberechtigten Arbeitnehmern mit natürlichen Personen zur Erbringung von einfachen haushaltstypischen Dienstleistungen in deren Privathaushalten auf längstens einen Monat befristet für die Dauer des jeweiligen Arbeitseinsatzes abgeschlossen werden, soweit die Entgeltgrenze nach Abs. 4 nicht überschritten und die Entlohnung mit Dienstleistungsscheck vereinbart wird.
+(2) Arbeitsberechtigt ist, wer zur Aufnahme einer Beschäftigung im Bundesgebiet oder im jeweiligen Bundesland ohne Erteilung einer Beschäftigungsbewilligung berechtigt ist.
+(3) Befristete Arbeitsverhältnisse im Sinne des Abs. 1 können ohne zahlenmäßige Begrenzung und auch unmittelbar hintereinander abgeschlossen werden, ohne dass dadurch ein Arbeitsverhältnis auf unbestimmte Zeit entsteht.
+(4) Entgeltgrenze ist die monatliche Geringfügigkeitsgrenze gemäß § 5 Abs. 2 Z 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955. Die Entgeltgrenze gilt für sämtliche Entgelte eines Arbeitnehmers aus Arbeitsverhältnissen im Sinne des Abs. 1 mit einem bestimmten Arbeitgeber in einem Kalendermonat. Urlaubsersatzleistungen und aliquote Sonderzahlungen sind für die Entgeltgrenze nicht zu berücksichtigen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40064823","since":"2006-01-01"} -->
+
+**Verpflichtungen des Arbeitgebers**
+§ 2. (1) Der Arbeitgeber hat sich vor Abschluss des Arbeitsverhältnisses, jedenfalls aber vor Aufnahme der Beschäftigung des Arbeitnehmers, von der Arbeitsberechtigung des Arbeitnehmers zu überzeugen.
+(2) Der Arbeitgeber hat Entgelte aus Arbeitsverhältnissen im Sinne des § 1 Abs. 1 jeweils unmittelbar nach Beendigung der Beschäftigung am jeweiligen Arbeitstag mit Dienstleistungsscheck zu entlohnen. Der Arbeitgeber hat dem Arbeitnehmer Aufwendungen, die diesem durch eine verspätete Übergabe von Dienstleistungsschecks entstehen, zu ersetzen.
+(3) Der Arbeitgeber hat dafür Sorge zu tragen, dass die Vorschriften des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, und des jeweils anzuwendenden Mindestlohntarifs eingehalten werden. Das Entgelt hat neben dem entsprechend der jeweiligen Arbeitszeit gebührenden Stundenlohn auch eine Abgeltung für nicht verbrauchten Urlaub nach § 10 Urlaubsgesetz, BGBl. Nr. 390/1976, und die aliquoten Sonderzahlungen zu enthalten.
+(4) Der Arbeitgeber hat auf dem Dienstleistungsscheck seinen Namen und die aus seiner ecard ersichtliche Sozialversicherungsnummer, den Namen des Arbeitnehmers und die aus der ecard des Arbeitnehmers ersichtliche Sozialversicherungsnummer des Arbeitnehmers sowie den Beschäftigungstag einzusetzen.
+(5) Bei erstmaliger Entlohnung eines bestimmten Arbeitnehmers mit Dienstleistungsscheck und im Falle von Änderungen hat der Arbeitgeber dem Arbeitnehmer ein Beiblatt zu übergeben und zu bestätigen, dass seine Angaben auf den von ihm übergebenen Dienstleistungsschecks richtig sind.
+(6) Verfügt der Arbeitgeber noch nicht über eine ecard, so hat er auf dem Beiblatt die zur Vergabe einer ecard durch den Hauptverband der österreichischen Sozialversicherungsträger erforderlichen Daten, insbesondere sein Geburtsdatum und seine Anschrift, anzugeben.
+(7) Mit der Übergabe von Dienstleistungsschecks in Höhe des nach Abs. 3 geschuldeten Entgelts sowie eines allenfalls erforderlichen Beiblattes an den Arbeitnehmer sind sämtliche Entgeltverpflichtungen und sozialversicherungsrechtlichen Verpflichtungen des Arbeitgebers auf Grund von Arbeitsverhältnissen im Sinne des § 1 Abs. 1 erfüllt. Darüber hinausgehende Ansprüche und Verpflichtungen, die sich aus der Nichteinhaltung oder Nichterfüllung der Rahmenbedingungen für Arbeitsverhältnisse gemäß § 1 ergeben, bleiben unberührt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40064824","since":"2006-01-01"} -->
+
+**Verpflichtungen des Arbeitnehmers**
+§ 3. (1) Der Arbeitnehmer hat dem Arbeitgeber vor Abschluss des Arbeitsverhältnisses, jedenfalls aber vor Aufnahme der Beschäftigung, seine ecard vorzulegen und seine Arbeitsberechtigung nachzuweisen.
+(2) Der Arbeitnehmer hat die in einem Kalendermonat erhaltenen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates der nach seinem Wohnort zuständigen Gebietskrankenkasse zu übermitteln.
+(3) Bei erstmaliger Vorlage und im Falle von Änderungen hat der Arbeitnehmer ein Beiblatt zu übermitteln. Der Arbeitnehmer hat auf dem Beiblatt die zur Bearbeitung erforderlichen Daten, insbesondere seinen Namen, seine Anschrift, seine Staatsangehörigkeit und einen Hinweis, auf welchem Weg eine rasche Kontaktaufnahme möglich ist (e-mail-Adresse, Faxnummer, Telefonnummer), anzugeben und zu bestätigen, dass die ihn betreffenden Angaben auf dem Beiblatt und auf den von ihm vorgelegten Dienstleistungsschecks richtig sind. Zur Erleichterung der Auszahlung des Entgelts hat der Arbeitnehmer nach Möglichkeit auch ein Girokonto bei einer Kreditunternehmung anzugeben.
+(4) Verfügt der Arbeitnehmer noch nicht über eine ecard, so hat er auf dem Beiblatt auch weitere zur Vergabe einer ecard durch den Hauptverband der österreichischen Sozialversicherungsträger erforderliche Daten, insbesondere sein Geburtsdatum, anzugeben.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40064825","since":"2006-01-01"} -->
+
+**Dienstleistungsscheck**
+§ 4. (1) Der Dienstleistungsscheck hat insbesondere folgende Merkmale zu enthalten:
+- 1. den Wert,
+- 2. den Preis,
+- 3. ein Feld für den Namen und die Sozialversicherungsnummer des Arbeitgebers,
+- 4. ein Feld für den Namen und die Sozialversicherungsnummer des Arbeitnehmers,
+- 5. ein Feld für den Beschäftigungstag.
+(2) Der Wert des Dienstleistungsschecks entspricht dem Entgelt (§ 49 ASVG).
+(3) Der Preis des Dienstleistungsschecks besteht aus dem Entgelt, dem Unfallversicherungsbeitrag und dem Verwaltungskostenanteil. Der Verwaltungskostenanteil beträgt 0,6 vH des Entgelts und ist vom Arbeitgeber zu tragen.
+(4) Der Dienstleistungsscheck kann nur eingelöst werden, wenn die erforderlichen Angaben auf dem Dienstleistungsscheck oder auf einem Beiblatt vorliegen.
+(5) Die zuständige Gebietskrankenkasse hat dem Arbeitnehmer das Entgelt jeweils auf ein Girokonto des Arbeitnehmers bei einer Kreditunternehmung auszuzahlen. Ist die Überweisung auf ein Konto nicht möglich, so hat die Auszahlung der Leistungen jeweils durch Postanweisung zu erfolgen.
+(6) Der Dienstleistungsscheck ist auch gültig, wenn der Arbeitnehmer nicht arbeitsberechtigt im Sinne des § 1 Abs. 2 ist.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40064829","since":"2006-01-01"} -->
+
+**Mitwirkungsverpflichtungen**
+§ 8. (1) Arbeitnehmer, die Arbeitsverhältnisse im Sinne des § 1 Abs. 1 eingehen, haben den Trägern der Sozialversicherung und den von den Trägern der Sozialversicherung beauftragten Dienstleistern, dem Arbeitsmarktservice und den Bezirksverwaltungsbehörden umgehend, spätestens innerhalb von 14 Tagen, die zur Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen und Nachweise zu erbringen.
+(2) Arbeitgeber, die Arbeitsverhältnisse im Sinne des § 1 Abs. 1 eingehen, haben den Trägern der Sozialversicherung und den von den Trägern der Sozialversicherung beauftragten Dienstleistern, dem Arbeitsmarktservice und den Bezirksverwaltungsbehörden umgehend, spätestens innerhalb von 14 Tagen, die zur Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40064830","since":"2006-01-01"} -->
+
+**Prüfung der Arbeitsberechtigung**
+§ 9. Ergeben sich Zweifel an der Arbeitsberechtigung des Arbeitnehmers, so ist diese vom Arbeitsmarktservice zu prüfen. Bei fehlender Arbeitsberechtigung ist Anzeige an die zuständige Bezirksverwaltungsbehörde zu erstatten.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40064831","since":"2006-01-01"} -->
+
+**Verwaltungsübertretung**
+§ 10. Wer als Arbeitgeber ein Arbeitsverhältnis im Sinne des § 1 Abs. 1 mit einem Arbeitnehmer, der nicht gemäß § 1 Abs. 2 arbeitsberechtigt ist, eingeht, begeht eine Verwaltungsübertretung. Bei erstmaliger Übertretung ist der Arbeitgeber von der Bezirksverwaltungsbehörde unter Hinweis auf die Rechtswidrigkeit seines Verhaltens mit Bescheid zu ermahnen und von einer Strafe abzusehen. Bei jeder weiteren Übertretung ist der Arbeitgeber von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 200 Euro zu bestrafen. § 28 des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, ist auf solche Verwaltungsübertretungen nicht anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40064832","since":"2006-01-01"} -->
+
+**Evaluierung**
+§ 11. Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Umsetzung und die Auswirkungen dieses Bundesgesetzes nach Ablauf eines Jahres nach In-Kraft-Treten dieses Bundesgesetzes evaluiert werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40064833","since":"2006-01-01"} -->
+
+**Verhältnis zu anderen Rechtsvorschriften**
+§ 12. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt wird, bleiben die sonstigen arbeitsrechtlichen Regelungen, insbesondere jene des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, unberührt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40064834","since":"2006-01-01"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 13. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40064835","since":"2006-01-01"} -->
+
+**Vollziehung**
+§ 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40064836","since":"2006-01-01"} -->
+
+**In-Kraft-Treten**
+§ 15. Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft und gilt für Arbeitsverhältnisse, die nach Ablauf des 31. Dezember 2005 abgeschlossen werden. Vorbereitungshandlungen zur Durchführung dieses Bundesgesetzes, einschließlich des Abschlusses entsprechender Vereinbarungen und Verträge, können bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes begonnen werden.
