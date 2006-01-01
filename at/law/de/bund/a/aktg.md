@@ -1046,7 +1046,7 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 <!-- {"label":"§ 120","id":"NOR40070151","since":"2006-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Verantwortlichkeit der Prüfer**
-§ 120. § 275 HGB über die Verantwortlichkeit der Abschlußprüfer gilt sinngemäß.
+§ 120. § 275 UGB über die Verantwortlichkeit der Abschlußprüfer gilt sinngemäß.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12027366","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
