@@ -21,32 +21,14 @@ language_status: "official"
 § 1. Ziel dieses Gesetzes ist die Finanzierung der Sicherung und Sanierung von Altlasten im Sinne dieses Gesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40016892","since":"2001-01-01","amended_by":"BGBl. I Nr. 27/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40043900","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Altlasten sind Altablagerungen und Altstandorte sowie durch diese kontaminierte Böden und Grundwasserkörper, von denen – nach den Ergebnissen einer Gefährdungsabschätzung – erhebliche Gefahren für die Gesundheit des Menschen oder die Umwelt ausgehen. Kontaminationen, die durch Emissionen in die Luft verursacht werden, unterliegen nicht dem Geltungsbereich des Gesetzes.
 (2) Altablagerungen sind Ablagerungen von Abfällen, die befugt oder unbefugt durchgeführt wurden.
 (3) Altstandorte sind Standorte von Anlagen, in denen mit umweltgefährdenden Stoffen umgegangen wurde.
-(4) Abfälle im Sinne dieses Bundesgesetzes sind Abfälle gemäß § 2 Abs. 1 bis 4 des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, in der jeweils geltenden Fassung, soweit Abs. 5 nicht anderes bestimmt.
-(5) Nicht als Abfälle im Sinne dieses Bundesgesetzes gelten:
-- 1. Abfälle, die einer Wiederverwendung, thermischen oder stofflichen Verwertung zugeführt werden, ausgenommen
-  - a) Verfüllungen von Geländeunebenheiten und das Vornehmen von Geländeanpassungen mit Abfällen einschließlich deren Einbringung in geologische Strukturen und
-  - b) das Einbringen von Abfällen in einen Deponiekörper, auch wenn damit deponiebautechnische oder andere Zwecke verbunden sind (zB Zwischen- und Oberflächenabdeckungen einschließlich Methanoxidationsschichten und Rekultivierungsschichten, Fahrstraßen, Rand- und Stützwälle);
-- 2. Erdaushub, welcher
-  - a) durch Ausheben oder Abräumen von im Wesentlichen natürlich gewachsenem Boden oder Untergrund anfällt (dh. der Anteil an bodenfremden Bestandteilen, zB Baurestmassen, beträgt nicht mehr als fünf Volumsprozent) und
-  - b) den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1 Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht;
-- 3. Berge (taubes Gestein) sowie Abraummaterial, die beim Aufsuchen, Gewinnen, Speichern und Aufbereiten mineralischer Rohstoffe anfallen, soweit diese Tätigkeit dem Berggesetz 1975, BGBl. Nr. 259, in der jeweils geltenden Fassung oder der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung unterliegt; Schlämme und flüssige Rückstände, die bei der Rohstoffgewinnung gemäß dem Berggesetz 1975, BGBl. Nr. 259, in der jeweils geltenden Fassung oder der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung anfallen und wieder in die ursprünglichen Lagerstätten zurückgeführt werden;
-- 4. Flug- und Bettaschen sowie Schlacken, die bei der Verbrennung oder Vergasung von Kohle zum Zwecke der Erzeugung von elektrischer Energie oder Wärme anfallen, sofern
-  - a) zumindest 90% der Energie- oder Wärmeleistung aus der Verbrennung oder Vergasung von Kohle stammen und
-  - b) im Fall eines Abfalleinsatzes nur nicht gefährliche Abfälle, die zur Energiegewinnung beitragen, mitverbrannt werden und
-  - c) die Aschen und Schlacken in die ursprüngliche Lagerstätten der Kohle zurückgeführt werden;
-- 5. radioaktive Stoffe (Strahlenschutzgesetz 1969, BGBl. Nr. 227, in der jeweils geltenden Fassung);
-- 6. Sprengstoffabfälle im Sinne des Schieß- und Sprengmittelgesetzes 1935, BGBl. Nr. 196, in der jeweils geltenden Fassung.
-- 7. Schlacken und Aschen aus thermischen Abfallbehandlungsanlagen, sofern
-  - a) für diese Anlagen zumindest die in § 18 der Lufreinhalteverordnung (Anm.: richtig: Luftreinhalteverordnung) für Kesselanlagen, BGBl. Nr. 19/1989, in der geltenden Fassung, oder die in einer Verordnung über die Verbrennung von Abfällen gemäß § 29 Abs. 18 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, in der geltenden Fassung, normierten Grenzwerte bescheidmäßig festgelegt sind und
-  - b) diese Schlacken und Aschen auf dafür genehmigte Deponien abgelagert werden.
-(6) Baurestmassen im Sinne dieses Bundesgesetzes sind Abfälle gemäß Deponieverordnung (Anlage 2), BGBl. Nr. 164/1996.
-(7) Lagern im Sinne dieses Bundesgesetzes ist das länger als einjährige Lagern von Abfällen, damit diese Abfälle für eine Behandlung – ausgenommen für eine stoffliche oder thermische Verwertung – bereitgehalten oder vorbereitet werden.
+(4) Abfälle im Sinne dieses Bundesgesetzes sind Abfälle gemäß § 2 Abs. 1 bis 3 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102.
+(Anm.: Abs. 5 bis 7 aufgehoben durch BGBl. I Nr. 71/2003)
 (8) Ein Deponiekörper im Sinne dieses Bundesgesetzes umfaßt die Gesamtheit der eingebauten Abfälle einschließlich der deponietechnischen Einrichtungen, wie das Deponiebasisdichtungssystem, die Deponieoberflächenabdeckung und das Deponieentgasungssystem, sowie sämtliche technische Bauwerke, die für dessen Standsicherheit erforderlich sind, wie zB Rand- und Stützwälle.
 (8a) Ein Deponiebasisdichtungssystem im Sinne dieses Bundesgesetzes ist ein technisches System zur Verhinderung von Schadstofftransporten in den Untergrund, bestehend aus der Deponiebasisdichtung und dem Basisentwässerungssystem.
 (8b) Eine Deponiebasisdichtung im Sinne dieses Bundesgesetzes ist eine künstlich aufgebrachte, mindestens zweilagige mineralische Dichtungsschicht mit einer Gesamtdicke von mindestens 50 cm und einem Durchlässigkeitswert kleiner/gleich 10-9 m/s bei einem hydraulischen Gradienten von i = 30. Weiters sind gemäß § 18 Abs. 4 oder 5 Deponieverordnung, BGBl. Nr. 164/1996, zulässige alternative Deponiebasisdichtungen oder Sonderkonstruktionen für Böschungsneigungen steiler 1:2 als Deponiebasisdichtung im Sinne dieses Bundesgesetzes anzusehen.
@@ -58,9 +40,11 @@ language_status: "official"
 (13) Sicherung im Sinne dieses Bundesgesetzes ist das Verhindern von Umweltgefährdungen, insbesondere der Ausbreitung möglicher Emissionen von gesundheits- und umweltgefährdenden Schadstoffen aus Altlasten.
 (14) Sanierung im Sinne dieses Bundesgesetzes ist die Beseitigung der Ursache der Gefährdung sowie die Beseitigung der Kontamination im Umfeld.
 (15) Kulturfähige Erde im Sinne dieses Bundesgesetzes ist nicht kontaminiertes bodenidentes oder bodenähnliches mineral-organisches Material, das in den wesentlichen Merkmalen natürlich entstandenem Boden entspricht und relevante Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) übernehmen kann. Nicht als kulturfähige Erde gelten reine Mischungen von feinkörnigen mineralischen Substraten mit einem Nährstofflieferanten, zB Sand mit Klärschlamm. Bei Einsatz von organischen Ausgangsmaterialien sind diese vorher einem Humifizierungsprozess (wie Kompostierung oder Vererdung) zu unterziehen.
+(16) Erdaushub im Sinne dieses Bundesgesetzes ist ein Material mit bodenfremden Bestandteilen, das durch Ausheben oder Abräumen anfällt, sofern der überwiegende Massenanteil Boden oder Erde ist.
+(17) Bodenaushubmaterial im Sinne dieses Bundesgesetzes ist das Material, das durch Ausheben oder Abräumen von im Wesentlichen natürlich gewachsenem Boden oder Untergrund – auch nach einer Umlagerung – anfällt, sofern der Anteil an bodenfremden Bestandteilen, zB mineralischen Baurestmassen, nicht mehr als fünf Volumsprozent beträgt und keine mehr als geringfügigen Verunreinigungen, insbesondere mit organischen Abfällen, vorliegen. Allfällige bodenfremde Bestandteile müssen bereits vor dem Aushub im Boden oder Untergrund vorhanden sein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40059769","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40059770","since":"2006-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -98,14 +82,13 @@ Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, 
 (4) Von der Beitragspflicht ausgenommen ist das Ablagern, Verfüllen, Lagern und Befördern von Abfällen, die nachweislich und unmittelbar durch Katastrophenereignisse, insbesondere durch Hochwasser, Erdrutsche, Vermurungen und Lawinen, angefallen sind. Der Nachweis ist durch eine Bestätigung der Gemeinde, in der das Katastrophenereignis stattgefunden hat, zu erbringen. Aus der Bestätigung muss ersichtlich sein, dass die Abfälle unmittelbar durch Katastrophenereignisse angefallen sind. Sofern der Beitragsschuldner nicht selbst Geschädigter der Katastrophenereignisse ist, gilt die Beitragsfreiheit nur dann, wenn der Abgabenvorteil an den Geschädigten der Katastrophenereignisse weitergegeben wird. Dies ist vom Beitragsschuldner in geeigneter Weise auf Rechnungen, Lieferscheinen oder Wiegezetteln für seine Kunden ersichtlich zu machen. Als Geschädigter im Sinne dieser Bestimmung gilt derjenige, der die Kosten der Behandlung zu tragen hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12139557","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40043908","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beitragschuldner**
 § 4. Beitragsschuldner ist
-- 1. der Betreiber einer Deponie oder eines Lagers,
-- 2. im Falle der Beförderung der Abfälle zur langfristigen Ablagerung außerhalb des Bundesgebietes der Inhaber der Bewilligung zur Ausfuhr aus Österreich gemäß Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, in der jeweils geltenden Fassung,
-- 3. derjenige, der mit Abfällen Geländeunebenheiten verfüllt oder Geländeanpassungen vornimmt oder Abfälle in geologische Strukturen einbringt oder
-- 4. in allen übrigen Fällen derjenige, der die beitragspflichtige Tätigkeit veranlaßt oder duldet.
+- 1. der Inhaber einer im Bundesgebiet gelegenen Anlage, in der eine Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 3 vorgenommen wird,
+- 2. im Fall des Beförderns von gemäß den gemeinschaftsrechtlichen Abfallvorschriften notifizierungspflichtigen Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 3 außerhalb des Bundesgebietes die notifizierungspflichtige Person,
+- 3. in allen übrigen Fällen derjenige, der die beitragspflichtige Tätigkeit veranlasst hat; sofern derjenige, der die beitragspflichtige Tätigkeit veranlasst hat, nicht feststellbar ist, derjenige, der die beitragspflichtige Tätigkeit duldet.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12139558","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -114,7 +97,7 @@ Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, 
 § 5. Die Bemessungsgrundlage ist die Masse des Abfalls entsprechend dem Rohgewicht. Als Rohgewicht gilt das Gewicht des Abfalls mit seinen Verpackungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40043912","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40043909","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Höhe des Beitrags**
 § 6. (1) Der Altlastenbeitrag beträgt für gemäß § 3 beitragspflichtige Tätigkeiten je angefangene Tonne für
@@ -149,43 +132,47 @@ ab 1. Jänner 2004 21,80 €.
 (7) Altlastenbeiträge, die vom Beitragsschuldner seinen Kunden gesondert ausgewiesen weiterverrechnet werden, sind in der Höhe des verrechneten Betrages abzuführen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12139560","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40043910","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beitragsschuld**
-§ 7. (1) Die Beitragsschuld entsteht im Falle
-- 1. des langfristigen Ablagerns nach Ablauf des Kalendervierteljahres, in dem die Ablagerung vorgenommen wurde,
-- 2. des Verfüllens von Geländeunebenheiten, des Vornehmens von Geländeanpassungen oder des Einbringens in geologische Strukturen nach Ablauf des Kalendervierteljahres, in dem die beitragspflichtige Tätigkeit vorgenommen wurde,
-- 3. des Lagerns mit Ablauf des Kalendervierteljahres, das auf die einjährige, nicht beitragspflichtige Frist für die Lagerung folgt,
-- 4. der Beförderung der Abfälle zur langfristigen Ablagerung außerhalb des Bundesgebietes im Zeitpunkt des Beginns der Beförderung.
+§ 7. (1) Die Beitragsschuld entsteht im Fall der Beförderung von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 3 außerhalb des Bundesgebietes mit Ablauf des Kalendervierteljahres, in dem die Beförderung begonnen wurde, bei allen übrigen beitragspflichtigen Tätigkeiten mit Ablauf des Kalendervierteljahres, in dem die beitragspflichtige Tätigkeit vorgenommen wurde.
 (2) Ein Antrag auf Feststellungsbescheid gemäß § 10 zieht für das Entstehen der Beitragsschuld keine aufschiebende Wirkung nach sich.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40013629","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40043911","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Aufzeichnungs- und Nachweispflichten**
-§ 8. Der Beitragsschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage, getrennt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4, sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Weiters hat der Beitragsschuldner bei der erstmaligen Anmeldung des Beitrags geeignete Unterlagen insbesondere Bewilligungs- oder Kollaudierungsbescheide zum Nachweis, daß die Zuschläge gemäß § 6 Abs. 2 und 3 nicht zur Anwendung kommen, anzuschließen. Die Aufzeichnungen und Belege, die für die Beitragserhebung von Bedeutung sind, wie insbesondere die Wiegebelege (§ 20 Abs. 1), müssen sieben Jahre aufbewahrt werden.
+§ 8. Der Beitragsschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage, getrennt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4a, sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Weiters hat der Beitragsschuldner bei der erstmaligen Anmeldung des Beitrags geeignete Unterlagen insbesondere Bewilligungs- oder Kollaudierungsbescheide zum Nachweis, daß die Zuschläge gemäß § 6 Abs. 2 und 3 nicht zur Anwendung kommen, anzuschließen. Die Aufzeichnungen und Belege, die für die Beitragserhebung von Bedeutung sind, wie insbesondere die Wiegebelege (§ 20 Abs. 1), müssen sieben Jahre aufbewahrt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40036062","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40043913","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Erhebung des Beitrags**
 § 9. (1) Die Erhebung des Beitrages obliegt dem Hauptzollamt der Finanzlandesdirektion, in deren Bereich der Beitragsschuldner seinen Sitz oder Wohnsitz hat. Hat der Beitragsschuldner seinen Sitz oder Wohnsitz im Ausland, so ist das Hauptzollamt Innsbruck zuständig.
+(1a) Ein Inhaber einer Anlage, in der eine beitragspflichtige Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 3 vorgenommen wird, hat dem zuständigen Hauptzollamt seinen Namen und die Anschrift der Anlage zu melden, wenn
+- 1. der Inhaber vor dem 1. Jänner 2005 noch keine Anmeldung betreffend Altlastenbeiträge abgegeben hat,
+- 2. der Inhaber einer Anlage wechselt; in diesem Fall hat der neue Inhaber die Meldung abzugeben,
+- 3. eine Anlage nach dem 1. Jänner 2005 erstmals in Betrieb genommen wird.
+Die Meldung ist im Fall der Z 1 bis spätestens 31. Jänner 2005, im Fall der Z 2 innerhalb von einem Monat nach dem Inhaberwechsel und im Fall der Z 3 innerhalb von einem Monat nach der erstmaligen Inbetriebnahme zu erstatten. Weiters ist die Einstellung, die Unterbrechung und die Wiederaufnahme des Betriebs dem zuständigen Hauptzollamt unverzüglich zu melden.
 (2) Der Beitragschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonates eine Anmeldung bei dem für die Einhebung zuständigen Hauptzollamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
-(2a) Ein Bescheid nach § 201 BAO ist nicht zu erlassen, wenn der Beitragsschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
-(2b) Der Beitragsschuldner hat in der Anmeldung auch die Menge an übernommenen Abfällen anzugeben, die gemäß § 3 Abs. 2 und 4 beitragsfrei sind und eine Kopie der Bestätigung gemäß § 3 Abs. 2 und 4 beizulegen.
-(3) Ein gemäß § 201 BAO, in der jeweils geltenden Fassung, festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
+(2a) Ein Bescheid nach § 201 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Beitragsschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
+(2b) Sofern ein Beitragsschuldner an einem Standort eine beitragspflichtige Tätigkeit durchführt, hat er für diesen Standort auch die Menge jener Abfälle anzugeben, die gemäß § 3 Abs. 1a bis 4 beitragsfrei ist, und eine Kopie der Bestätigung gemäß § 3 Abs. 2 und 4 beizulegen.
+(3) Ein gemäß § 201 BAO festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40013631","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 9a","id":"NOR40043914","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Datenübermittlung**
-§ 9a. (1) Wenn die übrigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden Verdachtsmomente betreffend die nicht ordnungsgemäße Abgabenführung wahrnehmen, haben sie diese Wahrnehmungen und nach Möglichkeit die entsprechenden Daten betreffend die beitragspflichtigen Mengen, aufgeschlüsselt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4, und unter Angabe des Bemessungszeitraumes zum Zweck der Erhebung des Altlastenbeitrages an die zuständigen Hauptzollämter zu übermitteln.
-(2) Die Behörden, die das langfristige Ablagern, das Verfüllen oder das Lagern von Abfällen bewilligen, haben dem zuständigen Hauptzollamt eine Kopie des Bewilligungs- sowie des Kollaudierungsbescheides zu übermitteln. Die für die Aufsicht von Deponien zuständigen Behörden haben jeweils spätestens bis zum 1. Juli jeden Jahres Daten über die im vorangegangenen Kalenderjahr insgesamt abgelagerten Abfallmengen, gegliedert nach Abfallbesitzer und Abfallart (Bezeichnung, Abfall-Schlüsselnummer), dem zuständigen Hauptzollamt zu übermitteln. Erstmals sind diese Daten für das Jahr 1997 zu übermitteln.
-(3) Das Bundesministerium für Umwelt, Jugend und Familie hat dem Bundesministerium für Finanzen die zum Zwecke der Erhebung der Altlastenbeiträge notwendigen Daten gemäß dem VIII. Abschnitt des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, in der geltenden Fassung betreffend die Beförderung von Abfällen zu einer Deponie außerhalb des Bundesgebietes zu übermitteln.
-(4) Die Zollbehörden haben den übrigen mit dem Vollzug dieses Bundesgesetzes betrauten Behörden die für diese Zwecke erforderlichen Daten zu übermitteln, sofern der Verdacht einer Verwaltungsübertretung besteht.
+§ 9a. (1) Wenn die übrigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden Verdachtsmomente betreffend die nicht ordnungsgemäße Abgabenführung wahrnehmen, haben sie diese Wahrnehmungen und nach Möglichkeit die entsprechenden Daten betreffend die beitragspflichtigen Mengen, aufgeschlüsselt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4a, und unter Angabe des Bemessungszeitraumes zum Zweck der Erhebung des Altlastenbeitrages an die zuständigen Hauptzollämter zu übermitteln.
+(2) Die Behörden, die eine Deponie, ein Lager für Abfälle, eine Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, eine Anlage zur Herstellung von Brennstoffprodukten aus Abfällen, oder das Verfüllen von Geländeunebenheiten, das Vornehmen von Geländeanpassungen oder den Bergversatz mit Abfällen genehmigen, haben dem zuständigen Hauptzollamt eine Kopie des Bewilligungsbescheides, im Fall der Deponie auch eine Kopie des Überprüfungsbescheides, zu übermitteln.
+(3) Das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat dem Bundesministerium für Finanzen die zum Zweck der Erhebung der Altlastenbeiträge notwendigen Daten
+- 1. der Meldungen gemäß § 21 Abs. 4 AWG 2002 und
+- 2. gemäß dem 7. Abschnitt des AWG 2002 betreffend die Beförderung von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 3 außerhalb des Bundesgebietes
+zu übermitteln.
+(4) Die Zollbehörden haben den übrigen mit dem Vollzug dieses Bundesgesetzes oder mit dem Vollzug des AWG 2002 betrauten Behörden die für diese Zwecke erforderlichen Daten zu übermitteln, sofern der Verdacht einer Verwaltungsübertretung besteht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40043915","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40043916","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Feststellungsbescheid**
 § 10. (1) Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragsschuldners oder des Hauptzollamtes des Bundes durch Bescheid festzustellen,
@@ -200,7 +187,7 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 (3) Dem Bund, vertreten durch das Hauptzollamt, wird das Recht eingeräumt, Beschwerde gemäß Art. 131 Abs. 2 B-VG an den Verwaltungsgerichtshof zu erheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40007784","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40043917","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Zweckbindung**
 § 11. (1) Der Beitrag ist eine ausschließliche Bundesabgabe.
@@ -210,7 +197,7 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 - 3. zur teilweisen oder gänzlichen Finanzierung der Maßnahmen zur Altlastensicherung und sanierung, einschließlich der erforderlichen Vorleistungen,
 - 4. zur Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind,
 - 5. für Studien und Projekte, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien,
-- 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 Umweltförderungsgesetz, BGBl. Nr. 185/1993, in der jeweils geltenden Fassung für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten.
+- 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 des Umweltförderungsgesetzes (UFG), BGBl. Nr. 185/1993, für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40059772","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
@@ -261,7 +248,7 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 (4) Die mit den durchzuführenden Maßnahmen Betrauten sind über alle ihnen bei der Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse zur Verschwiegenheit verpflichtet.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40059775","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40059776","since":"2006-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Zwangsrechte**
 § 17. (1) Der Landeshauptmann ist zuständige Behörde zur Entscheidung über die zur Sicherung oder Sanierung von Altlasten nach den §§ 21a, 30 bis 35 und 138 (Anm. 1) Wasserrechtsgesetz 1959, in der jeweils geltenden Fassung, §§ 79, 79a und 83 Gewerbeordnung 1973, in der jeweils geltenden Fassung, sowie gemäß des § 32 Abfallwirtschaftsgesetz, in der jeweils geltenden Fassung, notwendigen Sanierungsmaßnahmen. Sachlich in Betracht kommende Oberbehörde ist in Verfahren nach dem Wasserrechtsgesetz der Bundesminister für Land- und Forstwirtschaft, in Verfahren nach der Gewerbeordnung der Bundesminister für wirtschaftliche Angelegenheiten und in Verfahren nach dem Abfallwirtschaftsgesetz der Bundesminister für Umwelt, Jugend und Familie.
@@ -281,25 +268,21 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (3) Besteht das Verschulden des Ersatzpflichtigen nur in einem Versehen, so kann das Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder, sofern der Schaden nach einem niederen Grad des Versehens zugefügt worden ist, auch ganz erlassen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12136059","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
+<!-- {"label":"§ 19","id":"NOR40043921","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Entschädigungen**
 § 19. (1) Soweit durch Maßnahmen zum Aufsuchen, Untersuchen, Sichern und Sanieren von Verdachtsflächen und Altlasten Personen, die an der Entstehung einer Verdachtsfläche oder Altlast nicht mitgewirkt oder der Entstehung nicht zugestimmt oder diese nicht geduldet haben, ein Schaden entsteht, sind diese angemessen zu entschädigen.
-(2) Für die Entschädigung und das Verfahren gelten nach Maßgabe des Abs. 3 die §§ 18 bis 20a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung, sinngemäß.
+(2) Für die Entschädigung und das Verfahren gelten nach Maßgabe des Abs. 3 die §§ 18 bis 20a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, sinngemäß.
 (3) Eine Berufung bezüglich der Höhe der im Verwaltungsweg zuerkannten Entschädigung ist unzulässig. Doch steht es dem Entschädigung Beanspruchenden frei, binnen drei Monaten nach Erlassung des Bescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu begehren, in dessen Sprengel sich die Liegenschaft befindet.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12139566","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 20","id":"NOR40043922","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **V. ABSCHNITT**
 **Schluß- und Übergangsbestimmungen**
 **Meßeinrichtungen**
-§ 20. (1) Wer Abfälle langfristig ablagert, mit Abfällen Geländeunebenheiten verfüllt, Geländeanpassungen vornimmt, Abfälle in geologische Strukturen einbringt oder zur langfristigen Ablagerung außerhalb des Bundesgebietes befördert, hat sich geeigneter Meßeinrichtungen zur Feststellung der Masse der Abfälle (§ 3) zu bedienen. Über jede durchgeführte Messung ist ein Beleg herzustellen.
-(2) Wer eine Deponie oder ein beitragspflichtiges Lager betreibt, hat dieses
-- 1. zu umzäunen und gegen unbefugtes Betreten abzusichern,
-- 2. während der Betriebszeiten für die Übernahme des Abfalls durch geschultes Personal zu sorgen,
-- 3. dem für die Erhebung des Beitrags gemäß § 9 zuständigen Hauptzollamt innerhalb von drei Monaten Name und Anschrift der Deponie sowie die Einstellung oder den Neubeginn des langfristigen Ablagerns zu melden,
-- 4. dem für die Erhebung des Beitrags gemäß § 9 zuständigen Hauptzollamt im Falle des beitragspflichtigen Lagerns innerhalb von drei Monaten Name und Anschrift des Lagers sowie die Einstellung oder den Neubeginn des beitragspflichtigen Lagerns zu melden.
+§ 20. (1) Wer eine beitragspflichtige Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 4 durchführt, hat sich geeigneter Messeinrichtungen zur Feststellung der Masse der Abfälle zu bedienen. Über jede durchgeführte Messung ist ein Beleg herzustellen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12134731","since":"1989-07-01"} -->
@@ -333,24 +316,10 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (4) Mit der Vollziehung des § 18 Abs. 2 und 3 ist der Bundesminister für Justiz betraut.
 (5) Mit der Vollziehung des § 20 hinsichtlich gewerblicher Betriebsanlagen und Bergbauanlagen ist der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40013635","since":"2001-01-01"} -->
+## § 26
+<!-- {"label":"§ 26","id":"NOR40043924","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Geldbeträge**
-§ 25. Bis zum Ablauf des 31. Dezember 2001 lauten in den §§ 6, 12 und 22 die Betragsangaben wie folgt:
-| statt | 2,10 Euro | 30 S |
-| statt | 5,80 Euro | 80 S |
-| statt | 7,20 Euro | 100 S |
-| statt | 10,90 Euro | 150 S |
-| statt | 14,50 Euro | 200 S |
-| statt | 21,80 Euro | 300 S |
-| statt | 29,00 Euro | 400 S |
-| statt | 43,60 Euro | 600 S |
-| statt | 65,00 Euro | 900 S |
-| statt | 87,00 Euro | 1 200 S |
-| statt | 21 800,00 Euro | 300 000 S |
-| statt | 36 300,00 Euro | 500 000 S |
-| statt | 22 000 000,00 Euro | 300 000 000 S. |
+§ 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40059778","since":"2005-01-01"} -->
