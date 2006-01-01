@@ -45,7 +45,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundeskanzler festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40048880","since":"2003-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40089049","since":"2006-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -111,8 +111,8 @@ ausgenommen die Leiter der Verwendungsgruppe L 2a 2,
     - bb) der Verwendungsgruppe E 1 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
     - cc) der Verwendungsgruppe E 1 der Funktionsgruppen 3 bis 11 in den Gehaltsstufen 8 bis 15,
   - h) Militärpersonen
-    - aa) der Verwendungsgruppen M BUO 2 und M ZUO 2 der Funktionsgruppe 2 ab der Gehaltsstufe 18,
-    - bb) der Verwendungsgruppen M BUO 1 und M ZUO 1 ab der Gehaltsstufe 13,
+    - aa) der Verwendungsgruppe M BUO 2 der Funktionsgruppe 2 ab der Gehaltsstufe 18,
+    - bb) der Verwendungsgruppe M BUO 1 ab der Gehaltsstufe 13,
     - cc) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
     - dd) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 9 in den Gehaltsstufen 8 bis 15,
     - ee) der Verwendungsgruppen M BO 1 und M ZO 1 bis Gehaltsstufe 10,
@@ -167,8 +167,8 @@ ausgenommen die Leiter der Verwendungsgruppe L 2a 2,
     - bb) der Verwendungsgruppe E 1 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr),
     - cc) der Verwendungsgruppe E 1 der Funktionsgruppen 9 bis 11 der Gehaltsstufen 16 bis 18,
   - h) Militärpersonen
-    - aa) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18, der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr), der Funktionsgruppe 9 in den Gehaltsstufen 16 bis 18,
-    - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 7 in den Gehaltsstufen 11 und 12,
+    - aa) der Verwendungsgruppe M BO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18, der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr), der Funktionsgruppe 9 in den Gehaltsstufen 16 bis 18,
+    - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 6 in den Gehaltsstufen 11 und 12,
   - i) Beamte des Post- und Fernmeldewesens und Beamte der Post- und Fernmeldehoheitsverwaltung
     - aa) der Verwendungsgruppen PT 3 und PF 3 ab der Gehaltsstufe 17 (drittes Jahr),
     - bb) der Verwendungsgruppen PT 2 (ohne Hochschulbildung) und PF 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr),
@@ -202,9 +202,9 @@ ausgenommen die Leiter der Verwendungsgruppe L 2a 2,
     - bb) der Funktionsgruppen 9 bis 11 in der Gehaltsstufe 19,
     - cc) der Funktionsgruppe 12,
   - g) Militärpersonen
-    - aa) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und der Funktionsgruppe 9 in der Gehaltsstufe 19,
-    - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
-    - cc) der Verwendungsgruppen M BO 1 und M ZO 1 der Funktionsgruppen 2 bis 7 ab der Gehaltsstufe 13 und der Funktionsgruppen 8 und 9,
+    - aa) der Verwendungsgruppe M BO 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und der Funktionsgruppe 9 in der Gehaltsstufe 19,
+    - bb) der Verwendungsgruppe M BO 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
+    - cc) der Verwendungsgruppe M BO 1 der Funktionsgruppen 2 bis 6 ab der Gehaltsstufe 13 und der Funktionsgruppen 7, 8 und 9,
   - h) Beamte des Post- und Fernmeldewesens
     - aa) der Verwendungsgruppen PT 2 (ohne Hochschulbildung) und PF 2 (ohne Hochschulbildung) ab der außerordentlichen Vorrückung (viertes Jahr),
     - bb) der Verwendungsgruppen PT 2 (mit Hochschulbildung), PT 1, PF 2 (mit Hochschulbildung) und PF 1 ab der Gehaltsstufe 13,
