@@ -150,7 +150,7 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 § 18. Nach Verhängung der Disziplinarstrafe der Streichung von der Liste kann ein Rechtsanwalt erst dann erneut in die Liste einer Rechtsanwaltskammer eingetragen werden, wenn er seit der Streichung die Rechtsanwaltschaft insgesamt drei Jahre nicht ausgeübt hat. Wegen Vertrauensunwürdigkeit kann die erneute Eintragung auch nach Ablauf dieses Zeitraums von jeder Rechtsanwaltskammer verweigert werden (§ 5 Abs. 2 der Rechtsanwaltsordnung).
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12040925","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 19","id":"NOR40072345","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **Vierter Abschnitt**
 **Einstweilige Maßnahmen**
@@ -158,7 +158,7 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 - 1. gegen den Rechtsanwalt ein gerichtliches Strafverfahren anhängig ist oder von der Staatsanwaltschaft Vorerhebungen durch die Sicherheitsbehörden geführt werden oder
 - 2. der Rechtsanwalt wegen einer strafbaren Handlung vom Gericht rechtskräftig verurteilt oder
 - 3. die Disziplinarstrafe der Streichung von der Liste ausgesprochen worden ist oder
-- 4. gegen den Rechtsanwalt ein Beschluß über die Eröffnung des Konkurs- oder Ausgleichsverfahrens, die Abweisung eines Konkursantrags mangels kostendeckenden Vermögens oder auf Anordnung einstweiliger Vorkehrungen nach § 73 KO ergangen ist
+- 4. gegen den Rechtsanwalt ein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt wird
 und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des dem Rechtsanwalt zur Last gelegten Disziplinarvergehens wegen zu besorgender schwerer Nachteile, besonders für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes, erforderlich ist.
 (1a) Der Disziplinarrat kann weiters gegen einen Rechtsanwalt die einstweiligen Maßnahmen der Überwachung der Kanzleiführung durch den Ausschuß oder der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft beschließen, wenn vom Ausschuß unter Vorlage der betreffenden Unterlagen bestimmte Tatsachen angezeigt werden, auf Grund derer der Verdacht eines Disziplinarvergehens und die dringende Besorgnis besteht, daß die weitere Berufsausübung zu einer erheblichen Beeinträchtigung anvertrauten fremden Vermögens, insbesondere im Zusammenhang mit der Fremdgeldgebarung des Rechtsanwalts, führen könnte.
 (2) Vor der Beschlußfassung über eine einstweilige Maßnahme muß der Rechtsanwalt Gelegenheit zur Stellungnahme zu den gegen ihn erhobenen Anschuldigungen sowie zu den Voraussetzungen für die Anordnung einer einstweiligen Maßnahme gehabt haben. Hievon kann bei Gefahr im Verzug abgesehen werden, doch ist in diesem Fall dem Rechtsanwalt nach der Beschlußfassung unverzüglich Gelegenheit zur Stellungnahme zu geben.
