@@ -1388,24 +1388,24 @@ Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verw
 ## Art. 129a
 <!-- {"label":"Art. 129a","id":"NOR40068038","since":"2006-01-01"} -->
 
-A. Unabhängige Verwaltungssenate in den Ländern
-Artikel 129a. (1) Die unabhängigen Verwaltungssenate erkennen nach Erschöpfung des administrativen Instanzenzuges, sofern ein solcher in Betracht kommt,
+**A. Unabhängige Verwaltungssenate in den Ländern**
+Artikel 129a. (1) Die unabhängigen Verwaltungssenate in den Ländern erkennen nach Erschöpfung des administrativen Instanzenzuges, sofern ein solcher in Betracht kommt,
 - 1. in Verfahren wegen Verwaltungsübertretungen, ausgenommen Finanzstrafsachen des Bundes,
 - 2. über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt zu sein, ausgenommen in Finanzstrafsachen des Bundes,
 - 3. in sonstigen Angelegenheiten, die ihnen durch die die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetze zugewiesen werden,
 - 4. über Beschwerden wegen Verletzung der Entscheidungspflicht in Angelegenheiten der Z 1, soweit es sich um Privatanklagesachen oder um das landesgesetzliche Abgabenstrafrecht handelt, und der Z 3.
-(2) Es kann gesetzlich vorgesehen werden, dass die Entscheidungen in erster Instanz unmittelbar beim unabhängigen Verwaltungssenat angefochten werden können. In den Angelegenheiten der mittelbaren Bundesverwaltung sowie der Art. 11 und 12 dürfen derartige Bundesgesetze nur mit Zustimmung der beteiligten Länder kundgemacht werden.
-(3) Art. 89 gilt sinngemäß auch für die unabhängigen Verwaltungssenate.
+(2) Es kann gesetzlich vorgesehen werden, dass die Entscheidungen in erster Instanz unmittelbar beim unabhängigen Verwaltungssenat im Land angefochten werden können. In den Angelegenheiten der mittelbaren Bundesverwaltung sowie der Art. 11 und 12 dürfen derartige Bundesgesetze nur mit Zustimmung der beteiligten Länder kundgemacht werden.
+(3) Art. 89 gilt sinngemäß auch für die unabhängigen Verwaltungssenate in den Ländern.
 
 ## Art. 129b
 <!-- {"label":"Art. 129b","id":"NOR40068039","since":"2006-01-01"} -->
 
-Artikel 129b. (1) Die unabhängigen Verwaltungssenate bestehen aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Ihre Mitglieder werden von der Landesregierung für mindestens sechs Jahre ernannt. Wenigstens der vierte Teil der Mitglieder soll aus Berufsstellungen im Bund entnommen werden.
-(2) Die Mitglieder der unabhängigen Verwaltungssenate sind bei Besorgung der ihnen nach den Art. 129a und 129b zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind auf die Mitglieder der unabhängigen Verwaltungssenate für die landesgesetzlich bestimmte Zeit im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied eines unabhängigen Verwaltungssenates zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
-(3) Vor Ablauf der Bestellungsdauer dürfen die Mitglieder der unabhängigen Verwaltungssenate nur in den gesetzlich bestimmten Fällen und nur auf Beschluss des unabhängigen Verwaltungssenates ihres Amtes enthoben werden.
-(4) Die Mitglieder der unabhängigen Verwaltungssenate müssen rechtskundig sein. Sie dürfen für die Dauer ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
-(5) Nach dem das Verfahren vor den unabhängigen Verwaltungssenaten regelnden Bundesgesetz entscheiden diese Behörden durch mehrere oder durch einzelne Mitglieder.
-(6) Die Organisation der unabhängigen Verwaltungssenate sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
+Artikel 129b. (1) Die unabhängigen Verwaltungssenate in den Ländern bestehen aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Ihre Mitglieder werden von der Landesregierung für mindestens sechs Jahre ernannt. Wenigstens der vierte Teil der Mitglieder soll aus Berufsstellungen im Bund entnommen werden.
+(2) Die Mitglieder der unabhängigen Verwaltungssenate in den Ländern sind bei Besorgung der ihnen nach den Art. 129a und 129b zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind auf die Mitglieder des unabhängigen Verwaltungssenates für die landesgesetzlich bestimmte Zeit im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
+(3) Vor Ablauf der Bestellungsdauer dürfen die Mitglieder der unabhängigen Verwaltungssenate in den Ländern nur in den gesetzlich bestimmten Fällen und nur auf Beschluss des unabhängigen Verwaltungssenates ihres Amtes enthoben werden.
+(4) Die Mitglieder der unabhängigen Verwaltungssenate in den Ländern müssen rechtskundig sein. Sie dürfen für die Dauer ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
+(5) Nach dem das Verfahren vor den unabhängigen Verwaltungssenaten in den Ländern regelnden Bundesgesetz entscheiden diese Behörden durch mehrere oder durch einzelne Mitglieder.
+(6) Die Organisation der unabhängigen Verwaltungssenate in den Ländern sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
 
 ## Art. 129c
 <!-- {"label":"Art. 129c","id":"NOR40068040","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
