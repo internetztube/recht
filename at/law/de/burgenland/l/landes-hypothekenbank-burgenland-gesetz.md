@@ -40,7 +40,7 @@ language_status: "official"
 (4) Die Landes-Hypothekenbank Burgenland hat die zur Durchführung der Einbringung notwendigen Handlungen zu setzen und die erforderlichen Erklärungen abzugeben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40004096","since":"2004-07-24","amended_by":"LGBl. Nr. 46/2004"} -->
+<!-- {"label":"§ 4","id":"LBG40006540","since":"2006-01-01","amended_by":"LGBl. Nr. 26/2006"} -->
 
 **§ 4**
 **Haftung des Landes zu Gunsten der Aktiengesellschaft**
@@ -53,8 +53,7 @@ language_status: "official"
 - 4. das einseitige Recht des Landes zur Aufkündigung der Ausfallsbürgschaft nicht eingeschränkt wird.
 (4) Im Falle der Aufkündigung der Ausfallsbürgschaft ist diese Aufkündigung und der Zeitpunkt der Wirksamkeit der Aufkündigung im Landesamtsblatt für das Burgenland kundzumachen.
 (5) Die Landesregierung hat die für den Schutz der Gläubiger der Aktiengesellschaft wesentlichen Punkte der Ausfallsbürgschaft im Landesamtsblatt für das Burgenland kundzumachen.
-(6) Dem Land Burgenland steht für die Zeit der aufrechten Ausfallsbürgschaft eine unter Bedachtnahme auf die beiderseitigen Interessen und die finanzwirtschaftlichen Verhältnisse angemessene Haftungsprovision zu. Die Haftungsprovision ist durch Vereinbarung zwischen dem Land Burgenland und der Aktiengesellschaft festzulegen.
-(7) Mit einem gänzlichen oder mehrheitlichen Eigentumsübergang der Aktiengesellschaft an einen nicht im direkten oder indirekten mehrheitlichen Eigentum des Landes stehenden Rechtsträger entfällt die in Abs. 2 normierte Ausfallsbürgschaft zu Lasten des Landes Burgenland für alle ab dem Zeitpunkt des Eigentumsüberganges entstehende Verbindlichkeiten.
+(6) Mit einem gänzlichen oder mehrheitlichen Eigentumsübergang der Aktiengesellschaft an einen nicht im direkten oder indirekten mehrheitlichen Eigentum des Landes stehenden Rechtsträger entfällt die in Abs. 2 normierte Ausfallsbürgschaft zu Lasten des Landes Burgenland für alle ab dem Zeitpunkt des Eigentumsüberganges entstehende Verbindlichkeiten.
 Der Zeitpunkt des Eigentumsüberganges und die damit verbundenen Rechtsfolgen sind unverzüglich im Landesamtsblatt für das Burgenland kundzumachen.
 
 ## § 5
@@ -63,6 +62,13 @@ Der Zeitpunkt des Eigentumsüberganges und die damit verbundenen Rechtsfolgen si
 **§ 5**
 **Abgabenbefreiung**
 In den Angelegenheiten dieses Gesetzes sind keine landesgesetzlich geregelten Verwaltungsabgaben zu entrichten.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG40006541","since":"2006-01-01","amended_by":"LGBl. Nr. 26/2006"} -->
+
+**§ 6**
+**Inkrafttreten**
+Der Entfall von § 4 Abs. 6 und die Änderung der Absatzbezeichnung des § 4 Abs. 7 durch die Novelle LGBl. Nr. 26/2006 treten mit 1. Jänner 2006 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40008825","since":"1998-09-26","amended_by":"LGBl. Nr. 63/1998"} -->
