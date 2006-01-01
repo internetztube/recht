@@ -215,7 +215,7 @@ Mitglieder des Menschenrechtsbeirates
 (6) Der Bundesminister für Inneres hat nach Anhörung des Beirates mit Verordnung eine Geschäftsordnung des Menschenrechtsbeirates zu erlassen und hiebei vorzusehen, daß bei Stimmengleichheit dem Vorsitz die entscheidende Stimme zukommt; im übrigen regelt die Geschäftsordnung insbesondere die Einberufung, den Ablauf und die Protokollierung von Sitzungen, die Willensbildung bei der Erstattung von Empfehlungen, die Kriterien für das Vorliegen einer qualifizierten Mindermeinung und die Durchführung von Besuchen bei Dienststellen durch Delegationen und Kommissionen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40060689","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40068106","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 **3. Hauptstück**
 **Begriffsbestimmungen**
@@ -226,7 +226,8 @@ Mitglieder des Menschenrechtsbeirates
 (2) Ein gefährlicher Angriff ist die Bedrohung eines Rechtsgutes durch die rechtswidrige Verwirklichung des Tatbestandes einer gerichtlich strafbaren Handlung, die vorsätzlich begangen und nicht bloß auf Begehren eines Beteiligten verfolgt wird, sofern es sich um einen Straftatbestand
 - 1. nach dem Strafgesetzbuch (StGB), BGBl. Nr. 60/1974, ausgenommen die Tatbestände nach den §§ 278, 278a und 278b StGB, oder
 - 2. nach dem Verbotsgesetz, StGBl. Nr. 13/1945, oder
-- 3. nach dem Suchtmittelgesetz (SMG), BGBl. I Nr. 112/1997,
+- 3. nach dem Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100, oder
+- 4. nach dem Suchtmittelgesetz (SMG), BGBl. I Nr. 112/1997,
 handelt, es sei denn um den Erwerb oder Besitz eines Suchtmittels zum eigenen Gebrauch.
 (3) Ein gefährlicher Angriff ist auch ein Verhalten, das darauf abzielt und geeignet ist, eine solche Bedrohung (Abs. 2) vorzubereiten, sofern dieses Verhalten in engem zeitlichen Zusammenhang mit der angestrebten Tatbestandsverwirklichung gesetzt wird.
 (4) Gefahrenerforschung ist die Feststellung einer Gefahrenquelle und des für die Abwehr einer Gefahr sonst maßgeblichen Sachverhaltes.
@@ -428,7 +429,7 @@ Kriminalpolizeiliche Beratung
 § 34. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Menschen Auskunft zu verlangen, von denen anzunehmen ist, sie könnten in Fällen der ersten allgemeinen Hilfeleistungspflicht sachdienliche Hinweise über das Vorliegen einer Gefährdung und über die Gefahrenquelle geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40060690","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40071700","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
 
 Identitätsfeststellung
 § 35. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität eines Menschen ermächtigt,
@@ -670,7 +671,7 @@ Unmittelbare Zwangsgewalt
 § 52. Personenbezogene Daten dürfen von den Sicherheitsbehörden gemäß diesem Hauptstück nur verwendet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen bleiben unberührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40060693","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 53","id":"NOR40071703","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
 
 Zulässigkeit der Verarbeitung
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten ermitteln und weiterverarbeiten
@@ -689,7 +690,7 @@ Zulässigkeit der Verarbeitung
 (5) Die Fundbehörde ist ermächtigt, alle für die Ausfolgung des Fundes an den Eigentümer oder rechtmäßigen Besitzer oder allenfalls an den Finder maßgeblichen personenbezogenen Daten zu ermitteln und weiterzuverarbeiten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40060694","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 54","id":"NOR40071705","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
 
 Besondere Bestimmungen für die Ermittlung
 § 54. (1) Sollen personenbezogene Daten durch Einholen von Auskünften ermittelt werden, so haben die Sicherheitsbehörden auf den amtlichen Charakter sowie auf die Freiwilligkeit der Mitwirkung hinzuweisen. Der Hinweis kann unterbleiben, wenn wegen wiederholter Kontakte über diese Umstände kein Zweifel besteht.
@@ -786,7 +787,7 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 (4) Die Übermittlung personenbezogener Daten an andere Behörden als Sicherheitsbehörden ist unzulässig, wenn für die übermittelnde Stelle Hinweise bestehen, dass hierdurch der Schutz des Redaktionsgeheimnisses (§ 31 Abs. 1 Mediengesetz) umgangen würde.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40060697","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 57","id":"NOR40071706","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Die Sicherheitsbehörden dürfen Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden verarbeiten, wenn
@@ -806,7 +807,7 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 (3) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitsverwaltung, in Angelegenheiten der Verleihung (Zusicherung) der Staatsbürgerschaft und der Strafrechtspflege zulässig. Im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40032756","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 58","id":"NOR40071707","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
 
 **Zentrale Informationssammlung; Sperren des Zugriffes und Löschen**
 § 58. (1) Personenbezogene Daten, die gemäß § 57 Abs. 1 evident gehalten werden, sind für Zugriffe der Sicherheitsbehörden als Auftraggeber zu sperren
@@ -823,7 +824,7 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 (2) Die Sicherheitsbehörden sind als Auftraggeber verpflichtet, Personendatensätze gemäß § 57 Abs. 1 Z 10 und 11, die drei Jahre, und Personendatensätze gemäß § 57 Abs. 1 Z 1, 3 bis 5, 7 bis 9 und 12, die sechs Jahre unverändert geblieben sind, und auf die der Zugriff nicht gesperrt ist, in der Zentralen Informationssammlung daraufhin zu überprüfen, ob nicht die in Abs. 1 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Personendatensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 1 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, daß der für die Speicherung maßgebliche Grund weiterhin besteht.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40060698","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 59","id":"NOR40071709","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
 
 Richtigstellung, Aktualisierung und Protokollierung von Daten der
 Zentralen Informationssammlung
@@ -847,13 +848,13 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 § 61. Die Sicherheitsbehörden sind ermächtigt, die von ihnen verwendeten personenbezogenen Daten zu aktualisieren, wenn sie aktuellere Daten rechtmäßig ermittelt haben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40060699","since":"2005-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR12063364","since":"1994-01-01"} -->
 
 Unterrichtung von Ermittlungen
 § 62. Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten (§ 62a) von der Ermittlung personenbezogener Daten durch verdeckte Ermittlung (§ 54 Abs. 3) oder durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§ 54 Abs. 4) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen, sofern die Identität des Betroffenen bekannt ist. Darüber hinaus ist der Rechtsschutzbeauftragte über den Einsatz von Kennzeichenerkennungsgeräten (§ 54 Abs. 4b) zu informieren. Die Unterrichtung hat ohne unvertretbaren Verwaltungsaufwand zu erfolgen; dem Rechtsschutzbeauftragten sind die erforderlichen Auskünfte zu erteilen.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40060700","since":"2005-01-01"} -->
+<!-- {"label":"§ 62a","id":"NOR40010892","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 Besonderer Rechtsschutz im Ermittlungsdienst
 § 62a. (1) Der Bundesminister für Inneres bestellt nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes einen Rechtsschutzbeauftragten und zwei Stellvertreter für die Dauer von fünf Jahren; Wiederbestellungen sind zulässig.
@@ -1103,7 +1104,7 @@ Zentrale Gewaltschutzdatei
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die Uniformen oder Uniformteile im Sinne des Abs. 1.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40060705","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 84","id":"NOR40071713","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
