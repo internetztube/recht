@@ -66,21 +66,22 @@ lediglich einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen.
 (2) Anträge auf Erteilung einer Einfuhrbewilligung - ausgenommen § 2 Abs. 12 - sind unter Verwendung der amtlichen Formblätter einzubringen. Der Antrag und die angeschlossenen Unterlagen müssen alle für die Entscheidung erforderlichen Angaben enthalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40027428","since":"2002-04-20"} -->
+<!-- {"label":"§ 4","id":"NOR40068980","since":"2006-01-01"} -->
 
 **Zuständigkeit**
-§ 4. (1) Zur Entscheidung über Anträge und zur Entgegennahme von Meldungen gemäß § 2 Abs. 1 bis 11 ist der Bundesminister für soziale Sicherheit und Generationen zuständig.
+§ 4. (1) Zur Entscheidung über Anträge und zur Entgegennahme von Meldungen gemäß § 2 Abs. 1 bis 11 ist das Bundesamt für Sicherheit im Gesundheitswesen zuständig.
 (2) Zur Entscheidung über Anträge gemäß § 2 Abs. 12 ist der Landeshauptmann zuständig, in dessen Bundesland der Antragsteller seinen Hauptwohnsitz hat.
 (3) Wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, kann der Bundesminister für soziale Sicherheit und Generationen die Landeshauptmänner auch im Hinblick auf § 2 Abs. 1 bis 5 ermächtigen, Einfuhrbewilligungen an Antragsteller zu erteilen, die ihren Sitz in dem betreffenden Bundesland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40051417","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40068982","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Ausnahmen**
 § 5. (1) Einfuhrbewilligungen oder Meldungen gemäß § 2 Abs. 1 bis 11 sind nicht erforderlich für
 - 1. Arzneispezialitäten, bei denen nachgewiesen wird, dass sie gemäß § 11 des Arzneimittelgesetzes oder gemäß der Verordnung (EWG) Nr. 2309/93 zugelassen oder gemäß § 27 des Arzneimittelgesetzes registriert sind oder gemäß § 20a des Arzneimittelgesetzes für den Vertrieb im Parallelimport genehmigt sind,
 - 2. Arzneispezialitäten, die gemäß § 12 Abs. 1 Z 2 des Arzneimittelgesetzes keiner Zulassung bedürfen,
 - 3. Arzneispezialitäten, die gemäß § 12 Abs. 1 Z 3 des Arzneimittelgesetzes keiner Zulassung bedürfen,
+- 3a. Arzneispezialitäten, die gemäß § 12 Abs. 1 Z 4 des Arzneimittelgesetzes keiner Zulassung bedürfen,
 - 4. Tierarzneimittel, die im Sinne des § 4a Abs. 5 des Tierärztegesetzes, BGBl. Nr. 16/1975, von Tierärzten, die in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zur Ausübung des tierärztlichen Berufes befugt sind, in das Bundesgebiet verbracht werden,
 - 5. Arzneiwaren, bei denen nachgewiesen wird, dass sie in Durchführung von Hilfsmaßnahmen in Katastrophenfällen eingeführt werden,
 - 6. Arzneispezialitäten, die in einer dem üblichen persönlichen Bedarf des Reisenden oder dem Bedarf eines mitreisenden Tieres entsprechenden Menge bei der Einreise mitgeführt werden,
@@ -111,7 +112,7 @@ lediglich einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen.
 - 3. die Einfuhr von Produkten im Sinne des § 1 Z 7 für den Eigenbedarf der einführenden Person.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40051418","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40068983","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Nachweispflichten**
 § 6. (1) Bei einem Transport von Arzneiwaren im Rahmen der Einfuhr gemäß § 2 ist eine Kopie der Einfuhrbewilligung oder der Nachweis der erfolgten Meldung gemäß § 2 Abs. 7 mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
@@ -121,7 +122,7 @@ lediglich einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen.
 - 3. Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, aus dem die Arzneiware eingeführt wurde sowie dort ansässige Lieferfirma,
 - 4. Preis, zu dem die Arzneiware bezogen wurde,
 - 5. Empfänger der Arzneiware.
-Diese Aufzeichnungen sind mindestens fünf Jahre im Betrieb des pharmazeutischen Unternehmens aufzubewahren und für eine Überprüfung durch Organe des Bundesministeriums für soziale Sicherheit und Generationen bereitzuhalten.
+Diese Aufzeichnungen sind zumindest fünf Jahre im Betrieb des pharmazeutischen Unternehmens aufzubewahren und für eine Überprüfung durch Organe des Bundesamtes für Sicherheit im Gesundheitswesen oder von diesem beauftragte Sachverständige bereitzuhalten.
 (3) Über einen Bezug im Sinne des § 5 Abs. 1 Z 7 und 8 hat die beauftragte öffentliche Apotheke Aufzeichnungen zu führen, die eine genaue Dokumentation der Abwicklung des Bestellvorganges sowie zumindest folgende Angaben aufweisen müssen:
 - 1. Bezeichnung der Arzneispezialität,
 - 2. Anzahl der eingeführten Handelspackungen unter Angabe der Packungsgrößen,
@@ -129,21 +130,20 @@ Diese Aufzeichnungen sind mindestens fünf Jahre im Betrieb des pharmazeutischen
 - 4. Preis, zu dem die Arzneispezialität bezogen wurde,
 - 5. Empfänger der Arzneispezialität und
 - 6. gegebenenfalls Name und Berufssitz des verschreibenden Arztes.
-Diese Aufzeichnungen sind zumindest fünf Jahre im Apothekenbetrieb aufzubewahren und für eine Überprüfung durch Organe des Bundesministeriums für soziale Sicherheit und Generationen bereitzuhalten.
-(4) Der Bundesminister für soziale Sicherheit und Generationen kann sich im Hinblick auf die Überprüfung im Sinne der Abs. 1 bis 3 auch der Zollorgane bedienen, soweit dies der zweckmäßigen, einfachen und Kosten sparenden Durchführung dieser Kontrollen dient und die in Betracht kommenden Organe entsprechend geschult sind.
+Diese Aufzeichnungen sind zumindest fünf Jahre im Apothekenbetrieb aufzubewahren und für eine Überprüfung durch Organe des Bundesamtes für Sicherheit im Gesundheitswesen oder von diesem beauftragte Sachverständige bereitzuhalten.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen kann sich im Hinblick auf die Überprüfung im Sinne der Abs. 1 bis 3 auch der Zollorgane bedienen, soweit dies der zweckmäßigen, einfachen und Kosten sparenden Durchführung dieser Kontrollen dient und die in Betracht kommenden Organe entsprechend geschult sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40027432","since":"2002-01-16"} -->
+<!-- {"label":"§ 7","id":"NOR40068984","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
 **Verkehrsfähigkeitsbescheinigung**
-§ 7. (1) Die Einfuhr der im § 1 Abs. 1 Z 5 und 6 angeführten Waren in das Bundesgebiet ist nur zulässig, wenn der Bundesminister für soziale Sicherheit und Generationen deren Verkehrsfähigkeit bestätigt hat.
-(2) Organe des Bundesministeriums für soziale Sicherheit und Generationen oder Sachverständige, die vom Bundesminister für soziale Sicherheit und Generationen beauftragt wurden, sind berechtigt, von Waren im Sinne des Abs. 1 Proben in der für die Beurteilung erforderlichen Menge zu nehmen. Das gilt auch für Waren, die der zollamtlichen Überwachung unterliegen. Eine Entschädigung gebührt für die Proben nicht.
-(3) Darüber hinaus hat der Importeur oder derjenige, für den die Ware bestimmt ist, dem Bundesministerium für soziale Sicherheit und Generationen oder Sachverständigen, die vom Bundesministerium für soziale Sicherheit und Generationen beauftragt wurden, über Aufforderung den Nachweis der Qualität und Sicherheit zu erbringen.
-Dabei ist jedenfalls zu belegen:
+§ 7. (1) Die Einfuhr der im § 1 Abs. 1 Z 5 und 6 angeführten Waren in das Bundesgebiet ist nur zulässig, wenn das Bundesamt für Sicherheit im Gesundheitswesen deren Verkehrsfähigkeit bestätigt hat.
+(2) Organe des Bundesamtes für Sicherheit im Gesundheitswesen oder von diesem beauftragte Sachverständige sind berechtigt, von Waren im Sinne des Abs. 1 Proben in der für die Beurteilung erforderlichen Menge zu nehmen. Das gilt auch für Waren, die der zollamtlichen Überwachung unterliegen. Eine Entschädigung gebührt für die Proben nicht.
+(3) Darüber hinaus hat der Importeur oder derjenige, für den die Ware bestimmt ist, dem Bundesamt für Sicherheit im Gesundheitswesen oder Sachverständigen, die vom Bundesamt für Sicherheit im Gesundheitswesen beauftragt wurden, über Aufforderung den Nachweis der Qualität und Sicherheit zu erbringen. Dabei ist jedenfalls zu belegen:
 - 1. die Identität der Einzelspender, welche für die Gewinnung der Ware herangezogen wurden,
 - 2. dass bei der Auswahl der Einzelspender die nach dem Stand der Wissenschaften international anerkannten Kriterien berücksichtigt wurden, und
 - 3. dass bei jedem Einzelspender durch eine dem jeweiligen Stand der Wissenschaften entsprechende Nachweismethode ein bereits erfolgter Kontakt mit dem HI-Virus, dem HB-Virus, dem HC-Virus oder einem im Ursprungsland epidemiologisch relevanten Erreger ausgeschlossen wurde.
-(4) Die Unterlagen im Sinne des Abs. 3 müssen sich im Betrieb des Importeurs oder desjenigen, für den die Ware bestimmt ist, befinden oder es muss durch vertragliche Vereinbarung sichergestellt sein, dass sie dem Bundesministerium für soziale Sicherheit und Generationen über dessen Aufforderung unverzüglich zur Überprüfung vorgelegt werden können.
+(4) Die Unterlagen im Sinne des Abs. 3 müssen sich im Betrieb des Importeurs oder desjenigen, für den die Ware bestimmt ist, befinden oder es muss durch vertragliche Vereinbarung sichergestellt sein, dass sie dem Bundesamt für Sicherheit im Gesundheitswesen über dessen Aufforderung unverzüglich zur Überprüfung vorgelegt werden können.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40027433","since":"2002-01-16"} -->
