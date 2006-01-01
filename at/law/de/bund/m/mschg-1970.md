@@ -193,12 +193,12 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (2) Das Waren- und Dienstleistungsverzeichnis einer angemeldeten oder eingetragenen Marke kann nachträglich erweitert werden. Für eine solche Erweiterung gelten die Vorschriften über die Anmeldung von Marken sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40059555","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40070574","since":"2006-01-01","amended_by":"BGBl. I Nr. 131/2005"} -->
 
 § 24. (1) Die auf Grund zwischenstaatlicher Vereinbarungen eingeräumten Prioritätsrechte sowie Prioritätsrechte gemäß Abs. 2 sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
 (2) Dem Anmelder steht innerhalb einer Frist von sechs Monaten nach dem Anmeldetag einer früheren Markenanmeldung, die bei einer Anmeldestelle eingereicht wurde, die nicht vom Geltungsbereich einer zwischenstaatlichen Vereinbarung über die Anerkennung der Priorität erfaßt ist, für eine dieselbe Marke betreffende spätere Anmeldung im Inland das Recht der Priorität der früheren Markenanmeldung zu, wenn eine entsprechende Gegenseitigkeit mit dieser Anmeldestelle durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt ist. Die Voraussetzungen und die Wirkungen dieses Prioritätsrechtes entsprechen denen des Artikels 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973.
 (3) Die Prioritätserklärung ist binnen zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die Berichtigung der Prioritätserklärung beantragt werden.
-(4) Hängt die Erlangung oder Aufrechterhaltung des Schutzrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege für diesen Nachweis (Prioritätsbelege) erforderlich und wann sie vorzulegen sind.
+(4) Hängt die Erlangung oder Aufrechterhaltung des Schutzrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
 (5) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, nach amtlicher Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
 ## § 25
@@ -444,7 +444,7 @@ verlangen.
 (3) Auf den dem Antragsteller wegen Zuwiderhandlungen gegen das Gebot (§ 355 EO) zustehenden Schadenersatzanspruch ist § 53 Abs. 2 Z 1 und Abs. 4 sinngemäß anzuwenden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12041099","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 60","id":"NOR40071370","since":"2006-01-01","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 IV. ABSCHNITT
 Strafbare Kennzeichenverletzungen
@@ -593,7 +593,7 @@ Nr. L 99 vom 17. April 2003 S. 1
 (2) Im Übrigen sind § 55a sowie § 119 Abs. 2 (Ausschluss der Öffentlichkeit), § 149 (Urteilsveröffentlichung), § 151 (Rechnungslegung) und § 154 (Verjährung) des Patentgesetzes 1970 auf die zivilgerichtlichen Verletzungsverfahren nach diesem Abschnitt sinngemäß anzuwenden.
 
 ## § 68h
-<!-- {"label":"§ 68h","id":"NOR12041114","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68h","id":"NOR40071371","since":"2006-01-01","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 § 68h. (1) Wer im geschäftlichen Verkehr ohne Rechtfertigung durch das Vorliegen einer gemeinschaftsrechtlich anerkannten Ausnahmebestimmung für die Führung einer geschützten geographischen Angabe oder Ursprungsbezeichnung eine solche Angabe oder Bezeichnung
 - 1. zur Kennzeichnung anderer, als in der ihr zugehörigen Spezifikation genannter, jedoch mit diesen vergleichbarer Erzeugnisse verwendet oder
