@@ -94,7 +94,7 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 60/2001)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40068028","since":"2005-08-11","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40066876","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
@@ -147,13 +147,48 @@ language_status: "official"
 - 3. wenn das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig gemacht hat.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40018825","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 13a","id":"NOR40066877","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **ABSCHNITT IIa**
 **BERICHT ÜBER DIE LAGE DER BEHINDERTEN MENSCHEN**
 § 13a. (1) Der Bundesminister für soziale Sicherheit und Generationen hat im Zusammenwirken mit den anderen Mitgliedern der Bundesregierung in regelmäßigen Abständen einen Bericht über die Lage der behinderten Menschen in Österreich zu erstellen.
-(2) Im Sinne des § 1 ist insbesondere über die Maßnahmen zur Sicherung der bestmöglichen Teilnahme von Menschen mit Behinderung an allen Bereichen des gesellschaftlichen Lebens und deren Auswirkungen zu berichten.
+(2) Im Sinne des § 1 ist insbesondere zu berichten über
+- 1. die Maßnahmen zur Sicherung der bestmöglichen Teilnahme von Menschen mit Behinderung an allen Bereichen des gesellschaftlichen Lebens und deren Auswirkungen,
+- 2. die Auswirkungen des Bundes-Behindertengleichstellungsgesetzes (BGBl. I Nr. 82/2005),
+- 3. die Tätigkeit des Behindertenanwalts (Abschnitt IIb).
 (3) Die Bundesregierung hat den Bericht dem Nationalrat vorzulegen.
+
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR40066879","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+
+**ABSCHNITT IIb**
+**BEHINDERTENANWALT**
+§ 13b. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat einen Anwalt für Gleichbehandlungsfragen für Menschen mit Behinderungen (Behindertenanwalt) zu bestellen.
+
+## § 13c
+<!-- {"label":"§ 13c","id":"NOR40066881","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+
+**Aufgaben des Behindertenanwalts**
+§ 13c. (1) Der Behindertenanwalt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne des Bundes-Behindertengleichstellungsgesetzes (BGStG), BGBl. I Nr. 82/2005, oder der §§ 7a bis 7q des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung diskriminiert fühlen. Er kann zu diesem Zweck Sprechstunden und Sprechtage im gesamten Bundesgebiet abhalten. Der Behindertenanwalt ist in Ausübung seiner Tätigkeit selbständig, unabhängig und an keine Weisungen gebunden.
+(2) Der Behindertenanwalt kann, unbeschadet des § 19 Abs. 2 bis 6 BGStG, Untersuchungen zum Thema der Diskriminierung von Menschen mit Behinderungen durchführen sowie Berichte veröffentlichen und Empfehlungen zu allen die Diskriminierung von Menschen mit Behinderungen berührenden Fragen abgeben.
+(3) Der Behindertenanwalt hat jährlich einen Tätigkeitsbericht an den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu legen sowie dem Bundesbehindertenbeirat (§ 8) mündlich zu berichten.
+
+## § 13d
+<!-- {"label":"§ 13d","id":"NOR40066883","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+
+**Bestellung des Behindertenanwalts**
+§ 13d. (1) Der Behindertenanwalt ist auf die Dauer von vier Jahren zu bestellen. Eine Wiederbestellung ist zulässig. Nach Ablauf der vierjährigen Funktionsperiode hat der amtierende Behindertenanwalt die Geschäfte so lange weiterzuführen, bis ein neuer Behindertenanwalt bestellt ist. Die Zeit der Weiterführung der Geschäfte durch den amtierenden Behindertenanwalt zählt auf die Funktionsperiode des neu bestellten Behindertenanwalts.
+(2) Zum Behindertenanwalt kann nur bestellt werden, wer eigenberechtigt ist und auf den Gebieten der Belange von Menschen mit Behinderungen und der Gleichbehandlung über besondere Erfahrungen und Kenntnisse verfügt. Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestellung der Vorzug zu geben.
+(3) Der Behindertenanwalt ist zur gewissenhaften Ausübung seiner Funktion und – sofern er nicht der Amtsverschwiegenheit gemäß Art. 20 B VG unterliegt – zur Verschwiegenheit über alle ihm in Ausübung seiner Tätigkeit bekannt gewordenen Geschäfts- und Betriebsgeheimnisse sowie privaten Daten und Familienverhältnisse verpflichtet.
+(4) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat den Behindertenanwalt von seiner Funktion zu entheben, wenn dieser die Enthebung beantragt oder die Pflichten seiner Funktion vernachlässigt.
+
+## § 13e
+<!-- {"label":"§ 13e","id":"NOR40066884","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+
+**Geschäftsführung und Kosten**
+§ 13e. (1) Zur Führung der laufenden Geschäfte ist beim Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz ein Büro einzurichten. Für die sachlichen und personellen Erfordernisse hat das Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz aufzukommen. Die Landesstellen des Bundesamtes für Soziales und Behindertenwesen haben den Behindertenanwalt bei der Erfüllung seiner Aufgaben, insbesondere bei der Abhaltung von Sprechtagen, nach Bedarf zu unterstützen.
+(2) Steht der Behindertenanwalt im aktiven Bundesdienst, steht ihm unter Fortzahlung seiner Dienstbezüge die zur Erfüllung seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Er hat Anspruch auf den Ersatz der Reisegebühren nach den für ihn geltenden Vorschriften.
+(3) In allen anderen Fällen gebührt ihm eine Vergütung für seine Tätigkeit sowie der Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136. Die Höhe der Vergütung hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40035666","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -496,13 +531,13 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (3) Die Bestimmung des § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 ist auf zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Berufungsverfahren nicht anzuwenden. Diese Verfahren sind vom zuständigen Landeshauptmann unter Zugrundelegung der bis zum 31. Dezember 2002 geltenden Vorschriften zu Ende zu führen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40059754","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 56","id":"NOR40066891","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
 **Vollziehung**
 § 56. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 2 bis 7 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundeskanzler;
-- 2. hinsichtlich des § 10 Abs. 1 Z 2 die Bundesminister für soziale Sicherheit und Generationen sowie für Finanzen;
-- 3. hinsichtlich des § 13a Abs. 3 die Bundesregierung;
+- 2. hinsichtlich des § 10 Abs. 1 Z 2 und des § 13d Abs. 3 die Bundesminister für soziale Sicherheit und Generationen sowie für Finanzen;
+- 3. hinsichtlich des § 13a Abs. 3 und des § 13d Abs. 2 die Bundesregierung;
 - 4. hinsichtlich der §§ 29 und 51 die Bundesminister für Finanzen und für Justiz;
 - 5. hinsichtlich des § 32, des Abschnittes IVa und der §§ 36 Abs. 1, 37 und 52 Abs. 1 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen;
 - 6. hinsichtlich § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz;
