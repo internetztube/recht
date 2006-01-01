@@ -359,10 +359,10 @@ Gründung einer Holding-SE
 § 36. Jedes Mitglied des Aufsichtsrats kann vom Vorstand jegliche Information nach Art. 41 Abs. 3 erster Satz der Verordnung, jedoch nur an den Aufsichtsrat, verlangen. Lehnt der Vorstand die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne die Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40053077","since":"2004-10-08"} -->
+<!-- {"label":"§ 37","id":"NOR40065371","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Festlegung zustimmungspflichtiger Geschäfte durch den Aufsichtsrat**
-§ 37. Die Satzung der Gesellschaft hat die in § 95 Abs. 5 Z 1 bis 11 AktG angeführten Geschäfte als zustimmungspflichtige Geschäfte gemäß Art. 48 Abs. 2 der Verordnung festzulegen. Ergänzend dazu kann der Aufsichtsrat bestimmte Arten von Geschäften von seiner Zustimmung abhängig machen.
+§ 37. Die Satzung der Gesellschaft hat die in § 95 Abs. 5 Z 1 bis Z 12 AktG angeführten Geschäfte als zustimmungspflichtige Geschäfte gemäß Art. 48 Abs. 2 der Verordnung festzulegen. Ergänzend dazu kann der Aufsichtsrat bestimmte Arten von Geschäften von seiner Zustimmung abhängig machen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40053078","since":"2004-10-08"} -->
@@ -385,27 +385,27 @@ Gründung einer Holding-SE
 (5) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 AktG fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so haben die geschäftsführenden Direktoren spätestens zwei Wochen vor Zustandekommen des Verwaltungsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 AktG zu veröffentlichen. Sollen solche Optionen den geschäftsführenden Direktoren der Gesellschaft oder eines verbundenen Unternehmens, dem Verwaltungsrat oder Vorstand eines verbundenen Unternehmens eingeräumt werden, so trifft diese Verpflichtung den Verwaltungsrat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40053080","since":"2004-10-08"} -->
+<!-- {"label":"§ 40","id":"NOR40065372","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Geschäftsführung**
 § 40. (1) Die Mitglieder des Verwaltungsrats sind gemeinschaftlich zur Geschäftsführung befugt, soweit diese nicht den geschäftsführenden Direktoren übertragen ist.
-(2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis Z 11 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
+(2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis Z 12 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40053081","since":"2004-10-08"} -->
+<!-- {"label":"§ 41","id":"NOR40065373","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Jahresabschluss**
-§ 41. (1) Die geschäftsführenden Direktoren haben in den ersten fünf Monaten des Geschäftsjahrs für das vorangegangene Geschäftsjahr den um den Anhang erweiterten Jahresabschluss sowie einen Lagebericht aufzustellen und den Mitgliedern des Verwaltungsrats vorzulegen.
-(2) Der Verwaltungsrat hat den Jahresabschluss, den Vorschlag für die Gewinnverteilung und den Lagebericht zu prüfen und sich innerhalb von zwei Monaten nach Vorlegung durch die geschäftsführenden Direktoren über den Jahresabschluss zu erklären. Der Verwaltungsrat hat der Hauptversammlung darüber zu berichten.
-(3) In dem Bericht hat der Verwaltungsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluss und den Lagebericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlass gegeben haben.
+§ 41. (1) Die geschäftsführenden Direktoren haben in den ersten fünf Monaten des Geschäftsjahres für das vergangene Geschäftsjahr den um den Anhang erweiterten Jahresabschluss und einen allfälligen Konzernabschluss sowie einen Lagebericht und einen allfälligen Konzernlagebericht aufzustellen und den Mitgliedern des Verwaltungsrats vorzulegen.
+(2) Der Verwaltungsrat hat den Jahresabschluss und den Konzernabschluss, den Vorschlag für die Gewinnverteilung sowie den Lagebericht und den Konzernlagebericht zu prüfen und sich innerhalb von zwei Monaten nach Vorlegung durch die geschäftsführenden Direktoren darüber zu erklären. Der Verwaltungsrat hat der Hauptversammlung darüber zu berichten.
+(3) In dem Bericht hat der Verwaltungsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluss (Konzernabschluss) und den Lagebericht (Konzernlagebericht) geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlass gegeben haben.
 (4) Billigt der Verwaltungsrat den von den geschäftsführenden Direktoren vorgelegten Jahresabschluss, so ist dieser festgestellt.
 (5) Entscheidet sich der Verwaltungsrat für die Feststellung durch die Hauptversammlung oder billigt er den Jahresabschluss nicht, so hat er unverzüglich die Hauptversammlung zur Feststellung des Jahresabschlusses einzuberufen. § 125 Abs. 4 bis 6 AktG gilt sinngemäß.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40053082","since":"2004-10-08"} -->
+<!-- {"label":"§ 42","id":"NOR40065374","since":"2006-01-01"} -->
 
 **Gewinnverteilung und Aufstellen des Lageberichts**
-§ 42. § 126 und § 127 AktG sind mit der Maßgabe sinngemäß anzuwenden, dass die nach diesen Bestimmungen den Vorstand treffenden Pflichten vom Verwaltungsrat zu erfüllen sind.
+§ 42. § 126 und § 127 AktG sind mit der Maßgabe sinngemäß anzuwenden, dass die nach diesen Bestimmungen den Vorstand treffenden Pflichten von den geschäftsführenden Direktoren zu erfüllen sind.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40053083","since":"2004-10-08"} -->
@@ -423,22 +423,21 @@ Gründung einer Holding-SE
 § 44. Die Mitglieder des Verwaltungsrats und die geschäftsführenden Direktoren haben in der Weise zu zeichnen, dass sie zu der Firma der Gesellschaft oder zur Benennung des Verwaltungsrats oder der geschäftsführenden Direktoren ihre Namensunterschrift hinzufügen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40053085","since":"2004-10-08"} -->
+<!-- {"label":"§ 45","id":"NOR40065375","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Zusammensetzung des Verwaltungsrats**
-§ 45. (1) Der Verwaltungsrat besteht aus drei Mitgliedern, die Satzung kann eine höhere Zahl, höchstens jedoch zehn festlegen.
+§ 45. (1) Der Verwaltungsrat besteht aus drei natürlichen Personen. Die Satzung kann eine höhere Zahl, höchstens jedoch zehn, festsetzen.
 (2) Eine Vereinbarung gemäß Art. 4 der Richtlinie 2001/86/EG oder gesetzliche Vorschriften über die Beteiligung der Arbeitnehmervertreter bleiben unberührt.
-(3) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Verwaltungsratsmitglied sein. Verwaltungsratsmitglied kann ferner nicht sein, wer bereits in zehn Aktiengesellschaften und Gesellschaften mit beschränkter Haftung Aufsichtsratsmitglied oder Verwaltungsratsmitglied ist; ein Verwaltungsratssitz wird als zwei Aufsichtsratssitze gerechnet. Weiters kann nicht Vorsitzender oder Stellvertreter des Vorsitzenden sein, wer eine solche Position bereits in fünf Verwaltungsräten oder Aufsichtsräten innehat. Sitze einer Person in mehreren Verwaltungsräten oder Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder eines Kreditinstituts, das mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet; dies gilt sinngemäß für die Position des Vorsitzenden oder Stellvertreters. Diese Bestimmung darf aber nicht dazu führen, dass jemand mehr als zwanzig Aufsichtsratssitze oder zehn Verwaltungsratssitze innehat. Sitze, die dieselbe Person in den Verwaltungsräten und Aufsichtsräten von Aktiengesellschaften und von Gesellschaften mit beschränkter Haftung innehat, sind zusammenzurechnen.
-(4) Ein Verwaltungsratsmitglied oder Vorstandsmitglied einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten oder Verwaltungsräten von Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind.
-(5) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten oder Verwaltungsräten inne, als gesetzlich zulässig ist, so kann sie in den Verwaltungsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
+(3) § 86 Abs. 2 Z 1 und 2 sowie Abs. 3 bis 6 AktG sind sinngemäß anzuwenden.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 59/2005)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40053086","since":"2004-10-08"} -->
+<!-- {"label":"§ 46","id":"NOR40065376","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Bestellung von Verwaltungsratsmitgliedern**
-§ 46. (1) Die Mitglieder des Verwaltungsrats werden für einen in der Satzung festgelegten Zeitraum, der fünf Jahre nicht überschreiten darf, von der Hauptversammlung bestellt. Eine wiederholte Bestellung ist zulässig.
+§ 46. (1) Die Mitglieder des Verwaltungsrats werden für einen in der Satzung festgelegten Zeitraum von der Hauptversammlung bestellt. Eine wiederholte Bestellung ist zulässig.
 (2) Für jedes Mitglied kann ein Ersatzmitglied bestellt werden, das Mitglied des Verwaltungsrats wird, wenn das Mitglied vor Ablauf seiner Amtszeit sein Amt verliert.
-(3) § 87 Abs. 1 zweiter bis vierter Satz und § 88 AktG gelten sinngemäß.
+(3) § 87 Abs. 1 zweiter bis vierter Satz, § 87 Abs. 1a und Abs. 5 sowie § 88 AktG gelten sinngemäß.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40053087","since":"2004-10-08"} -->
@@ -474,21 +473,21 @@ Gründung einer Holding-SE
 (2) Der Vorsitzende und sein erster Stellvertreter dürfen nicht zugleich geschäftsführende Direktoren (§ 56) sein. Wenn die Satzung nichts anderes bestimmt, gibt bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40053091","since":"2004-10-08"} -->
+<!-- {"label":"§ 51","id":"NOR40065377","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Innere Ordnung des Verwaltungsrats**
 § 51. (1) Über die Verhandlungen und Beschlüsse des Verwaltungsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (2) Beschlussfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Verwaltungsrats und seiner Ausschüsse.
-(3) Der Verwaltungsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Besteht der Verwaltungsrat aus mehr als fünf Mitgliedern, so ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses jedenfalls ein Ausschuss zu bestellen. Dem Bilanzausschuss darf kein geschäftsführender Direktor angehören. Ein Ausschuss zur Führung der laufenden Geschäfte darf nicht eingerichtet werden.
-(4) Der Verwaltungsrat oder sein Ausschuss ist nur dann beschlussfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen. Die Satzung kann eine höhere Zahl festsetzen. Die Beschlussfähigkeit eines Ausschusses, dem weniger als drei Verwaltungsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben. Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Verwaltungsratsmitglieder ist zulässig, wenn die Satzung oder der Verwaltungsrat dies vorsieht.
+(3) Der Verwaltungsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Ein Ausschuss zur Führung der laufenden Geschäfte darf nicht eingerichtet werden.
+(3a) In Gesellschaften, deren Verwaltungsrat aus mehr als fünf Mitgliedern besteht oder deren Aktien börsenotiert im Sinn des § 65 Abs. 1 Z 8 AktG sind, ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts ein Prüfungsausschuss zu bestellen, dem kein geschäftsführender Direktor angehören darf. Der Prüfungsausschuss hat auch einen allfälligen Konzernabschluss zu prüfen sowie einen Vorschlag für die Auswahl des Abschlussprüfers zu erstatten und darüber dem Verwaltungsrat zu berichten. In börsenotierten Gesellschaften muss dem Prüfungsausschuss eine Person angehören, die über besondere Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren geschäftsführender Direktor oder leitender Angestellter oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat.
+(4) Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Verwaltungsratsmitglieder ist zulässig, wenn die Satzung oder der Verwaltungsrat dies vorsieht.
 (5) Die Verwaltungsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, dass ein Verwaltungsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40053092","since":"2004-10-08"} -->
+<!-- {"label":"§ 52","id":"NOR40065378","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
-**Teilnahme an Sitzungen des Verwaltungsrats und seiner**
-**Ausschüsse**
-§ 52. (1) An den Sitzungen des Verwaltungsrats und seiner Ausschüsse dürfen Personen, die dem Verwaltungsrat nicht angehören, nicht teilnehmen. Der Vorsitzende des Verwaltungsrats ist berechtigt, Verwaltungsratsmitglieder, die geschäftsführende Direktoren sind, von der Teilnahme an Sitzungen auszuschließen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses beschäftigen, ist jedenfalls der Abschlussprüfer zuzuziehen.
+**Teilnahme an Sitzungen des Verwaltungsrats und seiner Ausschüsse**
+§ 52. (1) An den Sitzungen des Verwaltungsrats und seiner Ausschüsse dürfen Personen, die dem Verwaltungsrat nicht angehören, nicht teilnehmen. Der Vorsitzende des Verwaltungsrats ist berechtigt, Verwaltungsratsmitglieder, die geschäftsführende Direktoren sind, von der Teilnahme an Sitzungen auszuschließen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses (Konzernabschlusses) beschäftigen, ist jedenfalls der Abschlussprüfer (Konzernabschlussprüfer) zuzuziehen.
 (2) Verwaltungsratsmitglieder, die dem Ausschuss nicht angehören, können an den Ausschusssitzungen teilnehmen, wenn die Satzung oder der Vorsitzende des Verwaltungsrats nichts anderes bestimmt.
 (3) Die Satzung kann zulassen, dass an den Sitzungen des Verwaltungsrats und seiner Ausschüsse Personen, die dem Verwaltungsrat nicht angehören, anstelle von Verwaltungsratsmitgliedern teilnehmen können, wenn sie von diesen hiezu schriftlich ermächtigt sind. Sie können auch schriftliche Stimmabgaben der Verwaltungsratsmitglieder überreichen.
 (4) Abweichende gesetzliche Vorschriften bleiben unberührt.
@@ -567,13 +566,13 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 § 62. Für die Einberufung und die Ergänzung der Tagesordnung der Hauptversammlung gilt § 106 Abs. 2 bis 5 AktG sinngemäß.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40053103","since":"2004-10-08"} -->
+<!-- {"label":"§ 63","id":"NOR40065379","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **6. Abschnitt**
 **Kapitalerhaltung**
 **Genehmigtes Kapital**
 § 63. (1) Wird der Verwaltungsrat von der Hauptversammlung ermächtigt, über den Ausschluss des Bezugsrechts gemäß § 170 Abs. 2 AktG zu entscheiden, so hat der Verwaltungsrat hierüber in sinngemäßer Anwendung des § 153 Abs. 4 zweiter Satz AktG spätestens zwei Wochen vor Zustandekommen des Beschlusses des Verwaltungsrats einen Bericht zu veröffentlichen.
-(2) Wird der Verwaltungsrat von der Hauptversammlung ermächtigt, über die bedingte Kapitalerhöhung für die Einräumung von Aktienoptionen an leitende Angestellte und die Mitglieder des Vorstands gemäß § 159 Abs. 3 AktG zu entscheiden, so hat der Verwaltungsrat hierüber einen Bericht gemäß § 159 Abs. 2 Z 3 AktG vor Zustandekommen des Beschlusses des Verwaltungsrats zu veröffentlichen.
+(2) Wird der Verwaltungsrat von der Hauptversammlung ermächtigt, über die bedingte Kapitalerhöhung für die Einräumung von Aktienoptionen an leitende Angestellte und geschäftsführende Direktoren gemäß § 159 Abs. 3 AktG zu entscheiden, so hat der Verwaltungsrat hierüber einen Bericht gemäß § 159 Abs. 2 Z 3 AktG vor Zustandekommen des Beschlusses des Verwaltungsrats zu veröffentlichen.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40053104","since":"2004-10-08"} -->
@@ -591,10 +590,10 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40053105","since":"2004-10-08"} -->
+<!-- {"label":"§ 65","id":"NOR40065380","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Zwangsstrafen**
-§ 65. (1) Die Vorstandsmitglieder, die Verwaltungsratsmitglieder oder die geschäftsführenden Direktoren oder die Abwickler einer Europäischen Gesellschaft (SE), im Fall einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 AktG und der §§ 15 Abs. 5, 24 Abs. 5, 27 Abs. 5, 36, 39 Abs. 4, 41 Abs. 6, 42, 47 Abs. 1 und 58 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist sinngemäß anzuwenden.
+§ 65. (1) Die Vorstandsmitglieder, die Verwaltungsratsmitglieder oder die geschäftsführenden Direktoren oder die Abwickler einer Europäischen Gesellschaft (SE), im Fall einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 AktG und der §§ 15 Abs. 5, 24 Abs. 5, 27 Abs. 5, 36, 39 Abs. 4, 41 Abs. 5, 42, 47 Abs. 1 und 58 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist sinngemäß anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 AktG sowie den §§ 15 Abs. 1, 16 Abs. 1, 24 Abs. 1, 27 Abs. 1, 28 Abs. 1 und 32 dieses Bundesgesetzes werden nicht erzwungen.
 
 ## § 66
