@@ -1025,7 +1025,8 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 10. Die Wirksamkeit der vom Bundesminister für Finanzen bis 31. März 2002 in Vollziehung des § 33 erlassenen Bescheide wird durch den mit BGBl. I Nr. 97/2001 bewirkten Übergang der Zuständigkeit zur Ausübung der Pensionskassenaufsicht auf die FMA nicht berührt.
 - 11. Die bis zum 31. März 2002 entstandenen und bis zu diesem Zeitpunkt noch nicht eingehobenen Kosten für die im § 33 Abs. 8 in der Fassung BGBl. I Nr. 142/2000 genannten Maßnahmen sind von der FMA den betroffenen Rechtsträgern zum Kostenersatz vorzuschreiben und an den Bund abzuführen.
 - 12. Soweit in den in § 51 Abs. 1k genannten Bestimmungen auf die FMA Bezug genommen wird, tritt bis zum 31. März 2002 an die Stelle der FMA der Bundesminister für Finanzen.
-- 13. Der Ausschließungsgrund gemäß § 31 Abs. 1 ist auf jene Abschlussprüfer, Prüfungsleiter und Personen, die den Bestätigungsvermerk unterfertigt haben, erstmals in jenem Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2005 beginnt.
+- 13. (zu § 31 Abs. 2):
+Für die Prüfung des Jahresabschlusses für das erste Geschäftsjahr, das nach dem 31. Dezember 2005 beginnt, ist der Abschlussprüfer vor Ablauf dieses Geschäftsjahres zu wählen.
 - 14. Zu § 2 Abs. 1:
 Der Ausschluss des Mindestertrages für Fünfjahreszeiträume (§ 2 Abs. 2), die vor dem 1. Jänner 2005 enden, ist nicht zulässig.
 - 15. Zu § 7:
