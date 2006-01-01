@@ -36,7 +36,7 @@ language_status: "official"
 (4) Die vertragliche Zusammenarbeit des Österreichischen Rundfunks mit anderen Unternehmen hat zu nichtdiskriminierenden Bedingungen zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40019549","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40071730","since":"2006-01-01","amended_by":"BGBl. I Nr. 159/2005"} -->
 
 **Versorgungsauftrag**
 § 3. (1) Der Österreichische Rundfunk hat unter Mitwirkung aller Studios
@@ -50,6 +50,7 @@ Der Österreichische Rundfunk hat nach Maßgabe der technischen Entwicklung und 
 (5) Zum Versorgungsauftrag gehört auch die Veranstaltung von mit Rundfunkprogrammen nach Abs. 1 in Zusammenhang stehenden Online-Diensten und Teletext, die der Erfüllung des Programmauftrags (§ 4) dienen. Die weiteren Anforderungen an derartige Online-Dienste und Teletext bestimmen sich nach § 18.
 (6) Der Österreichische Rundfunk kann zudem nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit sowie nach Maßgabe außerhalb des UKW-Bereichs zur Verfügung stehender Übertragungskapazitäten ein Hörfunkprogramm und einen ausreichenden Online-Dienst (§ 2 Abs. 1 Z 2) für Österreicher im Ausland und zur Darstellung Österreichs in der Welt gestalten (Auslandsdienst) und verbreiten.
 (7) Der Österreichische Rundfunk kann nach Maßgabe fernmelderechtlicher Bewilligungen unter Nutzung von im Mittelwellen-Bereich zur Verfügung stehenden Übertragungskapazitäten ein Hörfunkprogramm gestalten und verbreiten.
+(8) Zum Versorgungsauftrag zählt auch die Veranstaltung eines Spartenprogramms gemäß § 9a.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40019550","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
@@ -134,6 +135,16 @@ Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenp
 - 1. die Herausgabe und der Vertrieb von Produkten, insbesondere von periodischen Druckwerken, die nicht überwiegend der Information über Programme und Sendeinhalte dienen. Nicht ausgeschlossen sind jedoch die Herausgabe und der Vertrieb von sonstigen Produkten, die direkt von den Rundfunkprogrammen des Österreichischen Rundfunks nach § 3 Abs. 1 abgeleitet sind;
 - 2. die Werbemittlung für Dritte oder vergleichbare Vermarktungsaktivitäten für Dritte.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40071731","since":"2006-01-01","amended_by":"BGBl. I Nr. 159/2005"} -->
+
+**Sport-Spartenprogramm**
+§ 9a. (1) Der Österreichische Rundfunk hat für ein Fernseh-Spartenprogramm zu sorgen, das der umfassenden Information der Allgemeinheit über alle sportlichen Fragen (§ 4 Abs. 1 Z 1) sowie der Förderung des Interesses der Bevölkerung an aktiver sportlicher Betätigung dient (§ 4 Abs. 1 Z 15) und in welchem insbesondere ein differenziertes Angebot von Sportarten und -bewerben zu zeigen ist, denen üblicherweise in der österreichischen Medienberichterstattung kein breiter Raum zukommt. Für dieses Programm kann der ORF auch ein Teletextangebot und ein Online-Angebot zur Information über den Programminhalt zur Verfügung stellen.
+(2) Für die Besorgung des Auftrages nach Abs. 1 kann sich der Österreichische Rundfunk einer Gesellschaft bedienen, deren Anteile unmittelbar oder mittelbar im Alleineigentum des Österreichischen Rundfunks stehen.
+(3) Das Sport-Spartenprogramm ist über Satellit zu verbreiten und kann über digitale terrestrische Multiplex-Plattformen verbreitet werden. § 25 Abs. 2 Z 2 PrTV-G bleibt unberührt. § 20 Abs. 1 PrTV-G ist anzuwenden.
+(4) Für den Fall, dass auf demselben Kanal ein weiteres Programm nach § 9 verbreitet wird, ist für eine ausreichende Unterscheidbarkeit durch entsprechende Kennzeichnung Sorge zu tragen.
+(5) Auf die Veranstaltung des Sport-Spartenprogramms finden mit Ausnahme des § 4 Abs. 3 erster und zweiter Satz, des § 5 Abs. 1 und 2 und des § 11 die Bestimmungen dieses Bundesgesetzes Anwendung. Für die Berechnung der Dauer der höchstzulässigen täglichen Werbezeit ist abweichend von § 13 Abs. 7 erster und zweiter Satz die Anzahl der täglich ausgestrahlten Programmstunden mit 1 Minute und 45 Sekunden zu multiplizieren.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40019556","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
@@ -188,7 +199,7 @@ Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenp
 (9) Die Bewerbung von Hörfunkprogrammen des Österreichischen Rundfunks in Fernsehprogrammen des Österreichischen Rundfunks (§ 3 Abs. 1) und umgekehrt ist, sofern es sich nicht um Hinweise auf einzelne Sendungsinhalte handelt, unzulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40019560","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40071732","since":"2006-01-01","amended_by":"BGBl. I Nr. 159/2005"} -->
 
 **Werbegrundsätze, Product-Placement, Unterbrecherwerbung**
 § 14. (1) Werbung darf nicht
@@ -205,7 +216,7 @@ Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenp
 (5) Die Erwähnung oder Darstellung von Waren, Dienstleistungen, Namen, Marken oder Tätigkeiten eines Herstellers von Waren oder eines Erbringers von Dienstleistungen gegen Entgelt oder eine sonstige Gegenleistung, sofern diese nicht geringfügig sind, außerhalb von Werbesendungen (Product-Placement) ist unzulässig. Das Verbot von Product-Placement gilt nicht für Kinofilme, Fernsehfilme und Fernsehserien. Die mediale Unterstützung gemäß § 17 Abs. 7 des Glücksspielgesetzes gilt nicht als Product-Placement.
 (6) Product-Placement außerhalb von Werbesendungen ist dann zulässig, wenn es bei der Übertragung oder Berichterstattung über Sport-, Kultur- oder Wohltätigkeitsveranstaltungen notwendig ist. Dieser Absatz gilt nicht für Kinder- und Jugendsendungen.
 (7) Fernsehwerbung ist in Blöcken zwischen einzelnen Sendungen auszustrahlen. Einzeln gesendete Werbespots müssen die Ausnahme bilden.
-(8) Bei Sportübertragungen und Sendungen über ähnlich strukturierte Ereignisse und Darbietungen mit Pausen darf die Werbung nur zwischen die eigenständigen Teile oder in die Pausen eingefügt werden. Das Unterbrechen anderer Fernsehsendungen in Programmen nach § 3 Abs. 1 durch Werbung (Unterbrecherwerbung) ist unzulässig.
+(8) Bei Sportsendungen, die aus eigenständigen Teilen bestehen, darf die Werbung nur zwischen die eigenständigen Teile eingefügt werden, wobei die Sportsendung für jeden vollen Zeitraum von 15 Minuten (berechnet nach der programmierten Sendedauer der Sendung ohne Einrechnung der Dauer der Werbung) einmal unterbrochen werden darf und innerhalb jeder vom Beginn der Sendung an gerechneten vollen Stunde höchstens vier Unterbrechungen zulässig sind. Bei Sportübertragungen und Sendungen über ähnlich strukturierte Ereignisse und Darbietungen mit Pausen darf die Werbung nur in die Pausen eingefügt werden. Das Unterbrechen anderer Fernsehsendungen in Programmen nach § 3 durch Werbung (Unterbrecherwerbung) ist unzulässig.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40019572","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
@@ -240,13 +251,13 @@ Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenp
 (6) Unmittelbar vor und nach Kindersendungen ist das Ausstrahlen von an unmündige Minderjährige gerichtete Werbung unzulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40019602","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40071734","since":"2006-01-01","amended_by":"BGBl. I Nr. 159/2005"} -->
 
 **Patronanzsendungen (Sponsoring)**
 § 17. (1) Eine Patronanzsendung im Fernsehen liegt vor, wenn ein nicht im Bereich der Produktion von audiovisuellen Werken tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistungen des Unternehmens zu fördern.
 (2) Patronanzsendungen müssen folgenden Anforderungen genügen:
 - 1. Inhalt und Programmplatz einer Patronanzsendung dürfen vom Auftraggeber auf keinen Fall in der Weise beeinflusst werden, dass die Verantwortung und die redaktionelle Unabhängigkeit des Österreichischen Rundfunks in Bezug auf die Sendungen angetastet werden.
-- 2. Sie sind als Patronanzsendung durch den Namen oder das Firmenemblem des Auftraggebers am Anfang und am Ende eindeutig zu kennzeichnen (An- und Absage). Hinweise auf den Auftraggeber während der Sendung sind unzulässig.
+- 2. Sie sind als Patronanzsendung durch den Namen oder das Firmenemblem des Auftraggebers am Anfang oder am Ende eindeutig zu kennzeichnen (An- oder Absage). Hinweise auf den Auftraggeber während der Sendung sind unzulässig.
 - 3. Sie dürfen nicht zu Kauf, Miete oder Pacht von Erzeugnissen oder zur Inanspruchnahme von Dienstleistungen des Auftraggebers oder eines Dritten, insbesondere durch spezifische verkaufsfördernde Hinweise auf diese Erzeugnisse oder Dienstleistungen, anregen.
 (3) Patronanzsendungen dürfen nicht von natürlichen oder juristischen Personen in Auftrag gegeben werden, deren Haupttätigkeit die Herstellung oder der Verkauf von Erzeugnissen oder die Erbringung von Dienstleistungen ist, für die die Werbung gemäß § 13 Abs. 4 und § 16 oder nach anderen gesetzlichen Bestimmungen verboten ist.
 (4) Nachrichtensendungen und Sendungen zur politischen Information dürfen nicht im Sinne von Abs. 1 finanziell unterstützt werden.
