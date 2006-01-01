@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40062065","since":"2005-03-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40068108","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -279,11 +279,22 @@ besitzt (Visum D + C) ....................... 75 Euro.
 (4) Erfolgt die Ausstellung des Einreisetitels gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Einreisetitel ein Pauschalbetrag von 2,10 Euro zu.
 (5) Erteilung und Ausfolgung eines Aufenthaltstitels durch eine
 Behörde mit dem Sitz im Inland
-1. befristeter Aufenthaltstitel ................ 75 Euro
-2. unbefristeter Aufenthaltstitel
-(Niederlassungsnachweis) ................... 130 Euro
-(6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5 ist von den Verwaltungsabgaben des Bundes befreit.
-(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 10 Euro, im Falle des Abs. 5 Z 2 38 Euro je erteiltem Aufenthaltstitel beträgt. Die Behörde darf den Aufenthaltstitel nur nach erfolgter Entrichtung der Gebühr aushändigen.
+1. befristeter Aufenthaltstitel (§ 8 Abs. 1 Z 1,
+2 und 5 NAG) .................................. 100 Euro
+2. unbefristeter Aufenthaltstitel (§ 8 Abs. 1
+Z 3 und 4 NAG) ................................ 150 Euro.
+(5a) Ausstellung
+1. einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) .... 15 Euro
+2. einer Daueraufenthaltskarte (§ 9 Abs. 1 Z 2
+NAG) ............................................... 56 Euro
+3. eines Lichtbildausweises für EWR-Bürger (§ 9
+Abs. 2 NAG) ........................................ 56 Euro.
+(5b) Abnahme der erkennungsdienstlichen Daten bei Antragstellung,
+die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19
+Abs. 4 NAG).............................................. 10 Euro.
+Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
+(6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5 und die Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a sind von den Verwaltungsabgaben des Bundes befreit.
+(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 und bei Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 35 Euro, im Falle des Abs. 5 Z 2 50 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 2 Euro und im Falle des Abs. 5a Z 2 und 3 35 Euro je ausgestellter Dokumentation gemeinschaftsrechtlichen Aufenthalts- und Niederlassungsrechtes, beträgt. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5) und Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte (Abs. 5a) nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 9 Reisedokumente
 (1) Reisepässe
