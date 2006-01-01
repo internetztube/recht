@@ -377,7 +377,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40055182","since":"2005-01-01","amended_by":"BGBl. I Nr. 105/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40071165","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -435,7 +435,7 @@ Die Mitteilung der Abgabenbehörde, dass kein Einkommensteuerbescheid ergangen i
 - 2. für Ehegatten, von denen beide nach § 2a Abs. 2 bzw. § 2b Abs. 2 als Kind bzw. Schwiegerkind auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb pflichtversichert sind, jeweils ein Sechstel der Beitragsgrundlage, die für den land(forst)wirtschaftlichen Betrieb ermittelt wird, zuzüglich der Einkünfte nach Abs. 4, 4a und 4b,
 - 3. für Ehegatten, von denen beide nach § 2a Abs. 1 bzw. § 2b Abs. 1 pflichtversichert sind, die Hälfte der Beitragsgrundlage, die für den land(forst)wirtschaftlichen Betrieb ermittelt wird, zuzüglich die Hälfte der Einkünfte nach Abs. 4, 4a und 4b;
 - 4. für eine gemäß § 2 Abs. 1 Z 4 pflichtversicherte Person die Hälfte der gemäß Abs. 1 für den Betriebsführer ermittelten Beitragsgrundlage jenes Betriebes, in dem diese Person hauptberuflich beschäftigt ist.
-Die Beitragsgrundlage ist jeweils auf Cent zu runden.
+Liegt für eine der in den Z 1 bis 4 genannten Personen ein rechtsgültiger Antrag auf eine Zurechnung von Beitragsgrundlagenteilen nach § 23b vor, so ist ihre Beitragsgrundlage – unter entsprechender Verringerung der Beitragsgrundlage der betriebsführenden Person(en) – im Sinne des Antrages zu erhöhen; die Beitragsgrundlage ist jeweils auf Cent zu runden.
 (7) Beitragsgrundlage für die gemäß § 2 Abs. 5 als Pflichtversicherte geltenden Personen ist die letzte Beitragsgrundlage vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten.
 (8) Beitragsgrundlage für die gemäß § 2 Abs. 6 Pflichtversicherten ist das Dreißigfache des Betrages gemäß § 44 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes.
 (9) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage ist
@@ -443,25 +443,50 @@ Die Beitragsgrundlage ist jeweils auf Cent zu runden.
 - b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel des in lit. a genannten Betrages, gerundet auf Cent;
 - c) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent.
 (10) Die Beitragsgrundlage beträgt mindestens
-- a) für die gemäß § 2 Abs. 1 Z 1 oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten € 546,61 (Anm. 2) monatlich (Mindestbeitragsgrundlage); im Falle der Option gemäß Abs. 1a für die Beitragsgrundlage nach Abs. 4 1 950,70 € (Anm. 3) (Mindestbeitragsgrundlage) in der Pensionsversicherung und 1 096,42 € (Anm. 4) (Mindestbeitragsgrundlage) in der Krankenversicherung. An die Stelle dieser Beträge tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag;
+- a) für die nach § 2 Abs. 1 Z 1 oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten monatlich
+  - aa) in der Pensionsversicherung den Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage),
+  - ab) in der Kranken- und Unfallversicherung 583,48 € (Anm. 2) (Mindestbeitragsgrundlage);
+im Fall der Option nach Abs. 1a für die Beitragsgrundlage nach Abs. 4
+  - ba) in der Pensionsversicherung den Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage),
+  - bb) in der Kranken- und Unfallversicherung 1 096,42 € (Anm. 3) (Mindestbeitragsgrundlage).
+An die Stelle der in den sublit. aa und ba genannten Beträge treten ab 1. Jänner 2006 die mit den für die Jahre 2005 und 2006 geltenden Aufwertungszahlen (§ 45) vervielfachten Beträge sowie ab 1. Jänner eines jeden weiteren Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. An die Stelle der in den sublit. ab und bb genannten Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge.
 - b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten mit Ausnahme der in lit. d genannten Versicherten den Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage);
 - c) für die gemäß §§ 2a Abs. 1 und 2b Abs. 1 gemeinsam mit ihrem Ehegatten Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. a genannten Betrages gerundet auf Cent;
 - d) für die gemäß §§ 2a Abs. 2 und 2b Abs. 2 gemeinsam als Ehegatten auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. b genannten Betrages gerundet auf Cent;
 - e) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent (Mindestbeitragsgrundlage).
-(10a) Für Einkünfte auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach den Abs. 4c bis 4e zu bilden ist, ist der jeweiligen Beitragsgrundlage nach § 23 Abs. 1 Z 1 oder 2 mindestens ein Betrag von 556,45 € (Anm. 2) monatlich hinzuzurechnen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
+(10a) Für Einkünfte auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach den Abs. 4c bis 4e zu bilden ist, ist der jeweiligen Beitragsgrundlage nach § 23 Abs. 1 Z 1 oder 2 mindestens ein Betrag von 556,45 € (Anm. 4) monatlich hinzuzurechnen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
 (11) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (12) Die vorläufigen Beitragsgrundlagen gemäß Abs. 4a, die zum Stichtag (§ 104 Abs. 2) noch nicht nachbemessen sind, gelten als endgültig.
 (______________________
-Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 530/2004
-Anm. 2: gemäß BGBl. II Nr. 531/2004 für 2005: 596,90 €
-Anm. 3: für 2005: 1 995,57 €
-Anm. 4: für 2005: 1 121,64 €)
+Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 447/2005, BGBl. II Nr. 431/2006, BGBl. II Nr. 360/2007 und BGBl. II Nr. 10/2009
+Anm. 2: gemäß BGBl. II Nr. 446/2005 für 2006: 614,81 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 629,57 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 644,05 €
+gemäß BGBl. II Nr. 346/2008 für 2009: 660,15 €
+Anm. 3: für 2006: 1 155,29 €
+für 2007: 1 183,02 €
+für 2008: 1 210,23 €
+für 2009: 1 240,49 €
+Anm. 4: für 2006: 614,81 €
+für 2007: 629,57 €
+für 2008: 644,05 €
+für 2009: 660,15 €)
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40071166","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 23a","id":"NOR40088286","since":"2006-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Beitragsgrundlage in besonderen Fällen**
 § 23a. Beitragsgrundlage für die nach § 4a Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 350 €, Beitragsgrundlage für die nach § 4a Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 4a Z 1 lit. b pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sind 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie.
+
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40071167","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+
+**Zurechnung von Beitragsgrundlagenteilen**
+§23b. (1) Werden Einkünfte auf Grund von betrieblichen Tätigkeiten nach §2 Abs.1 Z1 letzter Satz erzielt, so kann eine betriebsführende Person (§2 Abs.1 Z1) beantragen, dass der auf die Nebentätigkeit entfallende Beitragsgrundlagenteil nach Maßgabe des Abs.2 - für mindestens ein Beitragsjahr - der Beitragsgrundlage einer der in §23 Abs.6 genannten Personen zugerechnet wird. Der Antrag ist bis zum 31.März des dem Beitragsjahr folgenden Jahres zu stellen, ab dem die Zurechnung wirksam werden soll. Der Widerruf eines solchen Antrages ist bis zum 31.März des dem Beitragsjahr folgenden Jahres vorzunehmen, ab dem er wirksam werden soll. Führen mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr, so bedürfen sowohl der Antrag als auch der Widerruf der Zustimmung aller betriebsführenden Personen.
+(2) Die Zurechnung nach Abs.1 ist im Falle eines (einer) Versicherten
+- 1. nach §2 Abs.1 Z2 bis zum Höchstausmaß von zwei Dritteln
+- 2. nach §2 Abs.1 Z3 bis zum Höchstausmaß von 100%
+- 3. nach §2 Abs.1 Z4 bis zum Höchstausmaß von 50% des auf die Nebentätigkeit entfallenden Beitragsgrundlagenteiles zulässig. Die Zurechnung ist hinsichtlich jeder betrieblichen Tätigkeit nur auf jeweils eine Person bis zu deren jeweils maßgeblicher Höchstbeitragsgrundlage zulässig.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40061337","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -652,20 +677,22 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 14,85 €)
 (2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Pensionsversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig.
 
 ## § 33b
-<!-- {"label":"§ 33b","id":"NOR40006050","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 33b","id":"NOR40071170","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Fälligkeit und Einzahlung der Beiträge zur Krankenversicherung bei Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten**
-§ 33b. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Krankenversicherung Pflichtversicherter auch eine oder mehrere Erwerbstätigkeiten aus, die die Pflichtversicherung in der Krankenversicherung nach einem anderen Bundesgesetz begründen, und macht der Versicherte glaubhaft, daß die Summe aus den monatlichen Beitragsgrundlagen in der Krankenversicherung in den Pflichtversicherungen in der Krankenversicherung nach diesem und den anderen Bundesgesetzen die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung, wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, überschreiten wird, so ist die Beitragsgrundlage in der Krankenversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz und anderen Bundesgesetzen vorläufig in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt. Können die vorgenannten Voraussetzungen erst nach Ablauf des Beitragsjahres festgestellt werden, so ist eine vorläufige Festsetzung der Beitragsgrundlage so lange zulässig, als die Summe der monatlichen Beitragsgrundlagen für dieses Kalenderjahr noch nicht endgültig festgestellt werden kann. § 33c Abs. 2 ist anzuwenden.
-(2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Krankenversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig.
+§ 33b. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Krankenversicherung Pflichtversicherter auch eine oder mehrere Erwerbstätigkeiten aus, die die Pflichtversicherung in der Krankenversicherung nach einem anderen Bundesgesetz begründen, und macht der Versicherte glaubhaft, daß die Summe aus den monatlichen Beitragsgrundlagen in der Krankenversicherung (einschließlich der Sonderzahlungen) in den Pflichtversicherungen in der Krankenversicherung nach diesem und den anderen Bundesgesetzen die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung, wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, überschreiten wird, so ist die Beitragsgrundlage in der Krankenversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz und anderen Bundesgesetzen vorläufig in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt (vorläufige Differenzbeitragsgrundlage). Können die vorgenannten Voraussetzungen erst nach Ablauf des Beitragsjahres festgestellt werden, so ist eine vorläufige Festsetzung der Beitragsgrundlage so lange zulässig, als die Summe der monatlichen Beitragsgrundlagen für dieses Kalenderjahr noch nicht endgültig festgestellt werden kann. § 33c Abs. 2 ist anzuwenden.
+(2) Abs. 1 ist entsprechend anzuwenden, wenn eine nach diesem Bundesgesetz erwerbstätige pflichtversicherte Person auch eine Pension nach dem ASVG, GSVG oder diesem Bundesgesetz oder eine der in § 1 Abs. 1 Z 7, 12 und 14 lit. b B KUVG genannten Leistungen bezieht.
+(3) Sobald in den Fällen des Abs. 1 und 2 die Summe aus den Beitragsgrundlagen und Pensionen nach dem ASVG, GSVG und B KUVG und aus den endgültigen Beitragsgrundlagen nach diesem Bundesgesetz feststeht, ist eine endgültige Differenzbeitragsgrundlage in entsprechender Anwendung des Abs. 1 festzustellen.
+(4) Ergibt sich nach Feststellung der endgültigen Differenzbeitragsgrundlage nach Abs. 3, dass noch Beiträge zur Krankenversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig. Übersteigt die vorläufige Differenzbeitragsgrundlage die endgültige Differenzbeitragsgrundlage, so sind die auf diesen Differenzbetrag entfallenden Beitragsteile dem/der Versicherten zu vergüten.
 
 ## § 33c
-<!-- {"label":"§ 33c","id":"NOR40022587","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 33c","id":"NOR40071171","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
-§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 24b geleistet wurde, mit 7,4% zu erstatten.
+§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 24b geleistet wurde, mit 7,4% zu erstatten.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
 (3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Sozialversicherungsanstalt der Bauern den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
-(4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung nach diesem Bundesgesetz bzw. aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Sozialversicherungsanstalt der Bauern hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
+(4) Der dem/der Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen (einschließlich der Sonderzahlungen) nach diesem Bundesgesetz, dem ASVG, GSVG und B KUVG aufzuteilen. Die Sozialversicherungsanstalt der Bauern hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem ASVG, der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Versicherungsanstalt öffentlich Bediensteter.
 
 ## § 33d
 <!-- {"label":"§ 33d","id":"NOR40050045","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -676,7 +703,7 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 14,85 €)
 (3) Die Beiträge sind entsprechend ihrer zeitlichen Lagerung mit den Aufwertungsfaktoren (§ 108 Abs. 4 ASVG) zum Stichtag der zuerkannten Leistung aufzuwerten. Mit der Erstattung erlöschen alle Ansprüche und Berechtigungen, die auf der Beitragsentrichtung beruhen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40066239","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40071172","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Beitragszuschlag**
 § 34. (1) Wird die Anmeldung zur Pflichtversicherung nicht oder verspätet erstattet, kann der Versicherungsträger den gemäß § 16 meldepflichtigen Personen folgenden Beitragszuschlag vorschreiben:
@@ -685,6 +712,7 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 14,85 €)
 Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbesondere die wirtschaftlichen Verhältnisse des Beitragsschuldners und die Art des Meldeverstoßes zu berücksichtigen. Der Beitragszuschlag darf jedoch die Höhe der Verzugszinsen gemäß § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nicht unterschreiten.
 (2) Werden die Beiträge zur Pflichtversicherung nicht innerhalb von zwei Wochen nach der Fälligkeit eingezahlt, ist der rückständige Betrag einzumahnen. Die Mahnung wird durch Zustellung eines Mahnschreibens (Postauftrages) vollzogen, in dem der Beitragsschuldner unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, den Beitragsrückstand binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen. Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
 (3) Nach erfolgloser Mahnung gemäß Abs. 2 hat der Versicherungsträger einen Beitragszuschlag im Ausmaß von 5 v. H. des eingemahnten Beitrages vorzuschreiben. Der Beitragszuschlag kann bis zum Ausmaß des eingemahnten Beitrages erhöht werden.
+(3a) Der im Abs. 2 vorgesehene Zeitraum von zwei Wochen beginnt in Fällen, in denen die Beiträge vom Versicherungsträger nach § 39a Abs. 1 vorgeschrieben werden, erst mit Ablauf des zweiten Werktages nach Aufgabe der Beitragsvorschreibung zur Post; die Beitragsvorschreibung gilt als Zahlungsaufforderung.
 (4) Erfolgt die Bekanntgabe der Einnahmen nach § 20 Abs. 2 Z 2 nicht bis zu dem in dieser Bestimmung genannten Zeitpunkt, kann der Versicherungsträger einen Beitragszuschlag im Ausmaß von 5% des nachzuzahlenden Betrages vorschreiben.
 
 ## § 35
@@ -740,6 +768,14 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 113/1986)
 (3) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung) unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Konkursordnung und der Ausgleichsordnung.
 (4) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40071173","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+
+**Nachentrichtung verjährter Beiträge zur Pensionsversicherung**
+§ 39a. (1) Beiträge zur Pensionsversicherung, die nach § 39 bereits verjährt sind, können auf Antrag der versicherten Person von dieser nachentrichtet werden, von Pflichtversicherten nach § 2 Abs. 1 Z 1 jedoch nur soweit nicht Beiträge im Sinne des § 33 rückständig sind. Der Antrag ist bis längstens zum Stichtag (§ 104 Abs. 2) beim Versicherungsträger zu stellen, der das Vorliegen der Zeiten der Pflichtversicherung festzustellen und die nachzuentrichtenden Beiträge vorzuschreiben hat. BeitragsschuldnerIn ist die versicherte Person.
+(2) Die nach Abs. 2 vorzuschreibenden Beiträge sind mit dem Produkt der Aufwertungszahlen nach dem APG für den Zeitraum ab der ursprünglichen Fälligkeit bis zur Vorschreibung zu vervielfachen.
+(3) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind ausgeschlossen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40006058","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
@@ -906,13 +942,13 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 55. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40050047","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 56","id":"NOR40071174","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 56. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
 - 1. unselbständigen Erwerbstätigkeit das aus dieser Tätigkeit gebührende Entgelt;
 - 2. selbständigen Erwerbstätigkeit der auf den Kalendermonat entfallende Teil der nachgewiesenen Einkünfte aus dieser Tätigkeit. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
-Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten Bezüge sowie Bezüge nach § 10 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, sind dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gleichzuhalten.
+Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, in der am 31. Dezember 2005 geltenden Fassung genannten Bezüge sowie Bezüge nach § 10 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, sind dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gleichzuhalten.
 (2) Bei der Anwendung des § 123 Abs. 5 bis 7 ist ein im Anschluss an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
 
 ## § 57
@@ -1186,7 +1222,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40062077","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 80","id":"NOR40071629","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
@@ -1260,7 +1296,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40037370","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 85","id":"NOR40037371","since":"2006-01-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 **Ärztliche Hilfe**
 § 85. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 88 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen des Versicherungsträgers und in Vertragseinrichtungen (§ 80) gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. Im Rahmen der Krankenbehandlung (§ 83 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1312,7 +1348,7 @@ gemäß BGBl. II Nr. 359/2007 für 2008: 4,80 €)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40022604","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 88","id":"NOR40071633","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **Zuschüsse zu den Kosten der Krankenbehandlung**
 § 88. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner, die eigenen Einrichtungen oder Vertragseinrichtungen der Bauernkrankenversicherung zur Erbringung der Leistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm ein Kostenzuschuß (§ 80) zu einer anderweitigen Krankenbehandlung in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. Um eine bundesweit einheitliche Bemessung von Kostenzuschüssen bei ärztlicher Hilfe und Zahnbehandlung bei Inanspruchnahme freiberuflich tätiger Wahlärzte bzw. Dentisten zu gewährleisten, können in der Satzung Tarife für Einzelleistungen festgesetzt werden. In diesen Fällen beträgt der Kostenzuschuß 80% des jeweiligen Satzungstarifes. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen bestimmt, hat die Satzung Pauschbeträge für die Kostenzuschüsse festzusetzen.
@@ -1381,7 +1417,7 @@ gemäß BGBl. II Nr. 359/2007 für 2008: 4,80 €)
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 89 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40022607","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 95","id":"NOR40071634","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 95. (1) Als Leistungen der Zahnbehandlung sind chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen zu gewähren.
@@ -1405,7 +1441,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 96a
-<!-- {"label":"§ 96a","id":"NOR40061206","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 96a","id":"NOR40071635","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 96a. (1) Der Versicherungsträger als Krankenversicherungsträger gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 83 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -1443,7 +1479,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (8) Betriebshilfe oder Wochengeld (§ 98) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40061207","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 98","id":"NOR40071636","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 98. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird.
@@ -1466,7 +1502,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 § 99b. Der Ausgleichsfonds für Familienbeihilfen leistet der Sozialversicherungsanstalt der Bauern einen Beitrag in der Höhe von 70% der Aufwendungen für die Leistungen nach § 98.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40061208","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 100","id":"NOR40071637","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1538,7 +1574,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 § 105. Unter Versicherungszeiten sind die in den §§ 106 und 108 angeführten Beitragszeiten und die in den §§ 107, 107a, 107b und 108 angeführten Ersatzzeiten zu verstehen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40071175","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 106","id":"NOR40071176","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Beitragszeiten**
 § 106. (1) Als Beitragszeiten sind anzusehen:
@@ -1553,7 +1589,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (4) Witwen (Witwer), die den Betrieb des versicherten Ehegatten (der versicherten Ehegattin) während der Dauer des Verlassenschaftsverfahrens fortführen, können für die Zeit dieser Fortführung wirksame Beiträge zur Pflichtversicherung entrichten, sofern nicht schon auf Grund dieser Fortführung Pflichtversicherung bestanden hat. Für die Bemessung dieser Beiträge, die innerhalb von zwei Jahren nach dem Ende des Verlassenschaftsverfahrens einzuzahlen sind, ist § 23 entsprechend anzuwenden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40060110","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 107","id":"NOR40071177","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Ersatzzeiten vor dem 1. Jänner 2005**
 § 107. (1) Als Ersatzzeiten vor dem 1. Jänner 2005 gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
@@ -1583,7 +1619,7 @@ Die Zeiten gemäß Abs. 1 Z. 2 gelten als Ersatzzeiten, sofern ihnen eine Beitra
 - b) daß sie als Volksdeutsche im Sinne der lit. a anzusehen sind, ferner daß ihnen die Einreise nach Österreich bis zum 11. Juli 1953 bewilligt wurde und daß sie nachweislich ohne ihr Verschulden nicht in das Gebiet der Republik Österreich einreisen konnten;
 - c) daß sie als österreichische Staatsangehörige bis zum 11. Juli 1953 nachweislich ohne ihr Verschulden ihren Wohnsitz nicht in das Gebiet der Republik Österreich verlegen konnten;
 - d) daß sie als österreichische Staatsangehörige oder als Volksdeutsche im Sinne der lit. a nach dem 11. Juli 1953 aus der Kriegsgefangenschaft oder Zivilinternierung in die Republik Österreich entlassen wurden.
-(7) Als Ersatzzeiten vor dem 1. Jänner 2005 gelten ferner die Zeiten, in denen nach Vollendung des 15. Lebensjahres eine inländische öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete mittlere Schule mit mindestens zweijährigem Bildungsgang, eine höhere Schule (das Lycée Francais in Wien), Akademie oder verwandte Lehranstalt oder eine inländische Hochschule bzw. Kunstakademie oder Kunsthochschule in dem für die betreffende Schul(Studien)art vorgeschriebenen normalen Ausbildungs(Studien)gang besucht wurde, oder eine Ausbildung am Lehrinstitut für Dentisten in Wien oder nach dem Hochschulstudium eine vorgeschriebene Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf erfolgt ist; hiebei werden höchstens ein Jahr des Besuches des Lehrinstitutes für Dentisten in Wien, höchstens zwei Jahre des Besuches einer mittleren Schule, höchstens drei Jahre des Besuches einer höheren Schule (des Lycée Francais in Wien), Akademie oder verwandten Lehranstalt, höchstens zwölf Semester des Besuches einer Hochschule, einer Kunstakademie oder Kunsthochschule und höchstens sechs Jahre der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf berücksichtigt, und zwar jedes volle Schuljahr, angefangen von demjenigen, das im Kalenderjahr der Vollendung des 15. Lebensjahres begonnen hat, mit zwölf Monaten, jedes Studiensemester mit sechs Monaten und die Ausbildungszeit, zurückgerechnet vom letzten Ausbildungsmonat. Für die Zeit vor dem 16. Oktober 1918 ist dem Besuch einer inländischen Schule der Besuch einer gleichartigen, im Gebiet der ehemaligen österreichisch-ungarischen Monarchie gelegenen Schule gleichzuhalten.
+(7) Als Ersatzzeiten vor dem 1. Jänner 2005 gelten ferner die Zeiten, in denen nach Vollendung des 15. Lebensjahres eine inländische öffentliche mittlere Schule oder eine mittlere Schule mit vergleichbarem Bildungsangebot, eine höhere Schule (das Lycée Francais in Wien), Akademie oder verwandte Lehranstalt oder eine inländische Hochschule bzw. Kunstakademie oder Kunsthochschule in dem für die betreffende Schul(Studien)art vorgeschriebenen normalen Ausbildungs(Studien)gang besucht wurde, oder eine Ausbildung am Lehrinstitut für Dentisten in Wien oder nach dem Hochschulstudium eine vorgeschriebene Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf erfolgt ist; hiebei werden höchstens ein Jahr des Besuches des Lehrinstitutes für Dentisten in Wien, höchstens zwei Jahre des Besuches einer mittleren Schule, höchstens drei Jahre des Besuches einer höheren Schule (des Lycée Francais in Wien), Akademie oder verwandten Lehranstalt, höchstens zwölf Semester des Besuches einer Hochschule, einer Kunstakademie oder Kunsthochschule und höchstens sechs Jahre der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf berücksichtigt, und zwar jedes volle Schuljahr, angefangen von demjenigen, das im Kalenderjahr der Vollendung des 15. Lebensjahres begonnen hat, mit zwölf Monaten, jedes Studiensemester mit sechs Monaten und die Ausbildungszeit, zurückgerechnet vom letzten Ausbildungsmonat. Für die Zeit vor dem 16. Oktober 1918 ist dem Besuch einer inländischen Schule der Besuch einer gleichartigen, im Gebiet der ehemaligen österreichisch-ungarischen Monarchie gelegenen Schule gleichzuhalten.
 (8) Die in Abs. 7 angeführten Zeiten sind nicht zu berücksichtigen:
 - 1. für die Anspruchsvoraussetzungen und für die Bemessung der Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit;
 - 2. für die Bemessung der Leistungen aus dem Versicherungsfall des Todes.
@@ -1660,7 +1696,7 @@ und die nicht schon auf Grund anderer Bestimmungen als Versicherungszeiten erwor
 § 108b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 108a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40071179","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 109","id":"NOR40071180","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Unwirksame Beiträge**
 § 109. (1) Beiträge zur Pflichtversicherung, die nach dem Stichtag (§ 104 Abs. 2) für einen anderen Vorschreibezeitraum als den letzten dem Stichtag unmittelbar vorangehenden und für den Vorschreibezeitraum, in den der Stichtag fällt, geleistet werden, sind für die Leistung aus dem eingetretenen Versicherungsfall unwirksam. Beiträge zur freiwilligen Versicherung, die nach dem Stichtag (§ 104 Abs. 2) für einen anderen Kalendermonat als den letzten dem Stichtag unmittelbar vorangehenden Kalendermonat geleistet werden, sind für die Leistung aus dem eingetretenen Versicherungsfall unwirksam.
@@ -1819,7 +1855,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40071181","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 118b","id":"NOR40071182","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 § 118b. (1) Überschreitet in einem Kalenderjahr
@@ -1907,7 +1943,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40060117","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 123","id":"NOR40071183","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Erwerbsunfähigkeitspension**
 § 123. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -1921,7 +1957,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 - 3. er während des Anspruches auf Pension mindestens 36 Beitragsmonate der Pflichtversicherung durch eine selbständige Erwerbstätigkeit erworben hat und
 - 4. er zu dieser Erwerbstätigkeit durch die Rehabilitation in der Unfallversicherung oder in der Pensionsversicherung nach diesem Bundesgesetz befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 Z. 2 entsprechend.
-(4) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 150 Abs. 3 angestrebte Ziel erreicht, fällt die Erwerbsunfähigkeitspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und die jeweils geltende Höchstbeitragsgrundlage (§ 23 Abs. 9) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Versicherungsträger erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 132/2005)
 (5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 56), das den Betrag gemäß § 5 Abs. 2 Z 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 130 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
 (6) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 130 ermittelten Pension ohne den besonderen Steigerungsbetrag (§ 132) und dem Erwerbseinkommen.
@@ -1938,18 +1974,31 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 934,93€
-Anm. 2: für 2005: 1 402,44 €
-Anm. 3: für 2005: 1 869,85 €)
+Anm. 1: gemäß BGBl. II Nr. 446/2005 für 2006: 958,30 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 973,63 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 990,18 €
+gemäß BGBl. II Nr. 7/2009 für 2009: 1 021,87 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 1 037,20 €
+Anm. 2: für 2006: 1 437,50 €
+für 2007: 1 460,50 €
+für 2008: 1 485,33 €
+für 2009: 1 532,86 €
+für 2010: 1 555,85 €
+Anm. 3: für 2006: 1 916,60 €
+für 2007: 1 947,27 €
+für 2008: 1 980,37 €
+für 2009: 2 043,74 €
+für 2010: 2 074,40 €)
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40050067","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 124","id":"NOR40071184","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Begriff der Erwerbsunfähigkeit**
-§ 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
+§124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
 (2) Als erwerbsunfähig gilt auch der (die) Versicherte, der (die) das 57. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer selbständigen Erwerbstätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei ist die Möglichkeit einer zumutbaren Änderung der sachlichen und personellen Ausstattung seines (ihres) Betriebes zu berücksichtigen.
-(3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 150 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
-(4) Als erwerbsunfähig gilt der (die) Versicherte auch dann, wenn er (sie) bereits vor der erstmaligen Aufnahme einer die Pflichtversicherung begründenden Erwerbstätigkeit infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande war, einem regelmäßigen Erwerb nachzugehen (Abs. 1), dennoch aber mindestens 120 Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz erworben hat.
+(2a) Auf das Erfordernis der Ausübung einer selbständigen Erwerbstätigkeit nach Abs.2 erster Satz ist eine gleichartige unselbständige Erwerbstätigkeit in den letzten 180 Kalendermonaten vor dem Stichtag im Ausmaß von höchstens 60 Kalendermonaten anzurechnen.
+(3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im §150 Abs.3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
+(4) Als erwerbsunfähig gilt der (die) Versicherte auch dann, wenn er (sie) bereits vor der erstmaligen Aufnahme einer die Pflichtversicherung begründenden Erwerbstätigkeit infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande war, einem regelmäßigen Erwerb nachzugehen (Abs.1), dennoch aber mindestens 120 Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz erworben hat.
 
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40066241","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -2062,7 +2111,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40061211","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 136","id":"NOR40080821","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 136. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2188,7 +2237,7 @@ für 2007: 172,19 €
 für 2008: 176,15 €)
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40061213","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 141","id":"NOR40071641","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Richtsätze**
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -2748,7 +2797,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40061355","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 152","id":"NOR40071644","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Medizinische Maßnahmen**
 § 152. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2829,7 +2878,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 160. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40061217","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
+<!-- {"label":"§ 161","id":"NOR40071646","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -3073,7 +3122,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 180. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40037372","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 181","id":"NOR40071648","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 **ABSCHNITT IV**
 **Beziehungen zu den Vertragspartnern**
@@ -4526,7 +4575,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 26 Abs. 1a in der Fassung der Z 3 tritt rückwirkend mit Ablauf des 31. März 2003 außer Kraft.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40060122","since":"2004-07-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 287","id":"NOR40071188","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Schlussbestimmungen zu Art. 75 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 287. (1) Es treten in Kraft:
@@ -4661,7 +4710,7 @@ dabei gilt § 110 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherun
 - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 107 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 116 Abs. 1 Z 3 GSVG).
 § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch
 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2007 erfüllt sind. Ab 1. Jänner 2008 ist § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
-(13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – in einem der in Abs. 12 vorletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+(13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
 (13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mehr als die Hälfte der Beitragsmonate auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat.
 (Anm.: Abs. 13b aufgehoben durch BGBl. I Nr. 142/2004)
 (14) § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,78 Steigerungspunkten ersetzt wird durch
@@ -4848,7 +4897,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (5) Bis zum In-Kraft-Treten der Verordnung nach § 148j Abs. 3 ist die Verordnung BGBl. II Nr. 245/1999 weiterhin anzuwenden.
 
 ## § 300
-<!-- {"label":"§ 300","id":"NOR40071649","since":"2005-12-29","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 300","id":"NOR40071190","since":"2005-11-19","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 155/2005**
 § 300. Die §§ 80 Abs. 2, 88 Abs. 1, 95 Abs. 2 und 4 sowie 181 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
