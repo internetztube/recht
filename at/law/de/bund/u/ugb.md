@@ -1856,7 +1856,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (4) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 268
-<!-- {"label":"§ 268","id":"NOR12038656","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 268","id":"NOR40065492","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **VIERTER ABSCHNITT**
 **Vorschriften über die Prüfung, Offenlegung,**
@@ -1864,7 +1864,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 **ERSTER TITEL**
 **Abschlußprüfung**
 **Pflicht zur Abschlußprüfung**
-§ 268. (1) Der Jahresabschluß und der Lagebericht von Kapitalgesellschaften sind durch einen Abschlußprüfer zu prüfen. Dies gilt nicht für kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1), sofern diese nicht auf Grund gesetzlicher Vorschriften einen Aufsichtsrat haben müssen. Hat die erforderliche Prüfung nicht stattgefunden, so kann der Jahresabschluß nicht festgestellt werden.
+§ 268. (1) Der Jahresabschluß und der Lagebericht von Kapitalgesellschaften sind durch einen Abschlußprüfer zu prüfen. Dies gilt nicht für kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1), sofern diese nicht auf Grund gesetzlicher Vorschriften einen Aufsichtsrat haben müssen. Hat die erforderliche Prüfung nicht stattgefunden, so kann der Jahresabschluß nicht festgestellt werden. Umstände, die in einem Verfahren nach § 270 Abs. 3 HGB geltend gemacht werden können, hindern die Gültigkeit der Prüfung nur, wenn ein solches Verfahren zur Bestellung eines anderen Abschlussprüfers geführt hat.
 (2) Der Konzernabschluß und der Konzernlagebericht von Gesellschaften sind durch einen Abschlußprüfer zu prüfen, bevor sie dem Aufsichtsrat der Muttergesellschaft vorgelegt werden.
 (3) Werden der Jahresabschluß, der Konzernabschluß, der Lagebericht oder der Konzernlagebericht nach Vorlage des Prüfungsberichts geändert, so ist die Änderung dem Abschlußprüfer bekanntzugeben, der sie mit ihren Auswirkungen zu prüfen hat. Über das Ergebnis der Prüfung ist zu berichten; der Bestätigungsvermerk ist gemäß § 274 entsprechend zu ergänzen, erforderlichenfalls einzuschränken oder zu versagen.
 
@@ -1876,7 +1876,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (2) Der Abschlußprüfer des Konzernabschlusses hat auch die im Konzernabschluß zusammengefaßten Jahresabschlüsse daraufhin zu prüfen, ob sie den Grundsätzen ordnungsmäßiger Buchführung entsprechen und ob die für die Übernahme in den Konzernabschluß maßgeblichen Vorschriften beachtet worden sind. Dies gilt nicht für die Jahresabschlüsse, die auf Grund gesetzlicher Vorschriften nach diesem Abschnitt oder die ohne gesetzliche Verpflichtung nach den Grundsätzen dieses Abschnitts geprüft worden sind. Dies ist entsprechend auf die Jahresabschlüsse von den in den Konzernabschluß einbezogenen Tochterunternehmen mit Sitz im Ausland anzuwenden, wenn der Jahresabschluß in einer den Anforderungen dieses Abschnitts entsprechenden Weise geprüft worden ist und der Abschlußprüfer eine den Anforderungen des österreichischen Rechts gleichwertige Befähigung hat.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR12040494","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 270","id":"NOR40069951","since":"2006-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Bestellung und Abberufung des Abschlußprüfers**
 § 270. (1) Der Abschlußprüfer des Jahresabschlusses wird von den Gesellschaftern gewählt; den Abschlußprüfer des Konzernabschlusses wählen die Gesellschafter des Mutterunternehmens. Wenn ein Aufsichtsrat besteht, so hat dieser einen Vorschlag für die Wahl des Abschlußprüfers zu erstatten. Die Aufsichtsratsmitglieder sind zur Teilnahme an der Hauptversammlung (Generalversammlung), die über die Bestellung des Abschlußprüfers zu entscheiden hat, einzuladen. Der Abschlußprüfer soll jeweils vor Ablauf des Geschäftsjahrs gewählt werden, auf das sich seine Prüfungstätigkeit erstreckt. Der Aufsichtsrat hat unverzüglich nach der Wahl den Prüfungsauftrag zu erteilen. Falls kein Aufsichtsrat besteht, erteilt den Prüfungsauftrag der Vorstand. Der Prüfungsauftrag kann nur widerrufen werden, wenn gemäß Abs. 3 ein anderer Prüfer bestellt worden ist.
@@ -1888,28 +1888,26 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (7) Kündigt der Abschlußprüfer den Prüfungsauftrag gemäß Abs. 6, so ist ein Abschlußprüfer von den Gesellschaftern unverzüglich zu wählen. Der bisherige Abschlußprüfer hat seinen Bericht unverzüglich dem Vorstand und den Mitgliedern des Aufsichtsrats vorzulegen.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR40021025","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 271","id":"NOR40065494","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
-**Auswahl der Abschlußprüfer**
-§ 271. (1) Als Abschlußprüfer des Jahresabschlusses von Aktiengesellschaften und des Konzernabschlusses dürfen nur Beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften, für Gesellschaften mit beschränkter Haftung sowie für Konzernabschlüsse, in welche keine Aktiengesellschaften einbezogen sind, auch Beeidete Buchprüfer und Steuerberater oder Buchprüfungs- und Steuerberatungsgesellschaften gewählt oder bestellt werden.
-(2) Abschlußprüfer darf nicht sein, wer
-- 1. Anteile an der zu prüfenden Gesellschaft besitzt, die den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 70 000 Euro erreichen;
-- 2. gesetzlicher Vertreter oder Mitglied des Aufsichtsrats oder Arbeitnehmer der zu prüfenden Gesellschaft ist oder in den letzten drei Jahren vor seiner Bestellung war;
-- 3. gesetzlicher Vertreter oder Mitglied des Aufsichtsrats einer juristischen Person, Gesellschafter einer Personengesellschaft oder Inhaber eines Unternehmens ist, sofern die juristische Person, die Personengesellschaft oder das Einzelunternehmen mit der zu prüfenden Gesellschaft verbunden ist oder von dieser mindestens 20 von Hundert der Anteile besitzt;
-- 4. Arbeitnehmer eines Unternehmens ist, das mit der zu prüfenden Gesellschaft verbunden ist oder an dieser mindestens 20 von Hundert der Anteile besitzt, oder Arbeitnehmer einer natürlichen Person ist, die an der zu prüfenden Gesellschaft mindestens 20 von Hundert der Anteile besitzt;
-- 5. bei der Führung der Bücher oder der Aufstellung des zu prüfenden Jahresabschlusses der Gesellschaft über die Prüfungstätigkeit hinaus mitgewirkt hat;
-- 6. gesetzlicher Vertreter, Mitglied des Aufsichtsrats oder Gesellschafter einer juristischen oder natürlichen Person oder einer Personengesellschaft, Inhaber oder Arbeitnehmer eines Unternehmens ist, sofern die juristische oder natürliche Person, die Personengesellschaft oder einer ihrer Gesellschafter oder das Einzelunternehmen gemäß Z 5 nicht Abschlußprüfer der zu prüfenden Gesellschaft sein darf;
-- 7. bei der Prüfung eine Person beschäftigt, die gemäß den Z 1 bis 6 nicht Abschlußprüfer sein darf;
-- 8. in den letzten fünf Jahren jeweils mindestens 30 von Hundert der Gesamteinnahmen aus seiner beruflichen Tätigkeit aus der Prüfung und Beratung der zu prüfenden Gesellschaft und von Unternehmen, an denen die zu prüfende Gesellschaft mindestens 20 von Hundert der Anteile besitzt, bezogen hat und dies auch im laufenden Geschäftsjahr zu erwarten ist;
-- 9. die Gesellschaft schon in den dem zu prüfenden Geschäftsjahr vorhergehenden sechs Geschäftsjahren geprüft hat; dies gilt in den Fällen, in denen die Abschlussprüfung nicht von einer natürlichen Person als Abschlussprüfer durchgeführt wurde, auch für die Person, die den Bestätigungsvermerk unterfertigt hat.
-(3) Abschlußprüfer darf ferner nicht sein, wer seinen Beruf zusammen mit einer gemäß Abs. 2 ausgeschlossenen Person ausübt oder mit dieser gemeinsam die Voraussetzungen der Z 1 oder Z 8 des Abs. 2 erfüllt.
-(4) Eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft sowie Buchprüfungs- und Steuerberatungsgesellschaft darf nicht Abschlußprüfer sein, wenn
-- 1. sie Anteile an der zu prüfenden Gesellschaft besitzt, die den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 70 000 Euro erreichen, oder mit dieser verbunden ist oder wenn ein mit ihr verbundenes Unternehmen an der zu prüfenden Gesellschaft mindestens 10 vom Hundert der Anteile besitzt oder mit dieser verbunden ist;
-- 2. sie gemäß Abs. 2 Z 6 als Gesellschafter einer juristischen Person oder einer Personengesellschaft oder gemäß Abs. 2 Z 5, 7, 8 oder 9 nicht Abschlußprüfer sein darf;
-- 3. bei einer Wirtschaftsprüfungs- und Steuerberatungsgesellschaft sowie Buchprüfungs- und Steuerberatungsgesellschaft, die juristische Person ist, ein gesetzlicher Vertreter oder ein Gesellschafter, der mindestens 20 von Hundert der den Gesellschaftern zustehenden Stimmrechte besitzt, oder bei anderen Wirtschaftsprüfungsgesellschaften oder Steuerberatungsgesellschaften ein Gesellschafter, der gemäß Abs. 2 Z 1 bis 4 nicht Abschlußprüfer sein darf;
-- 4. einer ihrer gesetzlichen Vertreter oder einer ihrer Gesellschafter gemäß Abs. 2 Z 5 oder 6 nicht Abschlußprüfer sein darf oder
-- 5. eines ihrer Aufsichtsratsmitglieder gemäß Abs. 2 Z 2 oder 5 nicht Abschlußprüfer sein darf.
-(5) Die Abs. 2 bis 4 sind auf den Abschlußprüfer des Konzernabschlusses sinngemäß anzuwenden.
+**Auswahl der Abschlussprüfer und Ausschlussgründe**
+§ 271. (1) Abschlussprüfer können Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften sein. Abschlussprüfer von Jahresabschlüssen und Lageberichten von Gesellschaften mit beschränkter Haftung und von Konzernabschlüssen, in die keine Aktiengesellschaften einbezogen sind, können auch Buchprüfer und Buchprüfungsgesellschaften sein.
+(2) Als Abschlussprüfer ist ausgeschlossen, wer
+- 1. Anteile an der zu prüfenden Gesellschaft oder an einem Unternehmen besitzt, das mit dieser Gesellschaft verbunden ist oder an dieser mindestens 20 von Hundert der Anteile besitzt, oder wer auf Erwerb, Verwaltung und Veräußerung derartiger Anteile maßgeblichen Einfluss hat;
+- 2. gesetzlicher Vertreter oder Mitglied des Aufsichtsrats oder Arbeitnehmer der zu prüfenden Gesellschaft oder eines Unternehmens ist, das mit dieser Gesellschaft verbunden ist oder an dieser mindestens 20 von Hundert der Anteile besitzt;
+- 3. die in Z 2 genannten Tatbestände innerhalb von 24 Monaten vor dem Beginn des zu prüfenden Geschäftsjahres erfüllt hat;
+- 4. bei der zu prüfenden Gesellschaft oder für die zu prüfende Gesellschaft in dem zu prüfenden Geschäftsjahr oder bis zur Erteilung des Bestätigungsvermerks
+  - a) bei der Führung der Bücher oder der Aufstellung des zu prüfenden Jahresabschlusses über die Prüfungstätigkeit hinaus mitgewirkt hat,
+  - b) bei der internen Revision mitgewirkt hat,
+  - c) Managementaufgaben übernommen hat oder an der Entscheidung über die Auswahl der gesetzlichen Vertreter oder der im Bereich der Rechnungslegung leitenden Angestellten beteiligt war,
+  - d) Bewertungsleistungen oder versicherungsmathematische Dienstleistungen erbracht hat, die sich auf den zu prüfenden Jahresabschluss nicht nur unwesentlich auswirken;
+- 5. gesetzlicher Vertreter, Mitglied des Aufsichtsrats oder Gesellschafter einer juristischen oder natürlichen Person oder einer Personengesellschaft, Inhaber oder Arbeitnehmer eines Unternehmens ist, sofern die juristische oder natürliche Person, die Personengesellschaft oder einer ihrer Gesellschafter oder das Einzelunternehmen gemäß Z 4 nicht Abschlussprüfer der zu prüfenden Gesellschaft sein darf;
+- 6. bei der Prüfung eine Person beschäftigt, die gemäß den Z 1 bis 5 nicht Abschlussprüfer sein darf;
+- 7. in den letzten fünf Jahren jeweils mindestens 30 von Hundert der Gesamteinnahmen aus seiner beruflichen Tätigkeit aus der Prüfung und Beratung der zu prüfenden Gesellschaft oder von verbundenen Unternehmen oder von Unternehmen, an denen die zu prüfende Gesellschaft mindestens 20 von Hundert der Anteile besitzt, bezogen hat und dies auch im laufenden Geschäftsjahr zu erwarten ist.
+(3) Als Abschlussprüfer ist ferner ausgeschlossen, wer seinen Beruf zusammen mit einer gemäß Abs. 2 ausgeschlossenen Person ausübt oder mit dieser gemeinsam die Voraussetzung der Z 7 des Abs. 2 erfüllt.
+(4) Eine Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft ist ausgeschlossen, wenn sie selbst, einer ihrer gesetzlichen Vertreter, ein Gesellschafter, ein verbundenes Unternehmen oder eine von ihr bei der Prüfung beschäftigte Person nach Abs. 2 ausgeschlossen ist, oder einer ihrer Gesellschafter an einer ausgeschlossenen Gesellschaft beteiligt ist, oder jemand, der zumindest mittelbar an der Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft beteiligt ist, auch an einer ausgeschlossenen Gesellschaft mit mehr als fünf von Hundert zumindest mittelbar beteiligt ist.
+(5) Die Abs. 2 bis 4 sind auf den Konzernabschlussprüfer sinngemäß anzuwenden.
+(6) Weiß der Abschlussprüfer, dass er nach Abs. 1 bis 5 oder nach § 271a ausgeschlossen ist oder hätte er dies wissen müssen, so gebührt ihm für dennoch erbrachte Leistungen kein Entgelt.
 
 ## § 272
 <!-- {"label":"§ 272","id":"NOR12021992","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1946,7 +1944,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (6) Der Abschlussprüfer hat den Bestätigungsvermerk oder den Vermerk über seine Versagung unter Angabe von Ort und Tag zu unterzeichnen. Der Bestätigungsvermerk oder der Vermerk über seine Versagung ist auch in den Prüfungsbericht aufzunehmen.
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR40021026","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 275","id":"NOR40069954","since":"2006-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Verantwortlichkeit des Abschlußprüfers**
 § 275. (1) Der Abschlussprüfer, seine Gehilfen und die bei der Prüfung mitwirkenden gesetzlichen Vertreter einer Prüfungsgesellschaft sind zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die sie bei ihrer Tätigkeit erfahren haben. Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Gesellschaft und, wenn ein verbundenes Unternehmen geschädigt worden ist, auch diesem zum Ersatz des daraus entstehenden Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner.

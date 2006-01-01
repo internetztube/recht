@@ -298,19 +298,22 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 § 30. Der Aufsichtsrat besteht aus drei Mitgliedern. Es können auch mehr Mitglieder bestellt werden, soweit dies nicht einer Regelung der Mitgliederzahl im Gesellschaftsvertrag widerspricht.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12039465","since":"1998-07-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 30a","id":"NOR40065363","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
-§ 30a. (1) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Gesellschaften mit beschränkter Haftung und Aktiengesellschaften Aufsichtsratsmitglied ist. Weiters kann nicht Vorsitzender oder Stellvertreter des Vorsitzenden sein, wer eine solche Position bereits in fünf Gesellschaften mit beschränkter Haftung oder Aktiengesellschaften innehat.
-(2) Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder eines Kreditinstituts, das mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet; dies gilt sinngemäß für die Position des Vorsitzenden oder Stellvertreters. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als
-20 Aufsichtsratssitze innehat.
-(3) Sitze, die dieselbe Person in den Aufsichtsräten von Gesellschaften mit beschränkter Haftung und von Aktiengesellschaften innehat, sind zusammenzurechnen.
-(4) Ein Geschäftsführer einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten in Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind (§ 115).
-(5) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
+§ 30a. (1) Die Mitglieder des Aufsichtsrats müssen natürliche Personen sein.
+(2) Mitglied des Aufsichtsrats kann nicht sein, wer
+- 1. bereits in zehn Kapitalgesellschaften Aufsichtsratsmitglied ist, wobei die Tätigkeit als Vorsitzender doppelt auf diese Höchstzahl anzurechnen ist,
+- 2. gesetzlicher Vertreter eines Tochterunternehmens (§ 228 Abs. 3 HGB) der Gesellschaft ist oder
+- 3. gesetzlicher Vertreter einer anderen Kapitalgesellschaft ist, deren Aufsichtsrat ein Geschäftsführer der Gesellschaft angehört, es sei denn, eine der Gesellschaften ist mit der anderen konzernmäßig verbunden oder an ihr unternehmerisch beteiligt (§ 228 Abs. 1 HGB).
+(3) Auf die Höchstzahlen nach Abs. 2 Z 1 sind bis zu zehn Sitze in Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder eines mit der Gesellschaft konzernmäßig verbundenen oder an ihr unternehmerisch beteiligten Unternehmens (§ 228 Abs. 1 HGB) zu wahren, nicht anzurechnen.
+(4) Der Tätigkeit als Aufsichtsratsmitglied ist die Tätigkeit als Verwaltungsratsmitglied (§§ 38 ff SEG) gleichzuhalten.
+(5) Hat eine Person bereits so viele oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR12039466","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 30b","id":"NOR40065364","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 30b. (1) Die Aufsichtsratsmitglieder werden durch Gesellschafterbeschluß gewählt. Falls wenigstens drei Aufsichtsratsmitglieder von derselben Generalversammlung zu wählen sind, kann von einem Drittel des in der Generalversammlung vertretenen Stammkapitals verlangt werden, daß die Wahl für jedes zu bestellende Mitglied des Aufsichtsrats abgesondert erfolge. Ergibt sich vor der Wahl des letzten zu bestellenden Mitglieds, daß wenigstens der dritte Teil aller abgegebenen Stimmen bei allen vorangegangenen Wahlen zugunsten derselben Person, aber ohne Erfolg abgegeben worden ist, so muß diese Person ohne weitere Abstimmung als für die letzte Stelle gewählt erklärt werden. Diese Vorschrift findet auf Wahlen von Mitgliedern des Aufsichtsrats solange keine Anwendung, als sich im Aufsichtsrat ein Mitglied befindet, welches auf die vorbezeichnete Art durch die Minderheit gewählt wurde.
+(1a) Vor der Wahl haben die vorgeschlagenen Personen den Gesellschaftern ihre fachliche Qualifikation, ihre beruflichen oder vergleichbare Funktionen sowie alle Umstände darzulegen, die die Besorgnis einer Befangenheit begründen könnten.
 (2) Kein Aufsichtsratsmitglied kann für längere Zeit als bis zum Gesellschafterbeschluß gewählt werden, der über die Entlastung für das vierte Geschäftsjahr nach der Wahl beschließt; hiebei wird das Geschäftsjahr, in dem das Aufsichtsratsmitglied gewählt wurde, nicht mitgerechnet.
 (3) Die Bestellung zum Aufsichtsratsmitglied kann vor Ablauf der Funktionsperiode durch Gesellschafterbeschluß widerrufen werden. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel der abgegebenen Stimmen umfaßt. Der Gesellschaftsvertrag kann diese Mehrheit durch eine andere ersetzen und noch andere Erfordernisse aufstellen.
 (4) Die Bestellung des ersten Aufsichtsrats bei Errichtung der Gesellschaft gilt bis zum Gesellschafterbeschluß, der nach Ablauf eines Jahres seit der Eintragung der Gesellschaft in das Firmenbuch zur Beschlußfassung über die Entlastung stattfindet. Sie kann vorher durch Gesellschafterbeschluß mit einfacher Stimmenmehrheit widerrufen werden.
@@ -332,9 +335,9 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (3) Das Gericht hat die von ihm bestellten Mitglieder abzuberufen, wenn die Voraussetzungen weggefallen sind.
 
 ## § 30e
-<!-- {"label":"§ 30e","id":"NOR12023022","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30e","id":"NOR40065365","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
-§ 30e. (1) Die Aufsichtsratsmitglieder können nicht zugleich Geschäftsführer oder dauernd Vertreter von Geschäftsführern sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
+§ 30e. (1) Die Aufsichtsratsmitglieder können nicht zugleich Geschäftsführer oder dauernd Vertreter von Geschäftsführern der Gesellschaft oder ihrer Tochterunternehmen (228 Abs. 3 HGB) sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
 (2) Nur für einen im voraus begrenzten Zeitraum können durch Gesellschafterbeschluß einzelne Aufsichtsratsmitglieder zu Vertretern von behinderten Geschäftsführern bestellt werden. In dieser Zeit dürfen sie keine Tätigkeit als Aufsichtsratsmitglied ausüben. Das Wettbewerbsverbot für Geschäftsführer gilt für sie nicht.
 
 ## § 30f
@@ -344,18 +347,19 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (2) § 26 Abs. 2 gilt sinngemäß.
 
 ## § 30g
-<!-- {"label":"§ 30g","id":"NOR12039468","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 30g","id":"NOR40065366","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 30g. (1) Aus der Mitte des Aufsichtsrats sind ein Vorsitzender und mindestens ein Stellvertreter zu bestellen. Die Geschäftsführer haben zum Firmenbuch anzumelden, wer gewählt ist.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
-(3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht.
-(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Besteht der Aufsichtsrat aus mehr als fünf Mitgliedern, so ist zur Prüfung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts jedenfalls ein Ausschuß zu bestellen. Die gemäß § 110 Abs. 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und den Geschäftsführern betreffen.
-(5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen. Der Gesellschaftsvertrag kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben.
+(3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Aufsichtsrats und seiner Ausschüsse.
+(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 110 Abs. 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und den Geschäftsführern betreffen.
+(4a) In Gesellschaften, deren Aufsichtsrat aus mehr als fünf Mitgliedern besteht, ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts ein Prüfungsausschuss zu bestellen. Der Prüfungsausschuss hat auch einen allfälligen Konzernabschluss zu prüfen sowie einen Vorschlag für die Auswahl des Abschlussprüfers zu erstatten und darüber dem Aufsichtsrat zu berichten. Vorsitzender des Prüfungsausschusses darf nicht sein, wer in den letzten drei Jahren Geschäftsführer oder leitender Angestellter oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat.
+(5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen. Der Gesellschaftsvertrag kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben. Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Aufsichtsratsmitglieder ist zulässig, wenn der Gesellschaftsvertrag oder der Aufsichtsrat dies vorsieht.
 
 ## § 30h
-<!-- {"label":"§ 30h","id":"NOR12039469","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 30h","id":"NOR40065367","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
-§ 30h. (1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat angehören noch Geschäftsführer sind, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Prüfung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts beschäftigen, ist jedenfalls der Abschlußprüfer zuzuziehen.
+§ 30h. (1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat angehören noch Geschäftsführer sind, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Prüfung des Jahresabschlusses (Konzernabschlusses), des Vorschlags für die Gewinnverteilung und des Lageberichts beschäftigen, ist jedenfalls der Abschlussprüfer (Konzernabschlussprüfer) zuzuziehen.
 (2) Aufsichtsratsmitglieder, die dem Ausschuß nicht angehören, können an den Ausschußsitzungen teilnehmen, wenn der Gesellschaftsvertrag oder der Vorsitzende des Aufsichtsrats nichts anderes bestimmt.
 (3) Der Gesellschaftsvertrag kann zulassen, daß an den Sitzungen des Aufsichtsrats und seiner Ausschüsse Personen, die dem Aufsichtsrat nicht angehören, an Stelle von Aufsichtsratsmitgliedern teilnehmen können, wenn sie von diesen hiezu schriftlich ermächtigt sind. Sie können auch schriftliche Stimmabgaben der Aufsichtsratsmitglieder überreichen.
 
@@ -367,7 +371,7 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR12039471","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 30j","id":"NOR40065368","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 30j. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
 (2) Der Aufsichtsrat kann von den Geschäftsführern jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnen die Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
@@ -382,14 +386,15 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 - 6. die Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehört;
 - 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
 - 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
-- 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an Geschäftsführer und leitende Angestellte im Sinne des § 80 Abs. 1 des Aktiengesetzes 1965.
+- 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an Geschäftsführer und leitende Angestellte im Sinne des § 80 Abs. 1 des Aktiengesetzes 1965;
+- 10. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 HGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat.
 Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften hat er Betragsgrenzen festzusetzen. Der Gesellschaftsvertrag oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
 (6) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Der Gesellschaftsvertrag kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 30k
-<!-- {"label":"§ 30k","id":"NOR12023028","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30k","id":"NOR40065369","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
-§ 30k. (1) Der Aufsichtsrat hat den Jahresabschluß, den Vorschlag für die Gewinnverteilung und den Lagebericht zu prüfen und der Generalversammlung darüber zu berichten.
+§ 30k. (1) Der Aufsichtsrat hat den Jahresabschluss, einen allfälligen Konzernabschluss, den Vorschlag für die Gewinnverteilung sowie den Lagebericht und den allfälligen Konzernlagebericht zu prüfen und der Generalversammlung darüber zu berichten.
 (2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Geschäftsbericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
 
 ## § 30l

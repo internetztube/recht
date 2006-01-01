@@ -664,10 +664,10 @@ Beteiligung am Gewinn gewährt werden, die in einem Anteil am Jahresüberschuß 
 (1) Der Aufsichtsrat hat dafür zu sorgen, daß die Gesamtbezüge der Vorstandsmitglieder (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art) in einem angemessenen Verhältnis zu den Aufgaben des einzelnen Vorstandsmitglieds und zur Lage der Gesellschaft stehen. Dies gilt sinngemäß für Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art. (2) Wird über das Vermögen der Gesellschaft der Konkurs eröffnet und kündigt der Masseverwalter den Anstellungsvertrag eines Vorstandsmitglieds, so kann dieses Ersatz für den ihm durch die Aufhebung des Dienstverhältnisses entstehenden Schaden nur für zwei Jahre seit dem Ablauf des Dienstverhältnisses verlangen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12027325","since":"1966-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR40065352","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 79. Wettbewerbsverbot
-(1) Die Vorstandsmitglieder dürfen ohne Einwilligung des Aufsichtsrats weder ein Handelsgewerbe betreiben noch im Geschäftszweig der Gesellschaft für eigene oder fremde Rechnung Geschäfte machen. Sie dürfen sich auch nicht an einer anderen Handelsgesellschaft als persönlich haftende Gesellschafter beteiligen.
+(1) Die Vorstandsmitglieder dürfen ohne Einwilligung des Aufsichtsrats weder ein Unternehmen betreiben, noch Aufsichtsratsmandate in Unternehmen annehmen, die mit der Gesellschaft nicht konzernmäßig verbunden sind oder an denen die Gesellschaft nicht unternehmerisch beteiligt (§ 228 Abs. 1 HGB) ist, noch im Geschäftszweig der Gesellschaft für eigene oder fremde Rechnung Geschäfte machen. Sie dürfen sich auch nicht an einer anderen unternehmerisch tätigen Gesellschaft als persönlich haftende Gesellschafter beteiligen.
 (2) Verstößt ein Vorstandsmitglied gegen dieses Verbot, so kann die Gesellschaft Schadenersatz fordern, sie kann statt dessen von dem Mitglied verlangen, daß es die für eigene Rechnung gemachten Geschäfte als für Rechnung der Gesellschaft eingegangen gelten lasse und die aus Geschäften für fremde Rechnung bezogene Vergütung herausgebe oder seinen Anspruch auf die Vergütung abtrete.
 (3) Die Ansprüche der Gesellschaft verjähren in drei Monaten seit dem Zeitpunkt, in dem die übrigen Mitglieder des Vorstands und des Aufsichtsrats von der zum Schadenersatz verpflichtenden Handlung Kenntnis erlangen; sie verjähren ohne Rücksicht auf diese Kenntnis in fünf Jahren seit ihrer Entstehung.
 
@@ -725,30 +725,31 @@ Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist 
 Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertreter.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12040526","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 86","id":"NOR40065353","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **ZWEITER ABSCHNITT**
 **Aufsichtsrat**
 § 86. Zusammensetzung des Aufsichtsrats
-(1) Der Aufsichtsrat besteht aus drei Mitgliedern. Die Satzung
-kann eine höhere Zahl festsetzen. Die Höchstzahl der
-Aufsichtsratsmitglieder beträgt bei Gesellschaften mit einem
-Grundkapital
-bis zu ........... 350 000 Euro ... sieben,
-von mehr als ..... 350 000 Euro ... zwölf,
-von mehr als .... 3 500 000 Euro ... zwanzig.
-(2) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Aktiengesellschaften und Gesellschaften mit beschränkter Haftung Aufsichtsratsmitglied ist. Weiters kann nicht Vorsitzender oder Stellvertreter des Vorsitzenden sein, wer eine solche Position bereits in fünf Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung innehat. Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder eines Kreditinstituts, das mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet; dies gilt sinngemäß für die Position des Vorsitzenden oder Stellvertreters. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat. Sitze, die dieselbe Person in den Aufsichtsräten von Aktiengesellschaften und von Gesellschaften mit beschränkter Haftung innehat, sind zusammenzurechnen.
-(3) Ein Vorstandsmitglied einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten von Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind.
-(4) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
+(1) Der Aufsichtsrat besteht aus drei natürlichen Personen. Die Satzung kann eine höhere Zahl, höchstens jedoch 20, festsetzen.
+(2) Mitglied des Aufsichtsrats kann nicht sein, wer
+- 1. bereits in zehn Kapitalgesellschaften Aufsichtsratsmitglied ist, wobei die Tätigkeit als Vorsitzender doppelt auf diese Höchstzahl anzurechnen ist,
+- 2. gesetzlicher Vertreter eines Tochterunternehmens (§ 228 Abs. 3 HGB) der Gesellschaft ist oder
+- 3. gesetzlicher Vertreter einer anderen Kapitalgesellschaft ist, deren Aufsichtsrat ein Vorstandsmitglied der Gesellschaft angehört, es sei denn, eine der Gesellschaften ist mit der anderen konzernmäßig verbunden oder an ihr unternehmerisch beteiligt (§ 228 Abs. 1 HGB).
+(3) Auf die Höchstzahlen nach Abs. 2 Z 1 sind bis zu zehn Sitze in Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder eines mit der Gesellschaft konzernmäßig verbundenen oder an ihr unternehmerisch beteiligten Unternehmens (§ 228 Abs. 1 HGB) zu wahren, nicht anzurechnen.
+(4) Mitglied des Aufsichtsrats einer Gesellschaft, deren Aktien börsenotiert im Sinn des § 65 Abs. 1 Z 8 sind, kann nicht sein, wer bereits in acht börsenotierten Gesellschaften Aufsichtsratsmitglied ist, wobei die Tätigkeit als Vorsitzender doppelt auf diese Höchstzahl anzurechnen ist.
+(5) Der Tätigkeit als Aufsichtsratsmitglied ist die Tätigkeit als Verwaltungsratsmitglied (§§ 38 ff SEG) gleichzuhalten.
+(6) Hat eine Person bereits so viele oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12027332","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 87","id":"NOR40065354","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 87. Wahl und Abberufung
 (1) Die Aufsichtsratsmitglieder werden von der Hauptversammlung gewählt. Falls wenigstens drei Aufsichtsratsmitglieder von derselben Hauptversammlung zu wählen sind, kann von einem Drittel des in der Hauptversammlung vertretenen Grundkapitals verlangt werden, daß die Wahl für jedes zu bestellende Mitglied des Aufsichtsrats abgesondert erfolge. Ergibt sich vor der Wahl des letzten zu bestellenden Mitglieds, daß wenigstens der dritte Teil aller abgegebenen Stimmen bei allen vorangegangenen Wahlen zugunsten derselben Person, aber ohne Erfolg abgegeben worden ist, so muß diese Person ohne weitere Abstimmung als für die letzte Stelle erklärt werden. Diese Vorschrift findet auf Wahlen von Mitgliedern des Aufsichtsrats so lange keine Anwendung, als sich im Aufsichtsrat ein Mitglied befindet, welches auf die vorbezeichnete Art durch die Minderheit gewählt wurde.
+(1a) Vor der Wahl haben die vorgeschlagenen Personen der Hauptversammlung ihre fachliche Qualifikation, ihre beruflichen oder vergleichbare Funktionen sowie alle Umstände darzulegen, die die Besorgnis einer Befangenheit begründen könnten.
 (2) Kein Aufsichtsratsmitglied kann für längere Zeit als bis zur Beendigung der Hauptversammlung gewählt werden, die über die Entlastung für das vierte Geschäftsjahr nach der Wahl beschließt; hiebei wird das Geschäftsjahr, in dem das Aufsichtsratsmitglied gewählt wurde, nicht mitgerechnet.
 (3) Die Bestellung zum Aufsichtsratsmitglied kann vor Ablauf der Funktionsperiode von der Hauptversammlung widerrufen werden. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel der abgegebenen Stimmen umfaßt. Die Satzung kann diese Mehrheit durch eine andere ersetzen und noch andere Erfordernisse aufstellen.
 (4) Die Bestellung des ersten Aufsichtsrats gilt bis zur Beendigung der ersten Hauptversammlung, die nach Ablauf eines Jahres seit der Eintragung der Gesellschaft in das Firmenbuch zur Beschlußfassung über die Entlastung stattfindet. Sie kann vorher von der Hauptversammlung mit einfacher Stimmenmehrheit widerrufen werden.
+(5) Das Gericht hat auf Antrag einer Minderheit, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen, ein Aufsichtsratsmitglied abzuberufen, wenn hiefür ein wichtiger Grund vorliegt.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40052992","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
@@ -768,10 +769,10 @@ von mehr als .... 3 500 000 Euro ... zwanzig.
 (2) Das Gericht hat die von ihm bestellten Mitglieder abzuberufen, wenn die Voraussetzungen weggefallen sind.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12027335","since":"1966-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR40065355","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 90. Unvereinbarkeit der Zugehörigkeit zum Vorstand und zum Aufsichtsrat
-(1) Die Aufsichtsratsmitglieder können nicht zugleich Vorstandsmitglieder oder dauernd Vertreter von Vorstandsmitgliedern sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
+(1) Die Aufsichtsratsmitglieder können nicht zugleich Vorstandsmitglieder oder dauernd Vertreter von Vorstandsmitgliedern der Gesellschaft oder ihrer Tochterunternehmen (§ 228 Abs. 3 HGB) sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
 (2) Nur für einen im voraus begrenzten Zeitraum kann der Aufsichtsrat einzelne seiner Mitglieder zu Vertretern von behinderten Vorstandsmitgliedern bestellen. In dieser Zeit dürfen sie keine Tätigkeit als Aufsichtsratsmitglied ausüben. Das Wettbewerbsverbot des § 79 gilt für sie nicht.
 
 ## § 91
@@ -780,21 +781,22 @@ von mehr als .... 3 500 000 Euro ... zwanzig.
 § 91. Der Vorstand hat jeden Wechsel der Aufsichtsratsmitglieder unverzüglich zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40052993","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 92","id":"NOR40065356","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 92. Innere Ordnung des Aufsichtsrats
 (1) Der Aufsichtsrat hat nach näherer Bestimmung der Satzung aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen. Der Vorstand hat zum Firmenbuch anzumelden, wer gewählt ist.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Aufsichtsrats und seiner Ausschüsse.
-(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Besteht der Aufsichtsrat aus mehr als fünf Mitgliedern, so ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses jedenfalls ein Ausschuß zu bestellen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds sowie auf Einräumung von Optionen auf Aktien der Gesellschaft.
+(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds sowie auf Einräumung von Optionen auf Aktien der Gesellschaft.
+(4a) In Gesellschaften, deren Aufsichtsrat aus mehr als fünf Mitgliedern besteht oder deren Aktien börsenotiert im Sinn des § 65 Abs. 1 Z 8 sind, ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts ein Prüfungsausschuss zu bestellen. Der Prüfungsausschuss hat auch einen allfälligen Konzernabschluss zu prüfen sowie einen Vorschlag für die Auswahl des Abschlussprüfers zu erstatten und darüber dem Aufsichtsrat zu berichten. In börsenotierten Gesellschaften muss dem Prüfungsausschuss eine Person angehören, die über besondere Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren Vorstandsmitglied oder leitender Angestellter oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat.
 (5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen (§ 95 Abs. 7 Satz 2 zweiter Halbsatz). Die Satzung kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben. Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Aufsichtsratsmitglieder ist zulässig, wenn die Satzung oder der Aufsichtsrat dies vorsieht.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12039579","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 93","id":"NOR40065357","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 93. Teilnahme an Sitzungen des Aufsichtsrats und seiner
 Ausschüsse
-(1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat noch dem Vorstand angehören, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses beschäftigen, ist jedenfalls der Abschlußprüfer zuzuziehen.
+(1) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen Personen, die weder dem Aufsichtsrat noch dem Vorstand angehören, nicht teilnehmen. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses (Konzernabschlusses) beschäftigen, ist jedenfalls der Abschlussprüfer (Konzernabschlussprüfer) zuzuziehen.
 (2) Aufsichtsratsmitglieder, die dem Ausschuß nicht angehören, können an den Ausschußsitzungen teilnehmen, wenn die Satzung oder der Vorsitzende des Aufsichtsrats nichts anderes bestimmt.
 (3) Die Satzung kann zulassen, daß an den Sitzungen des Aufsichtsrats und seiner Ausschüsse Personen, die dem Aufsichtsrat nicht angehören, an Stelle von Aufsichtsratsmitgliedern teilnehmen können, wenn sie von diesen hiezu schriftlich ermächtigt sind. Sie können auch schriftliche Stimmabgaben der Aufsichtsratsmitglieder überreichen.
 (4) Abweichende gesetzliche Vorschriften bleiben unberührt.
@@ -808,7 +810,7 @@ Ausschüsse
 (3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40017666","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
+<!-- {"label":"§ 95","id":"NOR40065358","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 95. Aufgaben und Rechte des Aufsichtsrats
 (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
@@ -826,17 +828,19 @@ Ausschüsse
 - 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
 - 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an leitende Angestellte im Sinne des § 80 Abs. 1;
 - 10. die Einräumung von Optionen auf Aktien der Gesellschaft an Arbeitnehmer und leitende Angestellte der Gesellschaft oder eines mit ihr verbundenen Unternehmens sowie an Mitglieder des Vorstands und des Aufsichtsrats von verbundenen Unternehmen;
-- 11. die Erteilung der Prokura.
+- 11. die Erteilung der Prokura;
+- 12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 HGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat.
 Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsichtsrat Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften haben die Satzung oder der Aufsichtsrat eine Betragsgrenze festzusetzen. Die Satzung oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
 (6) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so hat der Vorstand, sollen sie Vorstandsmitgliedern der Gesellschaft oder eines verbundenen Unternehmens eingeräumt werden, so hat der Aufsichtsrat spätestens zwei Wochen vor Zustandekommen des Aufsichtsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 zu veröffentlichen.
 (7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12038694","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 96","id":"NOR40065359","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 § 96. Bericht an die Hauptversammlung
 (1) Der Aufsichtsrat hat den Jahresabschluß, den Vorschlag für die Gewinnverteilung und den Lagebericht zu prüfen und der Hauptversammlung darüber zu berichten.
 (2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+(3) Abs. 1 und 2 gelten sinngemäß auch für die Prüfung des Konzernabschlusses und des Konzernlageberichts.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12027342","since":"1966-01-01"} -->
@@ -1039,7 +1043,7 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 (2) Mitglieder des Vorstands und des Aufsichtsrats sowie Angestellte der Gesellschaft dürfen als Prüfer weder gewählt noch bestellt werden; gleiches gilt für Mitglieder des Vorstands oder des Aufsichtsrats sowie Angestellte einer anderen Gesellschaft, die von der zu prüfenden Gesellschaft abhängig ist oder sie beherrscht, sowie für Personen, auf deren Geschäftsführung eine dieser Gesellschaften maßgebenden Einfluß hat. Im übrigen gilt § 271 Abs. 2 HGB sinngemäß.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12027365","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 120","id":"NOR40070151","since":"2006-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Verantwortlichkeit der Prüfer**
 § 120. § 275 HGB über die Verantwortlichkeit der Abschlußprüfer gilt sinngemäß.
@@ -1079,14 +1083,14 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 Die Gesellschaft kann auf einen Anspruch, dessen Geltendmachung die Minderheit nach § 122 Abs. 1 verlangt hat, nur verzichten oder sich darüber vergleichen, wenn von den die Minderheit bildenden Aktionären so viele zustimmen, daß die Aktien der übrigen nicht mehr den zehnten Teil und im Fall des § 122 Abs. 1 Satz 3 den zwanzigsten Teil des Grundkapitals erreichen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12039583","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 125","id":"NOR40065360","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **FÜNFTER TEIL**
 **Rechnungslegung**
 **ERSTER ABSCHNITT**
 **Jahresabschluß. Gewinnverteilung. Lagebericht**
 **Feststellung des Jahresabschlusses**
-§ 125. (1) Der Aufsichtsrat hat sich innerhalb von zwei Monaten nach Vorlegung gegenüber dem Vorstand über den Jahresabschluß zu erklären.
+§ 125. (1) Der Aufsichtsrat hat innerhalb von zwei Monaten nach Vorlegung den Jahresabschluss und einen allfälligen Konzernabschluss zu prüfen und sich gegenüber dem Vorstand darüber zu erklären.
 (2) Billigt der Aufsichtsrat den Jahresabschluß, so ist dieser festgestellt, wenn sich nicht Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entscheiden.
 (3) Entscheiden sie sich für die Feststellung durch die Hauptversammlung oder billigt der Aufsichtsrat den Jahresabschluß nicht, so hat der Vorstand unverzüglich die Hauptversammlung zur Feststellung des Jahresabschlusses einzuberufen.
 (4) Die Hauptversammlung zur Feststellung des Jahresabschlusses hat in den ersten acht Monaten des Geschäftsjahres stattzufinden.
@@ -1105,11 +1109,12 @@ Die Änderungen des Jahresabschlusses, die hiedurch nötig werden, hat der Vorst
 (4) (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 371/1982.)
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR12037435","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 127","id":"NOR40065361","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **Aufstellen des Lageberichts**
 § 127. (1) Der Vorstand hat in den ersten fünf Monaten des Geschäftsjahrs für das vergangene Geschäftsjahr einen Lagebericht aufzustellen und diesen mit dem Jahresabschluß (§ 222 Abs. 1 HGB) und dem Vorschlag für die Gewinnverteilung (§ 126) dem Aufsichtsrat vorzulegen.
 (2) Der Vorstand hat den Lagebericht mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung zur Verhandlung über die Entlastung, die Gewinnverteilung und die Feststellung des Jahresabschlusses (§ 125 Abs. 3) vorzulegen. § 125 Abs. 5 über die Auflegung des Jahresabschlusses gilt sinngemäß.
+(3) Abs. 1 und 2 gelten für den Konzernlagebericht sinngemäß.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12038700","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
