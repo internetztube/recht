@@ -1377,12 +1377,13 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (2) Die Heilmittel umfassen
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen,
-soweit sie von Ärzten verschrieben und in Apotheken bzw. von Hausapotheken führenden Ärzten bezogen werden.
+soweit sie von Ärzten/Ärztinnen oder Zahnärzten/Zahnärztinnen (Dentisten/Dentistinnen) verschrieben und in Apotheken bzw. von Hausapotheken führenden Ärzten/Ärztinnen bezogen werden.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
-(_______________
-Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 4,45 €)
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 446/2005 für 2006: 4,60 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40061370","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -1412,7 +1413,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 § 94. (1) Pflichtleistungen sind
 - 1. Zahnbehandlung, und zwar chirurgische und konservierende Zahnbehandlung sowie Kieferregulierungen, soweit sie zur Verhütung von Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind;
 - 2. Zahnersatz, der notwendig ist, um eine Gesundheitsstörung oder eine wesentliche Störung der Berufsfähigkeit hintanzuhalten.
-(2) Zahnbehandlung und Zahnersatz sind durch niedergelassene Ärzte oder Gruppenpraxen, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Dentisten, in eigenen hiefür ausgestatteten Einrichtungen des Versicherungsträgers oder in Vertragseinrichtungen nach Maßgabe der Bestimmungen der Satzung zu gewähren. § 90 Abs. 2 gilt entsprechend.
+(2) Zahnbehandlung und Zahnersatz sind durch niedergelassene Zahnärzte/Zahnärztinnen, Gruppenpraxen oder Dentisten/Dentistinnen, in eigenen hiefür ausgestatteten Einrichtungen des Versicherungsträgers oder in Vertragseinrichtungen nach Maßgabe der Bestimmungen der Satzung zu gewähren. § 90 Abs. 2 gilt entsprechend.
 (3) Bei der Inanspruchnahme der Zahnbehandlung oder des Zahnersatzes als Sachleistung ist die Anspruchsberechtigung nachzuweisen.
 
 ## § 95
@@ -2774,9 +2775,10 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 
 **ABSCHNITT IV**
 **Beziehungen zu den Vertragspartnern**
-§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten, freiberuflich tätigen Heilmasseuren, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen bzw. freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
 - 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen dem Versicherungsträger und den freiberuflich tätigen Ärzten und Gruppenpraxen betreffen, insbesondere die jeweils abzuschließenden Gesamtverträge, zu beraten hat;
 - 2. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten und Gruppenpraxen durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
+- 2a. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Zahnärzten/Zahnärztinnen und Gruppenpraxen durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Zahnärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
 - 3. die gemäß § 342 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zu treffenden Vereinbarungen über die Vergütung der ärztlichen Tätigkeit nach Einzelleistungen nach einem bundeseinheitlichen Tarif zu erfolgen haben;
 - 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 88, 89 und 89a anzuwenden sind;
 - 5. die für jedes Land gemäß den §§ 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
