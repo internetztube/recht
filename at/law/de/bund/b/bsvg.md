@@ -4903,12 +4903,6 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (4) § 148i Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist nur auf Versicherungsfälle anzuwenden, in denen der Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe nach dem 30. Juni 2005 liegt.
 (5) Bis zum In-Kraft-Treten der Verordnung nach § 148j Abs. 3 ist die Verordnung BGBl. II Nr. 245/1999 weiterhin anzuwenden.
 
-## § 300
-<!-- {"label":"§ 300","id":"NOR40071190","since":"2005-11-19","amended_by":"BGBl. I Nr. 132/2005"} -->
-
-**Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 155/2005**
-§ 300. Die §§ 80 Abs. 2, 88 Abs. 1, 95 Abs. 2 und 4 sowie 181 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
-
 ## § 301
 <!-- {"label":"§ 301","id":"NOR40077449","since":"2006-01-01","amended_by":"BGBl. I Nr. 60/2006"} -->
 
