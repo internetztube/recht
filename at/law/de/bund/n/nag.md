@@ -936,6 +936,12 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 200Euro zu bes
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen.
 (3) Wer eine Aufnahmevereinbarung (§68) abschließt, ohne im Einzelfall die erforderliche Qualifikation des Forschers ausreichend festgestellt zu haben, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu vier Wochen, zu bestrafen.
 
+## § 78
+<!-- {"label":"§ 78","id":"NOR40068009","since":"2006-01-01"} -->
+
+**Amtsbeschwerde**
+§ 78. Der Bundesminister für Inneres ist berechtigt, gegen Entscheidungen der unabhängigen Verwaltungssenate über Verwaltungsübertretungen nach § 77 sowohl zugunsten als auch zum Nachteil des Betroffenen binnen sechs Wochen Beschwerde wegen Rechtswidrigkeit beim Verwaltungsgerichtshof zu erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die Behörde.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40068010","since":"2006-01-01"} -->
 
