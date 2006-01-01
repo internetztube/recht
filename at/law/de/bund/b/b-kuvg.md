@@ -78,7 +78,7 @@ solange sie ihren Wohnsitz im Inland haben;
 Krankenfürsorgeanstalt der Bediensteten der Stadt Wien,
 Krankenfürsorge der Beamten der Stadtgemeinde Baden,
 Krankenfürsorge für die Beamten der Landeshauptstadt Linz,
-Krankenfürsorge für oberösterreichische Gemeindebeamte,
+Krankenfürsorge für oberösterreichische Gemeinden,
 Krankenfürsorge für oberösterreichische Landesbeamte,
 O.ö. Lehrer-, Kranken- und Unfallfürsorge,
 Krankenfürsorgeanstalt für Beamte des Magistrates Steyr,
@@ -93,7 +93,7 @@ Krankenfürsorgeanstalt der Beamten der Landeshauptstadt Bregenz,
 Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
 - 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
-(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 139/1997)
+- 5. die in § 1 Abs. 1 Z 1 bis 5, 8 bis 11, 14a, 16, 17, 21 und 22 bezeichneten Personen, wenn ihre Beitragsgrundlage oder die Summe ihrer Beitragsgrundlagen nach § 19 den im § 5 Abs. 2 Z 2 ASVG genannten Betrag nicht übersteigen würden;
 - 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
@@ -402,10 +402,10 @@ der Beitragsgrundlage.
 <!-- {"label":"§ 24b","id":"NOR40071322","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
-§ 24b. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 20b geleistet wurde, mit 7,4% zu erstatten.
+§ 24b. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen, einschließlich der Sonderzahlungen, die Summe der Beträge des 35fachen der Höchstbeitragsgrundlagen gemäß § 45 des Allgemeinen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 20b geleistet wurde, mit 7,4% zu erstatten.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
 (3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Versicherungsanstalt öffentlich Bediensteter den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
-(4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach diesem Bundesgesetz bzw. nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Versicherungsanstalt öffentlich Bediensteter hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
+(4) Der dem/der Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen (einschließlich der Sonderzahlungen) nach diesem Bundesgesetz, dem ASVG, GSVG und BSVG aufzuteilen. Die Versicherungsanstalt öffentlich Bediensteter hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem ASVG, der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12095491","since":"1971-01-01","amended_by":"BGBl. Nr. 388/1970"} -->
