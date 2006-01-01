@@ -26,6 +26,39 @@ ALLGEMEINER TEIL
 - 2. nach §95 des Fremdenpolizeigesetzes2005 (FPG), BGBl.I Nr.100, über einen Lichtbildausweis für Träger von Privilegien und Immunitäten verfügen oder
 - 3. nach §24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40071691","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+
+**Begriffsbestimmungen**
+§2. (1) Im Sinne dieses Bundesgesetzes ist
+- 1. Fremder: wer die österreichische Staatsbürgerschaft nicht besitzt;
+- 2. Reisedokument: ein Reisepass, Passersatz oder ein sonstiges durch Bundesgesetz, Verordnung oder auf Grund zwischenstaatlicher Vereinbarungen für Reisen anerkanntes Dokument; ausländische Reisedokumente genießen den strafrechtlichen Schutz inländischer öffentlicher Urkunden nach §§224, 224a, 227 Abs.1 und 231 des Strafgesetzbuches (StGB), BGBl. Nr.60/1974;
+- 3. ein Reisedokument gültig: wenn es von einem hiezu berechtigten Völkerrechtssubjekt ausgestellt wurde, die Identität des Inhabers zweifelsfrei wiedergibt, zeitlich gültig ist und sein Geltungsbereich die Republik Österreich umfasst; außer bei Konventionsreisepässen und Reisedokumenten, die für Staatenlose oder für Personen mit ungeklärter Staatsangehörigkeit ausgestellt werden, muss auch die Staatsangehörigkeit des Inhabers zweifelsfrei wiedergegeben werden; die Anbringung von Zusatzblättern im Reisedokument muss bescheinigt sein;
+- 4. EWR-Bürger: ein Fremder, der Staatsangehöriger einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) ist;
+- 5. Mitgliedstaat: jeder Staat, der Vertragspartei des Vertrages über die Europäische Union in der Fassung BGBl.III Nr.85/1999, geändert durch BGBl.III Nr.4/2003 und BGBl.III Nr.54/2004, ist;
+- 6. Drittstaatsangehöriger: ein Fremder, der nicht EWR-Bürger ist;
+- 7. eine bloß vorübergehende selbständige Erwerbstätigkeit: eine solche, die innerhalb von zwölf Monaten nicht länger als sechs Monate ausgeübt wird, wenn ein Wohnsitz im Drittstaat aufrecht erhalten wird, der weiterhin den Mittelpunkt der Lebensinteressen bildet, und es sich um keinen Fall der Pflichtversicherung des §2 im Sinne des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr.560/1978, handelt;
+- 8. eine bloß vorübergehende unselbständige Erwerbstätigkeit: eine solche, bei der eine Berechtigung oder sonstige Bestätigung nach dem Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr.218/1975, mit einer sechs Monate nicht übersteigenden Gültigkeit vorhanden ist oder innerhalb von zwölf Monaten nicht länger als sechs Monate eine unselbständige Erwerbstätigkeit auf Grund einer Ausnahme nach §1 Abs.2 bis 4 AuslBG ausgeübt wird;
+- 9. Familienangehöriger: wer Ehegatte oder unverheiratetes minderjähriges Kind, einschließlich Adoptiv- oder Stiefkind, ist (Kernfamilie), wobei die Ehegatten, ausgenommen Ehegatten von Österreichern, EWR-Bürgern und Schweizer Bürgern, das 18. Lebensjahr bereits vollendet haben müssen; lebt im Fall einer Mehrfachehe bereits ein Ehegatte gemeinsam mit dem Zusammenführenden im Bundesgebiet, so sind die weiteren Ehegatten keine anspruchsberechtigten Familienangehörigen zur Erlangung eines Aufenthaltstitels;
+- 10. Zusammenführender: ein Drittstaatsangehöriger, der sich rechtmäßig im Bundesgebiet aufhält oder von dem ein Recht im Sinne dieses Bundesgesetzes abgeleitet wird;
+- 11. Verlängerungsantrag: der Antrag auf Verlängerung des gleichen oder Erteilung eines anderen Aufenthaltstitels (§24);
+- 12. Zweckänderungsantrag: der Antrag auf Erteilung eines Aufenthaltstitels mit anderem Zweckumfang während der Geltung eines Aufenthaltstitels (§26);
+- 13. Erstantrag: der Antrag, der nicht Verlängerungs- oder Zweckänderungsantrag (Z 11 und 12) ist;
+- 14. Recht auf Freizügigkeit: das gemeinschaftsrechtliche Recht eines EWR-Bürgers, sich in Österreich niederzulassen;
+- 15. Haftungserklärung: die von einem österreichischen Notar oder einem inländischen Gericht beglaubigte Erklärung Dritter mit mindestens fünfjähriger Gültigkeitsdauer, dass sie für die Erfordernisse einer alle Risken abdeckenden Krankenversicherung, einer Unterkunft und entsprechender Unterhaltsmittel aufkommen und für den Ersatz jener Kosten haften, die einer Gebietskörperschaft bei der Durchsetzung eines Aufenthaltsverbotes, einer Ausweisung, einer Zurückschiebung oder der Vollziehung der Schubhaft, einschließlich der Aufwendungen für den Ersatz gelinderer Mittel, sowie aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgungsvereinbarung nach Art.15a B-VG, BGBl.I Nr.80/2004, umsetzt, entstehen, und die Leistungsfähigkeit des Dritten zum Tragen der Kosten nachgewiesen wird, und
+- 16. Berufsvertretungsbehörde: eine mit konsularischen Aufgaben und der berufsmäßigen Vertretung Österreichs im Ausland betraute Behörde.
+(2) Niederlassung ist der tatsächliche oder zukünftig beabsichtigte Aufenthalt im Bundesgebiet zum Zweck
+- 1. der Begründung eines Wohnsitzes, der länger als sechs Monate im Jahr tatsächlich besteht;
+- 2. der Begründung eines Mittelpunktes der Lebensinteressen oder
+- 3. der Aufnahme einer nicht bloß vorübergehenden Erwerbstätigkeit.
+(3) Der rechtmäßige Aufenthalt eines Fremden auf Grund einer Aufenthaltsbewilligung (§8 Abs.1 Z5) gilt nicht als Niederlassung im Sinne des Abs.2.
+(4) Im Sinne dieses Bundesgesetzes ist
+- 1. die Minderjährigkeit nach den Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), JGS Nr.946/1811;
+- 2. die Annahme an Kindesstatt, in deren Folge eine Aufenthaltsberechtigung nach diesem Bundesgesetz erteilt werden soll, ausschließlich nach den Bestimmungen des österreichischen Rechts und
+- 3. ein Unterhaltsanspruch zum Nachweis der Unterhaltsmittel nicht nur nach dessen Rechtgrundlage, sondern auch nach der tatsächlichen Höhe und der tatsächlichen Leistung
+zu beurteilen.
+(5) Im Sinne dieses Bundesgesetzes sind erkennungsdienstliche Daten: Lichtbilder, Papillarlinienabdrücke der Finger, äußerliche körperliche Merkmale und die Unterschrift.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40067934","since":"2006-01-01"} -->
 
@@ -116,6 +149,34 @@ ausgestellt.
 - 5. im Fall des §8 Abs.4.
 (4) Die Ungültigkeit oder Gegenstandslosigkeit von im Reisedokument Fremder ersichtlich gemachter Aufenthaltstitel ist in diesen Reisedokumenten kenntlich zu machen. Hiezu ist jede Behörde ermächtigt, der ein Reisedokument anlässlich einer Amtshandlung nach einem Bundesgesetz vorliegt; Staatsbürgerschaftsbehörden sind hiezu verpflichtet.
 (5) Ungültige oder gegenstandslose Dokumente sind der Behörde abzuliefern. Jede Behörde, die eine Amtshandlung nach einem Bundesgesetz führt, ist ermächtigt, abzuliefernde Dokumente einzuziehen; Staatsbürgerschaftsbehörden sind hiezu verpflichtet. Ebenso sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, abzuliefernde Dokumente einzuziehen; diese sind der Behörde unverzüglich vorzulegen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40071692","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+
+**4. Hauptstück**
+**Allgemeine Voraussetzungen**
+**Allgemeine Voraussetzungen für einen Aufenthaltstitel**
+§11. (1) Aufenthaltstitel dürfen einem Fremden nicht erteilt werden, wenn
+- 1. gegen ihn ein aufrechtes Aufenthaltsverbot gemäß §60 FPG besteht;
+- 2. gegen ihn ein Aufenthaltsverbot eines anderen EWR-Staates besteht;
+- 3. gegen ihn in den letzten zwölf Monaten eine Ausweisung gemäß §54 FPG oder §10 AsylG2005 rechtskräftig erlassen wurde;
+- 4. eine Aufenthaltsehe oder Aufenthaltsadoption (§30 Abs.1 oder 2) vorliegt;
+- 5. eine Überschreitung der Dauer des erlaubten sichtvermerksfreien Aufenthalts im Zusammenhang mit §21 Abs.4 vorliegt oder
+- 6. er in den letzten zwölf Monaten wegen Umgehung der Grenzkontrolle oder nicht rechtmäßiger Einreise in das Bundesgebiet rechtskräftig bestraft wurde.
+(2) Aufenthaltstitel dürfen einem Fremden nur erteilt werden, wenn
+- 1. der Aufenthalt des Fremden nicht öffentlichen Interessen widerstreitet;
+- 2. der Fremde einen Rechtsanspruch auf eine Unterkunft nachweist, die für eine vergleichbar große Familie als ortsüblich angesehen wird;
+- 3. der Fremde über einen alle Risken abdeckenden Krankenversicherungsschutz verfügt und diese Versicherung in Österreich auch leistungspflichtig ist;
+- 4. der Aufenthalt des Fremden zu keiner finanziellen Belastung einer Gebietskörperschaft führen könnte;
+- 5. durch die Erteilung eines Aufenthaltstitels die Beziehungen der Republik Österreich zu einem anderen Staat oder einem anderen Völkerrechtssubjekt nicht wesentlich beeinträchtigt werden, und
+- 6. der Fremde im Fall eines Verlängerungsantrages (§24) die Integrationsvereinbarung nach §14 oder ein einzelnes Modul bereits erfüllt hat, soweit er bereits ein Jahr niedergelassen war und ihm kein Aufschub gemäß §14 Abs.8 gewährt wurde.
+(3) Ein Aufenthaltstitel kann trotz Ermangelung einer Voraussetzung gemäß Abs.2 Z1 bis 6 erteilt werden, wenn dies zur Aufrechterhaltung des Privat- oder Familienlebens im Sinne des Art.8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (Europäische Menschenrechtskonvention - EMRK), BGBl. Nr.210/1958, geboten ist.
+(4) Der Aufenthalt eines Fremden widerstreitet dem öffentlichen Interesse (Abs.2 Z1), wenn
+- 1. sein Aufenthalt die öffentliche Ordnung oder Sicherheit gefährden würde oder
+- 2. der Fremde ein Naheverhältnis zu einer extremistischen oder terroristischen Gruppierung hat und im Hinblick auf deren bestehende Strukturen oder auf zu gewärtigende Entwicklungen in deren Umfeld extremistische oder terroristische Aktivitäten derselben nicht ausgeschlossen werden können.
+(5) Der Aufenthalt eines Fremden führt zu keiner finanziellen Belastung einer Gebietskörperschaft (Abs.2 Z4), wenn der Fremde feste und regelmäßige eigene Einkünfte hat, die ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach den Richtsätzen des §293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr.189/1955, entsprechen. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche (§2 Abs.4 Z3) ist zur Berechnung der Leistungsfähigkeit des Verpflichteten dessen pfändungsfreies Existenzminimum gemäß §291a der Exekutionsordnung (EO), RGBl. Nr.79/1896, nicht zu berücksichtigen.
+(6) Die Zulässigkeit, den Nachweis einer oder mehrerer Voraussetzungen des Abs.2 Z2 bis 4 mit einer Haftungserklärung (§2 Abs.1 Z15) erbringen zu können, muss ausdrücklich beim jeweiligen Aufenthaltszweck angeführt sein.
+(7) Der Fremde hat bei der Erstantragstellung ein Gesundheitszeugnis vorzulegen, wenn er auch für die Erlangung eines Visums (§21 FPG) ein Gesundheitszeugnis gemäß §23 FPG benötigen würde.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40067943","since":"2006-01-01"} -->
@@ -235,6 +296,20 @@ Die Erfüllung des Moduls 2 beinhaltet das Modul 1.
 (4) Die Mitglieder des Beirates für Asyl- und Migrationsfragen unterliegen der Verpflichtung zur Wahrung des Amtsgeheimnisses.
 (5) Der Bundesminister für Inneres stellt dem Beirat für Asyl- und Migrationsfragen die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Der Beirat für Asyl- und Migrationsfragen gibt sich eine Geschäftsordnung, in der auch die Befugnisse des Vorsitzenden und eine Vertretungsregelung bei Verhinderung eines Mitgliedes vorgesehen sind.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR40071693","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+
+**6. Hauptstück**
+**Verfahren**
+**Allgemeine Verfahrensbestimmungen**
+§19. (1) Anträge auf Erteilung eines Aufenthaltstitels sind persönlich bei der Behörde zu stellen. Soweit der Antragsteller nicht selbst handlungsfähig ist, hat den Antrag sein gesetzlicher Vertreter einzubringen.
+(2) Im Antrag ist der Grund des Aufenthalts bekannt zu geben; dieser ist genau zu bezeichnen. Nicht zulässig sind Anträge, aus denen sich verschiedene Aufenthaltszwecke ergeben, das gleichzeitige Stellen mehrerer Anträge und das Stellen weiterer Anträge während eines anhängigen Verfahrens nach diesem Bundesgesetz. Die für einen bestimmten Aufenthaltszweck erforderlichen Berechtigungen sind vor der Erteilung nachzuweisen. Besteht der Aufenthaltszweck in der Ausübung eines Gewerbes, so gilt die von der Gewerbebehörde ausgestellte Bescheinigung, dass die Voraussetzungen für die Gewerbeausübung mit Ausnahme des entsprechenden Aufenthaltstitels vorliegen, als Nachweis der erforderlichen Berechtigung. Der Fremde hat der Behörde die für die zweifelsfreie Feststellung seiner Identität und des Sachverhaltes erforderlichen Urkunden und Beweismittel vorzulegen.
+(3) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung festzulegen, welche Urkunden und Nachweise für den jeweiligen Aufenthaltszweck (Abs.2) dem Antrag jedenfalls anzuschließen sind. Diese Verordnung kann auch Form und Art einer Antragstellung, einschließlich bestimmter, ausschließlich zu verwendender Antragsformulare, enthalten.
+(4) Bei der Antragstellung hat der Fremde die erkennungsdienstlichen Daten, die zur Herstellung eines Aufenthaltstitels erforderlich sind, zur Verfügung zu stellen und gegebenenfalls an der Ermittlung und Überprüfung dieser nach Maßgabe des §35 Abs.3 mitzuwirken; andernfalls ist sein Antrag zurückzuweisen. Bei Verlängerungsanträgen sind erkennungsdienstliche Daten nur mehr insoweit zu ermitteln, als diese bei der Behörde nicht vorliegen oder zur Feststellung der Identität des Betroffenen erforderlich sind.
+(5) Sofern bei der Erstantragsstellung die Ermittlung der Daten, die zur Herstellung und Personalisierung eines Aufenthaltstitels erforderlich sind, nicht bereits bei Antragstellung bei der Berufsvertretungsbehörde erfolgte, hat dies durch die zuständige Inlandsbehörde zu erfolgen. Bei Verlängerungsanträgen erfolgt die Abnahme der Daten, die zur Herstellung und Personalisierung eines Aufenthaltstitels erforderlich sind, bei jeder Antragstellung jedenfalls durch die zuständige Inlandsbehörde. Wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Sparsamkeit gelegen ist, kann der Landeshauptmann mit Verordnung einzelne oder mehrere Bezirksverwaltungsbehörden in seinem Wirkungsbereich beauftragen, die Erfassung dieser Daten auch von örtlich nicht zuständigen Bezirksverwaltungsbehörden vornehmen zu lassen; deren Handlungen sind der sachlich und örtlich zuständigen Behörde zuzurechnen.
+(6) Der Fremde hat der Behörde eine Zustelladresse und im Fall ihrer Änderung während des Verfahrens die neue Zustelladresse unverzüglich bekannt zu geben. Bei Erstanträgen, die im Ausland gestellt wurden, ist die Zustelladresse auch der Berufsvertretungsbehörde bekannt zu geben. Ist die persönliche Zustellung einer Ladung oder einer Verfahrensanordnung zum wiederholten Mal nicht möglich, kann das Verfahren eingestellt werden, wenn der Fremde bei Antragstellung über diesen Umstand belehrt wurde.
+(7) Aufenthaltstitel dürfen Fremden, die das 14. Lebensjahr vollendet haben, nur persönlich ausgefolgt werden. Aufenthaltstitel für unmündige Minderjährige dürfen nur an dessen gesetzlichen Vertreter ausgefolgt werden.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40067951","since":"2006-01-01"} -->
 
@@ -275,6 +350,15 @@ Verfahren zur erstmaligen Erteilung eines Aufenthaltstitels bei
 (2) Die zuständige Behörde prüft den Antrag und erlässt die Entscheidung, wenn der Antrag im Ausland eingebracht wurde, im Wege der örtlich zuständigen Berufsvertretungsbehörde. Wird dem Antrag des Fremden, der sich im Ausland befindet, stattgegeben, so hat die Behörde die örtlich zuständige Berufsvertretungsbehörde mit der Ausstellung eines Visums (§21 FPG) für die einmalige Einreise zu beauftragen, soweit der Fremde dies zur Einreise benötigt. Dieser Auftrag wird gegenstandlos, wenn der Fremde nicht binnen drei Monaten ab Mitteilung das Visum beantragt und über diesen Umstand von der Berufsvertretungsbehörde belehrt worden ist; das Verfahren bei der Behörde ist ohne weiteres einzustellen.
 (3) Wird der Aufenthaltstitel nicht binnen sechs Monaten ab Mitteilung (Abs.2) bei der Behörde behoben, so ist das Verfahren ohne weiteres einzustellen. Allfällig vorher ergangene Erledigungen sind gegenstandslos.
 (4) Handelt es sich um den erstmaligen Antrag eines Kindes (§2 Abs.1 Z9), richten sich die Art und die Dauer seines Aufenthaltstitels nach dem Aufenthaltstitel der Mutter oder eines anderen Fremden, sofern diesem die Pflege und Erziehung des Kindes zukommt, bei Ableitung vom Vater aber nur dann, wenn diesem aus einem anderen Grund als wegen Verzichts der Mutter allein das Recht zur Pflege und Erziehung zukommt. Ist ein Elternteil ein im Bundesgebiet wohnhafter Österreicher, so ist dem Kind jedenfalls ein Aufenthaltstitel “Familienangehöriger” (§47 Abs.2) zu erteilen; in allen anderen Fällen ist dem Kind ein Aufenthaltstitel mit dem Zweckumfang der Familienzusammenführung auszustellen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40071694","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+
+**Verlängerungsverfahren**
+§24. (1) Anträge auf Verlängerung eines Aufenthaltstitels (Verlängerungsanträge) sind vor Ablauf der Gültigkeitsdauer des Aufenthaltstitels bei der örtlich zuständigen Behörde im Inland einzubringen; §23 gilt. Über die rechtzeitige Antragstellung kann dem Fremden auf begründeten Antrag eine einmalige Bestätigung im Reisedokument angebracht werden, die keine längere Gültigkeitsdauer als drei Monate aufweisen darf. Diese Bestätigung berechtigt zur sichtvermerksfreien Einreise in das Bundesgebiet. Der Bundesminister für Inneres ist ermächtigt, Form und Inhalt der Bestätigung durch Verordnung zu regeln.
+(2) Anträge, die nach Ablauf des Aufenthaltstitels gestellt werden, gelten nur dann als Verlängerungsanträge, wenn der Antrag spätestens sechs Monate nach dem Ende der Gültigkeitsdauer des letzten Aufenthaltstitels gestellt wurde. Danach gelten Anträge als Erstanträge. Nach Stellung eines Verlängerungsantrages ist der Antragsteller, unbeschadet fremdenpolizeilicher Bestimmungen, bis zur rechtskräftigen Entscheidung über den Antrag weiterhin rechtmäßig im Bundesgebiet aufhältig.
+(3) Fremden, die sich nach Ablauf der Gültigkeitsdauer ihres befristeten Aufenthaltstitels weiter im Bundesgebiet aufhalten, ist auf Antrag, soweit die Voraussetzungen weiterhin vorliegen, ein Aufenthaltstitel mit dem gleichen Aufenthaltszweck zu erteilen. Ihnen darf - außer im Fall eines Verzichts gemäß §14 Abs.3 - wegen eines Sachverhaltes, der keine Ausweisung oder kein Aufenthaltsverbot zulässt, ein weiterer Aufenthaltstitel für den gleichen Aufenthaltszweck nicht versagt werden. Ist eine Aufenthaltsbeendigung unzulässig, hat die Behörde den Aufenthaltstitel zu erteilen.
+(4) Mit einem Verlängerungsantrag (Abs.1) kann die Änderung des Aufenthaltszwecks des bisher innegehabten Aufenthaltstitels oder die Änderung des Aufenthaltstitels verbunden werden, wenn der beantragte andere Aufenthaltstitel nach den Bestimmungen dieses Bundesgesetzes im Anschluss an den bisherigen Aufenthaltstitel erteilt werden kann. Sind die Voraussetzungen für den anderen Aufenthaltszweck oder Aufenthaltstitel nicht erfüllt, so ist darüber gesondert mit Bescheid abzusprechen. Der bisherige Aufenthaltstitel ist mit dem gleichen Aufenthaltszweck zu verlängern, soweit die Voraussetzungen dafür weiterhin vorliegen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40067956","since":"2006-01-01"} -->
@@ -378,6 +462,16 @@ Verfahren zur erstmaligen Erteilung eines Aufenthaltstitels bei
 (2) Die Behörden nach diesem Bundesgesetz sind ermächtigt, von Asyl- und von Fremdenpolizeibehörden verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
 (3) Abfragen aus der zentralen Verfahrensdatei sind nur zulässig, soweit dies zur Besorgung einer nach diesem Bundesgesetz übertragenen Aufgabe erforderlich ist und der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird.
 (4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt §34 Abs.2.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40071695","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+
+**Mitteilungs- und Mitwirkungspflichten**
+§37. (1) Die Behörden nach diesem Bundesgesetz sind verpflichtet, der nach dem Wohnsitz des Fremden zuständigen Fremdenpolizeibehörde die in §102 Abs.1 FPG genannten Daten zum Zweck der Weiterverarbeitung im Rahmen des Zentralen Fremdenregisters zu überlassen, soweit sie nicht selbst technisch in der Lage sind, Daten im Rahmen des Zentralen Fremdenregisters zu verarbeiten.
+(2) Die Staatsbürgerschaftsbehörden haben der nach diesem Bundesgesetz zuständigen Behörde die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
+(3) Die Strafgerichte haben Erhebungen von Anklagen wegen in die Zuständigkeit der Landesgerichte fallenden Vorsatztaten, rechtskräftige Verurteilungen unter Anschluss der Urteilsausfertigung, die Verhängung und Aufhebung der Untersuchungshaft und die Strafvollzugsanstalten und gerichtlichen Gefangenenhäuser den Antritt und das Ende einer Freiheitsstrafe von Fremden der nach diesem Bundesgesetz zuständigen Behörde erster Instanz mitzuteilen. Diese Mitteilungen hat die Behörde erster Instanz, soweit das Verfahren in 2. Instanz anhängig ist, der Berufungsbehörde zu übermitteln.
+(4) Hat die Behörde bei Vornahme einer Amtshandlung nach diesem Bundesgesetz den begründeten Verdacht, dass in Bezug auf einen bestimmten Fremden eine Aufenthaltsehe oder eine Aufenthaltsadoption besteht, so hat sie der zuständigen Fremdenpolizeibehörde diesen Verdacht mitzuteilen. Teilt die Fremdenpolizeibehörde mit, dass keine Aufenthaltsehe oder Aufenthaltadoption besteht, oder erfolgt die Mitteilung der Fremdenpolizeibehörde nicht binnen drei Monaten (§110 FPG), hat die Behörde vom Vorliegen einer Ehe oder Adoption auszugehen.
+(5) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, der Behörde diese Daten zu übermitteln, sofern diese für ein Verfahren zur Erteilung eines Aufenthaltstitels benötigt werden. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40067969","since":"2006-01-01"} -->
@@ -640,6 +734,17 @@ vorzulegen.
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen und
 - 2. eine Sicherungsbescheinigung oder eine Beschäftigungsbewilligung als Betriebsentsandter vorliegt.
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR40071696","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+
+**Selbständige**
+§60. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung als Selbständiger ausgestellt werden, wenn
+- 1. sie die Voraussetzungen des 1. Teiles erfüllen,
+- 2. sie sich zur Durchführung einer bestimmten selbständigen Tätigkeit vertraglich verpflichtet haben und diese Verpflichtung länger als sechs Monate bestehen wird und
+- 3. die zuständige Landesgeschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln der Behörde am Vorliegen einer selbständigen Tätigkeit auf deren Anfrage festgestellt hat, dass auf Grund der vorgelegten Unterlagen eine selbständige Tätigkeit im Sinne der Z2 vorliegt, die Bestimmungen des Ausländerbeschäftigungsgesetzes nicht verletzt werden und die Ausübung dieser Tätigkeit unter wirtschaftlichen und arbeitsmarktpolitischen Gesichtspunkten im Interesse Österreichs liegt.
+§2 Abs.4 AuslBG bleibt unberührt.
+(2) Nach Erteilung einer Aufenthaltsbewilligung nach Abs.1 hat die Behörde die Bewilligungen und jeweils eine Kopie des Vertrages und der Feststellung der regionalen Geschäftsstelle des Arbeitsmarktservice dem für die Vollziehung des Ausländerbeschäftigungsgesetzes zuständigen Zollamt zu übermitteln, in dessen örtlichen Zuständigkeitsbereich der Auftraggeber seinen Sitz hat. Hat der Auftraggeber keinen Sitz im Inland, sind diese dem nach dem Wohnsitz des Drittstaatsangehörigen zuständigen Zollamt zu übermitteln. Die Behörde hat den Drittstaatsangehörigen bei der Antragstellung von dieser Übermittlung nachweislich in Kenntnis zu setzen.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40067992","since":"2006-01-01"} -->
 
@@ -845,6 +950,16 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (5) Die Erfüllung der Integrationsvereinbarung nach diesem Bundesgesetz gilt als erbracht, wenn Fremde zum Zeitpunkt des In-Kraft-Tretens die Integrationsvereinbarung gemäß §50a FrG bereits erfüllt haben oder von der Erfüllung ausgenommen waren. Auf Fremde, die zum Eingehen der Integrationsvereinbarung gemäß §50a FrG verpflichtet sind, finden die Bestimmungen über die Integrationsvereinbarung (§§14 ff.) keine Anwendung, wenn sie vor dem In-Kraft-Treten dieses Bundesgesetzes mit der Erfüllung der Integrationsvereinbarung begonnen haben und diese nach §50a FrG bis längstens 31.Dezember 2006 erfüllen. Eine solche Erfüllung gilt als Erfüllung der Integrationsvereinbarung nach diesem Bundesgesetz.
 (6) §77 Abs.1 Z4 gilt nicht für Fremde, die bereits vor In-Kraft-Treten dieses Bundesgesetzes niedergelassen waren.
 (7) Die erkennungsdienstliche Behandlung im Sinne des §2 Abs.5 umfasst erst dann Papillarlinienabdrücke der Finger, wenn dies auf Grund eines unmittelbar anwendbaren Rechtsaktes der Europäischen Union für den Anwendungsbereich dieses Bundesgesetzes vorgesehen ist.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40071697","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+
+**In-Kraft-Treten**
+§82. (1) Dieses Bundesgesetz tritt mit 1.Jänner 2006 in Kraft.
+(2) (Verfassungsbestimmung) §13 Abs.6 tritt mit 1.Jänner 2006 in Kraft.
+(3) Verordnungen oder Regierungsübereinkommen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen oder abgeschlossen werden; sie dürfen jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
+(4) (Verfassungsbestimmung) Die Niederlassungsverordnung für das Jahr 2006 kann - nach Durchführung des in §13 normierten Verfahrens - bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie darf jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
+(5) Die §§2 Abs.1 Z11, 11 Abs.5, 19 Abs.4, 24 Abs.2 und 4, 37 Abs.5 und 60 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.157/2005 treten mit 1.Jänner 2006 in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40068014","since":"2006-01-01"} -->
