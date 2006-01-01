@@ -128,7 +128,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Aufnahme in das Dienstverhältnis beziehungsweise mit dem Tag des Entstehens des Anspruches auf Ruhe(Versorgungs)bezug, frühestens mit dem Tag des Wirksamkeitsbeginnes der Verordnung;
 - 6. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (2) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis im Anschluß an eine Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz wird hinsichtlich der Kranken- und Unfallversicherung mit dem Tag des Dienstantrittes wirksam.
-(3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag.
+(3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag. Abweichend davon beginnt die Versicherung nach Wegfall des Ausnahmegrundes nach § 2 Abs. 1 Z 5 mit dem Tag des Wegfalles dieses Ausnahmegrundes.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40066223","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -155,6 +155,23 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 3. wenn der Versicherte die Aufrechterhaltung der Krankenversicherung innerhalb von sechs Wochen ab dem Zeitpunkt beantragt, ab dem sonst die Unterbrechung eintreten würde.
 (3) Eine Unterbrechung der Unfallversicherung tritt nicht ein für den Zeitraum, in dem Versicherte während einer Karenz nach dem MSchG, nach dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder nach gleichartigen landesgesetzlichen Regelungen an beruflichen Aus- und Fortbildungsveranstaltungen teilnehmen, soweit dieser Besuch geeignet ist, das berufliche Fortkommen der (des) Versicherten zu fördern.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40066224","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Selbstversicherung**
+§ 7a. (1) Personen, die nach § 2 Abs. 1 Z 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen und auch sonst weder in der Krankenversicherung noch in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert sind, können sich, solange sie ihren Wohnsitz im Inland haben, auf Antrag selbstversichern. Ausgeschlossen von dieser Selbstversicherung sind jedoch die im § 56 Abs. 9 und 10 genannten Personen sowie Personen, die einen bescheidmäßig zuerkannten Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung haben.
+(2) Die Selbstversicherung erstreckt sich
+- 1. für die in § 1 Abs. 1 Z 5, 17, 21 und 22 genannten Personen auf die Krankenversicherung nach diesem Bundesgesetz und auf die Pensionsversicherung nach den für die Pensionsversicherung von Selbstversicherten nach § 19a ASVG geltenden Bestimmungen;
+- 2. für alle nicht in Z 1 genannten Personen auf die Krankenversicherung nach diesem Bundesgesetz.
+(3) Die Selbstversicherung in der Krankenversicherung hat die gleichen Rechtswirkungen wie eine Pflichtversicherung, soweit im Folgenden nichts anderes bestimmt ist.
+(4) Die Selbstversicherung beginnt
+- 1. bei der erstmaligen Inanspruchnahme mit dem Tag des Beginnes der geringfügigen Beschäftigung, wenn der Antrag binnen sechs Wochen nach diesem Zeitpunkt gestellt wird,
+- 2. sonst mit dem der Antragstellung folgenden Tag, im Falle der Beendigung der Selbstversicherung nach Abs. 5 Z 2 oder 3 beginnt die Selbstversicherung frühestens nach Ablauf von drei Kalendermonaten nach dieser Beendigung.
+(5) Die Selbstversicherung endet
+- 1. mit dem Wegfall der Voraussetzungen;
+- 2. mit dem Tag des Austrittes;
+- 3. wenn der fällige Beitrag nicht binnen zwei Monaten nach Ablauf des Monates, für den er gelten soll, gezahlt worden ist, mit dem Ende des Monates, für den zuletzt ein Beitrag entrichtet worden ist.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40066225","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
@@ -162,6 +179,8 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 8. (1) Hat die Versicherungsanstalt bei einer nicht der Versicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihr vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Versicherung als gegeben angesehen und für den vermeintlich Versicherten sechs Monate ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung.
 (2) Die Formalversicherung endet, wenn nicht eine frühere Beendigung gemäß § 6 eintritt, mit dem Tage der Zustellung des Bescheides der Versicherungsanstalt über das Ausscheiden aus der Versicherung.
 (3) Die Formalversicherung hat die gleichen Rechtswirkungen wie eine zu Recht bestehende Versicherung.
+(4) Hat eine nach § 2 Abs. 1 Z 5 von der Krankenversicherung ausgenommene Person dem Versicherungsträger glaubhaft mitgeteilt, dass die Summe ihrer Beitragsgrundlagen nach § 19 aus mehreren versicherungspflichtigen Tätigkeiten nach diesem Bundesgesetz den im § 5 Abs. 2 Z 2 ASVG angeführten Betrag im monatlichen Durchschnitt voraussichtlich übersteigen wird, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung. Die Abs. 2 und 3 sind anzuwenden
+(5) Abs. 1 gilt entsprechend für den Antrag eines vermeintlich Versicherungsberechtigten auf Selbstversicherung. Die Abs. 2 und 3 sind mit der Maßgabe anzuwenden, dass die Formalversicherung auch dann endet, wenn die Person ihre Mitteilung widerruft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12095349","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -244,8 +263,9 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 <!-- {"label":"§ 17","id":"NOR40066226","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
-§ 17. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, der Versicherungsanstalt über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 125ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
-(2) Die Versicherten sind verpflichtet, der Versicherungsanstalt über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 56) maßgebenden Umstände Auskunft zu erteilen.
+§17. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, der Versicherungsanstalt über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§125ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
+(2) Die Versicherten sind verpflichtet, der Versicherungsanstalt über alle für die Einhebung des Zusatzbeitrages für Angehörige (§56) maßgebenden Umstände Auskunft zu erteilen.
+(3) Die nach §7a Selbstversicherten haben der Versicherungsanstalt alle für die Versicherung bedeutsamen Änderungen binnen einer Woche zu melden. Diese Meldungen wirken auch für den Bereich der Pensionsversicherung.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12095480","since":"1967-07-01"} -->
@@ -288,6 +308,14 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (___________________
 Anm. 1: Ab 1.1.2005 beträgt die monatliche Höchstbeitragsgrundlage 3 630,00 € und die monatliche Mindestbeitragsgrundlage 544,50 € (Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen, BGBl. II Nr. 530/2004).)
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40066228","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Allgemeine monatliche Beitragsgrundlage für eine geringfügige Tätigkeit**
+§ 19a. (1) Übt ein Versicherter/eine Versicherte in einem Kalenderjahr auch eine nach § 2 Abs. 1 Z 5 geringfügige Tätigkeit aus, so ist für diese eine Jahresbeitragsgrundlage zu bilden. Jahresbeitragsgrundlage ist das im jeweiligen Kalenderjahr aus der geringfügigen Tätigkeit gebührende Gesamtentgelt mit Ausnahme der Sonderzahlungen.
+(2) Zur Ermittlung der allgemeinen monatlichen Beitragsgrundlage ist die Jahresbeitragsgrundlage gemäß Abs. 1 durch die Anzahl der Monate, in denen die geringfügige Tätigkeit ausgeübt wurde, zu teilen. Der auf Grund dieser Teilung auf einen Kalendermonat entfallende Teil der Jahresbeitragsgrundlage gilt als allgemeine monatliche Beitragsgrundlage.
+(3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40071320","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
 
@@ -325,6 +353,13 @@ der Beitragsgrundlage.
 § 20c. (1) Für in der Krankenversicherung pflichtversicherte und Versicherte nach § 1 Abs. 1 Z 7, 12, 14 lit. b und 18 sowie § 7 Abs. 2 Z 3 ist ein Ergänzungsbeitrag im Ausmaß von 0,1% der Beitragsgrundlage (des Ruhegenusses) zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten. Dieser Beitrag entfällt zur Gänze auf den (die) Versicherte(n).
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
+## § 20d
+<!-- {"label":"§ 20d","id":"NOR40066231","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+
+**Beiträge für Versicherte, die geringfügige Tätigkeiten ausüben**
+§ 20d. (1) Versicherte, die auch eine oder mehrere geringfügige Tätigkeiten nach § 1 ausüben, haben hinsichtlich dieser Tätigkeiten einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag 4,00% (allgemeiner Beitrag 3,75% und Zusatzbeitrag 0,25%) der allgemeinen Beitragsgrundlage nach § 19a.
+(2) Beiträge nach Abs. 1 sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Tätigkeiten im Kalendermonat die Höchstbeitragsgrundlage nicht überschreitet.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40094916","since":"2006-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
@@ -340,7 +375,7 @@ der Beitragsgrundlage.
 (2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
 (3) Der Dienstgeber hat überdies zur Bestreitung von Ausgaben der erweiterten Heilbehandlung (§ 70) sowie der medizinischen Maßnahmen der Rehabilitation (§ 65a) einen Zuschlag zu diesen Beiträgen in der Höhe von 0,4 vH der Beitragsgrundlage (§ 19) beziehungsweise der beitragspflichtigen Sonderzahlungen zu entrichten.
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
-(5) Erreichen die für die Ermittlung der Beitragsgrundlage heranzuziehenden Bezüge (§ 19) im Monat nicht den Betrag der Mindestbeitragsgrundlage, so hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen den Bezügen des Versicherten und der Mindestbeitragsgrundlage entfällt, zur Gänze allein zu tragen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/2005)
 (6) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind auf Cent zu runden. Das gleiche gilt für die Zuschläge des Dienstgebers nach Abs. 3.
 
 ## § 22a
@@ -354,7 +389,8 @@ der Beitragsgrundlage.
 <!-- {"label":"§ 23","id":"NOR40066234","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Einzahlung der Beiträge**
-§ 23. Die Versicherungsbeiträge samt den Zuschlägen des Dienstgebers sind von diesem bei der Versicherungsanstalt bis zum 15. eines jeden Kalendermonates einzuzahlen, die Sonderbeiträge samt den Zuschlägen des Dienstgebers binnen 14 Tagen nach dem Fälligwerden der Sonderzahlungen. Für nicht rechtzeitig eingezahlte Beiträge und Zuschläge sind Verzugszinsen in der sich nach § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Höhe zu entrichten. Soweit die Versicherungsanstalt Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen ua.) einhebt, wird sie auch dann als deren Vertreter tätig, wenn sie alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren, Gerichts- und Justizverwaltungsgebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden.
+§ 23. (1) Die Versicherungsbeiträge samt den Zuschlägen des Dienstgebers sind von diesem bei der Versicherungsanstalt bis zum 15. eines jeden Kalendermonates einzuzahlen, die Sonderbeiträge samt den Zuschlägen des Dienstgebers binnen 14 Tagen nach dem Fälligwerden der Sonderzahlungen. Für nicht rechtzeitig eingezahlte Beiträge und Zuschläge sind Verzugszinsen in der sich nach § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Höhe zu entrichten. Soweit die Versicherungsanstalt Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen ua.) einhebt, wird sie auch dann als deren Vertreter tätig, wenn sie alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren, Gerichts- und Justizverwaltungsgebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden.
+(2) Beiträge nach § 20d sind binnen 14 Tagen nach der Vorschreibung einzuzahlen. Für nicht rechtzeitig eingezahlte Beiträge gelten die Bestimmungen des Abs. 1.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12095488","since":"1967-07-01"} -->
@@ -494,7 +530,7 @@ Vorläufiger Beginn der Krankenversicherung für Pensionisten gemäß § 10 Abs.
 Verlängerung bzw. Weiterbestand der Pflichtversicherung gemäß § 11 Abs. 2,
 Wirkung der An- und Abmeldung der Pflichtversicherten gemäß § 33 Abs. 1 zweiter Satz,
 Beitragspflicht während einer Arbeitsunfähigkeit gemäß § 57,
-Fälligkeit und Einzahlung der Beiträge gemäß § 58 Abs. 1, 4 und 6,
+Fälligkeit und Einzahlung der Beiträge gemäß § 58 Abs. 1, 4 und 6,§ 78 Abs. 1 und 3 jeweils zweiter Satz und § 79 Abs. 2,
 Entrichtung von Verzugszinsen gemäß § 59 Abs. 1,
 Abfuhr der Beiträge an die Träger der Pensionsversicherung gemäß § 63,
 Abfuhr der Zusatzbeiträge an den Ausgleichsfonds der Pensionsversicherungsträger gemäß § 63a,
@@ -1086,9 +1122,9 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 <!-- {"label":"§ 84","id":"NOR40066236","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **3. Unterabschnitt**
-**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22**
+**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
 **Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 84. Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 und 22 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 84. (1) Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 und 22 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verwirkung des Leistungsanspruches gemäß § 88,
 Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld gemäß § 90,
 Berücksichtigung von Erwerbseinkommen bei Leistungen gemäß § 91,
@@ -1105,6 +1141,7 @@ Jugendlichenuntersuchungen gemäß § 132a,
 Dauer der Krankenbehandlung gemäß § 134,
 Krankengeld gemäß den §§ 138 bis 143 und
 Wochengeld gemäß den §§ 162 sowie 165 bis 168.
+(2) Für Selbstversicherte nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen ist Abs. 1 mit der Maßgabe anzuwenden, dass der Höhe nach Krankengeld nach § 141 Abs. 5 ASVG und Wochengeld nach § 162 Abs. 3a Z 1 ASVG gebührt.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12117808","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
