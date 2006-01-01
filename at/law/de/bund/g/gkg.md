@@ -64,21 +64,22 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 (3) Der Gerichtskommissär hat die Parteien bei seiner ersten Amtshandlung auf die Möglichkeit der schriftlichen Abhandlungspflege aufmerksam zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40047057","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40072343","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **Auswahl der Notare. Verteilungsordnungen**
 § 4. (1) Als Gerichtskommissäre sind die Notare nach bestimmten Verteilungsordnungen zuständig beziehungsweise heranzuziehen. Die Verteilungsordnungen sind nach folgenden Grundsätzen zu erstellen:
 - 1. Hat im Sprengel des Bezirksgerichts nur ein Notar seinen Amtssitz, so ist dieser Notar als Gerichtskommissär heranzuziehen.
 - 2. Haben im Sprengel des Bezirksgerichts mehrere Notare ihren Amtssitz, so sind sie möglichst gleichmäßig heranzuziehen.
 - 3. Hat im Sprengel des Bezirksgerichts kein Notar seinen Amtssitz, so sind Notare aus den Nachbarsprengeln heranzuziehen. Haben in den Nachbarsprengeln zwei oder mehrere Notare ihren Amtssitz, so kommen nur diejenigen in Betracht, die für die Mehrheit der Einwohner des Sprengels ohne Notar annähernd gleich günstig erreichbar sind; sie sind möglichst gleichmäßig heranzuziehen.
-(2) Die möglichst gleichmäßige Heranziehung der Notare im Sinn des Abs. 1 Z 2 und 3 ist in der Weise durchzuführen, daß die Verteilungsordnungen auf Teile des Gerichtssprengels oder auf Zeitabschnitte oder auf eine Verbindung dieser beiden Verteilungsarten abgestellt werden. Bei der Abstellung auf Teile des Gerichtssprengels ist auf die für die Vornahme der Amtshandlungen gegebenen örtlichen Verhältnisse, die Verkehrsverhältnisse und die Einwohnerdichte Bedacht zu nehmen.
-(3) Soweit die beim Inkrafttreten dieses Bundesgesetzes gehandhabte Verteilung von den Grundsätzen der Abs. 1 und 2 abweicht, ist bei der Erstellung der Verteilungsordnungen von dieser Verteilung auszugehen. Ändern sich nach dem Inkrafttreten dieses Bundesgesetzes die Sprengel von Bezirksgerichten, so ist die vor dieser Änderung geltende Verteilungsordnung zu berücksichtigen, soweit dies erforderlich ist, um den Umfang der bisherigen Heranziehung der Notare nicht erheblich zu beeinträchtigen.
+(2) Wenn dies erforderlich ist, um eine möglichst gleichmäßige Heranziehung der Notare zu erreichen, kann ein Notar nach Anhörung der Notariatskammer für mehrere Bezirksgerichte als Gerichtskommissär herangezogen werden.
+(3) Die möglichst gleichmäßige Heranziehung der Notare im Sinn des Abs. 1 Z 2 und 3 ist in der Weise durchzuführen, daß die Verteilungsordnungen auf Teile des Gerichtssprengels oder auf Zeitabschnitte oder auf eine Verbindung dieser beiden Verteilungsarten abgestellt werden. Bei der Abstellung auf Teile des Gerichtssprengels ist auf die für die Vornahme der Amtshandlungen gegebenen örtlichen Verhältnisse, die Verkehrsverhältnisse und die Einwohnerdichte Bedacht zu nehmen. Eine vorübergehende Abweichung von der möglichst gleichmäßigen Heranziehung der Notare im Sinne des Abs. 1 Z 2 und 3 ist für einen angemessenen Übergangszeitraum zulässig, wenn im Sprengel des Bezirksgerichtes Notarstellen neu geschaffen werden.
+(4) Ändern sich nach dem Inkrafttreten dieses Bundesgesetzes die Sprengel von Bezirksgerichten, so ist die vor dieser Änderung geltende Verteilungsordnung zu berücksichtigen, soweit dies erforderlich ist, um den Umfang der bisherigen Heranziehung der Notare nicht erheblich zu beeinträchtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12028603","since":"1970-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR40072344","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **Erlassung der Verteilungsordnung**
-§ 5. Die Verteilungsordnung ist vom Präsidenten des sachlich in Betracht kommenden Gerichtshofes erster Instanz für die unterstellen Bezirksgerichte am Ende eines jeden Kalenderjahres für das folgende Kalenderjahr aufzustellen. Ändern sich während des Kalenderjahres die Voraussetzungen, auf die sich die Verteilungsordnung stützt, so ist diese unverzüglich für den Rest des Kalenderjahres neu zu erstellen. Vor der Erlassung jeder Verteilungsordnung ist die Notariatskammer zu hören. Die Verteilungsordnung ist durch Anschlag an die Gerichtstafeln des Gerichtshofes erster Instanz und der betroffenen Bezirksgerichte kundzumachen und der Notariatskammer mitzuteilen.
+§ 5. Die Verteilungsordnungen sind von den Präsidenten der sachlich in Betracht kommenden Landesgerichte für die unterstellten Bezirksgerichte am Ende eines jeden Kalenderjahres für das folgende Kalenderjahr aufzustellen. Soll ein Notar in mehr als einem Landesgerichtssprengel als Gerichtskommissär herangezogen werden, so sind die betroffenen Verteilungsordnungen von den Präsidenten dieser Landesgerichte im Einvernehmen zu erlassen. Ändern sich während des Kalenderjahres die Voraussetzungen, auf die sich die Verteilungsordnungen stützen, so sind diese unverzüglich für den Rest des Kalenderjahres neu zu erstellen. Vor der Erlassung jeder Verteilungsordnung ist die Notariatskammer zu hören. Die Verteilungsordnungen sind durch Anschlag an der Gerichtstafel des jeweiligen Landesgerichts und der betroffenen Bezirksgerichte kundzumachen und der Notariatskammer mitzuteilen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40047058","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
@@ -155,12 +156,6 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 - 2. Mehrere Zahlungspflichtige, ausgenommen die in der Z 1 genannten begünstigten Erben und Pflichtteilsberechtigten, haften gegenüber dem Gerichtskommissär zur ungeteilten Hand für die gesamte Gebühr.
 - 3. Die Grundsätze der Z 1 und 2, soweit sie die gesonderte Bestimmung der Ersatzpflicht und die Haftung zur ungeteilten Hand regeln, gelten auch für den Ersatz der Barauslagen.
 (2) Die sonstigen Bestimmungen über die Gebühren der Notare als Gerichtskommissäre bleiben unberührt.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12028610","since":"1970-12-01"} -->
-
-**Änderung des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen**
-§ 12. (Anm.: Änderung des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen, RGBl. Nr. 208/1854.)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12028611","since":"1970-12-01"} -->
