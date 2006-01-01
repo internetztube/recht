@@ -93,7 +93,7 @@ language_status: "official"
 - 12. Personen, die eine Geldleistung gemäß § 4 des Militärberufsförderungsgesetzes, BGBl. Nr. 524/1994, beziehen;
 - 13. geistliche Amtsträger der Evangelischen Kirchen AB und HB hinsichtlich der Seelsorgetätigkeit und der sonstigen Tätigkeit, die sie in Erfüllung ihrer geistlichen Verpflichtung ausüben, zum Beispiel des Religionsunterrichtes, ferner Lehrvikare, Pfarramtskandidaten, Diakonissen und die Mitglieder der evangelischen Kirchenleitung, letztere soweit sie nicht ehrenamtlich tätig sind;
 - 14. die den Dienstnehmern im Sinne des Abs. 4 gleichgestellten Personen.
-(2) Dienstnehmer im Sinne dieses Bundesgesetzes ist, wer in einem Verhältnis persönlicher und wirtschaftlicher Abhängigkeit gegen Entgelt beschäftigt wird; hiezu gehören auch Personen, bei deren Beschäftigung die Merkmale persönlicher und wirtschaftlicher Abhängigkeit gegenüber den Merkmalen selbständiger Ausübung der Erwerbstätigkeit überwiegen. Als Dienstnehmer gilt jedenfalls auch, wer nach § 47 Abs. 1 in Verbindung mit Abs. 2 EStG 1988 lohnsteuerpflichtig ist, es sei denn, es handelt sich um
+(2) Dienstnehmer im Sinne dieses Bundesgesetzes ist, wer in einem Verhältnis persönlicher und wirtschaftlicher Abhängigkeit gegen Entgelt beschäftigt wird; hiezu gehören auch Personen, bei deren Beschäftigung die Merkmale persönlicher und wirtschaftlicher Abhängigkeit gegenüber den Merkmalen selbständiger Ausübung der Erwerbstätigkeit überwiegen. Als Dienstnehmer gelten jedenfalls Personen, die mit Dienstleistungsscheck nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005, entlohnt werden. Als Dienstnehmer gilt jedenfalls auch, wer nach § 47 Abs. 1 in Verbindung mit Abs. 2 EStG 1988 lohnsteuerpflichtig ist, es sei denn, es handelt sich um
 - 1. Bezieher von Einkünften nach § 25 Abs. 1 Z 4 lit. a oder b EStG 1988 oder
 - 2. Bezieher von Einkünften nach § 25 Abs. 1 Z 4 lit. c EStG 1988, die in einem öffentlich-rechtlichen Verhältnis zu einer Gebietskörperschaft stehen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 139/1997)
@@ -101,8 +101,8 @@ language_status: "official"
 - 1. einen Dienstgeber im Rahmen seines Geschäftsbetriebes, seiner Gewerbeberechtigung, seiner berufsrechtlichen Befugnis (Unternehmen, Betrieb usw.) oder seines statutenmäßigen Wirkungsbereiches (Vereinsziel usw.), mit Ausnahme der bäuerlichen Nachbarschaftshilfe,
 - 2. eine Gebietskörperschaft oder eine sonstige juristische Person des öffentlichen Rechts bzw. die von ihnen verwalteten Betriebe, Anstalten, Stiftungen oder Fonds (im Rahmen einer Teilrechtsfähigkeit),
 wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wesentlichen persönlich erbringen und über keine wesentlichen eigenen Betriebsmittel verfügen; es sei denn,
-- a) dass sie auf Grund dieser Tätigkeit bereits nach § 2 Abs. 1 Z 1 bis 3 oder nach § 3 Abs. 3 GSVG oder nach § 2 Abs. 1 und 2 FSVG versichert sind oder
-- b) dass es sich bei dieser Tätigkeit um eine (Neben)Tätigkeit nach § 19 Abs. 1 Z 1 lit. f B-KUVG handelt oder
+- a) dass sie auf Grund dieser Tätigkeit bereits nach § 2 Abs. 1 Z 1 bis 3 GSVG oder nach § 2 Abs. 1 und 2 FSVG versichert sind oder
+- b) dass es sich bei dieser Tätigkeit um eine (Neben-)Tätigkeit nach § 19 Abs. 1 Z 1 lit. f B-KUVG handelt oder
 - c) dass eine freiberufliche Tätigkeit, die die Zugehörigkeit zu einer gesetzlichen beruflichen Vertretung (Kammer) begründet, ausgeübt wird oder
 - d) dass es sich um eine Tätigkeit als Kunstschaffender, insbesondere als Künstler im Sinne des § 2 Abs. 1 des Künstler-Sozialversicherungsfondsgesetzes, handelt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 39/1997)
@@ -179,7 +179,7 @@ Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden,
   - b) die am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Dienstnehmer/innen mit Anwartschaft auf Ruhe- und Versorgungsgenuss nach dem Bundesbahn-Pensionsgesetz, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder einer Rechtsnachfolgerin eines dieser Unternehmen oder bei einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind;
   - c) die öffentlichen Verwalter, soweit sie unmittelbar vor ihrer Bestellung zu öffentlichen Verwaltern ausschließlich selbständig erwerbstätig gewesen sind;
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 139/1997)
-- 4. in der Pensionsversicherung
+- 4. in der Pensionsversicherung, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Sinne der lit. a bis e im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 Z 2 genannten Betrag übersteigt
   - a) die Vertragsbediensteten des Bundes, deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird;
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 62/2010)
   - c) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
@@ -214,7 +214,7 @@ die unter lit. a, b und d genannten Personen jedoch nur, wenn und solange sie si
 wenn sie zuletzt nach diesem Bundesgesetz pensionsversichert oder noch nicht pensionsversichert waren und nicht unter die Z 5 fallen;
   - e) Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst oder einen Auslandsdienst nach § 12b des Zivildienstgesetzes leisten, wenn sie zuletzt nach diesem Bundesgesetz pensionsversichert oder noch nicht pensionsversichert waren;
   - f) Personen, die Übergangsgeld nach diesem Bundesgesetz beziehen, wenn sie nicht nach § 4 Abs. 1 Z 8 pflichtversichert sind;
-  - g) Personen, die ihr Kind (§ 227a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 227a Abs. 4 bis 7 im Inland erziehen, wenn sie zuletzt nach diesem Bundesgesetz pensionsversichert oder noch nicht pensionsversichert waren;
+  - g) Personen, die ihr Kind (§ 227a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 227a Abs. 4 bis 6 im Inland erziehen, wenn sie zuletzt nach diesem Bundesgesetz pensionsversichert oder noch nicht pensionsversichert waren;
   - h) die Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
 - 3. in der Unfallversicherung hinsichtlich der nachstehend bezeichneten Tätigkeiten (Beschäftigungsverhältnisse):
   - a) alle selbständig Erwerbstätigen, die
@@ -230,7 +230,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
   - d) Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie in ihrer Tätigkeit in einem land(forst)wirtschaftlichen Betrieb ihres Ordens, ihrer Kongregation bzw. ihrer Anstalt;
   - e) die Versicherungsvertreter in den Verwaltungskörpern der Sozialversicherungsträger – ausgenommen die Verwaltungskörper der Versicherungsanstalt öffentlich Bediensteter – und des Hauptverbandes sowie die Mitglieder der Controllinggruppe (§ 32a), des Sozial- und Gesundheitsforums Österreich (§ 442) und der Beiräte gemäß den §§ 440 ff. dieses Bundesgesetzes, den §§ 213 ff. des Gewerblichen Sozialversicherungsgesetzes und den §§ 201 ff. des Bauern-Sozialversicherungsgesetzes in Ausübung der ihnen auf Grund ihrer Funktion obliegenden Pflichten;
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 139/1997)
-  - g) Einzelorgane und Mitglieder von Kollektivorganen der gesetzlichen beruflichen Vertretungen sowie der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und der Dienstgeber, der Landwirtschaftskammern, der Kammer der Wirtschaftstreuhänder, des Österreichischen Hebammengremiums, des Tiroler Skilehrerverbandes, der Tierärztekammer und der Österreichischen Dentistenkammer, die aufgrund der diese Vertretung regelnden Vorschriften bzw. aufgrund des Statuts der Berufsvereinigung gewählt oder sonst bestellt sind, in Ausübung der ihnen aufgrund ihrer Funktion obliegenden Pflichten, soweit nicht eine landesgesetzliche Regelung über Unfallfürsorge besteht;
+  - g) Einzelorgane und Mitglieder von Kollektivorganen der gesetzlichen beruflichen Vertretungen sowie der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und der Dienstgeber, der Landwirtschaftskammern, der Kammer der Wirtschaftstreuhänder, des Österreichischen Hebammengremiums, des Tiroler Skilehrerverbandes, der Tierärztekammer, die aufgrund der diese Vertretung regelnden Vorschriften bzw. aufgrund des Statuts der Berufsvereinigung gewählt oder sonst bestellt sind, in Ausübung der ihnen aufgrund ihrer Funktion obliegenden Pflichten, soweit nicht eine landesgesetzliche Regelung über Unfallfürsorge besteht;
   - h) Schüler an Schulen im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern im Sinne des Bundesgesetzes BGBl. Nr. 140/1974, an Privatschulen im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, an land- und forstwirtschaftlichen Schulen im Sinne des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, an Forstfachschulen im Sinne des Forstgesetzes 1975, BGBl. Nr. 440, an land- und forstwirtschaftlichen Berufsschulen im Sinne des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen, BGBl. Nr. 319/1975, an land- und forstwirtschaftlichen Fachschulen im Sinne des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975, sowie an land- und forstwirtschaftlichen Privatschulen im Sinne des land- und forstwirtschaftlichen Privatschulgesetzes, BGBl. Nr. 318/1975;
   - i) Personen im Sinne des § 3 Abs. 1 Z 1 bis 7 und 9 und des § 4 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, die im Rahmen des für die betreffende Studienart vorgeschriebenen normalen Studienganges inskribiert (zum Studium zugelassen) sind, Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie in Wien sowie Personen, die zur Studienberechtigungsprüfung im Sinne des Studienberechtigungsgesetzes, BGBl. Nr. 292/1985, zugelassen sind, und Personen, die sich auf Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten und zwecks Vorbereitung auf diese Prüfungen Kurse bzw. Lehrgänge an Universitäten, Hochschulen, Einrichtungen der Erwachsenenbildung, privaten Werkmeisterschulen mit Öffentlichkeitsrecht, Einrichtungen, die Fachhochschul-Studiengänge durchführen, oder staatlich organisierte Lehrgänge besuchen; zum Studien(Lehr)gang zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades;
   - j) Mitglieder (Ersatzmitglieder) der Bundesförderungs- und -prüfungskommission nach § 8 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, der Kommission nach § 7 des Landwirtschaftsgesetzes, BGBl. Nr. 299/1976, und des Beirates nach § 12 des Bundesgesetzes über das land- und forstwirtschaftliche Betriebsinformationssystem, BGBl. Nr. 448/1980, in Ausübung ihrer Funktion, soweit sie nicht aufgrund anderer bundesgesetzlicher Bestimmungen unfallversichert sind;
@@ -309,6 +309,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (5a) Die Krankenversicherung der im § 10 Abs. 6a bezeichneten Personen endet mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt.
 (5b) Die Pensionsversicherung der im § 10 Abs. 6b bezeichneten Personen endet mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei die Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. e jedenfalls nach 14 Monaten des Auslandsdienstes endet und sich das Ende der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. g nach den Bestimmungen des § 227a Abs. 3 richtet.
 (6) Mit dem Antritt des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 endet die Pflichtversicherung in der Unfall- und Pensionsversicherung mit Ausnahme der Unfallversicherung der im § 8 Abs. 1 Z 3 lit. a und b bezeichneten Personen und mit Ausnahme der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. d.
+(7) Die Pflichtversicherung von Personen, die mit Dienstleistungsscheck entlohnt werden, endet bezüglich dieses Beschäftigungsverhältnisses mit Ablauf des Kalendermonates, für den ein Dienstleistungsscheck bei der örtlich zuständigen Gebietskrankenkasse eingelöst wurde.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40060002","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -735,7 +736,7 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 (Anm.: Z 13a aufgehoben durch BGBl. I Nr. 156/2004)
 - 14. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband auf dem Gebiet der maschinellen (automationsunterstützten) Heilmittelabrechnung einschließlich Retaxierung und bei der Auswertung der Ergebnisse dieser Abrechnung mit dem Ziel der Vereinfachung des Abrechnungsvorganges und der Verbesserung der Überprüfungsmöglichkeiten;
 - 15. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband im Bereich des Vertragspartnerrechtes, der Leistungserbringung und Leistungsverrechnung sowie mit den Abgabenbehörden bei der Sozialversicherungsprüfung nach § 41a;
-- 16. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung von der Krankenscheingebühr und vom Service-Entgelt bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten sowie der Art und Dauer der Erkrankung vorzusehen;
+- 16. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung vom Service-Entgelt bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien, Einkommens- und Vermögensverhältnisse des (der) Versicherten sowie der Art und Dauer der Erkrankung vorzusehen;
 - 16a. für die Befreiung vom Zusatzbeitrag (Herabsetzung des Zusatzbeitrages) für Angehörige nach § 51d bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten vorzusehen;
 (Anm.: Z 16b aufgehoben durch BGBl. I Nr. 71/2003)
 - 17. für die Durchführung und Auswertung der Ergebnisse der Jugendlichenuntersuchungen (§ 132a);
@@ -1567,7 +1568,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 § 70. (1) Überschreitet in einem Kalenderjahr
 - 1. bei einer die Pflichtversicherung nach diesem Bundesgesetz begründenden Beschäftigung oder
 - 2. bei gleichzeitiger Ausübung mehrerer die Pflichtversicherung nach diesem Bundesgesetz begründenden Beschäftigungen
-die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach den Abs. 2 und 3. Monatliche Höchstbeitragsgrundlage ist der 35fache Betrag der Höchstbeitragsgrundlage nach § 45 Abs. 1.
+die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach den Abs. 2 und 3. Gleiches gilt für die Erstattung von Beiträgen bei gleichzeitigem Vorliegen einer oder mehrerer Pflichtversicherungen nach dem GSVG oder BSVG, wenn ausschließlich Beiträge nach dem ASVG entrichtet wurden. Monatliche Höchstbeitragsgrundlage ist der 35fache Betrag der Höchstbeitragsgrundlage nach § 45 Abs. 1.
 (2) Bei Anfall einer Leistung aus den Versicherungsfällen des Alters oder der geminderten Arbeitsfähigkeit sind der versicherten Person die auf den Überschreitungsbetrag entfallenden Beiträge aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) in halber Höhe von Amts wegen zu erstatten. Ist jedoch das APG anzuwenden, so ist in gleicher Weise nur der Überschreitungsbetrag nach § 12 Abs. 1 zweiter Satz APG zu erstatten, wenn die Pflichtversicherung auf Grund einer Erwerbstätigkeit das gesamte Kalenderjahr hindurch bestanden hat; ist dies nicht der Fall, so ist die für die Erstattung maßgebliche Jahreshöchstbeitragsgrundlage – auf Antrag der versicherten Person – abweichend von § 12 Abs. 1 zweiter Satz APG aus der Summe der monatlichen Höchstbeitragsgrundlagen zu bilden.
 (3) Die auf den Überschreitungsbetrag entfallenden Beiträge sind auf Antrag auch vor Anfall der Leistung nach Abs. 2 zu erstatten. Der Antrag ist bei einem der beteiligten Versicherungsträger zu stellen. Für die Erstattung der Beiträge gilt Abs. 2 entsprechend.
 (4) Die Abs. 1 bis 3 sind auf die Fälle eines Anrechnungsbetrages gemäß § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, mit der Maßgabe anzuwenden, daß der Antrag gemäß Abs. 2 binnen sechs Monaten nach dem Ende des Anspruches auf Bezüge oder auf Bezugsfortzahlung nach dem Bundesbezügegesetz für den gesamten Zeitraum der Funktionsausübung gemäß § 12 des Bundesbezügegesetzes gestellt werden kann.
@@ -3784,7 +3785,7 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 (2) Abs. 1 ist nicht anzuwenden
 - a) auf Beiträge für Zeiträume, für welche die Versicherungspflicht oder die Berechtigung zur freiwilligen Versicherung erst nach dem Stichtag (§ 223 Abs. 2) in einem schon vorher eingeleiteten Verfahren festgestellt wurde;
 - b) auf Beiträge, die auf Grund nachträglicher gerichtlicher Entscheidungen oder gerichtlicher Vergleiche über Entgeltansprüche nachzuentrichten sind.
-- c) auf Beiträge, die nach den Vorschriften der §§ 225 Abs. 3 und 226 Abs. 3 als wirksam entrichtet anerkannt wurden;
+- c) auf Beiträge nach § 68a, wenn sie innerhalb von drei Monaten ab Vorschreibung nachentrichtet wurden;
 - d) in den Fällen der §§ 311, 314, 314a und 531 dieses Bundesgesetzes, des § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. des § 167 des Bauern-Sozialversicherungsgesetzes sowie des § 13 Abs. 3 des Bundesbezügegesetzes und des § 49h Abs. 3 des Bezügegesetzes;
 - e) auf Beiträge, die wegen Verletzung der Meldepflicht nachzuzahlen waren, soweit auf sie nicht § 56 Anwendung findet und soweit die Meldepflicht anderen Personen als dem Versicherten selbst obliegt;
 - f) auf Beiträge, die gemäß § 77 Abs. 6 aus Mitteln des Bundes zu tragen sind, sowie auf Beiträge, die gemäß § 77 Abs. 7 aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen sind;
@@ -5180,7 +5181,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 <!-- {"label":"§ 339","id":"NOR40121040","since":"2006-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Errichtung, Erwerbung oder Erweiterung von Ambulatorien durch die Träger der Krankenversicherung**
-§ 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z. 7 des Bundesgesetzes über Krankenanstalten und Kuranstalten) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Dentistenkammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Hauptverband und der Österreichischen Ärztekammer bzw. der Österreichischen Dentistenkammer herzustellen.
+§ 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z. 7 des Bundesgesetzes über Krankenanstalten und Kuranstalten) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Hauptverband und der Österreichischen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen.
 (2) Ein nach Abs. 1 erzieltes Einvernehmen ist schriftlich festzuhalten.
 
 ## § 340
@@ -6535,9 +6536,8 @@ Betriebskrankenkasse Austria Tabak 0,09170%,
 Betriebskrankenkasse der Wiener Verkehrsbetriebe 0,31496%,
 Betriebskrankenkasse Semperit 0,17647%,
 Betriebskrankenkasse Mondi Business Paper 0,03778%,
-Betriebskrankenkasse Alpine Donawitz 0,23028%,
+Betriebskrankenkasse voestalpine Bahnsysteme 0,28442%,
 Betriebskrankenkasse Zeltweg 0,06885%,
-Betriebskrankenkasse Kindberg 0,05414%,
 Betriebskrankenkasse Kapfenberg 0,20124%,
 Versicherungsanstalt für Eisenbahnen und Bergbau
 (als Träger der Krankenversicherung) 5,20082%
@@ -6576,9 +6576,8 @@ Betriebskrankenkasse Austria Tabak 0,09185%
 Betriebskrankenkasse der Wiener Verkehrsbetriebe 0,34935%
 Betriebskrankenkasse Semperit 0,07031%
 Betriebskrankenkasse Mondi Business Paper 0,06630%
-Betriebskrankenkasse Alpine Donawitz 0,17180%
+Betriebskrankenkasse voestalpine Bahnsysteme 0,21829%
 Betriebskrankenkasse Zeltweg 0,08442%
-Betriebskrankenkasse Kindberg 0,04649%
 Betriebskrankenkasse Kapfenberg 0,16313%
 Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung A
 (als Träger der Krankenversicherung) 1,12820%
@@ -6967,9 +6966,9 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 <!-- {"label":"§ 471f","id":"NOR40071041","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **ABSCHNITT Ib**
-**Sonderbestimmungen über die Pflichtversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung**
+**Sonderbestimmungen über die Pflichtversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz**
 **Geltungsbereich**
-§ 471f. Diese Sonderbestimmungen gelten für Dienstnehmer und ihnen gemäß § 4 Abs. 4 gleichgestellte Personen, ferner für Heimarbeiter und ihnen gleichgestellte Personen sowie für die im § 4 Abs. 1 Z 6 genannten Personen, wenn deren monatliche allgemeine Beitragsgrundlagen (§ 44a) aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen den im § 5 Abs. 2 Z 2 angeführten Betrag übersteigen bzw. voraussichtlich übersteigen werden (§ 471g).
+§ 471f. Diese Sonderbestimmungen gelten für Dienstnehmer und ihnen gemäß § 4 Abs. 4 gleichgestellte Personen, ferner für Heimarbeiter und ihnen gleichgestellte Personen sowie für die im § 4 Abs. 1 Z 6 genannten Personen, wenn deren monatliche allgemeine Beitragsgrundlagen (§ 44a) aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz den im § 5 Abs. 2 Z 2 angeführten Betrag übersteigen bzw. voraussichtlich übersteigen werden (§ 471g).
 
 ## § 471g
 <!-- {"label":"§ 471g","id":"NOR40064797","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->

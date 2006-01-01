@@ -49,11 +49,14 @@ language_status: "official"
 **II. ABSCHNITT**
 **Altlastenbeitrag**
 **Gegenstand des Beitrags**
-§ 3. (1) Dem Altlastenbeitrag unterliegen:
-- 1. das langfristige Ablagern von Abfällen einschließlich des Einbringens von Abfällen in einen Deponiekörper, auch wenn damit deponiebautechnische oder andere Zwecke verbunden sind;
-- 2. das Verfüllen von Geländeunebenheiten oder das Vornehmen von Geländeanpassungen mit Abfällen einschließlich deren Einbringung in geologische Strukturen, ausgenommen jene Geländeverfüllungen oder -anpassungen, die im Zusammenhang mit einer übergeordneten Baumaßnahme eine konkrete bautechnische Funktion erfüllen (zB Dämme und Unterbauten für Straßen, Gleisanlagen oder Fundamente, Baugruben- oder Künettenverfüllungen);
-- 3. das Lagern von Abfällen;
-- 4. das Befördern von Abfällen zur langfristigen Ablagerung außerhalb des Bundesgebietes.
+§ 3. (1) Dem Altlastenbeitrag unterliegen
+- 1. das Ablagern von Abfällen oberhalb oder unterhalb (dh. unter Tage) der Erde; als Ablagern im Sinne dieses Bundesgesetzes gilt auch
+  - a) das Einbringen von Abfällen in einen Deponiekörper, auch wenn damit deponiebautechnische oder andere Zwecke verbunden sind (zB Fahrstraßen, Rand- und Stützwälle, Zwischen- oder Oberflächenabdeckungen einschließlich Methanoxidationsschichten und Rekultivierungsschichten),
+  - b) das mehr als einjährige Lagern von Abfällen zur Beseitigung oder das mehr als dreijährige Lagern von Abfällen zur Verwertung,
+  - c) das Verfüllen von Geländeunebenheiten (ua. das Verfüllen von Baugruben oder Künetten) oder das Vornehmen von Geländeanpassungen (ua. die Errichtung von Dämmen oder Unterbauten von Straßen, Gleisanlagen oder Fundamenten) oder der Bergversatz mit Abfällen,
+- 2. das Verbrennen von Abfällen in einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002,
+- 3. das Verwenden von Abfällen zur Herstellung von Brennstoffprodukten,
+- 4. das Befördern von Abfällen zu einer Tätigkeit gemäß Z 1 bis 3 außerhalb des Bundesgebietes.
 (1a) Von der Beitragspflicht ausgenommen sind
 - 1. Berge (taubes Gestein) und Abraummaterial, die beim Aufsuchen, Gewinnen, Speichern und Aufbereiten mineralischer Rohstoffe anfallen, soweit diese Tätigkeit dem Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, unterliegt; Schlämme und flüssige Rückstände, die bei der Rohstoffgewinnung gemäß Mineralrohstoffgesetz anfallen und wieder in die ursprünglichen Lagerstätten zurückgeführt werden,
 - 2. radioaktive Stoffe gemäß dem Strahlenschutzgesetz, BGBl. Nr. 227/1969,
@@ -70,16 +73,17 @@ language_status: "official"
   - b) im Fall eines Abfalleinsatzes nur nicht gefährliche Abfälle, die zur Energiegewinnung beitragen, mitverbrannt werden und
   - c) die Aschen und Schlacken in die ursprüngliche Lagerstätte der Kohle zurückgeführt werden.
 (2) Von der Beitragspflicht ausgenommen ist
-- 1. das Ablagern, Lagern und Befördern von Abfällen, die nachweislich im Zuge der Sicherung oder Sanierung von
+- 1. das Ablagern gemäß Abs. 1 Z 1, das Verbrennen gemäß Abs. 1 Z 2 und das Befördern gemäß Abs. 1 Z 4 von Abfällen, die nachweislich im Zuge der Sicherung oder Sanierung von
   - a) im Verdachtsflächenkataster eingetragenen Verdachtsflächen oder
   - b) im Altlastenatlas ausgewiesenen Altlasten
 anfallen, oder
-- 2. das Umlagern von Abfällen innerhalb einer Deponie und das Umlagern von Abfällen, soweit bereits ein Altlastenbeitrag entrichtet wurde.
+- 2. das Umlagern von Abfällen innerhalb einer Deponie oder
+- 3. eine beitragspflichtige Tätigkeit, soweit für diese Abfälle bereits ein Altlastenbeitrag entrichtet wurde.
 Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, dass Sicherungs- oder Sanierungsmaßnahmen für die entsprechende Verdachtsfläche oder Altlast genehmigt oder beauftragt wurden, zu erbringen.
 (3) Von der Beitragspflicht ausgenommen ist eine Rekultivierungsschicht von maximal 2 m Dicke für Deponien, für Verfüllungen oder im Rahmen von Geländeanpassungen, wenn der Nachweis der Einhaltung folgender Voraussetzungen erbracht wird:
 - 1. Die Rekultivierungsschicht wird aus kulturfähiger Erde (§ 2 Abs. 15) hergestellt, wobei Hausmüll oder hausmüllähnliche Abfälle (einschließlich Abfälle aus der mechanisch-biologischen Behandlung) nicht als Ausgangsmaterial verwendet werden, und
 - 2. die Herstellung erfolgt nach detaillierten Plänen eines konkreten Projekts, wobei die relevanten Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) gewährleistet und die Anforderungen der Anlage 1 eingehalten werden.
-(4) Von der Beitragspflicht ausgenommen ist das Ablagern, Verfüllen, Lagern und Befördern von Abfällen, die nachweislich und unmittelbar durch Katastrophenereignisse, insbesondere durch Hochwasser, Erdrutsche, Vermurungen und Lawinen, angefallen sind. Der Nachweis ist durch eine Bestätigung der Gemeinde, in der das Katastrophenereignis stattgefunden hat, zu erbringen. Aus der Bestätigung muss ersichtlich sein, dass die Abfälle unmittelbar durch Katastrophenereignisse angefallen sind. Sofern der Beitragsschuldner nicht selbst Geschädigter der Katastrophenereignisse ist, gilt die Beitragsfreiheit nur dann, wenn der Abgabenvorteil an den Geschädigten der Katastrophenereignisse weitergegeben wird. Dies ist vom Beitragsschuldner in geeigneter Weise auf Rechnungen, Lieferscheinen oder Wiegezetteln für seine Kunden ersichtlich zu machen. Als Geschädigter im Sinne dieser Bestimmung gilt derjenige, der die Kosten der Behandlung zu tragen hat.
+(4) Von der Beitragspflicht ausgenommen ist das Ablagern gemäß Abs. 1 Z 1, das Verbrennen gemäß Abs. 1 Z 2 und das Befördern gemäß Abs. 1 Z 4 von Abfällen, die nachweislich und unmittelbar durch Katastrophenereignisse, insbesondere durch Hochwasser, Erdrutsche, Vermurungen und Lawinen, angefallen sind. Der Nachweis ist durch eine Bestätigung der Gemeinde, in der das Katastrophenereignis stattgefunden hat, zu erbringen. Aus der Bestätigung muss ersichtlich sein, dass die Abfälle unmittelbar durch Katastrophenereignisse angefallen sind. Sofern der Beitragsschuldner nicht selbst Geschädigter der Katastrophenereignisse ist, gilt die Beitragsfreiheit nur dann, wenn der Abgabenvorteil an den Geschädigten der Katastrophenereignisse weitergegeben wird. Dies ist vom Beitragsschuldner in geeigneter Weise auf Rechnungen, Lieferscheinen oder Wiegezetteln für seine Kunden ersichtlich zu machen. Als Geschädigter im Sinne dieser Bestimmung gilt derjenige, der die Kosten der Behandlung zu tragen hat.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40043908","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -100,35 +104,33 @@ Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, 
 <!-- {"label":"§ 6","id":"NOR40043909","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Höhe des Beitrags**
-§ 6. (1) Der Altlastenbeitrag beträgt für gemäß § 3 beitragspflichtige Tätigkeiten je angefangene Tonne für
-  - 1. a) Baurestmassen oder
-  - b) Erdaushub, welcher im Rahmen von Aushub- oder Abraumtätigkeiten von Boden anfällt, den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1, Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht, aber den Anteil an bodenfremden Bestandteilen von fünf Volumsprozent überschreitet,
-ab 1. Jänner 2001 7,20 €,
-- 2. Erdaushub, welcher im Rahmen von Aushub- oder Abraumtätigkeiten von Boden anfällt und nicht den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1, Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht,
-ab 1. Jänner 2004 21,80 €,
-- 3. mineralische Abfälle, welche einen Gesamtgehalt an organischem Kohlenstoff von maximal 3% und einen Gesamtgehalt an Kohlenwasserstoffen von 200 mg/kg in der Trockenmasse und die sonstigen Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1, Tabelle 3 und 4), BGBl. Nr. 164/1996, einhalten,
-ab 1. Jänner 2004 14,50 €,
-- 4. alle übrigen Abfälle
-ab 1. Jänner 2004 65,00 €.
+§ 6. (1) Sofern die folgenden Absätze nicht anderes bestimmen, beträgt der Altlastenbeitrag für beitragspflichtige Tätigkeiten gemäß § 3 Abs. 1 Z 1 bis 4 je angefangene Tonne für
+  - 1. a) Erdaushub oder
+  - b) Baurestmassen gemäß Anlage 2 der Deponieverordnung, BGBl. Nr. 164/1996,
+ab 1. Jänner 2006 8,00 €,
+- 2. mineralische Abfälle, welche einen Gesamtgehalt an organischem Kohlenstoff von maximal 3% und einen Gesamtgehalt an Kohlenwasserstoffen von 200 mg/kg in der Trockenmasse und die sonstigen Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1, Tabelle 3 und 4), BGBl. Nr. 164/1996, einhalten,
+ab 1. Jänner 2006 18,00 €,
+- 3. alle übrigen Abfälle
+ab 1. Jänner 2006 87,00 €.
 (2) Werden Abfälle auf einer Deponie abgelagert und verfügt die Deponie weder über ein Deponiebasisdichtungssystem gemäß § 2 Abs. 8a noch über eine vertikale Umschließung gemäß § 2 Abs. 10, erhöht sich der Beitrag gemäß Abs. 1 oder 4 je angefangene Tonne für
-- 1. Abfälle gemäß Abs. 1 Z 1 oder Abfälle, die auf einer Baurestmassendeponie gemäß Abs. 4 lit. a abgelagert werden, um 2,10 €,
-- 2. Abfälle gemäß Abs. 1 Z 2 um 14,50 €,
-- 3. Abfälle gemäß Abs. 1 Z 3 oder 4 oder Abfälle, die auf einer Reststoffdeponie gemäß Abs. 4 lit. b oder auf einer Massenabfalldeponie gemäß Abs. 4 lit. c abgelagert werden, um 29 €.
+- 1. Abfälle gemäß Abs. 1 Z 1 oder Z 2 oder Abfälle, die auf einer Baurestmassendeponie gemäß Abs. 4 lit. a abgelagert werden, um 2,10 €,
+- 2. Abfälle gemäß Abs. 1 Z 3 oder Abfälle, die auf einer Reststoffdeponie gemäß Abs. 4 lit. b oder auf einer Massenabfalldeponie gemäß Abs. 4 lit. c abgelagert werden, um 29 €.
 Im Falle der Einbringung in Untertagedeponien ist der Zuschlag nicht abzuführen, wenn das anstehende Gestein einen Wassereintritt dauerhaft verhindert.
-(3) Wird eine Deponie mit der Bewilligung zur Ablagerung von Hausmüll und hausmüllähnlichen Gewerbeabfällen ohne eine dem Stand der Technik entsprechende Deponiegaserfassung und -behandlung betrieben, erhöht sich der Beitrag je angefangene Tonne für alle übrigen Abfälle (Abs. 1 Z 4) zusätzlich um 29 €.
+(3) Wird eine Deponie mit der Bewilligung zur Ablagerung von Hausmüll und hausmüllähnlichen Gewerbeabfällen ohne eine dem Stand der Technik entsprechende Deponiegaserfassung und -behandlung betrieben, erhöht sich der Beitrag je angefangene Tonne für alle übrigen Abfälle (Abs. 1 Z 3) zusätzlich um 29 Euro.
 (4) Werden Abfälle
 - 1. auf einer Deponie abgelagert, die nach dem in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik genehmigt wurde (Neuanlage), oder
 - 2. auf einer Deponie abgelagert, deren Anpassung an den für den jeweiligen Deponietyp in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik – mit Ausnahme der Anforderungen an den Deponiestandort und das Deponiebasisdichtungssystem – abgeschlossen wurde (Altanlage), oder
-- 3. zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert – bei der Beurteilung der Gleichwertigkeit des Deponietyps sind die wesentlichen Abfallannahmekriterien, insbesondere die genehmigten Abfallarten, zu berücksichtigen –,
-beträgt der Altlastenbeitrag je angefangene Tonne für
-- 1. Baurestmassendeponien
-ab 1. Jänner 2004 7,20 €,
-- 2. Reststoffdeponien
-ab 1. Jänner 2004 14,50 €,
-- 3. Massenabfalldeponien
-ab 1. Jänner 2004 21,80 €.
+- 3. zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert – bei der Beurteilung der Gleichwertigkeit des Deponietyps sind die wesentlichen Abfallannahmekriterien, insbesondere die genehmigten Abfallarten, zu berücksichtigen –, so beträgt der Altlastenbeitrag je angefangene Tonne für
+  - a) Bodenaushub- oder Baurestmassendeponien
+ab 1. Jänner 2006 8,00 €,
+  - b) Reststoffdeponien
+ab 1. Jänner 2006 18,00 €,
+  - c) Massenabfalldeponien oder Deponien für gefährliche Abfälle
+ab 1. Jänner 2006 26,00 €.
+(4a) Der Altlastenbeitrag beträgt für das Verbrennen von Abfällen gemäß § 3 Abs. 1 Z 2, das Herstellen von Brennstoffprodukten aus Abfällen gemäß § 3 Abs. 1 Z 3 oder das Befördern von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 2 oder 3 außerhalb des Bundesgebietes je angefangene Tonne
+ab 1. Jänner 2006 7,00 €.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
-(6) Der Beitragsschuldner hat nachzuweisen, welche Beitragssätze gemäß Abs. 1 und 4 zur Anwendung kommen und dass die Zuschläge gemäß Abs. 2 und 3 nicht zur Anwendung kommen.
+(6) Der Beitragsschuldner hat nachzuweisen, welche Beitragssätze gemäß Abs. 1, 4 und 4a zur Anwendung kommen und dass die Zuschläge gemäß Abs. 2 und 3 nicht zur Anwendung kommen.
 (7) Altlastenbeiträge, die vom Beitragsschuldner seinen Kunden gesondert ausgewiesen weiterverrechnet werden, sind in der Höhe des verrechneten Betrages abzuführen.
 
 ## § 7
@@ -178,8 +180,10 @@ zu übermitteln.
 § 10. (1) Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragsschuldners oder des Hauptzollamtes des Bundes durch Bescheid festzustellen,
 - 1. ob eine Sache Abfall ist,
 - 2. ob ein Abfall dem Altlastenbeitrag unterliegt,
-- 3. welche Abfallkategorie gemäß § 6 Abs. 1 oder welcher Deponietyp gemäß § 6 Abs. 4 vorliegt,
-- 4. ob die Voraussetzungen vorliegen, die Zuschläge gemäß § 6 Abs. 2 oder 3 nicht anzuwenden.
+- 3. ob eine beitragspflichtige Tätigkeit vorliegt,
+- 4. welche Abfallkategorie gemäß § 6 Abs. 1 vorliegt,
+- 5. ob die Voraussetzungen vorliegen, die Zuschläge gemäß § 6 Abs. 2 oder 3 nicht anzuwenden,
+- 6. welcher Deponietyp gemäß § 6 Abs. 4 vorliegt.
 (2) Der Bescheid samt einer Kopie der Akten des Verwaltungsverfahrens ist unverzüglich an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Unbeschadet des § 68 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, kann ein Bescheid gemäß Abs. 1 vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft innerhalb von sechs Wochen nach Einlangen abgeändert oder aufgehoben werden, wenn
 - 1. der dem Bescheid zugrunde liegende Sachverhalt unrichtig festgestellt oder aktenwidrig angenommen wurde oder
 - 2. der Inhalt des Bescheides rechtswidrig ist.
@@ -251,7 +255,7 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 <!-- {"label":"§ 17","id":"NOR40059776","since":"2006-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Zwangsrechte**
-§ 17. (1) Der Landeshauptmann ist zuständige Behörde zur Entscheidung über die zur Sicherung oder Sanierung von Altlasten nach den §§ 21a, 30 bis 35 und 138 (Anm. 1) Wasserrechtsgesetz 1959, in der jeweils geltenden Fassung, §§ 79, 79a und 83 Gewerbeordnung 1973, in der jeweils geltenden Fassung, sowie gemäß des § 32 Abfallwirtschaftsgesetz, in der jeweils geltenden Fassung, notwendigen Sanierungsmaßnahmen. Sachlich in Betracht kommende Oberbehörde ist in Verfahren nach dem Wasserrechtsgesetz der Bundesminister für Land- und Forstwirtschaft, in Verfahren nach der Gewerbeordnung der Bundesminister für wirtschaftliche Angelegenheiten und in Verfahren nach dem Abfallwirtschaftsgesetz der Bundesminister für Umwelt, Jugend und Familie.
+§ 17. (1) Der Landeshauptmann ist zuständige Behörde zur Entscheidung über die notwendigen Maßnahmen zur Sicherung oder Sanierung von Altlasten nach den §§ 21a, 30 bis 35 und 138 (Anm. 1) des Wasserrechtsgesetzes 1959 (WRG 1959), BGBl. Nr. 215, den §§ 79, 79a und 83 der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, und den §§ 73 und 74 AWG 2002. Sachlich in Betracht kommende Oberbehörde ist in Verfahren nach der GewO 1994 der Bundesminister für Wirtschaft und Arbeit und in Verfahren nach dem WRG 1959 und dem AWG 2002 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 (2) Die Zuständigkeitskonzentration beim Landeshauptmann tritt mit der Ausweisung der Altlast in der Verordnung (Altlastenatlas) ein.
 (3) Die mündliche Verhandlung in den Verfahren nach den in Abs. 1 genannten Rechtsvorschriften sowie nach Abs. 3 ist nach Möglichkeit unter einem durchzuführen.
 (4) Kann die Sicherung oder Sanierung nach anderen bundesrechtlichen Vorschriften nicht oder nicht in jenem Umfang angeordnet werden, daß dadurch die von der Altlast für die Gesundheit des Menschen oder die Umwelt ausgehenden Gefahren insbesondere für Boden, Gewässer und Luft abgewendet werden können, so hat der Landeshauptmann die betroffenen Liegenschaftseigentümer sowie die an deren Liegenschaft dinglich oder obligatorisch Berechtigten zu verpflichten, die notwendigen Sicherungs- oder Sanierungsmaßnahmen zu dulden. Hiebei ist in bestehende Rechte nicht im größeren Umfang einzugreifen, als dies zur Durchführung der Sicherung oder Sanierung erforderlich ist. Für das Verfahren ist § 16 sinngemäß anzuwenden.
