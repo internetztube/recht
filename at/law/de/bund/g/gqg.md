@@ -124,6 +124,15 @@ Dabei ist insbesondere auf die in Abs. 1 genannten Vorgaben Bedacht zu nehmen.
 - 5. Durchführung der bzw. Mitwirkung an der Kontrolle der Einhaltung der Bestimmungen dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen oder sonstiger Vorgaben;
 - 6. Unterstützung der Bundesministerin / des Bundesministers für Gesundheit und Frauen bei der bundesweiten Koordinierung von Qualitätsmaßnahmen zum Zweck der nationalen und internationalen Vergleichbarkeit von Gesundheitsleistungen.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40061524","since":"2006-01-01"} -->
+
+**Strafbestimmungen**
+§ 10. (1) Wer bei der Erbringung von Gesundheitsleistungen einer auf Grund dieses Gesetzes verbindlich gemachten Bundesqualitätsrichtlinie zuwiderhandelt, begeht, sofern nicht eine gerichtlich strafbare Tat vorliegt, eine Verwaltungsübertretung und ist mit einer Verwaltungsstrafe bis Euro 10.000,-- zu bestrafen, im Wiederholungsfall bis Euro 20.000,--.
+(2) Wer den Vorschriften über die Qualitätsberichterstattung oder der Dokumentation nicht entspricht, begeht eine Verwaltungsübertretung und ist mit einer Verwaltungsstrafe bis Euro 3.000,-- zu bestrafen, im Wiederholungsfall bis Euro 5.000,--.
+(3) Wer die Kontrollrechte der Bundesministerin / des Bundesministers für Gesundheit und Frauen nach § 8 Abs. 2, zweiter und dritter Satz, oder der von ihr / ihm beauftragten Personen, Einrichtungen oder Behörden behindert, begeht eine Verwaltungsübertretung und ist mit einer Verwaltungsstrafe bis Euro 5.000,-- zu bestrafen, im Wiederholungsfall bis Euro 7.000,--.
+(4) Von geahndeten Verwaltungsübertretungen ist die Bundesministerin / der Bundesminister für Gesundheit und Frauen in Kenntnis zu setzen.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40061525","since":"2005-01-01"} -->
 
