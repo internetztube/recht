@@ -58,6 +58,32 @@ language_status: "official"
 (5) Die zuständige Gebietskrankenkasse hat dem Arbeitnehmer das Entgelt jeweils auf ein Girokonto des Arbeitnehmers bei einer Kreditunternehmung auszuzahlen. Ist die Überweisung auf ein Konto nicht möglich, so hat die Auszahlung der Leistungen jeweils durch Postanweisung zu erfolgen.
 (6) Der Dienstleistungsscheck ist auch gültig, wenn der Arbeitnehmer nicht arbeitsberechtigt im Sinne des § 1 Abs. 2 ist.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40069464","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
+
+**Zuständigkeit**
+§ 5. (1) Für die Schaffung und Aufrechterhaltung der organisatorischen Voraussetzungen für den Einsatz und die Einlösung von Dienstleistungsschecks sind die Gebietskrankenkassen sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger zuständig.
+(2) Die Gebietskrankenkassen sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger und der Hauptverband der österreichischen Sozialversicherungsträger haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich auf Weisung des Bundesministers für Wirtschaft und Arbeit zu vollziehen.
+(3) Die örtliche Zuständigkeit einer Gebietskrankenkasse für Dienstleistungsschecks, die Arbeitnehmer von Arbeitgebern zur Entlohnung auf Grund von Arbeitsverhältnissen gemäß § 1 Abs. 1 erhalten haben, richtet sich nach dem Wohnsitz des Arbeitnehmers.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40069465","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
+
+**Deckung des Aufwandes**
+§ 6. (1) Für die Erfassung der für die Vollziehung dieses Bundesgesetzes erforderlichen Aufwendungen im übertragenen Wirkungsbereich sind eigene Rechnungskreise einzurichten, die eine Zuordnung dieses Aufwandes der Gebietskrankenkassen sowie des gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmten Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit eindeutig ermöglichen.
+(2) Die der Erfüllung der Aufgaben dieses Bundesgesetzes im übertragenen Wirkungsbereich und der Übermittlung der Lohnzettel gemäß § 69 Abs. 7 EStG dienenden (anteiligen) laufenden Personal- und Sachaufwendungen der Gebietskrankenkassen sowie des gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmten Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sind unter Bedachtnahme auf die Ergebnisse der Kostenrechnung zu ermitteln und, soweit diese durch den Verwaltungskostenanteil (§ 4 Abs. 3) nicht gedeckt sind, vom Bund aus der Gebarung Arbeitsmarktpolitik zu ersetzen. Diese Aufwendungen sind jeweils monatlich in Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen und nach Vorliegen der endgültigen Abrechnungen auszugleichen.
+(3) Die zur Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, erforderlichen einmaligen Aufwendungen sind in der nachgewiesenen Höhe vom Bund aus der Gebarung Arbeitsmarktpolitik zu ersetzen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40069466","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
+
+**Organisation**
+§ 7. (1) Die Gebietskrankenkassen haben den Einsatz und den Umgang mit Dienstleistungsschecks unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie der Gewährleistung eines bundesweit einheitlichen flächendeckenden Angebotes der Dienstleistungsschecks zu organisieren.
+(2) Die Trägerkonferenz im Hauptverband der österreichischen Sozialversicherungsträger hat einen Versicherungsträger als Kompetenzzentrum zu bestimmen, der zur Vollziehung der Aufgaben nach Abs. 1 sowie zur finanziellen Abwicklung und Koordinierung der Gebietskrankenkassen in Angelegenheiten nach diesem Bundesgesetz zuständig ist.
+(3) Das Kompetenzzentrum kann Dienstleister, insbesondere für die Herstellung und den Vertrieb von Dienstleistungsschecks, heranziehen.
+(4) Das Kompetenzzentrum hat darauf zu achten, dass der Dienstleistungsscheck Sicherheitsmerkmale aufweist, die eine Aufdeckung gefälschter Dienstleistungsschecks ermöglichen.
+(5) Der Hauptverband der österreichischen Sozialversicherungsträger hat die technischen Vorkehrungen zur automationsunterstützten Verarbeitung der Daten auf den Dienstleistungsschecks und den Beiblättern sicher zu stellen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40064829","since":"2006-01-01"} -->
 
