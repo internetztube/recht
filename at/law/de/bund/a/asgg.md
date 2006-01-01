@@ -36,7 +36,7 @@ language_status: "official"
 § 3. In erster Instanz sind die Landesgerichte, für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Arbeits- und Sozialgericht Wien zur Entscheidung in Arbeits- und Sozialrechtssachen zuständig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12017593","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40064879","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->
 
 **2. Örtliche Zuständigkeiten**
 **1. Unterabschnitt – Arbeitsrechtssachen**
@@ -53,7 +53,10 @@ language_status: "official"
   - c) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat;
 - 3. in den Fällen der Z 5 und 6 nur das Gericht, in dessen Sprengel
   - a) die Bauarbeiter-Urlaubskasse beziehungsweise die Gehaltskasse ihren Sitz oder
-  - b) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat.
+  - b) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat;
+- 4. in den Fällen der Z 8 nur das Gericht, in dessen Sprengel
+  - a) die Gebietskrankenkasse ihren Sitz oder
+  - b) der Arbeitnehmer seinen Wohnsitz oder gewöhnlichen Aufenthalt hat.
 (2) Das Wahlrecht des Klägers nach Abs. 1 besteht auch in den Fällen, in denen die Rechtsstreitigkeit von einer im § 52 genannten Person geführt wird.
 
 ## § 5
@@ -539,7 +542,7 @@ Vertretung
 § 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen acht vom Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Basiszinssatz. Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40053911","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 50","id":"NOR40064882","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->
 
 Gegenstand der Arbeitsrechtssachen
 § 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
@@ -550,7 +553,8 @@ Gegenstand der Arbeitsrechtssachen
 - 5. über Ansprüche nach dem Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414, zwischen der Urlaubskasse und Arbeitgebern oder Arbeitnehmern mit Ausnahme des im § 25 des Bauarbeiter-Urlaubsgesetzes 1972 geregelten Verfahrens;
 - 5a. Über Ansprüche nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957, in der jeweils geltenden Fassung, zwischen der Urlaubs- und Abfertigungskasse und Arbeitgebern;
 - 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge;
-- 7. zwischen Arbeitnehmern und der Mitarbeitervorsorgekasse (MV-Kasse) oder gleichartigen Leistungsträgern im Zusammenhang mit gesetzlichen Abfertigungsansprüchen.
+- 7. zwischen Arbeitnehmern und der Mitarbeitervorsorgekasse (MV-Kasse) oder gleichartigen Leistungsträgern im Zusammenhang mit gesetzlichen Abfertigungsansprüchen;
+- 8. zwischen Arbeitnehmern und einer Gebietskrankenkasse über Entgeltansprüche aus der Einlösung von Dienstleistungsschecks nach dem Dienstleistungsscheckgesetz, BGBl. I Nr. 45/2005.
 (2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II., V. oder VI. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974 (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen bundesrechtlichen Bestimmungen ergeben.
 
 ## § 51
