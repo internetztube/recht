@@ -226,7 +226,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (6) Der Versorgungsgenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Versorgungsbezug.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40058611","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40080721","since":"2006-01-01","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 **Ausmaß des Witwen- und Witwerversorgungsgenusses**
 § 14. (1) Das Ausmaß des Witwen- und Witwerversorgungsgenusses ergibt sich aus einem Prozentsatz des Ruhegenusses, der dem Beamten oder der Beamtin gebührte oder im Falle seines oder ihres Todes im Dienststand gebührt hätte, wenn er oder sie an seinem oder ihrem Todestag in den Ruhestand versetzt worden wäre. Ein gänzliches oder teilweises Ruhen des Ruhegenusses ist dabei außer Acht zu lassen.
@@ -961,7 +961,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40080722","since":"2005-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 60","id":"NOR40080723","since":"2006-01-01","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1069,7 +1069,7 @@ der Vollpension nicht überschreiten.
 (2) § 38 Abs. 1 lit. c in der am 31. Dezember 2003 geltenden Fassung ist auf vor dem 1. Jänner 2004 eingetretene Todesfälle weiterhin anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40058623","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 66","id":"NOR40072897","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 **Abschnitt XII**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Beamte**
@@ -1079,7 +1079,7 @@ der Vollpension nicht überschreiten.
 (3) Neben dem Ruhebezug ist für den Beamten eine Pension unter Anwendung des APG zu bemessen. § 16 Abs. 5 APG ist dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
 (4) Nach § 9 zugerechnete Zeiten sind bei der Anwendung der Abs. 2, 3 und 6 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
 (5) Die Gesamtpension des Beamten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
-(6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
+(6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 24 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40115922","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
