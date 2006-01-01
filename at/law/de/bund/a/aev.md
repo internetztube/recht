@@ -35,10 +35,10 @@ Abbuchungsermächtigung
 § 4. Die kontoführende Stelle des Gebührenentrichters hat je eine Ausfertigung des Abbuchungsauftrags für Lastschriften, des allfälligen Widerrufs der Abbuchungsermächtigung und der sonstigen Änderungsaufträge an die Buchhaltung des Oberlandesgerichts Wien, Bellariastraße 8, 1016 Wien, zu übersenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12037924","since":"1995-10-01","amended_by":"BGBl. Nr. 559/1995"} -->
+<!-- {"label":"§ 5","id":"NOR40073341","since":"2006-01-01","amended_by":"BGBl. II Nr. 481/2005"} -->
 
-Eingaben
-§ 5. Der Gebührenentrichter hat in der Eingabe das Konto, von dem die Gerichtsgebühren einzuziehen sind, oder den Anschriftcode (§ 7 ERV 1995, BGBl. Nr. 559/1995), unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, anzugeben. Gibt aber der Gebührenentrichter sowohl den Anschriftcode, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, als auch ein Konto zur Einziehung der Gerichtsgebühren an, so sind die Gerichtsgebühren von diesem Konto einzuziehen.
+**Eingaben**
+§ 5. Der Gebührenentrichter hat in der Eingabe das Konto, von dem die Gerichtsgebühren einzuziehen sind, oder den Anschriftcode (§ 7 ERV 2005, BGBl. II Nr. 481/2005), unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, anzugeben. Gibt aber der Gebührenentrichter sowohl den Anschriftcode, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, als auch ein Konto zur Einziehung der Gerichtsgebühren an, so sind die Gerichtsgebühren von diesem Konto einzuziehen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12034863","since":"1989-12-16"} -->
