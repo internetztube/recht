@@ -1062,12 +1062,12 @@ Bestellung
 (3) Erfordert die Besorgung der Angelegenheit der behinderten Person vorwiegend Rechtskenntnisse, so ist ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) zum Sachwalter zu bestellen.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40013396","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 282","id":"NOR40064837","since":"2006-01-01","amended_by":"BGBl. I Nr. 43/2005"} -->
 
 Rechte und Pflichten
 § 282. (1) Soweit nicht anderes bestimmt ist, sind die Bestimmungen des dritten Hauptstücks sowie die Bestimmungen dieses Hauptstücks für sonstige mit der Obsorge betraute Personen auch auf die Rechte und Pflichten des Sachwalters (Kurators) entsprechend anzuwenden.
 (2) Der Sachwalter hat persönlichen Kontakt mit der behinderten Person zu halten und sich darum zu bemühen, dass die gebotene ärztliche und soziale Betreuung der behinderten Person gewährt wird.
-(3) Der Sachwalter kann einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der behinderten Person zum Ziel hat, nicht zustimmen, es sei denn, dass sonst wegen eines dauerhaften körperlichen Leidens eine ernste Gefahr für das Leben oder einer schweren Schädigung der Gesundheit der behinderten Person besteht. Die Zustimmung bedarf in jedem Fall einer gerichtlichen Genehmigung.
+(3) Der Sachwalter kann einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der behinderten Person zum Ziel hat, nicht zustimmen, es sei denn, dass sonst wegen eines dauerhaften körperlichen Leidens eine ernste Gefahr für das Leben oder einer schweren Schädigung der Gesundheit der behinderten Person besteht. Ebenso kann der Sachwalter einer Forschung, die mit einer Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit der behinderten Person verbunden ist, nicht zustimmen, es sei denn, die Forschung kann für deren Gesundheit oder Wohlbefinden von unmittelbarem Nutzen sein. Die Zustimmung bedarf in jedem Fall einer gerichtlichen Genehmigung.
 
 ## § 283
 <!-- {"label":"§ 283","id":"NOR40052774","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
