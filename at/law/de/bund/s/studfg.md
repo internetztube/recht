@@ -68,11 +68,11 @@ zuerkannt werden.
 (6) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Semester, für die eine Inskription oder grundsätzlich im vollen Umfang die Zulassung zum Studien- und Prüfungsbetrieb besteht, sind für die Anspruchsdauer (§ 18) des Studiums zu berücksichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12128346","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40074719","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
-Gleichgestellte Ausländer und Staatenlose
-§ 4. (1) Staatsbürger von Vertragsparteien des Übereinkommens zur Schaffung des Europäischen Wirtschaftsraumes (EWR) sind österreichischen Staatsbürgern gleichgestellt, soweit es sich aus diesem Übereinkommen ergibt.
-(2) Ausländer und Staatenlose sind österreichischen Staatsbürgern gleichgestellt, wenn sie vor der Aufnahme an einer im § 3 genannten Einrichtung
+**Gleichgestellte Ausländer und Staatenlose**
+§ 4. (1) Staatsbürger von Vertragsparteien des Übereinkommens zur Schaffung des Europäischen Wirtschaftsraumes (EWR) und von Vertragsparteien des Vertrages zur Gründung der Europäischen Gemeinschaft sowie Drittstaatsangehörige sind österreichischen Staatsbürgern gleichgestellt, soweit es sich aus diesen Übereinkommen ergibt.
+(2) Staatenlose sind österreichischen Staatsbürgern gleichgestellt, wenn sie vor der Aufnahme an einer im § 3 genannten Einrichtung
 - 1. gemeinsam mit wenigstens einem Elternteil zumindest durch fünf Jahre in Österreich unbeschränkt einkommensteuerpflichtig waren und
 - 2. in Österreich während dieses Zeitraumes den Mittelpunkt ihrer Lebensinteressen hatten.
 (3) Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, sind österreichischen Staatsbürgern gleichgestellt.
