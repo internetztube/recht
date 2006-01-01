@@ -687,17 +687,16 @@ Nebenbeschäftigung
 (4) Eine Vergütung nach § 25 Abs. 1 des Gehaltsgesetzes 1956 gebührt dem Richter nur insoweit, als die Nebentätigkeit für den Bund ausgeübt wird.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40048382","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 64","id":"NOR40072866","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Anzeige der Verehelichung
-§ 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
-
-## § 64a
-<!-- {"label":"§ 64a","id":"NOR12111929","since":"1996-08-01"} -->
-
-Meldepflichten
-§ 64a. (1) Besitzt der Richter einen Bescheid nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, so hat er dies seiner Dienstbehörde bekanntzugeben.
-(2) Ist eine Dienstverhinderung des Richters ganz oder teilweise auf das Einwirken Dritter zurückzuführen, hat der Richter dies unverzüglich seiner Dienstbehörde zu melden. Auf Verlangen der Dienstbehörde hat er sämtliche für die Geltendmachung von Ersatzansprüchen erforderlichen Daten und Beweismittel bekanntzugeben.
+**Meldepflichten**
+§ 64. (1) Ist eine Dienstverhinderung des Richters ganz oder teilweise auf das Einwirken Dritter zurückzuführen, hat der Richter dies unverzüglich seiner Dienstbehörde zu melden. Auf Verlangen der Dienstbehörde hat er sämtliche für die Geltendmachung von Ersatzansprüchen erforderlichen Daten und Beweismittel bekannt zu geben.
+(2) Ungeachtet sonstiger bundesgesetzlich festgelegter Meldepflichten hat der Richter seiner Dienstbehörde zu melden:
+- 1. Namensänderung,
+- 2. Standesveränderung,
+- 3. jede Veränderung seiner Staatsbürgerschaft oder Staatsangehörigkeit(en),
+- 4. Verlust des Amtskleides, des Dienstausweises und sonstiger Sachbehelfe,
+- 5. Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 64b
 <!-- {"label":"§ 64b","id":"NOR12107820","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -746,7 +745,7 @@ Meldepflichten
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40120919","since":"2005-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40120918","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Gehalt des Richters**
 §66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -791,36 +790,36 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40060468","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 67","id":"NOR40072869","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 1 971,3 Euro und
-- 2. für Richteramtsanwärter mit Prüfung 2 025,0 Euro. § 66 Abs. 3 erster Satz ist anzuwenden.
+- 1. für Richteramtsanwärter ohne Prüfung 2 024,5 € und
+- 2. für Richteramtsanwärter mit Prüfung 2 079,7 €. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40060469","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40072870","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
 eine ganze Richterplanstelle und 0,6
-Richterplanstellenanteile systemisiert sind ........ 121,6 Euro,
+Richterplanstellenanteile systemisiert sind ........ 124,9 €,
 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind .... 178,4 Euro,
+drei ganze Richterplanstellen systemisiert sind .... 183,2 €,
 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind .... 275,6 Euro,
+zehn ganze Richterplanstellen systemisiert sind .... 283,0 €,
 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind ...... 324,4 Euro,
-5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 413,5 Euro,
-6. Vizepräsident eines Gerichtshofes erster Instanz ... 275,6 Euro,
+20 ganze Richterplanstellen systemisiert sind ...... 333,2 €,
+5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 424,7 €,
+6. Vizepräsident eines Gerichtshofes erster Instanz ... 283,0 €,
 7. Präsident eines Gerichtshofes erster Instanz,
-soweit er nicht unter Z 8 angeführt ist ............ 762,0 Euro,
+soweit er nicht unter Z 8 angeführt ist ............ 782,6 €,
 8. a) Präsident des Landesgerichtes für
 Zivilrechtssachen Wien,
 b) Präsident des Landesgerichtes für Strafsachen
-Wien ............................................ 948,5 Euro,
-9. Vizepräsident eines Oberlandesgerichtes ............ 697,3 Euro.
+Wien ............................................ 974,1 €,
+9. Vizepräsident eines Oberlandesgerichtes ............ 716,1 €.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -1041,15 +1040,15 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 75e
-<!-- {"label":"§ 75e","id":"NOR40060472","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 75e","id":"NOR40072871","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Familienhospizfreistellung
-§ 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 76b Abs. 2 sowie eines Schwiegerkindes für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
+§ 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 76b Abs. 2 sowie eines Schwiegerkindes oder von Wahl- oder Pflegeeltern für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
 - 1. Ermäßigung des regelmäßigen Dienstes auf die Hälfte (Herabsetzung der Auslastung) unter anteiliger Kürzung seiner Bezüge oder
 - 2. gänzliche Dienstfreistellung gegen Entfall der Bezüge
 zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1 bis 3 anzuwenden. Dem Richter ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Richter hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen des Dienstgebers ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
-(3) Die Abs. 1 und 2 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwerst erkrankten Kindern (Wahl- oder Pflegekindern) des Richters anzuwenden.
+(3) Die Abs. 1 und 2 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl- oder Pflegekindern) des Richters anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12114076","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -1972,7 +1971,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40120928","since":"2005-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 168","id":"NOR40120927","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 §168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2032,11 +2031,11 @@ _____________________________________________________
 (8) §66 Abs.5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40060476","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 168a","id":"NOR40072873","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 302,0 Euro.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 310,2 €.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2067,30 +2066,30 @@ Begünstigungen für ehemals politisch Verfolgte
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40060477","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 169a","id":"NOR40072874","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
-§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 332,2 Euro. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 341,2 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40060478","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 170","id":"NOR40072875","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
-§ 170. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
+§ 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 1. den Richtern der Gehaltsgruppe I
-in der Gehaltsstufe 10 ........................ 101,3 Euro,
-in der Gehaltsstufe 11 ........................ 93,3 Euro,
-in der Gehaltsstufe 12 ........................ 85,1 Euro,
-in der Gehaltsstufe 13 ........................ 77,1 Euro,
-in der Gehaltsstufe 14 ........................ 69,0 Euro,
-in der Gehaltsstufe 15 ........................ 60,9 Euro,
-in der Gehaltsstufe 16 ........................ 52,6 Euro,
+in der Gehaltsstufe 10 ............................... 104,0 €,
+in der Gehaltsstufe 11 ................................ 95,8 €,
+in der Gehaltsstufe 12 ................................ 87,4 €,
+in der Gehaltsstufe 13 ................................ 79,2 €,
+in der Gehaltsstufe 14 ................................ 70,9 €,
+in der Gehaltsstufe 15 ................................ 62,5 €,
+in der Gehaltsstufe 16 ................................ 54,0 €,
 2. den Richtern der Gehaltsgruppe II
-in der Gehaltsstufe 13 ........................ 72,9 Euro,
-in der Gehaltsstufe 14 ........................ 65,0 Euro,
-in der Gehaltsstufe 15 ........................ 56,8 Euro,
-in der Gehaltsstufe 16 ........................ 48,7 Euro.
+in der Gehaltsstufe 13 ................................ 74,9 €,
+in der Gehaltsstufe 14 ................................ 66,8 €,
+in der Gehaltsstufe 15 ................................ 58,3 €,
+in der Gehaltsstufe 16 ................................ 50,0 €.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
