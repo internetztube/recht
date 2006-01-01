@@ -580,6 +580,13 @@ den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde zur Au
 (4) Liegen bei Angehörigen (§72 StGB) die Voraussetzungen für die Abschiebung gleichzeitig vor, so hat die Behörde bei der Erteilung des Auftrages zur Abschiebung Maßnahmen anzuordnen, die im Rahmen der Durchführung sicherstellen, dass die Auswirkung auf das Familienleben dieser Fremden so gering wie möglich bleibt.
 (5) Die Abschiebung ist im Reisedokument des Fremden ersichtlich zu machen, sofern dadurch die Abschiebung nicht unzulässig oder unmöglich gemacht wird. Diese Eintragung ist auf Antrag des Betroffenen zu streichen, sofern deren Rechtswidrigkeit durch den unabhängigen Verwaltungssenat festgestellt worden ist.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR40067851","since":"2006-01-01"} -->
+
+**Gebietsbeschränkung**
+§ 47. (1) Fremden, gegen die eine Ausweisung oder ein Aufenthaltsverbot erlassen worden ist, kann, wenn dies zur Vollziehung der Fremdenpolizei oder aus Gründen der öffentlichen Ordnung und Sicherheit notwendig ist, mit Bescheid aufgetragen werden, sich in einem beschränkten Bereich des Bundesgebietes aufzuhalten. Dieser Bereich umfasst jedenfalls den Sprengel einer Bezirksverwaltungsbehörde. Des Weiteren können, wenn es zur Vollziehung der Fremdenpolizei oder aus Gründen der öffentlichen Ordnung und Sicherheit notwendig ist, dem Fremden Aufträge, insbesondere, sich in periodischen Abständen bei einem Polizeikommando (§ 10 Abs. 1 SPG) zu melden, erteilt werden. Die Gebietsbeschränkung ist längstens auf ein Jahr zu befristen. Die Auflagen sind im Reisedokument des Fremden ersichtlich zu machen.
+(2) Wird der Aufenthalt auf einen bestimmten Bereich des Bundesgebietes beschränkt, sind den Fremden die Grenzen dieses Gebietes unter Ausfolgung eines Planes nachweislich zur Kenntnis zu bringen.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40067852","since":"2006-01-01"} -->
 
@@ -885,6 +892,13 @@ Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. §13 AsylG2005 gilt.
 (4) Festnahme- und Übernahmeauftrag ergehen in Ausübung verwaltungsbehördlicher Befehlsgewalt; sie sind aktenkundig zu machen.
 (5) In den Fällen des Abs.1 und 2 ist dem Beteiligten auf sein Verlangen sogleich oder binnen der nächsten 24 Stunden eine Durchschrift des Festnahmeauftrages zuzustellen.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR40067879","since":"2006-01-01"} -->
+
+**Durchsuchungsauftrag**
+§ 75. (1) Ist auf Grund bestimmter Tatsachen anzunehmen, dass ein Fremder, gegen den ein Festnahmeauftrag erlassen worden ist oder Schubhaft verhängt werden soll, sich in bestimmten Räumlichkeiten innerhalb des Sprengels der Behörde aufhalte, kann diese, sofern es zur Durchsetzung des Festnahmeauftrages oder zur Vollstreckung des Schubhaftbescheides erforderlich erscheint, den Organen des öffentlichen Sicherheitsdienstes den Auftrag erteilen, die Räumlichkeiten zu betreten und zu durchsuchen.
+(2) Der Auftrag gemäß Abs. 1 ergeht in Ausübung verwaltungsbehördlicher Befehlsgewalt. Die erfolgte Durchsuchung ist vom einschreitenden Organ des öffentlichen Sicherheitsdienstes dem Betroffenen auf Verlangen so bald wie möglich, jedenfalls binnen 24 Stunden, schriftlich zu bestätigen.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40067880","since":"2006-01-01"} -->
 
@@ -960,6 +974,20 @@ kann die Schubhaft wegen desselben Sachverhalts innerhalb eines Zeitraumes von z
 - 2. der unabhängige Verwaltungssenat festgestellt hat, dass die Voraussetzungen für ihre Fortsetzung nicht vorliegen.
 (2) Ist die Schubhaft gemäß Abs. 1 formlos aufgehoben worden, gilt der ihr zugrunde liegende Bescheid als widerrufen; die Behörde hat dies aktenkundig zu machen.
 (3) Die Behörde hat dem aus der Schubhaft entlassenen Fremden auf sein Verlangen gebührenfrei eine Bestätigung über die Dauer der Haft auszufolgen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40067886","since":"2006-01-01"} -->
+
+**9. Hauptstück**
+**Besonderer Rechtsschutz**
+**Beschwerde an den unabhängigen Verwaltungssenat**
+§ 82. (1) Der Fremde hat das Recht, den unabhängigen Verwaltungssenat mit der Behauptung der Rechtswidrigkeit des Schubhaftbescheides, der Festnahme oder der Anhaltung anzurufen,
+- 1. wenn er nach diesem Bundesgesetz festgenommen worden ist;
+- 2. wenn er unter Berufung auf dieses Bundesgesetz oder das Asylgesetz 2005 angehalten wird oder wurde oder
+- 3. wenn gegen ihn die Schubhaft angeordnet wurde.
+(2) Die Beschwerde kann auch bei der Behörde eingebracht werden, der die Festnahme oder die Anhaltung zuzurechnen ist. Erfolgt die angefochtene Anhaltung in Vollziehung eines Schubhaftbescheides, kann die Beschwerde auch bei der Behörde eingebracht werden, die den Bescheid erlassen hat.
+(3) Wird die Beschwerde bei der Behörde gemäß Abs. 2 eingebracht, hat diese dafür zu sorgen, dass sie, sofern die Anhaltung des Beschwerdeführers nicht schon vorher geendet hat, dem unabhängigen Verwaltungssenat spätestens zwei Werktage nach dem Einlangen vorliegt. Die Behörde, die den Beschwerdeführer anhält, hat dem unabhängigen Verwaltungssenat das Ende der Anhaltung während des Beschwerdeverfahrens unverzüglich mitzuteilen.
+(4) Hat die Anhaltung des Fremden hingegen schon vor Ablauf der Frist des Abs. 3 geendet, ist die Behörde gemäß Abs. 2 verpflichtet, die Beschwerde dem unabhängigen Verwaltungssenat ohne unnötigen Aufschub vorzulegen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40067887","since":"2006-01-01"} -->
