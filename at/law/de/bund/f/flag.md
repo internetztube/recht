@@ -675,7 +675,7 @@ gewährleisten, auf Ansuchen fördern.
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
 
-§ 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+§ 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen insbesondere an das österreichische Institut für Familienforschung oder dessen Rechtsnachfolger sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39j
 <!-- {"label":"§ 39j","id":"NOR40059690","since":"2005-01-01","amended_by":"BGBl. I Nr. 157/2004"} -->
@@ -710,6 +710,8 @@ gewährleisten, auf Ansuchen fördern.
 (3) Zur Steigerung der Akzeptanz sowie zur Sicherstellung der kontinuierlichen Ausweitung können bewusstseinsbildende Maßnahmen gesetzt werden.
 (4) Maßnahmen zur Vereinbarkeit von Familie und Beruf im Sinne von Abs. 1 sind unter Beachtung allgemein anerkannter wissenschaftlicher Erkenntnisse durch geeignetes Fachpersonal durchzuführen. Erforderlichenfalls kann der Bund zur entsprechenden Aus- und Weiterbildung des Fachpersonals beitragen.
 (5) Auf die Gewährung von Förderungen besteht kein Rechtsanspruch. Förderungen und Aufwendungen nach Abs. 1, Abs. 3 und Abs. 4 sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+(6) Maßnahmen im Sinne der Abs. 1 bis 5 sowie im Sinne des § 39i werden ab 1. Jänner 2006 durch die gemäß Bundesgesetz BGBl. I Nr. 3/2006 errichtete Familie Beruf Management GmbH im Rahmen ihres Aufgabenbereichs wahrgenommen, die das Management dieser Maßnahmen zur Vereinbarkeit von Familie und Beruf übernimmt sowie Forschungsförderungen für das Österreichische Institut für Familienforschung koordiniert und abwickelt.
+(7) An die Familie Beruf Management GmbH werden ab dem Kalenderjahr 2006 jährliche Zuwendungen zur Durchführung von operationellen Maßnahmen in Erfüllung des Arbeitsprogramms in dem in § 7 des Bundesgesetzes BGBl. I Nr. 3/2006 für diese Zwecke vorgesehenen Ausmaß nach Maßgabe des jeweiligen Bundesfinanzgesetzes in monatlichen Raten gezahlt, welche die Gesellschaft unter Beachtung der einschlägigen Bestimmungen des Haushaltsrechts im Rahmen der ihr gesetzlich eingeräumten Möglichkeiten einsetzt.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
