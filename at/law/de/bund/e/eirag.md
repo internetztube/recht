@@ -102,10 +102,11 @@ language_status: "official"
 (3) Die im § 5 Abs. 5 der Rechtsanwaltsordnung geregelten inländischen Anzeige- und Veröffentlichungspflichten gelten sinngemäß auch für die Eintragung in die Liste der niedergelassenen europäischen Rechtsanwälte. In die vom Österreichischen Rechtsanwaltskammertag oder der jeweiligen Rechtsanwaltskammer aufgelegten Rechtsanwaltsverzeichnisse sind auch die niedergelassenen europäischen Rechtsanwälte aufzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40021394","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40072363","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **Berufsbezeichnung**
-§ 12. Niedergelassene europäische Rechtsanwälte haben die Berufsbezeichnung zu verwenden, die sie im Herkunftsstaat nach dem dort geltenden Recht zu führen berechtigt sind. Wer danach berechtigt ist, die Berufsbezeichnung „Rechtsanwalt“ oder „Anwalt“ zu führen, hat zusätzlich die Berufsorganisation anzugeben, der er im Herkunftsstaat angehört.
+§ 12. (1) Niedergelassene europäische Rechtsanwälte haben die Berufsbezeichnung zu verwenden, die sie im Herkunftsstaat nach dem dort geltenden Recht zu führen berechtigt sind. Wer danach berechtigt ist, die Berufsbezeichnung „Rechtsanwalt“ oder „Anwalt“ zu führen, hat zusätzlich die Berufsorganisation anzugeben, der er im Herkunftsstaat angehört.
+(2) Niedergelassene europäische Rechtsanwälte haben der Rechtsanwaltskammer unverzüglich das Ruhen oder Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft im Herkunftsstaat, den Wechsel der Berufsorganisation, der sie im Herkunftsstaat angehören, sowie jede Änderung ihrer Berufsbezeichnung im Herkunftsstaat mitzuteilen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40007630","since":"2000-05-24"} -->
