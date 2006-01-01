@@ -49,7 +49,7 @@ versicherten Personen.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40060228","since":"2005-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40071305","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **ABSCHNITT 2**
 **Leistungen**
@@ -61,7 +61,7 @@ versicherten Personen.
 (3) (Anm.: Tritt mit 1.1.2007 in Kraft)
 (4) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit in einem Kalendermonat im Sinne dieses Bundesgesetzes vorliegt. Er hat dabei auf einen gemeinsamen Vorschlag der gesetzlichen beruflichen Interessenvertretungen der nach dem ASVG, GSVG, FSVG und BSVG pensionsversicherten Erwerbstätigen Bedacht zu nehmen. Die Verordnung hat auch Bestimmungen über die Meldung der Schwerarbeitszeiten zu enthalten. Sie bedarf der Zustimmung der Bundesregierung.
 (5) Für die Erfüllung der Mindestversicherungszeit nach Abs. 1 gelten als Versicherungsmonate, die auf Grund einer Erwerbstätigkeit erworben wurden, auch folgende Zeiten:
-- 1. Zeiten einer Selbstversicherung nach § 18a ASVG;
+- 1. Zeiten einer Selbstversicherung nach den §§ 18a und 18b ASVG;
 - 2. Zeiten einer Weiterversicherung nach § 17 ASVG für den in § 77 Abs. 6 ASVG genannten Personenkreis, Zeiten einer Weiterversicherung nach § 12 GSVG für den in § 33 Abs. 9 GSVG genannten Personenkreis und Zeiten einer Weiterversicherung nach § 9 BSVG für den in § 28 Abs. 6 BSVG genannten Personenkreis;
 - 3. Zeiten einer Familienhospizkarenz nach den §§ 14a und 14b des Arbeitsvertragsrechts-Anpassungsgesetzes, BGBl. Nr. 459/1993, nach § 78d des Beamten-Dienstrechtsgesetzes 1979 und nach § 32 AlVG.
 (6) Bei der Anwendung von Abs. 2 Z 2 und Abs. 3 Z 2 bleiben außer Betracht:
@@ -169,7 +169,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (3) Die Übertragung der Teilgutschrift ist längstens bis zur Vollendung des 7. Lebensjahres des Kindes bei jenem Pensionsversicherungsträger zu beantragen, dem die antragstellende Person leistungszugehörig ist. Dem Antrag muss eine Vereinbarung der Eltern (Stiefeltern, Wahleltern, Pflegeeltern) über die Übertragung zugrunde liegen. Ein Widerruf der Übertragung ist unzulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40120612","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40120611","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT 4**
 **Parallelrechnung**
