@@ -15,27 +15,27 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40071674","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
 
-Abschnitt I
-Allgemeine Bestimmungen
-Geltungsbereich
+**Abschnitt I**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Beschäftigung von Ausländern (§ 2) im Bundesgebiet.
 (2) Die Bestimmungen dieses Bundesgesetzes sind nicht anzuwenden auf
-- a) Ausländer, denen in Österreich Asyl gewährt wurde (§ 1 Z 2 und § 2 des Asylgesetzes 1997 [AsylG], BGBl. I Nr. 76/1997);
+- a) Ausländer, denen der Status eines Asylberechtigten zuerkannt wurde oder die seit mindestens einem Jahr den Status eines subsidiär Schutzberechtigten besitzen (§ 2 Z 15 und § 3 bzw. § 8 des Asylgesetzes 2005 – AsylG 2005, BGBl. I Nr. 100);
 - b) Ausländer hinsichtlich ihrer wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten an Unterrichtsanstalten oder an Instituten wissenschaftlichen, kulturellen oder sozialen Charakters, die auf Grund eines zwischenstaatlichen Kulturabkommens errichtet wurden;
 - c) Ausländer hinsichtlich ihrer Tätigkeiten in diplomatischen oder berufskonsularischen Vertretungen oder in mit diplomatischen Vorrechten ausgestatteten zwischenstaatlichen Organisationen oder in ständigen Vertretungen bei solchen Organisationen oder hinsichtlich ihrer Tätigkeiten als Bedienstete solcher Ausländer;
 - d) Ausländer hinsichtlich ihrer seelsorgerischen Tätigkeiten im Rahmen von gesetzlich anerkannten Kirchen und Religionsgesellschaften;
 - e) Ausländer hinsichtlich ihrer Tätigkeiten als Besatzungsmitglieder von See- und Binnenschiffen, es sei denn, sie üben eine Tätigkeit bei einem Unternehmen mit Sitz im Bundesgebiet aus;
 - f) besondere Führungskräfte (§ 2 Abs. 5a), ihre drittstaatsangehörigen Ehegatten und Kinder (lit. l) sowie ihre ausländischen Bediensteten, die seit mindestens einem Jahr in einem direkten und rechtmäßigen Arbeitsverhältnis zur besonderen Führungskraft stehen und deren Weiterbeschäftigung unter Einhaltung der geltenden Lohn- und Arbeitsbedingungen sowie der sozialversicherungsrechtlichen Vorschriften zur Unterstützung der Führungskraft erforderlich ist;
 - g) Ausländer hinsichtlich ihrer Tätigkeiten als Berichterstatter für ausländische Medien in Wort, Ton und Bild für die Dauer ihrer Akkreditierung als Auslandskorrespondenten beim Bundeskanzleramt sowie Ausländer hinsichtlich ihrer für die Erfüllung der Aufgaben dieser Berichterstatter unbedingt erforderlichen Tätigkeiten für die Dauer ihrer Notifikation beim Bundeskanzleramt;
-- h) (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
-- i) Ausländer hinsichtlich ihrer Tätigkeit als Honorarprofessoren, Gastprofessoren, Lektoren, Instruktoren, Lehrbeauftragte oder Vertragsassistenten an österreichischen Universitäten, an der Akademie der bildenden Künste oder an Kunsthochschulen;
+(Anm.: lit. h aufgehoben durch BGBl. I Nr. 78/1997)
+- i) Ausländer hinsichtlich ihrer wissenschaftlichen Tätigkeit in der Forschung und Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst;
 - j) Ausländer hinsichtlich ihrer Tätigkeit im Rahmen von Aus- und Weiterbildungs- oder Forschungsprogrammen der Europäischen Union;
-- k) (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
-- l) EWR-Bürger, drittstaatsangehörige Ehegatten eines österreichischen Staatsbürgers oder eines anderen EWR-Bürgers sowie drittstaatsangehörige Kinder eines österreichischen Staatsbürgers oder eines anderen EWR-Bürgers (einschließlich Adoptiv- und Stiefkinder), die noch nicht 21 Jahre alt sind oder denen der österreichische Staatsbürger bzw. der EWR-Bürger Unterhalt gewährt, sofern der Ehegatte bzw. das Kind zum Aufenthalt im Bundesgebiet berechtigt sind.
-- m) (Anm.: aufgehoben durch BGBl. I Nr. 126/2002)
+(Anm.: lit. k aufgehoben durch BGBl. I Nr. 78/1997)
+- l) Freizügigkeitsberechtigte EWR-Bürger, deren drittstaatsangehörige Ehegatten und Kinder (einschließlich Adoptiv- und Stiefkinder), die noch nicht 21 Jahre alt sind oder denen der EWR-Bürger oder der Ehegatte Unterhalt gewährt, sowie drittstaatsangehörige Eltern des EWR-Bürgers und seines Ehegatten, denen der EWR-Bürger oder der Ehegatte Unterhalt gewährt, sofern sie zur Niederlassung nach dem Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005 berechtigt sind;
+- m) EWR-Bürger, die ihr Recht auf Freizügigkeit nicht in Anspruch nehmen, deren drittstaatsangehörige Ehegatten und Kinder (einschließlich Adoptiv- und Stiefkinder) sowie die drittstaatsangehörigen Ehegatten und Kinder österreichischer Staatsbürger, sofern der Ehegatte bzw. das Kind zur Niederlassung nach dem NAG berechtigt ist.
 (3) Zwischenstaatliche Vereinbarungen über die Beschäftigung von Ausländern werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
 (4) Der Bundesminister für Arbeit, Gesundheit und Soziales kann nach Anhörung des Ausländerausschusses (§ 22) durch Verordnung weitere Ausnahmen vom Geltungsbereich dieses Bundesgesetzes festlegen, sofern es sich um Personengruppen handelt, deren Beschäftigung die allgemeine Lage und Entwicklung des Arbeitsmarktes unter besonderer Berücksichtigung der Schutzinteressen der betroffenen inländischen Arbeitnehmer zuläßt.
-(5) Die Bundesregierung kann auf Vorschlag des Bundesministers für Wirtschaft und Arbeit durch Vereinbarungen mit Nachbarstaaten auf der Grundlage dieses Bundesgesetzes und auf Basis der Gegenseitigkeit Kontingente für die Beschäftigung von Schlüsselkräften (§ 2 Abs. 5) und Pendlern (§ 2 Abs. 8) festlegen. Sie hat dabei die Lage und Entwicklung des Arbeitsmarktes zu berücksichtigen und die Interessenvertretungen der Arbeitgeber und der Arbeitnehmer anzuhören. Die Bundesländer können Vorschläge zum Abschluss solcher Vereinbarungen erstatten. Die in der Niederlassungsverordnung (§ 18 FrG) festgelegte Anzahl von Quotenplätzen wird durch derartige Vereinbarungen nicht berührt.
+(5) Die Bundesregierung kann auf Vorschlag des Bundesministers für Wirtschaft und Arbeit durch Vereinbarungen mit Nachbarstaaten auf der Grundlage dieses Bundesgesetzes und auf Basis der Gegenseitigkeit Kontingente für die Beschäftigung von Schlüsselkräften (§ 2 Abs. 5) und Pendlern (§ 2 Abs. 8) festlegen. Sie hat dabei die Lage und Entwicklung des Arbeitsmarktes zu berücksichtigen und die Interessenvertretungen der Arbeitgeber und der Arbeitnehmer anzuhören. Die Bundesländer können Vorschläge zum Abschluss solcher Vereinbarungen erstatten. Die in der Niederlassungsverordnung (§ 13 NAG) festgelegte Anzahl von Quotenplätzen wird durch derartige Vereinbarungen nicht berührt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40067686","since":"2006-01-01","amended_by":"BGBl. I Nr. 101/2005"} -->
@@ -174,11 +174,11 @@ es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ableh
 <!-- {"label":"§ 5","id":"NOR40071675","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
 
 Kontingente für die befristete Zulassung von Ausländern
-§ 5. (1) Im Falle eines vorübergehenden zusätzlichen Arbeitskräftebedarfs, der aus dem im Inland verfügbaren Arbeitskräftepotenzial nicht abgedeckt werden kann, ist der Bundesminister für Wirtschaft und Arbeit ermächtigt, innerhalb des hiefür nach der Niederlassungsverordnung (§ 18 FrG) vorgegebenen Rahmens jeweils mit Verordnung zahlenmäßige Kontingente
+§ 5. (1) Im Falle eines vorübergehenden zusätzlichen Arbeitskräftebedarfs, der aus dem im Inland verfügbaren Arbeitskräftepotenzial nicht abgedeckt werden kann, ist der Bundesminister für Wirtschaft und Arbeit ermächtigt, innerhalb des hiefür nach der Niederlassungsverordnung (§ 13 NAG) vorgegebenen Rahmens jeweils mit Verordnung zahlenmäßige Kontingente
 - 1. für eine zeitlich befristete Zulassung ausländischer Arbeitskräfte in einem bestimmten Wirtschaftszweig, in einer bestimmten Berufsgruppe oder Region oder
 - 2. für die kurzfristige Zulassung ausländischer Erntehelfer, die zur sichtvermerksfreien Einreise in das Bundesgebiet berechtigt sind,
 festzulegen.
-(1a) Die nach § 18 FrG festgelegte Höchstzahl für befristet zugelassene ausländische Arbeitskräfte darf im gewichteten Jahresdurchschnitt nicht überschritten werden; zeitlich begrenzte Überschreitungen dieser Höchstzahl sind zulässig, sofern der Jahresdurchschnitt insgesamt nicht überschritten wird.
+(1a) Die nach § 13 NAG festgelegte Höchstzahl für befristet zugelassene ausländische Arbeitskräfte darf im gewichteten Jahresdurchschnitt nicht überschritten werden; zeitlich begrenzte Überschreitungen dieser Höchstzahl sind zulässig, sofern der Jahresdurchschnitt insgesamt nicht überschritten wird.
 (2) Den Ländern ist die Möglichkeit zu geben, bei der Festlegung von Kontingenten gemäß Abs. 1 Vorschläge über deren Höhe nach Anhörung der Interessenvertretungen der Arbeitgeber und der Arbeitnehmer auf Landesebene sowie unter Berücksichtigung der regionalen Lage und Entwicklung des Arbeitsmarktes zu erstatten. Der Bundesminister für Wirtschaft und Arbeit hat auf die Vorschläge der Länder Bedacht zu nehmen.
 (3) Im Rahmen der gemäß Abs. 1 festgelegten Kontingente dürfen Beschäftigungsbewilligungen
 - 1. für befristet beschäftigte Ausländer mit einer Geltungsdauer von höchstens sechs Monaten und
@@ -186,6 +186,7 @@ festzulegen.
 erteilt werden. Ausländer, die bereits über einen Aufenthaltstitel verfügen oder Niederlassungsfreiheit genießen, sind dabei zu bevorzugen. Der Bundesminister für Wirtschaft und Arbeit kann festlegen, dass Beschäftigungsbewilligungen für Ausländer gemäß Z 1 um höchstens sechs Monate verlängert werden dürfen, sofern der Arbeitskräftebedarf des Arbeitgebers weiter besteht und nicht anderweitig abgedeckt werden kann. Im Falle einer durchgehenden Beschäftigung bis zu einem Jahr darf eine neue Beschäftigungsbewilligung für denselben Ausländer jedoch frühestens zwei Monate nach Beendigung der letzten bewilligten Beschäftigung erteilt werden.
 (4) Im Falle einer nicht durchgehenden Beschäftigung dürfen für einen Ausländer Beschäftigungsbewilligungen im Rahmen von Kontingenten gemäß Abs. 1 und 2 nur für eine Gesamtdauer von zwölf Monaten innerhalb von 14 Monaten erteilt werden.
 (5) Für Ausländer, die über einen Aufenthaltstitel zum Zweck des Studiums oder einer Schulausbildung verfügen, dürfen Beschäftigungsbewilligungen im Rahmen von Kontingenten gemäß Abs. 1 und 2 nur für eine Gesamtdauer von höchstens drei Monaten pro Kalenderjahr erteilt werden.
+(5a) Für Ausländer, die über keinen Aufenthaltstitel verfügen und keine Niederlassungsfreiheit genießen, jedoch an sich zur sichtvermerksfreien Einreise berechtigt sind, dürfen Beschäftigungsbewilligungen im Rahmen eines Kontingents gemäß Abs. 1 nur nach Vorlage einer fremdenpolizeilichen Unbedenklichkeitsbescheinigung (§ 31 Abs. 2 FPG) erteilt werden. Mit der Vorlage dieser Bescheinigung gilt § 4 Abs. 3 Z 7 als erfüllt.
 (6) Beschäftigungsbewilligungen mit einer Geltungsdauer von höchstens sechs Wochen, die für einen an sich zur sichtvermerksfreien Einreise berechtigten Ausländer erteilt werden, sind in dessen Reisedokument ersichtlich zu machen.
 
 ## § 6
