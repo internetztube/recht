@@ -153,9 +153,9 @@ in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag 
 (4) Die im Abs. 1 Z 4 bis 7 genannten Teile der Anmeldung sind in zwei Ausfertigungen vorzulegen. Sie können auch in englischer oder in französischer Sprache abgefasst sein. Werden Teile der Anmeldung in englischer oder französischer Sprache abgefasst, so ist der Anmelder im Rahmen der Gesetzmäßigkeitsprüfung aufzufordern, innerhalb der im § 18 Abs. 2 vorgesehenen Frist eine Übersetzung ins Deutsche vorzulegen. Diese Übersetzung ist dem Anmeldeverfahren zugrunde zu legen; ihre Richtigkeit wird im Anmeldeverfahren nicht geprüft.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12037463","since":"1994-04-01"} -->
+<!-- {"label":"§ 15","id":"NOR40070510","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2005"} -->
 
-§ 15. Durch Verordnung sind Form und Inhalt der Anmeldung näher zu regeln. Dabei ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der Ausgabe der Gebrauchsmusterschrift Bedacht zu nehmen.
+§ 15. Durch Verordnung des Präsidenten des Patentamtes sind Form und Inhalt der Anmeldung näher zu regeln. Dabei ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der Ausgabe der Gebrauchsmusterschrift Bedacht zu nehmen.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40059624","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -190,11 +190,11 @@ eine Gebrauchsmusteranmeldung einreichen und als Anmeldetag der Gebrauchsmustera
 § 16b. Dem Anmelder steht innerhalb einer Frist von zwölf Monaten nach dem Anmeldetag einer früheren Patent- oder Gebrauchsmusteranmeldung, die bei einer Anmeldestelle eingereicht wurde, die nicht vom Geltungsbereich einer zwischenstaatlichen Vereinbarung über die Anerkennung der Priorität erfaßt ist, für eine dieselbe Erfindung betreffende spätere Gebrauchsmusteranmeldung im Inland das Recht der Priorität der früheren Patent- oder Gebrauchsmusteranmeldung zu, wenn eine entsprechende Gegenseitigkeit mit dieser Anmeldestelle durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt ist. Die Voraussetzungen und die Wirkungen dieses Prioritätsrechtes entsprechen denen des Artikels 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40059626","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40070511","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2005"} -->
 
 § 17. (1) Die auf Grund der §§ 16a oder 16b oder von zwischenstaatlichen Vereinbarungen eingeräumten Prioritätsrechte sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
 (2) Die Prioritätserklärung ist innerhalb von zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die beanspruchte Priorität berichtigt werden.
-(3) Hängt die Aufrechterhaltung des Gebrauchsmusters davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
+(3) Hängt die Aufrechterhaltung des Gebrauchsmusters davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
 (4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, auf amtliche Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
 ## § 18
@@ -436,7 +436,7 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 § 41. Wer in seinem Gebrauchsmuster verletzt worden ist, hat Anspruch auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe des Gewinnes, Rechnungslegung und Anspruch auf Auskunft über die Herkunft und den Vertriebsweg; auch wer eine solche Verletzung zu besorgen hat, hat Anspruch auf Unterlassung. Die §§ 147 bis 157 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40059643","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 42","id":"NOR40071368","since":"2006-01-01","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 § 42. (1) Wer ein Gebrauchsmuster verletzt, ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat gewerbsmäßig begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist der Inhaber oder Leiter eines Unternehmens zu bestrafen, der eine im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangene Gebrauchsmusterverletzung nicht verhindert.
