@@ -99,7 +99,7 @@ language_status: "official"
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
 - 2. je ein Vertreter der im Nationalrat vertretenen Parteien,
-- 3. drei Vertreter des Bundesministeriums für soziale Sicherheit und Generationen sowie ein Vertreter des Bundesministeriums für Finanzen.
+- 3. je ein Vertreter des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz, des Bundesministeriums für Finanzen, des Bundesministeriums für Gesundheit und Frauen sowie des Bundesministeriums für Wirtschaft und Arbeit,
 - 4. zwei Vertreter der Bundesländer,
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
