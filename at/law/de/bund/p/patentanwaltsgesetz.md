@@ -174,13 +174,13 @@ language_status: "official"
 (2) Die Eignungsprüfung hat, wenn der Prüfungskandidat die europäische Eignungsprüfung erfolgreich abgelegt hat, diesem Umstand Rechnung zu tragen. Ebenso ist zu berücksichtigen, dass der Prüfungswerber in einem anderen EWR-Staat bereits über die berufliche Qualifikation für die Ausübung eines patentanwaltlichen Berufs verfügt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40022652","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40070565","since":"2006-01-01","amended_by":"BGBl. I Nr. 131/2005"} -->
 
 **ABSCHNITT III**
 **Rechte und Pflichten der Patentanwälte**
 § 16. (1) Der Patentanwalt ist zur berufsmäßigen Beratung auf dem Gebiet des Erfindungs-, Sortenschutz-, Halbleiterschutz-, Kennzeichen- und Musterwesens, ferner zur berufsmäßigen Vertretung vor dem Patentamt und vor dem Obersten Patent- und Markensenat sowie in Angelegenheiten des Sortenschutzes vor den zuständigen Verwaltungsbehörden berechtigt.
 (2) In Rechtsstreitigkeiten, deren Gegenstand Angelegenheiten des Abs. 1 sind, ist auf Antrag einer Partei ihrem Patentanwalt das Wort zu gestatten.
-(3) Patentanwälte, die in Ausübung ihrer Berufstätigkeit an mündlichen Verhandlungen vor der Nichtigkeitsabteilung oder Beschwerdeabteilung des Patentamts teilnehmen, sind zum Tragen eines Amtskleides berechtigt. Durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie werden die näheren Bestimmungen über die Form des Amtskleides getroffen.
+(3) Patentanwälte, die in Ausübung ihrer Berufstätigkeit an mündlichen Verhandlungen vor der Nichtigkeitsabteilung oder Beschwerdeabteilung des Patentamtes teilnehmen, sind zum Tragen eines Amtskleides berechtigt. Durch Verordnung des Präsidenten des Patentamtes werden die näheren Bestimmungen über die Form des Amtskleides getroffen.
 (4) Der Patentanwalt ist zur berufsmäßigen Erstellung von Gutachten und zur Tätigkeit als Sachverständiger auf den im Abs. 1 genannten Gebieten berechtigt.
 
 ## § 16a
