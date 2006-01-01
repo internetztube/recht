@@ -199,11 +199,11 @@ Verletzung von Halbleiterschutzrechten
 (2) Einstweilige Verfügungen können erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen. Das Gericht kann bei Vorliegen rücksichtswürdiger Gründe eine von ihm erlassene einstweilige Verfügung aufheben, wenn der Gegner angemessene Sicherheit leistet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40059599","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40071364","since":"2006-01-01","amended_by":"BGBl. I Nr. 151/2005"} -->
 
 § 22. (1) Wer ein Halbleiterschutzrecht verletzt (§ 6), ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat gewerbsmäßig begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist der Inhaber oder Leiter eines Unternehmens zu bestrafen, der eine im Betrieb des Unternehmens von einem Bediensteten oder Beauftragten begangene Verletzung eines Halbleiterschutzrechtes nicht verhindert.
-(3) Ist der Inhaber des Unternehmens nach Abs. 2 eine Gesellschaft, eine Genossenschaft, ein Verein oder ein anderes, nicht zu den physischen Personen gehöriges Rechtssubjekt, so ist Abs. 2 auf die Organe anzuwenden, wenn sie sich einer solchen Unterlassung schuldig gemacht haben. Für die über die Organe verhängten Geldstrafen haftet der Inhaber des Unternehmens zur ungeteilten Hand mit dem Verurteilten.
+(3) Ist der Inhaber des Unternehmens nach Abs. 2 eine Gesellschaft, eine Genossenschaft, ein Verein oder ein anderes, nicht zu den physischen Personen gehöriges Rechtssubjekt, so ist Abs. 2 auf die Organe anzuwenden, wenn sie sich einer solchen Unterlassung schuldig gemacht haben.
 (4) Abs. 1 ist auf Bedienstete oder Beauftragte nicht anzuwenden, die die Handlung im Auftrag ihres Dienstgebers oder Auftraggebers vorgenommen haben, sofern ihnen wegen ihrer wirtschaftlichen Abhängigkeit nicht zugemutet werden konnte, die Vornahme dieser Handlungen abzulehnen.
 (5) Die Verfolgung erfolgt nur auf Verlangen des Verletzten.
 (6) Für das Strafverfahren gelten die §§ 160 und 161 des Patentgesetzes 1970 sinngemäß.
