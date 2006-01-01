@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40047070","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40065530","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 Entstehung der Gebührenpflicht
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -48,9 +48,8 @@ außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhalts
 Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§ 11 Grunderwerbsteuergesetz 1987) oder der Schenkungssteuer (§ 23a Erbschafts- und Schenkungssteuergesetz 1955) wird der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit. b Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der Schenkungssteuer maßgebenden Zeitpunkt begründet;
 - 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von
 Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
-- 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1 und 6 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung;
-- 7. hinsichtlich der in Tarifpost 14 Z 3 bis 5 und 8 bis 10
-angeführten Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
+- 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung;
+- 7. hinsichtlich der in Tarifpost 14 Z 3, 4, 8, 9 und 10 angeführten Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
 - 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
 - 7b. hinsichtlich der in Tarifpost 14 Z 3a angeführten Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG mit der erstmaligen Inanspruchnahme der Eintragungsmöglichkeit und sodann mit dem Beginn des jeweils folgenden Kalenderjahres;
 - 8. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Grundbuchs-, Firmenbuch- und Schiffsregisterauszügen mit deren Bestellung (Veranlassung);
@@ -377,7 +376,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40058775","since":"2005-01-02","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40065531","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -850,7 +849,7 @@ Zu Z II:
 für dieselbe Forderung an mehreren Schiffen erworben werden.
 Zu Z III:
 - 17. Die Gebühren für Abfragen nach den §§ 33 ff. FBG bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
-- 17a. Ausdrucke aus der durch das Bundesministerium für Justiz im Rahmen der Firmenbuchdatenbank geführten Liste der zugelassenen Revisoren gemäß § 13 Abs. 2 GenRevG 1997 unterliegen der Gebühr nach Tarifpost 10 III. Die Anmerkung 17 und die auf Grund dieser Anmerkung erlassene Verordnung gelten auch für diese Ausdrucke.
+- 17a. (Anm.: aufgehoben durch BGBl. I Nr. 59/2005)
 - 18. Soweit Firmenbuchauszüge aus dem händisch geführten Firmenbuch
 hergestellt werden, sind die Vorschriften für Schiffsregisterauszüge sinngemäß anzuwenden.
 - 19. Ergänzungen, die einem bereits ausgefertigten
@@ -1071,12 +1070,8 @@ I SDG in jedem Kalenderjahr I 150 Euro
 I 4. für Anträge um Eintragung in die Liste der I 69 Euro
 I Verteidiger in Strafsachen(§ 39 Abs. 3 StPO I
 I 1975). I
-I 5. für Anträge um Eintragung in die Liste der I
-I zugelassenen Revisoren (§ 13 Abs. 2 I
-I GenRevG 1997), I 69 Euro
-I 6. für die Entscheidung über den Antrag auf I
-I Anerkennung als Revisionsverband (§ 19 Abs. 1 I
-I GenRevG 1997). I 960 Euro
+I 5. (Anm.: aufgehoben durch BGBl. I Nr. 59/2005)
+I 6. (Anm.: aufgehoben durch BGBl. I Nr. 59/2005)
 7. für Veröffentlichungen in der
 Insolvenzverwalterliste (§ 15 des
 Insolvenzrechtseinführungsgesetzes)
