@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40059365","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40069457","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -26,7 +26,7 @@ Gebarung Arbeitsmarktpolitik
 sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
 - 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice [§ 41 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG)], BGBl. Nr. 313/1994,
-- 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG und nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998,
+- 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG, nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, und nach dem Beschäftigungsförderungsgesetz (BeFG), BGBl. I Nr. 114/2005,
 - 3. für Leistungen nach dem AlVG,
 - 4. für Leistungen nach dem Sonderunterstützungsgesetz (SUG), BGBl. Nr. 642/1973,
 - 5. für Kurzarbeitsbeihilfen nach dem Arbeitsmarktförderungsgesetz (AMFG), BGBl. Nr. 31/1969,
@@ -36,7 +36,7 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 - 9. für Aufwendungen des Bundesministers für Wirtschaft und Arbeit gemäß § 59 AMSG bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
 - 10. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz (BSchEG), BGBl. Nr. 129/1957,
 - 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 1,
-- 12. für Überweisungen an Träger der Pensionsversicherung gemäß § 6 Abs. 2 und
+- 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Hauptverbandes der Sozialversicherungsträger nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005, und
 - 13. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
 (3) Kurzarbeitsbeihilfen nach dem AMFG und Beihilfen nach dem AMSG können aus dem für Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 vorgesehenen Aufwand bedeckt werden.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
@@ -123,13 +123,13 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 (2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40059367","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40069458","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
 
 Sonstige Beiträge und Überweisungen
 § 6. (1) Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
-(2) Das Arbeitsmarktservice hat in den Jahren 2005 und 2006 unter der Voraussetzung, dass § 44 Abs. 1 Z 13 ASVG in der Fassung des Pensionsharmonisierungsgesetzes noch nicht anzuwenden ist, aus der Gebarung Arbeitsmarktpolitik je 228 000 000 Euro an die Pensionsversicherungsanstalt zur pauschalen Abgeltung der Aufwendungen für vorzeitige Alterspensionen bei Arbeitslosigkeit zu überweisen.
-(3) Das Arbeitsmarktservice ist berechtigt, im Jahr 2005 bis zu 6 800 000 Euro und im Jahr 2006 bis zu 20 100 000 Euro aus den für Zwecke der unternehmensbezogenen Arbeitsmarktförderung nicht verwendeten Mitteln für Leistungen gemäß § 1 Abs. 2 Z 2 zu verwenden.“
-(4) Das Arbeitsmarktservice hat ab dem Jahr 2007 aus der Gebarung Arbeitsmarktpolitik für Zwecke der unternehmensbezogenen Arbeitsmarktförderung einen 21 801 850 Euro nicht übersteigenden Betrag in jener Höhe, um den die erforderlichen Zahlungen den Bundesvoranschlag für diesen Zweck überschreiten, an den Bund zu überweisen.
+(2) Das Arbeitsmarktservice ist berechtigt, im Jahr 2005 bis zu 6 800 000 Euro und im Jahr 2006 bis zu 20 100 000 Euro aus den für Zwecke der unternehmensbezogenen Arbeitsmarktförderung nicht verwendeten Mitteln für Leistungen gemäß § 1 Abs. 2 Z 2 zu verwenden.
+(3) Das Arbeitsmarktservice hat ab dem Jahr 2007 aus der Gebarung Arbeitsmarktpolitik für Zwecke der unternehmensbezogenen Arbeitsmarktförderung einen 21 801 850 Euro nicht übersteigenden Betrag in jener Höhe, um den die erforderlichen Zahlungen den Bundesvoranschlag für diesen Zweck überschreiten, an den Bund zu überweisen.
+(4) Der Bundesminister für Wirtschaft und Arbeit ist berechtigt, dem Arbeitsmarktservice in den Jahren 2006 und 2007 für Zwecke des Kombilohnes (§ 34a AMSG) und für Maßnahmen nach dem BeFG bis zu 285 Mio. Euro zur Verfügung zu stellen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40059368","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
