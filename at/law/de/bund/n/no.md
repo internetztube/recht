@@ -28,15 +28,13 @@ language_status: "official"
 § 2. Die von Notaren aufgenommenen Notariatsurkunden (Notariatsacte, Notariatsprotokolle und notarielle Beurkundungen), sowie die nach diesem Gesetze ertheilten Ausfertigungen sind, wenn bei der Aufnahme und Ausfertigung alle als wesentlich vorgeschriebenen Förmlichkeiten beobachtet worden sind, öffentliche Urkunden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40015651","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 3","id":"NOR40072098","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 3. (1) Ein Notariatsakt ist wie ein vor Gericht abgeschlossener Vergleich exekutionsfähig, wenn
+§ 3. Ein Notariatsakt ist wie ein vor Gericht abgeschlossener Vergleich exekutionsfähig, wenn
 - a) darin eine Verpflichtung zu einer Leistung oder Unterlassung festgestellt wird; ausgenommen ist die Verpflichtung zur Räumung einer Wohnung oder einzelner Wohnungsbestandteile, sofern es sich nicht um die Räumung durch den Eigentümer oder Miteigentümer der Liegenschaft handelt;
 - b) die Person des Berechtigten und des Verpflichteten, der Rechtstitel, der Gegenstand, die Art, der Umfang und die Zeit der Leistung oder Unterlassung zu entnehmen sind;
 - c) über die Verpflichtung nach lit. a ein Vergleich zulässig ist;
-- d) der Verpflichtete in diesem oder in einem gesonderten Notariatsakt zugestimmt hat, daß der Notariatsakt sofort vollstreckbar sein soll.
-(2) (Anm.: aufgehoben durch BGBl. Nr. 692/1993)
-(3) (Anm.: aufgehoben durch BGBl. Nr. 139/1962)
+- d) der Verpflichtete in diesem oder in einem gesonderten Notariatsakt erklärt hat, dass der Notariatsakt sofort vollstreckbar sein soll (Vollstreckungsunterwerfung). Diese Erklärung bedarf zu ihrer Rechtswirksamkeit nicht der Annahme durch den Berechtigten. Wird eine Privaturkunde nur vom Verpflichteten notariell bekräftigt (§ 54 Abs. 1), so ist dessen Vollstreckungsunterwerfung im hierüber errichteten Notariatsakt für die Vollstreckbarkeit seiner notariell bekräftigten Verpflichtung ausreichend.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40015652","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
@@ -66,7 +64,7 @@ language_status: "official"
 (5) Auch bei Besorgung dieser Geschäfte unterstehen die Notare der Aufsicht und Disziplinargewalt der im X. Hauptstück bezeichneten Behörden nach den dort angeführten Vorschriften.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40015655","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40072099","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **II. Hauptstück Verleihung und Erlöschen des Amtes eines Notars, Urlaub.**
 § 6. (1) Zur Erlangung einer Notarstelle wird erfordert, daß der Bewerber
@@ -78,11 +76,10 @@ language_status: "official"
 (2) Von der Dauer der praktischen Verwendung im Sinn des Abs. 1 Buchstabe d sind mindestens drei Jahre als Notariatskandidat nach Ablegung der Notariatsprüfung zu verbringen. Die übrige Zeit kann als Notariatskandidat, Rechtspraktikant, Richteramtsanwärter, Richter, Staatsanwalt, Rechtsanwaltsanwärter, Rechtsanwalt, als rechtskundiger Beamter beim Bundesministerium für Justiz oder bei der Finanzprokuratur oder als rechtskundiger Angestellter der Österreichischen Notariatskammer, einer Notariatskammer oder der Versicherungsanstalt des österreichischen Notariates verbracht werden.
 (3) Auf die Dauer der praktischen Verwendung, die nicht zwingend als Notariatskandidat zu verbringen ist, sind anzurechnen:
 - 1. Zeiten einer den im Abs. 2 genannten rechtsberuflichen Tätigkeiten gleichartigen praktischen Verwendung im Ausland sowie einer rechtsberuflichen Verwendung im Inland oder im Ausland bei einer Verwaltungsbehörde, an einer Hochschule oder bei einem Wirtschaftsprüfer und Steuerberater, wenn diese Verwendungen für die Ausübung des Notariatsberufs dienlich gewesen sind, bis zu einem Höchstausmaß von insgesamt einem Jahr;
-- 2. Zeiten eines auf Grund einer gesetzlichen Pflicht geleisteten österreichischen Wehrdienstes oder Zivildienstes zur Gänze;
-Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von insgesamt einem Jahr;
+- 2. Zeiten eines auf Grund einer gesetzlichen Pflicht oder freiwillig geleisteten österreichischen Wehrdienstes oder Zivildienstes bis zu einem Höchstausmaß von insgesamt einem Jahr;
 - 3. Zeiten des Doktoratsstudiums bis zum Höchstausmaß von einem Jahr, wenn an einer inländischen Universität der akademische Grad eines Doktors der Rechtswissenschaften nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, erlangt wurde;
-- 4. Zeiten eines als Notariatskandidat angetretenen Karenzurlaubs nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder dem Eltern-Karenzurlaubsgesetz, BGBl. Nr. 651/1989, im Höchstausmaß von insgesamt einem Jahr.
-(3a) Zeiten als Notariatskandidat, die in Form einer zumindest die Hälfte der Normalarbeitszeit umfassenden Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder dem Eltern-Karenzurlaubsgesetz, BGBl. Nr. 651/1989, verbracht werden, sind im Ausmaß der tatsächlich geleisteten Tätigkeit zu berücksichtigen.
+- 4. Zeiten einer als Notariatskandidat angetretenen Karenz nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, im Höchstausmaß von insgesamt einem Jahr.
+(3a) Zeiten als Notariatskandidat, die in Form einer Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, verbracht werden, sind im Ausmaß der tatsächlich geleisteten Tätigkeit anzurechnen. Wird die Teilzeitbeschäftigung vor Vollendung des ersten Lebensjahres des Kindes anstelle von Karenz in Anspruch genommen, sind die Zeiten einer solchen Teilzeitbeschäftigung ohne Berücksichtigung der tatsächlich geleisteten Tätigkeit bis zum Höchstausmaß von insgesamt einem Jahr anzurechnen.
 (4) Eine mehrfache Berücksichtigung von Zeiten nach Abs. 2 und 3 ist ausgeschlossen. Über die Anrechnung von Zeiten nach Abs. 3 hat die Notariatskammer auf Antrag des Anrechnungswerbers zu entscheiden. Dieser Antrag ist bei sonstigem Anspruchsverlust spätestens sechs Monate nach der ersten auf die betreffende Anrechnungszeit folgenden Eintragung oder Wiedereintragung in das Verzeichnis der Notariatskandidaten zu stellen.
 (5) Erfüllt ein geeigneter Bewerber um die zu besetzende Stelle alle gesetzlichen Voraussetzungen mit Ausnahme der Dauer der praktischen Verwendung, so genügt zur Erlangung dieser Stelle eine praktische Verwendung in der Dauer von vier Jahren, wenn sonst kein geeigneter, allen gesetzlichen Voraussetzungen entsprechender Bewerber vorhanden ist. Von diesen vier Jahren müssen ohne Rücksicht auf den Zeitpunkt der Ablegung der Notariatsprüfung mindestens zwei Jahre als Notariatskandidat verbracht worden sein. Die übrige Zeit kann auch in einer anderen der im Abs. 2 angeführten Verwendungen verbracht worden sein. Nach Abs. 3 angerechnete Zeiten sind hiebei nicht zu berücksichtigen.
 
@@ -113,16 +110,16 @@ Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von
 (5) Eine Versetzung von Amts wegen ist unzulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40015660","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40072124","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 11. (1) Die Bewerbungsgesuche sind gemeinsam mit den zum Nachweis der Erfüllung der Erfordernisse des § 6 beizubringenden Belegen an die ausschreibende Notariatskammer zu richten.
 (2) Die Notariatskammer hat einen Besetzungsvorschlag zu machen und ihn dem Präsidenten des Gerichtshofs erster Instanz, in dessen Sprengel die zu besetzende Stelle gelegen ist, zuzuleiten. Der Präsident des Gerichtshofs erster Instanz hat den Vorschlag mit einem vom Personalsenat des Gerichtshofs erster Instanz zu beschließenden Besetzungsvorschlag dem Präsidenten des Oberlandesgerichts vorzulegen, der beide Vorschläge mit einem vom Personalsenat des Oberlandesgerichts zu beschließenden Besetzungsvorschlag dem Bundesminister für Justiz vorzulegen hat. Die Besetzungsvorschläge haben, soweit geeignete Bewerber vorhanden sind, drei Bewerber in einer bestimmten Reihung zu enthalten; die übrigen Bewerber sind gesondert anzuführen. Sind am selben Amtssitz mehrere Notarstellen zu besetzen, so hat der Besetzungsvorschlag doppelt so viele Personen zu umfassen, als Notare zu ernennen sind.
 (3) Bei der Prüfung der Eignung eines Bewerbers für die Aufnahme in die Besetzungsvorschläge und bei seiner Reihung sind zu berücksichtigen:
 - 1. die Vertrauenswürdigkeit;
-- 2. das Maß seiner Eignung für die Führung der zu besetzenden Notarstelle;
+- 2. das Maß seiner Eignung für die Führung der zu besetzenden Notarstelle, wobei insbesondere auf eine Praxis an der ausgeschriebenen Notarstelle Bedacht zu nehmen ist;
 - 3. der Erfolg seiner bisherigen Verwendung, die besonderen Verdienste sowie sein Verhalten;
 - 4. die Dauer der praktischen Verwendung im Sinn des § 6 Abs. 1 lit. d, besonders als Notariatskandidat, oder seine allfällige Amtszeit als Notar;
-- 5. die bewiesenen Fähigkeiten und Kenntnisse, wobei insbesondere auch darauf Bedacht zu nehmen ist, ob der Bewerber ein weiteres für die Ausübung des Notarberufs dienliches Studium mit einem akademischen Grad abgeschlossen oder eine Dolmetscherbefähigung im Sinn des § 62 erworben hat;
+- 5. die bewiesenen Fähigkeiten und Kenntnisse, wobei insbesondere auch darauf Bedacht zu nehmen ist, ob der Bewerber ein weiteres Studium oder ein Post-Graduate-Studium an einer in- oder ausländischen Bildungseinrichtung mit einem akademischen Grad oder einen akademischen Lehrgang abgeschlossen hat, sofern all diese Ausbildungen für die Ausübung des Notarberufs dienlich sind, ob er in die vom Bundesminister für Justiz geführte Liste der Mediatoren eingetragen ist oder eine Dolmetscherbefähigung im Sinne des § 62 erworben hat;
 - 6. die im Bewerbungsgesuch abgegebene Verpflichtungserklärung, gemeinsam mit einem oder mehreren am Amtssitz der zu besetzenden Notarstelle bereits ernannten Notaren oder gemeinsam mit einem oder mehreren anderen Bewerbern um eine andere Notarstelle an diesem Amtssitz eine Gesellschaft im Sinn der §§ 22 bis 29 für die Dauer von mindestens sechs Jahren ab Amtsantritt einzugehen, sofern auch entsprechende Verpflichtungserklärungen der vorgesehenen Gesellschafter angeschlossen sind;
 - 7. im Fall der Gleichwertigkeit der Bewerber nach den Z 1 bis 6 die persönlichen Verhältnisse.
 (4) Die Besetzungsvorschläge sind zu begründen.
@@ -179,26 +176,26 @@ Zeiten eines freiwillig geleisteten Wehrdienstes bis zu einem Höchstausmaß von
 (2) Der Eintritt dieser Rechtsfolge ist durch das Bundesministerium für Justiz nach Anhörung der Notariatskammer festzustellen. Zugleich ist die Enthebung vom bisherigen Amt auszusprechen. Die Notariatskammer hat dem Bundesministerium für Justiz anzuzeigen, wenn die Frist nach dem ersten Absatz nicht eingehalten wurde.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40015668","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 19","id":"NOR40072128","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 19. (1) Das Amt eines Notars erlischt:
-- a) infolge der dem Bundesministerium für Justiz schriftlich anzuzeigenden unbedingten Zurücklegung;
+- a) der dem Bundesministerium für Justiz und der Notariatskammer anzuzeigenden, unwiderruflichen und unbedingten Zurücklegung zu einem bestimmten Zeitpunkt;
 - b) durch den Übertritt zur Rechtsanwaltschaft oder zu einem nach § 7 Abs. 1 mit dem Notariat nicht vereinbaren Amt;
 - c) durch den Verlust der österreichischen Staatsbürgerschaft;
-- d) durch den Verlust der freien Vermögensverwaltung;
+- d) durch die rechtskräftige Eröffnung eines Insolvenzverfahrens oder die rechtskräftige Abweisung eines Antrags auf Eröffnung eines Konkursverfahrens mangels kostendeckenden Vermögens;
 - e) mit Ablauf des 31. Jänner nach dem Kalenderjahr, in dem der Notar das 70. Lebensjahr vollendet hat;
 - f) durch eine von einem inländischen Gericht ausgesprochene Verurteilung wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe;
-- g) infolge der bleibenden Unfähigkeit zur Führung des Notariats wegen körperlicher oder geistiger Gebrechen (§ 183);
+- g) durch die rechtskräftige Bestellung eines Sachwalters oder infolge der bleibenden Unfähigkeit zur Führung des Notariats wegen körperlicher oder geistiger Gebrechen (§ 183);
 - h) infolge eines auf Entsetzung vom Amte lautenden Disziplinarerkenntnisses;
 - i) durch den Tod des Notars.
-(2) Das Bundesministerium für Justiz hat in den im Abs. 1 lit. a bis f genannten Fällen nach Anhörung der Notariatskammer die Enthebung des Notars vom Amt auszusprechen; die Notariatskammer hat die unter lit. b bis i genannten Fälle dem Bundesministerium für Justiz unverzüglich anzuzeigen.
-(3) Das Bundesministerium für Justiz hat die Enthebung der Notariatskammer, dem Oberlandesgerichtspräsidenten und den diesem unterstellen Gerichtshöfen erster Instanz mitzuteilen.
+(2) Das Bundesministerium für Justiz hat in den in Abs. 1 lit. b bis d und lit. f genannten Fällen nach Anhörung der Notariatskammer die Enthebung des Notars vom Amt auszusprechen; die Notariatskammer hat die unter lit. b bis i genannten Fälle dem Bundesministerium für Justiz unverzüglich anzuzeigen.
+(3) Das Bundesministerium für Justiz hat die Enthebung in den Fällen des Abs. 1 lit. b bis d und f sowie das Erlöschen des Amtes in den Fällen des Abs. 1 lit. a, e und i den Präsidenten des Oberlandesgerichts sowie der diesem unterstellten Landesgerichte, die Enthebung überdies der Notariatskammer, mitzuteilen.
 (4) Das Verfahren wegen Unfähigkeit (Abs. 1 lit. g) und bei der Entsetzung eines Notars im Disziplinarwege (Abs. 1 lit. h) ist im X. Hauptstück geregelt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40015669","since":"1963-01-01","amended_by":"BGBl. Nr. 139/1962"} -->
+<!-- {"label":"§ 20","id":"NOR40072129","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 20. Jeder Notar, der sein Amt zurückgelegt (§ 19 Abs. 1 lit. a) oder nach Versetzung seine Kanzlei an seinem neuen Amtssitz nicht rechtzeitig eröffnet hat (§ 18), hat sein bisheriges Amt noch so lange fortzusetzen, bis ihm der Bescheid des Bundesministeriums für Justiz über seine Enthebung zugestellt worden ist. Wird aber der Notar bei Zurücklegung des Amtes mit einem nach der Zustellung des Enthebungsbescheides gelegenen Zeitpunkt enthoben, so hat er sein bisheriges Amt bis zu diesem Zeitpunkt fortzusetzen.
+§ 20. Jeder Notar, der sein Amt zurücklegt (§ 19 Abs. 1 lit. a) oder nach Versetzung seine Kanzlei an seinem neuen Amtssitz nicht rechtzeitig eröffnet hat (§ 18), hat sein bisheriges Amt im ersten Fall bis zu dem in seiner Resignationsanzeige genannten Zeitpunkt und im zweiten Fall solange, bis ihm der Bescheid des Bundesministeriums für Justiz über seine Enthebung zugestellt worden ist, fortzusetzen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40015670","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -381,9 +378,9 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 § 39. Jede Verletzung der durch dieses Gesetz vorgeschriebenen Amtspflichten macht den Notar strafbar und der Notar haftet den Parteien für den hiedurch verursachten Schaden. Die Strafbarkeit einer verübten Pflichtverletzung wird durch Leistung des Ersatzes nicht aufgehoben.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40015689","since":"1871-09-14"} -->
+<!-- {"label":"§ 40","id":"NOR40072134","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 40. Ein Notar kann in einer bürgerlichen Streitsache, in welcher ihm durch die bestehenden Gesetze die Parteienvertretung gestattet ist, als Proceßbevollmächtigter einer Partei nicht zugelassen werden, wenn in dem Rechtsstreite eine von ihm aufgenommene Notariatsurkunde als Beweismittel gebraucht werden soll.
+§ 40. Ein Notar kann in einer bürgerlichen Streitsache, in welcher ihm durch die bestehenden Gesetze die Parteienvertretung gestattet ist, als Proceßbevollmächtigter einer Partei nicht zugelassen werden, wenn in dem Rechtsstreite eine von ihm oder einem Gesellschafter (§§ 22 bis 29) aufgenommene Notariatsurkunde als Beweismittel gebraucht werden soll.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40015690","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -406,11 +403,11 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 (2) Die Fälle, in welchen die Aufnahme in einer fremden Sprache statt hat, bestimmt dieses Gesetz.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40015693","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 44","id":"NOR40072139","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 44. (1) Die Notariatsurkunden müssen deutlich und ohne Abkürzung geschrieben sein und Lücken durch Striche ausgefüllt werden.
-(2) Das Datum der Notariatsurkunde und andere Zeitbestimmungen, sowie Angaben von Zahlen überhaupt, sind, wenn sie zum ersten Male vorkommen, mit Buchstaben zu schreiben. Ausgenommen sind: die Angabe der Geschäftszahl, der Haus- und Katasternummern, der Grundbuchsfolien, sowie der Zahlen in Vermögens-Inventaren, Erbtheilungen, Kaufschillingsverrechnungen und Rechnungen überhaupt, wenn dieselben in eine Notariatsurkunde aufgenommen werden. Die Resultate, sowie die Beträge, welche hiernach ein Betheiligter an den andern zu fordern hat, müssen jedoch mit Buchstaben geschrieben werden.
-(3) Wird auf eine andere Urkunde Bezug genommen, so können deren Datum, etwaige Geschäftszahl oder sonstige darin vorkommende Zahlen mit Ziffern geschrieben werden.
+§ 44. (1) Die Notariatsurkunden müssen deutlich und ohne Abkürzung geschrieben sein und Lücken durch Striche ausgefüllt werden.
+(2) Das Datum der Notariatsurkunde, andere Zeitbestimmungen, Rechnungsresultate und Beträge, die ein Beteiligter vom anderen zu fordern hat, sind mit Buchstaben zu schreiben.
+(3) Wird auf eine andere Urkunde Bezug genommen, so ist Abs. 2 auf deren Daten und Beträge nicht anzuwenden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40015694","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -476,9 +473,9 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 § 53. Wollen die Parteien in den Notariatsact dunkle oder zweideutige Bestimmungen aufnehmen, welche leicht Anlaß zu einem Rechtsstreite geben könnten, oder welche von keiner rechtlichen Wirkung wären, oder ist mit Grund zu besorgen, daß eine Bestimmung die Uebervortheilung eines der Contrahenten bezwecke, so hat der Notar den Parteien diese Bedenken vorzutragen und sie angemessen zu belehren. Bestehen die Parteien dessen ungeachtet auf solchen Bestimmungen, so hat er zwar den Act aufzunehmen, in demselben aber die von ihm gemachte Vorstellung ausdrücklich anzuführen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40015703","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 54","id":"NOR40072149","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 54. (1) Wollen die an einer Urkunde Betheiligten oder Einige derselben unter sich eine bereits errichtete Privaturkunde notariell bekräftigen, so ist hierüber ein Notariatsact aufzunehmen.
+§. 54. (1) Wollen die an einer Urkunde Beteiligten oder einige derselben unter sich eine bereits errichtete Privaturkunde notariell bekräftigen oder will ein aus der Urkunde Verpflichteter seine Verpflichtung notariell bekräftigen, so ist hierüber ein Notariatsakt aufzunehmen.
 (2) Die Privaturkunde muß dem Notare vorgelegt, von ihm nach Vorschrift der §§. 34, 36, 52 und 53 geprüft, und wenn der Aufnahme des Actes kein Hinderniß entgegensteht, von ihm und den etwa zuzuziehenden Actszeugen (§. 56) unterzeichnet werden.
 (3) Die Urkunde ist sohin dem nach den allgemeinen Vorschriften aufzunehmenden Notariatsacte beizuheften und bildet mit ihrem Inhalte einen ergänzenden Bestandtheil desselben.
 
@@ -564,10 +561,11 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 § 64. Muß im Sinne des ersten Absatzes des vorhergehenden Paragraphen ein Dolmetsch beigezogen werden, so hat der Notar die Willensmeinung der Partei durch den beigezogenen Dolmetsch zu erforschen, hiernach den Notariatsact in einer der Landessprachen abzufassen und den Aufsatz der Partei durch den Dolmetsch übersetzen zu lassen. Auf Verlangen einer Partei ist durch den Dolmetsch eine Uebersetzung des Actes in die fremde Sprache der Partei zu verfassen und dem Notariatsacte beizuheften.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40015714","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 65","id":"NOR40072157","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 65. (1) Ist nach Bestimmung des §. 56 die Beiziehung von Zeugen nothwendig und wollen die Parteien einen Zeugen beiziehen, welcher der Sprache einer der Parteien oder der Sprache nicht kundig ist, in welcher der Act aufgenommen werden soll, so muß der Verhandlung ein allgemein beeideter und gerichtlich zertifizierter Dolmetscher für die betreffende Sprache, welcher die Eigenschaften eines fähigen Actszeugen besitzt, beigezogen werden.
+§ 65. (1) Ist nach Bestimmung des §. 56 die Beiziehung von Zeugen nothwendig und wollen die Parteien einen Zeugen beiziehen, welcher der Sprache einer der Parteien oder der Sprache nicht kundig ist, in welcher der Act aufgenommen werden soll, so muß der Verhandlung ein allgemein beeideter und gerichtlich zertifizierter Dolmetscher für die betreffende Sprache, welcher die Eigenschaften eines fähigen Actszeugen besitzt, beigezogen werden.
 (2) Dieser muß den Inhalt des Verhandelten dem Zeugen in Gegenwart der Parteien verständlich machen, und daß dieß geschehen, muß in dem Acte ausdrücklich angeführt werden.
+(3) Die Beiziehung eines Dolmetschers ist entbehrlich, wenn der Notar oder sein Substitut, der den Akt aufnimmt, über die für die Aufnahme eines Notariatsakts notwendige Berechtigung in Ansehung dieser Sprache verfügt (§ 62 Abs. 1) und sich keine der Parteien dagegen ausspricht. Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40015715","since":"1871-09-14"} -->
@@ -617,11 +615,11 @@ das entgegenstehende Hinderniß ausdrücklich angeführt und von den Actszeugen 
 (5) Der Notar hat die Parteien bei Errichtung des Notariatsakts auf das Nichtvorliegen einer ordnungsgemäßen Vollmacht hinzuweisen, sie über die damit verbundenen Rechtsfolgen zu belehren und dies im Akt ausdrücklich anzuführen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40015720","since":"1947-03-07","amended_by":"BGBl. Nr. 30/1947"} -->
+<!-- {"label":"§ 70","id":"NOR40072184","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **II. Abschnitt.**
 **Aufnahme von letztwilligen Anordnungen mit der Kraft gerichtlicher letztwilliger Anordnungen.**
-§ 70. Letztwillige Anordnungen, welche vor zwei Notaren oder vor einem Notare und zwei Zeugen mündlich errichtet oder schriftlich übergeben werden, sind den gerichtlichen letztwilligen Anordnungen gleichzuachten, wenn dieselben mit Beobachtung der allgemeinen Vorschriften über die Amtsführung der Notare aufgenommen, beziehungsweise entgegengenommen, und hiebei die für die Aufnahme gerichtlicher letztwilliger Anordnungen in den §§. 569, 587 bis 592 und 594 bis 596 des a. b. G. B. gegebenen Vorschriften und die in den §§. 72 und 73 dieses Gesetzes gebotenen Förmlichkeiten beobachtet worden sind.
+§ 70. Letztwillige Anordnungen, welche vor zwei Notaren oder vor einem Notare und zwei Zeugen mündlich errichtet oder schriftlich übergeben werden, sind den gerichtlichen letztwilligen Anordnungen gleichzuachten, wenn dieselben mit Beobachtung der allgemeinen Vorschriften über die Amtsführung der Notare aufgenommen, beziehungsweise entgegengenommen, und hiebei die für die Aufnahme gerichtlicher letztwilliger Anordnungen in den §§. 569, 587 bis 591 und 594 bis 596 des a. b. G. B. gegebenen Vorschriften und die in den §§. 72 und 73 dieses Gesetzes gebotenen Förmlichkeiten beobachtet worden sind.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40015721","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -783,10 +781,11 @@ g) Beurkundung von Beratungen und Beschlüssen.
 (4) Die in Urschrift zu erteilende Beurkundung kann sich auf einzelne Teile des Protokolles beschränken; dies ist in der Beurkundung ersichtlich zu machen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40045526","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 88","id":"NOR40072196","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 h) Beurkundung thatsächlicher Vorgänge.
 §. 88. (1) Zur Beurkundung anderer thatsächlicher Vorgänge, wie insbesondere von Offertverhandlungen, Auslosungen oder der Vorweisung von Gegenständen ist der Notar berufen, wenn dadurch rechtliche Wirkungen begründet werden sollen, und wenn der thatsächliche Vorgang in Gegenwart des Notars stattgehabt hat.
+(1a) Der Notar darf Beurkundungen von Gewinnspielen nur dann vornehmen, wenn sich kein Verdacht ergibt, dass das Gewinnspiel zu Zwecken des unlauteren Wettbewerbs veranstaltet wird.
 (2) Zu der im Abs. 1 genannten Beurkundung hat der Notar ein Protokoll aufzunehmen. Dieses hat die genaue Beschreibung des vor ihm stattgehabten Vorganges unter Angabe des Ortes und der Zeit, Vor- und Familiennamen der ersuchenden Partei und der sonst an dem Vorgang beteiligten Personen zu enthalten. Sofern die Voraussetzungen hiezu vorliegen (§ 55), ist auf Verlangen der ersuchenden Partei in dem Protokoll auch anzugeben, ob der Notar die ersuchende Partei oder andere am Vorgang beteiligte Personen kennt oder auf welche Art ihm die Identität bestätigt worden ist. Außer diesem Fall haftet der Notar nicht für die Identität der in dem Protokoll genannten Personen.
 (3) Das Protokoll muß von der ersuchenden Partei unterzeichnet werden. (§. 82, Absatz 2.)
 (4) Die in Urschrift zu ertheilende Beurkundung muß den ganzen Inhalt des Protokolles umfassen.
@@ -831,11 +830,11 @@ gesetzlicher Vorschriften
 § 89c. Der Notar ist berufen, auch über sonstige Tatsachen Beurkundungen oder Bestätigungen nach Maßgabe der besonderen gesetzlichen Vorschriften auszustellen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40015744","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 90","id":"NOR40072199","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 m) Beurkundungen in einer fremden Sprache
 § 90. (1) Notare oder deren Substituten, die befugt sind, in einer fremden Sprache einen Notariatsakt aufzunehmen, können in dieser Sprache auch Beurkundungen erteilen.
-(2) Auf Verlangen der Partei kann eine Beurkundung in Form eines Vermerkes (§ 76 Abs. 1 lit. a bis d) zusätzlich auch in einer fremden Sprache erfolgen, sofern der Notar oder sein Substitut die sprachliche Richtigkeit gewährleisten kann.
+(2) Auf Verlangen der Partei kann eine Beurkundung in Form eines Vermerkes (§ 76 Abs. 1 lit. a bis e, j und k) zusätzlich auch in einer fremden Sprache erfolgen, sofern der Notar oder sein Substitut die sprachliche Richtigkeit gewährleisten kann.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40015745","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -871,12 +870,13 @@ Ertheilung von Ausfertigungen, Abschriften, Auszügen und Zeugnissen.
 (3) Dritten Personen darf die Einsichtnahme, sowie die Erhebung von einfachen oder beglaubigten Abschriften nur mit Zustimmung derjenigen Interessenten, welche selbst die Einsicht oder Abschriftnahme begehren könnten, außerdem aber dann ertheilt werden, wenn sie ein rechtliches Interesse an der Sache darthun, und zugleich ein Bedenken gegen die Bewilligung nicht besteht. Verweigert der Notar wegen eines solchen Bedenkens die Einsicht oder Abschriftnahme, so kann die Partei die Beschwerde an die Notariatskammer ergreifen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40015750","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 96","id":"NOR40072202","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 96. (1) Von Notariatsakten, die letztwillige Anordnungen enthalten, können Ausfertigungen sowie beglaubigte und einfache Abschriften, von den über letztwillige Anordnungen aufgenommenen Protokollen und den dem Notar übergebenen schriftlichen letztwilligen Anordnungen können Beurkundungen sowie beglaubigte und einfache Abschriften erteilt werden.
 (2) Die im ersten Absatz genannten Ausfertigungen, Beurkundungen und Abschriften dürfen erteilt werden,
 - a) bei Lebzeiten des Erblassers nur an ihn oder an seinen mit einer gemäß § 69 beglaubigten, auf dieses Geschäft lautenden Vollmacht versehenen Machthaber;
-- b) nach dem Tode des Erblassers erst dann, wenn die letztwillige Anordnung gerichtlich kundgemacht worden ist; der Tag der Kundmachung ist auf der Ausfertigung, Beurkundung oder Abschrift anzumerken.
+- b) nach dem Tode des Erblassers erst dann, wenn die letztwillige Anordnung durch den Gerichtskommissär übernommen worden ist;
+der Tag der Übernahme der letztwilligen Anordnung ist auf der Ausfertigung, Beurkundung oder Abschrift anzumerken.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40015751","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -989,11 +989,12 @@ Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.
 (3) Die in das allgemeine Geschäftsregister einzutragenden Urkunden hat der Notar nach Maßgabe der Richtlinien nach § 140e Abs. 3 zusätzlich im „Urkundenarchiv des österreichischen Notariats” (§ 140e) zu speichern und die Übereinstimmung der Daten mit der Urschrift im Sinn des § 77 zu bestätigen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40046866","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 111","id":"NOR40072210","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 111. (1) Sobald ein Notar Kenntnis vom Tod einer Person erlangt, über deren letztwillige Anordnung (Testament, Kodizill und Widerrufserklärung), Vermächtnis-, Erb- oder Pflichtteilsvertrag beziehungsweise -verzichtsvertrag oder Aufhebung eines solchen Vertrages er einen Notariatsakt aufgenommen oder eine Urkunde gemäß § 104 oder § 5 nur in Verwahrung genommen hat, oder welche vor ihm eine solche Anordnung gemäß § 70 oder § 75 mündlich oder schriftlich errichtet hat, hat er, ohne einen Auftrag abzuwarten, die Urschrift der letztwilligen Anordnung oder Urkunde und des etwa gemäß § 73 aufgenommenen Protokolls dem zuständigen Gerichtskommissär zur Übernahme gegen Empfangsbestätigung zu übermitteln; dies gilt nicht, wenn die letztwillige Anordnung nach § 75 widerrufen, der Widerruf vom Notar angemerkt worden ist und mit dem Widerruf die ausdrückliche Erklärung verbunden wird, dass die früheren Verfügungen wieder aufleben sollen.
-(2) Der Gerichtskommissär hat unverzüglich ein Protokoll über den Zustand der allenfalls angebrachten Siegel und über die Entsiegelung aufzunehmen. Danach sind die Urschriften mit Ausnahme der gemäß § 104 oder § 5 nur in Verwahrung genommenen Urkunden dem Notar zurückzustellen.
-(3) Die Kosten der Abschriftnahme hat die Verlassenschaft zu tragen.
+§ 111. (1) Sobald ein Notar Kenntnis vom Tod einer Person erlangt, über deren letztwillige Anordnung (Testament, Kodizill und Widerrufserklärung), Vermächtnis-, Erb- oder Pflichtteilsvertrag beziehungsweise -verzichtsvertrag oder Aufhebung eines solchen Vertrages er einen Notariatsakt aufgenommen oder eine Urkunde gemäß § 104 oder § 5 nur in Verwahrung genommen hat, oder welche vor ihm eine solche Anordnung gemäß § 70 oder § 75 mündlich oder schriftlich errichtet hat, hat er, ohne einen Auftrag abzuwarten, die Urschrift der Urkunde, sofern es sich aber um eine notarielle Urkunde handelt eine beglaubigte Abschrift derselben, dem zuständigen Gerichtskommissär samt dem etwa gemäß § 73 aufgenommenen Protokoll zur Übernahme gegen Empfangsbestätigung zu übermitteln. Die Kosten der Abschriftnahme hat die Verlassenschaft zu tragen.
+(2) Eine Verpflichtung zur Übermittlung nach Abs. 1 besteht nicht, wenn die letztwillige Anordnung nach § 75 widerrufen, der Widerruf vom Notar angemerkt worden ist und mit dem Widerruf die ausdrückliche Erklärung verbunden wird, dass die früheren Verfügungen wieder aufleben sollen.
+(3) Die gemäß § 104 oder § 5 nur in Verwahrung genommenen Urkunden sind dem Notar vom Gerichtskommissär nicht zurückzustellen.
+(4) Anm.: Tritt mit 1.1.2007 in Kraft.)
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40015768","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
@@ -1127,9 +1128,9 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 § 121b. Die Bestellung zum Dauersubstituten ist auf Antrag der Notariatskammer vom Präsidenten des Gerichtshofs erster Instanz am Sitz der Notariatskammer zu widerrufen. Die Notariatskammer hat einen solchen Antrag jedenfalls zu stellen, wenn es der Notar oder Dauersubstitut verlangt.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40015782","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 122","id":"NOR40072216","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 122. (1) Ein Substitut, der nicht Notar ist, muß vor dem Antritt seines Amtes die Angelobung vor dem Präsidenten des Gerichtshofes erster Instanz ablegen, von dem er bestellt worden ist, und seine Unterschrift in der erforderlichen Anzahl von Ausfertigungen vorlegen; beides entfällt, wenn er bereits früher einmal als Substitut angelobt wurde. Er hat außerdem vor Antritt seines Amtes jedesmal das Bestehen der Haftpflichtversicherung (§ 22) nachzuweisen; der Dauersubstitut hat diesen Nachweis bloß vor seiner Bestellung (§ 120 Abs. 1) zu erbringen.
+§ 122. (1) Ein Substitut, der nicht Notar ist, muß vor dem Antritt seines Amtes die Angelobung vor dem Präsidenten des Gerichtshofes erster Instanz ablegen, von dem er bestellt worden ist, und seine Unterschrift in der erforderlichen Anzahl von Ausfertigungen vorlegen; beides entfällt, wenn er bereits früher einmal als Substitut angelobt wurde. Er hat außerdem vor Antritt seines Amtes jedesmal das Bestehen der Haftpflichtversicherung (§ 30) nachzuweisen; der Dauersubstitut hat diesen Nachweis bloß vor seiner Bestellung (§ 120 Abs. 1) zu erbringen.
 (2) Der Präsident des Gerichtshofes erster Instanz hat den Tag zu bestimmen, an dem der Substitut sein Amt anzutreten hat, oder das Kalenderjahr zu bezeichnen, für das der Dauersubstitut (§ 120) bestellt wird. Davon sind die Notariatskammer und der Gerichtshof erster Instanz zu verständigen, in dessen Sprengel der zu substituierende Notar seinen Amtssitz hat; dieser Verständigung ist eine Ausfertigung der Unterschrift des Substituten anzuschließen, falls er nicht Notar ist. Dem Substituten ist ein Bestellungsdekret auszufolgen.
 
 ## § 123
@@ -1248,7 +1249,7 @@ des Standes und seiner Angestellten und die Schaffung und Regelung der solchen Z
 (4) Für ein Mitglied aus dem Kandidatenstande, das durch Unterbrechung der Praxis ausscheidet, ist eine Ergänzungswahl vorzunehmen. Vor Ablauf der im § 130, Absatz 3, genannten Frist kann eine Ergänzungswahl nur vorgenommen werden, wenn dieses Mitglied sich einem anderen Berufe zuwendet.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40045530","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 134","id":"NOR40072219","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 134.
 (1) Der Notariatskammer obliegt die Wahrung der Ehre und Würde des Standes und die Vertretung der Standesinteressen.
@@ -1261,6 +1262,7 @@ die Einrichtung und Führung dieser Verzeichnisse wird durch Verordnung geregelt
 - 5. die Entscheidung über Beschwerden in den im Gesetze bezeichneten Fällen;
 - 6. die Bestätigung (Ausstellung) der Zeugnisse über die Praxis der Notariatskandidaten;
 - 7. die Erstattung von Anträgen und Gutachten in Gesetzgebungsfragen, über Änderungen in der Organisation des Notariates sowie über Verminderung oder Vermehrung von Notarstellen, über die Verlegung der Amtssitze der Notare, über Änderungen im Gebührentarif u. dgl.;
+- 7a. die Befugnis, Ansprüche auf Unterlassung wettbewerbswidrigen Verhaltens (insbesondere nach § 14 UWG) im Interesse der Notare ihres Sprengels vor den Gerichten geltend zu machen;
 - 8. die Mitwirkung bei der Besetzung von Notarstellen, die Abgabe von Gutachten über Fähigkeit und Verwendung von Notaren und Notariatskandidaten;
 - 9. die Besorgung der wirtschaftlichen Angelegenheiten und die Einbringung der Jahresbeiträge, Geldbußen und Kostenersätze (§ 184), nötigenfalls durch Zwangsvollstreckung;
 Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die Kammer zu leistenden Beiträge, Geldbußen und Ersätze sind Exekutionstitel im Sinn des § 1 der Exekutionsordnung;
@@ -1274,12 +1276,12 @@ Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die 
 - 16. die Schaffung von und die Beteiligung an Instituten, Einrichtungen, Fonds, Stiftungen, Unternehmen oder Pensionskassen, die geeignet sind, die sozialen, wirtschaftlichen, organisatorischen, ausbildungsmäßigen oder standespolitischen Interessen des Notariats, seiner Standesmitglieder und ehemaligen Standesmitglieder sowie deren Angehörigen und Hinterbliebenen zu fördern, und die Festsetzung der zur Erfüllung dieser Aufgaben erforderlichen Beiträge sowie der Grundsätze, nach denen diese durch die Kammer oder durch die Versicherungsanstalt des österreichischen Notariates nach § 87 Abs. 3 Notarversicherungsgesetz 1972 eingehoben werden; im Einzelfall kann die Kammer auch beschließen, daß die Beiträge von den jeweiligen Rechtsträgern im Umfang der von ihnen erbrachten Leistungen unmittelbar vorgeschrieben und eingehoben werden.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40015795","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
+<!-- {"label":"§ 135","id":"NOR40072221","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 135.
+**§ 135.**
 (1) Die Kammer versammelt sich auf Einladung des Präsidenten in der Regel einmal im Monate, sonst nach Bedarf. Den Vorsitz führt der Präsident.
 (2) Zu Beschlüssen über Anträge und Gutachten in Angelegenheiten der Gesetzgebung und der Organisation (§ 134, Absatz 2, Z 7) sowie zur Wahl der Notarenrichter (§ 134, Absatz 2, Z 11) ist die Anwesenheit von zwei Dritteln, zu anderen Beschlüssen die Anwesenheit der Hälfte sämtlicher Kammermitglieder nebst dem Vorsitzenden erforderlich. Ist die Mitgliederzahl durch zwei oder drei nicht teilbar, so gilt die nächst höhere Zahl.
-(3) Die Kammer faßt ihre Beschlüsse mit der Mehrheit der Stimmen. Der Vorsitzende ist stimmberechtigt; bei Stimmengleichheit gibt seine Stimme den Ausschlag.
+(3) Die Kammer faßt ihre Beschlüsse mit der Mehrheit der Stimmen. Der Vorsitzende ist stimmberechtigt; bei Stimmengleichheit gibt seine Stimme den Ausschlag. Jedes Kammermitglied kann sich bei der Beratung und Abstimmung durch ein anderes Kammermitglied, das hiezu einer schriftlichen Vollmacht bedarf, vertreten lassen. Ein Kammermitglied darf nicht mehr als ein anderes Kammermitglied vertreten.
 (4) Die Vorschriften des § 127, Absatz 3 und 4, finden Anwendung.
 
 ## § 136
@@ -1288,12 +1290,13 @@ Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die 
 § 136. Zur Beschlußfassung in Disziplinarsachen der Notare (§ 134 Abs. 2 Z 2), über die Erstellung von Gutachten über Fähigkeit und Verwendung von Notaren und über die Erledigung der Berichte über die Amtsuntersuchungen der Notariatskanzleien (§ 154) ist außer dem Vorsitzenden die Anwesenheit von der Hälfte der Mitglieder aus der Notarengruppe erforderlich. An den Beratungen und Beschlußfassungen in diesen Angelegenheiten dürfen sich die von der Kandidatengruppe entsendeten Mitglieder der Kammer nicht beteiligen, doch können sie in den diesbezüglichen Sitzungen anwesend sein; ist keiner anwesend gewesen, so ist ihnen auf ihr Verlangen das Ergebnis solcher Amtshandlungen schriftlich mitzuteilen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40015797","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
+<!-- {"label":"§ 137","id":"NOR40072222","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 137.
 (1) Der Präsident führt die Geschäfte mit Hilfe der Kammermitglieder. Er ist befugt, in dringenden und minder wichtigen laufenden Angelegenheiten die Geschäfte der Notariatskammer in deren Vertretung zu erledigen. Er hat aber nachträglich der Kammer zu berichten.
 (2) Der Beschlußfassung der Kammer vorbehalten sind jedoch in allen Fällen die Entscheidungen in Disziplinarsachen, die in § 134, Absatz 2, Z 7, 11 und 12, angeführten Angelegenheiten, die Vorschläge zur Besetzung von Notarstellen und die Abgabe von Gutachten über Fähigkeit und Verwendung von Notaren und Notariatskandidaten.
 (3) der Präsident hat für die Vorbereitung der Beschlußfassung der Kammer zu sorgen.
+(4) Die Notariatskammer kann den Kammermitgliedern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammermitglieder, die der Erfüllung der der Notariatskammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 TKG.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR40015798","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -1321,7 +1324,7 @@ Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die 
 (2) Die Österreichische Notariatskammer ist berechtigt, das Staatswappen zu führen; ihr Amtssiegel hat das Staatswappen und die Umschrift “Österreichische Notariatskammer” zu enthalten.
 
 ## § 140a
-<!-- {"label":"§ 140a","id":"NOR40045531","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 140a","id":"NOR40072223","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 140a. (1) Die Österreichische Notariatskammer ist, soweit es das österreichische Notariat in seiner Gesamtheit oder über den Bereich einer einzelnen Notariatskammer hinaus betrifft, zur Wahrung seiner Rechte und Angelegenheiten sowie zu seiner Vertretung berufen.
 (2) Zu ihrem Wirkungsbereich gehören besonders
@@ -1334,7 +1337,10 @@ Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die 
 - 6. auf Ansuchen die Vermittlung bei Meinungsverschiedenheiten und Streitigkeiten im Sinn des § 134 Abs. 2 Z 3, wenn es sich um Standesangehörige verschiedener Kammersprengel handelt;
 - 7. auf Ansuchen einer Notariatskammer die Erstattung von Gutachten und Äußerungen in Angelegenheiten des Notariats an diese Kammer;
 - 8. die Erlassung von Richtlinien über die Anrechenbarkeit von Zeiten der im § 6 Abs. 3 Z 1 genannten Art, über die Berücksichtigung eines weiteren Studiums und einer Dolmetscherbefähigung nach § 11 Abs. 3, über die Anwendung von Tarifbestimmungen, über die Buchführung und Kassagebarung, über die Vorgangsweise bei notariellen Treuhandschaften, über die Beurkundungen nach § 76 Abs. 1 lit. l, über Form und Inhalt des Beurkundungsregisters, des Unterschriftenregisters und des Geschäftsregisters, über die Tätigkeit der Notare bei Abfragen aus den mittels automationsunterstützter Datenverarbeitung geführten öffentlichen Registern sowie aus den in den §§ 140b ff geregelten Registern und Archiven und über deren Führung durch die Österreichische Notariatskammer, über das Verhalten und die Berufsausübung der Standesmitglieder, auch in ihrer Eigenschaft als vom Gericht bestellte Vertreter, über die Vertragsbedingungen der Haftpflichtversicherung nach § 30, insbesondere auch hinsichtlich des Deckungsumfangs und eines Selbstbehalts, über die Erstattung statistischer Ausweise durch die Notare über die von ihnen im Lauf eines jeden Jahres vorgenommenen notariellen Amtshandlungen und über ihre Amtshandlungen als Gerichtskommissäre, über die Ausstellung von Ausweisen für Notare und Notariatskandidaten durch die Notariatskammer, über die Ausbildung von Notariatskandidaten, im besonderen über Art, Umfang und Gegenstand der Ausbildungsveranstaltungen, an denen ein Notariatskandidat als Voraussetzung für die Zulassung zur Notariatsprüfung teilzunehmen hat, über sonstige verpflichtende Aus- und Fortbildungsveranstaltungen für Notariatskandidaten, über verpflichtende Fortbildungsveranstaltungen für Notare sowie über die Schaffung von Einrichtungen der Personenversicherung nach Z 5;
-- 9. die Übermittlung einer nach Kammersprengeln geordneten Gesamtübersicht der statistischen Ausweise an den Bundesminister für Justiz.
+- 9. die Übermittlung einer nach Kammersprengeln geordneten Gesamtübersicht der statistischen Ausweise an den Bundesminister für Justiz;
+- 10. die Befugnis, Ansprüche auf Unterlassung wettbewerbswidrigen Verhaltens (insbesondere nach § 14 UWG) im Interesse des österreichischen Notariats vor den Gerichten geltend zu machen;
+- 11. die Führung der Verzeichnisse der Notare und Notariatskandidaten (§ 134 Abs. 2 Z 1) mittels automationsunterstützter Datenverarbeitung, jedoch mit der Befugnis, die Notariatskammern oder Dritte als Dienstleister (§ 4 Z 5 DSG 2000) zur Mitwirkung heranzuziehen, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist;
+- 12. die Erlassung von Richtlinien für die Ausstellung und die Ausgabe der Ausweiskarten mit elektronischer Beurkundungssignatur und elektronischer Notarsignatur einschließlich der Höhe und der Art der notwendigen Gebühren sowie die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarten.
 
 ## § 140b
 <!-- {"label":"§ 140b","id":"NOR40015802","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
@@ -1430,11 +1436,11 @@ zu übermitteln.
 (5) Der § 132 gilt sinngemäß.
 
 ## § 141b
-<!-- {"label":"§ 141b","id":"NOR40015812","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 141b","id":"NOR40072226","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 141b.
 (1) Der Delegiertentag hat aus seiner Mitte den Präsidenten der Österreichischen Notariatskammer, einen ersten, zweiten und dritten Präsidenten-Stellvertreter sowie einen Kassier zu wählen, die dem Notarenstand angehören müssen. Zwei der drei Präsidenten-Stellvertreter dürfen nicht derselben Kammer angehören wie der Präsident der Österreichischen Notariatskammer. Dem Delegiertentag obliegt auch die Abberufung des Präsidenten der Österreichischen Notariatskammer.
-(2) Der Präsident der Österreichischen Notariatskammer, seine beiden Stellvertreter und der Kassier sowie die Präsidenten der Kammern und vier weitere vom Delegiertentag aus seiner Mitte zu wählende Ausschußmitglieder aus dem Kandidatenstand bilden den Ständigen Ausschuß.
+(2) Der Präsident der Österreichischen Notariatskammer, seine drei Stellvertreter und der Kassier sowie die Präsidenten der Kammern und vier weitere vom Delegiertentag aus seiner Mitte zu wählende Ausschußmitglieder aus dem Kandidatenstand bilden den Ständigen Ausschuß.
 (3) Der Delegiertentag hat weiter einen Rechnungsprüfer, der dem Notarenstand, und einen Rechnungsprüfer, der dem Kandidatenstand angehören muß, sowie für sie je einen Stellvertreter zu wählen.
 (4) Der Delegiertentag kann zur Erstattung von Vorschlägen Fachausschüsse bestellen; in sie können auch Standesangehörige berufen werden, die nicht Mitglieder des Delegiertentags sind. Der Präsident kann zur Beratung der vom Fachausschuß behandelten Gegenstände auch diejenigen Mitglieder der Fachausschüsse, die nicht Mitglieder des Delegiertentags oder des Ständigen Ausschusses sind, zu den Tagungen des Delegiertentags oder des Ständigen Ausschusses einladen; sie haben nur beratende Stimme.
 (5) Dem Delegiertentag sind zusätzlich mit beratender Stimme auch die Leiter der nach § 140a Abs. 2 Z 4 eingerichteten Institute beizuziehen, soweit dabei diese Institute betreffende Angelegenheiten behandelt werden.
@@ -1453,10 +1459,11 @@ zu übermitteln.
 (4) In dringenden oder einfachen Fällen kann der Präsident einen Beschluß des Delegiertentags außerhalb einer Sitzung durch schriftliche Abstimmung herbeiführen. Die Abs. 2 und 3 gelten hiebei sinngemäß mit der Abweichung, daß sich die Mehrheit nach der Gesamtzahl der Stimmberechtigten bestimmt.
 
 ## § 141e
-<!-- {"label":"§ 141e","id":"NOR40015815","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 141e","id":"NOR40072227","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 141e. (1) Der Präsident hat die laufenden Geschäfte, soweit sie dringend oder minder wichtig sind, zu erledigen; er hat hierüber in der nächsten Sitzung des Ständigen Ausschusses oder des Delegiertentags zu berichten; er hat die Österreichische Notariatskammer nach außen zu vertreten, die Beschlüsse des Delegiertentags und des Ständigen Ausschusses zu vollziehen und die von der Österreichischen Notariatskammer ausgehenden Schriftstücke zu zeichnen.
 (2) Der Präsident hat die Verhandlungen des Delegiertentags und des ständigen Ausschusses zu leiten; er stimmt bei der Beschlußfassung dieser Organe mit.
+(3) Die Österreichische Notariatskammer kann den Mitgliedern der Notariatskammern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an die Mitglieder der Notariatskammern, die der Erfüllung der der Österreichischen Notariatskammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 TKG.
 
 ## § 141f
 <!-- {"label":"§ 141f","id":"NOR40015816","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -1477,7 +1484,7 @@ zu übermitteln.
 (2) Die Notariatskammern haben im Verhältnis der Anzahl der Notarstellen ihrer Sprengel zueinander zur Deckung der Kosten der Österreichischen Notariatskammer Beiträge zu leisten; die Höhe dieser Beiträge ist alljährlich vom Delegiertentag festzusetzen.
 
 ## § 141i
-<!-- {"label":"§ 141i","id":"NOR40015819","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+<!-- {"label":"§ 141i","id":"NOR40072229","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 141i. Die Österreichische Notariatskammer hat sich eine Geschäftsordnung zu geben. Diese hat Bestimmungen zu enthalten besonders über
 - 1. die Pflicht zum Bericht und zur Auskunft der Kammern über Standesangelegenheiten und über Angelegenheiten ihrer Kollegiumsmitglieder;
@@ -1485,6 +1492,7 @@ zu übermitteln.
 - 3. allgemeine Weisungen in Standesangelegenheiten und Angelegenheiten der Führung der Geschäfte;
 - 4. die innere Organisation und Kassaführung der Österreichischen Notariatskammer;
 - 5. Einberufungsförmlichkeiten, Verhandlungsleitung, Referatsverteilung und Beiziehung von Nichtmitgliedern und Sachverständigen zur Beratung.
+- 6. die von der Österreichischen Notariatskammer zu tragende Entschädigung, die dem Präsidenten der Österreichischen Notariatskammer und den Präsidenten der Notariatskammern zur Abgeltung des mit der Ausübung des jeweiligen Amtes verbundenen Aufwands gebührt. In der Geschäftsordnung sind insbesondere die Art der Bemessung, die Fälligkeit und die Obergrenze der Aufwandsentschädigungen festzulegen.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40015820","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
@@ -1552,9 +1560,9 @@ Notariatsarchive.
 (3) Eine Abänderung der Entscheidung des Archivsdirectors kann nur nach dessen Einvernehmung erfolgen.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40015829","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 151","id":"NOR40072231","since":"2006-01-01"} -->
 
-§. 151. Die nach §. 111 dem Notare obliegenden Vorkehrungen im Falle des Ablebens einer Person, deren letztwillige Verfügung sich in seinen Acten befindet, sind auch von dem Archive in Ansehung der bei demselben befindlichen letztwilligen Anordnungen zu beobachten. Wird die Funktion des Archivdirektors nach § 152 von einem Richter des Gerichtshofs wahrgenommen, so ist die Kundmachung von im Archiv verwahrten letztwilligen Anordnungen von diesem vorzunehmen.
+§. 151. Die nach §. 111 dem Notare obliegenden Vorkehrungen im Falle des Ablebens einer Person, deren letztwillige Verfügung sich in seinen Acten befindet, sind auch von dem Archive in Ansehung der bei demselben befindlichen letztwilligen Anordnungen zu beobachten.
 
 ## § 152
 <!-- {"label":"§ 152","id":"NOR40015830","since":"1871-09-14"} -->
@@ -1577,9 +1585,9 @@ Notariatsarchive.
 (2) Zur Beaufsichtigung der Notare in ihrem ämtlichen Wirken und standesmäßigem Verhalten sind zunächst die Notariatskammern berufen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40015833","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 154","id":"NOR40072232","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 154. (1) Die Notariatskammer ist verpflichtet, von den Acten der Notare ihres Sprengels von Zeit zu Zeit durch einen Abgeordneten Einsicht nehmen zu lassen, um sich von dem gehörigen Geschäftsgange bei denselben zu überzeugen. Dazu können nur Kollegiumsmitglieder, die Notare sind und von der Notariatskammer für drei Jahre bestellt werden, abgeordnet werden; diese können jedoch zu ihrer Unterstützung eine geeignete, einer beruflichen Verschwiegenheitspflicht unterliegende, fachkundige Person beiziehen.
+§. 154. (1) Die Notariatskammer ist verpflichtet, von den Acten der Notare ihres Sprengels von Zeit zu Zeit durch einen Abgeordneten Einsicht nehmen zu lassen, um sich von dem gehörigen Geschäftsgange bei denselben zu überzeugen. Dazu können nur Kollegiumsmitglieder, die Notare sind und von der Notariatskammer für drei Jahre bestellt werden, abgeordnet werden; diese können jedoch zu ihrer Unterstützung eine geeignete, einer beruflichen Verschwiegenheitspflicht unterliegende, fachkundige Person oder eine von der Notariatskammer hiezu bestellte fachkundige Person, die sich gegenüber der Notariatskammer ausdrücklich zur Einhaltung der notwendigen Verschwiegenheit über die Revisorentätigkeit verpflichtet hat, beiziehen.
 (2) Über Mängel, die auf diese oder andere Weise zu ihrer Kenntnis gelangen, hat sie den Notaren eine angemessene Erinnerung zu erteilen. Ist der Mangel auf eine Standespflichtverletzung zurückzuführen, so ist nach den folgenden Bestimmungen vorzugehen.
 (3) Der Präsident des Gerichtshofes erster Instanz am Sitze der Kammer hat von Zeit zu Zeit die Kanzlei des Archives zu untersuchen und nach dem Ergebnisse der Untersuchung das Geeignete zu veranlassen.
 (4) Dieser Präsident ist auch berechtigt, wenn ein gegründetes Bedenken gegen die Ordnungsgemäßheit der Geschäftsführung eines Notars im Sprengel der Kammer entsteht, die Kammer darauf aufmerksam zu machen und, falls die Bedenken nicht innerhalb von vier Wochen beseitigt sind, selbst oder durch einen abgeordneten Richter unter Beiziehung eines von der Notariatskammer namhaft gemachten Notars die Akten des Notars zu untersuchen und je nach dem Ergebnis der Revision die notwendigen Verfügungen zu treffen. Von dem Ergebnis der Untersuchung ist der Notariatskammer Mitteilung zu machen.
@@ -1634,14 +1642,14 @@ begeht eine Standespflichtverletzung.
 (2) Die Geldbußen fließen dem Notariatskollegium zu, dem der Verurteilte zum Zeitpunkt der Einleitung des Verfahrens angehört hat.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40015839","since":"1983-01-01","amended_by":"BGBl. Nr. 651/1982"} -->
+<!-- {"label":"§ 160","id":"NOR40072233","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 160. (1) Durch Verjährung wird die Verfolgung eines Notars oder Notariatskandidaten wegen einer Standespflichtverletzung ausgeschlossen, wenn gegen ihn nicht
-- 1. innerhalb von sechs Monaten ab Kenntnis von dem einer Ordnungswidrigkeit zugrunde liegenden Sachverhalt durch die Notariatskammer diese ein Verfahren eingeleitet hat, es sei denn, daß bis dahin das Disziplinargericht damit befaßt worden ist, oder
-- 2. innerhalb von fünf Jahren nach der Beendigung des pflichtwidrigen Verhaltens von der Notariatskammer oder vom Disziplinargericht ein Verfahren eingeleitet oder ein rechtskräftig beendetes Verfahren zu seinem Nachteil wieder aufgenommen worden ist.
+- 1. innerhalb von sechs Monaten ab Kenntnis von dem einer Ordnungswidrigkeit zugrunde liegenden Sachverhalt durch die Notariatskammer diese ein Verfahren eingeleitet (§ 161 Abs. 2) hat, es sei denn, daß bis dahin das Disziplinargericht damit befaßt worden ist, oder
+- 2. innerhalb von fünf Jahren nach der Beendigung des pflichtwidrigen Verhaltens von der Notariatskammer oder vom Disziplinargericht ein Verfahren eingeleitet (§ 161 Abs. 2) oder ein rechtskräftig beendetes Verfahren zu seinem Nachteil wieder aufgenommen worden ist.
 (2) Disziplinarvergehen, die zugleich auch als gerichtlich strafbare Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind, zu verfolgen sind, verjähren nicht.
 (3) Begeht der Notar oder Notariatskandidat innerhalb der Verjährungsfrist erneut eine Standespflichtverletzung, so tritt die Verjährung nicht ein, bevor auch für diese Standespflichtverletzung die Verjährungsfrist abgelaufen ist.
-(4) Ist der der Standespflichtverletzung zugrunde liegende Sachverhalt Gegenstand eines strafgerichtlichen Verfahrens, eines Verwaltungsstrafverfahrens oder eines Disziplinarverfahrens bei der Notariatskammer oder beim Disziplinargericht, so wird der Lauf der im Abs. 1 angeführten Fristen für die Dauer dieses Verfahrens gehemmt.
+(4) Ist der der Standespflichtverletzung zugrunde liegende Sachverhalt Gegenstand eines strafgerichtlichen Verfahrens, eines Verwaltungsstrafverfahrens oder eines Disziplinarverfahrens bei der Notariatskammer oder beim Disziplinargericht, so wird der Lauf der im Abs. 1 angeführten Fristen mit Beginn der Vorerhebungen für die Dauer des jeweiligen Verfahrens gehemmt.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR40015840","since":"1983-01-01","amended_by":"BGBl. Nr. 651/1982"} -->
@@ -1773,13 +1781,13 @@ zum Gegenstand hat.
 (2) Gegen diese Anordnung steht dem Notare eine Beschwerde nicht zu.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40015857","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 178","id":"NOR40072234","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 178. (1) Jeder Beschluß auf Einleitung der Disziplinaruntersuchung und jedes freisprechende oder verurteilende Disziplinarerkenntnis sowie ein Beschluß nach § 155 Abs. 3 sind der Notariatskammer mitzuteilen.
-(2) Der Spruch eines auf Suspension oder auf Entsetzung vom Amte lautenden Erkenntnisses ist im Amtsblatt zur “Wiener Zeitung” kundzumachen und den dem Oberlandesgericht unterstellten Gerichtshöfen erster Instanz mitzuteilen.
-(3) Die Amtsentsetzung ist überdieß dem Justizminister anzuzeigen.
+(2) Der Spruch eines auf Suspension oder auf Entsetzung vom Amte lautenden Erkenntnisses ist im Amtsblatt zur „Wiener Zeitung“ kundzumachen und den dem Oberlandesgericht unterstellten Gerichtshöfen erster Instanz mitzuteilen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 164/2005)
 (4) Die Bewirkung und Überwachung des Vollzuges der verhängten Strafe obliegt dem Präsidenten des Gerichtshofes erster Instanz, in dessen Sprengel sich der Amtssitz des Notars befindet. Im Falle der Suspension oder der Entsetzung vom Amte hat der Präsident oder der von ihm dazu bestimmte Richter dem Notar das Amtssiegel abzunehmen und der Notariatskammer zur Verwahrung (§ 42) zu übergeben.
-(5) (Anm.: aufgehoben durch BGBl. Nr. 139/1962.)
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 139/1962.)
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR40015858","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -1791,13 +1799,13 @@ zum Gegenstand hat.
 (3) Auf eine gelöschte Strafe darf nicht mehr Bedacht genommen werden.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR40015859","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 180","id":"NOR40072235","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 180. (1) Als mittlerweilige Vorkehrung ist die Suspension vom Amte durch das Disciplinargericht zu verhängen:
 - a) wenn der Notar im Zuge des ordentlichen Strafverfahrens verhaftet wird;
 - b) wenn die Fortsetzung seiner Amtsführung während einer Disciplinaruntersuchung oder eines Strafverfahrens bedenklich erscheint;
 - c) im Fall des § 30 Abs. 2;
-- d) wenn der Notar in Concurs verfällt, oder aus anderen Gründen die freie Vermögensverwaltung verliert.
+- d) wenn gegen den Notar ein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt oder in Ansehung des Notars ein Verfahren zur Bestellung eines Sachwalters eingeleitet und auf Grund der Ergebnisse der Erstanhörung fortgesetzt wird und in diesen Fällen die Fortsetzung seiner Amtsführung wegen zu besorgender schwerer Nachteile für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes bedenklich erscheint.
 (2) Bei Gefahr am Verzuge kann in diesen Fällen der Gerichtshof erster Instanz, in dessen Sprengel sich der Amtssitz des Notars befindet, die provisorische Suspension verfügen; er hat jedoch gleichzeitig dem Disciplinargerichte die Anzeige zu erstatten, welches ohne Verzug die Suspension zu bestätigen oder aufzuheben hat.
 
 ## § 181
@@ -1817,13 +1825,13 @@ zum Gegenstand hat.
 (4) Die gleiche Mittheilung ist an die Notariatskammer zu machen, wenn das strafgerichtliche Verfahren gegen einen Notariatscandidaten stattgefunden hat.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40015862","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 183","id":"NOR40072236","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **IV. Abschnitt**
 Ergänzende Bestimmungen
 § 183. (1) Wenn ein Notar durch körperliche oder geistige Gebrechen zur Führung seines Amtes bleibend unfähig geworden ist, hat ihn die Notariatskammer, und wenn diese ihre Obliegenheit nicht erfüllt, der Präsident des Gerichtshofes erster Instanz am Sitze der Kammer aufzufordern, binnen einer angemessen zu bestimmenden Frist sein Amt als Notar zurückzulegen.
 (2) Entspricht der Notar dieser Aufforderung nicht, so hat die Notariatskammer, beziehungsweise der Präsident des Gerichtshofes, die Anzeige an das Oberlandesgericht zu erstatten.
-(3) Das Oberlandesgericht hat als Dienstgericht in der im §. 171 bestimmten Zusammensetzung unter sinngemäßer Anwendung der §§ 93 bis 95, 97 und 98 des Richterdienstgesetzes, BGBl. Nr. 305/1961, mit Beschluß das Erlöschen des Amtes auszusprechen, wenn einer der Gründe des § 19 Abs. 1 lit. g vorliegt.
+(3) Das Oberlandesgericht hat als Dienstgericht in der im §. 171 bestimmten Zusammensetzung unter sinngemäßer Anwendung der §§ 93 bis 95, 97 und 98 des Richterdienstgesetzes, BGBl. Nr. 305/1961, mit Beschluß das Erlöschen des Amtes auszusprechen, wenn einer der Gründe des § 19 Abs. 1 lit. g vorliegt. § 178 Abs. 1 und 2 sind sinngemäß anzuwenden.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR40021906","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
