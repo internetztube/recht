@@ -90,7 +90,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40068992","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 6a","id":"NOR40202117","since":"2006-01-02","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
@@ -122,7 +122,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40068993","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40071750","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
 
 Aufgaben der Agentur
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -139,9 +139,9 @@ Aufgaben der Agentur
 - 10. Untersuchung und Begutachtung von Düngemitteln, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln im Sinne des Düngemittelgesetzes 1994;
 - 11. Untersuchung und Begutachtung von Pflanzenschutzmitteln im Sinne des Pflanzenschutzmittelgesetzes 1997 sowie von Proben nach dem Pflanzenschutzgesetz 1995;
 - 12. Untersuchung und Begutachtung von Waren nach dem Qualitätsklassengesetz;
-- 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln;
+- 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln, wissenschaftliche Beratung von potentiellen Antragstellern;
 - 14. Untersuchung und Bewertung von Medizinprodukten;
-- 15. Feststellung der Arzneimitteleigenschaft in Abgrenzung zum dem Lebensmittelgesetzes 1975 unterliegenden Produkten.
+- 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten.
 (3) Die Forschungs- und Informationstätigkeit der Agentur umfasst insbesondere folgende Aufgaben:
 - 1. die Beratung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, insbesondere Risikobewertung und Erstattung von Vorschlägen für das Risikomanagement im Sinne des 1. Hauptstückes;
 - 2. Ermittlung, Erarbeitung, Sammlung, Dokumentation und Weiterleitung von Erkenntnissen und Daten, die für die Sicherheit oder die Qualität der Ernährung oder die Verbrauchererwartung im Verkehr mit Lebensmitteln oder Futtermitteln, für die Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie im Zusammenhang mit der Vorsorge vor und der Bekämpfung von Krankheiten maßgeblich sind;
@@ -298,7 +298,7 @@ Ausscheiden aus dem Dienstverhältnis
 (3) Die Wertansätze für das übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen, die bis 1. Mai 2003 zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Der Wert des übergegangenen Vermögens ist in eine nicht gebundene Kapitalrücklage (§ 224 Abs. 3 A II 2 des Handelsgesetzbuches, dRGBl. S 219/1897) einzustellen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven der Agentur zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte, Rechtsverhältnisse und Belastungen zu enthalten, die zu den übergegangenen Einrichtungen gehören. Soweit in diesem Bundesgesetz nicht anders geregelt, sind auf den Vermögensübergang die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen (§ 6a Abs. 4 des Gesetzes vom 6. März 1906 über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906) mit Ausnahme der Prüfberichte der Geschäftsführer und des Aufsichtsrates gemäß § 25 Abs. 1 des Aktiengesetzes 1965, BGBl. Nr. 98, sinngemäß anzuwenden. Die Eröffnungsbilanz ist durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Prüfbericht gemäß § 25 Abs. 2 Z 4 des Aktiengesetzes 1965, BGBl. Nr. 98. Die Eröffnungsbilanz ist in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40069017","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40071751","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
 
 **Drittes Hauptstück**
 **Sonstige Bestimmungen**
@@ -320,6 +320,7 @@ Ausscheiden aus dem Dienstverhältnis
 (7) Nach Veröffentlichung dieses Bundesgesetzes im Bundesgesetzblatt sind vom Bundesminister für Gesundheit und Frauen und vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ohne Ausschreibung, insbesondere zur Abwicklung von Maßnahmen zur Errichtung der Agentur oder Einrichtung des Bundesamtes für Ernährungssicherheit, zwei interimistische Geschäftsführer zu bestellen. Die interimistische Geschäftsführung führt die Agentur bis zur Bestellung der Geschäftsführung gemäß § 10 Abs. 1. Ein Mitglied der interimistischen Geschäftsführung ist durch Ernennungsbescheid, der vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen zu erlassen ist, mit der Leitung des Bundesamtes für Ernährungssicherheit zu betrauen.
 (8) Auf die Arbeitsstätten der Agentur sind bis 1. Jänner 2005 ausschließlich die Bestimmungen des 2. Abschnittes des Bundes-Bedienstetenschutzgesetzes - B-BSG, BGBl. I Nr. 70/1999, anzuwenden.
 (9) Die Bestimmungen des Arbeitsinspektionsgesetzes 1993 - ArbIG, BGBl. Nr. 27/1993, finden auf die Arbeitsstätten der Agentur erst ab 1. Jänner 2005 Anwendung.
+(10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40071753","since":"2005-12-29","amended_by":"BGBl. I Nr. 153/2005"} -->
