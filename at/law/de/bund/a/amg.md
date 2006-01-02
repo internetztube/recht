@@ -364,6 +364,13 @@ anzuschließen.
 
 § 9e. § 9a gilt nicht für Arzneispezialitäten im Sinne des § 7 Abs. 9 Z 2 und 3, die einer Monographie des Arzneibuches im Sinne des § 1 des Arzneibuchgesetzes entsprechen. Einem Antrag auf Zulassung einer solchen Arzneispezialität sind Unterlagen gemäß § 9a Abs. 1 Z 1 bis 9 sowie 14 und 15 anzuschließen.
 
+## § 9f
+<!-- {"label":"§ 9f","id":"NOR40071213","since":"2006-01-02"} -->
+
+§ 9f. Einem Antrag auf Zulassung eines Generators sind zusätzlich zu den Unterlagen gemäß § 9a folgende Unterlagen anzuschließen:
+- 1. eine allgemeine Beschreibung des Systems mit einer detaillierten Beschreibung der Bestandteile des Systems, die die Zusammensetzung oder Qualität der Tochternuklidzubereitung beeinflussen können, und
+- 2. Angaben über die qualitativen und quantitativen Besonderheiten des Eluats oder Sublimats.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40071214","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
 
@@ -656,6 +663,12 @@ Weitere Angaben sind zulässig, soweit sie mit der Verabreichung der Arzneispezi
 - 13. das Datum der Erstellung der Gebrauchsinformation, im Falle einer Änderung das Datum der letzten Änderung.
 (3) Das Bundesamt für Sicherheit im Gesundheitswesen kann auf Antrag eine Ausnahme von einem Erfordernis nach Abs. 1 und 2 gewähren, wenn dies aus Gründen der Zweckmäßigkeit, insbesondere im Hinblick auf die Art der Arzneispezialität und deren Primär- oder Außenverpackung geboten und mit den Grundsätzen der Arzneimittelsicherheit vereinbar ist.
 (4) Wenn dies aus Gründen der Zweckmäßigkeit, insbesondere im Hinblick auf die Art der Arzneispezialität und deren Primär- oder Außenverpackung geboten ist und es mit den Grundsätzen der Arzneimittelsicherheit vereinbar ist, kann der Bundesminister für Gesundheit und Frauen durch Verordnung unter Bedachtnahme auf die Erfordernisse des Schutzes der Gesundheit von Mensch oder Tier Ausnahmen von den Erfordernissen gemäß Abs. 1 und 2 erlassen.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40071226","since":"2006-01-02"} -->
+
+**Ausnahmen von der Gebrauchsinformation**
+§ 16b. Arzneispezialitäten, die ausschließlich dazu bestimmt oder geeignet sind, vom Anwender am Patienten angewendet zu werden und nicht dazu bestimmt sind, an den Verbraucher abgegeben zu werden, dürfen auch ohne Gebrauchsinformation in Verkehr gebracht werden. In diesem Fall muss aber die jeweilige Handelspackung an Stelle der Gebrauchsinformation die Fachinformation enthalten.
 
 ## § 16c
 <!-- {"label":"§ 16c","id":"NOR40071227","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
@@ -1162,7 +1175,7 @@ zu berücksichtigen.
 (2) Ethikkommissionen, die eine Tätigkeit im Rahmen multizentrischer Prüfungen anstreben, haben dies dem Bundesministerium für Gesundheit und Frauen unter Nachweis der nach Abs. 1 geforderten Voraussetzungen zu melden. Der Bundesminister für Gesundheit und Frauen hat die Ethikkommissionen, die die Voraussetzungen nach Abs. 1 erfüllen, im Amtsblatt zur Wiener Zeitung kundzumachen.
 (3) Der Sponsor hat im Falle einer multizentrischen Prüfung eine aus den nach Abs. 2 kundgemachten Ethikkommissionen auszuwählen, die für eines der Prüfzentren zuständig ist. Ist keine der nach Abs. 2 kundgemachten Ethikkommissionen für eines dieser Prüfzentren zuständig oder lehnt diese die Annahme eines Antrags gemäß Abs. 4 ab, so kann der Sponsor aus den nach Abs. 2 kundgemachten Ethikkommissionen frei wählen.
 (4) Die gewählte Ethikkommission ist im Falle vorübergehender Arbeitsüberlastung berechtigt, die Annahme eines Antrages vorübergehend zu verweigern. Dies ist dem Antragsteller unmittelbar bei der Antragstellung schriftlich mitzuteilen.
-(5) Der Sponsor hat den Ethikkommissionen, die für die in Aussicht genommenen Prüfzentren im Falle einer monozentrischen klinischen Prüfung lokal zuständig wären, alle Unterlagen gleichzeitig mit der Antragstellung bei der nach Abs. 2 kundgemachten Ethikkommission zu übermitteln.
+(5) Der Sponsor hat den Ethikkommissionen, die für die in Aussicht genommenen Prüfzentren im Falle einer monozentrischen klinischen Prüfung lokal zuständig wären, alle Unterlagen gleichzeitig mit der Antragstellung bei der nach Abs. 2 kundgemachten Ethikkommission zu übermitteln. Jede lokale Ethikkommission hat die Eignung des Prüfers und seiner Mitarbeiter und die Angemessenheit der Einrichtungen in ihrem Zuständigkeitsbereich zu beurteilen und allfällige Einwände der Leit-Ethikkommission spätestens fünf Tage vor dem Sitzungstermin gemäß § 41a Abs. 2 mitzuteilen. Werden von einer lokalen Ethikkommission hinsichtlich der zu beurteilenden Voraussetzungen bis zu diesem Zeitpunkt keine Einwände erhoben, so kann die Leit-Ethikkommission von einer positiven Beurteilung durch die lokale Ethikkommission ausgehen.
 
 ## § 41c
 <!-- {"label":"§ 41c","id":"NOR40068781","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
@@ -1364,6 +1377,12 @@ betrieben werden.
 - 1. dem Arzneimittel eine über seine tatsächliche Wirkung hinausgehende Wirkung beilegen,
 - 2. fälschlich den Eindruck erwecken, dass ein Erfolg regelmäßig erwartet werden kann, oder
 - 3. nicht mit Kennzeichnung, Gebrauchs- oder Fachinformation (Zusammenfassung der Produkteigenschaften - SPC) vereinbar sind.
+
+## § 50b
+<!-- {"label":"§ 50b","id":"NOR40071253","since":"2006-01-02"} -->
+
+§ 50b. (1) Die §§ 50a und 51 bis 56 gelten nicht für Arzneispezialitäten im Sinne des § 7 Abs. 4.
+(2) § 50a Abs. 1 gilt nicht für Fachwerbung im Sinne des § 54 im Rahmen von wissenschaftlichen Veranstaltungen, deren Teilnehmer überwiegend aus dem Ausland kommen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40071254","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
