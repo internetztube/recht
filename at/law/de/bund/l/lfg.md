@@ -1280,14 +1280,14 @@ Diese Meldungen obliegen, unbeschadet anderer Bestimmungen, den:
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40069578","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
 
-Flugunfalluntersuchungen
-§ 137. (1) Die Untersuchung von Unfällen und schweren Störungen ziviler Luftfahrzeuge ist gemäß dem Flugunfall-Untersuchungs-Gesetz, BGBl. I Nr. 105/1999, durchzuführen.
+**Flugunfalluntersuchungen**
+§ 137. (1) Die Untersuchung von Unfällen und Störungen beim Betrieb von Zivilluftfahrzeugen ist gemäß dem Unfalluntersuchungsgesetz durchzuführen.
 (2) Unfälle und schwere Störungen von in- und ausländischen Militärluftfahrzeugen, die zur Tötung oder schweren Verletzung von Personen oder zur erheblichen Beschädigung des Luftfahrzeuges geführt haben, sind unbeschadet sonstiger behördlicher Erhebungen von einer militärischen Flugunfallkommission zu untersuchen. Zweck der Untersuchung ist es, ein Gutachten über die Unfallursachen zu erstatten und Maßnahmen zur Vermeidung derartiger Unfälle vorzuschlagen.
 (3) Die Flugunfallkommission gemäß Abs. 2 ist vom Bundesminister für Landesverteidigung für jeden Unfall gesondert zu bestellen. Es dürfen nur Personen bestellt werden, deren Unbefangenheit außer Zweifel steht.
 (4) Der Bundesminister für Landesverteidigung hat die näheren Vorschriften über die Zusammensetzung der Flugunfallkommission und über die Führung der Untersuchungen gemäß Abs. 2 unter Bedachtnahme auf den Zweck der Untersuchung durch Verordnung festzulegen.
 (5) Der Bundesminister für Verkehr, Innovation und Technologie kann in die gemäß Abs. 2 zu bildende militärische Flugunfallkommission einen Ressortvertreter entsenden, wenn bei einem Unfall eines Militärluftfahrzeuges die Interessen der Sicherheit der Luftfahrt berührt werden. Der Bundesminister für Landesverteidigung kann für die gemäß Abs. 1 durchzuführende Untersuchung einen Ressortvertreter entsenden, wenn bei einem Unfall eines Zivilluftfahrzeuges militärische Interessen berührt werden.
 (6) Soweit zur Erreichung des Zweckes einer militärischen Flugunfalluntersuchung behördliche Ermittlungen wie insbesondere Obduktionen oder Sicherstellungen erforderlich erscheinen, sind diese vom Leiter der militärischen Flugunfallkommission unter Bedachtnahme darauf anzuordnen, daß hiedurch Beweisaufnahmen im Zuge von Gerichtsverfahren nicht behindert werden.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 123/2005)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 123/2005)
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR12159878","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
