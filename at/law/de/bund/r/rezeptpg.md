@@ -13,11 +13,12 @@ language_status: "official"
 # Rezeptpflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40071725","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40071726","since":"2006-01-02","amended_by":"BGBl. I Nr. 155/2005"} -->
 
 § 1. (1) Der Bundesminister für soziale Sicherheit und Generationen hat unter Bedachtnahme auf den jeweiligen Stand der medizinischen Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel auch bei bestimmungsgemäßem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden und welche deshalb nur auf Grund einer Verschreibung (Rezept) eines Arztes, Zahnarztes, Tierarztes, Dentisten oder persönlich an eine Hebamme abgegeben werden dürfen. Dabei ist vor allem auch zu beachten, dass vor dem Hintergrund des Informationsgehalts von Kennzeichnung und Gebrauchsinformation sowie der Beratungsfunktion von Arzt und Apotheker der Gebrauch von nicht verschreibungspflichtigen Arzneispezialitäten im Falle geringfügiger Beschwerden angezeigt sein kann, dies jedoch unter Berücksichtigung vor allem der notwendigen Behandlungsdauer sowie der besonderen Anforderungen im Hinblick auf bestimmte Verbrauchergruppen.
 (2) An Hebammen dürfen solche Arzneimittel abgegeben werden, zu deren Bezug sie auf Grund einer Anforderung gemäß § 5 Abs. 5 Hebammengesetz, BGBl. Nr. 310/1994, berechtigt sind.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat in einer Verordnung gemäß Abs. 1 auch festzulegen, in welchem Umfang die Arzneimittel der Verschreibungspflicht unterliegen.
+(3a) Wurde eine Änderung der Zulassung im Sinne einer Rezeptfreistellung gemäß § 24 Abs. 3 Arzneimittelgesetz bewilligt, so dürfen die dazu herangezogenen Daten signifikanter nichtklinischer oder klinischer Versuche für den Zeitraum von einem Jahr nach Rechtskraft des Bescheides nicht als Basis für die Änderung einer Verordnung gemäß Abs. 1 im Hinblick auf den betreffenden Wirkstoff herangezogen werden.
 (4) Arzneimittel dürfen nur entsprechend ihrer gemäß § 2 oder in einer Verordnung gemäß Abs. 1 festgelegten Einstufung in Verkehr gebracht werden.
 (5) Arzneimittel, die der Verschreibungspflicht unterliegen, dürfen, sofern es sich nicht um die Abgabe durch Hersteller, Depositeure oder Arzneimittelgroßhändler (§§ 57 und 58 des Arzneimittelgesetzes) handelt, nur in Apotheken zur Abgabe bereitgehalten, angeboten oder abgegeben werden.
 
