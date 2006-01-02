@@ -125,13 +125,13 @@ A. Luftfahrzeuge.
 - b) ein Luftfahrzeug leichter als Luft vom Zeitpunkt der Loslösung von der Erdoberfläche bis zur Beendigung des neuerlichen Festmachens auf ihr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40059791","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 12","id":"NOR40069573","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
 
 Voraussetzungen für die Verwendung im Fluge
 § 12. (1) Soweit in den §§ 7, 18, 20 und 132 nichts anderes bestimmt ist, darf ein Zivilluftfahrzeug im Fluge nur verwendet werden, wenn von der Austro Control GmbH oder von einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde durch eine öffentliche Urkunde bestätigt worden ist, daß es
 - 1. die österreichische Staatszugehörigkeit (§ 15) besitzt,
 - 2. für die jeweilige Verwendung lufttüchtig (§ 17) und technisch so ausgerüstet ist, daß das durch seinen Betrieb entstehende Geräusch das nach dem jeweiligen Stand der Technik unvermeidbare Maß nicht übersteigt, und
-- 3. gemäß den §§ 163 bis 165 und § 15 Abs. 2 des Flugunfall-Untersuchungs-Gesetzes (FlUG), BGBl. I Nr. 105/1999, versichert ist.
+- 3. gemäß den §§ 163 bis 165 versichert ist.
 (2) Für Fallschirme, Hänge- und Paragleiter entfällt die Voraussetzung gemäß Abs. 1 Z 1.
 (3) Die näheren Voraussetzungen für die Verwendung im Fluge sind vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung zu regeln. Dabei können Sonderbestimmungen für Ultraleichtflugzeuge, motorisierte Hänge- und Paragleiter, Fallschirme, Hänge- und Paragleiter festgesetzt werden, soweit dadurch nicht die Sicherheit der Luftfahrt beeinträchtigt wird.
 (4) Militärluftfahrzeuge dürfen im Fluge nur verwendet werden, wenn und solange ihre Lufttüchtigkeit (§ 17) gegeben ist.
@@ -176,16 +176,16 @@ Luftfahrzeugregister
 Ein Luftfahrzeug ist lufttüchtig, wenn nach dem jeweiligen Stand der Technik auf Grund seiner Bauart und technischen Ausrüstung die Betriebssicherheit gewährleistet ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40044210","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40069574","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
 
 Voraussetzung für die Verwendung von ausländischen Luftfahrzeugen
 im Fluge
 § 18. (1) Ausländisch registrierte Zivilluftfahrzeuge dürfen im Fluge nur verwendet werden, wenn
 - 1. die von einem anderen Staat erfolgte Bestätigung der zulässigen Verwendung im Fluge von der Austro Control GmbH oder von einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde durch Bescheid anerkannt worden ist (Abs. 2), oder
-- 2. die Zulässigkeit der Verwendung im Fluge auf Grund einer zwischenstaatlichen Vereinbarung als anerkannt gilt. Weiters muss der Nachweis der den §§ 163 bis 165 und dem § 15 Abs. 2 FlUG entsprechenden Versicherungen erbracht werden.
+- 2. die Zulässigkeit der Verwendung im Fluge auf Grund einer zwischenstaatlichen Vereinbarung als anerkannt gilt. Weiters muss der Nachweis der den §§ 163 bis 165 entsprechenden Versicherungen erbracht werden.
 (2) Ausländische Bestätigungen der zulässigen Verwendung von Zivilluftfahrzeugen im Fluge sind auf Antrag des Halters von der Austro Control GmbH oder von einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde durch schriftlichen Bescheid anzuerkennen, wenn
 - 1. in dem betreffenden Staat die Vorschriften über die zulässige Verwendung eines Luftfahrzeuges im Fluge mindestens die gleichen Anforderungen hinsichtlich der Lufttüchtigkeit stellen wie die entsprechenden österreichischen Vorschriften,
-- 2. Der Antragsteller den §§ 163 bis 165 und dem § 15 Abs. 2 FlUG entsprechende Versicherungen nachweist.
+- 2. Der Antragsteller den §§ 163 bis 165 entsprechende Versicherungen nachweist.
 - 3. österreichische Luftfahrzeuge (§ 15) in dem betreffenden anderen Staat unter den gleichen Voraussetzungen für eine Verwendung im Fluge zugelassen werden wie inländische.
 
 ## § 19
@@ -1210,11 +1210,11 @@ Insbesondere sind zu regeln:
 - 13. die zur Vermeidung von rechtswidrigen Eingriffen zu treffenden Maßnahmen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40059840","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 132","id":"NOR40069575","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
 
 § 132. Besondere Verwendung von Zivilluftfahrzeugen.
 (1) Zivilluftfahrzeuge dürfen für eine Verwendung, die nicht gemäß § 12 als zulässig beurkundet worden ist oder nicht gemäß § 18 als zulässig anerkannt worden ist, nur mit Bewilligung der Austro Control GmbH betrieben werden.
-(2) Die Bewilligung ist zu erteilen, wenn die Verkehrssicherheit nicht gefährdet ist und der Luftfahrzeughalter eine den §§ 163 bis 165 und dem § 15 Abs. 2 FlUG entsprechende Versicherung nachgewiesen hat. Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die Sicherheit des Luftverkehrs erforderlich ist. Die Bewilligung ist zu widerrufen, wenn eine der Voraussetzungen, die zu ihrer Erteilung geführt haben, nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen wurde.
+(2) Die Bewilligung ist zu erteilen, wenn die Verkehrssicherheit nicht gefährdet ist und der Luftfahrzeughalter eine den §§ 163 bis 165 entsprechende Versicherung nachgewiesen hat. Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die Sicherheit des Luftverkehrs erforderlich ist. Die Bewilligung ist zu widerrufen, wenn eine der Voraussetzungen, die zu ihrer Erteilung geführt haben, nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen wurde.
 (3) Die Lautsprecherwerbung aus Luftfahrzeugen ist verboten.
 
 ## § 133
@@ -1256,7 +1256,7 @@ Such- und Rettungsmaßnahmen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie hat die näheren Vorschriften über den Such- und Rettungsdienst und die Such- und Rettungsmaßnahmen innerhalb des Flugplatzrettungsbereiches nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt durch Verordnung zu erlassen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40067378","since":"2006-01-01","amended_by":"BGBl. I Nr. 98/2005"} -->
+<!-- {"label":"§ 136","id":"NOR40069576","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
 
 Meldepflichten
 § 136. (1) Wahrgenommene Unfälle, Störungen und, soweit dies in einer Verordnung gemäß Abs. 2 festgelegt ist, Ereignisse in der Zivilluftfahrt sind unverzüglich der Austro Control GmbH zu melden.
@@ -1270,15 +1270,15 @@ Diese Meldungen obliegen, unbeschadet anderer Bestimmungen, den:
 - 7. gemäß § 120 mit der Wahrnehmung des Flugverkehrskontrolldienstes oder des Fluginformationsdienstes betrauten Organen,
 - 8. Personen, die eine Funktion in Zusammenhang mit dem Einbau, der Veränderung, Instandhaltung, Reparatur, Überholung, Flugprüfung oder Kontrolle von Flugsicherungseinrichtungen auf Zivilflugplätzen ausüben, und
 - 9. Personen, die auf einem Flugplatz eine Funktion im Zusammenhang mit der Abfertigung von Luftfahrzeugen am Boden ausüben, einschließlich Betankung, Servicearbeiten, Erstellung des Massen- und Schwerpunktnachweises sowie Beladen, Enteisen und Schleppen des Luftfahrzeugs.
-(2) Ein Ereignis ist eine Betriebsunterbrechung, ein Mangel, eine Fehlfunktion oder eine andere regelwidrige Gegebenheit mit tatsächlichem oder potentiellem Einfluss auf die Sicherheit der Luftfahrt, jedoch ohne die Folge eines Unfalls oder einer schweren Störung gemäß § 2 Z 1 und 3 FlUG. Der Bundesminister für Verkehr, Innovation und Technologie hat unter Berücksichtigung des öffentlichen Interesses der Sicherheit der Luftfahrt mit Verordnung ein Verzeichnis der meldepflichtigen Ereignisse im Sinne des Anhanges I und II der Richtlinie 2003/42/EG über die Meldung von Ereignissen in der Zivilluftfahrt, ABl. Nr. L 167 vom 4.7.2003 S. 23, sowie den Umfang der diesbezüglichen Meldepflichten festzulegen.
-(3) Die Austro Control GmbH ist verpflichtet, alle bei ihr eingelangten Meldungen unverzüglich an die Flugunfalluntersuchungsstelle (§ 4 FlUG) sowie die sicherheitsrelevanten Meldungen an die jeweilige Aufsichtsbehörde gemäß § 120 sowie § 141 und, soweit diese Meldungen den Zuständigkeitsbereich einer gemäß § 140b betrauten Behörde berühren, auch an diese weiterzuleiten.
-(4) Alle Informationen aus Meldungen gemäß Abs. 1 sind unter Verwendung der von der Europäischen Kommission beigestellten Software von der Flugunfalluntersuchungsstelle in einer Datenbank nach Tilgung aller auf den Meldenden bezogenen persönlichen Angaben und jener technischen Angaben, die Rückschlüsse auf die Identität des Meldenden oder Dritter ermöglichen könnten, zu speichern, auszuwerten und zu verarbeiten.
-(5) Die Flugunfalluntersuchungsstelle ist Ansprechstelle für den Austausch der sicherheitsrelevanten Informationen aus meldepflichtigen Ereignissen mit den anderen Mitgliedstaaten der Europäischen Gemeinschaft. Zu diesem Zweck sind der Europäischen Kommission und den anderen Mitgliedstaaten alle sicherheitsrelevanten, in der Datenbank gemäß Abs. 4 gespeicherten Informationen über die meldepflichtigen Ereignisse zugänglich zu machen.
+(2) Ein Ereignis ist eine Betriebsunterbrechung, ein Mangel, eine Fehlfunktion oder eine andere regelwidrige Gegebenheit mit tatsächlichem oder potentiellem Einfluss auf die Sicherheit der Luftfahrt, jedoch ohne die Folge eines Unfalls oder einer schweren Störung gemäß § 2 Abs. 3 und 7 des Unfalluntersuchungsgesetzes, BGBl. I Nr. 123/2005. Der Bundesminister für Verkehr, Innovation und Technologie hat unter Berücksichtigung des öffentlichen Interesses der Sicherheit der Luftfahrt mit Verordnung ein Verzeichnis der meldepflichtigen Ereignisse im Sinne des Anhanges I und II der Richtlinie 2003/42/EG über die Meldung von Ereignissen in der Zivilluftfahrt, ABl. Nr. L 167 vom 4.7.2003 S. 23, sowie den Umfang der diesbezüglichen Meldepflichten festzulegen.
+(3) Die Austro Control GmbH ist verpflichtet, alle bei ihr eingelangten Meldungen unverzüglich an die Unfalluntersuchungsstelle des Bundes (§ 3 des Unfalluntersuchungsgesetzes) sowie die sicherheitsrelevanten Meldungen an die jeweilige Aufsichtsbehörde gemäß § 120 sowie § 141 und, soweit diese Meldungen den Zuständigkeitsbereich einer gemäß § 140b betrauten Behörde berühren, auch an diese weiterzuleiten.
+(4) Alle Informationen aus Meldungen gemäß Abs. 1 sind unter Verwendung der von der Europäischen Kommission beigestellten Software von der Unfalluntersuchungsstelle des Bundes in einer Datenbank nach Tilgung aller auf den Meldenden bezogenen persönlichen Angaben und jener technischen Angaben, die Rückschlüsse auf die Identität des Meldenden oder Dritter ermöglichen könnten, zu speichern, auszuwerten und zu verarbeiten.
+(5) Die Unfalluntersuchungsstelle des Bundes ist Ansprechstelle für den Austausch der sicherheitsrelevanten Informationen aus meldepflichtigen Ereignissen mit den anderen Mitgliedstaaten der Europäischen Gemeinschaft. Zu diesem Zweck sind der Europäischen Kommission und den anderen Mitgliedstaaten alle sicherheitsrelevanten, in der Datenbank gemäß Abs. 4 gespeicherten Informationen über die meldepflichtigen Ereignisse zugänglich zu machen.
 (6) Die Informationen gemäß Abs. 4 und 5 sind der Austro Control GmbH, dem Bundesminister für Verkehr, Innovation und Technologie sowie den Aufsichtsbehörden gemäß § 120 und § 141 und der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde zugänglich zu machen, damit diese daraus sicherheitstechnische Lehren ziehen können.
 (7) Der Bundesminister für Verkehr, Innovation und Technologie hat die näheren Bestimmungen zu Umfang und Form der Meldungen sowie zur Erfassung, Auswertung, Verarbeitung und Speicherung der sicherheitsrelevanten Informationen und zum Informationsaustausch gemäß Abs. 4 und 5 mit Verordnung festzulegen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40069577","since":"2006-01-01","amended_by":"BGBl. I Nr. 123/2005"} -->
+<!-- {"label":"§ 137","id":"NOR40069578","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
 
 Flugunfalluntersuchungen
 § 137. (1) Die Untersuchung von Unfällen und schweren Störungen ziviler Luftfahrzeuge ist gemäß dem Flugunfall-Untersuchungs-Gesetz, BGBl. I Nr. 105/1999, durchzuführen.
