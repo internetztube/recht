@@ -731,11 +731,12 @@ Zulassungsvorstellung
 (4) Die vorstehenden Regelungen gelten für die Anerkennung der Mutterschaft entsprechend, soweit diese nach ausländischem Recht in Betracht kommt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40046710","since":"2005-01-01"} -->
+<!-- {"label":"§ 82","id":"NOR40072365","since":"2006-01-14","amended_by":"BGBl. I Nr. 8/2006"} -->
 
-Besondere Verfahrensbestimmungen in Abstammungsverfahren
+**Besondere Verfahrensbestimmungen in Abstammungsverfahren**
 § 82. (1) Verfahren über die Abstammung werden, sofern nichts anderes angeordnet ist, nur auf Antrag eingeleitet.
 (2) In Verfahren über die Abstammung sind jedenfalls das Kind, die Person, deren Elternschaft durch das Verfahren begründet, beseitigt oder wieder begründet werden kann, und der andere Elternteil des Kindes, sofern er einsichts- und urteilsfähig sowie am Leben ist, Parteien.
+(3) In Verfahren über die Abstammung minderjähriger Kinder bleiben bei Entscheidungen über die Verfahrenshilfe die Unterhaltsansprüche des minderjährigen Kindes außer Betracht.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40046711","since":"2005-01-01"} -->
@@ -900,7 +901,7 @@ Besondere Verfahrensbestimmungen in Abstammungsverfahren
 § 100. Die §§ 97 bis 99 sind nicht anzuwenden, soweit nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften Anderes bestimmt ist.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40046729","since":"2005-01-01"} -->
+<!-- {"label":"§ 101","id":"NOR40072366","since":"2006-01-14","amended_by":"BGBl. I Nr. 8/2006"} -->
 
 6. Abschnitt
 Unterhalt
@@ -909,6 +910,7 @@ Besondere Verfahrensbestimmungen
 (2) In Verfahren über Unterhaltsansprüche eines minderjährigen Kindes findet ein Kostenersatz nicht statt.
 (3) Hängt der Unterhaltsanspruch vom Ergebnis eines Abstammungsverfahrens ab, so kann ein Antrag auf Unterhalt gestellt werden, wenn spätestens gleichzeitig ein auf Einleitung des Abstammungsverfahrens zielender Antrag bei Gericht eingebracht wird. Über den Unterhaltsantrag ist nicht vor rechtskräftiger Beendigung des Abstammungsverfahrens zu entscheiden.
 (4) Die Verpflichtung zur Leistung noch nicht fälligen Unterhalts ist zulässig, wenn die Unterhaltspflicht bereits verletzt wurde oder verletzt zu werden droht.
+(5) In Verfahren über die Bemessung, Durchsetzung und Hereinbringung des gesetzlichen Unterhalts Minderjähriger bleiben bei Entscheidungen über die Verfahrenshilfe die Unterhaltsansprüche des minderjährigen Kindes außer Betracht.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40046730","since":"2003-12-13"} -->
@@ -1744,6 +1746,12 @@ In-Kraft-Treten
 <!-- {"label":"§ 207","id":"NOR40046835","since":"2005-01-01"} -->
 
 § 207. Die Bestimmungen über die freiwillige Feilbietung (§§ 191 bis 198) sind nur dann anzuwenden, wenn der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 bei Gericht eingelangt ist. Auf alle vorher anhängig gewordenen Verfahren über die freiwillige Schätzung oder die freiwillige Feilbietung sind die bisher in Geltung gestandenen Vorschriften weiter anzuwenden.
+
+## § 207a
+<!-- {"label":"§ 207a","id":"NOR40072371","since":"2006-01-14","amended_by":"BGBl. I Nr. 8/2006"} -->
+
+**Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 8/2006**
+§ 207a. § 82 Abs. 3 und § 101 Abs. 5 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2006 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft. Diese Bestimmungen sind auch auf Verfahren anzuwenden, die vor ihrem In-Kraft-Treten anhängig geworden sind und zum Zeitpunkt ihres In-Kraft-Tretens noch anhängig sind; § 64 Abs. 3 ZPO bleibt unberührt.
 
 ## § 207b
 <!-- {"label":"§ 207b","id":"NOR40072372","since":"2005-12-31","amended_by":"BGBl. I Nr. 164/2005"} -->
