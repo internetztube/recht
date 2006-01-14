@@ -193,14 +193,14 @@ language_status: "official"
 (5) Den in der Vollversammlung vertretenen wahlwerbenden Gruppen sind auf Verlangen gegen Kostenersatz jene Daten aus der Mitgliederevidenz zu übermitteln, die im Wahlverfahren gemäß § 45 Abs. 3 zu übermitteln sind. Die Daten dürfen nur für Zwecke der Wahlwerbung verwendet werden. Die Datenübermittlung kann auch in Form von elektronisch lesbaren Datenträgern erfolgen. Der Kostenersatz ist vom Vorstand der Arbeiterkammer zu regeln. Den wahlwerbenden Gruppen ist eine Weitergabe dieser Daten untersagt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12115761","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 18","id":"NOR40073550","since":"2006-01-14","amended_by":"BGBl. I Nr. 4/2006"} -->
 
 **Abschnitt 5**
 **Wahl der Vollversammlung**
 **Festlegung des Termins zur Wahl der Vollversammlung**
 § 18. (1) Die Funktionsperiode der Vollversammlung beträgt fünf Jahre und beginnt mit der konstituierenden Vollversammlung. Die Wahlen zu den Vollversammlungen sind, ausgehend vom Jahr 1994, in fünfjährigen Abständen abzuhalten. Die Wahlen zu den Vollversammlungen müssen in diesen für alle Arbeiterkammern geltenden Wahljahren abgeschlossen werden. Die Funktionsperiode der Vollversammlung verkürzt oder verlängert sich entsprechend bis zur Konstituierung der im Wahljahr gewählten Vollversammlung.
 (2) Muß die Vollversammlung einer Arbeiterkammer innerhalb des Fünfjahreszeitraumes neu gewählt werden, so läuft die Funktionsperiode dieser Vollversammlung bis zur Konstituierung der im nächstfolgenden Wahljahr (Abs. 1) gewählten Vollversammlung.
-(3) Der Wahlzeitraum (Wahltermin) beginnt mit dem ersten Montag im Oktober des jeweiligen Wahljahres und dauert bis einschließlich den darauffolgenden Sonntag. Der Vorstand der Arbeiterkammer kann diesen Wahlzeitraum verlängern, verkürzen oder einen anderen Wahltermin bestimmen, wobei sich die Wahl über einen Zeitraum von mindestens zwei Tagen und höchstens drei Wochen zu erstrecken und jedenfalls einen Sonntag zu umfassen hat.
+(3) Der Wahlzeitraum (Wahltermin) beginnt mit dem ersten Montag im Oktober des jeweiligen Wahljahres und dauert bis einschließlich den darauffolgenden Sonntag. Der Vorstand der Arbeiterkammer kann diesen Wahlzeitraum verlängern, verkürzen oder einen anderen Wahltermin bestimmen, wobei sich die Wahl über einen Zeitraum von mindestens zwei Tagen und höchstens zwei Wochen zu erstrecken und jedenfalls einen Sonntag zu umfassen hat.
 (4) Der für die Ausübung des Wahlrechts maßgebende Stichtag ist der Montag der 12. Woche vor dem Wahltermin. Der Vorstand kann einen anderen Stichtag bestimmen; dieser hat zwischen der 16. und der 8. Woche vor dem Wahltermin zu liegen.
 (5) Den in der Vollversammlung vertretenen wahlwerbenden Gruppen sind auf Verlangen gegen Kostenersatz jene Daten aus der Mitgliederevidenz zu übermitteln, die im Wahlverfahren gemäß § 45 Abs. 3 zu übermitteln sind. Die Daten dürfen nur für Zwecke der Wahlwerbung verwendet werden. Die Datenübemittlung kann auch in Form von elektronisch lesbaren Datenträgern erfolgen. Der Kostenersatz ist vom Vorstand der Arbeiterkammer zu regeln. Den wahlwerbenden Gruppen ist eine Weitergabe dieser Daten untersagt.
 
@@ -219,13 +219,13 @@ language_status: "official"
 (3) Ergeben sich im Zuge des Wahlverfahrens Zweifel über die Zugehörigkeit zur Arbeiterkammer, so gilt als wahlberechtigt auch derjenige, von dem im Monat des Stichtags die Arbeiterkammerumlage einbehalten wurde oder dem sie vorgeschrieben wurde.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12115764","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 21","id":"NOR40073551","since":"2006-01-14","amended_by":"BGBl. I Nr. 4/2006"} -->
 
 **Wählbarkeit**
 § 21. Wählbar in eine Arbeiterkammer sind alle kammerzugehörigen Arbeitnehmer, die am Stichtag
 - 1. das 19. Lebensjahr vollendet haben und
-- 2. in den letzten fünf Jahren insgesamt mindestens zwei Jahre in Österreich in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis standen und,
-- 3. abgesehen vom Erfordernis des Wahlalters von der Wählbarkeit in den Nationalrat nicht ausgeschlossen sind.
+- 2. in den letzten zwei Jahren in Österreich insgesamt mindestens sechs Monate in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis standen und,
+- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Wahlalters von der Wählbarkeit in den Nationalrat nicht ausgeschlossen sind.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12115765","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
