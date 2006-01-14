@@ -13,12 +13,13 @@ language_status: "official"
 # Preisauszeichnungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40009454","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40073566","since":"2006-01-14","amended_by":"BGBl. I Nr. 6/2006"} -->
 
-Geltungsbereich
+**Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt
 - 1. für die Auszeichnung der Verkaufspreise und Grundpreise von Sachgütern (Preise von Sachgütern), sofern diese Verbrauchern von Unternehmern (§ 1 des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979, in der jeweils geltenden Fassung) gewerbsmäßig angeboten werden;
 - 2. für die Auszeichnung der Preise von Leistungen, deren Anbieten der Gewerbeordnung 1994 in der jeweils geltenden Fassung unterliegt, sofern diese Verbrauchern von Unternehmern (§ 1 des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979, in der jeweils geltenden Fassung) angeboten werden.
+- 3. für die Auszeichnung der Preise für Flugreisen, sofern diese Verbrauchern durch Luftverkehrsunternehmen (§ 101 Luftfahrtgesetz, BGBl. Nr. 253/1957 in der jeweils geltenden Fassung) angeboten werden.
 (2) Dieses Bundesgesetz gilt nicht
 - 1. für Leistungen, für die die Preisauszeichnung in anderen Bundesgesetzen geregelt ist;
 - 2. für Sachgüter, die im Rahmen einer Leistung angeboten werden.
@@ -136,9 +137,9 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (6) Für den Fall, daß bei Materialbeistellung durch den Unternehmer andere Preise gelten als bei Materialbeistellung durch den Auftraggeber, sind beide Preise auszuzeichnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40009460","since":"2000-07-12","amended_by":"BGBl. I Nr. 55/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40073567","since":"2006-01-14","amended_by":"BGBl. I Nr. 6/2006"} -->
 
-§ 12. (1) Bei Reisekatalogen und Reiseprospekten ausländischer Herkunft, die in Österreich in den Verkehr gebracht werden, genügt es, auf oder in dem Katalog oder Prospekt an gut sichtbarer Stelle den für die Umrechnung der in ausländischer Währung angegebenen Preise in österreichische Schilling zur Anwendung kommenden Kurs anzugeben, wenn der ausländische Preis und der Umrechnungskurs in gleicher Schriftgröße ausgezeichnet werden.
+§ 12. (1) Bei Reisekatalogen und Reiseprospekten ausländischer Herkunft, die in Österreich in den Verkehr gebracht werden, genügt es, auf oder in dem Katalog oder Prospekt an gut sichtbarer Stelle den für die Umrechnung der in ausländischer Währung angegebenen Preise in österreichischer Währung zur Anwendung kommenden Kurs anzugeben, wenn der ausländische Preis und der Umrechnungskurs in gleicher Schriftgröße ausgezeichnet werden.
 (2) Wer in Österreich bei Letztverbrauchern für den Einkauf im Ausland wirbt, hat darauf hinzuweisen, daß zum angegebenen Preis noch die vom Käufer bei der Verbringung der Ware nach Österreich zu entrichtenden Eingangsabgaben, wie insbesondere Zölle, Ausgleichsabgaben und Einfuhrumsatzsteuer, hinzukommen. Diese sind in unmittelbarer Nähe des angegebenen Preises in ihrer jeweiligen Höhe in gleicher Schriftgröße und Auffälligkeit auszuzeichnen und in einer gemeinsamen Gesamtsumme auszuweisen.
 
 ## § 13
