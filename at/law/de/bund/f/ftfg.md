@@ -13,16 +13,18 @@ language_status: "official"
 # Forschungs- und Technologieförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40053643","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40073853","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
 ABSCHNITT I
-Fonds zur Förderung der wissenschaftlichen Forschung
-§ 1. Gegenstand dieses Bundesgesetzes ist die Förderung der wissenschaftlichen im Sinne des § 2, soweit sie in Gesetzgebung und Vollziehung Bundessache ist.
+Allgemeines
+Zielsetzungen
+§ 1. Gegenstand dieses Bundesgesetzes ist die Förderung der wissenschaftlichen Forschung im Sinne des § 2 sowie die Förderung der wirtschaftlich-technischen Forschung durch Förderungsprogramme und ergänzende Maßnahmen. Die Förderungsprogramme können auch angrenzende Forschungs- und Entwicklungsstufen umfassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40053644","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40073854","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
-§ 2. Zur Förderung der Forschung, die der weiteren Entwicklung der Wissenschaften in Österreich dient und nicht auf Gewinn gerichtet ist, wird ein "Fonds zur Förderung der wissenschaftlichen Forschung" (in weiterer Folge: "Wissenschaftsfonds") mit Sitz in Wien errichtet. Der Wissenschaftsfonds besitzt eigene Rechtspersönlichkeit; er ist zur Führung des Bundeswappens berechtigt.
+Fonds zur Förderung der wissenschaftlichen Forschung
+§ 2. Zur Förderung der Forschung, die dem Erkenntnisgewinn und der Erweiterung sowie Vertiefung der wissenschaftlichen Kenntnisse in Österreich dient und nicht auf Gewinn gerichtet ist, wird ein "Fonds zur Förderung der wissenschaftlichen Forschung" (in weiterer Folge: "Wissenschaftsfonds") mit Sitz in Wien errichtet. Der Wissenschaftsfonds besitzt eigene Rechtspersönlichkeit; er ist zur Führung des Bundeswappens berechtigt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40053645","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
@@ -35,10 +37,10 @@ Fonds zur Förderung der wissenschaftlichen Forschung
 - e) aus sonstigen öffentlichen oder privaten Zuwendungen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40053646","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40073855","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
 § 4. (1) Dem Wissenschaftsfonds obliegen nachstehende Aufgaben:
-- a) Förderung von Forschungsvorhaben einzelner oder mehrerer natürlicher Personen auf jede geeignete Weise;
+- a) Förderung von wissenschaftlichen Forschungsvorhaben einzelner oder mehrerer natürlicher Personen auf jede geeignete Weise;
 - b) widmungsgemäße Verwaltung der dem Wissenschaftsfonds zufließenden Mittel (§ 3);
 - c) jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der wissenschaftlichen Forschung (§ 2) sowie ihre für das jeweils nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der wissenschaftlichen Forschung insbesondere unter Bedachtnahme auf deren kulturelle, soziale, wirtschaftliche und ökologische Bedeutung; der Bericht ist der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie bis 31. März eines jeden Jahres vorzulegen;
 - d) Sensibilisierung der Öffentlichkeit für die Bedeutung der wissenschaftlichen Forschung und ihrer Förderung, insbesondere durch neue Formen partizipativer Kommunikation;
@@ -132,64 +134,71 @@ Die in den lit. b bis e angeführten Vertreterinnen oder Vertreter sind für jew
 (2) Das Präsidium kann die Bestellung zum Geschäftsführer widerrufen, wenn ein wichtiger Grund vorliegt. Ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsgemäßen Geschäftsführung. Die Abberufung bedarf zu ihrer Rechtswirksamkeit der Zustimmung des Aufsichtsrates.
 (3) Die Geschäftsführung ist an die Weisungen der Präsidentin oder des Präsidenten gebunden.
 
-## § 16a
-<!-- {"label":"§ 16a","id":"NOR40053655","since":"2004-07-15"} -->
+## § 11
+<!-- {"label":"§ 11","id":"NOR40073856","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
-Abschnitt II
-Finanzierung von Forschung, Entwicklung und Umstellungen
-Mittel und Vorhaben
-§ 16a. (1) Zur Förderung von Forschung, Entwicklung und Umstellungen, insbesondere im Rahmen von strategischen Technologieprogrammen, stellt der Bund zusätzliche Mittel nach Maßgabe des jährlichen Bundesfinanzgesetzes für nachstehend genannte Vorhaben bereit:
-- 1. industriell-gewerbliche Forschungs- und Entwicklungstätigkeiten;
-- 2. Umsetzung von Forschungs- und Entwicklungsergebnissen in neue und verbesserte Produkte, Leistungen und Verfahren;
-- 3. immaterielle Investitionen, insbesondere in Hinblick auf Innovations- und Qualitätsmanagement;
-- 4. Technologietransfer- und Umsetzungstätigkeiten und damit verbundene infrastrukturelle Maßnahmen;
-- 5. Investitionen zur Anwendung internationaler Spitzentechnologie in Österreich;
-- 6. Beteiligungen an oder Gründungen von Unternehmen, die förderbare Vorhaben gemäß Z 1 bis 5 durchführen sowie
-- 7. Durchführung von FE-Programmen.
-(2) Die per 30. Juni 2003 vorhandenen Rücklagen des Innovations- und Technologiefonds stehen auch weiterhin für Zwecke der Forschungs- und Technologieförderung zur Verfügung.
+ABSCHNITT II
+Förderung von wirtschaftlich-technischer Forschung
+Förderungsvorhaben und Förderungsmittel
+§ 11. Zur Förderung der wirtschaftlich-technischen Forschung, insbesondere durch Förderungsprogramme sowie ergänzende Maßnahmen im Bereich anwendungsorientierter Forschung und Entwicklung, stellt der Bund Mittel nach Maßgabe des jährlichen Bundesfinanzgesetzes für folgende Vorhaben bereit:
+- 1. Vorhaben der wirtschaftlich-technischen Forschung und Technologieentwicklung;
+- 2. Vorhaben im Bereich der Grundlagenforschung oder Ausbildungsmaßnahmen in Ergänzung zu Vorhaben der wirtschaftlich-technischen Forschung und Technologieentwicklung;
+- 3. Technische Durchführbarkeitsstudien;
+- 4. wirtschaftlich-technische Vorhaben im Bereich der nationalen und internationalen FTE – Kooperation;
+- 5. Technologietransfer;
+- 6. Gründung technologieorientierter Unternehmen.
 
-## § 16b
-<!-- {"label":"§ 16b","id":"NOR40053656","since":"2004-09-01"} -->
+## § 12
+<!-- {"label":"§ 12","id":"NOR40073857","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
-Abwicklung der Förderungen
-§ 16b. (1) Zur Abwicklung der Förderungen gemäß § 16a sind von den zuständigen Bundesministerinnen oder Bundesministern die Österreichische Forschungsförderungsgesellschaft mbH, die Austria Wirtschafts Service GmbH oder andere geeignete Institutionen heranzuziehen.
-(2) In den Beauftragungsverträgen ist jedenfalls Folgendes vorzusehen:
-- 1. Die Auftragnehmerinnen oder Auftragnehmer haben bei der Erfüllung ihrer Aufgaben im Sinne dieses Gesetzes im Namen und für Rechnung des Bundes aufzutreten.
-- 2. Die Auftragnehmerinnen oder Auftragnehmer haben die ihnen zur Verfügung gestellten Mittel gesondert von ihrem übrigen Vermögen zu verwalten.
-- 3. Die Auftragnehmerinnen oder Auftragnehmer haben über die Verwendung der zur Verfügung gestellten Mittel mindestens einmal jährlich eine Abrechnung zu legen sowie einen Bericht zu erstatten.
-- 4. Dem Bund bleibt die jederzeitige Überprüfung der Gebarung mit diesen Mitteln vorbehalten.
-- 5. Die Auftragnehmerinnen oder Auftragnehmer haben im Falle der Verwendung der Mittel zur Gewährung von Förderungsdarlehen die Rückflüsse (Verzinsung und Tilgung) vierteljährlich an den Bund abzuführen. Das Gleiche gilt für Rückflüsse auf Grund der Rückerstattung von Förderungsmitteln sowie der Begleichung allfälliger Nebenansprüche (Stundungs- und Verzugszinsen und dergleichen).
+**Abwicklung**
+§ 12. (1) Die zuständigen Bundesministerinnen oder Bundesminister können zur Abwicklung der Förderungen gemäß § 11 die Österreichische Forschungsförderungsgesellschaft mbH, die Austria Wirtschafts Service GmbH, den Wissenschaftsfonds oder andere geeignete Förderungseinrichtungen heranziehen. Mit den Abwicklungsstellen ist jeweils ein Rahmenvertrag abzuschließen.
+(2) Der Rahmenvertrag hat zumindest folgende Regelungen zu enthalten:
+- 1. Die Verpflichtung der Abwicklungsstelle, die ihr übertragenen Aufgaben nach den Bestimmungen dieses Bundesgesetzes und basierend auf den Richtlinien gemäß § 15 im Namen und für Rechnung des Bundes zu besorgen.
+- 2. Die Verpflichtung der Abwicklungsstelle, die ihr zur Verfügung gestellten Förderungsmittel gesondert von ihrem übrigen Vermögen zu verwalten.
+- 3. Die Verpflichtung der Abwicklungsstelle, die ihr durch Vertrag obliegenden Aufgaben mit der Sorgfalt eines ordentlichen Kaufmannes sparsam, wirtschaftlich und zweckmäßig zu führen.
+- 4. Die Verpflichtung der Abwicklungsstelle über die Verwendung der zur Verfügung gestellten Mittel mindestens einmal jährlich eine Abrechnung zu legen sowie einen Bericht zu erstatten.
+- 5. Die Verpflichtung der Abwicklungsstelle Rückflüsse auf Grund der Rückerstattung von Förderungsmitteln sowie der Begleichung allfälliger Nebenansprüche (Stundungs- und Verzugszinsen und dergleichen) dem Bund gutzuschreiben.
+- 6. Detailregelungen, insbesondere zu folgenden Punkten: Aufgaben, Auskunfts-, Berichts- und Aufbewahrungspflichten, Evaluierung, Beratungsleistungen, allfällige Voraussetzungen für eine Ermächtigung zu Förderungsentscheidungen.
+- 7. Das Entgelt für die Abwicklungstätigkeit.
+- 8. Die Vertragsauflösungsgründe.
+- 9. Den Gerichtsstand.
+(3) Dem Bund bleibt die jederzeitige Überprüfung der Gebarung mit diesen Mitteln vorbehalten.
 
-## § 16c
-<!-- {"label":"§ 16c","id":"NOR40043986","since":"2003-07-01"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR40073858","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
-Formen der Finanzierung
-§ 16c. Als Formen der Finanzierung kommen insbesondere in Betracht:
-- 1. zins- oder amortisationsbegünstigte Darlehen oder
-- 2. Annuitäten-, Zinsen- oder Kreditzuschüsse oder
-- 3. sonstige Geldzuwendungen oder
-- 4. Forschungs- und Entwicklungsaufträge gemäß § 6 Abs. 1 Z 12 des Bundesvergabegesetzes 2002, BGBl. I Nr. 99/2002.
+**Förderungsarten**
+§ 13. (1) Die Förderung kann gewährt werden durch insbesondere:
+- 1. zins- oder amortisationsbegünstigte Gelddarlehen;
+- 2. Annuitäten-, Zinsen- und Kreditzuschüsse;
+- 3. sonstige Geldzuwendungen.
+(2) Darüber hinaus kann die Abwicklungsstelle Beratungsleistungen erbringen.
 
-## § 16d
-<!-- {"label":"§ 16d","id":"NOR40043987","since":"2003-07-01"} -->
+## § 14
+<!-- {"label":"§ 14","id":"NOR40073859","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
 Förderungsnehmer
-§ 16d. Mittel für die im § 16a genannten Vorhaben können gewährt werden an:
-- 1. Industrie-, Gewerbe- und Dienstleistungsunternehmen oder
-- 2. physische oder juristische Personen, die im Begriff sind, ein Unternehmen gemäß Z 1 zu gründen oder
-- 3. österreichische sowie internationale Universitäts- und Forschungseinrichtungen, sofern die gewährten Mittel im Rahmen von strategischen Technologieprogrammen verwendet werden, oder
-- 4. Einrichtungen des Technologietransfers.
+§ 14. Förderungsmittel für Vorhaben gemäß § 11 können gewährt werden an:
+- 1. natürliche Personen;
+- 2. juristische Personen;
+- 3. Personengesellschaften des bürgerlichen und des Handelsrechts.
 
-## § 16e
-<!-- {"label":"§ 16e","id":"NOR40053657","since":"2004-09-01"} -->
+## § 15
+<!-- {"label":"§ 15","id":"NOR40073860","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
-Förderungsrichtlinien
-§ 16e. Die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit haben jeweils im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen für ihren Förderbereich Förderungsrichtlinien zu erlassen. Die auf Grund des Innovations- und Technologiefondsgesetzes (ITFG), BGBl. Nr. 603/1987, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 71/2003, erlassenen Richtlinien treten, sofern in der jeweiligen Richtlinie keine besondere Befristung vorgesehen ist, spätestens mit 31. Dezember 2005 außer Kraft.
+Richtlinien
+§ 15. (1) Die zuständigen Bundesministerinnen oder Bundesminister haben jeweils für ihren Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen Förderungsrichtlinien zu erlassen.
+(2) Die Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über den Gegenstand der Förderung, Art und Ausmaß der Förderung, die förderbaren Kosten, die spezifischen Voraussetzungen für die Gewährung der Förderung, das Verfahren, die Evaluierungsgrundsätze sowie den Gerichtsstand. Die wettbewerbsrechtlichen Regeln der Europäischen Union sind zu beachten. Die Richtlinien sind im "Amtsblatt zur Wiener Zeitung" kundzumachen und auf der Website des jeweils zuständigen Bundesministeriums zu veröffentlichen.
+(3) Die auf Grund des Innovations- und Technologiefondsgesetzes (ITFG), BGBl. Nr. 603/1987, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 71/2003, erlassenen Richtlinien treten spätestens mit 31. Dezember 2006 außer Kraft.
+(4) Bis zum Erlass eigener Richtlinien durch die Bundesministerin oder den Bundesminister für Wirtschaft und Arbeit finden die gemäß Abs. 3 erlassenen Richtlinien für den Wirkungsbereich der Bundesministerin oder des Bundesministers für Wirtschaft und Arbeit sinngemäße Anwendung.
 
-## § 16f
-<!-- {"label":"§ 16f","id":"NOR40053658","since":"2004-09-01"} -->
+## § 16
+<!-- {"label":"§ 16","id":"NOR40073861","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
-§ 16f. Bis zum Erlass eigener Richtlinien durch die Bundesministerin oder den Bundesminister für Wirtschaft und Arbeit finden die gemäß § 16e von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen erlassenen Richtlinien für den Wirkungsbereich der Bundesministerin oder des Bundesministers für Wirtschaft und Arbeit sinngemäße Anwendung.
+Förderungsentscheidung
+§ 16. (1) Die Entscheidungsbefugnis für Förderungen gemäß § 11 obliegt der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister.
+(2) Zur Entscheidung kann die jeweilige Bundesministerin oder der jeweilige Bundesminister im Rahmenvertrag gemäß § 12 die Abwicklungsstelle ermächtigen, sofern ausreichende Aufsichts- oder Weisungsbefugnisse gegenüber der Abwicklungsstelle vorhanden sind. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40053659","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
@@ -300,10 +309,10 @@ Sonstige Bestimmungen
 (3) Forschungsgeräte, die ausschließlich aus nicht rückzahlbaren Fondsmitteln angeschafft wurden, sind von der Förderungsempfängerin oder vom Förderungsempfänger nach Abschluss ihres oder seines Forschungsvorhabens für weitere, durch den Wissenschaftsfonds geförderte Forschungsvorhaben zur Verfügung zu halten. Solche Geräte dürfen nur mit Zustimmung des Wissenschaftsfonds veräußert werden; der hieraus erzielte Erlös ist an den Wissenschaftsfonds abzuführen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40053671","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40073862","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
-§ 22. (1) Die Mitglieder der in den § 5 angeführten Organe haben Anspruch auf Vergütung der notwendigen Auslagen und Fahrtkosten. Im übrigen ist ihre Tätigkeit ehrenamtlich. Den Mitgliedern des Kuratoriums gemäß § 7 Abs. 1 kann zusätzlich zu Fahrtkosten- und Auslagenersatz eine angemessene Aufwandsentschädigung gewährt werden.
-(2) Die Mitglieder der in den § 5 angeführten Organe, die Sachverständigen (§ 20) sowie die Angestellten des Wissenschaftsfonds sind zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haben sich bei Vorliegen eines Befangenheitsgrundes nach § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, jeglicher Tätigkeit zu enthalten und insbesondere, soweit sie Mitglieder der in den §§ 5 und 12 angeführten Organe sind, an den Abstimmungen nicht teilzunehmen.
+§ 22. (1) Die Mitglieder der in § 5 angeführten Organe haben Anspruch auf Vergütung der notwendigen Auslagen und Fahrtkosten. Im übrigen ist ihre Tätigkeit ehrenamtlich. Den Mitgliedern des Kuratoriums gemäß § 7 Abs. 1 kann zusätzlich zu Fahrtkosten- und Auslagenersatz eine angemessene Aufwandsentschädigung gewährt werden.
+(2) Die Mitglieder der in § 5 angeführten Organe, die Sachverständigen (§ 20) sowie die Angestellten des Wissenschaftsfonds sind zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haben sich bei Vorliegen eines Befangenheitsgrundes nach § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, jeglicher Tätigkeit zu enthalten und insbesondere, soweit sie Mitglieder der in § 5 angeführten Organe sind, an den Abstimmungen nicht teilzunehmen.
 (3) Die in Abs. 2 angeführten Personen sind verpflichtet, die ihnen bei Ausübung ihres Amtes bekanntgewordenen Tatsachen, außer in den Fällen dienstlicher Berichterstattung oder der Anzeige strafbarer Handlungen, geheimzuhalten; sie haben sich der Verwertung der ihnen zur Kenntnis gelangten Betriebs- und Geschäftsgeheimnisse zu enthalten. Diese Pflichten gelten auch nach dem Ausscheiden aus dem Amte und nach Beendigung des Dienstverhältnisses.
 
 ## § 23
@@ -357,22 +366,22 @@ Sonstige Bestimmungen
 (4) Die § 1, § 2, § 3, § 4, § 4a, § 5 lit. d, § 5a, § 6, § 7, § 8, § 9, § 10, § 16b Abs. 1, § 16b Abs. 2 Z 1 bis 3 und Z 5, § 16e, § 16f, § 17, § 17a, § 17b, § 17c, § 17d, § 17e, § 17f, § 17g, § 18, § 19, § 21, § 22, § 24, § 25 und der V. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2004, treten mit 1. September 2004 in Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40053679","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
+<!-- {"label":"§ 30","id":"NOR40073863","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
 Übergangsbestimmungen für den Wissenschaftsfonds
 § 30. (1) Die bisherigen Organe des Wissenschaftsfonds führen die Geschäfte bis zur Konstituierung der neuen Organe gemäß den Abs. 2 bis 4 weiter.
-(2) Die Delegiertenversammlung hat sich bis zum 30. November 2004 neu zu konstituieren und die drei Mitglieder des Aufsichtsrats gemäß § 5a Abs. 2 zu wählen. Bis zu diesem Zeitpunkt sind auch die von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie und von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Kultur zu entsendenden Mitglieder des Aufsichtsrates zu nominieren.
+(2) Die Delegiertenversammlung hat sich bis zum 30. November 2004 neu zu konstituieren und die drei Mitglieder des Aufsichtsrats gemäß § 5a Abs. 1 zu wählen. Bis zu diesem Zeitpunkt sind auch die von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie und von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Kultur zu entsendenden Mitglieder des Aufsichtsrates zu nominieren.
 (3) Der Aufsichtsrat hat sich bis zum 31. Jänner 2005 zu konstituieren und die Ausschreibung der Funktionen der Präsidentin oder des Präsidenten und der drei Vizepräsidentinnen oder Vizepräsidenten gemäß § 8 Abs. 2 vorzunehmen sowie einen Dreiervorschlag für die Funktion der Präsidentin oder des Präsidenten zu erstatten.
 (4) Die Delegiertenversammlung hat unverzüglich nach Erstattung des Dreiervorschlages für die Präsidentin oder den Präsidenten durch den Aufsichtsrat gemäß Abs. 3 die Mitglieder des Präsidiums zu wählen.
 (5) Die Verordnung gemäß § 6 Abs. 2 ist von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Kultur erstmals bis zum 1. Oktober 2004 zu erlassen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40053680","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40073864","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
 
 Vollziehung
 § 31. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 1 und 24 die Bundesregierung;
-- 2. hinsichtlich der §§ 16a, 16c und 16d die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich der §§ 16b, 16e und 16f die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 16e jedoch im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen.
+- 2. hinsichtlich der §§ 11, 12, 13, 14, 15 Abs. 2 und 3 sowie 16 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit für ihren Wirkungsbereich; hinsichtlich des § 15 Abs. 1 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit für ihren Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen; hinsichtlich des § 15 Abs. 4 die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit.
 - 3. hinsichtlich des § 17g Abs. 3 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur und der Bundesministerin oder dem Bundesminister für Finanzen;
 - 4. hinsichtlich des § 26 die Bundesministerin oder der Bundesminister für Finanzen und, soweit es sich dabei um Bundesverwaltungsabgaben handelt, die Bundeskanzlerin oder der Bundeskanzler;
 - 5. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie.
