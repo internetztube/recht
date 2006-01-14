@@ -282,13 +282,10 @@ Schluß- und Übergangsbestimmungen
 (Anm.: Z 10 und 11 betreffen andere Rechtsvorschriften)
 
 ## Art. 10 § 2
-<!-- {"label":"Art. 10 § 2","id":"NOR40047128","since":"2005-01-01"} -->
+<!-- {"label":"Art. 10 § 2","id":"NOR40073647","since":"2006-01-14"} -->
 
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. I Nr. 113/2003, zu den §§ 3, 4, 5, 7, 8, 10, 11, 12, 16, 22, 23 und Anl. 1, BGBl. Nr. 189/1969)**
-§ 2. (1) Dieses Bundesgesetz ist – soweit im Folgenden nicht anderes bestimmt wird – auch auf Verfahren anzuwenden, die vor seinem In-Kraft-Treten anhängig geworden sind.
-(Anm.: Abs. 2 und 3 betreffen andere Rechtsvorschriften)
-(4) §§ 3, 4, 5 Abs. 1, 7, 8, 10 Z 2 und 3, 11, 12, 16, 22 und 23 sowie Tarifpost 1, Tarifpost 2 und Tarifpost 3 einschließlich der Anmerkungen zu Tarifpost 3 des Rechtsanwaltstarifgesetzes in der Fassung dieses Bundesgesetzes sind nur dann anzuwenden, wenn die Sache nach dem 31. Dezember 2004 anhängig geworden ist. Auf alle vorher anhängig gewordenen Verfahren sind diese Bestimmungen in ihrer bisher in Geltung gestandenen Fassung weiter anzuwenden.
+**(Anm.: aus BGBl. I Nr. 8/2006, zu § 23a, BGBl. Nr. 189/1969)**
+§ 2. Die Artikel 4 und 5 sind auf Eingaben anzuwenden, die nach dem 31. Dezember 2006 bei Gericht eingebracht werden.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40058258","since":"2005-01-01"} -->
