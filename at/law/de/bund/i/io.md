@@ -2788,12 +2788,53 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 - 1. die Art. I Z 1 (§ 5a ASGG), 2 (§ 7 ASGG), 16 lit. a (§ 39 Abs. 5 ASGG), 17 lit. a (§ 40 Abs. 2 ASGG), 18 (hinsichtlich des § 44 Abs. 2 ASGG), 26 (§ 72 ASGG) und 28 lit. a (§ 75 Abs. 1 ASGG), III Z 3 (§ 35 EO) und 4 (§ 36 EO), IV Z 1 (§ 111 KO), 3 (§ 178 KO) und 4 (§ 179 KO) und IX (GGG) auf Verfahren, in denen die Klage nach dem 31. Dezember 1994 bei Gericht eingelangt ist;
 (Anm.: Z 2 bis 21 betreffen andere Rechtsvorschriften)
 
-## Art. 11 § 8
-<!-- {"label":"Art. 11 § 8","id":"NOR12160180","since":"1983-01-01"} -->
+## Art. 11 § 2
+<!-- {"label":"Art. 11 § 2","id":"NOR40073792","since":"2006-01-14"} -->
 
-**(Anm.: aus BGBl. Nr. 370/1982, zu § 50, RGBL. Nr. 337/1914)**
-§ 8. (1) Soweit in Gesetzen oder Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
-(2) An die Stelle von Verweisungen auf die bisher geltenden § 51 KO (erste Klasse der Konkursforderungen) und § 52 KO (zweite Klasse der Konkursforderungen) treten Verweisungen auf § 50 KO (Konkursforderung); an die Stelle von Verweisungen auf den bisher geltenden § 23 AO (bevorrechtete Forderung) tritt, sofern die betreffende Forderung im Konkurs gemäß den bisher geltenden §§ 51 und 52 KO bevorrechtet war, der Begriff „Ausgleichsforderung“.
+**(Anm.: aus BGBl. I Nr. 8/2006, zu den §§ 8a, 107 und 220a, RGBl. Nr. 337/1914)**
+§ 2. §§ 8a, 107 Abs. 2, § 220a KO in der Fassung des Artikels 6 sind auf Konkursverfahren anzuwenden, die nach dem 28. Februar 2006 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+
+## Art. 11 § 3
+<!-- {"label":"Art. 11 § 3","id":"NOR40073793","since":"2006-01-14"} -->
+
+**(Anm.: aus BGBl. I Nr. 8/2006, zu § 32, RGBl. Nr. 337/1914)**
+§ 3. § 32 Abs. 2 KO in der Fassung des Artikels 6 und § 4 Abs. 2 AnfO in der Fassung des Artikels 8 sind auf Rechtshandlungen anzuwenden, die nach dem 28. Februar 2006 vorgenommen werden.
+
+## Art. 11 § 4
+<!-- {"label":"Art. 11 § 4","id":"NOR40073795","since":"2006-01-14"} -->
+
+**(Anm.: aus BGBl. I Nr. 8/2006, zu den §§ 43, 60, 145, 145a, 150, 152a, 152b, 155, 157, 157a, 157d und 157g, RGBl. Nr. 337/1914)**
+§ 4. § 43 Abs. 2, §§ 60, 145 Abs. 1 und 2, §§ 145a, 150 Abs. 1, §§ 152a, 152b, 155, 157 Abs. 1 und 2, § 157a Abs. 1, §§ 157d, 157g KO in der Fassung des Artikels 6 und § 57 Abs. 2, § 59 Abs. 1, §§ 61 und 64 AO in der Fassung des Artikels 7 sind anzuwenden, wenn der Ausgleichsantrag nach dem 28. Februar 2006 bei Gericht einlangt.
+
+## Art. 11 § 5
+<!-- {"label":"Art. 11 § 5","id":"NOR40073796","since":"2006-01-14"} -->
+
+**(Anm.: aus BGBl. I Nr. 8/2006, zu den §§ 125 und 127, RGBl. Nr. 337/1914)**
+§ 5. § 125 Abs. 1 und § 127 Abs. 1 KO in der Fassung des Artikels 6 sind anzuwenden, wenn die Anberaumung der Tagsatzung zur Prüfung der Schlussrechnung nach dem 28. Februar 2006 öffentlich bekannt gemacht wird.
+
+## Art. 11 § 6
+<!-- {"label":"Art. 11 § 6","id":"NOR40073797","since":"2006-01-14"} -->
+
+**(Anm.: aus BGBl. I Nr. 8/2006, zu § 196, RGBl. Nr. 337/1914)**
+§ 6. § 196 Abs. 1 KO in der Fassung des Artikels 6 ist anzuwenden, wenn der Antrag auf Abschluss eines Zahlungsplans nach dem 28. Februar 2006 bei Gericht einlangt.
+
+## Art. 11 § 7
+<!-- {"label":"Art. 11 § 7","id":"NOR40073798","since":"2006-01-14"} -->
+
+**(Anm.: aus BGBl. I Nr. 8/2006, zu § 200, RGBl. Nr. 337/1914)**
+§ 7. § 200 Abs. 4 KO in der Fassung des Artikels 6 ist anzuwenden, wenn der Antrag auf Einleitung des Abschöpfungsverfahrens nach dem 28. Februar 2006 bei Gericht einlangt.
+
+## Art. 11 § 8
+<!-- {"label":"Art. 11 § 8","id":"NOR40073799","since":"2006-01-14"} -->
+
+**(Anm.: aus BGBl. I Nr. 8/2006, zu § 204, RGBl. Nr. 337/1914)**
+§ 8. § 204 Abs. 1 KO in der Fassung des Artikels 6 ist auf Tätigkeiten anzuwenden, die nach dem 28. Februar 2006 erbracht werden.
+
+## Art. 11 § 9
+<!-- {"label":"Art. 11 § 9","id":"NOR40073800","since":"2006-01-14"} -->
+
+**(Anm.: aus BGBl. I Nr. 8/2006, zu § 213, RGBl. Nr. 337/1914)**
+§ 9. § 213 Abs. 2 KO in der Fassung des Artikels 6 ist anzuwenden, wenn über die Restschuldbefreiung nach dem 28. Februar 2006 entschieden wird.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12160333","since":"1997-09-13"} -->
