@@ -507,12 +507,12 @@ Wenn in einem Prüfungsgegenstand die Prüfung aus einem schriftlichen und einem
 (8) Die Bestimmungen des §9 Abs.7 zweiter Satz und der §§21 bis 26 finden auf Teilprüfungen sinngemäß Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12071869","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 26","id":"NOR40073562","since":"2006-01-14","amended_by":"BGBl. I Nr. 5/2006"} -->
 
 Prüfungszeugnis und Lehrbrief
 § 26. (1) Die Lehrlingsstelle hat dem Prüfling nach Ablegung der Lehrabschlußprüfung ein Prüfungszeugnis auszustellen, das die Beurteilung des Prüfungsergebnisses der Lehrabschlußprüfung zu enthalten hat.
 (2) Das Prüfungszeugnis ist zumindest vom Vorsitzenden der Prüfungskommission zu unterzeichnen und mit dem Siegel der Lehrlingsstelle zu versehen.
-(3) Im Falle des § 8 Abs. 7 hat die Lehrlingsstelle dem Prüfling, der ihr nach Zurücklegung der für den Lehrberuf festgesetzten Lehrzeit die Zeugnisse über die erfolgreiche Ablegung der für den Lehrberuf festgelegten Teilprüfungen und über den erfolgreichen Besuch der Berufsschule vorgelegt hat, ein Zeugnis auszustellen, das die Feststellung über den Ersatz der Lehrabschlußprüfung im Sinne des § 8 Abs. 7 enthält. Dieses Zeugnis gilt als Prüfungszeugnis über die Lehrabschlußprüfung.
+(3) Im Falle des § 8 Abs. 16 hat die Lehrlingsstelle dem Prüfling, der ihr nach Zurücklegung der für den Lehrberuf festgesetzten Lehrzeit die Zeugnisse über die erfolgreiche Ablegung der für den Lehrberuf festgelegten Teilprüfungen und über den erfolgreichen Besuch der Berufsschule vorgelegt hat, ein Zeugnis auszustellen, das die Feststellung über den Ersatz der Lehrabschlußprüfung im Sinne des § 8 Abs. 16 enthält. Dieses Zeugnis gilt als Prüfungszeugnis über die Lehrabschlußprüfung.
 (4) Das Prüfungszeugnis und das Zeugnis gemäß Abs. 3 unterliegen nicht der Gebührenpflicht im Sinne des Gebührengesetzes 1957, BGBl. Nr. 267.
 (5) Auf Antrag des Prüflings hat die Lehrlingsstelle einen Lehrbrief in Form einer entsprechend gestalteten Urkunde auszustellen. In dem Lehrbrief ist die Beendigung des Lehrverhältnisses und die erfolgreiche Ablegung der Lehrabschlußprüfung in dem betreffenden Lehrberuf, im Falle der Bewertung der Prüfung mit Auszeichnung auch dies zu beurkunden.
 
@@ -822,12 +822,13 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 §35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40044556","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+<!-- {"label":"§ 36","id":"NOR40073565","since":"2006-01-14","amended_by":"BGBl. I Nr. 5/2006"} -->
 
 Inkrafttreten
 § 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
 (2) § 2 Abs. 6, § 8 Abs. 1, 2a und 3 bis 13, § 12 Abs. 3 Z 2, § 13 Abs. 1a, Abs. 2 lit. c und lit. k, § 17 Abs. 4, § 19 Abs. 4 und 4a, § 19a, § 20 Abs. 1, 2, 3 lit. f und 7, § 21 Abs. 4, § 22 Abs. 5 und 6, § 23 Abs. 2a und 3, § 24 Abs. 5, § 27 c, § 29a Abs. 3 und 5, § 29b Abs. 1 und 3, § 29c, § 29e Abs. 1 und 5, § 29f, § 30a Abs. 1 und 3, § 31 Abs. 2, § 31a Abs. 2 Z 5, 9 und 10, § 33 Abs. 11 und 13 sowie § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (3) § 23 Abs. 5, 6 und 9, § 25 Abs. 5 lit. b und Abs. 6 sowie § 33 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit 1. Jänner 2004 in Kraft.
+(4) § 5 Abs. 3a, § 6 Abs. 2a, § 8, § 12 Abs. 3 Z 3, § 13 Abs. 6, § 22a samt Überschrift, § 23 Abs. 10, § 24 Abs. 6, § 26 Abs. 1 sowie § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2006 treten mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
