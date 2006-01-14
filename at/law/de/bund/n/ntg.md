@@ -528,3 +528,12 @@ gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro)
 - 1. Dieses Bundesgesetz tritt mit dem 1. Jänner 2002 in Kraft.
 (Anm.: Z 2 bis 4 betreffen andere Rechtsvorschriften)
 - 5. Der Art. III (Notariatstarifgesetz) ist auf Leistungen der Notare anzuwenden, die nach dem 31. Dezember 2001 bewirkt werden.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40073649","since":"2006-01-14"} -->
+
+**Artikel 10**
+**In-Kraft-Tretens- und Übergangsbestimmungen**
+**zu den Artikeln 4 und 5**
+**(Anm.: aus BGBl. I Nr. 8/2006, zu § 21, BGBl. Nr. 576/1973)**
+§ 2. Die Artikel 4 und 5 sind auf Eingaben anzuwenden, die nach dem 31. Dezember 2006 bei Gericht eingebracht werden.
