@@ -44,10 +44,10 @@ Auch sind, nach Infektionskrankheiten getrennt, für Kranke, Krankheitsverdächt
 Es kann angeordnet werden, daß den für die Wartung und Pflege notwendigen Personen ein eigener, mit dem Krankenraume unmittelbar verbundener sanitär einwandfreier Schlafraum zur Verfügung stehe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40040580","since":"2003-04-12","amended_by":"BGBl. II Nr. 210a/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40073904","since":"2006-01-14","amended_by":"BGBl. II Nr. 10/2006"} -->
 
 § 4.
-Bei Diphtherie, Abdominaltyphus, Paratyphus, Ruhr (Dysenterie), epidemischer Genickstarre, Flecktyphus, Blattern, asiatischer Cholera, Pest, Rückfalltyphus, gelbem Fieber, Rotz der Poliomyelitis anterior acuta und SARS (Severe Acute Respiratory Syndrome) sind die Kranken oder Krankheitsverdächtigen abzusondern. Bei Wochenbettfieber, Aussatz (Lepra) oder Wutkrankheit und wenn eine besondere Gefahr der Übertragung besteht, auch bei ägyptischer Augenentzündung (Trachom) oder Milzbrand, sind die Kranken abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen.
+Bei Diphtherie, Abdominaltyphus, Paratyphus, Ruhr (Dysenterie), epidemischer Genickstarre, Flecktyphus, Blattern, asiatischer Cholera, Pest, Rückfalltyphus, gelbem Fieber, Rotz der Poliomyelitis anterior acuta, SARS (Severe Acute Respiratory Syndrome) sind die Kranken oder Krankheitsverdächtigen abzusondern und Influenzainfektion mit dem Virus A/H5N1 oder einem anderen Vogelgrippevirus. Bei Wochenbettfieber, Aussatz (Lepra) oder Wutkrankheit und wenn eine besondere Gefahr der Übertragung besteht, auch bei ägyptischer Augenentzündung (Trachom) oder Milzbrand, sind die Kranken abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12129139","since":"1915-02-23"} -->
