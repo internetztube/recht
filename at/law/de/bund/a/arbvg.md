@@ -505,15 +505,13 @@ Organe der Arbeitnehmerschaft
 (2) Werden getrennte Betriebsräte gewählt, ist für die Wahlberechtigung Gruppenzugehörigkeit (§41 Abs.2 bis 4) erforderlich.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12097021","since":"1994-01-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 53","id":"NOR40073552","since":"2006-01-14","amended_by":"BGBl. I Nr. 4/2006"} -->
 
 **Passives Wahlrecht**
 § 53. (1) Wählbar sind alle Arbeitnehmer, die
-  - 1. a) österreichische Staatsbürger sind oder
-  - b) Angehörige von Staaten sind, die Vertragsparteien des EWR-Abkommens sind, und
-- 2. am Tag der Ausschreibung der Wahl das 19. Lebensjahr vollendet haben und
-- 3. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind und
-- 4. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, in der jeweils geltenden Fassung).
+- 1. am Tag der Ausschreibung der Wahl das 19. Lebensjahr vollendet haben und
+- 2. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind und
+- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992, in der jeweils geltenden Fassung).
 (2) Bei getrennten Wahlen sind auch Angehörige der anderen Arbeitnehmergruppe wählbar.
 (3) Nicht wählbar sind:
 - 1. Der Ehegatte des Betriebsinhabers und Personen, die mit dem Betriebsinhaber bis zum zweiten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Wahl- oder Pflegekind, Wahl- oder Pflegeeltern sowie Mündel oder Vormund stehen;
@@ -1474,21 +1472,19 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 (4) Im Jugendvertrauensrat sollen jugendliche Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12097101","since":"1994-01-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 126","id":"NOR40073553","since":"2006-01-14","amended_by":"BGBl. I Nr. 4/2006"} -->
 
-Vorbereitung und Durchführung der Wahl des Jugendvertrauensrates
-§ 126. (1) Die Tätigkeitsdauer des Jugendvertrauensrates beträgt zwei Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Jugendvertrauensrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
+**Vorbereitung und Durchführung der Wahl des Jugendvertrauensrates**
+§126. (1) Die Tätigkeitsdauer des Jugendvertrauensrates beträgt zwei Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Jugendvertrauensrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
 (2) Zur Durchführung der Wahl des Jugendvertrauensrates hat die Jugendversammlung einen Wahlvorstand zu bestellen.
-(3) Der Wahlvorstand besteht aus zwei Arbeitnehmern, die wahlberechtigt (Abs. 4) oder wählbar (Abs. 5) sein müssen, und einem vom Betriebsrat - bei getrennten Betriebsräten vom Betriebsausschuß - entsandten Betriebsratsmitglied. Besteht im Betrieb kein Betriebsrat oder macht er von seinem Entsendungsrecht nicht oder nicht rechtzeitig Gebrauch, so besteht der Wahlvorstand aus drei wahlberechtigten oder wählbaren Arbeitnehmern; in diesem Falle können auch Vorstandsmitglieder oder Angestellte einer zuständigen freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer in den Wahlvorstand berufen werden. Mindestens zwei Mitglieder des Wahlvorstandes müssen Arbeitnehmer des Betriebes sein. In Betrieben, in denen gemäß § 125 Abs. 2 getrennt zu wählen ist, haben dem Wahlvorstand je ein wahlberechtigter oder wählbarer Arbeitnehmer aus der Gruppe der Arbeiter und aus der Gruppe der Angestellten anzugehören.
-(4) Wahlberechtigt sind alle jugendlichen Arbeitnehmer des Betriebes, die am Tag der Wahlausschreibung das 18. Lebensjahr noch nicht vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind. Heimarbeiter, die jugendliche Arbeitnehmer sind, sind nur dann wahlberechtigt, wenn sie im Sinne des § 27 Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, regelmäßig beschäftigt werden.
+(3) Der Wahlvorstand besteht aus zwei Arbeitnehmern, die wahlberechtigt (Abs.4) oder wählbar (Abs.5) sein müssen, und einem vom Betriebsrat - bei getrennten Betriebsräten vom Betriebsausschuß - entsandten Betriebsratsmitglied. Besteht im Betrieb kein Betriebsrat oder macht er von seinem Entsendungsrecht nicht oder nicht rechtzeitig Gebrauch, so besteht der Wahlvorstand aus drei wahlberechtigten oder wählbaren Arbeitnehmern; in diesem Falle können auch Vorstandsmitglieder oder Angestellte einer zuständigen freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer in den Wahlvorstand berufen werden. Mindestens zwei Mitglieder des Wahlvorstandes müssen Arbeitnehmer des Betriebes sein. In Betrieben, in denen gemäß §125 Abs.2 getrennt zu wählen ist, haben dem Wahlvorstand je ein wahlberechtigter oder wählbarer Arbeitnehmer aus der Gruppe der Arbeiter und aus der Gruppe der Angestellten anzugehören.
+(4) Wahlberechtigt sind alle jugendlichen Arbeitnehmer des Betriebes, die am Tag der Wahlausschreibung das 18. Lebensjahr noch nicht vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind. Heimarbeiter, die jugendliche Arbeitnehmer sind, sind nur dann wahlberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
 (5) Wählbar sind alle Arbeitnehmer des Betriebes, die
-  - 1. a) österreichische Staatsbürger sind oder
-  - b) Angehörige von Staaten sind, die Vertragsparteien des EWR-Abkommens sind, und
-- 2. am Tag der Wahlausschreibung das 21. Lebensjahr noch nicht vollendet haben und
-- 3. am Tag der Wahl seit mindestens sechs Monaten im Betrieb beschäftigt sind und
-- 4. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Alters vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, in der jeweils geltenden Fassung).
-(6) Für die getrennte Wahl des Jugendvertrauensrates gemäß § 125 Abs. 2 sind nach der Gruppe der Arbeiter und der Gruppe der Angestellten getrennte Wahlvorschläge einzubringen. Die Wahl ist jedoch am selben Ort und zur gleichen Zeit durchzuführen.
-(7) Auf die Durchführung und Anfechtung der Wahl des Jugendvertrauensrates sind die Bestimmungen der §§ 51, 53 Abs. 2, 3, 5 und 6, 54 Abs. 1, 2, 4 und 5, 55 bis 57, 59 und 60 sinngemäß anzuwenden. Zur Anfechtung der Wahl ist auch jeder im Betrieb bestehende Betriebsrat berechtigt.
+- 1. am Tag der Wahlausschreibung das 21. Lebensjahr noch nicht vollendet haben und
+- 2. am Tag der Wahl seit mindestens sechs Monaten im Betrieb beschäftigt sind und
+- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Alters vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§22 Nationalrats-Wahlordnung1992, BGBl. Nr.471/1992, in der jeweils geltenden Fassung).
+(6) Für die getrennte Wahl des Jugendvertrauensrates gemäß §125 Abs.2 sind nach der Gruppe der Arbeiter und der Gruppe der Angestellten getrennte Wahlvorschläge einzubringen. Die Wahl ist jedoch am selben Ort und zur gleichen Zeit durchzuführen.
+(7) Auf die Durchführung und Anfechtung der Wahl des Jugendvertrauensrates sind die Bestimmungen der §§51, 53 Abs.2, 3, 5 und 6, 54 Abs.1, 2, 4 und 5, 55 bis 57, 59 und 60 sinngemäß anzuwenden. Zur Anfechtung der Wahl ist auch jeder im Betrieb bestehende Betriebsrat berechtigt.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12097102","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
