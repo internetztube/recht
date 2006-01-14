@@ -334,7 +334,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 16a. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40063569","since":"2005-04-28","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40073978","since":"2006-01-14","amended_by":"BGBl. I Nr. 9/2006"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -352,6 +352,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
   - d) in Abs. 13 die Wortfolge „der KommAustria,“,
   - e) Abs. 14 zur Gänze
 entfallen.
+(8) Die §§ 3, 5a Abs. 1, 7 Abs. 1, 10a, 11 Abs. 1 und 4 sowie § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2006 treten mit 1. Juli 2006 in Kraft.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40063570","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
