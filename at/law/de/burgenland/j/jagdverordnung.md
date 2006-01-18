@@ -252,11 +252,11 @@ Jede wahlwerbende Gruppe, deren Wahlvorschlag zugelassen wurde, ist befugt, der 
 (2) Wurde die Abgabe der Stimmen bereits begonnen, so sind die Wahlakten und die Wahlurne mit den darin enthaltenen Stimmzetteln von der Wahlkommission bis zur Fortsetzung der Wahlhandlung zu versiegeln und sicher zu verwahren.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40005073","since":"2005-02-01"} -->
+<!-- {"label":"§ 26","id":"LBG40006000","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **§ 26**
 **Ermittlungsverfahren**
-(1) Wenn die für die Wahlhandlung festgesetzte Zeit abgelaufen ist und alle bis dahin im Wahllokal erschienen Wählerinnen und Wähler ihre Stimme (Stimmen) abgegeben haben, hat die Wahlkommission die Stimmabgabe für beendet zu erklären. Das Wahllokal ist zu schließen. Außer den Mitgliedern der Wahlkommission und deren allfälligen Hilfsorganen dürfen nur die Wahlzeuginnen und Wahlzeugen im Wahllokal verbleiben.
+(1) Wenn die für die Wahlhandlung festgesetzte Zeit abgelaufen ist und alle bis dahin im Wahllokal erschienenen Wählerinnen und Wähler ihre Stimme (Stimmen) abgegeben haben, hat die Wahlkommission die Stimmabgabe für beendet zu erklären. Das Wahllokal ist zu schließen. Außer den Mitgliedern der Wahlkommission und deren allfälligen Hilfsorganen dürfen nur die Wahlzeuginnen und Wahlzeugen im Wahllokal verbleiben.
 (2) Unmittelbar nach Beendigung der Stimmabgabe hat die Wahlkommission die in der Wahlurne befindlichen Wahlkuverts gründlich zu mischen, sodann die Wahlurne zu entleeren und die Übereinstimmung der Anzahl der abgegebenen Wahlkuverts mit der im Abstimmungsverzeichnis vermerkten Gesamtzahl der Stimmen, die den bei der Wahl erschienenen Wählerinnen und Wählern zustanden, festzustellen. Die Wahlkommission hat sodann die von den Wählern abgegebenen Wahlkuverts zu öffnen, die Stimmzettel zu entnehmen, die Gültigkeit derselben zu prüfen, die Anzahl der ungültigen Stimmzettel festzustellen, die ungültigen Stimmzettel mit fortlaufenden Zahlen zu versehen, die gültigen Stimmzettel nach den Wahlvorschlägen zu ordnen und die Zahl der für jeden zugelassenen Wahlvorschlag gültig abgegebenen Stimmen festzustellen.
 (3) Die Anzahl der auf die zugelassenen Wahlvorschläge entfallenden Mitglieder des Jagdausschusses ist auf Grund der Wahlzahl zu ermitteln. Die Wahlzahl ist folgendermaßen zu berechnen: Die Summen der für jeden Wahlvorschlag abgegebenen gültigen Stimmen werden nach ihrer Größe geordnet nebeneinander geschrieben, unter jeder dieser Summen wird ihre Hälfte, unter diese ihr Drittel, Viertel und nach Bedarf auch ihr Fünftel und Sechstel geschrieben; als Wahlzahl gilt die sechstgrößte der angeschriebenen Zahlen.
 (4) Jedem Wahlvorschlag werden so viele Mitgliederstellen zugeteilt, als die Wahlzahl in der Summe der für ihn abgegebenen Stimmen enthalten ist. Wenn nach dieser Berechnung mehrere Wahlvorschläge auf eine Mitgliederstelle den gleichen Anspruch haben, so entscheidet zwischen ihnen das vom jüngsten Mitglied der Wahlkommission zu ziehende Los.
@@ -764,7 +764,7 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 - 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erste Hilfe.
 
 ## § 76
-<!-- {"label":"§ 76","id":"LBG40005123","since":"2005-02-01"} -->
+<!-- {"label":"§ 76","id":"LBG40006001","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **8. Abschnitt**
 **Schonvorschriften**
@@ -815,11 +815,26 @@ Löffelente, Tafelente, Reiherente
 und Schellente vom 1. Jänner bis 15. August
   - i) Rallen:
 Blässhuhn vom 1. Jänner bis 15. August
-(2) Der Anfangs- und Schlusstag der Schonzeit wird in diese eingerechnet.
-(3) Außerhalb der Schonzeit darf die Jagd auf die im Abs. 1 angeführten Tiere im Rahmen der jagdgesetzlichen Vorschriften ausgeübt werden.
+(2) Für männliches Haarwild (Abs. 1 Z 1) gilt folgende Klasseneinteilung:
+- 1. Rotwild
+  - a) Altersklasse I: Hirsche ab dem vollendeten 10. Lebensjahr;
+  - b) Altersklasse II: Hirsche im 5., 6., 7., 8., 9. und 10. Lebensjahr. Als Krone gilt jedes Geweih mit mehr als zwei Enden über dem Mittelspross, wobei die Endenanordnung gleichgültig ist. Als Ende zählt jede Stangenabzweigung ab 4 cm Länge, gemessen vom tiefsten Punkt der inneren Seitenlänge des jeweiligen Endes bis zu dessen Spitze;
+  - c) Altersklasse III: Hirsche im 2., 3. und 4. Lebensjahr.
+- 2. Rehwild
+  - d) Altersklasse I: Böcke ab dem vollendeten 2. Lebensjahr;
+  - e) Altersklasse II: Böcke im 2. Lebensjahr.
+- 3. Damwild
+  - f) Altersklasse I: Hirsche ab dem vollendeten 8. Lebensjahr;
+  - g) Altersklasse II: Hirsche im 5., 6., 7. und 8. Lebensjahr;
+  - h) Altersklasse III: Hirsche im 2., 3. und 4. Lebensjahr.
+- 4. Muffelwild
+  - i) Altersklasse I: Widder ab dem vollendeten 4. Lebensjahr;
+  - j) Altersklasse II: Widder im 2., 3. und 4. Lebensjahr.
+(3) Der Anfangs- und Schlusstag der Schonzeit wird in diese eingerechnet.
+(4) Außerhalb der Schonzeit darf die Jagd auf die im Abs. 1 angeführten Tiere im Rahmen der jagdgesetzlichen Vorschriften ausgeübt werden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"LBG40005124","since":"2005-02-01"} -->
+<!-- {"label":"§ 77","id":"LBG40006002","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **§ 77**
 **Ganzjährig geschontes Wild; Wild, das keine Schonzeit genießt**
@@ -834,6 +849,9 @@ Raubwild
   - e) Wolf
   - f) Fischotter
   - g) Wildkatze
+Rotwild
+  - h) beidseitige Kronenhirsche der Altersklasse II (§ 76 Abs. 2 Z 1 lit. b)
+  - i) Kronenspießer, Schmalspießer mit einer Stangenlänge von mehr als 1,5-facher Lauscherhöhe (ab 35 cm), Endgabler und mehr als 8-endige Hirsche jeweils der Altersklasse III (§ 76 Abs. 2 Z 1 lit. b)
 - 2. Federwild:
   - a) Trappen
   - b) Auerwild
@@ -949,7 +967,7 @@ Die Bezirksverwaltungsbehörde hat der Halterin oder dem Halter von Greifvögeln
 (2) Über Verlangen ist Organen der Bezirksverwaltungsbehörde Einsicht in die Aufzeichnungen zu gewähren.
 
 ## § 86
-<!-- {"label":"§ 86","id":"LBG40005133","since":"2005-02-01"} -->
+<!-- {"label":"§ 86","id":"LBG40006003","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **10. Abschnitt**
 **Abschussplan und Abschussliste; Hegeschau**
@@ -960,7 +978,7 @@ Die Bezirksverwaltungsbehörde hat der Halterin oder dem Halter von Greifvögeln
 - 1. beim Rot- und Damwild in Hirsche, Tiere und Nachwuchsstücke,
 - 2. beim Rehwild in Böcke, Geißen und Nachwuchsstücke,
 - 3. beim Muffelwild in Widder, Schafe und Nachwuchsstücke.
-(3) Das der Abschussplanung unterliegende Wild, ausgenommen Nachwuchsstücke, ist in männliche und weibliche Stücke aufzugliedern. Die Trophäen tragenden Wildstücke sind bei Rot- und Damwild in die Klassen I, II und III, bei Reh- und Muffelwild, ausgenommen Muffelschafe, in die Klassen I und II aufzugliedern.
+(3) Das der Abschussplanung unterliegende Wild, ausgenommen Nachwuchsstücke, ist in männliche und weibliche Stücke aufzugliedern. Die Trophäen tragenden Wildstücke sind bei Rot- und Damwild in die Klassen I, II und III, bei Reh- und Muffelwild, ausgenommen Muffelschafe, in die Klassen I und II im Sinn des § 76 Abs. 2 aufzugliedern.
 (4) Die oder der Jagdausübungsberechtigte hat zur Erstellung des Abschussplanes ausschließlich das in der Anlage 25 angeführte Muster zu verwenden und in jeder der fünf Ausfertigungen des Abschussplanes die Richtigkeit der darin enthaltenen Angaben durch eigenhändige Unterschrift zu bescheinigen.
 
 ## § 87
@@ -1004,14 +1022,14 @@ Bei der Abschussgliederung sind folgende Hundertsätze vorzusehen:
 (2) Das während des Jagdjahres erlegte, verendete oder gefallene Niederwild ist unverzüglich in einem Abschussbuch zu verzeichnen; in die Abschussliste sind die Jahressummen einzutragen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"LBG40005137","since":"2005-02-01"} -->
+<!-- {"label":"§ 90","id":"LBG40006004","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **§ 90**
 **Hegeschau; Bewertungsrichtlinien für Trophäen**
 (1) Die Bezirksverwaltungsbehörde hat zur Besprechung der jagdwirtschaftlichen Situation und zur Überprüfung der getätigten Abschüsse von Amts wegen einmal pro Jahr oder auf Antrag des Landesjagdverbandes durch Verordnung die Durchführung einer öffentlichen Hegeschau anzuordnen. Die Hegeschau ist vom Landesjagdverband zu veranstalten und kann den ganzen Verwaltungsbezirk oder auch nur Teile davon umfassen. Zur Hegeschau sind die Pächterinnen und Pächter in geeigneter Form einzuladen.
 (2) Die Erlegerinnen und Erleger trophäentragender Schalenwildstücke, mit Ausnahme von Schwarzwild, Muffelschafen und Gamskitzen, haben die Trophäen, bei Rot- und Rehwild auch den linken Unterkieferast, zur Hegeschau vorzulegen. Zu diesem Zweck haben sie die Trophäen und den Unterkieferast während des laufenden und des ihm folgenden Jagdjahres aufzubewahren. Hat die Erlegerin oder der Erleger eines Wildstückes, dessen Trophäe vorlagepflichtig ist, keinen Wohnsitz im Inland und besteht die Absicht, eine solche Trophäe ins Ausland zu verbringen, ist sie vorher der Bezirksjägermeisterin oder dem Bezirksjägermeister oder der von ihr oder ihm nominierten Vertretung vorzulegen und zu beurteilen. Ebenso sind Stopfpräparate vorzulegen.
 (3) Bei der Hegeschau ist der Gesamtabschuss nach Geschlechtergruppen und Altersklassen sowohl in den einzelnen Jagdgebieten als auch innerhalb des gesamten Bereiches nach biologischen und jagdwirtschaftlichen Gesichtspunkten durch den Landesjagdverband zu beurteilen und ist insbesondere auch die Wildschadensituation zu besprechen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen.
-(4) Für die Beurteilung gemäß Abs. 3 hat der Burgenländische Landesjagdverband Bewertungsrichtlinien für Trophäen zu erlassen.
+(4) Für die Beurteilung gemäß Abs. 3 hat der Landesjagdverband Bewertungsrichtlinien für Trophäen zu erlassen.
 (5) Nach Abschluss der Bewertung ist das Bewertungsergebnis der Bezirksverwaltungsbehörde mitzuteilen.
 
 ## § 91
@@ -1393,13 +1411,14 @@ Allen gewählten Delegierten und Ersatzpersonen (§ 146 Bgld. Jagdgesetz 2004) i
 (5) Über die Wahl ist eine Niederschrift unter sinngemäßer Anwendung des § 114 Abs. 6 aufzunehmen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"LBG40005167","since":"2005-02-01"} -->
+<!-- {"label":"§ 120","id":"LBG40006005","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
-18. Abschnitt
-Jagdkataster und Jagdstatistik
-Inhalt des Jagdkatasters und der Jagdstatistik
-§ 120. (1) Der von den Bezirksverwaltungsbehörden gemäß § 180 Bgld. Jagdgesetz 2004 zu führende Jagdkataster hat zu enthalten:
-- 1. den Feststellungsbescheid des Jagdgebietes;
+**18. Abschnitt**
+**Jagdkataster und Jagdstatistik**
+**§ 120**
+**Inhalt des Jagdkatasters und der Jagdstatistik**
+(1) Der von den Bezirksverwaltungsbehörden gemäß § 180 Bgld. Jagdgesetz 2004 zu führende Jagdkataster hat zu enthalten:
+- 1. den Feststellungsbescheid des Jagdgebiets;
 - 2. das Flächenausmaß, getrennt nach Jagdflächen (§ 5 Abs. 5 Bgld. Jagdgesetz 2004) und sonstige Flächen;
 - 3. den Jagdpachtvertrag;
 - 4. die Daten über die Genehmigung oder die Kenntnisnahme der Verpachtung;
@@ -1445,17 +1464,17 @@ In-Kraft-Treten; Außer Kraft treten
 (2) Mit dem In-Kraft-Treten dieser Verordnung tritt die Burgenländische Jagdverordnung, LGBl. Nr. 24/1989, zuletzt geändert durch die Verordnung LGBl. Nr. 83/2002, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40005172","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40013886","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40013849","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 2","id":"LBG40013887","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 2**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40013850","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 3","id":"LBG40013888","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 3**
 
@@ -1465,37 +1484,37 @@ In-Kraft-Treten; Außer Kraft treten
 **Anlage 4**
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"LBG40013852","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 5","id":"LBG40013889","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 5**
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"LBG40013853","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 6","id":"LBG40013890","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 6**
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"LBG40013854","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 7","id":"LBG40013891","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 7**
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"LBG40013855","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 8","id":"LBG40013892","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 8**
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"LBG40013856","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 9","id":"LBG40013893","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 9**
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"LBG40013857","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 10","id":"LBG40013894","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 10**
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"LBG40013858","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 11","id":"LBG40013895","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 11**
 
@@ -1575,7 +1594,7 @@ In-Kraft-Treten; Außer Kraft treten
 **Anlage 26**
 
 ## Anl. 27
-<!-- {"label":"Anl. 27","id":"LBG40013874","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 27","id":"LBG40013896","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
 
 **Anlage 27**
 
