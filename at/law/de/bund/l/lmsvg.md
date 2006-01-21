@@ -891,6 +891,19 @@ bedarf hiezu einer Bewilligung der Bundesministerin für Gesundheit und Frauen.
 (8) Die Codexkommission hat sich eine Geschäftsordnung zu geben, die der Genehmigung der Bundesministerin für Gesundheit und Frauen bedarf.
 (9) Die Anhörung der Codexkommission kann auch im schriftlichen Weg erfolgen.
 
+## § 78
+<!-- {"label":"§ 78","id":"NOR40074174","since":"2006-01-21"} -->
+
+**Ständiger Hygieneausschuss**
+§78. Die Codexkommission hat einen Ständigen Hygieneausschuss zu bestellen. Der Vorsitzende des Ausschusses und sein Stellvertreter sind aus der Reihe der Mitglieder der Codexkommission zu bestellen. Der Ausschuss setzt sich ferner aus den erforderlichen Vertretern der einschlägigen Wissenschaften, aus je einem Vertreter des Bundesministeriums für Gesundheit und Frauen, für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für soziale Sicherheit, Generationen und Konsumentenschutz, für Wirtschaft und Arbeit, der Länder, der Bundesarbeitskammer, der Wirtschaftskammer Österreich, des Österreichischen Gewerkschaftsbundes, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und einem fachkundigen Bediensteten der Agentur oder der Untersuchungsanstalten der Länder zusammen.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40074175","since":"2006-01-21"} -->
+
+**Aufgaben des Ständigen Hygieneausschusses**
+§79. (1) Der Hygieneausschuss hat die Bundesministerin für Gesundheit und Frauen und die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden unmittelbar zu beraten, über deren Antrag Gutachten abzugeben und Stellungnahmen zu Hygieneleitlinien zu erstatten.
+(2) Die Geschäftsordnung der Codexkommission gilt sinngemäß.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40074176","since":"2006-01-21"} -->
 
