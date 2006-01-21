@@ -352,13 +352,13 @@ Verarbeitungsgemüse ..... 14,53 € je ha
 (3) Der Beitrag beträgt für Wein 54,50 € je ha Weingartenfläche sowie 1,09 € je 100 l Wein.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR12092171","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
+<!-- {"label":"§ 21e","id":"NOR40077589","since":"2006-01-21","amended_by":"BGBl. I Nr. 13/2006"} -->
 
 **Beitragsschuldner**
 § 21e. (1) Beitragsschuldner ist:
 - 1. für Milch der Versender oder der Inhaber des Bearbeitungs- und Verarbeitungsbetriebs, soweit nicht bereits ein Versender oder Inhaber eines anderen Bearbeitungs- und Verarbeitungsbetriebs beitragspflichtig ist;
 - 2. für Getreide der Inhaber der Mühle;
-- 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, unterliegenden Tiere geschlachtet werden und monatlich jeweils mehr als fünf Tiere geschlachtet werden;
+- 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. Nr. 522/1982 (Anm.: richtig: BGBl. I Nr. 13/2006), unterliegenden Tiere geschlachtet werden und monatlich jeweils mehr als fünf Tiere geschlachtet werden;
 - 4. für Schlachtgeflügel der Inhaber der Geflügelschlächterei, sofern jährlich mindestens 5 000 Tiere geschlachtet werden;
 - 5. für Legehennen der Inhaber des Betriebs, der mehr als 500 Legehennen hält;
 - 6. für Gemüse und Obst der Bewirtschafter der Gemüse- und Obstanbauflächen, soweit die Flächen je Bewirtschafter bei Glashaus- oder Folienhausbewirtschaftung ein Mindestausmaß von 400 m2, bei Freilandbewirtschaftung ein Mindestausmaß von 0,25 ha aufweisen;
