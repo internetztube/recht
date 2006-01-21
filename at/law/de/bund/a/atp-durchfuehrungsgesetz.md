@@ -13,13 +13,13 @@ language_status: "official"
 # ATP-Durchführungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12152646","since":"1991-02-22"} -->
+<!-- {"label":"§ 1","id":"NOR40077588","since":"2006-01-21","amended_by":"BGBl. I Nr. 13/2006"} -->
 
-Abschnitt I
-Geltungsbereich, Begriffsbestimmungen und Anwendung des ATP
-Geltungsbereich
+**Abschnitt I**
+**Geltungsbereich, Begriffsbestimmungen und Anwendung des ATP**
+**Geltungsbereich**
 § 1. (1) Für die Beförderung leicht verderblicher Lebensmittel im grenzüberschreitenden Verkehr aus der und in die Republik Österreich gelten die Bestimmungen des Übereinkommens über internationale Beförderungen leicht verderblicher Lebensmittel und über die besonderen Beförderungsmittel, die für diese Beförderungen zu verwenden sind, samt Anlagen, BGBl. Nr. 144/1978, in der jeweils geltenden Fassung, im folgenden ATP genannt.
-(2) Das Lebensmittelgesetz 1975, BGBl. Nr. 86, das Kraftfahrgesetz 1967, BGBl. Nr. 267, und das Eisenbahngesetz 1957, BGBl. Nr. 60, werden durch dieses Bundesgesetz nicht berührt.
+(2) Das Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006, das Kraftfahrgesetz 1967, BGBl. Nr. 267, und das Eisenbahngesetz 1957, BGBl. Nr. 60, werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12152647","since":"1991-02-22"} -->
