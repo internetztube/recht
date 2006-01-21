@@ -122,7 +122,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40071750","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40077596","since":"2006-01-21","amended_by":"BGBl. I Nr. 13/2006"} -->
 
 Aufgaben der Agentur
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -132,7 +132,7 @@ Aufgaben der Agentur
 - 3. Durchführung von mikrobiologisch-hygienischen, serologischen und physikalisch-chemischen Untersuchungen sowie Erhebung von Antibiotikaresistenzen und Immunitätsdaten;
 - 4. Qualitätssicherung, insbesondere durch die Erstellung von Qualitätskriterien für mikrobiologische Labors, durch die Validierung von in-vitro-Diagnostika und durch die Beurteilung der Sterilisation, Desinfektion und Reinigung von Medizinprodukten;
 - 5. Verarbeitung von Badegewässerdaten;
-- 6. Untersuchung und Begutachtung von Proben gemäß dem Lebensmittelgesetz 1975 und der unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
+- 6. Untersuchung und Begutachtung von Proben gemäß dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG und der unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
 - 7. Untersuchung, Diagnose und Begutachtung im Sinne des Bundesgesetzes über die veterinärmedizinischen Bundesanstalten, BGBl. Nr. 563/1981, oder des Bienenseuchengesetzes, BGBl. Nr. 290/1988;
 - 8. Untersuchung und Begutachtung von Saat- oder Pflanzgut oder Sorten von Saat- oder Pflanzgut im Sinne des Saatgutgesetzes 1997, des Pflanzgutgesetzes 1997 sowie des Sortenschutzgesetzes 2001;
 - 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes 1999;
@@ -298,7 +298,7 @@ Ausscheiden aus dem Dienstverhältnis
 (3) Die Wertansätze für das übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen, die bis 1. Mai 2003 zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Der Wert des übergegangenen Vermögens ist in eine nicht gebundene Kapitalrücklage (§ 224 Abs. 3 A II 2 des Handelsgesetzbuches, dRGBl. S 219/1897) einzustellen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven der Agentur zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte, Rechtsverhältnisse und Belastungen zu enthalten, die zu den übergegangenen Einrichtungen gehören. Soweit in diesem Bundesgesetz nicht anders geregelt, sind auf den Vermögensübergang die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen (§ 6a Abs. 4 des Gesetzes vom 6. März 1906 über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906) mit Ausnahme der Prüfberichte der Geschäftsführer und des Aufsichtsrates gemäß § 25 Abs. 1 des Aktiengesetzes 1965, BGBl. Nr. 98, sinngemäß anzuwenden. Die Eröffnungsbilanz ist durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Prüfbericht gemäß § 25 Abs. 2 Z 4 des Aktiengesetzes 1965, BGBl. Nr. 98. Die Eröffnungsbilanz ist in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40071751","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40077597","since":"2006-01-21","amended_by":"BGBl. I Nr. 13/2006"} -->
 
 **Drittes Hauptstück**
 **Sonstige Bestimmungen**
@@ -312,7 +312,7 @@ Ausscheiden aus dem Dienstverhältnis
 - 1. das Bundesamt und Forschungszentrum für Landwirtschaft, ausgenommen die Abteilungen Feldbodenkunde oder bodenkundliche Auswertung des Instituts für Bodenwirtschaft,
 - 2. die Bundesanstalt für Milchwirtschaft,
 - 3. das Bundesamt für Agrarbiologie, ausgenommen das Institut für biologische Landwirtschaft und Biodiversität.
-(3) Die die Bundesanstalten für Lebensmitteluntersuchung betreffenden Bestimmungen des Lebensmittelgesetzes 1975, die Bestimmungen des Bundesgesetzes über die veterinärmedizinischen Untersuchungsanstalten, die Bestimmungen des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten und § 84 der Strafprozessordnung 1975 (StPO) finden auf die Agentur Anwendung.
+(3) Die die Bundesanstalten für Lebensmitteluntersuchung betreffenden Bestimmungen des Lebensmittelsicherheits- und Verbraucherschutzgesetzes – LMSVG, die Bestimmungen des Bundesgesetzes über die veterinärmedizinischen Untersuchungsanstalten, die Bestimmungen des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten und § 84 der Strafprozessordnung 1975 (StPO) finden auf die Agentur Anwendung.
 (4) Bis zur allfälligen Einrichtung neuer Organisationsstrukturen durch die Geschäftsführung bleiben die zum 31. Mai 2002 bestehenden Geschäftseinteilungen der in § 13 Abs. 1 genannten Dienststellen sowie die Verwendungen der in § 13 angeführten Bundesbediensteten weiter bestehen. Die in den Abs. 1 und Abs. 2 angeführten Dienststellen sind mit 1. Juni 2002 aufgelöst. Bei der Einrichtung neuer Organisationsstrukturen ist auf die bisherige besoldungsrechtliche Stellung der Bundesbediensteten Bedacht zu nehmen.
 (5) Die zum Zeitpunkt der Ausgliederung bei den jeweiligen Dienststellen eingerichteten Personalvertretungsorgane bleiben bis zum Ablauf der am 1. Juni 2002 laufenden Funktionsperiode bestehen. Ab 1. Juni 2002 obliegt den bestehenden Dienststellenausschüssen die Funktion des Betriebsrates im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974. Die bestehenden Personalvertretungsorgane haben vor Ablauf ihrer Funktionsperiode für die rechtzeitige Ausschreibung von Betriebsratswahlen zu sorgen.
 (5a) Die zum Zeitpunkt der Ausgliederung beim Bundesinstitut für Arzneimittel eingerichteten Personalvertretungsorgane bleiben bis zum Ablauf der am 1. Jänner 2006 laufenden Funktionsperiode bestehen. Ab 1. Jänner 2006 obliegt den bestehenden Dienststellenausschüssen die Funktion des Betriebsrates im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974. Die bestehenden Personalvertretungsorgane haben vor Ablauf ihrer Funktionspersiode für die rechtzeitige Ausschreibung von Betriebsratswahlen zu sorgen.
