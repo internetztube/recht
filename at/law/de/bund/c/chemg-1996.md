@@ -97,7 +97,7 @@ wenn sie im Fall des Eintritts in die Umwelt eine sofortige oder spätere Gefahr
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die in Abs. 1 bezeichneten Eigenschaften nach Maßgabe des Standes der wissenschaftlichen Erkenntnisse über diese Eigenschaften näher zu bestimmen, sofern dies im Hinblick auf die Schutzziele dieses Bundesgesetzes erforderlich ist. In dieser Verordnung kann weiters festgelegt werden, daß Stoffe und Zubereitungen auch dann als gefährlich gelten, wenn sie Bestandteile mit Eigenschaften im Sinne des Abs. 1 enthalten. Bei der Erlassung der Verordnung ist auf einschlägige Regelungen der Europäischen Union sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen Bedacht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40055260","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40077592","since":"2006-01-21","amended_by":"BGBl. I Nr. 13/2006"} -->
 
 **Geltungsbereich**
 § 4. (1) Soweit dieses Bundesgesetz brandverhütende Maßnahmen und Maßnahmen zum Schutz der Umwelt, die Prüfung der Brandgefährlichkeit oder Umweltgefährlichkeit oder die Bedachtnahme auf den Umweltschutz vorsieht, ist es nur auf Stoffe, Zubereitungen und Fertigwaren anzuwenden, die gewerblich hergestellt oder in Verkehr gesetzt werden.
@@ -107,7 +107,7 @@ wenn sie im Fall des Eintritts in die Umwelt eine sofortige oder spätere Gefahr
 - 3. das Aufsuchen und Gewinnen mineralischer Rohstoffe sowie das Aufbereiten mineralischer Rohstoffe ohne Anwendung chemischer Verfahren im Sinne des Mineralrohstoffgesetzes, BGBl. I Nr. 38/1999;
 - 4. Abfälle im Sinne des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102, unbeschadet der in § 47 Abs. 2 geregelten Rücknahmeverpflichtung;
 - 5. Arzneimittel gemäß § 1 Abs. 1 und § 1 Abs. 2 Z 1 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, unbeschadet der Regelung für Wirkstoffe in Abs. 3 Z 1 und der Pestizide betreffenden Regelungen des § 20 und der Verordnung (EG) Nr. 304/2003 über die Aus- und Einfuhr gefährlicher Chemikalien, ABl. Nr. L 63 vom 6.3.2003 S. 1;
-- 6. Lebensmittel, Nahrungsergänzungsmittel und kosmetische Mittel im Sinne des Lebensmittelgesetzes 1975, BGBl. Nr. 86, jedoch unbeschadet der Geltung dieses Bundesgesetzes für Treibgase in Druckgaspackungen;
+- 6. Lebensmittel, Nahrungsergänzungsmittel und kosmetische Mittel im Sinne des Lebensmittelsicherheits- und Verbraucherschutzgesetzes – LMSVG, BGBl. I Nr. 13/2006, jedoch unbeschadet der Geltung dieses Bundesgesetzes für Treibgase in Druckgaspackungen;
 - 7. Wein und Obstwein im Sinne des Weingesetzes 1999, BGBl. I Nr. 141;
 - 8. Tabakerzeugnisse;
 - 9. Suchtgifte im Sinne des § 2 des Suchtmittelgesetzes, BGBl. I Nr. 112/1997;
@@ -115,7 +115,7 @@ wenn sie im Fall des Eintritts in die Umwelt eine sofortige oder spätere Gefahr
 - 11. Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, sofern sie zur Anwendung im oder am menschlichen Körper bestimmt sind.
 (3) Die §§ 5 bis 16 finden keine Anwendung auf
 - 1. Wirkstoffe, die ausschließlich für Arzneimittel gemäß § 1 Abs. 1 des Arzneimittelgesetzes verwendet werden;
-- 2. Stoffe, die ausschließlich als Zusatzstoffe gemäß § 4 des Lebensmittelgesetzes 1975 verwendet werden;
+- 2. Stoffe, die ausschließlich als Zusatzstoffe gemäß § 4 des Lebensmittelgesetzes 1975 (Anm.: ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006) verwendet werden;
 - 3. Stoffe, die ausschließlich in Futtermitteln im Sinne des Futtermittelgesetzes 1999 verwendet werden;
 - 4. Stoffe, die ausschließlich als Bestandteile in Pflanzenschutzmitteln verwendet werden, die nach dem Pflanzenschutzmittelgesetz 1997 zugelassen oder zulassungspflichtig sind;
 - 5. Wirkstoffe, die ausschließlich für Biozid-Produkte gemäß § 2 Abs. 1 Z 2 und 3 des Biozid-Produkte-Gesetzes - BPG, BGBl. I Nr. 105/2000, oder ausschließlich für Grundstoffe gemäß § 2 Abs. 1 Z 5 des Biozid-Produkte-Gesetzes verwendet werden.
