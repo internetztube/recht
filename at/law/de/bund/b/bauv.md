@@ -228,23 +228,15 @@ andere Maßnahmen festzulegen, die den Schutz der Arbeitnehmer sicherstellen.
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12108447","since":"1995-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40075287","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
 
-2. ABSCHNITT
-Arbeitsvorgänge und Arbeitsverfahren
-Allgemeines
-§ 17. (1) Bei Arbeitsvorgängen und Arbeitsverfahren, die mit einer erheblichen Beeinträchtigung der Arbeitnehmer durch Gase, Dämpfe, Schwebstoffe, blendendes Licht, Lärm oder ähnliche Einwirkungen verbunden sind, ist durch geeignete Schutzmaßnahmen sicherzustellen, daß die nicht unmittelbar mit diesen Arbeiten beschäftigten Arbeitnehmer den Einwirkungen der angeführten Art nicht ausgesetzt sind.
+**2. ABSCHNITT**
+**Arbeitsvorgänge und Arbeitsverfahren**
+**Allgemeines**
+§ 17. (1) Bei Arbeitsvorgängen und Arbeitsverfahren, die mit einer erheblichen Beeinträchtigung der Arbeitnehmer durch Gase, Dämpfe, Schwebstoffe, blendendes Licht oder ähnliche Einwirkungen verbunden sind, ist durch geeignete Schutzmaßnahmen sicherzustellen, daß die nicht unmittelbar mit diesen Arbeiten beschäftigten Arbeitnehmer den Einwirkungen der angeführten Art nicht ausgesetzt sind.
 (2) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß unter Berücksichtigung aller Umstände, insbesondere der technischen Möglichkeiten und der besonderen betrieblichen Verhältnisse, Arbeitsbedingungen gegeben sind, durch die bei umsichtiger Verrichtung der beruflichen Tätigkeit ein möglichst wirksamer Schutz des Lebens und der Gesundheit der Arbeitnehmer erreicht wird. Dementsprechend sind die hiefür notwendigen und geeigneten Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmittel mit den notwendigen Schutzvorrichtungen zur Verfügung zu stellen oder geeignete Schutzmaßnahmen anderer Art zu treffen.
 (3) Bei der Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren ist dem Stand der Technik und der Medizin entsprechend auch auf die arbeitshygienischen, arbeitsphysiologischen, arbeitspsychologischen und ergonomischen Erkenntnisse Bedacht zu nehmen.
 (4) Die vom Hersteller (Erzeuger) oder Vertreiber vorgeschriebenen Schutzmaßnahmen sind einzuhalten, dies gilt insbesondere für die Verwendung von Arbeitsstoffen, Betriebseinrichtungen und sonstigen mechanischen Einrichtungen.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR12108448","since":"1995-01-01"} -->
-
-Lärm und Erschütterungen
-§ 18. (1) Die Einwirkung von Lärm auf die Arbeitnehmer ist durch geeignete organisatorische sowie technische Maßnahmen, wie Abschirmung, Kapselung oder Schwingungsisolierung, so niedrig wie möglich zu halten. Soweit dies arbeitstechnisch möglich ist und in zumutbarer Weise erreicht werden kann, darf der Beurteilungspegel am Arbeitsplatz 85 dB sowie der nicht bewertete momentane Schalldruck den Höchstwert von 200 Pa nicht übersteigen.
-(2) Schalldämpfende Abdeckungen von Betriebseinrichtungen und Betriebsmitteln müssen während des Betriebes dieser Einrichtungen und Mittel geschlossen sein.
-(3) An Arbeitsplätzen muß das Ausmaß von Erschütterungen, die auf den menschlichen Körper übertragen werden können, durch geeignete Maßnahmen möglichst niedrig gehalten werden. Bei Arbeiten mit Betriebseinrichtungen und Betriebsmitteln, wie Schlagwerkzeugen oder Kettensägen, müssen gesundheitsgefährdende Erschütterungen durch entsprechende Vorkehrungen, wie Beistellung geeigneter Einrichtungen und Mittel oder Regelung der Beschäftigungsdauer, möglichst vermieden werden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40054935","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
@@ -315,7 +307,7 @@ ist ein geeigneter Augenschutz, wie Schutzbrillen, Schutzschilder, Schutzhauben 
 (4) Arbeitnehmern, die einer Sehhilfe bedürfen, sind solche Schutzbrillen zur Verfügung zu stellen, die ein ungehindertes Tragen der Sehhilfe erlauben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12108454","since":"1995-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40075291","since":"2006-01-26"} -->
 
 Schutz des Gehörs
 § 24. (1) Wenn nicht ausgeschlossen werden kann, daß die tägliche persönliche Lärmexposition eines Arbeitnehmers einen Beurteilungspegel von 85 dB bzw. der nicht bewertete momentane Schalldruck den Höchstwert von 200 Pa übersteigt, ist ein geeignetes Gehörschutzmittel zur Verfügung zu stellen.
