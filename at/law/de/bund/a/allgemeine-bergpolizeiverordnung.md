@@ -1699,12 +1699,6 @@ geschaffen und Wasserschleier oder Wassertrogsperren eingebaut werden, um die Fo
 
 § 308. In allen Dampfkessel- und Maschinenräumen sind die geltenden Dienstvorschriften für Kesselwärter (Heizer) und die Betriebsvorschriften für Kessel und Maschinen an einer in die Augen fallenden Stelle auszuhängen.
 
-## § 314
-<!-- {"label":"§ 314","id":"NOR40008912","since":"1975-10-01"} -->
-
-5. Lärmverhütung.
-§ 314. Lärm von Maschinen und Geräten, der das Erkennen von Gefahren erschwert, ist möglichst zu verhindern.
-
 ## § 326
 <!-- {"label":"§ 326","id":"NOR40008924","since":"1999-10-28","amended_by":"BGBl. II Nr. 412/1999"} -->
 
@@ -1822,11 +1816,6 @@ geschaffen und Wasserschleier oder Wassertrogsperren eingebaut werden, um die Fo
 § 344. (1) Alle unter Tage oder an gefährlichen Stellen über Tage Beschäftigten haben widerstandsfähiges, gleitsicheres, nötigenfalls mit Zehen- und Knöchelschutz versehenes Schuhwerk zu tragen. Wasserdichtes Schuhwerk aus Gummi oder ähnlichen Stoffen gilt als gleitsicher nur mit Sohlen, die ein sicher wirkendes Gleitschutzprofil besitzen.
 (2) Unter Tage und, wenn die Gefahr von Kopfverletzungen besteht, auch über Tage ist eine Kopfbedeckung zu tragen, die Schutz gegen Kopfverletzungen bietet.
 (3) Alle Beschäftigten müssen einen geeigneten Schutz gegen Verletzungen der Augen, Hände und Schienbeine verwenden, wenn erfahrungsgemäß mit solchen Verletzungen zu rechnen ist.
-
-## § 345
-<!-- {"label":"§ 345","id":"NOR40008945","since":"1975-10-01"} -->
-
-§ 345. Bohrhämmer sind mit besonderen Vorrichtungen zu halten oder zu stützen, soweit es die Arbeit zuläßt.
 
 ## § 347
 <!-- {"label":"§ 347","id":"NOR40026322","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
