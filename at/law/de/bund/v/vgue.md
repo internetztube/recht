@@ -65,19 +65,27 @@ language_status: "official"
 (3) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von Arbeitsmediziner/innen durchzuführen und zu beurteilen. Abweichend von § 56 Abs. 1 ASchG bedarf es keiner Ermächtigung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40001625","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40075181","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
 
 **Untersuchungen bei Lärmeinwirkung**
-§ 4. (1) Eine gesundheitsgefährliche Lärmeinwirkung im Sinne des § 50 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, liegt vor, wenn eine tägliche persönliche Lärmexposition von L tief A, EP, 8h 85 dB, bzw. bei täglich wechselnder Exposition ein wöchentlicher Mittelwert der Tageswerte von L tief A, EP, 40h 85 dB überschritten wird.
+§ 4. (1) Eine gesundheitsgefährdende Lärmeinwirkung im Sinne des § 50 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, liegt vor, wenn für Arbeitnehmer/innen folgende Expositionsgrenzwerte überschritten werden, wobei die dämmende Wirkung von persönlicher Schutzausrüstung nicht zu berücksichtigen ist:
+- 1. LA,EX,8h = 85 dB, sofern nicht die Lärmexposition von einem Arbeitstag zum anderen erheblich schwankt und die wöchentliche Lärmexposition LA,EX,40h von 85 dB nicht überschritten wird oder
+- 2. ppeak = 140 Pa (entspricht: LC,peak = 137 dB).
 (2) Bei Durchführung von Untersuchungen gemäß § 50 Abs. 2 ASchG hat der/die untersuchende Arzt/Ärztin dem Arbeitgeber/der Arbeitgeberin eine Bestätigung darüber zu übermitteln, daß eine Untersuchung durchgeführt wurde.
+(3) Wenn die Ermittlung und Beurteilung der Gefahren oder die Bewertungen und Messungen der Lärmexposition oder Gesundheitsbeschwerden von Arbeitnehmer/innen auf ein Gesundheitsrisiko hindeuten und die Exposition der Arbeitnehmer/innen die nachstehenden Auslösewerte für Lärm überschreitet, müssen Arbeitgeber/innen dafür sorgen, dass die Arbeitnehmer/innen sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer besonderen Untersuchung im Sinne des § 51 ASchG unterziehen können. Diese Untersuchungen dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner gemäß § 79 Abs. 2 ASchG entsprechen. Die Auslösewerte betragen:
+- 1. LA,EX,8h = 80 dB, sofern nicht die Lärmexposition von einem Arbeitstag zum anderen erheblich schwankt und die wöchentliche Lärmexposition LA,EX,40h von 80 dB nicht überschritten wird oder
+- 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40035723","since":"2002-10-01","amended_by":"BGBl. II Nr. 343/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40075183","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
 - 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe und krebserzeugende Arbeitsstoffe,
-- 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 4 ASchG.
+- 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 4 ASchG,
+- 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen:
+a tief hw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen) a tief w,8h
+= 0,5 m/s2) überschreiten.
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
 (3) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen
 - 1. die regelmäßig Nachtarbeit leisten oder
@@ -104,13 +112,14 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (2) Dies gilt nicht für Tätigkeiten unter Einwirkungen gemäß § 2 Abs. 1.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12112427","since":"1997-03-01"} -->
+<!-- {"label":"§ 8","id":"NOR40075184","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
 
 **Information der Arbeitnehmer/innen**
-§ 8. Arbeitgeber/innen sind verpflichtet, jeden Arbeitnehmer/jede Arbeitnehmerin vor Aufnahme der Beschäftigung mit einer Tätigkeit, für die diese Verordnung Untersuchungen vorsieht, zu informieren,
+§ 8. (1) Arbeitgeber/innen sind verpflichtet, jeden Arbeitnehmer/jede Arbeitnehmerin vor Aufnahme der Beschäftigung mit einer Tätigkeit, für die diese Verordnung Untersuchungen vorsieht, zu informieren,
 - 1. daß vor Aufnahme der Tätigkeit sowie bei Fortdauer der Tätigkeit Gesundheitsuntersuchungen auf Kosten des Arbeitgebers/der Arbeitgeberin durchgeführt werden müssen, damit eine Beschäftigung erfolgen kann,
 - 2. ob es sich um sonstige besondere Untersuchungen handelt, denen sich Arbeitnehmer/innen auf eigenen Wunsch unterziehen können, und
 - 3. über die Zeitabstände der Folgeuntersuchungen bzw. der wiederkehrenden Untersuchungen.
+(2) Wenn bei einer Untersuchung gemäß § 4 Abs. 3 oder gemäß § 5 Abs. 1 Z 3 bei einem/einer Arbeitnehmer/in eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeber/innen, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmer/innen verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12112428","since":"1997-03-01"} -->
@@ -126,7 +135,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40054471","since":"2004-07-24","amended_by":"BGBl. II Nr. 306/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40075187","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -141,9 +150,10 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (7) Durch diese Verordnung wird hinsichtlich der Tätigkeit in mineralgewinnenden Betrieben Art. 8 der Richtlinie 92/104/EWG in österreichisches Recht umgesetzt.
 (8) § 5 Abs. 3 Z 2 und Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 treten mit 1. August 2002 in Kraft.
 (9) § 3a und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 sowie die Ergänzung des Inhaltsverzeichnisses der Anlage 2, Teil I um “Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau” und die Ergänzung der Anlage 2, Teil I um die Untersuchungsrichtlinien für die Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(10) § 4 Abs. 1 und 3, § 8, in Anlage 1 die Tabelle „Einwirkungen nach § 50“ und in Anlage 2 Teil II die Überschrift, jeweils in der Fassung der Verordnung BGBl. II Nr. 22/2006, treten für Arbeitsstätten und auswärtige Arbeitsstellen im Musik- oder Unterhaltungssektor (einschließlich Musikdarbietungen im Gastgewerbe) erst am 15. Februar 2008 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40035725","since":"2002-08-01","amended_by":"BGBl. II Nr. 343/2002"} -->
+<!-- {"label":"Anl. 1","id":"NOR40075252","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
 
 Anlage 1
 zur Verordnung über die
@@ -152,39 +162,39 @@ Zeitabstände der Untersuchungen
 Zeitabstände
 Einwirkungen nach § 49 Abs. 1 (ausgenommen Verkürzungen nach
 Anlage 2)
----------------------------------------------------------------------
+_____________________________________________________________________
 Blei, seine Legierungen oder 3 Monate
 Verbindungen Rostschutzarbeiten *1): 4 Wochen
 Spritzlackierarbeiten: 6 Monate
----------------------------------------------------------------------
+_____________________________________________________________________
 Bleitetraethyl und 6 Monate
 Bleitetramethyl
----------------------------------------------------------------------
+_____________________________________________________________________
 Phosphorsäureester 6 Monate oder
 Ende der Saison *2)
----------------------------------------------------------------------
+_____________________________________________________________________
 Quecksilber oder seine 6 Monate
 anorganischen Verbindungen
----------------------------------------------------------------------
+_____________________________________________________________________
 Arsen oder seine Verbindungen 1 Jahr
----------------------------------------------------------------------
+_____________________________________________________________________
 Mangan oder seine Verbindungen 1 Jahr
----------------------------------------------------------------------
+_____________________________________________________________________
 Cadmium oder seine Verbindungen 1 Jahr
----------------------------------------------------------------------
+_____________________________________________________________________
 Chrom-VI-Verbindungen 1 Jahr,
 für die Röntgenuntersuchung
 6 Jahre
----------------------------------------------------------------------
+_____________________________________________________________________
 Benzol 3 Monate, für die
 Blutuntersuchung 6 Monate
----------------------------------------------------------------------
+_____________________________________________________________________
 Toluol, Xylole 6 Monate, für die
 Blutuntersuchung 1 Jahr
----------------------------------------------------------------------
+_____________________________________________________________________
 Aromatische Nitro- und 6 Monate
 Aminoverbindungen
----------------------------------------------------------------------
+_____________________________________________________________________
 Trichlormethan (Chloroform), 6 Monate
 Trichlorethen (Trichlorethylen),
 Tetrachlormethan
@@ -192,77 +202,84 @@ Tetrachlormethan
 Tetrachlorethan,
 Tetrachlorethen (Perchlorethylen)
 oder Chlorbenzole
----------------------------------------------------------------------
+_____________________________________________________________________
 Ethylenglykoldinitrat 1 Jahr
 (Nitroglykol), Glyzerintrinitrat
 (Nitroglyzerin)
----------------------------------------------------------------------
+_____________________________________________________________________
 Kohlenstoffdisulfid 6 Monate, für die
 (Schwefelkohlenstoff) Ergometrie 1 Jahr
----------------------------------------------------------------------
+_____________________________________________________________________
 Rohparaffin, Teer, Teeröle, 2 Jahre
 Anthracen, Pech, Ruß *3)
----------------------------------------------------------------------
+_____________________________________________________________________
 Quarz- (einschließl. Cristobalit 2 Jahre
 oder Tridymit), Asbest- oder
 Hartmetallstaub
----------------------------------------------------------------------
+_____________________________________________________________________
 Schweißrauch, Aluminiumstaub 2 Jahre,
 für die Röntgenuntersuchung
 6 Jahre
----------------------------------------------------------------------
+_____________________________________________________________________
 Rohbaumwoll- oder Flachsstaub 1 Jahr
----------------------------------------------------------------------
+_____________________________________________________________________
 Fluor oder seine anorganischen 1 Jahr, für die
 Verbindungen Röntgenuntersuchung
 3 Jahre
----------------------------------------------------------------------
+_____________________________________________________________________
 Dimethylformamid 6 Monate
----------------------------------------------------------------------
+_____________________________________________________________________
 Isocyanate 1 Jahr
----------------------------------------------------------------------
+_____________________________________________________________________
 Zeitabstände
 Einwirkungen nach § 49 Abs. 2 (ausgenommen Verkürzungen nach
 Anlage 2)
----------------------------------------------------------------------
+_____________________________________________________________________
 Den Organismus belastende 2 Jahre
 Hitze
----------------------------------------------------------------------
+_____________________________________________________________________
 Tätigkeiten im Rahmen von 1 Jahr
 Gasrettungsdiensten,
 Grubenwehren, Gasschutzwehren
 sowie als deren ortskundige
 Führer
----------------------------------------------------------------------
+_____________________________________________________________________
 Tragen von Atemschutzgeräten 1 Jahr
----------------------------------------------------------------------
+_____________________________________________________________________
 Zeitabstände
 Einwirkungen nach § 50 (ausgenommen Verkürzungen nach
 Anlage 2)
----------------------------------------------------------------------
+_____________________________________________________________________
 Lärm 5 Jahre
----------------------------------------------------------------------
+(bei Überschreitung des
+Expositionsgrenzwertes)
+_____________________________________________________________________
 Zeitabstände
 Einwirkungen nach § 51 (ausgenommen Verkürzungen nach
 Anlage 2)
-____________________________________________________________________
+_____________________________________________________________________
 Nachtarbeit zwei Jahre, für Arbeitnehmer/innen
 nach Vollendung des
 50. Lebensjahres oder nach zehn
 Jahren als Nachtarbeitnehmer/innen
 ein Jahr
-____________________________________________________________________
+_____________________________________________________________________
 Krebserzeugende Arbeitsstoffe 5 Jahre
----------------------------------------------------------------------
+_____________________________________________________________________
 Biologische Arbeitsstoffe 1 Jahr
----------------------------------------------------------------------
----------------------------------------------------------------------
+_____________________________________________________________________
+Lärm (bei Überschreitung 5 Jahre
+des Auslösewertes)
+_____________________________________________________________________
+Vibrationen (Hand-Arm-Vibrationen 4 Jahre
+oder Ganzkörper-Vibrationen)
+_____________________________________________________________________
 *1) Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
 *2) Bei zeitlich begrenzten Saisonarbeiten die kürzer als 6 Monate dauern.
 *3) Ruß mit hohem Anteil an polycyclischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, daß eine Gesundheitsgefährdung bestehen könnte.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40054472","since":"2004-07-24","amended_by":"BGBl. II Nr. 306/2004"} -->
+<!-- {"label":"Anl. 2","id":"NOR40075254","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
 
 Anlage 2
 zur Verordnung über die
@@ -886,7 +903,7 @@ Mißbildungen, chronischen Entzündungen und Pleuraschwarten, Deformierungen des
 **Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch**
 Schweißrauch oder Aluminiumstaub ausgesetzt sind
 - 1. Hinsichtlich der Untersuchung von Arbeitnehmer/innen, die einer Einwirkung von Schweißrauch oder Aluminiumstaub ausgesetzt sind, gelten die bei Einwirkung von quarz- oder asbesthaltigen Staub anzuwendenden Grundsätze (siehe dort).
-- 2. Bei Eignung mit vorzeitiger Folgeuntersuchung verkürzt sich der Zeitabstand zur Folgeuntersuchung auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
+- 2. Bei Eignung mit vorzeitiger Folgeuntersuchung verkürzt sich der Zeitabstand zur Folgeuntersuchung auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist. Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme erforderlich.
 **Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch**
 Rohbaumwoll- oder Flachsstaub ausgesetzt sind
 - 1. Allgemeine Anamnese, Arbeitsanamnese, Beschwerden:
@@ -1078,9 +1095,9 @@ Lungenfunktion,
 Epilepsie,
 insulinpflichtiger Diabetes.
 **Teil II**
-Untersuchungen bei Lärmeinwirkung
-Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch andauerndem starken Lärm ausgesetzt sind, bei dem ein Schallpegelwert von 85 dB(A) oder bei nicht andauerndem Lärm ein wirkungsäquivalenter
-**Pegelwert überschritten wird**
+**Untersuchungen bei Lärmeinwirkung**
+**Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch**
+**andauerndem starken Lärm ausgesetzt sind, bei dem der Expositionsgrenzwert oder der Auslösewert überschritten wird**
 A. Eignungsuntersuchung:
 - 1. Allgemeine Anamnese, Arbeitsanamnese, Beschwerden:
 Es ist besonders zu achten auf: Gehörgangsekzem, Ohrfluß. Hinsichtlich der Arbeitsanamnese ist die Gesamtzahl der Lärmarbeitsjahre zu ermitteln. Wenn die persönlichen Angaben kein Resultat erbringen, sind die Lärmjahre ab dem 16. Lebensjahr des Probanden zu zählen.
@@ -1185,7 +1202,49 @@ Es ist besonders zu achten auf Hautekzeme.
 - - FEV 1
 - - MEF tief 50
 2.5. Bei unklaren Fällen wird eventuell zusätzlich eine Röntgenaufnahme des Thorax im Großformat (bzw. Berücksichtigung eines Röntgenbefundes nicht älter als ein Jahr) und eine Elektrophorese empfohlen.
-Teil IV
+UNTERSUCHUNG VON ARBEITNEHMER/INNEN, DIE VIBRATIONEN AUSGESETZT SIND
+Ganzkörper-Vibrationen
+Anamnese:
+Zu achten ist besonders auf degenerative Veränderungen im Bereich der Lendenwirbelsäule (L4/L5, L5/S1) nach langjähriger sitzender Tätigkeit auf vertikal schwingenden Arbeitsgeräten. Erheben folgender Symptomen: akute (Lumbago) oder chronisch rezidivierende Schmerzen im lumbosakralen Bereich (vor allem in den letzten 12 Monaten), Schmerzcharakter (dumpf, brennend, ziehend, stechend, ausstrahlend, zB ein- oder beidseitiger Schmerzausstrahlung in die Oberschenkelmuskulatur, Häufigkeit), Bewegungseinschränkungen, Kraftverminderung und Sensibilitätsstörungen. Teilweise positives Lasèguezeichen, ischialgiforme Fehlhaltung, segmentale Reflexabschwächungen und motorische Störungen. Weiters ist zu achten auch auf langjährigen Zigarettenkonsum. Auch akute Störungen des allgemeinen Wohlbefindens (Übelkeit und Bewusstseinstörungen) können besonders bei tieffrequenten ( 0,5 Hz) Schwingungen, die auch als sog. Kinetosen bezeichnet werden, auftreten. Zu beachten weiters funktionelle und organische Magenerkrankungen.
+Berufsanamnese:
+Dauer der aktuellen und vergangenen Einwirkung von Ganzkörper-Vibrationen, Art der Maschinen, tägliche und gesamte Expositionsdauer in Jahren, Arbeitspositionen (wie zB gebückte oder verdrehte Körperhaltung, Knien oder Hocken, dauerndes Stehen, Arbeiten mit Händen über Schulterhöhe, dauernde sitzende Tätigkeit), zusätzliche Aufgaben mit manueller Lastenhandhabung und andere Belastungen der Wirbelsäule. Erheben von Mehrfachbelastungen wie Lärm, Schichtarbeit, sowie starke psychische Belastungen, die das Auftreten von Magen-Darm-Erkrankungen begünstigen, zu erheben. Zu fragen ist auch nach Arbeitsunfällen und Operationen.
+Klinische Untersuchung:
+- - Blutdruck
+- - Inspektion, Palpation, Funktionsprüfungen und orientierender neurologischer Status.
+- - Untersuchung der WS-Funktionen und Evaluierung der Beschwerden durch Mobilisationsprüfung:
+Rumpfextension, Rumpfflexion, laterale Rumpfflexion, Rotation links/rechts
+- - Prüfung der Nervenirritationen
+Lasègue Test (bei liegender Person passives Heben des gestreckten Beines im Hüftgelenk; L4 – S1)
+- - Prüfung von Hypästhesien im Dermatom L4-S1
+- - Prüfung von motorischen Störungen (Tonusabschwächungen oder einseitige Umfangsminderungen im Bereich M.Quadriceps, M. extensor hallucis longus, M. triceps surae)
+- - Prüfung von Reflexabschwächungen (Patellarsehnenreflex L3 - L4, Achillessehnenreflex S1
+Hand-Arm-Vibrationen
+Anamnese:
+Hier ist insbesondere zu achten auf das Vorliegen peripherer Durchblutungsstörungen und Nervenfunktionsstörungen im Bereich der Hände, wie eine beginnende Durchblutungsstörung im Sinne eines primären und sekundären Raynaud-Syndroms oder von Sensibilitätsstörungen der Haut. Weiters sind Symptome irreversibler, degenerativer Veränderungen von Knorpel und Knochen an Hand- und Armgelenken zu erfassen und dabei ist die schmerzfreie Funktionsweise der Hand-, Ellbogen- und Schultergelenke einzubeziehen.
+Erfassen von vorübergehenden Ermüdungs- und Reizerscheinungen im Hand-Arm Bereich. Zu achten ist auf Gelenkschmerzen zunächst bei Arbeitsbeginn, später auch in Ruhe. Weiters auf kalte, steife und gefühllose Finger, wodurch es zu einer Behinderung der feinmotorischen Tätigkeit kommt. Erhebung von Gefäßspasmen: Minuten bis Stunden anhaltende distal beginnende zyanotische oder typischerweise weiße Verfärbung (Weißfingerkrankheit) bevorzugt des
+- 2. bis 5. Fingers, provoziert durch Kälte (zB im Freien, im Schwimmbad) oder Emotionen, anfallsartig auftretend, Schmerzen nach dem Anfall (durch Dilatation der Gefäße). Zu Erheben ist bei Schmerzsymptomatik der Beginn, das Intensitätsmuster und Einflussfaktoren (Kälte, Schlaf, körperliche Anstrengung und Nikotineinfluss).
+Berufsanamnese:
+Dauer der aktuellen täglichen, wöchentlichen und gesamten jährlichen Expositionsdauer. Art der Tätigkeit, Art der Maschinen (Arbeitsgeräte). Weiters, ob eine starke Ankopplung der Hände an die vibrierenden Handgriffe und ob die Schwingbelastung vorwiegend in Unterarmrichtung besteht. Zusätzliche Einflussfaktoren auf die Durchblutung, wie Kälte oder Hitze. Zu fragen ist auch nach Arbeitsunfällen und Operationen.
+Klinische Untersuchungen:
+Alle Untersuchungen sind bei Zimmertemperatur durchzuführen.
+- - Blutdruckmessung, am rechten und am linken Arm
+- - Inspektion, Palpation, Funktionsprüfungen und orientierender neurologischer Status.
+- - Hand-Arm Bereich: Druckdolenz, Radialispuls, Hautkolorit, -temperatur, und -trophik, Sensibilität, Schmerz- und Temperaturempfindung, aktive Beweglichkeit: Faustschluss, Strecken der Langfinger. Handgelenk Beweglichkeitsprüfung (funktionelle Einschränkung der Handgelenksfunktion), Schmerzen in Ruhe oder nächtlich, weiters beim Aufstützen, Prüfung der Stabilität im Radioulnargelenk, Prüfung der Sensibilität der betroffenen Finger (2 – 5).
+- - Zuerst Abklärung von Dys-, Hyp- und Parästhesien (Finger bamstig, taub, gefühllos) und Schmerzen, Ausschluss einer Makroangiopathie durch Tasten aller arteriellen Armpulse (Allentest), Vergleich der Grobkraft beidseits (ggf. Handdynamometrie zur Verlaufskontrolle), auffällige Muskelatrophien.
+Kaltwasser Provokationstest:
+- - Einrichtung zur automatischen Aufrechterhaltung der Temperatur über die komplette Messzeit, auch bei mehreren Probanden (Thermostat)
+- - Kalibriertes Messgerät (zB Infrarotthermometer)
+- - Untersuchungsperson vor der Untersuchung in unbelastetem Zustand (noch keine Vibrationsbelastung am Tag der Untersuchung)
+- - Messung an den Fingerkuppen vor Untersuchungsbeginn
+- - Wassertemperatur 10,0 – 12,0°C
+- - Kaltwasserexposition: 2,0 Minuten
+- - Danach vorsichtiges Abtrocknen unter Vermeiden von Reibung
+- - Im Abstand von 5 Minuten jeweils Temperaturmessungen an allen Fingerkuppen
+- - Dazwischen körperliche Ruhe (Sitzen), die Finger und Hände dürfen nicht gerieben werden
+- - Schriftliche Registrierung der Temperaturmessungen an allen Fingern
+- - 15,0 Minuten nach dem Ende der Kaltwasserexposition Aufzeichnung der Temperaturen an allen zehn Fingern
+Handlungsbedarf besteht, wenn 15,0 Minuten nach dem Ende der Kaltwasserexposition an zumindest einem Finger die Temperatur von 28 °C noch nicht wieder erreicht ist oder wenn er/sie eine mit der Vibrationseinwirkung im Zusammenhang stehende Gesundheitsschädigung oder Anzeichen einer drohenden Gesundheitsschädigung im Rahmen der übrigen klinischen Untersuchungen festgestellt wird.
+**Teil IV**
 **TABELLE 1**
 **Regressionsgleichungen**
 Männer: n = 4.928, 18 - 90 Jahre, 1,44 - 2,00 m
