@@ -437,17 +437,6 @@ Befahren von Behältern, Silos, Schächten, Gruben, Rohrleitungen und
 (6) Sofern die Arbeitskleidung bei Arbeiten stark verschmutzt wird oder die Schutzkleidung mit giftigen, ätzenden, leicht zersetzlichen, ekelerregenden oder infektiösen Arbeitsstoffen in Berührung kommt, muß die Straßenkleidung von der Arbeits- und Schutzkleidung getrennt verwahrt werden.
 (Anm.: Abs. 7 bis 9 aufgehoben durch BGBl. II Nr. 368/1998)
 
-## § 87
-<!-- {"label":"§ 87","id":"NOR12115186","since":"1999-01-01"} -->
-
-Räume zum Aufenthalt während der Arbeitspausen
-§ 87. (1) Räume zum Aufenthalt während der Arbeitspausen müssen so gelegen sein, daß Arbeitnehmer durch Erschütterungen und Lärmeinwirkungen von mehr als 50 dB nicht beeinträchtigt werden; dieser Dezibelwert ist ein A-bewerteter Schalldruckpegelwert, gemessen mit einer Zeitkonstante von 127 Millisekunden.
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(3) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(4) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(5) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-(6) (Anm.: aufgehoben durch BGBl. II Nr. 368/1998.)
-
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12110848","since":"1995-10-26"} -->
 
