@@ -55,13 +55,13 @@ beteiligen.
 (5) Zoos der Kategorie A sind berechtigt, unter ihrer Verantwortung und Aufsicht an betriebsfremden geeigneten Standorten einzelne Wildtierarten zu halten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40059948","since":"2005-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40074597","since":"2006-01-28","amended_by":"BGBl. II Nr. 30/2006"} -->
 
-Zoos der Kategorie B
+**Zoos der Kategorie B**
 § 5. (1) Zoos der Kategorie B sind nach Maßgabe des § 6 Abs. 1 und 2 berechtigt, neben den Wildtierarten gemäß § 7 Abs. 1 bis zu 20 weitere Wildtierarten zu halten.
 (2) Verfügt der gemäß § 2 Abs. 1 Z 9 zu bestellende verantwortliche Leiter nicht über die in § 4 Abs. 2 geforderte Qualifikation, ist ein Betreuungsvertrag mit einer Person, die über die geforderte Qualifikation verfügt, abzuschließen. Dies kann auch ein Betreuungsvertrag mit einem Tierarzt im Rahmen des Tiergesundheitsdienstes gemäß § 7 Abs. 2 des Tierarzneimittelkontrollgesetzes – TAKG, BGBl. I Nr. 28/2002 in der geltenden Fassung, sein. Der Leiter ist für die Einhaltung der Bestimmungen des Tierschutzgesetzes und der darauf begründeten Verordnungen und Bescheide verantwortlich. Mit dem Antrag nach § 26 Abs. 1 TSchG ist das Haltungsprogramm eines einschlägig erfahrenen Zoologen oder Tierarztes vorzulegen.
 (3) Die Betreuung der Tiere ist durch eine, im Verhältnis zum Tierbestand, ausreichend große Anzahl von Betreuungspersonen sicherzustellen. Die laufende Betreuung ist durch zumindest eine Person zu gewährleisten, die
-- 1. Tierpfleger im Sinne des § 4 Abs. 1 ist oder
+- 1. Tierpfleger im Sinne des § 4 Abs. 3 ist oder
 - 2. über eine schulische Ausbildung an einer höheren land- und forstwirtschaftlichen Lehranstalt der Fachrichtungen allgemeine Landwirtschaft oder alpenländische Landwirtschaft oder Landwirtschaft oder an einer landwirtschaftlichen Fachschule verfügt oder
 - 3. eine aufgrund eines Staatsvertrages im Rahmen der Europäischen Integration einer Ausbildung nach Z 2 als gleichwertig anerkannte oder als gleichwertig zu geltende Ausbildung absolviert hat oder
 - 4. eine mindestens fünfjährige einschlägige Praxis unter der Anleitung und Aufsicht eines Tierpflegers gemäß § 4 Abs. 3 oder unter einem verantwortlichen Leiter für einen Zoo der Kategorie A vorweisen kann.
@@ -104,9 +104,9 @@ Zoos der Kategorie B
 (4) Auflagen gemäß § 23 Z 3 TSchG sind für Zoos, die unbeschadet des § 6 Abs. 1 und 2 den Umfang gemäß § 5 Abs. 1 übersteigen, in Bezug auf die zusätzlich erforderliche Betreuung der gehaltenen Tierarten unter Berücksichtigung der individuellen Betreuungserfordernisse der gehaltenen Tierarten zu erteilen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40059950","since":"2005-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40074598","since":"2006-01-28","amended_by":"BGBl. II Nr. 30/2006"} -->
 
-Zoos der Kategorie C
+**Zoos der Kategorie C**
 § 7. (1) Zoos der Kategorie C sind berechtigt, folgende Wildtierarten zu halten:
 - 1. Schalenwild, Przewalskipferde, Wisente, Bisons, Mähnenspringer, Thare, Schraubenziegen, Bezoarziegen, Hirschziegenantilopen, Nilgauantilopen, Steinböcke und Axishirsche, Kamelartige
 - 2. Streifenhörnchen, Präriehunde, Nutrias, Pampashasen, Europäisches Murmeltier,
@@ -115,7 +115,7 @@ Zoos der Kategorie C
 - 5. europäische Eulen, europäische Greifvögel außer Wander-, Würg-, Gerfalke, Sperber und Habicht, europäische Arten von Enten, Gänsen und Schwänen, Nandus, Emus, europäische Krähenvögel, Jagd-, Ohr-, Glanz-, Gold-, Silber-, Diamant- und Königsfasan, Rothuhn, Steinhuhn, Wachtel, Pfau, Weiß- und Schwarzstorch,
 - 6. Süßwasserfische.
 (2) Die Betreuung der Tiere ist durch eine, im Verhältnis zum Tierbestand, ausreichend große Anzahl von Betreuungspersonen sicherzustellen. Die laufende Betreuung ist durch zumindest eine Person zu gewährleisten, die
-- 1. Tierpfleger im Sinne des § 4 Abs. 1 ist oder
+- 1. Tierpfleger im Sinne des § 4 Abs. 3 ist oder
 - 2. über eine schulische Ausbildung an einer höheren land- und forstwirtschaftlichen Lehranstalt der Fachrichtungen allgemeine Landwirtschaft oder alpenländische Landwirtschaft oder Landwirtschaft oder an einer landwirtschaftlichen Fachschule verfügt oder
 - 3. eine aufgrund eines Staatsvertrages im Rahmen der Europäischen Integration einer Ausbildung nach Z 2 als gleichwertig anerkannte oder als gleichwertig zu geltende Ausbildung absolviert hat oder
 - 4. eine mindestens fünfjährige einschlägige Praxis unter der Anleitung und Aufsicht eines Tierpflegers gemäß § 4 Abs. 3 oder unter einem verantwortlichen Leiter für einen Zoo der Kategorie A vorweisen kann.
