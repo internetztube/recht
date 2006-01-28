@@ -130,6 +130,15 @@ Allgemeine Mindestanforderungen
 (7) Als Einstreu sind Holzgranulat, ein Gemisch aus Sägespänen und Sand oder andere saugfähige Materialien (zB Stroh oder Papier) zu verwenden.
 (8) Die Raumtemperatur darf nicht unter 5°C absinken.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40074594","since":"2006-01-28","amended_by":"BGBl. II Nr. 27/2006"} -->
+
+**Mindestanforderung an Unterkünfte für andere Vögel**
+§ 11. (1) Andere Vögel als Hausgeflügel und Haustauben dürfen nur in Unterkünften untergebracht werden, welche die in Anlage 4 festgelegten Abmessungen aufweisen, unabhängig davon, ob sie nur für die Prämierung, nur für den Tausch oder Verkauf oder für einen gemischten Verwendungszweck vorgesehen sind.
+(2) Als Volieren für Vögel gelten Käfige ab einer Größe von 1 m2 Grundfläche mit einer Höhe von mindestens 2 m. Bei Volieren muss jedenfalls die Rückseite einen Sichtschutz aufweisen. Sie dürfen für Besucher nur von einer Seite direkt einsehbar sein.
+(3) Runde Volieren müssen mindestens zwei Meter Durchmesser aufweisen, wobei mindestens ein Drittel der Voliere sichtgeschützt sein muss.
+(4) Unterkünfte für Vögel gemäß Anlage 4 sind auf Tischen oder Regalen mit einer Höhe von mindestens 80 cm aufzustellen. Die Höhe kann unterschritten werden, wenn durch Anbringung einer Abschrankung vor dem Ausstellungsregal ein Mindestabstand von 50 cm sichergestellt wird.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40059978","since":"2005-01-01"} -->
 
