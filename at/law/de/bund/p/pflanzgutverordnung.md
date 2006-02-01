@@ -191,39 +191,20 @@ Die in § 1 Abs. 2 und 3 angeführten Sonderbestimmungen für das Begleitdokumen
 - 3. die Richtlinie 1999/68/EG der Kommission vom 28. Juni 1999 mit zusätzlichen Durchführungsbestimmungen für die von den Versorgern gemäß der Richtlinie 98/56/EG des Rates geführten Sortenlisten für Zierpflanzen (ABl. Nr. L 172 vom 8. Juli 1999, S 42).
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40027009","since":"2002-01-19","amended_by":"BGBl. II Nr. 30/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40074879","since":"2006-02-01","amended_by":"BGBl. II Nr. 37/2006"} -->
 
-In-Kraft-Treten von Novellen
-§ 14. § 12 Abs. 5 nebst Anhang in der Fassung der Verordnung BGBl. II Nr. 30/2002 tritt mit 1. Jänner 2002 in Kraft.
+**In-Kraft-Treten von Novellen**
+§ 14. (1) § 12 Abs. 5 nebst Anhang in der Fassung der Verordnung BGBl. II Nr. 30/2002 tritt mit 1. Jänner 2002 in Kraft.
+(2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 37/2006 tritt mit 1. Februar 2006 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40027010","since":"2002-01-01","amended_by":"BGBl. II Nr. 30/2002"} -->
+<!-- {"label":"Anl. 1","id":"NOR40074880","since":"2006-02-01","amended_by":"BGBl. II Nr. 37/2006"} -->
 
-Gebührentarif
+**Anhang**
+**Gebührentarif**
 Für Tätigkeiten der Behörde sind gemäß § 12 Abs. 1 die nachstehenden Gebühren in Euro einzuheben:
-___________________________________________________________________
-Tarif- Zuzüglich Zeitgebühr je
-post Art der Tätigkeit Pauschal- angefangener halben
-gebühr Stunde
-Untersuchungsdauer
-___________________________________________________________________
-1 Prüfungen anläßlich der
-Zulassung von Versorgern 90,75 17,25
-___________________________________________________________________
-2 Prüfungen anläßlich der
-Zulassung von Versorgern
-im Zusammenhang mit
-Überprüfungen nach dem
-Pflanzenschutzgesetz
-1995 56,25 17,25
-___________________________________________________________________
-3 Überprüfung von
-Versorgern 34,50 17,25
-___________________________________________________________________
-4 Überprüfung von
-Versorgern im
-Zusammenhang mit
-Überprüfungen nach dem
-Pflanzenschutzgesetz
-1995 0 17,25
-___________________________________________________________________
+| Tarifpost | Art der Tätigkeit | Pauschalgebühr | Zuzüglich Zeitgebühr je angefangener halben Stunde Untersuchungsdauer |
+| 1 | Prüfungen anlässlich der Zulassung von Versorgern | 111,10 | 21,40 |
+| 2 | Prüfungen anlässlich der Zulassung von Versorgern im Zusammenhang mit Überprüfungen nach dem Pflanzenschutzgesetz 1995 | 68,30 | 21,40 |
+| 3 | Überprüfung von Versorgern | 42,80 | 21,40 |
+| 4 | Überprüfung von Versorgern im Zusammenhang mit Überprüfungen nach dem Pflanzenschutzgesetz 1995 | 0 | 21,40 |
