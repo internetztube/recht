@@ -297,14 +297,14 @@ In diesen Fällen gilt auch eine chronologisch geführte Tondokumentation als Fu
 (4) Die Errichtung und der Betrieb einer Mailbox bedürfen keiner gesonderten Bewilligung. Ihre erste Inbetriebnahme sowie die dauernde Außerbetriebnahme ist jedoch der örtlich zuständigen Funküberwachung schriftlich anzuzeigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40049932","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40074885","since":"2006-02-03","amended_by":"BGBl. II Nr. 42/2006"} -->
 
 Abschnitt 4
 Amateurfunkprüfung
 Prüfungskategorien
 § 26. (1) Die Prüfungskategorie 1 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen in allen für den Amateurfunkdienst festgesetzten Frequenzbereichen mit allen festgesetzten Sendearten.
 (2) (Anm.: aufgehoben durch BGBl. II Nr. 89/2004)
-(3) Die Prüfungskategorie 3 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen innerhalb Österreichs im Frequenzbereich 430-440 MHz mit allen festgesetzten Sendearten außer Morsetelegraphie.
+(3) Die Prüfungskategorie 3 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen innerhalb Österreichs im Frequenzbereich 430-440 MHz mit allen festgesetzten Sendearten.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40049933","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
@@ -470,12 +470,13 @@ Frequenzen für Relaisfunkstellen
 (2) Zur Überprüfung der zulässigen Sendeleistung ist der Senderausgang mit einer handelsüblichen Koaxialbuchse auszurüsten oder der Inhaber der Amateurfunkbewilligung stellt bei der fernmeldebehördlichen Überprüfung ein geeignetes Übergangsstück zur Verfügung.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12159665","since":"1999-04-23"} -->
+<!-- {"label":"§ 41","id":"NOR40074886","since":"2006-02-03","amended_by":"BGBl. II Nr. 42/2006"} -->
 
 Äquivalente Strahlungsleistung bei Relaisfunkstellen
 § 41. Die maximal zulässige äquivalente Strahlungsleistung beträgt:
 im Frequenzbereich ERP
 3- 30 MHz 100 Watt
+50-52 MHz 10 Watt
 144-146 MHz 15 Watt
 430-439,1 MHz 50 Watt
 über 440 MHz 100 Watt
@@ -580,7 +581,7 @@ This licence is a radio amateur`s licence issued in accordance with the CEPT Rec
 Cette est une licence de radioamateur correspondante a la Recommandation T/R 61-01 de la CEPT.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40049940","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+<!-- {"label":"Anl. 2","id":"NOR40074887","since":"2006-02-03","amended_by":"BGBl. II Nr. 42/2006"} -->
 
 Anlage 2
 Dem Amateurfunkdienst gemäß § 11 zugewiesene Frequenzbereiche
@@ -600,6 +601,7 @@ A1A, A1B, J3E
 A1A, A1B, J3E
 3500-3800 kHz P 1 A,B,C,D
 7000-7100 kHz Pex 1 A,B,C,D SAT
+7100-7200 kHz S 1 A, B
 10100-10150 kHz S 1 A,B
 14000-14350 kHz Pex 1 A,B,C,D SAT: 14000-
 14250 kHz
@@ -610,14 +612,13 @@ A1A, A1B, J3E
 50-52 MHz S 1 siehe Fuß- siehe
 note *1) Fußnote *1)
 144-146 MHz Pex 1 A,B,C,D SAT
-430-439,1 MHz P 1 A,B ISM-Bereich
-433,05-
-434,79 MHz;
-3 A SAT: 435-
-438 MHz;
-Einschränkungen
-siehe
-Fußnote *2)
+430-439,1 MHz P 1 A, B ISM-Bereich
+433,05-434,79 MHz
+3 A SAT: 435-438 MHz
+Weitere
+Bestimmungen:
+siehe Fußnoten
+*2) und *3)
 439,1-440 MHz S 1,3 nur
 Empfangsbetrieb
 1,240-1,300 GHz S 1 A,B SAT: 1,260-
@@ -669,19 +670,30 @@ SAT
 250,000 GHz P 1 A SAT
 - - Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls angegebene Senderichtung ist einzuhalten.
 - - Fußnote *1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
-Einsatzgebiet:
-Ein Sendebetrieb ist nur an festen Standorten in den nachstehenden
+Einsatzgebiet für Amateurfunkstellen an festen Standorten:
+ein Sendebetrieb an festen Standorten ist nur in den nachstehenden
 Gebieten zulässig:
-Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Fernsehsender-Standorten Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellen Sender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Niederösterreich und Oberösterreich westlich der Verbindungslinie zwischen den Fernsehsender-Standorten Freistadt - Erla - Maria Neustift - Altenmarkt/Enns.
-Zulässige technische Merkmale:
-Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive Packet Radio)
+Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Standorten der Fernsehsender- Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellensender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Niederösterreich und Oberösterreich westlich der Verbindungslinie zwischen den Standorten der Fernsehsender Freistadt – Erla – Maria Neustift – Altenmarkt/Enns.
+Einsatzgebiet bei Mobilbetrieb:
+Ein Sendebetrieb von mobilen oder portablen Amateurfunkstellen ist
+nur in den nachstehenden Gebieten zulässig:
+Vorarlberg, Tirol, Kärnten, Salzburg und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Standorten der Fernsehsender- Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellensender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Oberösterreich und Steiermark westlich und südlich der Verbindungslinie zwischen den Standorten der Fernsehsender Vorderweissenbach – Linz 1 Lichtenberg – Erla – Maria Neustift – Altenmarkt/Enns – Hieflau/Buchegg – Semmering/Sonnwendstein. Zulässige technische Merkmale für feste und mobile
+Amateurfunkstellen:
+Sendearten: A1A, J2B, J2D, F1B, F1D, F2D, F3E, und J3E (inklusive Packet Radio)
 Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt
-Sendeantenne(n): drehbare Richtantenne(n),
-horizontal polarisiert;
-Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
-Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme sind der örtlich zuständigen Funküberwachung anzuzeigen.
-Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der störenden Amateurfunkstelle veranlassen zu können.
+Zusätzliche technische Merkmale bei Mobilbetrieb:
+Sendeantenne(n): Länge des Strahlers maximal Lambda/4
+Betriebliche Bestimmungen:
+Der Betrieb von Relaisfunkstellen und Bakenfunkstellen ist mit einer äquivalenten Strahlungsleistung von maximal 10 Watt ERP zulässig. Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme von Amateurfunkstellen im Frequenzbereich 50-52 MHz sind der örtlich zuständigen Funküberwachung anzuzeigen.
+Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der Amateurfunkstelle veranlassen zu können.
 - - Fußnote *2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
+- - Fußnote *3) Im Frequenzbereich 430-439,1 MHz ist der Betrieb von Amateurfunkstellen mit den Leistungsstufen C und D für den Erde-Mond-Erde- und den Meteorscatter-Betrieb für Inhaber von Amateurfunkbewilligungen der Bewilligungsklasse 1 unter den nachfolgenden Bedingungen zulässig:
+Zulässige technische Merkmale:
+Sendeantenne(n): Nur Richtantennen mit einem Gewinn von mindestens
+15 dBd
+Betriebliche Bestimmungen:
+Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme von Amateurfunkstellen im Frequenzbereich 430-439,1 MHz für den Erde-Mond-Erde- und den Meteorscatter-Betrieb sind der örtlich zuständigen Funküberwachung anzuzeigen.
+Der Bewilligungsinhaber/Stationsverantwortliche muss während des Erde-Mond-Erde- bzw. des Meteorscatter-Betriebs jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der Amateurfunkstelle veranlassen zu können.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40049941","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
