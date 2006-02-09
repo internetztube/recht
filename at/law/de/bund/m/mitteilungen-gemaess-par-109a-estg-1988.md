@@ -32,9 +32,9 @@ language_status: "official"
 § 2. Die Mitteilung gemäß § 1 hat an das Finanzamt, das für die Erhebung der Umsatzsteuer des zur Mitteilung Verpflichteten zuständig ist oder es im Fall der Umsatzsteuerpflicht wäre, zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40025335","since":"2001-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40074917","since":"2006-02-09","amended_by":"BGBl. II Nr. 51/2006"} -->
 
-§ 3. (1) Die Mitteilung gemäß § 1 hat im Wege der automationsunterstützten Datenübertragung zu erfolgen, soweit dies dem zur Übermittlung Verpflichteten auf Grund der vorliegenden technischen Voraussetzungen zumutbar ist. Für solche automationsunterstützte Übermittlungen gilt die Verordnung des Bundesministers für Finanzen, BGBl. II Nr. 9/1997, sinngemäß.
+§ 3. (1) Die Mitteilung gemäß § 1 hat im Wege der automationsunterstützten Datenübertragung zu erfolgen, soweit dies dem zur Übermittlung Verpflichteten auf Grund der vorliegenden technischen Voraussetzungen zumutbar ist. Für solche automationsunterstützte Übermittlungen gilt die Verordnung des Bundesministers für Finanzen, BGBl. II Nr. 345/2004. Die Übermittlung hat jeweils für die Daten des Vorjahres bis zum letzten Tag des Monates Februar zu erfolgen.
 (2) Soweit die Übermittlung der Mitteilung gemäß § 1 im Wege der automationsunterstützten Datenübertragung mangels technischer Voraussetzungen nicht zumutbar ist, hat die Mitteilung für jedes Kalenderjahr jeweils bis Ende Jänner des Folgejahres unter Verwendung des amtlichen Vordruckes zu erfolgen.
 (3) Die zur Mitteilung Verpflichteten haben den in § 1 genannten Personen oder Personenvereinigungen (Personengemeinschaften) für Zwecke der Einkommensteuererklärung eine gleich lautende Mitteilung nach dem amtlichen Vordruck für jedes Kalenderjahr jeweils bis Ende Jänner des Folgejahres auszustellen (§ 109a Abs. 5 EStG 1988).
 
