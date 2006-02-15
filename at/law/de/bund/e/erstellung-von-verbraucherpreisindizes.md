@@ -121,11 +121,11 @@ Durchführung der Erhebung
 (8) Die monatlichen Veröffentlichungstermine für den VPI sind bis 31. Dezember des dem Index vorangehenden Jahres der Öffentlichkeit bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40042652","since":"2003-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR40075486","since":"2006-02-15","amended_by":"BGBl. II Nr. 59/2006"} -->
 
-Aufwand- und Kostenersatz
-§ 12. (1) Die Bundesanstalt hat den Städten und Gemeinden die bei der Mitwirkung an den Erhebungen entstandenen Kosten jährlich pauschal unter Zugrundelegung der Gesamtpauschalentschädigung von 266 500 € und des jeweiligen Prozentanteils gemäß Anlage I abzufinden. Dieser Basiswert wird, beginnend mit dem Jahr 2003 bis zum 31. Dezember 2005, jährlich mit dem für die Bezüge des öffentlichen Dienstes des Bundes maßgeblichen Valorisierungssatz, zuhöchst mit 1%, valorisiert.
-(2) Der Bundesminister für Wirtschaft und Arbeit leistet der Bundesanstalt für die Erstellung des nationalen Verbraucherpreisindizes und für die damit zusammenhängenden Erhebungen der Merkmale gemäß § 4 Abs. 1 Z 2 jährlich einen Kostenersatz in der Höhe von 45 000 €. Dieser Betrag ist jährlich mit 3% zu valorisieren.
+**Aufwand- und Kostenersatz**
+§12. (1) Die Bundesanstalt hat den Städten und Gemeinden die bei der Mitwirkung an den Erhebungen entstandenen Kosten jährlich pauschal unter Zugrundelegung der Gesamtpauschalentschädigung von 266 500€ und des jeweiligen Prozentanteils gemäß Anlage I abzufinden. Dieser Basiswert wird, beginnend mit dem Jahr 2003, jährlich mit dem für die Bezüge des öffentlichen Dienstes des Bundes maßgeblichen Valorisierungssatz, zuhöchst mit 1%, valorisiert.
+(2) Der Bundesminister für Wirtschaft und Arbeit leistet der Bundesanstalt für die Erstellung des nationalen Verbraucherpreisindizes und für die damit zusammenhängenden Erhebungen der Merkmale gemäß §4 Abs.1 Z2 jährlich einen Kostenersatz in der Höhe von 45000€. Dieser Betrag ist jährlich mit 3% zu valorisieren.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40042653","since":"2003-08-01"} -->
