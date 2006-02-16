@@ -225,14 +225,16 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (4) Abs. 2 erster Satz gilt jedoch nicht für Fahrprüfer der Klasse A, die bereits gemäß § 126 KFG 1967 als Sachverständige für diese Klasse bestellt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40050727","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40075602","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Voraussetzungen für die Bestellung zum Fahrprüfer**
 § 9. (1) Zum Fahrprüfer darf nur bestellt werden,
 - 1. wer das 27. Lebensjahr vollendet hat,
 - 2. ein in Österreich gültiges Reifeprüfungszeugnis oder ein gleichwertiges Reifeprüfungszeugnis aus dem EWR besitzt,
 - 3. seit mindestens fünf Jahren die Lenkberechtigung für die Klasse B besitzt,
-- 3a. zusätzlich die Lenkberechtigung für die Klasse besitzt, für die er die Fahrprüfung abnehmen will sowie zumindest zwei Jahre als Fahrprüfer für die Klasse B tätig war,
+- 3a. entweder
+  - a) seit mindestens drei Jahren die Lenkberechtigung für die Klasse besitzt, für die er die Fahrprüfung abnehmen will oder
+  - b) die Lenkberechtigung für die Klasse besitzt, für die er die Fahrprüfung abnehmen will und zumindest zwei Jahre als Fahrprüfer für die Klasse B tätig war,
 - 4. während mindestens drei Jahren nachweislich ein Kraftfahrzeug gelenkt hat,
 - 5. innerhalb der letzten drei Jahre vor der Bestellung nicht wegen eines schweren Verkehrsdeliktes gemäß § 7 FSG bestraft wurde und
 - 6. dessen besondere Eignung gemäß § 10 vom Landeshauptmann in geeigneter Weise festgestellt wurde. Beim Nachweis einer mindestens zehnjährigen fachlichen Tätigkeit als Fahrlehrer kann der Landeshauptmann vom Erfordernis der Z 2 Nachsicht erteilen, wenn auf Grund der übrigen Berufslaufbahn anzunehmen ist, daß eine besondere Eignung für eine korrekte Beurteilung des sicheren Lenkens vorliegt.
@@ -306,15 +308,15 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (4) Für die Deckung des Aufwandes (Organisation, Gebührenabrechnung, Fahrprüferbestellung, Fahrprüferfortbildung) stehen dem Landeshauptmann oder der von diesem hiefür bestellten Stelle diejenigen Gebührenanteile zu, die nicht gemäß Abs. 3 anderweitig zuzuordnen sind, einschließlich der verfallenen Prüfungsgebühren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40050729","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40075607","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Prüfungsfahrzeuge - Übergangsbestimmungen**
-§ 17. (1) Bis zum 1. März 1998 dürfen als Prüfungsfahrzeuge für die Klasse C Fahrzeuge der Klasse C verwendet werden, deren zulässige Gesamtmasse weniger als 10 000 kg, aber mehr als 7 500 kg beträgt.
-(2) Bis zum 1. Juli 1998 dürfen als Prüfungsfahrzeuge für die Klasse D auch Fahrzeuge der Klasse D verwendet werden, die eine Länge von mindestens 8 m aufweisen. Bis zum 1. Juli 1999 ist für Prüfungsfahrzeuge für die Klasse D § 63a Abs. 1 KDV, BGBl. Nr. 399/1967, in der Fassung BGBl. II Nr. 78/1998 nicht anzuwenden.
+§ 17. (1) (Anm.: aufgehoben durch BGBl. II Nr. 65/2006)
+(2) (Anm.: aufgehoben durch BGBl. II Nr. 65/2006)
 (3) Prüfungsfahrzeuge für die Klassen C, D, B+E, C+E, D+E sowie die Unterklassen C1 und C1+E, die nicht den Anforderungen des § 7 Abs. 2 Z 2.1. bis 4.1. in der Fassung BGBl. II Nr. 115/2004 entsprechen, dürfen bis zum 1. Oktober 2013 verwendet werden, sofern sie der bisherigen Rechtslage entsprechen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40050730","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 18","id":"NOR40075608","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 18. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
@@ -324,8 +326,14 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (5) § 15 Abs. 1 und Abs. 3 in der Fassung BGBl. II Nr. 15/2002 tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzblattes folgenden Tag, in Kraft.
 (6) Die in § 6 Abs. 3 dritter Satz in der Fassung BGBl. II Nr. 115/2004 genannten Übungen im Langsamfahrbereich für die Klasse A sind ab 1. Oktober 2008 durchzuführen.
 (7) § 7 Abs. 2 Z 2 in der Fassung BGBl. II Nr. 115/2004 tritt mit 1. Oktober 2006 in Kraft. § 7 Abs. 4 in der Fassung BGBl. II Nr. 115/2004 tritt am 1. Oktober 2005 in Kraft.
+(6) (Anm.: richtig: (8)) Es treten in Kraft:
+- 1. § 1 Abs. 3 und § 2 Abs. 2 jeweils in der Fassung BGBl. II Nr. 65/2006 mit 1. April 2006;
+- 2. § 6 Abs. 8, Abs. 11, 12 und 14, § 15 Abs. 5 und Anlage 2 und 3 jeweils in der Fassung BGBl. II Nr. 65/2006 mit 1. März 2006;
+- 3. § 3 Abs. 5, § 6 Abs.1a, § 6 Abs. 13, § 11 Abs. 2, § 14 Abs. 1, § 15 Abs. 2 jeweils in der Fassung BGBl. II Nr. 65/2006 mit 1. Oktober 2006.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40010452","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40075609","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
 
-(Anm.: Formular (Prüfungsprotokoll) nicht darstellbar)
+**Anlage 1**
+(Anm.: Formular (Prüfungsprotokoll) nicht darstellbar, es wird daher auf die gedruckte Form bzw. auf das PDF-Format im RIS verwiesen:
+Bundesgesetzblatt II Nr. 246/2000 )
