@@ -325,12 +325,12 @@ FSG.
 (4) Wurde einer Person mit Hauptwohnsitz in Österreich vor Inkrafttreten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen und Unterklassen der ausländischen Lenkberechtigung umfaßt, so kann diese Person bei der Wohnsitzbehörde beantragen, daß ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen und Unterklassen des ausländischen Führerscheines umfaßt, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Lenkberechtigungen der Klassen C und D sind jedoch auf fünf Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40052146","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40075655","since":"2006-02-16","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
-- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, San Marino, Schweiz;
-- 2. für die Klasse B: Israel, Kanada, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Staaten von Amerika.
+- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Kroatien, Monaco, San Marino, Schweiz;
+- 2. für die Klasse B: Australien, Israel, Kanada, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Staaten von Amerika.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk “gilt nicht in Österreich” anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Hauptwohnsitzes diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 10
@@ -539,7 +539,7 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 (2) Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in unterschiedlichen Ziffern gemäß Abs. 1 enthalten sind, so hat die Behörde die besondere Maßnahme nach dem Delikt anzuordnen, welches in Abs. 1 unter der niedrigeren Ziffer genannt ist. Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in derselben Ziffer gemäß Abs. 1 enthalten sind und jeweils unterschiedliche Maßnahmen nach sich ziehen würden, so richtet sich die Maßnahme nach dem später begangenen Delikt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40066481","since":"2005-07-21","amended_by":"BGBl. II Nr. 221/2005"} -->
+<!-- {"label":"§ 14","id":"NOR40075658","since":"2006-02-16","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **7. Abschnitt**
 **Inkrafttreten**
@@ -548,6 +548,10 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 (3) Formblätter gemäß Anlage 2, die nicht der Fassung BGBl. II Nr. 88/2000 entsprechen, dürfen bis 30. Juni 2000 weiter verwendet werden.
 (4) §§ 13a bis 13d treten mit 1. Jänner 2003 in Kraft.
 (5) § 2 Abs. 3 bis 5 in der Fassung BGBl. II Nr. 223/2004 treten mit 1. Juli 2004 in Kraft.
+(6) Es treten in Kraft:
+- 1. § 1, § 2 Abs. 1 und 2, §§ 3 bis 5, § 7 Abs. 1, § 10 und Anlagen 1 bis 4 in der Fassung BGBl. II Nr. 66/2006 mit 1. März 2006;
+- 2. § 8 Abs. 4, § 9 Abs. 2 in der Fassung BGBl. II Nr. 66/2006 mit 1. Oktober 2006.
+Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BGBl. II Nr. 66/2006 entsprechen, sind weiterhin gültig.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40052152","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
