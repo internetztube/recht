@@ -101,14 +101,14 @@ Der Eintritt dieses Ausgleichs und die Dauer des Vorliegens dieser Eignung ist d
 (2) Wenn sich aus der Vorgeschichte oder bei der Untersuchung zur Feststellung der Gesundheit gemäß Abs. 1 Z 1 ein krankhafter Zustand ergibt, der die Eignung zum Lenken eines Kraftfahrzeuges einschränken oder ausschließen würde, ist gegebenenfalls eine fachärztliche Stellungnahme einzuholen; bei Erkrankungen gemäß Abs. 1 Z 2, 3 und 4 ist eine entsprechende fachärztliche Stellungnahme einzuholen, die die kraftfahrspezifische Leistungsfähigkeit mitzubeurteilen hat. Bei Erkrankungen gemäß Abs. 1 Z 4 lit. a und b ist zusätzlich eine verkehrspsychologische Stellungnahme einzuholen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12158008","since":"1997-11-01"} -->
+<!-- {"label":"§ 6","id":"NOR40075584","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
 
 **Behinderungen**
 § 6. (1) Als zum Lenken von Kraftfahrzeugen hinreichend frei von Behinderungen gilt eine Person, bei der keine der folgenden Behinderungen vorliegt:
 - 1. grobe Störungen des Raum- und Muskelsinnes, des Tastgefühles oder der Koordination der Muskelbewegungen, die das sichere Beherrschen des Kraftfahrzeuges beeinträchtigen können,
 - 2. organische Veränderungen, die eine respiratorische Insuffizienz oder eine Vitalkapazität unter 1,5 Liter Atemluft verursachen,
 - 3. Defekte an Gliedmaßen, die das sichere Beherrschen des Kraftfahrzeuges beeinträchtigen können,
-- 4. hinsichtlich des Lenkens von einspurigen Krafträdern: das Fehlen einer Hand,
+- 4. (Anm.: aufgehoben durch BGBl. II Nr. 64/2006)
 - 5. eingeschränkte Beweglichkeit der Gelenke, Muskulatur und Gliedmaßen, die das sichere Beherrschen des Kraftfahrzeuges beeinträchtigen kann,
 - 6. mangelhaftes Sehvermögen oder
 - 7. mangelhaftes Hörvermögen oder Störungen des Gleichgewichtes.
@@ -218,7 +218,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 (2) Personen, die an einer in den vorangehenden Bestimmungen nicht genannten Krankheit leiden, diese jedoch eine funktionelle Untauglichkeit bedeuten oder zur Folge haben kann, so daß dadurch beim Lenken eines Kraftfahrzeugs die Sicherheit im Straßenverkehr gefährdet wird, darf eine Lenkberechtigung weder erteilt noch belassen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12158019","since":"1997-11-01"} -->
+<!-- {"label":"§ 17","id":"NOR40075585","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
 
 **Verkehrspsychologische Stellungnahme**
 § 17. (1) Die Stellungnahme einer verkehrspsychologischen Untersuchungsstelle gemäß § 8 Abs. 2 FSG ist im Hinblick auf ein verkehrspsychologisch auffälliges Verhalten insbesondere dann zu verlangen, wenn der Bewerber um eine Lenkberechtigung oder der Besitzer einer Lenkberechtigung Verkehrsunfälle verursacht oder Verkehrsverstöße begangen hat, die den Verdacht
@@ -228,11 +228,11 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 (3) Eine verkehrspsychologische Stellungnahme ist jedenfalls von folgenden Personen zu erbringen:
 - 1. Bewerbern um eine Lenkberechtigung für die Klasse D,
 - 2. Bewerbern um eine vorgezogene Lenkberechtigung für die Klasse B, es sei denn, der oder die Erziehungsberechtigten bestätigen das Vorhandensein der nötigen geistigen Reife und sozialen Verantwortung des Bewerbers,
-- 3. Bewerbern um einen Mopedausweis, die das 16. Lebensjahr noch nicht vollendet haben, sowie
+- 3. (Anm.: aufgehoben durch BGBl. II Nr. 64/2006)
 - 4. Bewerbern um eine Lenkberechtigung, die fünfmal den theoretischen Teil der Fahrprüfung oder viermal den praktischen Teil der Fahrprüfung nicht bestanden haben und bei denen auf Grund einer ergänzenden amtsärztlichen Untersuchung Zweifel an deren kraftfahrspezifischer Leistungsfähigkeit, insbesondere an der Intelligenz und am Erinnerungsvermögen bestehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12159000","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
+<!-- {"label":"§ 18","id":"NOR40075589","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
 
 **Verkehrspsychologische Untersuchung**
 § 18. (1) Die Überprüfung der einzelnen Merkmale ist nach dem jeweiligen Stand der verkehrspsychologischen Wissenschaft mit entsprechenden Verfahren vorzunehmen. Die Relevanz dieser Verfahren für das Verkehrsverhalten muß durch Validierungsstudien wissenschaftlich nachgewiesen werden.
@@ -244,7 +244,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 - 5. Intelligenz und Erinnerungsvermögen.
 (3) Für die Erfassung der Bereitschaft zur Verkehrsanpassung ist insbesondere das soziale Verantwortungsbewußtsein, die Selbstkontrolle, die psychische Stabilität und die Risikobereitschaft des zu Untersuchenden zu untersuchen sowie zu prüfen, ob eine Tendenz zu aggressiver Interaktion im Straßenverkehr besteht und ob sein Bezug zum Autofahren kritisch von der Norm abweicht. Zur Überprüfung der Bereitschaft zur Verkehrsanpassung ist neben einem verkehrsbezogenen Persönlichkeitstest auch ein ausführliches Explorationsgespräch durchzuführen. Dieses darf nur von einem gemäß § 20 für Verkehrspsychologie qualifizierten Psychologen geführt werden oder, unter seiner Verantwortung und in seinem Beisein, von einem in Ausbildung zum Verkehrspsychologen befindlichen Psychologen.
 (4) Bewerber um eine Lenkberechtigung, die gemäß § 17 Abs. 3 Z 1 und 2 eine verkehrspsychologische Stellungnahme zu erbringen haben, sind einem verkehrspsychologischen Screening zu unterziehen, bei dem jedenfalls Beobachtungs- und Konzentrationsfähigkeit, Belastbarkeit und Koordination sowie in einem verkürzten Explorationsgespräch unter anderem die Motivation für den Erwerb der Lenkberechtigung zu untersuchen sind. Ergibt das Screening einen Verdacht auf Mängel in der kraftfahrspezifischen Leistungsfähigkeit oder auf mangelnde Bereitschaft zur Verkehrsanpassung, ist die volle verkehrspsychologische Untersuchung durchzuführen.
-(4a) Bewerber um einen Mopedausweis, die gemäß § 31 Abs. 3 Z 1 FSG eine verkehrspsychologische Stellungnahme zu erbringen haben, sind hinsichtlich ihrer geistigen Reife auf ihre Persönlichkeitsdimensionen und ihre psychosoziale Entwicklung hin zu untersuchen. Hierbei sind das soziale Verantwortungsbewußtsein, die Selbstkontrolle, die psychische Stabilität, das Verhalten in Belastungssituationen sowie in Situationen, die ein Zusammenspiel von Sorgfalt und Schnelligkeit erfordern, und die Risikobereitschaft zu prüfen.
+(4a) (Anm.: aufgehoben durch BGBl. II Nr. 64/2006)
 (5) Jede durchgeführte verkehrspsychologische Untersuchung ist unverzüglich, unter gleichzeitiger Übermittlung der verkehrspsychologischen Stellungnahme, der Behörde, in deren örtlichem Wirkungsbereich der Untersuchte seinen Hauptwohnsitz hat, zu melden. Eine weitere verkehrspsychologische Untersuchung derselben Person innerhalb eines Zeitraumes von zwölf Monaten nach der erstmaligen Untersuchung darf nur auf ausdrückliche Anordnung der Behörde erfolgen.
 (6) Die für die verkehrspsychologische Untersuchung angewandten Testverfahren müssen dem Stand der Wissenschaft entsprechend als geeignet anerkannt und vom Bundesminister für Wissenschaft und Verkehr genehmigt werden.
 
@@ -281,7 +281,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 - 3. sich einmal jährlich innerhalb der verkehrspsychologischen Untersuchungsstelle, in der sie tätig sind, einer gemeinsamen Supervision zu unterziehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12158023","since":"1997-11-01"} -->
+<!-- {"label":"§ 21","id":"NOR40075591","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
 
 **Verfahren zur Genehmigung von Testverfahren und zur Ermächtigung von verkehrspsychologischen Untersuchungsstellen**
 § 21. (1) Bei einem Antrag auf Genehmigung von Testverfahren für die verkehrspsychologische Untersuchung oder auf Ermächtigung als verkehrspsychologische Untersuchungsstelle hat sich der Bundesminister für Wissenschaft und Verkehr der sachverständigen Beratung einer Expertenkommission zu bedienen. Diese hat aus folgenden Mitgliedern zu bestehen:
@@ -299,6 +299,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 (4) Einem Antrag auf Ermächtigung als verkehrspsychologische Untersuchungsstelle sind der Expertenkommission zusätzlich zu dem in § 19 Abs. 4 genannten Handbuch eine Liste der in der antragstellenden Untersuchungsstelle tätigen Verkehrspsychologen sowie deren Curriculum beizulegen. Die Expertenkommission kann zusätzliche Maßnahmen zur Qualitätssteigerung auferlegen. Jede Änderung der Untersuchungsabläufe oder der verwendeten Tests sind unverzüglich der Expertenkommission zu melden.
 (5) Bei Verdacht auf Unzulänglichkeiten bei der Durchführung der Aufgaben einer verkehrspsychologischen Untersuchungsstelle hat der Bundesminister für Wissenschaft und Verkehr die Expertenkommission zur Überprüfung der Vorwürfe einzuberufen. Die Expertenkommission hat den Vertretern der verkehrspsychologischen Untersuchungsstelle ausreichend Möglichkeit zur Stellungnahme einzuräumen. Erweisen sich die Vorwürfe als gerechtfertigt, ist die Ermächtigung zu entziehen.
 (6) Die Mitglieder der Expertenkommission sind mit Handschlag zu verpflichten, ihre Gutachten nach bestem Wissen und Gewissen abzugeben und über alle ihnen ausschließlich aus ihrer Tätigkeit als Mitglied der Expertenkommission bekannt gewordenen Tatsachen Verschwiegenheit zu bewahren. Die Mitglieder der Expertenkommission werden ehrenamtlich bestellt; es besteht kein Anspruch auf Entschädigung für Reisekosten und Zeitversäumnis.
+(7) Die Höhe des Kostenersatzes für die Überprüfung der Standorte der ermächtigten Stellen gemäß § 36 Abs. 2 FSG beträgt 60 Euro.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12159001","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
@@ -320,66 +321,46 @@ Die Bestellung als sachverständiger Arzt für Allgemeinmedizin kann für bis zu
 (7) Die Behörde hat eine Liste der sachverständigen Ärzte für Allgemeinmedizin in ihrem örtlichen Wirkungsbereich zur Einsicht aufzulegen. Personen, die auf Grund der voranstehenden Bestimmungen jedenfalls eine fachärztliche oder verkehrspsychologische Stellungnahme beizubringen haben, können von der Behörde unmittelbar eine Zuweisung zum Amtsarzt verlangen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40026975","since":"2002-01-12","amended_by":"BGBl. II Nr. 16/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40075592","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
 
-**Gebühren für ärztliche Gutachten und Kosten einer**
-**verkehrspsychologischen Untersuchung**
+**Gebühren für ärztliche Gutachten und Kosten einer verkehrspsychologischen Untersuchung**
 § 23. (1) Für ein ärztliches Gutachten gemäß § 8 Abs. 1 FSG sind vom zu Untersuchenden dem sachverständigen Arzt zu zahlen:
-1. von einem Bewerber um eine Lenkberechtigung der
-Gruppe 1 .......................................... 29 Euro
-2. von einem Bewerber um eine Lenkberechtigung
-der Gruppe 2 ...................................... 39,90 Euro,
-wobei in diesem Betrag die Untersuchung für die
-Gruppe 1 enthalten ist
-3. für Wiederholungsuntersuchungen ................... 25,40 Euro
-Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so
-gebühren dem sachverständigen Arzt nur 50 vH des oben angeführten
-Honorars.
-(2) Für ein amtsärztliches Gutachten auf Grund besonderer
-fachärztlicher oder verkehrspsychologischer Stellungnahmen,
-ärztlicher Nachuntersuchungen auf Grund einer Befristung oder eines
-Entzuges der Lenkberechtigung sind vom zu Untersuchenden vor der
-Zuweisung zum Amtsarzt an die Behörde folgende Beträge als Vergütung
-für das amtsärztliche Gutachten zu entrichten:
-1. ohne Beobachtungsfahrt ............................ 47,20 Euro
-2. mit Beobachtungsfahrt mit einem
-Ausgleichkraftfahrzeug gemäß § 2 Z 24 KFG 1967 .... 47,20 Euro
-3. mit sonstiger Beobachtungsfahrt zusätzlich ........ 18 Euro,
-wobei 75 vH der Vergütung nach Z 1 oder 2 der Gebietskörperschaft
-gebührt, die den Aufwand für die Behörde zu tragen hat, bei der der
-Amtsarzt tätig ist, die restlichen 25 vH gebühren dem Amtsarzt. Die
-Vergütung nach Z 3 gebührt anteilig den Sachverständigen, die die
-Beobachtungsfahrt durchführen. Wurde die zu untersuchende Person
-gemäß § 22 Abs. 4 von einem sachverständigen Arzt dem Amtsarzt
-zugewiesen, so sind von den in Z 1 und 2 genannten Tarifen jeweils
-14 Euro abzuziehen.
-(3) Für eine verkehrspsychologische Untersuchung sind vom zu
-Untersuchenden zu zahlen:
-1. Screening gemäß § 18 Abs. 4 ....................... 130 Euro
-2. kraftfahrspezifische Leistungsfähigkeit ........... 181 Euro
-3. volle verkehrspsychologische Untersuchung ......... 363 Euro
-4. verkehrspsychologische Untersuchung gemäß § 18
-Abs. 4a ........................................... 181 Euro
+| 1. | von einem Bewerber um eine Lenkberechtigung der Gruppe 1 ... | 29 Euro |
+| 2. | von einem Bewerber um eine Lenkberechtigung der Gruppe 2 ... | 39,90 Euro, |
+| wobei in diesem Betrag die Untersuchung für die Gruppe 1 enthalten ist |
+| 3. | für Wiederholungsuntersuchungen ............................................... | 25,40 Euro |
+Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so gebühren dem sachverständigen Arzt nur 50 vH des oben angeführten Honorars.
+(2) Für ein amtsärztliches Gutachten auf Grund besonderer fachärztlicher oder verkehrspsychologischer Stellungnahmen, ärztlicher Nachuntersuchungen auf Grund einer Befristung oder eines Entzuges der Lenkberechtigung sind vom zu Untersuchenden vor der Zuweisung zum Amtsarzt an die Behörde folgende Beträge als Vergütung für das amtsärztliche Gutachten zu entrichten:
+| 1. | ohne Beobachtungsfahrt .............................................................. | 47,20 Euro |
+| 2. | mit Beobachtungsfahrt mit einem Ausgleichkraftfahrzeug gemäß § 2 Z 24 KFG 1967 ...................................................................... | 47,20 Euro |
+| 3. | mit sonstiger Beobachtungsfahrt zusätzlich ................................ | 18 Euro, |
+wobei 75 vH der Vergütung nach Z 1 oder 2 der Gebietskörperschaft gebührt, die den Aufwand für die Behörde zu tragen hat, bei der der Amtsarzt tätig ist, die restlichen 25 vH gebühren dem Amtsarzt. Die Vergütung nach Z 2 und 3 gebührt anteilig den Sachverständigen, die die Beobachtungsfahrt durchführen. Wurde die zu untersuchende Person gemäß § 22 Abs. 4 von einem sachverständigen Arzt dem Amtsarzt zugewiesen, so sind von den in Z 1 und 2 genannten Tarifen jeweils 14 Euro abzuziehen.
+(3) Für eine verkehrspsychologische Untersuchung sind vom zu Untersuchenden zu zahlen:
+| 1. | Screening gemäß § 18 Abs. 4 ....................................................... | 130 Euro |
+| 2. | kraftfahrspezifische Leistungsfähigkeit ....................................... | 181 Euro |
+| 3. | volle verkehrspsychologische Untersuchung .............................. | 363 Euro |
+| 4. | verkehrspsychologische Untersuchung gemäß § 18 Abs. 4a ..... | 181 Euro |
 (4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 145 Euro zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 363 Euro zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12159003","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40075593","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
 
 **Übergangsbestimmungen**
-§ 24. (1) Bis zum Ablauf des 31. Dezember 1998 ist ein Erstbewerber um eine Lenkberechtigung oder der Besitzer einer Lenkberechtigung der Klasse C oder D, der sich einer Wiederholungsuntersuchung zu unterziehen hat, im örtlichen Wirkungsbereich einer Behörde, unabhängig davon, ob im Sprengel dieser Behörde auch sachverständige Ärzte niedergelassen sind, auf sein Ersuchen dem Amtsarzt zuzuweisen. In diesem Fall hat der Antragsteller die in § 23 Abs. 1 genannten Tarife zu entrichten, wobei 75 vH der Gebietskörperschaft gebühren, die den Aufwand für die Behörde zu tragen hat, bei der der Amtsarzt tätig ist.
-(2) Verkehrspsychologische Untersuchungsstellen, die bei Inkrafttreten des Führerscheingesetzes bereits anerkannt waren, haben die Voraussetzungen des § 19 Abs. 2 längstens bis zum 1. November 2001 zu erfüllen. Psychologen, die gemäß § 12 Psychologengesetz befugt sind, die Berufsbezeichnung „klinischer Psychologe“ oder „Gesundheitspsychologe“ zu führen, können, wenn sie bereits seit mindestens fünf Jahren als solche selbständig tätig sind, bei der Expertenkommission (§ 21) den Antrag stellen, nach einer abgekürzten theoretischen und praktischen Ausbildung als Verkehrspsychologen im Rahmen einer verkehrspsychologischen Untersuchungsstelle zugelassen zu werden. Die Expertenkommission entscheidet über Art und Umfang der erforderlichen Ausbildung.
-(3) Personen, die gemäß § 65 KFG 1967
-- 1. vor dem 1. November 1997 eine Lenkerberechtigung für die Gruppe C erteilt bekommen haben und bei denen bei Erteilung der Lenkerberechtigung bereits eine tatsächliche oder funktionelle Einäugigkeit bestand, oder
-- 2. seit mehr als zehn Jahren im Besitz einer Lenkerberechtigung für die Gruppe C sind und bei denen die Einäugigkeit nach Erteilung der Lenkerberechtigung eingetreten ist,
-darf entgegen den Bestimmungen des § 8 Abs. 5 die Lenkberechtigung für die Klasse C verlängert werden, wenn beim sehenden Auge keine weiteren Beeinträchtigungen entstanden sind und sie nachweislich in den letzten zwei Jahren vor der Wiederholungsuntersuchung Kraftfahrzeuge der Klasse C gelenkt haben.
+§ 24. (1) (Anm.: aufgehoben durch BGBl. II Nr. 64/2006)
+(2) Verkehrspsychologische Untersuchungsstellen, die bei Inkrafttreten des Führerscheingesetzes bereits anerkannt waren, haben die Voraussetzungen des § 19 Abs. 2 längstens bis zum 1. November 2001 zu erfüllen. Psychologen, die gemäß § 12 Psychologengesetz befugt sind, die Berufsbezeichnung „klinischer Psychologe” oder „Gesundheitspsychologe” zu führen, können, wenn sie bereits seit mindestens fünf Jahren als solche selbständig tätig sind, bei der Expertenkommission (§ 21) den Antrag stellen, nach einer abgekürzten theoretischen und praktischen Ausbildung als Verkehrspsychologen im Rahmen einer verkehrspsychologischen Untersuchungsstelle zugelassen zu werden. Die Expertenkommission entscheidet über Art und Umfang der erforderlichen Ausbildung.
+(3) Personen, die gemäß § 65 KFG 1967 vor dem 1. November 1997 eine Lenkerberechtigung für die Gruppe C oder C und E erteilt bekommen haben und bei denen
+- 1. bei Erteilung der Lenkerberechtigung bereits eine tatsächliche oder funktionelle Einäugigkeit bestand, oder
+- 2. die tatsächliche oder funktionelle Einäugigkeit vor dem 1. November 1997 eingetreten ist,
+darf entgegen den Bestimmungen des § 8 Abs. 5 die Lenkberechtigung für die Klasse C oder C+E oder die Unterklasse C1 oder C1+E verlängert werden, wenn beim sehenden Auge keine weiteren Beeinträchtigungen entstanden sind und sie nachweislich in den letzten zwei Jahren vor der Wiederholungsuntersuchung Kraftfahrzeuge der Klasse C oder der Unterklasse C1 gelenkt haben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40026977","since":"2002-01-12","amended_by":"BGBl. II Nr. 16/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40075594","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
 
 **Inkrafttreten**
 § 25. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung treten die §§ 30 bis 35 und § 66 Abs. 1 Z 5 und 6 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
 (3) § 23 in der Fassung BGBl. II Nr. 16/2002 tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzblattes folgenden Tag, in Kraft.
+(4) § 18 Abs. 5 in der Fassung BGBl. II Nr. 64/2006 tritt mit 1. Oktober 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12158028","since":"1997-11-01"} -->
