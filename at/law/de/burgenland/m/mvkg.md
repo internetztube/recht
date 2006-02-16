@@ -24,13 +24,13 @@ language_status: "official"
 (3) Dieses Gesetz ist nicht anzuwenden auf Dienstnehmerinnen und Dienstnehmer, deren Dienstverhältnis gemäß Art. 14 Abs. 2 oder Art. 14a Abs. 3 lit. b B-VG gesetzlich vom Bund zu regeln ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40004950","since":"2005-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40006107","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
 
-2. Abschnitt
-Evaluierung
-Ermittlung, Beurteilung und
-Verhütung von Gefahren, Pflichten des Dienstgebers
-§ 2. (1) Der Dienstgeber hat bei der Beschäftigung von Dienstnehmerinnen über die nach dem Burgenländischen Bedienstetenschutzgesetz 2001 - Bgld. BSchG 2001, LGBl. Nr. 37, vorgesehenen Pflichten hinaus für Arbeitsplätze, an denen Frauen beschäftigt werden, die Gefahren für die Sicherheit und Gesundheit von werdenden und stillenden Müttern und ihre Auswirkungen auf die Schwangerschaft oder das Stillen zu ermitteln und zu beurteilen.
+**2. Abschnitt**
+**Evaluierung**
+**§ 2**
+**Ermittlung, Beurteilung und Verhütung von Gefahren, Pflichten des Dienstgebers**
+(1) Der Dienstgeber hat bei der Beschäftigung von Dienstnehmerinnen über die nach dem Burgenländischen Bedienstetenschutzgesetz 2001 - Bgld. BSchG 2001, LGBl. Nr. 37, vorgesehenen Pflichten hinaus für Arbeitsplätze, an denen Frauen beschäftigt werden, die Gefahren für die Sicherheit und Gesundheit von werdenden und stillenden Müttern und ihre Auswirkungen auf die Schwangerschaft oder das Stillen zu ermitteln und zu beurteilen.
 (2) Bei dieser Ermittlung und Beurteilung sind insbesondere Art, Ausmaß und Dauer der Einwirkung auf und Belastung für werdende bzw. stillende Mütter durch
 - 1. Stöße, Erschütterungen oder Bewegungen;
 - 2. Bewegen schwerer Lasten von Hand, gefahrenträchtig insbesondere für den Rücken- und Lendenwirbelbereich;
@@ -38,8 +38,9 @@ Verhütung von Gefahren, Pflichten des Dienstgebers
 - 4. ionisierende und nichtionisierende Strahlungen;
 - 5. extreme Kälte und Hitze;
 - 6. Bewegungen und Körperhaltungen, geistige und körperliche Ermüdung und sonstige mit der Tätigkeit der Dienstnehmerin verbundene körperliche Belastung;
-- 7. biologische Stoffe im Sinne des § 38 Abs. 4 Z 2 bis 4 Bgld. BSchG 2001 soweit bekannt ist, dass diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden, und
-- 8. gesundheitsgefährdende Arbeitsstoffe
+- 7. biologische Stoffe im Sinne des § 38 Abs. 4 Z 2 bis 4 Bgld. BSchG 2001 soweit bekannt ist, dass diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
+- 8. gesundheitsgefährdende Arbeitsstoffe;
+- 9. Arbeiten in Druckluft (Luft mit einem Überdruck von mehr als 0,1 bar), insbesondere in Druckkammern und beim Tauchen
 zu berücksichtigen.
 (3) Die Ermittlung und Beurteilung der Gefahren ist den sich ändernden Gegebenheiten anzupassen. Eine Überprüfung und erforderlichenfalls eine Anpassung hat insbesondere zu erfolgen:
 - 1. bei Einführung neuer Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren,
@@ -72,10 +73,11 @@ zu berücksichtigen.
 (6) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Pass-Verordnung, BGBl. II Nr. 470/2001, die außerhalb der Dienstzeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40004953","since":"2005-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40006108","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
 
-Verbotene Arbeiten für werdende Mütter
-§ 5. (1) Werdende Mütter dürfen keinesfalls mit schweren körperlichen Arbeiten oder mit Arbeiten oder in Arbeitsverfahren beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder - geräte für ihren Organismus oder für das werdende Kind schädlich sind.
+**§ 5**
+**Verbotene Arbeiten für werdende Mütter**
+(1) Werdende Mütter dürfen keinesfalls mit schweren körperlichen Arbeiten oder mit Arbeiten oder in Arbeitsverfahren beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder - geräte für ihren Organismus oder für das werdende Kind schädlich sind.
 (2) Als Arbeiten im Sinne des Abs. 1 sind insbesondere anzusehen:
 - 1. Arbeiten, bei denen regelmäßig Lasten von mehr als 5 kg Gewicht oder gelegentlich Lasten von mehr als 10 kg Gewicht ohne mechanische Hilfsmittel von Hand gehoben oder regelmäßig Lasten von mehr als 8 kg Gewicht oder gelegentlich Lasten von mehr als 15 kg Gewicht ohne mechanische Hilfsmittel von Hand bewegt oder befördert werden; wenn größere Lasten mit mechanischen Hilfsmitteln gehoben, bewegt oder befördert werden, darf die körperliche Beanspruchung nicht größer sein als bei vorstehend angeführten Arbeiten;
 - 2. Arbeiten, die von werdenden Müttern überwiegend im Stehen verrichtet werden müssen, sowie Arbeiten, die diesen in ihrer statischen Belastung gleichkommen, es sei denn, dass Sitzgelegenheiten zum kurzen Ausruhen benützt werden können; nach Ablauf der 20. Schwangerschaftswoche alle derartigen Arbeiten, sofern sie länger als vier Stunden verrichtet werden, auch dann, wenn Sitzgelegenheiten zum kurzen Ausruhen benützt werden können;
@@ -85,10 +87,10 @@ Verbotene Arbeiten für werdende Mütter
 - 6. die Bedienung von Geräten und Maschinen mit Fußantrieb, sofern damit eine hohe Fußbeanspruchung verbunden ist;
 - 7. die Beschäftigung auf Beförderungsmitteln;
 - 8. das Schälen von Holz mit Handmessern;
-- 9. Akkordarbeiten, akkordähnliche Arbeiten, Fließarbeiten mit vorgeschriebenem Arbeitstempo, leistungsbezogene Prämienarbeiten und sonstige Arbeiten, bei denen durch gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf
-Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte der werdenden Mutter übersteigt. Nach Ablauf der 20. Schwangerschaftswoche sind Akkordarbeiten, akkordähnliche Arbeiten, leistungsbezogene Prämienarbeiten sowie Fließarbeiten mit vorgeschriebenem Arbeitstempo jedenfalls untersagt; Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, sind im Einzelfall von der Landesregierung auf Antrag der Dienstnehmerin oder der Bedienstetenschutzkommission oder von Amts wegen zu untersagen, wenn diese Arbeiten für den Organismus der werdenden Mutter oder für das werdende Kind schädlich sind;
+- 9. Akkordarbeiten, akkordähnliche Arbeiten, Fließarbeiten mit vorgeschriebenem Arbeitstempo, leistungsbezogene Prämienarbeiten und sonstige Arbeiten, bei denen durch gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte der werdenden Mutter übersteigt. Nach Ablauf der 20. Schwangerschaftswoche sind Akkordarbeiten, akkordähnliche Arbeiten, leistungsbezogene Prämienarbeiten sowie Fließarbeiten mit vorgeschriebenem Arbeitstempo jedenfalls untersagt; Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, sind im Einzelfall von der Landesregierung auf Antrag der Dienstnehmerin oder der Bedienstetenschutzkommission oder von Amts wegen zu untersagen, wenn diese Arbeiten für den Organismus der werdenden Mutter oder für das werdende Kind schädlich sind;
 - 10. Arbeiten, die von werdenden Müttern ständig im Sitzen verrichtet werden müssen, es sei denn, dass ihnen Gelegenheit zu kurzen Unterbrechungen ihrer Arbeit gegeben wird;
-- 11. Arbeiten mit biologischen Stoffen im Sinne des § 38 Abs. 4 Z 2 bis 4 Bgld. BSchG 2001, soweit bekannt ist, dass diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden.
+- 11. Arbeiten mit biologischen Stoffen im Sinne des § 38 Abs. 4 Z 2 bis 4 Bgld. BSchG 2001, soweit bekannt ist, dass diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
+- 12. Arbeiten in Druckluft (Luft mit einem Überdruck von mehr als 0,1 bar), insbesondere in Druckkammern und beim Tauchen.
 (3) Werdende Mütter dürfen nicht mit Arbeiten beschäftigt werden, bei denen sie mit Rücksicht auf ihre Schwangerschaft besonderen Unfallsgefahren ausgesetzt sind.
 (4) Im Zweifelsfall hat die Landesregierung auf Antrag der Dienstnehmerin oder der Bedienstetenschutzkommission oder von Amts wegen zu entscheiden, ob eine Arbeit unter ein Verbot gemäß den Abs. 1 bis 3 fällt.
 (5) Werdende Mütter dürfen mit Arbeiten,
@@ -99,21 +101,23 @@ nicht beschäftigt werden, wenn auf Antrag der Dienstnehmerin oder der Bedienste
 (6) Werdende Mütter, die selbst nicht rauchen, dürfen, soweit es die Art des Dienstes gestattet, nicht an Arbeitsplätzen beschäftigt werden, bei denen sie der Einwirkung von Tabakrauch ausgesetzt werden. Wenn eine räumliche Trennung nicht möglich ist, hat der Dienstgeber durch geeignete Maßnahmen dafür Sorge zu tragen, dass andere Dienstnehmer, die im selben Raum wie die werdende Mutter beschäftigt sind, diese nicht der Einwirkung von Tabakrauch aussetzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40004954","since":"2005-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40006109","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
 
-Verbotene Arbeiten für stillende Mütter
-§ 6. (1) Stillende Mütter haben bei Wiederantritt des Dienstes dem Dienstgeber mitzuteilen, dass sie stillen, und auf Verlangen des Dienstgebers eine Bestätigung eines Arztes oder einer Mutterberatungsstelle vorzulegen.
-(2) Stillende Mütter dürfen keinesfalls mit Arbeiten oder Arbeitsverfahren gemäß § 5 Abs. 2 Z 1, 3, 4 und 9 beschäftigt werden.
+**§ 6**
+**Verbotene Arbeiten für stillende Mütter**
+(1) Stillende Mütter haben bei Wiederantritt des Dienstes dem Dienstgeber mitzuteilen, dass sie stillen, und auf Verlangen des Dienstgebers eine Bestätigung eines Arztes oder einer Mutterberatungsstelle vorzulegen.
+(2) Stillende Mütter dürfen keinesfalls mit Arbeiten oder Arbeitsverfahren gemäß § 5 Abs. 2 Z 1, 3, 4, 9 und 12 beschäftigt werden.
 (3) Im Zweifelsfall hat die Landesregierung auf Antrag der Dienstnehmerin, der Bedienstetenschutzkommission oder von Amts wegen zu entscheiden, ob eine Arbeit unter ein Verbot gemäß Abs. 2 fällt.
 (4) Die Dienstnehmerin hat dem Dienstgeber mitzuteilen, wenn sie nicht mehr stillt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40004955","since":"2005-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40006110","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
 
-Beschäftigungsverbote nach der Entbindung
-§ 7. (1) Dienstnehmerinnen dürfen bis zum Ablauf von acht Wochen nach ihrer Entbindung nicht beschäftigt werden. Bei Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen beträgt diese Frist mindestens zwölf Wochen. Ist eine Verkürzung der Acht-Wochen-Frist (§ 4 Abs. 1) vor der Entbindung eingetreten, so verlängert sich die Schutzfrist nach der Entbindung im Ausmaß dieser Verkürzung, höchstens jedoch auf 16 Wochen.
+**§ 7**
+**Beschäftigungsverbote nach der Entbindung**
+(1) Dienstnehmerinnen dürfen bis zum Ablauf von acht Wochen nach ihrer Entbindung nicht beschäftigt werden. Bei Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen beträgt diese Frist mindestens zwölf Wochen. Ist eine Verkürzung der Acht-Wochen-Frist (§ 4 Abs. 1) vor der Entbindung eingetreten, so verlängert sich die Schutzfrist nach der Entbindung im Ausmaß dieser Verkürzung, höchstens jedoch auf 16 Wochen.
 (2) Dienstnehmerinnen dürfen nach ihrer Entbindung über die in Abs. 1 festgelegten Fristen hinaus zu Arbeiten nicht zugelassen werden, solange sie arbeitsunfähig sind. Die Dienstnehmerinnen sind verpflichtet, ihre Arbeitsunfähigkeit ohne Verzug dem Dienstgeber anzuzeigen und auf Verlangen des Dienstgebers eine ärztliche Bestätigung über die voraussichtliche Dauer der Arbeitsunfähigkeit vorzulegen. Kommt eine Dienstnehmerin diesen Verpflichtungen nicht nach, so verliert sie für die Dauer der Säumnis den Anspruch auf das Entgelt.
-(3) Dienstnehmerinnen dürfen bis zum Ablauf von zwölf Wochen nach ihrer Entbindung nicht mit den im § 4 Abs. 2 Z 1, 2, 3, 4, 8 und 9 genannten Arbeiten beschäftigt werden.
+(3) Dienstnehmerinnen dürfen bis zum Ablauf von zwölf Wochen nach ihrer Entbindung nicht mit den im § 5 Abs. 2 Z 1, 2, 3, 4, 8, 9 und 12 genannten Arbeiten beschäftigt werden.
 (4) Ist eine Dienstnehmerin in den ersten Monaten nach ihrer Entbindung nach dem Zeugnis eines Amtsarztes nicht voll leistungsfähig, so hat die Landesregierung über die Bestimmungen der Abs. 1 bis 3 hinaus Maßnahmen zu treffen, die zum Schutz der Gesundheit der Dienstnehmerin notwendig sind.
 
 ## § 8
@@ -228,12 +232,13 @@ Im gerichtlichen Verfahren nach den §§ 16, 21 und 28 sowie im Verwaltungsverfa
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartige Zeiten fallen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40004967","since":"2005-01-01"} -->
+<!-- {"label":"§ 19","id":"LBG40006111","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
 
-5. Abschnitt
-Karenz für Dienstnehmerinnen
-Anspruch auf Karenz
+**5. Abschnitt**
+**Karenz für Dienstnehmerinnen**
+**Anspruch auf Karenz**
 § 19. (1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 7 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 7 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
+(1a) Eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
 (2) Die Karenz muss mindestens drei Monate betragen.
 (3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 7 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate vor dem Ende dieser Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (4) Wird Karenz nach Abs. 1 und 3 in Anspruch genommen, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 13 und 16 bis zum Ablauf von vier Wochen nach Beendigung der Karenz.
@@ -433,15 +438,14 @@ liegen.
 (3) An die Stelle der Begriffe „Dienstnehmer“, „Vater“, „Adoptivvater“ und „Pflegevater“ treten die Begriffe „Dienstnehmerin/Dienstnehmerinnen“, „Mutter“, „Adoptivmutter“ und „Pflegemutter“ im jeweils richtigen grammatikalischen Zusammenhang.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40004984","since":"2005-01-01"} -->
+<!-- {"label":"§ 36","id":"LBG40006112","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
 
-Sonderbestimmungen
-§ 36. (1) § 19 ist mit folgenden Maßgaben anzuwenden:
-- 1. Dem Dienstnehmer ist auf sein Verlangen Karenz zu gewähren, wenn
-  - a) die Mutter nicht gleichzeitig Karenz in Anspruch nimmt, ausgenommen im Fall des § 20 Abs. 2, oder
-  - b) die Mutter keinen Anspruch auf Karenz hat.
-- 2. Im Fall des Abs. 1 Z 1 beginnt die Karenz mit Ablauf eines Beschäftigungsverbotes der Mutter nach der Geburt eines Kindes (§ 7 Abs. 1 oder gleichartige österreichische Rechtsvorschriften, gleichartige Vorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
-- 3. Im Fall des Abs. 1 Z 2 beginnt die Karenz mit Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Acht-Wochen-Frist vor der Entbindung, so beginnt die Karenz frühestens mit dem in den §§ 102a Abs. 1 vierter Satz GSVG und 98 Abs. 1 vierter Satz BSVG genannten Zeitpunkt.
+**§ 36**
+**Sonderbestimmungen**
+(1) § 19 ist mit folgenden Maßgaben anzuwenden:
+- 1. Dem Dienstnehmer ist auf sein Verlangen Karenz bis zum Ablauf des zweiten Lebensjahres seines Kindes, sofern im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt; eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
+- 2. Hat die Mutter einen Anspruch auf Karenz, beginnt die Karenz des Dienstnehmers frühestens mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 7 Abs. 1, gleichartige österreichische Rechtsvorschriften oder gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
+- 3. Hat die Mutter keinen Anspruch auf Karenz, beginnt die Karenz des Dienstnehmers frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt die Karenz frühestens mit dem in den §§ 102a Abs. 1 Satz 4 GSVG und 98 Abs. 1 Satz 4 BSVG genannten Zeitpunkt.
 - 4. Der Dienstnehmer hat seinem Dienstgeber spätestens acht Wochen nach der Geburt Beginn und Dauer der Karenz bekannt zu geben.
 (2) § 20 ist mit der Maßgabe anzuwenden, dass ein Karenzteil zu dem im Abs. 1 Z 2 oder 3 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz der Mutter beginnt.
 (3) § 27 Abs. 6 gilt mit der Maßgabe, dass
@@ -523,8 +527,16 @@ Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gem
 - 7. Zivilprozessordnung (ZPO), BGBl. Nr.113/1895, zuletzt geändert durch das Bundesgesetz, BGBl.I Nr.114/2003.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40004992","since":"2005-01-01"} -->
+<!-- {"label":"§ 44","id":"LBG40006113","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
 
-In-Kraft-Treten, Außer-Kraft-Treten
-§ 44. (1) Dieses Gesetz tritt mit 1. Jänner 2005 in Kraft.
+**§ 44**
+**Richtlinienumsetzung**
+Durch dieses Gesetz wird die Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Elternurlaub, ABl. Nr. L 145 vom 19.06.1996 S. 4, umgesetzt.
+
+## § 45
+<!-- {"label":"§ 45","id":"LBG40006114","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
+
+**§ 45**
+**In-Kraft-Treten, Außer-Kraft-Treten**
+(1) Dieses Gesetz tritt mit 1. Jänner 2005 in Kraft.
 (2) Mit dem In-Kraft-Treten dieses Gesetzes treten das Landesbeamtengesetz 1985, LGBl. Nr. 48, und § 2 Abs. 1 Z 4 und 5 des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, außer Kraft.
