@@ -13,20 +13,19 @@ language_status: "official"
 # Güterbeförderungsgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12090306","since":"1998-01-10","amended_by":"BGBl. I Nr. 17/1998"} -->
+<!-- {"label":"§ 1","id":"NOR40073430","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2005"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
 Geltungsbereich
-§ 1. (1) Dieses Bundesgesetz gilt für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs durch Beförderungsunternehmen und für den Werkverkehr mit solchen Kraftfahrzeugen; es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 gemäß ihrem § 2 Abs. 1 Z 2 nicht anzuwenden ist.
-(2) Als Güter gemäß Abs. 1 gelten körperliche, bewegliche Sachen, auch dann, wenn sie keinen Verkehrswert haben.
-(3) Soweit dieses Bundesgesetz nicht besondere Bestimmungen trifft, gilt für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen die Gewerbeordnung 1994 mit der Maßgabe, daß das Güterbeförderungsgewerbe als bewilligungspflichtiges gebundenes Gewerbe gilt und daß jeweils die konzessionserteilende Behörde zuständig ist für Konzessionsentziehungsverfahren sowie die Genehmigung und den Widerruf
-- 1. der Bestellung eines Geschäftsführers,
-- 2. der Übertragung der Ausübung eines Gewerbes an einen Pächter und
-- 3. der Bestellung eines Filialgeschäftsführers für die Ausübung des Gewerbes in einer weiteren Betriebsstätte.
+§ 1. (1) Dieses Bundesgesetz gilt für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg übersteigt, durch Beförderungsunternehmen und für den Werkverkehr mit solchen Kraftfahrzeugen. Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 gemäß ihrem § 2 Abs. 1 Z 2 nicht anzuwenden ist.
+(2) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 6 Abs. 1 bis 4, § 7 Abs. 2, § 10, § 11 und die Bestimmungen der Abschnitte VI bis VIII auch für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
+(3) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 7 Abs. 2, § 10, § 11 und die Bestimmungen der Abschnitte VI bis VIII auch für den Werkverkehr mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
+(4) Als Güter gemäß Abs. 1 gelten körperliche, bewegliche Sachen, auch dann, wenn sie keinen Verkehrswert haben.
+(5) Soweit dieses Bundesgesetz nicht besondere Bestimmungen trifft, gilt für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen die Gewerbeordnung 1994 mit der Maßgabe, dass das Güterbeförderungsgewerbe als reglementiertes Gewerbe gilt, auf das § 95 Abs. 2 der GewO 1994 anzuwenden ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40022560","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40073431","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 ABSCHNITT II
 Besondere Bestimmungen über die Konzession
@@ -38,7 +37,7 @@ Konzessionspflicht und Arten der Konzessionen
 (3) Eine Konzession für den grenzüberschreitenden Güterverkehr berechtigt auch zur Ausübung des innerstaatlichen Güterverkehrs. Eine Konzession für den innerstaatlichen Güterverkehr berechtigt zu jeder Beförderung von Gütern mit Kraftfahrzeugen, bei der Ausgangsort und Ziel der Fahrt im Inland liegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40022561","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40073432","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 Umfang der Konzession
 § 3. (1) Die Konzession ist für eine bestimmte Anzahl von Kraftfahrzeugen zu erteilen. Die Behörde (§ 20) stellt dem Konzessionsinhaber so viele beglaubigte Abschriften der Konzessionsurkunde aus, als Kraftfahrzeuge vom Konzessionsumfang umfasst sind.
@@ -46,7 +45,7 @@ Umfang der Konzession
 (3) Mietfahrzeuge sind Kraftfahrzeuge, die einem Konzessionsinhaber im Rahmen eines Vertrages gegen Entgelt für einen bestimmten Zeitraum ohne Beistellung eines Fahrers zur Verfügung gestellt werden. Mietfahrzeuge dürfen im gewerblichen Güterverkehr nur dann verwendet werden, wenn deren Nutzung innerhalb der vom Konzessionsumfang festgelegten Anzahl der Kraftfahrzeuge liegt. Den Mietfahrzeugen sind Kraftfahrzeuge gleichgestellt, bei denen der Konzessionsinhaber nicht Zulassungsbesitzer ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40022562","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40073433","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 **Ausnahmen von der Konzessionspflicht**
 § 4. (1) Eine Konzession nach § 2 oder die Anmeldung eines besonderen Gewerbes ist nicht erforderlich:
@@ -60,7 +59,7 @@ Umfang der Konzession
 (2) Eine Konzession nach § 2 ist nicht erforderlich für die Güterbeförderung mit Kraftfahrzeugen oder Kraftfahrzeugen mit Anhängern, wenn die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40022563","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40073434","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 Voraussetzungen für die Erteilung der Konzession
 § 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines bewilligungspflichtigen gebundenen Gewerbes
@@ -106,7 +105,7 @@ festzulegen.
 (11) (Anm.: aufgehoben durch BGBl. I Nr. 17/1998)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40022564","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40073436","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 Bestimmungen über die Gewerbeausübung
 § 6. (1) Die zur gewerbsmäßigen Beförderung von Gütern verwendeten Kraftfahrzeuge müssen im Zulassungsschein bzw. in der Zulassungsbescheinigung die Verwendungsbestimmung "zur Verwendung für die gewerbsmäßige Beförderung bestimmt" eingetragen haben. Die gewerbsmäßige Beförderung von Gütern ist auch mit Kraftfahrzeugen gemäß § 3 Abs. 3 und solchen gemäß § 11 Abs. 1 Z 1 zulässig.
@@ -118,7 +117,7 @@ Bestimmungen über die Gewerbeausübung
 (5) Für die Dauer einer vorübergehend erhöhten Nachfrage nach Transportleistungen, wie insbesondere aus Anlass der Durchführung von Großbauvorhaben, bei Großveranstaltungen oder zu Erntezeiten, kann der Landeshauptmann auf Antrag des Inhabers einer Konzession nach § 2 Abs. 2 Z 1 die Ausübung des innerstaatlichen Güterverkehrs mit einer bestimmten Anzahl von Kraftfahrzeugen bewilligen. Die Bewilligung hat den besonderen Anlass, die Gültigkeitsdauer sowie die Anzahl der Kraftfahrzeuge anzuführen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40022565","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40073438","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 Verkehr über die Grenze
 § 7. (1) Die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen von Orten, die außerhalb des Bundesgebietes liegen, in das Bundesgebiet oder durch das Bundesgebiet hindurch, oder von innerhalb des Bundesgebietes liegenden Orten in das Ausland ist außer Inhabern von Konzessionen nach § 2 auch Unternehmern gestattet, die nach den im Staat des Standortes ihres Unternehmens geltenden Vorschriften zur Beförderung von Gütern mit Kraftfahrzeugen befugt sind und Inhaber einer der folgenden Berechtigungen sind:
@@ -139,7 +138,7 @@ Wird eine verbotene Kabotage durchgeführt, sind § 9 Abs. 5 und 6 anzuwenden. Z
 (4) Der Bundesminister für Verkehr, Innovation und Technologie kann anordnen, dass die gewerbsmäßige Beförderung von Gütern nach, durch oder aus Österreich durch ausländische Unternehmer ohne die in Abs. 1 vorgeschriebenen Berechtigungen gestattet ist, wenn und insoweit der betreffende ausländische Staat in dieser Hinsicht Gegenseitigkeit einräumt oder wenn wirtschaftliche Interessen Österreichs dies rechtfertigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40022566","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40073439","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 Erlangung der Berechtigungen
 § 8. (1) Die Bewilligung nach § 7 Abs. 1 Z 3 wird für einzelne Güterbeförderungen oder auf Zeit erteilt. Die Bewilligung ist nur zu erteilen, wenn daran ein erhebliches öffentliches Interesse besteht. Der Antragsteller hat glaubhaft zu machen, dass die Fahrt weder durch organisatorische Maßnahmen noch durch die Wahl eines anderen Verkehrsmittels vermieden werden kann. Die Bewilligung ist zu versagen, wenn (insbesondere auch im Hinblick auf die im Bundesgebiet bereits bestehenden Verkehrseinrichtungen) ein Bedürfnis für die beantragte Güterbeförderung nicht besteht. Dabei sind die verkehrsmäßigen und volkswirtschaftlichen Interessen Österreichs, der Schutz der Bevölkerung und der Umwelt sowie die Möglichkeit der Durchführung der Güterbeförderung im Wege anderer Verkehrseinrichtungen zu berücksichtigen.
@@ -150,7 +149,7 @@ Erlangung der Berechtigungen
 (6) Bei der erstmaligen Vergabe und dem Entzug von Kontingenterlaubnissen sind die gesetzlichen beruflichen Vertretungen zu hören.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40026658","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40073440","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 § 9. (1) Der Unternehmer hat dafür zu sorgen, dass die Nachweise über die in § 7 Abs. 1 angeführten Berechtigungen bei jeder Güterbeförderung über die Grenze während der gesamten Fahrt vollständig ausgefüllt und erforderlichenfalls entwertet mitgeführt werden.
 (2) Der Lenker hat die Nachweise über die in § 7 Abs. 1 angeführten Berechtigungen bei jeder Güterbeförderung über die Grenze während der gesamten Fahrt vollständig ausgefüllt und erforderlichenfalls entwertet im Kraftfahrzeug mitzuführen und den Aufsichtsorganen (§ 21) auf Verlangen auszuhändigen.
@@ -178,7 +177,7 @@ Erlangung der Berechtigungen
 (3) Als Werkverkehr gilt ferner unter der Voraussetzung des Abs. 1 Z 3 das Abschleppen der im Unternehmen verwendeten Fahrzeuge sowie die Beförderung von Gütern in besonders eingerichteten Vorführungswagen zum ausschließlichen Zweck der Werbung oder Belehrung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40022568","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40073441","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 § 11. (1) Werkverkehr im Sinne des § 10 darf nur mit
 - 1. Kraftfahrzeugen, bei denen im Zulassungsschein bzw. in der Zulassungsbescheinigung die Verwendungsbestimmung "zur Verwendung für den Werkverkehr bestimmt" eingetragen ist, oder
@@ -187,7 +186,7 @@ durchgeführt werden.
 (2) Die Bestimmung des Abs. 1 gilt nicht für Kraftfahrzeuge oder Kraftfahrzeuge mit Anhängern, wenn das höchste zulässige Gesamtgewicht insgesamt 3 500 kg nicht übersteigt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12084977","since":"1995-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40073442","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 ABSCHNITT IV
 Tarife und Statistik
@@ -227,7 +226,7 @@ durch Verordnung verbindliche Tarife, die die durchschnittlichen Gesamtkosten un
 § 16. Die Güterbeförderungsunternehmer haben dem Fachverband für das Güterbeförderungsgewerbe alle Auskünfte zu erteilen, die zur Überprüfung der Einhaltung der Tarife notwendig sind, und ihm nach vorangehender Ankündigung Einsicht in alle erforderlichen Aufzeichnungen des Unternehmens zu gewähren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12090315","since":"1998-01-10","amended_by":"BGBl. I Nr. 17/1998"} -->
+<!-- {"label":"§ 17","id":"NOR40073444","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 § 17. (1) Die Güterbeförderungsunternehmer haben bei Güterbeförderungen ab 50 km Entfernung oder über die Grenze für jede Sendung, mindestens jedoch für das auf ein Kraftfahrzeug (einen Kraftwagenzug) verladene Gut, jeweils einen Frachtbrief mitzuführen.
 (2) Der Frachtbrief ist in fünffacher Ausfertigung auszustellen. Je eine Ausfertigung erhalten
@@ -270,7 +269,7 @@ durch Verordnung verbindliche Tarife, die die durchschnittlichen Gesamtkosten un
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 17/1998)
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40022571","since":"2001-08-11"} -->
+<!-- {"label":"§ 18","id":"NOR40147545","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 § 18. (1) Die Vordrucke für die Frachtbriefe müssen für jedes Unternehmen fortlaufend nummeriert sein.
 (2) Die Güterbeförderungsunternehmer haben die Frachtbriefe nach fortlaufenden Nummern geordnet sorgfältig aufzubewahren; für die Dauer der Aufbewahrung ist § 132 Bundesabgabenordnung maßgebend. Die Verwendung der Frachtbriefe muß jederzeit lückenlos nachgewiesen werden können.
@@ -288,7 +287,7 @@ Ausbildung der Lenker
 (5) § 14 GGBG, BGBl. I Nr. 145/1998, über die Ausbildung der Lenker von Beförderungseinheiten, bleibt unberührt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40022573","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40073445","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 ABSCHNITT VI
 Behörden
@@ -302,7 +301,7 @@ Behörden
 (8) Zuständige Behörde nach § 22 ist jene Behörde, die das zugrundeliegende Verfahren in erster Instanz geführt hat.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40022574","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40073446","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 § 21. An der Vollziehung dieses Bundesgesetzes, von unmittelbar anwendbaren Vorschriften der Europäischen Union über den Güterverkehr auf der Straße sowie von Abkommen mit Staatengemeinschaften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen durch die Bezirksverwaltungsbehörde, den Landeshauptmann sowie den Bundesminister für Verkehr, Innovation und Technologie haben die Aufsichtsorgane mitzuwirken; es sind dies
 - 1. die Organe der Straßenaufsicht (§ 97 StVO), ausgenommen die Organe des öffentlichen Sicherheitsdienstes der Bundespolizeidirektionen, sowie
@@ -324,7 +323,7 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 (3) Weitergehende gegenseitige Amts- und Rechtshilfeabkommen werden dadurch nicht berührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40026659","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40073447","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 ABSCHNITT VII
 Strafbestimmungen
@@ -351,7 +350,7 @@ Strafbestimmungen
 § 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 bis 10 ein Betrag von 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12084990","since":"1995-09-01"} -->
+<!-- {"label":"§ 25","id":"NOR40073448","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 ABSCHNITT VIII
 Schluß- und Übergangsbestimmungen
@@ -359,7 +358,7 @@ Verweisungen
 § 25. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40022579","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40073449","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
 
 Übergangsbestimmungen
 § 26. (1) Berechtigungen zur gewerbsmäßigen Beförderung von Gütern im Umfang des § 5 Abs. 1 dieses Bundesgesetzes, in der Fassung BGBl. Nr. 126/1993, die auf Grund der bisher in Geltung gestandenen Vorschriften erlangt oder aufrechterhalten worden sind, gelten nach Maßgabe ihres sachlichen Inhaltes und der folgenden Bestimmungen als entsprechende Berechtigungen im Sinne der Bestimmungen dieses Bundesgesetzes, in der Fassung BGBl. Nr. 126/1993, und der Gewerbeordnung 1994.
