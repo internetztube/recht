@@ -277,6 +277,12 @@ sowie 1. und 2. Schulstufe oder
 (2) Die Zahl der Schüler in einer Vorschulklasse darf 10 nicht unterschreiten und 20 nicht überschreiten.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40074651","since":"2006-02-17"} -->
+
+Sprachförderkurse
+§ 14a. In den Schuljahren 2006/07 und 2007/08 können in der Vorschulstufe sowie in den ersten vier Schulstufen jedenfalls ab einer Schülerzahl von acht Schülern Sprachförderkurse eingerichtet werden. Sprachförderkurse dauern höchstens ein Unterrichtsjahr und können auch schulstufen- oder schulübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12126488","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
@@ -495,36 +501,25 @@ Die Klassenschülerzahl an der Polytechnischen Schule darf 30 nicht übersteigen
   - 2. nur mit Oberstufe: das Oberstufenrealgymnasium.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12125492","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 37","id":"NOR40074653","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **§ 37. Sonderformen der allgemeinbildenden höheren Schulen**
 (1) Sonderformen der allgemeinbildenden höheren Schulen sind:
 - 1. das Aufbaugymnasium und das Aufbaurealgymnasium,
 - 2. das Gymnasium für Berufstätige, das Realgymnasium für Berufstätige und das Wirtschaftskundliche Realgymnasium für Berufstätige,
 - 3. allgemeinbildende höhere Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung,
-- 4. allgemeinbildende höhere Schulen für Körperbehinderte.
+- 4. das Werkschulheim.
 (2) Das Aufbaugymnasium und das Aufbaurealgymnasium umfassen eine vierjährige Oberstufe; eine einjährige Übergangsstufe kann eingerichtet werden. Sie sind vornehmlich für Schüler bestimmt, die nach erfolgreichem Abschluß der acht Schulstufen der Volksschule das Bildungsziel einer allgemeinbildenden höheren Schule erreichen wollen. Bei größeren Altersunterschieden sind gesonderte Klassen zu führen.
 (3) Das Gymnasium für Berufstätige, das Realgymnasium für Berufstätige und das Wirtschaftskundliche Realgymnasium für Berufstätige umfassen neun Semester. Sie haben die Aufgabe, Personen, die die achte Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel einer allgemeinbildenden höheren Schule zu führen.
 (4) Für Militärpersonen, für Beamte und Vertragsbedienstete in Unteroffiziersfunktion sowie für Wehrpflichtige, die den Wehrdienst als Zeitsoldat leisten, kann an der Theresianischen Militärakademie ein Realgymnasium für Berufstätige in einer gegenüber dem Abs. 3 genannten Ausmaß verringerten Dauer geführt werden.
 (5) Unter Berücksichtigung der musischen oder der sportlichen Ausbildung können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden. Der Ausbildungsgang umfaßt dieselbe Anzahl von Schulstufen wie die entsprechenden im § 36 genannten Formen, sofern nicht eine Verlängerung zur Erreichung des angestrebten Bildungszieles erforderlich ist.
-(6) Für körperbehinderte Schüler können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR12118447","since":"1989-09-01"} -->
-
-§ 38. Höhere Internatsschulen.
-(1) Höhere Internatsschulen sind allgemeinbildende höhere Schulen, die mit einem Schülerheim derart organisch verbunden sind, daß die Schüler nach einem einheitlichen Erziehungsplan Unterricht, Erziehung und Betreuung, ferner Unterkunft und Verpflegung erhalten.
-(2) In erziehlicher Hinsicht haben die Höheren Internatsschulen insbesondere die Aufgabe, die Erziehung auf lebenskundlichem Gebiet zu gewähren sowie die musischen Anlagen der Zöglinge, ihre Ausbildung in Fertigkeiten, ihre Leibeserziehung und ihre Beziehungen zur Gemeinschaft zu fördern.
-(3) Höhere Internatsschulen können auch als Werkschulheime geführt werden, wobei der Bildungsgang gegenüber dem im § 35 vorgesehenen Ausmaß bis zu einem Schuljahr verlängert werden kann.
-(4) Die Höheren Internatsschulen können auch als Anstalten für Knaben oder als Anstalten für Mädchen geführt werden.
-(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 327/1988)
+(6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40019373","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 39","id":"NOR40074654","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
-(1) Im Lehrplan (§ 6) der im § 36 genannten Formen der allgemeinbildenden höheren Schulen sind als Pflichtgegenstände vorzusehen:
-- 1. in allen Formen:
+(1) In den Lehrplänen (§ 6) der im § 36 genannten Formen der allgemein bildenden höheren Schulen sind als Pflichtgegenstände vorzusehen:
 Religion, Deutsch, eine lebende Fremdsprache, Geschichte und Sozialkunde (bis einschließlich 6. Klasse), Geschichte und Politische Bildung (in der 7. und 8. Klasse), Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Physik, Chemie, Psychologie und Philosophie (in der Oberstufe), Informatik (in der Oberstufe), Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken (in der 1. und 2. Klasse), Leibesübungen;
 - 2. in den folgenden Formen überdies:
   - a) im Gymnasium:
@@ -542,14 +537,14 @@ alternativ Latein oder eine zweite lebende Fremdsprache (5. bis 8. Klasse) sowie
 (2) Eine unterschiedliche Gestaltung der Lehrpläne der Unterstufe der allgemeinbildenden höheren Schulen und der Hauptschule darf den Übertritt von Hauptschülern in die allgemeinbildende höhere Schule (§ 40 Abs. 2 und 3) nicht erschweren; § 16 Abs. 2 zweiter Satz ist anzuwenden.
 (3) In der Unterstufe findet für Schüler mit sonderpädagogischem Förderbedarf der Lehrplan der allgemeinbildenden höheren Schule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. In der Unter- und Oberstufe hat die Schulbehörde erster Instanz für körperbehinderte und sinnesbehinderte Schüler, die nach Erfüllung der Aufnahmsvoraussetzungen im Sinne des § 40 in die allgemeinbildende höhere Schule aufgenommen werden, unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der allgemeinbildenden höheren Schule (§ 34 Abs. 1) Abweichungen vom Lehrplan festzulegen.
 (4) Die Lehrpläne der Sonderformen (§ 37) haben sich unter Bedachtnahme auf die besonderen Aufgaben dieser Schulen im wesentlichen nach den Lehrplänen der entsprechenden im § 36 genannten Formen zu richten, wobei das Angebot von Wahlpflichtgegenständen (Abs. 1 Z 3) entfallen kann; bei Entfall von Wahlpflichtgegenständen können entsprechende Freigegenstände geführt werden.
-(5) Die Lehrpläne der Höheren Internatsschulen (§ 38) haben sich nach dem Lehrplan einer der in den §§ 36 und 37 genannten Formen zu richten, wobei zur Erfüllung der Aufgaben der Höheren Internatsschulen im Sinne des § 38 Abs. 2 zusätzliche Pflichtgegenstände sowie Freigegenstände und unverbindliche Übungen vorgesehen werden können. Ferner ist bei Werkschulheimen (§ 38 Abs. 3) in einem ergänzenden Lehrplan die schulmäßige Ausbildung in einem Handwerk vorzusehen; dabei sind die Vorschriften über den Lehrplan der entsprechenden berufsbildenden mittleren Schulen (Teil B Abschnitt II) sinngemäß anzuwenden.
+(5) Der Lehrplan des Werkschulheims hat sich nach dem Lehrplan einer der in den § 36 genannten Formen zu richten, wobei zur Erfüllung der Aufgaben des Werkschulheims im Sinne des § 37 Abs. 6 in einem ergänzenden Lehrplan die schulmäßige Ausbildung in einem Handwerk vorzusehen ist; dabei sind die Vorschriften über den Lehrplan der entsprechenden berufsbildenden mittleren Schulen (Teil B Abschnitt II) sinngemäß anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40019374","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 40","id":"NOR40074656","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **Aufnahmsvoraussetzungen**
 § 40. (1) Die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule setzt voraus, daß die vierte Stufe der Volksschule erfolgreich abgeschlossen wurde und die Beurteilung in Deutsch, Lesen sowie Mathematik für die vierte Schulstufe mit „Sehr gut“ oder „Gut“ erfolgte; die Beurteilung mit „Befriedigend“ in diesen Pflichtgegenständen steht der Aufnahme nicht entgegen, sofern die Schulkonferenz der Volksschule feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemeinbildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule für die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule voraus.
-(2) Schüler der Hauptschule, deren Jahreszeugnis für die 1., 2. oder 3. Klasse den Vermerk enthält, daß sie im nächsten Unterrichtsjahr in den leistungsdifferenzierten Pflichtgegenständen die höchste Leistungsgruppe zu besuchen haben, und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, zu Beginn des folgenden Schuljahres in die 2., 3. bzw. 4. Klasse einer allgemeinbildenden höheren Schule überzutreten. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes, BGBl. Nr 139/1974). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf in die 2., 3. oder 4. Klasse einer allgemeinbildenden höheren Schule den Besuch der vorhergehenden Stufe der Haupt- oder Sonderschule voraus.
+(2) Schüler der Hauptschule, deren Jahreszeugnis für die 1., 2. oder 3. Klasse den Vermerk enthält, daß sie im nächsten Unterrichtsjahr in den leistungsdifferenzierten Pflichtgegenständen die höchste Leistungsgruppe zu besuchen haben, und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, zu Beginn des folgenden Schuljahres in die 2., 3. bzw. 4. Klasse einer allgemeinbildenden höheren Schule überzutreten. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf in die 2., 3. oder 4. Klasse einer allgemeinbildenden höheren Schule den Besuch der vorhergehenden Stufe der Haupt- oder Sonderschule voraus.
 (3) Schüler der 4. Klasse der Hauptschule und Schüler der Polytechnischen Schule auf der 9. Schulstufe, deren Jahreszeugnis in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut“ und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, am Beginn des folgenden Schuljahres in die 5. Klasse einer allgemein bildenden höheren Schule überzutreten; die Beurteilung eines leistungsdifferenzierten Pflichtgegenstandes in der mittleren Leistungsgruppe mit „Befriedigend“ steht der Aufnahme nicht entgegen, sofern die Klassenkonferenz feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Oberstufe der allgemein bildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzungen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird.
 (4) Schüler der Volksschuloberstufe haben vor Aufnahme in die allgemeinbildende höhere Schule eine Aufnahmsprüfung abzulegen.
 (5) Die Aufnahme in die Übergangsstufe eines Oberstufenrealgymnasiums setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Bei erfolgreichem Abschluß der Übergangsstufe entfällt die Ablegung einer Aufnahmsprüfung in die 5. Klasse des Oberstufenrealgymnasiums.
@@ -581,9 +576,9 @@ alternativ Latein oder eine zweite lebende Fremdsprache (5. bis 8. Klasse) sowie
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12118454","since":"1993-09-01","amended_by":"BGBl. Nr. 327/1988"} -->
+<!-- {"label":"§ 45","id":"NOR40074657","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
-§ 45. Allgemeinbildende höhere Bundesschulen.
+**§ 45. Allgemeinbildende höhere Bundesschulen.**
 (1) Die öffentlichen allgemeinbildenden höheren Schulen sind als „Allgemeinbildende höhere Bundesschulen“ zu bezeichnen.
 (2) Die einzelnen Formen und Sonderformen der allgemeinbildenden höheren Bundesschulen haben folgende Bezeichnungen zu führen:
 Bundesgymnasium,
@@ -591,8 +586,10 @@ Bundesrealgymnasium,
 Wirtschaftskundliches Bundesrealgymnasium,
 Bundes-Oberstufenrealgymnasium,
 Bundes-Aufbaugymnasium und Bundes-Aufbaurealgymnasium,
-Bundesgymnasium für Berufstätige, Bundesrealgymnasium für Berufstätige und Wirtschaftskundliches Bundesrealgymnasium für Berufstätige.
-(3) Die öffentlichen Höheren Internatsschulen führen die Bezeichnung „Höhere Internatsschulen des Bundes (Bundeserziehungsanstalten)“. Werden sie als Werkschulheim geführt, so führen sie die Bezeichnung „Bundeswerkschulheim“. Bei Bundeswerkschulheimen kann überdies die handwerkliche Fachrichtung angeführt werden, die an der Schule unterrichtet wird.
+Bundesgymnasium für Berufstätige,
+Bundesrealgymnasium für Berufstätige und Wirtschaftskundliches Bundesrealgymnasium für Berufstätige,
+Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/2006)
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 327/1988)
 
 ## § 46
@@ -1414,7 +1411,7 @@ Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen w
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Übungsschulen, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40067220","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 131","id":"NOR40074659","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1494,44 +1491,11 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 3. § 6 Abs. 1, 3 und 4, § 8b Abs. 1 und 2 samt Überschrift, § 8d Abs. 2, § 10 Abs. 1, Abs. 2 lit. a und Abs. 3 Z 1, § 16 Abs. 1 Z 1, § 23 Abs. 1, § 29 Abs. 1 lit. a, § 39 Abs. 1 Z 1 und Z 3 lit. b, § 47 Abs. 4, § 55a Abs. 1, § 68a Abs. 1, § 119 Abs. 6, § 130 Abs. 1 und 2 sowie § 132a treten mit 1. September 2006 in Kraft,
 - 4. (Grundsatzbestimmung) § 8b Abs. 3, § 8d Abs. 3 und § 130 Abs. 3 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen,
 - 5. § 3 Abs. 5 Z 1 sowie Abschnitt IV des Teiles B des II. Hauptstückes treten mit Ablauf des 31. August 2006 außer Kraft.
-
-## § 131a
-<!-- {"label":"§ 131a","id":"NOR12126545","since":"1997-09-01"} -->
-
-**Schulversuche zum gemeinsamen Unterricht behinderter und nicht behinderter Kinder**
-§ 131a. (1) Für die Erprobung von Maßnahmen zur Ermöglichung des gemeinsamen Unterrichtes behinderter Kinder und nicht behinderter Kinder in Schulklassen können bis einschließlich zur 8. Schulstufe sowie in der Polytechnischen Schule Schulversuche durchgeführt werden.
-(2) Innerhalb der Versuchsklassen können Lehrpläne verschiedener Schularten oder Schulstufen Anwendung finden, wobei der für das Kind gewählte Lehrplan insoweit in der Schulnachricht (§ 19 Abs. 2 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in seiner jeweils geltenden Fassung) sowie im Jahreszeugnis und im Jahres- und Abschlußzeugnis und in der Schulbesuchsbestätigung (§ 22 des Schulunterrichtsgesetzes) zu vermerken ist, als dieser vom Lehrplan jener Schule an der der Schulversuch geführt wird, abweicht.
-(3) Zur Berücksichtigung der unterschiedlichen Lernvoraussetzungen sind Unterrichtsformen und Differenzierungsmaßnahmen zu erproben, die ein größtmögliches Ausmaß an gemeinsamen Lernprozessen ermöglichen. Hiebei ist bei Bedarf ein zusätzlicher, sonderpädagogisch qualifizierter Lehrer heranzuziehen.
-(4) (Grundsatzbestimmung) Für Pflichtschulen gilt der letzte Satz des Abs. 3 als Grundsatzbestimmung.
-(5) Schulversuche im Sinne des Abs. 1 dürfen in nicht mehr Klassen durchgeführt werden, als 20% der Sonderschulklassen des betreffenden Bundeslandes im Schuljahr 1991/92 entspricht.
-(6) Schulversuche im Sinne des Abs. 1 können in den Schuljahren 1988/89 bis 1992/93 begonnen werden; derartige Schulversuche können an Hauptschulen, der Unterstufe allgemeinbildender höherer Schulen und Polytechnischen Schulen auch nach dieser Frist begonnen werden, wenn dies für die Aufnahme behinderter schulpflichtiger Kinder, die bisher im Rahmen von Schulversuchen im Sinne des Abs. 1 unterrichtet wurden, erforderlich ist. Diese Schulversuche sind je nach der Zahl der in Betracht kommenden Schulstufen auslaufend abzuschließen.
-(7) Für Schulversuche im Sinne des Abs. 1 ist § 7 Abs. 1 bis 5 und 6 anzuwenden.
-
-## § 131b
-<!-- {"label":"§ 131b","id":"NOR12127410","since":"1998-09-01"} -->
-
-**Schulversuche zur Differenzierung an Hauptschulen**
-§ 131b. (1) An Hauptschulen sind bis zum Ende des Schuljahres 2002/03 Formen der Differenzierung im Hinblick auf die Leistungsfähigkeit der Schüler zu erproben, die gegenüber der Leistungsdifferenzierung an den Hauptschulen gemäß den §§ 16 ff. in flexiblerer Form gestaltet werden.
-(2) Durch Schulversuche gemäß Abs. 1 darf kein zusätzlicher finanzieller Aufwand gegenüber der Hauptschule im Regelschulwesen entstehen.
-(3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Hauptschulen betreffen, gilt § 7 mit der Maßgabe, daß derartige Schulversuche 15% der Anzahl der Klassen an öffentlichen Hauptschulen im Bundesgebiet nicht übersteigen dürfen; gleiches gilt sinngemäß für private Hauptschulen mit Öffentlichkeitsrecht.
-
-## § 131c
-<!-- {"label":"§ 131c","id":"NOR12127411","since":"1998-09-01"} -->
-
-**Schulversuche zum Schuleingangsbereich**
-§ 131c. (1) Durch die Einbindung der Vorschulstufe in die Grundstufe I sind während der Schuljahre 1993/94 bis 1998/99 in Schulversuchen bei der Klassenbildung flexible Formen für eine bedarfsgerechte, regional abgestimmte schulische Versorgung im Schuleingangsbereich zur individuelleren Förderung der Kinder zu erproben.
-(2) Durch Schulversuche gemäß Abs. 1 darf kein zusätzlicher finanzieller Aufwand gegenüber der Führung dieses Bereiches im Regelschulwesen entstehen.
-(3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Volksschulen betreffen, findet § 7 Abs. 1 bis 6 Anwendung.
-
-## § 131d
-<!-- {"label":"§ 131d","id":"NOR40019391","since":"2001-07-13"} -->
-
-§ 131d. (1) Abweichend von der Voraussetzung für die Aufnahme in eine Pädagogische Akademie gemäß § 121 erster Satz können auch Absolventen der Bildungsanstalt für Arbeitslehrerinnen in die Pädagogische Akademie aufgenommen werden, die einen Vorbereitungslehrgang gemäß Abs. 2 erfolgreich abgeschlossen haben.
-(2) An Pädagogischen Akademien und Pädagogischen Instituten kann bei Bedarf nach Maßgabe der folgenden Bestimmungen in den Schuljahren 1986/87 bis 1991/92 ein Vorbereitungslehrgang geführt werden:
-- 1. Der Vorbereitungslehrgang hat in einem zweisemestrigen Bildungsgang Personen mit der Befähigungsprüfung für Arbeitslehrerinnen auf das Lehramtsstudium an der Pädagogischen Akademie vorzubereiten.
-- 2. Im Lehrplan (§ 6) des Vorbereitungslehrganges sind als Pflichtgegenstände vorzusehen: Religion, Humanwissenschaften, Deutsch, Mathematik, Biologie und Umweltkunde, Physik, Chemie sowie alternativ ein erweiterter Unterricht in Deutsch oder in Mathematik. Ferner ist in diesem Lehrplan als Freigegenstand Lebende Fremdsprache vorzusehen.
-(3) Für Absolventen des Vorbereitungslehrganges, die den Studiengang für das Lehramt an Volksschulen besuchen, entfallen die mit der Ausbildung für Werkerziehung (textiler Bereich) zusammenhängenden Pflichtgegenstände und für jene, die den Studiengang für das Lehramt an Hauptschulen oder Polytechnischen Lehrgängen besuchen, entfällt der Pflichtgegenstand gemäß § 120 Abs. 3 lit. b und die diesem entsprechenden Fachdidaktiken; sie sind jedoch zum Besuch dieser Pflichtgegenstände berechtigt.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 77/2001)
+(18) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 37 Abs. 1 Z 4 und Abs. 6, § 39 Abs. 5, § 40 Abs. 2 sowie § 45 Abs. 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 6 Abs. 1, § 8a Abs. 1 lit. e, f und g, § 9 Abs. 4, § 10 Abs. 5, § 36 samt Überschrift, § 39 Abs. 1 und 4 sowie § 119 Abs. 8b treten mit 1. September 2006 in Kraft,
+- 3. § 38 samt Überschrift, § 45 Abs. 3, § 131a samt Überschrift, § 131b samt Überschrift, § 131c samt Überschrift sowie § 131d treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft,
+- 4. (Grundsatzbestimmung) § 14a samt Überschrift tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
 
 ## § 131e
 <!-- {"label":"§ 131e","id":"NOR40019392","since":"2001-07-13"} -->
