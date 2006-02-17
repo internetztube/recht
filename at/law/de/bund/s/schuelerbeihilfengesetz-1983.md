@@ -366,6 +366,14 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 **Schlußbestimmungen**
 § 24. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
+## Art. 2 § 24a
+<!-- {"label":"Art. 2 § 24a","id":"NOR40074717","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+
+**Umsetzungshinweis**
+§ 24a. Durch § 1a Z 2 erfolgt die Umsetzung folgender EG-Richtlinien:
+- 1. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004, S. 44 und
+- 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004, S 77, in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004, S. 35.
+
 ## Art. 2 § 25
 <!-- {"label":"Art. 2 § 25","id":"NOR40019361","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
@@ -376,7 +384,7 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 4. im übrigen der Bundesminister für Bildung, Wissenschaft und Kultur.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40043485","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40074718","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 §26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 (2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
@@ -394,6 +402,7 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 2. §3 Abs.6, §4 Abs.4, §9 Abs.1a und 3, §10 Abs.1a, §11 Abs.2 und 4, §11a Abs.1, §12 Abs.2, 3, 4, 5 Z2 sowie Abs.6, 8, 9 und 10, §20a, §23 sowie §23a treten mit 1.September 2001 in Kraft,
 - 3. §16 Abs.3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (8) §15 Abs.1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(9) §1a Z2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.20/2006 tritt mit 1.Jänner 2006 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
