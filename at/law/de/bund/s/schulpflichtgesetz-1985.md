@@ -61,25 +61,25 @@ Schularten erfüllt:
 (4) Schüler von allgemeinen Schulen, die die 9. Schulstufe vor Erfüllung der allgemeinen Schulpflicht erfolgreich abgeschlossen haben, sind verpflichtet, die allgemeine Schulpflicht an einer mittleren oder höheren Schule zu erfüllen. Sie sind bei Anwendung des § 5 Abs. 4 des Schulunterrichtsgesetzes bevorzugt zu reihen. Schüler von Sonderschulen, die die 9. Schulstufe als Berufsvorbereitungsjahr vor Erfüllung der allgemeinen Schulpflicht erfolgreich abgeschlossen haben, sind verpflichtet, das 9. Jahr der allgemeinen Schulpflicht an einer Polytechnischen Schule oder, bei Erfüllung der Aufnahmsvoraussetzungen, an einer mittleren oder höheren Schule zu erfüllen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12127945","since":"1999-09-01","amended_by":"BGBl. I Nr. 134/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40074679","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
-Aufnahme in die Volksschule zu Beginn der Schulpflicht
+**Aufnahme in die Volksschule zu Beginn der Schulpflicht**
 § 6. (1) Die schulpflichtig gewordenen Kinder sind von ihren Eltern oder sonstigen Erziehungsberechtigten zur Schülereinschreibung bei jener Volksschule anzumelden, die sie besuchen sollen. Hiebei sind die Kinder nach Tunlichkeit persönlich vorzustellen.
 (2) Die Aufnahme der schulpflichtig gewordenen Kinder in die Volksschule hat in der Regel auf Grund der Schülereinschreibung für den Anfang des folgenden Schuljahres zu erfolgen.
 (2a) Die Aufnahme der schulpflichtig gewordenen Kinder, die schulreif sind, hat in die erste Schulstufe zu erfolgen.
 (2b) Schulreif ist ein Kind, wenn angenommen werden kann, daß es dem Unterricht in der ersten Schulstufe zu folgen vermag, ohne körperlich oder geistig überfordert zu werden.
 (2c) Ergeben sich anläßlich der Schülereinschreibung Gründe für die Annahme, daß das Kind die Schulreife nicht besitzt oder verlangen die Eltern oder sonstigen Erziehungsberechtigten eine Überprüfung der Schulreife, hat der Schulleiter zu entscheiden, ob das Kind die Schulreife aufweist. Vor der Entscheidung hat der Schulleiter erforderlichenfalls ein schulärztliches Gutachten einzuholen. Ferner hat er die persönliche Vorstellung des Kindes zu verlangen, sofern diese nicht bereits bei der Schülereinschreibung erfolgt ist oder im Zuge des Verfahrens nochmals erforderlich ist. Er hat auch ein schulpsychologisches Gutachten einzuholen, wenn dies die Eltern oder sonstigen Erziehungsberechtigten des Kindes verlangen oder dies zur Feststellung der Schulreife erforderlich erscheint und die Eltern oder sonstigen Erziehungsberechtigten des Kindes zustimmen. Die Entscheidung ist den Eltern oder sonstigen Erziehungsberechtigten unverzüglich unter Angabe der Gründe und der Rechtsmittelbelehrung schriftlich bekanntzugeben. Gegen die Entscheidung ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich, telegraphisch oder mittels Telekopie innerhalb von zwei Wochen bei der Schule einzubringen und hat einen begründeten Berufungsantrag zu enthalten. Gegen die Entscheidung der Schulbehörde erster Instanz ist kein ordentliches Rechtsmittel zulässig.
 (2d) Die Aufnahme der schulpflichtig gewordenen Kinder, die nicht schulreif sind, hat in die Vorschulstufe zu erfolgen.
-(3) Die Frist für die Schülereinschreibung, die spätestens einen Monat vor Beginn der Hauptferien zu enden hat, und die bei der Schülereinschreibung vorzulegenden Personalurkunden sind vom Landesschulrat nach den örtlichen Erfordernissen durch Verordnung festzusetzen.
+(3) Die Frist für die Schülereinschreibung, die spätestens fünf Monate vor Beginn der Hauptferien zu enden hat, und die bei der Schülereinschreibung vorzulegenden Personalurkunden sind vom Landesschulrat nach den örtlichen Erfordernissen durch Verordnung festzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12127946","since":"1999-09-01","amended_by":"BGBl. I Nr. 134/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40074680","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Vorzeitiger Besuch der Volksschule
-§ 7. (1) Kinder, die noch nicht schulpflichtig sind, sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten zum Anfang des Schuljahres in die erste Schulstufe aufzunehmen, wenn sie bis zum Ende des laufenden Kalenderjahres das sechste Lebensjahr vollenden und schulreif sind. (BGBl. Nr. 366/1982, Art. I Z 1)
+§ 7. (1) Kinder, die noch nicht schulpflichtig sind, sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten zum Anfang des Schuljahres in die erste Schulstufe aufzunehmen, wenn sie bis zum Ende des laufenden Kalenderjahres das sechste Lebensjahr vollenden und schulreif sind.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 134/1998)
 (3) Das Ansuchen der Eltern oder sonstigen Erziehungsberechtigten ist innerhalb der Frist für die Schülereinschreibung (§ 6 Abs. 3) beim Leiter jener Volksschule, die das Kind besuchen soll, schriftlich einzubringen.
-(4) Der Schulleiter hat zur Feststellung, ob das Kind die Schulreife gemäß § 6 Abs. 2b aufweist, die persönliche Vorstellung des Kindes zu verlangen und ein schulärztliches Gutachten einzuholen. Ferner hat er ein schulpsychologisches Gutachten einzuholen, wenn dies die Eltern oder sonstigen Erziehungsberechtigten des Kindes verlangen oder dies zur Feststellung der Schulreife erforderlich erscheint und die Eltern oder sonstigen Erziehungsberechtigten des Kindes zustimmen. (BGBl. Nr. 366/1982, Art. I Z 1)
+(4) Der Schulleiter hat zur Feststellung, ob das Kind die Schulreife gemäß § 6 Abs. 2b aufweist und ob es über die für den Schulbesuch erforderliche soziale Kompetenz verfügt die persönliche Vorstellung des Kindes zu verlangen und ein schulärztliches Gutachten einzuholen. Ferner hat er ein schulpsychologisches Gutachten einzuholen, wenn dies die Eltern oder sonstigen Erziehungsberechtigten des Kindes verlangen oder dies zur Feststellung der Schulreife erforderlich erscheint und die Eltern oder sonstigen Erziehungsberechtigten des Kindes zustimmen.
 (5) Über das Ansuchen um vorzeitige Aufnahme hat der Schulleiter ohne unnötigen Aufschub zu entscheiden. Die Entscheidung ist den Eltern oder sonstigen Erziehungsberechtigten unverzüglich - im Falle der Ablehnung unter Angabe der Gründe und der Rechtsmittelbelehrung - schriftlich bekanntzugeben. Gegen die Entscheidung ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich, telegraphisch oder mittels Telekopie innerhalb von zwei Wochen bei der Schule einzubringen und hat einen begründeten Berufungsantrag zu enthalten. Gegen die Entscheidung der Schulbehörde erster Instanz ist kein ordentliches Rechtsmittel zulässig.
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 134/1998)
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 134/1998)
@@ -298,7 +298,7 @@ Personenkreis
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40067425","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 30","id":"NOR40074684","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -325,6 +325,10 @@ Personenkreis
 (9) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten wie folgt in bzw. außer Kraft:
 - 1. § 13 samt Überschrift sowie § 23 Abs. 3 treten mit 1. September 2005 in Kraft;
 - 2. § 28a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(10) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 6 Abs. 3 und § 7 Abs. 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 5 Abs. 1, § 7 Abs. 1 und 8 sowie § 15 samt Überschrift treten mit 1. September 2006 in Kraft,
+- 3. § 5 Abs. 3 und 4 tritt mit Ablauf des 31. August 2006 außer Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40019340","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
