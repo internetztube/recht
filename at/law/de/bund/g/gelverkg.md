@@ -13,7 +13,7 @@ language_status: "official"
 # Gelegenheitsverkehrs-Gesetz 1996
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12087557","since":"1996-03-08"} -->
+<!-- {"label":"§ 1","id":"NOR40073488","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
@@ -23,7 +23,7 @@ language_status: "official"
 (3) (Verfassungsbestimmung) Zu den Angelegenheiten des Gewerbes im Sinne des Artikels 10 Abs. 1 Z 8 B-VG gehören nicht die Angelegenheiten der Beförderung von Personen mit Fahrzeugen, die durch die Kraft von Tieren bewegt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12087558","since":"1996-03-08"} -->
+<!-- {"label":"§ 2","id":"NOR40073489","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 **ABSCHNITT II**
 **Besondere Bestimmungen über die Konzession**
@@ -32,7 +32,7 @@ language_status: "official"
 (2) Eine Konzession auf Grund des Kraftfahrliniengesetzes, BGBl. Nr. 84/1952, gilt auch als Konzession für das Ausflugswagen- und Mietwagen-Gewerbe mit Omnibussen. Die Anzahl der für diese Gelegenheitsverkehrs-Gewerbe zulässigen Fahrzeuge richtet sich nach der im Kraftfahrlinienverkehr eingesetzten Anzahl der Fahrzeuge.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12090181","since":"1998-06-01","amended_by":"BGBl. I Nr. 116/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40073490","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 **Arten der Konzessionen für die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen**
 § 3. (1) Konzessionen für die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen (§ 2 Abs. 1) dürfen nur für folgende Arten des gewerbsmäßigen Gelegenheitsverkehrs erteilt werden:
@@ -45,14 +45,14 @@ language_status: "official"
 (4) Die Gewerbeberechtigung gemäß Abs. 1 Z 4 bleibt auch erhalten, wenn in der Folge ein zur Ausübung des Taxi-Gewerbes berechtigter Gewerbetreibender den Standort seiner Gewerbeberechtigung oder eine weitere Betriebsstätte in derselben Gemeinde begründet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12087560","since":"1996-03-08"} -->
+<!-- {"label":"§ 4","id":"NOR40073491","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 Umfang der Konzession
 § 4. (1) Die Konzession ist für eine bestimmte Zahl von Fahrzeugen zu erteilen.
 (2) Eine Vermehrung der Zahl der Fahrzeuge bedarf einer Genehmigung, für die, ausgenommen das Erfordernis der Erbringung des Befähigungsnachweises, dieselben Vorschriften wie für die Erteilung der Konzession gelten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12087561","since":"1996-03-08"} -->
+<!-- {"label":"§ 5","id":"NOR40073492","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 Voraussetzungen für die Erteilung der Konzession
 § 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines bewilligungspflichtigen gebundenen Gewerbes
@@ -92,7 +92,7 @@ Die in Z 1 angeführten Gewerbe gelten jedoch gegenüber den in Z 2 aufgezählte
 festzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12087562","since":"1996-03-08"} -->
+<!-- {"label":"§ 6","id":"NOR40073493","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 § 6. (1) Die Erteilung der Konzession erfordert neben der Erfüllung der im § 5 angeführten Voraussetzungen
 - 1. bei einer natürlichen Person, daß sie Angehöriger einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (EWR-Angehöriger) und als Unternehmer einen Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung in Österreich hat;
@@ -107,7 +107,7 @@ festzulegen.
 (5) Die Anzeige gemäß Abs. 4 ist bei der für die Erteilung der Konzession zuständigen Behörde zu erstatten. Wenn die im Abs. 4 geforderten Voraussetzungen gegeben sind, hat diese Behörde die Anzeige mit Bescheid zur Kenntnis zu nehmen; sind die im Abs. 4 geforderten Voraussetzungen nicht gegeben, so hat die Behörde dies mit Bescheid festzustellen und die weitere Gewerbeausübung zu untersagen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12087563","since":"1996-03-08"} -->
+<!-- {"label":"§ 7","id":"NOR40073494","since":"2006-02-17"} -->
 
 Vorübergehende Ausübung des Mietwagen-Gewerbes
 § 7. (1) Personen, die in ihrem Betrieb Kraftfahrzeuge verwenden, dürfen das Mietwagen-Gewerbe mit den in ihrem Betrieb sonst verwendeten Kraftfahrzeugen vorübergehend bei besonderen Anlässen (Volksfesten, Ausstellungen, größeren Versammlungen u. dgl.) auf Grund einer besonderen Bewilligung ausüben.
@@ -132,18 +132,19 @@ Besondere Bestimmungen über die Zurücklegung von Konzessionen
 - 2. die Zurücklegung zugunsten von Ehegatten, von Verwandten der geraden Linie, von Wahleltern, von Wahlkindern, von Kindern der Wahlkinder oder von Verwandten der Seitenlinie bis zum dritten Grad verfügt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12087566","since":"1996-03-08"} -->
+<!-- {"label":"§ 10","id":"NOR40073495","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2005"} -->
 
-Bestimmungen über die Gewerbeausübung
+**Bestimmungen über die Gewerbeausübung**
 § 10. (1) Die Fahrten des Ausflugswagen-(Stadtrundfahrten)Gewerbes müssen zum Ausgangspunkt zurückführen; Fahrgäste dürfen nur für die gesamte Fahrtstrecke aufgenommen werden.
-(2) Gewerbetreibende, die zur Ausübung des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) berechtigt sind, dürfen Plätze weder einzeln noch in Gruppen vergeben, es sei denn, daß sie die Berechtigung zur gewerbsmäßigen Veranstaltung von Gesellschaftsfahrten nach den für Reisebüros geltenden Vorschriften (§ 166 GewO 1994) besitzen.
+(2) Gewerbetreibende, die zur Ausübung des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) berechtigt sind, dürfen Plätze weder einzeln noch in Gruppen vergeben, es sei denn, daß sie die Berechtigung zur gewerbsmäßigen Veranstaltung von Gesellschaftsfahrten nach den für Reisebüros geltenden Vorschriften (§ 126 GewO 1994) besitzen.
 (3) Bei den mit Omnibussen ausgeübten gewerbsmäßigen Gelegenheitsverkehren ist durch Anbringung von Hinweistafeln in jedem Fahrzeug sicherzustellen, daß Sitzplätze in der vorderen Wagenhälfte Nichtrauchern zur Verfügung stehen.
 (4) Gewerbetreibende, die zur Ausübung des Taxi-Gewerbes (§ 3 Abs. 1 Z 3) berechtigt sind, sind verpflichtet, den Betrieb ordnungsgemäß einzurichten und die Kraftfahrzeuge entsprechend den Bedürfnissen des Verkehrs bereitzuhalten (Bereithaltepflicht). Der Landeshauptmann hat erforderlichenfalls unter Berücksichtigung der bestehenden Verhältnisse nähere Vorschriften über Umfang und Kontrolle der Bereithaltepflicht durch Verordnung festzulegen.
 (5) Kraftfahrzeuge müssen während ihrer Verwendung zur Ausübung des Gästewagen-Gewerbes außen mit einer Bezeichnung versehen sein, die zumindest den Namen des Gewerbetreibenden (§ 63 GewO 1994), die Art des Betriebes im Sinne des § 3 Abs. 1 Z 4 (zB Hotel, Heilanstalt, Erholungsheim) und den Standort dieses Betriebes in vollständig sichtbarer, dauernd gut lesbarer und unverwischbarer Schrift enthält.
-(6) Gewerbetreibende, die zur Ausübung einer Konzession gemäß diesem Bundesgesetz berechtigt sind, müssen die beabsichtigte Einstellung der Gewerbeausübung oder deren beabsichtigtes Ruhen durch mehr als einen Monat der Bezirksverwaltungsbehörde vier Wochen vorher anzeigen.
+(6) Die zur gewerbsmäßigen Beförderung von Personen verwendeten Kraftfahrzeuge müssen im Zulassungsschein bzw. in der Zulassungsbescheinigung die der Gewerbeart entsprechende Verwendungsbestimmung gemäß Anlage 4 der Zulassungsstellenverordnung – ZustV, BGBl. II Nr. 464/1998 in der jeweils geltenden Fassung, eingetragen haben.“
+(7) Für weitere Betriebsstätten gelten die Bestimmungen der §§ 46 bis 48 GewO 1994 mit den Maßgaben, dass der Konzessionsinhaber in der Gemeinde der weiteren Betriebsstätte oder einer daran unmittelbar angrenzenden Gemeinde über die für die dort betriebenen Kraftfahrzeuge erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen hat und dass an die Stelle der Bezirksverwaltungsbehörde die Konzessionsbehörde tritt. Werden die erforderlichen Abstellplätze nicht nachgewiesen, so hat die Behörde die Ausübung des Gewerbes in der weiteren Betriebstätte zu untersagen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12092159","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40073496","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 Verkehr über die Grenze
 § 11. (1) Die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen von Orten, die außerhalb des Bundesgebietes liegen, in das Bundesgebiet oder durch das Bundesgebiet hindurch, oder von innerhalb des Bundesgebietes liegenden Orten in das Ausland, ist außer den nach §§ 2 und 7 berechtigten Personen auch Unternehmern gestattet, die nach den im Staat des Standortes ihres Unternehmens geltenden gesetzlichen Vorschriften zur Beförderung von Personen befugt sind und eine Bewilligung des Bundesministers für öffentliche Wirtschaft und Verkehr für den Verkehr nach, durch oder aus Österreich erhalten haben; eine Bewilligung ist jedoch nicht erforderlich, wenn eine anderslautende Anordnung nach Abs. 5 ergangen ist.
@@ -153,14 +154,14 @@ Verkehr über die Grenze
 (5) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann anordnen, daß die gewerbsmäßige Beförderung von Personen nach, durch oder aus Österreich durch ausländische Unternehmer ohne die in Abs. 1 vorgeschriebene Bewilligung gestattet ist, wenn und insoweit der betreffende ausländische Staat in dieser Hinsicht Gegenseitigkeit einräumt oder wenn wirtschaftliche Interessen Österreichs dies rechtfertigen; die Aufnahme neuer Fahrgäste durch ausländische Unternehmen im Bundesgebiet bedarf aber jedenfalls der in Abs. 1 vorgeschriebenen Bewilligung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12087568","since":"1996-03-08"} -->
+<!-- {"label":"§ 12","id":"NOR40073497","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 **Zwischenstaatliche Vereinbarungen**
 § 12. (1) Vereinbarungen über die grenzüberschreitende Beförderung von Personen gemäß § 11 dieses Bundesgesetzes oder über die grenzüberschreitende Beförderung von Personen gemäß § 32 Abs. 4 GewO 1994 (nichtlinienmäßiger Personenwerkverkehr) können auf der Grundlage dieses Bundesgesetzes geschlossen werden, wenn der Umfang des zwischenstaatlichen Personenverkehrs dies erfordert. In den Vereinbarungen ist vorzusehen, daß Kraftfahrzeuge mit ausländischem Kennzeichen auf der Grundlage der Gegenseitigkeit Fahrten nach, durch und aus Österreich durchführen können. Dabei sind, wenn Kontingente festgelegt werden, die verkehrsmäßigen und wirtschaftlichen Interessen Österreichs zu berücksichtigen. Die Ausgabe der Kontingente kann auch durch den jeweiligen Vertragspartner vorgenommen werden.
 (2) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann die von einem anderen Staat eingeräumte Erlaubnis zur Beförderung von Personen nach, durch und aus dem anderen Staat an österreichische Unternehmer ausgeben, wenn diese – je nach der Art der vorgesehenen Beförderung – entweder zur gewerbsmäßigen Beförderung von Personen mit Kraftfahrzeugen im Sinne dieses Bundesgesetzes oder zur Ausübung des Personenwerkverkehrs berechtigt sind und den Anforderungen des internationalen Verkehrs entsprechen, und wenn volkswirtschaftliche Interessen Österreichs nicht entgegenstehen. Wurde ein Kontingent festgelegt (Abs. 1), so ist bei der Ausgabe der Erlaubnis auch auf den Umfang des Kontingentes Bedacht zu nehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12087569","since":"1996-03-08"} -->
+<!-- {"label":"§ 13","id":"NOR40073498","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 Besondere Ausübungsvorschriften
 § 13. (1) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann für die diesem Bundesgesetz unterliegenden Gewerbe mit Verordnung Vorschriften über die nach der Eigenart des Gewerbes erforderlichen Eigenschaften der im Fahrdienst tätigen Personen hinsichtlich ihrer Ausbildung, Gesundheit und Zuverlässigkeit erlassen.
@@ -172,7 +173,7 @@ Besondere Ausübungsvorschriften
 (5) Die Organe der zur Vollziehung der Vorschriften dieses Bundesgesetzes zuständigen Behörden können sich vom ordnungsgemäßen Betrieb der mit Omnibussen ausgeübten gewerbsmäßigen Gelegenheitsverkehre jederzeit überzeugen und dabei, wenn es sich um Betriebe des Mietwagen-Gewerbes handelt, insbesondere überprüfen, ob geforderte Beförderungsentgelte den gemäß § 14 Abs. 3 festgelegten Tarifen entsprechen; die Gewerbetreibenden oder deren Beauftragte haben den mit der Überprüfung betrauten Organen die erforderlichen Auskünfte zu geben und notwendige Unterlagen vorzulegen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12087570","since":"1996-03-08"} -->
+<!-- {"label":"§ 14","id":"NOR40073499","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 **Tarife**
 § 14. (1) Der Landeshauptmann kann auf Anregung der zuständigen Fachgruppe oder von Amts wegen unter Berücksichtigung der bestehenden Verhältnisse (Art und Umfang der verschiedenen Leistungen und des hiefür erforderlichen Aufwandes sowie Interessen der Kunden) für den mit Personenkraftwagen ausgeübten gewerbsmäßigen Gelegenheitsverkehr – ausgenommen Beförderungen von Schülern auf Grund des § 30f des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376 – nach Anhörung der Landeskammer der gewerblichen Wirtschaft und der Kammer für Arbeiter und Angestellte sowie in jenen Fällen, in denen ein Tarif nur für eine Gemeinde festgelegt werden soll, auch dieser, verbindliche Tarife festlegen. In den Fällen, in denen ein Tarif nur für eine Gemeinde gelten soll, kann auch diese die Festlegung verbindlicher Tarife anregen. Die Tarife sind durch Verordnung zu bestimmen und können für das gesamte Bundesland, für einzelne Verwaltungsbezirke oder für einzelne Gemeinden festgelegt werden. Für Beförderungen aus besonderen Anlässen können im Tarif Sondervereinbarungen (Pauschale) festgelegt werden.
@@ -183,7 +184,7 @@ Besondere Ausübungsvorschriften
 (6) Die im Abs. 1 festgelegten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40026662","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40073500","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 ABSCHNITT III
 Schlußbestimmungen
@@ -200,13 +201,13 @@ Strafbestimmungen
 (4) Bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 GewO 1994 hat die Geldstrafe mindestens 363 Euro zu betragen.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40026663","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 15a","id":"NOR40073501","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 Vorläufige Sicherheit
 § 15a. Beim Verdacht einer Zuwiderhandlung gemäß § 15 Abs. 1 Z 4 kann im Sinne des § 37a VStG 1991 als vorläufige Sicherheit ein Betrag bis zu 1 453 Euro festgesetzt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12092162","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40073502","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 Behörden
 § 16. (1) Der Landeshauptmann ist zuständig für die Erteilung der Konzessionen für den Betrieb des Ausflugswagen-(Stadtrundfahrten)Gewerbes (§ 3 Abs. 1 Z 1) und des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) sowie für die Ausstellung und Entziehung der diesen Konzessionen zuzuordnenden Gemeinschaftslizenzen gemäß Art. 3a der Verordnung (EWG) Nr. 684/92 zur Einführung gemeinsamer Regeln für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen, ABl. Nr. L 74 vom 20. März 1992 S 1, in der Fassung der Verordnung (EG) Nr. 11/98, ABl. Nr. L 4 vom 8. Jänner 1998, S 1.
@@ -218,7 +219,7 @@ Behörden
 (7) Zuständige Behörde nach § 17 ist jene Behörde, die das zugrundeliegende Verfahren in erster Instanz geführt hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12087573","since":"1996-03-08"} -->
+<!-- {"label":"§ 17","id":"NOR40073503","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 Amtshilfe
 § 17. (1) Die Behörde hat schwerwiegende Verstöße oder wiederholt geringfügige Verstöße von Unternehmern, die ihren Wohnsitz oder von Unternehmen, die ihren Sitz in einem anderen Staat haben, der zuständigen Behörde des Staates, in dem der Unternehmer seinen Wohnsitz oder das Unternehmen seinen Sitz hat, mitzuteilen, wenn die Verstöße einen Entziehungstatbestand bilden. Diese Benachrichtigung hat auch die von der Behörde getroffenen Maßnahmen zu enthalten.
@@ -226,13 +227,13 @@ Amtshilfe
 (3) Weitergehende gegenseitige Amts- und Rechtshilfeabkommen werden dadurch nicht berührt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12087574","since":"1996-03-08"} -->
+<!-- {"label":"§ 18","id":"NOR40073504","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 Verweisungen
 § 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12087575","since":"1996-03-08"} -->
+<!-- {"label":"§ 19","id":"NOR40073505","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 ABSCHNITT IV
 Übergangsbestimmungen
@@ -248,7 +249,7 @@ Bestehende Berechtigungen
 (2) Am Tag des Inkrafttretens dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, anhängige Verfahren sind nach der bis zum Inkrafttreten des Bundesgesetzes BGBl. Nr. 129/1993 geltenden Rechtslage zu Ende zu führen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40026664","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40073508","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
 
 **Wirksamkeitsbeginn und Vollziehung**
 § 21. (1) Mit der Vollziehung, ausgenommen § 1 Abs. 3, ist der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
