@@ -419,7 +419,7 @@ Bundeslehranstalten
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40067453","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40074715","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Inkrafttreten
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -446,6 +446,7 @@ Inkrafttreten
 (3e) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten wie folgt in Kraft:
 - 1. § 31c Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 8b samt Überschrift und § 17 Abs. 1 lit. a treten mit 1. September 2006 in Kraft.
+(3f) § 5 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 tritt mit 1. September 2006 in Kraft.
 (4) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 36
