@@ -976,7 +976,7 @@ Studienunterstützungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40074830","since":"2005-10-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 75","id":"NOR40074722","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -1026,7 +1026,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40062819","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
+<!-- {"label":"§ 78","id":"NOR40074723","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1053,3 +1053,4 @@ Vollziehung
 (22) § 57, § 59 Abs. 1, § 61 Abs. 3 und 5, § 65 Abs. 1, § 67 Abs. 2 und 5 sowie § 78 Abs. 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2003 treten mit 1. Jänner 2004 in Kraft.
 (23) § 9, § 15 Abs. 6, § 26 Abs. 1 und Abs. 2 Z 4, § 28, § 32 Abs. 2, § 39 Abs. 1, 5 und 7, § 41 Abs. 5 und 6 sowie § 78 Abs. 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2003 treten mit 1. September 2004 in Kraft.
 (24) § 48 Abs. 1, § 51 Abs. 1 Z 5, § 54 Abs. 2, § 56 Abs. 3, § 75 Abs. 22 und § 78 Abs. 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2005, treten am 1. September 2005 in Kraft.
+(25) § 50 Abs. 6 sowie § 75 Abs. 24 und 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 treten mit Beginn des Studienjahres 2005/06 in Kraft. § 4 Abs. 1 und 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 tritt mit 1. Jänner 2006 in Kraft.
