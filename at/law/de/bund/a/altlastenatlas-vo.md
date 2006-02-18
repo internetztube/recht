@@ -19,11 +19,12 @@ language_status: "official"
 (2) Die Altlasten sind entsprechend ihrem Gefährdungsgrad, dem sich daraus ergebenden Umfang der erforderlichen Sicherungs- oder Sanierungsmaßnahmen und der Dringlichkeit der Finanzierung dieser Maßnahmen in die in den Anhängen 1 bis 9 angeführten Prioritätenklassen eingestuft. Altlasten, bei denen die erforderlichen Sicherungs- oder Sanierungsmaßnahmen abgeschlossen wurden, sind in den Anhängen 1 bis 9 durch Änderung der Prioritätenklasse als „gesichert“ oder „saniert“ gekennzeichnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40064988","since":"2005-05-31","amended_by":"BGBl. II Nr. 151/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40075537","since":"2006-02-18","amended_by":"BGBl. II Nr. 73/2006"} -->
 
 § 2. (1) Die Verordnung tritt mit 1. Juli 2004 in Kraft.
 (2) Die Anhänge 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 341/2004 treten mit 15. September 2004 in Kraft.
 (3) Die Anhänge 1 bis 5, 7 und 9 in der Fassung der Verordnung BGBl. II Nr. 151/2005 treten mit 1. Juni 2005 in Kraft.
+(4) Die Anhänge 2 bis 4 in der Fassung der Verordnung BGBl. II Nr. 73/2006 treten mit 1. März 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40064989","since":"2005-06-01","amended_by":"BGBl. II Nr. 151/2005"} -->
