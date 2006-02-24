@@ -310,24 +310,41 @@ Zivilluftfahrerscheine.
 Ein Bewerber um einen Zivilluftfahrerschein ist dann als verläßlich anzusehen (§ 30 Abs. 1 lit. b), wenn auf Grund seines bisherigen Verhaltens anzunehmen ist, daß er den aus diesem Bundesgesetz sich ergebenden Verpflichtungen nachkommen wird.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12157688","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 33","id":"NOR40074801","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 33. Tauglichkeit.
-(1) Über die körperliche und geistige Tauglichkeit (§ 30 Abs. 1 lit. c) hat die Austro Control GmbH ein ärztliches Sachverständigengutachten einzuholen.
-(2) Jeder Inhaber eines Zivilluftfahrerscheines ist verpflichtet, das Vorliegen von Umständen, die es als zweifelhaft erscheinen lassen, ob seine körperliche und geistige Tauglichkeit noch gegeben ist, der Austro Control GmbH unverzüglich anzuzeigen.
+**Tauglichkeit**
+§ 33. (1) Die körperliche und geistige Tauglichkeit (§ 30 Abs. 1 lit. c) ist, sofern in einer Verordnung gemäß Abs. 3 nichts anderes bestimmt ist, durch ein von der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde oder von einer autorisierten flugmedizinischen Stelle (§ 34) ausgestelltes flugmedizinisches Tauglichkeitszeugnis nachzuweisen. Das flugmedizinische Tauglichkeitszeugnis ist bei der Ausübung der in § 27 angeführten Tätigkeiten mitzuführen.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt unter Bedachtnahme auf die Beschaffenheit der in § 27 angeführten Tätigkeiten die Arten und die Form der flugmedizinischen Tauglichkeitszeugnisse gemäß Abs. 1 sowie die vom Bewerber jeweils zu erfüllenden Voraussetzungen für deren Ausstellung durch Verordnung festzulegen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt durch Verordnung bestimmen, ob und inwieweit bei Fallschirmspringern, Piloten von Hänge- und Paragleitern sowie Piloten von motorisierten Hänge- und Paragleitern von einem Nachweis gemäß Abs. 1 abgesehen werden kann.
+(4) Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde ist berechtigt, medizinische Daten, welche sie durch gemäß § 34 Abs. 1 übermittelte Berichte flugmedizinischer Stellen oder durch eigene Ermittlungen erhält, zu verarbeiten, um Kenntnis darüber zu erlangen, ob
+- 1. bei Inhabern von Zivilluftfahrt-Personalausweisen (§ 25) die gegebenenfalls erforderliche Tauglichkeit vorliegt und
+- 2. flugmedizinische Stellen (§ 34) ihren bei der Ausübung ihrer Befugnisse einzuhaltenden Verpflichtungen nachkommen.
+(5) Jeder Inhaber einer in § 26 vorgesehenen österreichischen Erlaubnis oder gemäß § 40 anerkannten beziehungsweise gemäß § 41 gleichgestellten ausländischen Erlaubnis ist im Falle von Zweifeln am Vorliegen seiner körperlichen und geistigen Tauglichkeit verpflichtet, die Ausübung seiner Berechtigung zu unterlassen. Der Bundesminister für Verkehr, Innovation und Technologie hat mit Verordnung festzulegen, ob und inwieweit Zweifel am Vorliegen der körperlichen Tauglichkeit einer flugmedizinischen Stelle oder der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde mitzuteilen sind.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40059801","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 34","id":"NOR40074802","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 34. Fachliche Befähigung, Zivilluftfahrerprüfung.
-(1) Über die fachliche Befähigung (§ 30 Abs. 1 lit. d) hat die Austro Control GmbH, soweit nicht Abs. 2 etwas anderes bestimmt, ein Gutachten der zuständigen Zivilluftfahrer- Prüfungskommission (§ 35) einzuholen. Dieses Gutachten ist auf Grund einer Prüfung (Zivilluftfahrerprüfung) zu erstatten.
-(2) Über die fachliche Befähigung zum Segelflieger, zum Fallschirmspringer, zum Piloten von motorisierten Hänge- und Paragleitern sowie zum Piloten von Hänge- und Paragleitern ist ein Gutachten zweier Zivilfluglehrer einzuholen.
+Flugmedizinische Stellen
+§ 34. (1) Der Ausstellung eines flugmedizinischen Tauglichkeitszeugnisses hat eine Untersuchung bei einer autorisierten flugmedizinischen Stelle (Abs. 2) vorauszugehen. Über diese Untersuchung hat die flugmedizinische Stelle einen schriftlichen Bericht an die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde zu übermitteln. Der Inhalt des Berichtes der flugmedizinischen Stelle hat sich auf die Sicherstellung der in § 33 Abs. 4 genannten Ziele zu beschränken und ist durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie zu bestimmen. Im Falle der Untersuchung eines Inhabers eines gemäß § 41 gleichgestellten Zivilluftfahrerscheines ist der Bericht über die Untersuchung an die ausländische Behörde, welche den Zivilluftfahrerschein ausgestellt hat, zu übermitteln. Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde ist verpflichtet, einer flugmedizinischen Stelle die Dokumentation über vergangene Untersuchungen einer Person zur Verfügung zu stellen, insofern dies zur Beurteilung der Tauglichkeit dieser Person anlässlich einer neuerlichen Untersuchung erforderlich ist.
+(2) Flugmedizinische Stellen sind:
+- 1. Flugmedizinische Zentren und
+- 2. Flugmedizinische Sachverständige.
+(3) Die Autorisierung eines flugmedizinischen Zentrums hat durch schriftlichen Bescheid des Bundesministers für Verkehr, Innovation und Technologie zu erfolgen und ist auf 3 Jahre zu befristen.
+(4) Die Autorisierung eines flugmedizinischen Sachverständigen hat durch schriftlichen Bescheid der Austro Control GmbH zu erfolgen und ist auf 3 Jahre zu befristen.
+(5) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt sowie die Art und den Umfang der für die Feststellung der Tauglichkeit jeweils erforderlichen Untersuchungen mit Verordnung festzulegen:
+- 1. die von einer flugmedizinischen Stelle für deren Autorisierung zu erfüllenden Voraussetzungen,
+- 2. die jeweiligen Befugnisse von flugmedizinischen Stellen zur Durchführung von flugmedizinischen Untersuchungen und dabei einzuhaltende Verpflichtungen, und
+- 3. die Zuständigkeit zur Ausstellung von Tauglichkeitszeugnissen.
+(6) Die Autorisierung einer flugmedizinischen Stelle ist von der für deren Erteilung zuständigen Behörde mit schriftlichem Bescheid zu widerrufen, wenn
+- 1. eine der Voraussetzungen, die zur Erteilung der Autorisierung geführt haben, nicht mehr vorliegt oder zum Zeitpunkt der Erteilung nicht gegeben war und der Mangel noch fortdauert, oder
+- 2. die flugmedizinische Stelle ihre bei der Ausübung ihrer Befugnisse einzuhaltenden Verpflichtungen in schwerwiegender Weise verletzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40059802","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40074803","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 35. Zivilluftfahrer-Prüfungskommissionen.
-Für jede Art von Zivilluftfahrerscheinen ist, soweit sich aus § 34 Abs. 2 nichts anderes ergibt, vom Bundesminister für Verkehr, Innovation und Technologie bei der Austro Control GmbH eine eigene Prüfungskommission zu bilden, die aus einem Vorsitzenden und der erforderlichen Anzahl von sonstigen Prüfern besteht (Zivilluftfahrer-Prüfungskommissionen). Die Anzahl der Prüfer ist vom Bundesminister für Verkehr, Innovation und Technologie nach Maßgabe der sich aus den einzelnen Arten von Zivilluftfahrerscheinen ergebenden Berechtigungen durch Verordnung festzulegen.
+**Verweigerung eines Tauglichkeitszeugnisses, Ausstellung durch die Behörde**
+§ 35. (1) Stellt die flugmedizinische Stelle fest, dass bei einem Bewerber um ein Tauglichkeitszeugnis die erforderliche Tauglichkeit nicht gegeben ist oder ist die flugmedizinische Stelle für die Ausstellung des erforderlichen Tauglichkeitszeugnisses auf Grund der Verordnung gemäß § 34 Abs. 5 Z 3 nicht zuständig, ist dies dem Bewerber sowie der Austro Control oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde unverzüglich mitzuteilen. Eine neuerliche Beurteilung der erforderlichen Tauglichkeit durch eine flugmedizinische Stelle ist diesfalls nicht mehr zulässig.
+(2) Der Bewerber um ein Tauglichkeitszeugnis kann nach einer Mitteilung gemäß Abs. 1 bei der Austro Control GmbH oder der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde die Ausstellung des Tauglichkeitszeugnisses beantragen. Die Austro Control GmbH oder die auf Grund einer Übertragung gemäß § 140b zuständige Behörde hat in diesem Fall die Tauglichkeit des Bewerbers zu beurteilen und gegebenenfalls das entsprechende Tauglichkeitszeugnis auszustellen oder den Antrag mit Bescheid abzuweisen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40059803","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
@@ -541,17 +558,16 @@ der Militärluftfahrt.
 (4) Die Rechte des Zivilflugplatzhalters, auf dessen Flugplatz die geplante Maßnahme getroffen werden soll, werden durch die Bestimmungen der Abs. 2 und 3 nicht berührt.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40059814","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 62","id":"NOR40074822","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 62. Benützung von Militärflugplätzen für Zwecke
-der Zivilluftfahrt.
-(1) Der Bundesminister für Landesverteidigung kann auf Antrag die Bewilligung erteilen für
-- a) die Benützung von Militärflugplätzen durch Zivilluftfahrzeuge
-- b) die Errichtung von ständigen Einrichtungen für Zwecke der Zivilluftfahrt auf Militärflugplätzen.
-(2) Bewilligungen gemäß Abs. 1 haben die im Interesse der Landesverteidigung und der Zivilluftfahrt erforderlichen Bedingungen, Auflagen und Befristungen zu enthalten.
-(3) Vor Erteilung der Bewilligung gemäß Abs. 1 hat der Bundesminister für Landesverteidigung das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen, wenn es sich um eine nicht ausschließlich militärischen Interessen dienende Benützung oder um die Errichtung von ständigen Einrichtungen handelt.
-(4) Für die Benützung von Militärflugplätzen gemäß Abs. 1 lit. a kann der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie mit Verordnung Gebühren festlegen und dem Halter des Luftfahrzeuges oder demjenigen, welcher diese Einrichtungen oder Dienste in Anspruch nimmt, durch Bescheid vorschreiben. In der Verordnung sind die gebührenpflichtigen Tatbestände festzulegen und dafür feste Sätze oder Rahmensätze vorzusehen.
-(5) Wird im Rahmen einer Mitbenützungsbewilligung gemäß Abs. 1 lit. a für Zwecke der Zivilluftfahrt ein Flughafen betrieben, so sind die §§ 63, 64, 66 und 74 bis 76 sinngemäß anzuwenden, jedoch mit der Maßgabe, daß anstelle der zur Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Landesverteidigung tritt. Bewilligungen gemäß Abs. 1 lit. b bleiben davon unberührt.
+Benützung von Militärflugplätzen für Zwecke der Zivilluftfahrt
+§ 62. (1) Der Bundesminister für Landesverteidigung kann auf Antrag die Bewilligung für die Benützung von Militärflugplätzen durch Zivilluftfahrzeuge oder für die Errichtung von ständigen Einrichtungen für Zwecke der Zivilluftfahrt auf Militärflugplätzen erteilen, wenn keine Interessen der Landesverteidigung entgegenstehen.
+(2) Bewilligungen gemäß Abs. 1 haben die im Interesse der Landesverteidigung und der Sicherheit der Luftfahrt erforderlichen Bedingungen, Auflagen und Befristungen zu enthalten und sind zu widerrufen, wenn eine der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist.
+(3) Soll im Rahmen der Benützung von Militärflugplätzen für Zwecke der Zivilluftfahrt internationaler Luftverkehr mit den hiefür erforderlichen ständigen Einrichtungen betrieben werden, dann ist vor Erteilung der Bewilligungen gemäß Abs. 1 mit dem Bundesminister für Verkehr, Innovation und Technologie das Einvernehmen herzustellen. Dasselbe gilt für jede Änderung oder den Widerruf dieser Bewilligungen.
+(4) Im Falle der Benützung eines Militärflugplatzes gemäß Abs. 3 sind die §§ 63, 64, 66, 74 bis 75, 80a, 134a, 135 Abs. 2 und 3, 136 Abs. 1 und 142 anzuwenden, jedoch mit der Maßgabe, dass
+- 1. zur Erteilung der in diesen Bestimmungen normierten Bewilligungen, Untersagungen und Widerrufe der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Landesverteidigung zuständig ist und
+- 2. an die Stelle des Zivilflugplatzhalters der Inhaber der Bewilligung gemäß Abs. 1 tritt.
+(5) Für eine nicht im Interesse der Landesverteidigung gelegene Benützung von Militärflugplätzen hat der Bundesminister für Landesverteidigung dem Luftfahrzeughalter oder demjenigen, der den Militärflugplatz benützt, Gebühren für die Bereitstellung von Leistungen vorzuschreiben. Dies gilt nicht für den Fall einer Benützung gemäß Abs. 3. Der Bundesminister für Landesverteidigung hat entsprechende Kostensätze durch Verordnung festzulegen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12145708","since":"1958-01-01"} -->
@@ -1357,11 +1373,11 @@ Die Bestimmungen der Abs. 2 bis 4 sind sinngemäß anzuwenden.
 (3) Für die Überprüfung der Zuverlässigkeit gebührt dem Bund von den Unternehmen, für die diese Personen tätig werden, als Ersatz ein Pauschalbetrag. Hierzu hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres durch Verordnung einen Pauschalbetrag festzusetzen, der sich nach den durchschnittlichen Aufwendungen der Sicherheitsbehörden zu richten hat.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40059851","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 141","id":"NOR40074824","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 § 141. Aufsicht.
 (1) Zivilluftfahrerschulen, Schulen für sonstiges ziviles Luftfahrtpersonal, Instandhaltungsbetriebe, Entwicklungsbetriebe, Herstellungsbetriebe, Instandhaltungshilfsbetriebe, Betriebe gemäß Anhang I, Unterabschnitt G, der Verordnung (EG) Nr. 2042/2003, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen und Luftverkehrsunternehmen unterliegen der Aufsicht der Behörde, die zur Erteilung der jeweiligen Genehmigung zuständig ist (Aufsichtsbehörde). Luftfahrtunternehmen unterliegen in Angelegenheiten des Flugbetriebes und in technischen Angelegenheiten der Aufsicht der Austro Control GmbH.
-(1a) Ein Flughafen, der im Rahmen einer Mitbenützungsbewilligung gemäß § 62 Abs. 1 lit. a für Zwecke der Zivilluftfahrt betrieben wird, unterliegt der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie. Die Aufsicht kann daneben auch vom Bundesminister für Landesverteidigung ausgeübt werden, soweit dies für die Wahrung militärischer Interessen erforderlich ist. Die Abs. 2 bis 6 sind sinngemäß anzuwenden.
+(1a) Ein im Rahmen der Benützung eines Militärflugplatzes für Zwecke der Zivilluftfahrt gemäß § 62 Abs. 1 bewilligter Betrieb von internationalem Luftverkehr mit den hiefür erforderlichen ständigen Einrichtungen unterliegt der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie. Die Aufsicht kann daneben auch vom Bundesminister für Landesverteidigung ausgeübt werden, soweit dies für die Wahrung militärischer Interessen erforderlich ist. Die Abs. 2 bis 6 sind mit der Maßgabe anzuwenden, dass an die Stelle des Halters von Zivilflugplätzen der Inhaber einer Bewilligung gemäß § 62 Abs. 1 tritt.
 (2) Unternehmer von Zivilluftfahrerschulen bzw. von Schulen für sonstiges ziviles Luftfahrtpersonal, Unternehmer von Instandhaltungs-, Instandhaltungshilfs-, Entwicklungs- oder Herstellungsbetrieben, Unternehmer von Betrieben gemäß Anhang I, Unterabschnitt G, der Verordnung (EG) Nr. 2042/2003, Halter von Zivilflugplätzen, Luftfahrzeug-Vermietungsunternehmer und Luftverkehrsunternehmer haben der Aufsichtsbehörde jede im Interesse der Verkehrssicherheit oder der Luftverkehrsstatistik erforderliche Auskunft über ihren Betrieb zu erteilen und soweit zur ordnungsgemäßen Ausübung der Aufsicht erforderlich den Zutritt zu allen Betriebsräumlichkeiten zu gewähren. Bei juristischen Personen trifft diese Verpflichtung die vertretungsbefugten Organe.
 (3) Die Aufsichtsbehörde hat den in Abs. 2 erster Satz bezeichneten Personen die Durchführung jener Maßnahmen aufzuerlegen, die zur Wahrung der Sicherheit der Luftfahrt erforderlich sind.
 (4) Haupt- oder Generalversammlungen und Aufsichtsratssitzungen von juristischen Personen und Personengesellschaften, die Zivilluftfahrerschulen, Schulen für sonstiges ziviles Luftfahrtpersonal, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen oder Luftverkehrsunternehmen betreiben, sind der Aufsichtsbehörde rechtzeitig und unter Anschluss der für die Beurteilung der vorgesehenen Beschlüsse erforderlichen Unterlagen anzuzeigen. Gleiches gilt für Sitzungen von Ausschüssen dieser Organe.
@@ -1622,7 +1638,7 @@ Versicherungsnachweis
 (2) Der Versicherungsnachweis über die aufrechte Versicherung gemäß den §§ 163 bis 165 ist in den Luftfahrzeugen mitzuführen und jederzeit auf Verlangen den Organen der Aufsichtsbehörde, den Organen der Austro Control GmbH und sonstigen, mit der Überwachung der Einhaltung der in der Luftfahrt geltenden Rechts- und Sicherheitsvorschriften (§ 119 lit. e) betrauten Personen (§ 120) vorzulegen.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40067381","since":"2006-01-01","amended_by":"BGBl. I Nr. 98/2005"} -->
+<!-- {"label":"§ 169","id":"NOR40074826","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 XI. Teil
 Strafbestimmungen und einstweilige Zwangs- und Sicherheitsmaßnahmen
@@ -1633,7 +1649,7 @@ Strafbestimmungen
 - 3. der Verordnung (EWG) Nr. 2407/92 des Rates vom 23. Juli 1992 über die Erteilung von Betriebsgenehmigungen an Luftfahrtunternehmen, CELEX Nr. 392R2407, der Verordnung (EG) Nr. 2027/97 über die Haftung von Luftfahrtunternehmen bei Unfällen, der Verordnung (EWG) Nr. 95/93 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft, in der Fassung der Verordnung (EG) Nr. 793/2004, der Verordnung (EG) Nr. 1702/2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben, der Verordnung (EG) Nr. 2042/2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen, oder
 - 3a. den auf Grund der in Z 1 bis 3 genannten Normen erlassenen Bescheide und den darin enthaltenen Auflagen, oder
 - 4. den Anordnungen der Flugsicherungsorgane
-zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlich strafbarer Tatbestand vorliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 22 000 Euro zu bestrafen. Liegen erschwerende Umstände vor, so kann neben einer Geldstrafe auch eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. In Fällen der gewerbsmäßigen Beförderung von Personen ohne die nach § 102 erforderlichen Bewilligungen ist eine Geldstrafe von mindestens 3 630 Euro zu verhängen. Die Organe des öffentlichen Sicherheitsdienstes haben die Bezirksverwaltungsbehörde durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu unterstützen.
+zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlich strafbarer Tatbestand vorliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 22 000 Euro zu bestrafen. Liegen erschwerende Umstände vor, so kann neben einer Geldstrafe auch eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. Eine nach denselben Grundsätzen zu bestrafende Verwaltungsübertretung liegt auch vor, wenn ein Luftverkehrsunternehmen oder ein Zivilflugplatzhalter ein den Bestimmungen der Verordnung (EG) Nr. 2320/2002 zur Festlegung gemeinsamer Vorschriften für die Sicherheit in der Zivilluftfahrt, ABl. Nr. L 355 vom 30.12.2002 S. 1, entsprechendes Sicherheitsprogramm nicht erstellt, nicht zur Genehmigung vorlegt oder nicht durchführt, oder wenn ein bekannter Versender seinen gemäß der Verordnung (EG) Nr. 2320/2002 abgegebenen Erklärungen und schriftlichen Bestätigungen nicht nachkommt. In Fällen der gewerbsmäßigen Beförderung von Personen ohne die nach § 102 erforderlichen Bewilligungen ist eine Geldstrafe von mindestens 3 630 Euro zu verhängen. Die Organe des öffentlichen Sicherheitsdienstes haben die Bezirksverwaltungsbehörde durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu unterstützen.
 (2) Auf Zuwiderhandlungen, die von Angehörigen des Bundesheeres in Ausübung des Dienstes begangen werden, findet Abs. 1 keine Anwendung.
 (3) Verwaltungsübertretungen nach Abs. 1 sind auch strafbar, wenn sie bei der Verwendung eines Luftfahrzeuges österreichischer Staatszugehörigkeit (§ 15) oder eines Luftfahrzeuges, welches von einem österreichischen Luftverkehrsunternehmen (§ 101) eingesetzt wird, im Ausland begangen werden und nicht bereits eine Strafverfolgung durch eine ausländische Behörde eingeleitet wurde. Örtlich zuständig ist jene Bezirksverwaltungsbehörde, in deren Sprengel der Beschuldigte seinen Wohnsitz hat. Befindet sich kein Wohnsitz des Beschuldigten im Inland, dann ist § 28 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, anzuwenden.
 (4) Liegt kein Verdacht auf eine vorsätzliche oder grob fahrlässige Begehung einer Verwaltungsübertretung vor, so ist ein Verfahren wegen einer Verwaltungsübertretung gegen eine Person nicht einzuleiten, wenn der Verdacht ausschließlich auf Grund einer von dieser Person erstatteten Meldung eines Ereignisses gemäß § 136 bekannt geworden ist.
@@ -1646,14 +1662,14 @@ zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlic
 (2) Die Bezirksverwaltungsbehörde hat alle nach diesem Bundesgesetz rechtskräftig verhängten Strafen unter Angabe des Bestraften und Strafausmaßes der Austro Control GmbH mitzuteilen.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12157754","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 171","id":"NOR40074827","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 Besondere Sicherungsmaßnahmen
 § 171. (1) Bei Gefährdung der Sicherheit der Luftfahrt oder anderer öffentlicher Interessen obliegt es den mit der Überwachung der Einhaltung der in der Luftfahrt geltenden Rechts- und Sicherheitsvorschriften (§ 119 lit. e) betrauten Personen (§ 120), in Ausnahmebereichen (§ 121) den in Betracht kommenden militärischen Dienststellen, und den Organen des öffentlichen Sicherheitsdienstes, die Durchführung von Flügen zu verbieten. Eine Gefährdung der Sicherheit der Luftfahrt oder anderer öffentlicher Interessen ist insbesondere anzunehmen, wenn
 - 1. die für den Flug notwendigen Zivilluftfahrerberechtigungen oder die Voraussetzungen für eine Verwendung des Luftfahrzeuges im Fluge weder nachgewiesen noch glaubhaft gemacht werden können,
 - 2. der verantwortliche Pilot sich offensichtlich in einem durch Alkohol, Drogen oder Suchtgift beeinträchtigten Zustand befindet,
 - 3. versucht wird, Personen oder Sachen mit Zivilluftfahrzeugen ohne die nach § 102 erforderlichen Bewilligungen zu befördern oder
-- 4. Zivilluftfahrer ohne die nach den §§ 42 und 44 erforderlichen Bewilligungen auszubilden,
+- 4. Zivilluftfahrer ohne die erforderliche Genehmigung oder Registrierung auszubilden,
 - 5. der Flug gegen im Interesse der Verminderung des Fluglärms erlassene Gesetze, Verordnungen oder Bescheide verstoßen würde,
 - 6. versucht wird, Außenabflüge oder Außenlandungen ohne die nach § 9 erforderlichen Bewilligungen durchzuführen.
 (2) Zur Durchsetzung der Verbote gemäß Abs. 1 sind, falls erforderlich, nach Lage des Falles und Art des Luftfahrzeuges Zwangsmaßnahmen, wie etwa Verweigerung der Start- oder Anflugfreigabe, Abnahme des Zivilluftfahrerscheines oder der Borddokumente, Abnahme des Zündschlüssels oder Blockierung des abgestellten Luftfahrzeuges, anzuwenden.
@@ -1673,7 +1689,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40069579","since":"2005-11-01","amended_by":"BGBl. I Nr. 123/2005"} -->
+<!-- {"label":"§ 173","id":"NOR40074828","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 In- und Außerkrafttreten
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1698,6 +1714,11 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (19) § 136 samt Überschrift, § 169 Abs. 4 und § 174a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2005, treten mit 1. Jänner 2006 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2005 dürfen bereits vor dem 1. Jänner 2006 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (20) § 137 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2005 tritt mit 1. Jänner 2006 in Kraft. § 137 Abs. 7 tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
 (21) § 12 Abs. 1, § 18, § 132 Abs. 2, § 136 Abs. 2 bis 5 und § 137 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2005, treten mit 2. Jänner 2006 in Kraft.
+(22) § 62 samt Überschrift, § 141 Abs. 1a und § 169 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2006, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. Alle vor diesem Datum erteilten Bewilligungen im Zusammenhang mit der Mitbenützung von Militärflugplätzen für Zwecke der Zivilluftfahrt bleiben unberührt.
+(22a) § 134a Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2006 tritt mit 1. Juli 2006 in Kraft.
+(23) § 28, § 29 Abs. 2, § 30 Abs. 1, § 31 samt Überschrift, die §§ 36 bis 52 jeweils samt Überschrift, § 57a Abs. 1, § 141 Abs. 1 sowie die Gliederungsüberschrift vor § 44 treten in der Fassung BGBl. I Nr. 27/2006 mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, frühestens jedoch mit 1. März 2006 in Kraft. Für Inhaber von vor diesem Datum erteilten Erlaubnissen gemäß § 26 treten die §§ 33 bis 35 mit der Maßgabe in Kraft, dass das gemäß diesen Bestimmungen erforderliche Tauglichkeitszeugnis bei der folgenden Verlängerung dieser Erlaubnis der Austro Control GmbH oder einer gemäß auf Grund einer Verordnung gemäß § 140b zuständigen Behörde vorzulegen ist.
+(24) Der Bundesminister für Verkehr, Innovation und Technologie hat mit Verordnung Regelungen darüber zu treffen, inwieweit Zivilluftfahrerschulen mit einer vor dem im Abs. 23 bezeichneten Datum erteilten Ausbildungs- und Betriebsaufnahmebewilligung als registrierte (§ 45) oder als genehmigte (§ 46) Zivilluftfahrerschulen zu gelten haben.
+(25) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2006 dürfen bereits vor dem im Abs. 23 bezeichneten Datum erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
