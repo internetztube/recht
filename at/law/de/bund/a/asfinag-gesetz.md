@@ -62,6 +62,11 @@ language_status: "official"
 
 § 8. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft wird ermächtigt, im Bereich der Gemeinde Erl Kosten für die Errichtung einer Lärmschutzwand entlang der Autobahn Rosenheim Kiefersfelden auf deutschem Staatsgebiet zu übernehmen.
 
+## Art. 2 § 8a
+<!-- {"label":"Art. 2 § 8a","id":"NOR40074795","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
+
+§ 8a. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist verpflichtet, Rückstellungen im Ausmaß von 20 v.H. der auf der A 13 Brenner Autobahn nach dem Bundesstraßen-Mautgesetz 2002, BGBl. I Nr. 109/2002, ab 1. Jänner 2006 eingehobenen Netto-Benützungsentgelte für die einer besonderen gesetzlichen Regelung vorbehaltenen Leistung von Beiträgen zur Finanzierung des auf österreichischem Staatsgebiet zu errichtenden Teiles des Eisenbahnbasistunnels auf der Brennerachse zu bilden.
+
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR40061699","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
