@@ -41,15 +41,15 @@ Mautstrecken
 § 4. Mautschuldner sind der Kraftfahrzeuglenker und der Zulassungsbesitzer. Mehrere Mautschuldner haften zur ungeteilten Hand.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40033300","since":"2003-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40074775","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
-Allgemeine Ausnahmen von der Mautpflicht
+**Allgemeine Ausnahmen von der Mautpflicht**
 § 5. (1) Von der Mautpflicht sind ausgenommen:
 - 1. Fahrzeuge, an denen gemäß § 20 Abs. 1 lit. d und Abs. 5 Kraftfahrgesetz 1967, BGBl. Nr. 267, Scheinwerfer oder Warnleuchten mit blauem Licht sichtbar angebracht sind;
 - 2. Heeresfahrzeuge (§ 2 Z 38 Kraftfahrgesetz 1967);
-- 3. Fahrzeuge, die im Rahmen des Übereinkommens zwischen den Vertragsstaaten des Nordatlantikvertrages und den anderen an der Partnerschaft für den Frieden teilnehmenden Staaten über die Rechtsstellung ihrer Truppen („PfP-SOFA", BGBl. III Nr. 136/1998) eingesetzt werden;
+- 3. Fahrzeuge, die im Rahmen des Übereinkommens zwischen den Vertragsstaaten des Nordatlantikvertrages und den anderen an der Partnerschaft für den Frieden teilnehmenden Staaten über die Rechtsstellung ihrer Truppen („PfP-SOFA”, BGBl. III Nr. 136/1998) eingesetzt werden;
 - 4. Fahrzeuge, die in Durchführung von Maßnahmen der Friedenssicherung im Rahmen einer internationalen Organisation, der Organisation für Sicherheit und Zusammenarbeit in Europa oder der Europäischen Union auf Grund eines Beschlusses im Rahmen der gemeinsamen Außen- und Sicherheitspolitik eingesetzt werden.
-(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft kann für Fahrten im Rahmen von humanitären Hilfstransporten oder in Notstandsfällen Fahrzeuge von der Mautpflicht ausnehmen. Die Regelung erfolgt anlassbezogen in der Mautordnung.
+(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft kann für Fahrten im Rahmen von humanitären Hilfstransporten in Notstandsfällen Fahrzeuge von der Mautpflicht ausnehmen. Die Regelung erfolgt anlassbezogen in der Mautordnung.
 (3) Einnahmen, die der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Grund einer Ausnahmeregelung gemäß Abs. 2 entgehen, sind ihr vom Bund zu ersetzen, wenn die Ausnahmeregelung länger als 30 Tage gilt.
 
 ## § 6
@@ -61,13 +61,14 @@ Mautpflicht
 § 6. Die Benützung von Mautstrecken mit mehrspurigen Kraftfahrzeugen, deren höchstzulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, unterliegt der fahrleistungsabhängigen Maut.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40033302","since":"2003-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40074777","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Mautentrichtung
-§ 7. (1) Die Maut ist durch Einsatz zugelassener Geräte zur elektronischen Entrichtung der Maut im Wege der Abbuchung von Mautguthaben oder der zugelassenen Verrechnung im Nachhinein zu entrichten.
-(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft kann andere Formen der Mautentrichtung zulassen und für Geräte zur elektronischen Entrichtung der Maut einen angemessenen Kostenersatz fordern, der mit dem Diskriminierungsverbot des Art. 7 Abs. 4 der Richtlinie 1999/62/EG vereinbar ist.
-(3) Die näheren Bestimmungen über Geräte, deren Zulassung und Einsatz, über Abbuchung, Verrechnung und andere Formen der Mautentrichtung sind in der Mautordnung zu treffen.
-(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dafür Sorge zu tragen, dass die Kraftfahrzeuglenker ihre Fahrzeuge vor der Benützung von Mautstrecken mit Geräten zur elektronischen Entrichtung der Maut ausstatten können.
+§ 7. (1) Die Maut ist durch Einsatz zugelassener Geräte zur elektronischen Entrichtung der Maut im Wege der Abbuchung von Mautguthaben oder der zugelassenen Verrechnung im Nachhinein zu entrichten. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat zur Mautabwicklung eine in Artikel 2 der Richtlinie 2004/52/EG genannte Technik zu nutzen.
+(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft kann andere Formen der Mautentrichtung zulassen und für Geräte zur elektronischen Entrichtung der Maut einen angemessenen Kostenersatz fordern, der mit dem Diskriminierungsverbot des Artikels 7 Abs. 4 der Richtlinie 1999/62/EG vereinbar ist.
+(3) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat nach Maßgabe der Artikel 3 und 4 sowie des Anhanges der Richtlinie 2004/52/EG den europäischen elektronischen Mautdienst anzubieten.
+(4) Die näheren Bestimmungen über Geräte, deren Zulassung und Einsatz, über Abbuchung, Verrechnung und andere Formen der Mautentrichtung sowie über den europäischen elektronischen Mautdienst sind in der Mautordnung zu treffen.
+(5) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dafür Sorge zu tragen, dass die Kraftfahrzeuglenker ihre Fahrzeuge vor der Benützung von Mautstrecken mit Geräten zur elektronischen Entrichtung der Maut ausstatten können.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40033303","since":"2003-01-01"} -->
@@ -78,30 +79,30 @@ Pflichten der Fahrzeuglenker
 (3) Die näheren Bestimmungen über die Überprüfung der Geräte und die Pflichten im Fall von Funktionsstörungen sind in der Mautordnung zu treffen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40033304","since":"2003-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40074778","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Mauttarife
 § 9. (1) Der Bundesminister für Verkehr, Innovation und Technologie setzt im Einvernehmen mit dem Bundesminister für Finanzen den Grundkilometertarif für Kraftfahrzeuge mit zwei Achsen für die fahrleistungsabhängige Maut durch Verordnung fest. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat entsprechende Vorschläge zu erstellen.
-(2) Die Mauttarife sind nach der Anzahl der Achsen der Kraftfahrzeuge und der von diesen gezogenen Anhänger nach folgendem Verhältnis zu differenzieren:
+(2) Die Mauttarife sind nach der Anzahl der Achsen der Kraftfahrzeuge und der von diesen gezogenen Anhänger unabhängig vom höchsten zulässigen Gesamtgewicht des Anhängers nach folgendem Verhältnis zu differenzieren:
 - 1. Kraftfahrzeuge mit zwei Achsen: 100 vH;
 - 2. Kraftfahrzeuge und Fahrzeugkombinationen mit drei Achsen:
 140 vH;
 - 3. Kraftfahrzeuge und Fahrzeugkombinationen mit vier und mehr Achsen: 210 vH.
 (3) Achsen sind unabhängig vom Radstand alle Aufhängungen von Rädern, die im Wesentlichen symmetrisch zur Längsmittelebene des Fahrzeuges liegen. Stützachsen gelten nicht als Achsen. Achsen von Anhängern, die von Omnibussen gezogen werden, sind bei der Ermittlung der Achsenzahl nicht zu berücksichtigen.
-(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft legt in der Mautordnung die Mautabschnitte und die Mautabschnittstarife fest. Der Berechnung der Mautabschnittstarife sind der Grundkilometertarif, die in Abs. 2 angeführten Verhältniszahlen und die auf den Hauptfahrbahnen des Mautabschnitts zurückzulegenden Wegstrecken zu Grunde zu legen. Die Beträge sind kaufmännisch auf volle zehn Cent zu runden.
+(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft legt in der Mautordnung die Mautabschnitte und die Mautabschnittstarife fest. Der Berechnung der Mautabschnittstarife sind der Grundkilometertarif, die in Abs. 2 angeführten Verhältniszahlen und die auf den Hauptfahrbahnen des Mautabschnitts zurückzulegenden Wegstrecken zu Grunde zu legen. Die Beträge sind kaufmännisch auf volle zehn Cent zu runden, wobei der Mindesttarif unabhängig von der Länge des Mautabschnittes jedenfalls zehn Cent zu betragen hat.
 (5) Die Mauttarife können im Interesse der Sicherheit, Leichtigkeit und Flüssigkeit des Verkehrs, des Schutzes der Nachbarn und der Umweltverträglichkeit nach dem Zeitpunkt der Straßenbenützung differenziert werden. Auch Differenzierungen für einzelne Mautabschnitte oder Fahrzeugkategorien sind zulässig.
 (6) Für Mautabschnitte, die in § 10 Abs. 2 genannt sind oder deren Herstellung, Erweiterung und bauliche und betriebliche Erhaltung überdurchschnittliche Kosten verursachen, kann der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung höhere Mautabschnittstarife festsetzen.
 (7) Die Mauttarife haben den Bestimmungen des Artikels 7 Abs. 9 und 10 der Richtlinie 1999/62/EG zu entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40033305","since":"2003-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40074779","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 3. Teil
 Zeitabhängige Maut
 Mautpflicht
 § 10. (1) Die Benützung von Mautstrecken mit einspurigen Kraftfahrzeugen und mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, unterliegt der zeitabhängigen Maut.
 (2) Von der Pflicht zur Entrichtung der zeitabhängigen Maut sind ausgenommen:
-- 1. A 9 Pyhrn Autobahn in den Abschnitten zwischen der Anschlussstelle Spital/Pyhrn und der Anschlussstelle Ardning und zwischen der Anschlussstelle St. Michael und Übelbach,
+- 1. A 9 Pyhrn Autobahn in den Abschnitten zwischen der Anschlussstelle Spital/Pyhrn und der Anschlussstelle Ardning und zwischen der Anschlussstelle St. Michael und Anschlussstelle Übelbach,
 - 2. A 10 Tauern Autobahn im Abschnitt zwischen der Anschlussstelle Flachau und der Anschlussstelle Rennweg,
 - 3. A 11 Karawanken Autobahn im Abschnitt zwischen der Anschlussstelle St. Jakob im Rosental und der Staatsgrenze im Karawankentunnel,
 - 4. A 13 Brenner Autobahn,
@@ -129,11 +130,11 @@ Vignettenpreise
 (2) Die Verordnung hat Jahres-, Zweimonats- und Zehntagesvignetten vorzusehen. Als Kategorien sind zumindest einspurige Kraftfahrzeuge und mehrspurige Kraftfahrzeuge, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, vorzusehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40033308","since":"2003-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40074781","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
-Ausnahmen und Erleichterungen
-§ 13. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung im öffentlichen Interesse Fahrzeuge bestimmter Benützergruppen, insbesondere der in § 2 Straßenbenützungsabgabegesetz, BGBl. Nr. 629/1994, genannten, von der Pflicht zur Entrichtung der zeitabhängigen Maut ausnehmen, sofern die Wirtschaftlichkeit und die zuverlässige Abwicklung der Mauteinhebung nicht beeinträchtigt werden.
-(2) Die Bundesämter für Soziales und Behindertenwesen haben auf Antrag behinderten Menschen, die in ihrem Sprengel ihren Wohnsitz oder gewöhnlichen Aufenthalt haben und auf die zumindest ein mehrspuriges Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3,5 Tonnen zugelassen wurde, soweit sie im Besitz eines Behindertenpasses gemäß § 40 Bundesbehindertengesetz, BGBl. Nr. 283/1990, sind, in dem eine dauernde starke Gehbehinderung, die Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder die Blindheit eingetragen sind, eine Jahresvignette für ein Kraftfahrzeug der genannten Kategorie kostenlos zur Verfügung zu stellen. Die Bundesämter für Soziales und Behindertenwesen sind ermächtigt, zu diesem Zweck einen Behindertenpass auch behinderten Menschen auszustellen, die nicht dem in § 40 Abs. 1 Z 1 bis 5 Bundesbehindertengesetz angeführten Personenkreis angehören. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat den Bundesämtern für Soziales und Behindertenwesen die erforderliche Anzahl an Jahresvignetten für das jeweils folgende Kalenderjahr zu überlassen.
+**Ausnahmen und Erleichterungen**
+§ 13. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung Fahrzeuge, deren Verwendung im öffentlichen Interesse gelegen ist, von der Pflicht zur Entrichtung der zeitabhängigen Maut ausnehmen, sofern die Wirtschaftlichkeit und die zuverlässige Abwicklung der Mauteinhebung nicht beeinträchtigt werden.
+(2) Das Bundesamt für Soziales und Behindertenwesen hat auf Antrag behinderten Menschen, die im Inland ihren Wohnsitz oder gewöhnlichen Aufenthalt haben und auf die zumindest ein mehrspuriges Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3,5 Tonnen zugelassen wurde, soweit sie im Besitz eines Behindertenpasses gemäß § 40 Bundesbehindertengesetz, BGBl. Nr. 283/1990, sind, in dem eine dauernde starke Gehbehinderung, die Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder die Blindheit eingetragen sind, eine Jahresvignette für ein Kraftfahrzeug der genannten Kategorie kostenlos zur Verfügung zu stellen. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zu diesem Zweck einen Behindertenpass auch behinderten Menschen auszustellen, die nicht dem in § 40 Abs. 1 Z 1 bis 5 Bundesbehindertengesetz angeführten Personenkreis angehören. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesamt für Soziales und Behindertenwesen die erforderliche Anzahl an Jahresvignetten für das jeweils folgende Kalenderjahr zu überlassen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen im Rahmen der Mautfestsetzung für Mautstrecken Regelungen treffen, die es den Straßenbenützern mit Personenkraftwagen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, ermöglichen,
 - 1. als Arbeitnehmer und Zulassungsbesitzer eines mit einer Jahresvignette ausgestatteten Personenkraftwagens eine auf die Gültigkeitsdauer der Jahresvignette begrenzte Mautkarte für Mautstrecken gemäß § 10 Abs. 2 kostenlos zu erwerben, die zu Fahrten vom Wohnort zum Arbeitsplatz des Arbeitnehmers berechtigt, wobei die näheren Regelungen der Mautordnung vorbehalten sind, und
 - 2. beim Besitz einer Jahresvignette und zusätzlichem Erwerb einer Jahresmautkarte für Mautstrecken gemäß § 10 Abs. 2 innerhalb der Gültigkeitsdauer der Jahresvignette 40 € samt Umsatzsteuer auf den jeweils gültigen Jahresmautkartenpreis angerechnet zu erhalten.
@@ -148,7 +149,7 @@ Ausnahmen und Erleichterungen
 (2) Die Mautordnung bedarf der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen. Die Genehmigung ist zu erteilen, wenn die Mautordnung den gesetzlichen Vorschriften entspricht und wenn sie den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit nicht zuwiderläuft.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40033310","since":"2003-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40074782","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Inhalt
 § 15. (1) Die Mautordnung hat zu enthalten:
@@ -156,11 +157,11 @@ Inhalt
 - 2. Bestimmungen über die äußere Form und das Anbringen von Hinweisen auf die Mautpflicht (§ 1 Abs. 3);
 - 3. Informationen über Ausnahmen von der Pflicht zur Entrichtung der fahrleistungsabhängigen und der zeitabhängigen Maut (§§ 5 Abs. 1, 10 Abs. 2, 13 Abs. 1);
 - 4. Bestimmungen über die Auf- und Abbuchung von Mautguthaben und über die Zulässigkeit der Verrechnung im Nachhinein (§ 7 Abs. 1);
-- 5. Bestimmungen über die Zulassung von Geräten zur elektronischen Entrichtung der fahrleistungsabhängigen Maut sowie Bestimmungen über ihre Anbringung am oder im Fahrzeug und über ihren Einsatz (§ 7 Abs. 1 und 2);
+- 5. Bestimmungen über die Zulassung von Geräten zur elektronischen Entrichtung der fahrleistungsabhängigen Maut, ihre Anbringung am oder im Fahrzeug, ihren Einsatz sowie über den europäischen elektronischen Mautdienst (§ 7 Abs. 1 bis 3);
 - 6. Bestimmungen über die den Kraftfahrzeuglenker bei der Verwendung der Geräte und beim Auftreten von Funktionsstörungen treffenden Pflichten (§ 8 Abs. 2);
 - 7. die Festlegung der Mautabschnitte und der Mautabschnittstarife (§ 9);
 - 8. Informationen über die Mautkilometertarife (§ 9 Abs. 1 und 2), die Mautabschnittstarife gemäß § 9 Abs. 6 und die Vignettenpreise (§ 12);
-- 9. die Festlegung der Beschaffenheit der Vignette, Bestimmungen über ihre Anbringung am Fahrzeug und über das Mitführen an Stelle der Anbringung sowie Informationen über ihre Gültigkeitsdauer (§§ 11 Abs. 1 bis 3, 31Abs. 6);
+- 9. die Festlegung der Beschaffenheit der Vignette, Bestimmungen über ihre Anbringung am Fahrzeug und über das Mitführen an Stelle der Anbringung sowie Informationen über ihre Gültigkeitsdauer (§ 11 Abs. 1 bis 3);
 - 10. Bestimmungen über die kostenlose Abgabe von Ersatzvignetten (§ 11 Abs. 4);
 - 11. Bestimmungen über den kostenlosen Erwerb von Mautkarten (§ 13 Abs. 3);
 - 12. Bestimmungen über die Ausweise von Mautaufsichtsorganen (§ 17 Abs. 4);
@@ -168,7 +169,7 @@ Inhalt
 - 14. Bestimmungen über die Rückerstattung des Kaufpreises für Jahresvignetten, die durch den Beginn der Einhebung der fahrleistungsabhängigen Maut vorzeitig ihre Gültigkeit verlieren (§ 31 Abs. 2);
 - 15. die Beschreibung des Erscheinungsbildes und die Kennzeichnung der Fahrzeuge der Mautaufsichtsorgane als Fahrzeuge für den Bereich des öffentlichen Sicherheitsdienstes (§ 20 Abs. 1 lit. d Kraftfahrgesetz 1967).
 (2) Die Mautordnung kann enthalten:
-- 1. anlassbezogene Ausnahmen von der Mautpflicht für Fahrten im Rahmen humanitärer Hilfstransporte oder in Notstandsfällen (§ 5 Abs. 2);
+- 1. anlassbezogene Ausnahmen von der Mautpflicht für Fahrten im Rahmen humanitärer Hilfstransporte in Notstandsfällen (§ 5 Abs. 2);
 - 2. Bestimmungen über einen angemessenen Kostenersatz für Geräte zur elektronischen Entrichtung der Maut (§ 7 Abs. 2);
 - 3. Bestimmungen über die Mautentrichtung ohne Verwendung von Geräten zur elektronischen Entrichtung der Maut (§ 7 Abs. 2);
 - 4. Bestimmungen über die Zahlung der Ersatzmaut in fremden Währungen und über ihre unbare Begleichung (§ 19 Abs. 6);
@@ -193,22 +194,23 @@ Verlautbarung
 (4) Als Organe der öffentlichen Aufsicht müssen Mautaufsichtsorgane bei Ausübung ihres Dienstes mit einem Ausweis versehen sein, aus dem ihre amtliche Eigenschaft hervorgeht, und ihn Betroffenen auf Verlangen vorweisen. Der Inhalt des Ausweises ist in der Mautordnung festzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40033313","since":"2003-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40074784","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Mitwirkung der Mautaufsichtsorgane
 § 18. (1) Die Mautaufsichtsorgane wirken an der Vollziehung dieses Gesetzes durch Überwachung der Einhaltung seiner Vorschriften, durch Entgegennahme von Zahlungen gemäß § 19, durch Maßnahmen zur Einleitung des Verwaltungsstrafverfahrens, durch Einhebung vorläufiger Sicherheiten gemäß § 27 und durch Verhinderung der Fortsetzung der Fahrt gemäß § 28 mit.
-(2) Zum Zweck der Kontrolle der ordnungsgemäßen Entrichtung der Maut sind die Mautaufsichtsorgane berechtigt, Kraftfahrzeuglenker durch deutlich sichtbare oder hörbare Zeichen zum Anhalten aufzufordern, sie anzuhalten, die Identität des Lenkers und des Zulassungsbesitzers festzustellen und das Fahrzeug, insbesondere das Gerät zur elektronischen Entrichtung der Maut, den Fahrtschreiber, den Wegstreckenmesser und das Kontrollgerät gemäß der Verordnung (EWG) Nr. 3821/85, zu überprüfen. Kraftfahrzeuglenker haben der Aufforderung zum Anhalten Folge zu leisten, an der Identitätsfeststellung mitzuwirken und die Überprüfung des Fahrzeugs zu dulden.
+(2) Zum Zweck der Kontrolle der ordnungsgemäßen Entrichtung der Maut und der Durchführung von Verkehrserhebungen (wie Verkehrszählungen u. dgl.) sind die Mautaufsichtsorgane berechtigt, Kraftfahrzeuglenker durch deutlich sichtbare oder hörbare Zeichen zum Anhalten aufzufordern, sie anzuhalten, die Identität des Lenkers und des Zulassungsbesitzers festzustellen und das Fahrzeug, insbesondere das Gerät zur elektronischen Entrichtung der Maut, die Anbringung der Vignette, den Fahrtschreiber, den Wegstreckenmesser und das Kontrollgerät gemäß der Verordnung (EWG) Nr. 3821/85, ABl. Nr. L 370 vom 31. Dezember 1985, S. 8, zuletzt geändert durch die Verordnung (EG) Nr. 432/2004, ABl. Nr. L 71 vom 10. März 2004, S. 3, zu überprüfen. Kraftfahrzeuglenker haben der Aufforderung zum Anhalten Folge zu leisten, an der Identitätsfeststellung mitzuwirken und die Überprüfung des Fahrzeuges zu dulden. In Angelegenheiten des Straßenverkehrs besonders geschulte Mautaufsichtsorgane sind zu diesen Zwecken nach jeweiliger vorheriger Abstimmung mit der für die Handhabung der Verkehrspolizei zuständigen Behörde und einsatzbezogener Absprache mit der örtlich zuständigen Dienststelle der Bundespolizei berechtigt, die aus Gründen der Verkehrssicherheit allenfalls notwendigen Verkehrsbeschränkungen (zB Geschwindigkeitstrichter) im Bereich von Mautkontrollplätzen anzuordnen und durch Straßenverkehrszeichen kundzumachen sowie eine allenfalls notwendige Regelung mit Lichtzeichen vorzunehmen. Für die Anwendung dieser Maßnahmen gilt § 44b Abs. 2 bis 4 Straßenverkehrsordnung 1960, BGBl. Nr. 159.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40033314","since":"2003-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40074785","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Ersatzmaut
 § 19. (1) In der Mautordnung ist für den Fall der nicht ordnungsgemäßen Entrichtung der Maut eine Ersatzmaut festzusetzen, die den Betrag von 300 € einschließlich Umsatzsteuer nicht übersteigen darf.
-(2) Anlässlich der Betretung bei Verwaltungsübertretungen gemäß § 20 ist der Lenker mündlich zur Zahlung einer Ersatzmaut aufzufordern. Der Aufforderung wird entsprochen, wenn der Lenker unverzüglich die entsprechende Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
-(3) Kann wegen einer von einem Organ der öffentlichen Aufsicht dienstlich wahrgenommenen Verwaltungsübertretung gemäß § 20 Abs. 1 keine bestimmte Person beanstandet werden, so ist nach Möglichkeit am Fahrzeug eine schriftliche Aufforderung zur Zahlung der Ersatzmaut zu hinterlassen. Die Aufforderung hat eine Identifikationsnummer und eine Kontonummer zu enthalten. Ihr wird entsprochen, wenn die Ersatzmaut binnen zwei Wochen ab Hinterlassung der Aufforderung dem angegebenen Konto gutgeschrieben wird und der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer enthält.
-(4) Kommt es bei einer Verwaltungsübertretung gemäß § 20 Abs. 2 zu keiner Betretung, so hat die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft den Zulassungsbesitzer schriftlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Geltendmachung der Haftung gemäß § 23 weder offenbar unmöglich noch wesentlich erschwert sein wird. Die Aufforderung hat eine Identifikationsnummer und eine Kontonummer zu enthalten. Ihr wird entsprochen, wenn die Ersatzmaut binnen drei Wochen ab Ausfertigung der Aufforderung dem angegebenen Konto gutgeschrieben wird und der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer enthält.
-(5) Scheidet auch eine schriftliche Aufforderung gemäß Abs. 4 aus, so ist anlässlich einer Kontrolle der ordnungsgemäßen Entrichtung der Maut jenes Fahrzeuges, mit dem die Tat begangen wurde, der Zulassungsbesitzer mündlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Tat nicht bereits verjährt ist. Die Aufforderung ist an den Lenker zu richten, der bei der Leistung der Ersatzmaut als Vertreter des Zulassungsbesitzers fungiert. Ihr wird entsprochen, wenn der Lenker unverzüglich die Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
-(6) Soweit in der Mautordnung bestimmt ist, dass die Ersatzmaut auch in bestimmten fremden Währungen gezahlt oder unbar beglichen werden kann, sind Zahlungen auch in diesen Formen entgegenzunehmen. Gebühren, Spesen und Abschläge sind vom Mautgläubiger zu tragen.
+(2) Die Mautaufsichtsorgane sind ermächtigt, anlässlich der Betretung bei Verwaltungsübertretungen gemäß § 20 mündlich den Lenker zur Zahlung einer Ersatzmaut aufzufordern. Die Organe der Straßenaufsicht sind ermächtigt, anlässlich der Betretung bei Verwaltungsübertretungen gemäß § 20 Abs. 1 den Lenker mündlich zur Zahlung einer Ersatzmaut aufzufordern. Der Aufforderung wird entsprochen, wenn der Lenker unverzüglich die entsprechende Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
+(3) Die Mautaufsichtsorgane sind im Fall, dass wegen einer von ihnen dienstlich wahrgenommenen Verwaltungsübertretung gemäß § 20 Abs. 1 keine bestimmte Person beanstandet werden kann, ermächtigt, am Fahrzeug eine schriftliche Aufforderung zur Zahlung der Ersatzmaut zu hinterlassen. Die Aufforderung hat eine Identifikationsnummer und eine Kontonummer zu enthalten. Ihr wird entsprochen, wenn die Ersatzmaut binnen zwei Wochen ab Hinterlassung der Aufforderung dem angegebenen Konto gutgeschrieben wird und der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer enthält.
+(4) Kommt es bei einer Verwaltungsübertretung gemäß § 20 zu keiner Betretung, so ist die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ermächtigt, im Falle einer Verwaltungsübertretung gemäß § 20 Abs. 1 den Zulassungsbesitzer schriftlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht auf automatischer Überwachung beruht, im Falle einer Verwaltungsübertretung gemäß § 20 Abs. 2 den Zulassungsbesitzer schriftlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht. Die Aufforderung hat eine Identifikationsnummer und eine Kontonummer zu enthalten. Ihr wird entsprochen, wenn die Ersatzmaut binnen drei Wochen ab Ausfertigung der Aufforderung dem angegebenen Konto gutgeschrieben wird und der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer enthält.
+(5) Kommt es bei einer Verwaltungsübertretung gemäß § 20 Abs. 2 zu keiner Betretung, so sind die Mautaufsichtsorgane ermächtigt, anlässlich einer Kontrolle der ordnungsgemäßen Entrichtung der Maut jenes Fahrzeuges, mit dem die Tat begangen wurde, den Zulassungsbesitzer mündlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Tat nicht bereits verjährt ist. Die Aufforderung ist an den Lenker zu richten, der bei der Leistung der Ersatzmaut als Vertreter des Zulassungsbesitzers fungiert. Ihr wird entsprochen, wenn der Lenker unverzüglich die Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
+(6) Subjektive Rechte des Lenkers und des Zulassungsbesitzers auf mündliche oder schriftliche Aufforderungen zur Zahlung einer Ersatzmaut bestehen nicht.
+(7) Soweit in der Mautordnung bestimmt ist, dass die Ersatzmaut auch in bestimmten fremden Währungen gezahlt oder unbar beglichen werden kann, sind von den Mautaufsichtsorganen Zahlungen auch in diesen Formen entgegenzunehmen. Gebühren, Spesen und Abschläge sind vom Mautgläubiger zu tragen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40033315","since":"2003-01-01"} -->
@@ -262,10 +264,10 @@ Widmung von Strafgeldern
 § 26. Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40033322","since":"2003-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40074786","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
-Vorläufige Sicherheit
-§ 27. (1) Mautaufsichtsorgane sind ermächtigt, von Lenkern, bei denen die Strafverfolgung oder die Strafvollstreckung offenbar unmöglich oder wesentlich erschwert sein wird, eine vorläufige Sicherheit bis zum Betrag von 1 200 € einzuheben, wenn der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Betretung in engem zeitlichem Zusammenhang mit der Tat erfolgt.
+**Vorläufige Sicherheit**
+§ 27. (1) Mautaufsichtsorgane sind ermächtigt, von Lenkern, bei denen die Strafverfolgung oder die Strafvollstreckung offenbar unmöglich oder wesentlich erschwert sein wird, eine vorläufige Sicherheit bis zum Betrag von 1 200 € einzuheben, wenn der Verdacht einer Verwaltungsübertretung gemäß § 20 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Betretung in engem zeitlichem Zusammenhang mit der Tat erfolgt.
 (2) Mautaufsichtsorgane sind ermächtigt, von Zulassungsbesitzern aus Anlass der Kontrolle der Lenker ihrer Fahrzeuge eine vorläufige Sicherheit bis zum Betrag von 1 200 € einzuheben, wenn
 - 1. der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Mautaufsichtsorgans beruht,
 - 2. die Verwaltungsübertretung mit dem kontrollierten Fahrzeug begangen wurde und nicht mehr als drei Monate zurückliegt,
@@ -275,65 +277,56 @@ Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufige
 (3) Auf nach Abs. 1 und 2 eingehobene vorläufige Sicherheiten ist § 37a Abs. 1 letzter Satz, Abs. 4 und Abs. 5 VStG sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40033323","since":"2003-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40074787","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
-Fahrtunterbrechung
-§ 28. (1) Die Mautaufsichtsorgane sind ermächtigt, Kraftfahrzeuglenkern, die bei einer Verwaltungsübertretung gemäß § 20 Abs. 1 auf frischer Tat betreten werden und bei denen die Strafverfolgung oder die Strafvollstreckung offenbar unmöglich oder wesentlich erschwert ist, bis zum Eintreffen der Organe der Straßenaufsicht die Weiterfahrt zu untersagen und, falls erforderlich, zur Verhinderung der Weiterfahrt am Fahrzeug technische Sperren anzubringen. Die Organe der Straßenaufsicht sind unverzüglich zum Einschreiten aufzufordern.
-(2) Unter den in § 27 Abs. 1 und 2 angeführten Bedingungen kann das Mautaufsichtsorgan die Unterbrechung der Fahrt anordnen und ihre Fortsetzung durch geeignete Vorkehrungen (Abnahme der Fahrzeugschlüssel und der Fahrzeugpapiere, Anbringung technischer Sperren am Fahrzeug, Abstellung an geeignetem Ort u. dgl.) verhindern, solange die festgesetzte vorläufige Sicherheit nicht geleistet wird. Hierbei ist mit möglichster Schonung der Person vorzugehen; der Grundsatz der Verhältnismäßigkeit ist zu wahren.
-(3) Wird die Unterbrechung der Fahrt gemäß Abs. 2 nicht innerhalb von 72 Stunden aufgehoben, so kann die Behörde das Kraftfahrzeug als Sicherheit beschlagnahmen. § 37 Abs. 3 bis 6 VStG ist sinngemäß anzuwenden.
+**Fahrtunterbrechung**
+§ 28. (1) Unter den in § 27 Abs. 1 und 2 angeführten Bedingungen können die Mautaufsichtsorgane die Unterbrechung der Fahrt anordnen und ihre Fortsetzung durch geeignete Vorkehrungen (Abnahme der Fahrzeugschlüssel und der Fahrzeugpapiere, Anbringung technischer Sperren am Fahrzeug, Abstellung an geeignetem Ort u. dgl.) verhindern, solange die festgesetzte vorläufige Sicherheit nicht geleistet wird. Hierbei ist mit möglichster Schonung der Person vorzugehen; der Grundsatz der Verhältnismäßigkeit ist zu wahren.
+(2) Wird die Unterbrechung der Fahrt gemäß Abs. 1 nicht innerhalb von 72 Stunden aufgehoben, so kann die Behörde das Kraftfahrzeug als Sicherheit beschlagnahmen. § 37 Abs. 3 bis 6 VStG ist sinngemäß anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40033324","since":"2003-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40074788","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
-Mitwirkung der Organe der Straßenaufsicht und der Zollwache
-§ 29. (1) Die Organe der Straßenaufsicht (§ 97 Abs. 1 Straßenverkehrsordnung 1960, BGBl. Nr. 159) und die Organe der Zollwache (§ 15 Zollrechts-Durchführungsgesetz, BGBl. Nr. 659/1994) haben an der Vollziehung der Bestimmungen dieses Bundesgesetzes über die zeitabhängige Maut mitzuwirken
+**Mitwirkung der Organe der Straßenaufsicht**
+§ 29. (1) Die Organe der Straßenaufsicht (§ 97 Abs. 1 Straßenverkehrsordnung 1960, BGBl. Nr. 159) haben an der Vollziehung der Bestimmungen dieses Bundesgesetzes über die zeitabhängige Maut mitzuwirken:
 - 1. durch Überwachung der Einhaltung seiner Vorschriften,
 - 2. durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind,
-- 3. durch Entgegennahme von Zahlungen gemäß § 19 Abs. 2 aus Anlass der Betretung bei einer Verwaltungsübertretung gemäß § 20 Abs. 1.
+- 3. durch Entgegennahme von Zahlungen gemäß § 19 Abs. 2 aus Anlaß der Betretung bei einer Verwaltungsübertretung gemäß § 20 Abs. 1.
 (2) Auf Verwaltungsübertretungen gemäß §§ 20 und 21 ist/sind
 - 1. § 37a VStG mit der Maßgabe anwendbar, dass eine vorläufige Sicherheit bis zum Betrag von 1 200 € eingehoben und Sachen bis zum Wert von 1 200 € beschlagnahmt werden dürfen,
 - 2. § 47 Abs. 1 VStG mit der Maßgabe anwendbar, dass durch Strafverfügung Geldstrafen bis zum Betrag von 600 € festgesetzt werden dürfen,
 - 3. §§ 47 Abs. 2 und 49a VStG mit der Maßgabe anwendbar, dass durch Verordnung Geldstrafen bis zum Betrag von 600 € vorgesehen werden dürfen,
 - 4. § 50 VStG nicht anwendbar.
-(3) Die Organe der Zollwache werden ermächtigt, gemäß Abs. 2 Z 1 eine vorläufige Sicherheit festzusetzen und einzuheben sowie verwertbare Sachen zu beschlagnahmen. Zollstellen können auf Rechnung der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft Vignetten verkaufen.
+(3) Zollstellen können auf Rechnung der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft Vignetten verkaufen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40033325","since":"2003-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40074789","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Auskünfte aus der zentralen Kraftfahrzeugevidenz
-§ 30. (1) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Anfrage die Kennzeichen von Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen mitzuteilen, soweit dies zur automatischen Überwachung der Einhaltung der Vorschriften über die Entrichtung der fahrleistungsabhängigen Maut erforderlich ist.
-(2) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Anfrage unverzüglich, längstens innerhalb von zwei Werktagen, Name und Anschrift des Zulassungsbesitzers in elektronisch lesbarer Form mitzuteilen, soweit dies für Aufforderungen gemäß § 19 Abs. 3 erforderlich ist.
+§ 30. (1) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrzeugesetz 1967 der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Anfrage die kraftfahrzeugbezogenen Daten von Kraftfahrzeugen mitzuteilen, soweit es zur automatischen Überwachung der Einhaltung der Vorschriften über die Entrichtung der fahrleistungsabhängigen und zeitabhängigen Maut erforderlich ist.
+(2) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Anfrage unverzüglich, längstens innerhalb von zwei Werktagen, Name und Anschrift des Zulassungsbesitzers in elektronisch lesbarer Form mitzuteilen, soweit dies für Aufforderungen gemäß § 19 Abs. 4 erforderlich ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40033326","since":"2003-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40074790","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 8. Teil
 Übergangs- und Schlussbestimmungen
 Übergang zur fahrleistungsabhängigen Maut
-§ 31. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf Artikel 11 Abs. 3 der Richtlinie 1999/62/EG den Beginn der Einhebung der fahrleistungsabhängigen Maut durch Verordnung mit einem Monatsersten festzulegen, sobald eine zuverlässige Abwicklung der Bemautung und der Schutz personenbezogener Daten gewährleistet sind.
-(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat in der Mautordnung die aliquote Rückerstattung des Kaufpreises für Jahresvignetten zu regeln, die durch den Beginn der Einhebung der fahrleistungsabhängigen Maut vorzeitig ihre Gültigkeit verlieren.
-(3) Die Festsetzung der Mauttarife und die Ausnahmen von der Entgeltleistung auf den in § 10 Abs. 2 genannten Strecken bleiben durch die Bestimmungen dieses Gesetzes solange unberührt, als keine fahrleistungsabhängige Maut eingehoben wird.
-(4) Solange keine fahrleistungsabhängige Maut eingehoben wird, unterliegt die Benützung von Mautstrecken mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht mehr als 3,5 Tonnen, aber weniger als 12 Tonnen beträgt, und mit Omnibussen, deren höchstes zulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, der zeitabhängigen Maut. Für Anhänger, die von Omnibussen gezogen werden, ist keine zeitabhängige Maut zu entrichten.
-(5) Solange keine fahrleistungsabhängige Maut eingehoben wird, gelten
-- 1. mehrspurige Kraftfahrzeuge, die als Schlaf- oder Aufenthaltsraum eingerichtet sind (Wohnmobile), unabhängig von ihrem höchsten zulässigen Gesamtgewicht, und
-- 2. mehrspurige Kraftfahrzeuge, die noch nie zum Verkehr zugelassen waren und Probefahrt- oder Überstellungskennzeichen führen, unabhängig von ihrer Achsenzahl
-als solche, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt.
-(6) Nach Erwerb von Jahres-, Zweimonats- oder Zehntagesvignetten ist für die Benützung von Mautstrecken mit einer Fahrzeugkombination, die in eine höhere Kategorie fällt als jene, für welche die zeitabhängige Maut entrichtet wurde, eine Tageszusatzvignette zu erwerben. An Stelle der Anbringung am Fahrzeug ist das Mitführen der Tageszusatzvignette zulässig.
+§ 31. Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf Artikel 11 Abs. 3 der Richtlinie 1999/62/EG den Beginn der Einhebung der fahrleistungsabhängigen Maut durch Verordnung mit einem Monatsersten festzulegen, sobald eine zuverlässige Abwicklung der Bemautung und der Schutz personenbezogener Daten gewährleistet sind.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40033327","since":"2003-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40074791","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
-Straßenbenützungsabgabe
-§ 32. (1) Sobald eine fahrleistungsabhängige Maut für Kraftfahrzeuge und von diesen gezogene Anhänger, deren höchstes zulässiges Gesamtgewicht allein oder in Kombination 12 Tonnen oder mehr beträgt, eingehoben wird, darf entgegen § 2 Z 6 Straßenbenützungsabgabegesetz auch für die Benützung von Brücken, Tunneln und Gebirgspässen eine Straßenbenützungsabgabe nicht mehr erhoben werden.
-(2) Für die Benützung von Mautstrecken mit Fahrzeugen mit ausländischem Kennzeichen, für die zulässigerweise bereits eine Straßenbenützungsabgabe entrichtet wurde, ist keine zeitabhängige Maut zu entrichten.
+Straßensonderfinanzierungsgesetze
+§ 32. Die Benützung der in § 10 Abs. 2 genannten Mautabschnitte mit einspurigen Kraftfahrzeugen und mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, unterliegt der Bemautung nach den Bestimmungen des Arlberg Schnellstraßen-Finanzierungsgesetzes, BGBl. Nr. 113/1973, des Bundesgesetzes betreffend die Finanzierung der Autobahn Innsbruck-Brenner, BGBl. Nr. 135/1964, des Karawanken-Autobahn-Finanzierungsgesetzes, BGBl. Nr. 442/1978, des Pyhrn-Autobahn-Finanzierungsgesetzes, BGBl. Nr. 479/1971, und des Tauernautobahn-Finanzierungsgesetzes, BGBl. Nr. 115/1969.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40033328","since":"2003-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40074792","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 In-Kraft-Treten
 § 33. (1) Dieses Bundesgesetz tritt am 1. Jänner 2003 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch nicht vor 1. Jänner 2003 in Kraft treten. Gleiches gilt für die Mautordnung.
 (3) Mautaufsichtsorgane können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag bestellt und vereidigt werden. Sie dürfen jedoch ihre Tätigkeit erst am 1. Jänner 2003 aufnehmen.
+(4) §§ 6, 10 Abs. 3 und 15 Abs. 1 Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2006 treten mit 1. Juli 2006 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40033329","since":"2003-01-01"} -->
@@ -356,19 +349,19 @@ Verweisungen
 § 36. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Männer und Frauen in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40033332","since":"2003-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40074793","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Umsetzung von Richtlinien
-§ 37. Mit diesem Bundesgesetz wird die Richtlinie 1999/62/EG des Europäischen Parlaments und des Rates vom 17. Juni 1999 über die Erhebung von Gebühren über die Benützung bestimmter Verkehrswege durch schwere Nutzfahrzeuge, ABl. Nr. L 187 vom 20. Juli 1999, S. 42, umgesetzt.
+§ 37. Mit diesem Bundesgesetz werden die Richtlinien 1999/62/EG des Europäischen Parlaments und des Rates vom 17. Juni 1999 über die Erhebung von Gebühren über die Benützung bestimmter Verkehrswege durch schwere Nutzfahrzeuge, ABl. Nr. L 187 vom 20. Juli 1999 S. 42, und die Richtlinie 2004/52/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über die Interoperabilität elektronischer Mautsysteme in der Gemeinschaft, ABl. Nr. L 166 vom 30. April 2004 S. 124, in der Fassung der Berichtigung, ABl. Nr. L 200 vom 7. Juni 2004 S. 50, umgesetzt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40033333","since":"2003-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40074794","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Vollziehung
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich des § 1 Abs. 2, der §§ 9 bis 12, des § 13 Abs. 1 und 3, der §§ 14, 15, 19 und des § 31 Abs. 3 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. hinsichtlich des § 13 Abs. 2 erster und zweiter Satz der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
-- 3. hinsichtlich des § 29 der Bundesminister für Inneres für die Organe der Straßenaufsicht und der Bundesminister für Finanzen für die Organe der Zollwache, jeweils im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
-- 4. hinsichtlich des § 30 der Bundesminister für Inneres;
-- 5. hinsichtlich des § 32 der Bundesminister für Finanzen;
+- 1. hinsichtlich des § 1 Abs. 2, der §§ 9 bis 12, des § 13 Abs. 1 und 3, der §§ 14, 15, 19 und des § 32 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen;
+- 2. hinsichtlich des § 13 Abs. 2 erster und zweiter Satz der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
+- 3. hinsichtlich des § 29 Abs. 1 und 2 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
+- 4. hinsichtlich des § 29 Abs. 3 der Bundesminister für Finanzen;
+- 5. hinsichtlich des § 30 der Bundesminister für Inneres;
 - 6. im Übrigen der Bundesminister für Verkehr, Innovation und Technologie.
