@@ -114,7 +114,7 @@ language_status: "official"
 - 6. Gefahrenlehre.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40050723","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40075600","since":"2006-03-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Praktische Fahrprüfung**
 § 6. (1) Die praktische Fahrprüfung ist anhand des für die jeweilige Klasse vorgesehenen Prüfungsprotokolls gemäß der Anlage abzunehmen und hat folgende Teile zu umfassen:
@@ -137,7 +137,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 - 2. die für das Lenken des Fahrzeuges richtige Sitzstellung einzunehmen, den Motor in Gang zu setzen und die Lenkvorrichtung, die Bremsanlagen und die übrigen in Betracht kommenden Vorrichtungen richtig und sicher zu betätigen;
 - 3. eine gegebene Fahrtrichtung einzuhalten, auftauchenden Hindernissen auszuweichen, das Fahrzeug richtig einzuordnen, richtig zu überholen, mit der Betriebsbremsanlage des Fahrzeuges schnell anzuhalten, auf Steigungen und Gefällen anzufahren, rückwärts zu fahren und zu wenden sowie in Parklücken einzufahren und
 - 4. sich den Verkehrsvorschriften entsprechend zu verhalten.
-(8) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten. Am Ende der Prüfung sind Prüfungsdauer und -strecke in das Prüfungsprotokoll gemäß der Anlage einzutragen sowie die Wertung “bestanden” oder “nicht bestanden”. Im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls auszuhändigen.
+(8) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten. Am Ende der Prüfung sind Prüfungsdauer und –strecke in das Prüfungsprotokoll gemäß der Anlage 1 (Anm.: Anlage nicht darstellbar) einzutragen sowie die Wertung „bestanden“ oder „nicht bestanden“. Im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls auszuhändigen.
 (9) Die praktische Fahrprüfung darf vorzeitig abgebrochen werden:
 - 1. wenn der Kandidat durch seine Verhaltensweise (Verletzung von grundlegenden Verkehrsregeln) andere Verkehrsteilnehmer auf schwere Weise gefährdet hat oder eine solche Situation nur durch das Eingreifen des neben dem Kandidaten Sitzenden verhindert werden konnte;
 - 2. wenn sich die Gefährdung konkret ausgewirkt hat (Zusammenstoß);
@@ -145,6 +145,11 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 - 4. wenn der Kandidat es verlangt;
 - 5. zusätzlich bei Prüfungen für die Klasse A: wenn der Kandidat im Langsamfahrbereich stürzt oder so schwere Fahrfehler begeht, dass seine persönliche Sicherheit beim Fahren im Verkehr gefährdet erscheinen muss.
 (10) Die praktische Fahrprüfung ist abzubrechen, wenn dem Kandidaten nicht zugemutet werden kann, die Fahrt wegen eines unvorhergesehenen Ereignisses, wie etwa unverschuldeter Unfall, Witterungseinflüsse oder Fahrzeugdefekt, fortzusetzen. In diesem Fall kann der Kandidat bei der folgenden praktischen Prüfung verlangen, nur das Fahren im Verkehr zu wiederholen, falls die Überprüfungen am Fahrzeug und die Fahrübungen gemäß § 11 Abs. 4 Z 1 und 2 FSG abgelegt wurden.
+(11) Nach erfolgreich abgelegter praktischer Fahrprüfung hat der Fahrprüfer den vorläufigen Führerschein gemäß Anlage 2 (Anm.: Anlage nicht darstellbar) auszuhändigen. Wurden mehrere Klassen oder Unterklassen beantragt, so ist für jede Klasse oder Unterklasse, für die die Fahrprüfung bestanden wurde, ein vorläufiger Führerschein gemäß Anlage 2 (Anm.: Anlage nicht darstellbar) auszuhändigen. Wurden von mehreren beantragten Klassen oder Unterklassen nicht alle bestanden, so hat der Kandidat bekanntzugeben, ob für ihn ein Führerschein ausgestellt werden soll. Wünscht der Kandidat keine Ausstellung des Führerscheines, ist ihm kein Kostenblatt (Abs. 14) auszuhändigen. Die Entscheidung des Kandidaten ist gemeinsam mit dem Prüfungsergebnis vom Fahrprüfer im Führerscheinregister einzutragen. Sobald in diesem Fall der Produktionsauftrag für den Führerschein für die bestandene(n) Klasse(n) oder Unterklasse(n) erteilt wird, gilt der Antrag für die andere
+(n) Klasse(n) oder Unterklasse(n) als zurückgezogen.
+(12) Im Fall der Ausdehnung auf andere Klassen oder Unterklassen und der Erteilung der Lenkberechtigung gemäß § 23 Abs. 3 FSG hat der Kandidat spätestens nach Bestehen der praktischen Prüfung bekanntzugeben, ob er den bisherigen Führerschein bis zur Ausstellung des neuen Führerscheines behalten möchte. Entscheidet sich der Kandidat, den bisherigen Führerschein abzugeben, so hat der Fahrprüfer diesen entgegenzunehmen und binnen drei Tagen bei der Behörde abzuliefern. Der vorläufige Führerschein hat auch jene Klassen oder Unterklassen zu enthalten, die der Kandidat bereits besessen hat. Die Entscheidung des Kandidaten ist gemeinsam mit dem Prüfungsergebnis vom Fahrprüfer in das Führerscheinregister einzutragen.
+(13) (Anm.: Tritt mit 1.10.2006 in Kraft)
+(14) Der Fahrprüfer hat dem Kandidaten im Fall der bestandenen Fahrprüfung ein Kostenblatt gemäß Anlage 3 auszuhändigen, wobei der Zahlschein auch im oberen Drittel des Kostenblattes enthalten sein kann. Der Kandidat ist darüber in Kenntnis zu setzen, dass die auf dem Kostenblatt ausgewiesenen Gebühren unter Angabe der Antragsnummer zu entrichten sind. Mit der Inanspruchnahme der jeweiligen behördlichen Leistung wird die Gebühr fällig, sie ist jedoch erst nach erfolgreichem Absolvieren der praktischen Fahrprüfung für diese oder eine andere Klasse oder Unterklasse zu entrichten. Wurden mehrere Lenkberechtigungsklassen oder – unterklassen beantragt, aber nicht alle bestanden (Abs. 11 dritter Satz), so werden die Gebühren bis zum Erwerb aller beantragter Lenkberechtigungsklassen, höchstens aber 18 Monate gestundet, wenn der Kandidat keine sofortige Ausstellung eines Führerscheines wünscht. Spätestens 18 Monate nach der letzten Fahrprüfung sind alle noch nicht beglichenen Gebühren mit Bescheid vorzuschreiben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40050725","since":"2005-10-01","amended_by":"BGBl. II Nr. 115/2004"} -->
@@ -290,7 +295,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (3) Strebt ein Kandidat für die Fahrprüfung neben der Klasse B auch eine oder mehrere der Klassen C, C+E, D, D+E oder die Unterklassen C1 oder C1+E an, so darf die praktische Fahrprüfung für die Klasse B nicht am selben Tag stattfinden wie jene für die Klasse (n) C, C+E, D, D+E oder die Unterklassen C1 oder C1+E.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40026972","since":"2002-01-12","amended_by":"BGBl. II Nr. 15/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40075605","since":"2006-03-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
@@ -306,6 +311,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 - 3. für die entgangenen Dienstleistungen eines Fahrprüfers, der die Tätigkeit während seiner Dienstzeit ausübt, der Gebietskörperschaft, der dieser angehört, 65 vH der Gebühren der in Abs. 1 Z 2 und 3 genannten Beträge;
 - 4. für die Aufsicht über die theoretische Prüfung der Aufsichtsperson 20 vH der Gebühr gemäß Abs. 1 Z 1.
 (4) Für die Deckung des Aufwandes (Organisation, Gebührenabrechnung, Fahrprüferbestellung, Fahrprüferfortbildung) stehen dem Landeshauptmann oder der von diesem hiefür bestellten Stelle diejenigen Gebührenanteile zu, die nicht gemäß Abs. 3 anderweitig zuzuordnen sind, einschließlich der verfallenen Prüfungsgebühren.
+(5) Die Prüfungsgebühr ist gemeinsam mit den sonstigen anhand des Lenkberechtigungserteilungsverfahrens anfallenden Gebühren am Kostenblatt auszuweisen. Die Herstellung des Führerscheines darf erst veranlasst werden, wenn alle bislang angefallenen Gebühren, einschließlich jener fälliger Gebührenteile, die für jene Klassen oder Unterklassen angefallen sind, die vorerst nicht erteilt werden, entrichtet wurden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40075607","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
@@ -337,3 +343,32 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 **Anlage 1**
 (Anm.: Formular (Prüfungsprotokoll) nicht darstellbar, es wird daher auf die gedruckte Form bzw. auf das PDF-Format im RIS verwiesen:
 Bundesgesetzblatt II Nr. 246/2000 )
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40075610","since":"2006-03-01","amended_by":"BGBl. II Nr. 65/2006"} -->
+
+**Anlage 2**
+(Anm.: Anlage 2 (vorläufiger Führerschein) ist als PDF dokumentiert.)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40075611","since":"2006-03-01","amended_by":"BGBl. II Nr. 65/2006"} -->
+
+**Kostenblatt**
+**gem. § 11 Abs. 6b Führerscheingesetz**
+| Name: | Familienname, Vorname | DVR: 9999999 |
+| Geb. am: | TT.MM.JJJJ | Antragsnummer: 06/000000 |
+| Straße: | Straße 1 | Datum: TT.MM.JJJJJ |
+| PLZ/Ort: | 9999 Ort |
+Sie haben am TT.MM.JJJJ einen Antrag auf Erteilung der Lenkberechtigung für die Klasse(n) XX gestellt. Es sind folgende Kosten entstanden:
+| Kostenart | Betrag |
+| Führerscheingebühr | € | 0,00 |
+| Prüfgebühr | € | 0,00 |
+| Expressherstellung | € | 0,00 |
+| Gebühren Veröffentlichungen | € | 0,00 |
+| Summe: | € | 0,00 |
+**Achtung!**
+Falls Sie diesen Zahlschein nicht verwenden, sind die Kundendaten 980600000099 unbedingt als Verwendungszweck anzugeben, andernfalls kann der eingezahlte Betrag nicht zugeordnet werden und Sie erhalten unter Umständen den Scheckkartenführerschein nicht oder verspätet! Der mit diesem Kostenblatt ausgehändigte vorläufige Führerschein gilt für die Dauer von vier Wochen; diese Frist kann nicht verlängert werden.
+Erst nach korrekter Entrichtung sämtlicher auf diesem Kostenblatt angeführten Gebühren wird die Behörde die Herstellung des Scheckkartenführerscheines und die Zustellung an Sie veranlassen.
+Mit freundlichen Grüßen
+Ihre Verwaltungsbehörde
+/Dokumente/Bundesnormen/NOR40075611/image001.png
