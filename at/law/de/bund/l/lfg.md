@@ -272,36 +272,37 @@ Zur Ausübung der in § 25 angeführten Tätigkeiten ist eine Erlaubnis der Aust
 Zivilluftfahrer ist, wer gemäß § 26 die Erlaubnis besitzt, ein Zivilluftfahrzeug oder im Bereich der Zivilluftfahrt einen nicht nur für die Eigenrettung bestimmten Fallschirm im Fluge zu führen oder technisch zu bedienen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40059798","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40074797","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 28. Sonstiges ziviles Luftfahrtpersonal.
-Alle nicht unter § 27 fallenden, in der Zivilluftfahrt tätigen Personen im Sinne des § 25 bilden das sonstige zivile Luftfahrtpersonal. Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung zu bestimmen, welche Tätigkeiten die Zugehörigkeit zum sonstigen zivilen Luftfahrtpersonal begründen, und nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt die Voraussetzungen für die Erteilung der in § 26 vorgesehenen Erlaubnis festzulegen. Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtungen hiezu Regelungen verabschiedet haben, kann vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festgelegt werden, dass diese Regelungen anzuwenden sind. Die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, bleiben diesfalls unberührt. Die §§ 34 bis 36 und 38 sind sinngemäß anzuwenden. Weiters kann durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festgelegt werden, dass das Gutachten über die fachliche Befähigung auch von einer gemäß § 42 Abs. 2 oder 3 bewilligten Schule für sonstiges ziviles Luftfahrtpersonal erstattet werden kann. Eine Erlaubnis für sonstiges ziviles Luftfahrtpersonal darf von der zuständigen Behörde jedenfalls nur dann erteilt werden, wenn der Bewerber das erforderliche Mindestalter erreicht hat, verlässlich und fachlich befähigt ist.
+§ 28. (1) Alle nicht unter § 27 fallenden in der Zivilluftfahrt tätigen Personen im Sinne des § 25 bilden das sonstige zivile Luftfahrtpersonal. Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung zu bestimmen, welche Tätigkeiten die Zugehörigkeit zum sonstigen zivilen Luftfahrtpersonal begründen, und nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt die Voraussetzungen für die Erteilung der in § 26 vorgesehenen Erlaubnis festzulegen. Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtungen hierzu Regelungen verabschiedet haben, kann vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festgelegt werden, dass diese Regelungen anzuwenden sind.
+(2) Eine Erlaubnis für sonstiges ziviles Luftfahrtpersonal darf von der zuständigen Behörde jedenfalls nur dann erteilt werden, wenn der Bewerber das erforderliche Mindestalter erreicht hat, verlässlich, fachlich befähigt und, falls vom Bundesminister für Verkehr, Innovation und Technologie nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt mit Verordnung vorgeschrieben, tauglich ist. Die §§ 32 bis 35 und 37 bis 39 sind sinngemäß anzuwenden.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann mit Verordnung festlegen, dass das Gutachten über die fachliche Befähigung von sonstigem zivilen Luftfahrtpersonal auch von einer gemäß § 44 Abs. 6 oder 7 bewilligten Schule für sonstiges ziviles Luftfahrtpersonal erstattet werden kann.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40059799","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40074798","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 § 29. Arten und Gültigkeitsdauer der
 Zivilluftfahrerscheine.
 (1) Der zur Betätigung als Zivilluftfahrer erforderliche Zivilluftfahrt-Personalausweis ist der Zivilluftfahrerschein.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf die Arten der Zivilluftfahrzeuge, auf die Möglichkeiten ihrer Verwendung und auf die geistigen und körperlichen Anforderungen, die an einen Zivilluftfahrer zu stellen sind, die Arten und die Form der Zivilluftfahrerscheine sowie die Dauer und die Verlängerung ihrer Gültigkeit durch Verordnung festzulegen. Die Gültigkeitsdauer eines Zivilluftfahrerscheines darf drei Jahre nicht übersteigen.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf die Art der Zivilluftfahrzeuge, auf die Möglichkeiten ihrer Verwendung und auf die geistigen und körperlichen Voraussetzungen, die an einen Zivilluftfahrer zu stellen sind, die Arten und die Form der Zivilluftfahrerscheine einschließlich der mit den Zivilluftfahrerscheinen verbundenen Berechtigungen sowie die Dauer und die Verlängerung deren Gültigkeit durch Verordnung festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12157675","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 30","id":"NOR40074799","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 § 30. Voraussetzungen für die Erteilung eines Zivilluftfahrerscheines.
 (1) Ein Zivilluftfahrerschein ist zu erteilen, wenn der Bewerber
 - a) das erforderliche Mindestalter erreicht hat (§ 31),
 - b) verläßlich ist (§ 32),
 - c) körperlich und geistig tauglich ist (§ 33) und
-- d) fachlich befähigt ist (§ 34).
+- d) fachlich befähigt ist (§ 36).
 (2) Weist der Bewerber nach, daß er Inhaber eines Militärluftfahrerscheines ist, der zur Ausübung derselben Tätigkeiten wie der angestrebte Zivilluftfahrerschein berechtigt, so hat die Austro Control GmbH den Zivilluftfahrerschein ohne weiteres Ermittlungsverfahren zu erteilen, wenn der Bundesminister für Landesverteidigung dagegen keinen Einwand erhebt und die Erlangung des Militärluftfahrerscheines mindestens an die gleichen Voraussetzungen geknüpft ist wie die Erlangung des angestrebten Zivilluftfahrerscheines. Die Stellungnahme des Bundesminister für Landesverteidigung ist von der Austro Control GmbH von Amts wegen einzuholen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40059800","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40074800","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 31. Mindestalter.
-(1) Das Mindestalter für die Erlangung eines Zivilluftfahrerscheines beträgt mindestens 16 und höchstens 21 Jahre. Innerhalb dieses Rahmens hat der Bundesminister für Verkehr, Innovation und Technologie das Mindestalter für jede Art der Zivilluftfahrerscheine (§ 29) nach Maßgabe der für ihre Erlangung erforderlichen geistigen und körperlichen Reife durch Verordnung festzulegen.
-(2) Nicht eigenberechtigten Personen ist ein Zivilluftfahrerschein nur zu erteilen, wenn sie das Einverständnis ihres gesetzlichen Vertreters zur Einbringung des Antrages auf Erteilung des Zivilluftfahrerscheines nachgewiesen haben.
+**Mindestalter**
+§ 31. (1) Das Mindestalter für die Erlangung eines Flugschülerausweises oder eines Zivilluftfahrerscheines beträgt mindestens 15 und höchstens 21 Jahre. Innerhalb dieses Rahmens hat der Bundesminister für Verkehr, Innovation und Technologie das Mindestalter für jede Art der Zivilluftfahrerscheine, mit Zivilluftfahrerscheinen verbundenen Berechtigungen und Flugschülerausweisen nach Maßgabe der für ihre Erlangung erforderlichen geistigen und körperlichen Reife durch Verordnung festzulegen.
+(2) Nicht eigenberechtigten Personen ist ein Zivilluftfahrerschein oder ein Flugschülerausweis nur zu erteilen, wenn sie das Einverständnis ihres gesetzlichen Vertreters zur Einbringung des Antrages auf Erteilung des Zivilluftfahrerscheines nachgewiesen haben.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12145677","since":"1958-01-01"} -->
@@ -347,142 +348,145 @@ Flugmedizinische Stellen
 (2) Der Bewerber um ein Tauglichkeitszeugnis kann nach einer Mitteilung gemäß Abs. 1 bei der Austro Control GmbH oder der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde die Ausstellung des Tauglichkeitszeugnisses beantragen. Die Austro Control GmbH oder die auf Grund einer Übertragung gemäß § 140b zuständige Behörde hat in diesem Fall die Tauglichkeit des Bewerbers zu beurteilen und gegebenenfalls das entsprechende Tauglichkeitszeugnis auszustellen oder den Antrag mit Bescheid abzuweisen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40059803","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 36","id":"NOR40074804","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 36. Bestellung der Prüfer.
-(1) Die Mitglieder der Prüfungskommissionen sind vom Bundesminister für Verkehr, Innovation und Technologie jeweils auf die Dauer von drei Kalenderjahren zu bestellen. Sie sind auf die gewissenhafte und unparteiische Erfüllung ihrer Amtspflichten anzugeloben. Für jedes Mitglied ist ein Ersatzmann zu bestellen. Im Falle einer schwerwiegenden Verletzung ihrer Amtspflichten sind sie ihres Amtes zu entheben.
-(2) Zu Mitgliedern der Prüfungskommissionen dürfen nur fachkundige Bedienstete des Bundesministeriums für Verkehr, Innovation und Technologie und der Austro Control GmbH sowie Berufspiloten und Zivilfluglehrer bestellt werden. Der Vorsitzende der Prüfungskommission und dessen Stellvertreter sind dem Stande der Beamten des höheren Dienstes des Bundesministeriums für Verkehr, Innovation und Technologie oder des Bundesamtes für Zivilluftfahrt zu entnehmen.
+**Fachliche Befähigung, Zivilluftfahrerprüfung**
+§ 36. (1) Die für die Erteilung eines Zivilluftfahrerscheines erforderliche fachliche Befähigung (§ 30 Abs. 1 lit. a) ist nach der entsprechenden Ausbildung bei einer Zivilluftfahrerschule (§ 44) durch die Ablegung einer Prüfung nachzuweisen, die aus einem theoretischen und einem praktischen Teil zu bestehen hat (theoretische und praktische Zivilluftfahrerprüfung).
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stande der Wissenschaft entsprechend für die einzelnen Zivilluftfahrerscheine einschließlich der damit verbundenen Berechtigungen (§ 29 Abs. 2) die an die Ausbildung und fachliche Befähigung zu stellenden Anforderungen festzulegen.
+(3) Über die fachliche Befähigung zum Segelflieger, zum Fallschirmspringer, zum Piloten von Hänge- und Paragleitern sowie motorisierten Hänge- und Paragleitern ist von der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde ein schriftliches Gutachten zweier Zivilfluglehrer, welches auf Grund einer theoretischen und praktischen Prüfung des Bewerbers zu erstellen ist, einzuholen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40059804","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 37","id":"NOR40074805","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-**§ 37. Zivilluftfahrer-Prüfordnung.**
-(1) Der Bundesminister für Verkehr, Innovation und Technologie hat für die einzelnen Arten von Zivilluftfahrerscheinen (§ 29) nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stande der Wissenschaft entsprechend durch Verordnung die an die körperliche und geistige Tauglichkeit (§ 33) und an die fachliche Befähigung (§ 34) zu stellenden Anforderungen sowie die Art ihrer Nachweisung festzulegen (Zivilluftfahrer-Prüfordnung).
-(2) Soweit die in Abs. 1 vorgesehene Verordnung die körperliche und geistige Tauglichkeit betrifft, ist sie im Einvernehmen mit dem Bundesministerium für soziale Verwaltung zu erlassen.
+**Durchführung der Prüfung**
+§ 37. (1) Für jede Art von Zivilluftfahrerscheinen ist, sofern sich aus § 36 Abs. 3 oder aus einer Verordnung gemäß Abs. 2 nichts anderes ergibt, vom Bundesminister für Verkehr, Innovation und Technologie bei der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde eine eigene Prüfungskommission zu bilden, die aus einem Vorsitzenden und der erforderlichen Anzahl von sonstigen Prüfern besteht (Zivilluftfahrer-Prüfungskommissionen). Die Anzahl der Prüfer ist vom Bundesminister für Verkehr, Innovation und Technologie nach Maßgabe der sich aus den einzelnen Arten von Zivilluftfahrerscheinen ergebenden Berechtigungen durch Verordnung festzulegen.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie kann unter Bedachtnahme auf Erfordernisse der Sicherheit der Luftfahrt und der Zweckmäßigkeit bestimmen, ob und inwieweit theoretische Prüfungen durch die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde und praktische Prüfungen durch besonders qualifizierte, mit Bescheid der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde in ausreichender Anzahl zu ernennende Prüfer durchgeführt werden sollen.
+(3) Die Prüfungskommission (Abs. 1) beziehungsweise der gemäß Abs. 2 ernannte Prüfer hat nach Durchführung der Prüfung der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde in schriftlicher Form ein Gutachten über die fachliche Befähigung des Bewerbers zu übermitteln.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40059805","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 38","id":"NOR40074806","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 38. Prüfungstaxen und Prüfervergütungen.
-(1) Wer sich einer Zivilluftfahrerprüfung unterzieht, hat eine Prüfungstaxe zu entrichten. Die Prüfungstaxen sind unter Bedachtnahme auf die Arten der Zivilluftfahrerscheine und den mit der Prüfung verbundenen Aufwand durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzulegen. Das Höchstausmaß der Prüfungstaxe darf 109 Euro je Prüfungswerber nicht übersteigen.
-(2) Soweit in Abs. 3 nichts anderes bestimmt ist, gebührt den Prüfern für jede Prüfung eine Prüfervergütung, deren Höhe vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf den Umfang der Prüfungstätigkeit durch Verordnung zu bestimmen ist. Ferner haben die Prüfer Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie eines allfälligen Verdienstentganges nach den für Geschworene und Schöffen geltenden Bestimmungen.
-(3) Ob und inwieweit Bundesbediensteten für ihre Prüfertätigkeit eine Vergütung gebührt, richtet sich nach den dienstrechtlichen Vorschriften über die Zuerkennung von Entschädigungen für Nebentätigkeit.
+**Bestellung der Mitglieder von Zivilluftfahrer-Prüfungskommissionen**
+§ 38. (1) Die Mitglieder der Prüfungskommissionen gemäß § 37 Abs. 1 sind in ausreichender Anzahl vom Bundesminister für Verkehr, Innovation und Technologie oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde jeweils auf die Dauer von 3 Kalenderjahren zu bestellen. Sie sind auf die gewissenhafte und unparteiische Erfüllung ihrer Amtspflichten anzugeloben. Für jedes Mitglied ist ein Ersatzmann zu bestellen. Im Falle einer schwerwiegenden Verletzung ihrer Amtspflichten sind sie ihres Amtes zu entheben.
+(2) Zum Vorsitzenden der Prüfungskommission oder dessen Stellvertreter dürfen nur fachkundige Bedienstete des Bundesministeriums für Verkehr, Innovation und Technologie oder der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde bestellt werden. Diese haben ein abgeschlossenes juristisches oder technisches Hochschulstudium oder die Innehabung einer entsprechenden Erlaubnis gemäß § 26 nachzuweisen. Zu einfachen Mitgliedern von Prüfungskommissionen dürfen nur Inhaber einer entsprechenden Erlaubnis gemäß § 26 mit entsprechender Erfahrung bestellt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12157676","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 39","id":"NOR40074807","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 39. Anerkennung ausländischer Zivilluftfahrerscheine.
-(1) Ausländische Zivilluftfahrerscheine sind, sofern zwischenstaatliche Vereinbarungen nicht etwas anderes bestimmen, von der Austro Controll GmbH auf Antrag durch schriftlichen Bescheid anzuerkennen, wenn
-- a) im betreffenden Staat die Vorschriften über den Erwerb eines Zivilluftfahrerscheines mindestens die gleichen Anforderungen an Alter, Verläßlichkeit, Tauglichkeit und Befähigung stellen wie die entsprechenden österreichischen Vorschriften,
-- b) österreichische Zivilluftfahrerscheine in dem betreffenden anderen Staat anerkannt werden.
-(2) Österreichischen Staatsbürgern ist ein ausländischer Zivilluftfahrerschein außerdem nur dann anzuerkennen, wenn eine Prüfung durch die Austro Control GmbH die Verläßlichkeit des Bewerbers ergeben hat (§ 32).
-(3) Die Bestimmungen des § 33 Abs. 2 gelten sinngemäß.
+Prüfungstaxen und Prüfervergütungen
+§ 39. (1) Wer eine Zivilluftfahrerprüfung ablegt, hat eine Prüfungstaxe zu entrichten. Die Prüfungstaxen sind unter Bedachtnahme auf die Arten der Zivilluftfahrerscheine und den mit der Prüfung verbundenen Aufwand durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzulegen.
+(2) Soweit in Abs. 3 nichts anderes bestimmt ist, gebührt Mitgliedern der Prüfungskommissionen und gemäß § 37 Abs. 2 ernannten Prüfern eine Prüfervergütung, deren Höhe vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf den Umfang der Prüfungstätigkeit durch Verordnung zu bestimmen ist.
+(3) Ob und inwieweit Bundesbediensteten für ihre Prüfertätigkeit eine Vergütung gebührt, richtet sich nach den dienstrechtlichen Vorschriften über die Zuerkennung von Entschädigungen für Nebentätigkeit.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40044217","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 40","id":"NOR40074808","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 40. Widerruf und Untersagung.
-(1) Die Erlaubnis zur Ausübung der in § 25 angeführten Tätigkeiten ist von der Austro Control GmbH oder von der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde zu widerrufen, wenn eine der Voraussetzungen, die zur Erteilung der Erlaubnis geführt haben, nicht oder nicht mehr gegeben ist. Gleichzeitig ist die Rückgabe der hierüber ausgestellten Ausweise vorzuschreiben.
-(2) Die Ausübung der in § 25 angeführten Tätigkeiten ist zu untersagen, wenn und insolange dies erforderlich ist, um die betreffende Person von der Wiederholung einer nach diesem Bundesgesetz strafbaren Handlung oder Unterlassung abzuhalten.
+**Anerkennung ausländischer Erlaubnisse**
+§ 40. (1) Unbeschadet der Bestimmung des § 41 berechtigen ausländische Erlaubnisse zur Ausübung der in § 25 angeführten Tätigkeiten in Österreich, wenn
+- 1. die ausländische Erlaubnis von der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde durch Bescheid anerkannt worden ist (Abs. 2), oder
+- 2. die ausländische Erlaubnis auf Grund einer zwischenstaatlichen Vereinbarung als anerkannt gilt.
+(2) Ausländische Zivilluftfahrerscheine sind von der Austro Control GmbH oder der auf Grund einer Übertragung gemäß § 140b zuständigen Behörde auf Antrag durch schriftlichen Bescheid anzuerkennen wenn,
+- 1. im anderen Staat die Vorschriften über den Erwerb einer Erlaubnis mindestens die gleichen Anforderungen an Alter, Verlässlichkeit, Tauglichkeit und Befähigung stellen wie die entsprechenden österreichischen Vorschriften (Gleichwertigkeit) und
+- 2. die entsprechende österreichische Erlaubnis in dem anderen Staat anerkannt wird (Gegenseitigkeit).
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann für den Fall, dass das Erfordernis gemäß Abs. 2 Z 1 (Gleichwertigkeit) nicht erfüllt ist, durch Verordnung die für die Erreichung der Gleichwertigkeit durch den Bewerber zusätzlich zu erfüllenden Voraussetzungen festlegen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40074809","since":"2006-03-01"} -->
+
+**Ausländische Zivilluftfahrerscheine, Berechtigungen und Tauglichkeitszeugnisse gemäß Regelungen der Joint Aviation Authorities (JAA)**
+§ 41. Ausländische Zivilluftfahrerscheine, mit Zivilluftfahrerscheinen verbundene Berechtigungen, Prüferberechtigungen und flugmedizinische Tauglichkeitszeugnisse, welche in Einklang mit Regelungen der Joint Aviation Authorities (JAA) erlangt wurden, sind den entsprechenden im Einklang mit Regelungen der Joint Aviation Authorities (JAA) ausgestellten österreichischen Zivilluftfahrerscheinen, Berechtigungen und Tauglichkeitszeugnissen gleichgestellt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40059806","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 42","id":"NOR40074810","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-B. Schulung von zivilem Luftfahrtpersonal
-Ausbildungsbewilligung.
-§ 42. (1) Die Ausbildung von Zivilluftfahrern ist nur im Rahmen von Zivilluftfahrerschulen zulässig. Zur Führung von Zivilluftfahrerschulen sowie zu jeder Änderung ihres bescheidmäßig festgelegten Betriebsumfanges ist eine Bewilligung der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde erforderlich (Ausbildungsbewilligung). § 103 ist sinngemäß anzuwenden.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie kann nach Maßgabe des öffentlichen Interesses der Sicherheit der Luftfahrt durch Verordnung festlegen, ob und in welchem Umfang das sonstige zivile Luftfahrtpersonal im Rahmen von Schulen auszubilden ist oder ausgebildet werden kann. Diese Schulen sind von der Austro Control GmbH zu bewilligen. § 43 und § 46 lit. a und d sind anzuwenden. Beinhaltet die Bewilligung auch die Berechtigung zur Überprüfung der fachlichen Befähigung gemäß § 28, dann besteht diesbezüglich Betriebspflicht.
-(3) Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtungen Regelungen betreffend die Schulung von sonstigem zivilen Luftfahrtpersonal und die Genehmigungsvoraussetzungen für diese Schulen verabschiedet haben, kann durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festgelegt werden, dass diese Regelungen anzuwenden sind. Abs. 2 zweiter bis vierter Satz und die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, bleiben diesfalls unberührt.
+**Flugbuch**
+§ 42. Jeder Zivilluftfahrer und jeder Flugschüler hat zum Nachweis seiner Betätigung als Zivilluftfahrer beziehungsweise als Flugschüler ein Flugbuch zu führen. Dieses ist in seinen für den Nachweis der für die Erlangung und Verlängerung von Zivilluftfahrerscheinen oder damit verbundenen Berechtigungen erforderlichen fliegerischen Betätigung wesentlichen Teilen bei der Ausübung der in § 27 angeführten Tätigkeiten mitzuführen oder im Falle eines in elektronischer Form geführten Flugbuches der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde ohne ungebührliche Verzögerung vorzulegen. Der Bundesminister für Verkehr, Innovation und Technologie hat die näheren Einzelheiten zu Art, Form und Inhalt von Flugbüchern durch Verordnung festzulegen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40059807","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 43","id":"NOR40074811","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-Voraussetzungen der Ausbildungsbewilligung.
-§ 43. (1) Eine Ausbildungsbewilligung ist durch schriftlichen Bescheid zu erteilen, wenn der Bewilligungswerber
-- 1. die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum besitzt, seinen Wohnsitz (Sitz) im Inland hat oder, falls der Wohnsitz (Sitz) nicht im Inland gelegen ist, einen Zustellungsbevollmächtigten im Inland namhaft gemacht hat,
-- 2. verlässlich ist, und
-- 3. nachweist, dass er oder sein Geschäftsführer (§ 44 Abs. 4) die für die zuverlässige Führung einer Zivilluftfahrerschule erforderlichen Erfahrungen besitzt.
-(2) Voraussetzung für die Ausbildungsbewilligung ist außerdem, dass geeignete Lehrpläne und ein geeigneter Organisationsplan vorliegen, die den Erfordernissen der Ausbildung und der Sicherheit der Luftfahrt entsprechen. Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde kann die Verwendung bestimmter Lehrpläne vorschreiben.
-(3) Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies zur Gewährleistung einer geordneten Ausbildung oder sonst zur Wahrung der Sicherheit der Luftfahrt erforderlich ist.
+**Widerruf und Untersagung**
+§ 43. (1) Die Erlaubnis zur Ausübung der in § 25 angeführten Tätigkeiten ist von der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde zu widerrufen, wenn eine der Voraussetzungen, die zur Erteilung der Erlaubnis geführt haben, nicht mehr gegeben ist oder zum Zeitpunkt der Erteilung nicht gegeben war und der Mangel noch fortdauert.
+(2) Stellt die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde fest, dass eine der Voraussetzungen, die zur Erteilung einer gemäß § 40 anerkannten oder gemäß § 41 gleichgestellten ausländischen Erlaubnis geführt haben, nicht mehr vorliegt oder zum Zeitpunkt der Erteilung nicht gegeben war und der Mangel noch fortdauert, ist diese verpflichtet, der ausländischen Behörde, welche die Erlaubnis ausgestellt hat, diese Feststellungen mitzuteilen. Gegebenenfalls ist eine Untersagung gemäß Abs. 3 auszusprechen.
+(3) Die Ausübung der in § 25 angeführten Tätigkeiten ist zu untersagen, wenn und solange dies erforderlich ist, um die betreffende Person von der Begehung einer nach diesem Bundesgesetz strafbaren Handlung oder Unterlassung abzuhalten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40059808","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 44","id":"NOR40074812","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 44. Betriebsaufnahmebewilligung.
-(1) Der Betrieb einer Zivilluftfahrerschule darf erst aufgenommen werden, wenn die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde dies bewilligt hat (Betriebsaufnahmebewilligung). Dieser Bescheid ist schriftlich zu erteilen, andernfalls liegt ein mit Nichtigkeit bedrohter Fehler vor.
-(2) Die Betriebsaufnahmebewilligung ist dem Inhaber einer Ausbildungsbewilligung auf dessen Antrag zu erteilen, wenn er nachweist, daß ein geordneter Lehrbetrieb gewährleistet ist. Insbesondere hat der Bewilligungswerber nachzuweisen, daß
-- a) er auf einem Flugplatz über die erforderlichen Benützungsrechte, die nötigen technischen Einrichtungen und Unterrichtsräume verfügt,
-- b) für diesen Flugplatz ein Übungsbereich (§ 7) festgelegt wurde,
-- c) er Halter (§ 13) der für den Lehrbetrieb geeigneten Luftfahrzeuge ist, und
-- d) die für den Schulbetrieb erforderlichen und geeigneten Zivilfluglehrer zur Verfügung stehen.
-(3) Die Betriebsaufnahmebewilligung ist im Rahmen des Antrages für alle Arten von Ausbildungen zu erteilen, für welche die Zivilluftfahrerschule geeignet ist. Vor Entscheidung über den Antrag ist eine mündliche Verhandlung an Ort und Stelle durchzuführen.
-(4) Falls der Bewilligungswerber nicht selbst Fluglehrer ist, hat er einen für den Betrieb der Zivilluftfahrerschule verantwortlichen Geschäftsführer zu bestellen, der Zivilfluglehrer (§ 47) ist und die für die zuverlässige Führung einer Zivilluftfahrerschule erforderlichen Erfahrungen besitzt.
-(5) Die Bestimmung des § 43 Abs. 3 ist anzuwenden.
+**B. Schulung von zivilem Luftfahrtpersonal**
+**Ausbildung von zivilem Luftfahrtpersonal**
+§ 44. (1) Die Ausbildung von Zivilluftfahrern ist nur im Rahmen von Zivilluftfahrerschulen zulässig. § 103 ist sinngemäß anzuwenden.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und unter Bedachtnahme auf Art und Umfang der erforderlichen Ausbildung die Arten von Zivilluftfahrerschulen einschließlich deren Ausbildungsbefugnisse, die Erforderlichkeit eines Registrierungs- oder Genehmigungsverfahrens vor Aufnahme der Ausbildungstätigkeit (§§ 45, 46), die Voraussetzungen für eine solche Registrierung oder Genehmigung sowie die im Rahmen der Ausbildungstätigkeit einzuhaltenden Verpflichtungen mit Verordnung zu bestimmen.
+(3) Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde kann auf der Grundlage der Verordnungen gemäß § 36 Abs. 2 und Abs. 2 für die jeweiligen Arten von Zivilluftfahrerscheinen und damit verbundener Berechtigungen Ausbildungsinhalte einschließlich der von den Zivilluftfahrerschulen zu beachtenden Lehrpläne festlegen und in luftfahrtüblicher Weise kundmachen.
+(4) Der Bewerber um eine Registrierung oder Genehmigung einer Zivilluftfahrerschule hat unbeschadet der nach einer Verordnung gemäß Abs. 2 zu erfüllenden Voraussetzungen jedenfalls
+- 1. einen Wohnsitz oder Sitz im Inland zu haben, und
+- 2. seine Verlässlichkeit (§ 32) nachzuweisen.
+(5) Der Bundesminister für Verkehr, Innovation und Technologie kann mit Verordnung vorsehen, dass abweichend zu Abs. 4 Z 1 Ausbildungen in Zivilluftfahrerschulen mit Sitz außerhalb des Gebietes der Mitgliedstaaten der Joint Aviation Authorities (JAA) genehmigt werden können. In diesem Fall hat der Bewerber um eine Genehmigung einen Zustellbevollmächtigten im Inland namhaft zu machen.
+(6) Der Bundesminister für Verkehr, Innovation und Technologie kann nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt durch Verordnung festlegen, ob und in welchem Umfang das sonstige zivile Luftfahrtpersonal im Rahmen von Schulen auszubilden ist oder ausgebildet werden kann. Diese Schulen sind von der Austro Control GmbH zu bewilligen. Die §§ 46 bis 48 sind sinngemäß anzuwenden. Beinhaltet die Genehmigung auch die Berechtigung zur Überprüfung der fachlichen Befähigung gemäß § 28 Abs. 3, dann besteht diesbezüglich Betriebspflicht.
+(7) Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtungen Regelungen betreffend die Schulung von sonstigem zivilem Luftfahrtpersonal und die Genehmigungsvoraussetzungen für diese Schulen verabschiedet haben, kann durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festgelegt werden, dass diese Regelungen anzuwenden sind. Abs. 6 zweiter bis vierter Satz bleiben unberührt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40044221","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 45","id":"NOR40074813","since":"2006-03-01"} -->
 
-§ 45. Untersagung des Ausbildungsbetriebes.
-(1) Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde hat die Ausübung des Ausbildungsbetriebes zu untersagen, wenn eine der Voraussetzungen des § 44 nicht mehr gegeben ist oder im Zeitpunkt der Erteilung der Betriebsaufnahmebewilligung nicht gegeben war und dieser Mangel noch fortdauert.
-(2) Zugleich mit der Untersagung des Ausbildungsbetriebes hat die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde eine angemessene Frist zu bestimmen, innerhalb deren die festgestellten, die Untersagung begründenden Mängel zu beheben sind.
-(3) Ein gemäß Abs. 1 untersagter Ausbildungsbetrieb darf erst auf Grund einer neuerlichen Betriebsaufnahmebewilligung wiederaufgenommen werden. Die Bestimmung des § 44 Abs. 2 ist anzuwenden.
+**Registrierungsverfahren**
+§ 45. (1) Die Tätigkeit einer registrierten Zivilluftfahrerschule darf nach einem mit Eintragung abgeschlossenen Registrierungsverfahren (Abs. 2) bei der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde ausgeübt werden.
+(2) Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde hat auf Grund eines Antrages auf Registrierung die betreffende Zivilluftfahrerschule in ein zu diesem Zwecke von der zuständigen Behörde zu führendes öffentliches Register einzutragen und dies dem Bewerber schriftlich mitzuteilen, wenn festgestellt wird, dass die in § 44 Abs. 3 und der Verordnung gemäß § 44 Abs. 2 festgelegten Voraussetzungen erfüllt sind. Stellt die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde fest, dass die in § 44 Abs. 3 oder die in der Verordnung gemäß § 44 Abs. 2 festgelegten Voraussetzungen nicht erfüllt werden, ist der Antrag auf Registrierung mit Bescheid abzuweisen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40059809","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 46","id":"NOR40074814","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 46. Widerruf der Ausbildungsbewilligung.
-Die Ausbildungsbewilligung ist von der Austro Control GmbH oder von einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde zu widerrufen, wenn
-- a) eine der Voraussetzungen, die zur Erteilung der Ausbildungsbewilligung geführt haben, nicht oder nicht mehr gegeben ist oder eine Betriebspflicht gemäß § 42 Abs. 2 nicht erfüllt wird.
-- b) der Inhaber der Ausbildungsbewilligung nicht innerhalb eines Jahres, gerechnet vom Zeitpunkt der Zustellung der Ausbildungsbewilligung an, um die Betriebsaufnahmebewilligung angesucht hat, oder
-- c) die Betriebsaufnahmebewilligung rechtskräftig versagt worden ist, oder
-- d) der Ausbildungsbetrieb länger als ein Jahr geruht hat, oder
-- e) der Ausbildungsbetrieb gemäß § 45 untersagt wurde und die Mängel nicht fristgerecht behoben worden sind, oder
-- f) der Inhaber der Bewilligung unwiderruflich erklärt, den Ausbildungsbetrieb nicht mehr auszuüben.
+**Genehmigungsverfahren**
+§ 46. (1) Die Tätigkeit einer genehmigten Zivilluftfahrerschule darf nach einer durch schriftlichen Bescheid der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde erteilten Genehmigung ausgeübt werden.
+(2) Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde hat, sofern die in § 44 Abs. 3 und der Verordnung gemäß § 44 Abs. 2 festgelegten Voraussetzungen erfüllt sind, die entsprechende Genehmigung mittels schriftlichem Bescheid zu erteilen und die Zivilluftfahrerschule in das gemäß § 45 Abs. 2 zu führende Verzeichnis einzutragen.
+(3) Die Genehmigung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies zur Gewährleistung einer geordneten Ausbildung oder sonst zur Wahrung der Sicherheit der Luftfahrt erforderlich ist. Insbesondere kann die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde jederzeit die Verwendung bestimmter Lehrpläne vorschreiben.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40044223","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 47","id":"NOR40074815","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 47. Zivilfluglehrer.
-(1) Zur Betätigung als Zivilfluglehrer ist eine Erlaubnis der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde erforderlich. Diese Erlaubnis ist durch schriftlichen Bescheid zu erteilen (Zivilfluglehrerdiplom).
-(2) Das Zivilfluglehrerdiplom berechtigt den Inhaber, theoretischen und praktischen Unterricht an Zivilluftfahrerschulen zur Erlangung der in ihm bezeichneten Arten von Zivilluftfahrerscheinen zu erteilen.
+**Untersagung des Ausbildungsbetriebes**
+§ 47. (1) Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde hat die Ausübung des Ausbildungsbetriebes mit Bescheid zu untersagen, wenn
+- 1. eine der Voraussetzungen für eine Anmeldung (§ 45) oder Genehmigung (§ 46) nicht mehr gegeben ist oder im Zeitpunkt der Anmeldung oder Genehmigung nicht gegeben war und dieser Mangel noch fortdauert, oder
+- 2. im Rahmen des Ausbildungsbetriebes einzuhaltende Verpflichtungen nicht beachtet werden.
+(2) In dem Bescheid gemäß Abs. 1 ist eine angemessene Frist zu bestimmen, innerhalb derer die festgestellten, die Untersagung begründenden Mängel dauerhaft zu beheben sind.
+(3) Ein gemäß Abs. 1 untersagter Ausbildungsbetrieb darf erst dann wieder aufgenommen werden, wenn von der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde mit schriftlichem Bescheid die dauerhafte Behebung der die Untersagung begründenden Mängel festgestellt wurde.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12145693","since":"1958-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40074816","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 48. Voraussetzungen der Ausstellung eines
-Zivilfluglehrerdiploms.
-(1) Ein Zivilfluglehrerdiplom ist auszustellen, wenn der Bewerber
-- a) das 21. Lebensjahr vollendet hat,
-- b) einen Zivilluftfahrerschein jener Art besitzt, für dessen Erwerb er theoretischen und praktischen Unterricht erteilen will,
-- c) die erforderliche praktische Betätigung als Zivilluftfahrer nachweist (§ 49),
-- d) für die Lehrtätigkeit fachlich befähigt ist (§ 50).
-(2) Im Zivilfluglehrerdiplom ist der Umfang der Berechtigung im Rahmen des Antrages nach Maßgabe des Ergebnisses des Ermittlungsverfahrens zu bestimmen.
+**Widerruf der Registrierung oder Genehmigung**
+§ 48. Die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde hat die Eintragung (§ 45) oder die Genehmigung (§ 46) einer Zivilluftfahrerschule mit Bescheid zu widerrufen, wenn
+- 1. der Ausbildungsbetrieb gemäß § 47 untersagt wurde und der Mangel nicht fristgerecht behoben worden ist, oder
+- 2. der Inhaber der Zivilluftfahrerschule gegenüber der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde erklärt, den Ausbildungsbetrieb nicht mehr auszuüben.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40059810","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 49","id":"NOR40074817","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 49. Nachweis der praktischen Betätigung.
-Der Bundesminister für Verkehr, Innovation und Technologie hat nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stande der Wissenschaft entsprechend unter Bedachtnahme auf die einzelnen Arten von Zivilluftfahrerscheinen (§ 29) durch Verordnung festzulegen, welche praktische Betätigung als Luftfahrer zur Erlangung von Zivilfluglehrerdiplomen nachzuweisen ist.
+**Zivilfluglehrer**
+§ 49. (1) Zur Betätigung als Zivilfluglehrer ist eine Erlaubnis der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde erforderlich. Diese Erlaubnis ist durch schriftlichen Bescheid zu erteilen (Zivilfluglehrerberechtigung). Die Zivilfluglehrerberechtigung ist eine mit einem Zivilluftfahrerschein verbundene Berechtigung im Sinne von § 29 Abs. 2.
+(2) Der Zivilfluglehrer ist berechtigt, in dem in der Erlaubnis gemäß Abs. 1 bezeichneten Umfang praktischen Unterricht im Rahmen von Zivilluftfahrerschulen zu erteilen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40044224","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 50","id":"NOR40074818","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 50. Fachliche Befähigung, Zivilfluglehrerprüfung.
-(1) Über die fachliche Befähigung (§ 48 Abs. 1 lit. d) hat die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde ein Gutachten der zuständigen Zivilfluglehrer-Prüfungskommission (Abs. 2) einzuholen. Dieses Gutachten ist auf Grund einer Prüfung (Zivilfluglehrerprüfung) zu erstatten.
-(2) Bei der Austro Control GmbH oder bei einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde sind Zivilfluglehrer-Prüfungskommissionen zu bilden. Die Bestimmungen der §§ 35 bis 38 gelten sinngemäß.
+**Voraussetzungen für die Erteilung der Zivilfluglehrerberechtigung**
+§ 50. (1) Der Bewerber um eine Zivilfluglehrerberechtigung muss unbeschadet der nach einer Verordnung gemäß § 29 Abs. 2 zu erfüllenden Voraussetzungen jedenfalls
+- 1. das 18. Lebensjahr vollendet haben und
+- 2. einen Zivilluftfahrerschein beziehungsweise die mit einem Zivilluftfahrerschein verbundene Berechtigung besitzen, für dessen Erwerb er praktischen Unterricht erteilen will.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie kann unter Beachtung der Erfordernisse der Sicherheit der Luftfahrt mit Verordnung bestimmen, ob und inwieweit hinsichtlich des praktischen Unterrichtes mit Hilfe von Flugsimulatoren vom Erfordernis in Abs. 1 Z 2 abgesehen werden kann.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40044225","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 51","id":"NOR40074819","since":"2006-03-01"} -->
 
-§ 51. Zulassung zur praktischen Ausbildung.
-Personen, die sich der Ausbildung zum Zivilluftfahrer unterziehen wollen, bedürfen für die praktische Ausbildung an Bord eines Luftfahrzeuges im Fluge einer Erlaubnis der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde. Diese ist zu erteilen, wenn der Bewerber verläßlich und körperlich und geistig tauglich ist (§§ 32 und 33).
+**Zulassung zur praktischen Ausbildung (Flugschülerausweis)**
+§ 51. (1) Personen, die sich der Ausbildung zum Zivilluftfahrer unterziehen wollen, bedürfen für die praktische Ausbildung an Bord eines Luftfahrzeuges im Fluge einer Erlaubnis der Austro Control GmbH oder einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde. Diese Erlaubnis (Flugschülerausweis) ist zu erteilen, wenn der Bewerber das erforderliche Mindestalter erreicht hat (§ 31), verlässlich (§ 32) und tauglich (§ 33) ist.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie kann unter Beachtung der Erfordernisse der Sicherheit der Luftfahrt mit Verordnung bestimmen, ob und inwieweit im Falle von Fallschirmspringern, Piloten von Hänge- und Paragleitern sowie Piloten von motorisierten Hänge- und Paragleitern vom Erfordernis gemäß Abs. 1 abgesehen werden kann.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12145697","since":"1958-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40074820","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
-§ 52. Übungs- und Prüfungsflüge.
-(1) Übungs- und Prüfungsflüge ohne Begleitung eines Zivilfluglehrers, die im Rahmen der praktischen Ausbildung zum Zivilluftfahrer erforderlich sind, bedürfen keiner Erlaubnis nach diesem Bundesgesetz. Die Bestimmungen des § 51 bleiben unberührt.
-(2) Bei Übungs- und Prüfungsflügen in Begleitung eines Zivilfluglehrers gilt dieser als verantwortlicher Pilot (§ 125).
+**Übungs- und Prüfungsflüge, Alleinflüge**
+§ 52. (1) Übungs- und Prüfungsflüge im Rahmen der praktischen Ausbildung zum Zivilluftfahrer sind unter unmittelbarer Aufsicht und Anleitung eines dazu berechtigten Zivilfluglehrers (§ 44) durchzuführen. Dabei gilt dieser als verantwortlicher Pilot (§ 125).
+(2) Sind gemäß einer Verordnung auf Grund des § 36 Abs. 2 im Rahmen der praktischen Ausbildung Übungsflüge ohne Begleitung eines Zivilfluglehrers (Alleinflüge) erforderlich, ist keine gesonderte Erlaubnis nach diesem Bundesgesetz erforderlich. Die Zivilluftfahrerschule, in deren Rahmen die Alleinflüge stattfinden, hat sicherzustellen, dass dabei die Erfordernisse der Sicherheit der Luftfahrt beachtet werden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12145698","since":"1958-01-01"} -->
@@ -520,10 +524,10 @@ Der Bundesminister für Landesverteidigung hat durch Verordnung
 - b) nach Maßgabe der Erfordernisse der Verkehrssicherheit und der Landesverteidigung zu bestimmen, unter welchen Voraussetzungen Militärluftfahrt-Personalausweise ausgestellt werden dürfen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40067377","since":"2005-08-01","amended_by":"BGBl. I Nr. 98/2005"} -->
+<!-- {"label":"§ 57a","id":"NOR40074821","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 D. Gemeinschaftsrechtliche Bestimmungen
-§ 57a. (1) Soweit Bestimmungen über die Erteilung und den Widerruf einer Erlaubnis für sonstiges ziviles Luftfahrtpersonal oder einer Ausbildungsbewilligung für sonstiges ziviles Luftfahrtpersonal in der Verordnung (EG) Nr. 1592/2002 und in der auf Grund dieser Verordnung erlassenen Verordnung (EG) Nr. 2042/2003 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
+§ 57a. (1) Soweit Bestimmungen über die Erteilung, die Untersagung der Ausübung und den Widerruf einer Erlaubnis für sonstiges ziviles Luftfahrtpersonal oder einer Ausbildungsbewilligung für sonstiges ziviles Luftfahrtpersonal in der Verordnung (EG) Nr. 1592/2002 und in der auf Grund dieser Verordnung erlassenen Verordnung (EG) Nr. 2042/2003 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH. Die Bestimmungen über die Prüfungskommissionen gemäß § 37 Abs. 1 und 3, § 38 und § 39 sind sinngemäß anzuwenden
 (2) Soweit für die Anwendung der gemeinschaftsrechtlichen Bestimmungen gemäß Abs. 1 nationale Übergangsbestimmungen zulässig sind, sind diese vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festzulegen.
 
 ## § 58
@@ -1373,7 +1377,7 @@ Die Bestimmungen der Abs. 2 bis 4 sind sinngemäß anzuwenden.
 (3) Für die Überprüfung der Zuverlässigkeit gebührt dem Bund von den Unternehmen, für die diese Personen tätig werden, als Ersatz ein Pauschalbetrag. Hierzu hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres durch Verordnung einen Pauschalbetrag festzusetzen, der sich nach den durchschnittlichen Aufwendungen der Sicherheitsbehörden zu richten hat.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40074824","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
+<!-- {"label":"§ 141","id":"NOR40074825","since":"2006-03-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 § 141. Aufsicht.
 (1) Zivilluftfahrerschulen, Schulen für sonstiges ziviles Luftfahrtpersonal, Instandhaltungsbetriebe, Entwicklungsbetriebe, Herstellungsbetriebe, Instandhaltungshilfsbetriebe, Betriebe gemäß Anhang I, Unterabschnitt G, der Verordnung (EG) Nr. 2042/2003, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen und Luftverkehrsunternehmen unterliegen der Aufsicht der Behörde, die zur Erteilung der jeweiligen Genehmigung zuständig ist (Aufsichtsbehörde). Luftfahrtunternehmen unterliegen in Angelegenheiten des Flugbetriebes und in technischen Angelegenheiten der Aufsicht der Austro Control GmbH.
