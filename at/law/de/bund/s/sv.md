@@ -232,19 +232,6 @@ Zubereitungen ............................ 0,4000 g,
 so darf der Apotheker nach eingeholter Weisung des Arztes diese nachtragen. Gleichzeitig hat der Arzt in der Dokumentation der Verschreibung (§ 18 Abs. 3) diesen Nachtrag vorzunehmen und als Nachtrag kenntlich zu machen.
 (4) Fehlt die Angabe des Geburtsjahres (Abs. 1 Z 2), so hat der Apotheker dieses nach Feststellung zu ergänzen.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR40069404","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
-
-§ 20. (1) Einzelverschreibungen von Suchtgiften der Anhänge I, II und IV dieser Verordnung verlieren ihre Gültigkeit, wenn die Abgabe nicht spätestens 14 Tage nach dem auf ihnen angegebenen Ausstellungsdatum erfolgt.
-(2) Einzelverschreibungen von Suchtgiften der Anhänge I, II und IV dieser Verordnung sind, soweit es sich um Rezeptformulare der sozialen Krankenversicherung handelt, nach Abfertigung vom Apotheker oder hausapothekenführenden Arzt einzuziehen.
-(3) Bei jeder Abgabe eines suchtgifthaltigen Arzneimittels ist auf dem Rezept die Bezeichnung der Apotheke, der Tag der Abgabe und das Kennzeichen des Expedierenden zu vermerken.
-(4) Sofern der Verschreibende dies auf dem Rezept nicht ausdrücklich angeordnet hat, ist die wiederholte Abgabe von folgenden Zubereitungen verboten:
-- 1. Zubereitungen von Codein, die außerdem keinen anderen Wirkstoff enthalten;
-- 2. Zubereitungen des Anhanges III, sofern diese außerdem Stoffe enthalten, deren wiederholte Abgabe nach dem Rezeptpflichtgesetz verboten ist;
-- 3. Zubereitungen von Dihydrocodein;
-- 4. Zubereitungen von Methaqualon;
-- 5. Zubereitungen von Tramadol.
-
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40069405","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
 
