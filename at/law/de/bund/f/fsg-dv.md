@@ -341,7 +341,7 @@ nichtlinienmäßigen Personenverkehr - BO 1994; BGBl. Nr.
 **4. Abschnitt**
 **Mopedausweis**
 **Aussehen**
-§ 10. Der Mopedausweis hat nach Form und Inhalt dem Muster gemäß der Anlage 3 zu entsprechen; er ist grün. Die Herstellung von Mopedausweisen darf nur durch die Österreichische Staatsdruckerei AG erfolgen. Bei Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 223/2004 vorrätige Formulare von Mopedausweisen, die nicht der Anlage 3 entsprechen, dürfen weiter verwendet werden.
+§ 10. Der Mopedausweis hat nach Form und Inhalt dem Muster gemäß der Anlage 4 zu entsprechen; er ist grün. Die Herstellung von Mopedausweisen darf nur durch die Österreichische Staatsdruckerei AG erfolgen. Bei In-Kraft-Treten dieser Verordnung in der Fassung BGBl. II Nr. 223/2004 vorrätige Formulare von Mopedausweisen, die nicht der Anlage 4 entsprechen, dürfen weiter verwendet werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12157977","since":"1997-11-01"} -->
@@ -572,3 +572,9 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 
 **Anlage 3**
 (Anm.: Anlage (Muster) nicht darstellbar)
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40075662","since":"2006-03-01"} -->
+
+**Anlage 4**
+(Anm.: Anlage 4 ist als PDF dokumentiert.)
