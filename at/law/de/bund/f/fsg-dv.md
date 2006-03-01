@@ -13,33 +13,47 @@ language_status: "official"
 # Führerscheingesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12157967","since":"1997-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40075648","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **1. Abschnitt**
 **Merkmale und Eintragungen in den Führerschein**
 **Aussehen des Führerscheines**
-§ 1. (1) Der Führerschein hat nach Form und Inhalt dem Muster der Anlage 1 zu entsprechen; seine Farbe ist rosa; seine Gesamtabmessungen haben zu betragen:
-- 1. Höhe: 106 mm und
-- 2. Breite: 222 mm.
-(2) Im Führerschein sind Kopierschutzraster sowie weitere Merkmale einzudrucken, die nach dem letzten Stand der Technik schwer nachgeahmt oder vervielfältigt werden können. Das Führerscheinmaterial muß ein Wasserzeichen beinhalten. Die Führerscheine dürfen nur von der Österreichischen Staatsdruckerei AG hergestellt werden.
-(3) Über die Seite 2 ist nach dem Ausfüllen und der Unterschrift des Führerscheinbesitzers von der Behörde eine selbsthaftende Folie anzubringen, die sich nicht ohne Beschädigung der auf dieser Seite enthaltenen Angaben und des Lichtbildes ablösen läßt. Das Lichtbild des Führerscheinbesitzers darf nicht höher als 40 mm und nicht breiter als 32 mm sein.
+§ 1. (1) Der Führerschein hat aus Polycarbonat zu bestehen und nach Form und Inhalt dem Muster der Anlage 1 zu entsprechen. Die äußeren Merkmale des Trägermaterials des Führerscheines hat den ISO-Normen 7810 und 7816-1 zu entsprechen.
+(2) Das Trägermaterial hat folgende Fälschungssicherheitsmerkmale zu beinhalten:
+- 1. Kartenträger ohne optische Aufheller,
+- 2. Sicherheitsuntergrundmuster unter Verwendung von Irisdruck, Mehrfarben-Sicherheitsdruckfarbe und Positiv- und Negativ-Guillochendruck. Das Muster muss einen komplexen Aufbau mit mindestens zwei Spezialfarben haben und darf nicht aus Primärfarben bestehen.
+- 3. optisch variable Komponenten,
+- 4. Lasergravur,
+- 5. der Sicherheitsuntergrund muss das Lichtbild zum Teil am Rand überlappen,
+- 6. variable Laserbilder,
+- 7. sichtbare und transparente UV-Fluoreszenzfarbe und
+- 8. irisierender Druck.
+Die Führerscheine sind von der Österreichischen Staatsdruckerei herzustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40052144","since":"2004-07-01","amended_by":"BGBl. II Nr. 223/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40075649","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **Eintragungen in den Führerschein**
-§ 2. (1) Die Behörde hat einzutragen
-- 1. auf Seite 3
-  - a) die Klassen und Unterklassen, für die die Lenkberechtigung erteilt wird, und
-  - b) das Datum der Erteilung der Lenkberechtigung für die jeweilige Klasse oder Unterklasse;
-- 2. auf Seite 4
-  - a) bei befristeten Lenkberechtigungen das Ende der Gültigkeitsdauer der jeweiligen Lenkberechtigung,
-  - b) allfällige Zahlencodes gemäß Abs. 2, wobei harmonisierte gemäß Abs. 3 den nationalen gemäß Abs. 4 voranzustellen sind, und unmittelbar hinter jeder Eintragung das Dienstsiegel anzubringen ist;
-- 3. auf Seite 5 auf Antrag des Führerscheinbesitzers die Blutgruppe;
-- 4. auf Seite 6
-  - a) die Lenkberechtigung für die Klasse F sowie die vorgezogene Lenkberechtigung für die Klasse B, die nur innerhalb Österreichs gültig sind, mit dem Datum des Beginns und eines allfälligen Endes der Gültigkeit;
-  - b) der neue Ort des Hauptwohnsitzes des Führerscheinbesitzers im Falle eines Wechsels des Hauptwohnsitzes gemäß § 14 Abs. 5 FSG; dies gilt auch für Angehörige eines EWR-Staates, die ihren Hauptwohnsitz nach Österreich verlegen, wenn die Eintragung des Wohnortes in deren nationalen Führerschein vorgesehen ist.
-(2) Die Behörde hat für die in § 13 Abs. 2 FSG genannten Eintragungen Zahlencodes gemäß den Abs. 3 und 4 zu verwenden. Soweit die Codes ergänzende Angaben vorsehen, sind diese in Klammern neben den Codes auf Grund des Einzelfalles einzutragen.
+§ 2. (1) Der Führerschein enthält:
+- 1. auf Seite 1 mit der aus der Anlage 1 (Anm.: Anlage nicht darstellbar) ersichtlichen Nummerierung
+  - a) Familienname des Führerscheinbesitzers,
+  - b) Vorname(n) des Führerscheinbesitzers,
+  - c) Geburtsdatum und –ort des Führerscheinbesitzers,
+  - d) Ausstellungsdatum des Führerscheines,
+  - e) Anstelle des Ablaufdatums des Führerscheines einen Querstrich,
+  - f) die Ausstellungsbehörde,
+  - g) die Führerscheinnummer,
+  - h) ein Lichtbild, mit einer Höhe zwischen 36 und 45 mm und einer Breite zwischen 28 und 35 mm, wobei der Kopf erkennbar und vollständig abgebildet sein muss,
+  - i) die Unterschrift des Führerscheinbesitzers,
+  - j) die Klassen, die der Führerscheinbesitzer zu lenken berechtigt ist;
+- 2. auf Seite 2 mit der aus Anlage 1 (Anm.: Anlage nicht darstellbar) ersichtlichen Nummerierung
+  - a) die Fahrzeugklassen oder –unterklassen, die der Führerscheinbesitzer zu lenken berechtigt ist, wobei die Klasse F in einer anderen Schrifttype zu drucken ist,
+  - b) das Datum der erstmaligen Erteilung der jeweiligen Klasse,
+  - c) das Datum, an dem die jeweilige Lenkberechtigungsklasse ungültig wird, bei unbefristeter Gültigkeit einen Querstrich,
+  - d) gegebenenfalls Zusatzangaben oder Einschränkungen mittels der in Abs. 3 genannten Zahlencodes; Zahlencodes, die für alle Klassen gelten, können auch unter der für Klasse F bestimmten Reihe gedruckt werden.
+  - e) ein Feld, in das bei der Verlegung des ordentlichen Wohnsitzes in einen anderen Mitgliedstaat der Aufnahmemitgliedstaat Angaben aufnehmen kann, die für die Verwaltung des Führerscheines erforderlich sind;
+- 3. auf Seite 1 die Aufschrift „Modell der Europäischen Gemeinschaften“ und die Aufschrift „Führerschein“ in allen Sprachen der Europäischen Gemeinschaft in rosafarbenem Druck als Hintergrund des Führerscheines. Im Übrigen muss ausreichend Raum für die eventuelle Einführung eines Microprozessors frei bleiben.
+(2) Die Behörde hat für die in § 13 Abs. 5 FSG genannten Eintragungen Zahlencodes gemäß den Abs. 3 und 4 zu verwenden. Soweit die Codes ergänzende Angaben vorsehen, sind diese in Klammern neben den Codes auf Grund des Einzelfalles einzutragen.
 (3) Für Eintragungen in den Führerschein stehen folgende durch Gemeinschaftsrecht harmonisierte Zahlencodes und Untercodes zur Verfügung:
 LENKER (medizinische Gründe)
 01. Korrektur des Sehvermögens und/oder Augenschutz
@@ -221,22 +235,17 @@ nichtlinienmäßigen Personenverkehr - BO 1994; BGBl. Nr.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40052145","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40075650","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **Vorgangsweise bei der Eintragung**
-§ 3. (1) Die Ausstellung des Führerscheines für die erteilten Lenkberechtigungen ist so vorzunehmen, daß auf Seite 3 des Führerscheines die Rubriken jener Fahrzeugklassen, für die keine Lenkberechtigung erteilt wird, durchzukreuzen oder durchzulochen sind. Die Schrift darf nicht wasserlöslich oder auf andere Weise entfernbar sein.
-(2) Bei der Entziehung der Lenkberechtigung einer oder mehrerer Klassen oder Unterklassen sind, sofern zumindest eine Klasse aufrecht bleibt, die Rubriken jener Fahrzeugklassen, für die die Lenkberechtigung entzogen wird, durchzukreuzen oder durchzulochen. Dies gilt auch für den Verzicht auf die Lenkberechtigung einer oder mehrerer Klassen oder Unterklassen.
-(3) Das Datum der Ersterteilung einer Lenkberechtigung ist für jede Klasse oder Unterklasse bei der Ausstellung von Duplikatführerscheinen oder einem Umtausch gemäß § 40 Abs. 2 oder 4 FSG auf Seite 3 erneut einzutragen. Bei der Erteilung einer Lenkberechtigung gemäß § 23 Abs. 3 FSG ist außerdem der Code 70 sowie in Klammern das internationale Unterscheidungszeichen des Staates einzutragen, der die ausländische Lenkberechtigung erteilt hat.
-(4) Bei Erteilung der Lenkberechtigung der Klasse A an Personen, die das 21. Lebensjahr noch nicht vollendet haben, ist auf Seite 3 des Führerscheines bei der für die Vorstufe A vorgesehenen Reihe in der Spalte “vom” das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse A das Datum der Erteilung der Lenkberechtigung der Klasse A gemäß § 18 Abs. 1 letzter Halbsatz
-FSG.
-(5) Bei Erteilung einer Lenkberechtigung der Klasse C an Personen, die die Voraussetzungen nach § 20 Abs. 2 Z 1 oder 2 FSG nicht erfüllen, ist auf Seite 3 des Führerscheines bei der Unterklasse C1 in der Spalte “vom” das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C das Datum des 21. Geburtstages des Führerscheinbesitzers. Auf Seite 4 des Führerscheines ist unter der Spalte “bis zum” bei der Unterklasse C1 das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet zehn Jahre ab Erteilung der Lenkberechtigung für die Unterklasse C1 und bei der Klasse C das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet fünf Jahre ab der Vollendung des 21. Lebensjahres des Führerscheinbesitzers, einzutragen (§ 20 Abs. 3 erster Satz FSG). Anlässlich der ersten Wiederholungsuntersuchung für die Klasse C sind die Gültigkeitsdauer für die Klasse C und die Unterklasse C1 gleichzuschalten.
-(6) Besitzern einer Lenkberechtigung der Klasse C, die vor Inkrafttreten des FSG erteilt wurde, ist bei der Neuausstellung des Führerscheines anläßlich der ärztlichen Kontrolluntersuchung gemäß § 20 Abs. 4 FSG oder aus anderen Gründen der nationale Zahlencode 105 einzutragen.
-(7) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag der Zahlencode 111 einzutragen, wenn die Voraussetzungen des § 2 Abs. 1 Z 2 lit. c FSG und des § 7 erfüllt sind.
-(8) Wird die Lenkberechtigung für die Klassen A, B und B+E auf Grund ärztlicher Gutachten befristet, können wiederholte Verlängerungen der Gültigkeitsdauer des Führerscheines auch in jene Reihen auf Seite 4 des Führerscheines eingetragen werden, die unterhalb jener der Lenkberechtigung für die Klassen A und B liegen.
-(9) Eintragungen der Codes 101.01 bis 101.06 sind anlässlich einer etwaigen Neuausstellung des Führerscheines durch die entsprechenden Codes gemäß § 2 Abs. 3 zu ersetzen. Dabei ist unter Anwendung der §§ 7 und 8 der Führerscheingesetz-Gesundheitsverordnung, BGBl. II Nr. 322/1997 in der geltenden Fassung, für die Codes 101.01 bis 101.04 der Code 01 mit einem entsprechenden Untercode zu verwenden, wenn das in § 7 Abs. 2 der Führerscheingesetz-Gesundheitsverordnung genannte Sehvermögen ohne Sehbehelf nicht erreicht wird. Dies ist durch eine ärztliche Untersuchung zu klären. Für Code 101.05 ist Code 43 gegebenenfalls mit einem Untercode zu verwenden. Für Code 101.06 ist Code 43.01 zu verwenden.
+§ 3. (1) Das Datum der Ersterteilung einer Lenkberechtigung ist für jede Klasse oder Unterklasse bei der Ausstellung von Duplikatführerscheinen oder einem Umtausch gemäß § 40 Abs. 2 oder 4 FSG auf Seite 2 in Spalte 10 erneut einzutragen. Im Fall der Wiedererteilung der Lenkberechtigung ist das Datum der Wiedererteilung einzutragen. Bei der Erteilung einer Lenkberechtigung gemäß § 23 Abs. 3 FSG ist außerdem der Code 70 sowie in Klammern das internationale Unterscheidungszeichen des Staates einzutragen, der die ausländische Lenkberechtigung erteilt hat.
+(2) Bei Erteilung der Lenkberechtigung der Klasse A an Personen, die das 21. Lebensjahr noch nicht vollendet haben, ist auf Seite 2 des Führerscheines bei der für die Vorstufe A vorgesehenen Reihe in der Spalte „10“ das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse A das Datum der Erteilung der Lenkberechtigung der Klasse A gemäß § 18 Abs. 1 letzter Halbsatz FSG.
+(3) Bei Erteilung einer Lenkberechtigung der Klasse C an Personen, die die Voraussetzungen nach § 20 Abs. 2 Z 1 oder 2 FSG nicht erfüllen, ist auf Seite 2 des Führerscheines bei der Unterklasse C1 in der Spalte „10“ das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C das Datum des 21. Geburtstages des Führerscheinbesitzers. Auf Seite 2 des Führerscheines ist unter der Spalte „11“ bei der Unterklasse C1 das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet zehn Jahre ab Erteilung der Lenkberechtigung für die Unterklasse C1 und bei der Klasse C das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet fünf Jahre ab der Vollendung des 21. Lebensjahres des Führerscheinbesitzers, einzutragen (§ 20 Abs. 3 erster Satz FSG). Anlässlich der ersten Wiederholungsuntersuchung für die Klasse C sind die Gültigkeitsdauer für die Klasse C und die Unterklasse C1 gleichzuschalten.“
+(4) Besitzern einer Lenkberechtigung der Klasse C, die vor In-Kraft-Treten des FSG erteilt wurde, ist bei der Neuausstellung des Führerscheines anlässlich der ärztlichen Kontrolluntersuchung gemäß § 20 Abs. 4 FSG oder aus anderen Gründen der nationale Zahlencode 105 einzutragen.
+(5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 2 lit. c FSG und des § 7 erfüllt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12157970","since":"1997-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40075651","since":"2006-03-01","amended_by":"BGBl. II Nr. 274/2009"} -->
 
 **Neuausstellung des Führerscheines**
 § 4. Ein neuer Führerschein oder Duplikatführerschein ist gemäß § 15 Abs. 2 Z 3 FSG insbesondere in folgenden Fällen auszustellen:
@@ -248,12 +257,12 @@ FSG.
 - 4. nach Ablauf der Entziehungsdauer der Lenkberechtigung für eine oder mehrere Klassen oder Unterklassen, sofern zumindest eine Klasse aufrecht geblieben war.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40005423","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40075652","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **2. Abschnitt**
 **Antrag auf Erteilung einer Lenkberechtigung**
 **Antragstellung**
-§ 5. Der Antrag auf Erteilung, Ausdehnung, Umschreibung oder Verlängerung einer Lenkberechtigung oder der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen.
+§ 5. Der Antrag auf Erteilung oder Ausdehnung einer Lenkberechtigung ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen, der Antrag auf Umschreibung oder Verlängerung einer Lenkberechtigung, der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG oder der Antrag auf Eintragung des Zahlencodes 111 ist mit einem Formblatt, das die in der Anlage 3 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40049459","since":"2004-01-21","amended_by":"BGBl. II Nr. 42/2004"} -->
@@ -300,11 +309,10 @@ FSG.
   - 14. eine Bescheinigung über die Teilnahme an einem Grundlehrgang für Zivildienstleistende.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12157973","since":"1997-11-01"} -->
+<!-- {"label":"§ 7","id":"NOR40075653","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
 
-**Berechtigung zum Lenken von Krafträdern mit einer**
-**Lenkberechtigung für die Klasse B**
-§ 7. (1) Einem Antrag auf Eintragung des Zahlencodes 111 gemäß § 3 Abs. 7 sind Bestätigungen beizulegen, daß der Antragsteller in einem Ausmaß von insgesamt sechs Stunden praktische Fahrübungen gemäß Abs. 2 auf Krafträdern mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW durchgeführt hat. Diese Fahrübungen können in Fahrschulen und bei Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, durchgeführt werden. Fahrübungen auf Straßen mit öffentlichem Verkehr dürfen jedoch nur unter Anleitung eines Fahrlehrers durchgeführt werden.
+**Berechtigung zum Lenken von Krafträdern mit einer Lenkberechtigung für die Klasse B**
+§ 7. (1) Einem Antrag auf Eintragung des Zahlencodes 111 gemäß § 3 Abs. 5 sind Bestätigungen beizulegen, dass der Antragsteller in einem Ausmaß von insgesamt sechs Stunden praktische Fahrübungen gemäß Abs. 2 auf Krafträdern mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW durchgeführt hat. Diese Fahrübungen können in Fahrschulen und bei Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, durchgeführt werden. Fahrübungen auf Straßen mit öffentlichem Verkehr dürfen jedoch nur unter Anleitung eines Fahrlehrers durchgeführt werden.
 (2) Die praktischen Fahrübungen müssen insbesondere folgende Übungen beinhalten:
 - 1. aus dem Stand mit dem Motorrad eine enge Rechtskurve fahren;
 - 2. einen etwa acht Schritte durchmessenden Kreis fahren, wobei richtige Blickführung und gleichmäßiges Gasgeben Voraussetzung sind;
@@ -334,7 +342,7 @@ FSG.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk “gilt nicht in Österreich” anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Hauptwohnsitzes diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40052147","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40075657","since":"2006-03-01"} -->
 
 **4. Abschnitt**
 **Mopedausweis**
@@ -554,19 +562,19 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BGBl. II Nr. 66/2006 entsprechen, sind weiterhin gültig.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40052152","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40075659","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **Anlage 1**
-(Anm.: Anlage (Muster) nicht darstellbar)
+(Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40005439","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
+<!-- {"label":"Anl. 2","id":"NOR40075660","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **Anlage 2**
 (Anm.: Anlage (Formular) wird nicht dargestellt)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40052153","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
+<!-- {"label":"Anl. 3","id":"NOR40075661","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
 
 **Anlage 3**
 (Anm.: Anlage (Muster) nicht darstellbar)
