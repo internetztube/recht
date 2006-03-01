@@ -36,13 +36,14 @@ language_status: "official"
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40067460","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Inhalt und Umfang der Berufsreifeprüfung
+**Inhalt und Umfang der Berufsreifeprüfung**
 § 3. (1) Die Berufsreifeprüfung umfaßt folgende Teilprüfungen:
 - 1. Deutsch: eine fünfstündige schriftliche Klausurarbeit mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 2. Mathematik (bzw. Mathematik und angewandte Mathematik): eine vierstündige schriftliche Klausurarbeit mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 3. Lebende Fremdsprache: nach Wahl des Prüfungskandidaten eine fünfstündige schriftliche Klausurarbeit oder eine mündliche Prüfung mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 4. Fachbereich: eine fünfstündige schriftliche Klausurarbeit über ein Thema aus dem Berufsfeld des Prüfungskandidaten (einschließlich des fachlichen Umfeldes) und eine diesbezügliche mündliche Prüfung mit dem Ziel einer Auseinandersetzung auf höherem Niveau.
 (2) Die Prüfung gemäß Abs. 1 Z 3 bzw. Z 4 entfällt für Personen, die eine nach Inhalt, Prüfungsform, Prüfungsdauer und Niveau gleichwertige Prüfung erfolgreich abgelegt haben. Der zuständige Bundesminister hat durch Verordnung jene Meister-, Befähigungs- und sonstigen Prüfungen festzulegen, die diesen Anforderungen entsprechen.
+(3) Die Teilprüfung gemäß Abs. 1 Z 4 kann auch über ein Thema abgelegt werden, das sowohl der beruflichen Tätigkeit des Prüfungskandidaten als auch dem Ausbildungsziel einer berufsbildenden höheren Schule zugeordnet werden kann.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40067461","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
