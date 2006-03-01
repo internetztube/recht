@@ -42,7 +42,7 @@ diese Fahrzeuge unterliegen jedoch den Bestimmungen der Abs. 5 und 6 sowie § 37
 Ein Mopedausweis gemäß § 31 Abs. 3a berechtigt auch zum Lenken von in Z 2 und 4 genannten Kraftfahrzeugen. Der Besitz eines Mopedausweises zum Lenken von in Z 2 bis 4 genannten Kraftfahrzeugen ist nicht erforderlich, wenn der Lenker im Besitz einer Lenkberechtigung ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40063407","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40071501","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Umfang der Lenkberechtigung**
 § 2. (1) Die Lenkberechtigung darf nur für folgende Klassen und Unterklassen von Kraftfahrzeugen gemäß § 2 KFG 1967 erteilt werden:
@@ -88,7 +88,7 @@ jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 50 km/h sowie
 - 4. Klasse B+E: Anhänger, die nicht unter Z 2 lit. a oder b fallen;
 - 5. Klassen C+E und D+E: alle Anhänger;
 - 6. Unterklasse C1+E: unbeschadet des Artikels 5 der Verordnung (EWG) Nr. 3820/85 des Rates vom 20. Dezember 1985 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S 1 ff, andere als leichte Anhänger, sofern die höchste zulässige Gesamtmasse des Anhängers die Eigenmasse des Zugfahrzeuges nicht übersteigt, wobei die Summe der höchsten zulässigen Gesamtmassen 12 000 kg nicht übersteigen darf;
-- 7. Klasse F: in Verbindung mit einem in Abs. 1 Z 6 lit. a, b oder d genannten Zugfahrzeug: alle Anhänger; in Verbindung mit einem in Abs. 1 Z 6 lit. c und f genannten Zugfahrzeug:
+- 7. Klasse F: in Verbindung mit einem in Abs. 1 Z 6 lit. a, b oder d genannten Zugfahrzeug: alle Anhänger; in Verbindung mit einem in Abs. 1 Z 6 lit. c und g genannten Zugfahrzeug:
 Anhänger bis 3 500 kg höchste zulässige Gesamtmasse.
 - 8. (Anm.: aufgehoben durch BGBl. I Nr. 81/2002)
 (3) Die Lenkberechtigung für eine Klasse umfaßt auch die Lenkberechtigung für die entsprechende Unterklasse. Die Lenkberechtigung für die Klasse C oder die Unterklasse C1 umfaßt auch die Lenkberechtigung für die Klasse F. Die Lenkberechtigung für die Klassen C+E, D+E oder für die Unterklasse C1+E umfaßt auch die Lenkberechtigung für die Klasse B+E. Die Lenkberechtigung für die Klasse C+E umfaßt auch die Lenkberechtigung für die Klasse D+E, wenn der Lenker die Lenkberechtigung für die Klasse D besitzt. Für die Anwendung des Abs. 1 gilt ein Gelenkkraftfahrzeug als Kraftwagen. Personen, die seit mindestens drei Jahren im Besitz einer gültigen Lenkberechtigung für die Klassen B und F sind, darf eine Lenkberechtigung für die Klasse B und E erteilt werden, wenn
@@ -119,12 +119,12 @@ Anhänger bis 3 500 kg höchste zulässige Gesamtmasse.
 - 2. den Nachweis darüber.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40030432","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40071502","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Lenkberechtigung für Anfänger (Probeführerschein)**
 § 4. (1) Lenkberechtigungen für die Klassen A, B, C und D oder die Unterklasse C1, die Personen erteilt werden, die vorher keine in- oder ausländische Lenkberechtigung für eine dieser Klassen besessen haben, unterliegen einer Probezeit von zwei Jahren. Diese Probezeit ist in den Führerschein nicht einzutragen.
 (2) Die Bestimmungen über den Probeführerschein gelten auch für Lenkberechtigungen von Personen, die ihren Hauptwohnsitz (§ 5 Abs. 2) innerhalb von zwei Jahren nach Erteilung ihrer ausländischen Lenkberechtigung nach Österreich verlegen; die Probezeit gilt für zwei Jahre ab Erteilung der ausländischen Lenkberechtigung.
-(3) Begeht der Besitzer der Lenkberechtigung innerhalb der Probezeit einen schweren Verstoß (Abs. 6) oder verstößt er gegen die Bestimmung des Abs. 7, so ist von der Behörde unverzüglich eine Nachschulung anzuordnen, wobei die Rechtskraft der Bestrafung wegen eines schweren Verstoßes abzuwarten ist. Berufungen gegen die Anordnung der Nachschulung haben keine aufschiebende Wirkung. Mit der Anordnung einer Nachschulung verlängert sich die Probezeit jeweils um ein weiteres Jahr oder es beginnt eine neuerliche Probezeit von einem Jahr, wenn die Probezeit in der Zeit zwischen der Deliktsetzung und der Anordnung der Nachschulung abgelaufen ist; die Verlängerung oder der Neubeginn der Probezeit ist von der Wohnsitzbehörde dem Zentralen Führerscheinregister (§ 17) zu melden und in den Führerschein einzutragen. Der Besitzer des Probeführerscheines hat diesen der Wohnsitzbehörde zwecks Eintragung vorzulegen.
+(3) Begeht der Besitzer der Lenkberechtigung innerhalb der Probezeit einen schweren Verstoß (Abs. 6) oder verstößt er gegen die Bestimmung des Abs. 7, so ist von der Behörde unverzüglich eine Nachschulung anzuordnen, wobei die Rechtskraft der Bestrafung wegen eines schweren Verstoßes abzuwarten ist. Berufungen gegen die Anordnung der Nachschulung haben keine aufschiebende Wirkung. Mit der Anordnung einer Nachschulung verlängert sich die Probezeit jeweils um ein weiteres Jahr oder es beginnt eine neuerliche Probezeit von einem Jahr, wenn die Probezeit in der Zeit zwischen der Deliktsetzung und der Anordnung der Nachschulung abgelaufen ist; die Verlängerung oder der Neubeginn der Probezeit ist von der Wohnsitzbehörde dem Führerscheinregister zu melden und in den Führerschein einzutragen. Der Besitzer des Probeführerscheines hat diesen bei der Behörde abzuliefern, die Behörde hat die Herstellung eines neuen Führerscheines gemäß § 13 Abs. 6 in die Wege zu leiten.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 81/2002)
 (5) Begeht der Besitzer der Lenkberechtigung innerhalb der dritten Verlängerung der Probezeit einen neuerlichen Verstoß gemäß Abs. 6 oder 7, so hat die Behörde unverzüglich das Entziehungsverfahren gemäß § 24 einzuleiten.
 (6) Als schwerer Verstoß gemäß Abs. 3 gelten
@@ -212,7 +212,7 @@ Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb de
 (7) Vor der Erteilung einer Lenkberechtigung an einen Antragsteller aus einem anderen EWR-Staat, der seinen Hauptwohnsitz nach Österreich verlegt hat oder sich gemäß Abs. 3 in Österreich aufhält, hat sich die Behörde durch Anfrage bei der zuständigen Behörde des Herkunftstaates des Antragstellers zu vergewissern, daß dieser keine Lenkberechtigung für die betreffende Klasse oder Unterklasse besitzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40030434","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40071509","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **2. Abschnitt**
 **Voraussetzungen für die Erteilung einer Lenkberechtigung**
@@ -233,16 +233,16 @@ vorgezogene Klasse B (§ 19).
   - b) Klassen C und C+E;
   - c) Klassen D und D+E, unbeschadet des Artikels 5 der Verordnung (EWG) Nr. 3820/85 des Rates vom 20. Dezember 1985 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985,
 S 1 ff.
-(2) Bewerber um eine Lenkberechtigung dürfen unbeschadet der Bestimmungen des Abs. 5 und des § 19 Abs. 1 frühestens sechs Monate vor Vollendung des für die angestrebte Lenkberechtigung erforderlichen Mindestalters mit der theoretischen und praktischen Ausbildung in Fahrschulen beginnen.
+(2) Bewerber um eine Lenkberechtigung dürfen unbeschadet der Bestimmungen des Abs. 5, des § 18 Abs. 1a und des § 19 Abs. 1 frühestens sechs Monate vor Vollendung des für die angestrebte Lenkberechtigung erforderlichen Mindestalters mit der theoretischen und praktischen Ausbildung in Fahrschulen beginnen.
 (3) Bewerber um eine Lenkberechtigung dürfen bei Fahrten, die sie im Zuge ihrer Ausbildung durchführen, ein Kraftfahrzeug nur in Betrieb nehmen und lenken, wenn der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt. Diese Bestimmung gilt ebenfalls für Besitzer einer Lenkberechtigung für die Klasse F bis zur Vollendung des 20. Lebensjahres.
-(4) Die praktische Fahrprüfung (§ 11 Abs. 4) darf unbeschadet der Bestimmungen des Abs. 5 Z 3 frühestens zwei Wochen vor Erreichen des für die angestrebte Lenkberechtigung erforderlichen Mindestalters abgelegt werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 152/2005)
 (5) Für Lehrlinge für den Beruf „Berufskraftfahrer” gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, BGBl. Nr. 902/1995, gilt abweichend von den Abs. 2 und 4:
 - 1. die Ausbildung gemäß Abs. 2 für die Lenkberechtigung für die Klassen B und C darf frühestens sechs Monate vor Vollendung des 17. Lebensjahres begonnen werden;
 - 2. mit Vollendung des 17. Lebensjahres dürfen die Lehrfahrten gemäß § 122a KFG 1967 auf Straßen mit öffentlichem Verkehr durchgeführt werden;
 - 3. die theoretische Fahrprüfung darf frühestens mit Vollendung des 17. Lebensjahres, die praktische Fahrprüfung frühestens vier Monate vor Vollendung des 18. Lebensjahres abgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40063409","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40071510","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Verkehrszuverlässigkeit**
 § 7. (1) Als verkehrszuverlässig gilt eine Person, wenn nicht auf Grund erwiesener bestimmter Tatsachen (Abs. 3) und ihrer Wertung (Abs. 4) angenommen werden muss, dass sie wegen ihrer Sinnesart beim Lenken von Kraftfahrzeugen
@@ -266,7 +266,7 @@ S 1 ff.
 - 12. die Auflage ärztlicher Kontrolluntersuchungen als Lenker eines Kraftfahrzeuges nicht eingehalten hat;
 - 13. sonstige vorgeschriebene Auflagen als Lenker eines Kraftfahrzeuges wiederholt nicht eingehalten hat;
 - 14. wegen eines Deliktes gemäß § 30a Abs. 2 rechtskräftig bestraft wird und bereits zwei oder mehrere zu berücksichtigende Eintragungen (§ 30a Abs. 4) vorgemerkt sind oder
-- 15. wegen eines Deliktes gemäß § 30a Abs. 2 rechtskräftig bestraft wird, obwohl gegenüber ihm zuvor bereits einmal aufgrund eines zu berücksichtigenden Deliktes eine besondere Maßnahme gemäß § 30b Abs. 1 angeordnet worden ist.
+- 15. wegen eines Deliktes gemäß § 30a Abs. 2 rechtskräftig bestraft wird, obwohl gegenüber ihm zuvor bereits einmal aufgrund eines zu berücksichtigenden Deliktes eine besondere Maßnahme gemäß § 30b Abs. 1 angeordnet worden ist oder gemäß § 30b Abs. 2 von der Anordnung einer besonderen Maßnahme Abstand genommen wurde.
 (4) Für die Wertung der in Abs. 1 genannten und in Abs. 3 beispielsweise angeführten Tatsachen sind deren Verwerflichkeit, die Gefährlichkeit der Verhältnisse, unter denen sie begangen wurden, die seither verstrichene Zeit und das Verhalten während dieser Zeit maßgebend, wobei bei den in Abs. 3 Z 14 und 15 genannten bestimmten Tatsachen die seither verstrichene Zeit und das Verhalten während dieser Zeit nicht zu berücksichtigen ist.
 (5) Strafbare Handlungen gelten jedoch dann nicht als bestimmte Tatsachen im Sinne des Abs. 1, wenn die Strafe zum Zeitpunkt der Einleitung des Verfahrens getilgt ist. Für die Frage der Wertung nicht getilgter bestimmter Tatsachen gemäß Abs. 3 sind jedoch derartige strafbare Handlungen auch dann heranzuziehen, wenn sie bereits getilgt sind.
 (6) Für die Beurteilung, ob eine strafbare Handlung gemäß Abs. 3 Z 6 lit. b, 7, 9 letzter Fall oder 13 wiederholt begangen wurde, sind vorher begangene Handlungen der gleichen Art selbst dann heranzuziehen, wenn sie bereits einmal zur Begründung des Mangels der Verkehrszuverlässigkeit herangezogen worden sind, es sei denn, die zuletzt begangene Tat liegt länger als zehn Jahre zurück. Die Auflage der ärztlichen Kontrolluntersuchungen gemäß Abs. 3 Z 12 gilt als nicht eingehalten, wenn der Befund oder das ärztliche Gutachten nicht innerhalb einer Woche nach Ablauf der festgesetzten Frist der Behörde vorgelegt wird.
@@ -322,7 +322,7 @@ für die entsprechende Klasse oder Unterklasse absolviert haben, wobei diese Sch
 Ist die Lenkberechtigung durch eine Entziehungsdauer von mehr als 18 Monaten erloschen oder sind seit dem Erlöschen der Lenkberechtigung durch Fristablauf oder Verzicht mehr als 18 Monate vergangen und wird die Wiedererteilung der Lenkberechtigung für die gleiche Klasse oder Unterklasse beantragt, so hat die Behörde von einer theoretischen Prüfung abzusehen, wenn nicht auf Grund konkreter Bedenken anzunehmen ist, dass der Antragsteller nicht mehr ausreichende theoretische Kenntnisse besitzt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40030445","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40071517","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Fahrprüfung**
 § 11. (1) Die Fahrprüfung hat aus einer automationsunterstützten theoretischen und einer praktischen Prüfung zu bestehen.
@@ -348,11 +348,14 @@ mindestens 45 Minuten für die Klassen C, C+E, D, D+E und die Unterklassen C1 un
 - 2. mitzuteilen, wann die Prüfung frühestens wiederholt werden kann.
 (6) Wurde einer der beiden Prüfungsteile nicht bestanden, so darf dieser nicht vor Ablauf von zwei Wochen wiederholt werden. Die theoretische Prüfung ist jedenfalls neuerlich abzulegen, wenn die praktische Prüfung nicht innerhalb von zwölf Monaten nach Bestehen der theoretischen Prüfung bestanden wurde.
 (6a) Der Kandidat hat für die Abnahme der Fahrprüfung eine Prüfungsgebühr zu entrichten. Diese Gebühr fließt der Gebietskörperschaft zu, die den Aufwand der Behörde oder der vom Landeshauptmann bestellten Stelle, der die Prüfungseinteilung obliegt, zu tragen hat. Für Amtshandlungen außerhalb des Amtes im Zuge der Abnahme der Fahrprüfung sind keine Kommissionsgebühren zu entrichten.
+(6b) Die im Zuge des Verfahrens über die Erteilung oder Ausdehnung der Lenkberechtigung angefallenen Kosten inklusive der Prüfungsgebühr für alle beantragten Klassen sind für den Kandidaten auf dem Kostenblatt in übersichtlicher Form darzustellen. Ausgenommen davon sind die Kosten der amtsärztlichen Untersuchung, die direkt anlässlich dieser Untersuchung zu begleichen sind.
 (7) Der Bundesminister für Verkehr, Innovation und Technologie hat nach den Erfordernissen der Verkehrs- und Betriebssicherheit, dem jeweiligen Stand der Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über:
 - 1. den Vorgang und den Umfang der theoretischen Prüfung,
 - 2. die Mindestanforderungen an die räumliche und technische Ausstattung jener Fahrschulen, die eine Ermächtigung als Prüfungsstellen für die theoretische Fahrprüfung beantragen,
 - 3. den Vorgang und den Umfang der praktischen Prüfung und das Prüfungsprotokoll,
-- 4. die Prüfungsgebühr für die Ablegung der Fahrprüfung sowie die Vergütung der im Rahmen der Fahrprüfung anfallenden behördlichen Aufwendungen.
+- 4. die Prüfungsgebühr für die Ablegung der Fahrprüfung sowie die Vergütung der im Rahmen der Fahrprüfung anfallenden behördlichen Aufwendungen,
+- 5. die Form und den Inhalt des Kostenblattes,
+- 6. die Vorgangsweise bei der Ausstellung des Kostenblattes.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40071519","since":"2005-12-29","amended_by":"BGBl. I Nr. 152/2005"} -->
@@ -371,51 +374,94 @@ Die Prüfung für die Unterklasse C1 kann auch auf einem Kraftfahrzeug der Klass
 - 4. der Mindestmaße und der zulässigen Gesamtmasse.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40030449","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40071521","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **3. Abschnitt**
 **Führerscheine**
-**Ausstellung des Führerscheines (Bestätigung über die Lenkberechtigung)**
-§ 13. (1) Die Behörde hat dem Bewerber über die von ihr erteilte Lenkberechtigung eine Bestätigung, den Führerschein, auszustellen. Weitere Führerscheine für diese Lenkberechtigung dürfen nur in den in § 15 angeführten Fällen ausgestellt werden. Wurde das Verfahren zur Erteilung der Lenkberechtigung gemäß § 5 Abs. 2 einer anderen Behörde übertragen, so hat diese die Behörde des Hauptwohnsitzes des Bewerbers von der Ausstellung des Führerscheines unverzüglich zu verständigen.
-(2) In den Führerschein ist jede gemäß § 8 Abs. 3 Z 2 oder 3 ausgesprochene Befristung oder Beschränkung der Lenkberechtigung sowie die Vorschreibung etwaiger Auflagen einzutragen. Bei Erteilung der Lenkberechtigung für eine weitere Fahrzeugklasse oder - unterklasse (Ausdehnung der Lenkberechtigung) oder zwecks Eintragung nachträglich ausgesprochener Befristungen, Beschränkungen oder Auflagen ist der Führerschein der Behörde zur Ergänzung oder Neuausstellung gemäß § 15 Abs. 1 vorzulegen. Weitere Ergänzungen, wie etwa Änderung des Namens oder des Hauptwohnsitzes, sind von der Behörde auf Antrag unter Vorlage der erforderlichen Dokumente durchzuführen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung festzusetzen:
-- 1. die Form und Farbe des Führerscheines,
-- 2. die Rubriken und den Inhalt des Führerscheines,
-- 3. die Zahlencodes für Eintragungen betreffend den Umfang und die Gültigkeit der Lenkberechtigung,
-- 4. allenfalls in den Führerschein einzutragende zusätzliche Angaben und
-- 5. die Fälschungssicherheitsmerkmale.
+Ausstellung des vorläufigen Führerscheines sowie des Führerscheines
+§ 13. (1) Mit der erfolgreichen Absolvierung der praktischen Fahrprüfung gilt die Lenkberechtigung unbeschadet der Bestimmungen des Abs. 7 unter den gemäß § 5 Abs. 5 jeweils festgesetzten Befristungen, Beschränkungen oder Auflagen als erteilt. Nach der Fahrprüfung hat der Fahrprüfer dem Kandidaten den vorläufigen Führerschein für die Klasse(n) oder die Unterklasse(n) auszuhändigen, für die er die praktische Fahrprüfung bestanden hat oder die er bereits besitzt. Für den Fall, dass der Kandidat zur praktischen Fahrprüfung für die Klasse B mit einem Fahrzeug mit automatischer Kraftübertragung antritt ohne dass dies der Behörde vorher mitgeteilt wurde, ist der vorläufige Führerschein nicht vom Fahrprüfer sondern von der Behörde auszuhändigen. Wurde die Lenkberechtigung unter einer Befristung, Beschränkung oder Auflage erteilt, ist auf Wunsch des Kandidaten ein Feststellungsbescheid über die Erteilung der Lenkberechtigung zu erlassen.
+(2) Der vorläufige Führerschein gilt bis zur Zustellung des Führerscheines, unbeschadet der Bestimmung des § 15 Abs. 1 jedoch längstens für die Dauer von vier Wochen ab Aushändigung und berechtigt zum Lenken von Kraftfahrzeugen für die jeweilige Klasse oder Unterklasse innerhalb Österreichs. Die vierwöchige Frist kann nicht verlängert werden. Der vorläufige Führerschein ist nur in Verbindung mit einem gültigen, amtlichen Lichtbildausweis gültig.
+(3) (Anm.: tritt mit 1.10.2006 in Kraft)
+(4) Sobald der Führerscheinwerber sämtliche auf dem Kostenblatt angeführten Gebühren ordnungsgemäß entrichtet hat, hat die Behörde die Herstellung eines Führerscheines zu veranlassen. Gegen Bezahlung der zusätzlichen Kosten kann eine bevorzugte Produktion des Führerscheines veranlasst werden. In den Führerschein sind die Daten zur Person des Führerscheinbesitzers, die erteilten Lenkberechtigungsklassen und Unterklassen oder sonstige Berechtigungen, etwaige Befristungen, Einschränkungen der Lenkberechtigung, Auflagen sowie sonstige administrative Angaben einzutragen. Der Produzent des Führerscheines hat diesen an die vom Antragsteller angegebene Adresse zu senden. Im Fall der Ausdehnung auf andere Klassen oder Unterklassen und der Erteilung der Lenkberechtigung gemäß § 23 Abs. 3 ist der Führerschein an die die Lenkberechtigung erteilende Behörde zu senden, es sei denn, der bisherige Führerschein wurde bis zum Zeitpunkt der Erteilung des Produktionsauftrages bei der Behörde abgeliefert. Erfolgt die Zustellung an die Behörde, ist der Führerschein gegen die Ablieferung des bisherigen Führerscheines auszuhändigen. Weitere Führerscheine für die gemäß Abs. 1 zweiter Satz erteilte Lenkberechtigung dürfen nur in den in § 15 genannten Fällen ausgestellt werden.
+(5) In den vorläufigen Führerschein ist jede gemäß § 8 Abs. 3 Z 2 oder 3 oder aus anderen Gründen ausgesprochene Befristung, Beschränkung der Lenkberechtigung sowie die Vorschreibung etwaiger Auflagen einzutragen. Bei Erteilung der Lenkberechtigung für eine weitere Fahrzeugklasse oder unterklasse (Ausdehnung der Lenkberechtigung) oder bei Eintragung nachträglich ausgesprochener Befristungen, Beschränkungen oder Auflagen ist der Führerschein der Behörde zwecks Neuausstellung abzuliefern. Für die Durchführung weiterer Ergänzungen, wie etwa Änderung des Namens oder des Wohnsitzes, ist von der Behörde auf Antrag unter Vorlage der erforderlichen Dokumente die Herstellung eines neuen Führerscheines zu veranlassen.
+(6) Anlässlich jeder erforderlichen Änderung der Eintragungen des Führerscheines ist ein neuer Führerschein auszustellen. Der Führerscheinbesitzer hat zu erklären:
+- 1. dass er den bisherigen Führerschein vorerst behalten möchte; diesfalls ist ein vorläufiger Führerschein nicht auszustellen, der neue Führerschein an die Behörde zuzustellen und gegen Ablieferung des bisherigen Führerscheines auszufolgen oder
+- 2. dass er die Zustellung des Führerscheines an die von ihm angegebene Adresse wünscht; diesfalls ist dem Führerscheinbesitzer ein vorläufiger Führerschein auszustellen und er hat spätestens bis zur Erteilung des Produktionsauftrages des neuen Führerscheines seinen bisherigen Führerschein bei der Behörde abzuliefern.
+Liegt die vom Führerscheinbesitzer angegebene Adresse in einem Nicht-EWR-Staat (§ 15 Abs. 1 zweiter Satz FSG), so ist der Führerschein der Behörde zuzusenden. Diese hat auf geeignete Art und Weise, etwa im Wege der ausländischen Vertretung des jeweiligen Staates, dafür zu sorgen, dass der Antragsteller in den Besitz des Führerscheines kommt.
+(7) Bei Lehrlingen für den Beruf „Berufskraftfahrer“, die gemäß § 6 Abs. 5 Z 3 die praktische Fahrprüfung für die Klasse C vor dem vollendeten 18. Lebensjahr ablegen, gilt die Lenkberechtigung nicht mit bestandener Fahrprüfung als erteilt, sondern darf erst nach Vollendung des 18. Lebensjahres erteilt werden. Diesfalls hat der Führerscheinwerber den Führerschein bei der Behörde abzuholen.
+(8) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung festzusetzen:
+- 1. die Form und den Inhalt des Führerscheines und des vorläufigen Führerscheines,
+- 2. die Zahlencodes für Eintragungen betreffend den Umfang und die Gültigkeit der Lenkberechtigung,
+- 3. allenfalls in den Führerschein und den vorläufigen Führerschein einzutragende zusätzliche Angaben,
+- 4. die Fälschungssicherheitsmerkmale des Führerscheines und
+- 5. die Vorgangsweise bei der Ausstellung des Führerscheines und des vorläufigen Führerscheines.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12159916","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40071523","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Pflichten des Kraftfahrzeuglenkers**
 § 14. (1) Jeder Lenker eines Kraftfahrzeuges hat unbeschadet der Bestimmungen des § 102 Abs. 5 KFG 1967 auf Fahrten mitzuführen
 - 1. den für das von ihm gelenkte Kraftfahrzeug vorgeschriebenen Führerschein oder Heeresführerschein,
-- 2. beim Lenken von Motorfahrrädern, vierrädrigen Leichtkraftfahrzeugen oder Invalidenkraftfahrzeugen den Mopedausweis oder Heeresmopedausweis oder, falls ein solcher nicht erforderlich ist, einen amtlichen Lichtbildausweis, einen Führerschein,
-- 3. beim Lenken eines Feuerwehrfahrzeuges der Klassen C, D, C+E oder D+E oder der Unterklassen C1 oder C1+E mit einer Lenkberechtigung für die Klassen B oder B+E (§ 1 Abs. 3 zweiter und dritter Satz) den Führerschein und den Feuerwehrführerschein
+- 2. bis zum Erhalt des Führerscheines (§ 13 Abs. 4) den vorläufigen Führerschein und einen amtlichen Lichtbildausweis,
+- 3. beim Lenken von Motorfahrrädern, vierrädrigen Leichtkraftfahrzeugen oder Invalidenkraftfahrzeugen den Mopedausweis oder Heeresmopedausweis oder, falls ein solcher nicht erforderlich ist, einen amtlichen Lichtbildausweis, einen Führerschein,
+- 4. beim Lenken eines Feuerwehrfahrzeuges der Klassen C, D, C+E oder D+E oder der Unterklassen C1 oder C1+E mit einer Lenkberechtigung für die Klassen B oder B+E (§ 1 Abs. 3 zweiter und dritter Satz) den Führerschein und den Feuerwehrführerschein
 und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständigen Organen zur Überprüfung auszuhändigen.
 (2) Ausgenommen von den Bestimmungen des Abs. 1 sind Lenker von Zugmaschinen, Motorkarren und selbstfahrenden Arbeitsmaschinen auf Fahrten im Umkreis von nicht mehr als 10 km vom dauernden Standort des Fahrzeuges.
 (3) Im Falle des Abhandenkommens der in Abs. 1 genannten Dokumente hat der Besitzer des abhandengekommenen Dokumentes bei der Behörde oder der nächsten Dienststelle des öffentlichen Sicherheitsdienstes unverzüglich Anzeige zu erstatten. Die Bestätigung über diese Anzeige berechtigt zum Lenken von Kraftfahrzeugen bis zur Ausstellung des neuen Dokumentes, jedoch nicht länger als vier Wochen, gerechnet vom Tage des Abhandenkommens. Wird einem Lenker der Führerschein im Ausland wegen einer der in § 7 Abs. 3 genannten bestimmten Tatsachen abgenommen, so gilt diese Abnahme nicht als Abhandenkommen.
 (4) Wenn ein Führerschein ungültig geworden ist, hat dessen Besitzer ohne unnötigen Aufschub den Führerschein bei der Behörde abzuliefern und gegebenenfalls die Ausstellung eines neuen Führerscheines zu beantragen (§ 15). Ein Führerschein ist ungültig, wenn die behördlichen Eintragungen, Unterschriften oder Stempel unkenntlich geworden sind, das Lichtbild fehlt oder den Besitzer nicht mehr einwandfrei erkennen läßt, oder Beschädigungen oder Merkmale seine Vollständigkeit, Einheit oder Echtheit in Frage stellen.
 (5) Jeder Führerscheinbesitzer hat
 - 1. eine Änderung seines Familiennamens oder
-- 2. eine Änderung des Ortes seines Hauptwohnsitzes binnen sechs Wochen der nunmehr örtlich zuständigen Führerscheinbehörde anzuzeigen.
+- 2. eine Änderung des Ortes seines Hauptwohnsitzes
+binnen sechs Wochen der nunmehr örtlich zuständigen Führerscheinbehörde anzuzeigen.
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 134/1999)
 (7) Eine Person, die im Besitz mehrerer in einem EWR-Staat ausgestellter Führerscheine ist, hat alle bis auf den zuletzt ausgestellten Führerschein bei ihrer Wohnsitzbehörde abzuliefern. Die abgelieferten Führerscheine sind der jeweiligen Ausstellungsbehörde zurückzustellen.
 (8) Ein Kraftfahrzeug darf nur in Betrieb genommen oder gelenkt werden, wenn beim Lenker der Alkoholgehalt des Blutes weniger als 0,5 g/l (0,5 Promille) oder der Alkoholgehalt der Atemluft weniger als 0,25 mg/l beträgt. Bestimmungen, die für den betreffenden Lenker geringere Alkoholgrenzwerte festsetzen, bleiben unberührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40030451","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40071528","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Ausstellung eines neuen Führerscheines (Duplikat)**
-§ 15. (1) Ein neuer Führerschein darf nur von der Behörde ausgestellt werden, in deren örtlichem Wirkungsbereich der Führerscheinbesitzer seinen Hauptwohnsitz hat, nach Bestätigung der Behörde, die den Führerschein ausgestellt hat, daß keine Bedenken gegen die Ausstellung bestehen; dies gilt auch für die Vornahme von Ergänzungen im Sinne des § 13 Abs. 2. Hat ein Besitzer eines österreichischen Führerscheines seinen Hauptwohnsitz (§ 5 Abs. 2 dritter Satz) in einen Nicht-EWR-Staat verlegt, so ist ein neuer Führerschein von der letzten Ausstellungsbehörde auszustellen.
-(2) Ein neuer Führerschein ist auf Antrag auszustellen, wenn:
+§ 15. (1) Ein neuer vorläufiger Führerschein darf formlos, kostenfrei und ohne Antrag unabhängig vom Wohnsitz der betreffenden Person von jeder Führerscheinbehörde im Bundesgebiet in den im Abs. 2 genannten Fällen ausgestellt werden. Die Gültigkeitsdauer des neuen vorläufigen Führerscheines darf jedoch nicht länger als die des zuvor ausgestellten vorläufigen Führerscheines sein.
+(2) Ein neuer Führerschein oder vorläufiger Führerschein ist auszustellen, wenn:
 - 1. das Abhandenkommen des Führerscheines glaubhaft gemacht wurde oder
-- 2. der Führerschein ungültig ist (§ 14 Abs. 4) oder
-- 3. nicht mehr ergänzt werden kann.
+- 2. der Führerschein oder vorläufige Führerschein ungültig ist (§ 14 Abs. 4).
 (3) Der Besitzer einer in einem EWR-Staat erteilten Lenkberechtigung kann die Ausstellung eines neuen Führerscheines beantragen, wenn er seinen Hauptwohnsitz (§ 5 Abs. 2) nach Österreich verlegt hat. Vor Ausstellung des neuen Führerscheines hat die Behörde im Ausstellungsstaat und in dem Staat, in dem der Antragsteller zuletzt wohnhaft war (Herkunftstaat), anzufragen, ob dort Gründe gegen die Ausstellung vorliegen und allenfalls die Ausstellung zu verweigern, insbesondere dann, wenn keine gültige Lenkberechtigung vorliegt. Wurde der EWR-Führerschein auf Grund einer in einem Nicht-EWR-Staat erteilten Lenkberechtigung ausgestellt, so ist eine Lenkberechtigung nach Maßgabe des § 23 zu erteilen.
-(4) Mit der Ausstellung des neuen Führerscheines verliert der alte Führerschein seine Gültigkeit und ist, falls dies möglich ist, der Behörde abzuliefern oder von der Behörde einzuziehen. Führerscheine, die in einem EWR-Staat ausgestellt wurden, sind von der Behörde an die Ausstellungsbehörde zurückzustellen.
+(4) Mit der Zustellung oder Ausfolgung des neuen Führerscheines verliert der alte Führerschein seine Gültigkeit und ist, falls dies möglich ist, der Behörde abzuliefern oder von der Behörde einzuziehen. Führerscheine, die in einem EWR-Staat ausgestellt wurden, sind von der Behörde an die Ausstellungsbehörde zurückzustellen. Die Ablieferung oder das Einziehen eines ungültig gewordenen vorläufigen Führerscheines bei oder durch die Behörde ist nicht erforderlich.
 (5) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung für die Ausstellung eines Führerscheines gemäß Abs. 3 festzusetzen, in welchem Berechtigungsumfang jene ausländischen Führerscheine umzuschreiben sind, die nicht der Richtlinie des Rates Nr. 91/439/EWG entsprechen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40071530","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+
+**Führerscheinregister - Allgemeines**
+§ 16. (1) (Anm.: tritt mit 1.10.2006 in Kraft)
+(2) Im Rahmen des Führerscheinregisters dürfen von den Behörden die in § 16a genannten personenbezogenen Daten der Parteien, Sachverständigen, Fahrschulen, sachverständigen Ärzte, Amtsärzte und verkehrspsychologischen Untersuchungsstellen verarbeitet werden. Fahrschulen, Aufsichtspersonen, Fahrprüfer und das den Führerschein herstellende Unternehmen haben die in § 16b ihnen zugewiesenen Daten auf elektronischem Weg in die für ihre Anforderungen eingeschränkten Bereiche des Führerscheinregisters einzutragen. Zu diesem Zweck ist von der Bundesrechenzentrum GmbH die Einrichtung dieser eingeschränkten Bereiche des Führerscheinregisters zur Verfügung zu stellen. Personenbezogene Daten der in § 16a Z 10 bis 14 genannten Dritten dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtheit der gespeicherten Daten nicht vorgesehen ist.
+(3) (Anm.: tritt mit 1.10.2006 in Kraft)
+(4) (Anm.: tritt mit 1.10.2006 in Kraft)
+(5) (Anm.: tritt mit 1.10.2006 in Kraft)
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40071535","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+
+**Führerscheinregister – Gespeicherte Daten**
+§ 16a. Zum Zwecke der Erteilung oder Ausdehnung der Lenkberechtigung oder zur Durchführung sonstiger behördlicher Verfahren sind folgende Daten zu verarbeiten:
+- 1. - 8. (Anm.: tritt mit 1.10.2006 in Kraft)
+- 9. im Zuge der Herstellung des Führerscheines den aktuellen Verfahrensstatus „Daten eingelangt/Führerschein produziert/Führerschein versendet“.
+- 10. - 14. (Anm.: tritt mit 1.10.2006 in Kraft)
+
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40071538","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+
+**Verwendung der Daten des Führerscheinregisters**
+§ 16b. (1) (Anm.: tritt mit 1.10.2006 in Kraft)
+(2) (Anm.: tritt mit 1.10.2006 in Kraft)
+(3) (Anm.: tritt mit 1.10.2006 in Kraft)
+(4) Die übrigen am Verfahren Beteiligten (Aufsichtsperson, Fahrprüfer, Hersteller des Führerscheines) können in die in § 16a Z 1 lit. a bis i und Z 2 lit. a und b genannten Daten Einsicht nehmen und haben folgende Daten zu erfassen und dem Führerscheinregister im Wege der Datenfernübertragung zu übermitteln:
+- 1. (Anm.: tritt mit 1.10.2006 in Kraft)
+- 2. (Anm.: tritt mit 1.10.2006 in Kraft)
+- 3. der Hersteller des Führerscheines die in § 16a Z 9 genannten Daten.
+(5) (Anm.: tritt mit 1.10.2006 in Kraft)
+(6) (Anm.: tritt mit 1.10.2006 in Kraft)
+(7) (Anm.: tritt mit 1.10.2006 in Kraft)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40030466","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
@@ -434,12 +480,13 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 - 3. das Datum, mit dem die Erfassung aller im Zentralnachweis für Lenkerberechtigungen der Bundespolizeidirektion Wien (§ 78 KFG 1967) enthaltenen Daten im Zentralen Führerscheinregister als abgeschlossen gilt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40030467","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40071541","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen für einzelne Lenkberechtigungen**
 **Lenkberechtigung für die Klasse A**
 § 18. (1) Eine Lenkberechtigung für die Klasse A darf nur Personen erteilt werden, die das 21. Lebensjahr vollendet haben. Vor dem vollendeten 21. Lebensjahr darf eine Lenkberechtigung für die Klasse A nur eingeschränkt auf das Lenken von Leichtmotorrädern (Vorstufe A) erteilt werden; diese Einschränkung ist auf zwei Jahre befristet.
+(1a) Ein Bewerber um eine vorgezogene Lenkberechtigung für die Klasse B darf die theoretische und praktische Ausbildung für die Klasse A in einer Fahrschule mit dem vollendeten 16. Lebensjahr beginnen. Die praktische Fahrprüfung für die Klasse A darf erst mit Vollendung des 18. Lebensjahres abgelegt werden.
 (2) Wird die Prüfung für die Lenkberechtigung für die Klasse A nicht auf einem Motorrad abgenommen, so ist die zu erteilende Lenkberechtigung auf das Lenken von Motorrädern mit Beiwagen oder von Kraftfahrzeugen mit drei Rädern einzuschränken.
 (3) Die Aufhebung der Einschränkung der Lenkberechtigung für die Klasse A auf die Vorstufe A gilt ebenfalls als Ersterteilung für die Klasse A und unterliegt den Bestimmungen über den Probeführerschein (§ 4), es sei denn, die Probezeit ist auf Grund der Erteilung einer Lenkberechtigung für eine andere Klasse bereits abgelaufen.
 
@@ -477,7 +524,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 - 5. die begleitende Schulung und die Perfektionsschulung gemäß Abs. 8 sowie die besonderen Ausbildungserfordernisse für Fahrlehrer, die eine begleitende Schulung gemäß Abs. 8 durchführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40030470","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 20","id":"NOR40071545","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Lenkberechtigung für die Klasse C und die Unterklasse C1**
 § 20. (1) Eine Lenkberechtigung für die Klasse C oder die Unterklasse C1 darf nur erteilt werden, wenn der Antragsteller im Besitz einer Lenkberechtigung für die Klasse B ist. Wird gleichzeitig eine Lenkberechtigung für die Klasse B und die Klasse C oder die Unterklasse C1 beantragt, muß der Antragsteller die theoretische und praktische Fahrprüfung für die Klasse B bestanden haben, um zur praktischen Fahrprüfung für die Klasse C oder die Unterklasse C1 zugelassen zu werden.
@@ -491,19 +538,19 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 - 4. Fahrzeugen, die im Zirkus- oder Schaustellergewerbe verwendet werden;
 - 5. Fahrzeugen, mit denen zum Zweck der technischen Entwicklung oder bei Reparatur- und Wartungsarbeiten Probefahrten auf der Straße gemacht werden, und neuen oder umgebauten Fahrzeugen, die noch nicht in Betrieb genommen sind;
 - 6. Fahrzeugen, die zum Abholen von Milch bei landwirtschaftlichen Betrieben und zur Rückgabe von Milchbehältern oder von Milcherzeugnissen für Futterzwecke an diese Betriebe verwendet werden.
-(4) Die Lenkberechtigung für die Klasse C darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Die Lenkberechtigung für die Unterklasse C1 darf nur für zehn Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für fünf Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit.
+(4) Die Lenkberechtigung für die Klasse C darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Die Lenkberechtigung für die Unterklasse C1 darf nur für zehn Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für fünf Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit. Für die Ausstellung des Führerscheines ist jedoch ein Kostenersatz zu leisten, der jener Gebietskörperschaft zukommt, die den Aufwand für die Behörde zu tragen hat, die die Herstellung des Führerscheines in Auftrag gegeben hat. Die Höhe dieses Kostenersatzes ist durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzusetzen.
 (5) Fahrzeuge der Klasse C, deren höchste zulässige Gesamtmasse mehr als 7,5 t beträgt, dürfen nur von einem Lenker in Betrieb genommen und gelenkt werden, bei dem der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
 (6) Die Gültigkeit einer in einem anderen EWR-Staat erteilten Lenkberechtigung für die Klasse C oder Unterklasse C1 endet im Fall einer Verlegung des Hauptwohnsitzes nach Österreich zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, die Klasse C jedoch spätestens fünf Jahre, die Unterklasse C1 spätestens zehn Jahre nach Verlegung des Hauptwohnsitzes nach Österreich.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40030471","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40071548","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Lenkberechtigung für die Klasse D**
 § 21. (1) Eine Lenkberechtigung für die Klasse D darf nur erteilt werden, wenn der Antragsteller
 - 1. im Besitz einer Lenkberechtigung für die Klasse B ist,
 - 2. für die Leistung Erster Hilfe entsprechend ausgebildet ist und
 - 3. das 21. Lebensjahr vollendet hat.
-(2) Die Lenkberechtigung für die Klasse D darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit.
+(2) Die Lenkberechtigung für die Klasse D darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit. Für die Ausstellung des Führerscheines ist jedoch ein Kostenersatz zu leisten, der jener Gebietskörperschaft zukommt, die den Aufwand für die Behörde zu tragen hat, die die Herstellung des Führerscheines in Auftrag gegeben hat. Die Höhe dieses Kostenersatzes ist durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzusetzen.
 (3) Fahrzeuge der Klasse D dürfen nur von einem Lenker in Betrieb genommen und gelenkt werden, bei dem der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
 (4) Die Gültigkeit einer in einem anderen EWR-Staat erteilten Lenkberechtigung für die Klasse D endet im Fall einer Verlegung des Hauptwohnsitzes nach Österreich zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, spätestens jedoch fünf Jahre nach Verlegung des Hauptwohnsitzes nach Österreich.
 
@@ -544,20 +591,20 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 (6) Als Nachweis für die Lenkberechtigung muss der entsprechende nationale Führerschein vorliegen. Wenn dieser nicht auch in deutscher Sprache abgefasst ist und auch nicht dem Muster des Anhangs 9 zum Genfer Abkommen oder den Inhalten des Anhangs 1 oder 1a der Richtlinie 91/439/EWG, ABl. Nr. 237 vom 24. August 1991 in der Fassung 97/26/EWG, entspricht und auch nicht die Anforderungen des Anhangs 6 zum Wiener Übereinkommen erfüllt, muss der Führerschein zugleich mit einem internationalen Führerschein nach einer der in Abs. 5 angeführten Vereinbarungen oder mit einer von einem gemäß § 36 Abs. 2 Z 3 ermächtigten Verein oder einer ausländischen Vertretungsbehörde des Ausstellungsstaates verfassten Übersetzung vorgewiesen werden können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40063413","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40071554","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **5. Abschnitt**
 **Entziehung, Einschränkung und Erlöschen der Lenkberechtigung**
 **Allgemeines**
 § 24. (1) Besitzern einer Lenkberechtigung, bei denen die Voraussetzungen für die Erteilung der Lenkberechtigung (§ 3 Abs. 1 Z 2 bis 4) nicht mehr gegeben sind, ist von der Behörde entsprechend den Erfordernissen der Verkehrssicherheit
 - 1. die Lenkberechtigung zu entziehen oder
-- 2. die Gültigkeit der Lenkberechtigung durch Auflagen, Befristungen oder zeitliche, örtliche oder sachliche Beschränkungen einzuschränken. Diese Einschränkungen sind gemäß § 13 Abs. 2 in den Führerschein einzutragen.
+- 2. die Gültigkeit der Lenkberechtigung durch Auflagen, Befristungen oder zeitliche, örtliche oder sachliche Beschränkungen einzuschränken. Diesfalls ist gemäß § 13 Abs. 5 ein neuer Führerschein auszustellen.
 (2) Die Entziehung oder Einschränkung der Lenkberechtigung kann auch nur hinsichtlich bestimmter Klassen ausgesprochen werden, wenn der Grund für die Entziehung oder Einschränkung nur mit der Eigenart des Lenkens dieser bestimmten Klasse zusammenhängt. Die Entziehung bestimmter Klassen ist, wenn zumindest noch eine weitere Lenkberechtigung aufrecht bleibt, in den Führerschein einzutragen. Eine Entziehung der Lenkberechtigung für die Klasse B zieht jedenfalls eine Entziehung für die Klassen C (C1) und D nach sich, eine Entziehung einer der Klassen C (C1) oder D zieht die Entziehung der jeweils anderen Klasse nach sich.
 (3) Bei der Entziehung oder Einschränkung der Lenkberechtigung kann die Behörde begleitende Maßnahmen (Nachschulung und dgl.) oder die Beibringung eines amtsärztlichen Gutachtens über die gesundheitliche Eignung anordnen. Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a eine Nachschulung anzuordnen:
 - 1. wenn die Entziehung in der Probezeit (§ 4) erfolgt,
 - 2. wegen einer zweiten in § 7 Abs. 3 Z 4 genannten Übertretung innerhalb von zwei Jahren oder
 - 3. wegen einer Übertretung gemäß § 99 Abs. 1 oder 1a StVO 1960.
-Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen fachärztlichen oder einer verkehrspsychologischen Stellungnahme aufgetragen werden. Bei einer Übertretung gemäß § 99 Abs. 1 StVO 1960 ist unbeschadet der Bestimmungen des Abs. 3a zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8 sowie die Beibringung einer verkehrspsychologischen Stellungnahme anzuordnen. Wurde eine dieser Anordnungen innerhalb der festgesetzten Frist nicht befolgt oder wurden die zur Erstellung des ärztlichen Gutachtens erforderlichen Befunde nicht beigebracht oder wurde die Mitarbeit bei Absolvierung der begleitenden Maßnahme unterlassen, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung. Wurde die Anordnung der Absolvierung der fehlenden Stufe(n) gemäß § 4c Abs. 2 nicht befolgt oder wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder wurde bei diesen Maßnahmen die Mitarbeit unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen. Die Anordnung der begleitenden Maßnahme oder des ärztlichen Gutachtens hat entweder im Bescheid, mit dem die Entziehung oder Einschränkung ausgesprochen wird, oder in einem gesonderten Bescheid zugleich mit dem Entziehungsbescheid zu erfolgen.
+Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen fachärztlichen oder einer verkehrspsychologischen Stellungnahme aufgetragen werden. Bei einer Übertretung gemäß § 99 Abs. 1 StVO 1960 ist unbeschadet der Bestimmungen des Abs. 3a zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8 sowie die Beibringung einer verkehrspsychologischen Stellungnahme anzuordnen. Wurde eine dieser Anordnungen innerhalb der festgesetzten Frist nicht befolgt oder wurden die zur Erstellung des ärztlichen Gutachtens erforderlichen Befunde nicht beigebracht oder wurde die Mitarbeit bei Absolvierung der begleitenden Maßnahme unterlassen, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung. Wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder die Mitarbeit bei dieser unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen. Wurde die Anordnung der Absolvierung der fehlenden Stufe(n) gemäß § 4c Abs. 2 nicht befolgt oder wurde dabei die Mitarbeit unterlassen, so ist die Lenkberechtigung jener Klasse, für die die angeordnete(n) Stufe(n) nicht absolviert wurde(n), bis zur Befolgung der Anordnung zu entziehen. Eine diesbezügliche Entziehung der Klasse B zieht jedenfalls eine Entziehung der Klassen C, C+E, D, D+E oder der Unterklasse C1 und C1+E nach sich. Die Anordnung der begleitenden Maßnahme oder des ärztlichen Gutachtens hat entweder im Bescheid, mit dem die Entziehung oder Einschränkung ausgesprochen wird, oder in einem gesonderten Bescheid zugleich mit dem Entziehungsbescheid zu erfolgen.
 (3a) Stellt sich im Laufe des gemäß Abs. 3 zweiter und vierter Satz durchgeführten Entziehungsverfahrens heraus, dass der Betreffende von Alkohol abhängig ist, ist von einer Anordnung oder Absolvierung der noch nicht durchgeführten Untersuchungen oder Maßnahmen abzusehen.
 (4) Bestehen Bedenken, ob die Voraussetzungen der gesundheitlichen Eignung noch gegeben sind, ist ein von einem Amtsarzt erstelltes Gutachten gemäß § 8 einzuholen und gegebenenfalls die Lenkberechtigung einzuschränken oder zu entziehen. Bei Bedenken hinsichtlich der fachlichen Befähigung ist ein Gutachten gemäß § 10 einzuholen und gegebenenfalls die Lenkberechtigung zu entziehen. Leistet der Besitzer der Lenkberechtigung innerhalb der festgesetzten Frist einem rechtskräftigen Bescheid, mit der Aufforderung, sich ärztlich untersuchen zu lassen, die zur Erstattung des ärztlichen Gutachtens erforderlichen Befunde zu erbringen oder die Fahrprüfung neuerlich abzulegen, keine Folge, ist ihm die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen.
 (5) Die Nachschulungen dürfen nur von gemäß § 36 hiezu ermächtigten Einrichtungen durchgeführt werden. Der Bundesminister für Verkehr, Innovation und Technologie hat, dem Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über
@@ -633,7 +680,7 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zwe
 (3) Betrifft das Verfahren gemäß Abs. 1 den Besitzer einer in einem EWR-Staat erteilten Lenkberechtigung, der seinen Hauptwohnsitz nach Österreich verlegt hat, so hat die Behörde eine Entziehung auszusprechen und den Führerschein des Betroffenen einzuziehen und der Ausstellungsbehörde zurückzustellen. Nach Ablauf der Entziehungsdauer hat der Betroffene einen Antrag auf Ausstellung und Ausfolgung eines österreichischen Führerscheines gemäß § 15 Abs. 3 zu stellen, oder, falls die Entziehungsdauer mehr als 18 Monate war, auf Erteilung einer österreichischen Lenkberechtigung.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40071556","since":"2006-01-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+<!-- {"label":"§ 30a","id":"NOR40071557","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **6. Abschnitt**
 **Vormerksystem - Maßnahmen gegen Risikolenker**
@@ -684,7 +731,7 @@ in Betracht. Die zu absolvierende Maßnahme ist von der Behörde festzusetzen, w
 - 4. die Kosten der Maßnahme.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40063568","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40071558","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **7. Abschnitt**
 **Andere Dokumente**
@@ -706,7 +753,7 @@ Die Fahrschule ist berechtigt, die praktische Schulung auch außerhalb eines abg
 - 2. eine praktische Schulung im Ausmaß von sechs Unterrichtseinheiten in einer gemäß § 36 Abs. 1 Z 1 lit. b ermächtigten Einrichtung auf einem derartigen Kraftfahrzeug sowie
 - 3. die Eintragung der Bestätigung der Absolvierung dieser Schulung auf Seite 1 des Mopedausweises durch den Vermerk “vierrädriges Leichtkraftfahrzeug”.
 Bei Personen, die das 24. Lebensjahr vollendet haben, entfällt der Nachweis der theoretischen Kenntnisse gemäß Abs. 1 Z 3.
-(4) Liegen die Voraussetzungen des § 15 Abs. 2 vor, hat der Besitzer des Mopedausweises gegebenenfalls die Ausstellung eines neuen Mopedausweises (Duplikat) unverzüglich bei der ermächtigten Einrichtung - oder im Fall eines gemäß Abs. 2 ausgestellten Mopedausweises bei der Behörde - zu beantragen. Mit der Ausstellung des neuen Mopedausweises verliert der Mopedausweis seine Gültigkeit und ist, sofern dies möglich ist, der ermächtigten Einrichtung unverzüglich abzuliefern.
+(4) Liegen die Voraussetzungen des § 15 Abs. 2 vor, hat der Besitzer des Mopedausweises gegebenenfalls die Ausstellung eines neuen Mopedausweises (Duplikat) unverzüglich bei der ermächtigten Einrichtung zu beantragen. Mit der Ausstellung des neuen Mopedausweises verliert der Mopedausweis seine Gültigkeit und ist, sofern dies möglich ist, der ermächtigten Einrichtung unverzüglich abzuliefern.
 (5) Besitzer eines Mopedausweises, die das 20. Lebensjahr noch nicht vollendet haben, dürfen ein Kraftfahrzeug nur in Betrieb nehmen und lenken, wenn der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
 (6) Der Bundesminister für Verkehr, Innovation und Technologie hat nach den Erfordernissen der Verkehrssicherheit, dem jeweiligen Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über
 - 1. den Inhalt, den Umfang, die Art und den Nachweis der Kenntnisse gemäß Abs. 1 und Abs. 3a,
@@ -714,15 +761,15 @@ Bei Personen, die das 24. Lebensjahr vollendet haben, entfällt der Nachweis der
 - 3. die Form und den Inhalt des Ausweises.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40030481","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 32","id":"NOR40071559","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Verbot des Lenkens von Motorfahrrädern, vierrädrigen**
 **Leichtkraftfahrzeugen oder Invalidenkraftfahrzeugen**
-§ 32. (1) Personen, die nicht im Sinne des § 7 verkehrszuverlässig oder nicht gesundheitlich geeignet sind, ein Motorfahrrad, ein vierrädriges Leichtkraftfahrzeug oder ein Invalidenkraftfahrzeug zu lenken, hat die Behörde unter Anwendung der §§ 24 Abs. 3 und 4, 25, 26 und 29 entsprechend den Erfordernissen der Verkehrssicherheit das Lenken eines derartigen Kraftfahrzeuges
+§ 32. (1) Personen, die nicht im Sinne des § 7 verkehrszuverlässig oder nicht gesundheitlich geeignet sind, ein Motorfahrrad, ein vierrädriges Leichtkraftfahrzeug oder ein Invalidenkraftfahrzeug zu lenken, hat die Behörde unter Anwendung der §§ 24 Abs. 3 und 4, 25, 26, 29 sowie 30a und 30b entsprechend den Erfordernissen der Verkehrssicherheit das Lenken eines derartigen Kraftfahrzeuges
 - 1. ausdrücklich zu verbieten,
 - 2. nur zu gestatten, wenn vorgeschriebene Auflagen eingehalten werden, oder
 - 3. nur für eine bestimmte Zeit oder nur unter zeitlichen, örtlichen oder sachlichen Beschränkungen zu gestatten.
-Das Lenken eines Motorfahrrades, vierrädrigen Leichtkraftfahrzeuges oder Invalidenkraftfahrzeuges entgegen einer behördlichen Verfügung nach Z 1, 2 oder 3 ist unzulässig. Eine solche Verfügung ist aufzuheben, wenn der Grund für ihre Erlassung nicht mehr gegeben ist.
+Ebenso hat die Behörde einem Lenker eines der im ersten Satz genannten Fahrzeuge bei Vorliegen der Voraussetzungen des § 30b besondere Maßnahmen aus dem Vormerksystem anzuordnen. Das Lenken eines Motorfahrrades, vierrädrigen Leichtkraftfahrzeuges oder Invalidenkraftfahrzeuges entgegen einer behördlichen Verfügung nach Z 1, 2 oder 3 ist unzulässig. Eine solche Verfügung ist aufzuheben, wenn der Grund für ihre Erlassung nicht mehr gegeben ist.
 (2) Besitzer eines Mopedausweises haben diesen für die Dauer der Maßnahmen gemäß Abs. 1 Z 1 oder für Eintragungen gemäß Abs. 1 Z 2 und 3 bei ihrer Wohnsitzbehörde abzuliefern.
 
 ## § 32a
@@ -754,14 +801,14 @@ Das Lenken eines Motorfahrrades, vierrädrigen Leichtkraftfahrzeuges oder Invali
 (3) Einer Person ohne Hauptwohnsitz im Bundesgebiet, die keinen nationalen Führerschein (§ 23 Abs. 6) vorweisen kann und für das Abhandenkommen des Dokumentes einen zureichenden Grund, wie etwa Verlust oder Diebstahl, glaubhaft macht, ist auf Antrag, wenn keine Bedenken bestehen, ein internationaler Führerschein gemäß Abs. 1 auszustellen. Dieser berechtigt zum Lenken eines Kraftfahrzeuges in Verbindung mit der Bestätigung der Anzeige gemäß § 14 Abs. 3 auf die Dauer von sechs Wochen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40063552","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40071563","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **8. Abschnitt**
 **Sachverständige und Behörden**
 **Sachverständige**
 § 34. (1) Der Landeshauptmann hat zur Begutachtung
 - 1. der fachlichen Befähigung von Personen, Kraftfahrzeuge zu lenken, sachverständige Fahrprüfer, und
-- 2. der gesundheitlichen Eignung von Bewerbern um eine Lenkberechtigung sachverständige Ärzte für Allgemeinmedizin
+- 2. der gesundheitlichen Eignung von Bewerbern um eine Lenkberechtigung sachverständige Ärzte
 zu bestellen. Die Sachverständigen sind auf die Dauer von höchstens fünf Jahren zu bestellen, müssen für diese Begutachtung besonders geeignet sein und unterliegen den allgemeinen Bestimmungen des § 128 KFG 1967 über Sachverständige.
 (2) Zu Sachverständigen dürfen nur vertrauenswürdige Personen bestellt werden, die EWR-Staatsbürger sind und die besonderen Anforderungen der gemäß Abs. 4 erlassenen Verordnung erfüllen.
 (3) Die Behörde hat nur solche bestellte Fahrprüfer für die Erstellung von Gutachten gemäß § 10 beizuziehen, die in der beim Landeshauptmann aufliegenden Fahrprüferliste eingetragen sind. Die Eintragung in die Fahrprüferliste begründet jedoch keinen Rechtsanspruch auf Beiziehung als Fahrprüfer.
@@ -791,7 +838,7 @@ zu bestellen. Die Sachverständigen sind auf die Dauer von höchstens fünf Jahr
 Sie unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40063419","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 36","id":"NOR40071565","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Sonstige Zuständigkeiten**
 § 36. (1) Der Landeshauptmann ist zuständig für:
@@ -804,8 +851,9 @@ Sie unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie ist zuständig für die Erteilung von Ermächtigungen
 - 1. an geeignete Einrichtungen zur Durchführung von Nachschulungen gemäß §§ 4 und 24 Abs. 3,
 - 2. an geeignete Einrichtungen zur Durchführung verkehrspsychologischer Untersuchungen (verkehrspsychologische Untersuchungsstellen),
-- 3. an Vereine von Kraftfahrzeugbesitzern zur Ausstellung der in § 33 Abs. 1 angeführten internationalen Führerscheine.
-Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermächtigungen zu erfüllenden Aufgaben der Aufsicht und den Weisungen des Bundesministers für Verkehr, Innovation und Technologie. Über die von den ermächtigten Stellen gemäß Z 1 durchgeführten Nachschulungen sind zum Zweck der Qualitätssicherung ua. in Zusammenarbeit mit dem Zentralen Führerscheinregister statistische Evaluationen durchzuführen. Zu diesem Zweck sind die Daten über die wieder auffällig gewordenen Absolventen einer Nachschulung dem Bundesministerium für Verkehr, Innovation und Technologie in anonymisierter Form bekannt zu geben. Von den in Z 1 und 2 genannten Ermächtigungen ausgenommen sind Meldungen betreffend weiterer Standorte der einzelnen ermächtigten Stellen. Die Eignung der Standorte ist vom Landeshauptmann auf Antrag zu überprüfen. Für diese Überprüfung ist ein Kostenersatz zu entrichten, der dem Landeshauptmann zufließt. Durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie ist die Höhe dieses Kostenersatzes festzusetzen. Der Landeshauptmann hat vierteljährlich dem Bundesministerium für Verkehr, Innovation und Technologie die Veränderungen bei diesen Standorten bekanntzugeben.
+- 3. an Vereine von Kraftfahrzeugbesitzern zur Ausstellung der in § 33 Abs. 1 angeführten internationalen Führerscheine,
+- 4. an das mit der Herstellung des Führerscheines betraute Unternehmen zur Eintragung der in § 16b Abs. 4 Z 3 genannten Daten.
+Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermächtigungen zu erfüllenden Aufgaben der Aufsicht und den Weisungen des Bundesministers für Verkehr, Innovation und Technologie. Über die von den ermächtigten Stellen gemäß Z 1 durchgeführten Nachschulungen sind zum Zweck der Qualitätssicherung ua. in Zusammenarbeit mit dem Führerscheinregister statistische Evaluationen durchzuführen. Zu diesem Zweck sind die Daten über die wieder auffällig gewordenen Absolventen einer Nachschulung dem Bundesministerium für Verkehr, Innovation und Technologie in anonymisierter Form bekannt zu geben. Von den in Z 1 und 2 genannten Ermächtigungen ausgenommen sind Meldungen betreffend weiterer Standorte der einzelnen ermächtigten Stellen. Die Eignung der Standorte ist vom Landeshauptmann auf Antrag zu überprüfen. Für diese Überprüfung ist ein Kostenersatz zu entrichten, der dem Landeshauptmann zufließt. Durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie ist die Höhe dieses Kostenersatzes festzusetzen. Der Landeshauptmann hat vierteljährlich dem Bundesministerium für Verkehr, Innovation und Technologie die Veränderungen bei diesen Standorten bekanntzugeben.
 (3) Eine Ermächtigung gemäß Abs. 1 Z 1 und Abs. 2 ist auf Antrag zu erteilen, wenn der Antragsteller:
 - 1. vertrauenswürdig ist,
 - 2. über das erforderliche Personal und die erforderlichen Einrichtungen verfügt und
@@ -813,7 +861,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (4) Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder die Aufgaben nicht vorschriftsmäßig durchgeführt werden oder es zur Wahrung öffentlicher Interessen notwendig ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40063554","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 37","id":"NOR40071568","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **9. Abschnitt**
 **Strafbestimmungen**
@@ -823,13 +871,13 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (2a) Eine Geldstrafe von mindestens 20 Euro ist zu verhängen für das Lenken eines Kraftfahrzeuges entgegen der Bestimmung des § 14 Abs. 1 und 4.
 (3) Eine Mindeststrafe von 363 Euro ist zu verhängen für das Lenken
 - 1. eines Kraftfahrzeuges entgegen der Bestimmung des § 1 Abs. 3, sofern der Lenker überhaupt keine gültige Klasse von Lenkberechtigungen besitzt,
-- 2. eines Kraftfahrzeuges, obwohl der Führerschein gemäß § 39 vorläufig abgenommen wurde oder
+- 2. eines Kraftfahrzeuges, obwohl der Führerschein oder vorläufige Führerschein gemäß § 39 vorläufig abgenommen wurde oder
 - 3. eines Kraftfahrzeuges der Klasse D entgegen der Bestimmung des § 21 Abs. 3, sofern nicht auch ein Verstoß gegen § 99 Abs. 1 bis 1b StVO 1960 vorliegt.
 (4) Eine Mindeststrafe von 726 Euro ist zu verhängen für das Lenken eines Kraftfahrzeuges, obwohl
 - 1. die Lenkberechtigung entzogen wurde oder
 - 2. gemäß § 30 Abs. 1 ein Lenkverbot ausgesprochen wurde.
 (5) Bei einer Verwaltungsübertretung nach Abs. 3 Z 2 und 3, nach Abs. 4, sowie nach § 37a finden die Bestimmungen der §§ 21 Abs. 2 und 50 VStG, BGBl. Nr. 52/1991, keine Anwendung.
-(6) Bei Übertretung der in §§ 14 Abs. 3, 19 Abs. 5 zweiter Satz und 22 Abs. 2 enthaltenen Bestimmungen sowie bei Nichterfüllung von im Führerschein eingetragenen Auflagen kann § 50 VStG mit der Maßgabe angewendet werden, daß Geldstrafen bis 72 Euro sofort eingehoben werden können.
+(6) Bei Übertretung der in §§ 14 Abs. 3, 19 Abs. 5 zweiter Satz und 22 Abs. 2 enthaltenen Bestimmungen kann § 50 VStG mit der Maßgabe angewendet werden, daß Geldstrafen bis 72 Euro sofort eingehoben werden können.
 (7) Beim Verdacht einer Übertretung der Vorschriften dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen kann von den Organen des öffentlichen Sicherheitsdienstes und der Straßenaufsicht als vorläufige Sicherheit gemäß § 37a VStG ein Betrag bis 726 Euro festgesetzt werden.
 (8) Die eingehobenen Strafgelder fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Sie sind für die Vollziehung dieses Bundesgesetzes zu verwenden.
 
@@ -852,7 +900,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (2) Zu diesem Zweck sind erforderlichenfalls, je nach Lage des Falles und Art des Fahrzeuges oder der Beladung, Zwangsmaßnahmen, wie etwa Abnahme der Fahrzeugschlüssel, Absperren oder Einstellen des Fahrzeuges, Anbringen von technischen Sperren und dergleichen anzuwenden. Solche Zwangsmaßnahmen sind unverzüglich aufzuheben, wenn der Grund für ihre Anwendung weggefallen ist oder wenn eine andere Person, bei der keine Hinderungsgründe gegeben sind, beabsichtigt, das Fahrzeug in Betrieb zu nehmen und zu lenken.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40030490","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 39","id":"NOR40071570","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Vorläufige Abnahme des Führerscheines**
 § 39. (1) Die Organe des öffentlichen Sicherheitsdienstes und der Straßenaufsicht haben einem Kraftfahrzeuglenker, aus dessen Verhalten deutlich zu erkennen ist, dass er insbesondere infolge Alkohol- oder Suchtmittelgenusses, Einnahme von Medikamenten oder eines außergewöhnlichen Erregungs- oder Ermüdungszustandes nicht mehr die volle Herrschaft über seinen Geist und seinen Körper besitzt, den Führerschein, den Mopedausweis oder gegebenenfalls beide Dokumente vorläufig abzunehmen, wenn er ein Kraftfahrzeug lenkt, in Betrieb nimmt oder versucht, es in Betrieb zu nehmen. Weiters haben die Organe die genannten Dokumente vorläufig abzunehmen, wenn ein Alkoholgehalt des Blutes von 0,8 g/l (0,8 Promille) oder mehr oder ein Alkoholgehalt der Atemluft von 0,4 mg/l oder mehr festgestellt wurde oder der Lenker eine Übertretung gemäß § 99 Abs. 1 lit. b oder c StVO 1960 begangen hat, wenn der Lenker ein Kraftfahrzeug gelenkt hat, in Betrieb genommen hat oder versucht hat, es in Betrieb zu nehmen, auch wenn anzunehmen ist, dass der Lenker in diesem Zustand kein Kraftfahrzeug mehr lenken oder in Betrieb nehmen wird. Außerdem haben diese Organe Personen, denen die Lenkberechtigung mit Bescheid vollstreckbar entzogen wurde oder über die ein mit Bescheid vollstreckbares Lenkverbot verhängt wurde und die der Ablieferungsverpflichtung der Dokumente nicht nachgekommen sind, den Führerschein, den Mopedausweis oder gegebenenfalls beide Dokumente abzunehmen. Ebenso können diese Organe bei mit technischen Hilfsmitteln festgestellten Geschwindigkeitsübertretungen, die mit einer Entziehung geahndet werden, den Führerschein vorläufig abnehmen. Bei der vorläufigen Abnahme ist eine Bescheinigung auszustellen, in der die Gründe für die Abnahme und eine Belehrung über die zur Wiedererlangung des Führerscheines oder Mopedausweises erforderlichen Schritte enthalten sind.
@@ -860,6 +908,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (3) Die im Abs. 2 angeführte Behörde hat den vorläufig abgenommenen Führerschein dem Besitzer auf Antrag binnen drei Tagen, gerechnet vom Tage der vorläufigen Abnahme, auszufolgen, sofern nicht ein Entziehungsverfahren eingeleitet wird.
 (4) Wird kein Entziehungsverfahren eingeleitet oder der vorläufig abgenommene Führerschein nach Ablauf der dreitägigen Frist nicht ausgefolgt, ist er unverzüglich der Behörde zu übermitteln, in deren örtlichem Wirkungsbereich der Führerscheinbesitzer seinen Hauptwohnsitz hat.
 (5) Das Lenken von Kraftfahrzeugen, für die der Besitz einer Lenkberechtigung vorgeschrieben ist, vor der Wiederausfolgung des vorläufig abgenommenen Führerscheines oder das Lenken von Motorfahrrädern, Invalidenkraftfahrzeugen oder vierrädrigen Leichtkraftfahrzeugen vor der Wiederausfolgung des vorläufig abgenommenen Mopedausweises ist unzulässig.
+(6) Die in den in Abs. 1 bis 5 beschriebenen Amtshandlungen oder Verbote beziehen sich auch auf vorläufige Führerscheine oder Besitzer von vorläufigen Führerscheinen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40063553","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
@@ -882,7 +931,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (8) Jene Anträge auf Erteilung einer Lenkberechtigung, die vor dem In-Kraft-Treten der §§ 4a bis 4c in der Fassung BGBl. I Nr. 129/2002 bei der Behörde eingebracht wurden, sind nach der bisherigen Rechtslage zu behandeln.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40030494","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 41","id":"NOR40071574","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
 
 **Übergangsbestimmungen**
 § 41. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren auf Grund der §§ 64 bis 77 KFG 1967 sind nach der bisher geltenden Rechtslage zu Ende zu führen. Ausgenommen hiervon ist die Bestimmung des § 11 Abs. 4.
@@ -893,6 +942,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 81/2002)
 (6) Die Bestimmung des § 1 Abs. 6 Z 2 gilt nicht für Personen, die vor dem 1. Juli 1991 das 16. Lebensjahr vollendet haben.
 (7) Besitzern einer noch nicht abgelaufenen Bestätigung gemäß § 79 Abs. 3 KFG 1967 in der Fassung BGBl. I Nr. 103/1997 ist auf Antrag eine Lenkberechtigung im gleichen Berechtigungsumfang zu erteilen, wobei § 64 Abs. 6 KFG 1967 sinngemäß gilt.
+(8) Die mit 1. März 2006 anhängigen Verfahren sind nach der zu diesem Zeitpunkt geltenden Rechtslage fortzuführen. Die mit 1. Oktober 2006 anhängigen Verfahren sind nach der zu diesem Zeitpunkt geltenden Rechtslage fortzuführen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12157963","since":"1997-11-01"} -->
