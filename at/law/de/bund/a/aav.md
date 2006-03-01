@@ -79,15 +79,6 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (10) Durch Verbrennungsmotoren angetriebene Betriebsmittel, wie Flurförderzeuge, dürfen in geschlossenen Betriebsräumen nur dann betrieben werden, wenn Abgasbestandteile, wie Kohlenoxide, Stickoxide, Ruß oder Ölnebel, in einer Konzentration im Sinne des Abs. 2 in der Raumluft nicht auftreten. Bei Prüf- und Wartungsarbeiten an Verbrennungsmotoren in geschlossenen Betriebsräumen sind entstehende Abgase zu erfassen und gefahrlos ins Freie abzuleiten.
 (11) In Arbeitsräumen, in denen sich durch Arbeitsvorgänge oder Arbeitsverfahren größere Dampfmengen entwickeln, müssen geeignete Vorkehrungen getroffen sein, durch die eine die Sicherheit der Arbeitnehmer gefährdende oder die Gesundheit nachteilig beeinflussende Dampfbildung verhindert ist.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR12108053","since":"1995-01-01"} -->
-
-Schutzmaßnahmen gegen Lärm und Erschütterungen in Betriebsräumen
-§ 17. (1) Betriebseinrichtungen und Betriebsmittel sowie Arbeitsvorgänge und Arbeitsverfahren sind nach Möglichkeit in eigenen Räumen unterzubringen oder durchzuführen, wenn durch sie ein Lärm mit Spitzenwerten von 85 dB oder mehr verursacht, oder wenn durch sie der ohne ihr Mitwirken vorhandene Beurteilungspegel um mehr als 10 dB auf einen Wert von über 65 dB erhöht wird. Wenn eigene Räume nicht eingerichtet werden, dürfen dennoch die im § 51 Abs. 1 festgelegten Grenzwerte für bestimmte Tätigkeiten nicht überschritten werden. Sofern durch eine die Gesundheit schädigende Lärmeinwirkung Arbeitnehmer gefährdet werden können, die wohl im selben Raum, jedoch nicht an Betriebseinrichtungen und Betriebsmitteln oder bei Arbeitsvorgängen und Arbeitsverfahren im Sinne des ersten Satzes beschäftigt sind, hat die Behörde die Beistellung eigener Räume oder andere Schutzmaßnahmen, wie Abschirmung, Kapselung oder Schwingungsisolation der Lärmquelle oder schallschluckende Ausführung von Wänden, Decken und Fußböden, vorzuschreiben.
-(2) Eine Gefährdung im Sinne des Abs. 1 liegt dann vor, wenn die Betriebseinrichtungen und Betriebsmittel sowie Arbeitsvorgänge und Arbeitsverfahren einen Lärm verursachen, bei dem ein Beurteilungspegelwert von 85 dB am Arbeitsplatz erreicht oder überschritten wird.
-(3) Die in den Abs. 1 und 2 angeführten Dezibelwerte sind A-bewertete Schalldruckpegelwerte, gemessen mit einer Zeitkonstante von 127 Millisekunden.
-(4) Betriebseinrichtungen und Betriebsmittel sowie Arbeitsvorgänge und Arbeitsverfahren, die starke Erschütterungen verursachen, denen Arbeitnehmer ausgesetzt sind, sind nach Möglichkeit in eigenen Räumen unterzubringen oder durchzuführen. Sofern durch Einwirkung von Erschütterungen die Gesundheit der Arbeitnehmer gefährdet werden kann, die wohl im selben Raum, jedoch nicht an Betriebseinrichtungen und Betriebsmitteln oder bei Arbeitsvorgängen und Arbeitsverfahren im Sinne des ersten Satzes beschäftigt sind, hat die Behörde die Beistellung eigener Räume oder andere Schutzmaßnahmen, wie schwingungsdämpfende Aufstellung von Betriebseinrichtungen, vorzuschreiben.
-
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12115175","since":"1999-01-01","amended_by":"BGBl. II Nr. 368/1998"} -->
 
@@ -161,14 +152,6 @@ Schutzmaßnahmen gegen Lärm und Erschütterungen in Betriebsräumen
 (5) Nicht fest mit dem Fußboden verbundene Sitze müssen bei ordnungsgemäßem Gebrauch kippsicher, Sitze mit Rollen überdies gegen unbeabsichtigtes Wegrollen gesichert sein.
 (6) Arbeitssitze müssen so aufgestellt oder angeordnet sein, daß den Arbeitsvorgängen und Arbeitsverfahren entsprechend Betriebseinrichtungen und Betriebsmittel leicht zu bedienen sind und mit Arbeitsstoffen leicht umgegangen werden kann sowie die Arbeitsplätze im Gefahrenfall möglichst unbehindert verlassen werden können.
 (7) Arbeitstische und Werkbänke müssen eine nach Art der durchzuführenden Arbeit entsprechende Höhe, Form und Oberfläche aufweisen und nötigenfalls verstellbar sein; bei Arbeiten mit giftigen, ätzenden, infektiösen oder leicht zersetzlichen Arbeitsstoffen muß die Oberfläche glatt, dicht und leicht zu reinigen sein.
-
-## § 51
-<!-- {"label":"§ 51","id":"NOR12108080","since":"1995-01-01"} -->
-
-Arbeiten unter Einwirkung von Lärm und Erschütterungen
-§ 51. (1) An Arbeitsplätzen muß durch geeignete Maßnahmen, wie Abschirmung, Kapselung oder Schwingungsisolation von Lärmquellen, die Einwirkung von Lärm möglichst niedrig gehalten werden. Der Beurteilungspegel am Arbeitsplatz darf auch unter Berücksichtigung der von außen einwirkenden Geräusche bei überwiegend geistigen Tätigkeiten 50 dB und bei einfachen Bürotätigkeiten, überwiegend mechanisierten Bürotätigkeiten oder vergleichbaren Tätigkeiten 70 dB nicht überschreiten. Bei allen sonstigen Tätigkeiten muß der Beurteilungspegel unter 85 dB liegen, soweit dies nach den betrieblich möglichen Lärmminderungsmaßnahmen in zumutbarer Weise erreicht werden kann. Die in diesem Absatz angeführten Dezibelwerte sind A-bewertete Schalldruckpegelwerte, gemessen mit einer Zeitkonstante von 127 Millisekunden.
-(2) An Arbeitsplätzen muß das Ausmaß von Erschütterungen, die auf den menschlichen Körper übertragen werden können, durch geeignete Maßnahmen möglichst niedrig gehalten werden. Bei Arbeiten mit Betriebseinrichtungen und Betriebsmitteln, wie Preßluftschlagwerkzeugen, Anklopfmaschinen oder Kettensägen, müssen gesundheitsgefährdende Erschütterungen durch entsprechende Vorkehrungen, wie Beistellung geeigneter Einrichtungen und Mittel oder Regelung der Beschäftigungsdauer, möglichst vermieden werden.
-(3) Schalldämpfende Abdeckungen von Betriebseinrichtungen und Betriebsmitteln müssen während des Betriebes dieser Einrichtungen und Mittel geschlossen sein.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12108882","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -290,13 +273,13 @@ Befahren von Behältern, Silos, Schächten, Gruben, Rohrleitungen und
 (6) Bereiche, in denen ständig oder während längerer Zeit Augen- oder Gesichtsschutz zu tragen ist, müssen entsprechend gekennzeichnet sein; die Kennzeichnung hat deutlich und dauerhaft zu erfolgen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12108088","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 67","id":"NOR40160522","since":"2006-03-01"} -->
 
 **Schutz des Gehörs**
-§ 67. (1) Jedem Arbeitnehmer, für den bei der beruflichen Tätigkeit trotz entsprechender anderer Schutzmaßnahmen oder infolge Undurchführbarkeit solcher Schutzmaßnahmen die Gefahr einer gesundheitlichen Schädigung durch andauernden starken Lärm besteht, bei dem ein Schalldruckpegelwert von 85 dB oder bei nicht andauerndem Lärm der energieäquivalente Pegelwert überschritten wird, ist ein geeignetes Gehörschutzmittel zur Verfügung zu stellen. Leichter Gehörschutz, wie Gehörschutzwatte, Dehnschaumstöpsel oder leichte Ausführungen von Kapselgehörschützern, darf nur bei Schalldruckpegelwerten bis 100 dB, mittelschwerer Gehörschutz, wie Gehörschutzstöpsel oder mittelschwere Ausführungen von Kapselgehörschützern, nur bei Schalldruckpegelwerten bis 110 dB und schwerer Gehörschutz, wie schwere Ausführungen von Kapselgehörschützern, nur bei Schalldruckpegelwerten bis 130 dB getragen werden. Bei Schalldruckpegelwerten von über 130 dB sind Schallschutzhelme oder andere gleichwertige Gehörschutzmittel zu verwenden. Die in diesem Absatz angeführten Dezibelwerte sind A-bewertete Schalldruckpegelwerte, gemessen mit einer Zeitkonstante von 127 Millisekunden.
-(2) Gehörschutzmittel müssen vor allem bei hohen Frequenzen eine ausreichend hohe Schalldämmung aufweisen. Sie müssen dementsprechend ausgewählt und erforderlichenfalls angepaßt sein. Nötigenfalls müssen Gehörschutzmittel eine Sprachverständigung ermöglichen.
+§ 67. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 22/2006 und BGBl. II Nr. 90/2006)
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 22/2006 und BGBl. II Nr. 90/2006)
 (3) Gehörschutzmittel müssen bei Nichtgebrauch vor Beschädigung und Verschmutzung geschützt aufbewahrt sein; erforderlichenfalls sind geeignete Behältnisse beizustellen.
-(4) Bereiche, in denen auf Grund des vorherrschenden Lärmpegels und der Aufenthaltsdauer das Risiko einer Gehörschädigung besteht, müssen entsprechend gekennzeichnet sein; die Kennzeichnung hat deutlich und dauerhaft zu erfolgen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 22/2006 und BGBl. II Nr. 90/2006)
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12108089","since":"1995-01-01"} -->
