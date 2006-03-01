@@ -13,7 +13,7 @@ language_status: "official"
 # Gerichtliches Einbringungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40058251","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40073641","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
 
 § 1. Das Gericht hat nachstehende Beträge von Amts wegen einzubringen:
 - 1. Gerichts- und Justizverwaltungsgebühren;
@@ -22,7 +22,7 @@ language_status: "official"
 - 4. die Kosten der Vollstreckung einer Haftstrafe, die von einem Gericht als Ordnungs-, Mutwillens- oder Zwangsstrafe (Zwangsmittel) oder nach der Verordnung betreffend die Behandlung der Winkelschreiber, RGBl. Nr. 114/1857, verhängt worden ist, sofern diese Kosten nicht von einer Partei vorschußweise berichtigt worden sind;
 - 5. in bürgerlichen Rechtssachen alle Kosten, die aus Amtsgeldern berichtigt wurden, sofern sie von einer Partei zu ersetzen sind. Solche Kosten sind insbesondere:
   - a) die Kosten von Amtshandlungen außerhalb des Gerichtes,
-  - b) die Vollzugs- und Wegegebühren der Gerichtsvollzieher und der gerichtlichen Zusteller,
+  - b) die Vollzugsgebühren nach dem Vollzugsgebührengesetz,
   - c) die Gebühren der Zeugen, Sachverständigen, Dolmetsche und Beisitzer,
   - d) die Einschaltungskosten,
   - e) die anläßlich einer Beförderung oder Verwahrung von Personen oder Sachen entstandenen Kosten, mit Ausnahme der Belohnung des Verwahrers,
@@ -71,16 +71,17 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (2) Das Gericht kann dem Rekursbegehren selbst stattgeben. Im übrigen können fehlerhafte Beschlüsse, die gemäß § 21 Abs. 2 GGG ergangen sind, in sinngemäßer Anwendung des § 419 ZPO berichtigt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40023297","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40073642","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
 
 § 7. (1) Der Zahlungspflichtige kann, wenn er sich durch den Inhalt des Zahlungsauftrages beschwert erachtet, binnen 14 Tagen dessen Berichtigung verlangen. Der Berichtigungsantrag ist bei dem Gericht einzubringen, dessen Kostenbeamter den Zahlungsauftrag erlassen hat. In Ansehung von Beträgen, die in Durchführung einer rechtskräftigen Entscheidung des Gerichtes in den Zahlungsauftrag aufgenommen wurden, gilt dies jedoch nur dann, wenn die Zahlungsfrist unrichtig bestimmt wurde oder wenn der Zahlungsauftrag der ihm zugrunde liegenden Entscheidung des Gerichtes nicht entspricht.
 (2) Ein rechtzeitig eingebrachter Berichtigungsantrag hat aufschiebende Wirkung. Wurde ein Berichtigungsantrag offenbar mutwillig erhoben, so kann der darüber entscheidende Präsident des Gerichtshofs gegen den Zahlungspflichtigen eine Mutwillensstrafe bis zu 290 Euro verhängen.
-(3) Dem Berichtigungsantrag kann der Kostenbeamte selbst stattgeben, wenn es sich um eine offenbare Unrichtigkeit handelt. In allen übrigen Fällen entscheidet der Präsident des Gerichtshofes erster Instanz, wenn aber der Zahlungsauftrag von einem Oberlandesgericht erlassen wurde, der Präsident dieses Gerichtshofes im Justizverwaltungsverfahren durch Bescheid. Er ist an die gestellten Anträge nicht gebunden, sondern kann den Zahlungsauftrag auch zum Nachteil des Zahlungspflichtigen ändern. In Fragen von grundsätzlicher Bedeutung kann er die Akten dem Bundesministerium für Justiz zur Entscheidung vorlegen. Dieses kann unrichtige Entscheidungen über Gebühren und Kosten innerhalb der Verjährungsfrist (§ 8) auch von Amts wegen aufheben oder abändern.
-(4) Eine Berichtigung des Zahlungsauftrages von Amts wegen kann ferner der mit der Überprüfung der Gebührenbestimmung namens des Bundes betraute Beamte (Revisor) innerhalb der Verjährungsfrist (§ 8) vornehmen. Er soll eine Entscheidung des Präsidenten des Gerichtshofes erster Instanz oder des Oberlandesgerichtes (Abs. 3) nur herbeiführen, wenn es wegen der grundsätzlichen Bedeutung der Sache angezeigt ist. Im übrigen nimmt er selbst die Berichtigung vor. Seine Entscheidung kann im Sinne der Abs. 1 bis 3 berichtigt werden; er kann einem solchen Berichtigungsantrag selbst stattgeben, wenn es sich um eine offenbare Unrichtigkeit handelt.
+(3) Über den Berichtigungsantrag entscheidet der Präsident des Gerichtshofs erster Instanz, wenn aber der Zahlungsauftrag von einem Oberlandesgericht erlassen wurde, der Präsident dieses Gerichtshofs im Justizverwaltungsverfahren durch Bescheid. Er ist an die gestellten Anträge nicht gebunden, sondern kann den Zahlungsauftrag auch zum Nachteil des Zahlungspflichtigen ändern. Wenn es sich um eine offenbare Unrichtigkeit des Zahlungsauftrags handelt, kann der Kostenbeamte dem Berichtigungsantrag selbst stattgeben.
+(4) Der mit der Überprüfung der Gebührenbestimmung namens des Bundes betraute Beamte (Revisor) kann den Zahlungsauftrag innerhalb der Verjährungsfrist (§ 8) von Amts wegen aufheben oder abändern. Der Zahlungspflichtige kann gegen den Bescheid des Revisors Berichtigungsantrag erheben, für den die Regelungen der Abs. 1 bis 3 entsprechend gelten. Wenn der Bescheid des Revisors offenbar unrichtig ist, kann ihn der Präsident des Gerichtshofs erster Instanz oder des Oberlandesgerichts (Abs. 3) innerhalb der Verjährungsfrist (§ 8) von Amts wegen aufheben oder abändern.
+(4a) Das Bundesministerium für Justiz kann unrichtige Entscheidungen über Gebühren und Kosten innerhalb der Verjährungsfrist (§ 8) von Amts wegen aufheben oder abändern.
 (5) Hängt die Entscheidung über einen Berichtigungsantrag (Abs. 3) oder eine Berichtigung des Zahlungsauftrages von Amts wegen (Abs. 4) von der Richtigkeit der in der Unbedenklichkeitsbescheinigung bekanntgegebenen Bemessungsgrundlage (§ 26 GGG) ab, so ist vor der Entscheidung eine Stellungnahme des Finanzamtes, das die Unbedenklichkeitsbescheinigung ausgestellt hat, über die für die Bemessung der Eintragungsgebühr maßgeblichen Berechnungsgrundlagen einzuholen; ist ein die Grunderwerbsteuer oder die Erbschafts- und Schenkungssteuer betreffendes abgabenbehördliches Verfahren anhängig, so kann die Entscheidung bis zum rechtskräftigen Abschluß dieses Verfahrens ausgesetzt werden.
 (5a) Die Entscheidung über einen Berichtigungsantrag kann auch ausgesetzt werden, wenn wegen einer gleichen oder ähnlichen Rechtsfrage vor einem Gericht ein Verfahren anhängig ist, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung über den Antrag ist, und der Aussetzung nicht überwiegende Interessen der Partei entgegenstehen. Die Aussetzung hat der Präsident des Gerichtshofs erster Instanz, wenn aber der Zahlungsauftrag von einem Oberlandesgericht erlassen wurde, der Präsident dieses Gerichtshofs auszusprechen. Nach rechtskräftiger Beendigung des Gerichtsverfahrens, das Anlaß zur Aussetzung gegeben hat, ist das Verfahren von Amts wegen fortzusetzen.
 (6) Das Verfahren ist gebührenfrei.
-(7) Gegen den Berichtigungsbescheid oder die Verhängung einer Mutwillensstrafe nach Abs. 2 ist kein Rechtsmittel zulässig.
+(7) Gegen den Berichtigungsbescheid nach Abs. 3 oder Abs. 4 dritter Satz sowie gegen die Verhängung einer Mutwillensstrafe nach Abs. 2 ist kein Rechtsmittel zulässig.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40007674","since":"2001-01-01"} -->
@@ -97,12 +98,12 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (3) Soweit fällige Gerichtsgebühren und Kosten durch eine bücherliche Eintragung gesichert sind, kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Beträge nicht eingewendet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40023298","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40073643","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
 
 § 9. (1) Auf Antrag kann die vorgeschriebene Zahlungsfrist verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre und entweder die Einbringlichkeit durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
 (2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlass im öffentlichen Interesse gelegen ist.
 (3) Ein Stundungs- oder Nachlassantrag hat keine aufschiebende Wirkung. Auf Antrag ist jedoch die Einbringung bis zur Entscheidung über das Stundungs- oder Nachlassbegehren aufzuschieben, sofern nicht dadurch die Einbringlichkeit gefährdet würde oder das Begehren wenig erfolgversprechend erscheint. Über die Aufschiebung der Einbringung entscheidet der Leiter der Einbringungsstelle; gegen seine Entscheidung ist kein Rechtsmittel zulässig.
-(4) Über Anträge nach Abs. 1 und 2 entscheidet der Präsident des Oberlandesgerichts Wien im Justizverwaltungsverfahren durch Bescheid; er kann seine Entscheidungsbefugnis an den Leiter der Einbringungsstelle übertragen. Bei Beträgen über 30 000 Euro bedarf die Gewährung einer Stundung oder eines Nachlasses der Zustimmung des Bundesministeriums für Justiz. Gegen den Bescheid über einen Antrag nach Abs. 1 oder 2 ist kein Rechtsmittel zulässig. Das Verfahren ist gebührenfrei.
+(4) Über Anträge nach Abs. 1 und 2 entscheidet der Präsident des Oberlandesgerichts Wien im Justizverwaltungsverfahren durch Bescheid; er kann den Leiter oder andere Bedienstete der Einbringungsstelle ermächtigen, diese Angelegenheiten in seinem Namen zu erledigen und zu unterfertigen. Bei Beträgen über 30 000 Euro bedarf die Gewährung einer Stundung oder eines Nachlasses der Zustimmung des Bundesministeriums für Justiz. Gegen den Bescheid über einen Antrag nach Abs. 1 oder 2 ist kein Rechtsmittel zulässig. Das Verfahren ist gebührenfrei.
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für Geldstrafen jeder Art und für die für dritte Personen oder Stellen einzubringenden Beträge (§ 1 Z 6).
 
 ## § 10
@@ -143,11 +144,11 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (2) Macht ein Zahlungspflichtiger von der Gebührenentrichtung durch Abbuchung und Einziehung nach § 4 Abs. 4 GGG Gebrauch und ist die Einziehung erfolglos geblieben, so ist von der vorherigen Erlassung einer Zahlungsaufforderung abzusehen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40023303","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 14a","id":"NOR40073644","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
 
-§ 14a. (1) Wenn alle sonstigen Voraussetzungen für die Aufhebung des Konkurses erfüllt sind, hat das Konkursgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und den Masseverwalter zur Zahlung dieser Gebühr aufzufordern. Dies gilt auch in den Fällen der Zahlungspflicht des Gemeinschuldners (§ 22 Abs. 1 zweiter Satz GGG; § 22 Abs. 2 GGG), doch hat in diesen Fällen eine Ausfertigung des Beschlusses auch an den Gemeinschuldner zu ergehen. In den Beschluss ist ein Hinweis auf die Rechtsfolgen aufzunehmen, die bei Nichtzahlung der Pauschalgebühr eintreten.
+§14a. (1) Wenn alle sonstigen Voraussetzungen für die Aufhebung des Konkurses oder die Bestätigung des Zwangsausgleichs erfüllt sind, hat das Konkursgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und den Masseverwalter zur Zahlung dieser Gebühr aufzufordern. Dies gilt auch in den Fällen der Zahlungspflicht des Gemeinschuldners (§22 Abs.1 zweiter Satz GGG; §22 Abs.2 GGG), doch hat in diesen Fällen eine Ausfertigung des Beschlusses auch an den Gemeinschuldner zu ergehen. In den Beschluss ist ein Hinweis auf die Rechtsfolgen aufzunehmen, die bei Nichtzahlung der Pauschalgebühr eintreten.
 (2) Wenn alle sonstigen Voraussetzungen für die gerichtliche Bestätigung des Ausgleichs erfüllt sind, hat das Ausgleichsgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und den Ausgleichsschuldner zur Zahlung dieser Gebühr aufzufordern. Eine Ausfertigung des Beschlusses hat auch an den Ausgleichsverwalter zu ergehen.
-(3) Beschlüsse nach Abs. 1 können vom Masseverwalter, in den Fällen der Zahlungspflicht des Gemeinschuldners auch von diesem mit Rekurs angefochten werden. Gegen Beschlüsse nach Abs. 2 können der Ausgleichsschuldner und der Ausgleichsverwalter Rekurs erheben. Die Rekursfrist beträgt vierzehn Tage. Das Gericht kann dem Rekursbegehren selbst stattgeben. Im Übrigen können fehlerhafte Beschlüsse nach Abs. 1 und 2 in entsprechender Anwendung des § 419 ZPO berichtigt werden.
+(3) Beschlüsse nach Abs.1 können vom Masseverwalter, in den Fällen der Zahlungspflicht des Gemeinschuldners auch von diesem mit Rekurs angefochten werden. Gegen Beschlüsse nach Abs.2 können der Ausgleichsschuldner und der Ausgleichsverwalter Rekurs erheben. Die Rekursfrist beträgt vierzehn Tage. Das Gericht kann dem Rekursbegehren selbst stattgeben. Im Übrigen können fehlerhafte Beschlüsse nach Abs.1 und 2 in entsprechender Anwendung des §419 ZPO berichtigt werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12026996","since":"1962-11-01"} -->
