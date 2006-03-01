@@ -75,7 +75,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40064990","since":"2005-06-01","amended_by":"BGBl. II Nr. 151/2005"} -->
+<!-- {"label":"Anl. 2","id":"NOR40075538","since":"2006-03-01","amended_by":"BGBl. II Nr. 73/2006"} -->
 
 Anhang 2
 Kärnten
@@ -455,16 +455,17 @@ ____________________________________________________________________
 Bezirk: Villach Land
 Gemeinde: Ferndorf
 Katastralgemeinde: Ferndorf (75202)
-Grundstücksnummern: 818, 819, 821, 824/2, 824/3,
-836/1, 836/4, 840, 1431/5
+Grundstücksnummern: 818, 819, 821, 824/2, 824/3, 827/2,
+836/1, 836/2, 836/4, 840
 ____________________________________________________________________
 Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 7.11.2000
 ____________________________________________________________________
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 4.5.2001
+Datum der
+Prioritätenklassifizierung: 1.3.2006
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST K22: Lederfabrik Neuner
@@ -541,7 +542,7 @@ Datum der Prioritätenklassifizierung: 12.2.2004
 ____________________________________________________________________
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40064991","since":"2005-06-01","amended_by":"BGBl. II Nr. 151/2005"} -->
+<!-- {"label":"Anl. 3","id":"NOR40075539","since":"2006-03-01","amended_by":"BGBl. II Nr. 73/2006"} -->
 
 Anhang 3
 Niederösterreich
@@ -924,9 +925,10 @@ Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 22.11.1994
 ____________________________________________________________________
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 24.1.1995
+Datum der
+Prioritätenklassifizierung: 1.3.2006
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST N24: Paukner
@@ -1101,15 +1103,16 @@ ____________________________________________________________________
 Bezirk: Neunkirchen
 Gemeinde: Neunkirchen
 Katastralgemeinde: Neunkirchen (23321)
-Grundstücksnummern: 288/22, 288/29
+Grundstücksnummern: .288/22, .288/29
 ____________________________________________________________________
 Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 9.7.1999
 ____________________________________________________________________
-Prioritätenklasse: 3
+Prioritätenklasse: saniert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 2.2.2000
+Datum der
+Prioritätenklassifizierung: 1.3.2006
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST N35: Glanzstoff - Deponie Nord
@@ -1509,9 +1512,26 @@ ____________________________________________________________________
 Datum der
 Prioritätenklassifizierung: 1.6.2005
 ____________________________________________________________________
+____________________________________________________________________
+ALTLAST N57: Deponie Wienerberger
+____________________________________________________________________
+Bezirk: Wien Umgebung
+Gemeinde: Leopoldsdorf
+Katastralgemeinde: Leopoldsdorf (05210)
+Grundstücksnummern: 266/1
+____________________________________________________________________
+Art der Altlast: Altablagerung
+____________________________________________________________________
+Datum der Altlastausweisung: 1.3.2006
+____________________________________________________________________
+Prioritätenklasse: 2
+____________________________________________________________________
+Datum der
+Prioritätenklassifizierung: 1.3.2006
+____________________________________________________________________
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40064992","since":"2005-06-01","amended_by":"BGBl. II Nr. 151/2005"} -->
+<!-- {"label":"Anl. 4","id":"NOR40075540","since":"2006-03-01","amended_by":"BGBl. II Nr. 73/2006"} -->
 
 Anhang 4
 Oberösterreich
@@ -1723,8 +1743,7 @@ ____________________________________________________________________
 Bezirk: Wels-Land
 Gemeinde: Marchtrenk
 Katastralgemeinde: Marchtrenk (51216)
-Grundstücksnummern: 821/4, 826, 828, 832/1, 832/5,
-3319/8
+Grundstücksnummern: 832/5
 ____________________________________________________________________
 Art der Altlast: Altablagerung
 ____________________________________________________________________
@@ -1732,7 +1751,8 @@ Datum der Altlastausweisung: 27.12.1993
 ____________________________________________________________________
 Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.2.2003
+Datum der
+Prioritätenklassifizierung: 13.2.2003
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O14: Lagerplatz Kapler
@@ -1779,9 +1799,10 @@ Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 22.3.1994
 ____________________________________________________________________
-Prioritätenklasse: 1
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 24.1.1995
+Datum der
+Prioritätenklassifizierung: 1.3.2006
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O17: Putzerei Kirchmair
@@ -2043,20 +2064,21 @@ ____________________________________________________________________
 Datum der Prioritätenklassifizierung: 22.3.2004
 ____________________________________________________________________
 ____________________________________________________________________
-ALTLAST O33: Rohrbacher Lederfabrik Josef Pöschl`s Söhne
+ALTLAST O33: Rohrbacher Lederfabrik
 ____________________________________________________________________
 Bezirk: Rohrbach
 Gemeinde: Rohrbach in Oberösterreich
 Katastralgemeinde: Rohrbach (47320)
-Grundstücksnummern: .53
+Grundstücksnummern: .53/1, .53/2, .53/3, 3427, 3428
 ____________________________________________________________________
 Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 5.11.1996
 ____________________________________________________________________
-Prioritätenklasse: -
+Prioritätenklasse: saniert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
+Datum der
+Prioritätenklassifizierung: 1.3.2006
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O34: Deponie Gradinger
@@ -2399,20 +2421,7 @@ ____________________________________________________________________
 Datum der Prioritätenklassifizierung: -
 ____________________________________________________________________
 ____________________________________________________________________
-ALTLAST O52: Stapfinger Grube
-____________________________________________________________________
-Bezirk: Braunau am Inn
-Gemeinde: Pischelsdorf am Engelbach
-Katastralgemeinde: Humertsham (40111)
-Grundstücksnummern: 709
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 28.1.2002
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 14.4.2003
+ALTLAST 052: (Anm.: aufgehoben durch BGBl. II Nr. 73/2006)
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O53: Deponie Gusswerkstraße
@@ -2588,9 +2597,10 @@ Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 22.12.2003
 ____________________________________________________________________
-Prioritätenklasse: -
+Prioritätenklasse: 3
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
+Datum der
+Prioritätenklassifizierung: 1.3.2006
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O64: Kitzmantel
@@ -2620,9 +2630,10 @@ Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 15.9.2004
 ____________________________________________________________________
-Prioritätenklasse: -
+Prioritätenklasse: 3
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
+Datum der
+Prioritätenklassifizierung: 1.3.2006
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O66: Putzerei Käferböck
@@ -2630,7 +2641,7 @@ ____________________________________________________________________
 Bezirk: Linz
 Gemeinde: Linz
 Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: 650/1
+Grundstücksnummern: 951
 ____________________________________________________________________
 Art der Altlast: Altstandort
 ____________________________________________________________________
@@ -2690,6 +2701,23 @@ Prioritätenklasse: 3
 ____________________________________________________________________
 Datum der
 Prioritätenklassifizierung: 1.6.2005
+____________________________________________________________________
+____________________________________________________________________
+ALTLAST O70: Trilager Lederfabrik
+____________________________________________________________________
+Bezirk: Rohrbach
+Gemeinde: Rohrbach in Oberösterreich
+Katastralgemeinde: Rohrbach (47320)
+Grundstücksnummern: 47/2, 3424, 3426
+____________________________________________________________________
+Art der Altlast: Altstandort
+____________________________________________________________________
+Datum der Altlastausweisung: 1.3.2006
+____________________________________________________________________
+Prioritätenklasse: 2
+____________________________________________________________________
+Datum der
+Prioritätenklassifizierung: 1.3.2006
 ____________________________________________________________________
 
 ## Anl. 5
