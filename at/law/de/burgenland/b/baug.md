@@ -29,12 +29,12 @@ language_status: "official"
 - 6. Bauwerke, für die Bewilligungen nach den wasserrechtlichen, forstrechtlichen oder schiffahrtsrechtlichen Vorschriften erforderlich sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40004994","since":"2005-02-19","amended_by":"LGBl. Nr. 18/2005"} -->
+<!-- {"label":"§ 2","id":"LBG40006148","since":"2006-03-03","amended_by":"LGBl. Nr. 13/2006"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
 (1) Bauten sind Anlagen, die mit dem Boden in Verbindung stehen und zu deren werkgerechter Herstellung fachtechnische Kenntnisse und Fertigkeiten erforderlich sind.
-(2) Gebäude sind Bauten, die von Menschen betreten werden können und Räume zum Schutz von Menschen, Tieren oder Sachen allseits umschließen.
+(2) Gebäude sind Bauten, die von Menschen betreten werden können und Räume zum Schutz von Menschen, Tieren oder Sachen allseits umschließen. Folientunnel gelten nicht als Gebäude.
 (3) Bauwerke sind alle anderen Bauten.
 (4) Bauvorhaben sind die Errichtung, Änderung oder der Abbruch von Gebäuden oder Bauwerken und damit im Zusammenhang stehende Maßnahmen, die baupolizeiliche Interessen berühren.
 (5) Baugrundstücke sind Grundstücke, die für Bauvorhaben vorgesehen und geeignet sind.
@@ -73,11 +73,42 @@ Bei Änderung von unter Denkmalschutz stehenden Bauten sowie von Kellergebäuden
 zulassen, wenn die Sicherheit von Personen hiedurch nicht gefährdet wird und die Einhaltung der in Betracht kommenden Bestimmungen aus Denkmalschutzgründen technisch unmöglich ist oder einen unverhältnismäßig hohen Mehraufwand erfordern würde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12006730","since":"1998-02-01"} -->
+<!-- {"label":"§ 4","id":"LBG40006149","since":"2006-03-03","amended_by":"LGBl. Nr. 13/2006"} -->
 
 **§ 4**
 **Bauverordnung**
-Die Landesregierung hat nach Maßgabe der im § 3 Z 3 bis 6 festgelegten Kriterien die näheren Vorschriften über die Zulässigkeit von Bauvorhaben durch Verordnung zu regeln (Bauverordnung). Diese hat auch Mindestanforderungen für Wohnhausanlagen zu enthalten. Die Landesregierung kann in einer solchen Verordnung auch technische Richtlinien und Bestimmungen, die aus den Erkenntnissen der Wissenschaften und den Erfahrungen der Praxis abgeleitet werden und von einer fachlich hiezu berufenen Stelle herausgegeben worden sind, für verbindlich erklären.
+(1) Die Landesregierung hat nach Maßgabe der im § 3 Z 3 bis 6 festgelegten Kriterien die näheren Vorschriften über die Zulässigkeit von Bauvorhaben durch Verordnung zu regeln (Bauverordnung). Diese hat auch Mindestanforderungen für Wohnhausanlagen zu enthalten. Die Landesregierung kann in einer solchen Verordnung auch technische Richtlinien und Bestimmungen, die aus den Erkenntnissen der Wissenschaften und den Erfahrungen der Praxis abgeleitet werden und von einer fachlich hiezu berufenen Stelle herausgegeben worden sind, für verbindlich erklären.
+(2) In dieser Verordnung hat die Landesregierung unter Bedachtnahme auf jene technischen Richtlinien und Bestimmungen, die die barrierefreie Gestaltung von Bauvorhaben betreffen, sowie unter Beachtung des Abs. 4 Mindestanforderungen für die barrierefreie Gestaltung der nachstehend angeführten Bauvorhaben festzulegen, sodass die für Bewohnerinnen und Bewohner, Besucherinnen und Besucher, Mitarbeiterinnen und Mitarbeiter und Kundinnen und Kunden bestimmten Teile auch für Kinder, ältere Personen und Personen mit Behinderungen gefahrlos und tunlichst ohne fremde Hilfe zugänglich sind, wobei diese Mindestanforderungen auch bei Umbau-, Zubau- und Sanierungsmaßnahmen der im Sinne der Z 1 bis 12 gewidmeten Räumlichkeiten einzuhalten sind:
+- 1. Bauten für öffentliche Zwecke (zB Behörden und Ämter),
+- 2. Bauten für Bildungszwecke (zB Kindergärten, Schulen, Hochschulen, Volksbildungseinrichtungen),
+- 3. Veranstaltungsstätten,
+- 4. Hotels und Gaststätten,
+- 5. Handelsbetriebe mit Konsumgütern des täglichen Bedarfes,
+- 6. Banken,
+- 7. Gesundheits- und Sozialeinrichtungen,
+- 8. Thermalbäder, Kuranstalten, Hallenbäder,
+- 9. Arztpraxen und Apotheken,
+- 10. öffentliche Toiletten,
+- 11. Wohnheime und Wohnhäuser im Sinne des § 3 Z 4 und 7 des Burgenländischen Wohnbauförderungsgesetzes 2005, LGBl. Nr. 1/2005, in der jeweils geltenden Fassung, für die um Förderung angesucht werden soll, sowie
+- 12. sonstige Bauten, die allgemein zugänglich und für mindestens 50 Besucherinnen und Besucher oder Kundinnen und Kunden ausgelegt sind.
+(3) Zur Erfüllung dieser Mindestanforderungen müssen
+- 1. bei den in Abs. 2 Z 1 bis 8 sowie Z 12 genannten Bauvorhaben:
+  - a) mindestens ein Eingang, und zwar der Haupteingang oder ein Eingang in dessen unmittelbarer Nähe, stufenlos erreichbar sein,
+  - b) in Verbindungswegen Stufen, Schwellen und ähnliche Hindernisse grundsätzlich vermieden werden; unvermeidbare Niveauunterschiede sind durch entsprechende Rampen, Aufzüge oder andere Aufstiegshilfen zu überwinden oder auszugleichen,
+  - c) notwendige Mindestbreiten für Gänge und Türen eingehalten werden,
+  - d) eine dem Verwendungszweck entsprechende Anzahl von behindertengerechten Sanitärräumen eingerichtet werden sowie
+  - e) eine dem Verwendungszweck entsprechende Anzahl von behindertengerechten Stellplätzen für Personenkraftwagen vorgesehen werden;
+- 2. bei den in Abs. 2 Z 9 und Z 10 genannten Bauvorhaben die in Abs. 3 Z 1 lit. a bis d aufgezählten Mindestanforderungen eingehalten werden;
+- 3. bei den in Abs. 2 Z 11 genannten Bauvorhaben:
+  - a) mindestens ein Eingang, und zwar der Haupteingang oder ein Eingang in dessen unmittelbarer Nähe, stufenlos erreichbar sein,
+  - b) in Verbindungswegen Stufen, Schwellen und ähnliche Hindernisse grundsätzlich vermieden werden; unvermeidbare Niveauunterschiede sind durch entsprechende Rampen, Aufzügeoder andere Aufstiegshilfen zu überwinden oder auszugleichen,
+  - c) notwendige Mindestbreiten der Gänge und Türen, insbesondere bei den gemeinsamen Anlagen sowie der Wege
+in den Außenanlagen eingehalten werden, sowie
+  - d) bei mehr als sechs Wohneinheiten in einem Wohnhaus
+    - aa) mindestens ein behindertengerechter Stellplatz für Personenkraftwagen für jeweils zehn angefangene Wohneinheiten vorgesehen werden,
+    - bb) die stufenlose Erreichbarkeit von mindestens einem Drittel der Wohneinheiten oder der Einbau eines rollstuhlgerechten Personenaufzuges vorgesehen werden, wobei der Personenaufzug auf allen Ebenen niveaugleich erreichbar sein muss und die Aufstellflächen vor den Lifttüren ebenfalls rollstuhlgerecht dimensioniert sein müssen, sowie
+    - cc) das unter sub.lit. bb angeführte niveaugleich erreichbare Drittel der Wohneinheiten bzw. ein Drittel der Wohneinheiten in den Wohnhausanlagen, in denen ein rollstuhlgerechter Personenaufzug im Sinne der sub.lit. bb eingebaut ist, dahingehend behindertengerecht ausgestaltet sein, dass jedenfalls die notwendigen Mindestbreiten der Gänge und Türen eingehalten werden und die Schaffung eines Sanitärraumes mit ausreichenden Bewegungsflächen durch Herausnahme einer nicht tragenden Zwischenwand möglich ist.
+(4) Bei Umbau-, Zubau- und Sanierungsmaßnahmen ist von den Mindestanforderungen nach Abs. 2 und 3 abzusehen, wenn das Verhältnis der Kosten zur Herstellung der Barrierefreiheit im Vergleich zu den Gesamtkosten unangemessen erscheint oder wenn hiedurch unbillige Härtefälle entstehen. Von den Mindestanforderungen betreffend die Errichtung barrierefreier Stellplätze für Personenkraftwagen ist abzusehen, wenn deren Errichtung auf Eigengrund entweder auf Grund der Grundstücksgröße oder Bebauungsweise nicht möglich oder auf Grund der Lage des Bauvorhabens, zB in einer Fußgängerzone, nicht zweckmäßig ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12006731","since":"2005-02-19","amended_by":"LGBl. Nr. 18/2005"} -->
@@ -139,24 +170,28 @@ Für Bauführungen dürfen nur geeignete und dem Stand der Technik entsprechende
 (9) Wenn eine auf Grund der vorstehenden oder entsprechender früherer Bestimmungen abgetretene Grundfläche später als Verkehrsfläche entwidmet wird, ist sie dem vorherigen Eigentümer bzw. dessen Rechtsnachfolger anzubieten; wenn dieser das Angebot annimmt und wenn für die Abtretung eine Entschädigung geleistet wurde, hat er eine den nunmehrigen Geldwertverhältnissen angepaßte Rückzahlung zu leisten. Für die geleistete Entschädigung sind keine Zinsen zu berechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40002154","since":"2001-10-05","amended_by":"LGBl. Nr. 42/2001"} -->
+<!-- {"label":"§ 9","id":"LBG40006150","since":"2006-03-03","amended_by":"LGBl. Nr. 13/2006"} -->
 
 **§ 9**
 **Kostenbeiträge für Aufschließungsmaßnahmen**
 (1) Die Gemeinde hat die notwendigen Aufschließungsmaßnahmen (Herstellung, Wiederherstellung oder Verbreiterung der Verkehrsflächen und Straßenbeleuchtung) insbesondere unter Berücksichtigung des zu erwartenden Verkehrs und der jeweiligen straßenbautechnischen Erkenntnisse zu treffen.
 (2) Die Gemeinden werden ermächtigt, durch Verordnung des Gemeinderates von den Eigentümern der als Bauland gewidmeten Grundstücke (Abgabepflichtige) Beiträge zur Deckung der Kosten für nachstehende Aufschließungsmaßnahmen zu erheben:
 - 1. zur erstmaligen Herstellung der Verkehrsfläche und der Straßenbeleuchtung,
-- 2. zu einer Wiederherstellung der Verkehrsfläche, Teilen der Verkehrsfläche und der Straßenbeleuchtung, soweit diese 25 Jahre nach der letzten Herstellung oder Wiederherstellung erfolgt ist, und
+- 2. zu einer Wiederherstellung der Verkehrsfläche, Teilen der Verkehrsfläche oder der Straßenbeleuchtung, soweit
+  - a) diese frühestens 20 Jahre nach der letzten Herstellung oder Wiederherstellung erfolgt ist oder
+  - b) für die bisherige Herstellung noch keine Beiträge vorgeschrieben wurden, und
 - 3. zu einer notwendigen Verbreiterung der Verkehrsfläche.
 (3) Die Höhe des Beitrages ergibt sich aus dem Produkt der Berechnungslänge des Grundstückes (Abs. 4) und dem jeweiligen Einheitssatz (Abs. 5).
 (4) Die Berechnungslänge ist die Länge der der Verkehrsfläche nächstgelegenen Grundstücksgrenze. Ergibt die Seitenlänge eines dem Baugrundstück flächengleichen Quadrates jedoch eine geringere Länge, ist diese der Berechnung zugrunde zu legen.
-(5) Die Einheitssätze sind vom Gemeinderat durch Verordnung für die unter Z 1 bis 4 genannten Maßnahmen getrennt festzusetzen. Diese dürfen jeweils die halben Durchschnittskosten für die erstmalige Herstellung eines Laufmeters
-- 1. des Unterbaues einer 3 m breiten mittelschweren befestigten Fahrbahn einschließlich Oberflächenentwässerung
-- 2. einer 3 m breiten Straßendecke
-- 3. eines 1,5 m breiten Gehsteiges sowie
+(5) Die Einheitssätze sind vom Gemeinderat durch Verordnung für die unter Z 1 bis 4 genannten Maßnahmen getrennt festzusetzen. Diese dürfen jeweils die Höchstsätze nach Abs. 6 und die in der jeweiligen Gemeinde anfallenden halben Durchschnittskosten für die erstmalige Herstellung eines Laufmeters
+- 1. des Unterbaues einer 3 m breiten mittelschweren befestigten Fahrbahn einschließlich Oberflächenentwässerung,
+- 2. einer 3 m breiten Straßendecke,
+- 3. eines 1,5 m breiten Gehsteiges und
 - 4. einer Straßenbeleuchtung
 nicht übersteigen.
-(6) Wird eine öffentliche Verkehrsfläche nicht von der Gemeinde errichtet und hat die Gemeinde die Kosten für die Aufschließungsmaßnahme ganz oder teilweise getragen, so kann die Gemeinde Beiträge zu den ihr erwachsenen Kosten nach Maßgabe der vorstehenden Absätze vorschreiben.
+(6) Die Landesregierung hat durch Verordnung für die nach Abs. 5 Z 1 bis 4 genannten Maßnahmen Höchstsätze festzulegen. Diese haben den halben Durchschnittskosten der erstmaligen Herstellung einer Maßnahme nach Abs. 5 zu entsprechen, wobei als Berechnungsgrundlage die abgerechneten Herstellungskosten von geographisch auf das Landesgebiet verteilten Gemeinden mit unterschiedlicher Einwohnergröße heranzuziehen sind.
+(7) Soweit der Abgabenschuldner oder einer seiner Rechtsvorgänger auf Grund privatrechtlicher Vereinbarungen mit der Gemeinde bereits Beiträge zur Deckung einer in Abs. 5 genannten Maßnahme erbracht hat, sind diese bei der Vorschreibung des Kostenbeitrages entsprechend zu berücksichtigen.
+(8) Wird eine öffentliche Verkehrsfläche nicht von der Gemeinde errichtet und hat die Gemeinde die Kosten für die Aufschließungsmaßnahme ganz oder teilweise getragen, so kann die Gemeinde Beiträge zu den ihr erwachsenen Kosten nach Maßgabe der vorstehenden Absätze vorschreiben.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12006736","since":"1998-02-01"} -->
@@ -250,7 +285,7 @@ Im Bauverfahren werden folgende Arten von Bauvorhaben unterschieden:
 - 2. sonstige Gründe vorliegen, die die Durchführung eines Baubewilligungsverfahrens erfordern.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40004997","since":"2005-02-19","amended_by":"LGBl. Nr. 18/2005"} -->
+<!-- {"label":"§ 18","id":"LBG40006151","since":"2006-03-03","amended_by":"LGBl. Nr. 13/2006"} -->
 
 **§ 18**
 **Baubewilligung und Bewilligungsverfahren**
@@ -265,6 +300,7 @@ Im Bauverfahren werden folgende Arten von Bauvorhaben unterschieden:
 (9) Über ein Ansuchen um Baubewilligung ist binnen drei Monaten mit schriftlichem Bescheid zu entscheiden.
 (10) Ergibt die Prüfung des Bauvorhabens, daß die gemäß § 3 maßgeblichen baupolizeilichen Interessen nicht verletzt werden, hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bedingungen oder Befristungen - mit Bescheid zu erteilen.
 (11) Der Baubewilligungsbescheid ist allen Parteien zuzustellen. Dem Bauwerber sind gleichzeitig mit dem Bescheid zwei mit einem Bewilligungsvermerk (“Baubewilligung”, Bezeichnung der Behörde, Aktenzahl, Ort, Datum und Unterschrift) versehene Ausfertigungen der Baupläne und Baubeschreibungen zurückzustellen, wobei eine auf der Baustelle aufzulegen ist. Mit der Bauausführung darf erst begonnen werden, wenn die Baubewilligung in Rechtskraft erwachsen ist.
+(12) Auf Verlangen der Bauwerberin oder des Bauwerbers ist von der Baubehörde eine Bestätigung darüber auszustellen, ob das Bauvorhaben im Sinne der auf Grund des § 4 Abs. 2 erlassenen Verordnung barrierefrei gestaltet ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG12006745","since":"1998-02-01"} -->
@@ -437,3 +473,12 @@ Eine Nichtigerklärung ist nur zulässig:
 (3) Für die am 1. 2. 1998 anhängigen Verfahren betreffend Kostenbeiträge für Aufschließungsmaßnahmen ist § 113 Burgenländische Bauordnung, LGBl. Nr. 13/1970 in der Fassung des Gesetzes LGBl. Nr. 11/1994, weiterhin anzuwenden.
 (4) Bauten im Grünland, für die bis zum 31. 12. 1995 Bauansuchen eingebracht wurden, gelten als nicht im Widerspruch zum Flächenwidmungsplan stehend, wenn sie mit den Zielen der örtlichen Raumplanung vereinbar sind.
 (5) Bis zur Erlassung eines Burgenländischen Heizungsanlagengesetzes gelten die Bestimmungen des § 52 Abs. 1, 3, 4, 6, 7, 9 und 12 und des § 52 a der Burgenländischen Bauordnung 1969, LGBl. Nr. 13/1970 in der Fassung LGBl. Nr. 11/1994, weiter. Bis zur Erlassung eines Burgenländsichen Heizungsanlagengesetzes ist für diese Anlagen der IV., V. und VI. Abschnitt dieses Gesetzes anzuwenden. Das Errichten von Heizungsanlagen oder Feuerstätten ist ein anzeigepflichtiges Vorhaben gemäß § 17.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40006152","since":"2006-03-03","amended_by":"LGBl. Nr. 13/2006"} -->
+
+**Artikel II**
+**(LGBl. Nr. 13/2006)**
+(1) § 4 Abs. 2, 3 und 4 sowie § 18 Abs. 12 sind auf zum Zeitpunkt des Inkrafttretens bereits anhängige Verfahren nicht anzuwenden.
+(2) § 2 Abs. 2 und § 9 in der Fassung dieses Gesetzes sind auch auf zum Zeitpunkt des Inkrafttretens bereits anhängige Verfahren anzuwenden.
+(3) Diese Rechtsvorschrift wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21. Juli 1998, S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18, unterzogen (Notifikationsnummer 2005/263/A).
