@@ -303,12 +303,13 @@ Definition: Anhang 1 Nummer 56; Messung: Anhang 3 Teil B Abschnitt 56.
 (2) Änderungen des Anhangs 3 erfolgen durch Kundmachung des Bundesministers für Wirtschaft und Arbeit auf der Grundlage der im Amtsblatt der Europäischen Union verlautbarten Mitteilungen der Europäischen Kommission über Anpassungen an den technischen Fortschritt und Fundstellen einschlägiger Europäischer Normen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40019988","since":"2001-07-03"} -->
+<!-- {"label":"§ 12","id":"NOR40076455","since":"2006-03-15","amended_by":"BGBl. II Nr. 114/2006"} -->
 
-In-Kraft-Treten und Aufhebung von Rechtsvorschriften
+**In-Kraft-Treten und Aufhebung von Rechtsvorschriften**
 § 12. (1) Diese Verordnung tritt mit 3. Juli 2001 in Kraft.
 (2) Die Verordnung über die Sicherheitsanforderungen an bestimmte Baumaschinen hinsichtlich der Emission von Lärm (BSV), BGBl. Nr. 793/1994, in der Fassung der Verordnung BGBl. Nr. 903/1995 tritt mit Ablauf des 2. Jänner 2002 außer Kraft.
 (3) Die Verordnung über Schutzmaßnahmen betreffend Rasenmäher, BGBl. Nr. 239/1996, tritt mit Ablauf des 2. Jänner 2002 außer Kraft.
+(4) § 1 Abs. 4, die Tabelle in § 10 Abs. 2, § 11 Z 31, Anhang 1 Z 33, Anhang 3 Teil B Z 28 und Anhang 3 Teil B Z 36 in der Fassung der Verordnung BGBl. II Nr. 114/2006 treten mit 3. Jänner 2006 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40019989","since":"2001-07-03"} -->
