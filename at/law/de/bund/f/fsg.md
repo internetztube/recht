@@ -242,7 +242,7 @@ S 1 ff.
 - 3. die theoretische Fahrprüfung darf frühestens mit Vollendung des 17. Lebensjahres, die praktische Fahrprüfung frühestens vier Monate vor Vollendung des 18. Lebensjahres abgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40071510","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40075897","since":"2006-03-16","amended_by":"BGBl. I Nr. 32/2006"} -->
 
 **Verkehrszuverlässigkeit**
 § 7. (1) Als verkehrszuverlässig gilt eine Person, wenn nicht auf Grund erwiesener bestimmter Tatsachen (Abs. 3) und ihrer Wertung (Abs. 4) angenommen werden muss, dass sie wegen ihrer Sinnesart beim Lenken von Kraftfahrzeugen
@@ -253,7 +253,7 @@ S 1 ff.
 - 1. ein Kraftfahrzeug gelenkt oder in Betrieb genommen und hiebei eine Übertretung gemäß § 99 Abs. 1 bis 1b StVO 1960 begangen hat, auch wenn die Tat nach § 83 Sicherheitspolizeigesetz - SPG, BGBl. Nr. 566/1991, zu beurteilen ist;
 - 2. beim Lenken eines Kraftfahrzeuges in einem durch Alkohol oder Suchtmittel beeinträchtigten Zustand auch einen Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung verwirklicht hat und diese Tat daher auf Grund des § 99 Abs. 6 lit. c StVO 1960 nicht als Verwaltungsübertretung zu ahnden ist;
 - 3. als Lenker eines Kraftfahrzeuges durch Übertretung von Verkehrsvorschriften ein Verhalten setzt, das an sich geeignet ist, besonders gefährliche Verhältnisse herbeizuführen, oder mit besonderer Rücksichtslosigkeit gegen die für das Lenken eines Kraftfahrzeuges maßgebenden Verkehrsvorschriften verstoßen hat; als Verhalten, das geeignet ist, besonders gefährliche Verhältnisse herbeizuführen, gelten insbesondere erhebliche Überschreitungen der jeweils zulässigen Höchstgeschwindigkeit vor Schulen, Kindergärten und vergleichbaren Einrichtungen sowie auf Schutzwegen oder Radfahrerüberfahrten, das Übertreten von Überholverboten bei besonders schlechten oder bei weitem nicht ausreichenden Sichtverhältnissen, das Nichteinhalten des zeitlichen Sicherheitsabstandes beim Hintereinanderfahren, sofern der zeitliche Sicherheitsabstand eine Zeitdauer von 0,2 Sekunden unterschritten hat und die Übertretung mit technischen Messgeräten festgestellt wurde, oder das Fahren gegen die Fahrtrichtung auf Autobahnen;
-- 4. die jeweils zulässige Höchstgeschwindigkeit im Ortsgebiet um mehr als 40 km/h oder außerhalb des Ortsgebiets um mehr als 50 km/h überschritten hat und diese Überschreitung mit einem technischen Hilfsmittel festgestellt wurde;
+- 4. die jeweils zulässige Höchstgeschwindigkeit im Ortsgebiet um mehr als 40 km/h oder außerhalb des Ortsgebiets um mehr als 50 km/h oder eine Geschwindigkeit von 180 km/h überschritten hat und diese Überschreitung mit einem technischen Hilfsmittel festgestellt wurde;
 - 5. es unterlassen hat, nach einem durch das Lenken eines Kraftfahrzeuges selbst verursachten Verkehrsunfall, bei dem eine Person verletzt wurde, sofort anzuhalten oder erforderliche Hilfe zu leisten oder herbeizuholen;
 - 6. ein Kraftfahrzeug lenkt;
   - a) trotz entzogener Lenkberechtigung oder Lenkverbotes oder trotz vorläufig abgenommenen Führerscheines oder
