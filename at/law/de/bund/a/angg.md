@@ -330,13 +330,14 @@ Trifft beide Teile ein Verschulden an dem Rücktritt oder der vorzeitigen Lösun
 (2) Die Frist beginnt bei Ansprüchen der erstgenannten Art mit dem Ablaufe des Tages, an dem der Austritt oder die Entlassung stattfand, bei Ansprüchen der letztgenannten Art mit dem Ablaufe des Tages, an dem der Dienstantritt hätte erfolgen sollen.
 
 ## Art. 1 § 36
-<!-- {"label":"Art. 1 § 36","id":"NOR40022544","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"Art. 1 § 36","id":"NOR40075899","since":"2006-03-17","amended_by":"BGBl. I Nr. 35/2006"} -->
 
 **Konkurrenzklausel.**
-§ 36. Eine Vereinbarung, durch die der Angestellte für die Zeit nach der Beendigung des Dienstverhältnisses in seiner Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist nur insoweit wirksam, als:
-- 1. der Angestellte zur Zeit der Vereinbarung nicht minderjährig ist,
-- 2. sich die Beschränkung auf die Tätigkeit in dem Geschäftszweige des Dienstgebers bezieht und den Zeitraum eines Jahres nicht übersteigt, und
+§ 36. (1) Eine Vereinbarung, durch die der Angestellte für die Zeit nach der Beendigung des Dienstverhältnisses in seiner Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist nur insoweit wirksam, als:
+- 1. der Angestellte im Zeitpunkt des Abschlusses der Vereinbarung nicht minderjährig ist;
+- 2. sich die Beschränkung auf die Tätigkeit des Angestellten in dem Geschäftszweig des Dienstgebers bezieht und den Zeitraum eines Jahres nicht übersteigt; und
 - 3. die Beschränkung nicht nach Gegenstand, Zeit oder Ort und im Verhältnis zu dem geschäftlichen Interesse, das der Dienstgeber an ihrer Einhaltung hat, eine unbillige Erschwerung des Fortkommens des Angestellten enthält.
+(2) Eine Vereinbarung nach Abs. 1 ist unwirksam, wenn sie im Rahmen eines Dienstverhältnisses getroffen wird, bei dem das für den letzten Monat des Dienstverhältnisses gebührende Entgelt das Siebzehnfache der Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt.
 
 ## Art. 1 § 37
 <!-- {"label":"Art. 1 § 37","id":"NOR12092406","since":"1921-07-01"} -->
@@ -416,7 +417,7 @@ Unberührt bleiben:
 - 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40058978","since":"2004-12-16","amended_by":"BGBl. I Nr. 143/2004"} -->
+<!-- {"label":"Art. 10","id":"NOR40075900","since":"2006-03-17","amended_by":"BGBl. I Nr. 35/2006"} -->
 
 **Artikel X.**
 (1) Dieses Gesetz tritt am 1. Juli 1921 in Wirksamkeit. Es findet auf die an diesem Tage bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach Kundmachung des Gesetzes erfolgt ist.
@@ -429,6 +430,7 @@ Unberührt bleiben:
 - 7. § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
 - 8. § 23 Abs. 1a und 8 und § 23a Abs. 3, 4 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 treten mit 1. Juli 2004 in Kraft.
 - 9. § 23a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
+- 10. § 36 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt für nach dem In-Kraft-Treten dieses Bundesgesetzes neu abgeschlossene Vereinbarungen über eine Konkurrenzklausel.
 ______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
