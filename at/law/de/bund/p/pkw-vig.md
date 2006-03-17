@@ -123,6 +123,12 @@ Hinweis auf den Kraftstoffverbrauch und die CO tief 2-Emissionen
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (2) Durch dieses Bundesgesetz wird die Richtlinie 1999/94/EG des Europäischen Parlamentes und des Rates vom 13. Dezember 1999 über die Bereitstellung von Verbraucherinformationen über den Kraftstoffverbrauch und CO tief 2-Emissionen beim Marketing für neue Personenkraftwagen, ABl. Nr. L 12 vom 18. Jänner 2000, S 16, umgesetzt.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR40075976","since":"2006-03-17","amended_by":"BGBl. I Nr. 34/2006"} -->
+
+**In-Kraft-Treten**
+§ 14. § 4 Abs. 1 und 2, § 5 Abs. 1, die Überschrift des § 6 und § 6 Abs. 1 und Abs. 2, § 7 Abs. 1 und 3, § 11, § 12 sowie § 13 samt Überschrift in der Fassung der Pkw-VIG-Novelle 2005, BGBl. I Nr. 34/2006, treten mit In-Kraft-Treten einer Verordnung gemäß § 11 dieses Bundesgesetzes in Kraft; gleichzeitig treten die Anhänge I bis IV außer Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40017115","since":"2001-03-31"} -->
 
