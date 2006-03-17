@@ -45,11 +45,11 @@ language_status: "official"
 - 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40050274","since":"2005-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40075447","since":"2006-03-17","amended_by":"BGBl. I Nr. 33/2006"} -->
 
-Unterkunft in Wohnungen; Anmeldung
+**Unterkunft in Wohnungen; Anmeldung**
 § 3. (1) Wer in einer Wohnung Unterkunft nimmt, ist innerhalb von drei Tagen danach bei der Meldebehörde anzumelden.
-(2) Für jeden anzumeldenden Menschen ist der Meldezettel entsprechend vollständig auszufüllen.
+(2) Für jeden anzumeldenden Menschen ist der Meldezettel entsprechend vollständig auszufüllen. Befindet sich die Wohnung in einem Gebäude mit mehreren Adressen, so ist die Bezeichnung der Wohnung gemäß § 14 Abs. 2 des Postgesetzes 1997 zu verwenden.
 (3) Für die Anmeldung sind der entsprechend ausgefüllte Meldezettel und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5a) des Unterkunftnehmers - ausgenommen die Melderegisterzahl - hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. Erfolgt die Anmeldung mit Hauptwohnsitz und ist der zu Meldende bereits im Bundesgebiet mit Hauptwohnsitz angemeldet, so ist die Abmeldung oder Ummeldung (§ 11 Abs. 2) für diese Unterkunft gleichzeitig bei der nunmehr für den Hauptwohnsitz zuständigen Meldebehörde vorzunehmen.
 (4) Die Meldebehörde hat die Anmeldung und gegebenenfalls die Um- oder Abmeldung schriftlich zu bestätigen. Dies hat durch Anbringung des Meldevermerkes auf einer Ausfertigung zu erfolgen, auf der die aufrechten Anmeldungen aus dem Gesamtdatensatz ausgewiesen sind, oder - auf Verlangen des Meldepflichtigen - auf einer Ausfertigung der zuletzt geänderten Meldedaten. Erfolgt im Zuge einer Anmeldung eine Ummeldung bei einer gemäß Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
 (5) Anstelle einer Anmeldung gem. Abs. 1 kann anlässlich der Anzeige der Geburt gem. § 18 Personenstandsgesetz - PStG, BGBl. Nr. 60/1983, unter Anschluss eines entsprechend vollständig ausgefüllten Meldezettels das Kind im Wege der Personenstandsbehörde und bereits vor Unterkunftnahme angemeldet werden. Die Personenstandsbehörde hat diesfalls für die für den Wohnsitz zuständige Meldebehörde die Meldedaten dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu überlassen. Absatz 4 sowie § 4a gelten sinngemäß, wobei an die Stelle des Anmeldevermerks Amtssiegel und Unterschrift des Standesbeamten treten.
@@ -124,12 +124,12 @@ Unterkunft in Wohnungen; Anmeldung
 (7) Anstelle der Auflegung einer Gästeblattsammlung gemäß Abs.1 können Inhaber eines Beherbergungsbetriebes die Meldedaten der Gäste automationsunterstützt verarbeiten. Diesfalls erfolgt die Anmeldung gemäß §5 durch Bekanntgabe der entsprechenden Daten durch den Gast an den Inhaber des Beherbergungsbetriebes; Unterschriftsleistungen gemäß Abs.5 erfolgen auf schriftlichen Wiedergaben der zum vorgenommenen Meldevorgang verarbeiteten Daten. So gespeicherte Daten sind drei Jahre zu speichern und danach zu löschen und die unterschriebenen schriftlichen Wiedergaben zu vernichten. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit Zugriff auf die Daten zu gewähren und erforderlichenfalls sind ihnen schriftliche Wiedergaben der Meldevorgänge auszuhändigen. Der Bundesminister für Inneres kann durch Verordnung Regelungen über Datensicherheitsmaßnahmen bei der automationsunterstützten Verarbeitung von Meldedaten in Beherbergungsbetrieben festlegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40050275","since":"2005-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40075448","since":"2006-03-17","amended_by":"BGBl. I Nr. 33/2006"} -->
 
-Änderung von Meldedaten
-§ 11. (1) Evidenzstellen gemäß § 51 StbG 1985, BGBl. Nr. 311, haben Änderungen hinsichtlich der Staatsbürgerschaft von Menschen, die im Bundesgebiet gemeldet sind, dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu übermitteln.
-(1a) Personenstandsbehörden im Sinne des PStG haben Änderungen hinsichtlich des Namens oder des Geschlechts von Menschen, die im Bundesgebiet angemeldet sind, dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu übermitteln.
-(2) Eine Ummeldung innerhalb eines Monates hat zu erfolgen, wenn ohne Zusammenhang mit einem Reklamationsverfahren (§ 17) der Hauptwohnsitz zu einer Unterkunft hinverlegt oder von einer Unterkunft wegverlegt worden ist. Bei der Ummeldung zum neuen Hauptwohnsitz hat der Meldepflichtige die erfolgte Ummeldung beim bisherigen Hauptwohnsitz nachzuweisen.
+**Änderung von Meldedaten**
+§11. (1) Evidenzstellen gemäß §51 StbG1985, BGBl. Nr.311, haben Änderungen hinsichtlich der Staatsbürgerschaft von Menschen, die im Bundesgebiet gemeldet sind, dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu übermitteln.
+(1a) Personenstandsbehörden im Sinne des PStG haben Änderungen hinsichtlich des Namens, des Familienstandes oder des Geschlechts von Menschen, die im Bundesgebiet angemeldet sind, dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu übermitteln.
+(2) Eine Ummeldung innerhalb eines Monates hat zu erfolgen, wenn die in den Abs.1 und 1a genannten Änderungen im Ausland erfolgten oder wenn ohne Zusammenhang mit einem Reklamationsverfahren (§17) der Hauptwohnsitz zu einer Unterkunft hinverlegt oder von einer Unterkunft wegverlegt worden ist. Bei der Ummeldung zum neuen Hauptwohnsitz hat der Meldepflichtige die erfolgte Ummeldung beim bisherigen Hauptwohnsitz nachzuweisen.
 (3) Die Änderung sonstiger Meldedaten kann von der Meldebehörde formlos vorgenommen werden; dem Betroffenen ist eine Ausfertigung der geänderten Meldedaten zuzuleiten.
 
 ## § 12
@@ -152,13 +152,13 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (2) Über Berufungen gegen Bescheide der Meldebehörden hat in letzter Instanz die Sicherheitsdirektion zu entscheiden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40017044","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40075449","since":"2006-03-17","amended_by":"BGBl. I Nr. 33/2006"} -->
 
-Melderegister
+**Melderegister**
 § 14. (1) Die Meldebehörden haben die Meldedaten aller bei ihnen angemeldeten Menschen einschließlich der zugehörigen Abmeldungen evident zu halten (lokales Melderegister); sie sind ermächtigt, mit den Daten eines angemeldeten Menschen Hinweise auf Verwaltungsverfahren (Behörde, Aktenzeichen, Datum der Speicherung) zu verarbeiten. Es darf nicht vorgesehen werden, dass die Gesamtmenge der Meldedaten nach dem Religionsbekenntnis geordnet werden kann; andere Auswahlkriterien sind zulässig.
 (1a) Die Meldebehörden können ihr lokales Melderegister auch im Rahmen des ZMR führen. Sie haben Meldedaten, die zur Änderung des lokalen Melderegisters führen, unverzüglich dem Betreiber des Zentralen Melderegisters zu überlassen und sicherzustellen, dass Anmeldungen gemäß § 3 Abs. 3 und Abmeldungen gemäß § 4 Abs. 2 im lokalen Melderegister nachvollzogen werden.
 (2) Die Meldebehörden sind ermächtigt, die Identitätsdaten eines Menschen, der nicht gemeldet ist, zu ermitteln, sofern dessen Anmeldung oder ein ihn betreffender Antrag gemäß § 19 Abs. 2 für eine Fahndung oder ein bestimmtes Verwaltungsverfahren von Bedeutung ist (Personenhinweis). In solchen Fällen sind über Ersuchen der zuständigen Behörde die Identitätsdaten im Melderegister samt einem Hinweis auf die Fahndung (Art und Grund) oder das Verwaltungsverfahren (Behörde und Aktenzeichen) sowie auf die Gültigkeitsdauer des Personenhinweises (Datum des Ersuchens und spätestes Datum der Löschung) zu verarbeiten. Bezieht sich dieses Ersuchen auf ein Verwaltungsverfahren, so ist die Verarbeitung nur zulässig, wenn die ersuchende Behörde bestätigt, daß das öffentliche Interesse am Personenhinweis das Geheimhaltungsinteresse des Betroffenen überwiegt.
-(3) Die Meldebehörden sind ermächtigt, die Meldedaten zum Zwecke der Aktualisierung des Melderegisters oder zum Zwecke der Erstellung eines automationsunterstützt geführten Melderegisters aus Datenverarbeitungen zu ermitteln, die von Organen der Gemeinde geführt werden. Diese sind auf Verlangen verpflichtet, die gewünschten Meldedaten zu übermitteln; hiefür ist im Falle der Übermittlung von Daten an eine Bundespolizeidirektion angemessener Kostenersatz zu leisten.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 33/2006)
 (4) Die im Melderegister evident gehaltenen Meldedaten sind von der Meldebehörde nach Ablauf von 30 Jahren ab der Abmeldung zu löschen. Personenbezogene Daten, die darüber hinaus gemäß Abs. 1 und 2 verarbeitet wurden, sind zu löschen, sobald sie für die Erfüllung der Aufgabe, für die sie verwendet worden sind, nicht mehr benötigt werden.
 
 ## § 15
@@ -304,16 +304,6 @@ Anm. 1: Artikel II Z 15 der Novelle BGBl. I Nr. 28/2001 lautet: „In § 20 Abs.
 **Allgemeine oder teilweise Neumeldung**
 § 21. Die Meldebehörden oder die sachlich in Betracht kommenden Oberbehörden können mit Verordnung innerhalb ihres Wirkungsbereiches eine allgemeine oder teilweise Neumeldung anordnen, wenn das Melderegister einer oder mehrerer Meldebehörden zur Gänze oder zum Teil vernichtet worden oder die Neumeldung aus Gründen der Neuordnung des Melderegisters unerläßlich ist.
 
-## § 21a
-<!-- {"label":"§ 21a","id":"NOR40016948","since":"2001-04-01"} -->
-
-Volkszählung 2001
-§ 21a. (1) Unbeschadet der Bestimmung des § 15a Abs. 2 letzter Satz sind die Bürgermeister ermächtigt, aus Anlass der nächsten Volkszählung nach dem Volkszählungsgesetz 1980, BGBl. Nr. 199 (Volkszählung 2001), von Menschen, die in der Gemeinde einen Wohnsitz haben, eine Wohnsitzerklärung zu verlangen. § 15a Abs. 2 erster Satz gilt.
-(2) Wird im Zusammenhang mit der Volkszählung 2001 innerhalb von vier auf den Monat des Zähltages folgenden Kalendermonaten ein Reklamationsverfahren beantragt, ist der Sachverhalt durch die entscheidende Behörde nach Abschluss des Verfahrens der Bundesanstalt Statistik Österreich mitzuteilen.
-(3) Zur Überprüfung der Richtigkeit der in den Melderegistern enthaltenen Meldedaten werden gleichzeitig mit der Erhebung der Daten der Volkszählung 2001 die Daten "Name", "Geburtsdatum", "Staatsbürgerschaft" und "Wohnsitze" der Meldepflichtigen ermittelt. Sind diese zum Zeitpunkt der Ermittlung wegen Abwesenheit nicht erfassbar oder zur Auskunftserteilung nicht fähig, so sind Personen, die im gemeinsamen Haushalt wohnen, der Wohnungsinhaber, der Wohnungsvermieter oder der Hauseigentümer, soweit möglich und zumutbar, auskunftspflichtig.
-(4) Ergeben Erhebungen gemäß Abs. 3, dass ein bestimmter Mensch eine Unterkunft aufgegeben hat, ohne sich abzumelden, oder Unterkunft genommen hat, ohne sich anzumelden, ist von der Behörde ohne weiteres Verfahren die Ab- oder Anmeldung von Amts wegen vorzunehmen. Der Betroffene ist von der An- und Abmeldung zu verständigen. Die Abmeldung ist mit dem Ablauf von vier Wochen nach Zustellung der Verständigung über die amtliche Abmeldung bewirkt, sofern der Betroffene innerhalb dieser Frist keine Einwendungen erhebt; erhebt er Einwendungen gilt § 15 Abs. 2 und der Ausgang des Verfahrens ist der Statistik Österreich mitzuteilen.
-(5) Der Bundesminister für Inneres kann der Bundesanstalt Statistik Österreich auf deren Verlangen den Zugriff auf das Zentrale Melderegister in der Weise eröffnen, dass sie, soweit dies zur Erfüllung der ihr bei der Durchführung der Volkszählung 2001 übertragenen Aufgaben erforderlich ist, Meldedaten im Datenfernverkehr unentgeltlich ermitteln und verwenden kann.
-
 ## § 21b
 <!-- {"label":"§ 21b","id":"NOR40046252","since":"2004-01-01","amended_by":"BGBl. I Nr. 101/2003"} -->
 
@@ -350,7 +340,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40050281","since":"2004-02-28","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40075450","since":"2006-03-17","amended_by":"BGBl. I Nr. 33/2006"} -->
 
 Inkrafttreten und Übergangsbestimmungen
 § 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
@@ -361,6 +351,7 @@ Inkrafttreten und Übergangsbestimmungen
 (5) Die §§ 1 Abs. 5 und 5a, 3 Abs. 2 bis 4, 4 Abs. 2 bis 4, 4a Abs. 1, 3 und 4, 9, 10 Abs. 7, 11 Abs. 3, 13 Abs. 1, 14 Abs. 1 und 1a, 16 Abs. 6, 16b, 18 Abs. 1 und 6, 19 Abs. 2 sowie 20 Abs. 3, 4 und 5, 22 Abs. 6 sowie die Anlage A in der Fassung des Artikels II des Bundesgesetzes BGBl. I Nr. 28/2001 treten mit dem gemäß § 16b Abs. 4 in der Fassung des Artikels I des Bundesgesetzes BGBl. I Nr. 28/2001 festgelegten Zeitpunkt in Kraft; gleichzeitig treten die §§ 3 Abs. 5, 16c und 20 Abs. 2 außer Kraft.
 (6) § 2 Abs. 2 und § 21b in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2003 treten am 1. Jänner 2004 in Kraft.
 (7) Die §§ 16 Abs. 1, 16a Abs. 4, 5, 5a und 7, 18 Abs. 1 und 1a sowie 22 Abs. 1 in der Fassung des Artikels 5 des Bundesgesetzes BGBl. I Nr. 10/2004 treten mit 1. März 2004 in Kraft. Die §§ 3 Abs. 5, 11 Abs. 1 und 1a sowie 22 Abs. 2 Z 2 in der Fassung des Artikels 5 des Bundesgesetzes BGBl. I Nr. 10/2004 treten mit 1. Jänner 2005 in Kraft.
+(8) Die §§ 3 Abs. 2, 11 Abs. 1a und 2 und die Anlage A (Anm.: wurde im Parlament nicht beschlossen) in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2006 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig treten §§ 14 Abs. 3 und 21a außer Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12063650","since":"1992-03-01"} -->
