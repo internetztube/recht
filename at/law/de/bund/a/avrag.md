@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsvertragsrechts-Anpassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12112672","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 1","id":"NOR40075981","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
 
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für Arbeitsverhältnisse, die auf einem privatrechtlichen Vertrag beruhen.
@@ -23,7 +23,7 @@ language_status: "official"
 - 3. zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, welche den Inhalt der Arbeitsverhältnisse zwingend regeln;
 - 4. zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
 (3) Dieses Bundesgesetz gilt nicht für Beschäftigungsverhältnisse, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
-(4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz (HGHAG), BGBl. Nr. 235/1962, gilt, finden die §§ 2, 11 bis 15, für Hausgehilfen und Hausangestellte von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
+(4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz (HGHAG), BGBl. Nr. 235/1962, gilt, finden die §§ 2, 2c, 2d, 11 bis 15, für Hausgehilfen und Hausangestellte von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40033068","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
@@ -67,6 +67,38 @@ language_status: "official"
 
 § 2b. (1) Arbeitnehmer mit einem auf bestimmte Zeit abgeschlossenen Arbeitsverhältnis dürfen gegenüber Arbeitnehmern mit einem auf unbestimmte Zeit abgeschlossenen Arbeitsverhältnis nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
 (2) Der Arbeitgeber hat Arbeitnehmer mit einem auf bestimmte Zeit abgeschlossenen Arbeitsverhältnis über im Unternehmen oder Betrieb frei werdende Arbeitsverhältnisse auf unbestimmte Zeit zu informieren. Die Information kann durch allgemeine Bekanntgabe an einer geeigneten, für den Arbeitnehmer leicht zugänglichen Stelle im Unternehmen oder Betrieb erfolgen.
+
+## § 2c
+<!-- {"label":"§ 2c","id":"NOR40075982","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
+
+**Konkurrenzklausel**
+§ 2c. (1) Eine Vereinbarung, durch die der Arbeitnehmer, auf dessen Arbeitsverhältnis das Angestelltengesetz (AngG), BGBl. Nr. 292/1921, nicht anzuwenden ist, für die Zeit nach der Beendigung des Arbeitsverhältnisses in seiner Erwerbstätigkeit beschränkt wird (Konkurrenzklausel), ist nur insoweit wirksam, als:
+- 1. der Arbeitnehmer im Zeitpunkt des Abschlusses der Vereinbarung nicht minderjährig ist;
+- 2. sich die Beschränkung auf die Tätigkeit des Arbeitnehmers in dem Geschäftszweig des Arbeitgebers bezieht und den Zeitraum eines Jahres nicht übersteigt; und
+- 3. die Beschränkung nicht nach Gegenstand, Zeit oder Ort und im Verhältnis zu dem geschäftlichen Interesse, das der Arbeitgeber an ihrer Einhaltung hat, eine unbillige Erschwerung des Fortkommens des Arbeitnehmers enthält.
+(2) Eine Vereinbarung nach Abs. 1 ist unwirksam, wenn sie im Rahmen eines Arbeitsverhältnisses getroffen wird, bei dem das für den letzten Monat des Arbeitsverhältnisses gebührende Entgelt das Siebzehnfache der Höchstbeitragsgrundlage nach § 45 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nicht übersteigt.
+(3) Hat der Arbeitgeber durch schuldbares Verhalten dem Arbeitnehmer begründeten Anlass zum vorzeitigen Austritt oder zur Kündigung des Arbeitsverhältnisses gegeben, so kann er die durch die Konkurrenzklausel begründeten Rechte gegen den Arbeitnehmer nicht geltend machen.
+(4) Das gleiche gilt, wenn der Arbeitgeber das Arbeitsverhältnis löst, es sei denn, dass der Arbeitnehmer durch schuldbares Verhalten hiezu begründeten Anlass gegeben oder dass der Arbeitgeber bei der Auflösung des Arbeitsverhältnisses erklärt hat, während der Dauer der Beschränkung dem Arbeitnehmer das ihm zuletzt zukommende Entgelt zu leisten.
+(5) Hat der Arbeitnehmer für den Fall des Zuwiderhandelns gegen die Konkurrenzklausel eine Konventionalstrafe versprochen, so kann der Arbeitgeber nur die verwirkte Konventionalstrafe verlangen. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
+(6) Konventionalstrafen unterliegen dem richterlichen Mäßigungsrecht.
+
+## § 2d
+<!-- {"label":"§ 2d","id":"NOR40075983","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
+
+**Ausbildungskostenrückersatz**
+§ 2d. (1) Ausbildungskosten sind die vom Arbeitgeber tatsächlich aufgewendeten Kosten für jene erfolgreich absolvierte Ausbildung, die dem Arbeitnehmer Spezialkenntnisse theoretischer und praktischer Art vermittelt, die dieser auch bei anderen Arbeitgebern verwerten kann. Einschulungskosten sind keine Ausbildungskosten.
+(2) Eine Rückerstattung ist nur hinsichtlich von Ausbildungskosten nach Abs. 1 in einer schriftlichen Vereinbarung zwischen Arbeitgeber und Arbeitnehmer zulässig. Die Vereinbarung der Rückforderung des während einer Ausbildung nach Abs. 1 fortgezahlten Entgelts ist hingegen zulässig, sofern der Arbeitnehmer für die Dauer der Ausbildung von der Dienstleistung freigestellt ist.
+(3) Eine Verpflichtung zur Rückerstattung von Ausbildungskosten besteht insbesondere dann nicht, wenn:
+- 1. der Arbeitnehmer im Zeitpunkt des Abschlusses der Vereinbarung minderjährig ist und nicht die Zustimmung des gesetzlichen Vertreters des Minderjährigen dazu vorliegt;
+- 2. das Arbeitsverhältnis nach mehr als fünf Jahren, in besonderen Fällen nach mehr als acht Jahren nach dem Ende der Ausbildung nach Abs. 1 oder vorher durch Fristablauf (Befristung) geendet hat, und
+- 3. die Höhe der Rückerstattungsverpflichtung nicht aliquot, berechnet vom Zeitpunkt der Beendigung der Ausbildung bis zum Ende der zulässigen Bindungsdauer, vereinbart wird.
+(4) Der Anspruch auf Ausbildungskostenrückersatz besteht dann nicht, wenn das Arbeitsverhältnis
+- 1. während der Probezeit im Sinne des § 19 Abs. 2 AngG oder gleichlautender sonstiger gesetzlicher Regelungen,
+- 2. durch unbegründete Entlassung,
+- 3. durch begründeten vorzeitigen Austritt,
+- 4. durch Entlassung wegen dauernder Arbeitsunfähigkeit nach § 27 Z 2 AngG oder § 82 lit. b. Gewerbeordnung 1859, RGBl. Nr. 227, oder
+- 5. durch Kündigung durch den Arbeitgeber, es sei denn, der Arbeitnehmer hat durch schuldhaftes Verhalten dazu begründeten Anlass gegeben,
+endet.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12107361","since":"1993-07-01"} -->
@@ -238,10 +270,10 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 (4) Hat die Herabsetzung der Normalarbeitszeit nach Abs. 2 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses kürzer als zwei Jahre gedauert, so ist bei der Berechnung einer nach dem AngG, dem ArbAbfG oder dem GAngG zustehenden Abfertigung die frühere Arbeitszeit des Arbeitnehmers vor dem Wirksamwerden der Vereinbarung nach Abs. 2 zugrunde zu legen. Hat die Herabsetzung der Normalarbeitszeit nach Abs. 2 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses länger als zwei Jahre gedauert, so ist sofern keine andere Vereinbarung abgeschlossen wird bei der Berechnung einer nach dem AngG, dem ArbAbfG oder dem GAngG zustehenden Abfertigung für die Ermittlung des Monatsentgeltes vom Durchschnitt der während der für die Abfertigung maßgeblichen Dienstjahre geleisteten Arbeitszeit auszugehen. Bei der Berechnung der Abfertigung nach dem BUAG ist bei der Berechnung der Stundenzahl nach § 13d Abs. 3 BUAG vorzugehen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40031561","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 14a","id":"NOR40075984","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
 
 **Sterbebegleitung**
-§ 14a. (1) Der Arbeitnehmer kann schriftlich eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 16 Abs. 1 letzter Satz UrlG für einen bestimmten, drei Monate nicht übersteigenden Zeitraum unter Bekanntgabe von Beginn und Dauer verlangen, auch wenn kein gemeinsamer Haushalt mit dem nahen Angehörigen gegeben ist. Eine solche Maßnahme kann auch für die Sterbebegleitung von Geschwistern, Schwiegereltern und Schwiegerkindern verlangt werden. Der Arbeitnehmer kann eine Verlängerung der Maßnahme schriftlich verlangen, wobei die Gesamtdauer der Maßnahme sechs Monate nicht überschreiten darf.
+§ 14a. (1) Der Arbeitnehmer kann schriftlich eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 16 Abs. 1 letzter Satz UrlG für einen bestimmten, drei Monate nicht übersteigenden Zeitraum unter Bekanntgabe von Beginn und Dauer verlangen, auch wenn kein gemeinsamer Haushalt mit dem nahen Angehörigen gegeben ist. Eine solche Maßnahme kann auch für die Sterbebegleitung von Geschwistern, Schwiegereltern, Schwiegerkindern, Wahl- und Pflegeeltern und von leiblichen Kindern des anderen Ehegatten oder Lebensgefährten verlangt werden. Der Arbeitnehmer kann eine Verlängerung der Maßnahme schriftlich verlangen, wobei die Gesamtdauer der Maßnahme sechs Monate nicht überschreiten darf.
 (2) Der Arbeitnehmer hat den Grund für die Maßnahme und deren Verlängerung als auch das Verwandtschaftsverhältnis glaubhaft zu machen. Auf Verlangen des Arbeitgebers ist eine schriftliche Bescheinigung über das Verwandtschaftsverhältnis vorzulegen.
 (3) Der Arbeitnehmer kann die von ihm nach Abs. 1 verlangte Maßnahme frühestens fünf Arbeitstage, die Verlängerung frühestens zehn Arbeitstage nach Zugang der schriftlichen Bekanntgabe vornehmen. Die Maßnahme wird wirksam, sofern nicht der Arbeitgeber binnen fünf Arbeitstagen - bei einer Verlängerung binnen zehn Arbeitstagen - ab Zugang der schriftlichen Bekanntgabe Klage gegen die Wirksamkeit der Maßnahme sowie deren Verlängerung beim zuständigen Arbeits- und Sozialgericht erhebt. Das Arbeits- und Sozialgericht hat unter Berücksichtigung der betrieblichen Erfordernisse und der Interessen des Arbeitnehmers zu entscheiden. In solchen Rechtsstreitigkeiten steht keiner Partei ein Kostenersatzanspruch an die andere zu, ist gegen ein Urteil des Gerichtes erster Instanz eine Berufung nicht zulässig und sind - unabhängig vom Wert des Streitgegenstandes - Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 Abs. 1 Z 1, 4 und 6 der Zivilprozessordnung anfechtbar. Bis zur Entscheidung des Arbeits- und Sozialgerichts kann der Arbeitnehmer die von ihm verlangte Maßnahme sowie deren Verlängerung vornehmen, es sei denn, das Arbeits- und Sozialgericht untersagt auf Antrag des Arbeitgebers dem Arbeitnehmer mit einstweiliger Verfügung nach § 381 Z 2 Exekutionsordnung, RGBl. Nr. 79/1896, die Vornahme dieser Änderung. Im Übrigen sind die für einstweilige Verfügungen geltenden gesetzlichen Bestimmungen anzuwenden.
 (4) Der Arbeitnehmer hat dem Arbeitgeber den Wegfall der Sterbebegleitung unverzüglich bekannt zu geben. Er kann die vorzeitige Rückkehr zu der ursprünglichen Normalarbeitszeit nach zwei Wochen nach Wegfall der Sterbebegleitung verlangen. Ebenso kann der Arbeitgeber bei Wegfall der Sterbebegleitung die vorzeitige Rückkehr des Arbeitnehmers verlangen, sofern nicht berechtigte Interessen des Arbeitnehmers dem entgegen stehen.
@@ -250,10 +282,10 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 (7) Wird das Arbeitsverhältnis während der Inanspruchnahme der Maßnahme oder der Verlängerung beendet, ist bei der Berechnung einer gesetzlich zustehenden Abfertigung die frühere Arbeitszeit des Arbeitnehmers vor dem Wirksamwerden der Maßnahme zugrunde zu legen. Bei der Berechnung der Abfertigung nach dem BUAG ist bei der Berechnung der Stundenzahl nach § 13d Abs. 3 BUAG vorzugehen. Erfolgt die Beendigung des Arbeitsverhältnisses während einer Freistellung von der Arbeitsleistung, ist bei der Berechnung der Ersatzleistung gemäß § 10 UrlG das für den letzten Monat vor Antritt der Freistellung von der Arbeitsleistung gebührende Entgelt zugrunde zu legen.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40031562","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 14b","id":"NOR40075985","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
 
 **Begleitung von schwersterkrankten Kindern**
-§ 14b. § 14a ist auch bei der Begleitung von im gemeinsamen Haushalt lebenden, schwersterkrankten Kindern (Wahl- oder Pflegekindern) des Arbeitnehmers anzuwenden.
+§ 14b. § 14a ist auch bei der Begleitung von im gemeinsamen Haushalt lebenden, schwersterkrankten Kindern (Wahl-, Pflegekindern oder leiblichen Kindern des anderen Ehegatten oder Lebensgefährten) des Arbeitnehmers anzuwenden. Abweichend von § 14a Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum verlangt werden; bei einer Verlängerung der Maßnahme darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40028942","since":"2002-03-30","amended_by":"BGBl. I Nr. 52/2002"} -->
@@ -296,7 +328,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40068123","since":"2005-08-20","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40075986","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
@@ -318,6 +350,8 @@ begründet ist.
 - 15. § 2 Abs. 2 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
 - 16. § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 tritt mit 23. September 2005 in Kraft.
 - 17. § 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2005 tritt mit 1. Jänner 2006 in Kraft.
+- 18. Die §§ 1 Abs. 4, 2c und 2d samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 treten mit dem der Kundmachung folgenden Tag in Kraft und gelten für nach dem In-Kraft-Treten dieses Bundesgesetzes neu abgeschlossene Vereinbarungen über eine Konkurrenzklausel oder den Ausbildungskostenrückersatz. Im Zeitpunkt des In-Kraft-Tretens bestehende Normen der kollektiven Rechtsgestaltung betreffend den Ausbildungskostenrückersatz werden durch die Regelungen dieses Bundesgesetzes nicht berührt.
+- 19. § 14a Abs. 1 und § 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 treten mit dem der Kundmachung folgenden Tag in Kraft. § 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 gilt für eine Begleitung von schwersterkrankten Kindern, die nach dem In-Kraft-Treten dieses Bundesgesetzes verlangt wird. Arbeitnehmer und Arbeitgeber können bei einer Begleitung von schwersterkrankten Kindern, die vor dem In-Kraft-Treten dieses Bundesgesetzes verlangt wurde, vereinbaren, dass die Maßnahme bei ihrem Ablauf von sechs Monaten auf insgesamt höchstens neun Monate verlängert wird.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
