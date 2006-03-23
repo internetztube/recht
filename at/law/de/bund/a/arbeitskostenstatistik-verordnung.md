@@ -1,0 +1,274 @@
+---
+title: "Arbeitskostenstatistik-Verordnung"
+short: "Arbeitskostenstatistik-Verordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 126/2006"
+source_id: "20004697"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Arbeitskostenstatistik-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40077064","since":"2006-03-23"} -->
+
+Anordnung zur Erstellung der Statistik
+§ 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund
+- 1. der Verordnung (EG) Nr. 530/1999,
+- 2. der Verordnung (EG) Nr. 1737/2005 und
+- 3. der Verordnung (EG) Nr. 452/2000
+gemäß dieser Verordnung Erhebungen durchzuführen und die entsprechenden Arbeitskostenstatistiken zu erstellen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40077065","since":"2006-03-23"} -->
+
+**Berichtszeitraum, Periodizität**
+§ 2. (1) Berichtszeitraum ist, beginnend mit dem Jahr 2004, jedes vierte Kalenderjahr (Berichtsjahr). Ist das Wirtschaftsjahr einer statistischen Einheit mit dem Kalenderjahr nicht ident, ist das letzte vor dem 31. Dezember des jeweiligen Berichtsjahres abgeschlossene Wirtschaftsjahr heranzuziehen.
+(2) Erhebungsstichtag ist der 30. September des jeweiligen Berichtsjahres.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40077066","since":"2006-03-23"} -->
+
+Statistische Einheiten, Erhebungsmasse
+§ 3. (1) Statistische Einheiten im Sinne dieser Verordnung sind:
+- 1. Unternehmen,
+- 2. Arbeitsgemeinschaften,
+- 3. Körperschaften öffentlichen Rechts,
+- 4. Betriebe gewerblicher Art von Körperschaften öffentlichen Rechts gemäß § 2 des Körperschaftssteuergesetzes 1988 und
+- 5. Vereine gemäß § 1 des Vereinsgesetzes 2002,
+die zum Erhebungsstichtag mindestens zehn unselbständig Beschäftigte aufweisen und schwerpunktmäßig Wirtschaftstätigkeiten gemäß Abteilungen 10 bis 74 und 80 bis 93 der nach § 4 Abs. 5 Bundesstatistikgesetz 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse „www.statistik.at“ veröffentlichten Systematik der Wirtschaftstätigkeiten - ÖNACE 2003 oder eine mit diesen Tätigkeiten verbundene Dienstleistung selbständig und regelmäßig verrichten.
+(2) Unternehmen (Abs. 1 Z 1) sind im Sinne von Art. 1 und 2 der Verordnung (EWG) Nr. 696/1993 zu verstehen.
+(3) Eine Arbeitsgemeinschaft ist ein Zusammenschluss mehrerer Unternehmen, die sich vertraglich zur gemeinsamen Durchführung eines Projektes verpflichtet haben und deren kaufmännische Leitung (kaufmännische Federführung) einem Unternehmen obliegt.
+(4) Eine Körperschaft öffentlichen Rechts ist eine juristische Person, die durch ein Gesetz oder durch eine Verordnung geschaffen wurde. Zu den Körperschaften öffentlichen Rechts gehören auch gesetzlich anerkannte Religionsgemeinschaften und deren Einrichtungen.
+(5) Von der Wirtschaftstätigkeit gemäß Abs. 1 sind die Privatzimmervermietung gemäß § 2 Abs. 1 Z 9 GewO 1994 und der Buschenschank gemäß § 2 Abs. 9 GewO 1994 ausgenommen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40077067","since":"2006-03-23"} -->
+
+Erhebungsgegenstände und -merkmale
+§ 4. (1) Es sind zu erheben:
+- 1. über die statistischen Einheiten gemäß § 3 Abs. 1, die schwerpunktmäßig eine Wirtschaftstätigkeit gemäß Abteilungen 10 bis 45 der ÖNACE 2003 verrichten, die Merkmale gemäß Anlage, jedoch ohne die Merkmale unter Z 3.3;
+- 2. über die statistischen Einheiten gemäß § 3 Abs. 1, die schwerpunktmäßig eine Wirtschaftstätigkeit gemäß Abteilungen 50 bis 52 der ÖNACE 2003 verrichten, die Merkmale gemäß Anlage, jedoch ohne Trennung nach Arbeitern und Angestellten bei den Merkmalen 4.1.5.2, 4.3.1 und 4.3.3 sowie ohne die Merkmale unter Z 3.1 und Z 3.2;
+- 3. über die statistischen Einheiten gemäß § 3 Abs. 1, die schwerpunktmäßig eine Wirtschaftstätigkeit gemäß Abteilungen 55 bis 74 und 80 bis 93 der ÖNACE 2003 verrichten, die Merkmale gemäß Anlage, jedoch ohne Trennung nach Arbeitern und Angestellten sowie ohne die Merkmale unter Z 3.1 und Z 3.2;
+- 4. soweit den statistischen Einheiten gemäß § 3 Abs. 1 örtliche Einheiten (Arbeitsstätten) angehören, die schwerpunktmäßig verschiedene Tätigkeiten gemäß Abteilungen der ÖNACE 2003 verrichten, für diese örtlichen Einheiten die Merkmale gemäß Anlage Z 1.1. bis 1.3, 1.6, 2.2, 2.3, 2.5, 4.1.1 und 4.1.4, jedoch ohne Trennung nach Arbeitern und Angestellten.
+(2) Örtliche Einheiten (Arbeitsstätten) sind Einheiten gemäß Abschnitt III lit. F des Anhangs der Verordnung (EWG) Nr. 696/1993.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40077068","since":"2006-03-23"} -->
+
+Erhebungsarten
+§ 5. (1) Die Erhebungsmerkmale sind im Rahmen einer Stichprobe auf folgende Arten zu erheben:
+- 1. die Merkmale gemäß Anlage Z 1.1 bis 1.6 durch Heranziehung der Daten des Registers gemäß § 25 Bundesstatistikgesetz 2000;
+- 2. die Merkmale gemäß Anlage Z 2.1 und Z 2.5.1 durch Beschaffung von Verwaltungsdaten vom Hauptverband der österreichischen Sozialversicherungsträger;
+- 3. die übrigen Merkmale gemäß § 4 durch Befragung bei den statistischen Einheiten gemäß § 3 Abs. 1.
+(2) Die gemäß Abs. 1 Z 1 und 2 zu erhebenden Daten sind durch die aufgrund der Verordnung über die Konjunkturstatistik im Produzierenden Bereich, der Leistungs- und Strukturstatistik-Verordnung und der Steuerstatistik-Verordnung erhobenen Daten sowie durch Einsatz statistischer Methoden und Anwendung geeigneter statistischer Schätzverfahren zu ergänzen. Nur soweit dadurch die erforderliche Qualität der Arbeitskostenstatistik nicht sichergestellt werden kann, ist die Befragung gemäß Abs. 1 Z 3 zulässig.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40077069","since":"2006-03-23"} -->
+
+**Auswahl der Stichprobe**
+§ 6. (1) Die Bundesanstalt hat in einem Zufallsverfahren aus dem Register gemäß § 25 des Bundesstatistikgesetzes 2000 die statistischen Einheiten zum Erhebungsstichtag auszuwählen.
+(2) Die Bundesanstalt hat bei der Auswahl und bei der Festlegung des Umfangs der Stichprobe zu berücksichtigen, dass die in den Verordnungen gemäß § 1 festgelegten Qualitätserfordernisse, insbesondere die Erfordernisse des Art. 10 der Verordnung (EG) Nr. 530/1999, gewährleistet sind.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40077070","since":"2006-03-23"} -->
+
+**Erhebungsunterlagen**
+§ 7. Die Befragung gemäß § 5 Abs. 1 Z 3 hat auf schriftlichem Wege zu erfolgen. Die Bundesanstalt hat die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen und für ihre kostenlose Zustellung an jene statistischen Einheiten zu sorgen, für die Auskunftspflicht besteht. Die Erhebungsformulare sind zusätzlich in elektronischer Form zur Verfügung zu stellen. Rückfragen und Urgenzen können von der Bundesanstalt auch auf telefonischem Wege durchgeführt werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40077071","since":"2006-03-23"} -->
+
+Auskunftspflicht; Mitwirkungspflicht der Auskunftspflichtigen
+§ 8. (1) Bei der Befragung gemäß § 5 Abs. 1 Z 3 besteht Auskunftspflicht gemäß § 9 des Bundesstatistikgesetzes 2000.
+(2) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragene Personengesellschaften verpflichtet, die im eigenen Namen eine gemäß § 6 ausgewählte statistische Einheit führen oder für eine solche verantwortlich zeichnen.
+(3) Die Auskunftspflichtigen gemäß Abs. 2 sind verpflichtet, die von der Bundesanstalt aufgelegten Erhebungsformulare vollständig und nach bestem Wissen auszufüllen und diese der Bundesanstalt bis zum 30. Mai des dem Berichtsjahr folgenden Jahres an die in den Erhebungsunterlagen angeführte Adresse zu übermitteln. Für das Berichtsjahr 2004 ist der Einsendetermin der 15. Mai 2006.
+(4) Hat ein Auskunftspflichtiger gemäß Abs. 2 im Inland weder Wohnsitz noch Sitz oder Betriebsstätte, so ist zur Auskunftserteilung der Fiskalvertreter (gemäß § 27 Abs. 8 des Umsatzsteuergesetzes 1994) verpflichtet.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40077072","since":"2006-03-23"} -->
+
+Pflichten der Inhaber von Verwaltungsdaten
+§ 9. Der Hauptverband der österreichischen Sozialversicherungsträger hat die Daten gemäß § 5 Abs. 1 Z 2 auf Verlangen der Bundesanstalt innerhalb von acht Wochen kostenlos auf elektronischen Datenträgern zur Verfügung zu stellen. Ergänzend zu den Daten sind die für die Verarbeitung notwendigen Datenbeschreibungen und Merkmalsdefinitionen zur Verfügung zu stellen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40077073","since":"2006-03-23"} -->
+
+**Informationen über Erhebungszweck, Datenschutz sowie Auskunfts- und Mitwirkungspflichten**
+§ 10. (1) Die Bundesanstalt hat die Auskunfts- und Mitwirkungspflichtigen über den Erhebungszweck und die getroffenen Datenschutzmaßnahmen zu informieren.
+(2) Die Bundesanstalt hat die Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Mitwirkung oder Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40077074","since":"2006-03-23"} -->
+
+**Veröffentlichung der Ergebnisse**
+§ 11. Die Bundesanstalt hat die Hauptergebnisse der Erhebung binnen 15 Monaten nach dem Einsendetermin gemäß § 8 Abs. 3 der Öffentlichkeit im Internet kostenlos zur Verfügung zu stellen und in gedruckter Form zu veröffentlichen. Der Umfang der gedruckten Veröffentlichung sowie der unentgeltlich verfügbaren Internetversion hat den im Bereich der bevölkerungs- und sozialstatistischen Veröffentlichungen der Bundesanstalt üblichen Standards zu entsprechen und zudem einen ausführlichen Bericht über die Datenqualität samt der zum Verständnis erforderlichen Begriffs- und Konzepterläuterungen (Metadaten) zu enthalten.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40077075","since":"2006-03-23"} -->
+
+**Verwendung der geschlechtsspezifischen Form**
+§ 12. Soweit in dieser Verordnung personenbezogene Bezeichnungen verwendet werden, gilt die gewählte Form für beide Geschlechter.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40077076","since":"2006-03-23"} -->
+
+Verweisungen
+§ 13. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in folgenden Fassungen anzuwenden:
+- 1. Verordnung (EG) Nr. 530/1999 zur Statistik über die Struktur der Verdienste und der Arbeitskosten, ABl. Nr. L 63 vom 12.03.1999 S. 6;
+- 2. Verordnung (EG) Nr. 1737/2005 zur Änderung der Verordnung (EG) Nr. 1726/1999 in Bezug auf Definition und Übermittlung von Informationen über Arbeitskosten, ABl. Nr. L 279 vom 22.10.2005 S. 11;
+- 3. Verordnung (EG) Nr. 452/2000 zur Durchführung der Verordnung (EG) Nr. 530/1999 zur Statistik über die Struktur der Verdienste und der Arbeitskosten hinsichtlich der Qualitätsbewertung der Arbeitskostenstatistik, ABl. Nr. L 55 vom 29.02.2000 S. 53;
+- 4. Verordnung (EWG) Nr. 3037/1990 betreffend die statistische Systematik der Wirtschaftszweige in der europäischen Gemeinschaft, ABl. Nr. L 293 vom 24.10.1990 S. 1;
+- 5. Verordnung (EWG) Nr. 696/1993 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1;
+- 6. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003;
+- 7. Körperschaftsteuergesetz 1988 (KStG 1988), BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005;
+- 8. Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194/1994 (WV), in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2006;
+- 9. Umsatzsteuergesetz 1994 (UStG 1994), BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2005;
+- 10. Vereinsgesetz 2002 (VerG), BGBl. I Nr. 66/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2005;
+- 11. Verordnung über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, in der Fassung der Verordnung BGBl. II Nr. 70/2005;
+- 12. Leistungs- und Strukturstatistik-Verordnung, BGBl. II Nr. 428/2003;
+- 13. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40077077","since":"2006-03-23"} -->
+
+Anlage
+Erhebungsgegenstände und -merkmale gemäß § 4
+1. Identifikationsmerkmale:
+1.1 Name;
+1.2 Adresse;
+1.3 Kennzahl;
+1.4 Firmenbuchnummer;
+1.5 Dienstgeberkontonummer inklusive Versicherungsträger;
+1.6 Hauptwirtschaftstätigkeit;
+1.7 Berichtszeitraum.
+2. Unselbständig Beschäftigte im Durchschnitt des
+Berichtszeitraumes:
+2.1 Zahl der unselbständig Beschäftigten insgesamt;
+2.2 Zahl der Vollzeitbeschäftigten (ohne 2.5), getrennt nach Arbeitern und Angestellten;
+2.3 Zahl der Teilzeitbeschäftigten (ohne 2.5), getrennt nach Arbeitern und Angestellten;
+2.4 Zahl der Teilzeitbeschäftigten in Vollzeiteinheiten, getrennt nach Arbeitern und Angestellten;
+2.5 Zahl der Auszubildenden insgesamt:
+2.5.1 Zahl der Lehrlinge, getrennt nach kaufmännischen und gewerblichen Lehrlingen;
+2.5.2 Zahl der sonstigen Auszubildenden, getrennt nach Arbeitern und Angestellten;
+2.6 Zahl der teilzeitbeschäftigten Auszubildenden in Vollzeiteinheiten.
+3. Arbeitsvolumen im Berichtszeitraum:
+3.1 Zahl der geleisteten Stunden insgesamt:
+3.1.1 Zahl der geleisteten Stunden von
+Vollzeitbeschäftigten (ohne 3.1.3), getrennt nach
+Arbeitern und Angestellten;
+3.1.2 Zahl der geleisteten Stunden von
+Teilzeitbeschäftigten (ohne 3.1.3), getrennt nach
+Arbeitern und Angestellten;
+3.1.3 Zahl der geleisteten Stunden von Auszubildenden,
+getrennt nach Arbeitern und Angestellten;
+3.2 Zahl der bezahlten Stunden insgesamt:
+3.2.1 Zahl der bezahlten Stunden von
+Vollzeitbeschäftigten (ohne 3.2.3), getrennt nach
+Arbeitern und Angestellten;
+3.2.2 Zahl der bezahlten Stunden von
+Teilzeitbeschäftigten (ohne 3.2.3), getrennt nach
+Arbeitern und Angestellten;
+3.2.3 Zahl der bezahlten Stunden von Auszubildenden,
+getrennt nach Arbeitern und Angestellten;
+3.3 Wochenarbeitszeit und -tage, Arbeitsstunden und
+Ausfalltage:
+3.3.1 Durchschnittliche Wochenarbeitszeit:
+3.3.1.1 Durchschnittliche Wochenarbeitszeit von
+Vollzeitbeschäftigten (ohne 3.3.1.3),
+getrennt nach Arbeitern und Angestellten;
+3.3.1.2 Durchschnittliche Wochenarbeitszeit von
+Teilzeitbeschäftigten (ohne 3.3.1.3),
+getrennt nach Arbeitern und Angestellten;
+3.3.1.3 Durchschnittliche Wochenarbeitszeit von
+Auszubildenden, getrennt nach Arbeitern
+und Angestellten;
+3.3.2 Durchschnittliche Zahl der Wochenarbeitstage:
+3.3.2.1 Durchschnittliche Zahl der
+Wochenarbeitstage von
+Vollzeitbeschäftigten (ohne 3.3.2.3),
+getrennt nach Arbeitern und Angestellten;
+3.3.2.2 Durchschnittliche Zahl der
+Wochenarbeitstage von
+Teilzeitbeschäftigten (ohne 3.3.2.3),
+getrennt nach Arbeitern und Angestellten;
+3.3.2.3 Durchschnittliche Zahl der
+Wochenarbeitstage von Auszubildenden,
+getrennt nach Arbeitern und Angestellten;
+3.3.3 Jährliche Zahl der bezahlten Mehr- und Überstunden
+insgesamt:
+3.3.3.1 Jährliche Zahl der bezahlten Mehr- und
+Überstunden von Vollzeitbeschäftigten
+(ohne 3.3.3.3), getrennt nach Arbeitern
+und Angestellten;
+3.3.3.2 Jährliche Zahl der bezahlten Mehr- und
+Überstunden von Teilzeitbeschäftigten
+(ohne 3.3.3.3), getrennt nach Arbeitern
+und Angestellten;
+3.3.3.3 Jährliche Zahl der bezahlten Mehr- und
+Überstunden von Auszubildenden, getrennt
+nach Arbeitern und Angestellten;
+3.3.4 Jährliche Zahl der unbezahlten Stunden insgesamt:
+3.3.4.1 Jährliche Zahl der unbezahlten Stunden von
+Vollzeitbeschäftigten (ohne 3.3.4.3),
+getrennt nach Arbeitern und Angestellten;
+3.3.4.2 Jährliche Zahl der unbezahlten Stunden von
+Teilzeitbeschäftigten (ohne 3.3.4.3),
+getrennt nach Arbeitern und Angestellten;
+3.3.4.3 Jährliche Zahl der unbezahlten Stunden von
+Auszubildenden, getrennt nach Arbeitern
+und Angestellten;
+3.3.5 Jährliche Zahl der Ausfalltage insgesamt:
+3.3.5.1 Jährliche Zahl der Krankenstands- und
+Kuraufenthaltstage, getrennt nach
+Arbeitern und Angestellten;
+3.3.5.2 Jährliche Zahl der Urlaubstage, getrennt
+nach Arbeitern und Angestellten;
+3.3.5.3 Jährliche Zahl der Berufsschul- und
+sonstigen Ausbildungstage der
+Auszubildenden, getrennt nach Arbeitern
+und Angestellten;
+3.3.5.4 Jährliche Zahl der sonstigen Fehltage,
+getrennt nach Arbeitern und Angestellten.
+4. Arbeitskosten im Berichtszeitraum:
+4.1 Arbeitskosten ohne jene für Lehrlinge und sonstige Auszubildende:
+4.1.1 Summe der Bruttoentgelte (ohne 4.1.4), getrennt nach Arbeitern und Angestellten:
+4.1.1.1 Darunter: Nicht mit den laufenden Bezügen
+ausbezahlte sonstige Bezüge (ohne 4.1.4),
+getrennt nach Arbeitern und Angestellten;
+4.1.1.2 Darunter: Entgeltfortzahlungen bei
+Krankheit, getrennt nach Arbeitern und Angestellten;
+4.1.1.3 Darunter: Entgelte für sonstige
+Ausfallstunden, getrennt nach Arbeitern
+und Angestellten;
+4.1.1.4 Darunter: Entgeltfortzahlungen bei
+Kurzarbeit;
+4.1.1.5 Darunter: Bezüge für Beamte des Bundes,
+der Länder und Gemeinden;
+4.1.2 Summe der Leistungen zur Vermögensbildung;
+4.1.3 Summe der Sachbezüge:
+4.1.3.1 Darunter: Dienst(Firmen-)wohnungen;
+4.1.3.2 Darunter: Dienst(Firmen-)kraftfahrzeuge;
+4.1.4 Summe der Bezüge, die bei Beendigung des Arbeitsverhältnisses anfallen:
+4.1.4.1 Gesetzlich oder kollektivvertraglich
+geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
+4.1.4.2 Nicht gesetzlich oder kollektivvertraglich
+geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
+4.1.5 Summe der tatsächlichen Arbeitgeber-Sozialbeiträge:
+4.1.5.1 Gesetzliche Sozialbeiträge, getrennt nach
+Arbeitern und Angestellten;
+4.1.5.2 Kollektivvertragliche, vertragliche und
+freiwillige Sozialbeiträge, getrennt nach
+Arbeitern und Angestellten;
+4.1.6 Summe der sonstigen unterstellten Arbeitgeber-Sozialbeiträge bzw. –aufwendungen;
+4.2 Arbeitskosten für Lehrlinge und sonstige Auszubildende:
+4.2.1 Summe aus: Bruttoentgelte (analog 4.1.1), Leistungen zur Vermögensbildung (analog 4.1.2), Sachbezüge (analog 4.1.3) und die nicht gesetzlich oder kollektivvertraglich geregelten Bezüge bei Beendigung des Arbeitsverhältnisses (analog 4.1.4.2);
+4.2.2 Summe aus: Arbeitgeber-Sozialbeiträge und -Sozialaufwendungen (analog 4.1.5 und 4.1.6) sowie gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses (analog 4.1.4.1);
+4.3 Arbeitskosten für alle unselbständig Beschäftigten:
+4.3.1 Berufliche Aus- und Weiterbildung, getrennt nach Arbeitern und Angestellten;
+4.3.2 Steuern und Abgaben;
+4.3.3 Sonstige Aufwendungen, getrennt nach Arbeitern und Angestellten.
+4.4 Lohnkostenbezogene Zuschüsse.
