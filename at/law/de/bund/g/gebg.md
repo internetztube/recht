@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40068108","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
+<!-- {"label":"§ 14","id":"NOR40076238","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -134,13 +134,14 @@ sofern nicht unten besonders angeführt ................ 76 Euro,
 2. Ernennung zum Notare, Handelsmakler, Zulassung als
 Steuerberater oder Wirtschaftsprüfer, Eintragung als
 Rechtsanwalt oder Patentanwalt ........................ 260 Euro,
-3. Verleihung (Erwerb) der österreichischen
-Staatsbürgerschaft
-a) auf Grund freien Ermessens ....................... 725 Euro,
-b) auf Grund eines Rechtsanspruches ................. 545 Euro,
-c) durch Erstreckung der Verleihung auf den
-Ehegatten ........................................ 174 Euro,
-d) durch Erklärung oder Anzeige ..................... 174 Euro,
+3. Verleihung der österreichischen Staatsbürgerschaft
+a) in den Fällen des § 10 StbG, soweit es sich
+nicht um solche des § 10 Abs. 4 StbG handelt, . 900 Euro,
+b) in den Fällen der §§ 10 Abs. 4, 11a Abs. 2,
+oder 25 Abs. 2 StbG .......:................... 200 Euro,
+c) in den Fällen der §§ 12 Z 3 und 17 ............ 200 Euro,
+d) in anderen als in lit. a bis c genannten
+Fällen ........................................ 700 Euro,
 4. Bergführerbücher ................................. 15 Euro,
 5. Trägerlegitimationen ............................. 13 Euro,
 6. Ausstellung eines Leichenpasses .................. 76 Euro,
@@ -848,7 +849,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 - 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk “Gebührenfrei gemäß § 35 Abs. 5 GebG 1957” anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40069488","since":"2005-10-28","amended_by":"BGBl. I Nr. 112/2005"} -->
+<!-- {"label":"§ 37","id":"NOR40076240","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -867,6 +868,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (14) § 14 Tarifpost 8 Abs. 5, 5a, 5b, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005 treten mit 1. Jänner 2006 in Kraft und sind auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 31. Dezember 2005 entsteht. § 14 Tarifpost 8 Abs. 5, 6 und 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 100/2005 sind letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. Jänner 2006 entsteht.
 (15) § 28 Abs. 3 und § 33 TP 17 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2005 treten mit 1. Oktober 2005 in Kraft und sind auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 30. September 2005 entsteht. § 33 TP 17 Abs. 3 in der Fassung vor dem BGBl. I Nr. 105/2005 ist letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. Oktober 2005 entsteht.
 (16) § 35 Abs. 5 tritt mit 1. Juli 2005 in Kraft und ist auf alle Sachverhalte anzuwenden, die nach dem 30. Juni 2005 verwirklicht werden.
+(17) § 14 Tarifpost 2 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2006 tritt gleichzeitig mit dem Bundesgesetz, mit dem das Staatsbürgerschaftsgesetz geändert wird, BGBl. I. Nr. 37/2006, in Kraft und ist auf Sachverhalte anzuwenden, für die die Gebührenschuld ab diesem Zeitpunkt entsteht. § 14 Tarifpost 2 Abs. 1 Z 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 37/2006 ist letztmalig auf Sachverhalte anzuwenden, für die die Gebührenschuld vor dem In-Kraft-Treten des Bundesgesetzes, mit dem das Staatsbürgerschaftsgesetz geändert wird, BGBl. I Nr. 37/2006, entsteht.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
