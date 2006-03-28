@@ -19,23 +19,24 @@ language_status: "official"
 (2) Diese Verordnung gilt auch für die in Abs. 1 genannten Erzeugnisse, wenn sie getrocknet, verarbeitet oder einem zusammengesetzten Lebensmittel beigefügt wurden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40037161","since":"2002-12-07"} -->
+<!-- {"label":"§ 2","id":"NOR40076841","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
-§ 2. (1) Gemäß dieser Verordnung sind "Rückstände von Schädlingsbekämpfungsmitteln" Rückstände von Schädlingsbekämpfungsmitteln (Stoffe) und ihrer Abbau- und Reaktionsprodukte, die sich auf oder in Lebensmitten pflanzlicher oder tierischer Herkunft befinden.
-(2) Unter "In-Verkehr-Bringen" ist auch die unentgeltliche Abgabe von Lebensmitteln pflanzlicher oder tierischer Herkunft zu verstehen.
+§ 2. Gemäß dieser Verordnung sind „Rückstände von Schädlingsbekämpfungsmitteln“ Rückstände von Schädlingsbekämpfungsmitteln (Stoffe) und ihrer Abbau- und Reaktionsprodukte, die sich auf oder in Lebensmitten pflanzlicher oder tierischer Herkunft befinden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40037162","since":"2002-12-07"} -->
+<!-- {"label":"§ 3","id":"NOR40076842","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
-§ 3. (1) Es ist verboten, Lebensmittel pflanzlicher Herkunft, die in der Anlage 1A genannt sind, in Verkehr zu bringen, wenn die in oder auf ihnen vorhandenen Mengen der dort angeführten Stoffe die festgesetzten Höchstwerte überschreiten.
-(2) Es ist verboten, Lebensmittel pflanzlicher Herkunft in Verkehr zu bringen, wenn in oder auf ihnen ein in der Anlage 1B angeführter Stoff vorhanden ist.
-(3) Es ist verboten, Lebensmittel pflanzlicher Herkunft, die bei einem in der Anlage 1A angeführten Stoff nicht genannt sind, in Verkehr zu bringen, wenn in oder auf ihnen der betreffende Stoff in einer Menge von mehr als 0,01 mg/kg vorhanden ist.
+§ 3. (1) Es ist verboten, Lebensmittel pflanzlicher Herkunft, die in der Anlage 1A genannt sind, einzuführen oder in Verkehr zu bringen, wenn die in oder auf ihnen vorhandenen Mengen der dort angeführten Stoffe die festgesetzten Höchstwerte überschreiten.
+(2) Es ist verboten, Lebensmittel pflanzlicher Herkunft einzuführen oder in Verkehr zu bringen, wenn in oder auf ihnen ein in der Anlage 1B angeführter Stoff vorhanden ist.
+(3) Es ist verboten, Lebensmittel pflanzlicher Herkunft, die bei einem in der Anlage 1A angeführten Stoff nicht genannt sind, einzuführen oder in Verkehr zu bringen, wenn in oder auf ihnen der betreffende Stoff in einer Menge von mehr als 0,01 mg/kg vorhanden ist.
+(4) Es ist verboten, Lebensmittel pflanzlicher Herkunft einzuführen oder in Verkehr zu bringen, wenn in oder auf ihnen Stoffe, die in der Anlage 1 A nicht genannt sind, in einer Menge von mehr als 0,01 mg/kg vorhanden sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40037163","since":"2002-12-07"} -->
+<!-- {"label":"§ 4","id":"NOR40076843","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
-§ 4. (1) Es ist verboten, Lebensmittel tierischer Herkunft, die in der Anlage 2 genannt sind, in Verkehr zu bringen, wenn die in oder auf ihnen vorhandenen Mengen der dort angeführten Stoffe die festgesetzten Höchstwerte überschreiten.
-(2) Es ist verboten, Lebensmittel tierischer Herkunft, die bei einem in der Anlage 2 angeführten Stoff nicht genannt sind, in Verkehr zu bringen, wenn in oder auf ihnen der betreffende Stoff in einer Menge von mehr als 0,01 mg/kg vorhanden ist.
+§ 4. (1) Es ist verboten, Lebensmittel tierischer Herkunft, die in der Anlage 2 genannt sind, einzuführen oder in Verkehr zu bringen, wenn die in oder auf ihnen vorhandenen Mengen der dort angeführten Stoffe die festgesetzten Höchstwerte überschreiten.
+(2) Es ist verboten, Lebensmittel tierischer Herkunft, die bei einem in der Anlage 2 angeführten Stoff nicht genannt sind, einzuführen oder in Verkehr zu bringen, wenn in oder auf ihnen der betreffende Stoff in einer Menge von mehr als 0,01 mg/kg vorhanden ist.
+(3) Es ist verboten, Lebensmittel tierischer Herkunft einzuführen oder in Verkehr zu bringen, wenn in oder auf ihnen Stoffe, die in der Anlage 2 nicht genannt sind, in einer Menge von mehr als 0,01 mg/kg vorhanden sind.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40047878","since":"2003-12-04","amended_by":"BGBl. II Nr. 552/2003"} -->
@@ -43,11 +44,11 @@ language_status: "official"
 § 5. Bei der amtlichen Kontrolle der Rückstände von Schädlingsbekämpfungsmitteln in oder auf Lebensmitteln pflanzlichen und tierischen Ursprungs ist gemäß Anlage 3 (Probenahmeverfahren) vorzugehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40047879","since":"2003-12-04","amended_by":"BGBl. II Nr. 552/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40076844","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
-§ 6. (1) Zusammengesetzte, getrocknete oder verarbeitete Lebensmittel dürfen nur dann in Verkehr gebracht werden, wenn die in oder auf ihnen vorhandenen Rückstände von in den Anlagen 1A und 2 genannten Stoffen die auf Grund dieser Verordnung für ihre Ausgangsprodukte jeweils festgelegten Höchstwerte unter Berücksichtigung des Produktionsprozesses anteilsmäßig nicht überschreiten, soweit in der Anlage 1A oder 2 nicht anderes bestimmt ist.
+§ 6. (1) Zusammengesetzte, getrocknete oder verarbeitete Lebensmittel dürfen nur dann eingeführt oder in Verkehr gebracht werden, wenn die in oder auf ihnen vorhandenen Rückstände von in den Anlagen 1A und 2 genannten Stoffen die auf Grund dieser Verordnung für ihre Ausgangsprodukte jeweils festgelegten Höchstwerte unter Berücksichtigung des Produktionsprozesses anteilsmäßig nicht überschreiten, soweit in der Anlage 1A oder 2 nicht anderes bestimmt ist.
 (2) Bei getrockneten und verarbeiteten Lebensmittteln, für die in den Anlagen 1A und 2 nicht ausdrücklich Höchstgehalte festgelegt wurden, gilt der in den Anlagen 1A und 2 festgesetzte Rückstandshöchstwert unter Berücksichtigung der auf Grund des Trocknungsprozesses bzw. der auf Grund des Verarbeitungsprozesses eingetretenen Rückstandskonzentration oder -verdünnung.
-(3) Bei Lebensmitteln aus inländischer Produktion ist § 12 Abs. 10 des Pflanzenschutzmittelgesetzes 1997, BGBl. I Nr. 60, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 110/2002, zu beachten.
+(3) Bei Lebensmitteln aus inländischer Produktion ist § 12 Abs. 10 des Pflanzenschutzmittelgesetzes 1997, BGBl. I Nr. 60, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 83/2004, zu beachten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40058712","since":"2004-11-19"} -->
@@ -68,17 +69,17 @@ language_status: "official"
 (3) Abweichend von Abs. 2 gelten für die in Anhang I der Richtlinie 2003/13/EG aufgeführten Schädlingsbekämpfungsmittel die dort genannten Rückstandshöchstgehalte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40037168","since":"2002-12-07"} -->
+<!-- {"label":"§ 9","id":"NOR40076845","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
-§ 9. (1) Abweichend von den Bestimmungen dieser Verordnung können nach vorhergehender Meldung beim Bundesministerium für soziale Sicherheit und Generationen Lebensmittel pflanzlichen oder tierischen Ursprungs aus anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (Ursprungsmitgliedstaaten) für die Dauer von höchstens fünf Jahren mit höheren Rückstandshöchstwerten oder Rückständen von nicht genannten Wirkstoffen in Verkehr gebracht werden, sofern diese Erzeugnisse
+§ 9. (1) Abweichend von den Bestimmungen dieser Verordnung können nach vorhergehender Meldung beim Bundesministerium für Gesundheit und Frauen Lebensmittel pflanzlichen oder tierischen Ursprungs aus anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (Ursprungsmitgliedstaaten) für die Dauer von höchstens fünf Jahren mit höheren Rückstandshöchstwerten oder Rückständen von nicht genannten Wirkstoffen eingeführt oder in Verkehr gebracht werden, sofern diese Erzeugnisse
 - 1. die im Ursprungsmitgliedstaat geltenden Rückstandshöchstwerte einhalten und
 - 2. nach erfolgter Risikobewertung durch die Agentur für Gesundheit und Ernährungssicherheit GmbH nicht die Gesundheit der Verbraucher zu gefährden oder zu schädigen geeignet sind.
-(2) Mit der Meldung sind neben einer Verkehrfähigkeitsbescheinigung insbesondere jene Unterlagen und Daten im Sinne der Anhänge II und III der Richtlinie 91/414/EWG über das In-Verkehr-Bringen von Pflanzenschutzmitteln vorzulegen, die eine Beurteilung im Sinne des Abs. 1 ermöglichen.
-(3) Der Bundesminister für soziale Sicherheit und Generationen hat das In-Verkehr-Bringen von Erzeugnissen gemäß Abs. 1 längstens binnen vier Monaten zu untersagen, wenn sie den in Abs. 1 angeführten Voraussetzungen nicht oder nicht mehr entsprechen.
-(4) Der Bundesminister für soziale Sicherheit und Generationen hat im Sinne der Richtlinie 97/41/EG zur Änderung der Richtlinien 76/895/EWG, 86/362/EWG, 86/363/EWG und 90/642/EWG über die Festsetzung von Höchstgehalten an Rückständen von Schädlingsbekämpfungsmitteln auf und in Obst und Gemüse, Getreide, Lebensmitteln tierischen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse der Kommission der Europäischen Gemeinschaft und den übrigen Mitgliedstaaten unverzüglich die gemäß Abs. 3 getroffene Maßnahme zu melden. Weiters ist nach dem dort angeführten Schlichtungsverfahren vorzugehen.
+(2) Mit der Meldung sind neben einer Verkehrfähigkeitsbescheinigung insbesondere jene Unterlagen und Daten im Sinne der Anhänge II und III der Richtlinie 91/414/EWG über das Einführen oder In-Verkehr-Bringen von Pflanzenschutzmitteln vorzulegen, die eine Beurteilung im Sinne des Abs. 1 ermöglichen.
+(3) Die Bundesministerin für Gesundheit und Frauen hat das Einführen oder In-Verkehr-Bringen von Erzeugnissen gemäß Abs. 1 längstens binnen vier Monaten zu untersagen, wenn sie den in Abs. 1 angeführten Voraussetzungen nicht oder nicht mehr entsprechen.
+(4) Die Bundesministerin für Gesundheit und Frauen hat im Sinne der Richtlinie 97/41/EG zur Änderung der Richtlinien 76/895/EWG, 86/362/EWG, 86/363/EWG und 90/642/EWG über die Festsetzung von Höchstgehalten an Rückständen von Schädlingsbekämpfungsmitteln auf und in Obst und Gemüse, Getreide, Lebensmitteln tierischen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse der Kommission der Europäischen Gemeinschaft und den übrigen Mitgliedstaaten unverzüglich die gemäß Abs. 3 getroffene Maßnahme zu melden. Weiters ist nach dem dort angeführten Schlichtungsverfahren vorzugehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40065163","since":"2005-06-09","amended_by":"BGBl. II Nr. 166/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40076846","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
 § 10. (1) Folgende Richtlinien der Europäischen Gemeinschaft sind als innerstaatliches Recht anzuwenden:
 - - 2002/42/EG der Kommission vom 17. Mai 2002 zur Änderung der Anhänge der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Festsetzung von Höchstgehalten an Rückständen von Schädlingsbekämpfungsmitteln (Bentazon und Pyridat) auf und in Getreide, Lebensmitteln tierischen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse;
@@ -97,24 +98,34 @@ language_status: "official"
 - - Richtlinie 2004/59/EG der Kommission vom 23. April 2004 zur Änderung der Anhänge der Richtlinie 90/642/EWG des Rates bezüglich der darin festgesetzten Rückstandshöchstgehalte von Bromopropylat (auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse);
 - - Richtlinie 2004/61/EG der Kommission vom 26. April 2004 zur Änderung der Anhänge der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich von Rückstandshöchstgehalten für bestimmte in der Gemeinschaft verbotene Schädlingsbekämpfungsmittel (Quecksilberverbindungen, Camphechlor, 1,2-Dibromethan, 1,2-Dichlorethan, Dinoseb, Binapacryl, Nitrofen und Ethylenoxid auf und in Getreide, Nitrofen, Quecksilberverbindungen, Camphechlor, 1,2-Dichlorethan, Binapacryl, Ethylenoxid, Captafol und Dinoseb auf und in Lebensmitteln tierischen Ursprungs und Quecksilberverbindungen, Aldrin und Dieldrin, Chlordan, HCH, Hexachlorbenzol, Ethylenoxid, Nitrofen, und 1,2-Dichlorethan auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse);
 - - Richtlinie 2004/95/EG der Kommission vom 24. September 2004 zur Änderung der Richtlinie 90/642/EWG des Rates bezüglich der darin festgesetzten Rückstandshöchstgehalte von Bifenthrin und Famoxadon (auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse);
-- - Richtlinie 2004/115/EG der Kommission vom 15. Dezember 2004 zur Änderung der Richtlinie 90/642/EWG des Rates bezüglich der darin festgesetzten Rückstandshöchstgehalte von bestimmten Schädlingsbekämpfungsmitteln (Methomyl, Thiodicarb, Myclobutanil, die Maneb-Gruppe, Fenpropimorph, Metalaxyl, Metalaxyl-m, Penconazol, Iprovalicarb, Azoxystrobin und Fenhexamid auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse).
+- - Richtlinie 2004/115/EG der Kommission vom 15. Dezember 2004 zur Änderung der Richtlinie 90/642/EWG des Rates bezüglich der darin festgesetzten Rückstandshöchstgehalte von bestimmten Schädlingsbekämpfungsmitteln (Methomyl, Thiodicarb, Myclobutanil, die Maneb-Gruppe, Fenpropimorph, Metalaxyl, Metalaxyl-m, Penconazol, Iprovalicarb, Azoxystrobin und Fenhexamid auf und in bestimmten Erzeugnissen pflanzlichen Ursprungs einschließlich Obst und Gemüse),
+- - 2005/37/EG der Kommission vom 3. Juni 2005 zur Änderung der Richtlinien 86/362/EWG und 90/642/EWG des Rates hinsichtlich der Höchstgehalte an Rückständen bestimmter Schädlingsbekämpfungsmittel in und auf Getreide und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse (Isoxaflutole, Trifloxystrobin, Carfentrazone-ethyl, Fenamidone, Mecoprop, Maleinsäurehydrazid und Propyzamide);
+- - 2005/46/EG der Kommission vom 8. Juli 2005 zur Änderung der Anhänge der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Höchstgehalte an Rückständen für Amitraz;
+- - 2005/48/EG der Kommission vom 23. August 2005 zur Änderung der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Rückstandshöchstwerte für bestimmte Schädlingsbekämpfungsmittel auf und in Getreide und bestimmten Erzeugnissen tierischen und pflanzlichen Ursprungs (Iprodion, Propiconazol, Molinat, Mesotrion, Silthiofam, Picoxystrobin, Flufenacet, Iodosulfuron-Methyl-Natrium und Fosthiazat);
+- - 2005/70/EG der Kommission vom 2. Oktober 2005 zur Änderung der Richtlinien 76/895/EWG, 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Rückstandshöchstgehalte für bestimmte Schädlingsbekämpfungsmittel auf und in Getreide sowie bestimmten Erzeugnissen tierischen und pflanzlichen Ursprungs (Bromoxynil, Chlorpropham, Dimethenamid-p, Flazasulfuron, Flurtamone, Ioxynil, Mepanipyrim, Propoxycarbazone, Pyraclostrobin, Quinoxyfen, Trimethylsulfonium-Kation, Zoxamide, Glyphosat;
+- - 2005/74/EG der Kommission vom 25. Oktober 2005 zur Änderung der Richtlinie 90/642/EWG des Rates hinsichtlich der Rückstandshöchstwerte für Ethofumesat, Lambda-Cyhalothrin, Methomyl, Pymetrozin und Thiabendazol;
+- - 2005/76/EG der Kommission vom 8. November 2005 zur Änderung der Richtlinie 90/642/EWG und 86/362/EWG des Rates bezüglich der dort festgesetzten Rückständenhöchstwerte für Kresoximmethyl, Cyromazin, Bifenthrin, Methalaxyl und Azoxystrobin;
+- - 2006/4/EG der Kommission vom 26. Jänner 2006 zur Änderung der Anhänge der Richtlinien 86/362/EWG und 90/642/EWG des Rates bezüglich der Rückstandshöchstgehalte für Carbofuran;
+- - 2006/9/EG der Kommission vom 23. Jänner 2006 zur Änderung der Richtlinie 90/642/EWG des Rates bezüglich der dort festgesetzten Rückstandshöchstgehalte für Diquat.
 (2) Für die in der Verordnung genannten Stoffe gelten die Rückstandsdefinitionen der aufgeführten Richtlinien.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40065164","since":"2005-06-09","amended_by":"BGBl. II Nr. 166/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40076847","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
 § 11. (1) Mit In-Kraft-Treten dieser Verordnung tritt die Schädlingsbekämpfungsmittel-Höchstwerteverordnung, BGBl. Nr. 747/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 127/2001, außer Kraft.
-(2) Folgende Lebensmittel, die nicht der Verordnung BGBl. II Nr. 434/2004, jedoch der Schädlingsbekämpfungsmittel-Höchstwerteverordnung, BGBl. II Nr. 552/2003, entsprechen, dürfen bis zum nachstehend angeführten Zeitpunkt in Verkehr gebracht werden:
-- - Lebensmittel pflanzlicher und tierischer Herkunft bis 1. September 2005;
-- - tiefgekühlte und eingedoste frische Bohnen mit dem Rückstand Indoxacarb bis 31. Dezember 2005;
-- - tiefgekühlte und eingedoste Lebensmittel pflanzlicher und tierischer Herkunft ausgenommen Säuglingsanfangs- und Folgenahrung sowie Getreidebeikost und andere Beikost bis 31. Dezember 2006.
-(3) Folgende Lebensmittel, die nicht der Verordnung BGBl. II Nr. 166/2005, jedoch der Schädlingsbekämpfungsmittel-Höchstwerteverordnung, BGBl. II Nr. 434/2004, entsprechen, dürfen bis zum nachstehend angeführten Zeitpunkt in Verkehr gebracht werden:
-- - Lebensmittel pflanzlicher und tierischer Herkunft bis 30. Juni 2005;
-- - tiefgekühlte und eingedoste frische Bohnen mit dem Rückstand Indoxacarb bis 31. Dezember 2005;
-- - tiefgekühlte und eingedoste Lebensmittel pflanzlicher und tierischer Herkunft ausgenommen Säuglingsanfangs- und Folgenahrung sowie Getreidebeikost und andere Beikost bis 31. Dezember 2006.
+(2) Folgende Lebensmittel, die der Schädlingsbekämpfungsmittel-Höchstwerteverordnung in der Fassung der Verordnung BGBl. II Nr. 552/2003 entsprechen, jedoch nicht der Schädlingsbekämpfungsmittel-Höchstwerteverordnung in der Fassung der Verordnung BGBl. II Nr. 434/2004, dürfen bis zum nachstehend angeführten Zeitpunkt eingeführt oder in Verkehr gebracht werden:
+- tiefgekühlte und eingedoste Lebensmittel pflanzlicher und tierischer Herkunft ausgenommen Säuglingsanfangs- und Folgenahrung sowie Getreidebeikost und andere Beikost bis 31. Dezember 2006.“
+(3) Lebensmittel müssen spätestens ab dem nachstehenden Datum der jeweils genannten Richtlinie entsprechen:
+- - 2005/46/EG: ab 10. Jänner 2007,
+- - 2005/48/EG: ab 24. Februar 2007,
+- - 2005/70/EG: ab 21. April 2007,
+- - 2005/74/EG: ab 27. April 2006,
+- - 2005/76/EG: ab 10. Mai 2006,
+- - 2006/4/EG: ab 27. Juli 2006,
+- - 2006/9/EG: ab 27. Juli 2006.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40065165","since":"2005-06-09","amended_by":"BGBl. II Nr. 166/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40076848","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
 § 12. (1) Durch diese Verordnung werden nachstehende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - - 76/895/EWG ABl. L 340/26 vom 9. Dezember 1976,
@@ -171,15 +182,29 @@ language_status: "official"
 - - 2004/59/EG ABl. L 120/30 vom 24.4.2004,
 - - 2004/61/EG ABl. L 127/81 vom 29.4.2004,
 - - 2004/95/EG ABl. L 301/42 vom 28.9.2004,
-- - 2004/115/EG ABl. L 374/64 vom 22.12.2004.
-(2) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften notifiziert.
+- - 2004/115/EG ABl. L 374/64 vom 22.12.2004,
+- - 2005/37/EG ABl. Nr. L 141/10 vom 4.6.2005,
+- - 2005/46/EG ABl. Nr. L 177/35 vom 9.7.2005,
+- - 2005/48/EG ABl. Nr. L 219/29 vom 23.8.2005,
+- - 2005/70/EG ABl. Nr. L 276/35 vom 21.10.2005,
+- - 2005/74/EG ABl. Nr. L 282/9 vom 26.10.2005,
+- - 2005/76/EG ABl. Nr. L 293/14 vom 9.11.2005,
+- - 2006/4/EG ABl. Nr. L 23/69 vom 27.1.2006,
+- - 2006/9/EG ABl. Nr. L 22/24 vom 26.1.2006.
+(2) Die Verordnungen BGBl. II Nr. 441/2002 und BGBl. II Nr. 130/2006 wurden unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 217 vom 5.8.1998 S 18, notifiziert.
 
 ## Anl. 1A
-<!-- {"label":"Anl. 1A","id":"NOR40065166","since":"2005-06-09","amended_by":"BGBl. II Nr. 166/2005"} -->
+<!-- {"label":"Anl. 1A","id":"NOR40076849","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
 Anlage 1A
 Lebensmittel pflanzlicher Herkunft
 (Anm.: Tabelle mit vier Spalten wird nicht dargestellt!)
+Tabelle mit vier Spalten wird nicht dargestellt, es wird auf das PDF-Format im RIS verwiesen:
+Bundesgesetzblatt II Nr. 441/2002
+Bundesgesetzblatt II Nr. 552/2003
+Bundesgesetzblatt II Nr. 434/2004
+Bundesgesetzblatt II Nr. 166/2005
+Bundesgesetzblatt II Nr. 130/2006
 Lebensmittel pflanzlicher Herkunft
 ____________________________________________________________________
 Gruppe Lebensmittel Teil des Erzeugnisses, auf
@@ -701,140 +726,11 @@ _________________
 *) ISO (Internationale Organisation für Standardisierung)-Bezeichnung.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40047890","since":"2003-12-04","amended_by":"BGBl. II Nr. 552/2003"} -->
+<!-- {"label":"Anl. 2","id":"NOR40076850","since":"2006-03-28","amended_by":"BGBl. II Nr. 130/2006"} -->
 
-Anlage 2
-Lebensmittel tierischer Herkunft
-(Anm.: Tabelle mit vier Spalten wird nicht dargestellt!)
-Lebensmittel tierischer Herkunft
-____________________________________________________________________
-Gruppe Lebensmittel Teil des Erzeugnisses, auf
-den sich die Höchstmengen
-beziehen
-____________________________________________________________________
-1. Milch Kuhmilch )
-Ziegenmilch )
-Schafmilch ) Gesamtmilch
-Milch sonstiger )
-Tiere )
-2. Milchprodukte Milcherzeugnisse
-Käse
-Erzeugnisse aus
-Käse
-Ziegenkäse
-Schafkäse
-Käse und
--zubereitungen
-aus Milch
-sonstiger Tiere
-Butter
-Butter aus Milch
-sonstiger Tiere
-Milchfett
-sonstige
-Erzeugnisse auf
-Milchbasis
-sonstiger Tiere
-3. Eier, Enteneier )
-Eiprodukte Gänseeier )
-Hühnereier )
-Eiprodukte ) Eier ohne Schale
-sonstige Eier und )
-Eiprodukte )
-4. Fleisch Fleisch von )
-(frisch, schlachtbaren )
-gekühlt, Haussäugetieren )
-gefroren) Rind )
-Kalb )
-Schwein )
-Lamm/Schaf )
-Fohlen/Pferd )
-Ziege )
-Hauskaninchen )
-Fleisch sonstiger )
-schlachtbarer )
-Haussäugetiere )
-Fleisch vom )
-Geflügel )
-Hühner )
-Enten )
-Gänse )
-Puten )
-Perlhuhn )
-Taube ) essbarer Anteil (ohne
-sonstiges Geflügel ) Knochen)
-Fleisch vom )
-Haarwild )
-Hase )
-Reh )
-Rot/Damwild )
-Schwarzwild )
-Wildkaninchen )
-sonstiges Haarwild )
-Fleisch vom )
-Federwild )
-Fasan )
-Rebhuhn )
-Wildente )
-Wildtaube )
-sonstiges Federwild)
-Fleisch sonstiger )
-Tiere )
-Innerein )
-Hüllen für )
-Fleischerzeug- )
-nisse )
-5. Fleischprodukte Wurstwaren
-(frisch, Schweinefleisch-
-gekühlt, erzeugnisse
-gefroren) Rindfleischerzeug-
-nisse
-sonstige Fleisch-
-erzeugnisse
-6. Fische Seefische )
-Süßwasserfische )
-Fischleber )
-Fischrogen )
-)
-7. Fischerzeug- Fischlebererzeug- )
-nisse nisse )
-Fischrogenerzeug- )
-nisse )
-sonstige )
-Fischerzeugnisse )
-) essbarer Anteil
-8. Krusten-, Muscheln )
-Schalen-, Schnecken )
-Weichtiere und sonstige Krusten-, )
-wechselwarme Schalen-, )
-Tiere und Weichtiere und )
-Erzeugnisse sonstige )
-daraus wechselwarme )
-Tiere und )
-Erzeugnisse )
-daraus )
-9. Tierische Tierische Fette
-Speisefette/- Tierische Öle
-Öle sonstige tierische
-(ausgenommen Speisefette
-Milchfett)
-10. Honig Blütenhonige
-Honigtauhonige
-Wabenhonige
-sonstige Honige
-11. sonstige alle Lebensmittel
-tierischer
-Herkunft,
-sofern für sie
-keine
-besonderen
-Höchstmengen
-für den
-betreffenden
-Stoff in der
-Anlage 2
-festgesetzt
-sind
+**Anlage 2**
+**Lebensmittel tierischer Herkunft**
+(Anm.: Anlage 2 samt Änderungen ist als PDF dokumentiert.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40047891","since":"2003-12-04","amended_by":"BGBl. II Nr. 552/2003"} -->
