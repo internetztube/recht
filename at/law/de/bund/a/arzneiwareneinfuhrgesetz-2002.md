@@ -27,7 +27,7 @@ language_status: "official"
 (2) Abs. 1 gilt nicht für Waren, die als Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, einzustufen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40071758","since":"2005-12-29","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40077209","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
 
 **Einfuhrbewilligung und Meldung**
 § 2. (1) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4 in das Bundesgebiet dosiert oder in Aufmachung für den Kleinverkauf, ist, soweit dieses Bundesgesetz nichts anderes bestimmt, nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt oder in den Fällen der Abs. 6 und Abs. 7 bis 11 eine Meldung an das Bundesamt für Sicherheit im Gesundheitswesen erfolgt ist.
@@ -54,7 +54,7 @@ lediglich einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen.
 - 2. die gleichen Wirkstoffe mit annähernd gleichem Wirkungsgrad und mit entsprechendem Mindestreinheitsgrad enthält, keine therapeutisch relevanten Abweichungen zu erwarten sind und
 - 3. ansonsten mit dieser in Beschaffenheit und Zusammensetzung - abgesehen von offensichtlich für die Gesundheit von Mensch und Tier oder für die Umwelt oder für die Landwirtschaft unbedenklichen Abweichungen - sowie Kennzeichnung - ausgenommen Handelsbezeichnung und Zulassungsinhaber - und Eignung der Verpackung übereinstimmt.
 (9) Die Meldung gemäß Abs. 7 hat im Fall der Z 1 unter sinngemäßer Anwendung des Abs. 5 zu erfolgen. Im Fall des Abs. 7 Z 2 hat die Meldung eine Erklärung zu enthalten, dass die Tierarzneispezialität, die in das Bundesgebiet verbracht und dort in Verkehr gebracht werden soll, einer bestimmten im Bundesgebiet zugelassenen Tierarzneimittelspezialität entspricht, die Chargennummer, sowie die beabsichtigte Kennzeichnung und Gebrauchsinformation, wenn eine Abgabe im Rahmen eines ständigen Betreuungsverhältnisses im Sinne des § 24 Abs. 3 des Tierärztegesetzes beziehungsweise des § 7 des Tierarzneimittelkontrollgesetzes erfolgt.
-(10) Die Meldung im Sinne des Abs. 7 hat mindestens zwei Wochen vor dem Verbringen in das Bundesgebiet zu erfolgen. Das Verbringen ist vom Bundesamt für Sicherheit im Gesundheitswesen zu untersagen, wenn die Voraussetzungen nicht erfüllt sind. Erfolgt innerhalb von zwei Wochen nach Einlangen der Meldung im Bundesministerium für soziale Sicherheit und Generationen keine Untersagung des In-Verkehr-Bringens durch Bescheid, so gilt das Verbringen der Tierarzneispezialität in das Bundesgebiet als bewilligt.
+(10) Die Meldung im Sinne des Abs. 7 hat mindestens zwei Wochen vor dem Verbringen in das Bundesgebiet zu erfolgen. Das Verbringen ist vom Bundesamt für Sicherheit im Gesundheitswesen zu untersagen, wenn die Voraussetzungen nicht erfüllt sind. Erfolgt innerhalb von zwei Wochen nach Einlangen der Meldung im Bundesamt für Sicherheit im Gesundheitswesen keine Untersagung des In-Verkehr-Bringens durch Bescheid, so gilt das Verbringen der Tierarzneispezialität in das Bundesgebiet als bewilligt.
 (11) Die Bestimmungen betreffend Wartezeiten haben sich nach den Zulassungsbestimmungen betreffend die Wartezeit der in Österreich zugelassenen Tierarzneimittelspezialität zu richten.
 (12) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 7 ist - wenn diese im Inland unter Anführung medizinischer Indikationen in Verkehr gebracht werden sollen - nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt worden ist. Die Einfuhrbewilligung ist zu erteilen, wenn gegen die Gewinnung, die Lagerung, den Transport, die Indikationen, die Zusammensetzung und die therapeutischen Anwendungsformen aus gesundheitlicher Sicht keine Bedenken bestehen. Die Einfuhrbewilligung ist auf einen Zeitraum von fünf Jahren zu befristen.
 
@@ -133,14 +133,16 @@ Diese Aufzeichnungen sind zumindest fünf Jahre im Apothekenbetrieb aufzubewahre
 (4) Das Bundesamt für Sicherheit im Gesundheitswesen kann sich im Hinblick auf die Überprüfung im Sinne der Abs. 1 bis 3 auch der Zollorgane bedienen, soweit dies der zweckmäßigen, einfachen und Kosten sparenden Durchführung dieser Kontrollen dient und die in Betracht kommenden Organe entsprechend geschult sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40068984","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40076143","since":"2006-03-29"} -->
 
 **Verkehrsfähigkeitsbescheinigung**
 § 7. (1) Die Einfuhr der im § 1 Abs. 1 Z 5 und 6 angeführten Waren in das Bundesgebiet ist nur zulässig, wenn das Bundesamt für Sicherheit im Gesundheitswesen deren Verkehrsfähigkeit bestätigt hat.
+(1a) Bei der Einfuhr von Blutprodukten zur direkten Transfusion, ist die Verkehrsfähigkeit jedenfalls nicht gegeben, wenn die Blutspende, abgesehen von Fällen, in denen der Spender aufgrund eines unmittelbaren Bedarfs in einer akuten Notfallsituation von der Blutspendeeinrichtung zur unverzüglichen Spende aufgefordert wurde, nicht gänzlich unbezahlt erfolgt ist. Dies gilt nicht, wenn die Einfuhr zur Sicherung der Versorgung mit äußerst seltenen Blutgruppen erforderlich ist.
 (2) Organe des Bundesamtes für Sicherheit im Gesundheitswesen oder von diesem beauftragte Sachverständige sind berechtigt, von Waren im Sinne des Abs. 1 Proben in der für die Beurteilung erforderlichen Menge zu nehmen. Das gilt auch für Waren, die der zollamtlichen Überwachung unterliegen. Eine Entschädigung gebührt für die Proben nicht.
 (3) Darüber hinaus hat der Importeur oder derjenige, für den die Ware bestimmt ist, dem Bundesamt für Sicherheit im Gesundheitswesen oder Sachverständigen, die vom Bundesamt für Sicherheit im Gesundheitswesen beauftragt wurden, über Aufforderung den Nachweis der Qualität und Sicherheit zu erbringen. Dabei ist jedenfalls zu belegen:
 - 1. die Identität der Einzelspender, welche für die Gewinnung der Ware herangezogen wurden,
-- 2. dass bei der Auswahl der Einzelspender die nach dem Stand der Wissenschaften international anerkannten Kriterien berücksichtigt wurden, und
+- 2. dass bei der Auswahl der Einzelspender die nach dem Stand der Wissenschaften international anerkannten Kriterien berücksichtigt wurden,
+- 2a. dass bei Blutprodukten zur direkten Transfusion die Spende gänzlich unbezahlt erfolgt ist, oder in Fällen, in denen der Spender aufgrund eines unmittelbaren Bedarfs in einer akuten Notfallsituation von der Blutspendeeinrichtung zur unverzüglichen Spende aufgefordert wurde, nur ein Aufwandersatz geleistet wurde, und
 - 3. dass bei jedem Einzelspender durch eine dem jeweiligen Stand der Wissenschaften entsprechende Nachweismethode ein bereits erfolgter Kontakt mit dem HI-Virus, dem HB-Virus, dem HC-Virus oder einem im Ursprungsland epidemiologisch relevanten Erreger ausgeschlossen wurde.
 (4) Die Unterlagen im Sinne des Abs. 3 müssen sich im Betrieb des Importeurs oder desjenigen, für den die Ware bestimmt ist, befinden oder es muss durch vertragliche Vereinbarung sichergestellt sein, dass sie dem Bundesamt für Sicherheit im Gesundheitswesen über dessen Aufforderung unverzüglich zur Überprüfung vorgelegt werden können.
 
