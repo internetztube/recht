@@ -482,10 +482,10 @@ Zuschlag: € 144,00)
 (5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40068174","since":"2005-10-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 28a","id":"NOR40076122","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
 
-§ 28a. (1) Auf Antrag eines Rechtsträgers hat der Landeshauptmann über die Zugehörigkeit einer Einrichtung zu einem der in § 28 Abs. 2 bis 4 genannten Gebiete mit Bescheid zu erkennen. Bei der Anerkennung neuer Einrichtungen ist hierüber im Anerkennungsbescheid (§ 4 Abs. 1) abzusprechen.
-(2) Auf Grund eines gemäß § 55 Abs. 5 festgestellten Verstoßes eines Rechtsträgers gegen seine Verpflichtung nach § 28 Abs. 1 ist der Bund ermächtigt, betroffenen Zivildienstleistenden eine Aushilfe bis zur Höhe der Pauschalvergütung zu gewähren. Ansprüche von Zivildienstleistenden gegenüber dem Rechtsträger gehen in derselben Höhe auf den Bund über.
+§28a. (1) Auf Antrag eines Rechtsträgers hat der Landeshauptmann über die Zugehörigkeit einer Einrichtung zu einem der in §28 Abs.2 bis 4 genannten Gebiete mit Bescheid zu erkennen. Bei der Anerkennung neuer Einrichtungen ist hierüber im Anerkennungsbescheid (§4 Abs.1) abzusprechen. Im Falle einer unrichtigen Zuordnung kann der Bundesminister für Inneres in Ausübung des Aufsichtsrechts den Bescheid von Amts wegen abändern.
+(2) Auf Grund eines gemäß §55 Abs.5 festgestellten Verstoßes eines Rechtsträgers gegen seine Verpflichtung nach §28 Abs.1 ist der Bund ermächtigt, betroffenen Zivildienstleistenden eine Aushilfe bis zur Höhe der Pauschalvergütung zu gewähren. Ansprüche von Zivildienstleistenden gegenüber dem Rechtsträger gehen in derselben Höhe auf den Bund über.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40068176","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
@@ -535,29 +535,29 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 §33. Die Zivildienstleistenden und ihre Angehörigen sind nach Maßgabe des Allgemeinen Sozialversicherungsgesetzes - ASVG, BGBl. Nr.189/1955, kranken- und unfallversichert. Sie sind von der Krankenscheingebühr (§135 Abs.3 ASVG) und von der Rezeptgebühr (§136 Abs.3 ASVG) befreit.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40068179","since":"2005-10-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40076123","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
 
-§ 34. (1) Der Zivildienstpflichtige, der
+§34. (1) Der Zivildienstpflichtige, der
 - 1. einen ordentlichen Zivildienst oder
-- 2. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluss an einen in Z 1 genannten Zivildienst leistet,
-hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach § 23 HGG 2001 zusteht.
-(2) Auf den Familienunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des 5. Hauptstückes des HGG 2001 sowie dessen §§ 50, 54 Abs. 1 bis 5 und 55 nach Maßgabe des Abs. 3 anzuwenden. Dabei treten an die Stelle
+- 2. einen außerordentlichen Zivildienst gemäß §8a Abs.6 im Anschluss an einen in Z1 genannten Zivildienst leistet,
+hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach §23 HGG2001 zusteht.
+(2) Auf den Familienunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des 5. Hauptstückes des HGG2001 sowie dessen §§50, 51 Abs.1, 54 Abs.1 bis 5 und 55 nach Maßgabe des Abs.3 anzuwenden. Dabei treten an die Stelle
 - 1. des Heerespersonalamtes die Bezirksverwaltungsbehörde, in deren Sprengel der Hauptwohnsitz des Zivildienstpflichtigen liegt,
-- 2. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§ 11 Abs. 1),
-- 3. des in § 55 Abs. 3 HGG 2001 genannten Bundesministers für Landesverteidigung die Zivildienstserviceagentur und
-- 4. der Wirksamkeit der Einberufung im Sinne des § 23 Abs. 3 HGG 2001 die Genehmigung des Zuweisungsbescheides.
-(3) Der Antrag auf Zuerkennung oder Änderung von Familienunterhalt und Wohnkostenbeihilfe kann auch bei der Gemeinde eingebracht werden, in der der Zivildienstpflichtige seinen Hauptwohnsitz hat. Diese hat den Antrag an die Bezirksverwaltungsbehörde weiterzuleiten. Die Auszahlung des Familienunterhalts und der Wohnkostenbeihilfe erfolgt durch die Zivildienstserviceagentur. Die Bescheide über deren Zuerkennung oder Änderung sind auch der Zivildienstserviceagentur zuzustellen. Die dem Zivildienstleistenden gebührenden Geldleistungen sind so rechtzeitig zu überweisen, dass ihm diese an dem im § 32 Abs. 2 angeführten Auszahlungstermin zur Verfügung stehen.
+- 2. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§11 Abs.1),
+- 3. des in §51 Abs.1 Z2 HGG2001 genannten Bundesministers für Landesverteidigung der Landeshauptmann und des in §55 Abs.3 HGG2001 genannten Bundesministers für Landesverteidigung die Zivildienstserviceagentur und
+- 4. der Wirksamkeit der Einberufung im Sinne des §23 Abs.3 HGG2001 die Genehmigung des Zuweisungsbescheides.
+(3) Der Antrag auf Zuerkennung oder Änderung von Familienunterhalt und Wohnkostenbeihilfe kann auch bei der Gemeinde eingebracht werden, in der der Zivildienstpflichtige seinen Hauptwohnsitz hat. Diese hat den Antrag an die Bezirksverwaltungsbehörde weiterzuleiten. Die Auszahlung des Familienunterhalts und der Wohnkostenbeihilfe erfolgt durch die Zivildienstserviceagentur. Die Bescheide über deren Zuerkennung oder Änderung sind auch der Zivildienstserviceagentur zuzustellen. Die dem Zivildienstleistenden gebührenden Geldleistungen sind so rechtzeitig zu überweisen, dass ihm diese an dem im §32 Abs.2 angeführten Auszahlungstermin zur Verfügung stehen.
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR40068180","since":"2005-10-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 34b","id":"NOR40076124","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
 
 § 34b. (1) Der Zivildienstpflichtige, der
 - 1. einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 oder
 - 2. eine Übung oder einen Dienst gemäß § 7 Abs. 3
 leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der gemäß § 2 Abs. 1 lit. a WG 2001 einen Einsatzpräsenzdienst leistet.
-(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmung des 6. Hauptstückes des HGG 2001 sowie dessen §§ 50, 54 Abs. 1 bis 5 und 55 nach Maßgabe des Abs. 3 anzuwenden. Dabei treten an die Stelle
+(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmung des 6. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 nach Maßgabe des Abs. 3 anzuwenden. Dabei treten an die Stelle
 - 1. des Heerespersonalamtes die Bezirksverwaltungsbehörde, in deren Sprengel der Hauptwohnsitz des Zivildienstpflichtigen liegt,
-- 2. des in § 55 Abs. 3 HGG 2001 genannten Bundesministers für Landesverteidigung die Zivildienstserviceagentur und
+- 2. des in § 51 Abs. 1 Z 2 HGG 2001 genannten Bundesministers für Landesverteidigung der Landeshauptmann und des in § 55 Abs. 3 HGG 2001 genannten Bundesministers für Landesverteidigung die Zivildienstserviceagentur und
 - 3. der in § 44 Abs. 2 Z 1 und 2 HGG 2001 genannten militärischen Dienststelle und des Heerespersonalamtes die Bezirksverwaltungsbehörde.
 (3) Bei einer Übung oder einem Dienst gemäß Abs. 1 Z 2 sind auszuzahlen:
 - 1. die Pauschalentschädigung gemäß § 36 Abs. 1 HGG 2001 von der Zivildienstserviceagentur bei der Entlassung aus diesem Zivildienst und
@@ -569,9 +569,10 @@ leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung o
 § 36. Im Falle des Ablebens eines Zivildienstleistenden in Ausübung seines Dienstes trägt der Bund die notwendigen Bestattungskosten sowie die notwendigen Kosten einer Überführung des verstorbenen Zivildienstleistenden vom Ort seines Ablebens zu dem im Inland liegenden Ort der Bestattung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40068183","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 37","id":"NOR40076125","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
 
 § 37. (1) Jeder Zivildienstpflichtige ist berechtigt, vor, während oder nach der Leistung des Zivildienstes beim Zivildienstbeschwerderat in allen mit seiner Zivildienstpflicht zusammenhängenden Belangen Beschwerde zu führen (außerordentliche Beschwerde), wenn die vorangegangene Streitschlichtung bei der Schlichtungsstelle gemäß § 55 Abs. 4 erfolglos geblieben ist.
+(1a) Das Recht zur Einbringung einer Beschwerde gemäß Abs. 1 erlischt ein Jahr nach Kenntnis des Beschwerdegrundes durch den Beschwerdeführer, jedenfalls aber zwei Jahre nach Wegfall des Beschwerdegrundes.
 (2) Der Zivildienstbeschwerderat hat die Beschwerden zu prüfen und über ihre Erledigung Empfehlungen an den Bundesminister für Inneres zu beschließen. Er kann die Überprüfung von Beschwerden nötigenfalls an Ort und Stelle vornehmen und von den Organen der zuständigen Behörden und Rechtsträger alle einschlägigen Auskünfte einholen.
 
 ## § 37a
@@ -768,14 +769,14 @@ zu wählen.
 (2) Der Vorsitzende des Zivildienstbeschwerderates hat jährlich bis spätestens 15. März des darauffolgenden Jahres dem Bundesminister für Inneres einen Bericht über die Tätigkeit des Zivildienstbeschwerderates im abgelaufenen Kalenderjahr zu erstatten. In diesem sind allenfalls auch Anregungen für Änderungen des Zivildienstgesetzes oder der Geschäftsordnung des Zivildienstbeschwerderates zu geben.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40068480","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 55","id":"NOR40076126","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
 
-Abschnitt VIII
-Behördliche Überwachung
+**Abschnitt VIII**
+**Behördliche Überwachung**
 § 55. (1) Der Landeshauptmann und die Bezirksverwaltungsbehörden haben die Einhaltung der sich aus diesem Bundesgesetz für die Zivildienstpflichtigen ergebenden Pflichten zu überwachen. Der Bundesminister für Inneres hat für ein einheitliches Vorgehen der Überwachungsbehörden Sorge zu tragen.
 (2) Die behördliche Zuständigkeit zur Wahrnehmung des Schutzes des Lebens, der Gesundheit und der Sittlichkeit der Zivildienstleistenden richtet sich nach den gemäß § 38 Abs. 4 maßgeblichen Rechtsvorschriften.
 (3) Die Überwachung der Einhaltung der sonst dem Rechtsträger der Einrichtung aufgetragenen Pflichten obliegt den im Abs. 1 genannten Behörden.
-(4) Der Landeshauptmann hat eine Schlichtungsstelle zur einvernehmlichen Lösung von Beschwerdefällen einzurichten, an die sich Zivildienstleistende wenden können. § 37 bleibt davon unberührt.
+(4) Der Landeshauptmann hat eine Schlichtungsstelle zur einvernehmlichen Lösung von Beschwerdefällen einzurichten, an die sich Zivildienstpflichtige wenden können. § 37 bleibt davon unberührt.
 (5) Die Überwachungsbehörden haben festgestellte Verstöße unverzüglich der Zivildienstserviceagentur zu berichten.
 
 ## § 56
@@ -949,7 +950,7 @@ Behördliche Überwachung
 (2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40014324","since":"2001-01-01","amended_by":"BGBl. I Nr. 133/2000"} -->
+<!-- {"label":"§ 76b","id":"NOR40076127","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
 
 § 76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. § 23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
 (2) (Verfassungsbestimmung) § 2 Abs. 2 und 4 zweiter Satz sowie § 76a sind auch auf vor dem 1. Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
@@ -958,9 +959,11 @@ Behördliche Überwachung
 (5) Die mit Rechtsträgern gemäß § 41 Abs. 3 abgeschlossenen Verträge verlieren mit dem Ablauf des 31. Mai 2000 insoweit ihre Gültigkeit, als sie § 41 Abs. 2 nicht entsprechen.
 (6) Die mit Rechtsträgern gemäß § 41 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 133/2000, geschlossenen Verträge verlieren mit Ablauf des 31. Dezember 2000 ihre Gültigkeit.
 (7) Sofern der Dienst gemäß § 12b vor dem 1. Jänner 2001 angetreten wurde, ist der Bundesminister für Inneres ermächtigt, anerkannten Trägern die Kosten, die ihnen daraus entstanden sind, bis zum zuletzt mit Verordnung gemäß § 12b Abs. 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 133/2000 festgesetzten Betrag zu ersetzen.
+(8) Vermögensrechtliche Ansprüche auf Grund des § 28 Abs. 1 verjähren, wenn diese nicht bis sechs Monate nach dem Ende der Ableistung des ordentlichen Zivildienstes geltend gemacht werden.
+(9) Auf vermögensrechtliche Ansprüche auf Grund dieses Bundesgesetzes kann vom Anspruchsberechtigten jederzeit verzichtet werden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40068487","since":"2005-08-27","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 76c","id":"NOR40076128","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
 
 § 76c. (1) (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 12b Abs. 1 und § 75b in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -985,6 +988,7 @@ Behördliche Überwachung
 (21) Die §§ 2a samt Überschrift, 4 Abs. 4 Z 3 und Abs. 6, 5 Abs. 1 und 2 mit Ausnahme des Klammerzitats (§ 1 Abs. 2), 3 und 4, 5a Abs. 1 Z 1 und Abs. 2, 6 Abs. 1 dritter und vierter Satz sowie Abs. 3 Z 3 samt Schlusssatz und Abs. 4, 8, 8a Abs. 1 und 6, 10 Abs. 3, 11 Abs. 2, 12 Abs. 2, 13 Abs. 1, 3 und 4, 13a Abs. 2, 14 Abs. 1, 2 und 5, 15 Abs. 3, 16 Abs. 1, 17, 18, 19, 19a Abs. 5, 19b Abs. 1 und 2, 21 Abs. 1 und 4, 23 Abs. 3 und 4, 23c Abs. 1, 28a Abs. 2, 31 Abs. 4 und 8, 32 Abs. 1, 2 und 4 bis 6, 32a Abs. 1, 34 Abs. 1 bis 3, 34b Abs. 1 Z 2, Abs. 2 und Abs. 3, 37b, 37c, 37d mit Ausnahme des Abs. 5, 38 Abs. 5, 39 Abs. 1 Z 1, 2 und 3, 40, 51 Abs. 3, 56, 57a Abs. 1, 2 und 4, 75a und 76e in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005, Art. 3, treten mit 1. Oktober 2005 in Kraft. Die Klammerzitate (§ 1 Abs. 2) in § 5 Abs. 1 und 2, die §§ 4 Abs. 5 und 5a, 5a Abs. 1 Z 3 und Abs. 3, 6 Abs. 1 erster und zweiter Satz sowie der erste Halbsatz des Abs. 3, 7a samt Überschrift, 23a Abs. 2, 25a Abs. 2 Z 1, 28 Abs. 2 und 4, 31 Abs. 3, 37, 37d Abs. 5, 41 samt Überschrift, die Überschrift zu Abschnitt VII, 43, 44 Abs. 1 und 2, 45, 46, 47 Abs. 1 bis 4, 49 Abs. 1, 50, 51 Abs. 1, 53, 54 Abs. 1 und 2, 55 Abs. 4 und 5, 57a Abs. 3 und 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005, Art. 3, treten mit 1. Jänner 2006 in Kraft.
 (22) Abschnitt VIIa und § 69a treten mit Ablauf des 30. September 2005 außer Kraft. § 7 Abs. 2 erster Satz und Abs. 6 treten mit Ablauf des 31. Dezember 2005 außer Kraft.
 (23) (Verfassungsbestimmung) Die §§ 5 Abs. 5 und 75b in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005 treten mit 1. Oktober 2005 in Kraft. Der bisherige § 2 (§ 1 neu) und die §§ 12a Abs. 1 und 2 sowie 12b Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005 treten mit 1. Jänner 2006 in Kraft; gleichzeitig tritt § 1 außer Kraft. Die §§ 5 Abs. 5 und 75b in der Fassung vor BGBl. I Nr. 106/2005 (ZDG-Novelle 2005) gelten für vor diesem Zeitpunkt mit Bescheid erlassene Waffenverbote weiter.
+(24) § 28 Abs. 4 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2006 tritt mit 1. Februar 2006 in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
