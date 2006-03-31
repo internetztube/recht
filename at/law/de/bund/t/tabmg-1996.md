@@ -73,14 +73,14 @@ language_status: "official"
 (6) Das Bundesministerium für Finanzen hat dem Bundesgremium der Tabaktrafikanten und der Monopolverwaltung GmbH über jede erteilte Bewilligung, ausgenommen jene, die nicht zur Belieferung von Tabaktrafikanten mit Tabakerzeugnissen berechtigen, Name und die für Zustellungen maßgebliche Geschäftsanschrift des Bewilligungsinhabers sowie jede diesbezügliche Änderung und das Erlöschen der Bewilligung bekanntzugeben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40013809","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40076152","since":"2006-03-31","amended_by":"BGBl. I Nr. 47/2006"} -->
 
 **Pflichten des Großhändlers**
 § 8. (1) Der Großhändler hat Tabakerzeugnisse, die er im Monopolgebiet an Tabaktrafikanten abgeben will, nach Maßgabe der vorhandenen Bestände auf Bestellung allen Tabaktrafikanten zu den gleichen Bedingungen zu liefern. Für alle Bestellungen in üblichen Gebindegrößen besteht eine Lieferverpflichtung. Die Lieferungen haben spätestens innerhalb von drei Wochen ab Bestellungseingang zu erfolgen.
 (2) Die entgeltliche Abgabe von Tabakerzeugnissen durch Großhändler an Verbraucher ist verboten, ausgenommen in den Fällen, in denen eine tabaksteuerfreie Abgabe zulässig ist.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 186/1998)
 (4) Der Großhändler hat, ausgenommen im Falle der Selbstabholung, auf seine Kosten und auf seine Gefahr die Lieferung an Tabaktrafikanten an den Standort der Tabaktrafik auszuführen. Kosten für die Zustellung dürfen dann in Rechnung gestellt werden, wenn die Summe der Kleinverkaufspreise der jeweiligen Bestellung weniger als 400 Euro beträgt; die Zustellkosten dürfen die tatsächlichen Lieferkosten nicht überschreiten. Verlangt der zu beliefernde Tabaktrafikant eine bestimmte Art der Zustellung, so dürfen jedenfalls nur die für diese Art der Zustellung üblichen Lieferkosten in Rechnung gestellt werden. Werden Tabakerzeugnisse durch den Tabaktrafikanten abgeholt, so darf der Großhändler keine Vergütungen für ersparte Transportkosten gewähren.
-(5) Der Lieferpreis ohne Umsatzsteuer errechnet sich aus dem Kleinverkaufspreis (§ 9) vermindert um die jeweilige Handelsspanne (§ 38) und die auf den Kleinverkaufspreis entfallende Umsatzsteuer. Das Anbieten und Gewähren direkter und indirekter Vorteile, wie Rabatte, Skonti, Zugaben jeder Art und Zahlungsziele, ist verboten.
+(5) Der Lieferpreis ohne Umsatzsteuer errechnet sich aus dem Kleinverkaufspreis (§ 9) vermindert um die jeweilige Handelsspanne (§ 38) und die auf den Kleinverkaufspreis entfallende Umsatzsteuer. Das Anbieten und Gewähren direkter und indirekter Vorteile, wie Rabatte, Skonti, Zugaben jeder Art und Zahlungsziele, durch Großhändler oder Dritte ist im Zusammenhang mit der Lieferung von Tabakwaren oder mit der nach § 39 Abs. 1 zulässigen Werbung in der Tabaktrafik verboten.
 (6) Dem Tabaktrafikanten steht eine Handelsspanne gemäß § 38 zu.
 (7) Der Großhändler hat über jede Lieferung von Tabakerzeugnissen einen Beleg zu erteilen, aus dem folgende Angaben zu ersehen sein müssen:
 - 1. Name und Anschrift des Großhändlers;
@@ -92,10 +92,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (8) Der Kaufpreis ist spätestens binnen zwei Werktagen gerechnet ab Lieferung (Zustellung) zu entrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12057139","since":"1998-12-05","amended_by":"BGBl. I Nr. 186/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40076153","since":"2006-03-31","amended_by":"BGBl. I Nr. 47/2006"} -->
 
 **Kleinverkaufspreise**
-§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
+§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, unter Beachtung der Bestimmungen des § 2 Abs. 4 Tabakgesetz zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
 (2) Bei Preisänderungen gilt Abs. 1 sinngemäß. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch den Tabaktrafikanten zu den neuen Preisen verboten.
 
 ## § 10
@@ -425,19 +425,19 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (8) Ein Bestellungsvertrag zur vorläufigen Führung einer Tabaktrafik (§ 32 Abs. 3) kann von der Monopolverwaltung GmbH ohne Angabe von Gründen und ohne Anhörung des Landesgremiums der Tabaktrafikanten und vom Tabaktrafikanten jederzeit gekündigt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12057140","since":"1998-12-05","amended_by":"BGBl. I Nr. 186/1998"} -->
+<!-- {"label":"§ 36","id":"NOR40076154","since":"2006-03-31","amended_by":"BGBl. I Nr. 47/2006"} -->
 
 **Rechte und Pflichten des Tabaktrafikanten**
-§ 36. (1) Tabaktrafikanten haben ihre Tätigkeit so auszuüben, daß der durch § 24 gewährte Gebietsschutz und das Monopolinteresse an der Nahversorgung gewahrt bleiben. Sie haben stets das Standesansehen zu wahren.
+§ 36. (1) Tabaktrafikanten haben ihre Tätigkeit so auszuüben, dass der durch § 24 gewährte Gebietsschutz und das Monopolinteresse an der Nahversorgung gewahrt bleiben. Sie haben stets das Standesansehen zu wahren. Bei der Sortimentsgestaltung der Tabakwaren ist auf ein ausgewogenes und den jeweiligen Erfordernissen der Nahversorgung entsprechendes Angebot an verschiedenen Tabakwaren zu achten. Jede Einflussnahme Dritter, die auf eine Nichtanwendung der angeführten Grundsätze abzielt, ist verboten. Insbesondere ist dem Tabaktrafikanten die Annahme von Geld oder geldwerten Vorteilen in diesem Zusammenhang verboten.
 (2) Tabaktrafikanten haben unter Beachtung der Bestimmungen dieses Bundesgesetzes und des Bestellungsvertrages die Nachfrage nach Tabakerzeugnissen an ihrem Geschäftsstandort jeweils bestmöglich zu befriedigen. Der Vorrat an Tabakerzeugnissen hat stets zumindest der durchschnittlichen Verkaufsmenge dreier Geschäftstage zu entsprechen.
 (3) Die Berechtigung zum Handel mit Tabakerzeugnissen ist ein persönliches Recht des Tabaktrafikanten. Er hat die Tabaktrafik persönlich zu führen.
 (4) Ist eine juristische Person oder eine Personenvereinigung Tabaktrafikant, so trifft die Pflicht zur persönlichen Führung die mit der Geschäftsführung betraute natürliche Person. Diese ist der Monopolverwaltung GmbH als Verantwortlicher schriftlich anzuzeigen. Änderungen der Person des Verantwortlichen sind der Monopolverwaltung GmbH unverzüglich schriftlich anzuzeigen.
 (5) Dem Inhaber eines Tabakfachgeschäftes ist es verboten, eine andere selbständige Erwerbstätigkeit auszuüben oder ein Arbeitsverhältnis einzugehen. Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten befristete Ausnahmen von diesem Verbot zulassen.
 (6) Jede Art von Abtretung oder Verpachtung eines Tabakfachgeschäftes und die Einräumung von Gewinnbeteiligungen an einem Tabakfachgeschäft sind verboten.
 (7) Tabaktrafikanten dürfen den Handel mit Tabakerzeugnissen nur in dem im Bestellungsvertrag angegebenen Geschäftslokal (Standort) ausüben. Das Aufsuchen zwecks Entgegennahme von Bestellungen außerhalb des Standortes, die Zustellung und der Versand von Tabakerzeugnissen sind verboten. Die Monopolverwaltung GmbH kann einen Verkauf von Tabakerzeugnissen außerhalb des Standortes für kurze Zeit bei Bedarf genehmigen.
-(8) Tabaktrafikanten sind berechtigt, für den Verkauf von Tabakerzeugnissen auch Automaten zu verwenden, die im Geschäftslokal oder an dessen Außenfront angebracht sind. Das Bereitstellen und Betreiben von Automaten an anderen Standorten ist nur mit Bewilligung der Monopolverwaltung GmbH gestattet; § 24 gilt sinngemäß. Der Bestellungsvertrag ist auf den Standort des Automaten zu erweitern.
+(8) Tabaktrafikanten sind berechtigt, für den Verkauf von Tabakerzeugnissen auch Automaten zu verwenden, die im Geschäftslokal oder an dessen Außenfront angebracht sind. Das Bereitstellen und Betreiben von Automaten an anderen Standorten ist nur mit Bewilligung der Monopolverwaltung GmbH gestattet; § 24 gilt sinngemäß. Der Bestellungsvertrag ist auf den Standort des Automaten zu erweitern. Für das Bereitstellen und Betreiben von Automaten gilt § 36 Abs. 1 sinngemäß.
 (9) Tabaktrafikanten dürfen Tabakerzeugnisse nur von Großhändlern zu den Lieferpreisen gemäß § 8 Abs. 5 beziehen. Dies gilt nicht im Fall einer Geschäftsnachfolge für vom vorigen Geschäftsinhaber bezogene Tabakerzeugnisse. Der Handel mit anderen Tabakerzeugnissen ist verboten. Der wissentliche Verkauf von Tabakerzeugnissen an Wiederverkäufer, ausgenommen in den Fällen des § 40, ist verboten.
-(10) Tabaktrafikanten dürfen die Gewährung von direkten oder indirekten Vorteilen, wie Rabatte, Skonti, unzulässige Zahlungsziele und Zugaben jeder Art, wenn diese im Zusammenhang mit der Lieferung von Tabakerzeugnissen stehen, weder fordern noch dürfen sie diesbezügliche Angebote annehmen.
+(10) Tabaktrafikanten dürfen von Großhändlern oder von Dritten die Gewährung von direkten oder indirekten Vorteilen, wie Rabatte, Skonti, unzulässige Zahlungsziele und Zugaben jeder Art, wenn diese im Zusammenhang mit der Lieferung von Tabakerzeugnissen oder der nach § 39 Abs. 1 zulässigen Werbung für Tabakerzeugnisse stehen, weder fordern noch dürfen sie diesbezügliche Angebote annehmen.
 (11) Tabakerzeugnisse dürfen von den Tabaktrafikanten nur zu den veröffentlichten Kleinverkaufspreisen (§ 9) verkauft werden.
 (12) Inhaber von Tabakverkaufsstellen dürfen ihren Kunden keine direkten oder indirekten Vorteile, wie Rabatte, Skonti, Zahlungsziele und Zugaben jeder Art, die mit dem Verkauf von Tabakerzeugnissen im Zusammenhang stehen, anbieten oder gewähren.
 (13) Inhaber von Tabakfachgeschäften dürfen ausnahmslos keine direkten oder indirekten Vorteile gewähren.
