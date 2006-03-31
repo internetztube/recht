@@ -1447,7 +1447,7 @@ Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind
 eine ordnungsgemäße Risikoerfassung nicht mehr gewährleistet erscheinen lassen. Wird gemäß Abs. 6 Z 1 eine wesentliche Änderung angezeigt, ist das Verfahren gemäß Abs. 3 anzuwenden. Unter der Voraussetzung der ordnungsgemäßen Risikoerfassung kann bis zur Verfahrensentscheidung das vom Kreditinstitut gewählte Modell weiter angewendet werden. Im Falle der Anzeige gemäß Abs. 6 Z 2 kann die FMA eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40020614","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40076173","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
 **Großveranlagungen**
 § 27. (1) Kreditinstitute und Kreditinstitutsgruppen haben das besondere bankgeschäftliche Risiko einer Großveranlagung jederzeit angemessen zu begrenzen. Ergänzend haben Kreditinstitute, die § 22b Abs. 2 nicht anwenden, das potentielle Veranlagungsrisiko aus Übernahmegarantien für Wertpapiere besonders zu berücksichtigen.
@@ -1496,7 +1496,8 @@ Finanzgeschäfte insoweit hierfür Rückstellungen gebildet wurden;
 - 3. Gewicht 50 vH:
   - a) Großveranlagungen bei Regionalregierungen eines Mitgliedstaates, sofern sie nicht mit Null gewichtet werden können, und bei örtlichen Gebietskörperschaften eines Mitgliedstaates;
   - b) außerbilanzmäßige Geschäfte mit unterdurchschnittlichem Risiko gemäß Z 3 der Anlage 1 zu § 22 sowie außerbilanzmäßige Geschäfte gemäß Z 4 der Anlage 1 zu § 22, sofern sie nicht gemäß Z 1 lit. h mit Null zu gewichten sind;
-  - c) Großveranlagungen bei Kreditinstituten der Zone B.
+  - c) Großveranlagungen bei Kreditinstituten der Zone B;
+  - d. Großveranlagungen bei Zentralregierungen und Zentralbanken der Zone B, die auf die nationale Währung des betreffenden Staates lauten und auch in dieser Währung refinanziert sind.
 (4) Als Gruppe verbundener Kunden gelten:
 - 1. Natürliche und juristische Personen und sonstige Rechtssubjekte, von denen eine insofern die Kontrolle ausüben kann, indem einer der Tatbestände des § 244 Abs. 2 Z 1 bis 4 HGB vorliegt; ist das kreditgewährende Kreditinstitut die Konzernmutter, so gelten jedes Tochterunternehmen und jeder Tochterkonzern als eigene Gruppe verbundener Kunden, sofern zwischen den jeweiligen Tochterunternehmen und Tochterkonzernen keine rechtliche Beziehung besteht. Eine rechtliche Beziehung ist insbesondere dann gegeben, wenn
   - a) ein Tochterunternehmen zu mehr als 25 vH an einem Unternehmen beteiligt ist, das ein Unternehmen eines anderen Tochterkonzerns oder ein unmittelbares Tochterunternehmen des kreditgewährenden Kreditinstitutes ist, oder
@@ -2849,10 +2850,10 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (4) Der Betrieb des Einlagengeschäftes ist verboten, wenn der überwiegende Teil der Einleger einen Rechtsanspruch darauf hat, daß ihm aus diesen Einlagen Darlehen gewährt oder Gegenstände auf Kredit verschafft werden (Zwecksparunternehmen); das gilt nicht für Bausparkassen hinsichtlich des von ihnen betriebenen Bauspargeschäftes.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40014760","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 96","id":"NOR40076174","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
 **XXII. Verfahrens- und Strafbestimmungen**
-§ 96. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 10 000 S der Betrag von 20 000 Euro. Die Vollstreckung solcher Bescheide durch Geldstrafen als Zwangsstrafe ist auch gegen Körperschaften des öffentlichen Rechts zulässig.
+§ 96. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 10 000 S der Betrag von 30 000 Euro. Die Vollstreckung solcher Bescheide durch Geldstrafen als Zwangsstrafe ist auch gegen Körperschaften des öffentlichen Rechts zulässig.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40020696","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -2867,9 +2868,9 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40064521","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 98","id":"NOR40076175","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
-§ 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+§ 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. die schriftliche Anzeige nach § 10 Abs. 5 über Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 an die FMA unterläßt;
 - 2. die Anzeige der Tätigkeiten nach Z 1 bis 14 des Anhangs zur Richtlinie 89/646/EWG gemäß § 10 Abs. 6 an die FMA unterläßt;
@@ -2881,7 +2882,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 - 8. die in § 74 vorgesehenen Meldungen der FMA oder der Oesterreichischen Nationalbank nicht innerhalb der vorgesehenen Fristen oder nicht den gesetzlichen oder durch Verordnung festgelegten Formvorschriften entsprechend oder wiederholt unrichtig oder unvollständig vorlegt;
 - 9. seiner Großkreditmeldepflicht gemäß § 75 nicht nachkommt,
 - 10. unzulässige Werbung mit der Zugehörigkeit zu einem Einlagensicherungs- oder Anlegerentschädigungssystem betreibt (§ 93 Abs. 11),
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. den für eine Spareinlage geltenden Jahreszinssatz nicht gemäß § 32 Abs. 6 in der Sparurkunde an auffälliger Stelle ersichtlich macht;
 - 2. Änderungen des Jahreszinssatzes nicht unter Angabe des Tages, von dem an sie gelten, gemäß § 32 Abs. 6 bei der nächsten Vorlage der Sparurkunde in dieser vermerkt;
@@ -2896,11 +2897,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 11. die Bereitschaft zur Kreditgewährung im Sinne des § 35 Abs. 2 ohne Angabe des effektiven bzw. des fiktiven Jahreszinssatzes bewirbt;
 - 11a. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 12. die Sorgfaltspflichten des § 36 verletzt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
-(4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 35 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 3 000 Euro zu bestrafen.
+(4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40041851","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 99","id":"NOR40076176","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
 § 99. Wer
 - 1. es als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes unterläßt, der FMA die Angaben gemäß § 12 Abs. 3 oder die Anzeige gemäß § 12 Abs. 5 zu übermitteln;
@@ -2922,7 +2923,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 16. als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes oder als Prüfungsorgan nach § 230a ABGB die Bestimmungen über den Deckungsstock gemäß § 230a ABGB (§§ 66 bis 68) verletzt;
 - 17. entgegen unmittelbar anzuwendenden EU-Rechtsvorschriften Verfügungen über Konten durchführt oder sonst Finanzdienstleistungen erbringt, ohne dass die Handlung eine Verwaltungsübertretung nach dem Devisengesetz darstellt.
 - 18. entgegen § 31 Abs. 5 Sparurkunden, für die noch keine Identitätsfeststellung gemäß § 40 Abs. 1 erfolgt ist, rechtsgeschäftlich überträgt oder erwirbt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 
 ## § 99a
 <!-- {"label":"§ 99a","id":"NOR40020703","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -3223,7 +3224,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40070355","since":"2005-11-09","amended_by":"BGBl. I Nr. 124/2005"} -->
+<!-- {"label":"§ 107","id":"NOR40076177","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3278,7 +3279,8 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (46) § 2 Z 59 und 60, § 66, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2005 treten mit 1. Juni 2005 in Kraft.
 (47) § 22 Abs. 6c, § 22c Abs. 4, § 23 Abs. 1 Z 2, Abs. 7 Z 5, Abs. 8 Z 1 und Abs. 8a Z 1, § 30 Abs. 7, Abs. 8, Abs. 9 und Abs. 10, § 39 Abs. 2a, § 42 Abs. 2 Z 2 und Abs. 6, der Entfall von § 43 Abs. 3, § 44 Abs. 1, 4 und 5a, der Entfall von § 63 Abs. 1a und Abs. 1b, § 63 Abs. 1c, Abs. 2, Abs. 3, Abs. 4 Z 2 bis 4, Abs. 5, Abs. 6, Abs. 6a und Abs. 7, § 65 Abs. 1 und Abs. 3a, § 68 Abs. 1, § 70 Abs. 1, § 73 Abs. 1 Z 15, § 75 Abs. 3 und Abs. 5a, § 93a Abs. 4 und 5, § 98 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2005 treten mit 1. Juli 2005 in Kraft. § 102a Abs. 8 tritt mit 1. Juli 2005 außer Kraft.
 (48) § 61 Abs. 2, § 62 Z 4 und 6a und § 62a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. § 62 Z 2 und § 63 Abs. 8 treten mit 1. Jänner 2006 außer Kraft.
-(49) § 21 Abs. 1 Z 3 und § 23 Abs. 5 fünfter Satz in der Fassung des Handelsrechts-Änderungsgesetzes – HaRÄG, BGBl. I Nr. 120/2005 (Anm.: richtig: in der Fassung BGBl. I Nr. 124/2005), treten mit 1. Jänner 2007 in Kraft. § 21 Abs. 1 Z 4 und § 23 Abs. 3 Z 1 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
+(49) § 21 Abs. 1 Z 3 und § 23 Abs. 5 fünfter Satz in der Fassung des BGBl. I Nr. 124/2005, treten mit 1. Jänner 2007 in Kraft. § 21 Abs. 1 Z 4 und § 23 Abs. 3 Z 1 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
+(50) § 1 Abs. 6 in der Fassung des BGBl. I Nr. 48/2006 tritt mit 1. Jänner 2007 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
