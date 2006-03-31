@@ -194,10 +194,10 @@ BWG;
 § 14. Der Bundesminister für Finanzen hat bei jeder Bausparkasse einen Staatskommissär und einen Stellvertreter zu bestellen; im Übrigen ist § 76 BWG anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40020809","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40076180","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
 **Strafbestimmungen**
-§ 15. Wer zum Nachteil eines Bausparers oder mehrerer Bausparer zwecks Bevorzugung anderer Bausparer bei der Zuteilung von Bauspardarlehen vom Geschäftsplan oder von den Allgemeinen Bedingungen für das Bauspargeschäft abweicht, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen.
+§ 15. Wer zum Nachteil eines Bausparers oder mehrerer Bausparer zwecks Bevorzugung anderer Bausparer bei der Zuteilung von Bauspardarlehen vom Geschäftsplan oder von den Allgemeinen Bedingungen für das Bauspargeschäft abweicht, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12052584","since":"1994-01-01"} -->
