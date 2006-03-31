@@ -258,11 +258,70 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 - 1. bei Dauerrechtsverhältnissen das Rechtsverhältnis geendet hat;
 - 2. in den übrigen Fällen die FMA letztmalig in der betreffenden Angelegenheit tätig gewesen ist.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40076164","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+
+**Säumnisgebühr**
+§ 22a. Kommt ein der Aufsicht der FMA gemäß § 1 unterliegendes Unternehmen oder eine sonstige Person oder Einrichtung
+- 1. den Pflichten oder Anordnungen gemäß
+  - a) § 44 BWG,
+  - b) § 23 Abs. 2 und 4 WAG,
+  - c) § 23a Abs. 2 und 4 WAG,
+  - d) § 21 Abs. 8 PKG,
+  - e) § 30a Abs. 1 PKG,
+  - f) § 36 Abs. 2 und 3 PKG,
+  - g) § 24a Abs. 3 zweiter Satz VAG,
+  - h) § 79b Abs. 1 dritter Satz und Abs. 1a erster und zweiter Satz VAG,
+  - i) § 83 Abs. 1 bis 4 VAG,
+- 2. den Vorlagepflichten auf Grund einer Anordnung gemäß
+  - a) § 70 Abs. 1 Z 1 und 2 BWG,
+  - b) § 24 Abs. 2 WAG,
+  - c) § 33 Abs. 3 Z 1 und 2 PKG,
+  - d) § 74 VAG,
+  - e) § 79b Abs. 1 letzter Satz, Abs. 1a letzter Satz und Abs. 2
+VAG,
+  - f) § 85a Abs. 1 VAG,
+  - g) § 86 Abs. 4 Z 1 VAG oder
+- 3. einer mit einer Fristsetzung verbundenen Anordnung gemäß
+  - a) § 33b PKG,
+  - b) § 104 VAG,
+  - c) § 104a VAG
+nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
+
+## § 22b
+<!-- {"label":"§ 22b","id":"NOR40076165","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+
+**Unerlaubter Geschäftsbetrieb**
+§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 BWG, § 26 Abs. 1 WAG, § 48 Abs. 1 Z 1 BörseG, § 47 PKG und § 110 VAG genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
+(2) Nach anderen Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
+
+## § 22c
+<!-- {"label":"§ 22c","id":"NOR40076166","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+
+§ 22c. Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gegen § 98 Abs. 1 BWG, § 26 Abs. 1 WAG, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
+- 1. Im Falle einer Amtshandlung in einem laufenden Verfahren hat die FMA die Nennung der Namen der betroffenen Beteiligten zu unterlassen, es sei denn, diese sind bereits öffentlich bekannt oder es besteht ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis dieser Namen.
+- 2. Im Falle der Verhängung einer Sanktion kann die FMA die Namen der Personen oder Unternehmen, gegen die die Sanktion verhängt wurde, die Namen der Unternehmen, für die Personen verantwortlich sind, gegen die eine Sanktion verhängt wurde, sowie die verhängte Sanktion beauskunften oder veröffentlichen. Als Sanktionen im Sinne dieser Bestimmung gelten alle von der FMA nach Abschluss eines Verfahrens mit Bescheid gesetzten Rechtsakte.
+- 3. Die FMA hat von der Erteilung einer Auskunft über Amtshandlungen oder einer diesbezüglichen Veröffentlichung abzusehen, wenn
+  - a) die Erteilung der Auskunft oder die Veröffentlichung die Stabilität der Finanzmärkte ernsthaft gefährden würde, oder
+  - b) die Erteilung der Auskunft oder die Veröffentlichung zu einem unverhältnismäßigen Schaden bei einem von der Auskunft oder der Veröffentlichung betroffenen Beteiligten führen würde, oder
+  - c) durch die Erteilung der Auskunft die Durchführung eines Verfahrens oder Maßnahmen, die im öffentlichen Interesse liegen, vereitelt, erschwert, verzögert oder gefährdet werden könnten.
+
+## § 22d
+<!-- {"label":"§ 22d","id":"NOR40076167","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+
+§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 BWG, § 26 Abs. 1 WAG, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
+(2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 zweiter Satz nicht mehr vor und ist zu erwarten, dass in Hinkunft jene konzessionsrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 1 zweiter Satz bestimmend waren, von dem Unternehmen eingehalten werden, das die Tätigkeit ausüben will, so hat die FMA auf Antrag dieses Unternehmens die mit Bescheid gemäß Abs. 1 zweiter Satz getroffenen Maßnahmen ehestens zu widerrufen.
+
+## § 22e
+<!-- {"label":"§ 22e","id":"NOR40076168","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+
+§ 22e. Die FMA handelt in Vollziehung der §§ 22b bis 22d im öffentlichen Interesse.
+
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40020509","since":"2002-04-01"} -->
+<!-- {"label":"§ 23","id":"NOR40076169","since":"2006-03-31"} -->
 
 **Anrufung des Verwaltungsgerichtshofes**
-§ 23. Die FMA kann gegen Entscheidungen des unabhängigen Verwaltungssenates über Berufungen gegen ihre Verwaltungsstrafbescheide Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die FMA.
+§ 23. Die FMA kann gegen Entscheidungen des unabhängigen Verwaltungssenates, die eine Amtshandlung der FMA zum Gegenstand haben, Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die FMA.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40020510","since":"2001-08-08"} -->
@@ -271,9 +330,9 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 § 24. Die FMA ist von den Stempel- und Rechtsgebühren, den Bundesverwaltungsabgaben und den Gerichts- und Justizverwaltungsgebühren befreit. Für Zwecke der Umsatzsteuer und der Kapitalertragsteuer gilt die FMA als Kreditinstitut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40020511","since":"2001-08-08"} -->
+<!-- {"label":"§ 25","id":"NOR40076170","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
-Übergangsbestimmungen
+**Übergangs- und Schlussbestimmungen**
 § 25.
 - 1. (zu § 1)
 Die FMA gilt mit der Wirksamkeit der Bestellung des ersten Vorstandes und Aufsichtsrates als errichtet. Die behördliche Zuständigkeit der FMA beginnt mit 1. April 2002. Der Bundesminister für Finanzen hat der FMA alle Akten über die Vollziehung der in § 2 genannten Bundesgesetze, soweit die Zuständigkeit vom Bundesminister für Finanzen auf die FMA übergegangen ist, zu übergeben; soweit und solange eine Übergabe noch nicht erfolgt ist, hat der Bundesminister für Finanzen ab dem 1. April 2002 den Zugang der FMA zu diesen Akten sicherzustellen. Vom Bundesminister für Finanzen im Bereich der Vollziehung der im § 2 genannten Bundesgesetze abgeschlossene und zum 31. März 2002 aufrechte Miet- und Werkverträge gehen vom Bundesminister für Finanzen auf die FMA über.
@@ -284,13 +343,11 @@ Der erste Vorstand hat ehestmöglich, spätestens bis zum 28. Februar 2002, eine
 - 4. (zu § 8)
 Der Bundesminister für Finanzen hat bis spätestens vier Wochen nach der Kundmachung dieses Bundesgesetzes die Mitglieder des ersten Aufsichtsrates zu bestellen; die Oesterreichische Nationalbank hat bis spätestens zwei Wochen nach der Kundmachung dieses Bundesgesetzes die Namhaftmachungen gemäß § 8 Abs. 1 vorzunehmen.
 - 5. (zu §§ 10, 14 und 15)
-Dem zum 31. März 2002 im Bundesministerium für Finanzen eingerichteten Dienststellenausschuss obliegt bis zur Wahl eines Betriebsrates, längstens jedoch bis zum 31. Dezember 2002, die Funktion des Betriebsrates. Die der FMA zur dauernden Dienstverrichtung zugewiesenen Beamten (§ 15 Abs. 1 Z 1)
-gehören darüber hinaus weiterhin dem Wirkungsbereich des Zentralausschusses beim Bundesministerium für Finanzen an.
+Dem zum 31. März 2002 im Bundesministerium für Finanzen eingerichteten Dienststellenausschuss obliegt bis zur Wahl eines Betriebsrates, längstens jedoch bis zum 31. Dezember 2002, die Funktion des Betriebsrates. Die der FMA zur dauernden Dienstverrichtung zugewiesenen Beamten (§ 15 Abs. 1 Z 1) gehören darüber hinaus weiterhin dem Wirkungsbereich des Zentralausschusses beim Bundesministerium für Finanzen an.
 - 6. (zu § 12)
 Der erste Aufsichtsrat hat sich unverzüglich eine Geschäftsordnung zu geben sowie für den Abschluss der Dienstverträge mit den ersten Vorstandsmitgliedern zu sorgen.
 - 7. (zu § 17)
-Der Finanzplan für das FMA-Geschäftsjahr 2002 ist unverzüglich,
-spätestens jedoch bis zum 28. Februar 2002, zu erstellen.
+Der Finanzplan für das FMA-Geschäftsjahr 2002 ist unverzüglich, spätestens jedoch bis zum 28. Februar 2002, zu erstellen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40041922","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
@@ -321,6 +378,11 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (8) Bis zur Erlassung einer Gebührenverordnung der FMA gemäß § 19 Abs. 10 sind für die Bewilligung von Tatbeständen gemäß den Tarifposten 44, 45 und 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983, BGBl. Nr. 24/1983, in der Fassung des BGBl. II Nr. 146/2000 an Stelle der Bundesverwaltungsabgaben Bewilligungsgebühren in Höhe der in den Tarifposten 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983 genannten Beträge an die FMA zu entrichten.
 (9) Bei der Berechnung der Vorauszahlungsbeträge für das Geschäftsjahr 2004 sind die Kosten der FMA im Rumpfgeschäftsjahr 2002 (1. April bis 31. Dezember 2002) um ein Drittel zu erhöhen.
 (10) Die FMA ist verpflichtet, den sich auf der Grundlage eines jeden Jahresabschlusses aus der Abschreibung des von der Bundes-Wertpapieraufsicht übernommenen abnutzbaren Anlagevermögens errechnenden Betrag bis zum 31. Juli des darauf folgenden Jahres auf das vom Bundesministerium für Finanzen bekannt zu gebende Konto dem Bund zu überweisen.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40076171","since":"2006-03-31"} -->
+
+§ 26a. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 726 Euro der Betrag von 30 000 Euro.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40020513","since":"2001-08-08"} -->
