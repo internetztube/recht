@@ -372,10 +372,10 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 (3) Die Strafbarkeit nach Abs. 1 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben, sofern sich die Schadensgutmachung auf die gesamte für den Erwerb erforderliche Leistung einschließlich der damit verbundenen Nebenkosten bezieht.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40043713","since":"2003-09-01"} -->
+<!-- {"label":"§ 38","id":"NOR40076249","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
-§ 38. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der Finanzmarktaufsichtsbehörde mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen, wer entgegen der Bestimmung des § 36 wirbt.
-(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der Finanzmarktaufsichtsbehörde mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen, wer, ohne hiezu berechtigt zu sein, die Bezeichnungen “Immobilien-Kapitalanlagefonds”, “Kapitalanlagefonds für Immobilien”, “Immobilienfonds”, “Immobilieninvestmentfonds”, “Immobilieninvestmentanteilschein” oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen oder die Bezeichnung “mündelsicher” oder gleichbedeutende Bezeichnungen oder Abkürzungen entgegen § 20 führt.
+§ 38. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der Finanzmarktaufsichtsbehörde mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen, wer entgegen der Bestimmung des § 36 wirbt.
+(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der Finanzmarktaufsichtsbehörde mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen, wer, ohne hiezu berechtigt zu sein, die Bezeichnungen “Immobilien-Kapitalanlagefonds”, “Kapitalanlagefonds für Immobilien”, “Immobilienfonds”, “Immobilieninvestmentfonds”, “Immobilieninvestmentanteilschein” oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen oder die Bezeichnung “mündelsicher” oder gleichbedeutende Bezeichnungen oder Abkürzungen entgegen § 20 führt.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40043714","since":"2003-09-01"} -->
