@@ -155,20 +155,20 @@ Berufsberechtigung
 - 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40066122","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40076144","since":"2006-03-31","amended_by":"BGBl. I Nr. 43/2006"} -->
 
 Qualifikationsnachweis - Inland
 § 11. (1) Als Qualifikationsnachweis gilt ein Diplom über eine Ausbildung an
 - 1. einer Hebammenakademie nach den Bestimmungen dieses Bundesgesetzes oder
 - 2. einer Bundeshebammenlehranstalt nach dem Hebammengesetz 1963, BGBl. Nr. 3/1964, oder
 - 3. einer Bundeshebammenlehranstalt nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925.
-(2) Einem Diplom im Sinne des Abs. 1 Z 1 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bakkalaureatsstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, für die Ausbildung zur Hebamme gleichgehalten, sofern dieser
+(2) Einem Diplom im Sinne des Abs. 1 Z 1 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, für die Ausbildung zur Hebamme gleichgehalten, sofern dieser
 - 1. unter der Leitung einer Hebamme steht und
 - 2. der Verordnung gemäß Abs. 3 entspricht.
-(3) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 2 unter Zugrundelegung der europarechtlichen Regelungen nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bakkalaureatsstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildung durch Verordnung festzulegen.
+(3) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 2 unter Zugrundelegung der europarechtlichen Regelungen nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildung durch Verordnung festzulegen.
 (4) Der Fachhochschulrat hat
-- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bakkalaureatsstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bakkalaureatsstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
-- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bakkalaureatsstudienganges für die Ausbildung zur Hebamme der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu übermitteln und
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
+- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung zur Hebamme der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu übermitteln und
 - 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu erstatten.
 
 ## § 12
