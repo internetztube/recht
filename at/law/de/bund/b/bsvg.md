@@ -2615,10 +2615,10 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Hat der Versehrte die Hilfsmittel selbst beschafft oder instand setzen lassen, so gebührt ihm, wenn die Beschaffung oder Instandsetzung erforderlich und zweckmäßig war, der Ersatz in dem Betrag, den der Versicherungsträger hätte aufwenden müssen.
 
 ## § 149d
-<!-- {"label":"§ 149d","id":"NOR40006230","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 149d","id":"NOR40063461","since":"2006-04-01","amended_by":"BGBl. I Nr. 18/2005"} -->
 
 **Anspruch auf Betriebsrente und Anfall der Betriebsrente**
-§ 149d. (1) Anspruch auf Betriebsrente besteht, wenn die Erwerbsfähigkeit des Versehrten durch die Folgen eines Arbeitsunfalles oder einer Berufskrankheit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus um mindestens 20% vermindert ist und für den Versehrten zum Zeitpunkt des Eintritts des Versicherungsfalles noch kein Pensionsbezug aus einer eigenen Pension gegeben ist. Die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20%.
+§ 149d. (1) Anspruch auf Betriebsrente besteht, wenn die Erwerbsfähigkeit des Versehrten durch die Folgen eines Arbeitsunfalles oder einer Berufskrankheit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus um mindestens 20% vermindert ist. Die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20%.
 (2) Wegen einer Berufskrankheit im Sinne des § 148e Abs. 2 besteht nur dann Anspruch auf Betriebsrente, wenn die dadurch bewirkte Minderung der Erwerbsfähigkeit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus mindestens 50% beträgt; die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 50%.
 (3) Die Betriebsrente fällt ein Jahr nach dem Eintritt des Versicherungsfalles an.
 
