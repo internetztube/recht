@@ -1,0 +1,890 @@
+---
+title: "Qualitätszielverordnung Chemie Oberflächengewässer"
+short: "QZV Chemie OG"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 96/2006"
+source_id: "20004638"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Qualitätszielverordnung Chemie Oberflächengewässer
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40076254","since":"2006-04-01"} -->
+
+Ziel
+§ 1. Ziel dieser Verordnung ist die Festlegung eines Zielzustandes für Oberflächengewässer. Dies erfolgt durch Umweltqualitätsnormen zur Beschreibung des guten chemischen Zustandes und der chemischen Komponenten des guten ökologischen Zustandes für synthetische und nicht-synthetische Schadstoffe in Oberflächenwasserkörpern, sowie durch Beschreibung der maßgeblichen Zustände für die Anwendung des Verschlechterungsverbots.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40076255","since":"2006-04-01"} -->
+
+**Geltungsbereich**
+§ 2. Diese Verordnung gilt für alle Oberflächenwasserkörper (§ 30a Abs. 3 Z 2 WRG 1959) einschließlich erheblich veränderter und künstlicher Oberflächenwasserkörper (§ 30b Abs. 3 Z 1 und 2 WRG 1959).
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40076256","since":"2006-04-01"} -->
+
+Begriffsbestimmungen
+§ 3. Im Sinne dieser Verordnung gelten als:
+- 1. Parameter: Ein durch ein Messverfahren erfasster Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959 oder eine durch ein Messverfahren erfasste Summe von Schadstoffen gemäß § 30a Abs. 3 Z 6 WRG 1959, für den bzw. die in den Anlagen A und B eine Umweltqualitätsnorm festgelegt wird;
+- 2. Synthetischer Schadstoff: Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959, der ausschließlich oder überwiegend aufgrund von anthropogenen Tätigkeiten in Oberflächengewässer gelangen kann. Hierzu zählen auch jene Schadstoffe, die sich durch chemische Umwandlungen in Gewässern aus synthetischen Schadstoffen bilden können;
+- 3. Nicht-synthetischer Schadstoff: Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959, der nicht nur aufgrund anthropogener Tätigkeiten sondern in erheblichem Umfang auch durch natürliche Einträge aufgrund der geologisch-lithologischen Beschaffenheit des Bodens in Oberflächengewässer gelangen kann;
+- 4. Gemeinschaftsrechtlich geregelte Schadstoffe: Schadstoffe, für die auf gemeinschaftsrechtlicher Ebene Umweltziele festgelegt werden oder wurden;
+- 5. Sonstige relevante Schadstoffe: Spezifische synthetische und nicht-synthetische Schadstoffe, die in die österreichischen Oberflächengewässer
+  - a) in signifikanten Mengen eingetragen oder
+  - b) in signifikanten Konzentrationen vorgefunden werden;
+- 6. Umweltqualitätsnorm: Zahlenmäßig festgelegte Konzentration eines Parameters, der den in Oberflächenwasserkörpern zu erreichenden guten chemischen Zustand bzw. eine chemische Komponente des zu erreichenden guten ökologischen Zustandes beschreibt. Für nicht-synthetische Schadstoffe errechnet sich die Umweltqualitätsnorm als Summe aus der in den Anlagen A und B festgelegten zulässigen Zusatzkonzentration und der in Anlage C angegebenen geogenen Hintergrundkonzentration;
+- 7. Analytische Bestimmungsgrenze: Die nach den Bestimmungen der Anlage D festzulegende niedrigste Konzentration eines Parameters in Oberflächengewässern, bei der eine Quantifizierung der Konzentration mit der vorgegebenen statistischen Sicherheit noch möglich ist;
+- 8. Analytische Nachweisgrenze: Die nach den Bestimmungen der Anlage D festzulegende niedrigste Konzentration eines Parameters in Oberflächengewässern, bei der ein qualitativer Nachweis des Schadstoffes mit der vorgegebenen statistischen Sicherheit noch möglich ist;
+- 9. Messreihe: Alle innerhalb eines bestimmten Beobachtungszeitraumes aufeinander folgenden Messwerte für einen Parameter an einer definierten Messstelle;
+- 10. Basisnormmethode: Normvorschrift, die das Trennverfahren und die Detektionsmethode zur analytischen Bestimmung der Konzentration eines Parameters in Wasser beschreibt;
+- 11. Einmischungsbereich: Der örtliche Bereich nach einer Abwassereinleitung in einen Oberflächenwasserkörper, in dem sich das Abwasser in das aufnehmende Gewässer schon eingemischt hat (Abwasserfahne);
+- 12. Gewässerbreite: Die benetzte Breite eines Gewässers beim niedrigsten Jahresmittelwasser (NJMQ) des Abflusses.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40076257","since":"2006-04-01"} -->
+
+**Festlegung des Zielzustandes von Oberflächengewässern durch**
+**Umweltqualitätsnormen**
+§4. (1) Der gute chemische Zustand eines Oberflächengewässers wird für gemeinschaftsrechtlich geregelte Schadstoffe durch Umweltqualitätsnormen für die in Anlage A genannten Parameter festgelegt.
+(2) Die chemischen Komponenten des guten ökologischen Zustandes eines Oberflächengewässers werden für sonstige relevante Schadstoffe durch die Umweltqualitätsnormen für die in Anlage B genannten Parameter festgelegt.
+(3) Für die Parameter der Anlage A, Tabelle A.2, und Anlage B, Tabelle B.2, errechnet sich die Umweltqualitätsnorm als Summe aus der in den Tabellen A.2 und B.2 festgelegten zulässigen Zusatzkonzentration und der in Anlage C angegebenen bzw. gemäß Abs.4 ermittelten Hintergrundkonzentration.
+(4) In den Anlagen A und B werden Umweltqualitätsnormen als Grenzwerte festgelegt. Die in Anlage C festgelegten Hintergrundkonzentrationen sind Richtwerte, die anzuwenden sind, soweit nicht insbesondere im Rahmen eines behördlichen Verfahrens oder aufgrund eines staatlich durchgeführten Monitorings davon abweichende Hintergrundkonzentrationen ermittelt wurden. Solche abweichende Hintergrundkonzentrationen sind vom Landeshauptmann als wasserwirtschaftlichem Planungsorgan jenes Bundeslandes, auf dessen Gebiet sich dieses Oberflächengewässer befindet, zur öffentlichen Einsicht aufzulegen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40076258","since":"2006-04-01"} -->
+
+**Kriterien für die Beurteilung der Einhaltung von Umweltqualitätsnormen in Oberflächenwasserkörpern**
+§5. (1) Ein Oberflächenwasserkörper befindet sich in einem nicht guten chemischen Zustand, wenn die mittlere Konzentration eines Parameters gemäß Abs.3 die in Anlage A festgelegte Umweltqualitätsnorm überschreitet.
+(2) Ein Oberflächenwasserkörper befindet sich in einem nicht guten ökologischen Zustand, wenn die mittlere Konzentration eines Parameters gemäß Abs.3 die in Anlage B festgelegte Umweltqualitätsnorm überschreitet.
+(3) Die mittlere Konzentration eines Parameters in einem Oberflächenwasserkörper ist als arithmetischer Mittelwert über alle in einem Beobachtungszeitraum gemessenen Konzentrationen zu berechnen. Es sind die in §6 festgelegten Anforderungen hinsichtlich der Dauer des Beobachtungszeitraumes, der Messhäufigkeit, der Probenahme und der analytisch-chemischen Messanforderungen einzuhalten.
+(4) Bei der Berechnung der mittleren Konzentration sind folgende Fälle zu unterscheiden.
+- 1. Liegt die in den Anlagen A und B genannte Umweltqualitätsnorm über der analytischen Bestimmungsgrenze, dann gilt für die Berechnung des Mittelwertes nach Abs.3:
+  - a) Messwerte, die unter der analytischen Nachweisgrenze liegen, sind auf den Wert Null zu setzen und
+  - b) Messwerte, die größer oder gleich der analytischen Nachweisgrenze und kleiner oder gleich der analytischen Bestimmungsgrenze sind, sind auf den arithmetischen Mittelwert zwischen analytischer Nachweisgrenze und analytischer Bestimmungsgrenze zu setzen.
+- 2. Ist die in den Anlagen A und B genannte Umweltqualitätsnorm kleiner oder gleich der analytischen Bestimmungsgrenze und größer als die analytische Nachweisgrenze, dann gilt die Umweltqualitätsnorm als eingehalten, wenn die nach Abs.3 berechnete mittlere Konzentration unter der analytischen Bestimmungsgrenze liegt. Für die Berechnung des Mittelwerts nach Abs.3 gelten die in Z1 genannten Regeln.
+- 3. Ist die in den Anlagen A und B genannte Umweltqualitätsnorm kleiner oder gleich der analytischen Nachweisgrenze, dann gilt:
+  - a) Liegt mindestens ein Messwert über der analytischen Bestimmungsgrenze, dann gilt die Umweltqualitätsnorm als eingehalten, wenn die nach Abs.3 berechnete mittlere Konzentration unter der analytischen Nachweisgrenze liegt. Für die Berechnung des Mittelwerts nach Abs.3 gelten die in Z1 genannten Regeln.
+  - b) Liegen alle Messwerte unter der analytischen Bestimmungsgrenze, dann gilt die Umweltqualitätsnorm als eingehalten, wenn weniger als die Hälfte der Messwerte über der analytischen Nachweisgrenze liegt.
+(5) Bei den Parametern der Anlage B, Tabelle B.1, Nummer 1 und 22 und Tabelle B.2, Nummer 3 und 6 ist die Umweltqualitätsnorm dann überschritten, wenn der arithmetische Mittelwert über alle in einem Beobachtungszeitraum ermittelten Konzentrationsquotienten größer ist als eins, wobei sich die Konzentrationsquotienten aus dem Verhältnis der gemessenen Konzentration des Parameters und dem maßgeblichen Wert der Umweltqualitätsnorm bei der gleichzeitig gemessenen Konzentration des in Anlage B angegebenen physikalisch-chemischen Hilfsparameters (Chlorid, pH-Wert, Temperatur bzw. Wasserhärte) ergeben. Bei der Berechnung der Konzentrationsquotienten gilt für die einzusetzenden gemessenen Konzentrationen Folgendes:
+- 1. Messwerte, die unter der analytischen Nachweisgrenze liegen, sind auf den Wert Null zu setzen und
+- 2. Messwerte, die größer oder gleich der analytischen Nachweisgrenze und kleiner oder gleich der analytischen Bestimmungsgrenze sind, sind auf den arithmetischen Mittelwert zwischen analytischer Nachweisgrenze und analytischer Bestimmungsgrenze zu setzen.
+(6) Bei der Bewilligung von Abwassereinleitungen der in den Anlagen A und B genannten Schadstoffe in einen Oberflächenwasserkörper sind die zulässigen Schadstofffrachten so festzulegen, dass die Umweltqualitätsnormen innerhalb des Einmischungsbereiches nach einer bestimmten Entfernung unterhalb der Abwassereinleitung eingehalten werden. Diese Entfernung hat in der Regel das Zehnfache der Gewässerbreite an der Stelle der Abwassereinleitung, mindestens jedoch einen Kilometer zu betragen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40076259","since":"2006-04-01"} -->
+
+**Anforderungen an Messungen für die Bestimmung der Umweltqualitätsnorm**
+§6. (1) Eine Messreihe aus Einzelmessungen, die gemäß §59f WRG1959 zur Beurteilung des Zustandes eines Oberflächenwasserkörpers hinsichtlich der in Anlage A und B geregelten Schadstoffe an einer Messstelle durchgeführt wird, umfasst nach Maßgabe der folgenden Bestimmungen mindestens zwölf Einzelmessungen, die über den Zeitraum eines Jahres, in der Regel monatlich, durchzuführen sind. Die Zahl der Einzelmessungen kann auf bis zu vier Messungen reduziert werden, wenn aufgrund der in den vorangegangenen Jahren ermittelten Messergebnisse gezeigt werden kann, dass der statistische Vertrauensbereich des Mittelwertes kleiner ist als die zu erwartende Abweichung zwischen Mittelwert und Umweltqualitätsnorm.
+(2) Ergibt sich bereits aus den ersten Messwerten einer Messreihe, dass der Jahresmittelwert die Umweltqualitätsnorm überschreitet, dann können die weiteren Messungen ausgesetzt werden.
+(3) Ergibt sich aufgrund nicht vorhersehbarer äußerer Umstände oder aufgrund aufgetretener systematischer Messfehler, dass bis zu zwei Messwerte einer Messreihe für die Bewertung des Oberflächenwasserkörpers nicht herangezogen werden können, dann kann die Bewertung auch aufgrund der übrigen Messwerte erfolgen, falls diese Messwerte die erwartbaren Belastungen des Oberflächenwasserkörpers durch den betreffenden Schadstoff erfassen. Ist dies nicht der Fall, dann sind die vorliegenden Messwerte zu verwerfen und ist die Überwachung zu wiederholen.
+(4) Die Probenahme im Rahmen einer Messreihe gemäß Abs.1 ist anhand von Stichproben vorzunehmen, wobei für die Entnahme der Proben und die Probenvorbereitung die Vorgaben der Anlage D, Abschn. I einzuhalten sind.
+(5) Die Analyse der chemischen Schadstoffe und der physikalisch-chemischen Hilfsparameter ist nach den Vorgaben der Anlage D, Abschn. II vorzunehmen. Die in Anlage D, Abschn. II angegebenen Basisnormmethoden sind so anzuwenden, dass jedenfalls die in Anlage D, Abschn. II angegebenen analytischen Mindestbestimmungsgrenzen eingehalten werden. Alternativ können auch andere analytische Methoden herangezogen werden, wenn unter Verwendung der statistischen Testverfahren nach der Normvorschrift DIN 38402 T 71, November 2002, gezeigt werden kann, dass die in Anlage D, Abschn. II angegebenen analytischen Mindestbestimmungsgrenzen erreicht werden.
+(6) Institute, die Messungen an Oberflächenwasserkörpern gemäß Abs.1 durchführen, müssen befugte Fachpersonen oder Fachanstalten sein, die laufend ein Qualitätssicherungssystem betreiben und die Anforderungen des §6 einhalten. Das Qualitätssicherungssystem hat jedenfalls die in Anlage D, Abschn. III angeführten Elemente zu enthalten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40076260","since":"2006-04-01"} -->
+
+**Festlegung der im Hinblick auf das Verschlechterungsverbot**
+**maßgeblichen Zustände**
+§7. (1) Bei der Bewilligung von Abwassereinleitungen ist das Verschlechterungsverbot gemäß §30 Abs.1 Z3 und §30a Abs.1 WRG1959 anzuwenden. Dabei ist der im Hinblick auf das Verschlechterungsverbot maßgebliche sehr gute Zustand durch die in Abs.2 genannten charakteristischen Eigenschaften festgelegt.
+(2) Für den sehr guten chemischen Zustand und für die chemischen Komponenten des sehr guten ökologischen Zustands im Oberflächengewässer gilt gemäß Anhang B WRG1959, dass die Konzentration von synthetischen Schadstoffen nahe Null oder zumindest unter der analytischen Nachweisgrenze der allgemein gebräuchlichen, fortschrittlichen Analysetechniken liegt und die Konzentration von nicht-synthetischen Schadstoffen in dem Bereich bleibt, der normalerweise bei Abwesenheit störender Einflüsse festzustellen ist. Diese Vorgaben gelten in einem Oberflächenwasserkörper jedenfalls als eingehalten, wenn alle nachfolgenden Kriterien erfüllt sind:
+- 1. Der Oberflächenwasserkörper ist im Rahmen der Ist-Bestandsanalyse gemäß §55k WRG1959 nicht mit einem Risiko bezüglich der in dieser Verordnung geregelten Schadstoffe sowie der biologischen oder der allgemeinen physikalisch-chemischen Komponenten des ökologischen Zustands identifiziert worden.
+- 2. Im Einzugsgebiet des Oberflächenwasserkörpers befinden sich keine maßgeblichen industriellen oder gewerblichen Direkteinleitungen.
+- 3. Die gesamte im Einzugsgebiet des Oberflächenwasserkörpers in das Einzugsgebiet des Oberflächenwasserkörpers eingeleitete Abwassermenge aus häuslichem und kommunalem Abwasser, beträgt weniger als 2% des mittleren jährlichen Durchflusses des Oberflächenwasserkörpers.
+- 4. Der Anteil der Ackerflächen einschließlich der Sonderkulturen und Hackfrüchte beträgt weniger als 10% des Einzugsgebiets des Oberflächenwasserkörpers.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40076261","since":"2006-04-01"} -->
+
+**In-Kraft-Treten**
+§8. Diese Verordnung tritt mit 1.April 2006 in Kraft.
+(1) Die in den Anlagen A und B festgelegten Grenzwerte treten für folgende Parameter mit 1.April 2006 in Kraft:
+- 1. Parameter der Anlage A, Tabelle A.1, Nummern 2, 7, 10, 11, 12, 14, 18, 19, 20, 21, 22, 28, 29, 31, 32, 33, 34, 35;
+- 2. Parameter der Anlage B, Tabelle B.1, Nummern 1 bis 29, und Tabelle B.2, Nummern 1 bis 6.
+(2) Soweit auf Gemeinschaftsebene bis 22.Dezember 2006 keine Einigung gemäß Artikel16, Absatz 8 der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates vom 23.Oktober 2000 zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik (ABl. Nr.L327 vom 22.Dezember 2000) zustande kommt, treten die in Anlage A festgelegten Grenzwerte für folgende Parameter mit 22.Dezember 2006 in Kraft:
+Parameter der Anlage A, Tabelle A.1, Nummern 1, 3, 4, 5, 6, 8, 9, 13, 15, 16, 17, 23, 24, 25, 26, 27, 30, 36, und Tabelle A.2, Nummer 1.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40076262","since":"2006-04-01"} -->
+
+**Umsetzungsklausel**
+§9. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Gemeinschaft hinsichtlich der Umweltziele für chemische Schadstoffe umgesetzt:
+- 1. Richtlinie 2000/60/EG zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl. Nr.L327 vom 22.Dezember 2000,S. 1.;
+- 2. Entscheidung Nr.2455/2001/EG zur Festlegung der Liste prioritärer Stoffe im Bereich der Wasserpolitik und zur Änderung der Richtlinie 2000/60/EG, ABl. Nr.L331 vom 15.Dezember 2001;
+- 3. Richtlinie 76/464/EWG betreffend die Verschmutzung infolge Ableitung bestimmter gefährlicher Stoffe in die Gewässer der Gemeinschaft, ABl. Nr.L129 vom 18.Mai 1976, mit den zugehörigen Tochterrichtlinien 82/176/EWG, 83/513/EWG, 84/156/EWG, 84/491/EWG und 86/280/EWG.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40076263","since":"2006-04-01"} -->
+
+Anlage A
+Umweltqualitätsnormen zur Beschreibung des guten chemischen Zustands
+für gemeinschaftsrechtlich geregelte Schadstoffe gemäß § 4 Abs. 1
+Die in der nachstehenden Tabelle angegebenen Umweltqualitätsnormen beziehen sich auf die unfiltrierte Gesamtprobe, ausgenommen jene Parameter, für die in Spalte 5 (Anmerkungen) ausdrücklich angegeben ist, dass sich die Umweltqualitätsnorm auf die filtrierte Probe bezieht.
+Tabelle A.1: Umweltqualitätsnormen für synthetische Schadstoffe
+(einschließlich Cadmium und Quecksilber)
+____________________________________________________________________
+Umwelt-
+Nummer Parameter CAS. Nr. qualitäts- Anmerkungen
+norm
+(myg/l)
+____________________________________________________________________
+1 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+2 Aldrin 309-00-2 0,01
+____________________________________________________________________
+3 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+4 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+5 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+6 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+7 Cadmium 1
+____________________________________________________________________
+8 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+9 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+10 p,p´-DDT 50-29-3 0,01 Der Wert gilt für
+das Isomere
+p,p´-DDT (1,1,1-
+Trichlor-2,2-
+bis(4-chlorphenyl)
+ethan
+____________________________________________________________________
+11 DDT 0,025 Die Umweltquali-
+tätsnorm bezieht
+sich auf die Summe
+der Verbindungen
+p,p´-DDT,
+o,p´-DDT,
+p,p´-DDE und
+p,p´-DDD
+____________________________________________________________________
+12 1,2-Dichlo- 107-06-2 10
+rethan
+____________________________________________________________________
+13 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+14 Dieldrin 60-57-1 0,01
+____________________________________________________________________
+15 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+16 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+17 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+18 Endrin 72-20-8 0,005
+____________________________________________________________________
+19 Hexachlor- 118-74-1 0,03
+benzol
+____________________________________________________________________
+20 Hexachlor- 87-68-3 0,1
+butadien
+____________________________________________________________________
+21 Hexachlor- 608-73-1 0,05 Die Umweltquali-
+cyclohexan tätsnorm bezieht
+sich auf die Summe
+der Isomeren
+alpha-HCH,
+beta-HCH,
+gamma-HCH und
+delta-HCH
+____________________________________________________________________
+22 Isodrin 465-73-6 0,005
+____________________________________________________________________
+23 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+24 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+25 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+26 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+27 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+28 Pentachlor- 87-86-5 2
+phenol
+____________________________________________________________________
+29 Quecksilber - 1
+____________________________________________________________________
+30 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+31 Tetra- 127-18-4 10
+chlorethen
+____________________________________________________________________
+32 Tetrachlor- 56-23-5 12
+methan
+____________________________________________________________________
+33 Trichlor- 12002-48-1 0,4 Die Umweltquali-
+benzole tätsnorm bezieht
+sich auf die Summe
+der Isomeren
+1,2,3-Trichlor-
+benzol, 1,2,4-
+Trichlorbenzol und
+1,3,5-Trichlor-
+benzol
+____________________________________________________________________
+34 Trichlorethen 79-01-6 10
+____________________________________________________________________
+35 Trichlormethan 67-66-3 12
+____________________________________________________________________
+36 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+Tabelle A.2:Umweltqualitätsnormen für nicht-synthetische Schadstoffe
+Für die in Tabelle A.2 angegebenen Parameter ergibt sich die Umweltqualitätsnorm gemäß § 4 Abs. 3 aus der Summe der in Tabelle A.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
+____________________________________________________________________
+Zulässige
+Nummer Parameter CAS. Nr. Zusatzkon- Anmerkungen
+zentration
+(myg/l)
+____________________________________________________________________
+1 (Anm.: Tritt mit 22.12.2006 in Kraft.)
+____________________________________________________________________
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40076264","since":"2006-04-01"} -->
+
+Anlage B
+Umweltqualitätsnormen zur Beschreibung der chemischen Komponenten
+des guten ökologischen Zustands gemäß § 4 Abs. 2
+Die in den nachstehenden Tabellen angegebenen Umweltqualitätsnormen beziehen sich auf die unfiltrierte Gesamtprobe, ausgenommen jene Parameter, für die in Spalte 5 (Anmerkungen) ausdrücklich angegeben ist, dass sich die Umweltqualitätsnorm auf die filtrierte Probe bezieht.
+Tabelle B.1: Umweltqualitätsnormen für synthetische Schadstoffe
+____________________________________________________________________
+Umwelt-
+Nummer Parameter CAS. Nr. qualitäts- Anmerkungen
+norm
+(myg/l)
+____________________________________________________________________
+1 Ammonium – siehe Die Umweltquali-
+Gleichung tätsnorm bezieht
+(1) sich auf
+N-NH tief 4 und
+ist im Filtrat zu
+bestimmen
+____________________________________________________________________
+2 AOX - 50 Die Umweltquali-
+tätsnorm bezieht
+sich auf die
+Gesamtheit der
+adsorbierbaren,
+organisch
+gebundenen
+Halogene,
+anzugeben als
+Chlorid
+____________________________________________________________________
+3 Benzidin 92-87-5 0,1
+____________________________________________________________________
+4 Benzylchlorid 100-44-7 10
+____________________________________________________________________
+5 Bisphenol A 80-05-7 1,6
+____________________________________________________________________
+6 Chlordan 57-74-9 0,002 Die Umweltquali-
+tätsnorm bezieht
+sich auf die Summe
+des cis- und
+trans-Isomeren.
+____________________________________________________________________
+7 Chloressig- 79-11-8 0,6
+säure
+____________________________________________________________________
+8 Cyanid - 5 Die Umweltquali-
+tätsnorm gilt für
+leicht
+freisetzbares
+Cyanid gemäß
+ÖN M 6285. Der
+Wert bezieht sich
+auf CN.
+____________________________________________________________________
+9 Dibutylzinn- - 0,01 Die Umweltquali-
+verbindungen tätsnorm bezieht
+sich auf das
+Dibutylzinnkation.
+____________________________________________________________________
+10 1,2-Di- 540-59-0 10 Die Umweltquali-
+chlorethen tätsnorm bezieht
+sich auf die Summe
+des cis- und
+trans-Isomeren.
+____________________________________________________________________
+11 2,4-Dichlor- 120-83-2 2
+phenol
+____________________________________________________________________
+12 2,5-Dichlor- 583-78-8 20
+phenol
+____________________________________________________________________
+13 1,3-Dichlor-2- 96-23-1 10
+propanol
+____________________________________________________________________
+14 Dimethylamin 124-40-3 10
+____________________________________________________________________
+15 Ethylendiamin- 60-00-4 50 Die Umweltquali-
+tetraessig- tätsnorm bezieht
+säure (EDTA) sich auf
+H tief 4 EDTA.
+____________________________________________________________________
+16 Ethylbenzol 100-41-4 10
+____________________________________________________________________
+17 Fluorid - 1000
+____________________________________________________________________
+18 Heptachlor 76-44-8 0,004
+____________________________________________________________________
+19 Isopropyl- 98-82-8 22
+benzol
+____________________________________________________________________
+20 Lineare Alkyl- 68411-30-3 270 Die Umweltquali-
+benzol- tätsnorm bezieht
+sulfonate sich auf die Summe
+(LAS) der Isomeren der
+linearen Alkylben-
+zolsulfonate mit
+Kettenlängen
+zwischen 10 bis 13
+Kohlenstoffatomen.
+____________________________________________________________________
+21 Mevinphos 7786-34-7 0,01 Die Umweltquali-
+tätsnorm bezieht
+sich auf die Summe
+von cis- und
+trans-Isomeren.
+____________________________________________________________________
+22 Nitrit - 0 – 3 mg Die Umweltquali-
+Cl-/l: tätsnorm wird in
+10/20 Abhängigkeit von
+3-7,5 mg der Chlorid-
+Cl-/l: konzentration
+50/100 festgelegt. Der
+7,5-15mg jeweils erste
+Cl-/l: angegebene Wert
+90/180 gilt für Salmo-
+15-30 mg nidengewässer *1),
+Cl-/l: der zweite Wert
+120/240 alle übrigen
+30 mg Gewässer.
+Cl-/l:
+150/300 Die Werte beziehen
+sich auf
+NO tief 2-N, und
+sind im Filtrat zu
+bestimmen
+____________________________________________________________________
+23 Nitrilotri- 139-13-9 50 Die Umweltquali-
+essigsäure tätsnorm bezieht
+(NTA) sich auf
+H tief 3 NTA.
+____________________________________________________________________
+24 Omethoat 1113-02-6 0,01
+____________________________________________________________________
+25 Pentachlorni- 82-68-8 0,4
+trobenzol
+____________________________________________________________________
+26 Phosalon 2310-17-0 0,1
+____________________________________________________________________
+27 Sebuthylazin 7286-69-3 0,01
+____________________________________________________________________
+28 Trichlorfon 52-68-6 0,01
+____________________________________________________________________
+29 Xylole 1330-20-7 10 Die Umweltquali-
+tätsnorm bezieht
+sich auf die Summe
+von o-, m- und
+p-Isomeren.
+____________________________________________________________________
+Gleichung (1):
+UQN N-NH tief 4 =
+= (14.425/(1+10 hoch (7.688-pH)) + 621.75/(1+10
+hoch (pH-7.688)))·min(2.85, 1.45·10 hoch 0.028·(25-T))
+Darin bedeuten:
+UQN N-NH tief 4 Umweltqualitätsnorm für Ammonium
+(als N-NH tief 4 in myg/l)
+pH pH-Wert
+T Temperatur in °C
+Tabelle B.2:Umweltqualitätsnormen für nicht-synthetische Schadstoffe
+Für die in Tabelle B.2 angegebenen Parameter ergibt sich die Umweltqualitätsnorm gemäß § 4 Abs. 3 aus der Summe der in Tabelle B.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
+____________________________________________________________________
+Zulässige
+Nummer Parameter CAS. Nr. Zusatzkon- Anmerkungen
+zentration
+(myg/l)
+____________________________________________________________________
+1 Arsen - 24 Der Wert bezieht
+sich auf die
+filtrierte Probe.
+____________________________________________________________________
+2 Chrom - 8,5 Der Wert bezieht
+sich auf die
+filtrierte Probe
+____________________________________________________________________
+3 Kupfer - 50 mg Die Umweltquali-
+CaCO tätsnorm bezieht
+tief 3/l: sich auf die
+1,1 Konzentration in
+50–100mg der filtrierten
+Ca-CO Probe.
+tief 3/l:
+4,8
+100 mg
+CaCO
+tief 3/l:
+8,8
+____________________________________________________________________
+4 Selen - 5,3 Die Umweltquali-
+tätsnorm bezieht
+sich auf die
+Konzentration in
+der filtrierten
+Probe.
+____________________________________________________________________
+5 Silber - 0,1 Die Umweltquali-
+tätsnorm bezieht
+sich auf die
+Konzentration in
+der filtrierten
+Probe.
+____________________________________________________________________
+6 Zink - 50 mg Die Zusatzkonzen-
+CaCO tration bezieht
+tief 3/l: sich auf die
+7,8 Konzentration in
+50–100mg der filtrierten
+Ca-CO Probe.
+tief 3/l:
+35,1
+100mg
+CaCO
+tief 3/l:
+52,0
+____________________________________________________________________
+____________________________________________________________________
+*1) Salmonidengewässer sind nach § 2 Abs. 2 Fischgewässerverordnung gemäß § 55b WRG 1959, Amtsblatt zur Wiener Zeitung Nr. 240 vom 15. Dezember 2000, jene Gewässer, in denen das Leben von Fischen solcher Art wie Lachse (Salmo salar), Forellen (Salmo trutta), Äschen (Thymallus thymallus) und Renken (Coregnus) erhalten wird oder erhalten werden könnte.
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40076265","since":"2006-04-01"} -->
+
+**Anlage C**
+**Allgemeine Hintergrundkonzentrationen für nicht-synthetische**
+Schadstoffe gemäß §4 Abs.3 und 4
+Die folgenden Tabellen enthalten die zur Ermittlung der Umweltqualitätsnorm gemäß §4 Abs.3 und 4 anzuwendenden Hintergrundkonzentrationen.
+_________________________________________________________
+Hintergrund
+Nummer Parameter CAS. Nr. konzentration
+(myg/l)
+_________________________________________________________
+1 Arsen - *1)
+_________________________________________________________
+2 Blei - 0,2
+_________________________________________________________
+3 Chrom - 0,5
+_________________________________________________________
+4 Kupfer - 0,5
+_________________________________________________________
+5 Selen - *1)
+_________________________________________________________
+6 Silber - *1)
+_________________________________________________________
+7 Zink - 1,0
+_________________________________________________________
+_________________________________________________________
+*1) Für diese Parameter kann derzeit keine Hintergrundkonzentration angegeben werden. Bis zur Festlegung eines Wertes ist als Hintergrundkonzentration der Wert 0,0 myg/l anzusetzen.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40076266","since":"2006-04-01"} -->
+
+**Anlage D**
+**Anzuwendende Untersuchungsmethoden gemäß §6**
+Abschnitt I.
+Probenahme und Probenvorbereitung (zu §6 Abs.4)
+Die Probenahme ist anhand von repräsentativ gewonnenen Stichproben nach dem Stand der Probenahmetechnik vorzunehmen.
+Die entnommenen Proben sind entsprechend den in Abschn. II angeführten Normverfahren zu behandeln, gegebenenfalls zu stabilisieren und zu konservieren, und umgehend ihrer Untersuchung zuzuführen. Rasch veränderliche Schadstoffe und physikalisch-chemische Hilfsparameter sind unmittelbar vor Ort zu bestimmen. Bezüglich der Entnahme, Konservierung, Vorbehandlung, Aufbewahrung und des Transports der Proben sind die nachfolgenden allgemeinen Normmethoden zu beachten:
+ÖN EN 25667-1, Jänner 1994: Wasserbeschaffenheit – Probenahme –
+Teil 1
+ÖN EN 25667-2, Jänner 1994: Wasserbeschaffenheit – Probenahme –
+Teil 2
+ÖN EN ISO 5667-3, Mai 2004: Wasserbeschaffenheit – Probenahme –
+Teil 3
+ISO 5664-4, April 1987: Water Quality - Sampling Guidance on sampling from lakes, natural and manmade
+ISO 5667-6, Juli 2005: Water Quality - Sampling Guidance on sampling of rivers and streams
+ISO 5667-14, September 1998: Water Quality - Sampling Guidance on quality assurance of environmental water sampling and handling Sämtliche für die Beurteilung der durchgeführten Probenahme maßgeblichen Umstände einschließlich des (nächstgelegenen) Pegelstandes sind mit Lageskizze im Stammdatenblatt der Messstelle aufzuzeichnen.
+Abschnitt II.
+Chemische Analyse (zu §6 Abs.5)
+Die Analyse der Parameter erfolgt in der völlig durchmischten, homogenisierten Probe, ausgenommen jene Parameter, für die sich die Umweltqualitätsnorm gemäß den Anlagen A und B auf die filtrierte Probe bezieht. Diese Parameter sind an einer Probe zu bestimmen, die über einen bei 550°C und 30 Minuten Einwirkzeit vor geglühten Glasfaserfilter (Porenweite 0,45 mym) filtriert wurde. Die Produktspezifikation und Blindwertprüfung des verwendeten Glasfaserfilters ist zu dokumentieren.
+Zur Gewährleistung eines Mindeststandards bei der Bewertung von Messergebnissen im Sinne dieser Verordnung ist die chemische Analyse der Parameter und der physikalisch-chemischen Hilfsparameter nach den in der folgenden Tabelle, dritte Spalte, angeführten Basisnormmethoden durchzuführen. Parameter, für die in dieser Tabelle keine Basisnormmethode angegeben ist, sind nach einem geeigneten, in der Fachliteratur beschriebenen Analyseverfahren zu untersuchen. Die angewendeten Analyseverfahren sind derart zu optimieren, dass die in der Tabelle, Spalte 4, angeführten Mindestbestimmungsgrenzen jedenfalls erreicht werden. Alternativ zu den in Anlage D angeführten Methodenvorschriften können auch andere Methoden herangezogen werden, wenn unter Verwendung der statistischen Testverfahren nach der Normvorschrift DIN 38402 T 71, November 2002 gezeigt werden kann, dass die angegebenen Mindestbestimmungsgrenzen erreicht werden. Die analytische Nachweisgrenze der jeweils angewendeten Messverfahren ist zu dokumentieren.
+Als analytische Bestimmungsgrenze ist jene Konzentration eines Parameters definiert, bei der unter Zugrundelegung einer statistischen Sicherheit von 95% die relative Ergebnisunsicherheit, definiert als der Quotient aus dem halben, zweiseitigen Prognoseintervall und der zugehörigen Konzentration, einen Wert kleiner 1 annimmt. Bei nicht-kalibrierfähigen Verfahren ist die relative Ergebnisunsicherheit als Quotient des Vertrauensintervalls und der zugehörigen Konzentration zu berechnen.
+Als analytische Nachweisgrenze ist jene Konzentration eines Parameters definiert, die dem kritischen Wert der Messgröße zuzuordnen ist, wobei der kritische Wert der Messgröße jener Messwert ist, bei dessen Überschreitung unter Zugrundelegung einer statistischen Sicherheit von 95% erkannt wird, dass die Konzentration des Schadstoffes in der Analysenprobe größer ist als diejenige der Leerprobe. Die kritische Messgröße ist gemäß Normvorschrift DIN 32645 aus der Kalibrierfunktion oder bei nicht kalibrierfähigen Verfahren aus Einzelmessungen an Leerproben zu ermitteln.
+Die analytische Nachweisgrenze hat in der Regel mindestens 50% der analytischen Bestimmungsgrenze zu betragen. Fehlt für einzelne Messdaten, die unter der analytischen Bestimmungsgrenze liegen, die Angabe der analytischen Nachweisgrenze, ist diese mit 50% der analytischen Bestimmungsgrenze anzusetzen.
+Die Ermittlung der analytischen Bestimmungsgrenze und der analytischen Nachweisgrenze ist für das Gesamtverfahren gemäß DIN 38402, Teil 51 vorzunehmen.
+Für Parameter, für die eine geeignete Basisnormmethode derzeit nicht angegeben werden kann, wird in der nachfolgenden Tabelle, Spalte 4, ein Hinweis auf das analytische Verfahren gegeben, mit dem aufgrund der bisher durchgeführten Überwachungsergebnisse die angeführte Mindestbestimmungsgrenze im Routinebetrieb erreicht werden kann.
+____________________________________________________________________
+Mindest-
+Parameter CAS.Nr. Basisnormmethode bestimmungsgrenze
+myg/l
+____________________________________________________________________
+Alachlor 15972-60-8 ÖN EN ISO 6468 0,05
+Juli 1997
+____________________________________________________________________
+Aldrin 309-00-3 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+Ammonium 7664-41-7 ÖN ISO 7150- 10
+(N-NH tief 4) 1 Dezember 1987
+____________________________________________________________________
+Anthracen 120-12-7 - 0,05 *5)
+____________________________________________________________________
+AOX (adsor- - ÖN EN ISO 9562 10 (als Chlorid)
+bierbare Dezember 2004
+organisch
+gebundene
+Halogene)
+____________________________________________________________________
+Arsen - ÖN EN ISO 11969 1 (filtriert)
+Juli 1997
+____________________________________________________________________
+Atrazin 1912-24-9 ÖN EN ISO 10695 0,03
+November 2000
+____________________________________________________________________
+Benzidin 92-87-5 - 0,1 *2)
+____________________________________________________________________
+Benzol 71-43-2 ÖN EN ISO 15680 1
+März 2004
+____________________________________________________________________
+Benzylchlorid 100-44-7 ÖN EN ISO 6468 0,1
+Juli 1997
+____________________________________________________________________
+Bisphenol A 80-05-7 - 0,05 *1)
+____________________________________________________________________
+Blei - DIN 38406 – 1 (filtriert)
+29 März 1999
+____________________________________________________________________
+Bromierte 32534.81-9 - -
+Diphenylether
+____________________________________________________________________
+2,2´,4,4´- - - 0,05 *3)
+Tetrabromdi-
+phenylether
+____________________________________________________________________
+2,2´,4,4´,5- - - 0,05 *3)
+Pentabromdi-
+phenylether
+____________________________________________________________________
+2,2´,4,4´,6- - - 0,05 *3)
+Pentabromdi-
+phenylether
+____________________________________________________________________
+2,2´,4,4´, - - 0,1 *3)
+5,5´-Hexa-
+bromdiphe-
+nylether
+____________________________________________________________________
+2,2´,4,4´, - - 0,1 *3)
+5,6´-Hexa-
+bromdiphe-
+nylether
+____________________________________________________________________
+Cadmium - ÖN EN ISO 5961 0,2 (unfiltriert)
+Juli 1995
+____________________________________________________________________
+Chlordan 57-74-9 - -
+____________________________________________________________________
+cis-Chlordan 5103-71-9 ÖN EN ISO 6468 0,05
+Juli 1997
+____________________________________________________________________
+trans- 5103-74-2 ÖN EN ISO 6468 0,05
+Chlordan Juli 1997
+____________________________________________________________________
+Chloressig- 79-11-8 - 0,5 *3)
+säure
+____________________________________________________________________
+Chlorfen- 470-90-6 ÖN EN 12918 0,01
+vinphos November 1999
+____________________________________________________________________
+Chlorpyrifos 2921-88-2 ÖN EN 12918 0,01
+November 1999
+____________________________________________________________________
+Chrom - ÖN EN ISO 11885 1 (filtriert,
+März 1998 Summe aller
+Oxidationsstufen)
+____________________________________________________________________
+Cyanid 57-12-5 ÖN M 6285 2 (leicht
+Dezember 1988 freisetzbares
+Cyanid, als CN)
+____________________________________________________________________
+DDT - - -
+____________________________________________________________________
+p,p´-DDT 50-29-3 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+o,p´-DDT 789-02-6 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+p,p´-DDE 72-55-9 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+p,p´-DDD 72-54-8 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+Dibutylzinn- - DIN 38407 – 0,01 (als Kation)
+verbindungen 13 März 2001
+____________________________________________________________________
+Dichlorethan, 107-06-2 ÖN EN ISO 10301 2
+1,2- Februar 1998
+____________________________________________________________________
+Dichlorethen, 540-59-0 -
+1,2-
+____________________________________________________________________
+cis-Dichlore- 156-59-2 ÖN EN ISO 10301 2
+then, 1,2- Februar 1998
+____________________________________________________________________
+trans-Di- 156-60-5 ÖN EN ISO 10301 2
+chlroethen, Februar 1998
+1,2-
+____________________________________________________________________
+Dichlormethan 75-09-2 ÖN EN ISO 10301 2
+Februar 1998
+____________________________________________________________________
+Dichlor- 120-83-2 ÖN EN 12673 0,05
+phenol, 2,4- April 1999
+____________________________________________________________________
+Dichlor- 583-78-8 ÖN EN 12673 0,05
+phenol, 2,5- April 1999
+____________________________________________________________________
+Dichlor-2- 96-23-1 - 2 *3)
+propanol,
+1,3-
+____________________________________________________________________
+Dieldrin 60-57-1 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+Di-(2-ethyl- 117-81-7 ÖN EN ISO 18856 0,2
+hexyl- November 2005
+phthalat)
+____________________________________________________________________
+Dimethylamin 124-40-3 - 2 *3)
+____________________________________________________________________
+Diuron 330-54-1 ÖN EN ISO 11369 0,03
+Mai 1998
+____________________________________________________________________
+Endosulfan 115-29-7 - -
+____________________________________________________________________
+alpha- 959-98-8 ÖN EN ISO 6468 0,02
+Endosulfan Juli 1997
+____________________________________________________________________
+beta- 891-86-1 ÖN EN ISO 6468 0,02
+Endosulfan Juli 1997
+____________________________________________________________________
+Endrin 72-20-8 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+Ethylendia- 60-00-4 ÖN EN ISO 16588 0,5 (als
+mintetra- August 2005 H tief 4 EDTA)
+essigsäure
+(EDTA)
+____________________________________________________________________
+Ethylbenzol 100-41-4 DIN 38407 – 5
+9 Mai 1991
+____________________________________________________________________
+Fluorid - ÖN EN ISO 10304- 100
+1 Juli 1995
+____________________________________________________________________
+Heptachlor 76-44-8 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+Hexachlor- 118-74-1 ÖN EN ISO 6468 0,01
+benzol Juli 1997
+____________________________________________________________________
+Hexachlor- 87-68-3 ÖN EN ISO 10301 0,01
+butadien Februar 1998
+____________________________________________________________________
+Isodrin 465-73-6 ÖN EN ISO 6468 0,05
+Juli 1997
+____________________________________________________________________
+Isopropyl- 98-82-8 ÖN EN ISO 15680 5
+benzol März 2004
+____________________________________________________________________
+Hexachlor- 608-73-1 - -
+cyclohexan
+(HCH)
+____________________________________________________________________
+alpha-HCH 319-84-6 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+beta-HCH 319-85-7 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+gamma-HCH 58-89-9 ÖN EN ISO 6468 0,01
+Juli 1997
+____________________________________________________________________
+delta-HCH 319-86-8 ÖN EN ISO 6468 0,02
+Juli 1997
+____________________________________________________________________
+Isoproturon 34123-59-6 ÖN EN ISO 11369 0,05
+Mai 1998
+____________________________________________________________________
+Kupfer - ÖN EN ISO 11885 1 (filtriert)
+März 1998
+____________________________________________________________________
+LAS (Lineare 68411-30-3 - 2 *4) (Summe der
+Alkylbenzol- Isomeren der
+sulfonate) linearen Alkyl-
+benzolsulfonate
+mit Kettenlängen
+zwischen 10 bis
+13 Kohlenstoff-
+atomen)
+____________________________________________________________________
+Mevinphos 7786-34-7 - -
+____________________________________________________________________
+cis-Mevinphos 298-01-1 ÖN EN 12918 0,01
+November 1999
+____________________________________________________________________
+trans- 338-45-4 ÖN EN 12918 0,01
+Mevinphos November 1999
+____________________________________________________________________
+Naphthalin 91-20-3 - 0,2 *3)
+____________________________________________________________________
+Nitrit 14797-65-0 ÖN EN 26777 Mai 1993 3 (als
+NO tief 2-N)
+____________________________________________________________________
+Nitrilotri- 139-13-9 ÖN EN ISO 16588 0,5 (H tief 3 NTA)
+essigsäure August 2005
+(NTA)
+____________________________________________________________________
+Nonylphenole - -
+____________________________________________________________________
+4-Nonylphenol 25154-52-3 - 0,1 *1) (Summe der
+technisch quantifizierbaren
+Isomeren des 2-
+und 4-Nonylphenol)
+____________________________________________________________________
+Octylphenole 1806-26-4 - -
+____________________________________________________________________
+4-(1,1,3,3- 140-66-9 - 0,02 *1)
+Tetramethyl-
+butyl)-phenol
+____________________________________________________________________
+Omethoat 1113-02-6 ÖN EN 12918 50
+November 1999
+____________________________________________________________________
+Pentachlor- 608-93-9 ÖN EN ISO 6468 0,02
+benzol Juli 1997
+____________________________________________________________________
+Pentachlor- 82-68-8 ÖN EN ISO 6468 0,02
+nitrobenzol Juli 1997
+____________________________________________________________________
+Pentachlor- 87-86-5 ÖN EN 12673 0,01
+phenol April 1999
+____________________________________________________________________
+Phosalon 2310-17-0 ÖN EN 12918 0,01
+November 1999
+____________________________________________________________________
+Quecksilber - ÖN EN 12338 0,1 (unfiltriert)
+Oktober 1998
+____________________________________________________________________
+Sebuthylazin 7286-69-3 ÖN EN ISO 10695 0,05
+November 2000
+____________________________________________________________________
+Selen - ÖN EN ISO 15586 2 (filtriert)
+Februar 2004
+____________________________________________________________________
+Silber - ÖN EN ISO 15586 1 (filtriert)
+Februar 2004
+____________________________________________________________________
+Simazin 122-34-9 ÖN EN ISO 10695 0,1
+November 2000
+____________________________________________________________________
+Tetra- 127-18-4 ÖN EN ISO 10301 0,2
+chlorethen Februar 1998
+____________________________________________________________________
+Tetrachlor- 56-23-5 ÖN EN ISO 10301 0,1
+methan Februar 1998
+____________________________________________________________________
+Trichlor- - - -
+benzole
+____________________________________________________________________
+1,2,3-Tri- 87-61-6 ÖN EN ISO 6468 0,02
+chlorbenzol Juli 1997
+____________________________________________________________________
+1,2,4-Tri- 120-82-1 ÖN EN ISO 6468 0,02
+chlorbenzol Juli 1997
+____________________________________________________________________
+1,3,5-Tri- 108-70-3 ÖN EN ISO 6468 0,02
+chlorbenzol Juli 1997
+____________________________________________________________________
+Trichlorethen 79-01-6 ÖN EN ISO 10301 0,2
+Februar 1998
+____________________________________________________________________
+Trichlorfon 52-68-6 - 30 *3)
+____________________________________________________________________
+Trichlor- 67-66-3 ÖN EN ISO 10301 0,3
+methan Februar 1998
+____________________________________________________________________
+Trifluralin 1582-09-8 ÖN EN ISO 10695 0,05
+November 2000
+____________________________________________________________________
+Xylole 1330-20-7 - -
+____________________________________________________________________
+o-Xylol 95-47-6 ÖN EN ISO 15680 0,5
+März 2004
+____________________________________________________________________
+m-Xylol 108-38-3 ÖN EN ISO 15680 0,5
+März 2004
+____________________________________________________________________
+p-Xylol 106-42-3 ÖN EN ISO 15680 0,5
+März 2004
+____________________________________________________________________
+Zink - ÖN EN ISO 15586 1 (filtriert)
+Februar 2004
+____________________________________________________________________
+Hinweise auf analytische Methoden, mit denen die angeführten Mindestbestimmungsgrenzen erreicht werden:
+*1) Mittels Gaschromatographie mit massenspektrometrischem Detektor
+(GC/MS) oder mittels Hochdruckflüssigkeitschromatographie mit massenspektrometrischem Detektor (HPLC/MS)
+*2) Mittels Hochdruckflüssigkeitschromatographie mit
+massenspektrometrischem Detektor (HPLC/MS)
+*3) Mittels Gaschromatographie mit massenspektrometrischem Detektor
+(GC/MS)
+*4) Mittels Hochdruckflüssigkeitschromatographie und UV-Detektor
+(HPLC/UV)
+*5) Mittels Gaschromatographie mit massenspektrometrischem Detektor
+(GC/MS) oder mittels Hochdruckflüssigkeitschromatographie mit UV-Detektor (HPLC/UV) oder mittels Flüssigkeitschromatographie mit massenspektrometrischem Detektor (LC/MS)
+Temperatur ÖNORM M 6616 März 1994
+pH-Wert DIN 38404-C5 Jänner 1984
+Chlorid ÖN EN ISO 10304-1 – 4
+(Ausgabedatum für Teil 4:
+Juli 1999)
+Wasserhärte (in mg CaCO tief 3/l) DIN 38409-6 Jänner 1986
+Durchfluss ÖN EN ISO 748 Mai 2000
+Abschnitt III.
+Qualitätssicherung (zu §6 Abs.6)
+Das gemäß §6 Abs.6 zu betreibende Qualitätssicherungssystem hat jedenfalls folgende Maßnahmen der internen Qualitätskontrolle durch das Institut, das die Probenahme bzw. analytische Messung durchführt, zu umfassen:
+- - Erarbeitung einer Standard Operation Procedure (SOP) für Probenahme (einschließlich Konservierung) und Gebindevorbereitung
+- - Durchführung von Probenahme und Analytik durch qualifiziertes Personal
+- - Vollständige Erhebung des Ortsbefundes einschließlich einer Angabe der Lageskizze
+- - Genaue Beschreibung der angewandten Analyseverfahren unter Verweis auf die angewendete Verfahrensnorm bzw. Verfahrensvorschrift. Bei der Analyse eines Schadstoffes, für den in Abschnitt II keine Basisnormmethode angegeben ist, sind alle Analysenschritte jederzeit nachvollziehbar zu dokumentieren
+- - Durchführung problemorientierter Kalibrierungen unter Einbeziehung sämtlicher Probenvorbereitungsschritte im Sinne der ÖN DIN 32645 März 1996
+- - Ermittlung der Verfahrenskenndaten des Routinebetriebes im Sinne der ÖN DIN 32645 März 1996, insbesondere:
+  - i. analytische Nachweisgrenze unter Einbeziehung sämtlicher Probenvorbereitungsschritte
+ii. analytische Bestimmungsgrenze für das Gesamtverfahren (Probenvorbereitung und Analyse)
+iii. 95%-Vertrauensbereich der analytischen Bestimmungsgrenze
+iv. obere Grenze des Arbeitsbereiches des Verfahrens
+  - v. Steigung der Kalibriergeraden
+vi. Reststandardabweichung
+vii. Relative Verfahrensstandardabweichung in der Mitte des Kalibrierbereiches
+- - Angabe der erforderlichen Probenvolumina
+- - Bei Verfahren mit gesonderter Probenvorbereitung die Ermittlung der mittleren Wiederfindunsgraten
+- - Regelmäßige Durchführung von Blindwertüberprüfungen
+- - Regelmäßige Überprüfung der Wiederfindungsraten
+- - Regelmäßige Kontrolle der analytischen Verfahren mit zertifizierten Standards oder Referenzmaterialien (Rückführbarkeit und Richtigkeit)
+- - Laufende Durchführung von Mehrfachbestimmungen
+- - Laufende Durchführung von Plausibilitätskontrollen
+- - Laufende Überprüfung der Vollständigkeit der bearbeiteten Proben und der beauftragten Untersuchungen
+- - Schriftliche Dokumentation von Probenahme und Probelauf einschließlich näherer Informationen über Eingang der Proben, Zeitpunkt der Analysen, allfällige aufgetretene Störungen, und weitere verfahrenstypische systematisch geordnete Informationen
+- - Laufende Dokumentation aller Maßnahmen und Ergebnisse der internen Qualitätskontrolle in einem Qualitätssicherungshandbuch festzuhalten. Die Erstellung dieses Qualitätssicherungshandbuches hat unter Zugrundelegung der ÖVE/ÖN EN ISO/IEC 17025; Jänner 2001) oder einer anderen gleichwertigen Vorschrift zu erfolgen. Die Dokumentation ist laufend fortzuschreiben und mindestens 10 Jahre einschaubar aufzubewahren
+- - Gewährleistung der laufenden Einhaltung der im Qualitätssicherungshandbuch getroffenen Festlegungen, insbesondere das Arbeiten nach validierten Analysenmethoden.
+Die Definitionen der messtechnischen Begriffe sind der Normvorschrift „Chemische Analytik – Nachweis-, Erfassungs- und Bestimmungsgrenzen – Ermittlung unter Wiederholungen – Begriffe, Verfahren, Auswertung“ (ÖN DIN 32645 März 1996) zu entnehmen.
