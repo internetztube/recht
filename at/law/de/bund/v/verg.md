@@ -190,12 +190,12 @@ Erteilung von Auskünften
 (9) Auskünfte, die sich auf die Registerdaten aller oder mehrerer nach anderen gemeinsamen Kriterien als ihrem Namen bestimmter Vereine beziehen (Sammelabfrage), sind nicht zulässig. Sofern die Behörden das Register automationsunterstützt führen, darf nicht vorgesehen werden, dass die Gesamtmenge der gespeicherten Daten nach anderen gemeinsamen Auswahlkriterien als dem Vereinsnamen geordnet werden kann. Insbesondere darf die Auswählbarkeit der Vereinsdaten aus der Gesamtmenge nach dem Namen einer physischen Person nicht vorgesehen werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40029829","since":"2002-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40050270","since":"2006-04-01","amended_by":"BGBl. I Nr. 10/2004"} -->
 
 Zentrales Vereinsregister
 § 18. (1) Der Bundesminister für Inneres hat ein automationsunterstütztes Zentrales Vereinsregister (ZVR) als Informationsverbundsystem im Sinne des § 4 Z 13 DSG 2000 zu führen, wobei der Bundesminister für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung ausübt. Datenschutzrechtliche Auftraggeber des ZVR sind die Vereinsbehörden erster Instanz.
 (2) Die Vereinsbehörden erster Instanz haben dem Bundesminister für Inneres für die Zwecke des ZVR ihre Vereinsdaten gemäß § 16 Abs. 1 Z 1 bis 17 im Weg der Datenfernübertragung zu überlassen; Näheres über die Vorgangsweise bei der Überlassung der Daten nach dem ersten Halbsatz und den Zeitpunkt, ab dem die jeweils zuständigen Behörden diese Überlassungen vorzunehmen haben, hat der Bundesminister für Inneres durch Verordnung festzulegen.
-(3) Der Bundesminister für Inneres hat zur Sicherung der Unverwechselbarkeit der erfassten Vereine bei Führung des ZVR für die Vereinsbehörden jedem Verein eine fortlaufende Vereinsregisterzahl (ZVR-Zahl) beizugeben, die keine Informationen über den Betroffenen enthält. Die ZVR-Zahl ist der zuständigen Vereinsbehörde erster Instanz rückzumelden.
+(3) Der Bundesminister für Inneres hat zur Sicherung der Unverwechselbarkeit der erfassten Vereine bei Führung des ZVR für die Vereinsbehörden jedem Verein eine fortlaufende Vereinsregisterzahl (ZVR-Zahl) beizugeben, die keine Informationen über den Betroffenen enthält. Die ZVR-Zahl ist der zuständigen Vereinsbehörde erster Instanz rückzumelden. Die ZVR-Zahl ist von den Vereinen im Rechtsverkehr nach außen zu führen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40050271","since":"2004-03-01","amended_by":"BGBl. I Nr. 10/2004"} -->
@@ -323,11 +323,11 @@ haben.
 (6) Stellt sich nach Beendigung des Vereins (§ 27) heraus, dass (noch weitere) Abwicklungsmaßnahmen erforderlich sind, so ist gemäß §§ 29 Abs. 3 und 4 sowie 30 Abs. 1 bis 5 vorzugehen. Für die Zeit der Nachabwicklung lebt der Verein vorübergehend wieder auf. Die entsprechenden Eintragungen im Vereinsregister sind vorzunehmen; für die Eintragung der Beendigung der Nachabwicklung gilt Abs. 5 letzter Satz sinngemäß.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40029842","since":"2002-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40050272","since":"2006-04-01","amended_by":"BGBl. I Nr. 10/2004"} -->
 
-7. Abschnitt
-Straf-, Übergangs- und Schlussbestimmungen
-Strafbestimmung
+**7. Abschnitt**
+**Straf-, Übergangs- und Schlussbestimmungen**
+**Strafbestimmung**
 § 31. Wer
 - 1. die Errichtung eines Vereins vor Aufnahme einer über die Vereinbarung von Statuten und die allfällige Bestellung der ersten organschaftlichen Vertreter hinausgehenden Vereinstätigkeit nicht gemäß § 11 Abs. 1 anzeigt oder
 - 2. trotz Erklärung der Vereinsbehörde gemäß § 12 Abs. 1 eine Vereinstätigkeit ausübt oder auf der Grundlage geänderter Statuten fortsetzt (§ 14 Abs. 1) oder
@@ -337,6 +337,7 @@ Strafbestimmung
   - b) die organschaftlichen Vertreter des Vereins oder die Vereinsanschrift nicht gemäß § 14 Abs. 2 und 3 bekannt gibt oder
   - c) die freiwillige Auflösung des Vereins nicht gemäß § 28 Abs. 2 anzeigt oder die Veröffentlichung unterlässt (§ 28 Abs. 3) oder
   - d) die Mitteilung der Beendigung der Abwicklung nach freiwilliger Auflösung des Vereins unterlässt (§ 30 Abs. 5 in Verbindung mit § 28 Abs. 2) oder
+  - e) die ZVR-Zahl nicht gemäß § 18 Abs. 3 letzter Satz verwendet oder
 - 5. als Abwickler die Mitteilung der Beendigung der Abwicklung nach freiwilliger Auflösung des Vereins unterlässt (§ 30 Abs. 5)
 begeht - wenn die Tat nicht von den Strafgerichten zu verfolgen ist - eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion von dieser, mit Geldstrafe bis zu 218 Euro, im Wiederholungsfall mit Geldstrafe bis zu 726 Euro zu bestrafen.
 
