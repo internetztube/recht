@@ -781,9 +781,9 @@ des einfachen Brenngeräts anzugeben.
 (5) Der Eigentümer des einfachen Brenngeräts ist verpflichtet, dem Zollamt jede Änderung der im eingereichten Aufriß, in der eingereichten Beschreibung oder im Befundprotokoll angegebenen Verhältnisse, ausgenommen die vorübergehende Verwendung des einfachen Brenngeräts durch einen Abfindungsberechtigten an einem anderen Ort, innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen. Abs. 1 gilt sinngemäß.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12053390","since":"1995-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40072379","since":"2006-04-01","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-§ 62. (1) Wer Alkohol unter Abfindung herstellen will, hat dies bei dem Zollamt, in dessen Bereich Alkohol unter Abfindung hergestellt werden soll, zu beantragen (Abfindungsanmeldung).
+§ 62. (1) Wer Alkohol unter Abfindung herstellen will, hat dies bei dem Zollamt, in dessen Bereich der ordentliche Wohnsitz des Abfindungsberechtigten liegt, zu beantragen (Abfindungsanmeldung). Die Abfindungsanmeldung kann auch auf dem dafür vorgesehenen elektronischen Weg erfolgen.
 (2) Die Abfindungsanmeldung hat zu enthalten:
 - 1. den Namen oder die Firma und die Anschrift des Antragstellers,
 - 2. die Erklärung, daß der Antragsteller in ausreichendem Maße über selbstgewonnene alkoholbildende Stoffe verfügt,
@@ -802,7 +802,7 @@ des einfachen Brenngeräts anzugeben.
 (3) Der Abfindungsanmeldung sind anzuschließen:
 - 1. ein Grundriß der für die Aufbewahrung der selbstgewonnenen alkoholbildenden Stoffe bestimmten Räume und unverbauten Flächen, in dem die Behälter, in denen die Stoffe aufbereitet werden, eingezeichnet sind,
 - 2. die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben.
-Auf diese Unterlagen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
+Wiederkehrende Daten werden als Grunddaten erfasst und können bei nachfolgenden Eingaben des Antragstellers verwendet werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12053391","since":"1995-01-01"} -->
@@ -811,9 +811,9 @@ Auf diese Unterlagen kann in späteren Eingaben des Antragstellers Bezug genomme
 § 63. Der Abfindungsberechtigte hat die auf die Abfindungsmenge entfallende Steuer zu berechnen und den Steuerbetrag in der Abfindungsanmeldung anzugeben. Steht dem Abfindungsberechtigten eine Steuerbefreiung gemäß § 4 Abs. 2 Z 5 zu, ist vor Berechnung der Steuer von der Abfindungsmenge die steuerfreie Alkoholmenge abzuziehen. Der errechnete Steuerbetrag ist bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats bei dem im § 62 Abs. 1 bezeichneten Zollamt zu entrichten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12053392","since":"1995-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40072380","since":"2006-04-01","amended_by":"BGBl. I Nr. 161/2005"} -->
 
-§ 64. (1) Die Herstellung von Alkohol unter Abfindung gilt als bewilligt, wenn das Zollamt nicht innerhalb von drei Tagen nach fristgerechtem Einlangen der Abfindungsanmeldung einen Bescheid nach Abs. 2 oder 3 erläßt.
+§ 64. (1) Die Herstellung von Alkohol unter Abfindung gilt als bewilligt, wenn das Zollamt nicht innerhalb von drei Tagen nach fristgerechtem Einlangen der Abfindungsanmeldung einen Bescheid nach Abs. 2 oder 3 erläßt. Bei elektronischer Anmeldung gilt die Herstellung von Alkohol als bewilligt, wenn das Zollamt nicht bis zu Beginn der Brennfrist den Antrag mittels elektronisch übermittelter Nachricht oder in anderer Weise abweist.
 (2) Das Zollamt hat den Antrag (§ 62) mit Bescheid abzuweisen, wenn
 - 1. gegen die steuerliche Zuverlässigkeit des Antragstellers, bei juristischen Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit einer zu ihrer Vertretung bestellten oder ermächtigten Person, Bedenken bestehen,
 - 2. die Abfindungsanmeldung beim Zollamt verspätet einlangt,
