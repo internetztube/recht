@@ -13,7 +13,7 @@ language_status: "official"
 # Fahrprüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12158896","since":"1998-05-25","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 1","id":"NOR40075595","since":"2006-04-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **1. Abschnitt**
 **Fahrprüfung**
@@ -23,14 +23,16 @@ language_status: "official"
 - 1. die für das Lenken eines Kraftfahrzeuges maßgeblichen kraftfahrrechtlichen Bestimmungen und Verkehrsvorschriften und
 - 2. das für das sichere Lenken von Kraftfahrzeugen maßgebende Verhalten unter Berücksichtigung der technischen Umstände und Gefahren, insbesondere im Hinblick auf Bremswege, Fahrbahnbeschaffenheit, Reaktionsvermögen, Sicherheitsabstand, Sichtverhältnisse und Fahrzeugeigenschaften einschließlich Ladung.
 (2) Die theoretische Fahrprüfung ist computerunterstützt im multiple-choice-Verfahren abzunehmen, wobei die Fragen auf die Eigenart der angestrebten Fahrzeugklasse abzustimmen sind. Die Fragen sind anhand der vom Bundesministerium für Wissenschaft und Verkehr auf Compact-Disc herausgegebenen Prüfungsunterlagen für jeden Kandidaten nach dem Zufallsprinzip zusammenzustellen.
-(3) Die Prüfung hat aus einem Teil mit mindestens zehn allgemeinen Fragen, einschließlich Verkehrszeichen und Vorrangsituationen, und einem Teil mit mindestens fünf klassenspezifischen Fragen jeweils für die angestrebte(n) Klasse(n) zu bestehen, wobei auch noch vertiefte Kenntnisse abgefragt werden können (Zusatzfragen).
+(3) Die Prüfung hat aus einem Teil mit mindestens zehn allgemeinen Fragen, einschließlich Verkehrszeichen und Vorrangsituationen, und einem Teil mit mindestens fünf klassenspezifischen Fragen jeweils für die angestrebte(n) Klasse(n) zu bestehen, wobei auch noch vertiefte Kenntnisse abgefragt werden können (Zusatzfragen). Im Fall der Ausdehnung der Lenkberechtigung für die Klasse B auf die Klassen A oder B+E hat die Prüfung jeweils lediglich aus einem Teil mit mindestens zehn klassenspezifischen Fragen zu bestehen, wobei auch noch vertiefte Kenntnisse abgefragt werden können (Zusatzfragen).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12158898","since":"1998-05-25","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40075597","since":"2006-04-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Beurteilung der theoretischen Fahrprüfung**
 § 2. (1) Eine Frage gilt nur dann als richtig beantwortet, wenn, im Falle daß es auch mehrere richtige Antworten gibt, alle erkannt und markiert worden sind; wird auch nur eine unrichtige Antwort markiert, so gilt die Frage als falsch beantwortet. Die Auswertung der Prüfung erfolgt in Punkten. Wird eine Hauptfrage richtig und die Zusatzfrage falsch beantwortet, so sind die Punkte für die Hauptfrage anzurechnen.
-(2) Alle richtigen Antworten aus den Teilbereichen „Allgemeine Fragen mit Verkehrszeichen und Vorrang“ sowie „Klassenspezifische Fragen“ sind getrennt auszuwerten. Die Prüfung gilt als bestanden, wenn insgesamt mindestens 80 Prozent und für die „Klassenspezifischen Fragen“ mindestens 60 Prozent der höchstmöglichen Punkteanzahl erreicht wurden; bei den „Klassenspezifischen Fragen“ der Klassen C, C+E, D, D+E sowie F (ausgenommen F in Verbindung mit anderen Klassen) und der Unterklassen C1 und C1+E müssen jedoch ebenfalls mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden. Wurde die erforderliche Punkteanzahl auch nur in einem Teilbereich nicht erreicht, so gilt die gesamte Prüfung als nicht bestanden und muß zur Gänze wiederholt werden.
+(2) Alle richtigen Antworten aus den Teilbereichen „Allgemeine Fragen mit Verkehrszeichen und Vorrang“ sowie „Klassenspezifische Fragen“ sind getrennt auszuwerten. Die Prüfung gilt als bestanden, wenn insgesamt mindestens 80 Prozent und für
+die „Klassenspezifischen Fragen“ mindestens 60 Prozent der höchstmöglichen Punkteanzahl erreicht wurden; bei
+den „Klassenspezifischen Fragen“ der Klasse C, C+E, D, D+E sowie F (ausgenommen F in Verbindung mit anderen Klassen) und der Unterklassen C1 und C1+E müssen jedoch mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden. Im Fall der Ausdehnung der Lenkberechtigung für die Klasse B auf die Klassen A oder B+E (§ 1 Abs. 3 zweiter Satz) müssen mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden, damit die Prüfung als bestanden gilt. Wurde die erforderliche Punkteanzahl auch nur in einem Teilbereich nicht erreicht, so gilt die gesamte Prüfung als nicht bestanden und muss zur Gänze wiederholt werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40050720","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
