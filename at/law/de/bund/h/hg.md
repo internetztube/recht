@@ -1,0 +1,136 @@
+---
+title: "Hochschulgesetz 2005"
+short: "HG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 30/2006"
+source_id: "20004626"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Hochschulgesetz 2005
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40075775","since":"2006-04-01"} -->
+
+**2. Abschnitt**
+**Private Pädagogische Hochschulen bzw. private Studienangebote**
+**Anerkennung als private Pädagogische Hochschule bzw. als privater Studiengang, privater Hochschullehrgang oder privater Lehrgang**
+§ 4. (1) Auf Antrag einer vom Bund verschiedene Rechtsperson ist
+- 1. eine Bildungseinrichtung als private Pädagogische Hochschule bzw.
+- 2. ein Studienangebot als privater Studiengang, privater Hochschullehrgang oder privater Lehrgang
+anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspersönlichkeit (§ 3 Abs. 1 Z 4) anzuwenden. Z 2 ist jedoch nicht auf Studienangebote (Lehrgänge) in der Dauer von weniger als einem Semester anzuwenden.
+(2) Die Anerkennung einer Bildungseinrichtung (Abs. 1 Z 1) ist in der beantragten Dauer auszusprechen. Die Anerkennung eines Studienangebotes (Abs. 1 Z 2) ist in der beantragten Dauer, längstens jedoch auf die zweifache Dauer des Studienganges, Hochschullehrganges oder Lehrganges auszusprechen; eine darüber hinausgehende Anerkennung hat auf neuerlichen Antrag für längstens denselben Zeitraum zu erfolgen.
+(3) Sofern nach erfolgter Anerkennung die für diese maßgeblichen Umstände nicht mehr vorliegen, ist das Erlöschen der Anerkennung mit Bescheid auszusprechen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40075776","since":"2006-04-01"} -->
+
+**Voraussetzungen für die Anerkennung**
+§ 5. (1) Die Anerkennung als private Pädagogische Hochschule bzw. als privates Studienangebot (Studiengang, Hochschullehrgang oder Lehrgang) darf nur bei Vorliegen folgender Voraussetzungen erfolgen:
+- 1. die Ausbildung hat in ihren Grundsätzen und in ihrer Qualität jener an öffentlichen Pädagogischen Hochschulen zu entsprechen,
+- 2. an einer privaten Pädagogischen Hochschule sind Studiengänge für das Lehramt für Volksschulen oder für das Lehramt für Hauptschulen und zumindest für ein weiteres Lehramt auf Dauer einzurichten und zu führen,
+- 3. das Lehrpersonal hat wissenschaftlich-berufsfeldbezogen und pädagogisch-didaktisch qualifiziert zu sein,
+- 4. zur Erreichung der Ziele und zur Sicherung der Grundsätze sind die erforderlichen berufsfeldbezogenen Forschungs- und Entwicklungsarbeiten durch die Lehrenden durchzuführen,
+- 5. die Autonomie hat wenigstens der an öffentlichen Pädagogischen Hochschulen zu entsprechen,
+- 6. die Mitbestimmung der Studierenden muss gewährleistet sein,
+- 7. die Anrechenbarkeit von bereits absolvierten Studien (Teilen von Studien) muss gewährleistet sein,
+- 8. die erforderliche Personal-, Raum- und Sachausstattung muss für die Dauer der Anerkennung vorhanden sein.
+(2) Bei der Errichtung einer Pädagogischen Hochschule im Burgenland ist abweichend von Abs. 1 Z 2 zumindest eines der genannten Lehrämter auf Dauer einzurichten und zu führen. Darüber hinaus ist zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen und für Hauptschulen gemäß § 3 und § 8 des Minderheiten-Schulgesetzes für das Burgenland, BGBl. Nr. 641/1994, je ein ergänzendes Studium in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis anzubieten und zu führen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40075777","since":"2006-04-01"} -->
+
+**Anerkennungsverfahren**
+§ 6. (1) Über einen Antrag auf Anerkennung bzw. über das Erlöschen der Anerkennung hat das zuständige Regierungsmitglied durch Bescheid zu erkennen. Der Anerkennungsbescheid hat jedenfalls zu beinhalten:
+- 1. Bezeichnung der Rechtsperson, bei natürlichen Personen deren Personalien,
+- 2. Bezeichnung und Standort der Bildungseinrichtung,
+- 3. Bezeichnung der Studiengänge, Hochschullehrgänge oder Lehrgänge,
+- 4. Bezeichnung des akademischen Grades bzw. der akademischen Bezeichnung, der bzw. die nach Abschluss des Studiums verliehen werden soll,
+- 5. Dauer der Anerkennung.
+(2) Das zuständige Regierungsmitglied hat im Rahmen des Verfahrens zur Anerkennung einer privaten Pädagogischen Hochschule jedenfalls den örtlich zuständigen Landesschulrat und die Landesregierung anzuhören.
+(3) Änderungen von für die Anerkennung maßgeblichen Umständen oder Sachverhalten sind dem zuständigen Regierungsmitglied ohne Aufschub mitzuteilen.
+(4) Im Übrigen sind auf das Anerkennungsverfahren die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, anzuwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40075783","since":"2006-04-01"} -->
+
+**Hochschulrat**
+§ 12. (1) Der Hochschulrat besteht aus fünf Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Pädagogik, der (Berufs-)bildung und der Wissenschaft tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Pädagogischen Hochschule leisten können. Mitglieder des Hochschulrates sind
+- 1. drei von der Bundesministerin bzw. vom Bundesminister für Bildung, Wissenschaft und Kultur zu bestellende Mitglieder,
+- 2. der Amtsführende Präsident bzw. die Amtsführende Präsidentin des Landesschulrates, in dessen bzw. in deren örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat,
+- 3. ein von der Landesregierung zu bestellendes Mitglied.
+(2) Abweichend von Abs. 1 Z 1 bis 3 sind Mitglieder des Hochschulrates der Hochschule für Agrar- und Umweltpädagogik Wien:
+- 1. drei von der Bundesministerin bzw. vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu bestellende Mitglieder, von denen jedenfalls eines dem land- und forstwirtschaftlichen Schulwesen anzugehören hat,
+- 2. ein von der Bundesministerin bzw. vom Bundesminister für Bildung, Wissenschaft und Kultur zu bestellendes Mitglied,
+- 3. ein von der Landwirtschaftskammer Österreich zu bestellendes Mitglied.
+(3) Die Mitgliedschaft im Hochschulrat endet
+- 1. durch Ablauf der Funktionsperiode,
+- 2. durch Verzicht,
+- 3. durch Abberufung,
+- 4. durch Tod.
+(4) Die Funktionsperiode der Mitglieder gemäß Abs. 1 Z 1 und 3 sowie Abs. 2 beträgt fünf Jahre. Eine Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur ein Mal zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Hochschulrates ist für den Rest der Funktionsperiode ein neues Mitglied auf dieselbe Art wie das ausgeschiedene Mitglied zu bestellen.
+(5) Das zuständige Regierungsmitglied kann ein Mitglied des Hochschulrates wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder körperlicher oder geistiger Eignung mit Bescheid von seiner Funktion abberufen. Eine Abberufung setzt übereinstimmende Beschlüsse der Studienkommission und des Rektorats voraus, die beide einer Zweidrittelmehrheit bedürfen.
+(6) Der bzw. die Vorsitzende im Hochschulrat wird durch Wahl mit einfacher Mehrheit aus dem Kreis der Mitglieder festgelegt. Bis zur Wahl des bzw. der Vorsitzenden führt das an Lebensjahren älteste Mitglied des Hochschulrates den Vorsitz.
+(7) Der Hochschulrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Für einen Beschluss ist die unbedingte Mehrheit der abgegebenen gültigen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der oder die Vorsitzende. Die Vertretung eines an einer Beratung oder Beschlussfassung verhinderten Mitgliedes sowie die Übertragung des Stimmrechtes an eine andere Person sind unzulässig. Erforderlichenfalls können andere Personen als Fachleute mit beratender Stimme beigezogen und Ausschüsse eingerichtet werden.
+(8) Das Rektorat, der oder die Vorsitzende der Studienkommission, der oder die Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen und der oder die Vorsitzende der Vertretung der Studierenden an der betreffenden Pädagogischen Hochschule haben das Recht, in den Sitzungen des Hochschulrates zu Tagesordnungspunkten angehört zu werden, die ihren Aufgabenbereich betreffen.
+(9) Der Hochschulrat hat folgende Aufgaben:
+- 1. Ausschreibung der Funktion des Rektors bzw. der Rektorin sowie Durchführung des Auswahlverfahrens und Erstellung eines Dreiervorschlages für die Bestellung durch das zuständige Regierungsmitglied,
+- 2. auf Vorschlag des Rektors bzw. der Rektorin Zuordnung von Aufgabengebieten zu den Funktionen der Vizerektoren bzw. der Vizerektorinnen,
+- 3. Festlegung von Ausbildungsinhalten für die Curricula,
+- 4. Beschlussfassung über den Organisationsplan,
+- 5. Genehmigung der Satzung und der Geschäftsordnung,
+- 6. Betrauung mit der Leitung eines Institutes der Pädagogischen Hochschule gemäß § 16,
+- 7. Beschlussfassung über den Ziel- und Leistungsplan der Pädagogischen Hochschule und Weiterleitung an das zuständige Regierungsmitglied zur Genehmigung,
+- 8. Beschlussfassung über den jährlichen Ressourcenplan der Pädagogischen Hochschule und Weiterleitung an das zuständige Regierungsmitglied zur Genehmigung,
+- 9. Berichtspflicht an das zuständige Regierungsmitglied bei schwerwiegenden Rechtsverstößen von Hochschulorganen sowie bei Gefahr eines schweren wirtschaftlichen Schadens.
+(10) Der Hochschulrat ist berechtigt, sich über alle Angelegenheiten der Pädagogischen Hochschule zu informieren. Die Hochschulorgane sind verpflichtet, dem Hochschulrat alle zweckdienlichen Auskünfte zu erteilen, Geschäftsstücke und Unterlagen über die vom Hochschulrat bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
+(11) Die Mitglieder des Hochschulrats sind bei ihrer Tätigkeit zu entsprechender Sorgfalt verpflichtet. Sie haben Anspruch auf Ersatz der Aufwendungen, die ihnen aus Anlass der Ausübung ihrer Funktion erwachsen. Die näheren Bestimmungen über den Ersatz sind durch Verordnung des zuständigen Regierungsmitglieds zu treffen, in der auch ein pauschalierter Aufwandsersatz festgelegt werden kann.
+(12) Der Hochschulrat hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung festzulegen hat.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40075784","since":"2006-04-01"} -->
+
+**Rektor, Rektorin**
+§ 13. (1) (Anm.: Tritt mit 1.9.2006 in Kraft.)
+(2) (Anm.: Tritt mit 1.9.2006 in Kraft.)
+(3) Die Ausschreibung der Funktion des Rektors bzw. der Rektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die einlangenden Bewerbungen sind dem Dienststellenausschuss zu übermitteln; dieser hat das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Dreiervorschlag für die Bestellung zum Rektor bzw. zur Rektorin vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren.
+(4) (Anm.: Tritt mit 1.10.2007 in Kraft.)
+(5) (Anm.: Tritt mit 1.10.2007 in Kraft.)
+(6) (Anm.: Tritt mit 1.9.2006 in Kraft.)
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40075785","since":"2006-04-01"} -->
+
+**Vizerektoren, Vizerektorinnen**
+§ 14. (1) (Tritt mit 1.10.2006 in Kraft.)
+(2) Die Ausschreibung der Funktion des Vizerektors bzw. der Vizerektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die einlangenden Bewerbungen sind dem Dienststellenausschuss zu übermitteln; dieser hat das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Dreiervorschlag für die Bestellung zum Vizerektor bzw. zur Vizerektorin sowie eine diesbezügliche Stellungnahme des Rektors bzw. der Rektorin vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren.
+(3) (Anm.: Tritt mit 1.10.2007 in Kraft.)
+(4) (Anm.: Tritt mit 1.10.2006 in Kraft.)
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40075791","since":"2006-04-01"} -->
+
+**Ausschreibung**
+§ 20. (1) Die Funktionen des Rektors bzw. der Rektorin (§ 13) und der Vizerektoren bzw. der Vizerektorinnen (§ 14) sowie die Planstellen für Bundeslehrer bzw. Bundeslehrerinnen und Bundesvertragslehrer bzw. Bundesvertragslehrerinnen (§ 18) sind im Amtsblatt zur Wiener Zeitung auszuschreiben. Die Ausschreibung kann zusätzlich auf andere geeignete Weise erfolgen.
+(2) Die Ausschreibung hat jedenfalls zu enthalten:
+- 1. die dienstrechtlichen Erfordernisse,
+- 2. die besonderen Kenntnisse und Fähigkeiten, die für die Erfüllung der mit der Funktion, der Planstelle oder des Arbeitsplatzes verbundenen Anforderungen erwartet werden,
+- 3. – im Fall des Rektors bzw. der Rektorin – die Voraussetzungen des § 13 Abs. 2,
+- 4. – im Fall des Vizerektors bzw. der Vizerektorin – das vom Hochschulrat der Funktion zugewiesene Aufgabengebiet,
+- 5. die Art des Auswahlverfahrens,
+- 6. die Einreichungsstelle für die Bewerbungen und
+- 7. die Bewerbungsfrist, die nicht weniger als einen Monat betragen darf.
+(3) Auf die Ausschreibung der Planstellen des Verwaltungspersonals ist das Ausschreibungsgesetz 1989, BGBl. Nr. 85, anzuwenden.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40075854","since":"2006-04-01"} -->
+
+**Gründung der Pädagogischen Hochschulen**
+§ 83. (1) Insofern § 80 ein früheres In-Kraft-Treten als den 1. Oktober 2007 vorsieht, haben die in diesen Bestimmungen genannten Organe abweichend von den sonstigen Befugnissen auf Grund dieses Bundesgesetzes alle für die Vorbereitung des Studienbetriebes ab 1. Oktober 2007 erforderlichen Maßnahmen, die für eine unverzügliche Aufnahme der Tätigkeiten der Pädagogischen Hochschule erforderlich sind, zu setzen.
+(2) Die mit 1. September 2006 zu bestellenden Rektoren bzw. Rektorinnen tragen bis zum Ablauf des 30. September 2007 die Funktionsbezeichnung „Gründungsrektor“ bzw. „Gründungsrektorin“ und gelten ab 1. Oktober 2007 für ihre erste Funktionsperiode als zum Rektor bzw. zur Rektorin bestellt.
+(3) Abs. 2 findet hinsichtlich der mit 1. Oktober 2006 zu bestellenden Vizerektoren bzw. Vizerektorinnen sowie für das Rektorat sinngemäß Anwendung.
+(4) Die mit 1. Oktober 2006 einzurichtende Studienkommission ist bis zum Ablauf des 30. September 2007 als „Gründungs-Studienkommission“ einzurichten, wobei die Vertreter bzw. die Vertreterinnen des Lehrpersonals aus dem Lehrpersonal derjenigen Akademien zu wählen sind, die mit Wirksamkeit des 1. Oktober 2007 der betreffenden Pädagogischen Hochschule zuzurechnen sein werden.
+(5) Anträge auf Anerkennung gemäß § 4 Abs. 1 Z 1 und 2 dürfen bereits von dem der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag an eingereicht werden. Anerkennungsbescheide gemäß § 6 können vor dem In-Kraft-Treten dieses Bundesgesetzes erlassen werden, sie dürfen jedoch frühestens mit 1. Oktober 2007 rechtswirksam werden.
