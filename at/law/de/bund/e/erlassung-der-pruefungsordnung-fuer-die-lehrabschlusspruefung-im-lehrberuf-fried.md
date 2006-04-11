@@ -80,10 +80,10 @@ handelsübliche Pflanzen.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12073362","since":"1982-04-27","amended_by":"BGBl. Nr. 183/1982"} -->
+<!-- {"label":"§ 5","id":"NOR40077094","since":"2006-04-11","amended_by":"BGBl. II Nr. 147/2006"} -->
 
 **Zusatzprüfung**
-§ 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Landschaftsgärtner (Garten- und Grünflächengestalter) kann eine Zusatzprüfung im Lehrberuf Friedhofs- und Ziergärtner abgelegt werden. Diese hat den Gegenstand „Fachgespräch“ zu umfassen.
+§ 5. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Landschaftsgärtner (Garten- und Grünflächengestalter) oder im Lehrberuf Garten- und Grünflächengestaltung kann eine im Vergleich zu § 27 Abs. 2 des Berufsausbildungsgesetzes eingeschränkte Zusatzprüfung im Lehrberuf Friedhofs- und Ziergärtner abgelegt werden. Diese erstreckt sich auf das Fachgespräch.
 (2) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf „Blumenbinder und -händler (Florist)“ kann eine Zusatzprüfung im Lehrberuf Friedhofs- und Ziergärtner abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
 (3) Für die Zusatzprüfung gemäß Abs. 1 gilt § 2 Abs. 4 bis 6 sinngemäß.
 (4) Für die Zusatzprüfung gemäß Abs. 2 gilt § 2 sinngemäß.
