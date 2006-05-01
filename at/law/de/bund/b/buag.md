@@ -100,20 +100,20 @@ Parkettlegerbetriebe;
 - h) Zeiten von Truppenübungen gemäß § 28 Abs. 2 des Wehrgesetzes 1990, BGBl. Nr. 305, in der Dauer von höchstens 60 Tagen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40040259","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40068664","since":"2006-05-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
-Anwartschaftswoche
-§ 6. (1) Als Anwartschaftswoche gilt eine Kalenderwoche, in die Beschäftigungszeiten nach § 5 fallen, sofern diese nicht weniger als 30 Stunden betragen.
-(2) Für Arbeitnehmer, deren regelmäßige wöchentliche Arbeitszeit auf Grund einer Vereinbarung abweichend von der für die Arbeitnehmer des Betriebes sonst geltenden regelmäßigen wöchentlichen Arbeitszeit weniger als 30 Stunden beträgt, gilt eine Kalenderwoche auch dann als Anwartschaftswoche, wenn in sie Beschäftigungszeiten nach § 5 fallen, die insgesamt nicht kürzer sind als das vereinbarte Ausmaß der wöchentlichen Arbeitszeit.
-(3) Die Voraussetzung des Abs. 1 gilt auch in jenen Fällen als erfüllt, in denen auf Grund anderer Verteilung der Normalarbeitszeit in einzelnen Kalenderwochen weniger als 30 Stunden oder wegen Zeitausgleichs gar nicht gearbeitet wird.
-(4) Für Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a, die im Kalenderjahr mehr als 47 Anwartschaftswochen (§ 6) erworben haben, gilt:
+**Anwartschaftswoche**
+§6. (1) Als Anwartschaftswoche gilt eine Kalenderwoche, in die an fünf Arbeitstagen Beschäftigungszeiten nach §5 fallen.
+(2) Die Voraussetzung des Abs.1 gilt auch in jenen Fällen als erfüllt, in denen auf Grund einer anderen Verteilung der Normalarbeitszeit an weniger oder an mehr als fünf Arbeitstagen gearbeitet wird.
+(3) Beschäftigungszeiten, die wegen des Beginns oder Endes des Arbeitsverhältnisses bzw. des Zeitraums nach §5 lit.c während der Kalenderwoche oder wegen des Entfalls von einzelnen Arbeitstagen, an denen keine Entgeltpflicht des Arbeitgebers besteht, keine volle Kalenderwoche umfassen, werden mit anderen solchen Beschäftigungszeiten zusammengerechnet und daraus entstehende volle Anwartschaftswochen berücksichtigt.
+(4) Für Arbeitnehmer in Betrieben gemäß §2 Abs.2a, die im Kalenderjahr mehr als 47 Anwartschaftswochen (§6) erworben haben, gilt:
 - 1. Die 52. Kalenderwoche ist keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung, sofern im folgenden nicht anderes bestimmt ist.
-- 2. Fallen in die 52. Kalenderwoche Beschäftigungszeiten nach § 5 lit. b oder h, so ist die letzte vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
-- 3. Wird das Arbeitsverhältnis vor der 52. Kalenderwoche beendet, so ist die letzte der Beendigung des Arbeitsverhältnisses vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
-(5) Für Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a, die in zwei aufeinander folgenden Kalenderjahren mehr als 47 Anwartschaftswochen (§ 6) erworben haben, gilt:
+- 2. Fallen in die 52. Kalenderwoche Beschäftigungszeiten nach §5 lit.b oder h, so ist die letzte vorangehende Beschäftigungswoche (§6 in Verbindung mit §5 lit.a und lit.c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+- 3. Wird das Arbeitsverhältnis vor der 52. Kalenderwoche beendet, so ist die letzte der Beendigung des Arbeitsverhältnisses vorangehende Beschäftigungswoche (§6 in Verbindung mit §5 lit.a und lit.c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+(5) Für Arbeitnehmer in Betrieben gemäß §2 Abs.2a, die in zwei aufeinander folgenden Kalenderjahren mehr als 47 Anwartschaftswochen (§6) erworben haben, gilt:
 - 1. Die 52. Kalenderwoche im zweiten Kalenderjahr ist keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung, sofern im folgenden nicht anderes bestimmt ist.
-- 2. Fallen in die 52. Kalenderwoche im zweiten Kalenderjahr Beschäftigungszeiten nach § 5 lit. b oder h, so ist die letzte vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
-- 3. Wird das Arbeitsverhältnis vor der 52. Kalenderwoche im zweiten Kalenderjahr beendet, so ist die letzte der Beendigung des Arbeitsverhältnisses vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+- 2. Fallen in die 52. Kalenderwoche im zweiten Kalenderjahr Beschäftigungszeiten nach §5 lit.b oder h, so ist die letzte vorangehende Beschäftigungswoche (§6 in Verbindung mit §5 lit.a und lit.c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+- 3. Wird das Arbeitsverhältnis vor der 52. Kalenderwoche im zweiten Kalenderjahr beendet, so ist die letzte der Beendigung des Arbeitsverhältnisses vorangehende Beschäftigungswoche (§6 in Verbindung mit §5 lit.a und lit.c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40040260","since":"2001-07-02","amended_by":"BGBl. I Nr. 44/2000"} -->
@@ -319,12 +319,12 @@ Ersatzweiser Anspruch des Arbeitnehmers
 (3) Die Urlaubs- und Abfertigungskasse, Sachbereich Winterfeiertagsvergütung, hat einen Beitrag an die Gebarung Arbeitsmarktpolitik zu zahlen, der der Summe der Abschläge gemäß Abs. 1 Z 2 in einem Geschäftsjahr entspricht. Der Beitrag ist mit Abschluß des Geschäftsjahres (1. April) zu entrichten.
 
 ## § 13k
-<!-- {"label":"§ 13k","id":"NOR40040279","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
+<!-- {"label":"§ 13k","id":"NOR40068665","since":"2006-05-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
 Zuschlag für Winterfeiertage
 § 13k. (1) Der Arbeitgeber hat für jeden Arbeitnehmer in den Zuschlagszeiträumen von April bis November (§ 22 Abs. 4) einen Zuschlag zum Lohn für den Sachbereich der Winterfeiertagsregelung zu entrichten.
 (2) Die Zuschläge sind für jede in diesen Zeitraum fallende Anwartschaftswoche, ausgenommen für Zeiten der Truppenübungen (§ 5 lit. h) zu entrichten. Die vom Arbeitgeber nicht zu leistenden Zuschläge sind von der Urlaubs- und Abfertigungskasse selbst zu entrichten.
-(3) Für die Berechnung, Vorschreibung und Einhebung des Zuschlages für den Sachbereich der Winterfeiertagsregelung gelten im übrigen die Bestimmungen für den Zuschlag für den Sachbereich der Urlaubsregelung (§§ 21a Abs. 3 bis 7, 22, 23, 25, 25a, 27, 28, 29) sinngemäß.
+(3) Für die Berechnung, Vorschreibung und Einhebung des Zuschlages für den Sachbereich der Winterfeiertagsregelung gelten im übrigen die Bestimmungen für den Zuschlag für den Sachbereich der Urlaubsregelung (§§ 21a Abs. 2 letzter Satz und Abs. 3 bis 7, 22, 23, 25, 25a, 27, 28, 29) sinngemäß.
 (4) Der Zuschlag gemäß Abs. 1 ist jährlich auf Antrag der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitnehmer und der Arbeitgeber durch Verordnung des Bundesministers für Arbeit und Soziales unter Berücksichtigung des Betriebsergebnisses des vorjährigen Rechnungsabschlusses für den Rechnungskreis der Winterfeiertagsvergütung, des voraussichtlichen Leistungsaufwandes des laufenden Jahres und des Folgejahres festzusetzen, wobei eine Durchschnittsbetrachtung hinsichtlich der zeitlichen Lage der Winterfeiertage anzustellen ist. Dabei sind auch administrative Kosten (Sach- und Personalkosten) in Höhe von 2% des Gesamtaufwandes an administrativen Kosten zu berücksichtigen.
 (5) Zur Durchführung der Winterfeiertagsregelung hat die Urlaubskasse einen eigenen Sachbereich einzurichten, der von den Organen des Sachbereichs der Urlaubsregelung unter sinngemäßer Anwendung der für diesen geltenden Bestimmungen zu verwalten ist. Als Geschäftsjahr gilt in diesem Sachbereich jeweils der Zeitraum von 1. April bis 31. März.
 
@@ -414,31 +414,31 @@ Aufgaben der Verwaltungsorgane
 (4) Die Urlaubs- und Abfertigungskasse hat der Mitarbeitervorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40040288","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 21a","id":"NOR40068667","since":"2006-05-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
-Zuschlagsentrichtung
+**Zuschlagsentrichtung**
 § 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 zu entrichten.
-(2) Für den Sachbereich der Urlaubsregelung sind die Zuschläge für jede Anwartschaftswoche, ausgenommen für Zeiten des Urlaubes (§ 4) und der Truppenübungen (§ 5 lit. h), für den Sachbereich der Abfertigungsregelung die Zuschläge für jede Kalenderwoche (Beschäftigungswoche), ausgenommen für Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes (§ 4 Abs. 3 lit. b) und der Truppenübungen (§ 5 lit. h), zu entrichten. Die vom Arbeitgeber nicht zu leistenden Zuschläge sind von der Urlaubs- und Abfertigungskasse selbst zu leisten.
+(2) Für den Sachbereich der Urlaubsregelung sind die Zuschläge für jede Anwartschaftswoche, ausgenommen für Zeiten des Urlaubes (§ 4) und der Truppenübungen (§ 5 lit. h), für den Sachbereich der Abfertigungsregelung die Zuschläge für jede Kalenderwoche (Beschäftigungswoche), ausgenommen für Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes (§ 4 Abs. 3 lit. b) und der Truppenübungen (§ 5 lit. h), zu entrichten. Die vom Arbeitgeber nicht zu leistenden Zuschläge sind von der Urlaubs- und Abfertigungskasse selbst zu leisten. Für Teile von Anwartschaftswochen (Beschäftigungswochen) nach § 6 Abs. 3 sowie Teile von Anwartschaftswochen, die aus dem Ende oder Beginn des Kalendermonats in dieser Woche entstehen, sind tageweise Zuschläge zu leisten, wobei für jeden Arbeitstag ein Fünftel des Wochenzuschlags zu leisten ist.
 (3) Der Berechnung der für den einzelnen Arbeitnehmer zu leistenden Zuschläge ist, soweit es den Zuschlag für den Sachbereich der Urlaubsregelung betrifft, der um 25 vH, soweit es den Zuschlag für den Sachbereich der Abfertigungsregelung betrifft, der um 20 vH erhöhte kollektivvertragliche Stundenlohn zugrunde zu legen, der sich für den einzelnen Arbeitnehmer auf Grund der gesetzlichen oder vertraglich vereinbarten wöchentlichen Arbeitszeit für die Arbeitsstunde ergibt. Besteht keine kollektivvertragliche Regelung des Stundenlohnes, gilt der vereinbarte Stundenlohn als Berechnungsbasis.
-(4) Ist vertraglich eine kürzere wöchentliche Arbeitszeit als 30 Stunden vereinbart, so ist der gemäß Abs. 3 erhöhte kollektivvertragliche Stundenlohn mit der Anzahl der für den Arbeitnehmer auf Grund der Vereinbarung geltenden wöchentlichen Arbeitsstunden zu multiplizieren und das Produkt durch die Anzahl der für die übrigen Arbeitnehmer des Betriebes geltenden regelmäßigen wöchentlichen Arbeitsstunden zu dividieren.
+(4) Unterschreitet die vereinbarte Wochenarbeitszeit im Durchschnitt die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit (Teilzeitvereinbarung), so ist der gemäß Abs. 3 erhöhte kollektivvertragliche Stundenlohn mit der Anzahl der für den Arbeitnehmer auf Grund der Vereinbarung geltenden wöchentlichen Arbeitsstunden zu multiplizieren und das Produkt durch die Anzahl der für die übrigen Arbeitnehmer des Betriebes geltenden regelmäßigen wöchentlichen Arbeitsstunden zu dividieren.
 (5) War der Arbeitnehmer in einer Anwartschaftswoche mehr als die Hälfte der gesetzlichen oder vertraglich vereinbarten Arbeitszeit im Akkord oder Leistungslohn (§ 96 Abs. 1 Z 4 des Arbeitsverfassungsgesetzes) beschäftigt, so ist der Berechnung des Zuschlages für den Sachbereich der Urlaubsregelung, sofern durch Kollektivvertrag nicht anderes bestimmt wird, die Bestimmung des Abs. 3 zugrunde zu legen.
 (6) Der Zuschlag nach Abs. 5 ist auch für die Dauer des Krankenstandes eines Arbeitnehmers zu entrichten (§ 5 lit. c), sofern der Arbeitnehmer in der dem Krankenstand vorausgehenden Anwartschaftswoche mehr als die Hälfte der gesetzlichen oder vertraglich vereinbarten Arbeitszeit im Akkord beschäftigt war.
 (7) Die Berechnung der Zuschläge für Zeiten, die die Urlaubs- und Abfertigungskasse gemäß Abs. 2 selbst zu leisten hat, richtet sich nach den Zuschlägen, die zuletzt vom Arbeitgeber zu entrichten waren.
-(8) Die für den einzelnen Arbeitnehmer pro Anwartschaftswoche bzw. Kalenderwoche (Beschäftigungswoche) zu berechnenden Zuschlagsleistungen sind in Euro, gerundet auf zwei Dezimalstellen, zu berechnen.
+(8) Die für den einzelnen Arbeitnehmer zu berechnenden Zuschlagsleistungen sind in Euro, gerundet auf zwei Dezimalstellen, zu berechnen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40040289","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+<!-- {"label":"§ 22","id":"NOR40068668","since":"2006-05-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
-ABSCHNITT V
-VERFAHRENSVORSCHRIFTEN
-Meldepflicht; Vorschreibung der Zuschlagsleistungen
+**ABSCHNITT V**
+**VERFAHRENSVORSCHRIFTEN**
+**Meldepflicht; Vorschreibung der Zuschlagsleistungen**
 § 22. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 1 Abs. 1 beschäftigt, hat diese bei Aufnahme einer Tätigkeit nach den §§ 1 bis 3 unter Bekanntgabe aller für die Berechnung der Zuschläge (§ 21a) maßgebenden Lohnangaben der Urlaubs- und Abfertigungskasse binnen zwei Wochen zu melden.
 (2) In der Folge hat der Arbeitgeber für jeden Zuschlagszeitraum von jedem beschäftigten Arbeitnehmer alle für die Berechnung der Zuschläge maßgebenden Lohnangaben und deren Veränderungen einschließlich des allfälligen Beginns und Endes des Arbeitsverhältnisses der Urlaubs- und Abfertigungskasse zwischen dem
 1. und 15. des dem Zuschlagszeitraum folgenden Monats mittels der ihm von der Urlaubs- und Abfertigungskasse übermittelten Vordrucke zu melden.
 (3) Beschäftigt der Arbeitgeber keine Arbeitnehmer im Sinne des § 1 Abs. 1 mehr, so hat er diesen Umstand der Urlaubs- und Abfertigungskasse bekanntzugeben. Werden nur saisonbedingt vorübergehend keine Arbeitnehmer mehr beschäftigt, so besteht die Verpflichtung zur Meldung gemäß Abs. 2 in Form einer Leermeldung bis zur Dauer von vier Zuschlagszeiträumen weiter.
-(4) Der Zuschlagszeitraum umfaßt die Kalenderwoche, in die der Erste eines Monats fällt, und die folgenden vollen Kalenderwochen des Monats. Der Umfang des Zuschlagszeitraumes kann durch Verordnung des Bundesministers für soziale Verwaltung anders festgesetzt werden, wenn die überwiegende Zahl der diesem Bundesgesetz unterliegenden Betriebe (Unternehmungen) einen anderen Zeitraum der Lohnverrechnung zugrunde legt.
+(4) Der Zuschlagszeitraum umfasst jeweils einen Kalendermonat.
 (5) Die Urlaubs- und Abfertigungskasse hat für den Zuschlagszeitraum die Zuschlagsleistungen auf Grund der Meldung des Arbeitgebers zu errechnen. Bei Nichteinhaltung der Meldepflicht kann die Urlaubs- und Abfertigungskasse die Zuschlagsleistungen des Arbeitgebers unter Zugrundelegung der letzten erstatteten Meldung oder auf Grund eigener Ermittlungen errechnen.
-(6) Der Arbeitgeber ist verpflichtet, anläßlich der auf die Zusendung der Vorschreibung über die Zuschlagsleistungen folgenden Lohnauszahlung dem Arbeitnehmer den für ihn bestimmten Abschnitt der Vorschreibung auszufolgen. Diese Verpflichtung gilt bei einem Arbeitgeber, der sich bei der Lohnverrechnung einer Datenverarbeitungsanlage bedient, als erfüllt, wenn die in diesem Abschnitt vorgesehenen Daten dem Arbeitnehmer auf andere geeignete Weise laufend zur Kenntnis gebracht werden. Scheidet der Arbeitnehmer vor der Zusendung der Vorschreibung an den Arbeitgeber aus dem Arbeitsverhältnis aus, so hat der Arbeitgeber diesen Abschnitt drei Monate vom Zusendungstermin an aufzubewahren und auf Verlangen des Arbeitnehmers diesem auszufolgen.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 104/2005)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40040290","since":"1989-08-01","amended_by":"BGBl. Nr. 363/1989"} -->
@@ -447,11 +447,12 @@ Meldepflicht; Vorschreibung der Zuschlagsleistungen
 § 23. Dem Arbeitnehmer, dem Betriebsrat, der Urlaubs- und Abfertigungskasse und der Aufsichtsbehörde sind auf Verlangen Einsicht in die für die Berechnung der Zuschlagsleistung maßgebenden Lohnaufzeichnungen (Lohnkontoblätter, Lohnlisten, Lohnsteuerkarten, An- und Abmeldungen zur Krankenversicherung, Urlaubs- und Abfertigungskarten, Melde- und Zuschlagsverrechnungslisten und dergleichen) zu gewähren. Der Urlaubs- und Abfertigungskasse ist vom Arbeitgeber überdies die Einsicht in sämtliche Unterlagen betreffend das besondere Konto für Urlaubsentgelte gemäß § 8 Abs. 3 zu gewähren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40040291","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+<!-- {"label":"§ 24","id":"NOR40068669","since":"2006-05-01","amended_by":"BGBl. I Nr. 104/2005"} -->
 
-Urlaubs- und Abfertigungskarte
-§ 24. (1) Die Urlaubs- und Abfertigungskasse hat für jeden Arbeitnehmer eine Urlaubs- und Abfertigungskarte auszustellen. Diese hat außer dem Namen und Geburtsdatum insbesondere das für jeden Arbeitnehmer vorbehaltende Kennzeichnen und das Ausstellungsdatum zu enthalten. Der Arbeitgeber ist verpflichtet, bei der Erstattung der Meldung gemäß § 22 Abs. 2 sich dieser Angaben zu bedienen.
-(2) Die Urlaubs- und Abfertigungskarte ist für die Dauer des Arbeitsverhältnisses vom Arbeitgeber zu verwahren. Bei Beendigung des Arbeitsverhältnisses ist die Urlaubs- und Abfertigungskarte nach Eintragung der Dauer des Arbeitsverhältnisses dem Arbeitnehmer gegen Bestätigung mit den Arbeitspapieren auszufolgen. Der Arbeitnehmer hat die Urlaubs- und Abfertigungskarte dem neuen Arbeitgeber zu übergeben.
+**Arbeitnehmerinformation**
+§ 24. Die Urlaubs- und Abfertigungskasse hat jeden Arbeitnehmer insbesondere über folgende Punkte vierteljährlich zu informieren:
+- 1. Beschäftigungszeiten, die im abgelaufenen Quartal anspruchsbegründend bei der Bauarbeiter-Urlaubs- und Abfertigungskasse erfasst wurden,
+- 2. Ansprüche und Anwartschaften, die aus den erfassten Beschäftigungszeiten zum Quartalsende resultieren.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40040292","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
