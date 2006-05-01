@@ -97,10 +97,10 @@ sowie der Marken, hinsichtlich der eine Teilnahme an diesem System erfolgt ist, 
 (3) Hersteller oder Importeure haben sämtliche zurückgenommene Altfahrzeuge spätestens bis zum Ende des auf die Rücknahme folgenden Kalenderjahres gänzlich zu verwerten oder zu beseitigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40037121","since":"2002-11-06"} -->
+<!-- {"label":"§ 8","id":"NOR40077247","since":"2006-05-01","amended_by":"BGBl. II Nr. 184/2006"} -->
 
 **Kennzeichnungsnormen und Demontageinformationen**
-§ 8. (1) Hersteller oder Importeure haben, in Absprache mit der Werkstoff- und Zulieferindustrie, Kennzeichnungsnormen für Bauteile und Werkstoffe zu verwenden, insbesondere um die Identifizierung derjenigen Bauteile und Werkstoffe zu erleichtern, die wieder verwendet oder verwertet werden können.
+§ 8. (1) Hersteller oder Importeure haben, in Absprache mit der Werkstoff- und Zulieferindustrie, insbesondere die Kennzeichnungsnormen gemäß Anlage 6 für Bauteile und Werkstoffe zu verwenden, vor allem um die Identifizierung derjenigen Bauteile und Werkstoffe zu erleichtern, die wiederverwendet oder verwertet werden können.
 (2) Hersteller oder Importeure haben für jeden in Verkehr gesetzten neuen Fahrzeugtyp binnen sechs Monaten nach Inverkehrbringen Demontageinformationen bereitzustellen. In diesen Informationen sind, insbesondere im Hinblick auf die Erreichung der Ziele gemäß § 7,
 - 1. die einzelnen Fahrzeugbauteile und -werkstoffe und
 - 2. die Stellen, an denen sich gefährliche Stoffe im Fahrzeug befinden,
@@ -161,10 +161,16 @@ Pflichten anderer Anfallstellen von Altfahrzeugen und Altbauteilen
 (2) Sämtliche angefallene Altfahrzeuge oder Altbauteile sind spätestens bis zum Ende des auf den Zeitpunkt des Anfalls folgenden Kalenderjahres zu verwerten oder zu beseitigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40037130","since":"2002-11-06"} -->
+<!-- {"label":"§ 13","id":"NOR40077248","since":"2006-05-01","amended_by":"BGBl. II Nr. 184/2006"} -->
 
 **Umsetzung**
-§ 13. Durch diese Verordnung wird die Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 269 vom 21. Oktober 2000 S 34, umgesetzt.
+§ 13. Durch diese Verordnung werden
+- 1. die Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 269 vom 21.10.2000 S. 34,
+- 2. die Entscheidung 2002/151/EG über Mindestanforderungen für den gemäß Artikel 5 Absatz 3 der Richtlinie 2000/53/EG über Altfahrzeuge ausgestellten Verwertungsnachweis, ABl. Nr. L 50 vom 21.02.2002 S. 94,
+- 3. die Entscheidung 2005/438/EG zur Änderung des Anhangs II der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 152 vom 15.06.2005 S. 19,
+- 4. die Entscheidung 2005/673/EG zur Änderung des Anhangs II der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 254 vom 30.09.2005 S. 69, und
+- 5. die Entscheidung 2003/138/EG zur Festlegung von Kennzeichnungsnormen für Bauteile und Werkstoffe gemäß der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 53 vom 28.02.2003 S. 58,
+umgesetzt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40065174","since":"2005-06-11","amended_by":"BGBl. II Nr. 168/2005"} -->
@@ -211,147 +217,142 @@ Pflichten anderer Anfallstellen von Altfahrzeugen und Altbauteilen
 | 5.5. | Die metallreiche Shredderleichtfraktion ist einer weiteren Behandlung zur Rückgewinnung von Metallfraktionen zuzuführen. |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40037133","since":"2002-11-06"} -->
+<!-- {"label":"Anl. 2","id":"NOR40077250","since":"2006-05-01","amended_by":"BGBl. II Nr. 184/2006"} -->
 
 Anlage 2
 Von § 4 ausgenommene Werkstoffe und Bauteile
 ____________________________________________________________________
-Anwendungsbereich Zu kennzeichnen
-Werkstoffe und Bauteile und Befristung oder auf andere
-der Ausnahme Weise kenntlich
-zu machen (§ 4
+Werkstoffe und Bauteile Anwendungs- Zu kennzeichnen
+bereich und oder auf andere
+Befristung der Weise kenntlich
+Ausnahme zu machen (§ 4
 Abs. 3)
 ____________________________________________________________________
-Blei als Bestandteil einer Legierung
-1. Stahl für
-Bearbeitungszwecke und
-feuerverzinkter Stahl mit
-einem Bleianteil von bis zu
-0,35 Gewichtsprozent
+Blei als Bestandteil einer
+Legierung
 ____________________________________________________________________
-2. a) Aluminium für 1. Juli 2005
-Bearbeitungszwecke mit
-einem Bleianteil von bis
-zu 2 Gewichtsprozent
-b) Aluminium für 1. Juli 2008
-Bearbeitungszwecke mit
-einem Bleianteil von
-1 Gewichtsprozent
+1. Stahl für Bearbeitungszwecke
+und feuerverzinkter Stahl
+mit einem Bleianteil von bis
+zu 0,35 Gewichtsprozent
+____________________________________________________________________
+2. a) Aluminium für 1. Juli 2008
+Bearbeitungszwecke mit einem
+Bleianteil von bis zu
+1,5 Gewichtsprozent
+____________________________________________________________________
+2. b) Aluminium für
+Bearbeitungszwecke mit einem
+Bleianteil von bis zu
+0,4 Gewichtsprozent
 ____________________________________________________________________
 3. Kupferlegierung mit einem
 Bleianteil von bis zu
 4 Gewichtsprozent
 ____________________________________________________________________
-4. Blei-/Bronze-Lagerschalen
-und -Buchsen
+4. Lagerschalen und –buchsen 1. Juli 2008
 ____________________________________________________________________
-Blei und Bleiverbindungen in Bauteilen
+Blei und Bleiverbindungen in
+Bauteilen
 ____________________________________________________________________
-5. Batterien ×
+5. Batterien X
 ____________________________________________________________________
-6. Schwingungsdämpfer ×
+6. Schwingungsdämpfer X
 ____________________________________________________________________
-7. Auswuchtgewichte Vor dem ×
-1. Juli 2003
-typgenehmigte
-Fahrzeuge und
-Auswuchtgewichte,
-die zur Wartung
-dieser Fahrzeuge
-bestimmt sind:
-1. Juli 2005
-____________________________________________________________________
-8. Vulkanisierungsmittel und 1. Juli 2005
+7. a) Vulkanisierungsmittel und 1. Juli 2006
 Stabilisatoren für
 Elastomere in Anwendungen
 der Flüssigkeitshandhabung
-und der Kraftübertragung
+und der Kraftübertragung mit
+einem Bleianteil von bis zu
+0,5 Gewichtsprozent
 ____________________________________________________________________
-9. Stabilisator in 1. Juli 2005
-Schutzanstrichen
+7. b) Haftvermittler für
+Elastomere in Anwendungen
+der Kraftübertragung mit
+einem Bleianteil von bis zu
+0,5 Gewichtsprozent
 ____________________________________________________________________
-10. Kohlebürsten für Vor dem
-Elektromotoren 1. Juli 2003
-typgenehmigte
-Fahrzeuge und
-Kohlebürsten für
-Elektromotoren,
-die zur Wartung
-dieser Fahrzeuge
-bestimmt sind:
-1. Jänner 2005
-____________________________________________________________________
-11. Lötmittel in elektronischen × *1)
+8. Lötmittel in elektronischen X *1)
 Leiterplatten und sonstigen
 elektrischen Anwendungen
 ____________________________________________________________________
-12. Kupfer in Bremsbelägen mit Vor dem ×
-einem Bleianteil von mehr 1. Juli 2003
-als 0,5 Gewichtsprozent typgenehmigte
-Fahrzeuge und
-Wartung dieser
-Fahrzeuge:
-1. Juli 2004
+9. Kupfer in Reibmaterialien 1. Juli 2007 X
+der Bremsbeläge mit einem
+Bleianteil von über
+0,4 Gewichtsprozent
 ____________________________________________________________________
-13. Ventilsitze Motortypen, die
-vor dem 1. Juli
-2003 entwickelt
-wurden: 1. Juli
-2006
+10. Ventilsitze Für
+Motortypen,
+die vor dem
+1. Juli 2003
+entwickelt
+wurden:
+1. Juli 2007
 ____________________________________________________________________
-14. Elektrische Bauteile, die × *2) (für
+11. Elektrische Bauteile, die X *1) (für
 Blei gebunden in einer andere als
-Glas- oder Keramik-Matrix piezoelektri-
-enthalten, ausgenommen Glas sche Bauteile
-in Glühlampen und die in Motoren)
-Glasur von Zündkerzen
+Glas- oder Keramikmatrix piezoelek-
+enthalten, ausgenommen Glas trische
+in Glühlampen und die Glasur Bauteile in
+von Zündkerzen Motoren)
 ____________________________________________________________________
-15. Glas in Glühlampen und 1. Jänner 2005
-Glasur von Zündkerzen
-____________________________________________________________________
-16. Pyrotechnische 1. Juli 2007
-Auslösegeräte
+12. Pyrotechnische Auslösegeräte Vor dem 1. Juli
+2006 typgenehmigte
+Fahrzeuge und
+Ersatzauslöse-
+geräte für
+diese
+Fahrzeuge
 ____________________________________________________________________
 Sechswertiges Chrom
 ____________________________________________________________________
-17. Korrosionsschutzschichten 1. Juli 2007
+13. a) Korrosionsschutzschichten 1. Juli 2007
 ____________________________________________________________________
-18. Absorptionskühlschränke in ×
+13. b) Korrosionsschutzschichten 1. Juli 2008
+für Schrauben und Muttern zur
+Befestigung von Teilen des
+Fahrzeuggestells
+____________________________________________________________________
+14. Absorptionskühlschränke in X
 Wohnmobilen
 ____________________________________________________________________
 Quecksilber
 ____________________________________________________________________
-19. Entladungslampen und ×
+15. Entladungslampen und X
 Instrumententafelanzeigen
 ____________________________________________________________________
-Cadmium
+Kadmium
 ____________________________________________________________________
-20. Dickschichtpasten 1. Juli 2006
+16. Dickschichtpasten 1. Juli 2006
 ____________________________________________________________________
-21. Batterien für 31. Dezember ×
-Elektrofahrzeuge 2005; nach dem
-31. Dezember 2005
-dürfen Nickel-
-Cadmium(NiCd)-
-Batterien nur
-noch als
-Ersatzteile für
-Fahrzeuge in
-Verkehr gebracht
-werden, die vor
-diesem Datum auf
-den Markt
-gekommen sind.
+17. Batterien und Akkumulatoren Nach dem X
+für Elektrofahrzeuge 31. Dezember
+2008 dürfen
+NiCd-Batterien
+nur noch als
+Ersatzteile
+für Fahrzeuge
+in Verkehr
+gebracht
+werden, die
+vor diesem
+Datum in
+Verkehr
+gebracht
+wurden.
+____________________________________________________________________
+18. Optische Komponenten in 1. Juli 2007 X
+Glasmatrizes für
+Fahrerunterstützungssysteme
 ____________________________________________________________________
 Anmerkungen:
-- - Ein Höchstkonzentrationswert von bis zu 0,1 Gewichtsprozent Blei, sechswertigem Chrom und Quecksilber je homogenem Werkstoff und 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff ist zulässig, sofern diese Stoffe nicht absichtlich hinzugefügt wurden *3).
-- - Ein Höchstkonzentrationswert von bis zu 0,4 Gewichtsprozent Blei in Aluminium ist zulässig, sofern dieses nicht absichtlich hinzugefügt wurde *3).
-- - Ein Höchstkonzentrationswert von bis zu 0,4 Gewichtsprozent Blei in Kupfer für Reibmaterialien in Bremsbelägen ist bis zum 1. Juli 2007 zulässig, sofern dieses nicht absichtlich hinzugefügt wurde *3).
-- - Die Wiederverwendung von Fahrzeugteilen, die zum Zeitpunkt des Auslaufens einer Ausnahme bereits in Verkehr waren, ist uneingeschränkt zulässig (fällt nicht unter § 4 Abs. 1).
-- - Dieselben Ausnahmen gelten bis zum 1. Juli 2007 auch für neue Ersatzteile, die zur Reparatur *4) von Teilen von Fahrzeugen bestimmt sind, die von den Bestimmungen des § 4 Abs. 1 ausgenommen sind.
-____________________________________________________________________ *1) Demontage, wenn im Zusammenhang mit dem Eintrag 14 ein durchschnittlicher Schwellenwert von 60 Gramm je Fahrzeug überschritten wird. Elektronische Einrichtungen, die nicht vom Hersteller bei der Fertigung eingebaut wurden, werden bei der Anwendung dieser Klausel nicht berücksichtigt.
-*2) Demontage, wenn im Zusammenhang mit dem Eintrag 11 ein durchschnittlicher Schwellenwert von 60 Gramm je Fahrzeug überschritten wird. Elektronische Einrichtungen, die nicht vom Hersteller bei der Fertigung eingebaut wurden, werden bei der Anwendung dieser Klausel nicht berücksichtigt.
-*3) “Absichtlich hinzugefügt” bedeutet “bewusst in der Zusammensetzung eines Werkstoffs oder Bauteils verwendet, in dem sein Vorhandensein im Endprodukt erwünscht ist, um eine bestimmte Eigenschaft, ein bestimmtes Aussehen oder eine bestimmte Qualität zu erzielen”. Die Verwendung von verwertetem Material als Rohstoff für den Hersteller neuer Erzeugnisse, bei dem ein gewisser Anteil des verwerteten Materials Anteile von reglementierten Metallen enthalten kann, wird nicht als absichtlich hinzugefügt angesehen. *4) Diese Klausel gilt für Ersatzteile und nicht für Bauteile, die zur normalen Wartung der Fahrzeuge bestimmt sind. Sie gilt nicht für Auswuchtgewichte, Kohlebürsten für Elektromotoren und Bremsbeläge, da diese Bauteile durch besondere Einträge abgedeckt sind.
+– Ein Höchstkonzentrationswert von bis zu 0,1 Gewichtsprozent Blei,
+sechswertigem Chrom und Quecksilber je homogenem Werkstoff und bis zu 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff ist zulässig.
+– Die Wiederverwendung von Werkstoffen und Bauteilen, die zum Zeitpunkt des Auslaufens einer sie betreffenden Ausnahme bereits in Verkehr waren, ist uneingeschränkt zulässig.
+– Nach dem 1. Juli 2003 in Verkehr gebrachte Ersatzteile, die für
+vor dem 1. Juli 2003 in Verkehr gebrachte Fahrzeuge verwendet werden, sind von den Bestimmungen des § 4 Abs. 1 ausgenommen. Dies gilt nicht für Auswuchtgewichte, Kohlebürsten für Elektromotoren und Bremsbeläge.
+____________________________________________________________________ *1) Die Demontage, die grundsätzlich für zu kennzeichnende Werkstoffe und Bauteile verpflichtend ist, kann entfallen, wenn im Zusammenhang mit den Einträgen 8 und 11 ein durchschnittlicher Schwellenwert von jeweils 60 Gramm pro Fahrzeug nicht überschritten wird. Elektronische Geräte, die nicht vom Hersteller in der Produktionsanlage installiert werden, sind von der Anwendung dieser Klausel ausgenommen.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40037134","since":"2002-11-06"} -->
@@ -829,3 +830,16 @@ Metallfraktionen
 ____________________________________________________________________
 13 Shredderleichtfraktion
 ____________________________________________________________________
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40077251","since":"2006-05-01","amended_by":"BGBl. II Nr. 184/2006"} -->
+
+**Anlage 6**
+**Kennzeichnungsnormen**
+Für die Kennzeichnung und Identifizierung von Werkstoffen und Bauteilen mit einem Gewicht über 100 Gramm gelten folgende Normen:
+| – | ÖNORM EN ISO 1043-1 „Kunststoffe – Kennbuchstaben und Kurzbezeichnungen – Teil 1: Basis-Polymere und ihre besonderen Eigenschaften (ISO 1043-1: 2001)“, ausgegeben am 1. Juni 2002 |
+| – | ÖNORM EN ISO 1043-2 „Kunststoffe – Kennbuchstaben und Kurzzeichen – Teil 2: Füllstoffe und Verstärkungsstoffe (ISO 1043-2:2000)“, ausgegeben am 1. Mai 2002 |
+| – | ÖNORM EN ISO 11469 „Kunststoffe – Sortenspezifische Identifizierung und Kennzeichnung von Kunststoff-Formteilen (ISO 11469:2000)“, ausgegeben am 1. Oktober 2000 |
+| Für die Kennzeichnung und Identifizierung von Werkstoffen und Bauteilen mit einem Gewicht über 200 Gramm gilt folgende Norm: |
+| – | DIN ISO 1629 „Kautschuk und Latices – Einteilung, Kurzzeichen (ISO 1629:1995)“, ausgegeben im November 2004. Dies gilt nicht für die Kennzeichnung von Reifen. |
+Die in den ISO-Normen verwendeten Symbole „„ und „„ können durch Klammern ersetzt werden.
