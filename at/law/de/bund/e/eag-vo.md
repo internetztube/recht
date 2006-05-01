@@ -59,13 +59,13 @@ eingerichtete Stellen, bei der Elektro- und Elektronik-Altgeräte aus privaten H
 - 14. „Massenanteil“ die von Herstellern in Verkehr gesetzten und von einem Sammel- und Verwertungssystem gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte im Verhältnis zur insgesamt von Sammel- und Verwertungssystemen gemeldeten Masse an in Verkehr gesetzten Elektro- und Elektronikgeräten für private Haushalte.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40063860","since":"2005-04-30"} -->
+<!-- {"label":"§ 4","id":"NOR40077432","since":"2006-05-01","amended_by":"BGBl. II Nr. 183/2006"} -->
 
 **Stoffverbote und Vermeidung**
 § 4. (1) Es ist verboten,
 - 1. Elektro- und Elektronikgeräte,
 - 2. Leuchten für private Haushalte und elektrische Glühlampen,
-die mehr als 0,1 Gewichtsprozent Blei, Quecksilber, sechswertiges Chrom, polybromiertes Biphenyl (PBB) oder polybromierten Diphenylether (PBDE) je homogenen Werkstoff oder mehr als 0,01 Gewichtsprozent Cadmium je homogenen Werkstoff enthalten, in Verkehr zu setzen. Als homogener Werkstoff gilt ein Werkstoff, der durch eine mechanische Behandlung nicht in einzelne Stoffe getrennt werden kann.
+die mehr als jeweils 0,1 Gewichtsprozent Blei, Quecksilber, sechswertiges Chrom, polybromiertes Biphenyl (PBB) oder polybromierten Diphenylether (PBDE) je homogenen Werkstoff oder mehr als 0,01 Gewichtsprozent Cadmium je homogenen Werkstoff enthalten, in Verkehr zu setzen. Als homogener Werkstoff gilt ein Werkstoff, der durch eine mechanische Behandlung nicht in einzelne Stoffe getrennt werden kann.
 (2) Abs. 1 gilt nicht für
 - 1. Elektro- und Elektronikgeräte der Gerätekategorien 8 und 9 des Anhangs 1,
 - 2. Elektro- und Elektronikgeräte der Gerätekategorien 1 bis 7 und 10 des Anhangs 1, sofern diese vor dem 1. Juli 2006 in der Europäischen Union neu in Verkehr gesetzt wurden,
@@ -225,7 +225,7 @@ Voraussetzungen für die Errichtung und den Betrieb eines Sammel- und Verwertung
 erreicht wird. Werden die Massenanteile auch nach Setzung einer angemessenen Nachfrist nicht erreicht, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß § 31 Abs. 2 Z 5 lit. b AWG 2002 die Genehmigung für den Betrieb des Sammel- und Verwertungssystems mit Ablauf des laufenden Kalenderquartals entsprechend einzuschränken oder zu entziehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40063873","since":"2005-08-13"} -->
+<!-- {"label":"§ 17","id":"NOR40077242","since":"2006-05-01","amended_by":"BGBl. II Nr. 183/2006"} -->
 
 **Eigene Sammelleistung der Sammel- und Verwertungssysteme**
 § 17. (1) Ein Sammel- und Verwertungssystem kann zusätzlich zu den gemäß § 3 Z 13 eingerichteten Sammelstellen weitere Rücknahmemöglichkeiten für Elektro- und Elektronik-Altgeräte aus privaten Haushalten einrichten. Die dort gesammelten Elektro- und Elektronik-Altgeräte sind einer Wiederverwendung oder Behandlung gemäß § 11 zuzuführen.
@@ -233,19 +233,19 @@ erreicht wird. Werden die Massenanteile auch nach Setzung einer angemessenen Nac
 (3) Die gemäß Abs. 1 und 2 und bei Sammelstellen gemäß § 3 Z 13 gesammelten und einer Wiederverwendung oder Behandlung gemäß § 11 zugeführten Massen von Elektro- und Elektronik-Altgeräten aus privaten Haushalten, die nicht als Abholbedarf gemeldet und über die Koordinierungsstelle an ein Sammel- und Verwertungssystem weitergeleitet wurden, sind von der Koordinierungsstelle bei der Ermittlung des Verpflichtungsanteils gemäß Anhang 5 als eigene Sammelleistung des Sammel- und Verwertungssystems zu berücksichtigen, sofern der Koordinierungsstelle jede Übergabe der Elektro- und Elektronik-Altgeräte an eine andere Rechtsperson (an einen beauftragten Übernehmer) unter Angabe folgender Daten im Wege des Registers gemäß § 22 Abs. 1 AWG 2002 vom Sammel- und Verwertungssystem gemeldet wird:
 - 1. die Stellen, an denen gesammelt wurde, unter Angabe der Sammel- und Behandlungskategorie und, soweit vorhanden, der GLN für diese Stellen,
 - 2. der beauftragte Übernehmer je Sammel- und Behandlungskategorie,
-- 3. die einer Behandlung zugeführten Massen je Sammel- und Behandlungskategorie und
+- 3. die einer Behandlung oder Wiederverwendung zugeführten Massen je Sammel- und Behandlungskategorie und
 - 4. der Nachweis über die Einhaltung des § 11 Abs. 1 Z 3 und 4.
 Die diese Angaben bestätigenden Unterlagen sind vom Sammel- und Verwertungssystem aufzubewahren. § 17 Abs. 5 erster bis dritter Satz AWG 2002 gilt sinngemäß.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40063874","since":"2005-04-30"} -->
+<!-- {"label":"§ 18","id":"NOR40077243","since":"2006-05-01","amended_by":"BGBl. II Nr. 183/2006"} -->
 
 **Zusätzliche Nachweispflichten für Sammel- und Verwertungssysteme**
 § 18. (1) Der Betreiber eines Sammel- und Verwertungssystems hat unbeschadet der vertraglich übernommenen Nachweispflichten zum Nachweis der ordnungsgemäßen Geschäftstätigkeit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 10. April des darauf folgenden Jahres zu übermitteln:
 - 1. eine Aufstellung der teilnehmenden Hersteller unter Angabe der GLN und die Masse der im vorangegangenen Kalenderjahr in Verkehr gesetzten Elektro- und Elektronikgeräte, hinsichtlich der eine Teilnahme an diesem System erfolgt ist, getrennt nach den Sammel- und Behandlungskategorien, diese gegliedert nach Geräten für private Haushalte und Geräten für gewerbliche Zwecke, und
 - 2. einen Tätigkeitsbericht.
 Die Aufstellung gemäß Z 1 ist im Wege des Registers zu übermitteln.
-(2) Weiters hat der Betreiber eines Sammel- und Verwertungssystems dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich bis spätestens 10. September jeden Jahres einen Geschäftsbericht (jedenfalls den um die Anlage erweiterten Jahresabschluss) über das vorangegangene Kalenderjahr zu übermitteln.
+(2) Weiters hat der Betreiber eines Sammel- und Verwertungssystems dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich bis spätestens 10. September jeden Jahres einen Geschäftsbericht (jedenfalls den um den Anhang erweiterten Jahresabschluss) über das vorangegangene Kalenderjahr zu übermitteln.
 (3) Der Betreiber eines Sammel- und Verwertungssystems hat die Allgemeinen Geschäftsbedingungen in geeigneter Weise zu veröffentlichen. Vor einer Änderung der Allgemeinen Geschäftsbedingungen ist diese beabsichtigte Änderung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
 
 ## § 19
@@ -374,10 +374,17 @@ und
 § 26. Für Meldungen nach dieser Verordnung im Wege des Registers sind die Datenstrukturen gemäß der ON-Regel 192150, „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. Jänner 2005, zu verwenden. Die sich daraus ergebenden Strukturen der Meldungen werden auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in Form einer xml-Schema-Datei veröffentlicht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40063883","since":"2005-04-30"} -->
+<!-- {"label":"§ 27","id":"NOR40077244","since":"2006-05-01","amended_by":"BGBl. II Nr. 183/2006"} -->
 
 **Umsetzung von Gemeinschaftsrecht**
-§ 27. Mit dieser Verordnung werden die Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 37 vom 13.02.2003 S. 24, in der Fassung der Richtlinie 2003/108/EG zur Änderung der Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 345 vom 31.12.2003 S. 106, und die Richtlinie 2002/95/EG zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. Nr. L 37 vom 13.02.2003 S. 19, umgesetzt.
+§ 27. Mit dieser Verordnung werden
+- 1. die Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 37 vom 13.02.2003 S. 24, in der Fassung der Richtlinie 2003/108/EG zur Änderung der Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 345 vom 31.12.2003 S. 106,
+- 2. die Richtlinie 2002/95/EG zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. Nr. L 37 vom 13.02.2003 S. 19,
+- 3. die Entscheidung 2005/618/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG zwecks Festlegung von Konzentrationshöchstwerten für bestimmte gefährliche Stoffe in Elektro- und Elektronikgeräten, ABl. Nr. L 214 vom 19.08.2005
+S. 65,
+- 4. die Entscheidung 2005/717/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 271 vom 15.10.2005 S. 48, und
+- 5. die Entscheidung 2005/747/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 280 vom 25.10.2005 S. 18,
+umgesetzt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40063884","since":"2005-04-30"} -->
@@ -423,7 +430,7 @@ zB Rauchmelder; Heizregler; Thermostate; Geräte zum Messen, Wiegen oder Regeln 
 zB Heißgetränkeautomaten; Automaten für heiße oder kalte Flaschen oder Dosen; Automaten für feste Produkte; Geldautomaten; jegliche Geräte zur automatischen Abgabe von Produkten
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40063886","since":"2005-04-30"} -->
+<!-- {"label":"Anl. 2","id":"NOR40077246","since":"2006-05-01","amended_by":"BGBl. II Nr. 183/2006"} -->
 
 **Anhang 2**
 Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
@@ -436,12 +443,19 @@ Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
 - 4. Quecksilber in anderen Lampen, die in diesem Anhang nicht gesondert genannt sind
 - 5. Blei im Glas von Kathodenstrahlröhren, elektronischen Bauteilen und Leuchtstoffröhren
 - 6. Blei als Legierungselement in Stahl mit einem Bleianteil von bis zu 0,35 Gewichtsprozent, in Aluminium mit einem Bleianteil von bis zu 0,4 Gewichtsprozent und in Kupferlegierungen mit einem Bleianteil von bis zu 4 Gewichtsprozent
-- 7. Blei in Lötmitteln mit hohem Schmelzpunkt (dh. Zinn-Blei-Lötlegierungen mit mehr als 85% Blei)
-- 8. Blei in Lötmitteln für Server, Speichersysteme und Storage-Array-Systeme (Freistellung bis 2010)
-- 9. Blei in Lötmitteln für Netzinfrastrukturausrüstungen für Vermittlung, Signalverarbeitung, Übertragung und Netzmanagement im Telekommunikationsbereich
+- 7. Blei in hochschmelzenden Loten (dh. Lötlegierungen auf Bleibasis mit einem Massenanteil von mindestens 85% Blei)
+- 8. Blei in Loten für Server, Speichersysteme und Speicherarrays sowie Netzinfrastrukturausrüstungen für Vermittlung, Signalweiterleitung, Übertragung und Netzmanagement im Telekommunikationsbereich
+- 9. (Anm.: aufgehoben durch BGBl. II Nr. 183/2006)
 - 10. Blei in keramischen Elektronikbauteilen (zB piezoelektronische Bauteile)
-- 11. Cadmium-Beschichtungen, ausgenommen Verwendungen, die gemäß der Richtlinie 91/338/EWG zur zehnten Änderung der Richtlinie 76/769/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des Inverkehrsetzens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen, ABl. Nr. L 186 vom 12.07.1991 S. 59, verboten sind
+- 11. Cadmium und Cadmiumverbindungen in elektrischen Kontakten sowie Cadmiumbeschichtungen, ausgenommen Verwendungen, die gemäß der Richtlinie 91/338/EWG zur zehnten Änderung der Richtlinie 76/769/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des Inverkehrsetzens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen, ABl. Nr. L 186 vom 12.07.1991 S. 59, verboten sind
 - 12. Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken
+- 13. Deca-Bromdiphenylether (Deca-BDE) in Polymerverwendungen
+- 14. Blei in Bleibronze-Lagerschalen und -buchsen
+- 15. Blei in Einpresssteckverbindungen mit flexibler Zone
+- 16. Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul
+- 17. Blei und Cadmium in optischen Gläsern und Glasfiltern
+- 18. Blei in Loten aus mehr als zwei Elementen zur Verbindung zwischen den Anschlussstiften und der Mikroprozessor-Baugruppe mit einem Massenanteil von mehr als 80% und weniger als 85% Blei
+- 19. Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40063887","since":"2005-04-30"} -->
