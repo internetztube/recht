@@ -173,7 +173,7 @@ Pflichten anderer Anfallstellen von Altfahrzeugen und Altbauteilen
 umgesetzt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40065174","since":"2005-06-11","amended_by":"BGBl. II Nr. 168/2005"} -->
+<!-- {"label":"§ 14","id":"NOR40077249","since":"2006-05-05","amended_by":"BGBl. II Nr. 184/2006"} -->
 
 **In-Kraft-Treten**
 § 14. (1) Diese Verordnung tritt mit 6. November 2002 in Kraft, soweit Abs. 2 bis 4 nicht anderes bestimmen.
@@ -181,6 +181,7 @@ umgesetzt.
 (3) Die §§ 5 Abs. 1 Z 2 und 11 Abs. 2 treten für vor dem 1. Juli 2002 in Verkehr gesetzte Fahrzeuge mit 1. Jänner 2007 in Kraft.
 (4) Die Meldepflichten gemäß § 5 Abs. 1 Z 4, § 9 Abs. 3 Z 1, § 10 Abs. 1 Z 1, Abs. 3 und 4, § 11 Abs. 1 und § 12 Abs. 1 Z 1 treten mit 1. Jänner 2003 in Kraft.
 (5) § 5 Abs. 1, § 6 Abs. 3, § 9 Abs. 3, § 10 Abs. 1, 3 und 4, § 11 Abs. 1, § 12 Abs. 1 und Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 168/2005 treten mit 1. Juli 2005 in Kraft.
+(6) § 8 Abs. 1, § 13, Anlage 2 und Anlage 6 in der Fassung der Verordnung BGBl. II Nr. 184/2006 treten mit 1. Mai 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40037132","since":"2002-11-06"} -->
