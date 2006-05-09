@@ -3143,12 +3143,12 @@ Organe zur Verfolgung des Sozialbetruges
 (3) § 58 Abs. 3 Z 3 StGB in der Fassung dieses Bundesgesetzes ist auch auf vor dem Inkrafttreten begangene Taten anzuwenden, sofern die Strafbarkeit zu diesem Zeitpunkt nicht bereits erloschen ist.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40059918","since":"2004-12-31"} -->
+<!-- {"label":"Art. 6","id":"NOR40077314","since":"2006-05-09"} -->
 
 **Artikel VI**
 **Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 152/2004, zu den §§ 88, 121, 153c bis 153e und 167, BGBl. Nr. 60/1974)**
-Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**(Anm.: aus BGBl. I Nr. 56/2006, zu den §§ 58, 64, 88, 106, 107, 107a, 119, 120, 177b, 177c, 180, 181, 181b, 181c, 181d, 181e, 182, 183a, 193, 212, 215a und 278, BGBl. Nr. 60/1974)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40050412","since":"2004-03-02"} -->

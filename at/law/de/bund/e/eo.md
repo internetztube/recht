@@ -4245,6 +4245,13 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (10) § 299 Abs. 2 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn das Arbeitseinkommen nach dem 31. August 2005 absinkt.
 (11) § 399 Abs. 2 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn der Antrag auf Einstellung oder Aufhebung der einstweiligen Verfügung nach dem 31. August 2005 bei Gericht einlangt.
 
+## § 409
+<!-- {"label":"§ 409","id":"NOR40077320","since":"2006-05-09","amended_by":"BGBl. I Nr. 56/2006"} -->
+
+**In-Kraft-Treten und Übergangsbestimmungen**
+§ 409. (1) §§ 382g, 390 Abs. 4 und § 393 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 56/2006, treten mit 1. Juli 2006 in Kraft.
+(2) §§ 382g, 390 Abs. 4 und 393 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 56/2006, sind anzuwenden, wenn der Antrag auf Erlassung der einstweiligen Verfügung nach dem 30. Juni 2006 bei Gericht einlangt.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 

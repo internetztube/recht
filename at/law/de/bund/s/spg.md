@@ -1199,10 +1199,10 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 (3) Der Bundesminister für Inneres stellt dem Rechtsschutzbeauftragten die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 
 ## § 91c
-<!-- {"label":"§ 91c","id":"NOR40071719","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
+<!-- {"label":"§ 91c","id":"NOR40077323","since":"2006-05-09","amended_by":"BGBl. I Nr. 56/2006"} -->
 
 Befassung des Rechtsschutzbeauftragten
-§ 91c. (1) Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten von jeder Ermittlung personenbezogener Daten durch verdeckte Ermittlung (§ 54 Abs. 3), durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§ 54 Abs. 4) oder durch Verarbeiten von Daten, die andere mittels Einsatz von Bild- und Tonaufzeichnungsgeräten er- und übermittelt haben (§ 53 Abs. 5) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen. Für derartige Maßnahmen im Rahmen der erweiterten Gefahrenerforschung gilt Abs. 3.
+§ 91c. (1) Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten von jeder Ermittlung personenbezogener Daten durch verdeckte Ermittlung (§ 54 Abs. 3), durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§ 54 Abs. 4) oder durch Verarbeiten von Daten, die andere mittels Einsatz von Bild- und Tonaufzeichnungsgeräten er- und übermittelt haben (§ 53 Abs. 5) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen. Für derartige Maßnahmen im Rahmen der erweiterten Gefahrenerforschung gilt Abs. 3. Darüber hinaus ist der Rechtsschutzbeauftragte über den Einsatz von Kennzeichenerkennungsgeräten (§ 54 Abs. 4b) zu informieren.
 (2) Sicherheitsbehörden, die die Überwachung öffentlicher Orte mit Bild- und Tonaufzeichnungsgeräten im Sinne des § 54 Abs. 6 und 7 beabsichtigen, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtschutzbeauftragten Gelegenheit zur Äußerung binnen drei Tagen zu geben. Der tatsächliche Einsatz der Bild- und Tonaufzeichnungsgeräte darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten erfolgen.
 (3) Sicherheitsbehörden, denen sich eine Aufgabe gemäß § 21 Abs. 3 stellt, haben vor der Durchführung der Aufgabe die Ermächtigung des Rechtsschutzbeauftragten im Wege des Bundesministers für Inneres einzuholen. Dasselbe gilt, wenn beabsichtigt ist, im Rahmen der erweiterten Gefahrenerforschung (§ 21 Abs. 3) besondere Ermittlungsmaßnahmen nach § 54 Abs. 3 und 4 zu setzen oder gemäß § 53 Abs. 5 ermittelte Daten weiterzuverarbeiten.
 
@@ -1252,7 +1252,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40071723","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
+<!-- {"label":"§ 94","id":"NOR40077324","since":"2006-05-09","amended_by":"BGBl. I Nr. 56/2006"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1277,6 +1277,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (18) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005 tritt am 1. Jänner 2006 in Kraft.
 (19) Die §§ 35 Abs. 1 Z 8 und 9, 36b und 36c, 53 Abs. 1 Z 2a, 3 und Abs. 5, 53a samt Überschrift, 54 Abs. 3, 4 und 7, 57 Abs. 1 Z 11a und Abs. 3, 58 Abs. 1 Z 9 und 10, 58a bis c samt Überschriften, 59 samt Überschrift, 84 Abs. 1 Z 4 und 5, 91b bis d sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2005 treten mit 1. Jänner 2006 in Kraft. Die §§ 53 Abs. 4 letzter Satz, 62, 62a sowie 80a und b treten mit Ablauf des 31. Dezember 2005 außer Kraft.
 (20) (Verfassungsbestimmung) § 91a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2005 tritt mit 1. Jänner 2006 in Kraft. Der zu diesem Zeitpunkt bestellte Rechtsschutzbeauftragte und seine Stellvertreter gelten bis zur Neu- oder Wiederbestellung als nach § 91a bestellt; bis spätestens 1. Jänner 2007 ist eine Neu- oder Wiederbestellung des Rechtsschutzbeauftragten und seiner Stellvertreter gemäß § 91a Abs. 2 vorzunehmen.
+§ 25 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2006 tritt mit 1. Juli 2006 in Kraft. § 91c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2006 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
