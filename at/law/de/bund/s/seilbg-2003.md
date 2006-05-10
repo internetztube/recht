@@ -809,13 +809,13 @@ zurückzuführen ist.
 § 116. Wer entgegen §§ 61 Abs. 1 und 67 Abs. 1 Sicherheitsbauteile oder Teilsysteme in Verkehr bringt oder auf einem Bauteil eine CE-Kennzeichnung anbringt, ohne dass in diesen Fällen die Voraussetzungen gegeben sind, begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe bis zu 8 000 €, im Wiederholungsfall mit einer Geldstrafe bis zu 15 000 €, zu bestrafen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40046245","since":"2003-11-22"} -->
+<!-- {"label":"§ 117","id":"NOR40077379","since":"2006-05-10","amended_by":"BGBl. I Nr. 59/2006"} -->
 
 **Abschnitt 21**
 **Verhältnis zu anderen Rechtsvorschriften**
 § 117. (1) In anderen Rechtsvorschriften enthaltene Bestimmungen, die für Seilbahnanlagen eine Genehmigung durch andere Behörden oder eine Beteiligung anderer Behörden im Verfahren vorsehen, bleiben unberührt.
 (2) Soweit in anderen Rechtsvorschriften des Bundes auf gesetzliche Bestimmungen für Schlepplifte verwiesen wird, gilt dies als Verweis auf dieses Bundesgesetz.
-(3) Die Bestimmungen des § 1 Abs. 2 Z 1 lit. a, lit. c und lit. h sowie Z 2 lit. a des Bundesgesetzes über die Verkehrs-Arbeitsinspektion (VAIG), BGBl. Nr. 650/1994, umfasst auch Seilbahnen gemäß § 2 Z 1, 2, 4 und 5 dieses Bundesgesetzes.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 59/2006).
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40046246","since":"2003-11-22"} -->
