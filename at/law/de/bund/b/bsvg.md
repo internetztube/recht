@@ -2404,14 +2404,21 @@ sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdr�
 (2) Eine Krankheit, die ihrer Art nach nicht in der Anlage 1 zum ASVG enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn der Versicherungsträger auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Tätigkeit entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales.
 
 ## § 148f
-<!-- {"label":"§ 148f","id":"NOR40066243","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 148f","id":"NOR40077447","since":"2006-05-10","amended_by":"BGBl. I Nr. 60/2006"} -->
 
 **Bemessungsgrundlage für die Geldleistungen**
-§ 148f. (1) Für die gemäß § 3 Abs. 1 Versicherten gilt als Bemessungsgrundlage ein jährlicher Betrag von 15 033,54 € (Anm. 1); dies gilt auch, wenn mehrere gemäß § 3 Abs. 1 versicherte Tätigkeiten vorliegen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag.
+§ 148f. (1) Für die gemäß § 3 Abs. 1 Versicherten gilt, mit Ausnahme der Fälle des Abs. 3, als Bemessungsgrundlage ein jährlicher Betrag von 15 033,54 € (Anm. 1); dies gilt auch, wenn mehrere gemäß § 3 Abs. 1 versicherte Tätigkeiten vorliegen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag.
 (2) Abweichend von Abs. 1 ist auch die Bemessungsgrundlage nach § 179 Abs. 1 ASVG zu bilden und mit der Bemessungsgrundlage nach Abs. 1 zu vergleichen. Als Bemessungsgrundlage für die Geldleistungen ist die höhere Bemessungsgrundlage heranzuziehen.
+(3) Für die nach § 3 Abs. 1 Versicherten,
+- 1. deren Arbeitsunfall oder Berufskrankheit sich in Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung ereignet, sofern sie nicht aus dem Ertrag dieser Tätigkeit überwiegend ihren Lebensunterhalt bestreiten (§ 5 Abs. 1 Z 1),
+- 2. die zum Zeitpunkt des Rentenanfalles nach § 149d bereits eine Pension aus eigener Pensionsversicherung nach dem ASVG oder GSVG beziehen,
+- 3. die zum Zeitpunkt des Rentenanfalles nach § 149d bereits eine Pension aus eigener Pensionsversicherung nach diesem Bundesgesetz beziehen und der Versicherungsfall in einem Versicherungsverhältnis eintritt, welches erstmals nach dem Anfall einer Pension aus eigener Pensionsversicherung nach diesem Bundesgesetz begründet wurde,
+gilt als Bemessungsgrundlage für die Betriebsrente für Schwerversehrte (§ 149e Abs. 3) und für die Witwen(Witwer)rente jährlich ein Betrag von 10 196,76 € (Anm. 2), in allen übrigen Fällen jährlich ein Betrag von 5 097,99 € (Anm. 3). Abs. 1 letzter Satz ist anzuwenden.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 15 659,06 €
-gemäß BGBl. II Nr. 446/2005 für 2006: 16 050,54 €)
+Anm. 1: gemäß BGBl. II Nr. 446/2005 für 2006: 16 050,54 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 16 307,35 €
+Anm. 2: für 2007: 10 359,91 €
+Anm. 3: für 2007: 5 179,56 €)
 
 ## § 148g
 <!-- {"label":"§ 148g","id":"NOR40006206","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2615,10 +2622,13 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Hat der Versehrte die Hilfsmittel selbst beschafft oder instand setzen lassen, so gebührt ihm, wenn die Beschaffung oder Instandsetzung erforderlich und zweckmäßig war, der Ersatz in dem Betrag, den der Versicherungsträger hätte aufwenden müssen.
 
 ## § 149d
-<!-- {"label":"§ 149d","id":"NOR40063461","since":"2006-04-01","amended_by":"BGBl. I Nr. 18/2005"} -->
+<!-- {"label":"§ 149d","id":"NOR40077448","since":"2006-05-10","amended_by":"BGBl. I Nr. 60/2006"} -->
 
 **Anspruch auf Betriebsrente und Anfall der Betriebsrente**
-§ 149d. (1) Anspruch auf Betriebsrente besteht, wenn die Erwerbsfähigkeit des Versehrten durch die Folgen eines Arbeitsunfalles oder einer Berufskrankheit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus um mindestens 20% vermindert ist. Die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20%.
+§ 149d. (1) Anspruch auf Betriebsrente besteht, wenn
+- 1. die Erwerbsfähigkeit der/des Versehrten durch die Folgen eines Arbeitsunfalls oder einer Berufskrankheit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus um mindestens 20% vermindert ist und
+- 2. die/der Versehrte zum Zeitpunkt des Rentenanfalles nach Abs. 3 noch keine Pension aus eigener Pensionsversicherung nach diesem Bundesgesetz bezieht.
+Die Voraussetzung der Z 2 entfällt, wenn sich der Arbeitsunfall oder die Berufskrankheit in Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung ereignet, sofern nicht aus dem Ertrag dieser Tätigkeit überwiegend der Lebensunterhalt bestritten wird (§ 5 Abs. 1 Z 1), oder der Versicherungsfall in einem Versicherungsverhältnis eintritt, welches erstmals nach dem Anfall einer Pension aus eigener Pensionsversicherung nach diesem Bundesgesetz begründet wurde. Die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20%.
 (2) Wegen einer Berufskrankheit im Sinne des § 148e Abs. 2 besteht nur dann Anspruch auf Betriebsrente, wenn die dadurch bewirkte Minderung der Erwerbsfähigkeit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus mindestens 50% beträgt; die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 50%.
 (3) Die Betriebsrente fällt ein Jahr nach dem Eintritt des Versicherungsfalles an.
 
@@ -4908,6 +4918,13 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 
 **Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 155/2005**
 § 301. Die §§ 80 Abs. 2, 88 Abs. 1, 95 Abs. 2 und 4 sowie 181 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
+
+## § 302
+<!-- {"label":"§ 302","id":"NOR40077450","since":"2006-05-10","amended_by":"BGBl. I Nr. 60/2006"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 60/2006**
+§ 302. (1) § 301 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2006 tritt rückwirkend mit 1. Jänner 2006 in Kraft.
+(2) Die §§ 148f Abs. 1 und 3 sowie 149d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2006 sind nur auf Versicherungsfälle anzuwenden, die nach dem 31. März 2005 eingetreten sind.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
