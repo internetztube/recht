@@ -49,38 +49,37 @@ gegebenenfalls der Variante und Version eines Personenkraftwagens;
 (2) Die Verwendung von anderen, den Bestimmungen dieses Bundesgesetzes nicht entsprechenden Zeichen, Symbolen oder Angaben zum Kraftstoffverbrauch und zu den CO2-Emissionen in den Hinweisen, Leitfäden, Aushängen oder Werbeschriften sowie – materialien, ist nicht zulässig, außer wenn diese bei potenziellen Abnehmern neuer Personenkraftwagen zu keinen Verwechslungen führen können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40017106","since":"2001-03-31"} -->
+<!-- {"label":"§ 4","id":"NOR40075969","since":"2006-05-12","amended_by":"BGBl. I Nr. 34/2006"} -->
 
-Hinweis auf den Kraftstoffverbrauch und die CO tief 2-Emissionen
-§ 4. (1) Der Händler hat spätestens sechs Wochen nach Inkrafttreten dieses Bundesgesetzes einen den Anforderungen des Anhangs I oder einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung entsprechenden Hinweis auf den offiziellen Kraftstoffverbrauch und die offiziellen spezifischen CO tief 2-Emissionen zu erstellen und an jedem neuen Personenkraftwagenmodell oder in dessen unmittelbarer Umgebung zuordenbar und deutlich sichtbar anzubringen.
-(2) Der Lieferant hat dem Händler, dem er neue Personenkraftwagen liefert, zeitgerecht die für die Erstellung des in Abs. 1 angeführten Hinweises notwendigen Daten sowie ein Formblatt entsprechend den Anforderungen im Anhang I oder in einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung zur Verfügung zu stellen.
+**Hinweis auf den Kraftstoffverbrauch und die CO2-Emissionen**
+§ 4. (1) Der Händler hat einen den Anforderungen einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung entsprechenden Hinweis auf den offiziellen Kraftstoffverbrauch und die offiziellen spezifischen CO2-Emissionen zu erstellen und an jedem neuen Personenkraftwagenmodell oder in dessen unmittelbarer Umgebung zuordenbar und deutlich sichtbar anzubringen.
+(2) Der Lieferant hat dem Händler, dem er neue Personenkraftwagen liefert, zeitgerecht die für die Erstellung des in Abs. 1 angeführten Hinweises notwendigen Daten sowie ein Formblatt entsprechend den Anforderungen einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung zur Verfügung zu stellen.
 (3) Ein Muster des in Abs. 2 genannten Formblattes ist beim Bundesgremium des Fahrzeughandels, Wiedner Hauptstraße 63, Postfach 440, A-1045 Wien, erhältlich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40017107","since":"2001-03-31"} -->
+<!-- {"label":"§ 5","id":"NOR40075970","since":"2006-05-12","amended_by":"BGBl. I Nr. 34/2006"} -->
 
-**Leitfaden über den Kraftstoffverbrauch und die CO tief**
-**2-Emissionen**
-§ 5. (1) Das Bundesgremium des Fahrzeughandels hat jährlich einen den Anforderungen des Anhangs II oder einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung entsprechenden Leitfaden über den Kraftstoffverbrauch und die CO tief 2-Emissionen zu erstellen. Der Leitfaden soll handlich und kompakt sein und ist auf Anfrage den Lieferanten und den Händlern sowie dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und interessierten Stellen in der jeweils benötigten Anzahl höchstens zum Selbstkostenpreis zur Verfügung zu stellen. Der Leitfaden ist interessierten Verbrauchern kostenlos zur Verfügung zu stellen; allfällige Versandkosten dürfen jedoch in Rechnung gestellt werden. Das Bundesgremium des Fahrzeughandels ist verpflichtet, den Leitfaden erstmals bis spätestens drei Monate nach dem Inkrafttreten dieses Bundesgesetzes zu erstellen und den Bezug zu ermöglichen.
+**Leitfaden über den Kraftstoffverbrauch und die CO2-Emissionen**
+§ 5. (1) Das Bundesgremium des Fahrzeughandels hat jährlich einen den Anforderungen einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung entsprechenden Leitfaden über den Kraftstoffverbrauch und die CO2-Emissionen zu erstellen. Der Leitfaden soll handlich und kompakt sein und ist auf Anfrage den Lieferanten und den Händlern sowie dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und interessierten Stellen in der jeweils benötigten Anzahl höchstens zum Selbstkostenpreis zur Verfügung zu stellen. Der Leitfaden ist interessierten Verbrauchern kostenlos zur Verfügung zu stellen; allfällige Versandkosten dürfen jedoch in Rechnung gestellt werden. Das Bundesgremium des Fahrzeughandels ist verpflichtet, den Leitfaden erstmals bis spätestens drei Monate nach dem Inkrafttreten dieses Bundesgesetzes zu erstellen und den Bezug zu ermöglichen.
 (2) Das Bundesgremium des Fahrzeughandels hat sicherzustellen, dass der Leitfaden nach Abs. 1 mindestens einmal jährlich überarbeitet wird. Der Zeitpunkt des Erscheinens der nächstfolgenden Auflage ist jeweils im Leitfaden zu vermerken.
 (3) Das Bundesgremium des Fahrzeughandels hat den Leitfaden vor Drucklegung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Genehmigung zu übermitteln. Erfolgt keine Stellungnahme innerhalb von drei Wochen nach Übermittlung, gilt der Leitfaden als genehmigt.
-(4) Der Händler hat jeweils den aktuellen Leitfaden - spätestens ein Monat nach seiner Verfügbarkeit - jedem Kauf- oder Leasinginteressierten auf Anfrage kostenlos am Verkaufsort zur Verfügung zu stellen.
+(4) Der Händler hat jeweils den aktuellen Leitfaden – spätestens ein Monat nach seiner Verfügbarkeit – jedem Kauf- oder Leasinginteressierten auf Anfrage kostenlos am Verkaufsort zur Verfügung zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40017108","since":"2001-03-31"} -->
+<!-- {"label":"§ 6","id":"NOR40075971","since":"2006-05-12","amended_by":"BGBl. I Nr. 34/2006"} -->
 
-**Aushang (Schautafel)**
-§ 6. (1) Der Händler hat zu jeder Fabrikmarke eines Kraftwagens einen Aushang oder eine Schautafel deutlich sichtbar anzubringen. Der Aushang oder die Schautafel ist nach dem Muster in Anhang III oder in einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung zu gestalten. Der Aushang oder die Schautafel hat eine Liste der offiziellen Kraftstoffverbrauchswerte und der offiziellen spezifischen CO tief 2-Emissionswerte aller neuen Personenkraftwagenmodelle des aktuellen Modelljahrganges zu enthalten, die an diesem Verkaufsort ausgestellt oder an diesem Verkaufsort oder über diesen Verkaufsort zum Verkauf oder Leasing angeboten werden. Der Aushang oder die Schautafel ist erstmals bis spätestens drei Monate nach dem Inkrafttreten dieses Bundesgesetzes anzubringen und mindestens alle sechs Monate zu aktualisieren. Zwischen den Aktualisierungen sind die Angaben zu neuen Personenkraftwagenmodellen am Ende der Liste hinzuzufügen.
-(2) Der Lieferant hat dem Händler, dem er neue Personenkraftwagen liefert, zeitgerecht die für die Erstellung des Aushanges oder der Schautafel notwendigen Daten zur Verfügung zu stellen oder einen den Vorschriften entsprechenden Aushang oder eine Schautafel höchstens zum Selbstkostenpreis zur Verfügung zu stellen.
+**Aushang und Anzeige**
+§ 6. (1) Der Händler hat zu jeder Fabrikmarke eines Kraftwagens einen Aushang oder eine Anzeige deutlich sichtbar anzubringen. Aushang und Anzeige sind nach den Vorgaben einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung zu gestalten und zu aktualisieren. Aushang und Anzeige haben eine Liste der offiziellen Kraftstoffverbrauchswerte und der offiziellen spezifischen CO2-Emissionswerte aller neuen Personenkraftwagenmodelle des aktuellen Modelljahrganges, die an diesem Verkaufsort ausgestellt oder an diesem Verkaufsort oder über diesen Verkaufsort zum Verkauf oder Leasing angeboten werden, zu enthalten.
+(2) Der Lieferant hat dem Händler, dem er neue Personenkraftwagen liefert, zeitgerecht die für die Erstellung des Aushanges oder der Anzeige notwendigen Daten zur Verfügung zu stellen oder einen den Vorschriften entsprechenden Aushang höchstens zum Selbstkostenpreis zur Verfügung zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40017109","since":"2001-03-31"} -->
+<!-- {"label":"§ 7","id":"NOR40075972","since":"2006-05-12","amended_by":"BGBl. I Nr. 34/2006"} -->
 
 **Werbeschriften**
-§ 7. (1) Alle Werbeschriften haben die offiziellen Kraftstoffverbrauchswerte und die offiziellen spezifischen CO tief 2-Emissionswerte der betreffenden Modelle gemäß Anhang IV oder gemäß einer nach § 11 erlassenen Verordnung zu enthalten.
+§ 7. (1) Alle Werbeschriften haben die offiziellen Kraftstoffverbrauchswerte und die offiziellen spezifischen CO2-Emissionswerte der betreffenden Modelle gemäß einer nach § 11 erlassenen Verordnung zu enthalten.
 (2) Der Lieferant hat dem Händler, dem er neue Personenkraftwagen liefert, zur Erstellung eigener Werbeschriften auf Wunsch die Informationen gemäß Abs. 1 zur Verfügung zu stellen.
-(3) Jeder für die Erstellung und Verwendung von Werbeschriften Verantwortliche hat sicherzustellen, dass in diesen die Angaben entsprechend dem Anhang IV oder entsprechend einer gemäß § 11 dieses Bundesgesetzes erlassen Verordnung enthalten sind.
-(4) Werbeschriften, die bereits vor dem Inkrafttreten dieses Bundesgesetzes erstellt wurden und die die offiziellen Kraftstoffverbrauchswerte und die offiziellen spezifischen CO tief 2-Emissionswerte der betreffenden Modelle nicht enthalten, dürfen noch bis spätestens sechs Monate nach dem Inkrafttreten dieses Bundesgesetzes weiter verwendet werden.
+(3) Jeder für die Erstellung und Verwendung von Werbeschriften Verantwortliche hat sicherzustellen, dass in diesen die Angaben entsprechend einer gemäß § 11 dieses Bundesgesetzes erlassen Verordnung enthalten sind.
+(4) Werbeschriften, die bereits vor dem Inkrafttreten dieses Bundesgesetzes erstellt wurden und die die offiziellen Kraftstoffverbrauchswerte und die offiziellen spezifischen CO2-Emissionswerte der betreffenden Modelle nicht enthalten, dürfen noch bis spätestens sechs Monate nach dem Inkrafttreten dieses Bundesgesetzes weiter verwendet werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40017110","since":"2001-03-31"} -->
@@ -106,112 +105,31 @@ Hinweis auf den Kraftstoffverbrauch und die CO tief 2-Emissionen
 (2) Besteht der begründete Verdacht, dass den Vorschriften dieses Bundesgesetzes oder darauf erlassener Verordnungen nicht entsprochen wird, hat die Bezirksverwaltungsbehörde dem Verfügungsberechtigten die Verdachtsmomente mitzuteilen und ihn aufzufordern, gegebenenfalls unter Einräumung einer angemessenen Frist, den rechtmäßigen Zustand herzustellen oder den mitgeteilten Verdachtsmomenten entgegenzutreten. Trifft der Verfügungsberechtigte, gegebenenfalls mit Ablauf der gesetzten Frist, keine entsprechenden Maßnahmen und bleiben die Verdachtsmomente aufrecht, so kann die Bezirksverwaltungsbehörde, sofern dies unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes erforderlich ist, die Herstellung des rechtmäßigen Zustandes anordnen. § 21 des Verwaltungsstrafgesetzes 1991 (VStG 1991), BGBl. Nr. 52/1991, in der Fassung BGBl. I Nr. 194/1999 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40017113","since":"2001-03-31"} -->
+<!-- {"label":"§ 11","id":"NOR40075973","since":"2006-05-12","amended_by":"BGBl. I Nr. 34/2006"} -->
 
 **Verordnungsermächtigung**
-§ 11. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes und die einschlägigen Rechtsvorschriften der Europäischen Union mit Verordnung nähere Regelungen
-- 1. zur Größe, zu Aufmachung und Form sowie zum Inhalt des Hinweises auf den Kraftstoffverbrauch und die CO tief 2-Emissionen im Sinne des § 4 Abs. 1 und
-- 2. zur Aufmachung, Form, Gestaltung und zum Inhalt des Leitfadens über den Kraftstoffverbrauch und die CO tief 2-Emissionen im Sinne des § 5 und
-- 3. zur Größe, zu Aufmachung und Form sowie zum Inhalt des Aushanges oder der Schautafel im Sinne des § 6 Abs. 1 sowie
-- 4. zu den Anforderungen an die Angaben über den offiziellen Kraftstoffverbrauch und die offiziellen spezifischen CO tief 2-Emissionen in den Werbeschriften im Sinne des § 7 erlassen.
-(2) Mit dem jeweiligen Inkrafttreten einer Verordnung gemäß Abs. 1 tritt der denselben Gegenstand regelnde Anhang dieses Bundesgesetzes außer Kraft.
+§ 11. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes und die einschlägigen Rechtsvorschriften der Europäischen Union mit Verordnung nähere Regelungen
+- 1. zur Größe, zu Aufmachung und Form sowie zum Inhalt des Hinweises auf den Kraftstoffverbrauch und die CO2-Emissionen im Sinne des § 4 Abs. 1 und
+- 2. zur Aufmachung, Form, Gestaltung und zum Inhalt des Leitfadens über den Kraftstoffverbrauch und die CO2-Emissionen im Sinne des § 5 und
+- 3. zur Größe, zu Aufmachung und Form sowie zum Inhalt und zu den Aktualisierungsintervallen von Aushang und Anzeige im Sinne des § 6 Abs. 1 sowie
+- 4. zu den Anforderungen an die Angaben über den offiziellen Kraftstoffverbrauch und die offiziellen spezifischen CO2-Emissionen in den Werbeschriften im Sinne des § 7 erlassen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40017114","since":"2001-03-31"} -->
+<!-- {"label":"§ 12","id":"NOR40075974","since":"2006-05-12","amended_by":"BGBl. I Nr. 34/2006"} -->
 
 **Vollziehung**
-§ 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-(2) Durch dieses Bundesgesetz wird die Richtlinie 1999/94/EG des Europäischen Parlamentes und des Rates vom 13. Dezember 1999 über die Bereitstellung von Verbraucherinformationen über den Kraftstoffverbrauch und CO tief 2-Emissionen beim Marketing für neue Personenkraftwagen, ABl. Nr. L 12 vom 18. Jänner 2000, S 16, umgesetzt.
+§ 12. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40075975","since":"2006-05-12","amended_by":"BGBl. I Nr. 34/2006"} -->
+
+**Umsetzung von Rechtsakten der europäischen Gemeinschaft**
+§ 13. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+- 1. Richtlinie 1999/94/EG des Europäischen Parlamentes und des Rates vom 13.12.1999 über die Bereitstellung von Verbraucherinformationen über den Kraftstoffverbrauch und CO2-Emissionen beim Marketing für neue Personenkraftwagen, ABl. Nr. L 12 vom 18.01.2000 S. 16,
+- 2. Richtlinie 2003/73/EG der Kommission vom 24.07.2003 zur Änderung des Anhangs III der Richtlinie 1999/94/EG, ABl. Nr. L 186 vom 25.07.2003 S. 34.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40075976","since":"2006-03-17","amended_by":"BGBl. I Nr. 34/2006"} -->
 
 **In-Kraft-Treten**
 § 14. § 4 Abs. 1 und 2, § 5 Abs. 1, die Überschrift des § 6 und § 6 Abs. 1 und Abs. 2, § 7 Abs. 1 und 3, § 11, § 12 sowie § 13 samt Überschrift in der Fassung der Pkw-VIG-Novelle 2005, BGBl. I Nr. 34/2006, treten mit In-Kraft-Treten einer Verordnung gemäß § 11 dieses Bundesgesetzes in Kraft; gleichzeitig treten die Anhänge I bis IV außer Kraft.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40017115","since":"2001-03-31"} -->
-
-ANHANG I
-**VORSCHRIFTEN FÜR DEN HINWEIS AUF DEN KRAFTSTOFFVERBRAUCH UND DIE**
-CO tief 2-EMISSIONEN
-(1) Die Größe des Hinweises beträgt 297 mm × 210 mm (DIN A4). Der Hinweis ist gundsätzlich in Hochformat und Farbdruck zu erstellen, kann aber zur Abstimmung auf das Format anderer Angaben am Personenkraftwagen auch in Querformat umgesetzt werden. Sollte einem Händler die Herstellung des Hinweises in Farbdruck auf Grund seiner EDV-Ausstattung nicht möglich sein und sind auch die anderen Händlerangaben am Personenkraftwagen nur in Schwarzweißdruck, so kann auch der Hinweis in Schwarzweißdruck verwendet werden.
-(2) Für die Angaben gilt:
-- 1. Handelsname und bzw. oder Logo des Herstellers;
-- 2. Bezeichnung des Personenkraftwagens;
-- 3. Kraftstofftyp im Sinne der Eintragung der Antriebsart im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges;
-- 4. Antriebsart bzw. Art des Getriebes (falls zur Unterscheidung notwendig);
-- 5. Offizieller Kraftstoffverbrauch, bis zur ersten Dezimalstelle in Liter pro 100 Kilometer ausgedrückt;
-- 6. Offizielle spezifische CO tief 2-Emissionen, ausgedrückt in Gramm pro Kilometer, auf eine ganze Zahl auf- oder abgerundet;
-der Wert ist mittels eines Pfeils auf der CO tief 2-Skala zu markieren;
-(3) Es dürfen am Hinweis im dafür vorgesehenen Feld nur folgende Angaben als ergänzende Verbraucherinformation gemacht werden:
-1. Abgasemissionsklasse: die Angabe “erfüllt Grenzwert EU-” in Kombination mit der Jahreszahl der Gültigkeit der Grenzwertstufe, die, gemäss der Tabelle in Anhang I Abschnitt
-5.3.1.4 der mit Richtlinie 98/69/EG geänderten Richtlinie 70/220/EWG, laut Angabe im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges;
-- 2. Normverbrauchsabgabe: die Prozentangabe vom Kaufpreis, die laut Angabe im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges beim Kauf eines neuen Personenkraftwagens zu entrichten ist;
-- 3. Biodieseltauglichkeit: Zulässigkeit der reinen Verwendung bzw. Zulässigkeit einer Beimischung;
-- 4. Hinweis auf die Verwendbarkeit von CNG, LPG oder anderen Kraftstoffen;
-- 5. Betriebsgeräusch: laut Angabe im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges;
-- 6. Eigengewicht des Fahrzeuges: laut Angabe im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges;
-- 7. Länge und Breite des Fahrzeuges: laut Angabe im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges;
-- 8. Anzahl der Sitzplätze: laut Angabe im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges.
-(Anm.: Formular nicht darstellbar)
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40017116","since":"2001-03-31"} -->
-
-ANHANG II
-**VORSCHRIFTEN FÜR DEN LEITFADEN ÜBER DEN KRAFTSTOFFVERBRAUCH UND**
-DIE CO tief 2-EMISSIONEN
-Der Leitfaden über den Kraftstoffverbrauch und die CO tief 2-Emissionen nach § 5 Abs. 1 muss zumindest folgende Angaben enthalten:
-- 1. eine auf Basis der laut § 8 seitens der Lieferanten vorzulegenden Angaben aktualisierte Auflistung aller neuen Personenkraftwagenmodelle des aktuellen Modelljahrganges, die in Österreich zum Verkauf angeboten werden, aufgeschlüsselt nach Fabrikmarken in alphabetischer Reihenfolge; wenn der Leitfaden in einem Mitgliedstaat mehrmals jährlich aktualisiert wird, sollte er eine Auflistung aller neuen Personenkraftwagenmodelle enthalten, die zum Zeitpunkt der Veröffentlichung dieser Aktualisierung angeboten werden;
-- 2. für jedes im Leitfaden aufgeführte Modell den offiziellen Kraftstoffverbrauch in Litern je 100 Kilometer (l/100 km) bis zur ersten Dezimalstelle sowie die offiziellen spezifischen CO tief 2-Emissionswerte in Gramm je Kilometer (g/km), jeweils auf eine ganze Zahl auf- oder abgerundet.
-- 3. für jeden Kraftstofftyp im Sinne der Eintragung der Antriebsart/Kraftstoff im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges eine hervorgehobene Auflistung der zehn sparsamsten neuen Personenkraftwagenmodelle, an oberster Stelle das Modell mit den niedrigsten CO tief 2-Emissionswerten; für jedes Fahrzeug sind das Modell, der numerische Wert des offiziellen Kraftstoffverbrauchs und die offiziellen spezifischen CO tief 2-Emissionswerte anzugeben;
-- 4. einen vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellten Text über kraftstoffverbrauchsreduzierendes Benutzen von Personenkraftwagen;
-- 5. eine vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellte Erläuterung der Auswirkungen von Treibhausgasemissionen, der möglichen Klimaänderungen und des Einflusses von Fahrzeugen sowie Erläuterungen über die zur Verfügung stehenden Kraftstoffe und ihre Umweltauswirkungen;
-- 6. einen vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellten Text über die Zielvorgabe der Europäischen Union für die durchschnittlichen CO tief 2-Emissionen neuer Personenkraftwagen sowie auf die Frist zur Erreichung dieses Ziels;
-- 7. einen Verweis auf einen Leitfaden der Europäischen Kommission bzw. auf einen österreichischen Leitfaden über den Kraftstoffverbrauch und die CO tief 2-Emissionen im Internet, falls vorhanden.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40017117","since":"2001-03-31"} -->
-
-ANHANG III
-VORSCHRIFTEN FÜR DEN AUSHANG AM VERKAUFSORT
-Der Aushang nach § 6 Abs. 1 muss zumindest folgenden Anforderungen genügen:
-- 1. Die Mindestgröße des Aushangs beträgt 70 cm x 50 cm.
-- 2. Die Angaben des Aushangs müssen gut lesbar sein.
-- 3. Die Personenkraftwagenmodelle sind in Gruppen getrennt nach Kraftstofftyp im Sinne der Eintragung der Antriebsart/Kraftstoff im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges aufzulisten. Bei jedem Kraftstofftyp sind die einzelnen Modelle in aufsteigender Reihenfolge der CO tief 2-Emissionen aufzulisten, wobei das Modell mit dem geringsten offiziellen Kraftstoffverbrauch an oberster Stelle steht.
-- 4. Für jedes Personenkraftwagenmodell auf der Liste sind die Handelsbezeichnung, der numerische Wert des offiziellen Kraftstoffverbrauchs sowie der Wert der offiziellen spezifischen CO tief 2-Emissionen anzugeben. Der offizielle Kraftstoffverbrauch ist in Litern je 100 Kilometer (l/100 km) bis zur ersten Dezimalstelle auszudrücken. Der offizielle spezifische CO tief 2-Emissionswert ist in Gramm je Kilometer (g/km) auf eine ganze Zahl auf- oder abgerundet anzugeben.
-Der Aushang ist nach folgendem Muster zu erstellen:
-__________________________________________________________________
-Kraftstofftyp Modell Kraftstoff- CO tief 2-Emissionen
-verbrauch
-__________________________________________________________________
-Benzin
-__________________________________________________________________
-__________________________________________________________________
-__________________________________________________________________
-__________________________________________________________________
-Kraftstofftyp Modell Kraftstoff- CO tief 2-Emissionen
-verbrauch
-__________________________________________________________________
-Diesel
-__________________________________________________________________
-__________________________________________________________________
-...........
-__________________________________________________________________
-- 5. Folgender Verweis auf den Leitfaden über den Kraftstoffverbrauch und die CO tief 2-Emissionen ist in deutlich lesbarer Schriftgröße auf dem Aushang anzubringen:
-“Ein Leitfaden über den Kraftstoffverbrauch und die CO tief 2-Emissionen, der Daten für alle neuen Personenkraftwagenmodelle enthält, ist kostenlos an allen Verkaufsorten erhältlich.”
-- 6. Auf dem Aushang ist in deutlich lesbarer Schriftgröße folgender Text zu vermerken: “Der Kraftstoffverbrauch und der CO tief 2-Ausstoß eines Fahrzeugs sind nicht nur von der effizienten Ausnutzung des Kraftstoffs durch das Fahrzeug, sondern auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig. CO tief 2 ist das für die Erderwärmung hauptsächlich verantwortliche Treibhausgas.”
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40017118","since":"2001-03-31"} -->
-
-ANHANG IV
-**ANGABEN ÜBER KRAFTSTOFFVERBRAUCH UND CO tief 2-EMISSIONEN IN**
-WERBESCHRIFTEN
-In allen Werbeschriften muss der offizielle Kraftstoffverbrauch und die offiziellen spezifischen CO tief 2-Emissionen des betreffenden Fahrzeugs angegeben werden. Die entsprechenden Angaben müssen zumindest folgende Anforderungen erfüllen:
-- 1. Die Angaben müssen gut lesbar und nicht weniger hervorgehoben als der Hauptteil der Werbebotschaft sein.
-- 2. Die Angaben müssen bereits bei flüchtigem Lesen leicht verständlich sein.
-- 3. Die offiziellen Kraftstoffverbrauchswerte und CO tief 2-Emissionen müssen für alle in der Werbeschrift genannten unterschiedlichen Fahrzeugmodelle angegeben werden. Wird für mehrere Modelle geworben, sind entweder die Kraftstoffverbrauchswerte aller Modelle oder die jeweiligen Spannweiten zwischen ungünstigstem und günstigstem Kraftstoffverbrauch anzuführen.
-Der offizielle Kraftstoffverbrauch ist in Litern je 100 Kilometer (l/100 km) bis zur ersten Dezimalstelle auszudrücken. Der offizielle spezifische CO tief 2-Emissionswert ist in Gramm je Kilometer (g/km) auf eine ganze Zahl auf- oder abgerundet anzugeben.
-Wird in der Werbeschrift lediglich auf die Fabrikmarke und nicht auf ein bestimmtes Modell verwiesen, muss der Kraftstoffverbrauch nicht angegeben werden.
