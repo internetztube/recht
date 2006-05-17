@@ -70,10 +70,9 @@ language_status: "official"
 (4) Der auf die Aktien entfallende Gewinn wird bei Fälligkeit an die Aktionäre ausgeschüttet.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12056951","since":"1998-05-03","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40077482","since":"2006-05-17","amended_by":"BGBl. I Nr. 61/2006"} -->
 
-§ 9. (1) Aktionäre können nur österreichische Staatsbürger oder juristische Personen oder Personengesellschaften des Handelsrechts sein, die ihren Sitz und ihre Hauptverwaltung in Österreich haben und deren Anteile sich weder unmittelbar noch mittelbar mehrheitlich in ausländischer Hand befinden. Fällt eine dieser Voraussetzungen für einen Aktionär weg, so ist er verpflichtet, diesen Umstand unverzüglich dem Generalrat mitzuteilen und seine Aktien zu veräußern. Seine sämtlichen Aktionärsrechte ruhen ab dem Wegfall einer der im ersten Satz genannten Voraussetzungen. Für die Übertragung der Aktien ist § 8 Abs. 3 anzuwenden. Kommt es innerhalb von vier Monaten nach Wegfall einer der im ersten Satz genannten Voraussetzungen zu keiner rechtswirksamen Übertragung der Aktien, so hat die Übertragung an einen von der Generalversammlung zu bestimmenden Erwerber nach Einholung von dessen Zustimmung zu erfolgen. Dieser hat dem Aktionär den Verkaufswert der Aktie gemäß § 62 Abs. 3 Aktiengesetz zu zahlen.
-(2) Die Hälfte des Grundkapitals wird vom Bund gehalten.
+§ 9. Aktionäre können nur österreichische Staatsbürger oder juristische Personen oder Personengesellschaften des Handelsrechts sein, die ihren Sitz und ihre Hauptverwaltung in Österreich haben und deren Anteile sich weder unmittelbar noch mittelbar mehrheitlich in ausländischer Hand befinden. Fällt eine dieser Voraussetzungen für einen Aktionär weg, so ist er verpflichtet, diesen Umstand unverzüglich dem Generalrat mitzuteilen und seine Aktien zu veräußern. Seine sämtlichen Aktionärsrechte ruhen ab dem Wegfall einer der im ersten Satz genannten Voraussetzungen. Für die Übertragung der Aktien ist § 8 Abs. 3 anzuwenden. Kommt es innerhalb von vier Monaten nach Wegfall einer der im ersten Satz genannten Voraussetzungen zu keiner rechtswirksamen Übertragung der Aktien, so hat die Übertragung an einen von der Generalversammlung zu bestimmenden Erwerber nach Einholung von dessen Zustimmung zu erfolgen. Dieser hat dem Aktionär den Verkaufswert der Aktie gemäß § 62 Abs. 3 Aktiengesetz zu zahlen.
 
 ## Art. 3 § 10
 <!-- {"label":"Art. 3 § 10","id":"NOR12056953","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
