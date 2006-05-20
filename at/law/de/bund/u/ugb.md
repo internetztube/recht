@@ -1567,6 +1567,20 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (4) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen den Lagebericht nicht aufzustellen.
 (5) Für große Kapitalgesellschaften umfasst die Analyse nach Abs. 2 letzter Satz auch die wichtigsten nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange. Abs. 3 bleibt unberührt.
 
+## § 243a
+<!-- {"label":"§ 243a","id":"NOR40078383","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+
+§ 243a. Im Lagebericht von Aktiengesellschaften, deren Aktien zum Handel auf einem Markt zugelassen sind, der in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragen ist, ist überdies offenzulegen:
+- 1. die Zusammensetzung des Kapitals einschließlich der Aktien, die nicht auf einem in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragenen Markt gehandelt werden, sowie gegebenenfalls die Angabe der verschiedenen Aktiengattungen und zu jeder Aktiengattung die Angabe der mit dieser Gattung verbundenen Rechte und Pflichten sowie des Anteils dieser Gattung am Gesellschaftskapital;
+- 2. alle Beschränkungen, die Stimmrechte oder die Übertragung von Aktien betreffen, auch wenn sie in Vereinbarungen zwischen Gesellschaftern enthalten sind, soweit sie dem Vorstand der Gesellschaft bekannt sind;
+- 3. direkte oder indirekte Beteiligungen am Kapital, die zumindest 10 vom Hundert betragen;
+- 4. die Inhaber von Aktien mit besonderen Kontrollrechten und eine Beschreibung dieser Rechte;
+- 5. die Art der Stimmrechtskontrolle bei einer Kapitalbeteiligung der Arbeitnehmer, wenn sie das Stimmrecht nicht unmittelbar ausüben;
+- 6. die sich nicht unmittelbar aus dem Gesetz ergebenden Bestimmungen über die Ernennung und Abberufung der Mitglieder des Vorstands und des Aufsichtsrats und über die Änderung der Satzung der Gesellschaft;
+- 7. die sich nicht unmittelbar aus dem Gesetz ergebenden Befugnisse der Mitglieder des Vorstands, insbesondere hinsichtlich der Möglichkeit, Aktien auszugeben oder zurückzukaufen;
+- 8. alle bedeutenden Vereinbarungen, an denen die Gesellschaft beteiligt ist und die bei einem Kontrollwechsel in der Gesellschaft infolge eines Übernahmeangebots wirksam werden, sich ändern oder enden, sowie ihre Wirkungen; ausgenommen hiervon sind Vereinbarungen, deren Bekanntmachung der Gesellschaft erheblich schaden würde, es sei denn, die Gesellschaft ist zur Bekanntgabe derartiger Informationen aufgrund anderer Rechtsvorschriften ausdrücklich verpflichtet;
+- 9. Bestand und wesentlicher Inhalt von Entschädigungsvereinbarungen zwischen der Gesellschaft und ihren Vorstands- und Aufsichtsratsmitgliedern oder Arbeitnehmern für den Fall eines öffentlichen Übernahmeangebots.
+
 ## § 244
 <!-- {"label":"§ 244","id":"NOR12040490","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
@@ -1839,7 +1853,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
   - b) die Gründe für das Unterlassen einer Abschreibung gemäß § 204 Abs. 2 und jene Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR40061611","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 267","id":"NOR40078384","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
 
 **NEUNTER TITEL**
 **Konzernlagebericht**
@@ -1853,6 +1867,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 - 4. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung ist; diesfalls sind anzugeben
   - a) die Risikomanagementziele und -methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
   - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
+(3a) Bei einem Mutterunternehmen, dessen Aktien zum Handel auf einem Markt zugelassen sind, der in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragen ist, hat der Konzernlagebericht auch die Angaben nach § 243a zu enthalten.
 (4) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 268
