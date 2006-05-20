@@ -13,24 +13,25 @@ language_status: "official"
 # Diplomatische Akademie-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12111414","since":"1996-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40077616","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
-§ 1. In Wien wird unter der Bezeichnung „Diplomatische Akademie Wien“ („Diplomatische Akademie“) eine Anstalt öffentlichen Rechts errichtet.
+§ 1. In Wien wird unter der Bezeichnung „Diplomatische Akademie Wien – Vienna School of International Studies – Ecole des Hautes Etudes Internationales de Vienne“ („Diplomatische Akademie“) eine postgraduale wissenschaftliche Bildungseinrichtung als Anstalt öffentlichen Rechts errichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12111415","since":"1997-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40077617","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
 **Aufgaben, Befugnisse**
 § 2. (1) Die Diplomatische Akademie hat die Aufgabe,
-- 1. Absolventen und Absolventinnen eines mit einem akademischen Grad abgeschlossenen Studiums an einer inländischen Universität oder Hochschule künstlerischer Richtung oder eines gleichwertigen ausländischen Studiums auf die Berufstätigkeit im diplomatischen Dienst, in internationalen Organisationen oder in der internationalen Wirtschaft vorzubereiten,
-- 2. Absolventen und Absolventinnen von Fachhochschulen auf die Berufstätigkeit in internationalen Organisationen oder in der internationalen Wirtschaft vorzubereiten,
+- 1. Absolventen und Absolventinnen eines mit einem akademischen Grad abgeschlossenen Studiums an einer inländischen Universität oder Hochschule künstlerischer Richtung oder eines gleichwertigen ausländischen Studiums auf die Berufstätigkeit im diplomatischen Dienst, in internationalen Organisationen oder in der internationalen Wirtschaft, insbesondere durch die Förderung ihrer wissenschaftlichen Arbeitsmethoden, vorzubereiten,
+- 2. Absolventen und Absolventinnen von Fachhochschulen auf die Berufstätigkeit in internationalen Organisationen oder in der internationalen Wirtschaft, insbesondere durch die Förderung ihrer wissenschaftlichen Arbeitsmethoden, vorzubereiten,
 - 3. die Schulung von Führungskräften des Bundesministeriums für auswärtige Angelegenheiten sowie die Ausbildung und berufsbegleitende Fortbildung der Bediensteten des Bundesministeriums für auswärtige Angelegenheiten zu unterstützen.
 (2) Ihre Tätigkeit erstreckt sich auf die folgenden Bereiche:
-- 1. Lehrgänge und Veranstaltungen über die geschichtlichen, politischen, wirtschaftlichen und rechtlichen Grundlagen der internationalen Beziehungen, unter besonderer Berücksichtigung der für Europa maßgeblichen Verhältnisse und Entwicklungen,
+- 1. Lehrgänge und Veranstaltungen aus den Fachbereichen:
+Geschichte, internationale Beziehungen und Politik, internationale Wirtschaft, internationales Recht und Europarecht,
 - 2. Fremdsprachenausbildung,
 - 3. Vermittlung von speziellen Fähigkeiten und Persönlichkeitsentwicklung für internationale Berufe,
 - 4. Veranstaltungen zur Vermittlung von Kenntnissen über Österreich und in den Bereichen der internationalen Kultur-, Wissenschafts- und Technologiebeziehungen,
-- 5. Vertiefung der in Z 1 genannten Gebiete auf wissenschaftlichem Niveau.
+- 5. Vertiefung der in Z 1 genannten Gebiete auf wissenschaftlichem Niveau, insbesondere durch wissenschaftliche Forschung an der Diplomatischen Akademie.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12111416","since":"1997-01-01"} -->
@@ -41,15 +42,16 @@ language_status: "official"
 (2) Die im Verwaltungsakademiegesetz, Bundesgesetz vom 19. Februar 1975, BGBl. Nr. 122, der Verwaltungsakademie des Bundes übertragenen Aufgaben bleiben durch dieses Gesetz unberührt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12111417","since":"1997-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40077618","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
 **Lehrgänge und Veranstaltungen**
 § 4. (1) Die in den §§ 2 und 3 angeführten Aufgaben erfüllt die Diplomatische Akademie
 - 1. durch postgraduale Lehrgänge („Lehrgänge“),
-- 2. durch postgraduale Höhere Lehrgänge für Internationale Studien („Höhere Lehrgänge“),
+- 2. durch postgraduale Höhere Studienprogramme für Internationale Studien („Höhere Lehrgänge“),
 - 3. durch Spezialkurse und Seminare.
 (2) Die Lehrgänge umfassen Pflicht- und Wahlfächer aus den in § 2 Abs. 2 genannten Bereichen. Der Abschluß erfolgt bei Erreichung des Lehrzieles mit einem Diplom, andernfalls mit einem Teilnahmezertifikat.
-(3) Die Höheren Lehrgänge für Internationale Studien werden in Zusammenarbeit mit der Universität Wien eingerichtet. An Absolventen ist bei Erreichen des Lehrzieles die Bezeichnung „Master of Advanced International Studies“, andernfalls ein Teilnahmezertifikat zu verleihen. Die Bezeichnung „Master of Advanced International Studies“ kann dem Namen nachgestellt werden.
+(3) Die Höheren Studienprogramme für Internationale Studien werden in Zusammenarbeit mit der Universität Wien eingerichtet. An Absolventen ist bei Erreichen des Lehrzieles (mindestens 120 ECTS-Anrechnungspunkte) gemeinsam mit der Universität Wien der akademische Grad „Master of Advanced International Studies“, anderenfalls ein Teilnahmezertifikat zu verleihen. Der akademische Grad „Master of Advanced International Studies“ (M.A.I.S.) berechtigt zu einem facheinschlägigen Doktoratsstudium an einer Universität. Er kann dem Namen nachgestellt werden.
+(3a) Die Diplomatische Akademie ist berechtigt, an einem Doktoratsstudium für Internationale Studien der Universität Wien im Sinne des § 54 Abs. 4 Universitätsgesetz 2002, BGBl. I Nr. 120/2002, mitzuwirken.
 (4) Spezialkurse und Seminare sind hinsichtlich Dauer und Programmgestaltung auf die Erfordernisse der jeweiligen Zielgruppen ausgerichtet und werden mit einem Abschluß- oder Teilnahmezertifikat abgeschlossen.
 
 ## § 5
@@ -58,11 +60,11 @@ language_status: "official"
 § 5. Unterrichtssprachen an der Diplomatischen Akademie sind Deutsch, Englisch und Französisch.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12111419","since":"1997-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40077619","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
 § 6. Die Diplomatische Akademie kann mit vergleichbaren Ausbildungseinrichtungen und wissenschaftlichen Institutionen im In- und Ausland zusammenarbeiten.
 Die Zusammenarbeit erfolgt insbesondere durch:
-- 1. gemeinsame Lehrveranstaltungen,
+- 1. Gemeinsame Studienprogramme,
 - 2. Austausch von Hörern und Hörerinnen sowie von wissenschaftlichem Personal.
 
 ## § 7
@@ -98,14 +100,14 @@ Die Zusammenarbeit erfolgt insbesondere durch:
 (4) Das Kuratorium hat mindestens zweimal jährlich eine ordentliche Sitzung abzuhalten. Die Sitzungen des Kuratoriums werden von dessen Vorsitzenden unter Einhaltung einer zweiwöchigen Frist einberufen. Der Vorsitzende hat das Kuratorium unverzüglich einzuberufen, wenn dies von einem Drittel seiner Mitglieder oder vom Direktor schriftlich und unter Beifügung des Entwurfes einer Tagesordnung verlangt wird. Der Direktor und der stellvertretende Direktor sowie die Ersatzmitglieder sind von der Einberufung einer Sitzung des Kuratoriums zu verständigen und zur Teilnahme ohne Stimmrecht berechtigt. Der Direktor und der stellvertretende Direktor sind zur Teilnahme verpflichtet, wenn das Kuratorium dies verlangt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12111423","since":"1996-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40077620","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
 § 10. (1) Dem Kuratorium obliegt:
 - 1. die Beschlußfassung über das vom Direktor für jedes Geschäftsjahr zu erstellende Jahresbudget inklusive eines Finanz- und Investitionsplans, der insbesondere die geplanten Investitions- und Kreditvorhaben, den Erwerb von Liegenschaften und Anmietungen, Vorhaben, die eine dauernde oder mehrjährige Belastung der Anstalt zum Gegenstand haben, sowie geplante Verfügungen betreffend das Anstaltsvermögen zu umfassen hat,
 - 2. die Festsetzung von Richtlinien und Wertgrenzen für die Genehmigung der Vorhaben gemäß Z 1,
 - 3. die Bestellung eines Wirtschaftsprüfers aus dem Kreis der in Österreich zugelassenen beeideten Wirtschafts- und Steuerberater,
 - 4. die Genehmigung des Rechnungsabschlusses sowie die Entlastung des Direktors,
-- 5. die Festsetzung von Richtlinien über die Dienst- und Werkverträge des Personals insbesondere hinsichtlich der Bemessung der Gehälter des Direktors, des stellvertretenden Direktors, der hauptberuflich Vortragenden und des sonstigen Personals, sowie der Honorare für nebenberuflich Vortragende,
+- 5. die Festsetzung von Richtlinien über die Dienst- und Werkverträge des Personals insbesondere hinsichtlich der Bemessung der Gehälter des Direktors, des stellvertretenden Direktors, der Professoren, der hauptberuflichen Lehrbeauftragten und des sonstigen Personals, sowie der Honorare für Gastprofessoren und nebenberufliche Lehrbeauftragte.
 - 6. die Festsetzung von Richtlinien für Studiengebühren für Lehrgänge und Veranstaltungen gemäß § 4 Abs. 1, der Entgelte für die Unterbringung und Verpflegung, sowie die Festsetzung von Voraussetzungen, unter denen eine teilweise oder gänzliche Befreiung davon vorgesehen werden kann,
 - 7. die öffentliche Ausschreibung des Postens des Direktors und des stellvertretenden Direktors und jeweils die Erstellung eines Dreiervorschlags,
 - 8. die Bestellung eines Mitglieds des Kuratoriums zum Mitglied der Studienkommission,
@@ -114,12 +116,12 @@ Die Zusammenarbeit erfolgt insbesondere durch:
 (3) Die Beschlüsse des Kuratoriums gemäß Abs. 1 Z 1, 2, 4, 5 und 6 bedürfen der Genehmigung des Bundesministers für auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12111424","since":"1996-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40077621","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
 § 11. Das Kuratorium ist in folgenden Angelegenheiten zu hören:
 - 1. bei der Festlegung der Lehrpläne für Studien gemäß § 4 Abs. 1 Z 1 und 2,
 - 2. bei der Festlegung von Richtlinien über die Zulassung zu und den Abschluß von Studien sowie über die Feststellung der Studienerfolge gemäß § 4 Abs. 1,
-- 3. bei der Bestellung und Abberufung der hauptberuflich Vortragenden,
+- 3. bei der Bestellung und Abberufung der Professoren,
 - 4. bei einer Weiterbestellung oder vorzeitigen Abberufung des Direktors oder des stellvertretenden Direktors.
 
 ## § 12
@@ -138,14 +140,14 @@ Die Zusammenarbeit erfolgt insbesondere durch:
 (3) Die Dienstverträge mit dem Direktor und dem stellvertretenden Direktor werden vom Vorsitzenden des Kuratoriums im Namen der Diplomatischen Akademie abgeschlossen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12111427","since":"1996-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40077622","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
 § 14. Der Direktor ist für die Durchführung aller Aufgaben der Diplomatischen Akademie zuständig, für die nach diesem Gesetz nicht ausdrücklich ein anderes Organ der Diplomatischen Akademie zuständig ist, insbesondere für
 - 1. die Einrichtung der Lehrgänge und Höheren Lehrgänge,
 - 2. die Erstellung von Lehrplänen nach Anhörung des Kuratoriums gemäß § 11 Z 1,
 - 3. die Erstellung von Richtlinien über die Zulassung zu und den Ausschluß von Studien sowie über die Feststellung des Erfolges bei Studien gemäß § 4 Abs. 1,
 - 4. die Erstattung von Vorschlägen bezüglich jener Angelegenheiten, die vom Kuratorium zu besorgen oder zu genehmigen sind, mit Ausnahme der Erstellung des Dreiervorschlages gemäß § 10 Abs. 1 Z 7,
-- 5. die Bestellung und Abberufung des wissenschaftlichen und sonstigen Personals sowie der hauptberuflich Vortragenden nach Anhörung des Kuratoriums gemäß § 11 Z 3.
+- 5. die Bestellung und Abberufung des wissenschaftlichen und sonstigen Personals sowie der Professoren nach Anhörung des Kuratoriums gemäß § 11 Z 3.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12111428","since":"1997-01-01"} -->
@@ -154,17 +156,18 @@ Die Zusammenarbeit erfolgt insbesondere durch:
 § 15. Die Bestellung und Abberufung des wissenschaftlichen und sonstigen Personals erfolgt durch den Direktor. Die Dienstverträge mit dem wissenschaftlichen und sonstigen Personal werden vom Direktor abgeschlossen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12111429","since":"1997-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40077623","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
 § 16. (1) Das wissenschaftliche Personal besteht aus
-- 1. hauptberuflich Vortragenden, die für mindestens zwei Jahre ständig an der Diplomatischen Akademie mit Ausbildungsaufgaben betraut sind, und
-- 2. nebenberuflich Vortragenden ohne längerfristige vertragliche Bindung an die Diplomatische Akademie.
+- 1. Professoren der Diplomatischen Akademie Wien, die vom Direktor nach Anhörung der Studienkommission und des Kuratoriums für mindestens zwei Jahre zu Fachbereichsleitern für einen der in § 2 Abs. 2 Z 1 genannten Fachbereiche der Diplomatischen Akademie bestellt werden. Sie stehen in einem befristeten oder unbefristeten Arbeitsverhältnis zur Diplomatischen Akademie und sind für die Lehre in ihrem Fachbereich verantwortlich. Sie sind Vollzeit- oder Teilzeitbeschäftigte.
+- 2. hauptberuflichen oder nebenberuflichen Lehrbeauftragten, die vom Direktor nach Anhörung des zuständigen Fachbereichsleiters bestellt werden, sowie hauptberuflichen und nebenberuflichen Lektoren für Sprachunterricht,“
+- 3. Gastprofessoren, die vom Direktor nach Anhörung des zuständigen Fachbereichsleiters auf höchstens zwei Jahre befristet bestellt werden. Sie sind Universitätsprofessoren in- oder ausländischer Universitäten sowie andere besonders qualifizierte Wissenschafter. Eine Weiterbestellung ist möglich.
 (2) Bei der Auswahl des wissenschaftlichen Personals ist darauf zu achten, daß Personen bestellt werden, die in einem der Fachbereiche der Diplomatischen Akademie
 - 1. die Lehrbefugnis (venia docendi) an einer in- oder ausländischen Universität besitzen oder
 - 2. über qualifizierte Berufserfahrung in Theorie und Praxis verfügen.
-(3) Das wissenschaftliche Personal hat zu Beginn jedes Studienjahres zu wählen:
+(3) Das wissenschaftliche Personal hat für die Dauer von drei Jahren zu wählen:
 - 1. den Vorsitzenden oder die Vorsitzende der Studienkommission aus seinen Reihen, der/die für eine mindestens zweijährige Lehrtätigkeit an der Diplomatischen Akademie in den Bereichen Geschichte, Politik, Recht oder Wirtschaft zur Verfügung steht und
-- 2. einen Vertreter oder eine Vertreterin aus dem Kreis der hauptberuflich Vortragenden,
+- 2. einen Vertreter oder eine Vertreterin aus dem Kreis der Professoren,
 der oder die die Interessen des wissenschaftlichen Personals gegenüber der Direktion und dem Kuratorium wahrzunehmen hat.
 
 ## § 17
@@ -174,13 +177,14 @@ der oder die die Interessen des wissenschaftlichen Personals gegenüber der Dire
 (2) Gehen öffentlich-rechtliche Bedienstete des Bundes als Direktor oder stellvertretender Direktor ein Dienstverhältnis mit der Diplomatischen Akademie ein, so sind sie für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12111431","since":"1997-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40077624","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
 
 **Studienkommission**
 § 18. (1) Die Studienkommission besteht aus folgenden Mitgliedern:
 - 1. dem oder der gemäß § 16 Abs. 3 Z 1 vom wissenschaftlichen Personal gewählten Vorsitzenden,
 - 2. einem vom Bundesminister für auswärtige Angelegenheiten zu bestellenden Mitglied,
-- 3. einem vom Kuratorium zu bestellenden Mitglied.
+- 3. einem vom Kuratorium zu bestellenden Mitglied,
+- 4. den Fachbereichsleitern der in § 2 Abs. 2 Z 1 genannten Fachbereiche.
 (2) Die Tätigkeit in der Studienkommission wird ehrenamtlich ausgeübt.
 (3) Die Amtsdauer der Mitglieder beträgt drei Jahre.
 (4) Für die Auswahl der Mitglieder gelten die Bestimmungen des § 16 Abs. 2.
@@ -286,7 +290,12 @@ der oder die die Interessen des wissenschaftlichen Personals gegenüber der Dire
 
 § 33. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## § 34
-<!-- {"label":"§ 34","id":"NOR12114015","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40077625","since":"2006-05-20"} -->
 
-§ 34. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für auswärtige Angelegenheiten, hinsichtlich § 4 Abs. 3 im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Kunst betraut. Mit der Vollziehung von § 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut. Mit der Vollziehung von § 24 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung von § 17 Abs. 2 ist der Bundesminister für auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 33a. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf beide Geschlechter in gleicher Weise.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40077626","since":"2006-05-20","amended_by":"BGBl. I Nr. 68/2006"} -->
+
+§ 34. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für auswärtige Angelegenheiten, hinsichtlich § 4 Abs. 3 im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur betraut. Mit der Vollziehung von § 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut. Mit der Vollziehung von § 24 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung von § 17 Abs. 2 ist der Bundesminister für auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen betraut.
