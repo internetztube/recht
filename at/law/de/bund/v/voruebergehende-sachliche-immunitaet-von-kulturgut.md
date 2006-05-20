@@ -12,15 +12,10 @@ language_status: "official"
 
 # Vorübergehende sachliche Immunität von Kulturgut-Leihgaben zum Zweck der öffentlichen Ausstellung
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR40048119","since":"2003-12-31"} -->
-
-§ 1. Soll ausländisches Kulturgut vorübergehend zu einer Ausstellung der Bundesmuseen, die im bildungspolitischen Interesse gelegen ist, auf dem Gebiet der Republik Österreich ausgeliehen werden, so kann das Bundesministerium für Bildung, Wissenschaft und Kultur auf Antrag des betroffenen Bundesmuseums dem Verleiher die vorübergehende sachliche Immunität des Kulturgutes rechtsverbindlich zusagen.
-
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40048120","since":"2003-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR40077536","since":"2006-05-20","amended_by":"BGBl. I Nr. 65/2006"} -->
 
-§ 2. Diese Zusage ist vor der Einfuhr des Kulturgutes schriftlich und unter Gebrauch der Worte “rechtsverbindliche Immunitätszusage” zu erteilen. Sie kann weder zurückgenommen noch widerrufen werden.
+§ 2. Diese Zusage ist vor der Einfuhr des Kulturgutes für die im Zusammenhang mit der Ausstellung erforderliche Zeit, längstens für ein Jahr, schriftlich und unter Gebrauch der Worte „rechtsverbindliche Immunitätszusage“ zu erteilen. Sie kann weder zurückgenommen noch widerrufen werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40048121","since":"2003-12-31"} -->
@@ -33,6 +28,11 @@ language_status: "official"
 § 4. Bis zur Rückgabe an den Verleiher sind gerichtliche Klagen auf Herausgabe, Beschlagnahmen sowie Exekutionsmaßnahmen jeglicher Art unzulässig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40048123","since":"2003-12-31"} -->
+<!-- {"label":"§ 5","id":"NOR40077569","since":"2006-05-20","amended_by":"BGBl. I Nr. 65/2006"} -->
 
-§ 5. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Bildung, Wissenschaft und Kultur betraut.
+§ 5. Die §§ 3 und 4 sind auch anzuwenden, wenn durch Landesgesetz eine den §§ 1 und 2 in der Fassung dieses Bundesgesetzes, BGBl. I Nr. 65/2006, sinngemäß entsprechende Regelung für Ausstellungen, die nicht in Bundesmuseen stattfinden, sowie eine Auskunftsmöglichkeit für Dritte, die ein rechtliches Interesse an dem Kulturgut glaubhaft machen, vorgesehen ist. Die Gesamtdauer aller für ein bestimmtes Kulturgut erteilten Immunitätszusagen kann wirksam höchstens ein Jahr ab der Einfuhr betragen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40077570","since":"2006-05-20","amended_by":"BGBl. I Nr. 65/2006"} -->
+
+§ 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 1 und 2 die Bundesministerin für Bildung, Wissenschaft und Kultur, hinsichtlich der §§ 3, 4 und 5 die Bundesministerin für Justiz betraut.
