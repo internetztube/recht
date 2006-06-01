@@ -1821,6 +1821,53 @@ Vollziehung
 **(Anm.: aus BGBl. I Nr. 153/2001, zu BGBl. I Nr. 103/1998)**
 § 11. Für ruhende Berechtigungen und für Verpächter ist, wenn diese Voraussetzung für das ganze Kalenderjahr zutrifft, die Grundumlage nur in halber Höhe festzusetzen. Besteht die Mitgliedschaft zu einer Fachgruppe nicht länger als die Hälfte eines Kalenderjahres, ist die Grundumlage für dieses Kalenderjahr nur in halber Höhe zu entrichten.
 
+## Art. 4 § 1
+<!-- {"label":"Art. 4 § 1","id":"NOR40078120","since":"2006-06-01"} -->
+
+**Übergangs- und Schlussbestimmungen**
+**Artikel IV**
+**(Anm.: aus BGBl. I Nr. 78/2006, zu BGBl. I Nr. 103/1998)**
+§ 1. Das Erweiterte Präsidium der Bundeskammer hat bis zum 30. Juni 2006 die in § 15 Abs. 1 und § 43 Abs. 1 genannten Kriterien für die Errichtung von Fachverbänden und von Fachgruppen als Körperschaften öffentlichen Rechts sowie für den Widerruf von Errichtungsbeschlüssen unter Bedachtnahme auf die gegenwärtige und die zu erwartende Wirtschaftsstruktur näher auszuführen. Die Kriterien für insbesondere die Größe (Mitgliederzahl) der Fachorganisationen, die Fähigkeit der jeweiligen Mitglieder, den Aufwand der Fachorganisationen nachhaltig zu bedecken, sowie für die wirtschaftliche Bedeutung und die Interessenlage der zu Fachorganisationen zusammengefassten Berufszweige sind im Interesse der Gewährleistung einer wirksamen und effizienten Vertretung der Interessen der betreffenden Mitglieder festzusetzen.
+
+## Art. 4 § 2
+<!-- {"label":"Art. 4 § 2","id":"NOR40078121","since":"2006-06-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 78/2006, zu BGBl. I Nr. 103/1998)**
+§ 2. Das Wirtschaftsparlament der Bundeskammer hat bis spätestens 30. Juni 2008 eine den gemäß § 1 festgelegten Kriterien entsprechende Fachorganisationsordnung zu beschließen und für die auf das In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 78/2006 folgende Funktionsperiode in Geltung zu setzen.
+
+## Art. 4 § 3
+<!-- {"label":"Art. 4 § 3","id":"NOR40078122","since":"2006-06-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 78/2006, zu BGBl. I Nr. 103/1998)**
+§ 3. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 78/2006 geltende Fachorganisationsordnung gilt für die gesamte zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 78/2006 laufende Funktionsperiode. Sie ist bis zum Ende dieser Funktionsperiode nicht allein aus dem Grund abzuändern, dass die in § 15 Abs. 1 und § 43 Abs. 1 genannten, durch einen Beschluss des Erweiterten Präsidiums der Bundeskammer gemäß Art. IV § 1 näher ausgeführten Voraussetzungen für die Errichtung von Fachverbänden und Fachgruppen nicht gegeben sind.
+
+## Art. 4 § 4
+<!-- {"label":"Art. 4 § 4","id":"NOR40078123","since":"2006-06-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 78/2006, zu BGBl. I Nr. 103/1998)**
+§ 4. In Kalenderjahren, in denen die Wahlen der Organe der Organisationen der gewerblichen Wirtschaft stattfinden, hat das Präsidium der Landeskammer in den Fällen des § 14 Abs. 2 den zur Bedeckung des Aufwands gemäß § 123 Abs. 1 Z 2 in der Fassung BGBl. I Nr. xx/2006 (Anm.: richtig: BGBl. I Nr. 78/2006) erforderlichen Anteil der Landeskammer an der Grundumlage im Einvernehmen mit den jeweiligen Fachvertretern bis zum 30. Mai für das folgende Jahr zu beschließen.
+
+## Art. 4 § 5
+<!-- {"label":"Art. 4 § 5","id":"NOR40078124","since":"2006-06-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 78/2006, zu BGBl. I Nr. 103/1998)**
+§ 5. Die Spartenkonferenzen gemäß der §§ 26 und 38 und die Fachverbandsausschüsse gemäß § 48 bleiben bis zum Ende der zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 78/2006 laufenden Funktionsperiode in der bisherigen Zusammensetzung bestehen.
+
+## Art. 4 § 6
+<!-- {"label":"Art. 4 § 6","id":"NOR40078126","since":"2006-06-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 78/2006, zu BGBl. I Nr. 103/1998)**
+§ 6. (1) Werden in der zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 78/2006 laufenden Funktionsperiode zwei oder mehrere Fachverbände zusammengeschlossen, bilden die bisherigen Fachverbandsausschüsse bis zum Ende der Funktionsperiode den Fachverbandsausschuss im Sinne des § 48 Abs. 1 Z 2 WKG; dabei ist ein Überschreiten der Anzahl an höchstzulässigen Ausschussmitgliedern von 32 zulässig.
+(2) Die Bestimmungen des Abs. 1 gelten sinngemäß für die Fachgruppenausschüsse (Fachvertreter) des Wirkungsbereiches des (neuen) Fachverbandes.
+(3) Die zuständige Hauptwahlkommission hat im Sinne der Abs. 1 und 2 die Zusammensetzung des Fachverbandsausschusses festzustellen und die Mitglieder des (der) neuen Fachverbandsausschusses (Fachgruppenausschusses, Mitglieder der Fachvertreter) zu verlautbaren.
+(4) Nach der Verlautbarung der Hauptwahlkommission ist eine Neuwahl des Obmannes des Fachverbandes (der Fachgruppe) und seiner Stellvertreter (Neuwahl des Vorsitzenden der Fachvertreter) durchzuführen.
+
+## Art. 4 § 7
+<!-- {"label":"Art. 4 § 7","id":"NOR40078127","since":"2006-06-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 78/2006, zu BGBl. I Nr. 103/1998)**
+§ 7. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 78/2006 anhängigen Verfahren sind nach der zum Zeitpunkt der Einleitung geltenden Rechtslage zu Ende zu führen.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40026369","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
 
