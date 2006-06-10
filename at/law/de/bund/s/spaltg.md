@@ -215,6 +215,13 @@ Barabfindungsangebot bei nicht verhältniswahrender Spaltung;
 § 18. (1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied des Vorstands (der Geschäftsführung), als Mitglied eines Aufsichtsrats oder als Abwickler (Liquidator) einer an der Spaltung beteiligten Gesellschaft bei der Spaltung in den Unterlagen, Erklärungen und Auskünften, welche die Spaltung einschließlich der Gründung der neuen Gesellschaft und der Behandlung des Spaltungsvorgangs bei der aufnehmenden Gesellschaft betreffen, die Verhältnisse der Gesellschaft, einschließlich ihrer Beziehungen zu verbundenen Unternehmen, unrichtig wiedergibt oder erhebliche Umstände verschweigt.
 (2) Die Strafbarkeit gemäß Abs. 1 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR40078512","since":"2006-06-10","amended_by":"BGBl. I Nr. 75/2006"} -->
+
+5. Teil:
+**In-Kraft-Treten**
+§ 19. § 8 Abs. 3, § 9 Abs. 1 und 2 und § 11 in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft und sind auf Spaltungen anzuwenden, bei denen der Spaltungsbeschluss (§ 8) nach diesem Zeitpunkt gefasst wurde. Auf Spaltungen, bei denen der Spaltungsbeschluss vor diesem Zeitpunkt gefasst wurde, ist das Spaltungsgesetz in der vor In-Kraft-Treten des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, geltenden Fassung weiter anzuwenden.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR12038588","since":"1996-07-01"} -->
 
