@@ -38,7 +38,7 @@ Bundesgesetz über die Umwandlung von Handelsgesellschaften (UmwG)
 - 5. Neben den Unterlagen gemäß § 221a Abs. 2 AktG sind auch allfällige Gutachten, auf denen die Beurteilung der Angemessenheit beruht, vorzulegen; § 112 Abs. 3 erster Satz AktG ist sinngemäß anzuwenden.
 - 6. Jedem Gesellschafter ist auf Verlangen in der Gesellschafterversammlung auch über alle für den Ausschluss wesentlichen Angelegenheiten des Hauptgesellschafters Auskunft zu geben. § 112 Abs. 3 erster Satz AktG ist sinngemäß anzuwenden. Bei der GmbH besteht dieses Recht auch außerhalb der Gesellschafterversammlung; in der Einberufung ist auf dieses Recht ausdrücklich hinzuweisen.
 - 7. Der Hauptgesellschafter hat einen Treuhänder zu bestellen; § 2 Abs. 3 und § 3 Abs. 10 GesAusG gelten sinngemäß.
-(4) Der Umwandlungsbeschluß ist notariell zu beurkunden. Der beschlossene Umwandlungsplan ist in die Niederschrift über den Beschluß aufzunehmen oder dieser als Anlage beizufügen.
+(4) Der Umwandlungsbeschluß ist notariell zu beurkunden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40078504","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
