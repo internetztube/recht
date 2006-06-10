@@ -21,7 +21,7 @@ Bundesgesetz über die Umwandlung von Handelsgesellschaften (UmwG)
 § 1. Kapitalgesellschaften können nach Maßgabe der folgenden Bestimmungen unter Ausschluß der Abwicklung durch Übertragung des Unternehmens im Weg der Gesamtrechtsnachfolge auf einen Gesellschafter oder in eine offene Handelsgesellschaft, Kommanditgesellschaft oder eingetragene Erwerbsgesellschaft (Nachfolgerechtsträger) umgewandelt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40078826","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40078502","since":"2006-06-10","amended_by":"BGBl. I Nr. 75/2006"} -->
 
 **Umwandlung durch Übertragung des Unternehmens auf den Hauptgesellschafter**
 § 2. (1) Die Hauptversammlung (Generalversammlung) der Kapitalgesellschaft kann die Umwandlung durch Übertragung des Unternehmens auf den Hauptgesellschafter beschließen, wenn ihm Anteilsrechte an mindestens neun Zehnteln des Grundkapitals (Stammkapitals) gehören und er für die Umwandlung stimmt. Hiebei werden eigene Aktien der Kapitalgesellschaft den Gesellschaftern nach dem Verhältnis ihrer Anteilsrechte zugerechnet.
@@ -74,10 +74,11 @@ Bundesgesetz über die Umwandlung von Handelsgesellschaften (UmwG)
 (5) Die §§ 2 bis 4 sind sinngemäß anzuwenden. Die Personengesellschaft entsteht mit der Eintragung des Umwandlungsbeschlusses im Firmenbuch.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40070275","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40078507","since":"2006-06-10","amended_by":"BGBl. I Nr. 75/2006"} -->
 
 **In-Kraft-Treten**
-§ 6. § 1, § 2, § 4 und § 5 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 4 ist in dieser Fassung auf Umwandlungen anzuwenden, die nach dem 31. Dezember 2006 zur Eintragung in das Firmenbuch angemeldet werden.
+§ 6. (1) § 1, § 2, § 4 und § 5 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 4 ist in dieser Fassung auf Umwandlungen anzuwenden, die nach dem 31. Dezember 2006 zur Eintragung in das Firmenbuch angemeldet werden.
+(2) § 2 Abs. 2 und 3, § 3 Abs. 1 sowie § 5 Abs. 1, 2 und 5 (Anm.: § 5 Abs. 5 von Novelle nicht betroffen) in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft und sind auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach diesem Zeitpunkt gefasst wurde. Auf Umwandlungen, bei denen der Umwandlungsbeschluss vor diesem Zeitpunkt gefasst wurde, ist das Umwandlungsgesetz in der vor In-Kraft-Treten des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, geltenden Fassung weiter anzuwenden.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR12038595","since":"1996-07-01"} -->
