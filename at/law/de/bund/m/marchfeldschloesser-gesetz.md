@@ -13,10 +13,10 @@ language_status: "official"
 # Marchfeldschlösser-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40030403","since":"2002-05-25"} -->
+<!-- {"label":"§ 1","id":"NOR40078048","since":"2006-06-10","amended_by":"BGBl. I Nr. 71/2006"} -->
 
-Kulturpolitischer Auftrag
-§ 1. Die bundeseigenen Schlösser des Marchfeldes SchloßHof und Niederweiden sind ein wichtiger Teil des kulturellen Erbes Österreichs. Deren Restaurierung, Erhaltung, Öffnung und Belebung unter Bedachtnahme auf deren historische Bedeutung und entsprechend der überlieferten Konzeption zählen daher zu den kulturellen Aufgaben des Staates. Durch den Aufbau von Kooperationen mit kulturell und touristisch bedeutenden benachbarten Schlössern soll darüber hinaus eine "historische Schlösserstraße" entwickelt werden.
+**Kulturpolitischer Auftrag**
+§ 1. Die bundeseigenen Schlösser des Marchfeldes SchloßHof und Niederweiden sind ein wichtiger Teil des kulturellen Erbes Österreichs. Deren Restaurierung, Erhaltung, Öffnung und Belebung unter Bedachtnahme auf deren historische Konzeption und auf Grundlage kunsthistorischer und denkmalpflegerischer Erkenntnisse, zählen daher zu den kulturellen Aufgaben des Staates. Durch den Aufbau von Kooperationen mit kulturell und touristisch bedeutenden benachbarten Schlössern soll darüber hinaus eine “historische Schlösserstraße” entwickelt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40030404","since":"2002-05-25"} -->
@@ -26,6 +26,12 @@ Kulturpolitischer Auftrag
 (2) Bei Gründung der Gesellschaft ist eine Kapitaleinlage von 70 000 Euro vom Bund zu leisten und sind der Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. und der Schönbrunner Tiergarten-Gesellschaft m.b.H. jeweils 50% der Anteile vorbehalten. Künftige Beteiligungen im Sinne des kulturpolitischen Auftrages gemäß § 1 sind zulässig.
 (3) Der Gesellschaftsvertrag der Gesellschaft sowie künftige Änderungen dieses bedürfen der Zustimmung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Finanzen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40078049","since":"2006-06-10"} -->
+
+**Geschäftsanteile**
+§ 2a. Der Bundesminister für Wirtschaft und Arbeit wird ermächtigt bis zu 100% der Geschäftsanteile der Marchfeldschlösser Revitalisierungs- und Betriebsgesellschaft m.b.H. zu erwerben. Nach erfolgtem Erwerb der Geschäftsanteile durch die Republik Österreich sind jedoch auch künftig Beteiligungen anderer Gesellschafter an der Marchfeldschlösser Revitalisierungs- und Betriebsgesellschaft m. b.H., unter Beachtung des kulturpolitischen Auftrages gemäß § 1, zulässig.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40030405","since":"2002-05-25"} -->
 
@@ -34,10 +40,10 @@ Kulturpolitischer Auftrag
 (2) Der Beirat besteht aus höchstens fünf Mitgliedern. Zwei Mitglieder werden vom Bundesminister für Finanzen entsendet, die übrigen Mitglieder sind vom Bundesminister für Wirtschaft und Arbeit zu entsenden. Bei der Entsendung ist auf deren persönliche und fachliche Qualifikation im Hinblick auf die in Abs. 1 festgelegten Aufgaben des Beirates Bedacht zu nehmen. Die Entsendung erfolgt auf die Dauer von jeweils vier Jahren, wobei eine neuerliche Entsendung zulässig ist. Eine vorzeitige Abberufung durch den Bundesminister für Finanzen bzw. den Bundesminister für Wirtschaft und Arbeit ist aus wichtigen Gründen, insbesondere bei grober Pflichtverletzung, zulässig. Die Mitglieder des Beirates sind zur Verschwiegenheit anzugeloben. Ihre Tätigkeit erfolgt ehrenamtlich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40030406","since":"2002-05-25"} -->
+<!-- {"label":"§ 4","id":"NOR40078050","since":"2006-06-10","amended_by":"BGBl. I Nr. 71/2006"} -->
 
-Aufsichtsrat
-§ 4. Der Gesellschaftsvertrag hat einen Aufsichtsrat mit vier Mitgliedern (Kapitalvertreter) vorzusehen. Zwei Mitglieder werden von der Generalversammlung gewählt. Je ein Mitglied wird vom Bundesminister für Wirtschaft und Arbeit und vom Bundesminister für Finanzen entsandt. Dem vom Bundesminister für Finanzen entsandten Vertreter kommt hinsichtlich der Angelegenheiten des § 6 Abs. 1 lit. b ein Vetorecht zu.
+**Aufsichtsrat**
+§ 4. Der Gesellschaftsvertrag hat einen Aufsichtsrat mit höchstens fünf Mitgliedern (Kapitalvertretern) vorzusehen. Drei Mitglieder werden von der Generalversammlung gewählt. Je ein Mitglied wird vom Bundesminister für Wirtschaft und Arbeit und vom Bundesminister für Finanzen entsandt. Dem vom Bundesminister für Finanzen entsandten Vertreter kommt hinsichtlich der Angelegenheiten des § 6 Abs. 1 lit. b ein Vetorecht zu.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40030407","since":"2002-05-25"} -->
