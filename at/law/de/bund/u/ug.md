@@ -704,7 +704,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 50. Die Universität sowie Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mehr als 50 vH hält, sind berechtigt, sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, gegen Entgelt rechtlich beraten und vertreten zu lassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40033945","since":"2004-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40078053","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **II. Teil**
 **Studienrecht**
@@ -714,31 +714,33 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 51. (1) In Vollziehung der Studienvorschriften werden die Universitäten im Rahmen der Hoheitsverwaltung tätig.
 (2) Im Geltungsbereich dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
 - 1. Anerkannte postsekundäre Bildungseinrichtungen sind die Bildungseinrichtungen, die Studien im Ausmaß von mindestens sechs Semestern durchführen, bei denen die Zulassung die allgemeine Universitätsreife im Sinne dieses Bundesgesetzes oder bei künstlerischen Studien den Nachweis der künstlerischen Eignung voraussetzt und die auf Grund der Rechtsvorschriften des Staates, in dem sie ihren Sitz haben, als Bildungseinrichtungen im Sinne dieser Begriffsbestimmung anerkannt sind.
-- 2. Ordentliche Studien sind die Diplomstudien, die Bakkalaureatsstudien, die Magisterstudien und die Doktoratsstudien.
+- 2. Ordentliche Studien sind die Diplomstudien, die Bachelorstudien, die Masterstudien und die Doktoratsstudien.
 - 3. Diplomstudien sind die ordentlichen Studien, die sowohl der wissenschaftlichen und künstlerischen Berufsvorbildung und der Qualifizierung für berufliche Tätigkeiten, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern, als auch deren Vertiefung und Ergänzung dienen. Diese Studien erfüllen die Anforderungen der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen, Amtsblatt Nr. L 019 vom 24. Jänner 1989.
-- 4. Bakkalaureatsstudien sind die ordentlichen Studien, die der wissenschaftlichen und künstlerischen Berufsvorbildung und der Qualifizierung für berufliche Tätigkeiten dienen, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern. Diese Studien erfüllen die Anforderungen der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen.
-- 5. Magisterstudien sind die ordentlichen Studien, die der Vertiefung und Ergänzung der wissenschaftlichen und künstlerischen Berufsvorbildung auf der Grundlage von Bakkalaureatsstudien dienen.
-- 6. Studieneingangsphase ist das Angebot von Lehrveranstaltungen aus den das jeweilige Diplom- oder Bakkalaureatsstudium besonders kennzeichnenden Fächern, das der Information und der Orientierung der Studienanfängerinnen und Studienanfänger dient.
-- 7. Bakkalaureatsarbeiten sind die im Bakkalaureatsstudium anzufertigenden eigenständigen schriftlichen Arbeiten, die im Rahmen von Lehrveranstaltungen abzufassen sind.
-- 8. Diplom- und Magisterarbeiten sind die wissenschaftlichen Arbeiten in den Diplom- und Magisterstudien, die dem Nachweis der Befähigung dienen, wissenschaftliche Themen selbstständig sowie inhaltlich und methodisch vertretbar zu bearbeiten.
-- 9. Künstlerische Diplom- und Magisterarbeiten sind künstlerische Arbeiten, die dem Nachweis der Befähigung dienen, im Hinblick auf das Studienziel des Studiums selbstständig und wissenschaftlich fundiert künstlerisch arbeiten zu können.
-- 10. Bakkalaureatsgrade sind die akademischen Grade, die nach dem Abschluss der Bakkalaureatsstudien verliehen werden.
-- 11. Magistergrade sind die akademischen Grade, die nach dem Abschluss der Magisterstudien verliehen werden.
-- 12. Doktoratsstudien sind die ordentlichen Studien, die der Weiterentwicklung der Befähigung zu selbstständiger wissenschaftlicher Arbeit sowie der Heranbildung und Förderung des wissenschaftlichen Nachwuchses auf der Grundlage von Diplom- und Magisterstudien dienen.
-- 13. Dissertationen sind die wissenschaftlichen Arbeiten, die anders als die Diplom- und Magisterarbeiten dem Nachweis der Befähigung zur selbstständigen Bewältigung wissenschaftlicher Fragestellungen dienen.
-- 14. Doktorgrade sind die akademischen Grade, die nach dem Abschluss der Doktoratsstudien verliehen werden. Sie lauten “Doktorin ...” oder “Doktor ...”, abgekürzt “Dr. ...”, mit einem im Curriculum festzulegenden Zusatz.
+- 4. Bachelorstudien sind die ordentlichen Studien, die der wissenschaftlichen und künstlerischen Berufsvorbildung und der Qualifizierung für berufliche Tätigkeiten dienen, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern. Diese Studien erfüllen die Anforderungen der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen.
+- 5. Masterstudien sind die ordentlichen Studien, die der Vertiefung und Ergänzung der wissenschaftlichen und künstlerischen Berufsvorbildung auf der Grundlage von Bachelorstudien dienen.
+- 6. Studieneingangsphase ist das Angebot von Lehrveranstaltungen aus den das jeweilige Diplom- oder Bachelorstudium besonders kennzeichnenden Fächern, das der Information und der Orientierung der Studienanfängerinnen und Studienanfänger dient.
+- 7. Bachelorarbeiten sind die im Bachelorstudium anzufertigenden eigenständigen schriftlichen Arbeiten, die im Rahmen von Lehrveranstaltungen abzufassen sind.
+- 8. Diplom- und Masterarbeiten sind die wissenschaftlichen Arbeiten in den Diplom- und Masterstudien, die dem Nachweis der Befähigung dienen, wissenschaftliche Themen selbstständig sowie inhaltlich und methodisch vertretbar zu bearbeiten.
+- 9. Künstlerische Diplom- und Masterarbeiten sind künstlerische Arbeiten, die dem Nachweis der Befähigung dienen, im Hinblick auf das Studienziel des Studiums selbstständig und wissenschaftlich fundiert künstlerisch arbeiten zu können.
+- 10. Bachelorgrade sind die akademischen Grade, die nach dem Abschluss der Bachelorstudien verliehen werden. Sie lauten „Bachelor ...“, abgekürzt „B ...“, mit einem im Curriculum festzulegenden Zusatz.
+- 11. Mastergrade sind die akademischen Grade, die nach dem Abschluss der Masterstudien verliehen werden. Sie lauten:
+„Master…“ mit einem im Curriculum festzulegenden Zusatz, wobei auch eine Abkürzung festzulegen ist, oder Diplom-Ingenieurin/Diplom-Ingenieur, abgekürzt „Dipl.-Ing.“
+oder „DI“.
+- 12. Doktoratsstudien sind die ordentlichen Studien, die der Weiterentwicklung der Befähigung zu selbstständiger wissenschaftlicher Arbeit sowie der Heranbildung und Förderung des wissenschaftlichen Nachwuchses auf der Grundlage von Diplom- und Masterstudien dienen.
+- 13. Dissertationen sind die wissenschaftlichen Arbeiten, die anders als die Diplom- und Masterarbeiten dem Nachweis der Befähigung zur selbstständigen Bewältigung wissenschaftlicher Fragestellungen dienen.
+- 14. Doktorgrade sind die akademischen Grade, die nach dem Abschluss der Doktoratsstudien verliehen werden. Sie lauten “Doktorin ...” oder “Doktor ...”, abgekürzt “Dr. ...”, mit einem im Curriculum festzulegenden Zusatz, oder „Doctor of Philosophy“, abgekürzt „PhD“.
 - 15. Ordentliche Studierende sind die Studierenden, die zu den ordentlichen Studien zugelassen sind.
 - 16. Allgemeine Universitätsreife ist jener Ausbildungsstand, der einer Person die Fähigkeit und das Recht vermittelt, bei Erfüllung allfälliger ergänzender studienspezifischer Erfordernisse zu einem ordentlichen Studium an einer Universität zugelassen zu werden.
 - 17. Besondere Universitätsreife ist die Erfüllung ergänzender studienspezifischer Voraussetzungen für die Zulassung zu einem bestimmten ordentlichen Studium.
 - 18. Ergänzungsprüfungen sind die Prüfungen zur Erlangung der allgemeinen Universitätsreife oder für den Nachweis der Kenntnis der deutschen Sprache oder der körperlich-motorischen Eignung.
 - 19. Zulassungsprüfungen sind die Prüfungen, die unter Berücksichtigung der Vorbildungsmöglichkeiten dem Nachweis der künstlerischen Eignung für die künstlerischen Studien dienen.
 - 20. Außerordentliche Studien sind die Universitätslehrgänge und der Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern.
-- 21. Universitätslehrgänge dienen der Weiterbildung. Die Einrichtung von Universitätslehrgängen zur Vorbereitung auf ein künstlerisches Bakkalaureats- oder Diplomstudium ist zulässig.
+- 21. Universitätslehrgänge dienen der Weiterbildung. Die Einrichtung von Universitätslehrgängen zur Vorbereitung auf ein künstlerisches Bachelor- oder Diplomstudium ist zulässig.
 - 22. Außerordentliche Studierende sind die Studierenden, die zu den außerordentlichen Studien zugelassen sind.
-- 23. Mastergrade sind die akademischen Grade, die für die Absolventinnen und Absolventen jener Universitätslehrgänge festgelegt werden, deren Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen entsprechender ausländischer Masterstudien vergleichbar sind.
+- 23. Mastergrade in Universitätslehrgängen sind jene international gebräuchlichen Mastergrade, die für die Absolventinnen und Absolventen jener Universitätslehrgänge festgelegt werden, deren Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen entsprechender ausländischer Weiterbildungsangebote vergleichbar sind.
 - 24. Curriculum ist die Verordnung, mit der das Qualifikationsprofil, der Inhalt und der Aufbau eines Studiums und die Prüfungsordnung festgelegt werden.
 - 25. Prüfungsordnung ist der Teil des Curriculums, der die Arten der Prüfungen, die Festlegung der Prüfungsmethode und nähere Bestimmungen für das Prüfungsverfahren enthält.
-- 26. Der Umfang der Studien ist im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System - ECTS, 253/2000/EG, Amtsblatt Nr. L 28 vom 3. Februar 2000) in ECTS-Anrechnungspunkten anzugeben. Mit diesen Anrechnungspunkten ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Anrechnungspunkte zugeteilt werden.
+- 26. Der Umfang der Studien mit Ausnahme der Doktoratsstudien ist im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System - ECTS, 253/2000/EG, Amtsblatt Nr. L 28 vom 3. Februar 2000) in ECTS-Anrechnungspunkten anzugeben. Mit diesen Anrechnungspunkten ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Anrechnungspunkte zugeteilt werden.
 - 27. Doppeldiplom-Programme sind ordentliche Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten und einer oder mehreren ausländischen anerkannten postsekundären Bildungseinrichtungen gemeinsam durchgeführt werden, wobei in diesen Vereinbarungen festgelegt sein muss, welche Leistungen die betreffenden Studierenden an den beteiligten Institutionen zu erbringen haben.
 - 28. Nostrifizierung ist die Anerkennung eines ausländischen Studienabschlusses als Abschluss eines inländischen ordentlichen Studiums.
 (3) Studierende sind die nach den Bestimmungen dieses Bundesgesetzes durch das Rektorat zum Studium an der Universität zugelassenen Personen.
@@ -758,40 +760,27 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (2) Die Aufgliederung der vorgesehenen Unterrichtseinheiten auf unterrichtliche Betreuung und Selbststudium, das Lehrangebot und die vorgesehenen Lernmaterialien sind den Studierenden vor Beginn der Fernstudieneinheit in geeigneter Weise bekannt zu machen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40033948","since":"2004-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR40078057","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **2. Abschnitt**
 **Studien**
-**Bakkalaureats-, Magister-, Diplom- und Doktoratsstudien**
-§ 54. (1) Die Universitäten sind berechtigt, Diplom-, Bakkalaureats-, Magister- und Doktoratsstudien einzurichten, wobei folgende Bakkalaureats- und Magisterstudien angeboten werden dürfen:
-- 1. Geistes- und kulturwissenschaftliche Studien:
-Bakkalaureatsgrad: “Bakkalaurea der Philosophie” bzw. “Bakkalaureus der Philosophie”, abgekürzt jeweils “Bakk. phil.”,
-Magistergrad: “Magistra der Philosophie” bzw. “Magister der Philosophie”, abgekürzt jeweils “Mag. phil.”.
-- 2. Ingenieurwissenschaftliche Studien:
-Bakkalaureatsgrad: “Bakkalaurea der technischen Wissenschaften” bzw. “Bakkalaureus der technischen Wissenschaften”, abgekürzt jeweils “Bakk. techn.”,
-Magistergrad: “Diplom-Ingenieurin” bzw. “Diplom-Ingenieur”, abgekürzt jeweils “Dipl.-Ing.” oder “DI”.
-- 3. Künstlerische Studien:
-Bakkalaureatsgrad: “Bakkalaurea der Künste” bzw. “Bakkalaureus der Künste”, abgekürzt jeweils “Bakk. art.”,
-Magistergrad: “Magistra der Künste” bzw. “Magister der Künste”, abgekürzt jeweils “Mag. art.”.
-- 4. Veterinärmedizinische Studien:
-Bakkalaureatsgrad: “Bakkalaurea der Veterinärmedizin” bzw. “Bakkalaureus der Veterinärmedizin”, abgekürzt jeweils “Bakk. med. vet.”,
-Magistergrad: “Magistra der Veterinärmedizin” bzw. “Magister der Veterinärmedizin”, abgekürzt jeweils “Mag. med. vet.”.
-- 5. Naturwissenschaftliche Studien:
-Bakkalaureatsgrad: “Bakkalaurea der Naturwissenschaften” bzw. “Bakkalaureus der Naturwissenschaften”, abgekürzt jeweils “Bakk. rer. nat.”,
-Magistergrad: “Magistra der Naturwissenschaften” bzw. “Magister der Naturwissenschaften”, abgekürzt jeweils “Mag. rer. nat.”.
-- 6. Rechtswissenschaftliche Studien:
-Bakkalaureatsgrad: “Bakkalaurea der Rechtswissenschaften” bzw. “Bakkalaureus der Rechtswissenschaften”, abgekürzt jeweils “Bakk. iur.”,
-Magistergrad: “Magistra der Rechtswissenschaften” bzw. “Magister der Rechtswissenschaften”, abgekürzt jeweils “Mag. iur.”.
-- 7. Sozial- und wirtschaftswissenschaftliche Studien:
-Bakkalaureatsgrad: “Bakkalaurea der Sozial- und Wirtschaftswissenschaften” bzw. “Bakkalaureus der Sozial- und Wirtschaftswissenschaften”, abgekürzt jeweils “Bakk. rer. soc. oec.”,
-Magistergrad: “Magistra der Sozial- und Wirtschaftswissenschaften” bzw. “Magister der Sozial- und Wirtschaftswissenschaften”, abgekürzt jeweils “Mag. rer. soc. oec.”.
-- 8. Theologische Studien:
-Bakkalaureatsgrad: “Bakkalaurea der Theologie” bzw. “Bakkalaureus der Theologie”, abgekürzt jeweils “Bakk. theol.”,
-Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, abgekürzt jeweils “Mag. theol.”.
-(2) Neu einzurichtende Studien dürfen grundsätzlich nur als Bakkalaureats- und Magisterstudien eingerichtet werden. Die am 31. Dezember 2003 in der Anlage 1 zum Universitäts-Studiengesetz
+**Bachelor-, Master-, Diplom- und Doktoratsstudien**
+§ 54. (1) Die Universitäten sind berechtigt, Diplom-, Bachelor-, Master- und Doktoratsstudien einzurichten. Dabei sind die Studien einer der folgenden Gruppen zuzuordnen:
+- 1. Geistes- und kulturwissenschaftliche Studien;
+- 2. Ingenieurwissenschaftliche Studien;
+- 3. Künstlerische Studien;
+- 4. Veterinärmedizinische Studien;
+- 5. Naturwissenschaftliche Studien;
+- 6. Rechtswissenschaftliche Studien;
+- 7. Sozial- und wirtschaftswissenschaftliche Studien;
+- 8. Theologische Studien;
+- 9. Medizinische Studien;
+- 10. Lehramtsstudien.
+(2) Neu einzurichtende Studien dürfen grundsätzlich nur als Bachelor- und Masterstudien eingerichtet werden. Die am 31. Dezember 2003 in der Anlage 1 zum Universitäts-Studiengesetz
 (UniStG), BGBl. I Nr. 48/1997, genannten Studien dürfen als Diplomstudien neu eingerichtet werden. Lehramtsstudien und Humanmedizinische Studien sowie Zahnmedizinische Studien dürfen nur in Form von Diplomstudien angeboten werden. Für die Diplomstudien sind jeweils die in der Anlage 1 zum UniStG genannten akademischen Grade festzulegen.
-(3) Der Arbeitsaufwand für Bakkalaureatsstudien hat 180 ECTS-Anrechnungspunkte und für Magisterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen.
-(4) Der Arbeitsaufwand für Doktoratsstudien hat mindestens 120 ECTS-Anrechnungspunkte zu betragen. Beträgt der Arbeitsaufwand mindestens 240 ECTS-Anrechnungspunkte, so darf das Studium als “Doctor of Philosophy”-Doktoratsstudium bezeichnet und der akademische Grad “Doctor of Philosophy”, abgekürzt “PhD”, verliehen werden.
+(3) Der Arbeitsaufwand für Bachelorstudien hat
+180 ECTS-Anrechnungspunkte und für Masterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen.
+(4) Die Dauer von Doktoratsstudien beträgt mindestens drei Jahre. Das Studium darf als „Doctor of Philosophy“-Doktoratsstudium bezeichnet und der akademische Grad „Doctor of Philosophy“, abgekürzt „PhD“, verliehen werden.
 (5) Curricula sind vor der Beschlussfassung dem Rektorat und dem Universitätsrat, Curricula theologischer Studien auch den zuständigen kirchlichen Stellen zur Stellungnahme zuzuleiten.
 (6) Für die pädagogische und fachdidaktische Ausbildung in Lehramtsstudien sind in den Curricula unbeschadet der schulpraktischen Ausbildung 20 bis 25 vH des gesamten Arbeitspensums für das jeweilige Unterrichtsfach vorzusehen.
 (7) Im Curriculum darf als Voraussetzung für die Anmeldung zu Lehrveranstaltungen, deren Verständnis besondere Vorkenntnisse erfordert, der Nachweis dieser Vorkenntnisse durch die positive Beurteilung bei einer oder mehreren Prüfungen oder in anderer zweckmäßiger Form festgelegt werden. Diese Festlegungen gelten auch für Studierende, die sich zu der betreffenden Lehrveranstaltung im Rahmen der Nutzung des Lehrangebotes oder eines individuellen Studiums anmelden.
@@ -800,17 +789,17 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 (10) Die Universitäten sind auch berechtigt, Doppeldiplom-Programme durchzuführen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40033949","since":"2004-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40078058","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Individuelles Studium**
-§ 55. (1) Fächer aus verschiedenen Diplom-, Bakkalaureats- oder Magisterstudien dürfen zu einem individuellen Diplom-, Bakkalaureats- oder Magisterstudium verbunden werden. Der Antrag auf Zulassung zu einem individuellen Studium ist an jener Universität einzubringen, an welcher der Schwerpunkt des geplanten Studiums liegen soll.
+§ 55. (1) Fächer aus verschiedenen Diplom-, Bachelor- oder Masterstudien dürfen zu einem individuellen Diplom-, Bachelor- oder Masterstudium verbunden werden. Der Antrag auf Zulassung zu einem individuellen Studium ist an jener Universität einzubringen, an welcher der Schwerpunkt des geplanten Studiums liegen soll.
 (2) Der Antrag hat jedenfalls zu enthalten:
 - 1. die Bezeichnung des Studiums;
 - 2. ein Curriculum einschließlich Qualifikationsprofil;
 - 3. den Umfang in ECTS-Anrechnungspunkten;
 - 4. wenn das Studium an mehreren Universitäten durchgeführt werden soll, die Zuordnung der Fächer zu den beteiligten Universitäten.
 (3) Der Antrag ist vom für die Organisation der Studien zuständigen Organ bescheidmäßig zu genehmigen, wenn das beantragte Studium einem facheinschlägigen Studium gleichwertig ist. In der Genehmigung ist der Zeitpunkt der Zulassung zum individuellen Studium festzulegen.
-(4) Absolventinnen und Absolventen individueller Bakkalaureatsstudien ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ jener Universität, an welcher der Schwerpunkt des Studiums gelegen ist, der akademische Grad “Bakkalaurea” bzw. “Bakkalaureus”, abgekürzt jeweils “Bakk.”, Absolventinnen und Absolventen individueller Diplom- oder Magisterstudien ist der akademische Grad “Magistra” bzw. “Magister”, abgekürzt jeweils “Mag.”, zu verleihen. Überwiegen in einem individuellen Diplom- oder Magisterstudium die Fächer aus ingenieurwissenschaftlichen Studien, ist den Absolventinnen und Absolventen der akademische Grad “Diplom-Ingenieurin” bzw. “Diplom-Ingenieur”, abgekürzt jeweils “Dipl.-Ing.” oder “DI”, zu verleihen.
+(4) Absolventinnen und Absolventen individueller Bachelorstudien ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ jener Universität, an welcher der Schwerpunkt des Studiums gelegen ist, der akademische Grad „Bachelor“, abgekürzt „BA“, Absolventinnen und Absolventen individueller Diplomstudien ist der akademische Grad „Magistra“ bzw. „Magister“, abgekürzt jeweils „Mag.“ zu verleihen, Absolventinnen und Absolventen individueller Masterstudien ist der akademische Grad „Master“, abgekürzt „MA“ zu verleihen. Überwiegen in einem individuellen Diplom- oder Masterstudium die Fächer aus ingenieurwissenschaftlichen Studien, ist den Absolventinnen und Absolventen der akademische Grad „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ zu verleihen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40033950","since":"2004-01-01"} -->
@@ -819,10 +808,10 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 § 56. Die Universitäten sind berechtigt, Universitätslehrgänge einzurichten. Die Universitätslehrgänge dürfen auch während der sonst lehrveranstaltungsfreien Zeit sowie zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit anderen Rechtsträgern durchgeführt werden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40033951","since":"2004-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40078059","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Vorbereitungslehrgänge**
-§ 57. Die Universitäten gemäß § 6 Z 16 bis 21 sind berechtigt, Vorbereitungslehrgänge zur Vorbereitung auf ein künstlerisches Bakkalaureats- oder Diplomstudium einzurichten.
+§ 57. Die Universitäten gemäß § 6 Z 16 bis 21 sind berechtigt, Vorbereitungslehrgänge zur Vorbereitung auf ein künstlerisches Bachelor- oder Diplomstudium einzurichten.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40033952","since":"2004-01-01"} -->
@@ -833,7 +822,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 (3) Den Urkunden über die Verleihung der Bezeichnung dürfen fremdsprachige Übersetzungen angeschlossen werden, wobei die Benennung der Universität und des ausstellenden Organs sowie die Bezeichnung selbst nicht zu übersetzen sind.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40033953","since":"2004-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40078060","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **3. Abschnitt**
 **Studierende**
@@ -843,7 +832,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 - 2. nach Maßgabe des Lehrangebotes und nach Maßgabe der Curricula zwischen dem Lehrpersonal auszuwählen;
 - 3. neben einem ordentlichen Studium an der Universität der Zulassung oder anderen Universitäten das Lehrangebot zu nutzen, für welches die Studierenden die in den Curricula festgelegten Anmeldungsvoraussetzungen erfüllen;
 - 4. die facheinschlägigen Lehr- und Forschungseinrichtungen und die Bibliothek an der Universität, an der sie zum Studium zugelassen wurden, nach Maßgabe der Benützungsordnungen zu benützen;
-- 5. als ordentliche Studierende eines Diplom- oder Magisterstudiums das Thema ihrer Diplom- oder Magisterarbeit oder das Thema ihrer künstlerischen Diplom- oder Magisterarbeit nach Maßgabe der universitären Vorschriften vorzuschlagen oder aus einer Anzahl von Vorschlägen auszuwählen;
+- 5. als ordentliche Studierende eines Diplom- oder Masterstudiums das Thema ihrer Diplom- oder Masterarbeit oder das Thema ihrer künstlerischen Diplom- oder Masterarbeit nach Maßgabe der universitären Vorschriften vorzuschlagen oder aus einer Anzahl von Vorschlägen auszuwählen;
 - 6. als ordentliche Studierende eines Doktoratsstudiums das Thema ihrer Dissertation nach Maßgabe der universitären Vorschriften vorzuschlagen oder aus einer Anzahl von Vorschlägen auszuwählen;
 - 7. wissenschaftliche Arbeiten in einer Fremdsprache abzufassen, wenn die Betreuerin oder der Betreuer zustimmt;
 - 8. als ordentliche Studierende nach Maßgabe der universitären Vorschriften Prüfungen abzulegen;
@@ -858,7 +847,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 - 2. die Fortsetzung des Studiums der Universität, an der die Zulassung zu einem Studium besteht, jedes Semester während der allgemeinen Zulassungsfrist oder der Nachfrist zu melden;
 - 3. sich bei vorhersehbarer Studieninaktivität zeitgerecht vom Studium abzumelden;
 - 4. sich zu den Prüfungen fristgerecht an- und abzumelden und
-- 5. anlässlich der Verleihung des akademischen Grades je ein Exemplar ihrer Diplom- oder Magisterarbeit oder künstlerischen Diplom- oder Magisterarbeit oder Dissertation oder eine Dokumentation ihrer künstlerischen Diplom- oder Magisterarbeit an die Universitätsbibliothek und je ein Exemplar der Dissertation an die Österreichische Nationalbibliothek abzuliefern.
+- 5. anlässlich der Verleihung des akademischen Grades je ein Exemplar ihrer Diplom- oder Masterarbeit oder künstlerischen Diplom- oder Masterarbeit oder Dissertation oder eine Dokumentation ihrer künstlerischen Diplom- oder Masterarbeit an die Universitätsbibliothek und je ein Exemplar der Dissertation an die Österreichische Nationalbibliothek abzuliefern.
 (3) Prüfungstermine sind jedenfalls für den Anfang, für die Mitte und für das Ende jeden Semesters anzusetzen.
 (4) Die berufstätigen Studierenden und die Studierenden mit Kinderbetreuungspflichten oder anderen gleichartigen Betreuungspflichten, die somit nicht Vollzeit studieren, sondern nur einen Teil ihrer Zeit dem Studium widmen können, sind berechtigt zu melden, zu welchen Tageszeiten sie einen besonderen Bedarf nach Lehr- und Prüfungsangeboten haben. Die Universitäten haben diesen besonderen Bedarf auf Grund der Meldeergebnisse bei der Gestaltung ihres Lehr- und Prüfungsangebotes nach Möglichkeit zu berücksichtigen. Bereits anlässlich der Zulassung zu einem Studium hat die Antragstellerin oder der Antragsteller das Recht, diesen Bedarf zu melden.
 (5) Als Information über den Titel, die Art, die Zeit und den Ort der Abhaltung der Lehrveranstaltungen jedes Semesters ist ein Verzeichnis der Lehrveranstaltungen mindestens einmal im Studienjahr zu veröffentlichen.
@@ -876,7 +865,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 (6) Universitäten gemäß § 6 Z 1 bis 15 stellen ausländischen Antragstellerinnen und Antragstellern, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zu. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Antragstellerinnen und Antragsteller auf Zulassung zum Studium zur Weiterleitung an die zuständige Universität ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hiebei ist der Antragstellerin oder dem Antragsteller Gelegeheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40033955","since":"2004-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40078061","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Zulassungsfristen**
 § 61. (1) Das Rektorat hat nach Anhörung des Senates für jedes Semester die allgemeine Zulassungsfrist festzulegen. Dies ist der Zeitraum, in dem die in Abs. 3 bezeichneten Personen ihre Anträge auf Zulassung einzubringen und den Studienbeitrag zu entrichten haben. Die allgemeine Zulassungsfrist hat mindestens vier Wochen zu betragen und spätestens vier Wochen nach Beginn des Semesters zu enden.
@@ -884,7 +873,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 (3) Die allgemeine Zulassungsfrist gilt für:
 - 1. österreichische Staatsangehörige;
 - 2. Staatsangehörige einer anderen Vertragspartei des EU-Beitrittsvertrages, BGBl. Nr. 45/1995, oder einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, BGBl. Nr. 909/1993;
-- 3. andere ausländische Staatsangehörige und Staatenlose, die eine auf höchstens zwei Semester befristete Zulassung zum Studium in Österreich entweder auf Grund transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich Doppeldiplom-Programme, oder nach Absolvierung ausländischer Studien in einem der ersten Diplomprüfung des gewählten Diplomstudiums oder einem Bakkalaureatsstudium entsprechenden Umfang anstreben;
+- 3. andere ausländische Staatsangehörige und Staatenlose, die eine auf höchstens zwei Semester befristete Zulassung zum Studium in Österreich entweder auf Grund transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich Doppeldiplom-Programme, oder nach Absolvierung ausländischer Studien in einem der ersten Diplomprüfung des gewählten Diplomstudiums oder einem Bachelorstudium entsprechenden Umfang anstreben;
 - 4. Personengruppen, welche die Bundesministerin oder der Bundesminister auf Grund deren besonderer persönlicher Nahebeziehungen zu Österreich oder deren Tätigkeit im Auftrag der Republik Österreich durch Verordnung festlegt;
 - 5. alle Antragstellerinnen und Antragsteller auf Zulassung zu einem Studium an den Universitäten gemäß § 6 Z 16 bis 21.
 (4) Für alle anderen ausländischen Staatsangehörigen und Staatenlosen gilt die besondere Zulassungsfrist. Sie endet bei Antragstellung für das Wintersemester am 1. September, bei Antragstellung für das Sommersemester am 1. Februar jedes Kalenderjahres. Die Anträge müssen vor dem Ende dieser Frist vollständig in der gewählten Universität einlangen.
@@ -902,7 +891,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 (4) Über die Meldung der Fortsetzung des Studiums hat die Universität den Studierenden Studienbestätigungen auszustellen. Diese müssen jedenfalls Namen, Geburtsdatum, Matrikelnummer und Sozialversicherungsnummer der oder des Studierenden sowie den Studierendenstatus, das Studium und das Semester enthalten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40066266","since":"2005-07-29","amended_by":"BGBl. I Nr. 77/2005"} -->
+<!-- {"label":"§ 63","id":"NOR40078062","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 63. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
@@ -921,7 +910,7 @@ Magistergrad: “Magistra der Theologie” bzw. “Magister der Theologie”, ab
 (5) Bei Nachweis der allgemeinen und der besonderen Universitätsreife sind ohne Berücksichtigung allfälliger Beschlüsse gemäß Abs. 4 befristet zuzulassen:
 - 1. Personen, die an universitären Mobilitätsprogrammen, einschließlich Doppeldiplom-Programmen, teilnehmen, für die Dauer der bewilligten Programmteilnahme;
 - 2. Personen, die ausschließlich Fernstudienangebote auf der Grundlage von Kooperationsverträgen nützen wollen, für höchstens zwei Semester;
-- 3. ausländische Staatsangehörige und Staatenlose gemäß Abs. 3 Z 3, die nach Absolvierung ausländischer Studien in einem der ersten Diplomprüfung des gewählten Diplomstudiums oder einem Bakkalaureatsstudium entsprechenden Umfang eine Zulassung zum Studium in Österreich anstreben, für höchstens zwei Semester.
+- 3. ausländische Staatsangehörige und Staatenlose gemäß Abs. 3 Z 3, die nach Absolvierung ausländischer Studien in einem der ersten Diplomprüfung des gewählten Diplomstudiums oder einem Bachelorstudium entsprechenden Umfang eine Zulassung zum Studium in Österreich anstreben, für höchstens zwei Semester.
 Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (6) Die befristete Zulassung gemäß Abs. 5 Z 1 und 2 setzt voraus, dass ein Kooperationsvertrag zwischen den beteiligten Universitäten besteht, der die Bedingungen für die Zusammenarbeit, den Austausch der Studierenden und die Durchführung näher regelt. Mit der Nominierung durch die Partneruniversität gelten die allgemeine und die besondere Universitätsreife als nachgewiesen.
 (7) Nach dem Erlöschen der Zulassung wegen der negativen Beurteilung bei der letzten zulässigen Wiederholung einer Prüfung ist die neuerliche Zulassung für dieses Studium an der Universität, an der die letzte zulässige Wiederholung der Prüfung nicht bestanden wurde, ausgeschlossen.
@@ -934,7 +923,7 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (11) Kann der Nachweis der deutschen Sprache nicht erbracht werden, so hat das Rektorat die Ablegung einer Ergänzungsprüfung vorzuschreiben, die vor der Zulassung abzulegen ist. In den künstlerischen Studien kann im Curriculum festgelegt werden, dass die Ablegung der Ergänzungsprüfung spätestens vor der Meldung der Fortsetzung des Studiums für das dritte Semester nachzuweisen ist.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40033958","since":"2004-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40078063","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Allgemeine Universitätsreife**
 § 64. (1) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
@@ -946,8 +935,8 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 - 6. Urkunde über den Abschluss eines mindestens dreijährigen Lehrganges universitären Charakters.
 (2) Ist die Gleichwertigkeit ausländischer Zeugnisse im Hinblick auf die Inhalte und die Anforderungen einer österreichischen Reifeprüfung nicht gegeben, so sind vom Rektorat die Ergänzungsprüfungen vorzuschreiben, die für die Herstellung der Gleichwertigkeit mit einer inländischen Reifeprüfung erforderlich und vor der Zulassung abzulegen sind.
 (3) Für die in Österreich ausgestellten Reifezeugnisse ist die Ablegung jener Zusatzprüfungen zur Reifeprüfung vorzuschreiben, die gemäß UBVO 1998 im Verlaufe des Studiums nachzuweisen sind.
-(4) Der Nachweis der allgemeinen Universitätsreife für die Zulassung zu Doktoratsstudien gilt jedenfalls durch den Nachweis des Abschlusses eines fachlich in Frage kommenden Diplomstudiums oder Magisterstudiums, eines fachlich in Frage kommenden Fachhochschul-Diplomstudienganges oder Fachhochschul-Magisterstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung als erbracht. Wenn die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, ist das Rektorat berechtigt, die Feststellung der Gleichwertigkeit mit der Auflage von Prüfungen zu verbinden, die während des jeweiligen Doktoratsstudiums abzulegen sind.
-(5) Die Zulassung zu einem Magisterstudium setzt den Abschluss eines fachlich in Frage kommenden Bakkalaureatsstudiums oder eines fachlich in Frage kommenden Fachhochschul-Bakkalaureatsstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung voraus. Der Nachweis der allgemeinen Universitätsreife gilt durch den Nachweis dieser Zulassungsvoraussetzung jedenfalls als erbracht.
+(4) Der Nachweis der allgemeinen Universitätsreife für die Zulassung zu Doktoratsstudien gilt jedenfalls durch den Nachweis des Abschlusses eines fachlich in Frage kommenden Diplomstudiums oder Masterstudiums, eines fachlich in Frage kommenden Fachhochschul-Diplomstudienganges oder Fachhochschul-Magisterstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung als erbracht. Wenn die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, ist das Rektorat berechtigt, die Feststellung der Gleichwertigkeit mit der Auflage von Prüfungen zu verbinden, die während des jeweiligen Doktoratsstudiums abzulegen sind.
+(5) Die Zulassung zu einem Masterstudium setzt den Abschluss eines fachlich in Frage kommenden Bachelorstudiums oder eines fachlich in Frage kommenden Fachhochschul-Bakkalaureatsstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung voraus. Der Nachweis der allgemeinen Universitätsreife gilt durch den Nachweis dieser Zulassungsvoraussetzung jedenfalls als erbracht.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40033959","since":"2004-01-01"} -->
@@ -960,20 +949,20 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (5) Auf Grund der für den Nachweis der allgemeinen Universitätsreife vorgelegten Urkunde ist das Vorliegen der besonderen Universitätsreife im Hinblick auf das gewählte Studium zu prüfen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40033960","since":"2004-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR40078064","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Studieneingangsphase**
-§ 66. (1) In den Diplom- und Bakkalaureatsstudien ist im Curriculum eine Studieneingangsphase für die Studienanfängerinnen und Studienanfänger zu gestalten, in die Lehrveranstaltungen aus den einführenden und das Studium besonders kennzeichnenden Fächern einzubeziehen sind.
+§ 66. (1) In den Diplom- und Bachelorstudien ist im Curriculum eine Studieneingangsphase für die Studienanfängerinnen und Studienanfänger zu gestalten, in die Lehrveranstaltungen aus den einführenden und das Studium besonders kennzeichnenden Fächern einzubeziehen sind.
 (2) Zur studienvorbereitenden Beratung ist für die Abhaltung von Orientierungsveranstaltungen zu sorgen.
-(3) Anlässlich der Zulassung zum Diplom- oder Bakkalaureatsstudium sind die Studierenden in geeigneter Form über die wesentlichen Bestimmungen des Universitätsrechts und des Studienförderungsrechts, die studentische Mitbestimmung in den Organen der Universität, die Rechtsgrundlagen der Frauenförderung und den gesetzlichen Diskriminierungsschutz, das Curriculum, das Qualifikationsprofil der Absolventinnen und der Absolventen, die Studieneingangsphase, das empfohlene Lehrangebot in den ersten beiden Semestern sowie insbesondere über die Zahl der Studierenden im Studium, die durchschnittliche Studiendauer, die Studienerfolgsstatistik und die Beschäftigungsstatistik zu informieren.
+(3) Anlässlich der Zulassung zum Diplom- oder Bachelorstudium sind die Studierenden in geeigneter Form über die wesentlichen Bestimmungen des Universitätsrechts und des Studienförderungsrechts, die studentische Mitbestimmung in den Organen der Universität, die Rechtsgrundlagen der Frauenförderung und den gesetzlichen Diskriminierungsschutz, das Curriculum, das Qualifikationsprofil der Absolventinnen und der Absolventen, die Studieneingangsphase, das empfohlene Lehrangebot in den ersten beiden Semestern sowie insbesondere über die Zahl der Studierenden im Studium, die durchschnittliche Studiendauer, die Studienerfolgsstatistik und die Beschäftigungsstatistik zu informieren.
 (4) Zur studienbegleitenden Beratung sind Anfängerinnen- und Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des ersten Studienjahres unterstützen sollen und von den Studierenden besucht werden können. Es ist zulässig, diese Anfängerinnen- und Anfängertutorien auch im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerschaft zu veranstalten.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40033961","since":"2004-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR40078066","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Beurlaubung**
 § 67. (1) Die Universitäten haben festzulegen, dass Studierende auf Antrag für höchstens zwei Semester je Anlassfall, insbesondere wegen Ableistung eines Präsenz- oder Zivildienstes, wegen Schwangerschaft oder wegen Betreuung eigener Kinder, bescheidmäßig zu beurlauben sind. Näheres ist in der Satzung festzulegen.
-(2) Während der Beurlaubung bleibt die Zulassung zum Studium aufrecht. Die Teilnahme an Lehrveranstaltungen, die Ablegung von Prüfungen sowie die Einreichung und Beurteilung wissenschaftlicher Arbeiten sowie künstlerischer Magister- und Diplomarbeiten ist unzulässig.
+(2) Während der Beurlaubung bleibt die Zulassung zum Studium aufrecht. Die Teilnahme an Lehrveranstaltungen, die Ablegung von Prüfungen sowie die Einreichung und Beurteilung wissenschaftlicher Arbeiten sowie künstlerischer Master- und Diplomarbeiten ist unzulässig.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40033962","since":"2004-01-01"} -->
@@ -1016,35 +1005,35 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (2) Das Erlöschen der Zulassung ist zu beurkunden. Das Rektorat hat auf Antrag einen Feststellungsbescheid zu erlassen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40033966","since":"2004-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40078067","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **4. Abschnitt**
 **Prüfungen**
 **Feststellung des Studienerfolgs**
-§ 72. Der Studienerfolg ist durch die Prüfungen und die Beurteilung wissenschaftlicher Arbeiten (Diplomarbeiten, Magisterarbeiten und Dissertationen) und künstlerischer Diplom- und Magisterarbeiten festzustellen.
+§ 72. Der Studienerfolg ist durch die Prüfungen und die Beurteilung wissenschaftlicher Arbeiten (Diplomarbeiten, Masterarbeiten und Dissertationen) und künstlerischer Diplom- und Masterarbeiten festzustellen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40033967","since":"2004-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR40078069","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Beurteilung des Studienerfolgs**
-§ 73. (1) Der positive Erfolg von Prüfungen und wissenschaftlichen Arbeiten und künstlerischen Diplom- und Magisterarbeiten ist mit “sehr gut” (1), “gut” (2), “befriedigend” (3) oder “genügend” (4), der negative Erfolg ist mit “nicht genügend” (5) zu beurteilen. Zwischenbeurteilungen sind unzulässig. Wenn diese Form der Beurteilung unmöglich oder unzweckmäßig ist, hat die positive Beurteilung “mit Erfolg teilgenommen”, die negative Beurteilung “ohne Erfolg teilgenommen” zu lauten.
+§ 73. (1) Der positive Erfolg von Prüfungen und wissenschaftlichen Arbeiten und künstlerischen Diplom- und Masterarbeiten ist mit „sehr gut“ (1), „gut“ (2), „befriedigend“ (3) oder „genügend“ (4), der negative Erfolg ist mit „nicht genügend“ (5) zu beurteilen. Zwischenbeurteilungen sind unzulässig. Wenn diese Form der Beurteilung unmöglich oder unzweckmäßig ist, hat die positive Beurteilung „mit Erfolg teilgenommen“, die negative Beurteilung „ohne Erfolg teilgenommen“ zu lauten.
 (2) Prüfungen, die aus mehreren Fächern oder Teilen bestehen, sind nur dann positiv zu beurteilen, wenn jedes Fach oder jeder Teil positiv beurteilt wurde.
-(3) Bei studienabschließenden Prüfungen, die mehr als ein Fach umfassen, ist zusätzlich zu den Beurteilungen für die einzelnen Fächer eine Gesamtbeurteilung zu vergeben. Diese hat “bestanden” zu lauten, wenn jedes Fach positiv beurteilt wurde, anderenfalls hat sie “nicht bestanden” zu lauten. Die Gesamtbeurteilung hat “mit Auszeichnung bestanden” zu lauten, wenn in keinem Fach eine schlechtere Beurteilung als “gut” und in mindestens der Hälfte der Fächer die Beurteilung “sehr gut” erteilt wurde. In den künstlerischen Studien hat bei studienabschließenden Prüfungen, die nur ein zentrales künstlerisches Fach umfassen, an die Stelle der Beurteilung “sehr gut” die Beurteilung “mit Auszeichnung bestanden” zu treten.
+(3) Bei studienabschließenden Prüfungen, die mehr als ein Fach umfassen, ist zusätzlich zu den Beurteilungen für die einzelnen Fächer eine Gesamtbeurteilung zu vergeben. Diese hat „bestanden“ zu lauten, wenn jedes Fach positiv beurteilt wurde, anderenfalls hat sie „nicht bestanden“ zu lauten. Die Gesamtbeurteilung hat „mit Auszeichnung bestanden“ zu lauten, wenn in keinem Fach eine schlechtere Beurteilung als „gut“ und in mindestens der Hälfte der Fächer die Beurteilung „sehr gut“ erteilt wurde. In den künstlerischen Studien hat bei studienabschließenden Prüfungen, die nur ein zentrales künstlerisches Fach umfassen, an die Stelle der Beurteilung „sehr gut“ die Beurteilung „mit Auszeichnung bestanden“ zu treten.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40033968","since":"2004-01-01"} -->
+<!-- {"label":"§ 74","id":"NOR40078070","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Nichtigerklärung von Beurteilungen**
 § 74. (1) Das für die studienrechtlichen Angelegenheiten zuständige Organ hat die Beurteilung einer Prüfung mit Bescheid für nichtig zu erklären, wenn die Anmeldung zu dieser Prüfung erschlichen wurde.
-(2) Überdies ist die Beurteilung einer Prüfung, einer wissenschaftlichen Arbeit oder einer künstlerischen Magister- oder Diplomarbeit mit Bescheid für nichtig zu erklären, wenn diese Beurteilung, insbesondere durch die Verwendung unerlaubter Hilfsmittel, erschlichen wurde.
+(2) Überdies ist die Beurteilung einer Prüfung, einer wissenschaftlichen Arbeit oder einer künstlerischen Master- oder Diplomarbeit mit Bescheid für nichtig zu erklären, wenn diese Beurteilung, insbesondere durch die Verwendung unerlaubter Hilfsmittel, erschlichen wurde.
 (3) Die Prüfung, deren Beurteilung für nichtig erklärt wurde, ist auf die Gesamtzahl der Wiederholungen anzurechnen.
-(4) Prüfungen, die außerhalb des Wirkungsbereiches einer Fortsetzungsmeldung abgelegt wurden, und Beurteilungen wissenschaftlicher Arbeiten sowie künstlerischer Magister- und Diplomarbeiten, die außerhalb des Wirkungsbereiches einer Fortsetzungsmeldung erfolgten, sind absolut nichtig. Eine Anrechnung auf die Gesamtzahl der Wiederholungen erfolgt nicht.
+(4) Prüfungen, die außerhalb des Wirkungsbereiches einer Fortsetzungsmeldung abgelegt wurden, und Beurteilungen wissenschaftlicher Arbeiten sowie künstlerischer Master- und Diplomarbeiten, die außerhalb des Wirkungsbereiches einer Fortsetzungsmeldung erfolgten, sind absolut nichtig. Eine Anrechnung auf die Gesamtzahl der Wiederholungen erfolgt nicht.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40033969","since":"2004-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40078071","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Zeugnisse**
-§ 75. (1) Die Beurteilung der Prüfungen, wissenschaftlichen Arbeiten und künstlerischen Magister- oder Diplomarbeiten ist jeweils durch ein Zeugnis zu beurkunden. Sammelzeugnisse sind zulässig.
+§ 75. (1) Die Beurteilung der Prüfungen, wissenschaftlichen Arbeiten und künstlerischen Master- oder Diplomarbeiten ist jeweils durch ein Zeugnis zu beurkunden. Sammelzeugnisse sind zulässig.
 (2) Die Zeugnisse sind vom Senat festzulegen und haben jedenfalls folgende Angaben zu enthalten:
 - 1. die ausstellende Universität und die Bezeichnung des Zeugnisses;
 - 2. die Matrikelnummer;
@@ -1054,8 +1043,8 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 - 6. die Bezeichnung der Prüfung oder das Fach und die erfolgte Beurteilung sowie die ECTS-Anrechnungspunkte;
 - 7. den Namen der Prüferin oder des Prüfers, das Prüfungsdatum und die Beurteilung;
 - 8. den Namen der Ausstellerin oder des Ausstellers.
-Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstlerischer Magister- und Diplomarbeiten ist das Thema anzugeben.
-(3) Zeugnisse über Prüfungen vor Einzelprüferinnen oder Einzelprüfern hat die Prüferin oder der Prüfer, Zeugnisse über die Beurteilung wissenschaftlicher Arbeiten sowie künstlerischer Magister- und Diplomarbeiten hat die Beurteilerin oder der Beurteiler, Zeugnisse über kommissionelle Prüfungen hat die oder der Vorsitzende des Prüfungssenates, Zeugnisse über Studienabschlüsse hat das für die studienrechtlichen Angelegenheiten zuständige Organ auszustellen.
+Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstlerischer Master- und Diplomarbeiten ist das Thema anzugeben.
+(3) Zeugnisse über Prüfungen vor Einzelprüferinnen oder Einzelprüfern hat die Prüferin oder der Prüfer, Zeugnisse über die Beurteilung wissenschaftlicher Arbeiten sowie künstlerischer Master- und Diplomarbeiten hat die Beurteilerin oder der Beurteiler, Zeugnisse über kommissionelle Prüfungen hat die oder der Vorsitzende des Prüfungssenates, Zeugnisse über Studienabschlüsse hat das für die studienrechtlichen Angelegenheiten zuständige Organ auszustellen.
 (4) Die Zeugnisse sind unverzüglich, längstens jedoch innerhalb von vier Wochen nach Erbringung der zu beurteilenden Leistung auszustellen. Zur Unterstützung der internationalen Mobilität der Studierenden ist der Anschluss einer fremdsprachigen Übersetzung zulässig, wobei die Benennung der Universität und des ausstellenden Organs nicht zu übersetzen sind.
 (5) Die Ausstellung von Zeugnissen mittels automationsunterstützter Datenverarbeitung ist zulässig. Wenn keine eigenhändige Fertigung erfolgt, ist eine Beglaubigung nur bei studienabschließenden Zeugnissen erforderlich.
 (6) Die Universität hat einer oder einem ausländischen Studierenden ab dem zweiten Studienjahr auf Antrag der oder des Studierenden einen Studienerfolgsnachweis auszustellen, sofern sie oder er im vorausgegangenen Studienjahr positiv beurteilte Prüfungen im Umfang von mindestens 16 ECTS-Anrechnungspunkten (8 Semesterstunden) abgelegt hat.
@@ -1103,23 +1092,22 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (5) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung verlangt. Die oder der Studierende ist berechtigt, von diesen Unterlagen Fotokopien anzufertigen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40033974","since":"2004-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40078072","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **5. Abschnitt**
-**Bakkalaureatsarbeiten, Diplom- und Magisterarbeiten sowie**
-**Dissertationen**
-**Bakkalaureatsarbeiten**
-§ 80. (1) Im Bakkalaureatsstudium sind im Rahmen von Lehrveranstaltungen Bakkalaureatsarbeiten abzufassen. Nähere Bestimmungen über Bakkalaureatsarbeiten sind im jeweiligen Curriculum festzulegen.
+**Bachelorarbeiten, Diplom- und Masterarbeiten sowie Dissertationen**
+**Bachelorarbeiten**
+§ 80. (1) Im Bachelorstudium sind im Rahmen von Lehrveranstaltungen Bachelorarbeiten abzufassen. Nähere Bestimmungen über Bachelorarbeiten sind im jeweiligen Curriculum festzulegen.
 (2) Bei der Bearbeitung des Themas und der Betreuung der Studierenden sind die Bestimmungen des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, zu beachten.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40033975","since":"2004-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40078125","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
-**Diplom- und Magisterarbeiten**
-§ 81. (1) Im Diplom- oder Magisterstudium ist eine Diplom- oder Magisterarbeit abzufassen. In besonders berufsorientierten Studien ist es zulässig, im Curriculum anstelle der Diplom- oder Magisterarbeit einen anderen gleichwertigen Nachweis vorzusehen. Die Abfassung als Klausurarbeit ist unzulässig. Nähere Bestimmungen über Betreuung und Beurteilung von Diplom- oder Magisterarbeiten sind in der Satzung, nähere Bestimmungen über das Thema der Diplom- oder Magisterarbeit sind im jeweiligen Curriculum festzulegen.
-(2) Die Aufgabenstellung der Diplom- oder Magisterarbeit ist so zu wählen, dass für eine Studierende oder einen Studierenden die Bearbeitung innerhalb von sechs Monaten möglich und zumutbar ist.
+**Diplom- und Masterarbeiten**
+§ 81. (1) Im Diplom- oder Masterstudium ist eine Diplom- oder Masterarbeit abzufassen. In besonders berufsorientierten Studien ist es zulässig, im Curriculum anstelle der Diplom- oder Masterarbeit einen anderen gleichwertigen Nachweis vorzusehen. Die Abfassung als Klausurarbeit ist unzulässig. Nähere Bestimmungen über Betreuung und Beurteilung von Diplom- oder Masterarbeiten sind in der Satzung, nähere Bestimmungen über das Thema der Diplom- oder Masterarbeit sind im jeweiligen Curriculum festzulegen.
+(2) Die Aufgabenstellung der Diplom- oder Masterarbeit ist so zu wählen, dass für eine Studierende oder einen Studierenden die Bearbeitung innerhalb von sechs Monaten möglich und zumutbar ist.
 (3) Die gemeinsame Bearbeitung eines Themas durch mehrere Studierende ist zulässig, wenn die Leistungen der einzelnen Studierenden gesondert beurteilbar bleiben. Erfordert die Bearbeitung eines Themas die Verwendung der Geld- oder Sachmittel von Einrichtungen der Universität, so ist die Vergabe nur zulässig, wenn die Leiterin oder der Leiter dieser Einrichtung über die beabsichtigte Vergabe informiert wurde und diese nicht binnen eines Monats wegen einer wesentlichen Beeinträchtigung des Lehr- und Forschungsbetriebes untersagt hat.
-(4) § 80 Abs. 2 gilt auch für Diplom- und Magisterarbeiten.
+(4) § 80 Abs. 2 gilt auch für Diplom- und Masterarbeiten.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40033976","since":"2004-01-01"} -->
@@ -1129,12 +1117,12 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (2) § 80 Abs. 2 und § 81 Abs. 3 gelten auch für Dissertationen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40033977","since":"2004-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR40078130","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
-**Künstlerische Diplom- und Magisterarbeiten**
-§ 83. (1) In künstlerischen Studien ist eine künstlerische Diplom- oder Magisterarbeit zu schaffen. Die Studierenden sind berechtigt, anstelle der künstlerischen Diplom- oder Magisterarbeit eine Diplom- oder Magisterarbeit aus einem im Curriculum festgelegten wissenschaftlichen Prüfungsfach zu verfassen.
-(2) Die künstlerische Diplom- oder Magisterarbeit hat neben einem künstlerischen Teil, der den Schwerpunkt bildet, auch einen schriftlichen Teil zu umfassen. Dieser hat den künstlerischen Teil zu erläutern. Nähere Bestimmungen über Betreuung und Beurteilung von künstlerischen Diplom- und Magisterarbeiten sind in der Satzung, nähere Bestimmungen über das Thema der künstlerischen Diplom- und Magisterarbeit sind im jeweiligen Curriculum festzulegen.
-(3) § 80 Abs. 2 und § 81 Abs. 3 gelten auch für künstlerische Diplom- und Magisterarbeiten.
+**Künstlerische Diplom- und Masterarbeiten**
+§ 83. (1) In künstlerischen Studien ist eine künstlerische Diplom- oder Masterarbeit zu schaffen. Die Studierenden sind berechtigt, anstelle der künstlerischen Diplom- oder Masterarbeit eine Diplom- oder Masterarbeit aus einem im Curriculum festgelegten wissenschaftlichen Prüfungsfach zu verfassen.
+(2) Die künstlerische Diplom- oder Masterarbeit hat neben einem künstlerischen Teil, der den Schwerpunkt bildet, auch einen schriftlichen Teil zu umfassen. Dieser hat den künstlerischen Teil zu erläutern. Nähere Bestimmungen über Betreuung und Beurteilung von künstlerischen Diplom- und Masterarbeiten sind in der Satzung, nähere Bestimmungen über das Thema der künstlerischen Diplom- und Masterarbeit sind im jeweiligen Curriculum festzulegen.
+(3) § 80 Abs. 2 und § 81 Abs. 3 gelten auch für künstlerische Diplom- und Masterarbeiten.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40033978","since":"2004-01-01"} -->
@@ -1144,25 +1132,26 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (2) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung beantragt. Die oder der Studierende ist berechtigt, von diesen Unterlagen Fotokopien anzufertigen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40033979","since":"2004-01-01"} -->
+<!-- {"label":"§ 85","id":"NOR40078131","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
-Anerkennung von Diplom- und Magisterarbeiten, künstlerischen Diplom- und Magisterarbeiten sowie Dissertationen
-§ 85. Diplom- oder Magisterarbeiten, künstlerische Diplom- oder Magisterarbeiten oder Dissertationen, die an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung positiv beurteilt wurden, sind vom für die studienrechtlichen Angelegenheiten zuständigen Organ auf Antrag anzuerkennen, wenn sie den Anforderungen einer Diplom- oder Magisterarbeit, künstlerischen Diplom- oder Magisterarbeit oder einer Dissertation entsprechen.
+**Anerkennung von Diplom- und Masterarbeiten sowie künstlerischen**
+**Diplom- und Masterarbeiten**
+§ 85. Diplom- oder Masterarbeiten oder künstlerische Diplom- oder Masterarbeiten, die an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung positiv beurteilt wurden, sind von dem für die studienrechtlichen Angelegenheiten zuständigen Organ auf Antrag anzuerkennen, wenn sie den Anforderungen einer Diplom- oder Masterarbeit oder künstlerischen Diplom- oder Masterarbeit entsprechen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40033980","since":"2004-01-01"} -->
+<!-- {"label":"§ 86","id":"NOR40078132","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Veröffentlichungspflicht**
-§ 86. (1) Die Absolventin oder der Absolvent hat die positiv beurteilte Diplom- oder Magisterarbeit, Dissertation oder künstlerische Diplom- oder Magisterarbeit oder die Dokumentation der künstlerischen Diplom- oder Magisterarbeit durch Übergabe an die Bibliothek der Universität, an welcher der akademische Grad verliehen wird, zu veröffentlichen. Die Absolventin oder der Absolvent hat vor der Verleihung des akademischen Grades jeweils ein vollständiges Exemplar der positiv beurteilten Diplom- oder Magisterarbeit, Dissertation oder künstlerischen Diplom- oder Magisterarbeit oder die Dokumentation der künstlerischen Diplom- oder Magisterarbeit abzuliefern. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind. Die positiv beurteilte Dissertation ist überdies durch Übergabe an die Österreichische Nationalbibliothek zu veröffentlichen.
+§ 86. (1) Die Absolventin oder der Absolvent hat die positiv beurteilte Diplom- oder Masterarbeit, Dissertation oder künstlerische Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit durch Übergabe an die Bibliothek der Universität, an welcher der akademische Grad verliehen wird, zu veröffentlichen. Die Absolventin oder der Absolvent hat vor der Verleihung des akademischen Grades jeweils ein vollständiges Exemplar der positiv beurteilten Diplom- oder Masterarbeit, Dissertation oder künstlerischen Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit abzuliefern. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind. Die positiv beurteilte Dissertation ist überdies durch Übergabe an die Österreichische Nationalbibliothek zu veröffentlichen.
 (2) Anlässlich der Ablieferung einer wissenschaftlichen oder künstlerischen Arbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach der Ablieferung zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40033981","since":"2004-01-01"} -->
+<!-- {"label":"§ 87","id":"NOR40078133","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **6. Abschnitt**
 **Akademische Grade**
 **Verleihung akademischer Grade**
-§ 87. (1) Das für die studienrechtlichen Angelegenheiten zuständige Organ hat den Absolventinnen und Absolventen der ordentlichen Studien nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen und in den Diplom-, Magister- und Doktoratsstudien nach der Ablieferung der positiv beurteilten wissenschaftlichen Arbeit oder künstlerischen Diplom- oder Magisterarbeit oder der Dokumentation der künstlerischen Diplom- oder Magisterarbeit den festgelegten akademischen Grad durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach der Erfüllung aller Voraussetzungen von Amts wegen zu verleihen.
+§ 87. (1) Das für die studienrechtlichen Angelegenheiten zuständige Organ hat den Absolventinnen und Absolventen der ordentlichen Studien nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen und in den Diplom-, Master- und Doktoratsstudien nach der Ablieferung der positiv beurteilten wissenschaftlichen Arbeit oder künstlerischen Diplom- oder Masterarbeit oder der Dokumentation der künstlerischen Diplom- oder Masterarbeit den festgelegten akademischen Grad durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach der Erfüllung aller Voraussetzungen von Amts wegen zu verleihen.
 (2) Das für die studienrechtlichen Angelegenheiten zuständige Organ hat den Absolventinnen und Absolventen der Universitätslehrgänge nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen den festgelegten akademischen Grad durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach der Erfüllung aller Voraussetzungen von Amts wegen zu verleihen.
 (3) Zur Unterstützung der internationalen Mobilität der Studierenden ist dem Verleihungsbescheid eine englischsprachige Übersetzung anzuschließen, wobei die Benennung der Universität und des ausstellenden Organs sowie der akademische Grad nicht zu übersetzen sind. Der Verleihungsbescheid hat jedenfalls folgende Angaben zu enthalten:
 - 1. den Familiennamen und die Vornamen, allenfalls den Geburtsnamen;
@@ -1643,7 +1632,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 § 123. Berufungskommissionen, Habilitationskommissionen und besondere Habilitationskommissionen, die vor dem vollen Wirksamwerden dieses Bundesgesetzes an der betreffenden Universität oder Universität der Künste konstituiert wurden und ihre Tätigkeit bereits aufgenommen haben, haben das Verfahren in ihrer bisherigen Zusammensetzung und nach den bisherigen Bestimmungen durchzuführen.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40034018","since":"2002-10-01"} -->
+<!-- {"label":"§ 124","id":"NOR40078134","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **3. Abschnitt**
 **Studienrecht**
@@ -1657,6 +1646,14 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (7) Auf jene Nostrifizierungsverfahren, die an den Universitäten gemäß § 6 Z 16 bis 21 vor dem 1. August 1998 anhängig gemacht wurden, ist statt § 90 dieses Bundesgesetzes § 49 KHStG anzuwenden. Auf jene Nostrifizierungsverfahren, die an den Universitäten gemäß § 6 Z 1 bis 15 vor dem 1. August 1997 anhängig gemacht wurden, ist statt § 90 dieses Bundesgesetzes § 40 AHStG anzuwenden. Auf jene Nostrifizierungsverfahren, die an den Universitäten bis zum 31. Dezember 2003 anhängig gemacht werden, sind statt § 90 dieses Bundesgesetzes die §§ 70 bis 73 UniStG anzuwenden.
 (8) Auf ordentliche Studierende, die an den Universitäten vor dem 1. Jänner 2004 zu einem individuellen Diplomstudium zugelassen wurden, ist § 17 UniStG weiterhin anzuwenden.
 (9) § 64 Abs. 1 Z 6 und § 78 Abs. 1 sind nur für jene Lehrgänge universitären Charakters anzuwenden, denen die Berechtigung zur Bezeichnung nach dem 1. September 2001 verliehen wurde.
+(10) Bisherige Bakkalaureatsstudien und Magisterstudien gelten als Bachelorstudien und Masterstudien gemäß § 51 Abs. 2 Z 4 und 5, bisherige Bakkalaureatsarbeiten und Magisterarbeiten gelten als Bachelorarbeiten und Masterarbeiten gemäß § 51 Abs. 2 Z 7 bis 8.
+(11) Bis zur Änderung der akademischen Grade aufgrund des § 51 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2006 in den betreffenden Curricula sind die bisherigen akademischen Grade weiter zu verleihen.
+(12) Absolventinnen und Absolventen, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 74/2006 das Studium begonnen haben, sind jene akademischen Grade zu verleihen, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 74/2006 für dieses Studium vorgesehen sind. Über Antrag sind anstelle dieser akademischen Grade die akademischen Grade „Bachelor ...“, oder „Master ...“, jeweils mit dem im Curriculum festgelegten Zusatz zu verleihen, wenn diese akademischen Grade in den Curricula festgelegt sind.
+(13) Absolventinnen und Absolventen, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 74/2006 aufgrund eines abgeschlossenen Bakkalaureats- oder Magisterstudiums das Recht zur Führung eines akademischen Grades „Bakkalaurea/Bakkalaureus
+...“, oder „Magistra/Magister ...“, jeweils mit einem Zusatz, sowie „Diplom-Ingenieurin/Diplom-Ingenieur“, erworben haben, sind berechtigt, anstelle dieser akademischen Grade die akademischen Grade „Bachelor …“ oder „Master …“, jeweils mit dem im Curriculum festgelegten Zusatz zu führen, wenn diese akademischen Grade in den Curricula festgelegt sind. Auf Antrag hat die Universität, die den akademischen Grad verliehen hat, darüber eine Bestätigung auszustellen.
+(14) Auf Anträge auf Anerkennung von Dissertationen gemäß § 85, die vor dem In-Kraft-Treten des § 85 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2006 anhängig gemacht wurden, ist § 85 in der bis dahin geltenden Fassung anzuwenden.
+(15) Ordentliche Studierende, die Doktoratsstudien betreiben, welche mit einem Arbeitsaufwand von mindestens
+120 ECTS-Anrechnungspunkten vor dem In-Kraft-Treten des § 54 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2006 eingerichtet wurden, sind berechtigt, diese Studien bis längstens 30. September 2017 nach diesen Vorschriften abzuschließen. Ab dem Studienjahr 2009/10 darf eine Zulassung zu einem Doktoratsstudium, dessen Mindeststudiendauer weniger als drei Jahre beträgt, nicht mehr erfolgen.
 
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40066268","since":"2005-07-29"} -->
@@ -1665,7 +1662,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 § 124a. Die Universitätsberechtigungsverordnung – UBVO 1998, BGBl. II Nr. 44, ist sinngemäß auch für Reifezeugnisse anzuwenden, die nicht in Österreich ausgestellt wurden.
 
 ## § 124b
-<!-- {"label":"§ 124b","id":"NOR40066269","since":"2005-07-29","amended_by":"BGBl. I Nr. 77/2005"} -->
+<!-- {"label":"§ 124b","id":"NOR40078135","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **Ergänzende Bestimmungen für die Zulassung zu den vom deutschen**
 **Numerus Clausus betroffenen Studien**
@@ -1673,7 +1670,8 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (2) Bei der Festsetzung der Zahl der Studierenden ist sicher zu stellen, dass in den jeweiligen Studien mindestens gleich vielen Studierenden wie bisher das Studium möglich ist.
 (3) Sofern in den Auswahlverfahren Prüfungen vorgesehen sind, gelten für die Wiederholungen die Bestimmungen dieses Bundesgesetzes. Die Wiederholung positiv beurteilter Prüfungen ist zulässig. Prüfungstermine sind grundsätzlich einmal im Semester anzubieten. § 54 Abs. 8 ist nicht anzuwenden.
 (4) § 124b gilt für alle Studierenden unabhängig von der Staatsangehörigkeit, die ab dem 7. Juli 2005 zum Studium zugelassen werden. Studierende, die vor dem 7. Juli 2005 zu dem betreffenden Studium zugelassen wurden, bleiben von § 124b unberührt, sofern ein Aufnahmeverfahren vor der Zulassung zum Studium vorgesehen ist.
-(5) Die Bundesministerin oder der Bundesminister hat die Auswirkungen des § 124b in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Jänner 2007 über das Ergebnis der Evaluierung einen Bericht vorzulegen. Die Auswirkungen des § 124b im Falle der Aufnahmeverfahren vor der Zulassung sind überdies gesondert zu dokumentieren.
+(5) Um einer schwerwiegenden Störung der Homogenität des Bildungssystems zu begegnen, ist die Bundesministerin oder der Bundesminister berechtigt, durch Verordnung jene Studien gemäß Abs. 1 festzulegen, bei denen ein erhöhter Zustrom von Inhaberinnen und Inhabern nicht in Österreich ausgestellter Reifezeugnisse gegeben ist. Eine schwerwiegende Homogenitätsstörung liegt vor, wenn der erhöhte Zustrom das Recht auf Bildung und den Zugang zur Hochschulbildung der Inhaberinnen und Inhaber in Österreich ausgestellter Reifezeugnisse stark beschränkt. In den Studien Human- und Zahnmedizin ist dies insbesondere der Fall, wenn die öffentliche Gesundheit einschließlich der Wahrung einer ausgewogenen, allen zugänglichen und auf hohem Niveau stehenden ärztlichen Versorgung der Bevölkerung beeinträchtigt ist. Unbeschadet der Aufnahmeverfahren gemäß Abs. 1 sind zum Schutz der Homogenität des Bildungssystems in den in der Verordnung genannten Studien 95 vH der jeweiligen Gesamtstudienplätze für Studienanfängerinnen und Studienanfänger den EU-Bürgerinnen und EU-Bürgern und ihnen im Hinblick auf den Studienzugang gleichgestellte Personen vorbehalten. 75 vH der jeweiligen Gesamtstudienplätze für Studienanfängerinnen und Studienanfänger stehen den Inhaberinnen und Inhabern in Österreich ausgestellter Reifezeugnisse zur Verfügung.
+(6) Die Bundesministerin oder der Bundesminister hat die Auswirkungen des § 124b in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Jänner 2007 über das Ergebnis der Evaluierung einen Bericht vorzulegen. Die Auswirkungen des § 124b im Falle der Aufnahmeverfahren vor der Zulassung sowie im Falle des Abs. 5 sind überdies gesondert zu dokumentieren.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40034019","since":"2002-10-01"} -->
@@ -1863,7 +1861,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40066270","since":"2005-07-29","amended_by":"BGBl. I Nr. 77/2005"} -->
+<!-- {"label":"§ 143","id":"NOR40078136","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -1876,7 +1874,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (8) § 112 tritt mit 1. Oktober 2013 außer Kraft.
 (9) Die Bestimmungen des Universitäts-Studiengesetzes (UniStG) mit Ausnahme der Verfassungsbestimmungen treten mit Ablauf des 31. Dezember 2003 außer Kraft.
 (10) Das Inhaltsverzeichnis, § 13 Abs. 1 bis 3 und Abs. 8 bis 10, § 13a, § 31 Abs. 4, § 32 Abs. 1 erster Satz und Abs. 2, § 94 Abs. 1 und 3, § 122 Abs. 2 Z 5, 9, 10 und 11, § 135 Abs. 3 sowie § 141 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2004 treten mit 1. Oktober 2004 in Kraft.
-(11) § 124b in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2005 tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
+(11) § 124b tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
