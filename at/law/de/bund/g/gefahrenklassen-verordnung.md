@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Die unter den Geltungsbereich des Bundesbediensteten-Schutzgesetzes fallenden Dienststellen (Dienststellenteile) werden je nach den in diesen auftretenden Gefährdungen für die Gesundheit der Bediensteten (Gefährdungspotenzial) nach Maßgabe folgender Bestimmungen den Gefahrenklassen I bis III zugeordnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40032260","since":"2002-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40079167","since":"2006-06-13","amended_by":"BGBl. II Nr. 221/2006"} -->
 
 § 2. Folgende Dienststellen und Dienststellenteile mit einem hohen Gefährdungspotenzial werden der Gefahrenklasse I zugeordnet:
 - 1. Im Bundesministerium für Bildung, Wissenschaft und Kultur
@@ -40,9 +40,7 @@ language_status: "official"
   - g) die Heeres-Sanitäts-Anstalten;
 - 5. im Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft
   - a) das Bundesamt für Agrarbiologie,
-  - b) das Bundesamt und Forschungszentrum für Landwirtschaft,
-  - c) das Institut für Wassergüte,
-  - d) das Institut für Gewässerökologie, Fischereibiologie und Seenkunde des Bundesamtes für Wasserwirtschaft;
+  - b) das Bundesamt und Forschungszentrum für Landwirtschaft;
 - 6. im Bundesministerium für soziale Sicherheit und Generationen
   - a) das Bundesinstitut für Arzneimittel,
   - b) der veterinärmedizinische Grenzbeschaudienst.
