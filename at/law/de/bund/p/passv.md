@@ -45,9 +45,10 @@ Zwischen den Seiten 2 und 3 ist eine Plastikfolie angebracht, die nach dem Bedru
 § 6. Sammelreisepässe werden nach dem Muster der Anlage G (Anm.: Anlage nicht darstellbar) ausgestellt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12065443","since":"1996-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40079172","since":"2006-06-14","amended_by":"BGBl. II Nr. 222/2006"} -->
 
-§ 7. Diese Verordnung tritt mit 1. Jänner 1996 in Kraft.
+§7. (1) Diese Verordnung tritt mit 1.Jänner 1996 in Kraft.
+(2) Die §§1, 2, 6, 6a und die Anlage A in der Fassung der Verordnung BGBl.II Nr.222/2006 treten gleichzeitig mit dem Bundesgesetz, mit dem das Passgesetz geändert wird, BGBl.I Nr.44/2006, in Kraft; die Anlagen D und E in der Fassung der Verordnung BGBl.II Nr.222/2006 treten mit 28.August 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12065444","since":"1996-01-01"} -->
@@ -61,14 +62,6 @@ gedruckte Form des BGBl. verwiesen.)
 <!-- {"label":"Anl. 2","id":"NOR12065445","since":"1996-01-01"} -->
 
 **Anlage B**
-------------
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12065446","since":"1996-01-01"} -->
-
-Anlage C
 ------------
 (Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
 gedruckte Form des BGBl. verwiesen.)
@@ -94,11 +87,3 @@ gedruckte Form des BGBl. verwiesen.)
 
 **Anlage F**
 (Anm.: Anlage F ist als PDF dokumentiert.)
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12065450","since":"1996-01-01"} -->
-
-Anlage G
-------------
-(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
