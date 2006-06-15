@@ -28,7 +28,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40050876","since":"2004-03-27","amended_by":"BGBl. II Nr. 137/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40079204","since":"2006-06-15","amended_by":"BGBl. II Nr. 228/2006"} -->
 
 Anhang
 - 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997:
@@ -60,7 +60,6 @@ Codein-N-oxid 20,0
 Codoxim 20,0
 Desomorphin 20,0
 Dextromoramid 10,0
-Diacetylmorphin, Heroin 5,0
 Diampromid 24,0
 Diethylthiambuten 10,0
 Difenoxin 0,6
@@ -160,7 +159,6 @@ Propiram 20,0
 Substanz: Mengen in Gramm:
 Amphetamin 10,0
 Buprenorphin 1,0
-2C-B 1,0
 Dexamphetamin 10,0
 Delta-9-Tetrahydrocannabinol und dessen
 stereochemischen Varianten 20,0
@@ -183,6 +181,10 @@ Substanz: Mengen in Gramm:
 N-Äthyl MDA 30,0
 Brolamfetamin, DOB 1,0
 Cathinon 4,0
+2C-B 12,0
+2C-I 12,0
+2C-T-2 12,0
+2C-T-7 12,0
 DET 3,0
 DMA 30,0
 DMHP 30,0
@@ -215,3 +217,4 @@ Delta 8, Delta 9, Delta 10, Delta 9 (11)
 und deren stereochemischen Varianten 20,0
 THCA 40,0
 TMA 30,0
+TMA-2 18,0
