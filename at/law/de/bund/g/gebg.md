@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40076238","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40076239","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -300,23 +300,22 @@ Tarifpost
 9 Reisedokumente
 (1) Reisepässe
 1. gewöhnlicher Reisepass, Fremdenpass,
-Konventionsreisepass .............................. 69 Euro,
-2. Verlängerung der Gültigkeitsdauer ................. 61 Euro,
-3. Erweiterung des Geltungsbereiches ................. 60 Euro,
-4. nachträgliche Miteintragung von Kindern ........... 26 Euro,
-5. sonstige über Antrag erfolgte Änderungen oder
-Ergänzungen, ohne Rücksicht auf deren Anzahl ...... 26 Euro,
-6. Ausstellung eines Identitätsausweises ............. 56 Euro.
+Konventionsreisepass ............................. 69 Euro
+2. Reisepass gemäß § 17 Abs. 2 Passgesetz
+(Expresspass) .................................... 100 Euro
+3. Reisepass ohne Datenträger gemäß § 8 Abs. 5
+Passgesetz ....................................... 26 Euro
+4. Reisepass ohne Datenträger gemäß § 17 Abs. 2
+Passgesetz (Expresspass) ......................... 38 Euro
+5. Erweiterung des Geltungsbereiches ................ 60 Euro
+6. nachträgliche Miteintragung von Kindern .......... 26 Euro
+7. sonstige über Antrag erfolgte Änderungen oder
+Ergänzungen, ohne Rücksicht auf deren
+Anzahl............................................ 26 Euro
+8. Ausstellung eines Identitätsausweises ............ 56 Euro
 (2) Passersätze
 1. Personalausweis ................................... 56 Euro,
-2. Sammelreisepass ................................... 21,80 Euro
-plus
-3,60 Euro pro
-Person,
-mindestens
-jedoch
-32,70 Euro,
-3. sonstiger Passersatz (zB Grenzkarte, Ausflugsschein)
+2. sonstiger Passersatz (zB Grenzkarte, Ausflugsschein)
 a) Bewilligung zum einmaligen Grenzübertritt ...... 1 Euro,
 b) Bewilligung zum mehrmaligen Grenzübertritt
 - bei einer Gültigkeitsdauer bis zu einem
@@ -329,21 +328,16 @@ Ausflugsverkehr für mehrere Personen
 (3) Die Ausstellung der in den Abs. 1 und 2 angeführten Schriften und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung) des Reisedokumentes durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse das Reisedokument ausgestellt wird. Der Gebührenschuldner hat bei Überreichung des Antrages auf Ausstellung des Reisedokumentes eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht.
 § 241 Abs. 2 und 3 BAO gelten sinngemäß. Die Behörde darf das Reisedokument nur nach erfolgter Entrichtung der Gebühr aushändigen.
-(5) Erfolgt die Ausstellung des Reisedokuments durch eine Behörde
+(5) Erfolgt die Ausstellung des Reisedokumentes durch eine Behörde
 eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft
 je Reisedokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
-- des Abs. 1 Z 1 ..................................... 42,80 Euro,
-- des Abs. 1 Z 2 ..................................... 35,60 Euro,
-- des Abs. 1 Z 3 ..................................... 34,50 Euro,
-- des Abs. 1 Z 4 ..................................... 13 Euro,
-- des Abs. 1 Z 6 ..................................... 30,50 Euro,
-- des Abs. 2 Z 1 ..................................... 35,00 Euro,
-- des Abs. 2 Z 2 ..................................... 3,60 Euro
-je Person,
-mindestens
-jedoch
-32,70 Euro.
-In den Fällen des Abs. 2 Z 3 steht der Gebietskörperschaft der gesamte Betrag zu.
+- des Abs. 1 Z 1 .................... 53,03 Euro
+- des Abs. 1 Z 2 ....................... 79 Euro
+- des Abs. 1 Z 5 ....................... 34,50 Euro
+- des Abs. 1 Z 6 ....................... 13 Euro
+- des Abs. 1 Z 8 ....................... 30,50 Euro
+- des Abs. 2 Z 1 ....................... 35 Euro
+In den Fällen des Abs. 1 Z 3 und 4 sowie des Abs. 2 Z 2 steht der Gebietskörperschaft der gesamte Betrag zu.
 Tarifpost
 10 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 Tarifpost
