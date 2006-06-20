@@ -12,6 +12,11 @@ language_status: "official"
 
 # Vorübergehende sachliche Immunität von Kulturgut-Leihgaben zum Zweck der öffentlichen Ausstellung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40077535","since":"2006-06-20","amended_by":"BGBl. I Nr. 65/2006"} -->
+
+§ 1. Soll ausländisches Kulturgut vorübergehend zu einer Ausstellung der Bundesmuseen, die im öffentlichen Interesse gelegen ist, auf dem Gebiet der Republik Österreich ausgeliehen werden, so kann das Bundesministerium für Bildung, Wissenschaft und Kultur auf Antrag des betroffenen Bundesmuseums dem Verleiher die vorübergehende sachliche Immunität des Kulturgutes rechtsverbindlich zusagen. Ein öffentliches Interesse besteht insbesondere auch dann, wenn das betreffende Kulturgut ein wichtiger Teil der Ausstellung ist und wenn es ohne diese Zusage nicht oder nur unter unverhältnismäßigen Kosten in Österreich ausgestellt werden könnte.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40077536","since":"2006-05-20","amended_by":"BGBl. I Nr. 65/2006"} -->
 
