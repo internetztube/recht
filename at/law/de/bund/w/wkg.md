@@ -181,11 +181,11 @@ Fachorganisationsordnung
 (3) Vor der Beschlussfassung in gemeinsamen Angelegenheiten hat jede Landeskammer den betroffenen Sparten und Fachgruppen, die Bundeskammer den betroffenen Landeskammern und Bundessparten und Fachverbänden Gelegenheit zur Abgabe einer Äußerung zu geben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40025853","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40078074","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-2. Abschnitt
-Landeskammern
-Eigener Wirkungsbereich
+**2. Abschnitt**
+**Landeskammern**
+**Eigener Wirkungsbereich**
 § 19. (1) Den Landeskammern obliegen im eigenen Wirkungsbereich insbesondere folgende Aufgaben:
 - 1. die wirtschaftlichen und rechtlichen Interessen ihrer Mitglieder zu vertreten, auf die Aufrechterhaltung des Arbeitsfriedens hinzuwirken und darauf abzielende Maßnahmen insbesondere auch durch entsprechende Einrichtungen zu fördern,
 - 2. den Behörden und gesetzgebenden Körperschaften ihres Wirkungsbereiches Berichte, Gutachten und Vorschläge über die Anliegen der Mitglieder sowie über alle die Wirtschaft betreffenden Belange zu erstatten,
@@ -195,8 +195,8 @@ Eigener Wirkungsbereich
 - 6. regionale Beziehungen zu ausländischen Interessenvertretungen, Institutionen sowie internationalen Organisationen nach vorheriger Information der Bundeskammer zu pflegen,
 - 7. die Abwicklung von wirtschaftsfördernden EU-Programmen,
 - 8. an den die Wirtschaft betreffenden statistischen Aufnahmen und Erhebungen mitzuwirken sowie Statistiken dieser Art zu führen,
-- 9. die Führung der Verzeichnisse der Mitglieder und
-- 10. im Rahmen der Möglichkeiten die Beratung, Unterstützung und Vertretung ihrer Mitglieder in rechtlichen und wirtschaftlichen Angelegenheiten,
+- 9. die Führung der Verzeichnisse der Mitglieder,
+- 10. im Rahmen der Möglichkeiten die Beratung und Unterstützung ihrer Mitglieder in rechtlichen und wirtschaftlichen Angelegenheiten einschließlich der Vertretung in arbeits- und sozialrechtlichen Angelegenheiten und
 - 11. in allen die Gründung und Erweiterung von Unternehmen betreffenden Angelegenheiten zu informieren und Einrichtungen zur Gründungsberatung zu betreiben.
 (2) Jeder Landeskammer obliegt weiters insbesondere:
 - 1. die Geschäftsführung der Fachgruppen und die Ausübung der Aufsicht über die Fachgruppen allgemein zu regeln,
@@ -266,16 +266,16 @@ sowie in jeder Sparte
 (3) In Ausübung des Aufsichtsrechtes der Landeskammer obliegt dem Erweiterten Präsidium insbesondere die Aufhebung von rechtswidrigen Beschlüssen von Sparten und Fachgruppen sowie der Fachvertreter.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40025859","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40078075","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wirtschaftsparlament
+**Wirtschaftsparlament**
 § 25. (1) Das Wirtschaftsparlament der Landeskammer besteht aus den
 - 1. Mitgliedern des Präsidiums,
 - 2. Mitgliedern der Spartenvertretungen und
 - 3. weiteren Mitgliedern gemäß § 104.
 (2) In die Zuständigkeit des Wirtschaftsparlaments fallen:
 - 1. grundsätzliche Angelegenheiten des eigenen Wirkungsbereiches der Landeskammer,
-- 2. Beschlussfassung über die Beiziehung der Spartensprecher-Stellvertreter im Erweiterten Präsidium,
+- 2. Beschlussfassung über die Beiziehung der Spartenobmann-Stellvertreter im Erweiterten Präsidium,
 - 3. Beschlussfassung über den Voranschlag und Rechnungsabschluss,
 - 4. Beschlussfassung über die Kammerumlagen,
 - 5. Angelegenheiten, die eine über den eigenen Voranschlag oder die genehmigten Voranschläge hinausgehende Belastung des Haushalts nach sich ziehen, sofern hiefür nicht ein anderes Organ zuständig ist,
@@ -285,23 +285,21 @@ Wirtschaftsparlament
 (3) Vorschläge und Anträge von Kammermitgliedern sind im Wirtschaftsparlament zu behandeln, wenn sie von mindestens 200 Mitgliedern unterstützt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40025860","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40078076","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Spartenobmann, Spartenpräsidium und Spartenkonferenz
+**Spartenobmann, Spartenpräsidium und Spartenkonferenz**
 § 26. (1) Dem Spartenobmann obliegen folgende Aufgaben:
 - 1. die Leitung der Sparte,
 - 2. die Überwachung der Geschäftsführung,
-- 3. die Beurkundung und Vollziehung der Beschlüsse der Organe der Sparte und die Fertigung der von der Sparte ausgehenden Schriftstücke grundsätzlichen Inhalts gemeinsam mit dem Leiter der Spartengeschäftsstelle.
+- 3. die Beurkundung und Vollziehung der Beschlüsse der Organe der Sparte und die Fertigung der von der Sparte ausgehenden Schriftstücke grundsätzlichen Inhalts gemeinsam mit dem Spartengeschäftsführer.
 (2) Das Präsidium der Sparte besteht aus
 - 1. dem Spartenobmann,
 - 2. zwei Spartenobmann-Stellvertretern und
 - 3. den gemäß § 63 kooptierten Mitgliedern.
 (3) Das Spartenpräsidium hat in Angelegenheiten von besonderer Bedeutung zu entscheiden.
-(4) Die Spartenkonferenz besteht aus dem (den):
-- 1. Spartenpräsidium,
-- 2. Obmännern der Fachgruppen und Vorsitzenden der Fachvertreter der Sparte,
-- 3. Mitgliedern der Spartenvertretungen gemäß § 101 und
-- 4. weiteren Mitgliedern gemäß § 102.
+(4) Die Spartenkonferenz besteht aus
+- 1. dem Spartenpräsidium und
+- 2. den übrigen Mitgliedern der Spartenkonferenz gemäß § 102.
 (5) Die Spartenkonferenz ist zur Behandlung grundsätzlicher sparteneigener Angelegenheiten berufen.
 
 ## § 27
@@ -337,11 +335,11 @@ Spartenobmann, Spartenpräsidium und Spartenkonferenz
 (5) Der Direktor oder seine Stellvertreter sind berechtigt, im Interesse einer raschen und zweckmäßigen Geschäftsführung bestimmte Angelegenheiten ihres Wirkungsbereiches an Mitarbeiter zur Besorgung und Erledigung zu übertragen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40025863","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40078077","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-3. Abschnitt
-Bundeskammer
-Eigener Wirkungsbereich
+**3. Abschnitt**
+**Bundeskammer**
+**Eigener Wirkungsbereich**
 § 31. (1) Der Bundeskammer obliegen im eigenen Wirkungsbereich die im § 19 Abs. 1 angeführten Aufgaben, soweit sie über den Zuständigkeitsbereich einer Landeskammer hinausreichen.
 (2) Die Bundeskammer ist berufen, Berichte, Gutachten und Vorschläge nach Anhörung aller Landeskammern und der betroffenen Bundessparten in allen die Wirtschaft betreffenden Belangen zu erstatten.
 (3) Der Bundeskammer obliegt weiters insbesondere:
@@ -353,7 +351,7 @@ Eigener Wirkungsbereich
 - 6. die nach diesem Bundesgesetz gebildeten Körperschaften, unbeschadet der anderen Organen zustehenden Rechte, zu beaufsichtigen,
 - 7. die Aufhebung von rechtswidrigen Beschlüssen von Landeskammern, Bundessparten, Fachverbänden und Arbeitsgemeinschaften, deren Satzung sie zu genehmigen hat,
 - 8. die Dienstverhältnisse der Mitarbeiter einschließlich der diesbezüglichen haushaltsmäßigen Erfordernisse der nach diesem Bundesgesetz gebildeten Körperschaften nach einheitlichen Grundsätzen zu regeln,
-- 9. die Voranschläge und Rechnungsabschlüsse der Landeskammern und Fachverbände zu genehmigen sowie deren Gebarung zu prüfen und
+- 9. die Voranschläge und Rechnungsabschlüsse der Fachverbände zu genehmigen sowie deren Gebarung zu prüfen und
 - 10. die Tätigkeit der im Wirtschaftsparlament vertretenen Wählergruppen zu unterstützen.
 (4) In Fällen besonderer Dringlichkeit ist die Bundeskammer berechtigt, Berichte, Gutachten und Vorschläge gemäß Abs. 2 unmittelbar abzugeben. Die betroffenen Landeskammern und Bundessparten sind jedoch darüber zu informieren.
 
@@ -398,7 +396,7 @@ sowie in jeder Sparte
 (2) Das Präsidium hat in Angelegenheiten von besonderer Bedeutung zu entscheiden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40025898","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 36","id":"NOR40078078","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
 Erweitertes Präsidium
 § 36. (1) Das Erweiterte Präsidium der Bundeskammer besteht aus den
@@ -418,8 +416,8 @@ Erweitertes Präsidium
 - 8. Beschlussfassung über die Kammerumlagen,
 - 9. Genehmigung der Voranschläge und Rechnungsabschlüsse der Fachverbände,
 - 10. Erlassung der Gebührenordnung,
-- 11. Erlassung der Schiedsgerichtsordnung und
-- 12. Errichtung eines Schiedsgerichts gemäß § 139 Abs. 2.
+- 11. Erlassung der Schiedsgerichtsordnung,
+- 12. Errichtung eines Schiedsgerichts gemäß § 139 Abs. 2,
 (4) Die Beschlüsse des Erweiterten Präsidiums bedürfen der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen. In Angelegenheiten der Abs. 2 und 3 Z 1 bis 7 und Z 8 hinsichtlich des Anteils der Landeskammern an der Umlage gemäß § 122 Abs. 1 und 2 ist zudem die Zustimmung von zwei Drittel der Präsidenten der Landeskammern erforderlich.
 (5) In Ausübung des Aufsichtsrechtes der Bundeskammer obliegt dem Erweiterten Präsidium die Aufhebung von rechtswidrigen Beschlüssen von Landeskammern, Bundessparten und Fachverbänden.
 
@@ -443,24 +441,21 @@ Erweitertes Präsidium
 - 8. weitere dem Wirtschaftsparlament von diesem Bundesgesetz zugewiesene Aufgaben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40025900","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 38","id":"NOR40078080","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Spartenobmann, Spartenpräsidium und Spartenkonferenz
+**Spartenobmann, Spartenpräsidium und Spartenkonferenz**
 § 38. (1) Dem Spartenobmann obliegen folgende Aufgaben:
 - 1. die Leitung der Sparte,
 - 2. die Überwachung der Geschäftsführung,
-- 3. die Beurkundung und Vollziehung der Beschlüsse der Organe der Sparte und die Fertigung der von der Sparte ausgehenden Schriftstücke grundsätzlichen Inhalts gemeinsam mit dem Leiter der Spartengeschäftsstelle.
+- 3. die Beurkundung und Vollziehung der Beschlüsse der Organe der Sparte und die Fertigung der von der Sparte ausgehenden Schriftstücke grundsätzlichen Inhalts gemeinsam mit dem Spartengeschäftsführer.
 (2) Das Präsidium der Sparte besteht aus
 - 1. dem Spartenobmann,
 - 2. zwei Spartenobmann-Stellvertretern und
 - 3. den gemäß § 63 kooptierten Mitgliedern.
 (3) Das Spartenpräsidium hat in Angelegenheiten von besonderer Bedeutung zu entscheiden.
-(4) Die Spartenkonferenz besteht aus dem (den):
-- 1. Spartenpräsidium,
-- 2. Obmännern der Fachverbände der Sparte,
-- 3. Obmännern der betreffenden Landessparten,
-- 4. Mitgliedern der Spartenvertretung gemäß § 109 und
-- 5. weiteren Mitgliedern gemäß § 110.
+(4) Die Spartenkonferenz besteht aus
+- 1. dem Spartenpräsidium und
+- 2. den übrigen Mitgliedern der Spartenkonferenz gemäß § 110.
 (5) Die Spartenkonferenz ist zur Behandlung grundsätzlicher sparteneigener Angelegenheiten berufen.
 
 ## § 39
@@ -560,20 +555,14 @@ Errichtung, Aufgaben und Mitglieder
 (3) Die Fachverbände gelten mit dem In-Kraft-Treten der Fachorganisationsordnung als errichtet.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40025907","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 48","id":"NOR40078082","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
 Organe
 § 48. (1) Organe des Fachverbandes sind:
 - 1. der Obmann und
 - 2. der Ausschuss.
 (2) Für den Obmann gilt die Bestimmung des § 22 sinngemäß.
-(3) Dem Ausschuss obliegt die Beschlussfassung in allen Angelegenheiten, die nicht in die Zuständigkeit des Obmannes fallen.
-Hiezu gehören insbesondere:
-- 1. grundsätzliche Angelegenheiten des eigenen Wirkungsbereiches des Fachverbandes,
-- 2. Erlassung der Geschäftsordnung nach Maßgabe des § 58 Abs. 3,
-- 3. Beschlussfassung über die Gebühren für Sonderleistungen,
-- 4. Beschlussfassung über den Voranschlag und Rechnungsabschluss und
-- 5. Angelegenheiten, die eine über den Voranschlag hinausgehende Belastung des Haushalts nach sich ziehen, sofern hiefür nicht der Obmann zuständig ist.
+(3) Dem Fachverbandsausschuss gehören jedenfalls die Obmänner der entsprechenden Fachgruppen (die Vorsitzenden der Fachvertreter) an.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12090070","since":"1999-01-01"} -->
@@ -600,10 +589,10 @@ Hiezu gehören insbesondere:
 § 51. Die Funktionsdauer der Organe der nach diesem Bundesgesetz gebildeten Organisationen beträgt fünf Jahre. Sie endet beim Einzelorgan mit der Neuwahl, bei den Kollegialorganen mit dem Zusammentritt des neugewählten Organs.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12090073","since":"1999-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40078084","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Suspendierung
-§ 52. Funktionäre, gegen welche wegen einer mit Vorsatz begangenen strafbaren Handlung, die mit einer mehr als einjährigen Freiheitsstrafe bedroht ist, ein Strafverfahren eingeleitet wurde, sind bis zum rechtskräftigen Abschluß des Strafverfahrens von der Aufsichtsbehörde zu suspendieren.
+**Suspendierung**
+§ 52. Funktionäre, gegen welche wegen einer mit Vorsatz begangenen strafbaren Handlung, die mit einer mehr als einjährigen Freiheitsstrafe bedroht ist, ein Strafverfahren eingeleitet wurde, sind bis zum rechtskräftigen Abschluss des Strafverfahrens von der zuständigen Hauptwahlkommission zu suspendieren.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12090074","since":"1999-01-01"} -->
@@ -684,12 +673,13 @@ Suspendierung
 (7) Die Sitzungen der übrigen Kollegialorgane sind nicht öffentlich.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40025916","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 61","id":"NOR40078085","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Beschlusserfordernisse
-§ 61. (1) Die in diesem Bundesgesetz angeführten Kollegialorgane sind beschlussfähig, wenn sämtliche Mitglieder ordnungsgemäß geladen und, sofern gesetzlich nichts anderes bestimmt ist, mindestens ein Drittel, bei den Präsidien der Kammern und der Sparten, den Erweiterten Präsidien und dem Kontrollausschuss mindestens die Hälfte, der Mitglieder anwesend sind. In den Fällen der Stimmrechtsübertragungen gemäß § 62 Abs. 2 ist für die Beschlussfähigkeit die Anzahl der Stimmrechte maßgebend. Die Fachgruppentagung ist jedenfalls beschlussfähig, wenn die Einladung samt der Tagesordnung in der Kammerzeitung oder einem anderen allen Mitgliedern zugänglichen Publikationsorgan oder in der Fachzeitschrift der Fachgruppe verlautbart wurde, wobei die Verlautbarung mindestens 14 Tage vor dem Sitzungstermin erfolgen muss. Über eine Erhöhung der Grundumlage gemäß § 123 Abs. 4 kann nur ein Beschluss gefasst werden, wenn dieser Tagesordnungspunkt auf der Einladung zur Fachgruppentagung aufscheint und zudem eine Einladung an alle Mitglieder dieser Fachgruppe ausgesendet wurde. Vor der Beschlussfassung über die Erhöhung der Grundumlage ist die Meinung der Mitglieder der jeweiligen Fachgruppe auf geeignete Weise zu erkunden. Die näheren Bestimmungen kann die Geschäftsordnung treffen.
-(2) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, werden die Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Jedes Mitglied eines Kollegialorgans hat nur eine Stimme, selbst wenn es in mehrfacher Funktion Mitglied dieses Organs ist. Stimmrechtsübertragungen sind jedoch nach Maßgabe des § 62 zulässig.
-(3) Die Beschlüsse der Kammerpräsidien gemäß § 23 und § 35 und der Spartenpräsidien können auch im Umlaufwege gefasst werden. Umlaufbeschlüsse bedürfen der Einstimmigkeit der abgegebenen Stimmen und sind im Protokoll der nächsten Sitzung des Organs anzuführen.
+**Beschlusserfordernisse**
+§ 61. (1) Die in diesem Bundesgesetz angeführten Kollegialorgane sind beschlussfähig, wenn sämtliche Mitglieder ordnungsgemäß geladen und, sofern gesetzlich nichts anderes bestimmt ist, mindestens ein Drittel, bei den Präsidien der Kammern und der Sparten, den Erweiterten Präsidien und dem Kontrollausschuss mindestens die Hälfte, der Mitglieder anwesend sind. In den Fällen der Stimmrechtsübertragungen gemäß § 62 Abs. 2 ist für die Beschlussfähigkeit die Anzahl der Stimmrechte maßgebend. Die Fachgruppentagung ist jedenfalls beschlussfähig, wenn die Einladung samt der Tagesordnung in der Kammerzeitung oder einem anderen allen Mitgliedern zugänglichen Publikationsorgan oder in der Fachzeitschrift der Fachgruppe verlautbart wurde, wobei die Verlautbarung mindestens 14 Tage vor dem Sitzungstermin erfolgen muss.
+(2) Über eine Erhöhung der Grundumlage gemäß § 123 Abs. 3 kann nur ein Beschluss gefasst werden, wenn dieser Tagesordnungspunkt auf der Einladung zur Fachgruppentagung aufscheint und zudem eine Einladung an alle Mitglieder dieser Fachgruppe ausgesendet wurde. Vor der Beschlussfassung über die Erhöhung der Grundumlage ist die Meinung der grundsätzlich betroffenen Mitglieder der jeweiligen Fachgruppe (im Falle des § 123 Abs. 5 des jeweiligen Fachverbandes) auf geeignete Weise zu erkunden, wenn insgesamt eine Erhöhung des Grundumlagenaufkommens innerhalb der jeweiligen betroffenen Fachorganisation bezweckt ist. Die näheren Bestimmungen kann die Geschäftsordnung treffen.
+(3) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, werden die Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Jedes Mitglied eines Kollegialorgans hat nur eine Stimme, selbst wenn es in mehrfacher Funktion Mitglied dieses Organs ist. Stimmrechtsübertragungen sind jedoch nach Maßgabe des § 62 zulässig.
+(4) Die Beschlüsse der Kammerpräsidien gemäß § 23 und § 35, der Spartenpräsidien sowie der Fachgruppen- und Fachverbandsausschüsse können auch im Umlaufwege gefasst werden. Umlaufbeschlüsse bedürfen der Einstimmigkeit der abgegebenen Stimmen und sind im Protokoll der nächsten Sitzung des Organs anzuführen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40025917","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -788,13 +778,14 @@ Delegierung
 (5) Verletzungen der Geheimhaltungspflichten gemäß Abs. 3 und 4 sind gemäß § 17 des Bundesstatistikgesetzes zu bestrafen, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40025926","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 72","id":"NOR40078087","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Datenschutz
+**Datenschutz**
 § 72. (1) Die Organisationen der gewerblichen Wirtschaft sind insoweit ermächtigt, Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zu verwenden, als dies der Erfüllung der ihnen gesetzlich übertragenen Aufgaben dient. Dies gilt auch für die Verwendung von Daten durch sonstige Rechtsträger, die zur Erfüllung dieser Aufgaben herangezogen werden.
-(2) Daten von Kammermitgliedern dürfen an jedermann übermittelt werden, soweit die Datenarten in den §§ 365a Abs. 1 und 365b Abs. 1 der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1997 aufgezählt sind. Dies gilt sinngemäß auch für gleichartige Daten von Kammermitgliedern, die nach anderen Rechtsvorschriften zum Betrieb von Unternehmen berechtigt sind.
+(2) Daten von Kammermitgliedern dürfen an jedermann übermittelt werden, soweit die Datenarten in den §§ 365a Abs. 1 und 365b Abs. 1 der Gewerbeordnung 1994, BGBl. Nr. 194/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1997 aufgezählt sind oder es sich um Daten der Ruhendmeldung oder Wiederaufnahme eines Gewerbes gemäß § 93 der Gewerbeordnung 1994, BGBl. Nr. 194/1994 handelt. Dies gilt sinngemäß auch für gleichartige Daten von Kammermitgliedern, die nach anderen Rechtsvorschriften zum Betrieb von Unternehmen berechtigt sind.
 (3) Im Falle von Übermittlungen gemäß Abs. 1 und Abs. 2 entfällt die Pflicht zur Protokollierung gemäß § 14 Abs. 3 Datenschutzgesetz 2000.
-(4) Massensendungen im Wege elektronischer Post an Kammermitglieder, die zur Erfüllung der den Organisationen der gewerblichen Wirtschaft übertragenen Aufgaben erfolgen, bedürfen keiner Zustimmung des Empfängers nach § 101 Telekommunikationsgesetz, BGBl. Nr. 100/1997, in der Fassung BGBl. I Nr. 188/1999.
+(4) Sendungen im Wege elektronischer Post, die zur Erfüllung der den Organisationen der gewerblichen Wirtschaft übertragenen Aufgaben erfolgen, bedürfen keiner Zustimmung des Empfängers nach § 107 Telekommunikationsgesetz 2003, BGBl. I Nr. 70/2003.
+(5) Die Organisationen der gewerblichen Wirtschaft unterliegen bei Erfüllung der ihnen übertragenen Aufgaben nicht dem 3. Abschnitt des E-Commerce-Gesetzes, BGBl. I Nr. 152/2001.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40025927","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -819,38 +810,40 @@ Datenschutz
 (9) Die Wiederwahl in ein- und dieselbe Funktion als Einzelorgan, ausgenommen die eines Obmann-Stellvertreters eines Fachverbandes und einer Fachgruppe, ist nur zulässig, wenn die betreffende Funktion bis zum Stichtag gemäß § 85 Abs. 6 insgesamt nicht länger als 180 Monate ausgeübt wurde.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40025928","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 74","id":"NOR40078088","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wahlordnung
+**Wahlordnung**
 § 74. (1) Die näheren Vorschriften über die Ausübung des Wahlrechtes sowie über die Vorbereitung und Durchführung von Wahlen und Besetzungen werden durch die Wahlordnung getroffen. Die Wahlordnung ist vom Wirtschaftsparlament der Bundeskammer zu beschließen.
-(2) Im Falle der Durchführung der Wahl auf elektronischem Weg hat die Wahlordnung die näheren Bestimmungen festzulegen. Dabei ist sicherzustellen, dass die Einhaltung der Bestimmungen des § 73 Abs. 1 erster Satz sowie des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, gewährleistet ist. Das zum Einsatz kommende System muss den Sicherheitsanforderungen sicherer elektronischer Signaturen gemäß dem Signaturgesetz entsprechen und gewährleisten, dass die Aufgaben der Hauptwahlkommission und der Wahlkommissionen auch bei der elektronischen Wahl erfüllt werden können.
+(2) Im Falle der Durchführung der Wahl auf elektronischem Weg hat die Wahlordnung die näheren Bestimmungen festzulegen. Dabei ist sicherzustellen, dass die Einhaltung der Bestimmungen des § 73 Abs. 1 erster Satz sowie des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, gewährleistet ist. Das zum Einsatz kommende System muss den Sicherheitsanforderungen sicherer elektronischer Signaturen gemäß dem Signaturgesetz, BGBl. I Nr. 190/1999, entsprechen und gewährleisten, dass die Aufgaben der Hauptwahlkommission und der Wahlkommissionen auch bei der elektronischen Wahl erfüllt werden können.
 (3) Durch das bei einer elektronischen Wahl eingesetzte System ist insbesondere Folgendes sicherzustellen:
 - a) Die Wahrung des Wahlgeheimnisses durch Methoden die gewährleisten, dass die ausgefüllten Stimmzettel anonymisiert und nicht rückverfolgbar bei den Wahlkommissionen zur Auszählung gelangen. Es darf zu keinem Zeitpunkt durch die Wahlkommission oder durch Dritte eine Zusammenführung der Identität des Wählers mit seinem Wahlverhalten möglich sein;
 - b) die Verifikation der Identität des Stimmberechtigten im Rahmen des Wahlvorganges vor der Übermittlung des Stimmzettels, damit die Stimmabgabe durch Nichtberechtigte und die Abgabe mehrerer Stimmen durch eine Person ausgeschlossen ist. Es dürfen nur jene personenbezogenen Daten verwendet werden, die zur Durchführung der Wahl notwendig sind;
 - c) die Unverfälschtheit des ausgefüllten Stimmzettels durch den Einsatz sicherer elektronischer Signaturen und die Geheimhaltung der Wahldaten während der Übertragung zur Wahlkommission durch Verschlüsselung dieser Daten zur Sicherstellung des Wahlgeheimnisses;
 - d) die Berücksichtigung des Übereilungsschutzes für den Wähler wie bei der herkömmlichen Stimmabgabe und
 - e) die Erfüllung der gemäß § 92 Abs. 3 an Wahlzellen gestellten Anforderungen durch die aufgestellten technischen Komponenten zur Abgabe der Stimme und die Verpflichtung der Wahlberechtigten durch die Wahlordnung zum unbeobachteten und unbeeinflussten Ausfüllen der Wahlformulare.
-(4) Die Erfüllung der Sicherheitsanforderungen gemäß Abs. 2 und 3 muss von einer Bestätigungsstelle gemäß § 19 Signaturgesetz bescheinigt sein.
+(4) Die Erfüllung der Sicherheitsanforderungen gemäß Abs. 2 und 3 muss von einer Bestätigungsstelle gemäß § 19 Signaturgesetz, BGBl. I Nr. 190/1999, bescheinigt sein.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40025929","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 75","id":"NOR40078089","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wahlkataloge
+**Wahlkataloge**
 § 75. (1) Als Anlage zur Wahlordnung sind ein Sparten-Wahlkatalog und ein Fachorganisations-Wahlkatalog zu erlassen.
-(2) Der Sparten-Wahlkatalog hat die Anzahl der zu wählenden Mitglieder der Spartenvertretungen in den Wirtschaftsparlamenten festzusetzen. Die Anzahl der Mitglieder der Spartenvertretungen der Landeskammern ist nach Anhörung der Landeskammern unter Berücksichtigung der Zahl der Wähler zu jeder Kammer sowie im Verhältnis zur Gesamtzahl der Wahlberechtigten im Bundesgebiet, jedoch unter Bedachtnahme auf die wirtschaftliche Bedeutung des betreffenden Bundeslandes zu bestimmen. Sie hat mindestens vier, jedoch höchstens 15 zu betragen. Die Gesamtzahl der Spartenvertreter im Wirtschaftsparlament der mitgliederstärksten Landeskammer darf jedoch die Zahl 80 nicht überschreiten. Die Anzahl der Mitglieder der Spartenvertretungen der Bundeskammer ist unter Bedachtnahme auf die wirtschaftliche Bedeutung der einzelnen Sparten innerhalb einer Untergrenze von neun und einer Obergrenze von 20 Mandaten zu bestimmen. Die Gesamtzahl aller Spartenvertreter im Wirtschaftsparlament der Bundeskammer darf jedoch die Zahl 100 nicht überschreiten.
-(3) Der Fachorganisations-Wahlkatalog hat die Anzahl der zu wählenden Mitglieder der Fachverbands- und Fachgruppenausschüsse unter Berücksichtigung der Anzahl der Mitglieder und der wirtschaftlichen Bedeutung der Branche mit mindestens fünf und höchstens 32 zu bestimmen. Die Anzahl der Fachvertreter ist mit mindestens einem und höchstens vier festzusetzen.
-(4) Die Wahlkataloge sind unter Bedachtnahme auf die in Abs. 2 und 3 festgelegten Bestimmungen mit dem Stichtag 1. Jänner bis spätestens 1. Oktober des den Wahlen vorangehenden Kalenderjahres für die folgende Funktionsperiode neu festzusetzen.
+(2) Der Sparten-Wahlkatalog hat die Anzahl der Mitglieder der Spartenvertretungen und der Spartenkonferenzen festzusetzen.
+(3) Die Anzahl der Mitglieder der Spartenvertretungen in den Wirtschaftsparlamenten der Landeskammern ist nach Anhörung der Landeskammern unter Berücksichtigung der Zahl der Wähler zu jeder Kammer sowie im Verhältnis zur Gesamtzahl der Wahlberechtigten im Bundesgebiet unter Bedachtnahme auf die wirtschaftliche Bedeutung der Sparte im betreffenden Bundesland zu bestimmen. Sie hat mindestens vier, höchstens aber 15 zu betragen. Die Gesamtzahl der Spartenvertreter im Wirtschaftsparlament der mitgliederstärksten Landeskammer darf jedoch die Zahl 80 nicht überschreiten. Die Anzahl der Mitglieder der Spartenvertretungen im Wirtschaftsparlament der Bundeskammer ist unter Bedachtnahme auf die wirtschaftliche Bedeutung der einzelnen Sparten innerhalb einer Untergrenze von neun und einer Obergrenze von 20 Mandaten zu bestimmen. Die Gesamtzahl aller Spartenvertreter im Wirtschaftsparlament der Bundeskammer darf jedoch die Zahl 100 nicht überschreiten.
+(4) Die Anzahl der Mitglieder der Spartenkonferenzen ist unter Zugrundelegung der Kriterien nach Abs. 3 mit mindestens zehn und höchstens 32 zu bestimmen.
+(5) Der Fachorganisations-Wahlkatalog hat die Anzahl der zu wählenden Mitglieder der Fachverbands- und Fachgruppenausschüsse unter Berücksichtigung der Anzahl der Mitglieder und der wirtschaftlichen Bedeutung der Branche zu bestimmen. Die Anzahl der Mitglieder eines Fachgruppenausschusses hat mindestens zehn, jene eines Fachverbandsausschusses mindestens 13 zu betragen. Die Höchstzahl an Mitgliedern von Fachverbands- und Fachgruppenausschüssen beträgt jeweils 32. Die Anzahl der Fachvertreter ist mit mindestens einem und höchstens neun festzusetzen.
+(6) Die Wahlkataloge sind unter Bedachtnahme auf die in Abs. 3 bis 5 festgelegten Bestimmungen mit dem Stichtag 1. Jänner bis spätestens 1. Juli des den Wahlen vorangehenden Kalenderjahres für die folgende Funktionsperiode neu festzusetzen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40025930","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 76","id":"NOR40078090","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Anordnung der Wahlen
+**Anordnung der Wahlen**
 § 76. (1) Die Wahlen der Organe der nach diesem Bundesgesetz gebildeten Organisationen sind von den Hauptwahlkommissionen innerhalb des fünften Kalenderjahres nach Ablauf des Jahres, in dem die letzten Urwahlen stattgefunden haben, anzuordnen.
 (2) Kann in einer Fachgruppe (Fachvertretung) in Ermangelung eines gültigen Wahlvorschlages die Wahl zum vorgesehenen Termin nicht abgehalten werden, so werden dadurch die anderen Wahlgänge in den Fachgruppen (Fachvertretungen) und auch die weiteren Wahlgänge nicht gehemmt und beeinflusst.
 (3) Die Hauptwahlkommission der Bundeskammer hat für die Urwahlen einen zeitlichen Rahmen von vier Tagen sowie den Tag der Wahlausschreibung festzusetzen.
 (4) Die Hauptwahlkommission der Landeskammer hat die Wahltage innerhalb des Rahmens gemäß Abs. 3 festzulegen.
 (5) Die Hauptwahlkommission der Landeskammer hat auch zu beschließen, ob die Wahl auf elektronischem Weg durchgeführt wird. Der diesbezügliche Beschluss bedarf der Genehmigung durch die Hauptwahlkommission der Bundeskammer.
-(6) Bei der Mandatsaufteilung in den Spartenvertretungen der Landeskammer, Fachverbandsausschüssen und Spartenvertretungen der Bundeskammer sind jene Wahlkörper, in denen nicht gewählt werden konnte, mit der Mandatsverteilung der bisherigen Funktionsperiode zu berücksichtigen.
+(6) Bei der Mandatsaufteilung in den Spartenvertretungen und den Spartenkonferenzen der Landeskammer und der Bundeskammer sowie in den Fachverbandsausschüssen sind jene Wahlkörper, in denen nicht gewählt werden konnte, mit der Mandatsverteilung der bisherigen Funktionsperiode zu berücksichtigen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40025931","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -861,11 +854,11 @@ Anordnung der Wahlen
 (3) Über die interne Aufteilung der Kosten der Wahl hat das Erweiterte Präsidium der jeweiligen Kammer zu entscheiden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40025932","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 78","id":"NOR40078091","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-2. Abschnitt
-Wahlbehörden, Zustellungsbevollmächtigter
-Hauptwahlkommission
+**2. Abschnitt**
+**Wahlbehörden, Zustellungsbevollmächtigter**
+**Hauptwahlkommission**
 § 78. (1) Zur Durchführung und Leitung der Wahlen ist bei jeder Landeskammer und bei der Bundeskammer jeweils eine Hauptwahlkommission einzurichten.
 (2) Die Hauptwahlkommission hat aus einem Vorsitzenden, seinem Stellvertreter und sieben Mitgliedern zu bestehen. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Der Vorsitzende und sein Stellvertreter sind auf Vorschlag des Erweiterten Präsidiums der jeweiligen Wirtschaftskammer vom Bundesminister für Wirtschaft und Arbeit zu ernennen. Die sieben Mitglieder und die sieben Ersatzmitglieder sind auf Vorschlag des Erweiterten Präsidiums der jeweiligen Wirtschaftskammer vom Bundesminister für Wirtschaft und Arbeit aus dem Kreise der wählbaren Personen zu bestellen. Die im Wirtschaftsparlament mit Sitz und Stimme vertretenen Wählergruppen sind im Verhältnis ihrer bei den letzten Urwahlen erzielten Mandate auch in der jeweiligen Hauptwahlkommission zu berücksichtigen.
 (3) Der Vorsitzende und der Stellvertreter der Hauptwahlkommission müssen rechtskundige Verwaltungsbeamte sein.
@@ -878,23 +871,23 @@ Hauptwahlkommission
 - 6. die Entscheidung über die Wählbarkeit der Wahlwerber und über die Gültigkeit der Wahlvorschläge sowie die Verlautbarung der Wahlvorschläge,
 - 7. die Zuweisung der Mandate an die Wählergruppen sowie die Feststellung und Verlautbarung der Wahlergebnisse,
 - 8. die Entscheidung über Einsprüche gegen die Ermittlung des Wahlergebnisses,
-- 9. die Besetzung der Spartenvertretungen,
-- 10. die Bestellung weiterer Mitglieder der Spartenvertretungen gemäß der §§ 101 und 109, der Wirtschaftsparlamente gemäß der §§ 104 und 112, der Spartenkonferenzen gemäß der §§ 102 und 110 und der Erweiterten Präsidien gemäß der §§ 106 und 114,
+- 9. die Besetzung der Spartenvertretungen und der Spartenkonferenzen,
+- 10. die Bestellung der weiteren Mitglieder der Spartenvertretungen und Spartenkonferenzen gemäß der §§ 101 und 102 sowie der §§ 109 und 110, der Wirtschaftsparlamente gemäß der §§ 104 und 112 und der Erweiterten Präsidien gemäß der §§ 106 und 114,
 - 11. die Besetzung der Fachverbandsausschüsse,
 - 12. die Wahl von Einzelorganen und die Besetzung von Mitgliedern von Kollegialorganen während der Funktionsperiode,
-- 13. die Abberufung von Einzelorganen und Mitgliedern von Kollegialorganen gemäß § 53 und
+- 13. die Suspendierung und Abberufung von Funktionären gemäß der §§ 52 und 53 und
 - 14. die Abberufung von Mitgliedern und Ersatzmitgliedern der Wahlkommissionen und Zweigwahlkommissionen.
 (5) Die Hauptwahlkommission hat festzulegen, bis zu welchem Zeitpunkt am letzten Tag einer Frist Wahl- und Besetzungsvorschläge und sonstige Anbringen bei ihr eingelangt sein müssen.
-(6) Die Hauptwahlkommission hat eine elektronisch geführte Wahl unter Beiziehung einer Bestätigungsstelle gemäß § 19 Signaturgesetz abzubrechen, wenn die Funktionsfähigkeit des verwendeten Systems nicht mehr gegeben ist.
+(6) Die Hauptwahlkommission hat eine elektronisch geführte Wahl unter Beiziehung einer Bestätigungsstelle gemäß § 19 Signaturgesetz, BGBl. I Nr. 190/1999, abzubrechen, wenn die Funktionsfähigkeit des verwendeten Systems nicht mehr gegeben ist.
 (7) Nach einem Abbruch der Wahl gemäß Abs. 6 ist diese innerhalb von 60 Tagen zu wiederholen. Die Hauptwahlkommission hat die entsprechende Kundmachung zu erlassen. Die näheren Bestimmungen hat die Wahlordnung zu treffen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40025933","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 79","id":"NOR40078092","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wahlkommissionen
+**Wahlkommissionen**
 § 79. (1) Die Hauptwahlkommission kann eine oder mehrere Wahlkommission(en) errichten. Wird keine Wahlkommission errichtet, obliegen der Hauptwahlkommission die Aufgaben gemäß der Abs. 3 und 4.
 (2) Die Wahlkommissionen haben aus einem Vorsitzenden, seinem Stellvertreter und vier weiteren Mitgliedern zu bestehen. Sie werden von der Hauptwahlkommission aus dem Kreis der wählbaren Personen bestellt. Für jedes Mitglied der Wahlkommission ist ein Ersatzmitglied zu bestellen. Für die Zusammensetzung der Wahlkommission gilt die Bestimmung des § 78 Abs. 2 letzter Satz sinngemäß mit der Maßgabe, dass für das Verhältnis der Wählergruppen die in der jeweiligen Sparte erzielten Mandate heranzuziehen sind.
-(3) Der Wahlkommission obliegt:
+(3) Der Wahlkommission obliegt, sofern die Hauptwahlkommission nicht anderes bestimmt:
 - 1. die Erstellung der Wählerlisten,
 - 2. die Auflegung der Wählerlisten,
 - 3. die Entscheidung über Einsprüche gegen die Aufnahme oder Nichtaufnahme in die Wählerlisten,
@@ -941,30 +934,30 @@ Wahlkommissionen
 (4) Der Vorsitzende der Hauptwahlkommission und sein Stellvertreter sind bei Vorliegen der Voraussetzungen gemäß Abs. 2 Z 2 von der Aufsichtsbehörde abzuberufen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40025937","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 83","id":"NOR40078093","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Zustellungsbevollmächtigter
+**Zustellungsbevollmächtigter**
 § 83. (1) Wählergruppen, die sich an den Wahlen beteiligen, haben im Wahl- und Besetzungsvorschlag einen Zustellungsbevollmächtigten namhaft zu machen. Wird kein Zustellungsbevollmächtigter namhaft gemacht, gilt der jeweilige Listenführer als Zustellungsbevollmächtigter.
 (2) Dem Zustellungsbevollmächtigten obliegt insbesondere:
 - 1. die Einbringung und Zurückziehung von Wahl- und Besetzungsvorschlägen,
 - 2. die Mängelbehebung,
-- 3. die Kennzeichnung von Bewerbern gemäß § 101 Abs. 4,
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 78/2006)
 - 4. die Abgabe von Zurechnungs- und Vereinigungserklärungen,
 - 5. die Erhebung eines Einspruches und
 - 6. die Erstattung von Wahl- und Ergänzungsvorschlägen gemäß § 115.
 (3) Eine Änderung in der Person des Zustellungsbevollmächtigten ist von der Wählergruppe der Hauptwahlkommission anzuzeigen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40025938","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 84","id":"NOR40078094","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-3. Abschnitt
-Ausschreibung der Wahlen, aktives und passives Wahlrecht
-Wahlkundmachung
-§ 84. (1) Die Hauptwahlkommission der Landeskammer hat die Wahlkundmachung zu erlassen. Die Wahlkundmachung hat auch den Kundmachungsteil der Hauptwahlkommission der Bundeskammer über die Besetzung der Spartenvertretungen der Bundeskammer und die Besetzung der Fachverbandsausschüsse zu enthalten. Zwischen der Verlautbarung der Wahlkundmachung und dem ersten möglichen Wahltag muss ein Zeitraum von mindestens zehn Wochen liegen.
+**3. Abschnitt**
+**Ausschreibung der Wahlen, aktives und passives Wahlrecht**
+**Wahlkundmachung**
+§ 84. (1) Die Hauptwahlkommission der Landeskammer hat die Wahlkundmachung zu erlassen. Die Wahlkundmachung hat auch den Kundmachungsteil der Hauptwahlkommission der Bundeskammer über die Besetzung der Spartenvertretungen und der Spartenkonferenzen der Bundeskammer und die Besetzung der Fachverbandsausschüsse zu enthalten. Zwischen der Verlautbarung der Wahlkundmachung und dem ersten möglichen Wahltag muss ein Zeitraum von mindestens zehn Wochen liegen.
 (2) In der Wahlkundmachung müssen alle für die Wählergruppen und Wahlberechtigten zur Beteiligung an der Wahl (Besetzung) erforderlichen Angaben enthalten sein. Die Wahlkundmachung hat sich in fünf Abschnitte zu gliedern, und zwar in je einen Teil für
 - 1. die Urwahlen,
-- 2. die Besetzung der Spartenvertretungen der Landeskammer,
-- 3. die Besetzung der Spartenvertretungen der Bundeskammer,
+- 2. die Besetzung der Spartenvertretungen und der Spartenkonferenzen der Landeskammer,
+- 3. die Besetzung der Spartenvertretungen und der Spartenkonferenzen der Bundeskammer,
 - 4. die Besetzung der Fachverbandsausschüsse und
 - 5. allgemeine Inhalte.
 (3) Die Wahlkundmachung hat insbesondere zu enthalten
@@ -974,7 +967,8 @@ Wahlkundmachung
   - c) den Hinweis, dass Kammermitglieder, deren Berechtigung zum Stichtag der Wahl ruhend gemeldet ist, über ihren Antrag in die Wählerliste aufgenommen werden;
   - d) die Aufforderung, dass Wahlvorschläge für die Urwahlen schriftlich bei der Hauptwahlkommission spätestens sechs Wochen vor dem ersten möglichen Wahltag eingebracht werden können;
   - e) die Bestimmung, dass Wahlvorschläge von wahlberechtigten Mitgliedern der jeweiligen Fachorganisation unterstützt werden müssen. Die Zahl der Unterstützer hat zu betragen:
-Bei einer Anzahl von bis zu 25 Wahlberechtigten 1
+Bei einer Anzahl
+von bis zu 25 Wahlberechtigten 1
 von 26 bis zu 100 Wahlberechtigten 2
 von 101 bis zu 200 Wahlberechtigten 3
 von 201 bis zu 300 Wahlberechtigten 4
@@ -985,12 +979,15 @@ von 601 bis zu 700 Wahlberechtigten 8
 von 701 bis zu 800 Wahlberechtigten 9
 über 800 Wahlberechtigten 10
   - f) die Anzahl der Wahlberechtigten je Fachgruppe und Fachvertretung.
-- 2. Für die Besetzung der Spartenvertretungen der Landeskammer:
-Die Inhalte der Bestimmungen des § 101 Abs. 2 und 3. 3. Für die Besetzung der Spartenvertretungen der Bundeskammer:
-Die Inhalte der Bestimmungen des § 109 Abs. 2 und 3. 4. Für die Besetzung der Fachverbandsausschüsse:
-Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3. 5. Allgemeine Inhalte:
+- 2. Für die Besetzung der Spartenvertretungen und der Spartenkonferenzen der Landeskammer:
+Die Inhalte der Bestimmungen des § 101 Abs. 2 und 3 und § 102 Abs. 2 und 3.
+- 3. Für die Besetzung der Spartenvertretungen und der Spartenkonferenzen der Bundeskammer:
+Die Inhalte der Bestimmungen des § 109 Abs. 2 und 3 und des § 110 Abs. 2 und 3.
+- 4. Für die Besetzung der Fachverbandsausschüsse:
+Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
+- 5. Allgemeine Inhalte:
   - a) Die zu wählenden (besetzenden) Organe sowie die Anzahl der bei den Wahlen (Besetzungen) jeweils zu vergebenden Mandate;
-  - b) die Bestimmung, dass Besetzungsvorschläge für die Spartenvertretungen der Landeskammer und der Bundeskammer von so vielen wahlberechtigten Mitgliedern der jeweiligen Sparte unterstützt werden müssen, wie Mandate zur Vergebung gelangen;
+  - b) entfällt
   - c) die Bestimmung, dass Wahl- und Besetzungsvorschläge mindestens einen Bewerber enthalten müssen und nicht mehr als doppelt so viele Bewerber enthalten dürfen, als Mandate zur Vergebung gelangen;
   - d) die Bestimmung, dass auf Wahl- und Besetzungsvorschlägen nur Personen vorgeschlagen werden können, die für die jeweilige Fachorganisation (Sparte) wahlberechtigt sind;
   - e) den Hinweis, dass verspätet eingebrachte Wahl- und Besetzungsvorschläge nicht berücksichtigt werden;
@@ -1019,22 +1016,21 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3. 5. Allgemeine Inhalte:
 (3) Jede Landeskammer hat auf Verlangen den in ihrem Wirtschaftsparlament vertretenen Wählergruppen jene Daten zu übermitteln, die zur laufenden Führung der Listen der wahlberechtigten Kammermitglieder notwendig sind. Der Kostenersatz ist vom Präsidium der Landeskammer zu regeln. Den Wählergruppen ist eine Weitergabe dieser Daten untersagt.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40025941","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 87","id":"NOR40078095","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Einspruch gegen die Wählerlisten und Anträge auf Aufnahme in die
-Wählerlisten
+**Einspruch gegen die Wählerlisten und Anträge auf Aufnahme in die Wählerlisten**
 § 87. (1) Einsprüche wegen der Aufnahme vermeintlich Nichtwahlberechtigter oder wegen der Nichtaufnahme vermeintlich Wahlberechtigter in die Wählerliste können von jedem in der betreffenden Fachgruppe oder Fachvertretung Wahlberechtigten oder von den Zustellungsbevollmächtigten jener Wählergruppen, die in der abgelaufenen Funktionsperiode im Wirtschaftsparlament der betreffenden Kammer vertreten waren, schriftlich an die Wahlkommission gerichtet werden und müssen dort binnen zehn Tagen nach Verlautbarung der Wählerlisten eingelangt sein. Die Wahlkommission hat Personen, gegen deren Aufnahme in die Wählerliste Einspruch erhoben wurde, hievon mittels bescheinigter Postsendung zu verständigen. Einwendungen der Betroffenen können nur berücksichtigt werden, wenn sie bis spätestens am letzten Werktag vor dem Ablauf der Entscheidungsfrist gemäß Abs. 3 bei der Wahlkommission schriftlich einlangen.
-(2) Anträge von Kammermitgliedern auf Aufnahme in die Wählerliste gemäß § 73 Abs. 3 müssen binnen zehn Tagen nach Verlautbarung der Wählerlisten bei der zuständigen Wahlkommission eingelangt sein.
+(2) Anträge von Kammermitgliedern auf ihre Aufnahme in die Wählerliste gemäß § 73 Abs. 3 müssen binnen zehn Tagen nach Verlautbarung der Wählerlisten bei der zuständigen Wahlkommission eingelangt sein.
 (3) Die Wahlkommission hat binnen zehn Tagen nach Ablauf der Frist gemäß Abs. 1 und 2 über die Einsprüche und Anträge zu entscheiden.
 (4) Gegen die Entscheidung der Wahlkommission gemäß Abs. 3 ist ein weiteres ordentliches Rechtsmittel nicht zulässig.
 (5) Bei offensichtlichen Verfahrensfehlern kann die Hauptwahlkommission jedoch eine amtswegige Berichtigung der Entscheidung einer Wahlkommission vornehmen.
-(6) Durch Einsprüche gemäß Abs. 1 oder Anträge gemäß Abs. 2 bedingte Änderungen in der Anzahl der Wahlberechtigten haben keinen Einfluss auf die gemäß § 85 Abs. 3 Z 1 lit. e und f erforderliche Anzahl an Unterstützern.
+(6) Änderungen in der Anzahl der Wahlberechtigten durch Einsprüche oder Anträge auf Aufnahme in die Wählerliste sowie durch natürliche Zu- und Abgänge haben keinen Einfluss auf die gemäß § 84 Abs. 3 Z 1 lit. e und f erforderliche Anzahl an Unterstützern.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40025942","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 88","id":"NOR40078096","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wahlvorschläge
-§ 88. (1) Wählergruppen, die sich an der Wahl beteiligen wollen, haben ihre Wahlvorschläge auf Grund der Inhalte der Wahlkundmachung für die jeweiligen Fachgruppen und Fachvertretungen der Hauptwahlkommission schriftlich vorzulegen. Die Wahlvorschläge müssen bis spätestens sechs Wochen vor dem ersten Wahltag bei der Hauptwahlkommission eingelangt sein. Die Hauptwahlkommission hat den Empfang des Wahlvorschlages unter Angabe des Tages und der Zeit seines Einlangens zu bestätigen.
+**Wahlvorschläge**
+§ 88. (1) Wählergruppen, die sich an der Wahl beteiligen wollen, haben ihre Wahlvorschläge auf Grund der Inhalte der Wahlkundmachung für die jeweiligen Fachgruppen und Fachvertretungen der Hauptwahlkommission schriftlich vorzulegen. Die Wahlvorschläge müssen bis spätestens sechs Wochen vor dem ersten möglichen Wahltag bei der Hauptwahlkommission eingelangt sein. Die Hauptwahlkommission hat den Empfang des Wahlvorschlages unter Angabe des Tages und der Zeit seines Einlangens zu bestätigen.
 (2) Die Wahlvorschläge müssen mindestens einen Bewerber, dürfen aber höchstens doppelt so viele Bewerber, wie Mandate zu vergeben sind, aufweisen. Der jeweilige Bewerber muss für die betreffende Fachorganisation wählbar sein.
 (3) Dem Wahlvorschlag sind anzuschließen:
 - 1. Die Unterstützungserklärungen der Wahlberechtigten mit der Beifügung des Standortes der Berechtigung.
@@ -1045,23 +1041,23 @@ Wahlvorschläge
 (6) Bereits eingereichte gültige Wahlvorschläge bleiben gültig, auch wenn nachträglich eine Verminderung der im Wahlvorschlag bezeichneten Bewerber oder Unterstützer eintritt.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40025943","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 89","id":"NOR40078097","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Prüfung, Abänderung und Verlautbarung der Wahlvorschläge
-§ 89. (1) Die Hauptwahlkommission hat die innerhalb der Einreichungsfrist eingereichten Wahlvorschläge zu prüfen und vorhandene Mängel innerhalb von einer Woche nach Ablauf der Einreichfrist dem Zustellungsbevollmächtigten der Wählergruppe mitzuteilen. Zur Behebung der Mängel ist eine Frist von einer Woche zu setzen. Änderungen im Wahlvorschlag oder dessen Zurückziehung sind spätestens bis zum Ablauf des 36. Tages vor dem ersten Wahltag der Hauptwahlkommission schriftlich anzuzeigen. Änderungen im Wahlvorschlag durch Neuaufnahme von Wahlwerbern und die Zurückziehung des Wahlvorschlages müssen von mehr als der Hälfte der Unterstützer gefertigt sein.
+**Prüfung, Abänderung und Verlautbarung der Wahlvorschläge**
+§ 89. (1) Die Hauptwahlkommission hat die innerhalb der Einreichungsfrist eingereichten Wahlvorschläge zu prüfen und vorhandene Mängel innerhalb von einer Woche nach Ablauf der Einreichfrist dem Zustellungsbevollmächtigten der Wählergruppe mitzuteilen. Zur Behebung der Mängel ist eine Frist von einer Woche zu setzen. Änderungen im Wahlvorschlag oder dessen Zurückziehung sind spätestens bis zum Ablauf des 36. Tages vor dem ersten möglichen Wahltag der Hauptwahlkommission schriftlich anzuzeigen. Änderungen im Wahlvorschlag durch Neuaufnahme von Wahlwerbern und die Zurückziehung des Wahlvorschlages müssen von mehr als der Hälfte der Unterstützer gefertigt sein.
 (2) Wahlvorschläge, die verspätet eingereicht wurden, sowie Wahlvorschläge, die nicht die erforderliche Mindestzahl von Unterschriften von Unterstützern und nicht mindestens einen wählbaren Wahlwerber aufweisen, sind nicht zuzulassen.
 (3) Wird kein Wahlvorschlag eingereicht oder können sämtliche eingereichte Wahlvorschläge wegen Mangelhaftigkeit nicht zugelassen werden, so hat die Hauptwahlkommission über eine neuerliche Wahlausschreibung zu entscheiden.
 (4) Wird nur ein gültiger Wahlvorschlag eingebracht, hat die Hauptwahlkommission von der Fortsetzung des Wahlverfahrens abzusehen, diese Tatsache zu verlautbaren und die Wahlwerber des Wahlvorschlages mit dem Wahltag als gewählt zu erklären.
 (5) Die eingereichten gültigen Wahlvorschläge sind von der Hauptwahlkommission in der von ihr festgestellten Reihenfolge mit fortlaufender Nummerierung der Wahlwerber zu verlautbaren. Die Reihenfolge, in der die Wahlvorschläge zu verlautbaren sind, richtet sich bei jenen Wählergruppen, die im Wirtschaftsparlament der Bundeskammer vertreten sind, nach der Zahl der Mandate, die die Wählergruppe, in deren Nachfolge eine Wählergruppe nunmehr auftritt, bei den letzten Urwahlen im Bereich aller Landeskammern erreicht hat. Die Reihenfolge dieser Wahlvorschläge ist von der Hauptwahlkommission der Bundeskammer für alle Landeskammern verbindlich festzulegen. Die übrigen Wahlvorschläge sind danach entsprechend dem Zeitpunkt ihres Einlangens bei der Geschäftsstelle der Hauptwahlkommission anzuführen.
-(6) Die für die Zurechnung gemäß § 101 Abs. 4 erforderliche Kennzeichnung der einzelnen Bewerber hat bis spätestens eine Woche vor dem ersten Wahltag zu erfolgen.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 78/2006)
 (7) Die Verlautbarung der Wahlvorschläge muss spätestens eine Woche vor dem ersten möglichen Wahltag erfolgen, wobei der Tag der Verlautbarung in der Wahlkundmachung anzuführen ist. Die Wahlvorschläge müssen außerdem während dreier Tage vor dem ersten Wahltag an den in der Wahlkundmachung bezeichneten Stellen zur Einsichtnahme aufliegen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40025944","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 90","id":"NOR40078098","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wahlkarten
+**Wahlkarten**
 § 90. (1) Wahlberechtigte haben, sofern die Wahl nicht auf elektronischem Weg erfolgt, Anspruch auf Ausstellung einer Wahlkarte für die Urwahlen. Mit der Wahlkarte ist die Berechtigung zur Stimmabgabe verbunden.
-(2) Wahlkartenwähler haben die Wahlkarte samt den Wahlunterlagen an die zuständige Hauptwahlkommission oder an die von dieser bestimmten Stelle rückzuübermitteln. Die Wahlkarte muss spätestens am vorletzten Werktag vor dem ersten möglichen Wahltag bei der zuständigen Hauptwahlkommission oder der von dieser bestimmten Stelle eingelangt sein, widrigenfalls sie nicht berücksichtigt wird.
+(2) Wahlkartenwähler haben die Wahlkarte samt den Wahlunterlagen an die zuständige Hauptwahlkommission oder an die von dieser bestimmten Stelle rückzuübermitteln. Die Wahlkarte muss spätestens am vorletzten Werktag vor dem ersten möglichen Wahltag bei der zuständigen Hauptwahlkommission oder der von dieser bestimmten Stelle eingelangt sein, widrigenfalls sie nicht berücksichtigt wird. Wird ein zentrales Abstimmungsverzeichnis benutzt, kann die Hauptwahlkommission auch beschließen, dass die Wahlkarte spätestens am letzten Wahltag bei der zuständigen Hauptwahlkommission oder der von dieser bestimmten Stelle eingelangt sein muss.
 (3) In der Wahlordnung sind die näheren Bestimmungen über die Wahlkarten und die Durchführung der Wahlkartenwahl zu treffen.
 
 ## § 91
@@ -1128,13 +1124,13 @@ Wahlkarten
 - e) die Anzahl der auf die einzelnen Bewerber entfallenden gültigen Vorzugsstimmen.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40025951","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 97","id":"NOR40078099","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Mandatsermittlung und Verlautbarung des Wahlergebnisses
+**Mandatsermittlung und Verlautbarung des Wahlergebnisses**
 § 97. (1) Die Hauptwahlkommission hat die auf die einzelnen Wahlvorschläge entfallenden Mandate zu ermitteln.
 (2) Die Mandate sind auf Grund der Wahlzahl zuzuteilen. Die Wahlzahl ist zu ermitteln, indem die Summen der für die einzelnen Wahlvorschläge abgegebenen gültigen Stimmen, nach ihrer Größe geordnet, nebeneinander geschrieben werden. Unter jede dieser Summen ist die Hälfte, darunter das Drittel, das Viertel und je nach Bedarf noch weitere folgende Teilzahlen zu schreiben. Auch Bruchteile von Zahlen sind zu berücksichtigen. Als Wahlzahl gilt, nach der Größe fallend, die Sovielte der angeschriebenen Zahlen, wie Mitglieder in das betreffende Organ zu wählen sind.
 (3) Jede Wählergruppe erhält so viele Mandate, wie die Wahlzahl in ihrer Stimmensumme enthalten ist. Wenn nach dieser Berechnung zwei Wählergruppen auf ein Mandat den gleichen Anspruch haben, so entscheidet das Los.
-(4) Hat eine Wählergruppe auf Grund der Zuteilung gemäß der Abs. 2 und 3 kein Mandat erhalten, gilt, wenn auf sie zumindest fünf Prozent der abgegebenen gültigen Stimmen entfallen, der erstgereihte Bewerber als gewählt. Die vorstehende Bestimmung gilt nicht für die Wahl der Fachvertreter. Das Mandat wird der im Wahlkatalog festgelegten Mandatszahl hinzugeschlagen.
+(4) Hat eine Wählergruppe auf Grund der Zuteilung gemäß der Abs. 2 und 3 kein Mandat erhalten, gilt, wenn auf sie zumindest fünf Prozent der abgegebenen gültigen Stimmen entfallen, der erstgereihte Bewerber als gewählt. Die vorstehende Bestimmung gilt bei der Wahl der Fachvertreter erst ab einer Mandatszahl von fünf. Das Mandat wird der im Wahlkatalog festgelegten Mandatszahl hinzugeschlagen.
 (5) Haben mehrere Wählergruppen Anspruch auf das Minderheitenmandat gemäß Abs. 4 gilt dieses Recht nur für die stimmenstärkste Wählergruppe. Bei einer Stimmengleichheit mehrerer Wählergruppen entscheidet das Los.
 (6) Einem Mandatar gemäß den Bestimmungen der Abs. 4 und 5 steht das Wahlrecht bei der Wahl gemäß § 99 nur zu, wenn die Anzahl der auf die Wählergruppe entfallenden gültigen Stimmen mehr als zehn Prozent betrug.
 (7) Die Gesamtzahl der auf jeden Bewerber entfallenden Vorzugsstimmen hat die Wahlkommission zu ermitteln. Nach Feststellung der Anzahl der auf jede Wählergruppe entfallenden Mandate richtet sich die Reihenfolge der Zuweisung der Mandate vorerst nach der Reihenfolge der Bewerber auf dem Wahlvorschlag. Bewerbern, die nicht bereits auf Grund des Wahlvorschlages als gewählt erscheinen, deren Vorzugsstimmen aber zumindest eine Anzahl erreichen, die der Wahlzahl entspricht, ist ein Mandat zuzuweisen. Sie verdrängen den oder die bei der ursprünglichen Mandatszuweisung nach dem Wahlvorschlag zuletzt zu berücksichtigenden Bewerber, sofern die Vorzugsstimmen solcher Bewerber nicht ebenfalls die Wahlzahl erreichen oder übersteigen. Innerhalb dieser zusätzlich zu berücksichtigenden Vorzugsstimmenträger wird nach der Anzahl der Vorzugsstimmen gereiht, wobei der Höchstzahl der Vorzugsstimmen jeweils die nächstniedrigere Anzahl folgt. Bei Gleichheit der Vorzugsstimmen ist für die Reihung die ursprüngliche Reihenfolge der Bewerber auf dem Wahlvorschlag maßgebend. Die Reihenfolge der Bewerber ohne eine für die Vorreihung ausreichende Anzahl von Vorzugsstimmen richtet sich nach der Reihung auf dem Wahlvorschlag.
@@ -1152,15 +1148,14 @@ Mandatsermittlung und Verlautbarung des Wahlergebnisses
 (6) Die Bestimmung des § 76 Abs. 2 gilt sinngemäß.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40025956","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 99","id":"NOR40078100","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wahl des Obmannes der Fachgruppe und seiner Stellvertreter sowie
-der Vorsitzenden der Fachvertreter
+**Wahl des Obmannes der Fachgruppe und seiner Stellvertreter sowie der Vorsitzenden der Fachvertreter**
 § 99. (1) Nach der Verlautbarung des endgültigen Wahlergebnisses ist die Wahl des Obmannes und seiner beiden Stellvertreter durch die Mitglieder des Fachgruppenausschusses und die Wahl des Vorsitzenden der Fachvertreter durch die Fachvertreter durchzuführen.
 (2) Wählbar sind nur die Mitglieder des Fachgruppenausschusses (die Fachvertreter).
 (3) Der Wahlleiter darf dem jeweiligen Fachgruppenausschuss (den Fachvertretern) nicht als Mitglied angehören.
 (4) Zur Erstattung eines Wahlvorschlags ist jedes Mitglied eines Fachgruppenausschusses berechtigt, sofern die Zustimmung von mehr als der Hälfte jener Mitglieder des Fachgruppenausschusses, die seiner Wählergruppe angehören, nachgewiesen wird; dies gilt sinngemäß auch für die Wahl des Vorsitzenden der Fachvertreter. Jeder Bewerber kann nur in einem Wahlvorschlag aufscheinen.
-(5) Liegt nur ein Wahlvorschlag vor, so entfällt jede weitere Wahlhandlung und die vorgeschlagenen Bewerber gelten als gewählt.
+(5) Liegt nur ein Wahlvorschlag vor, so entfällt jede weitere Wahlhandlung und die vorgeschlagenen Bewerber gelten als gewählt. Für die Mandatsermittlung bei einer Wahl gilt die Bestimmung des § 97 Abs. 3 sinngemäß.
 (6) Das Wahlergebnis ist von der Hauptwahlkommission zu verlautbaren.
 (7) § 98 gilt mit der Maßgabe, dass das Wahlergebnis von den Zustellungsbevollmächtigten der im Fachgruppenausschuss oder bei den Fachvertretern vertretenen Wählergruppen beeinsprucht werden kann.
 
@@ -1174,20 +1169,20 @@ der Vorsitzenden der Fachvertreter
 (4) Werden Berufsgruppen innerhalb bestehender Fachverbände umgegliedert, hat die Hauptwahlkommission der Bundeskammer zu prüfen, ob eine Vertretung der umgegliederten Berufsgruppe im neuen Fachverband und in den betreffenden Fachgruppen (Fachvertretungen) durch andere Maßnahmen insbesondere durch Nachbesetzungen gemäß § 115 gewährleistet werden kann. Liegen diese Voraussetzungen nicht vor, hat die Hauptwahlkommission der Bundeskammer nach Befragung der Landeskammern eine Neuwahl gemäß Abs. 1 und 2 anzuordnen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40025959","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 101","id":"NOR40078101","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-5. Abschnitt
-Sparten der Landeskammern
-Besetzung der Spartenvertretungen
+**5. Abschnitt**
+**Sparten der Landeskammern**
+**Besetzung der Spartenvertretungen**
 § 101. (1) Die Hauptwahlkommission hat die Mandate der Mitglieder der Spartenvertretungen zu besetzen.
-(2) Die Zustellungsbevollmächtigten jener Wählergruppen, die in der betreffenden Sparte zumindest einen gültigen Wahlvorschlag für die Urwahlen eingebracht haben, können in sinngemäßer Anwendung der Bestimmungen der §§ 84 Abs. 3 Z 5 lit. b, 85 Abs. 3 bis 6 und 88 spätestens vier Wochen vor dem ersten möglichen Wahltag einen Besetzungsvorschlag bei der Hauptwahlkommission einreichen. Die Zurückziehung eines eingebrachten Besetzungsvorschlages durch den Zustellungsbevollmächtigten ist bis spätestens zehn Tage vor dem ersten möglichen Wahltag möglich.
-(3) Die Zustellungsbevollmächtigten jener Wählergruppen, die berechtigt sind einen Besetzungsvorschlag gemäß Abs. 2 einzureichen, können der Hauptwahlkommission bis spätestens eine Woche vor dem ersten möglichen Wahltag auch mitteilen, dass die Wählergruppe
-- a) sich für die Besetzung der Spartenvertretung mit einer anderen Wählergruppe vereinigt oder
-- b) (die) Mandate, die sie bei der Urwahl in der betreffenden Sparte erreicht, einer oder mehreren anderen Wählergruppe(n), die einen Besetzungsvorschlag eingebracht hat (haben), zurechnen lässt.
-(4) Für den Fall, dass vom Zustellungsbevollmächtigten eine Zurechnungserklärung gemäß Abs. 3 lit. b abgegeben wird, hat dieser, wenn für die betreffende Fachgruppe (Fachvertretung) mehrere gültige Wahlvorschläge eingebracht wurden, auf dem Wahlvorschlag für die Fachgruppe (Fachvertretung) bei jedem Bewerber anzuführen, welcher der Wählergruppen er zuzurechnen ist. Wird eine solche Kennzeichnung der einzelnen Bewerber im Wahlvorschlag für die Fachgruppe (Fachvertretung) nicht bis spätestens eine Woche vor dem ersten möglichen Wahltag durchgeführt, ist die abgegebene Zurechnungserklärung für die betreffende Fachgruppe (Fachvertretung) ungültig.
+(2) Die Zustellungsbevollmächtigten jener Wählergruppen, die bei den Urwahlen in der betreffenden Sparte zumindest ein Mandat erreicht haben, können in sinngemäßer Anwendung der Bestimmungen der §§ 85 Abs. 3 bis 6 und 88 spätestens zwei Wochen nach dem letzten Wahltag einen Besetzungsvorschlag bei der Hauptwahlkommission einreichen.
+(3) Die Zustellungsbevollmächtigten jener Wählergruppen, die berechtigt sind einen Besetzungsvorschlag gemäß Abs. 2 einzureichen, können der Hauptwahlkommission aber auch mitteilen, dass die Wählergruppe
+- a) sich für die Besetzung der Spartenvertretung mit einer anderen Wählergruppe vereinigt und dass von dieser (vereinigten) Wählergruppe ein Besetzungsvorschlag eingebracht wird oder
+- b) das Mandat (die Mandate), welche(s) sie bei der Urwahl in der betreffenden Sparte erreicht hat, einer oder mehreren anderen Wählergruppe(n), die einen Besetzungsvorschlag eingebracht hat (haben), zurechnen lässt.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 78/2006)
 (5) Eine Fachgruppe (Fachvertretung) soll höchstens durch zwei Mitglieder in der Spartenvertretung vertreten sein.
-(6) Die Hauptwahlkommission hat nach Ende der Einreichfrist die Besetzungsvorschläge in sinngemäßer Anwendung der Bestimmungen des § 89 zu prüfen und zu verlautbaren. Die vom Zustellungsbevollmächtigten gemäß Abs. 4 vorgenommene Kennzeichnung der einzelnen Bewerber ist jedoch nicht zu verlautbaren.
-(7) Nach Abschluss der Ermittlung der Ergebnisse der Urwahlen gemäß § 97 hat die Hauptwahlkommission den Wählergruppen, die Besetzungsvorschläge eingebracht haben, die Mandate zuzuteilen. Von einem Zustellungsbevollmächtigten gemäß Abs. 3 lit. b mitgeteilte Zurechnungen sind zu berücksichtigen. Die Anzahl der auf die einzelnen Wählergruppen bei den Urwahlen in der betreffenden Sparte entfallenen Mandate entspricht dabei der Anzahl der abgegebenen gültigen Stimmen.
+(6) Die Hauptwahlkommission hat nach Ende der Einreichfrist die Besetzungsvorschläge in sinngemäßer Anwendung der Bestimmungen des § 89 zu prüfen.
+(7) Die Hauptwahlkommission hat den Wählergruppen, die Besetzungsvorschläge eingebracht haben, die Mandate zuzuteilen. Von einem Zustellungsbevollmächtigten gemäß Abs. 3 lit. b mitgeteilte Zurechnungen sind zu berücksichtigen. Die Anzahl der auf die einzelnen Wählergruppen bei den Urwahlen in der betreffenden Sparte entfallenen Mandate entspricht dabei der Anzahl der abgegebenen gültigen Stimmen.
 (8) Hat eine Wählergruppe, die für die Urwahlen der betreffenden Sparte zumindest einen gültigen Wahlvorschlag und einen Besetzungsvorschlag für die Spartenvertretung eingebracht hat, auf Grund der Zuteilung gemäß Abs. 7 kein Mandat erhalten, gilt (gelten), wenn auf sie zumindest 7,5 Prozent von allen bei den Urwahlen der betreffenden Sparte zu vergebenden Mandate entfallen, der erstgereihte, bei einer Anzahl von mehr als 11,5 Prozent der Mandate die beiden erstgereihten Bewerber als gewählt.
 (9) Hat eine Spartenvertretung höchstens zwölf Mitglieder, so gilt das Minderheitenrecht gemäß Abs. 8 auch bei einem Mandatsanteil von mehr als 11,5 Prozent nur für ein Mitglied.
 (10) Das Minderheitenrecht gemäß der Abs. 7 bis 9 steht einer Wählergruppe nicht zu, wenn sie sich für die Besetzung der Spartenvertretung mit einer anderen Wählergruppe vereint. Bei der Berechnung der Gesamtzahl an Mandaten einer Wählergruppe für das Minderheitenrecht gemäß der Abs. 7 bis 9 sind weiters jene Mandate nicht zu zählen, die sie für die Besetzung der Spartenvertretung einer anderen Wählergruppe zurechnen ließ.
@@ -1196,24 +1191,26 @@ Besetzung der Spartenvertretungen
 (13) § 98 gilt sinngemäß.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40025960","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 102","id":"NOR40078102","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Bestellung weiterer Mitglieder der Spartenkonferenz
-§ 102. (1) Wählergruppen, die in der Spartenkonferenz nicht im Verhältnis der bei den Urwahlen der betreffenden Sparte erreichten Mandate vertreten sind, können so viele weitere Mitglieder in die Spartenkonferenz entsenden, wie dies diesem Verhältnis entspricht.
-(2) Die Mandatszahl für die Ermittlung der weiteren Vertreter in einer Spartenkonferenz ergibt sich aus der Summe der Anzahl der
-- a) Obmänner der Fachgruppen (Vorsitzende der Fachvertreter) der betreffenden Sparte und
-- b) Mitglieder der betreffenden Spartenvertretung.
-(3) Das Entsendungsrecht gemäß Abs. 1 steht einer Wählergruppe nicht zu, wenn sie sich für die Besetzung der Spartenvertretung mit einer anderen Wählergruppe vereint. Bei der Berechnung der Gesamtzahl an Mandaten einer Wählergruppe für das Entsendungsrecht gemäß Abs. 1 sind weiters jene Mandate nicht zu zählen, die sie für die Besetzung der Spartenvertretung einer anderen Wählergruppe zurechnen ließ.
-(4) Die Vertretungsrechte jener Wählergruppen, die in der Spartenkonferenz bereits entsprechend dem Verhältnis gemäß Abs. 1 oder stärker vertreten sind, werden durch das Entsendungsrecht gemäß Abs. 1 nicht geschmälert.
-(5) Die von den Wählergruppen entsandten Mitglieder müssen in eine der Fachgruppen (Fachvertretungen) der betreffenden Sparte wählbar sein. Sie sind von der Wählergruppe binnen einer Woche nach der Verlautbarung der Wahlen gemäß § 99 der Hauptwahlkommission mitzuteilen und von dieser zu bestellen und zu verlautbaren.
-(6) § 98 gilt sinngemäß.
+**Besetzung der Spartenkonferenz**
+§ 102. (1) Die Hauptwahlkommission hat die Mandate der Mitglieder der Spartenkonferenzen zu besetzen.
+(2) Die Zustellungsbevollmächtigten jener Wählergruppen, die bei den Urwahlen in der betreffenden Sparte zumindest ein Mandat erreicht haben, können in sinngemäßer Anwendung der Bestimmungen der §§ 85 Abs. 3 bis 6 und 88 spätestens zwei Wochen nach dem letzten Wahltag einen Besetzungsvorschlag bei der Hauptwahlkommission einreichen.
+(3) Die Zustellungsbevollmächtigten jener Wählergruppen, die berechtigt sind einen Besetzungsvorschlag gemäß Abs. 2 einzureichen, können der Hauptwahlkommission statt der Einreichung eines Besetzungsvorschlages aber auch mitteilen, dass die Wählergruppe
+- a) sich für die Besetzung der Spartenkonferenz mit einer anderen Wählergruppe vereinigt und dass von dieser (vereinigten) Wählergruppe ein Besetzungsvorschlag eingebracht wird oder
+- b) das Mandat (die Mandate), welche(s) sie bei der Urwahl in der betreffenden Sparte erreicht hat, einer oder mehreren anderen Wählergruppe(n), die einen Besetzungsvorschlag eingebracht hat (haben), zurechnen lässt.
+(4) Die Hauptwahlkommission hat nach Ende der Einreichfrist die Besetzungsvorschläge in sinngemäßer Anwendung der Bestimmungen des § 89 zu prüfen.
+(5) Die Hauptwahlkommission hat den Wählergruppen, die Besetzungsvorschläge eingebracht haben, die Mandate zuzuteilen. Von einem Zustellungsbevollmächtigten gemäß Abs. 3 lit. b mitgeteilte Zurechnungen sind zu berücksichtigen. Die Anzahl der auf die einzelnen Wählergruppen bei den Urwahlen in der betreffenden Sparte entfallenen Mandate entspricht dabei der Anzahl der abgegebenen gültigen Stimmen.
+(6) Die Bestimmungen des § 101 Abs. 8 bis 12 gelten sinngemäß.
+(7) Einem Minderheitenmandatar gemäß den Bestimmungen des Absatzes 6 steht das Wahlrecht bei der Wahl gemäß § 103 nur zu, wenn der Prozentsatz der auf die Wählergruppe entfallenden Mandate mehr als 11,5 Prozent betrug.
+(8) § 98 gilt sinngemäß.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40025962","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 103","id":"NOR40078103","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wahl des Spartenobmannes und seiner Stellvertreter
-§ 103. (1) Nach der Verlautbarung der Wahlen gemäß § 99 und der Bestellung gemäß § 102 ist von den Mitgliedern der Spartenkonferenz die Wahl des Spartenobmannes und seiner beiden Stellvertreter durchzuführen.
-(2) Wählbar sind nur Personen, die der jeweiligen Spartenvertretung angehören.
+**Wahl des Spartenobmannes und seiner Stellvertreter**
+§ 103. (1) Nach der Verlautbarung der Mitglieder der Spartenkonferenz gemäß § 102 ist von diesen die Wahl des Spartenobmannes und seiner beiden Stellvertreter durchzuführen.
+(2) Wählbar sind nur die Mitglieder der jeweiligen Spartenkonferenz.
 (3) Die Bestimmungen des § 99 Abs. 3 bis 7 gelten sinngemäß.
 
 ## § 104
@@ -1257,24 +1254,25 @@ Wahl des Spartenobmannes und seiner Stellvertreter
 (8) § 98 gilt sinngemäß.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40025968","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 107","id":"NOR40078104","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-7. Abschnitt
-Fachverbände
-Besetzung der Fachverbandsausschüsse
+**7. Abschnitt**
+**Fachverbände**
+**Besetzung der Fachverbandsausschüsse**
 § 107. (1) Die Hauptwahlkommission der Bundeskammer hat für die Einreichung der Besetzungsvorschläge einen zeitlichen Rahmen von einer Woche festzusetzen und hat diesen zumindest zwölf Wochen vor den Urwahlen den Hauptwahlkommissionen der Landeskammern mitzuteilen.
-(2) Die Zustellungsbevollmächtigten jener Wählergruppen, die bei den Urwahlen der in den Wirkungsbereich des jeweiligen Fachverbandes fallenden Fachgruppen (Fachvertretungen) Mandate erreicht haben, können innerhalb des zeitlichen Rahmens gemäß Abs. 1 einen Besetzungsvorschlag für den Fachverbandsausschuss einreichen. Für die Einreichung der Besetzungsvorschläge gelten die Bestimmungen der §§ 85 Abs. 3 bis 6 und 88 sinngemäß.
+(2) Die Zustellungsbevollmächtigten jener Wählergruppen, die bei den Urwahlen der in den Wirkungsbereich des jeweiligen Fachverbandes fallenden Fachgruppen (Fachvertretungen) Mandate erreicht haben, können innerhalb des zeitlichen Rahmens gemäß Abs. 1 einen Besetzungsvorschlag für den Fachverbandsausschuss einreichen. Für die Einreichung der Besetzungsvorschläge gelten die Bestimmungen der §§ 85 Abs. 3 bis 6 und 88 sinngemäß. Hat eine Wählergruppe eine Bundesorganisation, ist der Besetzungsvorschlag von dieser einzubringen.
 (3) Die Zustellungsbevollmächtigten jener Wählergruppen, die berechtigt sind einen Besetzungsvorschlag gemäß Abs. 2 einzureichen, können der Hauptwahlkommission der Bundeskammer auch mitteilen, dass die Wählergruppe
-- a) sich für die Besetzung des Fachverbandsausschusses mit einer anderen Wählergruppe vereinigt und diese einen Besetzungsvorschlag einbringt oder
-- b) (die) erreichte(n) Mandate einer oder mehreren anderen Wählergruppe(n) zurechnen lässt.
-Die Mitteilung gemäß lit. a) muss spätestens zum Beginn, die Mitteilung gemäß lit. b spätestens zum Ablauf der gemäß Abs. 1 festgesetzten Einreichfrist für Besetzungsvorschläge bei der Hauptwahlkommission der Bundeskammer eingelangt sein.
+- a) sich für die Besetzung des Fachverbandsausschusses mit einer anderen Wählergruppe vereinigt und dass von dieser (vereinigten) Wählergruppe ein Besetzungsvorschlag eingebracht wird oder
+- b) das Mandat (die Mandate), welche(s) sie bei der Urwahl in den betreffenden Fachgruppen (Fachvertretungen) erreicht hat, einer oder mehreren anderen Wählergruppe(n), die einen Besetzungsvorschlag eingebracht hat (haben), zurechnen lässt.
+Die Mitteilung gemäß lit. a muss spätestens zum Beginn, die Mitteilung gemäß lit. b spätestens zum Ablauf der gemäß Abs. 1 festgesetzten Einreichfrist für Besetzungsvorschläge bei der Hauptwahlkommission der Bundeskammer eingelangt sein.
 (4) Die Hauptwahlkommission der Bundeskammer hat die Besetzungsvorschläge zu prüfen und vorhandene Mängel innerhalb einer Woche nach Ablauf der Einreichfrist dem Zustellungsbevollmächtigten der Wählergruppe mitzuteilen. Zur Behebung der Mängel ist eine Frist von einer Woche zu setzen.
-(5) Die Hauptwahlkommission der Bundeskammer hat nach Abschluss der Mängelbehebung gemäß Abs. 4 den Wählergruppen die Mandate zuzuteilen. Von einem Zustellungsbevollmächtigten gemäß Abs. 3 lit. b mitgeteilte Zurechnungen sind zu berücksichtigen.
-(6) Hat eine Wählergruppe, die für den Fachverbandsausschuss einen Besetzungsvorschlag eingebracht hat, auf Grund der Zuteilung gemäß Abs. 5 kein Mandat erhalten, gilt (gelten) wenn auf sie zumindest fünf Prozent von allen bei den Urwahlen der Fachorganisationen des betreffenden Fachverbandes zu vergebenden Mandate entfallen, der erstgereihte, bei einer Anzahl von mehr als neun Prozent der Mandate die beiden erstgereihten Bewerber als gewählt.
-(7) Das Minderheitenrecht gemäß Abs. 6 steht der betreffenden Wählergruppe nicht zu, wenn sie sich für die Besetzung des Fachverbandsausschusses mit einer anderen Wählergruppe vereint. Bei der Berechnung der Gesamtzahl an Mandaten einer Wählergruppe für das Minderheitenrecht gemäß Abs. 6 sind weiters jene Mandate nicht zu zählen, die sie einer anderen Wählergruppe zurechnen ließ.
-(8) Die Minderheitenmandate gemäß Abs. 6 werden der im Wahlkatalog festgelegten Mandatszahl hinzugeschlagen.
-(9) Die Hauptwahlkommission hat die Namen der Mitglieder der Fachverbandsausschüsse zu verlautbaren.
-(10) § 98 gilt sinngemäß.
+(5) Die Hauptwahlkommission der Bundeskammer hat nach Abschluss der Mängelbehebung gemäß Abs. 4 den Wählergruppen die Mandate zuzuteilen. Von den Zustellungsbevollmächtigten gemäß Abs. 3 lit. b mitgeteilte Zurechnungen sind ebenso zu berücksichtigen wie die Zurechnung der Obmänner der zugehörigen Fachgruppen (Vorsitzende der Fachvertreter) zu der betreffenden Wählergruppe. Wird von einer Wählergruppe, der ein Fachgruppenobmann (Vorsitzender der Fachvertreter) angehört, kein Besetzungsvorschlag eingereicht oder steht der betreffenden Wählergruppe aufgrund des Ermittlungsverfahrens kein Mandat zu, gehört der betreffende Fachgruppenobmann (Vorsitzende der Fachvertreter) dennoch dem Fachverbandsausschuss an; das Mandat eines solchen Fachgruppenobmannes (Vorsitzenden einer Fachvertretung) ist in diesen Fällen der im Wahlkatalog festgesetzten Mandatszahl hinzuzuschlagen.
+(6) Ist eine Wählergruppe durch ihre Fachgruppenobmänner (Vorsitzende der Fachvertreter) im Fachverbandsausschuss stärker vertreten als dies der Mandatszuteilung gemäß Abs. 5 entspricht, wird das Recht dieser Wählergruppe nicht geschmälert; diese(s) Mandat (e) ist (sind) der Mandatszahl im Wahlkatalog hinzuzuschlagen.
+(7) Hat eine Wählergruppe, die für den Fachverbandsausschuss einen Besetzungsvorschlag eingebracht hat, auf Grund der Zuteilung gemäß der Abs. 5 und 6 kein Mandat erhalten, gilt (gelten) wenn auf sie zumindest fünf Prozent von allen bei den Urwahlen der Fachorganisationen des betreffenden Fachverbandes zu vergebenden Mandate entfallen, der erstgereihte, bei einer Anzahl von mehr als neun Prozent der Mandate die beiden erstgereihten Bewerber als gewählt.
+(8) Das Minderheitenrecht gemäß Abs. 7 steht der betreffenden Wählergruppe nicht zu, wenn sie sich für die Besetzung des Fachverbandsausschusses mit einer anderen Wählergruppe vereint. Bei der Berechnung der Gesamtzahl an Mandaten einer Wählergruppe für das Minderheitenrecht gemäß Abs. 7 sind weiters jene Mandate nicht zu zählen, die sie einer anderen Wählergruppe zurechnen ließ.
+(9) Die Minderheitenmandate gemäß Abs. 7 werden der im Wahlkatalog festgelegten Mandatszahl hinzugeschlagen.
+(10) Die Hauptwahlkommission hat die Namen der Mitglieder der Fachverbandsausschüsse zu verlautbaren.
+(11) § 98 gilt sinngemäß.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40025980","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -1284,39 +1282,41 @@ Die Mitteilung gemäß lit. a) muss spätestens zum Beginn, die Mitteilung gemä
 (2) Die Bestimmungen des § 99 Abs. 2 bis 7 gelten sinngemäß.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40025982","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 109","id":"NOR40078105","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-8. Abschnitt
-Sparten der Bundeskammer
-Besetzung der Spartenvertretungen
+**8. Abschnitt**
+**Sparten der Bundeskammer**
+**Besetzung der Spartenvertretungen**
 § 109. (1) Die Hauptwahlkommission der Bundeskammer hat die Mandate der Mitglieder der Spartenvertretungen der Bundeskammer zu besetzen.
-(2) Die Zustellungsbevollmächtigten jener Wählergruppen, die in der betreffenden Sparte zumindest einen gültigen Wahlvorschlag für die Urwahlen eingebracht haben, können in sinngemäßer Anwendung der Bestimmungen der §§ 84 Abs. 3 Z 5 lit. b, 85 Abs. 3 bis 6 und 88 spätestens vier Wochen vor dem ersten möglichen Wahltag einen Besetzungsvorschlag bei der Hauptwahlkommission der Bundeskammer einreichen. Die Zurückziehung eines eingebrachten Besetzungsvorschlages durch den Zustellungsbevollmächtigten ist bis spätestens zehn Tage vor dem ersten Wahltag möglich.
-(3) Die Zustellungsbevollmächtigten jener Wählergruppen, die berechtigt sind, einen Besetzungsvorschlag gemäß Abs. 2 einzureichen, können der Hauptwahlkommission der Bundeskammer bis spätestens eine Woche vor dem ersten möglichen Wahltag auch mitteilen, dass die Wählergruppe
-- a) sich für die Besetzung der Spartenvertretung mit einer anderen Wählergruppe vereinigt und diese einen Besetzungsvorschlag einbringt oder
-- b) (die) Mandat(e), die sie bei der Urwahl in der betreffenden Sparte erreicht, einer oder mehreren anderen Wählergruppe(n) die einen Besetzungsvorschlag eingebracht hat (haben), zurechnen lässt.
+(2) Die Zustellungsbevollmächtigten jener Wählergruppen, die bei den Urwahlen in der betreffenden Sparte zumindest ein Mandat erreicht haben, können in sinngemäßer Anwendung der Bestimmungen der §§ 85 Abs. 3 bis 6 und 88 spätestens sechs Wochen nach dem letzten Wahltag einen Besetzungsvorschlag bei der Hauptwahlkommission der Bundeskammer einreichen. Hat eine Wählergruppe eine Bundesorganisation, ist der Besetzungsvorschlag von dieser einzubringen.
+(3) Die Zustellungsbevollmächtigten jener Wählergruppen, die berechtigt sind, einen Besetzungsvorschlag gemäß Abs. 2 einzureichen, können der Hauptwahlkommission der Bundeskammer aber auch mitteilen, dass die Wählergruppe
+- a) sich für die Besetzung der Spartenvertretung mit einer anderen Wählergruppe vereinigt und dass von dieser (vereinigten) Wählergruppe ein Besetzungsvorschlag eingebracht wird oder
+- b) das Mandat (die Mandate), welche(s) sie bei der Urwahl in der betreffenden Sparte erreicht hat, einer oder mehreren anderen Wählergruppe(n), die einen Besetzungsvorschlag eingebracht hat (haben), zurechnen lässt.
 (4) Die Bestimmungen des § 101 Abs. 4 bis 12 gelten sinngemäß mit der Maßgabe, dass einer Wählergruppe das erste Minderheitenmandat gemäß § 101 Abs. 8 bereits bei fünf Prozent der Mandate, das zweite Minderheitenmandat bei mehr als neun Prozent der Mandate zusteht; das Minderheitenrecht gemäß § 101 Abs. 9 steht bei einer Spartenvertretung von höchstens zwölf Mitgliedern auch bei einem Mandatsanteil von mehr als neun Prozent nur für ein Mitglied zu.
 (5) § 98 gilt sinngemäß.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40025983","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 110","id":"NOR40078106","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Bestellung weiterer Mitglieder der Spartenkonferenz der
-Bundeskammer
-§ 110. (1) Wählergruppen, die in der Spartenkonferenz nicht im Verhältnis der bei den Urwahlen der betreffenden Sparte im Bereich aller Landeskammern erreichten Mandate vertreten sind, können so viele weitere Mitglieder in die Spartenkonferenz entsenden, wie dies diesem Verhältnis entspricht.
-(2) Die Mandatszahl für die Ermittlung der weiteren Vertreter in einer Spartenkonferenz ergibt sich aus der Summe der Anzahl der
-- a) Fachverbandsobmänner der betreffenden Sparte,
-- b) Spartenobmänner der Landeskammern der betreffenden Sparte und
-- c) Mitglieder der betreffenden Spartenvertretung der Bundeskammer.
-(3) Die Bestimmungen des § 102 Abs. 3 und 4 gelten sinngemäß.
-(4) Die Bestimmung des § 102 Abs. 5 gilt sinngemäß mit der Maßgabe, dass die Mitteilung der Wählergruppe an die Hauptwahlkommission der Bundeskammer binnen einer Woche nach der Verlautbarung der Wahlen gemäß §§ 103 und 108 zu erfolgen hat.
-(5) § 98 gilt sinngemäß.
+**Besetzung der Spartenkonferenz der Bundeskammer**
+§ 110. (1) Die Hauptwahlkommission der Bundeskammer hat die Mandate der Spartenkonferenzen der Bundeskammer zu besetzen.
+(2) Die Zustellungsbevollmächtigten jener Wählergruppen, die bei den Urwahlen in der betreffenden Sparte zumindest ein Mandat erreicht haben, können in sinngemäßer Anwendung der Bestimmungen der §§ 85 Abs. 3 bis 6 und 88 spätestens sechs Wochen nach dem letzten Wahltag einen Besetzungsvorschlag bei der Hauptwahlkommission der Bundeskammer einreichen. Hat eine Wählergruppe eine Bundesorganisation, ist der Besetzungsvorschlag von dieser einzubringen.
+(3) Die Zustellungsbevollmächtigten jener Wählergruppen, die berechtigt sind einen Besetzungsvorschlag gemäß Abs. 2 einzureichen, können der Hauptwahlkommission statt der Einreichung eines Besetzungsvorschlages aber auch mitteilen, dass die Wählergruppe
+- a) sich für die Besetzung der Spartenkonferenz der Bundeskammer mit einer anderen Wählergruppe vereinigt und dass von dieser (vereinigten) Wählergruppe ein Besetzungsvorschlag eingebracht wird oder
+- b) das Mandat (die Mandate), welche(s) sie bei der Urwahl in der betreffenden Sparte erreicht hat, einer oder mehreren anderen Wählergruppe(n), die einen Besetzungsvorschlag eingebracht hat (haben), zurechnen lässt.
+(4) Die Bestimmungen des § 101 Abs. 5 bis 7 gelten sinngemäß.
+(5) Hat eine Wählergruppe, die für die Spartenkonferenz der Bundeskammer einen Besetzungsvorschlag eingebracht hat, aufgrund der Zuteilung der Hauptwahlkommission gemäß Abs. 4 kein Mandat erhalten, gilt (gelten), wenn auf sie zumindest fünf Prozent von allen bei den Urwahlen der betreffenden Sparte zu vergebenden Mandate entfallen, der erstgereihte, bei einer Anzahl von mehr als neun Prozent der Mandate die beiden erstgereihten Bewerber als gewählt.
+(6) Hat eine Spartenkonferenz der Bundeskammer höchstens 12 Mitglieder, so gilt das Minderheitenrecht gemäß Abs. 5 auch bei einem Mandatsanteil von mehr als neun Prozent nur für ein Mitglied.
+(7) Die Bestimmungen des § 101 Abs. 10 bis 12 gelten sinngemäß.
+(8) Einem Minderheitenmandatar gemäß den Bestimmungen der Abs. 5 und 6 steht das Wahlrecht bei einer Wahl gemäß § 111 nur zu, wenn der Prozentsatz der auf die Wählergruppe entfallenden Mandate mehr als neun Prozent betrug.
+(9) § 98 gilt sinngemäß.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40025984","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 111","id":"NOR40078107","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Wahl des Spartenobmannes der Bundeskammer und seiner Stellvertreter
-§ 111. (1) Nach der Verlautbarung der Besetzungen gemäß § 109 und der Bestellungen gemäß § 110 ist von den Mitgliedern der Spartenkonferenz die Wahl des Spartenobmannes der Bundeskammer und seiner beiden Stellvertreter durchzuführen.
-(2) Wählbar sind nur Personen, die der jeweiligen Spartenvertretung der Bundeskammer angehören.
+**Wahl des Spartenobmannes der Bundeskammer und seiner Stellvertreter**
+§ 111. (1) Nach der Verlautbarung der Mitglieder der Spartenkonferenz gemäß § 110 ist von diesen die Wahl des Spartenobmannes und seiner beiden Stellvertreter durchzuführen.
+(2) Wählbar sind nur die Mitglieder der jeweiligen Spartenkonferenz der Bundeskammer.
 (3) Die Bestimmungen des § 99 Abs. 3 bis 7 gelten sinngemäß.
 
 ## § 112
@@ -1486,10 +1486,10 @@ sonstige Erträge nicht gedeckten Kosten der Landeskammer, die ihr durch die Ver
 - 6. Gebühren für Sonderleistungen des Fachverbandes für das Güterbeförderungsgewerbe auf Grund des Güterbeförderungsgesetzes, BGBl. Nr. 63/1952, in der jeweils geltenden Fassung und Sonderleistungen für den Fernverkehr (§ 3 Abs. 5 Güterbeförderungsgesetz) im Bereich der Informations- und Öffentlichkeitsarbeit, sowie der Fahrer- und Unternehmensbetreuung im Ausland.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12090149","since":"1999-01-01"} -->
+<!-- {"label":"§ 126","id":"NOR40078109","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Vorschreibung und Einhebung der Kammerumlagen
-§ 126. (1) Die Höhe der Kammerumlagen ist unverzüglich nach ihrer Festsetzung von den Kammerdirektionen und dem Generalsekretariat den in Betracht kommenden Finanzlandesdirektionen bekanntzugeben. Die Höhe der Vergütung für die Einhebung dieser Umlagen ist von der Landeskammer im Einvernehmen mit der Bundeskammer mit der zuständigen Finanzlandesdirektion zu vereinbaren; sie darf vier Prozent der eingehobenen Beträge nicht übersteigen. Die eingegangenen Kammerumlagen sind bei der Umlage gemäß § 122 Abs. 1 der Bundeskammer und bei den Umlagen gemäß § 122 Abs. 7 und 8 den zuschlagsberechtigten Kammern zu überweisen.
+**Vorschreibung und Einhebung der Kammerumlagen**
+§ 126. (1) Die Höhe der Kammerumlagen ist unverzüglich nach ihrer Festsetzung vom Generalsekretariat der Bundeskammer dem Bundesministerium für Finanzen bekanntzugeben. Die Höhe der Vergütung für die Einhebung dieser Umlagen ist von der Bundeskammer mit dem Bundesministerium für Finanzen zu vereinbaren; sie darf vier Prozent der eingehobenen Beträge nicht übersteigen. Die eingegangenen Kammerumlagen sind bei der Umlage gemäß § 122 Abs. 1 der Bundeskammer und bei den Umlagen gemäß § 122 Abs. 7 und 8 den zuschlagsberechtigten Kammern zu überweisen.
 (2) Kammerumlagen stellen Abgaben im Sinne der Bundesabgabenordnung dar, weshalb die entsprechenden Verfahrensvorschriften insoweit anzuwenden sind, als das Wirtschaftskammergesetz keine abweichenden Bestimmungen enthält. Insbesondere hat über Rechtsmittel, mit denen die Kammerumlagepflicht dem Grunde nach bestritten wird, der Präsident der Landeskammer zu entscheiden. Solche Rechtsmittel gelten als Berufungen nach § 128 Abs. 3; § 128 Abs. 3 und 5 sind sinngemäß anzuwenden.
 
 ## § 127
@@ -1537,47 +1537,49 @@ Sonderleistungen
 § 131. Die Gebarung der nach diesem Bundesgesetz gebildeten Organisationen hat nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erfolgen. Die in den §§ 122 bis 125 vorgesehenen Kammerumlagen, Grundumlagen und Gebühren für Sonderleistungen sind innerhalb der in diesen Bestimmungen festgelegten Höchstgrenzen nur in solcher Höhe festzusetzen, dass ihr Aufkommen zusammen mit allfälligen sonstigen Erträgen einschließlich der Leistungsentgelte den in den genehmigten Jahresvoranschlägen festgelegten Aufwand deckt und unter Bedachtnahme auf die unterschiedliche wirtschaftliche Leistungsfähigkeit der Unternehmungen der Grundsatz der Verhältnismäßigkeit gewahrt wird. Zum Ausgleich von unvorhergesehenen Schwankungen bei den Erträgen und Aufwendungen sowie zur Bedeckung bestimmter Vorhaben sind angemessene Rücklagen zu bilden.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40026007","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 132","id":"NOR40078111","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Jahresvoranschlag und Rechnungsabschluss
+**Jahresvoranschlag und Rechnungsabschluss**
 § 132. (1) Die Fachverbände haben ihren Voranschlag bis zum 15. Oktober dem Erweiterten Präsidium der Bundeskammer zur Genehmigung vorzulegen, die Fachgruppen ihren Voranschlag bis zum selben Zeitpunkt dem Erweiterten Präsidium der Landeskammer. Jede Landeskammer hat bis spätestens 30. November ihren eigenen Voranschlag (einschließlich der genehmigten Voranschläge ihrer Fachgruppen) der Bundeskammer zur Weiterleitung an den Bundesminister für Wirtschaft und Arbeit vorzulegen.
 (2) Die der Bundeskammer und den Landeskammern gemäß Abs. 1 vorgelegten Voranschläge der Fachverbände und der Fachgruppen sind zu genehmigen, wenn die rechtlichen Voraussetzungen erfüllt sind.
-(3) Die Bundeskammer hat ihren eigenen Voranschlag (einschließlich der genehmigten Voranschläge der Fachverbände) und die Voranschläge der Landeskammern (einschließlich der genehmigten Voranschläge der Fachgruppen) bis spätestens Jahresende dem Bundesminister für Wirtschaft und Arbeit zur Kenntnis zu bringen. Wird gegen die Voranschläge vom Bundesminister für Wirtschaft und Arbeit nicht binnen einem Monat Einspruch erhoben, gelten sie als zur Kenntnis genommen.
+(3) Die Bundeskammer hat ihren eigenen Voranschlag (einschließlich der genehmigten Voranschläge der Fachverbände) und die Voranschläge der Landeskammern (einschließlich der genehmigten Voranschläge der Fachgruppen) bis spätestens Jahresende dem Bundesminister für Wirtschaft und Arbeit zur Kenntnis zu bringen.
 (4) Kommt der Beschluss über einen Voranschlag nicht rechtzeitig zustande oder ist die Genehmigung nicht bis Jahresende erteilt, so gilt bis zur Genehmigung des neuen Voranschlages ein Voranschlagsprovisorium. Die näheren Bestimmungen hat die Haushaltsordnung zu treffen.
-(5) Bei Überschreitungen eines Voranschlages um mehr als 20 Prozent ist ein Nachtragsvoranschlag zu erstellen, wenn der Mehraufwand nicht durch Mehrerträge, die mit dem Mehraufwand in unmittelbarem Zusammenhang stehen, oder durch die Auflösung von Rücklagen gedeckt ist. Für die Genehmigung und Zurkenntnisnahme der Nachtragsvoranschläge gelten die Bestimmungen der Abs. 1 bis 3 sinngemäß.
+(5) Bei Überschreitungen eines Voranschlages um mehr als 20 Prozent ist ein Nachtragsvoranschlag zu erstellen, wenn der Mehraufwand nicht durch Mehrerträge, die mit dem Mehraufwand in unmittelbarem Zusammenhang stehen, oder durch die Auflösung von Rücklagen gedeckt ist. Für die Genehmigung und das Zurkenntnisbringen der Nachtragsvoranschläge gelten die Bestimmungen der Abs. 1 bis 3 sinngemäß.
 (6) Die Fachverbände haben ihren Rechnungsabschluss bis zum 15. Juni dem Erweiterten Präsidium der Bundeskammer zur Genehmigung vorzulegen, die Fachgruppen ihren Rechnungsabschluss bis zum 30. April dem Erweiterten Präsidium der Landeskammer. Jede Landeskammer hat bis spätestens 15. Juni ihren eigenen Rechnungsabschluss (einschließlich der genehmigten Rechnungsabschlüsse der Fachgruppen) der Bundeskammer zur Weiterleitung an den Bundesminister für Wirtschaft und Arbeit vorzulegen.
-(7) Die Bundeskammer hat ihren eigenen Rechnungsabschluss (einschließlich der genehmigten Rechnungsabschlüsse der Fachverbände) und die Rechnungsabschlüsse der Landeskammern (einschließlich der genehmigten Rechnungsabschlüsse der Fachgruppen) bis spätestens 31. Juli dem Bundesminister für Wirtschaft und Arbeit zur Kenntnis zu bringen. Wird gegen die Rechnungsabschlüsse vom Bundesminister für Wirtschaft und Arbeit nicht binnen einem Monat Einspruch erhoben, gelten sie als zur Kenntnis genommen.
+(7) Die Bundeskammer hat ihren eigenen Rechnungsabschluss (einschließlich der genehmigten Rechnungsabschlüsse der Fachverbände) und die Rechnungsabschlüsse der Landeskammern (einschließlich der genehmigten Rechnungsabschlüsse der Fachgruppen) bis spätestens 31. Juli dem Bundesminister für Wirtschaft und Arbeit zur Kenntnis zu bringen.
 (8) Kommt der Beschluss über einen Rechnungsabschluss nicht rechtzeitig zustande, geht die Zuständigkeit zur Beschlussfassung an das zur Genehmigung des Rechnungsabschlusses zuständige Organ über.
 (9) Die genehmigten Voranschläge, die Nachtragsvoranschläge und Rechnungsabschlüsse sind zur Einsicht durch die Mitglieder der betreffenden Körperschaft aufzulegen. Die näheren Bestimmungen hat die Geschäftsordnung zu treffen.
+(10) Der Rechnungshof ist befugt, gemäß Art. 127b B-VG die Gebarung der nach diesem Gesetz gebildeten Körperschaften öffentlichen Rechts zu prüfen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40026008","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 133","id":"NOR40078112","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Haushaltsordnung
-§ 133. (1) Das Erweiterte Präsidium der Bundeskammer hat für die Organisationen der gewerblichen Wirtschaft eine Haushaltsordnung zu beschließen, in der insbesondere die Erstellung der Voranschläge und Rechnungsabschlüsse, die Voranschlagsprovisorien, die Verwendung der Mittel sowie die Verwaltung und Anlage des Vermögens der nach diesem Bundesgesetz gebildeten Organisationen zu regeln ist. Die Haushaltsordnung ist dem Bundesminister für Wirtschaft und Arbeit unverzüglich zur Kenntnis zu bringen.
+**Haushaltsordnung**
+§ 133. (1) Das Erweiterte Präsidium der Bundeskammer hat für die Organisationen der gewerblichen Wirtschaft eine Haushaltsordnung zu beschließen, in der insbesondere die Erstellung der Voranschläge und Rechnungsabschlüsse, die Voranschlagsprovisorien, die Verwendung der Mittel sowie die Verwaltung und Anlage des Vermögens der nach diesem Bundesgesetz gebildeten Organisationen zu regeln ist.
 (2) In der Haushaltsordnung kann vorgesehen werden, dass das jeweilige Erweiterte Präsidium zu einzelnen Bestimmungen der Haushaltsordnung Durchführungsbestimmungen zu erlassen hat oder erlassen kann.
+(3) Die Haushaltsordnung kann für den Fall des Zusammenschlusses von nach diesem Bundesgesetz gebildeten Körperschaften vorsehen, dass allfällige Aktiva und Passiva der zusammengeführten Körperschaften in jeweils getrennten Rechnungskreisen geführt werden, dass die Verfügungsgewalt der Berufszweige, die die Mittel aufgebracht haben, gewährleistet ist und dass die Verbindlichkeiten erfüllt werden.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40026009","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 135","id":"NOR40078113","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Gebarungskontrolle
-§ 135. (1) Bei der Bundeskammer ist ein Kontrollausschuss einzurichten. Der Kontrollausschuss ist berufen, die Gebarung aller nach diesem Bundesgesetz errichteten Körperschaften und Rechtsträger zu kontrollieren. Der Kontrollausschuss prüft weiter die Gebarung von Rechtsträgern, denen gemäß § 65b Aufgaben zur Besorgung übertragen wurden, wenn dies die für diese Rechtsträger maßgeblichen Rechtsvorschriften zulassen und eine nach diesem Bundesgesetz errichtete Körperschaft allein oder gemeinsam mit anderen solchen Rechtsträgern mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist.
+**Gebarungskontrolle**
+§ 135. (1) Bei der Bundeskammer ist ein Kontrollausschuss einzurichten. Der Kontrollausschuss ist berufen, die Gebarung aller nach diesem Bundesgesetz errichteten Körperschaften und Rechtsträger zu kontrollieren. Der Kontrollausschuss prüft weiter die Gebarung von Rechtsträgern, denen gemäß § 65b Aufgaben zur Besorgung übertragen wurden, wenn dies die für diese Rechtsträger maßgeblichen Rechtsvorschriften nicht ausschließen und eine nach diesem Bundesgesetz errichtete Körperschaft allein oder gemeinsam mit anderen solchen Rechtsträgern mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist. Einer solchen finanziellen Beteiligung ist die Beherrschung von Rechtsträgern durch nach diesem Bundesgesetz errichtete Körperschaften und Rechtsträger im Wege anderer finanzieller oder sonstiger wirtschaftlicher oder organisatorischer Maßnahmen gleichzuhalten. Die Zuständigkeit des Kontrollausschusses erstreckt sich auch auf Rechtsträger jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
 (2) Der Kontrollausschuss besteht aus 15 vom Wirtschaftsparlament der Bundeskammer zu bestellenden Mitgliedern. Der Obmann und die beiden Stellvertreter bilden das Präsidium des Kontrollausschusses, dem die Vorbereitung der Sitzungen des Ausschusses obliegt. Der Obmann ist berechtigt, an den Sitzungen des Erweiterten Präsidiums und des Wirtschaftsparlamentes der Bundeskammer mit beratender Stimme teilzunehmen.
 (3) Die Mitglieder des Kontrollausschusses sind bei der Ausübung ihres Amtes an keine Weisungen gebunden. Während der Dauer ihres Amtes können sie keine andere Funktion innerhalb der nach diesem Bundesgesetz errichteten Körperschaften bekleiden.
-(4) Der Kontrollausschuss hat außer der ziffernmäßigen Richtigkeit und Rechtmäßigkeit auch die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu prüfen. Er ist berechtigt, bei Meinungsverschiedenheiten nach Anhörung des jeweiligen Präsidenten den Bundesminister für Wirtschaft und Arbeit anzurufen.
+(4) Der Kontrollausschuss hat außer der ziffernmäßigen Richtigkeit und Rechtmäßigkeit auch die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu prüfen.
 (5) Der Kontrollausschuss hat den Endbericht über die Einhaltung der im Abs. 4 genannten Grundsätze und allfällige Anträge betreffend die Gebarungskontrolle der Bundeskammer dem Präsidenten der Bundeskammer, wenn sich der Bericht auf eine Landeskammer bezieht, deren Präsidenten zu erstatten. Die Berichte sind vom Präsidenten dem jeweiligen Wirtschaftsparlament zur Kenntnis zu bringen. Die Beschlussfassung über die Anträge des Kontrollausschusses obliegt dem zuständigen Organ.
 (6) Zur Durchführung seiner Obliegenheiten hat sich der Kontrollausschuss der bei der Bundeskammer errichteten Geschäftsstelle des Kontrollausschusses zu bedienen.
 (7) Der Leiter und die Referenten der Geschäftsstelle des Kontrollausschusses unterstehen in Ausübung ihrer Tätigkeit ausschließlich dem Obmann des Kontrollausschusses; sie können nur im Einvernehmen mit dem Kontrollausschuss gegen ihren Willen versetzt, gekündigt, oder entlassen werden.
-(8) Die näheren Bestimmungen hat die Kontrollausschussordnung zu treffen. Diese bedarf der Genehmigung des Bundesministers für Wirtschaft und Arbeit.
+(8) Die näheren Bestimmungen hat die Kontrollausschussordnung zu treffen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12090159","since":"1999-01-01"} -->
+<!-- {"label":"§ 136","id":"NOR40078114","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-5. Hauptstück
-Aufsicht
-Aufsichtsbehörde
-§ 136. (1) Die Wirtschaftskammern und die Fachorganisationen werden vom Bundesminister für wirtschaftliche Angelegenheiten beaufsichtigt.
-(2) Die Aufsicht umfaßt die Sorge für die gesetzmäßige Führung der Geschäfte und Aufrechterhaltung des ordnungsmäßigen Ganges der Verwaltung. Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechtes insbesondere berechtigt, rechtswidrige Beschlüsse aufzuheben.
+**5. Hauptstück**
+**Aufsicht**
+**Aufsichtsbehörde**
+§ 136. (1) Die Wirtschaftskammern und die Fachorganisationen werden vom Bundesminister für Wirtschaft und Arbeit beaufsichtigt.
+(2) Die Aufsicht umfasst die Sorge für die gesetzmäßige Führung der Geschäfte und Aufrechterhaltung des ordnungsmäßigen Ganges der Verwaltung. Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechtes insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Organisationen der gewerblichen Wirtschaft einzuholen und rechtswidrige Beschlüsse aufzuheben. Die betroffenen Organisationen haben ihre Auskünfte umgehend im Wege der Bundeskammer an die Aufsichtsbehörde zu übermitteln. Bei diesen Auskünften gilt die Verschwiegenheitspflicht gemäß § 69 nicht.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12090160","since":"1999-01-01"} -->
@@ -1595,38 +1597,39 @@ Aufsichtsbehörde
 (2) Sind in einem aufsichtsbehördlichen Verfahren über die Fachgruppenzugehörigkeit eines Kammermitgliedes mit mehr als 250 Arbeitnehmern Arbeitnehmerinteressen berührt, gilt dies auch für die in Betracht kommenden kollektivvertragsfähigen Körperschaften der Arbeitnehmer.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40026011","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 139","id":"NOR40078115","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-6. Hauptstück
-Sonstige und Übergangsbestimmungen
-1. Abschnitt
-Allgemeines
-Schiedsgerichtsbarkeit
-§ 139. (1) Jede Landeskammer kann durch Beschluss des Wirtschaftsparlamentes ein Schiedsgericht für Streitigkeiten errichten, bei denen alle Vertragsparteien, welche die Schiedsvereinbarung geschlossen haben, zum Zeitpunkt des Abschlusses dieser Vereinbarung ihren Sitz oder gewöhnlichen Aufenthalt in Österreich hatten.
+**6. Hauptstück**
+**Sonstige und Übergangsbestimmungen**
+**1. Abschnitt**
+**Allgemeines**
+**Schiedsgerichtsbarkeit**
+§ 139. (1) Jede Landeskammer kann durch Beschluss des Erweiterten Präsidiums ein Schiedsgericht für Streitigkeiten errichten, bei denen alle Vertragsparteien, welche die Schiedsvereinbarung geschlossen haben, zum Zeitpunkt des Abschlusses dieser Vereinbarung ihren Sitz oder gewöhnlichen Aufenthalt in Österreich hatten.
 (2) Die Bundeskammer kann durch Beschluss des Erweiterten Präsidiums ein Ständiges Internationales Schiedsgericht für Streitigkeiten errichten, bei denen nicht alle Vertragsparteien, welche die Schiedsvereinbarung geschlossen haben, zum Zeitpunkt des Abschlusses dieser Vereinbarung ihren Sitz oder gewöhnlichen Aufenthalt in Österreich hatten. Die Zuständigkeit dieses Schiedsgerichts kann auch von Parteien mit Sitz in Österreich für die Erledigung von Streitigkeiten internationalen Charakters vereinbart werden.
 (3) Das Erweiterte Präsidium der Bundeskammer hat für die Schiedsgerichte gemäß Abs. 1 und Abs. 2 je eine Schiedsgerichtsordnung zu erlassen.
 (4) Die Organe der Schiedsgerichte gemäß Abs. 1 und 2 sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR12090163","since":"1999-01-01"} -->
+<!-- {"label":"§ 140","id":"NOR40078116","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Paritätische Ausschüsse
-§ 140. Der Bundesminister für wirtschaftliche Angelegenheiten kann im Einvernehmen mit den fachlich zuständigen Bundesministern verfügen, daß einzelne Landeskammern und die Bundeskammer mit anderen zur Vertretung wirtschaftlicher Interessen gesetzlich berufenen Körperschaften zur Beratung gemeinsamer Angelegenheiten oder zur Leitung gemeinsamer Einrichtungen Ausschüsse schaffen, in denen diese Körperschaften gleichmäßig vertreten sind.
+**Paritätische Ausschüsse**
+§ 140. Der Bundesminister für Wirtschaft und Arbeit kann im Einvernehmen mit den fachlich zuständigen Bundesministern verfügen, daß einzelne Landeskammern und die Bundeskammer mit anderen zur Vertretung wirtschaftlicher Interessen gesetzlich berufenen Körperschaften zur Beratung gemeinsamer Angelegenheiten oder zur Leitung gemeinsamer Einrichtungen Ausschüsse schaffen, in denen diese Körperschaften gleichmäßig vertreten sind.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40026012","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 141","id":"NOR40078117","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Genehmigung und Verlautbarung von Satzungen
+**Genehmigung und Verlautbarung von Satzungen**
 § 141. (1) Die Fachorganisationsordnung, die Spartenordnung, die Geschäftsordnungen, die Wahlordnung, die Haushaltsordnung, die Umlagenordnungen, die Dienstordnung, die Pensionsfondsordnung, die Kontrollausschussordnung, die Schiedsgerichtsordnungen, sonstige auf Grund dieses Bundesgesetzes erlassene Satzungen, die Delegierungsbeschlüsse und deren Widerruf gemäß § 65 sowie die Übertragung von Aufgaben und deren Widerruf gemäß § 65a sind in geeigneter Weise zu verlautbaren. Die näheren Bestimmungen hat die Geschäftsordnung zu treffen.
-(2) Auf die Erlassung der Geschäftsordnung der Bundeskammer ist in den Landeskammerzeitungen oder in einem anderen allen Mitgliedern zugänglichen Publikationsorgan hinzuweisen. Dabei ist auch anzugeben, wo und wann die Geschäftsordnung eingesehen werden kann.
-(3) Die Fachorganisationsordnung, die Wahlordnung, die Kontrollausschussordnung, die Pensionsfondsordnung und die Dienstordnung bedürfen der Genehmigung des Bundesministers für Wirtschaft und Arbeit, alle anderen auf Grund dieses Gesetzes erlassenen Verordnungen (Satzungen) der Bundeskammer sowie die Regelung gemäß § 50 Abs. 4 sind ihm zur Kenntnis zu bringen.
-(4) Beschlüsse über die Festsetzung der Kammerumlagen, Grundumlagen, und Gebühren für Sonderleistungen der Landeskammern und der Fachgruppen sowie die Beschlüsse der Bundeskammer sowie der Fachverbände, mit denen Kammerumlagen und Gebühren für Sonderleistungen festgesetzt werden, sind in geeigneter Weise zu verlautbaren. Die näheren Bestimmungen hat die Geschäftsordnung der Bundeskammer zu treffen.
+(2) Die Geschäftsordnung kann bestimmen, dass Verlautbarungen nach diesem Bundesgesetz durch das Bereithalten der zu verlautbarenden Inhalte unter der in der Geschäftsordnung festzulegenden Internetadresse zu erfolgen haben. Die im Internet verlautbarten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können.
+(3) Sofern die Verlautbarung der Geschäftsordnung nicht im Internet erfolgt, ist auf die Erlassung der Geschäftsordnung der Bundeskammer in den Landeskammerzeitungen oder in einem anderen allen Mitgliedern zugänglichen Publikationsorgan hinzuweisen. Dabei ist auch anzugeben, wo und wann die Geschäftsordnung eingesehen werden kann.
+(4) Die Fachorganisationsordnung, die Wahlordnung, die Kontrollausschussordnung, die Pensionsfondsordnung und die Dienstordnung bedürfen der Genehmigung des Bundesministers für Wirtschaft und Arbeit, alle anderen auf Grund dieses Gesetzes erlassenen Verordnungen (Satzungen) der Bundeskammer sowie die Regelung gemäß § 50 Abs. 4 sind ihm zur Kenntnis zu bringen.
+(5) Beschlüsse über die Festsetzung der Kammerumlagen, Grundumlagen, Sondergrundumlagen und Gebühren für Sonderleistungen der Landeskammern und der Fachgruppen sowie die Beschlüsse der Bundeskammer sowie der Fachverbände, mit denen Kammerumlagen, Grundumlagen und Gebühren für Sonderleistungen festgesetzt werden, sind in geeigneter Weise zu verlautbaren. Die näheren Bestimmungen hat die Geschäftsordnung der Bundeskammer zu treffen.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR12090165","since":"1999-01-01"} -->
+<!-- {"label":"§ 142","id":"NOR40078118","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Anpassung betraglicher Regelungen
-§ 142. Die in diesem Bundesgesetz festgelegten Höchst-, Mindest- und Fixbeträge können auf Antrag der Bundeskammer vom Bundesminister für wirtschaftliche Angelegenheiten nach Maßgabe von Veränderungen des vom Statistischen Zentralamt verlautbarten Verbraucherpreisindex angepaßt werden, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie zehn Prozent des bisherigen Betrages nicht übersteigen.
+**Anpassung betraglicher Regelungen**
+§ 142. Die in diesem Bundesgesetz festgelegten Höchst-, Mindest- und Fixbeträge können von der Bundeskammer nach Maßgabe von Veränderungen des von der Bundesanstalt „Statistik Austria“ verlautbarten Verbraucherpreisindex angepasst werden, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie zehn Prozent des bisherigen Betrages nicht übersteigen.
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR12090166","since":"1999-01-01"} -->
@@ -1660,12 +1663,6 @@ Anpassung betraglicher Regelungen
 **Weiterbestand der Organisationen der gewerblichen Wirtschaft**
 § 147. Die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der jeweils geltenden Fassung errichteten Kammern der gewerblichen Wirtschaft und Fachorganisationen bleiben als Wirtschaftskammern und Fachorganisationen im Sinne dieses Bundesgesetzes bestehen.
 
-## § 148
-<!-- {"label":"§ 148","id":"NOR12090171","since":"1999-01-01"} -->
-
-Sitz der Kammer Niederösterreich
-§ 148. Bis zur Verlegung ihres Sitzes in das Bundesland Niederösterreich bleibt der Sitz der Kammer Niederösterreich in Wien.
-
 ## § 149
 <!-- {"label":"§ 149","id":"NOR40026014","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
 
@@ -1687,10 +1684,10 @@ Sitz der Kammer Niederösterreich
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits mit dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR12090174","since":"1999-01-01"} -->
+<!-- {"label":"§ 151","id":"NOR40078119","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Vollziehung
-§ 151. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 146 ist der Bundesminister für wirtschaftliche Angelegenheiten, mit der Vollziehung des § 146 ist der Bundesminister für Finanzen betraut.
+**Vollziehung**
+§ 151. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 146 ist der Bundesminister für Wirtschaft und Arbeit, mit der Vollziehung des § 146 ist der Bundesminister für Finanzen betraut.
 
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR40026370","since":"2002-01-01"} -->
@@ -1867,6 +1864,18 @@ Vollziehung
 
 **(Anm.: aus BGBl. I Nr. 78/2006, zu BGBl. I Nr. 103/1998)**
 § 7. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 78/2006 anhängigen Verfahren sind nach der zum Zeitpunkt der Einleitung geltenden Rechtslage zu Ende zu führen.
+
+## Art. 5 § 3
+<!-- {"label":"Art. 5 § 3","id":"NOR40078128","since":"2006-06-22"} -->
+
+**(Anm.: aus BGBl. I Nr. 78/2006, zu den §§ 123 und 124, BGBl. I Nr. 103/1998)**
+§ 3. Die §§ 123 und 127 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2006 treten am 1. Jänner 2010 in Kraft. Sie sind vor dem Ende der zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 78/2006 laufenden Funktionsperiode nur nach Maßgabe des Art. IV § 4 anzuwenden. Von diesem Fall abgesehen sind die §§ 123 und 127 in der Fassung BGBl. I Nr. 153/2001 bis zur Konstituierung der aufgrund der Wahlen der Organe der Organisationen der gewerblichen Wirtschaft im Jahr 2010 neu zusammengesetzten Kollegialorgane anzuwenden.
+
+## Art. 5 § 4
+<!-- {"label":"Art. 5 § 4","id":"NOR40078129","since":"2006-06-22"} -->
+
+**(Anm.: aus BGBl. I Nr. 78/2006, zu den §§ 15, 36, 43, 48 und 65, BGBl. I Nr. 103/1998)**
+§ 4. § 15 Absatz 2 bis 5, 8 und 9 sowie die Neubezeichnung der Absätze 6 und 7, § 36 Absatz 3 Z 13 und 14 sowie Absatz 4, § 43 Absatz 1, § 48 Absatz 4 und § 65 Absatz 4 und 5 sowie die Neubezeichnung der Absätze 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2006 treten am 1. Jänner 2010 in Kraft. Die §§ 15, 36, 43, 48 Absatz 4 und 65 sind in der Fassung BGBl. I Nr. 153/2001 bis zur Konstituierung der aufgrund der Wahlen der Organe der Organisationen der gewerblichen Wirtschaft im Jahr 2010 neu zusammengesetzten Kollegialorgane anzuwenden. Beschlüsse gemäß § 36 Absatz 3 Z 14 iVm § 36 Absatz 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2006 können bereits ab Kundmachung des Bundesgesetzes BGBl. I Nr. 78/2006 gefasst werden, werden jedoch erst ab dem In-Kraft-Treten des § 36 idF BGBl. I Nr. 78/2006 wirksam.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40026369","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
