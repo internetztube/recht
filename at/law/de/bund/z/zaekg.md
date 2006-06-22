@@ -256,7 +256,7 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Kundmachung der von der Österreichischen Zahnärztekammer erlassenen Verordnungen und Richtlinien sowie zur Information der Kammermitglieder über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40071852","since":"2006-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40078166","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
 Übertragener Wirkungsbereich
 § 20. (1) Im übertragenen Wirkungsbereich hat die Österreichische Zahnärztekammer folgende Aufgaben wahrzunehmen:
@@ -267,6 +267,8 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Entziehung der Berechtigung zur Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 6. Einschränkung der Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 7. Verleihung und Zurücknahme der Berechtigung zur Führung des Berufstitels „Primarius“/„Primaria“;
+- 7a. Erteilung und Zurücknahme der Befugnis zur praktischen Ausbildung in der Zahnmedizin;
+- 7b. Anerkennung und Zurücknahme der Anerkennung von zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien und sonstigen zahnärztlichen Ausbildungsstätten;
 - 8. Ausstellung von Bescheinigungen gemäß Artikel 19b der Richtlinie 78/686/EWG des Rates vom 25. Juli 1978 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Zahnarztes und für Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (§ 55 Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005);
 - 9. Ausstellung von Bescheinigungen gemäß Artikel 15 Abs. 3 der Richtlinie 78/686/EWG (§ 31 Abs. 4 ZÄG);
 - 10. Durchführung von Sachverhaltsprüfungen gemäß Artikel 9 Abs. 3 und 10 Abs. 2 der Richtlinie 78/686/EWG (§ 21).
@@ -521,11 +523,11 @@ Finanzreferent/Finanzreferentin
 - 8. allenfalls erforderliche Nachwahlen und Nachbesetzungen, durch Verordnung festzulegen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40071871","since":"2006-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40078168","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
 Landesausschuss
 § 39. (1) Der Landesausschuss besteht aus den in dem betreffenden Bundesland gemäß § 37 gewählten Delegierten.
-(2) Die Sitzungen des Landesausschusses werden vom/von der Präsidenten/Präsidentin der Landeszahnärztekammer einberufen und geleitet, wobei die erste Sitzung der Funktionsperiode von dem an Lebensjahren ältesten Mitglied des Landesausschusses eröffnet und bis zur Wahl des/der Präsidenten/Präsidentin geleitet wird.
+(2) Die Sitzungen des Landesausschusses werden vom/von der Präsidenten/Präsidentin der Landeszahnärztekammer einberufen und geleitet.
 (3) Der Landesausschuss ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist.
 (4) Für Beschlüsse des Landesausschusses ist die einfache Mehrheit der abgegebenen gültigen Stimmen erforderlich, soweit nicht andere Bestimmungen nach diesem Bundesgesetz oder die Satzung andere Stimmenmehrheiten erfordern. Bei Stimmengleichheit entscheidet die Stimme des/der Präsidenten/Präsidentin der Landeszahnärztekammer.
 (5) Der Zweidrittelmehrheit der abgegebenen gültigen Stimmen bedarf
@@ -669,14 +671,14 @@ Landesfinanzreferent/Landesfinanzreferentin
 (3) Der wissenschaftliche Beirat hat aus seinen Reihen mit absoluter Mehrheit einen/eine Vorsitzenden/Vorsitzende und in einem gesonderten Wahlgang einen/eine Stellvertreter/Stellvertreterin zu wählen. Fällt die Wahl des/der Vorsitzenden auf ein vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen nominiertes Mitglied, hat der/die Stellvertreter/Stellvertreterin aus dem Kreis der von der Österreichischen Zahnärztekammer nominierten Mitglieder gewählt zu werden und umgekehrt. Bei Abstimmungen mit Stimmengleichheit entscheidet die Stimme des/der Vorsitzenden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40071884","since":"2006-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40078169","since":"2006-06-22"} -->
 
-Qualitätssicherungsverordnung
+**Qualitätssicherungsverordnung**
 § 52. (1) Die Österreichische Zahnärztekammer hat nach Befassung des wissenschaftlichen Beirats für Qualitätssicherung
 - 1. die zu evaluierenden Kriterien,
 - 2. die Kontrolle der Evaluierungsergebnisse,
 - 3. die Kriterien für die diesbezügliche Datenübermittlung sowie
-- 4. das von der Gesellschaft für Qualitätssicherung zu führende zahnärztliche Qualitätsregister
+- 4. das von der Einrichtung für Qualitätssicherung zu führende zahnärztliche Qualitätsregister
 durch Verordnung zu regeln.
 (2) Die Verordnung gemäß Abs. 1 ist für eine Geltungsdauer von jeweils fünf Jahren zu erlassen und regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die Erfordernisse der zahnärztlichen Berufsausübung anzupassen.
 
@@ -879,13 +881,13 @@ Für den/die Vorsitzenden/Vorsitzende und die Beisitzer/Beisitzerinnen sind Stel
 (2) Die Österreichische Zahnärztekammer hat die entscheidungswesentlichen Inhalte der rechtskräftigen Erkenntnisse des Disziplinarrats und des Disziplinarsenats in Rechtssatzform regelmäßig im offiziellen Publikationsorgan der Standesvertretung zu veröffentlichen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40071901","since":"2006-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR40078170","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
 4. Abschnitt
 Verfahren vor dem Disziplinarrat
 § 69. (1) Der Disziplinarrat schreitet von Amts wegen ein, sobald er von dem Disziplinarvergehen eines Kammermitglieds Kenntnis erhält. Er fällt seine Entscheidungen nach Anhörung des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz.
 (2) Der Disziplinarrat und der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz haben die zur Belastung und die zur Verteidigung des/der Beschuldigten dienenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
-(3) Der/Dir Beschuldigte hat das Recht, sich im Disziplinarverfahren eines Verteidigers zu bedienen (§ 39 Strafprozessordnung – StPO, BGBl. Nr. 631/1975). Als Verteidiger/Verteidigerin dürfen auch Berufskollegen/Berufskolleginnen des/der Beschuldigten einschreiten. Die Vertretung durch einen/eine Machthaber/Machthaberin (§ 455 Abs. 2 StPO) ist unzulässig.
+(3) Der/Die Beschuldigte hat das Recht, sich im Disziplinarverfahren eines Verteidigers zu bedienen (§ 39 Strafprozessordnung – StPO, BGBl. Nr. 631/1975). Als Verteidiger/Verteidigerin dürfen auch Berufskollegen/Berufskolleginnen des/der Beschuldigten einschreiten. Die Vertretung durch einen/eine Machthaber/Machthaberin (§ 455 Abs. 2 StPO) ist unzulässig.
 (4) Begründet das einem Kammermitglied angelastete Disziplinarvergehen den Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung, so hat der/die Vorsitzende des Disziplinarrats Anzeige an die Staatsanwaltschaft zu erstatten.
 (5) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein gerichtliches Strafverfahren anhängig, so kann bis zu dessen rechtskräftigem Abschluss das Verfahren vor dem Disziplinarrat unterbrochen werden. Gegen die Abweisung des Antrags auf Unterbrechung des Verfahrens ist kein Rechtsmittel zulässig.
 (6) Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz über Ersuchen Akten zur Einsichtnahme zu übersenden.
@@ -1277,7 +1279,7 @@ zu beschließen und unverzüglich der Österreichischen Zahnärztekammer zu übe
 Im Fall der Z 3 hat der/die Bundesminister/Bundesministerin für Gesundheit und Frauen einen/eine Regierungskommissär/Regierungskommissärin zu ernennen, der/die die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der/Die Regierungskommissär/Regierungskommissärin ist aus dem Kreis der rechtskundigen Bediensteten der Aufsichtsbehörde zu bestellen. Ihm/Ihr ist ein Beirat, bestehend aus zwei Kammermitgliedern, zur Seite zu stellen. Die aus der Bestellung eines/einer Regierungskommissärs/Regierungskommissärin erwachsenden Kosten sind von der Österreichischen Zahnärztekammer zu tragen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40071941","since":"2006-01-01"} -->
+<!-- {"label":"§ 109","id":"NOR40078171","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
 Rechtsakte im eigenen Wirkungsbereich
 § 109. (1) Die Österreichische Zahnärztekammer hat
@@ -1290,7 +1292,7 @@ Rechtsakte im eigenen Wirkungsbereich
 - 7. die Grenzwertverordnung,
 - 8. die Standesordnung,
 - 9. die Werberichtlinien,
-- 10. die Fortbildungsrichtlinien
+- 10. die Fortbildungsrichtlinien,
 - 11. die Weiterbildungsrichtlinien und
 - 12. die Schilderordnung
 nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
@@ -1372,9 +1374,9 @@ Die Österreichische Zahnärztekammer ist Rechtsnachfolger hinsichtlich jener Re
 (3) Der/Die Bundesminister/Bundesministerin für Gesundheit und Frauen hat nähere Bestimmungen für die erstmalige Wahl der Delegierten und die Konstituierung der neu gewählten Organe der Österreichischen Zahnärztekammer und der Landeszahnärztekammern festzulegen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40071948","since":"2006-01-01"} -->
+<!-- {"label":"§ 116","id":"NOR40078172","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
-Provisorische Organe und Funktionen
+**Provisorische Organe und Funktionen**
 § 116. (1) Ab 1. Jänner 2006 bis zur Konstituierung der Organe gemäß § 115 haben die Österreichische Zahnärztekammer und die Landeszahnärztekammern die in den Abs. 2 bis 8 festgelegten provisorischen Organe. Für diese sind die Regelungen des 2. und 3. Hauptstücks anzuwenden. Die in den Abs. 2 bis 10 angeführten bisherigen Funktionsträger/Funktionsträgerinnen sind jene Personen, die mit Ablauf des 31. Dezember 2005 in der Österreichischen Ärztekammer, der Ärztekammer des jeweiligen Bundeslandes bzw. der Österreichischen Dentistenkammer die entsprechende Funktion innehaben.
 (2) Im Sinne des Abs. 1 sind
 - 1. provisorischer/provisorische Präsident/Präsidentin der Österreichischen Zahnärztekammer der/die bisherige Obmann/Obfrau der Bundeskurie der Zahnärzte der Österreichischen Ärztekammer,
@@ -1384,7 +1386,7 @@ Provisorische Organe und Funktionen
 (4) Im Sinne des Abs. 1 sind
 - 1. provisorischer/provisorische Präsident/Präsidentin einer Landeszahnärztekammer der/die bisherige Obmann/Obfrau der Kurie der Zahnärzte der Ärztekammer des jeweiligen Bundeslandes,
 - 2. provisorischer/provisorische Vizepräsident/Vizepräsidentin einer Landeszahnärztekammer der/die bisherige stellvertretende Obmann/Obfrau der Kurien der Zahnärzte der Ärztekammer des jeweiligen Bundeslandes und
-- 3. provisorischer/provisorische Landesfinanzreferent/Landesfinanzreferentin einer Landeszahnärztekammern der/die bisherige Finanzreferent/Finanzreferentin der Kurie der Zahnärzte der Ärztekammer des jeweiligen Bundeslandes.
+- 3. provisorischer/provisorische Landesfinanzreferent/Landesfinanzreferentin einer Landeszahnärztekammer der/die bisherige Finanzreferent/Finanzreferentin der Kurie der Zahnärzte der Ärztekammer des jeweiligen Bundeslandes.
 (5) Dem provisorischen Bundesausschuss gehören die in Abs. 4 Z 1 und 2 genannten Personen aller Landeszahnärztekammern sowie die in Abs. 2 Z 1 und 2 genannten Personen an.
 (6) Der provisorischen Delegiertenversammlung gehören die bisherigen Mitglieder der Kurienversammlungen der Kurien der Zahnärzte der Ärztekammern und die bisherigen Vorstandsmitglieder der Österreichischen Dentistenkammer an.
 (7) Den provisorischen Landesausschüssen gehören die bisherigen Mitglieder der Kurienversammlung der Kurie der Zahnärzte der Ärztekammer des jeweiligen Bundeslandes an.
@@ -1446,11 +1448,10 @@ Die Kosten für dieses Schlichtungsverfahren werden jeweils zur Hälfte von der 
 (2) Der Jahresvoranschlag der Österreichischen Zahnärztekammer für das Jahr 2006 ist vom provisorischen Bundesausschuss der Österreichischen Zahnärztekammer (§ 116 Abs. 5) bis spätestens 31. Mai 2006 zu beschließen. § 109 ist anzuwenden.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40071954","since":"2006-01-01"} -->
+<!-- {"label":"§ 122","id":"NOR40078173","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
-Rechtsakte der Österreichischen Ärztekammer und der Österreichischen
-Dentistenkammer
-§ 122. (1) Folgende Verordnungen, Richtlinien und sonstigen Vorschriften der Österreichischen Ärztekammer, die Angehörige des zahnärztlichen Berufs betreffen, sind auch nach Ablauf des 31. Dezember 2005 bis zur Erlassung entsprechenden Rechtsakte der Österreichischen Zahnärztekammer für Angehörige des zahnärztlichen Berufs anzuwenden:
+**Rechtsakte der Österreichischen Ärztekammer und der Österreichischen Dentistenkammer**
+§ 122. (1) Folgende Verordnungen, Richtlinien und sonstigen Vorschriften der Österreichischen Ärztekammer, die Angehörige des zahnärztlichen Berufs betreffen, sind auch nach Ablauf des 31. Dezember 2005 bis zur Erlassung der entsprechenden Rechtsakte der Österreichischen Zahnärztekammer für Angehörige des zahnärztlichen Berufs anzuwenden:
 - 1. Richtlinie Arzt und Öffentlichkeit vom 12. Dezember 2003;
 - 2. Schilderordnung vom 18. Dezember 1999, in der Fassung vom 24. Juni 2005;
 - 3. Diplom-Fortbildungs-Programm vom 1. Jänner 1995;
@@ -1490,12 +1491,13 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40071958","since":"2006-01-01"} -->
+<!-- {"label":"§ 126","id":"NOR40078174","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
 2. Abschnitt
 Schlussbestimmungen
 In-Kraft-Treten
-§ 126. Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+§ 126. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+(2) Mit Ablauf des 31. Dezember 2012 tritt § 20 Abs. 1 Z 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 außer Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40071959","since":"2006-01-01"} -->
