@@ -22,14 +22,14 @@ language_status: "official"
 § 1. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40070375","since":"2006-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40078157","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
 Umsetzung von Gemeinschaftsrecht
 § 2. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie des Rates vom 25. Juli 1978 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Zahnarztes und für Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (78/686/EWG), ABl. Nr. L 233 vom 24. August 1978 S. 1, zuletzt geändert durch den Beitrittsvertrag der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei zur Europäischen Union, ABl. Nr. L 236 vom 23. September 2003, BGBl. III Nr. 20/2004, (EU-Beitrittsvertrag 2003),
 - 2. die Richtlinie des Rates vom 25. Juli 1978 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des Zahnarztes (78/687/EWG), ABl. Nr. L 233 vom 24. August 1978
 S. 10, zuletzt geändert durch den EU-Beitrittsvertrag 2003,
-- 3. die Richtlinie des Rates vom 14. Dezember 1981 zur Ergänzung der Richtlinien 75/362/EWG, 77/452/EWG, 78/686/EWG und 78/1026 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Arztes, der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes und des Tierarztes hinsichtlich der erworbenen Rechte (81/1057/EWG), ABl. Nr. L 385 vom 31. Dezember 1981 S. 25, sowie
+- 3. die Richtlinie des Rates vom 14. Dezember 1981 zur Ergänzung der Richtlinien 75/362/EWG, 77/452/EWG, 78/686/EWG und 78/1026/EWG über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Arztes, der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes und des Tierarztes hinsichtlich der erworbenen Rechte (81/1057/EWG), ABl. Nr. L 385 vom 31. Dezember 1981 S. 25, sowie
 - 4. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/6 vom 30. April 2002, BGBl. III Nr. 133/2002,
 in österreichisches Recht umgesetzt.
 
@@ -628,8 +628,74 @@ wurde, sind verpflichtet, den Zahnärzteausweis sowie eine gemäß § 31 Abs. 4 
 **Zahnärztliche Tätigkeiten im Familienkreis**
 § 50. In den Fällen der Berufseinstellung (§ 43) und der Berufsunterbrechung (§ 44) bleiben die betroffenen Personen zur Ausübung von zahnärztlichen Tätigkeiten bezüglich ihrer Angehörigen befugt.
 
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR40078158","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+
+**7a. Abschnitt**
+**Praktische Ausbildung von Studierenden der Zahnmedizin**
+**Allgemeines**
+§ 50a. (1) Im Rahmen des Studiums der Zahnmedizin können nach Maßgabe der studienrechtlichen Vorschriften Teile der an den Medizinischen Universitäten durchgeführten praktischen Ausbildung bis zu einem Höchstausmaß von 36 Wochen in
+- 1. einer anerkannten zahnärztlichen Lehrpraxis,
+- 2. einer anerkannten zahnärztlichen Lehrgruppenpraxis,
+- 3. einem anerkannten zahnärztlichen Lehrambulatorium oder
+- 4. einer sonstigen anerkannten zahnärztlichen Ausbildungsstätte absolviert werden.
+(2) Die praktische Ausbildung in der Zahnmedizin in anerkannten zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien oder sonstigen zahnärztlichen Ausbildungsstätten darf nur
+- 1. durch Angehörige des zahnärztlichen Berufs gemäß § 50c und
+- 2. auf Grund einer schriftlichen Vereinbarung der jeweiligen Medizinischen Universität mit dem/der Inhaber/Inhaberin der zahnärztlichen Lehrpraxis, mit der zahnärztlichen Lehrgruppenpraxis oder mit dem Rechtsträger des zahnärztlichen Lehrambulatoriums oder der sonstigen zahnärztlichen Ausbildungsstätte
+erfolgen.
+
+## § 50b
+<!-- {"label":"§ 50b","id":"NOR40078159","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+
+**Befugnis und Anerkennung zur praktischen Ausbildung in der Zahnmedizin**
+§ 50b. (1) Die Österreichische Zahnärztekammer hat
+- 1. auf Antrag eines/einer Angehörigen des zahnärztlichen Berufs diesem/dieser die Befugnis zur praktischen Ausbildung in der Zahnmedizin gemäß § 50c,
+- 2. auf Antrag eines/einer Angehörigen des zahnärztlichen Berufs gemäß § 50c die Anerkennung eine Ordinationsstätte bzw. Gruppenpraxis als zahnärztliche Lehrpraxis bzw. zahnärztliche Lehrgruppenpraxis gemäß § 50d Abs. 1 bzw. 2 und
+- 3. auf Antrag des Rechtsträgers einer Krankenanstalt, in der der/die Angehörige des zahnärztlichen Berufs gemäß § 50c beschäftigt ist, die Anerkennung einer Krankenanstalt als zahnärztliches Lehrambulatorium bzw. als sonstige zahnärztliche Ausbildungsstätte gemäß § 50d Abs. 3
+nach Anhörung der Medizinischen Universitäten zu erteilen.
+(2) Die Österreichische Zahnärztekammer hat
+- 1. eine gemäß Abs. 1 Z 1 erteilte Befugnis und
+- 2. eine gemäß Abs. 1 Z 2 oder 3 erteilte Anerkennung nach Anhörung der Medizinischen Universitäten zurückzunehmen, wenn hervorkommt, dass eine der Voraussetzungen für die Erteilung der Befugnis bzw. der Anerkennung schon ursprünglich nicht gegeben war oder nachträglich weggefallen ist.
+(3) Gegen die Entscheidung über die Erteilung oder Zurücknahme der Befugnis oder Anerkennung gemäß Abs. 1 und 2 steht die Berufung an den/die Bundesminister/Bundesministerin für Gesundheit und Frauen offen.
+
+## § 50c
+<!-- {"label":"§ 50c","id":"NOR40078160","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+
+**Befugnis zur praktischen Ausbildung in der Zahnmedizin**
+§ 50c. Die Befugnis zur praktischen Ausbildung in der Zahnmedizin darf nur erteilt werden, wenn der/die Angehörige des zahnärztlichen Berufs
+- l. eine mindestens achtjährige selbständige Ausübung des zahnärztlichen Berufs (§ 23) in Österreich, einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft, in der unter Bedachtnahme auf die Patientenfrequenz umfassende Kenntnisse, Erfahrungen und Fertigkeiten in der Zahnmedizin erworben worden sind, nachweist und
+  - 2. Inhaber/Inhaberin einer anerkannten zahnärztlichen Lehrpraxis oder Gesellschafter/Gesellschafterin einer anerkannten zahnärztliche Lehrgruppenpraxis ist oder im Dienstverhältnis zu einem anerkannten zahnärztlichen Lehrambulatorium oder einer sonstigen anerkannten zahnärztlichen Ausbildungsstätte steht.
+
+## § 50d
+<!-- {"label":"§ 50d","id":"NOR40078161","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+
+**Zahnärztliche Lehrpraxen, zahnärztliche Lehrgruppenpraxen, zahnärztliche Lehrambulatorien und sonstige zahnärztliche Ausbildungsstätten**
+§ 50d. (1) Die Anerkennung einer Ordinationsstätte als zahnärztliche Lehrpraxis darf nur erteilt werden, wenn gewährleistet ist, dass
+- 1. die durch den/die Angehörige des zahnärztlichen Berufs gemäß § 50c in der Ordinationsstätte erbrachten zahnmedizinischen Leistungen nach Inhalt und Umfang den Studierenden der Zahnmedizin die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten vermitteln und
+- 2. die Ordinationsstätte über die zur Erreichung des Ausbildungsziels erforderliche Patientenfrequenz und Ausstattung, insbesondere in apparativer Hinsicht, verfügt.
+(2) Die Anerkennung einer Gruppenpraxis als zahnärztliche Lehrgruppenpraxis darf nur erteilt werden, wenn
+- 1. zumindest zwei Angehörige des zahnärztlichen Berufs gemäß § 50c in der Lehrgruppenpraxis als Gesellschafter/Gesellschafterinnen während der Öffnungszeit der Lehrgruppenpraxis tätig sind,
+- 2. gewährleistet ist, dass die durch die Angehörigen des zahnärztlichen Berufs gemäß § 50c in der Gruppenpraxis erbrachten zahnmedizinischen Leistungen nach Inhalt und Umfang den Studierenden der Zahnmedizin die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten vermitteln und
+- 3. gewährleistet ist, dass die Gruppenpraxis über die zur Erreichung des Ausbildungsziels erforderliche Patientenfrequenz und Ausstattung, insbesondere in apparativer Hinsicht, verfügt.
+(3) Die Anerkennung einer Krankenanstalt in der Betriebsform eines selbständigen Ambulatoriums für Zahnmedizin als zahnärztliches Lehrambulatorium sowie von Krankenanstalten als sonstige zahnärztliche Ausbildungsstätten darf nur erteilt werden, wenn
+- 1. in der Krankenanstalt zumindest zwei Angehörige des zahnärztlichen Berufs gemäß § 50c beschäftigt sind,
+- 2. die Angehörigen des zahnärztlichen Berufs gemäß § 50c in einem solchen Ausmaß beschäftigt sind, dass durch deren Anwesenheit während der Betriebszeiten des Lehrambulatoriums oder der sonstigen Ausbildungsstätte eine Tätigkeit des/der Studierenden der Zahnmedizin nur unter Anleitung und Aufsicht des/der betreffenden Angehörigen des zahnärztlichen Berufs gemäß § 50c gewährleistet ist,
+- 3. das für die Ausbildung in Aussicht genommene Lehrambulatorium oder die in Aussicht genommenen Abteilungen oder Organisationseinheiten der Krankenanstalt über die erforderlichen krankenanstaltenrechtlichen Bewilligungen verfügen,
+- 4. gewährleistet ist, dass die durch die Angehörigen des zahnärztlichen Berufs gemäß § 50c in der Krankenanstalt erbrachten zahnmedizinischen Leistungen nach Inhalt und Umfang den Studierenden der Zahnmedizin die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten vermitteln und
+- 5. gewährleistet ist, dass die Einrichtung über die zur Erreichung des Ausbildungsziels erforderliche Patientenfrequenz und Ausstattung, insbesondere in apparativer Hinsicht, verfügt.
+
+## § 50e
+<!-- {"label":"§ 50e","id":"NOR40078162","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+
+**Ausbildung in zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien und sonstigen zahnärztlichen Ausbildungsstätten**
+§ 50e. (1) Der/Die Angehörige des zahnärztlichen Berufs gemäß § 50c ist im Rahmen der Ausbildung in zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien oder sonstigen zahnärztlichen Ausbildungsstätten zur Vermittlung der praktischen Kenntnisse und Fertigkeiten an die Studierenden der Zahnmedizin im Zuge seiner/ihrer Berufsausübung verpflichtet.
+(2) Die Studierenden der Zahnmedizin dürfen im Rahmen der Ausbildung in zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien oder sonstigen zahnärztlichen Ausbildungsstätten Tätigkeiten gemäß § 4 nur unter Anleitung und Aufsicht eines/einer Angehörigen des zahnärztlichen Berufs gemäß § 50c durchführen.
+(3) Der/Die Angehörige des zahnärztlichen Berufs gemäß § 50c hat nach Maßgabe der studienrechtlichen Vorschriften den Erwerb von praktischen Kenntnissen und Fertigkeiten laufend zu überprüfen und zu beurteilen, ob diese den Anforderungen des von der jeweiligen Medizinischen Universität festgelegten Leistungskatalogs entsprechen. Die Beurteilung ist im Leistungskatalog zu vermerken.
+(4) In einer zahnärztlichen Lehrpraxis darf jeweils nur ein/eine Studierender/Studierende der Zahnmedizin ausgebildet werden. In einer zahnärztlichen Lehrgruppenpraxis, einem zahnärztlichen Lehrambulatorium oder einer sonstigen zahnärztlichen Ausbildungsstätte darf die Zahl der auszubildenden Studierenden der Zahnmedizin die Zahl der in der zahnärztlichen Lehrgruppenpraxis, im zahnärztlichen Lehrambulatorium oder in der sonstigen zahnärztlichen Ausbildungsstätte beschäftigten Angehörigen des zahnärztlichen Berufs gemäß § 50c nicht überschreiten.
+(5) Durch die Ausbildung in zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien oder sonstigen zahnärztlichen Ausbildungsstätten wird kein Dienstverhältnis begründet.
+
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40070424","since":"2006-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40078163","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
 8. Abschnitt
 Strafbestimmungen
@@ -642,7 +708,7 @@ ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vors
 - 2. der/die Täter/Täterin bereits zweimal wegen unbefugter zahnärztlicher Tätigkeit bestraft worden ist,
 ist der/die Täter/Täterin mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
 (3) Wer
-- 1. den in § 5 Abs. 5, § 12 Abs. 1 und 7 zweiter Satz, § 14 Abs. 1, § 16, § 17 Abs. 1, § 18 Abs. 1, 2, 3 und 5, § 19, § 20, § 21 Abs. 1, § 22 Abs. 1, § 23, § 24, § 25, § 26, § 27 Abs. 2 bis 4, § 28 Abs. 2, § 29, § 30, § 31 Abs. 2 und 3 erster Satz, § 33, § 34 Abs. 2, § 35 Abs. 1 bis 3, § 36 Abs. 1, § 37, § 38, § 39, § 43 Abs. 1, § 44 Abs. 1, § 49 Abs. 1, § 54 Abs. 2 und 3, § 59 Abs. 2 und § 62 enthaltenen Anordnungen oder Verboten oder
+- 1. den in § 5 Abs. 5, § 12 Abs. 1 und 7 zweiter Satz, § 14 Abs. 1, § 16, § 17 Abs. 1, § 18 Abs. 1, 2, 3 und 5, § 19, § 20, § 21 Abs. 1, § 22 Abs. 1, § 23, § 24, § 25, § 26, § 27 Abs. 2 bis 4, § 28 Abs. 2, § 29, § 30, § 31 Abs. 2 und 3 erster Satz, § 33, § 34 Abs. 2, § 35 Abs. 1 bis 3, § 36 Abs. 1, § 37, § 38, § 39, § 43 Abs. 1, § 44 Abs. 1, § 49 Abs. 1, § 50a Abs. 2, § 50e Abs. 1 bis 4, § 54 Abs. 2 und 3, § 59 Abs. 2 und § 62 enthaltenen Anordnungen oder Verboten oder
 - 2. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Anordnungen oder Verboten
 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
 (4) Auch der Versuch gemäß Abs. 1 bis 3 ist strafbar.
@@ -826,12 +892,17 @@ ist verboten.
 (2) Mit Ablauf des 31. Dezember 2005 anhängige Verfahren gemäß §§ 22, 27, 29, 30, 37, 56, 58a, 59, 62 und 63 ÄrzteG 1998, in der Fassung der 6. Ärztegesetz-Novelle, die Angehörige des zahnärztlichen Berufs betreffen, sind mit 1. Jänner 2006 nach den entsprechenden Bestimmungen dieses Bundesgesetzes fortzusetzen und abzuschließen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40070445","since":"2006-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40078165","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
 
 4. Abschnitt
 Schlussbestimmungen
 In-Kraft-Treten
-§ 72. Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+§ 72. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+(2) Mit Ablauf des 31. Dezember 2012 treten
+- 1. im Inhaltsverzeichnis der 7a. Abschnitt des 1. Hauptstücks,
+- 2. im 1. Hauptstück der 7a. Abschnitt sowie
+- 3. in § 51 Abs. 3 Z 1 die Paragraphen- und Satzzeichenfolge „§ 50a Abs. 1 (Anm.: richtig: § 50a Abs. 2), § 50e Abs. 1 bis 4,“
+in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 außer Kraft.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40070446","since":"2006-01-01"} -->
