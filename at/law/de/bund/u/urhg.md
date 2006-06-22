@@ -966,16 +966,16 @@ Brief- und Bildnisschutz.
 (2) Absatz 1 gilt auch für Werke der Literatur und der Kunst, die den urheberrechtlichen Schutz dieses Gesetzes nicht genießen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40041646","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 81","id":"NOR40078175","since":"2006-06-22","amended_by":"BGBl. I Nr. 81/2006"} -->
 
-III. Hauptstück.
-Rechtsdurchsetzung
-I. Abschnitt.
-Zivilrechtliche Vorschriften.
-Unterlassungsanspruch.
+**III. Hauptstück.**
+**Rechtsdurchsetzung**
+**I. Abschnitt.**
+**Zivilrechtliche Vorschriften.**
+**Unterlassungsanspruch.**
 § 81. (1) Wer in einem auf dieses Gesetz gegründeten Ausschließungsrecht verletzt worden ist oder eine solche Verletzung zu besorgen hat, kann auf Unterlassung klagen. Der Inhaber eines Unternehmens kann hierauf auch dann geklagt werden, wenn eine solche Verletzung im Betrieb seines Unternehmens von einem Bediensteten oder Beauftragten begangen worden ist oder droht; § 81 Abs. 1a gilt sinngemäß.
 (1a) Bedient sich derjenige, der eine solche Verletzung begangen hat oder von dem eine solche Verletzung droht, hiezu der Dienste eines Vermittlers, so kann auch dieser auf Unterlassung nach Abs. 1 geklagt werden. Wenn, bei diesem die Voraussetzungen für einen Ausschluss der Verantwortlichkeit nach den §§ 13 bis 17 ECG vorliegen, kann er jedoch erst nach Abmahnung geklagt werden.
-(2) Einstweilige Verfügungen können erlassen werden, auch wenn die im § 381 der Exekutionsordnung bezeichneten Voraussetzungen nicht zutreffen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 81/2006)
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40041647","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
@@ -1046,13 +1046,28 @@ Unterlassungsanspruch.
 (3) Die Abs. 1 und 2 gelten sinngemäß auch für denjenigen, der nach § 42b Abs. 3 Z 1 von der Haftung ausgenommen ist.
 
 ## § 87b
-<!-- {"label":"§ 87b","id":"NOR40074750","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
+<!-- {"label":"§ 87b","id":"NOR40078176","since":"2006-06-22","amended_by":"BGBl. I Nr. 81/2006"} -->
 
-Anspruch auf Auskunft
+**Anspruch auf Auskunft**
 § 87b. (1) Wer im Inland Werkstücke verbreitet, an denen das Verbreitungsrecht durch In-Verkehr-Bringen in einem Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des Europäischen Wirtschaftsraums erloschen ist (§ 16 Abs. 3), hat dem Berechtigten auf Verlangen richtig und vollständig Auskunft über Hersteller, Inhalt, Herkunftsland und Menge der verbreiteten Werkstücke zu geben. Anspruch auf Auskunft hat, wem das Recht, die Werkstücke im Inland zu verbreiten, im Zeitpunkt des Erlöschens zugestanden ist.
-(2) Wer im geschäftlichen Verkehr durch die Herstellung oder Verbreitung von Vervielfältigungsstücken unbefugt ein Werk der Literatur oder Kunst oder einen sonstigen Schutzgegenstand auf eine nach diesem Bundesgesetz dem Rechteinhaber vorbehaltene Verwertungsart benutzt, hat dem Verletzten über die Identität Dritter (Name und Anschrift), die an der Herstellung oder am Vertrieb der Vervielfältigungsstücke beteiligt waren, und über ihre Vertriebswege Auskunft zu geben, sofern dies nicht unverhältnismäßig im Vergleich zur Schwere der Verletzung wäre.
-(3) Vermittler im Sinne des § 81 Abs. 1a haben dem Verletzten Auskunft über die Identität des Verletzers (Name und Anschrift) zu geben.
+(2) Wer in einem auf dieses Gesetz gegründeten Ausschließungsrecht verletzt worden ist, kann Auskunft über den Ursprung und die Vertriebswege der rechtsverletzenden Waren und Dienstleistungen verlangen, sofern dies nicht unverhältnismäßig im Vergleich zur Schwere der Verletzung wäre und nicht gegen gesetzliche Verschwiegenheitspflichten verstoßen würde; zur Erteilung der Auskunft sind der Verletzer und die Personen verpflichtet, die gewerbsmäßig
+- 1. rechtsverletzende Waren in ihrem Besitz gehabt,
+- 2. rechtsverletzende Dienstleistungen in Anspruch genommen oder
+- 3. für Rechtsverletzungen genutzte Dienstleistungen erbracht haben.
+(2a) Die Pflicht zur Auskunftserteilung nach Abs. 2 umfasst, soweit angebracht,
+- 1. die Namen und Anschriften der Hersteller, Vertreiber, Lieferanten und der anderen Vorbesitzer der Waren oder Dienstleistungen sowie der gewerblichen Abnehmer und Verkaufsstellen, für die sie bestimmt waren,
+- 2. die Mengen der hergestellten, ausgelieferten, erhaltenen oder bestellten Waren und die Preise, die für die Waren oder Dienstleistungen bezahlt wurden.
+(3) Vermittler im Sinn des § 81 Abs. 1a haben dem Verletzten auf dessen schriftliches und ausreichend begründetes Verlangen Auskunft über die Identität des Verletzers (Name und Anschrift) beziehungsweise die zur Feststellung des Verletzers erforderlichen Auskünfte zu geben. In die Begründung sind insbesondere hinreichend konkretisierte Angaben über die den Verdacht der Rechtsverletzung begründenden Tatsachen aufzunehmen. Der Verletzte hat dem Vermittler die angemessenen Kosten der Auskunftserteilung zu ersetzen.
 (4) Vertreter des Kunstmarkts, die an einer dem Folgerecht unterliegenden Veräußerung im Sinn des § 16b Abs. 2 beteiligt waren, haben dem Berechtigten auf Verlangen richtig und vollständig alle Auskünfte zu geben, die für die Sicherung der Zahlung aus dieser Veräußerung erforderlich sein können. Der Anspruch erlischt, wenn die Auskünfte nicht in einem Zeitraum von drei Jahren nach der Weiterveräußerung verlangt werden.
+
+## § 87c
+<!-- {"label":"§ 87c","id":"NOR40078177","since":"2006-06-22","amended_by":"BGBl. I Nr. 81/2006"} -->
+
+**Einstweilige Verfügungen**
+§ 87c. (1) Mit Beziehung auf Ansprüche auf Unterlassung, Beseitigung, angemessenes Entgelt, Schadenersatz und Herausgabe des Gewinns nach diesem Gesetz können einstweilige Verfügungen sowohl zur Sicherung des Anspruchs selbst als auch zur Sicherung von Beweismitteln erlassen werden.
+(2) Zur Sicherung von Ansprüchen auf angemessenes Entgelt, Schadenersatz und Herausgabe des Gewinns können im Fall von gewerbsmäßig begangenen Rechtsverletzungen einstweilige Verfügungen erlassen werden, wenn wahrscheinlich ist, dass die Erfüllung dieser Forderungen gefährdet ist.
+(3) Zur Sicherung von Unterlassungs- und Beseitigungsansprüchen können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 der Exekutionsordnung bezeichneten Voraussetzungen nicht zutreffen.
+(4) Einstweilige Verfügungen nach Abs. 1 sind auf Antrag der gefährdeten Partei ohne Anhörung des Gegners zu erlassen, wenn der gefährdeten Partei durch eine Verzögerung wahrscheinlich ein nicht wieder zu gut machender Schaden entstünde oder wenn die Gefahr besteht, dass Beweise vernichtet werden.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12024496","since":"1936-07-01"} -->
@@ -1319,12 +1334,12 @@ Anspruch auf Auskunft
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40074751","since":"2006-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40078178","since":"2006-06-22"} -->
 
 **Artikel II**
 **Beziehung zum Gemeinschaftsrecht**
-**(Anm.: aus BGBl. I Nr. 22/2006, zu den §§ 16b, 60 und 87b, BGBl. Nr. 111/1936)**
-Mit Art. I Z 1, 7 und 9 wird das Urheberrechtsgesetz an die Richtlinie 2001/84/EG des Europäischen Parlaments und des Rates über das Folgerecht des Urhebers des Originals eines Kunstwerks, ABl. Nr. L 272 vom 13. 10. 2001, Seite 32, angepasst.
+**(Anm.: aus BGBl. I Nr. 81/2006, zu den §§ 81, 87b und 87c, BGBl. Nr. 111/1936)**
+Mit diesem Bundesgesetz wird das Urheberrechtsgesetz an die Richtlinie 2004/48/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Rechte des geistigen Eigentums, ABl. Nr. L 157 vom 30. 4. 2004, Seite 45, angepasst.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160192","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
