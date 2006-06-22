@@ -59,12 +59,13 @@ language_status: "official"
   - i) zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zum Zukauf von Raufutter und Raufutterersatzprodukten in Folge der Hochwasserereignisse im Sommer 2005 entstehen, bis zu 1,5 Millionen Euro. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen die Abwicklung festzulegen, wobei ein gleich hoher Beitrag der Länder vorzusehen ist.
 
 ## Art. 66 § 5
-<!-- {"label":"Art. 66 § 5","id":"NOR40045227","since":"2003-10-29","amended_by":"BGBl. I Nr. 89/2003"} -->
+<!-- {"label":"Art. 66 § 5","id":"NOR40078156","since":"2006-06-22","amended_by":"BGBl. I Nr. 79/2006"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
 § 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 29 Millionen Euro begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
 (2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
 (2a) Insoweit die in § 3 Z 4 lit. h vorgesehenen 3 Millionen Euro am Ende des Haushaltsjahres 2003 noch nicht in Anspruch genommen wurden, erhöht sich die in Abs. 1 normierte Obergrenze für die Rücklage und ist im Jahr 2004 der Erhöhungsbetrag der Rücklage für die Zwecke gemäß § 3 Z 4 lit. h zu verwenden.
+(2b) In den Jahren 2006 bis 2008 werden die Mittel zur Beschaffung von Einsatzgeräten der Feuerwehren gemäß § 3 Z 2 aus der Rücklage erforderlichenfalls um den Betrag erhöht, um den die Summe aus den Überweisungen des Bundes an die Länder aus der Feuerschutzsteuer in diesen Jahren auf Basis des Aufkommens in den Monaten Oktober des Vorjahres bis September des laufenden Jahres (§ 18 Abs. 3 des Finanzausgleichsgesetzes 2005, BGBl. I Nr. 156/2004) und aus den Anteilen gemäß § 3 Z 2 auf Basis der Aufkommen an Einkommensteuer und Körperschaftsteuer in den Monaten November des Vorjahres bis Oktober des laufenden Jahres den Betrag von 90 Millionen Euro unterschreitet.
 (3) In den Jahren 2001 bis 2003 ist die Rücklage weiters für die Finanzierung des Zuschusses auf Grund der BSE-Krise gemäß § 3 Z 3 lit. b zu verwenden.
 (4) Wenn die Rücklage erschöpft ist, können für die Finanzierung der Leistungen gemäß den Abs. 2 bis 3 die Mittel aus dem Anteil gemäß § 3 Z 4 lit. a und b mit Ausnahme der Mittel zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden verwendet werden.
 
