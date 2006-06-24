@@ -98,12 +98,12 @@ zu dokumentieren.
 - 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12142417","since":"1999-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40078475","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Berufsberechtigung**
 § 9. (1) Zur Ausübung des kardiotechnischen Dienstes sind Personen berechtigt, die
 - 1. eigenberechtigt sind,
-- 2. die für die Erfüllung der Berufspflichten erforderliche körperliche und geistige Eignung und Vertrauenswürdigkeit besitzen,
+- 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. einen Qualifikationsnachweis (§§ 10 bis 12) erbringen,
 - 4. über die für die Berufsausübung erforderlichen Sprachkenntnisse verfügen und
 - 5. in die Kardiotechnikerliste eingetragen sind.
@@ -118,7 +118,7 @@ zu dokumentieren.
 § 10. Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung nach den Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12142419","since":"1999-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40078476","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Qualifikationsnachweis - EWR**
 § 11. (1) Eine in einem anderen EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im kardiotechnischen Dienst gilt als Qualifikationsnachweis, wenn diese
@@ -132,7 +132,7 @@ entspricht, sofern diese Ausbildung der österreichischen Ausbildung gleichwerti
 zu knüpfen, wenn sich die absolvierte Ausbildung wesentlich von der österreichischen Ausbildung unterscheidet.
 (4) Ein Anpassungslehrgang gemäß Abs. 3 Z 1 ist die Ausübung des kardiotechnischen Dienstes in Österreich unter der Verantwortung eines diplomierten Kardiotechnikers.
 (5) Eine Eignungsprüfung gemäß Abs. 3 Z 1 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung vor dem Kardiotechnikerbeirat, mit der die Fähigkeiten des Antragstellers, in Österreich den kardiotechnischen Dienst auszuüben, beurteilt werden.
-(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
+(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
 (7) Die Entscheidung über die Zulassung zur Berufsausübung gemäß Abs. 2 hat innerhalb von vier Monaten zu erfolgen.
 (8) Nähere Vorschriften über die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
@@ -305,11 +305,11 @@ verfügt.
 (3) Kardiotechniker in Ausbildung können zur unselbständigen Ausübung der in § 3 umschriebenen Tätigkeiten in gemäß § 21 anerkannten Ausbildungsstätten unter Anleitung und Aufsicht eines diplomierten Kardiotechnikers herangezogen werden, sofern sie bereits über die entsprechenden Kenntnisse und Fertigkeiten verfügen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12142433","since":"1999-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40078477","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Zulassung zur Ausbildung**
 § 25. Personen, die sich um die Aufnahme zur Ausbildung im kardiotechnischen Dienst bewerben, haben nachzuweisen:
-- 1. die zur Erfüllung der Berufspflichten notwendige körperliche und geistige Eignung,
+- 1. die zur Erfüllung der Berufspflichten notwendige gesundheitliche Eignung,
 - 2. die Vetrauenswürdigkeit und
 - 3. ein Diplom im radiologisch-technischen Dienst oder
 - 4. ein Diplom im medizinisch-technischen Laboratoriumsdienst oder
@@ -326,12 +326,12 @@ verfügt.
 (4) Der Träger der Ausbildungsstätte hat die Zulassung eines Auszubildenden dem Bundesminister für Arbeit, Gesundheit und Soziales binnen vier Wochen zu melden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12142435","since":"1999-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40078478","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Ausschluß von der Ausbildung**
 § 27. (1) Eine Person kann von der Ausbildung zur Ausübung des kardiotechnischen Dienstes ausgeschlossen werden, wenn sie sich aus folgenden Gründen als untauglich erweist:
 - 1. mangelnde Vertrauenswürdigkeit oder
-- 2. mangelnde körperliche oder geistige Eignung oder
+- 2. mangelnde gesundheitliche Eignung oder
 - 3. schwerwiegende Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung oder
 - 4. schwerwiegende Verstöße gegen die Anstaltsordnung, die eine verläßliche Berufsausübung nicht erwarten lassen.
 (2) Über den Ausschluß entscheidet der Träger der Ausbildungsstätte unter Beiziehung des Ausbildungsverantwortlichen.
