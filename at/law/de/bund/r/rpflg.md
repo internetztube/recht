@@ -277,11 +277,11 @@ language_status: "official"
 § 23. Gerichtsbedienstete, die die Erfordernisse für die Ernennung auf eine Planstelle der Verwendungsgruppe B (Gehobener Dienst) erfüllen und die Gerichtskanzleiprüfung sowie die Prüfung für den Fachdienst bei Gericht erfolgreich abgelegt haben, sind nach Maßgabe des § 24 Abs. 2 zur Ausbildung zum Rechtspfleger zuzulassen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12033917","since":"1986-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40078419","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Zulassung**
 § 24. (1) Über den Antrag eines Gerichtsbediensteten auf Zulassung zur Rechtspflegerausbildung für eines der im § 2 angeführten Arbeitsgebiete hat der Präsident des Oberlandesgerichtes zu entscheiden.
-(2) Der Antrag ist abzulehnen, wenn voraussichtlich kein Bedarf auf dem angestrebten Arbeitsgebiet gegeben ist, wenn die Zulassung aus dienstlichen Gründen nicht möglich ist oder wenn dem Antragsteller die körperliche oder geistige Eignung für die Ausbildung zum Rechtspfleger offenbar fehlt.
+(2) Der Antrag ist abzulehnen, wenn voraussichtlich kein Bedarf auf dem angestrebten Arbeitsgebiet gegeben ist, wenn die Zulassung aus dienstlichen Gründen nicht möglich ist oder wenn dem Antragsteller die persönliche und fachliche Eignung für die mit der Ausübung des Amtes eines Rechtspflegers verbundenen Aufgaben offenbar fehlt.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12033918","since":"1986-01-01"} -->
