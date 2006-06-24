@@ -1299,12 +1299,12 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Die im § 39 vorgesehene Bestimmung einer Zahlungsfrist muß einen Hinweis auf die eintretende Umwandlung der Versicherung enthalten.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40058546","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 176","id":"NOR40078881","since":"2006-06-24","amended_by":"BGBl. I Nr. 95/2006"} -->
 
 § 176. (1) Wird eine Kapitalversicherung für den Todesfall, die in der Art genommen ist, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, durch Rücktritt, Kündigung oder Anfechtung aufgehoben, so hat der Versicherer den auf die Versicherung entfallenden Rückkaufswert zu erstatten.
 (2) Das gleiche gilt bei einer Versicherung der in Abs. 1 bezeichneten Art auch dann, wenn nach dem Eintritt des Versicherungsfalls der Versicherer von der Verpflichtung zur Zahlung des vereinbarten Kapitals frei ist. Im Fall des § 170 Abs. 1 ist jedoch der Versicherer zur Erstattung des Rückkaufswerts nicht verpflichtet.
 (2a) Bei der Berechnung des Rückkaufswertes eines Vertrages, der von einem Versicherungsvermittler (§ 137 Abs. 1 GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
-(3a) Bei der Berechnung der prämienfreien Versicherungsleistung für einen Vertrag, der von einem Versicherungsvermittler (§ 137 Abs. GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
+(2b) Bei der Berechnung der prämienfreien Versicherungsleistung für einen Vertrag, der von einem Versicherungsvermittler (§ 137 Abs. GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
 (3) Der Rückkaufswert ist nach den anerkannten Regeln der Versicherungsmathematik auf Grund der Rechnungsgrundlagen der Prämienkalkulation für den Schluß der laufenden Versicherungsperiode als Zeitwert der Versicherung zu berechnen. Prämienrückstände werden vom Rückkaufswert abgesetzt.
 (4) Der Versicherer ist zu einem Abzug nur berechtigt, wenn dieser vereinbart und angemessen ist.
 
@@ -1535,7 +1535,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40058547","since":"2004-11-30","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 191c","id":"NOR40078526","since":"2006-06-24","amended_by":"BGBl. I Nr. 95/2006"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1543,7 +1543,9 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (4) § 178g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2001 tritt mit 1. September 2001 in Kraft.
 (5) Die §§ 39a, 178g und 191c in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (6) § 165a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2004 tritt mit 1. Oktober 2004 in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge, die vor diesem Zeitpunkt abgeschlossen wurden, nicht anzuwenden.
-(6) § 5b Abs. 2 Z 3, § 43 Abs. 3 bis 5 und § 176 Abs. 2a und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
+(7) § 5b Abs. 2 Z 3, § 43 Abs. 3 bis 5 und § 176 Abs. 2a und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
+(8) Die §§ 165a, 174 sowie 176 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2006 treten mit 1. Jänner 2007 in Kraft. Sie sind auf Versicherungsverträge anzuwenden, die nach dem 31. Dezember 2006 geschlossen werden.
+(9) Die §§ 178b Abs. 5 und 178n in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2006 treten mit 1. Dezember 2007 in Kraft. Sie sind auf Versicherungsverträge anzuwenden, die nach dem 30. November 2007 geschlossen werden.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
@@ -1554,6 +1556,14 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
 
 § 192. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40078527","since":"2006-06-24"} -->
+
+**Artikel III**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 95/2006, zu den §§ 165a, 174, 176, 178b und 178n, BGBl. Nr. 2/1959)**
+Mit diesem Bundesgesetz wird die Richtlinie 2004/113/EG des Rates vom 13. Dezember 2004 zur Verwirklichung des Grundsatzes der Gleichbehandlung von Männern und Frauen beim Zugang zu und bei der Versorgung mit Gütern und Dienstleistungen, ABl. Nr. L 373 vom 21. Dezember 2004, S. 37, umgesetzt.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40018146","since":"2001-05-09"} -->
