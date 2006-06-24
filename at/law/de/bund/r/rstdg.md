@@ -31,7 +31,7 @@ Aufnahmeerfordernisse
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
 - 1. die österreichische Staatsbürgerschaft;
 - 2. die volle Handlungsfähigkeit;
-- 3. die uneingeschränkte persönliche, geistige und fachliche Eignung sowie die körperliche Eignung für den Richterberuf;
+- 3. die uneingeschränkte persönliche und fachliche Eignung für die mit der Ausübung des richterlichen Amtes verbundenen Aufgaben;
   - 4. a) die Zurücklegung des rechtswissenschaftlichen Magister- oder Diplomstudiums nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
   - b) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
   - c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
@@ -1278,9 +1278,8 @@ Ruhestand
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40078351","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
-Enthebung des Richters vor der unfreiwilligen Versetzung auf eine
-andere Planstelle oder in den Ruhestand
-§ 95. (1) Das Dienstgericht kann nach Anhörung der Oberstaatsanwaltschaft (der Generalprokuratur) ohne mündliche Verhandlung die Enthebung des Richters vom Dienst verfügen, wenn dies mit Rücksicht auf die Art seiner körperlichen oder geistigen Eigenschaften oder Gebrechen erforderlich ist.
+**Enthebung des Richters vor der unfreiwilligen Versetzung auf eine andere Planstelle oder in den Ruhestand**
+§ 95. (1) Das Dienstgericht kann nach Anhörung der Oberstaatsanwaltschaft (der Generalprokuratur) ohne mündliche Verhandlung die Enthebung des Richters vom Dienst verfügen, wenn dies mit Rücksicht auf seine gesundheitliche Verfassung erforderlich ist.
 (2) Die Enthebung vom Dienst hat keine Änderung der Bezüge zur Folge. Die Zeit der Enthebung ist für die Vorrückung und die Bemessung des Ruhegenusses zu berücksichtigen.
 
 ## § 96
