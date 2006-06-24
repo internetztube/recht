@@ -415,15 +415,23 @@ verlangen.
 § 55. Im übrigen gilt § 119 Abs. 2 (Ausschluß der Öffentlichkeit), § 149 (Urteilsveröffentlichung), § 151 (Rechnungslegung) und § 154 (Verjährung) des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40059565","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 55a","id":"NOR40078576","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
 
-§ 55a. (1) Wer die dem Inhaber einer Marke zustehenden Befugnisse verletzt, hat dem Verletzten auf Verlangen unverzügliche Auskunft über die Herkunft und den Vertriebsweg von widerrechtlich gekennzeichneten Gegenständen zu geben, es sei denn, dass dies im Einzelfall unverhältnismäßig ist.
-(2) Der nach Abs. 1 zur Auskunft Verpflichtete hat Angaben zu machen über Namen und Anschrift des Herstellers, des Lieferanten und anderer Vorbesitzer des Erzeugnisses, des gewerblichen Abnehmers oder Auftraggebers sowie über die Menge der hergestellten, ausgelieferten, erhaltenen oder bestellten Gegenstände.
+§ 55a. (1) Wer in einer der ihm aus einer Marke zustehenden Befugnisse verletzt worden ist, kann Auskunft über den Ursprung und die Vertriebswege der rechtsverletzenden Waren und Dienstleistungen verlangen, sofern dies nicht unverhältnismäßig im Vergleich zur Schwere der Verletzung wäre und nicht gegen gesetzliche Verschwiegenheitspflichten verstoßen würde; zur Erteilung der Auskunft sind der Verletzer und die Personen verpflichtet, die gewerbsmäßig
+- 1. rechtsverletzende Waren in ihrem Besitz gehabt,
+- 2. rechtsverletzende Dienstleistungen in Anspruch genommen oder
+- 3. für Rechtsverletzungen genutzte Dienstleistungen erbracht haben.
+(2) Die Pflicht zur Auskunftserteilung nach Abs. 1 umfasst, soweit angebracht,
+- 1. die Namen und Anschriften der Hersteller, Vertreiber, Lieferanten und der anderen Vorbesitzer der Waren oder Dienstleistungen sowie der gewerblichen Abnehmer und Verkaufsstellen, für die sie bestimmt waren,
+- 2. die Mengen der hergestellten, ausgelieferten, erhaltenen oder bestellten Waren und die Preise, die für die Waren oder Dienstleistungen bezahlt wurden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12041095","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 56","id":"NOR40078577","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
 
-§ 56. Zur Sicherung der in diesem Abschnitt normierten Ansprüche auf Unterlassung und Beseitigung können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 der Exekutionsordnung bezeichneten Voraussetzungen nicht zutreffen. Jedoch kann eine einstweilige Verfügung, die auf eine seit mehr als fünf Jahren eingetragene Marke gestützt wird, nur erlassen werden, wenn glaubhaft gemacht ist, daß der Löschungsgrund nach § 33a nicht vorliegt.
+§ 56. (1) Mit Beziehung auf Ansprüche auf Unterlassung, Beseitigung, angemessenes Entgelt, Schadenersatz und Herausgabe des Gewinns nach diesem Gesetz können einstweilige Verfügungen sowohl zur Sicherung des Anspruchs selbst als auch zur Sicherung von Beweismitteln erlassen werden. Jedoch kann eine einstweilige Verfügung, die auf eine seit mehr als fünf Jahren eingetragene Marke gestützt wird, nur erlassen werden, wenn glaubhaft gemacht ist, dass der Löschungsgrund nach § 33a nicht vorliegt.
+(2) Zur Sicherung von Ansprüchen auf angemessenes Entgelt, Schadenersatz und Herausgabe des Gewinns können im Fall von gewerbsmäßig begangenen Rechtsverletzungen einstweilige Verfügungen erlassen werden, wenn wahrscheinlich ist, dass die Erfüllung dieser Forderungen gefährdet ist.
+(3) Zur Sicherung von Unterlassungs- und Beseitigungsansprüchen können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 der Exekutionsordnung bezeichneten Voraussetzungen nicht zutreffen.
+(4) Einstweilige Verfügungen nach Abs. 1 sind auf Antrag der gefährdeten Partei ohne Anhörung des Gegners zu erlassen, wenn der gefährdeten Partei durch eine Verzögerung wahrscheinlich ein nicht wieder gut zu machender Schaden entstünde oder wenn die Gefahr besteht, dass Beweise vernichtet werden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12028579","since":"1970-12-01"} -->
@@ -437,10 +445,10 @@ verlangen.
 (2) Im Fall des Abs. 1 kann sich der Inhaber der jüngeren Marke oder der Benutzer des jüngeren Kennzeichens der Benutzung der älteren registrierten Marke nicht widersetzen, obwohl diese ihm gegenüber nicht mehr geltend gemacht werden kann.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12041134","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 59","id":"NOR40078578","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
 
 § 59. (1) Wenn eine geschäftliche Kundgebung oder Mitteilung, in Ansehung deren ein Exekutionstitel auf Unterlassung im Sinne des § 51 vorliegt, in einem nicht der Verfügung des Verpflichteten unterliegenden Druckwerk erscheint, kann auf Antrag des betreibenden Gläubigers von dem zur Bewilligung der Exekution zuständigen Gericht an den Inhaber des mit dem Verlag oder der Verbreitung des Druckwerks befaßten Unternehmens (Herausgeber oder Eigentümer der Zeitung) das Gebot (§ 355 EO) erlassen werden, das fernere Erscheinen der Kundgebung oder Mitteilung in den nach Zustellung des Gebots erscheinenden Nummern, Ausgaben oder Auflagen des Druckwerks oder, wenn das Druckwerk nur diese Kundgebung oder Mitteilung enthält, seine fernere Verbreitung einzustellen.
-(2) Diese Maßregel kann auch als einstweilige Verfügung im Sinne des § 382 EO nach Maßgabe der Bestimmungen der Exekutionsordnung auf Antrag einer gefährdeten Partei angeordnet werden. § 56 erster Satz ist anzuwenden.
+(2) Diese Maßregel kann auch als einstweilige Verfügung im Sinne des § 382 der Exekutionsordnung nach Maßgabe der Bestimmungen der Exekutionsordnung auf Antrag einer gefährdeten Partei angeordnet werden. § 56 Abs. 1 erster Satz und Abs. 3 und 4 ist anzuwenden.
 (3) Auf den dem Antragsteller wegen Zuwiderhandlungen gegen das Gebot (§ 355 EO) zustehenden Schadenersatzanspruch ist § 53 Abs. 2 Z 1 und Abs. 4 sinngemäß anzuwenden.
 
 ## § 60
@@ -587,9 +595,9 @@ Nr. L 99 vom 17. April 2003 S. 1
 (4) Hat ein Bediensteter oder Beauftragter im Betrieb eines Unternehmens eine der im Abs. 1 genannten Handlungen vorgenommen, so kann der Inhaber des Unternehmens, unbeschadet einer allfälligen Haftung dieser Personen, auf Schadenersatz unter sinngemäßer Anwendung des § 53 Abs. 2 und 4 und auf Rechnungslegung in Anspruch genommen werden, wenn ihm die Rechtsverletzung bekannt war oder bekannt sein musste.
 
 ## § 68g
-<!-- {"label":"§ 68g","id":"NOR40059571","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 68g","id":"NOR40078579","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
 
-§ 68g. (1) Zur Sicherung der in diesem Abschnitt normierten Ansprüche auf Unterlassung und Beseitigung können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen.
+§ 68g. (1) Mit Beziehung auf Ansprüche auf Unterlassung, Beseitigung, Schadenersatz und Herausgabe des Gewinns nach diesem Gesetz können einstweilige Verfügungen sowohl zur Sicherung des Anspruchs selbst als auch zur Sicherung von Beweismitteln erlassen werden. § 56 Abs. 2 bis 4 ist sinngemäß anzuwenden.
 (2) Im Übrigen sind § 55a sowie § 119 Abs. 2 (Ausschluss der Öffentlichkeit), § 149 (Urteilsveröffentlichung), § 151 (Rechnungslegung) und § 154 (Verjährung) des Patentgesetzes 1970 auf die zivilgerichtlichen Verletzungsverfahren nach diesem Abschnitt sinngemäß anzuwenden.
 
 ## § 68h
@@ -634,15 +642,14 @@ ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat
 (3) Wird die nachträgliche Feststellung der Ungültigkeit einer Marke nach Abs. 1 im Zusammenhang mit § 33a beantragt, so ist statt auf den im § 33a Abs. 1 und 6 genannten Tag der Antragstellung auf den Wirksamkeitszeitpunkt der Löschung der den Zeitrang begründenden Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung abzustellen.
 
 ## § 69b
-<!-- {"label":"§ 69b","id":"NOR40059572","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 69b","id":"NOR40078580","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
 
-§ 69b. (1) Das Patentamt entscheidet über die Zulässigkeit (Art. 108 Abs. 2 der Verordnung (EG) Nr. 40/94) eines gemäß Art. 109 Abs. 3 der Verordnung (EG) Nr. 40/94 übermittelten Antrages auf Umwandlung einer angemeldeten oder eingetragenen Gemeinschaftsmarke.
-(2) Der Antragsteller hat nach Aufforderung durch das Patentamt innerhalb einer auf Antrag verlängerbaren Frist von zwei Monaten
+§ 69b. Zu einem vom Harmonisierungsamt für den Binnenmarkt (Marken, Muster und Modelle) übermittelten Antrag auf Umwandlung einer angemeldeten oder eingetragenen Gemeinschaftsmarke in eine nationale Anmeldung hat der Anmelder nach Aufforderung durch das Patentamt innerhalb einer auf Antrag verlängerbaren Frist von zwei Monaten
 - 1. die für eine nationale Anmeldung zu zahlenden Gebühren zu zahlen,
 - 2. die geforderten Darstellungen der Marke, bei Klangmarken überdies eine klangliche Wiedergabe der Marke auf einem Datenträger, gemäß § 16 Abs. 2 vorzulegen,
 - 3. eine deutschsprachige Übersetzung des Umwandlungsantrages und der ihm beigefügten Unterlagen vorzulegen, wenn der Umwandlungsantrag oder die ihm beigefügten Unterlagen nicht bereits in deutscher Sprache übermittelt wurden, und
-- 4. sofern er nicht gemäß § 61 durch einen befugten Vertreter vertreten ist oder einen Zustellungsbevollmächtigten namhaft gemacht hat, eine Anschrift gemäß Art. 110 Abs. 3c der Verordnung (EG) Nr. 40/94 bekanntzugeben.
-(3) Ergibt die Prüfung, daß gegen die Zulässigkeit der Umwandlung Bedenken bestehen, so ist der Antragsteller aufzufordern, sich binnen einer vom Patentamt bestimmten Frist zu äußern. Wird nach rechtzeitiger Äußerung oder nach Ablauf der Frist die Unzulässigkeit der Umwandlung festgestellt oder wurde der Aufforderung gemäß Abs. 2 nicht entsprochen, so ist der Umwandlungsantrag mit Beschluß zurückzuweisen.
+- 4. sofern er nicht gemäß § 61 durch einen befugten Vertreter vertreten ist oder einen Zustellungsbevollmächtigten namhaft gemacht hat, eine Anschrift gemäß Art. 110 Abs. 3c der Verordnung (EG) Nr. 40/94 bekannt zu geben.
+Andernfalls ist die aus dem Umwandlungsantrag hervorgegangene Anmeldung mit Beschluss zurückzuweisen.
 
 ## § 69c
 <!-- {"label":"§ 69c","id":"NOR12041120","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -753,14 +760,20 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (8) § 60 Abs. 4 und § 68h Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## § 81a
-<!-- {"label":"§ 81a","id":"NOR40070575","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
+<!-- {"label":"§ 81a","id":"NOR40078581","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
 
-§ 81a. § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
+§ 81a. (1) § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
+(2) §§ 55a, 56, 59 Abs. 2, § 68g Abs. 1, §§ 69b und 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40024998","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 § 82. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40078582","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
+
+§ 83. Mit diesem Bundesgesetz wird das Markenschutzgesetz an die Richtlinie 2004/48/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Rechte des geistigen Eigentums, ABl. Nr. L 157 vom 30.4. 2004, Seite 45, angepasst.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160216","since":"1977-08-01"} -->
