@@ -196,7 +196,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 § 20. Die auf Grund des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, in der Fassung BGBl. Nr. 334/1988 eingerichteten Versorgungssicherungsausschüsse gelten nach Maßgabe der §§ 4 und 16 als Versorgungssicherungsausschüsse im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40025837","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40078516","since":"2006-06-24","amended_by":"BGBl. I Nr. 91/2006"} -->
 
 Geltungsdauer und Vollziehung
 § 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
@@ -205,6 +205,7 @@ Geltungsdauer und Vollziehung
 (4) § 14 Abs. 2 Z 1, § 14 Abs. 3 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1998 treten mit 1. Jänner 1999 in Kraft.
 (5) § 1 Abs. 1, § 4 Abs. 1, 2 Z 1 und Abs. 3, § 5 Abs. 1 und 2, § 7 Abs. 1, 3 und 4, § 8 Abs. 1 und 4, § 9 Abs. 1, § 14, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 1, § 18 Abs. 1, § 21 Abs. 5 und 6, § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2001 treten mit 1. Jänner 2002 in Kraft.
 (6) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
+(7) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2011 außer Kraft.
 
 ## Art. 2 § 22
 <!-- {"label":"Art. 2 § 22","id":"NOR40025838","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
@@ -218,27 +219,25 @@ Geltungsdauer und Vollziehung
 - 6. im Übrigen der Bundesminister für Wirtschaft und Arbeit.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12078132","since":"1992-07-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40078882","since":"2006-06-24","amended_by":"BGBl. I Nr. 91/2006"} -->
 
-Anlage
-------
-Welche Waren unter die Warengruppen der Z 1 fallen, bestimmt sich nach dem Zolltarif (Zolltarifgesetz 1988, BGBl. Nr. 155/1987).
-Ziffer 1:
-- - Rohstoffe und Halbfabrikate der Abschnitte I bis IV des Zolltarifs,
-- - Zigarren, Stumpen, Zigarillos und Zigaretten, aus Tabak oder Tabakersatz; anderer verarbeiteter Tabak und anderer verarbeiteter Tabakersatz; „homogenisierter'' oder „rekonstituierter'' Tabak,
-- - Mineralische Stoffe, ausgenommen mineralische Brennstoffe, Mineralöle und ihre Destillationserzeugnisse,
-Erzeugnisse der chemischen Industrie und verwandter Industrien,
-- - Kunststoffe und Waren daraus; Kautschuk und Waren daraus,
-- - Rohe Häute und Felle, Leder, Pelzfelle und Waren daraus; Waren aus tierischen Därmen,
-- - Kork und Waren aus Kork,
-- - Halbstoffe aus Holz oder anderem zellulosehaltigem Fasermaterial; Abfälle von Papier oder Pappe; Papier und Pappe sowie Waren daraus,
-- - Textile Spinnstoffe und Waren daraus,
-- - Schuhe und ähnliche Waren; Teile dieser Waren,
-- - Waren aus Steinen, Gips, Zement, Asbest, Glimmer oder ähnlichen Stoffen; keramische Erzeugnisse; Glas und Glaswaren,
-- - Abfälle und Schrotte aus Eisen und Stahl sowie der NE-Metalle,
-- - Metalle, Halbstoffe und Waren der Kapitel 72 bis 81,
-- - Maschinen und Apparate; elektrotechnische Waren und deren Teile,
-- - Beförderungsmittel,
-- - Optische, photographische und kinematographische, Meß-, Prüf- und Präzisionsinstrumente; medizinische oder chirurgische Instrumente und Apparate; Teile und Zubehör dieser Waren.
-Ziffer 2:
-- Abfallstoffe, soweit sie nicht unter Ziffer 1 fallen.
+**Anlage**
+Welche Waren unter die Warengruppen der Z 1 fallen, bestimmt sich nach der Verordnung (EWG) Nr. 2658/87 des Rates über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 7. September 1987, in der jeweils geltenden Fassung.
+**Z 1:**
+- – Rohstoffe und Halbfabrikate der Abschnitte I bis IV (Kapitel 1 bis 23) der Nomenklatur
+- – Zigarren, Stumpen, Zigarillos und Zigaretten, aus Tabak oder Tabakersatz; anderer verarbeiteter Tabak und anderer verarbeiteter Tabakersatz; „homogenisierter“ oder „rekonstruierter“ Tabak (Abschnitt IV, Kapitel 24)
+- – Mineralische Stoffe, ausgenommen mineralische Brennstoffe, Mineralöle und ihre Destillationserzeugnisse (Abschnitt V, Kapitel 25 bis 27)
+- – Erzeugnisse der chemischen Industrie und verwandter Industrien (Abschnitt VI, Kapitel 28 bis 38)
+- – Kunststoffe und Waren daraus; Kautschuk und Waren daraus (Abschnitt VII, Kapitel 39 bis 40)
+- – Rohe Häute und Felle, Leder, Pelzfelle und Waren daraus (Abschnitt VIII, Kapitel 41 bis 43)
+- – Kork und Waren aus Kork (Abschnitt IX, Kapitel 45)
+- – Halbstoffe aus Holz oder anderen zellulosehaltigem Fasermaterial; Abfälle von Papier oder Pappe, Papier und Pappe sowie Waren daraus (Abschnitt X, Kapitel 47 bis 48)
+- – Spinnstoffe und Waren daraus (Abschnitt XI, Kapitel 50 bis 63)
+- – Schuhe und ähnliche Waren; Teile dieser Waren (Abschnitt XII, Kapitel 64)
+- – Waren aus Steinen, Gips, Zement, Asbest, Glimmer oder ähnlichen Stoffen, Teile dieser Waren; Glas und Glaswaren (Abschnitt XIII, Kapitel 68 und 70)
+- – Metalle und Halbstoffe und Waren daraus; Abfälle und Schrotte aus Eisen und Stahl sowie der NE-Metalle (Abschnitt XV, Kapitel 72 bis 83)
+- – Maschinen und Apparate; elektrotechnische Waren und deren Teile (Abschnitt XVI, Kapitel 85)
+- – Beförderungsmittel (Abschnitt XVII, Kapitel 86 bis 89)
+- – Optische, fotografische oder kinematografische Instrumente, Apparate und Geräte; Meß-, Prüf- oder Präzisionsinstrumente, apparate und –geräte; medizinische und chirugische Instrumente, Apparate und Geräte, Teile und Zubehör dieser Waren Abschnitt VXIII, Kapitel 90)
+**Z 2:**
+- – Abfallstoffe, soweit sie nicht unter Z 1 fallen.
