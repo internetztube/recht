@@ -162,11 +162,12 @@ Hegt der Rechtsanwalt Zweifel, ob die Partei auf eigene Rechnung handelt, oder h
 § 9a. Abweichend von § 40 Abs. 2 BWG gilt bei Anderkonten von Rechtsanwälten, dass die Identität der Personen, auf deren Rechnung die Gelder erliegen, vom Rechtsanwalt festzustellen ist (§ 8b Abs. 2). Informationen über die tatsächliche Identität dieser Personen sind dem Kreditinstitut auf Anforderung bekannt zu geben. Die Unterlagen zum Nachweis von deren Identität sind vom Rechtsanwalt aufzubewahren (§ 8b Abs. 4).
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40012440","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 10","id":"NOR40078519","since":"2006-06-24","amended_by":"BGBl. I Nr. 93/2006"} -->
 
 §. 10. (1) Der Rechtsanwalt ist nicht verpflichtet, die Vertretung einer Partei zu übernehmen, und kann dieselbe ohne Angabe der Gründe ablehnen; allein er ist verpflichtet, die Vertretung oder auch nur die Ertheilung eines Rathes abzulehnen, wenn er die Gegenpartei in derselben oder in einer damit zusammenhängenden Sache vertreten hat oder in solchen Angelegenheiten früher als Richter oder als Staatsanwalt thätig war. Ebenso darf er nicht beiden Theilen in dem nämlichen Rechtsstreite dienen oder Rath ertheilen.
 (2) Der Rechtsanwalt ist überhaupt verpflichtet, durch Redlichkeit und Ehrenhaftigkeit in seinem Benehmen die Ehre und Würde des Standes zu wahren.
 (3) Einer zahlungsfähigen Partei, deren Vertretung kein Rechtsanwalt freiwillig übernimmt, hat der Rechtsanwaltsausschuß einen Rechtsanwalt als Vertreter zu bestellen, in welchem Falle dieser gegen Sicherstellung der Vertretungsgebühren die Vertretung übernehmen muß.
+(4) Sieht das Gesetz vor, dass eine Urkunde vor einem Rechtsanwalt zu errichten ist, so hat der Rechtsanwalt die Identität der Partei an Hand eines amtlichen Lichtbildausweises zu überprüfen, die Partei umfassend über die mögliche Gestaltung der Urkunde und deren Rechtswirkungen zu belehren und sich zu vergewissern, dass die Partei die Tragweite und die Auswirkungen ihrer rechtsgeschäftlichen Verfügung verstanden hat. Zum Nachweis der Erfüllung dieser Pflicht ist die Urkunde auch vom Rechtsanwalt zu unterfertigen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40012441","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
