@@ -178,12 +178,12 @@ ausgeübt werden.
 (3) Die Einrichtung gemäß § 23 Abs. 1 kann im Einvernehmen mit dem Sanitäter einen anderen als den in Abs. 1 genannten Stichtag festsetzen, sofern die Voraussetzungen gemäß § 14 Abs. 2 Z 1 und 2 vor Ablauf der Zweijahresfrist nachgewiesen werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40027457","since":"2002-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40078484","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Voraussetzungen**
 § 16. (1) Zur Ausübung von Tätigkeiten des Sanitäters sind Personen berechtigt, die
 - 1. eigenberechtigt sind,
-- 2. die für die Erfüllung der Pflichten des Sanitäters erforderliche körperliche und geistige Eignung und Vertrauenswürdigkeit besitzen,
+- 2. die für die Erfüllung der Pflichten des Sanitäters erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. über die erforderlichen Sprachkenntnisse verfügen,
 - 4. einen Qualifikationsnachweis (§§ 17 bis 21) erbringen,
 - 5. Fortbildungen gemäß § 50 absolvieren und
@@ -199,7 +199,7 @@ ausgeübt werden.
 - 2. zum Notfallsanitäter.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40027459","since":"2002-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40078485","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Qualifikationsnachweis - EWR**
 § 18. (1) Eine in einem EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung als Sanitäter gilt als Qualifikationsnachweis, wenn diese
@@ -211,13 +211,13 @@ entspricht, sofern diese Ausbildung der österreichischen Ausbildung gleichwerti
 - 2. diese Ausbildung der österreichischen Ausbildung gleichwertig ist.
 (3) Ein oder mehrere in einem EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbener Ausbildungsnachweis bzw. erworbene Ausbildungsnachweise, der bzw. die in einem EWR-Vertragsstaat zur Ausübung ehrenamtlicher Tätigkeiten als Sanitäter berechtigt bzw. berechtigen, gilt bzw. gelten unbeschadet Abs. 1 und 2 als Qualifikationsnachweis, sofern diese Ausbildung der österreichischen Ausbildung gleichwertig ist.
 (4) Der Antragsteller hat neben dem Qualifikationsnachweis
-- 1. ein ärztliches Zeugnis über die für die Erfüllung der Berufs- oder Tätigkeitspflichten notwendige körperliche und geistige Eignung sowie
+- 1. ein ärztliches Zeugnis über die für die Erfüllung der Berufs- oder Tätigkeitspflichten notwendige gesundheitliche Eignung sowie
 - 2. eine Strafregisterbescheinigung oder einen gleichwertigen Nachweis des Heimat- oder Herkunftsstaates
 vorzulegen, welche zum Zeitpunkt der Antragstellung nicht älter als drei Monate sind.
 (5) EWR-Staatsangehörige,
 - 1. denen ein Qualifikationsnachweis gemäß Abs. 1 bis 3 ausgestellt wurde,
 - 2. die eigenberechtigt sind und
-- 3. die die für die Erfüllung der Pflichten des Sanitäters erforderliche körperliche und geistige Eignung und Vertrauenswürdigkeit besitzen,
+- 3. die die für die Erfüllung der Pflichten des Sanitäters erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 ist vom Bundesminister für soziale Sicherheit und Generationen auf Antrag die Zulassung zur Berufsausübung bzw. zu Tätigkeiten als Rettungssanitäter oder Notfallsanitäter zu erteilen. Die Entscheidung über die Zulassung hat innerhalb von vier Monaten ab vollständiger Vorlage der Unterlagen zu erfolgen.
 (6) Die Zulassung zur Ausübung des Berufs bzw. von Tätigkeiten ist an die Bedingung der erfolgreichen Absolvierung wahlweise
 - 1. eines Anpassungslehrganges oder
@@ -350,21 +350,21 @@ in Österreich zuständige Bezirksverwaltungsbehörde wieder zu erteilen.
 (5) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40027467","since":"2002-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40078486","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Ruhen und Erlöschen der Berufs- bzw. Tätigkeitsberechtigung**
 § 26. (1) Die Berechtigung zur Ausübung des Berufs und von Tätigkeiten des Sanitäters ruht, wenn
 - 1. der Verpflichtung zur Fortbildung (§ 50) nicht nachgekommen wird,
 - 2. eine rechtzeitige Rezertifizierung (§ 51 Abs. 1) nicht erfolgt ist oder
-- 3. die arbeitsplatzbezogene körperliche oder geistige Eignung nicht mehr gegeben ist.
+- 3. die arbeitsplatzbezogene gesundheitliche Eignung nicht mehr gegeben ist.
 (2) Die Berechtigung lebt wieder auf, wenn
 - 1. der Verpflichtung zur Fortbildung (§ 50) im fehlenden Ausmaß nachträglich nachweislich nachgekommen wird und hierüber eine Erfolgskontrolle durch die Einrichtung gemäß § 23 Abs. 1 durchgeführt wurde,
 - 2. eine Rezertifizierung (§ 51 Abs. 1) erfolgreich bestanden wurde und
-- 3. die arbeitsplatzbezogene körperliche und geistige Eignung wieder gegeben ist.
+- 3. die arbeitsplatzbezogene gesundheitliche Eignung wieder gegeben ist.
 (3) Die Berechtigung zur Ausübung des Berufs bzw. von Tätigkeiten des Sanitäters erlischt, wenn das Gesamtausmaß der nachzuholenden Fortbildungsstunden gemäß Abs. 1 Z 1 die Dauer von 100 Stunden übersteigt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40027468","since":"2002-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40078487","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **2. Hauptstück**
 **Ausbildung**
@@ -373,7 +373,7 @@ in Österreich zuständige Bezirksverwaltungsbehörde wieder zu erteilen.
 **Aufnahme zur Ausbildung**
 § 27. (1) Personen, die sich um eine Ausbildung als Sanitäter bewerben, haben nachzuweisen:
 - 1. ein Lebensalter von mindestens 17 Jahren,
-- 2. die zur Erfüllung der Berufs- und Tätigkeitspflichten notwendige körperliche und geistige Eignung,
+- 2. die zur Erfüllung der Berufs- und Tätigkeitspflichten notwendige gesundheitliche Eignung,
 - 3. die zur Erfüllung der Berufs- und Tätigkeitspflichten erforderliche Vertrauenswürdigkeit (§ 16) und
 - 4. die erfolgreiche Absolvierung der allgemeinen Schulpflicht.
 (2) Vom Erfordernis des Abs. 1 Z 4 kann in Einzelfällen abgesehen werden, wenn die Person, die sich um die Aufnahme bewirbt, ein solches Maß an Allgemeinbildung nachweist, das erwarten lässt, dass sie der theoretischen und praktischen Ausbildung zu folgen vermag.
@@ -381,12 +381,12 @@ in Österreich zuständige Bezirksverwaltungsbehörde wieder zu erteilen.
 (4) Die Auswahl der Bewerber hat unter Bedachtnahme auf die Erfordernisse des Sanitätsdienstes zu erfolgen, wobei insbesondere die Schulbildung, die Schulzeugnisse, die Eindrücke des Bewerbungsgespräches, der Lebenslauf und der Gesamteindruck der Bewerber zur Entscheidung heranzuziehen sind.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40027469","since":"2002-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40078488","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Ausschluss von der Ausbildung**
 § 28. (1) Ein Teilnehmer kann vom weiteren Besuch der Ausbildung ausgeschlossen werden, wenn er sich aus einem der folgenden Gründe während der Ausbildung als untauglich erweist:
 - 1. mangelnde Vertrauenswürdigkeit oder
-- 2. mangelnde körperliche oder geistige Eignung oder
+- 2. mangelnde gesundheitliche Eignung oder
 - 3. schwer wiegende Pflichtverletzung im Rahmen der theoretischen oder praktischen Ausbildung.
 (2) Über den Ausschluss entscheidet der Rechtsträger des Moduls im Einvernehmen mit dem medizinisch-wissenschaftlichen und dem organisatorischen Leiter der Ausbildung. Beim Berufsmodul der Rechtsträger im Einvernehmen mit dem organisatorischen Leiter der Ausbildung.
 (3) Vor Entscheidung über den Ausschluss ist dem Betroffenen Gelegenheit zur Rechtfertigung zu geben.
