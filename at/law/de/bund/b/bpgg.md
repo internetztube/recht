@@ -338,7 +338,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (4) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40047882","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 22","id":"NOR40078879","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
@@ -346,7 +346,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 Für Personen nach
 - 1. § 3 Abs. 1 Z 1 lit. a bis f und Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger;
 - 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger;
-- 3. § 3 Abs. 1 Z 4 lit. a und i, ausgenommen im Bereich der Österreichischen Post Aktiengesellschaft, der Telekom Austria Aktiengesellschaft und der Österreichischen Postbus Aktiengesellschaft, sowie lit. f, g, h und k das Bundespensionsamt;
+- 3. § 3 Abs. 1 Z 4 lit. a und i, ausgenommen im Bereich der Österreichischen Post Aktiengesellschaft, der Telekom Austria Aktiengesellschaft und der Österreichischen Postbus Aktiengesellschaft, sowie lit. f, g, h und k die Versicherungsanstalt öffentlich Bediensteter;
 - 4. § 3 Abs. 1 Z 4 lit. d gemäß
   - a) (Verfassungsbestimmung) Art. IV des Bezügegesetzes der Präsident des Nationalrates,
   - b) Art. V des Bezügegesetzes die Bundesregierung,
@@ -602,7 +602,7 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (5) In den Fällen des § 9 Abs. 1 zweiter Satz ist eine niedrigere Einstufung gegenüber der Einstufung nach dem jeweiligen Landespflegegeldgesetz wegen der gesetzlichen Änderung der Anspruchsvoraussetzungen gemäß § 4 Abs. 2 oder wegen des Außerkrafttretens der §§ 7 und 8 der Einstufungsverordnung nur dann zulässig, wenn auch eine wesentliche Veränderung im Ausmaß des Pflegebedarfes eingetreten ist. Dies gilt sinngemäß auch für Fälle, in denen die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Jänner 1999 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Diese Bestimmungen sind auch im gerichtlichen Verfahren anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40071315","since":"2005-11-19","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 49","id":"NOR40078379","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -615,6 +615,7 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (6) § 22 Abs. 1 Z 7a., § 23 Abs. 3 und 4 sowie § 34 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 treten mit dem Zeitpunkt, mit dem die ÖBB-Dienstleistungs Gesellschaft mbH ihre Tätigkeit aufnimmt, in Kraft.
 (7) § 5, § 44 Abs. 5 und § 47 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 (8) § 12 Abs. 1 Z 1 und Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005 tritt mit 1. Jänner 2006 in Kraft.
+(9) § 22 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2006 tritt mit 1. Jänner 2007 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->
