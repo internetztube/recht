@@ -725,7 +725,7 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40067443","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 69","id":"NOR40078434","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -735,6 +735,7 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 - 2. § 38 samt Überschrift sowie § 69a Abs. 2 und 3 treten mit 1. Mai 1999 in Kraft,
 - 3. §§ 33 bis 37 und §§ 39 bis 41 jeweils samt Überschrift, die Überschrift des § 69a sowie § 69a Abs. 1 treten mit 1. April 2000 in Kraft.
 (4) § 27 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt mit 1. September 2006 in Kraft.
+(5) § 5 Abs. 1 Z 2 in der Fassung dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2006 tritt mit 1. September 2006 in Kraft.
 
 ## § 69a
 <!-- {"label":"§ 69a","id":"NOR12128712","since":"2000-04-01"} -->
