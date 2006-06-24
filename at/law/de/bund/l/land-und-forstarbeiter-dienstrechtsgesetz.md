@@ -684,11 +684,11 @@ beschäftigt werden, gelten die Bestimmungen für Jugendliche.
 - 2. die fachliche Fortbildung.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12114062","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 63","id":"NOR40078400","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
-Lehrverhältnis
+**Lehrverhältnis**
 § 63. (1) Das Lehrverhältnis ist ein Ausbildungsverhältnis.
-(2) Als Lehrling kann aufgenommen werden, wer körperlich und geistig geeignet ist und die allgemeine Schulpflicht erfüllt hat.
+(2) Als Lehrling kann aufgenommen werden, wer die für die Ausbildung erforderliche Eignung aufweist und die allgemeine Schulpflicht erfüllt hat.
 (3) Jedem Lehrling gebührt eine Lehrlingsentschädigung, wobei auf gewährte Naturalleistungen entsprechend Rücksicht zu nehmen ist.
 (4) Der Dienstgeber ist verpflichtet, den Lehrling nach Ablauf der Lehrzeit drei Monate im erlernten Beruf weiter zu verwenden (Behaltepflicht).
 
