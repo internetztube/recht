@@ -55,12 +55,12 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40048628","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40078483","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Versetzung in den dauernden Ruhestand**
 § 2. (1) Angestellte der Österreichischen Bundesbahnen im Sinne des § 1 Abs. 1 Z 1 sind auf ihr Ansuchen von den Österreichischen Bundesbahnen in den dauernden Ruhestand zu versetzen, sobald eine der folgenden Voraussetzungen zutrifft:
-- 1. Vollendung des 738. Lebensmonats und Vorliegen einer ruhegenussfähigen Gesamtdienstzeit - einschließlich bedingt angerechneter Zeiten - von 42 Jahren oder
-- 2. dauernde Unfähigkeit zur Erfüllung der Dienstpflichten auf Grund von körperlichen oder geistigen Gebrechen oder
+- 1. Vollendung des 738. Lebensmonats und Vorliegen einer ruhegenussfähigen Gesamtdienstzeit einschließlich bedingt angerechneter Zeiten von 42 Jahren oder
+- 2. dauernde Unfähigkeit zur Erfüllung der Dienstpflichten auf Grund der gesundheitlichen Verfassung oder
 - 3. Vollendung einer Wartefrist von 60 Monaten nach dem Erreichen der Anwartschaft auf Ruhegenuss im Höchstausmaß oder
 - 4. mit Vollendung des 65. Lebensjahres.
 Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung gestellt werden.
