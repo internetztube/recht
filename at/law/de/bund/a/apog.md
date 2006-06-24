@@ -31,7 +31,7 @@ Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) s
 (2) Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des EWR-Abkommens oder in der Schweiz, Pächter oder Leiter solcher Apotheken dürfen keine andere öffentliche Apotheke im Sinne dieses Bundesgesetzes pachten oder leiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40076130","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40078394","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 § 3.
 Persönliche Eignung
@@ -41,7 +41,7 @@ Persönliche Eignung
 - 3. die Leitungsberechtigung auf Grund einer nach Erfüllung des Erfordernisses gemäß Z 2 bezeichneten Art und Dauer,
 - 4. die volle Geschäftsfähigkeit,
 - 5. die Verläßlichkeit mit Beziehung auf den Betrieb einer Apotheke,
-- 6. die körperliche und gesundheitliche Eignung, die durch ein amtsärztliches Zeugnis nachzuweisen ist und
+- 6. die gesundheitliche Eignung, die durch ein amtsärztliches Zeugnis nachzuweisen ist und
 - 7. ausgezeichnete Kenntnisse der deutschen Sprache.
 (2) Fachliche Tätigkeit im Sinne des Abs. 1 Z 3 ist eine fünfjährige pharmazeutische Tätigkeit in einer öffentlichen Apotheke oder Anstaltsapotheke in einer Vertragspartei des EWR-Abkommens oder in der Schweiz.
 (3) Der Berechnung der Dauer der fachlichen Tätigkeit im Sinne des Abs. 1 Z 3 ist eine im Volldienst tatsächlich zurückgelegte Dienstverwendung zu Grunde zu legen. Im Teildienst zurückgelegte Zeiten sind nur mit ihrem verhältnismäßigen Anteil anzurechnen.
