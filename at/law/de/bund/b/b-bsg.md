@@ -88,14 +88,14 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 § 5. Die Ergebnisse der Ermittlung und Beurteilung der Gefahren sowie die durchzuführenden Maßnahmen zur Gefahrenverhütung sind in einer der Anzahl der Beschäftigten und den Gefahren entsprechenden Weise schriftlich festzuhalten (Sicherheits- und Gesundheitsschutzdokumente). Soweit dies aus Gründen der Gefahrenverhütung erforderlich ist, ist diese Dokumentation arbeitsplatzbezogen vorzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12117040","since":"1999-06-01"} -->
+<!-- {"label":"§ 6","id":"NOR40078479","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Einsatz der Bediensteten**
 § 6. (1) Bei der Übertragung von Aufgaben an Bedienstete ist deren Eignung in Bezug auf Sicherheit und Gesundheit zu berücksichtigen. Dabei ist insbesondere auf Konstitution und Körperkräfte, Alter und Qualifikation Rücksicht zu nehmen.
 (2) Durch geeignete Maßnahmen ist dafür zu sorgen, daß nur jene Bedienstete Zugang zu Bereichen mit erheblichen oder spezifischen Gefahren haben, die zuvor ausreichende Anweisungen erhalten haben.
-(3) Bedienstete, von denen dem Dienstgeber bekannt ist, daß sie an körperlichen Schwächen oder an Gebrechen in einem Maße leiden, daß sie dadurch bei bestimmten Arbeiten einer besonderen Gefahr ausgesetzt wären oder andere Bedienstete gefährden könnten, dürfen mit Arbeiten dieser Art nicht beschäftigt werden. Dies gilt insbesondere für Anfallsleiden, Krämpfe, zeitweilige Bewußtseinstrübungen, Beeinträchtigungen des Seh- oder Hörvermögens und schwere Depressionszustände.
+(3) Bedienstete, von denen dem Dienstgeber bekannt ist, daß sie auf Grund ihrer gesundheitlichen Verfassung bei bestimmten Arbeiten einer besonderen Gefahr ausgesetzt wären oder andere Bedienstete gefährden könnten, dürfen mit Arbeiten dieser Art nicht beschäftigt werden. Dies gilt insbesondere für Anfallsleiden, Krämpfe, zeitweilige Bewußtseinstrübungen, Beeinträchtigungen des Seh- oder Hörvermögens und schwere Depressionszustände.
 (4) Weibliche Bedienstete dürfen mit Arbeiten, die infolge ihrer Art für Frauen eine spezifische Gefahr bewirken können, nicht oder nur unter Bedingungen oder Einschränkungen beschäftigt werden, die geeignet sind, diese besondere Gefahr zu vermeiden.
-(5) Bei Beschäftigung von behinderten Bediensteten ist auf deren körperlichen und geistigen Zustand jede mögliche Rücksicht zu nehmen.
+(5) Bei Beschäftigung von behinderten Bediensteten ist auf deren gesundheitlichen Zustand jede mögliche Rücksicht zu nehmen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12117041","since":"1999-06-01"} -->
@@ -786,11 +786,11 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (7) Im Freien und in nicht allseits umschlossenen Räumen dürfen ständige Arbeitsplätze nur eingerichtet werden, wenn dies wegen der Art der Tätigkeiten oder aus sonstigen wichtigen dienststellenspezifischen Gründen erforderlich ist. Bei Arbeitsplätzen in nicht allseits umschlossenen Räumen sowie bei ortsgebundenen Arbeitsplätzen im Freien ist dafür zu sorgen, daß die Bediensteten durch geeignete Einrichtungen gegen Witterungseinflüsse soweit als möglich geschützt sind. Bei Arbeitsplätzen im Freien ist dafür zu sorgen, daß die Bediensteten nicht ausgleiten oder abstürzen können.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40048797","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 62","id":"NOR40078480","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Fachkenntnisse und besondere Aufsicht**
 § 62. (1) Zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten oder für andere Bedienstete verbunden sind, dürfen nur Bedienstete herangezogen werden, die
-- 1. hiefür geistig und körperlich geeignet sind,
+- 1. hiefür gesundheitlich geeignet sind,
 - 2. über einen Nachweis der erforderlichen Fachkenntnisse verfügen und
 - 3. über die erforderliche Berufserfahrung verfügen.
 (2) Abs. 1 gilt für die Durchführung von Taucherarbeiten, das Führen von bestimmten Kranen und Staplern, die Durchführung von Sprengarbeiten sowie sonstige Arbeiten mit vergleichbarem Risiko.
@@ -801,7 +801,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (7) Der Dienstgeber hat ein Verzeichnis jener Bediensteten zu führen, die Tätigkeiten im Sinne der Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40010280","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 63","id":"NOR40078481","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Nachweis der Fachkenntnisse**
 § 63. (1) Der Nachweis der Fachkenntnisse gemäß § 62 ist
@@ -811,18 +811,18 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 - 4. im Bereich der Bundesministerien für Landesverteidigung und für Inneres durch erfolgreiche Absolvierung einer ressortinternen Ausbildung, die der Ausbildung einer der Einrichtungen nach Z 1 bis 3 gleichwertig ist,
 zu erbringen.
 (2) Bei der Beurteilung der Verläßlichkeit nach diesem Bundesgesetz ist § 8 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, anzuwenden, wobei auch entsprechend schwerwiegende Verwaltungsübertretungen zu berücksichtigen sind.
-(3) Der Nachweis der Fachkenntnisse ist vom Leiter der Zentralstelle mit Bescheid zu entziehen, wenn die betreffende Person zur Durchführung der betreffenden Arbeiten geistig oder körperlich nicht mehr geeignet ist. Gleiches gilt, wenn auf Grund besonderer Vorkommnisse, zB eines Fehlverhaltens, das zu einem Unfall geführt hat, eine sichere Durchführung der Arbeiten durch die betreffende Person nicht mehr gewährleistet ist. Der Entzug des Nachweises ist dem zuständigen Arbeitsinspektorat sowie jener Unterrichtsanstalt oder Einrichtung, die den Nachweis ausgestellt hat, bekanntzugeben.
+(3) Der Nachweis der Fachkenntnisse ist vom Leiter der Zentralstelle mit Bescheid zu entziehen, wenn die betreffende Person zur Durchführung der betreffenden Arbeiten nicht mehr geeignet ist. Gleiches gilt, wenn auf Grund besonderer Vorkommnisse, zB eines Fehlverhaltens, das zu einem Unfall geführt hat, eine sichere Durchführung der Arbeiten durch die betreffende Person nicht mehr gewährleistet ist. Der Entzug des Nachweises ist dem zuständigen Arbeitsinspektorat sowie jener Unterrichtsanstalt oder Einrichtung, die den Nachweis ausgestellt hat, bekanntzugeben.
 (4) Die Arbeitsinspektorate haben Umstände, die zur Entziehung des Nachweises der Fachkenntnisse führen könnten, dem Leiter der Zentralstelle zur Kenntnis zu bringen. Werden dem Dienstgeber Umstände bekannt, die zum Entzug des Nachweises der Fachkenntnisse führen könnten, hat er dies dem zuständigen Arbeitsinspektorat zu melden.
 (5) Die Sicherheitsbehörden haben Umstände, die zur Entziehung des Nachweises der Fachkenntnisse betreffend die Durchführung von Sprengarbeiten führen könnten, dem zuständigen Leiter der Zentralstelle zur Kenntnis zu bringen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12117098","since":"1999-06-01"} -->
+<!-- {"label":"§ 64","id":"NOR40078482","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Handhabung von Lasten**
 § 64. (1) Als manuelle Handhabung im Sinne dieser Bestimmung gilt jede Beförderung oder das Abstützen einer Last durch Bedienstete, insbesondere das Heben, Absetzen, Schieben, Ziehen, Tragen und Bewegen einer Last, wenn dies auf Grund der Merkmale der Last oder ungünstiger ergonomischer Bedingungen für die Bediensteten eine Gefährdung, insbesondere des Bewegungs- und Stützapparates, mit sich bringt.
 (2) Es sind geeignete organisatorische Maßnahmen zu treffen oder geeignete Mittel einzusetzen, um zu vermeiden, daß Bedienstete Lasten manuell handhaben müssen.
 (3) Läßt es sich nicht vermeiden, daß Bedienstete Lasten manuell handhaben müssen, so hat der Dienstgeber im Rahmen der Ermittlung und Beurteilung der Gefahren insbesondere die Merkmale der Last, den erforderlichen körperlichen Kraftaufwand, die Merkmale der Arbeitsumgebung und die Erfordernisse der Aufgabe zu berücksichtigen. Der Dienstgeber hat dafür zu sorgen, daß es bei den Bediensteten nicht zu einer Gefährdung des Bewegungs- und Stützapparates kommt oder daß solche Gefährdungen gering gehalten werden, indem er unter Berücksichtigung der Merkmale der Arbeitsumgebung und der Erfordernisse der Aufgabe geeignete Maßnahmen trifft.
-(4) Bedienstete dürfen mit der manuellen Handhabung von Lasten nur beschäftigt werden, wenn sie dafür körperlich geeignet sind und über ausreichende Kenntnisse und eine ausreichende Unterweisung verfügen.
+(4) Bedienstete dürfen mit der manuellen Handhabung von Lasten nur beschäftigt werden, wenn sie dafür gesundheitlich geeignet sind und über ausreichende Kenntnisse und eine ausreichende Unterweisung verfügen.
 (5) Bedienstete, die mit der manuellen Handhabung von Lasten beschäftigt werden, müssen Angaben über die damit verbundene Gefährdung des Bewegungs- und Stützapparates sowie nach Möglichkeit auch genaue Angaben über das Gewicht und die sonstigen Merkmale der Lasten erhalten. Die Bediensteten müssen genaue Anweisungen über die sachgemäße Handhabung von Lasten und Angaben über die bestehenden Gefahren bei unsachgemäßer Handhabung erhalten.
 
 ## § 65
