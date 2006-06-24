@@ -39,12 +39,12 @@ language_status: "official"
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40076145","since":"2006-03-31","amended_by":"BGBl. I Nr. 43/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40078424","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 Berufsberechtigung
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
 - 1. eigenberechtigt ist,
-- 2. die für die Erfüllung der Berufspflichten notwendige körperliche und geistige Eignung und Vertrauenswürdigkeit besitzt,
+- 2. die für die Erfüllung der Berufspflichten notwendige gesundheitliche Eignung und Vertrauenswürdigkeit besitzt,
 - 3. eine Ausbildung an einer medizinisch-technischen Akademie für den entsprechenden gehobenen medizinisch-technischen Dienst erfolgreich absolviert sowie die kommissionelle Diplomprüfung erfolgreich abgelegt hat und dem hierüber ein Diplom ausgestellt wurde und
 - 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügt.
 (2) Nicht vertrauenswürdig ist, wer insbesondere
@@ -108,7 +108,7 @@ Ergänzungsausbildung und -prüfung
 (4) Die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes in Österreich entsteht erst mit der Eintragung gemäß Abs. 3.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40049898","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 6b","id":"NOR40078425","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 Zulassung zur Berufsausübung - EWR
 § 6b. (1) Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, denen ein Diplom im Sinne der
@@ -121,7 +121,7 @@ ausgestellt wurde, mit dem eine Ausbildung in einem gehobenen medizinisch-techni
 zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen unterscheidet. Zur Beurteilung der ausländischen Ausbildung kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
 (3) Ein Anpassungslehrgang ist die Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (4) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fähigkeiten des (der) Antragstellers(in) betreffende Prüfung, in Österreich den jeweiligen gehobenen medizinisch-technischen Dienst auszuüben.
-(5) Der (Die) Antragsteller(in) hat neben dem Diplom insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
+(5) Der (Die) Antragsteller(in) hat neben dem Diplom insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
 (6) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten ab Vorlage der erforderlichen Unterlagen zu erfolgen.
 (7) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung festzulegen.
 
@@ -142,14 +142,14 @@ sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
 (4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40066113","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 7a","id":"NOR40078427","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
-Freiberufliche Berufsausübung
+**Freiberufliche Berufsausübung**
 § 7a. (1) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen. Die freiberufliche Berufsausübung darf auch in Zusammenarbeit mit anderen gehobenen medizinisch-technischen Diensten oder sonstigen Angehörigen von Gesundheitsberufen erfolgen.
 (2) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung der gehobenen medizinisch-technischen Dienste ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
 - 1. ein Qualifikationsnachweis gemäß § 3 Abs. 1 Z 3 oder Abs. 3,
 - 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
-- 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung, das nicht älter als drei Monate ist.
+- 3. ein ärztliches Zeugnis über die gesundheitliche Eignung, das nicht älter als drei Monate ist.
 (3) Anlässlich der Meldung gemäß Abs. 2 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 12 einzuleiten.
 (4) Gegen eine Untersagung gemäß Abs. 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 (5) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 2 bei der Bezirksverwaltungsbehörde eingelangt ist.
@@ -276,19 +276,19 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 (4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 3 ist eine Berufung nicht zulässig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12139607","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 16","id":"NOR40078429","since":"2006-06-24"} -->
 
-Aufnahme in eine medizinisch-technische Akademie
+**Aufnahme in eine medizinisch-technische Akademie**
 § 16. (1) Personen, die sich um die Aufnahme in eine medizinischtechnische Akademie bewerben, haben nachzuweisen:
-- 1. die zur Erfüllung der Berufspflichten nötige körperliche, geistige und gesundheitliche Eignung,
+- 1. die zur Erfüllung der Berufspflichten nötige und gesundheitliche Eignung,
 - 2. die Unbescholtenheit,
 - 3. die Reifeprüfung einer allgemeinbildenden höheren Schule, einer berufsbildenden höheren Schule, einer Bildungsanstalt für Kindergartenpädagogik oder eine Bildungsanstalt für Erzieher oder die vor dem Wirksamwerden der diesbezüglichen Bestimmungen des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, an einer Mittelschule oder einer anderen mittleren Lehranstalt abgelegte Reifeprüfung, oder
 - 4. ein ausländisches Zeugnis, wenn mit diesem Zeugnis im Ausstellungsland die allgemeinen Voraussetzungen zu einem Hochschulbesuch oder zu einem Hochschulbesuch der dem beabsichtigten Schulbesuch entsprechenden Richtung ohne zusätzliche Voraussetzung verbunden ist, oder
 - 5. ein Diplom im Krankenpflegefachdienst gemäß den Bestimmungen des Krankenpflegegesetzes, oder
 - 6. für die Aufnahme in eine medizinisch-technische Akademie für den physiotherapeutischen Dienst, den medizinisch-technischen Laboratoriumsdienst oder den radiologisch-technischen Dienst ein Diplom über eine erfolgreich abgeschlossene Ausbildung im medizinisch-technischen Fachdienst nach den Bestimmungen des Krankenpflegegesetzes, oder
 - 7. die Studienberechtigungsprüfung für das Studium der Medizin.
-(2) Die Aufnahmewerber(innen) an medizinisch-technischen Akademien für den physiotherapeutischen Dienst, den logopädisch-phoniatrischaudiologischen Dienst oder den orthoptischen Dienst haben die für die jeweilige Berufsausübung erforderliche körperliche Eignung durch einen an der Akademie abzulegenden Eignungstest nachzuweisen.
-(3) Die Aufnahmewerber(innen) an medizinisch-technischen Akademien für den Diätdienst und den ernährungsmedizinischen Beratungsdienst haben fundierte Kenntnisse und Fertigkeiten im Kochen durch einen an der Akademie abzulegenden Eignungstest nachzuweisen.
+(2) Die Aufnahmekommission (§ 17) hat das Vorliegen der Voraussetzungen gemäß Abs. 1 sowie die Eignung für den jeweiligen Beruf anhand von Urkunden, im Rahmen eines Aufnahmegesprächs oder auch im Rahmen eines Eignungstests zu prüfen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 90/2006)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12139608","since":"1996-07-01"} -->
@@ -304,11 +304,11 @@ Aufnahme in eine medizinisch-technische Akademie
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 327/1996)
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12139609","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 17a","id":"NOR40078431","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
-Ausschluß von der Ausbildung
+**Ausschluß von der Ausbildung**
 § 17a. (1) Studierende können vom weiteren Besuch der jeweiligen medizinisch-technischen Akademie ausgeschlossen werden, wenn sie sich aus folgenden Gründen während der Ausbildung zur Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes als untauglich erweisen:
-- 1. mangelnde körperliche oder geistige Eignung oder
+- 1. mangelnde gesundheitliche Eignung oder
 - 2. mangelnde Vertrauenswürdigkeit gemäß § 3 Abs. 2 oder
 - 3. schwerwiegende Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung oder
 - 4. schwerwiegende Verstöße gegen die Akademieordnung, die eine verläßliche Berufsausübung nicht erwarten lassen.
