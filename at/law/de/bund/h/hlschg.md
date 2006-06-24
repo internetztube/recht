@@ -192,11 +192,10 @@ geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften g
 § 20. Wer Gegenstände in einer Weise bezeichnet, die geeignet ist, den Eindruck zu erwecken, daß sie Halbleiterschutz genießen, hat auf Verlangen Auskunft darüber zu geben, auf welches Schutzrecht sich die Bezeichnung stützt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40059598","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 21","id":"NOR40078573","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
 
-Verletzung von Halbleiterschutzrechten
-§ 21. (1) Wer in seinem Halbleiterschutzrecht verletzt worden ist (§ 6), kann in sinngemäßer Anwendung der §§ 147 bis 154 des Patentgesetzes 1970 auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe des Gewinns, angemessene Entschädigung, auf Rechnungslegung sowie auf Auskunft über die Herkunft und den Vertriebsweg klagen. Auf Unterlassung und Urteilsveröffentlichung kann auch derjenige klagen, der eine solche Verletzung zu besorgen hat.
-(2) Einstweilige Verfügungen können erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen. Das Gericht kann bei Vorliegen rücksichtswürdiger Gründe eine von ihm erlassene einstweilige Verfügung aufheben, wenn der Gegner angemessene Sicherheit leistet.
+**Verletzung von Halbleiterschutzrechten**
+§ 21. Wer in seinem Halbleiterschutzrecht verletzt worden ist (§ 6), kann in sinngemäßer Anwendung der §§ 147 bis 154 des Patentgesetzes 1970 auf Unterlassung, Beseitigung, Urteilsveröffentlichung, angemessenes Entgelt, Schadenersatz, Herausgabe des Gewinns, angemessene Entschädigung, Rechnungslegung sowie auf Auskunft über Ursprung und Vertriebswege klagen. Auf Unterlassung und Urteilsveröffentlichung kann auch derjenige klagen, der eine solche Verletzung zu besorgen hat.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40071364","since":"2006-01-01","amended_by":"BGBl. I Nr. 151/2005"} -->
@@ -243,15 +242,16 @@ Verletzung von Halbleiterschutzrechten
 (4) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, ist § 9 Abs. 3 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Anträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, sind § 132 Abs. 1 und 3 und § 168 Abs. 1, 2 und 3 erster Satz des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden. Für Wiedereinsetzungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, ist § 17 letzter Halbsatz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40071365","since":"2005-12-24","amended_by":"BGBl. I Nr. 151/2005"} -->
+<!-- {"label":"§ 27","id":"NOR40078574","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 27. (1) Dieses Bundesgesetz tritt mit dem Beginn des dritten auf seine Kundmachung folgenden Monates in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (3) § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 9 Abs. 3, § 10 Abs. 1, § 14 Abs. 3 und 4, § 16 Abs. 4 bis 7, §§ 17, 21 Abs. 1, §§ 22, 26a, die Überschrift des § 26b, §§ 26b und 28 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 9 Abs. 3, die Überschrift des § 25, §§ 25 und 28 Z 1 in der bisher geltenden Fassung außer Kraft.
 (5) § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (6) § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
+(7) §§ 21 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40059603","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -260,3 +260,8 @@ Inkrafttreten
 § 28. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 21 bis 24 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
 - 2. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für wirtschaftliche Angelegenheiten.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40078575","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
+
+§ 29. Mit diesem Bundesgesetz wird das Halbleiterschutzgesetz an die Richtlinie 2004/48/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Rechte des geistigen Eigentums, ABl. Nr. L 157 vom 30.4. 2004, Seite 45, angepasst.
