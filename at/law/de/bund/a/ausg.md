@@ -510,11 +510,11 @@ keine Parteistellung.
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078375","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
-Eignungsprüfung
+**Eignungsprüfung**
 § 38. (1) Bewerber und Bewerberinnen sind einer Eignungsprüfung zu unterziehen, wenn sie
 - 1. die Erfordernisse des § 28 erfüllen und
 - 2. noch keine für die ausgeschriebene Planstelle gültige Eignungsprüfung aufweisen.
-(2) Aus Gründen der Kostenersparnis können Bewerber und Bewerberinnen auch dann der Eignungsprüfung unterzogen werden, wenn lediglich die Erfüllung des Erfordernisses der persönlichen Eignung noch nicht feststeht, wohl aber erwartet werden kann, daß es gegeben ist. In diesem Fall ist es zulässig, die erforderlichen Nachweise (zB allfällige Ergonomieuntersuchungen zur Feststellung der körperlichen Eignung) nach der abgelegten Eignungsprüfung durchzuführen. Dieser Umstand ist den Bewerbern und Bewerberinnen bereits in der Ausschreibung bekanntzugeben.
+(2) Aus Gründen der Kostenersparnis können Bewerber und Bewerberinnen auch dann der Eignungsprüfung unterzogen werden, wenn lediglich die Erfüllung des Erfordernisses der persönlichen Eignung noch nicht feststeht, wohl aber erwartet werden kann, daß es gegeben ist. In diesem Fall ist es zulässig, die erforderlichen Nachweise (zB allfällige Ergonomieuntersuchungen zur Feststellung der gesundheitlichen Eignung) nach der abgelegten Eignungsprüfung durchzuführen. Dieser Umstand ist den Bewerbern und Bewerberinnen bereits in der Ausschreibung bekanntzugeben.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12105061","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
