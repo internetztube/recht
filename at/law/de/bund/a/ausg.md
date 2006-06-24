@@ -508,7 +508,7 @@ keine Parteistellung.
 § 37. Dieser Unterabschnitt gilt für alle Aufnahmeverfahren, die nicht unter die Unterabschnitte C bis F fallen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12105060","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 38","id":"NOR40078375","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 Eignungsprüfung
 § 38. (1) Bewerber und Bewerberinnen sind einer Eignungsprüfung zu unterziehen, wenn sie
@@ -1029,7 +1029,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40067130","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 90","id":"NOR40078373","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
@@ -1075,6 +1075,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
 - 2. ist die Verpflichtung zur Ausschreibung in der Wiener Zeitung, die im § 21 Abs. 1 in der bis zum Ablauf des 31. August 1991 geltenden Fassung enthalten ist, bereits im Juli 1991 nicht mehr anzuwenden.
+(5) § 3 Z 5 lit. a tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
