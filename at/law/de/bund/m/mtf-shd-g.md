@@ -53,9 +53,9 @@ language_status: "official"
 (3) Die fachspezifische und organisatorische Leitung einer Schule für den medizinisch-technischen Fachdienst einschließlich der Dienstaufsicht obliegt einem(r) hiefür fachlich und pädagogisch geeigneten Direktor(in), der (die) die Berufsberechtigung zur Ausübung des medizinisch-technischen Fachdienstes besitzt und über die notwendige Berufserfahrung verfügt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12130860","since":"1973-09-01","amended_by":"BGBl. Nr. 197/1973"} -->
+<!-- {"label":"§ 40","id":"NOR40078396","since":"2006-06-24"} -->
 
-§ 40. Hinsichtlich der Aufnahme in Schulen für den medizinischtechnischen Fachdienst und der Voraussetzungen hiefür gelten die Bestimmungen der §§ 8 und 9 Abs. 1 lit. a bis d sowie Abs. 2 bis 7 sinngemäß; ferner ist ein Lebensalter nicht unter 17 Jahre und die erfolgreiche Absolvierung der allgemeinen Schulpflicht nachzuweisen.
+§ 40. Hinsichtlich der Aufnahme in Schulen für den medizinisch-technischen Fachdienst und der Voraussetzungen hiefür gelten die Bestimmungen der §§ 8 und 9 Abs. 1 lit. d und c mit der Maßgabe, dass die gesundheitliche Eignung vorzuliegen hat, sowie § 9 Abs. 3 und 4 sinngemäß; ferner ist ein Lebensalter nicht unter 17 Jahre und die erfolgreiche Absolvierung der allgemeinen Schulpflicht nachzuweisen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12130861","since":"1993-01-01"} -->
@@ -108,15 +108,15 @@ language_status: "official"
 - k) die Vornahme von Entseuchungen, sofern diese Tätigkeiten von Organen der Gebietskörperschaften als sanitätspolizeiliche Maßnahmen im Sinne der §§ 8 und 43 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder des § 33 Abs. 1 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, durchgeführt werden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40037536","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40078397","since":"2006-06-24"} -->
 
 § 45. (1) Die Ausbildung in den Sanitätshilfsdiensten gemäß § 44 hat in Kursen zu erfolgen.
 (2) Kurse für die Ausbildung in den im § 44 lit. c bis i angeführten Hilfsdiensten dürfen nur in Verbindung mit einer Krankenanstalt eingerichtet werden.
 (3) Die Ausbildung in dem im § 44 lit. k genannten Hilfsdienst ist in Kursen durchzuführen, die der Landeshauptmann für den Bereich des betreffenden Bundeslandes bei Bedarf einzurichten hat.
 (4) Für die Einrichtung und Abhaltung von Kursen für die Ausbildung in den Sanitätshilfsdiensten ist jeweils der Bedarf maßgebend.
 (5) Auf die Abhaltung der Kurse nach Abs. 2 findet § 7 Abs. 4 bis 6 Anwendung. Die Leitung der Kurse hat durch einen (eine) hiefür fachlich geeigneten (geeignete) Arzt (Ärztin) zu erfolgen. Die Bewilligung zur Abhaltung von Kursen ist nur zu erteilen, wenn die erforderlichen Lehr- und Hilfskräfte zur Verfügung stehen und die zur ordnungsgemäßen Ausbildung notwendigen Lehrmittel vorhanden sind. Gegen derartige Bescheide des Landeshauptmannes ist eine Berufung nicht zulässig.
-(6) In den Sanitätshilfsdiensten dürfen nur Personen ausgebildet werden, die den Voraussetzungen des § 9 Abs. 1 lit. a, c und d unter Bedachtnahme auf die Bestimmungen des § 9 Abs. 3, 5 und 7 entsprechen. Das Lebensalter darf nicht unter 17 Jahre betragen.
-(7) Bewerber zur Ausbildung in dem im § 44 lit i angeführten Sanitätshilfsdienst haben neben den im Abs. 6 angeführten Voraussetzungen die bestandene Gesellenprüfung in einem handwerksmäßigen Gewerbe oder den mit Erfolg zurückgelegten Besuch einer gewerblichen Unterrichtsanstalt, der der Ablegung der Gesellenprüfung gleichgehalten wird, nachzuweisen.
+(6) In den Sanitätshilfsdiensten dürfen nur Personen ausgebildet werden, die unter Bedachtnahme auf § 9 Abs. 3 den Voraussetzungen des § 9 Abs. 1 lit. d und c mit der Maßgabe, dass die gesundheitliche Eignung vorzuliegen hat, entsprechen. Das Lebensalter darf nicht unter 17 Jahre betragen.
+(7) Bewerber zur Ausbildung in dem im § 44 lit. i angeführten Sanitätshilfsdienst haben neben den im Abs. 6 angeführten Voraussetzungen die bestandene Gesellenprüfung in einem handwerksmäßigen Gewerbe oder den mit Erfolg zurückgelegten Besuch einer gewerblichen Unterrichtsanstalt, der der Ablegung der Gesellenprüfung gleichgehalten wird, nachzuweisen.
 (8) Über die Zulassung von Bewerbern zur Ausbildung hat die Stelle zu entscheiden, die den Kurs veranstaltet. Es sind jene Bewerber zuzulassen, welche die im Abs. 6 und 7 angeführten Voraussetzungen erfüllen. Übersteigt die Zahl der Bewerber die Zahl der verfügbaren Plätze, so sind jene Bewerber zuzulassen, die für die Ausübung der Sanitätshilfsdienste besonders geeignet sind.
 (9) Ausbildungen und Kursabschlussprüfungen (§ 48) in dem im § 44 lit. g angeführten Hilfsdienst dürfen nur mehr bis zum Ablauf des 31. Dezember 2003 durchgeführt bzw. abgelegt werden.
 
@@ -242,7 +242,7 @@ Nostrifikation ausländischer Urkunden
 (4) Personen, deren ausländische Urkunde über eine erfolgreich abgeschlossene Ausbildung im Krankenpflegefachdienst gemäß § 52b Abs. 2 unter Bedingungen bescheidmäßig nostrifiziert wurde, oder denen eine Bestätigung gemäß § 52c Abs. 2 ausgestellt wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides oder ab Ausstellung der Bestätigung im Rahmen eines Dienstverhältnisses als Pflegehelfer(in) die erforderliche Ergänzungsausbildung machen. Diese Frist ist nicht verlängerbar.
 
 ## § 52e
-<!-- {"label":"§ 52e","id":"NOR40049879","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 52e","id":"NOR40078398","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 Zulassung zur Berufsausübung - EWR
 § 52e. (1) Staatsangehörigen eines Vertragsstaates des EWR-Abkommens, denen von einem Vertragsstaat des EWR-Abkommens ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis im Sinne der
@@ -255,7 +255,7 @@ ausgestellt wurde, mit dem eine Ausbildung im medizinisch-technischen Fachdienst
 zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Zur Beurteilung der ausländischen Ausbildung kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
 (3) Ein Anpassungslehrgang ist die Ausübung des entsprechenden Berufes in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzschulung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (4) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich den medizinisch-technischen Fachdienst oder den entsprechenden Sanitätshilfsdienst auszuüben, beurteilt wird.
-(5) Der Antragsteller hat neben dem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis insbesondere den Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Unbescholtenheit vorzulegen.
+(5) Der Antragsteller hat neben dem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis insbesondere den Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Unbescholtenheit vorzulegen.
 (6) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten ab vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 
 ## § 53
@@ -275,10 +275,10 @@ zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im
 (5) Eine zur Berufsausübung als Pflegehelfer berechtigte Person ist befugt, subkutane Insulininjektionen nach ärztlicher Anordnung vorzunehmen, wenn sie hiefür theoretisch und praktisch geschult wurde und sie der verantwortliche, zur selbständigen Berufsausübung berechtigte Arzt im Einzelfall hiezu ermächtigt hat. Nähere Vorschriften über Abhaltung, Inhalt und Umfang der Schulung sind durch Verordnung des Bundeskanzlers festzulegen, für die Durchführung hat der Landeshauptmann zu sorgen; über den erfolgreichen Abschluß sind Bestätigungen auszustellen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12130889","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+<!-- {"label":"§ 56","id":"NOR40078399","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
-Zurücknahme der Berufsberechtigung
-§ 56. (1) Der Landeshauptmann hat die Berechtigung zur Ausübung eines in diesem Bundesgesetz geregelten Berufes zurückzunehmen, wenn die körperliche und gesundheitliche Eignung oder die für die Berufsausübung erforderliche Verläßlichkeit nicht gegeben ist.
+**Zurücknahme der Berufsberechtigung**
+§ 56. (1) Der Landeshauptmann hat die Berechtigung zur Ausübung eines in diesem Bundesgesetz geregelten Berufes zurückzunehmen, wenn die gesundheitliche Eignung oder die für die Berufsausübung erforderliche Verläßlichkeit nicht gegeben ist.
 (2) Aus Anlaß der Zurücknahme der Berufsberechtigung sind das Diplom oder Zeugnis, der Berufsausweis und der Berechtigungsbescheid zur freiberuflichen Tätigkeit einzuziehen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung nach Abs. 1 zurückgenommen wurde, keine Bedenken mehr, ist die Berechtigung durch den Landeshauptmann wieder zu erteilen. Die im Abs. 2 genannten Dokumente sind wieder auszufolgen.
 

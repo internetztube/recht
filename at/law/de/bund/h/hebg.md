@@ -172,7 +172,7 @@ Qualifikationsnachweis - Inland
 - 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu erstatten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40066160","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40078432","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Qualifikationsnachweis – EWR**
 § 12. (1) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die von einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) nach dessen Inkrafttreten ausgestellt wurden, gelten als Qualifikationsnachweise, wenn diese im Anhang der Richtlinie 80/154/EWG vom 21. Jänner 1980 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für Hebammen und über die Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (CELEX-Nr.: 380L0154) angeführt sind.
@@ -206,7 +206,7 @@ gelten dann als Qualifikationsnachweise, wenn sie mit einer Bescheinigung des He
 - 1. „dyplom licencjata poloznictwa“ (Bakkalaureat zur Hebamme) mit einer entsprechenden ununterbrochenen Berufstätigkeit von mindestens drei Jahren in den letzten fünf Jahren vor Ausstellung der Bescheinigung;
 - 2. „dyplom poloznej“ (Hebammendiplom mit postsekundärer Ausbildung erworben an einer medizinischen Fachschule) mit einer entsprechenden ununterbrochenen Berufstätigkeit von mindestens fünf Jahren in den letzten sieben Jahren vor Ausstellung der Bescheinigung.
 (6) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 bis 5e ausgestellt wurde, ist vom Österreichischen Hebammengremium auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
-(7) Die Antragstellerin/Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
+(7) Die Antragstellerin/Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
 (8) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von drei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (9) Bescheide des Österreichischen Hebammengremiums gemäß Abs. 6 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat jenes Landes, in dessen Bereich der Hauptwohnsitz oder der in Aussicht genommene Wohnsitz, Berufssitz oder Dienstort gelegen ist, angefochten werden.
 
