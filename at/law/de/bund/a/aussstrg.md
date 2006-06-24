@@ -1675,12 +1675,13 @@ Durchführung der freiwilligen Feilbietung
 § 198. Die Kosten der freiwilligen Feilbietung trägt der Antragsteller. Eine Bestimmung in den Feilbietungsbedingungen über deren Ersatz durch den Ersteher ist zulässig.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40046827","since":"2005-01-01"} -->
+<!-- {"label":"§ 199","id":"NOR40079150","since":"2006-06-24","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-VI. Hauptstück
-Schluss- und Übergangsbestimmungen
-In-Kraft-Treten
-§ 199. Dieses Bundesgesetz tritt am 1. Jänner 2005 in Kraft. Es ist - soweit im Folgenden nicht anderes bestimmt wird - auch auf Verfahren anzuwenden, die vor dem In-Kraft-Treten anhängig geworden sind.
+**VI. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**In-Kraft-Treten**
+§ 199. (1) Dieses Bundesgesetz tritt am 1. Jänner 2005 in Kraft. Es ist soweit im Folgenden nicht anderes bestimmt wird auch auf Verfahren anzuwenden, die vor dem In-Kraft-Treten anhängig geworden sind.
+(2) § 122 Abs. 3 und 4, § 123 Abs. 1 Z 6 und 7, § 124 Abs. 1, § 126 Abs. 1, 3 und 4, § 127 und § 130 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 treten mit 1. Juli 2007 in Kraft. Sie sind – soweit im Folgenden nicht anderes bestimmt wird – auch auf Verfahren anzuwenden, die vor dem In-Kraft-Treten dieses Bundesgesetzes anhängig geworden sind.
 
 ## § 200
 <!-- {"label":"§ 200","id":"NOR40046828","since":"2005-01-01"} -->
@@ -1722,7 +1723,7 @@ In-Kraft-Treten
 (10) Die Bestimmungen über Vollstreckung und Zwangsmittel (§§ 79 und 80) sind nur dann anzuwenden, wenn das Vollstreckungsverfahren oder die Durchsetzung der Verfügung nach dem 31. Dezember 2004 eingeleitet wurde. Auf alle anderen Verfahren zur Durchsetzung von außerstreitigen Entscheidungen sind die bisher in Geltung gestandenen Vorschriften über die Vollziehung weiter anzuwenden.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40046832","since":"2003-12-13"} -->
+<!-- {"label":"§ 204","id":"NOR40079151","since":"2006-06-24","amended_by":"BGBl. I Nr. 92/2006"} -->
 
 § 204. (1) Auf vor In-Kraft-Treten dieses Bundesgesetzes erklärte Zustimmungen zu Annahmen an Kindes statt sind die bisher geltenden Bestimmungen weiter anzuwenden.
 (2) Die Bestimmungen über die Vertretung im Scheidungsverfahren (§ 93 Abs. 1 letzter Satz) sind nur dann anzuwenden, wenn der Scheidungsantrag nach dem 31. Dezember 2004 bei Gericht eingelangt ist. Sonst sind die bisher in Geltung gestandenen Vorschriften über die Vertretung im Scheidungsverfahren weiter anzuwenden.
@@ -1731,6 +1732,7 @@ In-Kraft-Treten
 (5) Die Bestimmungen über die Gewährung von Verfahrenshilfe an Minderjährige zur Erhebung eines Revisionsrekurses (§ 104 Abs. 3) sind nur dann anzuwenden, wenn das Datum der anzufechtenden Entscheidung nach dem 31. Dezember 2004 liegt.
 (6) Die Bestimmungen über das Verfahren zur zwangsweisen Durchsetzung einer gerichtlichen oder gerichtlich genehmigten Regelung der Obsorge oder des Rechts auf persönlichen Verkehr (§ 110) sind nur dann anzuwenden, wenn das Vollstreckungsverfahren oder die Durchsetzung der Verfügung nach dem 31. Dezember 2004 eingeleitet wurde. Auf alle anderen Verfahren zur Durchsetzung solcher Entscheidungen sind die bisher in Geltung gestandenen Vorschriften über die Vollziehung weiter anzuwenden.
 (7) Die Bestimmungen über die Rechnungslegung (§§ 134 bis 138) sind auf solche Rechnungslegungsperioden anzuwenden, die nach dem 31. Dezember 2004 beginnen. Sonst sind die bisher in Geltung gestandenen Vorschriften über die Rechnungslegung weiter anzuwenden.
+(8) § 130 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 hat auf vom Gericht vor dem In-Kraft-Treten dieses Bundesgesetzes festgelegte Fristen keinen Einfluss. Ist zu diesem Zeitpunkt seit der letzten Berichterstattung über ein Jahr verstrichen und ist keine gerichtliche Frist festgelegt, so hat der Sachwalter längstens binnen eines halben Jahres zu berichten.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40046833","since":"2005-01-01"} -->
