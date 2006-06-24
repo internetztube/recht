@@ -121,11 +121,11 @@ die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bu
 (3) Diesen Organen ist jederzeit Zutritt zu den Betriebsstätten und Lagerräumen und die Einsichtnahme in jene Betriebsbereiche und Aufzeichnungen zu gewähren, deren Kenntnis für die Durchführung der Lenkungsmaßnahmen unbedingt erforderlich ist. Den Organen ist jede für die Überprüfung erforderliche Auskunft zu erteilen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40022862","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40078283","since":"2006-06-24","amended_by":"BGBl. I Nr. 87/2006"} -->
 
-Vorsorgemaßnahmen
+**Vorsorgemaßnahmen**
 § 12. (1) Unbeschadet der Erlassung von Lenkungsmaßnahmen gemäß den §§ 3 bis 5 kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu Zwecken der Vorsorge im Bereich der Lebensmittelbewirtschaftung bei Eintritt von Ereignissen, die bei bestimmten Waren zu Störungen im Sinne des § 1 Abs. 1 führen können, zum Zweck der Beurteilung der eingetretenen Situation oder zum Zwecke der rascheren und zweckmäßigeren Ergreifung von Lenkungsmaßnahmen im Falle des tatsächlichen Eintritts von im § 1 Abs. 1 genannten Störungen
-- 1. in bezug auf diese Waren Angaben, die in Erfüllung der Auskunftspflicht nach dem Bundesstatistikgesetz 1965, BGBl. Nr. 91, in der jeweils geltenden Fassung gemacht worden sind, benützen und verarbeiten und
+- 1. in bezug auf diese Waren Angaben, die in Erfüllung der Auskunftspflicht nach dem Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der jeweils geltenden Fassung gemacht worden sind, benützen und verarbeiten und
 - 2. bestimmte Adressaten des im § 3 Abs. 1 Z 4 genannten Personenkreises auffordern, bezüglich dieser Waren Meldungen im Sinne des § 3 Abs. 1 Z 4 zu erstatten.
 (2) Wird die Erstattung der in Abs. 1 Z 2 genannten Meldungen abgelehnt, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Bescheid die Erstattung dieser Meldungen auftragen. § 11 Abs. 2 und 3 sind anzuwenden.
 
@@ -171,19 +171,19 @@ Vorsorgemaßnahmen
 zu bedienen.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR40022868","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40078284","since":"2006-06-24","amended_by":"BGBl. I Nr. 87/2006"} -->
 
-Mitglieder
+**Mitglieder**
 § 19. (1) Dem Bundeslenkungsausschuß haben als Mitglieder anzugehören:
-- 1. ein Vertreter des Bundeskanzlers, zwei Vertreter des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für Finanzen, für Inneres, für Landesverteidigung, für soziale Sicherheit und Generationen, für Wirtschaft und Arbeit und für Verkehr, Innovation und Technologie,
-- 2. je zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Bundesarbeitskammer, der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes,
+- 1. ein Vertreter des Bundeskanzlers, zwei Vertreter des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie je ein Vertreter aller anderen Bundesminister,
+- 2. je zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs (Landwirtschaftskammer Österreich – LKÖ), der Bundesarbeitskammer, der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes,
 - 3. je ein Vertreter jedes Landes,
 - 4. ein Vertreter der Agrarmarkt Austria,
 - 5. je ein Vertreter des österreichischen Gemeindebundes und des österreichischen Städtebundes.
 (2) Dem Landeslenkungsausschuß haben als Mitglieder jedenfalls anzugehören:
 - 1. je ein Vertreter der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für Wirtschaft und Arbeit, für Inneres und für Landesverteidigung,
 - 2. je ein Vertreter der Landwirtschaftskammer, der Kammer für Arbeiter und Angestellte, der Wirtschaftskammer sowie des Österreichischen Gewerkschaftsbundes in dem jeweiligen Land.
-(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Vertreter des Bundeskanzlers und deren Ersatzmitglieder sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 1 Z 2 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) sind von der jeweils entsendenden Interessenvertretung, die im Abs. 1 Z 3 genannten Mitglieder (Ersatzmitglieder) sind durch den zuständigen Landeshauptmann, die im Abs. 1 Z 4 genannten Mitglieder (Ersatzmitglieder) sind vom Vorstand der Agrarmarkt Austria, die im Abs. 1 Z 5 genannten Mitglieder (Ersatzmitglieder) sind von der entsendenden Stelle namhaft zu machen. Die Mitglieder (Ersatzmitglieder) nach Abs. 1 Z 2 bis Z 5 sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und jene nach Abs. 2 Z 2 vom jeweiligen Landeshauptmann zu bestellen und zu entlassen.
+(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Der Vertreter des Bundeskanzlers und dessen Ersatzmitglied sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 1 Z 2 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) sind von der jeweils entsendenden Interessenvertretung, die im Abs. 1 Z 3 genannten Mitglieder (Ersatzmitglieder) sind durch den zuständigen Landeshauptmann, die im Abs. 1 Z 4 genannten Mitglieder (Ersatzmitglieder) sind vom Vorstand der Agrarmarkt Austria, die im Abs. 1 Z 5 genannten Mitglieder (Ersatzmitglieder) sind von der entsendenden Stelle namhaft zu machen. Die Mitglieder (Ersatzmitglieder) nach Abs. 1 Z 2 bis Z 5 sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und jene nach Abs. 2 Z 2 vom jeweiligen Landeshauptmann zu bestellen und zu entlassen.
 (4) Die Mitglieder (Ersatzmitglieder) gemäß Abs. 1 und 2 üben ihre Funktion ehrenamtlich aus.
 (5) Die im Abs. 1 Z 2 und 5 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) haben Anspruch auf Ersatz der ihnen aus ihrer Tätigkeit im jeweiligen Ausschuß erwachsenden Barauslagen.
 (6) Außer den in den Abs. 1 und 2 genannten Mitgliedern (Ersatzmitgliedern) können mit Zustimmung des Vorsitzenden weitere Personen als Sachverständige an den Sitzungen des jeweiligen Ausschusses teilnehmen.
@@ -218,25 +218,25 @@ Mitglieder
 (3) Bei vorsätzlich begangenen Verwaltungsübertretungen gemäß Abs. 1 können die den Gegenstand der strafbaren Handlung bildenden Waren, die dem Täter oder einem Beteiligten gehören, für verfallen erklärt werden. Der Wert der für verfallen erklärten Sachen darf jedoch nicht in einem Mißverhältnis zur Schwere der strafbaren Handlung stehen und nicht höher sein als die verhängte Geldstrafe.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40060604","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40078285","since":"2006-06-24","amended_by":"BGBl. I Nr. 87/2006"} -->
 
-Mitwirkung von Organen des öffentlichen Sicherheitsdienstes
-§ 23. (1) Die Bundespolizei hat als Hilfsorgan der Bezirksverwaltungsbehörden an der Vollziehung des § 22 durch
+**Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
+§ 23. (1) Die Organe der Bundespolizei haben als Hilfsorgane der Bezirksverwaltungsbehörden an der Vollziehung des § 22 durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 mitzuwirken.
 (2) Die Bundespolizeibehörden haben die von ihren Organen dienstlich wahrgenommenen Verwaltungsübertretungen gemäß § 22 der zuständigen Bezirksverwaltungsbehörde anzuzeigen.
 
 ## Art. 2 § 24
-<!-- {"label":"Art. 2 § 24","id":"NOR40022883","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"Art. 2 § 24","id":"NOR40078286","since":"2006-06-24","amended_by":"BGBl. I Nr. 87/2006"} -->
 
-5. ABSCHNITT
-Schlußbestimmungen
-Inkrafttreten
+**5. ABSCHNITT**
+**Schlußbestimmungen**
+**Inkrafttreten**
 § 24. (1) Dieser Artikel tritt mit 1. Jänner 1997 in Kraft.
 (2) § 19 Abs. 1 Z 1, § 19 Abs. 3 zweiter Satz und § 25 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/1998 treten mit 1. Jänner 1999 in Kraft.
-(3) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001, tritt mit 1. Jänner 2002 in Kraft.
-(4) Dieser Artikel tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
+(3) Dieser Artikel tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 87/2006)
 
 ## Art. 2 § 25
 <!-- {"label":"Art. 2 § 25","id":"NOR40022884","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
