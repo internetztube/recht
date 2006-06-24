@@ -22,11 +22,11 @@ language_status: "official"
 (2) Freiheitsbeschränkungen sind nur dann zulässig, soweit sie im Verfassungsrecht, in diesem Bundesgesetz oder in anderen gesetzlichen Vorschriften ausdrücklich vorgesehen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40050316","since":"2005-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40078520","since":"2006-06-24","amended_by":"BGBl. I Nr. 94/2006"} -->
 
-Geltungsbereich
+**Geltungsbereich**
 § 2. (1) Dieses Bundesgesetz regelt allein die Voraussetzungen und die Überprüfung von Freiheitsbeschränkungen in Alten- und Pflegeheimen, Behindertenheimen sowie in anderen Einrichtungen, in denen wenigstens drei psychisch kranke oder geistig behinderte Menschen ständig betreut oder gepflegt werden können. In Krankenanstalten ist dieses Bundesgesetz nur auf Personen anzuwenden, die dort wegen ihrer psychischen Krankheit oder geistigen Behinderung der ständigen Pflege oder Betreuung bedürfen.
-(2) Dieses Bundesgesetz ist auf nicht-stationäre Einrichtungen der Behindertenhilfe, auf Heime und andere Einrichtungen zur Pflege und Erziehung Minderjähriger, auf Krankenanstalten oder Abteilungen für Psychiatrie sowie auf Anstalten für geistig abnorme und entwöhnungsbedürftige Rechtsbrecher nicht anzuwenden.
+(2) Dieses Bundesgesetz ist auf Heime und andere Einrichtungen zur Pflege und Erziehung Minderjähriger, auf Krankenanstalten oder Abteilungen für Psychiatrie sowie auf Anstalten für geistig abnorme und entwöhnungsbedürftige Rechtsbrecher nicht anzuwenden.
 (3) Im Übrigen gilt dieses Bundesgesetz nicht für die Aufnahme, die Pflege und Betreuung, die Behandlung und den Umgang mit sonstigen Persönlichkeitsrechten der Bewohner von Alten- und Pflegeheimen sowie anderen Einrichtungen.
 
 ## § 3
