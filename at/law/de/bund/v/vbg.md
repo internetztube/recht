@@ -971,13 +971,13 @@ nicht zu berücksichtigen.
 § 31. Beim Ausscheiden aus dem Dienstverhältnis ist dem Vertragsbediensteten ein schriftliches Zeugnis über die Dauer und die Art seiner Dienstleistung auszustellen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40031226","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 32","id":"NOR40078395","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
-Kündigung
+**Kündigung**
 § 32. (1) Der Dienstgeber kann ein Dienstverhältnis, das ununterbrochen ein Jahr gedauert hat, nur schriftlich und mit Angabe des Grundes kündigen.
 (2) Ein Grund, der den Dienstgeber nach Ablauf der im Abs. 1 genannten Frist zur Kündigung berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete
 - 1. seine Dienstpflicht gröblich verletzt, sofern nicht die Entlassung in Frage kommt,
-- 2. sich für eine entsprechende Verwendung als geistig oder körperlich ungeeignet erweist,
+- 2. sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweist,
 - 3. den im allgemeinen erzielbaren angemessenen Arbeitserfolg trotz Ermahnungen nicht erreicht, sofern nicht die Entlassung in Frage kommt,
 - 4. aus Gründen, die er zu vertreten hat oder die in seiner Person gelegen sind,
   - a) eine Grundausbildung nach § 67 nicht innerhalb der im § 66 Abs. 2 vorgesehenen Dauer der Ausbildungsphase erfolgreich absolviert oder
