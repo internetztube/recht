@@ -120,21 +120,21 @@ ist verboten.
 so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erstatten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40037418","since":"2003-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40078489","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **2. Abschnitt**
 **Berufsberechtigung als medizinischer Masseur**
-**Berufsberechtigung - Medizinischer Masseur**
+**Berufsberechtigung Medizinischer Masseur**
 § 8. (1) Zur Ausübung des Berufs des medizinischen Masseurs sind Personen berechtigt, die
 - 1. eigenberechtigt sind,
-- 2. die für die Erfüllung der Berufspflichten erforderliche körperliche und geistige Eignung und Vertrauenswürdigkeit besitzen,
+- 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. über die für die Berufsausübung erforderlichen Sprachkenntnisse verfügen und
 - 4. einen Qualifikationsnachweis (§§ 9, 10 und 11) erbringen.
 (2) Zur Ausübung des Berufs des medizinischen Masseurs sind auch folgende Personen berechtigt:
 - 1. Angehörige des physiotherapeutischen Dienstes und
 - 2. Heilmasseure.
-(3) Körperlich geeignet ist, wer die physische Fähigkeit besitzt, den Beruf des medizinischen Masseurs entsprechend den beruflichen Anforderungen fachgerecht auszuüben.
-(4) Geistig geeignet ist, wer neben der entsprechenden Intelligenz und einer psychischen Stabilität auch die Fähigkeit besitzt, entsprechende Strategien zur persönlichen Bewältigung der psychischen Anforderungen des Berufs zu entwickeln und Sorge für die eigene Psychohygiene tragen zu können.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 90/2006)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 90/2006)
 (5) Nicht vertrauenswürdig ist,
 - 1. wer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist, und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder ähnlichen strafbaren Handlung bei Ausübung des Berufs des medizinischen Masseurs zu befürchten ist.
@@ -149,7 +149,7 @@ so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erst
 - 3. § 27 Abs. 5.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40037420","since":"2003-04-01"} -->
+<!-- {"label":"§ 10","id":"NOR40078490","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Qualifikationsnachweis - Medizinischer Masseur - EWR**
 § 10. (1) Eine in einem EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung als medizinischer Masseur gilt als Qualifikationsnachweis, wenn diese
@@ -157,7 +157,7 @@ so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erst
 - 2. einem Diplom oder Prüfungszeugnis im Sinne der Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG, CELEX-Nr.: 392L0051,
 entspricht, sofern diese Ausbildung der österreichischen Ausbildung gleichwertig ist.
 (2) EWR-Staatsangehörige, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, ist vom Bundesminister für soziale Sicherheit und Generationen auf Antrag die Zulassung zur Berufsausübung als medizinischer Masseur zu erteilen, sofern die Voraussetzungen gemäß § 8 Abs. 1 Z 1 und 2 vorliegen.
-(3) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere ein Zeugnis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
+(3) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere ein Zeugnis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
 (4) Die Zulassung zur Berufsausübung ist an die Bedingung
 - 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrgangs oder einer Eignungsprüfung oder
 - 2. des Nachweises von Berufserfahrung
@@ -274,12 +274,12 @@ absolviert werden. Eine Teilzeitausbildung ist zulässig.
 (3) Die Ausbildung zum medizinischen Masseur ist längstens innerhalb von drei Jahren abzuschließen. Wird die Ausbildung nicht innerhalb von drei Jahren abgeschlossen, ist die Ausbildung neu zu beginnen. Absolvierte Ausbildungsinhalte gemäß §§ 21 und 22 sind im Umfang ihrer Gleichwertigkeit durch den fachspezifischen und organisatorischen Leiter anzurechnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40037428","since":"2003-04-01"} -->
+<!-- {"label":"§ 18","id":"NOR40078491","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Aufnahme in die Ausbildung zum medizinischen Masseur**
 § 18. (1) Voraussetzungen für die Aufnahme zur Ausbildung zum medizinischen Masseur sind:
 - 1. ein Lebensalter von mindestens 17 Jahren,
-- 2. die zur Erfüllung der Berufspflichten notwendige körperliche und geistige Eignung (§ 8 Abs. 3 und 4),
+- 2. die zur Erfüllung der Berufspflichten notwendige gesundheitliche Eignung,
 - 3. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit (§ 8 Abs. 5) und
 - 4. die positive Absolvierung der 9. Schulstufe.
 (2) Vom Erfordernis des Abs. 1 Z 4 kann in Einzelfällen abgesehen werden, wenn die Person, die sich um die Aufnahme bewirbt, ein solches Maß an Allgemeinbildung sowie an physischer und psychischer Reife nachweist, das erwarten lässt, dass sie der theoretischen und praktischen Ausbildung zu folgen vermag.
@@ -288,12 +288,12 @@ absolviert werden. Eine Teilzeitausbildung ist zulässig.
 (5) Blindheit schließt eine Aufnahme zur Ausbildung zum medizinischen Masseur nicht aus.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40037429","since":"2003-04-01"} -->
+<!-- {"label":"§ 19","id":"NOR40078492","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Ausschluss von der Ausbildung zum medizinischen Masseur**
 § 19. (1) Ein Teilnehmer ist vom weiteren Besuch der Ausbildung auszuschließen, wenn er sich aus folgenden Gründen während der Ausbildung zum medizinischen Masseur als untauglich erweist:
 - 1. mangelnde Vertrauenswürdigkeit gemäß § 8 Abs. 5 oder
-- 2. mangelnde körperliche oder geistige Eignung gemäß § 8 Abs. 3 oder 4 oder
+- 2. mangelnde gesundheitliche Eignung gemäß § 8 Abs. 3 oder
 - 3. schwer wiegende Pflichtverletzung im Rahmen der theoretischen oder praktischen Ausbildung.
 (2) Über den Ausschluss entscheidet der Träger der Ausbildung.
 (3) Vor Entscheidung über den Ausschluss ist dem Betroffenen Gelegenheit zur Rechtfertigung zu geben und die Ausbildungsleitung zu hören.
@@ -363,12 +363,12 @@ erfolgreich absolviert wurden, sind auf die Prüfungen und Praktika einer Ausbil
 (4) Eine Anrechnung auf die kommissionelle Prüfung ist nicht zulässig.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40037436","since":"2003-04-01"} -->
+<!-- {"label":"§ 26","id":"NOR40078493","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Verkürzte Ausbildung für Masseure**
 § 26. (1) Personen, die
 - 1. die Befähigung für das reglementierte Gewerbe der Massage gemäß der Verordnung über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, BGBl. Nr. 618/1993, auf Grund einer erfolgreich abgelegten Prüfung nach dem 1. Oktober 1986 nachgewiesen haben und
-- 2. die zur Erfüllung der Berufspflichten als medizinischer Masseur erforderliche körperliche und geistige Eignung sowie Vertrauenswürdigkeit besitzen,
+- 2. die zur Erfüllung der Berufspflichten als medizinischer Masseur erforderliche gesundheitliche Eignung sowie Vertrauenswürdigkeit besitzen,
 sind berechtigt, eine verkürzte Ausbildung zum medizinischen Masseur zu absolvieren.
 (2) Die Ausbildung besteht aus einer praktischen Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur im Gesamtumfang von 875 Stunden.
 (3) Personen, die die praktische Ausbildung gemäß Abs. 2 mit Erfolg abgelegt haben, ist durch den fachspezifischen und organisatorischen Leiter der Ausbildung ein Zeugnis, in dem der Erfolg sowie die Berufsbezeichnung “medizinischer Masseur”/”medizinische Masseurin” anzuführen sind, auszustellen.
@@ -487,14 +487,14 @@ ist verboten.
 (5) In den Fällen eines Verdachts im Sinne des Abs. 2 sind Aufzeichnungen über die den Verdacht begründenden Wahrnehmungen zu führen. Den gemäß Abs. 3 oder 4 verständigten Behörden oder öffentlichen Dienststellen ist hierüber Auskunft zu erteilen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40037446","since":"2003-04-01"} -->
+<!-- {"label":"§ 36","id":"NOR40078494","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung als Heilmasseur**
-**Berufsberechtigung - Heilmasseur**
+**Berufsberechtigung Heilmasseur**
 § 36. Zur Ausübung des Berufs des Heilmasseurs sind Personen berechtigt, die
 - 1. eigenberechtigt sind,
-- 2. die für die Erfüllung der Berufspflichten erforderliche körperliche und geistige Eignung (§ 8 Abs. 3 und 4) und Vertrauenswürdigkeit (§ 8 Abs. 5) besitzen,
+- 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. über die für die Berufsausübung erforderlichen Sprachkenntnisse verfügen und entweder
 - 4. einen Qualifikationsnachweis (§§ 38, 39 und 41) erbringen oder
 - 5. zur Ausübung des physiotherapeutischen Dienstes berechtigt sind.
@@ -514,7 +514,7 @@ ist verboten.
 § 38. Als Qualifikationsnachweis gemäß § 36 Z 4 gilt ein Zeugnis gemäß § 54 Abs. 2.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40037449","since":"2003-04-01"} -->
+<!-- {"label":"§ 39","id":"NOR40078495","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Qualifikationsnachweis - Heilmasseur - EWR**
 § 39. (1) Eine in einem EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung als Heilmasseur gilt als Qualifikationsnachweis, wenn diese
@@ -522,7 +522,7 @@ ist verboten.
 - 2. einem Diplom oder Prüfungszeugnis im Sinne der Richtlinie 92/51/EWG
 entspricht, sofern diese Ausbildung der österreichischen Ausbildung gleichwertig ist.
 (2) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, ist vom Bundesminister für soziale Sicherheit und Generationen auf Antrag die Zulassung zur Berufsausübung als Heilmasseur zu erteilen, sofern die Voraussetzungen gemäß § 36 Z 1 und 2 vorliegen.
-(3) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere ein Zeugnis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung (§ 8 Abs. 3 und 4) sowie der Vertrauenswürdigkeit (§ 8 Abs. 5) vorzulegen.
+(3) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere ein Zeugnis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit (§ 8 Abs. 5) vorzulegen.
 (4) Die Zulassung zur Berufsausübung ist an die Bedingung
 - 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrgangs oder einer Eignungsprüfung oder
 - 2. des Nachweises von Berufserfahrung
@@ -635,13 +635,13 @@ zu beschränken.
 erfolgen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40037456","since":"2003-04-01"} -->
+<!-- {"label":"§ 46","id":"NOR40078496","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Freiberufliche Berufsausübung - Berufssitz**
 § 46. (1) Die beabsichtigte Aufnahme einer freiberuflichen Berufsausübung als Heilmasseur ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
 - 1. ein Qualifikationsnachweis, der zur Berufsausübung als Heilmasseur in Österreich berechtigt,
 - 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist,
-- 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung (§ 8 Abs. 3 und 4), das nicht älter als drei Monate ist, und
+- 3. ein ärztliches Zeugnis über die gesundheitliche Eignung, das nicht älter als drei Monate ist, und
 - 4. der Berufsausweis (§ 49).
 (2) Anlässlich der Meldung gemäß Abs. 1 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten zu untersagen, sofern eine oder mehrere Voraussetzungen für die freiberufliche Berufsausübung nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren gemäß § 47 einzuleiten. Im Falle der Nichtuntersagung ist die freiberufliche Berufsausübung durch die Bezirksverwaltungsbehörde in den Berufsausweis einzutragen.
 (3) Eine Untersagung gemäß Abs. 2 kann durch Berufung unmittelbar beim unabhängigen Verwaltungssenat im jeweiligen Land angefochten werden.
@@ -707,12 +707,12 @@ zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung 
 (3) Blindheit schließt eine Aufnahme zur Ausbildung zum Heilmasseur nicht aus.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40037461","since":"2003-04-01"} -->
+<!-- {"label":"§ 51","id":"NOR40078497","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Ausschluss von der Ausbildung zum Heilmasseur**
 § 51. (1) Ein Teilnehmer ist von der Ausbildung auszuschließen, wenn er sich aus folgenden Gründen während der Ausbildung zum Heilmasseur als untauglich erweist:
 - 1. mangelnde Vertrauenswürdigkeit gemäß § 8 Abs. 5 oder
-- 2. mangelnde körperliche oder geistige Eignung (§ 8 Abs. 3 oder 4) oder
+- 2. mangelnde gesundheitliche Eignung (§ 8 Abs. 3) oder
 - 3. schwer wiegende Pflichtverletzung im Rahmen der Ausbildung.
 (2) Über den Ausschluss entscheidet der Träger des Aufschulungsmoduls.
 (3) Vor Entscheidung über den Ausschluss ist dem Betroffenen Gelegenheit zur Rechtfertigung zu geben und die Modulleitung zu hören.
@@ -865,7 +865,7 @@ ist verboten.
 (4) Heilmasseure mit einer Berechtigung gemäß Abs. 1 oder 2 dürfen die entsprechenden Spezialqualifikationen nach ärztlicher Anordnung eigenverantwortlich durchführen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40037473","since":"2003-04-01"} -->
+<!-- {"label":"§ 63","id":"NOR40078498","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Spezialqualifikationen - EWR**
 § 63. (1) Eine in einem EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Elektrotherapie oder in der Hydro- und Balneotherapie gilt als Qualifikationsnachweis zur Durchführung von Spezialqualifikationen, wenn diese
@@ -875,7 +875,7 @@ entspricht, sofern diese Ausbildung der entsprechenden österreichischen Ausbild
 (2) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, ist vom Bundesminister für soziale Sicherheit und Generationen auf Antrag die Berechtigung zur Durchführung
 - 1. der Spezialqualifikation Elektrotherapie oder
 - 2. der Spezialqualifikation Hydro- und Balneotherapie zu erteilen. Voraussetzung für eine Zulassung gemäß Z 1 bis 2 ist eine Berufsberechtigung als medizinischer Masseur oder als Heilmasseur.
-(3) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung (§ 8 Abs. 3 und 4) sowie der Vertrauenswürdigkeit (§ 8 Abs. 5) vorzulegen.
+(3) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit (§ 8 Abs. 5) vorzulegen.
 (4) Die Berechtigung zur Durchführung von Spezialqualifikationen ist an die Bedingung
 - 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrgangs oder einer Eignungsprüfung oder
 - 2. des Nachweises von Berufserfahrung
