@@ -699,7 +699,7 @@ Abgabenrechtliche Bestimmung
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40071676","since":"2005-12-31","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40078600","since":"2006-06-24","amended_by":"BGBl. I Nr. 85/2006"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -733,6 +733,7 @@ Abgabenrechtliche Bestimmung
 (29) § 27 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 tritt mit 1. September 2005 in Kraft.
 (30) § 26, § 28, § 28a, § 30, § 30a und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2005 treten mit 1. Jänner 2006 in Kraft.
 (31) § 1 Abs. 5 und § 5 Abs. 1, 1a und 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2005 treten mit 1. Jänner 2006 in Kraft.
+(32) § 32a Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2006 tritt gleichzeitig mit dem Wirksamwerden des Beitritts der Republik Bulgarien bzw. des Beitritts Rumäniens zur Europäischen Union auf Grund des EU-Beitrittsvertrages vom 25. April 2005 (ABl. Nr. L 157 vom 21. Juni 2005) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
