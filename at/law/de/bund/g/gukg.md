@@ -29,14 +29,14 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40066071","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40078435","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 § 3. (1) Die Gesundheits- und Krankenpflegeberufe dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
 (2) Auf die Ausübung dieser Berufe findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung.
 (3) Hilfeleistungen in der Nachbarschafts-, Familien- und Haushaltshilfe sowie die der Gewerbeordnung 1994 unterliegenden Tätigkeiten der Fußpfleger, Kosmetiker und Masseure werden durch dieses Bundesgesetz nicht berührt.
 (4) Durch dieses Bundesgesetz werden das 1. Apothekengesetz , RGBl. Nr. 5/1907,
 - 2. Ärztegesetz 1998 - ÄrzteG 1998, BGBl. I Nr. 169,
-- 3. Dentistengesetz - DentG, BGBl. Nr. 90/1949,
+- 3. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
 - 4. Hebammengesetz - HebG, BGBl. Nr. 310/1994,
 - 5. Kardiotechnikergesetz - KTG, BGBl. I Nr. 96/1998,
 - 6. Medizinischer Masseur- und Heilmasseurgesetz - MMHmG, BGBl. I Nr. 169/2002,
@@ -394,13 +394,13 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 4. Zusammenarbeit mit anderen Einrichtungen, Organisationseinheiten und Berufsgruppen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12140598","since":"1997-09-01"} -->
+<!-- {"label":"§ 27","id":"NOR40078436","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
 § 27. (1) Zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege sind Personen berechtigt, die
 - 1. eigenberechtigt sind,
-- 2. die für die Erfüllung der Berufspflichten erforderliche körperliche und geistige Eignung und Vertrauenswürdigkeit besitzen,
+- 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. einen Qualifikationsnachweis (§§ 28 bis 31) erbringen und
 - 4. über die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache verfügen.
 (2) Nicht vertrauenswürdig ist,
@@ -418,7 +418,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 4. einer Krankenpflegeschule, einer Kinderkrankenpflegeschule oder einer Ausbildungsstätte für die psychiatrische Krankenpflege nach den Bestimmungen des Krankenpflegegesetzes.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40066075","since":"2004-05-01","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 29","id":"NOR40078437","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Qualifikationsnachweise - EWR**
 § 29. (1) Ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis, der einem EWR-Staatsangehörigen von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) am oder nach dem 1. Jänner 1994 ausgestellt wurde, gilt als Qualifikationsnachweis, wenn dieses im Anhang der Richtlinie 77/452/EWG vom 27. Juni 1977 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, und über Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr, CELEX-Nr.: 377L0452, angeführt ist.
@@ -449,11 +449,11 @@ gelten dann als Qualifikationsnachweise, wenn sie mit einer Bescheinigung des He
 - 1. „dyplom licencjata pielegniarstwa“ (Bakkalaureat in der Krankenpflege) mit einer entsprechenden ununterbrochenen Berufstätigkeit von mindestens drei Jahren in den letzten fünf Jahren vor Ausstellung der Bescheinigung;
 - 2. „dyplom pielegniarki albo pielegniarki dyplomowanej“ (Krankenpflegediplom mit postsekundärer Ausbildung erworben an einer medizinischen Fachschule) mit einer entsprechenden ununterbrochenen Berufstätigkeit von mindestens fünf Jahren in den letzten sieben Jahren vor Ausstellung der Bescheinigung.
 (5) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 bis 4e ausgestellt wurde, ist vom Bundesminister für Gesundheit und Frauen auf Antrag die Zulassung zur Berufsausübung in der allgemeinen Gesundheits- und Krankenpflege zu erteilen.
-(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
+(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
 (7) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von drei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40049961","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 30","id":"NOR40078438","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 § 30. (1) Eine in einem anderen EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Kinderkrankenpflege, in der psychiatrischen Krankenpflege, in der Intensivpflege, in der Anästhesiepflege, in der Pflege bei Nierenersatztherapie, in der Pflege im Operationsbereich, in der Krankenhaushygiene oder für Lehr- oder Führungsaufgaben gilt als Qualifikationsnachweis, wenn diese
 - 1. einem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG), CELEX-Nr.: 389L0048, oder
@@ -476,7 +476,7 @@ zu erteilen. Voraussetzung für eine Zulassung zur Berufsausübung gemäß Z 3 b
 zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen unterscheidet.
 (4) Ein Anpassungslehrgang gemäß Abs. 3 Z 1 ist die Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege in dem entsprechenden erweiterten oder speziellen Tätigkeitsbereich in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (5) Eine Eignungsprüfung gemäß Abs. 3 Z 1 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeiten des Antragstellers, in Österreich den jeweiligen gehobenen Dienst für Gesundheits- und Krankenpflege auszuüben, beurteilt wird.
-(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
+(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
 (7) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
@@ -580,13 +580,13 @@ erfolgen.
 - 2. die Pflegequalität und Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40066078","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 36","id":"NOR40078439","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
-Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege
+**Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege**
 § 36. (1) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
 - 1. ein Qualifikationsnachweis gemäß §§ 28 bis 31,
 - 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
-- 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung, das nicht älter als drei Monate ist.
+- 3. ein ärztliches Zeugnis über die gesundheitliche Eignung, das nicht älter als drei Monate ist.
 (2) Anlässlich der Meldung gemäß Abs. 1 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 40 einzuleiten.
 (3) Gegen eine Untersagung gemäß Abs. 2 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 (3a) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 1 bei der Bezirksverwaltungsbehörde eingelangt ist.
@@ -693,26 +693,24 @@ durchzuführen.
 (5) Die Ausbildungszeit darf die jeweils gültige gesetzliche Arbeitszeit (Tages- und Wochenarbeitszeit) nicht überschreiten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12142398","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
+<!-- {"label":"§ 44","id":"NOR40078440","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Verkürzte Ausbildung für Pflegehelfer**
-§ 44. (1) Personen, die eine Berufsberechtigung als Pflegehelfer gemäß diesem Bundesgesetz besitzen, sind berechtigt, eine verkürzte Ausbildung in einem gehobenen Dienst für Gesundheits- und Krankenpflege zu absolvieren, sofern sie folgende Voraussetzungen erfüllen:
-- 1. eine Tätigkeit in einem Dienstverhältnis als Pflegehelfer durch zwei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung,
-- 2. die zur Erfüllung der Berufspflichten im gehobenen Dienst für Gesundheits- und Krankenpflege erforderliche körperliche und geistige Eignung und
-- 3. die zur Erfüllung der Berufspflichten im gehobenen Dienst für Gesundheits- und Krankenpflege erforderliche Vertrauenswürdigkeit.
+§ 44. (1) Personen, die
+- 1. eine Berufsberechtigung in der Pflegehilfe gemäß diesem Bundesgesetz besitzen und
+- 2. die Pflegehilfe in einem Dienstverhältnis durch zwei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung ausgeübt haben,
+sind berechtigt, eine verkürzte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege zu absolvieren.
 (2) Die Ausbildung gemäß Abs. 1 dauert zwei Jahre und kann im Rahmen eines Dienstverhältnisses absolviert werden. Die Ausbildung kann auch berufsbegleitend erfolgen. In diesem Fall ist sie innerhalb von höchstens vier Jahren abzuschließen.
 (3) Die Ausbildung beinhaltet insbesondere die in § 42 angeführten Sachgebiete unter Berücksichtigung der in der Pflegehilfeausbildung erworbenen theoretischen und praktischen Kenntnisse.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12140616","since":"1997-09-01"} -->
+<!-- {"label":"§ 45","id":"NOR40078443","since":"2006-06-24"} -->
 
 **Verkürzte Ausbildung für Sanitätsunteroffiziere**
 § 45. (1) Personen, die
 - 1. eine Ausbildung zum Sanitätsunteroffizier im Österreichischen Bundesheer mit Erfolg abgeschlossen haben,
-- 2. die Prüfungen des zweiten Ausbildungsjahres in einem gehobenen Dienst für Gesundheits- und Krankenpflege mit Erfolg abgelegt haben (§ 58 Abs. 4),
+- 2. die Prüfungen des zweiten Ausbildungsjahres in einem gehobenen Dienst für Gesundheits- und Krankenpflege mit Erfolg abgelegt haben (§ 58 Abs. 4) und
 - 3. die für das erste und zweite Ausbildungsjahr in einem gehobenen Dienst für Gesundheits- und Krankenpflege vorgeschriebenen Mindestpraktika nachweisen,
-- 4. die zur Erfüllung der Berufspflichten im gehobenen Dienst für Gesundheits- und Krankenpflege erforderliche körperliche und geistige Eignung besitzen und
-- 5. die zur Erfüllung der Berufspflichten im gehobenen Dienst für Gesundheits- und Krankenpflege erforderliche Vertrauenswürdigkeit besitzen,
 sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zu absolvieren.
 (2) Die Ausbildung gemäß Abs. 1 dauert ein Jahr und kann im Rahmen eines Dienstverhältnisses absolviert werden.
 (3) Die Ausbildung beinhaltet insbesondere die im § 42 angeführten Sachgebiete unter Berücksichtigung der im Österreichischen Bundesheer erworbenen Sanitätsausbildung.
@@ -821,11 +819,11 @@ haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheit
 (9) Die Funktionen gemäß Abs. 5 und 6 enden durch Zeitablauf, Ausscheiden aus dem Jahrgang oder der Schule, Rücktritt oder Abwahl. Die jeweilige Wahlleitung hat die Wahlberechtigten zur Abwahl und Neuwahl einzuberufen, wenn ein Drittel der Wahlberechtigten dies verlangt.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12140625","since":"1997-09-01"} -->
+<!-- {"label":"§ 54","id":"NOR40078467","since":"2006-06-24"} -->
 
 **Aufnahme in eine Schule für Gesundheits- und Krankenpflege**
 § 54. (1) Personen, die sich um die Aufnahme in eine Schule für Gesundheits- und Krankenpflege bewerben, haben nachzuweisen:
-- 1. die zur Erfüllung der Berufspflichten im gehobenen Dienst für Gesundheits- und Krankenpflege erforderliche körperliche und geistige Eignung,
+- 1. die zur Erfüllung der Berufspflichten im gehobenen Dienst für Gesundheits- und Krankenpflege erforderliche gesundheitliche Eignung,
 - 2. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit (§ 27 Abs. 2) und
 - 3. die erfolgreiche Absolvierung von zehn Schulstufen.
 (2) Vom Nachweis gemäß Abs. 1 Z 3 kann die Aufnahmekommission (§ 55) in Einzelfällen absehen, wenn die Person, die sich um die Aufnahme bewirbt, das 18. Lebensjahr vollendet hat und ein solches Maß an Allgemeinbildung nachweist, das erwarten läßt, daß sie dem theoretischen und praktischen Unterricht zu folgen vermag.
@@ -852,12 +850,12 @@ nachzuweisen sind.
 (4) Die Auswahl der Bewerber hat unter Bedachtnahme auf die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege zu erfolgen, wobei insbesondere die Schulbildung, die Schulzeugnisse, die Ergebnisse des Aufnahmegespräches oder Aufnahmetests, der Lebenslauf und der Gesamteindruck der Bewerber zur Entscheidung heranzuziehen sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12140627","since":"1997-09-01"} -->
+<!-- {"label":"§ 56","id":"NOR40078468","since":"2006-06-24"} -->
 
 **Ausschluß von der Ausbildung**
 § 56. (1) Ein Schüler kann vom weiteren Besuch der Schule für Gesundheits- und Krankenpflege ausgeschlossen werden, wenn er sich aus folgenden Gründen während der Ausbildung zur Ausübung der allgemeinen Gesundheits- und Krankenpflege als untauglich erweist:
 - 1. mangelnde Vertrauenswürdigkeit gemäß § 27 Abs. 2 oder
-- 2. mangelnde körperliche oder geistige Eignung oder
+- 2. mangelnde gesundheitliche Eignung oder
 - 3. Fehlen einer Aufnahmevoraussetzung gemäß § 54 Abs. 1 oder
 - 4. schwerwiegende Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung oder
 - 5. schwerwiegende Verstöße gegen die Schulordnung, die eine verläßliche Berufsausübung nicht erwarten lassen.
@@ -1298,13 +1296,13 @@ sofern die Dokumentation gewährleistet ist.
 In diesen Fällen hat die anordnende Person nachträglich die Durchführung zu kontrollieren.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12140656","since":"1997-09-01"} -->
+<!-- {"label":"§ 85","id":"NOR40078469","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **2. Abschnitt**
 **Berufsberechtigung**
 § 85. (1) Zur Ausübung der Pflegehilfe sind Personen berechtigt, die
 - 1. das 18. Lebensjahr vollendet haben,
-- 2. die für die Erfüllung der Berufspflichten erforderliche körperliche und geistige Eignung und Vertrauenswürdigkeit (§ 27 Abs. 2) besitzen,
+- 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit (§ 27 Abs. 2) besitzen,
 - 3. einen Qualifikationsnachweis (§§ 86 bis 88) erbringen und
 - 4. über die für die Berufsausübung notwendigen Kenntnisse der deutschen Sprache verfügen.
 (2) Zur Ausübung der Pflegehilfe sind auch Personen berechtigt, die zur Ausübung eines gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt sind.
@@ -1318,7 +1316,7 @@ In diesen Fällen hat die anordnende Person nachträglich die Durchführung zu k
 - 2. eines Lehrganges für die Ausbildung von Pflegehelfern nach den Bestimmungen des Krankenpflegegesetzes.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40049982","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 87","id":"NOR40078470","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Qualifikationsnachweis - EWR**
 § 87. (1) Eine in einem anderen EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Pflegehilfe gilt als Qualifikationsnachweis, wenn diese
@@ -1326,10 +1324,20 @@ In diesen Fällen hat die anordnende Person nachträglich die Durchführung zu k
 - 2. einem Diplom oder Prüfungszeugnis im Sinne der Richtlinie 92/51/EWG
 entspricht.
 (2) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, ist vom Bundesminister für Arbeit, Gesundheit und Soziales auf Antrag die Zulassung zur Berufsausübung in der Pflegehilfe zu erteilen.
-(3) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung in der Pflegehilfe unterscheidet.
+(2a) EWR-Staatsangehörigen, denen von einem EWR-Vertragsstaat eine Urkunde über eine erfolgreich absolvierte Ausbildung als
+- 1. Diplom-Sozialbetreuer
+  - a) mit dem Schwerpunkt Altenarbeit,
+  - b) mit dem Schwerpunkt Familienarbeit oder
+  - c) mit dem Schwerpunkt Behindertenarbeit
+oder
+- 2. Fach-Sozialbetreuer
+  - a) mit dem Schwerpunkt Altenarbeit oder
+  - b) mit dem Schwerpunkt Behindertenarbeit
+(Artikel 1 Abs. 2 Z 1 lit. a, b oder c oder Z 2 lit. a oder b der Vereinbarung gemäß Artikel 15a B-VG über Sozialbetreuungsberufe) ausgestellt wurde, die einem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der Richtlinie 89/48/EWG oder einem Diplom oder Prüfungszeugnis im Sinne der Richtlinie 92/51/EWG entspricht, ist vom Landeshauptmann auf Antrag die Zulassung zur Berufsausübung in der Pflegehilfe zu erteilen.
+(3) Die Zulassung zur Berufsausübung gemäß Abs. 2 und 2a ist an die Bedingung der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung in der Pflegehilfe unterscheidet.
 (4) Ein Anpassungslehrgang gemäß Abs. 3 ist die Ausübung der Pflegehilfe in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (5) Eine Eignungsprüfung gemäß Abs. 3 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeiten des Antragstellers, in Österreich die Pflegehilfe auszuüben, beurteilt wird.
-(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
+(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
 (7) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
@@ -1479,12 +1487,12 @@ durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzun
 (3) Für den Direktor und für den medizinisch-wissenschaftlichen Leiter ist je ein Stellvertreter vorzusehen. Dieser hat die jeweiligen Voraussetzungen gemäß Abs. 1 oder 2 zu erfüllen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40049987","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 98","id":"NOR40078471","since":"2006-06-24"} -->
 
 **Aufnahme in einen Pflegehilfelehrgang**
 § 98. (1) Personen, die sich um die Aufnahme in einen Pflegehilfelehrgang bewerben, haben nachzuweisen:
 - 1. ein Lebensalter von mindestens 17 Jahren,
-- 2. die zur Erfüllung der Berufspflichten in der Pflegehilfe erforderliche körperliche und geistige Eignung,
+- 2. die zur Erfüllung der Berufspflichten in der Pflegehilfe erforderliche gesundheitliche Eignung,
 - 3. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit (§ 27 Abs. 2) und
 - 4. die positive Absolvierung der 9. Schulstufe.
 Vom Nachweis gemäß Z 4 kann in Einzelfällen abgesehen werden, wenn die Person, die sich um die Aufnahme bewirbt, ein solches Maß an Allgemeinbildung nachweist, das erwarten lässt, dass sie dem theoretischen und praktischen Unterricht zu folgen vermag.
@@ -1493,12 +1501,12 @@ Vom Nachweis gemäß Z 4 kann in Einzelfällen abgesehen werden, wenn die Person
 (4) Die Auswahl der Bewerber hat unter Bedachtnahme auf die Erfordernisse der Pflegehilfe zu erfolgen, wobei insbesondere die Schulbildung, die Schulzeugnisse, die Ergebnisse des Aufnahmegespräches oder Aufnahmetests, der Lebenslauf und der Gesamteindruck der Bewerber zur Entscheidung heranzuziehen sind.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12140670","since":"1997-09-01"} -->
+<!-- {"label":"§ 99","id":"NOR40078472","since":"2006-06-24"} -->
 
 **Ausschluß von der Ausbildung**
 § 99. (1) Ein Teilnehmer eines Pflegehilfelehrganges kann vom weiteren Besuch des Lehrganges ausgeschlossen werden, wenn er sich aus folgenden Gründen während der Ausbildung zur Ausübung der Pflegehilfe als untauglich erweist:
 - 1. mangelnde Vertrauenswürdigkeit gemäß § 27 Abs. 2 oder
-- 2. mangelnde körperliche und geistige Eignung oder
+- 2. mangelnde gesundheitliche Eignung oder
 - 3. Fehlen einer Aufnahmevoraussetzung gemäß § 98 Abs. 1 oder
 - 4. schwerwiegende Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung.
 (2) Über den Ausschluß (Auflösung des Ausbildungsvertrages) entscheidet der Rechtsträger, der den Pflegehilfelehrgang veranstaltet, im Einvernehmen mit dem Direktor.
@@ -1730,7 +1738,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 § 116a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40066094","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 117","id":"NOR40078474","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1743,6 +1751,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 - 2. § 12 Abs. 5 und § 83 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2005
 in Kraft.
 (7) Mit 1. Mai 2004 tritt § 29 Abs. 4 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2005 in Kraft.
+(8) § 108 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2006 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
