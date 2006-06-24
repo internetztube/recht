@@ -77,7 +77,7 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Leistung trägt der Bund.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40047855","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40078877","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
 
 **Entscheidungsträger**
 § 11. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
@@ -95,7 +95,7 @@ der für die Gewährung der Pension oder Rente zuständige Sozialversicherungstr
   - d) dem Epidemiegesetz 1950, BGBl. Nr. 186,
   - e) Artikel V des Bundesgesetzes BGBl. Nr. 148/1988 und nach § 163 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, in der bis 28. Februar 1998 geltenden Fassung,
   - f) Entschließungen des Bundespräsidenten, mit denen außerordentliche Versorgungsgenüsse gewährt wurden,
-das Bundespensionsamt; für Personen nach lit. a und f im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter;
+die Versicherungsanstalt öffentlich Bediensteter; für Personen nach lit. a und f im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter;
 - 3. für Bezieher eines Ruhe- oder Versorgungsgenusses nach
   - a) dem Landeslehrer-Dienstrechtsgesetz (LDG 1984), BGBl. Nr. 302,
   - b) dem Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz (LLDG 1985), BGBl. Nr. 296,
@@ -109,13 +109,13 @@ das Bundesamt für Soziales und Behindertenwesen;
 (2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im Abs. 1 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40047856","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40078878","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
 
 **Zusammentreffen gleichartiger Ansprüche**
 § 12. (1) Bei Zusammentreffen mehrerer Ansprüche auf eine Leistung nach diesem Bundesgesetz wird diese nur einmal geleistet.
 (2) In den Fällen des Abs. 1 ist primär der Träger zuständig, gegenüber dem ein Eigenanspruch besteht, vor dem, gegenüber dem ein Hinterbliebenenanspruch besteht. Subsidiär gilt folgende Rangordnung:
 - 1. Träger der Pensionsversicherung,
-- 2. Bundespensionsamt sowie die Personalämter gemäß § 11 Abs. 1 Z 2,
+- 2. Versicherungsanstalt öffentlich Bediensteter sowie die Personalämter gemäß § 11 Abs. 1 Z 2,
 - 3. ÖBB-Dienstleistungs Gesellschaft mbH,
 - 4. Bundesamt für Soziales und Behindertenwesen,
 - 5. Landeshauptmann oder Landesschulrat.
@@ -197,7 +197,7 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 § 22. Die Vollziehung dieses Bundesgesetzes obliegt der Bundesregierung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40067183","since":"2005-08-11","amended_by":"BGBl. I Nr. 90/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40078382","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
 
 **Inkrafttreten**
 § 23. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -205,3 +205,4 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (3) Die §§ 1, 17, 18 Abs. 1 und 21a in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2002 sowie die Aufhebung des § 3 treten mit 1. Jänner 2002 in Kraft.
 (4) § 11 Abs. 1 Z 5, § 12 Abs. 2 Z 3 und § 13 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 treten mit dem Zeitpunkt, mit dem die ÖBB-Dienstleistungs Gesellschaft mbH ihre Tätigkeit aufnimmt, in Kraft.
 (5) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2005 tritt mit 1. Juli 2005 in Kraft.
+(6) § 11 Abs. 1 Z 2 und § 12 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2006 treten mit 1. Jänner 2007 in Kraft.
