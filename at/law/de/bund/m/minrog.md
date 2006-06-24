@@ -2110,7 +2110,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 § 222. Wer nach diesem Bundesgesetz oder auf Grund darauf beruhender behördlicher Anordnungen verpflichtet ist, Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen aus seiner Bergbauanlage durchzuführen und darüber Aufzeichnungen zu führen, hat diese Aufzeichnungen auf Aufforderung der Behörde in geeigneter Form zu übermitteln, soweit dies zur Erfüllung gemeinschaftsrechtlicher Berichtspflichten erforderlich ist. Die Vorlage ist gebührenfrei. Betriebs- und Geschäftsgeheimnisse sind zu wahren. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung nähere Anforderungen an die erforderlichen Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen entsprechend den jeweiligen Arten von Bergbauanlagen und Schadstoffen, an die Art, den Aufbau und die Führung von Aufzeichnungen sowie die Form der Übermittlung festlegen. Soweit es zur Erfüllung gemeinschaftsrechtlicher Berichtspflichten notwendig ist, können in dieser Verordnung Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen aus Bergbauanlagen und die diesbezüglichen Aufzeichnungspflichten auch für bereits bewilligte Bergbauanlagen festgelegt werden.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40067116","since":"2005-08-11","amended_by":"BGBl. I Nr. 85/2005"} -->
+<!-- {"label":"§ 223","id":"NOR40078201","since":"2006-06-24","amended_by":"BGBl. I Nr. 84/2006"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
@@ -2129,6 +2129,9 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 - 1. Richtlinie 96/61/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 257 vom 10.10.1996 S. 26, zuletzt geändert durch die Richtlinie 2003/87/EG, ABl. Nr. L 275 vom 25.10.2003 S. 32;
 - 2. Richtlinie 96/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 10 vom 14.01.1997
 S. 13, zuletzt geändert durch die Richtlinie 2003/105/EG, ABl. Nr. L 345 vom 31.12.2003 S. 97.
+(11) § 116 Abs. 2, § 119 Abs. 3 und 9, § 120, § 221a, § 222 sowie § 222a Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2006 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 84/2006 folgenden Monatsersten in Kraft.
+(12) § 222a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2006 tritt mit 1. Jänner 2011 in Kraft.
+(13) Durch das Bundesgesetz BGBl. I Nr. 84/2006 wird die Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12 umgesetzt.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40026510","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
