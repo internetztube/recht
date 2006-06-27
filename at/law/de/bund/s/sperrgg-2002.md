@@ -40,12 +40,12 @@ Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Am
 (4) Ein Sperrgebiet ist in der Natur deutlich als solches zu kennzeichnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40033208","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40078614","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 § 3. (1) Das Betreten und Befahren eines Sperrgebietes ist verboten.
 (2) Das Verbot nach Abs. 1 gilt nicht
 - 1. für österreichische Staatsbürger in Wahrnehmung militärischer Angelegenheiten und
-- 2. für Organe des Rechnungshofes, der Gerichte, der Staatsanwaltschaften, der Sicherheits-, Finanzstraf- und Zollbehörden sowie der Arbeitsinspektion und der Land- und Forstwirtschaftsinspektion, die jeweils in einem Sperrgebiet eine Amtshandlung vorzunehmen haben.
+- 2. für Organe des Rechnungshofes, der Gerichte, der Staatsanwaltschaften, der Sicherheits-, Finanzstraf- und Abgabenbehörden nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes - AVOG, BGBl. Nr. 18/1975, sowie der Arbeitsinspektion und der Land- und Forstwirtschaftsinspektion, die jeweils in einem Sperrgebiet eine Amtshandlung vorzunehmen haben.
 (3) Die Organe nach Abs. 2 Z 2 haben, sofern nicht Gefahr im Verzug vorliegt, die zuständige militärische Dienststelle von der Absicht zu verständigen, sich in ein Sperrgebiet zu begeben. Ist diese Verständigung wegen Gefahr im Verzug unterblieben, so ist sie nach Vornahme der Amtshandlung unverzüglich nachzuholen.
 (4) Die zuständigen militärischen Dienststellen können anderen Personen nach Maßgabe militärischer Interessen aus wichtigen, insbesondere persönlichen oder wirtschaftlichen Gründen das Betreten oder Befahren eines Sperrgebietes oder eines Teiles eines solchen erlauben. Diese Erlaubnis kann aus militärischen Rücksichten oder aus Gründen der Sicherheit mit Bedingungen oder Auflagen verbunden werden.
 (5) Zuständige militärische Dienststelle nach den Abs. 3 und 4 ist
@@ -55,12 +55,12 @@ Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Am
 Über Berufungen gegen Entscheidungen nach Abs. 4 hat der Bundesminister für Landesverteidigung zu entscheiden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40027947","since":"2002-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR40078615","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 § 4. (1) Das Fotografieren, Filmen sowie jede zeichnerische Darstellung eines Sperrgebietes oder eines Teiles eines solchen oder einer in einem Sperrgebiet befindlichen militärischen Einrichtung ist verboten.
 (2) Das Verbot nach Abs. 1 gilt nicht
 - 1. für österreichische Staatsbürger in Wahrnehmung militärischer Angelegenheiten und
-- 2. für Organe der Gerichte, der Staatsanwaltschaften sowie der Sicherheits-, Finanzstraf- und Zollbehörden im Zusammenhang mit einer Amtshandlung.
+- 2. für Organe der Gerichte, der Staatsanwaltschaften sowie der Sicherheits-, Finanzstraf- und Abgabenbehörden nach Maßgabe der Bestimmungen des AVOG im Zusammenhang mit einer Amtshandlung.
 (3) Die zuständigen militärischen Dienststellen nach § 3 Abs. 5 können anderen Personen nach Maßgabe militärischer Interessen das Fotografieren, Filmen sowie die zeichnerische Darstellung eines Sperrgebietes oder eines Teiles eines solchen oder einer in einem Sperrgebiet befindlichen militärischen Einrichtung erlauben. Diese Erlaubnis kann aus militärischen Rücksichten oder Gründen der Sicherheit mit Bedingungen oder Auflagen verbunden werden.
 
 ## § 5
