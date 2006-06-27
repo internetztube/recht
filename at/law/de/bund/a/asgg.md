@@ -295,11 +295,11 @@ Beschlüsse.
 § 23. Die Wahl der fachkundigen Laienrichter ist von den Wahlkörpern durchzuführen, und zwar nach den Grundsätzen des Verhältniswahlrechts. Wird nur ein Wahlvorschlag vorgelegt, so sind die fachkundigen Laienrichter mit einfacher Mehrheit der abgegebenen Stimmen gewählt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12015031","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 24","id":"NOR40078768","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
 
-Passives Wahlrecht
+**Passives Wahlrecht**
 § 24. Zu fachkundigen Laienrichtern dürfen nur Personen gewählt werden, die
-- 1. das 24. Lebensjahr vollendet und - vorbehaltlich der Z 3 zweiter Fall - das 65. Lebensjahr noch nicht vollendet haben;
+- 1. das 24. Lebensjahr vollendet und das 65. Lebensjahr noch nicht oder während der zuletzt abgelaufenen einheitlichen Amtszeit vollendet haben;
 - 2. zur Übernahme des Amtes bereit sind;
 - 3. der Berufsgruppe, für die die fachkundigen Laienrichter zu wählen sind, angehören oder während der zuletzt abgelaufenen einheitlichen Amtszeit angehört haben und durch Eintritt in den Ruhestand aus dieser ausgeschieden sind; Funktionäre und Arbeitnehmer gesetzlicher Interessenvertretungen und kollektivvertragsfähiger freiwilliger Berufsvereinigungen gelten hiebei als Angehörige der von ihnen vertretenen Berufsgruppe (Berufsgruppen); und im übrigen
 - 4. die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
@@ -966,7 +966,7 @@ Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40064884","since":"2005-06-10","amended_by":"BGBl. I Nr. 45/2005"} -->
+<!-- {"label":"§ 98","id":"NOR40078771","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 FÜNFTES HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
@@ -986,6 +986,8 @@ Inkrafttreten
 (11) § 49a in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 tritt mit 1. August 2002 in Kraft.
 (12) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 tritt mit 1. Jänner 2003 in Kraft.
 (13) § 4 Abs. 1 und § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2005 treten mit 1. Jänner 2006 in Kraft.
+(14) § 5d und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 treten mit dem 18. August 2006 in Kraft.
+(15) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 tritt am 1. Juli 2006 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
