@@ -347,7 +347,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (5) Das Gericht hat auf Antrag der FMA Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten. Ist die FMA der Ansicht, dass die zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten, so hat sie bei dem für den Sitz des Kreditinstitutes zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof die Bestellung geeigneter Abwickler zu beantragen; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40041815","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40078749","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 **Erlöschen der Konzession**
 § 7. (1) Die Konzession erlischt:
@@ -356,7 +356,8 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 - 3. mit ihrer Zurücklegung;
 - 4. (Anm.: aufgehoben durch BGBl. I Nr. 36/2003)
 - 5. (Anm.: aufgehoben durch BGBl. I Nr. 36/2003)
-- 6. mit der Eintragung der Verschmelzung oder Spaltung von Kreditinstituten in das Firmenbuch des übertragenden Kreditinstitutes oder der übertragenden Kreditinstitute sowie mit der Eintragung der Gesamtrechtsnachfolge auf Grund einer Einbringung gemäß § 92 in das Firmenbuch hinsichtlich des doppelten oder mehrfachen Konzessionsbestandes bei einem Institut.
+- 6. mit der Eintragung der Verschmelzung oder Spaltung von Kreditinstituten in das Firmenbuch des übertragenden Kreditinstitutes oder der übertragenden Kreditinstitute sowie mit der Eintragung der Gesamtrechtsnachfolge auf Grund einer Einbringung gemäß § 92 in das Firmenbuch hinsichtlich des doppelten oder mehrfachen Konzessionsbestandes bei einem Institut;
+- 7. mit der Eintragung der Europäischen Gesellschaft (SE) oder Europäischen Genossenschaft (SCE) in das Register des neuen Sitzstaates.
 (2) Das Erlöschen der Konzession ist von der FMA durch Bescheid festzustellen. § 6 Abs. 4 und 5 sind anzuwenden.
 (3) Die Zurücklegung einer Konzession (Abs. 1 Z 3) ist nur schriftlich zulässig und nur dann, wenn zuvor sämtliche Bankgeschäfte abgewickelt worden sind.
 
