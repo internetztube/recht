@@ -13,12 +13,13 @@ language_status: "official"
 # Handelsvertretergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12036538","since":"1993-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40078445","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Begriff und Tätigkeit des Handelsvertreters**
 **Begriff des selbständigen Handelsvertreters**
 § 1. (1) Handelsvertreter ist, wer von einem anderen (im folgenden „Unternehmer“ genannt) mit der Vermittlung oder dem Abschluß von Geschäften, ausgenommen über unbewegliche Sachen, in dessen Namen und für dessen Rechnung ständig betraut ist und diese Tätigkeit selbständig und gewerbsmäßig ausübt.
 (2) Der Unternehmer kann auch ein Handelsvertreter sein.
+(3) Anstelle des Begriffs „selbständiger Handelsvertreter“ kann auch der Begriff „Handelsagent“ verwendet werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12036539","since":"1993-03-01"} -->
@@ -248,11 +249,12 @@ Verhältnis zu anderen Gesetzen
 (2) Insoweit dieses Bundesgesetz nicht etwas anderes bestimmt, sind die Vorschriften des HGB und des ABGB in der jeweils geltenden Fassung auf die in diesem Bundesgesetz geregelten Vertragsverhältnisse anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40070337","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 29","id":"NOR40078453","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-Schluß- und Übergangsbestimmungen
-Beginn der Wirksamkeit und Vollzugsvorschrift
-§ 29. (1) Dieses Bundesgesetz tritt mit 1. März 1993 in Kraft.
-(2) Das Bundesgesetz vom 24. Juni 1921, BGBl. Nr. 348, über die Rechtsverhältnisse der selbständigen Handelsvertreter (Handelsvertretergesetz) in der Fassung der 4. EVHGB vom 24. Dezember 1938, dRGBl. I S 1999, des Bundesgesetzes vom 13. Juli 1960, BGBl. Nr. 153, und des Bundesgesetzes vom 15. Juni 1978, BGBl. Nr. 305, tritt mit Ausnahme der für andere Geschäftsvermittler geltenden Rechtsvorschriften im Sinn des § 29 mit Ablauf des 28. Februar 1993 außer Kraft; es bleibt auf am 28. Februar 1993 bestehende Vertragsverhältnisse bis 31. Dezember 1993 weiterhin anwendbar.
-(2a) § 5, § 19 und § 28 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
+**Schluß- und Übergangsbestimmungen**
+**Beginn der Wirksamkeit und Vollzugsvorschrift**
+§29. (1) Dieses Bundesgesetz tritt mit 1.März 1993 in Kraft.
+(2) Das Bundesgesetz vom 24.Juni 1921, BGBl. Nr.348, über die Rechtsverhältnisse der selbständigen Handelsvertreter (Handelsvertretergesetz) in der Fassung der 4. EVHGB vom 24.Dezember 1938, dRGBl. IS 1999, des Bundesgesetzes vom 13.Juli 1960, BGBl. Nr.153, und des Bundesgesetzes vom 15.Juni 1978, BGBl. Nr.305, tritt mit Ausnahme der für andere Geschäftsvermittler geltenden Rechtsvorschriften im Sinn des §29 mit Ablauf des 28.Februar 1993 außer Kraft; es bleibt auf am 28.Februar 1993 bestehende Vertragsverhältnisse bis 31.Dezember 1993 weiterhin anwendbar.
+(2a) §5, §19 und §28 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl.I Nr.120/2005, treten mit 1.Jänner 2007 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+(4) Die §§26a bis 26d, sowie §§27 Abs.1 und 28 Abs.1 in der Fassung BGBl.I Nr.103/2006 treten mit 1.Juli 2006 in Kraft. Sie sind mit Ausnahme von §26c, der erst auf nach dem 31.Dezember 2006 abgeschlossene Verträge zwischen Versicherungsvertretern und Unternehmern anzuwenden ist, auf bestehende Vertragsverhältnisse anzuwenden.
