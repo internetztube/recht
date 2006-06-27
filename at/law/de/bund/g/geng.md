@@ -618,6 +618,12 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94c. § 1, § 4, § 5a und § 22 in der Fassung des Handelsrechts-Änderungsgesetz, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 13 tritt mit Ablauf des 31. Dezember 2006 außer Kraft. Bestehende Genossenschaften können in ihrer Firma die Bezeichnung „registrierte Genossenschaft“ beibehalten.
 
+## § 94d
+<!-- {"label":"§ 94d","id":"NOR40078744","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
+
+§ 94d. (1) §§ 5a, 24, 27, 32, 78 und 89 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 treten am 18. August 2006 in Kraft, § 36 Z 4, §§ 37 bis 39 und 88 treten am 18. August 2006 außer Kraft.
+(2) Vor dem 18. August 2006 erlassene Satzungsbestimmungen, die die Beschlussfähigkeit der Generalversammlung ohne Rücksicht auf die Anzahl der anwesenden oder vertretenen Mitglieder nach Abwarten einer Stunde vorsehen, gelten nicht als Ausschluss der Beschlussfähigkeit der Generalversammlung nach Abwarten von nur einer halben Stunde.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
