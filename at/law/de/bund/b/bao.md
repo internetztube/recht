@@ -765,12 +765,12 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 §98. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr.200/1982, vorzunehmen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40047402","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 101","id":"NOR40078617","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
-§101. (1) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die dieselbe abgabenrechtliche Leistung schulden oder die gemeinsam zu einer Abgabe heranzuziehen sind, und haben diese der Abgabenbehörde keinen gemeinsamen Zustellungsbevollmächtigten bekanntgegeben, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+§ 101. (1) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die dieselbe abgabenrechtliche Leistung schulden oder die gemeinsam zu einer Abgabe heranzuziehen sind, und haben diese der Abgabenbehörde keinen gemeinsamen Zustellungsbevollmächtigten bekanntgegeben, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 (2) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die zusammen zu veranlagen sind, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen.
-(3) Schriftliche Ausfertigungen, die in einem Feststellungsverfahren an eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit gerichtet sind (§191 Abs.1 lit.a und c), sind einer nach §81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle Mitglieder der Personenvereinigung oder Personengemeinschaft als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
-(4) (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
+(3) Schriftliche Ausfertigungen, die in einem Feststellungsverfahren an eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit gerichtet sind (§ 191 Abs. 1 lit. a und c), sind einer nach § 81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle Mitglieder der Personenvereinigung oder Personengemeinschaft als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(4) Schriftliche Ausfertigungen, die nach Beendigung einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in einem Feststellungsverfahren (§ 188) an diejenigen ergehen, denen gemeinschaftliche Einkünfte zugeflossen sind (§ 191 Abs. 1 lit. c), sind einer nach § 81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle, denen der Bescheid gemeinschaftliche Einkünfte zurechnet, als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12043875","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -898,13 +898,13 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 § 123. In Abgabenvorschriften enthaltene besondere Bestimmungen über die Anzeige von für die Abgabenerhebung maßgebenden Tatsachen bleiben unberührt.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR12043897","since":"1962-01-01"} -->
+<!-- {"label":"§ 124","id":"NOR40078652","since":"2006-06-27","amended_by":"BGBl. I Nr. 100/2006"} -->
 
 3. Führung von Büchern und Aufzeichnungen.
 §124. Wer nach Handelsrecht oder anderen gesetzlichen Vorschriften zur Führung und Aufbewahrung von Büchern oder Aufzeichnungen verpflichtet ist, hat diese Verpflichtungen auch im Interesse der Abgabenerhebung zu erfüllen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40043932","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 125","id":"NOR40078653","since":"2006-06-27","amended_by":"BGBl. I Nr. 100/2006"} -->
 
 § 125. (1) Soweit sich eine Verpflichtung zur Buchführung nicht schon aus § 124 ergibt, sind Unternehmer
 - a) für einen Betrieb oder wirtschaftlichen Geschäftsbetrieb (§ 31), dessen Umsatz in zwei aufeinanderfolgenden Kalenderjahren jeweils 400 000 Euro, bei Lebensmitteleinzelhändlern und Gemischtwarenhändlern jeweils 600 000 Euro, überstiegen hat, oder
@@ -980,9 +980,9 @@ Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnu
 (2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. Soweit Abgabenerklärungen, für die die Einreichung im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise zugelassen ist, in einer solchen Weise eingereicht werden, entfällt die Verpflichtung zur Verwendung der amtlichen Vordrucke. Die Versicherungsnummer (§ 31 Abs. 4 Z 1 ASVG), die Firmenbuchnummer (§ 30 Firmenbuchgesetz) und die Melderegisterzahl (§ 16 Meldegesetz 1991), sofern diese bekannt ist, sind anzugeben, wenn dies für die Abgabenerklärungen vorgesehen ist.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40047409","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 134","id":"NOR40078619","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
-§134. (1) Die Abgabenerklärungen für die Einkommensteuer, die Körperschaftsteuer und die Umsatzsteuer sind bis zum Ende des Monates April jedes Jahres einzureichen. Diese Abgabenerklärungen sind bis Ende des Monates Juni einzureichen, wenn die Übermittlung elektronisch erfolgt. Diese Fristen können vom Bundesminister für Finanzen allgemein erstreckt werden.
+§134. (1) Die Abgabenerklärungen für die Einkommensteuer, die Körperschaftsteuer, die Umsatzsteuer sowie für die einheitliche und gesonderte Feststellung von Einkünften sind bis zum Ende des Monates April jeden Folgejahres einzureichen. Diese Abgabenerklärungen sind bis Ende des Monates Juni einzureichen, wenn die Übermittlung elektronisch erfolgt. Diese Fristen können vom Bundesminister für Finanzen allgemein erstreckt werden.
 (2) Die Abgabenbehörde kann im Einzelfall auf begründeten Antrag die in Abgabenvorschriften bestimmte Frist zur Einreichung einer Abgabenerklärung verlängern. Wird einem Antrag auf Verlängerung der Frist zur Einreichung der Abgabenerklärung nicht stattgegeben, so ist für die Einreichung der Abgabenerklärung eine Nachfrist von mindestens einer Woche zu setzen.
 
 ## § 135
@@ -1359,7 +1359,7 @@ nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unterne
 (2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR12043704","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 191","id":"NOR40078649","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 §191. (1) Der Feststellungsbescheid ergeht
 - a) in den Fällen des §186: an denjenigen, dem die wirtschaftliche Einheit (Untereinheit) zugerechnet wird, wenn jedoch am Gegenstand der Feststellung mehrere beteiligt sind, an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, an der die Beteiligung im Feststellungszeitpunkt bestanden hat;
@@ -1373,6 +1373,7 @@ nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unterne
 - b) denen gemeinschaftliche Einkünfte zufließen (§188);
 - c) denen Anteile, Genußscheine oder Partizipationsscheine gehören (§189).
 (4) Ein Feststellungsbescheid, der gemäß §186 über eine zum Grundbesitz zählende wirtschaftliche Einheit (Untereinheit) oder über eine Gewerbeberechtigung erlassen wird, wirkt auch gegen den Rechtsnachfolger, auf den der Gegenstand der Feststellung nach dem Feststellungszeitpunkt übergegangen ist oder übergeht. Das gleiche gilt bei Nachfolge im Besitz.
+(5) Werden in einem Schriftstück, das Form und Inhalt eines Feststellungsbescheides (§188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so steht dies der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12043966","since":"1962-01-01"} -->
@@ -1785,18 +1786,19 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (2) Wird die Entlassung aus der Gesamtschuld widerrufen (§ 294), so lebt der Abgabenanspruch gegen den bisher aus der Gesamtschuld entlassenen Schuldner (Abs. 1) wieder auf. Für die Zahlung, die auf Grund des Widerrufes zu leisten ist, ist eine Frist von einem Monat zu setzen.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40047427","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 238","id":"NOR40078650","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 **F. Verjährung fälliger Abgaben.**
-§238. (1) Das Recht eine fällige Abgabe einzuheben und zwangsweise einzubringen, verjährt binnen fünf Jahren nach Ablauf des Kalenderjahres, in welchem die Abgabe fällig geworden ist, keinesfalls jedoch früher als das Recht zur Festsetzung der Abgabe.
-§209a gilt sinngemäß.
+§ 238. (1) Das Recht eine fällige Abgabe einzuheben und zwangsweise einzubringen, verjährt binnen fünf Jahren nach Ablauf des Kalenderjahres, in welchem die Abgabe fällig geworden ist, keinesfalls jedoch früher als das Recht zur Festsetzung der Abgabe.
+§ 209a gilt sinngemäß.
 (2) Die Verjährung fälliger Abgaben wird durch jede zur Durchsetzung des Anspruches unternommene, nach außen erkennbare Amtshandlung, wie durch Mahnung, durch Vollstreckungsmaßnahmen, durch Bewilligung einer Zahlungserleichterung oder durch Erlassung eines Haftungsbescheides unterbrochen. Mit Ablauf des Jahres, in welchem die Unterbrechung eingetreten ist, beginnt die Verjährungsfrist neu zu laufen.
 (3) Die Verjährung ist gehemmt, solange
 - a) die Einhebung oder zwangsweise Einbringung einer Abgabe innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist, oder
 - b) die Einhebung einer Abgabe ausgesetzt ist, oder
-- c) einer Beschwerde gemäß §30 Verwaltungsgerichtshofgesetz1985 oder §85 Verfassungsgerichtshofgesetz1953 aufschiebende Wirkung zuerkannt ist.
-(4) Wenn fällige Abgaben durch Handpfand gesichert sind, findet §1483 ABGB. sinngemäß Anwendung. Sind sie durch bücherliche Eintragung gesichert, so kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Abgabe nicht eingewendet werden.
-(5) Die Abs.1 bis 4 gelten auch für die Einhebung und zwangsweise Einbringung der im §207 Abs.4 bezeichneten gegen Abgabepflichtige gerichteten Ansprüche.
+- c) einer Beschwerde gemäß § 30 Verwaltungsgerichtshofgesetz 1985 oder § 85 Verfassungsgerichtshofgesetz 1953 aufschiebende Wirkung zuerkannt ist.
+(4) Wenn fällige Abgaben durch Handpfand gesichert sind, findet § 1483 ABGB. sinngemäß Anwendung. Sind sie durch bücherliche Eintragung gesichert, so kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Abgabe nicht eingewendet werden.
+(5) Wird ein Bescheid, mit dem eine Abgabenschuldigkeit gelöscht (§ 235) oder nachgesehen (§ 236) wird, innerhalb von drei Jahren ab seiner Bekanntgabe (§ 97) abgeändert oder aufgehoben, so lebt dadurch der Abgabenanspruch wieder auf und beginnt die Verjährungsfrist mit der Bekanntgabe des Abänderungs- oder Aufhebungsbescheides neu zu laufen.
+(6) Die Abs. 1 bis 5 gelten auch für die Einhebung und zwangsweise Einbringung der im § 207 Abs. 4 bezeichneten gegen Abgabepflichtige gerichteten Ansprüche.
 
 ## § 239
 <!-- {"label":"§ 239","id":"NOR12044015","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -2441,7 +2443,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40062332","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 323","id":"NOR40078654","since":"2006-06-27","amended_by":"BGBl. I Nr. 100/2006"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
