@@ -193,12 +193,13 @@ Insbesondere verlieren ihre Wirksamkeit:
   - h) vom 28. März 1935, Deutsche Justiz S. 480, in der Fassung der Allgemeinen Verfügungen vom 7. Februar 1942, Deutsche Justiz S. 117, vom 24. Juli 1944, Deutsche Justiz S. 219, und vom 8. September 1944, Deutsche Justiz S. 238, sowie die Allgemeinen Verfügungen vom 25. Oktober 1941, Deutsche Justiz S. 1022, vom 7. April 1943, Deutsche Justiz S. 231, und vom 6. August 1943, Deutsche Justiz S. 405, über den Erlaß von Gerichtskosten und anderen Justizverwaltungsabgaben.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40073645","since":"2006-01-14","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 19a","id":"NOR40078748","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 § 19a. (1) § 6 Abs. 1 und § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 (2) § 1 Z 2 bis 4, § 2 Abs. 2, § 6 Abs. 1, § 6a, § 7 Abs. 2 und 7, § 9 Abs. 1 bis 4, § 11 Abs. 3 und 4, § 13 Abs. 1a, § 14a und § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft. § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist anzuwenden, wenn der Stundungs- oder Nachlassantrag nach dem 31. Dezember 2001 eingebracht wird.
 (3) § 1 Z 5 und § 18 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2004 treten mit 1. Dezember 2004 in Kraft.
 (4) § 1 Z 5, § 7, § 9 Abs. 4 und § 14a Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2006 treten mit 1. März 2006 in Kraft.
+(5) § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 tritt mit 18. August 2006 in Kraft; in ihrer dadurch geänderten Fassung ist diese Gesetzesbestimmung auf alle Eingaben anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 17. August 2006 begründet wird.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
