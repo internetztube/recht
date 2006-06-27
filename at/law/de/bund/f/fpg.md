@@ -588,11 +588,11 @@ den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde zur Au
 (2) Wird der Aufenthalt auf einen bestimmten Bereich des Bundesgebietes beschränkt, sind den Fremden die Grenzen dieses Gebietes unter Ausfolgung eines Planes nachweislich zur Kenntnis zu bringen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40067852","since":"2006-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40078605","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 **Durchbeförderung**
-§48. (1) Fremde sind von den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde aus dem Ausland durch das Bundesgebiet in das Ausland zu befördern (Durchbeförderung), wenn dies in einer Durchbeförderungserklärung gemäß einer zwischenstaatlichen Vereinbarung über die Durchbeförderung von Fremden, die nicht Staatsangehörige der vertragsschließenden Staaten sind (§49), auf Grundlage sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen eines Mitgliedstaates der Europäischen Union angeordnet ist.
-(2) Die Durchbeförderung mit dem Ziel der Einreise in einen Staat, in dem der Fremde gemäß §50 Abs.1 oder 2 bedroht ist, ist unzulässig.
+§ 48. (1) Fremde sind von den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde aus dem Ausland durch das Bundesgebiet in das Ausland zu befördern (Durchbeförderung), wenn dies in einer Durchbeförderungserklärung gemäß einer zwischenstaatlichen Vereinbarung über die Durchbeförderung von Fremden, die nicht Staatsangehörige der vertragsschließenden Staaten sind (§ 49), auf Grundlage sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen einer Vertragspartei des EWR-Abkommens angeordnet ist.
+(2) Die Durchbeförderung mit dem Ziel der Einreise in einen Staat, in dem der Fremde gemäß § 50 Abs. 1 oder 2 bedroht ist, ist unzulässig.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40067853","since":"2006-01-01"} -->
@@ -648,7 +648,7 @@ wenn dies aus öffentlichen Interessen, insbesondere aus Gründen der Sicherheit
 (2) Den Fremdenpolizeibehörden obliegt die Verhinderung oder die sofortige Beendigung von strafbaren Handlungen nach diesem Bundesgesetz. Eine rechtswidrige Ausreise über eine Außengrenze ist zu dulden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40067857","since":"2006-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR40078606","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 **2. Abschnitt**
 **Ausweisung**
@@ -659,8 +659,8 @@ wenn dies aus öffentlichen Interessen, insbesondere aus Gründen der Sicherheit
 - 2. innerhalb von drei Monaten nach der Einreise bei der Begehung einer Vorsatztat auf frischer Tat betreten oder unmittelbar nach Begehung der Vorsatztat glaubwürdig der Täterschaft beschuldigt wurden, wenn überdies die strafbare Handlung mit beträchtlicher Strafe bedroht ist und eine Erklärung des zuständigen Staatsanwaltes vorliegt, dem Bundesminister für Justiz gemäß §74 ARHG berichten zu wollen;
 - 3. innerhalb von drei Monaten nach der Einreise gegen die Vorschriften, mit denen die Prostitution geregelt ist, verstoßen haben;
 - 4. innerhalb von drei Monaten nach der Einreise den Besitz der Mittel zu ihrem Unterhalt nicht nachzuweisen vermögen oder
-- 5. innerhalb von drei Monaten nach der Einreise von einem Organ der Zollbehörde, der regionalen Geschäftsstellen oder der Landesgeschäftsstellen des Arbeitsmarktservice bei einer Beschäftigung betreten werden, die sie nach dem Ausländerbeschäftigungsgesetz nicht ausüben hätten dürfen.
-(3) Einer Betretung gemäß Abs.2 Z5 kommt die Mitteilung einer Zollbehörde oder einer Geschäftsstelle des Arbeitsmarktservice über die Unzulässigkeit der Beschäftigung nach dem Ausländerbeschäftigungsgesetz gleich, sofern der Fremde bei dieser Beschäftigung von einem Organ des öffentlichen Sicherheitsdienstes betreten worden ist.
+- 5. innerhalb von drei Monaten nach der Einreise von einem Organ der Abgabenbehörde nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes - AVOG, BGBl. Nr.18/1975, der regionalen Geschäftsstellen oder der Landesgeschäftsstellen des Arbeitsmarktservice bei einer Beschäftigung betreten werden, die sie nach dem Ausländerbeschäftigungsgesetz nicht ausüben hätten dürfen.
+(3) Einer Betretung gemäß Abs.2 Z5 kommt die Mitteilung einer Abgabenbehörde nach Maßgabe der Bestimmungen des AVOG oder einer Geschäftsstelle des Arbeitsmarktservice über die Unzulässigkeit der Beschäftigung nach dem Ausländerbeschäftigungsgesetz gleich, sofern der Fremde bei dieser Beschäftigung von einem Organ des öffentlichen Sicherheitsdienstes betreten worden ist.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40067858","since":"2006-01-01"} -->
@@ -722,7 +722,7 @@ rechtskräftig verurteilt worden ist.
 (2) Eine Ausweisung wird ferner gegenstandslos, wenn dem Betroffenen ein Aufenthaltstitel nach dem Niederlassungs- und Aufenthaltsgesetz erteilt wird.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40067864","since":"2006-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40078607","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 **3. Abschnitt**
 **Aufenthaltsverbot und Rückkehrverbot**
@@ -738,7 +738,7 @@ rechtskräftig verurteilt worden ist.
 - 5. Schlepperei begangen oder an ihr mitgewirkt hat;
 - 6. gegenüber einer österreichischen Behörde oder ihren Organen unrichtige Angaben über seine Person, seine persönlichen Verhältnisse, den Zweck oder die beabsichtigte Dauer seines Aufenthaltes gemacht hat, um sich die Einreise- oder die Aufenthaltsberechtigung zu verschaffen;
 - 7. den Besitz der Mittel zu seinem Unterhalt nicht nachzuweisen vermag, es sei denn, er wäre rechtmäßig zur Arbeitsaufnahme eingereist und innerhalb des letzten Jahres im Inland mehr als sechs Monate einer erlaubten Erwerbstätigkeit nachgegangen;
-- 8. von einem Organ der Zollbehörde, der regionalen Geschäftsstelle oder der Landesgeschäftsstelle des Arbeitsmarktservice bei einer Beschäftigung betreten wird, die er nach dem Ausländerbeschäftigungsgesetz nicht ausüben hätte dürfen;
+- 8. von einem Organ der Abgabenbehörde nach Maßgabe der Bestimmungen des AVOG, der regionalen Geschäftsstelle oder der Landesgeschäftsstelle des Arbeitsmarktservice bei einer Beschäftigung betreten wird, die er nach dem Ausländerbeschäftigungsgesetz nicht ausüben hätte dürfen;
 - 9. eine Ehe geschlossen, sich für die Erteilung einer Aufenthaltsberechtigung oder eines Befreiungsscheines auf die Ehe berufen, aber mit dem Ehegatten ein gemeinsames Familienleben im Sinn des Art.8 EMRK nie geführt hat;
 - 10. an Kindes statt angenommen wurde und die Erlangung oder Beibehaltung der Aufenthaltsberechtigung ausschließlicher oder vorwiegender Grund für die Annahme an Kindes statt war, jedoch das Gericht über die wahren Verhältnisse zu den Wahleltern getäuscht hat;
 - 11. binnen 12 Monaten nach Durchsetzbarkeit einer Ausweisung ohne die besondere Bewilligung nach §73 wieder eingereist ist;
@@ -747,7 +747,7 @@ rechtskräftig verurteilt worden ist.
 - 14. öffentlich, in einer Versammlung oder durch Verbreiten von Schriften ein Verbrechen gegen den Frieden, ein Kriegsverbrechen, ein Verbrechen gegen die Menschlichkeit oder terroristische Taten von vergleichbarem Gewicht billigt oder dafür wirbt.
 (3) Eine gemäß Abs.2 maßgebliche Verurteilung liegt nicht vor, wenn sie bereits getilgt ist. Eine solche Verurteilung liegt jedoch vor, wenn sie durch ein ausländisches Gericht erfolgte und den Voraussetzungen des §73 StGB entspricht.
 (4) Einer Verurteilung nach Abs.2 Z1 ist eine von einem Gericht veranlasste Unterbringung in eine Anstalt für geistig abnorme Rechtsbrecher gleichzuhalten, wenn die Tat unter Einfluss eines die Zurechnungsfähigkeit ausschließenden Zustandes begangen wurde, der auf einer geistigen oder seelischen Abartigkeit von höherem Grad beruht.
-(5) Einer Betretung gemäß Abs.2 Z8 kommt die Mitteilung einer Zollbehörde oder einer Geschäftsstelle des Arbeitsmarktservice über die Unzulässigkeit der Beschäftigung nach dem Ausländerbeschäftigungsgesetz gleich, sofern der Fremde bei dieser Beschäftigung von einem Organ des öffentlichen Sicherheitsdienstes betreten worden ist.
+(5) Einer Betretung gemäß Abs.2 Z8 kommt die Mitteilung einer Abgabenbehörde nach Maßgabe der Bestimmungen des AVOG oder einer Geschäftsstelle des Arbeitsmarktservice über die Unzulässigkeit der Beschäftigung nach dem Ausländerbeschäftigungsgesetz gleich, sofern der Fremde bei dieser Beschäftigung von einem Organ des öffentlichen Sicherheitsdienstes betreten worden ist.
 (6) §66 gilt.
 
 ## § 61
@@ -1111,14 +1111,14 @@ EWR-Bürgern, Schweizern und Österreichern
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen ihnen vorgelegten Fremdenpass abzunehmen, wenn dieser vollstreckbar entzogen worden ist. Der Fremdenpass ist unverzüglich der Behörde vorzulegen, in deren örtlichen Wirkungsbereich das Organ eingeschritten ist. Diese hat den Fremdenpass an jene Behörde weiterzuleiten, welche die Entziehung verfügt hat.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40067898","since":"2006-01-01"} -->
+<!-- {"label":"§ 94","id":"NOR40078608","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 **Konventionsreisepässe**
 §94. (1) Konventionsreisepässe sind Fremden, denen in Österreich der Status des Asylberechtigten zukommt, auf Antrag auszustellen.
 (2) Konventionsreisepässe können darüber hinaus Fremden, denen in einem anderen Staat der Status des Asylberechtigten gewährt wurde, auf Antrag ausgestellt werden, wenn sie kein gültiges Reisedokument besitzen und ohne Umgehung der Grenzkontrolle eingereist sind.
 (3) Die Behörde hat bei Ausübung des ihr in Abs.2 eingeräumten Ermessens einerseits auf die persönlichen Verhältnisse des Antragstellers, andererseits auf sicherheitspolizeiliche Belange sowie auf eine mögliche Beeinträchtigung der Beziehungen der Republik Österreich zu einem anderen Staat Bedacht zu nehmen.
-(4) Konventionsreisepässe werden nach dem Muster des Annexes zur Konvention über die Rechtsstellung der Flüchtlinge ausgestellt. Sie umfassen 32 Seiten und dürfen nicht mit Zusatzblättern versehen werden.
-(5) Für die Festsetzung der Gültigkeitsdauer und des Geltungsbereiches von Konventionsreisepässen sowie der Gültigkeitsdauer der Rückkehrberechtigung in Konventionsreisepässen gelten die Bestimmungen des Anhanges der Konvention über die Rechtsstellung der Flüchtlinge; im Übrigen gelten die §88 Abs.3 bis 8 sowie §§89 bis 93.
+(4) Konventionsreisepässe werden nach dem Muster des Annexes zur Konvention über die Rechtsstellung der Flüchtlinge ausgestellt.
+(5) Für die Festsetzung der Gültigkeitsdauer und des Geltungsbereiches von Konventionsreisepässen sowie der Gültigkeitsdauer der Rückkehrberechtigung in Konventionsreisepässen gelten die Bestimmungen des Anhanges der Konvention über die Rechtsstellung der Flüchtlinge; im Übrigen gelten die §88 Abs.3 sowie §§89 bis 93.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40067899","since":"2006-01-01"} -->
@@ -1452,7 +1452,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40067929","since":"2006-01-01"} -->
+<!-- {"label":"§ 125","id":"NOR40078609","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 **Übergangsbestimmungen**
 §125. (1) Verfahren zur Erlassung eines Aufenthaltsverbotes oder einer Ausweisung, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach dessen Bestimmungen weiterzuführen.
@@ -1461,7 +1461,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (4) Aufenthaltsverbote, die beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof angefochten sind, treten mit In-Kraft-Treten dieses Bundesgesetzes außer Kraft, sofern der angefochtene Bescheid nicht auch in den Bestimmungen dieses Bundesgesetzes eine Grundlage fände. In diesen Fällen ist die Beschwerde als gegenstandslos zu erklären und das Verfahren ohne vorherige Anhörung des Beschwerdeführers einzustellen. Mit dem Beschluss über die Gegenstandslosigkeit der Beschwerde tritt in diesen Fällen auch der Bescheid erster Instanz außer Kraft. Solchen Aufenthaltsverboten darf für Entscheidungen, die nach In-Kraft-Treten dieses Bundesgesetzes getroffen werden sollen, keine nachteilige Wirkung zukommen.
 (5) Bescheide, mit denen nach dem Fremdengesetz1997 die Durchsetzung eines Aufenthaltsverbotes aufgeschoben wurde, behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 (6) Die vor In-Kraft-Treten dieses Bundesgesetzes erteilten Visa behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
-(7) Die vor In-Kraft-Treten dieses Bundesgesetzes ausgestellten Ausweise für Träger von Privilegien und Immunitäten, Lichtbildausweise für Fremde und Lichtbildausweise für EWR-Bürger behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
+(7) Die vor In-Kraft-Treten dieses Bundesgesetzes ausgestellten Fremdenpässe, Konventionsreisepässe, Ausweise für Träger von Privilegien und Immunitäten, Lichtbildausweise für Fremde und Lichtbildausweise für EWR-Bürger behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 (8) Am 1.Jänner 2006 bestehende Ermächtigungen gemäß §110 Abs.2 des Bundesgesetzes über die Einreise und den Aufenthalt und die Niederlassung von Fremden - FrG, BGBl.I Nr.75/1997 gelten als nach §4 Abs.1 erlassene Verordnungen und sind kundzumachen.
 (9) Für am 31.Dezember 2005 bei einer Sicherheitsdirektion anhängige Verfahren nach dem Fremdengesetz1997, für die mit 1.Jänner 2006 gemäß §9 die Zuständigkeit eines unabhängigen Verwaltungssenates begründet wird, beginnt die Frist gemäß §73 AVG am 1.Jänner 2006 neu zu laufen.
 
