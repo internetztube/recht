@@ -186,14 +186,15 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (3) Das Gericht hat auf Antrag der FMA Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten. Ist die FMA der Ansicht, dass die zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten, so hat sie bei dem für den Sitz der Pensionskasse zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof die Bestellung geeigneter Abwickler zu beantragen; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40020975","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40078750","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 § 11. (1) Die Konzession erlischt
 - 1. mit ihrer Zurücklegung;
 - 2. mit der Beendigung der Abwicklung der Pensionskasse;
 - 3. mit der Eröffnung des Konkursverfahrens über das Vermögen einer Pensionskasse;
 - 4. mit der Eintragung der Verschmelzung der Pensionskasse mit einer anderen Pensionskasse oder der Eintragung der Umwandlung einer Pensionskasse auf eine andere Pensionskasse in das Firmenbuch;
-- 5. bei Eintritt einer auflösenden Bedingung (§ 8 Abs. 1).
+- 5. bei Eintritt einer auflösenden Bedingung (§ 8 Abs. 1);
+- 6. mit der Eintragung der Europäischen Gesellschaft (SE) in das Register des neuen Sitzstaates.
 (2) Das Erlöschen der Konzession ist von der FMA durch Bescheid festzustellen. § 10 Abs. 2 und 3 gelten sinngemäß.
 (3) Die Zurücklegung der Konzession gemäß Abs. 1 Z 1 ist nur wirksam, wenn sie schriftlich erfolgt und zuvor sämtliche Pensionskassengeschäfte abgewickelt worden sind.
 
