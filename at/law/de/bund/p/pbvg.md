@@ -859,7 +859,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40053909","since":"2004-07-16","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 81","id":"NOR40078766","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 **Inkrafttreten**
 § 81. (1) Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft.
@@ -870,6 +870,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (6) § 29 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/1999 tritt am 1. September 1999 in Kraft.
 (7) § 80 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (8) § 76 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2004 tritt mit 8. Oktober 2004 in Kraft.
+(9) §§ 26 Abs. 1 und 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 treten mit 1. Juli 2006 in Kraft; § 76 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 tritt mit 18. August 2006 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12112270","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
