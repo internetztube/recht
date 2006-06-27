@@ -41,10 +41,10 @@ language_status: "official"
 - 14. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40061649","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40078454","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Allgemeine Eintragungen**
-§ 3. Bei allen Rechtsträgern sind einzutragen:
+§ 3. (1) Bei allen Rechtsträgern sind einzutragen:
 - 1. die Firmenbuchnummer;
 - 2. die Firma;
 - 3. die Rechtsform;
@@ -63,6 +63,7 @@ language_status: "official"
 - 14a. die Zurückweisung des Antrags auf Eröffnung des Konkurses gemäß § 63 KO;
 - 15. Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird sowie deren Rechtsgrund; die Eintragungen sind sowohl beim Erwerber als auch beim Veräußerer vorzunehmen;
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
+(2) Bei der Eintragung natürlicher Personen ist auch deren Anschrift ersichtlich zu machen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12038601","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -363,6 +364,15 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 
 **Löschung von Genossenschaften**
 § 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40078466","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
+
+**In-Kraft-Treten**
+§ 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
+(2) §§ 4, 12, 29, 33, 34, 35b in der Fassung des Bundesgesetzes BGBl. I. Nr. 103/2006 treten am 1. Jänner 2007, § 24 in der Fassung des Bundesgesetzes BGBl. I. Nr. 103/2006 tritt am 1. Juli 2006 in Kraft.
+(3) § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 ist auf Schriftstücke anzuwenden, die nach dem 31. Dezember 2006 eingereicht wurden. Urkunden, die bereits vor dem 31. Dezember 2006 eingereicht und noch nicht in die Datenbank des Firmenbuchs aufgenommen wurden, sind in diese aufzunehmen, sobald einem Verlangen auf Offenlegung in elektronischer Form stattgegeben wird. Im übrigen ist die Urkundensammlung nach Maßgabe der technischen Möglichkeiten als Teil der Datenbank des Firmenbuchs zu führen.
+(4) In die Teile der Urkundensammlung, die in Papierform geführt werden, ist in der Geschäftsstelle des Gerichts Einsicht zu gewähren. Auf Verlangen sind von nur in Papierform vorliegenden Schriftstücken Ablichtungen zu übermitteln. In diese Schriftstücke wird darüber hinaus auf Verlangen Einsicht in elektronischer Form gewährt, wenn sie Kapitalgesellschaften betreffen und nicht mehr als zehn Jahre vor dem Einlangen des Einsichtsverlangens eingereicht wurden. Die Einsicht in elektronischer Form ist dadurch zu gewähren, dass die gewünschte Urkunde in die Datenbank des Firmenbuchs aufgenommen und der Einsichtswerber hievon zum Zweck der Abfrage nach § 34 verständigt wird. Die Gebühren für die Aufnahme von Urkunden in die Datenbank des Firmenbuchs zum Zweck der Abfrage nach § 34 bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung ebenso wie die nähere Vorgehensweise bei der Aufnahme von Urkunden in die Datenbank durch Verordnung. Die Urkunden werden erst dann in die Datenbank des Firmenbuchs aufgenommen, wenn die Gebühr hiefür beigebracht wird. Die Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160382","since":"1999-07-01"} -->
