@@ -1051,7 +1051,7 @@ das Bezirksgericht, in dessen Sprengel die unbeweglichen Sachen ganz oder mit ih
 Die gerichtliche Aufkündigung einer Hypothekarforderung (§. 59 allgemeines Grundbuchsgesetz) hat stets bei dem Grundbuchsgerichte zu erfolgen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12038599","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 120","id":"NOR40078402","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 Führung des Firmenbuchs; gesellschaftsrechtliche
 Angelegenheiten
@@ -1060,8 +1060,9 @@ Angelegenheiten
 - 2. für die nach §§ 146 Abs. 2, 147, 157 Abs. 2, 166 Abs. 3, 270 Abs. 3 bis 5, 282, 283 und 338 Abs. 3 HGB vom Gericht zu erledigenden Angelegenheiten;
 - 3. für die gemäß §§ 225c bis 225l AktG vom Gericht zu erledigenden Angelegenheiten;
 - 4. für die nach dem SpaltG vom Gericht zu erledigenden Angelegenheiten;
-- 5. für die nach dem UmwG vom Gericht zu erledigenden Angelegenheiten.
-(2) Örtlich zuständig ist jenes Gericht (Abs. 1 Z 1 und 2), in dessen Sprengel das Unternehmen seine Hauptniederlassung oder seinen Sitz hat. Dieses Gericht hat auch zu prüfen, ob eine Zweigniederlassung errichtet und ob § 30 HGB beachtet ist; die gesetzlich vorgeschriebenen Unterschriften bezüglich einer Zweigniederlassung sind jedoch bei jenem Gericht zu zeichnen und aufzubewahren, in dessen Sprengel die Zweigniederlassung liegt.
+- 5. für die nach dem UmwG vom Gericht zu erledigenden Angelegenheiten;
+- 6. für die nach dem GesAusG vom Gericht zu erledigenden Angelegenheiten.
+(2) Örtlich zuständig ist jenes Gericht (Abs. 1 Z 1 und 2), in dessen Sprengel das Unternehmen seine Hauptniederlassung oder seinen Sitz hat. Dieses Gericht hat auch zu prüfen, ob eine Zweigniederlassung errichtet und ob § 29 UGB beachtet ist.
 (3) Liegt die Hauptniederlassung oder der Sitz eines Unternehmens im Ausland, so richtet sich die örtliche Zuständigkeit nach dem Ort der inländischen Zweigniederlassung, bei mehreren inländischen Zweigniederlassungen nach dem Ort der frühesten inländischen Zweigniederlassung.
 (4) Ist vor der Entscheidung ein anderes als das angerufene oder von Amts wegen eingeschrittene Gericht nach Abs. 2 oder 3 zuständig geworden, so ist die Sache an dieses zu überweisen.
 (5) Eine Delegation aus Gründen der Zweckmäßigkeit ist unzulässig.

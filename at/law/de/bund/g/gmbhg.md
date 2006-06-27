@@ -1090,7 +1090,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40070222","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 127","id":"NOR40078422","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 127.
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1098,6 +1098,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (3) § 122 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 30a, § 30b Abs. 1a, § 30e Abs. 1, § 30g Abs. 3, 4, 4a und 5, § 30h Abs. 1, § 30j Abs. 5 Z 10 und § 30k Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. § 30a ist nur auf nach diesem Zeitpunkt gewählte oder entsandte Aufsichtsräte anzuwenden. § 30k Abs. 1 gilt für den Konzernabschluss und den Konzernlagebericht von Geschäftsjahren, die nach dem 31. Dezember 2005 beginnen.
 (5) § 5, § 6a Abs. 4, § 16 Abs. 2, § 18 Abs. 3, § 23, § 30a Abs. 2 und 3, § 30e Abs. 1, § 30j Abs. 5 Z 1 und 10, § 90 Abs. 1, § 107 Abs. 4, 5 und 7, § 122 Abs. 1 Z 4 und § 125 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 61 Abs. 3 tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
+(6) §§ 9, 10, 30f, 53, 56, 89, 122 und 125 in der Fassung des Bundesgesetzes, BGBl. I Nr. 103/2006, treten mit 1. Juli 2006 in Kraft.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->
