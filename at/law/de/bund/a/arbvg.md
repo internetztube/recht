@@ -2687,12 +2687,12 @@ Rechte der Arbeitnehmervertreter im Aufsichts- oder Verwaltungsrat
 binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters bei der zuständigen Bezirksverwaltungsbehörde einen Strafantrag stellt (Privatankläger).
 (3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
 
-## § 254
-<!-- {"label":"§ 254","id":"NOR40062843","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+## § 259
+<!-- {"label":"§ 259","id":"NOR40078761","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
 
-VII. Teil
+VIII. Teil
 Wirksamkeitsbeginn und Vollziehung
-§ 254. (1) § 167 dieses Bundesgesetzes tritt mit Ablauf des Tages der Kundmachung, die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 1974 in Kraft. §§ 23, 50 Abs. 3, 55 Abs. 4a, 69 Abs. 2 und Abs. 3, 80 Abs. 2, 81 Abs. 3, 88a Abs. 2 letzter Satz, 97 Abs. 1 Z 25, 125 Abs. 4 und 131b Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
+§ 259. (1) § 167 dieses Bundesgesetzes tritt mit Ablauf des Tages der Kundmachung, die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 1974 in Kraft. §§ 23, 50 Abs. 3, 55 Abs. 4a, 69 Abs. 2 und Abs. 3, 80 Abs. 2, 81 Abs. 3, 88a Abs. 2 letzter Satz, 97 Abs. 1 Z 25, 125 Abs. 4 und 131b Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (1a) Die §§ 97 Abs. 1 Z 6a und 105 Abs. 3 Z 2, in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 treten mit 1. Jänner 1993 in Kraft.
 (1b) § 105 Abs. 3 Z 2 und § 109 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 treten mit 1. August 1993 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich
@@ -2722,6 +2722,7 @@ Wirksamkeitsbeginn und Vollziehung
 (15) § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 tritt mit 1. Jänner 2004 in Kraft.
 (16) § 40 Abs. 4c, § 110 Abs. 6, § 113 Abs. 2 Z 8 und 9, Abs. 4 Z 7 und 8, Abs. 5 Z 7 und 8 sowie die Bestimmungen des VI. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2004 treten mit 8. Oktober 2004 in Kraft.
 (17) Die §§ 31 Abs. 7 und 97 Abs. 1 Z 18b und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 treten mit 23. September 2005 in Kraft.
+(18) § 40 Abs. 4d, § 110 Abs. 6, § 113 Abs. 2 Z 10 und 11, Abs. 4 Z 9 und 10, Abs. 5 Z 9 und 10, § 134 Abs. 1 Z 2 und 4 und Abs. 2 und 3, § 248 Abs. 1 erster Satz, die Bestimmungen des VII. Teiles sowie § 258 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 treten mit 18. August 2006 in Kraft. § 134 Abs. 1 Z 3 tritt mit Ablauf des 17. August 2006 außer Kraft. § 108 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 tritt mit 1. Jänner 2007 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen
