@@ -160,7 +160,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur d
 (2) Die Befreiungen gemäß § 3 Z 3 sind nicht anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40043817","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40078588","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -169,6 +169,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur d
 (4) § 6 Abs. 1 zweiter Satz, § 6 Abs. 2, § 6 Abs. 3 zweiter Satz, § 6 Abs. 4 zweiter Satz und § 6 Abs. 5 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
 (5) § 1 Z 3 letzter Satz und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1998, ist auf Vorgänge nach dem 1. Dezember 1997 anzuwenden.
 (6) § 3 Z 4 lit. c und d sind auf Vorgänge nach dem 31. Dezember 2003 anzuwenden. In diesen Fällen ist § 3 Z 4 lit. a nicht mehr anzuwenden.
+(7) § 13 Abs. 1 und 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. Jänner 2007 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
