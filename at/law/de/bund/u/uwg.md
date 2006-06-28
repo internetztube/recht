@@ -153,11 +153,11 @@ kann auf Unterlassung in Anspruch genommen werden.
 § 13. Wer den §§ 10 bis 12 zuwiderhandelt, kann außerdem auf Unterlassung und Schadenersatz in Anspruch genommen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12041220","since":"2001-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40079933","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
 
 2. Allgemeine Bestimmungen
 Anspruch auf Unterlassung
-§ 14. (1) In den Fällen der §§ 1, 2, 3, 6a, 9a, 9c und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 2, 6a, 9a und 9c kann der Anspruch auf Unterlassung auch von der Bundeskammer für Arbeiter und Angestellte, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund geltend gemacht werden. In den Fällen irreführender Werbung nach den §§ 1 oder 2 Abs. 1 kann der Unterlassungsanspruch auch vom Verein für Konsumenteninformation geltend gemacht werden.
+§ 14. (1) In den Fällen der §§ 1, 2, 3, 6a, 9a, 9c und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 2, 6a, 9a und 9c kann der Anspruch auf Unterlassung auch von der Bundeskammer für Arbeiter und Angestellte, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, vom Österreichischen Gewerkschaftsbund oder von der Bundeswettbewerbsbehörde geltend gemacht werden. In den Fällen irreführender Werbung nach den §§ 1 oder 2 Abs. 1 kann der Unterlassungsanspruch auch vom Verein für Konsumenteninformation geltend gemacht werden.
 (2) Liegt der Ursprung des Verstoßes in den Fällen irreführender Werbung gegen die §§ 1 oder 2 Abs. 1 in Österreich, so kann der Anspruch auf Unterlassung auch von jeder der im Amtsblatt der Europäischen Gemeinschaften von der Kommission gemäß Art. 4 Abs. 3 der Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union geltend gemacht werden, sofern
 - 1. die von dieser Einrichtung geschützten Interessen in diesem Mitgliedstaat beeinträchtigt werden und
 - 2. der in der Veröffentlichung angegebene Zweck der Einrichtung diese Klagsführung rechtfertigt.
@@ -432,7 +432,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40023671","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 44","id":"NOR40079934","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -440,6 +440,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (3) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/1999 tritt rückwirkend mit 1. Jänner 1996 mit der Maßgabe in Kraft, dass diesbezüglich § 4 bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 55/2000 keine Anwendung findet.
 (4) § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 tritt mit 1. September 2000 in Kraft.
 (5) Die §§ 9a Abs. 2 Z 8, 29 Abs. 2, 30 Abs. 2, 31 Abs. 3, 33 Abs. 1 und 33f in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
+(6) § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161818","since":"1999-08-20"} -->
