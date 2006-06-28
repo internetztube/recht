@@ -23,7 +23,7 @@ language_status: "official"
 (3) (Verfassungsbestimmung) Der Generaldirektor für Wettbewerb und im Verhinderungsfall der Stellvertreter sind bei der Besorgung der in § 2 genannten Aufgaben weisungsfrei und unabhängig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40065982","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40079935","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
 
 **Aufgaben der Bundeswettbewerbsbehörde**
 § 2. (1) Zur Erreichung ihrer Ziele gemäß § 1 ist die Bundeswettbewerbsbehörde befugt zur Untersuchung und Bekämpfung vermuteter oder drohender Wettbewerbsverzerrungen oder -beschränkungen (§ 1), insbesondere durch Ausübung der in den folgenden Ziffern genannten Befugnisse:
@@ -31,8 +31,9 @@ language_status: "official"
 - 2. Durchführung der Europäischen Wettbewerbsregeln in Österreich (§ 3),
 - 3. allgemeine Untersuchung eines Wirtschaftszweigs, sofern die Umstände vermuten lassen, dass der Wettbewerb in dem betreffenden Wirtschaftszweig eingeschränkt oder verfälscht ist,
 - 4. Leistung von Amtshilfe in Wettbewerbsangelegenheiten gegenüber Kartellgericht, Kartellobergericht, Gerichten und Verwaltungsbehörden einschließlich der Regulatoren sowie des Bundeskartellanwaltes,
-- 5. Abgabe von Stellungnahmen zu allgemeinen Fragen der Wirtschaftspolitik sowie
-- 6. Antragstellung nach § 7 Abs. 2 Bundesgesetz zur Verbesserung der Nahversorgung und der Wettbewerbsbedingungen, BGBl. Nr. 392/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005.
+- 5. Abgabe von Stellungnahmen zu allgemeinen Fragen der Wirtschaftspolitik,
+- 6. Antragstellung nach § 7 Abs. 2 Bundesgesetz zur Verbesserung der Nahversorgung und der Wettbewerbsbedingungen, BGBl. Nr. 392/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005 sowie
+- 7. Geltendmachung von Unterlassungsansprüchen nach § 14 Abs. 1 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, BGBl. Nr. 448, in der jeweils geltenden Fassung, wobei die §§ 11 bis 14 WettbG keine Anwendung finden.
 (2) Der Bundeswettbewerbsbehörde obliegt die Geschäftsführung für die Wettbewerbskommission (§ 16).
 (3) Die Bundeswettbewerbsbehörde nimmt ihre Befugnisse von Amts wegen wahr.
 (4) Die Bundeswettbewerbsbehörde veröffentlicht in regelmäßigen Zeitabständen, zumindest aber jedes Jahr, einen Bericht über ihre Tätigkeit. Dieser Bericht ist nach Anhörung der Wettbewerbskommission vom Bundesminister für Wirtschaft und Arbeit unverzüglich dem Nationalrat vorzulegen.
@@ -164,13 +165,13 @@ War der Sachverhalt der Bundeswettbewerbsbehörde bereits bekannt, so kann sie b
 (3) Das Kartellgericht hat durch den Senatsvorsitzenden auf Antrag der Bundeswettbewerbsbehörde die Erteilung von Auskünften und die Vorlage von Unterlagen nach Abs. 1 binnen angemessener Frist mit Beschluss aufzutragen. Gegen den Beschluss steht ausschließlich das Rechtsmittel des Rekurses offen. Auf Antrag der Bundeswettbewerbsbehörde hat das Kartellgericht dem Rekurs die aufschiebende Wirkung zu versagen, soweit dies zur Sicherung des Erfolges der Ermittlungshandlung erforderlich ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40065997","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40079936","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
 
 **Hausdurchsuchung**
 § 12. (1) Das Kartellgericht hat, wenn dies zur Erlangung von Informationen aus geschäftlichen Unterlagen erforderlich ist, auf Antrag der Bundeswettbewerbsbehörde bei Vorliegen des begründeten Verdachts einer Zuwiderhandlung gegen §§ 1, 5 oder 17 KartG 2005, Art. 81 oder 82 EGV eine Hausdurchsuchung anzuordnen.
 (2) Das Kartellgericht hat weiters auf Antrag der Bundeswettbewerbsbehörde eine Hausdurchsuchung anzuordnen auf Grund einer Nachprüfungsentscheidung der Europäischen Kommission wegen des Verdachts eines Verstoßes gegen die Wettbewerbsregeln. Dem Antrag ist das Original oder eine beglaubigte Ausfertigung der Nachprüfungsentscheidung anzuschließen. Das Kartellgericht hat neben der Echtheit der Nachprüfungsentscheidung der Europäischen Kommission nur zu prüfen, ob die beabsichtigte Durchsuchung nicht willkürlich oder, gemessen am Gegenstand der Nachprüfung, unverhältnismäßig ist. Im Falle von Nachprüfungen nach Art. 21 Verordnung (EG) Nr. 1/2003 gilt der Hausdurchsuchungsbefehl nach dem ersten Satz auch als Genehmigung im Sinne des Art. 21 Abs. 3 erster Satz der zitierten Verordnung.
-(3) Die Hausdurchsuchung ist vom Senatsvorsitzenden im Verfahren außer Streitsachen mit Beschluss anzuordnen. Gegen den Beschluss steht ausschließlich das Rechtsmittel des Rekurses offen; dieses hat keine aufschiebende Wirkung. Mit der Durchführung der Hausdurchsuchung ist die Bundeswettbewerbsbehörde zu beauftragen, die den Hausdurchsuchungsbefehl der in § 11 Abs. 4 genannten Person sogleich oder doch innerhalb von 24 Stunden zuzustellen hat.
-(4) § 142 StPO, BGBl. Nr. 631/1975, ist mit der Maßgabe anzuwenden, dass an die Stelle der Gerichtszeugen eine Vertrauensperson tritt, die der Betroffene beiziehen kann und im Falle einer nach Abs. 2 angeordneten Hausdurchsuchung keine Bestätigung nach § 142 Abs. 4 zweiter Satz StPO erteilt wird. § 145 Abs. 1 gilt sinngemäß. Der Bundeswettbewerbsbehörde kommen bei Hausdurchsuchungen die im § 11 Abs. 3 Z 2 und 3 genannten Befugnisse zu.
+(3) Die Hausdurchsuchung ist vom Senatsvorsitzenden im Verfahren außer Streitsachen mit Beschluss anzuordnen. Gegen den Beschluss steht ausschließlich das Rechtsmittel des Rekurses offen; dieses hat keine aufschiebende Wirkung. Mit der Durchführung der Hausdurchsuchung ist die Bundeswettbewerbsbehörde zu beauftragen, die den Hausdurchsuchungsbefehl den in § 11a Abs. 2 genannten Personen sogleich oder doch innerhalb von 24 Stunden zuzustellen hat.
+(4) § 142 StPO, BGBl. Nr. 631/1975, ist mit der Maßgabe anzuwenden, dass an die Stelle der Gerichtszeugen eine Vertrauensperson tritt, die der Betroffene beiziehen kann und im Falle einer nach Abs. 2 angeordneten Hausdurchsuchung keine Bestätigung nach § 142 Abs. 4 zweiter Satz StPO erteilt wird. § 145 Abs. 1 gilt sinngemäß. Der Bundeswettbewerbsbehörde kommen bei Hausdurchsuchungen die im § 11a Abs. 1 Z 2 und 3 genannten Befugnisse zu.
 (5) Unmittelbar vor einer auf Grund von Abs. 1 angeordneten Hausdurchsuchung ist derjenige, bei dem die Hausdurchsuchung vorgenommen werden soll, zu den Voraussetzungen der Hausdurchsuchung zu befragen, es sei denn, dies würde den Ermittlungserfolg wegen Gefahr im Verzug gefährden. Will der Inhaber von geschäftlichen Unterlagen deren Durchsuchung oder Einsichtnahme bei den eben genannten Hausdurchsuchungen nicht gestatten, so sind diese Unterlagen auf geeignete Art und Weise gegen unbefugte Einsichtnahme oder Veränderung zu sichern und dem Kartellgericht vorzulegen; zuvor dürfen sie nicht durchsucht oder eingesehen werden. Das Kartellgericht hat die Unterlagen zu sichten und mit Beschluss des Senatsvorsitzenden zu entscheiden, ob und in welchem Umfang sie durchsucht, eingesehen und Abschriften und Auszüge daraus angefertigt werden dürfen oder sie dem Inhaber zurückzustellen sind. Gegen diesen Beschluss steht ausschließlich das Rechtsmittel des Rekurses offen. Dieses hat keine aufschiebende Wirkung.
 
 ## § 13
@@ -206,14 +207,14 @@ War der Sachverhalt der Bundeswettbewerbsbehörde bereits bekannt, so kann sie b
 (7) Die Mitglieder der Kommission erhalten eine pauschale Entschädigung, bei deren Bemessung Anzahl und Dauer der Sitzungen, Anreisekosten sowie Zeitaufwand angemessen zu berücksichtigen sind. Diese wird vom Bundesminister für Wirtschaft und Arbeit festgesetzt. Der Bundesminister für Wirtschaft und Arbeit stellt der Kommission die notwendigen Mittel zur Verfügung.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40029452","since":"2002-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40079937","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
 
 **Mitwirkung der Wettbewerbskommission in Angelegenheiten der Zusammenschlusskontrolle**
 § 17. (1) Die Wettbewerbskommission ist berechtigt, gegenüber der Bundeswettbewerbsbehörde zu beim Kartellgericht angemeldeten Zusammenschlüssen eine begründete schriftliche Empfehlung hinsichtlich der Stellung eines Antrages auf Prüfung eines angemeldeten Zusammenschlusses abzugeben. Diese muss bis spätestens eine Woche vor Ablauf der für die Stellung eines Prüfungsantrages vorgesehenen Frist bei der Bundeswettbewerbsbehörde einlangen.
 (2) Zur Erfüllung der Aufgaben im Rahmen der Zusammenschlusskontrolle ist jedem Mitglied der Wettbewerbskommission auf Verlangen Einsicht in die Anmeldeunterlagen zu gewähren und auf Verlangen Abschriften davon zur Verfügung zu stellen.
 (3) Die Bundeswettbewerbsbehörde ist berechtigt, der Wettbewerbskommission die Gelegenheit zur Abgabe einer Empfehlung nach Abs. 1 zu geben.
 (4) Stellt die Bundeswettbewerbsbehörde entgegen einer rechtzeitig eingebrachten Empfehlung der Kommission nach Abs. 1 keinen Prüfungsantrag, sind der Kommission die dafür maßgeblichen Gründe ehestmöglich mitzuteilen. Diese sowie die Empfehlung der Wettbewerbskommission sind unter Wahrung gesetzlicher Verschwiegenheitspflichten auf der Homepage der Bundeswettbewerbsbehörde umgehend nach Ablauf der Prüfungsfrist zu veröffentlichen.
-(5) Die Empfehlung der Kommission samt der Mitteilung der Gründe der Bundeswettbewerbsbehörde nach Abs. 4 sind im Bericht nach § 2 Abs. 3 unter Wahrung gesetzlicher Verschwiegenheitspflichten aufzunehmen.
+(5) Die Empfehlung der Kommission samt der Mitteilung der Gründe der Bundeswettbewerbsbehörde nach Abs. 4 sind im Bericht nach § 2 Abs. 4 unter Wahrung gesetzlicher Verschwiegenheitspflichten aufzunehmen.
 (6) Unbeschadet anderer gesetzlicher Verschwiegenheitspflichten dürfen in Anwendung des § 17 erlangte Kenntnisse ausschließlich zu dem Zweck der Abgabe einer Empfehlung im Sinne des Abs. 1 verwendet werden.
 
 ## § 18
@@ -238,10 +239,11 @@ War der Sachverhalt der Bundeswettbewerbsbehörde bereits bekannt, so kann sie b
 - 3. der übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit - und zwar hinsichtlich des § 3 Abs. 2 im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie - betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40066003","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2005"} -->
+<!-- {"label":"§ 21","id":"NOR40079938","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
 
 **In-Kraft-Treten**
-§ 21. Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005 tritt am 1. Jänner 2006 in Kraft.
+§ 21. (1) Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005 tritt am 1. Jänner 2006 in Kraft.
+(2) Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40029459","since":"2002-04-17"} -->
