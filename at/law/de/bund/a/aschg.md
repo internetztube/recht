@@ -630,15 +630,16 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (7) Steht ein gesundheitsgefährdender Arbeitsstoff in Verwendung, für den kein MAK-Wert oder TRK-Wert festgelegt ist, müssen Arbeitgeber dafür sorgen, daß die Konzentration dieses Arbeitsstoffes als Gas, Dampf oder Schwebstoff in der Luft am Arbeitsplatz stets so gering wie möglich ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12108943","since":"2004-08-01"} -->
+<!-- {"label":"§ 46","id":"NOR40170533","since":"2006-06-30"} -->
 
 **Messungen**
-§ 46. (1) (Anm.: Tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft, vgl. § 110 Abs. 6.)
+§ 46. (1) Steht ein Arbeitsstoff, für den ein MAK-Wert oder ein TRK-Wert festgelegt ist, in Verwendung oder ist das Auftreten eines solchen Arbeitsstoffes nicht sicher auszuschließen, müssen Arbeitgeber in regelmäßigen Zeitabständen Messungen durchführen oder durchführen lassen.
 (2) Steht ein explosionsgefährlicher oder brandgefährlicher Arbeitsstoff in Verwendung und kann auf Grund der Ermittlung und Beurteilung der Gefahren nicht ausgeschlossen werden, daß eine für die Sicherheit der Arbeitnehmer gefährliche Konzentration solcher Arbeitsstoffe vorliegt, sind Messungen durchzuführen oder durchführen zu lassen.
 (3) Messungen dürfen nur von Personen durchgeführt werden, die über die notwendige Fachkunde und die notwendigen Einrichtungen verfügen.
-(4) (Anm.: Tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft, vgl. § 110 Abs. 6.)
+(4) Bei Messungen gemäß Abs. 1 muß das Meßverfahren dem zu messenden Arbeitsstoff, dessen Grenzwert und der Atmosphäre am Arbeitsplatz angepaßt sein. Das Meßverfahren muß zu einem für die Exposition der Arbeitnehmer repräsentativen Meßergebnis führen, das die Konzentration des zu messenden Arbeitsstoffes eindeutig in der Einheit und der Größenordnung des Grenzwertes wiedergibt.
 (5) Bei Messungen gemäß Abs. 2 muß das Meßverfahren dem zu messenden Arbeitsstoff, der zu erwartenden für die Sicherheit der Arbeitnehmer gefährlichen Konzentration und der Atmosphäre im Gefahrenbereich angepaßt sein und zu einem für die Konzentration repräsentativen Meßergebnis führen.
-(6) und (7) (Anm.: Tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft, vgl. § 110 Abs. 6.)
+(6) Ergibt eine Messung gemäß Abs. 1, daß der Grenzwert eines Arbeitsstoffes nicht überschritten wird, so ist die Messung in angemessenen Zeitabständen zu wiederholen. Je näher die gemessene Konzentration am Grenzwert liegt, umso kürzer haben diese Zeitabstände zu sein. Ergeben wiederholte Messungen die langfristige Einhaltung des Grenzwertes, können die Messungen in längeren Zeitabständen vorgenommen werden, sofern keine Änderung der Arbeitsbedingungen eingetreten ist, die zu einer höheren Exposition der Arbeitnehmer führen könnte.
+(7) Ergibt eine Messung gemäß Abs. 1 die Überschreitung eines Grenzwertes, hat der Arbeitgeber unverzüglich die Ursachen festzustellen und Abhilfemaßnahmen zu treffen. Sodann ist eine neuerliche Messung vorzunehmen.
 (8) Ergibt eine Messung gemäß Abs. 2, daß eine für die Sicherheit der Arbeitnehmer gefährliche Konzentration eines explosionsgefährlichen oder brandgefährlichen Arbeitsstoffes vorliegt, hat der Arbeitgeber unverzüglich die Ursachen festzustellen und Abhilfemaßnahmen zu treffen.
 
 ## § 47
