@@ -159,7 +159,7 @@ Die §§ 45, 46, 48, 49, 66, 67, 72 und 73 LBDG 1997 sind sinngemäß anzuwenden
 (3) Die Gemeinde, in welcher regelmäßig Ordinationen gemäß Abs. 1 abgehalten werden, hat die hiezu erforderlichen Ordinationsräume beizustellen, diese in einem solchen Zustand zu halten, daß sie den hygienischen Anforderungen entsprechen, sowie den Aufwand für sämtliche damit verbundenen Kosten zu tragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40005218","since":"2005-01-01","amended_by":"LGBl. Nr. 36/2005"} -->
+<!-- {"label":"§ 14","id":"LBG40006730","since":"2006-07-01","amended_by":"LGBl. Nr. 28/2006"} -->
 
 **§ 14**
 **Bezüge**
@@ -169,6 +169,8 @@ Die §§ 45, 46, 48, 49, 66, 67, 72 und 73 LBDG 1997 sind sinngemäß anzuwenden
 (4) Außer dem monatlichen Entgelt gebührt dem Gemeindearzt für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 v.H. des monatlichen Entgeltes, das ihm für den Monat der Entrichtung zusteht. Steht ein Gemeindearzt während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen monatlichen Entgeltes, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Die Sonderzahlung ist für das erste Kalendervierteljahr am 1. März und für die folgenden Kalendervierteljahre am 1. Juni, 1. September und 1. Dezember zu entrichten.
 (5) Auszahlungsbeträge oder einzelne Bestandteile der Bezüge sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (6) Der Anspruch auf das monatliche Entgelt und auf die Sonderzahlung endet mit Ablauf des Monates, in dem der Gemeindearzt aus dem Dienststand ausscheidet.
+(7) Außer dem monatlichen Entgelt und der Sonderzahlung gebührt dem Gemeindearzt ein monatlicher Erhöhungsbetrag im Ausmaß der Differenz zwischen dem monatlichen Entgelt und jenem Betrag, der die jeweils geltende Geringfügigkeitsgrenze gemäß Abs. 8 um 1 Euro übersteigt. Abs. 1 zweiter und dritter Satz, Abs. 4, Abs. 5 und Abs. 6 sind anzuwenden.
+(8) Die Landesregierung hat jedes Jahr für das folgende Kalenderjahr, erstmals für das Kalenderjahr 2007, unter Bedachtnahme auf § 5 Abs. 2 ASVG in Verbindung mit §§ 108 Abs. 1, 2 und 9 und 108a Abs. 1 ASVG eine Geringfügigkeitsgrenze zu ermitteln und kundzumachen. Für das Kalenderjahr 2006 beträgt die Geringfügigkeitsgrenze 333,16 Euro.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40005219","since":"2005-06-01","amended_by":"LGBl. Nr. 36/2005"} -->
@@ -314,11 +316,12 @@ Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und 
 (3) Im übrigen gelten die Bestimmungen der des 8. Abschnittes des 2. Hauptstückes des LBPG 2002.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12001677","since":"1972-01-01"} -->
+<!-- {"label":"§ 28","id":"LBG40006731","since":"2006-07-01","amended_by":"LGBl. Nr. 28/2006"} -->
 
 **§ 28**
 **Pensionsbeitrag**
 (1) Der Gemeindearzt hat einen Pensionsbeitrag in der Höhe von 50 v.H. seines monatlichen Entgeltes und der Sonderzahlungen zu entrichten.
+(1a) Der Gemeindearzt hat einen weiteren Pensionsbeitrag in der Höhe von 100 % des monatlichen Erhöhungsbetrages (§ 14 Abs. 7) und der darauf entfallenden Sonderzahlung (§ 14 Abs. 4) zu entrichten.
 (2) Rechtmäßig entrichtete Pensionsbeiträge sind nicht zurückzuzahlen.
 (3) Die Gemeinde (der Sanitätskreis) hat 50 v.H. der ihr (ihm) gemäß Abs. 1 zufließenden Pensionsbeiträge an das Land abzuführen.
 
