@@ -141,11 +141,11 @@ Normalarbeitszeit bei besonderen Erholungsmöglichkeiten
 - 2. für die betroffenen Arbeitnehmer mangels Bestehen einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann und die Betriebsvereinbarung der zuständigen kollektivvertragsfähigen Körperschaft auf Arbeitnehmerseite (§ 6 ArbVG) übermittelt wurde.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12113694","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40080986","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Überstundenarbeit
 § 6. (1) Überstundenarbeit liegt vor, wenn entweder
-- 1. die Grenzen der nach den §§ 3 bis 5, 5a oder § 14 Abs. 2 zulässigen wöchentlichen Normalarbeitszeit überschritten werden oder
+- 1. die Grenzen der nach den §§ 3 bis 5a zulässigen wöchentlichen Normalarbeitszeit überschritten werden oder
 - 2. die tägliche Normalarbeitszeit überschritten wird, die sich auf Grund der Verteilung dieser wöchentlichen Normalarbeitszeit gemäß den §§ 3 bis 5a und 18 Abs. 2 ergibt.
 (1a) Am Ende einer Gleitzeitperiode bestehende Zeitguthaben, die nach der Gleitzeitvereinbarung in die nächste Gleitzeitperiode übertragen werden können, sowie am Ende eines Durchrechnungszeitraumes bestehende Zeitguthaben, die gemäß § 4 Abs. 8 in den nächsten Durchrechnungszeitraum übertragen werden können, gelten nicht als Überstunden.
 (2) Arbeitnehmer dürfen zur Überstundenarbeit nur dann herangezogen werden, wenn diese nach den Bestimmungen dieses Bundesgesetzes zugelassen ist und berücksichtigungswürdige Interessen des Arbeitnehmers der Überstundenarbeit nicht entgegenstehen.
@@ -177,17 +177,17 @@ Arbeitsbedarfes
 (4) Die Arbeitszeit gemäß § 5a Abs. 1 kann um eine halbe Stunde ausgedehnt werden, wenn dies zur Arbeitsübergabe unbedingt erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12117221","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 9","id":"NOR40080987","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Höchstgrenzen der Arbeitszeit
 § 9. (1) Die Tagesarbeitszeit darf zehn Stunden und die Wochenarbeitszeit 50 Stunden nicht überschreiten, sofern die Abs. 2 bis 4 nicht anderes bestimmen. Diese Höchstgrenzen der Arbeitszeit dürfen auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Normalarbeitszeit mit Arbeitszeitverlängerungen nicht überschritten werden.
-(2) Die Tagesarbeitszeit darf im Falle des § 14 Abs. 2 (Verlängerung der Arbeitszeit für Lenker) zehn Stunden überschreiten und in den Fällen der §§ 4a Abs. 3 (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 6 (erhöhter Arbeitsbedarf), 8 Abs. 2 und 4 (Vor- und Abschlußarbeiten), 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) und 19a Abs. 2 (Apotheken) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
-(3) Die Wochenarbeitszeit darf in den Fällen der §§ 4c (Dekadenarbeit) und 14 Abs. 2 (Verlängerung der Arbeitszeit für Lenker) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf), 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) und 19a Abs. 2 und 6 (Apotheken) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(2) Die Tagesarbeitszeit darf im Falle des § 13b Abs. 2 und 3 (Verlängerung der Arbeitszeit für Lenker) zehn Stunden überschreiten und in den Fällen der §§ 4a Abs. 3 (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 6 (erhöhter Arbeitsbedarf),8 Abs. 2 und 4 (Vor- und Abschlussarbeiten), 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) und 19a Abs. 2 (Apotheken) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(3) Die Wochenarbeitszeit darf im Fall des § 4c (Dekadenarbeit) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf), 13b Abs. 2 und 3 (Verlängerung der Arbeitszeit für Lenker), 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) und 19a Abs. 2 und 6 (Apotheken) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
 (4) Ist nach den Bestimmungen dieses Bundesgesetzes eine Wochenarbeitszeit von mehr als 48 Stunden zulässig, darf die durchschnittliche Wochenarbeitszeit innerhalb eines Durchrechnungszeitraumes von 17 Wochen 48 Stunden nicht überschreiten. Der Kollektivvertrag kann eine Verlängerung des Durchrechnungszeitraumes bis auf 26 Wochen zulassen. Der Kollektivvertrag kann eine Verlängerung des Durchrechnungszeitraumes bis auf 52 Wochen bei Vorliegen von technischen oder arbeitsorganisatorischen Gründen zulassen.
 (5) Abs. 4 ist nicht anzuwenden bei
 - 1. Verlängerung der Arbeitszeit bei Arbeitsbereitschaft (§§ 5 und 7 Abs. 3),
 - 2. Verlängerung der Arbeitszeit bei besonderen Erholungsmöglichkeiten (§§ 5a und 8 Abs. 4),
-- 3. Verlängerung der Arbeitszeit gemäß § 14 Abs. 2 und
+- 3. Verlängerung der Arbeitszeit gemäß § 13b Abs. 3 und
 - 4. Verlängerung der Arbeitszeit gemäß § 19a Abs. 2.
 
 ## § 10
@@ -269,24 +269,69 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40060413","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40080988","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 **ABSCHNITT 4**
 **Sonderbestimmungen für Lenker von Kraftfahrzeugen**
-**Allgemeine Regelungen**
-§ 13. (1) Für die Beschäftigung von Lenkern von Kraftfahrzeugen gelten die Bestimmungen der Abschnitte 2 bis 3a mit den in den §§ 14 bis 17b genannten Abweichungen.
-(2) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3820/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3820/85 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 1.
-(3) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3821/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der Fassung der Verordnung (EG) Nr. 432/2004, ABl. Nr. L 71 vom 10.03.2004 S. 3.
-(4) Ein analoges Kontrollgerät im Sinne dieses Bundesgesetzes ist ein Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85, ein digitales Kontrollgerät im Sinne dieses Bundesgesetzes ist ein Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85.
-(5) Wiederholt eine Bestimmung dieses Abschnittes Bestimmungen der Verordnung (EWG) Nr. 3820/85 oder ist eine Angleichung durch Kollektivvertrag erfolgt, ist die jeweilige Bestimmung dieses Abschnittes im Geltungsbereich dieser Verordnung nicht anzuwenden.
+**Unterabschnitt 4a**
+**Allgemeines**
+**Definitionen**
+§ 13. (1) Im Sinne dieses Bundesgesetzes ist
+- 1. eine öffentliche Straße eine Straße mit öffentlichem Verkehr im Sinne des § 1 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159;
+- 2. ein VO-Fahrzeug ein Kraftfahrzeug das entweder
+  - a) zur Güterbeförderung dient und dessen zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
+  - b) zur Personenbeförderung dient und nach seiner Bauart und Ausstattung geeignet und dazu bestimmt ist, mehr als neun Personen einschließlich des Fahrers zu befördern,
+und das nicht unter eine Ausnahme gemäß Art. 3 der Verordnung (EG) Nr. 561/2006 fällt;
+- 3. ein sonstiges Fahrzeug jedes Kraftfahrzeug, das nicht unter die Z 2 fällt;
+- 4. ein analoges Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85;
+- 5. ein digitales Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85.
+(Anm.: Abs. 2 und 3 treten mit 11.4.2007 in Kraft.)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 138/2006)
+(Anm.: Abs. 5 tritt mit 10.4.2007 außer Kraft.)
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40080990","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+
+Geltungsbereich
+§ 13a. (1) Für die Beschäftigung von Lenkern von Kraftfahrzeugen auf öffentlichen Straßen gelten die Bestimmungen der Abschnitte 2 bis 3a mit den in den §§ 13b bis 17c genannten Abweichungen.
+(2) (Anm.: Tritt mit 11.4.2007 in Kraft.)
+(3) (Anm.: Tritt mit 11.4.2007 in Kraft.)
+
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR40080992","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+
+**Unterabschnitt 4b**
+**Bestimmungen zur Lenker-Richtlinie**
+**Arbeitszeit**
+§ 13b. (1) Die Arbeitszeit für Lenker umfasst die Lenkzeiten, die Zeiten für sonstige Arbeitsleistungen und die Zeiten der Arbeitsbereitschaft ohne die Ruhepausen. Bei Teilung der täglichen Ruhezeit oder bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung beginnt eine neue Tagesarbeitszeit nach Ablauf der gesamten Ruhezeit.
+(2) Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann zusätzlich zu den nach § 7 Abs. 1 zulässigen Überstunden weitere Überstunden zulassen. Die wöchentliche Höchstarbeitszeit darf in einzelnen Wochen 60 Stunden und innerhalb eines Durchrechnungszeitraumes von bis zu 17 Wochen im Durchschnitt 48 Stunden nicht überschreiten. Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann den Durchrechnungszeitraum aus objektiven, technischen oder arbeitsorganisatorischen Gründen auf bis zu 26 Wochen verlängern.
+(3) Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann abweichend von Abs. 2 eine durchschnittliche wöchentliche Höchstarbeitszeit von bis zu 55 Stunden zulassen, wenn zumindest die über 48 Stunden hinausgehende Arbeitszeit in Form von Arbeitsbereitschaft geleistet wird.
+(4) Der Arbeitgeber hat den Lenker bei Begründung des Arbeitsverhältnisses bzw. vor dem erstmaligen Einsatz als Lenker schriftlich aufzufordern, ihm schriftliche Aufzeichnungen über all jene bei einem anderen Arbeitgeber geleisteten Arbeitszeiten vorzulegen, die ihm nicht ohnehin aufgrund des Herunterladens von der Fahrerkarte gemäß § 17a Abs. 2 bekannt sind.
+
+## § 13c
+<!-- {"label":"§ 13c","id":"NOR40080993","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+
+**Ruhepausen**
+§13c. (1) Abweichend von §11 Abs.1 ist die Tagesarbeitszeit
+- 1. bei einer Gesamtdauer zwischen sechs und neun Stunden durch eine Ruhepause von mindestens 30 Minuten,
+- 2. bei einer Gesamtdauer von mehr als neun Stunden durch eine Ruhepause von mindestens 45 Minuten,
+zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
+(2) Die Ruhepause kann in mehrere Teile von mindestens 15 Minuten aufgeteilt werden.
+(3) Für den Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km kann durch Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, durch Betriebsvereinbarung, auch zugelassen werden, dass die Ruhepause in einen Teil von mindestens 20 Minuten und einen bzw. mehrere Teile von mindestens zehn Minuten geteilt wird.
+(4) Bei Teilung der Ruhepause nach Abs.2 oder 3 ist der erste Teil nach spätestens sechs Stunden einzuhalten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40034223","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40080994","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Arbeitszeit
-§ 14. (1) Die Arbeitszeit für Lenker umfaßt die Lenkzeiten, die Zeiten für sonstige Arbeitsleistungen und die Zeiten der Arbeitsbereitschaft ohne die Ruhepausen. Bei Teilung der täglichen Ruhezeit beginnt eine neue Tagesarbeitszeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit, bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung nach Ablauf der gesamten Ruhezeit.
-(2) Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann zusätzlich zu den nach § 7 Abs. 1 zulässigen Überstunden weitere Überstunden zulassen, wenn die wöchentliche Arbeitszeit innerhalb eines Durchrechnungszeitraumes von bis zu 52 Wochen 55 Stunden nicht überschreitet und in den einzelnen Wochen des Durchrechnungszeitraumes 56 Stunden nur insoweit überschreitet, als in die Arbeitszeit Arbeitsbereitschaft zumindest in dem Ausmaß der Überschreitung fällt. Diese Arbeitszeitverlängerung ist für Lenker unzulässig, bei denen auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
-(3) § 12a Abs. 4 bis 6 ist nicht anzuwenden.
+**Nachtarbeit**
+§ 14. (1) Im Sinne dieser Bestimmung gilt
+- 1. als Nacht die Zeit zwischen 0.00 Uhr und 04.00 Uhr,
+- 2. als Nachtarbeit jede Tätigkeit, die in diesem Zeitraum ausgeübt wird.
+(2) Die Tagesarbeitszeit eines Lenkers darf an Tagen, an denen er Nachtarbeit leistet, zehn Stunden nicht überschreiten.
+(3) Dem Lenker gebührt für Nachtarbeit binnen 14 Tagen ein Ausgleich durch eine Verlängerung einer täglichen oder wöchentlichen Ruhezeit im Ausmaß der geleisteten Nachtarbeit.
+(4) Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann aus objektiven, technischen oder arbeitsorganisatorischen Gründen Abweichungen von Abs. 1 bis 3 zulassen.
+(5) § 12a Abs. 4 bis 6 ist nicht anzuwenden.
+(6) Die Definition der Nacht gemäß § 12a Abs. 1 bleibt hinsichtlich des Versetzungsanspruches (§ 12c) und des Rechts auf Information (§ 12d), die Definition der Nacht gemäß § 12b Abs. 2 Z 1 hinsichtlich der Untersuchungen (§ 12b) unberührt.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR12113703","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -386,11 +431,11 @@ Fahrtenbuch und Kontrollgerät
 (6) Ist ein Kraftfahrzeug, das von der Verordnung (EWG) Nr. 3821/85 ausgenommen ist, mit einem analogen oder digitalen Kontrollgerät ausgerüstet, gelten für die Verwendung des Kontrollgerätes, der Schaublätter oder der Fahrerkarte Vorschriften nach Maßgabe der Art. 13 bis 16 der Verordnung (EWG) Nr. 3821/85 sowie § 17a.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40060418","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 17a","id":"NOR40081005","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Digitales Kontrollgerät
+**Digitales Kontrollgerät**
 § 17a. (1) Zur Gewährleistung der ordnungsgemäßen Verwendung des digitalen Kontrollgerätes und der Fahrerkarte hat der Arbeitgeber in der Arbeitszeit den Lenker ausreichend und nachweislich in der Handhabung zu unterweisen oder die ausreichende Unterweisung nachweislich sicher zu stellen sowie alle sonst dafür notwendigen Maßnahmen zu treffen, insbesondere eine Bedienungsanleitung sowie genügend geeignetes Papier für den Drucker zur Verfügung zu stellen. Der Arbeitgeber hat weiters dafür Sorge zu tragen, dass der Lenker all seinen Verpflichtungen bezüglich des digitalen Kontrollgerätes nach
-- 1. dem Kraftfahrgesetz 1967, BGBl. Nr. 267, insbesondere hinsichtlich der manuellen Eingabe gemäß § 102a KFG,
+- 1. dem Kraftfahrgesetz 1967 (KFG), BGBl. Nr. 267, insbesondere hinsichtlich der manuellen Eingabe gemäß § 102a KFG,
 - 2. der Verordnung (EWG) Nr. 3821/85, insbesondere hinsichtlich der Mitführverpflichtungen gemäß Art. 15 Abs. 7,
 nachkommt.
 (2) Ist ein Fahrzeug mit einem digitalen Kontrollgerät ausgerüstet, so hat der Arbeitgeber dafür Sorge zu tragen, dass alle relevanten Daten aus dem digitalen Kontrollgerät und von der Fahrerkarte eines Lenkers lückenlos elektronisch herunter geladen und auf einen externen Datenträger übertragen werden und von allen übertragenen Daten unverzüglich Sicherungskopien erstellt werden, die auf einem gesonderten Datenträger aufzubewahren sind. Die herunter geladenen Daten müssen mit einer elektronischen Signatur gemäß Anhang I B der Verordnung (EG) Nr. 3821/85 versehen sein. Sind die Fahrerkarte oder das digitale Kontrollgerät beschädigt oder weisen sie Fehlfunktionen auf, hat der Arbeitgeber alle zumutbaren Maßnahmen zu treffen, um die Daten in elektronischer Form zu erhalten. Ist dies nicht möglich, hat er zumindest einen Ausdruck vom Kontrollgerät vorzunehmen.
@@ -399,7 +444,7 @@ nachkommt.
   - a) spätestens drei Monate nach dem letzten Herunterladen,
   - b) im Falle eines Wechsels des Zulassungsbesitzers unmittelbar vor der Abmeldung des Fahrzeuges gemäß § 43 KFG,
   - c) im Falle einer Aufhebung der Zulassung des Fahrzeugs gemäß § 44 KFG unmittelbar nachdem davon Kenntnis erlangt wird,
-  - d) unmittelbar vor einer Überlassung des Fahrzeuges,
+  - d) unmittelbar vor oder nach einer Überlassung des Fahrzeugs, wenn diese aufgrund der Vermietung des Fahrzeugs oder einem vergleichbaren Rechtsgeschäft erfolgt,
   - e) unmittelbar vor einem Austausch des Kontrollgeräts,
   - f) im Falle eines Defekts einer Fahrerkarte, sobald davon Kenntnis erlangt wird;
 - 2. bei den Daten von der Fahrerkarte eines Lenkers:
@@ -414,8 +459,15 @@ nachkommt.
 **Aufzeichnungs- und Aufbewahrungspflicht**
 § 17b. Der Arbeitgeber hat Aufzeichnungen über sämtliche geleisteten Arbeitsstunden von Lenkern zu führen und alle Lenkeraufzeichnungen mindestens 24 Monate lang aufzubewahren, wobei diese Frist bei einer Durchrechnung der Arbeitszeit mit dem Ende des Durchrechnungszeitraumes beginnt. Diese Aufzeichnungen sind dem Arbeitsinspektorat lückenlos und geordnet nach Lenker und Datum zur Verfügung zu stellen. Als Lenkeraufzeichnungen gelten neben sämtlichen herunter geladenen, übertragenen und gesicherten Daten im Sinne des § 17a Abs. 2 auch die Ausdrucke vom Kontrollgerät, Schaublätter, Arbeitszeitpläne, Fahrtenbücher sowie alle sonstigen Arbeitszeitaufzeichnungen.
 
+## § 17c
+<!-- {"label":"§ 17c","id":"NOR40081006","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+
+**Informationspflichten**
+§ 17c. (1) Der Dienstzettel gemäß § 2 Abs. 2 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, hat neben allen dort genannten Angaben auch einen Hinweis auf die im § 24 genannten Rechtsvorschriften sowie auf die Möglichkeiten zur Einsichtnahme zu enthalten.
+(2) Der Arbeitgeber hat dem Arbeitnehmer auf Verlangen eine Kopie der Arbeitszeitaufzeichnungen auszuhändigen.
+
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40051215","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 18","id":"NOR40081007","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Arbeitnehmer in Betrieben des öffentlichen Verkehrs**
@@ -435,7 +487,7 @@ nachkommt.
 - 6. Arbeitnehmer, die in Unternehmen nach dem
   - a) Luftfahrtgesetz 1957, BGBl. Nr. 253,
   - b) Flughafen-Bodenabfertigungsgesetz, BGBl. I Nr. 97/1998,
-  - c) Bundesgesetz über den Schutz vor Straftaten gegen die Sicherheit von Zivilluftfahrzeugen, BGBl. Nr. 824/1992,
+  - c) Luftfahrtsicherheitsgesetz – LSG, BGBl. Nr. 824/1992,
 als Flughafenpersonal oder als Flugsicherungspersonal Tätigkeiten ausüben, die zur Aufrechterhaltung des Luftverkehrs ständig erforderlich sind;
 auch wenn sie kurzfristig andere Tätigkeiten ausüben.
 (2) Durch Kollektivvertrag kann zugelassen werden, daß die nach den §§ 3 oder 5 zulässige wöchentliche Normalarbeitszeit abweichend von § 4 und abweichend von der nach § 3 Abs. 1 zulässigen tägliche Normalarbeitszeit innerhalb eines mehrwöchigen Durchrechnungszeitraumes so verteilt wird, daß im wöchentlichen Durchschnitt die nach den §§ 3 oder 5 zulässige Wochenarbeitszeit nicht überschritten wird. Dabei, sowie in den Fällen der Überstundenarbeit abweichend von § 7 Abs. 1 und 2, darf die Tagesarbeitszeit zehn Stunden, in den Fällen des § 5 jedoch zwölf Stunden, insoweit überschreiten, als dies die Aufrechterhaltung des Verkehrs erfordert.
@@ -474,10 +526,10 @@ Arbeitnehmer in Eisenbahn-, Straßenbahn- und Seilbahnunternehmen
 § 18d. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 6 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 zustehende tägliche Ruhezeit auf mindestens zehn Stunden verkürzt wird, wenn in der unmittelbar auf diese verkürzte Ruhezeit folgenden Arbeitszeit spätestens nach sechs Stunden neben der Ruhepause gemäß § 11 zusätzlich eine Ruhepause von 30 Minuten gewährt wird. § 12 Abs. 2 bleibt unberührt.
 
 ## § 18e
-<!-- {"label":"§ 18e","id":"NOR40060422","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
+<!-- {"label":"§ 18e","id":"NOR40081009","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Fliegendes Personal
-§ 18e. Für das fliegende Personal von Luftfahrtunternehmen sind die Abschnitte 2 und 3 sowie die §§ 12a Abs. 4 bis 6, 20a und 20b nicht anzuwenden. Für diese Arbeitnehmer richten sich die höchstzulässigen Arbeitszeiten und die täglichen Mindestruhezeiten nach den auf Grund der Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend die Voraussetzungen für die Erteilung des Luftverkehrsbetreiberzeugnisses (AOC) – AOCV 2004, BGBl. II Nr. 425/2004, in der jeweils geltenden Fassung, durch Bescheid genehmigten Flugbetriebsvorschriften.
+§ 18e. Für das fliegende Personal von Luftfahrtunternehmen sind die Abschnitte 2 und 3 sowie die §§ 12a Abs. 4 bis 6, 20a und 20b nicht anzuwenden. Für diese Arbeitnehmer richten sich die höchstzulässigen Arbeitszeiten und die täglichen Mindestruhezeiten nach den auf Grund der Luftverkehrsbetreiberzeugnis-Verordnung 2004 – AOCV 2004, BGBl. II Nr. 425/2004, in der jeweils geltenden Fassung, durch Bescheid genehmigten Flugbetriebsvorschriften.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40008474","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
@@ -582,12 +634,12 @@ Abbau von Zeitguthaben
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40051220","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40081010","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Abschnitt 7
 Ausnahmen
 Außergewöhnliche Fälle
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 14 bis 15b, 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -628,10 +680,10 @@ Außergewöhnliche Fälle
 (5) Bei Einführung einer Wochenarbeitszeit von zweiundvierzig Stunden tritt an Stelle des im Abs. 2 genannten Zuschlages von 7,5 vH ein solcher von 5 vH. Eine Arbeitsstunde ist daher dann mit 63 Minuten in Anschlag zu bringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40051221","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40081011","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Ausnahmen im öffentlichen Interesse
-§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 14 bis 16, 18, 18a, 18b Abs. 1, 18c Abs. 1 und 18d zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
+§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1 und 18d zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40034230","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
@@ -683,7 +735,7 @@ Aufzeichnungs- und Auskunftspflicht
 (4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40060426","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40081014","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
 - 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
@@ -723,6 +775,7 @@ sind, sofern die Tat nicht bereits gemäß § 169 des Luftfahrtgesetzes 1957 gea
 (2) Abs. 1 bis 1c ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im Straßenverkehr als verletzte Verwaltungsvorschrift entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
 (4) Für Verstöße gegen die im Abs. 1a und 1b angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
+(5) Wurden Verwaltungsübertretungen nach den Abs. 1 bis 1d nicht im Inland begangen, gelten sie an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12113176","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
@@ -775,15 +828,16 @@ S. 415/1944.
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40060428","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40081015","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Bezugnahme auf Richtlinien
 § 32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
-- 1. Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung vom 23. November 1993 (ABl. Nr. L 307 vom 13.12.1993 S. 18), geändert durch die Richtlinie 2000/34/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung hinsichtlich der Sektoren und Tätigkeitsbereiche, die von jener Richtlinie ausgeschlossen sind, vom 22. Juni 2000 (ABl. Nr. L 195 vom 01.08.2000 S. 41);
+- 1. Richtlinie 2003/88/EG des Rates vom 4. November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. Nr. L 299 vom 18.11.2003 S. 9);
 - 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
 - 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
 - 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29);
-- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57).
+- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
+- 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35).
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12113720","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -792,12 +846,12 @@ Bezugnahme auf Richtlinien
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR12113721","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 32b","id":"NOR40081016","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-§ 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 14 Abs. 2, § 14a Abs. 1 und 2, § 15 Abs. 4 sowie § 16 Abs. 3 und 4.
+§ 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 5 Abs. 2 und 3, § 13b Abs. 2 und 3, § 13c Abs. 3, § 14 Abs. 4, § 14a Abs. 1 und 2, § 15a Abs. 5, § 16 Abs. 3 und 4 sowie § 18 Abs. 5.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40034238","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 32c","id":"NOR40081017","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Übergangsbestimmungen
 § 32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
@@ -806,6 +860,10 @@ Bezugnahme auf Richtlinien
 - 2. Anhängige Verwaltungsverfahren gemäß § 7 Abs. 5 sind nach der neuen Rechtslage weiterzuführen. Anhängige Verwaltungsverfahren gemäß §§ 5 Abs. 2, 8 Abs. 4, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 sind einzustellen.
 - 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
 (3) Die Normen der kollektiven Rechtsgestaltung im Sinne des § 12a Abs. 5 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
+(4) Sieht ein Kollektivvertrag oder eine Betriebsvereinbarung im Rahmen der Zulassung einer Arbeitszeitverlängerung nach § 14 in der Fassung vor In-Kraft-Treten der Änderungen durch das Bundesgesetz BGBl. I Nr. 138/2006 eine Regelung vor, die nach In-Kraft-Treten dieser Änderungen nicht mehr zulässig ist, gilt diese Regelung ab diesem Zeitpunkt auf das nach § 13b Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 höchstzulässige Ausmaß eingeschränkt.
+(5) Bis zum In-Kraft-Treten der Änderungen des § 28 Abs. 1a durch das Bundesgesetz BGBl. I Nr. 138/2006 sind Arbeitgeber und deren Bevollmächtigte nach § 28 Abs. 1a zu bestrafen, die
+- 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß § 2 Abs. 2, § 13b Abs. 2 und 3 oder § 14 Abs. 2 hinaus einsetzen oder die Aufforderung nach § 13b Abs. 4 unterlassen;
+- 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40060433","since":"2004-12-31","amended_by":"BGBl. I Nr. 175/2004"} -->
