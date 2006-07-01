@@ -48,15 +48,15 @@ Unberührt bleiben:
 3. Die Vorschriften, nach welchen das Obersthofmarschallamt, die dem Beklagten vorgesetzten Militärbehörden oder die geklagten Bezirken und Gemeinden übergeordneten autonomen Organe von der Anbringung von Klagen gegen Hofdiener, Militär- und Landwehrpersonen oder von Klagen gegen Bezirke und Gemeinden zu verständigen sind.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12038556","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"Art. 7","id":"NOR40073571","since":"2006-07-01"} -->
 
-**Artikel VII.**
-Unberührt bleiben die Vorschriften des bürgerlichen Rechtes:
-1. durch welche bestimmte Urkunden als öffentlich erklärt oder den inländischen öffentlichen Urkunden gleichgestellt werden;
-2. durch welche die Beweiskraft einer Privaturkunde von bestimmten Erfordernissen abhängig gemacht ist;
-3. durch welche für das Datum einer Urkunde ein von der Erklärung des Ausstellers verschiedener Beweis verlangt wird;
-4. durch welche die Art der Vorlegung der Handelsbücher und die Rechtsfolgen ihrer Nichtvorlegung bestimmt werden;
-5. die Vorschriften über die Vorlegung der Tagebücher der Handelsmakler und der Urschrift von Notariatsurkunden.
+**Artikel VII**
+**In-Kraft-Treten, Übergangsbestimmungen und Vollziehung**
+**(Anm.: Zu den Art. 14 und 17, RGBl. Nr. 112/1895)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 2006 in Kraft.
+(2) Auf Schiedsverfahren, die noch vor dem 1. Juli 2006 eingeleitet wurden, sind die bisher geltenden Bestimmungen anzuwenden.
+(3) Die Wirksamkeit von Schiedsvereinbarungen, die vor dem 1. Juli 2006 geschlossen worden sind, richtet sich nach den bisher geltenden Bestimmungen.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12020080","since":"1895-09-23"} -->
@@ -114,13 +114,13 @@ Die Wirksamkeit der Börsenschiedsgerichte kann in dem Börsenstatut in der Rich
 Die Zuständigkeit des Schiedsgerichtes erstreckt sich auch auf die Streitigkeiten zwischen den Parteien und dem Handelsmakler.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR12020087","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"Art. 14","id":"NOR40073568","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
 **Artikel XIV.**
 Die Wirksamkeit der Börsenschiedsgerichte kann in dem Börsenstatut ferner in der Richtung erweitert werden, daß dem Börsenschiedsgericht nach Streitigkeiten aus Warengeschäften, die außerhalb der Börse geschlossen wurden, unterworfen werden, jedoch lediglich unter den nachstehenden Voraussetzungen:
 - 1. Jeder der Streitteile muß entweder ein Organ der öffentlichen Verwaltung, eine Handelsgesellschaft, eine Erwerbs- oder Wirtschaftsgenossenschaft, ein Mitglied oder Besucher einer Börse oder eine Person sein, die sich berufsmäßig mit der Erzeugung, dem Umsatz oder der Verarbeitung derjenigen beweglichen Sachen beschäftigt, die den Gegenstand des Geschäftes bilden oder die solche beweglichen Sachen in ihrem industriellen, gewerblichen oder Handelsbetrieb verwendet;
 - 2. der Börsenverkehr der Börse, deren Schiedsgericht angerufen wird, muß sich nach dem Börsenstatut auf das Geschäft, das Gegenstand des Streites ist, erstrecken dürfen;
-- 3. beide Teile müssen sich in einem dem § 577 Abs. 3 ZPO entsprechenden Schiedsvertrag dem Ausspruch des Schiedsgerichtes unterworfen haben. Der Schiedsvertrag kann auch allgemein für die Geschäfte, die zwischen den beiden Teilen unmittelbar oder durch Vermittlung eines Dritten zustande kommen, geschlossen werden; doch kann die Wirksamkeit derartiger Vereinbarungen jederzeit für weitere zu schließende Geschäfte einseitig schriftlich widerrufen werden.
+- 3. beide Teile müssen sich in einem dem § 583 Abs. 1 ZPO entsprechenden Schiedsvertrag dem Ausspruch des Schiedsgerichtes unterworfen haben. Der Schiedsvertrag kann auch allgemein für die Geschäfte, die zwischen den beiden Teilen unmittelbar oder durch Vermittlung eines Dritten zustande kommen, geschlossen werden; doch kann die Wirksamkeit derartiger Vereinbarungen jederzeit für weitere zu schließende Geschäfte einseitig schriftlich widerrufen werden.
 Protokollierte Kaufleute und Mitglieder oder Besucher einer Börse werden schon durch die Annahme eines Schlußbriefes, der die Bestimmung enthält, daß Rechtsstreitigkeiten aus dem Geschäfte vom Börsenschiedsgerichte zu entscheiden sind, diesem unterworfen, es sei denn, daß die bezeichnete Bestimmung oder der Schlußbrief im allgemeinen als vertragswidrig beanständet oder der Schlußbrief ohne Bemerkung zurückgestellt wird.
 Als Warengeschäfte im Sinne des Absatzes 1 gelten auch Werkverträge, Verträge zum Zwecke der Vereinigung zu einzelnen Handelsgeschäften über Waren für gemeinschaftliche Rechnung, Vermittlungsgeschäfte über Waren einschließlich der Verträge mit Handelsagenten und die dem Verkehre mit Waren dienenden Hilfsgeschäfte.
 Falls eine der Parteien den landwirtschaftlichen Berufskreisen angehört, hat das Schiedsgericht die erhobene Klage auf Antrag oder von amtswegen als zum schiedsgerichtlichen Verfahren nicht geeignet zurückzuweisen, wenn das Warengeschäft, das den Gegenstand des Streites bildet, in offenbarem Missverhältnisse zum landwirtschaftlichen Betriebe der betreffenden Partei steht.
@@ -153,10 +153,10 @@ Das Börsenstatut hat für den Fall Bestimmungen zu treffen, als die Befugnis, a
 Wenn das Schiedsgericht aus Mitgliedern oder Besuchern der Börse und aus Personen zusammengesetzt sein soll, die der Börse nicht angehören, und die Schiedsrichter sich über den Obmann nicht einigen können, so ist derselbe von dem Präsidenten des Schiedsrichtercollegiums nach der Reihenfolge der Streitfälle abwechselnd aus der Zahl der der Börse angehörenden Schiedsrichter oder aus den in die Liste aufgenommenen Schiedsrichtern zu ernennen.
 
 ## Art. 17
-<!-- {"label":"Art. 17","id":"NOR12020091","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
+<!-- {"label":"Art. 17","id":"NOR40073570","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
 **Artikel XVII.**
-Das Verfahren vor den Schiedsgerichten wird durch das Börsenstatut geregelt. Auf dasselbe haben die §§. 587 bis 599 C. P. O. keine Anwendung; jedoch sind die folgenden Vorschriften den Statuten zugrunde zu legen.
+Das Verfahren vor den Schiedsgerichten wird durch das Börsenstatut geregelt. Auf dasselbe haben die §§ 577 bis 618 ZPO keine Anwendung; jedoch sind die folgenden Vorschriften den Statuten zugrunde zu legen.
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160144","since":"1983-05-01"} -->
