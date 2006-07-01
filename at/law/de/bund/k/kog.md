@@ -46,12 +46,12 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 - 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40063557","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40073972","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
 
 **Organisation der KommAustria**
-§ 3. (1) Die KommAustria besteht aus einem Behördenleiter und der für die Erfüllung ihrer Aufgaben nach § 2 Abs. 1 sowie der Aufgaben nach dem PresseFG 2004 und dem PubFG 1984 erforderlichen Anzahl an Mitarbeitern.
-(2) Der Bestellung des Behördenleiters und des Stellvertreters hat eine Ausschreibung zur allgemeinen Bewerbung gemäß § 3 des Ausschreibungsgesetzes 1989 voranzugehen.
-(3) Die KommAustria ist eine dem Bundeskanzler unmittelbar nachgeordnete Behörde. Sie bildet hinsichtlich ihrer Geschäftsgebarung nach außen hin eine selbständige Behörde. Alle Erledigungen der Behörde haben unter der Bezeichnung “Kommunikationsbehörde Austria (KommAustria)” zu ergehen.
+§ 3. (1) Die KommAustria besteht aus einem Behördenleiter, zwei Stellvertretern und der sonst für die Erfüllung ihrer Aufgaben nach § 2 Abs. 1 sowie der Aufgaben nach dem PresseFG 2004, dem PubFG 1984 und dem VerwGesG 2005 erforderlichen Anzahl an Mitarbeitern.
+(2) Der Bestellung des Behördenleiters und der beiden Stellvertreter hat eine Ausschreibung zur allgemeinen Bewerbung nach § 3 des Ausschreibungsgesetzes 1989 voranzugehen.
+(3) Die KommAustria ist eine dem Bundeskanzler unmittelbar nachgeordnete Behörde. Sie bildet hinsichtlich ihrer Geschäftsgebarung nach außen hin eine selbstständige Behörde. Alle Erledigungen der Behörde in Angelegenheiten der Rundfunkregulierung haben unter der Bezeichnung „Kommunikationsbehörde Austria (KommAustria)“ zu ergehen.
 (4) Sitz der KommAustria ist Wien.
 
 ## § 4
@@ -82,10 +82,10 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie anzugehören.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40063559","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 5a","id":"NOR40073973","since":"2006-07-01"} -->
 
 **Aufgaben der RTR-GmbH**
-§ 5a. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben (§ 2 Abs. 1) und Ziele (§ 2 Abs. 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
+§ 5a. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria in Angelegenheiten der Rundfunkregulierung. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben (§ 2 Abs. 1) und Ziele (§ 2 Abs. 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
 - 1. die administrative Unterstützung der KommAustria in Verwaltungsverfahren sowie die Information der Öffentlichkeit über die Tätigkeiten der KommAustria und der RTR-GmbH,
 - 2. die fachliche Unterstützung der KommAustria in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt in diesem Bereich insbesondere die Erstellung technischer und wirtschaftlicher Gutachten, die Durchführung von Berechnungen des Versorgungsvermögens und Störpotentials von Übertragungskapazitäten, die Durchführung von Qualitätsmessungen, die Betreuung internationaler Koordinierungsverfahren und die Vorbereitung und Auswertung der Ergebnisse internationaler Konferenzen,
 - 3. die Unterstützung der KommAustria bei der Einführung von digitalem Rundfunk in Österreich gemäß dem 6. Abschnitt des PrTV-G, insbesondere die organisatorische Betreuung der Digitalen Plattform Austria, die Vorbereitung der Erstellung und Veröffentlichung eines Digitalisierungskonzeptes sowie der jährlichen Digitalisierungsberichte, die Erstellung technischer Gutachten und die Durchführung von Berechnungen für die frequenztechnische Planung, die Vorbereitung der Ausschreibung der Multiplex-Plattform und der Zulassungsverfahren.
@@ -109,10 +109,10 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 (5) Der Bundesminister für Verkehr, Innovation und Technologie kann die Bestellung zum Geschäftsführer für den Fachbereich Telekommunikation widerrufen, wenn dieser seine Weisung gemäß Abs. 1 nicht befolgt oder eine Auskunft gemäß Abs. 2 nicht erteilt. Der Bundeskanzler kann die Bestellung zum Geschäftsführer für den Fachbereich Rundfunk widerrufen, wenn dieser Geschäftsführer seine Weisung gemäß Abs. 1 oder eine Weisung des Leiters der KommAustria nicht befolgt oder eine Auskunft gemäß Abs. 2 nicht erteilt. § 16 des GmbH-Gesetzes wird dadurch nicht berührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40017144","since":"2001-04-01"} -->
+<!-- {"label":"§ 7","id":"NOR40073974","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
 
 **Transparenz**
-§ 7. (1) Entscheidungen der KommAustria und des Bundeskommunikationssenates (§ 11) von grundsätzlicher Bedeutung sowie Weisungen gemäß § 6 Abs. 1 sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
+§ 7. (1) Entscheidungen der KommAustria in Angelegenheiten der Rundfunkregulierung und des Bundeskommunikationssenates (§ 11) von grundsätzlicher Bedeutung sowie Weisungen gemäß § 6 Abs. 1 sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
 (2) Die Geschäftsführung der RTR-GmbH hat jährlich einen Tätigkeitsbericht zu erstellen. In diesem Bericht sind insbesondere die Aufgaben, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie dem Nationalrat vorzulegen und darüber hinaus in geeigneter Weise zu veröffentlichen.
 
 ## § 9
@@ -244,10 +244,9 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 (14) Zur Ermittlung der Finanzierungsbeiträge sind der RTR-GmbH, der Telekom-Control-Kommission sowie den von ihr beauftragten Wirtschaftsprüfern auf Verlangen Auskünfte zu erteilen und in begründeten Fällen und im erforderlichen Ausmaß Einschau in die Aufzeichnungen und Bücher zu gewähren.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40063564","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 10a","id":"NOR40073975","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
 
-**Finanzierung und Verwaltung der Finanzmittel für den Fachbereich**
-**Rundfunk**
+**Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Rundfunk**
 § 10a. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 5a Abs. 1 Z 1 und 2 sowie Abs. 6 im Fachbereich Rundfunk entstehenden Aufwandes der RTR-GmbH sowie des mit der Erfüllung der Aufgaben der KommAustria nach § 2 Abs. 1 Z 1 bis 2 und 4 bis 8 entstehenden Aufwandes der KommAustria (Abs. 14) dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 0,75 Millionen Euro jährlich ist der RTR-GmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen und ist aus Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG aufzubringen. Über die Verwendung dieser Mittel ist von der RTR-GmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTR-GmbH darf jährlich höchstens 2,25 Millionen Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2007 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 (2) Die Finanzierungsbeiträge sind von der Branche Rundfunk zu leisten. Die Branche Rundfunk umfasst die in Österreich niedergelassenen Rundfunkveranstalter (Beitragspflichtige).
 (3) Die Finanzierungsbeiträge sind im Verhältnis des jeweiligen Umsatzes des Beitragspflichtigen zum branchenspezifischen Gesamtumsatz zu bemessen und einzuheben, wobei alle im Inland aus der Veranstaltung von Rundfunk mit Ausnahme des Programmentgelts (§ 31 ORF-G) erzielten Umsätze für die Berechnung heranzuziehen sind.
@@ -261,20 +260,20 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 (11) Nach der Veröffentlichung des tatsächlichen branchenspezifischen Aufwands und des tatsächlichen branchenspezifischen Gesamtumsatzes hat die RTR-GmbH geleistete Finanzierungsbeiträge allenfalls gutzuschreiben oder eine Nachforderung zu stellen.
 (12) Für den Fall, dass ein Rundfunkveranstalter der Verpflichtung zur Entrichtung des Finanzierungsbeitrages nicht oder nicht ordnungsgemäß nachkommt, hat die KommAustria die Entrichtung des Finanzierungsbeitrages mit Bescheid vorzuschreiben. Ebenso sind Gutschriften und Nachforderungen im Sinne des Abs. 11 auf Antrag bescheidmäßig festzustellen.
 (13) Zur Ermittlung der Finanzierungsbeiträge sind der RTR-GmbH, der KommAustria sowie den von ihr beauftragten Wirtschaftsprüfern auf Verlangen Auskünfte zu erteilen und in begründeten Fällen und im erforderlichen Ausmaß Einschau in die Aufzeichnungen und Bücher zu gewähren.
-(14) Für die in der KommAustria tätigen Bediensteten hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche der Veranstaltung von Rundfunk zu berücksichtigen. Für die in der KommAustria tätigen Beamten ist dem Bund außerdem ein Beitrag zur Deckung des Pensionsaufwandes in Höhe von 31,8 vH des Aufwandes an Aktivbezügen zu leisten. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einbehaltenen Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Beamten gemäß § 22 des Gehaltsgesetzes 1956 ändert sich der Prozentsatz des Deckungsbeitrags im gleichen Ausmaß. Die Bestimmungen der vorstehenden Sätze dieses Absatzes gelten nicht für die in Angelegenheiten der Vollziehung des PresseFG 2004 und des Abschnittes II des PubFG 1984 tätigen Bediensteten der KommAustria.
+(14) Für die in der KommAustria tätigen Bediensteten hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche der Veranstaltung von Rundfunk zu berücksichtigen. Für die in der KommAustria tätigen Beamten ist dem Bund außerdem ein Beitrag zur Deckung des Pensionsaufwandes in Höhe von 31,8 vH des Aufwandes an Aktivbezügen zu leisten. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einbehaltenen Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Beamten gemäß § 22 des Gehaltsgesetzes 1956 ändert sich der Prozentsatz des Deckungsbeitrags im gleichen Ausmaß. Die Bestimmungen der vorstehenden Sätze dieses Absatzes gelten nicht für die in Angelegenheiten der Vollziehung des PresseFG 2004, des Abschnittes II des PubFG 1984 und des VerwGesG 2005 tätigen Bediensteten der KommAustria.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40054437","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40073976","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
 
 **2. Abschnitt**
 **Bundeskommunikationssenat**
 **Aufgaben**
-§ 11. (1) Zur Kontrolle der Entscheidungen der KommAustria sowie zur Rechtsaufsicht über den Österreichischen Rundfunk wird beim Bundeskanzleramt der Bundeskommunikationssenat eingerichtet.
+§ 11. (1) Zur Kontrolle der Entscheidungen der KommAustria in Angelegenheiten der Rundfunkregulierung sowie zur Rechtsaufsicht über den Österreichischen Rundfunk wird beim Bundeskanzleramt der Bundeskommunikationssenat eingerichtet.
 (2) Der Bundeskommunikationssenat entscheidet in oberster Instanz
 - 1. über Rechtsmittel gegen Entscheidungen der KommAustria, mit Ausnahme von Rechtsmitteln in Verwaltungsstrafsachen,
 - 2. über Beschwerden, Anträge sowie in Verfahren wegen Verwaltungsübertretungen auf Grund der Bestimmungen des ORF-Gesetzes.
 (3) Die Entscheidungen des Bundeskommunikationssenats unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Gegen Entscheidungen des Bundeskommunikationssenats ist die Anrufung des Verwaltungsgerichtshofes zulässig.
-(4) Der Bundeskommunikationssenat ist gegenüber der KommAustria sachlich in Betracht kommende Oberbehörde im Sinne der das Verfahren regelnden Vorschriften.
+(4) Der Bundeskommunikationssenat ist gegenüber der KommAustria in Angelegenheiten der Rundfunkregulierung sachlich in Betracht kommende Oberbehörde im Sinne der das Verfahren regelnden Vorschriften.
 (5) Sitz des Bundeskommunikationssenats ist Wien.
 
 ## § 11a
@@ -308,10 +307,10 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 13. Der Bundeskommunikationssenat entscheidet bei Anwesenheit aller Mitglieder mit Zweidrittelmehrheit. Stimmenthaltung ist unzulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40054439","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40073977","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
 
 **Verfahrensvorschriften**
-§ 14. (1) Die KommAustria, der Bundeskommunikationssenat, die Telekom-Control-Kommission und die RTR-GmbH wenden das AVG, in Verwaltungsstrafsachen das VStG und das VVG an, sofern die Bundesgesetze, die von ihnen zu vollziehen sind, nichts anderes bestimmen.
+§ 14. (1) Die KommAustria, der Bundeskommunikationssenat, die Telekom-Control-Kommission und die RTR-GmbH wenden das AVG, in Verwaltungsstrafsachen das VStG und das VVG an, sofern die Bundesgesetze, die von ihnen zu vollziehen sind, nichts anderes bestimmen. Rechtsmittel gegen Entscheidungen der KommAustria nach § 7 ORF-G, nach den §§ 11, 12, 15, 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den §§ 13, 14, 15, 19, 20, 25 Abs. 5 und 6, §§ 26, 27, 27a und 27b PrTV-G sowie nach § 120 TKG 2003 haben abweichend von § 64 AVG keine aufschiebende Wirkung. Der Bundeskommunikationssenat kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigungen für den Berufungswerber ein unverhältnismäßiger Nachteil verbunden wäre.
 (2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor dem Bundeskommunikationssenat, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
 (3) Bei Beschwerden an den Bundeskommunikationssenat werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 
