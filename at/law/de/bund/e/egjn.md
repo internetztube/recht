@@ -103,12 +103,6 @@ Als Inland im Sinne der Jurisdictionsnorm gilt das Gebiet der im Reichsrathe ver
 **Artikel XI.**
 Der Oberste Gerichtshof hat bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über seinen Wirkungskreis, über die Bildung der Senate und über die innere Geschäftsbehandlung die Gerichtsbarkeit in bürgerlichen Rechtssachen, sofern nicht in der Jurisdictionsnorm, in der Civilprocessordnung und in der Executionsordnung etwas anderes angeordnet ist, nach den Vorschriften des kaiserlichen Patentes vom 7. August 1850, R. G. Bl. Nr. 325, auszuüben.
 
-## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12020764","since":"1898-01-01"} -->
-
-**Artikel XIII.**
-Die ordentlichen Gerichte haben den Gewerbe- und den Schiedsgerichten, sowie den zur Entscheidung eines einzelnen Rechtsstreites bestellten Schiedsrichtern auf Ersuchen Rechtshilfe zu leisten, insofern das Ersuchen im Gesetze begründet, die vorzunehmende Amtshandlung gesetzlich zulässig und das ersuchte Gericht zu derselben zuständig ist (§. 37, Absatz 2 und 3 der Jurisdictionsnorm). Auf solche Ersuchen um Rechtshilfe haben überdies die Bestimmungen des §. 40 der Jurisdictionsnorm sinngemäß Anwendung zu finden.
-
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR12020765","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
