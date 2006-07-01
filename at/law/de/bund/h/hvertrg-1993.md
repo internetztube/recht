@@ -233,19 +233,50 @@ Zurückbehaltungsrecht
 §26. (1) Durch die Eröffnung des Konkurses über das Vermögen des Unternehmers wird das Vertragsverhältnis gelöst. Der Handelsvertreter ist jedoch verpflichtet, bei Gefahr im Verzug seine Tätigkeit so lange fortzusetzen, bis anderweitige Vorsorge getroffen werden kann.
 (2) Wird das Vertragsverhältnis durch die Konkurseröffnung vor Ablauf der bestimmten Zeit gelöst, für die es eingegangen war, oder war im Vertrag eine Kündigungsfrist vereinbart, so kann der Handelsvertreter den Ersatz des ihm verursachten Schadens verlangen.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR12036564","since":"1993-03-01"} -->
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40078446","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-Anwendbarkeit der Rechtsvorschriften
-Zwingende Vorschriften
-§ 27. (1) Die Bestimmungen der §§ 9 Abs. 2 und 3, 12 Abs. 1, 14, 15, 16 Abs. 1 und 2, 21 Abs. 1 und 3, 23, 24 und 26 Abs. 2 können im voraus durch Vertrag zum Nachteil des Handelsvertreters weder aufgehoben noch beschränkt werden.
+**Rechtsverhältnisse der Versicherungsvertreter**
+**Anwendbarkeit auf Versicherungsvertreter**
+§ 26a. Die Bestimmungen dieses Bundesgesetzes finden auf die Vermittlung und den Abschluss von Versicherungsverträgen durch Versicherungsvertreter (Versicherungsagenten) nach Maßgabe der §§ 26b bis 26d Anwendung.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40078447","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+
+**Sonderbestimmungen für die Versicherungsvermittlung**
+§ 26b. (1) § 8 Abs. 3 und 4 ist auf Versicherungsvertreter nicht anzuwenden.
+(2) Abweichend von § 9 entsteht der Anspruch auf Provision mit der Rechtswirksamkeit des vermittelten Geschäfts, wenn und soweit der Versicherungsnehmer die geschuldete Prämie gezahlt hat oder zahlen hätte müssen, hätte der Versicherer seine Verpflichtung erfüllt. Wenn der Versicherer gerechtfertigte Gründe für eine Beendigung des Versicherungsvertrags oder eine betragsmäßige Herabsetzung der Versicherungsprämie hat, entfällt beziehungsweise vermindert sich der Provisionsanspruch.
+(3) Die §§ 6 Abs. 5 und 30 Abs. 3 Maklergesetz sind auf das Rechtsverhältnis der Versicherungsvertreter untereinander sowie zum Versicherungsnehmer anzuwenden.
+(4) Abweichend von den §§ 14 und 15 hat die Abrechnung der Provisionsansprüche durch den Versicherer längstens einen Monat nach der Entstehung des Provisionsanspruchs zu erfolgen. Die Fälligkeit tritt an dem Tag ein, an dem die Abrechnung erfolgt oder spätestens zu erfolgen hat.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR40078448","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+
+**Folge- und Betreuungsprovision**
+§26c. (1) Auch nach Beendigung des Vertragsverhältnisses mit dem Unternehmer gebühren dem Versicherungsvertreter die vereinbarten Provisionen aus den von ihm vermittelten oder wesentlich erweiterten Versicherungsverträgen (Folgeprovisionen), wenn und soweit der Versicherungsnehmer die geschuldete Prämie weiter zahlt oder weiter hätte zahlen müssen, hätte der Versicherer seine Verpflichtung erfüllt. Wenn der Versicherer aus gerechtfertigten Gründen den Versicherungsvertrag beendet oder die Versicherungsprämie betragsmäßig herabsetzt, entfällt beziehungsweise vermindert sich der Anspruch auf Folgeprovision entsprechend. §24 Abs.3 gilt sinngemäß.
+(2) Ist der Versicherungsvertreter nach einer mit dem Unternehmer getroffenen schriftlichen Vereinbarung zur Betreuung von Versicherungsnehmern verpflichtet und erhält er dafür eine Provision (Betreuungsprovision) oder ein entsprechendes sonstiges Entgelt, besteht kein Anspruch auf Fortzahlung dieser Provision oder dieses Entgelts nach Beendigung des Vertragsverhältnisses zwischen Versicherungsvertreter und Unternehmer.
+(3) Die Höhe der Betreuungsprovision oder des sonstigen Entgelts ist ebenfalls schriftlich zu vereinbaren. Besteht keine solche Vereinbarung und ist der Versicherungsvertreter nach Abs.2 zur Betreuung des Versicherungsnehmers verpflichtet, gilt eine angemessene Betreuungsprovision oder ein angemessenes Entgelt als vereinbart.
+(4) Der Unternehmer ist berechtigt, den Anspruch auf Folgeprovision durch eine Abschlagszahlung abzugelten. Bei der Berechnung dieser Abschlagszahlung ist von der durchschnittlichen Restlaufzeit der Verträge auszugehen, wobei das außerordentliche Kündigungsrecht nach §8 Abs.3 VersVG und sonstige Auflösungsgründe des Versicherungsvertrags zu berücksichtigen sind.
+
+## § 26d
+<!-- {"label":"§ 26d","id":"NOR40078449","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+
+**Ausgleichsanspruch des Versicherungsvertreters**
+§ 26d. Dem Versicherungsvertreter gebührt, wenn und soweit keine Ansprüche nach § 26c Abs. 1 bestehen, der Ausgleichsanspruch gemäß § 24 mit der Maßgabe, dass an die Stelle der Zuführung neuer Kunden oder der wesentlichen Erweiterung bestehender Geschäftsverbindungen die Vermittlung neuer Versicherungsverträge oder die wesentliche Erweiterung bestehender Verträge tritt.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40078450","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+
+**Anwendbarkeit der Rechtsvorschriften**
+**Zwingende Vorschriften**
+§ 27. (1) Die Bestimmungen der §§ 9 Abs. 2 und 3, 12 Abs. 1, 14, 15, 16 Abs. 1 und 2, 21 Abs. 1 und 3, 23, 24, 26 Abs. 2, 26b Abs. 2 und 4 sowie 26d können im Voraus durch Vertrag zum Nachteil des Handelsvertreters beziehungsweise Versicherungsvertreters weder aufgehoben noch beschränkt werden.
 (2) Die Bestimmungen der §§ 4, 5 und 6 können im voraus durch Vertrag weder zum Nachteil des Handelsvertreters noch zum Nachteil des Unternehmers aufgehoben oder beschränkt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12038285","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 28","id":"NOR40078451","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 Verhältnis zu anderen Gesetzen
-§ 28. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf die Vermittlung und den Abschluß von Versicherungsgeschäften, auf die nach dem Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, zu beurteilenden Rechtsverhältnisse zwischen Dienstgebern und Dienstnehmern und auf die Rechtsverhältnisse der Handelsmakler im Sinn des § 93 HGB.
+§ 28. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf die nach dem Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, zu beurteilenden Rechtsverhältnisse zwischen Dienstgebern und Dienstnehmern und auf die Rechtsverhältnisse der Makler im Sinne des Maklergesetzes.
 (2) Insoweit dieses Bundesgesetz nicht etwas anderes bestimmt, sind die Vorschriften des HGB und des ABGB in der jeweils geltenden Fassung auf die in diesem Bundesgesetz geregelten Vertragsverhältnisse anzuwenden.
 
 ## § 29
