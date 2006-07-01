@@ -268,7 +268,7 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40058156","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40072330","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
 § 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
 (2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
@@ -276,6 +276,7 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (4) Bei den Landesgerichten sind die im § 26 Abs. 3 und 3a genannten familienrechtlichen Angelegenheiten demselben Rechtsmittelsenat zuzuweisen; § 26 Abs. 3 (Anm. 1) zweiter Satz ist sinngemäß anzuwenden.
 (5) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die sexuelle Integrität und Selbstbestimmung (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen. Nach Maßgabe des Geschäftsumfanges dieser Strafsachen können sie auch zwei oder mehreren Gerichtsabteilungen zugewiesen werden
 (6) Die Jugendstrafsachen, die Jugendschutzsachen und die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) sind derselben Gerichtsabteilung zuzuweisen. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest 50 vH in diesen Geschäftssparten verbleibt.
+(7) Rechtsstreitigkeiten nach dem vierten Abschnitt des sechsten Teils der Zivilprozessordnung, RGBl. Nr. 113/1895, sind tunlichst derselben Gerichtsabteilung zuzuweisen.
 _____________________________
 (Anm. 1: Art. IX Z 2 der Erweiterten Wertgrenzen-Novelle 1997, BGBl. I Nr. 140/1997, lautet: „Im § 32 Abs. 4 wird das Zitat „§ 26 Abs. 3“ durch das Zitat „§ 26 Abs. 3 und 3a“ ersetzt.“. Diese Novellierungsanordnung bezieht sich ihrem Inhalt nach nur auf den ersten Halbsatz des Abs. 4 (Redaktionsversehen; siehe die Regierungsvorlage, TGÜ, Seite 103).
 
@@ -370,10 +371,11 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 § 44. Falls der Präsident verhindert ist, seinen Aufgaben nach § 42 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach § 42 dem Vizepräsidenten, in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Bundesminister für Justiz aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12014793","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 45","id":"NOR40072331","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
 § 45. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Oberlandesgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so auf die einzelnen Senatsabteilungen zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der einzelnen Senatsabteilungen und der in diesen Abteilungen tätigen Richter erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 43 Abs. 1) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird.
 (2) Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
+(3) Rechtsstreitigkeiten nach dem vierten Abschnitt des sechsten Teils der Zivilprozessordnung, RGBl. Nr. 113/1895, sind tunlichst demselben Rechtsmittelsenat zuzuweisen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40058158","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
@@ -903,12 +905,15 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40050371","since":"2004-03-02"} -->
+<!-- {"label":"Art. 7","id":"NOR40072332","since":"2006-07-01"} -->
 
 **Artikel VII**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 15/2004, zu den §§ 26 und 32, RGBl. Nr. 217/1896)**
-Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**In-Kraft-Treten, Übergangsbestimmungen und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 7/2006, zu den §§ 32 und 45, RGBl. Nr. 217/1896)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 2006 in Kraft.
+(2) Auf Schiedsverfahren, die noch vor dem 1. Juli 2006 eingeleitet wurden, sind die bisher geltenden Bestimmungen anzuwenden.
+(3) Die Wirksamkeit von Schiedsvereinbarungen, die vor dem 1. Juli 2006 geschlossen worden sind, richtet sich nach den bisher geltenden Bestimmungen.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40030097","since":"2003-01-01"} -->
