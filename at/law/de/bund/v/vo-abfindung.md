@@ -53,20 +53,24 @@ l A
 § 4. Für 100 kg Getreide gilt eine Ausbeute von 24 l A. Die zur Verzuckerung der Maische bestimmten Zusätze sind wie Getreide zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12054309","since":"1995-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40081599","since":"2006-07-01","amended_by":"BGBl. II Nr. 319/2006"} -->
 
 **Brenndauer, Brennfrist**
-§ 5. Brenndauer ist der Zeitraum, der für das Gewinnen und Reinigen von Alkohol aus einer bestimmten, in einer Abfindungsanmeldung insgesamt aufgenommenen Menge zur Destillation aufbereiteter alkoholbildender Stoffe (Maischemenge) erforderlich ist. Die Brenndauer ist auf eine Folge von Tagen zu verteilen. Sie kann durch Sonntage, gesetzliche Feiertage oder Stunden zwischen 18 und 6 Uhr ohne Begründung unterbrochen werden. Die Brenndauer kann in anderer Weise unterbrochen werden, wenn der Grund für die Unterbrechung insbesondere durch Umstände, die
-- 1. nicht im Einflußbereich des Abfindungsberechtigten liegen oder
-- 2. in der Führung eines landwirtschaftlichen Betriebes des Abfindungsberechtigten
-bedingt ist und in der Abfindungsanmeldung erklärt wird. Brennfrist sind der Teil oder die Teile der Brenndauer, innerhalb welchen an einem Tag Alkohol hergestellt wird.
+§ 5. (1) Brenndauer ist der Zeitraum, der für das Gewinnen und Reinigen von Alkohol aus einer bestimmten, in einer Anmeldung zur Alkoholherstellung insgesamt aufgenommenen Menge zur Destillation aufbereiteter alkoholbildender Stoffe (Maischemenge) erforderlich ist.
+(2) Die Brennfrist ist der Teil der Brenndauer, innerhalb welcher an einem Kalendertag Alkohol hergestellt wird.
+(3) Die Brenndauer ist auf eine Folge von Tagen gleichmäßig zu verteilen. Gleichmäßig bedeutet, dass Brennbeginn und Brennende jeweils gleichlautend sein müssen. Abweichungen von dieser Regelung sind grundsätzlich nur am ersten und letzten Tag der Brenndauer zulässig. Die Brennfrist wird vom Abfindungsberechtigten selbst festgelegt. Unterbrechungen der Brenndauer an Sonn- und gesetzlichen Feiertagen sind ohne Begründung möglich. Darüber hinaus gehende Unterbrechungen der Brenndauer sowie Abweichungen von der Gleichmäßigkeit der Brennfrist sind nur bei ausreichender Begründung durch den Abfindungsberechtigten und mit Zustimmung des Zollamtes zulässig und dürfen innerhalb der Brenndauer nicht mehr als einen Kalendertag betreffen.
+(4) Der frühestmögliche Brennbeginn bei der Anmeldung der Alkoholherstellung im elektronischen Weg über FinanzOnline (elektronische Abfindungsanmeldung) ist 5 Stunden nachdem das Zollamt innerhalb der Öffnungszeiten von der Anmeldung Kenntnis erlangt hat.
+(5) Als Öffnungszeit gilt von Montag bis Freitag, ausgenommen Feiertage, die Zeit zwischen 8 und 14 Uhr.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12056159","since":"1997-05-01","amended_by":"BGBl. II Nr. 77/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40081601","since":"2006-07-01","amended_by":"BGBl. II Nr. 319/2006"} -->
 
-§ 6. (1) Vor Ermittlung der Brenndauer ist das anzuwendende Herstellungsverfahren festzulegen. Zu unterscheiden ist zwischen Verfahren, bei welchen Alkohol durch Rohbrände gewonnen und anschließend durch Feinbrände (Lutterbrand) gereinigt wird und anderen Verfahren. Die Brenndauer ist zu berechnen, indem die angemeldete Maischemenge in Hektoliter mit einer für das anzuwendende Herstellungsverfahren und das verwendete einfache Brenngerät maßgeblichen Konstanten multipliziert wird. Die Konstante ist der Anlage zu entnehmen. Bruchteile einer Stunde sind auf volle Stunden aufzurunden.
-(2) Abfindungsberechtigte können eine längere als nach Abs. 1 zulässige Brenndauer erwirken, wenn, in der Abfindungsanmeldung erklärte, nachweislich stichhaltige Gründe eine solche Verlängerung rechtfertigen. Ein solcher Grund ist insbesondere dann als stichhaltig anzusehen, wenn beim Feinbrand ein besonders zeitaufwendiges Verfahren angewandt wird.
+§ 6. (1) Vor Ermittlung der Brenndauer ist das anzuwendende Herstellungsverfahren festzulegen. Zu unterscheiden ist zwischen Verfahren, bei welchen Alkohol durch Rohbrände gewonnen und anschließend durch Feinbrände (Lutterbrand) hergestellt wird und anderen Verfahren. Die Brenndauer ist zu berechnen, indem die angemeldete Maischemenge in Hektoliter mit einer für das anzuwendende Herstellungsverfahren und das verwendete einfache Brenngerät maßgeblichen Konstanten multipliziert wird. Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit Verstärkungsanlagen (§ 59 Abs. 5 Z 7 Alkoholsteuergesetz) die Konstante B anzuwenden. Die Konstante ist der Anlage zu entnehmen. Bruchteile einer Stunde sind auf volle Stunden aufzurunden.
+(2) Abfindungsberechtigte können eine längere als nach Abs. 1 zulässige Brenndauer erwirken, wenn in der Anmeldung zur Alkoholherstellung erklärte, nachweislich stichhaltige Gründe eine solche Verlängerung rechtfertigen. Ein solcher Grund ist insbesondere dann als stichhaltig anzusehen, wenn beim Feinbrand ein besonders zeitaufwändiges Verfahren angewandt wird.
 (3) Wurde für Zwecke der Ermittlung der Brenndauer ein Probebetrieb auf einem einfachen Brenngerät durchgeführt, so ist die für dieses Gerät festgestellte Konstante bei der Berechnung nach Abs. 1 heranzuziehen.
+(4) Mit einer Anmeldung zur Alkoholherstellung kann jeweils nur eine Herstellungsverfahrensart angemeldet werden. Eine Aufschlüsselung der Brenndauer in Roh- und Feinbrand ist nicht erforderlich.
+(5) Die Herstellung des Alkohols aus den in der Anmeldung zur Alkoholherstellung angegebenen Rohstoffen darf nur innerhalb der zugelassenen Brenndauer erfolgen.
+(6) Innerhalb der in einer Anmeldung zur Alkoholherstellung festgelegten Brenndauer darf der Abfindungsberechtigte weder weitere Brennverfahren durchführen noch weitere Brenngeräte verwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12054311","since":"1995-01-01"} -->
@@ -94,9 +98,20 @@ bedingt ist und in der Abfindungsanmeldung erklärt wird. Brennfrist sind der Te
 § 10. Steht bei Aufteilung der Brenndauer für den letzten Tag nur ein Zeitraum zur Verfügung, in dem ein Abtrieb nicht durchgeführt werden kann, ist die Brennfrist vorangehender Tage über 18 Uhr zu verlängern oder zu kürzen und dadurch die Brennfrist des letzten Tages so festzulegen, daß innerhalb dieses Zeitraumes ein Abtrieb möglich ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12054315","since":"1995-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40081603","since":"2006-07-01","amended_by":"BGBl. II Nr. 319/2006"} -->
 
-§ 11. Für die Abfindungsanmeldung ist der beim zuständigen Zollamt aufliegende Vordruck zu verwenden. Wird der dem Vordruck angeschlossene Zahlschein zur Entrichtung der Steuerschuld verwendet, so gilt die Zahlung an das Hauptzollamt als Zahlung an das zuständige Zollamt.
+§ 11. (1) Die Abfindungsanmeldung besteht aus
+- 1. den Grunddaten und
+- 2. der Anmeldung zur Alkoholherstellung.
+(2) Als Grunddaten gelten:
+- 1. Angaben zur Person des Abfindungsberechtigten das sind Titel, Zuname, Vorname, Versicherungsnummer, Geburtsdatum und der Wohnsitz,
+- 2. die Erklärung, dass der Abfindungsberechtigte in ausreichendem Maße über selbstgewonnene alkoholbildende Stoffe verfügt.
+- 3. Angaben zum Brennrecht
+- 4. die Erklärung, dass dem Abfindungsberechtigten für sich und gegebenenfalls für Haushaltsangehörige eine Steuerbefreiung gemäß § 4 Abs. 2 Z 5 Alkoholsteuergesetz in Verbindung mit § 70 Alkoholsteuergesetz zusteht.
+(3) Für die Einreichung der Abfindungsanmeldung sind folgende Möglichkeiten vorgesehen:
+- 1. elektronisch über FinanzOnline (elektronische Abfindungsanmeldung) oder
+- 2. mit Vordruck VSt3 (Grunddaten) und VSt4 (Anmeldung zur Alkoholherstellung) im Postwege oder persönlich.
+(4) Der in der Anmeldung zur Alkoholherstellung errechnete Steuerbetrag wird dem Abfindungsberechtigten bei unbarer Zahlung in Form eines Tagesauszuges bekanntgegeben. Der dem Tagesauszug angeschlossene Erlagschein ist zur Zahlung bestimmt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12057093","since":"1998-07-01","amended_by":"BGBl. II Nr. 172/1998"} -->
