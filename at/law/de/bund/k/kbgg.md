@@ -22,7 +22,7 @@ language_status: "official"
 - 2. der Zuschuss zum Kinderbetreuungsgeld.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40068116","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40085666","since":"2006-07-01","amended_by":"BGBl. I Nr. 168/2006"} -->
 
 **Abschnitt 2**
 **Kinderbetreuungsgeld**
@@ -308,7 +308,7 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 (2) Dienstgeber (§ 35 ASVG, § 13 B-KUVG) und sonstige meldepflichtige Personen und Stellen (§ 36 ASVG) sind verpflichtet, den Krankenversicherungsträgern alle zur Feststellung des Gesamtbetrages der Einkünfte im Sinne des § 8 erforderlichen Auskünfte zu erteilen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40047009","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
+<!-- {"label":"§ 33","id":"NOR40078538","since":"2006-07-01","amended_by":"BGBl. I Nr. 97/2006"} -->
 
 **Abschnitt 8**
 **Auszahlung der Leistungen**
@@ -316,6 +316,7 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 § 33. (1) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils monatlich im Nachhinein auf ein Konto bei einem inländischen Geldinstitut oder per Post an eine inländische Adresse bis zum Zehnten des Folgemonats.
 (2) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann eine vorzeitige Auszahlung im Höchstausmaß von einem Monatsbetrag unter Bedachtnahme auf die vorliegenden Anspruchstage erfolgen. Diese kann auch vor der Zuerkennung des Anspruches erfolgen, sofern mit der Zuerkennung gerechnet werden kann. Eine wiederholte Vorauszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 1 festgelegte monatliche Auszahlung zu umgehen.
 (3) Soweit die nach diesem Bundesgesetz gebührenden Beträge Bruchteile eines Cents ergeben, sind diese kaufmännisch auf einen Cent zu runden.
+(4) Das von den Leistungsbeziehern zu entrichtende Service-Entgelt für die ecard (§ 31c Abs. 2 und 3 ASVG) ist mit den Leistungen nach diesem Bundesgesetz aufzurechnen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40021485","since":"2002-01-01"} -->
