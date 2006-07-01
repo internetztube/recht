@@ -114,12 +114,12 @@ Bei einem Wohnsitz oder gewöhnlichen Aufenthalt des Versicherten
 (2) Unter diesen Voraussetzungen kann bei dem im Abs. 1 bezeichneten Gericht auch ein anderer zivilrechtlicher Anspruch zwischen einem Arbeitgeber und einem Arbeitnehmer, zwischen einem Arbeitgeber und einem Dritten oder einem Arbeitnehmer und einem Dritten eingeklagt werden, sofern für die Geltendmachung dieses Anspruchs nicht eine ausschließliche Zuständigkeit eines anderen Gerichts gegeben ist, die auch durch eine Parteienvereinbarung nicht geändert werden könnte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40030099","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40073572","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-4. Zuständigkeits- und Schiedsgerichtsvereinbarungen
+**4. Zuständigkeits- und Schiedsgerichtsvereinbarungen**
 § 9. (1) In Arbeits- und Sozialrechtssachen kann durch Parteienvereinbarung die sachliche Zuständigkeit nicht, die örtliche Zuständigkeit nur für einen bestimmten einzelnen Rechtsstreit der im § 50 Abs. 1 Z 1 bis 3 genannten Art sowie für besondere Feststellungsverfahren nach § 54 Abs. 1 geändert werden.
 (1a) Eine Parteienvereinbarung der inländischen Gerichtsbarkeit in Sozialrechtssachen ist unwirksam, in Arbeitsrechtssachen ist sie nur für bereits entstandene Streitigkeiten wirksam.
-(2) Eine Vereinbarung der Parteien, wonach ein Rechtsstreit durch einen oder mehrere Schiedsrichter entschieden werden soll, ist in Arbeitsrechtssachen nach § 50 Abs. 2 und in Sozialrechtssachen unwirksam; in Arbeitsrechtssachen nach § 50 Abs. 1 ist eine solche Vereinbarung außer für Geschäftsführer und Vorstandsmitglieder einer Kapitalgesellschaft nur für bereits entstandene Streitigkeiten wirksam. Zur Aufhebung von Schiedssprüchen ist das zuständige Landesgericht als Arbeits- und Sozialgericht (§ 36) berufen.
+(2) Eine Vereinbarung der Parteien, wonach ein Rechtsstreit durch einen oder mehrere Schiedsrichter entschieden werden soll, ist in Arbeitsrechtssachen nach § 50 Abs. 2 und in Sozialrechtssachen unwirksam; in Arbeitsrechtssachen nach § 50 Abs. 1 ist eine solche Vereinbarung außer für Geschäftsführer und Vorstandsmitglieder einer Kapitalgesellschaft nur für bereits entstandene Streitigkeiten wirksam.
 (3) Die Abs. 1, 1a und 2 sind insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 10
@@ -938,7 +938,7 @@ Verständigung vom Verfahrensausgang
 (3) In Angelegenheiten nach Abs. 1 sind die Schriften und Amtshandlungen von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40034189","since":"2003-01-01","amended_by":"BGBl. I Nr. 118/2002"} -->
+<!-- {"label":"§ 93","id":"NOR40078770","since":"2006-07-01","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 93. (1) Die bei den ordentlichen Gerichten im Rahmen ihrer Tätigkeit in Verfahren in Sozialrechtssachen erwachsenden Kosten, in denen ein Träger der Sozialversicherung Partei ist, sind von den Trägern der Sozialversicherung zu tragen; diese Kosten umfassen die den Zeugen, Sachverständigen und Parteien sowie den fachkundigen Laienrichtern zu leistenden Gebühren beziehungsweise Entschädigungen (§ 32).
@@ -1065,6 +1065,17 @@ Sprengel des jeweiligen Schiedsgerichts der Sozialversicherung haben.
 
 **(Anm.: aus BGBl. Nr. 28/1993, zu § 58a, BGBl. Nr. 104/1985)**
 § 2. Dieses Bundesgesetz ist auf Streitsachen anzuwenden, in denen die zugrundeliegenden Klagen nach dem 31. Dezember 1992 bei Gericht eingelangt sind.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40073573","since":"2006-07-01"} -->
+
+**Artikel VII**
+**In-Kraft-Treten, Übergangsbestimmungen und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 7/2006, zu § 9, BGBl. Nr. 104/1985)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 2006 in Kraft.
+(2) Auf Schiedsverfahren, die noch vor dem 1. Juli 2006 eingeleitet wurden, sind die bisher geltenden Bestimmungen anzuwenden.
+(3) Die Wirksamkeit von Schiedsvereinbarungen, die vor dem 1. Juli 2006 geschlossen worden sind, richtet sich nach den bisher geltenden Bestimmungen.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40034191","since":"2002-08-10"} -->
