@@ -45,14 +45,9 @@ Kontrollbefugnisse (§ 9 Abs. 1 ZollR-DG)
 - 9. im Bereich des Zollamtes Wolfurt: Zollstellen Höchst, Wolfurt/Post und St. Margrethen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40071589","since":"2005-12-13","amended_by":"BGBl. II Nr. 406/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40087935","since":"2006-07-01"} -->
 
-§ 3. Die Einfuhrkontrollen nach Art. 1 Abs. 3 Buchstabe b der Verordnung (EG) Nr. 1661/1999 zur Festlegung der Durchführungsbestimmungen der Verordnung (EWG) Nr. 737/90 über die Einfuhrbedingungen für landwirtschaftliche Erzeugnisse mit Ursprung in Drittländern nach dem Unfall im Kernkraftwerk Tschernobyl sind durch folgende Zollstellen vorzunehmen:
-- 1. Zollamt Flughafen Wien;
-- 2. im Bereich des Zollamtes Wr. Neustadt: Zollstelle Drasenhofen;
-- 3. im Bereich des Zollamtes Eisenstadt: Zollstellen Heiligenkreuz und Nickelsdorf;
-- 4. im Bereich des Zollamtes Graz: Zollstelle Spielfeld;
-- 5. im Bereich des Zollamtes Feldkirch: Zollstelle Tisis.
+§ 3. Die Einfuhrkontrollen nach Art. 1 Abs. 3 Buchstabe b der Verordnung (EG) Nr. 1635/2006 zur Festlegung der Durchführungsbestimmungen der Verordnung (EWG) Nr. 737/90 über die Einfuhrbedingungen für landwirtschaftliche Erzeugnisse mit Ursprung in Drittländern nach dem Unfall im Kernkraftwerk Tschernobyl sind durch jene Zollstellen vorzunehmen, welche in der auf Grund der genannten Verordnung Nr. 1635/2006 im Amtsblatt der Europäischen Union für diesen Zweck veröffentlichten Liste enthalten sind.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40066456","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
