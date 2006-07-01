@@ -74,6 +74,16 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (3) Soweit die Beurteilung eines Rechtsbegriffes im Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen, ist von der Pensionversicherungsanstalt der Angestellten (ab 1. Jänner 2003: Pensionsversicherungsanstalt) Befund und Gutachten einzuholen.
 (4) Eine Versetzung in den dauernden Ruhestand nach Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 bedarf der Zustimmung des Bundesministers für Finanzen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40081432","since":"2006-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+
+Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten
+§ 2a. (1) Der Beamte ist auf seinen schriftlichen Antrag in den Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 504 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten), davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden.
+(2) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+(3) Der Beamte des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
+(4) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+(5) (Anm.: Tritt mit 1.1.2007 in Kraft.)
+
 ## § 2b
 <!-- {"label":"§ 2b","id":"NOR40058609","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
@@ -125,12 +135,12 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) An die Stelle des in Abs. 2 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40058610","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40080720","since":"2006-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 **Ruhegenussbemessungsgrundlage**
 § 5. (1) 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
 (2) Für jeden vollen Monat, der zwischen dem Tag der Wirksamkeit der Versetzung in den Ruhestand und dem Tag liegt, mit dessen Ablauf der Beamte frühestens jeweils seine Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 in Verbindung mit § 54a Abs. 1 oder 2 bewirken hätte können, ist der Ruhebezug (mit Ausnahme der Kinderzulage) um 0,35% zu vermindern. Die Kürzung darf insgesamt 15% nicht überschreiten.
-(3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,175 Prozentpunkte pro Monat, wenn der Beamte 180 Schwerarbeitsmonate aufzuweisen hat. Dieser Wert verringert sich für jeweils weitere zwölf Monate Schwerarbeit um 0,0041 Prozentpunkte, darf jedoch 0,0708 Prozentpunkte nicht unterschreiten. Das sich aus dieser Kürzung ergebende Prozentausmaß der Ruhegenussbemessungsgrundlage ist auf zwei Kommastellen zu runden.
+(3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,15% pro Monat.
 (4) Bleibt der Beamte nach Vollendung seines 65. Lebensjahres im Dienststand, so ist der Ruhebezug für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsletzten und dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand liegt, um 0,35% zu erhöhen. Die Erhöhung darf insgesamt 12,6% nicht überschreiten.
 (5) Abs. 2 ist nur auf Beamte anzuwenden, die nach dem 31. Dezember 1954 geboren sind.
 
