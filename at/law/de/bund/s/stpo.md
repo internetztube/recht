@@ -78,11 +78,11 @@ language_status: "official"
 (3) Soweit sich die Zuständigkeit der Strafgerichte nach den folgenden Bestimmungen nach der Höhe der angedrohten Freiheitsstrafe richtet, ist auch die Zulässigkeit einer Überschreitung der Obergrenze nach den §§ 39 und 313 StGB zu berücksichtigen. Im Falle der Begehung einer mit Strafe bedrohten Handlung im Zustand voller Berauschung ist in dieser Hinsicht die Beschränkung der Strafdrohung durch § 287 Abs. 1 letzter Satz StGB zu berücksichtigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40050443","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40077315","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
 
 **I. Bezirksgerichte**
 § 9. (1) Den Bezirksgerichten obliegt:
-- 1. das Strafverfahren wegen aller Vergehen, für die nur Geldstrafe oder eine Freiheitsstrafe angedroht ist, deren Höchstmaß ein Jahr nicht übersteigt, mit Ausnahme der Vergehen der Nötigung (§ 105 StGB), der gefährlichen Drohung (§ 107 StGB), der grob fahrlässigen Beeinträchtigung von Gläubigerinteressen (§ 159 StGB), der fahrlässigen Beeinträchtigung der Umwelt (§ 181 StGB), des fahrlässigen umweltgefährdenden Behandelns von Abfällen (§ 181c StGB) und der pornographischen Darstellungen Minderjähriger (§ 207a Abs. 3 StGB) sowie mit Ausnahme der den Geschworenengerichten zur Aburteilung zugewiesenen Vergehen.
+- 1. das Strafverfahren wegen aller Vergehen, für die nur Geldstrafe oder eine Freiheitsstrafe angedroht ist, deren Höchstmaß ein Jahr nicht übersteigt, mit Ausnahme der Vergehen der Nötigung (§ 105 StGB), der gefährlichen Drohung (§ 107 StGB), der beharrlichen Verfolgung (§ 107a StGB), der grob fahrlässigen Beeinträchtigung von Gläubigerinteressen (§ 159 StGB),des fahrlässigen unerlaubten Umgangs mit Kernmaterial, radioaktiven Stoffen oder Strahleneinrichtungen (§ 177c StGB), der fahrlässigen Beeinträchtigung der Umwelt (§ 181 StGB),des grob fahrlässigen umweltgefährdenden Betreibens von Anlagen (§ 181e StGB), des fahrlässigen umweltgefährdenden Behandelns von Abfällen (§ 181c StGB) und der pornographischen Darstellungen Minderjähriger (§ 207a Abs. 3 StGB) sowie mit Ausnahme der den Geschworenengerichten zur Aburteilung zugewiesenen Vergehen.
 - 2. die Mitwirkung am Verfahren wegen Verbrechen und wegen anderer als der in der Z. 1 angeführten Vergehen gemäß der Strafprozeßordnung.
 (2) Das Verfahren führen bei den Bezirksgerichten Einzelrichter.
 

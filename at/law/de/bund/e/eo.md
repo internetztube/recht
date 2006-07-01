@@ -4005,6 +4005,20 @@ Sicherung des dringenden Wohnbedürfnisses eines Ehegatten
 § 382f. (1) Ist zwischen den Parteien eines dem Mietrechtsgesetz gänzlich unterliegenden Hauptmietvertrags über eine Wohnung oder eine Geschäftsräumlichkeit ein Verfahren über eine Kündigung nach § 30 Abs. 2 Z 1 MRG oder über eine Räumungsklage wegen Mietzinsrückstandes gemäß § 1118 ABGB anhängig, so hat das Gericht auf Antrag des Vermieters dem Hauptmieter die Zahlung eines einstweiligen Mietzinses aufzutragen, sofern der Vermieter bescheinigt, dass der Mieter seine Pflicht zur Bezahlung des vertraglich vereinbarten oder des nach den Bestimmungen des Mietrechtsgesetzes erhöhten Hauptmietzinses zuzüglich Betriebskosten und öffentlicher Abgaben verletzt.
 (2) Der einstweilige Mietzins nach Abs. 1 ist mit dem in § 45 Abs. 1 oder 2 MRG für den jeweiligen Mietgegenstand vorgesehenen Betrag zuzüglich des im Antragszeitpunkt für den Mietgegenstand vorgeschriebenen gleichbleibenden Teilbetrags an Betriebskosten und öffentlichen Abgaben nach § 21 Abs. 3 MRG festzusetzen. Liegt aber der vertraglich vereinbarte Hauptmietzins unter dem für den Mietgegenstand geltenden Betrag nach § 45 Abs. 1 oder 2 MRG, so ist der Festsetzung des einstweiligen Mietzinses die Mietzinsvereinbarung zugrunde zu legen. § 15 Abs. 2 MRG ist anzuwenden. Bei einer Wohnung ist für die Bescheinigung der Ausstattungskategorie deren Anführung in der Mietvertragsurkunde ausreichend.
 
+## § 382g
+<!-- {"label":"§ 382g","id":"NOR40077317","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+
+Schutz vor Eingriffen in die Privatsphäre
+§ 382g. (1) Der Anspruch auf Unterlassung von Eingriffen in die Privatsphäre kann insbesondere durch folgende Mittel gesichert werden:
+- 1. Verbot persönlicher Kontaktaufnahme sowie Verbot der Verfolgung der gefährdeten Partei,
+- 2. Verbot brieflicher, telefonischer oder sonstiger Kontaktaufnahme,
+- 3. Verbot des Aufenthalts an bestimmt zu bezeichnenden Orten,
+- 4. Verbot der Weitergabe und Verbreitung von persönlichen Daten und Lichtbildern der gefährdeten Partei,
+- 5. Verbot, Waren oder Dienstleistungen unter Verwendung personenbezogener Daten der gefährdeten Partei bei einem Dritten zu bestellen,
+- 6. Verbot, einen Dritten zur Aufnahme von Kontakten mit der gefährdeten Partei zu veranlassen.
+(2) Das Gericht kann mit dem Vollzug von einstweiligen Verfügungen nach Abs. 1 Z 1 und 3 die Sicherheitsbehörden betrauen. § 382d Abs. 4 ist sinngemäß anzuwenden. Im Übrigen sind einstweilige Verfügungen nach Abs. 1 nach den Bestimmungen des Dritten Abschnitts zu vollziehen.
+(3) Auf einstweilige Verfügungen nach Abs. 1 Z 1 und 2 sowie Z 4 bis 6 ist § 391 Abs. 2 nicht anzuwenden. Die Zeit, für die eine solche einstweilige Verfügung getroffen wird, darf ein Jahr nicht übersteigen.
+
 ## § 383
 <!-- {"label":"§ 383","id":"NOR40009626","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
@@ -4063,14 +4077,14 @@ Zuständigkeit.
 (2) Bei Forderungen ist insbesondere der geschuldete Geldbetrag oder der Geldwert des sonst zu leistenden Gegenstandes und, falls die antragstellende Partei statt der beantragten einstweiligen Verfügung mit der Sicherstellung durch gerichtliche Hinterlegung einer bestimmten Geldsumme sich begnügen zu wollen erklärt, diese Geldsumme anzugeben.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR12038999","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 390","id":"NOR40077318","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
 
 Anordnung.
 §. 390.
 (1) Das Gericht kann bei nicht ausreichender Bescheinigung des von der antragstellenden Partei behaupteten Anspruches eine einstweilige Verfügung anordnen, wenn die dem Gegner hieraus drohenden Nachtheile durch Geldersatz ausgeglichen werden können und vom Antragsteller zu diesem Zwecke eine vom Gerichte nach freiem Ermessen zu bestimmende Sicherheit geleistet wird.
 (2) Das Gericht kann die Bewilligung einer einstweiligen Verfügung nach Lage der Umstände von einer solchen Sicherheitsleistung abhängig machen, wenngleich die antragstellende Partei die ihr obliegenden Bescheinigungen in genügender Art beigebracht hat.
 (3) In diesen Fällen darf mit dem Vollzuge der Verfügung nicht vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit begonnen werden.
-(4) Die Bewilligung einer einstweiligen Verfügung nach dem § 382 Abs. 1 Z 8 lit. a, § 382a oder § 382b kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
+(4) Die Bewilligung einer einstweiligen Verfügung nach § 382 Abs. 1 Z 8 lit. a, §§ 382a, 382b oder 382g kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
 
 ## § 391
 <!-- {"label":"§ 391","id":"NOR12021344","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4087,11 +4101,11 @@ Anordnung.
 (2) Unter mehreren im einzelnen Falle gleich anwendbaren Verfügungen ist diejenige zu bewilligen, die zur Hintanhaltung der nach den besonderen Verhältnissen zu besorgenden Gefährdung am geeignetsten ist, bei gleicher Eignung aber die den Gegner der gefährdeten Partei am wenigsten beschwerende Verfügung.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40046915","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 393","id":"NOR40077319","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
 
 §. 393.
 (1) Einstweilige Verfügungen werden stets auf Kosten der antragstellenden Partei getroffen, unbeschadet eines ihr zustehenden Anspruches auf Ersatz dieser Kosten. Dies gilt insbesondere auch von den Kosten des Erlages, der Verwahrung oder Verwaltung mit Verbot belegter Sachen (§. 385). Ein allfälliger Kostenersatzanspruch des Gegners der gefährdeten Partei richtet sich nach den Kostenersatzbestimmungen des Verfahrens in der Hauptsache.
-(2) Im Verfahren über einstweilige Verfügungen nach § 382b richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
+(2) Im Verfahren über einstweilige Verfügungen nach §§ 382b und 382g Abs. 1 Z 1 und 2 sowie Z 4 bis 6 richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
 (3) Bei Bewilligung einer einstweiligen Verfügung kann, auch außer dem Falle der Anordnung einer Haft, der antragstellenden Partei aufgetragen werden, den zur Vollziehung der erlassenen Verfügung erforderlichen Geldbetrag im vorhinein in der Gerichtskanzlei zu erlegen. Vor Nachweis dieses Erlages darf mit der Vollziehung der Verfügung nicht begonnen werden.
 
 ## § 394
