@@ -283,11 +283,11 @@ herangezogen werden.
 (3) Auf Nachfrage eines Fernsehveranstalters hat der Österreichische Rundfunk ein Angebot zur Mitbenutzung abzugeben. Kommt eine Vereinbarung über das Mitbenutzungsrecht oder über das angemessene Entgelt binnen einer Frist von sechs Wochen ab Einlangen einer darauf gerichteten Nachfrage nicht zustande, kann jeder der Beteiligten die Regulierungsbehörde zur Entscheidung anrufen. Die Regulierungsbehörde entscheidet binnen vier Monaten ab Einlangen des Antrages. Die Entscheidung ersetzt eine zu treffende Vereinbarung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40054507","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40077575","since":"2006-07-01","amended_by":"BGBl. I Nr. 66/2006"} -->
 
 **Verbreitungsauftrag in Kabelnetzen**
 §20. (1) Kabelnetzbetreiber haben die Hörfunk- und Fernsehprogramme des Österreichischen Rundfunks (§3 ORF-G) weiter zu verbreiten, sofern dies ohne unverhältnismäßig großen Aufwand möglich ist.
-(2) Kabelnetzbetreiber haben das Fernsehprogramm des Inhabers einer bundesweiten Zulassung sowie das im Versorgungsgebiet des Kabelnetzes empfangbare Programm eines Inhabers einer nichtbundesweiten Zulassung (§8) auf Nachfrage gegen angemessenes Entgelt weiter zu verbreiten. Der Kabelnetzbetreiber hat diese Programme an einem aktivierten Programmplatz weiter zu verbreiten.
+(2) Kabelnetzbetreiber haben das Fernsehprogramm des Inhabers einer bundesweiten Zulassung sowie das im Versorgungsgebiet des Kabelnetzes empfangbare Programm eines Inhabers einer nichtbundesweiten Zulassung (§8) auf Nachfrage gegen angemessenes Entgelt weiter zu verbreiten. Der Kabelnetzbetreiber hat diese Programme an einem aktivierten Programmplatz weiter zu verbreiten. Die Verpflichtung zur Weiterverbreitung besteht auch im Fall der Rückgabe analoger Übertragungskapazitäten und der Verbreitung dieser Programme über terrestrische Multiplex-Plattformen (§26).
 (3) Die Regulierungsbehörde hat auf Antrag eines Kabelrundfunkveranstalters dem Kabelnetzbetreiber die Verbreitung eines Programms aufzutragen, wenn
 - 1. eine gütliche Einigung zwischen dem Kabelrundfunkveranstalter und dem Kabelnetzbetreiber unter Vermittlung der Behörde erfolglos bleibt und entweder
 - 2. in dem Kabelnetz höchstens ein Programm dieser Programmart verbreitet oder weiterverbreitet wird und das Programm
@@ -804,7 +804,7 @@ nicht nachkommt.
 § 66. Regulierungsbehörde im Sinne dieses Bundesgesetzes ist die gemäß § 1 KOG, BGBl. I Nr. 32/2001, eingerichtete Kommunikationsbehörde Austria (KommAustria).
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40054534","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 67","id":"NOR40077576","since":"2006-07-01","amended_by":"BGBl. I Nr. 66/2006"} -->
 
 **Schluss- und Übergangsbestimmungen**
 §67. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr.314/1981, das Kartellgesetz1988, BGBl. Nr.600, und das Pornografiegesetz, BGBl. Nr.97/1950, unberührt.
@@ -813,7 +813,7 @@ nicht nachkommt.
 (4) Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männliche Form angeführt ist, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 (5) Mit diesem Bundesgesetz werden die Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr.L298 vom 17.Oktober 1989,S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr.L202 vom 30.Juli 1997,S 60, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr.L166 vom 11.Juni 1998,S 51, die Richtlinie 2002/19/EG des Europäischen Parlaments und des Rates vom 7.März 2002 über den Zugang zu elektronischen Kommunikationsnetzen und zugehörigen Einrichtungen sowie deren Zusammenschaltung (Zugangsrichtlinie), ABl. Nr.L108 vom 24.April 2002,S 7, die Richtlinie 2002/20/EG des Europäischen Parlaments und des Rates vom 7.März 2002 über die Genehmigung elektronischer Kommunikationsnetze und -dienste (Genehmigungsrichtlinie), ABl. Nr.L108 vom 24.April 2002,S 21, die Richtlinie 2002/21/EG des Europäischen Parlaments und des Rates vom 7.März 2002 über einen gemeinsamen Rechtsrahmen für elektronische Kommunikationsnetze und -dienste (Rahmenrichtlinie), ABl. Nr.L108 vom 24.April 2002,S 33 sowie die Richtlinie 2002/22/EG des Europäischen Parlaments und des Rates vom 7.März 2002 über den Universaldienst und Nutzerrechte bei elektronischen Kommunikationsnetzen und -diensten (Universaldienstrichtlinie), ABl. Nr.L108 vom 24.April 2002,S 51, umgesetzt.
 (6) Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende rechtskräftige Zulassungen gemäß §9 des Bundesgesetzes, mit dem Bestimmungen über den Kabel- und Satellitenrundfunk erlassen werden, BGBl.I Nr.42/1997 in der Fassung BGBl.I Nr.32/2001, bleiben hinsichtlich der Dauer der Zulassung unberührt.
-(7) (Anm.: aufgehoben durch BGBl.I Nr.97/2004)
+(7) In von der KommAustria und vom Bundeskommunikationssenat zu führenden Verfahren, in denen vor dem 1.Juli 2006 gegen eine Entscheidung der KommAustria nach §7 ORF-G, nach den §§11, 12, 15, 28b Abs.2 und 28d Abs.4 PrR-G, nach den §§13, 14, 15, 19, 20, 25 Abs.5 und 6, §§26, 27, 27a und 27b PrTV-G sowie nach §120 TKG2003 Berufung erhoben wurde, hat diese Berufung abweichend von §64 AVG keine aufschiebende Wirkung. Der Bundeskommunikationssenat kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigungen für den Berufungswerber ein unverhältnismäßiger Nachteil verbunden wäre.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40019542","since":"2001-08-01"} -->
