@@ -667,14 +667,14 @@ Allgemeine Pflichten
 (4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12106086","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 63","id":"NOR40072865","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
 Nebenbeschäftigung
 § 63. (1) Nebenbeschäftigung ist jede Beschäftigung, die der Richter außerhalb seines Dienstverhältnisses und einer allfälligen Nebentätigkeit ausübt.
 (2) Der Richter darf keine Nebenbeschäftigung ausüben, die der Würde seines Amtes widerstreiten oder die ihn bei Erfüllung seiner Dienstpflichten behindern oder die Vermutung der Befangenheit in Ausübung des Dienstes hervorrufen oder sonstige wesentliche dienstliche Interessen gefährden könnte. Im Zusammenhang mit der Ausübung von Nebenbeschäftigungen - ausgenommen wissenschaftliche Nebenbeschäftigungen - hat der Richter jeden Hinweis auf sein Richteramt zu unterlassen und dafür zu sorgen, daß ein solcher Hinweis von anderer Seite unterbleibt.
 (3) Dem Richter ist die Ausübung von Nebenbeschäftigungen untersagt, soweit das zeitliche Ausmaß oder die Zeit der Ausübung entweder eine Behinderung bei der Erfüllung der Dienstpflichten mit sich bringen könnte oder im Falle einer Herabsetzung der Auslastung, der Teilauslastung oder der Karenzierung zur Pflege eines behinderten Kindes dem Grunde für die Herabsetzung, Teilauslastung oder Karenzierung widerstreitet.
 (4) Dem Richter ist es untersagt, dem Vorstand, dem Aufsichtsrat, dem Verwaltungsrat oder einem sonstigen Organ einer auf Gewinn gerichteten juristischen Person anzugehören. Im Falle der Zugehörigkeit des Richters zu einem Organ einer anderen juristischen Person darf für diese Beschäftigung weder dem Richter selbst noch einer anderen Person ein Entgelt zufließen.
-(5) Die Eintragung von Richtern des Dienststandes in die von den Präsidenten der Gerichtshöfe I. Instanz zu führenden Sachverständigenliste ist unzulässig.
+(5) Die Eintragung von Richtern des Dienststandes in die von den Präsidenten der Gerichtshöfe I. Instanz zu führenden Sachverständigenliste ist unzulässig. Richter des Dienststandes dürfen eine Bestellung als Schiedsrichter im Sinne des Vierten Abschnitts des Sechsten Teils der Zivilprozessordnung, RGBl. Nr. 113/1895, nicht annehmen.
 (6) Die Aufnahme, die Art und das Ausmaß einer erwerbsmäßigen Nebenbeschäftigung sowie deren Beendigung sind unverzüglich der Dienstbehörde zu melden. Wesentliche Änderungen sind gleichfalls unverzüglich bekanntzugeben.
 
 ## § 63a
@@ -1040,7 +1040,7 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 75e
-<!-- {"label":"§ 75e","id":"NOR40072871","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 75e","id":"NOR40078868","since":"2006-07-01","amended_by":"BGBl. I Nr. 117/2006"} -->
 
 Familienhospizfreistellung
 § 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 76b Abs. 2 sowie eines Schwiegerkindes oder von Wahl- oder Pflegeeltern für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
@@ -2281,11 +2281,15 @@ Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 1
 (4) Der Bundeskanzler ist weiters ermächtigt, nach Vorabinformation des Bundesministers für Justiz aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40031343","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"Art. 7","id":"NOR40072878","since":"2006-07-01"} -->
 
-Artikel VII
-Mitwirkung bei Ernennungen
-Bei der Besetzung von Planstellen ist § 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sinngemäß anzuwenden.
+**Artikel VII**
+**In-Kraft-Treten, Übergangsbestimmungen und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 7/2006, zu § 63, BGBl. Nr. 305/1961)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 2006 in Kraft.
+(2) Auf Schiedsverfahren, die noch vor dem 1. Juli 2006 eingeleitet wurden, sind die bisher geltenden Bestimmungen anzuwenden.
+(3) Die Wirksamkeit von Schiedsvereinbarungen, die vor dem 1. Juli 2006 geschlossen worden sind, richtet sich nach den bisher geltenden Bestimmungen.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161137","since":"1979-07-01"} -->
