@@ -243,7 +243,8 @@ Anwartschaft
 - 2. nach Erschöpfung des Anspruches auf Krankengeld aus der gesetzlichen Krankenversicherung nachweislich arbeitsunfähig gewesen ist;
 - 3. wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat;
 - 4. einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld mindestens in Höhe der Stufe 3 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 18b ASVG oder § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung versichert war;
-- 5. Kinderbetreuungsgeld bezogen hat.
+- 5. ein behindertes Kind gepflegt hat und entweder gemäß § 18a ASVG oder gemäß § 8 Abs. 1 Z 2 lit. g ASVG, § 3 Abs. 3 Z 4 GSVG oder § 4a Z 4 BSVG in der Pensionsversicherung versichert war oder Ersatzzeiten für Kindererziehung gemäß § 227a ASVG erworben hat;
+- 6. Kinderbetreuungsgeld bezogen hat.
 (4) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen der Arbeitslose im Ausland eine der in Abs. 3 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
 (5) Die Rahmenfrist verlängert sich weiters um Zeiträume einer krankenversicherungspflichtigen Erwerbstätigkeit nach dem GSVG oder BSVG.
 (6) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
