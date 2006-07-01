@@ -708,9 +708,9 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (3) Die Abs. 1 und 2 gelten jedoch nicht, soweit das Recht zur Weitersendung im Sinn des Abs. 1 dem Rundfunkunternehmer, dessen Sendung weitergesendet wird, zusteht.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR12038411","since":"1998-01-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 59b","id":"NOR40074746","since":"2006-07-01","amended_by":"BGBl. I Nr. 22/2006"} -->
 
-§ 59b. (1) Kommt ein Vertrag über die Bewilligung der Weitersendung im Sinn des § 59a nicht zustande, so kann jeder der Beteiligten bei der Schiedsstelle (Art. III UrhGNov. 1980) Vertragshilfe beantragen. Die Schiedsstelle kann den Parteien Vorschläge unterbreiten. Ein solcher Vorschlag gilt als von den Parteien angenommen, wenn keine der Parteien binnen drei Monaten Einwände erhebt.
+§ 59b. (1) Kommt ein Vertrag über die Bewilligung der Weitersendung im Sinn des § 59a nicht zustande, so kann jeder der Beteiligten bei dem Schlichtungsausschuss (§ 36 Verwertungsgesellschaftengesetz 2006) Vertragshilfe beantragen. Der Schlichtungsausschuss kann den Parteien Vorschläge unterbreiten. Ein solcher Vorschlag gilt als von den Parteien angenommen, wenn keine der Parteien binnen drei Monaten Einwände erhebt.
 (2) Kommt ein Vertrag über die Bewilligung einer Weitersendung im Sinn des § 59a Abs. 1 nur deshalb nicht zustande, weil die Verwertungsgesellschaft oder der berechtigte Rundfunkunternehmer (§ 59a Abs. 3) die Verhandlungen darüber nicht nach Treu und Glauben aufgenommen oder sie ohne triftigen Grund be- oder verhindert hat, dann hat der weitersendende Rundfunkunternehmer einen Anspruch auf Erteilung der Bewilligung zu angemessenen Bedingungen.
 
 ## § 59c
