@@ -73,12 +73,11 @@ nicht übersteigt;
 - 5. eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt nach § 11 Abs. 2 zweiter Satz ASVG.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40071307","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40080769","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Alterspension, Ausmaß**
 § 5. (1) Das Ausmaß der monatlichen Bruttoleistung ergibt sich – unbeschadet eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – aus der bis zum Stichtag (§ 223 Abs. 2 ASVG) ermittelten Gesamtgutschrift (§ 11 Z 5) geteilt durch 14.
-(2) Bei einem Pensionsantritt vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) vermindert sich der nach Abs. 1 ermittelte Wert um 0,35% für jeden Monat des früheren Pensionsantrittes. Handelt es sich jedoch um eine Schwerarbeitspension (§ 4 Abs. 3), so beträgt die Verminderung 0,175% für jeden Monat des früheren Pensionsantrittes, wobei sich dieser Wert für je zwölf Schwerarbeitsmonate, die über 180 Schwerarbeitsmonate hinausgehen, entsprechend der Anlage 1 zu diesem Bundesgesetz um den zwölften Teil von 0,05 Prozentpunkten vermindert, und zwar bis zur Erreichung von
-480 Schwerarbeitsmonaten. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(2) Bei einem Pensionsantritt vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) vermindert sich der nach Abs. 1 ermittelte Wert um 0,35% für jeden Monat des früheren Pensionsantrittes. Handelt es sich jedoch um eine Schwerarbeitspension (§ 4 Abs. 3), so beträgt die Verminderung 0,15 % für jeden Monat des früheren Pensionsantrittes. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (3) Die Verminderung der Leistung bei einem Pensionsantritt vor dem Regelpensionsalter darf 15% dieser Leistung nicht überschreiten. Besteht bei Eintritt des Versicherungsfalles ein bescheidmäßig zuerkannter Anspruch auf eine Pensionsleistung aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 2 für diese Pensionsleistung auch für die hinzutretende Leistung.
 (4) Bei einem Pensionsantritt nach dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) erhöht sich der nach Abs. 1 ermittelte Wert um 0,35% für jeden Monat des späteren Pensionsantrittes, höchstens jedoch um 12,6% der Leistung. Abs. 2 letzter Satz ist anzuwenden.
 
@@ -110,11 +109,11 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 § 8. Für die Anpassung der Leistungen nach diesem Bundesgesetz gelten die entsprechenden Bestimmungen des ASVG.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40060233","since":"2005-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40080770","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Wegfall der Alterspension**
 § 9. (1) Die Korridorpension (§ 4 Abs. 2) und die Schwerarbeitspension (§ 4 Abs. 3) fallen in dem Zeitraum weg, in dem die leistungsbeziehende Person vor Erreichung des Regelpensionsalters eine Erwerbstätigkeit ausübt, die eine Pflichtversicherung in der Pensionsversicherung begründet oder aus der sie ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt. Dies gilt nicht für Zeiträume, in denen eine Pflichtversicherung nach § 4 Abs. 6 Z 1 bis 4 besteht. Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt.
-(2) Bei Erreichung des Regelpensionsalters ist die Leistung von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um den Prozentsatz laut Anlage 1 zu diesem Bundesgesetz zu erhöhen.
+(2) Bei Erreichung des Regelpensionsalters ist die Leistung von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um 0,312% zu erhöhen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40060234","since":"2005-01-01"} -->
@@ -237,94 +236,62 @@ weniger als 5% oder weniger als 24 Versicherungsmonate beträgt. Im Fall der Z 1
 - 1. mit 1. Jänner 2006 die §§ 4 Abs. 5 Z 1 und 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005;
 - 2. rückwirkend mit 1. Jänner 2005 die §§ 1 Abs. 3, 5 Abs. 2 und 4, 11 Z 2 und 7, 15 Abs. 2 Z 1 lit. c und d sowie Z 10 und 11, Abs. 4 Z 1 sowie Abs. 6 und 7 sowie 16 Abs. 4 und 9 und die Anlage 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40060241","since":"2005-01-01"} -->
-
-Anlage 1
-Zu § 5 Abs. APF sowie § 9 Abs. 2 APG
-Anzahl Schwerarbeitsmonate Verminderung in Erhöhung
-% (§ 5 APG) in %
-pro Jahr pro Monat (§ 9 APG)
-bis 180 2,10 0,17500 0,341
-181 bis 192 2,05 0,17083 0,336
-193 bis 204 2,00 0,16667 0,331
-205 bis 216 1,95 0,16250 0,326
-217 bis 228 1,90 0,15833 0,322
-229 bis 240 1,85 0,15417 0,317
-241 bis 252 1,80 0,15000 0,312
-253 bis 264 1,75 0,14583 0,307
-265 bis 276 1,70 0,14167 0,302
-277 bis 288 1,65 0,13750 0,297
-289 bis 300 1,60 0,13333 0,293
-301 bis 312 1,55 0,12917 0,288
-313 bis 324 1,50 0,12500 0,283
-325 bis 336 1,45 0,12083 0,278
-337 bis 348 1,40 0,11667 0,274
-349 bis 360 1,35 0,11250 0,269
-361 bis 372 1,30 0,10833 0,264
-373 bis 384 1,25 0,10417 0,260
-385 bis 396 1,20 0,10000 0,255
-397 bis 408 1,15 0,09583 0,251
-409 bis 420 1,10 0,09167 0,246
-421 bis 432 1,05 0,08750 0,241
-433 bis 444 1,00 0,08333 0,237
-445 bis 456 0,95 0,07917 0,232
-457 bis 468 0,90 0,07500 0,228
-469 bis 480 0,85 0,07083 0,223
-ab 481 0,85 0,07083 0,223
-
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40060242","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40080772","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
-Anlage 2
-Jahr Aufwertungs- Bewertung der Konto- Bewertung der
-zahl Zeiten für prozent- Studien- und
-Kindererziehung satz Schulzeiten
-sowie Präsenz-
-bzw. Zivildienst Studien - Schul-
-monatlich täglich zeiten zeiten
-1964 1,067 112,93 € 3,76 € 1,78 202,43 € 101,22 €
-1965 1,057 119,36 € 3,98 € 1,78 213,97 € 106,98 €
-1966 1,087 129,75 € 4,32 € 1,78 232,58 € 116,29 €
-1967 1,137 147,52 € 4,92 € 1,78 264,45 € 132,22 €
-1968 1,097 161,83 € 5,39 € 1,78 290,10 € 145,05 €
-1969 1,088 176,07 € 5,87 € 1,78 315,63 € 157,81 €
-1970 1,065 187,52 € 6,25 € 1,78 336,14 € 168,07 €
-1971 1,059 198,58 € 6,62 € 1,78 355,98 € 177,99 €
-1972 1,086 215,66 € 7,19 € 1,78 386,59 € 193,30 €
-1973 1,121 241,75 € 8,06 € 1,78 433,37 € 216,68 €
-1974 1,121 271,01 € 9,03 € 1,78 485,81 € 242,90 €
-1975 1,120 303,53 € 10,12 € 1,78 544,10 € 272,05 €
-1976 1,131 343,29 € 11,44 € 1,78 615,38 € 307,69 €
-1977 1,112 381,74 € 12,72 € 1,78 684,30 € 342,15 €
-1978 1,097 418,77 € 13,96 € 1,78 750,68 € 375,34 €
-1979 1,097 459,39 € 15,31 € 1,78 823,49 € 411,75 €
-1980 1,082 497,06 € 16,57 € 1,78 891,02 € 445,51 €
-1981 1,069 531,35 € 17,71 € 1,78 952,50 € 476,25 €
-1982 1,063 564,83 € 18,83 € 1,78 1012,51 € 506,25 €
-1983 1,057 597,02 € 19,90 € 1,78 1070,22 € 535,11 €
-1984 1,056 630,46 € 21,02 € 1,78 1130,15 € 565,08 €
-1985 1,047 660,09 € 22,00 € 1,78 1183,27 € 591,64 €
-1986 1,045 689,79 € 22,99 € 1,78 1236,52 € 618,26 €
-1987 1,048 722,90 € 24,10 € 1,78 1295,87 € 647,94 €
-1988 1,049 758,33 € 25,28 € 1,78 1359,37 € 679,68 €
-1989 1,034 784,11 € 26,14 € 1,78 1405,59 € 702,79 €
-1990 1,033 809,98 € 27,00 € 1,78 1451,97 € 725,99 €
-1991 1,043 844,81 € 28,16 € 1,78 1514,41 € 757,20 €
-1992 1,052 888,74 € 29,62 € 1,78 1593,16 € 796,58 €
-1993 1,060 942,07 € 31,40 € 1,78 1688,75 € 844,37 €
-1994 1,056 994,82 € 33,16 € 1,78 1783,32 € 891,66 €
-1995 1,043 1037,60 € 34,59 € 1,78 1860,00 € 930,00 €
-1996 1,045 1084,29 € 36,14 € 1,78 1943,70 € 971,85 €
-1997 1,036 1123,33 € 37,44 € 1,78 2013,67 € 1006,84 €
-1998 1,027 1153,66 € 38,46 € 1,78 2068,04 € 1034,02 €
-1999 1,025 1182,50 € 39,42 € 1,78 2119,74 € 1059,87 €
-2000 1,022 1208,52 € 40,28 € 1,78 2166,38 € 1083,19 €
-2001 1,024 1237,52 € 41,25 € 1,78 2218,37 € 1109,18 €
-2002 1,018 1259,80 € 41,99 € 1,78 2258,30 € 1129,15 €
-2003 1,030 1297,59 € 43,25 € 1,78 2326,05 € 1163,02 €
-2004 1,017 1319,65 € 43,99 € 1,78 2365,59 € 1182,80 €
-2005 1,023 1350,00 € 45,00 € 1,78 2420,00 € 1210,00 €
+**Anlage 2**
+| Jahr | Auf-wertungs-zahl | Bewertung der Zeiten für Kindererziehung sowie Präsenz- bzw. Zivildienst | Konto-prozent-satz | Bewertung der Studien- und Schulzeiten |
+| monatlich | täglich | Studienzeiten | Schulzeiten |
+| 1956 | 1,063 | 71,28 € | 2,38 € | 1,78 | 127,77 € | 63,89 € |
+| 1957 | 1,033 | 73,63 € | 2,45 € | 1,78 | 131,99 € | 65,99 € |
+| 1958 | 1,047 | 77,09 € | 2,57 € | 1,78 | 138,19 € | 69,09 € |
+| 1959 | 1,068 | 82,33 € | 2,74 € | 1,78 | 147,59 € | 73,79 € |
+| 1960 | 1,034 | 85,13 € | 2,84 € | 1,78 | 152,60 € | 76,30 € |
+| 1961 | 1,042 | 88,71 € | 2,96 € | 1,78 | 159,01 € | 79,51 € |
+| 1962 | 1,071 | 95,00 € | 3,17 € | 1,78 | 170,30 € | 85,15 € |
+| 1963 | 1,114 | 105,83 € | 3,53 € | 1,78 | 189,72 € | 94,86 € |
+| 1964 | 1,067 | 112,93 € | 3,76 € | 1,78 | 202,43 € | 101,22 € |
+| 1965 | 1,057 | 119,36 € | 3,98 € | 1,78 | 213,97 € | 106,98 € |
+| 1966 | 1,087 | 129,75 € | 4,32 € | 1,78 | 232,58 € | 116,29 € |
+| 1967 | 1,137 | 147,52 € | 4,92 € | 1,78 | 264,45 € | 132,22 € |
+| 1968 | 1,097 | 161,83 € | 5,39 € | 1,78 | 290,10 € | 145,05 € |
+| 1969 | 1,088 | 176,07 € | 5,87 € | 1,78 | 315,63 € | 157,81 € |
+| 1970 | 1,065 | 187,52 € | 6,25 € | 1,78 | 336,14 € | 168,07 € |
+| 1971 | 1,059 | 198,58 € | 6,62 € | 1,78 | 355,98 € | 177,99 € |
+| 1972 | 1,086 | 215,66 € | 7,19 € | 1,78 | 386,59 € | 193,30 € |
+| 1973 | 1,121 | 241,75 € | 8,06 € | 1,78 | 433,37 € | 216,68 € |
+| 1974 | 1,121 | 271,01 € | 9,03 € | 1,78 | 485,81 € | 242,90 € |
+| 1975 | 1,120 | 303,53 € | 10,12 € | 1,78 | 544,10 € | 272,05 € |
+| 1976 | 1,131 | 343,29 € | 11,44 € | 1,78 | 615,38 € | 307,69 € |
+| 1977 | 1,112 | 381,74 € | 12,72 € | 1,78 | 684,30 € | 342,15 € |
+| 1978 | 1,097 | 418,77 € | 13,96 € | 1,78 | 750,68 € | 375,34 € |
+| 1979 | 1,097 | 459,39 € | 15,31 € | 1,78 | 823,49 € | 411,75 € |
+| 1980 | 1,082 | 497,06 € | 16,57 € | 1,78 | 891,02 € | 445,51 € |
+| 1981 | 1,069 | 531,35 € | 17,71 € | 1,78 | 952,50 € | 476,25 € |
+| 1982 | 1,063 | 564,83 € | 18,83 € | 1,78 | 1012,51 € | 506,25 € |
+| 1983 | 1,057 | 597,02 € | 19,90 € | 1,78 | 1070,22 € | 535,11 € |
+| 1984 | 1,056 | 630,46 € | 21,02 € | 1,78 | 1130,15 € | 565,08 € |
+| 1985 | 1,047 | 660,09 € | 22,00 € | 1,78 | 1183,27 € | 591,64 € |
+| 1986 | 1,045 | 689,79 € | 22,99 € | 1,78 | 1236,52 € | 618,26 € |
+| 1987 | 1,048 | 722,90 € | 24,10 € | 1,78 | 1295,87 € | 647,94 € |
+| 1988 | 1,049 | 758,33 € | 25,28 € | 1,78 | 1359,37 € | 679,68 € |
+| 1989 | 1,034 | 784,11 € | 26,14 € | 1,78 | 1405,59 € | 702,79 € |
+| 1990 | 1,033 | 809,98 € | 27,00 € | 1,78 | 1451,97 € | 725,99 € |
+| 1991 | 1,043 | 844,81 € | 28,16 € | 1,78 | 1514,41 € | 757,20 € |
+| 1992 | 1,052 | 888,74 € | 29,62 € | 1,78 | 1593,16 € | 796,58 € |
+| 1993 | 1,060 | 942,07 € | 31,40 € | 1,78 | 1688,75 € | 844,37 € |
+| 1994 | 1,056 | 994,82 € | 33,16 € | 1,78 | 1783,32 € | 891,66 € |
+| 1995 | 1,043 | 1037,60 € | 34,59 € | 1,78 | 1860,00 € | 930,00 € |
+| 1996 | 1,045 | 1084,29 € | 36,14 € | 1,78 | 1943,70 € | 971,85 € |
+| 1997 | 1,036 | 1123,33 € | 37,44 € | 1,78 | 2013,67 € | 1006,84 € |
+| 1998 | 1,027 | 1153,66 € | 38,46 € | 1,78 | 2068,04 € | 1034,02 € |
+| 1999 | 1,025 | 1182,50 € | 39,42 € | 1,78 | 2119,74 € | 1059,87 € |
+| 2000 | 1,022 | 1208,52 € | 40,28 € | 1,78 | 2166,38 € | 1083,19 € |
+| 2001 | 1,024 | 1237,52 € | 41,25 € | 1,78 | 2218,37 € | 1109,18 € |
+| 2002 | 1,018 | 1259,80 € | 41,99 € | 1,78 | 2258,30 € | 1129,15 € |
+| 2003 | 1,030 | 1297,59 € | 43,25 € | 1,78 | 2326,05 € | 1163,02 € |
+| 2004 | 1,017 | 1319,65 € | 43,99 € | 1,78 | 2365,59 € | 1182,80 € |
+| 2005 | 1,023 | 1350,00 € | 45,00 € | 1,78 | 2420,00 € | 1210,00 € |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40060243","since":"2005-01-01"} -->
