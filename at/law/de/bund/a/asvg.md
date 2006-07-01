@@ -6523,17 +6523,17 @@ sind bei der Berechnung der Steigerungssätze für die Jahre 2005 bis 2008 nicht
   - a) 15 Mio. Euro aus der Erhöhung der Höchstbeitragsgrundlagen auf Grund des Pensionsharmonisierungsgesetzes und
   - b) 60 Mio. Euro aus den Beitragseinnahmen auf Grund der Erhöhung der Krankenversicherungsbeitragssätze um 0,1 Prozentpunkte zum 1. Jänner 2005
 in zwölf gleich hohen Monatsraten jeweils am Monatszwanzigsten, beginnend mit dem Monat April bis zum Monat März des Folgejahres nach Maßgabe der Abs. 4, 4a, 16 und 17;
-- 4. die Mittel nach § 447a Abs. 8 Z 1 nach Maßgabe des Einlangens und nach Maßgabe der Abs. 5, 16 und 17.
+- 4. die Mittel nach § 447a Abs. 11 Z 1 nach Maßgabe des Einlangens und nach Maßgabe der Abs. 5, 16 und 17.
 (4) Die Mittel für die Überweisungen nach Abs. 3 Z 1 und 2 sind auf die Landesgesundheitsfonds nach folgendem Schlüssel zu verteilen:
-Burgenland 2,426210014%
-Kärnten 7,425630646%
-Niederösterreich 14,377317701%
-Oberösterreich 17,448140331%
-Salzburg 6,441599507%
-Steiermark 14,549590044%
-Tirol 7,696467182%
-Vorarlberg 4,114811946%
-Wien 25,520232629%.
+| Burgenland | 2,426210014% |
+| Kärnten | 7,425630646% |
+| Niederösterreich | 14,377317701% |
+| Oberösterreich | 17,448140331% |
+| Salzburg | 6,441599507% |
+| Steiermark | 14,549590044% |
+| Tirol | 7,696467182% |
+| Vorarlberg | 4,114811946% |
+| Wien | 25,520232629%. |
 (4a) Die nach den Vorwegabzügen nach Abs. 16 verbleibenden Beträge nach Abs. 3 Z 3 sind rechnerisch um die Hälfte der bundesweiten Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu erhöhen und auf die Landesgesundheitsfonds nach dem im Abs. 4 genannten Schlüssel zu verteilen. Die so errechneten Ansprüche der Landesgesundheitsfonds sind um die Hälfte ihrer jeweiligen Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu verringern.
 (5) Die nach den Vorwegabzügen nach Abs. 16 verbleibenden Beträge für die Überweisungen nach Abs. 3 Z 4 sind rechnerisch um die Hälfte der bundesweiten Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu erhöhen und auf die Landesgesundheitsfonds je zur Hälfte wie folgt zu verteilen:
 - 1. nach der Volkszahl entsprechend der aufgrund der Volkszählung 2001 errechneten und auf drei Dezimalstellen kaufmännisch gerundeten Prozentsätze und
@@ -6545,74 +6545,60 @@ Abs. 4a letzter Satz ist anzuwenden.
 - 2. für Anstaltspflege, die aus dem Versicherungsfall der Mutterschaft geleistet wird,
 - 3. für Leistungen nach § 120 Abs. 2 dieses Bundesgesetzes und nach § 76 Abs. 2 BSVG (Organspenden) sowie nach § 80 Abs. 3 lit. b, d und g BSVG.
 (8) Mit den Pauschalbeiträgen der Träger der Sozialversicherung nach Abs. 1, den Überweisungen nach Abs. 3 Z 3 und 4 und den Beiträgen der Versicherten nach Abs. 7 an die Landesgesundheitsfonds sind alle Leistungen der im § 148 genannten Krankenanstalten insbesondere im stationären, halbstationären, tagesklinischen und spitalsambulanten Bereich einschließlich der aus dem medizinischen Fortschritt resultierenden Leistungen für Versicherte und anspruchsberechtigte Angehörige der Träger der Sozialversicherung nach Maßgabe des § 148 Z 3 zur Gänze abgegolten.
-(9) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die Überweisungen der Träger der Sozialversicherung nach Maßgabe der Abs. 1 bis 6 und die Aufbringung der dazu benötigten Mittel zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Allfällige Vermögenserträgnisse eines Geschäftsjahres sind an den Ausgleichsfonds der Krankenversicherungsträger nach § 447a zu überweisen. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
+(9) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die Überweisungen der Träger der Sozialversicherung nach Maßgabe der Abs. 1 bis 6 und die Aufbringung der dazu benötigten Mittel zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Allfällige Vermögenserträgnisse eines Geschäftsjahres sind an den Ausgleichsfonds der Gebietskrankenkassen nach § 447a zu überweisen. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
 (10) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 1 werden durch Überweisungen der Sozialversicherungsträger nach folgendem Schlüssel aufgebracht:
-Wiener Gebietskrankenkasse 17,44201%,
-Niederösterreichische Gebietskrankenkasse 11,65468%,
-Burgenländische Gebietskrankenkasse 1,94019%,
-Oberösterreichische Gebietskrankenkasse 15,08098%,
-Steiermärkische Gebietskrankenkasse 10,25023%,
-Kärntner Gebietskrankenkasse 5,42866%,
-Salzburger Gebietskrankenkasse 4,71656%,
-Tiroler Gebietskrankenkasse 5,63745%,
-Vorarlberger Gebietskrankenkasse 3,66966%,
-Betriebskrankenkasse Austria Tabak 0,09170%,
-Betriebskrankenkasse der Wiener Verkehrsbetriebe 0,31496%,
-Betriebskrankenkasse Semperit 0,17647%,
-Betriebskrankenkasse Mondi Business Paper 0,03778%,
-Betriebskrankenkasse voestalpine Bahnsysteme 0,28442%,
-Betriebskrankenkasse Zeltweg 0,06885%,
-Betriebskrankenkasse Kapfenberg 0,20124%,
-Versicherungsanstalt für Eisenbahnen und Bergbau
-(als Träger der Krankenversicherung) 5,20082%
-Versicherungsanstalt öffentlich Bediensteter
-(als Träger der Krankenversicherung) 7,70689%,
-Sozialversicherungsanstalt der gewerblichen Wirtschaft
-(als Träger der Krankenversicherung) 5,22166%,
-Sozialversicherungsanstalt der Bauern
-(als Träger der Krankenversicherung) 4,58485%,
-Versicherungsanstalt der österreichischen Eisenbahnen
-(als Träger der Unfallversicherung) 0,01253%,
-Versicherungsanstalt öffentlich Bediensteter
-(als Träger der Unfallversicherung) 0,00686%,
-Allgemeine Unfallversicherungsanstalt 0,00275%,
-Sozialversicherungsanstalt der Bauern
-(als Träger der Unfallversicherung) 0,16929%,
-Pensionsversicherungsanstalt 0,09091%,
-Versicherungsanstalt für Eisenbahnen und Bergbau
-(als Träger der Pensionsversicherung) 0,00481%,
-Sozialversicherungsanstalt der Bauern
-(als Träger der Pensionsversicherung) 0,00279%.
+| Wiener Gebietskrankenkasse | 17,44201%, |
+| Niederösterreichische Gebietskrankenkasse | 11,65468%, |
+| Burgenländische Gebietskrankenkasse | 1,94019%, |
+| Oberösterreichische Gebietskrankenkasse | 15,08098%, |
+| Steiermärkische Gebietskrankenkasse | 10,25023%, |
+| Kärntner Gebietskrankenkasse | 5,42866%, |
+| Salzburger Gebietskrankenkasse | 4,71656%, |
+| Tiroler Gebietskrankenkasse | 5,63745%, |
+| Vorarlberger Gebietskrankenkasse | 3,66966%, |
+| Betriebskrankenkasse Austria Tabak | 0,09170%, |
+| Betriebskrankenkasse der Wiener Verkehrsbetriebe | 0,31496%, |
+| Betriebskrankenkasse Semperit | 0,17647%, |
+| Betriebskrankenkasse Mondi Business Paper | 0,03778%, |
+| Betriebskrankenkasse voestalpine Bahnsysteme | 0,28442%, |
+| Betriebskrankenkasse Zeltweg | 0,06885%, |
+| Betriebskrankenkasse Kapfenberg | 0,20124%, |
+| Versicherungsanstalt für Eisenbahnen und Bergbau (als Träger der Krankenversicherung) | 5,20082% |
+| Versicherungsanstalt öffentlich Bediensteter (als Träger der Krankenversicherung) | 7,70689%, |
+| Sozialversicherungsanstalt der gewerblichen Wirtschaft (als Träger der Krankenversicherung) | 5,22166%, |
+| Sozialversicherungsanstalt der Bauern (als Träger der Krankenversicherung) | 4,58485%, |
+| Versicherungsanstalt der österreichischen Eisenbahnen (als Träger der Unfallversicherung) | 0,01253%, |
+| Versicherungsanstalt öffentlich Bediensteter (als Träger der Unfallversicherung) | 0,00686%, |
+| Allgemeine Unfallversicherungsanstalt | 0,00275%, |
+| Sozialversicherungsanstalt der Bauern (als Träger der Unfallversicherung) | 0,16929%, |
+| Pensionsversicherungsanstalt | 0,09091%, |
+| Versicherungsanstalt für Eisenbahnen und Bergbau (als Träger der Pensionsversicherung) | 0,00481%, |
+| Sozialversicherungsanstalt der Bauern (als Träger der Pensionsversicherung) | 0,00279%. |
 Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen.
 (11) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 2 werden aufgebracht
 - 1. durch den Zusatzbeitrag in der Krankenversicherung (§ 51b dieses Bundesgesetzes, § 27a GSVG, § 24a BSVG, § 20a B-KUVG);
 - 2. soweit die Zusatzbeiträge nach Z 1 nicht ausreichen, durch Überweisungen der Krankenversicherungsträger (§ 31 Abs. 1) nach folgendem Schlüssel:
-Wiener Gebietskrankenkasse 23,14400%
-Niederösterreichische Gebietskrankenkasse 11,07548%
-Burgenländische Gebietskrankenkasse 1,27077%
-Oberösterreichische Gebietskrankenkasse 13,49732%
-Steiermärkische Gebietskrankenkasse 8,13567%
-Kärntner Gebietskrankenkasse 3,58838%
-Salzburger Gebietskrankenkasse 4,98860%
-Tiroler Gebietskrankenkasse 5,27556%
-Vorarlberger Gebietskrankenkasse 3,39621%
-Betriebskrankenkasse Austria Tabak 0,09185%
-Betriebskrankenkasse der Wiener Verkehrsbetriebe 0,34935%
-Betriebskrankenkasse Semperit 0,07031%
-Betriebskrankenkasse Mondi Business Paper 0,06630%
-Betriebskrankenkasse voestalpine Bahnsysteme 0,21829%
-Betriebskrankenkasse Zeltweg 0,08442%
-Betriebskrankenkasse Kapfenberg 0,16313%
-Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung A
-(als Träger der Krankenversicherung) 1,12820%
-Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung B
-(als Träger der Krankenversicherung) 2,11171%
-Versicherungsanstalt öffentlich Bediensteter
-(als Träger der Krankenversicherung) 11,25569%
-Sozialversicherungsanstalt der gewerblichen Wirtschaft
-(als Träger der Krankenversicherung) 8,06567%
-Sozialversicherungsanstalt der Bauern
-(als Träger der Krankenversicherung) 2,02309%
+| Wiener Gebietskrankenkasse | 23,14400% |
+| Niederösterreichische Gebietskrankenkasse | 11,07548% |
+| Burgenländische Gebietskrankenkasse | 1,27077% |
+| Oberösterreichische Gebietskrankenkasse | 13,49732% |
+| Steiermärkische Gebietskrankenkasse | 8,13567% |
+| Kärntner Gebietskrankenkasse | 3,58838% |
+| Salzburger Gebietskrankenkasse | 4,98860% |
+| Tiroler Gebietskrankenkasse | 5,27556% |
+| Vorarlberger Gebietskrankenkasse | 3,39621% |
+| Betriebskrankenkasse Austria Tabak | 0,09185% |
+| Betriebskrankenkasse der Wiener Verkehrsbetriebe | 0,34935% |
+| Betriebskrankenkasse Semperit | 0,07031% |
+| Betriebskrankenkasse Mondi Business Paper | 0,06630% |
+| Betriebskrankenkasse voestalpine Bahnsysteme | 0,21829% |
+| Betriebskrankenkasse Zeltweg | 0,08442% |
+| Betriebskrankenkasse Kapfenberg | 0,16313% |
+| Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung A (als Träger der Krankenversicherung) | 1,12820% |
+| Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung B (als Träger der Krankenversicherung) | 2,11171% |
+| Versicherungsanstalt öffentlich Bediensteter (als Träger der Krankenversicherung) | 11,25569% |
+| Sozialversicherungsanstalt der gewerblichen Wirtschaft (als Träger der Krankenversicherung) | 8,06567% |
+| Sozialversicherungsanstalt der Bauern (als Träger der Krankenversicherung) | 2,02309% |
 Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2005, unter Berücksichtigung der Entwicklung der Beitragseinnahmen der einzelnen Krankenversicherungsträger von diesem Geschäftsjahr zum Geschäftsjahr 2003, in weiterer Folge vom laufenden Geschäftsjahr zum vorangegangenen Geschäftsjahr vom Hauptverband neu festzusetzen. Hiebei sind als Beitragseinnahmen die Beiträge für pflichtversicherte Erwerbstätige, für freiwillig Versicherte und für Arbeitslose heranzuziehen. Die Zusatzbeiträge nach Z 1 sind außer Betracht zu lassen. Abs. 10 letzter Satz ist anzuwenden.
 (12) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 3 und Abs. 6 werden aufgebracht durch Überweisungen der Krankenversicherungsträger nach einem Schlüssel, der sich aus den Gesamtüberweisungen nach Abs. 3 Z 1 und 2 anteilsmäßig für jeden einzelnen Krankenversicherungsträger errechnet. Die Prozentsätze des Schlüssels sind auf fünf Dezimalstellen zu runden. Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen, wobei für die Jahre 2005 und 2006 die endgültigen Gesamtbeiträge zur Krankenanstaltenfinanzierung für die Jahre 2003 bzw. 2004 zu Grunde zu legen sind.
 (13) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zu überweisenden Beträge sind so zu überweisen, dass die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor den Überweisungsterminen nach den Abs. 3 und 6 bereits eingetroffen sind.
@@ -6633,7 +6619,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 **Fonds für Vorsorge(Gesunden)untersuchungen und Gesundheitsförderung**
 § 447h. (1) Beim Hauptverband ist ein Fonds für Vorsorge(Gesunden)untersuchungen und Gesundheitsförderung zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
 (2) Die Mittel des Fonds werden aufgebracht durch:
-- 1. die Überweisungen nach § 447a Abs. 8 Z 2;
+- 1. die Überweisungen nach § 447a Abs. 11 Z 2;
 - 2. sonstige Einnahmen.
 (3) Die Mittel des Fonds sind für Vorsorge(Gesunden)untersuchungen sowie für vom Hauptverband koordinierte Maßnahmen der Gesundheitsförderung zu verwenden. Mindestens 10% dieser Mittel sind jeweils für bundesweite Maßnahmen zur Förderung und Erhöhung der Inanspruchnahme von Vorsorge(Gesunden)untersuchungen und Maßnahmen der Gesundheitsförderung zu verwenden; der Hauptverband hat die Verwendung dieser Mittel bis 31. August jedes Jahres zu planen und mit der Bundesministerin für Gesundheit und Frauen abzustimmen. Die Überweisung der verbleibenden Mittel an die Krankenversicherungsträger nach diesem Bundesgesetz, die Sozialversicherungsanstalt der gewerblichen Wirtschaft, die Sozialversicherungsanstalt der Bauern und die Versicherungsanstalt öffentlich Bediensteter als Träger der Krankenversicherung erfolgt nach Maßgabe des Einlangens
 - 1. im Jahr 2005 nach dem Schlüssel des § 447f Abs. 11 Z 2 und
