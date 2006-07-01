@@ -247,15 +247,13 @@ beschäftigt sind.
 (2) Werden in einem Unternehmen mehrere Organe gemäß § 9 Abs. 1 Z 2 bis 4 gewählt, so ist für die Wahlberechtigung für die Wahl des Vertrauenspersonenausschusses (Personalausschusses, Zentralausschusses) erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung und am Tag der Wahl im jeweiligen Betrieb (Wirkungsbereich des Personalausschusses, Unternehmen) beschäftigt ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12111790","since":"1996-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40078763","since":"2006-07-01","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 **Passives Wahlrecht**
 § 26. (1) Wählbar sind alle Arbeitnehmer, die
-  - 1. a) Österreichische Staatsbürger sind oder
-  - b) Angehörige von Staaten sind, die Mitgliedstaaten der Europäischen Union oder Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, und
-- 2. am Tag der Wahl das 19. Lebensjahr vollendet haben und
-- 3. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind und
-- 4. abgesehen vom Erfordernis der Z 1, vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471).
+- 1. am Tag der Wahl das 19. Lebensjahr vollendet haben und
+- 2. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind und
+- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471).
 (2) Nicht wählbar sind
 - 1. in Betrieben oder Unternehmen einer juristischen Person die Ehegatten von Mitgliedern des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist;
 - 2. Personen, die mit Mitgliedern eines solchen Vertretungsorgans bis zum zweiten Grad verwandt oder verschwägert sind;
@@ -598,7 +596,7 @@ In Betrieben mit mehr als 100 jugendlichen Arbeitnehmern erhöht sich für je we
 (4) Die Zahl der zu wählenden Mitglieder der Organe der Jugendvertretung richtet sich nach der Zahl der jugendlichen Arbeitnehmer am Tag der Wahlausschreibung. Eine spätere Änderung der Zahl der jugendlichen Arbeitnehmer ist auf die Zahl der Miglieder der Organe der Jugendvertretung ohne Einfluß. § 40 ist sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12111821","since":"1996-07-01"} -->
+<!-- {"label":"§ 57","id":"NOR40078764","since":"2006-07-01","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 **Vorbereitung und Durchführung der Wahl der Organe der Jugendvertretung**
 § 57. (1) Die Tätigkeitsdauer der Organe der Jugendvertretung beträgt zwei Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Organs der Jugendvertretung, wenn die Konstituierung vor diesem Zeitpunkt erfolgt.
@@ -606,10 +604,9 @@ In Betrieben mit mehr als 100 jugendlichen Arbeitnehmern erhöht sich für je we
 (3) Der Wahlausschuß besteht aus zwei Arbeitnehmern, die wählbar (Abs. 5) sein müssen, und einem vom entsprechenden Personalvertretungsorgan entsandten Mitglied des Personalvertretungsorgans. Besteht kein entsprechendes Organ oder macht es von seinem Entsendungsrecht nicht oder nicht rechtzeitig Gebrauch, so besteht der Wahlausschuß aus drei wählbaren Arbeitnehmern.
 (4) Wahlberechtigt sind alle jugendlichen Arbeitnehmer, die am Tag der Wahlausschreibung das 18. Lebensjahr noch nicht vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind. Für die Wahlberechtigung zum Personaljugendvertrauensrat (Zentraljugendvertrauensrat) ist erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung im Wirkungsbereich des Personalausschusses (im Unternehmen) beschäftigt ist.
 (5) Wählbar sind alle Arbeitnehmer im Wirkungsbereich des Organs der Jugendvertretung, die
-- 1. österreichische Staatsbürger oder Angehörige von Staaten sind, die Mitgliedstaaten der Europäischen Union oder Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, und
-- 2. am Tag der Wahl das 21. Lebensjahr noch nicht vollendet haben und
-- 3. am Tag der Wahl seit mindestens sechs Monaten im Betrieb oder im Unternehmen beschäftigt sind und
-- 4. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Alters vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471).
+- 1. am Tag der Wahl das 21. Lebensjahr noch nicht vollendet haben und
+- 2. am Tag der Wahl seit mindestens sechs Monaten im Betrieb oder im Unternehmen beschäftigt sind und
+- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Alters vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471).
 (6) Auf die Durchführung und Anfechtung der Wahl der Organe der Jugendvertretung sind die Bestimmungen der §§ 20 Abs. 3, 22 Abs. 2, 24, 26 Abs. 2, 27 Abs. 2, 3 und 9 sowie der §§ 28 bis 32 sinngemäß anzuwenden. Zur Anfechtung der Wahl ist auch das entsprechende Personalvertretungsorgan berechtigt.
 
 ## § 58
