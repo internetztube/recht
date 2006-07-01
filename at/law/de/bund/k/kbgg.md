@@ -32,7 +32,11 @@ language_status: "official"
 - 2. der Elternteil mit diesem Kind im gemeinsamen Haushalt lebt,
 - 3. der maßgebliche Gesamtbetrag der Einkünfte (§ 8) des Elternteiles im Kalenderjahr den Grenzbetrag von 14 600 Euro nicht übersteigt,
 - 4. der Elternteil und das Kind den Mittelpunkt der Lebensinteressen im Bundesgebiet haben und
-- 5. der Elternteil und das Kind sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich um österreichische Staatsbürger oder Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde.
+- 5. der Elternteil und das Kind sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich
+  - a) um österreichische Staatsbürger oder
+  - b) Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde, oder
+  - c) Personen, denen der Status des subsidiär Schutzberechtigten nach dem Asylgesetz 2005 zuerkannt wurde und die keine Leistungen aus der Grundversorgung erhalten und unselbständig oder selbständig erwerbstätig sind.
+Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gleiches gilt für Adoptiv- und Pflegekinder, rückwirkend bis zur Begründung des Mittelpunktes der Lebensinteressen im Bundesgebiet durch den Elternteil und das Kind. Als nachgeborene Kinder gelten jene Kinder, die nach dem Zeitpunkt der Erteilung des Aufenthaltstitels oder der Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten an den zusammenführenden Fremden geboren werden.
 (2) Für ein Kind ist ein gleichzeitiger Bezug von Kinderbetreuungsgeld durch beide Elternteile ausgeschlossen.
 (3) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
 (4) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
