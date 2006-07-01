@@ -110,6 +110,15 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 
 § 2d. Versetzungen in den Ruhestand haben so zu erfolgen, daß sie mit Ablauf eines Monatsletzten wirksam werden.
 
+## § 2e
+<!-- {"label":"§ 2e","id":"NOR40081431","since":"2006-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+
+**Versetzung in den dauernden Ruhestand bei Vorliegen von Schwerarbeitszeiten**
+§ 2e. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag in den dauernden Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 504 Monaten, davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden.
+(Anm.: Abs. 2 tritt mit 1.1.2007 in Kraft)
+(3) Der Bundestheaterbedienstete des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
+(Anm.: Abs. 4 tritt mit 1.1.2007 in Kraft)
+
 ## § 2f
 <!-- {"label":"§ 2f","id":"NOR40058655","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
@@ -159,13 +168,12 @@ Ruhegenußberechnungsgrundlage
 (4) An die Stelle des in Abs. 3 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40069218","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 5b","id":"NOR40080716","since":"2006-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
 (2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monates liegt, zu dem der Bundestheaterbedienstete frühestens seine Ruhestandsversetzung auf Antrag nach § 2b Abs. 1 in Verbindung mit § 18h Abs. 1 bewirken hätte können, ist die Ruhegenussbemessungsgrundlage von 80% um 0,28 Prozentpunkte zu kürzen.
-(2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,14 Prozentpunkte pro Monat, wenn der Bundestheaterbedienstete 180 Schwerarbeitsmonate aufzuweisen hat. Dieser Wert verringert sich für jeweils weitere zwölf Monate Schwerarbeit um 0,0033 Prozentpunkte, darf jedoch
-0,0566 Prozentpunkte nicht unterschreiten. Das sich aus dieser Kürzung ergebende Prozentausmaß der Ruhegenussbemessungsgrundlage ist auf zwei Kommastellen zu runden.
+(2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,12 Prozentpunkte pro Monat.
 (2b) Abs. 2 ist im Falle einer Versetzung in den Ruhestand nach § 2b Abs. 1 in Verbindung mit § 18g nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach diesen Bestimmungen vor dem 1. Jänner 2008 erfüllt werden.
 (3) Dauert das Dienstverhältnis des Bundestheaterbediensteten über die Vollendung seines 65. Lebensjahres hinaus an, so ist die Ruhegenussbemessungsgrundlage für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten und dem Monatsersten nach dem Ausscheiden aus dem Dienstverhältnis liegt, um 0,28 Prozentpunkte zu erhöhen.
 (4) Eine Kürzung nach Abs. 2 findet nicht statt, wenn
