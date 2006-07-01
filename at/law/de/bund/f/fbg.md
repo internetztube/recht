@@ -239,11 +239,12 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 § 23. Ist die zu einer Eintragung erforderliche Erklärung von einem Notar beurkundet oder beglaubigt, so gilt dieser als ermächtigt, im Namen des zur Anmeldung Verpflichteten die Eintragung zu beantragen. Der Notar ist auch berechtigt, Zustellungen in Empfang zu nehmen und Rechtsmittel zu erheben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40021422","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40078461","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Zwangsstrafen**
 § 24. (1) Wer verpflichtet ist, eine Anmeldung, eine Zeichnung der Namensunterschrift oder eine Einreichung von Schriftstücken zum Firmenbuch vorzunehmen, oder wer eine ihm nicht zustehende Firma gebraucht, ist vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten, seine Verpflichtung zu erfüllen bzw. den Gebrauch der Firma zu unterlassen oder darzutun, daß die Verpflichtung nicht besteht bzw. der Gebrauch der Firma rechtmäßig ist.
-(2) Kommt der Betroffene einer gerichtlichen Anordnung nach Abs. 1 innerhalb von zwei Monaten nach Eintritt der Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nicht nach, so ist die Zwangsstrafe bis zu 7 260 Euro zu erhöhen und der Beschluß über die verhängte Zwangsstrafe zu veröffentlichen.
+(2) Kommt der Betroffene einer gerichtlichen Anordnung nach Abs. 1 innerhalb von zwei Monaten nach Eintritt der Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nicht nach, so ist eine weitere Zwangsstrafe bis zu 3 600 Euro zu verhängen und der Beschluss über die verhängte Zwangsstrafe zu veröffentlichen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
+(3) Eine verhängte Zwangsstrafe ist auch dann zu vollstrecken, wenn der gerichtlichen Anordnung nachgekommen wurde oder deren Erfüllung unmöglich geworden ist.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12035651","since":"1991-01-01"} -->
