@@ -107,7 +107,7 @@ Mautpflicht
 - 3. A 11 Karawanken Autobahn im Abschnitt zwischen der Anschlussstelle St. Jakob im Rosental und der Staatsgrenze im Karawankentunnel,
 - 4. A 13 Brenner Autobahn,
 - 5. S 16 Arlberg Schnellstraße im Abschnitt zwischen der Anschlussstelle St. Anton und der Anschlussstelle Langen.
-(3) Mehrspurige Fahrzeuge mit zwei Achsen, die noch nie zum Verkehr zugelassen waren und Probefahrt- oder Überstellungskennzeichen führen, gelten als solche, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt. Kraftfahrzeuge mit drei Rädern gelten als mehrspurige Kraftfahrzeuge.
+(3) Mehrspurige Fahrzeuge, die noch nie zum Verkehr zugelassen waren und ein Probefahrt- oder Überstellungskennzeichen führen, unterliegen der zeitabhängigen Maut, sofern ihr Eigengewicht nicht mehr als 3,5 Tonnen beträgt. Kraftfahrzeuge mit drei Rädern gelten als mehrspurige Kraftfahrzeuge.
 (4) Für Anhänger, die von mehrspurigen Kraftfahrzeugen gezogen werden, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, und für Beiwagen einspuriger Kraftfahrzeuge ist keine zeitabhängige Maut zu entrichten.
 
 ## § 11
@@ -166,7 +166,7 @@ Inhalt
 - 11. Bestimmungen über den kostenlosen Erwerb von Mautkarten (§ 13 Abs. 3);
 - 12. Bestimmungen über die Ausweise von Mautaufsichtsorganen (§ 17 Abs. 4);
 - 13. Bestimmungen über die Höhe der Ersatzmaut (§ 19 Abs. 1);
-- 14. Bestimmungen über die Rückerstattung des Kaufpreises für Jahresvignetten, die durch den Beginn der Einhebung der fahrleistungsabhängigen Maut vorzeitig ihre Gültigkeit verlieren (§ 31 Abs. 2);
+- 14. Bestimmungen über den Nachweis des Eigengewichtes von mehrspurigen Fahrzeugen, die noch nie zum Verkehr zugelassen waren und ein Probefahrt- oder Überstellungskennzeichen führen (§§ 6, 10 Abs. 3);
 - 15. die Beschreibung des Erscheinungsbildes und die Kennzeichnung der Fahrzeuge der Mautaufsichtsorgane als Fahrzeuge für den Bereich des öffentlichen Sicherheitsdienstes (§ 20 Abs. 1 lit. d Kraftfahrgesetz 1967).
 (2) Die Mautordnung kann enthalten:
 - 1. anlassbezogene Ausnahmen von der Mautpflicht für Fahrten im Rahmen humanitärer Hilfstransporte in Notstandsfällen (§ 5 Abs. 2);
