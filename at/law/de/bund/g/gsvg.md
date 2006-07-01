@@ -1787,16 +1787,20 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 und die nicht schon auf Grund anderer Bestimmungen als Versicherungszeiten erworben wurden, gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeiten in der Pensionsversicherung nach diesem Bundesgesetz erworben hat, als Versicherungszeiten dieser Pensionsversicherung. Hiebei gelten die vor dem Zeitpunkt, ab dem von der betreffenden Versichertengruppe (§ 2 bzw. § 3) erstmals Beiträge zur Gewerblichen Selbständigen-Pensionsversicherung entrichtet werden konnten, gelegenen Anhaltungszeiten als Ersatzzeiten und die nach diesem Zeitpunkt gelegenen Anhaltungszeiten als Beitragszeiten der Pflichtversicherung. Die auf diese Beitragszeiten entfallenden Beiträge hat der Bund an den Versicherungsträger nach den jeweils in Geltung gestandenen Vorschriften nachzuentrichten. Die Beitragsgrundlage ist unter Zugrundelegung der letzten vor der Anhaltungszeit in Betracht kommenden Einkünfte aus der im § 116 Abs. 1 Z. 1 genannten Erwerbstätigkeit zu ermitteln; § 127 Abs. 8 ist entsprechend anzuwenden. Für das Ausmaß der Beiträge gilt der nach der zeitlichen Lagerung der Zeiten jeweils in Betracht kommende Beitragssatz. Als Beitragsgrundlage im Sinne des § 127 gilt bei Beitragszeiten die für die Beitragsbemessung herangezogene Beitragsgrundlage, bei Ersatzzeiten der auf den Versicherungsmonat entfallende Teil der letzten vor der Anhaltungszeit in Betracht kommenden Einkünfte des Versicherten aus der im § 116 Abs. 1 Z. 1 angeführten Erwerbstätigkeit.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40050010","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 117a","id":"NOR40080773","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
-**Feststellung von Versicherungszeiten der Pensionsversicherung**
-§ 117a. Der Versicherungsträger hat die nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten festzustellen, wenn dies der (die) Versicherte beantragt. Für die Antragstellung ist § 113 Abs. 2 entsprechend anzuwenden.
+**Feststellung von Versicherungs- und Schwerarbeitszeiten**
+§ 117a. (1) Der Versicherungsträger hat die nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten festzustellen, wenn dies der (die) Versicherte beantragt. Für die Antragstellung ist § 113 Abs. 2 entsprechend anzuwenden.
+(2) Der Versicherungsträger hat die Schwerarbeitszeiten im Sinne des § 298 Abs. 13a dieses Bundesgesetzes und des § 4 Abs. 4 APG festzustellen, wenn die versicherte Person
+- 1. bereits 444 Versicherungsmonate erworben hat und
+- 2. dies frühestens drei Jahre vor Vollendung des Anfallsalters nach § 298 Abs. 12 oder frühestens drei Jahre vor Vollendung des frühestmöglichen Anfallsalters nach § 4 Abs. 3 APG beantragt.
+Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 117b
-<!-- {"label":"§ 117b","id":"NOR12098603","since":"1981-01-01","amended_by":"BGBl. Nr. 586/1980"} -->
+<!-- {"label":"§ 117b","id":"NOR40080774","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
-**Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
-§ 117b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 117a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+**Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungs- und Schwerarbeitszeiten**
+§ 117b. Ergibt sich nachträglich, daß die Feststellung von Versicherungs- und Schwerarbeitszeiten gemäß § 117a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40071092","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
@@ -2794,7 +2798,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR12116071","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 194","id":"NOR40080776","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **ABSCHNITT V**
 **Verfahren**
@@ -2802,7 +2806,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 1. zur Gewährung der Rechts- und Verwaltungshilfe im Sinne des § 360 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, insbesondere in Beitragsangelegenheiten auch die Kammern, die als gesetzliche berufliche Vertretungen der gemäß den §§ 2 und 3 Versicherten in Betracht kommen, verpflichtet sind; die Kammern sind insbesondere verpflichtet, dem Versicherungsträger auch unaufgefordert alle zur Durchführung der Versicherung erforderlichen Mitteilungen über ihre Mitglieder zu machen. Beginn und Ende der Kammermitgliedschaft eines jeden Mitgliedes sind dem Versicherungsträger unverzüglich bekanntzugeben;
   - 2. a) an Stelle eines Antrages auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit der Antrag auf eine Pension aus den Versicherungsfällen der Erwerbsunfähigkeit auch als Antrag auf Leistungen der Rehabilitation gilt;
   - b) an Stelle der im § 361 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes angeführten Kostenersätze und Pflegekostenzuschüsse die Kostenersätze gemäß § 85 Abs. 2 lit. b und c sowie die Pflegekostenzuschüsse gemäß § 98a zu treten haben und diese Kostenersätze von den gemäß § 77 bezugsberechtigten Personen beantragt werden können;
-- 3. als Leistungssache im Sinne des § 354 des Allgemeinen Sozialversicherungsgesetzes (Sozialrechtssache im Sinne des § 65 Z 4 des Arbeits- und Sozialgerichtsgesetzes) auch die Feststellung von Versicherungszeiten der Pensionsversicherung (§ 117a) und die Feststellung der Erwerbsunfähigkeit (§ 133a) außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten gilt;
+- 3. als Leistungssache im Sinne des § 354 des Allgemeinen Sozialversicherungsgesetzes (Sozialrechtssache im Sinne des § 65 Z 4 des Arbeits- und Sozialgerichtsgesetzes) auch die Feststellung von Versicherungs- und Schwerarbeitszeiten (§ 117a) und die Feststellung der Erwerbsunfähigkeit (§ 133a) außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten gilt;
 - 4. daß bezüglich der Feststellung der Pflichtversicherung und der Beitragspflicht für Pflichtversicherte gemäß § 2 Abs. 1 Z 4 ein Bescheid gemäß § 410 Abs. 1 Z 7 ASVG in Verbindung mit § 410 Abs. 2 ASVG innerhalb von sechs Monaten ab Antragstellung, spätestens jedoch sechs Monate nach Rechtskraft des maßgeblichen Einkommensteuerbescheides, zu erlassen ist.
 (Anm.: Z 5 und 6 aufgehoben durch BGBl. Nr. 104/1985)
 
@@ -2876,7 +2880,7 @@ Die Besorgung aller übrigen den Landesstellen gemäß Abs. 5 zustehenden Aufgab
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40043336","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 198","id":"NOR40080816","since":"2006-07-01"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 198. (1) Die Versicherungsvertreter sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten unter Bedachtnahme auf ihre fachliche Eignung und auf die einzelnen von den entsendeberechtigten Stellen jeweils zu vertretenden Berufsgruppen in die Verwaltungskörper des Versicherungsträgers zu entsenden. Die gesetzlichen beruflichen Vertretungen haben die Entsendung nach dem Mandatsergebnis der Wahl zu ihrem jeweiligen satzungsgebenden Organ, die Wirtschaftskammern jedoch nach dem Mandatsergebnis der Wahlen zu den Fachorganisationen (Fachvertretungen), nach dem System d’Hondt unter sinngemäßer Anwendung von Abs. 2 dritt- und vorletzter Satz vorzunehmen. Die Interessenvertretungen haben dabei im möglichsten Einvernehmen mit den wahlwerbenden Gruppen vorzugehen. Soweit Versicherungsvertreter für Landesstellenausschüsse zu nominieren sind, ist das Wahlergebnis auf Landesebene zu berücksichtigen. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter von der Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu entsenden. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung desselben Versicherungsträgers ist unzulässig.
@@ -3150,11 +3154,11 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 § 218a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 15 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 43 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR40043344","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 219","id":"NOR40080778","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
-§ 219. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
-(1a) Beschlüsse der Verwaltungskörper über den Abschluss von Bestandverträgen bedürfen – nach Zustimmung des Hauptverbandes nach § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen.
+§ 219. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
+(1a) Beschlüsse der Verwaltungskörper über den Abschluss von Bestandverträgen bedürfen – nach Zustimmung des Hauptverbandes nach § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
 (2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
 - 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 ASVG nicht übersteigt, oder
 - 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
@@ -3315,7 +3319,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 229e. Die Kammern der freien Berufe (gesetzliche Interessenvertretungen) haben dem Versicherungsträger für die Selbstversicherung in der Krankenversicherung nach § 14a jährlich bis spätestens Ende Jänner eines jeden Jahres eine Liste der per 1. Jänner dieses Jahres eingetragenen Mitglieder zu übermitteln und alle Änderungen hinsichtlich dieser Mitglieder einmal monatlich bekanntzugeben.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40050033","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 230","id":"NOR40080779","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **ABSCHNITT VIII**
 **Bedienstete**
@@ -3323,6 +3327,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
 (3) Die Bediensteten des Versicherungsträgers unterstehen dienstlich dem Vorstand. Der Obmann ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienste zu verfügen.
 (3a) Der (die) leitende Angestellte und der leitende Arzt (die leitende Ärztin) des Versicherungsträgers sowie deren ständige StellvertreterInnen sind im Wege einer öffentlichen Ausschreibung für jeweils fünf Jahre zu bestellen; Wiederbestellungen sind zulässig. Davon abweichende Vereinbarungen sind rechtsunwirksam.
+(3b) Ist ein Bediensteter (eine Bedienstete) des Versicherungsträgers mit einer Funktion nach Abs. 3a betraut worden, so darf er (sie) nach Ablauf der Befristung mit einem Dienstposten betraut werden, der mit einer Verschlechterung der Entgelt- oder sonstigen Arbeitsbedingungen verbunden ist.
 (4) Der leitende Angestellte und der leitende Arzt des Versicherungsträgers dürfen erst nach vorher eingeholter Zustimmung der Aufsichtsbehörde bestellt und entlassen werden.
 (4a) Für den leitenden Angestellten (die leitende Angestellte) und für den leitenden Arzt (die leitende Ärztin) des Versicherungsträgers darf jeweils nur ein ständiger Stellvertreter (eine ständige Stellvertreterin) bestellt werden.
 (5) Der Bedienstete hat beim Dienstantritt dem Obmann durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
@@ -4286,7 +4291,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40071106","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 298","id":"NOR40080780","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 298. (1) Es treten in Kraft:
@@ -4420,7 +4425,7 @@ dabei gilt § 119 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherun
 - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 116 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 107 Abs. 1 Z 3 BSVG).
 § 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2007 erfüllt sind. Ab 1. Jänner 2008 ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
-(13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mehr als die Hälfte der Beitragsmonate auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat.
+(13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 113 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat. Abweichend von Abs. 12 vorletzter Satz ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt.
 (Anm.: Abs. 13b aufgehoben durch BGBl. I Nr. 142/2004)
 (14) § 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,78 Steigerungspunkten ersetzt wird durch
 - 1. 1,96 Steigerungspunkte bei Stichtagen im Kalenderjahr 2004,
