@@ -53,12 +53,12 @@ Mautstrecken
 (3) Einnahmen, die der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Grund einer Ausnahmeregelung gemäß Abs. 2 entgehen, sind ihr vom Bund zu ersetzen, wenn die Ausnahmeregelung länger als 30 Tage gilt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40033301","since":"2003-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40074776","since":"2006-07-01","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 2. Teil
 Fahrleistungsabhängige Maut
 Mautpflicht
-§ 6. Die Benützung von Mautstrecken mit mehrspurigen Kraftfahrzeugen, deren höchstzulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, unterliegt der fahrleistungsabhängigen Maut.
+§ 6. Die Benützung von Mautstrecken mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, unterliegt der fahrleistungsabhängigen Maut. Mehrspurige Kraftfahrzeuge, die noch nie zum Verkehr zugelassen waren und ein Probefahrt- oder Überstellungskennzeichen führen, unterliegen der fahrleistungsabhängigen Maut, sofern ihr Eigengewicht mehr als 3,5 Tonnen beträgt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40074777","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
@@ -95,7 +95,7 @@ Mauttarife
 (7) Die Mauttarife haben den Bestimmungen des Artikels 7 Abs. 9 und 10 der Richtlinie 1999/62/EG zu entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40074779","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40074780","since":"2006-07-01","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 3. Teil
 Zeitabhängige Maut
@@ -149,7 +149,7 @@ Vignettenpreise
 (2) Die Mautordnung bedarf der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen. Die Genehmigung ist zu erteilen, wenn die Mautordnung den gesetzlichen Vorschriften entspricht und wenn sie den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit nicht zuwiderläuft.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40074782","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40074783","since":"2006-07-01","amended_by":"BGBl. I Nr. 26/2006"} -->
 
 Inhalt
 § 15. (1) Die Mautordnung hat zu enthalten:
