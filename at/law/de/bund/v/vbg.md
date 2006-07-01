@@ -904,19 +904,19 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 (4) Der Ersatz hat den dem Ausmaß der Dienstfreistellung entsprechenden laufenden Aktivitätsaufwand samt Nebenkosten für den Vertragsbediensteten zu umfassen.
 
 ## § 29k
-<!-- {"label":"§ 29k","id":"NOR40072732","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 29k","id":"NOR40080155","since":"2006-07-01","amended_by":"BGBl. I Nr. 117/2006"} -->
 
-Familienhospizfreistellung
-§ 29k. (1) Dem Vertragsbediensteten ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 29f Abs. 2 für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
+**Familienhospizfreistellung**
+§29k. (1) Dem Vertragsbediensteten ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des §29f Abs.2 für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
 - 1. Dienstplanerleichterung (zB Diensttausch, Einarbeitung),
 - 2. Herabsetzung der regelmäßigen Wochendienstzeit in dem von ihm beantragten prozentuellen Ausmaß unter anteiliger Kürzung seiner Bezüge oder
 - 3. gänzliche Dienstfreistellung gegen Entfall der Bezüge
-zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwiegereltern, Schwiegerkindern und Wahl- und Pflegeeltern zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§ 50c und 50d Abs. 1 und 2 BDG 1979 anzuwenden. Dem Vertragsbediensteten ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
+zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwiegereltern, Schwiegerkindern und Wahl- und Pflegeeltern sowie von Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§50c und 50d Abs.1 und 2 BDG1979 anzuwenden. Dem Vertragsbediensteten ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Vertragsbedienstete hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen der Personalstelle ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
 (3) Die Personalstelle hat über die vom Vertragsbediensteten beantragte Maßnahme innerhalb von fünf Arbeitstagen, über die Verlängerung innerhalb von zehn Arbeitstagen ab Einlangen des Ansuchens zu entscheiden.
-(4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl- oder Pflegekindern) des Vertragsbediensteten anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
-(5) Auf die Zeit der Herabsetzung der regelmäßigen Wochendienstzeit nach Abs. 1 Z 2 ist § 12e Abs. 1 GehG und auf die Zeit der gänzlichen Dienstfreistellung nach Abs. 1 Z 3 sind § 12c Abs. 4 GehG und § 29c Abs. 2 anzuwenden.
-(6) Die Abs. 1 bis 5 sind abweichend von § 1 auf alle vertraglichen Bediensteten des Bundes anzuwenden.
+(4) Die Abs.1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt) des Vertragsbediensteten anzuwenden. Abweichend von Abs.1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
+(5) Auf die Zeit der Herabsetzung der regelmäßigen Wochendienstzeit nach Abs.1 Z2 ist §12e Abs.1 GehG und auf die Zeit der gänzlichen Dienstfreistellung nach Abs.1 Z3 sind §12c Abs.4 GehG und §29c Abs.2 anzuwenden.
+(6) Die Abs.1 bis 5 sind abweichend von §1 auf alle vertraglichen Bediensteten des Bundes anzuwenden.
 
 ## § 29l
 <!-- {"label":"§ 29l","id":"NOR40031223","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1086,7 +1086,7 @@ Allgemeines
 (3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme der §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50d BDG 1979 bezieht, §§ 21 bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40047680","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 36b","id":"NOR40080156","since":"2006-07-01","amended_by":"BGBl. I Nr. 117/2006"} -->
 
 Rechte des Verwaltungspraktikanten
 § 36b. (1) Dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt 50% des Monatsentgelts eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2 oder v3, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzunehmen:
@@ -1096,6 +1096,7 @@ Rechte des Verwaltungspraktikanten
 (2) Außer dem monatlichen Ausbildungsbeitrag gebührt dem Verwaltungspraktikanten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50% des Ausbildungsbeitrages und der Kinderzulage, die ihm für den Monat der Auszahlung zustehen. Steht der Verwaltungspraktikant während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuss des vollen Ausbildungsbeitrages und der vollen Kinderzulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Beendigung des Verwaltungspraktikums jedenfalls der Monat des Ausscheidens.
 (3) Gebührt der Ausbildungsbeitrag nur für einen Teil des Monats, so entfällt auf jeden Kalendertag der verhältnismäßige Teil des monatlichen Ausbildungsbeitrages.
 (4) Hinsichtlich der Ansprüche bei Verhinderung an der Teilnahme durch Unfall oder Krankheit ist § 24 Abs. 1 mit der Maßgabe anzuwenden, dass ein Anspruch auf den Ausbildungsbeitrag nach Abs. 1 und die Kinderzulage bis zur Dauer von höchstens 28 Kalendertagen besteht.
+(4a) Dem Verwaltungspraktikanten gebührt ein Fahrtkostenzuschuss nach Maßgabe des § 20b GehG. Der Anspruch auf Fahrtkostenzuschuss kann immer nur für Zeiträume bestehen, für die ein Ausbildungsbeitrag gebührt.
 (5) Für Verwaltungspraktikanten gilt die Reisegebührenvorschrift 1955 nach Maßgabe der für Vertragsbedienstete der Gebührenstufe 1 geltenden Bestimmungen.
 (6) Der Verwaltungspraktikant hat für ein Verwaltungspraktikum in der Dauer von zwölf Monaten Anspruch auf Freistellung im Ausmaß von 200 Stunden, wobei in den ersten sechs Monaten des Verwaltungspraktikums der Verbrauch des Freistellungsanspruches 16 Stunden für jeden begonnenen Kalendermonat nicht übersteigen darf.
 § 27e Abs. 1 und §§ 27g bis 28 sind mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt.
