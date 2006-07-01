@@ -33,9 +33,9 @@ Begriffsbestimmungen
 (3) Im übrigen gelten die Begriffsbestimmungen des § 1 Z 8 bis 16 und des § 2 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, in der jeweils geltenden Fassung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12114498","since":"1998-04-16","amended_by":"BGBl. II Nr. 121/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40079303","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
 
-Meldung von Bauarbeiten
+**Meldung von Bauarbeiten**
 § 3. (1) Dem zuständigen Arbeitsinspektorat ist nachweislich Meldung zu erstatten, wenn Bauarbeiten im Sinne dieser Verordnung ausgeführt werden, die voraussichtlich länger als fünf Arbeitstage dauern.
 (2) Von der Meldepflicht nach Abs. 1 ausgenommen sind Glaser-, Maler-, Anstreicher-, Fliesenleger-, Estrich-, Isolier-, Gas-, Wasser-, Heizungs-, Lüftungs- und Elektroinstallationsarbeiten, soweit diese Arbeiten im Gebäude ausgeführt werden.
 (3) Meldungen nach Abs. 1 haben zu enthalten:
@@ -47,7 +47,7 @@ Meldung von Bauarbeiten
 (4) Werden die Bauarbeiten von mehreren Arbeitgebern unmittelbar aufeinanderfolgend ausgeführt, obliegt die Meldepflicht jenem Arbeitgeber, der als erster auf der Baustelle mit gemäß Abs. 1 meldepflichtigen Bauarbeiten beginnt.
 (5) Abweichend von Abs. 4 müssen
 - 1. Arbeiten in Behältern, Gruben, Schächten, Kanälen oder Rohrleitungen, für die gemäß § 120 Abs. 1 und 2 Schutzmaßnahmen schriftlich angeordnet werden müssen,
-- 2. Arbeiten an mit schwach gebundenen Asbestprodukten beschichteten Bauteilen gemäß § 124 Abs. 4,
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 242/2006)
 - 3. Arbeiten gemäß § 125 Abs. 2, bei denen Bleistaub frei wird,
 - 4. Sandstrahlarbeiten gemäß § 126,
 - 5. Arbeiten auf Dächern, bei denen die Absturzhöhe mehr als 5,00 m beträgt,
@@ -239,15 +239,15 @@ andere Maßnahmen festzulegen, die den Schutz der Arbeitnehmer sicherstellen.
 (4) Die vom Hersteller (Erzeuger) oder Vertreiber vorgeschriebenen Schutzmaßnahmen sind einzuhalten, dies gilt insbesondere für die Verwendung von Arbeitsstoffen, Betriebseinrichtungen und sonstigen mechanischen Einrichtungen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40054935","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40079304","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
 
-Allgemeine Bestimmungen über Arbeitsstoffe
-§ 19. (1) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
-(2) Arbeitsstoffe, die als Stoffe, Zubereitungen oder Fertigwaren vom Geltungsbereich des Chemikaliengesetzes 1996 - ChemG 1996, BGBl. I Nr. 53/1997 oder des Biozid-Produkte-Gesetzes - BiozidG, BGBl. I Nr. 105/2000, in der jeweils geltenden Fassung, erfaßt werden und die wegen ihrer gefährlichen Eigenschaften nach den Bestimmungen dieser Gesetze und der darauf beruhenden Verordnungen zu kennzeichnen sind, dürfen auf der Baustelle nur verwendet werden
+**Allgemeine Bestimmungen über Arbeitsstoffe**
+§19. (1) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
+(2) Arbeitsstoffe, die als Stoffe, Zubereitungen oder Fertigwaren vom Geltungsbereich des Chemikaliengesetzes1996 - ChemG1996, BGBl.I Nr.53/1997 oder des Biozid-Produkte-Gesetzes - BiozidG, BGBl.I Nr.105/2000, in der jeweils geltenden Fassung, erfaßt werden und die wegen ihrer gefährlichen Eigenschaften nach den Bestimmungen dieser Gesetze und der darauf beruhenden Verordnungen zu kennzeichnen sind, dürfen auf der Baustelle nur verwendet werden
 - 1. in gekennzeichneten Originalbehältnissen oder
 - 2. in sonstigen geeigneten Behältnissen, die nach den genannten Rechtsvorschriften gekennzeichnet sind.
 (3) Abgesaugte Gase, Dämpfe oder Stäube sind so abzuleiten, daß Arbeitnehmer nicht gefährdet sind. Absaugeanlagen sind nach Bedarf zu reinigen.
-(4) Vor der erstmaligen Inbetriebnahme von Absaugeanlagen gemäß § 21 Abs. 3 und § 98 Abs. 8 ist deren Wirksamkeit durch Messungen nachzuweisen. Die Messungen sind von einer fachkundigen Person durchzuführen. Die Absaugeanlagen dürfen erst in Betrieb genommen werden, wenn der Nachweis der Wirksamkeit, zB im Rahmen eines Probebetriebes, erbracht wird. Absaugeanlagen sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über das Ergebnis der Messungen und Prüfungen sind Vormerke zu führen.
+(4) (Anm.: aufgehoben durch BGBl.II Nr.242/2006)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40054936","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
@@ -1301,14 +1301,14 @@ vorhanden sind.
 (2) Die bei Bau- und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr beschäftigten Arbeitnehmer müssen mit geeigneter Warnbekleidung ausgestattet sein.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12108540","since":"1995-01-01"} -->
+<!-- {"label":"§ 110","id":"NOR40079305","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
 
-16. ABSCHNITT
-Abbrucharbeiten
-Vorbereitende Maßnahmen
+**16. ABSCHNITT**
+**Abbrucharbeiten**
+**Vorbereitende Maßnahmen**
 § 110. (1) Vor Durchführung von Abbrucharbeiten muß der Bauzustand des abzubrechenden Objektes und der angrenzenden Nachbarobjekte von einer fachkundigen Person untersucht werden. Die Untersuchung des abzubrechenden Objektes hat sich insbesonders auf die konstruktiven Gegebenheiten, die statischen Verhältnisse, die Art und den Zustand der Bauteile und Baustoffe sowie die Art und Lage von Leitungen und sonstigen Einbauten zu erstrecken. Die fachkundige Person muß über die jeweils erforderlichen Kenntnisse, insbesondere auf dem Gebiet der Statik, verfügen und praktische Erfahrungen besitzen.
 (2) Sind im abzubrechenden Objekt gesundheitsgefährdende, brandgefährliche oder explosionsgefährliche Arbeitsstoffe gelagert, müssen diese Stoffe vor Beginn der Abbrucharbeiten sachgemäß aus dem Objekt entfernt werden.
-(3) Sind im abzubrechenden Objekt Bauteile mit schwachgebundenen Asbestprodukten, wie Spritzasbest, versehen, sind vor dem Abbruch dieser Bauteile die Asbestprodukte gemäß § 124 zu entfernen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 242/2006)
 (4) Die fachkundige Person hat eine schriftliche Abbruchanweisung zu erstellen. Eine schriftliche Abbruchanweisung ist nicht erforderlich, wenn für die Abbrucharbeiten keine besonderen Sicherungsmaßnahmen oder Anweisungen notwendig sind.
 (5) Die schriftliche Abbruchanweisung nach Abs. 4 muß insbesondere nachstehende Angaben enthalten:
 - 1. Umfang, Reihenfolge und Art der Abbrucharbeiten und der dabei erforderlichen Sicherheitsmaßnahmen,
@@ -1459,25 +1459,6 @@ beträgt.
 § 123. (1) Wird im Bereich von Deponien in unter Niveau gelegenen Einrichtungen gemäß § 120 Abs. 1 gearbeitet, müssen zusätzlich zu den Maßnahmen nach §§ 120 und 122 geeignete Warneinrichtungen vorhanden sein, die ein optisches und akustisches Warnsignal geben, wenn ein Sauerstoffgehalt unter 17% vorliegt.
 (2) In Einrichtungen nach Abs. 1 darf nur die für die Arbeitsdurchführung unbedingt notwendige Zahl von Arbeitnehmern eingesetzt werden. Ein Arbeitnehmer allein darf nicht beschäftigt sein.
 (3) Die in Einrichtungen nach Abs. 1 tätigen Arbeitnehmer sind mit geeigneten Atemschutzgeräten für die Selbstrettung auszustatten.
-
-## § 124
-<!-- {"label":"§ 124","id":"NOR12108554","since":"1995-01-01"} -->
-
-Arbeiten mit Asbest
-§ 124. (1) Die Verwendung von Asbest ist nicht zulässig, soweit nicht eine Ausnahme nach der Asbestverordnung, BGBl. Nr. 324/1990, besteht.
-(2) Bauteile aus Asbestzement dürfen nur mit Handgeräten oder mit geeigneten, langsam laufenden, die Entstehung von Feinstaub möglichst vermeidenden Arbeitsgeräten, oder mit Arbeitsgeräten, die mit geeigneten filternden Absaugungen versehen sind, oder mit Arbeitsgeräten, die im Naßverfahren arbeiten, bearbeitet werden. Das Schneiden mittels Trennscheibe ist verboten.
-(3) Bauteile aus Asbestzement müssen möglichst zerstörungsfrei im Ganzen demontiert werden. Ist das Entstehen von Bruchstücken unvermeidlich, sind diese in reißfesten Behältern, wie Säcken, zu sammeln und ohne Staubentwicklung abzutransportieren.
-(4) Vor der Durchführung von Arbeiten an mit Spritzasbest oder sonstigen schwach gebundenen Asbestprodukten beschichteten Bauteilen, wie bei Abtrage- oder Sanierungsarbeiten, ist von einer fachkundigen Person ein schriftlicher Arbeitsplan zu erstellen, in dem der Arbeitsablauf, die Baustelleneinrichtung und die Arbeitsdurchführung sowie die erforderlichen Schutzmaßnahmen festgelegt werden.
-(5) Bei Arbeiten nach Abs. 4 ist der Arbeitsbereich abzugrenzen, entsprechende Warnschilder sind aufzustellen. Der Arbeitsbereich ist dicht abzuschotten und darf, mit Ausnahme von Arbeiten geringen Umfangs, bei denen jede Berührung der asbesthaltigen Bauteile vermieden ist, nur über eine Schleusenanlage betreten werden.
-(6) Bei Arbeiten nach Abs. 4 sind die beschichteten Bauteile vor dem Abtragen mit Wasser zu durchfeuchten und während des Abtragens feucht zu halten. Die entstehenden Stäube sind möglichst unmittelbar an der Entstehungsstelle mittels geeigneter Geräte abzusaugen. Im Arbeitsbereich ist ein Unterdruck von mindestens 20 Pa aufrechzuerhalten. Die Raumluft ist aus dem Arbeitsbereich abzusaugen und über geeignete Filter ins Freie abzuführen.
-(7) Die mit den Abtrage- oder Sanierungsarbeiten nach Abs. 4 beschäftigten Arbeitnehmer müssen
-- 1. mit Frischluftgeräten oder motorunterstützten Filtergeräten mit geeigneten Partikelfiltern unter Verwendung von Vollmasken,
-- 2. mit einteiligen Schutzanzügen mit Kapuze,
-- 3. mit Schutzhandschuhen, und
-- 4. mit Gummistiefeln oder Überschuhen
-ausgerüstet sein.
-(8) Nach Beendigung der Arbeiten nach Abs. 4 ist noch im Arbeits- oder Schleusenbereich der den Schutzanzügen anhaftende Staub abzuwaschen oder abzusaugen. In der Schleuse ist für je höchstens fünf Arbeitnehmer die gleichzeitig ihre Arbeit beenden, eine Dusche vorzusehen.
-(9) Abs. 5 bis 8 gilt nicht für Arbeiten geringen Umfangs, bei denen jede Berührung der asbesthaltigen Bauteile vermieden ist.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR12108555","since":"1995-01-01"} -->
@@ -1786,11 +1767,11 @@ Unterweisung
 (3) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als fünf Tage beschäftigt, finden die §§ 32 bis 41 dieser Verordnung keine Anwendung. Der Arbeitgeber hat jedoch im gebotenem Umfang unter Berücksichtigung der örtlichen Gegebenheiten für notwendige Maßnahmen im Sinn der §§ 32 bis 41 dieser Verordnung zu sorgen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40045004","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
+<!-- {"label":"§ 159","id":"NOR40079306","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
 
-VI. HAUPTSTÜCK
-Schluß- und Übergangsbestimmungen
-Auflegen von Vorschriften, Vormerken und Nachweisen
+**VI. HAUPTSTÜCK**
+**Schluß- und Übergangsbestimmungen**
+**Auflegen von Vorschriften, Vormerken und Nachweisen**
 § 159. (1) Der Arbeitgeber hat auf Baustellen einen Abdruck dieser Verordnung sowie eine Abschrift der mit Bescheid vorgeschriebenen Bedingungen und Auflagen sowie der erteilten Aufträge an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle, wie im Aufenthaltsraum, aufzulegen, sofern er auf dieser Baustelle Arbeitnehmer mehr als fünf Arbeitstage beschäftigt.
 (2) Die in dieser Verordnung vorgeschriebenen Vormerke über Prüfungen müssen auf der Baustelle zur Einsichtnahme aufliegen.
 (3) Auf der Baustelle müssen weiters zur Einsichtnahme aufliegen:
@@ -1799,7 +1780,7 @@ Auflegen von Vorschriften, Vormerken und Nachweisen
 - 3. Auskünfte gemäß § 11.
 (4) Sofern ein Arbeitgeber auf einer Baustelle Arbeitnehmer länger als fünf Arbeitstage beschäftigt, müssen auf der Baustelle weiters zur Einsichtnahme aufliegen:
 - 1. Nachweise und Berechnungen gemäß §§ 45 Abs. 8, 50 Abs. 3, 52 Abs. 6, 53 Abs. 2, 56 Abs. 3 und 4, 65 Abs. 7, 68 Abs. 3, 69 Abs. 5, 71 Abs. 2, 82 Abs. 2 und 154 Abs. 5,
-- 2. Anweisungen und Zeichnungen gemäß §§ 65 Abs. 7, 82 Abs. 8, 85 Abs. 1, 110 Abs. 4, 120 Abs. 2, 124 Abs. 4 und 130 Abs. 3,
+- 2. Anweisungen und Zeichnungen gemäß §§ 65 Abs. 7, 82 Abs. 8, 85 Abs. 1, 110 Abs. 4, 120 Abs. 2 und 130 Abs. 3,
 - 3. Bewilligungen gemäß § 5 Abs. 5,
 - 4. Vormerke über Übungen und Messungen gemäß §§ 25 Abs. 5, 46 Abs. 3, 96 Abs. 5, 105 Abs. 3 und 106 Abs. 2,
 - 5. Brandalarmpläne und Brandschutzordnungen gemäß § 46 Abs. 2 und
