@@ -94,24 +94,22 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (2) Daselbst ist auch festzusetzen, daß die Übertragung von Geschäftsanteilen der Zustimmung der Gesellschaft bedarf.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12022995","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 9","id":"NOR40078407","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-§ 9.
+**§ 9.**
 (1) Die Eintragung der Gesellschaft in das Firmenbuch kann nur auf Grund einer Anmeldung erfolgen, die von sämtlichen Geschäftsführern unterzeichnet ist.
 (2) Der Anmeldung sind beizuschließen:
 - 1. der Gesellschaftsvertrag in notarieller Ausfertigung;
-- 2. eine von den Anmeldenden unterfertigte Liste der Gesellschafter, die deren Namen, bei natürlichen Personen auch ihr Geburtsdatum, gegebenenfalls ihre Firmenbuchnummer, die für Zustellungen maßgebliche Anschrift sowie den Betrag der übernommenen Stammeinlagen und der darauf geleisteten Einzahlungen enthält;
-- 3. ein Verzeichnis der Geschäftsführer mit Angabe ihres Namens, Geburtsdatums, ihrer Vertretungsbefugnis, der für Zustellungen maßgeblichen Anschrift und, falls diese nicht im Gesellschaftsvertrag bestellt sind, der Nachweis ihrer Bestellung in beglaubigter Form;
-- 4. soweit ein Aufsichtsrat bestellt ist, ein Verzeichnis seiner Mitglieder mit Angabe ihres Namens und Geburtsdatums.
+- 2. die Urkunden über die Bestellung der Geschäftsführer und gegebenenfalls des Aufsichtsrats in beglaubigter Form.
 (3) Zugleich mit der Anmeldung haben die Geschäftsführer ihre Unterschrift vor dem Registergerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12040498","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40078408","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 10.
 (1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 70 Euro eingezahlt sein; soweit auf eine Stammeinlage weniger als 70 Euro bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 17 500 Euro eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
 (2) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift bei einem Kreditinstitut im Inland oder der Österreichischen Postsparkasse auf ein Konto der Gesellschaft oder der Geschäftsführer zur deren freien Verfügung eingezahlt werden. Forderungen der Geschäftsführer aus diesen Einzahlungen gegen Kreditinstitute und die Österreichische Postsparkasse gelten als Forderungen der Gesellschaft.
-(3) In der Anmeldung ist die Erklärung abzugeben, daß die bar zu leistenden Stammeinlagen in dem aus der Liste ersichtlichen Betrag bar eingezahlt sind und daß die eingezahlten Beträge sowie die Vermögensgegenstände, die nach dem Gesellschaftsvertrag nicht bar auf die Stammeinlagen zu leisten sind, sich in der freien Verfügung der Geschäftsführer befinden. Es ist nachzuweisen, daß die Geschäftsführer in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt sind. Der Nachweis der Einzahlung der in bar zu leistenden Einlagen ist jedenfalls durch Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist dies nach Art und Höhe der Beträge nachzuweisen.
+(3) In der Anmeldung ist die Erklärung abzugeben, daß die bar zu leistenden Stammeinlagen in dem eingeforderten Betrag bar eingezahlt sind und daß die eingezahlten Beträge sowie die Vermögensgegenstände, die nach dem Gesellschaftsvertrag nicht bar auf die Stammeinlagen zu leisten sind, sich in der freien Verfügung der Geschäftsführer befinden. Es ist nachzuweisen, daß die Geschäftsführer in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt sind. Der Nachweis der Einzahlung der in bar zu leistenden Einlagen ist jedenfalls durch Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist dies nach Art und Höhe der Beträge nachzuweisen.
 (4) Für einen durch falsche Angaben verursachten Schaden haften die Geschäftsführer der Gesellschaft persönlich zur ungeteilten Hand.
 (5) Diese Ersatzansprüche verjähren in fünf Jahren von der Eintragung der Gesellschaft an.
 (6) Vergleiche und Verzichtleistungen hinsichtlich solcher Ansprüche haben keine rechtliche Wirkung, soweit der Ersatz zur Befriedigung der Gläubiger erforderlich ist.
@@ -341,9 +339,9 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (2) Nur für einen im voraus begrenzten Zeitraum können durch Gesellschafterbeschluß einzelne Aufsichtsratsmitglieder zu Vertretern von behinderten Geschäftsführern bestellt werden. In dieser Zeit dürfen sie keine Tätigkeit als Aufsichtsratsmitglied ausüben. Das Wettbewerbsverbot für Geschäftsführer gilt für sie nicht.
 
 ## § 30f
-<!-- {"label":"§ 30f","id":"NOR12023023","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30f","id":"NOR40078411","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-§ 30f. (1) Die Geschäftsführer haben jede Neubestellung und Abberufung von Aufsichtsratsmitgliedern unverzüglich mit den Angaben nach § 9 Abs. 2 Z 4 zur Eintragung in das Firmenbuch anzumelden.
+§ 30f. (1) Die Geschäftsführer haben jede Neubestellung und Abberufung von Aufsichtsratsmitgliedern unverzüglich mit Angabe deren Namen und Geburtsdatum zur Eintragung in das Firmenbuch anzumelden.
 (2) § 26 Abs. 2 gilt sinngemäß.
 
 ## § 30g
@@ -602,13 +600,11 @@ Erhöhung des Stammkapitals.
 (6) Die §§ 6, 6a, 10 und 10a sind auf die Erhöhung des Stammkapitals sinngemäß anzuwenden; bei Kapitalerhöhungen mit Sacheinlagen kann der Beschluß nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß angekündigt worden ist.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12023052","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 53","id":"NOR40078412","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-§ 53.
+**§ 53.**
 (1) Der Beschluß auf Erhöhung des Stammkapitals ist zum Firmenbuch anzumelden, sobald das erhöhte Stammkapital durch Übernahme der Stammeinlagen gedeckt und deren Einzahlung erfolgt ist.
-(2) Der Anmeldung sind beizuschließen:
-- 1. die Übernahmserklärungen in notarieller Ausfertigung oder in beglaubigter Abschrift;
-- 2. eine von den Anmeldenden unterschriebene Liste der Übernehmer der neuen Stammeinlagen, worin der Betrag der von jedem übernommenen Stammeinlage und der darauf geleisteten Einzahlung, ferner bei Übernahme einer neuen Stammeinlage durch einen bisherigen Gesellschafter überdies der gegenwärtige Gesamtbetrag der von demselben übernommenen Stammeinlage anzugeben ist.
+(2) Der Anmeldung sind die Übernahmserklärungen in notarieller Ausfertigung oder in beglaubigter Abschrift beizuschließen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12040503","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
@@ -629,15 +625,14 @@ Herabsetzung des Stammkapitals.
 (2) Die Geschäftsführer haben unverzüglich, nachdem sie von der Eintragung benachrichtigt worden sind, die beabsichtigte Herabsetzung des Stammkapitals in den Bekanntmachungsblättern zu veröffentlichen. Hiebei ist bekanntzugeben, daß die Gesellschaft allen Gläubigern, deren Forderungen am Tage der letzten Veröffentlichung dieser Mitteilung bestehen, auf Verlangen Befriedigung oder Sicherstellung zu leisten bereit sei, und daß Gläubiger, die sich nicht binnen drei Monaten von dem bezeichneten Tag an bei der Gesellschaft melden, als der beabsichtigten Herabsetzung des Stammkapitals zustimmend erachtet würden. Bekannten Gläubigern ist diese Mitteilung unmittelbar zu machen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12023055","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 56","id":"NOR40078414","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-§ 56.
+**§ 56.**
 (1) Die durch Herabsetzung des Stammkapitals bewirkte Abänderung des Gesellschaftsvertrages kann erst nach Ablauf der für die Anmeldung der Gläubiger bestimmten Frist zum Firmenbuch angemeldet werden.
 (2) Der Anmeldung sind beizuschließen:
 - 1. der Nachweis, daß die in § 55, Absatz 2, vorgeschrieben Veröffentlichung erfolgt ist;
 - 2. der Nachweis, daß die Gläubiger, die sich gemeldet haben, befriedigt oder sichergestellt sind;
-- 3. die Erklärung, daß sämtlichen bekannten Gläubigern die Mitteilung im Sinne des § 55, Absatz 2 gemacht worden ist und daß sich andere als die befriedigten oder sichergestellten Gläubiger innerhalb der Frist nicht gemeldet haben;
-- 4. eine auf Grund des Herabsetzungsbeschlusses richtiggestellte Liste der Gesellschafter (§ 26 Abs. 1).
+- 3. die Erklärung, daß sämtlichen bekannten Gläubigern die Mitteilung im Sinne des § 55, Absatz 2 gemacht worden ist und daß sich andere als die befriedigten oder sichergestellten Gläubiger innerhalb der Frist nicht gemeldet haben.
 (3) Ist der Nachweis der Befriedigung oder Sicherstellung von Gläubigern oder die Erklärung über das Ergebnis des Aufgebotsverfahrens falsch, so haften sämtliche Geschäftsführer den Gläubigern, betreffs deren eine falsche Angabe gemacht wurde, für den ihnen dadurch verursachten Schaden zur ungeteilten Hand bis zu dem Betrage, für den aus dem Gesellschaftsvermögen Befriedigung nicht erlangt werden konnte.
 (4) Den Geschäftsführer, der beweist, daß er die Unrichtigkeit des Nachweises oder der Erklärung ungeachtet der Anwendung der Sorgfalt eines ordentlichen Geschäftsmannes nicht gekannt habe, trifft diese Haftung nicht.
 
@@ -896,15 +891,15 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 (3) Kommen die Geschäftsführer einer an sie ergangenen Aufforderung des Gerichtes zur Erstattung der ihnen obliegenden Anmeldung der Auflösung nicht nach, so ist die Aufforderung unter Bestimmung einer Frist mit dem Beisatze zu wiederholen, daß nach Ablauf der Frist die Auflösung unter gleichzeitiger Ernennung der Liquidatoren durch das Gericht von Amts wegen eingetragen würde. Vor Eintragung der Auflösung und Ernennung der Liquidatoren hat das Gericht die Geschäftsführer und nach Ermessen auch einen oder mehrere der mit der Geschäftsführung nicht betrauten Gesellschafter zu vernehmen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12040506","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 89","id":"NOR40078416","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-Zweiter Abschnitt.
-Liquidation.
-§ 89.
+**Zweiter Abschnitt.**
+**Liquidation.**
+**§ 89.**
 (1) Der Auflösung der Gesellschaft hat, wenn das Gesetz nichts anderes bestimmt, die Liquidation zu folgen.
 (2) Als Liquidatoren treten die Geschaftsführer ein, wenn nicht durch den Gesellschaftsvertrag oder einen Beschluß der Gesellschafter eine oder mehrere andere Personen dazu bestellt werden. Doch kann das Handelsgericht auch außer dem Falle des § 88 Abs. 3 auf Antrag des Aufsichtsrates oder auf Antrag von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von 700 000 Euro oder eine im Gesellschaftsvertrag festgelegte geringere Höhe erreichen, aus wichtigen Gründen neben diesen oder an deren Stelle andere Liquidatoren ernennen.
 (3) Gerichtlich ernannte Liquidatoren können aus wichtigen Gründen durch das Gericht, Liquidatoren, die nicht von dem Gerichte ernannt sind, durch Beschluß der Gesellschafter und unter den Voraussetzungen des Absatzes 2 auch durch das Gericht jederzeit abberufen werden.
-(4) Die ersten Liquidatoren sowie ihre Vertretungsbefugnis sind durch die Geschäftsführer, jeder Wechsel der Liquidatoren und jede Änderung ihrer Vertretungsbefugnis sind durch die Liquidatoren zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung sind die Urkunden über die Bestellung oder Abberufung sowie über die Vertretungsbefugnis in Urschrift oder öffentlich beglaubigter Abschrift für das Gericht des Sitzes der Gesellschaft beizufügen. Die Eintragung der gerichtlichen Ernennung oder Abberufung von Liquidatoren in das Firmenbuch erfolgt von Amts wegen.
+(4) Die ersten Liquidatoren sowie ihre Vertretungsbefugnis, jeder Wechsel der Liquidatoren und jede Änderung ihrer Vertretungsbefugnis sind durch die Liquidatoren zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung sind die Urkunden über die Bestellung oder Abberufung sowie über die Vertretungsbefugnis in Urschrift oder öffentlich beglaubigter Abschrift für das Gericht des Sitzes der Gesellschaft beizufügen. Die Eintragung der gerichtlichen Ernennung oder Abberufung von Liquidatoren in das Firmenbuch erfolgt von Amts wegen.
 (5) Das in § 24 für die Geschäftsführer ausgesprochene Verbot findet auf die Liquidatoren keine Anwendung.
 
 ## § 90
@@ -1067,7 +1062,7 @@ Haftung mit Sitz im Ausland
 (Anm.: aufgehoben durch Art. III Z 17 BGBl. Nr. 475/1990)
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40021078","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 122","id":"NOR40078417","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 122. (1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Geschäftsführer, Mitglied des Aufsichtsrates, Beauftragter oder Liquidator
 - 1. in Berichten, Darstellungen und Übersichten betreffend die Gesellschaft oder mit ihr verbundene Unternehmen, die an die Öffentlichkeit oder an die Gesellschafter gerichtet sind, wie insbesondere Jahresabschluss (Konzernabschluss) und Lagebericht
@@ -1078,16 +1073,16 @@ Haftung mit Sitz im Ausland
 - 5. in Berichten, Darstellungen und Übersichten an den Aufsichtsrat oder seinen Vorsitzenden
 die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erhebliche Umstände, auch wenn sie nur einzelne Geschäftsfälle betreffen, unrichtig wiedergibt, verschleiert oder verschweigt.
 (2) Ebenso ist zu bestrafen, wer
-- 1. als Geschäftsführer in den zum Zweck der Eintragung der Gesellschaft oder der Eintragung der Erhöhung oder Herabsetzung des Stammkapitals nach den §§ 9 Abs. 2 Z 2, 10 Abs. 3, 53 Abs. 2 Z 2 oder 56 Abs. 2 abzugebenden Erklärungen falsche Angaben macht oder erhebliche Umstände verschweigt,
+- 1. als Geschäftsführer in den zum Zweck der Eintragung der Gesellschaft oder der Eintragung der Erhöhung oder Herabsetzung des Stammkapitals nach den § 10 Abs. 3 oder § 56 Abs. 2 abzugebenden Erklärungen falsche Angaben macht oder erhebliche Umstände verschweigt,
 - 2. als Geschäftsführer oder Liquidator bei Angaben nach § 26 die Vermögenslage unrichtig wiedergibt oder erhebliche Umstände verschweigt oder
 - 3. als Geschäftsführer oder Liquidator einen gemäß § 28a Abs. 1 angesichts einer drohenden Gefährdung der Liquidität der Gesellschaft gebotenen Sonderbericht nicht erstattet.
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40021730","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 125","id":"NOR40078420","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 125.
-§ 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
+§ 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 bis 4 UGB ist anzuwenden.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40078422","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->

@@ -237,14 +237,14 @@ Allgemeines
 (2) Sacheinlagen müssen sofort in vollem Umfang bewirkt werden. Der Wert muß den Ausgabebetrag der Aktien erreichen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40052989","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40078426","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 29. Inhalt der Anmeldung
 (1) In der Anmeldung ist die Erklärung abzugeben, daß die Voraussetzungen des § 28 Abs. 2 und des § 28a erfüllt sind; dabei sind der Betrag, zu dem die Aktien ausgegeben werden, und der darauf eingezahlte Betrag anzugeben. Es ist nachzuweisen, daß der Vorstand in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt ist. Dieser Nachweis ist stets durch Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist diese nach Art und Höhe der Beträge nachzuweisen. In der Anmeldung sind ferner das Geburtsdatum und die Vertretungsbefugnis der Vorstandsmitglieder anzugeben.
 (2) Der Anmeldung sind beizufügen:
 - 1. die Satzung und die Urkunden gemäß § 16 Abs. 2 und 22;
 - 2. im Fall der §§ 19 und 20 die Verträge, die den Festsetzungen zugrunde liegen oder zu ihrer Ausfüllung geschlossen sind, und eine Berechnung des der Gesellschaft zur Last fallenden Gründungsaufwands; in der Berechnung sind die Vergütungen nach Art und Höhe und die Empfänger einzeln anzuführen;
-- 3. die Urkunden über die Bestellung des Vorstands und des Aufsichtsrats sowie ein Verzeichnis der Aufsichtsratsmitglieder mit Angabe ihres Namens und Geburtsdatums;
+- 3. die Urkunden über die Bestellung des Vorstands und des Aufsichtsrats;
 - 4. der Gründungsbericht und die Prüfungsberichte der Mitglieder des Vorstands und des Aufsichtsrats sowie der Gründungsprüfer nebst ihren urkundlichen Unterlagen;
 - 5. wenn es für den Gegenstand des Unternehmens der behördlichen Genehmigung bedarf, die Genehmigungsurkunde.
 (3) Die Vorstandsmitglieder haben ihre Namensunterschrift zur Aufbewahrung beim Gericht zu zeichnen.
@@ -1689,10 +1689,10 @@ Die Abwickler haben unter Hinweis auf die Auflösung der Gesellschaft die Gläub
 (3) Das Wettbewerbsverbot des § 79 gilt für sie nicht.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12027455","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 210","id":"NOR40078428","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 210. Vertretung der aufgelösten Gesellschaft durch die Abwickler
-(1) Die Abwickler vertreten innerhalb ihres Geschäftskreises die Gesellschaft gerichtlich und außergerichtlich.
+(1) Die Abwickler vertreten die Gesellschaft gerichtlich und außergerichtlich.
 (2) Sind mehrere Abwickler bestellt, so sind, wenn in der Satzung oder bei ihrer Bestellung nichts anderes bestimmt ist, sämtliche Abwickler nur gemeinschaftlich zur Abgabe von Willenserklärungen und zur Zeichnung für die Gesellschaft befugt. In der Satzung oder bei der Bestellung kann auch bestimmt werden, daß einzelne Abwickler allein zur Vertretung der Gesellschaft befugt sein sollen; gleiches kann der Aufsichtsrat bestimmen, wenn die Satzung oder ein Beschluß der Hauptversammlung ihn hiezu ermächtigt hat. Die Abwickler können durch Beschluß einzelne von ihnen zur Vornahme bestimmter Geschäfte oder bestimmter Arten von Geschäften ermächtigen. Ist eine Willenserklärung der Gesellschaft gegenüber abzugeben, so genügt die Abgabe gegenüber einem Abwickler.
 (3) Die Abwickler haben in der Weise zu zeichnen, daß sie der Firma einen die Abwicklung andeutenden Zusatz und ihre Namensunterschrift hinzufügen.
 (4) Dritten gegenüber ist eine Beschränkung der Vertretungsbefugnis der Abwickler unwirksam.
@@ -2148,10 +2148,10 @@ Gegenseitigkeit
 (4) Der Nennbetrag der Geschäftsanteile kann abweichend von dem Betrag festgesetzt werden, der auf die Aktien als anteiliger Betrag des Grundkapitals entfällt. Der abweichenden Festsetzung muß jeder Aktionär zustimmen, der durch sie gehindert wird, sich mit seinem gesamten Anteil zu beteiligen.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12038756","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 240","id":"NOR40078430","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 240. Anmeldung des Umwandlungsbeschlusses
-(1) Zugleich mit dem Umwandlungsbeschluß sind die Geschäftsführer zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung muß eine von den Anmeldenden unterfertigte Liste der Gesellschafter mit den Angaben nach § 9 Abs. 2 Z 2 GmbHG beigefügt sein. Soweit Aktionäre unbekannt sind, ist dies unter Bezeichnung der Aktienurkunde und des auf die Aktie entfallenden Geschäftsanteils anzugeben.
+(1) Zugleich mit dem Umwandlungsbeschluss sind die Geschäftsführer und die Gesellschafter zur Eintragung in das Firmenbuch anzumelden. Soweit Aktionäre unbekannt sind, ist dies unter Bezeichnung der Aktienurkunde und des auf die Aktie entfallenden Geschäftsanteils anzugeben.
 (2) Der Anmeldung ist die Bilanz beizufügen, die der Umwandlung zugrunde gelegt ist. § 220 Abs. 3 gilt sinngemäß.
 
 ## § 241
@@ -2280,11 +2280,11 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40021331","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 258","id":"NOR40078441","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 258. Zwangsstrafen
-(1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
-(2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 38, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
+(1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 bis 4 UGB ist anzuwenden.
+(2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR40021332","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
