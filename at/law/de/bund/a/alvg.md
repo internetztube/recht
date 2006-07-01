@@ -222,7 +222,7 @@ Anwartschaft
 (7) Wird nach einem Bezug von Weiterbildungsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40071316","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40095644","since":"2006-07-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -625,13 +625,13 @@ Fortbezug der Notstandshilfe
 (7) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung auch Personen den Zugang zum Übergangsgeld ermöglichen, die das gemäß Abs. 1 maßgebliche Anfallsalter erst nach Ablauf des Jahres 2006, jedoch vor Ablauf des Jahres 2009 erreichen. Voraussetzung dafür ist, dass auf Grund der Lage und Entwicklung des Arbeitsmarktes im betreffenden Jahr oder in den betreffenden Jahren noch ungünstige Beschäftigungsaussichten bestehen.
 
 ## Art. 2 § 40
-<!-- {"label":"Art. 2 § 40","id":"NOR40059662","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"Art. 2 § 40","id":"NOR40080846","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
-Abschnitt 4
-Krankenversicherung der Leistungsbezieher
+**Abschnitt 4**
+**Krankenversicherung der Leistungsbezieher**
 § 40. (1) Die Bezieher von Leistungen nach § 6 Z 1 bis 4 sowie 6 und 7 sind während des Leistungsbezuges bei der Gebietskrankenkasse ihres Wohnortes krankenversichert. Für diese Versicherung gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Krankenversicherung für Pflichtversicherte, soweit sich nicht aus den folgenden Bestimmungen Abweichendes ergibt.
 (2) Abweichend von Abs. 1 sind während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 2 lit. b oder c und eines auf diesem Arbeitslosengeldbezug beruhenden Notstandshilfebezuges sowie während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 5 Bezieher, die während ihres letzten anspruchsbegründenden Dienstverhältnisses bei der Versicherungsanstalt für Eisenbahnen und Bergbau krankenversichert waren, bei dieser Versicherungsanstalt, Bezieher, die während des letzten anspruchsbegründenden Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse krankenversichert.
-(3) Die Bezieher von Leistungen gemäß § 6 Z 1 bis 3, 6 und 7 sind überdies während der Zeit zwischen dem Ende der Anspruchsberechtigung auf die Leistungen der Krankenversicherung und dem Beginn (Wiederbeginn) des Anspruches auf eine Leistung gemäß § 6 Z 1 bis 3, 6 und 7 im Anschluss an die Schutzfrist des § 122 Abs. 2 Z 2 ASVG für längstens sieben Tage und in den übrigen Fällen für längstens 28 Tage in gleicher Weise wie während der Schutzfrist des § 122 Abs. 2 ASVG krankenversichert.
+(3) Die Bezieher von Leistungen gemäß § 6 Z 1 bis 3, 6 und 7 sind überdies während der Zeit zwischen dem Ende der Anspruchsberechtigung auf die Leistungen der Krankenversicherung und dem Beginn (Wiederbeginn) des Anspruches auf eine Leistung gemäß § 6 Z 1 bis 3, 6 und 7 bei fehlender Schutzfrist nach § 122 Abs. 2 Z 2 ASVG für längstens sechs Wochen in gleicher Weise wie während der Schutzfrist des § 122 Abs. 2 ASVG krankenversichert.
 
 ## Art. 2 § 40a
 <!-- {"label":"Art. 2 § 40a","id":"NOR12113424","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -640,9 +640,9 @@ Krankenversicherung der Leistungsbezieher
 § 40a. Während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme oder gemäß § 18 Abs. 8 infolge Teilnahme an einer Ausbildung im Rahmen der Arbeitsmarktförderung gelten die Bezieher von Arbeitslosengeld als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes. Gleiches gilt für Bezieher von Arbeitslosengeld (Notstandshilfe) während der Teilnahme an Maßnahmen gemäß § 12 Abs. 5. Abweichend von § 74 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt als Beitragsgrundlage das bezogene Arbeitslosengeld (Notstandshilfe). Abweichend von § 74 Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes werden die Beiträge aus den Mitteln der Arbeitslosenversicherung bestritten. Im übrigen gilt § 42 Abs. 4 sinngemäß. Die vorstehenden Bestimmungen gelten für Bezieher von Weiterbildungsgeld gemäß § 26 Abs. 1 Z 1 mit der Maßgabe, daß als Beitragsgrundlage das bezogene Weiterbildungsgeld gilt.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR12113425","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR40080847","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
-§ 41. (1) Das Krankengeld gebührt in der Höhe des letzten Leistungsbezuges nach diesem Bundesgesetz. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld vorangeht. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
+§ 41. (1) Das Krankengeld gebührt in der Höhe des letzten Leistungsbezuges nach diesem Bundesgesetz. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld vorangeht. Wenn es für die Bezieherinnen einer Notstandshilfe günstiger ist, ist das Wochengeld mit der Maßgabe nach § 162 Abs. 3 ASVG zu berechnen, dass für Zeiten des Bezuges einer Leistung nach dem KBGG, diesem Bundesgesetz oder dem Karenzgeldgesetz die jeweils bezogene Leistung als Arbeitsverdienst heranzuziehen ist. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
 (2) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gelten die Leistungen nach diesem Bundesgesetz als Entgelt.
 (3) Leistungsbeziehern, die während des Bezuges von Leistungen nach diesem Bundesgesetz erkranken oder sich in Anstaltspflege befinden, gebührt, wenn sie in den ersten drei Tagen auf Grund der für die Krankenversicherung maßgebenden Bestimmungen kein Krankengeld erhalten, die bisher bezogene Leistung für diese Zeit.
 (4) Leistungen der Krankenversicherung werden direkt getragen, wenn
