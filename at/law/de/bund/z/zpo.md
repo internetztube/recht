@@ -4253,176 +4253,398 @@ Die Bestimmungen des §. 573 sind auch dann anzuwenden, wenn ein Bestandvertrag 
 Die Bestimmungen dieses Abschnittes finden auch auf die im §. 1103 a. b. G. B. bezeichneten Verträge Anwendung. Solche Verträge sind im Sinne dieses Gesetzes als Pachtverträge anzusehen.
 
 ## § 577
-<!-- {"label":"§ 577","id":"NOR40025839","since":"2001-12-22","amended_by":"BGBl. I Nr. 152/2001"} -->
+<!-- {"label":"§ 577","id":"NOR40072252","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-**Vierter Abschnitt.**
-Schiedsrichterliches Verfahren.
-Schiedsvertrag.
-§. 577.
-(1) Die Vereinbarung, dass die Entscheidung einer Rechtsstreitigkeit durch einen oder mehrere Schiedsrichter erfolgen solle (Schiedsvertrag), hat insoweit rechtliche Wirkung, als die Parteien über den Gegenstand des Streites einen Vergleich abzuschließen fähig sind.
-(2) In einem Schiedsvertrage kann auch wirksam vereinbart werden, dass aus einem bestimmten Rechtsverhältnisse künftig entstehende Streitigkeiten durch einen oder mehrere Schiedsrichter entschieden werden sollen.
-(3) Der Schiedsvertrag muss schriftlich errichtet werden oder in Telegrammen, Fernschreiben oder elektronischen Erklärungen enthalten sein, die die Parteien gewechselt haben.
+**Vierter Abschnitt**
+**Schiedsverfahren**
+**Erster Titel**
+**Allgemeine Bestimmungen**
+**Anwendungsbereich**
+§ 577. (1) Die Bestimmungen dieses Abschnitts sind anzuwenden, wenn der Sitz des Schiedsgerichts in Österreich liegt.
+(2) §§ 578, 580, 583, 584, 585, 593 Abs. 3 bis 6, §§ 602, 612 und 614 sind auch anzuwenden, wenn der Sitz des Schiedsgerichts nicht in Österreich liegt oder noch nicht bestimmt ist.
+(3) Solange der Sitz des Schiedsgerichts noch nicht bestimmt ist, besteht die inländische Gerichtsbarkeit für die im dritten Titel genannten gerichtlichen Aufgaben, wenn eine der Parteien ihren Sitz, Wohnsitz oder gewöhnlichen Aufenthalt in Österreich hat.
+(4) Die Bestimmungen dieses Abschnitts sind nicht auf Einrichtungen nach dem Vereinsgesetz zur Schlichtung von Streitigkeiten aus dem Vereinsverhältnis anwendbar.
 
 ## § 578
-<!-- {"label":"§ 578","id":"NOR12020724","since":"1898-01-01"} -->
+<!-- {"label":"§ 578","id":"NOR40072253","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 578.
-Richterliche Beamte dürfen, solange sie im richterlichen Dienste stehen, die Bestellung als Schiedsrichter nicht annehmen.
+**Gerichtliche Tätigkeit**
+§ 578. Das Gericht darf in den in diesem Abschnitt geregelten Angelegenheiten nur tätig werden, soweit dieser Abschnitt es vorsieht.
 
 ## § 579
-<!-- {"label":"§ 579","id":"NOR12020725","since":"1898-01-01"} -->
+<!-- {"label":"§ 579","id":"NOR40072254","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 579.
-Niemand ist verpflichtet, die Bestellung als Schiedsrichter anzunehmen. Aus triftigen Gründen kann der Schiedsrichter auch nach Annahme der Bestellung von der übernommenen Verpflichtung zurücktreten.
+**Rügepflicht**
+§ 579. Hat das Schiedsgericht einer Verfahrensbestimmung dieses Abschnitts, von der die Parteien abweichen können, oder einem vereinbarten Verfahrenserfordernis des Schiedsverfahrens nicht entsprochen, so kann eine Partei den Mangel später nicht mehr geltend machen, wenn sie ihn nicht unverzüglich ab Kenntnis oder innerhalb der dafür vorgesehenen Frist gerügt hat.
 
 ## § 580
-<!-- {"label":"§ 580","id":"NOR12020726","since":"1898-01-01"} -->
+<!-- {"label":"§ 580","id":"NOR40072255","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 580.
-Wenn in dem Schiedsvertrage weder die Schiedsrichter benannt, noch eine Bestimmung über die Zahl und Ernennung der Schiedsrichter enthalten ist, so wird von jeder Partei ein Schiedsrichter bestellt. Diese haben einen Obmann zu wählen.
+**Empfang schriftlicher Mitteilungen**
+§ 580. (1) Haben die Parteien nichts anderes vereinbart, so gilt eine schriftliche Mitteilung an dem Tag als empfangen, an dem sie dem Empfänger oder einer zum Empfang berechtigten Person persönlich ausgehändigt wurde oder, wenn dies nicht möglich war, an dem sie am Sitz, Wohnsitz oder gewöhnlichen Aufenthalt des Empfängers sonst übergeben wurde.
+(2) Hat der Empfänger Kenntnis vom Schiedsverfahren und ist er oder eine zum Empfang berechtigte Person trotz angemessener Nachforschungen unbekannten Aufenthalts, so gilt eine schriftliche Mitteilung an dem Tag als empfangen, an dem eine ordnungsgemäße Übermittlung nachweislich an einem Ort versucht wurde, der bei Abschluss der Schiedsvereinbarung oder in der Folge vom Empfänger der anderen Partei oder dem Schiedsgericht gegenüber als Adresse bekannt gegeben worden ist und bisher nicht unter Angabe einer neuen Adresse widerrufen wurde.
+(3) Abs. 1 und 2 gelten nicht für Mitteilungen in gerichtlichen Verfahren.
 
 ## § 581
-<!-- {"label":"§ 581","id":"NOR12020727","since":"1898-01-01"} -->
+<!-- {"label":"§ 581","id":"NOR40072256","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 581.
-(1) Wer zufolge eines Schiedsvertrages die Bestellung eines Schiedsrichters vorzunehmen hat, kann von dem Gegner oder, wenn die Bestellung des Schiedsrichters einem Dritten obliegt, von jeder der Parteien aufgefordert werden, binnen vierzehn Tagen diesen Schiedsrichter zu bestellen und hievon der auffordernden Partei Mittheilung zu machen. Eine gleiche Aufforderung ist dann zulässig, wenn der auf Grund des Schiedsvertrages bereits bestellt Schiedsrichter die Annahme des Schiedsrichteramtes oder die Erfüllung seiner Verpflichtungen verweigert, wenn er stirbt, mit Erfolg abgelehnt wird, oder aus einem anderen Grunde wegfällt.
-(2) Hat auch die auffordernde Partei einen Schiedsrichter zu bestellen, so hat sie mit ihrer Aufforderung die Anzeige zu verbinden, welche Person sie selbst zum Schiedsrichter bestellt hat.
-(3) Diese gegenseitigen Aufforderungen und Anzeigen können durch die Post oder einen Notar vorgenommen werden.
-(4) Die zur Bestellung eines Schiedsrichters berufene Person ist an die von ihr vorgenommene Bestellung gebunden, sobald der Gegner oder eine der Parteien die Anzeige dieser Bestellung erhalten hat.
+**Zweiter Titel**
+**Schiedsvereinbarung**
+**Begriff**
+§ 581. (1) Die Schiedsvereinbarung ist eine Vereinbarung der Parteien, alle oder einzelne Streitigkeiten, die zwischen ihnen in Bezug auf ein bestimmtes Rechtsverhältnis vertraglicher oder nichtvertraglicher Art entstanden sind oder künftig entstehen, der Entscheidung durch ein Schiedsgericht zu unterwerfen. Die Schiedsvereinbarung kann in Form einer selbständigen Vereinbarung oder in Form einer Klausel in einem Vertrag geschlossen werden.
+(2) Die Bestimmungen dieses Abschnitts sind auch auf Schiedsgerichte sinngemäß anzuwenden, die in gesetzlich zulässiger Weise durch letztwillige Verfügung oder andere nicht auf Vereinbarung der Parteien beruhende Rechtsgeschäfte oder durch Statuten angeordnet werden.
 
 ## § 582
-<!-- {"label":"§ 582","id":"NOR12020728","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 582","id":"NOR40072257","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 582.
-(1) Wenn die Bestellung eines Schiedsrichters nicht rechtzeitig vorgenommen wird oder wenn die beiden Schiedsrichter sich über die Person des Obmannes nicht einigen können, so erfolgt die Bestellung auf Antrag durch das Gericht. Der Antrag ist bei dem Gericht zu stellen, welches mangels eines Schiedsvertrages für den Rechtsstreit in erster Instanz zuständig wäre; ist jedoch im Schiedsvertrag das Gericht, das hiefür zuständig sein soll, bezeichnet und könnte es durch Vereinbarung der Parteien zuständig gemacht werden (§ 104 Abs. 1 und 2 JN) oder ist im Schiedsvertrag der Ort bezeichnet, an dem das Schiedsgericht tagen soll, so ist jenes Gericht oder in Ermangelung einer solchen Bezeichnung das für diesen Ort zuständige Gericht zuständig. Fehlt ein örtlich zuständiges Gericht oder ist es nicht zu ermitteln, so ist der Antrag, sofern das Schiedsgericht nach dem Schiedsvertrag im Inland tagen soll, bei dem örtlich für den ersten Wiener Gemeindebezirk zuständigen Gericht zu stellen. Zur Antragstellung sind die Parteien und im Fall des § 580 auch jeder der beiden Schiedsrichter berechtigt. Zur Antragstellung ist auch vor Gerichtshöfen die Vertretung durch einen Rechtsanwalt nicht notwendig.
-(2) Der über den Antrag ergehende Beschluss kann durch ein Rechtsmittel nicht angefochten werden.
+**Schiedsfähigkeit**
+§ 582. (1) Jeder vermögensrechtliche Anspruch, über den von den ordentlichen Gerichten zu entscheiden ist, kann Gegenstand einer Schiedsvereinbarung sein. Eine Schiedsvereinbarung über nicht vermögensrechtliche Ansprüche hat insofern rechtliche Wirkung, als die Parteien über den Gegenstand des Streits einen Vergleich abzuschließen fähig sind.
+(2) Familienrechtliche Ansprüche sowie alle Ansprüche aus Verträgen, die dem Mietrechtsgesetz oder dem Wohnungsgemeinnützigkeitsgesetz auch nur teilweise unterliegen, einschließlich der Streitigkeiten über die Eingehung, das Bestehen, die Auflösung und die rechtliche Einordnung solcher Verträge, und alle wohnungseigentumsrechtlichen Ansprüche können nicht Gegenstand einer Schiedsvereinbarung sein. Gesetzliche Vorschriften außerhalb dieses Abschnitts, nach denen Streitigkeiten einem Schiedsverfahren nicht oder nur unter bestimmten Voraussetzungen unterworfen werden dürfen, bleiben unberührt.
 
 ## § 583
-<!-- {"label":"§ 583","id":"NOR12020729","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 583","id":"NOR40072258","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 583.
-(1) Können sich die Parteien über von ihnen gemeinschaftlich zu bestellende Schiedsrichter nicht einigen, so hat das im §. 582 bezeichnete Gericht auf Antrag auszusprechen, dass der Schiedsvertrag außer Kraft trete.
-(2) Gleiches hat dann zu geschehen, wenn:
-- 1. bestimmte Personen in dem Schiedsvertrage zu Schiedsrichtern bestellt sind und einer dieser Schiedsrichter stirbt, infolge Ablehnung oder aus einem anderen Grunde wegfällt, die Übernahme des Schiedsrichteramtes verweigert oder von dem mit ihm deshalb geschlossenen Vertrage zurücktritt, oder wenn
-- 2. ein im Schiedsvertrage ernannter oder auf Grund des Schiedsvertrages von einer Partei oder gemäß §. 582 vom Gericht bestellter Schiedsrichter die Erfüllung seiner durch die Annahme der Bestellung übernommenen Verpflichtung verweigert oder ungebührlich verzögert.
-(3) Wenn der Schiedsvertrag in Ansehung aller aus einem bestimmten Rechtsverhältnisse entstehenden Streitigkeiten geschlossen ist, und der Umstand, wegen dessen das Gericht den Schiedsvertrag für unwirksam erklären soll, so beschaffen ist, daß er die schiedsrichterliche Erledigung der sich in Zukunft aus diesem Rechtsverhältnisse etwa noch ergebenden Streitigkeiten nicht ausschließt, so hat das Gericht seinen Ausspruch dahin zu beschränken, dass der Schiedsvertrag nur für diesen bestimmten Fall unwirksam ist.
+**Form der Schiedsvereinbarung**
+§ 583. (1) Die Schiedsvereinbarung muss entweder in einem von den Parteien unterzeichneten Schriftstück oder in zwischen ihnen gewechselten Schreiben, Telefaxen, e-mails oder anderen Formen der Nachrichtenübermittlung enthalten sein, die einen Nachweis der Vereinbarung sicherstellen.
+(2) Nimmt ein den Formerfordernissen des Abs. 1 entsprechender Vertrag auf ein Schriftstück Bezug, das eine Schiedsvereinbarung enthält, so begründet dies eine Schiedsvereinbarung, wenn die Bezugnahme dergestalt ist, dass sie diese Schiedsvereinbarung zu einem Bestandteil des Vertrages macht.
+(3) Ein Formmangel der Schiedsvereinbarung wird im Schiedsverfahren durch Einlassung in die Sache geheilt, wenn er nicht spätestens zugleich mit der Einlassung gerügt wird.
 
 ## § 584
-<!-- {"label":"§ 584","id":"NOR12020730","since":"1898-01-01"} -->
+<!-- {"label":"§ 584","id":"NOR40072259","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 584.
-(1) Über einen im Sinne des §. 583 gestellten Antrag ist nach vorgängiger mündlicher Verhandlung durch Beschluss zu entscheiden. Diese Entscheidung sowie die Entscheidung über einen gemäß §. 582 gestellten Antrag kann bei Gerichtshöfen auch von dem Vorsteher des Gerichtshofes oder von einem seitens des Vorstehers beauftragten Richter gefällt werden.
-(2) Ein Schiedsrichter, welcher die durch Annahme der Bestellung übernommene Verpflichtung gar nicht oder nicht rechtzeitig erfüllt, haftet den Parteien, unbeschadet ihres Rechtes, die Außerkraftsetzung des Schiedsvertrages zu begehren, für allen durch seine schuldbare Weigerung oder Verzögerung verursachten Schaden.
+**Schiedsvereinbarung und Klage vor Gericht**
+§ 584. (1) Wird vor einem Gericht Klage in einer Angelegenheit erhoben, die Gegenstand einer Schiedsvereinbarung ist, so hat das Gericht die Klage zurückzuweisen, sofern der Beklagte nicht zur Sache vorbringt oder mündlich verhandelt, ohne dies zu rügen. Dies gilt nicht, wenn das Gericht feststellt, dass die Schiedsvereinbarung nicht vorhanden oder undurchführbar ist. Ist ein solches Verfahren noch vor einem Gericht anhängig, so kann ein Schiedsverfahren dennoch eingeleitet oder fortgesetzt werden und ein Schiedsspruch ergehen.
+(2) Hat ein Schiedsgericht seine Zuständigkeit für den Gegenstand des Streits verneint, weil hierüber keine Schiedsvereinbarung vorhanden ist oder die Schiedsvereinbarung undurchführbar ist, so darf das Gericht eine Klage darüber nicht mit der Begründung zurückweisen, dass für die Angelegenheit ein Schiedsgericht zuständig ist. Mit der Erhebung der Klage bei Gericht erlischt das Recht des Klägers, nach § 611 eine Klage auf Aufhebung der Entscheidung zu erheben, mit welcher das Schiedsgericht seine Zuständigkeit verneint hat.
+(3) Ist ein Schiedsverfahren anhängig, so darf über den geltend gemachten Anspruch kein weiterer Rechtsstreit vor einem Gericht oder einem Schiedsgericht durchgeführt werden; eine wegen desselben Anspruches angebrachte Klage ist zurückzuweisen. Dies gilt nicht, wenn die Unzuständigkeit des Schiedsgerichts vor diesem spätestens mit der Einlassung in die Sache gerügt wurde und eine Entscheidung des Schiedsgerichtes hierüber in angemessener Dauer nicht zu erlangen ist.
+(4) Wird eine Klage von einem Gericht wegen Zuständigkeit eines Schiedsgerichtes oder von einem Schiedsgericht wegen Zuständigkeit eines Gerichtes oder eines anderen Schiedsgerichtes zurückgewiesen oder wird in einem Aufhebungsverfahren ein Schiedsspruch wegen Unzuständigkeit des Schiedsgerichts aufgehoben, so gilt das Verfahren als gehörig fortgesetzt, wenn unverzüglich Klage vor dem Gericht oder Schiedsgericht erhoben wird.
+(5) Eine Partei, die sich zu einem früheren Zeitpunkt in einem Verfahren auf das Vorhandensein einer Schiedsvereinbarung berufen hat, kann später nicht mehr geltend machen, dass diese nicht vorliegt, es sei denn, die maßgebenden Umstände haben sich seither geändert.
 
 ## § 585
-<!-- {"label":"§ 585","id":"NOR12020731","since":"1898-01-01"} -->
+<!-- {"label":"§ 585","id":"NOR40072260","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 585.
-Die Bestimmungen der §§. 582 und 583 finden insoweit keine Anwendung, als im Schiedsvertrage oder in einer dem Abschluss des Schiedsvertrages nachgefolgten schriftlichen Vereinbarung von den Parteien für die bezeichneten Fälle etwas anderes festgesetzt ist.
+**Schiedsvereinbarung und einstweilige gerichtliche Maßnahmen**
+§ 585. Eine Schiedsvereinbarung schließt nicht aus, dass eine Partei vor oder während des Schiedsverfahrens bei einem Gericht eine vorläufige oder sichernde Maßnahme beantragt und dass das Gericht eine solche Maßnahme anordnet.
 
 ## § 586
-<!-- {"label":"§ 586","id":"NOR12020732","since":"1898-01-01"} -->
+<!-- {"label":"§ 586","id":"NOR40072261","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 586.
-(1) Ein Schiedsrichter kann aus denselben Gründen abgelehnt werden, welche zur Ablehnung eines Richters berechtigen (§§. 19 und 20 Jur.- Norm).
-(2) Eine Partei, welche einen Schiedsrichter allein oder in Gemeinschaft mit ihrem Gegner bestellt hat, ist zur Ablehnung desselben nur dann berechtigt, wenn der Ablehnungsgrund erst nach der Bestellung entstanden oder der Partei bekannt geworden ist.
+**Dritter Titel**
+**Bildung des Schiedsgerichts**
+**Zusammensetzung des Schiedsgerichts**
+§ 586. (1) Die Parteien können die Anzahl der Schiedsrichter frei vereinbaren. Haben die Parteien jedoch eine gerade Zahl von Schiedsrichtern vereinbart, so haben diese eine weitere Person als Vorsitzenden zu bestellen.
+(2) Haben die Parteien nichts anderes vereinbart, so sind drei Schiedsrichter zu bestellen.
 
 ## § 587
-<!-- {"label":"§ 587","id":"NOR12020733","since":"1898-01-01"} -->
+<!-- {"label":"§ 587","id":"NOR40072262","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-Verfahren vor den Schiedsrichtern.
-§. 587.
-(1) Die Schiedsrichter haben vor Erlassung des Schiedsspruches die Parteien zu hören und den dem Streite zugrunde liegenden Sachverhalt zu ermitteln. Das Verfahren wird, sofern durch den Schiedsvertrag oder eine nachträgliche schriftliche Vereinbarung der Parteien nichts anderes festgesetzt ist, von den Schiedsrichtern nach freiem Ermessen bestimmt.
-(2) Wenn sich eine Partei in die Verhandlung vor den Schiedsrichtern nicht einlässt, ist mit der anderen Partei allein zu verhandeln.
+**Bestellung der Schiedsrichter**
+§ 587. (1) Die Parteien können das Verfahren zur Bestellung des Schiedsrichters oder der Schiedsrichter frei vereinbaren.
+(2) Fehlt eine Vereinbarung über das Verfahren zur Bestellung, so gilt Folgendes:
+- 1. In Schiedsverfahren mit einem Einzelschiedsrichter wird der Schiedsrichter, wenn sich die Parteien über seine Bestellung nicht binnen vier Wochen nach Empfang einer entsprechenden schriftlichen Aufforderung einer Partei durch die andere Partei einigen können, auf Antrag einer Partei durch das Gericht bestellt.
+- 2. In Schiedsverfahren mit drei Schiedsrichtern bestellt jede Partei einen Schiedsrichter. Diese beiden Schiedsrichter bestellen den dritten Schiedsrichter, der als Vorsitzender des Schiedsgerichts tätig wird.
+- 3. Wenn mehr als drei Schiedsrichter vorgesehen sind, hat jede Partei die gleiche Zahl an Schiedsrichtern zu bestellen. Diese bestellen einen weiteren Schiedsrichter, der als Vorsitzender des Schiedsgerichts tätig wird.
+- 4. Hat eine Partei einen Schiedsrichter nicht binnen vier Wochen nach Empfang einer entsprechenden schriftlichen Aufforderung durch die andere Partei bestellt oder empfangen die Parteien nicht binnen vier Wochen nach der Bestellung der Schiedsrichter von diesen die Mitteilung über den von ihnen zu bestellenden Schiedsrichter, so ist der Schiedsrichter auf Antrag einer Partei durch das Gericht zu bestellen.
+- 5. Eine Partei ist an die durch sie erfolgte Bestellung eines Schiedsrichters gebunden, sobald die andere Partei die schriftliche Mitteilung über die Bestellung empfangen hat.
+(3) Haben die Parteien ein Verfahren für die Bestellung vereinbart und
+- 1. handelt eine der Parteien nicht entsprechend diesem Verfahren oder
+- 2. können die Parteien oder die Schiedsrichter eine Einigung entsprechend diesem Verfahren nicht erzielen oder
+- 3. erfüllt ein Dritter eine ihm nach diesem Verfahren übertragene Aufgabe innerhalb von drei Monaten nach Empfang einer entsprechenden schriftlichen Mitteilung nicht,
+so kann jede Partei bei Gericht die entsprechende Bestellung von Schiedsrichtern beantragen, sofern das vereinbarte Bestellungsverfahren zur Sicherung der Bestellung nichts anderes vorsieht.
+(4) Die schriftliche Aufforderung zur Bestellung eines Schiedsrichters hat auch Angaben darüber zu enthalten, welcher Anspruch geltend gemacht wird und auf welche Schiedsvereinbarung sich die Partei beruft.
+(5) Können sich mehrere Parteien, die gemeinsam einen oder mehrere Schiedsrichter zu bestellen haben, darüber nicht innerhalb von vier Wochen nach Empfang einer entsprechenden schriftlichen Mitteilung einigen, so ist der Schiedsrichter oder sind die Schiedsrichter auf Antrag einer Partei vom Gericht zu bestellen, sofern das vereinbarte Bestellungsverfahren zur Sicherung der Bestellung nichts anderes vorsieht.
+(6) Der Schiedsrichter oder die Schiedsrichter sind auf Antrag einer Partei vom Gericht auch zu bestellen, wenn seine oder ihre Bestellung aus anderen in den vorhergehenden Absätzen nicht geregelten Gründen nicht innerhalb von vier Wochen nach Empfang einer entsprechenden schriftlichen Mitteilung der einen an die andere Partei erfolgen kann oder auch das Bestellungsverfahren zur Sicherung der Bestellung nicht binnen angemessener Zeit zur Bestellung führt.
+(7) Wenn noch vor Entscheidung erster Instanz die Bestellung erfolgt und eine Partei dies nachweist, ist der Antrag abzuweisen.
+(8) Das Gericht hat bei der Bestellung eines Schiedsrichters alle nach der Parteivereinbarung für den Schiedsrichter vorgesehenen Voraussetzungen angemessen zu berücksichtigen und allen Gesichtspunkten Rechnung zu tragen, welche die Bestellung eines unabhängigen und unparteiischen Schiedsrichters sicherstellen.
+(9) Gegen eine Entscheidung, mit der ein Schiedsrichter bestellt wird, ist kein Rechtsmittel zulässig.
 
 ## § 588
-<!-- {"label":"§ 588","id":"NOR12020734","since":"1898-01-01"} -->
+<!-- {"label":"§ 588","id":"NOR40072263","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 588.
-Die Schiedsrichter dürfen die Parteien, sowie die Zeugen und Sachverständigen, welche freiwillig vor ihnen erscheinen, nur unbeeidet vernehmen. Sie dürfen weder gegen Parteien noch gegen andere Personen Zwangsmittel anwenden oder Strafen verhängen.
+**Ablehnungsgründe**
+§ 588. (1) Will eine Person ein Schiedsrichteramt übernehmen, so hat sie alle Umstände offen zu legen, die Zweifel an ihrer Unparteilichkeit oder Unabhängigkeit wecken können oder der Parteienvereinbarung widersprechen. Ein Schiedsrichter hat vom Zeitpunkt seiner Bestellung an und während des Schiedsverfahrens den Parteien unverzüglich solche Umstände offen zu legen, wenn er sie ihnen nicht schon vorher mitgeteilt hat.
+(2) Ein Schiedsrichter kann nur abgelehnt werden, wenn Umstände vorliegen, die berechtigte Zweifel an seiner Unparteilichkeit oder Unabhängigkeit wecken, oder wenn er die zwischen den Parteien vereinbarten Voraussetzungen nicht erfüllt. Eine Partei kann einen Schiedsrichter, den sie bestellt hat oder an dessen Bestellung sie mitgewirkt hat, nur aus Gründen ablehnen, die ihr erst nach der Bestellung oder Mitwirkung daran bekannt geworden sind.
 
 ## § 589
-<!-- {"label":"§ 589","id":"NOR12020735","since":"1898-01-01"} -->
+<!-- {"label":"§ 589","id":"NOR40072265","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 589.
-(1) Von den Schiedsrichtern für erforderlich erachtete richterliche Handlungen, zu deren Vornahme dieselben nicht befugt sind, werden auf Ersuchen der Schiedsrichter von dem zuständigen staatlichen Gerichte vorgenommen. Im Zweifel ist das Ersuchen an das Bezirksgericht zu stellen, in dessen Sprengel die Handlung vorgenommen werden soll oder der Beweis aufzunehmen ist.
-(2) Das ersuchte Gericht hat dem Ersuchen zu entsprechen, sofern dasselbe nicht gesetzlich unzulässig ist. In Ansehung einer Beweisaufnahme stehen diesem Gerichte insbesondere auch die Entscheidungen zu, welche für den Fall der Beweisaufnahme durch einen ersuchten Richter durch die Bestimmungen des gegenwärtigen Gesetzes dem erkennenden Gerichte oder dem Processgerichte vorbehalten sind.
+**Ablehnungsverfahren**
+§ 589. (1) Die Parteien können vorbehaltlich des Abs. 3 ein Verfahren für die Ablehnung eines Schiedsrichters frei vereinbaren.
+(2) Fehlt eine solche Vereinbarung, so hat die Partei, die einen Schiedsrichter ablehnt, binnen vier Wochen, nachdem ihr die Zusammensetzung des Schiedsgerichts oder ein Umstand im Sinne von § 588 Abs. 2 bekannt geworden ist, dem Schiedsgericht schriftlich die Ablehnungsgründe darzulegen. Tritt der abgelehnte Schiedsrichter von seinem Amt nicht zurück oder stimmt die andere Partei der Ablehnung nicht zu, so entscheidet das Schiedsgericht einschließlich des abgelehnten Schiedsrichters über die Ablehnung.
+(3) Bleibt eine Ablehnung nach dem von den Parteien vereinbarten Verfahren oder nach dem in Abs. 2 vorgesehenen Verfahren erfolglos, so kann die ablehnende Partei binnen vier Wochen, nachdem ihr die Entscheidung, mit der die Ablehnung verweigert wurde, zugegangen ist, bei Gericht eine Entscheidung über die Ablehnung beantragen. Gegen diese Entscheidung ist kein Rechtsmittel zulässig. Während ein solcher Antrag anhängig ist, kann das Schiedsgericht einschließlich des abgelehnten Schiedsrichters das Schiedsverfahren fortsetzen und einen Schiedsspruch erlassen.
 
 ## § 590
-<!-- {"label":"§ 590","id":"NOR12020736","since":"1898-01-01"} -->
+<!-- {"label":"§ 590","id":"NOR40072267","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 590.
-Wenn mehr als zwei Schiedsrichter zur Entscheidung berufen sind, ist der Schiedsspruch nach der absoluten Mehrheit der Stimmen zu fällen, sofern nicht in dem Schiedsvertrage etwas anderes bestimmt ist.
+**Vorzeitige Beendigung des Schiedsrichteramts**
+§ 590. (1) Das Amt eines Schiedsrichters endet, wenn die Parteien dies vereinbaren oder wenn der Schiedsrichter zurücktritt. Vorbehaltlich des Abs. 2 können die Parteien auch ein Verfahren für die Beendigung des Schiedsrichteramts vereinbaren.
+(2) Jede Partei kann bei Gericht eine Entscheidung über die Beendigung des Amtes beantragen, wenn der Schiedsrichter entweder außer Stande ist, seine Aufgaben zu erfüllen, oder er diesen in angemessener Frist nicht nachkommt und
+- 1. der Schiedsrichter von seinem Amt nicht zurücktritt,
+- 2. sich die Parteien über dessen Beendigung nicht einigen können oder
+- 3. das von den Parteien vereinbarte Verfahren nicht zur Beendigung des Schiedsrichteramtes führt.
+Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
+(3) Tritt ein Schiedsrichter nach Abs. 1 oder nach § 589 Abs. 2 zurück oder stimmt eine Partei der Beendigung des Amtes eines Schiedsrichters zu, so bedeutet das nicht die Anerkennung der in Abs. 2 oder § 588 Abs. 2 genannten Gründe.
 
 ## § 591
-<!-- {"label":"§ 591","id":"NOR12020737","since":"1898-01-01"} -->
+<!-- {"label":"§ 591","id":"NOR40072270","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 591.
-(1) Wenn bei einer Entscheidung die für die Beschlussfassung erforderliche Stimmenmehrheit oder, falls nur zwei Schiedsrichter bestellt sind, Stimmeneinhelligkeit nicht zu erreichen ist, so haben die Schiedsrichter dies den Parteien bekannt zu geben.
-(2) Wenn nicht im Schiedsvertrage oder in einer nachträglichen schriftlichen Vereinbarung der Parteien für einen solchen Fall eine andere Vorsorge getroffen ist, kann jede der Parteien bei dem im §. 582 bezeichneten Gerichte den Antrag auf Erlassung eines Ausspruches stellen, dass der Schiedsvertrag außer Kraft trete oder für den einzelnen Fall unwirksam sei (§. 584).
+**Bestellung eines Ersatzschiedsrichters**
+§ 591. (1) Endet das Amt eines Schiedsrichters vorzeitig, so ist ein Ersatzschiedsrichter zu bestellen. Die Bestellung erfolgt nach den Regeln, die auf die Bestellung des zu ersetzenden Schiedsrichters anzuwenden waren.
+(2) Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht die Verhandlung unter Verwendung der bisherigen Verfahrensergebnisse, insbesondere des aufgenommenen Verhandlungsprotokolls und aller sonstigen Akten, fortsetzen.
 
 ## § 592
-<!-- {"label":"§ 592","id":"NOR40025840","since":"2001-12-22","amended_by":"BGBl. I Nr. 152/2001"} -->
+<!-- {"label":"§ 592","id":"NOR40072273","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 592.
-(1) Den Parteien sind Ausfertigungen des Schiedsspruchs, und zwar, falls sie dieselben nicht vor dem Schiedsgericht persönlich in Empfang nehmen, durch die Post, einen Notar oder im Weg der elektronischen Post zuzustellen.
-(2) Diese Ausfertigungen und die Urschrift des Schiedsspruches sind mit der Angabe des Tages der Abfassung des Schiedsspruches zu versehen und von den Schiedsrichtern zu unterschreiben. Die Unterschrift der Mehrheit der Schiedsrichter genügt, wenn im Schiedsspruch vermerkt wird, daß die anderen die Unterschrift verweigern oder daß der Unterzeichnung durch sie ein Hindernis entgegensteht, das nicht in angemessener Frist überwunden werden kann.
+**Vierter Titel**
+**Zuständigkeit des Schiedsgerichts**
+**Befugnis des Schiedsgerichts zur Entscheidung über die eigene Zuständigkeit**
+§ 592. (1) Das Schiedsgericht entscheidet selbst über seine Zuständigkeit. Die Entscheidung kann mit der Entscheidung in der Sache getroffen werden, aber auch gesondert in einem eigenen Schiedsspruch.
+(2) Die Einrede der Unzuständigkeit des Schiedsgerichts ist spätestens mit dem ersten Vorbringen zur Sache zu erheben. Von der Erhebung dieser Einrede ist eine Partei nicht dadurch ausgeschlossen, dass sie einen Schiedsrichter bestellt oder an der Bestellung eines Schiedsrichters mitgewirkt hat. Die Einrede, eine Angelegenheit überschreite die Befugnisse des Schiedsgerichts, ist zu erheben, sobald diese zum Gegenstand eines Sachantrags erhoben wird. In beiden Fällen ist eine spätere Erhebung der Einrede ausgeschlossen; wird die Versäumung jedoch nach Überzeugung des Schiedsgerichts genügend entschuldigt, so kann die Einrede nachgeholt werden.
+(3) Auch wenn eine Klage auf Aufhebung eines Schiedsspruches, mit welchem das Schiedsgericht seine Zuständigkeit bejaht hat, noch bei Gericht anhängig ist, kann das Schiedsgericht vorerst das Schiedsverfahren fortsetzen und auch einen Schiedsspruch fällen.
 
 ## § 593
-<!-- {"label":"§ 593","id":"NOR12020739","since":"1898-01-01"} -->
+<!-- {"label":"§ 593","id":"NOR40072274","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 593.
-(1) Die Urschrift des Schiedsspruches ist nebst den Beurkundungen über die an die Parteien erfolgte Zustellung der Ausfertigungen von der im Schiedsvertrage bezeichneten Person zu verwahren. Fehlt es an einer solchen Vereinbarung oder ist der benannte Verwahrer verstorben, so haben die Schiedsrichter die Art der Verwahrung zu bestimmen. Im Zweifel sind diese Schriftstücke bei einem Notar des Bezirkes zu hinterlegen, in welchem das Schiedsgericht seinen Sitz hatte.
-(2) Die Urschrift des Schiedsspruches, sowie die Zustellungsbeurkundungen haben als den Parteien gemeinschaftliche Urkunden zu gelten.
+**Anordnung vorläufiger oder sichernder Maßnahmen**
+§ 593. (1) Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht auf Antrag einer Partei vorläufige oder sichernde Maßnahmen gegen eine andere Partei nach deren Anhörung anordnen, die es in Bezug auf den Streitgegenstand für erforderlich hält, weil sonst die Durchsetzung des Anspruchs vereitelt oder erheblich erschwert werden würde oder ein unwiederbringlicher Schaden droht. Das Schiedsgericht kann von jeder Partei im Zusammenhang mit einer solchen Maßnahme angemessene Sicherheit fordern.
+(2) Maßnahmen nach Abs. 1 sind schriftlich anzuordnen; jeder Partei ist ein unterfertigtes Exemplar der Anordnung zuzustellen. In Schiedsverfahren mit mehr als einem Schiedsrichter genügt die Unterschrift des Vorsitzenden oder im Falle seiner Verhinderung eines anderen Schiedsrichters, sofern der Vorsitzende oder der andere Schiedsrichter auf der Anordnung vermerkt, welches Hindernis der Unterfertigung entgegensteht. § 606 Abs. 2, 3, 5 und 6 gelten entsprechend.
+(3) Auf Antrag einer Partei hat das Bezirksgericht, bei dem der Gegner der gefährdeten Partei zur Zeit der ersten Antragstellung seinen Sitz, Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat, sonst das Bezirksgericht, in dessen Sprengel die dem Vollzug der einstweiligen Verfügung dienende Handlung vorzunehmen ist, eine solche Maßnahme zu vollziehen. Sieht die Maßnahme ein dem inländischen Recht unbekanntes Sicherungsmittel vor, so kann das Gericht auf Antrag nach Anhörung des Antragsgegners jenes Sicherungsmittel des inländischen Rechts vollziehen, welches der Maßnahme des Schiedsgerichts am nächsten kommt. Dabei kann es die Maßnahme des Schiedsgerichts auf Antrag auch abweichend fassen, um die Verwirklichung ihres Zwecks zu gewährleisten.
+(4) Das Gericht hat die Vollziehung einer Maßnahme nach Abs. 1 abzulehnen, wenn
+- 1. der Sitz des Schiedsgerichts im Inland liegt und die Maßnahme an einem Mangel leidet, der bei einem inländischen Schiedsspruch einen Aufhebungsgrund nach § 611 Abs. 2, § 617 Abs. 6 und 7 oder § 618 darstellen würde;
+- 2. der Sitz des Schiedsgerichts nicht im Inland liegt und die Maßnahme an einem Mangel leidet, der bei einem ausländischen Schiedsspruch einen Grund für die Versagung der Anerkennung oder Vollstreckbarerklärung darstellen würde;
+- 3. die Vollziehung der Maßnahme mit einer früher beantragten oder erlassenen inländischen oder früher erlassenen und anzuerkennenden ausländischen gerichtlichen Maßnahme unvereinbar ist;
+- 4. die Maßnahme ein dem inländischen Recht unbekanntes Sicherungsmittel vorsieht und kein geeignetes Sicherungsmittel des inländischen Rechts beantragt wurde.
+(5) Das Gericht kann den Antragsgegner vor Entscheidung über die Vollziehung der Maßnahme nach Abs. 1 hören. Wenn der Antragsgegner vor der Beschlussfassung nicht gehört wurde, kann er gegen die Bewilligung der Vollziehung Widerspruch im Sinne von § 397 EO einlegen. In beiden Fällen kann der Antragsgegner nur geltend machen, dass ein Grund zur Versagung der Vollziehung nach Abs. 4 vorliegt. In diesem Verfahren ist das Gericht nicht befugt, gemäß § 394 EO über Schadenersatzansprüche zu entscheiden.
+(6) Das Gericht hat die Vollziehung auf Antrag aufzuheben, wenn
+- 1. die vom Schiedsgericht bestimmte Geltungsdauer der Maßnahme abgelaufen ist;
+- 2. das Schiedsgericht die Maßnahme eingeschränkt oder aufgehoben hat;
+- 3. ein Fall von § 399 Abs. 1 Z 1 bis 4 EO vorliegt, sofern ein solcher Umstand nicht bereits vor dem Schiedsgericht erfolglos geltend gemacht wurde und der diesbezüglichen Entscheidung des Schiedsgerichts keine Anerkennungshindernisse (Abs. 4) entgegenstehen;
+- 4. eine Sicherheit nach Abs. 1 geleistet wurde, welche die Vollziehung der Maßnahme entbehrlich macht.
 
 ## § 594
-<!-- {"label":"§ 594","id":"NOR12020740","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 594","id":"NOR40072275","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 594.
-(1) Der Schiedsspruch hat unter den Parteien die Wirkung eines rechtskräftigen gerichtlichen Urtheiles, sofern die Parteien in dem Schiedsvertrage nicht die Zulässigkeit der Anfechtung des Urtheiles vor einer höheren schiedsgerichtlichen Instanz vereinbart haben.
-(2) Der Obmann, im Fall seiner Verhinderung ein anderer Schiedsrichter, hat auf Verlangen einer Partei die Rechtskraft und die Vollstreckbarkeit des Schiedsspruches auf einer Ausfertigung zu bestätigen.
+**Fünfter Titel**
+**Durchführung des Schiedsverfahrens**
+**Allgemeines**
+§ 594. (1) Vorbehaltlich der zwingenden Vorschriften dieses Abschnitts können die Parteien die Verfahrensgestaltung frei vereinbaren. Dabei können sie auch auf Verfahrensordnungen Bezug nehmen. Fehlt eine solche Vereinbarung, so hat das Schiedsgericht nach den Bestimmungen dieses Titels, darüber hinaus nach freiem Ermessen vorzugehen.
+(2) Die Parteien sind fair zu behandeln. Jeder Partei ist rechtliches Gehör zu gewähren.
+(3) Die Parteien können sich durch Personen ihrer Wahl vertreten oder beraten lassen. Dieses Recht kann nicht ausgeschlossen oder eingeschränkt werden.
+(4) Ein Schiedsrichter, welcher die durch Annahme der Bestellung übernommene Verpflichtung gar nicht oder nicht rechtzeitig erfüllt, haftet den Parteien für allen durch seine schuldhafte Weigerung oder Verzögerung verursachten Schaden.
 
 ## § 595
-<!-- {"label":"§ 595","id":"NOR12020741","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 595","id":"NOR40072277","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-Aufhebung des Schiedsspruches
-§ 595. (1) Der Schiedsspruch ist aufzuheben,
-- 1. wenn ein dem § 577 entsprechender Schiedsvertrag nicht vorhanden ist, der Schiedsvertrag vor der Fällung des Schiedsspruches außer Kraft getreten oder für den einzelnen Fall unwirksam geworden ist oder wenn eine Partei nach ihrem Personalstatut zur Eingehung des Schiedsvertrages nicht fähig war;
-- 2. wenn der Partei, die die Aufhebung des Schiedsspruches begehrt, im Verfahren vor den Schiedsrichtern das rechtliche Gehör nicht gewährt wurde oder wenn sie, falls sie eines gesetzlichen Vertreters bedarf, in diesem Verfahren nicht durch einen solchen vertreten war, sofern nicht im letzten Fall die Prozeßführung nachträglich ordnungsgemäß genehmigt worden ist;
-- 3. wenn gesetzliche oder vertragliche Bestimmungen über die Besetzung des Schiedsgerichtes oder die Beschlußfassung verletzt worden sind oder wenn die Urschrift des Schiedsspruches nicht entsprechend dem § 592 Abs. 2 unterschrieben worden ist;
-- 4. wenn die Ablehnung eines Schiedsrichters vom Schiedsgericht ungerechtfertigt zurückgewiesen worden ist;
-- 5. wenn das Schiedsgericht die Grenzen seiner Aufgabe überschritten hat;
-- 6. wenn der Schiedsspruch mit den Grundwertungen der österreichischen Rechtsordnung unvereinbar ist oder gegen zwingende Rechtsvorschriften verstößt, deren Anwendung auch bei einem Sachverhalt mit Auslandsberührung nach § 35 IPR-Gesetz durch eine Rechtswahl der Parteien nicht abbedungen werden kann;
-- 7. wenn die Voraussetzungen vorhanden sind, unter denen nach § 530 Abs. 1 Z 1 bis 7 ein gerichtliches Urteil mittels der Wiederaufnahmsklage angefochten werden kann.
-(2) In den Fällen des Abs. 1 Z 2 bis 7 wird der Schiedsvertrag für den Gegenstand des Schiedsverfahrens unwirksam, wenn bereits zweimal ein Schiedsspruch hierüber rechtskräftig aufgehoben worden ist.
+**Sitz des Schiedsgerichts**
+§ 595. (1) Die Parteien können den Sitz des Schiedsgerichts frei vereinbaren. Sie können die Bestimmung des Sitzes auch einer Schiedsinstitution überlassen. Fehlt eine solche Vereinbarung, so wird der Sitz des Schiedsgerichts vom Schiedsgericht bestimmt; dabei sind die Umstände des Falles einschließlich der Eignung des Ortes für die Parteien zu berücksichtigen.
+(2) Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht ungeachtet des Abs. 1 an jedem ihm geeignet erscheinenden Ort Verfahrenshandlungen setzen, insbesondere zur Beratung, Beschlussfassung, mündlichen Verhandlung und zur Beweisaufnahme zusammentreten.
 
 ## § 596
-<!-- {"label":"§ 596","id":"NOR12020742","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 596","id":"NOR40072279","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 596.
-(1) Wird auf Aufhebung eines Schiedsspruches geklagt, so ist die Klage bei dem im §. 582 bezeichneten Gerichte anzubringen.
-(2) Sie ist, wenn sie auf einen der im §. 595, Abs. 1 Z 1 bis 6 angegebenen Gründe gestützt wird, bei sonstigem Ausschlusse binnen der Frist von drei Monaten zu erheben. Diese Frist beginnt mit dem Tage, an welchem der Partei der Schiedsspruch zugestellt wurde, wenn aber der Anfechtungsgrund erst später bekannt wurde, mit dem Tage, an welchem die Partei vom Anfechtungsgrund Kenntnis erlangt hat.
-(3) Im Falle des §. 595 Abs. 1 Z 7 ist die Frist für die Klage nach den Bestimmungen über die Wiederaufnahmsklage zu beurtheilen.
+**Verfahrenssprache**
+§ 596. Die Parteien können die Sprache oder die Sprachen, die im Schiedsverfahren zu verwenden sind, vereinbaren. Fehlt eine solche Vereinbarung, so bestimmt hierüber das Schiedsgericht.
 
 ## § 597
-<!-- {"label":"§ 597","id":"NOR12020743","since":"1898-01-01"} -->
+<!-- {"label":"§ 597","id":"NOR40072280","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 597.
-Über die Klage auf Aufhebung eines Schiedsspruches ist nach den allgemeinen Vorschriften dieses Gesetzes zu verfahren.
+**Klage und Klagebeantwortung**
+§ 597. (1) Innerhalb der von den Parteien vereinbarten oder vom Schiedsgericht bestimmten Frist hat der Kläger sein Begehren zu stellen und die Tatsachen, auf welche sich der Anspruch stützt, darzulegen sowie der Beklagte hiezu Stellung zu nehmen. Die Parteien können dabei alle ihnen erheblich erscheinenden Beweismittel vorlegen oder weitere Beweismittel bezeichnen, derer sie sich bedienen wollen.
+(2) Haben die Parteien nichts anderes vereinbart, so können beide Parteien im Laufe des Verfahrens ihre Klage oder ihr Vorbringen ändern oder ergänzen, es sei denn, das Schiedsgericht lässt dies wegen Verspätung nicht zu.
 
 ## § 598
-<!-- {"label":"§ 598","id":"NOR12020744","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 598","id":"NOR40072281","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 598.
-(1) Auf die Anwendung der Bestimmungen der §§. 586, 592 und 595 kann von den Parteien weder im Schiedsvertrage, noch im Wege einer anderen Vereinbarung verzichtet werden.
-(2) Haben beide Parteien den Schiedsvertrag als Unternehmer (§ 1 Abs. 1 Z 1 KSchG) geschlossen, so können sie auf die Anwendung des § 595 Abs. 1 Z 7 verzichten.
+**Mündliche Verhandlung und schriftliches Verfahren**
+§ 598. Haben die Parteien nichts anderes vereinbart, so entscheidet das Schiedsgericht, ob mündlich verhandelt oder ob das Verfahren schriftlich durchgeführt werden soll. Haben die Parteien eine mündliche Verhandlung nicht ausgeschlossen, so hat das Schiedsgericht auf Antrag einer Partei eine solche in einem geeigneten Abschnitt des Verfahrens durchzuführen.
 
 ## § 599
-<!-- {"label":"§ 599","id":"NOR12020745","since":"1898-01-01"} -->
+<!-- {"label":"§ 599","id":"NOR40072283","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
-§. 599.
-(1) Die Vorschriften dieses Abschnittes finden auf Schiedsgerichte sinngemäße Anwendung, die in gesetzlich zulässiger Weise durch letztwillige oder andere nicht auf Vereinbarung der streitenden Theile beruhende Verfügungen oder durch Statuten angeordnet werden. Die Anwendung der §§. 586, 592 und 595 kann auch nicht durch einseitige Verfügungen oder durch Statutenbestimmungen wirksam ausgeschlossen werden.
-(2) Die in Gemäßheit des Gesetzes vom 15. November 1867, R. G. Bl. Nr. 134, zur Schlichtung von Streitigkeiten aus dem Vereinsverhältnisse errichteten Schiedsgerichte sind den Bestimmungen dieses Abschnittes nicht unterworfen.
+**Verfahren und Beweisaufnahme**
+§ 599. (1) Das Schiedsgericht ist berechtigt, über die Zulässigkeit einer Beweisaufnahme zu entscheiden, diese durchzuführen und ihr Ergebnis frei zu würdigen.
+(2) Die Parteien sind von jeder Verhandlung und von jedem Zusammentreffen des Schiedsgerichts zu Zwecken der Beweisaufnahme rechtzeitig in Kenntnis zu setzen.
+(3) Alle Schriftsätze, Schriftstücke und sonstigen Mitteilungen, die dem Schiedsgericht von einer Partei vorgelegt werden, sind der anderen Partei zur Kenntnis zu bringen. Gutachten und andere Beweismittel, auf die sich das Schiedsgericht bei seiner Entscheidung stützen kann, sind beiden Parteien zur Kenntnis zu bringen.
+
+## § 600
+<!-- {"label":"§ 600","id":"NOR40072285","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Versäumung einer Verfahrenshandlung**
+§ 600. (1) Versäumt es der Kläger, die Klage nach § 597 Abs. 1 einzubringen, so beendet das Schiedsgericht das Verfahren.
+(2) Versäumt es der Beklagte nach § 597 Abs. 1 binnen der vereinbarten oder aufgetragenen Frist Stellung zu nehmen, so setzt das Schiedsgericht, wenn die Parteien nichts anderes vereinbart haben, das Verfahren fort, ohne dass allein wegen der Versäumung das Vorbringen des Klägers für wahr zu halten ist. Gleiches gilt, wenn eine Partei eine andere Verfahrenshandlung versäumt. Das Schiedsgericht kann das Verfahren fortsetzen und eine Entscheidung auf Grund der aufgenommenen Beweise fällen. Wird die Versäumung nach Überzeugung des Schiedsgerichts genügend entschuldigt, so kann die versäumte Verfahrenshandlung nachgeholt werden.
+
+## § 601
+<!-- {"label":"§ 601","id":"NOR40072287","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Vom Schiedsgericht bestellter Sachverständiger**
+§ 601. (1) Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht
+- 1. einen oder mehrere Sachverständige zur Erstattung eines Gutachtens über bestimmte vom Schiedsgericht festzulegende Fragen bestellen;
+- 2. die Parteien auffordern, dem Sachverständigen jede sachdienliche Auskunft zu erteilen oder alle für das Verfahren erheblichen Schriftstücke oder Sachen zur Aufnahme eines Befunds vorzulegen oder zugänglich zu machen.
+(2) Haben die Parteien nichts anderes vereinbart, so hat der Sachverständige, wenn eine Partei dies beantragt oder das Schiedsgericht es für erforderlich hält, nach Erstattung seines Gutachtens an einer mündlichen Verhandlung teilzunehmen. Bei der Verhandlung können die Parteien Fragen an den Sachverständigen stellen und eigene Sachverständige zu den streitigen Fragen aussagen lassen.
+(3) Auf den vom Schiedsgericht bestellten Sachverständigen sind §§ 588 und 589 Abs. 1 und 2 entsprechend anzuwenden.
+(4) Haben die Parteien nichts anderes vereinbart, so hat jede Partei das Recht, Gutachten eigener Sachverständiger vorzulegen. Abs. 2 gilt entsprechend.
+
+## § 602
+<!-- {"label":"§ 602","id":"NOR40072288","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Gerichtliche Rechtshilfe**
+§ 602. Das Schiedsgericht, vom Schiedsgericht hiezu beauftragte Schiedsrichter oder eine der Parteien mit Zustimmung des Schiedsgerichts können bei Gericht die Vornahme richterlicher Handlungen beantragen, zu deren Vornahme das Schiedsgericht nicht befugt ist. Die Rechtshilfe kann auch darin bestehen, dass das Gericht ein ausländisches Gericht oder eine Behörde um die Vornahme solcher Handlungen ersucht. § 37 Abs. 2 bis 5 und §§ 38, 39 und 40 JN gelten entsprechend mit der Maßgabe, dass die Rechtsmittelbefugnis gemäß § 40 JN dem Schiedsgericht und den Parteien des Schiedsverfahrens zusteht. Das Schiedsgericht oder ein vom Schiedsgericht beauftragter Schiedsrichter und die Parteien sind berechtigt, an einer gerichtlichen Beweisaufnahme teilzunehmen und Fragen zu stellen. § 289 ist sinngemäß anzuwenden.
+
+## § 603
+<!-- {"label":"§ 603","id":"NOR40072289","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Sechster Titel**
+**Schiedsspruch und Beendigung des Verfahrens**
+**Anzuwendendes Recht**
+§ 603. (1) Das Schiedsgericht hat die Streitigkeit in Übereinstimmung mit den Rechtsvorschriften oder Rechtsregeln zu entscheiden, die von den Parteien vereinbart worden sind. Die Vereinbarung des Rechts oder der Rechtsordnung eines bestimmten Staates ist, sofern die Parteien nicht ausdrücklich etwas anderes vereinbart haben, als unmittelbare Verweisung auf das materielle Recht dieses Staates und nicht auf sein Kollisionsrecht zu verstehen.
+(2) Haben die Parteien die anzuwendenden Rechtsvorschriften oder Rechtsregeln nicht bestimmt, so hat das Schiedsgericht jene Rechtsvorschriften anzuwenden, die es für angemessen erachtet.
+(3) Das Schiedsgericht hat nur dann nach Billigkeit zu entscheiden, wenn die Parteien es ausdrücklich dazu ermächtigt haben.
+
+## § 604
+<!-- {"label":"§ 604","id":"NOR40072290","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Entscheidung durch ein Schiedsrichterkollegium**
+§ 604. Haben die Parteien nichts anderes vereinbart, so gilt Folgendes:
+- 1. In Schiedsverfahren mit mehr als einem Schiedsrichter ist jede Entscheidung des Schiedsgerichts mit Stimmenmehrheit aller Mitglieder zu treffen. In Verfahrensfragen kann der Vorsitzende allein entscheiden, wenn die Parteien oder alle Mitglieder des Schiedsgerichts ihn dazu ermächtigt haben.
+- 2. Nehmen ein oder mehrere Schiedsrichter an einer Abstimmung ohne rechtfertigenden Grund nicht teil, so können die anderen Schiedsrichter ohne sie entscheiden. Auch in diesem Fall ist die erforderliche Stimmenmehrheit von der Gesamtzahl aller teilnehmenden und nicht teilnehmenden Schiedsrichter zu berechnen. Bei einer Abstimmung über einen Schiedsspruch ist die Absicht, so vorzugehen, den Parteien vorher mitzuteilen. Bei anderen Entscheidungen sind die Parteien von der Nichtteilnahme an der Abstimmung nachträglich in Kenntnis zu setzen.
+
+## § 605
+<!-- {"label":"§ 605","id":"NOR40072291","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Vergleich**
+§ 605. Vergleichen sich die Parteien während des Schiedsverfahrens über die Streitigkeit und sind die Parteien fähig, über den Gegenstand des Streits einen Vergleich abzuschließen, so können sie beantragen, dass
+- 1. das Schiedsgericht den Vergleich protokolliert, sofern der Inhalt des Vergleichs nicht gegen Grundwertungen der österreichischen Rechtsordnung (ordre public) verstößt; es reicht aus, wenn das Protokoll von den Parteien und dem Vorsitzenden unterschrieben wird;
+- 2. das Schiedsgericht den Vergleich in Form eines Schiedsspruchs mit vereinbartem Wortlaut festhält, sofern der Inhalt des Vergleichs nicht gegen Grundwertungen der österreichischen Rechtsordnung (ordre public) verstößt. Ein solcher Schiedsspruch ist gemäß § 606 zu erlassen. Er hat dieselbe Wirkung wie jeder Schiedsspruch in der Sache.
+
+## § 606
+<!-- {"label":"§ 606","id":"NOR40072292","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Schiedsspruch**
+§ 606. (1) Der Schiedsspruch ist schriftlich zu erlassen und durch den Schiedsrichter oder die Schiedsrichter zu unterschreiben. Haben die Parteien nichts anderes vereinbart, so genügen in Schiedsverfahren mit mehr als einem Schiedsrichter die Unterschriften der Mehrheit aller Mitglieder des Schiedsgerichts, sofern der Vorsitzende oder ein anderer Schiedsrichter am Schiedsspruch vermerkt, welches Hindernis fehlenden Unterschriften entgegensteht.
+(2) Haben die Parteien nichts anderes vereinbart, so ist der Schiedsspruch zu begründen.
+(3) Im Schiedsspruch sind der Tag, an dem er erlassen wurde, und der nach § 595 Abs. 1 bestimmte Sitz des Schiedsgerichts anzugeben. Der Schiedsspruch gilt als an diesem Tag und an diesem Ort erlassen.
+(4) Jeder Partei ist ein von den Schiedsrichtern nach Abs. 1 unterschriebenes Exemplar des Schiedsspruchs zu übersenden.
+(5) Der Schiedsspruch und die Urkunden über dessen Zustellung sind gemeinschaftliche Urkunden der Parteien und der Schiedsrichter. Das Schiedsgericht hat mit den Parteien eine allfällige Verwahrung des Schiedsspruchs sowie der Urkunden über dessen Zustellung zu erörtern.
+(6) Der Vorsitzende, im Falle seiner Verhinderung ein anderer Schiedsrichter, hat auf Verlangen einer Partei die Rechtskraft und Vollstreckbarkeit des Schiedsspruchs auf einem Exemplar des Schiedsspruchs zu bestätigen.
+(7) Durch Erlassung eines Schiedsspruchs tritt die zugrunde liegende Schiedsvereinbarung nicht außer Kraft.
+
+## § 607
+<!-- {"label":"§ 607","id":"NOR40072293","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Wirkung des Schiedsspruchs**
+§ 607. Der Schiedsspruch hat zwischen den Parteien die Wirkung eines rechtskräftigen gerichtlichen Urteils.
+
+## § 608
+<!-- {"label":"§ 608","id":"NOR40072294","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Beendigung des Schiedsverfahrens**
+§ 608. (1) Das Schiedsverfahren wird mit dem Schiedsspruch in der Sache, einem Schiedsvergleich oder mit einem Beschluss des Schiedsgerichts nach Abs. 2 beendet.
+(2) Das Schiedsgericht hat das Schiedsverfahren zu beenden, wenn
+- 1. es der Kläger versäumt, die Klage nach § 597 Abs. 1 einzubringen;
+- 2. der Kläger seine Klage zurücknimmt, es sei denn, dass der Beklagte dem widerspricht und das Schiedsgericht ein berechtigtes Interesse des Beklagten an der endgültigen Beilegung der Streitigkeit anerkennt;
+- 3. die Parteien die Beendigung des Verfahrens vereinbaren und dies dem Schiedsgericht mitteilen;
+- 4. ihm die Fortsetzung des Verfahrens unmöglich geworden ist, insbesondere weil die bisher im Verfahren tätigen Parteien trotz schriftlicher Aufforderung des Schiedsgerichts, mit welcher dieses auf die Möglichkeit einer Beendigung des Schiedsverfahrens hinweist, das Schiedsverfahren nicht weiter betreiben.
+(3) Vorbehaltlich der §§ 606 Abs. 4 bis 6, 609 Abs. 5, und 610 sowie der Verpflichtung zur Aufhebung einer angeordneten vorläufigen oder sichernden Maßnahme endet das Amt des Schiedsgerichts mit der Beendigung des Schiedsverfahrens.
+
+## § 609
+<!-- {"label":"§ 609","id":"NOR40072295","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Entscheidung über die Kosten**
+§ 609. (1) Wird das Schiedsverfahren beendet, so hat das Schiedsgericht über die Verpflichtung zum Kostenersatz zu entscheiden, sofern die Parteien nichts anderes vereinbart haben. Das Schiedsgericht hat dabei nach seinem Ermessen die Umstände des Einzelfalls, insbesondere den Ausgang des Verfahrens, zu berücksichtigen. Die Ersatzpflicht kann alle zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung angemessenen Kosten umfassen. Im Fall von § 608 Abs. 2 Z 3 hat eine solche Entscheidung nur zu ergehen, wenn eine Partei gleichzeitig mit der Mitteilung der Vereinbarung über die Beendigung des Verfahrens eine solche Entscheidung beantragt.
+(2) Das Schiedsgericht kann auf Antrag des Beklagten auch über eine Verpflichtung des Klägers zum Kostenersatz entscheiden, wenn es sich für unzuständig erklärt hat, weil keine Schiedsvereinbarung vorhanden ist.
+(3) Gleichzeitig mit der Entscheidung über die Verpflichtung zum Kostenersatz hat das Schiedsgericht, sofern dies bereits möglich ist und die Kosten nicht gegeneinander aufgehoben werden, den Betrag der zu ersetzenden Kosten festzusetzen.
+(4) In jedem Fall haben die Entscheidung über die Verpflichtung zum Kostenersatz und die Festsetzung des zu ersetzenden Betrags in Form eines Schiedsspruchs nach § 606 zu erfolgen.
+(5) Ist die Entscheidung über die Verpflichtung zum Kostenersatz oder die Festsetzung des zu ersetzenden Betrags unterblieben oder erst nach Beendigung des Schiedsverfahrens möglich, so wird darüber in einem gesonderten Schiedsspruch entschieden.
+
+## § 610
+<!-- {"label":"§ 610","id":"NOR40072296","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Berichtigung, Erläuterung und Ergänzung des Schiedsspruchs**
+§ 610. (1) Sofern die Parteien keine andere Frist vereinbart haben, kann jede Partei innerhalb von vier Wochen nach Empfang des Schiedsspruchs beim Schiedsgericht beantragen,
+- 1. Rechen-, Schreib- und Druckfehler oder Fehler ähnlicher Art im Schiedsspruch zu berichtigen;
+- 2. bestimmte Teile des Schiedsspruchs zu erläutern, sofern die Parteien dies vereinbart haben;
+- 3. einen ergänzenden Schiedsspruch über Ansprüche zu erlassen, die im Schiedsverfahren zwar geltend gemacht, im Schiedsspruch aber nicht erledigt worden sind.
+(2) Der Antrag nach Abs. 1 ist der anderen Partei zu übersenden. Vor der Entscheidung über einen solchen Antrag ist die andere Partei zu hören.
+(3) Das Schiedsgericht soll über die Berichtigung oder Erläuterung des Schiedsspruchs innerhalb von vier Wochen und über die Ergänzung des Schiedsspruchs innerhalb von acht Wochen entscheiden.
+(4) Eine Berichtigung des Schiedsspruchs nach Abs. 1 Z 1 kann das Schiedsgericht binnen vier Wochen ab dem Datum des Schiedsspruchs auch ohne Antrag vornehmen.
+(5) § 606 ist auf die Berichtigung, Erläuterung oder Ergänzung des Schiedsspruchs anzuwenden. Die Erläuterung oder Berichtigung ist Bestandteil des Schiedsspruchs.
+
+## § 611
+<!-- {"label":"§ 611","id":"NOR40072297","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Siebenter Titel**
+**Rechtsbehelf gegen den Schiedsspruch**
+**Antrag auf Aufhebung eines Schiedsspruchs**
+§ 611. (1) Gegen einen Schiedsspruch kann nur eine Klage auf gerichtliche Aufhebung gestellt werden. Dies gilt auch für Schiedssprüche, mit welchen das Schiedsgericht über seine Zuständigkeit abgesprochen hat.
+(2) Ein Schiedsspruch ist aufzuheben, wenn
+- 1. eine gültige Schiedsvereinbarung nicht vorhanden ist, oder wenn das Schiedsgericht seine Zuständigkeit verneint hat, eine gültige Schiedsvereinbarung aber doch vorhanden ist, oder wenn eine Partei nach dem Recht, das für sie persönlich maßgebend ist, zum Abschluss einer gültigen Schiedsvereinbarung nicht fähig war;
+- 2. eine Partei von der Bestellung eines Schiedsrichters oder vom Schiedsverfahren nicht gehörig in Kenntnis gesetzt wurde oder sie aus einem anderen Grund ihre Angriffs- oder Verteidigungsmittel nicht geltend machen konnte;
+- 3. der Schiedsspruch eine Streitigkeit betrifft, für welche die Schiedsvereinbarung nicht gilt, oder er Entscheidungen enthält, welche die Grenzen der Schiedsvereinbarung oder das Rechtsschutzbegehren der Parteien überschreiten; betrifft der Mangel nur einen trennbaren Teil des Schiedsspruchs, so ist dieser Teil aufzuheben;
+- 4. die Bildung oder Zusammensetzung des Schiedsgerichts einer Bestimmung dieses Abschnitts oder einer zulässigen Vereinbarung der Parteien widerspricht;
+- 5. das Schiedsverfahren in einer Weise durchgeführt wurde, die Grundwertungen der österreichischen Rechtsordnung (ordre public) widerspricht;
+- 6. die Voraussetzungen vorhanden sind, unter denen nach § 530 Abs. 1 Z 1 bis 5 ein gerichtliches Urteil mittels Wiederaufnahmsklage angefochten werden kann;
+- 7. der Gegenstand des Streits nach inländischem Recht nicht schiedsfähig ist;
+- 8. der Schiedsspruch Grundwertungen der österreichischen Rechtsordnung (ordre public) widerspricht.
+(3) Die Aufhebungsgründe des Abs. 2 Z 7 und 8 sind auch von Amts wegen wahrzunehmen.
+(4) Die Klage auf Aufhebung ist innerhalb von drei Monaten zu erheben. Die Frist beginnt mit dem Tag, an welchem der Kläger den Schiedsspruch oder den ergänzenden Schiedsspruch empfangen hat. Ein Antrag nach § 610 Abs. 1 Z 1 oder 2 verlängert diese Frist nicht. Im Fall des Abs. 2 Z 6 ist die Frist für die Aufhebungsklage nach den Bestimmungen über die Wiederaufnahmsklage zu beurteilen.
+(5) Die Aufhebung eines Schiedsspruchs berührt nicht die Wirksamkeit der zugrunde liegenden Schiedsvereinbarung. Wurde bereits zweimal ein Schiedsspruch über den selben Gegenstand rechtskräftig aufgehoben und ist ein weiterer hierüber ergehender Schiedspruch aufzuheben, so hat das Gericht auf Antrag einer der Parteien gleichzeitig die Schiedsvereinbarung hinsichtlich dieses Gegenstandes für unwirksam zu erklären.
+
+## § 612
+<!-- {"label":"§ 612","id":"NOR40072298","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs**
+§ 612. Die Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs kann begehrt werden, wenn der Antragsteller ein rechtliches Interesse daran hat.
+
+## § 613
+<!-- {"label":"§ 613","id":"NOR40072299","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Wahrnehmung von Aufhebungsgründen in einem anderen Verfahren**
+§ 613. Stellt ein Gericht oder eine Behörde in einem anderen Verfahren, etwa in einem Exekutionsverfahren, fest, dass ein Aufhebungsgrund nach § 611 Abs. 2 Z 7 und 8 besteht, so ist der Schiedsspruch in diesem Verfahren nicht zu beachten.
+
+## § 614
+<!-- {"label":"§ 614","id":"NOR40072300","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Achter Titel**
+**Anerkennung und Vollstreckbarerklärung ausländischer Schiedssprüche**
+§ 614. (1) Die Anerkennung und Vollstreckbarerklärung ausländischer Schiedssprüche richten sich nach den Bestimmungen der Exekutionsordnung, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist. Das Formerfordernis für die Schiedsvereinbarung gilt auch dann als erfüllt, wenn die Schiedsvereinbarung sowohl den Formvorschriften des § 583 als auch den Formvorschriften des auf die Schiedsvereinbarung anwendbaren Rechts entspricht.
+(2) Die Vorlage der Urschrift oder einer beglaubigten Abschrift der Schiedsvereinbarung nach Art IV Abs. 1 lit. b des New Yorker UN-Übereinkommens über die Anerkennung und Vollstreckung ausländischer Schiedssprüche ist nur nach Aufforderung durch das Gericht erforderlich.
+
+## § 615
+<!-- {"label":"§ 615","id":"NOR40072301","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Neunter Titel**
+**Gerichtliches Verfahren**
+**Zuständigkeit**
+§ 615. (1) Für die Klage auf Aufhebung des Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs sowie für Verfahren in Angelegenheiten nach dem dritten Titel ist in erster Instanz ohne Rücksicht auf den Wert des Streitgegenstandes das die Gerichtsbarkeit in bürgerlichen Rechtssachen ausübende Landesgericht zuständig, das in der Schiedsvereinbarung bezeichnet oder dessen Zuständigkeit nach § 104 JN vereinbart wurde oder, wenn eine solche Bezeichnung oder Vereinbarung fehlt, in dessen Sprengel der Sitz des Schiedsgerichts liegt. Ist auch der Sitz des Schiedsgerichts noch nicht bestimmt oder liegt dieser im Fall des § 612 nicht in Österreich, so ist das Handelsgericht Wien zuständig.
+(2) Ist die dem Schiedsspruch zugrundliegende Rechtsstreitigkeit eine Handelssache im Sinn des § 51 JN, so entscheidet das Landesgericht in Ausübung der Gerichtsbarkeit in Handelssachen, in Wien das Handelsgericht Wien; handelt es sich um eine Arbeitsrechtssache im Sinne des § 50 Abs. 1 ASGG, so entscheiden die Landesgerichte als Arbeits- und Sozialgerichte, in Wien das Arbeits- und Sozialgericht Wien.
+
+## § 616
+<!-- {"label":"§ 616","id":"NOR40072302","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Verfahren**
+§ 616. (1) Das Verfahren über die Klage auf Aufhebung des Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen dieses Gesetzes, das Verfahren in Angelegenheiten nach dem dritten Titel richtet sich nach den allgemeinen Bestimmungen des Außerstreitgesetzes.
+(2) Auf Antrag einer Partei kann die Öffentlichkeit auch ausgeschlossen werden, wenn ein berechtigtes Interesse daran dargetan wird.
+
+## § 617
+<!-- {"label":"§ 617","id":"NOR40072303","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Zehnter Titel**
+**Sonderbestimmungen**
+**Konsumenten**
+§ 617. (1) Schiedsvereinbarungen zwischen einem Unternehmer und einem Verbraucher können wirksam nur für bereits entstandene Streitigkeiten abgeschlossen werden.
+(2) Schiedsvereinbarungen, an denen ein Verbraucher beteiligt ist, müssen in einem von diesem eigenhändig unterzeichneten Dokument enthalten sein. Andere Vereinbarungen als solche, die sich auf das Schiedsverfahren beziehen, darf dieses nicht enthalten.
+(3) Bei Schiedsvereinbarungen zwischen einem Unternehmer und einem Verbraucher ist dem Verbraucher vor Abschluss der Schiedsvereinbarung eine schriftliche Rechtsbelehrung über die wesentlichen Unterschiede zwischen einem Schiedsverfahren und einem Gerichtsverfahren zu erteilen.
+(4) In Schiedsvereinbarungen zwischen Unternehmern und Verbrauchern muss der Sitz des Schiedsgerichts festgelegt werden. Das Schiedsgericht darf zur mündlichen Verhandlung und zur Beweisaufnahme nur dann an einem anderen Ort zusammentreten, wenn der Verbraucher dem zugestimmt hat oder der Beweisaufnahme am Sitz des Schiedsgerichts erhebliche Schwierigkeiten entgegenstehen.
+(5) Wurde die Schiedsvereinbarung zwischen einem Unternehmer und einem Verbraucher geschlossen, und hat der Verbraucher weder bei Abschluss der Schiedsvereinbarung noch zu dem Zeitpunkt, zu dem eine Klage anhängig gemacht wird, seinen Wohnsitz, gewöhnlichen Aufenthalt oder Beschäftigungsort in dem Staat, in welchem das Schiedsgericht seinen Sitz hat, so ist die Schiedsvereinbarung nur zu beachten, wenn sich der Verbraucher darauf beruft.
+(6) Ein Schiedsspruch ist auch dann aufzuheben, wenn in einem Schiedsverfahren, an dem ein Verbraucher beteiligt ist,
+- 1. gegen zwingende Rechtsvorschriften verstoßen wurde, deren Anwendung auch bei einem Sachverhalt mit Auslandsberührung durch Rechtswahl der Parteien nicht abbedungen werden könnte, oder
+- 2. die Voraussetzungen vorhanden sind, unter denen nach § 530 Abs. 1 Z 6 und 7 ein gerichtliches Urteil mittels Wiederaufnahmsklage angefochten werden kann; diesfalls ist die Frist für die Aufhebungsklage nach den Bestimmungen über die Wiederaufnahmsklage zu beurteilen.
+(7) Hat das Schiedsverfahren zwischen einem Unternehmer und einem Verbraucher stattgefunden, so ist der Schiedsspruch auch aufzuheben, wenn die schriftliche Rechtsbelehrung nach Abs. 3 nicht erteilt wurde.
+
+## § 618
+<!-- {"label":"§ 618","id":"NOR40072304","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+
+**Arbeitsrechtssachen**
+§ 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 7 sinngemäß.
 
 ## Art. 5 § 2
 <!-- {"label":"Art. 5 § 2","id":"NOR12160249","since":"1987-01-01"} -->
@@ -4431,6 +4653,17 @@ Aufhebung des Schiedsspruches
 **Schluß- und Übergangsbestimmungen**
 **(Anm.: aus BGBl. Nr. 70/1985, zu den §§ 2a, 460, 483a, RGBl. Nr. 113/1895)**
 § 2. Die Art. I, II und IV sind auf Verfahren anzuwenden, die nach dem 31. Dezember 1986 gerichtsanhängig werden.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40072329","since":"2006-07-01"} -->
+
+**Artikel VII**
+**In-Kraft-Treten, Übergangsbestimmungen und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 7/2006, zu den §§ 577 bis 618, RGBl. Nr. 113/1895)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 2006 in Kraft.
+(2) Auf Schiedsverfahren, die noch vor dem 1. Juli 2006 eingeleitet wurden, sind die bisher geltenden Bestimmungen anzuwenden.
+(3) Die Wirksamkeit von Schiedsvereinbarungen, die vor dem 1. Juli 2006 geschlossen worden sind, richtet sich nach den bisher geltenden Bestimmungen.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160317","since":"1996-07-01"} -->
