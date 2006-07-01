@@ -125,7 +125,7 @@ A. Luftfahrzeuge.
 - b) ein Luftfahrzeug leichter als Luft vom Zeitpunkt der Loslösung von der Erdoberfläche bis zur Beendigung des neuerlichen Festmachens auf ihr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40069573","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40078287","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Voraussetzungen für die Verwendung im Fluge
 § 12. (1) Soweit in den §§ 7, 18, 20 und 132 nichts anderes bestimmt ist, darf ein Zivilluftfahrzeug im Fluge nur verwendet werden, wenn von der Austro Control GmbH oder von einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde durch eine öffentliche Urkunde bestätigt worden ist, daß es
@@ -176,7 +176,7 @@ Luftfahrzeugregister
 Ein Luftfahrzeug ist lufttüchtig, wenn nach dem jeweiligen Stand der Technik auf Grund seiner Bauart und technischen Ausrüstung die Betriebssicherheit gewährleistet ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40069574","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40099333","since":"2006-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
 Voraussetzung für die Verwendung von ausländischen Luftfahrzeugen
 im Fluge
@@ -189,7 +189,7 @@ im Fluge
 - 3. österreichische Luftfahrzeuge (§ 15) in dem betreffenden anderen Staat unter den gleichen Voraussetzungen für eine Verwendung im Fluge zugelassen werden wie inländische.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12159873","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
+<!-- {"label":"§ 19","id":"NOR40078289","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Feststellung der mangelnden Voraussetzungen für die Verwendung im
 Fluge und Widerruf der Anerkennungen
@@ -197,7 +197,7 @@ Fluge und Widerruf der Anerkennungen
 (2) Anerkennungen ausländischer Bestätigungen der zulässigen Verwendung im Fluge sind von der Austro Control GmbH zu widerrufen, wenn eine der Voraussetzungen des § 18 nicht mehr vorliegt oder im Zeitpunkt der Anerkennung nicht erfüllt war und dieser Mangel noch fortdauert.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40044211","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40078290","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 20. Zwischenbewilligung für Zivilluftfahrzeuge.
 (1) Zivilluftfahrzeuge, die noch nicht allen Voraussetzungen nach § 12 entsprechen, und ausländische Zivilluftfahrzeuge, bei denen nicht alle Voraussetzungen für eine zulässige Verwendung im Fluge vorliegen (§ 18), dürfen nur mit schriftlicher Bewilligung der Austro Control GmbH von einem Flugplatz auf einen anderen im Fluge überstellt und außerhalb von Erprobungsbereichen (§ 7) im Fluge technisch erprobt werden (Zwischenbewilligung).
@@ -827,7 +827,7 @@ V. Teil: Luftfahrthindernisse.
 Die Sicherheitszonen-Verordnung mit Ausnahme des Sicherheitszonenplanes ist in den Gemeinden, auf deren Gebiet sich die Sicherheitszone erstreckt, durch Anschlag an der Amtstafel kundzumachen. Der Sicherheitszonenplan ist in diesen Gemeinden zur Einsichtnahme aufzulegen. Nach der Kundmachung der Sicherheitszonen-Verordnung sind die genannten Gemeinden verpflichtet, in die Verordnung Einsicht zu gewähren.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12145735","since":"1958-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR40078292","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 90. Ersichtlichmachung im Grundbuch.
 Die zur Erteilung von Ausnahmebewilligungen zuständige Behörde (§ 93) hat die sich aus der Sicherheitszonen-Verordnung ergebenden Beschränkungen dem Grundbuchsgericht bekanntzugeben. Die Beschränkungen sind grundbücherlich ersichtlich zu machen.
@@ -999,7 +999,7 @@ der Beförderungsbewilligung.
 § 105. Vor Erteilung der Bewilligung ist dem Land und der Gemeinde der Betriebsstätte Gelegenheit zu geben, zu dem Vorhaben Stellung zu nehmen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12157714","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 106","id":"NOR40078297","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 106. Voraussetzungen der Beförderungsbewilligung.
 (1) Die Beförderungsbewilligung ist zu erteilen, wenn
@@ -1036,7 +1036,7 @@ Betriebsaufnahmebewilligung.
 (3) Ein gemäß Abs. 1 untersagter Beförderungsbetrieb darf erst auf Grund einer neuerlichen Betriebsaufnahmebewilligung aufgenommen werden. Die Bestimmungen des § 108 gelten sinngemäß.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12145758","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 110","id":"NOR40078299","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 110. Widerruf der Beförderungsbewilligung.
 Die für die Erteilung der Beförderungsbewilligung zuständige Behörde hat diese zu widerrufen, wenn
@@ -1188,7 +1188,7 @@ größeren Anzahl von Kleinluftballonen.
 (4) Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies zur Verhinderung von Gefährdungen erforderlich ist.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40059838","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 129","id":"NOR40078301","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 129. Modellflüge.
 (1) Modellflüge dürfen unbeschadet anderer Bestimmungen nur mit einer Bewilligung der gemäß Abs. 2 zuständigen Behörde durchgeführt werden. Außerhalb von Sicherheitszonen gilt dies nur, wenn das Gewicht des Flugmodells 20 kg übersteigt.
@@ -1230,7 +1230,7 @@ Insbesondere sind zu regeln:
 - 13. die zur Vermeidung von rechtswidrigen Eingriffen zu treffenden Maßnahmen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40069575","since":"2006-01-02","amended_by":"BGBl. I Nr. 123/2005"} -->
+<!-- {"label":"§ 132","id":"NOR40078302","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 132. Besondere Verwendung von Zivilluftfahrzeugen.
 (1) Zivilluftfahrzeuge dürfen für eine Verwendung, die nicht gemäß § 12 als zulässig beurkundet worden ist oder nicht gemäß § 18 als zulässig anerkannt worden ist, nur mit Bewilligung der Austro Control GmbH betrieben werden.
@@ -1257,7 +1257,7 @@ Insbesondere sind zu regeln:
 durch Verordnung zu regeln.
 
 ## § 134a
-<!-- {"label":"§ 134a","id":"NOR40059842","since":"2005-03-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 134a","id":"NOR40074823","since":"2006-07-01","amended_by":"BGBl. I Nr. 27/2006"} -->
 
 Sicherheitsmaßnahmen im Bereich der Zivilluftfahrt
 § 134a. (1) Genehmigungen gemäß der Verordnung (EG) Nr. 2320/2002 für Flugplatzhalter, Luftverkehrsunternehmen, reglementierte Beauftragte oder reglementierte Postbehörden/-verwaltungen sind auf Antrag bei Vorliegen aller Voraussetzungen vom Bundesminister für Verkehr, Innovation und Technologie zu erteilen, soweit diese Genehmigungen nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst sind. Die vom Bundesminister für Verkehr, Innovation und Technologie zu erteilenden Genehmigungen sind insoweit befristet, bedingt oder mit Auflagen zu erlassen, als dies im Interesse der Luftsicherheit im Sinne der Verordnung (EG) Nr. 2320/2002 erforderlich ist. Diese Genehmigungen sind vom Bundesminister für Verkehr, Innovation und Technologie zu widerrufen, wenn eine der Genehmigungsvoraussetzungen nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen wurde.
@@ -1265,6 +1265,14 @@ Sicherheitsmaßnahmen im Bereich der Zivilluftfahrt
 (3) Wird durch die Genehmigungen bzw. Aufsichtsmaßnahmen des Bundesministers für Verkehr, Innovation und Technologie gemäß Abs. 1 und 2 der Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung berührt, ist diesbezüglich das Einvernehmen mit diesen herzustellen.
 (4) Der Flughafenausweis für Personal, das Zugang zu den Sicherheitsbereichen eines Flughafens haben muss, darf nur jenen Personen ausgestellt werden, die sich einer Zuverlässigkeitsüberprüfung im Sinne der Verordnung (EG) Nr. 2320/2002 unterzogen haben. Zu diesem Zweck hat der Zivilflugplatzhalter die Daten jener Personen, die sich bei ihm um die Ausstellung eines Flughafenausweises beworben haben, mindestens vier Wochen vor der beabsichtigten Aufnahme der Tätigkeit dem Bundesminister für Verkehr, Innovation und Technologie vorzulegen. Diese Daten haben den Vor- und Familiennamen, das Geburtsdatum, den Geburtsort, die Staatsangehörigkeit, den Hauptwohnsitz und die Zustimmung zur Überprüfung der Zuverlässigkeit zu enthalten. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Daten unverzüglich den Sicherheitsbehörden zu übermitteln. Der Zivilflugplatzhalter darf den Flughafenausweis nur ausstellen, wenn der Bundesminister für Verkehr, Innovation und Technologie nicht spätestens bis zum Zeitpunkt der beabsichtigten Aufnahme der Tätigkeit mitgeteilt hat, dass gegen die überprüfte Person Bedenken im Sinne der Verordnung (EG) Nr. 2320/2002 bestehen. Bei Vorliegen von Anhaltspunkten, wonach eine Person nicht mehr zuverlässig sein könnte, ist die Überprüfung der Zuverlässigkeit zu wiederholen.
 (5) Der Flughafenausweis ist jeweils auf höchstens fünf Jahre zu befristen. Eine Verlängerung ist nur zulässig, wenn sich die betreffende Person einer erneuten Zuverlässigkeitsüberprüfung unterzogen hat. Bei Beendigung der Tätigkeit, die den Zugang zu den Sicherheitsbereichen erforderlich gemacht hat, ist der Flughafenausweis dem Zivilflugplatzhalter unverzüglich zurückzustellen. Der Verlust oder Diebstahl des Flughafenausweises ist von jener Person, auf deren Namen der Flughafenausweis ausgestellt worden ist, unverzüglich dem Zivilflugplatzhalter zu melden. Der Flughafenausweis ist im Sicherheitsbereich deutlich sichtbar zu tragen. Andere mittels Verordnung gemäß § 74 Abs. 1 festgelegte Bestimmungen über das Betreten oder Befahren der nicht allgemein zugänglichen Teile eines Zivilflugplatzes sowie die Rechte des Zivilflugplatzhalters, jedem das Betreten oder Befahren der nicht allgemein zugänglichen Teile des Zivilflugplatzes zu verweigern, bleiben unberührt.
+(6) Fracht, Kurier- und Expresssendungen dürfen von einem Luftverkehrsunternehmen oder dessen Beauftragten nur dann übernommen werden, wenn diese Sendungen einer entsprechenden Sicherheitskontrolle durch einen reglementierten Beauftragten gemäß Abs. 1 unterzogen worden sind. Dies gilt nicht, wenn
+- 1. diese Sendungen
+  - a) von einem bekannten Versender selbst oder
+  - b) von einem reglementierten Beauftragten gemäß Abs. 1
+angeliefert worden sind, oder
+- 2. es sich bei den Sendungen um Transferfracht handelt, die auf dem Luftweg angekommen ist und der Sicherheitsstatus aufrechterhalten worden ist.
+Vor Übernahme der Sendungen durch das Luftverkehrsunternehmen oder dessen Beauftragten ist vom bekannten Versender oder reglementierten Beauftragten der Sicherheitsstatus der Sendungen anzugeben.
+(7) Nach Übernahme der Fracht-, Kurier- und Expresssendungen gemäß Abs. 6 hat das Luftverkehrsunternehmen oder dessen Beauftragter dafür zu sorgen, dass die Sendungen ausschließlich innerhalb des Sicherheitsbereiches gelagert werden, damit der Sicherheitsstatus der Fracht aufrechterhalten wird.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40059843","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
@@ -1443,7 +1451,7 @@ Identifizierungsflüge
 § 145a. Flüge mit Militärluftfahrzeugen zur Identifizierung von Luftfahrzeugen, die im Verdacht stehen, die österreichische Lufthoheit zu verletzen, sind von der Flugsicherung mit Vorrang zu behandeln.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR12157729","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 146","id":"NOR40078304","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 X. Teil
 Haftungsrecht
@@ -1457,20 +1465,20 @@ Haftung
 - 2. Sachen, die eine an Bord des Luftfahrzeuges befindliche oder ein- oder aussteigende Person an sich trägt oder die sich als Frachtgüter oder aufgegebenes Reisegepäck während der Luftbeförderung in der Obhut des Halters befinden, beschädigt werden.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12157730","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 147","id":"NOR40078305","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 147. (1) Benutzte jemand zur Zeit des Unfalls das Luftfahrzeug oder Flugmodell ohne den Willen des Halters, so haftet er anstelle des Halters. Daneben bleibt der Halter für den Ersatz des Schadens haftbar, wenn die Benutzung des Luftfahrzeuges oder Flugmodells durch sein oder der Personen Verschulden ermöglicht worden ist, die mit seinem Willen beim Betrieb des Luftfahrzeuges oder des Flugmodells tätig gewesen sind.
 (2) Abs. 1 gilt nicht, wenn der Benutzer vom Halter für den Betrieb des Luftfahrzeuges oder Flugmodells angestellt oder wenn ihm das Luftfahrzeug oder Flugmodell vom Halter überlassen war. Eine aus dem allgemeinen bürgerlichen Recht abzuleitende Ersatzpflicht eines solchen Benutzers ist ausgeschlossen, wenn er beweist, daß der Schaden nicht durch sein Verschulden verursacht worden ist.
 (3) Benutzer im Sinn der Abs. 1 und 2 ist jeder, der sich den Gebrauch des Luftfahrzeuges oder Flugmodells als solchen mit Herrschaftswillen anmaßt.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR12157731","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 148","id":"NOR40078306","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Solidarhaftung
 § 148. Hat ein Luftfahrzeug oder Flugmodell mehrere Halter, so haften diese zur ungeteilten Hand. Das gleiche gilt für mehrere an einem Unfall Beteiligte. Es haftet jedoch jeder Beteiligte nach den für seine Ersatzpflicht geltenden Vorschriften und, soweit seine Ersatzpflicht begrenzt ist, nur bis zu den für ihn maßgeblichen Haftungshöchstbeträgen.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40059855","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 149","id":"NOR40078307","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Haftungshöchstbeträge
 § 149. (1) Der Ersatzpflichtige haftet für jeden Unfall bis zu folgenden Beträgen:
@@ -1496,31 +1504,31 @@ Höchstgewicht ............................... 65 400 000 Euro
 (4) Die Haftung mehrerer Halter eines Luftfahrzeuges oder Flugmodells für einen Unfall ist durch die in den Abs. 1 bis 3 vorgesehenen Höchstbeträge begrenzt. Im übrigen haftet jeder der an einem Unfall beteiligten Halter bis zu den für ihn vorgesehenen Höchstbeträgen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12157733","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 150","id":"NOR40078308","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 150. (1) Ist eine Jahresrente anstelle eines Kapitalbetrags zu bezahlen, so darf der Kapitalwert der Rente die Höchstbeträge nach § 149 nicht übersteigen.
 (2) Übersteigen die Entschädigungen, die mehreren Geschädigten auf Grund desselben Ereignisses zustehen, die Höchstbeträge nach § 149, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR12157734","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 151","id":"NOR40078309","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 § 151. Die Haftungsgrenzen der §§ 149 und 150 gelten nicht für Schäden, die durch Luftfahrzeuge oder Flugmodelle des Bundesheeres oder der Sicherheitsbehörden im Sinn des § 4 Sicherheitspolizeigesetz, BGBl. Nr. 566/1991, verursacht werden.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12157735","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 152","id":"NOR40078310","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Rückgriffs- und Ausgleichsanspruch
 § 152. (1) Wurde der Schaden durch mehrere Luftfahrzeuge oder Flugmodelle verursacht und sind die Halter einem Dritten kraft Gesetzes zum Schadenersatz verpflichtet, so hängen im Verhältnis der Halter zueinander die Verpflichtung zum Ersatz und der Umfang des Ersatzes von den Umständen, insbesondere davon ab, inwieweit der Schaden überwiegend von dem einen oder anderen verursacht wurde. Das gleiche gilt für die gegenseitige Ersatzpflicht der Halter.
 (2) Abs. 1 gilt entsprechend, wenn neben dem Halter ein anderer für den Schaden verantwortlich ist.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12157736","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 153","id":"NOR40078311","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Anzeigepflicht
 § 153. Der Ersatzberechtigte verliert die Ersatzansprüche nach diesem Abschnitt, wenn er nicht spätestens drei Monate, nachdem er vom Schaden und von der Person des Ersatzpflichtigen Kenntnis erlangt hat, diesem den Unfall anzeigt. Der Rechtsverlust tritt nicht ein, wenn die Anzeige zufolge eines vom Ersatzberechtigten nicht zu vertretenden Umstands unterblieben ist oder der Ersatzpflichtige innerhalb der Frist auf andere Weise vom Unfall Kenntnis erlangt hat.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40044256","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 154","id":"NOR40078312","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 2. Abschnitt
 Haftung aus dem Beförderungsvertrag
@@ -1530,20 +1538,20 @@ Haftung für Fluggäste, Reisegepäck und Luftfracht
 (3) Die §§ 161 und 161a bleiben unberührt.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12157738","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 155","id":"NOR40078313","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Ausschluß der Haftung
 § 155. Die Ersatzpflicht des Beförderers im Falle des § 154 Abs. 1 und 2 tritt nicht ein, wenn er beweist, daß er, seine Leute und sonstige Personen, deren er sich zur Erfüllung des Beförderungsvertrags bedient, alle erforderlichen Maßnahmen zur Verhütung des Schadens getroffen haben oder daß sie diese Maßnahmen nicht treffen konnten.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40044257","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 156","id":"NOR40078314","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Vereinbarung von Haftungsbeschränkungen
 § 156. (1) Für den Fall des Verlustes oder der Beschädigung einer beförderten Sache kann die Haftung für leichte Fahrlässigkeit auf einen Betrag von 35 Euro pro Kilogramm, für Gegenstände, die der Fluggast an sich trägt oder mit sich führt oder als Reisegepäck aufgegeben hat, auf einen Betrag von 1 800 Euro beschränkt werden. Ist die Beförderung unentgeltlich, so kann die Haftung auch bei grober Fahrlässigkeit auf die im ersten Satz vorgesehenen Beträge beschränkt werden.
 (2) Im übrigen sind Vereinbarungen, durch die die Haftung des Beförderers aus dem Beförderungsvertrag ausgeschlossen oder eingeschränkt wird, unwirksam.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR12157740","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 157","id":"NOR40078315","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 3. Abschnitt
 Gemeinsame Bestimmungen für die Haftung
@@ -1551,26 +1559,26 @@ Mitverschulden des Geschädigten
 § 157. Trifft den Geschädigten oder jemanden, dessen Verhalten er zu vertreten hat, ein Verschulden, so ist § 1304 ABGB sinngemäß anzuwenden.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12157741","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 158","id":"NOR40078316","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Anwendung des ABGB
 § 158. Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, ist auf die darin vorgesehenen Ersatzansprüche das ABGB anzuwenden.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12157742","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 159","id":"NOR40078317","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Sonstige Ersatzansprüche
 § 159. Bestimmungen des ABGB und anderer Vorschriften, nach denen Schäden in weiterem Umfang und von anderen Personen als nach diesem Bundesgesetz zu ersetzen sind, bleiben unberührt.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12157743","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 160","id":"NOR40078318","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Gerichtsstand
 § 160. (1) Für Klagen, die auf Grund des 1. und 2. Abschnittes dieses Teils erhoben werden, ist auch das Gericht zuständig, in dessen Sprengel sich der Unfall ereignet hat. Bei diesem Gericht können auch anderweitige aus dem Schadensfall abgeleitete Klageansprüche gegen den Halter oder Beförderer oder einen sonst Ersatzpflichtigen erhoben werden.
 (2) Für Klagen, die auf Grund des § 154 erhoben werden, ist auch das Gericht des Bestimmungsortes zuständig.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40044258","since":"2003-09-01","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 161","id":"NOR40078319","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 4. Abschnitt
 Haftung nach internationalen Abkommen und Haftung für Postsendungen
@@ -1584,13 +1592,13 @@ Haftung von Luftfahrtunternehmen der Gemeinschaft
 § 161a. Für die Haftung von Luftfahrtunternehmen bei der Beförderung von Fluggästen und deren Gepäck im Luftverkehr ist die Verordnung (EG) Nr. 2027/97 über die Haftung von Luftfahrtunternehmen bei Unfällen, ABl. Nr. L 285 vom 17. Oktober 1997, S 1, in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12157745","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 162","id":"NOR40078320","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Haftung für Postsendungen
 § 162. Werden Sendungen, welche bei der Post aufgegeben werden, im Luftfahrzeug befördert, so bestimmt sich die Haftung ausschließlich nach den postrechtlichen Vorschriften.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR12157746","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 163","id":"NOR40078321","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 5. Abschnitt
 Versicherung
@@ -1600,7 +1608,7 @@ Luftfahrzeug befördert werden
 (2) Der Vertrag ist so abzuschließen, daß bei einem Wechsel des Halters während der Versicherungsdauer auch die Haftpflicht des neuen Halters gedeckt ist.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40059856","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 164","id":"NOR40078322","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Fluggast-Versicherungen
 § 164. (1) Der Halter eines Luftfahrzeuges hat, außer bei gemäß den §§ 161 und 161a durchgeführten Beförderungen, pro vorhandenen Passagierplatz für seine Fluggäste eine Versicherung gegen Unfälle an Bord des Luftfahrzeuges oder beim Ein- oder Aussteigen abzuschließen. Unentgeltliche Flüge im Rahmen des Flugsports sind davon nicht betroffen.
@@ -1613,20 +1621,20 @@ Fluggast-Versicherungen
 (7) Der Betreiber eines Luftfahrtgerätes, mit dem Personen befördert werden, hat pro vorhandenen Passagierplatz für seine Fluggäste die im Abs. 1 und 5 genannten Versicherungen abzuschließen. Die Abs. 2 bis 4 sind anzuwenden. Dies gilt nicht, wenn nach anderen bundes- oder landesgesetzlichen Regelungen eine vergleichbare Versicherungspflicht vorgeschrieben ist.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR12157748","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 165","id":"NOR40078323","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Haftpflichtversicherung für Fracht und Fluggastgepäck
 § 165. (1) Ein Luftverkehrsunternehmen hat für die von ihm beförderte Fracht und das Fluggastgepäck eine Haftpflichtversicherung zumindest über die in § 156 genannten Beträge abzuschließen.
 (2) Im Fall des § 161 ist eine Haftpflichtversicherung für Fracht und Fluggastgepäck zumindest über die in den internationalen Abkommen genannten Summen abzuschließen.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12157749","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 166","id":"NOR40078324","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Ansprüche gegen den Versicherer
 § 166. Der Geschädigte kann den ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrages auch gegen den Versicherer geltend machen. Der Versicherer und der ersatzpflichtige Versicherte haften als Gesamtschuldner. Wird das versicherte Risiko von mehreren Versicherern getragen, haften diese dem Geschädigten als Gesamtschuldner.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40059857","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 167","id":"NOR40078325","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Grundsätze der Pflichtversicherung
 § 167. (1) Die Versicherungen nach den §§ 163, 164 und 165 sind bei einem zum Betrieb dieses Versicherungszweiges in Österreich berechtigten Versicherer abzuschließen. Auf den Versicherungsvertrag muß jedenfalls österreichisches Recht anzuwenden sein. Eine Anzeige eines Umstandes, der das Nichtbestehen oder die Beendigung des Versicherungsverhältnisses im Sinne des § 158c Abs. 2 Versicherungsvertragsgesetz 1958 zur Folge hat, ist an die Austro Control GmbH zu richten.
@@ -1635,14 +1643,14 @@ Grundsätze der Pflichtversicherung
 (4) Abs. 1 gilt nicht für Luftverkehrsunternehmen, die eine Bewilligung gemäß dem Bundesgesetz über den zwischenstaatlichen Luftverkehr (BGzLV) benötigen.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR12157751","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 168","id":"NOR40078326","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 Versicherungsnachweis
 § 168. (1) Der Versicherer hat dem Versicherungsnehmer auf Verlangen nach der Übernahme der Verpflichtungen aus einer vorgeschriebenen Haftpflichtversicherung oder Fluggast-Unfallversicherung eine Bestätigung über die Übernahme dieser Verpflichtungen (Versicherungsnachweis) kostenlos auszustellen. Auf dem Versicherungsnachweis ist anzugeben, daß auf den Versicherungsvertrag österreichisches Recht anzuwenden ist.
 (2) Der Versicherungsnachweis über die aufrechte Versicherung gemäß den §§ 163 bis 165 ist in den Luftfahrzeugen mitzuführen und jederzeit auf Verlangen den Organen der Aufsichtsbehörde, den Organen der Austro Control GmbH und sonstigen, mit der Überwachung der Einhaltung der in der Luftfahrt geltenden Rechts- und Sicherheitsvorschriften (§ 119 lit. e) betrauten Personen (§ 120) vorzulegen.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40074826","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
+<!-- {"label":"§ 169","id":"NOR40078327","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
 
 XI. Teil
 Strafbestimmungen und einstweilige Zwangs- und Sicherheitsmaßnahmen
