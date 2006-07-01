@@ -3759,20 +3759,26 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. B
 (7) § 83a ist auf Beamte, die gemäß Abs. 1 von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden sind, im Falle ihrer Versetzung in den Ruhestand wegen dauernder Dienstunfähigkeit mit der Maßgabe weiter anzuwenden, dass die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit spätestens mit dem Tag vor der Wirksamkeit der Überstellung endet.
 
 ## § 113h
-<!-- {"label":"§ 113h","id":"NOR40072677","since":"2005-07-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 113h","id":"NOR40080187","since":"2006-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 Maßnahmen betreffend die Zusammenlegung der Wachkörper im Bereich
 des Bundesministeriums für Inneres
+und die Bundesheerreform 2010
 § 113h. (1) Wird in Folge der Zusammenführung der Wachkörper im Bereich des Bundesministeriums für Inneres ein Beamter des Exekutivdienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes der Sicherheitsverwaltung gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm ein Differenzausgleich und nach Ablauf der Frist des § 113e Abs. 2 an Stelle der Zulagen nach § 36 und § 77 eine ruhegenussfähige Ergänzungszulage.
+(1a) Wird in Folge der Bundesheerreform 2010 im Bereich des Bundesministeriums für Landesverteidigung ein Beamter des Militärischen Dienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen, oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm
+- 1. ein Differenzausgleich und
+- 2. wenn der Beamte des Militärischen Dienstes nicht mehr in einem Bereich, der der Einsatzorganisation zugeordnet ist, tätig ist, an Stelle der Zulage nach § 98 für die Dauer von 6 Jahren eine ruhegenussfähige Ergänzungszulage.
+§ 113e ist mit der Maßgabe anzuwenden, dass abweichend von § 113e Abs. 2 der Zeitraum des möglichen Fortbezuges der bisherigen Funktionszulage spätestens nach sechs Jahren endet.
 (2) Die Höhe der Ergänzungszulage nach Abs. 1 ergibt sich aus dem Unterschied zwischen der jeweiligen neuen Funktionszulage des Beamten und der für seine bisherige Funktion vorgesehenen Funktionszulage. Die Ergänzungszulage endet spätestens nach Ablauf von drei Jahren.
-(3) Die Höhe des Differenzausgleiches nach Abs. 1 ergibt sich aus dem Unterschied zwischen
+(3) Die Höhe des Differenzausgleiches nach Abs. 1 und 1a Z 1 ergibt sich aus dem Unterschied zwischen
 - 1. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, auf die der Beamte vor der Versetzung oder Verwendungsänderung unmittelbar Anspruch gehabt hat, und
 - 2. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, die dem Beamten nach der Versetzung oder Verwendungsänderung auf dem neuen Arbeitsplatz gebühren,
 solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. Der Differenzausgleich endet spätestens nach Ablauf von sechs Jahren.
 (4) Auf den nach Abs. 3 gebührenden Differenzausgleich sind anzuwenden:
 - 1. § 15 Abs. 4 und 5 und
 - 2. § 15a Abs. 2.
-(5) Die Abs. 1 bis 4 sind nur auf jene Beamten anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 31. März 2006 erfolgt ist und die zum 31. Dezember 2009 weiterhin auf einem Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe verwendet werden.
+(5) Die Abs. 1, 2, 3 und 4 sind nur auf jene Beamten des Bundesministeriums für Inneres anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 31. März 2006 erfolgt ist.
+(6) Die Abs. 1a bis 4 sind nur auf jene Beamten des Bundesministeriums für Landesverteidigung anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 1. Juli 2007 erfolgt ist. Eine weitere Verlängerung um 12 Monate ist möglich.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40072678","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
