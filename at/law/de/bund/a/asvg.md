@@ -190,7 +190,7 @@ Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden,
   - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40121095","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40121094","since":"2006-07-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -674,7 +674,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40146927","since":"2006-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40146928","since":"2006-07-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -778,7 +778,7 @@ Die aus der Verlautbarung im Internet zusätzlich entstehenden Kosten sind von j
 (12) Der Hauptverband ist verpflichtet, eine Datenschutzverordnung für alle Sozialversicherungsträger zu erlassen und im Internet zu veröffentlichen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40050441","since":"2005-01-01","amended_by":"BGBl. I Nr. 18/2004"} -->
+<!-- {"label":"§ 31a","id":"NOR40080743","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem**
@@ -2379,7 +2379,7 @@ die Selbstversicherung aufgenommen wird, die in Z. 1 bis 3 bezeichneten Zeiten, 
 Zeiten der in der Z. 1 bis 7 genannten Art, die sich zeitlich decken, sind nur einfach zu zählen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40071454","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
+<!-- {"label":"§ 122","id":"NOR40080746","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung.**
 § 122. (1) Der Versicherte hat nach Maßgabe der folgenden Bestimmungen Anspruch auf die Leistungen der Krankenversicherung für sich und seine Angehörigen (§ 123), wenn der Versicherungsfall
@@ -2646,7 +2646,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40071459","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 138","id":"NOR40080749","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -4036,16 +4036,20 @@ jedenfalls der knappschaftlichen Pensionsversicherung leistungszugehörig.
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter oder der Angestellten ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
 
 ## § 247
-<!-- {"label":"§ 247","id":"NOR40049413","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 247","id":"NOR40080727","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
-**Feststellung von Versicherungszeiten der Pensionsversicherung**
-§ 247. Der leistungszuständige Pensionsversicherungsträger hat die nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten festzustellen, wenn dies der (die) Versicherte beantragt. Für die Antragstellung und die Feststellung der Leistungszuständigkeit ist § 223 Abs. 2 entsprechend anzuwenden.
+**Feststellung von Versicherungs- und Schwerarbeitszeiten**
+§ 247. (1) Der leistungszuständige Pensionsversicherungsträger hat die nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten festzustellen, wenn dies der (die) Versicherte beantragt. Für die Antragstellung und die Feststellung der Leistungszuständigkeit ist § 223 Abs. 2 entsprechend anzuwenden.
+(2) Der leistungszuständige Pensionsversicherungsträger hat die Schwerarbeitszeiten im Sinne des § 607 Abs. 14 dieses Bundesgesetzes und des § 4 Abs. 4 APG festzustellen, wenn die versicherte Person
+- 1. bereits 444 Versicherungsmonate erworben hat und
+- 2. dies frühestens drei Jahre vor Vollendung des Anfallsalters nach § 607 Abs. 12 oder frühestens drei Jahre vor Vollendung des frühestmöglichen Anfallsalters nach § 4 Abs. 3 APG beantragt.
+Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 247a
-<!-- {"label":"§ 247a","id":"NOR12093752","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
+<!-- {"label":"§ 247a","id":"NOR40080728","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
-**Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
-§ 247a. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 247 bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+**Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungs- und Schwerarbeitszeiten**
+§ 247a. Ergibt sich nachträglich, daß die Feststellung von Versicherungs- und Schwerarbeitszeiten gemäß § 247 bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
 ## § 248
 <!-- {"label":"§ 248","id":"NOR40043191","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -5522,7 +5526,7 @@ verwendbar sind. Diese Liste samt einer Begründung für die Anführung der Arzn
 (2) Das Bundesministerium für Gesundheit und Frauen hat jede Aufhebung der Zulassung einer Arzneispezialität dem Hauptverband mitzuteilen. Die Arzneispezialität ist unverzüglich aus dem Erstattungskodex zu streichen.
 
 ## § 351g
-<!-- {"label":"§ 351g","id":"NOR40049795","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 351g","id":"NOR40080752","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Verordnungsermächtigung, Werbeverbot**
 § 351g. (1) Die nähere Organisation zur Aufnahme einer Arzneispezialität und das Verfahren zur Herausgabe des Erstattungskodex regelt der Hauptverband durch Verordnung, die der Genehmigung der Bundesministerin für Gesundheit und Frauen bedarf. Vor Genehmigung hat eine Anhörung der Wirtschaftskammer Österreich zu erfolgen. Diese Verfahrensordnung hat insbesondere Zahl, Qualität und Form der vorzulegenden Unterlagen festzulegen und Regeln darüber zu enthalten, in welchen Fällen weiterführende Studien notwendig sind. Die Verordnung ist vom Hauptverband im Internet kundzumachen.
@@ -5558,7 +5562,7 @@ Die Beisitzer(innen) sowie jeweils ein(e) Stellvertreter(in) werden von der Bund
 - 2. seine Pflichten nicht erfüllt oder nicht in der Lage ist, seine Pflichten zu erfüllen.
 
 ## § 351i
-<!-- {"label":"§ 351i","id":"NOR40049803","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 351i","id":"NOR40080753","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Aufgaben der Unabhängigen Heilmittelkommission**
 § 351i. (1) Die Unabhängige Heilmittelkommission entscheidet
@@ -5611,14 +5615,14 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 § 353. Das in diesem Teil geregelte Verfahren gliedert sich in das Verfahren in Leistungssachen (§ 354) und das Verfahren in Verwaltungssachen (§ 355).
 
 ## § 354
-<!-- {"label":"§ 354","id":"NOR12093903","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 354","id":"NOR40080730","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Leistungssachen.**
 § 354. Leistungssachen sind die Angelegenheiten, in denen es sich handelt um
 - 1. die Feststellung des Bestandes, des Umfanges oder des Ruhens eines Anspruches auf eine Versicherungsleistung einschließlich einer Feststellung nach § 367 Abs. 1, soweit nicht hiebei die Versicherungszugehörigkeit (§§ 13 bis 15), die Versicherungszuständigkeit (§§ 26 bis 30), die Leistungszugehörigkeit (§ 245) oder die Leistungszuständigkeit (§ 246) in Frage steht;
 - 2. Feststellung der Verpflichtung zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung,
 - 3. Streitigkeiten über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles,
-- 4. Feststellung von Versicherungszeiten der Pensionsversicherung außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten (§ 247).
+- 4. Feststellung von Versicherungs- und Schwerarbeitszeiten außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten (§ 247).
 
 ## § 355
 <!-- {"label":"§ 355","id":"NOR12093904","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -5715,7 +5719,7 @@ eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherung
 (2) Abs. 1 ist entsprechend anzuwenden, wenn mangels entsprechender Minderung der Arbeitsfähigkeit ein Antrag auf Zuerkennung einer Invaliditäts-, Berufsunfähigkeits-, Knappschafts- oder Knappschaftsvollpension abgelehnt oder eine solche Pension entzogen worden ist.
 
 ## § 363
-<!-- {"label":"§ 363","id":"NOR40083096","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 363","id":"NOR40080754","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Unfallmeldung**
 § 363. (1) Die Dienstgeber und die sonstigen meldepflichtigen Personen oder Stellen (§§ 33 bis 37, 39) haben jeden Arbeitsunfall, durch den eine unfallversicherte Person getötet oder mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung zu melden. Auf die gleiche Weise haben die meldepflichtigen Personen (Stellen) die Berufskrankheit eines Unfallversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung zu melden.
@@ -5751,13 +5755,13 @@ Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der 
 (3) Zur Klärung der Frage, ob ein Krankheitszustand ganz oder teilweise als Berufskrankheit anzusehen ist, kann der Träger der Unfallversicherung eine gutächtliche Äußerung des Arbeitsinspektionsarztes beim Zentralarbeitsinspektorate einholen. Einem Antrage des Arbeitsinspektionsarztes auf Vornahme von Ermittlungen, erforderlichenfalls von weiteren ärztlichen Untersuchungen hat der Versicherungsträger zu entsprechen.
 
 ## § 367
-<!-- {"label":"§ 367","id":"NOR12093916","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 367","id":"NOR40080731","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Bescheide der Versicherungsträger in Leistungssachen.**
 § 367. (1) Über den Antrag auf Zuerkennung einer Leistung aus der Krankenversicherung oder auf Gewährung von Unfallheilbehandlung, von Familien-, Tag-, Versehrten- und Übergangsgeld oder von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln aus der Unfallversicherung, ferner bei amtswegiger Feststellung der angeführten Leistungen der Unfallversicherung sowie über den Antrag auf Gewährung von Übergangsgeld aus der Pensionsversicherung ist ein Bescheid zu erlassen, wenn
 - 1. der Versicherungsträger von sich aus ohne Einwilligung des Erkrankten (Versehrten) Anstaltspflege oder Wiederaufnahme der Heilbehandlung verfügt oder wenn
 - 2. die beantragte Leistung ganz oder teilweise abgelehnt wird und der Anspruchswerber ausdrücklich einen Bescheid verlangt.
-Über den Antrag auf Zuerkennung oder über die amtswegige Feststellung einer sonstigen Leistung aus der Unfallversicherung, ausgenommen eine Leistung nach § 173 Z 1 lit. c sowie die Feststellung, daß eine Gesundheitsstörung Folge eines Arbeitsunfalls beziehungsweise einer Berufskrankheit ist, auch wenn nach Eintritt einer Gesundheitsstörung eine Leistung aus der Unfallversicherung nicht anfällt, ferner über den Antrag auf eine Leistung gemäß § 222 Abs. 1 und 2 aus der Pensionsversicherung sowie auf Feststellung von Versicherungszeiten der Pensionsversicherung außerhalb des Leistungsfeststellungsverfahrens (§ 247) ist jedenfalls ein Bescheid zu erlassen. Über einen Antrag auf Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist, sofern die Wartezeit (§ 236) erfüllt ist, über das Vorliegen der Invalidität, Berufsunfähigkeit oder Dienstunfähigkeit im Bescheid gesondert zu entscheiden.
+Über den Antrag auf Zuerkennung oder über die amtswegige Feststellung einer sonstigen Leistung aus der Unfallversicherung, ausgenommen eine Leistung nach § 173 Z 1 lit. c sowie die Feststellung, daß eine Gesundheitsstörung Folge eines Arbeitsunfalls beziehungsweise einer Berufskrankheit ist, auch wenn nach Eintritt einer Gesundheitsstörung eine Leistung aus der Unfallversicherung nicht anfällt, ferner über den Antrag auf eine Leistung gemäß § 222 Abs. 1 und 2 aus der Pensionsversicherung sowie auf Feststellung von Versicherungs- und Schwerarbeitszeiten außerhalb des Leistungsfeststellungsverfahrens (§ 247) ist jedenfalls ein Bescheid zu erlassen. Über einen Antrag auf Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist, sofern die Wartezeit (§ 236) erfüllt ist, über das Vorliegen der Invalidität, Berufsunfähigkeit oder Dienstunfähigkeit im Bescheid gesondert zu entscheiden.
 (2) Abs. 1 ist entsprechend anzuwenden bei Entziehung, Versagung, Neufeststellung, Widerruf, Abfindung, Abfertigung oder Feststellung des Ruhens eines Leistungsanspruches, ferner bei Geltendmachung des Anspruches auf Rückersatz einer unrechtmäßig bezogenen Leistung, bei Aufrechnung auf eine Geldleistung oder Zurückhaltung der Ausgleichszulage.
 (3) Abweichend von den Bestimmungen der Abs. 1 und 2 sind Bescheide über die Auswirkung
 - a) von Renten- oder Pensionsanpassungen gemäß den Bestimmungen des Abschnittes VIa des Ersten Teiles,
@@ -5765,10 +5769,10 @@ Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der 
 nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres verlangt, für das die Anpassung (Vervielfachung) vorgenommen wurde.
 
 ## § 368
-<!-- {"label":"§ 368","id":"NOR40049811","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 368","id":"NOR40080732","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Frist für die Bescheiderteilung.**
-§ 368. (1) Bescheide über Anträge auf Zuerkennung von Leistungen aus der Krankenversicherung sind binnen zwei Wochen nach der Einbringung des Antrages, Bescheide über die Feststellung von Leistungen aus der Unfallversicherung binnen sechs Monaten nach dem Einlangen der Unfallmeldung (nach dem Einlangen des Antrages), Bescheide über Anträge auf Zuerkennung von Leistungen aus der Pensionsversicherung sowie über die Feststellung von Versicherungszeiten der Pensionsversicherung außerhalb des Leistungsfeststellungsverfahrens binnen sechs Monaten nach dem Einlangen des Antrages an den Anspruchswerber zu erlassen. Zeiten, während derer das Verfahren gemäß § 38 zweiter Satz AVG. 1950, BGBl. Nr. 172, ausgesetzt ist, werden in diese Fristen nicht eingerechnet.
+§ 368. (1) Bescheide über Anträge auf Zuerkennung von Leistungen aus der Krankenversicherung sind binnen zwei Wochen nach der Einbringung des Antrages, Bescheide über die Feststellung von Leistungen aus der Unfallversicherung binnen sechs Monaten nach dem Einlangen der Unfallmeldung (nach dem Einlangen des Antrages), Bescheide über Anträge auf Zuerkennung von Leistungen aus der Pensionsversicherung sowie über die Feststellung von Versicherungs- und Schwerarbeitszeiten außerhalb des Leistungsfeststellungsverfahrens binnen sechs Monaten nach dem Einlangen des Antrages an den Anspruchswerber zu erlassen. Zeiten, während derer das Verfahren gemäß § 38 zweiter Satz AVG. 1950, BGBl. Nr. 172, ausgesetzt ist, werden in diese Fristen nicht eingerechnet.
 (2) Hat der Versicherungsträger einen Bescheid zu erlassen, kann er dies aber innerhalb der nach Abs. 1 in Betracht kommenden Frist nicht, weil der Sachverhalt noch nicht genügend geklärt ist, so hat er, wenn seine Leistungspflicht dem Grunde nach feststeht, die Leistung zu bevorschussen. Solche Vorschüsse kann er auch, sobald seine Leistungspflicht dem Grunde nach feststeht, schon vor Ablauf der Frist nach Abs. 1 gewähren.
 
 ## § 369
@@ -5943,7 +5947,7 @@ sein.
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 421
-<!-- {"label":"§ 421","id":"NOR40071001","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 421","id":"NOR40080755","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 421. (1) Die Versicherungsvertreter sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber unter Bedachtnahme auf ihre fachliche Eignung und auf die einzelnen von den entsendeberechtigten Stellen jeweils zu vertretenden Berufsgruppen in die Verwaltungskörper der Versicherungsträger zu entsenden. Die Interessenvertretungen haben die Entsendung nach dem Mandatsergebnis der Wahl zu ihrem jeweiligen satzungsgebenden Organ (zB Vollversammlung, Hauptversammlung) auf Vorschlag der jeweils wahlwerbenden Gruppe nach dem System d’Hondt unter sinngemäßer Anwendung von Abs. 2 dritt- und vorletzter Satz vorzunehmen; sind die Interessenvertretungen mehrerer Länder oder eine bundesweite Interessenvertretung zur Entsendung berufen, so sind dabei die jeweiligen (bei bundesweiter Zuständigkeit: sämtliche) Landesmandatsergebnisse zusammenzuzählen. Soweit die Wirtschaftskammern zur Entsendung berechtigt sind, hat die Nominierung der Versicherungsvertreter nach dem Mandatsergebnis der Wahlen zu den Fachorganisationen (Fachvertretungen) zu erfolgen. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter der Dienstnehmergruppe vom Österreichischen Gewerkschaftsbund, und zwar von der in Betracht kommenden Gewerkschaft, und die Versicherungsvertreter der Dienstgebergruppe vom Landeshauptmann zu entsenden; erstreckt sich der Sprengel des Versicherungsträgers auf mehr als ein Land, so sind die Versicherungsvertreter der Dienstgebergruppe
@@ -6353,7 +6357,7 @@ zu beschließen.
 § 441h. Zwei in einer gemeinsamen Sitzung der Vorsitzenden der Betriebsvertretungen aller Versicherungsträger aus ihrer Mitte mit einfacher Mehrheit der gültig abgegebenen Stimmen gewählte VertreterInnen sind an den Sitzungen der Trägerkonferenz und des Verbandsvorstandes mit beratender Stimme teilnahmeberechtigt. § 439 ist entsprechend anzuwenden.
 
 ## § 442
-<!-- {"label":"§ 442","id":"NOR40071003","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 442","id":"NOR40080756","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **ABSCHNITT IVb**
 **Sozial- und Gesundheitsforum Österreich**
@@ -6441,11 +6445,11 @@ Es ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustelle
 § 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den jeweils zuständigen Bundesminister (§ 446 Abs. 3 Z 1 und 2) im Einvernehmen mit dem jeweils anderen Bundesminister und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 81 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
 
 ## § 447
-<!-- {"label":"§ 447","id":"NOR40071039","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 447","id":"NOR40080733","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
-§ 447. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 – zu ihrer Wirksamkeit der Genehmigung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) im Einvernehmen mit dem jeweils anderen Bundesminister und dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
-(1a) Beschlüsse der Verwaltungskörper über den Abschluss von Bestandverträgen bedürfen – nach Zustimmung des Hauptverbandes nach § 31 Abs. 7 Z 1 – zu ihrer Wirksamkeit der Genehmigung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) im Einvernehmen mit dem jeweils anderen Bundesminister und dem Bundesminister für Finanzen.
+§ 447. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 – zu ihrer Wirksamkeit der Genehmigung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) im Einvernehmen mit dem jeweils anderen Bundesminister. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
+(1a) Beschlüsse der Verwaltungskörper über den Abschluss von Bestandverträgen bedürfen – nach Zustimmung des Hauptverbandes nach § 31 Abs. 7 Z 1 – zu ihrer Wirksamkeit der Genehmigung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) im Einvernehmen mit dem jeweils anderen Bundesminister.
 (2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
 - 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 nicht übersteigt, oder
 - 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
@@ -6456,7 +6460,7 @@ Es ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustelle
 (3) Beschlüsse der Verwaltungskörper über Angelegenheiten nach den Abs. 2 und 2a sind binnen einem Monat nach Beschlußfassung dem jeweils zuständigen Bundesminister (§ 446 Abs. 3 Z 1 und 2) anzuzeigen.
 
 ## § 447a
-<!-- {"label":"§ 447a","id":"NOR40061929","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 447a","id":"NOR40080757","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Ausgleichsfonds der Krankenversicherungsträger.**
 § 447a. (1) Der beim Hauptverband errichtete Ausgleichsfonds hat eine ausgeglichene Gebarung bzw. eine ausreichende Liquidität der Gebietskrankenkassen zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für soziale Verwaltung vorzulegen.
@@ -6475,7 +6479,7 @@ Es ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustelle
 zu überweisen.
 
 ## § 447b
-<!-- {"label":"§ 447b","id":"NOR40061131","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 447b","id":"NOR40080759","since":"2006-07-01"} -->
 
 **Strukturausgleich**
 § 447b. (1) Zum Ausgleich von Strukturnachteilen gebühren den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) nach Maßgabe der Abs. 2 bis 5 für ein Geschäftsjahr Strukturausgleichs-Zuschüsse aus dem Ausgleichsfonds.
@@ -6484,7 +6488,7 @@ zu überweisen.
 (4) Der Hauptverband hat die Strukturausgleichs-Zuschüsse nach Vorliegen der zu ihrer Ermittlung notwendigen Unterlagen den in Betracht kommenden Krankenversicherungsträgern bis zum 1. Oktober des Folgegeschäftsjahres zu überweisen.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40066298","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 447f","id":"NOR40110985","since":"2006-07-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds für die Jahre 2005 bis 2008 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Der Pauschalbeitrag für das Jahr 2005 errechnet sich aus dem endgültigen Pauschalbeitrag des Jahres 2004 auf Grund des § 447f Abs. 1 in der am 31. Dezember 2004 geltenden Fassung, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung im Jahr 2005 gegenüber dem Jahr 2004 gestiegen sind. Die Pauschalbeiträge für die Jahre 2006, 2007 und 2008 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Beitragseinnahmen aus
@@ -6604,7 +6608,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (17) Der Höhe der gemäß Abs. 4a und 5 zu berücksichtigenden Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG sind zunächst auf Basis der Daten früherer Jahre vom Hauptverband geschätzte Beträge zugrunde zu legen. Die Landesgesundheitsfonds haben dem Hauptverband bis spätestens 31. März, erstmals bis 31. März 2006, die Höhe der Einnahmen des Vorjahres an diesen Beiträgen bekannt zu geben. Der Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die endgültige Abrechnung der Mittel vorbehaltlich des fristgerechten Vorliegens der Mitteilungen aller Landesgesundheitsfonds bis spätestens 30. Juni eines jeden Jahres durchzuführen und die Differenzen bei den jeweils nächsten Fälligkeiten auszuzahlen bzw. einzubehalten.
 
 ## § 447h
-<!-- {"label":"§ 447h","id":"NOR40061161","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 447h","id":"NOR40110987","since":"2006-07-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Fonds für Vorsorge(Gesunden)untersuchungen und Gesundheitsförderung**
 § 447h. (1) Beim Hauptverband ist ein Fonds für Vorsorge(Gesunden)untersuchungen und Gesundheitsförderung zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
@@ -6788,7 +6792,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Der Hauptverband wird ermächtigt, die nach Abs. 1 übermittelten Daten an den zuständigen Träger der Pensionsversicherung weiterzuleiten. Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz, dem GSVG und dem BSVG verwendet werden.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40066300","since":"2005-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 460","id":"NOR40080734","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **ABSCHNITT IX**
 **Bedienstete**
@@ -6796,6 +6800,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
 (3) Die Bediensteten der Versicherungsträger (des Hauptverbandes) unterstehen dienstlich dem Vorstand (Verbandsvorstand). Der Obmann (der/die Verbandsvorsitzende) ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienste zu verfügen.
 (3a) Die leitenden Angestellten und die leitenden Ärzte (Ärztinnen) der im § 427 Abs. 1 Z 1 bis 4 genannten Versicherungsträger sowie deren ständige StellvertreterInnen sind im Wege einer öffentlichen Ausschreibung für jeweils fünf Jahre zu bestellen; Wiederbestellungen sind zulässig. Davon abweichende Vereinbarungen sind rechtsunwirksam.
+(3b) Ist ein Bediensteter (eine Bedienstete) eines Versicherungsträgers (des Hauptverbandes) mit einer Funktion nach Abs. 3a betraut worden, so darf er (sie) nach Ablauf der Befristung mit einem Dienstposten betraut werden, der mit einer Verschlechterung der Entgelt- oder sonstigen Arbeitsbedingungen verbunden ist.
 (4) Der leitende Angestellte und der leitende Arzt der im § 427 Abs. 1 Z 1 bis 4 genannten Versicherungsträger und des Hauptverbandes dürfen erst nach vorher eingeholter Zustimmung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) bestellt und entlassen werden.
 (4a) Für jeden leitenden Angestellten (jede leitende Angestellte) und für jeden leitenden Arzt (jede leitende Ärztin) der im § 427 Abs. 1 Z 3 bis 5 genannten Versicherungsträger darf jeweils nur ein ständiger Stellvertreter (eine ständige Stellvertreterin) bestellt werden; für jeden leitenden Angestellten (jede leitende Angestellte) und für jeden leitenden Arzt (jede leitende Ärztin) der im § 427 Abs. 1 Z 1 und 2 genannten Versicherungsträger dürfen jeweils zwei ständige Stellvertreter(innen) bestellt werden.
 (5) Der Bedienstete hat beim Dienstantritt dem Obmann (dem/der Verbandsvorsitzenden) durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
@@ -7080,7 +7085,7 @@ haben.
 (3) Die Satzung und die Krankenordnung der Versicherungsanstalt für Eisenbahnen und Bergbau haben je einen besonderen Teil für die Krankenversicherung nach § 472 zu enthalten.
 
 ## § 474
-<!-- {"label":"§ 474","id":"NOR40061163","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 474","id":"NOR40083136","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Leistungen in der allgemeinen Krankenversicherung der Eisenbahnbediensteten.**
 § 474. (1) Auf die bei der Versicherungsanstalt für Eisenbahnen und Bergbau Versicherten, die nicht zu den im § 472 bezeichneten Personen gehören, sind die Bestimmungen der §§ 55 Abs. 1 und 2, 59 bis 61, 61b, 62 bis 70a, 71, 74 Abs. 1, 76 bis 78, 82 und 83 des Bundesgesetzes über die Kranken- und Unfallversicherung öffentlich Bediensteter mit den sich aus § 472 Abs. 2 Z. 1 bis 3 ergebenden Änderungen entsprechend anzuwenden, die Bestimmung des § 70 jedoch nur hinsichtlich der Maßnahmen zur Festigung der Gesundheit und die Bestimmungen des § 74 Abs. 1 nur hinsichtlich der Leistungen des ärztlichen Beistandes und des Hebammenbeistandes, der Heilmittel und Heilbehelfe und Pflege in einer Krankenanstalt. Die Bestimmungen der §§ 51 Abs. 1 Z 1 und 51e sind auf die im ersten Satz genannten Versicherten, soweit es sich um Personen handelt, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Wochen haben, mit der Maßgabe anzuwenden, daß der Beitragssatz ab dem Beitragszeitraum Juli 1993 6,9% beträgt; für alle übrigen im ersten Satz genannten Versicherten gilt der im § 51 Abs. 1 Z 1 lit. b oder f bezeichnete Beitragssatz. Der Beitragssatz in der Krankenversicherung für Selbstversicherte mit Ausnahme der Selbstversicherten nach § 19a beträgt ab dem Beitragszeitraum Juli 1993 6,9% der Beitragsgrundlage.
@@ -8852,7 +8857,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (8) § 135a Abs. 4 in der am 31. März 2003 geltenden Fassung ist für das Kalenderjahr 2003 weiterhin anzuwenden.
 
 ## § 607
-<!-- {"label":"§ 607","id":"NOR40071044","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 607","id":"NOR40080735","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
 **Schlussbestimmungen zu Art. 73 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 607. (1) Es treten in Kraft:
@@ -8992,7 +8997,7 @@ dabei gilt § 231 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherun
 - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder § 116 Abs. 1 Z 3 GSVG oder § 107 Abs. 1 Z 3 BSVG).
 § 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 15 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte bzw. in der knappschaftlichen Pensionsversicherung das Ausmaß von 1,955 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch 2,175 Steigerungspunkte, im Jahr 2008 durch 2,125 Steigerungspunkte, im Jahr 2009 durch 2,075 Steigerungspunkte und im Jahr 2010 durch 2,025 Steigerungspunkte ersetzt wird; Abs. 15 zweiter und dritter Satz sind anzuwenden. § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2007 erfüllt sind. Ab 1. Jänner 2008 ist § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
-(14) Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn der (die) Versicherte mehr als die Hälfte der Beitragsmonate auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden, erworben haben. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat unter Berücksichtigung von berufskundlichen und arbeitsmedizinischen Gutachten sowie nach Anhörung der gesetzlichen beruflichen Interessenvertretungen und unter Bedachtnahme auf die Liste der Berufskrankheiten (Anlage 1) bis längstens 31. Dezember 2006 mit Verordnung festzustellen, welche Tätigkeiten als besonders belastend im Sinne des ersten Satzes gelten. Diese Verordnung bedarf der Zustimmung der Bundesregierung. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jährlich bis zum 31. Oktober des Folgejahres, erstmals für das Kalenderjahr 2007 bis zum 31. Oktober 2008, der Bundesregierung einen Bericht über die statistischen und finanziellen Auswirkungen dieser Regelung vorzulegen.
+(14) Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 223 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden, erworben hat; abweichend von Abs. 12 vorletzter Satz ist § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat unter Berücksichtigung von berufskundlichen und arbeitsmedizinischen Gutachten sowie nach Anhörung der gesetzlichen beruflichen Interessenvertretungen und unter Bedachtnahme auf die Liste der Berufskrankheiten (Anlage 1) bis längstens 31. Dezember 2006 mit Verordnung festzustellen, welche Tätigkeiten als besonders belastend im Sinne des ersten Satzes gelten. Diese Verordnung bedarf der Zustimmung der Bundesregierung. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jährlich bis zum 31. Oktober des Folgejahres, erstmals für das Kalenderjahr 2007 bis zum 31. Oktober 2008, der Bundesregierung einen Bericht über die statistischen und finanziellen Auswirkungen dieser Regelung vorzulegen.
 (Anm.: Abs. 14a aufgehoben durch BGBl. I Nr. 142/2004)
 (15) § 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,78 Steigerungspunkten ersetzt wird durch
 - 1. 1,96 Steigerungspunkte bei Stichtagen im Kalenderjahr 2004,
@@ -9334,7 +9339,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 - 2. mit Ablauf des 31. Dezember 2008 § 545 Abs. 7.
 
 ## § 621
-<!-- {"label":"§ 621","id":"NOR40061183","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 621","id":"NOR40080763","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 179/2004**
 § 621. (1) Der siebente Unterabschnitt samt Überschrift im Abschnitt V des Ersten Teiles, die Überschrift zu § 144, der § 144 Abs. 1, die Überschrift zu § 145, §§ 145 Abs. 1 und 2, 148 samt Überschrift, 149 Abs. 3, 150 Abs. 1 Z 1, 189 Abs. 3, 302 Abs. 3, 322a Abs. 1, 2 und 4, 332 Abs. 1 sowie 609 Abs. 7 Z 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
@@ -9598,7 +9603,7 @@ Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungs
 (Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40080764","since":"1998-08-19","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40080765","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Anlage 1**
 **Liste der Berufskrankheiten (§ 177)**
