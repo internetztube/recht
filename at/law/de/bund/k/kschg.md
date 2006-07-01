@@ -804,6 +804,13 @@ Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschut
 **(Anm.: aus BGBl. I Nr. 48/2001, zu BGBl. Nr. 140/1979)**
 Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
 
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40079155","since":"2006-07-01"} -->
+
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 92/2006, zu § 27d, BGBl. Nr. 140/1979)**
+§ 2. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160359","since":"1998-01-01"} -->
 
