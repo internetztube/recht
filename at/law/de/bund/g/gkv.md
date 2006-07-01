@@ -112,7 +112,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (3) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I mit dem Hinweis „H“ versehen ist, sind darüber zu informieren, dass hinsichtlich des Arbeitsstoffes eine besondere Gefahr der Aufnahme durch die Haut besteht.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40020035","since":"2001-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40079284","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
 
 **Handhabung der Anhänge I und II**
 § 9. (1) In Anhang I und Anhang II werden MAK-Werte und TRK-Werte von Gasen, Dämpfen und flüchtigen Schwebstoffen angegeben:
@@ -128,7 +128,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 2. mit „A“ gekennzeichnet, wenn sie sich auf die alveolengängige Fraktion beziehen.
 (6) In Anhang I (Spalte 3 und 4) finden sich bei krebserzeugenden Arbeitsstoffen Verweise auf
 - 1. Anhang II (TRK-Liste), sofern ein TRK-Wert besteht oder
-- 2. Anhang III (Liste krebserzeugender Arbeitsstoffe), sofern für den Stoff kein MAK-Wert festgesetzt ist.
+- 2. Anhang III (Liste krebserzeugender Arbeitsstoffe).
 (7) In Anhang II werden TRK-Werte von Fasern als Konzentration in Fasern pro Kubikmetern (F/m³) angegeben. Eine Faser im Sinne des Anhangs II hat bei einem Verhältnis von Länge zu Durchmesser von größer als 3 : 1 eine Länge von mehr als fünf Mikrometer und einen Durchmesser von weniger als drei Mikrometer.
 
 ## § 10
@@ -176,7 +176,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 6. beabsichtigte Maßnahmen zur Gefahrenverhütung gemäß §§ 43 und 45 Abs. 5 ASchG.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40020040","since":"2001-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR40079285","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
 
 **Schutz- oder Arbeitskleidung**
 § 14. (1) ArbeitgeberInnen müssen den ArbeitnehmerInnen, für die die Gefahr einer Einwirkung von eindeutig krebserzeugenden Arbeitsstoffen besteht, zur Verfügung stellen:
@@ -185,7 +185,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 3. getrennte Aufbewahrungsmöglichkeiten für die Straßenkleidung einerseits und Arbeitskleidung oder persönliche Schutzausrüstung andererseits.
 (2) ArbeitgeberInnen müssen dafür sorgen, dass
 - 1. persönliche Schutzausrüstung nach jedem Gebrauch, erforderlichenfalls auch vor jedem Gebrauch, überprüft und gereinigt wird, und
-- 2. Arbeitskleidung und persönliche Schutzausrüstung, die mit Asbest in Berührung gekommen sind, nur in geschlossenen Behältern aus der Arbeitsstätte befördert werden.
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 242/2006)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40020041","since":"2001-10-01"} -->
@@ -290,8 +290,168 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 3. von den in der Rohmenge enthaltenen Holzwerkstoffen einschließlich des Anteils an Hartholz in m³: 10%.
 (8) Die verbleibenden Holzmengen und Holzwerkstoffmengen bilden die Fertigmenge. Überschreitet der Anteil an Hartholz 10% des Volumens der Fertigmenge, liegt Hartholz in erheblichem Umfang vor, es gilt daher das Umluftverbot.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40079286","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**4. Abschnitt**
+**Sonderbestimmungen für Asbest**
+**Geltungsbereich des 4. Abschnitts**
+§ 21. Dieser Abschnitt gilt für Arbeiten, bei denen Arbeitnehmer/innen Asbeststaub oder Staub von asbesthaltigen Materialien ausgesetzt sind oder sein können.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40079287","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Meldung von Asbestarbeiten**
+§ 22. (1) Arbeitgeber/innen haben vor Beginn von Arbeiten nach § 21 dem zuständigen Arbeitsinspektorat den Ort (Anschrift), Beginn und Dauer der Arbeiten und alle Angaben nach § 13 schriftlich zu melden. Sofern es sich um Bauarbeiten im Sinne der BauV handelt, ist auch der Name der vorgesehenen Aufsichtsperson zu melden. Bei einer Änderung der Arbeitsbedingungen, durch die die Exposition gegenüber Asbeststaub oder Staub von asbesthaltigen Materialien erheblich zunehmen kann, muss eine neue Meldung erfolgen. Den Sicherheitsvertrauenspersonen und den Belegschaftsorganen ist Einsicht in die Meldung zu gewähren. Sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, ist den betroffenen Arbeitnehmern/innen Einsicht in die Meldung zu gewähren.
+(2) Abs. 1 gilt nicht für die folgenden in Z 1 bis 4 genannten Arbeiten, sofern Arbeitnehmer/innen dabei nur gelegentlichen Expositionen geringer Höhe (15.000 F/m³) ausgesetzt sind und sofern die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG ergeben hat, dass der TRK-Wert für Asbest nicht überschritten wird:
+- 1. kurze, nicht aufeinander folgende Wartungsarbeiten, bei denen nur an nicht brüchigen Materialien gearbeitet wird,
+- 2. Entfernung von intakten Materialien, in denen die Asbestfasern fest in einer Matrix gebunden sind, wobei diese Materialien nicht beschädigt werden,
+- 3. Einkapselung und Einhüllung von asbesthaltigen Materialien in gutem Zustand oder
+- 4. Überwachung und Kontrolle der Luft und Probenahmen zur Feststellung des Vorhandenseins von Asbest in einem bestimmten Material.
+(3) Insbesondere bei den folgenden Arbeiten kann, wenn sie unter Einhaltung der Maßnahmen nach § 26 durchgeführt werden, davon ausgegangen werden, dass sie unter Abs. 2 fallen:
+- 1. Wartung und Reinigung von Standardheizkesseln,
+- 2. Rauchfangkehrerarbeiten bei asbesthältigen Schornsteinen,
+- 3. Bohren von Gerüstverankerungslöchern an Außenfassaden sowie Anbohren von Asbestzement-Fassadenplatten, Vorbereitungsarbeiten für Montagen bei Asbestzement-Platten,
+- 4. Ausbau, insbesondere von Dichtschnüren von Standardheizkesseln, von asbesthältigem Material aus Elektrospeicherheizgeräten, von asbesthaltigen Flachdichtungen, von asbesthaltigem Material bei Pumpen, Schiebern und sonstigen Armaturen, von asbesthaltigen Kupplungsscheiben, Scheibenbremsbelägen, Trommelbremsbelägen bei Kraftfahrzeugen sowie von Fensterrahmen und Türen mit asbesthaltigem Fugenkitt,
+- 5. zerstörungsfreier Ausbau von Asbestzement-Rohrleitungen, sowie
+- 6. Entfernen von einzelnen Asbestzement-Platten sowie von Vinyl-Asbestplatten (Flexplatten).
+(4) Arbeiten nach Abs. 2 sind gemäß § 95 Abs. 2 ASchG von der Anwendung des § 47 (Verzeichnis der Arbeitnehmer) und § 49 ASchG (Eignungs- und Folgeuntersuchungen) ausgenommen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40079288","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Arbeitsplan**
+§ 23. (1) Vor Beginn von Abbrucharbeiten oder der Entfernung von Asbest oder asbesthaltigen Materialien (insbesondere aus Gebäuden, Bauten, Geräten und Anlagen, Tunnelbauten, Bergbauanlagen sowie aus Schiffen) ist ein schriftlicher Arbeitsplan zu erstellen und dem Sicherheits- und Gesundheitsschutzdokument anzuschließen. Auf Verlangen ist der Arbeitsplan dem zuständigen Arbeitsinspektorat vor Beginn der vorgesehenen Arbeiten zu übermitteln. Der Arbeitsplan hat insbesondere vorzusehen, dass
+- 1. Asbest oder asbesthaltige Materialien vor Anwendung der Abbruchtechniken entfernt werden, außer in den Fällen, in denen diese Entfernung für Arbeitnehmer/innen eine größere Gefahr verursachen würde, als wenn der Asbest oder die asbesthaltigen Materialien an Ort und Stelle verbleiben würden,
+- 2. erforderlichenfalls geeignete Atemschutzgeräte und andere persönliche Schutzausrüstung gemäß § 69 ASchG zur Verfügung gestellt werden,
+- 3. nach Abschluss der Abbruch- oder Sanierungsarbeiten geprüft wird, dass keine Gefährdung durch Asbest am Arbeitsplatz mehr besteht.
+(2) Auf Verlangen des zuständigen Arbeitsinspektorates hat der Arbeitsplan zusätzliche Angaben über die Eigenschaften der Ausrüstungen für den Schutz und die Dekontaminierung jener Arbeitnehmer/innen, die Arbeiten gemäß Abs. 1 durchführen, sowie für den Schutz sonstiger Arbeitnehmer/innen, die sich am Ort der Arbeiten oder in dessen Nähe aufhalten, zu enthalten.
+(3) Wenn Arbeiten gemäß Abs. 1 voraussichtlich länger als fünf Arbeitstage dauern, ist der Arbeitsplan am Arbeitsort zur Einsichtnahme aufzulegen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40079289","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Messungen der Asbestkonzentration**
+§ 24. (1) Für Messungen der Asbestfaserkonzentration gilt der 5. Abschnitt.
+(2) Die Fasern sind insbesondere zu zählen
+- 1. mit dem PCM (Phasenkontrastmikroskop), und zwar unter Anwendung des von der WHO (Weltgesundheitsorganisation) 1997 empfohlenen Verfahrens oder
+- 2. mit dem Rasterelektronenmikroskop (REM) oder
+- 3. mit einem anderen Verfahren, das zumindest zu gleichwertigen oder repräsentativeren Ergebnissen führt.
+(3) Vor Probenahmen sind die Sicherheitsvertrauenspersonen oder die Belegschaftsorgane anzuhören. Sind weder Sicherheitsvertrauenspersonen noch Belegschaftsorgane bestellt, sind die betroffenen Arbeitnehmer/innen anzuhören.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40079290","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Information und Unterweisung**
+§ 25. (1) Die Information der Arbeitnehmer/innen nach § 12 ASchG hat jedenfalls zu enthalten:
+- 1. die Gefahren für die Gesundheit infolge einer Exposition gegenüber Asbeststaub oder Staub von asbesthaltigen Materialien,
+- 2. die vorgeschriebenen Grenzwerte und die Notwendigkeit der Überwachung der Luft,
+- 3. die Vorschriften über die Hygienemaßnahmen, einschließlich der Notwendigkeit, nicht zu rauchen,
+- 4. die erforderlichen Vorsichtsmaßnahmen in Bezug auf das Tragen und die Verwendung von Schutzausrüstung und Schutzkleidung,
+- 5. die besonderen Vorsichtsmaßnahmen, um die Asbestexposition so weit wie möglich zu verringern,
+- 6. den Hinweis, dass sich die Arbeitnehmer/innen nach Beendigung der Exposition lungenfachärztlichen Gesundheitsuntersuchungen so lange unterziehen sollen, wie dies zur Sicherung ihrer Gesundheit nach Ansicht der untersuchenden Fachärztinnen oder Fachärzte jeweils erforderlich ist.
+(2) Die Unterweisung der Arbeitnehmer/innen nach § 14 ASchG hat insbesondere Folgendes zu enthalten:
+- 1. Eigenschaften von Asbest und seine Auswirkungen auf die Gesundheit einschließlich der synergistischen Wirkung des Rauchens,
+- 2. Arten von Erzeugnissen oder Materialien, die Asbest enthalten können,
+- 3. Arbeiten, bei denen eine Asbestexposition auftreten kann und die Bedeutung von Vorkehrungen zur Expositionsminderung,
+- 4. sichere Arbeitsverfahren, Kontrollen und persönliche Schutzausrüstungen,
+- 5. Zweck, Angebot und Auswahl, Wirkungsgrenzen und richtiger Einsatz von Atemschutzausrüstungen,
+- 6. Dekontaminationsverfahren, Notfallverfahren und Abfallbeseitigung,
+- 7. erforderliche Eignungs- und Folgeuntersuchungen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40079291","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Minimierung der Exposition**
+§ 26. (1) Bei Arbeiten nach § 21 müssen Arbeitgeber/innen dafür sorgen, dass zusätzlich zu den Maßnahmen nach § 43 ASchG folgende Maßnahmen getroffen werden:
+- 1. Alle Arbeitsbereiche und Arbeitsmittel sind regelmäßig, möglichst mit saugenden Verfahren, zu reinigen und zu warten;
+- 2. Arbeitskleidung und persönliche Schutzausrüstung, die mit Asbest in Berührung gekommen sind, sowie Asbest, Asbeststaub freisetzendes oder asbesthaltiges Material und asbesthaltige Abfälle sind, erforderlichenfalls nach geeigneter Behandlung und Verpackung, in geeigneten geschlossenen Behältnissen aufzubewahren und ohne Staubentwicklung abzutransportieren. Behältnisse, in denen asbesthaltige Abfälle gesammelt werden, sind mit einem Hinweis auf ihren Inhalt zu kennzeichnen.
+(2) Bei Arbeiten nach § 21 sind Arbeitsverfahren so zu gestalten, dass kein Asbeststaub entsteht. Ist dies nicht möglich, muss die Freisetzung von Asbeststaub in die Luft, soweit dies nach dem Stand der Technik möglich ist, vermieden werden. Bauteile aus Asbestzement müssen möglichst zerstörungsfrei im Ganzen demontiert werden. Materialien, in denen Asbestfasern fest in einer Matrix gebunden sind, dürfen nur mit Handgeräten oder mit geeigneten, langsam laufenden, die Entstehung von Asbeststaub möglichst vermeidenden Arbeitsmitteln, die mit geeigneten filternden Absaugungen versehen sind, oder mit Arbeitsmitteln, die im Nassverfahren arbeiten, bearbeitet werden. Das Schneiden mittels Trennscheibe ist verboten.
+(3) Kann eine Grenzwertüberschreitung nicht durch andere Maßnahmen nach § 43 ASchG vermieden werden und ist das Tragen individueller Atemschutzgeräte erforderlich, ist deren Verwendung auf ein absolutes zeitliches Minimum zu reduzieren. Während der Dauer der Arbeiten sind entsprechende Erholungszeiten je nach physischer und klimatischer Belastung festzulegen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40079292","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Besondere Arbeiten**
+§ 27. (1) Vor Beginn von Abbruch- oder Instandhaltungsarbeiten müssen Arbeitgeber/innen feststellen, ob und in welchem Umfang asbesthaltige Materialien enthalten sind. Dazu haben sie geeignete Vorkehrungen zu treffen und erforderlichenfalls die entsprechenden Informationen bei den Eigentümer/innen einzuholen.
+(2) Bei bestimmten Arbeiten (wie Abbruch-, Sanierungs-, Reparatur- oder Instandhaltungsarbeiten), bei denen trotz Vornahme aller in Frage kommenden Maßnahmen nach § 43 ASchG eine Grenzwertüberschreitung vorherzusehen ist, sind folgende zusätzliche Maßnahmen zu setzen:
+- 1. Der Arbeitsbereich ist durch entsprechende Warnschilder zu kennzeichnen, die darauf hinweisen, dass der Grenzwert voraussichtlich überschritten wird.
+- 2. Der Arbeitsbereich ist abzugrenzen, dicht abzuschotten und darf nur über eine Schleusenanlage betreten werden. Weiters ist ein Unterdruck aufrecht zu erhalten und die Raumluft aus dem Arbeitsbereich abzusaugen und über geeignete Filter ins Freie abzuführen.
+- 3. Für Arbeitnehmer/innen ist entsprechende Schutzkleidung zur Verfügung zu stellen, um den Kontakt der Arbeitnehmer/innen mit Asbest zu vermeiden.
+- 4. Die mit diesen Arbeiten beschäftigten Arbeitnehmer/innen sind mit Frischluftgeräten oder mit motorunterstützten Filtergeräten mit geeigneten Partikelfiltern unter Verwendung von Vollmasken oder mit gleichwertigen Kopfteilen auszurüsten.
+- 5. Nach Beendigung der Arbeiten ist noch im Arbeits- oder Schleusenbereich der den Schutzanzügen anhaftende Staub abzuwaschen oder abzusaugen. In der Schleuse ist für je höchstens fünf Arbeitnehmer/innen, die gleichzeitig ihre Arbeit beenden, eine Dusche vorzusehen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40079293","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**5. Abschnitt:**
+**Messungen**
+**Grenzwert-Vergleichsmessungen**
+§ 28. (1) Wenn an einem Arbeitsplatz die Exposition von Arbeitnehmer/innen gegenüber einem Arbeitsstoff, für den ein MAK-Wert oder ein TRK-Wert festgelegt ist, nicht sicher ausgeschlossen werden kann, sind Grenzwert-Vergleichsmessungen durchzuführen.
+(2) Grenzwert-Vergleichsmessungen sind repräsentative Messungen der Exposition der Arbeitnehmer/innen, deren Ergebnisse Grenzwertvergleiche ermöglichen. Sie sind an repräsentativen Stellen unter repräsentativen Bedingungen durchzuführen. Wenn später Kontrollmessungen mit vereinfachten Messverfahren durchgeführt werden sollen, sind im Rahmen der Grenzwert-Vergleichsmessung dafür Messpunkte festzulegen und Referenz-Messergebnisse festzustellen.
+(3) Ergibt eine Grenzwert-Vergleichsmessung eine Grenzwertüberschreitung, ist die Wirksamkeit der Maßnahmen zur Gefahrenverhütung (§ 43 ASchG) zu prüfen. Erforderlichenfalls sind diese Maßnahmen zu ergänzen oder ihre Wirksamkeit zu verbessern und ist danach eine neuerliche Grenzwert-Vergleichsmessung durchzuführen. Ergibt diese wieder eine Grenzwertüberschreitung, und sind alle Maßnahmen nach § 43 ASchG ausgeschöpft, sind keine weiteren Messungen mehr erforderlich.
+(4) Wirken sich Änderungen, Erweiterungen oder Umgestaltungen auf die Konzentrationsverhältnisse erhöhend aus, sind neuerlich Grenzwert-Vergleichsmessung durchzuführen.
+(5) Abweichend von Abs. 1 bis 3 sind Grenzwert-Vergleichsmessungen nicht erforderlich, wenn durch eine Bewertung nach dem Stand der Technik unter Berücksichtigung von Vergleichsdaten (insbesondere Betriebsanleitungen, Angaben von Hersteller/innen oder Inverkehrbringer/innen sowie Berechnungsverfahren) repräsentativ für den jeweiligen Arbeitsplatz nachgewiesen wird, dass
+- 1. gegebenenfalls die anzuwendenden Kurzzeitwerte eingehalten sind und
+  - a. 20% jedes anzuwendenden MAK-Wertes als Tages- oder Jahresmittelwert oder des Bewertungsindex unterschritten sind oder
+  - b. 10% jedes anzuwendenden TRK-Wertes als Tages- oder Jahresmittelwert unterschritten sind oder
+- 2. bei zeitlich begrenzten Arbeitsvorgängen, wie zB Abbruch-, Sanierungs-, Reparatur- oder Instandhaltungsarbeiten bis zu 3 Monaten,
+  - a. entweder die anzuwendenden Grenzwerte unterschritten sind oder
+  - b. im Fall einer Grenzwertüberschreitung der Atemschutz so ausgewählt ist, dass bei seiner Benutzung die Grenzwerte individuell unterschritten sind.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40079294","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Kontrollmessungen**
+§ 29. (1) Auf Grundlage der Ermittlung und Beurteilung der Gefahren sind im Sicherheits- und Gesundheitsschutzdokument angemessene Zeitabstände für Kontrollmessungen nach § 46 Abs. 6 ASchG festzulegen.
+(2) Ergeben zwei aufeinanderfolgende Kontrollmessungen eine längerfristige Einhaltung der Grenzwerte an einem Arbeitsplatz, können die Zeitabstände für Kontrollmessungen verdoppelt werden. Ergibt danach eine weitere Kontrollmessung die langfristige Einhaltung der Grenzwerte, können weitere Kontrollmessungen entfallen.
+(3) Kontrollmessungen sind nicht erforderlich in den Fällen des § 30.
+(4) Wenn die Grenzwert-Vergleichsmessung im Bereich des halben bis einfachen Grenzwertes als Tages- oder Jahresmittelwert oder des halben bis einfachen Bewertungsindex liegt, sind Kontrollmessungen mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten durchzuführen.
+(5) Kontrollmessungen können mit vereinfachten Messverfahren durchgeführt werden, mit denen repräsentativ geprüft wird, ob sich die Expositionsverhältnisse an den gemäß § 28 Abs. 2 festgelegten Messpunkten geändert haben. Kontrollmessungen können aber auch als neuerliche Grenzwert-Vergleichsmessungen durchgeführt werden.
+(6) Neuerliche Grenzwert-Vergleichsmessungen sind jedenfalls durchzuführen, wenn eine Kontrollmessung um mehr als ein Drittel über dem Messergebnis der Grenzwert-Vergleichsmessung bzw. des festgestellten Referenz-Messergebnisses liegt.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40079295","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Kontinuierliche und mobile Messungen sowie Überwachung**
+§ 30. (1) Bei Arbeitsvorgängen, bei denen plötzliche Grenzwertüberschreitungen nicht sicher ausgeschlossen werden können und kein Atemschutz verwendet wird, muss der Konzentrationswert an repräsentativen Stellen überwacht werden
+- 1. mittels kontinuierlich messender Einrichtungen, oder
+- 2. zumindest vor Durchführung der Tätigkeiten und während derselben mittels mobiler Messeinrichtungen, oder
+- 3. durch andere Maßnahmen zur Konzentrationsbegrenzung, wie zB durch die Funktionsüberwachung von Absaug- oder mechanischen Lüftungsanlagen.
+(2) In den Fällen des Abs. 1 sind die Arbeitnehmer/innen vor Erreichen von gesundheitsgefährdenden Konzentrationen rechtzeitig akustisch und, falls dies nicht ausreicht, auch optisch zu warnen.
+(3) Überwachungen nach Abs. 1 sind jedenfalls erforderlich für das Befahren (Inspektion) von und für Arbeiten in oder an Betriebseinrichtungen, die gesundheitsgefährdende Arbeitsstoffe enthalten oder enthalten haben, oder in denen sich gesundheitsgefährdende Gase oder Dämpfe bilden oder ansammeln können oder in denen die Luft einen Sauerstoffgehalt von weniger als 17% erreichen kann.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40079296","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Gemeinsame Bestimmungen**
+§ 31. (1) Messungen können durch vereinfachte Messverfahren, wie Messverfahren zur Feststellung des ungünstigsten Falls (worst case) oder Messungen von Stoffgemischen mittels Leitsubstanzen, ersetzt werden, wenn aus den Messergebnissen Messverpflichtungen und Maßnahmen eindeutig und repräsentativ abgeleitet werden können.
+(2) Grenzwert-Vergleichsmessungen müssen von geeigneten, fachkundigen Personen durchgeführt werden. Das sind Personen, die neben jenen Qualifikationen, die für die betreffende Messung erforderlich sind, auch die fachlichen Kenntnisse und Berufserfahrungen sowie die notwendigen Einrichtungen besitzen und die Gewähr für die gewissenhafte und repräsentative Durchführung der Messungen nach dem Stand der Technik bieten. Kontrollmessungen mit vereinfachten Messverfahren können auch von unterwiesenen Betriebsangehörigen durchgeführt werden. Messverfahren können in Probenahme und Analyse aufgeteilt sein, wobei sich dann die Anforderungen an Personen und an die notwendigen Einrichtungen auf den jeweiligen Abschnitt des Messverfahrens beziehen.
+(3) Messungen sind so zu dokumentieren (§ 5 ASchG), dass Umfang und Ergebnisse der Messungen eindeutig und nachvollziehbar sind.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40079297","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**Prüfungen**
+§ 32. (1) Absaug- oder mechanische Lüftungsanlagen zur Abführung von gesundheitsgefährdenden Arbeitsstoffen dürfen
+- 1. nur dann in Betrieb genommen werden, wenn vor ihrer erstmaligen Inbetriebnahme ihre Wirksamkeit durch eine repräsentative Messung der Absaug- bzw. Lüftungsleistung nachgewiesen wurde, und
+- 2. nur verwendet werden, wenn sie mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, auf ihren ordnungsgemäßen Zustand überprüft wurden.
+(2) Werden an Anlagen gemäß Abs. 1 Änderungen, Erweiterungen oder Umgestaltungen vorgenommen, die sich auf die Absaug- oder Lüftungsleistung auswirken, ist die Prüfung zu ergänzen.
+(3) Prüfungen sind so zu dokumentieren (§ 5 ASchG), dass Umfang und Ergebnisse der Prüfungen eindeutig und nachvollziehbar sind.
+(4) Die Prüfungen müssen von geeigneten, fachkundigen und hiezu berechtigten Personen (zB befugte Gewerbetreibende, akkreditierte Prüf- und Überwachungsstellen, Ziviltechniker/innen, Technische Büros - Ingenieurbüros, qualifizierte Betriebsangehörige) nach den Regeln der Technik durchgeführt werden.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40079298","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+
+**6. Abschnitt**
+**Übergangs- und Schlussbestimmungen**
+**Übergangsbestimmungen**
+§ 33. (1) Für die mit In-Kraft-Treten des 5. Abschnittes bereits bestehenden Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen müssen die Bestimmungen des 5. Abschnittes, ausgenommen bei Verwendung von Asbest, erst 12 Monate nach dem in § 34 Abs. 10 genannten Zeitpunkt erfüllt sein.
+(2) Messungen, die bereits vor In-Kraft-Treten des 5. Abschnittes durchgeführt wurden, gelten als Grenzwert-Vergleichsmessungen, sofern sie die Voraussetzungen nach § 28 Abs. 2 oder § 31 Abs. 1 erfüllen.
+(3) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
+
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40081942","since":"2006-06-30","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 34","id":"NOR40079299","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
 
 **Schlussbestimmungen**
 § 34. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -308,18 +468,18 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (10) Der Titel der Verordnung „Grenzwerteverordnung 2006 - GKV 2006“, das Inhaltsverzeichnis zum 4. bis 6. Abschnitt, § 9 Abs. 6 Z 2, § 14 Abs. 2, der 4. und 5. Abschnitt, §§ 33 und 34 Abs. 6, in Anhang I/2003 (MAK-Liste) der Eintrag für Nickel, in Anhang II/2003 (TRK-Liste) die Einträge für Asbest und Nickelverbindungen, in der Fassung BGBl. II Nr. 242/2006, treten mit 1. Juli 2006 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40081943","since":"2006-06-30","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40081448","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
 
 **Anhang I/2003**
 STOFFLISTE
 (Anm.: Anhang I/2003 und 1. und 2. Änderung als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40050747","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
+<!-- {"label":"Anl. 2","id":"NOR40081449","since":"2006-07-01"} -->
 
 **Anhang II/2003**
 TRK-LISTE
-(Anm.: Anhang II/2003 und Änderung als PDF dokumentiert)
+(Anm.: Anhang II/2003 und 1. und 2. Änderung als PDF dokumentiert)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40050748","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
