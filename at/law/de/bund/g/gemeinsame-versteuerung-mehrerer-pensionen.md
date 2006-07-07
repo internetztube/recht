@@ -49,8 +49,9 @@ language_status: "official"
 § 6. Wird eine gemeinsame Versteuerung nicht durchgeführt, sind die Bezüge gemäß § 41 Abs. 1 EStG 1988 zu veranlagen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40016260","since":"2001-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40079612","since":"2006-07-07","amended_by":"BGBl. II Nr. 255/2006"} -->
 
 § 7. (1) Die Verordnung mit Ausnahme der Bestimmungen des § 2 Abs. 2 und 3 tritt mit 1. Jänner 2001 in Kraft.
 (2) § 2 Abs. 2 und 3 der Verordnung treten mit 1. Jänner 2002 in Kraft.
 (3) Die Verordnung betreffend die gemeinsame Versteuerung mehrerer Pensionen, BGBl. Nr. 41/1994, tritt mit 31. Dezember 2000 außer Kraft.
+(4) § 2 Abs. 1 Z 1, § 2 Abs. 3 und § 3 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 255/2006, treten mit 1. Jänner 2007 in Kraft.
