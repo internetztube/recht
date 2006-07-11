@@ -44,9 +44,10 @@ Auf Grund des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert 
 § 5. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht und Kunst über den Lehrplan des Lehrganges für Sonderkindergartenpädagogik, BGBl. Nr. 379/1991, zuletzt geändert durch die Verordnung BGBl. Nr. 351/1994, sowie die Anlage zu dieser Verordnung hinsichtlich des ersten Semesters mit Ablauf des 31. August 1999, hinsichtlich der weiteren Semester semesterweise auslaufend außer Kraft.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR40042187","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40079634","since":"2006-07-11","amended_by":"BGBl. II Nr. 256/2006"} -->
 
-§ 6. Der Abschnitt IV (Stundentafel) der Anlage [Lehrplan des Lehrganges für Sonderkindergartenpädagogik (einschließlich Lehrgang für Berufstätige)] dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 tritt mit 1. September 2003 in Kraft.
+§ 6. (1) Der Abschnitt IV (Stundentafel) der Anlage [Lehrplan des Lehrganges für Sonderkindergartenpädagogik (einschließlich Lehrgang für Berufstätige)] dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 tritt mit 1. September 2003 in Kraft.
+(2) Abschnitt IV der Anlage dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 256/2006 tritt mit 1. September 2006 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40000818","since":"1999-09-01"} -->
