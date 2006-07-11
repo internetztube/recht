@@ -53,7 +53,7 @@ Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen ni
 (3) Die Abschnitte I, IV und VI der Anlage II dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 427/1998 treten mit 1. September 1999 in Kraft.
 
 ## Art. 3 § 3
-<!-- {"label":"Art. 3 § 3","id":"NOR12112040","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Art. 3 § 3","id":"NOR40079639","since":"2006-07-11","amended_by":"BGBl. II Nr. 256/2006"} -->
 
 § 3. (1) Anlage I dieser Verordnung in der Fassung der Verordnungen BGBl. Nr. 481/1986 und BGBl. Nr. 352/1994 tritt hinsichtlich der 1. und 2. Klasse mit 31. August 1993, hinsichtlich der 3. Klasse mit 31. August 1994, hinsichtlich der 4. Klasse mit 31. August 1995 und hinsichtlich der 5. Klasse mit 31. August 1996 außer Kraft.
 (2) Die Anlagen II und III dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 701/1993 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht)
@@ -62,6 +62,7 @@ hinsichtlich des 2. Semesters mit 1. Februar 1997,
 hinsichtlich des 3. Semesters mit 1. September 1997 und
 hinsichtlich des 4. Semesters mit 1. Februar 1998
 außer Kraft.
+(3) Die Abschnitte IV der Anlagen I, II und III dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 256/2006 treten mit 1. September 2006 in Kraft.
 
 ## Art. 3 § 4
 <!-- {"label":"Art. 3 § 4","id":"NOR40042159","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
