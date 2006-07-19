@@ -4845,7 +4845,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (4) Personen, die nach den §§ 262 Abs. 3 und 277 Abs. 5 am 30. September 2004 von der Krankenversicherung ausgenommen sind, bleiben ab 1. Oktober 2004 nur dann weiterhin ausgenommen, sofern die für den Betrieb maßgebliche Beitragsgrundlage den Betrag von 1 015 € nicht übersteigt. Hiebei ist für die Beurteilung der die Pflichtversicherung auslösenden Bewirtschaftungsverhältnisse jener Sachverhalt maßgeblich, der am 30. Mai 2004 bestanden hat.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40071189","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 295","id":"NOR40079901","since":"2006-07-19","amended_by":"BGBl. I Nr. 110/2006"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 142/2004 (28. Novelle)**
 § 295. (1) Es treten in Kraft:
@@ -4863,7 +4863,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (7) Abweichend von § 107 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 sind nach dem 31. Dezember 2004 gelegene Monate des Besuches einer Bildungseinrichtung nach dieser Bestimmung weiterhin als Versicherungsmonate für die Erfüllung der Wartezeit für Leistungen aus dem Versicherungsfall des Todes zu berücksichtigen.
 (8) § 118b Abs. 1 und 2 in der am 31. Dezember 2004 geltenden Fassung ist weiterhin auf Beiträge anzuwenden, die für Beitragszeiträume vor dem 1. Jänner 2005 entrichtet wurden.
 (9) Abweichend von § 121 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
-(10) Die Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 ist erstmals für das Beitragsjahr 2004 anzuwenden.
+(Anm.: Abs. 10 aufgehoben durch VfGH, BGBl. I Nr. 110/2006)
 (11) § 287 Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1955 geboren sind, und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1960 geboren sind, anzuwenden, und zwar wie folgt: Liegt der Tag der Geburt in dem in der linken Spalte genannten Zeitraum, so tritt
 - 1. bei männlichen Versicherten an die Stelle des 738. Lebensmonates nicht das 60. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
   - – 1. Juli 1950 bis 31. Dezember 1950 60,5. Lebensjahr;
