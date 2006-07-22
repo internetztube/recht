@@ -59,3 +59,8 @@ language_status: "official"
 <!-- {"label":"§ 5","id":"NOR40008054","since":"2000-06-17"} -->
 
 § 5. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, ABl. Nr. L 204/37 vom 21. Juli 1998, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217/18 vom 5. August 1998, notifiziert (Notifikationsnummer 98/0561/A und 99/0532/A).
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40080401","since":"2006-07-22","amended_by":"BGBl. II Nr. 274/2006"} -->
+
+§ 6. § 1 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 274/2006 tritt mit 30. Oktober 2006 in Kraft.
