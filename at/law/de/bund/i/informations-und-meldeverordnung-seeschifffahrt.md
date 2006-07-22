@@ -13,10 +13,10 @@ language_status: "official"
 # Informations- und Meldeverordnung – Seeschifffahrt
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40058328","since":"2004-11-20"} -->
+<!-- {"label":"§ 1","id":"NOR40080449","since":"2006-07-22","amended_by":"BGBl. II Nr. 275/2006"} -->
 
 **Geltungsbereich**
-§ 1. (1) Diese Verordnung gilt für österreichische Seeschiffe (§ 2 Z 1 des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981, zuletzt geändert mit BGBl. I Nr. 32/2002) mit 300 oder mehr BRZ, die Seehäfen eines Mitgliedstaates der Europäischen Gemeinschaft anlaufen oder aus ihnen auslaufen.
+§ 1. (1) Diese Verordnung gilt unbeschadet der Bestimmung des § 9 Abs. 4 für österreichische Seeschiffe (§ 2 Z 1 des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981, zuletzt geändert mit BGBl. I Nr. 32/2002) mit 300 oder mehr BRZ, die Seehäfen eines Mitgliedstaates der Europäischen Gemeinschaft anlaufen oder aus ihnen auslaufen.
 (2) Diese Verordnung gilt nicht für
 - 1. Kriegsschiffe, Flottenhilfsschiffe oder sonstige Schiffe, die im Staatsdienst stehen und ausschließlich anderen als Handelszwecken dienen,
 - 2. Fischereifahrzeuge, historische Schiffe und Jachten (§ 2 Z 5 des Seeschifffahrtsgesetzes) mit einer Länge von mehr als 45 m,
@@ -76,14 +76,16 @@ Z 1.1 des MARPOL-Übereinkommens;
 (2) Die mit einem Schiffsdatenschreiber aufgezeichneten Daten sind im Falle einer Untersuchung nach einem Unfall in Hoheitsgewässern eines Mitgliedstaates der Europäischen Gemeinschaft diesem zur Verfügung zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40058336","since":"2004-11-20"} -->
+<!-- {"label":"§ 9","id":"NOR40080450","since":"2006-07-22","amended_by":"BGBl. II Nr. 275/2006"} -->
 
 **Meldung von gefährlichen und umweltschädlichen Gütern**
 § 9. (1) Der Kapitän eines österreichischen Seeschiffes, welches gefährliche oder umweltschädliche Güter befördert, hat spätestens beim Auslaufen aus dem Hafen eines Mitgliedstaates der Europäischen Gemeinschaft der zuständigen Behörde dieses Mitgliedstaates die in Anhang I Z 3 der Richtlinie 2002/59/EG angeführten Informationen zu übermitteln.
-(2) Der Kapitän eines österreichischen Seeschiffes, welches gefährliche oder umweltschädliche Güter befördert und - kommend von einem außerhalb der Europäischen Gemeinschaft gelegenen Hafen - einen Hafen eines Mitgliedstaates anläuft oder in den Hoheitsgewässern eines Mitgliedstaates ankern muss, hat der zuständigen Behörde dieses Mitgliedstaates die in Anhang III Z 3 der Richtlinie 2002/59/EG angeführten Informationen zu übermitteln. Die Meldung hat spätestens beim Verlassen des Verladehafens zu erfolgen oder, wenn der Anlaufhafen oder der Ankerplatz nicht bekannt ist oder sich während der Fahrt ändert, sobald diese Information vorliegt.
+(2) Der Kapitän eines österreichischen Seeschiffes, welches gefährliche oder umweltschädliche Güter befördert und - kommend von einem außerhalb der Europäischen Gemeinschaft gelegenen Hafen - einen Hafen eines Mitgliedstaates anläuft oder in den Hoheitsgewässern eines Mitgliedstaates ankern muss, hat der zuständigen Behörde dieses Mitgliedstaates die in Anhang I Z 3 der Richtlinie 2002/59/EG angeführten Informationen zu übermitteln. Die Meldung hat spätestens beim Verlassen des Verladehafens zu erfolgen oder, wenn der Anlaufhafen oder der Ankerplatz nicht bekannt ist oder sich während der Fahrt ändert, sobald diese Information vorliegt.
+(3) Der Kapitän eines österreichischen Seeschiffes darf gefährliche oder umweltschädliche Güter erst an Bord nehmen, wenn er vom Verlader eine Erklärung erhalten hat, die die in Anhang I Z 2 der Richtlinie 2002/59/EG angeführten Informationen enthält.
+(4) Die in Abs. 1, 2 und 3 angeführten Verpflichtungen des Kapitäns gelten abweichend von § 1 Abs. 1 unabhängig von der Größe des Seeschiffes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40058337","since":"2004-11-20"} -->
+<!-- {"label":"§ 10","id":"NOR40080451","since":"2006-07-22","amended_by":"BGBl. II Nr. 275/2006"} -->
 
 **Meldung von Vorkommnissen und Unfällen auf See**
 § 10. (1) Der Kapitän eines österreichischen Seeschiffes hat innerhalb der Such- und Rettungszone, der ausschließlichen Wirtschaftszone oder eines gleichartigen Gebietes eines Mitgliedstaates der Europäischen Gemeinschaft der zuständigen Küstenstation und dem Reeder des Schiffes folgende Vorfälle umgehend zu melden:
@@ -92,6 +94,7 @@ Z 1.1 des MARPOL-Übereinkommens;
 - 3. jede Situation, die zu einer Verschmutzung der Gewässer oder der Küstenzone eines Mitgliedstaates der Europäischen Gemeinschaft führen könnte, wie das Einleiten oder die Gefahr des Einleitens von umweltschädlichen Erzeugnissen in die See;
 - 4. alle auf See treibende Schlämme von umweltschädlichen Stoffen, Container oder Stückgüter.
 (2) Die Meldung gemäß Abs. 1 hat zumindest die Identität des Schiffes, seine Position, den Abfahrtshafen, den Bestimmungshafen und die Adresse zu enthalten, unter der Informationen über an Bord befindliche gefährliche oder umweltschädliche Güter erhältlich sind, wie auch die Anzahl der Personen an Bord, Einzelheiten des Ereignisses sowie alle in der IMO-Entschließung A.851(20) „Allgemeine Grundsätze und Anforderungen für Schiffsmeldesysteme einschließlich Richtlinien über die Meldung von Ereignissen mit gefährlichen Gütern, Schadstoffen oder meeresverunreinigenden Stoffen“ genannten Informationen.
+(3) Der Reeder eines österreichischen Seeschiffes hat nach Erhalt einer Meldung gemäß Abs. 1 mit der zuständigen Küstenstation Kontakt aufzunehmen und sich ihr, falls erforderlich, zur Verfügung zu stellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40058338","since":"2004-11-20"} -->
