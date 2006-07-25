@@ -238,12 +238,6 @@ Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen
 
 § 40. Beihilfen nach diesem Bundesgesetz, ausgenommen gemäß § 29, sind aus Bundesmitteln zu bestreiten. Der Bund tritt unmittelbar in alle im Zusammenhang mit Beihilfen an Unternehmen nach diesem Bundesgesetz, ausgenommen gemäß § 29, bestehenden Rechte und Pflichten ein.
 
-## § 45
-<!-- {"label":"§ 45","id":"NOR40017915","since":"2001-04-18"} -->
-
-§ 45. (1) Der Arbeitgeber hat die nach dem Standort des Betriebes zuständige regionale Geschäftsstelle des Arbeitsmarktservice spätestens am Tag des Ausspruches der Kündigung des Arbeitsverhältnisses eines Arbeitnehmers, der das 50. Lebensjahr vollendet hat und mindestens sechs Monate im Betrieb oder Unternehmen, dem der Betrieb angehört, beschäftigt ist, durch schriftliche Anzeige zu verständigen. Die Verpflichtung zur Anzeige besteht auch bei Insolvenz und ist im Falle des Konkurses vom Masseverwalter zu erfüllen, wenn die Anzeige nicht bereits vor Konkurseröffnung erstattet wurde.
-(2) Das Arbeitsmarktservice hat unverzüglich die notwendigen Beratungen und Maßnahmen durchzuführen oder zu veranlassen, die eine Beschäftigung des betroffenen Arbeitnehmers im bisherigen oder in einem anderen Betrieb ermöglichen.
-
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR12116499","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
