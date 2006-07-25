@@ -202,13 +202,13 @@ den Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbrin
 (2) Wird dem Anspruchsberechtigten die Entschädigung nicht spätestens an dem nach Abs. 1 maßgeblichen Tag ausbezahlt, so gebühren ihm ab diesem Tag die gesetzlichen Verzugszinsen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40039959","since":"2003-03-12"} -->
+<!-- {"label":"§ 14","id":"NOR40080134","since":"2006-07-25","amended_by":"BGBl. I Nr. 116/2006"} -->
 
-Zuständigkeit
+**Zuständigkeit**
 § 14. (1) Die Vertretung des Bundes nach diesem Abschnitt obliegt
 - 1. dem Militärkommando, in dessen Gebiet das Munitionslager zur Gänze oder überwiegend gelegen ist, oder
 - 2. in allen übrigen Fällen dem Bundesminister für Landesverteidigung.
-(2) Zuständiges Bezirksgericht nach § 12 Abs. 2 und 3 ist jenes Gericht, in dessen Sprengel das Munitionslager errichtet wird. Sofern sich das Munitionslager auf die Sprengel mehrerer Bezirksgerichte erstreckt, ist von diesen Gerichten jenes zuständig, bei dem ein Antrag auf Feststellung der Entschädigung zuerst eingebracht wurde.
+(2) Zuständiges Gericht nach § 12 Abs. 2 und 3 ist jenes Gericht, in dessen Sprengel das Munitionslager errichtet wird. Sofern sich das Munitionslager auf die Sprengel mehrerer Gerichte erstreckt, ist von diesen Gerichten jenes zuständig, bei dem ein Antrag auf Feststellung der Entschädigung zuerst eingebracht wurde.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40039960","since":"2003-03-12"} -->
