@@ -161,11 +161,11 @@ Pflichtgegenstände und verbindliche Übungen
 (10) Macht ein Schüler glaubhaft, daß er ein vorgeschriebenes Pflichtpraktikum oder Praktikum nicht zurücklegen kann, weil keine derartige Praxismöglichkeit bestand, oder weist er nach, daß er an der Zurücklegung aus unvorhersehbaren oder unabwendbaren Gründen verhindert war, so entfällt für ihn die Verpflichtung zur Zurücklegung des Pflichtpraktikums bzw. Praktikums.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40074691","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40079571","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 Freigegenstände, unverbindliche Übungen und
 Förderunterricht
-§ 12. (1) Die Schüler können sich zur Teilnahme an Freigegenständen und unverbindlichen Übungen anmelden. Der Schulleiter hat ihnen hiefür eine Frist von mindestens drei Tagen und längstens einer Woche einzuräumen, wobei darauf zu achten ist, daß innerhalb dieser Frist ein Sonntag liegt. Die Anmeldung hat (ausgenommen an Berufsschulen) anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen und gilt nur für das nächstfolgende Unterrichtsjahr; nach dieser Frist ist eine Anmeldung zulässig, wenn sie keine Teilung der Unterrichtsveranstaltung zur Folge hat.
+§ 12. (1) Die Schüler können sich zur Teilnahme an Freigegenständen und unverbindlichen Übungen anmelden. Die Anmeldung hat (ausgenommen an Berufsschulen) anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen und gilt nur für das nächstfolgende Unterrichtsjahr; nach dieser Frist ist eine Anmeldung zulässig, wenn sie keine Teilung der Unterrichtsveranstaltung zur Folge hat.
 (2) Der zuständige Bundesminister kann durch Verordnung die Zahl der Freigegenstände und unverbindlichen Übungen, an denen ein Schüler teilnehmen darf, beschränken, wobei auf die Anforderungen des Lehrplanes der einzelnen Schulstufen im Verhältnis zur durchschnittlichen Belastbarkeit der Schüler Bedacht zu nehmen ist.
 (3) Die Klassenkonferenz hat die Teilnahme eines Schülers an Freigegenständen bzw. unverbindlichen Übungen abzulehnen, wenn durch die Teilnahme daran der erfolgreiche Abschluß der Schulstufe in Frage gestellt erscheint. Die Möglichkeit des Besuches eines Freigegenstandes (einer unverbindlichen Übung) muß jedoch gewahrt bleiben. Die Klassenkonferenz hat die weitere Teilnahme eines Schülers an jenen Freigegenständen bzw. unverbindlichen Übungen im Laufe des Unterrichtsjahres zu untersagen, hinsichtlich der sie feststellt, daß der Schüler deren Lehrziel mit großer Wahrscheinlichkeit nicht erreichen wird oder daß durch deren weiteren Besuch der erfolgreiche Abschluß der Schulstufe gefährdet erscheint. Aus den gleichen Gründen können sich die Schüler von der weiteren Teilnahme abmelden.
 (4) Wenn ein Schüler in einem Freigegenstand im Jahreszeugnis mit Nichtgenügend beurteilt wird, kann er sich im darauffolgenden Unterrichtsjahr in diesem Freigegenstand nur zur Wiederholung desselben anmelden.
@@ -1326,7 +1326,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40074713","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 82","id":"NOR40079574","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1380,6 +1380,10 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 - 3. § 3 Abs. 1 lit. c, § 10 Abs. 1, § 11 Abs. 6a, § 12 Abs. 5, § 19 Abs. 3a, § 22 Abs. 8, § 25 Abs. 5c, § 26a samt Überschrift, die Überschrift des 7. Abschnittes, § 31e samt Überschrift, § 36a Abs. 2, § 57 samt Überschrift, § 63a Abs. 2 erster Satz, Abs. 2 Z 1 lit. m und n, Abs. 12, § 64 Abs. 2 erster Satz, Abs. 2 Z 1 lit. n und o, Abs. 6 und 11, § 65a samt Überschrift, § 71 Abs. 2 lit. g sowie § 71 Abs. 8 treten mit 1. September 2006 in Kraft,
 - 4. § 5 Abs. 3, 4 und 5 tritt mit Ablauf des 31. Dezember 2005 außer Kraft,
 - 5. § 12 Abs. 2 und 3 tritt mit Ablauf des 31. August 2006 außer Kraft.
+(5l) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 19 Abs. 2a tritt mit 1. September 2006 in Kraft,
+- 2. § 1 Abs. 1 tritt mit 1. Oktober 2007 in Kraft,
+- 3. § 12 Abs. 1 vorletzter Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
