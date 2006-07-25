@@ -186,7 +186,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40074675","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 16a","id":"NOR40079569","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -206,6 +206,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 1. § 2 Abs. 2a und 7, § 5 Abs. 1, 2 und 3, § 13 Abs. 3, § 15 Abs. 2, § 16 Abs. 2, § 16c sowie § 17 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 2 Abs. 5 sowie § 3 Abs. 1 treten mit 1. September 2006 in Kraft,
 - 3. (Grundsatzbestimmung) § 8 Abs. 3 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
+(6) § 1 samt Überschrift sowie § 5 Abs. 1 und 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Oktober 2007 in Kraft.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR12125985","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
