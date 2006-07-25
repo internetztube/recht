@@ -1525,27 +1525,10 @@ Fähigkeit der Person zur Besitzerwerbung.
 
 § 356. Wer also behauptet, daß der Person, die etwas erwerben will, in Rücksicht ihrer persönlichen Fähigkeit, oder in Rücksicht auf die Sache, die erworben werden soll, ein gesetzliches Hinderniß entgegen stehe, dem liegt der Beweis ob.
 
-## § 357
-<!-- {"label":"§ 357","id":"NOR12018083","since":"1812-01-01"} -->
-
-Eintheilung des Eigenthumes in vollständiges und
-und unvollständiges.
-§ 357. Wenn das Recht auf die Substanz einer Sache mit dem Rechte auf die Nutzungen in einer und der selben Person vereinigt ist, so ist das Eigenthumsrecht vollständig und ungetheilt. Kommt aber Einem nur ein Recht auf die Substanz der Sache; dem Andern dagegen nebst einem Rechte auf die Substanz, das ausschließende Recht auf derselben Nutzungen zu, dann ist das Eigenthumsrecht getheilt und für beyde unvollständig. Jener wird Obereigenthümer; dieser Nutzungseigenthümer genannt.
-
 ## § 358
-<!-- {"label":"§ 358","id":"NOR12018084","since":"1812-01-01"} -->
+<!-- {"label":"§ 358","id":"NOR40079131","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-§ 358. Alle andere Arten der Beschränkungen durch das Gesetz oder durch den Willen des Eigenthümers heben die Vollständigkeit des Eigenthumes nicht auf.
-
-## § 359
-<!-- {"label":"§ 359","id":"NOR12018085","since":"1812-01-01"} -->
-
-§ 359. Die Absonderung des Rechtes auf die Substanz von dem Rechte auf die Nutzungen entsteht theils durch Verfügung des Eigenthümers; theils durch gesetzliche Verordnung. Nach Verschiedenheit der zwischen dem Ober- und Nutzungseigenthümer obwaltenden Verhältnisse werden die Güter, worin das Eigenthum getheilt ist, Lehen- Erbpacht- und Erbzinsgüter genannt. Von dem Lehen wird in dem besonders bestehenden Lehenrechte; von den Erbpacht- und Erbzinsgütern aber in dem Hauptstücke von Bestandverträgen gehandelt.
-
-## § 360
-<!-- {"label":"§ 360","id":"NOR12018086","since":"1812-01-01"} -->
-
-§ 360. Aus der bloßen Abführung eines fortdauernden Zinses, oder jährlicher Renten von einem Grundstücke kann man noch nicht auf die Theilung des Eigenthumes folgern. In allen Fällen, in welchen die Trennung des Rechtes auf die Substanz von dem Rechte auf die Nutzungen nicht ausdrücklich erhellet, ist jeder redliche Besitzer als vollständiger Eigenthümer anzusehen.
+§ 358. Alle Arten der Beschränkungen durch das Gesetz oder durch den Willen des Eigenthümers heben die Vollständigkeit des Eigenthumes nicht auf.
 
 ## § 361
 <!-- {"label":"§ 361","id":"NOR12018087","since":"1812-01-01"} -->
@@ -5715,171 +5698,6 @@ Von dem Darleihensvertrage.
 
 § 1121. Bei einer zwangsweisen gerichtlichen Veräußerung ist das Bestandrecht, wenn es in die öffentlichen Bücher eingetragen ist, gleich einer Dienstbarkeit zu behandeln. Hat der Ersteher das Bestandrecht nicht zu übernehmen, so muß ihm der Bestandnehmer nach gehöriger Aufkündigung weichen.
 
-## § 1122
-<!-- {"label":"§ 1122","id":"NOR12018851","since":"1812-01-01"} -->
-
-**II. Erbpacht.**
-§1122. Der Vertrag, wodurch jemanden das Nutzeigenthum eines Gutes erblich unter der Bedingung überlassen wird, daß er die jährlichen Nutzungen mit einer jährlichen, im Verhältnisse zu dem Ertrage bestimmten Abgabe im Gelde, in Früchten, oder auch in verhältnißmäßigen Diensten vergelten solle, heißt ein Erbpachtvertrag.
-
-## § 1123
-<!-- {"label":"§ 1123","id":"NOR12018852","since":"1812-01-01"} -->
-
-**III. Erbzinsvertrag.**
-§1123. Wird eine geringe Abgabe von dem Besitzer nur zur Anerkennung des Grundeigenthumes geleistet; so heißt der Grund ein Erbzinsgut, und der darüber errichtete Vertrag ein Erbzinsvertrag.
-
-## § 1124
-<!-- {"label":"§ 1124","id":"NOR12018853","since":"1812-01-01"} -->
-
-§1124. Im Zweifel, ob ein Nutzeigenthum ein Erbpachtgut oder ein Erbzinsgut sey, ist auf den Betrag des jährlichen Zinses, und andere Schuldigkeiten Rücksicht zu nehmen. Steht dieser Betrag mit den jährlichen reinen Nutzungen außer allem Verhältnisse; so ist das Nutzeigenthum ein Erbzinsgut; läßt sich aber wenigstens von alten Zeiten her und bey ganz öde übernommenen Gründen ein Verhältnis denken; so ist es ein Erbpachtgut (§. 359).
-
-## § 1125
-<!-- {"label":"§ 1125","id":"NOR12018854","since":"1812-01-01"} -->
-
-**IV. Bodenzins.**
-§1125. Ist ein Eigenthum dergestalt getheilt, daß einem Theile die Substanz des Grundes sammt der Benützung der Unterfläche, dem andern Theile nur die Benützung der Oberfläche erblich gehört; so heißt die jährliche von diesem letztern Besitzer zu entrichtende Abgabe, Bodenzins.
-
-## § 1126
-<!-- {"label":"§ 1126","id":"NOR12018855","since":"1812-01-01"} -->
-
-**Erwerbung des nutzbaren Eigenthumes.**
-§1126. Das getheilte Eigenthum einer unbeweglichen Sache kann eben so wenig, als das vollständige ohne Einverleibung in die öffentlichen Bücher oder Register erworben werden. Ein gültiger Titel gründet nur ein persönliches Recht gegen die verbundene Person, aber kein dingliches Recht gegen einen Dritten (§. 431).
-
-## § 1127
-<!-- {"label":"§ 1127","id":"NOR12018856","since":"1812-01-01"} -->
-
-**Gemeinschaftliche Rechte des Ober- und Nutzungseigenthümers.**
-§1127. Die Rechte des Ober- und Nutzungseigenthümers kommen überhaupt darin überein, daß ein jeder mit seinem Theile in so weit verfügen kann, als die Rechte des Andern dadurch nicht verletzt werden (§. 363).
-
-## § 1128
-<!-- {"label":"§ 1128","id":"NOR12018857","since":"1812-01-01"} -->
-
-§1128. Einer wie der Andere ist berechtiget, seinen Antheil gerichtlich zu verfolgen, ihn zu verpfänden, und unter Lebenden oder durch eine letzte Willenserklärung zu veräußern. Wer eine Einschränkung behauptet, muß solche durch die gehörigen Urkunden, durch so genannte Gewährbriefe oder Handfesten beweisen.
-
-## § 1129
-<!-- {"label":"§ 1129","id":"NOR12018858","since":"1812-01-01"} -->
-
-**Besondere Rechte und Pflichten des Obereigenthümers:**
-§1129. Der Obereigenthümer ist insbesondere berechtigt, dem Nutzungseigenthümer nicht nur die Verringerung der Nutzungssache; sondern auch alle Veränderungen zu untersagen, wodurch die Ausübung seiner Rechte vereitelt, oder erschwert werden kann.
-
-## § 1130
-<!-- {"label":"§ 1130","id":"NOR12018859","since":"1812-01-01"} -->
-
-**1) In Rücksicht der Erhaltung, Bearbeitung und Veränderungen des Gutes.**
-§1130. Er kann also verlangen, daß der Nutzungseigenthümer für die Erhaltung und Bestellung der Grundstücke Sorge trage. Vernachlässiget er, ungeachtet der geschehenen Warnung, die Erfüllung dieser Pflichten; oder ist er die auf dem Grunde haftenden Lasten zu tragen unfähig; so kann der Obereigenthümer auf die Ueberlassung des Gutes an andere Erbpacht- oder Erbzins-Männer dringen.
-
-## § 1131
-<!-- {"label":"§ 1131","id":"NOR12018860","since":"1812-01-01"} -->
-
-**2) des Erbzinses.**
-§1131. Das vorzüglichste Recht des Erbpacht- und Erbzinsherrn besteht in der Beziehung des jährlichen Zinses und anderer bedungenen Gebühren. Diese können unter keinem Vorwande erhöhet, von den zum Grunde nicht gehörigen Fahrnissen aber, so wie von andern beweglichen Sachen, gar nicht bezogen werden.
-
-## § 1132
-<!-- {"label":"§ 1132","id":"NOR12018861","since":"1812-01-01"} -->
-
-**Wann der Zins zu entrichten.**
-§1132. Der jährliche Zins muß, wenn nichts verabredet oder durch Provinzial-Gesetze bestimmt ist, in der ersten Hälfte des Monaths November abgeführt werden.
-
-## § 1133
-<!-- {"label":"§ 1133","id":"NOR12018862","since":"1812-01-01"} -->
-
-**Wann eine Erlassung Statt finde?**
-§1133. In der Regel haftet ein unvollständiger Eigenthümer dem andern nicht für den Zufall: Allein, wenn ein Erbpächter durch Ueberschwemmungen, Krieg oder Seuchen sein Pachtgut zu benützen verhindert worden ist; so muß demselben für die Zeit der vermißten Benützung ein angemessener Erlaß vom Zinse gestattet werden.
-
-## § 1134
-<!-- {"label":"§ 1134","id":"NOR12018863","since":"1812-01-01"} -->
-
-§1134. Ein Erbzinsmann hat auf einen ähnlichen Erlaß keinen Anspruch; er muß, so lange ein Theil des Erbzinsgutes vorhanden ist, den festgesetzten Erbzins voll entrichten.
-
-## § 1135
-<!-- {"label":"§ 1135","id":"NOR12018864","since":"1812-01-01"} -->
-
-**Recht bey verzögerter Entrichtung des Zinses.**
-§1135. Hat der Erbzinsmann den Zins in der bedungenen Zeit nicht abgeführt; so kann der Erbzinsherr verlangen, daß die Nutzung in Beschlag genommen, und er aus derselben schadlos gehalten werde.
-
-## § 1136
-<!-- {"label":"§ 1136","id":"NOR12018865","since":"1812-01-01"} -->
-
-§1136. Ein Erbpachtherr hat in Ansehung des über Ein Jahr ausständigen Zinses die Wahl, entweder die Pfändung der Nutzungen, oder die gerichtliche Versteigerung des Erbpachtgutes zur Berichtigung der Rückstände zu verlangen.
-
-## § 1137
-<!-- {"label":"§ 1137","id":"NOR12018866","since":"1812-01-01"} -->
-
-**3) In Rücksicht der Lasten und Verbesserungen.**
-§1137. Der Obereigenthümer ist verpflichtet, den Nutzungseigenthümer in Rücksicht des unmittelbar von ihm erhaltenen Nutzungseigenthumes zu vertreten, und wenn das Nutzungsrecht mit der Substanz wieder vereiniget wird, ihm oder seinem Nachfolger die getroffenen Verbesserungen wie einem andern redlichen Besitzer zu vergüten, und für die Richtigkeit der öffentlichen Bücher und Register, die er über seine Zinsgüter führet, zu haften.
-
-## § 1138
-<!-- {"label":"§ 1138","id":"NOR12018867","since":"1812-01-01"} -->
-
-§1138. Für andere von dem Nutzungseigenthümer aufgebürdete und den öffentlichen Büchern nicht einverleibte Lasten haftet der Obereigenthümer nicht. Der Nutzungseigenthümer kann überhaupt einem Andern nicht mehr Recht übertragen, als er selbst hat. Das Recht des Einen erlischt also mit dem Rechte des Andern.
-
-## § 1139
-<!-- {"label":"§ 1139","id":"NOR12018868","since":"1812-01-01"} -->
-
-**Rechte und Verbindlichkeiten des Nutzungseigenthümers überhaupt.**
-§1139. Die Rechte und Verbindlichkeiten des Nutzungseigenthümers stehen überhaupt mit den festgesetzten Verbindlichkeiten und Rechten des Obereigenthümers im Verhältnisse.
-
-## § 1140
-<!-- {"label":"§ 1140","id":"NOR12018869","since":"1812-01-01"} -->
-
-**Insbesondere 1) in Rücksicht der Veräußerung.**
-§1140. Der Nutzungseigenthümer bedarf zur Veräußerung die Einwilligung des Obereigenthümers nicht; doch muß er ihn dem Nachfolger zur Beurtheilung, ob derselbe dem Gute vorzustehen, und die darauf haftenden Lasten zu entrichten fähig sey, nahmhaft machen. Auf ein Vorkaufs- oder Einstandsrecht hat der Obereigenthümer keinen Anspruch.
-
-## § 1141
-<!-- {"label":"§ 1141","id":"NOR12018870","since":"1812-01-01"} -->
-
-§1141. Hat sich aber der Obereigenthümer diese Einwilligung und Rechte ausdrücklich vorbehalten; so muß er sich binnen dreyßig Tagen nach der ihm gemachten ordentlichen Anzeige erklären. Nach dieser Frist wird seine Einwilligung für ertheilt gehalten. Ohne Ausübung des Vorkaufs- oder Einstandsrechtes kann er die Einwilligung nur wegen offenbarer Gefahr der Substanz und der damit verknüpften Rechte verweigern.
-
-## § 1142
-<!-- {"label":"§ 1142","id":"NOR12018871","since":"1812-01-01"} -->
-
-§1142. Die Abgabe, welche der Obereigenthümer zuweilen von einem neuen Nutzungseigenthümer zu fordern hat, heißt, wenn die Veränderung bey Lebzeiten geschieht, Lehenwaare (Laudemium); geschieht sie aber von Todes wegen, Sterbelehen. Beyde werden auch Veränderungsgebühren genannt. Ob und wie diese Rechte gegründet seyn, entscheidet die Landesverfassung, die öffentlichen Bücher und Urkunden, oder ein dreyßigjähriger ruhiger Besitz.
-
-## § 1143
-<!-- {"label":"§ 1143","id":"NOR12018872","since":"1812-01-01"} -->
-
-**2) In Rücksicht eines Schatzes und der Verminderung der Substanz.**
-§1143. Dem Nutzungseigenthümer gebührt auch ein verhältnißmäßiger Theil von einem gefundenen Schatze (§. 399). Er ist sogar befugt, die Substanz zu verringern, wenn er dem Obereigenthümer beweisen kann, daß die Benutzung des Grundes sonst nicht Statt finde (§. 1129).
-
-## § 1144
-<!-- {"label":"§ 1144","id":"NOR12018873","since":"1812-01-01"} -->
-
-**3) der Lasten;**
-§1144. Der Nutzungseigenthümer trägt alle ordentliche und außerordentliche dem Gute anklebende Lasten; er entrichtet die Steuern, Zehenten und andere besonders vorgemerkten Abgaben. Für Lasten, die den Zins betreffen, haftet der Obereigenthümer.
-
-## § 1145
-<!-- {"label":"§ 1145","id":"NOR12018874","since":"1812-01-01"} -->
-
-**4) des Gewährbriefes.**
-§1145. Jeder neue Nutzungseigenthümer ist in der Regel verbunden, sich von dem Obereigenthümer einen Beglaubigungsschein oder eine Urkunde des erneuerten Nutzungseigenthumes zu verschaffen.
-
-## § 1146
-<!-- {"label":"§ 1146","id":"NOR12018875","since":"1812-01-01"} -->
-
-Besondere Verhältnisse zwischen Gutsbesitzern und Unterthanen.
-§1146. In wie fern die Nutzungseigenthümer gegen die Obereigenthümer noch in andern Verhältnissen stehen, und welche Rechte und Verbindlichkeiten insbesondere zwischen den Gutsbesitzern und den Gutsunterthanen bestehen, ist aus der Verfassung jeder Provinz, und den politischen Vorschriften zu entnehmen.
-
-## § 1147
-<!-- {"label":"§ 1147","id":"NOR12018876","since":"1812-01-01"} -->
-
-**Rechte aus dem Bodenzinse.**
-§1147. Wer nichts als einen Bodenzins entrichtet, hat nur auf die Benutzung der Oberfläche, als: Bäume, Pflanzen und Gebäude, und auf einen Theil des auf derselben gefundenen Schatzes Anspruch. Vergrabenen Schätze und andere unterirdische Nutzungen gehören dem Obereigenthümer allein zu.
-
-## § 1148
-<!-- {"label":"§ 1148","id":"NOR12018877","since":"1812-01-01"} -->
-
-**Erlöschung des Nutzungseigenthumes.**
-§1148. Was von der Aufhebung des vollständigen Eigenthumes bestimmt worden ist, (§. 444) gilt überhaupt auch von dem getheilten.
-
-## § 1149
-<!-- {"label":"§ 1149","id":"NOR12018878","since":"1812-01-01"} -->
-
-§1149. Erbpacht- und Erbzinsgüter gehen auf alle Erben über, die nicht ausdrücklich ausgeschlossen worden sind. Hat der Nutzungseigenthümer keinen rechtmäßigen Nachfolger; so wird das Nutzungseigenthum mit dem Obereigenthume vereiniget. Doch muß der Obereigenthümer, wenn er von diesem Rechte Gebrauch machen will, alle Schulden des Nutzungseigenthümers, die aus einem andern Vermögen nicht getilgt werden können, berichtigen. In wie fern ein Obereigenthümer das heimgefallene Gut an Andere zu überlassen verbunden sey, bestimmen die politischen Verordnungen.
-
-## § 1150
-<!-- {"label":"§ 1150","id":"NOR12018879","since":"1812-01-01"} -->
-
-§1150. Durch Zerstörung der Pflanzen, Bäume und Gebäude geht das Nutzungseigenthum der Oberfläche nicht verloren. So lange noch ein Theil des Grundes bleibt, kann ihn der Besitzer, wenn er anders seinen Zins abführt, mit neuen Pflanzen, Bäumen und Gebäuden besetzen.
-
 ## § 1151
 <!-- {"label":"§ 1151","id":"NOR12018880","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
@@ -7790,11 +7608,6 @@ Besonders durch die Verzögerung der Zahlung.
 <!-- {"label":"§ 1473","id":"NOR12019219","since":"1812-01-01"} -->
 
 § 1473. Wer mit einer von dem Gesetze in Ansehung der Verjährungszeit begünstigten Person in Gemeinschaft steht, dem kommt die nähmliche Begünstigung zu Statten. Begünstigungen der längeren Verjährungsfrist haben auch gegen andere, darin ebenfalls begünstigte Personen ihre Wirkung.
-
-## § 1474
-<!-- {"label":"§ 1474","id":"NOR12019220","since":"1812-01-01"} -->
-
-§1474. Die Eigenschaft eines Familien-Fideicommisses, eines Erbpacht- und Erbzinsgutes geht nur durch einen frey eigenthümlichen Besitz von vierzig Jahren verloren.
 
 ## § 1475
 <!-- {"label":"§ 1475","id":"NOR12019221","since":"1812-01-01"} -->

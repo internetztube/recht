@@ -1882,33 +1882,33 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 - 11. Art. IV des Immissionsschutzgesetzes Luft, BGBl. I Nr. 115/1997.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40026490","since":"2004-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+<!-- {"label":"§ 195","id":"NOR40079579","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Weitergeltung von Rechtsvorschriften**
 § 195. (1) Die nachstehend angeführten, als Bundesgesetze in Kraft stehenden Verordnungen, die sowohl Belange der Mineralrohstoffgewinnung als auch Belange des Arbeitnehmerschutzes regeln, gelten bis zur Neuregelung des betreffenden Gebietes oder einer Änderung durch eine Verordnung auf Grund dieses Bundesgesetzes, soweit Belange der Mineralrohstoffgewinnung betroffen sind, oder des ArbeitnehmerInnenschutzgesetzes, soweit Belange des Arbeitnehmerschutzes betroffen sind, im bisherigen Umfang weiter:
-- 1. die Erdöl-Bergpolizeiverordnung, BGBl. Nr. 278/1937, in der Fassung der Verordnungen Verordnungs- und Amtsblatt für den Reichsgau Wien Nr. 47 und 48/1944, der Verordnungen BGBl. Nr. 125/1961, 12/1984, 737/1996 und II Nr. 134/1997, der Kundmachung BGBl. Nr. 265/1961 und des Bundesgesetzes BGBl. Nr. 259/1975, aufgehoben wird jedoch § 49 Abs. 2 zweiter Satz;
-- 2. die Verordnung zur Verhütung einer Vergeudung der Energie von Erdöl- und Erdgaslagerstätten, Verordnungs- und Amtsblatt für den Reichsgau Wien Nr. 48/1944, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975;
-- 3. die Staubschädenbekämpfungsverordnung, BGBl. Nr. 185/1954, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975, aufgehoben werden jedoch § 2 und § 3 Abs. 2;
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 - 4. die Allgemeine Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der Verordnungen BGBl. Nr. 185/1969, 22/1972, 12/1984, 53/1995, II Nr. 108/1997 und II Nr. 134/1997 sowie der Bundesgesetze BGBl. Nr. 259/1975, 355/1990 und 518/1995, aufgehoben werden jedoch §§ 63, 130, 185 Abs. 4, 203 Abs. 2 dritter Satz, 255, 275 Abs. 3 und 290;
-- 5. die Sprengmittelzulassungsverordnung für den Bergbau, BGBl. Nr. 215/1963, in der Fassung der Verordnung BGBl. Nr. 153/1973 und des Bundesgesetzes BGBl. Nr. 259/1975;
-- 6. die Bergpolizeiverordnung für die Seilfahrt, BGBl. Nr. 14/1968, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975;
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
+- 6. die Bergpolizeiverordnung für die Seilfahrt, BGBl. Nr. 14/1968, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975.
 - 7. (Anm.: aufgehoben durch BGBl. I Nr. 21/2002)
 - 8. (Anm.: aufgehoben durch BGBl. I Nr. 21/2002)
 (2) Tritt zugleich mit dem Inkrafttreten einer Verordnung auf Grund von Bestimmungen dieses Bundesgesetzes eine der im Abs. 1 angeführten Rechtsvorschriften teilweise oder ganz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40026491","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+<!-- {"label":"§ 196","id":"NOR40079580","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 196. (1) Die nachstehend angeführten Verordnungen, die sowohl Belange der Mineralrohstoffgewinnung als auch Belange des Arbeitnehmerschutzes regeln, gelten bis zur Neuregelung des betreffenden Gebietes oder einer Änderung durch eine Verordnung auf Grund dieses Bundesgesetzes, soweit Belange der Mineralrohstoffgewinnung betroffen sind, oder des ArbeitnehmerInnenschutzgesetzes, soweit Belange des Arbeitnehmerschutzes betroffen sind, im bisherigen Umfang als Bundesgesetz weiter:
 - 1. die Verordnung über Freischurf- und Maßengebühren, BGBl. Nr. 224/1976;
 - 2. die Verordnung über die Bezeichnung von Grundstücken und Grundstücksteilen als Bergbaugebiete, BGBl. Nr. 89/1981, in der Fassung der Verordnung BGBl. II Nr. 134/1997;
-- 3. die Verordnung über Ausnahmen von der Bewilligungspflicht für Bauten und andere Anlagen in Kohlenwasserstoff-Bergbaugebieten, BGBl. Nr. 410/1983;
-- 4. die Verordnung über Förderzinse für Kohlenwasserstoffe, BGBl. Nr. 287/1985, in der Fassung der Verordnungen BGBl. Nr. 134/1988 und 291/1989;
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 - 5. die Verordnung über die Neufestsetzung des Schutzgebietes für die Heilquellen von Bad Hall, BGBl. Nr. 624/1987;
 - 6. (Anm.: aufgehoben durch BGBl. I Nr. 98/2001);
 - 7. die Bergpolizeiverordnung über Elektrotechnik, BGBl. Nr. 737/1996;
-- 8. die Bergpolizeiverordnung über verantwortliche Personen, BGBl. II Nr. 108/1997;
-- 9. die Markscheideverordnung, BGBl. II Nr. 134/1997.
+- 8. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
+- 9. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 (2) Tritt zugleich mit dem Inkrafttreten einer Verordnung auf Grund von Bestimmungen dieses Bundesgesetzes eine der im Abs. 1 angeführten Rechtsvorschriften teilweise oder ganz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 197

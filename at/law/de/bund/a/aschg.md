@@ -1318,15 +1318,12 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 (3) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann durch Verordnung die Versicherungsanstalt der österreichischen Eisenbahnen für ihren Zuständigkeitsbereich beauftragen, sicherheitstechnische Zentren oder arbeitsmedizinische Zentren einzurichten und zu betreiben. Abs. 1 und 2 ist sinngemäß anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40026480","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 90","id":"NOR40079661","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Verordnungen über Präventivdienste**
-§ 90. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat in Durchführung des 7. Abschnittes durch Verordnung näher zu regeln:
+§ 90. Der Bundesminister für Arbeit, Gesundheit und Soziales hat in Durchführung des 7. Abschnittes durch Verordnung näher zu regeln:
 - 1. die Voraussetzungen für die Anerkennung einer Fachausbildung für Sicherheitsfachkräfte, die Durchführung der Fachausbildung und die Voraussetzungen für die Zulassung zur Fachausbildung, wobei in der Verordnung Übergangsregelungen für die bei Inkrafttreten der Verordnung bereits tätigen Sicherheitsfachkräfte vorzusehen sind;
-- 2. das notwendige Fach- und Hilfspersonal für Sicherheitsfachkräfte und Arbeitsmediziner;
-- 3. die Voraussetzungen für sicherheitstechnische und arbeitsmedizinische Zentren;
-(Anm.: Z 4 und 5 aufgehoben durch BGBl. I Nr. 159/2001)
-(Anm.: Abs. 2 bis 4 aufgehoben durch BGBl. I Nr. 159/2001)
+- 2. die Voraussetzungen für sicherheitstechnische und arbeitsmedizinische Zentren.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12116705","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
@@ -1579,15 +1576,10 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (8) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz: Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 3, 4, 5 erster Satz und Abs. 6 bis 11, für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen § 52 Abs. 3 bis Abs. 6, für Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen § 54 Abs. 2 bis Abs. 9, für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen § 55 Abs. 2 bis Abs. 10 und für die Lagerung von besonderen Arbeitsstoffen § 65 AAV mit der Maßgabe, dass in Abs. 9 erster Satz die Wortfolge “oder infektiösen” entfällt.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40026511","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 111","id":"NOR40079662","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Übergangsbestimmungen betreffend bestimmte Arbeitsstoffe**
-§ 111. (1) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes bleiben die nachstehenden Bestimmungen, jeweils nach Maßgabe ihres Geltungsbereiches, in Geltung:
-- 1. die §§ 14 Abs. 1, 15 Abs. 1 sowie 23 Abs. 2 der als Bundesgesetz in Geltung stehenden Verordnung des Bundesministeriums für soziale Verwaltung, womit Vorschriften zum Schutze des Lebens und der Gesundheit der in den der Gewerbeordnung unterliegenden Blei- und Zinkhütten und Zinkweißfabriken beschäftigten Personen erlassen werden, BGBl. Nr. 183/1923, zuletzt geändert durch die Verordnung BGBl. Nr. 696/1976, mit der Maßgabe, daß die Merkblätter gemäß § 23 Abs. 2 der Verordnung als Betriebsanweisung gemäß § 14 dieses Bundesgesetzes gelten,
-- 2. die §§ 11 Abs. 1 und 2 sowie 23 Abs. 2 der als Bundesgesetz in Geltung stehenden Verordnung des Bundesministeriums für soziale Verwaltung, womit Vorschriften zum Schutze des Lebens und der Gesundheit der in gewerblichen Betrieben zur Erzeugung von Bleiverbindungen, Bleilegierungen und Bleiwaren beschäftigten Personen erlassen werden, BGBl. Nr. 184/1923, zuletzt geändert durch die Verordnung BGBl. Nr. 696/1976, mit der Maßgabe, daß die Merkblätter gemäß § 23 Abs. 2 der Verordnung als Betriebsanweisungen gemäß § 14 dieses Bundesgesetzes gelten,
-- 3. die §§ 13 Abs. 1 und 2 sowie 16 Abs. 2 der als Bundesgesetz in Geltung stehenden Verordnung des Bundesministeriums für soziale Verwaltung, womit Vorschriften zum Schutze des Lebens und der Gesundheit der in gewerblichen Betrieben mit Buch- und Steindruckerei- sowie Schriftgießereiarbeiten beschäftigten Personen erlassen werden, BGBl. Nr. 185/1923, zuletzt geändert durch die Verordnung BGBl. Nr. 696/1976, mit der Maßgabe, daß die Merkblätter gemäß § 16 Abs. 2 der Verordnung als Betriebsanweisungen gemäß § 14 dieses Bundesgesetzes gelten,
-- 4. § 11 Abs. 2 der als Bundesgesetz in Geltung stehenden Verordnung des Bundesministeriums für soziale Verwaltung, womit Vorschriften zum Schutze des Lebens und der Gesundheit der in gewerblichen Betrieben mit Anstreicher-, Lackierer- und Malerarbeiten beschäftigten Personen erlassen werden, BGBl. Nr. 186/1923, zuletzt geändert durch die Verordnung BGBl. Nr. 696/1976, mit der Maßgabe, daß die Merkblätter als Betriebsanweisungen gemäß § 14 dieses Bundesgesetzes gelten.
-(2) Bescheidmäßige Vorschreibungen und Ausnahmegenehmigungen gemäß § 1 Abs. 2 und 3 der Verordnung BGBl. Nr. 183/1923, gemäß § 2 der Verordnung BGBl. Nr. 184/1923, gemäß § 1 Abs. 2 der Verordnung BGBl. Nr. 185/1923 und gemäß § 1 Abs. 2 der Verordnung BGBl. Nr. 186/1923 bleiben unberührt.
+§ 111. Bescheidmäßige Vorschreibungen und Ausnahmegenehmigungen gemäß § 1 Abs. 2 und 3 der Verordnung BGBl. Nr. 183/1923, gemäß § 2 der Verordnung BGBl. Nr. 184/1923, gemäß § 1 Abs. 2 der Verordnung BGBl. Nr. 185/1923 und gemäß § 1 Abs. 2 der Verordnung BGBl. Nr. 186/1923 bleiben unberührt.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40026512","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
