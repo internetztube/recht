@@ -151,6 +151,12 @@ Berufstitel und Dienstkleidung
 - 2. die Ausübung und Bewahrung der klassischen Reitkunst („Hohe Schule“) sowie der historischen Tradition der Spanischen Hofreitschule;
 - 3. die Führung der Spanischen Hofreitschule und des Bundesgestütes Piber.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40079651","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+
+**In-Kraft-Treten**
+§ 14a. § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 tritt mit 1. Jänner 2007 in Kraft.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40012738","since":"2000-11-25"} -->
 
