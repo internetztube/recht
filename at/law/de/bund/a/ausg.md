@@ -946,7 +946,7 @@ ab dem Tag der Befassung zu übermitteln.
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40002019","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 83","id":"NOR40079575","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 Ausnahmen von der Anwendung des Abschnittes VII
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
@@ -954,11 +954,8 @@ Ausnahmen von der Anwendung des Abschnittes VII
 - 2. Höherer und Gehobener Dienst im Verwaltungsgerichtshof, im Rechnungshof und in der Volksanwaltschaft,
 - 3. Höherer, Gehobener und Mittlerer Dienst im Bundesministerium für auswärtige Angelegenheiten sowie Hilfsdienst und handwerklicher Dienst an österreichischen Dienststellen im Ausland,
 - 4. Seelsorger,
-- 5. Tätigkeiten im Sinne des § 3 Abs. 1 und 2 des Ärztegesetzes 1998, BGBl. I Nr. 169,
-- 6. Redakteure und Redakteurinnen der Wiener Zeitung,
-- 7. künstlerisches und technisches Personal der Bundestheater und künstlerische Mitglieder der Hofmusikkapelle,
-- 8. Bereiter der Spanischen Reitschule und
-- 9. Piloten und Pilotinnen sowie Flugverkehrsleiter und Flugverkehrsleiterinnen.
+- 5. Tätigkeiten im Sinne des § 3 Abs. 1 und 2 des Ärztegesetzes 1998, BGBl. I Nr. 169 und
+- 6. Piloten und Pilotinnen sowie Flugverkehrsleiter und Flugverkehrsleiterinnen.
 (2) Abschnitt VII ist ferner auf die Besetzung von Planstellen nicht anzuwenden, die ausschließlich für
 - 1. begünstigte Behinderte im Sinne des § 2 Abs. 1 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, oder
 - 2. die Beschäftigung von älteren Arbeitslosen nach Punkt 2 des Allgemeinen Teiles des Stellenplanes, Anlage III des für das jeweilige Finanzjahr geltenden Bundesfinanzgesetzes,
