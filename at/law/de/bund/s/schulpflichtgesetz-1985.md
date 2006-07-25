@@ -106,9 +106,9 @@ Vorzeitiger Besuch der Volksschule
 (3) Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme des Kindes in eine Volksschule, Hauptschule oder Unterstufe einer allgemeinbildenden höheren Schule und bestehen keine entsprechenden Fördermöglichkeiten an einer derartigen Schule, welche das Kind bei einem ihm zumutbaren Schulweg erreichen kann, so hat der Bezirksschulrat unter Bedachtnahme auf die Gegebenheiten im Rahmen seiner Zuständigkeiten Maßnahmen zur Ermöglichung des Besuches der gewünschten Schulart zu ergreifen und - im Falle der Zuständigkeit anderer Stellen - bei diesen die Durchführung der entsprechenden Maßnahmen zu beantragen.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR12126171","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 8b","id":"NOR40079564","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-§ 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule, Hauptschule oder Unterstufe einer allgemeinbildenden höheren Schule gemäß § 8a oder nicht die Polytechnische Schule im Rahmen des Schulversuches gemäß § 131a des Schulorganisationsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 327/1988 besuchen, haben ihre allgemeine Schulpflicht in einer ihrer Eigenart und Schulfähigkeit entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
+§ 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule, Hauptschule oder Unterstufe einer allgemeinbildenden höheren Schule gemäß § 8a oder nicht die Polytechnische Schule im Rahmen eines Schulversuches auf Grund anderer schulrechtlicher Vorschriften besuchen, haben ihre allgemeine Schulpflicht in einer ihrer Eigenart und Schulfähigkeit entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12121408","since":"1985-02-22"} -->
@@ -298,7 +298,7 @@ Personenkreis
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40074684","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40079566","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -329,6 +329,9 @@ Personenkreis
 - 1. § 6 Abs. 3 und § 7 Abs. 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 5 Abs. 1, § 7 Abs. 1 und 8 sowie § 15 samt Überschrift treten mit 1. September 2006 in Kraft,
 - 3. § 5 Abs. 3 und 4 tritt mit Ablauf des 31. August 2006 außer Kraft.
+(11) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten wie folgt in Kraft:
+- 1. § 8b tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 9 Abs. 6 tritt mit 1. Oktober 2007 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40019340","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
