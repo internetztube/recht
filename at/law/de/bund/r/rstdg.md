@@ -2122,7 +2122,7 @@ in der Gehaltsstufe 16 ................................ 50,0 €.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40078350","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
+<!-- {"label":"§ 173","id":"NOR40078869","since":"2006-07-25","amended_by":"BGBl. I Nr. 117/2006"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2223,6 +2223,8 @@ mit 1. Jänner 2002.
 (40) § 63 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2006 tritt mit 1. Juli 2006 in Kraft.
 (41) § 64 samt Überschrift, § 66 Abs. 1, § 67, § 68, § 75e Abs. 1 und 3, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. Jänner 2006 in Kraft. Gleichzeitig tritt § 64a samt Überschrift außer Kraft. § 75e Abs. 3 in der Fassung des Bundesgesetzes BGBl. I 165/2005 gilt für eine Betreuung von schwersterkrankten Kindern, die nach dem 31. Dezember 2005 gewährt wird. Richterinnen und Richtern ist auf ihr Ansuchen bei einer Betreuung von schwersterkrankten Kindern, die vor dem 1. Jänner 2006 gewährt wurde, eine Verlängerung der Maßnahme auf insgesamt höchstens neun Monate zu gewähren.
 (42) § 89a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2006 tritt mit 1. Jänner 2007 in Kraft.
+(Anm.: Abs. 43 wurde nicht vergeben)
+(44) § 75e Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2006 tritt mit 1. Juli 2006 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
