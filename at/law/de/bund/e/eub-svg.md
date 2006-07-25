@@ -170,7 +170,7 @@ jeden Wechsel zwischen einem österreichischen pensionsversicherungsfreien Diens
 § 18. Dieses Bundesgesetz ist sinngemäß auch auf die Bediensteten anderer Einrichtungen der Europäischen Union anzuwenden, für die vergleichbare Verpflichtungen hinsichtlich der Übertragung und Rückübertragung von Pensionsanwartschaften gelten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40035441","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40080218","since":"2006-07-25","amended_by":"BGBl. I Nr. 118/2006"} -->
 
 **Inkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt am ersten Tag des zweiten Kalendermonats nach Ablauf des Kalendermonats in Kraft, in dem die Kundmachung erfolgt ist.
@@ -178,6 +178,9 @@ jeden Wechsel zwischen einem österreichischen pensionsversicherungsfreien Diens
 - 1. § 1 Z 7 und § 2 Abs. 4 Z 2 mit 1. März 1999,
 - 2. § 5 Abs. 1 mit 1. Jänner 2001.
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit 1. Juli 2002 in Kraft und ist auch auf alle bis dahin noch nicht überwiesenen Überweisungsbeträge anzuwenden.
+(4) Es treten in Kraft:
+- 1. rückwirkend mit 1. Jänner 2005 die §§ 1 Z 1, 2 und 6, 2 Abs. 1 bis 3 und Abs. 5, 3, 4, 5 Abs. 1, 6, 8, 9 Abs. 1 und 2, 10, 11 samt Überschrift, 12 Abs. 1 bis 7, 13, 14 samt Überschrift sowie 15 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2006 sowie die Aufhebung der §§ 1 Z 3 und 12 Abs. 8;
+- 2. rückwirkend mit 1. Mai 2003 die §§ 16 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2006.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40080219","since":"2003-05-01","amended_by":"BGBl. I Nr. 118/2006"} -->
