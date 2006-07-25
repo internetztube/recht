@@ -66,10 +66,11 @@ als nach Abs. 2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsen
 (4) Die Auslandseinsatzzulage gebührt unter Anwendung des Auslandszulagen- und -hilfeleistungsesetzes (AZHG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut in die Zulagengruppe 1 nach § 3 Abs. 2 AZHG einzureihen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40065399","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40080133","since":"2006-07-25","amended_by":"BGBl. I Nr. 116/2006"} -->
 
-Gemeinsame Bestimmungen über die Besoldung
+**Gemeinsame Bestimmungen über die Besoldung**
 § 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
+(1a) Gilt ein Soldat aus dem Ausbildungsdienst als nach § 3 Abs. 2 vorzeitig entlassen, so entfällt die Verpflichtung zur Leistung eines Erstattungsbetrages nach § 6 Abs. 4 HGG 2001.
 (2) Erstreckt sich ein Anspruch auf die Geldleistung nur auf einen Teil des Kalendermonates oder ändert sich im Laufe des Kalendermonates die Höhe dieser Geldleistung, so gebührt für jeden Kalendertag der verhältnismäßige Teil dieser Geldleistung.
 (3) Beträge nach diesem Bundesgesetz sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (4) Die Geldleistung ist monatlich im Nachhinein auf ein vom Anspruchsberechtigten angegebenes Konto im Inland zu überweisen. Der Anspruchsberechtigte hat die hiefür erforderlichen Angaben spätestens bei Antritt des Auslandseinsatzpräsenzdienstes seiner militärischen Dienststelle bekannt zu geben. Auf Verlangen ist ein Vorschuss auf die monatlich gebührende Auslandseinsatzzulage bis zu ihrer halben Höhe auszuzahlen. Der jeweilige Vorschuss ist bei der nächsten Auszahlung dieser Zulage entsprechend abzuziehen.
