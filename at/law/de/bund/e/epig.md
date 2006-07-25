@@ -13,15 +13,16 @@ language_status: "official"
 # Epidemiegesetz 1950
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12129984","since":"1961-08-01","amended_by":"BGBl. Nr. 185/1961"} -->
+<!-- {"label":"§ 1","id":"NOR40079906","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
 
 I. HAUPTSTÜCK.
 Ermittlung der Krankheit.
 **Anzeigepflichtige Krankheiten.**
-§ 1. (1) Anzeigepflichtige Krankheiten im Sinne dieses Gesetzes sind:
-- 1. Aussatz (Lepra), Cholera (asiatische), Fleckfieber (Flecktyphus), Gelbfieber, Wochenbettfieber, übertragbare Kinderlähmung, bakterielle Lebensmittelvergiftung, Milzbrand, Papageienkrankheit (Psittakose), Paratyphus, Pest, Pocken (Blattern), Rotz, übertragbare Ruhr, Wutkrankheit (Lyssa) sowie Bißverletzungen durch wutkranke oder wutverdächtige Tiere, Tularaemie, Typhus (Abdominaltyphus, Bauchtyphus), infektiöse Hepatitis (Hepatitis epidemica und Serumhepatitis).
-- 2. Bang'sche Krankheit, Diphtherie, übertragbare Gehirnentzündung, übertragbare Genickstarre, Keuchhusten, Körnerkrankheit, (Ägyptische Augenentzündung (Trachom)), Leptospiren-Erkrankungen, Malaria, Rückfallfieber, Scharlach, Trichinose.
-(2) Wenn eine im ersten Absatz nicht bezeichnete Krankheit unter Erscheinungen oder unter Verhältnissen, insbesondere in Kurorten, Anstalten und Internaten, auftritt, die ihre Verbreitung in gefahrdrohender Weise oder im weiteren Umfange besorgen lassen, kann diese Krankheit durch Verordnung allgemein, für eine bestimmte Zeitdauer oder für bestimmt zu bezeichnende Gebiete der Anzeigepflicht unterworfen werden.
+§ 1. (1) Der Anzeigepflicht unterliegen:
+- 1. Verdachts-, Erkrankungs- und Todesfälle an Cholera, Gelbfieber, virusbedingtem hämorrhagischem Fieber, infektiöser Hepatitis (Hepatitis A, B, C, D, E, G), Infektion mit dem Influenzavirus A/H5N1 oder einem anderen Vogelgrippevirus, Kinderlähmung, bakteriellen und viralen Lebensmittelvergiftungen, Lepra, Leptospiren-Erkrankungen, Masern, Milzbrand, Psittakose, Paratyphus, Pest, Pocken, Rickettsiose durch R. prowazekii, Rotz, übertragbare Ruhr (Amöbenruhr), SARS (Schweres Akutes respiratorisches Syndrom), Tularämie, Typhus (Abdominaltyphus), Puerpalfieber und Wutkrankheit (Lyssa) und Bissverletzungen durch wutkranke oder -verdächtige Tiere,
+- 2. Erkrankungs- und Todesfälle an Bang`scher Krankheit, Diphtherie, virusbedingten Meningoencephalitiden, invasiven bakteriellen Erkrankungen (Meningitiden und Sepsis), Keuchhusten, Legionärskrankheit, Malaria, Röteln, Scharlach, Rückfallfieber, Trachom, Trichinose und Tuberkulose, hervorgerufen durch Mycobakterium bovis,
+- 3. Todesfälle an subakuten spongiformen Encephalopathien.
+(2) Der Bundesminister für Gesundheit und Frauen kann, wenn dies aus epidemiologischen Gründen gerechtfertigt oder auf Grund internationaler Verpflichtungen erforderlich ist, durch Verordnung weitere übertragbare Krankheiten der Meldepflicht unterwerfen oder bestehende Meldepflichten erweitern.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12129986","since":"1947-08-22"} -->
@@ -33,11 +34,12 @@ Ermittlung der Krankheit.
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. b.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12129987","since":"1947-08-22"} -->
+<!-- {"label":"§ 3","id":"NOR40079907","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
 
 **Zur Anzeige verpflichtete Personen.**
 § 3. (1) Zur Erstattung der Anzeige sind verpflichtet:
 - 1. Der zugezogene Arzt, in Kranken-, Gebär- und sonstigen Humanitätsanstalten der Leiter der Anstalt oder der durch besondere Vorschriften hiezu verpflichtete Vorstand einer Abteilung;
+- 1a. jedes Labor, das den Erreger einer meldepflichtigen Krankheit diagnostiziert;
 - 2. die zugezogene Hebamme;
 - 3. die berufsmäßigen Pflegepersonen, die mit der Wartung des Kranken befaßt sind;
 - 4. der Haushaltungsvorstand (Leiter einer Anstalt) oder die an seiner Stelle mit der Führung des Haushaltes (der Leitung der Anstalt) betraute Person;
@@ -45,8 +47,7 @@ Ermittlung der Krankheit.
 - 6. der Wohnungsinhaber oder die an seiner Stelle mit der Obsorge für die Wohnung betraute Person;
 - 7. Inhaber von Gast- und Schankgewerben sowie deren behördlich genehmigte Stellvertreter bezüglich der von ihnen beherbergten oder bei ihnen bediensteten Personen;
 - 8. der Hausbesitzer oder die mit der Handhabung der Hausordnung betraute Person;
-- 9. bei Milzbrand, Papageienkrankheit, Rotz, Wutkrankheit sowie Bißverletzungen durch wutkranke oder wutverdächtige Tiere, Tularaemie, Bang`scher Krankheit, Trichinose und Leptospiren-Erkrankungen auch Tierärzte, wenn sie in Ausübung ihres Berufes von der erfolgten Infektion eines Menschen oder von dem Verdacht einer solchen Kenntnis erlangen;
-(BGBl. Nr. 151/1947, Artikel II Z 5 lit. c.)
+- 9. bei Milzbrand, Psittakose, Rotz, Puerpalfieber und Wutkrankheit (Lyssa) und Bissverletzungen durch wutkranke oder – verdächtige Tiere, Tularämie, Bang`scher Krankheit, Trichinose, Leptospiren-Erkrankungen, Tuberkulose, hervorgerufen durch Mycobakterium bovis, und Infektionen mit dem Influenzavirus A/H5N1 oder einem anderen Vogelgrippevirus auch Tierärzte, wenn sie in Ausübung ihres Berufes von der erfolgten Infektion eines Menschen oder dem Verdacht einer solchen Kenntnis erlangen;
 - 10. der Totenbeschauer.
 (2) Die Verpflichtung zur Anzeige obliegt den unter Z 2 bis 8 bezeichneten Personen nur dann, wenn ein in der obigen Aufzählung unter Z 1 bis 7 früher genannter Verpflichteter nicht vorhanden ist.
 
@@ -134,11 +135,10 @@ Ermittlung der Krankheit.
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. e.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12129999","since":"1947-08-22"} -->
+<!-- {"label":"§ 15","id":"NOR40079908","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
 
 **Maßnahmen gegen das Zusammenströmen größerer Menschenmengen.**
-§ 15. Die Abhaltung von Märkten, Festlichkeiten und anderen besonderen Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen, kann beim Auftreten von Flecktyphus, Blattern, Asiatischer Cholera, Pest oder bei gehäuftem Auftreten von Abdominaltyphus, Paratyphus, Ruhr oder Ägyptischer Augenentzündung allgemein oder mit der Beschränkung auf bestimmte Fälle, auf bestimmte Zeiträume und Gebiete verboten werden.
-(BGBl. Nr. 449/1925, Artikel III Abs. 2.)
+§ 15. Die Bezirksverwaltungsbehörde hat Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen, zu untersagen, sofern und solange dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12130000","since":"1947-08-22"} -->
@@ -147,12 +147,13 @@ Ermittlung der Krankheit.
 § 16. Für Orte und Gebiete, für welche die Gefahr des Entstehens oder der Einschleppung einer anzeigepflichtigen Krankheit aus anderen Gegenden besteht, können unbeschadet der geltenden Meldevorschriften besondere Anordnungen über die Meldung von Fremden und Einheimischen sowie über die Evidenthaltung der Meldungen erlassen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12130001","since":"1947-08-22"} -->
+<!-- {"label":"§ 17","id":"NOR40079909","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
 
 **Überwachung bestimmter Personen.**
-§ 17. (1) Personen, die als Träger von Krankheitskeimen einer anzeigepflichtigen Krankheit anzusehen sind, können einer besonderen sanitätspolizeilichen Beobachtung oder Überwachung unterworfen werden. Sie dürfen nach näherer Anordnung der Bezirksverwaltungsbehörde (Gesundheitsamt) nicht bei der Gewinnung oder Behandlung von Lebensmitteln in einer Weise tätig sein, welche die Gefahr mit sich bringt, daß Krankheitskeime auf andere Personen oder auf Lebensmittel übertragen werden. Für diese Personen kann eine besondere Meldepflicht, die periodische ärztliche Untersuchung sowie erforderlichenfalls die Desinfektion und Absonderung in ihrer Wohnung angeordnet werden; ist die Absonderung in der Wohnung in zweckmäßiger Weise nicht durchführbar, so kann die Absonderung und Verpflegung in eigenen Räumen verfügt werden. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. f.)
+§ 17. (1) Personen, die als Träger von Krankheitskeimen einer anzeigepflichtigen Krankheit anzusehen sind, können einer besonderen sanitätspolizeilichen Beobachtung oder Überwachung unterworfen werden. Sie dürfen nach näherer Anordnung der Bezirksverwaltungsbehörde (Gesundheitsamt) nicht bei der Gewinnung oder Behandlung von Lebensmitteln in einer Weise tätig sein, welche die Gefahr mit sich bringt, daß Krankheitskeime auf andere Personen oder auf Lebensmittel übertragen werden. Für diese Personen kann eine besondere Meldepflicht, die periodische ärztliche Untersuchung sowie erforderlichenfalls die Desinfektion und Absonderung in ihrer Wohnung angeordnet werden; ist die Absonderung in der Wohnung in zweckmäßiger Weise nicht durchführbar, so kann die Absonderung und Verpflegung in eigenen Räumen verfügt werden.
 (2) Bezieht sich der Ansteckungsverdacht auf die Übertragung des Flecktyphus, der Blattern, der Asiatischen Cholera oder der Pest, so ist die sanitätspolizeiliche Beobachtung und Überwachung der ansteckungsverdächtigen Person im Sinne des vorhergehenden Absatzes jedenfalls durchzuführen.
-(3) Für Personen, die sich berufsmäßig mit der Krankenbehandlung, der Krankenpflege oder Leichenbesorgung beschäftigen, und für Hebammen ist die Beobachtung besonderer Vorsichten anzuordnen. Für solche Personen können Verkehrs- und Berufsbeschränkungen sowie Schutzmaßnahmen, insbesondere Schutzimpfungen, angeordnet werden. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. g.)
+(3) Für Personen, die sich berufsmäßig mit der Krankenbehandlung, der Krankenpflege oder Leichenbesorgung beschäftigen, und für Hebammen ist die Beobachtung besonderer Vorsichten anzuordnen. Für solche Personen können Verkehrs- und Berufsbeschränkungen sowie Schutzmaßnahmen, insbesondere Schutzimpfungen, angeordnet werden.
+(4) Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, kann die Bezirksverwaltungsbehörde im Einzelfall für bestimmte gefährdete Personen die Durchführung von Schutzimpfungen oder die Gabe von Prophylaktika anordnen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12130002","since":"1947-08-22"} -->
@@ -184,10 +185,10 @@ Ermittlung der Krankheit.
 (2) Die Form der Bezeichnung wird durch Verordnung festgestellt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12130006","since":"1947-08-22"} -->
+<!-- {"label":"§ 22","id":"NOR40079910","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
 
 **Räumung von Wohnungen.**
-§ 22. (1) Die Räumung von Wohnungen und Gebäuden, in denen ein Fall von Flecktyphus, Blattern, Asiatischer Cholera oder Pest aufgetreten ist, kann angeordnet und zwangsweise durchgeführt werden, wenn diese Maßnahme sich zum Schutze der von der Krankheit nicht ergriffenen Bewohner und zur wirksamen Bekämpfung der Weiterverbreitung der Krankheit überhaupt als unabweislich darstellt.
+§ 22. (1) Die Bezirksverwaltungsbehörde hat die Räumung von Wohnungen und Gebäuden anzuordnen, wenn diese Maßnahme nach Art des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist.
 (2) Den betreffenden Bewohnern ist über ihr Begehren, und zwar im Falle ihrer Mittellosigkeit unentgeltlich, eine angemessene Unterkunft und Verpflegung beizustellen.
 
 ## § 23
@@ -198,11 +199,10 @@ Ermittlung der Krankheit.
 (BGBl. Nr. 449/1925, Artikel III Abs. 2.)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12130008","since":"1947-08-22"} -->
+<!-- {"label":"§ 24","id":"NOR40079912","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
 
 **Verkehrsbeschränkungen für die Bewohner bestimmter Ortschaften.**
-§ 24. (1) Beim Auftreten von Flecktyphus, Blattern, Asiatischer Cholera oder Pest können Vorschriften behufs Einschränkung des Verkehrs für die Bewohner verseuchter Ortschaften oder vorübergehender Niederlassungen erlassen werden.
-(2) Ebenso können Beschränkungen für den Verkehr mit den Bewohnern solcher Ortschaften und Niederlassungen von außen angeordnet werden.
+§ 24. Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, hat die Bezirksverwaltungsbehörde für die Bewohner von Epidemiegebieten Verkehrbeschränkungen zu verfügen. Ebenso können Beschränkungen für den Verkehr mit den Bewohnern solcher Gebiete von außen angeordnet werden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12130009","since":"1947-08-22"} -->
@@ -217,6 +217,15 @@ Ermittlung der Krankheit.
 § 26. (1) Für den Betrieb öffentlicher Verkehrsanstalten (Eisenbahnen, Binnenschiffahrtsunternehmungen, Flöße usw.) und für den Verkehr auf denselben wird durch Verordnung bestimmt, in welcher Weise und durch welche Organe die in diesem Gesetze bezeichneten Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten in Anwendung zu bringen sind.
 (2) In gleicher Weise werden die erforderlichen Anordnungen über die Anwendung der Bestimmungen dieses Gesetzes auf Schiffen und Hafenbauten und sonstigen im Bereiche der Seebehörden gelegenen Objekten durch Verordnung erlassen.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40079914","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
+
+**Besondere Vorschriften betreffend Zoonosen**
+§ 26a. (1) Labors, die Zoonoseerreger im Sinne des Anhang I des Zoonosengesetzes, BGBl. I Nr. 128/2005, diagnostizieren, haben soweit Erkrankungen an diesen Erregern der Meldepflicht nach diesem Bundesgesetz unterliegen die entsprechenden Isolate an das zuständige nationale Referenzlabor zur weiteren Untersuchung zu übermitteln.
+(2) Die nationalen Referenzlaboratorien sind verpflichtet, das örtlich und zeitlich gehäufte Auftreten von Zoonoseerregern im Sinne des Abs. 1 in einem Bundesland oder bundesländerübergreifend den betroffenen Leitern der Landeskommissionen für Zoonosenbekämpfung, den betroffenen Bezirksverwaltungsbehörden, der Geschäftsstelle der Bundeskommission zur Überwachung von Zoonosen und der Österreichischen Agentur für Gesundheit und Ernährungssicherheit unverzüglich zu melden.
+(3) Die nationalen Referenzlaboratorien sind verpflichtet, monatlich den Leitern der Landeskommissionen für Zoonosenbekämpfung eine Aufstellung sämtlicher Befunde von Erkrankungen an Zoonoseerregern im Sinne des Abs. 1 für das jeweilige Bundesland zu übermitteln.
+(4) Art. Inhalt und Umfang der Meldungen nach Abs. 2 und 3 hat der Bundesminister für Gesundheit und Frauen durch Verordnung festzulegen. Dabei kann eine Übermittlung personenbezogener Daten in jenem Umfang festgelegt werden, als dies zur Abklärung lebensmittelbedingter Krankheitsausbrüche durch Zoonoseerreger erforderlich ist.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12130011","since":"1947-08-22"} -->
 
@@ -229,6 +238,13 @@ Ermittlung der Krankheit.
 
 **Maßnahmen in Bezug auf Krankheitserreger.**
 § 28. Für die Ausführung von Untersuchungen und Arbeiten mit Krankheitserregern sowie für deren Aufbewahrung und den Verkehr mit denselben können besondere Anordnungen durch Verordnung erlassen werden.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40079915","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
+
+**Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
+§ 28a. (1) Die Organe des öffentlichen Sicherheitsdienstes haben die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß den §§ 6, 7, 15, 17, 22 und 24 beschriebenen Aufgaben bzw. zur Durchsetzung der vorgesehenen Maßnahmen erforderlichenfalls unter Anwendung von Zwangsmitteln zu unterstützen.
+(2) Sofern nach der fachlichen Beurteilung der nach diesem Bundesgesetz zuständigen Behörden im Rahmen der nach Abs. 1 vorgesehenen Unterstützung für die Organe des öffentlichen Sicherheitsdienstes nach der Art der übertragbaren Krankheit und deren Übertragungsmöglichkeiten eine Gefährdung verbunden ist, der nur durch besondere Schutzmaßnahmen begegnet werden kann, so sind die nach diesem Bundesgesetz zuständigen Behörden verpflichtet, adäquate Schutzmaßnahmen zu treffen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12130013","since":"1947-08-22"} -->
@@ -417,7 +433,7 @@ Allgemeine Bestimmungen.
 (3) Zum in Abs. 2 bestimmten In-Kraft-Tretens-Zeitpunkt anhängige Verfahren sind nach der vor diesem Zeitpunkt in Kraft gestandenen Rechtslage durchzuführen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12130036","since":"1947-08-22"} -->
+<!-- {"label":"§ 51","id":"NOR40079916","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
 
 **Vollziehung.**
-§ 51. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien betraut.
+§ 51. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Frauen, hinsichtlich § 28a im Einvernehmen mit dem Bundesminister für Inneres, betraut.
