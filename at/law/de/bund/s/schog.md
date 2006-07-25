@@ -69,7 +69,7 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 - 2. die berufsbildenden Pflichtschulen (Berufsschulen).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12118408","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
+<!-- {"label":"§ 4","id":"NOR40079518","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 4. Allgemeine Zugänglichkeit der Schulen
 (1) Die öffentlichen Schulen sind allgemein ohne Unterschied der Geburt, des Geschlechtes, der Rasse, des Standes, der Klasse, der Sprache und des Bekenntnisses zugänglich. Aus organisatorischen oder lehrplanmäßigen Gründen können jedoch Schulen und Klassen eingerichtet werden, die nur für Knaben oder nur für Mädchen bestimmt sind, sofern dadurch keine Minderung der Organisation eintritt.
@@ -78,7 +78,7 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 - b) wenn der Schüler dem für die Schule vorgesehenen Schulsprengel nicht angehört;
 - c) wenn für die Schule kein Schulsprengel vorgesehen ist, wegen Überfüllung der Schule.
 (3) Für Privatschulen gelten die Bestimmungen des Abs. 1 mit der Maßgabe, daß an Schulen, deren Schulerhalter eine gesetzlich anerkannte Kirche oder Religionsgesellschaft, eine nach deren Recht bestehende Einrichtung oder ein anderer Rechtsträger ist, sofern er nicht öffentlich-rechtlichen Charakter hat, die Auswahl der Schüler nach dem Bekenntnis und nach der Sprache sowie die Geschlechtertrennung zulässig sind.
-(4) (Grundsatzbestimmung) Die Bestimmungen des Abs. 1 und 2 gelten für öffentliche Pflichtschulen, die keine Übungsschulen sind, als Grundsatzbestimmungen. Die nach dem Ausführungsgesetz zuständige Behörde hat vor der Festlegung der Geschlechtertrennung den Schulerhalter und die Schulbehörde erster Instanz (Kollegium) zu hören.
+(4) (Grundsatzbestimmung) Die Bestimmungen des Abs. 1 und 2 gelten für öffentliche Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, als Grundsatzbestimmungen. Die nach dem Ausführungsgesetz zuständige Behörde hat vor der Festlegung der Geschlechtertrennung den Schulerhalter und die Schulbehörde erster Instanz (Kollegium) zu hören.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12118550","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
@@ -144,7 +144,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
   - cc) jedenfalls Freizeit (einschließlich Verpflegung).
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40019369","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 8a","id":"NOR40079527","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
 § 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
@@ -156,17 +156,17 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - f) bei welcher Mindestzahl von zum Betreuungsteil angemeldeten Schülern an ganztägigen Schulformen Gruppen zu bilden sind.
 Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
 (2) Wenn den Schulbehörden erster Instanz für die Schulen ihres Aufsichtsbereiches ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Erlassung von Verordnungen im Sinne des Abs. 1 der Schulbehörde erster Instanz, soweit keine verordnungsmäßige Regelung durch den zuständigen Bundesminister erfolgt ist (regionale Festlegung von Eröffnungs- und Teilungszahlen). Wenn ein Rahmen für die einsetzbaren Lehrerwochenstunden der einzelnen Schule zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch die Schulbehörde erster Instanz oder den zuständigen Bundesminister erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
-(3) (Grundsatzbestimmung) Anstelle der Abs. 1 und 2 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Übungsschulen sind, die dort genannten Bestimmungen zu erlassen. Hiebei hat sich die Ausführungsgesetzgebung an den für die Erstellung der Stellenpläne (Art. IV Abs. 2 des Bundesverfassungsgesetzes BGBl. Nr. 215/1962) vorgegebenen Grundsätzen zu orientieren. Die diesbezüglichen Regelungen können an durch die Ausführungsgesetzgebung zu bestimmenden Behörden oder an die Schulen übertragen werden. Sofern eine Übertragung an die Schulen erfolgt, ist die Zuständigkeit zur Regelung dem Schulforum oder dem Schulgemeinschaftsausschuß zu übertragen.
+(3) (Grundsatzbestimmung) Anstelle der Abs. 1 und 2 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, die dort genannten Bestimmungen zu erlassen. Hiebei hat sich die Ausführungsgesetzgebung an den für die Erstellung der Stellenpläne (Art. IV Abs. 2 des Bundesverfassungsgesetzes BGBl. Nr. 215/1962) vorgegebenen Grundsätzen zu orientieren. Die diesbezüglichen Regelungen können an durch die Ausführungsgesetzgebung zu bestimmenden Behörden oder an die Schulen übertragen werden. Sofern eine Übertragung an die Schulen erfolgt, ist die Zuständigkeit zur Regelung dem Schulforum oder dem Schulgemeinschaftsausschuß zu übertragen.
 (3a) Abweichend von Abs. 1 und 2 sind die dort genannten Bestimmungen hinsichtlich der öffentlichen Berufspädagogischen Akademien, Pädagogischen Akademien und Pädagogischen Institute nach Maßgabe der zur Verfügung stehenden sachlichen, planstellenmäßigen und finanziellen Ressourcen durch die Studienkommissionen zu erlassen.
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40067204","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 8b","id":"NOR40079533","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Führung der Unterrichtsgegenstände Leibesübungen und Leibeserziehung**
 § 8b. (1) Der Unterricht in Leibesübungen und Leibeserziehung ist ab der 5. Schulstufe getrennt nach Geschlechtern zu erteilen. Bei nach Geschlechtern getrennter Unterrichtserteilung können Schüler mehrerer Klassen zusammengefaßt werden, soweit hiedurch die festgelegte Klassenschülerhöchstzahl nicht überschritten wird.
 (2) Im Freigegenstand und in der unverbindlichen Übung Leibesübungen bzw. Leibeserziehung sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung der Schulbehörde erster Instanz der Unterricht in den Pflichtgegenständen Leibesübungen und Leibeserziehung ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht im Pflichtgegenstand Leibesübungen (Leibeserziehung) erteilt werden könnte. Ferner kann der Unterricht in Leibesübungen (Leibeserziehung) ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
-(3) (Grundsatzbestimmung) Anstelle des Abs. 1 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Übungsschulen sind, zu bestimmen,
+(3) (Grundsatzbestimmung) Anstelle des Abs. 1 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, zu bestimmen,
 - 1. ab welcher Schulstufe der öffentlichen Volksschulen und der öffentlichen Sonderschulen in Bewegung und Sport der Unterricht getrennt nach Geschlechtern zu erteilen ist, wobei im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport der Unterricht auch ohne Trennung nach Geschlechtern für zulässig erklärt werden kann, und
 - 2. dass an den übrigen öffentlichen Pflichtschulen der Unterricht in Bewegung und Sport getrennt nach Geschlechtern zu erteilen ist, wobei dem Abs. 2 entsprechende Regelungen getroffen werden können.
 
@@ -193,12 +193,12 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (8) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985 in der jeweils geltenden Fassung, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"NOR40067206","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 8d","id":"NOR40079535","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 Führung ganztägiger Schulformen
 § 8d. (1) Ganztägige Schulformen sind in einen Unterrichtsteil und einen Betreuungsteil gegliedert. Diese können in getrennter oder verschränkter Abfolge geführt werden. Für die Führung einer Klasse mit verschränkter Abfolge des Unterrichts- und des Betreuungsteiles ist erforderlich, daß alle Schüler einer Klasse am Betreuungsteil während der ganzen Woche angemeldet sind sowie daß die Erziehungsberechtigten von mindestens zwei Dritteln der betroffenen Schüler und mindestens zwei Drittel der betroffenen Lehrer zustimmen; in allen übrigen Fällen sind der Unterrichts- und Betreuungsteil getrennt zu führen. Bei getrennter Abfolge dürfen die Schüler für den Betreuungsteil in klassenübergreifenden Gruppen zusammengefaßt werden; der Betreuungsteil darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden.
 (2) Die Festlegung der Standorte öffentlicher ganztägiger Schulformen erfolgt unter Bedachtnahme auf den Bedarf durch die Schulbehörde erster Instanz (durch das Kollegium des Landesschulrates, bei Zentrallehranstalten und Übungsschulen an Pädagogischen Akademien durch den zuständigen Bundesminister), wenn die personellen und räumlichen Voraussetzungen gegeben sind. Vor dieser Festlegung ist das Schulforum bzw. der Schulgemeinschaftsausschuß der betreffenden Schule, an Pädagogischen Akademien das Kuratorium zu hören.
-(3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Übungsschulen sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen- oder schulübergreifende Tagesbetreuung jedenfalls ab 15 angemeldeten Schülern zu führen ist.
+(3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen- oder schulübergreifende Tagesbetreuung jedenfalls ab 15 angemeldeten Schülern zu führen ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12127394","since":"1999-09-01","amended_by":"BGBl. I Nr. 132/1998"} -->
@@ -1351,12 +1351,12 @@ Die Einrichtung einzelner Abteilungen kann entfallen, wenn im betreffenden Bunde
 § 128. Die vom Bund erhaltenen Pädagogischen Institute haben die Bezeichnung „Pädagogische Institute des Bundes“ unter Anführung des Bundeslandes, in dem sie errichtet sind, zu führen.
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR12127781","since":"1998-01-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 128a","id":"NOR40079540","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-IIa. HAUPTSTÜCK
-Zweckgebundene Gebarung, Teilrechtsfähigkeit
-Schulraumüberlassung
-§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
+**IIa. HAUPTSTÜCK**
+**Zweckgebundene Gebarung, Teilrechtsfähigkeit**
+**Schulraumüberlassung**
+§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2005, BGBl. I Nr. 143, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
 (3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben.
 (4) Abweichend von Abs. 2 und 3 kann bei Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule oder des Schülerheimes gelegen sind, ein Beitrag eingehoben werden, der den Betriebsaufwand nicht übersteigen darf.
@@ -1396,22 +1396,22 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden und der Kontrolle durch den Rechnungshof.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12127408","since":"1998-09-01","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 129","id":"NOR40082178","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **III. HAUPTSTÜCK.**
 **Übergangs- und Schlußbestimmungen.**
-§ 129. Sofern organisatorische Schwierigkeiten einer Unterrichtserteilung in der verbindlichen Übung Lebende Fremdsprache in der 1. und 2. Schulstufe an einzelnen Volksschulen entgegenstehen, hat der Landesschulrat durch Verordnung festzulegen, daß § 10 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1998 abweichend von § 131 Abs. 14 Z 1 statt mit 1. September 1998 zu einem späteren Zeitpunkt, spätestens jedoch mit 1. September 2003 in Kraft tritt.
+(Anm.: § 129 aufgehoben durch BGBl. I Nr. 113/2006)
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40067218","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 130","id":"NOR40079542","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 130.
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
 (2) (Anm.: Tritt mit 1.9.2006 in Kraft.)
-(3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Übungsschulen, als Grundsatzbestimmung.
+(3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40074659","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 131","id":"NOR40079544","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1496,6 +1496,13 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 2. § 6 Abs. 1, § 8a Abs. 1 lit. e, f und g, § 9 Abs. 4, § 10 Abs. 5, § 36 samt Überschrift, § 39 Abs. 1 und 4 sowie § 119 Abs. 8b treten mit 1. September 2006 in Kraft,
 - 3. § 38 samt Überschrift, § 45 Abs. 3, § 131a samt Überschrift, § 131b samt Überschrift, § 131c samt Überschrift sowie § 131d treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft,
 - 4. (Grundsatzbestimmung) § 14a samt Überschrift tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
+(19) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten wie folgt in bzw. außer Kraft:
+- 1. § 128a Abs. 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 39 Abs. 1 tritt mit 1. September 2006 in Kraft,
+- 3. § 1, § 3 Abs. 2 Z 2, § 6 Abs. 1 und 3, § 7 Abs. 5a und 6, § 8 lit. c, Unterabschnitt 5 samt Überschrift, § 33a samt Überschrift sowie die Überschrift des Teil C des II. Hauptstückes treten mit 1. Oktober 2007 in Kraft,
+- 4. § 129 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft,
+- 5. § 3 Abs. 2 Z 3 und Abs. 5, § 8a Abs. 3a, die Überschrift des Teil C Abschnitt I des II. Hauptstückes, Teil C Abschnitt II des II. Hauptstückes (§§ 110 bis 128) sowie § 131e treten mit Ablauf des 30. September 2007 außer Kraft,
+- 6. (Grundsatzbestimmung) § 4 Abs. 4, § 8a Abs. 3, § 8b Abs. 3, § 8d Abs. 3 sowie § 130 Abs. 3 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Oktober 2007 in Kraft bzw. mit Ablauf des 30. September 2007 außer Kraft zu setzen.
 
 ## § 131e
 <!-- {"label":"§ 131e","id":"NOR40019392","since":"2001-07-13"} -->
