@@ -354,12 +354,12 @@ Errichtung
 § 31. § 20 findet sinngemäß auf die Land- und forstwirtschaftlichen berufspädagogischen Institute Anwendung.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12127818","since":"1998-01-01","amended_by":"BGBl. I Nr. 23/1998"} -->
+<!-- {"label":"§ 31a","id":"NOR40079550","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-IIa. HAUPTSTÜCK
-Zweckgebundene Gebarung, Teilrechtsfähigkeit
-Schulraumüberlassung
-§ 31a. (1) Die Leiter von Schulen oder Schülerheimen sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der land- und forstwirtschaftlichen Lehranstalten des Bundes (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 31c vorrangig zu behandeln.
+**IIa. HAUPTSTÜCK**
+**Zweckgebundene Gebarung, Teilrechtsfähigkeit**
+**Schulraumüberlassung**
+§ 31a. (1) Die Leiter von Schulen oder Schülerheimen sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der land- und forstwirtschaftlichen Lehranstalten des Bundes (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2005, BGBl. I Nr. 143, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 31c vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
 (3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben.
 (4) Abweichend von Abs. 2 und 3 kann bei Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule gelegen sind, ein Beitrag eingehoben werden, der den Betriebsaufwand nicht übersteigen darf.
@@ -419,9 +419,9 @@ Bundeslehranstalten
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40074715","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 35","id":"NOR40079551","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
 - 1. § 2 Abs. 3, § 2a, § 6 Abs. 1, 4a und 5, § 8b, § 8c, § 13, § 15, § 22 Abs. 4, § 25, § 32 Abs. 1, § 34 und § 36 mit 1. September 1994,
 - 2. § 5, § 8a, § 11 Abs. 1, § 17 Abs. 1 lit. a, § 18 Abs. 1 und § 23 Abs. 1 Z 2 mit 1. September 1995.
@@ -447,6 +447,10 @@ Inkrafttreten
 - 1. § 31c Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 8b samt Überschrift und § 17 Abs. 1 lit. a treten mit 1. September 2006 in Kraft.
 (3f) § 5 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 tritt mit 1. September 2006 in Kraft.
+(3g) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten wie folgt in bzw. außer Kraft:
+- 1. § 31a Abs. 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 1 samt Überschrift, § 6 Abs. 4a und 5 sowie § 36 Z 1 und 4 treten mit 1. Oktober 2007 in Kraft,
+- 3. § 6 Abs. 7 und 8, § 7 Abs. 2a, § 8a Abs. 4, § 8c samt Überschrift, die Gliederungseinheit „Teil A“ und Teil B des II. Hauptstückes (§§ 21 bis 31) sowie § 33 samt Überschrift treten mit Ablauf des 30. September 2007 außer Kraft.
 (4) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 36
