@@ -33,12 +33,13 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 (2) In diesem Bundesgesetz haben andere Ausdrücke die Bedeutung, die ihnen nach der Verordnung und der Durchführungsverordnung zukommt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12108116","since":"1994-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40080232","since":"2006-07-25","amended_by":"BGBl. I Nr. 119/2006"} -->
 
-**Berücksichtigung einer ausländischen selbständigen Erwerbstätigkeit**
-§ 2. Führt die Anwendung des Titels II der Verordnung dazu, daß eine Person, die im Gebiet eines anderen Staates, für den die Verordnung gilt, eine selbständige Tätigkeit ausübt, den österreichischen Rechtsvorschriften unterliegt, so ist für die Ermittlung der Beitragsgrundlage die jeweilige steuerbehördliche Entscheidung über die Einkünfte aus dieser im Ausland ausgeübten selbständigen Tätigkeit maßgebend. Der in dieser Entscheidung ausgewiesene Betrag gilt
-- a) für die Anwendung des GSVG oder BSVG als für die Bemessung der Einkommensteuer nach den österreichischen Vorschriften heranzuziehende Einkünfte;
-- b) für die Anwendung des NVG 1972 als nach den Vorschriften über die Einkommensteuer versteuerbare Einkünfte.
+**Berücksichtigung einer im Ausland ausgeübten selbständigen Erwerbstätigkeit**
+§ 2. Führt die Anwendung des Titels II der Verordnung dazu, dass eine Person den österreichischen Rechtsvorschriften unterliegt, die im Gebiet eines anderen Staates, für den die Verordnung gilt, eine selbständige Erwerbstätigkeit ausübt oder deren in Österreich ausgeübte selbständige Erwerbstätigkeit sich auf das Gebiet eines solchen anderen Staates erstreckt, so ist für die Ermittlung der Beitragsgrundlage für diese im Ausland ausgeübte selbständige Erwerbstätigkeit, sofern im Folgenden nichts Anderes bestimmt wird, die jeweilige steuerbehördliche Entscheidung über die Einkünfte aus dieser im Ausland ausgeübten selbständigen Tätigkeit maßgebend. Der in dieser Entscheidung ausgewiesene Betrag gilt
+- a) für die Anwendung des GSVG oder BSVG als für die Bemessung der Einkommensteuer nach den österreichischen Vorschriften über die Einkommensteuer steuerbare Einkünfte;
+- b) für die Anwendung des NVG 1972 als nach den Vorschriften über die Einkommensteuer steuerbare Einkünfte.
+In Fällen von landwirtschaftlichen Teilflächen eines österreichischen Betriebes, die keine organisatorische Einheit bilden, ist der Bildung des Versicherungswertes nach § 23 Abs. 3 BSVG durch den zuständigen österreichischen Träger der unter Heranziehung der Daten gleichgelagerter Betriebe in Österreich (§§ 29 bis 50 des Bewertungsgesetzes 1955) ermittelte Ertragswert zu Grunde zu legen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12108117","since":"1994-01-01"} -->
@@ -134,6 +135,14 @@ sind den Trägern der Sozialversicherung von der Bundesgesundheitsagentur gemä�
 <!-- {"label":"§ 9g","id":"NOR40061450","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 9g. Die Überschrift zu § 7a sowie § 7a Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
+
+## § 9h
+<!-- {"label":"§ 9h","id":"NOR40080233","since":"2006-07-25","amended_by":"BGBl. I Nr. 119/2006"} -->
+
+§ 9h. (1) § 5 tritt rückwirkend mit Ablauf des 31. Dezember 2004 außer Kraft.
+(2) Die §§ 4 und 6a treten rückwirkend mit Ablauf des 31. Dezember 2003 außer Kraft.
+(3) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2000 ist weiterhin auf jene Fälle anzuwenden, in denen Kindererziehungszeiten nach den österreichischen Rechtsvorschriften als Ersatzzeiten gelten und nach Art. 15 Abs. 1 lit. c der Durchführungsverordnung bei Zusammentreffen mit Zeiten einer Pflichtversicherung aus einem anderen Mitgliedstaat verdrängt werden.
+(4) §§ 4 und 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2000 sind weiterhin auf Versicherungsfälle mit einem Stichtag vor dem 1. Jänner 2004 anzuwenden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12108124","since":"1994-01-01"} -->
