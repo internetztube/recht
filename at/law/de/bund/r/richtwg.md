@@ -40,60 +40,25 @@ language_status: "official"
 (6) Die betragsmäßige Ermittlung des Richtwerts erfolgt, indem zunächst 4 vH des Grundkostenanteils (Abs. 2 und 5) und 5,5 vH der Baukosten (Abs. 3 bis 5) zusammengezählt und sodann von der errechneten Summe 5 vH der Kosten für die Errichtung von Aufzugsanlagen und gemeinsamen Wärmeversorgungsanlagen (fiktiver Erhaltungsaufwand) abgezogen werden; der Richtwert beträgt ein Zwölftel der sich daraus ergebenden Differenz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12037196","since":"1993-12-01"} -->
+<!-- {"label":"§ 4","id":"NOR40079576","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Kundmachung der Richtwerte**
 § 4. (1) Der Bundesminister für Justiz hat die Richtwerte und die ihrer Ermittlung zugrundegelegten Kostenanteile (§ 3 Abs. 2 bis 5), ausgedrückt in Prozentsätzen vom jeweiligen Richtwert, unter Bedachtnahme auf das Gutachten des Beirats durch Verordnung festzusetzen. Kommt ein Gutachten des Beirats über die Ermittlung der Richtwerte nicht zustande, so ist der Richtwert vom Bundesminister für Justiz unter Bedachtnahme auf die Grundsätze des § 3 festzusetzen.
-(2) Der Richtwert ist erstmals bis spätestens 28. Februar 1994 für jedes Bundesland festzusetzen und wird mit 1. März 1994 wirksam.
+(2) Der Richtwert ist bis spätestens 28. Februar 1994 für jedes Bundesland festzusetzen und wird mit 1. März 1994 wirksam.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40022133","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40079577","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Wertsicherung der Richtwerte**
-§ 5. Die Richtwerte vermindern oder erhöhen sich jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index im Jahresabstand gegenüber dem Zeitpunkt des In-Kraft-Tretens dieser Bestimmung oder gegenüber dem Zeitpunkt der neuerlichen Festsetzung der Richtwerte ergibt. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Der Bundesminister für Justiz hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertveränderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40008302","since":"2000-07-01"} -->
-
-**Neufestsetzung des Richtwertes**
-§ 6. Wenn die Veränderung des Baupreisindex für den Wohnhaus- und Siedlungsbau von der Veränderung des Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index seit der letztmaligen Festsetzung des Richtwertes insgesamt um mehr als 25 vH abweicht, hat der Bundesminister für Justiz nach Einholung eines Gutachtens des Beirates (§ 7) die Richtwerte neu festzusetzen. Dabei sind die §§ 3, 4, 7 und 9 mit der Maßgabe anzuwenden, daß bei der Ermittlung des Grundkostenanteils und der Baukosten von den Förderungszusicherungen des Kalenderjahres auszugehen ist, das dem Zeitpunkt der Abweichung vorangegangen ist.
-Die Richtwerte werden mit dem der Kundmachung folgenden übernächsten Monatsersten wirksam. § 5 letzter Satz ist anzuwenden.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40047089","since":"2005-01-01"} -->
-
-**Beirat zur Ermittlung der Richtwerte**
-§ 7. (1) Zur Erstattung von Gutachten zur Ermittlung der Richtwerte und den Empfehlungen betreffend Zuschläge und Abstriche im Sinne des § 16 Abs. 2 MRG ist beim Bundesministerium für Justiz ein Beirat einzurichten.
-(2) Der Beirat besteht aus zwei sachkundigen Vertretern der Bundeskammer der gewerblichen Wirtschaft, zwei sachkundigen Vertretern der Bundesarbeitskammer, drei sachkundigen Nachfragervertretern und drei sachkundigen Anbietervertretern jeweils aus dem Kreis der Funktionäre und Angestellten von Vereinen im Sinn des § 37 Abs. 3 Z 9 dritter Satz MRG für jedes Bundesland und aus dem Bundesminister für Justiz oder seinem Vertreter.
-(3) Der jeweilige Landeshauptmann hat die Nachfrager- und Anbietervertreter für das Bundesland für eine Funktionsdauer von fünf Jahren namhaft zu machen. Ebenso haben die Bundeskammer der gewerblichen Wirtschaft und die Bundesarbeitskammer ihre Vertreter für eine Funktionsdauer von fünf Jahren namhaft zu machen; diese Beiratsmitglieder können sich durch sachkundige Personen aus dem Bundesland, für dessen Bereich ein Gutachten zu erstatten ist auf Grund einer schriftlichen Vollmacht vertreten lassen. Wenn nicht innerhalb einer Frist von einem Monat ab Aufforderung durch den Bundesminister für Justiz die vorgesehene Anzahl von Vertretern schriftlich namhaft gemacht wird, hat der Bundesminister für Justiz sachkundige unabhängige Personen als stimmberechtigte Mitglieder des Beirats für eine Funktionsdauer von fünf Jahren zu bestellen.
-(4) Der Beirat wird vom Bundesminister für Justiz einberufen. Einzuberufen und stimmberechtigt sind die Vertreter der Bundeskammer der gewerblichen Wirtschaft, die Vertreter der Bundesarbeitskammer und die Vertreter des jeweiligen Bundeslands, für dessen Bereich ein Gutachten zu erstatten ist.
-(5) Der Vorsitz im Beirat wird vom Bundesminister für Justiz oder von dessen Vertreter geführt.
-(6) Der Beirat hat zu seinen Sitzungen einen sachkundigen Vertreter des Landeshauptmanns des Bundeslands, für dessen Bereich ein Gutachten zu erstatten ist, einzuladen. Dieser Vertreter ist anzuhören; er ist – abgesehen vom Fall des Abs. 7 – nicht stimmberechtigt.
-(7) Der Beirat ist bei Anwesenheit von mindestens sieben stimmberechtigten Mitgliedern beschlußfähig. Für die Beschlußfassung über ein Gutachten zur Ermittlung der Richtwerte ist die einfache Mehrheit der anwesenden stimmberechtigten Mitglieder erforderlich. Kommt bei Stimmengleichheit ein gültiger Beschluß über die Ermittlung der Richtwerte nicht zustande, entscheidet der für diesen Fall stimmberechtigte Vertreter des Landeshauptmanns. Vertreten mindestens zwei Mitglieder übereinstimmend eine von der Mehrheit abweichende Meinung, so ist diese im Gutachten zum Ausdruck zu bringen.
-(8) Die Mitglieder des Beirats sind zur gewissenhaften und unparteiischen Ausübung ihres Amtes und zur Verschwiegenheit verpflichtet. Jene Mitglieder des Beirats, die der Bundesminister für Justiz mangels Namhaftmachung bestellt hat (Abs. 3 dritter Satz), haben Anspruch auf Ersatz der Reisekosten nach der Reisegebührenvorschrift 1955. Die Kosten des Beirats trägt der Bund.
-(9) Die Geschäftsführung des Beirates obliegt dem Bundesminister für Justiz.
-(10) Der Bundesminister für Justiz kann die näheren Bestimmungen über die Geschäftsordnung des Beirates mit Verordnung erlassen.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR12037199","since":"1993-12-01"} -->
-
-**Allgemeine Beiratsempfehlungen**
-§ 8. Der Beirat kann für Zuschläge und Abstriche im Sinn des § 16 Abs. 2 MRG, die für häufig wiederkehrende Sachverhalte vorzunehmen sind und gleichartig berechenbar sein müssen, insbesondere für die bei Wohnungen der Ausstattungskategorien B und C vorzunehmenden Abstriche für die gegenüber der mietrechtlichen Normwohnung fehlenden Ausstattungsmerkmale allgemeine Empfehlungen unter Berücksichtigung der im jeweiligen Bundesland herrschenden Verkehrsauffassung erstatten. Für die Beschlußfassung gelten die Bestimmungen des § 7 sinngemäß. Der Bundesminister für Justiz hat diese allgemeinen Empfehlungen im Amtsblatt zur Wiener Zeitung kundzumachen.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40047090","since":"2005-01-01"} -->
-
-**Mitwirkungspflichten und Amtshilfe**
-§ 9. (1) Der jeweilige Landeshauptmann hat dem Bundesminister für Justiz auf dessen Verlangen die zur Ermittlung des Richtwerts erforderlichen Angaben über den gewichteten Durchschnitt des Grundkostenanteils gemäß § 3 Abs. 2 und 5, über die gewichteten durchschnittlichen Baukosten gemäß § 3 Abs. 3 und 5 und über die abzuziehenden Baukostenanteile gemäß § 3 Abs. 4 in seinem Bundesland innerhalb von zwei Monaten – jedenfalls auch in zahlenmäßig zusammengefaßter Form – vorzulegen.
-(2) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Arbeitgeber und der Arbeitnehmer sowie die Vereine im Sinn des § 37 Abs. 3 Z 9 dritter Satz MRG sind verpflichtet, dem Bundesminister für Justiz (dem Beirat) auf dessen Verlangen alle ihnen zur Verfügung stehenden Unterlagen, die zur Erfüllung der Aufgaben nach diesem Bundesgesetz erforderlich sind, vorzulegen.
+§ 5. Die Richtwerte vermindern oder erhöhen sich jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index im Jahresabstand gegenüber dem Zeitpunkt des In-Kraft-Tretens dieser Bestimmung ergibt. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Der Bundesminister für Justiz hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertveränderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12037201","since":"1993-11-27"} -->
+<!-- {"label":"§ 10","id":"NOR40079578","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **II. Abschnitt**
 Inkrafttreten, Vollzugsklausel
 (1) Der I. Abschnitt tritt mit 1. Dezember 1993 in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 7 Abs. 8 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich aller übrigen Bestimmungen der Bundesminister für Justiz betraut.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40048045","since":"2005-01-01"} -->
