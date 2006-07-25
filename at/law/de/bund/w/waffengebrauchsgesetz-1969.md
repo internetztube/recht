@@ -30,13 +30,13 @@ language_status: "official"
 - 5. zur Abwehr einer von einer Sache drohenden Gefahr.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12067227","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40079558","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 3. Dienstwaffen im Sinne dieses Bundesgesetzes sind
 - 1. Gummiknüppel und andere Einsatzstöcke,
 - 2. Tränengas und andere reizauslösende Mittel, die lediglich eine kurzfristige Beeinträchtigung des Gesundheitszustandes herbeiführen,
 - 3. Wasserwerfer,
-- 4. Schußwaffen der in Kategorie I., Z 1 und 2 des Annexes I zum Staatsvertrag betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, angeführten Art,
+- 4. Schusswaffen, mit Ausnahme der in Kategorie I, Z 3 des Annexes I zum Staatsvertrag betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, angeführten Art,
 die den im § 2 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer vorgesetzten Behörde oder Dienststelle zugeteilt sind.
 
 ## § 4
@@ -111,13 +111,14 @@ die den im § 2 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer vor
 § 14. Der Waffengebrauch einer geschlossenen Einheit darf, außer bei Gefahr im Verzuge, erst angeordnet werden, wenn alle erfolgversprechenden Möglichkeiten zur Vermeidung des Waffengebrauches (§ 4), insbesondere die wiederholte Aufforderung zur Herstellung des gesetzlichen Zustandes und die wiederholte Androhung des Waffengebrauches, erfolglos geblieben sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12067228","since":"1999-08-14","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40079559","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **ABSCHNITT III**
 **Schlußbestimmungen**
 § 15. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Gleichzeitig tritt § 12 des Gesetzes vom 25. Dezember 1894, RGBl. Nr. 1/1895, betreffend die Gendarmerie der im Reichsrate vertretenen Königreiche und Länder, außer Kraft.
 (3) § 3 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. September 1999 in Kraft.
+(4) § 3 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12059404","since":"1969-09-01"} -->
