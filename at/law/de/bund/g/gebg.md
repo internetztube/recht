@@ -522,9 +522,9 @@ Tarifpost
 § 21. Werden durch einen Zusatz oder Nachtrag zu einer bereits ausgefertigten Urkunde die darin beurkundeten Rechte oder Verbindlichkeiten ihrer Art oder ihrem Umfang nach geändert oder wird die vereinbarte Geltungsdauer des Rechtsgeschäftes verlängert, so ist dieser Zusatz oder Nachtrag im Umfang der vereinbarten Änderung oder Verlängerung als selbständiges Rechtsgeschäft gebührenpflichtig.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12042967","since":"1957-12-20"} -->
+<!-- {"label":"§ 22","id":"NOR40080188","since":"2006-07-26","amended_by":"BGBl. I Nr. 121/2006"} -->
 
-§ 22. Ist eine Leistung nicht mit einem bestimmten Betrage, wohl aber deren höchstes Ausmaß ausgedrückt oder ist zwischen zwei oder mehreren Rechten oder Verbindlichkeiten eine Wahl bedungen, so ist die Gebühr im ersteren Falle nach dem Höchstbetrag, im letzteren Falle nach dem größeren Geldwerte der zur Wahl gestellten Leistungen zu entrichten.
+§ 22. Ist zwischen zwei oder mehreren Rechten oder Verbindlichkeiten eine Wahl bedungen, so ist die Gebühr nach dem größeren Geldwerte der zur Wahl gestellten Leistungen zu entrichten.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40025101","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
