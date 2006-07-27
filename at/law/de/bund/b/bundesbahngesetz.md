@@ -38,12 +38,12 @@ language_status: "official"
 § 3. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für Verkehr, Innovation und Technologie.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40047970","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40079070","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
 
-Unternehmensgegenstand
+**Unternehmensgegenstand**
 § 4. (1) Unternehmensgegenstand der ÖBB-Holding AG ist:
 - 1. die Ausübung der Anteilsrechte an den Österreichischen Bundesbahnen;
-- 2. die Umstrukturierung der Österreichischen Bundesbahnen;
+- 2. die Umstrukturierung der Österreichischen Bundesbahnen auf Grundlage dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003;
 - 3. die Wahrnehmung ihrer Anteilsrechte an den umstrukturierten Gesellschaften und sonstigen Gesellschaften mit der Zielsetzung einer einheitlichen strategischen Ausrichtung.
 (2) Die ÖBB-Holding AG kann überdies alle Maßnahmen setzen, die im Hinblick auf den ihr übertragenen Unternehmensgegenstand notwendig oder zweckmäßig sind.
 
@@ -243,10 +243,10 @@ zu unterstützen,
 § 30. Die Aktien der ÖBB-Infrastruktur Bau AG sind der ÖBB-Holding AG zu 100 vH vorbehalten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40047997","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 31","id":"NOR40079071","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
 
-Aufgabe
-§ 31. Aufgabe der ÖBB-Infrastruktur Bau AG ist insbesondere die Planung und der Bau (einschließlich Ersatzinvestitionen, soweit sie über Wartung oder Instandsetzung hinausgehen) von Schieneninfrastruktur einschließlich von Hochleistungsstrecken, die Planung und der Bau von damit im Zusammenhang stehenden Projekten und Projektsteilen, sofern für letztere die Kostentragung durch Dritte sichergestellt ist, und die Zurverfügungstellung von Schieneninfrastruktur.
+**Aufgabe**
+§ 31. Aufgabe der ÖBB-Infrastruktur Bau AG ist insbesondere die Planung und der Bau (einschließlich Ersatzinvestitionen, soweit sie über Wartung oder Instandsetzung hinausgehen) von Schieneninfrastruktur einschließlich von Hochleistungsstrecken, die Planung und der Bau von damit im Zusammenhang stehenden Projekten und Projektsteilen, sofern für letztere die Kostentragung durch Dritte sichergestellt ist, sowie die Zurverfügungstellung von Schieneninfrastruktur samt Anlagen und Einrichtungen gemäß § 35 und Betrieb der Schieneninfrastruktur samt Anlagen und Einrichtungen, die nicht gemäß § 35 zur Verfügung gestellt werden müssen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40047998","since":"2003-12-31"} -->
@@ -267,11 +267,10 @@ Aufgabe
 § 34. Die Anteilsrechte des Bundes an der Brenner Eisenbahn GmbH werden vom Bund mit Ablauf des 31. Dezember 2004 im Wege der Gesamtrechtsnachfolge in die ÖBB-Infrastruktur Bau Aktiengesellschaft eingebracht. Eine Gegenleistung (Gewährung von Aktien der ÖBB-Infrastruktur Bau Aktiengesellschaft) entfällt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40048001","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 35","id":"NOR40079072","since":"2006-07-27"} -->
 
-Rechtsbeziehungen zwischen der ÖBB-Infrastruktur Betrieb AG und der
-ÖBB-Infrastruktur Bau AG
-§ 35. (1) Die ÖBB-Infrastruktur Bau AG hat ihre Schieneninfrastruktur (§ 10a Eisenbahngesetz 1957) samt den Anlagen und Einrichtungen für das Bereitstellen sonstiger Leistungen als Eisenbahninfrastrukturunternehmen (§ 58 Eisenbahngesetz 1957) vertraglich (Nutzungsvertrag) der ÖBB-Infrastruktur Betrieb AG zu deren Nutzung zur Verfügung zu stellen, soweit die ÖBB-Infrastruktur Betrieb AG diese für die Erfüllung ihrer Aufgabe als Eisenbahninfrastrukturunternehmen benötigt.
+Rechtsbeziehungen zwischen der ÖBB-Infrastruktur Betrieb AG und der ÖBB-Infrastruktur Bau AG
+§ 35. (1) Die ÖBB-Infrastruktur Bau AG hat ihre Schieneninfrastruktur (§ 10a Eisenbahngesetz 1957) samt den Anlagen und Einrichtungen für das Bereitstellen sonstiger Leistungen als Eisenbahninfrastrukturunternehmen (§ 58 Eisenbahngesetz 1957) vertraglich (Nutzungsvertrag) der ÖBB-Infrastruktur Betrieb AG zu deren Nutzung zur Verfügung zu stellen, soweit die ÖBB-Infrastruktur Betrieb AG diese für die Erfüllung ihrer Aufgabe als Eisenbahninfrastrukturunternehmen benötigt; dabei obliegt der ÖBB-Infrastruktur Betrieb AG die Priorisierung der Investitionen zur Aufrechterhaltung der Sicherheit und Ordnung des Betriebes der Schieneninfrastruktur samt Anlagen und Einrichtungen.
 (2) Ebenso vertraglich zu regeln sind jene Leistungen, welche die ÖBB-Infrastruktur Bau AG zur Erfüllung ihrer Aufgabe bei Planungs- und Baumaßnahmen von der ÖBB-Infrastruktur Betrieb AG benötigt sowie jene Leistungen, welche die ÖBB-Infrastruktur Betrieb AG zur Erfüllung ihrer Aufgabe für eine bedarfgerechte und sichere Bereitstellung von Schieneninfrastruktur von der ÖBB-Infrastruktur Bau AG benötigt.
 (3) Für die vertraglich eingeräumte Nutzung und zu erbringenden Leistungen sind jeweils angemessene Entgelte zu vereinbaren.
 
@@ -397,11 +396,11 @@ Die hiezu erforderlichen Voraussetzungen, insbesondere die Vorlage von laufenden
 § 50a. Die ÖBB-Holding AG sowie Gesellschaften, die mittelbar oder unmittelbar im Mehrheitseigentum der ÖBB-Holding AG stehen, können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, in der jeweils geltenden Fassung gegen Entgelt rechtlich vertreten und beraten lassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40048018","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 51","id":"NOR40079073","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
 
-Konzessionsfreiheit
+**Konzessionsfreiheit**
 § 51. (1) Zum Bau und zum Betrieb von Haupt- und Nebenbahnen bedarf die ÖBB-Infrastruktur Betrieb AG keiner Konzession nach dem Eisenbahngesetz 1957.
-(2) Die ÖBB-Infrastruktur Bau AG bedarf keiner Konzession nach dem Eisenbahngesetz 1957, soweit sie in Erfüllung ihrer Aufgaben (§ 31) tätig ist. Für die Planung und den Bau neuer Schieneninfrastrukturvorhaben kommen ihr die Rechte und Pflichten eines Eisenbahnunternehmens zu.
+(2) Die ÖBB-Infrastruktur Bau AG bedarf keiner Konzession nach dem Eisenbahngesetz 1957, soweit sie in Erfüllung ihrer Aufgaben (§ 31) tätig ist. Für die Planung und den Bau neuer Schieneninfrastrukturvorhaben kommen ihr die Rechte und Pflichten eines Eisenbahnunternehmens zu. Soweit sie Schieneninfrastruktur samt Anlagen und Einrichtungen betreibt, die nicht gemäß § 35 zur Verfügung gestellt werden, gilt sie als Eisenbahnunternehmen.
 
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40048019","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
@@ -409,6 +408,12 @@ Konzessionsfreiheit
 **Anwendung von Vergabevorschriften**
 § 51a. (1) Bei der Vergabe jener Leistungen, welche die ÖBB-Infrastruktur Bau AG zur Erfüllung ihrer Aufgabe bei Planungs- und Baumaßnahmen von der ÖBB-Infrastruktur Betrieb AG benötigt, sowie für jene Leistungen, welche die ÖBB-Infrastruktur Betrieb AG zur Erfüllung ihrer Aufgabe für eine bedarfsgerechte und sichere Bereitstellung von Schieneninfrastruktur von der ÖBB-Infrastruktur Bau AG benötigt, ist das Bundesvergabegesetz 2002, BGBl. I Nr. 99/2002, nicht anzuwenden.
 (2) Die Gesellschaften haben das ausschließliche Recht zur Erbringung der Leistungen gemäß Abs. 1.
+
+## § 51b
+<!-- {"label":"§ 51b","id":"NOR40079074","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+
+**Beobachtung von Aufsichtsratssitzungen**
+§ 51b. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ist berechtigt, einen auf Vorschlag der Geschäftsführung der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH vom Bundesminister für Verkehr, Innovation und Technologie bestellten Bediensteten zu solchen Sitzungen des Aufsichtsrates der ÖBB-Infrastruktur Bau AG und der ÖBB-Infrastruktur Betrieb AG zu entsenden, in denen Gegenstände behandelt werden, deren Wahrnehmung in den gesetzlichen Aufgabenbereich der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH fällt.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40067120","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
@@ -540,7 +545,7 @@ Als monatliche Höchstbeitragsgrundlage nach § 45 ASVG gilt jeweils das Dreißi
 (5) Für Gehaltsansprüche, die sich aus der Neufestsetzung des Vorrückungsstichtages ergeben, ist der Zeitraum vom 18. Juni 2009 bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 129/2011 nicht auf die dreijährige Verjährungsfrist anzurechnen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40055196","since":"2004-08-10","amended_by":"BGBl. I Nr. 106/2004"} -->
+<!-- {"label":"§ 54","id":"NOR40079075","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
 
 **8. Teil**
 **Schlussbestimmungen**
@@ -555,7 +560,7 @@ Als monatliche Höchstbeitragsgrundlage nach § 45 ASVG gilt jeweils das Dreißi
 - 2. als der Rail Cargo Austria AG, eingeschränkt auf die Erbringung von Eisenbahnverkehrsleistungen im Güterverkehr, und
 - 3. als der ÖBB-Traktion GmbH, eingeschränkt auf die Erbringung von Traktionsleistungen im Personen- und Güterverkehr,
 erteilt.
-(7) Mit Ausnahme der im Abs.6 angeführten Verkehrsgenehmigungen gehen sämtliche mit Bescheid erteilten Genehmigungen, Bewilligungen, Berechtigungen, Befähigungen, Konzessionen usw. der Österreichischen Bundesbahnen, die auf Grund bundesgesetzlicher Regelungen nicht auf die im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften im Wege der Rechtsnachfolge übergehen können oder übertragbar sind, abweichend von diesen bundesgesetzlichen Regelungen nach der Umstrukturierung der Österreichischen Bundesbahnen auf diejenigen im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften über, deren übertragenen Teilbetrieb diese Genehmigungen, Bewilligungen, Berechtigungen, Befähigungen, Konzessionen usw. zuzurechnen sind. Soweit diese Gesellschaft jedoch die zur Wahrnehmung ihrer Aufgaben erforderlichen Befähigungen, Berechtigungen, Konzessionen, Bewilligungen und Nachweise nach anderen bundesgesetzlichen Vorschriften nicht besitzen oder diese Befähigungen, Berechtigungen, Konzessionen, Bewilligungen und Nachweise nach anderen bundesgesetzlichen Vorschriften fehlen, sind diese von der jeweiligen Gesellschaft innerhalb von 18 Monaten nach Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge einzuholen; dies gilt insbesondere für fehlende Gewerbeberechtigungen und Genehmigungen von Betriebsanlagen.
+(7) Mit Ausnahme der im Abs.6 angeführten Verkehrsgenehmigungen gehen sämtliche mit Bescheid erteilten Genehmigungen, Bewilligungen, Berechtigungen, Befähigungen, Konzessionen usw. der Österreichischen Bundesbahnen, die auf Grund bundesgesetzlicher Regelungen nicht auf die im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften im Wege der Rechtsnachfolge übergehen können oder übertragbar sind, abweichend von diesen bundesgesetzlichen Regelungen nach der Umstrukturierung der Österreichischen Bundesbahnen auf diejenigen im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften über, deren übertragenen Teilbetrieb diese Genehmigungen, Bewilligungen, Berechtigungen, Befähigungen, Konzessionen usw. zuzurechnen sind. Soweit diese Gesellschaft jedoch die zur Wahrnehmung ihrer Aufgaben erforderlichen Befähigungen, Berechtigungen, Konzessionen, Bewilligungen und Nachweise nach anderen bundesgesetzlichen Vorschriften nicht besitzen oder diese Befähigungen, Berechtigungen, Konzessionen, Bewilligungen und Nachweise nach anderen bundesgesetzlichen Vorschriften fehlen, sind diese von der jeweiligen Gesellschaft innerhalb von 30 Monaten nach Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge einzuholen; dies gilt insbesondere für fehlende Gewerbeberechtigungen und Genehmigungen von Betriebsanlagen.
 (8) Bis zum Zeitpunkt der Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge anhängige Verwaltungsverfahren, bei denen auf Grund bundesgesetzlicher Regelungen kein Eintritt der im 2. und im 3. Teil angeführten Gesellschaften in die verfahrensrechtliche Stellung erfolgt, treten abweichend von diesen bundesgesetzlichen Regelungen mit Wirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge diejenigen vorangeführten Gesellschaften in die verfahrensrechtliche Stellung ein, deren übertragenen Teilbetrieb diese Verfahrensstellung zuzurechnen ist.
 (9) Verweise in sonstigen Rechtsvorschriften des Bundes auf die Bestimmungen der §§21 und 22 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 gelten als Verweise auf §§52 und 53 dieses Bundesgesetzes. Verweise in sonstigen Rechtsvorschriften des Bundes auf die Bestimmungen des §3 in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 gelten als Verweis auf §§48 und 49 dieses Bundesgesetzes.
 (10) Der Bundesminister für Finanzen wird ermächtigt, auf Forderungen inklusive der dazugehörigen Währungstauschverträge gegen die Österreichischen Bundesbahnen in Höhe von bis zu 2,9 MilliardenEuro zu verzichten.
