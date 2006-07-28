@@ -1592,6 +1592,12 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (5) Bergungskosten und die Kosten der Beförderung bis ins Tal sind bei Unfällen in Ausübung von Sport und Touristik nicht zu ersetzen.
 (6) Durch die Satzung kann unter Bedachtnahme auf Abs. 2 und § 86 im Zusammenhang mit der Unterbringung in Sonderkrankenanstalten die Übernahme von Reise(Fahrt)- und Transportkosten als freiwillige Leistung vorgesehen werden. Durch die Satzung kann unter Bedachtnahme auf Abs. 2 und § 86 ferner die Übernahme der im Zusammenhang mit den Gesundenuntersuchungen und den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des Abs. 2 als freiwillige Leistung vorgesehen werden.
 
+## § 104
+<!-- {"label":"§ 104","id":"NOR40080787","since":"2006-07-28","amended_by":"BGBl. I Nr. 131/2006"} -->
+
+**Verwendung von Chipkarten**
+§ 104. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
+
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12116035","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
@@ -1634,12 +1640,6 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 **Taggeld**
 § 108. (1) Solange das Krankengeld gemäß § 107 Abs. 1 Z. 2 ruht, gebührt an Stelle des Krankengeldes ein Taggeld. Das Taggeld ist mindestens in der Höhe des sich gemäß § 106 ergebenden Krankengeldes zu gewähren. Durch die Satzung kann das Taggeld erhöht werden. Es darf höchstens in der doppelten Höhe des Krankengeldes gewährt werden.
 (2) Der Zeitraum, für den Taggeld gemäß Abs. 1 gewährt wird, ist auf die Höchstdauer des Krankengeldanspruches anzurechnen.
-
-## § 109
-<!-- {"label":"§ 109","id":"NOR12098591","since":"1979-01-01"} -->
-
-**Verwendung von Chipkarten**
-§ 109. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12098593","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -4620,6 +4620,19 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 1. mit 1. Juli 2006 die §§ 117a und 117b samt Überschriften, 194 Z 3, 219 Abs. 1 und 1a sowie 230 Abs. 3b und 298 Abs. 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006;
 - 2. rückwirkend mit 1. Jänner 2006 die §§ 145 Abs. 3 bis 5a und 311 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006.
 (2) § 145 Abs. 3 bis 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006 ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 31. Dezember 2005 eingetreten sind. Auf Antrag der Witwe (des Witwers) bis längstens zum Ablauf des 31. Dezember 2008 sind die zitierten Bestimmungen auch auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 und vor dem 1. Jänner 2006 eingetreten sind; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
+## § 314
+<!-- {"label":"§ 314","id":"NOR40080818","since":"2006-07-28","amended_by":"BGBl. I Nr. 131/2006"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 131/2006**
+§ 314. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2006 die §§ 198 Abs. 1 und 311 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006;
+- 2. mit 1. August 2006 die §§ 10 Abs. 1 Z 3, 27c Abs. 3 Z 2 und 83 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006;
+- 3. mit 1. Jänner 2007 § 2 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006;
+- 4. rückwirkend mit 1. Jänner 1999 § 162 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006.
+(2) Auf vor dem 1. Jänner 2007 in das Firmenbuch eingetragene Personengesellschaften des Handelsrechts und Erwerbsgesellschaften ist für die Dauer der Firmenfortführung ohne dem nach § 19 Abs. 1 Z 2 und 3 Unternehmensgesetzbuch vorgeschriebenen Rechtsformzusatz weiterhin § 2 Abs. 1 Z 2 in der Fassung des BGBl. Nr. 741/1990 anzuwenden.
+(3) Personen, die nach § 83 Abs. 8 in der am 31. Juli 2006 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt bereits das 27. Lebensjahr vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert.
+(4) Personen, die nach § 83 Abs. 8 in der am 31. Juli 2006 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt das 27. Lebensjahr noch nicht vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert, längstens jedoch bis zum Ablauf des 31. Dezember 2009.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
