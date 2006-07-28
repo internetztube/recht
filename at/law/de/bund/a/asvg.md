@@ -9394,6 +9394,16 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 § 626. (1) Die §§ 131 Abs. 3, 131a samt Überschrift, 138 Abs. 3, 153 Abs. 3, die Überschrift des Sechsten Teiles, 338 Abs. 1, 339 Abs. 1, 343c Abs. 1 und 2, 343d samt Überschrift, 349 Abs. 1 und 3 sowie 350 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 (2) In den zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängigen Verfahren nach den §§ 344 bis 346, die Angehörige des zahnärztlichen Berufs und des Dentistenberufs (§ 351) betreffen, wird die personelle Zusammensetzung der Kommissionen durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
 
+## § 627
+<!-- {"label":"§ 627","id":"NOR40080737","since":"2006-07-28","amended_by":"BGBl. I Nr. 130/2006"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 130/2006**
+§ 627. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2006 die §§ 31 Abs. 8, 247 und 247a samt Überschriften, 354 Z 4, 367 Abs. 1, 368 Abs. 1, 447 Abs. 1 und 1a, 460 Abs. 3b und 607 Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006;
+- 2. rückwirkend mit 1. Jänner 2006 die §§ 264 Abs. 3 bis 5b und 625 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006;
+- 3. rückwirkend mit 1. Jänner 2005 § 49 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006.
+(2) § 264 Abs. 3 bis 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006 ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 31. Dezember 2005 eingetreten sind. Auf Antrag der Witwe (des Witwers) bis längstens zum Ablauf des 31. Dezember 2008 sind die zitierten Bestimmungen auch auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 und vor dem 1. Jänner 2006 eingetreten sind; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
