@@ -1636,7 +1636,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) Der Zeitraum, für den Taggeld gemäß Abs. 1 gewährt wird, ist auf die Höchstdauer des Krankengeldanspruches anzurechnen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40061374","since":"2005-01-01"} -->
+<!-- {"label":"§ 109","id":"NOR12098591","since":"1979-01-01"} -->
 
 **Verwendung von Chipkarten**
 § 109. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
@@ -4611,6 +4611,15 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 
 **Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 155/2005**
 § 312. Die §§ 92 Abs. 2, 94 Abs. 2 und 193 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR40080782","since":"2006-07-28","amended_by":"BGBl. I Nr. 130/2006"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 130/2006**
+§ 313. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2006 die §§ 117a und 117b samt Überschriften, 194 Z 3, 219 Abs. 1 und 1a sowie 230 Abs. 3b und 298 Abs. 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006;
+- 2. rückwirkend mit 1. Jänner 2006 die §§ 145 Abs. 3 bis 5a und 311 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006.
+(2) § 145 Abs. 3 bis 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006 ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 31. Dezember 2005 eingetreten sind. Auf Antrag der Witwe (des Witwers) bis längstens zum Ablauf des 31. Dezember 2008 sind die zitierten Bestimmungen auch auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 und vor dem 1. Jänner 2006 eingetreten sind; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
