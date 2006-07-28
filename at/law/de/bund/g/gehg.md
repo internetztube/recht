@@ -5586,7 +5586,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40080092","since":"2006-07-25","amended_by":"BGBl. I Nr. 117/2006"} -->
+<!-- {"label":"§ 175","id":"NOR40080093","since":"2006-07-28","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5875,6 +5875,10 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 
 - 5. § 59a Abs. 4 Z 4 mit 1. September 2006,
 - 6. § 12 Abs. 2 Z 8, § 12a Abs. 2 Z 3, § 55 Abs. 1, § 57 Abs. 2, § 59 Abs. 2, 3 und 4 in der Fassung des Artikels 2 Z 9 und Z 10, § 59d, § 61 Abs. 8, § 61a Abs. 2, § 61b Abs. 1 Z 1 bis 3, § 62 Abs. 1 und 2 in der Fassung des Artikels 2 Z 3, § 63 Abs. 1, § 63a, § 63b Abs. 1 und 5, § 114 Abs. 2 Z 4, § 116b samt Überschrift und § 116c samt Überschrift sowie der Entfall der §§ 58 Abs. 3 und 59e mit 1. Oktober 2007.
 (52) § 30 Abs. 4a, § 74 Abs. 4a und § 91 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. Jänner 2006 in Kraft und mit Ablauf des 31. Dezember 2007 außer Kraft. Erklärungen für das Kalenderjahr 2006 können bis zum 31. März 2006 abgegeben werden.
+(53) In der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 treten in Kraft:
+- 1. § 40b Abs. 2 Z 6 mit 1. Jänner 2006,
+- 2. § 113h samt Überschrift mit 1. Juli 2006,
+- 3. § 61c Abs. 1 Z 1 und 2 mit 1. September 2006.
 (54) § 51a Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2006 treten mit 1. Jänner 2004 in Kraft.
 
 ## § 176
