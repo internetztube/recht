@@ -662,7 +662,7 @@ Kontomitteilung
 (2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40072891","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40080718","since":"2006-07-28","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -734,6 +734,7 @@ Kontomitteilung
 - 2. § 5a Abs. 3 und § 18g Abs. 7 mit 1. Jänner 2005,
 - 3. § 9 samt Überschrift mit 1. Juli 2005.
 (28) § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
+(29) § 2e Abs. 1 und 3 und § 5b Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 treten mit 1. Juli 2006 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
