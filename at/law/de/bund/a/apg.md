@@ -236,6 +236,13 @@ weniger als 5% oder weniger als 24 Versicherungsmonate beträgt. Im Fall der Z 1
 - 1. mit 1. Jänner 2006 die §§ 4 Abs. 5 Z 1 und 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005;
 - 2. rückwirkend mit 1. Jänner 2005 die §§ 1 Abs. 3, 5 Abs. 2 und 4, 11 Z 2 und 7, 15 Abs. 2 Z 1 lit. c und d sowie Z 10 und 11, Abs. 4 Z 1 sowie Abs. 6 und 7 sowie 16 Abs. 4 und 9 und die Anlage 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40080771","since":"2006-07-28","amended_by":"BGBl. I Nr. 130/2006"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 130/2006 (2. Novelle)**
+§ 18. (1) Die §§ 4 Abs. 3, 5 Abs. 2 und 9 Abs. 2 sowie die Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006 treten mit 1. Juli 2006 in Kraft.
+(2) Die Anlage 1 tritt mit Ablauf des 30. Juni 2006 außer Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40080772","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
