@@ -933,7 +933,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40075989","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40080848","since":"2006-07-28","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1022,9 +1022,10 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (86) § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2005 tritt mit 1. Jänner 2006 in Kraft.
 (87) § 15 Abs. 3 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005 tritt mit 1. Jänner 2006 in Kraft.
 (88) § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 tritt mit 1. Jänner 2006 in Kraft.
+(89) § 15 Abs. 3, § 40 Abs. 3 und § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006 treten mit 1. Juli 2006 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40068076","since":"2005-08-17","amended_by":"BGBl. I Nr. 102/2005"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40080849","since":"2006-07-28","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1036,7 +1037,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (7) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 (8) Die §§ 6, 27, 28, 40 Abs. 1, 44 Abs. 1 Z 3 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit Ablauf des 31. Dezember 1999 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden. Für die Bemessung des Grundbetrages des Arbeitslosengeldes nach dem Bezug einer Solidaritätsprämie gilt § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997.
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 71/2003)
-(10) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit Ablauf des 31. Dezember 2006 außer Kraft; er ist jedoch auf laufende Fälle weiter anzuwenden.
+(10) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit Ablauf des 31. Dezember 2007 außer Kraft; er ist jedoch auf laufende Fälle weiter anzuwenden.
 (11) Abschnitt 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 31. Dezember 2001 außer Kraft; auf Ansprüche auf Sondernotstandshilfe, die bereits vor dem 1. Jänner 2002 zuerkannt wurden oder Elternteile betreffen, deren Kind vor dem 1. Juli 2000 geboren wurde, sind die §§ 6 und 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 weiter anzuwenden.
 (12) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
 
