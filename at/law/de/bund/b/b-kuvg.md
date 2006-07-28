@@ -2546,6 +2546,15 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmung zu Art. 9 des Bundesgesetzes BGBl. I Nr. 155/2005**
 § 215. Die §§ 60 samt Überschrift, 69 Abs. 3 und 4 sowie 128 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 
+## § 216
+<!-- {"label":"§ 216","id":"NOR40088227","since":"2006-07-28","amended_by":"BGBl. I Nr. 32/2007"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 131/2006**
+§ 216. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2006 § 133 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006 (Anm.: § 133 wurde nicht novelliert);
+- 2. mit 1. August 2006 die §§ 20b Abs. 3 Z 2 und 56 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006.
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 32/2007)
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
