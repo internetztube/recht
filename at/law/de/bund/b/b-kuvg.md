@@ -1123,6 +1123,12 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (4) Bergungskosten und die Kosten der Beförderung bis ins Tal sind bei Unfällen in Ausübung von Sport und Touristik nicht zu ersetzen.
 (5) Durch die Satzung kann im Zusammenhang mit medizinischen Maßnahmen der Rehabilitation (§ 65a Abs. 2), mit Maßnahmen der erweiterten Heilbehandlung (§§ 70a Abs. 2 und 70b Abs. 1) und Maßnahmen der Krankheitsverhütung (§ 72 Abs. 1) die Übernahme von Reise-(Fahrt-) und Transportkosten als freiwillige Leistung unter Bedachtnahme auf Abs. 1 bis 3 sowie auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen vorgesehen werden.
 
+## § 83a
+<!-- {"label":"§ 83a","id":"NOR40080841","since":"2006-07-28","amended_by":"BGBl. I Nr. 131/2006"} -->
+
+**Verwendung von Chipkarten**
+§ 83a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40066236","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
@@ -1153,12 +1159,6 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 
 **Grundlage für die Bemessung des Krankengeldes**
 § 85. Abweichend von den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes ist Bemessungsgrundlage für das Krankengeld gemäß den §§ 138 ff ASVG ein Dreißigstel der um ein Sechstel erhöhten Beitragsgrundlage im letzten Monat mit vollem Entgeltanspruch. Kommt ein solcher Monat nicht in Betracht, so ist der Monat des Eintrittes des Versicherungsfalles maßgebend.
-
-## § 86
-<!-- {"label":"§ 86","id":"NOR40062253","since":"2005-01-01"} -->
-
-**Verwendung von Chipkarten**
-§ 86. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -2535,10 +2535,16 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 (2) § 22 Abs. 5 tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40071331","since":"2005-12-29","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 214","id":"NOR40071330","since":"2005-11-19","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Schlussbestimmung zu Art. 9 des Bundesgesetzes BGBl. I Nr. 155/2005**
 § 214. Die §§ 60 samt Überschrift, 69 Abs. 3 und 4 sowie 128 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
+
+## § 215
+<!-- {"label":"§ 215","id":"NOR40080842","since":"2006-07-28","amended_by":"BGBl. I Nr. 131/2006"} -->
+
+**Schlussbestimmung zu Art. 9 des Bundesgesetzes BGBl. I Nr. 155/2005**
+§ 215. Die §§ 60 samt Überschrift, 69 Abs. 3 und 4 sowie 128 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
