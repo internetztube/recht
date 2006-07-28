@@ -4954,6 +4954,18 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 2. rückwirkend mit 1. Jänner 2006 § 136 Abs. 3 bis 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006.
 (2) § 136 Abs. 3 bis 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006 ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 31. Dezember 2005 eingetreten sind. Auf Antrag der Witwe (des Witwers) bis längstens zum Ablauf des 31. Dezember 2008 sind die zitierten Bestimmungen auch auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 und vor dem 1. Jänner 2006 eingetreten sind; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
+## § 304
+<!-- {"label":"§ 304","id":"NOR40088328","since":"2006-07-28","amended_by":"BGBl. I Nr. 31/2007"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 131/2006**
+§ 304. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2006 die §§ 186 Abs. 1 und 300 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006;
+- 2. mit 1. August 2006 die §§ 24b Abs. 3 Z 2 und 78 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006;
+- 3. mit 1. Jänner 2007 § 38 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006;
+- 4. rückwirkend mit 1. Jänner 1999 die §§ 149a Abs. 4 und 154 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006.
+(2) Auf vor dem 1. Jänner 2007 in das Firmenbuch eingetragene Personengesellschaften des Handelsrechts und Erwerbsgesellschaften ist für die Dauer der Firmenfortführung ohne dem nach § 19 Abs. 1 Z 2 und 3 Unternehmensgesetzbuch vorgeschriebenen Rechtsformzusatz weiterhin § 38 Abs. 8 in der Fassung des BGBl. Nr. 741/1990 anzuwenden.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 31/2007)
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
