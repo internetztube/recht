@@ -4945,6 +4945,15 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 § 302. (1) § 301 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2006 tritt rückwirkend mit 1. Jänner 2006 in Kraft.
 (2) Die §§ 148f Abs. 1 und 3 sowie 149d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2006 sind nur auf Versicherungsfälle anzuwenden, die nach dem 31. März 2005 eingetreten sind.
 
+## § 303
+<!-- {"label":"§ 303","id":"NOR40080828","since":"2006-07-28","amended_by":"BGBl. I Nr. 130/2006"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 130/2006**
+§ 303. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2006 die §§ 108a und 108b samt Überschriften, 182 Z 5, 207 Abs. 1 und 1a sowie 218 Abs. 3b und 287 Abs. 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006;
+- 2. rückwirkend mit 1. Jänner 2006 § 136 Abs. 3 bis 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006.
+(2) § 136 Abs. 3 bis 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006 ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 31. Dezember 2005 eingetreten sind. Auf Antrag der Witwe (des Witwers) bis längstens zum Ablauf des 31. Dezember 2008 sind die zitierten Bestimmungen auch auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 und vor dem 1. Jänner 2006 eingetreten sind; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
