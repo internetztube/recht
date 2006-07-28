@@ -1004,7 +1004,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40072895","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 62","id":"NOR40080724","since":"2006-07-28","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1036,6 +1036,10 @@ der Vollpension nicht überschreiten.
 - 3. § 4, § 37 Abs. 3 und § 47 Abs. 2 lit. a sowie die Aufhebung des § 37a samt Überschrift mit 1. Jänner 2005,
 - 4. § 18 Abs. 1a, 2 und 4 bis 5 und Abschnitt V mit § 38 samt Überschrift sowie die Aufhebung der §§ 39 bis 41 samt Überschriften mit 1. Juli 2005.
 (13) § 66 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
+(14) In der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 treten in Kraft:
+- 1. § 60 Abs. 9 mit 1. Juli 2005,
+- 2. § 14 Abs. 3 und Abs. 4 Z 4 sowie § 60 Abs. 10 mit 1. Jänner 2006,
+- 3. § 2a Abs. 1 und 3 sowie § 5 Abs. 3 mit 1. Juli 2006.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
