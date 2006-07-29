@@ -37,7 +37,7 @@ language_status: "official"
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40054635","since":"2004-07-20","amended_by":"BGBl. II Nr. 291/2004"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40080517","since":"2006-07-29","amended_by":"BGBl. II Nr. 283/2006"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -64,6 +64,11 @@ in Kraft.
 (3) Die Anlagen A1, A1B, A2, A3, A4, A4B, B1 und B2B dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 treten mit 1. September 2003 in Kraft.
 (4) Die Anlage B1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 315/2003 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. Klasse mit 1. September 2003 und hinsichtlich der weiteren Klassen klassenweise aufsteigend in Kraft.
 (5) Die Anlagen A1 und A2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 291/2004 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) jeweils hinsichtlich den 1. Jahrgang mit 1. September 2004 und hinsichtlich der weiteren Jahrgänge jahrgangsweise aufsteigend in Kraft.
+(6) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlagen zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2006 treten wie folgt in Kraft:
+- 1. Die Änderungen der gemäß Abs. 5 bis zum Ablauf des 31. August 2008 auslaufend in Kraft befindlichen Anlagen A1 und A2 treten mit 1. September 2006 in Kraft;
+- 2. die Änderungen der Anlagen A1, A2 und B1 treten mit 1. September 2006 in Kraft;
+- 3. die Anlagen A1B, A4 und A4B treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) jeweils hinsichtlich des 1. Semesters mit 1. September 2006, hinsichtlich des 2. Semesters mit Beginn des 2. Semesters des Schuljahres 2006/07 und hinsichtlich der weiteren Klassen semesterweise aufsteigend in Kraft;
+- 4. die Anlage A3 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich des I. Jahrganges mit 1. September 2006 und hinsichtlich der weiteren Jahrgänge jahrgangsweise aufsteigend in Kraft.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40012100","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
