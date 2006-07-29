@@ -23,9 +23,10 @@ language_status: "official"
 § 2. Mit dem Inkrafttreten dieser Verordnung treten die entsprechenden Bestimmungen der in den genannten Schulen enthaltenen Lehrpläne für Leibesübungen außer Kraft.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12126748","since":"1997-12-17","amended_by":"BGBl. II Nr. 395/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40080560","since":"2006-07-29","amended_by":"BGBl. II Nr. 284/2006"} -->
 
-§ 3. Die Überschrift der Verordnung, § 1 sowie die Überschrift und der erste Absatz der Anlage zur Verordnung in der Fassung der Verordnung BGBl. II Nr. 395/1997 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+§ 3. (1) Die Überschrift der Verordnung, § 1 sowie die Überschrift und der erste Absatz der Anlage zur Verordnung in der Fassung der Verordnung BGBl. II Nr. 395/1997 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) Die Überschrift dieser Verordnung, § 1 sowie die Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 284/2006 treten mit 1. September 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12126749","since":"1997-12-17","amended_by":"BGBl. II Nr. 395/1997"} -->
