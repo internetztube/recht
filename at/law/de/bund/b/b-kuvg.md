@@ -339,14 +339,14 @@ der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40034084","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
+<!-- {"label":"§ 20b","id":"NOR40080839","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 20b. (1) Für Angehörige (§ 56) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (des Ruhegenusses) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Für das Verfahren zur Eintreibung des Zusatzbeitrages gilt § 64 ASVG sinngemäß. Davon abweichend ist bei Versicherten nach § 1 Abs. 1 Z 1, Z 2, Z 7 bis 12, Z 14 lit. b, Z 17 und Z 18 auf Antrag der Zusatzbeitrag vom jeweiligen Bezug, vom jeweiligen Ruhe(Versorgungs)bezug bzw. von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und von der zuständigen Körperschaft/Einrichtung oder vom zuständigen Pensionsversicherungsträger an die Versicherungsanstalt zu überweisen.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
 - 1. für Personen nach § 56 Abs. 2 Z 2 bis 6 und Abs. 3;
-- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 56 Abs. 3 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
+- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 56 Abs. 3 erster Satz widmet oder durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
 - 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
 - 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (4) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 ASVG des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a aa ASVG nicht übersteigt.
@@ -791,7 +791,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40034088","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
+<!-- {"label":"§ 56","id":"NOR40080840","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -817,6 +817,10 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 3 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (5) Besteht für anspruchsberechtigte Angehörige nach diesem Bundesgesetz auch ein Leistungsanspruch gegen andere Träger einer gesetzlichen Krankenversicherung, so werden diese Leistungen nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird.
 (6) Als Angehörige gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten oder eine mit dem (der) Versicherten nicht verwandte andersgeschlechtliche Person, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grunde kann nur eine einzige Person sein.
+(6a) Als Angehörige/r gilt auch eine mit dem/der Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin nicht vorhanden ist, wenn
+- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
+- b) sie Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
+- c) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (7) Als Angehörige gelten auch frühere Ehegatten des (der) Versicherten, wenn und solange ihnen dieser (diese) als Folge einer Nichtigerklärung, Aufhebung oder Scheidung der Ehe Unterhalt zu leisten hat und wenn die Voraussetzungen nach Abs. 1 erfüllt sind.
 (8) Als Angehörige gelten auch die Eltern (Wahl-, Stief- und Pflegeeltern) des (der) Versicherten, wenn sie mit ihm (ihr) in Hausgemeinschaft leben und von ihm (ihr) ganz oder überwiegend erhalten werden.
 (9) Eine im Abs. 2 Z 1 und Abs. 6 bis 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
