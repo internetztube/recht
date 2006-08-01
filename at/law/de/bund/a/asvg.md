@@ -1287,14 +1287,14 @@ der allgemeinen Beitragsgrundlage.
 § 51c. Für Personen gemäß § 51 Abs. 1 Z 1 lit. a ist ein Ergänzungsbeitrag im Ausmaß von 0,1 vH der allgemeinen Beitragsgrundlage zur Finanzierung der Krankenversicherung der Lehrlinge zu leisten. Dieser Beitrag entfällt zur Gänze auf den Dienstgeber.
 
 ## § 51d
-<!-- {"label":"§ 51d","id":"NOR40027860","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 51d","id":"NOR40080744","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 51d. (1) Für Angehörige (§ 123) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbetrag entfällt zur Gänze auf den (die) Versicherte(n).
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Davon abweichend ist bei Pensionsbeziehern auf Antrag der Zusatzbeitrag von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und an den zuständigen Krankenversicherungsträger zu überweisen.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
 - 1. für Personen nach § 123 Abs. 2 Z 2 bis 6 und Abs. 4;
-- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 123 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
+- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 123 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
 - 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
 - 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a sublit. aa nicht übersteigt.
@@ -2408,7 +2408,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40034217","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 123","id":"NOR40080748","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2436,9 +2436,13 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (5) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (6) Kommt eine mehrfache Angehörigeneigenschaft in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, bei dem die Leistung zuerst in Anspruch genommen wird.
 (7) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
+(7a) Als Angehörige/r gilt auch eine mit dem/der Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin nicht vorhanden ist, wenn
+- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
+- b) sie Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
+- c) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (8) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, daß
 - a) auch andere als die in den Abs. 2 und 4 bis 7 bezeichneten Verwandten und die Wahl- und Stiefeltern des (der) Versicherten als Angehörige gelten, wenn sie mit dem (der) Versicherten in Hausgemeinschaft leben und von ihm (ihr) ganz oder überwiegend erhalten werden;
-- b) mit dem (der) Versicherten nicht verwandte andersgeschlechtliche Personen den im Abs. 7 genannten Angehörigen unter den dort bezeichneten Voraussetzungen gleichgestellt sind.
+(Anm.: lit. b aufgehoben durch VfGH, BGBl. I Nr. 138/2005)
 (9) Eine im Abs. 2 Z 1 sowie Abs. 7 und 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist, oder
 - b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
@@ -5482,7 +5486,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (2) Die Pensionsversicherungsanstalt der Angestellten (ab 1. Jänner 2003: Pensionsversicherungsanstalt) hat in den bundesgesetzlich vorgesehenen Fällen gegen Kostenersatz durch Erstattung von Befund und Gutachten in Ruhestandsversetzungsverfahren von Personen, die von der Pensionsversicherung nach diesem Bundesgesetz ausgenommen sind, mitzuwirken.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40049790","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 351c","id":"NOR40088195","since":"2006-08-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Abschnitt V**
 **Aufnahme von Arzneispezialitäten in den Erstattungskodex**
@@ -5547,7 +5551,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (5) Für die im Erstattungskodex angeführten Arzneispezialitäten, insbesondere für rezeptfreie Produkte, ist jegliche Werbung, die für die Verbraucher/innen bestimmt ist, zu unterlassen; ausgenommen von diesem Werbeverbot sind rezeptfreie Arzneispezialitäten, die vom Hauptverband von sich aus (§ 351c Abs. 5) gegen den Willen des vertriebsberechtigten Unternehmens in den Erstattungskodex aufgenommen wurden.
 
 ## § 351h
-<!-- {"label":"§ 351h","id":"NOR40049798","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 351h","id":"NOR40088198","since":"2006-08-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Einrichtung und Zusammensetzung der Unabhängigen Heilmittelkommission**
 § 351h. (1) Zur Überprüfung der Entscheidungen des Hauptverbandes über die Aufnahme von Arzneispezialitäten in den Erstattungskodex ist beim Bundesministerium für soziale Sicherheit und Generationen eine Unabhängige Heilmittelkommission einzurichten.
@@ -6363,7 +6367,7 @@ zu beschließen.
 § 441h. Zwei in einer gemeinsamen Sitzung der Vorsitzenden der Betriebsvertretungen aller Versicherungsträger aus ihrer Mitte mit einfacher Mehrheit der gültig abgegebenen Stimmen gewählte VertreterInnen sind an den Sitzungen der Trägerkonferenz und des Verbandsvorstandes mit beratender Stimme teilnahmeberechtigt. § 439 ist entsprechend anzuwenden.
 
 ## § 442
-<!-- {"label":"§ 442","id":"NOR40080756","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 442","id":"NOR40088203","since":"2006-08-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **ABSCHNITT IVb**
 **Sozial- und Gesundheitsforum Österreich**
