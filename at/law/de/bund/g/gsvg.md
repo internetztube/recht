@@ -219,16 +219,16 @@ solange die zur Weiterversicherung berechtigte Person ihren Wohnsitz im Inland h
 in allen Fällen jedoch spätestens mit dem Ausscheiden aus der Pflichtversicherung gemäß § 7 Abs. 1 Z. 1 bis 5 und 7.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12098477","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40080784","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Familienversicherung**
-§ 10. (1) Durch die Satzung kann bestimmt werden, daß Pflichtversicherte gemäß § 2 und § 3 Abs. 1 und Weiterversicherte gemäß § 8 unter den im Abs. 2 vorgesehenen Voraussetzungen eine Familienversicherung abschließen können für
-- 1. den Ehegatten, soweit es sich um Personen handelt, die gemäß § 83 Abs. 6 oder Abs. 7 nicht als Angehörige gelten;
-- 2. Verwandte in auf- und absteigender Linie, ausgenommen Kinder (§ 83 Abs. 2), und in der Seitenlinie bis zum zweiten Grad oder mit dem (der) Versicherten verschwägerte Personen gleichen Grades;
-- 3. eine mit dem (der) Versicherten nicht verwandte bzw. nicht verschwägerte andersgeschlechtliche Person, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist.
-Eine Familienversicherung gemäß Z 3 kann nur für eine einzige Person abgeschlossen werden.
-(2) Der Abschluß einer Familienversicherung gemäß Abs. 1 ist nur für Personen zulässig, die ihren gewöhnlichen Aufenthalt im Inland haben und die weder nach den Vorschriften dieses Bundesgesetzes noch nach anderen gesetzlichen Vorschriften selbst krankenversichert sind und für die auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist.
-(3) Die Familienversicherung beginnt mit dem auf die Anmeldung nächstfolgenden Monatsersten. Wird jedoch eine Familienversicherung innerhalb von vier Wochen nach Zustellung der Verständigung des Versicherungsträgers über den Eintritt der Pflichtversicherung angemeldet, so beginnt die Familienversicherung, sofern dies ausdrücklich beantragt wird, mit dem Tag des Eintrittes der Pflichtversicherung. Für das Ende der Familienversicherung gilt § 9 Abs. 3 entsprechend. Wird die Familienversicherung für Personen abgeschlossen, die nach diesem oder einem anderen Bundesgesetz krankenversichert waren oder für die eine Anspruchsberechtigung in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz bestanden hat, so schließt die Familienversicherung zeitlich unmittelbar an das Ende der vorangegangenen Versicherung bzw. Anspruchsberechtigung an, wenn die Anmeldung zur Familienversicherung binnen sechs Wochen nach dem Ende der Versicherung bzw. Anspruchsberechtigung erfolgt und dies beantragt wird.
+§10. (1) Durch die Satzung kann bestimmt werden, daß Pflichtversicherte gemäß §2 und §3 Abs.1 und Weiterversicherte gemäß §8 unter den im Abs.2 vorgesehenen Voraussetzungen eine Familienversicherung abschließen können für
+- 1. den Ehegatten, soweit es sich um Personen handelt, die gemäß §83 Abs.6 oder Abs.7 nicht als Angehörige gelten;
+- 2. Verwandte in auf- und absteigender Linie, ausgenommen Kinder (§83 Abs.2), und in der Seitenlinie bis zum zweiten Grad oder mit dem (der) Versicherten verschwägerte Personen gleichen Grades;
+- 3. eine mit dem (der) Versicherten nicht verwandte bzw. nicht verschwägerte Person, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist.
+Eine Familienversicherung gemäß Z3 kann nur für eine einzige Person abgeschlossen werden.
+(2) Der Abschluß einer Familienversicherung gemäß Abs.1 ist nur für Personen zulässig, die ihren gewöhnlichen Aufenthalt im Inland haben und die weder nach den Vorschriften dieses Bundesgesetzes noch nach anderen gesetzlichen Vorschriften selbst krankenversichert sind und für die auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist.
+(3) Die Familienversicherung beginnt mit dem auf die Anmeldung nächstfolgenden Monatsersten. Wird jedoch eine Familienversicherung innerhalb von vier Wochen nach Zustellung der Verständigung des Versicherungsträgers über den Eintritt der Pflichtversicherung angemeldet, so beginnt die Familienversicherung, sofern dies ausdrücklich beantragt wird, mit dem Tag des Eintrittes der Pflichtversicherung. Für das Ende der Familienversicherung gilt §9 Abs.3 entsprechend. Wird die Familienversicherung für Personen abgeschlossen, die nach diesem oder einem anderen Bundesgesetz krankenversichert waren oder für die eine Anspruchsberechtigung in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz bestanden hat, so schließt die Familienversicherung zeitlich unmittelbar an das Ende der vorangegangenen Versicherung bzw. Anspruchsberechtigung an, wenn die Anmeldung zur Familienversicherung binnen sechs Wochen nach dem Ende der Versicherung bzw. Anspruchsberechtigung erfolgt und dies beantragt wird.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12098478","since":"1979-01-01"} -->
@@ -573,14 +573,14 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 27c
-<!-- {"label":"§ 27c","id":"NOR40027102","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 27c","id":"NOR40080785","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 27c. (1) Für Angehörige (§ 83) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Davon abweichend ist bei Pensionsbeziehern auf Antrag der Zusatzbeitrag von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und an den Versicherungsträger als Krankenversicherungsträger zu überweisen.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
 - 1. für Personen nach § 83 Abs. 2 Z 2 bis 6 und Abs. 4;
-- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 83 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
+- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 83 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
 - 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
 - 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 149 des (der) Versicherten den Richtsatz nach § 150 Abs. 1 lit. a sublit. aa nicht übersteigt.
@@ -1211,7 +1211,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft und bei Bezug von Teilzeitbeihilfe bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40034691","since":"2002-09-01","amended_by":"BGBl. I Nr. 141/2002"} -->
+<!-- {"label":"§ 83","id":"NOR40080786","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 83. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -1243,7 +1243,10 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
 (7) Eine im Abs. 2 Z 1, Abs. 4 Z 3 sowie Abs. 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
-(8) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, daß eine mit dem (der) Versicherten nicht verwandte bzw. nicht verschwägerte andersgeschlechtliche Person, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, den im Abs. 2 genannten Angehörigen gleichgestellt wird, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
+(8) Als Angehörige/r gilt auch eine mit dem/der Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin nicht vorhanden ist, wenn
+- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
+- b) sie Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
+- c) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (10) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
