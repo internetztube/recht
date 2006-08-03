@@ -340,7 +340,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Legt die MV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40043504","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40080982","since":"2006-08-03","amended_by":"BGBl. I Nr. 134/2006"} -->
 
 **Veranlagungsvorschriften**
 § 30. (1) Die MV-Kasse hat die MV-Kassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
@@ -353,7 +353,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
   - a) dem II. Abschnitt des InvFG 1993 oder
   - b) dem III. Abschnitt des InvFG 1993
 zum Vertrieb berechtigt sind;
-- 6. Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen.
+- 6. Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen.
 (3) Die Veranlagungen des Abs. 2 dürfen nur unter den folgenden Voraussetzungen und Beschränkungen erfolgen:
 - 1. Vermögensgegenstände gemäß Abs. 2 Z 1 dürfen nur bis zu einer Höhe von 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens bei der gleichen Kreditinstitutsgruppe (§ 30 BWG) gehalten werden;
 - 2. Wertpapiere gemäß Abs. 2 Z 3 und 4, ausgenommen Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder einer sonstigen Regionalregierung eines anderen EWR-Mitgliedstaates,
@@ -361,12 +361,14 @@ zum Vertrieb berechtigt sind;
   - b) dürfen im ersten Jahr seit Beginn ihrer Ausgabe erworben werden, wenn die Ausgabebedingungen die Verpflichtung enthalten, dass die Zulassung zur amtlichen Notierung oder zum Handel an einem der unter lit. a angeführten Märkte beantragt wird;
 - 3. abweichend von Z 2 dürfen Wertpapiere gemäß Abs. 2 Z 3 und 4, die von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begeben werden und deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorgesehenen Zeitabständen genau bestimmt werden kann, bis höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden;
 - 4. Veranlagungen gemäß Abs. 2 Z 5
-  - a) müssen von einer Kapitalanlagegesellschaft begeben werden, die ihren Sitz in einem OECD-Mitgliedstaat hat,
-  - b) sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungen gemäß Abs. 2 Z 1 bis 4 aufzuteilen,
+  - a) müssen von einer Kapitalanlagegesellschaft begeben werden, die ihren Sitz in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat hat,
+  - b) sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungen gemäß Abs. 2 Z 1 bis 4 und 6 aufzuteilen,
   - c) dürfen derivative Produkte gemäß § 21 InvFG 1993, die nicht zur Absicherung von Kursrisiken erworben wurden, bis zu 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
+  - d) dürfen Anteile an Organismen für gemeinsame Anlagen (OGA) gemäß § 20 Abs. 3 Z 8c InvFG 1993 bis zu 30 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
+  - e) dürfen Veranlagungen gemäß § 20a Abs. 1 Z 3 InvFG 1993 bis zu 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
 - 5. Veranlagungen in Vermögenswerten gemäß Abs. 2 Z 4 sind mit höchstens 40 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
 - 6. Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 2 Z 1 bis 5 sind mit insgesamt höchstens 50 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt; unbeschadet dieser Grenze sowie der Grenze gemäß Z 4 sind Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 2 Z 4 mit höchstens 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
-- 7. Veranlagungen gemäß Abs. 2 Z 5 lit. a sind mit höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt und
+- 7. Veranlagungen gemäß Abs. 2 Z 5 lit. a sind mit höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
 - 8. für Veranlagungen gemäß Abs. 2 Z 3 und 4 sind folgende Beschränkungen anzuwenden:
   - a) Wertpapiere desselben Ausstellers dürfen nur bis zu 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden, wobei der Gesamtwert der Wertpapiere von Emittenten, in deren Wertpapieren mehr als 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens angelegt sind, 40 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens nicht übersteigen darf. Wertpapiere von zwei Wertpapierausstellern, von denen der eine am Grundkapital des anderen unmittelbar oder mittelbar mit mehr als 50 vH beteiligt ist, gelten als Wertpapiere desselben Ausstellers. Optionsscheine sind dem Aussteller des Wertpapieres zuzurechnen, auf das die Option ausgeübt werden kann. Wertpapiere eines EWR-Mitgliedstaates müssen nicht mit Wertpapieren von Emittenten, an deren Gesellschaftskapital der betreffende EWR-Mitgliedstaat mittelbar oder unmittelbar zu mehr als 50 vH beteiligt ist, zusammengerechnet werden;
   - b) Wertpapiere, die von demselben Zone-A-Staat (§ 2 Z 18 BWG) oder die vom Bund oder den Ländern oder von internationalen Organisationen öffentlich-rechtlichen Charakters, denen ein oder mehrere EWR-Mitgliedstaaten angehören, begeben oder garantiert werden, dürfen bis zu 35 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden;
