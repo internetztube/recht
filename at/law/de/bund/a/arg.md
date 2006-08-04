@@ -243,10 +243,9 @@ notwendig sind. In den Fällen der Z 1, 4 und 5 ist die Beschäftigung von Arbei
 (7) Der auf einer Messe oder messeähnlichen Veranstaltung ausstellende Arbeitgeber hat die Anzahl der bei der Messe oder messeähnlichen Veranstaltung während der Wochenend- und Feiertagsruhe beschäftigten Arbeitnehmer dem Arbeitsinspektorat, in dessen Aufsichtsbezirk der Betrieb seinen Standort hat, vor Beginn der Messe oder messeähnlichen Veranstaltung schriftlich bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40042426","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40081020","since":"2006-08-04","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Verkaufsstellen in Bahnhöfen und Autobusbahnhöfen, auf Flugplätzen
-und Schiffslandeplätzen, Zollfreiläden
+**Verkaufsstellen in Bahnhöfen und Autobusbahnhöfen, auf Flughäfen und Schiffslandeplätzen, Zollfreiläden**
 § 18. (1) Für den Verkauf von Lebensmitteln, Reiseandenken und notwendigem Reisebedarf (Reiselektüre, Schreibmaterialien, Blumen, Reise-Toiletteartikel, Filme und dergleichen) und Artikeln des Trafiksortiments dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe in Verkaufsstellen in Bahnhöfen und Autobusbahnhöfen, auf Flughäfen und an Schiffslandeplätzen beschäftigt werden. Die dem Verkauf dieser Waren gewidmete Fläche darf pro Verkaufsstelle 80 Quadratmeter nicht übersteigen, soweit nicht auf Grund einer Verordnung gemäß § 7 Z 1 des Öffnungszeitengesetzes 2003 oder auf Grund des § 12 Abs. 3 letzter Satz des Öffnungszeitengesetzes 2003 ein größeres Ausmaß zulässig ist. Als Verkaufsstelle im Sinne dieser Bestimmung ist eine Verkaufsstelle nur dann anzusehen, wenn sie ausschließlich durch die betreffende Verkehrseinrichtung zugänglich ist.
 (2) Für den Verkauf des Sortiments von Zollfreiläden auf Flughäfen dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe beschäftigt werden.
 
@@ -477,7 +476,7 @@ Bezugnahme auf Richtlinien
 - 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57).
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40060444","since":"2004-12-31","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40081027","since":"2006-08-04","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -492,6 +491,7 @@ Inkrafttreten
 (1i) § 1 Abs. 2 Z 2, 3 und 6 lit. e, § 19 Abs. 1, § 25a sowie § 32b in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2004 treten mit 1. Mai 2004 in Kraft.
 (1j) Die §§ 7 Abs. 3, 19 Abs. 4 und 5 sowie 32b Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2004 treten mit 1. Jänner 2005 in Kraft. Gleichzeitig tritt § 1 Abs. 2 Z 3 außer Kraft.
 (1k) § 22c in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2004 tritt mit 5. Mai 2005 in Kraft.
+(1l) Die §§ 22a, 22c bis 22f, 27, 32b Z 1 und 6 sowie 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 11. April 2007 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34

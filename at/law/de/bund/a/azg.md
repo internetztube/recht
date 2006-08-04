@@ -467,7 +467,7 @@ nachkommt.
 (2) Der Arbeitgeber hat dem Arbeitnehmer auf Verlangen eine Kopie der Arbeitszeitaufzeichnungen auszuhändigen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40081007","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 18","id":"NOR40081008","since":"2006-08-04","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Arbeitnehmer in Betrieben des öffentlichen Verkehrs**
@@ -866,7 +866,7 @@ Bezugnahme auf Richtlinien
 - 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40060433","since":"2004-12-31","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40081018","since":"2006-08-04","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -888,6 +888,8 @@ Bezugnahme auf Richtlinien
 (1p) § 19d Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 tritt mit 1. Juli 2004 in Kraft.
 (1q) § 18e, § 28 Abs. 1c und 2 sowie § 32 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2004 treten mit 1. Jänner 2005 in Kraft. Gleichzeitig tritt § 1 Abs. 2 Z 7 außer Kraft.
 (1r) Die §§ 13, 15d, 17 Abs. 2, 5 und 6, 17a, 17b sowie 28 Abs. 1b und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2004 treten mit 5. Mai 2005 in Kraft.
+(1s) Die §§ 6 Abs. 1, 9 Abs. 2, 3 und 5 Z 3, 13 Abs. 1, 13a Abs. 1, 13b, 13c, 14, 17a Abs. 1 und 3, 17c, 18 Abs. 1, 18e, 20, 23, 28 Abs. 5, 32 Z 1 und 6, 32b und 32c Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 1. Juli 2006 in Kraft. Mit diesem Zeitpunkt tritt § 13 Abs. 4 außer Kraft.
+(1t) Die §§ 13 Abs. 2 und 3, 13a Abs. 2 und 3, 14a, 15 bis 15f, 16 Abs. 1, 17 Abs. 6, 24 Z 3, 28 Abs. 1a bis 4 sowie § 33 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 11. April 2007 in Kraft. Mit diesem Zeitpunkt tritt § 13 Abs. 5 außer Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
