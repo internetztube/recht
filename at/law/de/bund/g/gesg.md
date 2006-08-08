@@ -90,7 +90,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40202117","since":"2006-01-02","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40202118","since":"2006-08-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
@@ -122,7 +122,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40077596","since":"2006-01-21","amended_by":"BGBl. I Nr. 13/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40081031","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
 
 Aufgaben der Agentur
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -130,10 +130,10 @@ Aufgaben der Agentur
 - 1. Untersuchung, Diagnose und Begutachtung im Zusammenhang mit Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten;
 - 2. Führung von Referenzzentralen und Erfassung und Beobachtung der epidemiologischen Situation betreffend übertragbare Krankheiten, Beratung und Unterstützung der zur Vollziehung von Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten zuständigen Behörden durch die Referenzzentralen, Vorbereitung der Erstellung eines österreichischen Zoonoseberichtes;
 - 3. Durchführung von mikrobiologisch-hygienischen, serologischen und physikalisch-chemischen Untersuchungen sowie Erhebung von Antibiotikaresistenzen und Immunitätsdaten;
-- 4. Qualitätssicherung, insbesondere durch die Erstellung von Qualitätskriterien für mikrobiologische Labors, durch die Validierung von in-vitro-Diagnostika und durch die Beurteilung der Sterilisation, Desinfektion und Reinigung von Medizinprodukten;
+- 4. Qualitätssicherung, insbesondere durch die Erstellung von Qualitätskriterien für mikrobiologische Labors;
 - 5. Verarbeitung von Badegewässerdaten;
-- 6. Untersuchung und Begutachtung von Proben gemäß dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG und der unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
-- 7. Untersuchung, Diagnose und Begutachtung im Sinne des Bundesgesetzes über die veterinärmedizinischen Bundesanstalten, BGBl. Nr. 563/1981, oder des Bienenseuchengesetzes, BGBl. Nr. 290/1988;
+- 6. Untersuchungen und Begutachtungen von Proben nach dem LMSVG 2006 und der unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
+- 7. Mitwirkung, Untersuchung, Diagnose und Begutachtung im Rahmen der Tierseuchen- und Zoonosenbekämpfung und Überwachung der Tiergesundheit sowie im Rahmen der Schlachttier und Fleischuntersuchung, veterinärmedizinische Untersuchungen von Proben und Materialien tierischer Herkunft sowie die Herstellung und Prüfung von Sera, Impfstoffen gegen Tierkrankheiten, Bakterienpräparaten, Hämoderivaten, Arzneimitteln und von Desinfektionsmitteln, Lagerung und In-Verkehr-Bringen von Sera und Impfstoffen gegen Tierkrankheiten;
 - 8. Untersuchung und Begutachtung von Saat- oder Pflanzgut oder Sorten von Saat- oder Pflanzgut im Sinne des Saatgutgesetzes 1997, des Pflanzgutgesetzes 1997 sowie des Sortenschutzgesetzes 2001;
 - 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes 1999;
 - 10. Untersuchung und Begutachtung von Düngemitteln, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln im Sinne des Düngemittelgesetzes 1994;
@@ -144,7 +144,7 @@ Aufgaben der Agentur
 - 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten.
 (3) Die Forschungs- und Informationstätigkeit der Agentur umfasst insbesondere folgende Aufgaben:
 - 1. die Beratung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, insbesondere Risikobewertung und Erstattung von Vorschlägen für das Risikomanagement im Sinne des 1. Hauptstückes;
-- 2. Ermittlung, Erarbeitung, Sammlung, Dokumentation und Weiterleitung von Erkenntnissen und Daten, die für die Sicherheit oder die Qualität der Ernährung oder die Verbrauchererwartung im Verkehr mit Lebensmitteln oder Futtermitteln, für die Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie im Zusammenhang mit der Vorsorge vor und der Bekämpfung von Krankheiten maßgeblich sind;
+- 2. Ermittlung, Erarbeitung, Sammlung, Dokumentation und Weiterleitung von Erkenntnissen und Daten, die für die Sicherheit oder die Qualität der Ernährung und ihrer gesundheitlichen Auswirkungen oder die Verbrauchererwartung im Verkehr mit Lebensmitteln oder Futtermitteln, für die Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie im Zusammenhang mit der Vorsorge vor und der Bekämpfung von Krankheiten maßgeblich sind;
 - 3. die Entwicklung, Prüfung und Verbesserung von Methoden, Verfahren, Untersuchungseinrichtungen, Maschinen, Geräten und Materialien;
 - 4. die Abgabe genereller Gutachten sowie die Erstellung von Prüfberichten und Gutachten im Einzelfall;
 - 5. Informationstätigkeit, insbesondere die Schaffung von Informationsmitteln, Fachstatistiken und die Veröffentlichung von Arbeitsergebnissen, anderen Beiträgen und Bildmaterial;
@@ -160,6 +160,14 @@ Aufgaben der Agentur
 - 4. Vertretung der fachlichen Stellungnahmen auf innerstaatlicher Ebene.
 (7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß §§ 6 und 6a und gemäß Abs. 1 bis 6 zulässt, gegenüber Dritten gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen erbringen. Im Bereich des Abs. 2 Z 13 dürfen Leistungen für Dritte nicht erbracht werden.
 (8) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in Abs. 1 bis 6 genannten Aufgaben erforderlich und im Sinne einer sparsamen und zweckmäßigen Verwaltungsführung gelegen ist, kann der Bundesminister für Gesundheit und Frauen der Agentur durch Verordnung weitere Aufgaben übertragen.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40081032","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
+
+Arbeitsprogramm zur Aufgabenwahrnehmung
+§ 8a. (1) Die Agentur hat dem Bundesminister für Gesundheit und Frauen und dem Bundesminister für Land- und Forstwirtschaft, Umwelt- und Wasserwirtschaft jährlich bis 30. Juni den Entwurf eines Arbeitsprogrammes zur Aufgabenwahrnehmung und die dafür vorgesehene Verwendung der Basiszuwendung (§ 12) vorzulegen. Das endgültige Arbeitsprogramm sowie die Verwendung der Basiszuwendung ist dann vom Bundesminister für Gesundheit und Frauen und vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bis 30. September jeden Jahres festzulegen und der Geschäftsführung zur Budgeterstellung zu übermitteln.
+(2) Der Bundesminister für Gesundheit und Frauen kann durch Verordnung, auf Vorschlag der Agentur den sachlichen und örtlichen Wirkungsbereich der Standorte zur Erfüllung der Aufgaben gemäß § 8 Abs. 2 Z 6 und 7 unter Bedachtnahme auf die Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit festlegen.
+(3) Der Bundesminister für Gesundheit und Frauen hat die Höhe der zu entrichtenden Entgelte für die durch Verwaltungsvorschriften vorgeschriebene Inanspruchnahme der Tätigkeiten gemäß § 8 Abs. 2 Z 6 und 7 auf Vorschlag der Agentur, der den Grundsatz der Vollkostendeckung berücksichtigt, in Form von Tarifen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Die Tarife sind von der Agentur im Internet auf der Home-Page der Agentur einschließlich des Datums der Veröffentlichung zu veröffentlichen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40068997","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
@@ -209,27 +217,20 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden Bunde
 (8) Zur Beratung der Agentur, des Bundesministers für Gesundheit und Frauen sowie des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in fachübergreifenden Angelegenheiten kann eine Konferenz der wissenschaftlichen Beiräte für Gesundheit und Ernährungssicherheit einberufen werden, in die jeder Beirat zwei Mitglieder entsendet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40069000","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40081033","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
 
 Bundesmittel
-§ 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6 und 8 Abs. 1, Abs. 2 Z 1 bis 12 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen,
-- 1. im Jahr 2002 eine Basiszuwendung in der Höhe von 33,0661 Millionen Euro,
-- 2. in den Jahren 2003 und 2004 eine Basiszuwendung in der Höhe von 56,6848 Millionen Euro jährlich,
-- 3. im Jahr 2005 eine Basiszuwendung in der Höhe von 55,9580 Millionen Euro,
-- 4. im Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und
-- 5. nach dem Jahr 2006 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich
-zu leisten.
-(2) Der Bund hat der Agentur im Jahr 2002 jeweils ein Siebentel, nach dem Jahr 2002 jeweils ein Zwölftel der Basiszuwendung zum ersten Tag jeden Monats im Voraus zu überweisen.
-(3) Der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft haben eine Bareinlage von insgesamt 14,5345 Millionen Euro, in die das Stammkapital von 1 Million Euro einzurechnen ist, bis zum 28. Mai 2002 einzubringen. Der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft werden ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen nach Maßgabe der wirtschaftlichen Entwicklung der Gesellschaft bis 31. Dezember 2004 eine weitere Bareinlage von bis zu 7,2673 Millionen Euro zu leisten.
-(3a) Der Bundesminister für Gesundheit und Frauen hat bis zum 31. Dezember 2005 eine Bareinlage von 2 Millionen Euro einzubringen.
-(4) Darüber hinaus hat der Bund der Agentur für die Rückzahlung zum 1. Juni 2002 bestehender Verbindlichkeiten aus der Bauträgerfinanzierung betreffend die in § 18 angeführten nachgeordneten Dienststellenbereiche für das Jahr 2002 5,3778 Millionen Euro, für das Jahr 2003 5,3778 Millionen Euro sowie für das Jahr 2004 6,0246 Millionen Euro, und zwar jeweils nach Maßgabe der Tilgungsfälligkeiten, zu leisten.
-(5) Zusätzlich zu der Zuwendung gemäß Abs. 1 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel, insbesondere auf Grund der Übertragung weiterer Aufgaben gemäß § 19 Abs. 2, die Erhöhung der Aufwendungen gemäß Abs. 1 unter der Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
-(6) Im Jahre 2004, jedoch längstens bis zum 30. Juni des genannten Jahres, ist die wirtschaftliche Entwicklung der Agentur anhand geeigneter von der Agentur vorzulegender Unterlagen zu überprüfen. Entsprechend dem Ergebnis der Bewertung der wirtschaftlichen Entwicklung, die durch den Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzunehmen ist, hat erforderlichenfalls eine Kürzung oder Erhöhung der Basiszuwendung zu erfolgen.
-(7) Die in den Abs. 1 bis 3, 4 und 6 genannten Beträge sind jeweils zur Hälfte vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und vom Bundesministerium für Gesundheit und Frauen zu tragen. Werden der Agentur gemäß § 8 Abs. 8 oder § 19 Abs. 2 weitere Aufgaben übertragen, so sind die damit verbundenen Aufwendungen durch das jeweils übertragende Bundesministerium zu tragen, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
-(8) Das Bundesministerium für Gesundheit und Frauen hat der Agentur nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel für Aufwendungen, die ihr mit der Erfüllung der im § 6a und § 8 Abs. 2 Z 13 bis 15 übertragenen Aufgaben entstehen, eine Leistungsabgeltung zu gewähren. Voraussetzung dafür ist, dass zwischen dem Bundesministerium für Gesundheit und Frauen und der Geschäftsführung der Agentur eine Leistungsvereinbarung über die Eckdaten der Leistungserfüllung abgeschlossen wird, und diese Leistungsvereinbarung auch erfüllt wird.
+§ 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6 und 8 Abs. 1, Abs. 2 Z 1 bis 12 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen, für das Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und ab dem Jahr 2007 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich zu leisten.
+(2) Der Bund hat der Agentur jeweils ein Zwölftel der Basiszuwendung zum ersten Tag jeden Monats im Voraus zu überweisen.
+(3) Die in den Abs. 1, 2 und 8 genannten Beträge sind bis zum Ablauf des 31. Dezember 2006 jeweils zur Hälfte vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und vom Bundesministerium für Gesundheit und Frauen zu tragen. Ab 1. Jänner 2007 sind diese Beträge zu 40 vH Teilen vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und zu 60 vH Teilen vom Bundesministerium für Gesundheit und Frauen zu tragen.
+(4) Das Bundesministerium für Gesundheit und Frauen hat der Agentur nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel für Aufwendungen, die ihr mit der Erfüllung der im § 6a und § 8 Abs. 2 Z 13 bis 15 übertragenen Aufgaben entstehen, eine Leistungsabgeltung zu gewähren. Voraussetzung dafür ist, dass zwischen dem Bundesministerium für Gesundheit und Frauen und der Geschäftsführung der Agentur eine Leistungsvereinbarung über die Eckdaten der Leistungserfüllung abgeschlossen wird, und diese Leistungsvereinbarung auch erfüllt wird.
+(5) Zusätzlich zu den Zuwendungen gemäß Abs. 1 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diesen Zweck vorgesehenen Mittel die Erhöhung von Aufwendungen gemäß Abs. 1 unter der Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
+(6) Werden der Agentur weitere Aufgaben gemäß § 8 Abs. 8 oder § 19 Abs. 2 übertragen, so sind die damit verbundenen Aufwendungen durch das jeweils übertragende Bundesministerium zu tragen, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
+(7) Werden Tätigkeiten im Auftrag des Eigentümers von der Agentur wahrgenommen, die über das jährlich festgelegte Arbeitsprogramm gemäß § 8a Abs. 1 hinausgehen, so sind die damit verbundenen Aufwendungen durch das jeweils übertragende bzw. beauftragende Bundesministerium zu tragen.
+(8) Im Jahre 2009, jedoch längstens bis zum 30. Juni des genannten Jahres, ist die wirtschaftliche Entwicklung der Agentur anhand geeigneter von der Agentur vorzulegender Unterlagen zu überprüfen. Entsprechend dem Ergebnis der Bewertung der wirtschaftlichen Entwicklung, die durch den Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzunehmen ist, hat erforderlichenfalls eine Kürzung oder Erhöhung der Basiszuwendung zu erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40069001","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40081034","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
 
 Personalregelungen für Bundesbedienstete
 § 13. (1)
@@ -247,6 +248,7 @@ sind mit 1. Juni 2002 der Agentur zur dauernden Dienstleistung zugewiesen, solan
 - 1. einer Bundesanstalt, die von einer Verordnung gemäß § 19 Abs. 2 erfasst ist, oder
 - 2. eines Bundesamtes, das von einer Verordnung gemäß § 19 Abs. 2 erfasst ist,
 können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2 in die Zentralstelle des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (Dienststelle) versetzt und der Agentur zur dauernden Dienstleistung zugewiesen werden, solange sie nicht einer anderen Dienststelle des Bundes zur dauernden Dienstleistung zugewiesen werden.
+(3a) Eine Verwendung der nach Abs. 1, 1a, 2, 2a und 3 zugewiesenen Beamten bei Einrichtungen, die der Kontrolle des Rechnungshofes unterliegen, ferner bei einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Agentur hervorgegangen ist oder durch die Agentur gegründet wurde, ist - ungeachtet eines allfälligen Bestehens oder einer allfälligen Veräußerung einer Beteiligung der Agentur an einem solchen Unternehmen – im Einvernehmen mit dem betroffenen Beamten ab 1. Jänner 2006 zulässig.
 (4) Bundesbeamte, die der Umweltbundesamt Gesellschaft mit beschränkter Haftung (UBA-GmbH) gemäß § 14 des Umweltkontrollgesetzes, BGBl. I Nr. 152/1998, zur dauernden Dienstleistung zugewiesen sind und
 - 1. die ausschließlich oder überwiegend Aufgaben besorgen, die in den Aufgabenbereich gemäß § 8 Abs. 2 Z 11 fallen oder
 - 2. die in der Außenstelle Salzburg ihren Dienst verrrichten,
@@ -323,7 +325,7 @@ Ausscheiden aus dem Dienstverhältnis
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40071753","since":"2005-12-29","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40081035","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
 
 Schlussbestimmungen
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -349,13 +351,14 @@ Schlussbestimmungen
 (19) Die Bestellung der Mitglieder und deren Stellvertreter des Bundesamtes für Sicherheit im Gesundheitswesen kann mit Wirksamkeit 1. Jänner 2006 bereits vor diesem Zeitpunkt erfolgen. Der Gebührentarif gemäß § 6a Abs. 6 kann bereits vor dem 1. Jänner 2006 erlassen werden, er ist jedoch frühestens mit diesem Zeitpunkt in Kraft zu setzen.
 (20) Die Geschäftsführung hat bis 1. Jänner 2006 ein im Hinblick auf die weiteren Aufgaben nach § 6a und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2005 ein ergänztes Unternehmenskonzept vorzulegen, das der Genehmigung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf. Dieses hat insbesondere die in § 10 Abs. 1 letzter Satz enthaltenen Elemente zu enthalten und vorzusehen, dass die Aufgaben nach § 8 Abs. 2 Z 13 bis 15 in einem eigenen Bereich zusammenzufassen sind, der unter der fachlichen Leitung einer fachlich geeigneten Person steht.
 (21) § 6a Abs. 4 letzter Satz, § 6a Abs. 5 letzter Satz, § 6a Abs. 6, § 8 Abs. 2 Z 13 bis 15 und § 18 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2005 treten mit 2. Jänner 2006 in Kraft.
+(22) § 6a Abs. 1, 4 und 8, § 8 Abs. 2 Z 4, 6 und 7, § 8 Abs. 3 Z 2, § 8a, § 12, § 13 Abs. 3a und § 20 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2006 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40069028","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 20","id":"NOR40081036","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
 
 Vollzugsklausel
-§ 20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs. 2 bis 5 nicht anderes bestimmen, der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar hinsichtlich des § 7 Abs. 2 zweiter Satz, Abs. 4 und Abs. 5 zweiter Satz sowie des § 12 Abs. 3 zweiter Satz im Einvernehmen mit dem Bundesminister für Finanzen.
-(2) Mit der Vollziehung der §§ 6a - hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft -, 8 Abs. 2 Z 1 bis 7 und Z 13 bis 15, 8 Abs. 8, 10 Abs. 2 zweiter Satz, 10 Abs. 3 Z 1, 11 Abs. 2, 3, 5a und 6, 13 Abs. 1 Z 2, Abs. 1a, Abs. 2a, Abs. 7a und Abs. 8a, 13 Abs. 14 zweiter Satz, 18 Abs. 1 und 1a und 19 Abs. 19 und 20 dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Frauen betraut.
+§ 20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs. 2 bis 5 nicht anderes bestimmen, der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar hinsichtlich des § 7 Abs. 2 zweiter Satz, Abs. 4 und Abs. 5 zweiter Satz im Einvernehmen mit dem Bundesminister für Finanzen.
+(2) Mit der Vollziehung der §§ 6a - hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft -, 8 Abs. 2 Z 1 bis 7 und Z 13 bis 15, 8 Abs. 8, 8a Abs. 2 und 3, 10 Abs. 2 zweiter Satz, 10 Abs. 3 Z 1, 11 Abs. 2, 3, 5a und 6, 13 Abs. 1 Z 2, Abs. 1a, Abs. 2a, Abs. 7a und Abs. 8a, 13 Abs. 14 zweiter Satz, 18 Abs. 1 und 1a und 19 Abs. 19 und 20 dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Frauen betraut.
 (3) Mit der Vollziehung der §§ 6 - hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen -, 8 Abs. 2 Z 8 bis 12, 10 Abs. 2 dritter Satz, 10 Abs. 3 Z 2, 11 Abs. 4, 5 und 7, 13 Abs. 1 Z 1, 13 Abs. 2, 13 Abs. 3, 13 Abs. 4, 13 Abs. 5, 13 Abs. 6, 13 Abs. 8, 13 Abs. 9, 13 Abs. 10, 13 Abs. 11, 13 Abs. 14 erster Satz, 18 Abs. 2 und 19 Abs. 2 dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-(4) Mit der Vollziehung der §§ 12 - ausgenommen § 12 Abs. 3 zweiter Satz -, 13 Abs. 13, 14 Abs. 1 dritter Satz, 14 Abs. 2 dritter Satz und 15 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Gesundheit und Frauen betraut.
+(4) Mit der Vollziehung der §§ 12, 13 Abs. 13, 14 Abs. 1 dritter Satz, 14 Abs. 2 dritter Satz und 15 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Gesundheit und Frauen betraut.
 (5) Mit der Vollziehung des § 10 Abs. 3 Z 3 ist der Bundesminister für Finanzen betraut.
