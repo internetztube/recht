@@ -92,10 +92,11 @@ sind bei der Einrichtung bzw. beim Betrieb von Schaubergwerken oder Fremdenbefah
 (2) Der Bundesminister für Wirtschaft und Arbeit kann die in Abs. 1 genannte Frist in begründeten Fällen um zwei Jahre verlängern, wenn ansonst ein unverhältnismäßig großer Eingriff in bestehende Rechte erfolgen würde.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40009025","since":"2001-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40081325","since":"2006-08-11","amended_by":"BGBl. II Nr. 298/2006"} -->
 
-Inkrafttreten
-§ 10. Diese Verordnung tritt mit 1. Jänner 2001 in Kraft.
+**Inkrafttreten**
+§ 10. (1) Diese Verordnung tritt mit 1. Jänner 2001 in Kraft.
+(2) Punkt 10 der Anlage zu § 3 in der Fassung der Verordnung BGBl. II Nr. 298/2006 tritt am 1. August 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40081326","since":"2006-08-01","amended_by":"BGBl. II Nr. 298/2006"} -->
