@@ -175,7 +175,7 @@ behandelt, so kann Österreich, unbeschadet der internationalen Verpflichtungen 
 (2) Die Genehmigungsbehörde stellt diese Daten der Kommission der Europäischen Gemeinschaften zur Erstellung eines Berichts über die Anwendung der Richtlinie 96/67/EG des Rates zur Verfügung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40026655","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40081283","since":"2006-08-12","amended_by":"BGBl. I Nr. 149/2006"} -->
 
 Inkrafttreten
 § 15. (1) Die Bestimmungen dieses Bundesgesetzes treten für
@@ -187,12 +187,14 @@ Inkrafttreten
 mit Ausnahme des § 3 Abs. 1 Z 2, mit 1. Jänner 1998 in Kraft.
 § 3 Abs. 1 Z 2 tritt für diese Flughäfen mit 1. Jänner 1999 in Kraft.
 (2) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
+(3) § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2006 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12158618","since":"1998-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40081284","since":"2006-08-12","amended_by":"BGBl. I Nr. 149/2006"} -->
 
-Geltungsbereich
-§ 16. Erreicht ein Flughafen eine der im § 15 genannten Frachtschwellen, jedoch nicht die entsprechende Fluggastschwelle, so sind die Bestimmungen betreffend die allein Fluggästen vorbehaltenen Abfertigungsdienste nicht anzuwenden.
+**Geltungsbereich**
+§ 16. (1) Die Bestimmung des § 3 Abs. 1 Z 2 ist für Flughäfen, die jährlich weniger als zwei Millionen Fluggäste oder jährlich weniger als 50 000 t Fracht zu verzeichnen haben, nicht anzuwenden.
+(2) Erreicht ein Flughafen eine der im § 15 genannten Frachtschwellen, jedoch nicht die entsprechende Fluggastschwelle, so sind die Bestimmungen betreffend die allein Fluggästen vorbehaltenen Abfertigungsdienste nicht anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12158619","since":"1998-01-01"} -->
