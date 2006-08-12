@@ -525,7 +525,7 @@ Begehung mit einer Geldstrafe bis zu 15 000 Euro zu bestrafen.
 (3) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40064756","since":"2005-06-10","amended_by":"BGBl. I Nr. 37/2005"} -->
+<!-- {"label":"§ 46","id":"NOR40080984","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **3. Teil**
 **In-Kraft-Treten, Übergangsrecht**
@@ -543,6 +543,7 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (7) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 tritt mit 23. September 2005 in Kraft.
 (8) Die §§ 6 Abs. 2 und 2a, 9 samt Überschrift, 10, 12 Abs. 4, 27a samt Überschrift, 42 erster Satz und 49 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2005 treten mit 1. Juli 2005 in Kraft. Eine Änderung der Zahlungsweise nach § 6 Abs. 2a kann erst für Beitragszeiträume nach dem 31. Dezember 2005 wirksam werden. Die §§ 10 und 27a sind auch auf Beitragszeiträume nach den §§ 6 und 7 anzuwenden, die vor dem In-Kraft-Treten dieses Bundesgesetzes begonnen haben. An jene Arbeitgeber, für die der Beginn des Arbeitsverhältnisses des Arbeitnehmers, für den der Arbeitgeber erstmalig Beiträge nach den §§ 6 oder 7 zu leisten hatte, vor dem 1. Jänner 2005 liegt, sind die Aufforderungsschreiben nach § 27a Abs. 1 bis spätestens 31. August 2005 zu versenden. Die Zuweisungen dieser Arbeitgeber zu einer MV-Kasse haben nach Verstreichen der Frist von drei Monaten nach § 27a Abs. 1, spätestens aber beginnend mit 1. Dezember 2005 zu erfolgen. Für das Jahr 2005 ist eine Meldung der Wirtschaftskammer Österreich im Sinne des § 27a Abs. 4 bis spätestens 31. Juli 2005, ein Antrag der MV-Kasse im Sinne des § 27a Abs. 4 bis spätestens 15. Juli 2005, zu übermitteln.
 (9) § 20 Abs. 4 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2005 tritt mit 1. Juli 2005 in Kraft.
+(10) § 30 Abs. 3 Z 8 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40033063","since":"2002-07-01"} -->
@@ -582,11 +583,11 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40062850","since":"2005-02-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40080985","since":"2006-08-12"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 8/2005, zu § 17, BGBl. I Nr. 100/2002)**
-Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
+**(Anm.: aus BGBl. I Nr. 141/2006, zu § 30, BGBl. I Nr. 100/2002)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
