@@ -130,9 +130,14 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40034458","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 12a","id":"NOR40081197","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
-§ 12a. Wird ein Fahrzeug, das gemäß § 1 Z 2 der gewerblichen Vermietung dient, nach Ablauf der Vermietung im Inland nachweisbar in das Ausland verbracht, dann wird die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland an den Vermieter vergütet. Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer und der Motornummer (des Motorcodes) des Fahrzeuges, für das die Vergütung beantragt wird.
+§ 12a. Wird ein Fahrzeug
+- - durch den Zulassungsbesitzer selbst nachweisbar ins Ausland verbracht
+- - nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweisbar ins Ausland verbracht oder
+- - durch einen befugten Fahrzeughändler nachweisbar ins Ausland verbracht bzw. geliefert,
+dann wird die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet.
+Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer und der Motornummer (des Motorcodes) des Fahrzeuges, für das die Vergütung beantragt wird.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40047783","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -160,7 +165,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur d
 (2) Die Befreiungen gemäß § 3 Z 3 sind nicht anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40078588","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40081199","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -170,6 +175,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur d
 (5) § 1 Z 3 letzter Satz und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1998, ist auf Vorgänge nach dem 1. Dezember 1997 anzuwenden.
 (6) § 3 Z 4 lit. c und d sind auf Vorgänge nach dem 31. Dezember 2003 anzuwenden. In diesen Fällen ist § 3 Z 4 lit. a nicht mehr anzuwenden.
 (7) § 13 Abs. 1 und 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. Jänner 2007 in Kraft.
+(8) § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2006 ist auf Vorgänge nach dem 31. Dezember 2006 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
