@@ -1992,19 +1992,19 @@ A. Ordentliche Rechtsmittel.
 § 268. Die entsendeten Mitglieder behalten ihr Mandat, auch wenn während der Amtsdauer die zur Entsendung berechtigten Berufsvertretungen in der zur Zeit der Entsendung bestandenen Zusammensetzung nicht mehr bestehen.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR40032020","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 270","id":"NOR40081200","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
-§270. (1) Die Geschäftsverteilung (§11 UFSG) hat festzulegen:
+§ 270. (1) Die Geschäftsverteilung (§ 11 UFSG) hat festzulegen:
 - 1. die Zuständigkeit der Vorsitzenden, wobei einem Vorsitzenden der Vorsitz in mehreren Senaten zugewiesen werden darf,
-- 2. welche (höchstens sieben) hauptberufliche Mitglieder des unabhängigen Finanzsenates dem Vorsitzenden je Senat zugewiesen sind, wobei eine Zuweisung zu mehreren Senaten zulässig ist,
+- 2. welche (höchstens neun) hauptberufliche Mitglieder des unabhängigen Finanzsenates dem Vorsitzenden je Senat zugewiesen sind, wobei eine Zuweisung zu mehreren Senaten zulässig ist,
 - 3. die Zuständigkeit der entsendeten Mitglieder, wobei diese Beisitzer mehreren Senaten angehören dürfen,
-- 4. für den Fall, dass der Vorsitzende selbst Referent (Abs.3) ist, das zweite hauptberufliche Mitglied des Berufungssenates.
-(2) In der Geschäftsverteilung sind weiters für den Fall der Verhinderung von Mitgliedern der Berufungssenate Regelungen über die Vertretung vorzusehen. Überdies ist zu regeln, wem die Entscheidung über Ablehnungsanträge (§278) obliegt.
-(3) Anlässlich der Vorlage (§276 Abs.6) oder des Einlangens der Berufung oder des Vorlageantrages hat der Vorsitzende für die Erledigung der Berufung unter Beachtung der Gleichmäßigkeit der Arbeitsbelastung und der Verwaltungsökonomie ein hauptberufliches Mitglied (Abs.1 Z2) oder sich selbst zum Referenten zu bestellen.
+- 4. für den Fall, dass der Vorsitzende selbst Referent (Abs. 3) ist, das zweite hauptberufliche Mitglied des Berufungssenates.
+(2) In der Geschäftsverteilung sind weiters für den Fall der Verhinderung von Mitgliedern der Berufungssenate Regelungen über die Vertretung vorzusehen. Überdies ist zu regeln, wem die Entscheidung über Ablehnungsanträge (§ 278) obliegt.
+(3) Anlässlich der Vorlage (§ 276 Abs. 6) oder des Einlangens der Berufung oder des Vorlageantrages hat der Vorsitzende für die Erledigung der Berufung unter Beachtung der Gleichmäßigkeit der Arbeitsbelastung und der Verwaltungsökonomie ein hauptberufliches Mitglied (Abs. 1 Z 2) oder sich selbst zum Referenten zu bestellen.
 (4) Rückwirkende Änderungen der Bestellung sind im Interesse der Gleichmäßigkeit der Arbeitsbelastung und im Fall der langandauernden Verhinderung des Referenten zulässig. Dies ist nur mit Zustimmung des Präsidenten des unabhängigen Finanzsenates und abgesehen vom Fall der langandauernden Verhinderung des Referenten weiters nur mit dessen Zustimmung zulässig.
 (5) Der Berufungssenat besteht aus folgenden vier Personen:
 - 1. der Vorsitzende,
-- 2. der Referent, wenn jedoch der Vorsitzende selbst Referent ist, ein weiteres hauptberufliches Mitglied (Abs.1 Z2),
+- 2. der Referent, wenn jedoch der Vorsitzende selbst Referent ist, ein weiteres hauptberufliches Mitglied (Abs. 1 Z 2),
 - 3. zwei entsendete Mitglieder, wobei je ein Mitglied von einer gesetzlichen Berufsvertretung selbständiger Berufe und von einer gesetzlichen Berufsvertretung unselbständiger Berufe entsendet sein muss.
 
 ## § 271
@@ -2038,15 +2038,17 @@ A. Ordentliche Rechtsmittel.
 §275. Entspricht eine Berufung nicht den im §250 Abs.1 oder Abs.2 erster Satz umschriebenen Erfordernissen, so hat die Abgabenbehörde dem Berufungswerber die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, dass die Berufung nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40043941","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 276","id":"NOR40081201","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
 §276. (1) Ist die Berufung weder zurückzuweisen (§273) noch als zurückgenommen (§85 Abs.2, §86a Abs.1, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären, so kann die Abgabenbehörde erster Instanz die Berufung nach Durchführung der etwa noch erforderlichen Ermittlungen durch Berufungsvorentscheidung erledigen und hiebei den angefochtenen Bescheid nach jeder Richtung abändern, aufheben oder die Berufung als unbegründet abweisen.
 (2) Gegen einen solchen Bescheid, der wie eine Entscheidung über die Berufung wirkt, kann innerhalb eines Monats der Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz gestellt werden (Vorlageantrag). Zur Einbringung eines solchen Antrages ist der Berufungswerber und ferner jeder befugt, dem gegenüber die Berufungsvorentscheidung wirkt.
 (3) Wird ein Vorlageantrag rechtzeitig eingebracht, so gilt ungeachtet des Umstandes, dass die Wirksamkeit der Berufungsvorentscheidung dadurch nicht berührt wird, die Berufung von der Einbringung des Antrages an wiederum als unerledigt. Bei Zurücknahme des Antrages gilt die Berufung wieder als durch die Berufungsvorentscheidung erledigt; dies gilt, wenn solche Anträge von mehreren hiezu Befugten gestellt wurden, nur für den Fall der Zurücknahme aller dieser Anträge.
 (4) Auf das Recht zur Stellung des Vorlageantrages ist in der Berufungsvorentscheidung hinzuweisen. §93 Abs.4 bis 6, §245 Abs.1 zweiter Satz und Abs.2 bis 4, §249 Abs.1, §255, §256 sowie §273 Abs.1 sind sinngemäß anzuwenden.
 (5) Eine zweite Berufungsvorentscheidung darf - außer wenn sie dem Berufungsbegehren vollinhaltlich Rechnung trägt - nur erlassen werden, wenn alle Parteien, die einen Vorlageantrag gestellt haben, zustimmen und die Antragsfrist für alle Antragsberechtigten abgelaufen ist. Die Zustimmung ist schriftlich oder zur Niederschrift (§87) zu erklären.
-(6) Die Abgabenbehörde erster Instanz hat die Berufung, über die eine Berufungsvorentscheidung nicht erlassen wurde oder über die infolge eines zeitgerechten Vorlageantrages von der Abgabenbehörde zweiter Instanz zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ohne unnötigen Aufschub der Abgabenbehörde zweiter Instanz vorzulegen. Die Abgabenbehörde erster Instanz hat die Parteien (§78) vom Zeitpunkt der Vorlage unter Anschluss einer Ausfertigung des Vorlageberichtes zu verständigen. Die Vorlage lässt das Recht zur Erlassung einer Berufungsvorentscheidung ebenso unberührt wie das Recht der Abgabenbehörde erster Instanz zur Erlassung von Bescheiden gemäß den §§85 Abs.2, 86a Abs.1, 256 Abs.3, 273, 274, 275 und 281. Die Abgabenbehörde erster Instanz hat die Abgabenbehörde zweiter Instanz unverzüglich von Berufungsvorentscheidungen, von das Berufungsverfahren abschließenden Erledigungen gemäß den §§85 Abs.2, 86a Abs.1, 256 Abs.3, 273, 274 und 275 sowie von Bescheiden gemäß §281 unter Anschluss einer Ausfertigung des Bescheides zu verständigen. Diese Pflicht zur Verständigung umfasst weiters Änderungen aller für die Entscheidung über die Berufung bedeutsamen tatsächlichen und rechtlichen Verhältnisse.
+(6) Die Abgabenbehörde erster Instanz hat die Berufung, über die eine Berufungsvorentscheidung nicht erlassen wurde oder über die infolge eines zeitgerechten Vorlageantrages von der Abgabenbehörde zweiter Instanz zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ohne unnötigen Aufschub der Abgabenbehörde zweiter Instanz vorzulegen. Die Abgabenbehörde erster Instanz hat die Parteien (§78) vom Zeitpunkt der Vorlage unter Anschluss einer Ausfertigung des Vorlageberichtes zu verständigen.
+Erfolgt innerhalb von zwei Monaten ab Einbringung der Berufung oder des Vorlageantrages bei der Abgabenbehörde erster Instanz weder eine das Berufungsverfahren abschließende Erledigung der Abgabenbehörde erster Instanz, noch eine Aussetzung der Berufung nach §281 oder eine Verständigung von der Vorlage der Berufung, so kann eine Partei (§78) bei der Abgabenbehörde zweiter Instanz eine Vorlageerinnerung einbringen. Diese wirkt wie eine Vorlage der Berufung durch die Abgabenbehörde erster Instanz, wenn sie die Bezeichnung des angefochtenen Bescheides und Angaben über die Einbringung der Berufung enthält.
 (7) Partei im Berufungsverfahren vor der Abgabenbehörde zweiter Instanz ist auch die Abgabenbehörde erster Instanz, deren Bescheid mit Berufung angefochten ist.
+(8) Sowohl die Vorlage als auch die Vorlageerinnerung lässt das Recht zur Erlassung einer Berufungsvorentscheidung ebenso unberührt wie das Recht der Abgabenbehörde erster Instanz zur Erlassung von Bescheiden gemäß den §§85 Abs.2, 86a Abs.1, 256 Abs.3, 273, 274, 275 und 281. In diesen Fällen hat die Abgabenbehörde erster Instanz die Abgabenbehörde zweiter Instanz unverzüglich von Berufungsvorentscheidungen, von das Berufungsverfahren abschließenden Erledigungen gemäß den §§85 Abs.2, 86a Abs.1, 256 Abs.3, 273, 274 und 275 sowie von Bescheiden gemäß §281 unter Anschluss einer Ausfertigung des Bescheides zu verständigen. Diese Pflicht zur Verständigung umfasst weiters Änderungen aller für die Entscheidung über die Berufung bedeutsamen tatsächlichen und rechtlichen Verhältnisse.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR40032026","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -2061,11 +2063,11 @@ A. Ordentliche Rechtsmittel.
 (3) Anträge nach Abs. 1 und Abs. 2 sind bei der Abgabenbehörde zweiter Instanz einzubringen. Die Gründe für die Ablehnung sind glaubhaft zu machen.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR40032028","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 279","id":"NOR40081202","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
-§279. (1) Im Berufungsverfahren haben die Abgabenbehörden zweiter Instanz die Obliegenheiten und Befugnisse, die den Abgabenbehörden erster Instanz auferlegt und eingeräumt sind.
-(2) Die Abgabenbehörden zweiter Instanz können notwendige Ergänzungen des Ermittlungsverfahrens auch durch Abgabenbehörden erster Instanz vornehmen lassen.
-(3) Der Referent (§270 Abs.3) kann die Parteien zur Erörterung der Sach- und Rechtslage sowie zur Beilegung des Rechtsstreits laden.
+§ 279. (1) Im Berufungsverfahren haben die Abgabenbehörden zweiter Instanz die Obliegenheiten und Befugnisse, die den Abgabenbehörden erster Instanz auferlegt und eingeräumt sind.
+(2) Die Abgabenbehörden zweiter Instanz können notwendige Ergänzungen des Ermittlungsverfahrens auch durch Abgabenbehörden erster Instanz vornehmen lassen. Den Abgabenbehörden erster Instanz kann eine angemessene Frist aufgetragen werden, innerhalb der die notwendigen Ergänzungen des Ermittlungsverfahrens durchzuführen sind.
+(3) Der Referent (§ 270 Abs. 3) kann die Parteien zur Erörterung der Sach- und Rechtslage sowie zur Beilegung des Rechtsstreits laden.
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR40062331","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
@@ -2080,13 +2082,13 @@ A. Ordentliche Rechtsmittel.
 (3) Von der Abgabenbehörde erster Instanz erlassene Aussetzungsbescheide (Abs. 1) verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Berufungsverfahrens beantragt.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40043942","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 282","id":"NOR40081203","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
 §282. (1) Die Entscheidung über Berufungen obliegt namens des Berufungssenates dem Referenten (§270 Abs.3), außer
 - 1. in der Berufung (§250), im Vorlageantrag (§276 Abs.2) oder in der Beitrittserklärung (§258 Abs.1) wird die Entscheidung durch den gesamten Berufungssenat beantragt oder
 - 2. der Referent verlangt, dass der gesamte Berufungssenat zu entscheiden hat.
 Ein Verlangen nach Z2 ist zulässig, wenn die zu entscheidenden Fragen besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweisen oder wenn der Entscheidung grundsätzliche Bedeutung zukommt. Ein solches Verlangen ist weiters zulässig, wenn die Verbindung von Berufungen, über die der gesamte Berufungssenat zu entscheiden hat, mit Berufungen, über die ansonsten der Referent namens des Berufungssenates zu entscheiden hätte, zu einem gemeinsamen Verfahren insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe (§97) der Entscheidung über die Berufung gestellt werden.
-(2) Obliegt die Entscheidung über Berufungen dem gesamten Berufungssenat (§270 Abs.5), so können die der Abgabenbehörde zweiter Instanz gemäß §279 Abs.1 und 2 eingeräumten Rechte zunächst vom Referenten ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§85 Abs.2 und §275) und von Aufträgen gemäß §86a Abs.1 sowie die Verfügung der Aussetzung der Entscheidung gemäß §281 Abs.1.
+(2) Obliegt die Entscheidung über Berufungen dem gesamten Berufungssenat (§270 Abs.5), so können die der Abgabenbehörde zweiter Instanz gemäß §279 Abs.1 und 2 eingeräumten Rechte zunächst vom Referenten ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§85 Abs.2 und §275), Gegenstandsloserklärungsbescheiden (§256 Abs.3) und von Aufträgen gemäß §86a Abs.1 sowie die Verfügung der Aussetzung der Entscheidung gemäß §281 Abs.1.
 (3) Berichtigungen (§293, §293b) und Aufhebungen (§300) der gemäß Abs.1 oder 2 ergangenen Bescheide obliegen dem Referenten, wenn jedoch der gesamte Berufungssenat entschieden hat, dem Berufungssenat.
 (4) Die gemäß Abs.1 oder 2 ergehenden Bescheide wirken wie Bescheide des gesamten Berufungssenates.
 
@@ -2149,9 +2151,9 @@ Ein Verlangen nach Z2 ist zulässig, wenn die zu entscheidenden Fragen besondere
 (2) Erledigungen des gesamten Berufungssenates (§ 270 Abs. 5) haben auch die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten. Sie sind vom Vorsitzenden des Berufungssenates zu unterfertigen.
 
 ## § 289
-<!-- {"label":"§ 289","id":"NOR40043945","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 289","id":"NOR40081204","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
-§289. (1) Ist die Berufung weder zurückzuweisen (§273) noch als zurückgenommen (§85 Abs.2, §86a Abs.1, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären, so kann die Abgabenbehörde zweiter Instanz die Berufung durch Aufhebung des angefochtenen Bescheides und allfälliger Berufungsvorentscheidungen unter Zurückverweisung der Sache an die Abgabenbehörde erster Instanz erledigen, wenn Ermittlungen (§115 Abs.1) unterlassen wurden, bei deren Durchführung ein anders lautender Bescheid hätte erlassen werden oder eine Bescheiderteilung hätte unterbleiben können. Im weiteren Verfahren sind die Behörden an die für die Aufhebung maßgebliche, im Aufhebungsbescheid dargelegte Rechtsanschauung gebunden. Durch die Aufhebung des angefochtenen Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung dieses Bescheides befunden hat.
+§289. (1) Ist die Berufung weder zurückzuweisen (§273) noch als zurückgenommen (§85 Abs.2, §86a Abs.1, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären, so kann die Abgabenbehörde zweiter Instanz die Berufung durch Aufhebung des angefochtenen Bescheides und allfälliger Berufungsvorentscheidungen unter Zurückverweisung der Sache an die Abgabenbehörde erster Instanz erledigen, wenn Ermittlungen (§115 Abs.1) unterlassen wurden, bei deren Durchführung ein anders lautender Bescheid hätte erlassen werden oder eine Bescheiderteilung hätte unterbleiben können. Im weiteren Verfahren sind die Behörden an die für die Aufhebung maßgebliche, im Aufhebungsbescheid dargelegte Rechtsanschauung gebunden. Durch die Aufhebung des angefochtenen Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung dieses Bescheides befunden hat. Soweit die Verjährung der Festsetzung einer Abgabe in einer Berufungsentscheidung (Abs.2) nicht entgegenstehen würde, steht sie auch nicht der Abgabenfestsetzung im den aufgehobenen Bescheid ersetzenden Bescheid der Abgabenbehörde erster Instanz entgegen; §209a gilt sinngemäß.
 (2) Außer in den Fällen des Abs.1 hat die Abgabenbehörde zweiter Instanz immer in der Sache selbst zu entscheiden. Sie ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung ihre Anschauung an die Stelle jener der Abgabenbehörde erster Instanz zu setzen und demgemäß den angefochtenen Bescheid nach jeder Richtung abzuändern, aufzuheben oder die Berufung als unbegründet abzuweisen.
 (3) Im Verfahren betreffend Bescheide, die Berufungsentscheidungen (Abs.2) abändern, aufheben oder ersetzen, sind die Behörden an die für die Berufungsentscheidung maßgebliche, dort dargelegte Rechtsanschauung gebunden.
 
@@ -2336,7 +2338,7 @@ eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 (3) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintritt der Versäumung befunden hat. Soweit die versäumte Handlung erst die Einleitung eines Verfahrens zur Folge gehabt hätte, ist durch die Bewilligung der Wiedereinsetzung die ursprünglich versäumte Handlung als rechtzeitig vorgenommen anzusehen.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR40032055","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 311","id":"NOR40081205","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
 **C. Entscheidungspflicht.**
 §311. (1) Die Abgabenbehörden sind verpflichtet, über Anbringen (§85) der Parteien ohne unnötigen Aufschub zu entscheiden.
@@ -2344,7 +2346,18 @@ eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 (3) Die Abgabenbehörde zweiter Instanz hat der Abgabenbehörde erster Instanz aufzutragen, innerhalb einer Frist bis zu drei Monaten ab Einlangen des Devolutionsantrages zu entscheiden und gegebenenfalls eine Abschrift des Bescheides vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht oder nicht mehr vorliegt. Die Frist kann einmal verlängert werden, wenn die Abgabenbehörde erster Instanz das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Entscheidung unmöglich machen.
 (4) Die Zuständigkeit zur Entscheidung geht erst dann auf die Abgabenbehörde zweiter Instanz über, wenn die Frist (Abs.3) abgelaufen ist oder wenn die Abgabenbehörde erster Instanz vor Ablauf der Frist mitteilt, dass keine Verletzung der Entscheidungspflicht vorliegt.
 (5) Devolutionsanträge sind abzuweisen, wenn die Verspätung nicht auf ein überwiegendes Verschulden der Abgabenbehörde erster Instanz zurückzuführen ist.
-(6) Für die Entscheidung über Devolutionsanträge sind die §§270 bis 272, 278, 279 sowie 282 bis 287 sinngemäß anzuwenden. Aufträge und Verlängerungen nach Abs.3 obliegen dem Referenten.
+(6) Für die Entscheidung über Devolutionsanträge sind die §§270 bis 272, 278, 279 sowie 282 bis 287 sinngemäß anzuwenden. Aufträge und Verlängerungen nach Abs.3 sowie Aufträge nach §311a Abs.2 obliegen dem Referenten.
+
+## § 311a
+<!-- {"label":"§ 311a","id":"NOR40081206","since":"2006-08-12"} -->
+
+§ 311a. (1) Der Devolutionsantrag hat zu enthalten:
+- a) die Bezeichnung der säumigen Abgabenbehörde;
+- b) die Darstellung des Inhaltes des unerledigten Antrages bzw. der Angelegenheit, in der eine Verpflichtung zur amtswegigen Erlassung eines Bescheides besteht;
+- c) die Angaben, die zur Beurteilung des Ablaufes der Frist des § 311 Abs. 2 notwendig sind.
+(2) Entspricht der Devolutionsantrag nicht den in Abs. 1 umschriebenen Erfordernissen, so hat die Abgabenbehörde zweiter Instanz dem Antragsteller die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, dass der Antrag nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
+(3) Die Frist des § 311 Abs. 3 erster Satz wird durch den Auftrag (Abs. 2) gehemmt. Die Hemmung beginnt mit dem Tag der Zustellung des Auftrages und endet mit Ablauf der Mängelbehebungsfrist oder mit dem früheren Tag des Einlangens der Mängelbehebung bei der Abgabenbehörde zweiter Instanz.
+(4) Ist wegen einer gleichen oder ähnlichen Rechtsfrage ein Antrag anhängig oder schwebt sonst vor einem Gericht oder einer Verwaltungsbehörde ein Verfahren, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung in der Angelegenheit, in der der Devolutionsantrag gestellt wurde, ist, so kann die Abgabenbehörde zweiter Instanz die Entscheidung über den Devolutionsantrag unter Mitteilung der hiefür maßgebenden Gründe aussetzen, sofern nicht überwiegende Interessen der Partei (§ 78) entgegenstehen. Während der Zeit der Wirksamkeit des Aussetzungsbescheides ist die Frist des § 311 Abs. 3 erster Satz gehemmt. Nach Beendigung des Verfahrens, das Anlass zur Aussetzung gegeben hat, ist das ausgesetzte Verfahren von Amts wegen fortzusetzen.
 
 ## § 312
 <!-- {"label":"§ 312","id":"NOR12044087","since":"1962-01-01"} -->
