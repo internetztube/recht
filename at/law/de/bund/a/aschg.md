@@ -163,7 +163,7 @@ language_status: "official"
 (9) Die Bestellung von Sicherheitsvertrauenspersonen berührt nicht die Verantwortlichkeit des Arbeitgebers für die Einhaltung der Arbeitnehmerschutzvorschriften. Den Sicherheitsvertrauenspersonen kann die Verantwortlichkeit für die Einhaltung von Arbeitnehmerschutzvorschriften nicht rechtswirksam übertragen werden. §§ 15 und 130 Abs. 4 gelten auch für Sicherheitsvertrauenspersonen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12108908","since":"1995-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40079663","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
 **Aufgaben und Beteiligung der Sicherheitsvertrauenspersonen**
 § 11. (1) Die Sicherheitsvertrauenspersonen haben in allen Fragen der Sicherheit und des Gesundheitsschutzes
@@ -177,7 +177,7 @@ language_status: "official"
 (2) Die Sicherheitsvertrauenspersonen sind bei Ausübung ihrer in diesem Bundesgesetz geregelten Aufgaben an keinerlei Weisungen gebunden.
 (3) Die Sicherheitsvertrauenspersonen sind berechtigt, in allen Fragen der Sicherheit und des Gesundheitsschutzes bei den Arbeitgebern sowie bei den dafür zuständigen Stellen die notwendigen Maßnahmen zu verlangen, Vorschläge für die Verbesserung der Arbeitsbedingungen zu erstatten und die Beseitigung von Mängeln zu verlangen.
 (4) Arbeitgeber sind verpflichtet, die Sicherheitsvertrauenspersonen in allen Angelegenheiten der Sicherheit und des Gesundheitsschutzes anzuhören.
-(5) Die Sicherheitsvertrauenspersonen sind vor der Bestellung und Abberufung von Sicherheitsfachkräften, von Arbeitsmedizinern sowie von für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständigen Personen zu informieren. Die beabsichtigte Bestellung oder Abberufung ist mit den Sicherheitsvertrauenspersonen zu beraten, außer wenn Belegschaftsorgane errichtet sind oder wenn die Bestellung oder Abberufung im Arbeitsschutzausschuß behandelt wird.
+(5) Die Sicherheitsvertrauenspersonen sind zur etwaigen Hinzuziehung externer Präventivdienste im Voraus zu hören und vor der Bestellung und Abberufung von Sicherheitsfachkräften, von Arbeitsmedizinern sowie von für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständigen Personen zu informieren. Die beabsichtigte Bestellung oder Abberufung ist mit den Sicherheitsvertrauenspersonen zu beraten, außer wenn Belegschaftsorgane errichtet sind oder wenn die Bestellung oder Abberufung im Arbeitsschutzausschuß behandelt wird.
 (6) Wenn keine Belegschaftsorgane errichtet sind, sind die Arbeitgeber verpflichtet,
 - 1. die Sicherheitsvertrauenspersonen bei der Planung und Einführung neuer Technologien zu den Auswirkungen zu hören, die die Auswahl der Arbeitsmittel oder Arbeitsstoffe, die Gestaltung der Arbeitsbedingungen und die Einwirkung der Umwelt auf den Arbeitsplatz für die Sicherheit und Gesundheit der Arbeitnehmer haben,
 - 2. die Sicherheitsvertrauenspersonen bei der Auswahl der persönlichen Schutzausrüstung zu beteiligen und
@@ -188,8 +188,10 @@ language_status: "official"
   - a) die Unterlagen betreffend die Erkenntnisse gemäß § 3 Abs. 2,
   - b) die Ergebnisse von Messungen betreffend gefährliche Arbeitsstoffe und Lärm sowie sonstiger Messungen und Untersuchungen, die mit dem Arbeitnehmerschutz im Zusammenhang stehen, und
   - c) die Aufzeichnungen betreffend Arbeitsstoffe und Lärm;
-- 3. die Sicherheitsvertrauenspersonen über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen unverzüglich zu informieren und
-- 4. die Sicherheitsvertrauenspersonen über Auflagen, Vorschreibungen und Bewilligungen auf dem Gebiet des Arbeitnehmerschutzes zu informieren.
+- 3. die Sicherheitsvertrauenspersonen über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen unverzüglich zu informieren,
+- 4. die Sicherheitsvertrauenspersonen über Auflagen, Vorschreibungen, Bewilligungen und behördliche Informationen auf dem Gebiet des Arbeitnehmerschutzes zu informieren und zu den Informationen, die sich aus den Schutzmaßnahmen und Maßnahmen zur Gefahrenverhütung ergeben, im Voraus anzuhören,
+- 5. die Sicherheitsvertrauenspersonen zu den Informationen über die Gefahren für Sicherheit und Gesundheit sowie über Schutzmaßnahmen und Maßnahmen zur Gefahrenverhütung im Allgemeinen und für die einzelnen Arten von Arbeitsplätzen bzw. Aufgabenbereichen im Voraus anzuhören,
+- 6. die Sicherheitsvertrauenspersonen zur Information der Arbeitgeber von betriebsfremden Arbeitnehmern über die in Z 5 genannten Punkte sowie über die für Erste Hilfe, Brandbekämpfung und Evakuierung gesetzten Maßnahmen, im Voraus anzuhören.
 (8) Werden auf Baustellen Arbeitnehmer mehrerer Arbeitgeber beschäftigt, hat bei der Anhörung und Beteiligung der Sicherheitsvertrauenspersonen eine angemessene Abstimmung zwischen diesen Arbeitgebern zu erfolgen, wenn dies angesichts des Ausmaßes des Risikos und des Umfanges der Baustelle erforderlich erscheint.
 
 ## § 12
@@ -229,11 +231,11 @@ language_status: "official"
 (5) Die Unterweisung kann auch schriftlich erfolgen. Erforderlichenfalls sind den Arbeitnehmern schriftliche Betriebsanweisungen und sonstige Anweisungen zur Verfügung zu stellen. Diese Anweisungen sind erforderlichenfalls am Arbeitsplatz auszuhängen. Abs. 4 zweiter und dritter Satz gilt auch für schriftliche Anweisungen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40026122","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40079664","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
 **Pflichten der Arbeitnehmer**
 § 15. (1) Arbeitnehmer haben die zum Schutz des Lebens, der Gesundheit und der Sittlichkeit nach diesem Bundesgesetz, den dazu erlassenen Verordnungen sowie behördlichen Vorschreibungen gebotenen Schutzmaßnahmen anzuwenden, und zwar gemäß ihrer Unterweisung und den Anweisungen des Arbeitgebers. Sie haben sich so zu verhalten, daß eine Gefährdung soweit als möglich vermieden wird.
-(2) Arbeitnehmer sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen des Arbeitgebers die Arbeitsmittel ordnungsgemäß zu benutzen und die ihnen zur Verfügung gestellte, diesem Bundesgesetz entsprechende persönliche Schutzausrüstung zweckentsprechend zu benutzen.
+(2) Arbeitnehmer sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen des Arbeitgebers die Arbeitsmittel ordnungsgemäß zu benutzen und die ihnen zur Verfügung gestellte, diesem Bundesgesetz entsprechende persönliche Schutzausrüstung zweckentsprechend zu benutzen und sie nach Benutzung an dem dafür vorgesehenen Platz zu lagern.
 (3) Arbeitnehmer dürfen Schutzeinrichtungen nicht entfernen, außer Betrieb setzen, willkürlich verändern oder umstellen, soweit dies nicht aus arbeitstechnischen Gründen, insbesondere zur Durchführung von Einstellungs-, Reparatur- oder Wartungsarbeiten, unbedingt notwendig ist. Sie sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen des Arbeitgebers die Schutzeinrichtungen ordnungsgemäß zu benutzen.
 (4) Arbeitnehmer dürfen sich nicht durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzen, in dem sie sich oder andere Personen gefährden können.
 (5) Arbeitnehmer haben jeden Arbeitsunfall, jedes Ereignis, das beinahe zu einem Unfall geführt hätte, und jede von ihnen festgestellte ernste und unmittelbare Gefahr für Sicherheit oder Gesundheit sowie jeden an den Schutzsystemen festgestellten Defekt unverzüglich den zuständigen Vorgesetzten oder den sonst dafür zuständigen Personen zu melden.
@@ -338,13 +340,13 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (4) Für Gebäude auf Baustellen, in denen Arbeitsplätze eingerichtet sind, gilt § 21 Abs. 1 bis 5. Für Räume auf Baustellen, in denen ständige Arbeitsplätze eingerichtet sind, wie Büros und Werkstätten, gilt § 22 Abs. 2 bis 7 und Abs. 8 erster und zweiter Satz. Für Räume auf Baustellen, in denen zwar keine ständigen Arbeitsplätze eingerichtet sind, in denen aber vorübergehend Arbeiten verrichtet werden, gilt § 23 Abs. 1 bis 5.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12115191","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 25","id":"NOR40079665","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
 **Brandschutz und Explosionsschutz**
 § 25. (1) Arbeitgeber müssen geeignete Vorkehrungen treffen, um das Entstehen eines Brandes und im Falle eines Brandes eine Gefährdung des Lebens und der Gesundheit der Arbeitnehmer zu vermeiden.
 (2) Arbeitgeber müssen geeignete Maßnahmen treffen, die zur Brandbekämpfung und Evakuierung der Arbeitnehmer erforderlich sind.
 (3) Es müssen ausreichende und geeignete Feuerlöscheinrichtungen und erforderlichenfalls Brandmelder und Alarmanlagen vorhanden sein. Die Feuerlöscheinrichtungen müssen gut sichtbar und dauerhaft gekennzeichnet sein.
-(4) Arbeitgeber haben erforderlichenfalls Personen zu bestellen, die für die Brandbekämpfung und Evakuierung der Arbeitnehmer zuständig sind. Eine ausreichende Anzahl von Arbeitnehmern muß mit der Handhabung der Feuerlöscheinrichtungen vertraut sein.
+(4) Arbeitgeber haben Personen zu bestellen, die für die Brandbekämpfung und Evakuierung der Arbeitnehmer zuständig sind. Eine ausreichende Anzahl von Arbeitnehmern muß mit der Handhabung der Feuerlöscheinrichtungen vertraut sein.
 (5) Wenn es wegen der besonderen Verhältnisse für einen wirksamen Schutz der Arbeitnehmer erforderlich ist, hat die zuständige Behörde die Aufstellung einer besonders ausgebildeten und entsprechend ausgerüsteten Brandschutzgruppe vorzuschreiben. Dies gilt nicht, wenn der Arbeitgeber auf Grund landesgesetzlicher Vorschriften eine Betriebsfeuerwehr eingerichtet hat.
 (6) Arbeitgeber müssen geeignete Vorkehrungen treffen, um Explosionen zu verhindern und die Folgen einer Explosion zu begrenzen.
 (7) Arbeitsstätten müssen erforderlichenfalls mit Blitzschutzanlagen versehen sein.
@@ -352,12 +354,12 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (9) Für Baustellen gelten Abs. 1 bis 4, 6 und 8 mit der Maßgabe, daß auch die Lage und die räumliche Ausdehnung der Baustelle sowie allfällige Unterkünfte und Behelfsbauten besonders zu berücksichtigen sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12108923","since":"1995-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40079666","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
 **Erste Hilfe**
 § 26. (1) Arbeitgeber müssen geeignete Vorkehrungen treffen, damit Arbeitnehmern bei Verletzungen oder plötzlichen Erkrankungen Erste Hilfe geleistet werden kann.
 (2) Es müssen ausreichende und geeignete Mittel und Einrichtungen für die Erste Hilfe samt Anleitungen vorhanden sein. Die Aufbewahrungsstellen der für die Erste Hilfe notwendigen Mittel und Einrichtungen müssen gut erreichbar sein sowie gut sichtbar und dauerhaft gekennzeichnet sein.
-(3) Werden in einer Arbeitsstätte von einem Arbeitgeber regelmäßig mindestens fünf Arbeitnehmer beschäftigt, sind in ausreichender Anzahl Personen zu bestellen, die für die Erste Hilfe zuständig sind. Diese Personen müssen über eine ausreichende Ausbildung für die Erste Hilfe verfügen. Es ist dafür zu sorgen, daß während der Betriebszeit entsprechend der Anzahl der in der Arbeitsstätte anwesenden Arbeitnehmer für die Erste Hilfe zuständige Personen in ausreichender Anzahl anwesend sind.
+(3) Es sind in ausreichender Anzahl Personen zu bestellen, die für die Erste Hilfe zuständig sind. Diese Personen müssen über eine ausreichende Ausbildung für die Erste Hilfe verfügen. Es ist dafür zu sorgen, daß während der Betriebszeit entsprechend der Anzahl der in der Arbeitsstätte anwesenden Arbeitnehmer für die Erste Hilfe zuständige Personen in ausreichender Anzahl anwesend sind.
 (4) Für die Erste Hilfe müssen Sanitätsräume vorgesehen sein, wenn in einer Arbeitsstätte regelmäßig mehr als 250 Arbeitnehmer beschäftigt werden oder wenn es wegen der besonderen Verhältnisse für eine rasche und wirksame Erste Hilfe erforderlich ist. Sanitätsräume müssen mit den erforderlichen Einrichtungen und Mitteln ausgestattet und leicht zugänglich sein. Sie müssen gut sichtbar und dauerhaft gekennzeichnet sein.
 (5) Bei Vorkehrungen und Maßnahmen gemäß Abs. 1 bis 4 sind die Art der Arbeitsvorgänge und Arbeitsverfahren, die Art und Menge der vorhandenen Arbeitsstoffe, die vorhandenen Einrichtungen und Arbeitsmittel, das Unfallrisiko, die Lage, Abmessungen und Nutzung der Arbeitsstätte sowie die Anzahl der in der Arbeitsstätte beschäftigten Arbeitnehmer zu berücksichtigen.
 (6) Für Baustellen gelten Abs. 1, 2 und 5 mit der Maßgabe, daß auch die Lage und die räumliche Ausdehnung der Baustelle besonders zu berücksichtigen sind, sowie Abs. 3. Sanitätsräume oder vergleichbare Einrichtungen sind vorzusehen, wenn dies auf Grund der Lage der Baustelle und der Anzahl der auf der Baustelle beschäftigten Arbeitnehmer notwendig ist. Für diese Sanitätseinrichtungen gilt Abs. 4 zweiter und dritter Satz.
@@ -964,13 +966,13 @@ Zu diesen Maßnahmen zählen insbesondere:
 (2) Für persönliche Schutzausrüstungen, die in Betrieben verwendet werden, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen und auf die die Gewerbeordnung 1994, BGBl. Nr. 194, nicht anzuwenden ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für öffentliche Wirtschaft und Verkehr getroffen werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40026466","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 73","id":"NOR40079667","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
 **Bestellung von Sicherheitsfachkräften**
-§ 73. (1) Arbeitgeber haben Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung kann erfüllt werden:
-- 1. durch Beschäftigung von Sicherheitsfachkräften im Rahmen eines Arbeitsverhältnisses (betriebseigene Sicherheitsfachkräfte) oder
+§ 73. (1) Arbeitgeber haben Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung ist gemäß folgender Z 1 oder, wenn ein Arbeitgeber nicht über entsprechend fachkundiges Personal verfügt, gemäß folgender Z 2 oder 3 zu erfüllen:
+- 1. durch Beschäftigung von Sicherheitsfachkräften im Rahmen eines Arbeitsverhältnisses (betriebseigene Sicherheitsfachkräfte),
 - 2. durch Inanspruchnahme externer Sicherheitsfachkräfte oder
 - 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums.
 (2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse gemäß § 74 nachweisen.
@@ -1062,17 +1064,16 @@ Zu diesen Maßnahmen zählen insbesondere:
 (8) Im Fall des Abs. 5 letzter Satz sind Begehungen im Sinne des Abs. 3 zusätzlich aus dem Erfordernis der spezifischen Aspekte von Sicherheit und Gesundheitsschutz der Lehrlinge oder der begünstigten Behinderten zu veranlassen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40026469","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 78","id":"NOR40079668","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
-**Sicherheitstechnische und arbeitsmedizinische Betreuung**
-**in Arbeitsstätten mit bis zu 50 Arbeitnehmern**
+**Sicherheitstechnische und arbeitsmedizinische Betreuung in Arbeitsstätten mit bis zu 50 Arbeitnehmern**
 § 78. (1) Die sicherheitstechnische Betreuung in Arbeitsstätten mit bis zu 50 Arbeitnehmern kann erfolgen:
 - 1. durch Bestellung von Sicherheitsfachkräften gemäß § 73,
-- 2. durch Inanspruchnahme eines Präventionszentrums des zuständigen Trägers der Unfallversicherung gemäß § 78a, sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt, oder
+- 2. durch Inanspruchnahme eines Präventionszentrums des zuständigen Trägers der Unfallversicherung gemäß § 78a, sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt und nicht über entsprechend fachkundiges Personal zur Beschäftigung betriebseigener Sicherheitsfachkräfte (§ 73 Abs. 1 Z 1) verfügt, oder
 - 3. durch den Arbeitgeber selbst nach Maßgabe des § 78b (Unternehmermodell).
 (2) Die arbeitsmedizinische Betreuung in Arbeitsstätten mit bis zu 50 Arbeitnehmern kann erfolgen:
 - 1. durch Bestellung von Arbeitsmedizinern gemäß § 79 oder
-- 2. durch Inanspruchnahme eines Präventionszentrums des zuständigen Trägers der Unfallversicherung gemäß § 78a, sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt.
+- 2. durch Inanspruchnahme eines Präventionszentrums des zuständigen Trägers der Unfallversicherung gemäß § 78a, sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt und nicht über entsprechend fachkundiges Personal zur Beschäftigung betriebseigener Arbeitsmediziner (§ 79 Abs. 1 Z 1) verfügt.
 (3) Abs. 1 Z 2 und Abs. 2 Z 2 gelten nicht, wenn ein Präventionszentrum die Betreuung gemäß § 78a Abs. 2 letzter Satz ablehnt. Abs. 1 Z 3 gilt nicht, wenn der Arbeitgeber zweimal rechtskräftig gemäß § 130 Abs. 1 Z 27b bestraft wurde.
 (4) Die Arbeitgeber haben die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, von ihrer Absicht, für eine Arbeitsstätte ein Präventionszentrum in Anspruch zu nehmen oder die sicherheitstechnische Betreuung selbst durchzuführen, zu informieren und mit ihnen darüber zu beraten.
 
@@ -1112,11 +1113,11 @@ Zu diesen Maßnahmen zählen insbesondere:
 (4) Soweit ein Arbeitgeber über sonstige Ausbildungsnachweise auf den in Abs. 2 Z 1 angeführten Gebieten verfügt, kann der zuständige Träger der Unfallversicherung diese Ausbildungsnachweise als gänzlichen oder teilweisen Ersatz für die Ausbildung nach Abs. 3 anerkennen. In diesem Fall sind die Kenntnisse nach Abs. 2 Z 1 durch eine den Richtlinien des zuständigen Trägers der Unfallversicherung entsprechende Prüfung durch eine Ausbildungseinrichtung nach Abs. 2 Z 2 zu bescheinigen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40026471","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 79","id":"NOR40079669","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
 **Bestellung von Arbeitsmedizinern**
-§ 79. (1) Arbeitgeber haben Arbeitsmediziner zu bestellen. Diese Verpflichtung kann erfüllt werden:
-- 1. durch Beschäftigung von geeigneten Ärzten im Rahmen eines Arbeitsverhältnisses (betriebseigene Arbeitsmediziner) oder
+§ 79. (1) Arbeitgeber haben Arbeitsmediziner zu bestellen. Diese Verpflichtung ist gemäß folgender Z 1 oder, wenn ein Arbeitgeber nicht über entsprechend fachkundiges Personal verfügt, gemäß folgender Z 2 oder 3 zu erfüllen:
+- 1. durch Beschäftigung von geeigneten Ärzten im Rahmen eines Arbeitsverhältnisses (betriebseigene Arbeitsmediziner),
 - 2. durch Inanspruchnahme externer Arbeitsmediziner oder
 - 3. durch Inanspruchnahme eines arbeitsmedizinischen Zentrums.
 (2) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt sind und eine vom Bundesminister für soziale Sicherheit und Generationen anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert haben.
@@ -1815,7 +1816,7 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 § 129. In jeder Arbeitsstätte ist ein Abdruck dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen. Diese Auflagepflicht gilt sinngemäß für jene Baustellen, die gemäß § 97 zu melden sind.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40026524","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 130","id":"NOR40079670","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
 **Strafbestimmungen**
 § 130. (1) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 € zu bestrafen ist, begeht, wer als Arbeitgeber entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
@@ -1855,23 +1856,19 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 - 30. eine Arbeitsstätte errichtet, betreibt oder ändert, ohne daß die erforderliche Arbeitsstättenbewilligung vorliegt,
 - 31. Meldepflichten verletzt.
 - 32. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(2) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 €
-zu bestrafen ist, begeht, wer als Arbeitgeber bescheidmäßige Vorschreibungen nach diesem Bundesgesetz nicht einhält.
-(3) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 €
-zu bestrafen ist, begeht, wer als Überlasser oder Beschäftiger die in diesem Bundesgesetz oder den dazu erlassenen Verordnungen vorgesehenen Verpflichtungen im Zusammenhang mit der Überlassung verletzt.
+(2) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 € zu bestrafen ist, begeht, wer als Arbeitgeber bescheidmäßige Vorschreibungen nach diesem Bundesgesetz nicht einhält.
+(3) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 € zu bestrafen ist, begeht, wer als Überlasser oder Beschäftiger die in diesem Bundesgesetz oder den dazu erlassenen Verordnungen vorgesehenen Verpflichtungen im Zusammenhang mit der Überlassung verletzt.
 (4) Eine Verwaltungsübertretung, die mit Geldstrafe bis 218 €, im Wiederholungsfall mit Geldstrafe bis 360 € zu bestrafen ist, begeht, wer als Arbeitnehmer trotz Aufklärung und nachweislich schriftlicher Aufforderung durch den Arbeitgeber oder das Arbeitsinspektorat entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
 - 1. entgegen der Unterweisung und den Anweisungen des Arbeitgebers Arbeitsmittel nicht ordnungsgemäß benutzt und dadurch eine Gefahr für andere Arbeitnehmer herbeiführt,
 - 2. vom Inbetriebnahme eines Arbeitsmittels nicht prüft, ob dieses offenkundige Mängel aufweist, oder sich bei Inbetriebnahme eines Arbeitsmittels nicht vergewissert, daß er sich selbst oder andere Arbeitnehmer nicht in Gefahr bringt,
-- 3. entgegen der Unterweisung und den Anweisungen des Arbeitgebers die zur Verfügung gestellte, diesem Bundesgesetz entsprechende, persönliche Schutzausrüstung nicht oder nicht zweckentsprechend verwendet,
+- 3. entgegen der Unterweisung und den Anweisungen des Arbeitgebers die zur Verfügung gestellte, diesem Bundesgesetz entsprechende, persönliche Schutzausrüstung nicht oder nicht zweckentsprechend verwendet oder sie nach Benutzung nicht an dem dafür vorgesehenen Platz lagert,
 - 4. eine Schutzeinrichtung entfernt, außer Betrieb setzt, willkürlich verändert oder umstellt oder entgegen der Unterweisung und den Anweisungen des Arbeitgebers eine Schutzeinrichtung nicht ordnungsgemäß benutzt,
 - 5. sich durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzt, indem er sich oder andere Personen in Gefahr bringt,
 - 6. die Meldepflicht betreffend Arbeitsunfälle, ernste und unmittelbare Gefahren oder Defekte verletzt.
-(5) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 €
-zu bestrafen ist, begeht, wer als Arbeitgeber/in
+(5) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 € zu bestrafen ist, begeht, wer als Arbeitgeber/in
 - 1. den nach dem 9. Abschnitt weitergeltenden Bestimmungen zuwiderhandelt, oder
 - 2. die nach dem 9. Abschnitt weitergeltenden bescheidmäßigen Vorschreibungen nicht einhält.
-(6) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 €
-zu bestrafen ist, begeht, wer
+(6) Eine Verwaltungsübertretung, die mit Geldstrafe von 145 € bis 7 260 €, im Wiederholungsfall mit Geldstrafe von 290 € bis 14 530 € zu bestrafen ist, begeht, wer
 - 1. ein sicherheitstechnisches Zentrum betreibt, ohne die Voraussetzungen nach § 75 Abs. 1 zu erfüllen,
 - 2. ein arbeitsmedizinisches Zentrum betreibt, ohne die Voraussetzungen nach § 80 Abs. 1 zu erfüllen,
 - 3. die Meldepflichten nach § 75 Abs. 2 oder § 80 Abs. 2 oder die Auskunftspflicht nach § 84 Abs. 4 verletzt.

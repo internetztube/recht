@@ -965,9 +965,9 @@ Organe der Arbeitnehmerschaft
 (2) Betriebsrat und Betriebsinhaber sind berechtigt, an ihre zuständigen kollektivvertragsfähigen Körperschaften das Ersuchen zu richten, einen Vertreter zur Teilnahme an diesen Beratungen zu entsenden, sofern über Betriebsänderungen oder ähnlich wichtige Angelegenheiten, die erhebliche Auswirkung auf die Arbeitnehmer des Betriebes haben, beraten werden soll. Betriebsinhaber und Betriebsrat haben einander gegenseitig rechtzeitig Mitteilung zu machen, um dem anderen Teil die Beiziehung seiner Interessenvertretung zu ermöglichen.
 
 ## § 92a
-<!-- {"label":"§ 92a","id":"NOR12109774","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 92a","id":"NOR40081246","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
 
-Arbeitsschutz
+**Arbeitsschutz**
 § 92a. (1) Der Betriebsinhaber hat den Betriebsrat in allen Angelegenheiten der Sicherheit und des Gesundheitsschutzes rechtzeitig anzuhören und mit ihm darüber zu beraten. Der Betriebsinhaber ist insbesondere verpflichtet,
 - 1. den Betriebsrat bei der Planung und Einführung neuer Technologien zu den Auswirkungen zu hören, die die Auswahl der Arbeitsmittel oder Arbeitsstoffe, die Gestaltung der Arbeitsbedingungen und die Einwirkung der Umwelt auf den Arbeitsplatz für die Sicherheit und Gesundheit der Arbeitnehmer haben,
 - 2. den Betriebsrat bei der Auswahl der persönlichen Schutzausrüstung zu beteiligen,
@@ -977,8 +977,10 @@ Arbeitsschutz
 - 2. dem Betriebsrat die Unterlagen betreffend die Erkenntnisse auf dem Gebiet der Arbeitsgestaltung zur Verfügung zu stellen,
 - 3. dem Betriebsrat die Ergebnisse von Messungen und Untersuchungen betreffend gefährliche Arbeitsstoffe und Lärm sowie die Ergebnisse sonstiger Messungen und Untersuchungen, die mit dem Arbeitnehmerschutz in Zusammenhang stehen, zur Verfügung zu stellen,
 - 4. dem Betriebsrat die Aufzeichnungen betreffend Arbeitsstoffe und Lärm zur Verfügung zu stellen,
-- 5. den Betriebsrat über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen unverzüglich zu informieren, und
-- 6. den Betriebsrat über Auflagen, Vorschreibungen und Bewilligungen auf dem Gebiet des Arbeitnehmerschutzes zu informieren.
+- 5. den Betriebsrat über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen unverzüglich zu informieren,
+- 6. den Betriebsrat über Auflagen, Vorschreibungen, Bewilligungen und behördliche Informationen auf dem Gebiet des Arbeitnehmerschutzes zu informieren und zu den Informationen, die sich aus den Schutzmaßnahmen und Maßnahmen zur Gefahrenverhütung ergeben, im Voraus anzuhören,
+- 7. den Betriebsrat zu den Informationen über die Gefahren für Sicherheit und Gesundheit sowie über Schutzmaßnahmen und Maßnahmen zur Gefahrenverhütung im Allgemeinen und für die einzelnen Arten von Arbeitsplätzen bzw. Aufgabenbereichen im Voraus anzuhören,
+- 8. den Betriebsrat zur Information der Arbeitgeber von betriebsfremden Arbeitnehmern über die in Z 7 genannten Punkte sowie über die für Erste Hilfe, Brandbekämpfung und Evakuierung gesetzten Maßnahmen, im Voraus anzuhören.
 (3) Der Betriebsinhaber hat mit dem Betriebsrat über die beabsichtigte Bestellung oder Abberufung von Sicherheitsfachkräften, Arbeitsmedizinern sowie von Personen zu beraten, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind, außer wenn die beabsichtigte Maßnahme im Arbeitsschutzausschuß behandelt wird. Der Betriebsrat hat das Recht, das Arbeitsinspektorat zu den Beratungen beizuziehen. Eine ohne Beratung mit dem Betriebsrat oder Behandlung im Arbeitsschutzausschuß vorgenommene Bestellung von Sicherheitsfachkräften und Arbeitsmedizinern ist rechtsunwirksam.
 (4) Der Betriebsrat kann seine Befugnisse nach Abs. 1 Z 1 bis 3 an die im Betrieb bestellten Sicherheitsvertrauenspersonen delegieren. Für die Beschlußfassung gilt § 68. Der Beschluß ist den Sicherheitsvertrauenspersonen sowie dem Betriebsinhaber unverzüglich mitzuteilen und wird erst mit deren Verständigung rechtswirksam.
 (5) Für die Beschlußfassung über die Entsendung von Arbeitnehmervertretern in den Arbeitsschutzausschuß und in den zentralen Arbeitsschutzausschuß gilt § 68.
