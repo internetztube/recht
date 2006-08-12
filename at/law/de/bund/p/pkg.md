@@ -1075,7 +1075,7 @@ Die Quartalsausweise haben erstmals zum 31. Dezember 2005 der durch Verordnung d
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40065520","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 51","id":"NOR40080980","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
 (2) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
@@ -1105,13 +1105,14 @@ Die Quartalsausweise haben erstmals zum 31. Dezember 2005 der durch Verordnung d
 (26) § 31 Abs. 1 und 2, § 31a und § 49 Z 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft.
 (27) § 25 Abs. 3, § 49 Z 18 lit. e und die Pos. VII. 3. und VIII.
 3. der Anlage 2 zu Artikel I, § 30 Formblatt A – Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft, Aktiva, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 24. September 2005 in Kraft.
+(28) § 23 Abs. 1 Z 3a lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40062649","since":"2005-02-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40080981","since":"2006-08-12"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 8/2005, zu den §§ 1, 2, 5, 7, 9, 11a, 11b, 15, 16a bis 19, 20, 23 bis 27, 30a, 32, 33, 33b bis 33f, 36, 43, 46 bis 47a, 49 bis 50, Anlagen 1 und 2, BGBl. Nr. 281/1990)**
-Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
+**(Anm.: aus BGBl. I Nr. 141/2006, zu § 23, BGBl. Nr. 281/1990)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061643","since":"2004-12-31"} -->
