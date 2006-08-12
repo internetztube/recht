@@ -128,10 +128,10 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (6) Die zur Einsicht aufgelegten Schätzungsergebnisse sind ein gesonderter Feststellungsbescheid im Sinne des § 185 der Bundesabgabenordnung (BGBl. Nr. 194/1961). Die Bekanntgabe dieser Feststellung gilt mit Ablauf des letzten Tages der Frist als erfolgt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12045067","since":"1970-08-07"} -->
+<!-- {"label":"§ 12","id":"NOR40081207","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
 
 § 12. (1) Im Rechtsmittelverfahren gegen die gemäß § 11 zur Einsichtnahme aufgelegten Schätzungsergebnisse gelten die für Rechtsmittel vorgesehenen Bestimmungen der Bundesabgabenordnung.
-(2) Vor der Entscheidung der Abgabenbehörde zweiter Instanz ist der Landesschätzungsbeirat zu hören.
+(2) Vor der Entscheidung der Abgabenbehörde zweiter Instanz ist der Landesschätzungsbeirat zu hören. Dies kann insoweit unterbleiben, wenn die Berufung zurückzuweisen ist (§ 273 BAO) oder als zurückgenommen zu erklären ist (§ 85 Abs. 2, § 86a Abs. 1, § 275 BAO) oder als gegenstandslos zu erklären ist (§ 256 Abs. 3, § 274 BAO).
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40072266","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
