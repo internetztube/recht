@@ -3181,6 +3181,72 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 § 103d. (1) § 24 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 ist auf hybrides Kapital anzuwenden, das bis zum 1. Mai 2001 ausgegeben wurde, dessen Bedingungen dem zu diesem Zeitpunkt geltenden internationalen Standard entsprochen haben und dessen Ausgabe und Bedingungen dem Bundesminister für Finanzen bis zu diesem Zeitpunkt mitgeteilt wurden; die Anrechenbarkeit gemäß § 24 Abs. 2 Z 1 ist unter diesen Voraussetzungen nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2001 auch dann gegeben, wenn die in § 24 Abs. 2 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 genannten Bedingungen nicht vollständig erfüllt werden.
 (2) Eine Einbeziehung von Aktivposten gemäß § 25 Abs. 11 Z 4 in die flüssigen Mittel zweiten Grades eines Kreditinstitutes darf vom 31. August bis zum 31. Dezember 2001 insoweit erfolgen, als das Kreditinstitut in diesem Zeitraum Wertpapiere zur Besicherung des Euro-Bargeldbestandes bei der Oesterreichischen Nationalbank hinterlegt hat.
 
+## § 103e
+<!-- {"label":"§ 103e","id":"NOR40081164","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
+
+§ 103e. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 gelten folgende Übergangsbestimmungen:
+- 1. (zu §§ 21a, 21c bis 21g):
+Ab Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 können Anträge auf Bewilligung gemäß §§ 21a, 21c bis 21f gestellt und Bewilligungen erteilt werden; ab diesem Zeitpunkt kann diesbezüglich auch das Verfahren gemäß § 21g angewendet werden.
+- 2. (zu § 21a Abs. 1):
+Stellt ein Kreditinstitut oder ein übergeordnetes Kreditinstitut für die Kreditinstitutsgruppe den Antrag, den auf internen Ratings basierenden Ansatz gemäß § 21a anzuwenden, im Zeitraum zwischen der Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 und dem 31. Dezember 2007, so kann das Modell mit Zustimmung der FMA auch ohne Vorliegen der besonderen Bewilligung gemäß § 21a angewendet werden, wenn folgende Voraussetzungen erfüllt sind:
+  - a) Das Kreditinstitut bestätigt im Wege einer Selbsteinschätzung, dass die Anforderungen des § 21a Abs. 1 Z 1 bis 9 erfüllt sind;
+  - b) es liegt ein positives Kurzgutachten der Oesterreichischen Nationalbank vor, wonach die Anforderungen gemäß § 21a Abs. 1 Z 2 erfüllt sind;
+  - c) es liegt gegebenenfalls ein positives Gutachten der Oesterreichischen Nationalbank vor, wonach die Anforderungen gemäß § 21a Abs. 8 erfüllt sind.
+Die vorläufige Zustimmung erlischt mit rechtskräftig erteilter Bewilligung gemäß § 21a, spätestens mit Ablauf des 31. Dezember 2009.
+- 3. (zu § 21a Abs. 1 Z 3):
+Bei Kreditinstituten oder bei Kreditinstitutsgruppen, die den auf internen Ratings basierenden Ansatz anwenden und den Antrag zur Anwendung dieses Ansatzes gemäß § 21a bis zum 31. Dezember 2009 stellen, ist ein Nachweis der Verwendung eigener Ratingsysteme von einem Jahr ausreichend. Dabei müssen die Anforderungen nach § 21a Abs. 1 im Wesentlichen erfüllt sein.
+- 4. (zu § 21a Abs. 1 Z 4):
+Bei Kreditinstituten oder bei Kreditinstitutsgruppen, die § 22b Abs. 8 anwenden und den Antrag zur Anwendung eigener Schätzungen der Verlustquote bei Ausfall und der Umrechnungsfaktoren bis zum 31. Dezember 2008 stellen, ist ein Nachweis der Nutzung der Schätzungen von zwei Jahren ausreichend. Dabei müssen die Anforderungen nach § 21a Abs. 1 im Wesentlichen erfüllt sein.
+- 5. (zu § 21b):
+Ab Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 kann die FMA das Bewilligungsverfahren für externe Rating-Agenturen gemäß § 21b durchführen, Verordnungen dazu erlassen und eine externe Rating-Agentur, die bereits von der zuständigen Behörde eines anderen Mitgliedstaates für diese Zwecke anerkannt wurde, ohne weitere Überprüfung anerkennen.
+- 6. (zu § 22 Abs. 1):
+  - a) Wendet ein Kreditinstitut oder eine Kreditinstitutsgruppe den auf internen Ratings basierenden Ansatz gemäß § 22b an, so hat das Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 folgende Prozentsätze des Betrages auszumachen, den das Kreditinstitut oder die Kreditinstitutsgruppe gemäß § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 als Mindesteigenmittelerfordernis halten müsste:
+    - aa) vom 1. Jänner 2007 bis zum 31. Dezember 2007 mindestens 95 vH,
+    - bb) vom 1. Jänner 2008 bis zum 31. Dezember 2008 mindestens 90 vH,
+    - cc) vom 1. Jänner 2009 bis zum 31. Dezember 2009 mindestens 80 vH,
+wobei die Berechnung auf Basis der Bemessungsgrundlage gemäß § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 zum 31. Dezember 2007, 31. Dezember 2008 und 31. Dezember 2009 zu erfolgen hat;
+  - b) Wendet ein Kreditinstitut oder eine Kreditinstitutsgruppe den fortgeschrittenen Ansatz gemäß § 22l an, so hat das Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 folgende Prozentsätze des Betrages auszumachen, den das Kreditinstitut oder die Kreditinstitutsgruppe gemäß § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 als Mindesteigenmittelerfordernis halten müsste:
+    - aa) vom 1. Jänner 2008 bis zum 31. Dezember 2008 mindestens 90 vH,
+    - bb) vom 1. Jänner 2009 bis zum 31. Dezember 2009 mindestens 80 vH,
+wobei die Berechnung auf Basis der Bemessungsgrundlage gemäß § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 zum 31. Dezember 2007, 31. Dezember 2008 und 31. Dezember 2009 zu erfolgen hat.
+- 7. (zu § 22 Abs. 2):
+Kreditinstitute und Kreditinstitutsgruppen können bis zum 31. Dezember 2007 weiterhin § 22 Abs. 2 bis 6 und die §§ 22a bis 22p in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 anwenden, wobei
+  - a) das Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 für das operationelle Risiko im Ausmaß jenes Hundertsatzes herabgesetzt wird, der dem Verhältnis zwischen dem Wert der Forderungen, für die gemäß § 22 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 gewichtete Forderungsbeträge ermittelt werden, und dem Gesamtwert seiner Forderungen entspricht;
+  - b) die Anlagen 1 und 2 zu § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 mit der Maßgabe anzuwenden sind, dass Kreditderivate als außerbilanzmäßige Geschäfte mit hohem Kreditrisiko zu klassifizieren sind;
+  - c) § 22c bis § 22f in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 keine Anwendung finden;
+  - d) § 22g und § 22h in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 keine Anwendung finden;
+  - e) die §§ 22n bis 22q in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 keine Anwendung finden;
+  - f) § 26 und § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 keine Anwendung finden;
+  - g) § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 anzuwenden ist;
+  - h) § 39 und § 39a in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 keine Anwendung finden;
+  - i) Verweise auf § 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 als Verweise auf § 22 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 gelten;
+  - j) die §§ 23, 24, 69 Abs. 2 und 3 und 70 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 keine Anwendung finden.
+Kreditinstitute, die im Zeitraum vom 1. Jänner bis 31. Dezember 2007 § 22 Abs. 2 bis 6 und die §§ 22a bis 22p in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 nicht mehr anwenden, haben dies der FMA und der Oesterreichischen Nationalbank zuvor schriftlich anzuzeigen. Für die Zwecke der Anwendung von § 22 Abs. 2 bis 6 und der §§ 22a bis 22p in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 sind auch die Begriffsbestimmungen gemäß § 2 Z 18 bis Z 21 und § 2 Z 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 weiter anzuwenden. Die in den §§ 22 Abs. 2 bis 6 und 22a bis 22p in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 enthaltenen Verweise gelten als Verweise auf die entsprechenden Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006.
+- 8. (zu § 22 Abs. 3):
+Die Bewertung nach internationalen Rechnungslegungsstandards für die Ordnungsnormenberechnung darf ab 1. Jänner 2008 erfolgen, sofern das Wahlrecht gemäß § 29a in Anspruch genommen wird und dies der FMA rechtzeitig gemäß Z 15 angezeigt wurde.
+- 9. (zu § 22a Abs. 4 Z 10):
+Die FMA kann bis zum 31. Dezember 2010 für die Bestimmung des besicherten Teils einer überfälligen Forderung auch solche Besicherungen als kreditrisikomindernd anerkennen, die nicht den Anforderungen gemäß § 22h Abs. 7 entsprechen, wenn diese Besicherungen banküblich und werthaltig sind und ihr Wert bestimmbar ist.
+- 10. (zu § 22b Abs. 8):
+Ab 1. Jänner 2007 können Anträge auf Bewilligung gemäß § 22b Abs. 8 gestellt und Bewilligungen erteilt werden; ab diesem Zeitpunkt kann diesbezüglich auch das Verfahren gemäß § 21g angewendet werden.
+- 11. (zu § 22b Abs. 9):
+Bis zum 31. Dezember 2017 können Kreditinstitute oder Kreditinstitutsgruppen, die den auf internen Ratings basierenden Ansatz gemäß § 22b anwenden, die Bemessungsgrundlage für das Kreditrisiko für jene Beteiligungspositionen, die sie am 31. Dezember 2007 halten, nach dem Kreditrisiko-Standardansatz gemäß § 22a ermitteln. Die Position bemisst sich nach der Anzahl der zum 31. Dezember 2007 gehaltenen Anteile und jeder weiteren unmittelbar aus diesem Besitz resultierenden Zunahme, solange diese nicht die Beteiligungsquote an diesem Unternehmen erhöht. Nicht erfasst sind Beteiligungspositionen insoweit, als
+  - a) sich durch einen Anteilserwerb die Beteiligungsquote an einem bestimmten Unternehmen erhöht hat oder
+  - b) diese zwar am 31. Dezember 2007 gehalten wurden, danach jedoch verkauft und anschließend wieder zurückgekauft wurden.
+- 12. (zu § 22p):
+Kreditinstitute, die ein vor dem 1. Jänner 2007 bewilligtes internes Modell („value at risk“) gemäß § 22p verwenden, welches bei der Modellierung des spezifischen Positionsrisikos in zinsbezogenen Finanzinstrumenten und Substanzwerten das Ereignisrisiko und das Ausfallsrisiko nicht erfasst, können bis zum 31. Dezember 2009 einen Zuschlag für das spezifische Positionsrisiko zu ihrem Mindesteigenmittelerfordernis gemäß § 22p Abs. 1 verwenden.
+- 13. (zu § 23 Abs. 14 Z 8):
+Bis zum 31. Dezember 2012 erfolgt der Abzug von Beteiligungen an Versicherungsunternehmen, Rückversicherungsunternehmen und Versicherungsholdinggesellschaften von der Summe der Eigenmittel nach § 23 Abs. 14 Z 1 bis 7.
+- 14. (zu § 27 Abs. 3):
+Bis zum 31. Dezember 2007 sind Großveranlagungen bei Kreditinstituten ungeachtet ihrer Laufzeit mit einem Gewicht von 20 vH anzusetzen. Bis zum 31. Dezember 2011 kann für die Zwecke von § 27 Abs. 3 Z 1 lit. q zweiter Halbsatz 100 vH des Marktwerts der betreffenden Immobilie anerkannt werden.
+- 15. (zu § 29a):
+Das Wahlrecht zur Anwendung der internationalen Rechnungslegungsstandards kann erstmals auf Geschäftsjahre angewendet werden, die nach dem 31. Dezember 2007 beginnen, wenn dies der FMA spätestens drei Monate vor Beginn dieses Geschäftsjahres angezeigt wurde.
+- 15a. (zu § 62 Z 15a):
+Der Ausschlussgrund des Fehlens einer Bescheinigung gemäß § 15 A-QSG ist erstmals auf die Bestellung von Bankprüfern für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen. Auf Bankprüfer, die sich nach § 4 Abs. 2 A-QSG in einem Abstand von jeweils sechs Jahren einer externen Qualitätsprüfung unterziehen müssen, ist § 62 Z 15a erstmalig für die Bestellung zum Bankprüfer für Geschäftsjahre, die nach dem 31. Dezember 2011 beginnen, anzuwenden.
+- 16. (zu § 74):
+Kreditinstitute, die vom Wahlrecht gemäß Z 7 Gebrauch machen, haben für die Dauer dieser Wahlrechtsausübung an Stelle des § 74 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 den § 74 Abs. 1 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 mit der Maßgabe anzuwenden, dass nur jene Meldungen zu übermitteln sind, die die Einhaltung der Bestimmungen der §§ 22 bis 27 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 und der hierzu erlassenen Verordnungen betreffen. An Stelle von § 74 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 ist in diesen Fällen § 74 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 weiter anzuwenden.
+- 17. (zu § 74 Abs. 3 und 4):
+Meldungen gemäß § 74 Abs. 4 sind erstmalig für das Kalenderjahr 2007 zu erstatten. Der gesonderte Ausweis der einzelnen Verpflichteten gemäß § 74 Abs. 3 Z 1 ist erstmalig auf Meldungen anzuwenden, die nach dem 31. Dezember 2007 zu erstatten sind.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3225,7 +3291,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40076177","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 107","id":"NOR40081166","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3282,6 +3348,9 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (48) § 61 Abs. 2, § 62 Z 4 und 6a und § 62a in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. § 62 Z 2 und § 63 Abs. 8 treten mit 1. Jänner 2006 außer Kraft.
 (49) § 21 Abs. 1 Z 3 und § 23 Abs. 5 fünfter Satz in der Fassung des BGBl. I Nr. 124/2005, treten mit 1. Jänner 2007 in Kraft. § 21 Abs. 1 Z 4 und § 23 Abs. 3 Z 1 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
 (50) § 1 Abs. 6 in der Fassung des BGBl. I Nr. 48/2006 tritt mit 1. Jänner 2007 in Kraft.
+(51) Die Gliederung, § 2 Z 3, § 2 Z 5, 5a und 5b, § 2 Z 6 lit. a, § 2 Z 7 lit. b, § 2 Z 9a und 9b, § 2 Z 11a und 11b, § 2 Z 15 und 16, § 2 Z 22 bis 24, § 2 Z 25 lit. b, § 2 Z 25a und 25b, § 2 Z 27, § 2 Z 34 und 35, § 2 Z 36, § 2 Z 37, § 2 Z 44 und 45, § 2 Z 57a bis 57e, § 2 Z 58, § 2 Z 60 bis 71, § 3 Abs. 1 Z 7, 9 und 10, § 3 Abs. 2, § 3 Abs. 3 Z 6, § 3 Abs. 4 Z 1 und 2, § 3 Abs. 4a, § 3 Abs. 6, § 3 Abs. 7 lit. c und d, § 4 Abs. 3 Z 3, § 4 Abs. 5 Z 1 bis 3, § 9 Abs. 1 und 6, § 10 Abs. 2 Z 4, § 10 Abs. 6, § 11 Abs. 1 und Abs. 2 Z 1, § 11 Abs. 4, § 13 Abs. 1, § 13 Abs. 2 Z 3 und 5, § 15 Abs. 5, § 17 Abs. 4, § 20 Abs. 2a, § 20 Abs. 8 Z 1, 3 und 5, § 21 Abs. 2, § 21a bis § 21g, § 22, § 22a, § 22b Abs. 1 bis 7 und 9 bis 11, § 22c bis § 22k, § 22m bis § 22q, § 23 Abs. 1, § 23 Abs. 3 Z 6, § 23 Abs. 6, § 23 Abs. 7 Z 5, § 23 Abs. 8 Z 1, § 23 Abs. 8a Z 1 und 3, § 23 Abs. 13 Z 1, Z 4a bis 4d und Z 6 lit. a, § 23 Abs. 14 Z 2, 4, 7 und 8, § 24 Abs. 1 und 3a, § 24a und § 24b, § 26 und § 26a, § 27 Abs. 1, 2 und 2a, § 27 Abs. 2c, § 27 Abs. 3 bis 3d, § 27 Abs. 4a, § 27 Abs. 5, § 27 Abs. 8, § 27 Abs. 9a und 9b, § 27 Abs. 11, § 29 Abs. 1 bis 3, § 29 Abs. 5 bis 8, § 30 Abs. 1 und 2, § 30 Abs. 4, § 30 Abs. 7, § 30 Abs. 9a, § 30 Abs. 10, § 39 Abs. 1 bis 2c und Abs. 4, § 39a, § 42 Abs. 4 Z 2, § 42 Abs. 4 Z 4 bis 6, § 44 Abs. 1, 2, 4, 5 und 7, § 60 Abs. 3, § 61 Abs. 2, § 62 Z 12, 13, 16 und 17, § 63 Abs. 1, § 63 Abs. 3, § 63 Abs. 4, § 63a Abs. 3, § 64 Abs. 1 Z 15, § 65 Abs. 3 und 4, § 69, § 69a Abs. 2, § 69b, § 70 Abs. 1, § 70 Abs. 4a, § 73 Abs. 1 Z 12, § 73 Abs. 1 Z 16 bis 19, § 73 Abs. 4, 4a und 5, § 74, § 77 Abs. 4, § 77 Abs. 5, § 77 Abs. 6a, § 77 Abs. 7, § 77 Abs. 8, § 77a Abs. 1 Z 1 und 2, § 77a Abs. 2 und 4, § 78 Abs. 1, § 79 Abs. 2, § 81 Abs. 3, § 83 Abs. 5, § 93a Abs. 1, § 98 Abs. 2 Z 2 und Z 11, § 99 Z 10 und Schlussteil, § 105 Abs. 4 und 5, die jeweiligen Überschriften zu den vorgenannten Bestimmungen, Anlage 1 zu § 22 Z 1 lit. j bis l, Anlage 1 zu § 22 Z 3 lit. b und c und Z 4 lit. a, die Überschrift von Anlage 2 zu § 22 und die Anlage 2 zu § 22 Z 1, 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 treten mit 1. Jänner 2007 in Kraft.
+(52) § 2 Z 18 bis 21, § 2 Z 38 und 39, § 2 Z 46 und 47, § 2 Z 50 bis 52, § 8, die Überschriften zu den früheren § 12 und § 14, § 25 Abs. 2, § 26b, § 27 Abs. 10, § 73 Abs. 6, § 103 Z 9 lit. a und d, 11a, 11d, 14, 15, 16, 17, 18, 18a, 19, 20a, 22, 22a, 25a, 28a, 30c, 31, 33, Anlage 1 zu § 22 Z 2 lit. c, Anlage 3 zu § 22 und die Anlage zu § 73 Abs. 6 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
+(53) § 22b Abs. 8, § 22l, § 29a, § 75 und die jeweiligen Überschriften zu den vorgenannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 treten mit 1. Jänner 2008 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3298,11 +3367,11 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40041813","since":"2003-06-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40081169","since":"2006-08-12"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 33/2003, zu Art. I § 5, BGBl. Nr. 532/1993)**
-Durch Art. 2 dieses Bundesgesetzes werden die Richtlinien 2002/13/EG (ABl. Nr. L 077 vom 20. 3. 2002, S 17) und 2002/83/EG (ABl. Nr. L 345 vom 19. 12. 2002, S 1) in österreichisches Recht umgesetzt.
+**(Anm.: aus BGBl. I Nr. 141/2006, zu den §§ 2, 3, 4, 9, 10, 11, 13, 15, 17, 20, 21, 21a bis 21g, 22, 22a bis 22q, 23, 24, 24a, 24b, 25, 26, 26a, 27, 29, 29a, 30, 39, 39a, 42, 44, 60, 61, 62, 63, 63a, 64, 65, 69, 69a, 69b, 70, 73, 74, 75, 77, 77a, 78, 79, 81, 83, 93a, 98, 99, 103, 103e, 105, Anlagen 1 und 2, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
