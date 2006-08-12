@@ -285,12 +285,13 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 17. Die FMA hat jede Aufsichtsmaßnahme zu ergreifen, die sie für erforderlich hält, um ein Umgehen der Branchenvorschriften durch die von ihr beaufsichtigten Unternehmen eines Finanzkonglomerats zu verhindern und gegen ein solches Vorgehen einzuschreiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40053606","since":"2005-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40081244","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **3. HAUPTSTÜCK**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
 § 18. (1) Dieses Bundesgesetzes tritt mit 1. Jänner 2005 in Kraft. Auf die aufsichtsbehördliche Prüfung der Jahresabschlüsse findet es für das nach dem 31. Dezember 2004 beginnende Geschäftsjahr erstmalig Anwendung.
 (2) Verordnungen auf Grund dieses Bundesgesetzes dürfen bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens auf Geschäftsjahre, die nach dem 31. Dezember 2004 beginnen, anzuwenden sein.
+(3) § 14 Abs. 3 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053607","since":"2005-01-01"} -->
@@ -303,7 +304,8 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 20. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40053588","since":"2005-01-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40081245","since":"2006-08-12"} -->
 
 **Artikel 1**
-Durch dieses Bundesgesetz wird die Richtlinie 2002/87/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2002 über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG des Europäischen Parlaments und des Rates (ABl. Nr. L 035 vom 11. 2. 2003, S. 1) in österreichisches Recht umgesetzt.
+**(Anm.: aus BGBl. I Nr. 141/2006, zu § 14, BGBl. I Nr. 70/2004)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
