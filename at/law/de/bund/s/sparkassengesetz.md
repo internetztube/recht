@@ -63,11 +63,11 @@ language_status: "official"
 (7) Die Abs. 3, 4 und 6 gelten sinngemäß auch für eine Änderung der Statuten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12057117","since":"1999-01-01","amended_by":"BGBl. I Nr. 184/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40081223","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
-Bildung und Erneuerung
+**Bildung und Erneuerung**
 § 6. (1) Die Statuten haben die Höchstanzahl der Vereinsmitglieder festzusetzen; die Mindestanzahl beträgt dreißig Vereinsmitglieder; die Summe der Vereinsmitglieder, die zugleich Arbeitnehmer der Sparkasse, der Sparkassen Aktiengesellschaft oder der Privatstiftung gemäß § 27a sind, darf ein Drittel der Anzahl der Vereinsmitglieder nicht überschreiten. Sinkt die Anzahl der Vereinsmitglieder unter die Mindestanzahl, hat die nächste Vereinsversammlung (§ 10 Abs. 1) die erforderlichen Maßnahmen zur Aufnahme weiterer Mitglieder zu treffen.
-(2) Vereinsmitglieder dürfen nur eigenberechtigte natürliche Personen sein. Ausgeschlossen sind Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1994, BGBl. Nr. 194/1994, von der Ausübung eines Gewerbes ausgeschlossen sind.
+(2) Vereinsmitglieder dürfen nur eigenberechtigte natürliche und juristische Personen sein. Ausgeschlossen sind Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1994, BGBl. Nr. 194/1994, von der Ausübung eines Gewerbes ausgeschlossen sind.
 (3) Die Mitgliedschaft erlischt bei Wegfall einer dieser Voraussetzungen, ferner durch Tod, Austritt oder Ausschluß.
 
 ## § 7
@@ -102,13 +102,13 @@ Bildung und Erneuerung
 - 10. die Zustimmung zur Auflösung einer Privatstiftung, die durch Umwandlung einer gemäß § 3 gegründeten Sparkasse (Vereinssparkasse) entstanden ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40020773","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40081224","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
-Abhalten der Vereinsversammlung
+**Abhalten der Vereinsversammlung**
 § 10. (1) Die ordentliche Vereinsversammlung ist einmal jährlich abzuhalten; außerordentliche Sitzungen sind einzuberufen, wenn dies unter Angabe von Gründen die FMA, der Sparkassenrat, der Vorstand der Sparkasse oder mindestens ein Fünftel der Vereinsmitglieder schriftlich verlangen.
 (2) Die Vereinsversammlung ist bei der konstituierenden Sitzung vom Vorsitzenden, der von den Gründungsmitgliedern aus ihrer Mitte zu wählen ist, sonst vom Vereinsvorsteher (Stellvertreter) mindestens zwei Wochen vor dem angegebenen Tag unter Angabe des Orts, der Zeit, des Zwecks und der Tagesordnung schriftlich einzuberufen; etwa vorliegende Wahlvorschläge sind bekanntzugeben. Wird auf Verlangen nicht binnen vier Wochen eine außerordentliche Sitzung abgehalten, so können die Antragsteller diese selbst einberufen.
 (3) Der Vereinsvorsteher oder einer seiner Stellvertreter führt den Vorsitz in der Vereinsversammlung; ist keiner von diesen anwesend, dann hat die Vereinsversammlung für diese Sitzung mit einfacher Mehrheit der abgegebenen Stimmen einen Vorsitzenden zu wählen.
-(4) Die Vereinsversammlung ist beschlußfähig, wenn alle Mitglieder ordnungsgemäß geladen und zumindest die Hälfte der Mitglieder anwesend ist. Trifft die zweite Voraussetzung zum festgesetzten Beginn einer Versammlung nicht zu, ist die Vereinsversammlung eine halbe Stunde nach diesem Zeitpunkt ohne Rücksicht auf die Anzahl der anwesenden Mitglieder beschlußfähig, sofern darauf in der Einladung hingewiesen worden ist.
+(4) Die Vereinsversammlung ist beschlußfähig, wenn alle Mitglieder ordnungsgemäß geladen und zumindest die Hälfte der Mitglieder anwesend ist. Trifft die zweite Voraussetzung zum festgesetzten Beginn einer Versammlung nicht zu, ist die Vereinsversammlung ohne Rücksicht auf die Anzahl der anwesenden Mitglieder beschlußfähig, sofern darauf in der Einladung hingewiesen worden ist.
 (5) Zu einem gültigen Beschluß ist die einfache Mehrheit der abgegebenen Stimmen erforderlich; Stimmenthaltung gilt nicht als Stimmabgabe. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Zu einem gültigen Beschluß gemäß § 9 Abs. 2 Z 1, 4, 6, 7, 8, 9 und 10 ist die Zweidrittelmehrheit der abgegebenen Stimmen erforderlich.
 (6) Über die Vereinsversammlung ist eine Niederschrift aufzunehmen und vom Vorsitzenden zu unterzeichnen. Sie hat insbesondere alle Teilnehmer und das Ergebnis der Abstimmungen zu enthalten.
 
@@ -255,41 +255,42 @@ Sparkassenrat
 (Anm.: Abs. 4 aufgehoben durch Art. I Z 26, BGBl. Nr. 326/1986.)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40051619","since":"2004-05-01","amended_by":"BGBl. I Nr. 45/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40081225","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
-Sparkassen-Prüfungsverband
-§ 24. (1) Der nach diesem Bundesgesetz zu errichtende Sparkassen-Prüfungsverband (Prüfungsverband) ist eine Körperschaft des öffentlichen Rechts mit dem Sitz in Wien. Dem Prüfungsverband gehören alle Sparkassen, Sparkassen Aktiengesellschaften und Privatstiftungen gemäß § 27a als seine ausschließlichen Mitglieder an; er hat den Zweck, eine Prüfungsstelle (§ 1 der Anlage zu § 24 - Prüfungsordnung) zur Vornahme der gesetzlichen Prüfungen nach Abs. 2 und jener Prüfungen zu unterhalten, deren Durchführung ihm nach anderen bundesgesetzlichen Bestimmungen aufgetragen oder ermöglicht ist. Die Prüfungsstelle hat darüber hinaus in Verbindung mit der Einlagensicherung gemäß § 93 BWG Aufgaben im Rahmen eines Früherkennungssystems der Sparkassen wahrzunehmen.
+**Sparkassen-Prüfungsverband**
+§ 24. (1) Der nach diesem Bundesgesetz zu errichtende Sparkassen-Prüfungsverband (Prüfungsverband) ist eine Körperschaft des öffentlichen Rechts mit Sitz in Wien. Dem Prüfungsverband gehören alle Sparkassen, Sparkassen Aktiengesellschaften und Privatstiftungen gemäß § 27a als seine ausschließlichen Mitglieder an; er hat den Zweck, eine Prüfungsstelle (§ 1 der Anlage zu § 24 – Prüfungsordnung) zur Durchführung von Prüfungen nach Abs. 2, sonstigen Prüfungen, prüfungsnahen Tätigkeiten und Prüfungen, die ihm nach anderen bundesgesetzlichen Bestimmungen aufgetragen sind, zu unterhalten. Die Prüfungsstelle hat darüber hinaus in Verbindung mit der Einlagensicherung gemäß § 93 BWG Aufgaben im Rahmen eines Früherkennungssystems der Sparkassen wahrzunehmen.
 (2) Prüfungen im Sinne dieses Bundesgesetzes sind:
 - 1. die Prüfung des Jahresabschlusses;
 - 2. Sonderprüfungen;
 - 3. Prüfungen gemäß § 2 Abs. 1 und 2a;
 - 4. Prüfungen gemäß § 27a Abs. 4 Z 7.
 (3) Die Mitglieder haben den gesamten Aufwand des Prüfungsverbands durch ausreichende Beiträge sowie durch Wert- und Zeitgebühren zu decken.
-(4) Die Höhe der Beiträge bestimmt sich nach der Bilanzsumme des einzelnen Mitglieds zum 31. Dezember des letzten Jahrs, für das sämtliche geprüften Bilanzen der Mitglieder vorliegen.
+(4) Die Höhe der Beiträge bestimmt sich nach der Bilanzsumme des einzelnen Mitglieds zum 31. Dezember des letzten Jahres, für das sämtliche geprüften Jahresabschlüsse der Mitglieder vorliegen.
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 15/2001)
-(6) Die Organe des Prüfungsverbands sind der Vorstand, der Verwaltungsrat und die Hauptversammlung.
-(7) Der Vorstand hat unter eigener Verantwortung die Geschäfte des Prüfungsverbandes zu führen und die Prüfungsstelle zu leiten. Der Vorstand besteht aus zwei oder drei Mitgliedern, die vom Verwaltungsrat für einen Zeitraum von fünf Jahren zu bestellen sind; wiederholte Bestellungen sind zulässig. Die Mitglieder des Vorstands müssen hauptberuflich beim Prüfungsverband tätig sein und die Erfordernisse des § 2 Abs. 2 der Prüfungsordnung erfüllen.
-(8) Dem Verwaltungsrat obliegen insbesondere:
-- 1. die Bestellung und Abberufung von Vorstandsmitgliedern; eine Abberufung ist unverzüglich vorzunehmen, wenn die Anstellungserfordernisse des § 2 Abs. 2 der Prüfungsordnung nicht mehr gegeben sind; eine Bestellung ist unverzüglich vorzunehmen, wenn der Vorstand aus weniger als zwei Mitgliedern besteht;
-- 2. die Beschlussfassung über die Geschäftsordnung einschließlich der Geschäftsverteilung des Vorstandes.
-(9) Maßnahmen der Geschäftsführung können dem Verwaltungsrat nicht übertragen werden. Die Satzung kann jedoch vorsehen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Verwaltungsrats durchgeführt werden dürfen.
-(10) Dem Verwaltungsrat gehören höchstens elf auf die Dauer von drei Jahren von der Hauptversammlung gewählte Mitglieder an; Wiederwahl ist zulässig.
-(11) Der Verwaltungsrat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Für einen gültigen Beschluß ist die einfache Mehrheit der abgegebenen Stimmen erforderlich. Für Beschlüsse gemäß Abs. 8 Z 1 ist eine Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich. Stimmenthaltung gilt nicht als Stimmabgabe.
+(6) Die Organe des Prüfungsverbands sind der Vorstand und die Hauptversammlung.
+(7) Der Vorstand hat unter eigener Verantwortung die Geschäfte des Prüfungsverbands zu führen und die Prüfungsstelle zu leiten. Der Vorstand besteht aus zwei oder drei Mitgliedern, die von der Hauptversammlung für einen Zeitraum von höchstens fünf Jahren zu bestellen sind; wiederholte Bestellungen sind zulässig. Die Mitglieder des Vorstands müssen hauptberuflich beim Prüfungsverband tätig sein und die Erfordernisse des § 2 Abs. 2 der Prüfungsordnung erfüllen.
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 141/2006)
+(9) Die Satzung hat vorzusehen, dass bestimmte Arten von Geschäften sowie die Bestellung von Prokuristen und die Beschlussfassung der Geschäftsordnung für den Vorstand einschließlich der Geschäftsverteilung der vorherigen Begutachtung durch den Beirat bedürfen. Im Falle der nicht uneingeschränkt positiven Begutachtung durch den Beirat darf der Vorstand das Geschäft bzw. die Maßnahme nur nach Zustimmung durch die Hauptversammlung durchführen. Maßnahmen der Geschäftsführung können dem Beirat nicht übertragen werden.
+(10) Der Beirat hat aus mindestens drei und maximal neun Mitgliedern zu bestehen. Die Mitglieder des Beirats sind durch die Hauptversammlung für einen Zeitraum von höchstens fünf Jahren zu wählen.
+(11) (Anm.: aufgehoben durch BGBl. I Nr. 141/2006)
 (12) Der Hauptversammlung obliegen insbesondere:
 - 1. die Feststellung und die Änderung der Satzung des Prüfungsverbandes;
 - 2. die Wahl des Vorsitzenden der Hauptversammlung und seiner Stellvertreter;
-- 3. die Wahl der Mitglieder des Verwaltungsrats;
+- 3. die Bestellung und Abberufung von Vorstandsmitgliedern; eine Abberufung ist unverzüglich vorzunehmen, wenn die Anstellungserfordernisse des § 2 Abs. 2 der Prüfungsordnung nicht mehr gegeben sind; eine Bestellung ist unverzüglich vorzunehmen, wenn der Vorstand aus weniger als zwei Mitgliedern besteht;
 - 4. die Festsetzung der Beiträge und der Gebührensätze;
-- 5. die Beschlußfassung über den jährlichen Voranschlag, den Tätigkeitsbericht und den Rechnungsabschluß des Prüfungsverbands sowie die Entlastung des Vorstands und des Verwaltungsrats.
-(13) Jede Sparkasse hat in der Hauptversammlung für je begonnene 7 Millionen Euro Bilanzsumme (Abs. 4) eine Stimme. Die Mitglieder üben das Stimmrecht durch einen schriftlich bevollmächtigten Vertreter aus, der Organmitglied der ihn entsendenden Sparkasse sein muß.
+- 5. die Beschlussfassung über den jährlichen Voranschlag, den Tätigkeitsbericht und den Rechnungsabschluss des Prüfungsverbands sowie die Entlastung des Vorstands;
+- 6. die Einrichtung eines Nominierungsausschusses zur Vorbereitung der Wahl der Mitglieder des Vorstandes sowie des Beirats;
+- 7. die Bestellung und Abberufung der Mitglieder des Beirats;
+- 8. die Beschlussfassung in Angelegenheiten gemäß § 24 Abs. 9.
+(13) Jede Sparkasse, Sparkassen-Aktiengesellschaft und Privatstiftung gemäß § 27a hat in der Hauptversammlung für je begonnene 10 Millionen Euro Bilanzsumme eine Stimme. Das Stimmrecht steht dem Sparkassenrat der Sparkasse, dem Aufsichtsrat der Sparkassen-Aktiengesellschaft und dem Aufsichtsrat der Privatstiftung zu. Ist bei einer Privatstiftung kein Aufsichtsrat eingerichtet, so steht das Stimmrecht dem Vorstand der Privatstiftung zu. Das Stimmrecht ist jeweils durch einen schriftlich bevollmächtigten Vertreter des nach Gesetz oder Satzung zuständigen Aufsichtsorganes bzw. des Vorstandes der Privatstiftung für den Fall, dass kein Aufsichtsrat eingerichtet ist, auszuüben.
 (14) Die ordnungsgemäß einberufene Hauptversammlung ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist und diese insgesamt mindestens über die Hälfte der gemäß Abs. 13 ermittelten Stimmen verfügen. Ist dies nicht der Fall, so beginnt die Hauptversammlung erst eine Stunde nach dem in der Einberufung festgesetzten Zeitpunkt. Sie ist dann ohne Rücksicht auf die Anzahl der Mitglieder und Stimmen beschlußfähig, sofern in der Einberufung auf diesen Umstand hingewiesen wurde. Die Hauptversammlung faßt ihre Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen; Stimmenthaltung gilt nicht als Stimmabgabe. Bei Stimmengleichheit gilt der Antrag als abgelehnt. Für Beschlüsse gemäß Abs. 12 Z 1 und 2 ist eine Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich.
-(15) Der Bundesminister für Finanzen hat beim Prüfungsverband einen Staatskommissär (Stellvertreter) zu bestellen, der zu allen Sitzungen des Verwaltungsrats und der Hauptversammlung zeitgerecht schriftlich zu laden ist; § 29 ist sinngemäß anzuwenden.
+(15) Der Bundesminister für Finanzen hat beim Prüfungsverband einen Staatskommissär (Stellvertreter) zu bestellen, der zu allen Sitzungen des Beirats und der Hauptversammlung zeitgerecht schriftlich einzuladen ist. § 29 ist mit der Maßgabe anzuwenden, dass dem Staatskommissär (Stellvertreter) im Beirat kein Einspruchsrecht zukommt.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40020782","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 24a","id":"NOR40081226","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
-Aufsicht über den Sparkassen-Prüfungsverband
-§ 24a. (1) Bestellungen und Abberufungen von Vorstandsmitgliedern des Prüfungsverbandes gemäß § 24 Abs. 8 Z 1 bedürfen der Bewilligung des Bundesministers für Finanzen. Erfolgt eine Abberufung oder Bestellung von Vorstandsmitgliedern des Prüfungsverbandes bei Vorliegen der Voraussetzungen des § 24 Abs. 8 Z 1 nicht innerhalb von drei Monaten, so hat der Bundesminister für Finanzen die Abberufung oder Bestellung vorzunehmen.
+**Aufsicht über den Sparkassen-Prüfungsverband**
+§ 24a. (1) Bestellungen und Abberufungen von Vorstandsmitgliedern des Prüfungsverbandes gemäß § 24 Abs. 12 Z 3 bedürfen der Bewilligung des Bundesministers für Finanzen. Erfolgt eine Abberufung oder Bestellung von Vorstandsmitgliedern des Prüfungsverbandes bei Vorliegen der Voraussetzungen des § 24 Abs. 8 Z 1 nicht innerhalb von drei Monaten, so hat der Bundesminister für Finanzen die Abberufung oder Bestellung vorzunehmen.
 (2) Die Feststellung und die Änderung der Satzung des Prüfungsverbandes gemäß § 24 Abs. 12 Z 1 bedarf der Bewilligung des Bundesministers für Finanzen.
 (3) Der Prüfungsverband unterliegt der Aufsicht des Bundesministers für Finanzen, dem auf Verlangen jederzeit alle Unterlagen vorzulegen und Auskünfte zu erteilen sind sowie in die Bücher und Schriften Einsicht zu gewähren ist.
 
@@ -450,6 +451,13 @@ im § 13 Abs. 4, § 25 Abs. 4, § 26 Abs. 1 und 2 sowie § 27 Abs. 4 und 8 wird 
 im § 2 Abs. 1, § 17 Abs. 3 und 5, § 18 Abs. 4 und § 39 Abs. 3 werden die Worte „des gesamten Unternehmens“ oder „gesamtes Unternehmen“ durch die Worte „des Unternehmens“ oder „Unternehmens“ ersetzt;
 in § 2 Abs. 1 entfällt der Klammerausdruck „(§ 8a KWG)“, in § 17 Abs. 3 und 5, § 18 Abs. 4 und § 79 Abs. 3 (Anm.: richtig: § 39 Abs. 3) wird der Verweis auf „§ 8a“ durch „§ 92 BWG“ ersetzt; im § 22 Abs. 2 werden die Verweise auf „§ 12 Abs. 2 KWG“ durch „§ 22 Abs. 1 BWG“ und die Ausdrücke „das Haftkapital“ durch „die Eigenmittel“ ersetzt.
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40081229","since":"2006-08-12"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 141/2006, zu den §§ 6, 10, 24 und 24a, sowie §§ 1 und 2 (Prüfungsordnung für Sparkassen), BGBl. Nr. 64/1979)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160536","since":"1987-01-01"} -->
 
@@ -461,16 +469,17 @@ Die dem § 24 Sparkassengesetz entsprechende Satzung des Sparkassen-Prüfungsver
 Wird der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestellte Leiter der Prüfungsstelle oder sein Stellvertreter Vorstandsmitglied gemäß § 24 Abs. 6 bis 8 Sparkassengesetz, so ist die Voraussetzung der Fachprüfung für Wirtschaftsprüfer und Steuerberater (§ 2 Abs. 2 der Prüfungsordnung) nicht erforderlich; dies gilt auch für Wiederbestellungen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40181574","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40181575","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Anlage zu § 24**
 **PRÜFUNGSORDNUNG FÜR SPARKASSEN**
 § 1. (1) Die Prüfungsstelle hat die ihr übertragenen Prüfungen (§ 24 Abs. 1 Sparkassengesetz) durchzuführen. Sie kann sich hiebei auf Antrag der Sparkasse der Mitwirkung eines Wirtschaftsprüfers bedienen.
-(2) Die Prüfungsstelle hat Richtlinien für den Jahresabschluß und für den Konzernabschluß der Sparkassen sowie Dienstanweisungen für die Prüfer aufzustellen.
+(2) Die Prüfungsstelle hat durch geeignete organisatorische Maßnahmen für eine ordnungsgemäße Durchführung der Abschlussprüfungen Sorge zu tragen.
 (3) Die Prüfungsstelle hat die ihr satzungsmäßig übertragenen Verwaltungsaufgaben des Prüfungsverbands zu erfüllen.
-(4) Die Prüfungsstelle ist in allen Prüfungsangelegenheiten vom Verwaltungsrat und von der Hauptversammlung des Prüfungsverbands unabhängig; sie ist nur dem Bundesminister für Finanzen verantwortlich.
+(4) Die Prüfungsstelle ist in allen Prüfungsangelegenheiten von der Hauptversammlung und vom Beirat des Prüfungsverbands unabhängig; sie ist nur dem Bundesminister für Finanzen verantwortlich.
 § 2. (1) Der Vorstand ist für die ordnungs- und fristgemäße Durchführung der Prüfungen und für die Erstattung der Prüfungsberichte verantwortlich. Er ist der Vorgesetzte aller Arbeitnehmer der Prüfungsstelle.
-(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Mindestens ein Mitglied des Vorstands muss gemäß § 7 des Wirtschaftstreuhandberufsgesetzes (WTBG), BGBl. I Nr. 58/1999, zum Wirtschaftsprüfer bestellt sein; diese Befugnis darf nicht gemäß § 97 WTBG ruhen oder gemäß § 99 Abs. 1 bis 4 WTBG vorläufig untersagt sein. Auf die Vorstandsmitglieder ist § 15 Sparkassengesetz, auf die Prüfer § 15 Abs. 1 und 3 Sparkassengesetz anzuwenden.
+(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Zumindest zwei Mitglieder des Vorstands müssen gemäß § 7 des Wirtschaftstreuhandberufsgesetzes (WTBG), BGBl. I Nr. 58/1999, zum Wirtschaftsprüfer bestellt sein; diese Befugnis darf nicht gemäß § 97 WTBG ruhen oder gemäß § 99 Abs. 1 bis 4 WTBG vorläufig untersagt sein. Auf die Vorstandsmitglieder ist § 15 Sparkassengesetz, auf die Prüfer § 15 Abs. 1 und 3 Sparkassengesetz anzuwenden.
+(2a) Als Ausschließungsgründe für den Vorstand sind die Bestimmungen des § 62 BWG, ausgenommen Z 1, 4, 6a und 7, sinngemäß anzuwenden.
 § 3. Die Sparkasse hat die beauftragten Prüfer in jeder Weise zu unterstützen. Die Prüfer sind berechtigt, bei jeder Prüfung in die Bücher und Schriften der Sparkasse Einsicht zu nehmen und alle erforderlichen Aufklärungen und Nachweise zu verlangen.
 § 4. (1) Die Prüfung des Jahresabschlusses umfaßt die gesamte Geschäftsführung der Sparkasse, insbesondere den Geschäftsverlauf, die Vermögenslage, die Zahlungsbereitschaft, die Risikolage, die Rentabilität und Wirtschaftlichkeit sowie die Organisation der Sparkasse.
 (2) Die Prüfung hat auf die Einhaltung der einschlägigen Rechtsvorschriften, aufsichtsbehördlichen Anordnungen und der Satzung der Sparkasse zu achten.
