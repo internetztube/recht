@@ -350,7 +350,7 @@ Der erste Aufsichtsrat hat sich unverzüglich eine Geschäftsordnung zu geben so
 Der Finanzplan für das FMA-Geschäftsjahr 2002 ist unverzüglich, spätestens jedoch bis zum 28. Februar 2002, zu erstellen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40041922","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 26","id":"NOR40081238","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 26. (zu § 19)
 (1) Die Kostenpflichtigen haben für die FMA-Geschäftsjahre 2002 und 2003 Vorauszahlungen zu leisten. Hierbei sind jene natürlichen und juristischen Personen zahlungspflichtig, die jeweils am 30. November 2001 und am 31. Oktober 2002 über die Berechtigung zum Betrieb des Bankgeschäftes, Versicherungsgeschäftes, Finanzdienstleistungsgeschäftes oder Pensionskassengeschäftes verfügen.
@@ -361,10 +361,10 @@ Der Finanzplan für das FMA-Geschäftsjahr 2002 ist unverzüglich, spätestens j
   - c) Rechnungskreis 3: 2,4150 Millionen Euro,
   - d) Rechnungskreis 4: 0,2400 Millionen Euro;
 - 2. für das FMA-Geschäftsjahr 2003:
-a) Rechnungskreis 1: 11,750 Millionen Euro,
-b) Rechnungskreis 2: 2,845 Millionen Euro,
-c) Rechnungskreis 3: 3,340 Millionen Euro,
-d) Rechnungskreis 4: 0,340 Millionen Euro.
+  - a) Rechnungskreis 1: 11,750 Millionen Euro,
+  - b) Rechnungskreis 2: 2,845 Millionen Euro,
+  - c) Rechnungskreis 3: 3,340 Millionen Euro,
+  - d) Rechnungskreis 4: 0,340 Millionen Euro.
 (3) Die Aufteilung des auf die einzelnen Rechnungskreise entfallenden Vorauszahlungsbetrages auf die Kostenpflichtigen hat zu erfolgen:
 - 1. für den Rechnungskreis 1 gemäß § 69a BWG;
 - 2. für den Rechnungskreis 2 gemäß § 117 VAG;
@@ -378,6 +378,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (8) Bis zur Erlassung einer Gebührenverordnung der FMA gemäß § 19 Abs. 10 sind für die Bewilligung von Tatbeständen gemäß den Tarifposten 44, 45 und 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983, BGBl. Nr. 24/1983, in der Fassung des BGBl. II Nr. 146/2000 an Stelle der Bundesverwaltungsabgaben Bewilligungsgebühren in Höhe der in den Tarifposten 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983 genannten Beträge an die FMA zu entrichten.
 (9) Bei der Berechnung der Vorauszahlungsbeträge für das Geschäftsjahr 2004 sind die Kosten der FMA im Rumpfgeschäftsjahr 2002 (1. April bis 31. Dezember 2002) um ein Drittel zu erhöhen.
 (10) Die FMA ist verpflichtet, den sich auf der Grundlage eines jeden Jahresabschlusses aus der Abschreibung des von der Bundes-Wertpapieraufsicht übernommenen abnutzbaren Anlagevermögens errechnenden Betrag bis zum 31. Juli des darauf folgenden Jahres auf das vom Bundesministerium für Finanzen bekannt zu gebende Konto dem Bund zu überweisen.
+(11) Die FMA kann ab Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 für die in diesem Bundesgesetz enthaltenen bewilligungspflichtigen Tatbestände in der Gebührenverordnung angemessene Gebühren festsetzen.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40076171","since":"2006-03-31"} -->
@@ -414,8 +415,8 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40066378","since":"2005-07-29"} -->
+<!-- {"label":"Art. 1","id":"NOR40081239","since":"2006-08-12"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 75/2005, zu § 2, BGBl. I Nr. 97/2001)**
-Durch dieses Bundesgesetz wird die Richtlinie 2003/71/EG des Europäischen Parlaments und des Rates vom 4. November 2003 betreffend den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel zu veröffentlichen ist, und zur Änderung der Richtlinie 2001/34/EG (ABl. Nr. L 345 vom 31. 12. 2003, S 64) umgesetzt.
+**(Anm.: aus BGBl. I Nr. 141/2006, zu § 26, BGBl. I Nr. 97/2001)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
