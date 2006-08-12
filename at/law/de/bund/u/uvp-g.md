@@ -208,7 +208,7 @@ Der Termin der mündlichen Verhandlung (§ 16) kann in einem mit dem Vorhaben ku
 (2) Zeigen sich im Zuge des Genehmigungsverfahrens große Interessenkonflikte zwischen dem Projektwerber/der Projektwerberin und den sonstigen Parteien oder Beteiligten, kann die Behörde das Verfahren auf Antrag des Projektwerbers/der Projektwerberin zur Einschaltung eines Mediationsverfahrens unterbrechen. Die Ergebnisse des Mediationsverfahrens können der Behörde übermittelt und von dieser im Rahmen der gesetzlichen Möglichkeiten im weiteren Genehmigungsverfahren und in der Entscheidung berücksichtigt werden. Darüber hinausgehende Vereinbarungen zwischen dem Projektwerber/der Projektwerberin und den Parteien oder Beteiligten können im Bescheid beurkundet werden. Der Projektwerber/die Projektwerberin kann jederzeit einen Antrag auf Fortführung des Genehmigungsverfahrens stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40058727","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40081285","since":"2006-08-12","amended_by":"BGBl. I Nr. 149/2006"} -->
 
 **Entscheidung**
 § 17. (1) Die Behörde hat bei der Entscheidung über den Antrag die in den betreffenden Verwaltungsvorschriften und im Abs. 2 bis 6 vorgesehenen Genehmigungsvoraussetzungen anzuwenden. Die Zustimmung Dritter ist insoweit keine Genehmigungsvoraussetzung, als für den betreffenden Teil des Vorhabens in einer Verwaltungsvorschrift die Möglichkeit der Einräumung von Zwangsrechten vorgesehen ist. Die Genehmigung ist in diesem Fall jedoch unter dem Vorbehalt des Erwerbs der entsprechenden Rechte zu erteilen.
@@ -219,7 +219,7 @@ Der Termin der mündlichen Verhandlung (§ 16) kann in einem mit dem Vorhaben ku
   - b) erhebliche Belastungen der Umwelt durch nachhaltige Einwirkungen verursachen, jedenfalls solche, die geeignet sind, den Boden, die Luft, den Pflanzen- oder Tierbestand oder den Zustand der Gewässer bleibend zu schädigen, oder
   - c) zu einer unzumutbaren Belästigung der Nachbarn/Nachbarinnen im Sinne des § 77 Abs. 2 der Gewerbeordnung 1994 führen,
 - 3. Abfälle sind nach dem Stand der Technik zu vermeiden oder zu verwerten oder, soweit dies wirtschaftlich nicht vertretbar ist, ordnungsgemäß zu entsorgen.
-(3) Für Vorhaben der Ziffern 9 bis 11 des Anhanges 1 sind an Stelle des Abs. 2 die Kriterien des § 24h Abs. 1 und 2 anzuwenden.
+(3) Für Vorhaben der Ziffern 9 bis 11 des Anhanges 1 sind an Stelle des Abs. 2 die Kriterien des § 24h Abs. 1 und 2 anzuwenden. Für Vorhaben der Ziffer 14, sofern sie Flughäfen gemäß § 64 des Luftfahrtgesetzes, BGBl. Nr. 253/1957, betreffen, ist die Zumutbarkeit einer Belästigung im Sinn des Abs. 2 Z 2 lit. c nach bestehenden besonderen Immissionsschutzvorschriften zu beurteilen.
 (4) Die Ergebnisse der Umweltverträglichkeitsprüfung (insbesondere Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten oder zusammenfassende Bewertung, Stellungnahmen, einschließlich der Stellungnahmen und dem Ergebnis der Konsultationen nach § 10, Ergebnis einer allfälligen öffentlichen Erörterung) sind in der Entscheidung zu berücksichtigen. Durch geeignete Auflagen, Bedingungen, Befristungen, Projektmodifikationen, Ausgleichsmaßnahmen oder sonstige Vorschreibungen (insbesondere auch für Überwachungs-, Mess- und Berichtspflichten und Maßnahmen zur Sicherstellung der Nachsorge) ist zu einem hohen Schutzniveau für die Umwelt in ihrer Gesamtheit beizutragen.
 (5) Ergibt die Gesamtbewertung, dass durch das Vorhaben und seine Auswirkungen, insbesondere auch durch Wechselwirkungen, Kumulierung oder Verlagerungen, unter Bedachtnahme auf die öffentlichen Interessen, insbesondere des Umweltschutzes, schwerwiegende Umweltbelastungen zu erwarten sind, die durch Auflagen, Bedingungen, Befristungen, sonstige Vorschreibungen, Ausgleichsmaßnahmen oder Projektmodifikationen nicht verhindert oder auf ein erträgliches Maß vermindert werden können, ist der Antrag abzuweisen.
 (6) In der Genehmigung können angemessene Fristen für die Fertigstellung des Vorhabens, einzelner Teile davon oder für die Inanspruchnahme von Rechten festgesetzt werden. Die Behörde kann diese Fristen aus wichtigen Gründen verlängern, wenn der Projektwerber/die Projektwerberin dies vor Ablauf beantragt. In diesem Fall ist der Ablauf der Frist bis zur rechtskräftigen Entscheidung oder zur Entscheidung des Verwaltungsgerichtshofes oder Verfassungsgerichtshofes über die Abweisung des Verlängerungsantrages gehemmt. Im Rahmen eines Berufungsverfahrens oder eines Verfahrens gemäß § 18b können die Fristen von Amts wegen geändert werden.
@@ -252,7 +252,7 @@ Der Termin der mündlichen Verhandlung (§ 16) kann in einem mit dem Vorhaben ku
 Die Behörde hat dabei das Ermittlungsverfahren und die Umweltverträglichkeitsprüfung insoweit zu ergänzen, als dies im Hinblick auf ihre Zwecke notwendig ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40058734","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40058737","since":"2006-06-01","amended_by":"BGBl. I Nr. 153/2004"} -->
 
 **Partei- und Beteiligtenstellung sowie Rechtsmittelbefugnis**
 § 19. (1) Parteistellung haben

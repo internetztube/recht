@@ -1715,7 +1715,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40078328","since":"2006-06-24","amended_by":"BGBl. I Nr. 88/2006"} -->
+<!-- {"label":"§ 173","id":"NOR40081282","since":"2006-08-12","amended_by":"BGBl. I Nr. 149/2006"} -->
 
 In- und Außerkrafttreten
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1746,6 +1746,7 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (24) Der Bundesminister für Verkehr, Innovation und Technologie hat mit Verordnung Regelungen darüber zu treffen, inwieweit Zivilluftfahrerschulen mit einer vor dem im Abs. 23 bezeichneten Datum erteilten Ausbildungs- und Betriebsaufnahmebewilligung als registrierte (§ 45) oder als genehmigte (§ 46) Zivilluftfahrerschulen zu gelten haben.
 (25) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2006 dürfen bereits vor dem im Abs. 23 bezeichneten Datum erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (26) § 12 Abs. 1, § 18 samt Überschrift, § 19 Abs. 2, § 20 Abs. 2, § 90 samt Überschrift, § 106 Abs. 1, § 110, § 115a samt Überschrift, § 129 Abs. 1, § 132 Abs. 2, § 139a samt Überschrift, die Überschrift zum X. Teil, die Abschnittsbezeichnungen des X. Teils samt Überschriften, die §§ 146 bis 168 samt Überschriften und § 169 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2006, treten mit 1. Juli 2006 in Kraft. Die §§ 146 bis 168 sind auf Schäden anzuwenden, die nach diesem Zeitpunkt verursacht worden sind. Auf Schäden, die vorher verursacht worden sind, sind die §§ 146 bis 168 in ihrer bisherigen Fassung weiter anzuwenden.
+(27) Die §§ 62 Abs. 4 und 145b samt Überschrift, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2006, treten mit 1. September 2006 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
