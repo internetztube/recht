@@ -811,13 +811,13 @@ Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung rechtzeitig und eing
 § 75. Personalvertretungsorgane, die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehen, bleiben bis zur Beendigung ihrer Tätigkeitsdauer (31. Dezember 1998) im Amt. Ihre Rechte und Pflichten richten sich nach den Bestimmungen dieses Bundesgesetzes. Für die im § 3 Z 4 genannten Dienststellen des Bundes bestimmen sich die Rechte und Pflichten der Personalvertretungsorgane nach den Bestimmungen des Bundes-Personalvertretungsgesetzes. Soweit auf Grund anderer das öffentlich-rechliche Dienstverhältnis betreffende Bundesgesetze und Verordnungen den Personalvertretungsorganen Mitwirkungsrechte zustehen, werden sie für die vom Geltungsbereich dieses Bundesgesetzes erfaßten Arbeitnehmer von den Personalvertretungsorganen nach diesem Bundesgesetz wahrgenommen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40053908","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 76","id":"NOR40078765","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 **Anwendung des ArbVG**
 § 76. (1) Fallen durch eine Änderung der Beteiligungsverhältnisse Unternehmen iSd § 3 Z 3 aus dem Geltungsbereich dieses Bundesgesetzes heraus und in den Geltungsbereich des Arbeitsverfassungsgesetzes, so bleiben die nach den Bestimmungen dieses Bundesgesetzes gebildeten Personalvertretungsorgane bis zur Bestellung von Organen nach dem ArbVG, längstens aber bis zum Ablauf eines Jahres, zur Vertretung der Interessen der Arbeitnehmer zuständig. Ihre Rechte und Pflichten richten sich nach den Bestimmungen des ArbVG. Betriebsvereinbarungen nach diesem Bundesgesetz gelten als Betriebsvereinbarungen nach dem ArbVG.
 (2) Abs. 1 gilt sinngemäß für den Fall des Wechsels aus dem Geltungsbereich des ArbVG in den Geltungsbereich dieses Bundesgesetzes.
 (3) Bestehen in einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des Gesetzes über Gesellschaften mit beschränkter Haftung in mehr als einem Unternehmen Betriebsräte im Sinne des Arbeitsverfassungsgesetzes und Personalvertretungsorgane nach § 9 Abs. 1 Z 2 bis 4, so kann in diesem Konzern nur eine Konzernvertretung errichtet werden.
-(4) Die Bestimmungen des V. und VI. Teiles des ArbVG gelten für Unternehmen, die diesem Bundesgesetz unterliegen, mit der Maßgabe, dass die den Organen nach dem ArbVG zukommenden Aufgaben von den nach diesem Bundesgesetz errichteten Organen wahrzunehmen sind.
+(4) Die Bestimmungen des V., VI. und VII. Teiles des ArbVG gelten für Unternehmen, die diesem Bundesgesetz unterliegen, mit der Maßgabe, dass die den Organen nach dem ArbVG zukommenden Aufgaben von den nach diesem Bundesgesetz errichteten Organen wahrzunehmen sind.
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR12111841","since":"1996-07-01"} -->
