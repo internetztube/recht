@@ -92,21 +92,22 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 - 6. bei Gesellschaften mit beschränkter Haftung außerdem Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen; gehören alle Anteile an einer Aktiengesellschaft alleine oder neben der Gesellschaft einem Aktionär, dieser Umstand sowie sein Name, gegenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40053034","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 5a","id":"NOR40078457","since":"2006-08-18","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-§ 5a. Bei Europäischen Gesellschaften (SE) sind die für Aktiengesellschaften gemäß § 5 vorgesehenen Angaben sowie folgende weitere Angaben einzutragen:
-- 1. im Fall der Sitzverlegung nach Österreich die bisherige Firma, der bisherige Sitz, das Register, bei dem die Gesellschaft geführt wurde, und die bisherige Nummer der Eintragung in dieses Register;
+§ 5a. Bei Europäischen Gesellschaften (SE) sind die für Aktiengesellschaften gemäß § 5 vorgesehenen Angaben, bei Europäischen Genossenschaften (SCE) sind die für Genossenschaften gemäß § 6 vorgesehenen Angaben sowie jeweils folgende weitere Angaben einzutragen:
+- 1. im Fall der Sitzverlegung nach Österreich die bisherige Firma, der bisherige Sitz, das Register, bei dem die Europäische Gesellschaft (SE) bzw. die Europäische Genossenschaft (SCE) geführt wurde, und die bisherige Nummer der Eintragung in dieses Register;
 - 2. die beabsichtigte Verlegung des Sitzes in einen anderen Mitgliedstaat;
 - 3. bei der Eintragung der Mitglieder des Verwaltungsrats (§ 3 Z 8) auch eine allfällige Funktion als Vorsitzender, Stellvertreter des Vorsitzenden oder geschäftsführender Direktor.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12039223","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40078458","since":"2006-08-18","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 6. (1) Bei Erwerbs- und Wirtschaftsgenossenschaften sind ferner einzutragen:
 - 1. das Datum des Genossenschaftsvertrags;
 - 2. die Höhe des Geschäftsanteils und des Haftungsbetrags sowie die Art der Haftung der Genossenschafter;
 - 3. die Art und Weise der von der Genossenschaft ausgehenden Bekanntmachungen;
 - 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz;
+- 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland;
 - 5. die Zugehörigkeit zu einem bestimmten Revisionsverband oder die Befreiung von der Verbandspflicht;
 - 6. die Durchführung der Revision und die Zeit, während welcher sie vorgenommen wurde, sowie der Tag der Einreichung eines Mängelberichts;
 - 7. der Abschlußstichtag sowie der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 HGB), falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
