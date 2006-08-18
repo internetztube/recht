@@ -68,11 +68,14 @@ Der Genossenschaftsvertrag muß enthalten:
 - 13. die Benennung der Mitglieder des ersten Vorstandes oder derjenigen Personen, welche die Registrirung der Genossenschaft zu erwirken haben.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12019865","since":"1974-07-01","amended_by":"BGBl. Nr. 81/1974"} -->
+<!-- {"label":"§ 5a","id":"NOR40078736","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
-§ 5a. Der Aufnahme in den Genossenschaftsvertrag bedarf es, wenn die Genossenschaft zulassen will
+§ 5a. (1) Der Aufnahme in den Genossenschaftsvertrag bedarf es, wenn die Genossenschaft zulassen will
 - 1. die Ausdehnung des Zweckgeschäfts auf Nichtmitglieder, wobei die sich aus dem § 1 Abs. 1 ergebende Beschränkung ausdrücklich aufzunehmen ist, oder
 - 2. die Beteiligung an juristischen Personen des Handels-, des Genossenschafts- oder des Vereinsrechts oder an Personengesellschaften des Handelsrechts.
+(2) Der Genossenschaftsvertrag kann
+- 1. vorsehen, dass Personen, die für die Nutzung oder Produktion der Güter und die Nutzung oder Erbringung der Dienste der Genossenschaft nicht in Frage kommen, als investierende (nicht nutzende) Mitglieder zugelassen werden können;
+- 2. unmittelbar oder mittelbar einen Sockelbetrag bestimmen, den der Gesamtnennbetrag der Geschäftsanteile trotz gänzlichen oder teilweisen Ausscheidens von Mitgliedern nicht unterschreiten darf, wenn der Genossenschaftsvertrag die Übertragung der Geschäftsanteile und sonstigen aufgrund des Genossenschaftsverhältnisses zugeschriebenen Guthaben der Genossenschafter nicht ausschließt. Der Anspruch der ganz oder teilweise ausgeschiedenen Mitglieder auf Rückzahlung ihrer Geschäftsguthaben wird ausgesetzt, solange und soweit das Ausscheiden ein Absinken des Gesamtnennbetrags der Geschäftsanteile unter diesen Sockelbetrag zur Folge hätte. Eine danach mögliche Teilauszahlung ist innerhalb einer Gruppe von Personen, die zu einem bestimmten Zeitpunkt ganz oder teilweise ausgeschieden sind, aliquot nach der Höhe der rückzuzahlenden Geschäftsguthaben zu verteilen.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR12019959","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -206,12 +209,14 @@ Zur Behändigung von Vorladungen und anderen Zustellungen an die Genossenschaft 
 Mitglieder des Vorstandes, welche in dieser ihrer Eigenschaft außer den Gränzen ihres Auftrages oder den Vorschriften dieses Gesetzes oder des Genossenschaftsvertrages entgegen handeln, haften persönlich und solidarisch für den dadurch entstandenen Schaden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12019884","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 24","id":"NOR40078738","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 § 24. (1) Die Genossenschaft hat einen Aufsichtsrat zu bestellen, wenn sie dauernd mindestens vierzig Arbeitnehmer beschäftigt. Dieser hat aus drei Mitgliedern zu bestehen, sofern nicht der Genossenschaftsvertrag eine höhere Anzahl festsetzt. Die Aufsichtsratsmitglieder sind von den Genossenschaftern aus ihrer Mitte, mit Ausschluß der Vorstandsmitglieder, zu wählen. Die Bestellung zum Aufsichtsratsmitglied kann jederzeit widerrufen werden.
 (2) Der Vorstand hat nach Maßgabe der folgenden Bestimmungen jeweils zum 1. Jänner festzustellen, ob die Genossenschaft dauernd mindestens vierzig Arbeitnehmer beschäftigt. Stellt er dies fest, so hat er es dem Firmenbuchgericht im Monat Jänner, in dem der vorgenannte Stichtag liegt, mitzuteilen; die nächste Feststellung der Arbeitnehmeranzahl ist jeweils drei Jahre nach dem im ersten Satz genannten Stichtag zum 1. Jänner durchzuführen. Eine Änderung der Arbeitnehmeranzahl innerhalb der jeweiligen drei Jahre ist auf die Notwendigkeit des Vorhandenseins eines Aufsichtsrats ohne Einfluß. Wird bei einer der Feststellungen ermittelt, daß die Arbeitnehmerzahl vierzig nicht erreicht, so ist die nächste Feststellung jeweils zum 1. Jänner der folgenden Jahre bis zur Feststellung des Erreichens der Zahl vierzig zu wiederholen.
 (3) In anderen Fällen als in dem im Abs. 1 erster Satz genannten Fall kann die Bestellung eines Aufsichtsrats im Genossenschaftsvertrag festgesetzt werden. Für diesen Aufsichtsrat gilt der Abs. 1 dritter und vierter Satz entsprechend.
-(4) Der Aufsichtsrat hat die Geschäftsführung der Genossenschaft in allen Zweigen der Verwaltung zu überwachen, er kann sich vom Gang der Angelegenheiten der Genossenschaft unterrichten, deren Bücher und Schriften jederzeit einsehen und den Bestand der Genossenschaftskasse prüfen. Prokura darf nur mit seiner Zustimmung erteilt werden. Er kann, sobald es ihm nothwendig erscheint, Vorstandsmitglieder und Beamte vorläufig, und zwar bis zur Entscheidung der demnächst zu berufenden Generalversammlung, von ihren Befugnissen entbinden und wegen einstweiliger Fortführung der Geschäfte die nöthigen Anstalten treffen.
+(4) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Er kann vom Vorstand jederzeit einen Bericht über die Angelegenheiten der Genossenschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Aufsichtsratsmitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Vorstand die von einem einzelnen Mitglied verlangte Berichterstattung ab, so kann das Mitglied auf dem Verlangen nur dann beharren, wenn ein anderes Aufsichtsratsmitglied dies unterstützt. Der Vorsitzende des Aufsichtsrates kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen. Der Aufsichtsrat kann die Bücher und Schriften der Genossenschaft sowie ihren Vermögensstand, namentlich die Bestände an Geld, Wertpapieren und Waren, einsehen und prüfen; er kann damit auch zwei oder mehrere Mitglieder oder mit bestimmten Aufgaben besondere Sachverständige betrauen.
+(4a) Prokura darf nur mit Zustimmung des Aufsichtsrats erteilt werden. Er kann, sobald es ihm notwendig erscheint, Vorstandsmitglieder und Beamte vorläufig, und zwar bis zur Entscheidung der demnächst zu berufenden Generalversammlung, von ihren Befugnissen entbinden und wegen einstweiliger Fortführung der Geschäfte die nötigen Anstalten treffen.
+(4b) Aufgaben der Geschäftsführung können dem Aufsichtsrat nicht übertragen werden. Der Genossenschaftsvertrag kann jedoch anordnen, dass bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden dürfen.
 (5) Er hat die Rechnungen über die einzelnen Geschäftsperioden, insbesondere die Jahresrechnungen, die Bilanzen und die Vorschläge zur Gewinnvertheilung zu prüfen und darüber alljährlich der Generalversammlung Bericht zu erstatten.
 (6) Er hat eine Generalversammlung zu berufen, wenn dieß im Interesse der Genossenschaft erforderlich ist.
 (7) Die Mitglieder des Aufsichtsrathes haften für den Schaden, welchen sie durch die Nichterfüllung ihrer Obliegenheiten verursachen.
@@ -242,12 +247,12 @@ Mitglieder des Vorstandes, welche in dieser ihrer Eigenschaft außer den Gränze
 Der Betrieb von Geschäften der Genossenschaft, sowie die Vertretung der Genossenschaft in Beziehung auf diesen Geschäftsbetrieb kann auch Beamten der Genossenschaft oder anderen Personen als Bevollmächtigten der Genossenschaft zugewiesen werden. In diesem Falle bestimmt sich die Befugniß derselben nach der ihnen ertheilten Vollmacht, sie erstreckt sich im Zweifel auf alle Rechtshandlungen, welche die Ausführung derartiger Geschäfte gewöhnlich mit sich bringt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12019888","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 27","id":"NOR40078739","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
-§. 27.
+**§. 27.**
 (1) Die Rechte, welche den Genossenschaftern in Angelegenheiten der Genossenschaft, insbesondere in Beziehung auf die Führung der Geschäfte, die Einsicht und Prüfung der Bilanz und die Bestimmung der Gewinnvertheilung zustehen, werden von der Gesammtheit der Genossenschafter in der Generalversammlung ausgeübt.
 (2) Jeder Genossenschafter hat hiebei Eine Stimme, wenn nicht der Genossenschaftsvertrag etwas Anderes festsetzt.
-(3) Im Genossenschaftsvertrag kann bestimmt werden, daß die Generalversammlung, solange die Mitgliederzahl mindestens tausend beträgt, aus Abgeordneten besteht, die von bestimmten im Genossenschaftsvertrag zu bezeichnenden Gruppen von Mitgliedern für längstens fünf Jahre aus den Mitgliedern gewählt oder bevollmächtigt werden. Die Art des Wahlvorganges ist im Genossenschaftsvertrag zu regeln.
+(3) Im Genossenschaftsvertrag kann bestimmt werden, daß die Generalversammlung, solange die Mitgliederzahl mindestens fünfhundert beträgt, aus Abgeordneten besteht, die von bestimmten im Genossenschaftsvertrag zu bezeichnenden Gruppen von Mitgliedern für längstens fünf Jahre aus den Mitgliedern gewählt oder bevollmächtigt werden. Die Art des Wahlvorganges ist im Genossenschaftsvertrag zu regeln.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR12160322","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
@@ -283,9 +288,9 @@ Die Generalversammlung der Genossenschafter wird durch den Vorstand berufen, sow
 Zur Beschlußfähigkeit der Generalversammlung ist, insoferne der Genossenschaftsvertrag nichts Anderes bestimmt, erforderlich, daß in derselben wenigstens der zehnte Theil der Mitglieder anwesend oder vertreten ist.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12019893","since":"1974-07-01","amended_by":"BGBl. Nr. 81/1974"} -->
+<!-- {"label":"§ 32","id":"NOR40078740","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
-§ 32. Im Falle der Beschlußunfähigkeit der Generalversammlung kann, wenn der Genossenschaftsvertrag dies nicht ausschließt, über die in der Tagesordnung angekündigten Gegenstände nach Abwarten einer Stunde ohne Rücksicht auf die Anzahl der anwesenden oder vertretenen Mitglieder (§§ 31, 33 Abs. 3 zweiter Halbsatz) beschlossen werden, Hierauf muß in der Einladung hingewiesen worden sein. Die zur Beurteilung der Beschlußfähigkeit erforderlichen Tatsachen sind im Protokollbuch (§ 34 Abs. 2) festzuhalten.
+§ 32. Im Falle der Beschlußunfähigkeit der Generalversammlung kann, wenn der Genossenschaftsvertrag dies nicht ausschließt, über die in der Tagesordnung angekündigten Gegenstände nach Abwarten einer halben Stunde ohne Rücksicht auf die Anzahl der anwesenden oder vertretenen Mitglieder (§§ 31, 33 Abs. 3 zweiter Halbsatz) beschlossen werden, Hierauf muß in der Einladung hingewiesen worden sein. Die zur Beurteilung der Beschlußfähigkeit erforderlichen Tatsachen sind im Protokollbuch (§ 34 Abs. 2) festzuhalten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12019894","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -317,36 +322,16 @@ Zur Beschlußfähigkeit der Generalversammlung ist, insoferne der Genossenschaft
 (Anm.: Abs. 2 aufgehoben durch Art. 22, BGBl. Nr. 277/1925)
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12019898","since":"1873-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40078741","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 **Dritter Abschnitt.**
-Von der Auflösung der Genossenschaft.
-§. 36.
+**Von der Auflösung der Genossenschaft.**
+**§. 36.**
 Die Genossenschaft wird aufgelöst:
 - 1. durch Ablauf der im Genossenschaftsvertrage bestimmten Zeit;
 - 2. durch einen Beschluß der Genossenschaft;
-- 3. durch Eröffnung des Concurses;
-- 4. durch eine Verfügung der Verwaltungsbehörde (§. 37).
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12019899","since":"1989-08-01"} -->
-
-§. 37.
-(1) Die Auflösung einer Genossenschaft kann von der Verwaltungsbehörde verfügt werden, wenn aus Anlaß der Thätigkeit oder der Verhandlungen der Genossenschaft ein rechtskräftiges Straferkenntniß in Gemäßheit des §. 88 dieses Gesetzes erfolgt ist.
-(2) Die Strafgerichte haben derartige Erkenntnisse sogleich, nachdem sie in Rechtskraft erwachsen sind, der politischen Landesstelle mitzutheilen.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR12019900","since":"1989-08-01"} -->
-
-§. 38.
-(1) Das Auflösungserkenntniß steht der politischen Landesstelle zu, in deren Gebiet die Genossenschaft ihren Sitz hat, und wenn sich die Wirksamkeit der Genossenschaft durch Zweigniederlassungen auf mehrere Länder erstreckt, jener politischen Landesstelle, in deren Gebiet sich das Hauptgeschäft befindet. Gegen das Auflösungserkenntniß kann binnen vier Wochen der Recurs an das Ministerium des Inneren ergriffen werden.
-(2) Die Befugnis der politischen Landesstelle, die Auflösung einer Genossenschaft auf Grund eines strafgerichtlichen Erkenntnisses (§. 37) zu verfügen, erlischt mit Ablauf von drei Monaten, nachdem dieses Erkenntnis in Rechtskraft erwachsen ist.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR12019901","since":"1991-01-01"} -->
-
-§. 39.
-Die von der Verwaltungsbehörde rechtskräftig verfügte Auflösung ist von Amtswegen dem Handelsgerichte zur Eintragung in das Firmenbuch und Bekanntmachung mitzutheilen.
+- 3. durch Eröffnung des Concurses.
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 104/2006)
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12019902","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -505,10 +490,10 @@ Jedes Mitglied einer mit beschränkter Haftung errichteten Genossenschaft haftet
 (3) Jede Kündigung ist sogleich in das nach §. 14 zu führende Register der Mitglieder einzutragen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12019940","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 78","id":"NOR40078742","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
-§ 78. (1) Die Forderungen an einen Genossenschafter aus seiner Deckungspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit der Eintragung der Auflösung in das Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14). Wird die Forderung eines Gläubigers, zu deren Befriedigung die Deckungspflicht eines Genossenschafters in Anspruch genommen wird, erst nach diesen Zeitpunkten fällig, so beginnt die Verjährung mit dem Eintritt der Fälligkeit oder dem frühesten Zeitpunkt, zu dem der Gläubiger seine Forderung fälligstellen kann.
-(2) Die Deckungspflicht vor der Auflösung der Genossenschaft ausgeschiedener Genossenschafter erstreckt sich auf alle Verbindlichkeiten der Genossenschaft, die vor dem Zeitpunkt entstanden sind, in dem ihr Ausscheiden in das Register der Mitglieder eingetragen worden ist.
+§ 78. (1) Die Forderungen an einen Genossenschafter aus seiner Deckungspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit deren Löschung im Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14).
+(2) Die Deckungspflicht von Genossenschaftern, die vor der Auflösung der Genossenschaft ausgeschieden sind, ist durch die Gesamthöhe der Verbindlichkeiten nach Maßgabe der Bilanz des Jahres des Ausscheidens begrenzt.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12019941","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -565,16 +550,11 @@ Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79
 (1) (Aufgehoben durch BGBl. Nr. 10/1991, Art. V Z 10.)
 (2) Die Nichtbefolgung der in den §§. 14, 22 (3. Absatz), 34 (2. Absatz), 35 (1. Absatz). 49, 61-69, 71 und 77 (3. Absatz) dieses Gesetzes enthaltenen Vorschriften, sowie Unrichtigkeiten in den durch dieses Gesetz angeordneten Nachweisungen und Mittheilungen sind von dem Handelsgerichte an den Mitgliedern des Vorstandes und Aufsichtsrathes, beziehungsweise den Liquidatoren mit Ordnungsstrafen bis zu 3 500 Euro zu ahnden. Auch diese Ordnungsstrafen gleichwie die im §. 29 und im §. 35 (2. Absatz) erwähnten Geldstrafen fließen in den Armenfond des Ortes, an welchem die Genossenschaft ihren Sitz hat und können nicht in Arreststrafen umgeändert werden.
 
-## § 88
-<!-- {"label":"§ 88","id":"NOR12019951","since":"1975-01-01"} -->
-
-§ 88. Wer vorsätzlich als Mitglied des Vorstandes oder des Aufsichtsrates einer Erwerbs- und Wirtschaftsgenossenschaft bewirkt, zustimmt oder nicht hindert, daß die Tätigkeit der Genossenschaft über die durch dieses Gesetz oder den Genossenschaftsvertrag gezogenen Grenzen ausgedehnt wird, wird vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen bestraft.
-
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12019952","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+<!-- {"label":"§ 89","id":"NOR40078743","since":"2006-08-18"} -->
 
-§. 89.
-Mitglieder des Vorstandes und des Aufsichtsrathes, ferner Liquidatoren und sonstige Beauftragte der Genossenschaft, welche in den Generalversammlungs-Protokollen, in den Rechnungsabschlüssen, Bilanzen und Geschäftsberichten, in dem Register der Mitglieder (§. 14), sowie in den, durch §. 35 angeordneten Mittheilungen wissentlich falsche Angaben machen oder bestätigen, sind, insoferne sie nach den allgemeinen Strafgesetzen nicht einer strengeren Behandlung unterliegen, vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
+§ 89. (1) Mitglieder des Vorstandes und des Aufsichtsrates, ferner Liquidatoren und sonstige Beauftragte der Genossenschaft, welche in den Generalversammlungsprotokollen, in den Rechnungsabschlüssen, Bilanzen und Geschäftsberichten, in dem Register der Mitglieder (§ 14), sowie in den durch § 35 angeordneten Mitteilungen falsche oder in irreführender Weise unzureichende Angaben machen oder bestätigen, sind, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12019953","since":"1873-07-01"} -->
