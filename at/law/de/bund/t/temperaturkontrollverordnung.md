@@ -13,36 +13,13 @@ language_status: "official"
 # Temperaturkontrollverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12140019","since":"1997-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40081427","since":"2006-08-18","amended_by":"BGBl. II Nr. 305/2006"} -->
 
-§ 1. (1) Zur Überwachung der Temperatur von tiefgefrorenen Lebensmitteln gemäß § 1 der Verordnung über tiefgefrorene Lebensmittel, BGBl. Nr. 201/1994, sind die Beförderungsmittel sowie die Einlagerungs- und Lagereinrichtungen mit geeigneten aufzeichnenden Lufttemperaturmeßgeräten auszustatten.
-(2) Als Lufttemperaturmeßgeräte dürfen nur solche verwendet werden, die im Inland einer Typenprüfung (Zulassung zur Eichung durch das Bundesamt für Eich- und Vermessungswesen) unterzogen worden sind oder in einem Mitgliedstaat der Europäischen Gemeinschaft oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum genehmigt worden sind oder einem dort genehmigten Muster entsprechen.
-(3) Die Lufttemperaturmeßgeräte müssen so beschaffen sein, daß mit ihnen während des Betriebes die Lufttemperatur, der tiefgefrorene Lebensmittel ausgesetzt sind, so häufig und in regelmäßigen Zeitabständen gemessen und aufgezeichnet wird, daß das Temperaturgeschehen nachvollziehbar ist.
-(4) Die gemäß Abs. 3 erhaltenen Temperaturaufzeichnungen sind von den Unternehmen unter Hinweis auf das Beförderungsmittel oder die Einlagerungs- und Lagereinrichtung zu datieren, mindestens zwei Jahre aufzubewahren und den Aufsichtsorganen gemäß § 35 LMG 1975 auf Verlangen vorzulegen.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12140020","since":"1997-05-01"} -->
-
-§ 2. (1) In Tiefkühleinrichtungen
-- 1. des Einzelhandels für den Verkauf an den Letztverbraucher,
-- 2. mit einem Fassungsvermögen von weniger als 10 Kubikmetern zur Lagerung von Reservevorräten im Einzelhandel,
-- 3. für die örtliche Verteilung,
-muß die Temperatur während der Lagerung von tiefgefrorenen Lebensmitteln mit mindestens einem Thermometer, dessen Temperaturanzeige gut sichtbar ist, gemessen werden. Bei offenen Tiefkühleinrichtungen muß das Thermometer die Temperatur auf der Seite der Luftrückführung in Höhe der maximalen Füllhöhe anzeigen. Die Füllhöhe ist deutlich zu kennzeichnen.
-(2) Unter örtlicher Verteilung gemäß Abs. 1 Z 3 ist die lokale Auslieferung von tiefgefrorenen Lebensmitteln an den Einzelhandel und Einrichtungen der Gemeinschaftsversorgung sowie die Direktlieferung an Privathaushalte zu verstehen.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12140021","since":"1997-05-01"} -->
-
-§ 3. (1) Amtliche Kontrollen der Temperatur von tiefgefrorenen Lebensmitteln gemäß § 39 Abs. 8 LMG 1975 sind in bezug auf
+§ 1. (1) Amtliche Kontrollen der Temperatur von tiefgefrorenen Lebensmitteln sind in Bezug auf
 - 1. die Probenahme (Anlage 1),
 - 2. das Analyseverfahren (Anlage 2),
 nach den in den Anlagen beschriebenen Methoden durchzuführen.
-(2) Die in Abs. 1 beschriebenen Kontrollverfahren sind anzuwenden, wenn die Kontrolle berechtigte Zweifel an der Einhaltung der in der Verordnung über tiefgefrorene Lebensmittel, BGBl. Nr. 201/1994, aufgestellten Temperaturgrenzwerten aufkommen läßt.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12140022","since":"1997-05-01"} -->
-
-§ 4. Diese Verordnung tritt mit 1. Mai 1997 in Kraft.
+(2) Die in Abs. 1 beschriebenen Kontrollverfahren sind anzuwenden, wenn die Kontrolle berechtigte Zweifel an der Einhaltung der in der Verordnung über tiefgefrorene Lebensmittel, BGBl. Nr. 201/1994, in der jeweils geltenden Fassung, aufgestellten Temperaturgrenzwerten aufkommen lässt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12140023","since":"1997-05-01"} -->
