@@ -376,7 +376,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40079132","since":"2006-08-01","amended_by":"BGBl. II Nr. 252/2006"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40079133","since":"2006-08-18","amended_by":"BGBl. II Nr. 252/2006"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -724,7 +724,9 @@ Gesellschaften (SE) 131 Euro
 7. bei Gesellschaften mit beschränkter
 Haftung 34 Euro
 8. bei Erwerbs- und
-Wirtschaftsgenossenschaften 25 Euro
+Wirtschaftsgenossenschaften
+sowie Europäischen Genossenschaften
+(SCE) 25 Euro
 9. bei Versicherungsvereinen auf
 Gegenseitigkeit 52 Euro
 10. bei Sparkassen 87 Euro
@@ -751,7 +753,8 @@ Betrieben/Teilbetrieben 78 Euro
 9. Umwandlung einer Kapitalgesellschaft
 gemäß UmwG 307 Euro
 10. Umwandlung einer Kapitalgesellschaft
-gemäß AktG 1965 und SEG 175 Euro
+gemäß AktG 1965 und SEG sowie einer
+Genossenschaft nach dem SCEG 175 Euro
 11. Spaltung 281 Euro
 12. Realteilung einer
 Personengesellschaft 157 Euro
@@ -766,14 +769,19 @@ Interessenvereinigung (EWIV) 87 Euro
 15. Satzung, Stiftungs(zusatz)urkunde,
 Verlegungsplan, die beabsichtigte
 Verlegung des Sitzes einer Europäischen
-Gesellschaft (SE) in einen anderen
+Gesellschaft (SE) oder einer Europäischen
+Genossenschaft (SCE) in einen anderen
 Mitgliedstaat, die beabsichtigte
 Verschmelzung durch Übertragung des
 Vermögens einer Gesellschaft auf eine
 Europäische Gesellschaft (SE) mit Sitz
-im Ausland und die Erfüllung der
-Gründungsbedingungen für die beabsichtigte
-Gründung einer Holding-SE 131 Euro
+im Ausland, die beabsichtigte Verschmelzung
+durch Übertragung des Vermögens einer
+Genossenschaft auf eine Europäische
+Genossenschaft (SCE) mit Sitz im Ausland
+und die Erfüllung der Gründungsbedingungen
+für die beabsichtigte Gründung einer
+Holding-SE 131 Euro
 16. Änderung der zu Z 14 und 15
 genannten Urkunden 43 Euro
 c) Eintragungsgebühren für Neueintragungen,
@@ -784,10 +792,10 @@ Funktionen:
 2. persönlich haftender Gesellschafter 34 Euro
 3. Geschäftsführer 25 Euro
 4. Vorstand, ständiger Vertreter,
-Hauptbevollmächtigter,
-Verwaltungsrat und
-geschäftsführender Direktor einer
-Europäischen Gesellschaft (SE) 52 Euro
+Hauptbevollmächtigter, Verwaltungsrat
+und geschäftsführender Direktor einer
+Europäischen Gesellschaft (SE) oder
+einer Europäischen Genossenschaft (SCE) 52 Euro
 5. vertretungsbefugtes Organ 52 Euro
 6. Prokurist 21 Euro
 7. Geschäftsleiter 8 Euro
