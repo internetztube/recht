@@ -86,6 +86,14 @@ language_status: "official"
 - 1. die Europäische Gesellschaft ihren Sitz im Inland hat oder haben soll oder
 - 2. es sich um Angelegenheiten nach § 209 ArbVG handelt.
 
+## § 5d
+<!-- {"label":"§ 5d","id":"NOR40078767","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+
+§ 5d. (1) Für Rechtsstreitigkeiten, die sich auf das besondere Verhandlungsgremium, auf den SCE-Betriebsrat , auf das Verfahren zur Unterrichtung und Anhörung der Arbeitnehmer sowie auf die Mitbestimmung gemäß den Bestimmungen des VII. Teiles des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, oder auf gleichartige österreichische Rechtsvorschriften beziehen, ist nur das Gericht örtlich zuständig, in dessen Sprengel die Europäische Genossenschaft ihren Sitz hat oder haben soll.
+(2) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Rechtsstreitigkeiten ist nur dann gegeben, wenn
+- 1. die Europäische Genossenschaft ihren Sitz im Inland hat oder haben soll oder
+- 2. es sich um Angelegenheiten handelt, für die die Bestimmungen des VII. Teiles des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, gemäß § 256 Abs. 1 in Verbindung mit § 209 ArbVG auch dann gelten, wenn der Sitz der Europäischen Genossenschaft nicht im Inland liegt oder liegen wird.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011266","since":"1987-01-01"} -->
 
@@ -542,7 +550,7 @@ Vertretung
 § 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen acht vom Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Basiszinssatz. Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40064882","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->
+<!-- {"label":"§ 50","id":"NOR40078769","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 Gegenstand der Arbeitsrechtssachen
 § 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
@@ -555,7 +563,7 @@ Gegenstand der Arbeitsrechtssachen
 - 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge;
 - 7. zwischen Arbeitnehmern und der Mitarbeitervorsorgekasse (MV-Kasse) oder gleichartigen Leistungsträgern im Zusammenhang mit gesetzlichen Abfertigungsansprüchen;
 - 8. zwischen Arbeitnehmern und einer Gebietskrankenkasse über Entgeltansprüche aus der Einlösung von Dienstleistungsschecks nach dem Dienstleistungsscheckgesetz, BGBl. I Nr. 45/2005.
-(2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II., V. oder VI. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974 (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen bundesrechtlichen Bestimmungen ergeben.
+(2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II., V., VI. oder VII. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974 (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen österreichischen Rechtsvorschriften ergeben.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12011311","since":"1987-01-01"} -->
