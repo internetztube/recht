@@ -373,7 +373,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (5) Die den zuständigen freiwilligen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer eingeräumten Befugnisse kommen nur jenen freiwilligen Berufsvereinigungen zu, denen gemäß § 5 Kollektivvertragsfähigkeit zuerkannt wurde.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40053858","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 40","id":"NOR40078751","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 2. HAUPTSTÜCK
 ORGANISATIONSRECHT
@@ -399,6 +399,7 @@ Organe der Arbeitnehmerschaft
 (4a) In Konzernen im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung kann eine Konzernvertretung gebildet werden (§ 88a).
 (4b) In Unternehmen bzw. Unternehmensgruppen im Sinne des V. Teiles ist nach Maßgabe des V. Teiles ein besonderes Verhandlungsgremium einzusetzen sowie ein Europäischer Betriebsrat zu errichten oder ein Verfahren zur Unterrichtung und Anhörung der Arbeitnehmer zu schaffen.
 (4c) In den Unternehmen im Sinne des VI. Teiles ist nach Maßgabe des VI. Teiles ein besonderes Verhandlungsgremium einzusetzen sowie ein SE-Betriebsrat zu errichten oder ein anderes Verfahren zur Beteiligung der Arbeitnehmer zu schaffen.
+(4d) In den Unternehmen im Sinne des VII. Teiles ist nach Maßgabe des VII. Teiles ein besonderes Verhandlungsgremium einzusetzen sowie ein SCE-Betriebsrat zu errichten oder ein anderes Verfahren zur Beteiligung der Arbeitnehmer zu schaffen.
 (5) Unbeschadet der Bestimmungen der Abs. 1 bis 4a sind in Betrieben, in denen dauernd mindestens fünf jugendliche Arbeitnehmer (§ 123 Abs. 3) beschäftigt sind, nach den Bestimmungen des fünften Hauptstückes Jugendvertretungen zu errichten.
 
 ## § 41
@@ -1228,9 +1229,9 @@ Die Information nach Z1 bis 4 hat schriftlich zu erfolgen. Die Informations- und
 (3) Bringt eine Betriebsänderung im Sinne des Abs.1 Z1 bis 6 wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich, so können in Betrieben, in denen dauernd mindestens 20 Arbeitnehmer beschäftigt sind, Maßnahmen zur Verhinderung, Beseitigung oder Milderung dieser Folgen durch Betriebsvereinbarung geregelt werden. Sind mit einer solchen Betriebsänderung Kündigungen von Arbeitnehmern verbunden, so soll die Betriebsvereinbarung auf die Interessen von älteren Arbeitnehmern besonders Bedacht nehmen. Kommt zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle. Bei der Entscheidung der Schlichtungsstelle ist eine allfällige verspätete oder mangelhafte Information des Betriebsrates (Abs.1) bei der Festsetzung der Maßnahmen zugunsten der Arbeitnehmer in der Weise zu berücksichtigen, daß Nachteile, die die Arbeitnehmer durch die verspätete oder mangelhafte Information erleiden, zusätzlich abzugelten sind.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40053859","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 110","id":"NOR40078753","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
-Mitwirkung im Aufsichtsrat
+**Mitwirkung im Aufsichtsrat**
 § 110. (1) In Unternehmen, die in der Rechtsform einer Aktiengesellschaft geführt werden, entsendet der Zentralbetriebsrat oder, sofern nur ein Betrieb besteht, der Betriebsrat aus dem Kreise der Betriebsratsmitglieder, denen das aktive Wahlrecht zum Betriebsrat zusteht, für je zwei nach dem Aktiengesetz 1965, BGBl. Nr. 98/1965, oder der Satzung bestellte Aufsichtsratsmitglieder einen Arbeitnehmervertreter in den Aufsichtsrat. Ist die Zahl der nach dem Aktiengesetz 1965 oder der Satzung bestellten Aufsichtsratsmitglieder eine ungerade, ist ein weiterer Arbeitnehmervertreter zu entsenden.
 (2) Die Mitglieder des Zentralbetriebsrates (Betriebsrates), die auf dem Vorschlag einer wahlwerbenden Gruppe gewählt wurden, haben das Recht, durch Mehrheitsbeschluß Arbeitnehmervertreter für die Entsendung in den Aufsichtsrat zu nominieren, sowie ihre Abberufung zu verlangen. Dieses Recht steht für so viele Arbeitnehmervertreter zu, wie es dem Verhältnis der Zahl der vorschlagsberechtigten Personen zur Gesamtzahl der Mitglieder des Zentralbetriebsrates (Betriebsrates) entspricht. Listenkoppelung ist zulässig. Bei Erstellung der Nominierungsvorschläge soll auf eine angemessene Vertretung der Gruppe der Arbeiter und Angestellten und der einzelnen Betriebe des Unternehmens Bedacht genommen werden. Der Zentralbetriebsrat (Betriebsrat) ist bei Entsendung und Abberufung der Arbeitnehmervertreter an die Vorschläge der zur Nominierung berechtigten Mitglieder gebunden. Soweit vom Vorschlagsrecht nicht innerhalb von drei Monaten Gebrauch gemacht wird, entsendet der Zentralbetriebsrat (Betriebsrat) die restlichen Arbeitnehmervertreter durch Mehrheitsbeschluß in den Aufsichtsrat.
 (3) Die Arbeitnehmervertreter im Aufsichtsrat üben ihre Funktion ehrenamtlich aus; sie haben Anspruch auf Ersatz der angemessenen Barauslagen. Auf sie finden die Bestimmungen der §§ 86 Abs. 1, 87, 90 Abs. 1 zweiter Satz und Abs. 2 und 98 des Aktiengesetzes 1965, BGBl. Nr. 98/1965, keine Anwendung. § 95 Abs. 2 erster Satz Aktiengesetz 1965 findet mit der Maßgabe Anwendung, daß auch zwei Arbeitnehmervertreter im Aufsichtsrat jederzeit vom Vorstand einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu Konzernunternehmen verlangen können. Ein Beschluß des Aufsichtsrates über die Bestellung und Abberufung von Mitgliedern des Vorstandes bedarf, abgesehen von den allgemeinen Beschlußerfordernissen des Aktiengesetzes, zu seiner Wirksamkeit der Zustimmung der Mehrheit der nach dem Aktiengesetz 1965 oder der Satzung bestellten Mitglieder. Das gleiche gilt für die Wahl des Aufsichtsratsvorsitzenden und seines ersten Stellvertreters. Im übrigen haben die Arbeitnehmervertreter im Aufsichtsrat gleiche Rechte und Pflichten wie nach dem Aktiengesetz 1965 oder der Satzung bestellte Aufsichtsratsmitglieder. Ihre Mitgliedschaft endet mit der Mitgliedschaft zum Betriebsrat oder mit der Abberufung durch die entsendende Stelle. Die Arbeitnehmervertreter im Aufsichtsrat sind vom Zentralbetriebsrat abzuberufen und neu zu entsenden, wenn sich die Zahl der von der Hauptversammlung gewählten Aufsichtsratsmitglieder ändert.
@@ -1242,16 +1243,18 @@ Mitwirkung im Aufsichtsrat
 - 4. Genossenschaften, die dauernd mindestens 40 Arbeitnehmer beschäftigen, sowie
 - 5. Sparkassen im Sinne des Sparkassengesetzes, BGBl. Nr. 64/1979, in der jeweils geltenden Fassung.
 (6) An der Entsendung von Arbeitnehmervertretern in den Aufsichtsrat einer Aktiengesellschaft (Gesellschaft mit beschränkter Haftung, Genossenschaft), die
-- 1. Aktiengesellschaften (einschließlich Europäischer Gesellschaften),
+- 1. Aktiengesellschaften,
 - 2. aufsichtsratspflichtige Gesellschaften mit beschränkter Haftung,
 - 3. Gesellschaften mit beschränkter Haftung im Sinne des § 29 Abs. 2 Z 1 GmbHG,
-- 4. aufsichtsratspflichtige Genossenschaften
-einheitlich leitet (§ 15 Abs. 1 Aktiengesetz 1965) oder auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht, nehmen der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens und die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen (Z 1 bis 4) bestellten Betriebsräte teil, sofern das herrschende Unternehmen höchstens halb so viele Arbeitnehmer beschäftigt als alle beherrschten Unternehmen zusammen. Der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens entsendet so viele Arbeitnehmervertreter, als dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht, mindestens jedoch einen Arbeitnehmervertreter. Dieses Recht des Zentralbetriebsrates (Betriebsrates) des herrschenden Unternehmens, unabhängig vom Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer einen Arbeitnehmervertreter zu entsenden, entfällt, wenn sich die Tätigkeit des herrschenden Unternehmens auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt. Die übrigen Arbeitnehmervertreter im Aufsichtsrat sind von der Gesamtheit der in den beherrschten Unternehmen (Z 1 bis 4) bestellten Betriebsräte aus dem Kreis der Betriebsratsmitglieder, denen das aktive Wahlrecht zum Betriebsrat zusteht, nach den Grundsätzen des Verhältniswahlrechtes geheim zu wählen; auf diese Wahl sind die Bestimmungen der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59, 60, 62 Z 2 bis 5, 64 Abs. 1 Z 1 bis 3 und Abs. 4, 65 Abs. 1 erster Satz und Abs. 2, 78 Abs. 4, 81 Abs. 1 zweiter Satz, Abs. 2 und Abs. 4 sowie 82 Abs. 1 erster Satz sinngemäß anzuwenden. Dieser Absatz gilt nicht für Banken (§ 1 Kreditwesengesetz, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung) und Versicherungsunternehmungen.
+- 4. aufsichtsratspflichtige Genossenschaften,
+- 5. Europäische Gesellschaften,
+- 6. Europäische Genossenschaften
+einheitlich leitet (§ 15 Abs. 1 Aktiengesetz 1965) oder auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht, nehmen der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens und die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen (Z 1 bis 4) bestellten Betriebsräte teil, sofern das herrschende Unternehmen höchstens halb so viele Arbeitnehmer beschäftigt als alle beherrschten Unternehmen zusammen. Der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens entsendet so viele Arbeitnehmervertreter, als dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht, mindestens jedoch einen Arbeitnehmervertreter. Dieses Recht des Zentralbetriebsrates (Betriebsrates) des herrschenden Unternehmens, unabhängig vom Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer einen Arbeitnehmervertreter zu entsenden, entfällt, wenn sich die Tätigkeit des herrschenden Unternehmens auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt. Die übrigen Arbeitnehmervertreter im Aufsichtsrat sind von der Gesamtheit der in den beherrschten Unternehmen (Z 1 bis 4) bestellten Betriebsräte aus dem Kreis der Betriebsratsmitglieder, denen das aktive Wahlrecht zum Betriebsrat zusteht, nach den Grundsätzen des Verhältniswahlrechtes geheim zu wählen; auf diese Wahl sind die Bestimmungen der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59, 60, 62 Z 2 bis 5, 64 Abs. 1 Z 1 bis 3 und Abs. 4, 65 Abs. 1 erster Satz und Abs. 2, 78 Abs. 4, 81 Abs. 1 zweiter Satz, Abs. 2 und Abs. 4 sowie 82 Abs. 1 erster Satz sinngemäß anzuwenden. Dieser Absatz gilt nicht für Banken (§ 1 Bankwesengesetz, BGBl. Nr. 532/1993) und Versicherungsunternehmungen.
 (6a) Abs. 6 gilt auch für herrschende Unternehmen, in denen kein Betriebsrat zu errichten ist, wenn deren Tätigkeit sich nicht nur auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt. Die Arbeitnehmervertreter im Aufsichtsrat sind von der Gesamtheit der in den beherrschten Unternehmen bestellten Betriebsräte nach Maßgabe der Bestimmungen des Abs. 6 vorletzter Satz zu wählen.
 (6b) Ist in einem Konzern im Sinne der Abs. 6 und 6a eine Konzernvertretung (§ 88a) errichtet, so hat diese die Arbeitnehmervertreter in den Aufsichtsrat des herrschenden Unternehmens zu entsenden. Die aus dem Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder haben das Recht, so viele Arbeitnehmervertreter vorzuschlagen, wie dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht, mindestens jedoch einen Arbeitnehmervertreter. Abs. 6 dritter Satz ist sinngemäß anzuwenden. Die übrigen Arbeitnehmervertreter werden von den aus den Zentralbetriebsräten (Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitgliedern vorgeschlagen. Für die Ausübung des Vorschlagsrechts innerhalb der jeweiligen Gruppe der Konzernvertretungsmitglieder gilt Abs. 2 sinngemäß.
 (7) Ist in einer Gesellschaft mit beschränkter Haftung, die persönlich haftender Gesellschafter in einer Kommanditgesellschaft ist, nach Gesetz oder Gesellschaftsvertrag ein Aufsichtsrat zu bestellen, so sind die Arbeitnehmervertreter im Aufsichtsrat der Gesellschaft mit beschränkter Haftung von der Gesamtheit der Mitglieder aller in den Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft errichteten Betriebsräte aus dem Kreise der Betriebsratsmitglied, denen das aktive Wahlrecht zum Betriebsrat zusteht, nach den Grundsätzen des Verhältniswahlrechtes geheim zu wählen. Die Bestimmungen der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59, 60, 62 Z 2 bis 5, 64 Abs. 1, Z 1 bis 3 und Abs. 4, 65 Abs. 1 erster Satz und Abs. 2, 78 Abs. 4, 81 Abs. 1 zweiter Satz, Abs. 2 und Abs. 4 sowie 82 Abs. 1 erster Satz sind sinngemäß anzuwenden.
 (8) Die Mitwirkung von Arbeitnehmern im Stiftungsrat des Österreichischen Rundfunks richtet sich nach den Bestimmungen des ORF-Gesetzes.
-(9) (Anm.: aufgehoben durch Art. IV Abs. 1, BGBl. Nr. 321/1987)
+(Anm.: Abs. 9 aufgehoben durch Art. IV Abs. 1, BGBl. Nr. 321/1987)
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12097086","since":"1974-07-01"} -->
@@ -1278,7 +1281,7 @@ binnen drei Tagen ab Kenntnisnahme beim Betriebsinhaber Einspruch erheben. Diese
 (4) Für die in der Anlage zu § 2 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, Teil 2 A Z 11 genannten Betriebe und Unternehmungen ist beim Bundeskanzleramt unter dem Vorsitz des Bundeskanzlers oder eines von ihm bestellten Vertreters, für die nach der Anlage zu § 2 des Bundesministeriengesetzes 1973, Teil 2 M in die Kompetenz des Bundesministeriums für Verkehr fallenden Betriebe und Unternehmungen ist beim Bundesministerium für Verkehr, für die übrigen Betriebe und Unternehmungen ist beim Bundesministerium für Handel, Gewerbe und Industrie unter dem Vorsitz des zuständigen Bundesministers oder eines von ihm bestellten Vertreters eine Staatliche Wirtschaftskommission zu errichten. Die übrigen Mitglieder der beim Bundeskanzleramt, beim Bundesministerium für Verkehr und Bundesministerium für Handel, Gewerbe und Industrie errichteten Wirtschaftskommission werden in gleicher Anzahl von der Wirtschaftskammer Österreich und von der Bundeskammer für Arbeiter und Angestellte entsendet.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40053860","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 113","id":"NOR40078754","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 **Abschnitt 5**
 **Organzuständigkeit**
@@ -1298,7 +1301,9 @@ binnen drei Tagen ab Kenntnisnahme beim Betriebsinhaber Einspruch erheben. Diese
 - 6. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 179, 180) und in den Europäischen Betriebsrat (§ 193);
 - 7. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 189, 190 oder 206 abgeschlossenen Vereinbarungen;
 - 8. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 217, 218), in den SE-Betriebsrat (§ 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Gesellschaft (§ 247);
-- 9. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
+- 9. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
+- 10. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 257 iVm §§ 217, 218), in den SCE-Betriebsrat (§ 257 iVm § 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Genossenschaft (§ 257 iVm § 247);
+- 11. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
 Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betriebsausschuß nicht vertretenen Arbeitnehmergruppe betreffen, können vom Betriebsausschuß nicht ausgeübt werden.
 (3) In Betrieben, in denen ein gemeinsamer Betriebsrat (§ 40 Abs. 3) errichtet ist, werden von diesem sowohl die Befugnisse gemäß Abs. 1 als auch jene gemäß Abs. 2 ausgeübt.
 (4) In Unternehmen, in denen ein Zentralbetriebsrat zu errichten ist, werden folgende Befugnisse von diesem ausgeübt:
@@ -1316,7 +1321,9 @@ Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betri
 - 5. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 189, 190 oder 206 abgeschlossenen Vereinbarungen;
 - 6. Abschluss von Betriebsvereinbarungen nach § 97 Abs. 1 Z 1b;
 - 7. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 217, 218), in den SE-Betriebsrat (§ 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Gesellschaft (§ 247);
-- 8. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
+- 8. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
+- 9. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 257 iVm §§ 217, 218), in den SCE-Betriebsrat (§ 257 iVm § 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Genossenschaft (§ 257 iVm § 247);
+- 10. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
 (5) In Konzernen, in denen eine Konzernvertretung errichtet ist, werden folgende Befugnisse von dieser ausgeübt:
 - 1. Entsendung von Arbeitnehmervertretern in den Aufsichtsrat gemäß § 110 Abs. 6b;
 - 2. soweit die Interessen der Arbeitnehmerschaft von mehr als einem Unternehmen im Konzern betroffen sind:
@@ -1331,7 +1338,9 @@ Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betri
 - 5. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 179, 180) und in den Europäischen Betriebsrat (§ 193);
 - 6. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 189, 190 oder 206 abgeschlossenen Vereinbarungen;
 - 7. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 217, 218), in den SE-Betriebsrat (§ 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Gesellschaft (§ 247);
-- 8. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
+- 8. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
+- 9. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 257 iVm §§ 217, 218), in den SCE-Betriebsrat (§ 257 iVm § 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Genossenschaft (§ 257 iVm § 247);
+- 10. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
 Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konzernleitung bzw. an die Unternehmensleitung des in Österreich herrschenden Unternehmens. Von der Konzernvertretung abgeschlossene Betriebsvereinbarungen sind für jene Unternehmen verbindlich, deren Leitungen der Vereinbarung beigetreten sind.
 
 ## § 114
@@ -1630,17 +1639,17 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 § 133a. In Betrieben des Österreichischen Rundfunks, in denen Arbeitsverhältnisse mit journalistischen und programmgestaltenden Mitarbeitern gemäß § 32 Abs. 5 des ORF-Gesetzes jeweils nur auf bestimmte Dauer abgeschlossen werden, endet ein solches Arbeitsverhältnis eines Betriebsratsmitgliedes, das diesem Personenkreis angehört, ohne seine Zustimmung nicht vor Ablauf der Tätigkeitsdauer des Betriebsrates. Die Bestimmungen der §§ 62, 64 sowie 120 bis 122 bleiben unberührt.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12097116","since":"1974-07-01"} -->
+<!-- {"label":"§ 134","id":"NOR40078755","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 **Unternehmen und Betriebe des öffentlichen Personen-, Güter- und Nachrichtenverkehrs**
 § 134. (1) Arbeitsstätten von
 - 1. Straßenbahn- und Obusunternehmungen im Sinne des § 5 Eisenbahngesetz 1957, BGBl. Nr. 60, mit Ausnahme jener in Städten mit mehr als 500.000 Einwohnern,
-- 2. Haupt- und Kleinseilbahnunternehmungen im Sinne des § 6 Abs. 1 Eisenbahngesetz 1957, BGBl. Nr. 60,
-- 3. Seilliftunternehmungen im Sinne des § 15 Abs. 1 Z 3 Gewerbeordnung,
-- 4. Kraftfahrlinienunternehmungen im Sinne des § 1 Abs. 1 Kraftfahrliniengesetz 1952, BGBl. Nr. 84,
+- 2. Seilbahnunternehmen im Sinne des § 2 Seilbahngesetz 2003, BGBl. I Nr. 103,
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 104/2006)
+- 4. Kraftfahrlinienunternehmen im Sinne des § 1 Abs. 1 Kraftfahrliniengesetz (KfLG), BGBl. I Nr. 203/1999,
 gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsstätten solcher Unternehmungen, die neben einem Hauptbetrieb bestehen, gelten jedoch als Betrieb, wenn sie die Voraussetzungen des § 34 Abs. 1 erfüllen, vom Hauptbetrieb räumlich weit entfernt sind und hinsichtlich Aufgabenbereich und Organisation Eigenständigkeit besitzen. § 35 ist auf diese Arbeitsstätten nicht anzuwenden.
-(2) Arbeitsstätten von Schiffahrtsunternehmungen (Landbetriebe, Binnenschiffe und Schiffe, die gemäß den Bestimmungen des Seeflaggengesetzes, BGBl. Nr. 187/1957, die österreichische Flagge führen) gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1. § 35 ist auf diese Arbeitsstätten nicht anzuwenden.
-(3) Arbeitsstätten (Landbetriebe und Luftfahrzeuge) von Fluglinienunternehmungen im Sinne des § 102 Luftfahrtgesetz, BGBl. Nr. 253/1957, gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1. § 35 ist auf diese Arbeitsstätten nicht anzuwenden.
+(2) Arbeitsstätten von Schifffahrtsunternehmen im Sinne des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 sowie im Sinne der §§ 3 und 7 ff. des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981 (Schiffe, die die österreichische Flagge führen) gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1. § 35 ist auf diese Arbeitsstätten nicht anzuwenden.
+(3) Arbeitsstätten von Luftverkehrsunternehmen im Sinne der §§ 101 ff. des Luftfahrtgesetzes, BGBl. Nr. 253/1957, gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1. § 35 ist auf diese Arbeitsstätten nicht anzuwenden.
 (4) Senderanlagen von Unternehmen des Rundfunk- und Fernsehrundfunkverkehrs gelten nicht als Betriebe im Sinne des § 34 Abs. 1. § 35 ist auf sie nicht anzuwenden.
 (5) Beschäftigt ein Schiffahrts- oder Flugunternehmen dauernd mindestens fünf Arbeitnehmer ganz oder überwiegend im Schiffs- oder Flugdienst, so kann für diese Arbeitnehmergruppe ein eigener Betriebsrat gewählt werden. In diesem Falle sind innerhalb dieser Gruppe die Bestimmungen über getrennte Betriebsräte der Arbeiter und der Angestellten nicht anzuwenden. In Betrieben, in denen ein Betriebsrat für die im Schiffs- und Flugdienst beschäftigten Arbeitnehmer besteht, bildet er mit den sonst im Betrieb bestehenden Betriebsräten den Betriebsausschuß; die §§ 76 und 77 sind sinngemäß anzuwenden.
 
@@ -2632,10 +2641,10 @@ einen Beschluss darüber zu fassen, ob eine Vereinbarung nach den §§ 230 oder 
 (4) Die Mitgliedschaft der österreichischen Vertreter im Aufsichts- oder Verwaltungsrat der Europäischen Gesellschaft beginnt mit der Bekanntgabe des Entsendungsbeschlusses (Abs. 2) und endet in den Fällen des § 237 Abs. 5 Z 2 bis 5 sowie im Fall des § 246 Abs. 3.
 
 ## § 248
-<!-- {"label":"§ 248","id":"NOR40053901","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 248","id":"NOR40078756","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
 
-Rechte der Arbeitnehmervertreter im Aufsichts- oder Verwaltungsrat
-§ 248. (1) Für die Beschlussfassung über die Bestellung und Abberufung von Mitgliedern des Vorstandes, die Wahl des Aufsichtsratsvorsitzenden und seines ersten Stellvertreters, über die Wahl und Abberufung des Verwaltungsratsvorsitzenden und seines ersten Stellvertreters sowie über die Bestellung und Abberufung geschäftsführender Direktoren gilt § 110 Abs. 3 dritter und vierter Satz. Im Übrigen haben die Arbeitnehmervertreter im Aufsichts- oder Verwaltungsrat die gleichen Rechte, einschließlich des Stimmrechts, und Pflichten wie die vom zuständigen Organ oder durch die Satzung der Europäischen Gesellschaft bestellten Mitglieder.
+**Rechte der Arbeitnehmervertreter im Aufsichts- oder Verwaltungsrat**
+§ 248. (1) Für die Beschlussfassung über die Bestellung und Abberufung von Mitgliedern des Vorstandes, die Wahl des Aufsichtsratsvorsitzenden und seines ersten Stellvertreters, über die Wahl und Abberufung des Verwaltungsratsvorsitzenden und seines ersten Stellvertreters sowie über die Bestellung und Abberufung geschäftsführender Direktoren gilt § 110 Abs. 3 vierter und fünfter Satz. Im Übrigen haben die Arbeitnehmervertreter im Aufsichts- oder Verwaltungsrat die gleichen Rechte, einschließlich des Stimmrechts, und Pflichten wie die vom zuständigen Organ oder durch die Satzung der Europäischen Gesellschaft bestellten Mitglieder.
 (2) Für das Recht der Arbeitnehmervertreter auf Sitz und Stimme in Ausschüssen des Aufsichts- oder des Verwaltungsrates gilt § 110 Abs. 4 mit der Maßgabe, dass das Recht der Arbeitnehmervertreter auf Sitz und Stimme nicht für Ausschüsse des Verwaltungsrates gilt, die die Beziehungen zwischen der Gesellschaft und den geschäftsführenden Direktoren regeln, ausgenommen Beschlüsse über die Bestellung und Abberufung von geschäftsführenden Direktoren sowie über die Einräumung von Optionen auf Aktien der Gesellschaft.
 
 ## § 249
@@ -2688,6 +2697,68 @@ Rechte der Arbeitnehmervertreter im Aufsichts- oder Verwaltungsrat
 - 4. des § 250 Abs. 1 das zuständige Leitungs- oder Verwaltungsorgan der beteiligten Gesellschaften, betroffenen Tochtergesellschaften, betroffenen Betrieben oder der Vorstand oder Verwaltungsrat der Europäischen Gesellschaft
 binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters bei der zuständigen Bezirksverwaltungsbehörde einen Strafantrag stellt (Privatankläger).
 (3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
+
+## § 254
+<!-- {"label":"§ 254","id":"NOR40078757","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+
+**VII. Teil**
+**Beteiligung der Arbeitnehmer in der Europäischen Genossenschaft**
+**Geltungsbereich**
+§ 254. (1) Die Bestimmungen des VII. Teiles gelten für Unternehmen, die unter den II. Teil fallen und nach der in der Verordnung (EG) Nr. 1435/2003 vom 22. Juli 2003 über das Statut der Europäischen Genossenschaft (SCE) vorgesehenen Rechtsform
+- 1. durch Neugründung, an der mindestens zwei nach dem Recht eines Mitgliedstaates gegründete juristische Personen, die dem Recht mindestens zweier verschiedener Mitgliedstaaten unterliegen sowie allenfalls eine oder mehrere natürliche Personen beteiligt sind, oder
+- 2. durch Verschmelzung von Genossenschaften, die nach dem Recht eines Mitgliedstaates gegründet worden sind und ihren Sitz sowie ihre Hauptverwaltung in einem Mitgliedstaat haben, sofern mindestens zwei von ihnen dem Recht verschiedener Mitgliedstaaten unterliegen, oder
+- 3. durch Umwandlung einer Genossenschaft, die nach dem Recht eines Mitgliedstaates gegründet worden ist und ihren Sitz sowie ihre Hauptverwaltung in einem Mitgliedstaat hat, sofern sie seit mindestens zwei Jahren eine dem Recht eines anderen Mitgliedstaates unterliegende Tochtergesellschaft oder Niederlassung hat,
+gegründet oder geführt werden und ihren Sitz im Inland haben oder haben werden.
+(2) Die Bestimmungen des VII. Teiles gelten weiters für Unternehmen, die unter den II. Teil fallen und nach der in der Verordnung (EG) Nr. 1435/2003 vom 22. Juli 2003 über das Statut der Europäischen Genossenschaft (SCE) vorgesehenen Rechtsform
+- 1. ausschließlich von natürlichen Personen oder
+- 2. von einer einzigen nach dem Recht eines Mitgliedstaates gegründeten juristischen Person und von natürlichen Personen
+gegründet oder geführt werden und ihren Sitz im Inland haben oder haben werden, sofern diese in mindestens zwei Mitgliedstaaten insgesamt mindestens 50 Arbeitnehmer beschäftigen.
+(3) Die Bestimmungen des VII. Teiles gelten weiters für Unternehmen, die unter den II. Teil fallen und nach der in der Verordnung (EG) Nr. 1435/2003 vom 22. Juli 2003 über das Statut der Europäischen Genossenschaft (SCE) vorgesehenen Rechtsform
+- 1. ausschließlich von natürlichen Personen oder
+- 2. von einer einzigen nach dem Recht eines Mitgliedstaates gegründeten juristischen Person und von natürlichen Personen
+gegründet worden sind, ihren Sitz im Inland haben und insgesamt weniger als 50 Arbeitnehmer oder in nur einem Mitgliedstaat 50 oder mehr Arbeitnehmer beschäftigen, sofern nach deren Eintragung mindestens ein Drittel der Gesamtzahl der Arbeitnehmer der Europäischen Genossenschaft und ihrer Tochtergesellschaften und Betriebe in mindestens zwei verschiedenen Mitgliedstaaten einen entsprechenden Antrag stellt oder die Gesamtzahl von 50 Arbeitnehmern in mindestens zwei Mitgliedstaaten erreicht oder überschritten wird. In diesem Fall sind die Bestimmungen des VII. Teiles mit der Maßgabe anzuwenden, dass die Europäische Genossenschaft an Stelle der beteiligten juristischen Personen und die Tochtergesellschaften und Betriebe der Europäischen Genossenschaft an Stelle der betroffenen Tochtergesellschaften und Betriebe treten.
+(4) Wenn an der Gründung einer Europäischen Genossenschaft natürliche Personen beteiligt sind, so sind die Bestimmungen des VII. Teiles mit der Maßgabe anzuwenden, dass alle für die beteiligten juristischen Personen geltenden Regelungen in gleicher Weise auch für die beteiligten natürlichen Personen gelten.
+
+## § 255
+<!-- {"label":"§ 255","id":"NOR40078758","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+
+**Begriffsbestimmungen**
+§ 255. (1) Unter beteiligten juristischen Personen im Sinne des VII. Teiles sind die unmittelbar an der Gründung einer Europäischen Genossenschaft beteiligten Unternehmen zu verstehen. Dies sind im Falle der
+- 1. Neugründung die daran beteiligten Unternehmen;
+- 2. Verschmelzung die zu verschmelzenden Genossenschaften;
+- 3. Umwandlung die umzuwandelnde Genossenschaft.
+(2) Unter Tochtergesellschaft einer beteiligten juristischen Person oder einer Europäischen Genossenschaft im Sinne des VII. Teiles ist ein Unternehmen zu verstehen, auf das die betreffende juristische Person oder die betreffende Europäische Genossenschaft einen beherrschenden Einfluss im Sinne des § 176 ausübt.
+(3) Unter betroffener Tochtergesellschaft ist eine Tochtergesellschaft einer beteiligten juristischen Person zu verstehen, die bei der Gründung einer Europäischen Genossenschaft zu deren Tochtergesellschaft werden soll.
+(4) Unter betroffenem Betrieb ist ein Betrieb einer beteiligten juristischen Person zu verstehen, der bei der Gründung einer Europäischen Genossenschaft zu deren Betrieb werden soll.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR40078759","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+
+**Organe der Arbeitnehmerschaft**
+§ 256. In den Unternehmen, die die Voraussetzungen des § 254 erfüllen, ist nach Maßgabe der Bestimmungen des VII. Teiles ein besonderes Verhandlungsgremium einzusetzen sowie ein SCE-Betriebsrat zu errichten oder ein anderes Verfahren zur Beteiligung der Arbeitnehmer zu schaffen.
+
+## § 257
+<!-- {"label":"§ 257","id":"NOR40078760","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+
+**Anwendbarkeit der Bestimmungen des VI. Teiles**
+§ 257. (1) Im Übrigen gelten die Bestimmungen des VI. Teiles mit der Maßgabe, dass an die Stelle der beteiligten Gesellschaften die beteiligten juristischen Personen, an die Stelle der Europäischen Gesellschaft die Europäische Genossenschaft und an die Stelle des SE-Betriebsrates der SCE-Betriebsrat tritt.
+(2) § 215 Abs. 2 gilt mit der Maßgabe, dass die Aufforderung zur Errichtung des besonderen Verhandlungsgremiums
+- 1. im Fall der Neugründung einer Europäischen Genossenschaft gemäß § 254 Abs. 1 Z 1 oder Abs. 2 mindestens vier Wochen vor Unterzeichnung der Satzung,
+- 2. im Fall einer gemäß § 254 Abs. 3 gegründeten Europäischen Genossenschaft unmittelbar nachdem mindestens ein Drittel der Gesamtzahl der Arbeitnehmer der Europäischen Genossenschaft und ihrer Tochtergesellschaften und Betriebe in mindestens zwei verschiedenen Mitgliedstaaten einen entsprechenden Antrag gestellt hat oder die Gesamtzahl von 50 Arbeitnehmern in mindestens zwei Mitgliedstaaten erreicht oder überschritten wird,
+zu erfolgen hat.
+(3) § 221 Abs. 2 Z 2 gilt mit der Maßgabe, dass der Abschluss einer Vereinbarung, die eine Minderung der Mitbestimmungsrechte der Arbeitnehmer zur Folge hat, nur dann der Mehrheit von zwei Drittel der Stimmen des besonderen Verhandlungsgremiums, die mindestens zwei Drittel der Arbeitnehmer in mindestens zwei Mitgliedstaaten vertreten, bedarf, wenn sich die Mitbestimmung im Fall einer Europäischen Genossenschaft, die gemäß § 254 Abs. 1 Z 1, Abs. 2 oder Abs. 3 gegründet werden soll, auf mindestens 50% der Gesamtzahl der Arbeitnehmer der beteiligten juristischen Personen erstreckt.
+(4) Die Bestimmungen des 3. Abschnittes des 3. Hauptstückes des VI. Teiles über die Mitbestimmung der Arbeitnehmer kommen im Fall einer Europäischen Genossenschaft, die gemäß § 254 Abs. 1 Z 1, Abs. 2 oder Abs. 3 gegründet werden soll, nur dann zur Anwendung, wenn
+- 1. in mindestens einer der beteiligten juristischen Personen Mitbestimmung besteht und sich auf mindestens 50% der Gesamtzahl der Arbeitnehmer aller beteiligten juristischen Personen erstreckt oder
+- 2. in mindestens einer der beteiligten juristischen Personen Mitbestimmung besteht und sich auf weniger als 50% der Gesamtzahl der Arbeitnehmer aller beteiligten juristischen Personen erstreckt, sofern das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst.
+(5) § 252 Abs. 2 zweiter Satz ist mit der Maßgabe anzuwenden, dass § 110 auch auf jene Europäischen Genossenschaften Anwendung findet, die gemäß § 254 den Bestimmungen des VII. Teiles nicht unterliegen.
+(6) Wird der Sitz einer Europäischen Genossenschaft, in der Vorschriften über die Mitbestimmung bestehen, die aber den Bestimmungen des VII. Teiles nicht unterliegt, ins Inland verlegt, so ist den Arbeitnehmern weiterhin zumindest dasselbe Niveau an Mitbestimmungsrechten zu gewährleisten.
+(7) Auf die nach den Bestimmungen dieses Teiles in den Verwaltungsrat einer Europäischen Genossenschaft entsendeten Arbeitnehmervertreter finden jene Bestimmungen in Aufsichtsgesetzen keine Anwendung, die für Mitglieder des Verwaltungsrates eine besondere fachliche Eignung, besondere Qualifikationserfordernisse oder ähnliche Voraussetzungen vorschreiben, es sei denn die Arbeitnehmervertreter werden gemäß § 25 Abs. 1 des SCE-Gesetzes, BGBl. I Nr. 104/2006, zu geschäftsführenden Direktoren des Verwaltungsrates bestimmt.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR40078762","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+
+Verweisungen
+§ 258. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR40078761","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
