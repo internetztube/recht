@@ -378,6 +378,13 @@ Die Mitglieder des Landtages erhalten aus Landesmitteln für die Ausübung ihrer
 **Landesvermögen**
 Für Bürgschaften zu Lasten des Landes, Leasingfinanzierungen, zur Veräußerung oder Belastung von Landesvermögen sowie für Kreditoperationen des Landes ist die Zustimmung oder die Ermächtigung des Landtages erforderlich.
 
+## Art. 37b
+<!-- {"label":"Art. 37b","id":"LBG40007091","since":"2006-08-22","amended_by":"LGBl. Nr. 44/2006"} -->
+
+**Art. 37b**
+**Sicherung der Leistungen der Daseinsvorsorge**
+Von den Anteilsrechten an der Burgenländischen Elektrizitätswirtschafts-Aktiengesellschaft (BEWAG) müssen mindestens 51 % im Eigentum des Landes Burgenland oder von Unternehmungen stehen, an denen das Land Burgenland mehrheitlich beteiligt ist.
+
 ## Art. 38
 <!-- {"label":"Art. 38","id":"LBG12002377","since":"1982-10-04"} -->
 
