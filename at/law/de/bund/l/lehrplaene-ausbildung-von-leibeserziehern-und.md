@@ -72,7 +72,7 @@ Auf Grund des § 3 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserz
 - 48. Lehrgang zur Ausbildung von Sportbadewarten (Anlage D.2)”
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40054477","since":"2004-07-16","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40081458","since":"2006-08-22","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. September 1992 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung, mit welcher Lehrpläne für Schulen zur Ausbildung von Leibeserziehern und Sportlehrern erlassen wurden, BGBl. Nr. 201/1975, in der Fassung der Verordnungen BGBl. Nr. 624/1975, 69/1978, 58/1980, 69/1982, 140/1985 und 202/1987 außer Kraft. Diese Verordnung gilt jedoch noch für Lehrgänge, die vor dem 1. September 1992 eingerichtet wurden.
@@ -80,6 +80,20 @@ Auf Grund des § 3 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserz
 (4) § 1 Z 36, die Neubezeichnung der Anlagen (Z 37 und Z 38) sowie die Anlagen B.3 und C.20 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 282/1996 treten mit 1. Mai 1996 für die Lehrgänge, die ab diesem Zeitpunkt eingerichtet werden, in Kraft.
 (5) § 1 Z 9 und Z 38, die Neunummerierung der Anlagen sowie die Anlagen A.8, A.9 und C.21 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 82/2000 treten mit 1. Jänner 2000 in Kraft.
 (6) § 1 sowie die Anlagen A.3, A.4, A.6, A.7, A.8, B.5, C.2.1, C.2.2, C.2.3, C.3, C.6, C.7, C.8.1, C.8.2, C.15, C.22, C.23, C.24, C.25 und C.26 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 286/2004 treten hinsichtlich des 1. Semesters mit 1. September 2004, hinsichtlich des 2. Semesters mit 1. Februar 2005 und hinsichtlich der weiteren Semester jeweils semesterweise aufsteigend in Kraft. Die Anlagen C.2 und C.8 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 82/2000 treten hinsichtlich des 1. Semesters mit Ablauf des 31. August 2004 und hinsichtlich des 2. Semesters mit Ablauf des 31. Jänner 2005 außer Kraft.
+(7) Anlage A.1 Abschnitt II und V, Anlage A.2 Abschnitt I, II, III und V, Anlage A.4 Abschnitt II und V, Anlage A.5 Abschnitt II und V, Anlage A.6 Abschnitt II und V, Anlage A.8 Abschnitt II und V, Anlage A.9 Abschnitt II und V, Anlage B.1 Abschnitt II und V,
+Anlage B.2 Abschnitt II und V, Anlage B.3 Abschnitt II und V,
+Anlage B.4 Abschnitt II und V, Anlage B.5 Abschnitt II und V,
+Anlage B.6 Abschnitt II und V, Anlage B.7 Abschnitt II, Anlage B.8
+Abschnitt II und V, Anlage C.1 Abschnitt II und V, Anlage C.3
+Abschnitt II und V, Anlage C.4 Abschnitt II und V, Anlage C.5
+Abschnitt II und V, Anlage C.9 Abschnitt II und V, Anlage C.10
+Abschnitt II, Anlage C.11 Abschnitt II und V, Anlage C.12
+Abschnitt II und V, Anlage C.13 Abschnitt II und V, Anlage C.14
+Abschnitt II und V, Anlage C.15 Abschnitt II und V, Anlage C.16
+Abschnitt II und V, Anlage C.17 Abschnitt II und V, Anlage C.18
+Abschnitt II und V, Anlage C.19 Abschnitt II und V, Anlage C.22
+Abschnitt II und V, Anlage C.23 Abschnitt II und V, Anlage C.24
+Abschnitt II und V, Anlage C.25 Abschnitt II und V, Anlage D.1 Abschnitt II und V sowie Anlage D.2 Abschnitt II und V dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 307/2006 treten mit 1. September 2006 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12124247","since":"1992-09-01"} -->
