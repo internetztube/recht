@@ -92,7 +92,7 @@ Musikinstrumentenbau (Anlagen 1C und 1C.1.6)
 Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 224/1965 (Anm.: richtig: BGBl. Nr. 244/1965), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 518/1993, wurden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht schon in den Anlagen 1 bis 6 dieses Bundesgesetzes erfaßt sind, im Einvernehmen mit dem Bundeskanzler in die in der Rubrik „Lehrverpflichtungsgruppe“ der Stundentafel der Lehrpläne angeführten Lehrverpflichtungsgruppe eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 des genannten Bundesgesetzes erfaßt sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR40077725","since":"2006-05-25","amended_by":"BGBl. II Nr. 198/2006"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR40081935","since":"2006-08-23","amended_by":"BGBl. II Nr. 313/2006"} -->
 
 **Artikel III**
 § 1. (1) Diese Verordnung tritt mit Ausnahme der Lehrpläne für den Religionsunterricht für die 1. Klasse mit 1. September 1986, die
@@ -118,6 +118,9 @@ Zugleich tritt Artikel I § 2 außer Kraft.
 - 3. die Anlagen 1A, 1A.1.1, 1A.1.2, 1A.1.3, 1A.1.4, 1A.2.1, 1A.2.2, 1A.3.1, 1A.3.2, 1A.4.1, 1A.4.2, 1A.4.3, 1A.6.1, 1A.6.2, 1A.6.4, 1A.6.5, 1A.6.6, 1A.6.7, 1B.5.2, 1B.5.3, 1B.5.4, 1B.5.5, 1B.5.6, 1B.5.7, 1C.1.1, 1C.1.2, 1C.1.3, 1C.1.4, 1C.1.5, 1C.1.6, 1C.1.8, 1C.1.9, 1C.2.2, 1C.2.3, 1C.2.4, 1C.2.6, 1D und 1E treten mit 1. September 2003 in Kraft;
 - 4. die Anlagen 1A.2.3, 1A.6.3, 1B.2.1, 1B.5.1, 1C.1.7, 1C.2.1, 1C.2.5, 2C.1.1, 2E, 3A, 3A.2.1, 3A.3.1, 3A.3.2, 3A.3.3, 3A.3.5, 3A.4.1, 3A.4.2, 3A.5.1 und 3C.1.1 treten mit Ablauf des 31. August 2003 außer Kraft.
 (7) Die Anlagen 1A, 1A.1.1, 1A.1.2, 1A.1.3, 1A.1.4, 1A.2.1, 1A.2.2, 1A.3.1, 1A.3.2, 1A.4.1, 1A.4.2, 1A.4.3, 1A.6.1, 1A.6.2, 1A.6.4, 1A.6.5, 1A.6.6, 1A.6.7, 1B, 1B.5.2, 1B.5.3, 1B.5.4, 1B.5.5, 1B.5.6, 1B.5.7, 1C, 1C.1.1, 1C.1.2, 1C.1.3, 1C.1.4, 1C.1.5, 1C.1.6, 1C.1.8, 1C.1.9, 1C.2.2, 1C.2.3, 1C.2.4 und 1C.2.6 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 198/2006 treten mit 1. September 2006 in Kraft.
+(7) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 313/2006 treten wie folgt in Kraft:
+- 1. die Anlagen 1D (Lehrplan der Hotelfachschule) und 1E (Lehrplan der Tourismusfachschule) treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. und 2. Klasse mit 1. September 2006 sowie hinsichtlich der 3. Klasse mit 1. September 2007 in Kraft;
+- 2. die Änderungen in den Anlagen 1D und 1E in der Fassung vor der Verordnung BGBl. II Nr. 313/2006 treten mit 1. September 2006 in Kraft.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12110853","since":"1995-09-01","amended_by":"BGBl. Nr. 664/1995"} -->
