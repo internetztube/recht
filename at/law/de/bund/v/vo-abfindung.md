@@ -13,15 +13,15 @@ language_status: "official"
 # Abfindungsmenge, Brenndauer und Brennfristen bei der Herstellung von Alkohol unter Abfindung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12054305","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40081595","since":"2006-08-25","amended_by":"BGBl. II Nr. 319/2006"} -->
 
 **Abfindungsmenge**
-§ 1. Abfindungsmenge ist die Alkoholmenge, die bei der Herstellung von Alkohol unter Abfindung der Alkoholsteuer unterliegt. Die Abfindungsmenge ist nach den Alkoholausbeuten für 100 Liter zur Destillation der in den §§ 2 und 3 genannten aufbereiteten alkoholbildenden Stoffe oder 100 kg des in § 4 genannten Getreides zu ermitteln. Von der in einer Abfindungsanmeldung insgesamt ermittelten Alkoholausbeute sind Mengen, die gemäß § 4 Abs. 2 Z 5 in Verbindung mit § 70 Abs. 1 des Alkohol – Steuer und Monopolgesetzes 1995, dem Abfindungsberechtigten als Hausbrand steuerfrei zustehen, vor Berechnung der Steuer abzuziehen.
+§ 1. Abfindungsmenge ist die Alkoholmenge, die bei der Herstellung von Alkohol unter Abfindung der Alkoholsteuer unterliegt. Die Abfindungsmenge ist nach den Alkoholausbeuten für 100 Liter zur Destillation der in den §§ 2 und 3 genannten aufbereiteten alkoholbildenden Stoffe oder 100 kg des in § 4 genannten Getreides zu ermitteln. Von der in einer Abfindungsanmeldung insgesamt ermittelten Alkoholausbeute sind Mengen, die gemäß § 4 Abs. 2 Z 5 in Verbindung mit § 70 Abs. 1 des Alkoholsteuergesetzes, dem Abfindungsberechtigten als Hausbrand steuerfrei zustehen, vor Berechnung der Steuer abzuziehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12057091","since":"1998-07-01","amended_by":"BGBl. II Nr. 172/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40081597","since":"2006-08-25","amended_by":"BGBl. II Nr. 319/2006"} -->
 
-§ 2. Unbeschadet der für Probebetriebe gemäß § 69 Abs. 3 des Alkohol – Steuer und Monopolgesetzes 1995, BGBl. Nr. 703/1994, und in § 3 vorgesehenen Regelungen, gelten für 100 Liter zur Destillation aufbereitete alkoholbildende Stoffe und Obstweine folgende Ausbeuten:
+§ 2. Unbeschadet der für Probebetriebe gemäß § 69 Abs. 3 des Alkoholsteuergesetzes, BGBl. Nr. 703/1994, und in § 3 vorgesehenen Regelungen, gelten für 100 Liter zur Destillation aufbereitete alkoholbildende Stoffe und Obstweine folgende Ausbeuten:
 l A
 - 1. Äpfel, Birnen 3
 - 2. Sonstiges Kernobst 2
@@ -34,13 +34,14 @@ l A
 - 9. Sonstige Beeren 2
 - 10. Weintrauben 4,5
 - 11. Traubenwein 10
-- 12. Sonstiger Obstwein aus in Z 1 bis 9 genannten Stoffen 6
+- 12. Sonstiger Obstwein aus in Z 1 bis 9 genannten Stoffen . 6
 - 13. Obstweinhefe und Traubenweinhefe, flüssig 3
 - 14. Obstweinhefe und Traubenweinhefe, gepreßt 2
 - 15. Treber und Trester 2,5
 - 16. Meisterwurz, Enzianwurzeln 2
 - 17. Halmrüben 2
 - 18. nicht selbstgewonnene Äpfel, Birnen und nicht selbstgewonnenes sonstiges Kernobst 3,6 l A.
+Der Ausbeutesatz für zugekauftes Kernobst nach Z 18 findet bei jenen Abfindungsberechtigten Anwendung, die gemäß § 111 Abs. 1 und 2 Alkoholsteuergesetz zur Herstellung von 300 l A und zum Zukauf von alkoholbildenden Stoffen berechtigt sind.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12054884","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
@@ -72,12 +73,6 @@ l A
 (5) Die Herstellung des Alkohols aus den in der Anmeldung zur Alkoholherstellung angegebenen Rohstoffen darf nur innerhalb der zugelassenen Brenndauer erfolgen.
 (6) Innerhalb der in einer Anmeldung zur Alkoholherstellung festgelegten Brenndauer darf der Abfindungsberechtigte weder weitere Brennverfahren durchführen noch weitere Brenngeräte verwenden.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR12054311","since":"1995-01-01"} -->
-
-**Aufteilung der Brenndauer auf Brennfristen**
-§ 7. Bei der nach § 6 zu ermittelnden Brenndauer ist eine Aufschlüsselung nach Roh- und Feinbrand nicht erforderlich. Die Herstellung des Alkohols aus den in der Abfindungsanmeldung ausgewiesenen Rohstoffen darf nur innerhalb der vom Zollamt zugelassenen Brennzeit vorgenommen werden.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054312","since":"1995-01-01"} -->
 
@@ -91,11 +86,6 @@ l A
 <!-- {"label":"§ 9","id":"NOR12054313","since":"1995-01-01"} -->
 
 § 9. Werden von Abfindungsberechtigten Maischen aus Stoffen angemeldet, die nicht gemischt verarbeitet werden, kann für die zweite und jede weitere Maische die Brenndauer um zwei Stunden verlängert werden.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12054314","since":"1995-01-01"} -->
-
-§ 10. Steht bei Aufteilung der Brenndauer für den letzten Tag nur ein Zeitraum zur Verfügung, in dem ein Abtrieb nicht durchgeführt werden kann, ist die Brennfrist vorangehender Tage über 18 Uhr zu verlängern oder zu kürzen und dadurch die Brennfrist des letzten Tages so festzulegen, daß innerhalb dieses Zeitraumes ein Abtrieb möglich ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40081603","since":"2006-07-01","amended_by":"BGBl. II Nr. 319/2006"} -->
@@ -114,12 +104,13 @@ l A
 (4) Der in der Anmeldung zur Alkoholherstellung errechnete Steuerbetrag wird dem Abfindungsberechtigten bei unbarer Zahlung in Form eines Tagesauszuges bekanntgegeben. Der dem Tagesauszug angeschlossene Erlagschein ist zur Zahlung bestimmt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12057093","since":"1998-07-01","amended_by":"BGBl. II Nr. 172/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40081605","since":"2006-08-25","amended_by":"BGBl. II Nr. 319/2006"} -->
 
 § 12. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
 (2) § 2, § 3, § 4, die Anlage zu § 6 und § 12 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 115/1996 treten mit 1. Mai 1996 in Kraft.
 (3) § 6 Abs. 3 und die Anlage zu § 6 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 77/1997 treten mit 1. Mai 1997 in Kraft.
 (4) § 2 Z 18, § 4 erster Satz und § 12 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 172/1998 treten mit 1. Juli 1998 in Kraft.
+(5) Die § 5, § 6 und § 11 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 319/2006 treten mit 1. Juli 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12056160","since":"1997-05-01","amended_by":"BGBl. II Nr. 77/1997"} -->
