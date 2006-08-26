@@ -48,7 +48,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40070507","since":"2005-11-05","amended_by":"BGBl. II Nr. 359/2005"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40082055","since":"2006-08-26","amended_by":"BGBl. II Nr. 321/2006"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -92,6 +92,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
   - b) die Ergänzung der Didaktischen Grundsätze der Pflichtgegenstände Musikerziehung sowie Bildnerische Erziehung in der Anlage A/m1 Sechster Teil;
   - c) die Ergänzung der Didaktischen Grundsätze des Pflichtgegenstandes Musikkunde in der Anlage A/m3 Sechster Teil;
   - d) die Ergänzung der Didaktischen Grundsätze des Pflichtgegenstandes Sportkunde in der Anlage A/sp Sechster Teil.
+(12) Die Anlagen A und A/m1 Zweiter, Vierter und Sechster Teil, die Anlagen A/w, A/m3, A/lF und B Vierter und Sechster Teil, die Anlagen A/m2, A/sl, B/m1 und C Vierter Teil, Anlage A/sp Erster, Vierter und Sechster Teil, Anlage B/m2 Erster und Vierter Teil sowie die Anlagen D und D/m dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 321/2006 treten mit 1. September 2006 in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
@@ -110,7 +111,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40070516","since":"2005-11-05","amended_by":"BGBl. II Nr. 359/2005"} -->
+<!-- {"label":"Anl. 1","id":"NOR40082058","since":"2006-08-26","amended_by":"BGBl. II Nr. 321/2006"} -->
 
 Anlage A
 ---------
@@ -1342,18 +1343,17 @@ Die Beschleunigung des Lebens und das schnelle Vergessen unterbrechen und im Inn
 Erweiterungsbereich:
 Die Inhalte des Erweiterungsbereiches werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 - 5. bis 8. Klasse:
-Siehe die Anlage 1 der Bekanntmachung BGBl. Nr. 89/1984.
-  - bb) WAHLPFLICHTGEGENSTAND R.-k. RELIGION
+Siehe die Bekanntmachung BGBl. Nr. 89/1984 in der geltenden Fassung.
+- bb) WAHLPFLICHTGEGENSTAND R.-k. RELIGION
 Siehe Anlage 3 zur Bekanntmachung BGBl. Nr. 89/1984 in der Fassung BGBl. Nr. 104/1990.
-- cc) FREIGEGENSTAND MIT ENTSPRECHENDEN ANFORDERUNGEN FÜR BESONDERS BEGABTE UND INTERESSIERTE SCHÜLER R.-k. RELIGION
-Siehe Anlage 4 zur Bekanntmachung BGBl. Nr. 89/1984 in der Fassung BGBl. Nr. 104/1990.
-- b) EVANGELISCHER RELIGIONSUNTERRICHT
-  - aa) PFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
+- cc) (Anm.: aufgehoben durch BGBl. II Nr. 321/2006)
+  - b) EVANGELISCHER RELIGIONSUNTERRICHT
+    - aa) PFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
 Unterstufe
 Siehe die Bekanntmachung BGBl. II Nr. 201/2002.
 Oberstufe
 Siehe die Bekanntmachung BGBl. II Nr. 192/2005.
-  - bb) WAHLPFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
+    - bb) WAHLPFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
 Das Wahlpflichtfach evangelische Religion übernimmt die Bildungs- und Lernziele des Pflichtfaches evangelischer Religionsunterricht und dient dem Schüler zur Vertiefung, zu einem erweiterten Einblick in das Denken der evangelischen Theologie, zur Einführung in wissenschaftliches Arbeiten und bietet die Möglichkeit, erlerntes Wissen zu erproben.
 Aus den folgenden Themenbereichen können die Schüler gemeinsam mit dem Lehrer Schwerpunkte für jeweils ein Unterrichtsjahr auswählen, wobei Bedacht darauf zu nehmen ist, daß bei einem zweijährigen Lehrgang im Wahlpflichtfach evangelische Religion eine weiterführende Themenauswahl getroffen werden soll. Die in der Schule üblichen Arbeits- und Lernformen sollen nach Möglichkeit zur Gänze ausgeschöpft werden.
 Die unter den Buchstaben angeführten Themen können sowohl als Teilaspekte des Gesamtthemas wie auch als Einzelthemen bearbeitet werden.
@@ -11121,7 +11121,7 @@ Die Schülerinnen und Schüler sollen
   - - mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
 
 ## Anl. 2/m2
-<!-- {"label":"Anl. 2/m2","id":"NOR40072970","since":"2005-06-29","amended_by":"BGBl. II Nr. 192/2005"} -->
+<!-- {"label":"Anl. 2/m2","id":"NOR40082236","since":"2006-08-26","amended_by":"BGBl. II Nr. 321/2006"} -->
 
 Anlage B/m2
 _______________
@@ -11193,101 +11193,79 @@ DEUTSCH
 Didaktische Grundsätze:
 Mit demselben Zusatz wie Anlage B für das Oberstufenrealgymnasium.
 **LEBENDE FREMDSPRACHE (ERSTE)**
-(Englisch, Französisch, Italienisch, Russisch, Spanisch,
-Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
-Kroatisch)
+**(Englisch, Französisch, Italienisch, Russisch, Spanisch,**
+**Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,**
+Kroatisch, Slowakisch, Polnisch)
 Didaktische Grundsätze:
 Wie Anlage B für das Oberstufenrealgymnasium.
 
 ## Anl. 2/sp
-<!-- {"label":"Anl. 2/sp","id":"NOR40072971","since":"2004-09-01","amended_by":"BGBl. II Nr. 277/2004"} -->
+<!-- {"label":"Anl. 2/sp","id":"NOR40082249","since":"2006-08-26","amended_by":"BGBl. II Nr. 321/2006"} -->
 
-Anlage B/sp
-_______________
-**LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER**
-**BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
+**Anlage B/sp**
+**LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
 **ERSTER TEIL**
-ALLGEMEINES BILDUNGSZIEL
+**ALLGEMEINES BILDUNGSZIEL**
 Wie Anlage A.
-Darüber hinaus führt das Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertieftem Verständnis der wesentlichen geistigen Grundlagen der Leibeserziehung und der Phänomene des Sports.
+Darüber hinaus führt das Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertieftem Verständnis der wesentlichen geistigen Grundlagen der Bewegungserziehung und der Phänomene des Sports.
 **ZWEITER TEIL**
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
 Wie Anlage A.
 **DRITTER TEIL**
-SCHUL- UND UNTERRICHTSPLANUNG
+**SCHUL- UND UNTERRICHTSPLANUNG**
 Wie Anlage A.
 **VIERTER TEIL**
 **STUNDENTAFEL**
-a) PFLICHTGEGENSTÄNDE
-____________________________________________________________________
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
-gegenstände Ober- verpflich-
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
-____________________________________________________________________
-Religion ........ 2 2 2 2 8 (III)
-Deutsch ......... 4 3 3 3 13 (I)
-Erste lebende
-Fremdsprache .... 3 3 3 3 12 (I)
-Zweite lebende
-Fremdsprache/
-Latein .......... 4 3 3 3 13 (I)
-Geschichte und
-Sozialkunde/
-Politische
-Bildung ......... 1 2 2 2 7 III
-Geographie und
-Wirtschafts-
-kunde ........... 2 1 2 2 7 (III)
-Mathematik ...... 4 3 3 3 13 (II)
-Biologie und
-Umweltkunde ..... 2 2 - 2 6 III
-Chemie .......... - - 2 2 4 (III)
-Physik .......... - 2 2 2 6 (III)
-Psychologie und
-Philosophie ..... - - 2 2 4 III
-Informatik ...... 2 - - - 2 II
-Musikerziehung )
-*) .............)
-Bildnerische ...) 2 *1) 1 *1) - - 3 (IVa)
-Erziehung *)....)
-Leibesübungen ... 7 7 7 5 26 (IVa)
-Sportkunde *) ... 1 1 2 2 6 III
-____________________________________________________________________
-Summe der
-Pflichtgegen-
-stände 34 30 33 33 130
-____________________________________________________________________
-bb) Wahlpflicht-
-gegenstände ..... 6 6
-____________________________________________________________________
-Gesamtwochenstundenzahl aa) + bb) 136
-____________________________________________________________________
+**a) PFLICHTGEGENSTÄNDE**
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Deutsch | 4 | 3 | 3 | 3 | 13 | (I) |
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
+| Zweite lebende Fremdsprache/ Latein | 4 | 3 | 3 | 3 | 13 | (I) |
+| Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
+| Mathematik | 4 | 3 | 3 | 3 | 13 | (II) |
+| Biologie und Umweltkunde | 2 | 2 | – | 2 | 6 | III |
+| Chemie | – | – | 2 | 2 | 4 | (III) |
+| Physik | – | 2 | 2 | 2 | 6 | (III) |
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
+| Informatik | 2 | – | – | – | 2 | II |
+| Musikerziehung *) | /Dokumente/Bundesnormen/NOR40082249/image001.jpg | 2 1) | 2 1) | – | – | 4 | (IVa) |
+| Bildnerische Erziehung *) |
+| Bewegung und Sport | 7 | 7 | 7 | 5 | 26 | (IVa) |
+| Sportkunde *) | 1 | 1 | 2 | 2 | 6 | III |
+| Summe der Pflichtgegenstände | 34 | 30 | 33 | 33 | 130 |
+| /Dokumente/Bundesnormen/NOR40082249/image002.jpg |
+| bb) Wahlpflichtgegenstände | 6 | 6 |
+| Gesamtwochenstundenzahl aa) + bb) | 136 |
+______________________
 *) Typenbildende Pflichtgegenstände.
-*1) Alternative Pflichtgegenstände.
+1) Alternative Pflichtgegenstände.
 Im übrigen wie Anlage B für das Oberstufenrealgymnasium.
 - bb) Wahlpflichtgegenstände
 Wie Anlage A, mit folgender Abweichung:
 Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Bildnerische Erziehung” ist einzufügen:
 „Sportkunde.... - (2) (2) (2) 4/2 6) III”
 **FÜNFTER TEIL**
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Wie Anlage A.
 **SECHSTER TEIL**
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+**LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
 Wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalunterricht, mit folgenden Abweichungen:
-PHYSIK
+**PHYSIK**
 Wie Anlage A für das Gymnasium.
-MUSIKERZIEHUNG
-**Wie Anlage A**
-BILDNERISCHE ERZIEHUNG
-**Wie Anlage A**
-LEIBESÜBUNGEN
+**MUSIKERZIEHUNG**
+Wie Anlage A
+**BILDNERISCHE ERZIEHUNG**
+Wie Anlage A
+**BEWEGUNG UND SPORT**
 Wie Anlage A/sp.
-SPORTKUNDE
+**SPORTKUNDE**
 Wie Anlage A/sp.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40072972","since":"2005-11-05","amended_by":"BGBl. II Nr. 359/2005"} -->
+<!-- {"label":"Anl. 3","id":"NOR40082260","since":"2006-08-26","amended_by":"BGBl. II Nr. 321/2006"} -->
 
 **Anlage C**
 ____________
@@ -11464,7 +11442,7 @@ Wie Anlage A für das Gymnasium mit folgender Ergänzug: Die Stundensumme in der
 **LEBENDE FREMDSPRACHE (ZWEITE)**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch,**
 **Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,**
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 Wie Anlage A für das Gymnasium mit folgender Ergänzug: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
 
 ## Anl. 4
