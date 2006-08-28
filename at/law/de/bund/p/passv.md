@@ -79,20 +79,16 @@ Diese Eintragungen können auch auf einer Vignette aufgebracht in das Dokument e
 gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12065447","since":"1996-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40079174","since":"2006-08-28","amended_by":"BGBl. II Nr. 222/2006"} -->
 
-Anlage D
-------------
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+**Anlage D**
+(Anm.: Anlage D ist als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12065448","since":"1996-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40079175","since":"2006-08-28","amended_by":"BGBl. II Nr. 222/2006"} -->
 
-Anlage E
-------------
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+**Anlage E**
+(Anm.: Anlage E ist als PDF dokumentiert.)
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40027989","since":"2002-01-09","amended_by":"BGBl. II Nr. 6/2002"} -->
