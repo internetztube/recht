@@ -35,10 +35,11 @@ language_status: "official"
 (2) Abs.1 gilt auch für Anträge von Studierenden des Bruckner-Konservatoriums des Bruckner-Konservatoriums Linz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40056828","since":"2004-10-13"} -->
+<!-- {"label":"§ 4","id":"NOR40081620","since":"2006-08-30","amended_by":"BGBl. II Nr. 322/2006"} -->
 
 In-Kraft-Treten
-§ 4. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
+§ 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
+(2) Z 12 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 322/2006 tritt mit 1. September 2006 in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40056829","since":"2004-10-13"} -->
