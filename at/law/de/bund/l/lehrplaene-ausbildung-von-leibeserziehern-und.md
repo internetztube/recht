@@ -102,11 +102,11 @@ Artikel II
 Die in den Anlagen enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgemeinschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch BGBl. Nr. 329/1988, bekanntgemacht.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR12124248","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40081460","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage A.1
 ----------
-SPORTLEHRERAUSBILDUNG
+**SPORTLEHRERAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Sportlehrern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Sportlehrers vertraut zu machen. Sportlehrer im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Fachlehrer für den Sportunterricht, der befähigt ist, eine allgemeine sportliche Grundausbildung und darüber hinaus eine vertiefte Ausbildung in mindestens einer Sportart zu vermitteln. Er soll befähigt sein, die Freizeit- und Urlaubsbetreuung aller Altersgruppen zu gestalten.
 II. STUNDENTAFEL
@@ -126,8 +126,8 @@ Organisationslehre............. 1 - - - 1
 5. Lebenskunde.................... 1 - - - 1
 6. Betriebskunde und
 Kaufmännisches Rechnen......... 1 1 - - 2
-7. Geschichte der Leibesübungen
-(des Sports)................... 1 - - - 1
+7. Geschichte von Bewegung
+und Sport...................... 1 - - - 1
 8. Gerätekunde und Sportstättenbau 1 - - - 1
 9. Funktionelle Anatomie und
 Haltungsdeformitäten........... 2 - - - 2
@@ -200,11 +200,11 @@ Die Spezialausbildung des 3. und 4. Semesters soll den Sportlehrer in die Lage v
 In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Sportlehrers Bedacht zu nehmen. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. Der Lehrstoff ist sportbezogen darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den fachdidaktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 Die Ausbildung in den fachdidaktischen Übungen (Ggst. 19-37) soll den künftigen Sportlehrer befähigen, einen wirkungsvollen, spartengerechten Unterricht zu führen. Das Verbessern des Eigenkönnens soll primär der Erkenntnisgewinnung dienen. Die für die praktische Tätigkeit notwendigen theoretischen Grundlagen wie zB Geschichte, Regelkunde, Sichern und Helfen und weitere notwendige Maßnahmen sind zu vermitteln.
 In den fachdidaktischen Übungen jener Sportarten, in denen meßbare Leistungen erbracht werden müssen, sind Limits zu erbringen, die den Schülern zu Beginn der Unterrichtsveranstaltung mitgeteilt werden müssen. Diese Anforderungen bilden eine der Grundlagen für einen positiven Abschluß.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Bildungs- und Lehraufgaben:
-Unter Bedachtnahme auf die Aufgaben der Schulen gemäß dem Bundesgesetz über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern sowie unter Bedachtnahme auf die allgemeinen Bildungsziele in den Lehrplänen der einzelnen Lehrgänge soll auch der Religionsunterricht vor allem auf die spezielle berufliche Situation der zukünftigen Leibeserzieher und Sportlehrer ausgerichtet sein. Ausgangspunkt ist das Kulturphänomen „Sport''. Dieses gilt es hinsichtlich ethischer, philosophisch-anthropologischer und theologischer Grundlagen zu reflektieren, zu begründen und in seinen Problemen richtungsweisend aufzuarbeiten. Der Religionsunterricht hat ausgehend von einem anthropologischen Grundsatz die theologische Dimension, vor allem in den ethisch-anthropologischen Fragen sowie die Letztbegründung und ganzheitliche Einordnung in den christlichen Lebensentwurf aufzuzeigen und Jesus Christus als Sinnantwort für den Menschen zu verkünden. Der Unterricht soll in besonderer Weise gewissensbildend wirken sowie Erziehung zu Frieden und verantworteter Freizeit sein. Der Religionsunterricht soll darlegen, daß Sport kein Religionsersatz sein kann. In den Unterricht ist daher die zeitgemäße Begründung des Sonntagsgottesdienstes einzubauen. Probleme der Freizeit-, Wochenend- und Sportentwicklung müssen aufgezeigt werden. Die positiven Werte des Sports sind überzeugend herauszuarbeiten, und auf Fehlentwicklungen muß aufmerksam gemacht werden. Die Leiblichkeit des Menschen ist biblisch aufzuweisen, zu begründen und zu bewerten.
+Unter Bedachtnahme auf die Aufgaben der Schulen gemäß dem Bundesgesetz über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern sowie unter Bedachtnahme auf die allgemeinen Bildungsziele in den Lehrplänen der einzelnen Lehrgänge soll auch der Religionsunterricht vor allem auf die spezielle berufliche Situation der zukünftigen Leibeserzieher und Sportlehrer ausgerichtet sein. Ausgangspunkt ist das Kulturphänomen „Sport”. Dieses gilt es hinsichtlich ethischer, philosophisch-anthropologischer und theologischer Grundlagen zu reflektieren, zu begründen und in seinen Problemen richtungsweisend aufzuarbeiten. Der Religionsunterricht hat ausgehend von einem anthropologischen Grundsatz die theologische Dimension, vor allem in den ethisch-anthropologischen Fragen sowie die Letztbegründung und ganzheitliche Einordnung in den christlichen Lebensentwurf aufzuzeigen und Jesus Christus als Sinnantwort für den Menschen zu verkünden. Der Unterricht soll in besonderer Weise gewissensbildend wirken sowie Erziehung zu Frieden und verantworteter Freizeit sein. Der Religionsunterricht soll darlegen, daß Sport kein Religionsersatz sein kann. In den Unterricht ist daher die zeitgemäße Begründung des Sonntagsgottesdienstes einzubauen. Probleme der Freizeit-, Wochenend- und Sportentwicklung müssen aufgezeigt werden. Die positiven Werte des Sports sind überzeugend herauszuarbeiten, und auf Fehlentwicklungen muß aufmerksam gemacht werden. Die Leiblichkeit des Menschen ist biblisch aufzuweisen, zu begründen und zu bewerten.
 Didaktische Grundsätze:
 Zur Erreichung der Bildungsziele ist es erforderlich, von der Vorbildung und von der konkreten Situation der Schüler auszugehen. Je lebensnäher und erfahrungsbezogener die einzelnen Themen dargeboten werden, um so eher wird eine spätere Umsetzung durch die zukünftigen Leibeserzieher und Sportlehrer ermöglicht. Eine Reihe von Themen (zB Konfliktregelung und christliches Verzeihen) können in einer offenen und lebensnahen Diskussion vom Bereich des Sports auf andere Lebensbereiche (zB Ehe und Familie) übertragen werden.
 Großer Wert muß auf eine entsprechende Motivation, auf interessante Darbietung sowie auf sport(art)spezifische Themen gelegt werden. Nach Möglichkeit soll der Religionslehrer persönliche Erfahrungen im Sport in den Religionsunterricht einbringen. Durch den Einsatz geeigneter Medien, vor allem aus dem Bereich des Sports, soll der Unterricht anschaulich und motivierend gestaltet werden.
@@ -215,11 +215,11 @@ KERNTHEMEN
 A. Werterziehung im Sport:
 Ehrlichkeit, Selbstbeherrschung, Selbstlosigkeit, verzeihen und sich entschuldigen lernen, Schmerzen und Ungerechtigkeit ertragen lernen, Wahrhaftigkeit beim Spiel, Verstellung und Lüge.
 B. Fairneß:
-Abriß einer philosophischen Ethik über die Frage von „Gut und Böse'': Kant - Kategorischer Imperativ; Thomas von Aquin - Naturrechtsethik; Neues Testament - Goldene Regel. Die Schwächen europäischer Ethiken aufzeigen (Utilitarismus, Durchschnittsmoral, Erfolgsethik, Hedonismus ...). Darlegung der ethischen Problematik des reinen „Erfolgssports'' anhand des „taktischen Fouls''; Gegenkonzepte gegen Gewaltstrukturen aufzeigen und positive Möglichkeiten, die zum Erfolg führen können, aufzeigen. Bibeltexte (Bergpredigt, Rangstreit der Jünger, vom sinnlosen Reichtum ua.).
+Abriß einer philosophischen Ethik über die Frage von „Gut und Böse”: Kant - Kategorischer Imperativ; Thomas von Aquin - Naturrechtsethik; Neues Testament - Goldene Regel. Die Schwächen europäischer Ethiken aufzeigen (Utilitarismus, Durchschnittsmoral, Erfolgsethik, Hedonismus ...). Darlegung der ethischen Problematik des reinen „Erfolgssports” anhand des „taktischen Fouls”; Gegenkonzepte gegen Gewaltstrukturen aufzeigen und positive Möglichkeiten, die zum Erfolg führen können, aufzeigen. Bibeltexte (Bergpredigt, Rangstreit der Jünger, vom sinnlosen Reichtum ua.).
 C. Hochleistungs- und Berufssport:
 Den positiven Sinn ua. am Gleichnis von den Talenten, Grenzen und Unsinn desselben aufzeigen (Gewalt, Egoismus, Haß, unfaire Praktiken, Verzweckung von Menschen für Show und Kommerz).
 D. Konflikte im Sport:
-Wert-, Normen-, Interessen- und Rollenkonflikte; damit im Zusammenhang der Konflikt zwischen Gottesdienstbesuch und Sportveranstaltungen am Sonntagvormittag (besonders für Jugendliche und Ministranten); richtige und falsche Konfliktlösungsstrategien. Orientierung an Jesus Christus bei Konfliktlösung: Kreuz auf sich nehmen (Grenze von Konfliktlösungen), Gleichnis vom verlorenen Sohn (verzeihen lernen); das Hohelied der Liebe nach Paulus ua. Bibeltexte; am Beispiel „Trainereffekt'' eine oftmalige falsche und „billige'' Konfliktlösung aufzeigen; der Trainer muß selbst lernen und lehren, vor allem in Kampfsportarten, verzeihen und vergessen können, Ungerechtigkeiten ertragen, sich entschuldigen lernen. Schuld und Vergebung.
+Wert-, Normen-, Interessen- und Rollenkonflikte; damit im Zusammenhang der Konflikt zwischen Gottesdienstbesuch und Sportveranstaltungen am Sonntagvormittag (besonders für Jugendliche und Ministranten); richtige und falsche Konfliktlösungsstrategien. Orientierung an Jesus Christus bei Konfliktlösung: Kreuz auf sich nehmen (Grenze von Konfliktlösungen), Gleichnis vom verlorenen Sohn (verzeihen lernen); das Hohelied der Liebe nach Paulus ua. Bibeltexte; am Beispiel „Trainereffekt” eine oftmalige falsche und „billige” Konfliktlösung aufzeigen; der Trainer muß selbst lernen und lehren, vor allem in Kampfsportarten, verzeihen und vergessen können, Ungerechtigkeiten ertragen, sich entschuldigen lernen. Schuld und Vergebung.
 E. Weitere Themen:
 Profiethik, Schiedsrichterethik, Medienethik, Extremsportarten, Verantwortung für die Gesundheit, Aussagen der christlichen Morallehre und der christlichen Soziallehre.
 ERWEITERUNGSTHEMEN:
@@ -297,7 +297,7 @@ Lehrstoff:
 Begriff der Betriebsführung, der Güterverwaltung, des An- und Verkaufes; Grundsätze des Vertragswesens; Grundrechnungsarten; Einführung in die Buchführung an Hand einfacher, facheinschlägiger Beispiele; Gewerbeordnung und Handelsrecht; Rechtsformen einer Sportschule; Haftung.
 - 2. Semester (1 Wochenstunde)
 Versicherungs- und Buchhaltungsfragen. Investitionsfinanzierung.
-- 7. Geschichte der Leibesübungen (des Sports)
+- 7. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Verstehen der historischen Grundlagen des Sports mit besonderen Hinweisen auf Österreich; Hinführen zu einem verstärkten Kritikbewußtsein.
 Lehrstoff:
@@ -588,13 +588,13 @@ Spezielle Trainingsformen in Theorie und Praxis.
 Erweiterung und Vertiefung der im 3. Semester angebotenen Bildungsinhalte sowie Setzen von Schwerpunkten, einschließlich der Verwendung von Hilfsmitteln.
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR12124249","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR40081463","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage A.2
 ----------
-LEIBESERZIEHERAUSBILDUNG
+**LEIBESERZIEHERAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
-Der Lehrgang zur Ausbildung von Leibeserziehern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Leibeserziehers vertraut zu machen. Leibeserzieher im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Lehrer für den Unterricht im Fach Leibesübungen, der befähigt ist, einen den Lehrplänen entsprechenden Unterricht in Leibesübungen zu erteilen.
+Der Lehrgang zur Ausbildung von Leibeserziehern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Leibeserziehers vertraut zu machen. Leibeserzieher im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Lehrer für den Unterricht im Fach Bewegung und Sport, der befähigt ist, einen den Lehrplänen entsprechenden Unterricht in Bewegung und Sport zu erteilen.
 II. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände. Wenn nicht gesondert angegeben, so haben die
@@ -617,14 +617,14 @@ Sportart vom Schüler
 wählbar)
 38. bis 41.
 (siehe Anlage A. 1) .... - - 4 7 11
-IV. Spezialfach (Leibesübungen)
+IV. Spezialfach (Bewegung und
+Sport an Schulen)
 42. Schulrechtskunde und
 Organisation des
 österreichischen
 Schulwesens ......... - - 2 - 2
-43. Methodik der
-Leibesübungen an
-Schulen ............. - - 2 - 2
+43. Methodik von Bewegung
+und Sport an Schulen . - - 2 - 2
 44. Spezielle Pädagogik . - - 2 2 4
 45. Praktisch-methodische
 Übungen mit
@@ -636,12 +636,12 @@ Seminar ............. - - - 3 3
 ========================================
 B. Freigegenstände
 Zusätzliches Spezialfach wie A/III (Siehe Anlage A.1).
-III. ALLGEMEINE BESTIMMUNGEN UND
+**III. ALLGEMEINE BESTIMMUNGEN UND**
 DIDAKTISCHE GRUNDSÄTZE
-Das Fach „Leibeserziehung an Schulen'' darf nur von den Schülern besucht werden, die die Sportlehrerausbildung mit mindestens einem Spezialfach absolvieren und in der Ausbildung einen mindestens guten Studienfortgang aufweisen.
+Das Spezialfach „Bewegung und Sport an Schulen“ darf nur von den Schülern besucht werden, die die Sportlehrerausbildung mit mindestens einem Spezialfach absolvieren und in der Ausbildung einen mindestens guten Studienfortgang aufweisen.
 Die Ausbildung soll zur Erfüllung der Unterrichtsarbeit des Lehrers gem. § 17 Abs. 1 Schulunterrichtsgesetz, BGBl. Nr. 472/1986, in der geltenden Fassung befähigen.
 Zu Beginn der Ausbildung, die im 3. Semester einsetzt, ist den Schülern der Ausbildungsgang genau zu erklären, und es sind Hinweise auf die späteren Berufsmöglichkeiten zu geben. Der Unterricht in den einzelnen speziell schulischen Gegenständen hat auf die spätere Tätigkeit als Leibeserzieher Bedacht zu nehmen.
-Der Lehrstoff ist auf die Anforderungen der Leibesübungen in Schulen bezogen darzubieten, wobei Ergänzungen durch Anschauungsmaterial, Filme, Demonstrationen usw. zum besseren Verstehen des Gebotenen und zum leichteren Anwenden im Unterricht beitragen sollen. Auf Querverbindungen der Unterrichtsgegenstände zum Sport ist hinzuweisen.
+Der Lehrstoff ist auf die Anforderungen von Bewegung und Sport in Schulen bezogen darzubieten, wobei Ergänzungen durch Anschauungsmaterial, Filme, Demonstrationen usw. zum besseren Verstehen des Gebotenen und zum leichteren Anwenden im Unterricht beitragen sollen. Auf Querverbindungen der Unterrichtsgegenstände zum Sport ist hinzuweisen.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 - a) Katholischer Religionsunterricht
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
@@ -662,9 +662,9 @@ Wissen über die Stellung der Schule in der Rechtsordnung und Kenntnis der einsc
 Lehrstoff:
 - 3. Semester (2 Wochenstunden)
 Einschlägige Teile des Schulunterrichtsrechtes, des Schulorganisationsrechtes, des Schulerhaltungsrechtes sowie des Schulaufsichtsrechtes; Aufsichtspflicht und Verantwortlichkeit des Lehrers.
-- 43. Methodik der Leibesübungen
+- 43. Methodik von Bewegung und Sport an Schulen
 Bildungs- und Lehraufgabe:
-Wissen und Kenntnisse in den fachdidaktischen Bereichen der schulischen Leibesübungen und der darauf aufbauenden methodischen Maßnahmen für einen schulgerechten Unterricht.
+Wissen und Kenntnisse in den fachdidaktischen Bereichen von Bewegung und Sport an Schulen und der darauf aufbauenden methodischen Maßnahmen für einen schulgerechten Unterricht.
 Lehrstoff:
 - 3. Semester (2 Wochenstunden)
 Aufgaben und Grundsätze;
@@ -698,8 +698,8 @@ Bildungs- und Lehraufgabe:
 Einsicht in wichtige Bereiche der Fachdidaktik und deren Wertung.
 Lehrstoff:
 - 4. Semester (3 Wochenstunden)
-Behandlung der im Gegenstand „Methodik der Leibesübungen an Schulen'' angeführten Lerninhalte an Hand aktueller Fachliteratur.
-Exemplarische Behandlung von methodischen Einzelfragen, soweit sie für die schulischen Leibesübungen relevant sind.
+Behandlung der im Gegenstand „Methodik von Bewegung und Sport an Schulen“ angeführten Lerninhalte an Hand aktueller Fachliteratur.
+Exemplarische Behandlung von methodischen Einzelfragen, soweit sie für Bewegung und Sport an Schulen relevant sind.
 
 ## Anl. 1/3
 <!-- {"label":"Anl. 1/3","id":"NOR40054478","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
@@ -911,10 +911,10 @@ Lehrstoff:
 Theoretische Einführung in die Grundbegriffe (Wirkungsmechanismus, Verbote, Mittel usw.); Vertrautmachen mit den einzelnen Massagegriffen; Erlernen der Ganzmassage durch Aneinanderreihen der Griffe; Kurzmassage; Teilmassage; Selbstmassage; regenerative Maßnahmen.
 
 ## Anl. 1/4
-<!-- {"label":"Anl. 1/4","id":"NOR40054479","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 1/4","id":"NOR40081464","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage A.4
-REITLEHRERAUSBILDUNG
+**REITLEHRERAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Reitlehrern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Reitlehrers vertraut zu machen. Reitlehrer im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Experte, der befähigt ist, erwerbsmäßig Reitunterricht in allen Altersstufen zu erteilen und darüber hinaus qualifiziert ist, Pferde auszubilden und Leistungs- und Spitzensportler insbesondere im und nach dem Wettkampf zu betreuen.
 II. STUNDENTAFEL
@@ -933,9 +933,8 @@ I. Theorie
 Organisationslehre ..... 5,0 -- -- -- 5,0
 5. Betriebskunde und
 Kaufmännisches Rechnen . -- 7,5 -- -- 7,5
-6. Geschichte der
-Leibesübungen (des
-Sports) ................ -- 2,5 -- -- 2,5
+6. Geschichte von Bewegung
+und Sport .............. -- 2,5 -- -- 2,5
 7. Sportbiologie
 (Funktionelle Anatomie,
 Physiologie und
@@ -986,7 +985,7 @@ III. Unterrichtspraxis
 Zwischen dem 1. und 3., sowie 3. und 4. Semester ist eine mindestens achtmonatige Praxis an einer behördlich genehmigten Reitschule oder bei einem dem Bundesfachverband für Reiten und Fahren angeschlossenen Reitverein zu erbringen.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in vier Semestern durchgeführt. Um Spitzenleistungen vorzubereiten und zu erreichen, sind unter Verwendung moderner Erkenntnisse und Erfahrungen spezielle Methoden und Maßnahmen notwendig, mit denen die Lehrgangsteilnehmer eingehend vertraut zu machen sind. In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -997,8 +996,8 @@ Lehrstoff:
 Siehe Anlage A. 1 Abschnitt IV.
 Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
 2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse. Einführung in die Sportterminologie.
@@ -1023,7 +1022,7 @@ Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sport
 Lehrstoff:
 - 2. Semester
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Aufzeigen wichtiger historischer und gesellschaftlicher Grundlagen des Sports.
 Lehrstoff:
@@ -1194,334 +1193,214 @@ Unterricht in den Grundübungen und Pflichtübungen;
 Voltigiergymnastik.
 
 ## Anl. 1/5
-<!-- {"label":"Anl. 1/5","id":"NOR12124252","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 1/5","id":"NOR40081465","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
-Anlage A.5
---------------
-VOLTIGIERLEHRERAUSBILDUNG
-I. ALLGEMEINES BILDUNGSZIEL
+**Anlage A.5**
+**VOLTIGIERLEHRERAUSBILDUNG**
+**I. ALLGEMEINES BILDUNGSZIEL**
 Der Lehrgang zur Ausbildung von Voltigierlehrern hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Voltigierlehrers vertraut zu machen. Voltigierlehrer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, Voltigierunterricht in allen Alters- und Leistungsstufen zu erteilen und darüber hinaus qualifiziert ist, Leistungs- und Spitzensportler zu trainieren sowie im und nach dem Wettkampf zu betreuen.
-II. STUNDENTAFEL
-(Gesamtstunden und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß und daneben in Klammern das gesamte
-Stundenausmaß im Falle der Einbeziehung des Fernunterrichtes
-angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß bei Wochen- ausmaß bei
-stunden Einbe- stunden Einbe-
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-I. Theorie
-1. Religion ........... 1,0 (5,0) - -
-2. Deutsch ............ 0,5 (2,5) - -
-3. Lebende Fremdsprache - - (0,5) (2,5)
-4. Politische Bildung
-und
-Organisationslehre 0,5 (2,5) - -
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ............ 0,5 (2,5) - -
-6. Geschichte der
-Leibesübungen (des
-Sports) ............ 0,5 (2,5) - -
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitserziehung) 2,0 (10,0) 1,0 (5,0)
-8. Erste Hilfe ........ - - 1,0 (5,0)
-9. Sportpsychologie und
-Lebenskunde ........ 1,0 (5,0) - -
-10. Pädagogik, Didaktik
-und Methodik ....... 0,5 (2,5) 1,0 (5,0)
-11. Trainings- und
-Bewegungslehre ..... 1,0 (5,0) 1,0 (5,0)
-12. Voltigiertheorie ... 2,0 (10,0) 4,0 (20,0)
-13. Sattel- und
-Zaumzeugkunde,
-Voltigiergeräte .... 0,5 (2,5) - -
-14. Pferdehaltung ...... 1,0 (5,0) 0,5 (2,5)
-15. Exterieurlehre und
-Veterinärkunde ..... 1,5 (7,5) 2,0 (10,0)
-16. Organisation des
-Reit- und
-Voltigiersports,
-Turnierwesen und
-Sportstättenbau .... 1,0 (5,0) 0,5 (2,5)
-17. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ...... - - 0,5 (2,5)
-18. Seminar für Fachfragen - - 1,0 (5,0)
-II. Praxis
-19. Praktische Übungen 2,0 (10,0) 2,0 (10,0)
-20. Praktisch-methodische
-Übungen ............ 6,5 (32,5) 7,0 (35,0)
-21. Konditionsschulung - - 0,5 (2,5)
----------------------------------------------
-22,0 (110,0) 22,5 (112,5)
-=============================================
----------------------------------------------------------------------
-3. Semester
-(Gesamtausmaß
-Wochen- bei Einbeziehung Summe
-stunden des
-Fernunter-
-richtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-I. Theorie
-1. Religion ........... - - 1,0 (5,0)
-2. Deutsch ............ - - 0,5 (2,5)
-3. Lebende Fremdsprache - - 0,5 (2,5)
-4. Politische Bildung
-und Organisationslehre - - 0,5 (2,5)
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ............ - - 0,5 (2,5)
-6. Geschichte der
-Leibesübungen
-(des Sports) ....... - - 0,5 (2,5)
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheitserziehung) - - 3,0 (15,0)
-8. Erste Hilfe ........ - - 1,0 (5,0)
-9. Sportpsychologie und
-Lebenskunde ........ 1,0 (5,0) 2,0 (10,0)
-10. Pädagogik, Didaktik
-und Methodik ....... 1,0 (5,0) 2,5 (12,5)
-11. Trainings- und
-Bewegungslehre ..... 2,0 (10,0) 4,0 (20,0)
-12. Voltigiertheorie ... 3,0 (15,0) 9,0 (45,0)
-13. Sattel- und
-Zaumzeugkunde,
-Voltigiergeräte .... - - 0,5 (2,5)
-14. Pferdehaltung ...... - - 1,5 (7,5)
-15. Exterieurlehre und
-Veterinärkunde ..... - - 3,5 (17,5)
-16. Organisation des
-Reit- und
-Voltigiersports,
-Turnierwesen und
-Sportstättenbau .... - - 1,5 (7,5)
-17. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ...... - - 0,5 (2,5)
-18. Seminar für Fachfragen - - 1,0 (5,0)
-II. Praxis
-19. Praktische Übungen 4,0 (20,0) 8,0 (40,0)
-20. Praktisch-methodische
-Übungen ............ 7,0 (35,0) 20,5 (102,5)
-21. Konditionsschulung - - 0,5 (2,5)
----------------------------------------------
-18,0 (90,0) 62,5 (312,5)
-=============================================
-B. Unterrichtspraxis
-Zwischen dem 1. und 2. Semester ist eine Praxis von 30 und
-zwischen dem 2. und 3. Semester eine Praxis von 50 Übungseinheiten
-an einer beim Bundesfachverband für Reiten und Fahren gemeldeten
-Voltigiergruppe zu erbringen.
-C. Freigegenstände
-- 22. Exkursionen (in Kursform) während aller Semester nach
-Vereinbarung.
-III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+**II. STUNDENTAFEL**
+| (Gesamtstunden und Stundenausmaß der einzelnen Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand zuerst das Wochenstundenausmaß und daneben in Klammern das gesamte Stundenausmaß im Falle der Einbeziehung des Fernunterrichtes angegeben.) |
+| 1.Semester | 2.Semester | 3.Semester |
+| Wochen-stunden | Gesamtaus-maß bei Ein-beziehung des Fernunter-richts | Wochen-stunden | Gesamtaus-maß bei Ein-beziehung des Fernunter-richts | Wochen-stunden | Gesamtaus-maß bei Ein-beziehung des Fernunter-richts | Summe |
+| A. Pflichtgegenstände |
+| I. Theorie |
+| 1. Religion | 1,0 | (5,0) | - | - | - | - | 1,0 | (5,0) |
+| 2. Deutsch | 0,5 | (2,5) | - | - | - | - | 0,5 | (2,5) |
+| 3. Lebende Fremdsprache | - | - | 0,5 | (2,5) | - | - | 0,5 | (2,5) |
+| 4. Politische Bildung und Organisationslehre | 0,5 | (2,5) | - | - | - | - | 0,5 | (2,5) |
+| 5. Betriebskunde und Kaufmännisches Rechnen | 0,5 | (2,5) | - | - | - | - | 0,5 | (2,5) |
+| 6. Geschichte von Bewegung und Sport | 0,5 | (2,5) | - | - | - | - | 0,5 | (2,5) |
+| 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung) | 2,0 | (10,0) | 1,0 | (5,0) | - | - | 3,0 | (15,0) |
+| 8. Erste Hilfe | - | - | 1,0 | (5,0) | - | - | 1,0 | (5,0) |
+| 9. Sportpsychologie und Lebenskunde | 1,0 | (5,0) | - | - | 1,0 | (5,0) | 2,0 | (10,0) |
+| 10. Pädagogik, Didaktik und Methodik | 0,5 | (2,5) | 1,0 | (5,0) | 1,0 | (5,0) | 2,5 | (12,5) |
+| 11. Trainings- und Bewegungslehre | 1,0 | (5,0) | 1,0 | (5,0) | 2,0 | (10,0) | 4,0 | (20,0) |
+| 12. Voltigiertheorie | 2,0 | (10,0) | 4,0 | (20,0) | 3,0 | (15,0) | 9,0 | (45,0) |
+| 13. Sattel- und Zaumzeugkunde, Voltigiergeräte | 0,5 | (2,5) | - | - | - | - | 0,5 | (2,5) |
+| 14. Pferdehaltung | 1,0 | (5,0) | 0,5 | (2,5) | - | - | 1,5 | (7,5) |
+| 15. Exterieurlehre und Veterinärkunde | 1,5 | (7,5) | 2,0 | (10,0) | - | - | 3,5 | (17,5) |
+| 16. Organisation des Reit- und Voltigiersports, Turnierwesen und Sportstättenbau | 1,0 | (5,0) | 0,5 | (2,5) | - | - | 1,5 | (7,5) |
+| 17. Audiovisuelle Hilfsmittel und Fachliteratur | - | - | 0,5 | (2,5) | - | - | 0,5 | (2,5) |
+| 18. Seminar für Fachfragen | - | - | 1,0 | (5,0) | - | - | 1,0 | (5,0) |
+| II. Praxis |
+| 19. Praktische Übungen | 2,0 | (10,0) | 2,0 | (10,0) | 4,0 | (20,0) | 8,0 | (40,0) |
+| 20. Praktisch-methodische Übungen | 6,5 | (32,5) | 7,0 | (35,0) | 7,0 | (35,0) | 20,5 | (102,5) |
+| 21. Konditionsschulung | - | - | 0,5 | (2,5) | - | - | 0,5 | (2,5) |
+| 22,0 | (110,0) | 22,5 | (112,5) | 18,0 | (90,0) | 62,5 | (312,5) |
+**B. Unterrichtspraxis**
+Zwischen dem 1. und 2. Semester ist eine Praxis von 30 und zwischen dem 2. und 3. Semester eine Praxis von 50 Übungseinheiten an einer beim Bundesfachverband für Reiten und Fahren gemeldeten Voltigiergruppe zu erbringen.
+**C. Freigegenstände**
+- 22. Exkursionen (in Kursform) während aller Semester nach Vereinbarung.
+**III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE**
 Der Bildungsgang wird in drei Semestern durchgeführt. Sollte der Lehrgang unter Einbeziehung von Fernunterricht durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Voltigierlehrers Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
-- a) Katholischer Religionsunterricht
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+| (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes) |
+**a) Katholischer Religionsunterricht**
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
-- b) Evangelischer Religionsunterricht
-Bildungs- und Lehraufgabe:
+**b) Evangelischer Religionsunterricht**
+**Bildungs- und Lehraufgabe:**
 Siehe Sportlehrerausbildung (Anlage A.1).
-Lehrstoff:
+**Lehrstoff:**
 Siehe Sportlehrerausbildung (Anlage A.1).
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu
-raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
+Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu raffen.
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
+1. Religion
 Siehe Abschnitt IV.
-- 2. Deutsch
-Bildungs- und Lehraufgabe:
+2. Deutsch
+**Bildungs- und Lehraufgabe:**
 Verbessern des mündlichen und schriftlichen Ausdrucks.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (0,5 Wochenstunden)
 Abfassen von Berichten und Eingaben an Behörden, Aufbau von Referaten, Schreiben von wichtigen Fremdwörtern und Ausdrücken im Reitsport. Hinweise auf die einschlägige Fachliteratur.
-- 3. Lebende Fremdsprache
-Bildungs- und Lehraufgabe:
+3. Lebende Fremdsprache
+**Bildungs- und Lehraufgabe:**
 Verbesserung der Sprechfertigkeit; Einführung in die Sportsprache.
-Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+2. Semester (0,5 Wochenstunden)
 Einfache grammatikalische Regeln, Erweitern des fachspezifischen Wortschatzes.
-- 4. Politische Bildung und Organisationslehre
-Bildungs- und Lehraufgabe:
+4. Politische Bildung und Organisationslehre
+**Bildungs- und Lehraufgabe:**
 Hinführen zum Verständnis für und zum verantwortungsvollen Gebrauch von staatsbürgerlichen und sportpolitischen Institutionen.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (0,5 Wochenstunden)
 Stellenwert und Organisation des Sports im Rahmen der bundesstaatlichen demokratischen Staatsform Österreichs; organisatorischer Aufbau und gesetzliche Verankerung des Sports.
-- 5. Betriebskunde und kaufmännisches Rechnen
-Bildungs- und Lehraufgabe:
+5. Betriebskunde und kaufmännisches Rechnen
+**Bildungs- und Lehraufgabe:**
 Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. Geschichte der Leibesübungen (des Sports)
-Bildungs- und Lehraufgabe:
+6. Geschichte von Bewegung und Sport
+**Bildungs- und Lehraufgabe:**
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (0,5 Wochenstunden)
 Entwicklung des Sports mit besonderer Berücksichtigung des Reit- und Voltigiersports; die Olympischen Spiele in der Antike und Neuzeit.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
-Bildungs- und Lehraufgabe:
+7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+**Bildungs- und Lehraufgabe:**
 Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirkens des Voltigierlehrers im Breiten- und Gesundheitssport; Hinweise auf den Leistungssport; genaue Kenntnis des menschlichen Körpers und seiner Funktionen; Erkennen und Vermeiden von Störungen am Bewegungsapparat; Verständnis für die Grenzen der menschlichen Leistungsfähigkeit; Wissen um grundsätzliche Fragen der Sporthygiene; Verstehen der Problematik des Dopings.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+**Lehrstoff:**
+1. Semester (2 Wochenstunden)
 Aufbau des Skeletts und des Stütz- und Bewegungsapparates; Aufbau und Funktion der Zelle; Gewebelehre; Muskel und Muskelstoffwechsel; Herz und Kreislauf; Doping: Bestimmungen, Arten, Auswirkungen.
-- 2. Semester (1 Wochenstunde)
+2. Semester (1 Wochenstunde)
 Wiederholen wichtiger Teile; Entstehung einer Bewegung; Herz und Kreislauf; Ernährung und Verdauung; Nervensystem; physiologische Besonderheiten der Altersgruppen; Schäden am Bewegungsapparat; Muskelfunktionen; Tests; Leistungsdiagnostik; Hygiene im Sport.
-- 8. Erste Hilfe
-Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
-Lehrstoff:
-- 2. Semester (1 Wochenstunde)
+8. Erste Hilfe
+**Bildungs- und Lehraufgabe:**
+Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall Hilfe leisten zu können.
+**Lehrstoff:**
+2. Semester (1 Wochenstunde)
 Verletzungen und lebensbedrohliche Zustände (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw.); richtige Versorgung unter Berücksichtigung von Herzmassage und Atemspende; Lagerung und Transport eines Verletzten; Verbandslehre.
-- 9. Sportpsychologie und Lebenskunde
-Bildungs- und Lehraufgabe:
+9. Sportpsychologie und Lebenskunde
+**Bildungs- und Lehraufgabe:**
 Wissen um eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie um eine sinnvolle Lebensführung.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+**Lehrstoff:**
+1. Semester (1 Wochenstunde)
 Stellenwert und Möglichkeiten der Sportpsychologie; Persönlichkeit des Sportlers, des Trainers; Lernen; Motivation; Grundkenntnisse der Gruppenarbeit.
-- 3. Semester (1 Wochenstunde)
-Wettkampfbetreuung; Gruppendynamik und Führungsverhalten;
-Psychoregulation; Konfliktlösung und Gesprächsführung;
-spartenspezifische Schwerpunkte.
-- 10. Pädagogik, Didaktik und Methodik
-Bildungs- und Lehraufgabe:
-Wissen um richtige Maßnahmen zur Führung und Ausbildung von
-Erwachsenen und Jugendlichen.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+3. Semester (1 Wochenstunde)
+Wettkampfbetreuung; Gruppendynamik und Führungsverhalten; Psychoregulation; Konfliktlösung und Gesprächsführung; spartenspezifische Schwerpunkte.
+10. Pädagogik, Didaktik und Methodik
+**Bildungs- und Lehraufgabe:**
+Wissen um richtige Maßnahmen zur Führung und Ausbildung von Erwachsenen und Jugendlichen.
+**Lehrstoff:**
+1. Semester (0,5 Wochenstunden)
 Grundbegriffe der Pädagogik, Didaktik und Methodik mit Hinweisen auf den Voltigiersport.
-- 2. Semester (1 Wochenstunde)
+2. Semester (1 Wochenstunde)
 Erziehungsziele; der Voltigierlehrer als Erzieher; Gliederung einer Trainingseinheit; Lehrmethoden, methodische Hilfsmittel.
-- 3. Semester (1 Wochenstunde)
+3. Semester (1 Wochenstunde)
 Unterrichtsanalyse (Lehrmethoden, Unterrichtsplanung, Planung und Verwendung methodischer Hilfen).
-- 11. Trainings- und Bewegungslehre
-Bildungs- und Lehraufgabe:
+11. Trainings- und Bewegungslehre
+**Bildungs- und Lehraufgabe:**
 Wissen um die Grundlagen für die Vorbereitung und Durchführung eines sachgemäßen Übungsbetriebes und um trainingstheoretische Grundlagen für die Trainingsplanung und -gestaltung sowie um die Grundlagen der Bewegungslehre und der spartenspezifischen Bewegungsabläufe.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+**Lehrstoff:**
+1. Semester (1 Wochenstunde)
 Leistungsbestimmende Faktoren; funktionelle Anpassung; Belastungskomponenten.
 Trainingsziele; -inhalte, -mittel und -methoden; Training der motorischen Eigenschaften.
 Entwicklung der sportlichen Leistungsfähigkeit; Besonderheiten im Übungsbetrieb mit Jugendlichen.
 Trainingsplanung; Regeneration; Testverfahren.
-- 2. Semester (1 Wochenstunde)
+2. Semester (1 Wochenstunde)
 Sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit, Ästhetik usw.); sportmotorische Grundeigenschaften und sportmotorische Eigenschaften (Kraft, Schnelligkeit, Ausdauer usw.); Bewegungseigenschaften (Grob- und Feinkoordination usw.) und ihre Verbesserung.
-- 3. Semester (2 Wochenstunden)
+3. Semester (2 Wochenstunden)
 Übungsformen zur Entwicklung der sportlichen Leistungsfähigkeit; Behandlung der einzelnen Trainingsmethoden und ihrer physiologischen Hintergründe; Trainingsplanung; Trainingssteuerung; Regeneration, Leistungstests.
-- 12. Voltigiertheorie
-Bildungs- und Lehraufgabe:
+12. Voltigiertheorie
+**Bildungs- und Lehraufgabe:**
 Wissen über die Bewegungslehre und Mechanik des Pferdes, Grundzüge der Voltigierlehre, Erstellen von Ausbildungsplänen für alle Leistungsstufen.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+**Lehrstoff:**
+1. Semester (2 Wochenstunden)
 Gangarten des Pferdes, Longieren, Aufbau einer Voltigierstunde, Gymnastische Vorbereitungen, Verhalten der Voltigierer in der Gruppe und gegenüber dem Pferd, Grundübungen am Holzpferd, Pflichtübungen am Pferd, Korrektursprache, leichte Kürübungen für D- und C-Gruppen, Zusammenstellen einer Kür für D- und C-Gruppen.
-- 2. Semester (4 Wochenstunden)
+2. Semester (4 Wochenstunden)
 Vertiefung des Lehrstoffes des ersten Semesters, Voltigiergymnastik, Erstellen eines Ausbildungsplanes, Anprobieren von Pferden für die Eignung als Voltigierpferd, Korrektur von Voltigierpferden, mittlere Kürfiguren für B-Gruppen, Zusammenstellung einer Kür für B-Gruppen, Zusammenstellen von Einzelküren.
-- 3. Semester (3 Wochenstunden)
+3. Semester (3 Wochenstunden)
 Vertiefung des Lehrstoffes des 2. Semesters, Ausbildung eines jungen Pferdes zum Voltigiersport, schwere Kürfiguren für A-Gruppen, Erstellen eines Ausbildungsplanes für A-Gruppen und für Einzelvoltigierer, spezielle Turniervorbereitungen.
-- 13. Sattel- und Zaumzeugkunde, Voltigiergeräte
-Bildungs- und Lehraufgabe:
+13. Sattel- und Zaumzeugkunde, Voltigiergeräte
+**Bildungs- und Lehraufgabe:**
 Wissen um die wichtigsten Arten der Zaumzeuge und Sättel sowie der Voltigierausrüstung, deren Anpassung und Pflege.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (0,5 Wochenstunden)
 Kenntnis und Anpassung von Trensenzaumzeugen, Arten der Sättel und Voltigiergurte und deren Anpassung, Sattelpflege, Zaumzeugpflege.
-- 14. Pferdehaltung
-Bildungs- und Lehraufgabe:
+14. Pferdehaltung
+**Bildungs- und Lehraufgabe:**
 Wissen um die Ernährung, Unterbringung und Pflege des Pferdes, der Organisation des Stalldienstes, der Tierschutzbestimmungen und des Pferdetransportes.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+**Lehrstoff:**
+1. Semester (1 Wochenstunde)
 Futtermittel, deren Lagerung und Anwendung, Füttern und Tränken, Pferdepflege, Stallarbeit, Organisation des Stalldienstes.
-- 2. Semester (0,5 Wochenstunden)
+2. Semester (0,5 Wochenstunden)
 Bandagieren, Pflege des Langhaares, Hufpflege, Hufbeschlag, Tierschutzbestimmungen, Pferdetransport, Wartung von Stallanlagen und Reitflächen.
-- 15. Exterieurlehre und Veterinärkunde
-Bildungs- und Lehraufgabe:
+15. Exterieurlehre und Veterinärkunde
+**Bildungs- und Lehraufgabe:**
 Wissen um die Exterieurlehre; Grundkenntnisse über die Anatomie und Physiologie des Pferdes, die wichtigsten Pferdekrankheiten und ihre vorsorgliche Behandlung.
-Lehrstoff:
-- 1. Semester (1,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (1,5 Wochenstunden)
 Exterieur des Pferdes, Farben, Abzeichen, Pferderassen; Anatomie und Physiologie des Pferdes, Bewegungsapparat und Hufbeschlag, Pferdekrankheiten und ihre vorsorgliche Behandlung, Erste Hilfe bei Pferden, Verbände.
-- 2. Semester (2 Wochenstunden)
+2. Semester (2 Wochenstunden)
 Beurteilung eines Pferdes, Beurteilung des Ganges; Gewährsmängel, Bestimmung des Alters, Kenntnisse der Anatomie und Physiologie des Pferdes; Doping.
-- 16. Organisation des Reit- und Voltigiersports, Turnierwesen und Sportstättenbau
-Bildungs- und Lehraufgabe:
+16. Organisation des Reit- und Voltigiersports, Turnierwesen und Sportstättenbau
+**Bildungs- und Lehraufgabe:**
 Wissen um die internationalen und nationalen Organisationen des Reitsports, der Österreichischen Turnierordnung sowie die Errichtung von Reitanlagen und Reithallen, mit besonderem Augenmerk auf das Voltigieren.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+**Lehrstoff:**
+1. Semester (1 Wochenstunde)
 Organisation und Aufgaben der Federation Equestre Internationale, des Bundesfachverbandes, der Landesfachverbände und Vereine im Reitsport; Bestimmungen der Österreichischen Turnierordnung.
-- 2. Semester (0,5 Wochenstunden)
+2. Semester (0,5 Wochenstunden)
 Organisation und Durchführung eines Voltigierturnieres, Errichtung von Reitanlagen mit besonderem Augenmerk auf das Voltigieren.
-- 17. Audiovisuelle Hilfsmittel und Fachliteratur
-Bildungs- und Lehraufgabe:
-Wissen um den Gebrauch der audiovisuellen Hilfsmittel und der
-einschlägigen Fachliteratur.
-Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
+17. Audiovisuelle Hilfsmittel und Fachliteratur
+**Bildungs- und Lehraufgabe:**
+Wissen um den Gebrauch der audiovisuellen Hilfsmittel und der einschlägigen Fachliteratur.
+**Lehrstoff:**
+2. Semester (0,5 Wochenstunden)
 Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.), einschlägige Fachliteratur, wobei auch ausländische Literatur heranzuziehen ist.
-- 18. Seminar für Fachfragen
-Bildungs- und Lehraufgabe:
-Aufbereitung von spartenspezifischen Themen mit Schwerpunkt
-heilpädagogisches Voltigieren.
-Lehrstoff:
-- 2. Semester (1 Wochenstunde)
+18. Seminar für Fachfragen
+**Bildungs- und Lehraufgabe:**
+Aufbereitung von spartenspezifischen Themen mit Schwerpunkt heilpädagogisches Voltigieren.
+**Lehrstoff:**
+2. Semester (1 Wochenstunde)
 Information über den Behindertenreit- und Voltigiersport; Ausbildungsmöglichkeiten im Behindertenreitsport und im heilpädagogischen Voltigieren, Auswahl- und Ausbildungskriterien eines Therapiepferdes; Kontraindikationen.
-- 19. Praktische Übungen
-Bildungs- und Lehraufgabe:
-Arbeit an der Longe, Gymnastik und Turnen am Boden und am
-Holzpferd.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+19. Praktische Übungen
+**Bildungs- und Lehraufgabe:**
+Arbeit an der Longe, Gymnastik und Turnen am Boden und am Holzpferd.
+**Lehrstoff:**
+1. Semester (2 Wochenstunden)
 Arbeit an der Longe mit einem ausgebildeten Pferd; Lockerungsübungen, Konditionsübungen, Pflichtfiguren auf dem Holzpferd.
-- 2. Semester (2 Wochenstunden)
+2. Semester (2 Wochenstunden)
 Anprobieren von Pferden für das Voltigieren, Korrektur von Voltigierpferden; Kürfiguren auf dem Holzpferd; Turnen am Boden.
-- 3. Semester (4 Wochenstunden)
+3. Semester (4 Wochenstunden)
 Anlongieren von jungen Pferden; Turnen am Boden und am Holzpferd.
-- 20. Praktisch-methodische Übungen
-Bildungs- und Lehraufgabe:
+20. Praktisch-methodische Übungen
+**Bildungs- und Lehraufgabe:**
 Wissen um die Praxis eines Übungsbetriebes.
-Lehrstoff:
-- 1. Semester (6,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (6,5 Wochenstunden)
 Gymnastische Vorbereitung, Entspannungsübungen, methodische Übungsreihen, Unterrichtserteilung am Holzpferd und am Pferd nach den Anforderungen für D- und C-Gruppen, Beurteilung und Korrektur der einzelnen Leistungen.
-- 2. Semester (7 Wochenstunden)
+2. Semester (7 Wochenstunden)
 Unterrichtserteilung am Holzpferd und am Pferd nach den Anforderungen für B-Gruppen und dem Einzelvoltigieren.
-- 3. Semester (7 Wochenstunden)
-Unterrichten am Holzpferd und am Pferd nach den Anforderungen für A-Gruppen; Einzelvoltigieren.
-- 21. Konditionsschulung
-Bildungs- und Lehraufgabe:
-Einführen in die diversen Formen der Zweckgymnastik des Konditionstrainings.
-Lehrstoff:
-- 2. Semester (0,5 Wochenstunden)
-Schaffen der konditionellen Voraussetzungen zum Ausüben des Voltigiersports. Verbessern der Kondition durch Betriebs- und Organisationsformen, Anlegen eines Übungsschatzes.
-- 22. Exkursionen
-Bildungs- und Lehraufgabe:
-Erweitern des Fachwissens.
-Lehrstoff:
-- 1. und 2. Semester (nach Vereinbarung)
-Lehrausgänge in einschlägige Industriebetriebe, Zuchtinstitutionen, Reitschulen mit Voltigiergruppen usw.
+3. Semester (7 Wochenstunden)
+Unterrichten am Holzpferd und am Pferd nach den Anforderungen für A-Gruppen; Einzelvoltigieren usw.
 
 ## Anl. 1/6
-<!-- {"label":"Anl. 1/6","id":"NOR40054480","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 1/6","id":"NOR40081500","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage A.6
-AUSBILDUNG VON LEHRERN FÜR GESPANNFAHREN
+**AUSBILDUNG VON LEHRERN FÜR GESPANNFAHREN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrern für Gespannfahren hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrers für Gespannfahren vertraut zu machen. Lehrer für Gespannfahren im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und auf den Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -1542,9 +1421,8 @@ Organisationslehre .. 2,5 - - 2,5
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............. 2,5 - - 2,5
-6. Geschichte der
-Leibesübungen (des
-Sports) ............. 2,5 - - 2,5
+6. Geschichte von Bewegung
+und Sport ........... 2,5 - - 2,5
 7. Sportbiologie
 (funktionelle
 Anatomie, Physiologie
@@ -1587,7 +1465,7 @@ III. Unterrichtspraxis
 Zwischen den einzelnen Semestern ist eine viermonatige Praxis an einer behördlich genehmigten Reitschule und/oder Schule für Gespannfahren oder bei einem dem Bundesfachverband für Reiten und Fahren angeschlossenen Reit- und/oder Fahrverein zu erbringen.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in drei Semestern durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrers für Gespannfahren Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -1624,7 +1502,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 - 1. Semester
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 6. GESCHICHTE VON BEWEGUNG UND SPORT
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -2097,10 +1975,10 @@ Lehrstoff:
 den jeweiligen Fachgebieten angepasst (z. B. Snowboarden, Canyoning).
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR40054482","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40081501","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage A.8
-SKILEHRER- UND SKIFÜHRERAUSBILDUNG
+**SKILEHRER- UND SKIFÜHRERAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Skilehrern und Skiführern hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Skilehrers vertraut zu machen. Die Ausgebildeten müssen in der Lage sein, nach dem österreichischen Skilehrplan zu unterrichten. Skilehrer und Skiführer im Sinne dieser Verordnung sind nach den folgenden Bestimmungen ausgebildete und qualifizierte Fachlehrer für den erwerbsgemäßen Skiunterricht, die befähigt sind, einen dem österreichischen Skilehrplan entsprechenden Unterricht in allen Altersstufen zu erteilen.
 II. STUNDENTAFEL
@@ -2116,8 +1994,8 @@ I. Theorie
 4. Politische Bildung und
 Organisationslehre .......... 3,0 0,0 3,0
 5. Betriebskunde ............... 5,0 5,0 10,0
-6. Geschichte der Leibesübungen
-und des Skilaufs ............ 0,0 6,0 6,0
+6. Geschichte von Bewegung und
+Sport sowie des Skilaufs .... 0,0 6,0 6,0
 7. Materialkunde und
 (Übungs)Geländebau .......... 7,0 5,0 12,0
 8. Erste Hilfe ................. 4,0 4,0 8,0
@@ -2174,7 +2052,7 @@ Der Bildungsgang wird in zwei Semestern durchgeführt. Der sinnvolle Einsatz von
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächern, auf die spätere Berufsausübung des Skilehrers bzw. Skiführers Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial (Filme, Videos, Demonstrationen usw.) zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen.
 Im Teil II, Praxis, sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntgabe gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrplan zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen ist.
@@ -2185,8 +2063,8 @@ Lehrstoff:
 Siehe Anlage A. 1 Abschnitt IV.
 Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
 1. RELIGION
 Siehe Abschnitt IV.
 2. DEUTSCH
@@ -2220,7 +2098,7 @@ Lehrstoff:
 Grundsätze des Arbeits- und Sozialrechtes; straf- und zivilrechtliche Folgen; Vertragswesen, Verantwortlichkeit des Skilehrers.
 - 2. Semester
 Grundbegriffe der Steuerlehre und des Rechnungswesens. Einführung in das Skischulmanagement und die Verhaltenstechnik zur Berufsausübung.
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (SKIGESCHICHTE)
+- 6. GESCHICHTE VON BEWEGUNG UND SPORT SOWIE DES SKILAUFS
 Bildungs- und Lehraufgabe:
 Verstehen der historischen Grundlagen des Skisports mit besonderen Hinweisen auf Österreich soll zu einem verstärkten Kritikbewusstsein führen.
 Lehrstoff:
@@ -2368,10 +2246,10 @@ B. Praktische Lehrfächer:
 - 11. Biwaktour.
 
 ## Anl. 1/9
-<!-- {"label":"Anl. 1/9","id":"NOR40005424","since":"2000-01-01","amended_by":"BGBl. II Nr. 82/2000"} -->
+<!-- {"label":"Anl. 1/9","id":"NOR40081503","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage A.9
-SNOWBOARDLEHRER UND SNOWBOARDFÜHRERAUSBILDUNG
+**SNOWBOARDLEHRER UND SNOWBOARDFÜHRERAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Snowboardlehrern und
 Snowboardführern hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Snowboardlehrers vertraut zu machen.
@@ -2414,10 +2292,9 @@ onslehre .... 0,5 (2,5) - - 0,5 (2,5)
 und Kauf-
 männisches
 Rechnen ..... 1,0 (0,5) 0,5 (2,5) 1,5 (7,5)
-7. Geschichte
-der
-Leibesübungen
-(des Sports) - - 1,0 (5,0) 1,0 (5,0)
+7. Geschichte von
+Bewegung und
+Sport ....... - - 1,0 (5,0) 1,0 (5,0)
 8. Gerätekunde
 und Sport-
 stättenbau .. 1,0 (5,0) - - 1,0 (5,0)
@@ -2480,7 +2357,7 @@ Der Bildungsgang wird in zwei Semestern durchgeführt. Sollte der Lehrgang unter
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächern, auf die spätere Berufsausübung als Snowboardlehrer bzw. Snowboardführer Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filme, Videos, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen.
 Im Teil II, Praxis, sind methodische Hinweise zu geben und sind die Schüler zu Selbständigkeit hinzuführen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Siehe Anlage A.1 Abschnitt IV.
@@ -2489,7 +2366,7 @@ Bildungs- und Lehraufgabe:
 Siehe Anlage A.1 Abschnitt IV.
 Lehrstoff:
 Siehe Anlage A.1 Abschnitt IV; der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 - 2. Deutsch
 Bildungs- und Lehraufgabe:
@@ -2527,7 +2404,7 @@ Lehrstoff:
 Grundsätze des Arbeits- und Sozialrechtes; straf- und zivilrechtliche Grundlagen; Kenntnisse über Verträge, Verantwortlichkeit des Snowboardlehrers.
 - 2. Semester (0,5 Wochenstunden)
 Grundbegriffe des Steuerrechts und des Rechnungswesens. Einführung in das Betriebsmanagement und die Verhaltenstechniken zur Berufsausübung.
-- 7. Geschichte der Leibesübungen (des Sports)
+- 7. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Verstehen der historischen Grundlagen des Wintersports, insbesondere der Entwicklung des Snowboardens mit besonderen Hinweisen auf Österreich.
 Lehrstoff:
@@ -2609,7 +2486,7 @@ Ausgewählte Unterrichtsverfahren in den sportlichen Grundtätigkeiten. Betriebs
 Spezielle Konditionsschulung im Bereich der leistungsbestimmenden Belastungskomponenten für den Snowboardsport. Hinweise auf Schädigungsmöglichkeiten im sportlichen Training. Möglichkeiten zur Kontrolle des Trainingszustandes.
 - 18. Snowboarden
 Die in den Lehrbereichen angesprochenen Lehrinhalte (in der Folge, der Österreichische Lehrplan genannt) sind als praktisches Eigenkönnen (spezielles Fertigkeitsniveau) sicherzustellen.
-In der vorliegenden Form zeigt dieser Lehrplan eine methodische Grundschule des Snowboardens mit einem möglichst offenen und neutralen Aufbau um das Gerüst des "Driftschwunges" und des "Geschnittenen Schwunges", wobei die Alpintechnik und die Freestyletechnik als absolut gleichwertig anzusehen sind. Erst in der Folge ist ein weiterer spartenspezifischer methodischer Aufbau angezeigt (Teilung in Alpin- und Freestyle, diverse Wettkampfformen).
+In der vorliegenden Form zeigt dieser Lehrplan eine methodische Grundschule des Snowboardens mit einem möglichst offenen und neutralen Aufbau um das Gerüst des “Driftschwunges” und des “Geschnittenen Schwunges”, wobei die Alpintechnik und die Freestyletechnik als absolut gleichwertig anzusehen sind. Erst in der Folge ist ein weiterer spartenspezifischer methodischer Aufbau angezeigt (Teilung in Alpin- und Freestyle, diverse Wettkampfformen).
 18.1 Lehrbereich: Vorbereitende Übungen und Gewöhnen an das Gerät
 Handhabung des Boards:
 Kontrolle der Ausrüstung und Erklärung der Grundbegriffe zur Sicherstellung eines reibungslosen Ablaufes des Unterrichtes. Erziehung zu Eigenverantwortung, Selbständigkeit und Disziplin.
@@ -2674,7 +2551,7 @@ Alpine Gefahren. Spezielle Schnee- und Lawinenkunde des Spätwinters. Orientieru
 B. Praktische Lehrfächer:
 - 1. Hochalpines Snowboarden:
   - a) Anlegen von Aufstiegsspuren.
-  - b) Snowboardtechnik nach dem bestehenden Lehrplan, jedoch mit besonderer Berücksichtigung des "hochalpinen" Snowboardens.
+  - b) Snowboardtechnik nach dem bestehenden Lehrplan, jedoch mit besonderer Berücksichtigung des “hochalpinen” Snowboardens.
 - 2. Anlegen einer Abfahrtsspur für schwächere Fahrer oder eine Gruppe in gutem und schlechtem Schnee.
 - 3. Tourenführung im kombinierten Gelände. Befahren von Steilflanken.
 - 4. Winterbergsteigen: Begehen von winterlichen Graten (Fels- und Schneegrate).
@@ -2687,393 +2564,253 @@ B. Praktische Lehrfächer:
 - 11. Biwaktour.
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR12124256","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40081505","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
-Anlage B.1
---------------
-DIPLOMTRAINERAUSBILDUNG
-I. ALLGEMEINES BILDUNGSZIEL
+**Anlage B.1**
+**DIPLOMTRAINERAUSBILDUNG**
+**I. ALLGEMEINES BILDUNGSZIEL**
 Der Lehrgang zur Ausbildung von Diplomtrainern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Anforderungen eines Diplomtrainers vertraut zu machen.
 Diplomtrainer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und höchstqualifizierte Person, die befähigt ist, Spitzensportler vor, in und nach dem Wettkampf zu betreuen und das erforderliche leistungsorientierte hochqualifizierte Training vorzubereiten und durchzuführen.
-II. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-zuerst das Wochenstundenausmaß bei einem Unterricht während des
-gesamten Semesters, daneben in Klammern das gesamte Stundenausmaß im
-Falle der Einbeziehung von Fernunterricht angegeben.)
----------------------------------------------------------------------
-1. Semester 2. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß bei Wochen- ausmaß bei
-stunden Einbe- stunden Einbe-
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-I. Theorie
-1. Religion ............. 1,0 (5,0) 1,0 (5,0)
-2. Deutsch .............. 1,0 (5,0) 1,0 (5,0)
-3. Lebende Fremdsprache 2,0 (10,0) 1,0 (5,0-10,0)
-4. Politische Bildung und
-Organisationslehre ... 1,0 (5,0) - -
-5. Betriebskunde und
-Kaufmännisches Rechnen - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen (des
-Sports) .............. 0,5 (2,5) - -
-7. Sportbiologie
-(Funktionelle Anatomie,
-Physiologie und
-Gesundheitserziehung) 3,5 (17,5) 3,0 (15,0)
-8. Erste Hilfe .......... - - 2,0 (10,0)
-9. Sportpsychologie und
-Lebenskunde .......... 2,0 (10,0) 1,0 (5,0)
-10. Pädagogik, Didaktik und
-Methodik ............. 2,0 (10,0) 1,0 (5,0)
-11. Bewegungslehre und
-Biomechanik .......... 2,0 (10,0) 2,0 (10,0)
-12. Trainingslehre ....... 4,0 (20,0) 4,0 (20,0)
-II. Praxis
-13. Praktisch-methodische
-Übungen .............. 3,0 (15,0-20,0) 3,0 (15,0-20,0)
-14. Massage .............. - - 3,0 (15,0)
-III. Spezialfach
-15. Spezielle
-Bewegungslehre und
-Biomechanik .......... - - - -
-16. Spezielle Trainingslehre
-17. Sportpsychologie ..... - - - -
-18. Seminar für Fachfragen - - - -
-19. Wettkampfbestimmungen
-und Regelkunde ....... - - - -
-20. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ........ 0,5 (2,5) - -
-21. Gerätekunde und
-Sportstättenbau ...... - - - -
-22. Spezielle
-praktisch-methodische
-Übungen .............. - - - -
-23. Allgemeine
-Datenverarbeitung im
-Sport ................ - - - -
--------------------------------------------
-22,5 (112,5-117,5) 23,0 (115,0-125,0)
-===========================================
-B. Pflichtpraktikum
-Außerhalb des Unterrichtes im Ausmaß eines Jahrestrainingszyklus
-in den ersten drei Semestern. Zwischen dem 3. und 4. Semester
-Nachweis einer dreijährigen Trainertätigkeit im Leistungssport.
-C. Freigegenstände
-Aktuelle Fachgebiete .. - - - -
----------------------------------------------------------------------
-3. Semester 4. Semester
-(Gesamt- (Gesamt-
-Wochen- ausmaß Wochen- ausmaß bei
-stunden bei stunden bei
-Einbe- Einbe- Summe
-ziehung ziehung
-des des
-Fernunter- Fernunter-
-richtes) richtes)
----------------------------------------------------------------------
-A. Pflichtgegenstände
-I. Theorie
-1. Religion ........ - - - - 2,0 (10,0)
-2. Deutsch ......... 1,0 (5,0) - - 3,0 (15,0)
-3. Lebende
-Fremdsprache .... - - - - 3,0 (15,0-
-20,0)
-4. Politische Bildung
-und
-Organisationslehre - - - - 1,0 (5,0)
-5. Betriebskunde und
-Kaufmännisches
-Rechnen ......... - - - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen
-(des Sports) .... - - - - 0,5 (2,5)
-7. Sportbiologie
-(Funktionelle
-Anatomie,
-Physiologie und
-Gesundheits-
-erziehung) ...... 1,0 (5,0) 6,0 (30,0) 13,5 (67,5)
-8. Erste Hilfe ..... - - - - 2,0 (10,0)
-9. Sportpsychologie
-und Lebenskunde - - - - 3,0 (15,0)
-10. Pädagogik, Didaktik
-und Methodik .... - - - - 3,0 (15,0)
-11. Bewegungslehre
-und Biomechanik - - - - 4,0 (20,0)
-12. Trainingslehre .. - - 4,0 (20,0) 12,0 (60,0)
-II. Praxis
-13. Praktisch-
-methodische
-Übungen ......... - - - - 6,0 (30,0-
-40,0)
-14. Massage ......... - - - - 3,0 (15,0)
-III. Spezialfach
-15. Spezielle
-Bewegungslehre
-und Biomechanik 2,0 (10,0-20,0) 2,0 (10,0-20,0) 4,0 (20,0-
-40,0)
-16. Spezielle
-Trainingslehre .. 4,0 (20,0-40,0) 4,0 (20,0-30,0) 8,0 (40,0-
-70,0)
-17. Sportpsychologie 2,0 (10,0) 5,0 (25,0) 7,0 (35,0)
-18. Seminar für
-Fachfragen ...... 2,0 (10,0-25,0) 2,0 (10,0-15,0) 4,0 (20,0-
-40,0)
-19. Wettkampfbestimmungen
-und Regelkunde .. 1,0 (5,0-10,0) - - 1,0 (5,0-
-10,0)
-20. Audiovisuelle
-Hilfsmittel und
-Fachliteratur ... 0,5 (2,5) - - 1,0 (5,0)
-21. Gerätekunde und
-Sportstättenbau 0,5 (2,5-5,0) - - 0,5 (2,5-
-5,0)
-22. Spezielle
-praktisch-
-methodische
-Übungen ......... 6,0 (30,0-50,0) 8,0 (40,0) 14,0 (70,0-
-90,0)
-23. Allgemeine
-Datenverarbeitung
-im Sport ........ - - 4,0 (20,0) 4,0 (20,0)
-------------------------------------------------
-20,0 (100,0- 35,0 (175,0- 100,5 (502,5-
-172,5) 200,0) 615,0)
-================================================
-B. Pflichtpraktikum
-Außerhalb des Unterrichtes im Ausmaß eines Jahrestrainingszyklus
-in den ersten drei Semestern. Zwischen dem 3. und 4. Semester
-Nachweis einer dreijährigen Trainertätigkeit im Leistungssport.
-C. Freigegenstände
-Aktuelle Fachgebiete 4,0 (20,0) 4,0 (20,0) 8,0 (40,0)
-III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
-Der viersemestrige Bildungsgang glieder sich in drei Abschnitte. Im
-- 1. und 2. Semester ist in allen Gegenständen eine allgemeine
-Grundlage zu geben. Der spezielle Teil im 3. Semester weist einen auf die Sportart abgestimmten Lehrstoff auf.
+**II. STUNDENTAFEL**
+(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand zuerst das Wochenstundenausmaß bei einem Unterricht während des gesamten Semesters, daneben in Klammern das gesamte Stundenausmaß im Falle der Einbeziehung von Fernunterricht angegeben.)
+| 1. Semester | 2. Semester | 3. Semester | 4. Semester | Summe |
+| Wochen-stunden | (Gesamt-ausmaß bei Ein- beziehung des Fernunter-richtes) | Wochen-stunden | (Gesamt-ausmaß bei Ein-beziehung des Fernunter-richtes) | Wochen-stunden | (Gesamt-ausmaß bei Ein-beziehung des Fernunter-richtes) | Wochen-stunden | (Gesamt-ausmaß bei Ein-beziehung des Fernunter-richtes) |
+| A Pflichtgegenstände |
+| I Theorie |
+| 1. Religion | 1,0 | (5,0) | 1,0 | (5,0) | - | - | - | - | 2,0 | (10,0) |
+| 2. Deutsch | 1,0 | (5,0) | 1,0 | (5,0) | 1,0 | (5,0) | - | - | 3,0 | (15,0) |
+| 3. Lebende Fremdsprache | 2,0 | (10,0) | 1,0 | (5,0-10,0) | 3,0 | (15,0) |
+| 4. Politische Bildung und Organisationslehre | 1,0 | (5,0) | - | - | 1,0 | (5,0) |
+| 5. Betriebskunde und Kaufmännisches Rechnen | - | - | 1,0 | (5,0) | - | - | - | - | 1,0 | (5,0) |
+| 6. Geschichte von Bewegung und Sport | 0,5 | (2,5) | - | - | - | - | - | - | 0,5 | (2,5) |
+| 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung) | 3,5 | (17,5) | 3,0 | (15,0) | 1,0 | (5,0) | 6,0 | (30,0) | 13,5 | (67,5) |
+| 8. Erste Hilfe | - | - | 2,0 | (10,0) | - | - | - | - | 2,0 | (10,0) |
+| 9. Sportpsychologie und Lebenskunde | 2,0 | (10,0) | 1,0 | (5,0) | - | - | - | - | 3,0 | (15,0) |
+| 10. Pädagogik, Didaktik und Methodik | 2,0 | (10,0) | 1,0 | (5,0) | - | - | - | - | 3,0 | (15,0) |
+| 11. Bewegungslehre und Biomechanik | 2,0 | (10,0) | 2,0 | (10,0) | - | - | - | - | 4,0 | (20,0) |
+| 12. Trainingslehre | 4,0 | (20,0) | 4,0 | (20,0) | - | - | 4,0 | (20,0) | 12,0 | (60,0) |
+| II. Praxis |
+| 13. Praktisch-methodische Übungen | 3,0 | (15,0-20,0) | 3,0 | (15,0-20,0) | - | - | - | - | 6,0 | (30,0-40,0) |
+| 14. Massage | - | - | 3,0 | (15,0) | - | - | - | - | 3,0 | (15,0) |
+| III. Spezialfach |
+| 15. Spezielle Bewegungslehre und Biomechanik | - | - | - | - | 2,0 | (10,0-20,0) | 2,0 | (10,0-20,0) | 4,0 | (20,0-40,0) |
+| 16. Spezielle Trainingslehre | - | - | - | - | 4,0 | (20,0-40,0) | 4,0 | (20,0-30,0) | 8,0 | (40,0-70,0 |
+| 17. Sportpsychologie | - | - | - | - |
+| 18. Seminar für Fachfragen | - | - | - | - |
+| 19. Wettkampfbestimmungen und Regelkunde | - | - | - | - |
+| 20. Audiovisuelle Hilfsmittel und Fachliteratur | 0,5 | (2,5) | - | - |
+| 21. Gerätekunde und Sportstättenbau | - | - | - | - |
+| 22. Spezielle praktisch-methodische Übungen | - | - | - | - |
+| 23. Allgemeine Datenverarbeitung im Sport | - | - | - | - |
+| 22,5 | (112,5-117,5) | 23,0 | (115,0-125,0) |
+| B. Pflichtpraktikum |
+| Außerhalb des Unterrichtes im Ausmaß eines Jahrestrainingszyklus in den ersten drei Semestern. Zwischen dem 3. und 4. Semester Nachweis einer dreijährigen Trainertätigkeit im Leistungssport. |
+| C. Freigegenstände |
+| Aktuelle Fachgebiete | - | - | - | - | 4,0 | (20,0) | 4,0 | (20,0) | 8,0 | (40,0) |
+**III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE**
+Der viersemestrige Bildungsgang glieder sich in drei Abschnitte. Im 1. und 2. Semester ist in allen Gegenständen eine allgemeine Grundlage zu geben. Der spezielle Teil im 3. Semester weist einen auf die Sportart abgestimmten Lehrstoff auf.
 Im 4. Semester wird durch spartenübergreifenden Unterricht aufbauend auf das Unterrichtsziel der ersten drei Semester bzw. die Erkenntnisse und Erfahrungen der dreijährigen Praxiszeit die Grundlage gelegt, um Höchstleistungen mit Spitzensportlern zu erreichen.
 Um den Anforderungen in den Sparten und Bereichen eines Diplomtrainers wird in einzelnen Unterrichtsgegenständen ein variables Stundenausmaß vorgesehen.
 Bei Fernunterricht ist der Schüler verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben in Umfang und Inhalt dem Lehrstoff eines normalen Unterrichtssemesters zu entsprechen. Das festgelegte Lehrziel muß auch bei Einbeziehung von Fernunterricht erreicht werden.
 In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächern, auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist sportbezogen darzubieten, wobei die Verwendung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zu Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
-- a) Katholischer Religionsunterricht
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+**(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)**
+**a) Katholischer Religionsunterricht**
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
-- b) Evangelischer Religionsunterricht
-Bildungs- und Lehraufgabe:
+**b) Evangelischer Religionsunterricht**
+**Bildungs- und Lehraufgabe:**
 Wie Anlage A.1
-Lehrstoff:
-Wie Anlage A.1. Der in Anlage A.1 angegebene Lehrstoff ist zu
-kürzen und zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-- 1. Religion
+**Lehrstoff:**
+Wie Anlage A.1. Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu raffen.
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
+1. Religion
 Siehe Abschnitt IV.
-- 2. Deutsch
-Bildungs- und Lehraufgabe:
+2. Deutsch
+**Bildungs- und Lehraufgabe:**
 Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse. Sicherheit in der Rechtschreibung und Ausdrucksweise. Einführung in die Sportterminologie.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+**Lehrstoff:**
+1. Semester (1 Wochenstunde)
 Eingaben an Behörden.
 Verfassen von Bewerbungsschreiben; Lebenslauf.
-- 2. Semester (1 Wochenstunde)
+2. Semester (1 Wochenstunde)
 Berichte; Sprecherziehung; Bewegungsbeschreibungen; Schreibung der wichtigsten Fremdwörter, die im Sport häufig Verwendung finden.
-- 3. Semester (1 Wochenstunde)
+3. Semester (1 Wochenstunde)
 Berichte über vorgegebene Themen; Referate und Diskussionen; Aufbau von und Umgang mit Medien.
-- 3. Lebende Fremdsprache
-Bildungs- und Lehraufgabe:
+3. Lebende Fremdsprache
+**Bildungs- und Lehraufgabe:**
 Verbesserung der Sprechfertigkeit; Einführung in die Sportsprache.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+**Lehrstoff:**
+1. Semester (2 Wochenstunden)
 Festigung der grammatikalischen Grundregeln; Schulung der Aussprache und des sprachlichen Ausdrucks; Frage und Antwort; Wechselrede; einfachste Konversation im Hinblick auf die spätere Unterrichtserteilung; Alltagssprache mit Bezug zum Sport.
-- 2. Semester (1 Wochenstunde)
+2. Semester (1 Wochenstunde)
 Erweiterung des sportspezifischen Wortschatzes; Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
-- 4. Politische Bildung und Organisationslehre
-Bildungs- und Lehraufgabe:
+4. Politische Bildung und Organisationslehre
+**Bildungs- und Lehraufgabe:**
 Verständnis für das politische und soziale Leben in der Gegenwart in bezug auf das österreichische Volk und die Republik. Wecken des Willens zu politischer Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sports.
-Lehrstoff:
-- 1. Semester (1 Wochenstunde)
+**Lehrstoff:**
+1. Semester (1 Wochenstunde)
 Verschiedene Staatsformen; Wesen und Aufgaben der Republik mit besonderer Betonung der österreichischen Verhältnisse; Rechte und Pflichten des Staatsbürgers; Stellung des Staates zum Sport; Kompetenzfrage im österreichischen Sport; Vereinswesen und Aufbau des Sports der einzelnen Sportinstitutionen; Gesetzeslage auf Bundes- und Landesebene; Einrichtungen des Sports auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
-- 5. Betriebskunde und Kaufmännisches Rechnen
-Bildungs- und Lehraufgabe:
+5. Betriebskunde und Kaufmännisches Rechnen
+**Bildungs- und Lehraufgabe:**
 Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und im sportlichen Betrieb erforderlich sind.
-Lehrstoff:
-- 2. Semester (1 Wochenstunde)
+**Lehrstoff:**
+2. Semester (1 Wochenstunde)
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. Geschichte der Leibesübungen (des Sports)
-Bildungs- und Lehraufgabe:
+6. Geschichte von Bewegung und Sport
+**Bildungs- und Lehraufgabe:**
 Aufzeigen der wichtigsten historischen Tatsachen des Sports.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (0,5 Wochenstunden)
 Kurzer Überblick über die Entwicklung des Sports vom Ursprung bis in die heutige Zeit; einzelne Schwerpunkte und die hiefür verantwortlichen Hintergründe; die Olympischen Spiele in der Antike und Neuzeit.
-- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
-Bildungs- und Lehraufgabe:
+7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
+**Bildungs- und Lehraufgabe:**
 Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training den biologischen Grundsätzen nach richtig gestalten zu können.
 Wissen um die Eigengesetzlichkeit des organischen Lebens. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Trainerberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene.
-Lehrstoff:
-- 1. Semester (3,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (3,5 Wochenstunden)
 Aufbau und Funktion der Zelle; Gewebelehre; Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Niere, Harnwege (Anatomie, Physiologie); Hormonsystem; Doping.
-- 2. Semester (3 Wochenstunden)
+2. Semester (3 Wochenstunden)
 Wiederholung wichtiger Teilgebiete; Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Testverfahren und Interpretation; Spezialthemen (Wiederherstellung, Massage, Sauna); Grundlage der Sporthygiene und ihre Anwendung in der Praxis.
-- 3. Semester (1 Wochenstunde)
+3. Semester (1 Wochenstunde)
 Spartenspezifische Probleme im Training, in der Leistungsdiagnostik und im Testverfahren.
-- 4. Semester (6 Wochenstunden)
+4. Semester (6 Wochenstunden)
 Leistungsphysiologie; regenerative Maßnahmen und Rehabilitation (Aufbautraining, usw.); Doping - Verhütung und Aufklärung; Ernährung; trainingsbegleitende Maßnahmen (Vitamine, Eiweiße, Aminosäuren usw.).
-- 8. Erste Hilfe
-Bildungs- und Lehraufgabe:
-Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
-Hilfe leisten zu können.
-Lehrstoff:
-- 2. Semester (2 Wochenstunden)
-Allgemeine Richtlinien; lebensbedrohliche Situationen;
-Wiederbelebung; praktische Maßnahmen in der Ersten Hilfe;
-Verbandslehre.
-- 9. Sportpsychologie und Lebenskunde
-Bildungs- und Lehraufgabe:
+8. Erste Hilfe
+**Bildungs- und Lehraufgabe:**
+Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall Hilfe leisten zu können.
+**Lehrstoff:**
+2. Semester (2 Wochenstunden)
+Allgemeine Richtlinien; lebensbedrohliche Situationen; Wiederbelebung; praktische Maßnahmen in der Ersten Hilfe; Verbandslehre.
+9. Sportpsychologie und Lebenskunde
+**Bildungs- und Lehraufgabe:**
 Wissen um die Voraussetzung für eine entsprechende Trainings- und Wettkampfbetreuung sowie eine sinnvolle Lebensgestaltung.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+**Lehrstoff:**
+1. Semester (2 Wochenstunden)
 Motivation und Einstellung; Lernen; Gruppendynamik und Führungsverhalten; Wettkampfbetreuung.
-- 2. Semester (1 Wochenstunde)
+2. Semester (1 Wochenstunde)
 Psychoregulative Maßnahmen (Streß, Angst, Aggression); Konfliktlösung und Gesprächsführung.
-- 10. Pädagogik, Didaktik und Methodik
-Bildungs- und Lehraufgabe:
+10. Pädagogik, Didaktik und Methodik
+**Bildungs- und Lehraufgabe:**
 Verständnis für die grundlegenden Erkenntnisse der Pädagogik, Didaktik und Methodik des Sports sowie Wissen um die Erkenntnisse zur kritischen Wertbestimmung des Sports und einer sinnvollen und zielführenden Trainingsgestaltung.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
-Grundbegriffe der Pädagogik, Didaktik und Methodik; Ziele der Erziehung; der Trainer als Erzieher. Grundsätze der Methoden;
-methodische Hilfsmittel; Gliederung einer Trainingseinheit.
-- 2. Semester (1 Wochenstunde)
-Methodische Verfahren; Organisation des Unterrichts;
-Führungsstile; Schulungsmethoden für verschiedene leistungsbestimmende Faktoren.
-- 11. Bewegungslehre und Biomechanik
-Bildungs- und Lehraufgabe:
+**Lehrstoff:**
+1. Semester (2 Wochenstunden)
+Grundbegriffe der Pädagogik, Didaktik und Methodik; Ziele der Erziehung; der Trainer als Erzieher. Grundsätze der Methoden; methodische Hilfsmittel; Gliederung einer Trainingseinheit.
+2. Semester (1 Wochenstunde)
+Methodische Verfahren; Organisation des Unterrichts; Führungsstile; Schulungsmethoden für verschiedene leistungsbestimmende Faktoren.
+11. Bewegungslehre und Biomechanik
+**Bildungs- und Lehraufgabe:**
 Verständnis für allgemeine Bewegungsabläufe und ihre Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken im Training.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+**Lehrstoff:**
+1. Semester (2 Wochenstunden)
 Allgemeine Gesetze und Prinzipien der Sportmotorik sowie deren Beurteilung aus der Sicht der Bewegungslehre.
 Bewegungseigenschaften; Videoanalyse.
-- 2. Semester (2 Wochenstunden)
+2. Semester (2 Wochenstunden)
 Einführung in die Biomechanik sportlicher Bewegungen; Bewegungsanalysen; Erstellung und Wertung von Bewegungsdiagrammen.
-- 12. Trainingslehre
-Bildungs- und Lehraufgabe:
+12. Trainingslehre
+**Bildungs- und Lehraufgabe:**
 Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes Training im Hinblick auf die Anforderung im internationalen Spitzensport vorzubereiten und durchzuführen.
-Lehrstoff:
-- 1. Semester (4 Wochenstunden)
+**Lehrstoff:**
+1. Semester (4 Wochenstunden)
 Training, Trainingslehre.
-Leistungsbestimmende Faktoren; Gesetz der funktionellen Anpassung;
-Belastungskomponenten.
-Trainingsziele - Trainingsinhalte; Trainingsmittel;
-Trainingsmethoden; Training der motorischen Eigenschaften.
-- 2. Semester (4 Wochenstunden)
+Leistungsbestimmende Faktoren; Gesetz der funktionellen Anpassung; Belastungskomponenten.
+Trainingsziele - Trainingsinhalte; Trainingsmittel; Trainingsmethoden; Training der motorischen Eigenschaften.
+2. Semester (4 Wochenstunden)
 Wiederholung und Vertiefung der Kapitel des 1. Semesters.
 Inhalte (Übungsformen) zur Entwicklung der sportlichen Leistungsfähigkeit - umfassende Behandlung der einzelnen Trainingsmethoden und Durchleuchtung ihrer physiologischen Hintergründe; eingehende Behandlung des Trainings der konditionellen Komponenten; Wechselbeziehung der motorischen Eigenschaften zueinander; Trainingsplanung; Trainingssteuerung; Regeneration; Leistungstests.
-- 4. Semester (4 Wochenstunden):
+4. Semester (4 Wochenstunden):
 Motorische Hauptbeanspruchungsformen im Training; Technik- und Taktiktraining; langfristige und kurzfristige Trainingsprozesse - Trainingsplanung (auch mit praktischer Durchführung); kompensative Trainingsmethoden; Kindes- und Jugendtraining; psychologische Methoden zur Verbesserung der Leistungsfähigkeit.
-- 13. Praktisch-methodische Übungen
-Bildungs- und Lehraufgabe:
+13. Praktisch-methodische Übungen
+**Bildungs- und Lehraufgabe:**
 Wissen um die psychophysischen Voraussetzungen zur Ausübung des Leistungssports in der Sparte.
-Lehrstoff:
-- 1. Semester (3 Wochenstunden)
+**Lehrstoff:**
+1. Semester (3 Wochenstunden)
 Formen der allgemeinen Grundausbildung (Kraft, Ausdauer, Schnelligkeit); allgemeines Konditionstraining.
 Spiele in der Halle und im Freien im Hinblick auf die Verwendung im Training.
-- 2. Semester (3 Wochenstunden)
+2. Semester (3 Wochenstunden)
 Schulung von bestimmten Konditionselementen sowie Schaffung wichtiger psychophysischer Voraussetzungen.
-- 14. Massage
-Bildungs- und Lehraufgabe:
+14. Massage
+**Bildungs- und Lehraufgabe:**
 Vermittlung von theoretischen und praktischen Kenntnissen in der Massage im Hinblick auf den Spitzensport.
-Lehrstoff:
-- 2. Semester (3 Wochenstunden)
+**Lehrstoff:**
+2. Semester (3 Wochenstunden)
 Theoretische Einführung in die Grundbegriffe (Wirkungsmechanismus, Verbote, Mittel usw.); Vertrautmachen mit den einzelnen Massagegriffen.
 Erlernen der Ganzmassage durch Aneinanderreihen der Griffe; Kurzmassage, Teilmassage, Selbstmassage; regenerative Maßnahmen.
-- 15. Spezielle Bewegungslehre und Biomechanik
-Bildungs- und Lehraufgabe:
+15. Spezielle Bewegungslehre und Biomechanik
+**Bildungs- und Lehraufgabe:**
 Verstehen der spartenspezifischen Bewegungsabläufe, ihrer Beeinflussung und deren kritische Beurteilung für ein erfolgreiches Wirken in der Spezialdisziplin.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden)
+**Lehrstoff:**
+1. Semester (2 Wochenstunden)
 Spezielle Fragen der Sportmotorik und der sportmotorischen Eigenschaften unter Berücksichtigung der Sparteneigenart; Kenntnisse für das Analysieren von Bewegungsabläufen; komplexe sportmotorische Eigenschaften der Sparte; spezielle Bewegungseigenschaften; Anwendung der Kenntnisse aus der allgemeinen Bewegungslehre und Biomechanik für die Erfordernisse des Spezialfaches; Bewegungsanalysen; spezielle Fragen der Biomechanik, der Sensomotorik, der Testverfahren, der Technikschulung.
-- 4. Semester (2 Wochenstunden):
+4. Semester (2 Wochenstunden):
 Weiterführen und Intensivieren des Stoffes des 3. Semesters mit besonderem Schwerpunkt auf die Vielzahl der möglichen Analyseverfahren von Bewegungsabläufen.
-- 16. Spezielle Trainingslehre
-Bildungs- und Lehraufgabe:
+16. Spezielle Trainingslehre
+**Bildungs- und Lehraufgabe:**
 Verstehen der speziellen trainingstheoretischen Kenntnisse und Ausbilden von methodischen Fähigkeiten zur Trainingsplanung und -gestaltung in der Sparte, um den hohen Anforderungen des Spitzensports gerecht werden zu können.
-Lehrstoff:
-- 3. Semester (4 Wochenstunden)
+**Lehrstoff:**
+3. Semester (4 Wochenstunden)
 Spezielle Fragen, Themen der Sparte auf der Basis der allgemeinen Grundlagen; konkrete Maßnahmen für das spartenspezifische Training; Trainingsgestaltung mit Berücksichtigung der Konditions-, Technik- und Taktikschulung; Training und dessen Schwerpunkte; taktische Grundsätze unter verschiedenen Bedingungen; Erkennen von Fehlern und Maßnahmen zur Korrektur.
-- 4. Semester (4 Wochenstunden)
-Weiterführen und Intensivieren des Lehrstoffs des 3. Semesters; Übertragen der Richtlinien der Allgemeinen Trainingslehre (siehe Lehrstoff „Trainingslehre - 4. Semester'') auf die speziellen Anforderungen der Sparte.
-- 17. Sportpsychologie
-Bildungs- und Lehraufgabe:
+4. Semester (4 Wochenstunden)
+Weiterführen und Intensivieren des Lehrstoffs des 3. Semesters; Übertragen der Richtlinien der Allgemeinen Trainingslehre (siehe Lehrstoff „Trainingslehre - 4. Semester”) auf die speziellen Anforderungen der Sparte.
+17. Sportpsychologie
+**Bildungs- und Lehraufgabe:**
 Wissen um die Möglichkeiten einer umfassenden Trainings- und Wettkampfbetreuung und um die hiefür erforderlichen Maßnahmen, die für die Betreuung eines Spitzensportlers notwendig sind, um allfällige Probleme lösen zu können.
-Lehrstoff:
-- 3. Semester (2 Wochenstunden)
-Wettkampfbetreuung; Gruppendynamik und Führungsverhalten;
-Psychoregulation; spartenspezifische Schwerpunkte.
-- 4. Semester (5 Wochenstunden)
-Umgang mit Medien; Psychohygiene des Trainers;
-sportpsychologisches Praktikum; Projektarbeit; Supervision.
-- 18. Seminar für Fachfragen
-Bildungs- und Lehraufgabe:
-Wissen und Verstehen spezieller spartenspezifischer Probleme.
-Einführung in das Sportmanagement.
-Lehrstoff:
-- 3. Semester (2 Wochenstunden)
+**Lehrstoff:**
+3. Semester (2 Wochenstunden)
+Wettkampfbetreuung; Gruppendynamik und Führungsverhalten; Psychoregulation; spartenspezifische Schwerpunkte.
+4. Semester (5 Wochenstunden)
+Umgang mit Medien; Psychohygiene des Trainers; sportpsychologisches Praktikum; Projektarbeit; Supervision.
+18. Seminar für Fachfragen
+**Bildungs- und Lehraufgabe:**
+Wissen und Verstehen spezieller spartenspezifischer Probleme. Einführung in das Sportmanagement.
+**Lehrstoff:**
+3. Semester (2 Wochenstunden)
 Spartenspezifische medizinische Fragen und Fragen der Trainingssteuerung; spartenspezifische Themen, vor allem in Hinblick auf die Persönlichkeitsbildung und Betreuung der Sportlerinnen und Sportler aller Altersstufen, Grundlagen des Sportmanagements und Sportmarketings, die für die Sparte bedeutend sind.
-- 4. Semester (2 Wochenstunden)
+4. Semester (2 Wochenstunden)
 Weiterführung und Intensivierung des Lehrstoffs des 3. Semesters, vor allem im Hinblick auf die zu erfüllenden Aufgaben.
-- 19. Wettkampfbestimmungen und Regelkunde
-Bildungs- und Lehraufgabe:
+19. Wettkampfbestimmungen und Regelkunde
+**Bildungs- und Lehraufgabe:**
 Sicherheit in der Anwendung des Regelwissens auch im Hinblick auf taktische Maßnahmen.
-- 3. Semester (1 Wochenstunde)
+3. Semester (1 Wochenstunde)
 Bestimmungen und Vorschriften der Sparte im Detail und ihre Anwendung im Wettkampf; Organisationsfragen für die Durchführung verschiedener Wettkämpfe.
-- 20. Audiovisuelle Hilfsmittel und Fachliteratur
-Bildungs- und Lehraufgabe:
+20. Audiovisuelle Hilfsmittel und Fachliteratur
+**Bildungs- und Lehraufgabe:**
 Wissen um einen sinnvollen Gebrauch audiovisueller Hilfsmittel und Werten der entsprechenden Fachliteratur.
-Lehrstoff:
-- 1. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+1. Semester (0,5 Wochenstunden)
 Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.), spartenübergreifende Fachliteratur.
-- 3. Semester (0,5 Wochenstunden)
+3. Semester (0,5 Wochenstunden)
 Einsatz der audiovisuellen Hilfsmittel auf die Sparte bezogen; einschlägige Fachliteratur, wobei auch ausländische Literatur heranzuziehen ist; Anlegen einer Literaturliste.
-- 21. Gerätekunde und Übungsstättenbau
-Bildungs- und Lehraufgabe:
+21. Gerätekunde und Übungsstättenbau
+**Bildungs- und Lehraufgabe:**
 Wissen um die Gestaltung von Sportstätten sowie die Verwendung und Pflege der Geräte des Spezialfaches.
-Lehrstoff:
-- 3. Semester (0,5 Wochenstunden)
+**Lehrstoff:**
+3. Semester (0,5 Wochenstunden)
 Aufbau und Errichtung der entsprechenden Sportstätten; Aufbau der spartenspezifischen Sportgeräte mit besonderer Berücksichtigung der Materialien.
-- 22. Spezielle praktisch-methodische Übungen
-Bildungs- und Lehraufgabe:
+22. Spezielle praktisch-methodische Übungen
+**Bildungs- und Lehraufgabe:**
 Wissen um ein methodisch einwandfreies und auf den letzten Erkenntnissen beruhendes modernes Training in der Sparte; Umsetzung in die Praxis.
-Lehrstoff:
-- 3. Semester (6 Wochenstunden)
+**Lehrstoff:**
+3. Semester (6 Wochenstunden)
 Trainingsgestaltung; Organisation des Trainings; Lehrproben; Tests und Leistungskontrollen; Fehlerkorrektur.
-- 4. Semester (8 Wochenstunden)
+4. Semester (8 Wochenstunden)
 Gestaltung individuell abgestimmter Trainingseinheiten mit gezielten Test- und Leistungskontrollen im Hinblick auf die auf Athleten bezogene Fehlerkorrektur.
 Praktische Maßnahmen für die Durchführung eines Aufbautrainings nach Unterbrechung (Verletzung, Krankheit usw.) im Grundlagenbereich und in der Sparte.
-- 23. Allgemeine Datenverarbeitung im Sport
-Bildungs- und Lehraufgabe:
+23. Allgemeine Datenverarbeitung im Sport
+**Bildungs- und Lehraufgabe:**
 Vermittlung von Grundkenntnissen, die erforderlich sind, um mit einer automationsunterstützten Datenverarbeitung im Sport tätig werden zu können.
-Lehrstoff:
-- 4. Semester (4 Wochenstunden)
-Formen der Datenverarbeitung; grundsätzlicher Aufbau der Hardware;
-Ebenen und Funktionen der Software.
-Projektmanagement und -planung, EDV-Projektstrukturen;
-Problemanalyse und Schaffung von Lösungsansätzen.
+**Lehrstoff:**
+4. Semester (4 Wochenstunden)
+Formen der Datenverarbeitung; grundsätzlicher Aufbau der Hardware; Ebenen und Funktionen der Software.
+Projektmanagement und -planung, EDV-Projektstrukturen; Problemanalyse und Schaffung von Lösungsansätzen.
 Trainingsanalyse und -überwachung; Datenschutz und Datensicherheit; Verhinderung von Computerviren.
 
 ## Anl. 2/2
-<!-- {"label":"Anl. 2/2","id":"NOR12124257","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 2/2","id":"NOR40081507","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage B.2
 --------------
-TRAINERAUSBILDUNG
+**TRAINERAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Trainern hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Trainers vertraut zu machen.
 Trainer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, im Grundlagen-, Aufbau- und Hochleistungstraining zumindest einer Sportart zu unterweisen und Leistungs- bzw. Spitzensportler vor, in und nach dem Wettkampf zu betreuen.
@@ -3098,9 +2835,8 @@ I. Theorie
 Organisationslehre ... 1,0 (5,0) - -
 5. Betriebskunde und
 Kaufmännisches Rechnen - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen (des
-Sports) .............. 0,5 (2,5) - -
+6. Geschichte von Bewegung
+und Sport ............ 0,5 (2,5) - -
 7. Sportbiologie
 (Funktionelle Anatomie,
 Physiologie und
@@ -3160,9 +2896,8 @@ und Organisationslehre - - 1,0 (5,0)
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............ - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen
-(des Sports) ....... - - 0,5 (2,5)
+6. Geschichte von
+Bewegung und Sport . - - 0,5 (2,5)
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -3211,7 +2946,7 @@ Um Spitzenleistungen zu erreichen und vorzubereiten, sind daher für die einzeln
 Bei Fernunterricht ist der Schüler verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben in Umfang und Inhalt dem Lehrstoff eines normalen Unterrichtssemesters zu entsprechen. Das festgelegte Lehrziel muß auch bei Einbeziehung von Fernunterricht erreicht werden.
 In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist sportbezogen darzubieten, wobei die Verwendung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zu Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden
@@ -3256,7 +2991,7 @@ Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sport
 Lehrstoff:
 - 2. Semester (1 Wochenstunde)
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Aufzeigen der wichtigsten historischen Tatsachen des Sports.
 Lehrstoff:
@@ -3395,16 +3130,17 @@ Lehrstoff:
 Trainingsgestaltung; Organisation des Trainings; Lehrproben; Tests und Leistungskontrollen; Fehlerkorrektur.
 
 ## Anl. 2/3
-<!-- {"label":"Anl. 2/3","id":"NOR12126123","since":"1996-05-01","amended_by":"BGBl. Nr. 282/1996"} -->
+<!-- {"label":"Anl. 2/3","id":"NOR40081508","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage B.3
 -------------
-AUSBILDUNG VON FUSSBALLTRAINERN
+**AUSBILDUNG VON FUSSBALLTRAINERN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Fußballtrainern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Fußballtrainers vertraut zu machen.
 Fußballtrainer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, fachliches Wissen und methodisches Können von der Grundschule bis zur Trainerarbeit im Leistungsbereich zu vermitteln und Spieler vor, im und nach dem Wettkampf zu betreuen.
 II. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand zuerst das Wochenstundenausmaß bei einem Unterricht während des gesamten Semesters, daneben ist in Klammern das gesamte Stundenausmaß im Falle der Einbeziehung von Formen des Fernunterrichts angegeben.) (Anm.: Stundentafel nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+Bundesgesetzblatt II Nr. 307/2006
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der viersemestrige Bildungsgang gliedert sich in zwei Abschnitte. Im 1. und 2. Semester ist eine in sich abgeschlossene allgemeine Grundlage in allen Gegenständen unter besonderer Berücksichtigung der Spezialsportart Fußball zu geben. Im 3. und 4. Semester wird der Lehrstoff - soweit im ersten Ausbildungsjahr nicht abgeschlossen - erweitert und besonders praktisch-methodisch vertieft und durch weitere erforderliche Unterrichtsgegenstände ergänzt.
 Um Spitzenleistungen vorzubereiten und zu erreichen, sind für die einzelnen Sportarten, insbesondere auch für Fußball, unter Verwendung moderner Erkenntnisse und Erfahrungen spezielle Methoden und Maßnahmen notwendig, mit denen die Lehrgangsteilnehmer eingehendst vertraut zu machen sind. Im Fernunterricht ist der Lehrgangsteilnehmer verpflichtet, zu Beginn des 1. und 3. Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben im Umfang und Inhalt dem Lehrstoff eines normalen Ausbildungslehrganges zu entsprechen. Das festgelegte Ziel muß auch im Fernunterricht erreicht werden.
@@ -3458,7 +3194,7 @@ Vermittlung und Vertiefung betriebswirtschaftlichen Denkens im Sportbereich. Org
 Vertragsrecht - Grundlagen. Arbeitsverträge und deren sozial- und steuerrechtliche Auswirkungen.
 Straf- und zivilrechtliche Haftung (Verein, Sportmanager/Trainer). Analysen aktueller Fallbeispiele, Rechtsprechung des Obersten Gerichtshofes.
 Versicherungsvertrag, Versicherungsbedingungen, Versicherungsschutz, Auswirkungen auf Vereine, Sportmanager und Trainer. (Fallbeispiels-Anwendung und Analysen in Form von Workshops.)
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Wecken des Verständnisses für den modernen Sport und seine Probleme durch Aufzeigen seiner Entwicklung von den Anfängen bis zur Gegenwart.
 Lehrstoff:
@@ -3596,11 +3332,11 @@ Das Trainieren steht im Vordergrund; Umsetzung der Stoffansammlung im Modelltrai
 Trainingsgestaltung in den Wettkampfperioden - Spezialtraining, Individualtraining, Training zur Heranbildung von Universalspielern; Verwendung von trainingsfördernden Hilfsmitteln.
 
 ## Anl. 2/4
-<!-- {"label":"Anl. 2/4","id":"NOR12124659","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
+<!-- {"label":"Anl. 2/4","id":"NOR40081510","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage B.4
 --------------
-AUSBILDUNG VON SKITRAINERN ALPIN
+**AUSBILDUNG VON SKITRAINERN ALPIN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Skitrainern Alpin hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Skitrainers Alpin vertraut zu machen.
 Skitrainer Alpin im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, im Grundlagen-, Aufbau- und Hochleistungstraining zu unterweisen und Leistungs- bzw. Spitzensportler vor, in und nach dem Wettkampf zu betreuen.
@@ -3627,9 +3363,8 @@ Organisationslehre 1,0 (5,0) - -
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............ - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen (des
-Sports) ............ 0,5 (2,5) - -
+6. Geschichte von
+Bewegung und Sport . 0,5 (2,5) - -
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -3695,9 +3430,8 @@ und Organisationslehre - - 1,0 (5,0)
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............ - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen
-(des Sports) ....... - - 0,5 (2,5)
+6. Geschichte von
+Bewegung und Sport . - - 0,5 (2,5)
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -3749,7 +3483,7 @@ III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der dreisemestrige Bildungsgang gliedert sich in zwei Abschnitte. Im ersten und zweiten Semester ist in allen Gegenständen eine allgemeine Grundlage zu geben. Der spezielle Teil im dritten Semester (Spezialfach) weist einen eigenen auf die Sportart abgestimmten Lehrstoff auf. Um Spitzenleistungen zu erreichen oder vorzubereiten, sind daher für die Sportsparte spezielle Methoden und Maßnahmen notwendig.
 Bei Fernunterricht ist der Schüler verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben in Umfang und Inhalt dem Lehrstoff eines normalen Ausbildungslehrganges zu entsprechen. Das festgelegte Lehrziel muß auch bei Einbeziehen des Fernunterrichtes erreicht werden. In den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist sportbezogen darzubieten, wobei die Verwendung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -3794,7 +3528,7 @@ Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sport
 Lehrstoff:
 - 2. Semester (1 Wochenstunde)
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Aufzeigen der wichtigsten historischen Tatsachen des Sports.
 Lehrstoff:
@@ -3975,10 +3709,10 @@ Massagemäßige Betreuung des Skisportlers zur Vermeidung von Unterkühlung der 
 *1) Wird in Kursform durchgeführt.
 
 ## Anl. 2/5
-<!-- {"label":"Anl. 2/5","id":"NOR40054483","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 2/5","id":"NOR40081511","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage B.5
-REITTRAINERAUSBILDUNG FÜR DRESSUR, SPRINGEN ODER VIELSEITIGKEIT
+**REITTRAINERAUSBILDUNG FÜR DRESSUR, SPRINGEN ODER VIELSEITIGKEIT**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Reittrainern hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Reittrainers vertraut zu machen. Reittrainer im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Experte, der befähigt ist, erwerbsmäßig Reitunterricht in allen Altersstufen zu erteilen und darüber hinaus qualifiziert ist, Pferde auszubilden und Leistungs- und Spitzensportler insbesondere im und nach dem Wettkampf zu betreuen.
 II. STUNDENTAFEL
@@ -3999,9 +3733,8 @@ Organisationslehre .. 5,0 - - 5,0
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............. - 7,5 - 7,5
-6. Geschichte der
-Leibesübungen (des
-Sports) ............. - 2,5 - 2,5
+6. Geschichte von
+Bewegung und Sport .. - 2,5 - 2,5
 7. Sportbiologie
 (funktionelle
 Anatomie, Physiologie
@@ -4055,7 +3788,7 @@ Zwischen dem 1. und 3. Semester ist eine mindestens achtmonatige Praxis an einer
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in drei Semestern durchgeführt. Um Spitzenleistungen vorzubereiten und zu erreichen, sind unter Verwendung moderner Erkenntnisse und Erfahrungen spezielle Methoden und Maßnahmen notwendig, mit denen die Lehrgangsteilnehmer eingehendst vertraut zu machen sind.
 In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -4066,8 +3799,8 @@ Lehrstoff:
 Siehe Anlage A. 1 Abschnitt IV.
 Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
 2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse. Einführung in die Sportterminologie.
@@ -4092,7 +3825,7 @@ Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sport
 Lehrstoff:
 - 2. Semester
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 6. GESCHICHTE VON BEWEGUNG UND SPORT
 Bildungs- und Lehraufgabe:
 Aufzeigen wichtiger historischen und gesellschaftlicher Grundlagen des Sports.
 Lehrstoff:
@@ -4242,11 +3975,11 @@ Lehrstoff:
 Praktische Maßnahmen (zB Betriebs- und Organisationsformen), die für das Erarbeiten der richtigen Voraussetzungen zum Ausüben der Sportsparte notwendig sind; Anlegen eines speziellen Übungsschatzes.
 
 ## Anl. 2/6
-<!-- {"label":"Anl. 2/6","id":"NOR12124261","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 2/6","id":"NOR40081514","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage B.6
 --------------
-TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/GEWEHR
+**TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/GEWEHR**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Trainern für Sportschießen/Gewehr hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Trainers für Sportschießen/Gewehr vertraut zu machen. Trainer für Sportschießen/Gewehr im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, im Grundlagen-, Aufbau- und Hochleistungstraining zu unterweisen und Leistungs- bzw. Spitzensportler vor, in und nach dem Wettkampf zu betreuen.
 II. STUNDENTAFEL
@@ -4272,9 +4005,8 @@ Organisationslehre 1,0 (5,0) - -
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............ - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen (des
-Sports) ............ 0,5 (2,5) - -
+6. Geschichte von
+Bewegung und Sport . 0,5 (2,5) - -
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -4332,9 +4064,8 @@ und Organisationslehre - - 1,0 (5,0)
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............ - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen
-(des Sports) ....... - - 0,5 (2,5)
+6. Geschichte von
+Bewegung und Sport . - - 0,5 (2,5)
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -4376,7 +4107,7 @@ praktisch-methodische
 =============================================
 B. Pflichtpraktikum
 Außerhalb des Unterrichtes im Ausmaß eines Jahrestrainingszyklus.
-Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftgewehr'' (Wintersaison) und „Kleinkaliber-Dreistellungbewerbe'' (Sommersaison) beinhalten.
+Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftgewehr” (Wintersaison) und „Kleinkaliber-Dreistellungbewerbe” (Sommersaison) beinhalten.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der dreisemestrige Bildungsgang gliedert sich in zwei Abschnitte. Im 1. und 2. Semester ist eine allgemeine Grundlage zu geben.
 Im dritten Semester ist im speziellen auf das Sportschießen/Gewehr einzugehen. Um Spitzenleistungen zu erreichen oder vorzubereiten, sind daher die speziellen Methoden und Maßnahmen der Sparte anzuwenden.
@@ -4429,7 +4160,7 @@ Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sport
 Lehrstoff:
 - 2. Semester (1 Wochenstunde)
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Aufzeigen der wichtigsten historischen Tatsachen des Sports.
 Lehrstoff:
@@ -4575,11 +4306,11 @@ Erlernen der Ganzmassage durch Aneinanderreihen der Griffe; Kurzmassage, Teilmas
 *1) Wird in Kursform durchgeführt.
 
 ## Anl. 2/7
-<!-- {"label":"Anl. 2/7","id":"NOR12124262","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 2/7","id":"NOR40081516","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage B.7
 ---------------
-TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/PISTOLE
+**TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/PISTOLE**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Trainern für Sportschießen/Pistole hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Trainers für Sportschießen/Pistole vertraut zu machen. Trainer für Sportschießen/Pistole im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, im Grundlagen-, Aufbau- und Hochleistungstraining zu unterweisen und Leistungs- bzw. Spitzensportler vor, in und nach dem Wettkampf zu betreuen.
 II. STUNDENTAFEL
@@ -4607,9 +4338,8 @@ I. Theorie
 Organisationslehre ... 1,0 (5,0) - -
 5. Betriebskunde und
 Kaufmännisches Rechnen - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen (des
-Sports) .............. 0,5 (2,5) - -
+6. Geschichte von Bewegung
+und Sport ............. 0,5 (2,5) - -
 7. Sportbiologie
 (Funktionelle Anatomie,
 Physiologie und
@@ -4665,9 +4395,8 @@ und Organisationslehre - - 1,0 (5,0)
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............ - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen
-(des Sports) ....... - - 0,5 (2,5)
+6. Geschichte von
+Bewegung und Sport . - - 0,5 (2,5)
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -4710,14 +4439,14 @@ praktisch-methodische
 =============================================
 B. Pflichtpraktikum
 Außerhalb des Unterrichtes im Ausmaß eines Jahrestrainingszyklus.
-Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftpistole'' (Wintersaison) und „Feuerpistole'' (Sommersaison) beinhalten.
+Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftpistole” (Wintersaison) und „Feuerpistole” (Sommersaison) beinhalten.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der dreisemestrige Bildungsgang gliedert sich in zwei Abschnitte. Im 1. und 2. Semester ist eine allgemeine Grundlage zu geben.
 Im dritten Semester ist im speziellen auf das Sportschießen/Pistole einzugehen. Um Spitzenleistungen zu erreichen oder vorzubereiten, sind daher die speziellen Methoden und Maßnahmen der Sparte anzuwenden.
 Bei Fernunterricht ist der Schüler verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben in Umfang und Inhalt dem Lehrstoff eines normalen Ausbildungslehrganges zu entsprechen. Das festgelegte Lehrziel muß auch bei Einbeziehung von Fernunterricht erreicht werden. In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist sportbezogen darzubieten, wobei die Verwendung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen.
 In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -4738,11 +4467,11 @@ Wie Anlage B.6, jedoch unter besonderer Berücksichtigung der Sportart Sportschi
 *1) Wird in Kursform durchgeführt.
 
 ## Anl. 2/8
-<!-- {"label":"Anl. 2/8","id":"NOR12124624","since":"1992-12-01","amended_by":"BGBl. Nr. 48/1993"} -->
+<!-- {"label":"Anl. 2/8","id":"NOR40081519","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage B.8
 --------------
-TRAINERAUSBILDUNG FÜR ALLGEMEINE KÖRPERAUSBILDUNG
+**TRAINERAUSBILDUNG FÜR ALLGEMEINE KÖRPERAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Trainern für Allgemeine Körperausbildung hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Trainers für Allgemeine Körperausbildung vertraut zu machen. Trainer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, im Grundlagen- und Aufbautraining der Allgemeinen Körperausbildung zu unterweisen.
 II. STUNDENTAFEL
@@ -4767,9 +4496,8 @@ Organisationslehre 1,0 (5,0) - -
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............ - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen
-(des Sports) ....... 0,5 (2,5) - -
+6. Geschichte von
+Bewegung und Sport . 0,5 (2,5) - -
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -4822,9 +4550,8 @@ Organisationslehre - - 1,0 (5,0)
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ............ - - 1,0 (5,0)
-6. Geschichte der
-Leibesübungen
-(des Sports) ....... - - 0,5 (2,5)
+6. Geschichte von
+Bewegung und Sport . - - 0,5 (2,5)
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -4861,7 +4588,7 @@ III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Bei Fernunterricht ist der Schüler verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben in Umfang und Inhalt dem Lehrstoff eines normalen Unterrichtssemesters zu entsprechen. Das festgelegte Lehrziel muß auch bei Einbeziehen von Fernunterricht erreicht werden.
 In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filme, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrplan zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -4900,7 +4627,7 @@ Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sport
 Lehrstoff:
 - 2. Semester (1 Wochenstunde)
 Wirtschaftliche Vereinsführung; Geräte- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing; Haftung bei Sportverletzungen und anderen Schäden.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Aufzeigen der wichtigsten historischen Tatsachen des Sports.
 Lehrstoff:
@@ -5014,11 +4741,11 @@ Erlernen der Ganzmassage durch Aneinanderreihen der Griffe;
 Kurzmassage, Teilmassage, Selbstmassage; regenerative Maßnahmen.
 
 ## Anl. 3/01
-<!-- {"label":"Anl. 3/01","id":"NOR12124263","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/01","id":"NOR40081521","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.1
 --------------
-LEHRWARTAUSBILDUNG
+**LEHRWARTAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrwartes vertraut zu machen. Lehrwart im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und im Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -5040,8 +4767,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Sportbiologie (Funktionelle
 Anatomie, Physiologie und
 Gesundheitserziehung) .... 3,0 (15,0)
@@ -5105,7 +4832,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -5416,11 +5143,11 @@ Funktion verschiedener Verschüttetensuchgeräte (Vor- und Nachteile analoger un
 Wiederholung und Vertiefung des Lehrstoffes des 1. Semesters; Selbstrettung und Kameradenrettung in Fels und Eis (Gletscher).
 
 ## Anl. 3/03
-<!-- {"label":"Anl. 3/03","id":"NOR40054484","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 3/03","id":"NOR40081523","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.3
 --------------
-SKIINSTRUKTORENAUSBILDUNG
+**SKIINSTRUKTORENAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Skilehrwarten hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Skilehrwartes vertraut zu machen. Skilehrwart im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, einen dem österreichischen Skilehrplan entsprechenden Übungsbetrieb im Skilauf im Breitensport zu leiten und im Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -5452,9 +5179,8 @@ Organisationslehre - - 0,5 (2,5) 0,5 (2,5)
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ......... 0,5 (2,5) - - 0,5 (2,5)
-6. Geschichte der
-Leibesübungen
-(des Sports) .... - - 0,5 (2,5) 0,5 (2,5)
+6. Geschichte von
+Bewegung und Sport - - 0,5 (2,5) 0,5 (2,5)
 7. Gerätekunde und
 Ausrüstung ...... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
 8. Sportbiologie
@@ -5499,7 +5225,7 @@ C. Freigegenstand
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung von Fernunterricht durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung von Fernunterricht erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besondes (Anm.: richtig: besonders) in den theoretischen, ist auf die spätere Berufsausübung des Lehrwartes Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
@@ -5536,7 +5262,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 - 1. Semester (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -5650,11 +5376,11 @@ Lehrstoff:
 Verbessern des Eigenkönnens durch Üben.
 
 ## Anl. 3/04
-<!-- {"label":"Anl. 3/04","id":"NOR12124266","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/04","id":"NOR40081526","since":"2006-09-01"} -->
 
 Anlage C.4
 --------------
-LEHRWARTEAUSBILDUNG FÜR SKILANGLAUF UND SKIWANDERN
+**LEHRWARTEAUSBILDUNG FÜR SKILANGLAUF UND SKIWANDERN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten für Skilanglauf und Skiwandern hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrwartes für Skilanglauf und Skiwandern vertraut zu machen.
 Lehrwart für Skilanglauf und Skiwandern im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, Übungsbetrieb und Unterricht im Skilanglauf und Skiwandern mit leistungs- und breitensportlicher Zielsetzung vorzubereiten und zu leiten.
@@ -5677,8 +5403,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Sportbiologie (Funktionelle
 Anatomie, Physiologie und
 Gesundheitserziehung) .... 2,0 (10,0)
@@ -5712,7 +5438,7 @@ III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Wird der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt, so ist bei der Ausgabe des Lehrmaterials zu Beginn des Bildungsganges eine entsprechende und ausreichende Einführung zu geben. Das festgelegte Lernziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsgegenständen ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. Der Lehrstoff, sowohl der praktischen als auch der theoretischen Fächer, ist im Hinblick auf den sportpädagogischen Wirkungsbereich des Auszubildenden darzubieten, zum besseren Verständnis unter Verwendung von Unterrichtsmedien und anschaulicher Demonstration.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -5745,7 +5471,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Skilanglaufs.
 Lehrstoff:
@@ -5837,11 +5563,11 @@ Lehrstoff:
 Spiel- und Übungsformen sowie methodische Reihen im Trockenen und auf dem Schnee; praktische Fehlerdiagnose und methodische Gegenmaßnahmen; Demonstration der Langlauftechniken; methodische Übertreibung; Lehrproben.
 
 ## Anl. 3/05
-<!-- {"label":"Anl. 3/05","id":"NOR12124267","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/05","id":"NOR40081527","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.5
 --------------
-LEHRWARTEAUSBILDUNG FÜR KINDERSKILAUF UND JUGENDSKIRENNLAUF
+**LEHRWARTEAUSBILDUNG FÜR KINDERSKILAUF UND JUGENDSKIRENNLAUF**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten für Kinderskilauf und Jugendskirennlauf hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrwartes für Kinderskilauf und Jugendskirennlauf vertraut zu machen. Lehrwart für Kinderskilauf und Jugendskirennlauf im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, im Grundlagen- und Aufbautraining des Kinderskilaufs und Jugendskirennlaufs zu unterweisen und Kinder und Jugendliche insbesondere im Wettkampf zu betreuen.
 II. STUNDENTAFEL
@@ -5863,8 +5589,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Sportbiologie (Funktionelle
 Anatomie, Physiologie und
 Gesundheitserziehung) .... 2,5 (12,5)
@@ -5900,7 +5626,7 @@ Aktuelle Fachgebiete ........ 4,0 (20,0)
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Lehrwartes für Kinderskilauf und Jugendskirennlauf Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
@@ -5931,7 +5657,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -6563,11 +6289,11 @@ Lehrstoff:
 Funktion verschiedener Verschüttetensuchgeräte (Vor- und Nachteile analoger und digitaler Geräte); Suchstrategien mit den verschiedenen Verschüttetensuchgeräten; Sondieren und Schaufeln; Strategien bei Mehrfachverschüttungen; Bergung und Abtransport (Vorbereitung für Helikopterabtransport).
 
 ## Anl. 3/09
-<!-- {"label":"Anl. 3/09","id":"NOR12124271","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/09","id":"NOR40081528","since":"2006-09-01"} -->
 
 Anlage C.9
 --------------
-LEHRWARTEAUSBILDUNG FÜR SPORTSCHIESSEN/GEWEHR
+**LEHRWARTEAUSBILDUNG FÜR SPORTSCHIESSEN/GEWEHR**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten für Sportschießen/Gewehr hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrwartes für Sportschießen/Gewehr vertraut zu machen. Lehrwart im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und im Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -6589,8 +6315,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Waffen- und Gerätekunde .. 1,0 (5,0)
 7. Sportstättenbau .......... 0,5 (2,5)
 8. Sportbiologie (Funktionelle
@@ -6629,7 +6355,7 @@ Aktuelle Fachgebiete ........ 4,0 (20,0)
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, daß Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Lehrwartes Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -6663,7 +6389,7 @@ Wissen um die Führung eines Schützenverbandes und Schützenvereines.
 Lehrstoff:
 (0,5 Wochenstunden)
 Grundbegriffe der Betriebsführung, Grundrechnungsarten, Einführung in die Buchführung an Hand einfacher, facheinschlägiger Beispiele; abrechnung (Anm.: richtig: Abrechnung) von Lehrgängen, Kursen, Wettkämpfen usw. mit den zuständigen Institutionen (Fachverband, Dachverband, Sporttoto, Behörden usw.).
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Wissen um die historischen Grundlagen des Sports mit Schwerpunkt auf Geschichte und Aufbau des Österreichischen Schützenbundes.
 Lehrstoff:
@@ -6689,7 +6415,7 @@ Darstellung sportbiologischer Zusammenhänge als Grundlage eines gezielten Wirke
 Lehrstoff:
 (3 Wochenstunden)
 Besondere Beanspruchung des menschlichen Skelettes und Stützapparates sowie einzelner Sinnesorgane (Auge, Gleichgewichtssinn) in den verschiedenen Disziplinen des Gewehrschießens.
-Spezielle Erfordernisse des Schießsports/Gewehr wie Ausbildung von Muskelgefühl in den einzelnen Disziplinen; Bedeutung des Kreislaufes und der damit zusammenhängenden allgemeinen Kondition; richtiges Atmen in Verbindung mit dem Zielvorgang; Koordinierung geistiger und körperlicher Aufgaben bis zur Automatisierung des Abzugsvorganges als „angelernte Reflexbewegung''. Doping: Bestimmungen, Arten, Auswirkungen.
+Spezielle Erfordernisse des Schießsports/Gewehr wie Ausbildung von Muskelgefühl in den einzelnen Disziplinen; Bedeutung des Kreislaufes und der damit zusammenhängenden allgemeinen Kondition; richtiges Atmen in Verbindung mit dem Zielvorgang; Koordinierung geistiger und körperlicher Aufgaben bis zur Automatisierung des Abzugsvorganges als „angelernte Reflexbewegung”. Doping: Bestimmungen, Arten, Auswirkungen.
 - 9. Erste Hilfe
 Bildungs- und Lehraufgabe:
 Vermittlung von Kenntnissen, die notwenig (Anm.: richtig: notwendig) sind, um im Ernstfall Hilfe leisten zu können.
@@ -6767,11 +6493,11 @@ Lehrstoff:
 Verbessern des Eigenkönnens im Sportschießen/Gewehr.
 
 ## Anl. 3/10
-<!-- {"label":"Anl. 3/10","id":"NOR12124272","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/10","id":"NOR40081529","since":"2006-09-01"} -->
 
 Anlage C.10
 ---------------
-LEHRWARTEAUSBILDUNG FÜR SPORTSCHIESSEN/PISTOLE
+**LEHRWARTEAUSBILDUNG FÜR SPORTSCHIESSEN/PISTOLE**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten für Sportschießen/Pistole hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Lehrwartes für Sportschießen/Pistole vertraut zu machen. Lehrwart im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und im Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -6793,8 +6519,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Waffen- und Gerätekunde .. 1,0 (5,0)
 7. Sportstättenbau .......... 0,5 (2,5)
 8. Sportbiologie (Funktionelle
@@ -6833,7 +6559,7 @@ Aktuelle Fachgebiete ........ 4,0 (20,0)
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, daß Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Lehrwartes Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -6850,12 +6576,12 @@ Siehe Abschnitt IV.
 Gegenstände 2-18 sowie Pflichtpraktikum wie Anlage C.9, jedoch unter besonderer Berücksichtigung der Sportart Sportschießen/Pistole.
 
 ## Anl. 3/11
-<!-- {"label":"Anl. 3/11","id":"NOR12124273","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/11","id":"NOR40081530","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.11
 ---------------
-LEHRWARTEAUSBILDUNG FÜR HOCKEY, KUNSTSCHWIMMEN, RUDERN,
-SPORTKEGELN, KINDERTURNEN UND BOGENSCHIESSEN
+**LEHRWARTEAUSBILDUNG FÜR HOCKEY, KUNSTSCHWIMMEN, RUDERN,**
+**SPORTKEGELN, KINDERTURNEN UND BOGENSCHIESSEN**
 I. ALLGEMEINES BILDUNGSZIEL
 Wie Lehrwarteausbildung unter besonderer Berücksichtigung der Erfordernisse in den oben genannten Sparten.
 II. STUNDENTAFEL
@@ -6877,8 +6603,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Sportbiologie (Funktionelle
 Anatomie, Physiologie und
 Gesundheitserziehung ..... 2,0 (10,0)
@@ -6911,7 +6637,7 @@ Aktuelle Fachgebiete ........ 4,0 (20,0)
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung von Fernunterricht durchgeführt werden, ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung von Fernunterricht erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Lehrwartes Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
@@ -6942,7 +6668,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -7042,7 +6768,7 @@ Lehrstoff:
 Übungen zur Verbesserung des Eigenkönnens in der Sparte.
 
 ## Anl. 3/12
-<!-- {"label":"Anl. 3/12","id":"NOR12124274","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/12","id":"NOR40081531","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.12
 ---------------
@@ -7069,8 +6795,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Sportbiologie (Funktionelle
 Anatomie, Physiologie und
 Gesundheitserziehung ..... 3,0 (15,0)
@@ -7105,7 +6831,7 @@ Behindertensportart ......... 4,0 (20,0)
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrwartes Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verhältnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -7138,7 +6864,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports und des Behindertensports.
 Lehrstoff:
@@ -7243,11 +6969,11 @@ Lehrstoff:
 Theoretische und praktische Einführung in die Grundbegriffe, die das Durchführen der Massage sowie zusätzliche manuelle Methoden (Stumpf-Atemgymnastik usw.) sicherstellen.
 
 ## Anl. 3/13
-<!-- {"label":"Anl. 3/13","id":"NOR12124275","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/13","id":"NOR40081532","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.13
 ---------------
-REITINSTRUKTORENAUSBILDUNG
+**REITINSTRUKTORENAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Reitinstruktoren hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Reitinstruktors vertraut zu machen. Reitinstruktor im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und auf den Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -7279,9 +7005,9 @@ Organisationslehre 0,5 (2,5) - - 0,5 (2,5)
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ......... 0,5 (2,5) - - 0,5 (2,5)
-6. Geschichte der
-Leibesübungen
-(des Sports) .... 0,5 (2,5) - - 0,5 (2,5)
+6. Geschichte von
+Bewegung und
+Sport ........... 0,5 (2,5) - - 0,5 (2,5)
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -7339,7 +7065,7 @@ C. Freigegenstand
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in zwei Semestern durchgeführt. Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Reitinstruktors Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -7377,7 +7103,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 - 1. Semester (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -7546,11 +7272,11 @@ Wissen über die Grundlagen der Voltigiertheorie. Wissen um die Praxis des Übun
 Grund und Pflichtübungen; Planung des Voltigierunterrichtes; Unterricht in den Grundübungen und Pflichtübungen; Ausbildung des Voltigierpferdes; Voltigiergymnastik, Kürübungen, Turnierregeln des Voltigiersports.
 
 ## Anl. 3/14
-<!-- {"label":"Anl. 3/14","id":"NOR12124276","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/14","id":"NOR40081533","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.14
 ---------------
-VOLTIGIERINSTRUKTORENAUSBILDUNG
+**VOLTIGIERINSTRUKTORENAUSBILDUNG**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Voltigierinstruktoren hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Voltigierinstruktors vertraut zu machen. Voltigierinstruktor im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und auf den Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -7582,9 +7308,8 @@ Organisationslehre 0,5 (2,5) - - 0,5 (2,5)
 5. Betriebskunde und
 Kaufmännisches
 Rechnen ......... 0,5 (2,5) - - 0,5 (2,5)
-6. Geschichte der
-Leibesübungen
-(des Sports) .... 0,5 (2,5) - - 0,5 (2,5)
+6. Geschichte von
+Bewegung und Sport 0,5 (2,5) - - 0,5 (2,5)
 7. Sportbiologie
 (Funktionelle
 Anatomie,
@@ -7633,7 +7358,7 @@ C. Freigegenstand
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in zwei Semestern durchgeführt. Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Voltigierinstruktors Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -7672,7 +7397,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 - 1. Semester (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -7803,10 +7528,10 @@ Lehrstoff:
 Lehrausgänge in einschlägige Industriebetriebe, Zuchtinstitutionen, Reitschulen mit Voltigiergruppen usw.
 
 ## Anl. 3/15
-<!-- {"label":"Anl. 3/15","id":"NOR40054487","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 3/15","id":"NOR40081534","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.15
-AUSBILDUNG VON INSTRUKTOREN FÜR GESPANNFAHREN
+**AUSBILDUNG VON INSTRUKTOREN FÜR GESPANNFAHREN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Instruktoren für Gespannfahren hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Fahrinstruktors vertraut zu machen. Instruktor für Gespannfahren im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, Fahrunterricht für Ein- und Zweispänner in allen Altersstufen zu erteilen.
 II. STUNDENTAFEL
@@ -7825,8 +7550,8 @@ I. Theorie
 Organisationslehre ......... 2,5 - 2,5
 5. Betriebskunde und
 Kaufmännisches Rechnen ..... 2,5 - 2,5
-6. Geschichte der Leibesübungen
-(des Sports) ............... 2,5 - 2,5
+6. Geschichte von Bewegung
+und Sport .................. 2,5 - 2,5
 7. Sportbiologie (funktionelle
 Anatomie, Physiologie und
 Gesundheitslehre) .......... 10,0 5,0 15,0
@@ -7864,7 +7589,7 @@ III. Unterrichtspraxis
 Zwischen dem 1. und 2. Semester ist eine viermonatige Praxis an einer behördlich genehmigten Reitschule und/oder Schule für Gespannfahren oder bei einem dem Bundesfachverband für Reiten und Fahren angeschlossenen Reit- und Fahrverein zu erbringen.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in zwei Semestern durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Reitinstruktors Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -7876,7 +7601,7 @@ Siehe Anlage A. 1 Abschnitt IV.
 Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 zu raffen.
 V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE;
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+**AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
 2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Verbesserung des mündlichen und schriftlichen Ausdrucks.
@@ -7903,7 +7628,7 @@ Lehrstoff:
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen;
 Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV);
 formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 6. GESCHICHTE VON BEWEGUNG UND SPORT
 Bildungs- und Lehraufgabe:
 Vermittlung der wichtigen historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -8024,11 +7749,11 @@ Lehrstoff:
 Schaffen der konditionellen Voraussetzungen zum Ausüben des Fahrsports; Verbessern der Kondition durch Betriebs- und Organisationsformen; Anlegen eines Übungsschatzes.
 
 ## Anl. 3/16
-<!-- {"label":"Anl. 3/16","id":"NOR12124278","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/16","id":"NOR40081535","since":"2006-09-01"} -->
 
 Anlage C.16
 ---------------
-LEHRWARTEAUSBILDUNG FIT/JUGEND
+**LEHRWARTEAUSBILDUNG FIT/JUGEND**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten Fit/Jugend hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf den § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Lehrwartes Fit/Jugend vertraut zu machen.
 Lehrwart Fit/Jugend im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, alle für Kinder und Jugendliche geeigneten leibeserziehlichen und sportlichen Übungsformen mit dem Ziel zu vermitteln, eine vielseitige und die alters- und geschlechtsbedingten Besonderheiten berücksichtigende körperliche Ausbildung in der Jugend zu gewährleisten. Auf das Gesundheits-, Freizeit- und Geselligkeitsbedürfnis im Industriezeitalter wird dabei Bedacht zu nehmen sein.
@@ -8049,8 +7774,8 @@ A. Pflichtgegenstände
 2. Deutsch, Politische
 Bildung und
 Organisationslehre,
-Geschichte der
-Leibesübungen (des Sports) 1,0 (5,0)
+Geschichte von
+Bewegung und Sport ....... 1,0 (5,0)
 3. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
 4. Sportbiologie (Funktionelle
@@ -8090,7 +7815,7 @@ C. Freigegenstand
 Aktuelle Fachgebiete ......... 4,0 (20,0)
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrwartes Fit/Jugend Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -8105,7 +7830,7 @@ V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES
 - 1. Religion
 Siehe Abschnitt IV.
-- 2. Deutsch, Politische Organisationslehre, Bildung und Geschichte der Leibesübungen (des Sports)
+- 2. Deutsch, Politische Bildung und Organisationslehre, Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Verbessern des mündlichen und schriftlichen Ausdrucks; Hinführen zum Verständnis der staatsbürgerlichen und sportpolitischen Institutionen sowie Wissen um die historische Grundlage des Sports mit dem Schwerpunkt Fit-Sport.
 Lehrstoff:
@@ -8142,7 +7867,7 @@ Wissen um die Gestaltung der dem Fit-Sport entsprechenden
 Sportstätten, Verwendung und Pflege von Geräten.
 Lehrstoff:
 (0,5 Wochenstunden)
-Ausreichendes Wissen über die entsprechenden genormten Sportstätten, „Natürliche Sportstätten'', Fit-Parcours, Hindernisbahnen usw., Behelfsmöglichkeiten zur Unterrichtserteilung, besonders geeignete Geräte im Spiel- und Sportbetrieb, Fit-Heimgeräte.
+Ausreichendes Wissen über die entsprechenden genormten Sportstätten, „Natürliche Sportstätten”, Fit-Parcours, Hindernisbahnen usw., Behelfsmöglichkeiten zur Unterrichtserteilung, besonders geeignete Geräte im Spiel- und Sportbetrieb, Fit-Heimgeräte.
 - 8. Pädagogik, Didaktik und Methodik
 Bildungs- und Lehraufgabe:
 Wissen um richtige Maßnahmen zur Führung und Ausbildung von
@@ -8215,11 +7940,11 @@ Lehrstoff:
 Verbessern des Eigenkönnens.
 
 ## Anl. 3/17
-<!-- {"label":"Anl. 3/17","id":"NOR12124279","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/17","id":"NOR40081536","since":"2006-09-01"} -->
 
 Anlage C.17
 ---------------
-LEHRWARTEAUSBILDUNG FIT/ERWACHSENE
+**LEHRWARTEAUSBILDUNG FIT/ERWACHSENE**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten Fit/Erwachsene hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf den § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Lehrwartes Fit/Erwachsene vertraut zu machen.
 Lehrwart Fit/Erwachsene im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, alle für Erwachsene geeigneten leibeserziehlichen und sportlichen Übungsformen mit dem Ziel zu vermitteln, eine vielseitige und die alters- und geschlechtsbedingten Besonderheiten berücksichtigende körperliche Ausbildung zu gewährleisten. Auf das Gesundheits-, Freizeit- und Geselligkeitsbedürfnis im Industriezeitalter wird dabei Bedacht zu nehmen sein.
@@ -8240,8 +7965,8 @@ A. Pflichtgegenstände
 2. Deutsch, Politische
 Bildung und
 Organisationslehre,
-Geschichte der
-Leibesübungen (des Sports) 1,0 (5,0)
+Geschichte von
+Bewegung und Sport ....... 1,0 (5,0)
 3. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
 4. Sportbiologie (Funktionelle
@@ -8281,7 +8006,7 @@ C. Freigegenstand
 Aktuelle Fachgebiete ........ 4,0 (20,0)
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrwartes Fit/Erwachsene Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -8296,7 +8021,7 @@ V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES
 - 1. Religion
 Siehe Abschnitt IV.
-- 2. Deutsch, Politische Bildung und Organisationslehre, Geschichte der Leibesübungen (des Sports)
+- 2. Deutsch, Politische Bildung und Organisationslehre, Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Verbessern des mündlichen und schriftlichen Ausdrucks; Hinführen zum Verständnis der staatsbürgerlichen und sportpolitischen Institutionen sowie Wissen um die historische Grundlage des Sports mit dem Schwerpunkt Fit-Sport.
 Lehrstoff:
@@ -8333,7 +8058,7 @@ Wissen um die Gestaltung der dem Fit-Sport entsprechenden
 Sportstätten, Verwendung und Pflege von Geräten.
 Lehrstoff:
 (0,5 Wochenstunden)
-Ausreichendes Wissen über die entsprechenden genormten Sportstätten, „Natürliche Sportstätten'', Fit-Parcours, Hindernisbahnen usw., Behelfsmöglichkeiten zur Unterrichtserteilung;
+Ausreichendes Wissen über die entsprechenden genormten Sportstätten, „Natürliche Sportstätten”, Fit-Parcours, Hindernisbahnen usw., Behelfsmöglichkeiten zur Unterrichtserteilung;
 besonders geeignete Geräte im Spiel- und Sportbetrieb;
 Fit-Heimgeräte.
 - 8. Pädagogik, Didaktik und Methodik
@@ -8408,11 +8133,11 @@ Lehrstoff:
 Verbessern des Eigenkönnens.
 
 ## Anl. 3/18
-<!-- {"label":"Anl. 3/18","id":"NOR12124280","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/18","id":"NOR40081537","since":"2006-09-01"} -->
 
 Anlage C.18
 ---------------
-LEHRWARTEAUSBILDUNG FIT/SENIOREN
+**LEHRWARTEAUSBILDUNG FIT/SENIOREN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten Fit/Senioren hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf den § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Lehrwartes Fit/Senioren vertraut zu machen.
 Lehrwart Fit/Senioren im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, alle für Senioren geeigneten leibeserziehlichen und sportlichen Übungsformen mit dem Ziel zu vermitteln, eine vielseitige und die alters- und geschlechtsbedingten Besonderheiten berücksichtigende körperliche Ausbildung zu gewährleisten. Auf das Gesundheits-, Freizeit- und Geselligkeitsbedürfnis im Industriezeitalter wird dabei Bedacht zu nehmen sein.
@@ -8433,8 +8158,8 @@ A. Pflichtgegenstände
 2. Deutsch, Politische
 Bildung und
 Organisationslehre,
-Geschichte der
-Leibesübungen (des Sports) 1,0 (5,0)
+Geschichte von
+Bewegung und Sport ....... 1,0 (5,0)
 3. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
 4. Sportbiologie (Funktionelle
@@ -8474,7 +8199,7 @@ C. Freigegenstand
 Aktuelle Fachgebiete ........ 4,0 (20,0)
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes duchgeführt (Anm.: richtig: durchgeführt) werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials, eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrwartes Fit/Senioren Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen der einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -8489,7 +8214,7 @@ V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES
 - 1. Religion
 Siehe Abschnitt IV.
-- 2. Deutsch, Politische Bildung und Organisationslehre, Geschichte der Leibesübungen (des Sports)
+- 2. Deutsch, Politische Bildung und Organisationslehre, Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Verbessern des mündlichen und schriftlichen Ausdrucks; Hinführen zum Verständnis der staatsbürgerlichen und sportpolitischen Institutionen sowie Wissen um die historische Grundlage des Sports mit dem Schwerpunkt Fit-Sport.
 Lehrstoff:
@@ -8526,7 +8251,7 @@ Wissen um die Gestaltung der dem Fit-Sport entsprechenden
 Sportstätten, Verwendung und Pflege von Geräten.
 Lehrstoff:
 (0,5 Wochenstunden)
-Ausreichendes Wissen über die entsprechenden genormten Sportstätten, „Natürliche Sportstätten'', Fit-Parcours, Hindernisbahnen usw., Behelfsmöglichkeiten zur Unterrichtserteilung; besonders geeignete Geräte im Spiel- und Sportbetrieb, Fit-Heimgeräte.
+Ausreichendes Wissen über die entsprechenden genormten Sportstätten, „Natürliche Sportstätten”, Fit-Parcours, Hindernisbahnen usw., Behelfsmöglichkeiten zur Unterrichtserteilung; besonders geeignete Geräte im Spiel- und Sportbetrieb, Fit-Heimgeräte.
 - 8. Pädagogik, Didaktik und Methodik
 Bildungs- und Lehraufgabe:
 Wissen um richtige Maßnahmen zur Führung und Ausbildung von
@@ -8599,11 +8324,11 @@ Lehrstoff:
 Verbessern des Eigenkönnens.
 
 ## Anl. 3/19
-<!-- {"label":"Anl. 3/19","id":"NOR12124281","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 3/19","id":"NOR40081538","since":"2006-09-01"} -->
 
 Anlage C.19
 ---------------
-LEHRWARTEAUSBILDUNG FIT/ALLGEMEIN
+**LEHRWARTEAUSBILDUNG FIT/ALLGEMEIN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Lehrwarten Fit/allgemein hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf den § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Anforderungen eines Lehrwartes Fit/allgemein vertraut zu machen.
 Lehrwart Fit/allgemein im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, alle für die Gesamtbevölkerung geeigneten leibeserziehlichen und sportlichen Übungsformen mit dem Ziel zu vermitteln, eine vielseitige und die alters- und geschlechtsbedingten Besonderheiten berücksichtigende körperliche Ausbildung während des ganzen Lebens zu gewährleisten. Auf das Gesundheits-, Freizeit- und Geselligkeitsbedürfnis des Menschen im Industriezeitalter wird dabei Bedacht zu nehmen sein.
@@ -8624,8 +8349,8 @@ A. Pflichtgegenstände
 2. Deutsch, Politische
 Bildung und
 Organisationslehre,
-Geschichte der
-Leibesübungen (des Sports) 1,0 (5,0)
+Geschichte von
+Bewegung und Sport ....... 1,0 (5,0)
 3. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
 4. Sportbiologie (Funktionelle
@@ -8649,7 +8374,7 @@ III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, so ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen des Fernunterrichtes sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehen des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besondes (Anm.: richtig: besonders) in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrwartes Fit/allgemein Bedacht zu nehmen.
 Der Lehrstoff ist unter Heranziehung von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -8664,7 +8389,7 @@ V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES
 - 1. Religion
 Siehe Abschnnitt (Anm.: richtig: Abschnitt) IV.
-- 2. Deutsch, Politische Bildung und Organisationslehre, Geschichte der Leibesübungen (des Sports)
+- 2. Deutsch, Politische Bildung und Organisationslehre, Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Verbessern des mündlichen und schriftlichen Ausdrucks; Hinführung zum Verständnis der staatsbürgerlichen und sportpolitischen Institutionen sowie Wissen um die historische Grundlage des Sports mit dem Schwerpunkt Fit-Sport.
 Lehrstoff:
@@ -9140,10 +8865,10 @@ im Lehrbereich Stangenfahren und Boardercross
 Schüler das Fahren auf die Stangenabstände abstimmen lernen sowie das Fahren über Wellen, durch Buckeln oder durch Steilkurven erlernen.
 
 ## Anl. 3/22
-<!-- {"label":"Anl. 3/22","id":"NOR40054488","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 3/22","id":"NOR40081539","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.22
-INSTRUKTORAUSBILDUNG FÜR TENNIS
+**INSTRUKTORAUSBILDUNG FÜR TENNIS**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Instruktoren für Tennis hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern das Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors für Tennis vertraut zu machen.
 Instruktor für Tennis im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, den Übungsbetrieb und Unterricht im Tennis mit leistungs- und breitensportlicher Zielsetzung vorzubereiten und zu leiten.
@@ -9162,8 +8887,8 @@ I. Theorie
 Organisationslehre ..................... 2,5
 4. Betriebskunde und Kaufmännisches
 Rechnen ................................ 2,5
-5. Geschichte der Leibesübungen (des
-Sports) ................................ 2,5
+5. Geschichte von Bewegung und
+Sport .................................. 2,5
 6. Sportbiologie (Funktionelle Anatomie,
 Physiologie und Gesundheitserziehung) .. 12,5
 7. Erste Hilfe ............................ 5
@@ -9197,7 +8922,7 @@ III. Pflichtpraktikum
 Nachweis einer 20-stündigen Praxiszeit zwischen Eintritt in die Ausbildung und kommissioneller Abschlussprüfung.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in einem Semester durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Instruktors Tennis Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Fächern sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -9208,8 +8933,8 @@ Lehrstoff:
 Siehe Anlage A. 1 Abschnitt IV.
 Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
 2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse; Einführung in die Sportterminologie.
@@ -9225,7 +8950,7 @@ Bildungs- und Lehraufgabe:
 Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und sportlichen Betrieb erforderlich sind.
 Lehrstoff:
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens.
-- 5. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 5. GESCHICHTE VON BEWEGUNG UND SPORT
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Tennissports.
 Lehrstoff:
@@ -9322,10 +9047,10 @@ Methodik der geraden Schläge; Methodik der geschnittenen Schläge;
 Funktionsanalysen (Tests); Stundenschwerpunkte der Stabilisierungsphase im Anfänger- und Fortgeschrittenenunterricht; Tennis im Nachwuchsbereich; Tennis im Erwachsenenalter.
 
 ## Anl. 3/23
-<!-- {"label":"Anl. 3/23","id":"NOR40054489","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 3/23","id":"NOR40081540","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.23
-INSTRUKTORAUSBILDUNG FÜR SPORTKLETTERN/BREITENSPORT
+**INSTRUKTORAUSBILDUNG FÜR SPORTKLETTERN/BREITENSPORT**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Instruktoren Sportklettern/Breitensport hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors vertraut zu machen. Instruktor im Sinne der Verordnung ist eine nach folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, freudvolles, spielerisches und sicheres Klettertraining mit Anfängern aller Altersstufen sowie Nachwuchssportlern als Grundausbildung für eine spätere Wettkampfteilnahme vorzubereiten und durchzuführen. Auf die sicherheitstechnischen Besonderheiten des Kletterns an natürlichen und künstlichen Wänden ist in der Ausbildung einzugehen.
 II. STUNDENTAFEL
@@ -9343,8 +9068,8 @@ I. Theorie
 Organisationslehre ..................... 2,5
 4. Betriebskunde und Kaufmännisches
 Rechnen ................................ 2,5
-5. Geschichte der Leibesübungen (des
-Sports) ................................ 2,5
+5. Geschichte von Bewegung und
+Sport .................................. 2,5
 6. Sportbiologie (Funktionelle Anatomie,
 Physiologie und Gesundheitserziehung) .. 15,0
 7. Erste Hilfe ............................ 7,5
@@ -9372,7 +9097,7 @@ B. Freigegenstände
 Aktuelle Fachgebiete im Ausmaß von 20 Stunden.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in einem Semester durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Instruktors Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -9383,8 +9108,8 @@ Lehrstoff:
 Siehe Anlage A. 1 Abschnitt IV.
 Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
 2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Verbesserung des mündlichen und schriftlichen Ausdruckes.
@@ -9400,7 +9125,7 @@ Bildungs- und Lehraufgabe:
 Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge. Die rechtliche Stellung eines Instruktors für Sportklettern.
 Lehrstoff:
 Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV); Haftungsfragen im Sport (Freigelände und Kletterhalle); Unfallanalysen; Aufsichtspflicht.
-- 5. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 5. GESCHICHTE VON BEWEGUNG UND SPORT
 Bildungs- und Lehraufgabe:
 Vermittlung wichtiger historischer und gesellschaftlicher Grundlagen des Sports.
 Lehrstoff:
@@ -9480,10 +9205,10 @@ Lehrstoff:
 Übungen zur Verbesserung des Eigenkönnens in der Sportart Sportklettern.
 
 ## Anl. 3/24
-<!-- {"label":"Anl. 3/24","id":"NOR40054490","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 3/24","id":"NOR40081541","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.24
-INSTRUKTORAUSBILDUNG FÜR SPORTKLETTERN/LEISTUNGSSPORT
+**INSTRUKTORAUSBILDUNG FÜR SPORTKLETTERN/LEISTUNGSSPORT**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Instruktoren für Sportklettern/Leistungssport hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors für Sportklettern/Leistungssport vertraut zu machen. Instruktor für Sportklettern/Leistungssport im Sinne der Verordnung ist eine nach folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, Nachwuchskletterer auf eine Wettkampfteilnahme vorzubereiten und bei den Wettkämpfen zu betreuen. Dabei ist besonders auf die Sicherheitsaspekte in der Sportart Sportklettern und die besonderen organisatorischen Fragen des Übungsbereiches einzugehen.
 II. STUNDENTAFEL
@@ -9501,8 +9226,8 @@ I. Theorie
 Organisationslehre ..................... 2,5
 4. Betriebskunde und Kaufmännisches
 Rechnen ................................ 2,5
-5. Geschichte der Leibesübungen (des
-Sports) ................................ 2,5
+5. Geschichte von Bewegung und
+Sport .................................. 2,5
 6. Sportbiologie (Funktionelle Anatomie,
 Physiologie und Gesundheitserziehung) .. 15,0
 7. Erste Hilfe ............................ 7,5
@@ -9531,7 +9256,7 @@ Aktuelle Fachgebiete im Ausmaß von 20 Stunden.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in einem Semester durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Instruktors Bedacht zu
 nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -9542,8 +9267,8 @@ Lehrstoff:
 Siehe Anlage A. 1 Abschnitt IV.
 Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
 2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Verbesserung des mündlichen und schriftlichen Ausdruckes.
@@ -9559,7 +9284,7 @@ Bildungs- und Lehraufgabe:
 Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge. Die rechtliche Stellung eines Instruktors für Sportklettern.
 Lehrstoff:
 Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV); Haftungsfragen im Sport (Freigelände und Kletterhalle); Unfallanalysen; Aufsichtspflicht.
-- 5. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 5. GESCHICHTE VON BEWEGUNG UND SPORT
 Bildungs- und Lehraufgabe:
 Vermittlung wichtiger historischer und gesellschaftlicher Grundlagen des Sports.
 Lehrstoff:
@@ -9591,7 +9316,7 @@ entwicklungsgemäße Spezialisierung; Entwicklungsstufen.
 Bildungs- und Lehraufgabe:
 Wissen um die Grundlagen der Bewegungslehre mit Berücksichtigung kletterspezifischer Bewegungsabläufe. Wissen um die sportartspezifischen Techniken und Grundlagen der biomechanischen Bewegungsanalyse.
 Lehrstoff:
-Definitionen; Aufgaben der Bewegungslehre; motorisches Lernen als zentrales Problem; sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit etc.); Bewegungsmerkmale; Verbesserung der Bewegungsbeobachtung durch verschiedene Verfahren (z.B. Videoanalyse und -auswertung); Bewegungssteuerung - Koordination; Techniktraining; Fehleranalyse und -korrektur; Technikanalysen und ausgewählte biomechanische Messverfahren.
+Definitionen; Aufgaben der Bewegungslehre; motorisches Lernen als zentrales Problem; sportmotorische Prinzipien (Ökonomie, Zweckmäßigkeit etc.); Bewegungsmerkmale; Verbesserung der Bewegungsbeobachtung durch verschiedene Verfahren (z. B. Videoanalyse und -auswertung); Bewegungssteuerung - Koordination; Techniktraining; Fehleranalyse und -korrektur; Technikanalysen und ausgewählte biomechanische Messverfahren.
 11. TRAININGSLEHRE
 Bildungs- und Lehraufgabe:
 Verstehen und Erkennen der sportartspezifischen Merkmale der Sportart Sportklettern. Entwicklung der Fähigkeit, ein zielgerichtetes Training sowohl für Jugendliche als auch für Erwachsene planen und ausführen zu können. Verstehen der wichtigsten trainingsmethodischen Maßnahmen in den einzelnen Disziplinen der Sportart Sportklettern unter besonderer Berücksichtigung des zeitlichen Aspektes.
@@ -9643,10 +9368,10 @@ Lehrstoff:
 Übungen zur Verbesserung des Eigenkönnens in der Sportart Sportklettern.
 
 ## Anl. 3/25
-<!-- {"label":"Anl. 3/25","id":"NOR40054491","since":"2004-09-01","amended_by":"BGBl. II Nr. 286/2004"} -->
+<!-- {"label":"Anl. 3/25","id":"NOR40081542","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage C.25
-INSTRUKTORAUSBILDUNG MOUNTAINBIKE
+**INSTRUKTORAUSBILDUNG MOUNTAINBIKE**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Instruktoren hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Instruktors vertraut zu machen. Instruktor im Sinne der Verordnung ist eine nach folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, den Übungsbetrieb im Breitensport zu leiten und im Leistungssport vorzubereiten.
 II. STUNDENTAFEL
@@ -9663,8 +9388,8 @@ I. Theorie
 3. Politische Bildung und
 Organisationslehre ..................... 2,5
 4. Betriebskunde und Kaufmännisches Rechnen 2,5
-5. Geschichte der Leibesübungen (des
-Sports) ................................ 2,5
+5. Geschichte von Bewegung und
+Sport .................................. 2,5
 6. Sportbiologie (Funktionelle Anatomie,
 Physiologie und Gesundheitserziehung) .. 15,0
 7. Erste Hilfe ............................ 7,5
@@ -9693,7 +9418,7 @@ C. Freigegenstände
 Aktuelle Fachgebiete im Ausmaß von 20 Stunden.
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Der Bildungsgang wird in einem Semester durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Instruktors Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
@@ -9704,8 +9429,8 @@ Lehrstoff:
 Siehe Anlage A. 1 Abschnitt IV.
 Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 zu raffen.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES**
 2. DEUTSCH
 Bildungs- und Lehraufgabe:
 Verbesserung des mündlichen und schriftlichen Ausdruckes.
@@ -9721,7 +9446,7 @@ Bildungs- und Lehraufgabe:
 Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwendung der für die Sportart relevanten Rechenvorgänge.
 Lehrstoff:
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 5. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 5. GESCHICHTE VON BEWEGUNG UND SPORT
 Bildungs- und Lehraufgabe:
 Vermittlung der wichtigsten historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -9934,11 +9659,11 @@ Lehrstoff:
 Methodischer Aufbau von verschiedenen Übungsformen aus den wesentlichen Trainingselementen; Organisation des Trainings; Erkennen und Korrektur von Fehlern.
 
 ## Anl. 4/1
-<!-- {"label":"Anl. 4/1","id":"NOR12124282","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 4/1","id":"NOR40081543","since":"2006-09-01"} -->
 
 Anlage D.1
 --------------
-AUSBILDUNG VON SPORT-JUGENDLEITERN
+**AUSBILDUNG VON SPORT-JUGENDLEITERN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang der Ausbildung von Sport-Jugendleitern hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Sport-Jugendleiters vertraut zu machen. Sport-Jugendleiter im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, die außerschulische Jugendarbeit in Sportvereinen, Sportverbänden und anderen Organisationen und Institutionen in organisatorischer, sportfachlicher und gesellschaftlicher Hinsicht zu leiten und die Vertretung der Interessen der Jugend in den leitenden Gremien der betreffenden Organisationen wahrzunehmen.
 Der Sport-Jugendleiter bewegt sich hiebei vorwiegend in sportgebundenen und sozial motivierten Formen eines aktiven Gruppenlebens, das zur Befriedigung des jugendlichen Bedürfnisses nach außerschulischen Erlebnis-, Tätigkeits- und Bildungsangeboten dient.
@@ -9961,8 +9686,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Sportbiologie (Funktionelle
 Anatomie, Physiologie und
 Gesundheitserziehung)..... 2,0 (10,0)
@@ -9999,7 +9724,7 @@ B. Freigegenstand
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Sport-Jugendleiters Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
@@ -10030,7 +9755,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
@@ -10136,11 +9861,11 @@ Lehrstoff:
 Verbessern des Eigenkönnens in den Grundsportarten; praktische Übungen im Bereich der Jugendgruppenführung.
 
 ## Anl. 4/2
-<!-- {"label":"Anl. 4/2","id":"NOR12124283","since":"1992-09-01"} -->
+<!-- {"label":"Anl. 4/2","id":"NOR40081544","since":"2006-09-01","amended_by":"BGBl. II Nr. 307/2006"} -->
 
 Anlage D.2
 --------------
-AUSBILDUNG VON SPORT-BADEWARTEN
+**AUSBILDUNG VON SPORT-BADEWARTEN**
 I. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Sport-Badewarten hat in einem einsemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zum Ziel, die Teilnehmer eingehend mit den fachlichen und erzieherischen Aufgaben eines Sport-Badewartes vertraut zu machen. Sport-Badewart im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, selbständig einen Badebetrieb zu leiten und Schwimmunterricht zu erteilen.
 II. STUNDENTAFEL
@@ -10157,8 +9882,8 @@ A. Pflichtgegenstände
 Organisationslehre ....... 0,5 (2,5)
 4. Betriebskunde und
 Kaufmännisches Rechnen ... 0,5 (2,5)
-5. Geschichte der
-Leibesübungen (des Sports) 0,5 (2,5)
+5. Geschichte von Bewegung
+und Sport ................ 0,5 (2,5)
 6. Sportbiologie (Funktionelle
 Anatomie, Physiologie und
 Gesundheitserziehung) .... 1,5 (7,5)
@@ -10190,7 +9915,7 @@ C. Freigegenstand
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterial eine entsprechende und ausreichende Einführung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, daß deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muß auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Sportbadewartes Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenständen bist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
@@ -10221,7 +9946,7 @@ Anleitung zur ökonomischen Führung eines Betriebes (Vereins usw.) und zur Anwe
 Lehrstoff:
 (0,5 Wochenstunden)
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 Bildungs- und Lehraufgabe:
 Vermittlung der historischen und gesellschaftlichen Grundlagen des Sports.
 Lehrstoff:
