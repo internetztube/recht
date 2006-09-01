@@ -50,7 +50,7 @@ language_status: "official"
 **Aufnahme als ordentlicher Studierender**
 § 5. (1) Als ordentlicher Studierender ist aufzunehmen, wer
 - 1. die gesetzlichen Aufnahmsvoraussetzungen erfüllt,
-- 2. die gesundheitliche und körperliche Eignung besitzt und
+- 2. die Eignung für die betreffende Schulart besitzt, zu deren Feststellung im Zweifelsfalle ein Gutachten des Schularztes oder des Amtsarztes einzuholen ist, und
 - 3. nicht den Besuch einer gleichen Ausbildung gemäß § 32 Abs. 1 Z 1 und 3 bis 5 dieses Bundesgesetzes beendet hat.
 (2) Der im Schulorganisationsgesetz als Aufnahmsvoraussetzung vorgeschriebene erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sind gegeben, wenn die Voraussetzungen für die Aufnahme in die 1. Stufe einer mittleren oder einer höheren Schule gemäß § 28 Abs. 3 bis 5 des Schulunterrichtsgesetzes gegeben sind.
 (3) Aufnahmsbewerber in ein weiterführendes Semester sind innerhalb einer vom Schulleiter nach Anhörung des Studierenden festzusetzenden Frist zu einer Einstufungsprüfung über den Lehrstoff der vorhergehenden Semester der betreffenden Ausbildung zuzulassen. Die Ablegung der Einstufungsprüfung kann insoweit entfallen, als der Studierende nachweist, daß er die Lerninhalte der betreffenden Semester erfüllt. Der Nachweis kann erfolgen:
