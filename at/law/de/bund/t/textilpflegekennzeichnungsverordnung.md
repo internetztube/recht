@@ -13,9 +13,9 @@ language_status: "official"
 # Textilpflegekennzeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12030066","since":"1985-04-01","amended_by":"BGBl. Nr. 242/1984"} -->
+<!-- {"label":"§ 1","id":"NOR40080704","since":"2006-09-01","amended_by":"BGBl. II Nr. 294/2006"} -->
 
-§ 1. (1) Zur Abgabe an Letztverbraucher bestimmte Textilerzeugnisse, deren wiederholte Verwendung eine pflegliche Behandlung durch Waschen, Bügeln oder Chemischreinigen voraussetzt, müssen, wenn sie im Inland gewerbsmäßig verkauft, feilgehalten oder sonst in Verkehr gesetzt werden, unabhängig davon, ob sie inländischer oder ausländischer Herkunft sind, mit den Textilpflegekennzeichnungssymbolen gemäß Anlage 1 versehen sein. Wird an diesen Textilerzeugnissen zusätzlich ihre Eignung zur Trocknung im Elektro-Haushaltswäschetrockner ersichtlich gemacht, so sind sie mit dem Pflegekennzeichnungssymbol gemäß Anlage 1a zu versehen.
+§ 1. (1) Zur Abgabe an Letztverbraucher bestimmte Textilerzeugnisse, deren wiederholte Verwendung eine pflegliche Behandlung durch Waschen, Bleichen, Trocknen, Bügeln oder professionelle Textilpflege voraussetzt, müssen, wenn sie im Inland gewerbsmäßig verkauft, feilgehalten oder sonst in Verkehr gesetzt werden, unabhängig davon, ob sie inländischer oder ausländischer Herkunft sind, mit den Textilpflegekennzeichnungssymbolen in der in Anlage 1 vorgesehenen Reihenfolge versehen sein. Wird an diesen Textilerzeugnissen zusätzlich zur Eignung zur Chemischreinigung (Poder F-Reinigung) ihre Eignung zur Nassreinigung ersichtlich gemacht, so sind sie in einer zweiten Zeile unterhalb des Symbols für Chemischreinigung mit diesem Pflegekennzeichnungssymbol samt dem Buchstaben W gemäß Anlage 1 zu versehen.
 (2) Textilerzeugnisse im Sinne des Abs. 1 sind Erzeugnisse mit einem Gewichtsanteil von mindestens 80% an textilen Rohstoffen. Der Gewichtsanteil ist unter Anwendung der in der Anlage 2 vorgesehenen Feuchtigkeitszuschläge auf die Trockenmasse der Fasern zu berechnen.
 (3) Textile Rohstoffe sind Fasern, die sich verspinnen oder zu textilen Flächengebilden verarbeiten lassen.
 (4) Ausgenommen von den Bestimmungen dieser Verordnung sind die in der Anlage 3 angeführten Textilerzeugnisse.
@@ -44,62 +44,12 @@ language_status: "official"
 (4) Textilprodukte, die bis zum 31. Dezember 2007 gemäß den Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 577/1988 gekennzeichnet und in Verkehr gebracht worden sind, dürfen bis zum Abbau der Bestände verkauft oder abgegeben werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12030070","since":"1985-04-01","amended_by":"BGBl. Nr. 242/1984"} -->
+<!-- {"label":"Anl. 1","id":"NOR40080707","since":"2006-09-01","amended_by":"BGBl. II Nr. 294/2006"} -->
 
-Anlage 1
----------
+**Anlage 1**
 Textilpflegekennzeichnungssymbole
--------------------------------------------------------------------
-! Das Waschsymbol hat mindestens !
-(Anm.: ! die Angabe der Waschtemperatur, !
-Symbol ! die nicht überschritten werden !
-nicht ! soll, in Grad C zu enthalten. !
-dar- ! Bei Handwäsche tritt an die !
-stell- ! Stelle der Temperaturangabe !
-bar.) ! eine in den Waschbottich !
-! eingetauchte Hand. (Anm.: Symbol !
-! nicht darstellbar.) !
--------!----------------------------------!
-(Anm.: ! Im Bleichsymbol ist die !
-Symbol ! Möglichkeit der Chlorbleiche !
-nicht ! durch Anführung des chemischen !
-dar- ! Zeichens für Chlor ("Cl") !
-stell- ! anzugeben ! Die Pflegekennzeichnung
-bar.) ! ! "nicht waschen", "nicht
--------!----------------------------------! bleichen", "nicht
-(Anm.: ! Im Bügelsymbol ist die ! bügeln" und "keine
-Symbol ! Temperaturstufe, die beim Bügeln ! Chemisch-Reinigung
-nicht ! nicht überschritten werden soll, ! möglich" hat durch
-dar- ! durch Punkte anzugeben. Hiebei ! Durchkreuzen des
-stell- ! bedeuten drei Punkte "heiß", ! betreffenden Symbols
-bar.) ! zwei Punkte "mäßig heiß" und ! mit dem Zeichen X zu
-! ein Punkt "nicht heiß" ! erfolgen
-------------------------------------------!
-(Anm.: ! Im Symbol für die !
-Symbol ! Chemisch-Reinigung sind die !
-nicht ! Reinigungsverfahren wie folgt !
-dar- ! zu bezeichnen: !
-stell- ! A Alle üblichen Verfahren !
-bar.) ! F "Solvent-F"-Verfahren !
-! P Perchloräthylen-Reinigung !
--------------------------------------------------------------------
-
-## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR12030071","since":"1985-04-01"} -->
-
-Anlage 1a
------------
--------------------------------------------------------------------
-! Im Trocknersymbol ist die ! Die Pflegekennzeichnung
-(Anm.: ! Trocknungsstufe durch Punkte ! "nicht im Elektro-
-Symbol ! anzugeben. Hiebei bedeutet ! Haushaltswäschetrockner
-nicht ! ein Punkt "schonende Trocknung ! trocknen" hat durch
-dar- ! bei niedriger Temperatur" und ! Durchkreuzen des
-stell- ! bedeuten zwei Punkte "normale ! Symbols mit dem
-bar.) ! Trocknung ohne Einschränkung im ! Zeichen X zu
-! Elektro-Haushaltswäschetrockner ! erfolgen.
-! möglich". !
--------------------------------------------------------------------
+(Anm.: Anlage nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+BGBl. II Nr. 294/2006
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12030072","since":"1975-07-01"} -->
