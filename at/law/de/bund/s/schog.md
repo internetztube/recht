@@ -36,7 +36,7 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 § 2a. Personenbezogene Bezeichnungen in diesem Bundesgesetz sowie in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, wie zB „Schüler“, „Lehrer“, umfassen Knaben und Mädchen bzw. Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12126471","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 3","id":"NOR40067200","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 § 3. Gliederung der österreichischen Schulen.
 (1) Das österreichische Schulwesen stellt in seinem Aufbau eine Einheit dar. Seine Gliederung wird durch die Alters- und Reifestufen, die verschiedenen Begabungen und durch die Lebensaufgaben und Berufsziele bestimmt. Der Erwerb höherer Bildung und der Übertritt von einer Schulart in eine andere ist allen hiefür geeigneten Schülern zu ermöglichen. Schüler und Eltern sind über die Aufgaben und Voraussetzungen der verschiedenen Schularten zu informieren und insbesondere in der 4. und 8. Schulstufe sowie vor dem Abschluß einer Schulart über den nach den Interessen und Leistungen des Schülers empfehlenswerten weiteren Bildungsweg zu beraten.
@@ -61,7 +61,7 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 - 6. die mittleren Schulen,
 - 7. die höheren Schulen.
 (5) Akademien sind
-- 1. die Akademie für Sozialarbeit,
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 91/2005)
 - 2. die Pädagogische und die Berufspädagogische Akademie,
 - 3. das Pädagogische Institut.
 (6) Pflichtschulen sind
@@ -92,7 +92,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (3) Die Beiträge für Schülerheime und den Betreuungsteil ganztägiger Schulformen gemäß Abs. 2 Z 2 sind durch Verordnung festzulegen, wobei diese höchstens kostendeckend sein dürfen, auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen ist und eine Durchschnittsberechnung für alle in Betracht kommenden Schularten zulässig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40067201","since":"2005-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40074647","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Lehrpläne
 § 6. (1) Der zuständige Bundesminister hat für die in diesem Bundesgesetz geregelten Schulen, mit Ausnahme der in § 3 Abs. 5 Z 2 und 3 genannten Akademien, Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Landesschulräte sind vor Erlassung solcher Verordnungen zu hören. Der zuständige Bundesminister hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen, welche an den Akademien für Sozialarbeit die Bezeichnung „Studienplan” führen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen derselben Schulart (Schulform, Fachrichtung) und der Übertrittsmöglichkeiten im Sinne des § 3 Abs. 1 vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, haben die Schulbehörden erster Instanz die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen. Für Berufsschulen können bei Bedarf die zusätzlichen Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten erlassen werden. Der Bundesminister kann bei Bedarf bestimmen, dass zusätzliche Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten zu erlassen sind; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten erfolgen.
@@ -144,7 +144,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
   - cc) jedenfalls Freizeit (einschließlich Verpflegung).
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40079527","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 8a","id":"NOR40079531","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
 § 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
@@ -161,7 +161,7 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40079533","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 8b","id":"NOR40079534","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Führung der Unterrichtsgegenstände Leibesübungen und Leibeserziehung**
 § 8b. (1) Der Unterricht in Leibesübungen und Leibeserziehung ist ab der 5. Schulstufe getrennt nach Geschlechtern zu erteilen. Bei nach Geschlechtern getrennter Unterrichtserteilung können Schüler mehrerer Klassen zusammengefaßt werden, soweit hiedurch die festgelegte Klassenschülerhöchstzahl nicht überschritten wird.
@@ -193,7 +193,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (8) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985 in der jeweils geltenden Fassung, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"NOR40079535","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 8d","id":"NOR40079536","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 Führung ganztägiger Schulformen
 § 8d. (1) Ganztägige Schulformen sind in einen Unterrichtsteil und einen Betreuungsteil gegliedert. Diese können in getrennter oder verschränkter Abfolge geführt werden. Für die Führung einer Klasse mit verschränkter Abfolge des Unterrichts- und des Betreuungsteiles ist erforderlich, daß alle Schüler einer Klasse am Betreuungsteil während der ganzen Woche angemeldet sind sowie daß die Erziehungsberechtigten von mindestens zwei Dritteln der betroffenen Schüler und mindestens zwei Drittel der betroffenen Lehrer zustimmen; in allen übrigen Fällen sind der Unterrichts- und Betreuungsteil getrennt zu führen. Bei getrennter Abfolge dürfen die Schüler für den Betreuungsteil in klassenübergreifenden Gruppen zusammengefaßt werden; der Betreuungsteil darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden.
@@ -201,7 +201,7 @@ Führung ganztägiger Schulformen
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen- oder schulübergreifende Tagesbetreuung jedenfalls ab 15 angemeldeten Schülern zu führen ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12127394","since":"1999-09-01","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40074649","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **II. HAUPTSTÜCK.**
 **Besondere Bestimmungen über die Schulorganisation.**
@@ -217,7 +217,7 @@ Führung ganztägiger Schulformen
 (3) Die Volksschule hat in der 5. bis 8. Schulstufe (Oberstufe) die Aufgabe, eine grundlegende Allgemeinbildung zu vermitteln sowie die Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für das Berufsleben und zum Übertritt in mittlere Schulen oder in höhere Schulen zu befähigen. Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Volksschuloberstufe anzustreben sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12127396","since":"1999-09-01","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40074650","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **Lehrplan der Volksschule**
 § 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Spiel, Werkerziehung, Leibesübungen.
@@ -294,11 +294,11 @@ Sprachförderkurse
 (3) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Hauptschule anzustreben sind.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12127752","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 16","id":"NOR40067209","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 § 16. Lehrplan der Hauptschule
 (1) Im Lehrplan (§ 6) der Hauptschule sind vorzusehen:
-- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Leibesübungen;
+- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
 - 2. als verbindliche Übung: Berufsorientierung in der 3. und 4. Klasse.
 (2) Für den Unterricht in Deutsch, Mathematik und Lebender Fremdsprache sind drei Leistungsgruppen vorzusehen. Die Anforderungen der höchsten Leistungsgruppe haben jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen.
 (3) Im Lehrplan ist als unverbindliche Übung Einführung in die Informatik vorzusehen.
@@ -352,10 +352,10 @@ Klassenschülerzahl
 § 22. Die Sonderschule in ihren verschiedenen Arten hat physisch oder psychisch behinderte Kinder in einer ihrer Behinderungsart entsprechenden Weise zu fördern, ihnen nach Möglichkeit eine den Volksschulen oder Hauptschulen oder Polytechnischen Schulen entsprechende Bildung zu vermitteln und ihre Eingliederung in das Arbeits- und Berufsleben vorzubereiten. Sonderschulen, die unter Bedachtnahme auf den Lehrplan der Hauptschule geführt werden, haben den Schüler je nach Interesse, Neigung, Begabung und Fähigkeit auch zum Übertritt in mittlere oder in höhere Schulen zu befähigen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12126497","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 23","id":"NOR40067210","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 Lehrplan der Sonderschule
-§ 23. (1) Die Lehrpläne (§ 6) der einzelnen Arten der Sonderschule sind unter Bedachtnahme auf die Bildungsfähigkeit der Schüler und unter Anwendung der Vorschriften über den Lehrplan der Volksschule oder der Hauptschule oder der Polytechnischen Schule zu erlassen. An Sonderschulen für körperbehinderte Kinder ist der Unterricht in Leibesübungen als verbindliche oder unverbindliche Übung vorzusehen. Zusätzlich sind der Behinderung der Schüler entsprechende Unterrichtsgegenstände sowie therapeutische und funktionelle Übungen vorzusehen.
+§ 23. (1) Die Lehrpläne (§ 6) der einzelnen Arten der Sonderschule sind unter Bedachtnahme auf die Bildungsfähigkeit der Schüler und unter Anwendung der Vorschriften über den Lehrplan der Volksschule oder der Hauptschule oder der Polytechnischen Schule zu erlassen. An Sonderschulen für körperbehinderte Kinder ist der Unterricht in Bewegung und Sport als verbindliche oder unverbindliche Übung vorzusehen. Zusätzlich sind der Behinderung der Schüler entsprechende Unterrichtsgegenstände sowie therapeutische und funktionelle Übungen vorzusehen.
 (2) Soweit für einzelne Arten der Sonderschule eigene Lehrpläne erlassen werden, ist in diesen vorzusehen, daß Schüler in jenen Unterrichtsgegenständen nach dem Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule unterrichtet werden können, in denen ohne Überforderung die Erreichung des Lehrzieles erwartet werden kann.
 
 ## § 24
@@ -428,12 +428,12 @@ Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisati
 (3) Schüler ohne erfolgreichen Abschluß der 8. Schulstufe sind hinsichtlich ihrer Befähigung für das Arbeits- und Berufsleben besonders zu fördern und zu einem bestmöglichen Bildungsabschluß zu führen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12126502","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 29","id":"NOR40067211","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Lehrplan der Polytechnischen Schule
+**Lehrplan der Polytechnischen Schule**
 § 29. (1) Im Lehrplan (§ 6) der Polytechnischen Schule sind vorzusehen:
 - a) als Pflichtgegenstände:
-Religion, Lebenskunde, Deutsch, eine lebende Fremdsprache, Mathematik, Politische Bildung, Wirtschaftskunde, Naturkunde und Ökologie, Gesundheitslehre, Berufsorientierung, Leibesübungen;
+Religion, Lebenskunde, Deutsch, eine lebende Fremdsprache, Mathematik, Politische Bildung, Wirtschaftskunde, Naturkunde und Ökologie, Gesundheitslehre, Berufsorientierung, Bewegung und Sport;
 - b) als alternative Pflichtgegenstände:
 die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung der Allgemeinbildung erforderlichen Unterrichtsgegenstände; diese können in Fachbereiche zusammengefaßt werden, die Berufsfeldern entsprechen.
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der Polytechnischen Schule (§ 28) Abweichungen vom Lehrplan festzulegen.
@@ -490,7 +490,7 @@ Die Klassenschülerzahl an der Polytechnischen Schule darf 30 nicht übersteigen
 (5) Allgemeinbildende höhere Schulen mit Unter- und Oberstufe können mit ganztägiger Unterstufe geführt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12118445","since":"1993-09-01","amended_by":"BGBl. Nr. 327/1988"} -->
+<!-- {"label":"§ 36","id":"NOR40074652","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **Formen der allgemeinbildenden höheren Schulen**
 § 36. Folgende Formen der allgemeinbildenden höheren Schulen – abgesehen von den Sonderformen (§ 37) – kommen in Betracht:
@@ -516,7 +516,7 @@ Die Klassenschülerzahl an der Polytechnischen Schule darf 30 nicht übersteigen
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40074654","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 39","id":"NOR40079538","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der im § 36 genannten Formen der allgemein bildenden höheren Schulen sind als Pflichtgegenstände vorzusehen:
@@ -606,7 +606,7 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (3) Zur Vorbereitung auf die Berufsreifeprüfung sind interessierte Schüler nach Möglichkeit durch Differenzierungsmaßnahmen im Unterricht und durch Freigegenstände zu fördern.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12125929","since":"1995-09-01","amended_by":"BGBl. Nr. 435/1995"} -->
+<!-- {"label":"§ 47","id":"NOR40067213","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 § 47. Lehrplan der Berufsschulen.
 (1) Im Lehrplan (§ 6) der Berufsschulen sind als Pflichtgegenstände vorzusehen:
@@ -614,7 +614,7 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 - b) betriebswirtschaftliche und die für den betreffenden Lehrberuf erforderlichen theoretischen und praktischen Unterrichtsgegenstände.
 (2) An jenen Berufsschulen, an denen Religion nach den Bestimmungen des Religionsunterrichtsgesetzes nicht als Pflichtgegenstand gelehrt wird, ist Religion als Freigegenstand vorzusehen.
 (3) In einem, zwei oder drei Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichtes sind zwei Leistungsgruppen vorzusehen. Hievon hat eine Leistungsgruppe die zur Erfüllung der Aufgabe der Berufsschule notwendigen Erfordernisse und die andere ein erweitertes oder vertieftes Bildungsangebot zu vermitteln.
-(4) Ferner sind im Lehrplan Leibesübungen als unverbindliche Übung und eine lebende Fremdsprache als Freigegenstand vorzusehen.
+(4) Ferner sind im Lehrplan Bewegung und Sport als unverbindliche Übung und eine lebende Fremdsprache als Freigegenstand vorzusehen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12127405","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
@@ -690,10 +690,10 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (2) Soweit im folgenden die erfolgreiche Ablegung der Lehrabschlußprüfung vorgeschrieben ist, ist dieser der Abschluß einer Schule gleichzusetzen, der gemäß § 28 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, die Lehrabschlußprüfung ersetzt.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR12127760","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 55a","id":"NOR40067214","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Lehrpläne
-§ 55a. (1) In den Lehrplänen (§ 6) der berufsbildenden mittleren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Leibesübungen, in den Lehrplänen der mehrjährigen Fachschulen darüber hinaus Geschichte und Geographie, ferner die für die einzelnen Arten der berufsbildenden mittleren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände.
+**Lehrpläne**
+§ 55a. (1) In den Lehrplänen (§ 6) der berufsbildenden mittleren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Bewegung und Sport, in den Lehrplänen der mehrjährigen Fachschulen darüber hinaus Geschichte und Geographie, ferner die für die einzelnen Arten der berufsbildenden mittleren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände.
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden mittleren Schule Abweichungen vom Lehrplan festzulegen.
 
 ## § 56
@@ -845,10 +845,10 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (2) An höheren technischen und gewerblichen Lehranstalten mit besonderen Anforderungen in künstlerischer Hinsicht ist durch eine Eignungsprüfung festzustellen, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12126528","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 68a","id":"NOR40067215","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Lehrpläne
-§ 68a. (1) In den Lehrplänen (§ 6) der berufsbildenden höheren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Leibesübungen, ferner die für die einzelnen Arten der berufsbildenden höheren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände.
+**Lehrpläne**
+§ 68a. (1) In den Lehrplänen (§ 6) der berufsbildenden höheren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Bewegung und Sport, ferner die für die einzelnen Arten der berufsbildenden höheren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände.
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden höheren Schule Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes das Auslangen gefunden wird.
 
 ## § 69
@@ -952,66 +952,6 @@ Bundeshandelsakademie,
 Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (3) Zur näheren Kennzeichnung einer höheren technischen oder gewerblichen Bundeslehranstalt kann überdies die Fachrichtung angeführt werden. Umfaßt eine Höhere technische oder gewerbliche Bundeslehranstalt mehrere Fachabteilungen, so sind diese mit dem Ausdruck „Höhere Abteilung für ... (Anführung der Fachrichtung)“ zu bezeichnen.
 (4) Bei berufsbildenden höheren Bundesschulen für Berufstätige ist der im Abs. 2 angeführten Bezeichnung der Ausdruck „für Berufstätige“ anzufügen.
-
-## § 79
-<!-- {"label":"§ 79","id":"NOR12118490","since":"1976-09-01"} -->
-
-**Abschnitt IV.**
-**Akademie für Sozialarbeit.**
-**§ 79. Aufgabe der Akademie für Sozialarbeit.**
-Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut einer höheren Schule das für die Ausübung einer gehobenen Berufstätigkeit auf dem Gebiet der Sozialarbeit erforderliche Wissen und Können zu vermitteln.
-
-## § 80
-<!-- {"label":"§ 80","id":"NOR12127771","since":"1998-09-01"} -->
-
-**Aufbau der Akademie für Sozialarbeit**
-§ 80. (1) Die Akademie für Sozialarbeit umfaßt sechs Semester.
-(2) Die Akademie für Sozialarbeit kann auch als Schule für Berufstätige unter allfälliger entsprechender Verlängerung der Ausbildungsdauer geführt werden.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/1998)
-(4) An den einzelnen Akademien für Sozialarbeit ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Akademie für Sozialarbeit und drei von den Lehrern zu wählende Lehrervertreter sowie zwei von der Studentenvertretung zu entsendender Studentenvertreter angehören. An privaten Akademien für Sozialarbeit gehört dem Ständigen Ausschuß auch ein Vertreter des Schulerhalters an.
-
-## § 81
-<!-- {"label":"§ 81","id":"NOR12127772","since":"1998-09-01"} -->
-
-**Lehrplan der Akademie für Sozialarbeit**
-§ 81. (1) Im Lehrplan (§ 6) der Akademie für Sozialarbeit sind als Pflichtgegenstände vorzusehen:
-- a) Human- und Sozialwissenschaften (insbesondere Religion sowie psychologische, pädagogische, medizinische, rechtliche, soziologische und wirtschaftliche Fachgebiete);
-- b) Methodik der Sozialarbeit;
-- c) ergänzende Unterrichtsveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit erforderlich sind;
-- d) Praktika.
-(Anm.: Abs. 2 aufgehoben durch Art. I Z 48, BGBl. Nr. 323/1993)
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/1998)
-(4) In den Lehrplänen ist entsprechend den Bildungszielen und Bildungsinhalten der einzelnen Unterrichtsgegenstände festzulegen, ob der Unterricht als Vorlesung, Seminar oder Übung zu erfolgen hat.
-
-## § 82
-<!-- {"label":"§ 82","id":"NOR12127773","since":"1998-09-01"} -->
-
-§ 82. Aufnahmsvoraussetzungen.
-(1) Die Aufnahme in eine Akademie für Sozialarbeit setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule und einer Eignungsprüfung voraus.
-(Anm.: Abs. 2 aufgehoben durch Art. I Z 49, BGBl. Nr. 323/1993)
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/1998)
-(4) Die näheren Vorschriften über die Eignungsprüfung (Abs. 1) werden durch ein gesondertes Bundesgesetz geregelt.
-
-## § 83
-<!-- {"label":"§ 83","id":"NOR40019381","since":"2001-07-13"} -->
-
-Diplomprüfung
-§ 83. (1) Die Ausbildung an der Akademie für Sozialarbeit wird durch die Diplomprüfung beendet. Die erfolgreich abgelegte Diplomprüfung berechtigt zur Führung des geschützten Titels „Diplomsozialarbeiter/Diplomsozialarbeiterin”.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 77/2001)
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 20/1998)
-
-## § 84
-<!-- {"label":"§ 84","id":"NOR12126536","since":"1996-12-31"} -->
-
-§ 84. Lehrer.
-(1) Für jede Akademie für Sozialarbeit sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen. Für die Bestellung von Lehrbeauftragten sind die Bestimmungen des § 123 Abs. 2 anzuwenden.
-(2) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
-
-## § 85
-<!-- {"label":"§ 85","id":"NOR12118496","since":"1976-09-01"} -->
-
-§ 85. Bundesakademien für Sozialarbeit
-Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für Sozialarbeit“ zu bezeichnen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40019382","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
@@ -1248,7 +1188,7 @@ der Amtsdirektor des Landesschulrates, der (die) für die berufsbildenden Schule
 - 2. in Kooperation mit den Pädagogischen Instituten Personen mit abgeschlossener Erstausbildung (Z 1) in einem Aufbaustudium zur Ausübung eines zusätzlichen in Z 1 genannten Lehramtes zu befähigen oder zur Erlangung zusätzlicher Befähigungen weiterzubilden.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12128658","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
+<!-- {"label":"§ 119","id":"NOR40074658","since":"2006-09-01"} -->
 
 § 119. Aufbau der Pädagogischen Akademien
 (1) Die Pädagogischen Akademien können in folgende Abteilungen gegliedert werden:
@@ -1403,7 +1343,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (Anm.: § 129 aufgehoben durch BGBl. I Nr. 113/2006)
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40079542","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 130","id":"NOR40079543","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 130.
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
@@ -1518,7 +1458,7 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 (2) Die Bestimmungen des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, werden durch dieses Bundesgesetz nur insoweit berührt, als die Vorschriften dieses Bundesgesetzes über die Organisation der entsprechenden Schularten auch für die für die Minderheit in Betracht kommenden Schulen und Einrichtungen gelten.
 
 ## § 132a
-<!-- {"label":"§ 132a","id":"NOR12127785","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 132a","id":"NOR40067221","since":"2006-09-01"} -->
 
 § 132a. Auf Lehrgänge, Kurse und Speziallehrgänge, die vor dem 1. September 1998 begonnen wurden, finden die Bestimmungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 20/1998 Anwendung.
 
@@ -1536,7 +1476,7 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 Am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien darf in der 6. bis 8. Klasse eine dritte lebende Fremdsprache als Pflichtgegenstand geführt werden.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161639","since":"1989-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
+<!-- {"label":"Art. 5","id":"NOR40067222","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Artikel V**
 **(Anm.: aus BGBl. Nr. 323/1975, zu BGBl. Nr. 242/1962)**
@@ -1547,7 +1487,7 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
   - c) Der Unterricht nach dem Lehrplan der Hauptschule und des Polytechnischen Lehrganges ist durch Fachlehrer, der übrige Unterricht – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, werden hiedurch nicht berührt.
   - d) Für das Bundes-Blindenerziehungsinstitut und das Bundes-Taubstummeninstitut sind je ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
   - e) Die Zahl der Schüler in einer Klasse darf 8 nicht übersteigen. Soweit der Unterricht nach dem Lehrplan der Hauptschule oder des Polytechnischen Lehrganges erfolgt, sind in Pflichtgegenständen mit Leistungsgruppen Schülergruppen einzurichten, deren Zahl die Anzahl der Klassen der betreffenden Behinderungsart auf einer Schulstufe um 1 überschreiten darf. Die durchschnittliche Mindestzahl der Schüler für die Einrichtung von Schülergruppen hat der Bundesminister für Unterricht, Kunst und Sport unter Bedachtnahme auf die Behinderungsart und die Anforderungen im betreffenden Pflichtgegenstand sowie die regionalen Verhältnisse durch Verordnung festzulegen. Die Höchstzahl der Schüler in einer Schülergruppe darf die Zahl 8 nicht übersteigen.
-  - f) Insoweit die Ausführungsgesetzgebung keine Trennung des Unterrichtes in Leibesübungen nach Geschlechtern an Sonderschulen vorsieht (§ 8a Abs. 3 lit. a des Schulorganisationsgesetzes), kann der Leiter den gemeinsamen Unterricht von Knaben und Mädchen in Leibesübungen anordnen.
+  - f) Insoweit die Ausführungsgesetzgebung keine Trennung des Unterrichtes in Bewegung und Sport nach Geschlechtern an Sonderschulen vorsieht (§ 8b des Schulorganisationsgesetzes), kann der Leiter den gemeinsamen Unterricht von Knaben und Mädchen in Bewegung und Sport anordnen.
 - 2. Für die Bundes-Berufsschule für Uhrmacher in Karlstein:
   - a) Die Bundes-Berufsschule für Uhrmacher umfaßt so viele Schulstufen wie es der Dauer des Lehrverhältnisses für den Lehrberuf „Uhrmacher“ entspricht, wobei jeder Schulstufe, soweit es die Schülerzahl zuläßt, eine Klasse zu entsprechen hat. Bei zu geringer Schülerzahl können mehrere Schulstufen in einer Klasse zusammengefaßt werden; solche Klassen sind in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
   - b) Die Bundes-Berufsschule für Uhrmacher ist als lehrgangsmäßige Berufsschule unter Bedachtnahme auf die Lehrplanerfordernisse mit einem in jeder Schulstufe mindestens acht zusammenhängende Wochen dauernden Unterricht zu führen, wobei eine einmalige Unterbrechung eines Lehrganges zu Weihnachten, aus Anlaß von Semesterferien und zu Ostern (ohne Anrechnung auf die Lehrgangsdauer) zulässig ist.
