@@ -52,10 +52,9 @@ abgehalten werden.
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40074669","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
-Schultag
-§ 3. (1) Die durch den Lehrplan bestimmte Gesamtwochenstundenzahl ist vom Schulleiter möglichst gleichmäßig auf die einzelnen Tage der Woche aufzuteilen. Die Zahl der Unterrichtsstunden an einem Schultag darf einschließlich der Freigegenstände für Schüler der 5. bis 8. Schulstufe höchstens acht, für Schüler ab der 9. Schulstufe höchstens zehn betragen.
-(2) Der Unterricht darf in der Regel nicht vor 8.00 Uhr beginnen. Eine Vorverlegung des Unterrichtsbeginnes auf frühestens 7.00 Uhr durch den Schulgemeinschaftsausschuß oder das Schulforum oder das Klassenforum ist zulässig, wenn dies mit Rücksicht auf Fahrschüler oder aus anderen wichtigen Gründen, die durch die Stundenplangestaltung nicht beseitigt werden können, notwendig ist. Der Unterricht darf nicht länger als bis 18.00 Uhr, ab der
-9. Schulstufe nicht länger als bis 19.00 Uhr dauern. Am Samstag darf der Unterricht längstens bis 12.45 Uhr dauern.
+**Schultag**
+§ 3. (1) Die durch den Lehrplan bestimmte Gesamtwochenstundenzahl ist vom Schulleiter möglichst gleichmäßig auf die einzelnen Tage der Woche aufzuteilen, wobei in den Lehrplänen unter Bedachtnahme auf die Art des Unterrichtsgegenstandes pädagogisch zweckmäßige Blockungen und darüber hinausgehend schulautonome Gestaltungsmöglichkeiten vorzusehen sind. Die Zahl der Unterrichtsstunden an einem Schultag darf einschließlich der Freigegenstände für Schüler der 5. bis 8. Schulstufe höchstens acht, für Schüler ab der 9. Schulstufe höchstens zehn betragen.
+(2) Der Unterricht darf in der Regel nicht vor 8.00 Uhr beginnen. Eine Vorverlegung des Unterrichtsbeginnes auf frühestens 7.00 Uhr durch den Schulgemeinschaftsausschuß oder das Schulforum oder das Klassenforum ist zulässig, wenn dies mit Rücksicht auf Fahrschüler oder aus anderen wichtigen Gründen, die durch die Stundenplangestaltung nicht beseitigt werden können, notwendig ist. Der Unterricht darf nicht länger als bis 18.00 Uhr, ab der 9. Schulstufe nicht länger als bis 19.00 Uhr dauern. Am Samstag darf der Unterricht längstens bis 12.45 Uhr dauern.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40067229","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
