@@ -18,7 +18,7 @@ language_status: "official"
 §1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40067153","since":"2005-09-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40072854","since":"2006-09-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
@@ -32,12 +32,27 @@ language_status: "official"
 - e) bezüglich des Erholungsurlaubes der Landesvertragslehrer anstelle des §47 Abs.1 des Vertragsbedienstetengesetzes1948 der §56 des Landeslehrer-Dienstrechtsgesetzes1984, BGBl. Nr.302, anzuwenden ist,
 - f) bezüglich der Pflegefreistellung der Landesvertragslehrer anstelle der §§29f und 47 Abs.2 des Vertragsbedienstetengesetzes1948 der §59 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
 - g) bezüglich der Zuweisung und Versetzung der Landesvertragslehrer zusätzlich zu §6 des Vertragsbedienstetengesetzes1948 der §19 Abs.1 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
-- h) bezüglich der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung §22 Abs.1 letzter Satz des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist und
+- h) bezüglich
+  - aa) der vorübergehenden Verwendung von Landesvertragslehrern bei einer Dienststelle des Bundes oder der Landesverwaltung oder einer in der Verwaltung des Bundes stehenden Schule §22 Abs.1 erster Satz,
+  - bb) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Fortbildung §22 Abs.1 Z1,
+  - cc) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Betreuung von Kindern mit sonderpädagogischem Förderbedarf an Bundesschulen bis einschließlich der
+    - 8. Schulstufe und der Betreuung von körper- und
+sinnesbehinderten Schülern an Bundesschulen §22 Abs.1 Z2 und
+  - dd) der vorübergehenden Mitverwendung von Berufsschullehrern an einer Berufsschule eines anderen Landes §22 Abs.1a
+sowie §22 Abs.2 bis 4 des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist,
 - j) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern im Sinne des §1 Abs.1 nach den für die Bewerbung und Auswahl im Landeslehrer-Dienstrechtsgesetz1984, BGBl. Nr.302, vorgesehenen Regelungen bestimmt,
 - k) für Vertragslehrer an allgemein bildenden Pflichtschulen an die Stelle der Bestimmungen des Vertragsbedienstetengesetzes1948 über die Lehrverpflichtung und die Abgeltung von Mehrdienstleistungen die Bestimmungen über die Jahresnorm und die Abgeltung von Mehrdienstleistungen des Landeslehrer-Dienstrechtsgesetzes1984 treten. Für teilbeschäftigte Lehrer gelten die Jahresnorm sowie die in §43 Abs.1 Z1 bis 3 vorgesehenen Jahresstunden in dem Prozentausmaß, das der Teilbeschäftigung entspricht, wobei §50 Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 sinngemäß anzuwenden ist,
 - l) abweichend von §35 Abs.1 Z2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach §3 richtet,
-- m) an die Stelle des Ausdrucks “Landeslehrer des Aktiv- und Ruhestandes” in den §§109 und 110 LDG1984 der Ausdruck “Landesvertragslehrer sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Landesvertragslehrergesetz1966 eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr.189/1955, oder nach dem Allgemeinen Pensionsgesetz, BGBl.I Nr.142/2004, oder, wenn eine Pension gemäß §86 Abs.3 Z2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß §4 Abs.1 Z8 ASVG versichert sind, Übergangsgeld gemäß §306 ASVG beziehen” tritt.
+- m) an die Stelle des Ausdrucks “Landeslehrer des Aktiv- und Ruhestandes” in den §§109 und 110 LDG1984 der Ausdruck “Landesvertragslehrer sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Landesvertragslehrergesetz1966 eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr.189/1955, oder nach dem Allgemeinen Pensionsgesetz, BGBl.I Nr.142/2004, oder, wenn eine Pension gemäß §86 Abs.3 Z2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß §4 Abs.1 Z8 ASVG versichert sind, Übergangsgeld gemäß §306 ASVG beziehen” tritt,
+- n) bezüglich
+  - aa) der Bestellung von ständigen Stellvertretern der Leiter von Berufsschulen §52 Abs.11 und 12,
+  - bb) der Betrauung mit der Leitung von Pflichtschulen §27 Abs.2 oder mit der ständigen Stellvertretung der Leiter von Berufsschulen §27 Abs.4 zweiter Satz und
+  - cc) der Vertretung eines an der Ausübung seiner Dienstpflichten verhinderten Schulleiters bzw. Direktor-Stellvertreters an Berufsschulen für einen längstens zweimonatigen Zeitraum §27 Abs.1, 1a, 3 und 4
+des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
+- o) bezüglich der Dienstzulage des betrauten Schulleiters §59 des Gehaltsgesetzes1956 und bezüglich der Dienstzulage des Direktor-Stellvertreters an Berufsschulen §58 Abs.1 Z2 des Gehaltsgesetzes1956 auch auf Landesvertragslehrer des Entlohnungsschemas II L anzuwenden ist; für die Ermittlung der Dienstzulage ist dabei die für die Gehaltsstufen 1 bis 8 jeweils vorgesehene Dienstzulage zu Grunde zu legen,
+- p) Landesvertragslehrern der Entlohnungsgruppe l 2a 2, die mit der Leitung von Pflichtschulen betraut sind (lit. n sublit.bb), abweichend von §41 Abs.2 des Vertragsbedienstetengesetzes1948 die Dienstzulage gemäß §106 Abs.2 Z9 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt, gebührt. Für die Ermittlung der Dienstzulage von Landesvertragslehrern des Entlohnungsschemas II L ist dabei lit.o zweiter Halbsatz sinngemäß anzuwenden,
+- q) bei teilbeschäftigten Landesvertragslehrern bei der Anwendung der lit.o und p das Gehalt bzw. Entgelt zu Grunde zu legen ist, welches bei Vollbeschäftigung gebühren würde.
 (3) Bei der Besetzung von Leiterstellen ist das in den §§26 und 26a des Landeslehrer-Dienstrechtsgesetzes1984 vorgesehene Auswahl- und Besetzungsverfahren auf Landesvertragslehrer mit der Maßgabe anzuwenden, dass Bewerbungen von Landesvertragslehrern, die die Ernennungserfordernisse für die betreffende Stelle erfüllen, zulässig sind. An die Stelle des Reihungskriteriums “Leistungsfeststellung” tritt für Landesvertragslehrer die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
 (4) Auf den Schutz der Sicherheit, des Lebens und der Gesundheit der Landesvertragslehrer ist der 10. Abschnitt des Landeslehrer-Dienstrechtsgesetzes1984 mit Ausnahme von §113d Abs.5 und §113e Abs.6 anzuwenden.
 (5) (Verfassungsbestimmung) Hinsichtlich der Weisungsfreiheit der Sicherheitsvertrauenspersonen bei der Ausübung ihrer Aufgaben ist §113d Abs.5 und hinsichtlich der Weisungsfreiheit der Sicherheitsfachkräfte bei der Anwendung ihrer Fachkunde ist §113e Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden.
@@ -49,12 +64,12 @@ language_status: "official"
 (2) Vertragslehrern des Entlohnungsschemas II L an allgemein bildenden Pflichtschulen gebührt für jede gemäß §50 Abs.4 LDG gehaltene Unterrichtsstunde 1,92vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40061828","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 2b","id":"NOR40072855","since":"2006-09-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 §2b. Landesvertragslehrern mit Ausnahme der Landesvertragslehrer, die in das Entlohnungsschema II L eingereiht sind, die
 - 1. für einen längstens zweimonatigen Zeitraum Schulleiter vertreten, oder die
 - 2. an Berufsschulen für einen längstens zweimonatigen Zeitraum Direktor-Stellvertreter vertreten,
-gebührt für jeden Tag der Vertretung eine Vergütung in Höhe von einem Dreißigstel der Dienstzulage gemäß §106 Abs.2 Z9 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt.
+gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnismäßigen Teils der Dienstzulage gemäß §106 Abs.2 Z9 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095278","since":"1966-09-01"} -->
