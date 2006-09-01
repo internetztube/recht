@@ -760,7 +760,7 @@ Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzur
 (4) Die Gesamtdauer der für ein Kalenderjahr gewährten Sonderurlaube darf das Ausmaß der auf zwölf Wochen entfallenden regelmäßigen Dienstzeit des Vertragsbediensteten nicht übersteigen.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40047674","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 29b","id":"NOR40089028","since":"2006-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -1503,6 +1503,12 @@ des Gehaltsgesetzes 1956.
 (6) Das Dienstverhältnis endet mit dem Ablauf des Zeitraumes, für welchen der Vertragslehrer auf Grund der Bestimmungen der Abs.2 und 3 entlohnt wird, es sei denn, daß vorher seine Fortsetzung vereinbart wurde.
 (7) Den weiblichen Vertragslehrern gebühren für die Zeit, während der sie nach §3 Abs.1 bis 3 und §5 Abs.1 des Mutterschutzgesetzes1979 nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs.2.
 (8) Die Bestimmungen des §24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des §46 Abs.2 bis 6 gilt.
+
+## § 46a
+<!-- {"label":"§ 46a","id":"NOR40080157","since":"2006-09-01","amended_by":"BGBl. I Nr. 117/2006"} -->
+
+Verwendungsbezeichnung
+§ 46a. Lehrer der Entlohnungsgruppen l pa und l 1 führen die Verwendungsbezeichnung „Professor“.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40160483","since":"2004-08-02","amended_by":"BGBl. I Nr. 210/2013"} -->
