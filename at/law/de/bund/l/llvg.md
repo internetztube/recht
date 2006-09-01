@@ -13,7 +13,7 @@ language_status: "official"
 # Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40066815","since":"2005-09-01","amended_by":"BGBl. I Nr. 83/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40072857","since":"2006-09-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 §1. (1) Auf die Landesvertragslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
@@ -27,7 +27,12 @@ language_status: "official"
 - e) abweichend von den Bestimmungen des §47 Abs.1 des Vertragsbedienstetengesetzes1948 sich der Erholungsurlaub der Landesvertragslehrer nach den Urlaubsvorschriften für die unter die Bestimmungen des land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr.176/1966, fallenden land- und forstwirtschaftlichen Landeslehrer bestimmt,
 - f) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen nach den für die Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz1985, BGBl. Nr.296, vorgesehenen Regelungen bestimmt,
 - g) abweichend von §35 Abs.1 Z2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach §2 richtet,
-- h) an die Stelle des Ausdrucks „Lehrer“ in den §§118 und 119 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes1985, BGBl. Nr.296, der Ausdruck „Land- und forstwirtschaftliche Landesvertragslehrer sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Land- und forstwirtschaftlichen Landesvertragslehrergesetz eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr.189/1955, oder, wenn die Pension gemäß §86 Abs.3 Z2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß §4 Abs.1 Z8 ASVG versichert sind, Übergangsgeld gemäß §306 ASVG beziehen“ tritt.
+- h) an die Stelle des Ausdrucks „Lehrer“ in den §§118 und 119 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes1985, BGBl. Nr.296, der Ausdruck „Land- und forstwirtschaftliche Landesvertragslehrer sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Land- und forstwirtschaftlichen Landesvertragslehrergesetz eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr.189/1955, oder, wenn die Pension gemäß §86 Abs.3 Z2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß §4 Abs.1 Z8 ASVG versichert sind, Übergangsgeld gemäß §306 ASVG beziehen“ tritt,
+- i) bezüglich
+  - aa) der vorübergehenden Verwendung von Landesvertragslehrern bei einer Dienststelle der Landesverwaltung (einschließlich des land- und forstwirtschaftlichen Förderungsdienstes) oder einer in der Verwaltung des Bundes stehenden Schule (einschließlich der Land- und forstwirtschaftlichen berufspädagogischen Akademie) §22 Abs.1 erster Satz,
+  - bb) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung §22 Abs.1 zweiter Satz,
+  - cc) der vorübergehenden Mitverwendung von Berufsschullehrern an einer Berufsschule eines anderen Landes §22 Abs.1a,
+sowie §22 Abs.2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes anzuwenden sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12095831","since":"1969-09-01"} -->
