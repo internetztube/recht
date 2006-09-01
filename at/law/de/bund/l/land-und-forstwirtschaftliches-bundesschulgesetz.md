@@ -56,7 +56,7 @@ Geltungsbereich
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40019448","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40074714","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Lehrpläne für höhere land- und forstwirtschaftliche
 Lehranstalten
@@ -131,11 +131,11 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 (4) Die in Abs. 1 genannten Bestimmungen sind hinsichtlich der öffentlichen Land- und forstwirtschaftlichen berufspädagogischen Akademien und Institute nach Maßgabe der zur Verfügung stehenden sachlichen, planstellenmäßigen und finanziellen Ressourcen durch die Studienkommission zu erlassen.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40019453","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 8b","id":"NOR40067449","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Führung der Unterrichtsgegenstände Leibesübungen und Leibeserziehung
-§ 8b. (1) Der Unterricht in Leibesübungen und Leibeserziehung ist getrennt nach Geschlechtern zu erteilen; hiebei können Schüler mehrerer Klassen zusammengefaßt werden, soweit hiedurch die gemäß § 15 festgelegten Klassenschülerhöchstzahlen nicht überschritten werden.
-(2) Im Freigegenstand und in der unverbindlichen Übung Leibesübungen bzw. Leibeserziehung sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur, die des Einvernehmens mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf, der Unterricht in den Pflichtgegenständen Leibesübungen und Leibeserziehung auch ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Leibesübungen (Leibeserziehung) ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
+**Führung des Unterrichtsgegenstandes Bewegung und Sport**
+§ 8b. (1) Der Unterricht in Bewegung und Sport ist getrennt nach Geschlechtern zu erteilen; hiebei können Schüler mehrerer Klassen zusammengefasst werden, soweit hiedurch die gemäß § 15 festgelegten Klassenschülerhöchstzahlen nicht überschritten werden.
+(2) Im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur, die des Einvernehmens mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf, der Unterricht im Pflichtgegenstand Bewegung und Sport auch ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
 
 ## § 8c
 <!-- {"label":"§ 8c","id":"NOR40019454","since":"2001-09-01"} -->
@@ -235,11 +235,11 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 (2) Der gesetzliche Schulerhalter hat Vorsorge zu treffen, daß der praktische Unterricht in Lehreinrichtungen (wie Lehrbetrieb, Lehrhaushalt, Lehrwerkstätte) durchgeführt werden kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40055270","since":"2004-09-01","amended_by":"BGBl. I Nr. 112/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40067450","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-§ 17. Lehrpläne
+**§ 17. Lehrpläne**
 (1) In den Lehrplänen der höheren land- und forstwirtschaftlichen Lehranstalten sind als Pflichtgegenstände vorzusehen:
-- a) Religion, Deutsch, Lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Leibesübungen;
+- a) Religion, Deutsch, Lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Bewegung und Sport;
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen, berufskundlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
 (2) Zur Ergänzung des praktischen Unterrichtes kann in den Lehrplänen zwischen den einzelnen Schulstufen eine Pflichtpraxis bis zum Ausmaß von viereinhalb Monaten vorgesehen werden.
 
