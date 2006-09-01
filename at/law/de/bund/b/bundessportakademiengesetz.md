@@ -26,7 +26,7 @@ language_status: "official"
 (2) Die achtsemestrigen Lehrgänge schließen an die 8. Schulstufe an.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12119557","since":"1998-01-10","amended_by":"BGBl. I Nr. 24/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40067446","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Lehrplan**
 § 3. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat die Lehrpläne für die schulmäßige Ausbildung von Leibeserziehern und Sportlehrern durch Verordnung festzusetzen.
@@ -36,9 +36,8 @@ language_status: "official"
 - c) die Aufteilung des Lehrstoffes auf die einzelnen Semester;
 - d) die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände.
 (3) In den Lehrplänen sind folgende Pflichtgegenstände vorzusehen:
-- a) Religion; Deutsch; Politische Bildung; Lebenskunde; Pädagogik, Didaktik und Methodik; Physiologie und Gesundheitserziehung, Anatomie und Erste Hilfe; Bewegungslehre; Betriebskunde (einschließlich des Kaufmännischen Rechnens); Geschichte der Leibesübung; Organisationslehre; in den länger als ein Semester dauernden Ausbildungslehrgängen überdies Lebende Fremdsprache;
-(insoweit dies zweckmäßig ist, sind die angeführten Pflichtgegenstände zusammengefaßt als ein Pflichtgegenstand zu führen);
-- b) allgemeine sportliche Ausbildung in den Grundformen der Leibesübungen;
+- a) Religion; Deutsch; Politische Bildung; Lebenskunde; Pädagogik, Didaktik und Methodik; Physiologie und Gesundheitserziehung, Anatomie und Erste Hilfe; Bewegungslehre; Betriebskunde (einschließlich des Kaufmännischen Rechnens); Geschichte von Bewegung und Sport; Organisationslehre; in den länger als ein Semester dauernden Ausbildungslehrgängen überdies Lebende Fremdsprache; (insoweit dies zweckmäßig ist, sind die angeführten Pflichtgegenstände zusammengefaßt als ein Pflichtgegenstand zu führen);
+- b) allgemeine sportliche Ausbildung in den Grundformen von Bewegung und Sport;
 - c) die für die Berufsausübung als Sportlehrer für die betreffende Sportart notwendigen zusätzlichen theoretischen und praktischen Unterrichtsgegenstände;
 - d) für die Ausbildung zum Leibeserzieher an Schulen zusätzlich praktisch-methodische Übungen und Schulrechtskunde.
 (4) Neben den Pflichtgegenständen können auch Freigegenstände vorgesehen werden, die eine Vertiefung des Unterrichtes in den Pflichtgegenständen oder weitere Kenntnisse bieten.
