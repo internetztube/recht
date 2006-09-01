@@ -1191,10 +1191,11 @@ der Amtsdirektor des Landesschulrates, der (die) für die berufsbildenden Schule
 (3) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen sowie Schul- und Erziehungspraxis.
 (4) Jeder Pädagogischen Akademie ist eine Übungsschule einzugliedern. Diese kann umfassen: eine Volksschule, eine Hauptschule und eine Sonderschule. Neben den Übungsschulen sind geeignete Schulen in der erforderlichen Zahl als Besuchsschulen zu bestimmen, wobei auch Polytechnische Schulen mit einzuschließen sind.
 (5) Die Übungsschule hat die Aufgabe, an der Einführung der Studierenden in die Erziehungs- und Unterrichtspraxis mitzuwirken sowie neue Wege der Unterrichtsgestaltung zu erproben. Die Besuchsschule hat insbesondere die Aufgabe, die erziehungs- und unterrichtspraktische Ausbildung im Hinblick auf die Schulwirklichkeit zu ergänzen und zu festigen.
-(6) Die Übungsvolksschule ist als vierklassige Volksschule für die erste bis vierte Schulstufe zu führen; sie kann auch eine Vorschulstufe umfassen. Die Zahl der Schüler in einer Klasse der Übungsvolksschule darf 30 nicht übersteigen. Insoweit die Ausführungsgesetzgebung des Landes, in dem die Pädagogische Akademie ihren Standort hat, für Volksschulen keine Trennung des Unterrichtes in Leibesübungen nach Geschlechtern vorsieht (§ 8a Abs. 3 lit. a), kann der Leiter der Pädagogischen Akademie den gemeinsamen Unterricht von Knaben und Mädchen in Leibesübungen an der Übungsvolksschule vorsehen.
+(6) Die Übungsvolksschule ist als vierklassige Volksschule für die erste bis vierte Schulstufe zu führen; sie kann auch eine Vorschulstufe umfassen. Die Zahl der Schüler in einer Klasse der Übungsvolksschule darf 30 nicht übersteigen. Insoweit die Ausführungsgesetzgebung des Landes, in dem die Pädagogische Akademie ihren Standort hat, für Volksschulen keine Trennung des Unterrichtes in Bewegung und Sport nach Geschlechtern vorsieht (§ 8a Abs. 3 lit. a), kann der Leiter der Pädagogischen Akademie den gemeinsamen Unterricht von Knaben und Mädchen in Bewegung und Sport an der Übungsvolksschule vorsehen.
 (7) Die Übungshauptschule umfaßt vier Schulstufen. Jeder Schulstufe hat eine Klasse zu entsprechen. Die Schüler einer Schulstufe sind in den Pflichtgegenständen Deutsch, Mathematik und lebende Fremdsprache entsprechend der Einstufung in die Leistungsgruppen nach Möglichkeit in Schülergruppen, in den übrigen Unterrichtsgegenständen ohne Berücksichtigung ihrer Leistungsfähigkeit in Klassen zusammenzufassen. Die Zahl der Schüler in einer Klasse der Übungshauptschule darf 30 nicht übersteigen.
 (8) Eine Übungssonderschule hat eine mindestens dreiklassige Allgemeine Sonderschule sowie mindestens eine Klasse für mehrfach behinderte Kinder zu umfassen. Die Zahl der Schüler in einer Klasse einer Übungssonderschule darf höchstens 15 betragen, in Klassen mit mehrfach behinderten Kindern höchstens 10.
 (8a) Übungsschulen können auch als ganztägige Schulen geführt werden.
+(8b) In den Schuljahren 2006/07 und 2007/08 können in Übungsvolksschulen Sprachförderkurse geführt werden. Sprachförderkurse dauern höchstens ein Unterrichtsjahr und können auch schulstufenübergreifend geführt werden. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen. § 9 Abs. 4 und § 10 Abs. 5 sind anzuwenden.
 (9) An den Pädagogischen Akademien sind Studienbibliotheken einzurichten, die der Lehrerausbildung und der Lehrerfortbildung zu dienen haben.
 (10) (Anm.: aufgehoben durch BGBl. I Nr. 96/1999)
 
@@ -1450,7 +1451,7 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 ## § 132a
 <!-- {"label":"§ 132a","id":"NOR40067221","since":"2006-09-01"} -->
 
-§ 132a. Auf Lehrgänge, Kurse und Speziallehrgänge, die vor dem 1. September 1998 begonnen wurden, finden die Bestimmungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 20/1998 Anwendung.
+§ 132a. Auf Studiengänge an Akademien für Sozialarbeit, die vor dem 1. September 2006 begonnen wurden, finden die Bestimmungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 91/2005 Anwendung.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40019393","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
