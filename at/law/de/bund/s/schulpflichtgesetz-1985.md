@@ -42,23 +42,13 @@ language_status: "official"
 § 4. Unter den in den §§ 5 bis 10 genannten Schulen sind öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schulen zu verstehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12127944","since":"1999-09-01","amended_by":"BGBl. I Nr. 134/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40074678","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
-Schulbesuch in den einzelnen Schuljahren
-§ 5. (1) Die allgemeine Schulpflicht wird durch den Besuch von
-allgemeinbildenden Pflichtschulen der nachstehend angeführten
-Schularten erfüllt:
-- 1. in den ersten vier Schuljahren der allgemeinen Schulpflicht durch den Besuch einer Volksschule;
-- 2. im 5. bis 8. Schuljahr der allgemeinen Schulpflicht
-  - a) durch den Besuch einer Volksschule oder
-  - b) durch den Besuch einer Hauptschule;
-- 3. im 9. Schuljahr der allgemeinen Schulpflicht
-  - a) durch den Besuch einer Polytechnischen Schule oder
-  - b) durch den Weiterbesuch einer Volks- oder Hauptschule;
-- 4. in allen Schuljahren erforderlichenfalls durch den Besuch einer Sonderschule.
+**Schulbesuch in den einzelnen Schuljahren**
+§ 5. (1) Die allgemeine Schulpflicht ist durch den Besuch von allgemein bildenden Pflichtschulen sowie von mittleren oder höheren Schulen (einschließlich der land- und forstwirtschaftlichen Fachschulen und der höheren land- und forstwirtschaftlichen Lehranstalten) zu erfüllen.
 (2) Schüler, die dem Pflichtsprengel einer Hauptschule angehören und den schulrechtlichen Aufnahmsbedingungen für diese Hauptschule genügen, können die allgemeine Schulpflicht im 5. bis 8. Schuljahr nicht durch den Besuch einer Volksschule erfüllen.
-(3) Ab dem 5. Schuljahr kann die allgemeine Schulpflicht auch durch den Besuch einer allgemeinbildenden höheren Schule, im 9. Schuljahr auch durch den Besuch einer berufsbildenden mittleren Schule (einschließlich der land- und forstwirtschaftlichen Fachschulen) oder einer berufsbildenden höheren Schule (einschließlich der höheren land- und forstwirtschaftlichen Lehranstalten) erfüllt werden.
-(4) Schüler von allgemeinen Schulen, die die 9. Schulstufe vor Erfüllung der allgemeinen Schulpflicht erfolgreich abgeschlossen haben, sind verpflichtet, die allgemeine Schulpflicht an einer mittleren oder höheren Schule zu erfüllen. Sie sind bei Anwendung des § 5 Abs. 4 des Schulunterrichtsgesetzes bevorzugt zu reihen. Schüler von Sonderschulen, die die 9. Schulstufe als Berufsvorbereitungsjahr vor Erfüllung der allgemeinen Schulpflicht erfolgreich abgeschlossen haben, sind verpflichtet, das 9. Jahr der allgemeinen Schulpflicht an einer Polytechnischen Schule oder, bei Erfüllung der Aufnahmsvoraussetzungen, an einer mittleren oder höheren Schule zu erfüllen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 20/2006)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 20/2006)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40074679","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
@@ -73,7 +63,7 @@ Schularten erfüllt:
 (3) Die Frist für die Schülereinschreibung, die spätestens fünf Monate vor Beginn der Hauptferien zu enden hat, und die bei der Schülereinschreibung vorzulegenden Personalurkunden sind vom Landesschulrat nach den örtlichen Erfordernissen durch Verordnung festzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40074680","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 7","id":"NOR40074681","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Vorzeitiger Besuch der Volksschule
 § 7. (1) Kinder, die noch nicht schulpflichtig sind, sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten zum Anfang des Schuljahres in die erste Schulstufe aufzunehmen, wenn sie bis zum Ende des laufenden Kalenderjahres das sechste Lebensjahr vollenden und schulreif sind.
@@ -165,16 +155,13 @@ Schulbesuch und Fernbleiben vom Unterricht
 (4) Gegen die Entscheidungen des Bezirksschulrates gemäß Abs. 1 und 3 ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40187221","since":"1999-09-01","amended_by":"BGBl. Nr. 513/1993"} -->
+<!-- {"label":"§ 15","id":"NOR40074682","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **D. Befreiung von der allgemeinen Schulpflicht**
-**Befreiung eines Kindes von der allgemeinen Schulpflicht wegen Schulunfähigkeit**
-§ 15. (1) Schulunfähige Kinder sind von der allmeinen (Anm.: richtig: allgemeinen) Schulpflicht zu befreien, solange die Schulunfähigkeit dauert.
-(2) Schulunfähigkeit liegt vor, wenn medizinische Gründe einen Schulbesuch ausschließen, nach einem angemessenen Beobachtungszeitraum mit besonderer Förderung kein Entwicklungsfortschritt feststellbar ist oder der Schulbesuch eine unzumutbare Belastung für das Kind darstellen würde.
-(3) Auf das Verfahren zur Feststellung der Schulunfähigkeit ist § 8 mit der Maßgabe anzuwenden, daß an die Stelle der Feststellung des sonderpädagogischen Förderbedarfes die Feststellung der Schulunfähigkeit tritt und eine Beobachtung gemäß Abs. 2 und 3 nur an einer Sonderschule (Sonderschulklasse) mit Fördermöglichkeiten für schwerstbehinderte Kinder zulässig ist.
-(4) Anläßlich der Feststellung der Schulunfähigkeit hat der Bezirksschulrat die Eltern des betroffenen Kindes darüber zu beraten, welche sonderpädagogische Fördermöglichkeiten außerhalb des Schulwesens bestehen, auch im Hinblick auf ein allfälliges Erreichen der Schulfähigkeit.
-(Anm.: Abs. 5 und 6 aufgehoben durch BGBl. Nr. 513/1993)
-(7) Die Zeit, während deren ein schulpflichtig gewordenes Kind von der allgemeinen Schulpflicht befreit war, ist in die Dauer der allgemeinen Schulpflicht (§ 3) einzurechnen.
+**Befreiung schulpflichtiger Kinder vom Schulbesuch**
+§ 15. (1) Sofern medizinische Gründe dem Besuch der Schule entgegenstehen oder dieser dadurch zu einer für den Schüler unzumutbaren Belastung würde, ist der Schüler für die unumgänglich notwendige Dauer vom Besuch der Schule zu befreien.
+(2) Bei einer voraussichtlich über die Dauer eines Semesters hinausgehenden Zeit der Befreiung gemäß Abs. 1 hat der Bezirksschulrat die Eltern oder sonstigen Erziehungsberechtigten des Kindes darüber zu beraten, welche Fördermöglichkeiten außerhalb der Schule bestehen.
+(3) Auf das Verfahren findet § 8 sinngemäß Anwendung. Gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 20/2006 erfolgte Befreiungen von der allgemeinen Schulpflicht wegen Schulunfähigkeit gelten für die festgestellte Dauer der Befreiung von der allgemeinen Schulpflicht als Befreiungen im Sinne des Abs. 1.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12121414","since":"1985-02-22"} -->
