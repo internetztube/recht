@@ -563,13 +563,13 @@ der Militärluftfahrt.
 (4) Die Rechte des Zivilflugplatzhalters, auf dessen Flugplatz die geplante Maßnahme getroffen werden soll, werden durch die Bestimmungen der Abs. 2 und 3 nicht berührt.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40074822","since":"2006-02-24","amended_by":"BGBl. I Nr. 27/2006"} -->
+<!-- {"label":"§ 62","id":"NOR40081280","since":"2006-09-01","amended_by":"BGBl. I Nr. 149/2006"} -->
 
 Benützung von Militärflugplätzen für Zwecke der Zivilluftfahrt
 § 62. (1) Der Bundesminister für Landesverteidigung kann auf Antrag die Bewilligung für die Benützung von Militärflugplätzen durch Zivilluftfahrzeuge oder für die Errichtung von ständigen Einrichtungen für Zwecke der Zivilluftfahrt auf Militärflugplätzen erteilen, wenn keine Interessen der Landesverteidigung entgegenstehen.
 (2) Bewilligungen gemäß Abs. 1 haben die im Interesse der Landesverteidigung und der Sicherheit der Luftfahrt erforderlichen Bedingungen, Auflagen und Befristungen zu enthalten und sind zu widerrufen, wenn eine der Bewilligungsvoraussetzungen nicht oder nicht mehr gegeben ist oder gegen Auflagen verstoßen worden ist.
 (3) Soll im Rahmen der Benützung von Militärflugplätzen für Zwecke der Zivilluftfahrt internationaler Luftverkehr mit den hiefür erforderlichen ständigen Einrichtungen betrieben werden, dann ist vor Erteilung der Bewilligungen gemäß Abs. 1 mit dem Bundesminister für Verkehr, Innovation und Technologie das Einvernehmen herzustellen. Dasselbe gilt für jede Änderung oder den Widerruf dieser Bewilligungen.
-(4) Im Falle der Benützung eines Militärflugplatzes gemäß Abs. 3 sind die §§ 63, 64, 66, 74 bis 75, 80a, 134a, 135 Abs. 2 und 3, 136 Abs. 1 und 142 anzuwenden, jedoch mit der Maßgabe, dass
+(4) Im Falle der Benützung eines Militärflugplatzes gemäß Abs. 3 sind die §§ 63, 64, 66, 74 bis 75, 80a, 134a, 135 Abs. 2 und 3, 136 Abs. 1, 142 und 145b anzuwenden, jedoch mit der Maßgabe, dass
 - 1. zur Erteilung der in diesen Bestimmungen normierten Bewilligungen, Untersagungen und Widerrufe der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Landesverteidigung zuständig ist und
 - 2. an die Stelle des Zivilflugplatzhalters der Inhaber der Bewilligung gemäß Abs. 1 tritt.
 (5) Für eine nicht im Interesse der Landesverteidigung gelegene Benützung von Militärflugplätzen hat der Bundesminister für Landesverteidigung dem Luftfahrzeughalter oder demjenigen, der den Militärflugplatz benützt, Gebühren für die Bereitstellung von Leistungen vorzuschreiben. Dies gilt nicht für den Fall einer Benützung gemäß Abs. 3. Der Bundesminister für Landesverteidigung hat entsprechende Kostensätze durch Verordnung festzulegen.
@@ -1466,6 +1466,16 @@ und für Zivilluftfahrzeuge des Bundes, die zur Aufrechterhaltung der öffentlic
 
 Identifizierungsflüge
 § 145a. Flüge mit Militärluftfahrzeugen zur Identifizierung von Luftfahrzeugen, die im Verdacht stehen, die österreichische Lufthoheit zu verletzen, sind von der Flugsicherung mit Vorrang zu behandeln.
+
+## § 145b
+<!-- {"label":"§ 145b","id":"NOR40081281","since":"2006-09-01","amended_by":"BGBl. I Nr. 149/2006"} -->
+
+**Vorhaben gemäß dem Umweltverträglichkeitsprüfungsgesetz**
+§ 145b. (1) Für Vorhaben, die Flughäfen (§ 64) betreffen und die einer Genehmigung nach dem Umweltverträglichkeitsprüfungsgesetz 2000 (UVP-G 2000), BGBl. Nr. 697/1993, bedürfen, gelten ergänzend zu den Bestimmungen des UVP-G 2000 die nachstehenden Bestimmungen.
+(2) Die Vorsorge gegen durch das Vorhaben bedingte Beeinträchtigungen von Nachbarn kann auch dadurch erfolgen, dass vom Zivilflugplatzhalter auf fremden Grundstücken mit Zustimmung des Eigentümers oder des sonst Berechtigten geeignete objektseitige Maßnahmen, wie insbesondere Baumaßnahmen an Gebäuden, gesetzt werden. Die Maßnahmen sind nur bei jenen Gebäuden zu setzen, für die im Zeitpunkt der Kundmachung gemäß § 9 UVP-G 2000 eine rechtskräftige Baubewilligung vorliegt. Bei Beeinträchtigungen von durch das Vorhaben bedingtem Fluglärm sind jene Maßnahmen zu setzen, die mit Verordnung gemäß Abs. 4 festgelegt worden sind. Wird die Zustimmung verweigert, ist der Nachbar so zu behandeln, als wären die Maßnahmen gesetzt worden.
+(3) Für die Beurteilung von durch das Vorhaben bedingtem Fluglärm hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach Maßgabe der Erfordernisse des Lärmschutzes mit Verordnung Immissionsschwellenwerte und die Art und Weise der Berechnung dieser Lärmindizes festzulegen. Werden diese Immissionsschwellenwerte überschritten, sind geeignete objektseitige Maßnahmen bei jenen Wohneinheiten zu setzen, für die im Zeitpunkt der Kundmachung gemäß § 9 UVP-G 2000 eine rechtskräftige Baubewilligung vorliegt.
+(4) Geeignete objektseitige Maßnahmen im Sinne des Abs. 3 sind Schallschutzmaßnahmen für Räumlichkeiten, die zumindest überwiegend Wohn- und Schlafzwecken dienen. Diese Maßnahmen sind mit Verordnung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach Maßgabe der Erfordernisse des Lärmschutzes festzulegen.
+(5) Für die Berechnung der Immissionen sind der genehmigte Ist-Zustand zum Prognosezeitpunkt (Nullszenario) und der durch das Vorhaben geänderte Zustand zum Prognosezeitpunkt (Planszenario) heranzuziehen. Diesen Szenarien ist der Betrieb im Prognosezeitpunkt zugrunde zu legen, wobei mittel- und langfristige technische und betriebliche Entwicklungen zu berücksichtigen sind. Der Prognosezeitpunkt muss mindestens 10 Jahre nach Antragstellung liegen.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40078304","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
