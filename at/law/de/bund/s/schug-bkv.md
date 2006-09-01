@@ -43,7 +43,7 @@ language_status: "official"
 - 4. unter Unterricht unter Einbeziehung von Formen des Fernunterrichtes das selbständige Erarbeiten von Lerninhalten durch die Studierenden in Individualphasen sowie das gemeinsame Erarbeiten von Lerninhalten im Klassenverband (Sozialphasen).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12126931","since":"1997-03-01"} -->
+<!-- {"label":"§ 5","id":"NOR40078433","since":"2006-09-01","amended_by":"BGBl. I Nr. 90/2006"} -->
 
 **2. ABSCHNITT**
 **Aufnahme in die Schule**
@@ -298,11 +298,11 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (2) Über die Nichtberechtigung zum Aufsteigen hat der Schulleiter schriftlich zu entscheiden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12126953","since":"1997-03-01"} -->
+<!-- {"label":"§ 27","id":"NOR40067441","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
 **Erfolgreicher Abschluß des letzten Semesters**
 § 27. (1) Das letzte Semester einer Ausbildung ist erfolgreich abgeschlossen, wenn die Leistungen des Studierenden in allen Pflichtgegenständen der gesamten Ausbildung positiv beurteilt worden sind.
-(2) Wenn ein Studierender an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Kindergartenpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung mehr als das Vierfache der wöchentlichen Stundenzahl eines Pflichtgegenstandes in einem Semester ohne eigenes Verschulden versäumt, ist ihm Gelegenheit zu geben, die in diesem Pflichtgegenstand geforderten Kenntnisse und Fertigkeiten durch ein Kolloquium nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Bei Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen des Kolloquiums ist der Studierende in diesem Pflichtgegenstand für das betreffende Semester nicht zu beurteilen.
+(2) Wenn ein Studierender an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Kindergartenpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Vierfache der wöchentlichen Stundenzahl eines Pflichtgegenstandes in einem Semester ohne eigenes Verschulden versäumt, ist ihm Gelegenheit zu geben, die in diesem Pflichtgegenstand geforderten Kenntnisse und Fertigkeiten durch ein Kolloquium nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Bei Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen des Kolloquiums ist der Studierende in diesem Pflichtgegenstand für das betreffende Semester nicht zu beurteilen.
 (3) Über den nicht erfolgreichen Abschluß des letzten Semesters hat der Schulleiter schriftlich zu entscheiden, sofern der Studierende nicht gemäß § 36 Abs. 1 zur abschließenden Prüfung zugelassen wird.
 
 ## § 28
