@@ -42,7 +42,7 @@ Geltungsbereich
 (2) Die auf eine Jahresgliederung von Schularten (Klassen, Jahrgänge) abstellenden Bestimmungen dieses Bundesgesetzes finden für in Semester gegliederte Sonderformen sinngemäß Anwendung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40019394","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40074685","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 2. ABSCHNITT
 AUFNAHME IN DIE SCHULE
@@ -138,14 +138,14 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 (5) Bei Bildung von Schülergruppen und an ganztägigen Schulformen bei der Bildung von Gruppen im Betreuungsteil hat der Schulleiter die in Betracht kommenden Schüler in die einzelnen Gruppen einzuteilen (Gruppenbildung). Ferner hat der Schulleiter den einzelnen Schülergruppen unter sinngemäßer Anwendung der Abs. 2 und 3 die erforderlichen Lehrer, den einzelnen Gruppen im Betreuungsteil ganztägiger Schulformen Lehrer oder - ausgenommen die gegenstandsbezogene Lernzeit - Erzieher zuzuweisen. Die Zuweisung der Lehrer und Erzieher an die einzelnen Gruppen ist der Schulbehörde erster Instanz schriftlich zur Kenntnis zu bringen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12126555","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40074688","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Stundenplan
 § 10. (1) Der Schulleiter hat für jede Klasse innerhalb der ersten drei Wochen des Schuljahres, an Berufsschulen innerhalb der ersten beiden Schultage einer Klasse, einen Plan über die für die Unterrichtsarbeit zweckmäßige Aufteilung der lehrplanmäßig vorgesehenen Unterrichtsgegenstände auf die einzelnen Unterrichtsstunden (Stundenplan) in geeigneter Weise kundzumachen. Der Stundenplan und jede nicht nur vorübergehende Änderung desselben sind der Schulbehörde erster Instanz schriftlich zur Kenntnis zu bringen.
 (2) Der Schulleiter hat, wenn dies aus didaktischen oder anderen wichtigen Gründen (zB bei Verhinderung eines Lehrers) erforderlich ist, vorübergehende Änderungen des Stundenplanes anzuordnen (Stundentausch, Fachsupplierung, Supplierung, Entfall von Unterrichtsstunden). Die Schüler sind von jeder Änderung des Stundenplanes rechtzeitig in Kenntnis zu setzen. Wenn der Entfall von Unterrichtsstunden vom Schulleiter angeordnet werden muß, hat er für die Beaufsichtigung der Schüler bis zum stundenplanmäßig vorgesehenen Unterrichtsende zu sorgen, soweit eine Gefährdung der Schüler durch ein vorzeitiges Unterrichtsende zu befürchten ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40074689","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 11","id":"NOR40074690","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Pflichtgegenstände und verbindliche Übungen
 § 11. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Schüler zwischen diesen zu wählen. Die Wahl hat anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen. Erfolgt innerhalb dieser Fristen keine Wahl, so hat der Schulleiter dem Schüler nach dessen Anhörung einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt für alle Schulstufen, in welchen der Pflichtgegenstand lehrplanmäßig geführt wird. An der Polytechnischen Schule ist die Frist für die Wahl alternativer Pflichtgegenstände innerhalb der ersten zehn Wochen des Unterrichtsjahres festzulegen und kann der Wahl eine Orientierungsphase von längstens acht Wochen vorgelagert werden.
@@ -161,7 +161,7 @@ Pflichtgegenstände und verbindliche Übungen
 (10) Macht ein Schüler glaubhaft, daß er ein vorgeschriebenes Pflichtpraktikum oder Praktikum nicht zurücklegen kann, weil keine derartige Praxismöglichkeit bestand, oder weist er nach, daß er an der Zurücklegung aus unvorhersehbaren oder unabwendbaren Gründen verhindert war, so entfällt für ihn die Verpflichtung zur Zurücklegung des Pflichtpraktikums bzw. Praktikums.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40079571","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40079572","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 Freigegenstände, unverbindliche Übungen und
 Förderunterricht
@@ -276,9 +276,9 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (5) Innerhalb der Grundstufe I der Volksschule und der nach dem Lehrplan der Volksschule geführten Sonderschule sowie weiters innerhalb der ersten drei Schulstufen der Allgemeinen Sonderschule sind die Schüler berechtigt, während des Unterrichtsjahres in die nächsthöhere oder nächstniedrigere Schulstufe zu wechseln, wenn dadurch der Lernsituation des Schülers eher entsprochen wird und eine Unter- oder Überforderung in körperlicher oder geistiger Hinsicht nicht zu befürchten ist. Über den Wechsel von Schulstufen während des Unterrichtsjahres hat die Schulkonferenz auf Antrag der Erziehungsberechtigten oder des Klassenlehrers zu entscheiden. Diese Entscheidung ist den Erziehungsberechtigten unverzüglich unter Angabe der Gründe und der Rechtsmittelbelehrung bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40019404","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40067428","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Leistungsbeurteilung
+**Leistungsbeurteilung**
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
 (2) Für die Beurteilung der Leistungen der Schüler sind folgende Beurteilungsstufen (Noten) zu verwenden: Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5). In der 1. und 2. Schulstufe der Volksschule und der Sonderschule kann das Klassenforum oder das Schulforum beschließen, daß der Beurteilung der Leistungen durch Noten eine Leistungsbeschreibung hinzuzufügen ist.
 (3) Durch die Noten ist die Selbständigkeit der Arbeit, die Erfassung und die Anwendung des Lehrstoffes, die Durchführung der Aufgaben und die Eigenständigkeit des Schülers zu beurteilen.
@@ -286,7 +286,7 @@ Leistungsbeurteilung
 (5) Das Verhalten des Schülers in der Schule (§ 21) darf in die Leistungsbeurteilung nicht einbezogen werden.
 (6) Schüler, die wegen einer körperlichen Behinderung eine entsprechende Leistung nicht erbringen können oder durch die Leistungsfeststellung gesundheitlich gefährdet wären, sind entsprechend den Forderungen des Lehrplanes unter Bedachtnahme auf den wegen der körperlichen Behinderung bzw. gesundheitlichen Gefährdung erreichbaren Stand des Unterrichtserfolges zu beurteilen, soweit die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird.
 (7) Der zuständige Bundesminister hat durch Verordnung zu bestimmen, bei welchen Pflichtgegenständen die äußere Form der Arbeit einen wesentlichen Bestandteil der Leistung darstellt und bei der Leistungsbeurteilung mit zu berücksichtigen ist.
-(8) Bei der Beurteilung der Leistungen eines Schülers in Musikerziehung, Bildnerischer Erziehung und Werkerziehung (Technisches Werken, Textiles Werken) sowie Leibesübungen sind mangelnde Anlagen und mangelnde körperliche Fähigkeiten bei erwiesenem Leistungswillen zugunsten des Schülers zu berücksichtigen. Dieser Absatz gilt insoweit nicht, als einer der genannten Gegenstände für die Aufgabe einer Schulart von besonderer Bedeutung ist.
+(8) Bei der Beurteilung der Leistungen eines Schülers in Musikerziehung, Bildnerischer Erziehung und Werkerziehung (Technisches Werken, Textiles Werken) sowie Bewegung und Sport sind mangelnde Anlagen und mangelnde körperliche Fähigkeiten bei erwiesenem Leistungswillen zugunsten des Schülers zu berücksichtigen. Dieser Absatz gilt insoweit nicht, als einer der genannten Gegenstände für die Aufgabe einer Schulart von besonderer Bedeutung ist.
 (9) Die Leistungen von Schulpflichtigen, die gemäß § 4 Abs. 2 wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen worden sind, sind unter Berücksichtigung ihrer Sprachschwierigkeiten zu beurteilen.
 (10) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben der einzelnen Schularten und nach der Art der einzelnen Unterrichtsgegenstände nähere Bestimmungen für den Aufbau und die Durchführung von Leistungsfeststellungen und die Beurteilung der Leistungen der Schüler zu erlassen.
 (11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer schriftlichen oder graphischen Leistungsfeststellung mit „Nicht genügend” zu beurteilen sind, so ist sie mit neuer Aufgabenstellung ein Mal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Falle jene Leistungsfeststellung heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat.
@@ -294,7 +294,7 @@ Leistungsbeurteilung
 (13) Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes, verbindliche und unverbindliche Übungen sowie therapeutische und funktionelle Übungen sowie Kurse im Zusammenhang mit der Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 2 und 3 des Schulpflichtgesetzes 1985) sind nicht zu beurteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40059766","since":"2005-01-01","amended_by":"BGBl. I Nr. 172/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40079573","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 Information der Erziehungsberechtigten und der Lehrberechtigten
 § 19. (1) Die Erziehungsberechtigten sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten - ausgenommen an Berufsschulen - durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -310,7 +310,7 @@ Information der Erziehungsberechtigten und der Lehrberechtigten
 (9) Ist ein Fernbleiben des Schülers vom Unterricht in besonderer Weise gegeben, ist mit den Erziehungsberechtigten Verbindung aufzunehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40074695","since":"2006-06-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40074696","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Leistungsbeurteilung für eine Schulstufe
 § 20. (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen (§ 18) zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
@@ -334,7 +334,7 @@ Leistungsbeurteilung für eine Schulstufe
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40019409","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40074697","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung
 § 22. (1) Am Ende eines jeden Unterrichtsjahres, bei lehrgangsmäßigen Berufsschulen am Ende des Lehrganges, ist dem Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen, soweit in Abs. 8 nicht anderes bestimmt ist.
@@ -399,7 +399,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit "Nicht genügend" gemäß Z 1
 (2) Wenn nicht schulpflichtige außerordentliche Schüler innerhalb der ersten beiden Monate beantragen, daß ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden, sind die §§ 17 bis 21 und § 23 sinngemäß anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40019411","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40074699","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 6. ABSCHNITT
 AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN
@@ -478,12 +478,11 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 § 30a. Für den Übertritt von Schülern allgemeinbildender höherer Schulen in die nächsthöhere Stufe einer anderen Form gilt § 29 mit der Maßgabe, daß bei der Anwendung des Abs. 5 Freigegenstände Pflichtgegenständen gleichgestellt sind und eine Aufnahmsprüfung in Werkerziehung (einschließlich Technisches Werken und Textiles Werken) dann entfällt, wenn keiner dieser Pflichtgegenstände in einer höheren Stufe der angestrebten Form als Pflichtgegenstand zu besuchen ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12121774","since":"1988-09-01","amended_by":"BGBl. Nr. 229/1988"} -->
+<!-- {"label":"§ 31","id":"NOR40067435","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
-Übertritt von Schülern mittlerer berufsbildender Schulen in höhere
-berufsbildende Schulen
+**Übertritt von Schülern mittlerer berufsbildender Schulen in höhere berufsbildende Schulen**
 § 31. (1) Für den Übertritt von Schülern mittlerer berufsbildender Schulen in die nächsthöhere Stufe einer berufsbildenden höheren Schule vergleichbarer Schulart (Fachrichtung) gilt § 29 mit der Maßgabe, daß bei der Anwendung des Abs. 5 Freigegenstände Pflichtgegenständen gleichgestellt sind.
-(2) Der Übertritt von einer mittleren berufsbildenden Schule in eine höhere berufsbildende Schule vergleichbarer Schulart (Fachrichtung) kann auch nach Abschluß des 1. Semesters der 1. Stufe der berufsbildenden mittleren Schule erfolgen, wenn die Schulnachricht in den allgemeinbildenden Pflichtgegenständen (ausgenommen Leibesübungen) und in den fachtheoretischen Pflichtgegenständen keine schlechtere Beurteilung als „Befriedigend'' enthält und die Pflichtgegenstände hinsichtlich des Umfanges annähernd dem Umfang der in der höheren Lehranstalt vorgesehenen Pflichtgegenstände entsprechen. Sofern Pflichtgegenstände des I. Jahrganges der höheren berufsbildenden Schule in der 1. Klasse der berufsbildenden mittleren Schule nicht geführt werden, sind einschlägige Freigegenstände, die der Schüler besucht hat, Pflichtgegenständen gleichgestellt.
+(2) Der Übertritt von einer mittleren berufsbildenden Schule in eine höhere berufsbildende Schule vergleichbarer Schulart (Fachrichtung) kann auch nach Abschluß des 1. Semesters der 1. Stufe der berufsbildenden mittleren Schule erfolgen, wenn die Schulnachricht in den allgemeinbildenden Pflichtgegenständen (ausgenommen Bewegung und Sport) und in den fachtheoretischen Pflichtgegenständen keine schlechtere Beurteilung als „Befriedigend“ enthält und die Pflichtgegenstände hinsichtlich des Umfanges annähernd dem Umfang der in der höheren Lehranstalt vorgesehenen Pflichtgegenstände entsprechen. Sofern Pflichtgegenstände des I. Jahrganges der höheren berufsbildenden Schule in der 1. Klasse der berufsbildenden mittleren Schule nicht geführt werden, sind einschlägige Freigegenstände, die der Schüler besucht hat, Pflichtgegenständen gleichgestellt.
 
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR40067437","since":"2005-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
@@ -514,7 +513,7 @@ berufsbildende Schulen
 (BGBl. Nr. 367/1982, Art. I Z 31)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40042637","since":"2003-09-01","amended_by":"BGBl. I Nr. 56/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40074703","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 7. ABSCHNITT
 HÖCHSTDAUER UND BEENDIGUNG DES
@@ -593,7 +592,7 @@ Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer Ferialpraxis e
 (3) Die Schulbehörde erster Instanz hat unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse die konkreten Prüfungstermine für die Vor- und die Hauptprüfung festzulegen.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR12128674","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 36a","id":"NOR40074704","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Zulassung zur Prüfung
 § 36a. (1) Zur Ablegung der Hauptprüfung sind alle Prüfungskandidaten berechtigt, die die letzte lehrplanmäßig vorgesehene Schulstufe erfolgreich abgeschlossen haben; im Falle des § 25 Abs. 1 letzter Satz ist der Prüfungskandidat berechtigt, im Rahmen der abschließenden Prüfung eine Prüfung (Jahresprüfung) aus dem mit „Nicht genügend'' beurteilten Pflichtgegenstand abzulegen. Weiters sind zur Ablegung der Hauptprüfung jene Prüfungskandidaten berechtigt, die die letzte lehrplanmäßig vorgesehene Schulstufe nicht erfolgreich abgeschlossen haben und in dieser Schulstufe in höchstens einem Pflichtgegenstand nicht oder mit „Nicht genügend'' beurteilt worden sind; diesfalls hat der Prüfungskandidat im Rahmen der abschließenden Prüfung eine Prüfung (Jahresprüfung) aus dem betreffenden Pflichtgegenstand abzulegen. Sofern die folgenden Bestimmungen nicht anderes anordnen, finden auf die Durchführung von Jahresprüfungen § 37 Abs. 1, 3 und 7 sowie § 40 sinngemäß Anwendung. Die Jahresprüfung ist insoweit nicht abzulegen, als der betreffende Pflichtgegenstand ein Prüfungsgebiet der Hauptprüfung bildet.
@@ -852,7 +851,7 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (8) An ganztägigen Schulformen, in denen ein Lehrer oder Erzieher zur Unterstützung des Schulleiters bezüglich des Betreuungsteiles bestellt wird (Leiter des Betreuungsteiles), obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit diesem Bereich der Schule stehen; die diesem Lehrer einzeln obliegenden Pflichten können generell durch Dienstanweisung des zuständigen Bundesministers oder im Einzelfall durch den Schulleiter festgelegt werden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40019425","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 57","id":"NOR40074706","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Lehrerkonferenzen
 § 57. (1) Lehrerkonferenzen sind die Schulkonferenz, die Abteilungskonferenz, die Werkstättenlehrer(Bauhoflehrer)konferenz und die Klassenkonferenz.
@@ -997,7 +996,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (4) Die Rechte gemäß den Abs. 1 und 2 stehen nur zu, wenn an einer Schule nur ein Elternverein errichtet werden soll oder besteht und sich dessen Wirkungsbereich nur auf diese Schule bezieht; sie stehen ferner zu, wenn sich der Wirkungsbereich des Elternvereines auf mehrere in einem engen örtlichen Zusammenhang stehende Schulen oder der Wirkungsbereich des Elternvereines einer Volks-, Haupt- oder Sonderschule auch auf eine Polytechnische Schule bezieht.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40074707","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 63a","id":"NOR40074708","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 13. ABSCHNITT
 LEHRER, SCHÜLER UND ERZIEHUNGSBERECHTIGTE
@@ -1044,7 +1043,7 @@ Klassen- und Schulforum
 (18) In den Angelegenheiten der Klassenforen, des Schulforums sowie des Ausschusses obliegt die Vertretung des Klassenlehrers oder Klassenvorstandes bei dessen Verhinderung einem für ihn vom Schulleiter zu bestellenden Lehrer und die Vertretung des Schulleiters bei dessen Verhinderung einem von ihm namhaft gemachten Lehrer. Bei Verhinderung eines Klassenelternvertreters ist dieser von seinem Stellvertreter zu vertreten. Ein Mitglied, das im Sinne des § 7 AVG befangen ist, gilt als verhindert. Ein Klassenlehrer (Klassenvorstand), der gleichzeitig Klassenelternvertreter ist, gilt in seiner Funktion als Klassenelternvertreter bei Sitzungen des Schulforums als verhindert. Erziehungsberechtigte, die für mehr als eine Klasse Klassenelternvertreter sind, dürfen in den Sitzungen des Schulforums diese Funktion nur bezüglich einer Klasse ausüben. Hinsichtlich der anderen zu vertretenden Klasse(n) gilt der Klassenelternvertreter als verhindert.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40074709","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 64","id":"NOR40074710","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Schulgemeinschaftsausschuß
 § 64. (1) In den Polytechnischen Schulen, in den Sonderschulen, die nach dem Lehrplan der Polytechnischen Schule geführt werden, in den Berufsschulen und in den mittleren und höheren Schulen ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -1181,7 +1180,7 @@ Z 1 des Land- und forstwirtschaftlichen Bundesschulgesetzes),
 - f) die Rechtsmittelbelehrung, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40019433","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 71","id":"NOR40074712","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 Berufung
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (nach Maßgabe der technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
