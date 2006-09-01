@@ -1923,7 +1923,7 @@ L 2a 2, die als Besuchsschullehrer an Volksschulen ganzjährig mit der Erteilung
   - a) an Hauptschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts im Umfang des Unterrichts an Übungsschulen betraut sind,
   - b) als Übungsschullehrer an Pädagogischen Akademien oder als Religionslehrer an Übungsschulen der Religionspädagogischen Akademien verwendet werden,
   - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind,
-- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in den im Rahmen der Hauptschullehrer-Ausbildung vorgesehenenen Gegenständen `Werkerziehung/Textiler Bereich` und `Hauswirtschaft` im Umfang des Unterrichts an Übungsschulen betraut sind,
+- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in den im Rahmen der Hauptschullehrer-Ausbildung vorgesehenen Gegenständen "Textiles Werken" und "Ernährung und Haushalt" oder an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand "Textiles Werken" jeweils im Umfang des Unterrichts an Übungsschulen betraut sind,
 - 5. Lehrern der Verwendungsgruppen
   - a) L 3,
   - b) L 2b 1 und
