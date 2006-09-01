@@ -240,40 +240,46 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 (2) Für die Einreihung bestimmter Waren zur Verwendung als Saatgut (ex Pos. 0701 und 0712 sowie ex Kap. 10 und 12) ist vom Antragsteller als Nachweis eine vom Bundesamt für Ernährungssicherheit bestätigte Einfuhranzeige gemäß Saatgutgesetz 1997 vorzulegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40066465","since":"2006-01-01","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 25","id":"NOR40081669","since":"2006-09-01","amended_by":"BGBl. II Nr. 333/2006"} -->
 
 Abschnitt G
-Gesonderte Feststellung der Einfuhrabgabenfreiheit (§ 87 Abs. 2 ZollR-DG)
-§ 25. (1) Die Feststellung der Einfuhrabgabenfreiheit erfolgt bei nachstehenden Titeln des Kapitels I ZBefrVO mit gesonderter Entscheidung (§ 87 Abs. 1 Z 1 lit. a ZollR-DG):
-- 1. Titel I, soweit der Antrag durch den Beteiligten vor Begründung des gewöhnlichen Wohnsitzes im Anwendungsgebiet gestellt wird;
+Gesonderte Feststellung der Einfuhrabgabenfreiheit (§87 Abs.2 ZollR-DG)
+§25. (1) Die Feststellung der Einfuhrabgabenfreiheit erfolgt bei nachstehenden Titeln des Kapitels I ZBefrVO mit gesonderter Entscheidung (§87 Abs.1 Z1 lit.a ZollR-DG):
+- 1. Titel I, soweit
+  - a) es sich um motorisierte Beförderungsmittel handelt,
+  - b) der Antragsteller
+  - i) vor der Übersiedlung bereits einen Wohnsitz im Zollgebiet der Gemeinschaft hatte, oder
+    - ii) nach der Übersiedlung einen Wohnsitz außerhalb des Zollgebiets der Gemeinschaft beibehält,
+oder
+  - c) der Antrag durch den Beteiligten vor Begründung des gewöhnlichen Wohnsitzes im Anwendungsgebiet gestellt wird;
 - 2. Titel II, III und IV;
 - 3. Titel V, soweit es sich um Waren handelt, deren Gesamtwert pro Sendung die Wertschwelle für die Abgabe einer statistischen Anmeldung in der Einfuhr übersteigt;
 - 4. Titel VIII;
-- 5. Titel XII, soweit es sich um Waren des Anhangs II der ZBefrVO, andere wissenschaftliche Instrumente oder Apparate gem. Art. 52 und 53 ZBefrVO, oder Ausrüstungen für wissenschaftliche Forschung gemäß Art. 59a ZBefrVO handelt;
+- 5. Titel XII, soweit es sich um Waren des Anhangs II der ZBefrVO, andere wissenschaftliche Instrumente oder Apparate gem. Art.52 und 53 ZBefrVO, oder Ausrüstungen für wissenschaftliche Forschung gemäß Art.59a ZBefrVO handelt;
 - 6. Titel XIII, XIVa und XIVb;
 - 7. Titel XVI, soweit es sich um Waren handelt, die zugunsten Behinderter eingeführt werden und nicht im Anhang III der ZBefrVO enthalten sind;
 - 8. Titel XVIII, soweit die Waren an eine von den zuständigen Behörden zum abgabenfreien Empfang derartiger Gegenstände ermächtigte gemeinnützige Vereinigung übermittelt werden, und
 - 9. Titel XXI.
 (2) Sonstige Fälle der Feststellung der Einfuhrabgabenfreiheit mit gesonderter Entscheidung sind:
-- 1. die in § 89 Abs. 1 lit. a ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen, soweit es sich um motorisierte Beförderungsmittel handelt;
-- 2. die in § 89 Abs. 1 lit. b ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen, soweit es sich um Waren im Sinne von Art. 1 Abs. 2 Buchstabe c zweiter Anstrich ZBefrVO, ausgenommen Fahrräder, handelt;
-- 3. die in § 89 Abs. 1 lit. c und in § 90 ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen;
-- 4. die in völkerrechtlichen Verträgen im Sinne von Art. 133 Abs. 1 Buchstabe b ZBefrVO vorgesehenen Einfuhrabgabenbefreiungen;
-- 5. die in völkerrechtlichen Verträgen im Sinne von Art. 133 Abs. 1 Buchstabe c bis g ZBefrVO vorgesehenen Einfuhrabgabenbefreiungen, ausgenommen
+- 1. die in §89 Abs.1 lit.a ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen, soweit es sich um motorisierte Beförderungsmittel handelt;
+- 2. die in §89 Abs.1 lit.b ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen, soweit es sich um Waren im Sinne von Art.1 Abs.2 Buchstabe c zweiter Anstrich ZBefrVO, ausgenommen Fahrräder, handelt;
+- 3. die in §89 Abs.1 lit.c und in §90 ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen;
+- 4. die in völkerrechtlichen Verträgen im Sinne von Art.133 Abs.1 Buchstabe b ZBefrVO vorgesehenen Einfuhrabgabenbefreiungen;
+- 5. die in völkerrechtlichen Verträgen im Sinne von Art.133 Abs.1 Buchstabe c bis g ZBefrVO vorgesehenen Einfuhrabgabenbefreiungen, ausgenommen
   - a) Buchstabe e bei Waren zum Ge- oder Verbrauch bei Elementarereignissen oder Unglücksfällen oder im Rahmen von Übungen für solche Fälle;
   - b) Buchstabe f, und
-  - c) Buchstabe g, soweit es sich um Waren im Sinne von § 91 Abs. 1 ZollR-DG handelt.
-- 6. die in internationalen Vereinbarungen im Sinne von Art. 133 Abs. 2 ZBefrVO oder in anderen völkerrechtlichen Verträgen vorgesehenen Einfuhrabgabenbefreiungen.
+  - c) Buchstabe g, soweit es sich um Waren im Sinne von §91 Abs.1 ZollR-DG handelt.
+- 6. die in internationalen Vereinbarungen im Sinne von Art.133 Abs.2 ZBefrVO oder in anderen völkerrechtlichen Verträgen vorgesehenen Einfuhrabgabenbefreiungen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40066466","since":"2006-01-01","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 26","id":"NOR40081670","since":"2006-09-01","amended_by":"BGBl. II Nr. 333/2006"} -->
 
-§ 26. (1) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 1 und 4 ist nicht erforderlich für Waren, die zum Verkauf in Commissary shops an zutrittsberechtigte Personen bestimmt sind.
-(2) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 ist nicht erforderlich für Waren zum dienstlichen Gebrauch von internationalen Organisationen mit Sitz im Anwendungsgebiet, ausgenommen motorisierte Beförderungsmittel.
-(3) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 und 6 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch von Angehörigen internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet, denen Einfuhrabgabenfreiheit im Umfang von § 89 Abs. 1 lit. b ZollR-DG zusteht, soweit es sich nicht um Waren im Sinne von Art. 1 Abs. 2 Buchstabe c zweiter Anstrich ZBefrVO, ausgenommen Fahrräder, handelt.
-(4) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch anderer als in Abs. 3 genannter Angehöriger internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet hinsichtlich folgender, in den jeweiligen Amtssitzabkommen enthaltener Befreiungen für:
-- 1. Einrichtungsgegenstände und persönliche Habe (Hausrat im Sinne von Art. 1 Abs. 2 Buchstabe c erster Anstrich bzw. Buchstabe d ZBefrVO) in einem oder mehreren getrennten Transporten innerhalb von 12 Monaten seit dem ersten Dienstantritt,
-- 2. nach Ablauf der in Z 1 genannten Frist notwendige Ergänzungen des Hausrates im Sinne von Z 1.
+§26. (1) Eine gesonderte Entscheidung nach §25 Abs.2 Z1 und 4 ist nicht erforderlich für Waren, die zum Verkauf in Commissary shops an zutrittsberechtigte Personen bestimmt sind.
+(2) Eine gesonderte Entscheidung nach §25 Abs.2 Z4 ist nicht erforderlich für Waren zum dienstlichen Gebrauch von internationalen Organisationen mit Sitz im Anwendungsgebiet, ausgenommen motorisierte Beförderungsmittel.
+(3) Eine gesonderte Entscheidung nach §25 Abs.2 Z4 und 6 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch von Angehörigen internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet, denen Einfuhrabgabenfreiheit im Umfang von §89 Abs.1 lit.b ZollR-DG zusteht, soweit es sich nicht um Waren im Sinne von Art.1 Abs.2 Buchstabe c zweiter Anstrich ZBefrVO, ausgenommen Fahrräder, handelt.
+(4) Eine gesonderte Entscheidung nach §25 Abs.2 Z4 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch anderer als in Abs.3 genannter Angehöriger internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet hinsichtlich folgender, in den jeweiligen Amtssitzabkommen enthaltener Befreiungen für:
+- 1. Einrichtungsgegenstände und persönliche Habe (Hausrat im Sinne von Art.1 Abs.2 Buchstabe c erster Anstrich bzw. Buchstabe d ZBefrVO) in einem oder mehreren getrennten Transporten innerhalb von 12 Monaten seit dem ersten Dienstantritt,
+- 2. nach Ablauf der in Z1 genannten Frist notwendige Ergänzungen des Hausrates im Sinne von Z1, sofern der Gesamtwarenwert je Sendung den Betrag von 350Euro nicht übersteigt.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40051829","since":"2004-05-01"} -->
@@ -308,13 +314,14 @@ Zu § 104 Abs. 1 ZollR-DG
 § 29. Der Sachaufwand zur Bemessung der Barauslagenersätze für die Erteilung von Auskünften nach § 7 Abs. 3 ZollR-DG wird mit 4,3 Euro je aufgewendete angefangene Minute bestimmt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40071590","since":"2005-12-13","amended_by":"BGBl. II Nr. 406/2005"} -->
+<!-- {"label":"§ 30","id":"NOR40081671","since":"2006-09-01","amended_by":"BGBl. II Nr. 333/2006"} -->
 
 Abschnitt I
 Schlussbestimmungen
 § 30. (1) Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 (2) Die Verordnung BGBl. Nr. 1104/1994 idFd BGBl. II Nr. 392/2003 tritt gleichzeitig außer Kraft.
-(3) Bis zum Ablauf des 31. 3. 2006 gelten bei Abfertigungen außerhalb des Amtsplatzes, sofern die Anmeldung außerhalb eines Informatikverfahrens abgegeben wird, die Bestimmungen des § 15 Z 2 und des § 17 Abs. 2 in der Fassung des BGBl. II Nr. 184/2004. Die §§ 25 und 26 der Fassung der Verordnung BGBl. II Nr. 215/2005 treten mit 1. Jänner 2006 in Kraft.
+(3) Bis zum Ablauf des 31. 3. 2006 gelten bei Abfertigungen außerhalb des Amtsplatzes, sofern die Anmeldung außerhalb eines Informatikverfahrens abgegeben wird, die Bestimmungen des § 15 Z 2 und des § 17 Abs. 2 in der Fassung des BGBl. II Nr. 184/2004. Die §§ 25 und 26 in der Fassung der Verordnung BGBl. II Nr. 215/2005 treten mit 1. Jänner 2006 in Kraft.
+(4) § 25 Abs. 1 Z 1 und § 26 Abs. 4 Z 2 in der Fassung der Verordnung BGBl. II Nr. 333/2006 treten mit 1. September 2006 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40051833","since":"2004-05-01"} -->
