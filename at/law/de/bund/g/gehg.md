@@ -1905,7 +1905,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (13) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40072605","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 59a","id":"NOR40072606","since":"2006-09-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 73,4 €,
@@ -2255,12 +2255,12 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 (6) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 oder 2 oder auf Grund einer Verordnung gemäß Abs. 3 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61c
-<!-- {"label":"§ 61c","id":"NOR40072618","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 61c","id":"NOR40080182","since":"2006-09-01","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 Vergütung für die Klassenführung bei den Landeslehrern
 § 61c. (1) Einem Lehrer
-- 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 60,0 €,
-- 2. an Hauptschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 120,1 €,
+- 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 71,9 €,
+- 2. an Hauptschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 71,9 €,
 - 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 120,1 €, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Wird während eines Monats ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
