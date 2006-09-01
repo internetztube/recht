@@ -48,7 +48,7 @@ In-Kraft-Treten
 §5. Die Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten über die Studienförderung an Konservatorien, BGBl.II Nr.22/1997, zuletzt geändert durch die Verordnung BGBl.II Nr.391/2003, tritt mit Ablauf des 31.August 2004 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40056830","since":"2004-10-13"} -->
+<!-- {"label":"Anl. 1","id":"NOR40081622","since":"2006-09-01","amended_by":"BGBl. II Nr. 322/2006"} -->
 
 Anlage
 Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:
@@ -357,3 +357,9 @@ Schlagwerk 4
 Jazz-Instrumental 4
 Jazz-Gesang 4
 Jazz-Theorie 4
+12. Vienna Music Institute des Herrn Mag. Ernst Ritsch
+Hauptstudiengang Studiendauer
+(in Semestern)
+Jazz- und Popularmusik 8
+Instrumental(Gesangs)pädagogik für
+Jazz- und Popularmusik 8
