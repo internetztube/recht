@@ -57,7 +57,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in der Anlage unter Abschnitt V wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40042188","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40079637","since":"2006-09-01","amended_by":"BGBl. II Nr. 256/2006"} -->
 
 **Anlage**
 **LEHRPLAN DES LEHRGANGES FÜR SONDERKINDERGARTENPÄDAGOGIK**
@@ -90,7 +90,7 @@ Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahme
 Unterrichtsgegenstände)
 Stundenausmaß Lehrver-
 (4-6 Semester) pflichtungs-
-gruppe
+gruppe *1a)
 Ausbildungsbereich A
 a) Pflichtgegenstände
 Religion ............................ 60 (III)
@@ -126,6 +126,9 @@ c) Freigegenstände und unverbindliche
 Übungen *1) II-IV *4)
 ___________________________________________________________________
 *1) Zur Erlassung schulautonomer Lehrplanbestimmungen siehe Abschnitt III.
+*1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung in die jeweiligen Lehrverpflichtungsgruppen grundsätzlich an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren und sind dabei folgende Kriterien anzuwenden:
+Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); Unterrichtsgegenstände der Heil- und Sonderpädagogik ohne Schularbeiten II;
+pädagogisch-geisteswissenschaftliche sowie didaktische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände der Informatik und der Betriebswirtschaft II; mit Kindergartenpraxis verwandte Unterrichtsgegenstände III; Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Unterrichtsgegenstände im Bereich Kommunikation und Persönlichkeitsbildung III; Unterrichtsgegenstände des Instrumentalunterrichts und der Rhythmisch-musikalischen Erziehung sowie gestalterisch-kreative Unterrichtsgegenstände (zB der Werkerziehung verwandte Unterrichtsgegenstände) IV; Unterrichtsgegenstände der Bewegungserziehung, Bildnerischen Erziehung und Musikerziehung IVa; Unterrichtsgegenstände mit starker praktischer Ausrichtung und hohem Übungsanteil, Unterrichtsgegenstände wie Darstellendes Spiel, Chorgesang, Spielmusik und Stimmbildung V. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 *2) Entsprechend der schulautonomen Zuordung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung aus dem Ausbildungsbereich A, B oder C.
 *3) Praxiswochen: Zuzüglich zum Pflichtgegenstand “Berufsfeldpraxis” acht Wochen Blockpraktika im Gesamtausmaß von 240 Stunden während der Ausbildung.
 *4) Entsprechen der schulautonomen Zuordnung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung.
