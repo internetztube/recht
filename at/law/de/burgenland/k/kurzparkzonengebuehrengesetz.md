@@ -13,30 +13,26 @@ language_status: "official"
 # Bgld. Kurzparkzonengebührengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12004311","since":"1992-07-01"} -->
+<!-- {"label":"§ 1","id":"LBG40007187","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
 
 **§ 1**
-**Erhebung der Kurzparkzonengebühr**
-(1) Die Gemeinden werden ermächtigt, durch Verordnung des Gemeinderates für das Parken von mehrspurigen Kraftfahrzeugen in Kurzparkzonen (§ 25 StVO 1960) eine Abgabe (Kurzparkzonengebühr) nach den Bestimmungen dieses Gesetzes zu erheben.
-(2) Soweit in diesem Gesetz die StVO 1960 zitiert wird, ist darunter die Straßenverkehrsordnung 1960, BGBl. Nr. 159, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 423/1990, in der Fassung der Kundmachung BGBl. Nr. 207/1991, zu verstehen.
-(3) Der Gemeinderat kann einzelne Kurzparkzonen von der Abgabepflicht ausnehmen. Für die Kennzeichnung der Gebührenpflicht in Kurzparkzonen gilt § 52 lit. a Z 13 d StVO 1960.
-(4) Als Parken im Sinne dieses Gesetzes gilt das Stehenlassen eines Fahrzeuges, das nicht durch die Verkehrslage oder durch sonstige wichtige Umstände erzwungen ist, für mehr als zehn Minuten oder über die Dauer der Durchführung einer Ladetätigkeit hinaus.
+**Geltungsbereich**
+Dieses Gesetz gilt für Gemeinden, die auf Grund bundesgesetzlicher Ermächtigung durch Verordnung des Gemeinderates eine Abgabe für das Abstellen mehrspuriger Kraftfahrzeuge in Kurzparkzonen gemäß § 25 StVO 1960 erheben (Kurzparkzonengebühr).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40002082","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 2","id":"LBG40007188","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
 
 **§ 2**
 **Höhe der Kurzparkzonengebühr**
-(1) Die Höhe der Kurzparkzonengebühr ist vom Gemeinderat durch Verordnung festzusetzen. Sie darf höchstens 73 Cent für jede angefangene halbe Stunde betragen.
-(2) Die Kurzparkzonengebühr ist für alle gebührenpflichtigen Kurzparkzonen in einer Gemeinde in gleicher Höhe festzusetzen.
+Die Höhe der Kurzparkzonengebühr ist vom Gemeinderat durch Verordnung festzusetzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12004313","since":"1992-07-01"} -->
+<!-- {"label":"§ 3","id":"LBG40007189","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
 
 **§ 3**
 **Abgabenschuldner**
 (1) Zur Entrichtung der Kurzparkzonengebühr ist der Lenker des Fahrzeuges verpflichtet.
-(2) Jeder Lenker, der ein mehrspuriges Kraftfahrzeug, das nicht unter die Ausnahmebestimmungen des § 6 fällt, in einer gebührenpflichtigen Kurzparkzone parkt, hat die Kurzparkzonengebühr bei Beginn des Parkens zu entrichten.
+(2) Jeder Lenker, der ein mehrspuriges Kraftfahrzeug, das nicht unter die Ausnahmebestimmungen des § 6 fällt, in einer gebührenpflichtigen Kurzparkzone abstellt, hat die Kurzparkzonengebühr bei Beginn des jeweiligen Zeitraumes, für den die Abgabe festgesetzt wurde, zu entrichten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12004314","since":"1992-07-01"} -->
@@ -46,25 +42,26 @@ language_status: "official"
 Die Art der Entrichtung der Kurzparkzonengebühr und die zu verwendenden Kontrolleinrichtungen sind durch Verordnung des Gemeinderates so zu bestimmen, daß die Entrichtung für den Fahrzeuglenker möglichst erleichtert, der mit der Einhebung verbundene Verwaltungsaufwand möglichst gering gehalten und das Ortsbild nicht beeinträchtigt wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12004315","since":"1992-07-01"} -->
+<!-- {"label":"§ 5","id":"LBG40007190","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
 
 **§ 5**
 **Auskunftspflicht**
-(1) Der Zulassungsbesitzer und jeder, der einer dritten Person das Lenken eines Kraftfahrzeuges überläßt, hat der Bezirksverwaltungsbehörde, wenn das Kraftfahrzeug ohne Entrichtung der erforderlichen Kurzparkzonengebühr geparkt war, über Verlangen Auskunft zu geben, wem er das Kraftfahrzeug zu diesem Zeitpunkt überlassen hat.
+(1) Der Zulassungsbesitzer und jeder, der einer dritten Person das Lenken eines Kraftfahrzeuges überläßt, hat der Bezirksverwaltungsbehörde, wenn das Kraftfahrzeug ohne Entrichtung der erforderlichen Kurzparkzonengebühr abgestellt war, über Verlangen Auskunft zu geben, wem er das Kraftfahrzeug zu diesem Zeitpunkt überlassen hat.
 (2) Die Auskunft, welche den Namen und die Anschrift der betreffenden Person enthalten muß, ist unverzüglich, im Falle einer schriftlichen Aufforderung binnen zwei Wochen nach Zustellung zu erteilen. Wenn eine solche Auskunft ohne entsprechende Aufzeichnungen nicht erteilt werden könnte, sind Aufzeichnungen zu führen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12004316","since":"1992-07-01"} -->
+<!-- {"label":"§ 6","id":"LBG40007191","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
 
 **§ 6**
-**Ausnahmen von der Abgabepflicht**
-(1) Die Kurzparkzonengebühr ist nicht zur entrichten für
-- 1. Einsatzfahrzeuge und Fahrzeuge im öffentlichen Dienst (§§ 26 und 26 a Abs. 1 und 4 StVO 1960);
-- 2. Fahrzeuge des Straßendienstes und der Müllabfuhr (§ 27 StVO 1960);
-- 3. Fahrzeuge, die von Ärzten bei einer Fahrt zur Leistung ärztlicher Hilfe gelenkt werden (§ 24 Abs. 5 StVO 1960);
-- 4. Fahrzeuge, die von Inhabern eines Ausweises gemäß § 29 b Abs. 4 oder 5 StVO 1960 gelenkt werden und beim Parken mit diesem Ausweis deutlich sichtbar gekennzeichnet sind;
-- 5. Fahrzeuge, die von Inhabern einer Bewilligung gemäß § 45 Abs. 4 StVO 1960 bewilligungsgemäß geparkt werden.
-(2) Von der Entrichtung der Kurzparkzonengebühr sind weiters Personen befreit, die gemäß § 2 Abs. 2 des Kraftfahrzeugsteuergesetzes 1952, BGBl. Nr. 110, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 312/1987, von der Entrichtung der Kraftfahrzeugsteuer befreit wurden, für die Dauer dieser Befreiung, jedoch nur soweit sie das Fahrzeug selbst benützen und dieses beim Parken mit einer von der Gemeinde ausgestellten Bescheinigung über die Befreiung kennzeichnen. Die Gemeinde hat über Antrag eine Bescheinigung über das Zutreffen der Befreiung von der Kurzparkzonengebühr auszustellen. Diese verliert bei Wegfall der Befreiung von der Kraftfahrzeugsteuer ihre Gültigkeit.
+**Befreiung von der Abgabe**
+Die Kurzparkzonengebühr ist nicht zu entrichten für:
+- 1. Einsatzfahrzeuge und Fahrzeuge im öffentlichen Dienst gemäß §§ 26 und 26a StVO 1960;
+- 2. Fahrzeuge des Straßendienstes und der Müllabfuhr gemäß § 27 StVO 1960;
+- 3. Fahrzeuge, die von Ärzten bei einer Fahrt zur Leistung ärztlicher Hilfe gelenkt werden, sofern sie beim Abstellen mit einer Tafel gemäß § 24 Abs. 5 StVO 1960, gekennzeichnet sind;
+- 4. Fahrzeuge, die von Personen im diplomierten ambulanten Pflegedienst bei einer Fahrt zur Durchführung solcher Pflege gelenkt werden, sofern sie beim Abstellen mit einer Tafel gemäß § 24 Abs. 5a StVO 1960, gekennzeichnet sind;
+- 5. Fahrzeuge, die von dauernd stark gehbehinderten Personen abgestellt werden oder in denen solche Personen gemäß § 29b Abs. 3 StVO 1960 befördert werden, wenn die Fahrzeuge mit dem Ausweis gemäß § 29b Abs. 1 oder 5 StVO 1960 gekennzeichnet sind;
+- 6. Fahrzeuge, die für den Bund, eine andere Gebietskörperschaft oder einen Gemeindeverband zugelassen sind, ausgenommen Personenkraftwagen;
+- 7. Fahrzeuge, die lediglich zum Zwecke des Aus- und Einsteigens von Personen oder für die Dauer der Durchführung einer Ladetätigkeit halten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12004317","since":"1992-07-01"} -->
@@ -123,11 +120,11 @@ Die Art der Entrichtung der Kurzparkzonengebühr und die zu verwendenden Kontrol
 (2) Die Bezirksverwaltungsbehörde kann Aufsichtsorgane zur Vornahme von Amtshandlungen nach § 50 Abs. 1, 2 und 8 des Verwaltungsstrafgesetzes 1991 ermächtigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12004321","since":"1992-07-01"} -->
+<!-- {"label":"§ 11","id":"LBG40007192","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
 
 **§ 11**
-**Zweckwidmung**
-Der Nettoertrag der Kurzparkzonengebühr ist für öffentliche Verkehrsflächen der Gemeinde, insbesondere für die Errichtung, den Betrieb und die Erhaltung von öffentlichen Parkplätzen und Parkgaragen oder zur Förderung öffentlicher Verkehrsmittel zu verwenden.
+**Verweisung auf die Straßenverkehrsordnung 1960**
+Soweit in diesem Gesetz die StVO 1960 zitiert wird, ist darunter die Straßenverkehrsordnung 1960, BGBl. Nr. 159, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 99/2005, zu verstehen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12004322","since":"1992-07-01"} -->
