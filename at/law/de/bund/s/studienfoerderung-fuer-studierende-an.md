@@ -35,11 +35,12 @@ language_status: "official"
 (2) Abs.1 gilt auch für Anträge von Studierenden des Bruckner-Konservatoriums des Bruckner-Konservatoriums Linz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40081620","since":"2006-08-30","amended_by":"BGBl. II Nr. 322/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40081621","since":"2006-09-21","amended_by":"BGBl. II Nr. 357/2006"} -->
 
 In-Kraft-Treten
 § 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
 (2) Z 12 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 322/2006 tritt mit 1. September 2006 in Kraft.
+(3) Z 2 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 357/2006 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40056829","since":"2004-10-13"} -->
@@ -48,7 +49,7 @@ In-Kraft-Treten
 §5. Die Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten über die Studienförderung an Konservatorien, BGBl.II Nr.22/1997, zuletzt geändert durch die Verordnung BGBl.II Nr.391/2003, tritt mit Ablauf des 31.August 2004 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40081622","since":"2006-09-01","amended_by":"BGBl. II Nr. 322/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40081623","since":"2006-09-21","amended_by":"BGBl. II Nr. 357/2006"} -->
 
 Anlage
 Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:
@@ -120,6 +121,8 @@ Instrumental- und Gesangspädagogik 8
 Jazz und Popularmusik-Pädagogik 8
 Volksmusik-Pädagogik 8
 Gesang 12
+Kammermusik/Ensemble 12
+Schauspiel 8
 3. Josef Matthias-Hauer-Konservatorium der Stadt Wr. Neustadt
 Hauptstudiengang Studiendauer
 (in Semestern)
