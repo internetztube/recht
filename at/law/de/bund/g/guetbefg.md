@@ -13,14 +13,14 @@ language_status: "official"
 # Güterbeförderungsgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073430","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40081340","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
 
-ABSCHNITT I
-Allgemeine Bestimmungen
-Geltungsbereich
+**ABSCHNITT I**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg übersteigt, durch Beförderungsunternehmen und für den Werkverkehr mit solchen Kraftfahrzeugen. Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 gemäß ihrem § 2 Abs. 1 Z 2 nicht anzuwenden ist.
 (2) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 6 Abs. 1 bis 4, § 7 Abs. 2, § 10, § 11 und die Bestimmungen der Abschnitte VI bis VIII auch für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
-(3) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 7 Abs. 2, § 10, § 11 und die Bestimmungen der Abschnitte VI bis VIII auch für den Werkverkehr mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
+(3) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 7 Abs. 2, § 10 und die Bestimmungen der Abschnitte VI bis VIII auch für den Werkverkehr mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
 (4) Als Güter gemäß Abs. 1 gelten körperliche, bewegliche Sachen, auch dann, wenn sie keinen Verkehrswert haben.
 (5) Soweit dieses Bundesgesetz nicht besondere Bestimmungen trifft, gilt für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen die Gewerbeordnung 1994 mit der Maßgabe, dass das Güterbeförderungsgewerbe als reglementiertes Gewerbe gilt, auf das § 95 Abs. 2 der GewO 1994 anzuwenden ist.
 
@@ -243,15 +243,67 @@ durch Verordnung verbindliche Tarife, die die durchschnittlichen Gesamtkosten un
 (2) Der Lenker hat das Begleitpapier oder den sonstigen Nachweis nach Abs. 1 während der gesamten Beförderung mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40022572","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40081341","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
 
-ABSCHNITT V
-Ausbildung der Lenker
-§ 19. (1) Unbeschadet § 14 GGBG, BGBl. I Nr. 145/1998, über die Ausbildung der Lenker von Beförderungseinheiten müssen Lenker von Kraftfahrzeugen zur Beförderung von Gütern im Güterfernverkehr (§ 2 Abs. 5) sowie im grenzüberschreitenden Werkverkehr (§ 10) für ihre Tätigkeit den Nachweis einer Ausbildung erbringen.
-(2) Über die Ausbildung hat der gemäß Abs. 3 Ermächtigte ein Zeugnis auszustellen. Auf dieses Zeugnis ist § 102 Abs. 5 KFG 1967 sinngemäß anzuwenden.
-(3) Die besondere Ausbildung darf nur auf Grund einer Ermächtigung des Landeshauptmannes durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn der Antragsteller für die Vermittlung der Fachkenntnisse über das erforderliche Personal und die erforderlichen Einrichtungen verfügt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf den jeweiligen Stand der Entwicklung der durch dieses Bundesgesetz geregelten Gewerbe, auf den Stand der Wissenschaft und Technik, auf Gefahren für Leben, Gesundheit und Eigentum, die von der Gewerbeausübung ausgehen können, sowie auf die für das Gewerbe geltenden besonderen Rechtsvorschriften mit Verordnung nähere Vorschriften über die Gegenstände, den Umfang und die Art der Ausbildung sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 3 zu erteilen ist, zu erlassen.
-(5) § 14 GGBG, BGBl. I Nr. 145/1998, über die Ausbildung der Lenker von Beförderungseinheiten, bleibt unberührt.
+**ABSCHNITT V**
+**Ausbildung der Lenker**
+**Fahrerqualifizierungsnachweis**
+§ 19. (1) Unbeschadet § 14 GGBG, BGBl. I Nr. 145/1998, haben Lenker von Kraftfahrzeugen gemäß § 1 Abs. 1,
+- 1. die Staatsangehörige eines Mitgliedstaates der Europäischen Union oder
+- 2. Staatsangehörige eines Drittlandes sind und die von einem in einem Mitgliedstaat niedergelassenen Unternehmen beschäftigt oder eingesetzt werden, und
+denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1 oder C erstmals erteilt wurde, einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
+(2) In Abs. 1 Z 1 und 2 genannte Lenker, denen vor dem 10. September 2009 eine Lenkberechtigung für die Klassen C1 oder C erstmals erteilt wurde, haben ab dem 10. September 2014 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
+(3) Ausgenommen von den Bestimmungen der Abs. 1 und 2 sind Lenker von
+- 1. Kraftfahrzeugen, deren nach den kraftfahrrechtlichen Bestimmungen zulässige Höchstgeschwindigkeit nicht über 45 km/h liegt;
+- 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind;
+- 3. Kraftfahrzeugen, die zum Zweck der technischen Entwicklung, zu Reparatur- oder Wartungszwecken Prüfungen auf der Straße unterzogen werden, sowie Neufahrzeugen oder umgebauten Fahrzeugen, die noch nicht in Betrieb genommen sind;
+- 4. Kraftfahrzeugen, die in Notfällen oder für Rettungsaufgaben eingesetzt werden;
+- 5. Kraftfahrzeugen, die beim Fahrunterricht zum Erwerb einer Lenkberechtigung oder der Grundqualifikation eingesetzt werden;
+- 6. Kraftfahrzeugen, die im Rahmen der Lehrberufsausbildung zum Berufskraftfahrer innerhalb von Österreich eingesetzt werden;
+- 7. Kraftfahrzeugen zur Beförderung von Material oder Ausrüstung, das der Lenker zur Ausübung seines Berufs verwendet, sofern es sich beim Lenken des Fahrzeugs nicht um die Hauptbeschäftigung des Fahrers handelt.
+(4) Als Fahrerqualifizierungsnachweise gelten:
+- 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des entsprechenden harmonisierten Gemeinschaftscodes gemäß dem Verzeichnis der Anhänge I und Ia der Richtlinie 91/439/EWG des Rates vom 29.07.1991, ABl. Nr. L 237 vom 24.08.1991, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29.09.2003, ABl. Nr. L 284, S. 1, oder
+- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG oder
+- 3. eine von der zuständigen Behörde eines Mitgliedstaates vorgenommene Eintragung auf einer gemäß der VO (EWG) Nr. 881/92 ausgestellten Fahrerbescheinigung.
+(5) Für Lenker, die in § 19c genannt sind, ist von der Bezirksverwaltungsbehörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40081342","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+
+**Grundqualifikation**
+§ 19a. (1) Lenker von Kraftfahrzeugen gemäß § 1 Abs. 1, denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1 oder C, erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht. Der Nachweis der Grundqualifikation einer dieser Klassen gilt als Nachweis der Grundqualifikation für die anderen Klassen.
+(2) Die Prüfungskommissionen sind vom Landeshauptmann zu bestellen. In diese Kommissionen sind zu berufen:
+- 1. ein geeigneter rechtskundiger Bediensteter des höheren Dienstes als Vorsitzender und
+- 2. zwei weitere Mitglieder unter Berücksichtigung der Sachgebiete der Prüfung, von denen ein Mitglied auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte und ein Mitglied auf Grund eines Vorschlages des zuständigen Fachverbandes zu bestellen ist.
+Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Für die Abnahme der praktischen Fahrprüfung ist ein gemäß § 8 FSG-PV, BGBl. II Nr. 321/1997 in der Fassung BGBl. II Nr. 65/2006, bestellter Fahrprüfer zu berufen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat hinsichtlich der Prüfung zur Erlangung der Grundqualifikation durch Verordnung festzulegen:
+- 1. die Sachgebiete der Prüfung,
+- 2. die Form und Dauer der Prüfung,
+- 3. die Anforderungen an die Prüfer,
+- 4. nähere Bestimmungen über die Anberaumung der Termine,
+- 5. die auszustellenden Bescheinigungen,
+- 6. nähere Bestimmungen über die Wiederholung der Prüfung,
+- 7. der vom Prüfling zu zahlende, dem besonderen Verwaltungsaufwand einschließlich einer angemessenen Entschädigung der Mitglieder der Prüfungskommission entsprechende Kostenbeitrag, wobei auch auf die wirtschaftlichen Verhältnisse des Prüflings Bedacht genommen werden kann,
+- 8. die aus den Kostenbeiträgen zu zahlende angemessene Entschädigung der Mitglieder der Prüfungskommission,
+- 9. die Voraussetzung für die Rückzahlung des Kostenbeitrags bei Nichtablegung oder teilweiser Ablegung der Prüfung sowie die Höhe des rückzuzahlenden Kostenbeitrags und
+- 10. die Prüfungen, die den Vorgaben der Richtlinie 2003/59/EG entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
+
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR40081343","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+
+**Weiterbildung**
+§ 19b. (1) Lenker von Kraftfahrzeugen gemäß § 1 Abs. 1, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder wenn die Gültigkeitsdauer
+bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2009 eine Lenkberechtigung für die Klassen C1 oder C erteilt wurde, haben spätestens bis zum 10. September 2014 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen. Der Nachweis der Weiterbildung einer dieser Klassen gilt als Nachweis der Weiterbildung für die andere Klasse.
+(2) Die Weiterbildung darf nur von Ausbildungsstätten auf Grund einer Ermächtigung des Landeshauptmannes durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn der Antragsteller die durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festgelegten Voraussetzungen erfüllt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind. Die Ausbildungsstätten haben als Nachweis über eine erfolgte Weiterbildung eine Bescheinigung auszustellen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat mit Verordnung nähere Vorschriften über die Sachgebiete, den Umfang und die Art der Weiterbildung sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
+
+## § 19c
+<!-- {"label":"§ 19c","id":"NOR40081344","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+
+**Grundqualifikation und Weiterbildung in Österreich**
+§ 19c. (1) Lenker, die Staatsangehörige eines Mitgliedstaates der Europäischen Union sind, haben die Prüfung zur Erlangung der Grundqualifikation in Österreich abzulegen, wenn sie ihren Hauptwohnsitz in Österreich haben.
+(2) Lenker, die Staatsangehörige eines Drittstaates sind und bei einem in Österreich niedergelassenen Unternehmen arbeiten, haben die Prüfung zur Erlangung der Grundqualifikation in Österreich abzulegen. Lenker, die Staatsangehörige eines Drittstaates sind, können die Prüfung zur Erlangung der Grundqualifikation in Österreich ablegen, wenn ihnen ein Aufenthaltstitel, der das Recht auf unbeschränkten Zugang zum Arbeitsmarkt in Österreich ermöglicht, erteilt wurde.
+(3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40073445","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
@@ -331,13 +383,14 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 § 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 bis 10 ein Betrag von 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40073448","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40081345","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
 
-ABSCHNITT VIII
-Schluß- und Übergangsbestimmungen
-Verweisungen
+**ABSCHNITT VIII**
+**Schluß- und Übergangsbestimmungen**
+**Verweisungen**
 § 25. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 881/92 verwiesen wird, ist die Verordnung (EWG) Nr. 881/92 des Rates vom 26. März 1992 über den Zugang zum Güterkraftverkehrsmarkt in der Gemeinschaft für Beförderungen aus oder nach einem Mitgliedstaat oder durch einen oder mehrere Mitgliedstaaten, ABl. L 95 vom 9.4.1992, S.1, geändert durch die Verordnung (EG) Nr. 484/2002 des Europäischen Parlaments und des Rates vom 1.3.2002, ABl. L 76 vom 19.3.2002, S.1, die Beitrittsakte Österreichs, Finnlands und Schwedens (angepasst durch den Beschluss 95/1/EG, Euratom, EGKS des Rates, ABl. L 1 vom 1.1.1995, S.1) ABl. C 241 vom 29.8.1994, S.21, und die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. L 236 vom 23.9.2003, S.33, anzuwenden.
+(3) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40073449","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
@@ -359,13 +412,14 @@ Verweisungen
 § 27. Mit der Vollziehung ist der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des § 14 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, betraut.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40022581","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 27a","id":"NOR40081346","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
 
-Bezugnahme auf Richtlinien
+**Bezugnahme auf Richtlinien**
 § 27a. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 96/26/EG, ABl. Nr. L 124 vom 23. Mai 1996, S 1, in der Fassung der Richtlinie 98/76/EG, ABl. Nr. L 277 vom 14. Oktober 1998, S 17,
 - 2. Richtlinie 84/647/EWG, ABl. Nr. L 335 vom 22. Dezember 1984,
-S 72, in der Fassung der Richtlinie 90/398/EWG, ABl. Nr. L 202 vom 31. Juli 1990, S 46.
+S 72, in der Fassung der Richtlinie 90/398/EWG, ABl. Nr. L 202 vom 31. Juli 1990, S 46,
+- 3. Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40026661","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->

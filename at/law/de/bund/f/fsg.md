@@ -212,7 +212,7 @@ Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb de
 (7) Vor der Erteilung einer Lenkberechtigung an einen Antragsteller aus einem anderen EWR-Staat, der seinen Hauptwohnsitz nach Österreich verlegt hat oder sich gemäß Abs. 3 in Österreich aufhält, hat sich die Behörde durch Anfrage bei der zuständigen Behörde des Herkunftstaates des Antragstellers zu vergewissern, daß dieser keine Lenkberechtigung für die betreffende Klasse oder Unterklasse besitzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40071509","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40081359","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
 
 **2. Abschnitt**
 **Voraussetzungen für die Erteilung einer Lenkberechtigung**
@@ -225,7 +225,7 @@ vorgezogene Klasse B (§ 19).
 - 3. vollendetes 18. Lebensjahr:
   - a) Klasse A, eingeschränkt auf die Vorstufe A;
   - b) Klassen B und B+E;
-  - c) Klassen C und C+E (Berufskraftfahrer oder eingeschränkt auf die Unterklassen C1 und C1+E);
+  - c) Klassen C und C+E (mit Fahrerqualifizierungsnachweis gemäß § 19 GütbefG, Berufskraftfahrer oder eingeschränkt auf die Unterklassen C1 und C1+E);
   - d) Unterklassen C1 und C1+E;
   - e) Klasse F.
 - 4. vollendetes 21. Lebensjahr:
@@ -524,14 +524,15 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 - 5. die begleitende Schulung und die Perfektionsschulung gemäß Abs. 8 sowie die besonderen Ausbildungserfordernisse für Fahrlehrer, die eine begleitende Schulung gemäß Abs. 8 durchführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40071545","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+<!-- {"label":"§ 20","id":"NOR40081360","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
 
 **Lenkberechtigung für die Klasse C und die Unterklasse C1**
 § 20. (1) Eine Lenkberechtigung für die Klasse C oder die Unterklasse C1 darf nur erteilt werden, wenn der Antragsteller im Besitz einer Lenkberechtigung für die Klasse B ist. Wird gleichzeitig eine Lenkberechtigung für die Klasse B und die Klasse C oder die Unterklasse C1 beantragt, muß der Antragsteller die theoretische und praktische Fahrprüfung für die Klasse B bestanden haben, um zur praktischen Fahrprüfung für die Klasse C oder die Unterklasse C1 zugelassen zu werden.
 (2) Eine Lenkberechtigung für die Klasse C darf außerdem nur erteilt werden, wenn der Antragsteller
-- 1. entweder das 21. Lebensjahr vollendet hat oder
-- 2. das 18. Lebensjahr vollendet und den Lehrberuf „Berufskraftfahrer” gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, BGBl. Nr. 902/1995, erfolgreich abgeschlossen hat.
-(3) Personen, die die Voraussetzungen des Abs. 2 Z 1 oder 2 nicht erfüllen, ist die Lenkberechtigung für die Klasse C bis zur Vollendung des 21. Lebensjahres auf das Lenken von Fahrzeugen der Unterklasse C1 einzuschränken. Diese Einschränkung gilt nicht für das Lenken von:
+- 1. das 21. Lebensjahr vollendet hat,
+- 2. das 18. Lebensjahr vollendet hat und Inhaber eines Fahrerqualifizierungsnachweises gemäß § 19 GütbefG ist oder
+- 3. das 18. Lebensjahr vollendet und den Lehrberuf „Berufskraftfahrer” gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, BGBl. Nr. 902/1995, erfolgreich abgeschlossen hat.
+(3) Personen, die die Voraussetzungen des Abs. 2 Z 1, 2 oder 3 nicht erfüllen, ist die Lenkberechtigung für die Klasse C bis zur Vollendung des 21. Lebensjahres auf das Lenken von Fahrzeugen der Unterklasse C1 einzuschränken. Diese Einschränkung gilt nicht für das Lenken von:
 - 1. Fahrzeugen, die von den Streitkräften, dem Zivilschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften selbst oder unter deren Aufsicht verwendet werden;
 - 2. Fahrzeugen, die von den zuständigen Stellen für Kanalisation, Hochwasserschutz, der Wasser-, Gas- und Elektrizitätswerke, der Straßenbauämter, der Müllabfuhr, des Telegraphen- und Fernsprechdienstes, des Postbeförderungsdienstes oder von Rundfunk und Fernsehen eingesetzt werden;
 - 3. Spezialfahrzeugen für ärztliche Aufgaben;
