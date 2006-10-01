@@ -768,14 +768,13 @@ Bei Personen, die das 24. Lebensjahr vollendet haben, entfällt der Nachweis der
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40071560","since":"2006-10-01"} -->
 
-**Verbot des Lenkens von Motorfahrrädern, vierrädrigen**
-**Leichtkraftfahrzeugen oder Invalidenkraftfahrzeugen**
+**Verbot des Lenkens von Motorfahrrädern, vierrädrigen Leichtkraftfahrzeugen oder Invalidenkraftfahrzeugen**
 § 32. (1) Personen, die nicht im Sinne des § 7 verkehrszuverlässig oder nicht gesundheitlich geeignet sind, ein Motorfahrrad, ein vierrädriges Leichtkraftfahrzeug oder ein Invalidenkraftfahrzeug zu lenken, hat die Behörde unter Anwendung der §§ 24 Abs. 3 und 4, 25, 26, 29 sowie 30a und 30b entsprechend den Erfordernissen der Verkehrssicherheit das Lenken eines derartigen Kraftfahrzeuges
 - 1. ausdrücklich zu verbieten,
 - 2. nur zu gestatten, wenn vorgeschriebene Auflagen eingehalten werden, oder
 - 3. nur für eine bestimmte Zeit oder nur unter zeitlichen, örtlichen oder sachlichen Beschränkungen zu gestatten.
 Ebenso hat die Behörde einem Lenker eines der im ersten Satz genannten Fahrzeuge bei Vorliegen der Voraussetzungen des § 30b besondere Maßnahmen aus dem Vormerksystem anzuordnen. Das Lenken eines Motorfahrrades, vierrädrigen Leichtkraftfahrzeuges oder Invalidenkraftfahrzeuges entgegen einer behördlichen Verfügung nach Z 1, 2 oder 3 ist unzulässig. Eine solche Verfügung ist aufzuheben, wenn der Grund für ihre Erlassung nicht mehr gegeben ist.
-(2) Besitzer eines Mopedausweises haben diesen für die Dauer der Maßnahmen gemäß Abs. 1 Z 1 oder für Eintragungen gemäß Abs. 1 Z 2 und 3 bei ihrer Wohnsitzbehörde abzuliefern.
+(2) Besitzer eines Mopedausweises haben diesen für die Dauer der Maßnahmen gemäß Abs. 1 Z 1 oder für Eintragungen gemäß Abs. 1 Z 2 und 3 bei der Behörde abzuliefern.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR40030483","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
