@@ -35,7 +35,7 @@ die „Klassenspezifischen Fragen“ mindestens 60 Prozent der höchstmöglichen
 den „Klassenspezifischen Fragen“ der Klasse C, C+E, D, D+E sowie F (ausgenommen F in Verbindung mit anderen Klassen) und der Unterklassen C1 und C1+E müssen jedoch mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden. Im Fall der Ausdehnung der Lenkberechtigung für die Klasse B auf die Klassen A oder B+E (§ 1 Abs. 3 zweiter Satz) müssen mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden, damit die Prüfung als bestanden gilt. Wurde die erforderliche Punkteanzahl auch nur in einem Teilbereich nicht erreicht, so gilt die gesamte Prüfung als nicht bestanden und muss zur Gänze wiederholt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40050720","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40075598","since":"2006-10-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Abhaltung der theoretischen Fahrprüfung**
 § 3. (1) Die computerunterstützte theoretische Prüfung ist in gemäß § 36 Abs. 1 Z 1 lit. a des Bundesgesetzes über den Führerschein (Führerscheingesetz - FSG), BGBl. I Nr. 120/1997, ermächtigten Prüfungsstellen abzuhalten. Der Bundesminister für Wissenschaft und Verkehr hat die amtlich zugelassenen elektronischen Datenträger für die Prüfung beizustellen.
@@ -45,7 +45,7 @@ den „Klassenspezifischen Fragen“ der Klasse C, C+E, D, D+E sowie F (ausgenom
 - 3. mit wenigstens einem Drucker ausgestattet sind, um die Prüfungsergebnisse auszudrucken.
 (3) Im Bereich des Bundeslandes Wien kann ohne Ermächtigung zusätzlich eine Prüfungsstelle mit höchstens 15 Computerplätzen von der Bundespolizeidirektion Wien eingerichtet werden.
 (4) Eine gemäß § 36 Abs. 1 Z 1 lit. a FSG ermächtigte Prüfungsstelle ist verpflichtet, jeden von der Behörde zugewiesenen Prüfungskandidaten anzunehmen, unabhängig davon, in welcher Fahrschule dieser die Ausbildung absolviert hat. Diesem Kandidaten ist überdies rechtzeitig Gelegenheit zu geben, auf den Übungsgeräten der Fahrschule den Prüfungsablauf zu üben.
-(5) Für die theoretische Fahrprüfung hat der Landeshauptmann eine geeignete Aufsichtsperson aus dem Personalstand einer Gebietskörperschaft oder der Liste der bestellten Fahrprüfer zu bestellen oder durch die Behörde bestellen zu lassen. Die Aufsichtsperson hat bei jedem Kandidaten die Identität festzustellen, bevor das Prüfprogramm beginnt. Nach Beendigung der Prüfung hat die Aufsichtsperson die Prüfungsergebnisse der Kandidaten einzusammeln, die Prüfsummen darauf zu überprüfen, den Ergebnisausdruck zu unterschreiben und den Kandidaten das Ergebnis bekanntzugeben. Ist die Prüfsumme auf einem Ergebnisausdruck eines Kandidaten falsch, so ist diesem die Prüfung nicht anzurechnen. Die Prüfungsergebnisse und der dazugehörige Datenträger sind der Behörde zu übermitteln, die die Ergebnisse im Akt festzuhalten hat.
+(5) Für die theoretische Fahrprüfung hat der Landeshauptmann eine geeignete Aufsichtsperson aus dem Personalstand einer Gebietskörperschaft oder der Liste der bestellten Fahrprüfer zu bestellen oder durch die Behörde bestellen zu lassen. Die Fahrschule hat bei der Behörde die Beistellung einer Aufsichtsperson anzufordern, wenn zumindest sechs Kandidaten für die theoretische Fahrprüfung vorhanden sind. Die Aufsichtsperson hat bei jedem Kandidaten die Identität festzustellen und die Namen mit den in der Kandidatenliste genannten Namen zu vergleichen. Nach Beendigung der Prüfung hat die Aufsichtsperson die Prüfungsergebnisse der Kandidaten einzusammeln, die Prüfsummen darauf zu überprüfen, den Ergebnisausdruck zu unterschreiben und den Kandidaten das Ergebnis bekanntzugeben. Die Prüfungsergebnisse sind unverzüglich nach Beendigung der täglichen Aufsichtstätigkeit, spätestens aber am nächsten Arbeitstag in das Führerscheinregister einzutragen. Die Aufsichtsperson hat den Antrag und die dazugehörigen Beilagen von der Fahrschule zu übernehmen und an die das Verfahren führende Behörde zu übermitteln. Ist die Prüfsumme auf einem Ergebnisausdruck eines Kandidaten falsch, so ist diesem die Prüfung nicht anzurechnen. Die Prüfungsergebnisse und der dazugehörige Datenträger sind der Behörde zu übermitteln, die die Ergebnisse im Akt festzuhalten hat.
 (6) Die Behörde hat einer Person mit Verständnis- oder Leseschwierigkeiten auf deren Antrag die mündliche Ablegung der Prüfung zu bewilligen, wenn der Antragsteller durch ein psychologisches Gutachten nachweist, daß er nicht lesen oder gelesene Texte nicht verstehen kann. Der Landeshauptmann hat hierbei einen Fahrprüfer beizustellen, der mit dem Kandidaten die für die Prüfung vorgegebenen Fragen am Bildschirm mündlich durchgeht und erforderlichenfalls die Eingaben für den Kandidaten vornimmt. Die Prüfungszeit ist für diese Form der Prüfung entsprechend zu verlängern. Der Kandidat hat die zusätzlichen Kosten dieses Fahrprüfers gemäß § 15 Abs. 1 Z 3 zu ersetzen. Durch dieses Prüfungsgespräch dürfen andere Kandidaten nicht bei ihrer Prüfung gestört werden.
 (7) Personen, die auf Grund körperlicher Behinderungen den Computer nicht bedienen können, ist eine geeignete Person beizustellen, die die Antworten entsprechend der Anweisung des Kandidaten eingibt.
 (8) Bei gehörlosen oder stark schwerhörigen Personen ist die Prüfungszeit entsprechend zu verlängern.
@@ -116,7 +116,7 @@ den „Klassenspezifischen Fragen“ der Klasse C, C+E, D, D+E sowie F (ausgenom
 - 6. Gefahrenlehre.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40075600","since":"2006-03-01","amended_by":"BGBl. II Nr. 65/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40075601","since":"2006-10-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Praktische Fahrprüfung**
 § 6. (1) Die praktische Fahrprüfung ist anhand des für die jeweilige Klasse vorgesehenen Prüfungsprotokolls gemäß der Anlage abzunehmen und hat folgende Teile zu umfassen:
@@ -154,7 +154,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (14) Der Fahrprüfer hat dem Kandidaten im Fall der bestandenen Fahrprüfung ein Kostenblatt gemäß Anlage 3 auszuhändigen, wobei der Zahlschein auch im oberen Drittel des Kostenblattes enthalten sein kann. Der Kandidat ist darüber in Kenntnis zu setzen, dass die auf dem Kostenblatt ausgewiesenen Gebühren unter Angabe der Antragsnummer zu entrichten sind. Mit der Inanspruchnahme der jeweiligen behördlichen Leistung wird die Gebühr fällig, sie ist jedoch erst nach erfolgreichem Absolvieren der praktischen Fahrprüfung für diese oder eine andere Klasse oder Unterklasse zu entrichten. Wurden mehrere Lenkberechtigungsklassen oder – unterklassen beantragt, aber nicht alle bestanden (Abs. 11 dritter Satz), so werden die Gebühren bis zum Erwerb aller beantragter Lenkberechtigungsklassen, höchstens aber 18 Monate gestundet, wenn der Kandidat keine sofortige Ausstellung eines Führerscheines wünscht. Spätestens 18 Monate nach der letzten Fahrprüfung sind alle noch nicht beglichenen Gebühren mit Bescheid vorzuschreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40050725","since":"2005-10-01","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40050726","since":"2006-10-01","amended_by":"BGBl. II Nr. 115/2004"} -->
 
 **Prüfungsfahrzeuge**
 § 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C und D, sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal aufweist.
@@ -265,11 +265,11 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (2) Der Landeshauptmann hat für eine zumindest alle vier Jahre stattfindende fachliche Fortbildung der von ihm bestellten Fahrprüfer zu sorgen. Zur Qualitätssicherung hat er Richtlinien über die Aus- und Weiterbildung der Fahrprüfer zu erlassen, die vom Bundesminister für Wissenschaft und Verkehr zu genehmigen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12157994","since":"1997-11-01"} -->
+<!-- {"label":"§ 11","id":"NOR40075603","since":"2006-10-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Fahrprüferliste und Einteilung zur Prüfung**
 § 11. (1) Die bestellten Fahrprüfer sind vom Landeshauptmann in eine Fahrprüferliste einzutragen. Die Fahrprüferliste ist vom Landeshauptmann oder von einer anderen von ihm bestimmten Stelle zu führen und ist bei Glaubhaftmachung eines rechtlichen Interesses zur Einsicht vorzulegen. Die Eintragung eines Fahrprüfers in die Fahrprüferliste eines anderen Bundeslandes ist nur zulässig, wenn der Landeshauptmann, der den Fahrprüfer bestellt hat, der Eintragung zustimmt.
-(2) Die Fahrprüfer sind vom Landeshauptmann oder von einer von ihm bestellten Stelle über Anforderung der Behörden für die Fahrprüfungen einzuteilen. Fahrprüfer dürfen nicht zu einer Fahrprüfung herangezogen werden, wenn Gründe für eine Befangenheit im Sinne des § 7 Abs. 1 AVG, BGBl. Nr. 51/1991, idF BGBl. Nr. 471/1995 bekannt sind.
+(2) Die Fahrprüfer sind vom Landeshauptmann oder von einer von ihm bestellten Stelle über Anforderung der Fahrschulen oder Behörden für die Fahrprüfungen einzuteilen. Fahrprüfer dürfen nicht zu einer Fahrprüfung herangezogen werden, wenn Gründe für eine Befangenheit im Sinne des § 7 Abs. 1 AVG, BGBl. Nr. 51/1991, idF BGBl. Nr. 471/1995 bekannt sind.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12157995","since":"1997-11-01"} -->
@@ -287,17 +287,17 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (2) Bei Verdacht auf schwere Unzulänglichkeiten bei der Abnahme einer praktischen Fahrprüfung durch einen Fahrprüfer oder wenn seine Prüfungsprotokolle mangelhaft begründet sind, ist der Fahrprüfer vom Landeshauptmann auf seine Eignung zu überprüfen und allenfalls seiner Funktion zu entheben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40050728","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40075604","since":"2006-10-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **3. Abschnitt**
 **Zulassung zur Fahrprüfung und Gebühren**
 **Zulassung zur praktischen Fahrprüfung**
-§ 14. (1) Zur theoretischen und praktischen Fahrprüfung ist ein Kandidat nur zuzulassen, wenn er seine Identität gegenüber dem Fahrprüfer oder der Aufsichtsperson und die Entrichtung der Prüfungsgebühr gemäß § 15 Abs. 1 nachweist. Die Behörde kann jedoch nach Maßgabe der technischen und organisatorischen Möglichkeiten gestatten, die Entrichtung der Prüfungsgebühr erst anlässlich der Ausfolgung des Führerscheines nachzuweisen; wird in einem solchen Fall die Prüfungsgebühr nicht ohne weiteres entrichtet, so ist sie von der Behörde vorzuschreiben.
+§ 14. (1) Zur theoretischen und praktischen Fahrprüfung ist ein Kandidat nur zuzulassen, wenn er seine Identität mit einem Lichtbildausweis gegenüber der Aufsichtsperson und dem Fahrprüfer nachgewiesen hat.
 (2) Zur praktischen Fahrprüfung für die Klassen B+E, C+E, D+E oder für die Unterklasse C1+E ist nur zuzulassen, wer die praktische Fahrprüfung für die Klasse oder Unterklasse des Zugfahrzeuges bestanden hat.
 (3) Strebt ein Kandidat für die Fahrprüfung neben der Klasse B auch eine oder mehrere der Klassen C, C+E, D, D+E oder die Unterklassen C1 oder C1+E an, so darf die praktische Fahrprüfung für die Klasse B nicht am selben Tag stattfinden wie jene für die Klasse (n) C, C+E, D, D+E oder die Unterklassen C1 oder C1+E.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40075605","since":"2006-03-01","amended_by":"BGBl. II Nr. 65/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40075606","since":"2006-10-01","amended_by":"BGBl. II Nr. 65/2006"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
