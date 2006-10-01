@@ -83,7 +83,7 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 (3) Die Übertragung von Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung oder die Übertragung von Aktien muß an die Zustimmung des Aufsichtsrates gebunden sein.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40026139","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40080547","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Geschäftskreis**
 § 7. (1) Die Bauvereinigung hat sich nach ihrem Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) und tatsächlich mit der Errichtung und Verwaltung von Wohnungen mit einer Nutzfläche von höchstens 150 m2 mit normaler Ausstattung, von Eigenheimen mit höchstens zwei Wohnungen dieser Art und von Heimen sowie mit Sanierungen größeren Umfanges im Inland zu befassen und ihr Eigenkapital vornehmlich für diese Zwecke einzusetzen. Diesfalls wird die Bauvereinigung im eigenen Namen und auf eigene Rechnung tätig. Mit der Errichtung und Verwaltung zusammenhängende Geschäfte und Tätigkeiten können auch für andere gemeinnützige Bauvereinigungen vorgenommen werden. Die Verwaltung schließt alle Maßnahmen der Gebäudebewirtschaftung, insbesondere die Instandhaltung und Instandsetzung samt der Errichtung von Hauswerkstätten zur Durchführung kleinerer Instandhaltungs- und Instandsetzungsarbeiten im Umfang des nötigen Bedarfs sowie die Verbesserung mit ein.
@@ -117,7 +117,7 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 - 4. das Kapital der Bauvereinigung durch die Beteiligung nicht übermäßig gebunden wird.
 Die Gesellschaft gilt diesfalls als Unternehmen im Sinne des § 1 Abs. 2 des Genossenschaftsrevisionsgesetzes 1997 der beteiligten Bauvereinigung(en).
 (4c) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung nähere Bestimmungen zu Abs. 4 festlegen. Vor Erlassung ist auch jeder Revisionsverband im Sinne des § 5 Abs. 1 zu hören.
-(5) Hat eine Bauvereinigung Wohnungen im eigenen Namen tatsächlich errichtet und muß sie diese Tätigkeit später wegen Fehlens der wirtschaftlichen Voraussetzungen (Wohnungsbedarf oder Finanzierungsmöglichkeit) zeitweise einstellen, so hat sie bei der Landesregierung einen Antrag auf Bewilligung der Unterbrechung der Bautätigkeit einzubringen. Die Landesregierung kann nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzlandesdirektion einen Zeitraum von höchstens fünf Jahren festlegen, innerhalb dessen die Bautätigkeit unterbrochen werden darf.
+(5) Hat eine Bauvereinigung Wohnungen im eigenen Namen tatsächlich errichtet und muß sie diese Tätigkeit später wegen Fehlens der wirtschaftlichen Voraussetzungen (Wohnungsbedarf oder Finanzierungsmöglichkeit) zeitweise einstellen, so hat sie bei der Landesregierung einen Antrag auf Bewilligung der Unterbrechung der Bautätigkeit einzubringen. Die Landesregierung kann nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzbehörde einen Zeitraum von höchstens fünf Jahren festlegen, innerhalb dessen die Bautätigkeit unterbrochen werden darf.
 (6) Verfügt eine Bauvereinigung über Eigenkapital, das nicht zur Deckung langfristiger Vermögensbestände oder der vorausschauenden Sicherung des laufenden Geschäftsbetriebes und sich daraus ergebender Finanzierungserfordernisse unter Berücksichtigung einer Liquiditätsreserve von 20 vH verwendet wurde, so hat sie dieses Eigenkapital (Reservekapital) innerhalb der folgenden drei Geschäftsjahre für Geschäfte im Sinne der Abs. 1 bis 4b zu widmen. In diesen Zeitraum werden Geschäftsjahre, für die im Sinne des Abs. 5 von der Landesregierung festgelegt wurde, daß die Bautätigkeit unterbrochen werden darf, nicht eingerechnet.
 (6a) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit bei einer Änderung der wirtschaftlichen Voraussetzungen im Sinne des Abs. 5 (Wohnungsbedarf oder Finanzierungsmöglichkeiten) durch Verordnung Richtlinien zu erlassen, die eine Erhöhung der zulässigen Liquiditätsreserve und des Verwendungszeitraumes gemäß Abs. 6 auf höchstens 110 vH bzw. fünf Jahre vorsehen. Vor Erlassung einer Verordnung ist auch jeder Revisionsverband im Sinne des § 5 Abs. 1 anzuhören.
 (7) Verbindlichkeiten der Bauvereinigung, die der langfristigen Finanzierung von Baulichkeiten dienen und dem Entgelt für die Überlassung des Gebrauchs (§ 14 Abs. 1 Z 1 und 2) oder dem Preis für die Übertragung ins Eigentum (§§ 15 und 15a) von Wohnungen und Geschäftsräumen zugrunde liegen, sind bei der Errechnung der fiktiven Schuldentilgungsdauer gemäß § 24 Abs. 1 des Unternehmensreorganisationsgesetzes, BGBl. I Nr. 114/1997, in dem Ausmaß zu berücksichtigen, das dem Ausfallsrisiko an Mieten, Nutzungsentgelten oder Kaufpreiszahlungen entspricht.
@@ -188,11 +188,11 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 (3) Einer Zustimmung nach Abs. 1 bedarf es nicht, falls der Erwerb eines Anteils zum Nennwert Voraussetzung für die Nutzung einer Wohnung oder eines Geschäftsraumes ist.
 
 ## Art. 1 § 11
-<!-- {"label":"Art. 1 § 11","id":"NOR12154529","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"Art. 1 § 11","id":"NOR40080548","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Behandlung des Vermögens bei Auflösung der Bauvereinigung**
 § 11. (1) Bei Auflösung einer Bauvereinigung ist das nach Rückzahlung der Anteile an die Mitglieder (Gesellschafter, Genossenschafter) verbleibende Restvermögen für Zwecke des gemeinnützigen Wohnungswesens zu verwenden.
-(2) Die Bestimmungen über die Verwendung des Restvermögens trifft die Landesregierung nach Anhörung der Organe der zu liquidierenden Bauvereinigung, des zuständigen Revisionsverbandes und der nach dem Sitz der zu liquidierenden Bauvereinigung zuständigen Finanzlandesdirektion unter Bedachtnahme auf die Bestimmungen des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung). Der Rechtsträger, dem das Restvermögen zufällt, hat Rechte und Verpflichtungen, insbesondere jene, die sich aus den §§ 14 und 17 ergeben, zu übernehmen.
+(2) Die Bestimmungen über die Verwendung des Restvermögens trifft die Landesregierung nach Anhörung der Organe der zu liquidierenden Bauvereinigung, des zuständigen Revisionsverbandes und der nach dem Sitz der zu liquidierenden Bauvereinigung zuständigen Finanzbehörde unter Bedachtnahme auf die Bestimmungen des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung). Der Rechtsträger, dem das Restvermögen zufällt, hat Rechte und Verpflichtungen, insbesondere jene, die sich aus den §§ 14 und 17 ergeben, zu übernehmen.
 (3) Verschmelzungsverträge einer Bauvereinigung mit anderen Unternehmungen sind rechtsunwirksam, wenn die aufnehmende oder neugebildete Unternehmung nicht gemeinnützig auf Grund dieses Bundesgesetzes ist.
 (4) Artikel I des Gesellschaftsrechtsänderungsgesetzes 1993, BGBl. Nr. 458, ist auf gemeinnützige Bauvereinigungen nicht anzuwenden.
 
@@ -203,7 +203,7 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 § 12. Gemeinnützige Bauvereinigungen müssen, sofern nicht schon in anderen Rechtsvorschriften die Einrichtung eines Aufsichtsrates vorgesehen ist, einen aus mindestens drei Mitgliedern bestehenden Aufsichtsrat haben.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR40026140","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR40080549","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Überlassung von Räumlichkeiten und Liegenschaften**
 § 13. (1) Gemeinnützige Bauvereinigungen haben für die Überlassung des Gebrauchs einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages, für die (nachträgliche) Übertragung des Eigentums (Miteigentum) an einer Baulichkeit oder für die (nachträgliche) Einräumung des Wohnungseigentums an einer Wohnung, einem Geschäftsraum oder an Einstellplätzen (Garagen) und Abstellplätzen ein angemessenes Entgelt (Preis) zu vereinbaren, das nicht höher, aber auch nicht niedriger angesetzt werden darf, als es zur Deckung der Aufwendungen für die Bewirtschaftung ihrer Baulichkeiten und unter Berücksichtigung eines im Sinne der Grundsätze des § 23 gerechtfertigten Betrages zur Deckung der Kosten der Wirtschaftsführung der Bauvereinigung sowie nach den Grundsätzen einer ordnungsmäßigen Wirtschaftsführung zur Bildung von Rücklagen erforderlich ist.
@@ -219,14 +219,14 @@ Die Grundkosten sind ausgehend vom Verkehrswert im Zeitpunkt des Grunderwerbs en
 (4) Bei Überlassung nach begünstigter Rückzahlung gemäß dem Rückzahlungsbegünstigungsgesetz 1987, BGBl. Nr. 340, von zur Errichtung der Baulichkeit gewährten Darlehen aus öffentlichen Mitteln können bei der Berechnung des Entgelts und der neben dem Entgelt zu leistenden Beträge (§ 17) abweichend von den Absätzen 1 und 2, Größe, Art, Beschaffenheit, Lage, Ausstattungs- und Erhaltungszustand der Wohnung oder sonstigen Räumlichkeiten sowie der Baulichkeit oder mehrerer Baulichkeiten, die vergleichbare Merkmale aufweisen, zugrunde gelegt werden.
 (5) Bei der Überlassung von Geschäftsräumen und sonstigen Räumlichkeiten sowie anderen Teilen der Liegenschaft können bei der Berechnung des Entgelts und der neben dem Entgelt zu leistenden Beträge (§ 17) die Grundsätze des Abs. 4 auch angewendet werden, wenn keine begünstigte Rückzahlung erfolgt ist.
 (6) Bei Überlassung von Wohnungen der Ausstattungskategorie A oder B gemäß § 15a Abs. 1 Z 1 und 2 des Mietrechtsgesetzes in der Fassung BGBl. Nr. 800/1993 kann abweichend von Abs. 1 und 2 für die Entgeltsbestandteile gemäß § 14 Abs. 1 Z 1 bis 3 und 5 in Summe ein jeweils höherer Betrag im Entgelt vereinbart werden, der sich aus einer Minderung des mit der Verordnung des Bundesministers für Justiz BGBl. Nr. 140/1994 festgesetzten Richtwertes um 30 vH und der Wertsicherung dieses Richtwertes gemäß § 5 des Richtwertgesetzes in der Fassung des BGBl. Nr. 800/1993 ergibt, wobei eine Neufestsetzung des Richtwertes (§ 6 RichtWG) unbeachtlich bleibt. Die Berechnung des Betrages erfolgt unter sinngemäßer Anwendung des zweiten Satzes des § 5 RichtWG. Die angemessene Verzinsung von Eigenmitteln der Bauvereinigung, die zur Finanzierung von Grundstückskosten verwendet wurden, kann zusätzlich verrechnet werden.
-(7) Werden in einer Baulichkeit oder in Baulichkeiten, die hinsichtlich der Berechnung des Entgelts eine wirtschaftliche Einheit bilden, nach Abrechnung der gesamten Herstellungskosten gemäß Abs. 2 weitere Miet- oder sonstige Nutzungsgegenstände errichtet, sind diese hinsichtlich ihrer Herstellungskosten als eigene wirtschaftliche Einheit zu behandeln. Abweichend von den Abs. 1 und 2 gelten die an die bestehenden Mieter oder sonstigen Nutzungsberechtigten für die Abgeltung der Duldung der Baumaßnahmen und den Verzicht auf Rechte zur Benützung von allgemeinen Teilen der Liegenschaft geleisteten Beträge zuzüglich der zusätzlich erforderlichen Aufschließungskosten unter Ausschluß der Rechtsfolgen des § 15b als Grundkosten; die Kosten der Baumaßnahmen, vermindert um die Kosten der jeweils erkennbaren und in absehbarer Zeit notwendig werdenden Erhaltungsarbeiten sowie von nützlichen Verbesserungsarbeiten, die durch diese Baumaßnahmen ersetzt werden, gelten nach Maßgabe des § 14 Abs. 3a als Baukosten.
+(7) Werden in einer Baulichkeit oder in Baulichkeiten, die hinsichtlich der Berechnung des Entgelts eine wirtschaftliche Einheit bilden, nach Abrechnung der gesamten Herstellungskosten gemäß Abs. 2 weitere Miet- oder sonstige Nutzungsgegenstände errichtet, sind diese hinsichtlich ihrer Herstellungskosten als eigene wirtschaftliche Einheit zu behandeln. Abweichend von den Abs. 1 und 2 gelten die an die bestehenden Mieter oder sonstigen Nutzungsberechtigten für die Abgeltung der Duldung der Baumaßnahmen und den Verzicht auf Rechte zur Benützung von allgemeinen Teilen der Liegenschaft geleisteten Beträge zuzüglich der zusätzlich erforderlichen Aufschließungskosten als Grundkosten; die Kosten der Baumaßnahmen, vermindert um die Kosten der jeweils erkennbaren und in absehbarer Zeit notwendig werdenden Erhaltungsarbeiten sowie von nützlichen Verbesserungsarbeiten, die durch diese Baumaßnahmen ersetzt werden, gelten nach Maßgabe des § 14 Abs. 3a als Baukosten. Die als Grundkosten geleisteten Einmalbeträge werden bei den Berechnungen gemäß § 15c lit. a nicht herangezogen.
 (8) Nach Maßgabe des Abs. 2 gelten bei Baulichkeiten, die zum Zweck der Sanierung größeren Umfanges gemäß § 2 Z 1 erworben worden sind:
 - a) die Kosten des Erwerbs, soweit sie die Kosten der erhaltungswürdigen Bausubstanz betreffen, als Baukosten (Abs. 2 Z 1), im übrigen als Grundkosten (Abs. 2 Z 2),
 - b) die gesamten Kosten der Sanierung größeren Umfanges (Abs. 7, §§ 14a und 14b) als Baukosten (Abs. 2 Z 1),
 - c) die Kosten zur Durchführung von Sanierungskonzepten, insbesondere auf Grund förderungsvertraglicher Verpflichtung, als sonstige Kosten (Abs. 2 Z 3).
 
 ## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR40008343","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"Art. 1 § 14","id":"NOR40080550","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Berechnung des Entgelts**
 § 14. (1) Das angemessene Entgelt für die Überlassung des Gebrauchs einer Wohnung oder eines Geschäftsraumes ist unter Bedachtnahme auf § 13 nach den Verteilungsbestimmungen des § 16 zu berechnen. Ändern sich die der Berechnung des Entgeltes zugrunde zu legenden Beträge, so ändert sich das Entgelt entsprechend; die dafür maßgeblichen Grundlagen – insbesondere die Höhe des jeweiligen Zinssatzes – sind bei der nächstfolgenden Entgeltsvorschreibung dem Mieter oder sonstigen Nutzungsberechtigten schriftlich bekanntzugeben. Die vom Mieter oder sonstigen Nutzungsberechtigten vor Abschluß des Vertrages oder zu diesem Anlaß zusätzlich erbrachten Beiträge zur Finanzierung des Bauvorhabens sind bei der Berechnung des Entgelts betragsmindernd zu berücksichtigen. Bei der Berechnung des Entgelts dürfen angerechnet werden:
@@ -239,11 +239,13 @@ Die Grundkosten sind ausgehend vom Verkehrswert im Zeitpunkt des Grunderwerbs en
 - 7. ein Betrag zur Deckung der sonstigen Betriebskosten im Sinne des Mietrechtsgesetzes, der Kosten für den Betrieb gemeinschaftlicher Anlagen sowie zur Deckung der von der Liegenschaft laufend zu entrichtenden öffentlichen Abgaben;
 - 8. Rücklagen im Ausmaß von höchstens 2 vH der Beträge aus Z 1 bis 4 sowie von 2 vH des Erhaltungs- und Verbesserungsbeitrages gemäß Z 5, diesfalls jedoch höchstens vom Betrag nach § 14d Abs. 2 Z 3, und
 - 9. die Umsatzsteuer gemäß dem Umsatzsteuergesetz 1994, BGBl. Nr. 663, wobei alle Aufwendungen, die dem Mieter oder sonstigen Nutzungsberechtigten aufge- oder verrechnet werden, um die darauf entfallenden Vorsteuerbeträge zu entlasten sind.
-(1a) Die gemäß Abs. 1 vom Mieter oder sonstigen Nutzungsberechtigten vor Abschluß des Vertrages oder aus diesem Anlaß zur Finanzierung des Bauvorhabens zusätzlich zu erbringenden Beiträge und die nach den Z 1 bis 4 und 8 des Abs. 1 anzurechnenden Beträge können in den Fällen des § 15b auch auf der Grundlage eines Fixpreises gemäß § 15a und § 23 Abs. 4a von der Bauvereinigung vereinbart werden, wobei bei der Berechnung der jeweiligen Entgeltsbestandteile nach den Z 1 bis 4 und 8 auch die in der Zwischenzeit eingetretene Änderung des Geldwertes berücksichtigt werden kann.
+(1a) Die gemäß Abs. 1 vom Mieter oder sonstigen Nutzungsberechtigten vor Abschluß des Vertrages oder aus diesem Anlaß zur Finanzierung des Bauvorhabens zusätzlich zu erbringenden Beiträge und die nach den Z 1 bis 4 und 8 des Abs. 1 anzurechnenden Beträge können in den Fällen des § 15c lit. a Z 1 auch auf der Grundlage eines Fixpreises gemäß § 15a und § 23 Abs. 4b von der Bauvereinigung vereinbart werden, wobei bei der Berechnung der jeweiligen Entgeltsbestandteile nach den Z 1 bis 4 und 8 auch die in der Zwischenzeit eingetretene Änderung des Geldwertes berücksichtigt werden kann.
 (2) Reichen die nicht verbrauchten Erhaltungs- und Verbesserungsbeiträge und die künftig im gesetzlichen Höchstausmaß einzuhebenden Erhaltungs- und Verbesserungsbeiträge auch unter Einrechnung der Einnahmen aus der Vermietung oder Überlassung von Dach- und Fassadenflächen zu Werbezwecken zur ordnungsmäßigen Erhaltung der Baulichkeit oder von Baulichkeiten, sofern diese hinsichtlich der Berechnung des Entgelts eine wirtschaftliche Einheit bilden, nicht aus, so kann die Bauvereinigung bei Gericht zur Deckung des Fehlbetrages eine Erhöhung des Betrages nach Abs. 1 Z 5 begehren. Das Gericht hat darüber zu entscheiden, von wann an und in welchem Umfang dieser Betrag erhöht wird und, unter Bedachtnahme auf die wirtschaftliche Lage der Mieter und sonstigen Nutzungsberechtigten, auf welche Zeit der erhöhte Betrag zu entrichten ist; der Zeitraum darf aber zehn Jahre nicht übersteigen. Der erhöhte Betrag ist für alle Mieter oder sonstigen Nutzungsberechtigten im gleichen Verhältnis zum bisher Geleisteten festzusetzen. Wurde zur Deckung des Fehlbetrags eigenes oder fremdes Kapital verwendet, so sind Verzinsung, Tilgung und Geldbeschaffungskosten anzurechnen. Schriftliche Vereinbarungen mit allen Mietern oder sonstigen Nutzungsberechtigten über die Erhöhung des Betrages nach Abs. 1 Z 5 sind zulässig. Arbeiten, die kraft eines öffentlich-rechtlichen Auftrags vorzunehmen sind oder die der Behebung von der Sicherheit von Personen oder Sachen gefährdenden Baugebrechen dienen, sowie die zur Aufrechterhaltung des Betriebes von bestehenden Wasserleitungs-, Lichtleitungs-, Gasleitungs-, Beheizungs- (einschließlich der zentralen Wärmeversorgungsanlagen), Kanalisations- und sanitären Anlagen erforderlichen Arbeiten sind vorweg durchzuführen.
 (2a) Zur Finanzierung der Kosten von Maßnahmen im Sinne des § 14a Abs. 2 Z 7 kann abweichend von Abs. 2 zweiter Satz auch ein Zeitraum von bis zu 15 Jahren treten, wenn die Bestanddauer der Maßnahmen oder die Dauer einer öffentlichen Förderung einen Zeitraum von zehn Jahren übersteigt.
+(2b) Reichen die nicht verbrauchten Erhaltungs- und Verbesserungsbeiträge und die künftig im gesetzlichen Höchstausmaß einzuhebenden Erhaltungs- und Verbesserungsbeiträge bei Vermietung von im Wohnungseigentum der Bauvereinigung stehenden Wohnungseigentumsobjekten zur Deckung der Kosten gemäß § 14d Abs. 1a sowie von Kosten gemäß § 14a Abs. 2 Z 2 und 7 nicht aus, so kann die Bauvereinigung bei Gericht zur Deckung des Fehlbetrages eine Erhöhung des Betrages nach Abs. 1 Z 5 begehren. Die Absätze 2 und 2a sind sinngemäß anzuwenden.
 (3) Wird vor Durchführung einer Erhaltungsarbeit eine Erhöhung des Betrages nach Abs. 1 Z 5 begehrt, so hat das Gericht auf Antrag zunächst dem Grunde nach zu entscheiden, ob und inwieweit die bestimmt bezeichnete Erhaltungsarbeit die Erhöhung des Betrages nach Abs. 1 Z 5 rechtfertigt und innerhalb welches Zeitraumes, der zehn Jahre nicht übersteigen darf, die dafür erforderlichen Kosten durch die erhöhten Erhaltungs- und Verbesserungsbeiträge zu decken sind.
 (3a) Werden Baumaßnahmen nach § 13 Abs. 7 durchgeführt, so hat das Gericht auf Antrag der Bauvereinigung über die Höhe der Kosten zu entscheiden, die aus den nicht verbrauchten Erhaltungs- und Verbesserungsbeiträgen zu decken sind. Reichen die somit verbleibenden Erhaltungs- und Verbesserungsbeiträge zur Deckung der Kosten für die jeweils erkennbaren und in absehbarer Zeit notwendig werdenden Erhaltungsarbeiten sowie nützlichen Verbesserungsarbeiten nicht aus, so sind die Fehlbeträge aus den künftigen Erhaltungs- und Verbesserungsbeiträgen zu decken. Dabei darf unabhängig vom Baualter der gesetzliche Höchstbetrag gemäß § 14d Abs. 2 Z 1 ausgeschöpft werden.
+(3b) Das Gericht hat über Antrag der Bauvereinigung über die Höhe der Kosten zu entscheiden, die aus den nicht verbrauchten und zukünftigen Erhaltungs- und Verbesserungsbeiträgen zu decken wären, um eine Sanierung der Baulichkeit und der bestehenden Miet- oder sonstigen Nutzungsgegenstände gemäß § 2 Z 2 durchzuführen.
 (4) Verpflichtet sich die Bauvereinigung, die in der Grundsatzentscheidung (Abs. 3) genannten Erhaltungsarbeiten innerhalb einer angemessenen Frist in Angriff zu nehmen und durchzuführen, so kann das Gericht auf Antrag aussprechen, daß eine vorläufige Erhöhung des Betrages nach Abs. 1 Z 5 zulässig ist. Beginn und Ausmaß dieser vorläufigen Erhöhung sind unter Berücksichtigung der bereits vorliegenden Verfahrensergebnisse so festzusetzen, daß sie das sich in der endgültigen Erhöhung voraussichtlich ergebende Ausmaß nicht übersteigen. Hält die Bauvereinigung ihre Pflicht zur Durchführung der Arbeiten nicht ein, so hat sie – unbeschadet der Bestimmungen des § 14c – die aus der vorläufigen Erhöhung des Betrages nach Abs. 1 Z 5 sich ergebenden Mehrbeträge samt einer angemessenen Verzinsung zurückzuerstatten.
 (5) Werden an einer Baulichkeit Sanierungsmaßnahmen vorgenommen, für die eine Förderung aus öffentlichen Mitteln gewährt worden ist, sind ferner die zur Finanzierung erforderlichen Darlehen innerhalb eines Zeitraumes zurückzuzahlen, der zehn Jahre nicht übersteigt, und ist außerdem zur Finanzierung der Sanierungsmaßnahmen (Deckung des Fehlbetrages) eine Erhöhung des Erhaltungs- und Verbesserungsbeitrages notwendig, so gelten Sanierungsmaßnahmen in den Verfahren zur Erhöhung dieses Betrages als Erhaltungsarbeiten. Die Erhöhung des Erhaltungs- und Verbesserungsbeitrages darf jedoch nicht das Ausmaß übersteigen, das sich bei bloßer Durchführung von Erhaltungsarbeiten (§ 14a) ohne Gewährung von öffentlichen Förderungsmitteln ergeben würde.
 (5a) Von den Bestimmungen des Abs. 1 zweiter Satz in Verbindung mit Z 7 und den entsprechenden Regelungen des Heizkostenabrechnungsgesetzes kann abgewichen werden, wenn aus Entgeltsbestandteilen, deren Höhe vom Verbrauch oder von der anfallenden Menge abhängt, Aufwendungen zur Senkung des Verbrauchs (der anfallenden Menge) gedeckt werden sollen. Diesfalls darf eine Abnahme der diesen Entgeltsbestandteilen zugrunde liegenden Kosten so lange, höchstens jedoch für 15 Jahre, unberücksichtigt bleiben, als es zur Deckung der Aufwendungen erforderlich ist. Bei der sachgerechten Festlegung der gleichbleibenden Beträge auf Grund der Jahrespauschalverrechnung können Änderungen des Geldwertes während des erforderlichen Deckungszeitraumes berücksichtigt werden.
@@ -271,13 +273,13 @@ Der Betrag nach Z 2 ist bei erstmaliger Festsetzung des Entgelts im Ausmaß von 
 zuzuführen.
 
 ## Art. 1 § 14a
-<!-- {"label":"Art. 1 § 14a","id":"NOR40008344","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"Art. 1 § 14a","id":"NOR40080551","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
-Erhaltung
-§ 14a. (1) Bei der Überlassung des Gebrauchs einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages hat die Bauvereinigung nach Maßgabe der rechtlichen, wirtschaftlichen und technischen Gegebenheiten und Möglichkeiten dafür zu sorgen, daß die Baulichkeit, die vermieteten oder zur Nutzung überlassenen Wohnungen oder Geschäftsräume und die der gemeinsamen Benützung der Bewohner der Baulichkeit dienenden Anlagen im jeweils ortsüblichen Standard erhalten werden. Im übrigen bleibt § 1096 ABGB unberührt.
+**Erhaltung**
+§ 14a. (1) Bei der Überlassung des Gebrauchs einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages hat die Bauvereinigung nach Maßgabe der rechtlichen, wirtschaftlichen und technischen Gegebenheiten und Möglichkeiten dafür zu sorgen, daß die Baulichkeit, die vermieteten oder zur Nutzung überlassenen Wohnungen oder Geschäftsräume und die der gemeinsamen Benützung der Bewohner der Baulichkeit dienenden Anlagen im jeweils ortsüblichen Standard erhalten und erhebliche Gefahren für die Gesundheit der Bewohner beseitigt werden. Im übrigen bleibt § 1096 ABGB unberührt.
 (2) Die Erhaltung im Sinn des Abs. 1 umfaßt:
 - 1. die Arbeiten, die zur Erhaltung der allgemeinen Teile der Baulichkeit erforderlich sind;
-- 2. die Arbeiten, die zur Erhaltung der Wohnungen, Geschäftsräume, Einstellplätze (Garagen) oder Abstellplätze der Baulichkeit erforderlich sind; diese Arbeiten jedoch nur dann, wenn es sich um die Behebung von ernsten Schäden der Baulichkeit handelt oder wenn sie erforderlich sind, um eine zu vermietende Wohnung, einen zu vermietenden Geschäftsraum, einen zu vermietenden Einstellplatz (Garage) oder einen zu vermietenden Abstellplatz in brauchbarem Zustand zu übergeben;
+- 2. die Arbeiten, die zur Erhaltung der Wohnungen, Geschäftsräume, Einstellplätze (Garagen) oder Abstellplätze der Baulichkeit erforderlich sind; diese Arbeiten jedoch nur dann, wenn es sich um die Behebung von ernsten Schäden der Baulichkeit oder um die Beseitigung einer vom Miet- oder sonstigen Nutzungsgegenstand ausgehenden erheblichen Gesundheitsgefährdung handelt oder wenn sie erforderlich sind, um eine zu vermietende Wohnung, einen zu vermietenden Geschäftsraum, einen zu vermietenden Einstellplatz (Garage) oder einen zu vermietenden Abstellplatz in brauchbarem Zustand zu übergeben;
 - 3. die Arbeiten, die zur Aufrechterhaltung des Betriebes von bestehenden, der gemeinsamen Benützung der Bewohner dienenden Anlagen, wie im besonderen von zentralen Wärmeversorgungsanlagen, Personenaufzügen oder zentralen Waschküchen erforderlich sind, es sei denn, daß alle Mieter oder sonstigen Nutzungsberechtigten der Baulichkeit für die gesamte Dauer ihres Miet- oder sonstigen Nutzungsvertrages auf die Benützung der Anlage verzichten; ist die Erhaltung einer bestehenden Anlage unter Bedachtnahme auf die Kosten der Errichtung und des Betriebes einer vergleichbaren neuen Anlage wirtschaftlich nicht vertretbar, so ist anstelle der Erhaltung der bestehenden Anlage eine vergleichbare neue Anlage zu errichten;
 - 4. die Neueinführungen oder Umgestaltungen, die kraft öffentlich-rechtlicher Verpflichtungen vorzunehmen sind, wie etwa der Anschluß an eine Wasserleitung oder an eine Kanalisierung, die Installation von geeigneten Schutzvorrichtungen für die Energieversorgung oder von Geräten zur Feststellung des individuellen Energieverbrauchs;
 - 5. die Installation von technisch geeigneten Gemeinschaftseinrichtungen zur Senkung des Energieverbrauchs oder die der Senkung des Energieverbrauchs sonst dienenden Ausgestaltungen der Baulichkeit, von einzelnen Teilen der Baulichkeit oder von einzelnen Wohnungen oder Geschäftsräumen, wenn und insoweit die hiefür erforderlichen Kosten in einem wirtschaftlich vernünftigen Verhältnis zum allgemeinen Erhaltungszustand der Baulichkeit und den zu erwartenden Einsparungen stehen;
@@ -305,12 +307,13 @@ Erhaltung
 (4) Nützliche Verbesserungen im Inneren einer Wohnung oder eines Geschäftsraumes bedürfen der Zustimmung des Mieters oder sonstigen Nutzungsberechtigten der (des) von der Verbesserung betroffenen Wohnung (Geschäftsraumes).
 
 ## Art. 1 § 14c
-<!-- {"label":"Art. 1 § 14c","id":"NOR12159396","since":"2000-01-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"Art. 1 § 14c","id":"NOR40080552","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Auftrag zur Durchführung von Erhaltungs- oder Verbesserungsarbeiten**
 § 14c. (1) Unterläßt die Bauvereinigung durchzuführende Erhaltungs- oder Verbesserungsarbeiten, so hat ihr das Gericht (die Gemeinde) auf Antrag die Vornahme der Arbeiten binnen angemessener, ein Jahr nicht übersteigender Frist aufzutragen. Sind darunter Arbeiten, die nach § 14 Abs. 2 vorweg durchzuführen sind, so ist die Durchführung dieser Arbeiten vorweg aufzutragen. Zur Antragstellung sind berechtigt
 - 1. die Gemeinde, in der die Baulichkeit gelegen ist, im eigenen Wirkungsbereich und jeder Mieter oder sonstige Nutzungsberechtigte der Baulichkeit hinsichtlich der Erhaltungsarbeiten (§ 14a Abs. 2 Z 1 bis 4 und 6),
 - 2. die Mehrheit der Mieter oder sonstigen Nutzungsberechtigten – berechnet nach der Anzahl der im Zeitpunkt der Antragstellung vermieteten Wohnungen oder Geschäftsräume – der Baulichkeit hinsichtlich der in § 14a Abs. 2 Z 5 genannten Erhaltungsarbeiten und der nützlichen Verbesserungen nach Maßgabe des § 14b.
+(1a) Der Bauvereinigung können Erhaltungsarbeiten zur Beseitigung einer erheblichen Gesundheitsgefährdung im Sinn des § 14a Abs. 1 und Abs. 2 Z 2 nur aufgetragen werden, wenn sich die Gesundheitsgefährdung nicht durch andere, den Bewohnern des Hauses zumutbare Maßnahmen abwenden lässt.
 (2) Der in Rechtskraft erwachsene Auftrag zur Durchführung von Erhaltungs- oder Verbesserungsarbeiten nach Abs. 1 ist ein Exekutionstitel, der nach dem fruchtlosen Ablauf der zur Vornahme der Arbeiten bestimmten Frist jeden Mieter oder sonstigen Nutzungsberechtigten der Baulichkeit und die Gemeinde im eigenen Wirkungsbereich als betreibende Partei zum Antrag berechtigt, zum Zwecke der Durchführung der aufgetragenen Arbeiten, der Aufnahme und Tilgung des erforderlichen Kapitals und der ordnungsgemäßen Erhaltung und Verwaltung der Baulichkeit bis zur Tilgung des Kapitals für die Baulichkeit einen Verwalter zu bestellen. Zum Verwalter kann die Gemeinde oder eine andere gemeinnützige Bauvereinigung, wenn sie sich dazu bereit erklären, bestellt werden. Der bestellte Verwalter ist im besonderen befugt, zur Finanzierung der aufgetragenen Arbeiten namens der Bauvereinigung ein auf inländische Währung lautendes Hypothekardarlehen gegen angemessene Verzinsung aufzunehmen, die Übernahme einer Bürgschaft durch eine Gebietskörperschaft anzustreben, die erforderlichen Urkunden zu fertigen und die grundbücherliche Sicherstellung auf der Liegenschaft, an der die Arbeit vorgenommen werden soll, durchzuführen. Im übrigen sind hierauf die §§ 98, 99, 103, 108 bis 121, 130 und 132 der Exekutionsordnung sinngemäß anzuwenden. Über den Exekutionsantrag entscheidet das im § 22 Abs. 1 bestimmte Gericht im Verfahren außer Streitsachen, es sei denn, daß für die Baulichkeit bereits eine Zwangsverwaltung nach §§ 97 ff. der Exekutionsordnung anhängig ist. Ist für das Haus bereits ein Zwangsverwalter nach §§ 97 ff. der Exekutionsordnung bestellt, so hat das Exekutionsgericht dem bestellten Zwangsverwalter aufzutragen, die aufgetragenen Arbeiten vordringlich durchzuführen, und ihm die vorstehend genannten Ermächtigungen zu erteilen.
 (3) Die Zwangsverwaltung nach Abs. 2 ist nach Einvernehmung der Parteien einzustellen, wenn
 - 1. die aufgetragenen Arbeiten durchgeführt und das hiezu aufgenommene Kapital getilgt ist,
@@ -320,10 +323,11 @@ Erhaltung
 (4) Ist zur Finanzierung der Kosten einer nach Abs. 1 beantragten Erhaltungsarbeit, die nicht vorweg aufzutragen ist, die Einhebung eines erhöhten Entgelts erforderlich, so ist der Antrag abzuweisen, wenn die Mehrheit der Mieter oder sonstigen Nutzungsberechtigten – berechnet nach der Anzahl der im Zeitpunkt des Widerspruchs vermieteten Wohnungen und Geschäftsräume – der Baulichkeit und die Bauvereinigung der Vornahme der beantragten Arbeit widersprechen. Wird ein solcher Widerspruch nicht erhoben, so hat in diesem Fall so wie auch dann, wenn die Bauvereinigung neben der beantragten Erhaltungsarbeit, die nicht vorweg aufzutragen ist, noch andere unmittelbar heranstehende Erhaltungsarbeiten durchführen will, zu deren Finanzierung die Einhebung eines erhöhten Entgelts (§ 14 Abs. 2 bis 5) erforderlich ist, das Gericht (die Gemeinde) auf Antrag der Bauvereinigung, des von ihr oder des nach Abs. 2 bestellten Verwalters mit der Entscheidung nach Abs. 1 auch die Entscheidung über die Bewilligung zur Einhebung eines erhöhten Entgelts zu verbinden.
 
 ## Art. 1 § 14d
-<!-- {"label":"Art. 1 § 14d","id":"NOR40030011","since":"2002-01-01","amended_by":"BGBl. I Nr. 71/2002"} -->
+<!-- {"label":"Art. 1 § 14d","id":"NOR40080553","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Erhaltungs- und Verbesserungsbeitrag**
 § 14d. (1) Die Bauvereinigung hat im Interesse einer rechtzeitigen und vorausschauenden Sicherstellung der Finanzierung der Kosten der jeweils erkennbaren und in absehbarer Zeit notwendig werdenden Erhaltungsarbeiten sowie von nützlichen Verbesserungsarbeiten die Entrichtung eines Erhaltungs- und Verbesserungsbeitrages zu verlangen, sofern der Miet- oder sonstige Nutzungsgegenstand in einem Gebäude gelegen ist, für das die Baubehörde den Abbruch weder bewilligt noch aufgetragen hat. Bei Verwendung eigenen oder fremden Kapitals gelten Verzinsung und Geldbeschaffungskosten als Kosten der Erhaltungs- und Verbesserungsarbeiten.
+(1a) Kosten gemäß Abs. 1 sind auch die der Erhaltung und Verbesserung gewidmeten (§ 19a Abs. 2 lit. e) angemessenen Beiträge zur Rücklage gemäß § 31 Abs. 1 WEG 2002.
 (2) Der Erhaltungs- und Verbesserungsbeitrag darf je Quadratmeter der Nutzfläche und Monat
 - 1. sofern das Erstbezugsdatum mindestens 20 Jahre zurückliegt, 1,32 Euro,
 - 2. sofern das Erstbezugsdatum weniger als 20, mindestens aber zehn Jahre zurückliegt, zwei Drittel dieses Betrages und
@@ -331,19 +335,31 @@ Erhaltung
 nicht übersteigen.
 Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 wertgesichert.
 (3) Zur Finanzierung von Verbesserungsarbeiten zur Fernwärmeversorgung gemäß § 14b Abs. 2 Z 3a kann die Entrichtung eines Erhaltungs- und Verbesserungsbeitrages nach Abs. 2 Z 2 auch dann verlangt werden, wenn das Erstbezugsdatum im Zeitpunkt des erstmaligen Einhebens des Erhaltungs- und Verbesserungsbeitrages weniger als zehn Jahre zurückliegt.
-(4) Die Bauvereinigung muß dieses Verlangen dem Mieter oder sonstigen Nutzungsberechtigten spätestens zwei Monate vor dem Entgeltstermin, zu dem die Entrichtung des Erhaltungs- und Verbesserungsbeitrages gefordert wird, schriftlich mit der Verpflichtung bekanntgeben, daß der so geforderte Erhaltungs- und Verbesserungsbeitrag, soweit er den Betrag nach Abs. 2 Z 3 übersteigt, innerhalb von zehn Jahren ab der jeweiligen Entrichtung zur Finanzierung von Erhaltungs- und Verbesserungsarbeiten verwendet und hierüber jeweils zum 30. Juni eines jeden Kalenderjahres eine gesonderte Abrechnung (§ 19 Abs. 1) gelegt wird; zur Erfüllung der Schriftform reicht bei automationsunterstützt hergestellten Erklärungen an Stelle der eigenhändigen Unterschrift des Erklärenden auch die drucktechnische Anführung von dessen Namen aus. Mit dem schriftlichen Verlangen eines den Betrag nach Abs. 2 Z 3 übersteigenden Erhaltungs- und Verbesserungsbeitrages sind auch Art, Umfang und Kostenschätzungen der aus dem so geforderten Erhaltungs- und Verbesserungsbeitrag zu finanzierenden Erhaltungs- und Verbesserungsarbeiten bekanntzugeben.
+(4) Die Bauvereinigung muß dieses Verlangen dem Mieter oder sonstigen Nutzungsberechtigten spätestens zwei Monate vor dem Entgeltstermin, zu dem die Entrichtung des Erhaltungs- und Verbesserungsbeitrages gefordert wird, schriftlich mit der Verpflichtung bekanntgeben, daß der so geforderte Erhaltungs- und Verbesserungsbeitrag, soweit er den Betrag nach Abs. 2 Z 3 übersteigt, innerhalb von zehn Jahren ab der jeweiligen Entrichtung zur Finanzierung von Erhaltungs- und Verbesserungsarbeiten verwendet wird; zur Erfüllung der Schriftform reicht bei automationsunterstützt hergestellten Erklärungen an Stelle der eigenhändigen Unterschrift des Erklärenden auch die drucktechnische Anführung von dessen Namen aus. Mit dem schriftlichen Verlangen eines den Betrag nach Abs. 2 Z 3 übersteigenden Erhaltungs- und Verbesserungsbeitrages sind auch Art, Umfang und Kostenschätzungen der aus dem so geforderten Erhaltungs- und Verbesserungsbeitrag zu finanzierenden Erhaltungs- und Verbesserungsarbeiten bekanntzugeben.
 (4a) Wird von der Bauvereinigung die Einhebung eines Erhaltungs- und Verbesserungsbeitrages nach Abs. 2 Z 1 für die Durchführung von Verbesserungsarbeiten, die über die normale Ausstattung gemäß § 2 Z 2 hinausgehen, begehrt, kann mindestens ein Viertel der Mieter oder sonstigen Nutzungsberechtigten innerhalb von zwei Monaten ab dem Einhebungsbegehren die gerichtliche Überprüfung hinsichtlich der Zweckmäßigkeit und Angemessenheit der veranschlagten Kosten dieser Verbesserungsarbeiten beantragen.
 (5) Erhöht sich der Erhaltungs- und Verbesserungsbeitrag infolge einer sich aus § 16 Abs. 6 des Mietrechtsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 ergebenden Veränderung des Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index, so hat der Mieter oder sonstige Nutzungsberechtigte der Bauvereinigung den erhöhten Erhaltungs- und Verbesserungsbeitrag von dem auf das Wirksamwerden der Indexveränderung folgenden Zinstermin an zu entrichten, wenn die Bauvereinigung dem Mieter oder sonstigen Nutzungsberechtigten in einem nach dem Wirksamwerden der Indexveränderung ergehenden Schreiben, jedoch spätestens 14 Tage vor dem Termin, ihr darauf gerichtetes Erhöhungsbegehren bekanntgibt.
 (6) Für Erhaltungs- und (oder) Verbesserungsarbeiten, die erhebliche Mittel erfordern, dürfen Erhaltungs- und Verbesserungsbeiträge nur dann herangezogen werden, wenn die Bauvereinigung spätestens zwei Monate vor Inangriffnahme dieser Arbeiten diese den Mietern oder sonstigen Nutzungsberechtigten bekanntgibt. Diese Frist darf unterschritten werden, wenn es sich um besonders dringliche Arbeiten nach § 14 Abs. 2 letzter Satz handelt. Die Bekanntgabe hat den Umfang der beabsichtigten Arbeiten und die Höhe der voraussichtlichen Kosten zu umfassen. Sie hat durch Auflage an einer geeigneten Stelle zu geschehen; ist ein auf Antrag der Mehrheit der Mieter oder sonstigen Nutzungsberechtigten eingeleitetes Verfahren zur Durchsetzung von Erhaltungsarbeiten nach § 14c anhängig oder wird ein solches Verfahren innerhalb von einem Monat nach der Bekanntgabe anhängig gemacht, so kann das Gericht anordnen, daß mit der Inangriffnahme von Verbesserungsarbeiten bis zur rechtskräftigen Beendigung des Verfahrens zuzuwarten ist. Der Verwendungszeitraum (Abs. 4 und 7) verlängert sich um die Dauer dieses Verfahrens.
 (7) Verwendet die Bauvereinigung die von den Mietern oder sonstigen Nutzungsberechtigten entrichteten Erhaltungs- und Verbesserungsbeiträge nicht innerhalb einer Frist von zehn Kalenderjahren zur Finanzierung einer Erhaltungs- oder Verbesserungsarbeit, so hat die Bauvereinigung unverzüglich die von den Mietern oder sonstigen Nutzungsberechtigten entrichteten Erhaltungs- und Verbesserungsbeiträge zuzüglich einer angemessenen Verzinsung insoweit zurückzuerstatten, als diese die nach Abs. 2 Z 3 errechneten Beträge übersteigen.
 (8) Zur Rückforderung des nicht verbrauchten Erhaltungs- und Verbesserungsbeitrages (samt angemessener Verzinsung) ist der Mieter oder sonstige Nutzungsberechtigte berechtigt, der im Zeitpunkt der Fälligkeit dieses Anspruchs Mieter oder Nutzungsberechtigter der Wohnung oder des sonstigen Mietgegenstandes ist; rückzahlungspflichtig ist der Vermieter oder die Bauvereinigung, die zu diesem Zeitpunkt Hauseigentümer oder Baurechtsberechtigte sind.
+(8a) Mit Abgabe der Erklärung gemäß § 15e Abs. 3 erwirbt der Mieter oder sonstige Nutzungsberechtigte bei erstmaliger Wohnungseigentumsbegründung einen Anspruch auf Übertragung sämtlicher, bei nachträglichem Wohnungseigentumserwerb hingegen nur auf Übertragung der auf den jeweiligen Miet- oder sonstigen Nutzungsgegenstand entfallenden, zum Zeitpunkt der Abrechnung nach § 19b oder § 19c nicht verbrauchten Erhaltungs- und Verbesserungsbeiträge, insoweit diese die nach Abs. 2 Z 3 errechneten Beträge übersteigen, einschließlich der seit ihrer Einhebung gemäß Abs. 9 anteilig angerechneten Zinsen, in die Rücklage gemäß § 31 WEG 2002.
 (9) Erhaltungs- und Verbesserungsbeiträge gemäß Abs. 2 Z 1 und 2 sind vom Zeitpunkt ihrer Einhebung bis zum Zeitpunkt ihrer Verwendung mit dem um zwei Prozentpunkte verminderten Periodenschnitt der Sekundärmarktrendite aller Bundesanleihen des jeweiligen vorangegangenen Kalenderjahres zu verzinsen. Die Zinsen sind den Erhaltungs- und Verbesserungsbeiträgen zuzuzählen und in der Jahresabrechnung gesondert auszuweisen.
 
-## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR40026141","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+## Art. 1 § 14e
+<!-- {"label":"Art. 1 § 14e","id":"NOR40080554","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
-Berechnung des Preises
-§ 15. (1) Der Preis für die Übertragung des Eigentums (Miteigentum) an Wohnungen, Heimen, Geschäftsräumen, Gemeindeeinrichtungen, Einstellplätzen (Garagen), Abstellplätzen oder für die Einräumung des Wohnungseigentums, sofern die erste Überlassung nicht in Miete oder sonstiger Nutzung erfolgt ist (§ 15b Abs. 1 lit. a), ist angemessen, wenn er unter Bedachtnahme auf § 13 gebildet wird. Wird ein Miteigentumsanteil übertragen, so gilt der dem Anteil entsprechende Betrag als angemessener Preis, sofern schriftlich nicht anderes vereinbart wurde oder eine andere Aufteilung durch gerichtliche Entscheidung vorliegt.
+**Vermietung von Wohnungseigentumsobjekten**
+§ 14e. Das Entgelt für die Überlassung eines Miet- oder sonstigen Nutzungsgegenstandes gemäß § 20 Abs. 1 Z 2b, der im Wohnungseigentum einer Bauvereinigung steht, richtet sich bezüglich seiner Zulässigkeit weiterhin nach den §§ 13 bis 14d, bezüglich seiner Abrechnung jedoch vorrangig nach den nach wohnungseigentumsrechtlichen Grundsätzen auf dieses Wohnungseigentumsobjekt entfallenden Beträgen entsprechend § 19a Abs. 2 lit. a bis d (gemäß § 19d Abs. 1 Z 1) sowie hinsichtlich der Erhaltungs- und Verbesserungsbeiträge nach § 19d Abs. 1 Z 2 und Abs. 2.
+
+## Art. 1 § 14f
+<!-- {"label":"Art. 1 § 14f","id":"NOR40080555","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+
+§ 14f. Wird an einer Baulichkeit erstmals Wohnungseigentum begründet, so gilt für bestehende Miet- oder sonstige Nutzungsverhältnisse § 14e als vereinbart.
+
+## Art. 1 § 15
+<!-- {"label":"Art. 1 § 15","id":"NOR40080556","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+
+**Berechnung des Preises**
+§ 15. (1) Der Preis für die Übertragung des Eigentums (Miteigentum) an Wohnungen, Heimen, Geschäftsräumen, Gemeindeeinrichtungen, Einstellplätzen (Garagen), Abstellplätzen oder für die Einräumung des Wohnungseigentums, sofern die erste Überlassung nicht in Miete oder sonstiger Nutzung erfolgt ist (§ 15b Abs. 1 lit. a), ist angemessen, wenn er unter Bedachtnahme auf § 13 gebildet wird. Wird ein Miteigentumsanteil übertragen, so gilt der dem Anteil entsprechende Betrag als angemessener Preis, sofern schriftlich nicht anderes (spätestens bei Bekanntgabe des Preises) vereinbart wurde oder eine andere Aufteilung durch gerichtliche Entscheidung vorliegt.
 (2) In der Verordnung gemäß § 13 Abs. 3 ist bei der Erstellung der Richtlinien für die Ermittlung des Preises auf die Bildung einer Rücklage nach den Grundsätzen einer ordnungsmäßigen Wirtschaftsführung Bedacht zu nehmen.
 
 ## Art. 1 § 15a
@@ -391,9 +407,9 @@ Der Satz in der Höhe von 50 € gemäß lit. a vermindert oder erhöht sich jew
 (3) Der nach Abs. 2 vom Gericht festgesetzte Preis tritt an die Stelle des angebotenen (vereinbarten) Fixpreises.
 
 ## Art. 1 § 15e
-<!-- {"label":"Art. 1 § 15e","id":"NOR40030012","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2002"} -->
+<!-- {"label":"Art. 1 § 15e","id":"NOR40080557","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
-Antrag auf nachträgliche Übertragung in das Wohnungseigentum
+**Antrag auf nachträgliche Übertragung in das Wohnungseigentum**
 § 15e. (1) Stellt ein Mieter oder sonstiger Nutzungsberechtigter in den Fällen
 - a) des § 15c lit. a Z 1 nach Ablauf von zehn, höchstens aber fünfzehn Jahren nach erstmaligem Bezug der Baulichkeit (eines nachträglich errichteten weiteren Miet- oder Nutzungsgegenstandes),
 - b) des § 15c lit. a Z 2 nach zehn-, höchstens aber fünfzehnjähriger Dauer seines Miet- oder sonstigen Nutzungsvertrages
@@ -402,13 +418,14 @@ einen Antrag auf nachträgliche Übertragung in das Wohnungseigentum, hat die Ba
 (3) Erklärt der Mieter oder sonstige Nutzungsberechtigte binnen sechs Monaten schriftlich entweder
 - a) das Angebot der Bauvereinigung anzunehmen oder
 - b) den Miet- oder sonstigen Nutzungsgegenstand zu dem vom Gericht festgesetzten Preis erwerben zu wollen, sowie alle Verpflichtungen (einschließlich aller Finanzierungsübernahmen) gemäß § 15b Abs. 1 lit. d zu übernehmen, wird er mit Erfüllung seiner Zahlungsverpflichtungen gegenüber der Bauvereinigung Wohnungseigentumsbewerber gemäß § 2 Abs. 6 Wohnungseigentumsgesetz 2002, BGBl. I Nr. 70/2002.
+(3a) Im Falle der rechtzeitigen Erhebung von Einwendungen gegen den Fixpreis nach § 15d Abs. 2 enden die Fristen nach Abs. 3 frühestens drei Monate nach rechtskräftiger Entscheidung über die Einwendungen.
 (4) § 37 Abs. 1 Wohnungseigentumsgesetz 2002, BGBl. I Nr. 70/2002, ist nicht anzuwenden.
 
 ## Art. 1 § 15f
-<!-- {"label":"Art. 1 § 15f","id":"NOR40026147","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 1 § 15f","id":"NOR40080558","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
-Vorkaufsrecht des Mieters
-§ 15f. Erfolgt keine fristgerechte Erklärung gemäß § 15e Abs. 3, tritt anstelle eines Anspruchs gemäß § 15c ein Anspruch auf Einräumung eines Vorkaufsrechts für weitere fünf Jahre nach Ablauf der Frist, wenn das Miet- oder sonstige Nutzungsverhältnis nicht vorher aufgelöst wird.
+**Vorkaufsrecht des Mieters**
+§ 15f. Erfolgt keine fristgerechte Erklärung gemäß § 15e Abs. 3, tritt anstelle eines Anspruchs gemäß § 15c ein Vorkaufsrecht für weitere fünf Jahre nach Ablauf der Frist, wenn das Miet- oder sonstige Nutzungsverhältnis nicht vorher aufgelöst wird.
 
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR40030013","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2002"} -->
@@ -446,24 +463,24 @@ Vorkaufsrecht des Mieters
 (4) Für die von der Bauvereinigung zur Umfinanzierung eingesetzten Eigen- oder Fremdmittel können auch die Beträge gemäß § 14 Abs. 7 Z 1 verwendet werden.
 
 ## Art. 1 § 17b
-<!-- {"label":"Art. 1 § 17b","id":"NOR40026149","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 1 § 17b","id":"NOR40080672","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
-Umfinanzierung von Fremdmitteln
-§ 17b. Abweichend von § 13 Abs. 2 können von der Bauvereinigung zur Finanzierung der gesamten Herstellungskosten eingesetzte Fremdmittel ganz oder teilweise durch Eigenmittel der Bauvereinigung ersetzt oder sonst umfinanziert werden, sofern sich dadurch die gemäß § 14 Abs. 1 der Berechnung des Entgelts zugrunde zu legenden Beträge jedenfalls nicht erhöhen. § 17a Abs. 4 ist sinngemäß anzuwenden.
+**Umfinanzierung von Fremdmitteln**
+§ 17b. Abweichend von § 13 Abs. 2 können von der Bauvereinigung zur Finanzierung der gesamten Herstellungskosten eingesetzte Fremdmittel ganz oder teilweise durch Eigenmittel der Bauvereinigung ersetzt oder sonst umfinanziert werden, sofern sich dadurch die gemäß § 14 Abs. 1 der Berechnung des Entgelts zugrunde zu legenden Beträge jedenfalls nicht erhöhen. § 13 Abs. 2b und § 17a Abs. 4 sind sinngemäß anzuwenden.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR40026150","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40080673","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Zwingende Vertragsbestimmungen**
 § 18. (1) In Verträgen im Sinne des § 13 Abs. 1 sind die zu erbringenden Grund- und Baukosten getrennt anzuführen und Berechnungsgrundlagen (Preisbasis) aufzunehmen, die nicht länger als ein Jahr, gerechnet vom Vertragsabschluß, zurückliegen und die, sofern mit der Bauführung nicht innerhalb eines Jahres begonnen wird, mit Baubeginn entsprechend berichtigt werden. Ferner sind in den Miet- oder sonstigen Nutzungsverträgen der in § 17 Abs. 4 erster Satz angeführte Zeitpunkt sowie jene Beträge anzuführen, die im Zusammenhang mit dem erstmaligen Bezug des Miet- oder sonstigen Nutzungsgegenstandes als Grund- und Baukostenbeiträge zu leisten waren oder sind.
-(2) Abweichend von Abs. 1 ist in Verträgen über die Vereinbarung eines Fixpreises gemäß § 15a nur die diesem Preis zugrunde gelegte normale Ausstattung anzuführen. Bei Sonderausstattungen ist anzugeben, was davon im Fixpreis berücksichtigt ist.
+(2) Abweichend von Abs. 1 ist in Verträgen über die Vereinbarung eines Fixpreises gemäß § 15a oder § 15d nur die diesem Preis zugrunde gelegte normale Ausstattung anzuführen. Bei Sonderausstattungen ist anzugeben, was davon im Fixpreis berücksichtigt ist.
 (3) Einwendungen gegen die Höhe der dem Entgelt (Preis) zugrunde gelegten gesamten Herstellungskosten (§ 13 Abs. 2) sind binnen drei Kalenderjahren ab erstmaligem Bezug der Baulichkeit (Wohnung, Geschäftsraum) gerichtlich geltend zu machen. Diese Frist verlängert sich jeweils um ein Kalenderjahr, sofern die Bauvereinigung nicht spätestens sechs Monate vor ihrem Ablauf dem Mieter oder sonstigen Nutzungsberechtigten die endgültige Höhe des Entgelts (Preis) bekannt gegeben hat.
 (3a) Einwendungen gegen die Höhe des Fixpreises können nur wegen offenkundiger Unangemessenheit in den Fällen
 - 1. des § 15a nach schriftlicher Vereinbarung des Fixpreises, längstens sechs Monate nach Bezug der Baulichkeit (Wohnung, Geschäftsraum),
 - 2. des § 15d binnen sechs Monaten nach schriftlichem Angebot gemäß § 15e Abs. 1
 gerichtlich geltend gemacht werden.
-(3b) Ein Fixpreis gemäß §§ 15a und 15d ist offenkundig unangemessen, wenn er den ortsüblichen Preis für frei finanzierte gleichartige Objekte - in den Fällen des § 15d unter Berücksichtigung der vom Mieter oder sonstigen Nutzungsberechtigten zu übernehmenden Verpflichtungen der Bauvereinigung - übersteigt.
-(4) Einwendungen gegen die Höhe des Entgeltes auf Grund offenkundig unangemessener Zinssatzvereinbarungen (§ 14 Abs. 1 Z 2) können auch nach Ablauf der Frist gemäß Abs. 3 gerichtlich geltend gemacht werden.
+(3b) Ein Fixpreis gemäß §§ 15a und 15d ist offenkundig unangemessen, wenn er den ortsüblichen Preis für frei finanzierte gleichartige Objekte in den Fällen des § 15d unter Berücksichtigung der vom Mieter oder sonstigen Nutzungsberechtigten zu übernehmenden Verpflichtungen der Bauvereinigung übersteigt.
+(4) Einwendungen gegen die Höhe des Entgelts, insbesondere auf Grund offenkundig unangemessener Zinssatzvereinbarungen (§ 14 Abs. 1 Z 2), können auch nach Ablauf der Frist gemäß Abs. 3, längstens jedoch binnen drei Jahren nach schriftlicher Bekanntgabe der zugrunde liegenden Entgeltsanpassungen gerichtlich geltend gemacht werden. § 16 Abs. 8 zweiter und dritter Satz MRG sind sinngemäß anzuwenden. § 19 Abs. 1 letzter Satz bleibt unberührt.
 (5) Beträge die auf Grund einer unwirksamen (teilunwirksamen) Vereinbarung im Sinne des § 21 Abs. 1 Z 1 geleistet wurden, können innerhalb der Frist des Abs. 3 zurückgefordert werden.
 
 ## Art. 1 § 19
@@ -474,15 +491,59 @@ gerichtlich geltend gemacht werden.
 (2) Kommt die Bauvereinigung der im Abs. 1 ausgesprochenen Verpflichtung zur Abrechnung und Einsichtsgewährung nicht nach, so ist sie auf Antrag eines Mieters oder sonstigen Nutzungsberechtigten vom Gericht dazu zu verhalten. § 20 Abs. 4 des Mietrechtsgesetzes gilt sinngemäß.
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung ÖNORMEN bezeichnen, die in besonderem Maß geeignet sind, das Vorliegen der Voraussetzungen für eine ordnungsgemäße Abrechnung nach Abs. 1 festzustellen.
 
+## Art. 1 § 19a
+<!-- {"label":"Art. 1 § 19a","id":"NOR40080674","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+
+**Jährliche Abrechnungen bei vermietetem Wohnungseigentum**
+§ 19a. (1) Die jährlichen Abrechnungen bei vermietetem Wohnungseigentum haben auf Grundlage des § 34 WEG 2002 nach Maßgabe des § 14e für das einzelne Wohnungseigentumsobjekt zu erfolgen.
+(2) Als Grundlage für eine ordentliche Einzelabrechnung gemäß Abs.1 haben die Bauvereinigung oder ein ihr nachfolgender Verwalter gemäß Abs. 4 die Abrechnung gemäß § 34 WEG 2002 zu gliedern in:
+- a) Betriebskosten im Sinne des § 21 Abs. 1 MRG – ausgenommen dessen Z 7,
+- b) öffentliche Abgaben im Sinne des § 21 Abs. 2 MRG,
+- c) Verwaltungskosten,
+- d) besondere Aufwendungen im Sinne des § 24 MRG,
+- e) Kosten der Erhaltung und Verbesserung sowie
+- f) die übrigen Aufwendungen, die gemäß § 14e dem Entgelt nicht zugrunde gelegt werden dürfen.
+(3) § 19 Abs. 1 und 2 sind sinngemäß anzuwenden.
+(4) Verfügt die Bauvereinigung nicht mehr über die Mehrheit der Miteigentumsanteile oder wird sie vorher als Verwalterin durch das Gericht gemäß § 21 Abs. 3 zweiter Fall WEG 2002 abberufen, so kann die Eigentümergemeinschaft gemäß § 19 WEG 2002 auch eine andere natürliche oder juristische Person zum Verwalter bestellen.
+
+## Art. 1 § 19b
+<!-- {"label":"Art. 1 § 19b","id":"NOR40080675","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+
+**Schlussabrechnung bei nachträglicher Wohnungseigentumsbegründung**
+§ 19b. Im Fall einer nachträglichen Wohnungseigentumsbegründung hat die Bauvereinigung spätestens mit Legung der ersten Abrechnung gemäß § 19a für alle Miet- oder sonstigen Nutzungsgegenstände für den Zeitraum bis zur Wohnungseigentumsbegründung eine Abrechnung gemäß § 19 zu legen.
+
+## Art. 1 § 19c
+<!-- {"label":"Art. 1 § 19c","id":"NOR40080676","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+
+**Zwischenabrechnung bei nachträglichem Wohnungseigentumserwerb**
+§ 19c. Die Bauvereinigung hat dem erwerbenden Mieter oder sonstigen Nutzungsberechtigten eines nach § 14e vermieteten Wohnungseigentumsobjekts für den Zeitraum bis zur Wohnungseigentumsübertragung spätestens mit der nächsten Abrechnung gemäß § 19a eine Zwischenabrechnung zu legen.
+
+## Art. 1 § 19d
+<!-- {"label":"Art. 1 § 19d","id":"NOR40080677","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+
+**Jährliche Abrechnung gegenüber dem Wohnungseigentums-Mieter**
+§ 19d. (1) Die Abrechnung gegenüber dem Mieter oder sonstigen Nutzungsberechtigten eines von der Bauvereinigung vermieteten Wohnungseigentumsobjekts ist jedenfalls als ordnungsgemäß gelegt anzusehen, wenn sie
+- 1. die vom Verwalter (§ 19a Abs. 4) der Bauvereinigung als Wohnungseigentümerin ordnungsgemäß gelegte Einzelabrechnung gemäß § 19a und
+  - 2. a) die insgesamt auf die vermieteten Wohnungseigentumsobjekte entfallenden, angemessenen Beiträge zur Rücklage gemäß § 14d Abs. 1a,
+  - b) die Kosten von Brauchbarmachungen gemäß § 14a Abs. 2 Z 2,
+  - c) die Kosten für Maßnahmen gemäß § 14a Abs. 2 Z 5 und 7 und
+  - d) die Aufwendungen für den Ersatz von Mieterinvestitionen gemäß § 20 Abs. 5 sowie
+- 3. eine Gegenüberstellung mit den vom Mieter oder sonstigen Nutzungsberechtigten geleisteten (zu leistenden) Zahlungen
+enthält. Im Übrigen ist § 19 Abs. 1 und 2 sinngemäß anzuwenden.
+(2) Zu den Beiträgen gemäß Abs. 1 Z 2 lit. a ist das (anteilige) Ausmaß der aus der Rücklage gemäß § 31 WEG 2002 für Erhaltung und Verbesserung verwendeten Beträge bekannt zu geben.
+(3) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung auch nur diesbezügliche Teile von ÖNORMEN bezeichnen, die in besonderem Maß als Grund- und Vorlage für eine ordentliche Abrechnung gegenüber dem Wohnungseigentums-Mieter geeignet sind.
+
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR40013779","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40080679","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Anwendung mietrechtlicher Bestimmungen**
 § 20. (1) Für die Überlassung des Gebrauches einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages in einer Baulichkeit, die von einer Bauvereinigung im eigenen Namen errichtet worden ist oder auf die die Voraussetzungen des § 20a zutreffen, wird folgendes bestimmt:
 - 1. Wenn die Miet- oder sonstigen Nutzungsgegenstände der Baulichkeit im Eigentum (Baurecht) einer Bauvereinigung stehen,
   - a) gelten die §§ 3 bis 6, § 10, § 13 Abs. 3 zweiter Satz, die §§ 15 bis 18b, § 18c Abs. 1, 3 und 4, §§ 19 und 20, § 21 Abs. 1 Z 7 und Abs. 6, § 22 sowie die Verteilungsgrundsätze des § 24 Abs. 1 und die §§ 43, 45 und 47 des Mietrechtsgesetzes nicht; dessen §§ 37 bis 40 nur nach Maßgabe des § 22 dieses Bundesgesetzes;
   - b) sind § 2 und die §§ 7 bis 9 sowie die §§ 11 bis 14, ausgenommen § 13 Abs. 3 zweiter Satz, § 18c Abs. 2, § 21 – ausgenommen dessen Abs. 1 Z 7 und Abs. 6 – und die §§ 23 und 24 – ausgenommen die Verteilungsgrundsätze des Abs. 1 –, die §§ 25 bis 42a, 46 – dessen Abs. 2 jedoch nach Maßgabe der §§ 13 Abs. 4 und 6 und 39 Abs. 18 Z 2 dieses Bundesgesetzes – und 46a bis 46c, 49a und 52a des Mietrechtsgesetzes auf die Überlassung des Gebrauches einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages auch in den Fällen anzuwenden, in denen § 1 des Mietrechtsgesetzes anderes bestimmt.
-- 2. Z 1 gilt auch, wenn aus Anlaß der Errichtung neben der Überlassung des Gebrauches von Wohnungen oder Geschäftsräumen aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages an Wohnungen oder Geschäftsräumen, an Einstellplätzen oder an Garagen Wohnungseigentum eingeräumt oder später ein bestehendes Miet- oder Nutzungsverhältnis zugunsten des bisherigen Mieters oder sonstigen Nutzungsberechtigten in Wohnungseigentum umgewandelt wird; für einen Mieter eines so im Wohnungseigentum stehenden Miet- oder Nutzungsgegenstandes gelten nach Wohnungseigentumsbegründung die Bestimmungen des Mietrechtsgesetzes nach Maßgabe dessen § 1 Abs. 1, 2 und 4.
+- 2. Wenn ein Miet- oder sonstiger Nutzungsgegenstand der Baulichkeit im Wohnungseigentum der Bauvereinigung steht, gelten die Bestimmungen dieses Bundesgesetzes sowie die in Z 1 lit. a und b genannten Bestimmungen des Mietrechtsgesetzes.
+- 2a. Wenn an einem Miet- oder sonstigen Nutzungsgegenstand der Baulichkeit zugunsten des bisherigen Mieters gemäß den §§ 15b bis 15e Wohnungseigentum begründet (oder bereits begründetes Wohnungseigentum veräußert) worden ist, gelten die Bestimmungen dieses Bundesgesetzes nicht und jene des Mietrechtsgesetzes nach Maßgabe dessen § 1 Abs. 1, 2 und 4.
+- 2b. Wenn an einem Miet- oder sonstigen Nutzungsgegenstand der Baulichkeit sonst nachträglich Wohnungseigentum begründet worden ist, gelten die in Z 3 genannten Bestimmungen dieses Bundesgesetzes.
 - 3. Wenn nach der Errichtung der Baulichkeit
   - a) das Eigentum (Baurecht) an einen Erwerber übergeht, der keine gemeinnützige Bauvereinigung ist oder
   - b) die Bauvereinigung die Gemeinnützigkeit verliert,
@@ -492,6 +553,7 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 - 1. ab 1. Jänner 1989, wenn für das Miet- oder sonstige Nutzungsverhältnis gemäß § 1 Abs. 2 Z 2 des Mietrechtsgesetzes auch seit dem 1. Jänner 1986 nicht dessen §§ 30 bis 36, wohl aber die §§ 19 bis 23 des Mietengesetzes anzuwenden waren, und sich der Mieter oder sonstige Nutzungsberechtigte weigert, der Erhöhung des Entgelts für die Überlassung des Gebrauches seines Miet- oder Nutzungsgegenstandes auf den Betrag zuzustimmen, der nach den Vorschriften dieses Bundesgesetzes zu entrichten wäre;
 - 2. ab 1. Juli 1991, wenn gemäß Schillingeröffnungsbilanzgesetz, BGBl. Nr. 190/1954, eine Baulichkeit neu zu bewerten war sowie bis zum 31. Dezember 1981 den gemäß § 58 Abs. 3 Z 2 des Mietrechtsgesetzes außer Kraft getretenen Bindungen des Zinsstoppgesetzes, BGBl. Nr. 132/1954, unterlag, und sich der Mieter oder sonstige Nutzungsberechtigte weigert, der Erhöhung des Entgeltes für die Überlassung des Gebrauches seines Miet- oder Nutzungsgegenstandes auf den Betrag zuzustimmen, der unter Anwendung des Schillingeröffnungsbilanzgesetzes und nach den Vorschriften dieses Bundesgesetzes zu entrichten wäre.
 (3) Auf Kündigungen nach Abs. 2 ist § 33 Abs. 2 des Mietrechtsgesetzes sinngemäß anzuwenden.
+(3a) § 382f EO gilt für ein diesem Bundesgesetz unterliegendes Miet- oder sonstiges Nutzungsverhältnis entsprechend.
 (4) Wenn eine Bauvereinigung auf Grund ihrer Satzung oder zufolge ihres tatsächlichen Geschäftsbetriebes ihre Tätigkeit auf einen bestimmten Personenkreis im Sinne des § 8 eingeschränkt hat, gilt:
 - 1. im Falle der Abtretung des Miet- oder sonstigen Nutzungsrechtes § 12 Abs. 1 und 2 des Mietrechtsgesetzes nicht;
 - 2. im Falle des Wohnungstausches § 13 Abs. 4 erster Satz des Mietrechtsgesetzes uneingeschränkt und dessen § 13 Abs. 1 und 2 sowie Abs. 3 – ausgenommen dessen zweiter Satz – mit der Einschränkung, daß auch der Tauschpartner der zum Gebrauch überlassenen Wohnung aus dem Titel des Miet- oder sonstigen Nutzungsvertrages diesem Personenkreis angehören muß;
@@ -502,14 +564,15 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
   - b) bei den von einer Gebietskörperschaft aus öffentlichen Mitteln geförderten Aufwendungen einen Bruchteil, der sich aus der Laufzeit der Förderung errechnet,
   - c) sonst ein Zwanzigstel.
 - 2. Ersatzfähige Aufwendungen sind:
-  - a) die Errichtung oder die den Erfordernissen der Haushaltsführung dienende Umgestaltung von Wasserleitungs-, Lichtleitungs-, Gasleitungs-, Beheizungs- (einschließlich der Errichtung von Wärmeversorgungsanlagen) oder sanitären Anlagen in normaler und dem jeweiligen Stand der Technik entsprechender Ausstattung,
+  - a) die Errichtung oder die den Erfordernissen der Haushaltsführung dienende Umgestaltung von Wasserleitungs-, Lichtleitungs-, Gasleitungs-, Beheizungs- (einschließlich der Errichtung von Wärmeversorgungsanlagen) oder sanitären Anlagen in normaler und dem jeweiligen Stand der Technik entsprechender Ausstattung sowie die Erneuerung einer bei Beginn des Miet- oder sonstigen Nutzungsverhältnisses vorhandenen, aber schadhaft gewordenen Heiztherme oder eines solchen Warmwasserboilers,
   - b) die gänzliche Erneuerung eines schadhaft gewordenen Fußbodens in einer dem sonstigen Ausstattungszustand der Wohnung entsprechenden Ausführung,
   - c) andere gleich wesentliche Verbesserungen, insbesondere solche, die von einer Gebietskörperschaft aus öffentlichen Mitteln gefördert worden sind.
 - 3. Ein Anspruch auf Ersatz besteht nicht, wenn die Bauvereinigung berechtigterweise die Zustimmung verweigert oder an die Verpflichtung zur Wiederherstellung des früheren Zustandes gebunden hat oder wenn die Bauvereinigung, weil ihr der Mieter oder sonstige Nutzungsberechtigte die wesentliche Veränderung nicht angezeigt hat, verhindert war, das eine oder andere zu tun.
 - 4. Der Anspruch auf Ersatz ist bei sonstigem Verlust des Anspruches der Bauvereinigung vom Mieter oder sonstigen Nutzungsberechtigten unter Vorlage von Rechnungen schriftlich anzuzeigen:
-  - a) bei einvernehmlicher Auflösung des Miet- oder sonstigen Nutzungsverhältnisses spätestens zum Zeitpunkt dieser Auflösung;
-  - b) bei Aufkündigung des Miet- oder Nutzungsverhältnisses durch den Mieter oder sonstigen Nutzungsberechtigten spätestens mit der Aufkündigung;
+  - a. bei einvernehmlicher Auflösung des Miet- oder sonstigen Nutzungsverhältnisses spätestens 14 Tage nach Abschluss der Auflösungsvereinbarung,
+  - b. bei Aufkündigung des Miet- oder sonstigen Nutzungsverhältnisses durch den Mieter oder sonstigen Nutzungsberechtigten spätestens 14 Tage nach Zustellung der Aufkündigung an die Bauvereinigung,
   - c) in allen übrigen Fällen binnen einer Frist von zwei Monaten ab Eintritt der Rechtskraft des Räumungstitels, bei früherer Zurückstellung des Miet- oder Nutzungsgegenstandes jedoch spätestens mit der Zurückstellung.
+- 4a. Entspricht eine rechtzeitig erstattete Anzeige des Ersatzanspruches in Form oder Inhalt nicht der Regelung der Z 4, so hat die Bauvereinigung den Mieter oder sonstigen Nutzungsberechtigten zur Verbesserung des Mangels binnen einer Frist von mindestens 14 Tagen aufzufordern. Der Verlust des Ersatzanspruches tritt nur ein, wenn der Mieter oder sonstige Nutzungsberechtigte einer solchen Aufforderung nicht fristgerecht nachkommt.
 - 5. Der Ersatz der Aufwendungen gilt als eine Maßnahme im Sinne des § 14a Abs. 2 Z 2 zweiter Halbsatz zweiter Fall und ist nach § 19 Abs. 1 abzurechnen.
 - 6. Auf den Ersatzanspruch kann der Mieter oder sonstige Nutzungsberechtigte im voraus nicht rechtswirksam verzichten.
 - 7. Weitergehende Ansprüche nach den §§ 1097, 1036, 1037 des Allgemeinen Bürgerlichen Gesetzbuches bleiben unberührt.
@@ -537,7 +600,7 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (4) Vereinbarungen einer Bauvereinigung, die im Zusammenhang mit der Finanzierung ihrer Baulichkeiten eingegangen werden, sind insoweit rechtsunwirksam, als sie die gemeinnützige Bauvereinigung verpflichten, von den Vorschriften zur Erfüllung ihres gesetzlichen Auftrages – insbesondere von den §§ 13 bis 20 und 23 – abzuweichen.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR40047087","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR40080681","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Verfahren**
 § 22. (1) Über die Anträge in den im folgenden genannten Angelegenheiten entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel die Baulichkeit gelegen ist:
@@ -548,7 +611,7 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 - 4. Veränderung (Verbesserung) der zum entgeltlichen Gebrauch überlassenen Wohnung oder des Geschäftsraumes (§ 9 Mietrechtsgesetz) sowie Ersatz von Aufwendungen auf eine Wohnung (§ 20 Abs. 5);
 - 5. Wohnungstausch (§ 13 Mietrechtsgesetz);
 - 6. Angemessenheit des vereinbarten oder begehrten Preises (§ 15) und Entgelts (§ 13 Abs. 4 bis 6 und § 14);
-- 6a. Geltendmachung offenkundiger Unangemessenheit des Fixpreises (§ 15a);
+- 6a. Geltendmachung offenkundiger Unangemessenheit des Fixpreises (§ 15a und § 15d);
 - 6b. Festsetzung oder Neufestsetzung des Nutzwertes (§ 16 Abs. 4 und 5);
 - 6c. Geltendmachung der offenkundigen Unangemessenheit von Zinssatzvereinbarungen (§ 14 Abs. 1 Z 2);
 - 7. Verteilung der Kosten für den Betrieb (§ 14 Abs. 1 und § 16);;
@@ -564,6 +627,9 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 - 2. nach Vorlage der Unterlagen nach Z. 1 ist dem Antragsteller aufzutragen, binnen sechs Monaten die behaupteten Berechnungsfehler kurz und vollständig anzugeben; gleichzeitig ist den von der Bauvereinigung genannten sowie dem Gericht sonst bekanntgewordenen übrigen Vertragspartnern im Sinne des § 13 Abs. 1 mitzuteilen, daß sie berechtigt sind, in gleicher Weise behauptete Berechnungsfehler binnen sechs Monaten anzugeben;
 - 3. sodann hat das Gericht nach Durchführung einer mündlichen Verhandlung durch gesondert anfechtbaren Beschluß die Tatsachen, über welche auf Grund der Einwendungen nach Z. 2 Beweis zu erheben ist, genau zu bezeichnen;
 - 4. nach Rechtskraft des Beschlusses nach Z. 3 ist ein zur Deckung der zur Durchführung eines Sachverständigenbeweises erforderlicher Kostenvorschuß zur Hälfte der Bauvereinigung und zur Hälfte den Parteien aufzuerlegen, die Einwendungen nach Z. 2 erhoben haben.
+(2a) Im Falle einer Baukostenverrechnung über einen Generalunternehmer kann die Überprüfung der Zulässigkeit des Entgelts oder Preises mit der Behauptung begehrt werden, die Berechnung verstoße gegen § 13, weil die Baukostenverrechnung Leistungen enthalte, die nicht oder nicht vollständig erbracht worden seien. Abs. 2 Z 1 bis 4 sind mit der Maßgabe anzuwenden, dass
+- 1. neben der Vorlage der Endabrechnung der gesamten Baukosten das dem Generalunternehmervertrag zugrunde liegende Leistungsverzeichnis anzuschließen ist und
+- 2. nach Vorlage der Unterlagen nach Z 1 dem Antragsteller aufzutragen ist, binnen sechs Monaten die behauptete Minderleistung kurz und vollständig anzugeben.
 (3) Gilt der Verteilungsschlüssel für die Kosten für den Betrieb (§ 14 Abs. 1 und § 16) gemäß § 32 Abs. 1 zweiter Satz WEG 2002 auch für die Miteigentümer der Liegenschaft, so stehen jedem dieser Miteigentümer in den im Abs. 1 Z 7 angeführten Angelegenheiten die in Abs. 4 und 5 eingeräumten Rechte und Pflichten in gleicher Weise wie einem Mieter oder Nutzungsberechtigten zu.
 (4) Im Übrigen gelten in den in Abs. 1 angeführten Verfahren die allgemeinen Bestimmungen über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen mit den in § 37 Abs. 2, Abs. 2a, Abs. 3 Z 1, 6, 8 bis 17, 19 und 20 und Abs. 4 sowie in den §§ 38 bis 40 MRG genannten und den folgenden Besonderheiten:
 - 1. In einem Verfahren, das von einem oder mehreren Mietern oder sonstigen Nutzungsberechtigten einer Baulichkeit gegen die Bauvereinigung eingeleitet wird, ist der verfahrenseinleitende Antrag auch jenen anderen Mietern oder sonstigen Nutzungsberechtigten zuzustellen, deren Interessen durch eine stattgebende Entscheidung darüber unmittelbar berührt werden könnten; diesen Mietern oder sonstigen Nutzungsberechtigten ist Gelegenheit zur Teilnahme am Verfahren zu geben, wofür es genügt, wenn sie zu einem Zeitpunkt, zu dem dies noch zulässig ist, Sachvorbringen erstatten können.
@@ -572,10 +638,10 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 - 4. Kommt in einem Verfahren nach Z 2 mehr als sechs Mietern oder sonstigen Nutzungsberechtigten Parteistellung zu, so kann die Zustellung an diese Mieter oder sonstigen Nutzungsberechtigten durch Anschlag nach Z 3 und damit verbundene individuelle Zustellung an einen dieser Mieter oder sonstigen Nutzungsberechtigten, der vom Gericht zu bestimmen ist, vorgenommen werden.
 - 5. Zustellungen an die Bauvereinigung können auch zu Handen der von der Bauvereinigung zur Verwaltung der Liegenschaft bestellten gemeinnützigen Bau- oder Verwaltungsvereinigung vorgenommen werden.
 - 6. In den in Z 1 angeführten Verfahren erstreckt sich die Rechtskraft von antragsstattgebenden Sachbeschlüssen über Feststellungsbegehren auf alle Mieter und sonstigen Nutzungsberechtigten, denen der verfahrenseinleitende Antrag nach Z 1 zugestellt wurde.
-(5) Das Verfahren über einen Rechtsstreit ist zu unterbrechen, wenn die Entscheidung von einer Vorfrage abhängt, über die ein Verfahren nach Abs. 1 Z 6 bis 8, 10 und 11 bereits anhängig ist. Ist in einem Rechtsstreit wegen Kündigung oder Räumung die Höhe des geschuldeten Entgelts strittig, so hat das Gericht den Rechtsstreit zu unterbrechen und dem Beklagten eine Frist von sechs Wochen zur Einleitung eines Verfahrens nach Abs. 1 Z 6 zu setzen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 124/2006)
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR40030016","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2002"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40080684","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Rechnungslegung, Wirtschaftlichkeit der Geschäftsführung und Verwaltung**
 § 23. (1) Geschäftsführung und Verwaltung einer gemeinnützigen Bauvereinigung müssen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit entsprechen.
@@ -585,11 +651,12 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (4) Der Bundesminister für wirtschaftliche Angelegenheiten hat im Einvernehmen mit dem Bundesminister für Justiz die nähere Gliederung der Bilanz und der Gewinn- und Verlustrechnung unter Anwendung der §§ 224 und 231 HGB nach Maßgabe des Abs. 2 und entsprechend verbindliche Formblätter durch Verordnung festzulegen.
 (4a) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung Richtlinien erlassen, die auf der Grundlage des § 15a nähere Bestimmungen über die Berechnung des Fixpreises, insbesondere auch über die Höhe des Pauschalsatzes zur Risikoabgeltung, der sich nach den Kosten einer Bankgarantie zur Sicherstellung der Ansprüche des Wohnungseigentumsbewerbers zu richten hat, sowie über die Vereinbarkeit des Fixpreises mit den Grundsätzen des Abs. 1 im Hinblick auf die Sicherung einer ordnungsgemäßen Geschäftsführung und Geschäftsgebarung zu enthalten haben.
 (4b) Der Fixpreis nach § 15a ist innerhalb einer Bandbreite zu ermitteln. Die Untergrenze dieser Bandbreite bemisst sich nach den Kosten des Grunderwerbs, zuzüglich einer Abgeltung für notwendige und nützliche Aufwendungen und der Finanzierungskosten, und den Baukosten gemäß § 13 Abs. 2, ihre Obergrenze nach den Grund- und Baukosten sowie den Rücklagen gemäß § 13 Abs. 1 zuzüglich eines Pauschalsatzes zur Risikoabgeltung.
-(4c) Der nach § 15d zu ermittelnde Fixpreis hat ausgehend vom Substanzwert, unter Bedachtnahme auf den Verkehrswert im Zeitpunkt der Fixpreisvereinbarung, insbesondere zu berücksichtigen:
+(4c) Der nach § 15d zu ermittelnde Fixpreis hat ausgehend vom Substanzwert, unter Bedachtnahme auf den Verkehrswert im Zeitpunkt der Fixpreisvereinbarung, oder ausgehend von § 15a (§ 23 Abs. 4b), unter Bedachtnahme auf eine jeweils sachgerechte und angemessene Absetzung für Abschreibung und eine Wertsicherung, insbesondere zu berücksichtigen:
 - a) die anteilige Übernahme aller Verpflichtungen der Bauvereinigung (§15b Abs. 1 lit. c),
 - b) die Einmalbeträge (§ 17),
-- c) die anteilige Übertragung des Rechnungsbetrages aller Erhaltungs- und Verbesserungsbeiträge in die Rücklage gemäß § 31 WEG 2002 oder in die Mietzinsreserve nach § 20 Abs. 2 Mietrechtsgesetz,
+- c) bei bereits bestehendem Wohnungseigentum die anteilige Höhe der Rücklage gemäß § 31 WEG 2002,
 - d) die Kosten der Wohnungseigentumsbegründung, der Verwertung und der Information der Mieter und sonstigen Nutzungsberechtigten, wie im Besonderen über förderungsrechtliche Auswirkungen.
+(4d) Die Bauvereinigung ist verpflichtet, in Zweifelsfällen – insbesondere bei einem unwirtschaftlich hohen energetischen Sanierungsbedarf (§ 14a Abs. 2 Z 5) – in einer unternehmensinternen Kalkulation die Kosten einer umfassenden Sanierung den Kosten eines Abbruchs samt den Kosten der Errichtung einer Baulichkeit in räumlicher Nähe (§ 2 Z 1) gegenüber zu stellen. Die Sinnhaftigkeit einer umfassenden Sanierung trotz unwirtschaftlich hoher Sanierungskosten ist zu begründen.
 (5) Vor Erlassung einer Verordnung gemäß Abs. 3 und 4a ist auch jeder Revisionsverband im Sinne des § 5 Abs. 1 anzuhören.
 
 ## Art. 1 § 24
@@ -614,11 +681,11 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (4) Bezüge eines Mitgliedes des Vorstandes oder eines Geschäftsführers aus zwei oder mehreren Vereinbarungen mit zwei oder mehreren Bauvereinigungen dürfen insgesamt den in Abs. 2 bestimmten Endbruttobezug um nicht mehr als 25 vH überschreiten. Eine Überschreitung bis zu 50 vH ist zulässig, wenn dies auf Grund des besonderen Umfangs der Bau- und Verwaltungstätigkeit und der sich daraus ergebenden Arbeitsbelastung gerechtfertigt erscheint.
 
 ## Art. 1 § 27
-<!-- {"label":"Art. 1 § 27","id":"NOR12148597","since":"1991-03-01","amended_by":"BGBl. Nr. 68/1991"} -->
+<!-- {"label":"Art. 1 § 27","id":"NOR40080685","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Rechtswirkungen der Anerkennung**
 § 27. Einer Bauvereinigung, die auf Grund der Bestimmungen dieses Bundesgesetzes als gemeinnützig anerkannt ist, obliegen folgende Verpflichtungen:
-- 1. Der Vorstand (Geschäftsführer) hat nach Ablauf jedes Geschäftsjahres der Landesregierung, der Finanzlandesdirektion und dem Revisionsverband den Jahresabschluß des abgelaufenen Geschäftsjahres zusammen mit dem Lagebericht binnen vier Wochen nach Erstellung vorzulegen.
+- 1. Der Vorstand (Geschäftsführer) hat nach Ablauf jedes Geschäftsjahres der Landesregierung, der Finanzbehörde und dem Revisionsverband den Jahresabschluß des abgelaufenen Geschäftsjahres zusammen mit dem Lagebericht binnen vier Wochen nach Erstellung vorzulegen.
 - 2. Die Bauvereinigung hat sich den Prüfungen durch den Revisionsverband und den von der Landesregierung angeordneten Prüfungen zu unterziehen.
 - 3. Auf Verlangen der Landesregierung hat die Bauvereinigung eine Stellungnahme zu den Prüfungsberichten innerhalb einer von der Landesregierung festzusetzenden Frist vorzulegen. Sie ist weiters verpflichtet, der Landesregierung alle für die Ausübung des Aufsichtsrechtes (§ 29) erforderlichen Auskünfte zu erteilen und den von der Landesregierung erteilten Anordnungen nachzukommen.
 - 4. Die Bauvereinigung hat den in den Prüfungsberichten enthaltenen Beanstandungen innerhalb angemessener Frist durch geeignete Maßnahmen Rechnung zu tragen.
@@ -626,7 +693,7 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 - 6. Die Auflösung der Bauvereinigung sowie jede Veränderung im Vorstand, in der Geschäftsführung und im Aufsichtsrat sowie jede Änderung des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung) ist dem Revisionsverband und der Landesregierung unverzüglich bekanntzugeben.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR12159409","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR40080686","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Überwachung und Durchführung der Prüfung**
 § 28. (1) Für die Durchführung der Prüfung (§ 5) von Genossenschaften gilt das Genossenschaftsrevisionsgesetz 1997, BGBl. I Nr. 127, Art. I, mit den in den nachstehenden Absätzen sowie in den §§ 23 und 29 angeführten Ergänzungen und Abweichungen. Auch bei Bauvereinigungen in der Rechtsform der Gesellschaft mit beschränkter Haftung oder der Aktiengesellschaft hat die Prüfung diesen Vorschriften zu entsprechen.
@@ -635,7 +702,7 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (4) Die Prüfung hat sich unter Bedachtnahme auf Artikel V § 2 Abs. 2 des Genossenschaftsrevisionsrechtsänderungsgesetzes 1997 auch auf die Einhaltung des § 1 Abs. 2 und der §§ 3 bis 27 zu erstrecken.
 (5) Der Revisionsverband hat, wenn er es für erforderlich hält oder wenn es die Landesregierung verlangt, auch außerordentliche Prüfungen durchzuführen.
 (6) Stellt die Bauvereinigung die in den Prüfungsberichten festgestellten Mängel innerhalb einer angemessenen Frist nicht ab, ist dies der Landesregierung mitzuteilen.
-(7) Die Prüfungsberichte sind vom Revisionsverband spätestens drei Monate nach Beendigung der Prüfung der Landesregierung und der zuständigen Finanzlandesdirektion vorzulegen. Wenn behördliche Maßnahmen dringend erforderlich erscheinen, ist das Prüfungsergebnis unverzüglich der Landesregierung und der zuständigen Finanzlandesdirektion mitzuteilen.
+(7) Die Prüfungsberichte sind vom Revisionsverband spätestens drei Monate nach Beendigung der Prüfung der Landesregierung und der zuständigen Finanzbehörde vorzulegen. Wenn behördliche Maßnahmen dringend erforderlich erscheinen, ist das Prüfungsergebnis unverzüglich der Landesregierung und der zuständigen Finanzbehörde mitzuteilen.
 (8) Den Prüfungsberichten ist ein Auszug anzuschließen, der in übersichtlicher Form folgende Angaben über die geprüfte Bauvereinigung enthält:
 - 1. den letzten geprüften Jahresabschluß mit dem Bestätigungs- oder Prüfungsvermerk und dem Gebarungsvermerk,
 - 2. gegebenenfalls die Gründe, die zu einer Einschränkung oder Versagung des Bestätigungs- bzw. Prüfungsvermerkes oder des Gebarungsvermerkes geführt haben,
@@ -670,25 +737,25 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 § 32. Örtlich zuständig ist jene Landesregierung, in deren Bereich die Bauvereinigung ihren Sitz hat.
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR12159410","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR40080688","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Entscheidung**
 § 33. (1) Bescheide nach den Bestimmungen dieses Bundesgesetzes haben schriftlich zu ergehen.
-(2) Partei ist die Bauvereinigung und im Verfahren gemäß den §§ 7 Abs. 4, 10a Abs. 1, 29 Abs. 3, 34 und 35 die Finanzlandesdirektion, in deren Bereich die Bauvereinigung ihren Sitz hat. Im Verfahren gemäß §§ 7 Abs. 4, 10a, 29 Abs. 3, 34 und 35 ist dem Revisionsverband (§ 5), dem die Bauvereinigung angehört, Gelegenheit zur Äußerung zu geben.
+(2) Partei ist die Bauvereinigung und im Verfahren gemäß den §§ 7 Abs. 4, 10a Abs. 1, 29 Abs. 3, 34 und 35 die Finanzbehörde, in deren Bereich die Bauvereinigung ihren Sitz hat. Im Verfahren gemäß §§ 7 Abs. 4, 10a, 29 Abs. 3, 34 und 35 ist dem Revisionsverband (§ 5), dem die Bauvereinigung angehört, Gelegenheit zur Äußerung zu geben.
 (3) Die Bauvereinigung ist verpflichtet, zur Beschleunigung der Entscheidung in jeder Weise beizutragen, insbesondere alle erforderlichen Unterlagen fristgerecht vorzulegen. Soweit durch die nicht fristgerechte Vorlage das Verfahren schuldhaft verzögert wird, sind die daraus erwachsenden Kosten der Bauvereinigung aufzuerlegen.
 
 ## Art. 1 § 34
-<!-- {"label":"Art. 1 § 34","id":"NOR12148604","since":"1979-03-31"} -->
+<!-- {"label":"Art. 1 § 34","id":"NOR40080691","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Anerkennung der Gemeinnützigkeit**
-§ 34. (1) Eine Bauvereinigung ist auf ihren Antrag von der Landesregierung nach Anhörung der Finanzlandesdirektion mit Bescheid als gemeinnützig anzuerkennen, wenn die Erfüllung der in diesem Bundesgesetz angeführten Voraussetzungen rechtlich und tatsächlich, insbesondere durch eine Verankerung im Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) gewährleistet ist.
+§ 34. (1) Eine Bauvereinigung ist auf ihren Antrag von der Landesregierung nach Anhörung der Finanzbehörde mit Bescheid als gemeinnützig anzuerkennen, wenn die Erfüllung der in diesem Bundesgesetz angeführten Voraussetzungen rechtlich und tatsächlich, insbesondere durch eine Verankerung im Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) gewährleistet ist.
 (2) Waren die Voraussetzungen für die Anerkennung bereits im Zeitpunkt der Antragstellung vorhanden, ist die Anerkennung mit Rücksicht auf diesen Zeitpunkt auszusprechen.
 
 ## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR12148605","since":"1979-03-31"} -->
+<!-- {"label":"Art. 1 § 35","id":"NOR40080693","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Entziehung der Anerkennung**
-§ 35. (1) Die Anerkennung kann nur mit Bescheid entzogen werden. Der Finanzlandesdirektion kommt ein Antragsrecht auf Einleitung eines Verfahrens zur Entziehung der Anerkennung der Gemeinnützigkeit zu. Ein einseitiger Verzicht durch die Bauvereinigung ist unzulässig.
+§ 35. (1) Die Anerkennung kann nur mit Bescheid entzogen werden. Der Finanzbehörde kommt ein Antragsrecht auf Einleitung eines Verfahrens zur Entziehung der Anerkennung der Gemeinnützigkeit zu. Ein einseitiger Verzicht durch die Bauvereinigung ist unzulässig.
 (2) Die Anerkennung ist unbeschadet der Bestimmungen des § 29 zu entziehen, wenn
 - 1. der Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) der Bauvereinigung den Vorschriften dieses Bundesgesetzes nicht mehr entspricht;
 - 2. der tatsächliche Geschäftsbetrieb der Bauvereinigung den Bestimmungen dieses Bundesgesetzes oder einer nach den Bestimmungen dieses Bundesgesetzes erlassenen Verordnung zuwiderläuft;
@@ -698,11 +765,14 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (4) Die Landesregierung hat den Spruch des Bescheides, mit dem die Anerkennung entzogen wurde, auf Kosten der Bauvereinigung im Amtsblatt zu veröffentlichen.
 
 ## Art. 1 § 36
-<!-- {"label":"Art. 1 § 36","id":"NOR12159411","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"Art. 1 § 36","id":"NOR40080698","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Rechtswirkung der Entziehung**
-§ 36. (1) Bei Entziehung der Anerkennung hat die Landesregierung nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzlandesdirektion der Bauvereinigung eine Geldleistung aufzuerlegen. Diese Geldleistung ist derart zu bemessen, daß den Mitgliedern (Genossenschaftern, Gesellschaftern) kein höherer vermögensrechtlicher Vorteil als im Falle ihres Ausscheidens (§ 10 Abs. 2) oder der Auflösung der Bauvereinigung (§ 11 Abs. 1) zukommt. Grundlage für die Bemessung der Geldleistung ist der Jahresabschluß für das der Rechtskraft der Entziehung vorangegangene Geschäftsjahr. Wurde für dieses Geschäftsjahr noch kein Jahresabschluß erstellt, so hat die Landesregierung einen solchen auf Kosten der Bauvereinigung erstellen zu lassen. Die Erfüllung dieser Leistung kann im Verwaltungswege erzwungen werden. Die erbrachte Geldleistung ist von der Landesregierung für Zwecke des gemeinnützigen Wohnungswesens zu verwenden.
-(2) Ist einer Bauvereinigung die Anerkennung versagt oder entzogen worden, so kann sie einen neuerlichen Antrag auf Anerkennung erst stellen, wenn seit der Rechtskraft des Bescheides, mit dem die Anerkennung versagt oder entzogen worden ist, zwei Jahre vergangen sind.
+§ 36. (1) Bei Entziehung der Anerkennung hat die Landesregierung, nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzbehörde, der Bauvereinigung eine gemäß den Grundsätzen des Abs. 3 zu bemessende, zunächst vorläufige Geldleistung aufzuerlegen. Grundlage für die Bemessung dieser vorläufigen Geldleistung ist die letzte (uneingeschränkt) bestätigte Bilanz (§ 28 Abs. 3).
+(2) Die endgültige Geldleistung ist auf Grundlage der Bilanz für das Geschäftsjahr, in der die Entziehung rechtswirksam geworden ist, zu bemessen. Wurde für dieses Geschäftsjahr noch kein Jahresabschluss erstellt, so hat die Landesregierung einen solchen auf Kosten der Bauvereinigung erstellen zu lassen.
+(3) Die endgültige Geldleistung ist, nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzbehörde, unter Berücksichtigung der vorläufigen Geldleistung so zu bemessen, dass den Mitgliedern (Genossenschaftern, Gesellschaftern) kein höherer vermögensrechtlicher Vorteil als im Falle ihres Ausscheidens (§ 10 Abs. 2) oder der Auflösung der Bauvereinigung (§ 11 Abs. 1) zukommt.
+(4) Die Erfüllung der in den Abs. 1 bis 3 genannten Leistungen kann im Verwaltungswege erzwungen werden.
+(5) Die gesamten erbrachten Geldleistungen sind von der Landesregierung für Zwecke des gemeinnützigen Wohnungswesens zu verwenden.
 
 ## Art. 1 § 36a
 <!-- {"label":"Art. 1 § 36a","id":"NOR12154551","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
@@ -711,12 +781,12 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 § 36a. Soweit eine als gemeinnützig anerkannte Bauvereinigung für Einkünfte aus der Verwaltung von Eigenkapital im Sinne des § 7 Abs. 6 nach Maßgabe des Körperschaftsteuergesetzes 1988 unbeschränkt steuerpflichtig wurde, ist das betreffende Aufkommen an Körperschaftsteuer auf das Land aufzuteilen, in dem die Bauvereinigung ihren Sitz hat. Diese Erträge sind für Zwecke des gemeinnützigen Wohnungswesens zu verwenden.
 
 ## Art. 1 § 37
-<!-- {"label":"Art. 1 § 37","id":"NOR12148608","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"Art. 1 § 37","id":"NOR40080701","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Firma und Register**
 § 37. (1) Eine Bauvereinigung, die nicht auf Grund der Bestimmungen dieses Bundesgesetzes als gemeinnützig anerkannt ist, darf sich öffentlich oder im Geschäftsverkehr nicht als gemeinnützige Bauvereinigung bezeichnen. Ihre Firma darf nicht die Bezeichnung „gemeinnützig“ enthalten.
 (2) Die Gerichte haben den Landesregierungen die Eintragungen in das Firmenbuch mitzuteilen, die eine Änderung des Vorstandes, des Genossenschaftsvertrages, des Gesellschaftsvertrages oder der Satzung, die Auflösung oder die Löschung einer als gemeinnützig anerkannten Bauvereinigung betreffen.
-(3) Die Landesregierung hat den Gerichten, die das Firmenbuch führen, sowie der Finanzlandesdirektion und dem Revisionsverband die auf Grund dieses Bundesgesetzes ergangenen Entscheidungen betreffend die Anerkennung, der Finanzlandesdirektion und dem Revisionsverband überdies die Änderungen gemäß Abs. 2 mitzuteilen.
+(3) Die Landesregierung hat den Gerichten, die das Firmenbuch führen, sowie der Finanzbehörde und dem Revisionsverband die auf Grund dieses Bundesgesetzes ergangenen Entscheidungen betreffend die Anerkennung, der Finanzbehörde und dem Revisionsverband überdies die Änderungen gemäß Abs. 2 mitzuteilen.
 
 ## Art. 1 § 38
 <!-- {"label":"Art. 1 § 38","id":"NOR40023656","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
@@ -726,7 +796,7 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (2) Neben der Strafe kann angeordnet werden, daß das Straferkenntnis innerhalb bestimmter Frist auf Kosten des Verpflichteten zu veröffentlichen ist. Die Veröffentlichung umfaßt den Spruch des Straferkenntnisses. Wenn besondere Umstände dafür sprechen, kann auch die Veröffentlichung der Begründung des Straferkenntnisses, allenfalls auch des Tatbestandes angeordnet werden. Die Art der Veröffentlichung ist in dem Straferkenntnis zu bestimmen.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR40043022","since":"2003-02-04","amended_by":"BGBl. I Nr. 63/2003"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40080702","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Übergangsbestimmungen**
 § 39. (1) Bauvereinigungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund der Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 29. Feber 1940, deutsches RGBl. I S. 438, und der Verordnung zur Durchführung des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 23. Juli 1940, deutsches RGBl. I S. 1012, als gemeinnützige Wohnungsunternehmen anerkannt sind, gelten unter Wahrung ihres örtlichen Geschäftsbereiches als auf Grund dieses Bundesgesetzes als gemeinnützig anerkannte Bauvereinigungen. Auf solche Bauvereinigungen finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der in § 6 Abs. 1 enthaltenen Regelung über die Mindestanzahl der Genossenschafter Anwendung.
@@ -780,13 +850,20 @@ stehen, ab 1. April 2001 nicht mehr als gemeinnützig anerkannt.
 (21c) Erfolgte eine Einladung gemäß § 15c Abs. 1 in der Fassung BGBl. I Nr. 47/2001 bis zum 30. Juni 2002, ist § 7 Abs. 3 Z 6a in der Fassung BGBl. I Nr. 47/2001 weiterhin anzuwenden.
 (22) § 28 Abs. 3 ist für Bauvereinigungen in der Rechtsform einer Genossenschaft erstmals für die Prüfung von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 1998 enden.
 (23) § 7 Abs. 7 in der Fassung BGBl. I Nr. 147/1999 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1997 begonnen haben.
-(24) (Anm.: aufgehoben durch BGBl. I Nr. 162/2001)
+(Anm.: Abs. 24 aufgehoben durch BGBl. I Nr. 162/2001)
 (25) Solange auf Grund eines vor dem 1. Juli 2000 eingegangenen und nach dem 30. Juni 2000 weiter aufrechten Dienstverhältnisses nach dem Hausbesorgergesetz eine Wohnung des Hauses als Hausbesorgerdienstwohnung benützt wird, zählt diese Wohnung zu den allgemeinen Teilen des Hauses im Sinne des § 14a Abs. 2 Z 1 und des § 16 Abs. 7 vierter Satz und hat die Nutzfläche dieser Wohnung im Sinn des § 16 Abs. 1 außer Betracht zu bleiben. Die diesbezüglich durch die Beendigung des Dienstverhältnisses eintretende Änderung ist erst ab der dieser Beendigung nachfolgenden Abrechnungsperiode wirksam.
 (26) § 18 Abs. 5 ist auch auf Vereinbarungen anzuwenden, die vor dem 1. Juli 2000 geschlossen wurden.
 (27) Abweichend von § 17 Abs. 1 gilt für den Fall der Auflösung eines Miet- oder sonstigen Nutzungsverhältnisses in Baulichkeiten, die vor dem 1. Juli 2000 bezogen worden sind:
 - a) der Mieter oder sonstige Nutzungsberechtigte hat bis 31. Dezember 2000 Anspruch auf Rückzahlung der von ihm neben dem Entgelt geleisteten Beträge im Ausmaß gemäß § 17 Abs. 4 in der bis 30. Juni 2000 geltenden Fassung,
 - b) ab dem 1. Jänner 2001 vermindert um eine Abschreibung von 1 vH pro Jahr.
-(28) Die buchmäßige Darstellung der sich aus Abs. 27 ergebenden zusätzlichen Rückzahlungsverpflichtungen der Bauvereinigung hat über die Verbindlichkeiten und einen Sonderposten im Bereich der “Aktiven Rechnungsabgrenzungsposten” zu erfolgen.
+(28) Die buchmäßige Darstellung der sich aus Abs. 27 ergebenden zusätzlichen Rückzahlungsverpflichtungen der Bauvereinigung hat über die Verbindlichkeiten und einen Sonderposten im Bereich der „Aktiven Rechnungsabgrenzungsposten“ zu erfolgen.
+(29) § 20 Abs. 5 Z 4 und 4a in der Fassung der Wohnrechtsnovelle 2006, BGBl. I Nr. 124, ist anzuwenden, wenn das Miet- oder sonstige Nutzungsverhältnis nach dem 30. September 2006 aufgelöst wird.
+(30) § 23 Abs. 4c ist im Hinblick auf eine Fixpreisermittlung ausgehend von § 15a (§ 23 Abs. 4b) anzuwenden, wenn
+- a) der Fixpreis aus Anlass der erstmaligen Überlassung der Baulichkeit ermittelt und vereinbart wird, andernfalls die Bauvereinigung den Fixpreis zwar nach § 15a (§ 23 Abs. 4b) auf der Grundlage der Endabrechnung der gesamten Herstellungskosten, jedoch ohne einen Pauschalsatz für die Risikoabgeltung, berechnen kann,
+- b) in den Fällen des § 15c lit. b die Bauvereinigung ein verbindliches Anbot vor Ablauf einer insgesamt zwanzigjährigen Nutzungsdauer gelegt hat.
+(31) Wurde vor dem 1. Jänner 2007 Wohnungseigentum an einem wohnungseigentumstauglichen Objekt begründet, so
+- a) ist für den Zeitraum bis 31. Dezember 2006 eine Schlussabrechnung gemäß § 19b spätestens bis zum 30. Juni 2007 zu legen; die § 14 Abs. 2b, § 14d Abs. 1a, §§ 14e, 14f, 19a, 19c und 19d sind ab 1. Jänner 2007 anzuwenden;
+- b) ist im Rahmen dieser Schlussabrechnung § 19b dergestalt anzuwenden, dass bei Abrechnung der Erhaltungs- und Verbesserungsbeiträge auch die bisher im Sinne des § 14d Abs. 1a geleisteten Beiträge zur Rücklage zu berücksichtigen sind; für Einwendungen gegen diese Abrechnung wird die Frist des § 19 Abs. 1 letzter Satz um weitere sechs Monate verlängert.
 
 ## Art. 1 § 40
 <!-- {"label":"Art. 1 § 40","id":"NOR12154553","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
