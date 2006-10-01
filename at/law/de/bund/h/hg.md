@@ -107,13 +107,58 @@ oder eine außerhalb einer Pädagogischen Hochschule tätige Person mit gleichzu
 (6) Der Rektor bzw. die Rektorin steht in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Rektor bzw. zur Rektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40075785","since":"2006-04-01"} -->
+<!-- {"label":"§ 14","id":"NOR40075859","since":"2006-10-01"} -->
 
 **Vizerektoren, Vizerektorinnen**
 § 14. (1) (Tritt mit 1.10.2006 in Kraft.)
 (2) Die Ausschreibung der Funktion des Vizerektors bzw. der Vizerektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die einlangenden Bewerbungen sind dem Dienststellenausschuss zu übermitteln; dieser hat das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Dreiervorschlag für die Bestellung zum Vizerektor bzw. zur Vizerektorin sowie eine diesbezügliche Stellungnahme des Rektors bzw. der Rektorin vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren.
 (3) (Anm.: Tritt mit 1.10.2007 in Kraft.)
 (4) (Anm.: Tritt mit 1.10.2006 in Kraft.)
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40075786","since":"2006-10-01"} -->
+
+**Rektorat**
+§ 15. (1) Das Rektorat besteht aus dem Rektor bzw. der Rektorin und den ein oder zwei als Vizerektor bzw. Vizerektorin bestellten Personen.
+(2) Der Rektor bzw. die Rektorin hat die Vorsitzführung im Rektorat inne und vertritt dieses nach außen.
+(3) Das Rektorat hat folgende Aufgaben:
+- 1. Festlegung der allgemeinen Zulassungsfrist,
+- 2. Erstellung der Satzung,
+- 3. Erstellung des Entwurfes eines Organisationsplanes der Pädagogischen Hochschule zur Vorlage an den Hochschulrat zur Beschlussfassung,
+- 4. Ausschreibung von Planstellen für Lehrpersonal gemäß § 18 Abs. 1 Z 1, Durchführung des Auswahlverfahrens, Bewertung der Ergebnisse und Vorlage eines begründeten Besetzungsantrages an das zuständige Regierungsmitglied,
+- 5. Antragstellung betreffend Zuweisung und Mitverwendung von Lehrenden gemäß § 18 Abs. 1 Z 2 und 3 an die zuständige Dienstbehörde oder Personalstelle,
+- 6. Bestellung von Lehrenden gemäß § 18 Abs. 1 Z 4,
+- 7. Ausschreibung von Planstellen für das Verwaltungspersonal (§ 20 Abs. 3),
+- 8. Zulassung der Studierenden,
+- 9. Einhebung der Studienbeiträge in der gesetzlich festgelegten Höhe,
+- 10. Veranlassung von Evaluierungen und Veröffentlichung von Evaluierungsergebnissen,
+- 11. Stellungnahme zu den Entwürfen von Curricula und Genehmigung der Curricula,
+- 12. Erstellung eines Ziel- und Leistungsplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
+- 13. Erstellung eines jährlichen Ressourcenplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
+- 14. interne Budgetzuteilung gemäß dem genehmigten Ressourcenplan.
+(4) Das Rektorat kann Entscheidungen anderer Organe mit
+Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entscheidungen nach Auffassung des Rektorats im Widerspruch zu Gesetzen und Verordnungen einschließlich der Satzung stehen. Der Hochschulrat ist in schwerwiegenden Fällen zu informieren.
+(5) Das Rektorat entscheidet mit Stimmenmehrheit, soweit in der Geschäftsordnung nicht anderes bestimmt ist. Bei Stimmengleichheit gibt die Stimme des Rektors bzw. der Rektorin den Ausschlag.
+(6) Das Rektorat hat eine Geschäftsordnung zu erlassen, die der Genehmigung des Hochschulrates bedarf und im Mitteilungsblatt zu verlautbaren ist. In der Geschäftsordnung ist jedenfalls festzulegen, welche Agenden gemäß Abs. 3 den einzelnen Mitgliedern des Rektorats allein zukommen und welche Agenden von mehreren oder von allen Mitgliedern des Rektorats gemeinsam wahrzunehmen sind. Entscheidungen in wirtschaftlichen Angelegenheiten sind jedenfalls von mindestens zwei Mitgliedern des Rektorats zu treffen. In der Geschäftsordnung ist auch die Vertretungsbefugnis festzulegen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40075788","since":"2006-10-01"} -->
+
+**Studienkommission**
+§ 17. (1) Die Studienkommission besteht aus 12 Mitgliedern, und zwar
+- 1. neun von den Lehrenden aus deren Kreis zu wählende Mitglieder und
+- 2. drei von der Studierendenvertretung zu entsendende Mitglieder.
+(2) An der Hochschule für Agrar- und Umweltpädagogik Wien gehört der Studienkommission neben den in Abs. 1 genannten Mitgliedern ein von der Bundesministerin oder vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entsendendes Mitglied an.
+(3) Neben den auf Grund anderer gesetzlicher Bestimmungen übertragenen Entscheidungsbefugnissen obliegt der Studienkommission insbesondere die Beratung über pädagogische Fragen der Pädagogischen Hochschule sowie über Maßnahmen der Qualitätssicherung. Die Studienkommission hat folgende Aufgaben:
+- 1. Erlassung des Curriculums sowie der Prüfungsordnung,
+- 2. Entscheidung in zweiter und letzter Instanz in Studienangelegenheiten,
+- 3. Erstellung von Maßnahmen der Evaluation und der Qualitätssicherung der Studienangebote,
+- 4. Einrichtung eines Arbeitskreises für Gleichbehandlungsfragen.
+(4) Die Funktionsperiode der Studienkommission beträgt drei Studienjahre.
+(5) Die Vertreter des Lehrpersonals sind innerhalb der ersten drei Monate des ersten Studienjahres der Funktionsperiode in gleicher, unmittelbarer, geheimer und persönlicher Verhältniswahl zu wählen; gleichzeitig ist eine entsprechende Anzahl von Stellvertreterinnen oder Stellvertretern zu wählen. Das Wahlergebnis ist unverzüglich und auf geeignete Weise in der Pädagogischen Hochschule kundzumachen.
+(6) Jedem Mitglied der Studienkommission kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Der Rektor bzw. die Rektorin und die Vizerektoren bzw. die Vizerektorinnen bzw. der Vizerektor und die Vizerektorin haben das Recht, an den Sitzungen der Studienkommission mit beratender Stimme teilzunehmen. Erforderlichenfalls können andere Personen als Fachleute mit beratender Stimme beigezogen und Ausschüsse (insbesondere für die vorgesehenen Studienangebote) eingerichtet werden.
+(7) Die Studienkommission ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder sowie mindestens ein Mitglied aus dem Bereich der Studierenden und zwei Mitglieder aus dem Bereich der Lehrenden anwesend sind. Für einen Beschluss ist die unbedingte Mehrheit der abgegebenen gültigen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der oder die Vorsitzende. Die Sitzungen der Studienkommission sind nicht öffentlich.
+(8) Die Studienkommission hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung festzulegen hat.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40075791","since":"2006-04-01"} -->
