@@ -13,7 +13,7 @@ language_status: "official"
 # Mietrechtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40026130","since":"2002-01-01","amended_by":"BGBl. I Nr. 161/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40080526","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **I. Hauptstück**
 **Miete**
@@ -31,7 +31,8 @@ language_status: "official"
 (3) Für Mietgegenstände in Gebäuden, die von einer gemeinnützigen Bauvereinigung im eigenen Namen errichtet worden sind, gelten die Bestimmungen dieses Bundesgesetzes nach Maßgabe des § 20 des Wohnungsgemeinnützigkeitsgesetzes.
 (4) Die §§ 14, 29 bis 36, 45, 46 und 49, nicht jedoch die übrigen Bestimmungen des I. und II. Hauptstückes, gelten für
 - 1. Mietgegenstände, die in Gebäuden gelegen sind, die ohne Zuhilfenahme öffentlicher Mittel auf Grund einer nach dem 30. Juni 1953 erteilten Baubewilligung neu errichtet worden sind,
-- 2. Mietgegenstände, die durch den Ausbau eines Dachbodens auf Grund einer nach dem 31. Dezember 2001 erteilten Baubewilligung neu errichtet worden sind, sowie unausgebaute Dachbodenräumlichkeiten, die mit der Abrede vermietet werden, dass darin - wenn auch zum Teil oder zur Gänze durch den Hauptmieter - eine Wohnung oder Geschäftsräumlichkeit errichtet werde,
+- 2. Mietgegenstände, die durch den Ausbau eines Dachbodens oder einen Aufbau auf Grund einer nach dem 31. Dezember 2001 erteilten Baubewilligung neu errichtet worden sind, sowie unausgebaute Dachbodenräumlichkeiten, die mit der Abrede vermietet werden, dass – wenn auch zum Teil oder zur Gänze durch den Hauptmieter – entweder in ihnen oder in einem an ihrer Stelle durchgeführten Aufbau eine Wohnung oder Geschäftsräumlichkeit errichtet werde,
+- 2a. Mietgegenstände, die durch einen Zubau auf Grund einer nach dem 30. September 2006 erteilten Baubewilligung neu errichtet worden sind,
 - 3. Mietgegenstände, die im Wohnungseigentum stehen, sofern der Mietgegenstand in einem Gebäude gelegen ist, das auf Grund einer nach dem 8. Mai 1945 erteilten Baubewilligung neu errichtet worden ist.
 (5) Die §§ 14 und 29 bis 36, nicht jedoch die übrigen Bestimmungen des I. und II. Hauptstückes, gelten für Mietgegenstände in einem Wirtschaftspark, das ist eine wirtschaftliche Einheit von ausschließlich zu Geschäftszwecken genutzten Gebäuden und Liegenschaften in (auf) denen jedoch nicht überwiegend Handelsgewerbe im Sinne der Gewerbeordnung 1973 betrieben werden.
 
@@ -44,13 +45,13 @@ language_status: "official"
 (3) Besteht bei Überlegung aller Umstände kein vernünftiger Grund daran zu zweifeln, daß ein Hauptmietvertrag nur zur Untervermietung durch den Hauptmieter und zur Umgehung der einem Hauptmieter nach diesem Bundesgesetz zustehenden Rechte geschlossen wurde, so kann der Mieter, mit dem der Untermietvertrag geschlossen wurde, begehren, als Hauptmieter des Mietgegenstands mit den sich aus diesem Bundesgesetz ergebenden Rechten und Pflichten anerkannt zu werden. Liegen konkrete Anhaltspunkte für eine solche Umgehungshandlung vor – dies ist insbesondere dann der Fall, wenn der Hauptmieter mehr als eine Wohnung im selben Gebäude zur Gänze untervermietet oder bei Vorliegen eines befristeten Hauptmietvertrags die Wohnung zur Gänze untervermietet –, so obliegt es dem Antragsgegner, das Fehlen der Umgehungsabsicht zu beweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40008315","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40080528","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Erhaltung**
-§ 3. (1) Der Vermieter hat nach Maßgabe der rechtlichen, wirtschaftlichen und technischen Gegebenheiten und Möglichkeiten dafür zu sorgen, daß das Haus, die Mietgegenstände und die der gemeinsamen Benützung der Bewohner des Hauses dienenden Anlagen im jeweils ortsüblichen Standard erhalten werden. Im übrigen bleibt § 1096 des allgemeinen bürgerlichen Gesetzbuchs unberührt.
+§ 3. (1) Der Vermieter hat nach Maßgabe der rechtlichen, wirtschaftlichen und technischen Gegebenheiten und Möglichkeiten dafür zu sorgen, dass das Haus, die Mietgegenstände und die der gemeinsamen Benützung der Bewohner des Hauses dienenden Anlagen im jeweils ortsüblichen Standard erhalten und erhebliche Gefahren für die Gesundheit der Bewohner beseitigt werden. Im übrigen bleibt § 1096 des allgemeinen bürgerlichen Gesetzbuchs unberührt.
 (2) Die Erhaltung im Sinn des Abs. 1 umfaßt:
 - 1. die Arbeiten, die zur Erhaltung der allgemeinen Teile des Hauses erforderlich sind;
-- 2. die Arbeiten, die zur Erhaltung der Mietgegenstände des Hauses erforderlich sind; diese Arbeiten jedoch nur dann, wenn es sich um die Behebung von ernsten Schäden des Hauses handelt oder wenn sie erforderlich sind, um einen zu vermietenden Mietgegenstand in brauchbarem Zustand zu übergeben;
+- 2. die Arbeiten, die zur Erhaltung der Mietgegenstände des Hauses erforderlich sind; diese Arbeiten jedoch nur dann, wenn es sich um die Behebung von ernsten Schäden des Hauses oder um die Beseitigung einer vom Mietgegenstand ausgehenden erheblichen Gesundheitsgefährdung handelt oder wenn sie erforderlich sind, um einen zu vermietenden Mietgegenstand in brauchbarem Zustand zu übergeben;
 - 3. die Arbeiten, die zur Aufrechterhaltung des Betriebes von bestehenden, der gemeinsamen Benützung der Bewohner dienenden Anlagen, wie im besonderen von zentralen Wärmeversorgungsanlagen, Personenaufzügen oder zentralen Waschküchen erforderlich sind, es sei denn, daß alle Mieter des Hauses für die gesamte Dauer ihres Mietvertrages auf die Benützung der Anlage verzichten; ist die Erhaltung einer bestehenden Anlage unter Bedachtnahme auf die Kosten der Errichtung und des Betriebes einer vergleichbaren neuen Anlage wirtschaftlich nicht vertretbar, so ist anstelle der Erhaltung der bestehenden Anlage eine vergleichbare neue Anlage zu errichten;
 - 4. die Neueinführungen oder Umgestaltungen, die kraft öffentlich-rechtlicher Verpflichtungen vorzunehmen sind, wie etwa der Anschluß an eine Wasserleitung oder an eine Kanalisierung, die Installation von geeigneten Schutzvorrichtungen für die Energieversorgung oder von Geräten zur Feststellung des individuellen Energieverbrauchs;
 - 5. die Installation von technisch geeigneten Gemeinschaftseinrichtungen zur Senkung des Energieverbrauchs oder die der Senkung des Energieverbrauchs sonst dienenden Ausgestaltungen des Hauses, von einzelnen Teilen des Hauses oder von einzelnen Mietgegenständen, wenn und insoweit die hiefür erforderlichen Kosten in einem wirtschaftlich vernünftigen Verhältnis zum allgemeinen Erhaltungszustand des Hauses und den zu erwartenden Einsparungen stehen;
@@ -90,13 +91,14 @@ vorweg durchzuführen.
 (3) Hat der Vermieter eine durch Beendigung des Mietverhältnisses frei gewordene Wohnung der Ausstattungskategorie D allen hiefür in Betracht kommenden Hauptmietern der Nachbarwohnungen der Ausstattungskategorie D im Sinn des Abs. 2 erfolglos zur Zumietung und Umgestaltung angeboten, so kann der Vermieter die frei gewordene Wohnung der Ausstattungskategorie D an einen Dritten vermieten; mit diesem Hauptmieter darf vereinbart werden, daß sich der Hauptmieter im Fall des Freiwerdens einer zur Anhebung des Standards geeigneten Nachbarwohnung der Ausstattungskategorie D zur Zumietung und Umgestaltung in eine Wohnung der Ausstattungskategorie C gegen Entrichtung des für die so vergrößerte Wohnung nach § 15a Abs. 3 Z 3 berechenbaren Hauptmietzinses verpflichtet und daß für den Fall, in dem er dieser Pflicht nicht nachkommen sollte, das Freiwerden einer solchen Nachbarwohnung der Ausstattungskategorie D einen Kündigungsgrund darstellt, der im Sinn des § 30 Abs. 2 Z 13 als wichtig und bedeutsam anzusehen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12040714","since":"2000-01-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40080529","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Auftrag zur Durchführung von Erhaltungs- oder Verbesserungsarbeiten**
 § 6. (1) Unterläßt der Vermieter durchzuführende Erhaltungs- oder Verbesserungsarbeiten, so hat ihm das Gericht (die Gemeinde, § 39) auf Antrag die Vornahme der Arbeiten binnen angemessener, ein Jahr nicht übersteigender Frist aufzutragen. Sind darunter Arbeiten, die nach § 3 Abs. 3 Z 2 lit. a bis c vorweg durchzuführen sind, so ist die Durchführung dieser Arbeiten vorweg aufzutragen; hinsichtlich solcher Arbeiten gilt Abs. 4 nicht. Zur Antragstellung sind berechtigt
 - 1. die Gemeinde, in der das Haus gelegen ist, im eigenen Wirkungsbereich und jeder Hauptmieter des Hauses hinsichtlich der im § 3 Abs. 2 Z 1 bis 4 und 6 genannten Erhaltungsarbeiten,
 - 2. die Mehrheit der Hauptmieter – berechnet nach der Anzahl der Mietgegenstände – des Hauses hinsichtlich der im § 3 Abs. 2 Z 5 genannten Erhaltungsarbeiten und der nützlichen Verbesserungen nach Maßgabe des § 4 Abs. 1 und 2.
-(2) Der in Rechtskraft erwachsene Auftrag zur Durchführung von Erhaltungs- oder Verbesserungsarbeiten nach Abs. 1 ist ein Exekutionstitel, der nach dem fruchtlosen Ablauf der zur Vornahme der Arbeiten bestimmten Frist jeden Mieter des Hauses und die Gemeinde im eigenen Wirkungsbereich als betreibende Partei zum Antrag berechtigt, zum Zweck der Durchführung der aufgetragenen Arbeiten, der Aufnahme und Tilgung des erforderlichen Kapitals und der ordnungsgemäßen Erhaltung und Verwaltung des Hauses bis zur Tilgung des Kapitals für das Haus einen Verwalter zu bestellen. Zum Verwalter können, wenn sie sich dazu bereit erklären, bestellt werden: die Gemeinde, ein von der Gemeinde vorgeschlagener oder ein hiezu sonst geeigneter Dritter. Der bestellte Verwalter ist im besonderen befugt, zur Finanzierung der aufgetragenen Arbeiten namens des Vermieters ein auf inländische Währung lautendes Hypothekardarlehen gegen angemessene Verzinsung und Abtretung der Hauptmietzinse aufzunehmen, die Übernahme einer Bürgschaft durch eine Gebietskörperschaft zu Bedingungen, anzustreben, die erforderlichen Urkunden zu fertigen und die grundbücherliche Sicherstellung auf der Liegenschaft, an der die Arbeit vorgenommen werden soll, durchzuführen. Auf Antrag ist ihm auch die Befugnis zur Verwaltung der in den vorausgegangenen zehn Kalenderjahren erzielten Mietzinsreserven zu erteilen und demjenigen, der über diese Mietzinsreserven verfügt, aufzutragen, diese Mietzinsreserven binnen 14 Tagen bei Exekution an den bestellten Verwalter herauszugeben. Im übrigen sind hierauf die §§ 98, 99, 103, 108 – 121, 130 und 132 der Exekutionsordnung sinngemäß anzuwenden. Über den Exekutionsantrag entscheidet das im § 37 Abs. 1 bestimmte Bezirksgericht im Verfahren außer Streitsachen, es sei denn, daß für das Haus bereits eine Zwangsverwaltung nach §§ 97 ff. der Exekutionsordnung anhängig ist. Ist für das Haus bereits ein Zwangsverwalter nach §§ 97 ff. der Exekutionsordnung bestellt, so hat das Exekutionsgericht dem bestellten Zwangsverwalter aufzutragen, die aufgetragenen Arbeiten vordringlich durchzuführen, und ihm die vorstehend genannten Ermächtigungen zu erteilen.
+(1a) Dem Vermieter können Erhaltungsarbeiten zur Beseitigung einer erheblichen Gesundheitsgefährdung im Sinn des § 3 Abs. 1 und Abs. 2 Z 2 nur aufgetragen werden, wenn sich die Gesundheitsgefährdung nicht durch andere, den Bewohnern des Hauses zumutbare Maßnahmen abwenden lässt.
+(2) Der in Rechtskraft erwachsene Auftrag zur Durchführung von Erhaltungs- oder Verbesserungsarbeiten nach Abs. 1 ist ein Exekutionstitel, der nach dem fruchtlosen Ablauf der zur Vornahme der Arbeiten bestimmten Frist jeden Mieter des Hauses und die Gemeinde im eigenen Wirkungsbereich als betreibende Partei zum Antrag berechtigt, zum Zweck der Durchführung der aufgetragenen Arbeiten, der Aufnahme und Tilgung des erforderlichen Kapitals und der ordnungsgemäßen Erhaltung und Verwaltung des Hauses bis zur Tilgung des Kapitals für das Haus einen Verwalter zu bestellen. Zum Verwalter können, wenn sie sich dazu bereit erklären, bestellt werden: die Gemeinde, ein von der Gemeinde vorgeschlagener oder ein hiezu sonst geeigneter Dritter. Der bestellte Verwalter ist im besonderen befugt, zur Finanzierung der aufgetragenen Arbeiten namens des Vermieters ein auf inländische Währung lautendes Hypothekardarlehen gegen angemessene Verzinsung und Abtretung der Hauptmietzinse aufzunehmen, die Übernahme einer Bürgschaft durch eine Gebietskörperschaft, anzustreben, die erforderlichen Urkunden zu fertigen und die grundbücherliche Sicherstellung auf der Liegenschaft, an der die Arbeit vorgenommen werden soll, durchzuführen. Auf Antrag ist ihm auch die Befugnis zur Verwaltung der in den vorausgegangenen zehn Kalenderjahren erzielten Mietzinsreserven zu erteilen und demjenigen, der über diese Mietzinsreserven verfügt, aufzutragen, diese Mietzinsreserven binnen 14 Tagen bei Exekution an den bestellten Verwalter herauszugeben. Im übrigen sind hierauf die §§ 98, 99, 103, 108 – 121, 130 und 132 der Exekutionsordnung sinngemäß anzuwenden. Über den Exekutionsantrag entscheidet das im § 37 Abs. 1 bestimmte Bezirksgericht im Verfahren außer Streitsachen, es sei denn, daß für das Haus bereits eine Zwangsverwaltung nach §§ 97 ff. der Exekutionsordnung anhängig ist. Ist für das Haus bereits ein Zwangsverwalter nach §§ 97 ff. der Exekutionsordnung bestellt, so hat das Exekutionsgericht dem bestellten Zwangsverwalter aufzutragen, die aufgetragenen Arbeiten vordringlich durchzuführen, und ihm die vorstehend genannten Ermächtigungen zu erteilen.
 (3) Die Zwangsverwaltung nach Abs. 2 ist nach Einvernehmung der Parteien einzustellen, wenn
 - 1. die aufgetragenen Arbeiten durchgeführt und das hiezu aufgenommene Kapital getilgt ist,
 - 2. sich erweist, daß die aufgetragenen Arbeiten wegen mangelnder Finanzierbarkeit oder aus sonst unüberwindbaren Hindernissen nicht durchgeführt werden können,
@@ -112,13 +114,13 @@ vorweg durchzuführen.
 (2) Zur Durchsetzung des Anspruchs auf Wiederherstellung gilt der § 6. Zur Antragstellung sind die Gemeinde im eigenen Wirkungsbereich und jeder Mieter berechtigt, dessen Mietgegenstand unbrauchbar geworden ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12037207","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 8","id":"NOR40080531","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
-Umfang des Benützungsrechts
-§ 8. (1) Der Hauptmieter ist berechtigt, den Mietgegenstand dem Vertrag gemäß zu gebrauchen und zu benützen. Er hat den Mietgegenstand und die für den Mietgegenstand bestimmten Einrichtungen, wie im besonderen die Lichtleitungs-, Gasleitungs-, Wasserleitungs-, Beheizungs- (einschließlich von zentralen Wärmeversorgungsanlagen) und sanitären Anlagen so zu warten und, soweit es sich nicht um die Behebung von ernsten Schäden des Hauses handelt, so instand zu halten, daß dem Vermieter und den anderen Mietern des Hauses kein Nachteil erwächst. Wird die Behebung von ernsten Schäden des Hauses nötig, so ist der Hauptmieter bei sonstigem Schadenersatz verpflichtet, dem Vermieter ohne Verzug Anzeige zu machen.
+**Umfang des Benützungsrechts**
+§ 8. (1) Der Hauptmieter ist berechtigt, den Mietgegenstand dem Vertrag gemäß zu gebrauchen und zu benützen. Er hat den Mietgegenstand und die für den Mietgegenstand bestimmten Einrichtungen, wie im besonderen die Lichtleitungs-, Gasleitungs-, Wasserleitungs-, Beheizungs- (einschließlich von zentralen Wärmeversorgungsanlagen) und sanitären Anlagen so zu warten und, soweit es sich nicht um die Behebung von ernsten Schäden des Hauses oder um die Beseitigung einer erheblichen Gesundheitsgefährdung handelt, so instand zu halten, daß dem Vermieter und den anderen Mietern des Hauses kein Nachteil erwächst. Wird die Behebung von ernsten Schäden des Hauses nötig, so ist der Hauptmieter bei sonstigem Schadenersatz verpflichtet, dem Vermieter ohne Verzug Anzeige zu machen.
 (2) Der Hauptmieter hat das Betreten des Mietgegenstandes durch den Vermieter oder die von diesem beauftragten Personen aus wichtigen Gründen zu gestatten, wobei die berechtigten Interessen des Mieters nach Maßgabe der Wichtigkeit des Grundes angemessen zu berücksichtigen sind; er hat die vorübergehende Benützung und die Veränderung seines Mietgegenstandes bei Vorliegen der folgenden Voraussetzungen zuzulassen:
 - 1. wenn und soweit ein solcher Eingriff in das Mietrecht zur Durchführung von Erhaltungs- oder Verbesserungsarbeiten an allgemeinen Teilen des Miethauses oder zur Behebung ernster Schäden des Hauses in seinem oder in einem anderen Mietgegenstand notwendig oder zweckmäßig ist;
-- 2. wenn und soweit ein solcher Eingriff in das Mietrecht zur Durchführung von Veränderungen (Verbesserungen) in einem anderen Mietgegenstand notwendig, zweckmäßig und bei billiger Abwägung aller Interessen auch zumutbar ist; die Zumutbarkeit ist im besonderen anzunehmen, wenn die Veränderung keine wesentliche oder dauernde Beeinträchtigung des Mietrechts zur Folge hat.
+- 2. wenn und soweit ein solcher Eingriff in das Mietrecht zur Beseitigung einer von seinem oder einem anderen Mietgegenstand ausgehenden erheblichen Gesundheitsgefährdung oder zur Durchführung von Veränderungen (Verbesserungen) in einem anderen Mietgegenstand notwendig, zweckmäßig und bei billiger Abwägung aller Interessen auch zumutbar ist; die Zumutbarkeit ist im besonderen anzunehmen, wenn die Beseitigungsmaßnahme oder die Veränderung keine wesentliche oder dauernde Beeinträchtigung des Mietrechts zur Folge hat.
 (3) Alle Erhaltungs-, Verbesserungs-, Änderungs- und Errichtungsarbeiten, die ein Mieter hienach zuzulassen hat, sind so durchzuführen, daß eine möglichste Schonung des Mietrechts des betroffenen Mieters gewährleistet ist; für wesentliche Beeinträchtigungen hat der Vermieter, sofern aber die Arbeiten ein Mieter durchführt, dieser Mieter den Mieter, der hiedurch in seinen Rechten beeinträchtigt wird, angemessen zu entschädigen, wobei im Fall eines zumindest grob fahrlässigen Verstoßes gegen die Pflicht zur möglichsten Schonung des Mietrechts auch auf erlittenes Ungemach Bedacht zu nehmen ist.
 
 ## § 9
@@ -142,7 +144,7 @@ Umfang des Benützungsrechts
 (3) Handelt es sich um eine wesentliche Veränderung (Verbesserung), die nicht im Abs. 2 angeführt ist, so kann der Vermieter seine Zustimmung von der Verpflichtung des Hauptmieters zur Wiederherstellung des früheren Zustandes bei der Zurückstellung des Mietgegenstandes abhängig machen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12039908","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
+<!-- {"label":"§ 10","id":"NOR40080532","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Ersatz von Aufwendungen auf eine Wohnung**
 § 10. (1) Der Hauptmieter einer Wohnung, der in den letzten zwanzig Jahren vor der Beendigung des Mietverhältnisses in der gemieteten Wohnung Aufwendungen zur wesentlichen Verbesserung (§ 9) gemacht hat, die über seine Mietdauer hinaus wirksam und von Nutzen sind, oder der solche Aufwendungen dem Vormieter oder dem Vermieter abgegolten hat (Abs. 6 erster und zweiter Satz), hat bei der Beendigung des Mietverhältnisses Anspruch auf Ersatz dieser Aufwendungen vermindert um eine jährliche Abschreibung. Das Ausmaß dieser Abschreibung beträgt für jedes vollendete Jahr
@@ -151,14 +153,15 @@ Umfang des Benützungsrechts
 - 3. sonst ein Zwanzigstel.
 (2) Der Abs. 1 gilt nicht, wenn der Vermieter berechtigterweise seine Zustimmung verweigert oder an die Verpflichtung zur Wiederherstellung des früheren Zustandes gebunden hat oder wenn er deswegen, weil ihm der Hauptmieter die beabsichtigte wesentliche Veränderung nicht angezeigt hat, verhindert war, das eine oder das andere zu tun.
 (3) Die im Abs. 1 genannten Aufwendungen sind:
-- 1. die Errichtung oder die den Erfordernissen der Haushaltsführung dienende Umgestaltung von Wasserleitungs-, Lichtleitungs-, Gasleitungs-, Beheizungs- (einschließlich der Errichtung von zentralen Wärmeversorgungsanlagen) oder sanitären Anlagen in normaler und dem jeweiligen Stand der Technik entsprechender Ausstattung,
+- 1. die Errichtung oder die den Erfordernissen der Haushaltsführung dienende Umgestaltung von Wasserleitungs-, Lichtleitungs-, Gasleitungs-, Beheizungs- (einschließlich der Errichtung von zentralen Wärmeversorgungsanlagen) oder sanitären Anlagen in normaler und dem jeweiligen Stand der Technik entsprechender Ausstattung sowie die Erneuerung einer bei Beginn des Mietverhältnisses vorhandenen, aber schadhaft gewordenen Heiztherme oder eines solchen Warmwasserboilers,
 - 2. die Vereinigung und die Umgestaltung der Wohnung mit der zur Zumietung angebotenen Nachbarwohnung (§ 5 Abs. 2) in normaler Ausstattung,
 - 3. die gänzliche Erneuerung eines schadhaft gewordenen Fußbodens in einer dem sonstigen Ausstattungszustand der Wohnung entsprechenden Ausführung und
 - 4. andere gleich wesentliche Verbesserungen, insbesondere solche, die von einer Gebietskörperschaft aus öffentlichen Mitteln gefördert worden sind.
 (4) Der Anspruch auf Ersatz ist bei sonstigem Verlust des Anspruches dem Vermieter vom Hauptmieter unter Vorlage von Rechnungen schriftlich anzuzeigen;
-- 1. bei einvernehmlicher Auflösung des Mietverhältnisses spätestens zum Zeitpunkt dieser Auflösung,
-- 2. bei Aufkündigung des Mietverhältnisses durch den Hauptmieter spätestens mit der Aufkündigung,
+- 1. bei einvernehmlicher Auflösung des Mietverhältnisses spätestens 14 Tage nach Abschluss der Auflösungsvereinbarung,
+- 2. bei Aufkündigung des Mietverhältnisses durch den Hauptmieter spätestens 14 Tage nach Zustellung der Aufkündigung an den Vermieter,
 - 3. in allen übrigen Fällen binnen einer Frist von zwei Monaten ab Eintritt der Rechtskraft des Räumungstitels, bei früherer Zurückstellung des Mietgegenstandes jedoch spätestens mit der Zurückstellung.
+(4a) Entspricht eine rechtzeitig erstattete Anzeige des Ersatzanspruchs in Form oder Inhalt nicht der Regelung des Abs. 4, so hat der Vermieter den Mieter zur Verbesserung des Mangels binnen einer Frist von mindestens 14 Tagen aufzufordern. Der Verlust des Ersatzanspruchs tritt nur ein, wenn der Mieter einer solchen Aufforderung nicht fristgerecht nachkommt.
 (5) Der Hauptmieter einer Wohnung kann den Ersatzanspruch nach Abs. 1 überdies nur gerichtlich geltend machen,
 - 1. wenn er innerhalb von sechs Monaten nach der Zurückstellung des Mietgegenstandes dem Vermieter einen Mieter namhaft macht, der zur Befriedigung des Ersatzanspruches nach Abs. 1 bereit ist, oder
 - 2. sobald der Vermieter den Mietgegenstand sonst vermietet oder verwertet.
@@ -178,20 +181,19 @@ Umfang des Benützungsrechts
 (2) Abs. 1 gilt nicht für eine von einer gemeinnützigen Bauvereinigung, die auf Grund ihrer Satzung oder zufolge ihres tatsächlichen Geschäftsbetriebes ihre Tätigkeit auf einen bestimmten Personenkreis im Sinn des § 8 Abs. 2 Z 1 oder 2 des Wohnungsgemeinnützigkeitsgesetzes eingeschränkt hat, gemietete Wohnung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12037209","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 12","id":"NOR40080533","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Abtretung des Mietrechts**
 § 12. (1) Der Hauptmieter einer Wohnung, der die Wohnung verläßt, darf seine Hauptmietrechte an der Wohnung seinem Ehegatten oder Verwandten in gerader Linie einschließlich der Wahlkinder oder Geschwister abtreten, falls der Ehegatte oder die Verwandten in gerader Linie einschließlich der Wahlkinder mindestens die letzten zwei Jahre, die Geschwister mindestens die letzten fünf Jahre mit dem Hauptmieter im gemeinsamen Haushalt in der Wohnung gewohnt haben. Dem mehrjährigen Aufenthalt in der Wohnung ist es gleichzuhalten, wenn der Angehörige die Wohnung seinerzeit mit dem bisherigen Mieter gemeinsam bezogen hat, beim Ehegatten auch, wenn er seit der Verehelichung, und bei Kindern auch, wenn sie seit ihrer Geburt in der Wohnung gewohnt haben, mag auch ihr Aufenthalt in der Wohnung noch nicht die vorgeschriebene Zeit gedauert haben. Der Eintritt in das Hauptmietrecht nach §§ 87 und 88 des Ehegesetzes wird dadurch nicht berührt.
 (2) Sowohl der bisherige Hauptmieter als auch der Angehörige (die Angehörigen) sind verpflichtet, die Abtretung der Hauptmietrechte dem Vermieter unverzüglich anzuzeigen. Der Vermieter kann die Rechtsfolgen des durch die Abtretung herbeigeführten Eintritts des (der) Angehörigen in das Hauptmietverhältnis ab dem der Abtretung folgenden Zinstermin geltend machen. Mehrere Angehörige, die in das Hauptmietverhältnis eintreten, sind für den Mietzins zur ungeteilten Hand zahlungspflichtig.
-(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 800/1993)
-(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 68/1991)
+(3) Ist der Mietgegenstand eine Seniorenwohnung, wurde im Mietvertrag die Bereitstellung einer Grundversorgung des Hauptmieters mit sozialen Diensten der Altenhilfe vereinbart und hatte der Hauptmieter bei Abschluss des Mietvertrags das 60. Lebensjahr bereits vollendet, so steht ihm das Recht der Abtretung der Hauptmietrechte an Verwandte in absteigender Linie einschließlich der Wahlkinder nicht zu. Eine Seniorenwohnung liegt vor, wenn sowohl die Wohnung als auch die allgemeinen Teile des Hauses, über die sie erreicht werden kann, eigens – etwa durch barrierefreie Zugänge, besondere sanitäre Einrichtungen oder besondere Sicherheitseinrichtungen – für ein altengerechtes Wohnen ausgestattet sind.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12037210","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 12a","id":"NOR40080534","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 Veräußerung und Verpachtung eines Unternehmens
 § 12a. (1) Veräußert der Hauptmieter einer Geschäftsräumlichkeit das von ihm im Mietgegenstand betriebene Unternehmen zur Fortführung in diesen Räumen, so tritt der Erwerber des Unternehmens anstelle des bisherigen Hauptmieters in das Hauptmietverhältnis ein. Sowohl der Veräußerer als auch der Erwerber sind verpflichtet, die Unternehmensveräußerung dem Vermieter unverzüglich anzuzeigen. Der Vermieter kann die Rechtsfolgen des durch die Unternehmensveräußerung herbeigeführten Eintritts des Erwerbers in das Hauptmietverhältnis ab dem der Unternehmensveräußerung folgenden Zinstermin geltend machen.
-(2) Ist der bisherige Hauptmietzins niedriger als der angemessene Hauptmietzins nach § 16 Abs. 1, so darf der Vermieter bis spätestens sechs Monate nach Anzeige der Unternehmensveräußerung die Anhebung des Hauptmietzinses bis zu dem nach § 16 Abs. 1 zulässigen Betrag, jedoch unter Berücksichtigung der Art der im Mietgegenstand ausgeübten Geschäftstätigkeit, verlangen. Ändert der neue Hauptmieter in der Folge die Art dieser Geschäftstätigkeit, so darf der Vermieter ab diesem Zeitpunkt den nach § 16 Abs. 1 zulässigen Hauptmietzins ohne Berücksichtigung der Art der Geschäftstätigkeit verlangen.
+(2) Ist der bisherige Hauptmietzins niedriger als der angemessene Hauptmietzins nach § 16 Abs. 1, so darf der Vermieter bis spätestens sechs Monate nach Anzeige der Unternehmensveräußerung die Anhebung des Hauptmietzinses bis zu dem nach § 16 Abs. 1 zulässigen Betrag, jedoch unter Berücksichtigung der Art der im Mietgegenstand ausgeübten Geschäftstätigkeit, verlangen. Ändert der neue Hauptmieter in der Folge die Art dieser Geschäftstätigkeit, so darf der Vermieter ab diesem Zeitpunkt den nach § 16 Abs. 1 zulässigen Hauptmietzins ohne Berücksichtigung der Art der Geschäftstätigkeit verlangen. Eine sich aus der Anhebung ergebende Unwirksamkeit des Hauptmietzinses ist innerhalb der in § 16 Abs. 8 genannten Fristen ab dem Anhebungsbegehren gerichtlich (bei der Gemeinde, § 39) geltend zu machen.
 (3) Ist eine juristische Person oder eine Personengesellschaft des Handelsrechts Hauptmieter einer Geschäftsräumlichkeit und ändern sich in ihr die rechtlichen und wirtschaftlichen Einflußmöglichkeiten entscheidend, wie etwa durch Veräußerung der Mehrheit der Anteile an einer Gesellschaft, so ist Abs. 2 anzuwenden, auch wenn die entscheidende Änderung nicht auf einmal geschieht. Die vertretungsbefugten Organe der juristischen Person oder Personengesellschaft des Handelsrechts sind verpflichtet, solche Änderungen der rechtlichen und wirtschaftlichen Einflußmöglichkeiten dem Vermieter unverzüglich anzuzeigen. Besteht bei Überlegung aller Umstände kein vernünftiger Grund, daran zu zweifeln, daß ein Rechtsgeschäft zur Umgehung des dem Vermieter zustehenden Rechtes auf Anhebung des Hauptmietzinses geschlossen wurde, so obliegt es dem Hauptmieter, das Fehlen der Umgehungsabsicht zu beweisen.
 (4) Die Anhebung ist entsprechend der Anhebungsregel des § 46a Abs. 2 vorzunehmen, wenn der neue Hauptmieter im Zeitpunkt des Eintritts gesetzlicher Erbe des bisherigen Hauptmieters wäre oder ist.
 (5) Der Hauptmieter einer Geschäftsräumlichkeit darf das von ihm im Mietgegenstand betriebene Unternehmen ohne Rücksicht auf entgegenstehende Vereinbarungen verpachten. Sowohl der Hauptmieter als auch der Pächter sind verpflichtet, die Verpachtung unter Angabe der dafür vorgesehenen Dauer dem Vermieter unverzüglich anzuzeigen. Der Vermieter kann die Rechtsfolgen der Verpachtung ab dem der Verpachtung folgenden Zinstermin geltend machen. Ist der bisherige Hauptmietzins niedriger als der angemessene Hauptmietzins nach § 16 Abs. 1, so darf der Vermieter für die Dauer der Verpachtung die Anhebung des Hauptmietzinses bis zu dem nach § 16 Abs. 1 zulässigen Betrag, jedoch unter Berücksichtigung der Art der im Mietgegenstand ausgeübten Geschäftstätigkeit, verlangen. Ändert der Pächter in der Folge die Art dieser Geschäftstätigkeit, so darf der Vermieter ab diesem Zeitpunkt den nach § 16 Abs. 1 zulässigen Hauptmietzins ohne Berücksichtigung der Art der Geschäftstätigkeit verlangen.
@@ -212,12 +214,12 @@ Veräußerung und Verpachtung eines Unternehmens
 (4) Die vorstehenden Absätze gelten nicht für eine Wohnung, die von einer gemeinnützigen Bauvereinigung oder einer Gemeinde zum Zweck der Wohnraumversorgung von Flüchtlingen oder Heimatvertriebenen errichtet und an einen Flüchtling oder Heimatvertriebenen vermietet oder zur Nutzung überlassen worden ist. Sie gelten für eine von einer gemeinnützigen Bauvereinigung, die auf Grund ihrer Satzung oder zufolge ihres tatsächlichen Geschäftsbetriebes ihre Tätigkeit auf einen bestimmten Personenkreis im Sinn des § 8 Abs. 2 Z 1 oder 2 des Wohnungsgemeinnützigkeitsgesetzes eingeschränkt hat, gemietete Wohnung mit der Einschränkung, daß auch der Tauschpartner diesem Personenkreis angehören muß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12032504","since":"1991-03-01","amended_by":"BGBl. Nr. 68/1991"} -->
+<!-- {"label":"§ 14","id":"NOR40080536","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Mietrecht im Todesfall**
 § 14. (1) Durch den Tod des Vermieters oder des Mieters wird der Mietvertrag nicht aufgehoben.
 (2) Nach dem Tod des Hauptmieters einer Wohnung treten in den Mietvertrag mit Ausschluß anderer zur Erbfolge berufenen Personen die im Abs. 3 genannten eintrittsberechtigten Personen ein, sofern sie nicht binnen 14 Tagen nach dem Tod des Hauptmieters dem Vermieter bekanntgeben, daß sie das Mietverhältnis nicht fortsetzen wollen. Mit dem Eintritt haften die eintretenden Personen für den Mietzins und die Verbindlichkeiten, die während der Mietzeit des verstorbenen Hauptmieters entstanden sind. Sind mehrere Personen eintrittsberechtigt, so treten sie gemeinsam in den Mietvertrag ein und haften zur ungeteilten Hand.
-(3) Eintrittsberechtigt nach Abs. 2 sind der Ehegatte, der Lebensgefährte, Verwandte in gerader Linie einschließlich der Wahlkinder und die Geschwister des bisherigen Mieters, sofern diese Personen ein dringendes Wohnbedürfnis haben und schon bisher im gemeinsamen Haushalt mit dem Mieter in der Wohnung gewohnt haben. Lebensgefährte im Sinne dieser Bestimmung ist, wer mit dem bisherigen Mieter bis zu dessen Tod durch mindestens drei Jahre hindurch in der Wohnung in einer in wirtschaftlicher Hinsicht gleich einer Ehe eingerichteten Haushaltsgemeinschaft gelebt hat; einem dreijährigen Aufenthalt des Lebensgefährten in der Wohnung ist es gleichzuhalten, wenn er die Wohnung seinerzeit mit dem bisherigen Mieter gemeinsam bezogen hat.
+(3) Eintrittsberechtigt nach Abs. 2 sind der Ehegatte, der Lebensgefährte, Verwandte in gerader Linie einschließlich der Wahlkinder und die Geschwister des bisherigen Mieters, sofern diese Personen ein dringendes Wohnbedürfnis haben und schon bisher im gemeinsamen Haushalt mit dem Mieter in der Wohnung gewohnt haben. Lebensgefährte im Sinne dieser Bestimmung ist, wer mit dem bisherigen Mieter bis zu dessen Tod durch mindestens drei Jahre hindurch in der Wohnung in einer in wirtschaftlicher Hinsicht gleich einer Ehe eingerichteten Haushaltsgemeinschaft gelebt hat; einem dreijährigen Aufenthalt des Lebensgefährten in der Wohnung ist es gleichzuhalten, wenn er die Wohnung seinerzeit mit dem bisherigen Mieter gemeinsam bezogen hat. In dem in § 12 Abs. 3 genannten Fall sind Verwandte in absteigender Linie einschließlich der Wahlkinder nicht eintrittsberechtigt.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 68/1991)
 
 ## § 15
@@ -234,25 +236,62 @@ Veräußerung und Verpachtung eines Unternehmens
 (4) Auf Antrag des Vermieters oder des Hauptmieters hat das Gericht (die Gemeinde, § 39) mit Beschluß auszusprechen, daß anstelle eines pauschal vereinbarten Mietzinses ab dem auf den Antragstag folgenden Zinstermin ein nach Abs. 1 aufgegliederter Mietzins zu entrichten ist. Dabei sind zur Errechnung des auf den Hauptmietzins entfallenden Betrags die Betriebskosten des Jahres zugrunde zu legen, in dem der Mietzins vereinbart wurde. Soweit die zugrunde zu legenden Beträge nicht oder nur mit unverhältnismäßigen Schwierigkeiten ermittelt werden können, ist die Aufgliederung des Mietzinses nach freier Überzeugung (§ 273 ZPO) vorzunehmen. Der so ermittelte Hauptmietzins valorisiert sich entsprechend der Regelung des § 16 Abs. 6, sofern ursprünglich eine Wertsicherung vereinbart war; § 16 Abs. 8 und 9 sind anzuwenden.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40021884","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 15a","id":"NOR40080537","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Ausstattungskategorien und Kategoriebeträge**
 § 15a. (1) Eine Wohnung hat die Ausstattungskategorie
 - 1. A, wenn sie in brauchbarem Zustand ist, ihre Nutzfläche mindestens 30 m2 beträgt, die Wohnung zumindest aus Zimmer, Küche (Kochnische), Vorraum, Klosett und einer dem zeitgemäßen Standard entsprechenden Badegelegenheit (Baderaum oder Badenische) besteht und über eine gemeinsame Wärmeversorgungsanlage oder eine Etagenheizung oder eine gleichwertige stationäre Heizung und über eine Warmwasseraufbereitung verfügt;
 - 2. B, wenn sie in brauchbarem Zustand ist, zumindest aus Zimmer, Küche (Kochnische), Vorraum, Klosett und einer dem zeitgemäßen Standard entsprechenden Badegelegenheit (Baderaum oder Badenische) besteht;
 - 3. C, wenn sie in brauchbarem Zustand ist und zumindest über eine Wasserentnahmestelle und ein Klosett im Inneren verfügt;
-- 4. D, wenn sie entweder über keine Wasserentnahmestelle oder über kein Klosett im Inneren verfügt oder wenn bei ihr eine dieser beiden Einrichtungen nicht brauchbar ist und auch nicht innerhalb angemessener Frist nach Anzeige durch den Mieter vom Vermieter brauchbar gemacht wird.
-(2) Die Ausstattungskategorie nach Abs. 1 richtet sich nach dem Ausstattungszustand der Wohnung im Zeitpunkt des Abschlusses des Mietvertrags. Eine Wohnung ist in eine Ausstattungskategorie auch bei Fehlen eines Ausstattungsmerkmals einzuordnen, wenn das fehlende Ausstattungsmerkmal, nicht jedoch eine Badegelegenheit, durch ein oder mehrere Ausstattungsmerkmale einer höheren Ausstattungskategorie aufgewogen wird.
+- 4. D, wenn sie entweder über keine Wasserentnahmestelle oder über kein Klosett im Inneren verfügt oder wenn bei ihr eine dieser beiden Einrichtungen nicht brauchbar ist.
+(2) Die Ausstattungskategorie nach Abs. 1 richtet sich nach dem Ausstattungszustand der Wohnung im Zeitpunkt des Abschlusses des Mietvertrags. Eine Wohnung ist in eine Ausstattungskategorie auch bei Fehlen eines Ausstattungsmerkmals einzuordnen, wenn das fehlende Ausstattungsmerkmal, nicht jedoch eine Badegelegenheit, durch ein oder mehrere Ausstattungsmerkmale einer höheren Ausstattungskategorie aufgewogen wird. Ist im Zeitpunkt des Abschlusses des Mietvertrags die Wohnung oder ein Ausstattungsmerkmal nicht brauchbar oder entspricht eine Badegelegenheit nicht dem zeitgemäßen Standard, so ist dies für die Einstufung der Wohnung im Kategoriesystem nur zu berücksichtigen, wenn der Mieter die Unbrauchbarkeit oder das Fehlen des zeitgemäßen Standards dem Vermieter angezeigt und dieser den Mangel nicht in angemessener Frist, höchstens aber binnen dreier Monate ab Zugang der Anzeige, behoben hat.
 (3) Der Kategoriebetrag je Quadratmeter der Nutzfläche und Monat wird für die Ausstattungskategorie
-- 1. A mit 2,64 Euro (Anm.: gemäß BGBl. II Nr. 185/2004 ab 1.6.2004: 2,77 Euro und gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 2,91 Euro),
-- 2. B mit 1,98 Euro (Anm.: ab 1.6.2004: 2,08 Euro und ab 1.9.2006: 2,19 Euro),
-- 3. C mit 1,32 Euro (Anm.: ab 1.6.2004: 1,39 Euro und ab 1.9.2006: 1,46 Euro),
-- 4. D mit 0,66 Euro (Anm.: ab 1.6.2004: 0,69 Euro und ab 1.9.2006: 0,73 Euro)
+- 1. A mit 2,91 Euro (Anm. 1),
+- 2. B mit 2,19 Euro (Anm. 2),
+- 3. C mit 1,46 Euro (Anm. 3),
+- 4. D mit 0,73 Euro (Anm. 4)
 festgesetzt und entsprechend der Regelung des § 16 Abs. 6 valorisiert.
 (4) Der Bundesminister für Justiz hat die durch die Valorisierung geänderten Beträge und den Zeitpunkt, in dem deren Änderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen. Die Kundmachung hat auch einen Hinweis auf die in § 16 Abs. 9 zweiter Satz angeführten weiteren Voraussetzungen für eine Erhöhung des Hauptmietzinses zu enthalten.
+(________________________
+Anm. 1: gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 2,91 Euro
+gemäß BGBl. II Nr. 295/2008 ab 1.9.2008: 3,08 Euro
+gemäß BGBl. II Nr. 218/2011 ab 1.8.2011: 3,25 Euro
+gemäß BGBl. II Nr. 62/2014 ab 1.4.2014: 3,43 Euro
+gemäß BGBl. II Nr. 10/2018 ab 1.2.2018: 3,60 Euro
+gemäß BGBl. II Nr. 138/2022 ab 1.4.2022: 3,80 Euro
+gemäß BGBl. II Nr. 209/2022 ab 1.6.2022: 4,01 Euro
+gemäß BGBl. II Nr. 363/2022 ab 1.11.2022: 4,23 Euro
+gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 4,47 Euro
+Anm. 2: ab 1.9.2006: 2,19 Euro
+ab 1.9.2008: 2,31 Euro
+ab 1.8.2011: 2,44 Euro
+ab 1.4.2014: 2,57 Euro
+ab 1.2.2018: 2,70 Euro
+ab 1.4.2022: 2,85 Euro
+ab 1.6.2022: 3,01 Euro
+ab 1.11.2022: 3,18 Euro
+ab 1.7.2023: 3,35 Euro
+Anm. 3: ab 1.9.2006: 1,46 Euro
+ab 1.9.2008: 1,54 Euro
+ab 1.8.2011: 1,62 Euro
+ab 1.4.2014: 1,71 Euro
+ab 1.2.2018: 1,80 Euro
+ab 1.4.2022: 1,90 Euro
+ab 1.6.2022: 2,00 Euro
+ab 1.11.2022: 2,12 Euro
+ab 1.7.2023: 2,23 Euro
+Anm. 4: ab 1.9.2006: 0,73 Euro
+ab 1.9.2008: 0,77 Euro
+ab 1.8.2011: 0,81 Euro
+ab 1.4.2014: 0,86 Euro
+ab 1.2.2018: 0,90 Euro)
+ab 1.4.2022: 0,95 Euro
+ab 1.6.2022: 1,00 Euro
+ab 1.11.2022: 1,06 Euro
+ab 1.7.2023: 1,12 Euro)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40026133","since":"2002-01-01","amended_by":"BGBl. I Nr. 161/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40080538","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Vereinbarungen über die Höhe des Hauptmietzinses**
 § 16. (1) Vereinbarungen zwischen dem Vermieter und dem Mieter über die Höhe des Hauptmietzinses für einen in Hauptmiete gemieteten Mietgegenstand sind ohne die Beschränkungen der Abs. 2 bis 5 bis zu dem für den Mietgegenstand im Zeitpunkt des Abschlusses des Mietvertrages nach Größe, Art, Beschaffenheit, Lage, Ausstattungs- und Erhaltungszustand angemessenen Betrag zulässig, wenn
@@ -270,15 +309,24 @@ festgesetzt und entsprechend der Regelung des § 16 Abs. 6 valorisiert.
 - 6. die gegenüber der mietrechtlichen Normwohnung niedrigere Ausstattungskategorie bei einer Wohnung der Ausstattungskategorie B und bei einer Wohnung der Ausstattungskategorie C durch entsprechende Abstriche.
 (3) Für werterhöhende oder wertvermindernde Abweichungen gemäß Abs. 2 Z 4 sind je Quadratmeter der Nutzfläche und Monat Zuschläge oder Abstriche bis zur Höhe von 0,33 vH der Differenz zwischen dem der Richtwertermittlung zugrunde gelegten Grundkostenanteil (§ 3 Abs. 2 und 5 und § 6 RichtWG) und den der Lage des Hauses entsprechenden Grundkostenanteilen je Quadratmeter der Nutzfläche zulässig, die unter Berücksichtigung der nach der Bauordnung zulässigen Bebaubarkeit für die Anschaffung von bebauten Liegenschaften, die überwiegend Wohnzwecken dienen, in dieser Lage (Wohnumgebung) üblicherweise aufgewendet werden.
 (4) Ein Zuschlag nach Abs. 3 ist nur dann zulässig, wenn die Liegenschaft, auf der sich die Wohnung befindet, eine Lage aufweist, die besser ist als die durchschnittliche Lage (§ 2 Abs. 3 RichtWG), und wenn die für den Lagezuschlag maßgebenden Umstände dem Mieter in Schriftform bis spätestens bei Zustandekommen des Mietvertrages ausdrücklich bekanntgegeben worden sind.
-(5) Liegen die Voraussetzungen des Abs. 1 nicht vor, so darf der für eine Wohnung der Ausstattungskategorie D vereinbarte Hauptmietzins je Quadratmeter der Nutzfläche und Monat 0,66 Euro (Anm.: gemäß BGBl. II Nr. 185/2004 ab 1.6.2004: 0,69 Euro und gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 0,73 Euro) nicht übersteigen; befindet sich diese Wohnung jedoch in brauchbarem Zustand, so darf ein Hauptmietzins bis zu einem Betrag von 1,32 Euro (Anm.: ab 1.6.2004: 1,39 Euro und ab 1.9.2006: 1,46 Euro) je Quadratmeter der Nutzfläche und Monat vereinbart werden.
+(5) Liegen die Voraussetzungen des Abs. 1 nicht vor, so darf der für eine Wohnung der Ausstattungskategorie D vereinbarte Hauptmietzins je Quadratmeter der Nutzfläche und Monat 0,66 Euro (Anm. 1) nicht übersteigen; befindet sich diese Wohnung jedoch in brauchbarem Zustand, so darf ein Hauptmietzins bis zu einem Betrag von 1,32 Euro (Anm. 2) je Quadratmeter der Nutzfläche und Monat vereinbart werden.
 (6) Die in Abs. 5 genannten Beträge vermindern oder erhöhen sich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 oder des an seine Stelle tretenden Index gegenüber der für Februar 2001 verlautbarten Indexzahl ergibt, wobei Änderungen solange nicht zu berücksichtigen sind, als sie 5 vH dieser Indexzahl und in der Folge 5 vH der zuletzt für die Valorisierung maßgebenden Indexzahl nicht übersteigen. Bei der Berechnung der neuen Beträge sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Der Bundesminister für Justiz hat die durch die Valorisierung geänderten Beträge und den Zeitpunkt, in dem deren Änderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen; die Kundmachung hat in den Fällen einer Erhöhung auch einen Hinweis auf die in Abs. 9 zweiter Satz angeführten weiteren Voraussetzungen für eine Erhöhung des Hauptmietzinses zu enthalten.
 (7) Der nach Abs. 1 bis 6 höchstzulässige Hauptmietzins vermindert sich im Fall eines befristeten Hauptmietvertrags (§ 29 Abs. 1 Z 3) um 25 vH. Wird der befristete Hauptmietvertrag in einen Mietvertrag auf unbestimmte Zeit umgewandelt, so gilt die Verminderung des nach Abs. 1 bis 6 höchstzulässigen Hauptmietzinses ab dem Zeitpunkt der Umwandlung nicht mehr, sofern sie im Hauptmietvertrag ziffernmäßig durch Gegenüberstellung des für ein unbefristetes Mietverhältnis zulässigen und des tatsächlich vereinbarten Hauptmietzinses schriftlich ausgewiesen wurde.
 (Anm.: Abs. 7a und 7b aufgehoben durch BGBl. I Nr. 36/2000)
 (8) Mietzinsvereinbarungen sind insoweit unwirksam, als der vereinbarte Hauptmietzins den nach Abs. 1 bis 7 zulässigen Höchstbetrag überschreitet. Die Unwirksamkeit ist binnen drei Jahren gerichtlich (bei der Gemeinde, § 39) geltend zu machen. Bei befristeten Hauptmietverhältnissen (§ 29 Abs. 1 Z 3) endet diese Frist frühestens sechs Monate nach Auflösung des Mietverhältnisses oder nach seiner Umwandlung in ein unbefristetes Mietverhältnis; die Verjährungsfrist beträgt in diesem Fall zehn Jahre.
-(9) Ergibt sich durch die Anwendung einer Wertsicherungsvereinbarung ein höherer Hauptmietzins als nach Abs. 1 bis 7 zu diesem Zeitpunkt zulässig ist, so ist der übersteigende Teil unwirksam. Berechtigt eine Wertsicherungsvereinbarung den Vermieter zu einer Erhöhung des Hauptmietzinses, so hat der Hauptmieter dem Vermieter den erhöhten Hauptmietzins von dem auf das Wirksamwerden der Indexveränderung (Abs. 6 dritter Satz) folgenden Zinstermin an zu entrichten, wenn der Vermieter dem Hauptmieter in einem nach Wirksamwerden der Indexveränderung ergehenden Schreiben, jedoch spätestens 14 Tage vor dem Termin, sein darauf gerichtetes Erhöhungsbegehren bekanntgibt.
+(9) Ergibt sich durch die Anwendung einer Wertsicherungsvereinbarung ein höherer Hauptmietzins als nach Abs. 1 bis 7 zu diesem Zeitpunkt zulässig ist, so ist der übersteigende Teil unwirksam. Berechtigt eine Wertsicherungsvereinbarung den Vermieter zu einer Erhöhung des Hauptmietzinses, so hat der Hauptmieter dem Vermieter den erhöhten Hauptmietzins von dem auf das Wirksamwerden der Indexveränderung (Abs. 6 dritter Satz) folgenden Zinstermin an zu entrichten, wenn der Vermieter dem Hauptmieter in einem nach Wirksamwerden der Indexveränderung ergehenden Schreiben, jedoch spätestens 14 Tage vor dem Termin, sein darauf gerichtetes Erhöhungsbegehren bekanntgibt. Eine sich durch die Anwendung einer Wertsicherungsvereinbarung ergebende Unwirksamkeit des erhöhten Hauptmietzinses ist innerhalb der in Abs. 8 genannten Fristen ab dem Erhöhungsbegehren gerichtlich (bei der Gemeinde, § 39) geltend zu machen.
 (10) Die Beschränkungen der Abs. 2 bis 7 gelten nicht für Vereinbarungen über die zeitlich begrenzte Erhöhung des Hauptmietzinses zur Deckung der Kosten der Erhaltung und von nützlichen Verbesserungen im Sinn der §§ 3 und 4 sowie zur Deckung der Kosten von geförderten Sanierungsmaßnahmen. Solche Vereinbarungen sind nur in Schriftform und frühestens ein halbes Jahr nach Abschluß des Mietvertrags zulässig; das Ausmaß der Erhöhung und der Erhöhungszeitraum sind ausdrücklich zu vereinbaren. Bei befristeten Mietverträgen sind solche Vereinbarungen überdies nur zulässig, sofern der Erhöhungszeitraum vor dem Ablauf des Mietverhältnisses endet.
 (11) Vereinbarungen gemäß Abs. 10 sind auch für spätere Mieter rechtswirksam, sofern ihnen bei Abschluß des Mietvertrages das Ausmaß der Erhöhung und der Erhöhungszeitraum schriftlich bekanntgegeben wurde und bei einem befristeten Mietvertrag der Erhöhungszeitraum vor dem Ablauf des Mietverhältnisses endet.
 (12) Mietzinsvorschriften in förderungsrechtlichen Bestimmungen bleiben unberührt.
+_____________________
+(Anm. 1: gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 0,73 Euro
+gemäß BGBl. II Nr. 295/2008 ab 1.9.2008: 0,77 Euro
+gemäß BGBl. II Nr. 218/2011 ab 1.8.2011: 0,81 Euro
+gemäß BGBl. II Nr. 62/2014 ab 1.4.2014: 0,86 Euro
+Anm. 2: ab 1.9.2006: 1,46 Euro
+ab 1.9.2008: 1,54 Euro
+ab 1.8.2011: 1,62 Euro
+ab 1.4.2014: 1,71 Euro)
 
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR12037214","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
@@ -362,7 +410,7 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
 (3) Hat das Gericht (die Gemeinde, § 39) die Überprüfung der von den Mietern gegen die Hauptmietzinsabrechnung der vorausgegangenen zehn Kalenderjahre erhobenen Einwendungen vorbehalten (§ 18 Abs. 3) oder stellt sich während oder nach der Durchführung der aufgetragenen Erhaltungsarbeit heraus, daß sich die veranschlagten Kosten geändert haben und daß daher die zur Finanzierung des Deckungserfordernisses bewilligte Einhebung eines erhöhten Hauptmietzinses zur Deckung eines erhöhten Aufwands nicht ausreicht oder überhöht ist, so ist auf Antrag des Vermieters, des nach § 6 Abs. 2 bestellten Verwalters oder eines Hauptmieters der zur Tilgung des Deckungserfordernisses notwendige erhöhte Hauptmietzins neu zu berechnen und für die restliche Dauer des Verteilungszeitraums dementsprechend zu erhöhen oder zu senken.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40048041","since":"2005-01-01","amended_by":"BGBl. I Nr. 2/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40080539","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Hauptmietzinsabrechnung**
 § 20. (1) Der Vermieter hat in übersichtlicher Form eine Abrechnung über die Einnahmen und Ausgaben eines jeden Kalenderjahres zu legen.
@@ -372,7 +420,7 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
     - aa) den jeweiligen Richtwert (§§ 3, 5 und 6 RichtWG), wenn es sich um eine Wohnung der Ausstattungskategorie A oder um eine Geschäftsräumlichkeit handelt; sofern aber bei Geschäftsräumlichkeiten erwiesen wird, daß dieser Betrag den für die Geschäftsräumlichkeit nach § 16 Abs. 1 angemessenen monatliche Hauptmietzins übersteigt, der nach § 16 Abs. 1 angemessene Hauptmietzins,
     - bb) 75 vH des jeweiligen Richtwerts, wenn es sich um eine Wohnung der Ausstattungskategorie B handelt,
     - cc) 50 vH des jeweiligen Richtwerts, wenn es sich um eine Wohnung der Ausstattungskategorie C handelt und
-    - dd) 0,66 Euro (Anm.: gemäß BGBl. II Nr. 185/2004 ab 1.6.2004: 0,69 Euro und gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 0,73 Euro) valorisiert entsprechend der Regelung des § 16 Abs. 6, wenn es sich um eine Wohnung der Ausstattungskategorie D handelt;
+    - dd) 0,66 Euro (Anm.: gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 0,73 Euro und gemäß BGBl. II Nr. 295/2008 ab 1.9.2008: 0,77 Euro) valorisiert entsprechend der Regelung des § 16 Abs. 6, wenn es sich um eine Wohnung der Ausstattungskategorie D handelt;
   - c) für Objekte des Hauses, die ein Wohnungseigentümer benützt oder vermietet, die Kategoriebeträge gemäß § 15a Abs. 3 je Quadratmeter der Nutzfläche und Monat;
   - d) für die Objekte des Hauses, die der Vermieter trotz ihrer Vermietbarkeit mehr als sechs Monate leerstehen ließ, das Eineinhalbfache des jeweils nach lit. b anzusetzenden Betrages je Quadratmeter der Nutzfläche und Monat; die sechsmonatige Frist erhöht sich um ein Jahr, wenn der Vermieter zur Anhebung des Standards eines Mietgegenstands nützliche Verbesserungen (§§ 4 oder 5 Abs. 1) durchführen ließ;
   - e) 25 vH der vom Vermieter aus der Vermietung oder Überlassung von Dach- oder Fassadenflächen des Hauses zu Werbezwecken erzielten Einnahmen;
@@ -384,7 +432,7 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
   - c) die Beträge, die vom Vermieter für die mit dem Eigentum des Hauses verbundene Vermögensteuer samt Zuschlägen entrichtet wurden;
   - d) die zur Tilgung und Verzinsung eines Förderungsdarlehens des Bundes, eines Landes oder eines öffentlich-rechtlichen Fonds oder eines von diesem geförderten Darlehens (Kredites) erforderlichen Beträge, soweit sich das Darlehen (der Kredit) nicht ausschließlich auf vom Vermieter benützte oder trotz ihrer Vermietbarkeit leerstehende Objekte beziehen;
   - e) die in § 10 Abs. 6 dritter Satz genannten Beträge;
-(Anm.: lit. f aufgehoben durch VfGH, BGBl. I Nr. 2/2004)
+  - f) sofern der Vermieter in dem Kalenderjahr keine nach §§ 18 ff. erhöhten Hauptmietzinse vereinnahmt hat, vom Überschuss der Einnahmen (Z 1) über die Ausgaben (lit. a bis e) 35 vH bei Einkommensteuerpflicht oder 25 vH bei Körperschaftsteuerpflicht des Vermieters.
 (2) Der Unterschiedsbetrag, der sich aus der Gegenüberstellung der so ausgewiesenen Einnahmen und Ausgaben eines Kalenderjahres errechnet, ist die Mietzinsreserve oder der Mietzinsabgang des Kalenderjahres.
 (3) Der Vermieter ist verpflichtet, spätestens zum 30. Juni eines jeden Kalenderjahres die Abrechnung über das vorausgegangene Kalenderjahr an einer geeigneten Stelle im Haus zur Einsicht durch die Hauptmieter aufzulegen und den Hauptmietern in geeigneter Weise Einsicht in die Belege – bei Belegen auf Datenträgern Einsicht in Ausdrucke der Belege – zu gewähren. Auf Verlangen eines Hauptmieters sind von der Abrechnung und (oder) den Belegen auf seine Kosten Abschriften (Ablichtungen, weitere Ausdrucke) anfertigen zu lassen.
 (4) Kommt der Vermieter der in den Abs. 1 und 3 ausgesprochenen Verpflichtung zur Abrechnung und Einsichtgewährung nicht nach, so ist er auf Antrag eines Hauptmieters vom Gericht (der Gemeinde, § 39) dazu zu verhalten. Weigert er sich auch bei der mündlichen Verhandlung vor Gericht (der Gemeinde), die Mietzinsabrechnung zu legen oder die Einsicht in die Belege zu gewähren, oder erscheint er zur Verhandlung nicht, so hat das Gericht (die Gemeinde) auf Antrag eines Hauptmieters dem Vermieter unter Androhung einer Ordnungsstrafe bis zu 2 000 Euro aufzutragen, binnen einer angemessenen, 14 Tage nicht übersteigenden Frist die Abrechnung zu legen und (oder) die Einsicht in die Belege zu gewähren. Die Ordnungsstrafe ist zu verhängen, wenn dem Auftrag ungerechtfertigterweise nicht entsprochen wird; sie kann auch wiederholt verhängt werden.
@@ -475,20 +523,22 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
 § 28. Besteht der vereinbarte Hauptmietzins ganz oder teilweise in Dienstleistungen des Hauptmieters, so kann der Hauptmieter verlangen, daß der Wert der Dienstleistungen in der Höhe veranschlagt werde, die dem jeweiligen ortsüblichen Entgelt für Dienstleistungen solcher Art entspricht. Ergibt sich dadurch für die Dienstleistungen des Hauptmieters ein erheblich höherer Betrag als der nach diesem Bundesgesetz zulässige Mietzins, so hat der Vermieter dem Hauptmieter für die Dienstleistungen das angemessene Entgelt zu bezahlen. Der Vermieter kann aber seinerseits vom Hauptmieter statt der Dienstleistungen die Entrichtung des nach diesem Bundesgesetz zulässigen Mietzinses in barem begehren; das gleiche gilt, wenn zwar das Dienstverhältnis, nicht aber das Hauptmietverhältnis beendet wird.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40008327","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"§ 29","id":"NOR40080540","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Auflösung und Erneuerung des Mietvertrages; Zurückstellung des Mietgegenstandes**
 § 29. (1) Der Mietvertrag wird aufgelöst
 - 1. durch Aufkündigung,
 - 2. durch den Untergang des Mietgegenstandes, wenn und soweit eine Pflicht zur Wiederherstellung (§ 7) nicht besteht,
-- 3. durch Zeitablauf, jedoch nur wenn
-  - a) im Haupt- oder Untermietvertrag schriftlich vereinbart wurde, dass er durch den Ablauf der bedungenen Zeit erlischt und
-  - b) bei Wohnungen die ursprünglich vereinbarte Vertragsdauer oder die Verlängerung der Vertragsdauer (Abs. 4) jeweils mindestens drei Jahre beträgt.
+- 3. durch Ablauf der vereinbarten Vertragsdauer, jedoch nur wenn
+  - a) im Haupt- oder Untermietvertrag schriftlich vereinbart wurde, dass er durch den Ablauf der bedungenen Zeit erlischt, und
+  - b) bei Wohnungen die ursprünglich vereinbarte Vertragsdauer oder die Verlängerung der Vertragsdauer (Abs. 4) jeweils mindestens drei Jahre beträgt,
+- 3a. durch Ablauf des dreijährigen Erneuerungszeitraums im Fall des Abs. 3 lit. b erster Satz,
 - 4. wenn der Mieter vom Vertrag vor dem Ablauf der bedungenen Zeit aus den Gründen des § 1117 des allgemeinen bürgerlichen Gesetzbuchs absteht,
 - 5. wenn der Vermieter wegen erheblich nachteiligen Gebrauches des Mietgegenstandes oder wegen Säumnis bei der Bezahlung des Mietzinses nach § 1118 des allgemeinen bürgerlichen Gesetzbuches die frühere Aufhebung des Vertrages fordert.
-(2) Im Fall eines nach Abs. 1 Z 3 befristeten Haupt- oder Untermietvertrags über eine Wohnung hat der Mieter nach Ablauf eines Jahres der ursprünglich vereinbarten oder verlängerten Dauer des Mietverhältnisses das unverzichtbare und unbeschränkbare Recht, den Mietvertrag vor Ablauf der bedungenen Zeit jeweils zum Monatsletzten gerichtlich unter Einhaltung einer dreimonatigen Kündigungsfrist zu kündigen.
-(3) Mietverträge auf bestimmte Zeit, die durch den Verlauf der Zeit nicht auflösbar sind oder nicht aufgelöst werden, gelten als auf unbestimmte Zeit erneuert.
-(4) Nach Abs. 1 Z 3 befristete Mietverträge können schriftlich beliebig oft um jede – bei Wohnungen jedoch drei Jahre jeweils nicht unterschreitende – Vertragsdauer erneuert werden.
+(2) Im Fall eines nach Abs. 1 Z 3 befristeten Haupt- oder Untermietvertrags über eine Wohnung hat der Mieter nach Ablauf eines Jahres der ursprünglich vereinbarten oder verlängerten Dauer des Mietverhältnisses das unverzichtbare und unbeschränkbare Recht, den Mietvertrag vor Ablauf der bedungenen Zeit jeweils zum Monatsletzten schriftlich unter Einhaltung einer dreimonatigen Kündigungsfrist zu kündigen.
+(3) a) Mietverträge auf bestimmte Zeit, deren Ablauf wegen eines Verstoßes gegen die Regelungen des Abs. 1 Z 3 oder des Abs. 4 nicht durchgesetzt werden kann, gelten als auf unbestimmte Zeit abgeschlossen oder erneuert.
+b) Mietverträge auf bestimmte Zeit, die nach Ablauf der wirksam vereinbarten oder verlängerten Vertragsdauer weder vertraglich verlängert noch aufgelöst werden, gelten einmalig als auf drei Jahre erneuert; der Mieter hat jedoch jederzeit das unverzichtbare und unbeschränkbare Recht, den erneuerten Mietvertrag jeweils zum Monatsletzten schriftlich unter Einhaltung einer dreimonatigen Kündigungsfrist zu kündigen. Wird der Mietvertrag nach Ablauf dieser drei Jahre ein weiteres Mal nicht aufgelöst, gilt er als auf unbestimmte Zeit erneuert.
+(4) Nach Abs. 1 Z 3 befristete Mietverträge können schriftlich beliebig oft um jede – bei Wohnungen jedoch drei Jahre jeweils nicht unterschreitende – Vertragsdauer erneuert werden. Nach Abs. 3 lit. b erster Satz befristete Mietverträge können schriftlich – bei Wohnungen um mindestens drei Jahre – erneuert werden.
 (Anm.: Abs. 4a bis 4c aufgehoben durch BGBl. I Nr. 36/2000)
 (Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 22/1997)
 
@@ -540,10 +590,10 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
 (5) Der Vermieter hat überdies dem Mieter nach der Räumung die für den Umzug in der Gemeinde erforderlichen Übersiedlungskosten zu ersetzen. Das gleiche gilt im Fall des Umzugs in eine angebotene Ersatzwohnung oder Geschäftsräumlichkeit, die außerhalb des Gemeindegebiets gelegen ist. Zieht der Betroffene in eine außerhalb des Gemeindegebiets gelegene Wohnung um, die nicht angeboten (Abs. 2) worden ist, so hat der Vermieter die Übersiedlungskosten in einer für den Umzug innerhalb der Gemeinde erforderlichen Höhe zu ersetzen. Dieser Anspruch auf Ersatz der Übersiedlungskosten besteht auch in den Fällen einer Kündigung aus den Gründen des § 30 Abs. 2 Z 8 oder in den Fällen einer Kündigung wegen Eigenbedarfs nach § 30 Abs. 2 Z 12.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12032523","since":"1982-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40080541","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 Gerichtliche Kündigung
-§ 33. (1) Mietverträge können nur gerichtlich gekündigt werden. Der Vermieter hat in der Kündigung die Kündigungsgründe kurz anzuführen; andere Kündigungsgründe kann er in diesem Verfahren nicht mehr geltend machen. Werden gegen die Kündigung Einwendungen erhoben, so hat der Vermieter nachzuweisen, daß der von ihm geltend gemachte Kündigungsgrund gegeben ist. Gegen die Versäumung der Frist zur Anbringung von Einwendungen ist die Wiedereinsetzung in den vorigen Stand nach den Bestimmungen der §§ 146 ff. ZPO zulässig.
+§ 33. (1) Mietverträge können vom Mieter gerichtlich oder schriftlich, vom Vermieter jedoch nur gerichtlich gekündigt werden. Geht die Kündigung dem Vertragspartner erst nach Beginn der für den darin genannten Kündigungstermin einzuhaltenden Kündigungsfrist zu, so entfaltet sie ihre Wirkung für den ersten späteren Kündigungstermin, für den die Frist zu diesem Zeitpunkt noch offen ist. Der Vermieter hat in der Kündigung die Kündigungsgründe kurz anzuführen; andere Kündigungsgründe kann er in diesem Verfahren nicht mehr geltend machen. Werden gegen die Kündigung Einwendungen erhoben, so hat der Vermieter nachzuweisen, daß der von ihm geltend gemachte Kündigungsgrund gegeben ist. Gegen die Versäumung der Frist zur Anbringung von Einwendungen ist die Wiedereinsetzung in den vorigen Stand nach den Bestimmungen der §§ 146 ff. ZPO zulässig.
 (2) Wenn ein Mieter, dem aus dem Grund des § 30 Abs. 2 Z 1 gekündigt wurde und den an dem Zahlungsrückstand kein grobes Verschulden trifft, vor Schluß der der Entscheidung des Gerichtes erster Instanz unmittelbar vorangehenden Verhandlung den geschuldeten Betrag entrichtet, so ist die Kündigung aufzuheben; der Mieter hat jedoch dem Vermieter die Kosten zu ersetzen, soweit ihn ohne seine Zahlung eine Kostenersatzpflicht getroffen hätte. Ist die Höhe des geschuldeten Betrages strittig, so hat das Gericht vor Schluß der Verhandlung darüber durch Beschluß zu entscheiden.
 (3) Abs. 2 gilt sinngemäß, wenn in einem Verfahren über eine Kündigung nach § 30 Abs. 2 Z 16 der Mieter sich vor Schluß der der Entscheidung des Gerichtes erster Instanz unmittelbar vorangehenden Verhandlung mit der Standardverbesserung einverstanden erklärt, sowie in Rechtsstreitigkeiten wegen Aufhebung der Miete und Räumung des Mietgegenstandes, wenn der Klagsanspruch darauf gegründet ist, daß der Mieter nach geschehener Einmahnung mit der Bezahlung des Mietzinses dergestalt säumig war, daß er mit dem Ablauf des Termines den rückständigen Mietzins nicht vollständig entrichtet hatte (§ 1118 ABGB).
 
@@ -585,7 +635,7 @@ Gerichtliche Kündigung
 § 36. Der Vermieter, der aus Gründen des § 30 Abs. 2 Z 8, 9, 10, 11, 14, 15 oder 16, ebenso der Vermieter, der auf Grund einer Kündigung nach § 30 Abs. 2 Z 13 wegen des Eintritts eines bestimmten Bedarfes einen gerichtlichen Exekutionstitel auf Räumung des Mietgegenstandes erwirkt hat, der den Mietgegenstand aber nach dessen Räumung entweder gar nicht oder anderweitig verwertet, ohne durch eine mittlerweile eingetretene Änderung der Verhältnisse dazu veranlaßt zu sein, hat dem so ausgemieteten Mieter den durch die Ausmietung tatsächlich erlittenen Schaden zu ersetzen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40047045","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
+<!-- {"label":"§ 37","id":"NOR40080542","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Entscheidungen im Verfahren außer Streitsachen**
 § 37. (1) Über die Anträge in den im folgenden genannten Angelegenheiten entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel das Miethaus gelegen ist:
@@ -623,7 +673,7 @@ Gerichtliche Kündigung
 - 13. Die Entscheidung in der Sache ergeht mit Sachbeschluss. § 44 AußStrG ist nicht anzuwenden.
 - 14. Im Rekursverfahren sind abweichend von § 49 AußStrG neu vorgebrachte Tatsachen und neu angebotene Beweismittel – außer zur Dartuung oder Widerlegung der geltend gemachten Rekursgründe – nicht zu berücksichtigen. § 46 Abs. 3 und § 52 Abs. 2 letzter Halbsatz AußStrG sind nicht anzuwenden. § 47 Abs. 1 AußStrG gilt mit der Maßgabe, dass auch die Vertretung durch einen Interessenvertreter eine mündliche Rekurserhebung ausschließt.
 - 15. Die Frist für den Rekurs gegen einen Sachbeschluss und für die Rekursbeantwortung hiezu beträgt abweichend von § 46 Abs. 1 und § 48 Abs. 2 AußStrG vier Wochen. Für die Zustellung eines Rekurses sind die Z 4 und 5 schon bei der Zustellung an mehr als zwei Hauptmieter anzuwenden.
-- 16. Für die Zulässigkeit des Revisionsrekurses gelten die §§ 62 bis 64 AußStrG mit der Maßgabe, dass die in Abs. 1 genannten Entscheidungsgegenstände rein vermögensrechtlicher Natur sind und dass die gemäß § 62 Abs. 3 und 5 und § 63 Abs. 1 AußStrG maßgebliche Wertgrenze 10 000 Euro beträgt. Die Frist für den Revisionsrekurs oder die Zulassungsvorstellung gegen einen Sachbeschluss und für den Revisionsrekurs gegen einen Aufhebungsbeschluss (§ 64 AußStrG) sowie für die Revisionsrekursbeantwortung hiezu beträgt abweichend von § 63 Abs. 2, § 65 Abs. 1 und § 68 Abs. 1 AußStrG vier Wochen. Der Revisionsrekurs und die Revisionsrekursbeantwortung haben abweichend von § 65 Abs. 3 Z 5 und § 68 Abs. 1 AußStrG die Unterschrift eines Rechtsanwalts, eines Notars oder eines Interessenvertreters zu enthalten. Z 15 zweiter Satz gilt entsprechend.
+- 16. Für die Zulässigkeit des Revisionsrekurses gelten die §§ 62 bis 64 AußStrG mit der Maßgabe, dass die in Abs. 1 genannten Entscheidungsgegenstände rein vermögensrechtlicher Natur sind und dass die gemäß § 59 Abs. 2, § 62 Abs. 3 und 5 und § 63 Abs. 1 AußStrG maßgebliche Wertgrenze 10 000 Euro beträgt. Die Frist für den Revisionsrekurs oder die Zulassungsvorstellung gegen einen Sachbeschluss und für den Revisionsrekurs gegen einen Aufhebungsbeschluss (§ 64 AußStrG), mit dem ein Sachbeschluss aufgehoben wurde, sowie für die Revisionsrekursbeantwortung hiezu beträgt abweichend von § 63 Abs. 2, § 65 Abs. 1 und § 68 Abs. 1 AußStrG vier Wochen. Der Revisionsrekurs und die Revisionsrekursbeantwortung haben abweichend von § 65 Abs. 3 Z 5 und § 68 Abs. 1 AußStrG die Unterschrift eines Rechtsanwalts, eines Notars oder eines Interessenvertreters zu enthalten. Z 15 zweiter Satz gilt entsprechend.
 - 17. Die Verfahrenskosten einschließlich der Kosten der Vertretung durch einen Rechtsanwalt, Notar oder Interessenvertreter sind von den Parteien nach Billigkeit zu tragen, wofür zu berücksichtigen ist, in welchem Ausmaß die Parteien mit ihren Anträgen durchgedrungen sind, in wessen Interesse das Verfahren durchgeführt wurde, welcher nicht zweckentsprechende Verfahrensaufwand zumindest überwiegend durch das Verhalten einzelner Parteien verursacht wurde und ob eine Partei durch den Kostenersatz an eine Vielzahl von Verfahrensgegnern übermäßig belastet würde. Hat demnach eine durch einen Interessenvertreter vertretene Partei Anspruch auf Ersatz ihrer Vertretungskosten, so beträgt dieser 400 Euro für das Verfahren erster Instanz und jeweils 180 Euro für das Verfahren zweiter und dritter Instanz. Werden mehrere Parteien eines Verfahrens durch ein und denselben Interessenvertreter vertreten, so erhöht sich ihr gemeinschaftlicher Kostenersatzanspruch bei zwei gemeinsam vertretenen Personen um 10 vH, bei drei Personen um 15 vH, bei vier Personen um 20 vH und bei fünf oder mehr Personen um 25 vH.
 - 18. In den in Z 2 genannten Verfahren erstreckt sich die Rechtskraft von antragsstattgebenden Sachbeschlüssen über Feststellungsbegehren auf alle Hauptmieter, denen der verfahrenseinleitende Antrag nach Z 2 zugestellt wurde.
 - 19. Die Bestimmung des § 79 AußStrG ist nicht anzuwenden.
@@ -692,36 +742,78 @@ Gerichtliche Kündigung
 (2) Ist eine vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Vereinbarung über die Höhe des Mietzinses nach den bisher in Geltung gestandenen Vorschriften rechtsunwirksam, so sind diesbezüglich die bisher in Geltung gestandenen Vorschriften weiter anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40026137","since":"2002-01-01","amended_by":"BGBl. I Nr. 161/2001"} -->
+<!-- {"label":"§ 45","id":"NOR40080543","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Wertbeständigkeit des Mietzinses**
-§ 45. (1) Im Fall eines vor dem 1. März 1994 geschlossenen Hauptmietvertrags kann der Vermieter den Hauptmietzins für eine Wohnung der Ausstattungskategorie A oder eine Geschäftsräumlichkeit auf 1,75 Euro (Anm. 1), für eine Wohnung der Ausstattungskategorie B auf 1,32 Euro (Anm. 2), für eine Wohnung der Ausstattungskategorie C oder eine Wohnung der Ausstattungskategorie D in brauchbarem Zustand auf 0,88 Euro (Anm. 3) und für eine Wohnung der Ausstattungskategorie D in nicht brauchbarem Zustand auf 0,66 Euro (Anm. 4), jeweils je Quadratmeter der Nutzfläche und Monat, anheben, wenn der bisherige Hauptmietzins unter dem jeweils anzuwendenden Betrag liegt. Die angeführten Beträge valorisieren sich entsprechend der Regelung des § 16 Abs. 6. Die Anhebung ist aber nur dann zulässig, wenn sich der Mietgegenstand in einem Gebäude befindet, für das weder eine Abbruchbewilligung noch ein Abbruchauftrag der Baubehörde vorliegt.
-(2) Ist der nach § 16 Abs. 1 und 9 zulässige Hauptmietzins bei einer Geschäftsräumlichkeit niedriger als 2,64 Euro (Anm. 5) je Quadratmeter der Nutzfläche und Monat, so kann der Vermieter abweichend von Abs. 1 den Hauptmietzins nur auf zwei Drittel des nach § 16 Abs. 1 und 9 zulässigen Betrags anheben. Der Betrag von 2,64 Euro (Anm. 5) valorisiert sich entsprechend der Regelung des § 16 Abs. 6.
+§ 45. (1) Im Fall eines vor dem 1. März 1994 geschlossenen Hauptmietvertrags kann der Vermieter den Hauptmietzins für eine Wohnung der Ausstattungskategorie A oder eine Geschäftsräumlichkeit auf 1,75 Euro (Anm. 1), für eine Wohnung der Ausstattungskategorie B auf 1,32 Euro (Anm. 2), für eine Wohnung der Ausstattungskategorie C oder eine Wohnung der Ausstattungskategorie D in brauchbarem Zustand auf 0,88 Euro (Anm. 3) und für eine Wohnung der Ausstattungskategorie D in nicht brauchbarem Zustand auf 0,66 Euro (Anm. 4), jeweils je Quadratmeter der Nutzfläche und Monat, anheben, wenn der bisherige Hauptmietzins unter dem jeweils anzuwendenden Betrag liegt. Die angeführten Beträge valorisieren sich entsprechend der Regelung des § 16 Abs. 6. Die Anhebung ist aber nur dann zulässig, wenn sich der Mietgegenstand in einem Gebäude befindet, für das weder eine Abbruchbewilligung noch ein Abbruchauftrag der Baubehörde vorliegt. Eine sich aus der Anhebung ergebende Unwirksamkeit des Hauptmietzinses ist innerhalb der in § 16 Abs. 8 genannten Fristen ab dem Anhebungsbegehren gerichtlich (bei der Gemeinde, § 39) geltend zu machen.
+(2) Ist der nach § 16 Abs. 1 und 9 zulässige Hauptmietzins bei einer Geschäftsräumlichkeit niedriger als 2,64 Euro (Anm. 5) je Quadratmeter der Nutzfläche und Monat, so kann der Vermieter abweichend von Abs. 1 den Hauptmietzins nur auf zwei Drittel des nach § 16 Abs. 1 und 9 zulässigen Betrags anheben. Der Betrag von 2,64 Euro (Anm. 5) valorisiert sich entsprechend der Regelung des § 16 Abs. 6. Der letzte Satz des Abs. 1 gilt entsprechend.
 (3) Der Vermieter hat sein Anhebungsbegehren dem Hauptmieter spätestens einen Monat vor dem Zinstermin, zu dem er die Anhebung fordert, schriftlich bekannt zu geben. Begehrt der Vermieter die Anhebung für einen in § 1 Abs. 4 Z 1 genannten Mietgegenstand, so gelten für die Mietgegenstände dieses Hauses ab diesem Zeitpunkt die Bestimmungen des I. Hauptstücks mit Ausnahme der Bestimmungen über die Mietzinsbildung nach § 16 Abs. 2 bis 7 und 10 und über die Richtwerte nach dem Richtwertgesetz. In diesen Fällen darf der Vermieter in der Hauptmietzinsabrechnung (§ 20) auch die Beträge als Ausgaben absetzen, die in den jeweiligen Verrechnungsjahren zur Amortisation der seinerzeit aufgewendeten Bau-, Grund- oder Aufschließungskosten zu entrichten sind.
-___________________________
-(Anm 1: gemäß BGBl. II Nr. 185/2004 ab 1.6.2004: 1,84 Euro
-gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 1,93 Euro
-Anm 2: ab 1.6.2004: 1,39 Euro
-ab 1.9.2006: 1,46 Euro
-Anm 3: ab 1.6.2004: 0,92 Euro
-ab 1.9.2006: 0,97 Euro
-Anm 4: ab 1.6.2004: 0,69 Euro
-ab 1.9.2006: 0,73 Euro
-Anm 5: ab 1.6.2004: 2,77 Euro
-ab 1.9.2006: 2,91 Euro)
+(__________________________
+Anm. 1: gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 1,93 Euro
+gemäß BGBl. II Nr. 295/2008 ab 1.9.2008: 2,04 Euro
+gemäß BGBl. II Nr. 218/2011 ab 1.8.2011: 2,15 Euro
+gemäß BGBl. II Nr. 62/2014 ab 1.4.2014: 2,27 Euro
+gemäß BGBl. II Nr. 10/2018 ab 1.2.2018: 2,39 Euro
+gemäß BGBl. II Nr. 138/2022 ab 1.4.2022: 2,52 Euro
+gemäß BGBl. II Nr. 209/2022 ab 1.6.2022: 2,66 Euro
+gemäß BGBl. II Nr. 363/2022 ab 1.11.2022: 2,81 Euro
+gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 2,96 Euro
+Anm. 2: ab 1.9.2006: 1,46 Euro
+ab 1.9.2008: 1,54 Euro
+ab 1.8.2011: 1,62 Euro
+ab 1.4.2014: 1,71 Euro
+ab 1.2.2018: 1,80 Euro
+ab 1.4.2022: 1,90 Euro
+ab 1.6.2022: 2,00 Euro
+ab 1.11.2022: 2,12 Euro
+ab 1.7.2023: 2,23 Euro
+Anm. 3: ab 1.9.2006: 0,97 Euro
+ab 1.9.2008: 1,03 Euro
+ab 1.8.2011: 1,08 Euro
+ab 1.4.2014: 1,14 Euro
+ab 1.2.2018: 1,20 Euro
+ab 1.4.2022: 1,27 Euro
+ab 1.6.2022: 1,34 Euro
+ab 1.11.2022: 1,41 Euro
+ab 1.7.2023: 1,49 Euro
+Anm. 4: ab 1.9.2006: 0,73 Euro
+ab 1.9.2008: 0,77 Euro
+ab 1.8.2011: 0,81 Euro
+ab 1.4.2014: 0,86 Euro
+ab 1.2.2018: 0,90 Euro
+ab 1.4.2022: 0,95 Euro
+ab 1.6.2022: 1,00 Euro
+ab 1.11.2022: 1,06 Euro
+ab 1.7.2023: 1,12 Euro
+Anm. 5: ab 1.9.2006: 2,91 Euro
+ab 1.9.2008: 3,08 Euro
+ab 1.8.2011: 3,25 Euro
+ab 1.4.2014: 3,43 Euro
+ab 1.2.2018: 3,60 Euro
+ab 1.4.2022: 3,80 Euro
+ab 1.6.2022: 4,01 Euro
+ab 1.11.2022: 4,23 Euro
+ab 1.7.2023: 4,47 Euro)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40021894","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 46","id":"NOR40080544","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Hauptmietzins bei Eintritt in einen bestehenden Mietvertrag über eine Wohnung**
 § 46. (1) Treten in einen am 1. März 1994 bestehenden Hauptmietvertrag über eine Wohnung der Ehegatte, der Lebensgefährte oder minderjährige Kinder (§ 42 ABGB) des bisherigen Hauptmieters allein oder gemeinsam mit anderen Angehörigen ein (§ 12 Abs. 1 und 2, § 14), so darf der Vermieter vom (von den) in das Hauptmietrecht Eintretenden weiterhin nur den Hauptmietzins begehren, den er ohne den Eintritt begehren dürfte. Das gleiche gilt für den Eintritt auf Grund einer gerichtlichen Anordnung nach § 87 Abs. 2 des Ehegesetzes.
-(2) Treten in einen am 1. März 1994 bestehenden Hauptmietvertrag über eine Wohnung ausschließlich Personen ein, die in Abs. 1 nicht genannt sind, so darf der Vermieter vom (von den) in das Hauptmietrecht Eintretenden ab dem auf den Eintritt folgenden Zinstermin eine Erhöhung des bisherigen Hauptmietzinses bis zu dem für die Wohnung nach § 16 Abs. 2 bis 6 im Zeitpunkt des Eintritts zulässigen Betrag, höchstens aber 2,64 Euro (Anm. 1) je Quadratmeter der Nutzfläche und Monat, verlangen, sofern der bisherige Hauptmietzins niedriger ist. Dieser Höchstbetrag von 2,64 Euro (Anm. 1) valorisiert sich entsprechend der Regelung des § 16 Abs. 6. In den Fällen des Abs. 1 darf der Vermieter diese Erhöhung des bisherigen Hauptmietzinses ab dem Zinstermin begehren, zu dem alle in Abs. 1 genannten Eintretenden auf Dauer die Wohnung verlassen haben oder volljährig geworden sind. Gleiches gilt, wenn Personen, die in Abs. 1 in dessen bis 28. Februar 1994 in Geltung gestandener Fassung genannt waren, nach dem 31. Dezember 1981 und vor dem 1. März 1994 in den Hauptmietvertrag eingetreten sind, aber erst nach dem 28. Februar 1994 die Wohnung auf Dauer verlassen haben oder volljährig geworden sind. Die Anhebung des Hauptmietzinses ist aber solange nicht zulässig, als dem Hauptmieter – unter der Annahme einer sofortigen Beendigung des Mietverhältnisses – für vor dem 1. März 1994 getätigte Aufwendungen noch Ersatzansprüche nach § 10 zustünden, die der Mieter geltend macht und der Vermieter zu befriedigen nicht bereit ist.
-___________________________
-(Anm 1: gemäß BGBl. II Nr. 185/2004 ab 1.6.2004: 2,77 Euro
-gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 2,91 Euro)
+(2) Treten in einen am 1. März 1994 bestehenden Hauptmietvertrag über eine Wohnung ausschließlich Personen ein, die in Abs. 1 nicht genannt sind, so darf der Vermieter vom (von den) in das Hauptmietrecht Eintretenden ab dem auf den Eintritt folgenden Zinstermin eine Erhöhung des bisherigen Hauptmietzinses bis zu dem für die Wohnung nach § 16 Abs. 2 bis 6 im Zeitpunkt des Eintritts zulässigen Betrag, höchstens aber 2,64 Euro (Anm. 1) je Quadratmeter der Nutzfläche und Monat, verlangen, sofern der bisherige Hauptmietzins niedriger ist. Dieser Höchstbetrag von 2,64 Euro (Anm. 1) valorisiert sich entsprechend der Regelung des § 16 Abs. 6. In den Fällen des Abs. 1 darf der Vermieter diese Erhöhung des bisherigen Hauptmietzinses ab dem Zinstermin begehren, zu dem alle in Abs. 1 genannten Eintretenden auf Dauer die Wohnung verlassen haben oder volljährig geworden sind. Gleiches gilt, wenn Personen, die in Abs. 1 in dessen bis 28. Februar 1994 in Geltung gestandener Fassung genannt waren, nach dem 31. Dezember 1981 und vor dem 1. März 1994 in den Hauptmietvertrag eingetreten sind, aber erst nach dem 28. Februar 1994 die Wohnung auf Dauer verlassen haben oder volljährig geworden sind. Die Anhebung des Hauptmietzinses ist aber solange nicht zulässig, als dem Hauptmieter – unter der Annahme einer sofortigen Beendigung des Mietverhältnisses – für vor dem 1. März 1994 getätigte Aufwendungen noch Ersatzansprüche nach § 10 zustünden, die der Mieter geltend macht und der Vermieter zu befriedigen nicht bereit ist. Eine sich aus der Anhebung ergebende Unwirksamkeit des Hauptmietzinses ist innerhalb der in § 16 Abs. 8 genannten Fristen ab dem Anhebungsbegehren gerichtlich (bei der Gemeinde, § 39) geltend zu machen.
+(___________________________
+Anm 1: gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 2,91 Euro
+gemäß BGBl. II Nr. 295/2008 ab 1.9.2008: 3,08 Euro
+gemäß BGBl. II Nr. 218/2011 ab 1.8.2011: 3,25 Euro
+gemäß BGBl. II Nr. 62/2014 ab 1.4.2014: 3,43 Euro
+gemäß BGBl. II Nr. 10/2018 ab 1.2.2018: 3,60 Euro
+gemäß BGBl. II Nr. 138/2022 ab 1.4.2022: 3,80 Euro
+gemäß BGBl. II Nr. 209/2022 ab 1.6.2022: 4,01 Euro
+gemäß BGBl. II Nr. 363/2022 ab 1.11.2022: 4,23 Euro
+gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 4,47 Euro)
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR12037227","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 46a","id":"NOR40080545","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
 
 **Hauptmietzins bei bestehenden Mietverträgen über Geschäftsräumlichkeiten**
 § 46a. (1) Im Fall eines am 1. März 1994 bestehenden Hauptmietvertrags über eine Geschäftsräumlichkeit ist § 12a Abs. 3 mit der Maßgabe anzuwenden, daß solche Änderungen unberücksichtigt bleiben, die vor dem 1. Oktober 1993 eingetreten sind.
@@ -732,7 +824,7 @@ gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 2,91 Euro)
 - 2. keine Mietzinsvereinbarung im Sinne des § 16 Abs. 1 Z 7 in der Stammfassung des Mietrechtsgesetzes oder anderer gleichartiger (zB § 38 WSG, § 16 Abs. 1 Z 4 MRG) mietrechtlicher Regelungen erfolgte oder
 - 3. keine Vereinbarung im Sinne der Z 2 geschlossen wurde, obwohl eine solche wegen einer Änderung des Vertrages über den Mietgegenstand möglich gewesen wäre.
 (5) Entstand durch die Veräußerung des in einer gemieteten Geschäftsräumlichkeit betriebenen Unternehmens ohne Übergang der Hauptmietrechte vor dem 1. Jänner 1982 ein Mietverhältnis, bei dem im Innenverhältnis zwischen dem Veräußerer und dem Erwerber des Unternehmens die Rechte und Pflichten aus dem Mietverhältnis an den Erwerber übertragen wurden, so darf der Vermieter, sofern der bisherige Hauptmietzins niedriger als der angemessene Hauptmietzins nach § 16 Abs. 1 ist, die schrittweise Anhebung des bisherigen Hauptmietzinses bis zu dem für die Geschäftsräumlichkeit nach § 16 Abs. 1 zulässigen Betrag innerhalb von 15 Jahren in der in Abs. 2 angeführten Weise ab dem auf das schriftliche Anhebungsbegehren folgenden 1. Jänner verlangen, wenn er mit dem Anhebungsbegehren den Erwerber des Unternehmens als neuen Hauptmieter anerkennt. Mit dieser Anerkennung erlischt das Hauptmietverhältnis zum Veräußerer.
-(6) Im übrigen ist § 12a Abs. 7 auf die in Abs. 2 bis 5 geregelten Fälle sinngemäß anzuwenden.
+(6) Im übrigen ist § 12a Abs. 7 auf die in Abs. 2 bis 5 geregelten Fälle sinngemäß anzuwenden. Eine sich aus einer Anhebung nach Abs. 2 bis 5 ergebende Unwirksamkeit des Hauptmietzinses ist innerhalb der in § 16 Abs. 8 genannten Fristen ab dem jeweiligen Anhebungsbegehren gerichtlich (bei der Gemeinde, § 39) geltend zu machen.
 
 ## § 46b
 <!-- {"label":"§ 46b","id":"NOR40021896","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
