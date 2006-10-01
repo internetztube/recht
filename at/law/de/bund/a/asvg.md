@@ -6520,7 +6520,7 @@ zu ermitteln. Alle Berechnungen nach Abs. 1 haben durch den Hauptverband zu erfo
 (4) Die in den §§ 447a und 447b vorgesehenen Beschlüsse der Trägerkonferenz kommen nur dann gültig zustande, wenn dem Beschluss zusätzlich zu den allgemeinen Beschlusserfordernissen (§ 441a Abs. 2) auch eine Mehrheit von zwei Dritteln der anwesenden stimmberechtigten Obmänner der Gebietskrankenkassen (§ 441a Abs. 1 Z 1 lit. d) zugestimmt hat.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40110985","since":"2006-07-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 447f","id":"NOR40110984","since":"2006-10-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds für die Jahre 2005 bis 2008 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Der Pauschalbeitrag für das Jahr 2005 errechnet sich aus dem endgültigen Pauschalbeitrag des Jahres 2004 auf Grund des § 447f Abs. 1 in der am 31. Dezember 2004 geltenden Fassung, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung im Jahr 2005 gegenüber dem Jahr 2004 gestiegen sind. Die Pauschalbeiträge für die Jahre 2006, 2007 und 2008 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Beitragseinnahmen aus
@@ -6560,7 +6560,7 @@ Abs. 4a letzter Satz ist anzuwenden.
 (9) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die Überweisungen der Träger der Sozialversicherung nach Maßgabe der Abs. 1 bis 6 und die Aufbringung der dazu benötigten Mittel zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Allfällige Vermögenserträgnisse eines Geschäftsjahres sind an den Ausgleichsfonds der Gebietskrankenkassen nach § 447a zu überweisen. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
 (10) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 1 werden durch Überweisungen der Sozialversicherungsträger nach folgendem Schlüssel aufgebracht:
 | Wiener Gebietskrankenkasse | 17,44201%, |
-| Niederösterreichische Gebietskrankenkasse | 11,65468%, |
+| Niederösterreichische Gebietskrankenkasse | 11,83115%, |
 | Burgenländische Gebietskrankenkasse | 1,94019%, |
 | Oberösterreichische Gebietskrankenkasse | 15,08098%, |
 | Steiermärkische Gebietskrankenkasse | 10,25023%, |
@@ -6570,7 +6570,6 @@ Abs. 4a letzter Satz ist anzuwenden.
 | Vorarlberger Gebietskrankenkasse | 3,66966%, |
 | Betriebskrankenkasse Austria Tabak | 0,09170%, |
 | Betriebskrankenkasse der Wiener Verkehrsbetriebe | 0,31496%, |
-| Betriebskrankenkasse Semperit | 0,17647%, |
 | Betriebskrankenkasse Mondi Business Paper | 0,03778%, |
 | Betriebskrankenkasse voestalpine Bahnsysteme | 0,28442%, |
 | Betriebskrankenkasse Zeltweg | 0,06885%, |
@@ -6591,7 +6590,7 @@ Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferen
 - 1. durch den Zusatzbeitrag in der Krankenversicherung (§ 51b dieses Bundesgesetzes, § 27a GSVG, § 24a BSVG, § 20a B-KUVG);
 - 2. soweit die Zusatzbeiträge nach Z 1 nicht ausreichen, durch Überweisungen der Krankenversicherungsträger (§ 31 Abs. 1) nach folgendem Schlüssel:
 | Wiener Gebietskrankenkasse | 23,14400% |
-| Niederösterreichische Gebietskrankenkasse | 11,07548% |
+| Niederösterreichische Gebietskrankenkasse | 11,14579% |
 | Burgenländische Gebietskrankenkasse | 1,27077% |
 | Oberösterreichische Gebietskrankenkasse | 13,49732% |
 | Steiermärkische Gebietskrankenkasse | 8,13567% |
@@ -6601,7 +6600,6 @@ Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferen
 | Vorarlberger Gebietskrankenkasse | 3,39621% |
 | Betriebskrankenkasse Austria Tabak | 0,09185% |
 | Betriebskrankenkasse der Wiener Verkehrsbetriebe | 0,34935% |
-| Betriebskrankenkasse Semperit | 0,07031% |
 | Betriebskrankenkasse Mondi Business Paper | 0,06630% |
 | Betriebskrankenkasse voestalpine Bahnsysteme | 0,21829% |
 | Betriebskrankenkasse Zeltweg | 0,08442% |
