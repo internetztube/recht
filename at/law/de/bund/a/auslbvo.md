@@ -28,8 +28,9 @@ language_status: "official"
 - 10. Ausländer zwischen 18 und 28 Jahren für eine längstens zwölf Monate dauernde Beschäftigung als Au-pair-Kraft, welche die Gastfamilie zwei Wochen vor Beginn der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice angezeigt und für die das Arbeitmarktservice eine Anzeigebestätigung ausgestellt hat. Die Bestätigung ist binnen zwei Wochen mit einer Geltungsdauer von sechs Monaten auszustellen und kann um weitere sechs Monate verlängert werden, wenn die Au-pair-Kraft nicht unerlaubt vermittelt wurde, in den letzten fünf Jahren insgesamt nicht länger als ein Jahr als Au-pair-Kraft in Österreich beschäftigt war und weiterhin gewährleistet ist, dass das Ausmaß und der wirtschaftliche Gehalt der Tätigkeit dem eines Au-pair-Verhältnisses entspricht und insbesondere der Erwerb von Kenntnissen der deutschen Sprache nachgewiesen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40017497","since":"2001-03-14","amended_by":"BGBl. II Nr. 124/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40083753","since":"2006-10-26","amended_by":"BGBl. II Nr. 405/2006"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
 (2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
 (3) § 1 Z 12 in der Fassung der Verordnung BGBl. II Nr. 124/2001 tritt mit 1. April 2001 in Kraft.
+(4) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 405/2006 tritt mit 1. November 2006 in Kraft.
