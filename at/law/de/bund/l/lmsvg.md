@@ -262,12 +262,12 @@ in Verkehr zu bringen.
 § 21. Unternehmer haben hinsichtlich Lebensmittel im Sinne des Art. 17 der Verordnung (EG) Nr. 178/2002 und hinsichtlich Gebrauchsgegenstände und kosmetischer Mittel im Sinne des § 7 Abs. 3 des Produktsicherheitsgesetzes 2004 – PSG 2004, BGBl. I Nr. 16/2005, die lebensmittelrechtlichen Vorschriften einzuhalten, deren Einhaltung durch Eigenkontrollen zu überprüfen und gegebenenfalls die erforderlichen Maßnahmen zur Mängelbehebung oder Risikominderung zu setzen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40080930","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 22","id":"NOR40080931","since":"2006-10-27","amended_by":"BGBl. I Nr. 136/2006"} -->
 
-Rückverfolgbarkeit
+**Rückverfolgbarkeit**
 § 22. Unternehmer haben auf der jeweiligen Produktions-, Verarbeitungs- und Vertriebsstufe die Rückverfolgbarkeit
 - 1. gemäß Art. 18 der Verordnung (EG) Nr. 178/2002 in Bezug auf Lebensmittel,
-- 2. (Anm.: Tritt mit 27.10.2006 in Kraft.)
+- 2. gemäß Art. 17 der Verordnung (EG) Nr. 1935/2004 in Bezug auf Gebrauchsgegenstände gemäß § 3 Z 7 lit. a und
 - 3. im Sinne des § 7 Abs. 3 PSG 2004 in Bezug auf Gebrauchsgegenstände gemäß § 3 Z 7 lit. b, c, d und e sowie kosmetische Mittel
 sicherzustellen.
 
