@@ -26,7 +26,7 @@ language_status: "official"
 - 3. der Richtlinie 80/232/EWG des Rates der Europäischen Gemeinschaften vom 15. Jänner 1980 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die zulässigen Reihen von Nennfüllmengen und Nennvolumen von Behältnissen für bestimmte Erzeugnisse in Fertigpackungen (ABl. Nr. L 51 vom 25. Februar 1980, S. 1), geändert durch Richtlinie 86/96/EWG (ABl. Nr. L 80 vom 25. März 1986, S. 55), Richtlinie 87/356/EWG (ABl. Nr. L 192 vom 11. Juli 1987, S. 48) und das EWR-Abkommen (Anhang II, IX. Meßgeräte, Pkt. 25), beruhen, für die in der Anlage angegebenen Staaten festgestellt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40080390","since":"2006-07-22","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40080392","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
 
 § 3. Die Gegenseitigkeit und Gleichwertigkeit betreffend die EWG-Zulassung und die EWG-Ersteichung wird, sofern sie auf der Richtlinie 71/316/EWG des Rates der Europäischen Gemeinschaften vom 26. Juli 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend gemeinsame Vorschriften über Meßgeräte sowie über Meß- und Prüfverfahren (ABl. Nr. L 202 vom 6. September 1971, S. 1), geändert durch die Akte über die Beitrittsbedingungen und die Anpassungen der Verträge - Beitritt des Königreichs Dänemark, Irlands und des Vereinigten Königreiches Großbritannien und Nordirland zu den Europäischen Gemeinschaften (ABl. Nr. L 73 vom 27. März 1972, S. 118), Richtlinie 72/427/EWG (ABl. Nr. L 291 vom 28. Dezember 1972, S. 156), die Akte über die Beitrittsbedingungen und die Anpassungen der Verträge - Beitritt der Republik Griechenland zu den Europäischen Gemeinschaften (ABl. Nr. L 291 vom 19. November 1979, S. 109), Richtlinie 84/575/EWG (ABl. Nr. L 332 vom 28. November 1983, S. 43), die Akte über die Beitrittsbedingungen und die Anpassungen der Verträge - Beitritt des Königreichs Spanien und der Portugiesischen Republik zu den Europäischen Gemeinschaften (ABl. Nr. L 302 vom 15. November 1985, S. 212), Richtlinie 87/354/EWG (ABl. Nr. L 192 vom 11. Juli 1987, S. 43), Richtlinie 88/665/EWG (ABl. Nr. L 382 vom 31. Dezember 1988, S. 42) und das EWR-Abkommen (Anhang II, IX. Meßgeräte, Pkt. 1), beruhen, für die in der Anlage angegebenen Staaten für folgende Richtlinien festgestellt:
 - 1. Blockgewichte und zylindrische Gewichtsstücke:
@@ -75,31 +75,26 @@ Anhang II, IX. Meßgeräte, Pkt. 23 des EWR-Abkommens);
 Richtlinie 86/217/EWG des Rates vom 26. Mai 1986 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Luftdruckmeßgeräte für Kraftfahrzeugreifen (ABl. Nr. L 152 vom 6. Juni 1986, S. 48; Anhang II, IX. Meßgeräte, Pkt. 26 des EWR-Abkommens).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12154473","since":"1994-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40080395","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
 
-§ 4. Diese Verordnung tritt mit dem Inkrafttreten des Übereinkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen *1) in Kraft.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttreten wird zu einem späteren Zeitpunkt erfolgen.
+§ 4. (1) Die Anerkennung der Zulassungen von Herstellerzeichen gemäß § 1 wird mit 30. Oktober 2006 aufgehoben.
+(2) Schankgefäße dürfen ab 30. Oktober 2006 mit bereits zugelassenen Herstellerzeichen versehen werden und bis 30. Oktober 2016 erstmalig in den Verkehr gebracht werden. Eine Verwendung im Rahmen der Bestimmungen des MEG ist zulässig.
+(3) Die Anerkennung der Zulassungen gemäß § 3 und damit verbundenen Z 2, 3, 5, 8, 11, 14, 15, 16, 17 und 18 wird mit 30. Oktober 2006 aufgehoben.
+(4) Die Anerkennung der Zulassungen gemäß § 3 und damit verbundene Z 10 wird mit 30. Oktober 2006 aufgehoben, sofern es sich um Wasserzähler handelt, die für die Volumenmessung von sauberem Kalt- und Warmwasser bestimmt sind.
+(5) Messgeräte gemäß Abs. 3 und 4, die am 30. Oktober 2006 eine bestehende EWG-Zulassung zur Eichung besitzen, dürfen noch bis 30. Oktober 2016 erstmalig in den Verkehr gebracht und/oder in Betrieb genommen werden. Sind diese Messgeräte geeicht, ist eine Verwendung oder Bereithaltung im Rahmen der Bestimmungen des MEG zulässig.
+(6) Für die Nacheichung bzw. Neueichung sind die entsprechenden Anforderungen, die in den Eichvorschriften festgelegt sind, zu erfüllen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40080394","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+
+§ 5. (1) Diese Verordnung tritt mit dem Inkrafttreten des Übereinkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen *) in Kraft.
+(2) § 3 Z 7, § 4, und die Anlage in der Fassung der Verordnung BGBl. II Nr. 274/2006 sowie die Aufhebung des § 3 Z 12 treten mit 30. Oktober 2006 in Kraft.
+___________________
+*) Die Kundmachung des Abkommens und seines Inkrafttreten wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12154474","since":"1994-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40080397","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
 
-Anhang 1
---------
-Liste der Staaten gemäß §§ 1 bis 3 der Verordnung:
-Belgien
-Dänemark
-Deutschland
-Finnland
-Frankreich
-Griechenland
-Großbritannien
-Irland
-Island
-Italien
-Luxemburg
-Niederlande
-Norwegen
-Portugal
-Schweden
-Spanien
+**Anlage**
+-------
+Mitgliedstaaten der Europäischen Union, Vertragsstaaten des EWR und die Schweiz
