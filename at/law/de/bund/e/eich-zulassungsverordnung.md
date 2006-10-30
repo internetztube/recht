@@ -13,12 +13,18 @@ language_status: "official"
 # Eich-Zulassungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12153291","since":"1993-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40080369","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
 
-Abschnitt I
-Definitionen
+**Abschnitt I**
+**Definitionen**
 § 1. (1) Unter Meßgeräten im Sinne dieser Verordnung sind sowohl einzelne Geräte oder Maßverkörperungen als auch Vorrichtungen oder Anlagen zur Messung zu verstehen.
 (2) Unter Meßgeräteteilen im Sinne dieser Verordnung sind einzelne, meßtechnisch bedeutsame Teile oder Zusatzeinrichtungen zu verstehen, die bei mehreren Meßgeräten Verwendung finden können.
+(3) Dem Begriff „Inland“ sind die Mitgliedstaaten der Europäischen Union, die Vertragsstaaten des EWR und die Schweiz gleichzusetzen.
+
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40080370","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+
+§ 1a. Diese Verordnung gilt für Zulassungen zur Eichung, für die eine Konformitätsbewertung gemäß der Verordnung zur Festlegung von Konformitätsfeststellungsverfahren betreffend Nichtselbsttätige Waagen, BGBl. Nr. 751/1994, oder der Messgeräteverordnung, BGBl. II Nr. 274/2006, nicht vorgesehen ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12153418","since":"1994-01-01"} -->
