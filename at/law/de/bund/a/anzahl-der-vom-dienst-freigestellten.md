@@ -13,11 +13,10 @@ language_status: "official"
 # Anzahl der vom Dienst freigestellten Personalvertreter
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12101869","since":"1985-11-16","amended_by":"BGBl. Nr. 462/1985"} -->
+<!-- {"label":"§ 1","id":"NOR40083804","since":"2006-10-31","amended_by":"BGBl. II Nr. 407/2006"} -->
 
 § 1. In den Bereichen folgender Zentralausschüsse können von der zuständigen Zentralstelle über die im § 25 Abs. 4 des Bundes-Personalvertretungsgesetzes genannten Zahlen hinaus Bedienstete unter Fortzahlung der laufenden Bezüge mit Ausnahme von Entschädigungen für solche Aufwendungen, die durch die Dienstfreistellung in Wegfall kommen, vom Dienste freigestellten werden:
-- 1. im Bereich des Zentralausschusses für die Bediensteten der Bundesgendarmerie bis zu drei Bedienstete,
-- 2. im Bereich des Zentralausschusses für die Bediensteten der Sicherheitswache bis zu zwei Bedienstete,
+(Anm.: Z 1 und 2 aufgehoben durch BGBl. II Nr. 407/2006)
 - 3. im Bereich des Zentralausschusses für die Bediensteten des Justizwachdienstes einschließlich des Dienstes der Erzieher an Justizanstalten sowie der Bewährungshilfe und der übrigen Bediensteten an Justizanstalten ein Bediensteter,
 - 4. im Bereich des Zentralausschusses für die Bediensteten des Zollwachdienstes bis zu zwei Bedienstete,
 - 5. im Bereich des Zentralausschusses für die Bundeslehrer an allgemeinbildenden höheren Schulen, Pädagogischen Akademien und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind, bis zu zwei Bedienstete,
