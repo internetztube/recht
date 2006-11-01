@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40074926","since":"2006-02-09","amended_by":"BGBl. II Nr. 54/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40083752","since":"2006-11-01","amended_by":"BGBl. II Nr. 405/2006"} -->
 
 § 1. Vom Geltungsbereich des Ausländerbeschäftigungsgesetzes sind ausgenommen:
 - 1. das ausländische Personal des auf Grund eines Übereinkommens zwischen den Vereinten Nationen und der Österreichischen Bundesregierung errichteten Europäischen Zentrums für Ausbildung und Forschung auf dem Gebiet der sozialen Wohlfahrt (BGBl. Nr. 31/1982) hinsichtlich seiner wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten im Rahmen dieses Zentrums;
@@ -21,7 +21,7 @@ language_status: "official"
 - 3. Ausländer hinsichtlich ihrer Tätigkeit als Austauschlehrer und Sprachassistenten an Unterrichtsanstalten und Universitäten im Rahmen zwischenstaatlicher Abkommen und Austauschprogramme;
 - 4. Ausländer hinsichtlich ihrer technischen Tätigkeiten im Rahmen zwischenstaatlicher Abkommen über den Luftverkehr;
 - 5. ausländische Studenten oder Absolventen im Rahmen eines auf Gegenseitigkeit beruhenden Austauschprogrammes, sofern der Austausch über Vereine, bei denen entweder eine österreichische Hochschule Mitglied ist oder welche in Zusammenarbeit mit einer österreichischen Hochschule tätig sind, abgewickelt wird;
-- 6. (Anm.: aufgehoben durch BGBl. II Nr. 54/2006)
+- 6. Ausländer, die den Übergangsbestimmungen zur EU-Arbeitnehmerfreizügigkeit unterliegen (§ 32a AuslBG), hinsichtlich der Pflege und Betreuung von Personen in Privathaushalten, wenn die zu pflegende Person, ihre Angehörigen oder eine inländische Pflege- und Betreuungseinrichtung Arbeitgeber sind, die zu pflegende Person Pflegegeld ab der Pflegestufe 3 gemäß dem Bundespflegegeldgesetz – BPGG, BGBl. Nr. 110/1993, oder Pflegegeld gemäß den Pflegegeldgesetzen der Bundesländer bzw. eine gleichartige Leistung im selben Ausmaß bezieht und die Beschäftigung der Vollversicherung gemäß § 4 Abs. 1 Z 1 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, unterliegt;
 - 7. Ausländer hinsichtlich ihrer Lehr- oder Forschungstätigkeit an Einrichtungen zur Durchführung von Fachhochschul-Studiengängen gemäß dem Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993;
 - 8. Ausländer hinsichtlich ihrer militärfachlichen Tätigkeit an einer Dienststelle des Bundesministeriums für Landesverteidigung;
 - 9. Ausländer hinsichtlich ihrer wissenschaftlichen oder pädagogischen Tätigkeit oder im Rahmen ihrer Ausbildung an der Diplomatischen Akademie und an der Sicherheitsakademie (§ 10a SPG);
