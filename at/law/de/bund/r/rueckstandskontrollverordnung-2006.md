@@ -74,7 +74,7 @@ cc. Verordnung (EG) Nr. 466/2001 zur Festsetzung der Höchstgehalte für bestimm
 zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40076418","since":"2006-03-14"} -->
+<!-- {"label":"§ 5","id":"NOR40083746","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
 
 Probenahme
 § 5. (1) Die Durchführung der Probenahme obliegt dem Landeshauptmann. Dieser hat auf Grund des Überwachungsplanes gemäß § 3 einen Probenziehungsplan für das jeweilige Bundesland zu erstellen. Die vom Landeshauptmann betrauten Personen haben die Proben unabhängig vom Probeentnahmeort unvorhersehbar und unerwartet an unterschiedlichen Wochentagen und zu unterschiedlichen Tageszeiten zu nehmen. Die Probenahme hat unter Bedachtnahme auf Hinweise betreffend eine vorschriftswidrige Behandlung oder Überschreitung von Höchst- oder Richtwerten zu erfolgen.
@@ -87,14 +87,15 @@ Probenahme
 - 1. bei lebenden Tieren, Erzeugnissen der Aquakultur und Fleisch:
 Tierart, Art und Menge, Entnahmeart, Entnahmeort und Entnahmedatum der Probe sowie Identität, Alter, Geschlecht und genaue Angaben zur Herkunft des Tieres sowie des Fleisches;
 - 2. bei Milch, Eiern und Honig: Art, Menge, Entnahmeart, Entnahmeort, Entnahmedatum sowie Herkunft des Primärerzeugnisses.
-(4) Für die Entnahme der amtlichen Proben von Fleisch und von Erzeugnissen der Aquakultur gelten folgende Bestimmungen:
-- 1. die Probe ist, soweit eine Teilung der Probe technisch möglich ist und der Verfügungsberechtigte nicht ausdrücklich darauf verzichtet, in eine amtliche Probe und in eine Probe der gleichen Art (Gegenprobe) zu teilen, sofern die gleiche Beschaffenheit gewährleistet und der Untersuchungszweck dadurch nicht gefährdet ist. Die Gegenprobe ist beim Verfügungsberechtigten zurückzulassen;
-- 2. der Verfügungsberechtigte oder der Übernehmer der Gegenprobe ist über die Bedingungen einer sachgerechten Lagerung und Aufbewahrung im Sinne des § 36 Abs. 8 LMSVG zu informieren;
-- 3. anlässlich der Probenziehung ist eine Kopie oder Durchschrift des Probenbegleitschreibens gemäß § 6 der Gegenprobe anzuschließen;
-- 4. ein Unternehmer, bei dem die Gegenprobe zurückgelassen wurde und der nicht über die Gegenprobe verfügungsberechtigt ist, hat gemäß § 36 Abs. 7 des LMSVG vorzugehen;
-- 5. der Verfügungsberechtigte kann die Gegenprobe auf eigene Kosten und Gefahr einer Untersuchung zuleiten;
-- 6. eine Entschädigung für die amtliche Probe und die Gegenprobe ist nicht zu leisten.
-(5) Abs. 4 ist für die Entnahme der amtlichen Probe, die von lebenden Tieren stammt, nur dann anzuwenden, wenn der über das Tier Verfügungsberechtigte die Gegenprobe ausdrücklich verlangt.
+(4) Für die Entnahme der amtlichen Proben von lebenden Tieren, Fleisch und von Erzeugnissen der Aquakultur gelten die Bestimmungen des § 36 Abs. 5 vorletzter und letzter Satz LMSVG.
+(5) Für die Entnahme amtlicher Proben gemäß § 16 Abs. 1 Z 1 bis 4 oder § 18 Abs. 2 Z 3 der Verordnung oder § 9 Abs. 3 der Fleischuntersuchungsverordnung 2006, BGBl. II Nr. 109/2006, ausgenommen die Probenahme zur Untersuchung von Umweltkontaminanten, gelten folgende Bestimmungen:
+- 1. Die Probe ist, soweit eine Teilung der Probe technisch möglich ist, in eine amtliche Probe und in eine Probe der gleichen Art (Gegenprobe) zu teilen, sofern die gleiche Beschaffenheit gewährleistet und der Untersuchungszweck dadurch nicht gefährdet ist. Der Betriebsinhaber, aus dessen Tierbestand das Tier stammt, kann auf die ihm zustehende Gegenprobe verzichten.
+- 2. Ist eine Teilung der entnommenen Probe nicht möglich, so ist die Probe ohne vorherige Teilung als amtliche Probe der Untersuchung zuzuführen.
+- 3. Erfolgt die Probenahme im landwirtschaftlichen Betrieb, so ist die Gegenprobe beim Betriebsinhaber, aus dessen Tierbestand das Tier stammt, zurückzulassen. Dieser ist über die Bedingungen einer sachgerechten Lagerung und Aufbewahrung im Sinne des § 36 Abs. 8 LMSVG nachweislich zu informieren.
+- 4. Erfolgt die Probenahme im Schlachtbetrieb, so ist gemäß § 36 Abs. 7 LMSVG vorzugehen.
+- 5. Ein Probenbegleitschreiben gemäß § 6 ist der Gegenprobe anzuschließen.
+- 6. Der Betriebsinhaber, aus dessen Tierbestand das Tier stammt, kann die Gegenprobe auf eigene Kosten und Gefahr zur Untersuchung weiterleiten. Im Falle einer Probenahme im Schlachtbetrieb ist § 36 Abs. 7 LMSVG anzuwenden.
+- 7. Hinsichtlich Entschädigung von amtlichen Proben und von Gegenproben ist § 36 Abs. 10 LMSVG anzuwenden.
 (6) Bei der Entnahme der amtlichen Proben von Milch, Eiern und Honig gelten die Bestimmungen des § 36 LMSVG.
 
 ## § 6
@@ -156,20 +157,22 @@ Diese schriftliche Bestätigung kann auch Teil bestehender Verträge sein.
 (10) Die Bestätigungen gemäß Abs. 3, 4 und 5 sind fünf Jahre lang aufzubewahren und den vom Landeshauptmann betrauten Personen auf Verlangen zur Einsicht vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40076424","since":"2006-03-14"} -->
+<!-- {"label":"§ 11","id":"NOR40083747","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
 
-Eigenkontrolle
+**Eigenkontrolle**
 § 11. (1) Der Verfügungsberechtigte eines Betriebes gemäß § 10 Abs. 1 hat im Rahmen eines Eigenkontrollsystems durch entsprechende Aufzeichnungen im Bestandsregister sowie erforderlichenfalls durch geeignete Untersuchungen und Vorsichtsmaßnahmen für die Einhaltung der Bestimmungen gemäß § 10 zu sorgen.
 (2) Der Verfügungsberechtigte eines Erstverarbeitungsbetriebes hat im Rahmen eines Eigenkontrollsystems durch geeignete Untersuchungen und Vorsichtsmaßnahmen sicherzustellen, dass die Bestimmungen gemäß § 10 Abs. 5 eingehalten werden. Ein Nachweis über entsprechende Aufzeichnungen oder Vorzeugnisse von Lieferanten im Sinne des § 10 Abs. 5 kann als Bestandteil der Eigenkontrolle herangezogen werden.
+(2a) Ergibt sich aus der Eingangskontrolle eines Erstverarbeitungsbetriebes von Rohmilch der begründete Verdacht auf Rückstände von Tierarzneimitteln, so hat der Erstverarbeitungsbetrieb von Rohmilch unbeschadet des Artikel 19 der Verordnung (EG) Nr. 178/2002 die zuständige Behörde über diese Tatsache umgehend zu informieren.
 (3) Die Einhaltung der Bestimmungen des § 10 Abs. 2 ist beim Inverkehrbringen des Tieres zur Schlachtung durch den Tierhalter schriftlich zu bestätigen. Diese Bestätigung ist dem Empfänger des Tieres zu übergeben.
 (4) Die Einhaltung der Bestimmung des § 10 Abs. 3 ist beim Inverkehrbringen von Fleisch durch den Schlachtbetrieb schriftlich auf den Begleitpapieren zu bestätigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40076425","since":"2006-03-14"} -->
+<!-- {"label":"§ 12","id":"NOR40083748","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
 
 Aufzeichnungen
 § 12. (1) Der behandelnde Tierarzt ist verpflichtet, im Rahmen seiner Tätigkeit in Tierhaltungsbetrieben die Bestimmungen dieser Verordnung einzuhalten. Dabei ist im Bestandsregister fortlaufend Zeitpunkt und Art der verordneten oder durchgeführten Behandlungen, die genauen Angaben zur Identität der behandelten Tiere und bei Erzeugnissen der Aquakultur die genaue Kennzeichnung der Teiche sowie die jeweiligen Wartezeiten noch am Tage der Behandlung einzutragen. Bei Rindern ist zur Feststellung der Identität die Rinderkennzeichnungs-Verordnung 1998, BGBl. II Nr. 408/1997, bei Schweinen, Schafen und Ziegen ist die Tierkennzeichnungs- und Registrierungsverordnung 2005, BGBl. II Nr. 210/2005, zu beachten.
-(2) Tierhalter, Betriebsinhaber, Produzenten von Erzeugnissen der Aquakultur sowie Imker sind verpflichtet, fortlaufend Zeitpunkt und Art der durchgeführten Behandlungen sowie die Angaben gemäß Abs. 1 noch am Tage der Behandlung in das Betriebsregister einzutragen, sofern dies nicht bereits durch den Tierarzt erfolgt ist, sowie die Wartezeiten einzuhalten. Diese Aufzeichnungen sind fünf Jahre lang aufzubewahren und den vom Landeshauptmann betrauten Personen auf Verlangen zur Einsicht vorzulegen.
+(2) Tierhalter, Betriebsinhaber, Produzenten von Erzeugnissen der Aquakultur sowie Imker sind verpflichtet, Zeitpunkt und Art der durchgeführten Behandlungen und die Angaben gemäß Abs. 1 noch am Tage der Behandlung in das Bestandsregister fortlaufend einzutragen, sofern dies nicht bereits durch den Tierarzt erfolgt ist, sowie die Wartezeiten einzuhalten. Diese Aufzeichnungen sind fünf Jahre lang aufzubewahren und den vom Landeshauptmann betrauten Personen auf Verlangen zur Einsicht vorzulegen.
+(3) Der behandelnde Tierarzt hat den Tierhalter, Betriebsinhaber beziehungsweise Produzenten bei der Verschreibung, Verabreichung oder Abgabe von Arzneimitteln, die Rückstände verursachen, nachweislich über die einzuhaltende Wartezeit zu informieren.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40076426","since":"2006-03-14"} -->
@@ -198,7 +201,7 @@ Aufzeichnungen
 (3) Betriebsinhaber, Tierhalter, Produzenten von Erzeugnissen der Aquakultur, Imker und behandelnder Tierarzt haben bei Verdacht auf vorschriftswidrige Behandlung den Aufsichtsorganen auf Verlangen alle schriftlichen Aufzeichnungen, welche die Art der Behandlung rechtfertigen können, zur Einsicht vorzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40076428","since":"2006-03-14"} -->
+<!-- {"label":"§ 15","id":"NOR40083749","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
 
 Vorschriftswidrige Behandlung
 § 15. (1) Besteht auf Grund von Kontrollen gemäß § 3 oder gemäß einer Meldung im Sinne des § 4 Abs. 4 der Fleischuntersuchungsverordnung 2006 oder von Kontrollen von Lebensmitteln tierischer Herkunft nach dem LMSVG der Verdacht auf vorschriftswidrige Behandlung oder wird eine vorschriftswidrige Behandlung nachgewiesen, so hat der Landeshauptmann über den betroffenen Bestand unverzüglich gemäß § 58 LMSVG mit Bescheid eine Sperre zu verhängen. Die Tiere des betroffenen Bestandes sind in geeigneter Weise eindeutig zu kennzeichnen oder zu definieren. Erforderlichenfalls kann die Sperre auf alle Tierbestände des Betriebes ausgedehnt werden.
@@ -210,11 +213,11 @@ Vorschriftswidrige Behandlung
 - 5. das Verbot, die betroffenen Tiere ohne behördliche Zustimmung aus ihrem Bestand oder Betrieb zu entfernen oder ohne behördliche Zustimmung der Schlachtung zuzuführen oder anders zu töten oder töten zu lassen,
 - 6. die Dauer der Sperre, die mindestens bis zum Abschluss der Untersuchungen und sodann unter Berücksichtigung von § 17 Abs. 1 zu bemessen ist.
 (3) Hinsichtlich Honig sind die Standorte gemäß § 39 Abs. 1 Z 2 LMSVG zu sperren und die Kennzeichnung der Bienenstöcke anzuordnen.
-(4) Im Bescheid gemäß Abs. 1 sind die erforderlichen Maßnahmen gemäß § 39 Abs. 1 Z 1 LMSVG für Milch, Eier oder Honig vorzusehen.
+(4) Im Bescheid gemäß Abs. 1 oder 3 sind die erforderlichen Maßnahmen gemäß § 39 Abs. 1 Z 1 LMSVG für Milch, Eier oder Honig vorzusehen.
 (5) Der Landeshauptmann hat die unverzügliche Meldung oder Eintragung der Bestands- oder Betriebssperre in bestehende Tierdatenbanken wie die österreichische Rinderdatenbank, die Zentrale Schweinedatenbank (ZSDB) oder das Veterinärinformationssystem (VIS) zu veranlassen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40076429","since":"2006-03-14"} -->
+<!-- {"label":"§ 16","id":"NOR40083750","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
 
 Maßnahmen
 § 16. (1) In den gesperrten Beständen oder Betrieben ist vom Landeshauptmann Folgendes durchzuführen:
@@ -230,9 +233,9 @@ Maßnahmen
 - 3. Ergibt sich bei Erzeugnissen der Aquakultur bei mehr als der Hälfte der beprobten Teiche ein positiver Befund, so hat der Betriebsinhaber die Wahl, ob er auf eigene Kosten alle in der Anlage vorhandenen Teiche oder Becken oder teichähnliche Becken, in denen Fische gehalten werden, kontrollieren lassen will oder ob er alle Fische zur Tötung abgibt.
 - 4. Ergibt sich bei Erzeugnissen der Aquakultur bei weniger als der Hälfte der beprobten Teiche ein positiver Befund, so sind alle Fische der betroffenen Teiche mit positivem Befund zu töten. Vor einem beabsichtigten Verbringen von Fischen aus der gesperrten Teichanlage aus nicht beprobten Teichen sind repräsentative Stichprobenkontrollen gemäß Abs. 1 Z 2 durchzuführen. Ist eine Probe positiv, so sind alle in der Anlage vorhandenen Teiche oder Becken oder teichähnliche Becken, in denen Fische gehalten werden, zu untersuchen. Für die als unbedenklich befundenen Teiche ist die Sperre aufzuheben.
 - 5. Ergeben die Untersuchungen bei keinem der Tiere beziehungsweise bei keinem der Teiche einen positiven Befund, so ist die Sperre unter Einhaltung des Abs. 6 aufzuheben.
-(4) Aus einem gemäß § 15 Abs. 1 oder 3 gesperrten Betrieb dürfen im Betrieb vorhandene Primärerzeugnisse der betroffenen Tierart und aus diesen hergestellte Verarbeitungsprodukte, die noch keiner Untersuchung unterzogen worden sind, nur dann in Verkehr gebracht werden, wenn sich nach amtlicher Probenziehung und Untersuchung keine Beanstandungsgründe ergeben, anderenfalls ist gemäß § 60 LMSVG vorzugehen. Dies gilt auch für die während der Sperre des Betriebes gewonnenen Primärerzeugnisse der betroffenen Tierart und aus diesen hergestellte Verarbeitungsprodukte.
+(4) Aus einem gemäß § 15 Abs. 1 gesperrten Bestand oder gemäß Abs. 3 gesperrten Standort dürfen im Betrieb vorhandene Primärerzeugnisse der betroffenen Tierart und aus diesen hergestellte Verarbeitungsprodukte, die noch keiner Untersuchung unterzogen worden sind, nur dann in Verkehr gebracht werden, wenn sich nach amtlicher Probenziehung und Untersuchung keine Beanstandungsgründe ergeben, anderenfalls ist gemäß § 60 LMSVG vorzugehen. Dies gilt auch für die während der Sperre gewonnenen Primärerzeugnisse der betroffenen Tierart und aus diesen hergestellte Verarbeitungsprodukte.
 (5) Von einem gemäß § 15 Abs. 3 gesperrten Standort ist ein zeitweises Verbringen einzelner Bienenstöcke nur dann gestattet, wenn eine ausreichende Versorgung der Bienen mit Nahrung andernfalls nicht gewährleistet werden kann. Dies muss dem Landeshauptmann unverzüglich gemeldet werden.
-(6) Die Sperre eines Betriebes gemäß § 15 Abs. 1, welcher Tiere zur Gewinnung von Milch oder Eiern hält, ist aufzuheben, wenn Abs. 3 Z 5 erfüllt ist oder die laufende Produktion der tierischen Primärerzeugnisse nach amtlicher Probenziehung und Untersuchung keine Beanstandungsgründe ergibt.
+(6) Die Sperre eines Bestandes gemäß § 15 Abs. 1, welcher Tiere zur Gewinnung von Milch oder Eiern hält, ist aufzuheben, wenn Abs. 3 Z 5 erfüllt ist oder die laufende Produktion der tierischen Primärerzeugnisse nach amtlicher Probenziehung und Untersuchung keine Beanstandungsgründe ergibt.
 (7) Die Sperre gemäß § 15 Abs. 3 ist für jene Standorte aufzuheben, für die auf Grund amtlicher Probenziehung und Untersuchung nachgewiesen wird, dass keine vorschriftswidrige Behandlung erfolgt ist oder die laufende Produktion von Honig nach amtlicher Probenziehung und Untersuchung keine Beanstandungsgründe ergibt.
 (8) Bei Verdacht der Verabreichung von verbotenen Stoffen über Futtermittel oder Tränkwasser sind Stichprobenkontrollen von Futtermitteln und Tränkwasser im Ursprungs- oder Herkunftsbetrieb der Futtermittel durchzuführen.
 
@@ -295,16 +298,17 @@ Maßnahmen bei Höchstwertüberschreitungen
 § 23. Diese Verordnung dient der Umsetzung der Richtlinie Nr. 96/23/EG vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. Nr. L 125 vom 23. Mai 1996 S. 10) geändert durch Verordnung (EG) Nr. 882/2004 vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. Nr. L 165 vom 30. April 2004 S. 1).
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40076437","since":"2006-03-14"} -->
+<!-- {"label":"§ 24","id":"NOR40083751","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
 
-6. Abschnitt
-Schlussbestimmungen
-In-Kraft-Treten und Außer-Kraft-Treten
+**6. Abschnitt**
+**Schlussbestimmungen**
+**In-Kraft-Treten und Außer-Kraft-Treten**
 § 24. (1) Diese Verordnung tritt mit 1. Februar 2006, nicht jedoch vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 (2) Mit In-Kraft-Treten dieser Verordnung treten folgende Verordnungen außer Kraft:
 - 1. Verordnung über Kontrollmaßnahmen betreffend bestimmte Stoffe und deren Rückstände in lebenden Tieren und Fleisch (Rückstandskontrollverordnung), BGBl. II Nr. 426/1997, zuletzt geändert durch BGBl. II Nr. 254/2002,
 - 2. Verordnung über die Fleischuntersuchung von Fischereierzeugnissen und Kontrollmaßnahmen betreffend bestimmte Stoffe und deren Rückstände in Erzeugnissen der Aquakultur – 3. Hauptstück (Fischuntersuchungsverordnung), BGBl. II Nr. 42/2000, und
 - 3. Verordnung über Kontrollmaßnahmen betreffend bestimmte Stoffe und deren Rückstände in Lebensmitteln tierischer Herkunft (Lebensmittel-Rückstandskontrollverordnung), BGBl. II Nr. 191/2003.
+(3) § 5 Abs. 4 und 5, § 11 Abs. 2a, § 12 Abs. 2 und 3, § 15 Abs. 4, § 16 Abs. 4 und 6 sowie § 24 Abs. 3 in der Fassung von BGBl. II Nr. 395/2006 treten mit 1. November 2006, nicht jedoch vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40076438","since":"2006-03-14"} -->
