@@ -63,9 +63,9 @@ angeführten Reinheitskriterien.
 § 6. Nahrungsergänzungsmittel, die nicht dieser Verordnung, jedoch den bisher geltenden Bestimmungen entsprechen, dürfen bis 31. Juli 2005 in Verkehr gebracht werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40049906","since":"2004-02-19"} -->
+<!-- {"label":"§ 7","id":"NOR40084390","since":"2006-11-14","amended_by":"BGBl. II Nr. 424/2006"} -->
 
-§ 7. Durch diese Verordnung wird die Richtlinie 2002/46/EG, ABl. Nr. L 183 vom 12. Juli 2002, in österreichisches Recht umgesetzt.
+§ 7. Durch diese Verordnung werden die Richtlinien 2002/46/EG, ABl. Nr. L 183 vom 12. Juli 2002, und 2006/37/EG, ABl. Nr. L 94 vom 1. April 2006, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40049907","since":"2004-02-19"} -->
@@ -104,11 +104,10 @@ Chlor (mg)
 Phosphor (mg)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40049908","since":"2004-02-19"} -->
+<!-- {"label":"Anl. 2","id":"NOR40084391","since":"2006-11-14"} -->
 
-Anlage 2
-Formen von Vitaminen und Mineralstoffen der Anlage 1, die bei der
-Herstellung von Nahrungsergänzungsmitteln verwendet werden dürfen:
+**Anlage 2**
+Formen von Vitaminen und Mineralstoffen der Anlage 1, die bei der Herstellung von Nahrungsergänzungsmitteln verwendet werden dürfen:
 A. Vitamine
 - 1. VITAMIN A
   - a) Retinol
@@ -142,8 +141,9 @@ A. Vitamine
 - 9. VITAMIN B6
   - a) Pyridoxinhydrochlorid
   - b) Pyridoxin-5`-phosphat
-- 10. FOLSÄURE
+- 10. FOLATE
   - a) Pteroylmonoglutaminsäure
+  - b) Calcium-L-methylfolat
 - 11. VITAMIN B12
   - a) Cyanocobalamin
   - b) Hydroxocobalamin
@@ -188,6 +188,7 @@ Eisendiphosphat (Eisenpyrophosphat)
 Eisensaccharat
 elementares Eisen (Carbonyl + elektrolytisch +
 wasserstoffreduziert)
+Eisen-Bisglycinat
 Kupfercarbonat
 Kupfercitrat
 Kupfergluconat
