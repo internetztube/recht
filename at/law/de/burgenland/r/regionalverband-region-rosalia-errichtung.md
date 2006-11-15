@@ -13,7 +13,7 @@ language_status: "official"
 # Regionalverband Region Rosalia, Errichtung
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40010348","since":"1995-04-27","amended_by":"LGBl. Nr. 30/1995"} -->
+<!-- {"label":"Art. 1","id":"LBG40007239","since":"2006-11-15","amended_by":"LGBl. Nr. 56/2006"} -->
 
 Es wird der Regionalverband Region Rosalia errichtet, dem die örtlichen Tourismusverbände der Gemeinden
 Mattersburg
@@ -24,4 +24,5 @@ Neudörfl
 Bad Sauerbrunn
 Pöttelsdorf
 Schattendorf
+und Sigleß
 angehören.
