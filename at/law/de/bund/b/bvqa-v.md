@@ -44,10 +44,11 @@ Berechnung
 (2) Unter abgegrenzten Ertragsansprüchen in Anlage 2, 3, 5 und 6 sind jene Ansprüche aus Erträgnissen der veranlagten Vermögenswerte zu verstehen, die sich zum Quartalsultimo abgegrenzt berechnen lassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40053295","since":"2004-06-18"} -->
+<!-- {"label":"§ 5","id":"NOR40084739","since":"2006-11-22","amended_by":"BGBl. II Nr. 437/2006"} -->
 
-In-Kraft-Treten
-§ 5. Diese Verordnung ist erstmals auf den Quartalsausweis zum 30. Juni 2004 anzuwenden.
+**In-Kraft-Treten**
+§5. (1) Diese Verordnung ist erstmals auf den Quartalsausweis zum 30.Juni 2004 anzuwenden.
+(2) Die Anlagen 1, 2, 4 und 5 in der Fassung der Verordnung BGBl.II Nr.437/2006 sind erstmals auf den Quartalsausweis zum 31.März 2007 anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40053296","since":"2004-06-18"} -->
@@ -56,16 +57,18 @@ In-Kraft-Treten
 § 6. Die Verordnung der FMA zur Durchführung des Betrieblichen Mitarbeitervorsorgegesetzes (Mitarbeitervorsorgekassen-Quartalsausweisverordnung, MIQA-VO), BGBl. II Nr. 504/2002, tritt mit Ablauf des 30. Juni 2004 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40053297","since":"2004-06-18"} -->
+<!-- {"label":"Anl. 1","id":"NOR40084740","since":"2006-11-22","amended_by":"BGBl. II Nr. 437/2006"} -->
 
 Anm.: Anlage 1 wird nicht dargestellt, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 Bundesgesetzblatt II Nr. 253/2004
+Bundesgesetzblatt II Nr. 437/2006
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40053298","since":"2004-06-18"} -->
+<!-- {"label":"Anl. 2","id":"NOR40084741","since":"2006-11-22","amended_by":"BGBl. II Nr. 437/2006"} -->
 
 Anm.: Anlage 2 wird nicht dargestellt, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 Bundesgesetzblatt II Nr. 253/2004
+Bundesgesetzblatt II Nr. 437/2006
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40097758","since":"2004-06-18"} -->
@@ -74,16 +77,18 @@ Anm.: Anlage 3 wird nicht dargestellt, es wird auf die Kundmachung des BGBl. im 
 Bundesgesetzblatt II Nr. 253/2004
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40053300","since":"2004-06-18"} -->
+<!-- {"label":"Anl. 4","id":"NOR40084742","since":"2006-11-22","amended_by":"BGBl. II Nr. 437/2006"} -->
 
 Anm.: Anlage 4 wird nicht dargestellt, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 Bundesgesetzblatt II Nr. 253/2004
+Bundesgesetzblatt II Nr. 437/2006
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40053301","since":"2004-06-18"} -->
+<!-- {"label":"Anl. 5","id":"NOR40084743","since":"2006-11-22","amended_by":"BGBl. II Nr. 437/2006"} -->
 
 Anm.: Anlage 5 wird nicht dargestellt, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 Bundesgesetzblatt II Nr. 253/2004
+Bundesgesetzblatt II Nr. 437/2006
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40053302","since":"2004-06-18"} -->
