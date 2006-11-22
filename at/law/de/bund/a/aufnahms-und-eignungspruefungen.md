@@ -27,46 +27,45 @@ language_status: "official"
 § 2. Die Aufnahms- und Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 19, 21 bis 28, 30 bis 38, 40 bis 44 und 52 bis 54, die körperliche Eignung nach den §§ 14a und 46 bis 50 und die Eignung in künstlerischer Hinsicht nach § 20 festzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12128718","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40084819","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
 
-2. ABSCHNITT
-Eignungsprüfung an den Anstalten der Lehrerbildung und der Erzieherbildung
-Umfang der Eignungsprüfung
+**2. ABSCHNITT**
+**Eignungsprüfung an den Anstalten der Lehrerbildung und der Erzieherbildung**
+**Umfang der Eignungsprüfung**
 § 4. Die Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik hat zu umfassen:
-- 1. schriftliche Prüfungen,
-- 2. mündliche Prüfungen,
-- 3. nach Maßgabe des § 5 Abs. 5 eine praktische Prüfung.
+- 1. eine praktische Prüfung,
+- 2. schriftliche Prüfungen,
+- 3. nach Maßgabe des § 5 Abs. 2 mündliche Prüfungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12128719","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40084820","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
 
-Prüfungsgebiete der Eignungsprüfung an den Bildungsanstalten für
-Kindergartenpädagogik und an den Bildungsanstalten für
-Sozialpädagogik
-§ 5. (1) Im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik ist eine schriftliche Prüfung abzulegen:
+**Prüfungsgebiete der Eignungsprüfungen an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik**
+§ 5. (1) Im Rahmen der Eignungsprüfung ist eine praktische Prüfung abzulegen. Die praktische Prüfung ist an jener Schule abzulegen, an welcher die Aufnahme angestrebt wird und dient der Feststellung, ob der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich
+- 1. der musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
+- 2. der Fähigkeit zu schöpferischem Gestalten,
+- 3. der körperlichen Gewandtheit und Belastbarkeit sowie
+- 4. der Kontakt- und Kommunikationsfähigkeit
+geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
+(2) Im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik ist eine schriftliche Prüfung abzulegen:
 - 1. in Deutsch,
 - 2. in Lebender Fremdsprache,
 - 3. in Mathematik.
-Sofern schriftliche Prüfungen mit „Nicht genügend'' beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen. Zusätzlich ist nach Maßgabe des Abs. 5 eine praktische Prüfung abzulegen.
-(2) Die schriftlichen Prüfungen in Deutsch, Lebender Fremdsprache und Mathematik entfallen, wenn diese Pflichtgegenstände in der
-4. Klasse der allgemein bildenden höheren Schule oder in der
-I. Leistungsgruppe der Hauptschule zumindest mit „Genügend'' oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut'' beurteilt worden sind oder in der II. Leistungsgruppe der Hauptschule mit „Befriedigend'' beurteilt worden sind und die Klassenkonferenz der Hauptschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird.
-(3) Auf die Arbeitszeit der schriftlichen und mündlichen Prüfungen findet § 35 Anwendung.
-(4) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen.
-(5) Die praktische Prüfung ist abzulegen, wenn in keinem der in Abs. 1 genannten Prüfungsgebiete eine Einzelbeurteilung mit „Nicht genügend'' erfolgte. Sie dient der Feststellung, ob der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich
-- 1. der musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien, sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
-- 2. der Fähigkeit zu schöpferischem Gestalten,
-- 3. der körperlichen Gewandtheit und Belastbarkeit,
-- 4. der Kontakt- und Kommunikationsfähigkeit
-geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
+Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
+(3) Die schriftlichen Prüfungen in Deutsch, Lebender Fremdsprache und Mathematik entfallen, wenn diese Pflichtgegenstände in der 4. Klasse der allgemein bildenden höheren Schule oder in der I. Leistungsgruppe der Hauptschule zumindest mit „Genügend“ oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut“ beurteilt worden sind oder in der II. Leistungsgruppe der Hauptschule mit „Befriedigend“ beurteilt worden sind und die Klassenkonferenz der Hauptschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird.
+(4) Die Termine für
+- 1. die praktische Prüfung,
+- 2. die schriftlichen Prüfungen sowie
+- 3. die allenfalls mündlichen Prüfungen
+werden nach den organisatorischen Erfordernissen des Aufnahmsverfahrens durch die Schulbehörde erster Instanz gemäß § 9 der Verordnung über das Verfahren zur Aufnahme in Schulen, BGBl. II Nr. 317/2006, in der geltenden Fassung festgelegt.
+(5) Auf die Arbeitszeit der schriftlichen und mündlichen Prüfungen findet § 35 Anwendung.
+(6) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 2 sind dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12128720","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40084821","since":"2006-11-22"} -->
 
-Prüfungsgebiete der Eignungsprüfung für Kollegs an
-Bildungsanstalten für Kindergartenpädagogik und für Kollegs an
-Bildungsanstalten für Sozialpädagogik
-§ 6. Im Rahmen der Eignungsprüfung ist eine praktische Prüfung gemäß § 5 Abs. 5 abzulegen.
+**Prüfungsgebiete der Eignungsprüfung für Kollegs an Bildungsanstalten für Kindergartenpädagogik und für Kollegs an Bildungsanstalten für Sozialpädagogik**
+§ 6. Im Rahmen der Eignungsprüfung ist eine praktische Prüfung gemäß § 5 Abs. 1 abzulegen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
@@ -90,10 +89,10 @@ Bildungsanstalten für Sozialpädagogik
 (10) Die schriftliche Prüfung ist an einem Tag durchzuführen. Sie darf nicht vor 7.30 Uhr beginnen und hat spätestens um 17.00 Uhr zu enden. Zwischen den schriftlichen Teilprüfungen ist eine angemessene Pause vorzusehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12119898","since":"1976-06-05"} -->
+<!-- {"label":"§ 10","id":"NOR40084822","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
 
-Durchführung der mündlichen und der praktischen Prüfung
-§ 10. (1) Die mündliche Prüfung und die praktische Prüfung können am Tag der schriftlichen Prüfung oder an dem dem Tag der schriftlichen Prüfung folgenden Tag stattfinden.
+**Durchführung der mündlichen und der praktischen Prüfung**
+§ 10. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 440/2006)
 (2) Der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen und der praktischen Prüfung notwendigen Vorkehrungen zu treffen.
 (3) Im Rahmen einer mündlichen Teilprüfung dürfen zur selben Zeit nicht mehrere Prüfungskandidaten geprüft werden, doch ist während einer mündlichen Teilprüfung eines Prüfungskandidaten die Ausgabe von Aufgaben an andere Prüfungskandidaten zur Vorbereitung zulässig.
 (4) Im Rahmen der praktischen Prüfung ist die Prüfung mehrerer Prüfungskandidaten, sofern es die Eigenart des Prüfungsgebietes ermöglicht, zulässig.
@@ -109,11 +108,11 @@ Durchführung der mündlichen und der praktischen Prüfung
 (4) Für die Prüfung ist jeweils nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungszeit darf für ein Prüfungsgebiet 20 Minuten nicht überschreiten, sofern nicht eine weitere Frage gemäß Abs. 2 gestellt wurde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12128721","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
+<!-- {"label":"§ 12","id":"NOR40084823","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
 
-Beurteilung der Leistungen bei der Eignungsprüfung
-§ 12. (1) Die Leistungen des Prüfungskandidaten bei der Eignungsprüfung sind bei jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7 und 9, des § 12 Abs. 1 Z 4, der §§ 13 und 14, des § 15 Abs. 1 lit. a und Abs. 2 bis 4, des § 16 Abs. 1 Z 1 und 4 und Abs. 2 sowie § 23a der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, in der geltenden Fassung Anwendung.
-(2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden'' oder wegen mangelnder Eignung „nicht bestanden'' hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
+**Beurteilung der Leistungen bei der Eignungsprüfung**
+§ 12. (1) Die Leistungen des Prüfungskandidaten bei der Eignungsprüfung sind bei jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im Übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7 und 9, des § 12 Abs. 1 Z 4, der §§ 13, 14 und 15 sowie des § 16 Abs. 1 Z 1, 2 und 4 und Abs. 2 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, in der geltenden Fassung Anwendung. Wird die praktische Prüfung vor den schriftlichen Prüfungen bzw. allfälligen mündlichen Prüfungen abgelegt und wird diese mit „Nicht genügend“ beurteilt, so ist diese Einzelbeurteilung unverzüglich dem Prüfungskandidaten bekannt zu geben.
+(2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
 (3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften schriftlichen Prüfungsarbeiten und die den Prüfungskandidaten im Rahmen der mündlichen und der praktischen Prüfung gestellten Aufgaben allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
 (4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekannt zu geben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekannt zu geben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, sind ihm die Einzelbeurteilungen sowie die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme auf sein Verlangen schriftlich bekannt zu geben.
 (5) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
@@ -188,16 +187,12 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden höheren Schule gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen, in die 5. Klasse einer allgemein bildenden höheren Schule sowie als Eignungsprüfung im entsprechenden Prüfungsgebiet an den höheren Anstalten der Lehrerbildung und der Erzieherbildung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12127029","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 20","id":"NOR40084824","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
 
-4. ABSCHNITT
-Eignungsprüfung an kunstgewerblichen Fachschulen, an höheren
-technischen und gewerblichen Lehranstalten mit besonderen
-Anforderungen in künstlerischer Hinsicht, an kunstgewerblichen
-Meisterschulen und Meisterklassen und an kunstgewerblichen
-Meisterschulen und Meisterklassen für Berufstätige
+**4. ABSCHNITT**
+**Eignungsprüfung an kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten mit besonderen Anforderungen in künstlerischer Hinsicht, an kunstgewerblichen Meisterschulen und Meisterklassen und an kunstgewerblichen Meisterschulen und Meisterklassen für Berufstätige**
 § 20. (1) An den kunstgewerblichen Fachschulen und an den höheren technischen und gewerblichen Lehranstalten mit besonderen Anforderungen in künstlerischer Hinsicht einschließlich ihrer Sonderformen ist eine Eignungsprüfung durchzuführen. Diese Prüfung dient der Feststellung, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
-(2) Hat der Aufnahmsbewerber auch eine Aufnahmsprüfung gemäß den §§ 15 bis 18 abzulegen, ist die Eignungsprüfung gemeinsam mit der Aufnahmsprüfung durchzuführen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 440/2006)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12119909","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
@@ -506,7 +501,7 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 § 54. Auf die Auswahl der Aufgabenstellungen, die Durchführung der schriftlichen und der mündlichen Prüfung, die Beurteilung der Leistungen bei der Aufnahmsprüfung, die Verhinderung und den Rücktritt des Prüfungskandidaten und das Zeugnis finden die §§ 8 bis 14 Anwendung, § 10 jedoch nur insoweit, als er sich auf die mündliche Prüfung bezieht, § 12 Abs. 1 mit der Einschränkung, daß die dort angeführten Bestimmungen des § 12 Abs. 1 Z 4 und des § 13 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen nicht anzuwenden sind.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12128725","since":"1999-06-05","amended_by":"BGBl. II Nr. 172/1999"} -->
+<!-- {"label":"§ 55","id":"NOR40084825","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
 
 **10. ABSCHNITT**
 **Inkrafttreten**
@@ -515,6 +510,7 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (3) § 1, § 2, der Entfall des § 3 samt Überschrift, § 4, § 5 Abs. 1 und 2, § 12 Abs. 1, § 14a samt Überschrift, der 3. und der
 4. Abschnitt, § 26, § 27 Abs. 1, die Überschrift des 6. Abschnittes, § 30, § 31 Abs. 1, § 37 Abs. 1, § 40 samt Überschrift, § 52, § 53 Abs. 1 und 2 und § 55 Abs. 3 sowie der Entfall der Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 110/1997 treten mit 1. April 1997 in Kraft.
 (4) § 4 Z 3, § 5 samt Überschrift, § 6 samt Überschrift, § 12 Abs. 4, § 14b samt Überschrift, § 19 Abs. 2 und § 40 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 172/1999 treten mit 1. Mai 1999 in Kraft. § 5a sowie § 7 jeweils samt Überschrift treten mit Ablauf des 30. April 1999 außer Kraft.
+(5) §§ 4 und 5 jeweils samt Überschrift, § 6 und § 12 Abs. 1 der Verordnung in der Fassung der Verordnung BGBl. II Nr. 440/2006 treten jeweils mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft; zugleich treten § 10 Abs. 1 und § 20 Abs. 2, in der zum genannten Zeitpunkt geltenden Fassung, außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12119944","since":"1975-06-05"} -->
