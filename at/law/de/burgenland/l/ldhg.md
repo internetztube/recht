@@ -13,34 +13,33 @@ language_status: "official"
 # Burgenländisches Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40007389","since":"1995-10-11"} -->
+<!-- {"label":"§ 1","id":"LBG40007391","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 1**
 **Allgemeines**
-Die Ausübung der Diensthoheit des Landes über die in einem öffentlich-rechtlichen Dienstverhältnis zum Land stehenden Lehrer (Landeslehrer) für Volks-, Haupt-, Sonderschulen und Polytechnische Lehrgänge sowie für Berufsschulen und über die Personen, die einen Anspruch auf Ruhe- und Versorgungsbezug aus einem solchen Dienstverhältnis eines Landeslehrers haben, obliegt den im folgenden genannten Dienstbehörden.
+(1) Die Ausübung der Diensthoheit des Landes über die in einem öffentlich-rechtlichen Dienstverhältnis zum Land stehenden Lehrer (Landeslehrer) für Volks-, Haupt-, Sonderschulen und Polytechnische Schulen sowie für Berufsschulen und über die Personen, die einen Anspruch auf Ruhe- und Versorgungsbezug aus einem solchen Dienstverhältnis eines Landeslehrers haben, obliegt den im folgenden genannten Dienstbehörden.
+(2) Hinsichtlich der dem Dienstgeber der Landesvertragslehrerinnen und Landesvertragslehrer zukommenden Zuständigkeiten gelten die §§ 5 und 6 sinngemäß mit der Maßgabe, dass für die nach den für Landesvertragslehrerinnen und Landesvertragslehrer geltenden dienstrechtlichen Bestimmungen der Landesschulrat zuständig ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12005317","since":"1995-10-11"} -->
+<!-- {"label":"§ 2","id":"LBG40007390","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 2**
 **Landesregierung**
 (1) Der Landesregierung obliegt unbeschadet der ihr als oberstem Vollzugsorgan des Landes zustehenden Befugnisse
 - a) die Festsetzung des Dienstpostenplanes (Stellenplanes) gemäß Art. IV Abs. 2 Bundesverfassungsgesetz, BGBl. Nr. 215/1962;
 - b) die Erklärung und Aufhebung der Schulfestigkeit gemäß § 24 Abs. 5 Landeslehrer-Dienstrechtsgesetz 1984;
-- c) die Verleihung von schulfesten Stellen gemäß § 26 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984 mit den damit verbundenen Ernennungen auf eine andere Planstelle gemäß § 8 Landeslehrer-Dienstrechtsgesetz 1984. Die Landesregierung kann eine schulfeste Stelle an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen nur an einen Bewerber verleihen, der im Besetzungsvorschlag des Kollegiums des Bezirksschulrates und im Besetzungsvorschlag des Kollegiums des Landesschulrates aufscheint. Eine schulfeste Stelle an Berufsschulen kann sie nur an einen Bewerber verleihen, der im Besetzungsvorschlag des Kollegiums des Landesschulrates aufscheint;
-- d) die Entscheidung betreffend neuerliche Ausschreibung von schulfesten Stellen gemäß § 26 Abs. 7 letzter Satz Landeslehrer-Dienstrechtsgesetz 1984;
-- e) die Bewilligung des Diensttausches zwischen Inhabern schulfester Stellen gemäß § 20 Landeslehrer-Dienstrechtsgesetz 1984;
-- f) die Ausübung des Gnadenrechtes gemäß § 105 Landeslehrer-Dienstrechtsgesetz 1984.
+- c) die Entscheidung betreffend neuerliche Ausschreibung von schulfesten Stellen gemäß § 26 Abs. 7 letzter Satz Landeslehrer-Dienstrechtsgesetz 1984;
+- d) die Bewilligung des Diensttausches zwischen Inhabern schulfester Stellen gemäß § 20 Landeslehrer-Dienstrechtsgesetz 1984;
+- e) die Ausübung des Gnadenrechtes gemäß § 105 Landeslehrer-Dienstrechtsgesetz 1984.
 (2) Die Schulbehörden des Bundes (§§ 3 bis 6) haben bei den im Abs. 1 angeführten Aufgaben in nachstehender Weise mitzuwirken:
 - a) vor Festsetzung des Stellenplanes ist dem Landesschulrat Gelegenheit zur Stellungnahme zu geben;
 - b) vor Erklärung und Aufhebung der Schulfestigkeit hinsichtlich der Lehrerstellen an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen ist vom Kollegium des Bezirksschulrates ein Vorschlag einzuholen; dem Landesschulrat ist Gelegenheit zur Stellungnahme zu geben. Hinsichtlich der Lehrerstellen an Berufsschulen ist vom Kollegium des Landesschulrates ein Vorschlag einzuholen;
-- c) vor Besetzung von schulfesten Stellen an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen sind vom Kollegium des Bezirksschulrates und vom Kollegium des Landesschulrates Besetzungsvorschläge einzuholen; vor Besetzung der schulfesten Stellen an Berufsschulen sind vom Kollegium des Landesschulrates Besetzungsvorschläge einzuholen;
-- d) vor Entscheidung betreffend neuerliche Ausschreibung von schulfesten Stellen an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen ist vom Kollegium des Bezirksschulrates ein Vorschlag einzuholen; dem Landesschulrat ist Gelegenheit zur Stellungnahme zu geben. Hinsichtlich der schulfesten Stellen an Berufsschulen ist vom Kollegium des Landesschulrates ein Vorschlag einzuholen;
-- e) vor Bewilligung des Diensttausches zwischen Inhabernschulfester Stellen an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen sind die Kollegien der betroffenen Bezirksschulräte und das Kollegium des Landesschulrates zu hören. Hinsichtlich des Diensttausches zwischen Inhabern schulfester Stellen an Berufsschulen ist das Kollegium des Landesschulrates zu hören;
-- f) vor Ausübung des Gnadenrechtes ist hinsichtlich der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge dem Bezirksschulrat Gelegenheit zur Stellungnahme zu geben. Hinsichtlich der Landeslehrer für Berufsschulen ist dem Landesschulrat Gelegenheit zur Stellungnahme zu geben.
+- c) vor Entscheidung betreffend neuerliche Ausschreibung von schulfesten Stellen an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen ist vom Kollegium des Bezirksschulrates ein Vorschlag einzuholen; dem Landesschulrat ist Gelegenheit zur Stellungnahme zu geben. Hinsichtlich der schulfesten Stellen an Berufsschulen ist vom Kollegium des Landesschulrates ein Vorschlag einzuholen;
+- d) vor Bewilligung des Diensttausches zwischen Inhabernschulfester Stellen an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen sind die Kollegien der betroffenen Bezirksschulräte und das Kollegium des Landesschulrates zu hören. Hinsichtlich des Diensttausches zwischen Inhabern schulfester Stellen an Berufsschulen ist das Kollegium des Landesschulrates zu hören;
+- e) vor Ausübung des Gnadenrechtes ist hinsichtlich der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge dem Bezirksschulrat Gelegenheit zur Stellungnahme zu geben. Hinsichtlich der Landeslehrer für Berufsschulen ist dem Landesschulrat Gelegenheit zur Stellungnahme zu geben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12005318","since":"1995-10-11"} -->
+<!-- {"label":"§ 3","id":"LBG40007392","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 3**
 **Kollegium des Landesschulrates**
@@ -52,7 +51,7 @@ Dem Kollegium des Landesschulrates obliegt
 - e) die Stellungnahme zur Bewilligung des Diensttausches zwischen Inhabern schulfester Stellen an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Lehrgängen und an Berufsschulen gemäß § 20 Landeslehrer- Dienstrechtsgesetz 1984;
 - f) die Versetzung von Inhabern schulfester Stellen gemäß § 25 Z 2 bis 4 Landeslehrer-Dienstrechtsgesetz 1984;
 - g) die Erstattung von Vorschlägen für die Betrauung mit der Leitung einer Berufsschule gemäß § 27 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984;
-- h) die Erstattung von Vorschlägen zur Bestellung eines Stellvertreters des Leiters einer Berufsschule gemäß § 52 Abs. 8 Landeslehrer-Dienstrechtsgesetz 1984, ausgenommen im Falle der Errichtung einer Berufsschule;
+- h) die Erstattung von Vorschlägen zur Bestellung eines Stellvertreters des Leiters einer Berufsschule gemäß § 52 Abs. 11 Landeslehrer-Dienstrechtsgesetz 1984, ausgenommen im Falle der Errichtung einer Berufsschule;
 - i) die Kündigung provisorischer Dienstverhältnisse gemäß § 9 Abs. 4 Z 4 Landeslehrer-Dienstrechtsgesetz 1984;
 - j) die Antragstellung betreffend Verleihung von Amtstiteln gemäß § 55 Landeslehrer-Dienstrechtsgesetz 1984, Berufstiteln und Ehrenzeichen für Landeslehrer für Berufsschulen.
 
@@ -87,17 +86,18 @@ Dem Bezirksschulrat obliegt hinsichtlich der Volks-, Haupt- und Sonderschulen so
 - g) die Gewährung einer Pflegefreistellung gemäß § 59 Landeslehrer-Dienstrechtsgesetz 1984.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40001734","since":"2001-12-20","amended_by":"LGBl. Nr. 61/2001"} -->
+<!-- {"label":"§ 6","id":"LBG40007393","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 6**
 **Landesschulrat**
 Dem Landesschulrat obliegt die Durchführung der nicht in den §§ 2 bis 5 angeführten Maßnahmen, insbesondere
 - a) die Versetzung eines Landeslehrers von einem Verwaltungsbezirk in den anderen (§ 19 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984) nach Anhörung der Kollegien der betroffenen Bezirksschulräte;
-- b) die Betrauung mit der Leitung einer Schule gemäß § 27 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984, und zwar hinsichtlich der Volks-, Haupt- und Sonderschulen sowie der Polytechnischen Lehrgänge über Vorschlag des Kollegiums des zuständigen Bezirksschulrates und hinsichtlich der Berufsschulen über Vorschlag des Kollegiums des Landesschulrates;
+- b) die Betrauung mit der Leitung einer Schule gemäß § 27 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984, und zwar hinsichtlich der Volks-, Haupt- und Sonderschulen sowie der Polytechnischen Schulen über Vorschlag des Kollegiums des zuständigen Bezirksschulrates und hinsichtlich der Berufsschulen über Vorschlag des Kollegiums des Landesschulrates;
 - c) die Verleihung von Amtstiteln gemäß § 55 Abs. 2
-Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verleihung von Berufstiteln und Ehrenzeichen für Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge über Vorschlag des Kollegiums des zuständigen Bezirksschulrates und hinsichtlich der Berufsschullehrer über Vorschlag des Kollegiums des Landesschulrates;
+Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verleihung von Berufstiteln und Ehrenzeichen für Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen über Vorschlag des Kollegiums des zuständigen Bezirksschulrates und hinsichtlich der Berufsschullehrer über Vorschlag des Kollegiums des Landesschulrates;
 - d) die Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984;
-- e) die Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984.
+- e) die Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984;
+- f) die Verleihung von schulfesten Stellen gemäß § 26 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984 mit den damit verbundenen Ernennungen auf eine andere Planstelle gemäß § 8 Landeslehrer-Dienstrechtsgesetz 1984. Der Landesschulrat kann eine schulfeste Stelle an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Schulen nur an eine Bewerberin oder einen Bewerber verleihen, die oder der im Besetzungsvorschlag des Kollegiums des Bezirksschulrates und im Besetzungsvorschlag des Kollegiums des Landesschulrates aufscheint. Eine schulfeste Stelle an Berufschulen kann er nur an eine Bewerberin oder einen Bewerber verleihen, die oder der im Besetzungsvorschlag des Kollegiums des Landesschulrates aufscheint.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12005322","since":"1995-10-11"} -->
@@ -109,15 +109,15 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 (3) In Angelegenheiten dieses Gesetzes ist gegenüber dem Bezirksschulrat der Landesschulrat und gegenüber diesem die Landesregierung die sachlich in Betracht kommende Oberbehörde.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12005320","since":"1995-10-11"} -->
+<!-- {"label":"§ 8","id":"LBG40007395","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 8**
 **Leistungsfeststellungskommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Vornahme der Leistungsfeststellung gemäß §§ 61 ff Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge ist bei jedem Bezirksschulrat eine Leistungsfeststellungskommission einzurichten.
+(1) Zur Vornahme der Leistungsfeststellung gemäß §§ 61 ff Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen ist bei jedem Bezirksschulrat eine Leistungsfeststellungskommission einzurichten.
 (2) Der Leistungsfeststellungskommission gehören an:
 - a) der Vorsitzende des Bezirksschulrates oder sein Vertreter in der Bezirksverwaltungsbehörde als Vorsitzender;
 - b) der Bezirksschulinspektor;
-- c) vier Vertreter der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge.
+- c) vier Vertreter der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen.
 (3) Der Leistungsfeststellungskommission beim Bezirksschulrat in Städten mit eigenem Statut gehört außerdem der Amtsdirektor des Bezirksschulrates an, der im Falle der Verhinderung des Vorsitzenden des Bezirksschulrates den Vorsitz führt.
 (4) Bei der Leistungsfeststellung eines Landeslehrers, der in einer Schulklasse mit kroatischer Unterrichts- sprache wirkt, ist der Leistungsfeststellungskommission der Schulinspektor für das kroatische Schulwesen als stimmberechtigtes Mitglied beizuziehen.
 (5) Bei der Leistungsfeststellung eines Landeslehrers, der in einer Schulklasse mit ungarischer Unterrichtssprache wirkt, ist der Leistungsfeststellungskommission ein vom Landesschulrat bestellter Vertreter aus dem Kreise jener Landeslehrer, die in Klassen mit ungarischer Unterrichtssprache unterrichten, als stimmberechtigtes Mitglied beizuziehen.
@@ -134,16 +134,16 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 - c) vier Vertreter der Landeslehrer für Berufsschulen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12005324","since":"1995-10-11"} -->
+<!-- {"label":"§ 10","id":"LBG40007396","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 10**
 **Leistungsfeststellungsoberkommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Entscheidung über Berufungen gegen die Leistungsfeststellung einer Leistungsfeststellungskommission für Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge gemäß § 67 Landeslehrer-Dienstrechtsgesetz 1984 in oberster Instanz ist beim Landesschulrat eine Leistungsfeststellungsoberkommission einzurichten.
+(1) Zur Entscheidung über Berufungen gegen die Leistungsfeststellung einer Leistungsfeststellungskommission für Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen gemäß § 67 Landeslehrer-Dienstrechtsgesetz 1984 in oberster Instanz ist beim Landesschulrat eine Leistungsfeststellungsoberkommission einzurichten.
 (2) Der Leistungsfeststellungsoberkommission gehören an:
 - a) der Präsident des Landesschulrates oder in seiner Vertretung der Amtsdirektor des Landesschulrates als Vorsitzender;
 - b) der Landesschulinspektor für allgemeinbildende Pflichtschulen;
 - c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) zwei Vertreter der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge.
+- d) zwei Vertreter der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen.
 (3) Wenn es sich um einen Landeslehrer handelt, der in einer Schulklasse mit kroatischer oder ungarischer Unterrichtssprache wirkt, ist der Leistungsfeststellungsoberkommission ein vom Landesschulrat bestellter Vertreter aus dem Kreise jener Landeslehrer, die in Klassen mit kroatischer oder ungarischer Unterrichtssprache unterrichten, als stimmberechtigtes Mitglied beizuziehen.
 
 ## § 11
@@ -159,17 +159,17 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 - d) zwei Vertreter der Landeslehrer für Berufsschulen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12005326","since":"1995-10-11"} -->
+<!-- {"label":"§ 12","id":"LBG40007397","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 12**
 **Disziplinarkommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Ahndung von Dienstpflichtverletzungen gemäß § 69 Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge - mit Ausnahme der Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer- Dienstrechtsgesetz 1984 und der Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984
+(1) Zur Ahndung von Dienstpflichtverletzungen gemäß § 69 Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen - mit Ausnahme der Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer- Dienstrechtsgesetz 1984 und der Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984
 - ist beim Landesschulrat eine Disziplinarkommission einzurichten.
 (2) Der Disziplinarkommission gehören an:
 - a) der Amtsdirektor des Landesschulrates oder sein Vertreter im Amte als Vorsitzender;
 - b) ein vom Landesschulrat aus dem Kreise der Bezirksschulinspektoren bestelltes Mitglied oder dessen in gleicher Weise bestellter Vertreter;
 - c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) vier Vertreter der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge.
+- d) vier Vertreter der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen.
 (3) Zur Vertretung der durch eine Pflichtwidrigkeit verletzten dienstlichen Interessen sind vom Landeshauptmann ein rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung als Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 13
@@ -186,16 +186,16 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 (3) Zur Vertretung der durch eine Pflichtwidrigkeit verletzten dienstlichen Interessen sind vom Landeshauptmann ein rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung als Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12005328","since":"1995-10-11"} -->
+<!-- {"label":"§ 14","id":"LBG40007398","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 14**
 **Disziplinaroberkommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge in oberster Instanz ist beim Landesschulrat eine Disziplinaroberkommission einzurichten.
+(1) Zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen in oberster Instanz ist beim Landesschulrat eine Disziplinaroberkommission einzurichten.
 (2) Der Disziplinaroberkommission gehören an:
 - a) der Landeshauptmann oder in seiner Vertretung der Leiter der mit den Angelegenheiten der allgemein-bildenden Pflichtschulen betrauten Abteilung des Amtes der Landesregierung als Vorsitzender;
 - b) der Landesschulinspektor für allgemeinbildende Pflichtschulen;
 - c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) zwei Vertreter der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge.
+- d) zwei Vertreter der Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Schulen.
 (3) Der Landeshauptmann hat einen rechtskundigen Beamten des Amtes des Landesschulrates oder des Amtes der Landesregierung als Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 15
@@ -227,8 +227,9 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 (9) Wenn es sich um die Leistungsfeststellung oder ein Disziplinarverfahren eines als Landeslehrer angestellten Religionslehrers handelt, steht der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft das Recht zu, anstelle eines durch das Los auszuscheidenden Vertreters der Landeslehrer einen eigenen Vertreter als Mitglied zu entsenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12005331","since":"1995-10-11"} -->
+<!-- {"label":"§ 17","id":"LBG40007394","since":"2006-12-12","amended_by":"LGBl. Nr. 60/2006"} -->
 
 **§ 17**
-**Schlußbestimmungen**
-Mit dem Wirksamwerden dieses Gesetzes tritt das Gesetz vom 12. März 1986 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen im Burgenland (Burgenländisches Landeslehrer-Diensthoheitsgesetz 1986 - Bgld. LDHG 1986), LGBl. Nr. 37, in der Fassung LGBl. Nr. 16/1988 und 44/1992 außer Kraft.
+**Inkrafttreten, Verweise, Außerkrafttreten**
+(1) Mit dem Wirksamwerden dieses Gesetzes tritt das Gesetz vom 12. März 1986 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen im Burgenland (Burgenländisches Landeslehrer-Diensthoheitsgesetz 1986 - Bgld. LDHG 1986), LGBl. Nr. 37, in der Fassung LGBl. Nr. 16/1988 und 44/1992 außer Kraft.
+(2) Soweit in diesem Gesetz auf das Landeslehrer-Dienstrechtsgesetz 1984 verwiesen wird, ist das Landeslehrer-Dienstrechtsgesetz 1984, BGBl. Nr. 302, zuletzt geändert durch das Gesetz BGBl. I Nr. 117/2006, anzuwenden.
