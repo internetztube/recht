@@ -35,12 +35,13 @@ language_status: "official"
 § 3. Meldungen zu einem Bilanzstichtag vor dem 1. Jänner 1995 sind nach der Reservenmeldungsverordnung, BGBl. Nr. 797/1993, in der Fassung der Kundmachung BGBl. Nr. 917/1993 zu erstatten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40024658","since":"2002-01-01","amended_by":"BGBl. II Nr. 385/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40085419","since":"2006-12-13","amended_by":"BGBl. II Nr. 469/2006"} -->
 
 §4. (1) Diese Verordnung tritt mit 1.Jänner 1995 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Reservenmeldungsverordnung, BGBl. Nr.797/1993, außer Kraft.
 (2) §1 Abs.1 in der Fassung der Verordnung BGBl.II Nr.395/1998 tritt am 1.Juli 1999 in Kraft und ist auf die Meldung zu einem nach dem 30.Juni 1999 endenden Geschäftsjahr anzuwenden.
 (3) Die Anlage in der Fassung der Verordnung BGBl.II Nr.395/1998 tritt mit 1.Jänner 1999 in Kraft und ist auf die Meldung zu einem nach dem 31.Dezember 1998 endenden Geschäftsjahr anzuwenden.
 (4) Diese Verordnung tritt (Anm.: idF BGBl.II Nr.385/2001) mit 1.Jänner 2002 in Kraft und ist auf Meldungen zu einem nach dem 31.Dezember 2001 endenden Geschäftsjahr anzuwenden.
+(5) §1 Abs.1 und die Anlage in der Fassung der Verordnung BGBl.II Nr.469/2006 treten mit 1.Jänner 2008 in Kraft und sind auf Meldungen zu einem ab dem 31.Dezember 2007 endenden Geschäftsjahr anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40024660","since":"2002-01-01","amended_by":"BGBl. II Nr. 385/2001"} -->
