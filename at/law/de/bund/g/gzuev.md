@@ -1,0 +1,1554 @@
+---
+title: "Gewässerzustandsüberwachungsverordnung"
+short: "GZÜV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 479/2006"
+source_id: "20005172"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gewässerzustandsüberwachungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40085567","since":"2006-12-22"} -->
+
+**1. Teil**
+**Allgemeine Bestimmungen**
+**Ziel**
+§ 1. Ziel dieser Verordnung ist die fachliche Konkretisierung der Grundsätze der Überwachung für die Erhebung des Zustandes der Gewässer gemäß §§ 59c bis 59f WRG 1959, indem
+- 1. Kriterien für die Messstellenerrichtung, die zu überwachenden Parameter, die Zeiträume und die Frequenz der Messungen,
+- 2. Methoden und Verfahren für die Probenahme und -analyse sowie für die Auswertung der Messdaten und
+- 3. Vorgaben für die Datenverarbeitung und -übermittlung festgelegt werden.
+Die daraus erzielten Messergebnisse sind die Basis für die Zustandsbeurteilung der Wasserkörper.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40085568","since":"2006-12-22"} -->
+
+**Überwachungsprogramme**
+§ 2. (1) Zur Überwachung des Zustands der Gewässer sind für jeden Zeitraum, für den ein Nationaler Gewässerbewirtschaftungsplan (§ 55c) erlassen wird, Überwachungsprogramme für die überblicksweise und die operative Überwachung (§ 59d WRG 1959) zu erstellen. Die Überwachungsprogramme bilden gemeinsam mit den zu erstellenden Belastungsregistern (§§ 59, 59a WRG 1959) und der Analyse der Eigenschaften (§ 59 WRG 1959) wesentliche Instrumente der wasserwirtschaftlichen Planung, um Aussagen zur Zustandsbeurteilung der Gewässer und Informationen für die Erlassung von Maßnahmenprogrammen sowie deren Wirksamkeit zu erhalten.
+(2) Zur Unterstützung der überblicksweisen und operativen Überwachung können auch zeitlich begrenzte weitere Sondermessprogramme eingesetzt werden.
+(3) Überwachungsprogramme sind regelmäßig zu überprüfen und erforderlichenfalls anzupassen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40085569","since":"2006-12-22"} -->
+
+**Geltungsbereich**
+§ 3. Diese Verordnung gilt
+- 1. für alle Oberflächenwasserkörper (§ 30a Abs. 3 Z 1 WRG 1959) einschließlich erheblich veränderter und künstlicher Oberflächenwasserkörper (§ 30b Abs. 3 Z 1 und 2 WRG 1959) sowie
+- 2. für die in Anlage 13 festgelegten Grundwasserkörper bzw. Gruppen von Grundwasserkörpern.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40085570","since":"2006-12-22"} -->
+
+**Allgemeine Begriffsbestimmungen**
+§4. Im Sinne dieser Verordnung gilt als:
+- 1. Beobachtungszyklus: Ein Überwachungszeitraum, der eine überblicksweise Überwachung und erforderlichenfalls eine operative Überwachung umfasst.
+- 2. Erstbeobachtung: Ein Untersuchungsprogramm im Rahmen der überblicksweisen Überwachung. Dieses umfasst für Oberflächengewässer Parameter kennzeichnend für alle physikalischen und chemischen, biologischen und hydromorphologischen Qualitätskomponenten sowie Schadstoffe inklusive jener der Liste prioritärer Stoffe, und für Grundwasser alle physikalischen und chemischen Parameter.
+- 3. Fließgewässer: Ein natürlich vorkommendes, in natürlich entstandenen oder künstlich hergestellten Eintiefungen ständig oder zeitweilig mit gleichgerichtetem Gefälle auf der Landoberfläche fließendes Wasser einschließlich Gewässerbett (Sohle, Ufer usw.) und pflanzlichen und tierischen Lebensgemeinschaften.
+- 4. Grundwasser: Unterirdisches Wasser, das die Hohlräume der Erdrinde zusammenhängend ausfüllt, unter gleichem oder größerem Druck steht, als er in der Atmosphäre herrscht, und dessen Bewegung durch die Schwerkraft und Reibungskräfte bestimmt wird.
+- 5. Messstelle: Eine örtlich festgelegte Stelle, an der nach den jeweiligen Erfordernissen der Methoden Proben aus Fließgewässern, Seen oder dem Grundwasser entnommen werden.
+- 6. See: Ein stehendes Gewässer mit oder ohne Zu- und Abfluss durch Fließgewässer.
+- 7. Sondermessprogramm: Ein zeitlich begrenztes Untersuchungsvorhaben zur Unterstützung der überblicksweisen oder operativen Überwachung, das der österreichweiten, regionalen oder gewässerbezogenen Klärung spezieller Fragestellungen, erforderlichenfalls unter Verkürzung der Intervalle zwischen den Beobachtungen, dient.
+- 8. Überwachungsfrequenz: Die Anzahl der Probennahmen in einem Jahr.
+- 9. Überwachungszeitraum: Die Anzahl der Jahre, während derer Probennahmen mit einer bestimmten Überwachungsfrequenz stattfinden.
+- 10. Wiederholungsbeobachtung: Ein nach Abschluss der Erstbeobachtung zu wiederholendes Untersuchungsprogramm mit reduziertem Parameterumfang oder herabgesetzter Überwachungsfrequenz.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40085571","since":"2006-12-22"} -->
+
+**2. Teil**
+**Überwachung des ökologischen und chemischen Zustandes der Oberflächengewässer**
+**Anforderungen**
+§ 5. Die Überwachung des ökologischen und chemischen Zustandes der Oberflächengewässer erfolgt während eines Beobachtungszyklus von sechs Jahren durch eine überblicksweise und erforderlichenfalls eine operative Überwachung. Der Beobachtungszyklus für den ersten Nationalen Gewässerbewirtschaftungsplan endet spätestens mit 22. Dezember 2012.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40085572","since":"2006-12-22"} -->
+
+**Besondere Begriffsbestimmungen**
+§ 6. Im Sinne dieses Teils der Verordnung gilt als:
+- 1. Belastungsgruppe: Eine Gruppe von Wasserkörpern eines bestimmten Fließgewässertyps, die eine bestimmte hydromorphologische Belastungskombination oder eine bestimmte diffuse stoffliche Belastung aufweisen.
+- 2. Epilimnion: Die oberste Schicht im sommerlich geschichteten See, die sich durch wärmere Temperatur von den tieferen Schichten abgrenzt.
+- 3. Erhebung: Messung und Aufzeichnung von hydromorphologischen Parametern im Freiland und Auswertung nach den vorgegebenen Methodenrichtlinien.
+- 4. Gewässertyp: Typen von Gewässern, die sich hinsichtlich der Bioregion, in welche das österreichische Bundesgebiet unterteilt ist, und hinsichtlich weiterer für die Ausprägung der Biozönosen relevanten abiotischen Kriterien unterscheiden.
+- 5. Gruppierung: Die Auswahl und Zusammenfassung einer repräsentativen Anzahl von Oberflächenwasserkörpern aus jeder Belastungsgruppe, die für die Gesamtauswirkungen der diffusen stofflichen oder hydromorphologischen Belastung auf alle Wasserkörper der Gruppe kennzeichnend sind. Das Ergebnis der beobachteten Wasserkörper ist auf die anderen Wasserkörper der Belastungsgruppe umzulegen.
+- 6. Hydromorphologische Belastung: Morphologische Veränderungen, Ausleitungen (Restwasser), Schwall (Schwellbetrieb), Kontinuumsunterbrechungen (durch Querbauwerke) und Stau.
+- 7. Hydromorphologische Belastungskombination: Eine Kombination aus mehreren hydromorphologischen Belastungen, die in einem Wasserkörper vorhanden sind.
+- 8. Hypolimnion: Die unterste und während der sommerlichen Schichtung kälteste Schicht im See.
+- 9. Indikative Aussagekraft eines biologischen Qualitätselements: Die Eignung eines Qualitätselements für die Bewertung des Einflusses einer bestimmten Belastung auf den ökologischen Zustand. Starke Indikatoren reagieren auf die ermittelten Belastungen am empfindlichsten.
+- 10. Messstelle für die Überwachung des chemischen und ökologischen Zustands von Oberflächengewässern: Eine örtlich festgelegte Stelle im Sinne von § 4 Z 5, an der nach den jeweiligen Erfordernissen der Methoden Proben aus Fließgewässern und Seen entnommen werden. Die Messstelle ist ein über Koordinaten charakterisierter Bereich im Wasserkörper, dessen Ausdehnung sich aus den Anforderungen der verschiedenen Erhebungsmethoden ergibt.
+- 11. Metalimnion: Eine Sprungschicht im See, die das wärmere Epilimnion in der sommerlichern Schichtung vom kälteren Hypolimnion trennt.
+- 12. Nicht-synthetischer Schadstoff: Ein Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959, der nicht nur auf Grund anthropogener Tätigkeiten, sondern in erheblichem Umfang auch durch natürliche Einträge auf Grund der geologisch-lithologischen Beschaffenheit des Bodens in Gewässer gelangen kann.
+- 13. Prioritäre Stoffe: Stoffe gemäß § 30a Abs. 3 Z 8 WRG 1959.
+- 14. Referenzmessstelle: Messstellen in Wasserkörpern, die dem sehr guten Zustand entsprechen.
+- 15. Repräsentativität von Messstellen: Die räumliche Festlegung von Messstellen in einem Wasserkörper, welche definierten Kriterien folgt, wodurch mit den erhobenen Daten der chemische und ökologische Zustand des gesamten Wasserkörpers bewertet werden kann. Dazu können auch mehrere repräsentative Messstellen in einem Wasserkörper notwendig sein.
+- 16. Synthetischer Schadstoff: Ein Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959, der ausschließlich oder überwiegend auf Grund anthropogener Tätigkeiten in Gewässer gelangen kann.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40085573","since":"2006-12-22"} -->
+
+**1. Hauptstück**
+**Fließgewässer**
+**1. Abschnitt**
+**Überblicksweise Überwachung**
+**Messstellenerrichtung**
+§ 7. (1) Zur Erreichung der in § 59e Abs. 1 WRG 1959 festgelegten Ziele ist eine überblicksweise Überwachung des ökologischen und chemischen Zustands von Fließgewässern durchzuführen. Dafür sind an einer ausreichenden Zahl von Oberflächenwasserkörpern Messstellen zu errichten, die eine Bewertung des Gesamtzustandes der Fließgewässer in jedem Planungsraum der Flussgebietseinheit gewährleisten. Die Messstellen sind auszuwählen
+- 1. an Stellen, an denen der Abfluss bezogen auf den gesamten Planungsraum bzw. auf die Flussgebietseinheit bedeutend ist;
+das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist;
+- 2. an Stellen in bedeutenden grenzüberschreitenden Oberflächenwasserkörpern;
+- 3. an Stellen in bedeutenden Oberflächenwasserkörpern, die der kontinuierlichen Dokumentation des Gewässerzustandes dienen, einschließlich solcher, die die für den jeweiligen Planungsraum typischen Nutzungsbereiche abbilden;
+- 4. an Stellen, die entsprechend der Entscheidung 77/795/EWG über den Informationsaustausch ausgewiesen wurden;
+- 5. an Stellen in Fließgewässern, die nur sehr geringfügig von anthropogenen Aktivitäten beeinflusst sind und auf Grund ihrer empfindlichen Biozönosen Informationen über langfristige Veränderungen der natürlichen Gegebenheiten bereitstellen (Referenzmessstellen).
+(2) Bei der Wahl des Standortes einer Messstelle ist auf die örtlichen Gegebenheiten (hinsichtlich Zugänglichkeit und Sicherheitserfordernissen im Zuge der Probenahme), auf dessen Eignung für die Entnahme repräsentativer Proben für die physikalische, chemische und biologische Untersuchung und auf bereits vorhandene Messstellen mit verfügbaren Langzeitdaten Rücksicht zu nehmen.
+(3) Die Anzahl und der örtliche Bereich der Messstellen der überblicksweisen Überwachung werden in Anlage 1 festgelegt. Im Hinblick auf den in § 8 festgelegten Parameterumfang werden die Messstellen wie folgt differenziert:
+- 1. Überblicksmessstellen Ü1 – Messstellen mit übergeordneter Bedeutung gemäß Abs. 1 Z 1 bis 4;
+- 2. Überblicksmessstellen Ü2 – Referenzstellen gemäß Abs. 1 Z 5;
+- 3. Überblicksmessstellen Ü3 – sonstige Messstellen gemäß Abs. 1 Z 1 und 3.
+(4) Die Eignung des Messnetzes der überblicksweisen Überwachung zur Erfüllung der Aufgaben gemäß § 59e WRG 1959 ist im Hinblick auf Abs. 1 zumindest alle sechs Jahre, erstmals bis spätestens 22. Dezember 2012, zu überprüfen und allenfalls zu ergänzen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40085574","since":"2006-12-22"} -->
+
+**Parameterumfang, Zeitraum und Frequenz der Überwachung**
+§8. (1) Der Zeitraum für die überblicksweise Überwachung dauert sechs Jahre und umfasst
+- 1. für alle Überblicksmessstellen eine Erstbeobachtung für den Zeitraum eines Jahres und
+- 2. für die Überblicksmessstellen Ü1 und Ü3 eine Wiederholungsbeobachtung für den Zeitraum der darauf folgenden fünf Jahre.
+(2) Die Erstbeobachtung hat alle in den Tabellen 2.1.1. bis 2.1.3. der Anlage 2 (Anm.: Anlage nicht darstellbar) genannten Parameter, die kennzeichnend für die physikalischen, chemischen, biologischen und hydromorphologischen Qualitätskomponenten sind, zu umfassen.
+(3) Die Erstbeobachtung hat außerdem synthetische Schadstoffe einschließlich der Liste prioritärer Stoffe zu enthalten. Die zu überwachenden Schadstoffe sind für jede Überblicksmessstelle im Einzelnen wie folgt auszuwählen:
+- 1. An den Überblicksmessstellen Ü1 sind alle in Tabelle 2.1.4. der Anlage 2 genannten synthetischen Schadstoffe der Liste prioritärer Stoffe sowie alle sonstigen für das jeweilige Flusseinzugsgebiet relevanten synthetischen Schadstoffe zu überwachen.
+- 2. An den Überblicksmessstellen Ü2 und Ü3 werden jene prioritären Stoffe der Tabelle 2.1.4. der Anlage 2 überwacht, die im Einzugsbereich der jeweiligen Messstelle eingeleitet werden. Die Schadstoffauswahl erfolgt hierbei auf Basis der Überwachungsergebnisse der Überblicksmessstellen Ü1. Kommt es für einen Schadstoff der Liste prioritärer Stoffe an einer Überblicksmessstelle Ü1 zu einer Überschreitung des Schwellenwertes, ist dieser Schadstoff an allen weiteren im unmittelbaren Einzugsbereich dieser Messstelle liegenden Überblicksmessstellen zu beobachten. Eine Überschreitung ist dann gegeben, wenn der Jahresmittelwert eines prioritären Stoffes über 20% des in der Qualitätszielverordnung Chemie Oberflächengewässer, BGBl.II Nr.96/2006, in der jeweils geltenden Fassung, festgelegten Qualitätsziels liegt. Zusätzlich sind für die Schadstoffauswahl die Informationen aus dem Emissionsregister zu berücksichtigen.
+- 3. Von den in Tabelle 2.1.4. der Anlage 2 genannten sonstigen Schadstoffen werden an den Überblicksmessstellen Ü2 und Ü3 jene beobachtet, die in signifikanten Mengen eingeleitet werden. Dies sind jene Schadstoffe, die bewirken, dass durch ihr Vorhandensein für einen Wasserkörper gemäß den Ergebnissen der Ist-Bestandsanalyse ein Risiko für die Nichterreichung des jeweiligen Qualitätsziels besteht.
+(4) An den Überblicksmessstellen Ü1 und Ü3 ist eine Wiederholungsbeobachtung durchzuführen, welche die in den Tabellen 2.1.1. bis 2.1.3. der Anlage 2 angeführten Parameter umfasst. Einzelne Parameter der Parameterblöcke Metalle (Tabelle 2.1.2.) und Biologie und Hydromorphologie (Tabelle 2.1.3.) können entfallen, wenn sich aus der Erstbeobachtung ausreichende Informationen ergeben haben und keine Änderungen zu erwarten sind.
+(5) Die Überwachungsfrequenzen der Erstbeobachtung sowie der Wiederholungsbeobachtungen für die einzelnen Qualitätselemente ergeben sich aus Anlage 2. Für die Ermittlung von Frachten kann an Messstellen mit größerem Einzugsgebiet eine Erhöhung der Überwachungsfrequenz vorgenommen werden.
+(6) Die Häufigkeit der Wiederholungsbeobachtungen kann sowohl hinsichtlich des Überwachungszeitraums als auch hinsichtlich der Überwachungsfrequenz verringert werden, wenn dadurch die Aussagekraft der Beobachtungen nicht beeinträchtigt wird.
+(7) Nach Beendigung eines Beobachtungszyklus ist mit der Erstbeobachtung ein neuer Beobachtungszyklus zu beginnen. Bei Parametern aus dem Parameterblock Synthetische Schadstoffe kann die Erstbeobachtung bereits zwei Jahre vor Beginn des Beobachtungszyklus stattfinden. Die Ergebnisse gelten als Teil dieses kommenden Beobachtungszyklus. Die Erstbeobachtung kann unter den in §59e Abs.2 Z3 WRG1959 genannten Voraussetzungen für einen Beobachtungszyklus entfallen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40085575","since":"2006-12-22"} -->
+
+**Methodik**
+§9. (1) Die Probenahme zur Überwachung der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben des Abschnittes I der Anlage 3 vorzunehmen.
+(2) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben des Abschnittes II der Anlage 3 vorzunehmen.
+(3) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter hat, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz1993, BGBl. Nr.156/1994, in der Fassung BGBl.I Nr.164/2005, Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die in Abschnitt III der Anlage 3 angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
+(4) Ergibt sich auf Grund nicht vorhersehbarer äußerer Umstände oder auf Grund aufgetretener systematischer Messfehler, dass bei der Überwachung der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter bis zu zwei Messwerte einer Messreihe für die Bewertung des Oberflächengewässers nicht herangezogen werden können, kann die Bewertung auch auf Grund der übrigen Messwerte erfolgen, falls diese Messwerte die erwartbaren Belastungen des Oberflächengewässers erfassen. Ist dies nicht der Fall, sind die vorliegenden Messwerte zu verwerfen und ist die Überwachung zu wiederholen.
+(5) Die Probenahme, die Wahl des Beprobungszeitraumes, die Auswertung der biologischen Qualitätselemente sowie die Überwachung der hydromorphologischen Qualitätskomponenten haben entsprechend jener Methode zu erfolgen, welche für das jeweilige Qualitätselement in Anlage 4 festgelegt ist.
+(6) Die Prüfung, ob ein Messergebnis eines biologischen Qualitätselementes gültig ist, erfolgt gemäß Anlage 5. Hierbei werden natürliche Variabilitätsfaktoren und anthropogene Einflussquellen berücksichtigt. Liegt ein ungültiges Messergebnis vor, ist die jeweilige Messung zu wiederholen.
+(7) Die Probenahme und Analyse der biologischen Qualitätselemente haben, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz1993 Befugten, der laufend ein Qualitätssicherungssystem betreibt, zu erfolgen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40085576","since":"2006-12-22"} -->
+
+**2. Abschnitt**
+**Operative Überwachung**
+**Messstellenerrichtung**
+§ 10. (1) Zur Erreichung der in § 59f Abs. 1 WRG 1959 festgelegten Ziele sind Messstellen in jenen Wasserkörpern oder Gruppen von Wasserkörpern zu errichten,
+- 1. bei denen im Rahmen der Ist-Bestandsanalyse oder auf Grund der überblicksweisen Überwachung festgestellt wurde, dass sie möglicherweise die geltenden Umweltziele gemäß § 30a und § 30d WRG 1959 nicht erfüllen oder
+- 2. in denen auf Grund des Nationalen Gewässerbewirtschaftungsplanes oder anderer wasserwirtschaftlicher Planungen eine oder mehrere Maßnahmen zur Verbesserung des Zustandes gesetzt worden sind oder
+- 3. in welche Stoffe der Liste prioritärer Stoffe eingeleitet werden oder
+- 4. an denen der Gewässerzustand im Hinblick auf bilaterale Verpflichtungen zu überwachen ist.
+(2) Messstellen sind so zu errichten, dass sie im Hinblick auf die Belastung des Wasserkörpers repräsentativ für die Bestimmung des Zustandes sind.
+(3) Zur Bestimmung des Zustandes jener Wasserkörper, die auf Grund einer signifikanten stofflichen Belastung aus Punktquellen oder diffusen Quellen das Umweltziel möglicherweise nicht erreichen oder bei denen auf Grund einer solchen Belastung Maßnahmen gesetzt wurden oder in die prioritäre Stoffe eingeleitet werden, sind Messstellen wie folgt zu errichten:
+- 1. Jeder Wasserkörper, der durch eine signifikante Belastung aus Punktquellen gefährdet ist, wird über eine Messstelle beobachtet.
+- 2. Es wird mindestens eine Messstelle am Ende des jeweiligen Wasserkörpers errichtet.
+- 3. In Wasserkörpern mit Seitenbacheinmündungen stromabwärts der letzten Belastungsquelle ist die Messstelle so zu legen, dass eine Bewertung des Ausmaßes und der Auswirkungen der Belastung möglich ist.
+- 4. Wasserkörper mit gleichartiger diffuser Belastung, die im gleichen Fließgewässertyp liegen, können derart gruppiert werden, dass nur jene Wasserkörper über mindestens eine Messstelle beobachtet werden, die eine Bewertung des Ausmaßes der Belastung sämtlicher betroffener Wasserkörper ermöglichen.
+(4) Zur Bestimmung des Zustandes jener Wasserkörper, die auf Grund einer hydromorphologischen Belastung das Umweltziel möglicherweise nicht erreichen, sind Messstellen wie folgt zu errichten:
+- 1. Die Festlegung der Anzahl und der Position der Messstellen für jeden Wasserkörper folgt bezogen auf die Belastung den in Anlage 6 festgelegten Kriterien.
+- 2. Bei mehreren verschiedenartigen hydromorphologischen Belastungen eines Wasserkörpers werden so viele Messstellen errichtet, wie sich durch die Summe der Messstellen für jede Einzelbelastung in Anlage 6 ergibt, wobei die Nutzung von Synergien anzustreben ist. Wenn die hydromorphologische Belastung mehrere hintereinander gelegene Wasserkörper in gleichartiger Weise betrifft, kann die Anzahl der Messstellen verringert werden.
+- 3. Wenn mehrere Wasserkörper eines bestimmten Fließgewässertyps die gleiche hydromorphologische Belastungskombination aufweisen, kann gruppiert werden. Dabei wird aus jeder Belastungsgruppe anhand der in Anlage 7 festgelegten Kriterien eine Anzahl von repräsentativen Wasserkörpern ausgewählt. Das Ergebnis dieser repräsentativen Wasserkörper wird auf alle Wasserkörper der Gruppe umgelegt.
+(5) Um den Zustand jener Wasserkörper zu bestimmen, bei denen auf Grund einer hydromorphologischen Belastung Maßnahmen zur Verbesserung des Zustandes gesetzt worden sind, sind Messstellen wie folgt zu errichten:
+- 1. Die Festlegung der Anzahl und der Position der Messstellen für jeden Wasserkörper folgt bezogen auf die Belastung den in Anlage 6 festgelegten Kriterien.
+- 2. Bei mehreren verschiedenartigen hydromorphologischen Belastungen eines Wasserkörpers werden so viele Messstellen errichtet, wie sich durch die Summe der Messstellen für jede Einzelbelastung aus Anlage 6 ergibt, wobei die Nutzung von Synergien anzustreben ist. Wenn die hydromorphologische Belastung mehrere hintereinander gelegene Wasserkörper in gleichartiger Weise betrifft, kann die Anzahl der Messstellen verringert werden.
+(6) Wird in den Fällen des Abs. 1 Z 1 bis 3 durch die operative Überwachung nachgewiesen, dass ein Wasserkörper die für ihn geltenden Umweltziele erfüllt, sind die entsprechenden Messstellen nicht weiter Teil des operativen Messnetzes. Wird durch die operative Überwachung nachgewiesen, dass der Wasserkörper den geltenden Umweltzielen nicht entspricht, sind diese Messstellen weiterhin Teil des operativen Messnetzes. An diesen werden jedoch solange keine Messungen vorgenommen, als keine Maßnahmen gesetzt werden. Nach Setzung von Maßnahmen werden an diesen Messstellen erneut entsprechend den Anforderungen der §§ 11 und 12 Messungen vorgenommen, um die Wirksamkeit der Maßnahmen überprüfen zu können.
+(7) Messstellen, die ausschließlich der Bestimmung des Gewässerzustandes im Hinblick auf bilaterale Verpflichtungen dienen, sind entsprechend den Beschlüssen der Grenzgewässerkommissionen zu errichten.
+(8) Weiters können Messstellen zur Überwachung des Gewässerzustandes an Oberflächenwasserkörpern eingerichtet werden, sofern sich deren Notwendigkeit aus gemeinschaftsrechtlichen oder darüber hinausgehenden internationalen Verpflichtungen ergibt.
+(9) Bei der Festlegung der Messstellen kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fachliche Vorschläge des Landeshauptmannes berücksichtigen.
+(10) Die Liste der Messstellen der operativen Überwachung wird vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in der jeweils aktuellen Fassung im Wasserinformationssystem Austria (WISA) (§ 59 WRG 1959) des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft veröffentlicht.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40085577","since":"2006-12-22"} -->
+
+**Parameterumfang, Zeitraum und Frequenz der Überwachung**
+§11. (1) Die operative Überwachung hat jene Parameter zu umfassen, die für die Belastung des Wasserkörpers kennzeichnend sind. Diese Parameter sind für jede Belastung in Anlage 8 festgelegt. Bei der Auswahl der zu überwachenden Parameter ist insbesondere zu beachten:
+- 1. Je nach stofflicher oder hydromorphologischer Belastung des Wasserkörpers sind jene biologischen Qualitätselemente zu überwachen, die gemäß Anlage 8 für die ermittelten Belastungen die höchste Aussagekraft haben.
+- 2. An Wasserkörpern mit einer stofflichen Belastung sind die prioritären Stoffe der Tabellen 2.1.2. und 2.1.4. der Anlage 2, die auf Grund der Ergebnisse der Ist-Bestandsanalyse in den Wasserkörper eingeleitet werden, sowie jene sonstigen synthetischen und nicht-synthetischen Schadstoffe der Tabellen 2.1.2. und 2.1.4. der Anlage 2, deren Vorhandensein ein Risiko der Nichterreichung des jeweiligen Qualitätsziels für den Wasserkörper darstellt, zu überwachen.
+- 3. An allen Wasserkörpern mit stofflichen Belastungen sind zusätzlich zu den Anforderungen, die sich aus Z1 und 2 ergeben, die Parameter des Parameterblocks physikalische und chemische Grundparameter (Tabelle 2.1.1. der Anlage 2) zu überwachen.
+(2) Ist auf Grund der Ergebnisse der an den nach Abs.1 ausgewählten Parametern durchgeführten operativen Überwachung der Zustand des Wasserkörpers (beispielsweise auf Grund erhöhter natürlicher Variabilität) nicht eindeutig bestimmbar, sind zur Schärfung des Ergebnisses zusätzliche biologische Qualitätselemente, die für die entsprechende Belastung in Anlage 8 festgelegt sind, zu überwachen.
+(3) Der Zeitraum der operativen Überwachung
+- 1. von solchen Wasserkörpern, bei denen ein Risiko der Nichterreichung des Qualitätsziels auf Grund der Belastung mit Schadstoffen besteht
+oder
+- 2. von solchen Wasserkörpern, bei denen nach der Setzung einer oder mehrerer Maßnahmen der Sanierungserfolg nachzuweisen ist,
+beträgt ein Jahr. Die Überwachungsfrequenz ergibt sich aus den Tabellen 2.1.1., 2.1.2 und 2.1.4. der Anlage 2.
+(4) Der Zeitraum der operativen Überwachung
+- 1. von solchen Wasserkörpern, bei denen ein Risiko der Nichterreichung des Qualitätsziels auf Grund einer stofflichen Belastung durch physikalische und chemische Parameter oder auf Grund einer hydromorphologischen Belastung besteht oder
+- 2. von solchen Wasserkörpern, bei denen nach der Setzung einer oder mehrerer Maßnahmen der Sanierungserfolg nachzuweisen ist,
+beträgt auf Grund der Abhängigkeit der Ergebnisse von der hohen Variabilität natürlicher Systeme und von nicht vorhersehbaren Ereignissen zwei Jahre. Die Überwachungsfrequenz ergibt sich aus den Tabellen 2.1.1. und 2.1.3. der Anlage 2.
+(5) Wird nach dem ersten Jahr der Überwachung die Erreichung des Umweltziels festgestellt, kann von einer weiteren Überwachung in dem darauf folgenden Jahr abgesehen werden.
+(6) Die operative Überwachung im Hinblick auf bilaterale Verpflichtungen hat jene Zeiträume, Frequenzen und Parameter zu umfassen, die im Rahmen der Grenzgewässerkommissionen festgelegt wurden.
+(7) Die operative Überwachung im Hinblick auf gemeinschaftsrechtliche oder darüber hinausgehende internationale Verpflichtungen, die zur Erreichung wasserwirtschaftlicher Ziele erforderlich sind, hat jene Zeiträume, Frequenzen und Parameter zu umfassen, die sich aus diesen Verpflichtungen ergeben.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40085578","since":"2006-12-22"} -->
+
+**Methodik**
+§ 12. Die für die überblicksweise Überwachung in § 9 festgelegten Anforderungen an die Methodik sind sinngemäß anzuwenden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40085579","since":"2006-12-22"} -->
+
+**2. Hauptstück**
+**Seen**
+**1. Abschnitt**
+**Überblicksweise Überwachung**
+**Messstellenerrichtung**
+§ 13. (1) Zur Erreichung der in § 59e Abs. 1 WRG 1959 festgelegten Ziele ist eine überblicksweise Überwachung des ökologischen und chemischen Zustands von Seen durchzuführen. Dafür sind an einer ausreichenden Zahl von Oberflächenwasserkörpern Messstellen zu errichten, die eine Bewertung des Gesamtzustands der Seen in jedem Planungsraum der Flussgebietseinheit gewährleisten. Die Messstellen sind auszuwählen
+- 1. an bedeutenden natürlichen Seen, soweit das Volumen des vorhandenen Wassers für die Flussgebietseinheit oder den Planungsraum kennzeichnend ist; das sind solche mit einer Fläche größer als 1 km²;
+- 2. an bedeutenden Seen, die der kontinuierlichen Dokumentation des Gewässerzustandes dienen; das heißt an mindestens einem Repräsentanten für die im jeweiligen Planungsraum häufigsten Seentypen, an Seen, die gemäß der Ist-Bestandsanalyse einem besonderen Nutzungsdruck ausgesetzt sind sowie zur Erfassung typischer Nutzungsbereiche an Seen im jeweiligen Planungsraum;
+- 3. an Seen, die nur sehr geringfügig von anthropogenen Aktivitäten beeinflusst sind und auf Grund ihrer empfindlichen Biozönosen Informationen über langfristige Veränderungen der natürlichen Gegebenheiten bereitstellen (Referenzmessstellen).
+(2) Bei der Wahl des Standortes einer Messstelle ist auf die örtlichen Gegebenheiten (hinsichtlich Zugänglichkeit, Sicherheitserfordernissen im Zuge der Probenahme), auf dessen Eignung für die Entnahme repräsentativer Proben für die physikalische, chemische und biologische Untersuchung und auf bereits vorhandene Messstellen mit verfügbaren Langzeitdaten Rücksicht zu nehmen. Die Beprobung erfolgt über der tiefsten Stelle im See.
+(3) Die Anzahl und der örtliche Bereich der Messstellen der überblicksweisen Überwachung sind in Anlage 9 festgelegt. Im Hinblick auf den in § 14 festgelegten Parameterumfang werden die Messstellen wie folgt differenziert:
+- 1. Überblicksmessstellen Ü1 – Messstellen gemäß Abs. 1 Z 1 und 2.
+- 2. Überblicksmessstellen Ü2 – Referenzstellen gemäß Abs. 1 Z 3.
+- 3. Verdichtungsmessstellen VÜ3 – Messstellen zur zusätzlichen Informationsgewinnung gemäß Abs. 1 Z 1.
+(4) Die Eignung des Messnetzes der überblicksweisen Überwachung zur Erfüllung der Aufgaben gemäß § 59e WRG 1959 ist anhand der Kriterien des Abs. 1 alle sechs Jahre, erstmals spätestens bis 22. Dezember 2012, zu überprüfen und allenfalls zu ergänzen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40085580","since":"2006-12-22"} -->
+
+**Parameterumfang, Zeitraum und Frequenz der Überwachung**
+§ 14. (1) Der Zeitraum für die überblicksweise Überwachung dauert sechs Jahre und umfasst eine Erstbeobachtung für den Zeitraum eines Jahres und eine Wiederholungsbeobachtung für den Zeitraum der darauf folgenden fünf Jahre.
+(2) Die Erstbeobachtung an den in Anlage 9 aufgezählten Überblicksmessstellen Ü1 und Ü2 hat alle in den Tabellen 2.2.1. und 2.2.2. der Anlage 2 genannten physikalischen und chemischen Grundparameter und die Parameter kennzeichnend für die biologischen und hydromorphologischen Qualitätskomponenten zu umfassen.
+(3) Die Erstbeobachtung an den Überblicksmessstellen Ü1 hat außerdem jene Schadstoffe einschließlich der prioritären Stoffe der Tabelle 2.2.3. der Anlage 2 zu enthalten, die in den betreffenden See eingeleitet werden. Von den in dieser Tabelle verzeichneten sonstigen Schadstoffen werden nur jene beobachtet, die in signifikanten Mengen eingeleitet werden. Dies sind jene Schadstoffe, die bewirken, dass durch ihr Vorhandensein für einen Wasserkörper gemäß den Ergebnissen der Ist-Bestandsanalyse ein Risiko für die Nichterreichung des jeweiligen Qualitätsziels besteht. Zusätzlich sind für die Schadstoffauswahl die Informationen aus dem Emissionsregister zu berücksichtigen.
+(4) Die Erstbeobachtung an den Verdichtungsmessstellen VÜ3 hat den in Tabelle 2.2.1. der Anlage 2 angeführten Parameterblock physikalische und chemische Grundparameter sowie den Parameter Phytoplankton aus dem in Tabelle 2.2.2. der Anlage 2 angeführten Parameterblock Biologie und Hydromorphologie zu umfassen.
+(5) Die Wiederholungsbeobachtung hat die in Tabelle 2.2.1. der Anlage 2 angeführten Parameter und den Parameter Phytoplankton aus Tabelle 2.2.2. der Anlage 2 zu umfassen.
+(6) Die Überwachungsfrequenzen der Erstbeobachtung sowie der Wiederholungsbeobachtungen für die einzelnen Qualitätselemente ergeben sich aus Anlage 2.
+(7) Die Häufigkeit der Wiederholungsbeobachtungen kann sowohl hinsichtlich des Überwachungszeitraums als auch hinsichtlich der Überwachungsfrequenz verringert werden, wenn dadurch die Aussagekraft der Beobachtungen nicht beeinträchtigt wird.
+(8) Nach Beendigung eines Beobachtungszyklus ist mit der Erstbeobachtung ein neuer Beobachtungszyklus zu beginnen. Bei Parametern aus dem Parameterblock Synthetische Schadstoffe kann die Erstbeobachtung bereits zwei Jahre vor Beginn des Beobachtungszyklus stattfinden. Die Ergebnisse gelten als Teil dieses kommenden Beobachtungszyklus. Die Erstbeobachtung kann unter den in § 59e Abs. 2 Z 3 WRG 1959 genannten Voraussetzungen für einen Beobachtungszyklus entfallen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40085581","since":"2006-12-22"} -->
+
+**Methodik**
+§ 15. (1) Die Festlegung der Mindestanzahl der zu beprobenden Tiefenstufen folgt den Vorgaben der Anlage 10.
+(2) Die Probenahme zur Überwachung der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben des Abschnittes I der Anlage 3 vorzunehmen.
+(3) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben des Abschnittes II der Anlage 3 vorzunehmen. Für spezielle Fragestellungen können die angegebenen Mindestbestimmungsgrenzen weiter herabgesetzt werden.
+(4) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter hat, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die in Abschnitt III der Anlage 3 angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
+(5) Die Probenahme, die Wahl des Beprobungszeitraumes, die Auswertung der biologischen Qualitätselemente sowie die Überwachung der hydromorphologischen Qualitätskomponenten haben entsprechend jener Methode zu erfolgen, welche für das jeweilige Qualitätselement in Anlage 4 festgelegt ist.
+(6) Die Prüfung, ob ein Messergebnis eines biologischen Qualitätselements gültig ist, erfolgt gemäß Anlage 5. Hierbei werden natürliche Variabilitätsfaktoren und anthropogene Einflussquellen berücksichtigt. Liegt ein ungültiges Messergebnis vor, ist die jeweilige Messung zu wiederholen.
+(7) Die Probenahme und Analyse der biologischen Qualitätselemente haben, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten, der laufend ein Qualitätssicherungssystem betreibt, zu erfolgen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40085582","since":"2006-12-22"} -->
+
+**2. Abschnitt**
+**Operative Überwachung**
+**Messstellenerrichtung**
+§ 16. (1) Zur Erreichung der in § 59f Abs. 1 WRG 1959 festgelegten Ziele sind Messstellen an jenen Wasserkörpern oder Gruppen von Wasserkörpern zu errichten,
+- 1. bei denen im Rahmen der Ist-Bestandsanalyse oder auf Grund der überblicksweisen Überwachung festgestellt wurde, dass sie möglicherweise die geltenden Umweltziele gemäß § 30a und § 30d WRG 1959 nicht erfüllen oder
+- 2. in denen auf Grund des Nationalen Gewässerbewirtschaftungsplanes oder anderer wasserwirtschaftlicher Planungen eine oder mehrere Maßnahmen zur Verbesserung des Zustandes gesetzt worden sind oder
+- 3. in welche Stoffe der Liste prioritärer Stoffe eingeleitet werden oder
+- 4. an denen der Gewässerzustand im Hinblick auf bilaterale Verpflichtungen zu überwachen ist.
+(2) Messstellen sind so zu errichten, dass sie im Hinblick auf die Belastung des Wasserkörpers repräsentativ für die Bestimmung des Zustandes sind.
+(3) Zur Bestimmung des Zustandes jener Wasserkörper, die auf Grund einer signifikanten stofflichen Belastung das Umweltziel möglicherweise nicht erreichen oder bei denen auf Grund einer solchen Belastung Maßnahmen gesetzt wurden oder in die prioritäre Stoffe eingeleitet werden, sind die Messstellen wie folgt zu errichten:
+- 1. Die Messstelle ist an der tiefsten Stelle des Wasserkörpers zu errichten.
+- 2. Bei Wasserkörpern mit besonderer Größe oder Form (zB Seen mit mehreren Seebecken) ist eine entsprechend höhere Messstellenanzahl einzurichten.
+(4) Zur Bestimmung des Zustandes jener Wasserkörper, die auf Grund einer hydromorphologischen Belastung das Umweltziel möglicherweise nicht erreichen oder bei denen auf Grund einer solchen Belastung Maßnahmen gesetzt wurden, hat die Messstellenauswahl entsprechend den Methodenvorschriften für das aussagekräftigste biologische Qualitätselement gemäß Anlage 11 zu erfolgen. Die Festlegung der Lage der Messstellen im Wasserkörper erfolgt gemäß Anlage 4.
+(5) Wird in den Fällen des Abs. 1 Z 1 bis 3 durch die operative Überwachung nachgewiesen, dass ein Wasserkörper die für ihn geltenden Umweltziele erfüllt, sind die entsprechenden Messstellen nicht weiter Teil des operativen Messnetzes. Wird durch die operative Überwachung nachgewiesen, dass der Wasserkörper den geltenden Umweltzielen nicht entspricht, sind diese Messstellen weiterhin Teil des operativen Messnetzes. An diesen werden jedoch solange keine Messungen vorgenommen, als keine Maßnahmen gesetzt werden. Nach Setzung von Maßnahmen werden an diesen Messstellen erneut entsprechend den Anforderungen der §§ 17 und 18 Messungen vorgenommen, um die Wirksamkeit der Maßnahmen überprüfen zu können.
+(6) Messstellen, die ausschließlich der Bestimmung des Gewässerzustandes im Hinblick auf bilaterale Verpflichtungen dienen, sind entsprechend den Beschlüssen der Grenzgewässerkommissionen zu errichten.
+(7) Weiters können Messstellen zur Überwachung des Gewässerzustandes an Oberflächenwasserkörpern eingerichtet werden, sofern sich deren Notwendigkeit aus gemeinschaftsrechtlichen oder darüber hinausgehenden internationalen Verpflichtungen ergibt.
+(8) Bei der Festlegung der Messstellen kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fachliche Vorschläge des Landeshauptmannes berücksichtigen.
+(9) Die Liste der zu beobachtenden Messstellen der operativen Überwachung wird vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in der jeweils aktuellen Fassung im Wasserinformationssystem Austria (WISA) (§ 59 WRG 1959) des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft veröffentlicht.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40085583","since":"2006-12-22"} -->
+
+**Parameterumfang, Zeitraum und Frequenz der Überwachung**
+§ 17. (1) Die operative Überwachung hat jene Parameter zu umfassen, die für die Belastung des Wasserkörpers kennzeichnend sind. Diese Parameter sind für jede Belastung in Anlage 11 festgelegt. Bei der Auswahl der zu überwachenden Parameter ist insbesondere zu beachten:
+- 1. Je nach stofflicher oder hydromorphologischer Belastung des Wasserkörpers sind jene biologischen Qualitätselemente zu überwachen, die gemäß Anlage 11 für die ermittelten Belastungen die höchste Aussagekraft haben.
+- 2. An Wasserkörpern mit einer stofflichen Belastung sind die prioritären Stoffe der Tabelle 2.2.3. der Anlage 2, die auf Grund der Ergebnisse der Ist-Bestandsanalyse in den Wasserkörper eingeleitet werden, sowie jene sonstigen synthetischen und nicht-synthetischen Schadstoffe der Tabelle 2.2.3. der Anlage 2, deren Vorhandensein ein Risiko der Nichterreichung des jeweiligen Qualitätsziels für den Wasserkörper darstellt, zu überwachen.
+- 3. An allen Wasserkörpern mit stofflichen Belastungen sind zusätzlich zu den Anforderungen, die sich aus Z 1 und 2 ergeben, die relevanten Parameter des Parameterblocks physikalische und chemische Grundparameter (Tabelle 2.2.1. der Anlage 2) zu überwachen.
+(2) Ist auf Grund der Ergebnisse der an den nach Abs. 1 ausgewählten Parametern durchgeführten Überwachung der Zustand des Wasserkörpers (beispielsweise auf Grund erhöhter natürlicher Variabilität) nicht eindeutig bestimmbar, sind zur Schärfung des Ergebnisses zusätzliche biologische Qualitätselemente, die für die entsprechende Belastung in Anlage 11 festgelegt sind, zu überwachen.
+(3) Der Zeitraum der operativen Überwachung beträgt für die Parameter des Parameterblocks physikalische und chemische Grundparameter, für Schadstoffe einschließlich der Schadstoffe der Liste prioritärer Stoffe sowie für die Parameter Fische und Makrophyten aus dem Parameterblock Biologie und Hydromorphologie ein Jahr. Für den Parameter Phytoplankton aus dem Parameterblock Biologie und Hydromorphologie sowie die Parameter aus dem Parameterblock physikalische und chemische Grundparameter, sofern diese gemeinsam mit dem Phytoplankton erhoben werden, beträgt der Zeitraum der operativen Überwachung auf Grund der Abhängigkeit der Ergebnisse von der hohen natürlichen Variabilität des Qualitätselementes und von nicht vorhersehbaren Naturereignissen drei Jahre. Die Überwachungsfrequenzen ergeben sich aus den Tabellen 2.2.1., 2.2.2. und 2.2.3. der Anlage 2.
+(4) Wird nach dem ersten Jahr der Überwachung die Erreichung des Umweltziels festgestellt, kann von einer weiteren Überwachung in den darauf folgenden Jahren abgesehen werden.
+(5) Die operative Überwachung im Hinblick auf bilaterale Verpflichtungen hat jene Zeiträume, Frequenzen und Parameter zu umfassen, die durch die Grenzgewässerkommissionen festgelegt wurden.
+(6) Die operative Überwachung im Hinblick auf gemeinschaftsrechtliche oder darüber hinausgehende internationale Verpflichtungen, die zur Erreichung wasserwirtschaftlicher Ziele erforderlich sind, hat jene Zeiträume, Frequenzen und Parameter zu umfassen, die sich aus diesen Verpflichtungen ergeben.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40085584","since":"2006-12-22"} -->
+
+**Methodik**
+§ 18. Die für die überblicksweise Überwachung in § 15 festgelegten Anforderungen an die Methodik sind sinngemäß anzuwenden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40085585","since":"2006-12-22"} -->
+
+**3. Hauptstück**
+**Einrichtung weiterer Messprogramme zur Unterstützung der überblicksweisen oder der operativen Überwachung**
+§ 19. (1) Im Rahmen von Sondermessprogrammen (§ 2 Abs. 2) können weitere von den in den Anlagen 2, 8 und 11 nicht erfasste Parameter in die überblicksweise oder operative Überwachung aufgenommen werden,
+- 1. wenn das Risiko besteht, dass der Oberflächenwasserkörper oder die Gruppe von Oberflächenwasserkörpern die gemäß §§ 30a und 30d WRG 1959 festgelegten Umweltziele nicht erreichen wird,
+- 2. für die Klärung spezieller Fragestellungen (zB betreffend Vorkommen, Umweltverhalten und Wirkungszusammenhängen von Stoffen oder biologischen Qualitätselementen) oder
+- 3. für die Erhebung der Isotope Tritium, Deuterium und Sauerstoff-18 im Niederschlag und in Oberflächengewässern (Fließgewässer und Seen). Nach Maßgabe der Anlage 12 können insgesamt bis zu 87 Messstellen eingerichtet werden.
+(2) Die nach Sondermessprogrammen zu beobachtenden zusätzlichen Parameter sind nach Möglichkeit mit den bestehenden Messstellen gemäß den §§ 7, 10, 13 und 16 durchzuführen. Erforderlichenfalls können für oberflächenwasserbezogene Sondermessprogramme Messstellen eingerichtet werden.
+(3) Die Lage der Messstellen, der Zeitraum sowie die Frequenz der Überwachung werden vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Berücksichtigung der für Parameter maßgeblichen besonderen Verhältnisse und der jeweiligen Fragestellung festgelegt. Dabei ist eine möglichst weitgehende Übereinstimmung mit den Vorgaben der §§ 7 bis 18 anzustreben. Hiefür können Vorschläge des Landeshauptmannes eingeholt werden.
+(4) Im Rahmen von Sondermessprogrammen können Parameter der Anlage 2 nach aufwendigeren Analysemethoden als jenen, die in Abschnitt II der Anlage 3 festgelegt sind, erhoben werden. Zur Schärfung von Messergebnissen können die in Anlage 3 genannten Überwachungszeiträume um bis zu zwei Jahre verlängert werden.
+(5) Die Ergebnisse aus Überwachungen auf Grund von Sondermessprogrammen sind in den nächsten Nationalen Gewässerbewirtschaftungsplan mit einzubeziehen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40085586","since":"2006-12-22"} -->
+
+**3. Teil**
+**Überwachung des chemischen und mengenmäßigen Zustandes von Grundwasser**
+**Besondere Begriffsbestimmungen**
+§ 20. Im Sinne dieses Teils der Verordnung gelten als:
+- 1. Grundwasserkörper: Ein abgegrenztes Grundwasservolumen innerhalb eines oder mehrerer Grundwasserleiter gemäß § 30c Abs. 3 Z 1 WRG 1959. Reicht ein Einzelgrundwasserkörper über die Grenze eines Planungsraumes hinaus, wird er einem der beiden Planungsräume zur Gänze zugeordnet. Die Grundwasserkörper sind in Anlage 13 ausgewiesen.
+- 2. Gruppen von Grundwasserkörpern: Eine flächenhafte Zusammenfassung von nicht im Einzelnen abgegrenzten Grundwasserkörpern entsprechend den hydrogeologisch-geologischen Hauptzonen innerhalb der Planungsräume. Die Gruppen von Grundwasserkörpern sind in Anlage 13 ausgewiesen.
+- 3. Messstelle zur Überwachung des chemischen Zustands des Grundwassers und Trends: Eine Messstelle im Sinne von § 4 Z 5 in Form einer örtlich festgelegten Freilegung (Brunnen, Grundwassersonde) oder eng begrenzten Austrittsstelle des Grundwassers (Quelle), die insbesondere überörtlich wirksame Gewässerverunreinigungen erfasst und für die Entnahme repräsentativer Proben für physikalische und chemische Untersuchungen geeignet ist.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40085587","since":"2006-12-22"} -->
+
+**Anforderungen**
+§ 21. (1) Die Überwachung des chemischen Zustands von Grundwasser erfolgt während eines Beobachtungszyklus von sechs Jahren durch eine überblicksweise und erforderlichenfalls eine operative Überwachung.
+(2) Der mengenmäßige Zustand von Grundwasser wird während eines Beobachtungszyklus von sechs Jahren überwacht.
+(3) Der Beobachtungszyklus für den ersten Nationalen Gewässerbewirtschaftungsplan endet spätestens mit 22. Dezember 2012.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40085588","since":"2006-12-22"} -->
+
+**1. Hauptstück**
+**Überwachung des chemischen Zustands**
+**1. Abschnitt**
+**Überblicksweise Überwachung**
+**Messstellenerrichtung**
+§22. (1) Zur Erreichung der in §59e Abs.1 WRG1959 festgelegten Ziele ist eine überblicksweise Überwachung des chemischen Zustands des Grundwassers durchzuführen. Dafür sind an allen in Anlage 13 festgelegten Grundwasserkörpern und Gruppen von Grundwasserkörpern Messstellen, die eine Bewertung des chemischen Zustands der Grundwasserkörper (§§30c und 30d WRG1959) in jedem Planungsraum der Flussgebietseinheit gewährleisten, auf der räumlichen Einheit der Wasserkörper unter Berücksichtigung der nachfolgenden Kriterien zu errichten:
+- 1. hydrologische, hydrogeologische und hydrochemische Charakterisierung des Grundwasserkörpers bzw. der Gruppe von Grundwasserkörpern;
+- 2. Wechselwirkungen zwischen Grundwasser und Oberflächengewässer;
+- 3. Aufenthaltszeiten des Grundwassers bzw. das Grundwasseralter, Durchlässigkeiten der über dem Grundwasser liegenden Schichten, Reaktionszeiten des Grundwassers auf Belastungen;
+- 4. Eignung zur Bewertung der langfristigen Veränderungen der natürlichen Gegebenheiten;
+- 5. Information über die Landnutzung (wie beispielsweise Siedlungsgebiet, Industrie, Wald, landwirtschaftliche Nutzung);
+- 6. Ergebnisse der vorangegangenen Bestandsaufnahme, inklusive der Auswirkungen von signifikanten Belastungen auf Grund von menschlichen Tätigkeiten (Einwirkungen, Entnahmen etc.) auf den Zustand des Grundwasserkörpers bzw. der Gruppe von Grundwasserkörpern;
+- 7. Eignung zur Feststellung langfristiger anthropogener Trends zur Zunahme von Schadstoffe;
+- 8. Anforderungen gemäß §3 Abs.2 Grundwasserschwellenwertverordnung, BGBl. Nr.502/1991 in der jeweils geltenden Fassung;
+- 9. Überwachung von grenzüberschreitenden Grundwasserkörpern insbesondere, als dies zum Zweck eines Schutzes aller mit dem Grundwasserfluss verknüpften Verwendungszwecke von Bedeutung ist;
+- 10. effiziente Nutzung von Messstellen zur Überwachung des chemischen und ökologischen Zustands von Oberflächenwasserkörpern bzw. des mengenmäßigen Zustands von Grundwasserkörpern;
+- 11. Informationen aus vorangegangenen Überwachungen betreffend den Standort einer Messstelle und der abgeleiteten Messergebnisse.
+(2) Bei der Wahl des Standortes einer Messstelle ist auf die örtlichen Gegebenheiten (hinsichtlich Zugänglichkeit, Sicherheitserfordernissen im Zuge der Probenahme) und auf dessen Eignung für die Entnahme repräsentativer Proben für die physikalische und chemische Untersuchung Rücksicht zu nehmen.
+(3) In jedem Bundesland können nach Maßgabe der Ergebnisse der Ist-Bestandsanalyse und unter Berücksichtigung des Flächenanteils der einzelnen Grundwasserkörper am Landesgebiet bis zu der in Anlage 14 festgelegten Anzahl Messstellen errichtet werden.
+(4) Bei der Festlegung der Messstellen kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fachliche Vorschläge des Landeshauptmannes berücksichtigen.
+(5) Die Liste der Messstellen der überblicksweisen Überwachung wird vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in der jeweils aktuellen Fassung im Wasserinformationssystem Austria (WISA) veröffentlicht.
+(6) Die Eignung jeder Überblicksmessstelle hinsichtlich ihrer Aussagekraft zur Bewertung des Gesamtzustandes des Grundwasserkörpers bzw. der Gruppe von Grundwasserkörpern ist anhand der Kriterien des ersten Absatzes zumindest alle sechs Jahre, erstmals bis spätestens 22.Dezember 2012, zu überprüfen und erforderlichenfalls anzupassen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40085589","since":"2006-12-22"} -->
+
+**Parameterumfang, Zeitraum und Frequenz der Überwachung**
+§23. (1) Der Zeitraum für die überblicksweise Überwachung dauert sechs Jahre und umfasst an allen Messstellen eine Erstbeobachtung für den Zeitraum von einem Jahr und eine Wiederholungsbeobachtung für den verbleibenden Zeitraum des Beobachtungszyklus, sofern nicht die Voraussetzungen für die Durchführung einer operativen Überwachung gemäß §25 Abs.1 erfüllt sind.
+(2) Die Erstbeobachtung hat an allen Messstellen eines Grundwasserkörpers oder einer Gruppe von Grundwasserkörpern die im dritten Abschnitt der Anlage 15 angeführten Parameterblöcke 1 und 2 zu umfassen. Bei den Parametern aus den Parameterblöcken 2.3.2 bis 2.3.9 kann die Erstbeobachtung bereits drei Jahre vor Beginn des Beobachtungszyklus gemäß der Wassergüte-Erhebungsverordnung, BGBl. Nr.338/1991 in der Fassung der Verordnung BGBl.II Nr.415/2000, stattfinden. Die Ergebnisse gelten als Teil dieses kommenden Beobachtungszyklus.
+(3) Die Wiederholungsbeobachtung hat an allen Messstellen eines Grundwasserkörpers oder einer Gruppe von Grundwasserkörpern die im dritten Abschnitt der Anlage 15 angeführten Parameterblöcke 1 und 2 zu umfassen. Die Wiederholungsbeobachtung eines Parameters aus den Parameterblöcken 2.3.2 bis 2.3.9 kann an einer Messstelle zur Gänze entfallen, wenn sich auf Grund der Erstbeobachtung hinsichtlich des jeweiligen Parameters eine Gefährdung der Beschaffenheit des Grundwassers an dieser Messstelle im Sinne von §4 Abs.1 der Grundwasserschwellenwertverordnung, BGBl. Nr.502/1991 in der jeweils geltenden Fassung, nicht ergeben hat.
+(4) Im Rahmen der Erstbeobachtung haben die Messungen an den Messstellen viermal jährlich in Abständen von etwa drei Monaten zu erfolgen, bei der Wiederholungsbeobachtung haben die Messungen an den Messstellen zweimal jährlich in Abständen von etwa sechs Monaten zu erfolgen, sofern in den folgenden Absätzen nicht Abweichendes geregelt ist.
+(5) Die Messung eines im dritten Abschnitt der Anlage 15 angeführten Parameters des Parameterblocks 1 kann im Rahmen der Wiederholungsbeobachtung an einer Messstelle bis auf zwei Messungen jährlich in Abständen von etwa drei Monaten erhöht werden, wenn sich auf Grund bisher durchgeführter Messungen eine Gefährdung der Beschaffenheit des Grundwassers an dieser Messstelle im Sinne von §4 Abs.1 der Grundwasserschwellenwertverordnung, BGBl. Nr.502/1991 in der jeweils geltenden Fassung, ergeben hat.
+(6) Die Messung eines im dritten Abschnitt der Anlage 15 angeführten Parameters des Parameterblocks 2 kann im Rahmen der Erstbeobachtung an einer Messstelle bis auf zwei Messungen jährlich in Abständen von etwa sechs Monaten verringert werden, wenn sich auf Grund bereits durchgeführter mehrjähriger Messungen gemäß der Wassergüte-Erhebungsverordnung, BGBl. Nr.338/1991 in der Fassung BGBl.II Nr.415/2000, eine Gefährdung der Beschaffenheit des Grundwassers an dieser Messstelle im Sinne von §4 Abs.1 der Grundwasserschwellenwertverordnung, BGBl. Nr.502/1991 in der jeweils geltenden Fassung, nicht ergeben hat. Die Messung eines im dritten Abschnitt der Anlage 15 angeführten Parameters des Parameterblocks 2 kann im Rahmen der Wiederholungsbeobachtung an einer Messstelle, an der sich auf Grund der bisher durchgeführten Messungen eine Gefährdung der Beschaffenheit des Grundwassers an dieser Messstelle im Sinne von §4 Abs.1 der Grundwasserschwellenwertverordnung, BGBl. Nr.502/1991 in der jeweils geltenden Fassung, nicht ergeben hat, bis auf eine Messung jährlich verringert werden.
+(7) Nach Beendigung eines Beobachtungszyklus (§21) ist ein neuer Beobachtungszyklus mit der Erstbeobachtung gemäß Abs.1 zu beginnen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40085590","since":"2006-12-22"} -->
+
+**Methodik**
+§ 24. (1) Die Probenahme zur Überwachung der im dritten Abschnitt der Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 ist entsprechend den Vorgaben des ersten Abschnitts dieser Anlage vorzunehmen.
+(2) Die Analyse der im dritten Abschnitt der Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 ist entsprechend den Vorgaben des zweiten Abschnitts dieser Anlage vorzunehmen.
+(3) Die Probenahme und chemische Analytik haben, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die im vierten Abschnitt der Anlage 15 angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40085591","since":"2006-12-22"} -->
+
+**2. Abschnitt**
+**Operative Überwachung**
+**Messstellenerrichtung**
+§ 25. (1) Zur Erreichung der in § 59f Abs. 1 WRG 1959 festgelegten Ziele ist für die Zustandsbewertung bei jenen Grundwasserkörpern oder Gruppen von Grundwasserkörpern,
+- 1. bei denen sowohl auf Grund der Ist-Bestandsanalyse als auch der überblicksweisen Überwachung das Risiko besteht, dass sie die gemäß §§ 30c oder 30d WRG 1959 festgelegten Umweltziele möglicherweise nicht erreichen werden oder
+- 2. bei denen auf Grund des Nationalen Gewässerbewirtschaftungsplanes oder anderer wasserwirtschaftlicher Planungen eine oder mehrere Maßnahmen zur Verbesserung des chemischen Zustandes gesetzt worden sind oder
+- 3. bei denen der Gewässerzustand im Hinblick auf bilaterale Verpflichtungen zu überwachen ist,
+für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweisen Überwachung eine operative Überwachung des chemischen Zustands durchzuführen.
+(2) Dafür sind Messstellen auf der räumlichen Einheit der betreffenden Grundwasserkörper bzw. Gruppen von Grundwasserkörpern nach folgenden Kriterien zu errichten:
+- 1. Kriterien für die überblicksweise Überwachung gemäß § 22;
+- 2. Bilaterale Verpflichtungen betreffend Bestimmung des Gewässerzustands;
+- 3. Berücksichtigung der Ergebnisse der überblicksweisen Überwachung;
+- 4. Verwendbarkeit der für die überblicksweise Überwachung eingerichteten Messstellen;
+- 5. Sicherstellung der Bewertung aller auf die Maßnahmenprogramme zurückgehenden Veränderungen am Zustand der in Abs. 1 Z 1 bezeichneten Grundwasserkörper oder Gruppen von Grundwasserkörpern.
+(3) Messstellen, die ausschließlich der Bestimmung des Gewässerzustandes im Hinblick auf bilaterale Verpflichtungen dienen, sind entsprechend den Beschlüssen der Grenzgewässerkommissionen zu errichten.
+(4) Bei der Festlegung der Messstellen kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fachliche Vorschläge des Landeshauptmannes berücksichtigen.
+(5) Die Liste der Messstellen der operativen Überwachung wird vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in der jeweils aktuellen Fassung im WISA veröffentlicht.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40085592","since":"2006-12-22"} -->
+
+**Parameterumfang, Zeitraum und Frequenz der Überwachung**
+§26. (1) Die operative Überwachung hat an allen Messstellen gemäß §25 die im dritten Abschnitt der Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 zu umfassen. Die Messung der Parameter des Parameterblocks 1 und jener Parameter des Parameterblocks 2, bei denen auf Grund von Überschreitungen der für diese Parameter nach der Grundwasserschwellenwertverordnung BGBl. Nr.502/1991 in der jeweils geltenden Fassung, festgelegten Schwellenwerte das Risiko besteht, dass der Grundwasserkörper oder die Gruppe von Grundwasserkörpern die gemäß §§30c und 30d WRG1959 festgelegten Umweltziele nicht erreichen wird, hat viermal jährlich in Abständen von etwa drei Monaten zu erfolgen. Die übrigen Parameter des Parameterblocks 2 können an jenen Messstellen, an denen sich eine Gefährdung der Beschaffenheit des Grundwassers im Sinne von §4 Abs.1 der Grundwasserschwellenwertverordnung, BGBl. Nr.502/1991 in der jeweils geltenden Fassung, ergeben hat, viermal jährlich in Abständen von etwa drei Monaten gemessen werden. Eine Messung ist jedoch zumindest einmal jährlich vorzunehmen. An jenen Messstellen, an denen sich für die übrigen Parameter des Parameterblocks 2 keine Gefährdung ergeben hat, kann die Überwachungsfrequenz bis auf eine Messung jährlich verringert werden.
+(2) Ergibt sich aus der operativen Überwachung, dass für den Grundwasserkörper oder die Gruppe von Grundwasserkörpern nicht mehr das Risiko besteht, dass die gemäß §§30c und 30d WRG1959 festgelegten Umweltziele nicht erreicht werden, ist die operative Überwachung des Parameterblocks 2 sinngemäß nach §23 Abs.6 zweiter Satz fortzusetzen.
+(3) Die operative Überwachung im Hinblick auf bilaterale Verpflichtungen hat jene Überwachungszeiträume, Überwachungsfrequenzen und Parameter zu umfassen, die im Rahmen der Grenzgewässerkommissionen festgelegt wurden.
+(4) Nach Beendigung eines Beobachtungszyklus (§21) ist ein neuer Beobachtungszyklus mit der überblicksweisen Überwachung gemäß dem voran stehenden Abschnitt zu beginnen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40085593","since":"2006-12-22"} -->
+
+**Methodik**
+§ 27. Die für die überblicksweise Überwachung in § 24 festgelegten Anforderungen an die Methodik sind sinngemäß anzuwenden.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40085594","since":"2006-12-22"} -->
+
+**3. Abschnitt**
+**Einrichtung weiterer Messprogramme (Sondermessprogramme) zur Unterstützung der überblicksweisen bzw. operativen Überwachung des chemischen Zustands von Grundwasser**
+**Kriterien für die Einrichtung**
+§ 28. (1) Im Rahmen von Sondermessprogrammen (§ 2 Abs. 2) können weitere vom dritten Abschnitt der Anlage 15 nicht erfasste Parameter in die überblicksweise oder operative Überwachung aufgenommen werden,
+- 1. wenn das Risiko besteht, dass der Grundwasserkörper oder die Gruppe von Grundwasserkörpern die gemäß §§ 30c und 30d WRG 1959 festgelegten Umweltziele nicht erreichen wird, oder
+- 2. für die Klärung genereller Fragestellungen (zB betreffend Vorkommen, Umweltverhalten und Wirkungszusammenhang von Stoffen und Stoffverbindungen im Grundwasser) oder
+- 3. zur Klärung von speziellen Fragestellungen für grenzüberschreitende Grundwasserkörper, sofern nicht ohnedies nach § 25 vorzugehen ist.
+(2) Die nach Sondermessprogrammen zu beobachtenden zusätzlichen Parameter sind tunlichst an den bestehenden Messstellen gemäß den §§ 22 und 25 zu erfassen. Erforderlichenfalls können für grundwasserbezogene Sondermessprogramme gemäß Abs. 1 Z 1 bis 3 in Summe bis zu 100 zusätzliche Messstellen eingerichtet werden.
+(3) Die Lage der Messstellen, der Zeitraum sowie die Frequenz der Überwachung werden vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Berücksichtigung der für die Parameter maßgeblichen besonderen Verhältnisse festgelegt. Dabei ist eine möglichst weitgehende Übereinstimmung mit den Vorgaben der §§ 22 bis 27 anzustreben. Hiefür können Vorschläge des Landeshauptmannes eingeholt werden.
+(4) Bei der Überwachung sind die in Anlage 15 genannten Untersuchungsmethoden anzuwenden, soweit sich auf Grund der besonderen Verhältnisse nicht anderes ergibt.
+(5) Die Ergebnisse aus Überwachungen auf Grund von Sondermessprogrammen sind in den nächsten Nationalen Gewässerbewirtschaftungsplan mit einzubeziehen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40085595","since":"2006-12-22"} -->
+
+**2. Hauptstück**
+**Überwachung des mengenmäßigen Zustands von Grundwasser**
+**Kriterien für die Messstellenauswahl**
+§ 29. Zur Erreichung der in § 59c Abs. 1 WRG 1959 festgelegten Ziele ist eine Überwachung des mengenmäßigen Zustands des Grundwassers durchzuführen. Dafür sind für die in Anlage 13 festgelegten Grundwasserkörper und Gruppen von Grundwasserkörpern die nach der Wasserkreislauferhebungsverordnung errichteten Messstellen, die eine Bewertung des mengenmäßigen Zustands der Grundwasserkörper (§§ 30c und 30d WRG 1959) in jedem Planungsraum der Flussgebietseinheit gewährleisten, auf der räumlichen Einheit der Wasserkörper heranzuziehen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40085596","since":"2006-12-22"} -->
+
+**Parameterumfang, Zeitraum und Frequenz der Überwachung**
+§ 30. (1) Der Zeitraum für die Überwachung dauert jeweils sechs Jahre.
+(2) Die Überwachung eines in Anlage 13 Spalte 3 genannten Grundwasserkörpers erfolgt durch die Beobachtung der Grundwasserstände. Dafür werden die Messergebnisse der nach dem dritten Teil der Wasserkreislauferhebungsverordnung errichteten Grundwasserstandsmessstellen gemäß § 18 WKEV herangezogen.
+(3) Die Überwachung eines in Anlage 13 Spalte 4 genannten Grundwasserkörpers und einer in Anlage 13 Spalte 4 genannten Gruppe von Grundwasserkörpern erfolgt über die Bilanz. Dafür werden die Messergebnisse der nach dem zweiten und vierten Teil der Wasserkreislauferhebungsverordnung errichteten Messstellen für Niederschlag, Durchfluss und Wasserstand der mit dem Grundwasserkörper in Verbindung stehenden Vorfluter herangezogen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40085597","since":"2006-12-22"} -->
+
+**4. Teil**
+**Daten- und Schlussbestimmungen**
+**Datenverarbeitung und Datenübermittlung**
+§ 31. (1) Die Ergebnisse der durchgeführten Überwachung sind unter Beachtung der Bestimmungen des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung automationsunterstützt zu dokumentieren.
+(2) Die Daten jedes Vierteljahres sind innerhalb von drei Monaten nach dessen Ende dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach seinen Vorgaben standardisiert elektronisch zu übermitteln. Zur weiteren Zusammenführung kann sich der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eines gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten, der laufend ein Qualitätssicherungssystem betreibt, bedienen.
+(3) Die Daten der Überwachung der Wassergüte in Oberflächengewässern und Grundwasser sowie deren Auswertungen sind im Wasserinformationssystem Austria (WISA) zu veröffentlichen. Den übermittelten Daten beigeschlossene Auswertungen können dabei berücksichtigt werden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40085598","since":"2006-12-22"} -->
+
+**In-Kraft-Treten**
+§32. Diese Verordnung tritt mit 22.Dezember 2006 in Kraft.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40085599","since":"2006-12-22"} -->
+
+**Außer-Kraft-Treten**
+§ 33. Mit dem In-Kraft-Treten dieser Verordnung tritt die Wassergüte-Erhebungsverordnung, BGBl. Nr. 338/1991 in der Fassung BGBl. II Nr. 415/2000, außer Kraft.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40085600","since":"2006-12-22"} -->
+
+**Bezugnahme auf Gemeinschaftsrecht**
+§34. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Gemeinschaft hinsichtlich der Überwachung des Zustands des Oberflächengewässers, des Zustands des Grundwassers und der Schutzgebiete umgesetzt:
+- 1. Richtlinie 2000/60/EG zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl. Nr.L327 vom 22.Dezember 2000,S 1;
+- 2. Entscheidung 77/795/EWG des Rates vom 12.Dezember 1977 zur Einführung eines gemeinsamen Verfahrens zum Informationsaustausch über die Qualität des Oberflächensüßwassers in der Gemeinschaft, ABl. Nr.L334 vom 24.Dezember 1977,S 29;
+- 3. Richtlinie 91/676/EWG des Rates vom 12.Dezember 1991 zum Schutz der Gewässer vor Verunreinigung durch Nitrat aus landwirtschaftlichen Quellen, ABl. Nr.L375,S 1;
+- 4. Richtlinie 92/43/EWG des Rates vom 22.Juli 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr.L206,S 7;
+- 5. Richtlinie 79/409/EWG des Rates vom 25.April 1979 über die Erhaltung der wildlebenden Vogelarten, ABl. Nr.L103,S 1;
+- 6. Richtlinie 78/659/EWG des Rates vom 18.Juli 1978 über die Qualität von Süßwasser, das schutz- oder verbesserungsbedürftig ist, um das Leben von Fischen zu erhalten, ABl. Nr.L222,S 1.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40085601","since":"2006-12-22"} -->
+
+**Anlage 1**
+(Anm.: Anlage (Tabellen) nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+BGBl. II Nr.479/2006
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40085602","since":"2006-12-22"} -->
+
+**Anlage 2**
+(Anm.: Anlage (Tabellen) nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+BGBl. II Nr.479/2006
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40085603","since":"2006-12-22"} -->
+
+**Anlage 3**
+**Anzuwendende Untersuchungsmethoden Chemie**
+**Oberflächengewässer**
+Abschnitt I
+Probenahme und Probenvorbereitung
+Die Probenahme ist anhand von repräsentativ gewonnenen Stichproben nach dem Stand der Probenahmetechnik vorzunehmen. Eine Standardarbeitsanweisung für die Probenahme hat erstellt und verbindlich angewandt zu werden.
+Die entnommenen Proben sind entsprechend den in Abschnitt II angeführten Normverfahren zu behandeln, gegebenenfalls zu stabilisieren und zu konservieren, und umgehend ihrer Untersuchung zuzuführen. Rasch veränderliche Schadstoffe und die physikalischen und chemischen Hilfsparameter sind unmittelbar vor Ort zu bestimmen. Bezüglich der Entnahme, Konservierung, Vorbehandlung, Aufbewahrung und des Transports der Proben sind die nachfolgenden allgemeinen
+Normmethoden zu beachten:
+ÖN EN 25667-1, Jänner 1994: Wasserbeschaffenheit – Probenahme –
+Teil 1
+ÖN EN 25667-2, Jänner 1994: Wasserbeschaffenheit – Probenahme –
+Teil 2
+ÖN EN ISO 5667-3, Mai 2004: Wasserbeschaffenheit – Probenahme –
+Teil 3
+ISO 5664-4, April 1987: Water Quality – Sampling Guidance on sampling from lakes, natural and man-made
+ISO 5667-6, März 2004: Water Quality – Sampling Guidance on sampling of rivers and streams
+ISO 5667-14, September 1998: Water Quality – Sampling Guidance on quality assurance of environmental water sampling and handling Sämtliche für die Beurteilung der durchgeführten Probenahme maßgeblichen Umstände einschließlich des (nächstgelegenen) Pegelstandes sind mit Lageskizze im Stammdatenblatt der Messstelle aufzuzeichnen.
+Abschnitt II
+Chemische Analyse
+Die Analyse der Parameter erfolgt entsprechend den Vorgaben der entsprechenden Qualitätsziel- Verordnungen in der völlig durchmischten, homogenisierten Probe oder in der filtrierten Probe. Die Filtration muss mit dem für den jeweiligen Parameter geeignetem Filtermaterial (Porenweite 0,45 mym) durchgeführt werden. Die Produktspezifikation und Blindwertprüfung des verwendeten Filters ist zu dokumentieren.
+Zur Gewährleistung eines Mindeststandards bei der Bewertung von Messergebnissen im Sinne dieser Verordnung ist die chemische Analyse der Parameter und der Hilfsparameter nach den in der folgenden Tabelle, dritte Spalte, angeführten Basisnormmethoden durchzuführen. Parameter, für die in dieser Tabelle keine Basisnormmethode angegeben ist, sind nach einem geeigneten, in der Fachliteratur beschriebenen Analyseverfahren zu untersuchen. Die angewendeten Analyseverfahren sind derart zu optimieren, dass die in der Tabelle, Spalte 4, angeführten Mindestbestimmungsgrenzen jedenfalls erreicht werden. Alternativ zu den angeführten Methodenvorschriften können auch andere Methoden herangezogen werden, wenn unter Verwendung der statistischen Testverfahren nach der Normvorschrift DIN 38402 T 71, November 2002 gezeigt werden kann, dass die angegebenen Mindestbestimmungsgrenzen erreicht werden. Die analytische Nachweisgrenze der jeweils angewendeten Messverfahren ist zu dokumentieren.
+Als analytische Bestimmungsgrenze ist jene Konzentration eines Parameters definiert, bei der unter Zugrundelegung einer statistischen Sicherheit von 95% die relative Ergebnisunsicherheit, definiert als der Quotient aus dem halben, zweiseitigen Prognoseintervall und der zugehörigen Konzentration, einen Wert kleiner 1 annimmt. Bei nichtkalibrierfähigen Verfahren ist die relative Ergebnisunsicherheit als Quotient des Vertrauensintervalls und der zugehörigen Konzentration zu berechnen.
+Als analytische Nachweisgrenze ist jene Konzentration eines Parameters definiert, die dem kritischen Wert der Messgröße zuzuordnen ist, wobei der kritische Wert der Messgröße jener Messwert ist, bei dessen Überschreitung unter Zugrundelegung einer statistischen Sicherheit von 95% erkannt wird, dass die Konzentration des Schadstoffes in der Analysenprobe größer ist als diejenige der Leerprobe. Die kritische Messgröße ist gemäß Normvorschrift DIN 32645 aus der Kalibrierfunktion oder bei nicht kalibrierfähigen Verfahren aus Einzelmessungen an Leerproben zu ermitteln.
+Die Ermittlung der analytischen Bestimmungsgrenze und der analytischen Nachweisgrenze ist für das Gesamtverfahren gemäß DIN 38402, Teil 51 vorzunehmen.
+Für Parameter, für die eine geeignete Basisnormmethode derzeit nicht angegeben werden kann, wird in der nachfolgenden Tabelle, Spalte 4, ein Hinweis auf das analytische Verfahren gegeben, mit dem aufgrund der bisher durchgeführten Überwachungsergebnisse die angeführte Mindestbestimmungsgrenze im Routinebetrieb erreicht werden kann.
+Parameter CAS.Nr. Basisnormmethode MBG
+Abfiltrierbare Stoffe - ÖN EN 872
+April 2005 1 mg/l
+Alachlor 15972-60-8 ÖN EN ISO 6468
+Juli 1997 0,05 myg/l
+Aldrin 309-00-3 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Alkalinität (SBV 4,3) - ÖN EN ISO 9963-2
+Feb. 1996 0,05 mmol/l
+Ammonium-Stickstoff - ÖN ISO 7150-
+(NH tief 4-N) 1 Dezember 1987 0,01 mg/l
+Anthracen 120-12-7 - 0,05 myg/l
+*5)
+AOX (adsorbierbare - ÖN EN ISO 9562
+organisch gebundene November 1996 2 myg/l
+Halogene), (als
+Chlorid)
+Arsen (gesamt bzw. - ÖN EN ISO 11969
+filtriert) Juli 1997 1 myg/l
+Atrazin 1912-24-9 ÖN EN ISO 10695
+November 2000 0,03 myg/l
+Benzidin 92-87-5 - 0,1 myg/l
+*2)
+Benzol 71-43-2 ÖN EN ISO 15680
+März 2004 1 myg/l
+Benzylchlorid 100-44-7 ÖN EN ISO 6468
+Juli 1997 0,1 myg/l
+Biochemischer
+Sauerstoffbedarf nach
+fünf Tagen ohne - ÖN EN 1899-2 August
+Nitrifikationshemmung 1998 0,5 mg/l
+Bisphenol A 80-05-7 - 0,05 myg/l
+*1)
+Blei (gesamt bzw. - DIN 38406 - 29 März
+filtriert) 1999 1 myg/l
+Bromierte 32534-81-9 - 0,05 myg/l
+Diphenylether *3)
+2,2´,4,4´- 5436-43-1 - 0,05 myg/l
+Tetrabromdiphenyl- *3)
+ether
+2,2´,4,4´,5- 60348-60-9 - 0,05 myg/l
+Pentabromdiphenyl- *3)
+ether
+2,2´,4,4´,6- 189084-64-8 - 0,05 myg/l
+Pentabromdiphenyl- *3)
+ether
+2,2´,4,4´,5,5´- 68631-49-2 - 0,05 myg/l
+Hexabromdiphenyl- *3)
+ether
+2,2´,4,4´,5,6´- 207122-15-4 - 0,05 myg/l
+Hexabromdiphenyl- *3)
+ether
+Cadmium (gesamt bzw. - ÖN EN ISO 5961
+filtriert) Juli 1995 0,2 myg/l
+Calcium ÖN EN ISO 11885 1 mg/l
+Chlordan 57-74-9 ÖN EN ISO 6468
+Juli 1997 0,05 myg/l
+cis-Chlordan 5103-71-9 ÖN EN ISO 6468
+Juli 1997 0,05 myg/l
+trans-Chlordan 5103-74-2 ÖN EN ISO 6468
+Juli 1997 0,05 myg/l
+Chloressigsäure 79-11-8 - 0,5 myg/l
+*3)
+Chlorfenvinphos 470-90-6 ÖN EN 12918
+November 1999 0,01 myg/l
+Chlorid - ÖN EN ISO 10304-1-4 1 mg/l
+Chlorophyll-a DIN 38412-16 1985 1 myg/l
+Chlorpyrifos 2921-88-2 ÖN EN 12918
+November 1999 0,01 myg/l
+Chrom (gesamt bzw. - ÖN EN ISO 11885
+filtriert) Summe März 1998 1 myg/l
+aller
+Oxidationsstufen)
+Cyanid (leicht - ÖN M 6285
+freisetzbares Dezember 1988 2 myg/l
+Cyanid, als CN)
+DDT - ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+p,p´-DDT 50-29-3 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+o,p´-DDT 789-02-6 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+p,p´-DDE 72-55-9 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+p,p´-DDD 72-54-8 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Di-(2-ethylhexyl- 117-81-7 ISO DIS 18856
+phthalat) Februar 2002 0,2 myg/l
+Dibutylzinn-
+verbindungen - DIN 38407 -
+(als Kation) 13 März 2001 0,01 myg/l
+1,3-Dichlor-2- 96-23-1 - 2 myg/l *3)
+propanol
+1,2-Dichlorethan 107-06-2 ÖN EN ISO 10301
+Februar 1998 2 myg/l
+1,2-Dichlorethen 540-59-0 ÖN EN ISO 10301
+Februar 1998 2 myg/l
+cis-1,2-Dichlorethen 156-59-2 ÖN EN ISO 10301
+Februar 1998 2 myg/l
+trans-1,2- 156-60-5 ÖN EN ISO 10301
+Dichlorethen Februar 1998 2 myg/l
+Dichlormethan 75-09-2 ÖN EN ISO 10301
+Februar 1998 2 myg/l
+2,4-Dichlorphenol 120-83-2 ÖN EN 12673
+April 1999 0,05 myg/l
+2,5-Dichlorphenol 583-78-8 ÖN EN 12673
+April 1999 0,05 myg/l
+Dieldrin 60-57-1 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Dimethylamin 124-40-3 - 2 myg/l *3)
+Diuron 330-54-1 ÖN EN ISO 11369
+Mai 1998 0,03 myg/l
+DOC, organischer - ÖN EN 1484
+Kohlenstoff, gelöst August 1997 0,5 mg/l
+EDTA (als H4EDTA) 60-00-4 ISO/CD 16588
+Februar 2004 0,5 myg/l
+Elektr. Leitfähigkeit - ÖN EN 27888
+(bei 25°C) Dez. 1993
+Endosulfan 115-29-7 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+alpha-Endosulfan 959-98-8 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+beta-Endosulfan 891-86-1 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Endrin 72-20-8 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Ethylbenzol 100-41-4 DIN 38407 -
+9 Mai 1991 5 myg/l
+Fluorid - ÖN EN ISO 10304-
+1 Juli 1995 100 myg/l
+Gesamthärte (in mg - DIN 38409-
+Ca-CO tief 3/l) 6 Jänner 2001
+Heptachlor 76-44-8 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Hexachlorbenzol 118-74-1 ÖN EN ISO 6468
+Juli 1997 0,01 myg/l
+Hexachlorbutadien 87-68-3 ÖN EN ISO 10301
+Februar 1998 0,01 myg/l
+Hexachlorcyclohexan 608-73-1 ÖN EN ISO 6468
+(HCH) Juli 1997 0,02 myg/l
+alpha-HCH 319-84-6 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+beta-HCH 319-85-7 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+gamma-HCH (Lindan) 58-89-9 ÖN EN ISO 6468
+Juli 1997 0,01 myg/l
+delta-HCH 319-86-8 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Isodrin 465-73-6 ÖN EN ISO 6468
+Juli 1997 0,05 myg/l
+Isopropylbenzol 98-82-8 ÖN EN ISO 15680
+März 2004 5 myg/l
+Isoproturon 34123-59-6 ÖN EN ISO 11369
+Mai 1998 0,05 myg/l
+Kalium ÖN EN ISO 11885 1 mg/l
+Kupfer (gesamt bzw. - ÖN EN ISO 11885
+filtriert) März 1998 1 myg/l
+LAS (Lineare
+Alkylbenzol-
+sulfonate) 68411-30-3 - 2 myg/l *4)
+Magnesium ÖN EN ISO 11885 1 mg/l
+Mevinphos 7786-34-7 ÖN EN 12918
+November 1999 0,01 myg/l
+cis-Mevinphos - ÖN EN 12918
+November 1999 0,01 myg/l
+trans-Mevinphos - ÖN EN 12918
+November 1999 0,01 myg/l
+Naphthalin 91-20-3 - 0,2 myg/l
+*3)
+Natrium ÖN EN ISO 11885 1 mg/l
+Nickel (gesamt bzw.
+filtriert) - ISO 17294-2:2003 0,1 myg/l
+Nitrat-Stickstoff - ÖN EN ISO 10304-
+(als NO tief 3-N) 1 Juli 1995 0,06 mg/l
+Nitrit-Stickstoff - ÖN EN 26777
+(als NO tief 2-N) Mai 1993 0,003 mg/l
+4-Nonylphenol
+technisch (Summe der 25154-52-3 - 0,1 myg/l
+quantifizierbaren *1)
+Isomeren des 2- und
+4-Nonylphenol)
+NTA (Nitrilotri- 139-13-9 ISO/CD 16588
+essigsäure) Februar 2004 0,5 myg/l
+Octylphenole 1806-26-4 - 0,02 myg/l
+*1)
+4-(1,1,3,3-
+Tetramethyl- 140-66-9 - 0,02 myg/l
+butyl)phenol *1)
+Omethoat 1113-02-6 ÖN EN 12918
+November 1999 50 myg/l
+PAK - ISO 17993: 2002 0,01 myg/l
+Pentachlorbenzol 608-93-9 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Pentachlornitrobenzol 82-68-8 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Pentachlorphenol 87-86-5 ÖN EN 12673
+April 1999 0,01 myg/l
+Phosalon 2310-17-0 ÖN EN 12918
+November 1999 0,01 myg/l
+Orthophosphat-P - ÖN EN ISO 6878 Fließ-
+Sept. 2004 gewässer:
+0;005 mg/l
+Seen
+0,003 mg/l
+Gesamtphosphor
+(filtriert und - ÖN EN ISO 6878
+unfiltriert) Sept. 2004 0,005 mgP/l
+pH-Wert - DIN 38404-C5
+Jänner 1984
+Quecksilber (gesamt - ÖN EN 12338
+bzw. filtriert) Oktober 1998 0,1 myg/l
+Sauerstoff – gelöst - ÖN EN 25814
+und Sättigung Juni 1993 0,2 mg/l
+Sebuthylazin 7286-69-3 ÖN EN ISO 10695
+November 2000 0,05 myg/l
+Selen (filtriert) - ÖN EN ISO 15586
+Februar 2 myg/l
+2004
+Silber (filtriert) - ÖN EN ISO 15586
+Februar 2004 1 myg/l
+Simazin 122-34-9 ÖN EN ISO 10695
+November 2000 0,1 myg/l
+Sulfat - ÖN EN ISO 10304-
+1 Juli 1995 1 mgSO4/l
+Temperatur - ÖNORM M 6616
+Wasser März 1994
+Tetrachlorethen 127-18-4 ÖN EN ISO 10301
+Februar 1998 0,2 myg/l
+Tetrachlormethan 56-23-5 ÖN EN ISO 10301
+Februar 1998 0,1 myg/l
+TOC, organischer - ÖN EN 1484
+Kohlenstoff, gesamt August 1997 0,5 mg/l
+Tributylzinn-Kation - ISO/DIS 17353 0,01 myg/l
+Trichlorbenzole 12002-48-1 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+1,2,3-Trichlorbenzol 87-61-6 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+1,2,4-Trichlorbenzol 120-82-1 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+1,3,5-Trichlorbenzol 108-70-3 ÖN EN ISO 6468
+Juli 1997 0,02 myg/l
+Trichlorethen 79-01-6 ÖN EN ISO 10301
+Februar 1998 0,2 myg/l
+Trichlorfon 52-68-6 - 30myg/l *3)
+Trichlormethan 67-66-3 ÖN EN ISO 10301
+Februar 1998 0,3 myg/l
+Trifluralin 1582-09-8 ÖN EN ISO 10695
+November 2000 0,05 myg/l
+Xylole 1330-20-7 ÖN EN ISO 15680
+März 2004 0,5 myg/l
+o-Xylol 95-47-6 ÖN EN ISO 15680
+März 2004 0,5 myg/l
+m-Xylol 108-38-3 ÖN EN ISO 15680
+März 2004 0,5 myg/l
+p-Xylol 106-42-3 ÖN EN ISO 15680
+März 2004 0,5 myg/l
+Zink (gesamt bzw.
+filtriert) 7440-66-6 ÖN EN ISO 15586
+Februar 2004 0,5 myg/l
+Hinweise auf analytische Methoden, mit denen die angeführten Mindestbestimmungsgrenzen erreicht werden:
+*1) mittels Gaschromatographie mit massenspektrometrischem Detektor
+(GC/MS) oder mittels Hochdruckflüssigkeitschromatographie mit massenspektrometrischem Detektor (HPLC/MS);
+*2) mittels Hochdruckflüssigkeitschromatographie mit
+massenspektrometrischem Detektor (HPLC/MS);
+*3) mittels Gaschromatographie mit massenspektrometrischem Detektor
+(GC/MS);
+*4) mittels Hochdruckflüssigkeitschromatographie und UV-Detektor
+(HPLC/UV);
+*5) mittels Gaschromatographie mit massenspektrometrischem Detektor
+(GC/MS) oder mittels Hochdruckflüssigkeitschromatographie mit UV-Detektor (HPLC/UV) oder mittels Flüssigkeitschromatographie mit massenspektrometrischem Detektor (LC/MS).
+Die analytische Nachweisgrenze soll mindestens 50% der analytischen Bestimmungsgrenze betragen. Fehlt für einzelne Messdaten, die unter der analytischen Bestimmungsgrenze liegen, die Angabe der analytischen Nachweisgrenze, ist diese mit 50% der analytischen Bestimmungsgrenze anzusetzen.
+**Abschnitt III**
+Qualitätssicherung
+Das zu betreibende Qualitätssicherungssystem hat jedenfalls folgende Maßnahmen der internen Qualitätskontrolle durch das Institut, das die Probenahme bzw. analytische Messung durchführt, zu umfassen:
+- - Erarbeitung einer Standard Operation Procedure (SOP) für Probenahme (einschließlich Konservierung), Gebindevorbereitung und Transport;
+- - Durchführung von Probenahme und Analytik durch qualifiziertes Personal;
+- - vollständige Erhebung des Ortsbefundes einschließlich einer Angabe der Lageskizze;
+- - genaue Beschreibung der angewandten Analyseverfahren unter Verweis auf die angewendete Verfahrensnorm bzw. Verfahrensvorschrift. Bei der Analyse eines Schadstoffes, für den in Abschnitt II keine Basisnormmethode angegeben ist, sind alle Analysenschritte jederzeit nachvollziehbar zu dokumentieren;
+- - Durchführung problemorientierter Kalibrierungen unter Einbeziehung sämtlicher Probenvorbereitungsschritte im Sinne der ÖN DIN 32645 März 1996;
+- - Ermittlung der Verfahrenskenndaten des Routinebetriebes im Sinne der ÖN DIN 32645 März 1996, insbesondere:
+  - i. analytische Nachweisgrenze unter Einbeziehung sämtlicher
+Probenvorbereitungsschritte,
+ii. analytische Bestimmungsgrenze für das Gesamtverfahren (Probenvorbereitung und Analyse),
+iii. 95%-Vertrauensbereich der analytischen Bestimmungsgrenze,
+iv. obere Grenze des Arbeitsbereiches des Verfahrens,
+  - v. Steigung der Kalibriergeraden,
+vi. Reststandardabweichung,
+vii. relative Verfahrensstandardabweichung in der Mitte des Kalibrierbereiches;
+- - Angabe der erforderlichen Probenvolumina;
+- - bei Verfahren mit gesonderter Probenvorbereitung die Ermittlung der mittleren Wiederfindungsraten;
+- - regelmäßige Durchführung von Blindwertüberprüfungen;
+- - regelmäßige Überprüfung der Wiederfindungsraten;
+- - regelmäßige Kontrolle der analytischen Verfahren mit zertifizierten Standards oder Referenzmaterialien (Rückführbarkeit und Richtigkeit);
+- - laufende Kontrolle der Gleichmäßigkeit der analytischen Verfahren durch Messung von Kontrollstandards im Bereich der am häufigsten gemessenen Konzentrationen in Realproben. Führen entsprechender Kontroll- und Regelkarten und Dokumentation aller ergriffenen Maßnahmen im Falle der Überschreitung der definierten Eingriffsgrenzen;
+- - laufende Durchführung von Mehrfachbestimmungen;
+- - laufende Durchführung von Plausibilitätskontrollen;
+- - laufende erfolgreiche Teilnahme an einschlägigen anerkannten Ringversuchen und Laborvergleichstests;
+- - laufende Überprüfung der Vollständigkeit der bearbeiteten Proben und der beauftragten Untersuchungen;
+- - schriftliche Dokumentation von Probenahme und Probelauf einschließlich näherer Informationen über Eingang der Proben, Zeitpunkt der Analysen, allfällige aufgetretene Störungen, und weitere verfahrenstypische systematisch geordnete Informationen;
+- - laufende Dokumentation aller Maßnahmen und Ergebnisse der internen Qualitätskontrolle in einem Qualitätssicherungshandbuch festzuhalten. Die Erstellung dieses Qualitätssicherungshandbuches hat unter Zugrundelegung der ÖN EN ISO 17025; Jänner 2005) oder einer anderen gleichwertigen Vorschrift zu erfolgen. Die Dokumentation ist laufend fortzuschreiben und mindestens zehn Jahre einschaubar aufzubewahren;
+- - Gewährleistung der laufenden Einhaltung der im Qualitätssicherungshandbuch getroffenen Festlegungen, insbesondere das Arbeiten nach validierten Analysenmethoden.
+Die Definitionen der messtechnischen Begriffe sind der Normvorschrift „Chemische Analytik – Nachweis-, Erfassungs- und Bestimmungsgrenzen – Ermittlung unter Wiederholungen – Begriffe, Verfahren, Auswertung“ (ÖN DIN 32645 März 1996) zu entnehmen.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40085604","since":"2006-12-22"} -->
+
+**Anlage 4**
+Anzuwendende Untersuchungsmethoden Biologie und Hydromorphologie *1)
+- 1. Leitfaden für die Erhebung der biologischen Qualitätselemente
+Teil A: Fließgewässer
+Teil B: Seen
+Teil C: Arbeitssicherheit
+- 2. Leitfaden für die hydromorphologische Zustandserhebung
+____________________________________________________________________ *1) Der Leitfaden für die Erhebung der biologischen und hydromorphologischen Qualitätselemente erscheint in mehreren Heften, wobei jedes Heft einem biologischen Qualitätselement gewidmet ist bzw. der hydromorphologischen Bewertungsmethode. Die Teile des Leitfadens werden in den nächsten Wochen auf der Homepage des BMLFUW veröffentlicht.
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40085605","since":"2006-12-22"} -->
+
+**Anlage 5**
+Plausibilitätsprüfung von Bewertungsergebnissen biologischer Qualitätselemente
+/Dokumente/Bundesnormen/NOR40085605/image001.png
+**Erläuterung:**
+- 1. Die Auswahl der Messstelle (Entnahmepunkt innerhalb des vorgegebenen Bereiches), der Vorgang der Datenerbebung im Freiland und die Berechnung der für die Bewertung relevanten Indices erfolgen nach den Festlegungen in der Anlage 7.
+- 2. Wird das Endergebnis als plausibel eingestuft, gilt das Bewertungsergebnis.
+- 3. Wird das Endergebnis als nicht plausibel eingestuft, sind folgende mögliche Ursachen zu prüfen:
+**a) Stimmt die für die Berechnungen verwendete, in der Methodenrichtlinie festgelegte Referenz mit der tatsächlich an der Probenahmestelle zu erwartenden Referenz überein?**
+Grund für die Abweichung von der für den jeweiligen Gewässertyp theoretisch zu erwartenden Referenz kann eine standorttypische Ausprägung sein, dh. dass durch besondere Bedingungen wie zB Verebnung, Schluchtstrecken, Gletschereinfluss oder Mooreinfluss abweichende Verhältnisse herrschen.
+Falls keine standorttypischen Ausprägungen vorliegen, entspricht das Gewässer einem anderen Typ als ursprünglich angenommen. Unter Verwendung angepasster Referenzwerte müssen die Berechnungen neu durchgeführt werden.
+**b) Sind natürliche Ursachen für Extrembedingungen verantwortlich?**
+Natürliche Ursachen wie außergewöhnliche Hitze oder starke Regenereignisse können zu extremen Bedingungen wie Austrocknung, Temperaturerhöhung, Salzanreicherung, Sauerstoffarmut oder Hochwasser führen. Diese Extrembedingungen können zu falschen Bewertungen führen, da sie in den Bewertungssystemen nicht berücksichtigt werden können.
+Falls solche Extrembedingungen vorgelegen haben, muss die Probennahme wiederholt werden.
+**c) Liegt ein Fehler bei Probenahme oder Analytik vor?**
+Es ist zu überprüfen, ob die Anforderungen der Methodenrichtlinien hinsichtlich Methodik, Entnahmezeit und -ort und Bearbeitung der Proben eingehalten wurden und ob Fehler bei der taxonomischen Bestimmung von Organismen gemacht wurden. Bei Vorliegen derartiger Fehler muss die Beprobung wiederholt werden. Eventuell kann eine neuerliche Auswahl der Probenahmestelle erforderlich sein.
+d) Wenn keiner der angeführten Punkte zutrifft, die Bewertung aber trotzdem nicht plausibel erscheint, sollte die Beprobung jedenfalls wiederholt werden.
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40085606","since":"2006-12-22"} -->
+
+Anlage 6
+Anzahl und Kriterien zur Bestimmung der Position der Messstellen im
+Wasserkörper bei hydromorphologischer Belastung
+____________________________________________________________________
+Anzahl
+Belastung Messstellen Position der Messstellen
+____________________________________________________________________
+Morphologie 2 in den längsten zusammenhängenden
+Abschnitten mit dominanten Eingriffen
+____________________________________________________________________
+Restwasser 2 1. direkt stromabwärts der Ausleitung
+____________________________________________________________________
+2. an hydrologisch definiertem Punkt wo
+MQrw MJNQt (Vorschlag: ½ MJNQt)
+____________________________________________________________________
+Schwall 2 1. direkt stromabwärts der Einleitung
+____________________________________________________________________
+2. an hydrologisch definiertem Punkt wo
+Sunk: Schwall 1:5 (Vorschlag:
+1:10)
+____________________________________________________________________
+Kontinuums-
+Unterbrechung 1 - 2 1. oberhalb der Kontinuumsunterbrechung
+____________________________________________________________________
+2. im Fall mehrerer
+Kontinuumsunterbrechungen:
+zusätzlich stromab der letzten
+____________________________________________________________________
+Stau 2 1. Stauwurzel
+____________________________________________________________________
+2. stromauf der Staumauer
+____________________________________________________________________
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40085607","since":"2006-12-22"} -->
+
+**Anlage 7**
+**Kriterien zur Auswahl der repräsentativen Wasserkörper für eine Belastungsgruppe:**
+**1. Berücksichtigung zusätzlicher Belastungsinformation:**
+Falls über die Ergebnisse der Ist-Bestandsanalyse hinausgehende quantitative Belastungsinformation verfügbar ist, sollen die repräsentativen Messstellen die auftretenden Größenordnungen der Belastung erfassen.
+**2. Berücksichtigung bestehender Messdaten:**
+Falls Messergebnisse, die nach den in Anlage 7 festgelegten Methoden gewonnen wurden, verfügbar sind, können diese verwendet werden.
+**3. Berücksichtigung hydrologischer Zusammenhänge:**
+Messstellen sollen so gewählt werden, dass sie in einem hydrologischen Zusammenhang stehen. Um jährliche Schwankungen zu kompensieren und die Vergleichbarkeit der Messungen innerhalb eines Jahres zu gewährleisten, sind sie innerhalb eines Teileinzugsgebietes bzw. längs eines Fließgewässers zu legen.
+**4. Praktische Kriterien:**
+Die Messstelle sollte gut erreichbar sein und auf die Organismen störend wirkende Einflüsse wie Badebetrieb, Viehtränke oder Wildwechsel sollten nicht vorhanden sein.
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40085608","since":"2006-12-22"} -->
+
+**Anlage 8**
+Operative Überwachung von Fließgewässern – Festlegung des minimalen
+Parameterumfangs für jede Belastungskategorie
+Kreuze ohne Klammern kennzeichnen jene Parameter für biologische Qualitätselemente mit der höchsten Aussagekraft.
+Kreuze in Klammern kennzeichnen jene Parameter für biologische Qualitätselemente mit geringerer, aber deutlich vorhandener Aussagekraft, die gemäß §11 Abs.2 zur Schärfung eines nicht eindeutig bestimmbaren Ergebnisses zusätzlich überwacht werden können.
+(Anm.: Tabelle nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+BGBl. II Nr.479/2006
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR40085609","since":"2006-12-22"} -->
+
+**Anlage 9**
+Seen – Überblicksmessnetz
+(Anm.: Anlage (Tabelle) nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+BGBl. II Nr.479/2006
+
+## Anl. 10
+<!-- {"label":"Anl. 10","id":"NOR40085610","since":"2006-12-22"} -->
+
+**Anlage 10**
+**Seen – Tiefenstufen**
+Bei Seen sind zur Analyse der chemischen Parameter an den Messstellen Einzelproben aus mehreren Tiefenstufen zu entnehmen, wobei folgende Mindestanzahl der Einzelproben einzuhalten ist:
+- 1. Während der Stagnationsphasen:
+  - i. Epilimnion: 3 Tiefenstufen
+  - ii. Metalimnion: bis 20 Meter: 2 Tiefenstufen
+  - iii. Hypolimnion: 1 Tiefenstufe pro 20 Meter, die letzte Einzelprobe 1 Meter über Grund
+- 2. Während der Zirkulationsphasen:
+  - iv. Epilimnion: 1 Tiefenstufe
+  - v. Metalimnion: bis 20 Meter: 1 Tiefenstufe
+  - vi. Hypolimnion: 1 Tiefenstufe pro 30 Meter, die letzte Einzelprobe 1 Meter über Grund
+Im Neusiedler See wird eine Tiefenstufe, in der Alten Donau werden zwei Tiefenstufen (Oberfläche, über Grund) beprobt. Die Ermittlung einer mittleren Konzentration erfolgt bei den geschichteten Seen als volumengewichtetes arithmetisches Mittel der Proben aus den einzelnen Tiefenstufen.
+
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR40085611","since":"2006-12-22"} -->
+
+**Anlage 11**
+**Operative Überwachung von Seen – Festlegung des minimalen Parameterumfangs für jede Belastungskategorie**
+Kreuze ohne Klammern kennzeichnen jene Parameter für biologische Qualitätselemente mit der höchsten Aussagekraft.
+Kreuze in Klammern kennzeichnen jene Parameter für biologische Qualitätselemente mit geringerer, aber deutlich vorhandener Aussagekraft, die gemäß § 17 Abs. 2 zur Schärfung eines nicht eindeutig bestimmbaren Ergebnisses zusätzlich überwacht werden können.
+| Biologische Qualitätselemente: Belastungen: | Physikalische und chemische Grundparameter* | Schadstoffe | Phytobenthos | Phytoplankton | Makrophyten | Makrozoobenthos | Fische |
+| Stoffliche Belastungen |
+| Sichttiefe | x | x |
+| Temperatur | x | x |
+| Sauerstoffhaushalt | x | (x) | x |
+| Organische Belastung | x | x | (x) |
+| Nährstoffe | x | x | (x) |
+| Salzgehalt | x | (x) | x |
+| Versauerung | x | x | (x) |
+| Schadstoffe | Relevanter Schadstoff |
+| Hydromorphologische Belastungen |
+| Wasserhaushalt | x | (x) |
+| Morphologie | x | (x) |
+*Nur die jeweils relevanten Parameter aus dem Parameterblock physikalische und chemische Grundparameter werden untersucht.
+
+## Anl. 12
+<!-- {"label":"Anl. 12","id":"NOR40085612","since":"2006-12-22"} -->
+
+**Anlage 12**
+**Anzahl der Messstellen für das Isotopenmessnetz je Bundesland**
+| Bundesland | Anzahl Messstellen |
+| Burgenland | 3 |
+| Kärnten | 10 |
+| Niederösterreich | 10 |
+| Oberösterreich | 15 |
+| Salzburg | 11 |
+| Steiermark | 9 |
+| Tirol | 20 |
+| Vorarlberg | 6 |
+| Wien | 3 |
+| Summe | 87 |
+Das Isotopenmessnetz beinhaltet Niederschlagsmessstellen sowie Oberflächengewässermessstellen (Fließgewässer und Seen).
+
+## Anl. 13
+<!-- {"label":"Anl. 13","id":"NOR40085613","since":"2006-12-22"} -->
+
+**Anlage 13**
+**Grundwasserkörper**
+**1. Oberflächennahe Grundwasserkörper**
+| Nummer | Bezeichnung | Überwachung des mengenmäßigen Zustands über den Wasserstand | Überwachung des mengenmäßigen Zustands über die Bilanz |
+| GK100127 | Günstal [LRR] | X |
+| GK100133 | Safental [LRR] | X |
+| GK100042 | Traun [DUJ] | X |
+| GK100043 | Unteres Ennstal (Stmk) [DUJ] | X |
+| GK100174 | Ilz und Rittscheintal [LRR] | X |
+| GK100066 | Metnitztal [DRA] | X |
+| GK100041 | Palten [DUJ] | X |
+| GK100135 | Stooberbachtal [LRR] | X |
+| GK100136 | Stremtal [LRR] | X |
+| GK100004 | Lechtal [DBJ] | X |
+| GK100021 | Parndorfer Platte [LRR] | X |
+| GK100058 | Altes Gurktal [DRA] | X |
+| GK100018 | Heideboden [DUJ] | X |
+| GK100039 | Mittleres Ennstal (Trautenfels bis Gesäuse) [DUJ] | X |
+| GK100132 | Rabnitztal [LRR] | X |
+| GK100023 | Südl. Machland [DUJ] | X |
+| GK100001 | Großache [DBJ] | X |
+| GK100037 | Liesing [MUR] | X |
+| GK100040 | Oberes Ennstal (Landesgrenze bis Trautenfels) [DUJ] | X |
+| GK100022 | Pielachtal [DUJ] | X |
+| GK100068 | Tiebel [DRA] | X |
+| GK100126 | Feistritztal [LRR] | X |
+| GK100103 | Kainach [MUR] | X |
+| GK100063 | Klagenfurter Becken [DRA] | X |
+| GK100065 | Lavanttal [DRA] | X |
+| GK100100 | Murdurchbruchstal (Bruck/Mur – Graz/Andritz) [MUR] | X |
+| GK100101 | Oberes Murtal [MUR] | X |
+| GK100069 | Unteres Gurktal [DRA] | X |
+| GK100150 | Walgau [RHE] | X |
+| GK100104 | Lassnitz, Stainzbach [MUR] | X |
+| GK100067 | Rosental [DRA] | X |
+| GK100017 | Erlauftal / Pöchlarner Feld [DUJ] | X |
+| GK100038 | Linzer Becken [DUJ] | X |
+| GK100003 | Kobernaußerwald, Hausruck [DBJ] | X |
+| GK100062 | Jauntal [DRA] | X |
+| GK100064 | Krappfeld [DRA] | X |
+| GK100060 | Gailtal [DRA] | X |
+| GK100005 | Pinzgauer Saalachtal [DBJ] | X |
+| GK100131 | Raabtal [LRR] | X |
+| GK100027 | Unteres Ennstal (NÖ, OÖ) [DUJ] | X |
+| GK100130 | Pinkatal [LRR] | X |
+| GK100106 | Sulm und Saggau [MUR] | X |
+| GK100129 | Lafnitztal [LRR] | X |
+| GK100019 | Machland [DUJ] | X |
+| GK100156 | Mürz [MUR] | X |
+| GK100025 | Traisental [DUJ] | X |
+| GK100044 | Vöckla – Ager – Traun – Alm [DUJ] | X |
+| GK100045 | Welser Heide [DUJ] | X |
+| GK100028 | Ybbstal / Ybbser Scheibe [DUJ] | X |
+| GK100134 | Seewinkel [LRR] | X |
+| GK100061 | Glantal [DRA] | X |
+| GK100099 | Mittl. Murtal Knittelfeld bis Bruck/Mur [MUR] | X |
+| GK100098 | Leibnitzer Feld [MUR] | X |
+| GK100102 | Unteres Murtal [MUR] | X |
+| GK100036 | Eferdinger Becken [DUJ] | X |
+| GK100149 | Rheintal [RHE] | X |
+| GK100096 | Aichfeld-Murboden (Judenburg – Knittelfeld) [MUR] | X |
+| GK100097 | Grazer Feld (Graz/Andritz – Wildon) [MUR] | X |
+| GK100059 | Drautal [DRA] | X |
+| GK100006 | Unteres Salzachtal [DBJ] | X |
+| GK100026 | Tullnerfeld [DUJ] | X |
+| GK100002 | Inntal [DBJ] | X |
+| GK100020 | Marchfeld [DUJ] | X |
+| GK100024 | Südl. Wiener Becken [DUJ] | X |
+**2. Oberflächennahe Gruppen von Grundwasserkörpern**
+| Nummer | Bezeichnung | Überwachung des mengenmäßigen Zustands über den Wasserstand | Überwachung des mengenmäßigen Zustands über die Bilanz |
+| GK100047 | Grauwackenzone Mitte [DUJ] | X |
+| GK100110 | Grazer Bergland westlich der Mur [MUR] | X |
+| GK100078 | Weststeirisches Hügelland [DRA] | X |
+| GK100083 | Grauwackenzone [LRR] | X |
+| GK100139 | Günser Gebirge Umland [LRR] | X |
+| GK100008 | Helvetikum [DBJ] | X |
+| GK100146 | Hügelland Rabnitz [LRR] | X |
+| GK100192 | Leithagebirge [LRR] | X |
+| GK100089 | Nördliche Kalkalpen [LRR] | X |
+| GK100120 | Seetaler Alpen Nord [MUR] | X |
+| GK100093 | Semmering [LRR] | X |
+| GK100016 | Südliche Flyschzone [DBJ] | X |
+| GK100184 | Turrach, Kreischberg, Frauenalpe, Stolzalpe [MUR] | X |
+| GK100107 | Fischbacher Alpen [MUR] | X |
+| GK100108 | Grauwackenzone Mitte [MUR] | X |
+| GK100071 | Grebenzen [DRA] | X |
+| GK100187 | Hügelland Raab West [LRR] | X |
+| GK100117 | Nördliche Kalkalpen [MUR] | X |
+| GK100155 | Südliche Flyschzone [RHE] | X |
+| GK100011 | Böhmische Masse [DBJ] | X |
+| GK100109 | Grazer Bergland östlich der Mur [MUR] | X |
+| GK100113 | Kristallin der Koralpe, Stubalpe und Gleinalpe [MUR] | X |
+| GK100153 | Molasse und nördliche Flyschzone [RHE] | X |
+| GK100054 | Salzburger Alpenvorland [DUJ] | X |
+| GK100148 | Wechselgebiet [LRR] | X |
+| GK100123 | Weststeirisches Hügelland [MUR] | X |
+| GK100191 | Bucklige Welt [LRR] | X |
+| GK100151 | Helvetikum [RHE] | X |
+| GK100181 | Hügelland Raab Ost [LRR] | X |
+| GK100194 | Karawanken [DRA] | X |
+| GK100116 | Niedere Tauern einschl. Seckauer Tauern [MUR] | X |
+| GK100138 | Grazer Bergland östlich der Mur [LRR] | X |
+| GK100183 | Hügelland zwischen Mur und Raab [MUR] | X |
+| GK100114 | Kristallin nördlich des Mürztales einschl. Grauwackenzone [MUR] | X |
+| GK100152 | Kristallin [RHE] | X |
+| GK100052 | Niedere Tauern einschl. Grauwackenzone [DUJ] | X |
+| GK100012 | Oberinnviertler Seenplatte [DBJ] | X |
+| GK100075 | Sattnitz [DRA] | X |
+| GK100178 | Südl. Wiener Becken- Ostrand [LRR] | X |
+| GK100137 | Fischbacher Alpen [LRR] | X |
+| GK100128 | Ikvatal [LRR] | X |
+| GK100154 | Nördliche Kalkalpen [RHE] | X |
+| GK100015 | Schlierhügelland [DBJ] | X |
+| GK100056 | Schlierhügelland [DUJ] | X |
+| GK100081 | Wulkatal [LRR] | X |
+| GK100094 | Böhmische Masse [MAR] | X |
+| GK100055 | Salzburger Hohe Tauern [DUJ] | X |
+| GK100176 | Südl. Wiener Becken- Ostrand [DUJ] | X |
+| GK100079 | Böhmische Masse [ELB] | X |
+| GK100185 | Salzburger Hohe Tauern [MUR] | X |
+| GK100035 | Weinviertel [DUJ] | X |
+| GK100188 | Flyschzone [DUJ] | X |
+| GK100077 | Südliche Kalkalpen [DRA] | X |
+| GK100013 | Salzach – Inn – Mattig [DBJ] | X |
+| GK100014 | Salzburger Alpenvorland [DBJ] | X |
+| GK100032 | NÖ Alpenvorland [DUJ] | X |
+| GK100095 | Weinviertel [MAR] | X |
+| GK100186 | Zentralzone [DRA] | X |
+| GK100057 | Traun – Enns – Platte [DUJ] | X |
+| GK100189 | Nördliche Kalkalpen [DUJ] | X |
+| GK100190 | Böhmische Masse [DUJ] | X |
+| GK100010 | Zentralzone [DBJ] | X |
+| GK100009 | Nördliche Kalkalpen [DBJ] | X |
+**3. Einzel-Tiefengrundwasserkörper**
+| Nummer | Bezeichnung | Überwachung des mengenmäßigen Zustands über den Wasserstand | Überwachung des mengenmäßigen Zustands über die Bilanz |
+| GK100158 | TGWK Thermalgrundwasser [DUJ] | X | X |
+**4. Gruppen von Tiefengrundwasserkörpern**
+| Nummer | Bezeichnung | Überwachung des mengenmäßigen Zustands über den Wasserstand | Überwachung des mengenmäßigen Zustands über die Bilanz |
+| GK100162 | TGWK Donau Ost – Heideboden [DUJ] |
+| GK100159 | TGWK Enns [DUJ] | X |
+| GK100169 | TGWK Oststeirisches Becken [MUR] | X |
+| GK100171 | TGWK Weststeirisches Becken [MUR] | X |
+| GK100157 | TGWK Tertiärsande [DBJ] | X |
+| GK100193 | TGWK Rabnitzeinzugsgebiet [LRR] | X |
+| GK100168 | TGWK Steirisches u. Pannonisches Becken [LRR] | X |
+| GK100160 | TGWK Tertiärsande [DUJ] | X |
+
+## Anl. 14
+<!-- {"label":"Anl. 14","id":"NOR40085614","since":"2006-12-22"} -->
+
+**Anlage 14**
+**Grundwassermessstellen je Bundesland**
+| Bundesland | Messstellenanzahl |
+| Burgenland | 120 |
+| Kärnten | 229 |
+| Niederösterreich | 460 |
+| Oberösterreich | 290 |
+| Salzburg | 167 |
+| Steiermark | 393 |
+| Tirol | 237 |
+| Vorarlberg | 75 |
+| Wien | 45 |
+| Summe Österreich | 2016 |
+
+## Anl. 15
+<!-- {"label":"Anl. 15","id":"NOR40085615","since":"2006-12-22"} -->
+
+**Anlage 15**
+**Anzuwendende Untersuchungsmethoden Chemie**
+**Grundwasser**
+**Abschnitt I**
+Probenahme und Probenvorbereitung
+Die Probenahme ist anhand von repräsentativ gewonnenen Stichproben nach dem Stand der Probenahmetechnik vorzunehmen. Eine Standart Operation Procedure (SOP) für die Probenahme hat erstellt und verbindlich angewandt zu werden.
+Die entnommenen Proben sind entsprechend den angeführten Normverfahren zu behandeln, gegebenenfalls zu stabilisieren und zu konservieren und umgehend ihrer Untersuchung zuzuführen. Rasch veränderliche Schadstoffe und physikalisch-chemische Hilfsparameter sind unmittelbar vor Ort zu bestimmen. Bezüglich der Entnahme, Konservierung, Vorbehandlung, Aufbewahrung und des Transports der Proben sind die nachfolgenden allgemeinen Normmethoden zu beachten:
+ÖN EN 25667-1, Jänner 1994: Wasserbeschaffenheit – Probenahme –
+Teil 1
+ÖN EN 25667-2, Jänner 1994: Wasserbeschaffenheit – Probenahme –
+Teil 2
+ÖN EN ISO 5667-3, Mai 2004: Wasserbeschaffenheit – Probenahme –
+Teil 3
+ISO 5667-11, März 1993: Water Quality – Sampling Guidance on sampling of groundwaters ISO 5667-14, September 1998: Water Quality – Sampling Guidance on quality assurance of environmental water sampling and handling
+ISO 5667-18, April 2001: Water Quality – Sampling Guidance on sampling of groundwater at contaminated sites
+Sämtliche für die Beurteilung der durchgeführten Probenahme maßgeblichen Umstände sind aufzuzeichnen.
+Ist zur Entnahme einer repräsentativen Probe eine Bepumpung der Messsstelle notwendig, so sind die für den Bepumpungsvorgang relevanten (Förderstrom, Fördermenge, Absenkung) sowie für die Beurteilung der Repräsentativität der Probe maßgeblichen Begleitparameter (Temperatur, Leitfähigkeit, pH, Sauerstoff) zu messen und EDV-mäßig zu erfassen. Ausdrucke dieser Aufzeichnungen sind wesentlicher Teil des Entnahmeprotokolls.
+**Abschnitt II**
+Chemische Analyse
+Die Analyse der Parameter erfolgt in der Regel aus der unfiltrierten Probe. Soweit bei spezifischen Parametern erforderlich, hat die Filtration über ein geeignetes, zumindest stichprobenartig auf Kontaminationsfreiheit geprüftes Filtermedium mit Porenweite 0,45 mym zu erfolgen. Die Produktspezifikation und Blindwertprüfung der verwendeten Filter ist zu dokumentieren.
+Zur Gewährleistung eines Mindeststandards bei der Bewertung von Messergebnissen im Sinne dieser Verordnung ist die chemische Analyse der Parameter nach den in der folgenden Tabelle, zweite Spalte, angeführten Basisnormmethoden durchzuführen. Parameter, für die in dieser Tabelle keine Basisnormmethode angegeben ist, sind nach einem geeigneten, in der Fachliteratur beschriebenen Analyseverfahren zu untersuchen. Die angewendeten Analyseverfahren sind derart zu optimieren, dass die in der Tabelle, Spalte 4, angeführten Mindestbestimmungsgrenzen jedenfalls erreicht werden. Alternativ zu den angeführten bzw. in der Literatur beschriebenen Methoden können auch andere Verfahren herangezogen werden, wenn unter Verwendung der statistischen Testverfahren nach der Normvorschrift DIN 38402 T 71, November 2002 gezeigt werden kann, dass die angegebenen Mindestbestimmungsgrenzen erreicht werden. Die analytische Nachweisgrenze der jeweils angewendeten Messverfahren ist zu dokumentieren.
+Als analytische Bestimmungsgrenze ist jene Konzentration eines Parameters definiert, bei der unter Zugrundelegung einer statistischen Sicherheit von 95% die relative Ergebnisunsicherheit, definiert als der Quotient aus dem halben, zweiseitigen Prognoseintervall und der zugehörigen Konzentration, einen Wert kleiner 1 annimmt. Bei nichtkalibrierfähigen Verfahren ist die relative Ergebnisunsicherheit als Quotient des Vertrauensintervalls und der zugehörigen Konzentration zu berechnen. Als analytische Nachweisgrenze ist jene Konzentration eines Parameters definiert, die dem kritischen Wert der Messgröße zuzuordnen ist, wobei der kritische Wert der Messgröße jener Messwert ist, bei dessen Überschreitung unter Zugrundelegung einer statistischen Sicherheit von 95% erkannt wird, dass die Konzentration des Schadstoffes in der Analysenprobe größer ist als diejenige der Leerprobe. Die kritische Messgröße ist gemäß Normvorschrift DIN 32645 aus der Kalibrierfunktion oder bei nicht kalibrierfähigen Verfahren aus Einzelmessungen an Leerproben zu ermitteln.
+Die Ermittlung der analytischen Bestimmungsgrenze und der analytischen Nachweisgrenze ist für das Gesamtverfahren gemäß DIN 38402, Teil 51 vorzunehmen. Erscheint ein Messwert, insbesondere im Vergleich mit bereits vorliegenden Datenreihen der betreffenden Messstelle unplausibel, sind geeignete Maßnahmen zur Aufklärung zu ergreifen, die von einer Stellungnahme des Probennehmers bzw. des Analysenlabors bis zu einer Laborüberprüfung reichen können. Ist der Grund für das unplausible Ergebnis nicht feststellbar, kann eine Nachmessung oder Nachbeprobung notwendig sein.
+Ergibt sich aufgrund nicht vorhersehbarer äußerer Umstände oder aufgrund aufgetretener Messfehler, dass bei einem Messwert einer Messreihe für die qualitative Beurteilung des Grundwasserkörpers nicht herangezogen werden kann, ist grundsätzlich eine Nachbeprobung bzw. -messung erforderlich. Die Beurteilung erfolgt dann unter Hinzunahme des nachgelieferten Datensatzes.
+Stehen zusätzliche, außerhalb des gegenständlichen Monitoringprogrammes erhobene Daten zur Verfügung, können diese in eine Beurteilung miteinbezogen werden, sofern sie entsprechend den unter §24 Abs.1 bis 3 genannten oder mit diesen vergleichbaren Vorgaben gewonnen wurden und sie zur Beurteilung des Grundwassers zweckdienlich erscheinen.
+**Abschnitt III**
+Parameter
+1. Parameterblock 1
+1.1. Probenahme und Vor-Ort-Parameter
+____________________________________________________________________
+Parameter Verfahren *2) Einheit MBG
+____________________________________________________________________
+Abstich - m -
+____________________________________________________________________
+Förderstrom bei
+Probenahme - l/s -
+____________________________________________________________________
+Gesamtfördervolumen - l -
+____________________________________________________________________
+Quellschüttung - l/s -
+____________________________________________________________________
+organoleptische
+Feststellungen von:
+____________________________________________________________________
+Färbung sensorisch - -
+____________________________________________________________________
+Trübung sensorisch - -
+____________________________________________________________________
+Geruch sensorisch - -
+____________________________________________________________________
+Messung von:
+____________________________________________________________________
+Wassertemperatur ÖN M 6616 – Mrz. 1994 °C -
+____________________________________________________________________
+pH-Wert DIN 38404 C5 – Aug. 2005 - -
+____________________________________________________________________
+elektr. Leitf.
+(bei 20°C) ÖN EN 27888 – Dez. 1993 myS/cm -
+____________________________________________________________________
+Sauerstoffgehalt ÖN EN 25814 – Jun. 1993 mg O2/l 0,2
+____________________________________________________________________
+1.2. Chemisch-analytische Parameter
+____________________________________________________________________
+Parameter Verfahren *2) Einheit MBG
+____________________________________________________________________
+Gesamthärte ÖN M 6268 – Jan. 2004 °dH 1
+____________________________________________________________________
+Karbonathärte ÖN EN ISO 9963 – Feb. 1996 °dH 1
+____________________________________________________________________
+Hydrogencarbonat ÖN EN ISO 9963 – Feb. 1996 mg/l 3
+____________________________________________________________________
+Calcium ÖN EN ISO 11885 – Mär. 1988 mg/l 3
+____________________________________________________________________
+Magnesium ÖN EN ISO 11885 – Mär. 1988 mg/l 1
+____________________________________________________________________
+Natrium ÖN EN ISO 11885 – Mär. 1988 mg/l 1
+____________________________________________________________________
+Kalium ÖN EN ISO 11885 – Mär. 1988 mg/l 2
+____________________________________________________________________
+Nitrat ÖN EN ISO 10304-1 – Jul. 1995 mg NO3/l 1
+____________________________________________________________________
+Nitrit ÖN EN 26777 – Mai 1993 mg NO2/l 0,01
+____________________________________________________________________
+Ammonium ÖN ISO 7150-1 – Dez. 1987 mg NH4/l 0,01
+____________________________________________________________________
+Chlorid ÖN EN ISO 10304-1 – Jul. 1995 mg/l 1
+____________________________________________________________________
+Sulfat ÖN EN ISO 10304-1 – Jul. 1995 mg SO4/l 1
+____________________________________________________________________
+Orthophosphat ÖN EN 1189 – Jan. 1997 mg PO4/l 0,02
+____________________________________________________________________
+Bor ÖN EN ISO 11885 – Mär. 1988 mg/l 0,02
+____________________________________________________________________
+DOC (ber. als C) ÖN EN 1484 – Aug. 1997 mg C/l 0,5
+____________________________________________________________________
+Eisen, gelöst ÖN EN ISO 11885 – Mär. 1988 mg/l 0,02
+____________________________________________________________________
+Mangan, gelöst ÖN EN ISO 11885 – Mär. 1988 mg/l 0,02
+____________________________________________________________________
+2. Parameterblock 2
+2.1. Metalle gelöst
+____________________________________________________________________
+Parameter Verfahren Einheit MBG
+____________________________________________________________________
+Aluminium ÖN EN ISO 11885 – Mär. 1988 mg/l 0,01
+____________________________________________________________________
+Arsen ÖN EN ISO 11969 – Jul. 1997 mg/l 0,001
+____________________________________________________________________
+Blei ÖN M 6617 – Mai 1997 mg/l 0,001
+____________________________________________________________________
+Cadmium ÖN EN ISO 5961 – Jul. 1995 mg/l 0,0002
+____________________________________________________________________
+Chrom ÖN EN ISO 11885 – Mär. 1988 mg/l 0,001
+____________________________________________________________________
+Kupfer ÖN EN ISO 11885 – Mär. 1988 mg/l 0,001
+____________________________________________________________________
+Nickel ÖN EN ISO 11885 – Mär. 1988 mg/l 0,001
+____________________________________________________________________
+Quecksilber ÖN EN 12338 – Okt. 1998 mg/l 0,0002
+____________________________________________________________________
+Zink ÖN EN ISO 11885 – Mär. 1988 mg/l 0,020
+____________________________________________________________________
+2.2. Leichtflüchtige halogenierte Kohlenwasserstoffe
+____________________________________________________________________
+Parameter Verfahren Einheit MBG
+____________________________________________________________________
+Trichlorethen ÖN EN ISO 10301 – Feb. 1998 myg/l 0,1
+____________________________________________________________________
+Tetrachlorethen ÖN EN ISO 10301 – Feb. 1998 myg/l 0,1
+____________________________________________________________________
+1,1,1-Trichlorethan ÖN EN ISO 10301 – Feb. 1998 myg/l 0,1
+____________________________________________________________________
+Chloroform
+(Trichlormethan) ÖN EN ISO 10301 – Feb. 1998 myg/l 0,1
+____________________________________________________________________
+Tetrachlormethan ÖN EN ISO 10301 – Feb. 1998 myg/l 0,1
+____________________________________________________________________
+1,1-Dichlorethen ÖN EN ISO 10301 – Feb. 1998 myg/l 0,2
+____________________________________________________________________
+Tribrommethan ÖN EN ISO 10301 – Feb. 1998 myg/l 0,1
+____________________________________________________________________
+Bromdichlormethan ÖN EN ISO 10301 – Feb. 1998 myg/l 0,1
+____________________________________________________________________
+Dibromchlormethan ÖN EN ISO 10301 – Feb. 1998 myg/l 0,1
+____________________________________________________________________
+Dichlormethan ÖN EN ISO 10301 – Feb. 1998 myg/l 20
+____________________________________________________________________
+1,2-Dichlorethan ÖN EN ISO 10301 – Feb. 1998 myg/l 5
+____________________________________________________________________
+cis 1,2-Dichlorethen ÖN EN ISO 10301 – Feb. 1998 myg/l 0,5
+____________________________________________________________________
+2.3. Pestizide
+2.3.1 Pestizide I (Triazine)
+____________________________________________________________________
+Parameter Verfahren Einheit MBG
+____________________________________________________________________
+Atrazin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Desethylatrazin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Desisopropylatrazin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Cyanazin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Prometryn ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Propazin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Simazin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Sebutylazin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Terbutylazin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Metolachlor ÖN EN ISO 10695 – Nov. 2000 myg/l 0,05
+____________________________________________________________________
+Alachlor ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Pendimethalin ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+Terbutryn ÖN EN ISO 10695 – Nov. 2000 myg/l 0,1
+____________________________________________________________________
+2.3.2 Pestizide II (Organochlorinsektizide)
+____________________________________________________________________
+Parameter Verfahren Einheit MBG
+____________________________________________________________________
+Summe Aldrin und
+Dieldrin
+____________________________________________________________________
+(als Dieldrin) ÖN EN ISO 6468 – Jul. 1997 myg/l 0,03
+____________________________________________________________________
+Chlordan (Summe der
+Isomere) ÖN EN ISO 6468 – Jul. 1997 myg/l 0,1
+____________________________________________________________________
+Heptachlor und
+Heptachlorepoxid
+____________________________________________________________________
+(als Heptachlor) ÖN EN ISO 6468 – Jul. 1997 myg/l 0,1
+____________________________________________________________________
+Hexachlorbenzol ÖN EN ISO 6468 – Jul. 1997 myg/l 0,01
+____________________________________________________________________
+Lindan ÖN EN ISO 6468 – Jul. 1997 myg/l 0,1
+____________________________________________________________________
+DDE (und Isomere) ÖN EN ISO 6468 – Jul. 1997 myg/l 0,1
+____________________________________________________________________
+DDT (und Isomere) ÖN EN ISO 6468 – Jul. 1997 myg/l 0,1
+____________________________________________________________________
+2.3.3 Pestizide III (Phenylharnstoffe)
+____________________________________________________________________
+Parameter Verfahren Einheit MBG
+____________________________________________________________________
+Buturon ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Chlorbromuron ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Chlortoluron ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Diuron ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Hexazinon ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Isoproturon ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Linuron ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Metobromuron ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Metoxuron ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Monolinuron ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Monuron ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Neburon ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Bromoxynil und
+Bromoxynilester
+____________________________________________________________________
+(als Bromoxynil) ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Ioxynil ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+2.3.4 Pestizide IV (Phenoxyalkancarbonsäuren)
+____________________________________________________________________
+Parameter Verfahren Einheit MBG
+____________________________________________________________________
+2,4-Dichlorphenoxy-
+essigsäure
+(2,4-D), Salze und
+Ester
+____________________________________________________________________
+(als 2,4-D) ÖN EN ISO 15913 – Mai 2003 myg/l 0,1
+____________________________________________________________________
+Dichlorprop
+(2,4-DP), Salze und
+Ester
+____________________________________________________________________
+(als 2,4-DP) ÖN EN ISO 15913 – Mai 2003 myg/l 0,1
+____________________________________________________________________
+4Chlor-2methyl-
+phenoxyessigsäure
+(MCPA), Salze und
+Ester
+____________________________________________________________________
+(als MCPA) ÖN EN ISO 15913 – Mai 2003 myg/l 0,1
+____________________________________________________________________
+4-(4Chlor-2methyl-
+phenoxy)buttersäure
+(MCPB), Salze und
+Ester
+____________________________________________________________________
+(als MCPB) ÖN EN ISO 15913 – Mai 2003 myg/l 0,1
+____________________________________________________________________
+Mecoprop (MCPP),
+Salze und Ester
+____________________________________________________________________
+(als MCPP) ÖN EN ISO 15913 – Mai 2003 myg/l 0,1
+____________________________________________________________________
+2,4,5-Trichlor-
+phenoxyessigsäure
+(2,4,5-T), Salze und
+Ester
+____________________________________________________________________
+(als 2,4,5-T) ÖN EN ISO 15913 – Mai 2003 myg/l 0,1
+____________________________________________________________________
+Dicamba ÖN EN ISO 15913 – Mai 2003 myg/l 0,1
+____________________________________________________________________
+2.3.5 Pestizide V (saure Herbizide)
+____________________________________________________________________
+Parameter Verfahren *3) Einheit MBG
+____________________________________________________________________
+Bentazon ÖN EN ISO 15913 – Mai 2003 myg/l 0,1
+____________________________________________________________________
+Dinoseb-acetat - myg/l 0,1
+____________________________________________________________________
+Metazachlor ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Methoxychlor ÖN EN ISO 6468 – Jul. 1997 myg/l 0,1
+____________________________________________________________________
+Orbencarb - myg/l 0,1
+____________________________________________________________________
+Pyridat und 6Chlor-
+4hydroxy-3phenyl-
+pyridazin
+____________________________________________________________________
+(als Pyridat
+(CL9673)) - myg/l 0,1
+____________________________________________________________________
+2.3.6 Pestizide VI
+____________________________________________________________________
+Parameter Verfahren *4) Einheit MBG
+____________________________________________________________________
+Bromacil ÖN EN ISO 11369 – Mai 1998 myg/l 0,1
+____________________________________________________________________
+Dichlobenil - myg/l 0,1
+____________________________________________________________________
+Metalaxyl - myg/l 0,1
+____________________________________________________________________
+Pirimicarb - myg/l 0,1
+____________________________________________________________________
+Triadimefon ÖN EN 12918 – Nov. 1999 myg/l 0,1
+____________________________________________________________________
+Triadimenol - myg/l 0,1
+____________________________________________________________________
+2.3.7 Pestizide VII (Sulfonylharnstoffe)
+____________________________________________________________________
+Parameter Verfahren *4) Einheit MBG
+____________________________________________________________________
+Amidosulfuron - myg/l 0,1
+____________________________________________________________________
+Metsulfuron-methyl - myg/l 0,1
+____________________________________________________________________
+Nicosulfuron - myg/l 0,1
+____________________________________________________________________
+Primisulfuron-methyl - myg/l 0,1
+____________________________________________________________________
+Rimsulfuron - myg/l 0,1
+____________________________________________________________________
+Thifensulfuron-
+methyl - myg/l 0,1
+____________________________________________________________________
+Triasulfuron - myg/l 0,1
+____________________________________________________________________
+Triflusulfuron - myg/l 0,1
+____________________________________________________________________
+2.3.8 Pestizide VIII
+____________________________________________________________________
+Parameter Verfahren *4) Einheit MBG
+____________________________________________________________________
+Aclonifen - myg/l 0,1
+____________________________________________________________________
+Clomazon - myg/l 0,1
+____________________________________________________________________
+Deltametrin - myg/l 0,1
+____________________________________________________________________
+Dimethenamid - myg/l 0,1
+____________________________________________________________________
+Fluazifop-p-butyl - myg/l 0,1
+____________________________________________________________________
+Fluroxypyr-1methyl-
+heptylester - myg/l 0,1
+____________________________________________________________________
+Metamitron - myg/l 0,1
+____________________________________________________________________
+Quizalofop-methyl - myg/l 0,1
+____________________________________________________________________
+Prosulfocarb - myg/l 0,1
+____________________________________________________________________
+2.3.9 Pestizide IX
+____________________________________________________________________
+Parameter Verfahren *4) Einheit MBG
+____________________________________________________________________
+Carbetamid - myg/l 0,1
+____________________________________________________________________
+Fenoxyprop - myg/l 0,1
+____________________________________________________________________
+Flufenacet - myg/l 0,1
+____________________________________________________________________
+Fluroxypyr - myg/l 0,1
+____________________________________________________________________
+Isoxaflutol - myg/l 0,1
+____________________________________________________________________
+Metosulam - myg/l 0,1
+____________________________________________________________________
+Quizalofop - myg/l 0,1
+____________________________________________________________________
+____________________________________________________________________
+*2) Frei wählbar nach international anerkannten Methoden. Dieses ist zu dokumentieren.
+*3) Die Analysen sind grundsätzlich unter sinngemäßer Anwendung einschlägiger und international anerkannter, bewährter Methoden durchzuführen bzw. nach Methoden, deren Gleichwertigkeit nachgewiesen ist. Mit dem jeweiligen Analyseverfahren muss jedenfalls die angeführte Mindestbestimmungsgrenze erreicht werden. *4) Vgl. Fußnote 3.
+**Abschnitt IV**
+Qualitätssicherung
+Das gemäß §24 Abs.3 zu betreibende Qualitätssicherungssystem hat jedenfalls folgende Maßnahmen der internen Qualitätskontrolle durch die befugten bzw. akkreditierten Personen bzw. Institutionen, die die Probenahme bzw. Analysen durchführen, zu umfassen:
+- - Erarbeitung einer Standard Operation Procedure (SOP) für Probenahme (einschließlich Gebindevorbereitung, Probenkonservierung und -transport);
+- - Angabe der für die Analysen/Rückstellproben erforderlichen Probenvolumina durch das Analysenlabor;
+- - Durchführung von Probenahme und Analytik durch qualifiziertes Personal;
+- - vollständige Erhebung des Ortsbefundes;
+- - genaue Beschreibung der angewandten Analyseverfahren unter Verweis auf die zugrunde liegende Verfahrensnorm bzw. Verfahrensvorschrift und jederzeit einsehbare, nachvollziehbare Dokumentation aller Analysenschritte;
+- - Durchführung problemorientierter Kalibrierungen unter Einbeziehung sämtlicher Probenvorbereitungsschritte im Sinne der ÖN DIN 32645 März 1996;
+- - Ermittlung der Verfahrenskenndaten des Routinebetriebes im Sinne der ÖN DIN 32645 März 1996, insbesondere:
+  - i. analytische Nachweisgrenze unter Einbeziehung sämtlicher Probenvorbereitungsschritte;
+ii. analytische Bestimmungsgrenze für das Gesamtverfahren (Probenvorbereitung und Analyse);
+iii. 95%-Vertrauensbereich der analytischen Bestimmungsgrenze;
+iv. obere Grenze des Arbeitsbereiches des Verfahrens;
+  - v. Steigung der Kalibriergeraden;
+vi. Reststandardabweichung;
+vii. Relative Verfahrensstandardabweichung in der Mitte des Kalibrierbereiches;
+- - bei Verfahren mit gesonderter Probenvorbereitung die Ermittlung der mittleren Wiederfindungsraten;
+- - regelmäßige Durchführung von Blindwertüberprüfungen;
+- - regelmäßige Überprüfung der Wiederfindungsraten;
+- - regelmäßige Kontrolle der analytischen Verfahren mit zertifizierten Standards oder Referenzmaterialien (Rückführbarkeit und Richtigkeit);
+- - laufende Kontrolle der Gleichmäßigkeit der analytischen Verfahren durch Messung von Kontrollstandards im Bereich der am häufigsten gemessenen Konzentrationen in Realproben; Führen entsprechender Kontroll- und Regelkarten und Dokumentation aller ergriffenen Maßnahmen im Falle der Überschreitung der definierten Eingriffsgrenzen;
+- - laufende Durchführung von Mehrfachbestimmungen;
+- - laufende Durchführung von Plausibilitätskontrollen;
+- - laufende erfolgreiche Teilnahme an einschlägigen anerkannten Ringversuchen und Laborvergleichstests;
+- - laufende Überprüfung der Vollständigkeit der bearbeiteten Proben und der beauftragten Untersuchungen;
+- - schriftliche Dokumentation von Probenahme und Probelauf einschließlich näherer Informationen über Eingang der Proben, Zeitpunkt der Analysen, allfällige aufgetretene Störungen, und weitere verfahrenstypische systematisch geordnete Informationen;
+- - laufende Dokumentation aller Maßnahmen und Ergebnisse der internen Qualitätskontrolle in einem Qualitätssicherungshandbuch festzuhalten. Die Erstellung dieses Qualitätssicherungshandbuches hat unter Zugrundelegung der ÖN EN ISO 17025-2005 zu erfolgen. Die Dokumentation ist laufend fortzuschreiben und mindestens zehn Jahre einsehbar aufzubewahren.
+- - Gewährleistung der laufenden Einhaltung der im Qualitätssicherungshandbuch getroffenen Festlegungen, insbesondere das Arbeiten nach validierten Analysenmethoden.
+Die Definitionen der messtechnischen Begriffe sind der Normvorschrift „Chemische Analytik – Nachweis-, Erfassungs- und Bestimmungsgrenzen – Ermittlung unter Wiederholungen – Begriffe, Verfahren, Auswertung“ (ÖN DIN 32645 März 1996) zu entnehmen.
