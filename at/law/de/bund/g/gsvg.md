@@ -4637,6 +4637,13 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (3) Personen, die nach § 83 Abs. 8 in der am 31. Juli 2006 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt bereits das 27. Lebensjahr vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert.
 (4) Personen, die nach § 83 Abs. 8 in der am 31. Juli 2006 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt das 27. Lebensjahr noch nicht vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert, längstens jedoch bis zum Ablauf des 31. Dezember 2009.
 
+## § 315
+<!-- {"label":"§ 315","id":"NOR40085539","since":"2006-12-23","amended_by":"BGBl. I Nr. 165/2006"} -->
+
+**Einmalzahlung für das Jahr 2007**
+§ 315. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Jänner 2007 Anspruch auf eine oder mehrere Pensionen haben, gebührt für das Jahr 2007 bei Pensionen bis insgesamt pro Person von 1.380,- € pro Monat eine Einmalzahlung von 60,- €, bei Pensionen bis insgesamt pro Person von 1.920,- € pro Monat eine Einmalzahlung von 45,- € und bei Personen mit insgesamt pro Person höheren Pensionen eine Einmalzahlung von 25,- €. Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der jeweils (höchsten) laufenden Pensionszahlung zum 1. Februar 2007 auszuzahlen.
+(2) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
