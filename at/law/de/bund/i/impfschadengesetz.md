@@ -130,6 +130,12 @@ zu leisten.
 § 8f. (1) § 2 Abs. 1 lit. c Z 1 zweiter Satz ist auch auf jene Impfgeschädigte anzuwenden, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 48/2005 das 30. Lebensjahr schon vollendet haben.
 (2) Wenn auf Grund der Bestimmung des § 2 Abs. 1 lit. c Z 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 die für die Zeit vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 zuerkannte und unter Berücksichtigung der jährlichen fiktiven Anpassungen erhöhte Leistung ab dem In-Kraft-Treten dieses Bundesgesetzes zu mindern wäre, ist der Unterschiedsbetrag als Ausgleich zu belassen. Dieser Ausgleich ist bei künftigen Erhöhungen der Leistung gemäß § 2 Abs. 1 lit. c Z 1 zweiter Satz entsprechend zu mindern. Tritt eine Änderung in der Sach- oder Rechtslage ein, die die Minderung oder Einstellung jener Leistung, an deren Stelle der Ausgleich gewährt wurde, zur Folge hätte, ist der Ausgleich entsprechend zu mindern oder einzustellen.
 
+## § 8h
+<!-- {"label":"§ 8h","id":"NOR40085564","since":"2006-12-23"} -->
+
+§ 8h. (1) Versorgungsberechtigten mit gewöhnlichem Aufenthalt im Inland, die im Februar 2007 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen und keinen Anspruch auf eine Einmalzahlung auf Grund der Art. 1 bis 6 des Bundesgesetzes BGBl. I Nr. 165/2006 oder auf Grund einer anderen gesetzlichen Regelung haben, gebührt zu den im Februar 2007 auszuzahlenden Versorgungsleistungen eine Einmalzahlung in der Höhe von 60 €.
+(2) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40065046","since":"2005-06-10","amended_by":"BGBl. I Nr. 48/2005"} -->
 
