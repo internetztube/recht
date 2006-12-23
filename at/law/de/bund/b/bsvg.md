@@ -4970,6 +4970,13 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (2) Auf vor dem 1. Jänner 2007 in das Firmenbuch eingetragene Personengesellschaften des Handelsrechts und Erwerbsgesellschaften ist für die Dauer der Firmenfortführung ohne dem nach § 19 Abs. 1 Z 2 und 3 Unternehmensgesetzbuch vorgeschriebenen Rechtsformzusatz weiterhin § 38 Abs. 8 in der Fassung des BGBl. Nr. 741/1990 anzuwenden.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 31/2007)
 
+## § 305
+<!-- {"label":"§ 305","id":"NOR40085540","since":"2006-12-23","amended_by":"BGBl. I Nr. 165/2006"} -->
+
+**Einmalzahlung für das Jahr 2007**
+§ 305. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Jänner 2007 Anspruch auf eine oder mehrere Pensionen haben, gebührt für das Jahr 2007 bei Pensionen bis insgesamt pro Person von 1.380,- € pro Monat eine Einmalzahlung von 60,- €, bei Pensionen bis insgesamt pro Person von 1.920,- € pro Monat eine Einmalzahlung von 45,- € und bei Personen mit insgesamt pro Person höheren Pensionen eine Einmalzahlung von 25,- €. Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der jeweils (höchsten) laufenden Pensionszahlung zum 1. Februar 2007 auszuzahlen.
+(2) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
