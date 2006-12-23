@@ -562,6 +562,13 @@ des Gehaltes und der ruhegenussfähigen Zulagen
 Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhebezug zweitfolgenden Kalenderjahres vorzunehmen.
 (3) Die in § 617 Abs. 9 ASVG festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2004 im Dienststand befinden, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden.
 
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR40085566","since":"2006-12-23","amended_by":"BGBl. I Nr. 165/2006"} -->
+
+**Einmalzahlung für das Jahr 2007**
+§ 37a. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Jänner 2007 Anspruch auf eine oder mehrere monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben, gebührt für das Jahr 2007 bei Pensionen bis insgesamt pro Person von 1.380,- € pro Monat eine Einmalzahlung von 60,- €, bei Pensionen bis insgesamt pro Person von 1.920,- € pro Monat eine Einmalzahlung von 45,- € und bei Personen mit insgesamt pro Person höheren Pensionen eine Einmalzahlung von 25,- €. Die Einmalzahlung ist zusammen mit der (höchsten) monatlich wiederkehrenden Geldleistung zum 1. Februar 2007 auszuzahlen.
+(2) Die Einmalzahlung ist kein Bestandteil des Ruhebezuges und zählt nicht zum monatlichen Gesamteinkommen nach § 24. Von der Einmalzahlung ist weder ein Beitrag zur Krankenversicherung noch ein Pensionssicherungsbeitrag nach § 52 Abs. 3c und 4 des Bundesbahngesetzes 1992 zu entrichten.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40067081","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
