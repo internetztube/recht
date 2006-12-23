@@ -9431,6 +9431,13 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (4) § 351g Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006 ist nur auf Anträge anzuwenden, die nach dem 31. Dezember 2006 beim Hauptverband einlangen. Auf Anträge, die vor dem 1. Jänner 2007 beim Hauptverband einlangen, ist § 351g Abs. 4 in der am 30. Juni 2006 geltenden Fassung anzuwenden.
 (5) Die §§ 447a Abs. 1 bis 9 und 447b in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006 sind erstmals für den Ausgleich des Jahres 2005, erfolgswirksam im Geschäftsjahr 2006, anzuwenden.
 
+## § 629
+<!-- {"label":"§ 629","id":"NOR40085538","since":"2006-12-23","amended_by":"BGBl. I Nr. 165/2006"} -->
+
+**Einmalzahlung für das Jahr 2007**
+§ 629. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Jänner 2007 Anspruch auf eine oder mehrere Pensionen haben, gebührt für das Jahr 2007 bei Pensionen bis insgesamt pro Person von 1.380,- € pro Monat eine Einmalzahlung von 60,- €, bei Pensionen bis insgesamt pro Person von 1.920,- € pro Monat eine Einmalzahlung von 45,- € und bei Personen mit insgesamt pro Person höheren Pensionen eine Einmalzahlung von 25,- €. Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der jeweils (höchsten) laufenden Pensionszahlung zum 1. Februar 2007 auszuzahlen.
+(2) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
