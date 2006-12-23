@@ -283,6 +283,12 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 
 § 15c. Die Kundmachung des Bundesministers für soziale Verwaltung vom 13. September 1973 betreffend die Auslobung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 497/1973, wird aufgehoben. Durch die Aufhebung dieser Kundmachung lebt die Auslobung vom 1. September 1972, die im Bundesgesetzblatt unter BGBl. Nr. 350/1972 kundgemacht wurde, nicht wieder auf. Die bisher zuerkannten Ansprüche auf Grund der Auslobung gelten ab dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 als öffentlichrechtliche Ansprüche. Wird erst nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 über Ansprüche entschieden, die Zeiträume vor diesem Zeitpunkt betreffen, ist noch für das Verfahren und die Entscheidung die Rechtslage vor dem In-Kraft-Treten weiter anzuwenden. Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes auf Grund der Auslobung anhängige zivilgerichtliche Verfahren gegen den Bund sind von den Zivilgerichten zu Ende zu führen.
 
+## Art. 2 § 15d
+<!-- {"label":"Art. 2 § 15d","id":"NOR40085563","since":"2006-12-23"} -->
+
+§ 15d. (1) Versorgungsberechtigten mit gewöhnlichem Aufenthalt im Inland, die im Februar 2007 eine einkommensabhängige Zusatzleistung gemäß § 3a beziehen und keinen Anspruch auf eine Einmalzahlung auf Grund der Art. 1 bis 7 des Bundesgesetzes BGBl. I Nr. 165/2006 oder auf Grund einer anderen gesetzlichen Regelung haben, gebührt zu den im Februar 2007 auszuzahlenden Versorgungsleistungen eine Einmalzahlung in der Höhe von 60 €.
+(2) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
+
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40065018","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
 
