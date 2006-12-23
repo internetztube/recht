@@ -497,6 +497,12 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 
 § 17d. Versorgungsberechtigten, die im Dezember 2001 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Dezember 2001 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 2001 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 500 S (36,34 €) und für die übrigen Versorgungsberechtigten 350 S (25,44 €). Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten bei der Bemessung einkommensabhängiger Leistungen nach diesem Bundesgesetz und den übrigen Versorgungsgesetzen nicht als Einkommen.
 
+## § 17e
+<!-- {"label":"§ 17e","id":"NOR40085543","since":"2006-12-23"} -->
+
+§ 17e. (1) Versorgungsberechtigten mit gewöhnlichem Aufenthalt im Inland, die im Februar 2007 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen und keinen Anspruch auf eine Einmalzahlung auf Grund der Art. 1 bis 4 des Bundesgesetzes BGBl. I Nr. 165/2006 oder auf Grund einer anderen gesetzlichen Regelung haben, gebührt zu den im Februar 2007 auszuzahlenden Versorgungsleistungen eine Einmalzahlung in der Höhe von 60 €.
+(2) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40067008","since":"2005-07-01","amended_by":"BGBl. I Nr. 86/2005"} -->
 
