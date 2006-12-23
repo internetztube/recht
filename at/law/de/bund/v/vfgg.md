@@ -720,7 +720,7 @@ J. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der oberst
 § 81. Für Verfahren über die nach Art. 142 und 143 des Bundes-Verfassungsgesetzes erhobenen Anklagen gilt, soweit in diesem Gesetz keine abweichende Bestimmung getroffen ist, die Strafprozeßordnung sinngemäß.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40045958","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 82","id":"NOR40085058","since":"2006-12-23","amended_by":"BGBl. I Nr. 163/2006"} -->
 
 K. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich
 gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung
@@ -734,7 +734,7 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 - 2. die Bezeichnung der Behörde, die den Bescheid erlassen hat;
 - 3. den Sachverhalt;
 - 4. die Angabe, ob der Beschwerdeführer durch den angefochtenen Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet, im letzteren Fall auch die Bezeichnung der für rechtswidrig erachteten Rechtsvorschrift;
-- 5. das Begehren, den angefochtenen Bescheid aufzuheben;
+- 5. das Begehren;
 - 6. die Angaben, die erforderlich sind, um zu beurteilen, ob die Beschwerde rechtzeitig eingebracht ist.
 (3) Der angefochtene Bescheid ist in Urschrift, Gleichschrift, Abschrift oder Kopie anzuschließen; der Tag seiner Zustellung ist anzugeben.
 
