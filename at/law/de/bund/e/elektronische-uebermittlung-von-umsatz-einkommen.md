@@ -22,11 +22,6 @@ language_status: "official"
 
 § 2. Dem Steuerpflichtigen ist die elektronische Übermittlung der Steuererklärung unzumutbar, wenn er nicht über die dazu erforderlichen technischen Voraussetzungen verfügt. Der Steuerpflichtige muss daher die Steuererklärung, die er selbst einreicht, nur dann elektronisch übermitteln, wenn er über einen Internet-Anschluss verfügt und er wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist. Reicht ein inländischer berufsmäßiger Parteienvertreter die Erklärung ein, so besteht die Verpflichtung zur elektronischen Übermittlung nur dann, wenn der Parteienvertreter über einen Internet-Anschluss verfügt und wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40051878","since":"2004-05-05"} -->
-
-§ 3. Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach § 1 Abs. 2 FOnV 2002.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40072924","since":"2005-12-23"} -->
 
