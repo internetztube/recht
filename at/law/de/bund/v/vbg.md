@@ -3252,7 +3252,7 @@ Sonderverträge und Teuerungszulage
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40080158","since":"2006-07-25","amended_by":"BGBl. I Nr. 117/2006"} -->
+<!-- {"label":"§ 100","id":"NOR40085797","since":"2006-12-28","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3430,6 +3430,7 @@ mit 30. September 2001,
 - 1. § 29 Abs. 2 und 4 mit 1. November 2005,
 - 2. § 29k Abs. 1 und 4 und § 36b Abs. 4a mit 1. Juli 2006,
 - 3. § 46a samt Überschrift mit 1. September 2006.
+(45) § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 41 Abs. 1, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2006 treten mit 1. Jänner 2007 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
