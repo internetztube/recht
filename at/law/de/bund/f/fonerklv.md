@@ -1,0 +1,42 @@
+---
+title: "FinanzOnline-Erklärungsverordnung"
+short: "FOnErklV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 512/2006"
+source_id: "20005197"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# FinanzOnline-Erklärungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40086046","since":"2006-12-28"} -->
+
+§ 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung sowie der Steuererklärung zur einheitlichen und gesonderten Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
+(2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40086047","since":"2006-12-28"} -->
+
+§ 2. Dem Steuerpflichtigen bzw. der zur Geschäftsführung oder Vertretung einer Gesellschaft oder Gemeinschaft befugten Person ist die elektronische Übermittlung der Steuererklärung unzumutbar, wenn er bzw. sie nicht über die dazu erforderlichen technischen Voraussetzungen verfügt. Der Steuerpflichtige bzw. die zur Geschäftsführung oder Vertretung einer Gesellschaft oder Gemeinschaft befugte Person muss daher die Steuererklärung, die er bzw. sie selbst einreicht, nur dann elektronisch übermitteln, wenn er bzw. sie über einen Internet-Anschluss verfügt und er bzw. die Gesellschaft oder Gemeinschaft wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist. Reicht ein inländischer berufsmäßiger Parteienvertreter die Erklärung ein, so besteht die Verpflichtung zur elektronischen Übermittlung nur dann, wenn der Parteienvertreter über einen Internet-Anschluss verfügt und wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40086048","since":"2006-12-28"} -->
+
+§ 3. (1) Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach § 1 Abs. 2 FOnV 2006.
+(2) Der Umfang der elektronisch zu übermittelnden Unterlagen im Sinn des § 1 Abs. 2 bestimmt sich nach § 1 Abs. 2 FOnV 2006. Die Übermittlung ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40086049","since":"2006-12-28"} -->
+
+§ 4. (1) Umsatzsteuervoranmeldungen sind elektronisch erstmals für den Zeitraum April 2003 zu übermitteln.
+(2) Die elektronische Übermittlung der Zusammenfassenden Meldung hat bis zum 15. des auf den Kalendermonat zweitfolgenden Kalendermonats zu erfolgen. Bei vierteljährlichem Voranmeldungszeitraum hat diese Übermittlung bis zum 15. des auf das Kalendervierteljahr zweitfolgenden Kalendermonats zu erfolgen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40086050","since":"2006-12-28"} -->
+
+§ 5. (1) Auf elektronische Übermittlungen ab dem Inkrafttreten dieser Verordnung ist die Verordnung des Bundesministers für Finanzen über die elektronische Übermittlung von Umsatz-, Einkommen- und Körperschaftsteuererklärungen, BGBl. II Nr. 192/2004 in der Fassung BGBl. II Nr. 436/2005, nicht mehr anzuwenden.
+(2) Die elektronische Übermittlung der Unterlagen im Sinn des § 1 Abs. 2 ist erstmals anlässlich der elektronischen Übermittlung der Steuererklärung 2006 zulässig.
