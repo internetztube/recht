@@ -563,11 +563,12 @@ Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst m
 (3) Die in § 617 Abs. 9 ASVG festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2004 im Dienststand befinden, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40085566","since":"2006-12-23","amended_by":"BGBl. I Nr. 165/2006"} -->
+<!-- {"label":"§ 37a","id":"NOR40085957","since":"2006-12-29","amended_by":"BGBl. I Nr. 169/2006"} -->
 
 **Einmalzahlung für das Jahr 2007**
 § 37a. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Jänner 2007 Anspruch auf eine oder mehrere monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben, gebührt für das Jahr 2007 bei Pensionen bis insgesamt pro Person von 1.380,- € pro Monat eine Einmalzahlung von 60,- €, bei Pensionen bis insgesamt pro Person von 1.920,- € pro Monat eine Einmalzahlung von 45,- € und bei Personen mit insgesamt pro Person höheren Pensionen eine Einmalzahlung von 25,- €. Die Einmalzahlung ist zusammen mit der (höchsten) monatlich wiederkehrenden Geldleistung zum 1. Februar 2007 auszuzahlen.
 (2) Die Einmalzahlung ist kein Bestandteil des Ruhebezuges und zählt nicht zum monatlichen Gesamteinkommen nach § 24. Von der Einmalzahlung ist weder ein Beitrag zur Krankenversicherung noch ein Pensionssicherungsbeitrag nach § 52 Abs. 3c und 4 des Bundesbahngesetzes 1992 zu entrichten.
+(3) Personen, die im Jänner 2007 Anspruch auf Ergänzungszulage nach § 24 haben, gebührt keine Einmalzahlung. Ergibt sich jedoch auf Grund der Anpassung mit dem Anpassungsfaktor und der Einmalzahlung nach § 629 ein höherer Betrag als auf Grund der Erhöhung der Ausgleichszulagenrichtsätze mit 1. Jänner 2007, so ist der Unterschiedsbetrag als besondere Einmalzahlung auszuzahlen. Auf die besondere Einmalzahlung ist Abs. 2 anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40067081","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
@@ -1011,7 +1012,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40080724","since":"2006-07-28","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 62","id":"NOR40085958","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1123,7 +1124,7 @@ Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezemb
 (3) Die Erhebung nach Abs. 1 hat so zeitgerecht zu erfolgen, dass die Richtigkeit und Vollständigkeit der Kontomitteilung nach § 69 gewährleistet ist.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40058626","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 69","id":"NOR40085960","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
 
 **Kontomitteilung**
 § 69. (1) Die ÖBB Dienstleistungs GmbH informiert ab dem Jahr 2007 jeden Beamten einmal jährlich über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
