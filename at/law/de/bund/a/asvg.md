@@ -9438,6 +9438,14 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 § 629. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Jänner 2007 Anspruch auf eine oder mehrere Pensionen haben, gebührt für das Jahr 2007 bei Pensionen bis insgesamt pro Person von 1.380,- € pro Monat eine Einmalzahlung von 60,- €, bei Pensionen bis insgesamt pro Person von 1.920,- € pro Monat eine Einmalzahlung von 45,- € und bei Personen mit insgesamt pro Person höheren Pensionen eine Einmalzahlung von 25,- €. Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der jeweils (höchsten) laufenden Pensionszahlung zum 1. Februar 2007 auszuzahlen.
 (2) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
+## § 630
+<!-- {"label":"§ 630","id":"NOR40085885","since":"2006-12-29","amended_by":"BGBl. I Nr. 169/2006"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 169/2006**
+§ 630. (1) § 293 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2006 tritt mit 1. Jänner 2007 in Kraft.
+(2) Die Richtsätze nach § 293 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2006 sind abweichend von § 293 Abs. 2 in Verbindung mit § 108 Abs. 6 für das Kalenderjahr 2007 nicht zu vervielfachen.
+(3) Personen, die im Jänner 2007 Anspruch auf Ausgleichszulage haben, gebührt keine Einmalzahlung nach § 629. Ergibt sich jedoch auf Grund der Anpassung mit dem Anpassungsfaktor und der Einmalzahlung nach § 629 ein höherer Betrag als auf Grund der Erhöhung der Ausgleichszulagenrichtsätze mit 1. Jänner 2007, so ist der Unterschiedsbetrag als besondere Einmalzahlung auszuzahlen. Auf die besondere Einmalzahlung ist § 629 Abs. 2 anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
