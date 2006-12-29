@@ -728,7 +728,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
   - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen um jeweils 11,7 Prozentpunkte.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40072899","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40085967","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -781,6 +781,7 @@ ABSCHNITT III
 - 1. § 49h Abs. 3 und Art. VIIIb mit § 49q samt Überschriften mit 1. Dezember 2004,
 - 2. § 12 Abs. 3 bis 5, § 23g Abs. 3 und 5, § 26 Abs. 4, § 27 Abs. 3, § 27a, § 37 Abs. 4, § 39 Abs. 3, § 44c Abs. 4, § 44d Abs. 3, § 49g Abs. 7 und Artikel VIIIa samt Überschriften mit 1. Jänner 2005.
 (21) § 49l Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
+(22) § 491 (Anm.: richtig: § 49l) Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 tritt mit 1. Jänner 2007 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -989,10 +990,10 @@ weniger als 5% oder weniger als 24 Monate beträgt. Der Ruhebezug ist im Fall de
 (4) Die nach § 49m Abs. 2 zuständige Stelle integriert die nach den Abs. 1 bis 4 erhobenen oder rechtskräftig festgestellten Daten in das von ihr zu führende Pensionskonto.
 
 ## Art. 8a § 49o
-<!-- {"label":"Art. 8a § 49o","id":"NOR40058650","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 8a § 49o","id":"NOR40085969","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
 
-Kontomitteilung
-§ 49o. (1) Die nach § 49m Abs. 2 zuständige Stelle informiert ab dem Jahr 2007 jedes oberste Organ einmal jährlich über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
+**Kontomitteilung**
+§ 49o. (1) Die nach § 49m Abs. 2 zuständige Stelle informiert ab dem Jahr 2008 das oberste Organ auf dessen Verlangen über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
 (2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass sie auch elektronisch eingesehen werden kann.
 (3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig sind, so sind diese unverzüglich richtig zu stellen und das oberste Organ darüber zu informieren.
 
