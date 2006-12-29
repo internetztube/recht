@@ -243,6 +243,13 @@ weniger als 5% oder weniger als 24 Versicherungsmonate beträgt. Im Fall der Z 1
 § 18. (1) Die §§ 4 Abs. 3, 5 Abs. 2 und 9 Abs. 2 sowie die Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2006 treten mit 1. Juli 2006 in Kraft.
 (2) Die Anlage 1 tritt mit Ablauf des 30. Juni 2006 außer Kraft.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR40085963","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 170/2006**
+**(3. Novelle)**
+§ 19. Die §§ 13 Abs. 1 und 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 treten mit 1. Jänner 2007 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40080772","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
