@@ -1,0 +1,45 @@
+---
+title: "Verordnung über empfohlene Impfungen"
+short: "Verordnung über empfohlene Impfungen"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 526/2006"
+source_id: "20005199"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Verordnung über empfohlene Impfungen
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40086089","since":"2006-12-29"} -->
+
+§ 1. Impfungen im Sinne des § 1b Abs. 2 des Impfschadengesetzes sind Impfungen - auch in Kombination - gegen
+- 1. Diphtherie,
+- 2. Frühsommermeningoencephalitis,
+- 3. Haemophilus influenzae b,
+- 4. Hepatitis B,
+- 5. Masern,
+- 6. Mumps,
+- 7. Pertussis (Keuchhusten),
+- 8. Pneumokokken,
+- 9. Poliomyelitis (Kinderlähmung),
+- 10. Rotavirus-Infektionen,
+- 11. Röteln,
+- 12. Tetanus (Wundstarrkrampf).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40086090","since":"2006-12-29"} -->
+
+§ 2. Eine Impfung gegen Tollwut stellt eine Impfung im Sinne des § 1b Abs. 2 des Impfschadengesetzes dann dar, wenn es sich um eine praeexpositionelle Schutzimpfung bei Angehörigen gefährdeter Berufe handelt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40086091","since":"2006-12-29"} -->
+
+§ 3. Eine Impfung zur Vorbeugung vor Gefahren durch eine aktuelle bioterroristische Bedrohung und eine Impfung im Zusammenhang mit bioterroristischen Angriffen oder kriegerischen Auseinandersetzungen stellt eine Impfung im Sinne des § 1b Abs. 2 des Impfschadengesetzes dar.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40086092","since":"2006-12-29"} -->
+
+§ 4. Die Verordnung des Bundesministers für soziale Sicherheit und Generationen über empfohlene Impfungen vom 17. April 2003, BGBl. II Nr. 223/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 400/2003, tritt mit dem In-Kraft-Treten dieser Verordnung außer Kraft.
