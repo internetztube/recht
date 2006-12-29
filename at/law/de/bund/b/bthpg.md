@@ -640,10 +640,10 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 § 21. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40058671","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 21a","id":"NOR40085965","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
 
-Kontomitteilung
-§ 21a. (1) Die Bundestheater-Holding GmbH informiert ab dem Jahr 2007 jeden Bundestheaterbediensteten einmal jährlich über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
+**Kontomitteilung**
+§ 21a. (1) Die Bundestheater-Holding GmbH informiert ab dem Jahr 2008 den Bundestheaterbediensteten auf dessen Verlangen über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
 (2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch automationsunterstützt eingesehen werden kann.
 (3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und der Bundestheaterbedienstete darüber zu informieren.
 
@@ -662,7 +662,7 @@ Kontomitteilung
 (2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40080718","since":"2006-07-28","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 22","id":"NOR40085966","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -735,6 +735,7 @@ Kontomitteilung
 - 3. § 9 samt Überschrift mit 1. Juli 2005.
 (28) § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
 (29) § 2e Abs. 1 und 3 und § 5b Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 treten mit 1. Juli 2006 in Kraft.
+(30) § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 tritt mit 1. Jänner 2007 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
