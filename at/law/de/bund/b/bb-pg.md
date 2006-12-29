@@ -1048,6 +1048,7 @@ der Vollpension nicht überschreiten.
 - 1. § 60 Abs. 9 mit 1. Juli 2005,
 - 2. § 14 Abs. 3 und Abs. 4 Z 4 sowie § 60 Abs. 10 mit 1. Jänner 2006,
 - 3. § 2a Abs. 1 und 3 sowie § 5 Abs. 3 mit 1. Juli 2006.
+(15) § 66 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 tritt mit 1. Jänner 2007 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
@@ -1127,7 +1128,7 @@ Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezemb
 <!-- {"label":"§ 69","id":"NOR40085960","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
 
 **Kontomitteilung**
-§ 69. (1) Die ÖBB Dienstleistungs GmbH informiert ab dem Jahr 2007 jeden Beamten einmal jährlich über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
+§ 69. (1) Die ÖBB Dienstleistungs GmbH informiert ab dem Jahr 2008 den Beamten auf dessen Verlangen über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
 (2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch automationsunterstützt eingesehen werden kann.
 (3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und der Beamte darüber zu informieren.
 
