@@ -373,7 +373,7 @@ Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinric
 | 1. Das Kupieren des Schwanzes, wenn – die Lämmer nicht älter als drei Tage sind oder der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird und – entweder höchstens ein Drittel oder im Falle einer tierärztlich bestätigten betrieblichen Notwendigkeit bei weiblichen Lämmern, die für die Zucht vorgesehen sind, höchstens die Hälfte des Schwanzes entfernt wird und – der Eingriff durch scharfes Abtrennen erfolgt. 2. Die Kastration, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt. nach wirksamer Betäubung durchgeführt wird. |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40059900","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40086123","since":"2006-12-30","amended_by":"BGBl. II Nr. 530/2006"} -->
 
 Anlage 4
 MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON ZIEGEN
@@ -460,8 +460,10 @@ Sofern bei der Haltung auf Almen, Asten, Vorsäßen und dergleichen ein täglich
 2.10. ABSATZVERANSTALTUNGEN UND TIERSCHAUEN
 Für die kurzfristige Haltung von Ziegen während der Dauer von Absatzveranstaltungen oder Tierschauen finden die Bestimmungen hinsichtlich der Anforderungen an Ställe keine Anwendung.
 2.11. EINGRIFFE
-Der einzige zulässige Eingriff ist die Kastration, sofern der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt, nach wirksamer Betäubung durchgeführt wird.
-3. ÜBERGANGSBESTIMMUNGEN
+Zulässige Eingriffe sind:
+- 1. die Kastration, sofern der Eingriff von einem Tierarzt oder Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. 194, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 84/2006, rechtmäßig ausübt, nach wirksamer Betäubung durchgeführt wird;
+- 2. die Enthornung von weiblichen Kitzen, die für die Nutzung als Milchziegen in einem überwiegend auf Milchproduktion ausgerichteten Betrieb bestimmt sind, bis zu einem Alter von vier Wochen bis 31. Dezember 2010, wenn der Eingriff von einem Tierarzt nach wirksamer Betäubung durchgeführt wird.
+- 3. ÜBERGANGSBESTIMMUNGEN
 Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinrichtungen zur Anbindehaltung dürfen bis zum Ablauf des 31. Dezember 2009 nach Maßgabe der folgenden Bestimmungen weiterbetrieben werden:
 Die Stände und Anbindevorrichtungen müssen dem Tier in der Längs- und Querrichtung sowie in der Vertikalen ausreichend Bewegungsfreiheit bieten, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Liegen, Fressen und Zurücktreten möglich ist.
 Es ist sicherzustellen, dass die Anbindevorrichtungen die Tiere nicht verletzten können. Ketten, Seile, Halsbänder oder andere Anbindevorrichtungen sind regelmäßig auf ihren Sitz zu überprüfen und den Körpermaßen der Tiere anzupassen.
