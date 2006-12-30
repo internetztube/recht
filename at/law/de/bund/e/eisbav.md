@@ -92,28 +92,20 @@ language_status: "official"
 (7) Müssen Signale als Gefahrenstellen gekennzeichnet sein, so darf das Signalbild dadurch nicht verändert werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40001335","since":"2000-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40086134","since":"2006-12-30","amended_by":"BGBl. II Nr. 536/2006"} -->
 
 **Sonderbestimmungen für Tunnel**
 § 8. (1) In Tunneln müssen entlang der Tunnelwände durchgehende Randwege vorhanden sein. Bei eingleisigen Tunneln genügt ein durchgehender Randweg. Neben jedem Randweg muß an der Tunnelwand ein Handlauf vorhanden sein.
-(2) In Tunneln mit einer Länge von mehr als 100 m müssen Rettungsnischen vorhanden sein. Der Abstand zwischen zwei Rettungsnischen darf höchstens 50 m betragen.
+(2) Sofern im Tunnel Rettungsnischen vorhanden sind, darf der Abstand zwischen zwei Rettungsnischen höchstens 50 m betragen.
 (3) Rettungsnischen müssen einander gegenüberliegend in jeder Tunnelwand angeordnet sein. Bei eingleisigen Tunneln genügen Rettungsnischen auf der Seite des Randweges.
 (4) Bei der Größe der Standfläche in der Rettungsnische muß berücksichtigt sein
-- 1. die Anzahl der bei Arbeitsvorgängen im Tunnel gemeinsam tätigen
-Arbeitnehmer, die die Rettungsnische gleichzeitig benützen
-müssen,
-- 2. der zusätzliche Platzbedarf für die von den Arbeitnehmern
-mitgeführten Arbeitsmittel und Arbeitsstoffe,
+- 1. die Anzahl der bei Arbeitsvorgängen im Tunnel gemeinsam tätigen Arbeitnehmer, die die Rettungsnische gleichzeitig benützen müssen,
+- 2. der zusätzliche Platzbedarf für die von den Arbeitnehmern mitgeführten Arbeitsmittel und Arbeitsstoffe,
 - 3. der Platzbedarf für Einbauten in der Rettungsnische sowie
-- 4. die von vorbeifahrenden Schienenfahrzeugen ausgehenden Gefahren
-für die Arbeitnehmer in der Rettungsnische.
+- 4. die von vorbeifahrenden Schienenfahrzeugen ausgehenden Gefahren für die Arbeitnehmer in der Rettungsnische.
 (5) Tunnel mit einer Länge von mehr als 100 m müssen beleuchtbar sein, wobei insbesondere vorzusehen ist:
-- 1. Bei jeder Rettungsnische muß eine Leuchte als
-Orientierungshilfe angebracht sein.
-- 2. Bei den Tunnelportalen sowie in ausreichender Anzahl im Tunnel
-**müssen bei Dunkelheit aus beiden Richtungen sichtbare**
-Leuchttaster zum Einschalten der Leuchten gemäß Z 1 angebracht
-sein.
+- 1. In einem Abstand von höchstens 50 m und bei allen Rettungsnischen müssen Leuchten als Orientierungshilfe angebracht sein.
+- 2. Bei den Tunnelportalen sowie in ausreichender Anzahl im Tunnel müssen bei Dunkelheit aus beiden Richtungen sichtbare Leuchttaster zum Einschalten der Leuchten gemäß Z 1 angebracht sein.
 (6) In Tunneln mit einer Länge von mehr als 300 m müssen ortsfeste Anschlußmöglichkeiten für elektrisch betriebene Arbeitsmittel vorhanden sein. Der Abstand zwischen den Anschlußmöglichkeiten muß so gering sein, daß Gefährdungen von Arbeitnehmern oder Erschwernisse der Arbeitsvorgänge bei der Verwendung elektrisch betriebener Arbeitsmittel vermieden werden.
 (7) In Tunneln mit einer Länge von mehr als 100 m müssen im Bereich der Tunnelportale sowie in ausreichender Anzahl in den Rettungsnischen Fernsprecheinrichtungen vorhanden sein. Bei zwei- oder mehrgleisigen Tunneln müssen Fernsprecheinrichtungen in einander gegenüberliegenden Rettungsnischen angeordnet sein. Besonders wichtige Meldungen, beispielsweise Notrufe, müssen vorrangig übermittelt werden können. Anstelle von Fernsprecheinrichtungen können auch diesen gleichwertige Einrichtungen vorhanden sein.
 (8) Die Bestimmungen der Abs. 1 bis Abs. 4 gelten nicht für Straßenbahnen, wenn ein durchgehender Sicherheitsraum vorhanden ist.
@@ -307,6 +299,22 @@ sein.
 (5) Sind Maßnahmen gemäß Abs. 2 bis 4 nicht möglich, so ist durch Sicherungsposten vorzusorgen, dass die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird.
 Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (6) Sind Maßnahmen gemäß Abs. 2 bis 5 nicht möglich, so darf die Fahrt eines Schienenfahrzeuges erst nach Räumung des Gefahrenraumes des Gleises zugelassen werden.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40086135","since":"2006-12-30","amended_by":"BGBl. II Nr. 536/2006"} -->
+
+**Sicherungsmaßnahmen im Tunnel**
+§ 26a. (1) Bei der Festlegung von Sicherungsmaßnahmen für Bauarbeiten im Tunnel müssen Arbeitgeber sicherstellen, dass entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder die Gleise im Tunnel vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt sind.
+(2) Grundsätzlich sind Fahrten von Schienenfahrzeugen bei Bauarbeiten im Tunnel in diesem Bereich nicht zulässig. Sofern die Voraussetzungen dafür gegeben sind, ist dies durch technische Maßnahmen sicherzustellen, ansonsten sind betriebliche Maßnahmen vorzusehen. Für Fahrten in Zusammenhang mit den Bauarbeiten sind die dafür erforderlichen zusätzlichen Sicherungsmaßnahmen festzulegen.
+(3) Sind Maßnahmen gemäß Abs. 2 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und die Rettungsnischen rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 160 km/h zu beschränken.
+(4) Sind Maßnahmen gemäß Abs. 2 nicht möglich und keine Rettungsnischen vorhanden, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und bereitgestellte Fahrzeuge oder andere mobile Einrichtungen zum Schutz der Arbeitnehmer (zB mobile Instandhaltungseinheit) rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 160 km/h zu beschränken.
+(5) Sind Maßnahmen gemäß Abs. 2 bis Abs. 4 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und rechtzeitig den Randweg (ebene Standfläche entlang der Tunnelwand) aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge zu beschränken
+- a) bei zweigleisigen Tunneln bei einer Sperre des Arbeitsgleises und einem Aufenthalt des Arbeitnehmers auf dem Randweg des Arbeitsgleises auf 40 km/h,
+- b) bei eingleisigen Tunneln und einem Abstand zwischen Gleisachse und Tunnelwand von mindestens 2,5 m auf 10 km/h.
+(6) In eingleisigen Tunneln, in denen zwischen Gleisachse und Tunnelwand ein Abstand von mindestens 2,5 m nicht vorhanden ist, sind Maßnahmen gemäß Abs. 5 nicht zulässig.
+(7) Bei Arbeiten im Tunnel im Arbeitskorb im Bereich der Tunneldecke
+- a) ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und die Arbeiten rechtzeitig einstellen können und
+- b) ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 80 km/h zu beschränken.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40002143","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
