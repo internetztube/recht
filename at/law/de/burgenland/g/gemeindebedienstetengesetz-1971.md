@@ -125,15 +125,6 @@ VII den Amtstitel “Gemeindeoberamtsrat”
 Die Prüfungskommission für die Gemeindeverwaltungsdienstprüfung wird beim Amt der Landesregierung errichtet. Sie besteht aus einem rechtskundigen Vorsitzenden oder dessen rechtskundigen Stellvertreter und vier weiteren Mitgliedern (Ersatzmitgliedern), die von der Landesregierung auf die Dauer von fünf Jahren bestellt werden. Der Vorsitzende, dessen Stellvertreter und zwei Mitglieder (Ersatzmitglieder) sind dem Stand der Landesbeamten, die anderen zwei Mitglieder (Ersatzmitglieder) dem Stand der Gemeindebeamten zu entnehmen.
 Ein Mitglied muß mindestens vier Jahre als Standesbeamter in einer Gemeinde des Burgenlandes tätig gewesen sein.
 
-## § 12
-<!-- {"label":"§ 12","id":"LBG40010133","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
-
-**§ 12**
-**Zulassung zur Gemeindeverwaltungsdienstprüfung**
-(1) Gemeindebeamte sind zur Ablegung der Gemeindeverwaltungsdienstprüfung zuzulassen, wenn sie den Besuch eines geeigneten Prüfungsvorbereitungskurses nachweisen. Als geeignet gilt ein Kurs, wenn er die Vermittlung von Kenntnissen und Fähigkeiten im Sinne des § 13 zum Ziel hat.
-(2) Die Zulassung zur Prüfung ist im Dienstwege bei der Prüfungskommission schriftlich zu beantragen. Der Bürgermeister (Obmann des Gemeindeverbandsausschusses) hat den Antrag auf Zulassung zur Prüfung unverzüglich an die Prüfungskommission weiterzuleiten.
-(3) Über die Zulassung zur Prüfung hat der Vorsitzende der Prüfungskommission mit Bescheid zu entscheiden. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
-
 ## § 12a
 <!-- {"label":"§ 12a","id":"LBG40010132","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
 
@@ -288,28 +279,6 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 **§ 24**
 **Aufbringung der Mittel durch die Gemeinden**
 Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Gemeindeverbände) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
-
-## § 25
-<!-- {"label":"§ 25","id":"LBG40010176","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
-
-**6. Abschnitt**
-**Behörden und deren Wirkungsbereich**
-**§ 25**
-**Dienstbehörde, Zuständigkeit**
-(1) Dem Bürgermeister obliegt, unbeschadet der Bestimmungen des 3. und 4. Abschnittes dieses Teiles dieses Gesetzes, die Durchführung aller Dienstrechtsangelegenheiten der Gemeindebeamten, soweit durch Gesetz nicht die Zuständigkeit des Gemeinderates festgesetzt ist.
-(2) Über Berufungen gegen Bescheide des Bürgermeisters, sowie über die nachstehend angeführten Dienstrechtsangelegenheiten hat, unbeschadet der Bestimmungen des Abs. 5, der Gemeinderat zu entscheiden und zu beschließen:
-- 1. Erlassung von Verordnungen
-- 2. Erstellung und Änderung des Dienstpostenplanes (§ 5)
-- 3. Anstellung des Gemeindebeamten
-- 4. Beförderung in eine höhere Dienstklasse
-- 5. Zuerkennung von Nebengebühren im Sinne des § 15 Gehaltsgesetz 1956, mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
-- 6. Zuerkennung von Geldzuwendungen, auf die kein Rechtsanspruch besteht
-- 7. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Landesbeamten-Dienstrechtsgesetzes 1997.
-- 8. Dienstrechtliche Maßnahmen, die für den Fall des Übertrittes oder der Versetzung in den Ruhestand den Anspruch auf höhere Pension bewirken
-- 9. Versetzung in den Ruhestand gem. § 15 LBDG 1997.
-(3) Hinsichtlich der Gemeindebeamten der Gemeindeverbände übt die dem Bürgermeister zugewiesenen Zuständigkeiten der Obmann des Gemeindeverbandsausschusses und die dem Gemeinderat zugewiesenen Zuständigkeiten der Gemeindeverbandsausschuß aus.
-(4) Der Instanzenzug gegen Bescheide des Obmannes des Gemeindeverbandsausschusses in Angelegenheiten des eigenen Wirkungsbereiches (§ 2) geht an den Gemeindeverbandsausschuß. Der Gemeindeverbandsausschuß übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
-(5) Die Erlassung von Veordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5), die Erlassung von Verordnungen über die Feststellung der Aufwertungsfaktoren nach dem Pensionsgesetz 1965 (§ 4 Z2) sowie die Erlassung von Verordnungen über die Festsetzung Anpassungsfaktors nach dem Pensionsgesetz 1965 (§ 41 Abs. 3 und § 62h Abs. 5) obliegt der Landesregierung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40010177","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
