@@ -911,14 +911,14 @@ freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließ
 <!-- {"label":"§ 27","id":"NOR40114981","since":"2007-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Bemessung der Abfertigung**
-§27. (1) Die Abfertigung beträgt, abgesehen von den Fällen des §26 Abs.3,
+§ 27. (1) Die Abfertigung beträgt, abgesehen von den Fällen des § 26 Abs. 3,
 - 1. im Falle des Ausscheidens eines provisorischen Beamten nach Ablauf der Probezeit
   - a) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit bis zu drei Jahren das Einfache des Monatsbezuges,
   - b) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit von mehr als drei Jahren das Doppelte des Monatsbezuges;
 - 2. im Falle des Ausscheidens eines definitiven Beamten
   - a) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit bis zu fünf Jahren das Neunfache des Monatsbezuges,
   - b) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit von mehr als fünf Jahren das Achtzehnfache des Monatsbezuges.
-(2) Die Abfertigung beträgt in den Fällen des §26 Abs.3 nach einer Dauer der ruhegenußfähigen Gesamtdienstzeit von
+(2) Die Abfertigung beträgt in den Fällen des § 26 Abs. 3 nach einer Dauer der ruhegenußfähigen Gesamtdienstzeit von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
 10 Jahren das Vierfache,
@@ -926,13 +926,13 @@ freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließ
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des Monatsbezuges.
-(2a) Für Beamte nach §1 Abs.14 PG1965 und §136b BDG1979 ist Abs.2 mit der Maßgabe anzuwenden, dass anstelle der ruhegenussfähigen Gesamtdienstzeit die gemäß §20c Abs.2 relevante Dienstzeit heranzuziehen ist. Dienstzeiten, die nicht im laufenden Dienstverhältnis zurückgelegt wurden, sind nicht heranzuziehen,
+(2a) Für Beamte nach § 1 Abs. 14 PG 1965 und § 136b BDG 1979 ist Abs. 2 mit der Maßgabe anzuwenden, dass anstelle der ruhegenussfähigen Gesamtdienstzeit die gemäß § 20c Abs. 2 relevante Dienstzeit heranzuziehen ist. Dienstzeiten, die nicht im laufenden Dienstverhältnis zurückgelegt wurden, sind nicht heranzuziehen,
 - 1. soweit die Dienstzeit im anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuss besteht,
 - 2. wenn das andere Dienstverhältnis noch andauert oder in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erloschen ist, oder im anderen Dienstverhältnis ein Beitrag zur betrieblichen Mitarbeiter- und Selbständigenvorsorge geleistet wurde,
-- 3. wenn der Beamte bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß heranzuziehen. Eine Rückerstattung gemäß Abs.4 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
-(3) Tritt ein Beamter, der sich im Ruhestand befunden hat, nach Wiederaufnahme in den Dienststand gemäß §26 Abs.3 aus dem Dienstverhältnis aus, so ist die Summe der während der Dauer des Ruhestandes empfangenen Ruhegenüsse und der auf die Zeit des Ruhestandes entfallenden Sonderzahlungen in die Abfertigung gemäß Abs.2 einzurechnen.
-(4) Wird ein Beamter, der gemäß §26 Abs.3 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß §26 Abs.3 erhaltene Abfertigung zurückzuerstatten.
-(5) Die gemäß Abs.4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§13a Abs.2 und 13b Abs.4 sind sinngemäß anzuwenden.
+- 3. wenn der Beamte bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß heranzuziehen. Eine Rückerstattung gemäß Abs. 4 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
+(3) Tritt ein Beamter, der sich im Ruhestand befunden hat, nach Wiederaufnahme in den Dienststand gemäß § 26 Abs. 3 aus dem Dienstverhältnis aus, so ist die Summe der während der Dauer des Ruhestandes empfangenen Ruhegenüsse und der auf die Zeit des Ruhestandes entfallenden Sonderzahlungen in die Abfertigung gemäß Abs. 2 einzurechnen.
+(4) Wird ein Beamter, der gemäß § 26 Abs. 3 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anlässlich der Beendigung des bisherigen Dienstverhältnisses gemäß § 26 Abs. 3 erhaltene Abfertigung zurückzuerstatten.
+(5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind sinngemäß anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40085669","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
@@ -1339,20 +1339,20 @@ Richteramtsanwärter und Richter
 §42. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 _________________________________________________
 in der in der Gehaltsgruppe
-Gehalts- ________________________________
+Gehalts- ____________________________________
 stufe St 1 St 2 St 3
-________________________________
+____________________________________
 Euro
 _________________________________________________
-1 3290,9 -- --
-2 3749,0 -- --
-3 4165,2 -- --
-4 4581,5 4889,5 --
-5 4997,9 5389,2 6554,7
-6 5372,4 5888,7 7137,7
-7 5663,9 6388,4 7720,6
-8 5913,8 6846,3 8658,8
-Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 742,2€.
+1 3368,2 -- --
+2 3837,1 -- --
+3 4263,1 -- --
+4 4689,2 5004,4 --
+5 5115,4 5515,8 6708,7
+6 5498,7 6027,1 7305,4
+7 5797,0 6538,5 7902,0
+8 6052,8 7007,2 8862,3
+Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 971,1€.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
