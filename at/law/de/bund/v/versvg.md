@@ -1233,9 +1233,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Ist eine Kapitalversicherung für den Todesfall in der Art genommen, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, so steht das Kündigungsrecht dem Versicherungsnehmer auch dann zu, wenn die Prämie in einer einmaligen Zahlung besteht.
 
 ## § 165a
-<!-- {"label":"§ 165a","id":"NOR40052489","since":"2004-10-01","amended_by":"BGBl. I Nr. 62/2004"} -->
+<!-- {"label":"§ 165a","id":"NOR40078521","since":"2007-01-01","amended_by":"BGBl. I Nr. 95/2006"} -->
 
-§ 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen 30 Tagen nach dem Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
+§ 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen 30 Tagen nach seiner Verständigung vom Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
 (2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 9a Abs. 1 Z 1 VAG) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
 (3) Die vorstehenden Absätze gelten nicht für Gruppenversicherungsverträge und für Verträge mit einer Laufzeit von höchstens sechs Monaten.
 
@@ -1287,9 +1287,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Der Versicherer ist zu einem Abzug nur berechtigt, wenn dieser vereinbart und angemessen ist.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12037707","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 174","id":"NOR40078522","since":"2007-01-01","amended_by":"BGBl. I Nr. 95/2006"} -->
 
-§ 174. Im Vertrag kann vorgesehen werden, daß statt der begehrten Umwandlung der Rückkaufswert (§ 176 Abs. 3 und 4) zu erstatten ist, wenn die sich nach der Umwandlung ergebende Versicherungssumme oder Rente einen vereinbarten Betrag unterschreiten würde. Der Betrag ist unter Bedachtnahme auf das Verhältnis zwischen dem Betrag der Versicherungsleistung und den Kosten festzusetzen, die dem Versicherer mit der Weiterführung der Versicherung entstehen würden.
+§ 174. Im Vertrag kann vorgesehen werden, daß statt der begehrten Umwandlung der Rückkaufswert (§ 176 Abs. 2a bis 6) zu erstatten ist, wenn die sich nach der Umwandlung ergebende Versicherungssumme oder Rente einen vereinbarten Betrag unterschreiten würde. Der Betrag ist unter Bedachtnahme auf das Verhältnis zwischen dem Betrag der Versicherungsleistung und den Kosten festzusetzen, die dem Versicherer mit der Weiterführung der Versicherung entstehen würden.
 
 ## § 175
 <!-- {"label":"§ 175","id":"NOR12037708","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
@@ -1299,7 +1299,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Die im § 39 vorgesehene Bestimmung einer Zahlungsfrist muß einen Hinweis auf die eintretende Umwandlung der Versicherung enthalten.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40078881","since":"2006-06-24","amended_by":"BGBl. I Nr. 95/2006"} -->
+<!-- {"label":"§ 176","id":"NOR40078523","since":"2007-01-01","amended_by":"BGBl. I Nr. 95/2006"} -->
 
 § 176. (1) Wird eine Kapitalversicherung für den Todesfall, die in der Art genommen ist, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, durch Rücktritt, Kündigung oder Anfechtung aufgehoben, so hat der Versicherer den auf die Versicherung entfallenden Rückkaufswert zu erstatten.
 (2) Das gleiche gilt bei einer Versicherung der in Abs. 1 bezeichneten Art auch dann, wenn nach dem Eintritt des Versicherungsfalls der Versicherer von der Verpflichtung zur Zahlung des vereinbarten Kapitals frei ist. Im Fall des § 170 Abs. 1 ist jedoch der Versicherer zur Erstattung des Rückkaufswerts nicht verpflichtet.
