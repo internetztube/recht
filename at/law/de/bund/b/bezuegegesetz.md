@@ -958,19 +958,18 @@ bestanden hat.
 (6) Der Bund ersetzt ab dem Zeitpunkt, in dem für das betreffende Land § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung des BGBl. Nr. 368/1925, außer Kraft tritt, dem jeweiligen Land monatlich im vorhinein den Aufwand für den Bezug und allfälligen Ruhebezug des Landeshauptmannes und einen allfälligen Versorgungsbezug nach dem Landeshauptmann sowie den Bezug für einen (den ersten) Stellvertreter des Landeshauptmannes in der vom Land zu leistenden Höhe.
 
 ## Art. 8a § 49l
-<!-- {"label":"Art. 8a § 49l","id":"NOR40072900","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"Art. 8a § 49l","id":"NOR40085968","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
 
-Artikel VIIIa
-Sonderbestimmungen für nach dem 31. Dezember 1954 geborene oberste
-Organe
-Parallelrechnung
+**Artikel VIIIa**
+**Sonderbestimmungen für nach dem 31. Dezember 1954 geborene oberste Organe**
+**Parallelrechnung**
 § 49l. (1) Einem nach dem 31. Dezember 1954 geborenen obersten Organ nach § 1 Abs. 1 gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Anteil der bis 31. Dezember 2004 zurück gelegten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an seiner gesamten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer entspricht.
 (2) Für das unter diesen Artikel fallende oberste Organ ist neben dem Ruhebezug auch eine Pension unter Anwendung des Allgemeinen Pensionsgesetzes (APG), BGBl. I Nr. 142/2004, zu bemessen. § 16 Abs. 5 APG ist dabei nicht anzuwenden. Die Pension nach dem APG gebührt nur in dem Ausmaß, das dem Anteil der ab 1. Jänner 2005 erworbenen ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an seiner gesamten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer entspricht.
 (3) Die Gesamtpension des unter diesen Artikel fallenden obersten Organs setzt sich aus dem anteiligen Ruhebezug nach Abs. 1 und aus der anteiligen Pension nach Abs. 2 zusammen.
 (4) Eine Parallelrechnung ist nicht durchzuführen, wenn
 - 1. der Anteil der ab 1. Jänner 2005 erworbenen ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an der ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer oder
 - 2. der Anteil der bis zum 31. Dezember 2004 zurück gelegten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an der gesamten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer
-weniger als 5% oder weniger als 24 Monate beträgt. Der Ruhebezug ist im Fall der Z 1 nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Artikels, im Fall der Z 2 nach dem APG zu bemessen.
+weniger als 5% oder weniger als 36 Monate beträgt. Der Ruhebezug ist im Fall der Z 1 nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Artikels, im Fall der Z 2 nach dem APG zu bemessen.
 
 ## Art. 8a § 49m
 <!-- {"label":"Art. 8a § 49m","id":"NOR40072901","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
