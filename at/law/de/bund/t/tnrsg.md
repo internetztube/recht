@@ -164,7 +164,7 @@ versehen werden.
 (2) Der Bundesminister für Gesundheit und Konsumentenschutz hat mit der Untersuchung und Begutachtung von Tabakerzeugnissen gemäß Abs. 1 Prüf- und Überwachungsstellen, die gemäß Akkreditierungsgesetz, BGBl. Nr. 468/1992, hierfür akkreditiert sind, zu beauftragen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40059198","since":"2005-07-31","amended_by":"BGBl. I Nr. 167/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40059199","since":"2007-01-01","amended_by":"BGBl. I Nr. 167/2004"} -->
 
 **Werbung und Sponsoring**
 § 11. (1) Werbung und Sponsoring für Tabakerzeugnisse sind verboten.
@@ -232,6 +232,11 @@ versehen werden.
 - 3. entgegen § 11 Werbung oder Sponsoring betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
 (2) Tabakerzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen, es sei denn, es ist gewährleistet, daß sie nicht unter Verletzung der Bestimmungen dieses Bundesgesetzes und seiner Verordnungen in Verkehr gebracht werden.
 (3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, daß der Hersteller oder Importeur von Tabakerzeugnissen die Vorschriften der §§ 3 bis 7 oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40059203","since":"2007-01-01"} -->
+
+§ 14a. Wer die Kennzeichnungspflichten von Rauchverboten nach § 13a verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 720 Euro zu bestrafen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12138757","since":"1995-07-01"} -->
