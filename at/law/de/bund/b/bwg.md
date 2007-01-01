@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40058552","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40076172","since":"2007-01-01","amended_by":"BGBl. I Nr. 48/2006"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -67,9 +67,10 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 (3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 19, 22 und 23 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
+(6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40064467","since":"2005-06-01","amended_by":"BGBl. I Nr. 32/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40081075","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -232,7 +233,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 60. Verbriefungsspezialgesellschaft: eine juristische Person, deren ausschließliche Geschäftstätigkeit in der Ausgabe von Schuldverschreibungen, in der Aufnahme von Krediten, im Abschluss von Sicherungsgeschäften sowie im Abschluss auf diese Geschäftstätigkeit bezogener Hilfsgeschäfte besteht, um Vermögensgegenstände, insbesondere Forderungen, aus dem Geschäftsbetrieb anderer Unternehmen zu erwerben oder mit Vermögensgegenständen verbundene Risiken zu übernehmen; diese Geschäftstätigkeit stellt kein Bankgeschäft dar, jedoch hat die Verbriefungsspezialgesellschaft hinsichtlich Forderungen, die von Kreditinstituten übertragen wurden oder deren Risiken von Kreditinstituten übernommen wurden, die Bestimmungen des § 38 in gleicher Weise einzuhalten wie jenes Kreditinstitut, von dem die Forderung stammt und jenes Kreditinstitut, dem die Verwaltung der Forderungen übertragen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40053541","since":"2004-09-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40081076","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -278,7 +279,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 - c) sind § 1 Abs. 3, § 25 Abs. 2 bis 14 sowie § 29 nicht anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40053542","since":"2005-01-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40081077","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -372,7 +373,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (6) Die Abwickler haben die Gläubiger jährlich durch Veröffentlichung in den Bekanntmachungsblättern gemäß Abs. 3 über den Stand der Abwicklung zu unterrichten. Bekannte Gläubiger, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen Mitgliedstaat als Österreich haben, sind einzeln zu unterrichten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40065498","since":"2005-07-05"} -->
+<!-- {"label":"§ 8","id":"NOR40134912","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
 
 **Beziehungen zu Drittländern**
 § 8. (1) Die FMA hat der Europäischen Kommission und den zuständigen Behörden der anderen Mitgliedstaaten mitzuteilen:
@@ -397,7 +398,7 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 (6) Zulassungen, die die zuständige Behörde eines Mitgliedstaates entgegen einem Beschluß der Europäischen Kommission oder des Rates der Europäischen Union im Sinne der Abs. 2 und 3 erteilt hat, berechtigen nicht zur Ausübung der Dienstleistungs- und Niederlassungsfreiheit gemäß den §§ 9, 11 und 13.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40041817","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40081078","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
@@ -422,7 +423,7 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 (4) Wertpapierfirmen, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 33 bis 41, 93 Abs. 8a und 94 dieses Bundesgesetzes, die §§ 10 bis 18 WAG sowie die auf Grund dieser Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40020564","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40081079","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Österreichische Kreditinstitute in Mitgliedstaaten**
 § 10. (1) Ein Kreditinstitut darf seine Tätigkeiten in den Mitgliedstaaten über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs ausüben, soweit seine Konzession es dazu berechtigt.
@@ -441,7 +442,7 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 (8) Die FMA hat der Europäischen Kommission Anzahl und Art jener Fälle mitzuteilen, in denen sie die Übermittlung von Angaben gemäß Abs. 3 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40020568","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40081080","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Finanzinstitute aus Mitgliedstaaten in Österreich**
 § 11. (1) Die in Z 2 bis 14 des Anhangs zur Richtlinie 89/646/EWG angeführten Tätigkeiten dürfen in Österreich von einem Finanzinstitut im Sinne von Art. 1 Z 6 der Richtlinie 89/646/EWG mit Sitz in einem Mitgliedstaat über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit es auf Grund der Vorschriften des Sitzstaates dazu berechtigt ist und folgende Voraussetzungen erfüllt werden:
@@ -473,7 +474,7 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40020572","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40081081","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Tochterunternehmen von Finanzinstituten aus Mitgliedstaaten**
 **in Österreich**
@@ -496,7 +497,7 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40020578","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40081082","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
 § 15. (1) Verletzt ein Kreditinstitut, das seine Tätigkeit in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der §§ 25, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74, 75, 93 Abs. 8 und 8a, 94 und 95 Abs. 3 und 4 oder der übrigen in § 69 genannten Bundesgesetze oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, so ist ihm, unbeschadet der Anwendung der §§ 96 bis 98 und 99 Z 7, von der FMA aufzutragen, binnen drei Monaten den entsprechenden Zustand herzustellen. Kommt das Kreditinstitut der Aufforderung nicht nach, so hat die FMA die zuständigen Behörden des Herkunftmitgliedstaates davon in Kenntnis zu setzen.
@@ -514,7 +515,7 @@ Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
 (2) Wird einem österreichischen Kreditinstitut die Konzession entzogen, so hat die FMA dies den zuständigen Behörden der Mitgliedstaaten, in denen es seine Tätigkeiten ausübt, unverzüglich schriftlich zur Kenntnis zu bringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40020585","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40081083","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 17. (1) Verletzt ein Finanzinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der §§ 33 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74, 75 und 94 oder der übrigen in § 69 genannten Bundesgesetze oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, so ist ihm, unbeschadet der Anwendung der §§ 96 und 99 von der FMA unter Androhung einer Zwangsstrafe aufzutragen, binnen drei Monaten den entsprechenden Zustand herzustellen. Kommt das Finanzinstitut der Aufforderung nicht nach, so hat die FMA die zuständigen Behörden des Herkunftmitgliedstaates davon in Kenntnis zu setzen.
 (2) Verletzt das Finanzinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat die FMA unter gleichzeitiger Verhängung der Zwangsstrafe sowie gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates und der Europäischen Kommission
@@ -530,7 +531,7 @@ Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
 § 19. Bei der Zustellung von Schriftstücken der zuständigen Behörde eines Aufnahmemitgliedstaates, die Aufforderungen im Sinne der §§ 16 Abs. 1 und 18 Abs. 1 enthalten, kann der Empfänger die Annahme gemäß § 12 Abs. 2 ZustellG nur dann verweigern, wenn diese Schriftstücke nicht in der Amtssprache eines Mitgliedstaates abgefaßt sind.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40053544","since":"2005-01-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40081084","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **IV. Eigentümerbestimmungen und Bewilligungen**
 **Qualifizierte Beteiligungen an Kreditinstituten**
@@ -560,7 +561,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (9) Soweit Vorgänge im Sinne von Abs. 1 und 2 gemäß § 21 Abs. 1 Z 1 bis 4 bewilligungspflichtig sind, sind die Abs. 1 bis 4 und 5 erster Satz nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40058553","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 21","id":"NOR40081085","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
@@ -584,7 +585,7 @@ Im übrigen haben Kreditinstitute die die Versicherungsvermittlung betreffenden 
 (6) Dienstnehmer, die für ein Kreditinstitut, das unter Abs. 5 fällt, vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 131/2004 regelmäßig direkt bei der Versicherungsvermittlung mitgewirkt haben, gelten als für diese Tätigkeit fachlich geeignet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40064469","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40081093","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **V. Ordnungsnormen**
 **Solvabilität**
@@ -784,7 +785,7 @@ NGR Netto-Brutto-Quotient gemäß Definition des Abs. 6f.
 - 5. die Liste, die Klassifizierung und die Bewertung der außerbilanzmäßigen Geschäfte (Anlage 1) sowie der besonderen außerbilanzmäßigen Finanzgeschäfte (Anlage 2); die FMA wird die Europäische Kommission unterrichten, wenn in Anlage 1 ein neues außerbilanzmäßiges Geschäft aufgenommen wird.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40008219","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22a","id":"NOR40081094","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Bewertung der Positionen des Wertpapier-Handelsbuches**
 § 22a. Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben die Positionen des Wertpapier-Handelsbuches für Meldezwecke und zur Berechnung des Eigenmittelerfordernisses täglich zu Geschäftsschluss mit aktuellen Marktpreisen zu bewerten. Als Marktpreise gelten:
@@ -792,7 +793,7 @@ NGR Netto-Brutto-Quotient gemäß Definition des Abs. 6f.
 - 2. rechnerische Werte (Barwerte), die sich aus der Zugrundelegung aktueller Marktbedingungen ergeben.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40020606","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 22b","id":"NOR40081095","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Eigenmittelerfordernis für das Wertpapier-Handelsbuch**
 § 22b. (1) Das Eigenmittelerfordernis für das Wertpapier-Handelsbuch hat täglich ermittelbar zu sein und beträgt jederzeit die Summe der erforderlichen Eigenmittel für
@@ -821,7 +822,7 @@ NGR Netto-Brutto-Quotient gemäß Definition des Abs. 6f.
 genannten Grenzen, so hat es ab dem nächstfolgenden Geschäftsjahr das Eigenmittelerfordernis für das Wertpapier-Handelsbuch gemäß Abs. 1 zu berechnen und diesen Umstand unverzüglich der FMA und der Oesterreichischen Nationalbank anzuzeigen. Von der Berechnung gemäß Abs. 1 kann nach Ablauf von zwei Geschäftsjahren abgegangen werden, sofern in diesem Zeitraum die Grenzen des Abs. 2 Z 1 und 2 nie überschritten wurden.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40064470","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 22c","id":"NOR40081108","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Konsolidierung des Wertpapier-Handelsbuches**
 § 22c. (1) Das übergeordnete Kreditinstitut hat das Eigenmittelerfordernis für das Wertpapier-Handelsbuch der Kreditinstitutsgruppe gemäß § 22b Abs. 1 zu berechnen, sofern mindestens ein gruppenangehöriges Institut zu dieser Berechnung verpflichtet ist oder, bei gruppenangehörigen Instituten mit Sitz im Ausland, unter Anwendung der Bestimmungen dieses Bundesgesetzes hierzu verpflichtet wäre.
@@ -835,7 +836,7 @@ Das übergeordnete Kreditinstitut hat den Nachweis über die Erfüllung der Bedi
 (5) Das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Marktrisiken einzurichten, in die auch jene Institute einzubeziehen sind, deren Marktrisiken nicht konsolidiert werden.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40008221","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22d","id":"NOR40081109","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Aufrechnung von Positionsrisiken und Währungsumrechnung**
 § 22d. (1) Der Überschuss der Kaufpositionen des Kreditinstitutes über seine Verkaufspositionen sowie der Verkaufspositionen über die Kaufpositionen in den gleichen Substanzwerten, Schuldtiteln, Wandelschuldverschreibungen (§ 174 Abs. 1 Aktiengesetz 1965 - AktG, BGBl. Nr. 98/1965), Finanzterminkontrakten, Optionen und Optionsscheinen ist seine Nettoposition in jedem dieser Instrumente. Bei der Berechnung der Nettoposition sind die Positionen in abgeleiteten Instrumenten nach den Verfahren des § 22e Abs. 1 bis 4 als Positionen der zugrundeliegenden oder der fiktiven Wertpapiere zu behandeln.
@@ -852,7 +853,7 @@ Das übergeordnete Kreditinstitut hat den Nachweis über die Erfüllung der Bedi
 (4) Das Kreditinstitut hat seine Nettopositionen in Originalwährung zu ermitteln. Danach sind die Nettopositionen zum jeweiligen Devisenkassakurs in Euro umzurechnen.
 
 ## § 22e
-<!-- {"label":"§ 22e","id":"NOR40020607","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 22e","id":"NOR40081110","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Behandlung von zusammengesetzten Instrumenten und Optionen**
 § 22e. (1) Für die Ermittlung des Positionsrisikos sind Zinsterminkontrakte, Zinstermingeschäfte (Forward Rate Agreements) sowie Terminpositionen bezüglich des Kaufs oder Verkaufs von Schuldtiteln als Kombination von Kauf- und Verkaufspositionen zu behandeln. Hierbei ist insbesondere gemäß den folgenden Z 1 bis 3 vorzugehen:
@@ -865,7 +866,7 @@ Das übergeordnete Kreditinstitut hat den Nachweis über die Erfüllung der Bedi
 (5) Bei der Ermittlung der Sensitivitäten (Delta-, Gamma- und Vegafaktor) gemäß Abs. 3 und 4 sind von den Kreditinstituten für gleichartige Optionsgeschäfte einheitlich unter Beachtung der Marktusancen nach empirisch-mathematischen Verfahren geeignete EDVgestützte Optionsbewertungsmodelle zu verwenden. Diese Modelle sind der FMA und der Oesterreichischen Nationalbank mit einer ausführlichen und umfassenden Beschreibung unverzüglich anzuzeigen.
 
 ## § 22f
-<!-- {"label":"§ 22f","id":"NOR40008223","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22f","id":"NOR40081111","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Spezifisches und allgemeines Positionsrisiko**
 § 22f. (1) Das Positionsrisiko in zinsbezogenen Instrumenten und Substanzwerten umfasst das spezifische und das allgemeine Positionsrisiko.
@@ -882,7 +883,7 @@ zurückzuführen ist und diese Faktoren in keinem Zusammenhang mit den spezifisc
 - 4. Derivate auf Basisinstrumente ohne Emittenten.
 
 ## § 22g
-<!-- {"label":"§ 22g","id":"NOR40008224","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22g","id":"NOR40081112","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Spezifisches Positionsrisiko in Schuldtiteln und am Geldmarkt**
 **gegebenen Geldern**
@@ -898,7 +899,7 @@ Zentralstaaten
 ---------------------------------------------------------------------
 
 ## § 22h
-<!-- {"label":"§ 22h","id":"NOR40008225","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22h","id":"NOR40081113","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Allgemeines Positionsrisiko in zinsbezogenen Instrumenten**
 § 22h. (1) Kreditinstitute können das allgemeine Positionsrisiko in zinsbezogenen Instrumenten laufzeitbezogen gemäß Abs. 3 oder anhand der modifizierten Duration gemäß Abs. 4 berechnen.
@@ -995,7 +996,7 @@ anschließend wird das Verfahren für nicht ausgeglichene gewichtete Positionen 
   - d) 100 vH des Restbetrages der nicht ausgeglichenen durationsgewichteten Positionen.
 
 ## § 22i
-<!-- {"label":"§ 22i","id":"NOR40008226","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22i","id":"NOR40081114","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Spezifisches und allgemeines Positionsrisiko in Substanzwerten**
 § 22i. (1) Das Kreditinstitut hat alle seine gemäß § 22d ermittelten Nettokauf- und Nettoverkaufspositionen in Substanzwerten getrennt zur Ermittlung der Bruttogesamtposition zu addieren. Die Nettogesamtposition ist, getrennt für jeden nationalen Aktienmarkt, die vorzeichenneutrale Differenz zwischen Nettokauf- und Nettoverkaufsposition in Substanzwerten.
@@ -1007,7 +1008,7 @@ anschließend wird das Verfahren für nicht ausgeglichene gewichtete Positionen 
 (3) Das Eigenmittelerfordernis für das allgemeine Positionsrisiko in Substanzwerten beträgt 8 vH der gemäß Abs. 1 ermittelten Nettogesamtpositionen.
 
 ## § 22j
-<!-- {"label":"§ 22j","id":"NOR12055617","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22j","id":"NOR40081115","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Positionsrisiko in Aktienindex-Terminkontrakten**
 § 22j. (1) Aktienindex-Terminkontrakte und die deltagewichteten Gegenwerte von Aktienindex-Terminkontraktoptionen und Aktienindex-Optionen, sämtliche im folgenden als „Aktienindex-Terminkontrakte“ bezeichnet, können in die einzelnen Substanzwerte des Index aufgeschlüsselt oder als jeweils gesonderte Position behandelt werden. Eine Aufrechnung von entgegengesetzten Positionen in Aktienindex-Terminkontrakten ist bei identen Indices und bei Übereinstimmung der Laufzeit zulässig. Die Übereinstimmung der Laufzeit ist innerhalb folgender Grenzen gegeben:
@@ -1018,7 +1019,7 @@ anschließend wird das Verfahren für nicht ausgeglichene gewichtete Positionen 
 (3) Wird ein Aktienindex-Terminkontrakt als gesonderte Substanzwertposition behandelt, so ist das Eigenmittelerfordernis für das allgemeine und das spezifische Positionsrisiko gemäß § 22i zu berechnen. Abweichend hierzu bleiben bei Ermittlung des spezifischen Positionsrisikos jene Aktienindex-Terminkontrakte außer Ansatz, die den Fließhandelsindex ATX (Austrian Traded Index) der Wiener Börse oder Indices als Basisinstrument besitzen, die aus zumindest 20 an einer anerkannten Börse gehandelten Werten gebildet werden. Diese Aktienindex-Terminkontrakte sind nur in die Nettogesamtpositionen einzubeziehen.
 
 ## § 22k
-<!-- {"label":"§ 22k","id":"NOR12055618","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22k","id":"NOR40081116","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Übernahmegarantien**
 § 22k. (1) Übernahmegarantien für Wertpapiere sind in Höhe der Nettoposition als Kaufposition im entsprechenden Wertpapier zu erfassen. Die Nettoposition errechnet sich aus der Bruttoposition abzüglich jener Wertpapiere, die von Dritten auf der Grundlage einer schriftlichen Vereinbarung übernommen wurden. Für Übernahmegarantien im Rahmen eines öffentlichen Angebotes (§ 1 Abs. 1 Z 1 Kapitalmarktgesetz - KMG, BGBl. Nr. 625/1991) ist die gewichtete Nettoposition maßgeblich. Diese errechnet sich aus der Multiplikation der Nettoposition mit folgenden Gewichten:
@@ -1060,7 +1061,7 @@ festgesetzten Abrechnungstermin (in vH)
 (2) Abs. 1 gilt nicht für Geschäfte gemäß § 22n.
 
 ## § 22m
-<!-- {"label":"§ 22m","id":"NOR40008228","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22m","id":"NOR40081119","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Vorleistungen**
 § 22m. (1) Vorleistungen wurden erbracht, wenn das Kreditinstitut Wertpapiere oder Waren
@@ -1070,7 +1071,7 @@ und zumindest ein Tag seit der Zahlung oder Lieferung vergangen ist. In Z 1 ist 
 (2) Das Eigenmittelerfordernis beträgt 8 vH der gewichteten Vorleistung. Diese errechnet sich aus Vorauszahlung (Abs. 1 Z 1) sowie in Fällen des Abs. 1 Z 2 aus dem dem Kreditinstitut geschuldeten Geldbetrag, multipliziert mit dem Risikogewicht für die Gegenpartei gemäß § 22.
 
 ## § 22n
-<!-- {"label":"§ 22n","id":"NOR40008229","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22n","id":"NOR40081120","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Pensionsgeschäfte, Wertpapier- und Warenleihe**
 § 22n. (1) Das Eigenmittelerfordernis für das Risiko des Ausfalls der Gegenpartei bei Pensionsgeschäften mit Wertpapieren oder Waren, Wertpapier- oder Warenverleihgeschäften, umgekehrten Pensionsgeschäften sowie bei Wertpapier- oder Warenleihgeschäften des Wertpapier-Handelsbuches beträgt 8 vH der Summe der positiven Überschussbeträge, multipliziert mit dem Risikogewicht der jeweiligen Gegenpartei gemäß § 22. Nicht zu berücksichtigen sind positive Überschussbeträge, deren Rückgabe von einer Zentralregierung oder Zentralbank der Zone A, einer anerkannten Börse oder einer anerkannten Clearingstelle garantiert ist. Der positive Überschussbetrag errechnet sich bei
@@ -1083,7 +1084,7 @@ Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenomme
 (3) Bei Pensionsgeschäften und Wertpapierverleihgeschäften des Wertpapier-Handelsbuches sind die gegenständlichen Wertpapiere und Rechtsansprüche auf Wertpapiere in die Berechnung des allgemeinen und spezifischen Positionsrisikos einzubeziehen; dies gilt ebenso, wenn die Bilanzierung der Wertpapiere auch beim Vertragspartner erfolgt. In diesem Fall ist das Geschäft zu teilen, wobei jeder Vertragspartner nur die halbe Eigenmittelunterlegung vorzusehen hat.
 
 ## § 22o
-<!-- {"label":"§ 22o","id":"NOR12055622","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22o","id":"NOR40081121","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Ausfallsrisiko**
 § 22o. Das Eigenmittelerfordernis zur Abdeckung des Ausfallsrisikos in
@@ -1094,7 +1095,7 @@ Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenomme
 ist nach den Bestimmungen des § 22 zu ermitteln.
 
 ## § 22p
-<!-- {"label":"§ 22p","id":"NOR40041818","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 22p","id":"NOR40081122","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Warenpositionsrisiko**
 § 22p. (1) Für die Ermittlung des Warenpositionsrisikos ist gemäß den folgenden Z 1 bis 7 vorzugehen:
@@ -1143,7 +1144,7 @@ ____________________________________________________________________
 (15) Das Eigenmittelerfordernis eines Kreditinstitutes zur Unterlegung des Warenpositionsrisikos errechnet sich als die Summe der gemäß Abs. 14 errechneten Eigenmittelanforderungen für jede Ware.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40064474","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40081124","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Eigenmittel**
 § 23. (1) Folgende Bestandteile sind den Eigenmitteln zuzurechnen:
@@ -1233,7 +1234,7 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 (17) (Anm.: aufgehoben durch BGBl. Nr. 445/1996)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40053546","since":"2005-01-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40081125","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Konsolidierte Eigenmittel**
 § 24. (1) Das übergeordnete Kreditinstitut hat die Bemessungsgrundlage gemäß § 22 Abs. 2, die Positionen des Wertpapier-Handelsbuches nach den Regeln des § 22c, offene Fremdwährungspositionen und Gold gemäß § 26 und die Eigenmittel (§ 23) der Kreditinstitutsgruppe nach dem Verfahren der Vollkonsolidierung zu konsolidieren. Abweichend ist für nachgeordnete Institute gemäß § 30 Abs. 1 Z 7 das Verfahren der anteilmäßigen Konsolidierung anzuwenden. Sind Institute durch eine Beziehung im Sinne des Art. 12 Abs. 1 der Richtlinie 83/349/EWG verbunden, hat die FMA zu bestimmen, in welcher Form die Konsolidierung zu erfolgen hat. Eigenmittel des
@@ -1270,7 +1271,7 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 (5) Der Bankprüfer des übergeordneten Kreditinstituts hat die Aufstellung über die Konsolidierung der Eigenmittel in den bankaufsichtlichen Prüfungsbericht aufzunehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40020610","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40081128","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Liquidität**
 § 25. (1) Kreditinstitute haben dafür zu sorgen, ihren Zahlungsverpflichtungen jederzeit nachkommen zu können. Sie haben
@@ -1351,7 +1352,7 @@ Geschäftstages zu halten. Die FMA kann diesen Hundertsatz innerhalb einer Bandb
 (14) Die FMA kann die in den Abs. 6 und 10 genannten flüssigen Mittel ersten und zweiten Grades im Wege einer Verordnung durch andere Werte gleicher Flüssigkeit ergänzen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40020611","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40081129","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Offene Fremdwährungspositionen und Gold**
 § 26. (1) Übersteigt die gemäß den Abs. 3 und 4 berechnete Währungsgesamtposition (Summe des Nettogesamtbetrags der Fremdwährungspositionen und der Nettogoldposition) eines Kreditinstitutes oder einer Kreditinstitutsgruppe 2 vH der anrechenbaren Eigenmittel (Bagatellschwelle), so beträgt das Eigenmittelerfordernis für das Fremdwährungsrisiko 8 vH der Währungsgesamtposition (Standardverfahren).
@@ -1380,7 +1381,7 @@ Nicht in die Berechnungen gemäß Z 1 bis 6 sind jene Devisenpositionen einzubez
 - 6. das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Devisen- und Goldpositionen einzurichten, in die auch jene Institute einzubeziehen sind, deren Devisen- und Goldpositionen nicht konsolidiert werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40020612","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 26a","id":"NOR40081130","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Offene Fristigkeitspositionen**
 § 26a. (1) Kreditinstitute haben die offenen Fristigkeitspositionen gemäß den Abs. 2 bis 6 zu begrenzen. Für Kreditinstitute, die § 22b Abs. 2 nicht anwenden, gilt dies für Fristigkeitspositionen, die nicht dem Wertpapier-Handelsbuch zuzurechnen sind.
@@ -1396,7 +1397,7 @@ Nicht in die Berechnungen gemäß Z 1 bis 6 sind jene Devisenpositionen einzubez
 (6) Die Abs. 2 bis 5 gelten nicht für Zweigniederlassungen österreichischer Kreditinstitute im Ausland, soweit es sich um Währungen handelt, die an deren Sitz gesetzliches Zahlungsmittel sind. Diese Bestimmung ist jedoch nur anwendbar, wenn die FMA auf Antrag des Kreditinstitutes festgestellt hat, daß die Zweigniederlassung einer den Bestimmungen dieses Bundesgesetzes vergleichbaren Aufsicht unterliegt.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR40028880","since":"2002-04-01"} -->
+<!-- {"label":"§ 26b","id":"NOR40156199","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Interne Modelle der Marktrisikobegrenzung**
 § 26b. (1) Kreditinstitute, die § 22b Abs. 2 nicht anwenden, können das Eigenmittelerfordernis für
@@ -1448,7 +1449,7 @@ Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind
 eine ordnungsgemäße Risikoerfassung nicht mehr gewährleistet erscheinen lassen. Wird gemäß Abs. 6 Z 1 eine wesentliche Änderung angezeigt, ist das Verfahren gemäß Abs. 3 anzuwenden. Unter der Voraussetzung der ordnungsgemäßen Risikoerfassung kann bis zur Verfahrensentscheidung das vom Kreditinstitut gewählte Modell weiter angewendet werden. Im Falle der Anzeige gemäß Abs. 6 Z 2 kann die FMA eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40076173","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 27","id":"NOR40081131","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Großveranlagungen**
 § 27. (1) Kreditinstitute und Kreditinstitutsgruppen haben das besondere bankgeschäftliche Risiko einer Großveranlagung jederzeit angemessen zu begrenzen. Ergänzend haben Kreditinstitute, die § 22b Abs. 2 nicht anwenden, das potentielle Veranlagungsrisiko aus Übernahmegarantien für Wertpapiere besonders zu berücksichtigen.
@@ -1551,7 +1552,7 @@ Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschluss
 (5) Werden entgegen Abs. 1, 3 und 4 Organgeschäfte geschlossen, so sind gewährte Kredite und Vorschüsse ohne Rücksicht auf entgegenstehende Vereinbarungen unverzüglich zurückzuzahlen, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt. Die Geschäftsleiter und die Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes haften persönlich als Gesamtschuldner für die Rückzahlung der Kredite oder Vorschüsse, wenn diese entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch gewährt werden. Bei einer Schädigung des Kreditinstitutes aus anderen entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch abgeschlossenen Rechtsgeschäften haften die genannten Personen ebenfalls zur gesamten Hand, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12055631","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 29","id":"NOR40081132","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Beteiligungen**
 § 29. (1) Ein Kreditinstitut und eine Kreditinstitutsgruppe dürfen an anderen Unternehmen, die weder
@@ -1568,7 +1569,7 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH ihrer anrechenbaren
 (4) Werden die in den Abs. 1 und 2 festgelegten Grenzen überschritten, so sind in Höhe der über diese Grenzen hinausgehenden qualifizierten Beteiligungen anrechenbare Eigenmittel zu halten. Werden sowohl die Grenze des Abs. 1 als auch des Abs. 2 überschritten, so ist nur die höhere der beiden Überschreitungen maßgeblich.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40065499","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 30","id":"NOR40081134","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **VI. Kreditinstitutsgruppe**
 § 30. (1) Eine Kreditinstitutsgruppe liegt vor, wenn ein übergeordnetes Institut (Kreditinstitut oder eine Finanz-Holdinggesellschaft) mit Sitz im Inland bei einem oder mehreren Kreditinstituten, Finanzinstituten, Wertpapierfirmen oder Unternehmen mit bankbezogenen Hilfsdiensten (nachgeordnete Institute) mit Sitz im Inland oder Ausland
@@ -1767,7 +1768,7 @@ sowie
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40064479","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 39","id":"NOR40081135","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **X. Sorgfaltspflichten und Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
 **Allgemeine Sorgfaltspflichten**
@@ -1852,7 +1853,7 @@ Ergibt sich bei der Behörde (Abs. 1) lediglich ein Verdacht einer strafbaren Ha
 - 4. Fehlverhalten der Stelle und ihrer Mitarbeiter bei Wahrnehmung ihrer Beratungstätigkeit gegenüber Kredit- und Finanzinstituten führt nur bei grobem Verschulden zu Schadenersatzleistung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40064482","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 42","id":"NOR40081137","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **XI. Interne Revision**
 § 42. (1) Kreditinstitute haben eine interne Revision einzurichten, die unmittelbar den Geschäftsleitern untersteht und ausschließlich der laufenden und umfassenden Prüfung der Gesetzmäßigkeit, Ordnungsmäßigkeit und Zweckmäßigkeit des gesamten Unternehmens dient. Die interne Revision muß unter Bedachtnahme auf den Geschäftsumfang so ausgestattet sein, daß sie ihre Aufgaben zweckentsprechend erfüllen kann. Mit Aufgaben der internen Revision dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht betraut werden.
@@ -1887,7 +1888,7 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 33/2005)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40064485","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 44","id":"NOR40081138","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 44. (1) Die geprüften Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte nach § 59 und § 59a Abs. 1 sowie die Prüfungsberichte über die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte nach § 59 und § 59a Abs. 1 einschließlich der in § 63 Abs. 5 genannten Anlage zum Prüfungsbericht über den Jahresabschluss sind von den Kreditinstituten und den Zweigniederlassungen ausländischer Kreditinstitute längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der FMA und der Oesterreichischen Nationalbank vorzulegen. Weiters haben die Kreditinstitute der FMA und der Oesterreichischen Nationalbank längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres die Daten der Jahresabschlüsse und der Konzernabschlüsse nach § 59 und § 59a auf elektronischen Datenträgern in standardisierter Form zu übermitteln.
 (2) Zweigniederlassungen ausländischer Kreditinstitute haben überdies die Jahresabschlüsse des ausländischen Kreditinstitutes innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres der FMA und der Oesterreichischen Nationalbank zu übermitteln.
@@ -2048,7 +2049,7 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 § 59a. Ein übergeordnetes Kreditinstitut, das einen Konzernabschluss nach international anerkannten Rechnungslegungsgrundsätzen gemäß § 245a Abs. 1 oder 2 HGB aufstellt, hat die Anforderungen des § 245a Abs. 1 und 3 HGB zu erfüllen sowie die Angaben gemäß § 64 Abs. 1 Z 1 bis 15 und Abs. 2 in den Konzernanhang aufzunehmen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40020623","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 60","id":"NOR40081139","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Bankprüfer**
 § 60. (1) Der Jahresabschluß jedes Kreditinstitutes und der Konzernabschluß jeder Kreditinstitutsgruppe nach § 59 Abs. 1 sowie jedes Kreditinstitutskonzerns nach § 59a Abs. 1 sind unter Einbeziehung der Buchführung, des Lageberichtes und des Konzernlageberichtes nach § 59 und § 59a Abs. 1 durch Bankprüfer zu prüfen.
@@ -2056,13 +2057,13 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (3) Die Auskunfts-, Vorlage- und Einschaurechte (§ 272 HGB) des Bankprüfers erstrecken sich auf alle Unterlagen und Datenträger auch dann, wenn diese von einem Dritten geführt oder bei diesem verwahrt werden oder wenn sie im Ausland geführt oder verwahrt werden. Werden zu prüfende Unterlagen, insbesondere die Buchhaltung, im Ausland geführt oder verwahrt, so hat das Kreditinstitut unbeschadet der vorstehenden Einschaurechte des Bankprüfers für die jederzeitige Verfügbarkeit der Unterlagen des laufenden Geschäftsjahres und mindestens dreier vorhergehender Geschäftsjahre im Inland zu sorgen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40065500","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 61","id":"NOR40081140","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 61. (1) Bankprüfer sind die zum Abschlußprüfer bestellten beeideten Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften und die Prüfungsorgane (Revisoren, Prüfungsstelle des Sparkassen-Prüfungsverbandes) gesetzlich zuständiger Prüfungseinrichtungen. Die genossenschaftlichen Prüfungsverbände und die Prüfungsstelle des Sparkassen-Prüfungsverbandes haben in Verbindung mit der Sicherungseinrichtung gemäß § 93 Aufgaben im Rahmen eines Früherkennungssystems bei den ihnen angeschlossenen Kreditinstituten wahrzunehmen. Für Kreditinstitute, die dem Fachverband der Banken und Bankiers oder dem Fachverband der Landes-Hypothekenbanken angehören, sind die Aufgaben des Früherkennungssystems von den Sicherungseinrichtungen dieser Fachverbände wahrzunehmen; die Bankprüfer dieser Kreditinstitute haben mit der betroffenen Sicherungseinrichtung für Zwecke des Früherkennungssystems zusammenzuarbeiten. Die Oesterreichische Nationalbank wird ermächtigt, Datenmeldungen der Kreditinstitute, die die vorgenannten Sicherungseinrichtungen für Zwecke des Früherkennungssystems benötigen, an die betroffenen Sicherungseinrichtungen weiterzuleiten.
 (2) Zu Bankprüfern dürfen Personen, bei denen Ausschließungsgründe gemäß § 62 dieses Bundesgesetzes oder gemäß §§ 271 und 271a HGB vorliegen, nicht bestellt werden; bei Kreditgenossenschaften und Aktiengesellschaften gemäß § 92 Abs. 7 ist § 271 Abs. 1 HGB nicht anzuwenden. Auf die Prüfungsstelle des Sparkassen-Prüfungsverbandes ist § 271a HGB mit der Maßgabe anzuwenden, dass die dort genannten Ausschließungsgründe für jene Mitarbeiter gelten, die eine leitende Funktion im Prüfungsteam ausüben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40065501","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 62","id":"NOR40081141","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 62. Als Ausschließungsgründe sind Umstände anzusehen, die die ordnungsgemäße Prüfung nicht wahrscheinlich erscheinen lassen.
 Ausschließungsgründe liegen insbesondere vor, wenn:
@@ -2099,7 +2100,7 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Bankprüfern § 275 Abs. 2 HGB anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40065503","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 63","id":"NOR40081142","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen. Diese kann gegen die Bestellung eines Bankprüfers Widerspruch im Sinne des § 270 Abs. 3 HGB erheben; soweit diese anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
 (1a) (Anm.: aufgehoben durch BGBl. I Nr. 33/2005)
@@ -2130,14 +2131,14 @@ je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im �
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 59/2005)
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40020652","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 63a","id":"NOR40081143","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 63a. (1) Der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan eines Kreditinstituts kann Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften mit der Durchführung von Prüfungen der Gesetzmäßigkeit und Ordnungsmäßigkeit des gesamten Unternehmens beauftragen oder zu diesem Zweck gesetzlich zuständige Prüfungseinrichtungen um die Bestellung eines Prüfers ersuchen. Sie sind mit einem entsprechenden Prüfungsauftrag zu versehen. Auf die im Auftrag des Aufsichtsorgans tätigen Prüfer ist § 61 Abs. 2 anzuwenden. Der im Auftrag des Aufsichtsorgans tätige Prüfer hat hierüber gemäß Abs. 3 an den Vorsitzenden des Aufsichtsorgans zu berichten. Der Prüfer hat den Vorsitzenden des Aufsichtsorgans unverzüglich zu verständigen, wenn hierbei gravierende Mängel in Bezug auf die Ordnungsmäßigkeit oder Gesetzmäßigkeit des Unternehmens festgestellt werden. Im Übrigen unterliegen die vom Aufsichtsorgan bestellten Prüfer der Verpflichtung zur Wahrung des Bankgeheimnisses gemäß § 38.
 (2) Die Kreditinstitute sind verpflichtet, den vom Aufsichtsorgan bestellten Prüfern Prüfungshandlungen gemäß § 71 Abs. 2 und Abs. 3 Z 1 bis 3 zu ermöglichen.
 (3) Der gemäß § 61 bestellte Bankprüfer ist auch außerhalb von Prüfungsaufträgen des Aufsichtsorgans zur Verständigung von dessen Vorsitzenden berechtigt, wenn eine Berichterstattung an die Geschäftsleiter wegen der Art und Umstände der festgestellten Ordnungswidrigkeiten den Zweck der Beseitigung der Mängel nicht erreichen würde und diese schwerwiegend sind.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12057714","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 64","id":"NOR40081144","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Anhang**
 § 64. (1) Die Kreditinstitute haben ergänzend zu den §§ 236 bis 240 HGB folgende Angaben in den Anhang aufzunehmen:
@@ -2170,7 +2171,7 @@ je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im �
 (6) Bei Kreditgenossenschaften ist § 239 Abs. 1 Z 4 HGB mit der Maßgabe anzuwenden, daß neben den gemeinsamen Bezügen der Mitglieder des Vorstands und des Aufsichtsrats auch die Gesamtbezüge der Geschäftsleiter nach § 2 Z 1 lit. b im Anhang anzugeben sind. Wenn ein Vorstandsmitglied gleichzeitig als Geschäftsleiter gemäß § 2 Z 1 lit. b namhaft gemacht wurde, sind dessen Bezüge als Vorstand in der Kategorie der Geschäftsleiterbezüge auszuweisen. Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 4 HGB weniger als drei Personen, so kann sie unterbleiben.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40064490","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 65","id":"NOR40081145","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Veröffentlichung**
 § 65. (1) Die Kreditinstitute haben den Jahresabschluss und den Konzernabschluss nach §§ 59 und 59a unverzüglich nach der Feststellung im Amtsblatt zur Wiener Zeitung oder in einem allgemein erhältlichen Bekanntmachungsblatt zu veröffentlichen. Dies gilt nicht für die Anlage zum Prüfungsbericht über den Jahresabschluss gemäß § 63 Abs. 5. Der Jahresabschluss, der Lagebericht sowie der Konzernabschluss und der Konzernlagebericht gemäß §§ 59 und 59a sind bis zum Ende des dritten dem Geschäftsjahr folgenden Kalenderjahres am Sitz des Kreditinstitutes für jedermann zur Einsichtnahme bereitzuhalten.
@@ -2216,7 +2217,7 @@ je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im �
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40064496","since":"2005-06-01","amended_by":"BGBl. I Nr. 32/2005"} -->
+<!-- {"label":"§ 69","id":"NOR40081146","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **XIV. Aufsicht**
 § 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG, des Immobilien-Investmentfondgesetzes und des Finanzkonglomerategesetzes durch
@@ -2228,7 +2229,7 @@ je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im �
 zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und an der Finanzmarktstabilität Bedacht zu nehmen.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40041826","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 69a","id":"NOR40081147","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 69a. (1) Die Zuordnung der Kosten der Bankenaufsicht innerhalb des Rechnungskreises 1 gemäß § 19 Abs. 1 Z 1 FMABG zu den kostenpflichtigen Kreditinstituten hat nach den Abs. 2 und 3 zu erfolgen. Kostenpflichtig sind:
 - 1. Kreditinstitute gemäß § 1 Abs. 1;
@@ -2247,7 +2248,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 2. und dass im Kostenbescheid lediglich über die Festsetzung des Pauschalbetrags gemäß diesem Absatz abzusprechen ist, sofern nicht positive oder negative Differenzbeträge auf Grund von Zahlungsverzug oder Überzahlung des Kostenpflichtigen zu berücksichtigen sind.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40064512","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 70","id":"NOR40081149","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 70. (1) In ihrem Zuständigkeitsbereich als Bankenaufsichtsbehörde (§ 69 Z 1 und 2) kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2315,7 +2316,7 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40064514","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 73","id":"NOR40081150","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen:
@@ -2355,7 +2356,7 @@ die FMA hat den Rat und die Europäische Kommission regelmäßig über die Metho
 (7) Das übergeordnete Kreditinstitut nach § 30 Abs. 5 hat der FMA die vertragliche Verpflichtungsvereinbarung, die Satzung der Haftungsgesellschaft oder des Vereins, die nachgeordneten Kreditinstitute sowie jede Änderung der anzeigepflichtigen Sachverhalte unverzüglich schriftlich anzuzeigen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40053554","since":"2005-01-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 74","id":"NOR40081151","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Meldungen**
 § 74. (1) Die Kreditinstitute haben unverzüglich nach Ablauf eines jeden Kalendermonates der FMA Monatsausweise entsprechend der in der Verordnung gemäß Abs. 5 vorgesehenen Gliederung zu übermitteln.
@@ -2422,7 +2423,7 @@ In der Verordnung der FMA sind die Einrichtungen namentlich zu bezeichnen, an we
 (9) Dem Staatskommissär und dessen Stellvertreter ist vom Bundesministerium für Finanzen eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht. Jedem Kreditinstitut, bei dem ein Staatskommissär und dessen Stellvertreter bestellt sind, ist ein vom Bundesministerium für Finanzen zu bestimmender und an das Bundesministerium für Finanzen zu entrichtender jährlicher Pauschalbetrag (Aufsichtsgebühr) vorzuschreiben. Die Aufsichtsgebühr hat in einem angemessenen Verhältnis zu den mit der Aufsicht verbundenen Aufwendungen zu stehen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40053557","since":"2005-01-01","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 77","id":"NOR40081153","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Internationale Zusammenarbeit und Datenverarbeitung**
 § 77. (1) Die Erteilung von amtlichen Auskünften durch die FMA an zuständige Behörden im Ausland ist zulässig, wenn
@@ -2474,7 +2475,7 @@ in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidie
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 97/2001)
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40053558","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 77a","id":"NOR40081154","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 77a. (1) Der Bundesminister für Finanzen kann auf Vorschlag der FMA und nach Anhörung der Oesterreichischen Nationalbank folgende Abkommen mit zuständigen Behörden über die Vorgangsweise bei der Zusammenarbeit mit der FMA zur Überwachung und Beaufsichtigung der Kreditinstitute gemäß den §§ 69 bis 71 und 77 schließen, sofern der Bundesminister für Finanzen zum Abschluss von Übereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist:
 - 1. Abkommen mit zuständigen Behörden anderer Mitgliedstaaten;
@@ -2487,7 +2488,7 @@ in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidie
 (4) Sofern der Rat der Europäischen Union in Anwendung des Art. 25 der Richtlinie 2000/12/EG mit Drittländern ein Rahmenabkommen geschlossen hat, sind die darin enthaltenen Grundsätze beim Abschluss von Abkommen gemäß Abs. 3 zu berücksichtigen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40028731","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 78","id":"NOR40081155","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **XV. Moratorium und internationale Sanktionen**
 § 78. (1) Geraten mehrere Kreditinstitute durch Ereignisse in Schwierigkeiten, die auf eine allgemeine politische oder eine allgemeine wirtschaftliche Entwicklung zurückzuführen sind, und entstehen dadurch Gefahren für die gesamte Volkswirtschaft, insbesondere im Hinblick auf § 69 letzter Halbsatz oder die Aufrechterhaltung des Zahlungsverkehrs, so kann die Bundesregierung durch Verordnung bestimmen, daß alle Kreditinstitute
@@ -2515,7 +2516,7 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 sind, sofern der Betrag sich auf mindestens 100 000 Euro oder Euro-Gegenwert beläuft, vom österreichischen Kredit- oder Finanzinstitut unverzüglich der Behörde (§ 6 SPG) zum melden; § 41 ist anzuwenden. Die Meldepflicht gilt unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung offenkundig gegeben ist, getätigt wird; ist der Betrag zu Beginn der Transaktion nicht bekannt, so ist die Meldung zu erstatten, sobald der Betrag bekannt ist und festgestellt wird, dass er mindestens 100 000 Euro oder Euro-Gegenwert beträgt.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40028732","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 79","id":"NOR40081156","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
@@ -2534,7 +2535,7 @@ sind, sofern der Betrag sich auf mindestens 100 000 Euro oder Euro-Gegenwert bel
 (2) Vor der Erlassung von Verordnungen der FMA und des Bundesministers für Finanzen auf Grund dieses Bundesgesetzes ist die Oesterreichische Nationalbank anzuhören.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40041831","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 81","id":"NOR40081157","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **XVII. Geschäftsaufsicht und Insolvenzbestimmungen**
 § 81. (1) Für in Österreich eröffnete Geschäftsaufsichtsverfahren, die Voraussetzungen für deren Eröffnung und ihre Wirkungen gilt, soweit in den folgenden Absätzen und in §§ 81a bis 81m nichts anderes bestimmt ist, im gesamten EWR österreichisches Recht. Die Wirkungen erstrecken sich auch auf im gesamten EWR gelegenes Vermögen des Kreditinstituts, insbesondere auf dessen Zweigstellen.
@@ -2636,7 +2637,7 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Mitglie
 (6) Das Gericht hat die FMA und die Oesterreichische Nationalbank von der Anordnung der Geschäftsaufsicht durch Übersendung eines Edikts unverzüglich zu verständigen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40041846","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 83","id":"NOR40081158","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 83. (1) Kreditinstitute, die überschuldet oder zahlungsunfähig sind, können, wenn die Überschuldung oder Zahlungsunfähigkeit voraussichtlich wieder behoben werden kann, bei dem für die Konkurseröffnung zuständigen Gericht die Anordnung der Geschäftsaufsicht beantragen. Diesen Antrag kann auch die FMA stellen.
 (2) Das Kreditinstitut hat mit dem Antrag ein geordnetes Verzeichnis seiner Forderungen und Verbindlichkeiten sowie die Jahresabschlüsse samt Anhängen und die Lageberichte der letzten drei Jahre vorzulegen.
@@ -2790,7 +2791,7 @@ die Einlagen bis zu einem Höchstbetrag von 20 000 Euro oder Gegenwert in fremde
 (11) Die Werbung mit der Zugehörigkeit zu einem Einlagensicherungs- oder Anlegerentschädigungssystem ist nur insoweit zulässig, als sich diese auf die Nennung des Sicherungssystems beschränkt, dem das betreffende Kreditinstitut oder die Wertpapierfirma als Mitglied angehört.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR40064520","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 93a","id":"NOR40081159","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 93a. (1) Die Sicherungseinrichtungen haben ihre Mitgliedsinstitute zu verpflichten, für den Fall einer Auszahlung gesicherter Einlagen oder von Entschädigungen für gesicherte Wertpapierdienstleistungen unverzüglich anteilsmäßige Beiträge zu leisten. Die Sicherungseinrichtungen haben jene organisatorischen Vorkehrungen zu treffen, die die unverzügliche Bemessung und Auszahlung der gesicherten Forderungen ermöglichen. Sofern nicht Abs. 4 anzuwenden ist, gilt die Beitragspflicht zunächst, unbeschadet des Abs. 2, nur für die Mitgliedsinstitute der Sicherungseinrichtung des betroffenen Fachverbandes. Die Beiträge der Mitgliedsinstitute sind im Fall einer Auszahlung gesicherter Einlagen nach dem Anteil der gesicherten Einlagen (§ 93 Abs. 2 bis 5) an der Summe der gesamten gesicherten Einlagen (nach Maßgabe der entsprechenden Bestimmungen gemäß § 93 Abs. 2 bis 5) zum vorhergehenden Bilanzstichtag zu bemessen. Im Fall einer Auszahlung einer Entschädigung für gesicherte Wertpapierdienstleistungen erfolgt die Bemessung nach § 93b. Die Mitgliedsinstitute sind jedoch im Geschäftsjahr insgesamt höchstens zu Beitragsleistungen im Ausmaß von 0,83 vH der Bemessungsgrundlage gemäß § 22 Abs. 2, gegebenenfalls zuzüglich der nach § 22 gewichteten Posten des Wertpapier-Handelsbuchs, zum letzten Bilanzstichtag verpflichtet, wobei sich bei mehrfacher Inanspruchnahme innerhalb eines Zeitraumes von fünf Geschäftsjahren die Bemessungsgrundlage gemäß § 22 Abs. 2 um die bereits in Anspruch genommenen Beträge multipliziert mit dem Faktor 40 reduziert; dies gilt sinngemäß für freiwillig ergänzend angeschlossene Kreditinstitute und Wertpapierfirmen gemäß § 93 Abs. 7 und 7a. Im selben Ausmaß haften die Mitgliedsinstitute auch für gegen die Sicherungseinrichtung gerichtlich festgestellte Schadenersatzansprüche; dies gilt sinngemäß für freiwillig ergänzend angeschlossene Kreditinstitute und Wertpapierfirmen gemäß § 93 Abs. 7 und 7a.
 (2) Kann die betroffene Sicherungseinrichtung die Auszahlung gesicherter Einlagen oder Forderungen nicht voll leisten, so sind die Sicherungseinrichtungen der übrigen Fachverbände verpflichtet, zur Deckung des Fehlbetrages unverzüglich anteilsmäßige Beiträge zu leisten. Bei der Bemessung der Anteile sind Abs. 1 und § 93b sinngemäß anzuwenden. Diesen Sicherungseinrichtungen stehen Rückgriffsansprüche in der Höhe der geleisteten Beiträge und der nachgewiesenen Kosten gegen die betroffene Sicherungseinrichtung zu.
@@ -2869,7 +2870,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40076175","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 98","id":"NOR40081160","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
@@ -2902,7 +2903,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40076176","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 99","id":"NOR40081161","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 § 99. Wer
 - 1. es als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes unterläßt, der FMA die Angaben gemäß § 12 Abs. 3 oder die Anzeige gemäß § 12 Abs. 5 zu übermitteln;
@@ -2981,7 +2982,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 33/2005)
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40065504","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 103","id":"NOR40081163","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -3254,7 +3255,7 @@ Meldungen gemäß § 74 Abs. 4 sind erstmalig für das Kalenderjahr 2007 zu erst
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12055650","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 105","id":"NOR40081165","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3399,7 +3400,7 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäisc
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12055654","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"Anl. 1","id":"NOR40081167","since":"2007-01-01"} -->
 
 Anlage 1
 ------------------
@@ -3431,7 +3432,7 @@ KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE
   - c) alle sonstigen, nicht angeführten Geschäfte.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40008271","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"Anl. 2","id":"NOR40081168","since":"2007-01-01"} -->
 
 Anlage 2
 ---------------
@@ -3468,7 +3469,7 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 - 6. Sonstige Termingeschäfte, Terminkontrakte, gekaufte Optionen und vergleichbare Geschäfte, die nicht den Z 1 bis 5 zuzuordnen sind.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40050313","since":"2004-02-28"} -->
+<!-- {"label":"Anl. 3","id":"NOR40234639","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 Anlage 3
 ---------------
@@ -3660,7 +3661,7 @@ VII. JAHRESGEWINN/JAHRESVERLUST
 VIII. BILANZGEWINN/BILANZVERLUST
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40020706","since":"2002-04-01"} -->
+<!-- {"label":"Anl. 7","id":"NOR40174462","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 Anlage zu § 73 Abs. 6
 Stammdatenblatt über grundlegende Daten von gemäß § 59 und § 59a vollkonsolidierungspflichtigen, ausländischen Kreditinstituten
