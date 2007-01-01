@@ -13,20 +13,20 @@ language_status: "official"
 # Landes-Auslandsverwendungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40006162","since":"2006-04-01"} -->
+<!-- {"label":"§ 1","id":"LBG40007856","since":"2007-01-01","amended_by":"LGBl. Nr. 39/2007"} -->
 
 **§ 1**
 **Werteinheiten**
-Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 34 g Abs. 4 Z 1 LBBG 2001 in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist – in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 60,20 Euro.
+Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 34 g Abs. 4 Z 1 LBBG 2001 in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 60,90 Euro.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40006163","since":"2006-04-01"} -->
+<!-- {"label":"§ 2","id":"LBG40007857","since":"2007-01-01","amended_by":"LGBl. Nr. 39/2007"} -->
 
 **§ 2**
 **Auslandsverwendungszulage**
 (1) Die Auslandsverwendungszulage setzt sich aus dem Grundbetrag und allfälligen Zuschlägen zusammen.
 (2) Der Grundbetrag beträgt 8 WE.
-(3) Der Funktionszuschlag beträgt 836,50 Euro.
+(3) Der Funktionszuschlag beträgt 850,50 Euro.
 (4) Der Zonenzuschlag beträgt bei einer Verwendung in Brüssel 3 WE.
 (5) Der Ehegattenzuschlag beträgt
 - 1. für den an den ausländischen Dienstort mit- oder nachübersiedelten Ehegatten: 2,8 WE zuzüglich 35 % des Zuschlages nach Abs. 4;
@@ -121,11 +121,12 @@ Der Ehegattenzuschuss beträgt monatlich 2,8 WE.
 Nebenkosten jeder Art (zB für außerlehrplanmäßigen Zusatzunterricht, Schulveranstaltungen, Verpflegung, Versicherungen, Überweisungsgebühren) stellen keinen anspruchsbegründenden Aufwand dar.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40006170","since":"2006-04-01"} -->
+<!-- {"label":"§ 9","id":"LBG40007858","since":"2007-01-01","amended_by":"LGBl. Nr. 39/2007"} -->
 
 **§ 9**
 **In-Kraft-Treten**
-Diese Verordnung tritt mit dem auf ihre Verlautbarung im Landesgesetzblatt folgenden Monatsersten in Kraft.
+(1) Diese Verordnung tritt mit dem auf ihre Verlautbarung im Landesgesetzblatt folgenden Monatsersten in Kraft.
+(2) In der Fassung der Verordnung LGBl. Nr. 39/2007 treten § 1 sowie § 2 Abs. 3 mit 1. Jänner 2007 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012678","since":"2006-04-01"} -->
