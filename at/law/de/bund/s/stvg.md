@@ -1042,9 +1042,9 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 **Aufsicht**
 **Sicherung der Abschließung**
 § 101. (1) Auch außer den in diesem Bundesgesetze besonders vorgesehenen Fällen ist über die Abschließung der Strafgefangenen von der Außenwelt zu wachen.
-(2) Personen, die nicht in der Anstalt beschäftigt sind, dürfen die Anstalt außer in den in diesem Bundesgesetz besonders vorgesehenen Fällen nur mit Genehmigung des Anstaltsleiters, wenn es sich aber um einen Besuch zum Zwecke der Besichtigung der Anstalt handelt, nur mit Genehmigung des Bundesministeriums für Justiz betreten. Die Genehmigung darf nur erteilt werden, wenn der Besuch mit den Zwecken des Strafvollzuges vereinbar ist. Besucher, die nicht bekannt sind, müssen sich über ihre Person ausweisen. Hievon kann jedoch abgesehen werden, wenn es sich um einen Besuch zum Zwecke der Besichtigung der Anstalt handelt und der Besucher von einer bekannten Person oder von einer Person, die sich ausweisen kann, begleitet wird.
+(2) Personen, die nicht in der Anstalt beschäftigt sind, dürfen die Anstalt außer in den in diesem Bundesgesetz besonders vorgesehenen Fällen nur mit Genehmigung des Anstaltsleiters, wenn es sich aber um einen Besuch zum Zwecke der Besichtigung der Anstalt handelt, nur mit Genehmigung der Vollzugsdirektion betreten. Die Genehmigung darf nur erteilt werden, wenn der Besuch mit den Zwecken des Strafvollzuges vereinbar ist. Besucher, die nicht bekannt sind, müssen sich über ihre Person ausweisen. Hievon kann jedoch abgesehen werden, wenn es sich um einen Besuch zum Zwecke der Besichtigung der Anstalt handelt und der Besucher von einer bekannten Person oder von einer Person, die sich ausweisen kann, begleitet wird.
 (3) Die Besucher haben Gegenstände, von deren Mitnahme eine Gefahr für die Sicherheit und Ordnung des Strafvollzuges zu befürchten wäre, abzugeben. Dies gilt auch für Waffen, zu deren Tragen der Besucher wegen seines öffentlichen Dienstes verpflichtet ist. Lichtbild- und Tonaufnahmegeräte sind abzugeben, soweit nicht das Bundesministerium für Justiz ausnahmsweise eine schriftliche Erlaubnis zur Verwendung solcher Geräte im Anstaltsbereich erteilt hat. Eine solche Erlaubnis darf nur erteilt werden, wenn die Verwendung der Geräte mit den Zwecken des Strafvollzuges vereinbar und nach der Person des Besuchers sowie nach den mit ihm getroffenen Vereinbarungen Gewähr dafür geboten ist, daß von den Lichtbildern und Tonaufnahmen kein Gebrauch gemacht wird, der geeignet wäre, den Strafvollzug oder rechtliche Interessen der Strafgefangenen zu schädigen.
-(4) Die Strafvollzugsbediensteten sind ermächtigt, Personen, die nicht in der Anstalt beschäftigt sind, im Anstaltsbereich zu durchsuchen, sofern diese im begründeten Verdacht einer Verwaltungsübertretung nach Art. VII Abs. 1 des Einführungsgesetzes zum Strafvollzugsgesetz stehen oder auf Grund bestimmter Tatsachen anzunehmen ist, daß sie einen Gegenstand bei sich haben, von dem sonst eine Gefahr für die Sicherheit und Ordnung des Strafvollzuges ausgeht. Im übrigen sind Fahrzeuge, Taschen und sonstige Behältnisse, die in den Anstaltsbereich gebracht oder von dort herausgebracht werden, wenigstens stichprobenweise zu durchsuchen.
+(4) Die Strafvollzugsbediensteten sind ermächtigt, Personen, die nicht in der Anstalt beschäftigt sind, im Anstaltsbereich zu durchsuchen, sofern diese im begründeten Verdacht einer Verwaltungsübertretung nach § 180a stehen oder auf Grund bestimmter Tatsachen anzunehmen ist, daß sie einen Gegenstand bei sich haben, von dem sonst eine Gefahr für die Sicherheit und Ordnung des Strafvollzuges ausgeht. Im übrigen sind Fahrzeuge, Taschen und sonstige Behältnisse, die in den Anstaltsbereich gebracht oder von dort herausgebracht werden, wenigstens stichprobenweise zu durchsuchen.
 (5) Die Anwendung unmittelbaren Zwanges zur Durchsetzung einer Durchsuchung nach Abs. 4 ist nur zulässig, wenn eine Gefahr für die Sicherheit und Ordnung des Strafvollzuges nicht mit anderen Mitteln abgewendet werden kann. Personsdurchsuchungen sind von Bediensteten des Geschlechts der zu durchsuchenden Person und möglichst schonend durchzuführen. Die Strafvollzugsbediensteten haben sich dabei auf eine Durchsuchung der Kleidung und eine Besichtigung des Körpers zu beschränken, es sei denn, es wäre auf Grund bestimmter Tatsachen anzunehmen, die zu durchsuchende Person habe einen Gegenstand in ihrem Körper versteckt; in solchen Fällen ist mit der Durchsuchung ein Arzt zu betrauen.
 
 ## § 102
@@ -1685,10 +1685,23 @@ Verfahren
 (3) Das Gericht und die Sicherheitsbehörden (§ 177 Abs. 2 der Strafprozeßordnung 1960) können den Entlassenen in vorläufige Verwahrung nehmen, wenn dringender Verdacht besteht, daß Grund zum Widerruf der bedingten Entlassung vorhanden sei, und zu befürchten ist, dass der Entlassene fliehen werde oder die Begehung weiterer mit Strafe bedrohter Handlungen unmittelbar bevorstehe. Die Beschwerde gegen eine vorläufige Verwahrung hat keine aufschiebende Wirkung.
 (4) Davon, daß eine bedingte Entlassung endgültig geworden ist, ist die Sicherheitsbehörde des Aufenthaltsortes des Entlassenen zu benachrichtigen.
 
+## § 180a
+<!-- {"label":"§ 180a","id":"NOR40079554","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+
+**Sechster Teil**
+**Unerlaubter Verkehr mit Gefangenen**
+§ 180a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 726 Euro zu bestrafen, wer vorsätzlich in ungesetzlicher Weise
+- 1. mit einer Person, die sich in vorläufiger Verwahrung oder in ordentlicher Untersuchungshaft befindet, mit einem Strafgefangenen oder einem in einer Justizanstalt zum Vollzug einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme Untergebrachten schriftlich oder mündlich verkehrt oder sich auf andere Weise verständigt oder
+- 2. Geld oder Gegenstände einer der in der Z 1 bezeichneten Personen übermittelt oder von einer solchen Person empfängt.
+(2) Der Versuch ist strafbar.
+(3) Die Strafvollzugsbediensteten sind zur Feststellung der Identität einer bei einer Verwaltungsübertretung nach Abs. 1 auf frischer Tat betretenen Person ermächtigt. Die Bestimmungen des § 35 Abs. 2 und 3 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, gelten sinngemäß.
+(4) Ist die Identität einer bei einer Verwaltungsübertretung nach Abs. 1 auf frischer Tat betretenen Person nicht feststellbar, so dürfen die Strafvollzugsbediensteten die Person zum Zweck ihrer unverzüglichen Vorführung vor die Behörde (Abs. 5) festnehmen, soweit diese Maßnahme zu Art und Gewicht der Verwaltungsübertretung nicht außer Verhältnis steht.
+(5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde aber dieser zu.
+
 ## § 181
 <!-- {"label":"§ 181","id":"NOR40079555","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-**SECHSTER TEIL**
+**Siebenter Teil**
 **Schlußbestimmungen**
 § 181. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt ist, mit Ausnahme der §§ 8 Abs. 3, 18, 144 Abs. 2 und 145 mit 1. Jänner 1970 in Kraft. Soweit aber § 43 die Bewegung im Freien auch an Sonn- und Feiertagen vorschreibt, tritt er für die Strafvollzugsanstalten erst mit 1. Jänner 1972, für die gerichtlichen Gefangenenhäuser erst mit 1. Jänner 1973 in Kraft.
 (2) Unbeschadet bestehender Einrichtungen treten die §§ 8 Abs. 3 und 18 mit 1. Jänner 1972, die §§ 144 Abs. 2 und 145 mit 1. Jänner 1975 in Kraft.
@@ -1704,6 +1717,7 @@ Verfahren
 (12) Die §§ 6 Abs. 1, 11h, 15c und 116 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2004 treten mit 1. Mai 2004 in Kraft.
 (13) Die §§ 32a Abs. 2, 54a Abs. 2 und 113 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1.Jänner 2005 in Kraft.
 (14) Die §§ 10 Abs. 1, 12, 13 Abs. 2, 14, 14a, 15b Abs. 1, 18 Abs. 6 und 8, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 78 Abs. 2, 80 Abs. 2, 84 Abs. 1 und 3, 91 Abs. 3, 101 Abs. 2, 106 Abs. 3, 121 Abs. 5, 134 Abs. 1 und 6, 135 Abs. 2 und 161 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2006 treten mit 1. Jänner 2007 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
+(14) § 101 sowie der Sechste und der Siebente Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Jänner 2007 in Kraft.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
