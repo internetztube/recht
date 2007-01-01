@@ -169,7 +169,7 @@ language_status: "official"
 § 21. Reorganisationsmaßnahmen unterliegen nicht den Bestimmungen des Eigenkapitalersatzrechts.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40022160","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40070519","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **4. Abschnitt**
 **Haftungsbestimmungen**
@@ -177,21 +177,21 @@ language_status: "official"
 § 22. (1) Wird über das Vermögen einer prüfpflichtigen juristischen Person, die ein Unternehmen betreibt, der Konkurs oder der Anschlußkonkurs eröffnet, so haften die Mitglieder des vertretungsbefugten Organs gegenüber der juristischen Person zur ungeteilten Hand, jedoch je Person nur bis zu 100 000 Euro, für die durch die Konkursmasse nicht gedeckten Verbindlichkeiten, wenn sie innerhalb der letzten zwei Jahre vor dem Konkurs- oder Ausgleichsantrag
 - 1. einen Bericht des Abschlußprüfers erhalten haben, wonach die Eigenmittelquote (§ 23) weniger als 8% und die fiktive Schuldentilgungsdauer (§ 24) mehr als 15 Jahre beträgt (Vermutung des Reorganisationsbedarfs), und nicht unverzüglich ein Reorganisationsverfahren beantragt oder nicht gehörig fortgesetzt haben oder
 - 2. einen Jahresabschluß nicht oder nicht rechtzeitig aufgestellt oder nicht unverzüglich den Abschlußprüfer mit dessen Prüfung beauftragt haben.
-(2) Abs. 1 gilt auch für Personengesellschaften des Handelsrechts, bei denen kein persönlich haftender Gesellschafter mit Vertretungsbefugnis eine natürliche Person ist. Es haften die Mitglieder des vertretungsbefugten Organs des persönlich haftenden Gesellschafters mit Vertretungsbefugnis.
+(2) Abs. 1 gilt auch für unternehmerisch tätige eingetragene Personengesellschaften, bei denen kein persönlich haftender Gesellschafter mit Vertretungsbefugnis eine natürliche Person ist. Es haften die Mitglieder des vertretungsbefugten Organs des persönlich haftenden Gesellschafters mit Vertretungsbefugnis.
 (3) Die Haftung besteht bei einem Gesamtvertretungsorgan nur für jene Mitglieder, die die Einleitung eines Reorganisationsverfahrens abgelehnt haben.
 (4) Sonstige Schadenersatzansprüche nach anderen Gesetzen bleiben unberührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12039449","since":"1997-10-01"} -->
+<!-- {"label":"§ 23","id":"NOR40070520","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Eigenmittelquote**
-§ 23. Eigenmittelquote im Sinne dieses Gesetzes ist der Prozentsatz, der sich aus dem Verhältnis zwischen dem Eigenkapital (§ 224 Abs. 3 A HGB) und den unversteuerten Rücklagen (§ 224 Abs. 3 B HGB) einerseits sowie den Posten des Gesamtkapitals (§ 224 Abs. 3 HGB), vermindert um die nach § 225 Abs. 6 HGB von den Vorräten absetzbaren Anzahlungen andererseits, ergibt.
+§ 23. Eigenmittelquote im Sinne dieses Gesetzes ist der Prozentsatz, der sich aus dem Verhältnis zwischen dem Eigenkapital (§ 224 Abs. 3 A UGB) und den unversteuerten Rücklagen (§ 224 Abs. 3 B UGB) einerseits sowie den Posten des Gesamtkapitals (§ 224 Abs. 3 UGB), vermindert um die nach § 225 Abs. 6 UGB von den Vorräten absetzbaren Anzahlungen andererseits, ergibt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12039450","since":"1997-10-01"} -->
+<!-- {"label":"§ 24","id":"NOR40070521","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Fiktive Schuldentilgungsdauer**
-§ 24. (1) Zur Errechnung der fiktiven Schuldentilgungsdauer sind die in der Bilanz ausgewiesenen Rückstellungen (§ 224 Abs. 3 C HGB) und Verbindlichkeiten (§ 224 Abs. 3 D HGB), vermindert um die im Unternehmen verfügbaren Aktiva nach § 224 Abs. 2 B III Z 2 und B IV HGB und die nach § 225 Abs. 6 HGB von den Vorräten absetzbaren Anzahlungen, durch den Mittelüberschuß aus der gewöhnlichen Geschäftstätigkeit zu dividieren.
+§ 24. (1) Zur Errechnung der fiktiven Schuldentilgungsdauer sind die in der Bilanz ausgewiesenen Rückstellungen (§ 224 Abs. 3 C UGB) und Verbindlichkeiten (§ 224 Abs. 3 D UGB), vermindert um die im Unternehmen verfügbaren Aktiva nach § 224 Abs. 2 B III Z 2 und B IV UGB und die nach § 225 Abs. 6 UGB von den Vorräten absetzbaren Anzahlungen, durch den Mittelüberschuß aus der gewöhnlichen Geschäftstätigkeit zu dividieren.
 (2) Zur Ermittlung des Mittelüberschusses aus der gewöhnlichen Geschäftstätigkeit sind vom Ergebnis der gewöhnlichen Geschäftstätigkeit
 - 1. die auf die gewöhnliche Geschäftstätigkeit entfallenden Steuern vom Einkommen abzuziehen,
 - 2. die Abschreibungen auf das Anlagevermögen und Verluste aus dem Abgang von Anlagevermögen hinzuzuzählen und die Zuschreibungen zum Anlagevermögen und Gewinne aus dem Abgang von Anlagevermögen abzuziehen und
