@@ -13,14 +13,14 @@ language_status: "official"
 # Privatstiftungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12037007","since":"1993-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40070515","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Begriff**
 § 1. (1) Die Privatstiftung im Sinn dieses Bundesgesetzes ist ein Rechtsträger, dem vom Stifter ein Vermögen gewidmet ist, um durch dessen Nutzung, Verwaltung und Verwertung der Erfüllung eines erlaubten, vom Stifter bestimmten Zwecks zu dienen; sie genießt Rechtspersönlichkeit und muß ihren Sitz im Inland haben.
 (2) Eine Privatstiftung darf nicht
 - 1. eine gewerbsmäßige Tätigkeit, die über eine bloße Nebentätigkeit hinausgeht, ausüben;
 - 2. die Geschäftsführung einer Handelsgesellschaft übernehmen;
-- 3. persönlich haftender Gesellschafter einer Personengesellschaft des Handelsrechts oder einer eingetragenen Erwerbsgesellschaft sein.
+- 3. unbeschränkt haftender Gesellschafter einer eingetragenen Personengesellschaft sein.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12037008","since":"1993-09-01"} -->
@@ -149,12 +149,12 @@ language_status: "official"
 (2) Die Stifter können weitere Organe zur Wahrung des Stiftungszwecks vorsehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40022048","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40070517","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Stiftungsvorstand**
 § 15. (1) Der Stiftungsvorstand muss aus wenigstens drei Mitgliedern bestehen; zwei Mitglieder müssen ihren gewöhnlichen Aufenthalt in einem Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, haben.
 (2) Ein Begünstigter, dessen Ehegatte sowie Personen, die mit dem Begünstigten in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, sowie juristische Personen können nicht Mitglieder des Stiftungsvorstands sein.
-(3) Ist ein Begünstigter eine juristische Person, an der eine natürliche Person im Sinn des § 244 Abs. 2 HGB beteiligt ist, so können diese natürliche Person, deren Ehegatte sowie Personen, die mit der natürlichen Person in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, nicht Mitglieder des Stiftungsvorstands sein.
+(3) Ist ein Begünstigter eine juristische Person, an der eine natürliche Person im Sinn des § 244 Abs. 2 UGB beteiligt ist, so können diese natürliche Person, deren Ehegatte sowie Personen, die mit der natürlichen Person in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, nicht Mitglieder des Stiftungsvorstands sein.
 (4) Der erste Stiftungsvorstand wird vom Stifter oder vom Stiftungskurator (§ 8 Abs. 3 Z 1) bestellt.
 (5) Die jeweiligen Mitglieder des Stiftungsvorstands und ihre Vertretungsbefugnis sowie das Erlöschen oder eine Änderung ihrer Vertretungsbefugnis sind ohne Verzug zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in öffentlich beglaubigter Form beizufügen. Zugleich haben die Mitglieder des Stiftungsvorstands ihre öffentlich beglaubigte Musterzeichnung vorzulegen.
 
