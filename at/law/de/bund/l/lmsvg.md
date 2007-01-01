@@ -356,11 +356,13 @@ Aus -und Weiterbildung
 - 2. haben vom Landeshauptmann vorgesehene Lehrgänge zu besuchen und jährlich den Nachweis darüber dem Landeshauptmann vorzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40074124","since":"2006-01-21"} -->
+<!-- {"label":"§ 30","id":"NOR40074125","since":"2007-01-01"} -->
 
-2. Abschnitt
-Durchführung der amtlichen Kontrolle
-§ 30. (Anm.: Tritt mit 1.1.2007 in Kraft.)
+**2. Abschnitt**
+**Durchführung der amtlichen Kontrolle**
+**Integrierter Kontrollplan und Jahresbericht**
+§30. (1) Die Bundesministerin für Gesundheit und Frauen hat in Zusammenarbeit mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen nach Maßgabe der jeweiligen Zuständigkeit unter Berücksichtigung der Risikobewertung durch die Agentur und nach Befassung der Länder einen mehrjährigen integrierten Kontrollplan im Sinne der Art.41 ff. der Verordnung (EG) Nr.882/2004 zu erstellen, der jährlich aktualisiert wird. Spezifische Vorgaben der Europäischen Gemeinschaft sind hierbei zu berücksichtigen. Die Bundesministerin für Gesundheit und Frauen erstellt jährlich bis zum 30.Juni des Folgejahres einen Bericht über die Durchführung des Kontrollplanes.
+(2) Der Landeshauptmann, die Agentur und die Untersuchungsanstalten der Länder übermitteln der Bundesministerin für Gesundheit und Frauen die hierfür notwendigen Informationen elektronisch bis 31.März des Folgejahres.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40074126","since":"2006-01-21"} -->
