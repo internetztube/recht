@@ -1739,10 +1739,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 § 184. Die Anhaltung in Untersuchungshaft soll den im § 180 Abs. 2 bezeichneten Gefahren entgegenwirken. Nach Maßgabe der gesetzlichen Bestimmungen und der darauf gegründeten Vorschriften dürfen den Untersuchungshäftlingen nur jene Beschränkungen auferlegt werden, die der Erreichung der Haftzwecke oder der Aufrechterhaltung der Sicherheit und Ordnung in den Anstalten dienen. Die Untersuchungshäftlinge sind mit Ruhe, Ernst und Festigkeit, gerecht sowie unter Achtung ihres Ehrgefühls, der Menschenwürde und mit möglichster Schonung ihrer Person zu behandeln.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12030487","since":"1975-12-31"} -->
+<!-- {"label":"§ 185","id":"NOR40078644","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
-§ 185. Der Untersuchungshäftling ist in dem Gefangenenhaus des für das Strafverfahren zuständigen Gerichtshofes anzuhalten. Das Bundesministerium für Justiz hat jedoch die Zuständigkeit des Gefangenenhauses eines anderen Gerichtshofes anzuordnen, wenn dies zur Erreichung der Haftzwecke notwendig ist.
-(BGBl. Nr. 423/1974, Art. I Z. 55)
+§ 185. Der Untersuchungshäftling ist in dem Gefangenenhaus des für das Strafverfahren zuständigen Gerichtshofes anzuhalten. Die Vollzugsdirektion hat jedoch die Zuständigkeit des Gefangenenhauses eines anderen Gerichtshofes anzuordnen, wenn dies zur Erreichung der Haftzwecke notwendig ist.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12037080","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
