@@ -387,7 +387,7 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 § 54. Die mit der Behandlung von jugendlichen Gefangenen betrauten Personen sollen über pädagogisches Verständnis verfügen und über die wichtigsten für ihre Tätigkeit in Betracht kommenden Erkenntnisse der Pädagogik, Psychologie und Psychiatrie unterrichtet sein.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12034478","since":"1989-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40078645","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Anstalten für den Jugendstrafvollzug**
 § 55. (1) Freiheitsstrafen an Jugendlichen sind in den dafür bestimmten Sonderanstalten, in anderen Anstalten zum Vollzug von Freiheitsstrafen womöglich in besonderen Abteilungen, zu vollziehen.
@@ -396,22 +396,22 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 - 1. erwachsene Strafgefangene unter zweiundzwanzig Jahren unterstellt werden und
 - 2. Strafgefangene, die im Jugendstrafvollzug anzuhalten sind, bis zur Vollendung des vierundzwanzigsten Lebensjahres unterstellt bleiben. Ist im Zeitpunkt der Vollendung des vierundzwanzigsten Lebensjahres voraussichtlich nur noch ein Strafrest von nicht mehr als einem Jahr zu vollstrecken oder wäre die Überstellung in eine für den Vollzug von Freiheitsstrafen an Erwachsenen bestimmte Anstalt den Umständen nach mit besonderen Nachteilen für den Strafgefangenen verbunden, so kann der Strafgefangene auch noch zur Vollstreckung des Strafrestes dem Jugendstrafvollzug unterstellt bleiben. In keinem Fall darf ein Strafgefangener, der das siebenundzwanzigste Lebensjahr vollendet hat, dem Jugendstrafvollzug unterstellt bleiben.
 (4) Die Entscheidung darüber, ob erwachsene Strafgefangene dem Jugendstrafvollzug unterstellt werden sollen, steht dem zur Anordnung des Strafvollzuges zuständigen Gericht zu, das von Amts wegen oder auf Antrag des Verurteilten, eines seiner Angehörigen oder des Leiters der Anstalt zum Vollzug von Freiheitsstrafen, in der der Verurteilte angehalten wird, zu entscheiden hat. Der Leiter dieser Anstalt ist, wenn der Antrag nicht von ihm gestellt wurde, zu hören.
-(5) Die Entscheidung darüber, ob ein erwachsener Strafgefangener dem Jugendstrafvollzug unterstellt bleiben soll, steht dem Anstaltsleiter zu, wenn der Strafgefangene die Freiheitsstrafe voraussichtlich noch vor Vollendung des zweiundzwanzigsten Lebensjahres verbüßt haben wird, sonst dem Bundesministerium für Justiz.
+(5) Die Entscheidung darüber, ob ein erwachsener Strafgefangener dem Jugendstrafvollzug unterstellt bleiben soll, steht dem Anstaltsleiter zu, wenn der Strafgefangene die Freiheitsstrafe voraussichtlich noch vor Vollendung des zweiundzwanzigsten Lebensjahres verbüßt haben wird, sonst der Vollzugsdirektion.
 (6) Alle für jugendliche Strafgefangene geltenden Bestimmungen sind auf die dem Jugendstrafvollzug unterstellten älteren Strafgefangenen anzuwenden. Diese sind jedoch auf ihr Ansuchen durch den Anstaltsleiter vom Schulunterricht zu befreien.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12034479","since":"1989-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40078646","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Zuständigkeit**
-§ 56. (1) Freiheitsstrafen, deren Strafzeit sechs Monate übersteigt, sind in Sonderanstalten zu vollziehen, es sei denn, daß die Aufgaben des Jugendstrafvollzuges in einer anderen Anstalt besser wahrgenommen werden können. Hat jedoch der Verurteilte im Zeitpunkt des Strafantrittes das achtzehnte Lebensjahr vollendet, so kann die Freiheitsstrafe auch in einer allgemeinen Strafvollzugsanstalt oder in einem gerichtlichen Gefangenenhaus vollzogen werden. Die Bestimmung der Anstalt, in der die Strafe zu vollziehen ist, obliegt dem Bundesministerium für Justiz (§§ 10, 134 des Strafvollzugsgesetzes). Im übrigen richtet sich die Zuständigkeit für den Vollzug von Freiheitsstrafen, die wegen einer Jugendstraftat ausgesprochen werden, nach den allgemeinen Vorschriften.
+§ 56. (1) Freiheitsstrafen, deren Strafzeit sechs Monate übersteigt, sind in Sonderanstalten zu vollziehen, es sei denn, daß die Aufgaben des Jugendstrafvollzuges in einer anderen Anstalt besser wahrgenommen werden können. Hat jedoch der Verurteilte im Zeitpunkt des Strafantrittes das achtzehnte Lebensjahr vollendet, so kann die Freiheitsstrafe auch in einer allgemeinen Strafvollzugsanstalt oder in einem gerichtlichen Gefangenenhaus vollzogen werden. Die Bestimmung der Anstalt, in der die Strafe zu vollziehen ist, obliegt der Vollzugsdirektion (§§ 10, 134 des Strafvollzugsgesetzes). Im übrigen richtet sich die Zuständigkeit für den Vollzug von Freiheitsstrafen, die wegen einer Jugendstraftat ausgesprochen werden, nach den allgemeinen Vorschriften.
 (2) Soweit Sonderanstalten oder besondere Abteilungen für jugendliche Strafgefangene weiblichen Geschlechtes nicht bestehen, sind Freiheitsstrafen an solchen Jugendlichen in den allgemeinen Strafvollzugsanstalten und gerichtlichen Gefangenenhäusern zu vollziehen.
 (3) Der Entlassungsvollzug an Jugendlichen und an erwachsenen Strafgefangenen, die dem Jugendstrafvollzug unterstellt sind, kann auch in gerichtlichen Gefangenenhäusern erfolgen (§ 10 Abs. 1 Z 2 des Strafvollzugsgesetzes).
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12034480","since":"1989-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40078647","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
-Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
-§ 57. Der Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen an Jugendlichen hat in den nach den §§ 158 und 159 des Strafvollzugsgesetzes für den Vollzug dieser Maßnahmen an Erwachsenen bestimmten Anstalten oder in den für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen zu erfolgen. Die Bestimmung der Anstalt obliegt dem Bundesministerium für Justiz (§ 161 des Strafvollzugsgesetzes). § 55 Abs. 2 bis 6 gilt dem Sinne nach hinsichtlich der Trennung der im Vollzug einer vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen und von jugendlichen Strafgefangenen.
+**Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen**
+§ 57. Der Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen an Jugendlichen hat in den nach den §§ 158 und 159 des Strafvollzugsgesetzes für den Vollzug dieser Maßnahmen an Erwachsenen bestimmten Anstalten oder in den für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen zu erfolgen. Die Bestimmung der Anstalt obliegt der Vollzugsdirektion (§ 161 des Strafvollzugsgesetzes). § 55 Abs. 2 bis 6 gilt dem Sinne nach hinsichtlich der Trennung der im Vollzug einer vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen und von jugendlichen Strafgefangenen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12037076","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
