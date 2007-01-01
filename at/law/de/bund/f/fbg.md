@@ -52,9 +52,9 @@ language_status: "official"
 - 5. eine kurze Bezeichnung des Geschäftszweigs nach eigener Angabe;
 - 6. Zweigniederlassungen mit ihrem Ort, der für Zustellungen maßgeblichen Geschäftsanschrift und ihrer Firma, wenn sie von der Firma der Hauptniederlassung abweicht;
 - 7. der Tag der Feststellung der Satzung bzw. des Abschlusses des Gesellschaftsvertrags;
-- 8. Name und Geburtsdatum des Einzelkaufmanns, bei anderen Rechtsträgern ihrer vertretungsbefugten Personen sowie der Beginn und die Art ihrer Vertretungsbefugnis;
+- 8. Name und Geburtsdatum des Einzelunternehmers, bei anderen Rechtsträgern ihrer vertretungsbefugten Personen sowie der Beginn und die Art ihrer Vertretungsbefugnis;
 - 9. bei Prokuristen deren Name und Geburtsdatum sowie der Beginn und die Art ihrer Vertretungsbefugnis;
-- 10. Vereinbarungen nach den §§ 25 Abs. 2 und 28 Abs. 2 HGB;
+- 10. Vereinbarungen nach § 38 Abs. 4 UGB;
 - 11. die Dauer des Unternehmens, wenn sie begrenzt ist;
 - 12. bei Abwicklung (Liquidation) Name und Geburtsdatum der Abwickler (Liquidatoren) sowie der Beginn und die Art ihrer Vertretungsbefugnis;
 - 13. die im Exekutions- und Insolvenzrecht zur Eintragung in das Firmenbuch vorgesehenen Verfügungsbeschränkungen, deren Aufhebung und die Namen der gesetzlichen Vertreter;
@@ -109,7 +109,7 @@ bei eingetragenen Personengesellschaften außerdem:
 - 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland;
 - 5. die Zugehörigkeit zu einem bestimmten Revisionsverband oder die Befreiung von der Verbandspflicht;
 - 6. die Durchführung der Revision und die Zeit, während welcher sie vorgenommen wurde, sowie der Tag der Einreichung eines Mängelberichts;
-- 7. der Abschlußstichtag sowie der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 HGB), falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
+- 7. der Abschlußstichtag sowie der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 UGB), falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 (2) Eintragungen gemäß Abs. 1 Z 6 und 7 gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
 
 ## § 7
