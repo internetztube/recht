@@ -177,8 +177,8 @@ versehen werden.
 - 2. Presse und andere gedruckte Veröffentlichungen, die in Drittländern gedruckt und herausgegeben werden, sofern diese Veröffentlichungen nicht hauptsächlich für den Gemeinschaftsmarkt der Europäischen Union bestimmt sind;
 - 3. die Darbietung der zum Verkauf angebotenen Tabakerzeugnisse und Preisangaben für diese Tabakerzeugnisse an den zum Verkauf von Tabakerzeugnissen befugten Stellen;
 - 4. Werbung durch Tabaktrafikanten gemäß § 39 Abs. 1 Tabakmonopolgesetz, BGBl. Nr. 830/1995;
-- 5. Sponsoring von Veranstaltungen oder Aktivitäten, an denen nur ein Staat beteiligt ist, die nur in einem Staat stattfinden und auch keine sonstige grenzüberschreitende Wirkung haben;
-- 6. Werbung für Tabakerzeugnisse in der Form von Plakatwerbung sowie Kinowerbung im Rahmen nicht jugendfreier Kinovorstellungen.
+- 5. (Anm.: Tritt mit Ablauf des 31.12.2006 außer Kraft)
+- 6. (Anm.: Tritt mit Ablauf des 31.12.2006 außer Kraft)
 (5) Werbung gemäß Abs. 4 Z 4 bis 6 ist mit einem deutlich lesbaren Warnhinweis gemäß § 5 Abs. 1 oder 2 in schwarzer Schrift und auf weißem Hintergrund in Gesamtgröße von 10% des jeweiligen Werbemittels zu versehen, der die Gesundheitsschädlichkeit des Tabakkonsums zu beinhalten hat. Darüber hinaus gilt:
 - 1. Plakatwerbung für Tabakerzeugnisse im allgemeinen Plakatanschlag ist nur bis zur Größe von 16 Bogenanschlägen zulässig. Sie ist unzulässig im direkten Sichtbereich von Schulen und Jugendzentren;
 - 2. Werbung für filterlose Zigaretten ist verboten;
