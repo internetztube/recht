@@ -1079,8 +1079,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40078421","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-§ 125.
-§ 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 bis 4 UGB ist anzuwenden.
+§125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§30d, 30j Abs.2 und 3, 91 Abs.1 erster Satz und 93 Abs.3 dieses Bundesgesetzes sowie der §§222 Abs.1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600Euro anzuhalten. §283 Abs.2 bis 4 UGB ist anzuwenden.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40078422","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->

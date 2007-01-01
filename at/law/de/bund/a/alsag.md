@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Ziel dieses Gesetzes ist die Finanzierung der Sicherung und Sanierung von Altlasten im Sinne dieses Gesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043900","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40043901","since":"2007-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Altlasten sind Altablagerungen und Altstandorte sowie durch diese kontaminierte Böden und Grundwasserkörper, von denen – nach den Ergebnissen einer Gefährdungsabschätzung – erhebliche Gefahren für die Gesundheit des Menschen oder die Umwelt ausgehen. Kontaminationen, die durch Emissionen in die Luft verursacht werden, unterliegen nicht dem Geltungsbereich des Gesetzes.
@@ -44,7 +44,7 @@ language_status: "official"
 (17) Bodenaushubmaterial im Sinne dieses Bundesgesetzes ist das Material, das durch Ausheben oder Abräumen von im Wesentlichen natürlich gewachsenem Boden oder Untergrund – auch nach einer Umlagerung – anfällt, sofern der Anteil an bodenfremden Bestandteilen, zB mineralischen Baurestmassen, nicht mehr als fünf Volumsprozent beträgt und keine mehr als geringfügigen Verunreinigungen, insbesondere mit organischen Abfällen, vorliegen. Allfällige bodenfremde Bestandteile müssen bereits vor dem Aushub im Boden oder Untergrund vorhanden sein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40059770","since":"2006-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40059771","since":"2007-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -68,10 +68,7 @@ language_status: "official"
 - 8. tierische Nebenprodukte gemäß der Verordnung (EG) Nr. 1774/2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 273 vom 10. Oktober 2002 S 1, welche nach der in Anhang V Kapitel III dieser Verordnung genannten Methode 1 verarbeitet wurden und für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 9. nicht gefährliche Schlämme aus Anlagen zur Behandlung von Abwässern, sofern die Schlämme für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 10. Rückstände aus dem Betrieb einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, sofern diese Rückstände auf einer dafür genehmigten Deponie abgelagert oder zulässigerweise im Bergversatz verwendet werden,
-- 11. Flug- und Bettaschen oder Schlacken, die bei der Verbrennung oder Vergasung von Kohle zum Zweck der Erzeugung von elektrischer Energie oder Wärme anfallen, sofern
-  - a) zumindest 90% der Energie- oder Wärmeleistung aus der Verbrennung oder Vergasung von Kohle stammen und
-  - b) im Fall eines Abfalleinsatzes nur nicht gefährliche Abfälle, die zur Energiegewinnung beitragen, mitverbrannt werden und
-  - c) die Aschen und Schlacken in die ursprüngliche Lagerstätte der Kohle zurückgeführt werden.
+(Anm.: Z 11 mit Ablauf des 31.12.2006 außer Kraft getreten)
 (2) Von der Beitragspflicht ausgenommen ist
 - 1. das Ablagern gemäß Abs. 1 Z 1, das Verbrennen gemäß Abs. 1 Z 2 und das Befördern gemäß Abs. 1 Z 4 von Abfällen, die nachweislich im Zuge der Sicherung oder Sanierung von
   - a) im Verdachtsflächenkataster eingetragenen Verdachtsflächen oder

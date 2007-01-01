@@ -1057,7 +1057,7 @@ Führung des Firmenbuchs; gesellschaftsrechtliche
 Angelegenheiten
 § 120. (1) Die mit Handelssachen betrauten Gerichtshöfe erster Instanz sind sachlich zuständig
 - 1. zur Führung des Firmenbuchs;
-- 2. für die nach §§ 146 Abs. 2, 147, 157 Abs. 2, 166 Abs. 3, 270 Abs. 3 bis 5, 282, 283 und 338 Abs. 3 HGB vom Gericht zu erledigenden Angelegenheiten;
+- 2. für die nach §§ 146 Abs. 2, 147, 157 Abs. 2, 166 Abs. 3, 183 Abs. 3, 270 Abs. 3 bis 5, 282 und 283 UGB vom Gericht zu erledigenden Angelegenheiten;
 - 3. für die gemäß §§ 225c bis 225l AktG vom Gericht zu erledigenden Angelegenheiten;
 - 4. für die nach dem SpaltG vom Gericht zu erledigenden Angelegenheiten;
 - 5. für die nach dem UmwG vom Gericht zu erledigenden Angelegenheiten;
