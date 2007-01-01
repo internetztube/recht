@@ -317,9 +317,9 @@ Anm. 12: ab 1.8.2010: 15,80 Euro
 ab 1.5.2023: 20,60 Euro)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40022023","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40073648","since":"2007-01-01","amended_by":"BGBl. I Nr. 8/2006"} -->
 
-§ 21. Besorgt der Notar bei Geschäften, die unter die §§ 18 Abs. 2, § 19 Abs. 2 oder § 20 Abs. 2 fallen, auch die grundbücherliche Durchführung, so hat er für die damit verbundenen Tätigkeiten bei einer Bemessungsgrundlage bis einschließlich 7 270 Euro Anspruch auf zwei Drittel, bei einer Bemessungsgrundlage von über 7 270 Euro Anspruch auf die Hälfte der ihm für diese anderen Tätigkeiten zustehenden Entlohnung.
+§ 21. Besorgt der Notar bei Geschäften, die unter die §§ 18 Abs. 2, § 19 Abs. 2 oder § 20 Abs. 2 fallen, auch die grundbücherliche Durchführung, so hat er für die damit verbundenen Tätigkeiten bei einer Bemessungsgrundlage bis einschließlich 7 270 Euro Anspruch auf zwei Drittel, bei einer Bemessungsgrundlage von über 7 270 Euro Anspruch auf die Hälfte der ihm für diese anderen Tätigkeiten zustehenden Entlohnung. Werden sämtliche Urkunden, die auf Grund der mit der Eingabe beantragten Eintragung in die Urkundensammlung des Grundbuchs aufzunehmen sind, im elektronischen Rechtsverkehr übermittelt, so gebührt dem Notar dafür eine Erhöhung der Entlohnung von 7 Euro.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40022025","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
