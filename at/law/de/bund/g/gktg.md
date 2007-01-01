@@ -28,10 +28,10 @@ language_status: "official"
 § 2. Die tarifmäßige Gebühr enthält die Entlohnung für alle gewöhnlich mit Amtshandlungen gleicher Art verbundenen Verrichtungen und Vorarbeiten am Amtssitz des Notars einschließlich der Kanzleiarbeiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12028900","since":"1971-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40070525","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Grundlage der Gebührenbemessung**
-§ 3. (1) Die Gebühr wird nach dem bei der Amtshandlung ermittelten Wert des Gegenstandes bemessen. Hierbei ist vom Vermögen ohne Abzug von Schulden, Barauslagen und Gebühren auszugehen. Betrifft die Amtshandlung das Unternehmen eines Einzelkaufmanns, so ist der Gebührenbemessung der Wert des Unternehmens nach Abzug der darauf bezüglichen Schulden, mindestens aber ein Viertel des Wertes ohne Abzug dieser Schulden zugrunde zu legen; betrifft sie den Anteil eines Gesellschafters einer Handelsgesellschaft, so ist der Gebührenbemessung der Wert des Gesellschaftsanteils nach Abzug der darauf bezüglichen anteiligen Schulden des Unternehmens, mindestens aber ein Viertel seines Wertes ohne Abzug dieser Schulden zugrunde zu legen. Bei Anteilen an einer Aktiengesellschaft, die in Wertpapieren verbrieft sind, sind nur die Aktien wie andere Wertpapiere der Gebührenbemessung zugrunde zu legen.
+§ 3. (1) Die Gebühr wird nach dem bei der Amtshandlung ermittelten Wert des Gegenstandes bemessen. Hierbei ist vom Vermögen ohne Abzug von Schulden, Barauslagen und Gebühren auszugehen. Betrifft die Amtshandlung ein Unternehmen des Erblassers, so ist der Gebührenbemessung der Wert des Unternehmens nach Abzug der darauf bezüglichen Schulden, mindestens aber ein Viertel des Wertes ohne Abzug dieser Schulden zugrunde zu legen; betrifft sie den Anteil eines Gesellschafters einer Handelsgesellschaft, so ist der Gebührenbemessung der Wert des Gesellschaftsanteils nach Abzug der darauf bezüglichen anteiligen Schulden des Unternehmens, mindestens aber ein Viertel seines Wertes ohne Abzug dieser Schulden zugrunde zu legen. Bei Anteilen an einer Aktiengesellschaft, die in Wertpapieren verbrieft sind, sind nur die Aktien wie andere Wertpapiere der Gebührenbemessung zugrunde zu legen.
 (2) Betrifft eine Amtshandlung nur einen Teil des Vermögens oder nur Einkünfte, so wird die Gebühr nach dem Wert dieses Teiles oder nach der Summe der Einkünfte bemessen.
 (3) Bei freiwilligen Feilbietungen ist ihr Erlös maßgebend; wenn es aber nicht zum Verkauf kommt, der halbe Ausrufspreis.
 
@@ -94,12 +94,12 @@ language_status: "official"
 § 11. Die Gebührenbeträge werden auf volle 10 Cent aufgerundet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12028909","since":"1971-04-01"} -->
+<!-- {"label":"§ 12","id":"NOR40070526","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **II. Abschnitt**
 **Amtshandlungen in Verlassenschaftssachen**
 **Grundlage der Gebührenbemessung**
-§ 12. (1) Betrifft die Amtshandlung das Unternehmen eines Einzelkaufmanns oder den Anteil eines Gesellschafters einer Handelsgesellschaft, so ist für die Gebührenbemessung im Sinn des § 3 Abs. 1 der Wert nicht gesondert zu ermitteln, sondern es ist vom Inventar oder vom eidesstättigen Vermögensbekenntnis auszugehen, soweit diese die im § 3 Abs. 1 geforderten Grundlagen enthalten.
+§ 12. (1) Betrifft die Amtshandlung ein Unternehmen des Erblassers oder den Anteil eines Gesellschafters einer Handelsgesellschaft, so ist für die Gebührenbemessung im Sinn des § 3 Abs. 1 der Wert nicht gesondert zu ermitteln, sondern es ist vom Inventar oder vom eidesstättigen Vermögensbekenntnis auszugehen, soweit diese die im § 3 Abs. 1 geforderten Grundlagen enthalten.
 (2) Ist in einer Verlassenschaftsabhandlung ein Nachlaßbestandteil nur nach den Angaben der Partei bewertet worden und wird der Bemessung der Verlassenschaftsabgaben ein um mindestens 10 vH höherer Wert zugrunde gelegt, so kann der Notar verlangen, daß der Berechnung der tarifmäßigen Gebühr dieser Wert zugrunde gelegt und die Gebühr nachträglich entsprechend erhöht wird.
 (3) Bei Amtshandlungen nach anerbenrechtlichen Vorschriften sind für die Berechnung der Gebühr der Wert des erbhoffreien Vermögens und der Übernahmspreis zusammenzurechnen.
 
