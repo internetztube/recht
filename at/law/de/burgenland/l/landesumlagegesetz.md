@@ -19,10 +19,10 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40006106","since":"2006-01-01","amended_by":"LGBl. Nr. 11/2006"} -->
+<!-- {"label":"§ 2","id":"LBG40007597","since":"2007-01-01","amended_by":"LGBl. Nr. 10/2007"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für das Jahr 2006 mit 7,8 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe festgesetzt.
+Die Höhe der Landesumlage wird für das Jahr 2007 mit 7,8 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe festgesetzt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40005283","since":"2005-01-01","amended_by":"LGBl. Nr. 40/2005"} -->
@@ -40,19 +40,9 @@ Die Höhe der Landesumlage wird für das Jahr 2006 mit 7,8 % der ungekürzten re
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40023187","since":"1993-01-01","amended_by":"LGBl. Nr. 86/2020"} -->
+<!-- {"label":"§ 5","id":"LBG40007598","since":"2007-01-01","amended_by":"LGBl. Nr. 10/2007"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes verliert das Gesetz vom 13. Dezember 1988, LGBl. Nr. 20/1989, über die Einhebung der Landesumlage (Landesumlagegesetz) seine Wirksamkeit.
-(3) § 2 in der Fassung der Novelle LGBl. Nr. 10/2007 tritt mit 1. Jänner 2007 in Kraft.
-(4) § 2 in der Fassung der Novelle LGBl. Nr. 38/2008 tritt mit 1. Jänner 2008 in Kraft.
-(5) § 2 in der Fassung der Novelle LGBl. Nr. 18/2009 tritt mit 1. Jänner 2009 in Kraft.
-(6) § 2 sowie § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 15/2010 treten mit 1. Jänner 2010 in Kraft.
-(7) § 2 in der Fassung der Novelle LGBl. Nr. 12/2011 tritt mit 1. Jänner 2011 in Kraft.
-(8) § 2 in der Fassung der Novelle LGBl. Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
-(9) § 2 in der Fassung der Novelle LGBl. Nr. 4/2015 tritt mit 1. Jänner 2015 in Kraft.
-(10) § 2 in der Fassung der Novelle LGBl. Nr. 60/2015 tritt mit 1. Jänner 2016 in Kraft.
-(11) § 2 und § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 8/2017 treten mit 1. Jänner 2017 in Kraft.
-(12) § 2 in der Fassung der Novelle LGBl. Nr. 4/2018 tritt mit 1. Jänner 2018 in Kraft.
-(13) § 2 in der Fassung der Novelle LGBl. Nr. 86/2020 tritt mit 1. Jänner 2021 in Kraft.
+(3) § 2 in der Fassung der Novelle LGBl. Nr. 9/2007 tritt mit 1. Jänner 2007 in Kraft.
