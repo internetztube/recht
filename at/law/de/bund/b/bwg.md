@@ -641,6 +641,29 @@ umgestellt wird. Im Antrag auf Bewilligung ist auch darzutun, dass eine schrittw
 - 6. signifikante Abweichungen des ermittelten Risikogrades einer anerkannten Rating-Agentur von einem aussagekräftigen Referenzwert.
 Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz vergleichbare Zuordnung vorgenommen, so kann diese von der FMA übernommen werden.
 
+## § 21c
+<!-- {"label":"§ 21c","id":"NOR40081088","since":"2007-01-01"} -->
+
+**Bewilligungsverfahren bei Verwendung eigener Volatilitätsschätzungen (umfassende Methode) für kreditrisikomindernde Techniken**
+§ 21c. (1) Die Verwendung eigener Volatilitätsschätzungen bei der umfassenden Methode gemäß § 22g Abs. 3 Z 2 lit. b durch ein Kreditinstitut bedarf der Bewilligung der FMA. Die Bewilligung ist zu erteilen, wenn
+- 1. die Verfahren ordnungsgemäß in das tägliche Risikomanagementsystem eingebunden sind,
+- 2. die Prognosegüte des Modells durch Rückvergleiche nachweislich bestätigt ist,
+- 3. das Kreditinstitut über Personen verfügt, die über ausreichende Kenntnisse des Modells und dessen Anwendung verfügen,
+- 4. die Anforderungen gemäß § 22g Abs. 9 Z 2 und
+- 5. die Erfüllung der Offenlegungspflichten hinsichtlich der Informationen gemäß § 26 Abs. 7 Z 2 lit. b sichergestellt ist und diese in der Folge laufend erfüllt werden.
+Die FMA hat eine gutachtliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen der Voraussetzungen gemäß Z 1 bis 4 einzuholen.
+(2) Die Ermittlung des um den Effekt der Sicherheit angepassten Forderungswerts mittels eines internen Modells bedarf im Falle von Netting-Rahmenvereinbarungen, die Pensionsgeschäfte, Wertpapier- oder Warenverleihgeschäfte und Wertpapier- oder Warenleihgeschäfte oder andere Kapitalmarkttransaktionen, bei denen es sich nicht um Derivate gemäß Anlage 2 zu § 22 handelt, sowie Lombardkredite betreffen, der Bewilligung der FMA. Die FMA hat im Verfahren eine gutachtliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen der Anforderungen gemäß Z 1 bis 3 einzuholen. Die Bewilligung ist zu erteilen, wenn
+- 1. das Modell ordnungsgemäß in das tägliche Risikomanagementsystem des Kreditinstitutes eingebunden ist,
+- 2. das Modell eine ausreichend präzise Risikomessung sowie Berechnungen des Effekts der Sicherheit gewährleistet und
+- 3. die Anforderungen des § 22g Abs. 9 Z 3 durchgängig eingehalten werden.
+Verwendet ein Kreditinstitut ein von der FMA bereits bewilligtes internes Modell gemäß § 21e, so kann das interne Modell ohne gesonderte Bewilligung der FMA auch für die Zwecke dieses Absatzes verwendet werden. Das Kreditinstitut hat in diesem Fall die beabsichtigte Verwendung eigener Volatilitätsschätzungen der FMA und der Oesterreichischen Nationalbank unverzüglich anzuzeigen.
+(3) Kreditinstitute haben der FMA und der Oesterreichischen Nationalbank bezüglich der Modelle gemäß Abs. 1 und 2
+- 1. Änderungen im Modell, in den Modellannahmen und in den Geschäften, die in das Modell einbezogen sind, unverzüglich schriftlich anzuzeigen und darzutun, dass die Änderungen nicht wesentlich sind;
+- 2. den Wegfall einer oder mehrerer der Kriterien gemäß Abs. 1 oder 2 und die Nichteinhaltung von bescheidmäßigen Auflagen und Bedingungen unverzüglich schriftlich anzuzeigen sowie einen Plan vorzulegen, aus dem hervorgeht, dass die vorgenannten Anforderungen innerhalb eines angemessenen Zeitraumes wieder eingehalten werden, oder nachzuweisen, dass die Abweichungen von diesen keine nennenswerten Auswirkungen haben und
+- 3. alle drei Jahre eine Systembeschreibung des Modells zu übermitteln.
+(4) Kreditinstitute dürfen wesentliche Änderungen in gemäß Abs. 1 oder 2 genehmigten Modellen nur mit Bewilligung der FMA vornehmen. Bei der Entscheidung über wesentliche Änderungen ist das Verfahren gemäß Abs. 1 oder 2 anzuwenden.
+(5) Die FMA hat die Anwendung der Modelle nach Abs. 1 und 2 zu überwachen und deren Bewilligung zu widerrufen, falls eigene Ermittlungen oder Ergebnisse der Prüfungen der Oesterreichischen Nationalbank im Auftrag der FMA eine ordnungsgemäße Risikoerfassung und Berechnung des Effektes der kreditrisikomindernden Technik nicht mehr gewährleistet erscheinen lassen. Im Falle des Abs. 3 Z 2 hat die FMA unter Berücksichtung des vorgelegten Planes zu entscheiden, ob aufsichtsrechtliche Maßnahmen erforderlich sind, um die ordnungsgemäße Risikoerfassung und Berechnung des Effektes der kreditrisikomindernden Technik zu gewährleisten.
+
 ## § 21d
 <!-- {"label":"§ 21d","id":"NOR40081089","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
@@ -671,6 +694,84 @@ operationelle Risiko
 - 6. den Einsatz von Szenario-Analysen,
 - 7. die Berücksichtigung des Geschäftsumfeldes und interner Kontrollfaktoren.
 (7) Mit Bewilligung der FMA können übergeordnete Kreditinstitute und nachgeordnete Institute einer Kreditinstitutsgruppe den fortgeschrittenen Messansatz einheitlich anwenden. Die Zulassungsanforderungen des Abs. 1 können von den Instituten der Kreditinstitutsgruppe gemeinsam erfüllt werden.
+
+## § 21e
+<!-- {"label":"§ 21e","id":"NOR40081090","since":"2007-01-01"} -->
+
+**Bewilligungsverfahren für interne Modelle der Marktrisikobegrenzung für das Handelsbuch**
+§ 21e. (1) Die Berechnung des Mindesteigenmittelerfordernisses nach einem internen Modell („Value at Risk-Modell“) gemäß § 22p durch ein Kreditinstitut oder ein übergeordnetes Kreditinstitut für die Kreditinstitutsgruppe bedarf der Bewilligung der FMA. Die Bewilligung ist zu erteilen, wenn
+- 1. das Modell ordnungsgemäß in das Risikoerfassungssystem des Kreditinstitutes eingebunden ist;
+- 2. die Anforderungen des § 22p Abs. 5 Z 1 bis 3 erfüllt sind;
+- 3. das Kreditinstitut über Personen verfügt, die in den Organisationsbereichen Handel, Risikokontrolle, interne Revision und Back Office ausreichende Kenntnisse über das interne Modell und dessen Anwendung besitzen;
+- 4. sich die Prognosegüte des Modells nachweislich durch Rückvergleiche bestätigt hat;
+- 5. das interne Modell durchgängig verwendet wird;
+- 6. die Berechnung des Mindesteigenmittelerfordernisses täglich erfolgt und
+- 7. das Kreditinstitut über ein Gutachten eines unabhängigen Sachverständigen verfügt, das über die Marktanforderungen, deren Abbildung in der Modellstruktur und die Erfüllung der Anforderungen gemäß § 22p Abs. 5 Z 2 und 3 befindet.
+(2) Die FMA hat im Verfahren gemäß Abs. 1 eine gutachtliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen der Voraussetzungen gemäß Abs. 1, über die Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen und über die Höhe des Faktors gemäß § 22p Abs. 2 Z 2 einzuholen.
+(3) Ist das Kreditinstitut in mehreren Staaten über Zweigstellen oder über gruppenangehörige Institute in maßgeblichem Umfang tätig, so hat die FMA die zuständigen Behörden über die beabsichtigte Anwendung des vom Kreditinstitut gewählten Modells zu unterrichten und bei Bedarf mit diesen Behörden zusammenzuarbeiten. Verwenden Institute der Kreditinstitutsgruppe in Konsolidierung der Positionen gemäß § 24a interne Modelle gemäß § 22p, die von einer zuständigen Behörde oder einer Behörde eines Drittlandes, das im Basler Ausschuss für Bankenaufsicht vertreten ist, bewilligt wurden, so kann die FMA die Prüfung dieser internen Modelle auf die Einbindung in die Kreditinstitutsgruppe beschränken. Die FMA hat hiezu ein Gutachten der Oesterreichischen Nationalbank einzuholen. Bestehen Zweifel an der Erfüllung der Anforderungen gemäß Abs. 1, hat das Kreditinstitut oder das übergeordnete Kreditinstitut für die Kreditinstitutsgruppe eine Bewilligung gemäß Abs. 1 zu beantragen.
+(4) Kreditinstitute und übergeordnete Kreditinstitute für die Kreditinstitutsgruppe haben der FMA und der Oesterreichischen Nationalbank
+- 1. Änderungen im Modell, in den Modellannahmen und in den Geschäften, die in das Modell einbezogen werden, unverzüglich anzuzeigen und darzutun, dass die Änderungen nicht wesentlich sind;
+- 2. den Wegfall einer oder mehrerer der Kriterien gemäß § 22p Abs. 5 Z 1 bis 3 und die Nichteinhaltung von bescheidmäßigen Auflagen und Bedingungen unverzüglich anzuzeigen sowie einen Plan vorzulegen, aus dem hervorgeht, dass die vorgenannten Anforderungen innerhalb eines angemessenen Zeitraumes wieder eingehalten werden, oder nachzuweisen, dass die Abweichungen von diesen keine nennenswerten Auswirkungen haben und
+- 3. alle drei Jahre eine Systembeschreibung des Modells zu übermitteln.
+(5) Kreditinstitute und übergeordnete Kreditinstitute für die Kreditinstitutsgruppe dürfen wesentliche Änderungen im gemäß Abs. 1 genehmigten internen Modell für die Marktrisikobegrenzung nur mit Bewilligung der FMA vornehmen. Bei der Entscheidung über wesentliche Änderungen ist das Verfahren gemäß Abs. 1 anzuwenden.
+(6) Die FMA hat die Anwendung des internen Modells zu überwachen und dessen Bewilligung gemäß Abs. 1 zu widerrufen, falls
+- 1. die Ergebnisse der vom Kreditinstitut durchgeführten Krisentests und Rückvergleiche trotz Festlegung des Multiplikators,
+- 2. die eigenen Ermittlungen oder
+- 3. die Ergebnisse von Prüfungen, die die Oesterreichische Nationalbank im Auftrag der FMA durchgeführt hat,
+eine ordnungsgemäße Risikoerfassung nicht mehr gewährleistet erscheinen lassen. Im Falle des Abs. 4 Z 2 hat die FMA unter Berücksichtung des vorgelegten Planes zu entscheiden, ob aufsichtsrechtliche Maßnahmen erforderlich sind, um die ordnungsgemäße Risikoerfassung zu gewährleisten. Die FMA kann eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
+
+## § 21f
+<!-- {"label":"§ 21f","id":"NOR40081091","since":"2007-01-01"} -->
+
+**Bewilligungsverfahren für interne Modelle zur Bestimmung des Forderungswerts von Derivaten, Pensionsgeschäften, Wertpapier- und Warenleihgeschäften, Lombardgeschäften und Geschäften mit langer Abwicklungsfrist**
+§ 21f. (1) Kreditinstitute oder ein übergeordnetes Kreditinstitut für die Kreditinstitutsgruppe können zur Bestimmung des Forderungswerts für nachfolgende Geschäfte ein internes Modell verwenden:
+- 1. die in Anlage 2 zu § 22 genannten Derivate,
+- 2. Pensionsgeschäfte,
+- 3. Wertpapier- oder Warenleihgeschäfte,
+- 4. Lombardgeschäfte und
+- 5. Geschäfte mit langer Abwicklungsfrist.
+(2) Wird das interne Modell nicht auf sämtliche Geschäfte gemäß Abs. 1 angewendet, ist die Anwendung in den folgenden Kombinationen zulässig:
+- 1. ausschließlich für die Geschäfte gemäß Abs. 1 Z 1;
+- 2. für die Geschäfte gemäß Abs. 1 Z 2 bis 4;
+- 3. für die Geschäfte gemäß Abs. 1 Z 1 bis 4.
+Die Kombinationen gemäß Z 1 und 2 können zudem jeweils um die Geschäfte mit langer Abwicklungsfrist ergänzt werden.
+(3) Die Verwendung eines internen Modells gemäß Abs. 1 bedarf der Bewilligung der FMA. Beabsichtigt ein Kreditinstitut oder ein übergeordnetes Kreditinstitut für die Kreditinstitutsgruppe ein solches internes Modell einzusetzen, so hat es über ein Gutachten eines unabhängigen Sachverständigen zu verfügen, das über die Anforderungen gemäß Z 1 bis 9 befindet. Die Bewilligung ist zu erteilen, wenn
+- 1. das Kreditinstitut seit mindestens einem Jahr ein Modell zur Ermittlung der Forderungswerte verwendet, das die Mindestanforderungen gemäß Abs. 4 erfüllt;
+- 2. das eingesetzte Modell zur Ermittlung der Forderungswerte solide ist;
+- 3. das eingesetzte Modell den Korrelationsrisiken angemessen Rechnung trägt;
+- 4. die Prognosegüte des Modells nachweislich durch Rückvergleiche bestätigt ist;
+- 5. das Kreditinstitut über eine mit dem notwendigen Maß an Unabhängigkeit ausgestattete Organisationseinheit verfügt, die für die Steuerung des Kontrahentenausfallrisikos zuständig ist;
+- 6. das Modell ordnungsgemäß in das tägliche Risikomanagement des Kreditinstitutes eingebunden ist;
+- 7. das Kreditinstitut über Personen verfügt, die ausreichende Kenntnisse des Modells und dessen Anwendung besitzen;
+- 8. das Kreditinstitut über solide Krisentestverfahren verfügt und
+- 9. die Anforderungen gemäß Abs. 4 erfüllt sind.
+(4) Die FMA hat durch Verordnung diejenigen Kriterien festzulegen, die eine ordnungsgemäße Bestimmung des Forderungswerts erlauben. Die Kriterien haben dem Anhang III, Teil 6, Nummern 5 bis 27, Nummer 28 erster Satz und Nummern 29 bis 42 der Richtlinie 2006/48/EG zu entsprechen und zu umfassen:
+- 1. Qualitative Standards, insbesondere:
+  - a) die Organisation und die Festlegung der Aufgabenbereiche einer unabhängigen Kontrolleinheit,
+  - b) die Einbindung des Modells in die Risikosteuerung des Kreditinstituts,
+  - c) die Einbindung der Geschäftsleiter in die Kontrolle,
+  - d) die Revision des Modells,
+  - e) die Durchführung von Krisentests,
+  - f) die Dokumentation des Modells;
+- 2. quantitative Standards, insbesondere:
+  - a) die Bestimmung des Forderungswertes,
+  - b) den Skalierungsfaktor und die Voraussetzungen für die Zulässigkeit eigener Schätzungen des Skalierungsfaktors durch das Kreditinstitut,
+  - c) die Berücksichtigung von Nachschussvereinbarungen,
+  - d) die Stabilität und die Validierung des Modells.
+Soweit in Anhang III, Teil 6, Nummern 5 bis 27 und 29 bis 42 der Richtlinie 2006/48/EG eine Wahlmöglichkeit vorgesehen ist, hat die FMA vor Erlassung der Verordnung zur Art der Ausübung des Wahlrechtes die Zustimmung des Bundesministers für Finanzen einzuholen.
+(5) Die FMA hat im Verfahren gemäß Abs. 3 eine gutachtliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen der Voraussetzungen gemäß Abs. 3 Z 1 bis 9 sowie über die Unabhängigkeit des vom Kreditinstitut gemäß Abs. 3 bestellten Sachverständigen einzuholen.
+(6) Die Bewilligung der FMA kann auch für die Anwendung des internen Modells auf eines oder mehrere der in Abs. 1 genannten Geschäfte erteilt werden. Für Geschäfte, die nicht unter das Modell fallen, ist der Forderungswert nach der Marktbewertungsmethode oder der Standardmethode zu bestimmen, wobei durchgängig eine der beiden Methoden zu verwenden ist. Wird auf Grund einer Bewilligung gemäß § 21g ein Modell innerhalb einer Kreditinstitutsgruppe angewendet, können einzelne Kreditinstitute die unterschiedlichen Methoden gemäß § 22 Abs. 5 verwenden.
+(7) Kreditinstitute und übergeordnete Kreditinstitute für die Kreditinstitutsgruppe haben der FMA und der Oesterreichischen Nationalbank
+- 1. den Wegfall einer oder mehrerer der Voraussetzungen gemäß Abs. 3 sowie die Nichteinhaltung der bescheidmäßigen Auflagen und Bedingungen unverzüglich schriftlich anzuzeigen sowie einen Plan vorzulegen, aus dem hervorgeht, dass die vorgenannten Anforderungen innerhalb eines angemessenen Zeitraumes wieder eingehalten werden, oder nachzuweisen, dass die Abweichungen von diesen keine nennenswerten Auswirkungen haben;
+- 2. beabsichtigte Änderungen im gemäß Abs. 1 genehmigten internen Modell oder dessen Anwendung unverzüglich schriftlich anzuzeigen sowie darzutun, dass die Änderungen nicht wesentlich sind und
+- 3. alle drei Jahre eine Systembeschreibung des Modells zu übermitteln.
+(8) Kreditinstitute und übergeordnete Kreditinstitute dürfen wesentliche Änderungen im genehmigten internen Modell und deren Anwendung nur mit Bewilligung der FMA vornehmen. Bei der Entscheidung über wesentliche Änderungen ist das Verfahren gemäß Abs. 3 anzuwenden.
+(9) Die FMA hat die Anwendung des Modells laufend zu überwachen. Sie hat die Bewilligung zu widerrufen, wenn
+- 1. die Ergebnisse der vom Kreditinstitut durchgeführten Krisentests und Rückvergleiche,
+- 2. eigene Ermittlungen oder
+- 3. die Ergebnisse von Prüfungen, die die Oesterreichische Nationalbank im Auftrag der FMA durchgeführt hat,
+ordnungsgemäße Modellergebnisse nicht mehr gewährleistet erscheinen lassen. Im Falle des Abs. 7 Z 1 hat die FMA unter Berücksichtung des vorgelegten Planes zu entscheiden, ob aufsichtsrechtliche Maßnahmen erforderlich sind, um ordnungsgemäße Modellergebnisse zu gewährleisten.
+(10) Die Verwendung des internen Modells darf nur mit Bewilligung der FMA beendet werden. Die Bewilligung ist bei Vorliegen wichtiger Gründe, wie insbesondere Änderungen der Struktur oder der Geschäftstätigkeit, zu erteilen.
 
 ## § 21g
 <!-- {"label":"§ 21g","id":"NOR40081092","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
@@ -3491,50 +3592,51 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäisc
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40081167","since":"2007-01-01"} -->
 
-Anlage 1
-------------------
-zu Artikel I, § 22
-KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE
+**Anlage 1**
+**zu Artikel I, § 22**
+**KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE**
 - 1. Hohes Kreditrisiko:
   - a) Akzepte mit Kreditsubstitutscharakter und Wechselverbindlichkeiten in Form von eigenen Ziehungen im Umlauf;
   - b) Indossamentverbindlichkeiten aus weitergegebenen Wechseln;
-  - c) Bürgschaften und Garantien für solche Aktivposten (einschließlich „standby letters of credit'', die als finanzielle Garantie für Kredite und Wertpapiere dienen sowie Wechsel- und Scheckeinlösungsgarantien);
+  - c) Bürgschaften und Garantien für solche Aktivposten (einschließlich „standby letters of credit”, die als finanzielle Garantie für Kredite und Wertpapiere dienen sowie Wechsel- und Scheckeinlösungsgarantien);
   - d) Bestellung von Sicherheiten für fremde Verbindlichkeiten;
   - e) Terminkäufe auf Aktivposten, bei denen eine unbedingte Verpflichtung zur Abnahme des Liefergegenstandes besteht;
-  - f) Verkäufe von Termineinlagen auf Termin („forward-forward deposits'');
+  - f) Verkäufe von Termineinlagen auf Termin („forward-forward deposits”);
   - g) Verkäufe von Aktivposten mit Rückgriff, sofern das Kreditrisiko beim verkaufenden Kreditinstitut bleibt;
   - h) Übernahmegarantien für Wertpapiere;
   - i) nicht eingezahlter Teil von Aktien und sonstigen Wertpapieren;
-  - j) verkaufte Put-Optionen auf Vermögensgegenstände; übersteigt der Ausübungspreis den Marktpreis des Vermögensgegenstandes, hinsichtlich dessen die Put-Option ausgeübt werden kann, ist der Ausübungspreis anzusetzen, sonst der Marktpreis des Vermögensgegenstandes multipliziert mit dem Delta-Faktor der Option.
+  - j) verkaufte Put-Optionen auf Vermögensgegenstände; übersteigt der Ausübungspreis den Marktpreis des Vermögensgegenstandes, hinsichtlich dessen die Put-Option ausgeübt werden kann, ist der Ausübungspreis anzusetzen, sonst der Marktpreis des Vermögensgegenstandes multipliziert mit dem Delta-Faktor der Option;
+  - k) Kreditderivate;
+  - l) Pensionsgeschäfte gemäß § 50 Abs. 3 und 5.
 - 2. Mittleres Kreditrisiko:
   - a) Ausgestellte und bestätigte Akkreditive, sofern sie nicht Posten mit unterdurchschnittlichem Kreditrisiko darstellen;
-  - b) Erfüllungsgarantien (einschließlich der Bietungs-, Anzahlungs-, Zahlungs- und Kaufpreisgarantien, Zoll- und Steuerbürgschaften) und andere als in Z 1 lit. c genannte Garantien und Bürgschaften, auch wenn diese in Form eines „standby letters of credit'' erstellt werden;
-  - c) Pensionsgeschäfte gemäß § 50 Abs. 3 und 5;
-  - d) Verpflichtungen zur Emission oder aus der revolvierenden Emission von Geldmarktpapieren durch Dritte, insbesondere aus „Note Issuance Facilities'' (NIFs), „Revolving Underwriting Facilities'' (RUFs) und ähnlichen Instrumenten;
+  - b) Erfüllungsgarantien (einschließlich der Bietungs-, Anzahlungs-, Zahlungs- und Kaufpreisgarantien, Zoll- und Steuerbürgschaften) und andere als in Z 1 lit. c genannte Garantien und Bürgschaften, auch wenn diese in Form eines „standby letters of credit” erstellt werden;
+  - c) (Anm.: aufgehoben durch BGBl. I Nr. 141/2006)
+  - d) Verpflichtungen zur Emission oder aus der revolvierenden Emission von Geldmarktpapieren durch Dritte, insbesondere aus „Note Issuance Facilities” (NIFs), „Revolving Underwriting Facilities” (RUFs) und ähnlichen Instrumenten;
   - e) noch nicht in Anspruch genommene Kreditzusagen (Kreditrahmen, Promessen; Verpflichtungen, Garantien oder Akzepte bereitzustellen), die eine Ursprungslaufzeit von mehr als einem Jahr haben und nicht fristlos und vorbehaltlos vom Kreditinstitut gekündigt werden können.
 - 3. Unterdurchschnittliches Kreditrisiko:
   - a) Eröffnung und Bestätigung von Dokumentenakkreditiven, die durch Warenpapiere gesichert werden, oder andere leicht liquidierbare Transaktionen;
-  - b) die Haftsummen als Mitglied einer Genossenschaft; bei Genossenschaften mit unbeschränkter Haftung ist das Dreißigfache des Nennwertes der Geschäftsanteile anzusetzen.
+  - b) die Haftsummen als Mitglied einer Genossenschaft; bei Genossenschaften mit unbeschränkter Haftung ist das Dreißigfache des Nennwertes der Geschäftsanteile anzusetzen;
+  - c) noch nicht in Anspruch genommene Kreditzusagen (Kreditrahmen, Promessen; Verpflichtungen, Garantien oder Akzepte bereitzustellen), die eine Ursprungslaufzeit von höchstens einem Jahr haben und nicht jederzeit fristlos und vorbehaltlos vom Kreditinstitut gekündigt werden können oder bei denen eine Bonitätsverschlechterung beim Schuldner nicht automatisch zum Widerruf führt.
 - 4. Niedriges Kreditrisiko:
-  - a) noch nicht in Anspruch genommene Kreditzusagen (Kreditrahmen, Promessen; Verpflichtungen, Garantien oder Akzepte bereitzustellen), die eine Ursprungslaufzeit von höchstens einem Jahr haben oder fristlos und vorbehaltlos vom Kreditinstitut gekündigt werden können;
+  - a) noch nicht in Anspruch genommene Kreditzusagen (Kreditrahmen, Promessen; Verpflichtungen, Garantien oder Akzepte bereitzustellen), die jederzeit fristlos und vorbehaltlos vom Kreditinstitut gekündigt werden können, oder bei denen eine Bonitätsverschlechterung beim Schuldner automatisch zum Widerruf führt; Kreditlinien, die der Forderungsklasse gemäß § 22a Abs. 4 Z 8 oder § 22b Abs. 2 Z 4 zugeordnet werden, können als uneingeschränkt widerrufbar angesehen werden, wenn deren Konditionen dem Kreditinstitut die Möglichkeit geben, sie im Rahmen der anzuwendenden Verbraucherschutzbestimmungen zu widerrufen.
   - b) Wechselverbindlichkeiten in der Form von Indossamenten, bei denen die Oesterreichische Nationalbank im Übereinkommen vom 16. November 1966 mit dem ERP-Fonds in Durchführung des ERP-Fondsgesetzes sich verpflichtet hat, die ihr aus diesen Wechseln zustehenden Rechte gegen die ermächtigenden Banken nicht geltend zu machen und diese Wechsel nicht weiter zu begeben;
   - c) alle sonstigen, nicht angeführten Geschäfte.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40081168","since":"2007-01-01"} -->
 
-Anlage 2
----------------
-zu Art. I, § 22
-BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
-- 1. Zinssatzverträge
+**Anlage 2**
+**zu Art. I, § 22**
+DERIVATE
+- 1. Zinssatzderivate
   - a) Zinsswaps (mit einer einzigen Währung);
   - b) Floating/floating Zinsswaps („Basis Swaps”);
   - c) Zinstermingeschäfte (forward rate agreements), einschließlich Käufe von Termineinlagen auf Termin;
   - d) Zinsterminkontrakte und zinsbezogene Index-Kontrakte;
   - e) gekaufte Optionen auf zinsbezogene Instrumente;
   - f) andere vergleichbare Verträge.
-- 2. Wechselkurs- und Goldverträge
+- 2. Wechselkursderivate und Geschäfte auf Goldbasis
   - a) Währungs- und Zinsswaps mit mehreren Währungen („Cross Currency Zinsswaps”);
   - b) Devisentermingeschäfte;
   - c) Währungsterminkontrakte und währungsbezogene Index-Kontrakte;
@@ -3555,7 +3657,7 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
   - b) Waren-Terminkontrakte;
   - c) gekaufte Waren-Optionen;
   - d) andere vergleichbare Warengeschäfte.
-- 6. Sonstige Termingeschäfte, Terminkontrakte, gekaufte Optionen und vergleichbare Geschäfte, die nicht den Z 1 bis 5 zuzuordnen sind.
+- 6. Sonstige Termingeschäfte, Terminkontrakte, gekaufte Optionen und vergleichbare Geschäfte, die nicht den Z 1 bis 5 zuzuordnen sind; dazu gehören auch Instrumente gemäß Anhang I, Abschnitt C, Nummer 10 der Richtlinie 2004/39/EG (ABl. Nr. L 145/1 vom 21.4.2004).
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40021251","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
