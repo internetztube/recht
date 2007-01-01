@@ -1583,14 +1583,17 @@ Fähigkeit der Person zur Besitzerwerbung.
 § 366. Mit dem Rechte des Eigenthümers jeden Andern von dem Besitze seiner Sache auszuschließen, ist auch das Recht verbunden, seine ihm vorenthaltene Sache von jedem Inhaber durch die Eigenthumsklage gerichtlich zu fordern. Doch steht dieses Recht demjenigen nicht zu, welcher eine Sache zur Zeit, da er noch nicht Eigenthümer war, in seinem eigenen Nahmen veräußert, in der Folge aber das Eigenthum derselben erlangt hat.
 
 ## § 367
-<!-- {"label":"§ 367","id":"NOR12018095","since":"1812-01-01"} -->
+<!-- {"label":"§ 367","id":"NOR40070091","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 367. Die Eigenthumsklage findet gegen den redlichen Besitzer einer beweglichen Sache nicht Statt, wenn er beweiset, daß er diese Sache entweder in einer öffentlichen Versteigerung, oder von einem zu diesem Verkehre befugten Gewerbsmanne, oder gegen Entgeld von jemanden an sich gebracht hat, dem sie der Kläger selbst zum Gebrauche, zur Verwahrung, oder in was immer für einer andern Absicht anvertrauet hatte. In diesen Fällen wird von den redlichen Besitzern das Eigenthum erworben, und dem vorigen Eigenthümer steht nur gegen jene, die ihm dafür verantwortlich sind, das Recht der Schadloshaltung zu.
+**Gutgläubiger Erwerb**
+§ 367. (1) Die Eigentumsklage gegen den rechtmäßigen und redlichen Besitzer einer beweglichen Sache ist abzuweisen, wenn er beweist, dass er die Sache gegen Entgelt in einer öffentlichen Versteigerung, von einem Unternehmer im gewöhnlichen Betrieb seines Unternehmens oder von jemandem erworben hat, dem sie der vorige Eigentümer anvertraut hatte. In diesen Fällen erwirbt der rechtmäßige und redliche Besitzer das Eigentum. Der Anspruch des vorigen Eigentümers auf Schadenersatz gegen seinen Vertrauensmann oder gegen andere Personen bleibt unberührt.
+(2) Ist die Sache mit dem Recht eines Dritten belastet, so erlischt dieses Recht mit dem Erwerb des Eigentums durch den rechtmäßigen und redlichen Besitzer, es sei denn, dass dieser in Ansehung dieses Rechtes nicht redlich ist.
 
 ## § 368
-<!-- {"label":"§ 368","id":"NOR12018096","since":"1812-01-01"} -->
+<!-- {"label":"§ 368","id":"NOR40070093","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§368. Wird aber bewiesen, daß der Besitzer entweder schon aus der Natur der an sich gebrachten Sache, oder aus dem auffallend zu geringen Preise derselben, oder aus den bekannten persönlichen Eigenschaften seines Vormannes, aus dessen Gewerbe oder andern Verhältnissen einen gegründeten Verdacht gegen die Redlichkeit seines Besitzes hätte schöpfen können; so muß er als ein unredlicher Besitzer die Sache dem Eigenthümer abtreten.
+§ 368. (1) Der Besitzer ist redlich, wenn er weder weiß noch vermuten muss, dass die Sache nicht dem Veräußerer gehört. Beim Erwerb von einem Unternehmer im gewöhnlichen Betrieb seines Unternehmens genügt der gute Glaube an die Befugnis des Veräußerers, über die Sache zu verfügen.
+(2) Beweist der Eigentümer, dass der Besitzer aus der Natur der Sache, aus ihrem auffällig geringen Preis, aus den ihm bekannten persönlichen Eigenschaften seines Vormanns, aus dessen Unternehmen oder aus anderen Umständen einen gegründeten Verdacht hätte schöpfen müssen, so hat der Besitzer die Sache dem Eigentümer zu überlassen.
 
 ## § 369
 <!-- {"label":"§ 369","id":"NOR12018097","since":"1812-01-01"} -->
@@ -2110,10 +2113,11 @@ Fähigkeit der Person zur Besitzerwerbung.
 § 455. Wird der Eigenthümer von der weiteren Verpfändung benachrichtiget; so kann er seine Schuld nur mit Willen dessen, der das Afterpfand hat, dem Gläubiger abführen, oder er muß sie gerichtlich hinterlegen, sonst bleibt das Pfand dem Inhaber des Afterpfandes verhaftet.
 
 ## § 456
-<!-- {"label":"§ 456","id":"NOR12018183","since":"1812-01-01"} -->
+<!-- {"label":"§ 456","id":"NOR40070094","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Verpfändung einer fremden Sache.**
-§456. Wird eine fremde bewegliche Sache ohne Einwilligung des Eigenthümers verpfändet, so hat dieser in der Regel zwar das Recht, sie zurück zu fordern; aber in solchen Fällen, in welchen die Eigenthumsklage gegen einen redlichen Besitzer nicht Statt hat (§367), ist er verbunden, entweder den redlichen Pfandinhaber schadlos zu halten, oder das Pfand fahren zu lassen, und sich mit dem Ersatzrechte gegen den Verpfänder zu begnügen.
+§ 456. (1) Wird eine bewegliche Sache von jemandem verpfändet, dem sie nicht gehört und der darüber auch nicht verfügen kann, so hat der Eigentümer zwar in der Regel das Recht, sie zurückzufordern. In solchen Fällen, in denen die Eigentumsklage gegen einen rechtmäßigen und redlichen Besitzer abzuweisen ist (§§ 367 und 368), ist er aber verpflichtet, den Pfandbesitzer schadlos zu halten oder das Pfand fahren zu lassen und sich mit dem Schadenersatzanspruch gegen den Verpfänder oder dritte Personen zu begnügen.
+(2) Ist die Sache mit dem Recht eines Dritten belastet, so geht das Pfandrecht des rechtmäßigen und redlichen Pfandbesitzers diesem Recht vor, es sei denn, dass der Pfandbesitzer in Ansehung dieses Rechtes nicht redlich ist (§ 368).
 
 ## § 457
 <!-- {"label":"§ 457","id":"NOR12018184","since":"1812-01-01"} -->
@@ -2138,6 +2142,12 @@ Fähigkeit der Person zur Besitzerwerbung.
 <!-- {"label":"§ 460","id":"NOR12018187","since":"1812-01-01"} -->
 
 § 460. Hat der Gläubiger das Pfand weiter verpfändet; so haftet er selbst für einen solchen Zufall, wodurch das Pfand bey ihm nicht zu Grunde gegangen oder verschlimmert worden wäre.
+
+## § 460a
+<!-- {"label":"§ 460a","id":"NOR40070096","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 460a. (1) Wenn eine bewegliche körperliche Sache einschließlich eines Inhaber- oder Orderpapiers als Pfand zu verderben oder erheblich und dauernd so an Wert zu verlieren droht, dass die Sicherheit des Pfandgläubigers gefährdet wird, kann dieser das Pfand bereits vor der Fälligkeit seiner Forderung gemäß den §§ 466a bis 466d außergerichtlich verwerten. Der Pfandgläubiger hat dem Pfandgeber tunlichst die Gelegenheit zur Leistung einer anderweitigen Sicherheit einzuräumen.
+(2) Der Erlös tritt an die Stelle des Pfandes. Auf Verlangen des Pfandgebers ist der Erlös zu hinterlegen.
 
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12018188","since":"1812-01-01"} -->
@@ -2169,6 +2179,42 @@ Fähigkeit der Person zur Besitzerwerbung.
 <!-- {"label":"§ 466","id":"NOR12018193","since":"1812-01-01"} -->
 
 § 466. Hat der Schuldner während der Verpfändungszeit das Eigenthum der verpfändeten Sache auf einen Andern übertragen; so steht dem Gläubiger frey, erst sein persönliches Recht gegen den Schuldner, und dann seine volle Befriedigung an der verpfändeten Sache zu suchen.
+
+## § 466a
+<!-- {"label":"§ 466a","id":"NOR40070098","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**d) außergerichtliche Pfandverwertung**
+§ 466a. (1) Der Pfandgläubiger kann sich aus einer beweglichen körperlichen Sache (§ 460a Abs. 1), die ihm verpfändet worden ist oder an der er ein gesetzliches Pfandrecht erworben hat, auch durch den Verkauf der Sache befriedigen.
+(2) Der Pfandgläubiger hat bei der Verwertung der Sache angemessen auf die Interessen des Pfandgebers Bedacht zu nehmen.
+(3) Der Pfandgläubiger und der Pfandgeber können abweichende Arten der außergerichtlichen Pfandverwertung vereinbaren. Besondere Vorschriften über die außergerichtliche Verwertung von Sicherheiten bleiben unberührt.
+
+## § 466b
+<!-- {"label":"§ 466b","id":"NOR40070099","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 466b. (1) Der Pfandgläubiger hat dem Pfandgeber nach Eintritt der Fälligkeit der gesicherten Forderung den Verkauf der Sache anzudrohen, soweit dies nicht untunlich ist. Er hat dabei die Höhe der ausstehenden Forderung anzugeben. Der Verkauf darf erst einen Monat nach dessen Androhung oder, wenn diese untunlich war, nach Eintritt der Fälligkeit stattfinden. Besteht an der Sache ein anderes Pfandrecht, so hat der Gläubiger den Verkauf auch dem anderen Pfandgläubiger anzudrohen. Diesem ist die Einlösung der Forderung zu gestatten (§ 462).
+(2) Der Verkauf ist im Wege einer öffentlichen Versteigerung durch einen dazu befugten Unternehmer zu bewirken.
+(3) Zeit und Ort der Versteigerung sind unter allgemeiner Bezeichnung des Pfandes öffentlich bekannt zu machen. Der Pfandgeber und Dritte, denen Rechte am Pfand zustehen, sind hievon zu benachrichtigen.
+(4) Sachen mit einem Börsen- oder Marktpreis dürfen zu diesem Preis vom Pfandgläubiger auch aus freier Hand verkauft werden. Wertpapiere, die einen Börsen- oder Marktpreis haben, sowie Sparurkunden dürfen nur aus freier Hand zu ihrem Preis oder Wert verkauft werden.
+
+## § 466c
+<!-- {"label":"§ 466c","id":"NOR40070100","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 466c. (1) Das Pfand darf nur mit der Bestimmung verkauft werden, dass der Erwerber den Kaufpreis sofort zu entrichten hat. Wird die Sache dem Erwerber vor der Entrichtung des Preises übergeben, so gilt auch der Kaufpreis als dem Pfandgläubiger übergeben.
+(2) Der Pfandgläubiger hat den Pfandgeber vom Verkauf des Pfandes und von dessen Ergebnis unverzüglich zu verständigen.
+(3) Mit dem Verkauf erlöschen die Pfandrechte an der Sache selbst. Das Gleiche gilt für andere dingliche Rechte, sofern diese nicht allen Pfandrechten im Rang vorgehen.
+(4) Der Kaufpreis gebührt dem Pfandgläubiger nach Maßgabe seines Ranges im Ausmaß der gesicherten Forderung und der angemessenen Kosten einer zweckentsprechenden Verwertung. Im Übrigen tritt der Anspruch des Pfandgebers auf Herausgabe des Mehrbetrags an die Stelle des Pfandes.
+(5) Wenn der Pfandgläubiger und der Pfandgeber eine abweichende Art der Pfandverwertung vereinbaren und am Pfand einem Dritten ein Recht zusteht, das durch die Verwertung erlischt, so bedarf die Vereinbarung zu ihrer Wirksamkeit der Zustimmung des Dritten.
+
+## § 466d
+<!-- {"label":"§ 466d","id":"NOR40070102","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 466d. Wenn der Pfandgläubiger die Sache außergerichtlich als Pfand verwertet, genügt für die Redlichkeit des Erwerbers (§§ 367 und 368) der gute Glaube in die Befugnis des Pfandgläubigers, über die Sache zu verfügen.
+
+## § 466e
+<!-- {"label":"§ 466e","id":"NOR40070103","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 466e. (1) Besteht das Pfandrecht an einem Inhaber- oder Orderpapier, so ist der Pfandgläubiger berechtigt, eine etwa erforderliche Kündigung vorzunehmen und die Forderung aus dem Wertpapier einzuziehen.
+(2) Ist die Forderung aus dem verpfändeten Papier bereits fällig, so kann der Pfandgläubiger diese auch dann einziehen, wenn die gesicherte Forderung noch nicht fällig ist. In diesem Fall erwirbt der Pfandgläubiger ein Pfandrecht an der erhaltenen Leistung. Besteht die Leistung in Geld, so hat der Pfandgläubiger den erhaltenen Betrag nach den Bestimmungen über die Anlegung von Mündelgeld zu veranlagen.
 
 ## § 467
 <!-- {"label":"§ 467","id":"NOR12018194","since":"1812-01-01"} -->
@@ -4458,15 +4504,28 @@ Erfordernisse eines gültigen Vertrages:
 § 904. Ist keine gewisse Zeit für die Erfüllung des Vertrages bestimmt worden; so kann sie sogleich, nähmlich ohne unnöthigen Aufschub, gefordert werden. Hat der Verpflichtete die Erfüllungszeit seiner Willkühr vorbehalten; so muß man entweder seinen Tod abwarten, und sich an die Erben halten; oder, wenn es um eine bloß persönliche, nicht vererbliche, Pflicht zu thun ist, die Erfüllungszeit von dem Richter nach Billigkeit festsetzen lassen. Letzteres findet auch dann Statt, wenn der Verpflichtete die Erfüllung, nach Möglichkeit, oder Thunlichkeit versprochen hat. Uebrigens müssen die Vorschriften, welche oben (§§ 704 – 706) in Rücksicht der den letzten Anordnungen beygerückten Zeitbestimmung gegeben werden, auch hier angewendet werden.
 
 ## § 905
-<!-- {"label":"§ 905","id":"NOR12018629","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 905","id":"NOR40070120","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 § 905. (1) Kann der Erfüllungsort weder aus der Verabredung noch aus der Natur oder dem Zwecke des Geschäftes bestimmt werden, so ist an dem Orte zu leisten, wo der Schuldner zur Zeit des Vertragsabschlusses seinen Wohnsitz hatte, oder, wenn die Verbindlichkeit im Betriebe des gewerblichen oder geschäftlichen Unternehmens des Schuldners entstand, am Orte der Niederlassung. In Ansehung des Maßes, des Gewichtes und der Geldsorten ist auf den Ort der Erfüllung zu sehen.
 (2) Geldzahlungen hat der Schuldner im Zweifel auf seine Gefahr und Kosten dem Gläubiger an dessen Wohnsitz (Niederlassung) zu übermachen. Hat sich dieser nach der Entstehung der Forderung geändert, so trägt der Gläubiger die dadurch bewirkte Erhöhung der Gefahr und der Kosten.
+3) Aus der Übernahme der Kosten der Versendung durch den Schuldner allein folgt noch nicht, dass der Ort, an den die Versendung zu erfolgen hat, für den Schuldner als Erfüllungsort zu gelten hat.
+
+## § 905a
+<!-- {"label":"§ 905a","id":"NOR40070121","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 905a. (1) Ist eine in ausländischer Währung ausgedrückte Geldschuld im Inland zu zahlen, so kann die Zahlung in inländischer Währung erfolgen, es sei denn, dass die Zahlung in ausländischer Währung ausdrücklich bedungen worden ist.
+(2) Die Umrechnung erfolgt nach dem zur Zeit der Zahlung am Zahlungsort maßgeblichen Kurswert. Wenn der Schuldner die Zahlung verzögert, hat der Gläubiger die Wahl zwischen dem bei Fälligkeit und dem zur Zeit der Zahlung maßgeblichen Kurswert.
+
+## § 905b
+<!-- {"label":"§ 905b","id":"NOR40070122","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 905b. Wird eine nur der Gattung nach bestimmte Sache geschuldet, so ist diese in mittlerer Art und Güte zu leisten.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR12018630","since":"1812-01-01"} -->
+<!-- {"label":"§ 906","id":"NOR40070123","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 906. Kann das Versprechen auf mehrere Arten erfüllet werden; so hat der Verpflichtete die Wahl; er kann aber von der einmahl getroffenen Wahl für sich allein nicht abgehen.
+§ 906. (1) Kann das Versprechen auf mehrere Arten erfüllt werden, so hat der Schuldner die Wahl. Er kann aber von der einmal getroffenen Wahl für sich allein nicht abgehen.
+(2) Hat der Gläubiger die Wahl und ist er mit ihr in Verzug, so kann der Schuldner die Wahl an Stelle des Gläubigers treffen oder nach den §§ 918 und 919 vorgehen. Wenn er die Wahl an Stelle des Gläubigers trifft, hat er diesen davon zu verständigen und ihm zugleich eine angemessene Frist zur Vornahme einer anderen Wahl zu setzen. Trifft der Gläubiger keine solche Wahl, so ist die Wahl des Schuldners maßgebend. In jedem Fall gebührt dem Schuldner der Ersatz des Schadens.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR12018631","since":"1812-01-01"} -->
@@ -5123,6 +5182,11 @@ Von dem Darleihensvertrage.
 
 § 1018. Auch in dem Falle, daß der Gewaltgeber einen solchen Gewalthaber, der sich selbst zu verbinden unfähig ist, aufgestellt hat, sind die innerhalb der Gränzen der Vollmacht geschlossenen Geschäfte sowohl für den Gewaltgeber, als für den Dritten verbindlich.
 
+## § 1019
+<!-- {"label":"§ 1019","id":"NOR40070124","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 1019. Ist der Gewalthaber zu dem von ihm geschlossenen Geschäft nicht oder nicht ausreichend bevollmächtigt, so ist er, wenn der Gewaltgeber weder das Geschäft genehmigt noch sich den aus dem Geschäft entstandenen Vorteil zuwendet (§ 1016), dem anderen Teil zum Ersatz des Schadens verpflichtet, den dieser im Vertrauen auf die Vertretungsmacht erleidet. Der Gewalthaber haftet jedoch nicht über den Betrag des Interesses hinaus, das der andere Teil an der Wirksamkeit des Vertrages hat.
+
 ## § 1020
 <!-- {"label":"§ 1020","id":"NOR12018749","since":"1812-01-01"} -->
 
@@ -5175,9 +5239,10 @@ Von dem Darleihensvertrage.
 § 1028. Die Rechte solcher Geschäftsführer sind vorzüglich aus der Urkunde ihrer Bestellung, dergleichen unter Handelsleuten das ordentlich kundgemachte Befugniß der Unterzeichnung (Firma) ist, zu beurtheilen.
 
 ## § 1029
-<!-- {"label":"§ 1029","id":"NOR12018758","since":"1812-01-01"} -->
+<!-- {"label":"§ 1029","id":"NOR40070125","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§1029. Ist die Vollmacht nicht schriftlich gegeben worden; so wird ihr Umfang aus dem Gegenstande, und aus der Natur des Geschäftes beurtheilet. Wer einem Andern eine Verwaltung anvertraut hat, von dem wird vermuthet, daß er ihm auch die Macht eingeräumt habe, alles dasjenige zu thun, was die Verwaltung selbst erfordert und was gewöhnlich damit verbunden ist. (§. 1009).
+§ 1029. (1) Ist die Vollmacht nicht schriftlich gegeben worden; so wird ihr Umfang aus dem Gegenstande, und aus der Natur des Geschäftes beurtheilet. Wer einem Andern eine Verwaltung anvertraut hat, von dem wird vermuthet, daß er ihm auch die Macht eingeräumt habe, alles dasjenige zu thun, was die Verwaltung selbst erfordert und was gewöhnlich damit verbunden ist (§. 1009).
+(2) Der Überbringer einer Quittung gilt als ermächtigt, die Leistung zu empfangen, sofern nicht dem Leistenden bekannte Umstände der Annahme einer solchen Ermächtigung entgegenstehen.
 
 ## § 1030
 <!-- {"label":"§ 1030","id":"NOR12018759","since":"1812-01-01"} -->
@@ -5371,6 +5436,16 @@ Von dem Darleihensvertrage.
 
 § 1063. Wird die Sache dem Käufer von dem Verkäufer ohne das Kaufgeld zu erhalten, übergeben; so ist die Sache auf Borg verkauft, und das Eigenthum derselben geht gleich auf den Käufer über.
 
+## § 1063a
+<!-- {"label":"§ 1063a","id":"NOR40070126","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 1063a. Die Kosten der Übergabe der verkauften Ware, insbesondere die Kosten des Messens und des Wägens, fallen dem Verkäufer zur Last, die Kosten der Abnahme und der Versendung der Sache an einen anderen Ort als den Erfüllungsort aber dem Käufer.
+
+## § 1063b
+<!-- {"label":"§ 1063b","id":"NOR40070127","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 1063b. Wenn dem Käufer beim Kauf einer beweglichen Sache die nähere Bestimmung der Form, des Maßes oder ähnlicher Verhältnisse vorbehalten ist, ist er verpflichtet, die vorbehaltene Bestimmung zu treffen. Im Übrigen gilt § 906 Abs. 2 sinngemäß.
+
 ## § 1064
 <!-- {"label":"§ 1064","id":"NOR12018793","since":"1812-01-01"} -->
 
@@ -5470,9 +5545,9 @@ Von dem Darleihensvertrage.
 § 1081. Ist die Sache zum Zwecke der Besichtigung oder Probe bereits übergeben, so gilt Stillschweigen des Käufers bis nach Ablauf der Probezeit als Genehmigung.
 
 ## § 1082
-<!-- {"label":"§ 1082","id":"NOR12018811","since":"1812-01-01"} -->
+<!-- {"label":"§ 1082","id":"NOR40070128","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§1082. Ist die Probezeit durch Verabredung nicht bestimmt worden, so wird sie bey beweglichen Sachen auf drey Tage, bey unbeweglichen aber auf ein Jahr angenommen.
+§ 1082. Ist bei einem Kauf auf Probe keine Probezeit vereinbart worden, so kann der Verkäufer dem Käufer eine angemessene Frist als Probezeit setzen.
 
 ## § 1083
 <!-- {"label":"§ 1083","id":"NOR12018812","since":"1812-01-01"} -->
@@ -5920,6 +5995,14 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 
 § 1170a. (1) Ist dem Vertrage ein Kostenvoranschlag unter ausdrücklicher Gewährleistung für seine Richtigkeit zugrunde gelegt, so kann der Unternehmer auch bei unvorhergesehener Größe oder Kostspieligkeit der veranschlagten Arbeiten keine Erhöhung des Entgelts fordern.
 (2) Ist ein Voranschlag ohne Gewährleistung zugrunde gelegt und erweist sich eine beträchtliche Überschreitung als unvermeidlich, so kann der Besteller unter angemessener Vergütung der vom Unternehmer geleisteten Arbeit vom Vertrage zurücktreten. Sobald sich eine solche Überschreitung als unvermeidlich herausstellt, hat der Unternehmer dies dem Besteller unverzüglich anzuzeigen, widrigenfalls er jeden Anspruch wegen der Mehrarbeiten verliert.
+
+## § 1170b
+<!-- {"label":"§ 1170b","id":"NOR40070129","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Sicherstellung bei Bauverträgen**
+§ 1170b. (1) Der Unternehmer eines Bauwerks, einer Außenanlage zu einem Bauwerk oder eines Teils hievon kann vom Besteller ab Vertragsabschluss für das noch ausstehende Entgelt eine Sicherstellung bis zur Höhe eines Fünftels des vereinbarten Entgelts, bei Verträgen, die innerhalb von drei Monaten zu erfüllen sind, aber bis zur Höhe von zwei Fünfteln des vereinbarten Entgelts, verlangen. Dieses Recht kann nicht abbedungen werden. Als Sicherstellung können Bargeld, Bareinlagen, Sparbücher, Bankgarantien oder Versicherungen dienen. Die Kosten der Sicherstellung hat der Sicherungsnehmer zu tragen, soweit sie pro Jahr zwei von Hundert der Sicherungssumme nicht übersteigen. Die Kostentragungspflicht entfällt, wenn die Sicherheit nur mehr wegen Einwendungen des Bestellers gegen den Entgeltanspruch aufrechterhalten werden muss und die Einwendungen sich als unbegründet erweisen.
+(2) Sicherstellungen nach Abs. 1 sind binnen angemessener, vom Unternehmer festzusetzender Frist zu leisten. Kommt der Besteller dem Verlangen des Unternehmers auf Leistung einer Sicherstellung nicht, nicht ausreichend oder nicht rechtzeitig nach, so kann der Unternehmer seine Leistung verweigern und unter Setzung einer angemessenen Nachfrist die Vertragsaufhebung erklären (§ 1168 Abs. 2).
+(3) Abs. 1 und 2 gelten nicht, wenn der Werkbesteller eine juristische Person des öffentlichen Rechts oder ein Verbraucher im Sinne des § 1 Abs. 1 Z 2 und Abs. 3 KSchG ist.
 
 ## § 1171
 <!-- {"label":"§ 1171","id":"NOR12018913","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -6821,13 +6904,12 @@ Absonderung des Vermögens in dem Falle:
 § 1332a. Wird ein Tier verletzt, so gebühren die tatsächlich aufgewendeten Kosten der Heilung oder der versuchten Heilung auch dann, wenn sie den Wert des Tieres übersteigen, soweit auch ein verständiger Tierhalter in der Lage des Geschädigten diese Kosten aufgewendet hätte.
 
 ## § 1333
-<!-- {"label":"§ 1333","id":"NOR40034175","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
+<!-- {"label":"§ 1333","id":"NOR40070130","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Besonders durch die Verzögerung der Zahlung.
+**Besonders durch die Verzögerung der Zahlung.**
 **Gesetzliche Zinsen und weitere Schäden**
-§1333. (1) Der Schaden, den der Schuldner seinem Gläubiger durch die Verzögerung der Zahlung einer Geldforderung zugefügt hat, wird durch die gesetzlichen Zinsen (§1000 Abs.1) vergütet.
-(2) Bei der Verzögerung der Zahlung von Geldforderungen zwischen Unternehmern aus unternehmerischen Geschäften beträgt der gesetzliche Zinssatz acht Prozentpunkte über dem Basiszinssatz. Dabei ist der Basiszinssatz, der am letzten Kalendertag eines Halbjahres gilt, für das nächste Halbjahr maßgebend.
-(3) Der Gläubiger kann außer den gesetzlichen Zinsen auch den Ersatz anderer, vom Schuldner verschuldeter und ihm erwachsener Schäden geltend machen, insbesondere die notwendigen Kosten zweckentsprechender außergerichtlicher Betreibungs- oder Einbringungsmaßnahmen, soweit diese in einem angemessenen Verhältnis zur betriebenen Forderung stehen.
+§ 1333. (1) Der Schaden, den der Schuldner seinem Gläubiger durch die Verzögerung der Zahlung einer Geldforderung zugefügt hat, wird durch die gesetzlichen Zinsen (§ 1000 Abs. 1) vergütet.
+(2) Der Gläubiger kann außer den gesetzlichen Zinsen auch den Ersatz anderer, vom Schuldner verschuldeter und ihm erwachsener Schäden geltend machen, insbesondere die notwendigen Kosten zweckentsprechender außergerichtlicher Betreibungs- oder Einbringungsmaßnahmen, soweit diese in einem angemessenen Verhältnis zur betriebenen Forderung stehen.
 
 ## § 1334
 <!-- {"label":"§ 1334","id":"NOR40034177","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
@@ -6835,16 +6917,17 @@ Besonders durch die Verzögerung der Zahlung.
 § 1334. Eine Verzögerung fällt einem Schuldner zur Last, wenn er den durch Gesetz oder Vertrag bestimmten Zahlungstag nicht einhält. Sofern die Parteien nicht anderes vereinbart haben, hat der Schuldner seine Leistung bei vertragsgemäßer Erbringung der Gegenleistung ohne unnötigen Aufschub nach der Erfüllung durch den Gläubiger oder, wenn die Parteien ein solches Verfahren vereinbart haben, nach der Abnahme oder Überprüfung der Leistung des Gläubigers oder, wenn die Forderung der Höhe nach noch nicht feststeht, nach dem Eingang der Rechnung oder einer gleichwertigen Zahlungsaufforderung zu erbringen. Ist die Zahlungszeit sonst nicht bestimmt, so trägt der Schuldner die Folgen der Zahlungsverzögerung, wenn er sich nach dem Tag der gerichtlichen oder außergerichtlichen Einmahnung nicht mit dem Gläubiger abgefunden hat.
 
 ## § 1335
-<!-- {"label":"§ 1335","id":"NOR40034178","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
+<!-- {"label":"§ 1335","id":"NOR40070131","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§1335. Hat der Gläubiger die Zinsen ohne gerichtliche Einmahnung bis auf den Betrag der Hauptschuld steigen lassen, so erlischt das Recht, vom Kapital weitere Zinsen zu fordern, sofern es sich nicht um Geldforderungen gegen einen Unternehmer aus unternehmerischen Geschäften handelt. Vom Tag der Streitanhängigkeit an können jedoch neuerdings Zinsen verlangt werden.
+§ 1335. Hat der Gläubiger die Zinsen ohne gerichtliche Einmahnung bis auf den Betrag der Hauptschuld steigen lassen, so erlischt das Recht, vom Kapital weitere Zinsen zu fordern. Vom Tag der Streitanhängigkeit an können jedoch neuerdings Zinsen verlangt werden.
 
 ## § 1336
-<!-- {"label":"§ 1336","id":"NOR12019081","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1336","id":"NOR40070132","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Bedingung des Vergütungsvertrages (Conventional-Strafe).**
-§1336. (1) Die vertragschließenden Teile können eine besondere Übereinkunft treffen, daß auf den Fall des entweder gar nicht oder nicht auf gehörige Art oder zu spät erfüllten Versprechens anstatt des zu vergütenden Nachteiles ein bestimmter Geld- oder anderer Betrag entrichtet werden solle (§912). Der Schuldner erlangt mangels besonderer Vereinbarung nicht das Recht, sich durch Bezahlung des Vergütungsbetrages von der Erfüllung zu befreien. Wurde die Konventionalstrafe für die Nichteinhaltung der Erfüllungszeit oder des Erfüllungsortes versprochen, so kann sie neben der Erfüllung gefordert werden.
+§ 1336. (1) Die vertragschließenden Teile können eine besondere Übereinkunft treffen, daß auf den Fall des entweder gar nicht oder nicht auf gehörige Art oder zu spät erfüllten Versprechens ein bestimmter Geld- oder anderer Betrag entrichtet werden solle (§ 912). Der Schuldner erlangt mangels besonderer Vereinbarung nicht das Recht, sich durch Bezahlung des Vergütungsbetrages von der Erfüllung zu befreien. Wurde die Konventionalstrafe für die Nichteinhaltung der Erfüllungszeit oder des Erfüllungsortes versprochen, so kann sie neben der Erfüllung gefordert werden.
 (2) In allen Fällen ist der Vergütungsbetrag, wenn er vom Schuldner als übermäßig erwiesen wird, von dem Richter, allenfalls nach Einvernehmung von Sachverständigen, zu mäßigen.
+(3) Der Gläubiger kann neben einer Konventionalstrafe den Ersatz eines diese übersteigenden Schadens geltend machen. Ist der Schuldner ein Verbraucher im Sinne des § 1 Abs. 1 Z 2 und Abs. 3 KSchG, so muss dies im Einzelnen ausgehandelt werden.
 
 ## § 1337
 <!-- {"label":"§ 1337","id":"NOR12019082","since":"1812-01-01"} -->
@@ -7178,13 +7261,12 @@ Besonders durch die Verzögerung der Zahlung.
 § 1396. Dieses kann der Schuldner nicht mehr, so bald ihm der Uebernehmer bekannt gemacht worden ist; allein es bleibt ihm das Recht, seine Einwendungen gegen die Forderung anzubringen. Hat er die Forderung gegen den redlichen Uebernehmer für richtig erkannt; so ist er verbunden, denselben als seinen Gläubiger zu befriedigen.
 
 ## § 1396a
-<!-- {"label":"§ 1396a","id":"NOR40065248","since":"2005-06-01","amended_by":"BGBl. I Nr. 51/2005"} -->
+<!-- {"label":"§ 1396a","id":"NOR40070133","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Zessionsverbot**
-§1396a. (1) Eine Vereinbarung, dass eine Geldforderung zwischen Unternehmern aus unternehmerischen Geschäften nicht abgetreten werden darf (Zessionsverbot), ist nur verbindlich, wenn sie im Einzelnen ausgehandelt worden ist und den Gläubiger unter Berücksichtigung aller Umstände des Falles nicht gröblich benachteiligt. Auch ein solches Zessionsverbot steht der Wirksamkeit einer Abtretung aber nicht entgegen; sobald die Abtretung und der Übernehmer dem Schuldner bekannt gemacht worden sind, kann dieser nicht mehr mit schuldbefreiender Wirkung an den Überträger leisten, es sei denn, dass ihm dabei nur leichte Fahrlässigkeit zur Last fällt.
+§ 1396a. (1) Eine Vereinbarung, dass eine Geldforderung zwischen Unternehmern aus unternehmerischen Geschäften nicht abgetreten werden darf (Zessionsverbot), ist nur verbindlich, wenn sie im Einzelnen ausgehandelt worden ist und den Gläubiger unter Berücksichtigung aller Umstände des Falles nicht gröblich benachteiligt. Auch ein solches Zessionsverbot steht der Wirksamkeit einer Abtretung aber nicht entgegen; sobald die Abtretung und der Übernehmer dem Schuldner bekannt gemacht worden sind, kann dieser nicht mehr mit schuldbefreiender Wirkung an den Überträger leisten, es sei denn, dass ihm dabei nur leichte Fahrlässigkeit zur Last fällt.
 (2) Rechte des Schuldners gegen den Überträger wegen der Verletzung eines verbindlichen Zessionsverbots bleiben unberührt, sie können aber gegen die Forderung nicht eingewendet werden. Der Übernehmer haftet dem Schuldner nicht allein deshalb, weil er das Zessionsverbot gekannt hat.
-(3) Eine für den Fall der Verletzung eines verbindlichen Zessionsverbots vereinbarte Konventionalstrafe kann vom Richter auch dann nach §1336 Abs.2 gemäßigt werden, wenn sie von einem Kaufmann im Betriebe seines Handelsgewerbes versprochen wurde.
-(4) Die Abs.1 bis 3 gelten nicht für Zessionsverbote, die zwischen einer juristischen Person des öffentlichen Rechts oder einer von dieser gegründeten Einrichtung und einem Förderungswerber vereinbart werden.
+(3) Die Abs. 1 und 2 gelten nicht für Zessionsverbote, die zwischen einer juristischen Person des öffentlichen Rechts oder einer von dieser gegründeten Einrichtung und einem Förderungswerber vereinbart werden.
 
 ## § 1397
 <!-- {"label":"§ 1397","id":"NOR12019142","since":"1812-01-01"} -->
@@ -7982,32 +8064,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 § 9. (Anm.: Art. XVIII) Von § 146c ABGB abweichende Regelungen über die Handlungsfähigkeit minderjähriger Kinder in besonderen Vorschriften bleiben unberührt.
 
 ## Art. 32
-<!-- {"label":"Art. 32","id":"NOR12160349","since":"1998-01-01"} -->
+<!-- {"label":"Art. 32","id":"NOR40070134","since":"2007-01-01"} -->
 
 **Artikel XXXII**
-**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
-**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 389, 390, 391 und 970a ABGB, JGS Nr. 946/1811)**
-- 1. (Anm.: Inkrafttretensbestimmung)
-- 2. (Anm.: Außerkrafttretensbestimmung)
-- 3. Der Art. I Z 1 bis 3 (§§ 389, 390 und 391 ABGB) gilt für Sachen, die nach dem 31. Dezember 1997 gefunden worden sind.
-- 4. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 5. Die Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz),
-X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaftpflichtgesetz) und XX (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 1998 ereignet haben.
-- 6. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 7. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 8. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 9. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 10. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 11. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 12. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 13. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 14. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 15. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 16. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 17. (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 18. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 19. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 20. (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 120/2005, zu den §§ 367, 368, 456, 460a, 466a bis 466e, 905 bis 906, 1019, 1029, 1063a, 1063b, 1082, 1170b, 1333, 1335, 1336 und 1396a, JGS Nr. 946/1811)**
+Soweit in diesem Bundesgesetz keine besonderen Regelungen getroffen werden, gilt:
+(1) § 367, § 368, § 456, § 460a, §§ 466a bis 466e, § 905, § 905a, § 905b, § 906, § 1019, § 1029, § 1063a, § 1063b, § 1082, § 1170b, § 1333, § 1335, § 1336 und § 1396a ABGB in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, sind auf nach dem 31. Dezember 2006 abgeschlossene Rechtsgeschäfte anzuwenden. Auf davor abgeschlossene Rechtsgeschäfte sind die bisher geltenden Bestimmungen weiter anzuwenden.
+(2) (Anm.: betrifft die Jurisdiktionsnorm)
 
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160116","since":"1989-08-01"} -->

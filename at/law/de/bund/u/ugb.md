@@ -13,805 +13,945 @@ language_status: "official"
 # Unternehmensgesetzbuch
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12038567","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40069773","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Erstes Buch.
-Handelsstand.
-**Erster Abschnitt.**
-**Kaufleute.**
-§ 1. (1) Kaufmann im Sinne dieses Gesetzbuchs ist, wer ein Handelsgewerbe betreibt.
-(2) Als Handelsgewerbe gilt jeder Gewerbebetrieb, der eine der nachstehend bezeichneten Arten von Geschäften zum Gegenstande hat:
-- 1. die Anschaffung und Weiterveräußerung von beweglichen Sachen (Waren) oder Wertpapieren, ohne Unterschied, ob die Waren unverändert oder nach einer Bearbeitung weiter veräußert werden;
-- 2. die Übernahme der Bearbeitung oder Verarbeitung von Waren für Andere, sofern der Betrieb über den Umfang des Handwerks hinausgeht;
-- 3. die Übernahme von Versicherungen gegen Prämie;
-- 4. die Bankier- und Geldwechslergeschäfte;
-- 5. die Übernahme der Beförderung von Gütern oder Reisenden zur See, die Geschäfte der Frachtführer oder der zur Beförderung von Personen zu Lande oder auf Binnengewässern bestimmten Anstalten sowie die Geschäfte der Schleppschiffahrtsunternehmer;
-- 6. die Geschäfte der Kommissionäre, der Spediteure oder der Lagerhalter;
-- 7. die Geschäfte der Handelsvertreter oder der Handelsmakler;
-- 8. die Verlagsgeschäfte sowie die sonstigen Geschäfte des Buch- oder Kunsthandels;
-- 9. die Geschäfte der Druckereien, sofern ihr Vertrieb über den Umfang des Handwerks hinausgeht.
+**Erstes Buch**
+**Allgemeine Bestimmungen**
+**Erster Abschnitt**
+**Begriffe und Anwendungsbereich**
+**Unternehmer und Unternehmen**
+§ 1. (1) Unternehmer ist, wer ein Unternehmen betreibt.
+(2) Ein Unternehmen ist jede auf Dauer angelegte Organisation selbständiger wirtschaftlicher Tätigkeit, mag sie auch nicht auf Gewinn gerichtet sein.
+(3) Soweit in der Folge der Begriff des Unternehmers verwendet wird, erfasst er Unternehmerinnen und Unternehmer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12021534","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 2","id":"NOR40069774","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 2. Ein gewerbliches Unternehmen, das nach Art und Umfang einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, gilt, auch wenn die Voraussetzungen des § 1 Abs. 2 nicht vorliegen, als Handelsgewerbe im Sinne dieses Gesetzbuchs, sofern die Firma des Unternehmers in das Firmenbuch eingetragen worden ist. Der Unternehmer ist verpflichtet, die Eintragung nach den für die Eintragung kaufmännischer Firmen geltenden Vorschriften herbeizuführen.
+**Unternehmer kraft Rechtsform**
+§ 2. Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften, Versicherungsvereine auf Gegenseitigkeit, Sparkassen, Europäische wirtschaftliche Interessenvereinigungen (EWIV), Europäische Gesellschaften (SE) und Europäische Genossenschaften (SCE) sind Unternehmer kraft Rechtsform.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12021535","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 3","id":"NOR40069775","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 3. (1) Auf den Betrieb der Land- und Forstwirtschaft finden die Vorschriften der §§ 1, 2 keine Anwendung.
-(2) Ist mit dem Betriebe der Land- oder Forstwirtschaft ein Unternehmen verbunden, das nur ein Nebengewerbe des land- oder forstwirtschaftlichen Betriebs darstellt, so findet auf dieses der § 2 mit der Maßgabe Anwendung, daß der Unternehmer berechtigt, aber nicht verpflichtet ist, die Eintragung in das Firmenbuch herbeizuführen; werden in dem Nebengewerbe Geschäfte der im § 1 bezeichneten Art geschlossen, so gilt der Betrieb dessenungeachtet nur dann als Handelsgewerbe, wenn der Unternehmer von der Befugnis, seine Firma gemäß § 2 in das Firmenbuch eintragen zu lassen, Gebrauch gemacht hat. Ist die Eintragung erfolgt, so findet eine Löschung der Firma nur nach den allgemeinen Vorschriften statt, welche für die Löschung kaufmännischer Firmen gelten.
+**Unternehmer kraft Eintragung**
+§ 3. Personen, die zu Unrecht ins Firmenbuch eingetragen sind und unter ihrer Firma handeln, gelten als Unternehmer kraft Eintragung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12021536","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 4","id":"NOR40069776","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 4. (1) Die Vorschriften über die Firma, die Prokura und die Rechnungslegung sind auf Personen nicht anzuwenden, deren Gewerbebetrieb nach Art oder Umfang einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb nicht erfordert.
-(2) Durch eine Vereinigung zum Betrieb eines Gewerbes, auf welches die bezeichneten Vorschriften keine Anwendung finden, kann eine offene Handelsgesellschaft oder eine Kommanditgesellschaft nicht begründet werden.
+**Anwendungsbereich des Ersten Buches, Wahlmöglichkeit**
+§ 4. (1) Das Erste Buch ist auf Unternehmer im Sinn der §§ 1 bis 3 anzuwenden.
+(2) Angehörige der freien Berufe sind von der Anwendung der folgenden Abschnitte des Ersten Buches ausgenommen. Sie können sich jedoch durch Eintragung in das Firmenbuch freiwillig dem Ersten Buch unterstellen, sofern dem keine berufsrechtlichen Sonderbestimmungen entgegenstehen.
+(3) Auch Land- und Forstwirte sind von der Anwendung der folgenden Abschnitte des Ersten Buches ausgenommen. Sie können sich mit ihrem Unternehmen oder mit einem zu ihrer Land- oder Forstwirtschaft zählenden Nebengewerbe in das Firmenbuch eintragen lassen und damit ebenfalls freiwillig dem Ersten Buch unterstellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12021537","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 5","id":"NOR40069777","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 5. Ist eine Firma im Firmenbuch eingetragen, so kann gegenüber demjenigen, welcher sich auf die Eintragung beruft, nicht geltend gemacht werden, daß das unter der Firma betriebene Gewerbe kein Handelsgewerbe sei oder daß es zu den im § 4 Abs. 1 bezeichneten Betrieben gehöre.
+**Anwendungsbereich der weiteren Bücher**
+§ 5. Der Anwendungsbereich des Zweiten Buches ergibt sich für offene Gesellschaften aus § 105, für Kommanditgesellschaften aus § 161 und für stille Gesellschaften aus § 179. Der Anwendungsbereich des Dritten Buches ergibt sich aus § 189, der des Vierten Buches aus § 343, der des Fünften Buches aus den §§ 1 bis 3.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12021538","since":"1939-03-01"} -->
+<!-- {"label":"§ 6","id":"NOR40069778","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 6. (1) Die in Betreff der Kaufleute gegebenen Vorschriften finden auch auf die Handelsgesellschaften Anwendung.
-(2) Die Rechte und Pflichten eines Vereins, dem das Gesetz ohne Rücksicht auf den Gegenstand des Unternehmens die Eigenschaft eines Kaufmanns beilegt, werden durch die Vorschrift des § 4 Abs. 1 nicht berührt.
+**Öffentlichrechtliche Bestimmungen**
+§ 6. Durch Vorschriften des öffentlichen Rechtes, nach denen die Befugnis zur unternehmerischen Tätigkeit ausgeschlossen oder von gewissen Voraussetzungen abhängig gemacht ist, wird die Anwendung dieses Gesetzbuchs nicht berührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12021539","since":"1939-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR40069779","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 7. Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum Gewerbebetrieb ausgeschlossen oder von gewissen Voraussetzungen abhängig gemacht ist, wird die Anwendung der die Kaufleute betreffenden Vorschriften dieses Gesetzbuchs nicht berührt.
+**Zweiter Abschnitt**
+**Firmenbuch**
+**Führung des Firmenbuchs**
+§ 7. Das Firmenbuch wird von den Gerichten geführt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12021540","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 8","id":"NOR40069780","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Zweiter Abschnitt.
-Firmenbuch.
-§ 8. Das Firmenbuch wird von den Gerichten geführt.
+**Eintragung**
+§ 8. (1) Unternehmerisch tätige natürliche Personen, die nach § 189 der Pflicht zur Rechnungslegung unterliegen, sind verpflichtet, sich in das Firmenbuch eintragen zu lassen. Andere Einzelunternehmer sind dazu berechtigt. Eine freiwillige Eintragung ist auf Antrag wieder zu löschen.
+(2) Die Eintragung von Unternehmern kraft Rechtsform, offenen Gesellschaften, Kommanditgesellschaften und anderen Rechtsträgern wird in den für sie geltenden Sonderbestimmungen geregelt.
+(3) Betreiben mehrere Personen ein Unternehmen in der Rechtsform einer Gesellschaft bürgerlichen Rechts (§§ 1175 ff. ABGB) und überschreitet die Gesellschaft den Schwellenwert des § 189, so sind sie zur Eintragung der Gesellschaft als offene Gesellschaft oder als Kommanditgesellschaft verpflichtet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12021541","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 9","id":"NOR40069781","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Das Firmenbuch betreffende Einsichtnahmen, Auszüge und Bestätigungen**
 § 9. (1) Zur Einsicht in das Hauptbuch und in die zur Urkundensammlung eingereichten Schriftstücke ist jedermann befugt.
 (2) Von den Eintragungen im Hauptbuch und den zur Urkundensammlung eingereichten Schriftstücken können Auszüge (Ausdrucke) gefordert werden. Der Auszug ist zu beglaubigen, sofern nicht auf die Beglaubigung verzichtet wird.
-(3) Der Nachweis, wer der Inhaber einer in das Firmenbuch eingetragenen Firma eines Einzelkaufmannes ist, kann Behörden gegenüber durch ein Zeugnis des Gerichts über die Eintragung geführt werden. Das gleiche gilt von dem Nachweis der Befugnis zur Vertretung eines Einzelkaufmanns oder einer Handelsgesellschaft.
-(4) Das Gericht hat auf Verlangen eine Bescheinigung darüber zu erteilen, daß bezüglich des Gegenstandes einer Eintragung weitere Eintragungen nicht vorhanden sind oder daß eine bestimmte Eintragung nicht erfolgt ist.
+(3) Soweit dies nicht durch Auszüge aus dem Firmenbuch ersichtlich ist, kann der Nachweis, wer der Inhaber einer in das Firmenbuch eingetragenen Firma ist, Behörden gegenüber durch eine Bestätigung des Gerichts über die Eintragung geführt werden. Das Gleiche gilt vom Nachweis der Befugnis zu im Firmenbuch eingetragenen Vertretungen sowie davon, dass bezüglich des Gegenstandes einer Eintragung weitere Eintragungen nicht vorhanden sind oder dass eine bestimmte Eintragung nicht erfolgt ist.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40013455","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40069782","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 10. (1) Eintragungen im Firmenbuch und sonstige vom Firmenbuchgericht vorzunehmende Veröffentlichungen sind in der Ediktsdatei (§ 89j GOG) und im “Amtsblatt zur Wiener Zeitung” bekannt zu machen. Soweit nicht das Gesetz etwas anderes vorschreibt, werden die Eintragungen ihrem ganzen Inhalt nach veröffentlicht. Mit dem im § 89j Abs. 1 letzter Satz GOG genannten Zeitpunkt gilt die Bekanntmachung als vorgenommen; die Bekanntmachung muss zumindest einen Monat lang abfragbar bleiben.
-(2) Die Veröffentlichungen im “Amtsblatt zur Wiener Zeitung” sind tunlichst innerhalb eines Zeitraumes von zwei Monaten nach Erteilung der Druckgenehmigung in leicht lesbarer Schrift vorzunehmen; sie können in einer Beilage zum Blatt zusammengefasst werden. Der betroffene Rechtsträger hat das Entgelt für die Veröffentlichung an die Wiener Zeitung GmbH zu bezahlen. Der Bundeskanzler hat durch Verordnung Höchstsätze für diese Entgelte festzusetzen. Diese Höchstsätze müssen sich an marktüblichen Einschaltungskosten orientieren.
+**Veröffentlichungen**
+§ 10. (1) Eintragungen im Firmenbuch und sonstige vom Firmenbuchgericht vorzunehmende Veröffentlichungen sind in der Ediktsdatei (§ 89j GOG) und im „Amtsblatt zur Wiener Zeitung“ bekannt zu machen. Soweit nicht das Gesetz etwas anderes vorschreibt, werden die Eintragungen ihrem ganzen Inhalt nach veröffentlicht. Mit dem im § 89j Abs. 1 letzter Satz GOG genannten Zeitpunkt gilt die Bekanntmachung als vorgenommen; die Bekanntmachung muss zumindest einen Monat lang abfragbar bleiben.
+(2) Die Veröffentlichungen im „Amtsblatt zur Wiener Zeitung“ sind tunlichst innerhalb eines Zeitraumes von zwei Monaten nach Erteilung der Druckgenehmigung in leicht lesbarer Schrift vorzunehmen; sie können in einer Beilage zum Blatt zusammengefasst werden. Der betroffene Rechtsträger hat das Entgelt für die Veröffentlichung an die Wiener Zeitung GmbH zu bezahlen. Der Bundeskanzler hat durch Verordnung Höchstsätze für diese Entgelte festzusetzen. Diese Höchstsätze müssen sich an marktüblichen Einschaltungskosten orientieren.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40069783","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Anmeldungen**
+§ 11. (1) Die Anmeldungen zur Eintragung in das Firmenbuch sowie die zur Aufbewahrung bei Gericht bestimmten Zeichnungen von Unterschriften sind in der Regel schriftlich in öffentlich beglaubigter Form einzureichen.
+(2) Die gleiche Form ist für eine Vollmacht zur Anmeldung erforderlich. Rechtsnachfolger eines Beteiligten haben die Rechtsnachfolge soweit tunlich durch öffentliche Urkunden nachzuweisen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12021544","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
-
-§ 12. (1) Die Anmeldungen zur Eintragung in das Firmenbuch sowie die zur Aufbewahrung bei dem Gerichte bestimmten Zeichnungen von Unterschriften sind persönlich bei dem Gerichte zu bewirken oder in öffentlich beglaubigter Form einzureichen.
-(2) Die gleiche Form ist für eine Vollmacht zur Anmeldung erforderlich. Rechtsnachfolger eines Betheiligten haben die Rechtsnachfolge soweit thunlich durch öffentliche Urkunden nachzuweisen.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12038621","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40069784","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Inländische Zweigniederlassungen ausländischer Rechtsträger**
-§ 13. (1) Liegt die Hauptniederlassung oder der Sitz eines Rechtsträgers im Ausland, so ist der Rechtsträger in das Firmenbuch einzutragen, wenn er im Inland eine Zweigniederlassung hat.
+§ 12. (1) Liegt die Hauptniederlassung oder der Sitz eines Rechtsträgers im Ausland, so ist der Rechtsträger in das Firmenbuch einzutragen, wenn er im Inland eine Zweigniederlassung hat.
 (2) Bei der Anmeldung ist das Bestehen des Rechtsträgers als solchen nachzuweisen. In die Anmeldung sind die in das Firmenbuch einzutragenden Tatsachen aufzunehmen.
-(3) In das Firmenbuch einzutragen sind die Angaben gemäß § 3 FBG sowie die für einen Rechtsträger im FBG vorgesehenen besonderen Eintragungen. Weiters sind in das Firmenbuch die Tätigkeit der Zweigniederlassung, das Personalstatut des Rechtsträgers (§§ 9, 10 IPR-Gesetz, BGBl. Nr. 304/1978), sowie - sofern das Personalstatut eine Registereintragung vorsieht - das Register, bei dem der Rechtsträger geführt wird, und die Nummer der Eintragung in dieses Register einzutragen. Personen, die nicht auf Grund des Gesetzes befugt sind, den Rechtsträger zu vertreten, sind nur dann in das Firmenbuch einzutragen, wenn sich die Vertretungsbefugnis auf die inländische Zweigniederlassung erstreckt.
+(3) In das Firmenbuch einzutragen sind die Angaben gemäß § 3 FBG sowie die für einen Rechtsträger im FBG vorgesehenen besonderen Eintragungen. Weiters sind in das Firmenbuch die Tätigkeit der Zweigniederlassung, das Personalstatut des Rechtsträgers (§§ 9, 10 IPR-Gesetz, BGBl. Nr. 304/1978), sowie sofern das Personalstatut eine Registereintragung vorsieht das Register, bei dem der Rechtsträger geführt wird, und die Nummer der Eintragung in dieses Register einzutragen. Personen, die nicht auf Grund des Gesetzes befugt sind, den Rechtsträger zu vertreten, sind nur dann in das Firmenbuch einzutragen, wenn sich die Vertretungsbefugnis auf die inländische Zweigniederlassung erstreckt.
 (4) Für die Anmeldungen, Zeichnungen, Einreichungen, Eintragungen und Bekanntmachungen gelten im übrigen, soweit nicht das ausländische Recht Abweichungen nötig macht, sinngemäß die für einen derartigen Rechtsträger bestehenden inländischen Vorschriften.
 
-## § 13a
-<!-- {"label":"§ 13a","id":"NOR12021546","since":"1991-01-01"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR40069785","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 13a. (1) Wird die Hauptniederlassung oder der Sitz eines Rechtsträgers im Inland verlegt, so ist die Verlegung beim Gericht der bisherigen Hauptniederlassung oder des bisherigen Sitzes anzumelden. Führt die Sitzverlegung zu einer Änderung der Zuständigkeit (§ 120 JN), so hat dies das Gericht der bisherigen Hauptniederlassung oder des bisherigen Sitzes dem Gericht der neuen Hauptniederlassung oder des neuen Sitzes mitzuteilen und diese Tatsache im Firmenbuch einzutragen. Der Mitteilung sind die Anmeldung sowie die bei dem bisher zuständigen Gericht aufbewahrten Akten und Urkunden (Urkundensammlung) beizufügen.
-(2) Das Gericht der neuen Hauptniederlassung oder des neuen Sitzes hat zu prüfen, ob die Hauptniederlassung oder der Sitz ordnungsgemäß verlegt und § 30 beachtet ist. Ist dies der Fall, so hat es die Verlegung sowie allenfalls mit der Anmeldung der Sitzverlegung verbundene weitere Anmeldungen einzutragen.
+**Verlegung der Hauptniederlassung oder des Sitzes**
+§ 13. (1) Wird die Hauptniederlassung oder der Sitz eines Rechtsträgers im Inland verlegt, so ist die Verlegung beim Gericht der bisherigen Hauptniederlassung oder des bisherigen Sitzes anzumelden. Führt die Sitzverlegung zu einer Änderung der Zuständigkeit (§ 120 JN), so hat dies das Gericht der bisherigen Hauptniederlassung oder des bisherigen Sitzes dem Gericht der neuen Hauptniederlassung oder des neuen Sitzes mitzuteilen und diese Tatsache im Firmenbuch einzutragen. Der Mitteilung sind die Anmeldung sowie die bei dem bisher zuständigen Gericht aufbewahrten Akten und Urkunden (Urkundensammlung) beizufügen.
+(2) Das Gericht der neuen Hauptniederlassung oder des neuen Sitzes hat zu prüfen, ob die Hauptniederlassung oder der Sitz ordnungsgemäß verlegt und § 29 beachtet ist. Ist dies der Fall, so hat es die Verlegung sowie allenfalls mit der Anmeldung der Sitzverlegung verbundene weitere Anmeldungen einzutragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12040481","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40069786","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 14. (1) Der Vorstand (Geschäftsführer) oder die Abwickler (Liquidatoren) einer Kapitalgesellschaft haben auf allen Geschäftsbriefen und Bestellscheinen, die an einen bestimmten Empfänger gerichtet sind, die Rechtsform, den Sitz und die Firmenbuchnummer der Gesellschaft, gegebenenfalls, daß sich die Gesellschaft in Liquidation befindet, sowie das Firmenbuchgericht anzugeben. Werden Angaben über das Kapital der Gesellschaft gemacht, so müssen in jedem Fall das Grund- und Stammkapital sowie bei der Aktiengesellschaft, wenn auf die Aktien der Ausgabebetrag nicht vollständig, bei der Gesellschaft mit beschränkter Haftung, wenn nicht alle in Geld zu leistenden Einlagen eingezahlt sind, der Gesamtbetrag der ausstehenden Einlagen angegeben werden.
-(2) Auf Geschäftsbriefen und Bestellscheinen, die von einer inländischen Zweigniederlassung einer Kapitalgesellschaft mit ausländischer Hauptniederlassung oder mit ausländischem Sitz benützt werden, sind außer den Angaben nach Abs. 1 die Firmenbuchnummer der Zweigniederlassung und das Firmenbuchgericht anzugeben.
-(3) Der Angaben nach Abs. 1 bedarf es nicht bei Mitteilungen oder Berichten, die im Rahmen einer bestehenden Geschäftsverbindung ergehen und für die üblicherweise Vordrucke verwendet werden, in denen lediglich die im Einzelfall erforderlichen besonderen Angaben eingefügt zu werden brauchen.
-(4) Für Bestellscheine ist Abs. 3 nicht anzuwenden.
+**Geschäftspapiere und Bestellscheine**
+§ 14. (1) In das Firmenbuch eingetragene Unternehmer haben auf allen Geschäftsbriefen und Bestellscheinen, die auf Papier oder in sonstiger Weise an einen bestimmten Empfänger gerichtet sind, sowie auf ihren Webseiten die Firma, die Rechtsform, den Sitz und die Firmenbuchnummer des Unternehmers, gegebenenfalls den Hinweis, dass sich der Unternehmer in Liquidation befindet, sowie das Firmenbuchgericht anzugeben. Bei einer offenen Gesellschaft oder Kommanditgesellschaft, bei der kein unbeschränkt haftender Gesellschafter eine natürliche Person ist, sind diese Angaben auf den Geschäftsbriefen, Bestellscheinen und Webseiten der Gesellschaft auch über die unbeschränkt haftenden Gesellschafter zu machen. Einzelunternehmer haben auch ihren Namen anzugeben, wenn er sich von der Firma unterscheidet. Genossenschaften haben auch die Art ihrer Haftung anzugeben.
+(2) Werden bei einer Kapitalgesellschaft auf Geschäftsbriefen, Bestellscheinen und Webseiten Angaben über das Kapital der Gesellschaft gemacht, so müssen in jedem Fall das Grund- und Stammkapital sowie bei der Aktiengesellschaft, wenn auf die Aktien der Ausgabebetrag nicht vollständig, bei der Gesellschaft mit beschränkter Haftung, wenn nicht alle in Geld zu leistenden Einlagen eingezahlt sind, der Gesamtbetrag der ausstehenden Einlagen angegeben werden.
+(3) Auf Geschäftsbriefen, Bestellscheinen und Webseiten, die von einer inländischen Zweigniederlassung eines Unternehmers mit ausländischer Hauptniederlassung oder mit ausländischem Sitz benützt werden, sind außer den Angaben nach Abs. 1 und 2 die Firma, die Firmenbuchnummer der Zweigniederlassung und das Firmenbuchgericht anzugeben.
+(4) Der Angaben nach Abs. 1 und 2 bedarf es nicht bei Mitteilungen oder Berichten, die im Rahmen einer bestehenden Geschäftsverbindung ergehen und für die üblicherweise Vordrucke verwendet werden, in denen lediglich die im Einzelfall erforderlichen besonderen Angaben eingefügt zu werden brauchen. Diese Regelung gilt nicht für Bestellscheine.
+(5) Wer als Unternehmer diesen Verpflichtungen nicht nachkommt, ist dazu vom Firmenbuchgericht durch eine Zwangsstrafe anzuhalten.
+§ 24 FBG findet sinngemäß Anwendung. Ist der Unternehmer keine natürliche Person, so richtet sich die Zwangsstrafe gegen die Mitglieder des vertretungsbefugten Organs, im Falle einer inländischen Zweigniederlassung eines Unternehmers mit ausländischer Hauptniederlassung oder mit ausländischem Sitz gegen die für diese vertretungsbefugten Personen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40013456","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40069787","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Publizität des Firmenbuchs**
 § 15. (1) Solange eine in das Firmenbuch einzutragende Tatsache nicht eingetragen und bekannt gemacht ist, kann sie von demjenigen, in dessen Angelegenheiten sie einzutragen war, einem Dritten nicht entgegengesetzt werden, es sei denn, daß sie diesem bekannt war.
 (2) Ist die Tatsache eingetragen und bekanntgemacht worden, so muß ein Dritter sie gegen sich gelten lassen. Dies gilt nicht bei Rechtshandlungen, die innerhalb von 15 Tagen nach der Bekanntmachung vorgenommen werden, sofern der Dritte beweist, daß er die Tatsache weder kannte noch kennen mußte.
+(3) Wer eine unrichtige Eintragung veranlasst oder eine, wenn auch nicht von ihm veranlasste, wohl aber von ihm als unrichtig erkannte oder für ihn als unrichtig erkennbare Eintragung aus Verschulden nicht löschen lässt, muss die unrichtige Eintragung dem Dritten gegenüber im Geschäftsverkehr gegen sich gelten lassen, sofern er nicht beweist, dass der Dritte nicht im Vertrauen auf die Eintragung gehandelt hat oder deren Unrichtigkeit kannte oder grob fahrlässig nicht kannte.
+(4) § 3 bleibt unberührt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12021549","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 16","id":"NOR40069788","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Gerichtliche Feststellungen**
 § 16. (1) Ist durch eine rechtskräftige oder vollstreckbare Entscheidung des Prozeßgerichts die Verpflichtung zur Mitwirkung bei einer Anmeldung zum Firmenbuch oder ein Rechtsverhältnis, bezüglich dessen eine Eintragung zu erfolgen hat, gegen einen von mehreren bei der Vornahme der Anmeldung Beteiligten festgestellt, so genügt zur Eintragung die Anmeldung der übrigen Beteiligten. Wird die Entscheidung, auf Grund deren die Eintragung erfolgt ist, aufgehoben, so ist dies auf Antrag eines der Beteiligten in das Firmenbuch einzutragen.
 (2) Ist durch eine rechtskräftige oder vollstreckbare Entscheidung des Prozeßgerichts die Vornahme einer Eintragung für unzulässig erklärt, so darf die Eintragung nicht gegen den Widerspruch desjenigen erfolgen, welcher die Entscheidung erwirkt hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12040143","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 17","id":"NOR40069789","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Dritter Abschnitt.**
-**Handelsfirma.**
-§ 17. (1) Die Firma eines Kaufmanns ist der Name, unter dem er im Handel seine Geschäfte betreibt und die Unterschrift abgibt.
-(2) Ein Kaufmann kann in Verfahren vor Gerichten oder Verwaltungsbehörden seine Firma als Parteibezeichnung führen und mit seiner Firma als Partei bezeichnet werden. Dies gilt nicht in Strafverfahren.
+**Firma.**
+**Begriff**
+§ 17. (1) Die Firma ist der in das Firmenbuch eingetragene Name eines Unternehmers, unter dem er seine Geschäfte betreibt und die Unterschrift abgibt.
+(2) Ein Unternehmer kann in Verfahren vor Gerichten oder Verwaltungsbehörden seine Firma als Parteibezeichnung führen und mit seiner Firma als Partei bezeichnet werden. Für Einzelunternehmer gilt dies nicht in Strafverfahren.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12021551","since":"1939-03-01"} -->
+<!-- {"label":"§ 18","id":"NOR40069790","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 18. (1) Ein Kaufmann, der sein Geschäft ohne Gesellschafter oder nur mit einem stillen Gesellschafter betreibt, hat seinen Familiennamen mit mindestens einem ausgeschriebenen Vornamen als Firma zu führen.
-(2) Der Firma darf kein Zusatz beigefügt werden, der ein Gesellschaftsverhältnis andeutet oder sonst geeignet ist, eine Täuschung über die Art oder den Umfang des Geschäfts oder die Verhältnisse des Geschäftsinhabers herbeizuführen. Zusätze, die zur Unterscheidung der Person oder des Geschäfts dienen, sind gestattet.
+**Eigenschaften der Firma**
+§ 18. (1) Die Firma muss zur Kennzeichnung des Unternehmers geeignet sein und Unterscheidungskraft besitzen.
+(2) Die Firma darf keine Angaben enthalten, die geeignet sind, über geschäftliche Verhältnisse, die für die angesprochenen Verkehrskreise wesentlich sind, irrezuführen. Im Verfahren vor dem Firmenbuchgericht wird die Eignung zur Irreführung nur berücksichtigt, wenn sie ersichtlich ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12021552","since":"1939-03-01"} -->
+<!-- {"label":"§ 19","id":"NOR40069791","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 19. (1) Die Firma einer offenen Handelsgesellschaft hat den Namen wenigstens eines der Gesellschafter mit einem das Vorhandensein einer Gesellschaft andeutenden Zusatz oder die Namen aller Gesellschafter zu enthalten.
-(2) Die Firma einer Kommanditgesellschaft hat den Namen wenigstens eines persönlich haftenden Gesellschafters mit einem das Vorhandensein einer Gesellschaft andeutenden Zusatze zu enthalten.
-(3) Die Beifügung von Vornamen ist nicht erforderlich.
-(4) Die Namen anderer Personen als der persönlich haftenden Gesellschafter dürfen in die Firma einer offenen Handelsgesellschaft oder einer Kommanditgesellschaft nicht aufgenommen werden.
+**Zwingende Rechtsformzusätze**
+§ 19. (1) Bei in das Firmenbuch eingetragenen Unternehmern muss die Firma, auch wenn sie nach den §§ 21, 22, 24 oder nach anderen gesetzlichen Vorschriften fortgeführt wird, enthalten:
+- 1. bei Einzelunternehmern die Bezeichnung „eingetragener Unternehmer“ oder „eingetragene Unternehmerin“ oder eine allgemein verständliche Abkürzung dieser Bezeichnung, insbesondere „e.U.“;
+- 2. bei einer offenen Gesellschaft die Bezeichnung „offene Gesellschaft“ oder eine allgemein verständliche Abkürzung dieser Bezeichnung, insbesondere „OG“;
+- 3. bei einer Kommanditgesellschaft die Bezeichnung „Kommanditgesellschaft“ oder eine allgemein verständliche Abkürzung dieser Bezeichnung, insbesondere „KG“;
+- 4. bei Angehörigen eines freien Berufes, soweit die berufsrechtlichen Vorschriften für die Firma nichts anderes vorsehen, einen Hinweis auf den ausgeübten freien Beruf. An die Stelle der Bezeichnung „offene Gesellschaft“ kann die Bezeichnung „Partnerschaft“ oder – sofern die Firma nicht die Namen aller Gesellschafter enthält – der Zusatz „und () Partner“, an die Stelle der Bezeichnung „Kommanditgesellschaft“ die Bezeichnung „Kommandit-Partnerschaft“ treten.
+(2) Wenn in einer offenen Gesellschaft oder einer Kommanditgesellschaft keine natürliche Person unbeschränkt haftet, muss dieser Umstand aus der Firma erkennbar sein, auch wenn sie nach den §§ 21, 22, 24 oder nach anderen gesetzlichen Vorschriften fortgeführt wird.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40069792","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Unzulässige Verwendung fremder Namen**
+§ 20. In die Firma eines Einzelunternehmers oder einer eingetragenen Personengesellschaft darf der Name einer anderen Person als des Einzelunternehmers oder eines unbeschränkt haftenden Gesellschafters nicht aufgenommen werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12021554","since":"1939-03-01"} -->
+<!-- {"label":"§ 21","id":"NOR40069793","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 21. Wird ohne eine Änderung der Person der Name des Geschäftsinhabers oder der in der Firma enthaltene Name eines Gesellschafters geändert, so kann die bisherige Firma fortgeführt werden.
+**Fortführung bei Namensänderung**
+§ 21. Wird der Name einer in der Firma genannten Person geändert, so kann die bisherige Firma fortgeführt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12021555","since":"1939-03-01","amended_by":"dRGBl. I S 1026/1937"} -->
+<!-- {"label":"§ 22","id":"NOR40069794","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 22. (1) Wer ein bestehendes Handelsgeschäft unter Lebenden oder von Todeswegen erwirbt, darf für das Geschäft die bisherige Firma mit oder ohne Beifügung eines das Nachfolgeverhältnis andeutenden Zusatzes fortführen, wenn der bisherige Geschäftsinhaber oder dessen Erben in die Fortführung der Firma ausdrücklich willigen.
-(2) Wird ein Handelsgeschäft auf Grund eines Nießbrauchs, eines Pachtvertrags oder eines ähnlichen Verhältnisses übernommen, so finden diese Vorschriften entsprechende Anwendung.
+**Fortführung bei Unternehmenserwerb**
+§ 22. (1) Wer ein bestehendes Unternehmen unter Lebenden oder von Todes wegen erwirbt, darf für das Unternehmen die bisherige Firma, auch wenn sie den Namen des bisherigen Unternehmers enthält, mit oder ohne Beifügung eines das Nachfolgeverhältnis andeutenden Zusatzes fortführen, wenn der bisherige Unternehmer oder dessen Erben in die Fortführung der Firma ausdrücklich einwilligen.
+(2) Wird das Unternehmen auf Grund eines Nießbrauchs, eines Pachtvertrags oder eines ähnlichen Verhältnisses übernommen, so finden diese Vorschriften entsprechende Anwendung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12021556","since":"1939-03-01"} -->
+<!-- {"label":"§ 23","id":"NOR40069795","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 23. Die Firma kann nicht ohne das Handelsgeschäft, für welches sie geführt wird, veräußert werden.
+**Verbot der Leerübertragung**
+§ 23. Die Firma kann nicht ohne das Unternehmen, für das sie geführt wird, veräußert werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12021557","since":"1939-03-01"} -->
+<!-- {"label":"§ 24","id":"NOR40069796","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 24. (1) Wird jemand in ein bestehendes Handelsgeschäft als Gesellschafter aufgenommen oder tritt ein neuer Gesellschafter in eine Handelsgesellschaft ein oder scheidet aus einer solchen ein Gesellschafter aus, so kann ungeachtet dieser Veränderung die bisherige Firma fortgeführt werden.
-(2) Bei dem Ausscheiden eines Gesellschafters, dessen Name in der Firma enthalten ist, bedarf es zur Fortführung der Firma der ausdrücklichen Einwilligung des Gesellschafters oder seiner Erben.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12021558","since":"1991-01-01"} -->
-
-§ 25. (1) Wer ein unter Lebenden erworbenes Handelsgeschäft unter der bisherigen Firma mit oder ohne Beifügung eines das Nachfolgeverhältnis andeutenden Zusatzes fortführt, haftet für alle im Betriebe des Geschäfts begründeten Verbindlichkeiten des früheren Inhabers. Die in dem Betriebe begründeten Forderungen gelten den Schuldnern gegenüber als auf den Erwerber übergegangen, falls der bisherige Inhaber oder seine Erben in die Fortführung der Firma gewilligt haben.
-(2) Eine abweichende Vereinbarung ist einem Dritten gegenüber nur wirksam, wenn sie in das Firmenbuch eingetragen und bekannt gemacht oder von dem Erwerber oder dem Veräußerer dem Dritten mitgeteilt worden ist.
-(3) Wird die Firma nicht fortgeführt, so haftet der Erwerber eines Handelsgeschäfts für die früheren Geschäftsverbindlichkeiten nur, wenn ein besonderer Verpflichtungsgrund vorliegt, insbesondere wenn die Übernahme der Verbindlichkeiten in handelsüblicher Weise von dem Erwerber bekannt gemacht worden ist.
-(4) Wer ein Handelsgeschäft im Weg der Zwangsvollstreckung, des Konkurses, des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger erwirbt, haftet nicht nach Abs. 1.
-(5) Durch diese Bestimmungen wird eine durch andere Vorschriften begründete Haftung für die zu einem übernommenen Vermögen oder Unternehmen gehörenden Schulden nicht berührt.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12021559","since":"1991-01-01"} -->
-
-§ 26. (1) Ist der Erwerber des Handelsgeschäfts auf Grund der Fortführung der Firma oder auf Grund der im § 25 Abs. 3 bezeichneten Bekanntmachung für die früheren Geschäftsverbindlichkeiten haftbar, so verjähren die Ansprüche der Gläubiger gegen den früheren Inhaber mit dem Ablaufe von fünf Jahren, falls nicht nach den allgemeinen Vorschriften die Verjährung schon früher eintritt.
-(2) Die Verjährung beginnt im Falle des § 25 Abs. 1 mit dem Ende des Tages, an welchem der neue Inhaber der Firma in das Firmenbuch des Gerichts der Hauptniederlassung eingetragen worden ist, im Falle des § 25 Abs. 3 mit dem Ende des Tages, an welchem die Kundmachung der Übernahme stattgefunden hat. Konnte der Gläubiger die Leistung erst in einem späteren Zeitpunkte verlangen, so beginnt die Verjährung mit diesem Zeitpunkte.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR40061598","since":"2004-12-31"} -->
-
-§ 27. (1) Wird ein zu einem Nachlasse gehörendes Handelsgeschäft von dem Erben fortgeführt, so finden auf die Haftung des Erben für die früheren Geschäftsverbindlichkeiten die Vorschriften des § 25 entsprechende Anwendung.
-(2) Die unbeschränkte Haftung tritt nicht ein, wenn die Fortführung des Unternehmens innerhalb von drei Monaten nach Einantwortung eingestellt oder die Haftung in sinngemäßer Anwendung des § 25 Abs. 2 ausgeschlossen wird. Ist der Erbe nicht eigenberechtigt und ist für ihn kein gesetzlicher Vertreter bestellt, so endet diese Frist nicht vor dem Ablauf von drei Monaten seit der Bestellung eines gesetzlichen Vertreters oder seit dem Eintritt der unbeschränkten Handlungsfähigkeit des Erben.
+**Fortführung bei Änderungen im Gesellschafterbestand**
+§ 24. (1) Tritt ein neuer Gesellschafter in eine Gesellschaft ein oder scheidet ein Gesellschafter aus einer solchen aus, so kann ungeachtet dieser Veränderung die bisherige Firma fortgeführt werden.
+(2) Bei Ausscheiden eines Gesellschafters, dessen Name in der Firma enthalten ist, bedarf es zur Fortführung der Firma der ausdrücklichen Einwilligung des Gesellschafters oder seiner Erben.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12021561","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 28","id":"NOR40069797","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 28. (1) Tritt jemand als persönlich haftender Gesellschafter oder als Kommanditist in das Geschäft eines Einzelkaufmanns ein, so haftet die Gesellschaft, auch wenn sie die frühere Firma nicht fortführt, für alle im Betriebe des Geschäfts entstandenen Verbindlichkeiten des früheren Geschäftsinhabers. Die in dem Betriebe begründeten Forderungen gelten den Schuldnern gegenüber als auf die Gesellschaft übergegangen.
-(2) Eine abweichende Vereinbarung ist einem Dritten gegenüber nur wirksam, wenn sie in das Firmenbuch eingetragen und bekannt gemacht oder von einem Gesellschafter dem Dritten mitgeteilt worden ist.
+**Anmeldung der Firma**
+§ 28. Die Anmeldung zum Firmenbuch erfolgt bei dem Gericht, in dessen Sprengel sich der Sitz des Unternehmens befindet. Der Unternehmer hat in der Anmeldung die in § 3 Z 2 bis 4, 5, 8 und 16, gegebenenfalls auch die in § 3 Z 6, 9, 11 und 15 und § 4 Z 2 und 3 FBG genannten Tatsachen anzugeben und seine Namensunterschrift zur Aufbewahrung bei Gericht zu zeichnen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12021562","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 29","id":"NOR40069798","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 29. Jeder Kaufmann ist verpflichtet, seine Firma und den Ort seiner Handelsniederlassung bei dem Gericht, in dessen Bezirke sich die Niederlassung befindet, zur Eintragung in das Firmenbuch anzumelden; er hat seine Namensunterschrift zur Aufbewahrung bei Gericht zu zeichnen.
+**Unterscheidbarkeit der Firma**
+§ 29. (1) Jede neue Firma muß sich von allen an demselben Orte oder in derselben Gemeinde bereits bestehenden und in das Firmenbuch eingetragenen Firmen deutlich unterscheiden.
+(2) Hat ein Unternehmer mit einem bereits eingetragenen Unternehmer die gleichen Vornamen und den gleichen Familiennamen und will auch er sich dieser Namen als seiner Firma bedienen, so muß er der Firma einen Zusatz beifügen, durch den sie sich von der bereits eingetragenen Firma deutlich unterscheidet.
+(3) Besteht an dem Orte oder in der Gemeinde, wo eine Zweigniederlassung errichtet wird, bereits eine gleiche eingetragene Firma, so muß der Firma für die Zweigniederlassung ein der Vorschrift des Abs. 2 entsprechender Zusatz beigefügt werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12021563","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 30","id":"NOR40069799","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 30. (1) Jede neue Firma muß sich von allen an demselben Orte oder in derselben Gemeinde bereits bestehenden und in das Firmenbuch eingetragenen Firmen deutlich unterscheiden.
-(2) Hat ein Kaufmann mit einem bereits eingetragenen Kaufmanne die gleichen Vornamen und den gleichen Familiennamen und will auch er sich dieser Namen als seiner Firma bedienen, so muß er der Firma einen Zusatz beifügen, durch den sie sich von der bereits eingetragenen Firma deutlich unterscheidet.
-(3) Besteht an dem Orte oder in der Gemeinde, wo eine Zweigniederlassung errichtet wird, bereits eine gleiche eingetragene Firma, so muß der Firma für die Zweigniederlassung ein der Vorschrift des Abs. 2 entsprechender Zusatz beigefügt werden.
-(4) Durch die Landesregierungen kann bestimmt werden, daß benachbarte Orte oder Gemeinden als ein Ort oder als eine Gemeinde im Sinne dieser Vorschriften anzusehen sind.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR12021564","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
-
-§ 31. (1) Eine Änderung der Firma oder ihrer Inhaber sowie die Verlegung der Niederlassung an einen anderen Ort ist nach den Vorschriften des § 29 zur Eintragung in das Firmenbuch anzumelden.
+**Änderung der Firma, Unternehmensbeendigung**
+§ 30. (1) Eine Änderung der Firma oder ihrer Inhaber sowie die Verlegung des Sitzes an einen anderen Ort sind nach den Vorschriften des § 28 zur Eintragung in das Firmenbuch anzumelden.
 (2) Das gleiche gilt, wenn die Firma erlischt. Kann die Anmeldung des Erlöschens einer eingetragenen Firma durch die hierzu Verpflichteten nicht auf dem in § 24 FBG bezeichneten Wege innerhalb von zwei Monaten ab Rechtskraft der Verhängung der Zwangsstrafe herbeigeführt werden, so hat das Gericht das Erlöschen von Amts wegen einzutragen.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR40069800","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Insolvenzverfahren**
+§ 31. (1) Die Insolvenzgesetze bestimmen, inwieweit im Insolvenzverfahren ergangene Entscheidungen einzutragen sind. § 10 und § 15 sind nicht anzuwenden.
+(2) Für die Zwangsverwaltung gilt § 342 EO.
+(3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40013457","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 32","id":"NOR40078387","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 32. (1) Die Insolvenzgesetze bestimmen, inwieweit im Insolvenzverfahren ergangene Entscheidungen einzutragen sind. § 10 und § 15 sind nicht anzuwenden.
 (2) Für die Zwangsverwaltung gilt § 342 EO.
 (3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
 
-## § 32a
-<!-- {"label":"§ 32a","id":"NOR12021566","since":"1991-01-01"} -->
-
-§ 32a. (1) Ist einem Einzelkaufmann oder einem vertretungsbefugten Gesellschafter einer Personengesellschaft des Handelsrechts ein Sachwalter nach § 273 ABGB bestellt, dessen Wirkungskreis die Führung eines Unternehmens oder die Ausübung von Gesellschafterrechten ganz oder teilweise umfaßt, so ist dieser von Amts wegen in das Firmenbuch einzutragen. Ebenso ist die Verlängerung der Minderjährigkeit (§ 173 ABGB) einzutragen. Die Eintragung ist nicht bekanntzumachen. § 15 ist nicht anzuwenden.
-(2) Stirbt ein Einzelkaufmann oder ein vertretungsbefugter Gesellschafter einer Personengesellschaft des Handelsrechts, so ist auf Antrag einzutragen, wen das Verlassenschaftsgericht zum Vertreter des ruhenden Nachlasses in bezug auf die Führung des Unternehmens oder die Ausübung der Gesellschafterrechte bestellt hat.
-(3) Für die nach den vorstehenden Absätzen einzutragenden Personen gilt § 32 Abs. 3 sinngemäß.
-
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12021567","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 33","id":"NOR40069802","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 33. (1) Eine juristische Person, deren Eintragung in das Firmenbuch mit Rücksicht auf den Gegenstand oder auf die Art und den Umfang ihres Gewerbebetriebs zu erfolgen hat, ist von sämtlichen Mitgliedern des Vorstandes zur Eintragung anzumelden.
+**Anmeldung einer juristischen Person**
+§ 33. (1) Soll eine juristische Person in das Firmenbuch eingetragen werden, ist sie von sämtlichen vertretungsbefugten Organwaltern (Vorstand) zur Eintragung anzumelden.
 (2) Der Anmeldung sind die Satzung der juristischen Person und die Urkunden über die Bestellung des Vorstandes in Urschrift oder in öffentlich beglaubigter Abschrift beizufügen. Bei der Eintragung sind die Firma und der Sitz der juristischen Person, und die Mitglieder des Vorstandes anzugeben. Besondere Bestimmungen der Satzung über die Befugnis des Vorstandes zur Vertretung der juristischen Person oder über die Zeitdauer des Unternehmens sind gleichfalls einzutragen.
 (3) Die Errichtung einer Zweigniederlassung ist durch den Vorstand unter Beifügung einer öffentlich beglaubigten Abschrift der Satzung anzumelden.
+(4) Die Abs. 1 bis 3 finden keine Anwendung, soweit Sondervorschriften bestehen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12021568","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 34","id":"NOR40069803","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 34. (1) Jede Änderung der nach § 33 Abs. 2 einzutragenden Tatsachen oder der Satzung, die Auflösung der juristischen Person, falls sie nicht die Folge der Eröffnung des Konkurses ist, sowie die Personen der Liquidatoren und die besonderen Bestimmungen über ihre Vertretungsbefugnis sind zur Eintragung in das Firmenbuch anzumelden.
-(2) Bei der Eintragung einer Änderung der Satzung genügt, soweit nicht die Änderung die im § 33 Abs. 2 bezeichneten Angaben betrifft, die Bezugnahme auf die bei dem Gericht eingereichten Urkunden über die Änderung.
+**Anmeldung und Eintragung von Änderungen**
+§34. (1) Jede Änderung der nach §33 Abs.2 einzutragenden Tatsachen oder der Satzung, die Auflösung der juristischen Person, falls sie nicht die Folge der Eröffnung des Konkurses ist, sowie die Personen der Liquidatoren und die besonderen Bestimmungen über ihre Vertretungsbefugnis sind zur Eintragung in das Firmenbuch anzumelden.
+(2) Bei der Eintragung einer Änderung der Satzung genügt, soweit nicht die Änderung die im §33 Abs.2 bezeichneten Angaben betrifft, die Bezugnahme auf die bei dem Gericht eingereichten Urkunden über die Änderung.
 (3) Die Anmeldung hat durch den Vorstand oder, sofern die Eintragung erst nach der Anmeldung der ersten Liquidatoren geschehen soll, durch die Liquidatoren zu erfolgen.
 (4) Die Eintragung gerichtlich bestellter Vorstandsmitglieder oder Liquidatoren geschieht von Amtswegen.
-(5) Im Falle des Konkurses finden die Vorschriften des § 32 Anwendung.
+(5) Im Falle des Konkurses finden die Vorschriften des §32 Anwendung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12021569","since":"1939-03-01"} -->
+<!-- {"label":"§ 35","id":"NOR40069804","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Unterschriftenzeichnung**
 § 35. Die Mitglieder des Vorstandes und die Liquidatoren einer juristischen Person haben ihre Unterschrift zur Aufbewahrung bei dem Gerichte zu zeichnen.
 
-## § 37
-<!-- {"label":"§ 37","id":"NOR12021571","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+## § 36
+<!-- {"label":"§ 36","id":"NOR40069805","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Ehepakte von Unternehmern**
+§ 36. (1) Die dem Ehegatten eines Unternehmers, dessen Firma im Firmenbuch eingetragen ist, durch Ehepakte eingeräumten Vermögensrechte können, um den Unternehmensgläubigern gegenüber wirksam zu sein, in das Firmenbuch eingetragen werden, die Ehepakte mögen schon vor oder erst nach der Eintragung der Firma geschlossen worden sein. Jeder der Ehegatten kann die Ehepakte zur Eintragung in das Firmenbuch anmelden.
+(2) In das Firmenbuch sind nur das Datum der eingereichten Ehepakte oder ihrer Änderungen sowie der Name und das Geburtsdatum des Ehegatten einzutragen.
+(3) Aus Ehepakten gegen einen Unternehmer entspringende Rechte sind einem Unternehmensgläubiger gegenüber unwirksam, wenn dessen Forderung vor Eintragung der Ehepakte in das Firmenbuch entstanden ist.
+(4) Abs. 3 gilt nicht, soweit die aus Ehepakten entspringenden Rechte dem Gläubiger vor Entstehung der Forderung bekannt waren oder soweit es sich um Rechte aus Ehepakten handelt, die schon vor Entstehung der Forderung in einem öffentlichen Buch eingetragen waren.
+(5) Abs. 1 bis 4 gelten auch für die unbeschränkt haftenden Gesellschafter einer offenen Gesellschaft oder Kommanditgesellschaft.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40069806","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Unbefugter Firmengebrauch**
 § 37. Wer in seinen Rechten dadurch verletzt wird, daß ein anderer eine Firma unbefugt gebraucht, kann von diesem die Unterlassung des Gebrauchs der Firma verlangen. Ein nach sonstigen Vorschriften begründeter Anspruch auf Schadensersatz bleibt unberührt.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR40069807","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Vierter Abschnitt**
+Unternehmensübergang
+Übernahme der Rechtsverhältnisse des Veräußerers durch den Erwerber,
+Haftung von Veräußerer und Erwerber
+§ 38. (1) Wer ein unter Lebenden erworbenes Unternehmen fortführt, übernimmt, sofern nichts anderes vereinbart ist, zum Zeitpunkt des Unternehmensübergangs die unternehmensbezogenen, nicht höchstpersönlichen Rechtsverhältnisse des Veräußerers mit den bis dahin entstandenen Rechten und Verbindlichkeiten. Für unternehmensbezogene Verbindlichkeiten des Veräußerers bestellte Sicherheiten bleiben für diese Verbindlichkeiten aufrecht. Der Veräußerer haftet nach Maßgabe des § 39 für die unternehmensbezogenen Verbindlichkeiten fort.
+(2) Der Dritte kann der Übernahme seines Vertragsverhältnisses binnen dreier Monate nach Mitteilung davon sowohl gegenüber dem Veräußerer als auch gegenüber dem Erwerber widersprechen; in der Mitteilung ist er auf das Widerspruchsrecht hinzuweisen. Dies gilt auch für den Besteller einer für unternehmensbezogene Verbindlichkeiten des Veräußerers gewährten Sicherheit. Im Falle eines wirksamen Widerspruchs besteht das Vertragsverhältnis mit dem Veräußerer fort.
+(3) Wurde dem Dritten nicht nachweislich mitgeteilt, dass das Vertragsverhältnis vom Erwerber übernommen wurde, oder kann dieser Übernahme noch widersprochen werden, so kann er sowohl gegenüber dem Veräußerer als auch gegenüber dem Erwerber auf das Vertragsverhältnis bezogene Erklärungen abgeben und seine Verbindlichkeiten erfüllen. Dies gilt auch für den Besteller einer für unternehmensbezogene Verbindlichkeiten des Veräußerers gewährten Sicherheit.
+(4) Werden unternehmensbezogene Rechtsverhältnisse des Veräußerers vom Erwerber nicht übernommen, so haftet er dennoch für die damit verbundenen Verbindlichkeiten. Dies gilt auch, wenn der Erwerber nur einzelne Verbindlichkeiten des Veräußerers nicht übernimmt. Eine davon abweichende Vereinbarung über die Haftung ist einem Dritten gegenüber nur wirksam, wenn sie beim Unternehmensübergang in das Firmenbuch eingetragen, auf verkehrsübliche Weise bekannt gemacht oder dem Dritten vom Veräußerer oder vom Erwerber mitgeteilt wurde.
+(5) Wird ein Unternehmen im Weg der Zwangsvollstreckung, des Konkurses, des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger erworben, so finden diese Bestimmungen keine Anwendung.
+(6) Eine durch andere Bestimmungen begründete Haftung oder Übernahme von Rechtsverhältnissen durch den Erwerber bleibt unberührt.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40069808","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Begrenzung der Haftung des Veräußerers, Frist**
+§ 39. Übernimmt der Erwerber des Unternehmens unternehmensbezogene Rechtsverhältnisse des Veräußerers mit den bis zum Unternehmensübergang entstandenen Rechten und Verbindlichkeiten, so haftet der Veräußerer für diese Verbindlichkeiten nur, soweit sie vor Ablauf von fünf Jahren nach dem Unternehmensübergang fällig werden. Ansprüche daraus verjähren innerhalb der für die jeweilige Verbindlichkeit geltenden Verjährungsfrist, längstens jedoch in drei Jahren.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40069809","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Rechtsstellung des Erben bei Unternehmensfortführung**
+§ 40. (1) Wird ein zu einem Nachlass gehörendes Unternehmen von dem Erben fortgeführt, so haftet er für die unternehmensbezogenen Verbindlichkeiten unbeschadet seiner Haftung als Erbe unbeschränkt.
+(2) Die unbeschränkte Haftung tritt nicht ein, wenn die Fortführung des Unternehmens spätestens drei Monate nach Einantwortung eingestellt oder die Haftung in sinngemäßer Anwendung des § 38 Abs. 4 ausgeschlossen wird. Ist der Erbe nicht geschäftsfähig und ist für ihn kein gesetzlicher Vertreter bestellt, so endet diese Frist nicht vor dem Ablauf von drei Monaten seit der Bestellung eines gesetzlichen Vertreters oder seit dem Eintritt der Geschäftsfähigkeit des Erben.
+
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12021582","since":"1939-03-01"} -->
+<!-- {"label":"§ 48","id":"NOR40069810","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Fünfter Abschnitt.**
 **Prokura und Handlungsvollmacht.**
-§ 48. (1) Die Prokura kann nur von dem Inhaber des Handelsgeschäfts oder seinem gesetzlichen Vertreter und nur mittels ausdrücklicher Erklärung erteilt werden.
+**Erteilung der Prokura**
+§ 48. (1) Die Prokura kann nur von einem in das Firmenbuch eingetragenen Unternehmer oder seinem gesetzlichen Vertreter und nur mittels ausdrücklicher Erklärung erteilt werden.
 (2) Die Erteilung kann an mehrere Personen gemeinschaftlich erfolgen (Gesamtprokura).
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12021583","since":"1939-03-01"} -->
+<!-- {"label":"§ 49","id":"NOR40069811","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 49. (1) Die Prokura ermächtigt zu allen Arten von gerichtlichen und außergerichtlichen Geschäften und Rechtshandlungen, die der Betrieb eines Handelsgewerbes mit sich bringt.
+**Umfang der Prokura**
+§ 49. (1) Die Prokura ermächtigt zu allen Arten von gerichtlichen und außergerichtlichen Geschäften und Rechtshandlungen, die der Betrieb eines Unternehmens mit sich bringt. Für diese bedarf es keiner besonderen Vollmacht nach § 1008 ABGB.
 (2) Zur Veräußerung und Belastung von Grundstücken ist der Prokurist nur ermächtigt, wenn ihm diese Befugnis besonders erteilt ist.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12021584","since":"1939-03-01"} -->
+<!-- {"label":"§ 50","id":"NOR40069812","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Unbeschränkbarkeit der Prokura**
 § 50. (1) Eine Beschränkung des Umfanges der Prokura ist Dritten gegenüber unwirksam.
 (2) Dies gilt insbesondere von der Beschränkung, daß die Prokura nur für gewisse Geschäfte oder gewisse Arten von Geschäften oder nur unter gewissen Umständen oder für eine gewisse Zeit oder an einzelnen Orten ausgeübt werden soll.
-(3) Eine Beschränkung der Prokura auf den Betrieb einer von mehreren Niederlassungen des Geschäftsinhabers ist Dritten gegenüber nur wirksam, wenn die Niederlassungen unter verschiedenen Firmen betrieben werden. Eine Verschiedenheit der Firmen im Sinne dieser Vorschrift wird auch dadurch begründet, daß für eine Zweigniederlassung der Firma ein Zusatz beigefügt wird, der sie als Firma der Zweigniederlassung bezeichnet.
+(3) Eine Beschränkung der Prokura auf den Betrieb einer von mehreren Niederlassungen des Unternehmers ist Dritten gegenüber nur wirksam, wenn die Niederlassungen unter verschiedenen Firmen betrieben werden. Eine Verschiedenheit der Firmen im Sinne dieser Vorschrift wird auch dadurch begründet, daß für eine Zweigniederlassung der Firma ein Zusatz beigefügt wird, der sie als Firma der Zweigniederlassung bezeichnet.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12021585","since":"1939-03-01"} -->
+<!-- {"label":"§ 51","id":"NOR40069813","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Zeichnung des Prokuristen**
 § 51. Der Prokurist hat in der Weise zu zeichnen, daß er der Firma seinen Namen mit einem die Prokura andeutenden Zusatze beifügt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12021586","since":"1939-03-01"} -->
+<!-- {"label":"§ 52","id":"NOR40069814","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Widerruflichkeit und Unübertragbarkeit der Prokura**
 § 52. (1) Die Prokura ist ohne Rücksicht auf das der Erteilung zu Grunde liegende Rechtsverhältnis jederzeit widerruflich, unbeschadet des Anspruchs auf die vertragsmäßige Vergütung.
 (2) Die Prokura ist nicht übertragbar.
-(3) Die Prokura erlischt nicht durch den Tod des Inhabers des Handelsgeschäfts.
+(3) Die Prokura erlischt nicht durch den Tod des Unternehmers.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12021587","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 53","id":"NOR40069815","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 53. (1) Die Erteilung der Prokura ist von dem Inhaber des Handelsgeschäfts zur Eintragung in das Firmenbuch anzumelden. Ist die Prokura als Gesamtprokura erteilt, so muß auch dies zur Eintragung angemeldet werden.
+**Eintragung der Prokura**
+§ 53. (1) Die Erteilung der Prokura ist vom Unternehmer zur Eintragung in das Firmenbuch anzumelden. Ist die Prokura als Gesamtprokura erteilt, so muß auch dies zur Eintragung angemeldet werden.
 (2) Der Prokurist hat seine Namensunterschrift mit einem die Prokura andeutenden Zusatz zur Aufbewahrung bei Gericht zu zeichnen.
 (3) Das Erlöschen der Prokura ist in gleicher Weise wie die Erteilung zur Eintragung anzumelden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12021588","since":"1939-03-01"} -->
+<!-- {"label":"§ 54","id":"NOR40069816","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 54. (1) Ist jemand ohne Erteilung der Prokura zum Betrieb eines Handelsgewerbes oder zur Vornahme einer bestimmten zu einem Handelsgewerbe gehörigen Art von Geschäften oder zur Vornahme einzelner zu einem Handelsgewerbe gehöriger Geschäfte ermächtigt, so erstreckt sich die Vollmacht (Handlungsvollmacht) auf alle Geschäfte und Rechtshandlungen, die der Betrieb eines derartigen Handelsgewerbes oder die Vornahme derartiger Geschäfte gewöhnlich mit sich bringt.
-(2) Zur Veräußerung oder Belastung von Grundstücken, zur Eingebung von Wechselverbindlichkeiten, zur Aufnahme von Darlehen und zur Prozeßführung ist der Handlungsbevollmächtigte nur ermächtigt, wenn ihm eine solche Befugnis besonders erteilt ist.
-(3) Sonstige Beschränkungen der Handlungsvollmacht braucht in Dritter nur dann gegen sich gelten zu lassen, wenn er sie kannte oder kennen mußte.
+**Umfang der Handlungsvollmacht**
+§ 54. (1) Ist jemand ohne Erteilung der Prokura zum Betrieb eines Unternehmens oder zur Vornahme einer bestimmten zu einem Unternehmen gehörigen Art von Geschäften oder zur Vornahme einzelner zu einem Unternehmen gehöriger Geschäfte ermächtigt, so erstreckt sich die Vollmacht (Handlungsvollmacht) auf alle Geschäfte und Rechtshandlungen, die der Betrieb eines derartigen Unternehmens oder die Vornahme derartiger Geschäfte gewöhnlich mit sich bringt; dies umfasst auch den Abschluss von Schiedsvereinbarungen. Für solche Geschäfte und Rechtshandlungen bedarf es keiner besonderen Vollmacht nach § 1008 ABGB.
+(2) Zur Veräußerung oder Belastung von Grundstücken, zur Eingehung von Wechselverbindlichkeiten, zur Aufnahme von Darlehen und zur Prozessführung ist der Handlungsbevollmächtigte nur ermächtigt, wenn ihm eine solche Befugnis besonders erteilt ist.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12021589","since":"1939-03-01"} -->
+<!-- {"label":"§ 55","id":"NOR40069817","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 55. (1) Die Vorschriften des § 54 finden auch auf Handlungsbevollmächtigte Anwendung, die als Handlungsreisende zur Vornahme von Geschäften an Orten verwendet werden, an denen sich eine Niederlassung des Geschäftsinhabers nicht befindet.
-(2) Die Reisenden gelten insbesondere für ermächtigt, den Kaufpreis aus den von ihnen abgeschlossenen Verkäufen einzuziehen und dafür Zahlungsfristen zu bewilligen.
-(3) Die Anzeige von Mängeln einer Ware, die Erklärung, daß eine Ware zur Verfügung gestellt werde, sowie andere Erklärungen solcher Art können dem anwesenden Reisenden gegenüber abgegeben werden.
+**Beschränkbarkeit der Handlungsvollmacht**
+§ 55. Sonstige Beschränkungen der Handlungsvollmacht braucht ein Dritter nur dann gegen sich gelten zu lassen, wenn er sie kannte oder kennen musste.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12021590","since":"1939-03-01"} -->
+<!-- {"label":"§ 56","id":"NOR40069818","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Ladenvollmacht**
 § 56. Wer in einem Laden oder in einem offenen Warenlager angestellt ist, gilt als ermächtigt zu Verkäufen und Empfangnahmen, die in einem derartigen Laden oder Warenlager gewöhnlich geschehen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12021591","since":"1939-03-01"} -->
+<!-- {"label":"§ 57","id":"NOR40069819","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Zeichnung des Handlungsbevollmächtigten**
 § 57. Der Handlungsbevollmächtigte hat sich bei der Zeichnung jedes eine Prokura andeutenden Zusatzes zu enthalten; er hat mit einem das Vollmachtsverhältnis ausdrückenden Zusatze zu zeichnen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12021592","since":"1939-03-01"} -->
+<!-- {"label":"§ 58","id":"NOR40069820","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 58. Der Handlungsbevollmächtigte kann ohne Zustimmung des Inhabers des Handelsgeschäfts seine Handlungsvollmacht auf einen anderen nicht übertragen.
+**Widerruflichkeit und Übertragbarkeit der Handlungsvollmacht**
+§ 58. (1) Die Handlungsvollmacht ist unbeschadet des Anspruchs auf die vertragsmäßige Vergütung jederzeit widerruflich, sofern sich aus dem ihrer Erteilung zugrunde liegenden Rechtsverhältnis nicht das Gegenteil ergibt.
+(2) Die Handlungsvollmacht ist nur mit Zustimmung des Unternehmers auf einen anderen übertragbar.
+(3) Die Handlungsvollmacht erlischt im Zweifel nicht durch den Tod des Unternehmers.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12021639","since":"1939-03-01"} -->
+<!-- {"label":"§ 105","id":"NOR40069821","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Zweites Buch.
-Handelsgesellschaften und stille Gesellschaft.
-**Erster Abschnitt.**
-Offene Handelsgesellschaft.
-Erster Titel.
-**Errichtung der Gesellschaft.**
-§ 105. (1) Eine Gesellschaft, deren Zweck auf den Vertrieb eines Handelsgewerbes unter gemeinschaftlicher Firma gerichtet ist, ist eine offene Handelsgesellschaft, wenn bei keinem der Gesellschafter die Haftung gegenüber den Gesellschaftsgläubigern beschränkt ist.
-(2) Auf die offene Handelsgesellschaft finden, soweit nicht in diesem Abschnitt ein anderes vorgeschrieben ist, die Vorschriften des Bürgerlichen Gesetzbuchs über die Gesellschaft Anwendung.
+**Zweites Buch**
+**Offene Gesellschaft, Kommanditgesellschaft und stille Gesellschaft**
+**Erster Abschnitt**
+**Offene Gesellschaft**
+**Erster Titel**
+**Errichtung der Gesellschaft**
+**Begriff**
+§ 105. Eine offene Gesellschaft ist eine unter eigener Firma geführte Gesellschaft, bei der die Gesellschafter gesamthandschaftlich verbunden sind und bei keinem der Gesellschafter die Haftung gegenüber den Gesellschaftsgläubigern beschränkt ist. Die offene Gesellschaft ist rechtsfähig. Sie kann jeden erlaubten Zweck einschließlich freiberuflicher und land- und forstwirtschaftlicher Tätigkeit haben. Ihr gehören mindestens zwei Gesellschafter an.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12021640","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 106","id":"NOR40069822","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 106. (1) Die Gesellschaft ist bei dem Gericht, in dessen Bezirke sie ihren Sitz hat, zur Eintragung in das Firmenbuch anzumelden.
-(2) Die Anmeldung hat zu enthalten:
-- 1. den Namen und das Geburtsdatum jedes Gesellschafters, gegebenenfalls seine Firmenbuchnummer;
-- 2. die Firma der Gesellschaft und den Ort, wo sie ihren Sitz hat;
-- 3. den Zeitpunkt, mit welchem die Gesellschaft begonnen hat.
+**Anmeldung zum Firmenbuch**
+§ 106. Die Gesellschaft ist bei dem Gericht, in dessen Sprengel sie ihren Sitz hat, zur Eintragung in das Firmenbuch anzumelden. Die Anmeldung hat die in § 3 Z 2 bis 4, 5, 7, 8 und 16, gegebenenfalls auch die in § 3 Z 6, 9, 11 und 15 und § 4 Z 2, 3, 5 und 7 FBG genannten Tatsachen zu enthalten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12021641","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 107","id":"NOR40069823","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 107. Wird die Firma einer Gesellschaft geändert oder der Sitz der Gesellschaft an einen anderen Ort verlegt oder tritt ein neuer Gesellschafter in die Gesellschaft ein, so ist dies ebenfalls zur Eintragung in das Firmenbuch anzumelden.
-
-## § 108
-<!-- {"label":"§ 108","id":"NOR12021642","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
-
-§ 108. (1) Die Anmeldungen sind von sämtlichen Gesellschaftern zu bewirken.
+**Anmeldeverpflichtete, Musterzeichnung**
+§ 107. (1) Die Anmeldungen sind von sämtlichen Gesellschaftern zu bewirken.
 (2) Die Gesellschafter, welche die Gesellschaft vertreten sollen, haben ihre Namensunterschrift zur Aufbewahrung bei Gericht zu zeichnen.
 
-## § 109
-<!-- {"label":"§ 109","id":"NOR12021643","since":"1939-03-01"} -->
+## § 108
+<!-- {"label":"§ 108","id":"NOR40069824","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Zweiter Titel.
+**Zweiter Titel.**
 **Rechtsverhältnis der Gesellschafter unter einander.**
-§ 109. Das Rechtsverhältnis der Gesellschafter untereinander richtet sich zunächst nach dem Gesellschaftsvertrage; die Vorschriften der §§ 110 bis 122 finden nur insoweit Anwendung, als nicht durch den Gesellschaftsvertrag ein anderes bestimmt ist.
+**Gestaltungsfreiheit**
+§ 108. Das Rechtsverhältnis der Gesellschafter untereinander richtet sich zunächst nach dem Gesellschaftsvertrage; die Vorschriften der §§ 109 bis 122 finden nur insoweit Anwendung, als nicht durch den Gesellschaftsvertrag ein anderes bestimmt ist.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR40069825","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Beteiligungsverhältnisse der Gesellschafter; Einlagen**
+§ 109. (1) Soweit die Gesellschafter nichts anderes vereinbart haben, bestimmt sich ihre Beteiligung an der Gesellschaft nach dem Verhältnis des Wertes der vereinbarten Einlagen (Kapitalanteil). Im Zweifel sind die Gesellschafter zu gleichen Teilen beteiligt.
+(2) Die Einlage eines Gesellschafters kann auch in der Leistung von Diensten bestehen. Ist ein Gesellschafter zur Leistung von Diensten verpflichtet, so ist im Zweifel aber nicht anzunehmen, dass ihm dafür eine Beteiligung an der Gesellschaft gewährt wird; er hat nur einen Anspruch auf den Gewinn (§ 121 Abs. 1).
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12021644","since":"1939-03-01"} -->
+<!-- {"label":"§ 110","id":"NOR40069826","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 110. (1) Macht der Gesellschafter in den Gesellschaftsangelegenheiten Aufwendungen, die er den Umständen nach für erforderlich halten darf, oder erleidet er unmittelbar durch seine Geschäftsführung oder aus Gefahren, die mit ihr untrennbar verbunden sind, Verluste, so ist ihm die Gesellschaft zum Ersatze verpflichtet.
-(2) Aufgewendetes Geld hat die Gesellschaft von der Zeit der Aufwendung an zu verzinsen.
+**Ersatz für Aufwendungen und Verluste; Herausgabepflicht**
+§ 110. (1) Macht der Gesellschafter in den Gesellschaftsangelegenheiten Aufwendungen, die er den Umständen nach für erforderlich halten darf, oder erleidet er unmittelbar durch seine Geschäftsführung oder aus Gefahren, die mit ihr untrennbar verbunden sind, Verluste, so ist ihm die Gesellschaft zum Ersatz verpflichtet.
+(2) Aufgewendetes Geld hat die Gesellschaft von der Zeit der Aufwendungen an zu verzinsen.
+(3) Ein Gesellschafter kann für die Aufwendungen, die zur Erledigung der Gesellschaftsangelegenheiten nötig sind, von der Gesellschaft einen Vorschuss verlangen.
+(4) Er hat alles, was er zur Führung der Geschäfte erhält und was er aus der Geschäftsführung erlangt, an die Gesellschaft herauszugeben.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12021645","since":"1939-03-01"} -->
+<!-- {"label":"§ 111","id":"NOR40069827","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Verzinsungspflicht**
 § 111. (1) Ein Gesellschafter, der seine Geldeinlage nicht zur rechten Zeit einzahlt oder eingenommenes Gesellschaftsgeld nicht zur rechten Zeit an die Gesellschaftskasse abliefert oder unbefugt Geld aus der Gesellschaftskasse für sich entnimmt, hat Zinsen von dem Tage an zu entrichten, an welchem die Zahlung oder die Ablieferung hätte geschehen sollen oder die Herausnahme des Geldes erfolgt ist.
 (2) Die Geltendmachung eines weiteren Schadens ist nicht ausgeschlossen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12021646","since":"1939-03-01"} -->
+<!-- {"label":"§ 112","id":"NOR40069828","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 112. (1) Ein Gesellschafter darf ohne Einwilligung der anderen Gesellschafter weder in dem Handelszweige der Gesellschaft Geschäfte machen noch an einer anderen gleichartigen Handelsgesellschaft als persönlich haftender Gesellschafter Teil nehmen.
-(2) Die Einwilligung zur Teilnahme an einer anderen Gesellschaft gilt als erteilt, wenn den übrigen Gesellschaftern bei Eingehung der Gesellschaft bekannt ist, daß der Gesellschafter an einer anderen Gesellschaft als persönlich haftender Gesellschafter teilnimmt, und gleichwohl die Aufgabe dieser Beteiligung nicht ausdrücklich bedungen wird.
+**Wettbewerbsverbot**
+§ 112. (1) Ein Gesellschafter darf ohne Einwilligung der anderen Gesellschafter weder im Geschäftszweig der Gesellschaft Geschäfte machen noch an einer anderen gleichartigen Gesellschaft als unbeschränkt haftender Gesellschafter teilnehmen.
+(2) Die Einwilligung zur Teilnahme an einer anderen Gesellschaft gilt als erteilt, wenn den übrigen Gesellschaftern bei Eingehung der Gesellschaft bekannt ist, daß der Gesellschafter an einer anderen Gesellschaft als unbeschränkt haftender Gesellschafter teilnimmt, und gleichwohl die Aufgabe dieser Beteiligung nicht ausdrücklich bedungen wird.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12021647","since":"1939-03-01"} -->
+<!-- {"label":"§ 113","id":"NOR40069829","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Verletzung des Wettbewerbsverbots**
 § 113. (1) Verletzt ein Gesellschafter die ihm nach § 112 obliegende Verpflichtung, so kann die Gesellschaft Schadensersatz fordern; sie kann statt dessen von dem Gesellschafter verlangen, daß er die für eigene Rechnung gemachten Geschäfte als für Rechnung der Gesellschaft eingegangen gelten lasse und die aus Geschäften für fremde Rechnung bezogene Vergütung herausgebe oder seinen Anspruch auf die Vergütung abtrete.
 (2) Über die Geltendmachung dieser Ansprüche beschließen die übrigen Gesellschafter.
 (3) Die Ansprüche verjähren in drei Monaten von dem Zeitpunkt an, in welchem die übrigen Gesellschafter von dem Abschlusse des Geschäfts oder von der Teilnahme des Gesellschafters an der anderen Gesellschaft Kenntnis erlangen; sie verjähren ohne Rücksicht auf diese Kenntnis in fünf Jahren von ihrer Entstehung an.
 (4) Das Recht der Gesellschafter, die Auflösung der Gesellschaft zu verlangen, wird durch diese Vorschriften nicht berührt.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12021648","since":"1939-03-01"} -->
+<!-- {"label":"§ 114","id":"NOR40069830","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Geschäftsführung**
 § 114. (1) Zur Führung der Geschäfte der Gesellschaft sind alle Gesellschafter berechtigt und verpflichtet.
 (2) Ist im Gesellschaftsvertrage die Geschäftsführung einem Gesellschafter oder mehreren Gesellschaftern übertragen, so sind die übrigen Gesellschafter von der Geschäftsführung ausgeschlossen.
+(3) Ein geschäftsführender Gesellschafter ist verpflichtet, der Gesellschaft die erforderlichen Nachrichten zu geben, auf Verlangen über den Stand der Geschäfte Auskunft zu erteilen und Rechenschaft abzulegen.
+(4) Ein Gesellschafter darf im Zweifel die Führung der Geschäfte nicht einem Dritten übertragen. Ist die Übertragung gestattet, so hat er nur ein ihm bei der Übertragung zur Last fallendes Verschulden zu vertreten. Das Verschulden eines Gehilfen hat er in gleichem Umfang zu vertreten wie eigenes Verschulden.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12021649","since":"1939-03-01"} -->
+<!-- {"label":"§ 115","id":"NOR40069831","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Geschäftsführung durch mehrere Gesellschafter;**
+**Weisungsgebundenheit**
 § 115. (1) Steht die Geschäftsführung allen oder mehreren Gesellschaftern zu, so ist jeder von ihnen allein zu handeln berechtigt; widerspricht jedoch ein anderer geschäftsführender Gesellschafter der Vornahme einer Handlung, so muß diese unterbleiben.
 (2) Ist im Gesellschaftsvertrage bestimmt, daß die Gesellschafter, denen die Geschäftsführung zusteht, nur zusammen handeln können, so bedarf es für jedes Geschäft der Zustimmung aller geschäftsführenden Gesellschafter, es sei denn, daß Gefahr im Verzug ist.
+(3) Ist ein Gesellschafter an die Weisungen der übrigen Gesellschafter gebunden, so kann er von den ihm erteilten Weisungen abweichen, wenn er den Umständen nach annehmen darf, dass die übrigen Gesellschafter bei Kenntnis der Sachlage die Abweichung billigen würden. Er hat die Abweichung den übrigen Gesellschaftern anzuzeigen und ihre Entscheidung abzuwarten, wenn nicht Gefahr im Verzug ist.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12021650","since":"1939-03-01"} -->
+<!-- {"label":"§ 116","id":"NOR40069832","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 116. (1) Die Befugnis zur Geschäftsführung erstreckt sich auf alle Handlungen, die der gewöhnliche Betrieb des Handelsgewerbes der Gesellschaft mit sich bringt.
+**Umfang der Geschäftsführungsbefugnis**
+§ 116. (1) Die Befugnis zur Geschäftsführung erstreckt sich auf alle Handlungen, die der gewöhnliche Betrieb des Unternehmens der Gesellschaft mit sich bringt.
 (2) Zur Vornahme von Handlungen, die darüber hinausgehen, ist ein Beschluß sämtlicher Gesellschafter erforderlich.
 (3) Zur Bestellung eines Prokuristen bedarf es der Zustimmung aller geschäftsführenden Gesellschafter, es sei denn, daß Gefahr im Verzug ist. Der Widerruf der Prokura kann von jedem der zur Erteilung oder zur Mitwirkung bei der Erteilung befugten Gesellschafter erfolgen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12021651","since":"1939-03-01"} -->
+<!-- {"label":"§ 117","id":"NOR40069833","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 117. Die Befugnis zur Geschäftsführung kann einem Gesellschafter auf Antrag der übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Geschäftsführung.
+**Entzug und Kündigung der Geschäftsführungsbefugnis**
+§ 117. (1) Die Befugnis zur Geschäftsführung kann einem Gesellschafter auf Antrag der übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Geschäftsführung.
+(2) Ein Gesellschafter kann die Geschäftsführung kündigen, wenn ein wichtiger Grund vorliegt. Auf dieses Recht kann nicht verzichtet werden.
+(3) Die Geschäftsführung darf nur in der Art gekündigt werden, dass die Gesellschafter für die Führung der Geschäfte anderweitig Vorsorge treffen können, es sei denn, dass ein wichtiger Grund für die unzeitige Kündigung vorliegt. Kündigt der Gesellschafter ohne solchen Grund zur Unzeit, so hat er der Gesellschaft den daraus entstehenden Schaden zu ersetzen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12021652","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 118","id":"NOR40069834","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 118. (1) Ein Gesellschafter kann, auch wenn er von der Geschäftsführung ausgeschlossen ist, sich von den Angelegenheiten der Gesellschaft persönlich unterrichten, die Handelsbücher und die Schriften der Gesellschaft einsehen und sich aus ihnen einen Jahresabschluß anfertigen.
+**Kontrollrecht der Gesellschafter**
+§ 118. (1) Ein Gesellschafter kann sich, auch wenn er von der Geschäftsführung ausgeschlossen ist, von den Angelegenheiten der Gesellschaft persönlich unterrichten, die Bücher und Schriften der Gesellschaft einsehen und sich aus ihnen einen Jahresabschluss oder, wenn nach den Vorschriften des Dritten Buches keine Pflicht zur Rechnungslegung besteht, eine sonstige Abrechnung anfertigen oder die Vorlage eines solchen Abschlusses oder einer solchen Abrechnung fordern.
 (2) Eine dieses Recht ausschließende oder beschränkende Vereinbarung steht der Geltendmachung des Rechtes nicht entgegen, wenn Grund zu der Annahme unredlicher Geschäftsführung besteht.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12021653","since":"1939-03-01"} -->
+<!-- {"label":"§ 119","id":"NOR40069835","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Beschlussfassung**
 § 119. (1) Für die von den Gesellschaftern zu fassenden Beschlüsse bedarf es der Zustimmung aller zur Mitwirkung bei der Beschlußfassung berufenen Gesellschafter.
-(2) Hat nach dem Gesellschaftsvertrage die Mehrheit der Stimmen zu entscheiden, so ist die Mehrheit im Zweifel nach der Zahl der Gesellschafter zu berechnen.
+(2) Hat nach dem Gesellschaftsvertrag die Mehrheit der Stimmen zu entscheiden, so bestimmt sie sich im Zweifel nach den Beteiligungsverhältnissen der Gesellschafter (§ 109 Abs. 1). Sind nicht alle Gesellschafter am Kapital beteiligt, wird sie nach Köpfen berechnet.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12021654","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 120","id":"NOR40069836","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 120. (1) Am Schluß jedes Geschäftsjahrs wird auf Grund des Jahresabschlusses der Gewinn oder der Verlust des Jahres ermittelt und für jeden Gesellschafter sein Anteil daran berechnet.
-(2) Der einem Gesellschafter zukommende Gewinn wird dem Kapitalanteile des Gesellschafters zugeschrieben; der auf einen Gesellschafter entfallende Verlust sowie das während des Geschäftsjahrs auf den Kapitalanteil entnommene Geld wird davon abgeschrieben.
+**Gewinn und Verlust**
+§ 120. Am Schluß jedes Geschäftsjahrs wird auf Grund des Jahresabschlusses oder, wenn nach den Vorschriften des Dritten Buches keine Pflicht zur Rechnungslegung besteht, nach den Ergebnissen einer sonstigen Abrechnung der Gewinn oder der Verlust des Jahres ermittelt und für jeden Gesellschafter sein Anteil daran berechnet.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12021655","since":"1939-03-01"} -->
+<!-- {"label":"§ 121","id":"NOR40069837","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 121. (1) Von dem Jahresgewinne gebührt jedem Gesellschafter zunächst ein Anteil in Höhe von vier vom Hundert seines Kapitalanteils. Reicht der Jahresgewinn hierzu nicht aus, so bestimmen sich die Anteile nach einem entsprechend niedrigeren Satze.
-(2) Bei der Berechnung des nach Abs. 1 einem Gesellschafter zukommenden Gewinnanteils werden Leistungen, die der Gesellschafter im Laufe des Geschäftsjahrs als Einlage gemacht hat, nach dem Verhältnisse der seit der Leistung abgelaufenen Zeit berücksichtigt. Hat der Gesellschafter im Laufe des Geschäftsjahrs Geld auf seinen Kapitalanteil entnommen, so werden die entnommenen Beträge nach dem Verhältnisse der bis zur Entnahme abgelaufenen Zeit berücksichtigt.
-(3) Derjenige Teil des Jahresgewinns, welcher die nach den Abs. 1, 2 zu berechnenden Gewinnanteile übersteigt, sowie der Verlust eines Geschäftsjahrs wird unter die Gesellschafter nach Köpfen verteilt.
+**Berechnung von Gewinn und Verlust**
+§ 121. (1) Sind Gesellschafter zur Leistung von Diensten verpflichtet, so ist ihnen, sofern ihnen für die Dienste nicht eine Beteiligung an der Gesellschaft gewährt wird, mangels anderer Vereinbarung ein den Umständen nach angemessener Betrag des Jahresgewinns zuzuweisen.
+(2) Der diesen Betrag übersteigende Teil des Jahresgewinns oder der Verlust eines Geschäftsjahrs wird sodann den Gesellschaftern im Verhältnis ihrer Beteiligung (§ 109 Abs. 1) zugewiesen.
+(3) Enthält der Gesellschaftsvertrag eine von Abs. 2 abweichende Bestimmung nur über den Anteil am Gewinn oder über den Anteil am Verlust, so gilt sie im Zweifel für Gewinn und Verlust.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12021656","since":"1939-03-01"} -->
+<!-- {"label":"§ 122","id":"NOR40069838","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 122. (1) Jeder Gesellschafter ist berechtigt, aus der Gesellschaftskasse Geld bis zum Betrage von vier vom Hundert seines für das letzte Geschäftsjahr festgestellten Kapitalanteils zu seinen Lasten zu erheben und, soweit es nicht zum offenbaren Schaden der Gesellschaft gereicht, auch die Auszahlung seines den bezeichneten Betrag übersteigenden Anteils am Gewinne des letzten Jahres zu verlangen.
-(2) Im Übrigen ist ein Gesellschafter nicht befugt, ohne Einwilligung der anderen Gesellschafter seinen Kapitalanteil zu vermindern.
+**Gewinnausschüttung und Entnahmen**
+§ 122. (1) Jeder Gesellschafter hat Anspruch auf Auszahlung seines Gewinnanteils. Der Anspruch kann jedoch nicht geltend gemacht werden, soweit die Auszahlung zum offenbaren Schaden der Gesellschaft gereicht, die Gesellschafter ein anderes beschließen oder der Gesellschafter vereinbarungswidrig seine Einlage nicht geleistet hat.
+(2) Im Übrigen ist ein Gesellschafter nicht befugt, ohne Einwilligung der anderen Gesellschafter Entnahmen zu tätigen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR12021657","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 123","id":"NOR40069839","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Dritter Titel.
-**Rechtsverhältnis der Gesellschafter zu Dritten.**
-§ 123. (1) Die Wirksamkeit der offenen Handelsgesellschaft tritt im Verhältnisse zu Dritten mit dem Zeitpunkt ein, in welchem die Gesellschaft in das Firmenbuch eingetragen wird.
-(2) Beginnt die Gesellschaft ihre Geschäfte schon vor der Eintragung, so tritt die Wirksamkeit mit dem Zeitpunkt des Geschäftsbeginns ein, soweit nicht aus dem § 2 sich ein anderes ergibt.
-(3) Eine Vereinbarung, daß die Gesellschaft erst mit einem späteren Zeitpunkt ihren Anfang nehmen soll, ist Dritten gegenüber unwirksam.
+**Dritter Titel**
+**Rechtsverhältnis der Gesellschaft zu Dritten**
+**Entstehung der Gesellschaft**
+§ 123. (1) Die offene Gesellschaft entsteht mit der Eintragung in das Firmenbuch.
+(2) Handeln Gesellschafter oder zur Vertretung der Gesellschaft bestellte Personen nach Errichtung, aber vor Entstehung der Gesellschaft in deren Namen, so werden alle Gesellschafter daraus berechtigt und verpflichtet. Dies gilt auch dann, wenn ein handelnder Gesellschafter nicht, nicht allein oder nur beschränkt vertretungsbefugt ist, der Dritte den Mangel der Vertretungsmacht aber weder kannte noch kennen musste. Die Gesellschaft tritt mit Eintragung in das Firmenbuch in die Rechtsverhältnisse ein.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR12021658","since":"1939-03-01"} -->
+<!-- {"label":"§ 124","id":"NOR40069840","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 124. (1) Die offene Handelsgesellschaft kann unter ihrer Firma Rechte erwerben und Verbindlichkeiten eingehen, Eigentum und andere dingliche Rechte an Grundstücken erwerben, vor Gericht klagen und verklagt werden.
-(2) Zur Zwangsvollstreckung in das Gesellschaftsvermögen ist ein gegen die Gesellschaft gerichteter vollstreckbarer Schuldtitel erforderlich.
+**Gesamthandbindung der Gesellschafter**
+§ 124. (1) Soweit im Gesellschaftsvertrag nichts anderes bestimmt ist, kann ein Gesellschafter nicht ohne Zustimmung aller Gesellschafter über seinen Gesellschaftsanteil verfügen.
+(2) Gegen eine Forderung, die zum Gesellschaftsvermögen gehört, kann der Schuldner nicht eine ihm gegen einen einzelnen Gesellschafter zustehende Forderung aufrechnen.
+(3) Die Ansprüche, die den Gesellschaftern aus dem Gesellschaftsverhältnis gegeneinander oder gegen die Gesellschaft zustehen, sind nicht übertragbar und nicht pfändbar. Ausgenommen sind die einem Gesellschafter aus der Geschäftsführung zustehenden Ansprüche, soweit deren Befriedigung vor der Auseinandersetzung verlangt werden kann, sowie die Ansprüche auf einen Gewinnanteil oder auf das, was dem Gesellschafter bei der Auseinandersetzung zukommt.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12021659","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 125","id":"NOR40069841","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 125. (1) Zur Vertretung der Gesellschaft ist jeder Gesellschafter ermächtigt, wenn er nicht durch den Gesellschaftsvertrag von der Vertretung ausgeschlossen ist.
-(2) Im Gesellschaftsvertrage kann bestimmt werden, daß alle oder mehrere Gesellschafter nur in Gemeinschaft zur Vertretung der Gesellschaft ermächtigt sein sollen (Gesamtvertretung). Die zur Gesamtvertretung berechtigten Gesellschafter können einzelne von ihnen zur Vornahme bestimmter Geschäfte oder bestimmter Arten von Geschäften ermächtigen. Ist der Gesellschaft gegenüber eine Willenserklärung abzugeben, so genügt die Abgabe gegenüber einem der zur Mitwirkung bei der Vertretung befugten Gesellschafter.
-(3) Im Gesellschaftsvertrage kann bestimmt werden, daß die Gesellschafter, wenn nicht mehrere zusammen handeln, nur in Gemeinschaft mit einem Prokuristen zur Vertretung der Gesellschaft ermächtigt sein sollen. Die Vorschriften des Abs. 2 Satz 2, 3 finden in diesem Falle entsprechende Anwendung.
-(4) Der Ausschluß eines Gesellschafters von der Vertretung, die Anordnung einer Gesamtvertretung oder eine gemäß Abs. 3 Satz 1 getroffene Bestimmung sowie jede Änderung in der Vertretungsmacht eines Gesellschafters ist von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
+**Vertretung der Gesellschaft**
+§ 125. (1) Zur Vertretung der Gesellschaft ist jeder Gesellschafter befugt (Einzelvertretung), wenn er nicht durch den Gesellschaftsvertrag davon ausgeschlossen ist.
+(2) Im Gesellschaftsvertrag kann bestimmt werden, dass alle oder mehrere Gesellschafter nur in Gemeinschaft zur Vertretung der Gesellschaft ermächtigt sein sollen (Gesamtvertretung). Die zur Gesamtvertretung berechtigten Gesellschafter können einzelne von ihnen zur Vornahme bestimmter Geschäfte oder bestimmter Arten von Geschäften ermächtigen. Ist der Gesellschaft gegenüber eine Willenserklärung abzugeben, so genügt jedenfalls die Abgabe gegenüber einem der zur Mitwirkung bei der Vertretung befugten Gesellschafter (passive Einzelvertretung).
+(3) Im Gesellschaftsvertrag kann bestimmt werden, dass die Gesellschafter, wenn nicht mehrere zusammen handeln, nur in Gemeinschaft mit einem Prokuristen zur Vertretung der Gesellschaft ermächtigt sein sollen (gemischte Gesamtvertretung). Die Vorschriften des Abs. 2 zweiter und dritter Satz finden in diesem Fall entsprechende Anwendung.
+(4) Der Ausschluss eines Gesellschafters von der Vertretung, die Anordnung einer Gesamtvertretung oder einer gemischten Gesamtvertretung sowie jede Änderung in der Vertretungsmacht eines Gesellschafters ist von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12021660","since":"1939-03-01"} -->
+<!-- {"label":"§ 126","id":"NOR40069842","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Umfang der Vertretungsmacht**
 § 126. (1) Die Vertretungsmacht der Gesellschafter erstreckt sich auf alle gerichtlichen und außergerichtlichen Geschäfte und Rechtshandlungen einschließlich der Veräußerung und Belastung von Grundstücken sowie der Erteilung und des Widerrufs einer Prokura.
 (2) Eine Beschränkung des Umfanges der Vertretungsmacht ist Dritten gegenüber unwirksam; dies gilt insbesondere von der Beschränkung, daß sich die Vertretung nur auf gewisse Geschäfte oder Arten von Geschäften erstrecken oder daß sie nur unter gewissen Umständen oder für eine gewisse Zeit oder an einzelnen Orten stattfinden soll.
 (3) In Betreff der Beschränkung auf den Betrieb einer von mehreren Niederlassungen der Gesellschaft finden die Vorschriften des § 50 Abs. 3 entsprechende Anwendung.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR12021661","since":"1939-03-01"} -->
+<!-- {"label":"§ 127","id":"NOR40069843","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Entziehung der Vertretungsmacht**
 § 127. Die Vertretungsmacht kann einem Gesellschafter auf Antrag der übrigen Gesellschafter durch gerichtliche Entscheidung entzogen werden, wenn ein wichtiger Grund vorliegt; ein solcher Grund ist insbesondere grobe Pflichtverletzung oder Unfähigkeit zur ordnungsmäßigen Vertretung der Gesellschaft.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12021662","since":"1939-03-01"} -->
+<!-- {"label":"§ 128","id":"NOR40069844","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 128. Die Gesellschafter haften für die Verbindlichkeiten der Gesellschaft den Gläubigern als Gesamtschuldner persönlich. Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
+**Unbeschränkte Haftung der Gesellschafter**
+§ 128. Die Gesellschafter haften für die Verbindlichkeiten der Gesellschaft den Gläubigern als Gesamtschuldner unbeschränkt. Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12021663","since":"1939-03-01"} -->
+<!-- {"label":"§ 129","id":"NOR40069845","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Einwendungen des Gesellschafters**
 § 129. (1) Wird ein Gesellschafter wegen einer Verbindlichkeit der Gesellschaft in Anspruch genommen, so kann er Einwendungen, die nicht in seiner Person begründet sind, nur insoweit geltend machen, als sie von der Gesellschaft erhoben werden können.
 (2) Der Gesellschafter kann die Befriedigung des Gläubigers verweigern, solange der Gesellschaft das Recht zusteht, das ihrer Verbindlichkeit zu Grunde liegende Rechtsgeschäft anzufechten.
 (3) Die gleiche Befugnis hat der Gesellschafter, solange sich der Gläubiger durch Aufrechnung gegen eine fällige Forderung der Gesellschaft befriedigen kann.
 (4) Aus einem gegen die Gesellschaft gerichteten vollstreckbaren Schuldtitel findet die Zwangsvollstreckung gegen die Gesellschafter nicht statt.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12021664","since":"1939-03-01"} -->
+<!-- {"label":"§ 130","id":"NOR40069846","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 130. (1) Wer in eine bestehende Gesellschaft eintritt, haftet gleich den anderen Gesellschaftern nach Maßgabe der §§ 128, 129 für die vor seinem Eintritte begründeten Verbindlichkeiten der Gesellschaft, ohne Unterschied, ob die Firma eine Änderung erleidet oder nicht.
+**Haftung des eintretenden Gesellschafters**
+§ 130. (1) Wer in eine bestehende Gesellschaft eintritt, haftet gleich den anderen Gesellschaftern nach Maßgabe der §§ 128, 129 für die vor seinem Eintritt begründeten Verbindlichkeiten der Gesellschaft, ohne Unterschied, ob die Firma geändert wird oder nicht.
 (2) Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12021665","since":"1939-03-01"} -->
+<!-- {"label":"§ 131","id":"NOR40069847","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 Vierter Titel.
-Auflösung der Gesellschaft und Ausscheiden von Gesellschaftern.
-§ 131. Die offene Handelsgesellschaft wird aufgelöst:
+**Auflösung der Gesellschaft und Ausscheiden von Gesellschaftern.**
+**Auflösungsgründe**
+§131. Die offene Gesellschaft wird aufgelöst:
 - 1. durch den Ablauf der Zeit, für welche sie eingegangen ist;
 - 2. durch Beschluß der Gesellschafter;
-- 3. durch die Eröffnung des Konkurses über das Vermögen der Gesellschaft;
-- 4. durch den Tod eines Gesellschafters, sofern nicht aus dem Gesellschaftsvertrage sich ein anderes ergibt;
-- 5. durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters;
+- 3. durch die Eröffnung des Konkurses über das Vermögen der Gesellschaft oder durch die rechtskräftige Ablehnung der Eröffnung mangels Masse;
+- 4. durch den Tod eines Gesellschafters, sofern sich aus dem Gesellschaftsvertrag nichts anderes ergibt;
+- 5. durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters oder durch die rechtskräftige Ablehnung der Eröffnung mangels Masse;
 - 6. durch Kündigung und durch gerichtliche Entscheidung.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12021666","since":"1939-03-01"} -->
+<!-- {"label":"§ 132","id":"NOR40069848","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 132. Die Kündigung eines Gesellschafters kann, wenn die Gesellschaft für unbestimmte Zeit eingegangen ist, nur für den Schluß eines Geschäftsjahrs erfolgen; sie muß mindestens sechs Monate vor diesem Zeitpunkte stattfinden.
+**Kündigung eines Gesellschafters**
+§ 132. (1) Die Kündigung eines Gesellschafters kann, wenn die Gesellschaft für unbestimmte Zeit eingegangen ist, nur für den Schluß eines Geschäftsjahrs erfolgen; sie muß mindestens sechs Monate vor diesem Zeitpunkte stattfinden.
+(2) Eine Vereinbarung, durch die das Kündigungsrecht ausgeschlossen oder in anderer Weise als durch angemessene Verlängerung der Kündigungsfrist erschwert wird, ist nichtig.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12021667","since":"1939-03-01"} -->
+<!-- {"label":"§ 133","id":"NOR40069849","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Auflösung durch gerichtliche Entscheidung**
 § 133. (1) Auf Antrag eines Gesellschafters kann die Auflösung der Gesellschaft vor dem Ablaufe der für ihre Dauer bestimmten Zeit oder bei einer für unbestimmte Zeit eingegangenen Gesellschaft ohne Kündigung durch gerichtliche Entscheidung ausgesprochen werden, wenn ein wichtiger Grund vorliegt.
 (2) Ein solcher Grund ist insbesondere vorhanden, wenn ein anderer Gesellschafter eine ihm nach dem Gesellschaftsvertrag obliegende wesentliche Verpflichtung vorsätzlich oder aus grober Fahrlässigkeit verletzt oder wenn die Erfüllung einer solchen Verpflichtung unmöglich wird.
 (3) Eine Vereinbarung, durch welche das Recht des Gesellschafters, die Auflösung der Gesellschaft zu verlangen, ausgeschlossen oder diesen Vorschriften zuwider beschränkt wird, ist nichtig.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12021668","since":"1939-03-01"} -->
+<!-- {"label":"§ 134","id":"NOR40069850","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Gesellschaft auf Lebenszeit, Befristung**
 § 134. Eine Gesellschaft, die für die Lebenszeit eines Gesellschafters eingegangen ist oder nach dem Ablaufe der für ihre Dauer bestimmten Zeit stillschweigend fortgesetzt wird, steht im Sinne der Vorschriften der §§ 132, 133 einer für unbestimmte Zeit eingegangenen Gesellschaft gleich.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12021669","since":"1939-03-01"} -->
+<!-- {"label":"§ 135","id":"NOR40069851","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Kündigung durch den Privatgläubiger**
 § 135. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht ist, auf Grund eines nicht bloß vorläufig vollstreckbaren Schuldtitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahrs für diesen Zeitpunkt kündigen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12021670","since":"1939-03-01"} -->
+<!-- {"label":"§ 136","id":"NOR40069852","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 136. Wird die Gesellschaft in anderer Weise als durch Kündigung aufgelöst, so gilt die Befugnis eines Gesellschafters zur Geschäftsführung zu seinen Gunsten gleichwohl als fortbestehend, bis er von der Auflösung Kenntnis erlangt oder die Auflösung kennen muß.
+**Einstweilige Fortführung**
+§136. (1) Wird die Gesellschaft durch den Tod eines Gesellschafters aufgelöst, so sind die übrigen Gesellschafter bei Gefahr im Verzug zur einstweiligen Fortführung der zu besorgenden Geschäfte verpflichtet, bis anderweitig Vorsorge getroffen werden kann. Die Gesellschaft gilt insoweit als fortbestehend.
+(2) Dies gilt auch im Fall der Auflösung der Gesellschaft durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters oder durch die rechtskräftige Ablehnung der Eröffnung mangels Masse.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12021671","since":"1939-03-01"} -->
+<!-- {"label":"§ 137","id":"NOR40069853","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 137. (1) Wird die Gesellschaft durch den Tod eines Gesellschafters aufgelöst, so hat der Erbe des verstorbenen Gesellschafters den übrigen Gesellschaftern den Tod unverzüglich anzuzeigen und bei Gefahr im Verzuge die von seinem Erblasser zu besorgenden Geschäfte fortzuführen, bis die übrigen Gesellschafter in Gemeinschaft mit ihm anderweit Fürsorge treffen können. Die übrigen Gesellschafter sind in gleicher Weise zur einstweiligen Fortführung der von ihnen zu besorgenden Geschäfte verpflichtet. Die Gesellschaft gilt insoweit als fortbestehend.
-(2) Die Vorschriften des Abs. 1 Satz 2, 3 finden auch im Falle der Auflösung der Gesellschaft durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters Anwendung.
+**Auseinandersetzung mit dem ausscheidenden Gesellschafter**
+§ 137. (1) Dem ausscheidenden Gesellschafter sind die Gegenstände, die er der Gesellschaft zur Benutzung überlassen hat, zurückzugeben. Für einen durch Zufall abhanden gekommenen oder verschlechterten Gegenstand kann er keinen Ersatz verlangen.
+(2) Dem ausscheidenden Gesellschafter ist in Geld auszuzahlen, was er bei der Auseinandersetzung erhielte, wenn die Gesellschaft zur Zeit seines Ausscheidens aufgelöst worden wäre. Der Wert des Gesellschaftsvermögens ist, soweit erforderlich, durch Schätzung zu ermitteln.
+(3) Der ausscheidende Gesellschafter ist von den Gesellschaftsschulden zu befreien, für die er den Gläubigern haftet. Ist eine Schuld noch nicht fällig, so kann ihm die Gesellschaft Sicherheit leisten statt ihn zu befreien.
+(4) Verbleibt dem ausscheidenden Gesellschafter eine Verbindlichkeit aus dem Gesellschaftsverhältnis, so ist er verpflichtet, einen Ausgleich in entsprechender Höhe an die Gesellschaft zu zahlen.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12021672","since":"1939-03-01"} -->
+<!-- {"label":"§ 138","id":"NOR40069854","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 138. Ist im Gesellschaftsvertrage bestimmt, daß, wenn ein Gesellschafter kündigt oder stirbt oder wenn der Konkurs über sein Vermögen eröffnet wird, die Gesellschaft unter den übrigen Gesellschaftern fortbestehen soll, so scheidet mit dem Zeitpunkt, in welchem mangels einer solchen Bestimmung die Gesellschaft aufgelöst werden würde, der Gesellschafter, in dessen Person das Ereignis eintritt, aus der Gesellschaft aus.
+**Beteiligung des Ausscheidenden an schwebenden Geschäften**
+§ 138. (1) Der ausgeschiedene Gesellschafter nimmt am Gewinn und am Verlust teil, der sich aus den zur Zeit seines Ausscheidens schwebenden Geschäften ergibt. Die Gesellschaft ist berechtigt, diese Geschäfte so zu beenden, wie es ihr am vorteilhaftesten erscheint.
+(2) Der ausgeschiedene Gesellschafter kann am Schluss jedes Geschäftsjahrs Rechenschaft über die inzwischen beendeten Geschäfte, Auszahlung des ihm gebührenden Betrages und Auskunft über den Stand der noch schwebenden Geschäfte verlangen.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12021673","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 139","id":"NOR40069855","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 139. (1) Ist im Gesellschaftsvertrage bestimmt, daß im Falle des Todes eines Gesellschafters die Gesellschaft mit dessen Erben fortgesetzt werden soll, so kann jeder Erbe sein Verbleiben in der Gesellschaft davon abhängig machen, daß ihm unter Belassung des bisherigen Gewinnanteils die Stellung eines Kommanditisten eingeräumt und der auf ihn fallende Teil der Einlage des Erblassers als seine Kommanditeinlage anerkannt wird.
+**Fortsetzung mit den Erben**
+§ 139. (1) Ist im Gesellschaftsvertrag bestimmt, dass im Fall des Todes eines Gesellschafters die Gesellschaft mit seinen Erben fortgesetzt werden soll, so besteht sie nach dem Tod dieses Gesellschafters mit seiner Verlassenschaft und nach deren Einantwortung mit den Erben fort. Jeder Erbe kann sein Verbleiben in der Gesellschaft davon abhängig machen, dass ihm unter Belassung des bisherigen Gewinnanteils die Stellung eines Kommanditisten eingeräumt und der auf ihn fallende Teil der Einlage des Erblassers als seine Kommanditeinlage anerkannt wird.
 (2) Nehmen die übrigen Gesellschafter einen dahingehenden Antrag des Erben nicht an, so ist dieser befugt, ohne Einhaltung einer Kündigungsfrist sein Ausscheiden aus der Gesellschaft zu erklären.
-(3) Die bezeichneten Rechte können von
-dem Erben nur innerhalb einer Frist von drei Monaten nach dem Zeitpunkt, in welchem er von dem Anfalle der Erbschaft Kenntnis erlangt hat, geltend gemacht werden. Auf den Lauf der Frist finden die für die Verjährung geltenden Vorschriften des § 206 des Bürgerlichen Gesetzbuchs entsprechende Anwendung. Ist bei dem Ablaufe der drei Monate das Recht zur Ausschlagung der Erbschaft noch nicht verloren, so endigt die Frist nicht vor dem Ablaufe der Ausschlagungsfrist.
+(3) Die in Abs. 1 und 2 bezeichneten Rechte können von den Erben nur innerhalb einer Frist von drei Monaten nach der Einantwortung der Verlassenschaft geltend gemacht werden. Ist ein Erbe nicht geschäftsfähig und ist für ihn kein gesetzlicher Vertreter bestellt, so läuft diese Frist erst ab der Bestellung eines solchen oder ab dem Eintritt der Geschäftsfähigkeit des Erben.
 (4) Scheidet innerhalb der Frist des Abs. 3 der Erbe aus der Gesellschaft aus oder wird innerhalb der Frist die Gesellschaft aufgelöst oder dem Erben die Stellung eines Kommanditisten eingeräumt, so haftet er für die bis dahin entstandenen Gesellschaftsschulden nur nach Maßgabe der die Haftung des Erben für die Nachlaßverbindlichkeiten betreffenden Vorschriften des bürgerlichen Rechtes.
 (5) Der Gesellschaftsvertrag kann die Anwendung der Vorschriften der Abs. 1 bis 4 nicht ausschließen; es kann jedoch für den Fall, daß der Erbe sein Verbleiben in der Gesellschaft von der Einräumung der Stellung eines Kommanditisten abhängig macht, sein Gewinnanteil anders als der des Erblassers bestimmt werden.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR12021674","since":"1939-03-01"} -->
+<!-- {"label":"§ 140","id":"NOR40069856","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 140. (1) Tritt in der Person eines Gesellschafters ein Umstand ein, der nach § 133 für die übrigen Gesellschafter das Recht begründet, die Auflösung der Gesellschaft zu verlangen, so kann vom Gericht anstatt der Auflösung die Ausschließung dieses Gesellschafters aus der Gesellschaft ausgesprochen werden, sofern die übrigen Gesellschafter dies beantragen.
-(2) Für die Auseinandersetzung zwischen der Gesellschaft und dem ausgeschlossenen Gesellschafter ist die Vermögenslage der Gesellschaft in dem Zeitpunkte maßgebend, in welchem die Klage auf Ausschließung erhoben ist.
+**Ausschluss statt Auflösung**
+§ 140. (1) Tritt in der Person eines Gesellschafters ein Umstand ein, der nach § 133 für die übrigen Gesellschafter das Recht begründet, die Auflösung der Gesellschaft zu verlangen, so kann vom Gericht anstatt der Auflösung die Ausschließung dieses Gesellschafters aus der Gesellschaft ausgesprochen werden, sofern die übrigen Gesellschafter dies beantragen. Der Ausschließungsklage steht nicht entgegen, dass nach der Ausschließung nur ein Gesellschafter verbleibt.
+(2) Für die Auseinandersetzung zwischen der Gesellschaft oder dem allein verbleibenden Gesellschafter (Abs. 1 letzter Satz) und dem ausgeschlossenen Gesellschafter ist die Vermögenslage der Gesellschaft in dem Zeitpunkt maßgebend, in dem die Klage auf Ausschließung erhoben wird.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12021675","since":"1939-03-01"} -->
+<!-- {"label":"§ 141","id":"NOR40069857","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 141. (1) Macht ein Privatgläubiger eines Gesellschafters von dem ihm nach § 135 zustehenden Rechte Gebrauch, so können die übrigen Gesellschafter auf Grund eines von ihnen gefaßten Beschlusses dem Gläubiger erklären, daß die Gesellschaft unter ihnen fortbestehen solle. In diesem Falle scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus.
-(2) Diese Vorschriften finden im Falle der Eröffnung des Konkurses über das Vermögen eines Gesellschafters mit der Maßgabe Anwendung, daß die Erklärung gegenüber dem Konkursverwalter zu erfolgen hat und daß der Gemeinschuldner mit dem Zeitpunkte der Eröffnung des Konkurses als aus der Gesellschaft ausgeschieden gilt.
+**Fortsetzungsbeschluss**
+§141. (1) Die Gesellschafter können bei Auflösung der Gesellschaft, wenn sie nicht in Folge der Eröffnung des Konkurses über das Vermögen der Gesellschaft eintritt (§144), deren Fortbestand beschließen. In den Fällen des §131 Z4, 5 oder 6 erster Fall steht dieses Recht den verbleibenden Gesellschaftern zu.
+(2) Im Fall der Kündigung durch einen Privatgläubiger (§135) scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus.
+(3) Im Fall der Eröffnung des Konkurses über das Vermögen eines Gesellschafters ist Abs.1 mit der Maßgabe anzuwenden, dass eine Erklärung gegenüber dem Masseverwalter zu erfolgen hat und der Gemeinschuldner mit dem Zeitpunkt der Konkurseröffnung als aus der Gesellschaft ausgeschieden gilt.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR12021676","since":"1939-03-01"} -->
+<!-- {"label":"§ 142","id":"NOR40069858","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 142. (1) Sind nur zwei Gesellschafter vorhanden, so kann, wenn in der Person des einen von ihnen die Voraussetzungen vorliegen, unter welchen bei einer größeren Zahl von Gesellschaftern seine Ausschließung aus der Gesellschaft zulässig sein würde, der andere Gesellschafter auf seinen Antrag vom Gerichte für berechtigt erklärt werden, das Geschäft ohne Liquidation mit Aktiven und Passiven zu übernehmen.
-(2) Macht bei einer aus zwei Gesellschaftern bestehenden Gesellschaft ein Privatgläubiger des einen Gesellschafters von der ihm nach § 135 zustehenden Befugnis Gebrauch oder wird über das Vermögen des einen Gesellschafters der Konkurs eröffnet, so ist der andere Gesellschafter berechtigt, das Geschäft in der bezeichneten Weise zu übernehmen.
-(3) Auf die Auseinandersetzung finden die für den Fall des Ausscheidens eines Gesellschafters aus der Gesellschaft geltenden Vorschriften entsprechende Anwendung.
+**Übergang des Gesellschaftsvermögens**
+§ 142. (1) Verbleibt nur noch ein Gesellschafter, so erlischt die Gesellschaft ohne Liquidation. Das Gesellschaftsvermögen geht im Weg der Gesamtrechtsnachfolge auf diesen über.
+(2) Der ausscheidende Gesellschafter ist in sinngemäßer Anwendung der §§ 137 und 138 abzufinden.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR12021677","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 143","id":"NOR40069860","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 143. (1) Die Auflösung der Gesellschaft ist, wenn sie nicht in Folge der Eröffnung des Konkurses über das Vermögen der Gesellschaft eintritt, von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
+**Anmeldung von Auflösung und Ausscheiden**
+§143. (1) Die Auflösung der Gesellschaft ist, wenn sie nicht in Folge der Eröffnung des Konkurses über das Vermögen der Gesellschaft eintritt, von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
 (2) Das Gleiche gilt von dem Ausscheiden eines Gesellschafters aus der Gesellschaft.
-(3) Ist anzunehmen, daß der Tod eines Gesellschafters die Auflösung oder das Ausscheiden zur Folge gehabt hat, so kann, auch ohne daß die Erben bei der Anmeldung mitwirken, die Eintragung erfolgen, soweit einer solchen Mitwirkung besondere Hindernisse entgegenstehen.
+(3) Ist anzunehmen, dass der Tod eines Gesellschafters die Auflösung oder das Ausscheiden zur Folge gehabt hat, so kann die Eintragung auch ohne Mitwirkung der Erben bei der Anmeldung erfolgen, soweit einer solchen Mitwirkung besondere Hindernisse entgegenstehen.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR12021678","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 144","id":"NOR40069862","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 144. (1) Ist die Gesellschaft durch die Eröffnung des Konkurses über ihr Vermögen aufgelöst, der Konkurs aber nach Abschluß eines Zwangsvergleichs aufgehoben oder auf Antrag des Gemeinschuldners eingestellt, so können die Gesellschafter die Fortsetzung der Gesellschaft beschließen.
+**Fortsetzung nach Insolvenz der Gesellschaft**
+§144. (1) Ist die Gesellschaft durch die Eröffnung des Konkurses über ihr Vermögen aufgelöst, der Konkurs aber nach Abschluß eines Zwangsausgleichs aufgehoben oder auf Antrag der Gemeinschuldnerin eingestellt, so können die Gesellschafter die Fortsetzung der Gesellschaft beschließen.
 (2) Die Fortsetzung ist von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR12021679","since":"1939-03-01"} -->
+<!-- {"label":"§ 145","id":"NOR40069867","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 Fünfter Titel.
-**Liquidation der Gesellschaft.**
-§ 145. (1) Nach der Auflösung der Gesellschaft findet die Liquidation statt, sofern nicht eine andere Art der Auseinandersetzung von den Gesellschaftern vereinbart oder über das Vermögen der Gesellschaft der Konkurs eröffnet ist.
-(2) Ist die Gesellschaft durch Kündigung des Gläubigers eines Gesellschafters oder durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Gläubigers oder des Konkursverwalters unterbleiben.
+Liquidation der Gesellschaft.
+**Notwendigkeit der Liquidation**
+§145. (1) Nach der Auflösung der Gesellschaft findet die Liquidation statt, sofern nicht eine andere Art der Auseinandersetzung von den Gesellschaftern vereinbart oder über das Vermögen der Gesellschaft der Konkurs eröffnet ist.
+(2) Ist die Gesellschaft durch Kündigung des Gläubigers eines Gesellschafters oder durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Gläubigers oder des Masseverwalters unterbleiben.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR12021680","since":"1939-03-01"} -->
+<!-- {"label":"§ 146","id":"NOR40069870","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 146. (1) Die Liquidation erfolgt, sofern sie nicht durch Beschluß der Gesellschafter oder durch den Gesellschaftsvertrag einzelnen Gesellschaftern oder anderen Personen übertragen ist, durch sämtliche Gesellschafter als Liquidatoren. Mehrere Erben eines Gesellschafters haben einen gemeinsamen Vertreter zu bestellen.
-(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Bezirke die Gesellschaft ihren Sitz hat; das Gericht kann in einem solchen Falle Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern im Falle des § 135 auch der Gläubiger, durch den die Kündigung erfolgt ist.
-(3) Ist über das Vermögen eines Gesellschafters der Konkurs eröffnet, so tritt der Konkursverwalter an die Stelle des Gesellschafters.
+**Bestellung der Liquidatoren**
+§146. (1) Die Liquidation erfolgt, sofern sie nicht durch Beschluß der Gesellschafter oder durch den Gesellschaftsvertrag einzelnen Gesellschaftern oder anderen Personen übertragen ist, durch sämtliche Gesellschafter als Liquidatoren. Mehrere Erben eines Gesellschafters haben einen gemeinsamen Vertreter zu bestellen.
+(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Sprengel die Gesellschaft ihren Sitz hat; das Gericht kann in einem solchen Falle Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern im Falle des §135 auch der Gläubiger, durch den die Kündigung erfolgt ist.
+(3) Ist über das Vermögen eines Gesellschafters der Konkurs eröffnet, so tritt der Masseverwalter an die Stelle des Gesellschafters.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12021681","since":"1939-03-01"} -->
+<!-- {"label":"§ 147","id":"NOR40069872","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Abberufung von Liquidatoren**
 § 147. Die Abberufung von Liquidatoren geschieht durch einstimmigen Beschluß der nach § 146 Abs. 2, 3 Beteiligten; sie kann auf Antrag eines Beteiligten aus wichtigen Gründen auch durch das Gericht erfolgen.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR12021682","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 148","id":"NOR40069874","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 148. (1) Die Liquidatoren sind von sämmtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden. Das Gleiche gilt von jeder Änderung in den Personen der Liquidatoren oder in ihrer Vertretungsmacht. Im Falle des Todes eines Gesellschafters kann, wenn anzunehmen ist, daß die Anmeldung den Tatsachen entspricht, die Eintragung erfolgen, auch ohne daß die Erben bei der Anmeldung mitwirken, soweit einer solchen Mitwirkung besondere Hindernisse entgegenstehen.
+**Anmeldung der Liquidatoren**
+§ 148. (1) Die Liquidatoren sind von sämmtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden. Das Gleiche gilt von jeder Änderung in den Personen der Liquidatoren oder in ihrer Vertretungsmacht. Im Fall des Todes eines Gesellschafters kann, wenn anzunehmen ist, dass die Anmeldung den Tatsachen entspricht, die Eintragung auch ohne Mitwirkung der Erben bei der Anmeldung erfolgen, soweit einer solchen Mitwirkung besondere Hindernisse entgegenstehen.
 (2) Die Eintragung gerichtlich bestellter Liquidatoren sowie die Eintragung der gerichtlichen Abberufung von Liquidatoren geschieht von Amtswegen.
 (3) Die Liquidatoren haben ihre Namensunterschrift zur Aufbewahrung bei Gericht zu zeichnen.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12021683","since":"1939-03-01"} -->
+<!-- {"label":"§ 149","id":"NOR40069876","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 149. Die Liquidatoren haben die laufenden Geschäfte zu beendigen, die Forderungen einzuziehen, das übrige Vermögen in Geld umzusetzen und die Gläubiger zu befriedigen; zur Beendigung schwebender Geschäfte können sie auch neue Geschäfte eingehen. Die Liquidatoren vertreten innerhalb ihres Geschäftskreises die Gesellschaft gerichtlich und außergerichtlich.
+**Rechte und Pflichten der Liquidatoren; Auseinandersetzung**
+§ 149. (1) Die Liquidatoren haben die laufenden Geschäfte zu beenden, die Forderungen einzuziehen, das übrige Vermögen in Geld umzusetzen und die Gläubiger zu befriedigen; zur Beendigung schwebender Geschäfte können sie auch neue Geschäfte eingehen. Die Liquidatoren vertreten die Gesellschaft gerichtlich und außergerichtlich.
+(2) Den Gesellschaftern sind die Gegenstände, die sie der Gesellschaft zur Benutzung überlassen haben, zurückzugeben. Für einen durch Zufall abhanden gekommenen oder verschlechterten Gegenstand können sie keinen Ersatz verlangen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12021684","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 150","id":"NOR40069878","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Mehrere Liquidatoren**
 § 150. (1) Sind mehrere Liquidatoren vorhanden, so können sie die zur Liquidation gehörenden Handlungen nur in Gemeinschaft vornehmen, sofern nicht bestimmt ist, daß sie einzeln handeln können; eine solche Bestimmung ist zur Eintragung in das Firmenbuch anzumelden.
 (2) Durch die Vorschrift des Abs. 1 wird nicht ausgeschlossen, daß die Liquidatoren einzelne von ihnen zur Vornahme bestimmter Geschäfte oder bestimmter Arten von Geschäften ermächtigen. Ist der Gesellschaft gegenüber eine Willenserklärung abzugeben, so findet die Vorschrift des § 125 Abs. 2 Satz 3 entsprechende Anwendung.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR12021685","since":"1939-03-01"} -->
+<!-- {"label":"§ 151","id":"NOR40069880","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Unbeschränkbarkeit der Befugnisse**
 § 151. Eine Beschränkung des Umfanges der Befugnisse der Liquidatoren ist Dritten gegenüber unwirksam.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12021686","since":"1939-03-01"} -->
+<!-- {"label":"§ 152","id":"NOR40069882","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 152. Gegenüber den nach § 146 Abs. 2, 3 Beteiligten haben die Liquidatoren, auch wenn sie vom Gerichte bestellt sind, den Anordnungen Folge zu leisten, welche die Beteiligten in Betreff der Geschäftsführung einstimmig beschließen.
+**Bindung an Weisungen**
+§ 152. Die Liquidatoren haben, auch wenn sie gerichtlich bestellt sind, den in Bezug auf die Geschäftsführung einstimmig beschlossenen Anordnungen der gemäß § 146 Abs. 2 und 3 Beteiligten Folge zu leisten.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12021687","since":"1939-03-01"} -->
+<!-- {"label":"§ 153","id":"NOR40069884","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Unterschrift**
 § 153. Die Liquidatoren haben ihre Unterschrift in der Weise abzugeben, daß sie der bisherigen, als Liquidationsfirma zu bezeichnenden Firma ihren Namen beifügen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR12021688","since":"1939-03-01"} -->
+<!-- {"label":"§ 154","id":"NOR40069886","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 154. Die Liquidatoren haben bei dem Beginne sowie bei der Beendigung der Liquidation eine Bilanz aufzustellen.
+**Liquidationsbilanz; Zuweisung des Liquidationsgewinnes oder verlustes**
+§ 154. (1) Die Liquidatoren haben bei dem Beginne sowie bei der Beendigung der Liquidation eine Bilanz aufzustellen.
+(2) Die Zuweisung eines Liquidationsgewinns oder –verlustes richtet sich nach der Beteiligung der Gesellschafter (§ 109).
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12021689","since":"1939-03-01"} -->
+<!-- {"label":"§ 155","id":"NOR40069895","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 155. (1) Das nach Berichtigung der Schulden verbleibende Vermögen der Gesellschaft ist von den Liquidatoren nach dem Verhältnisse der Kapitalanteile, wie sie sich auf Grund der Schlußbilanz ergeben, unter die Gesellschafter zu verteilen.
+**Verteilung des Gesellschaftsvermögens;**
+**Ausgleich unter den Gesellschaftern**
+§ 155. (1) Das nach Berücksichtigung der Schulden verbleibende Vermögen der Gesellschaft ist von den Liquidatoren nach dem Verhältnis der Beteiligung der Gesellschafter unter Berücksichtigung ihrer Guthaben und Verbindlichkeiten aus dem Gesellschaftsverhältnis, wie sie sich aufgrund der Schlussbilanz ergeben, unter die Gesellschafter zu verteilen.
 (2) Das während der Liquidation entbehrliche Geld wird vorläufig verteilt. Zur Deckung noch nicht fälliger oder streitiger Verbindlichkeiten sowie zur Sicherung der den Gesellschaftern bei der Schlußverteilung zukommenden Beträge ist das Erforderliche zurückzubehalten. Die Vorschriften des § 122 Abs. 1 finden während der Liquidation keine Anwendung.
 (3) Entsteht über die Verteilung des Gesellschaftsvermögens Streit unter den Gesellschaftern, so haben die Liquidatoren die Verteilung bis zur Entscheidung des Streites auszusetzen.
+(4) Reicht das Gesellschaftsvermögen zur Deckung der Guthaben von Gesellschaftern aus dem Gesellschaftsverhältnis nicht aus, so sind die übrigen Gesellschafter ihnen gegenüber verpflichtet, für den Betrag im Verhältnis ihrer Verbindlichkeiten aus dem Gesellschaftsverhältnis aufzukommen. Kann von einem Gesellschafter der auf ihn entfallende Betrag nicht erlangt werden, so wird der Ausfall auf die übrigen Gesellschafter wie ein Verlust verteilt.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12021690","since":"1939-03-01"} -->
+<!-- {"label":"§ 156","id":"NOR40069896","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rechtsverhältnis der bisherigen Gesellschafter untereinander**
 § 156. Bis zur Beendigung der Liquidation kommen in Bezug auf das Rechtsverhältnis der bisherigen Gesellschafter unter einander sowie der Gesellschaft zu Dritten die Vorschriften des zweiten und dritten Titels zur Anwendung, soweit sich nicht aus dem gegenwärtigen Titel oder aus dem Zwecke der Liquidation ein anderes ergibt.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR12021691","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 157","id":"NOR40069897","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Anmeldung des Erlöschens; Einsichtsrecht**
 § 157. (1) Nach der Beendigung der Liquidation ist das Erlöschen der Firma von den Liquidatoren zur Eintragung in das Firmenbuch anzumelden.
-(2) Die Bücher und Papiere der aufgelösten Gesellschaft werden einem der Gesellschafter oder einem Dritten in Verwahrung gegeben. Der Gesellschafter oder der Dritte wird in Ermangelung einer Verständigung durch das Gericht bestimmt, in dessen Bezirke die Gesellschaft ihren Sitz hat.
+(2) Die Bücher und Papiere der aufgelösten Gesellschaft werden einem der Gesellschafter oder einem Dritten in Verwahrung gegeben. Der Gesellschafter oder der Dritte wird in Ermangelung einer Verständigung durch das Gericht bestimmt, in dessen Sprengel die Gesellschaft ihren Sitz hat.
 (3) Die Gesellschafter und deren Erben behalten das Recht auf Einsicht und Benutzung der Bücher und Papiere.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12021692","since":"1939-03-01"} -->
+<!-- {"label":"§ 158","id":"NOR40069898","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Andere Art der Auseinandersetzung**
 § 158. Vereinbaren die Gesellschafter statt der Liquidation eine andere Art der Auseinandersetzung, so finden, solange noch ungeteiltes Gesellschaftsvermögen vorhanden ist, im Verhältnisse zu Dritten die für die Liquidation geltenden Vorschriften entsprechende Anwendung.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12021693","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 159","id":"NOR40069899","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Sechster Titel.
-**Verjährung.**
-§ 159. (1) Die Ansprüche gegen einen Gesellschafter aus Verbindlichkeiten der Gesellschaft verjähren in fünf Jahren nach der Auflösung der Gesellschaft oder nach dem Ausscheiden des Gesellschafters, sofern nicht der Anspruch gegen die Gesellschaft einer kürzeren Verjährung unterliegt.
-(2) Die Verjährung beginnt mit dem Ende des Tages, an welchem die Auflösung der Gesellschaft oder das Ausscheiden des Gesellschafts in das Firmenbuch des für den Sitz der Gesellschaft zuständigen Gerichts eingetragen wird.
+**Sechster Titel**
+**Zeitliche Begrenzung der Haftung**
+**Ansprüche gegen einen Gesellschafter**
+§ 159. (1) Die Ansprüche gegen einen Gesellschafter aus Verbindlichkeiten der Gesellschaft verjähren in fünf Jahren nach der Auflösung der Gesellschaft, sofern nicht der Anspruch gegen die Gesellschaft einer kürzeren Verjährung unterliegt.
+(2) Die Verjährung beginnt mit dem Ende des Tages, an welchem die Auflösung der Gesellschaft in das Firmenbuch des für den Sitz der Gesellschaft zuständigen Gerichts eingetragen wird.
 (3) Wird der Anspruch des Gläubigers gegen die Gesellschaft erst nach der Eintragung fällig, so beginnt die Verjährung mit dem Zeitpunkt der Fälligkeit.
+(4) Die Unterbrechung der Verjährung gegenüber der aufgelösten Gesellschaft wirkt auch gegenüber den Gesellschaftern, die der Gesellschaft zur Zeit der Auflösung angehört haben.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12021694","since":"1939-03-01"} -->
+<!-- {"label":"§ 160","id":"NOR40069900","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 160. Die Unterbrechung der Verjährung gegenüber der aufgelösten Gesellschaft wirkt auch gegenüber den Gesellschaftern, welche der Gesellschaft zur Zeit der Auflösung angehört haben.
+**Begrenzung der Haftung des ausscheidenden Gesellschafters, Frist**
+§ 160. (1) Scheidet ein Gesellschafter aus der Gesellschaft aus, so haftet er für ihre bis dahin entstandenen Verbindlichkeiten nur, soweit sie vor Ablauf von fünf Jahren nach dem Ausscheiden fällig sind. Ansprüche daraus verjähren innerhalb der für die jeweilige Verbindlichkeit geltenden Verjährungsfrist, längstens jedoch in drei Jahren.
+(2) Die Frist beginnt mit dem Ende des Tages, an dem das Ausscheiden des Gesellschafters in das Firmenbuch eingetragen wird.
+(3) Werden Forderungen eines Gläubigers für Leistungen, die er noch vor Ausscheiden des Gesellschafters erbracht hat, erst nach Ablauf von fünf Jahren fällig, so ist der Gläubiger vom Ausscheiden des Gesellschafters zu verständigen. Bei Vorliegen eines wichtigen Grundes kann der Gläubiger vom ausscheidenden Gesellschafter die Sicherstellung seiner Ansprüche verlangen; auf dieses Recht ist er in der Verständigung hinzuweisen. Wird seinem Verlangen nicht entsprochen, so findet Abs. 1 keine Anwendung.
+(4) Wird ein Gesellschafter Kommanditist, so sind für die Begrenzung seiner Haftung für die im Zeitpunkt der Eintragung der Änderung in das Firmenbuch entstandenen Verbindlichkeiten die Abs. 1 bis 3 entsprechend anzuwenden. Dies gilt auch, wenn er in der Gesellschaft oder einem ihr als Gesellschafter angehörenden Unternehmen geschäftsführend tätig wird. Seine Haftung als Kommanditist bleibt unberührt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12021695","since":"1939-03-01"} -->
+<!-- {"label":"§ 161","id":"NOR40069901","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Zweiter Abschnitt.**
 **Kommanditgesellschaft.**
-§ 161. (1) Eine Gesellschaft, deren Zweck auf den Betrieb eines Handelsgewerbes unter gemeinschaftlicher Firma gerichtet ist, ist eine Kommanditgesellschaft, wenn bei einem oder bei einigen von den Gesellschaftern die Haftung gegenüber den Gesellschaftsgläubigern auf den Betrag einer bestimmten Vermögenseinlage beschränkt ist (Kommanditisten), während bei dem anderen Teile der Gesellschafter eine Beschränkung der Haftung nicht stattfindet (persönlich haftende Gesellschafter).
-(2) Soweit nicht in diesem Abschnitt ein anderes vorgeschrieben ist, finden auf die Kommanditgesellschaft die für die offene Handelsgesellschaft geltenden Vorschriften Anwendung.
+**Begriff, Anwendung der Vorschriften über die offene Gesellschaft**
+§ 161. (1) Eine Kommanditgesellschaft ist eine unter eigener Firma geführte Gesellschaft, bei der die Haftung gegenüber den Gesellschaftsgläubigern bei einem Teil der Gesellschafter auf einen bestimmten Betrag (Haftsumme) beschränkt ist (Kommanditisten), beim anderen Teil dagegen unbeschränkt ist (Komplementäre).
+(2) Soweit dieser Abschnitt nichts anderes bestimmt, finden auf die Kommanditgesellschaft die für die offene Gesellschaft geltenden Vorschriften Anwendung.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40013458","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 162","id":"NOR40069902","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 162. (1) Die Anmeldung der Gesellschaft hat außer den im § 106 Abs. 2 vorgesehenen Angaben die Bezeichnung der Kommanditisten und den Betrag der Einlage eines jeden von ihnen zu enthalten.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000)
-(3) Diese Vorschriften finden im Falle des Eintritts eines Kommanditisten in eine bestehende Handelsgesellschaft und im Falle des Ausscheidens eines Kommanditisten aus einer Kommanditgesellschaft entsprechende Anwendung.
+**Anmeldung zum Firmenbuch**
+§ 162. (1) Die Anmeldung hat die in § 3 Z 2 bis 4, 5, 7, 8 und 16 sowie in § 4 Z 6, gegebenenfalls auch die in § 3 Z 6, 9, 11 und 15 und in § 4 Z 2, 3, 5 und 7 FBG genannten Tatsachen zu enthalten.
+(2) Sofern der Eintritt eines Kommanditisten unter der Bedingung der Eintragung in das Firmenbuch erfolgt, hat auch der Eintretende an der Anmeldung mitzuwirken.
+(3) Diese Vorschriften finden im Falle des Eintritts eines Kommanditisten in eine bestehende Personengesellschaft und im Falle des Ausscheidens eines Kommanditisten aus einer Kommanditgesellschaft entsprechende Anwendung.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR12021697","since":"1939-03-01"} -->
+<!-- {"label":"§ 163","id":"NOR40069903","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rechtsverhältnis der Gesellschafter untereinander**
 § 163. Für das Verhältnis der Gesellschafter unter einander gelten in Ermangelung abweichender Bestimmungen des Gesellschaftsvertrags die besonderen Vorschriften der §§ 164 bis 169.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12021698","since":"1939-03-01"} -->
+<!-- {"label":"§ 164","id":"NOR40069904","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 164. Die Kommanditisten sind von der Führung der Geschäfte der Gesellschaft ausgeschlossen; sie können einer Handlung der persönlich haftenden Gesellschafter nicht widersprechen, es sei denn, daß die Handlung über den gewöhnlichen Betrieb des Handelsgewerbes der Gesellschaft hinausgeht. Die Vorschriften des § 116 Abs. 3 bleiben unberührt.
+**Geschäftsführung**
+§ 164. Die Kommanditisten sind von der Führung der Geschäfte der Gesellschaft ausgeschlossen; sie können einer Handlung der unbeschränkt haftenden Gesellschafter nicht widersprechen, es sei denn, daß die Handlung über den gewöhnlichen Betrieb des Unternehmens der Gesellschaft hinausgeht. Die Vorschriften des § 116 Abs. 3 bleiben unberührt.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR12021699","since":"1939-03-01"} -->
+<!-- {"label":"§ 165","id":"NOR40069905","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Wettbewerbsverbot**
 § 165. Die §§ 112, 113 finden auf die Kommanditisten keine Anwendung.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12021700","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 166","id":"NOR40069906","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 166. (1) Der Kommanditist ist berechtigt, die abschriftliche Mitteilung des Jahresabschlusses zu verlangen und dessen Richtigkeit unter Einsicht der Bücher und Schriften zu prüfen.
+**Kontrollrecht**
+§ 166. (1) Der Kommanditist ist berechtigt, die abschriftliche Mitteilung des Jahresabschlusses oder, wenn nach den Vorschriften des Dritten Buches keine Pflicht zur Rechnungslegung besteht, einer sonstigen Abrechnung zu verlangen und dessen Richtigkeit unter Einsicht der Bücher und Schriften zu prüfen.
 (2) Die im § 118 dem von der Geschäftsführung ausgeschlossenen Gesellschafter eingeräumten weiteren Rechte stehen dem Kommanditisten nicht zu.
-(3) Auf Antrag eines Kommanditisten kann das Gericht, wenn wichtige Gründe vorliegen, die Mitteilung einer Bilanz oder sonstiger Aufklärungen sowie die Vorlegung der Bücher und Papiere jederzeit anordnen.
+(3) Auf Antrag eines Kommanditisten kann das Gericht, wenn wichtige Gründe vorliegen, die Mitteilung einer Bilanz oder sonstiger Aufklärungen sowie die Vorlegung der Bücher und Schriften jederzeit anordnen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12021701","since":"1939-03-01"} -->
+<!-- {"label":"§ 167","id":"NOR40069907","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 167. (1) Die Vorschriften des § 120 über die Berechnung des Gewinns oder Verlustes gelten auch für den Kommanditisten.
-(2) Jedoch wird der einem Kommanditisten zukommende Gewinn seinem Kapitalanteile nur so lange zugeschrieben, als dieser den Betrag der bedungenen Einlage nicht erreicht.
-(3) An dem Verluste nimmt der Kommanditist nur bis zum Betrage seines Kapitalanteils und seiner noch rückständigen Einlage teil.
+**Berechnung von Gewinn und Verlust**
+§ 167. Soweit der Gesellschaftsvertrag nichts anderes vorsieht, ist den unbeschränkt haftenden Gesellschaftern zunächst ein ihrer Haftung angemessener Betrag des Jahresgewinns zuzuweisen. Im Übrigen ist für den diesen Betrag übersteigenden Teil des Jahresgewinns sowie für den Verlust eines Geschäftsjahrs § 121 anzuwenden.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR12021702","since":"1939-03-01"} -->
+<!-- {"label":"§ 168","id":"NOR40069908","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 168. (1) Die Anteile der Gesellschafter am Gewinne bestimmen sich, soweit der Gewinn den Betrag von vier vom Hundert der Kapitalanteile nicht übersteigt, nach den Vorschriften des § 121 Abs. 1, 2.
-(2) In Ansehung des Gewinns, welcher diesen Betrag übersteigt, sowie in Ansehung des Verlustes gilt, soweit nicht ein anderes vereinbart ist, ein den Umständen nach angemessenes Verhältnis der Anteile als bedungen.
-
-## § 169
-<!-- {"label":"§ 169","id":"NOR12021703","since":"1939-03-01"} -->
-
-§ 169. (1) Der § 122 findet auf den Kommanditisten keine Anwendung. Dieser hat nur Anspruch auf Auszahlung des ihm zukommenden Gewinns; er kann auch die Auszahlung des Gewinns nicht fordern, solange sein Kapitalanteil durch Verlust unter den auf die bedungene Einlage geleisteten Betrag herabgemindert ist oder durch die Auszahlung unter diesen Betrag herabgemindert werden würde.
+**Gewinnausschüttung**
+§ 168. (1) Der Kommanditist kann die Auszahlung des Gewinnes nicht verlangen, soweit die bedungene Einlage nicht geleistet ist oder durch dem Kommanditisten zugewiesene Verluste oder die Auszahlung des Gewinnes unter den auf sie geleisteten Betrag gemindert würde. Im Übrigen findet § 122 Anwendung.
 (2) Der Kommanditist ist nicht verpflichtet, den bezogenen Gewinn wegen späterer Verluste zurückzuzahlen.
 
-## § 170
-<!-- {"label":"§ 170","id":"NOR12021704","since":"1939-03-01"} -->
+## § 169
+<!-- {"label":"§ 169","id":"NOR40069909","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 170. Der Kommanditist ist zur Vertretung der Gesellschaft nicht ermächtigt.
+**Keine Teilnahme am Ausgleich unter den Gesellschaftern**
+§ 169. Soweit der Kommanditist die bedungene Einlage geleistet hat, sind § 137 Abs. 4 und § 155 Abs. 4 auf ihn nicht anzuwenden.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR40069910","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Vertretung**
+§ 170. Der Kommanditist ist als solcher nicht befugt, die Gesellschaft zu vertreten.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12021705","since":"1939-03-01"} -->
+<!-- {"label":"§ 171","id":"NOR40069911","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 171. (1) Der Kommanditist haftet den Gläubigern der Gesellschaft bis zur Höhe seiner Einlage unmittelbar; die Haftung ist ausgeschlossen, soweit die Einlage geleistet ist.
-(2) Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so wird während der Dauer des Verfahrens das den Gesellschaftsgläubigern nach Abs. 1 zustehende Recht durch den Konkursverwalter ausgeübt.
+**Haftung des Kommanditisten**
+§171. (1) Der Kommanditist haftet den Gläubigern der Gesellschaft bis zur Höhe der im Firmenbuch eingetragenen Haftsumme unmittelbar; die Haftung ist ausgeschlossen, soweit die Einlage geleistet ist. Auf Verlangen hat der Kommanditist den Gläubigern über die Höhe der geleisteten Einlage binnen angemessener Frist Auskunft zu geben.
+(2) Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so wird während der Dauer des Verfahrens das den Gesellschaftsgläubigern nach Abs.1 zustehende Recht durch den Masseverwalter ausgeübt.
 
 ## § 172
-<!-- {"label":"§ 172","id":"NOR12021706","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 172","id":"NOR40069912","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 172. (1) Im Verhältnisse zu den Gläubigern der Gesellschaft wird nach der Eintragung in das Firmenbuch die Einlage eines Kommanditisten durch den in der Eintragung angegebenen Betrag bestimmt.
-(2) Auf eine nicht eingetragene Erhöhung der aus dem Firmenbuch ersichtlichen Einlage können sich die Gläubiger nur berufen, wenn die Erhöhung in handelsüblicher Weise kundgemacht oder ihnen in anderer Weise von der Gesellschaft mitgeteilt worden ist.
-(3) Eine Vereinbarung der Gesellschafter, durch die einem Kommanditisten die Einlage erlassen oder gestundet wird, ist den Gläubigern gegenüber unwirksam.
-(4) Soweit die Einlage eines Kommanditisten zurückbezahlt wird, gilt sie den Gläubigern gegenüber als nicht geleistet. Das gleiche gilt, soweit ein Kommanditist Gewinnanteile entnimmt, während sein Kapitalanteil durch Verlust unter den Betrag der geleisteten Einlage herabgemindert ist, oder soweit durch die Entnahme der Kapitalanteil unter den bezeichneten Betrag herabgemindert wird.
-(5) Was ein Kommanditist auf Grund eines im guten Glauben errichteten Jahresabschlusses im guten Glauben als Gewinn bezieht, ist er in keinem Fall zurückzuzahlen verpflichtet.
+**Umfang der Haftung**
+§ 172. (1) Auf eine nicht eingetragene Erhöhung der aus dem Firmenbuch ersichtlichen Haftsumme können sich die Gläubiger nur berufen, wenn die Erhöhung in gehöriger Weise kundgemacht oder ihnen von der Gesellschaft mitgeteilt worden ist.
+(2) Eine Vereinbarung der Gesellschafter, durch die einem Kommanditisten die Einlage erlassen oder gestundet wird, ist den Gläubigern gegenüber unwirksam.
+(3) Soweit die Einlage eines Kommanditisten zurückgezahlt wird, gilt sie den Gläubigern gegenüber als nicht geleistet. Das Gleiche gilt, soweit ein Kommanditist Gewinnanteile entnimmt, obwohl frühere Verlustzuweisungen noch nicht durch spätere Gewinne ausgeglichen wurden. Ein Kommanditist, der seine Einlage geleistet und in der Folge nicht zurückerhalten hat, haftet für Verringerungen der Einlage durch Nachfolger nicht.
+(4) Was ein Kommanditist im guten Glauben als Gewinn bezieht, ist er in keinem Fall zurückzuzahlen verpflichtet.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12021707","since":"1939-03-01"} -->
+<!-- {"label":"§ 173","id":"NOR40069913","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 173. (1) Wer in eine bestehende Handelsgesellschaft als Kommanditist eintritt, haftet nach Maßgabe der §§ 171, 172 für die vor seinem Eintritte begründeten Verbindlichkeiten der Gesellschaft, ohne Unterschied, ob die Firma eine Änderung erleidet oder nicht.
+**Haftung bei Eintritt als Kommanditist**
+§ 173. (1) Wer in eine bestehende eingetragene Personengesellschaft als Kommanditist eintritt, haftet nach Maßgabe der §§ 171, 172 für die vor seinem Eintritte begründeten Verbindlichkeiten der Gesellschaft, ohne Unterschied, ob die Firma geändert wird oder nicht.
 (2) Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12021708","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 174","id":"NOR40069914","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 174. Eine Herabsetzung der Einlage eines Kommanditisten ist, solange sie nicht in das Firmenbuch des Gerichts, in dessen Bezirke die Gesellschaft ihren Sitz hat, eingetragen ist, den Gläubigern gegenüber unwirksam; Gläubiger, deren Forderungen zur Zeit der Eintragung begründet waren, brauchen die Herabsetzung nicht gegen sich gelten zu lassen.
+**Herabsetzung der Haftsumme**
+§ 174. Eine Herabsetzung der Haftsumme eines Kommanditisten ist, solange sie nicht in das Firmenbuch eingetragen ist, den Gläubigern gegenüber unwirksam; Gläubiger, deren Forderungen zur Zeit der Eintragung begründet waren, brauchen die Herabsetzung nicht gegen sich gelten zu lassen.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12021709","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 175","id":"NOR40069915","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 175. Die Erhöhung sowie die Herabsetzung einer Einlage ist durch die sämtlichen Gesellschafter zur Eintragung in das Firmenbuch anzumelden. Die Bekanntmachung der Eintragung erfolgt gemäß § 162 Abs. 2. Auf die Eintragung in das Firmenbuch des Sitzes der Gesellschaft finden die Vorschriften des § 14 keine Anwendung.
+**Anmeldung der Änderung einer Haftsumme**
+§ 175. Die Erhöhung sowie die Herabsetzung einer Haftsumme sind durch sämtliche Gesellschafter zur Eintragung in das Firmenbuch anzumelden. § 24 FBG ist nicht anzuwenden.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12021710","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 176","id":"NOR40069916","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 176. (1) Hat die Gesellschaft ihre Geschäfte begonnen, bevor sie in das Firmenbuch des Gerichts, in dessen Bezirke sie ihren Sitz hat, eingetragen ist, so haftet jeder Kommanditist, der dem Geschäftsbeginne zugestimmt hat, für die bis zur Eintragung begründeten Verbindlichkeiten der Gesellschaft gleich einem persönlich haftenden Gesellschafter, es sei denn, daß seine Beteiligung als Kommanditist dem Gläubiger bekannt war. Diese Vorschrift kommt nicht zur Anwendung, soweit sich aus dem § 2 ein anderes ergibt.
-(2) Tritt ein Kommanditist in eine bestehende Handelsgesellschaft ein, so findet die Vorschrift des Abs. 1 Satz 1 für die in der Zeit zwischen seinem Eintritt und dessen Eintragung in das Firmenbuch begründeten Verbindlichkeiten der Gesellschaft entsprechende Anwendung.
+**Haftungsumfang vor Eintragung der Gesellschaft, bei Eintritt in diese**
+§ 176. (1) Handeln Gesellschafter oder zur Vertretung der Gesellschaft bestellte Personen nach Errichtung, aber vor Entstehung der Gesellschaft in deren Namen, so haftet der Kommanditist für die in der Zeit bis zur Eintragung begründeten Verbindlichkeiten der Gesellschaft bis zur Höhe seiner Haftsumme. Dies gilt auch dann, wenn ein handelnder Gesellschafter nicht, nicht allein oder nur beschränkt vertretungsbefugt ist, der Dritte den Mangel der Vertretungsmacht aber weder kannte noch kennen musste.
+(2) Tritt ein Kommanditist in eine bestehende Personengesellschaft ein, so findet Abs. 1 für die in der Zeit zwischen seinem Eintritt und seiner Eintragung in das Firmenbuch begründeten Verbindlichkeiten der Gesellschaft entsprechende Anwendung. § 171 Abs. 1 gilt sinngemäß.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12021711","since":"1939-03-01"} -->
+<!-- {"label":"§ 177","id":"NOR40069917","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Tod des Kommanditisten**
 § 177. Der Tod eines Kommanditisten hat die Auflösung der Gesellschaft nicht zur Folge.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12021712","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 178","id":"NOR40069918","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-**DRITTER ABSCHNITT**
+**Dritter Abschnitt**
+**Ergänzende Bestimmung zur Gesellschaft bürgerlichen Rechts;**
 **Stille Gesellschaft**
-**Begriff und Wesen der stillen Gesellschaft**
-§ 178. (1) Wer sich als stiller Gesellschafter an dem Handelsgewerbe, das ein anderer betreibt, mit einer Vermögenseinlage beteiligt, hat die Einlage so zu leisten, daß sie in das Vermögen des Inhabers des Handelsgeschäfts übergeht.
-(2) Der Inhaber wird aus den in dem Betrieb geschlossenen Geschäften allein berechtigt und verpflichtet.
+**Rechtsgeschäftliches Handeln für eine unternehmerisch tätige Gesellschaft bürgerlichen Rechts**
+§ 178. Handeln Gesellschafter einer unternehmerisch tätigen Gesellschaft bürgerlichen Rechts, die im Geschäftsverkehr unter einem eigenen Namen auftritt, oder zur Vertretung der Gesellschaft bestellte Personen in deren Namen, so werden alle Gesellschafter daraus berechtigt und verpflichtet. Dies gilt auch dann, wenn ein handelnder Gesellschafter nicht, nicht allein oder nur beschränkt vertretungsbefugt ist, der Dritte den Mangel der Vertretungsmacht aber weder kannte noch kennen musste.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12021904","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 179","id":"NOR40069919","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-**Keine Anwendung des ABGB**
-§ 179. Auf die stille Gesellschaft sind die Vorschriften des 27. Hauptstücks des Zweiten Teils des allgemeinen bürgerlichen Gesetzbuchs nicht anzuwenden. An ihrer Stelle finden die nachstehenden Vorschriften Anwendung.
+**Begriff und Wesen der stillen Gesellschaft**
+§ 179. (1) Wer sich als stiller Gesellschafter an dem Unternehmen, das ein anderer betreibt, mit einer Vermögenseinlage beteiligt, hat die Einlage so zu leisten, daß sie in das Vermögen des Inhabers des Unternehmens übergeht.
+(2) Der Inhaber wird aus den in dem Betrieb geschlossenen Geschäften allein berechtigt und verpflichtet.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR12021905","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 180","id":"NOR40069920","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-**Einlage des stillen Gesellschafters; Sorgfaltspflicht**
-§ 180. (1) Zur Erhöhung der vereinbarten oder zur Ergänzung der durch Verlust verminderten Einlage ist der stille Gesellschafter nicht verpflichtet.
-(2) Die Gesellschafter haben bei Erfüllung der ihnen obliegenden Verpflichtungen nur für diejenige Sorgfalt einzustehen, die sie in eigenen Angelegenheiten anzuwenden pflegen. Von der Haftung wegen grober Fahrlässigkeit werden sie durch diese Vorschrift nicht befreit.
+**Einlage des stillen Gesellschafters;**
+§ 180. Zur Erhöhung der vereinbarten oder zur Ergänzung der durch Verlust verminderten Einlage ist der stille Gesellschafter nicht verpflichtet.
 
 ## § 181
 <!-- {"label":"§ 181","id":"NOR12021906","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -830,10 +970,10 @@ Sechster Titel.
 (3) Der Gewinn, der von dem stillen Gesellschafter nicht behoben wird, vermehrt dessen Einlage nicht, sofern nicht ein anderes vereinbart ist.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12021908","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 183","id":"NOR40069921","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Kontrollrecht des stillen Gesellschafters**
-§ 183. (1) Der stille Gesellschafter ist berechtigt, die abschriftliche Mitteilung des Jahresabschlusses zu verlangen und dessen Richtigkeit unter Einsicht der Bücher und Schriften zu prüfen.
+§ 183. (1) Der stille Gesellschafter ist berechtigt, die abschriftliche Mitteilung des Jahresabschlusses oder, wenn nach den Vorschriften des Dritten Buches keine Pflicht zur Rechnungslegung besteht, einer sonstigen Abrechnung zu verlangen und dessen Richtigkeit unter Einsicht der Bücher und Schriften zu prüfen.
 (2) Die im § 118 dem von der Geschäftsführung ausgeschlossenen Gesellschafter eingeräumten weiteren Rechte stehen dem stillen Gesellschafter nicht zu.
 (3) Auf Antrag des stillen Gesellschafters kann das Gericht, wenn wichtige Gründe vorliegen, die Mitteilung eines Status oder sonstiger Aufklärungen sowie die Vorlage der Bücher und Schriften jederzeit anordnen.
 
@@ -845,37 +985,37 @@ Sechster Titel.
 (2) Durch den Tod des stillen Gesellschafters wird die Gesellschaft nicht aufgelöst.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12021910","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 185","id":"NOR40069922","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Andere Auflösungsgründe**
 § 185. (1) Wird der vereinbarte Zweck erreicht oder seine Erreichung unmöglich, so endet die stille Gesellschaft, auch wenn sie auf bestimmte Zeit eingegangen worden und diese Zeit noch nicht abgelaufen ist.
-(2) Die stille Gesellschaft wird ferner durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters und, wenn der Gesellschaftsvertrag nichts anderes bestimmt, durch den Tod des Inhabers des Handelsgeschäfts aufgelöst. § 137 über die Fürsorgepflicht beim Tod oder Konkurs eines Gesellschafters ist sinngemäß anzuwenden.
+(2) Die stille Gesellschaft wird ferner durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters und, wenn der Gesellschaftsvertrag nichts anderes bestimmt, durch den Tod des Inhabers des Unternehmens aufgelöst. § 136 über die Fürsorgepflicht beim Tod oder Konkurs eines Gesellschafters ist sinngemäß anzuwenden.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR12021911","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 186","id":"NOR40069923","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Auseinandersetzung**
-§ 186. (1) Nach der Auflösung der Gesellschaft hat sich der Inhaber des Handelsgeschäfts mit dem stillen Gesellschafter auseinanderzusetzen und dessen Guthaben in Geld zu berichtigen.
-(2) Die zur Zeit der Auflösung schwebenden Geschäfte werden von dem Inhaber des Handelsgeschäfts abgewickelt. Der stille Gesellschafter nimmt teil an dem Gewinn oder Verlust, der sich aus diesen Geschäften ergibt.
+§ 186. (1) Nach der Auflösung der Gesellschaft hat sich der Inhaber des Unternehmens mit dem stillen Gesellschafter auseinanderzusetzen und dessen Guthaben in Geld zu berichtigen.
+(2) Die zur Zeit der Auflösung schwebenden Geschäfte werden von dem Inhaber des Unternehmens abgewickelt. Der stille Gesellschafter nimmt teil an dem Gewinn oder Verlust, der sich aus diesen Geschäften ergibt.
 (3) Er kann am Schluß jedes Geschäftsjahrs Rechenschaft über die inzwischen beendigten Geschäfte, Auszahlung des ihm gebührenden Betrags und Auskunft über den Stand der noch schwebenden Geschäfte verlangen.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12021912","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 187","id":"NOR40069924","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Konkurs des Inhabers**
-§ 187. (1) Wird über das Vermögen des Inhabers des Handelsgeschäfts der Konkurs eröffnet, so kann der stille Gesellschafter wegen der Einlage, soweit sie den Betrag des auf ihn fallenden Anteils am Verlust übersteigt, seine Forderung als Konkursgläubiger geltend machen.
+§187. (1) Wird über das Vermögen des Inhabers des Unternehmens der Konkurs eröffnet, so kann der stille Gesellschafter wegen der Einlage, soweit sie den Betrag des auf ihn fallenden Anteils am Verlust übersteigt, seine Forderung als Konkursgläubiger geltend machen.
 (2) Ist die Einlage noch nicht zur Gänze geleistet worden, so hat sie der stille Gesellschafter bis zu dem Betrag, welcher zur Deckung seines Anteils am Verlust erforderlich ist, zur Konkursmasse einzuzahlen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12021913","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 188","id":"NOR40069925","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Anfechtung im Konkurs**
-§ 188. (1) Ist auf Grund einer in dem letzten Jahr vor der Eröffnung des Konkurses zwischen dem Inhaber des Handelsgeschäfts und dem stillen Gesellschafter getroffenen Vereinbarung diesem die Einlage ganz oder teilweise zurückgewährt oder sein Anteil an dem entstandenen Verlust ganz oder teilweise erlassen worden, so kann die Rückgewähr oder der Erlaß vom Masseverwalter angefochten werden. Es begründet keinen Unterschied, ob die Rückgewähr oder der Erlaß unter Auflösung der Gesellschaft stattgefunden hat oder nicht.
+§188. (1) Ist auf Grund einer in dem letzten Jahr vor der Eröffnung des Konkurses zwischen dem Inhaber des Unternehmens und dem stillen Gesellschafter getroffenen Vereinbarung diesem die Einlage ganz oder teilweise zurückgewährt oder sein Anteil an dem entstandenen Verlust ganz oder teilweise erlassen worden, so kann die Rückgewähr oder der Erlaß vom Masseverwalter angefochten werden. Es begründet keinen Unterschied, ob die Rückgewähr oder der Erlaß unter Auflösung der Gesellschaft stattgefunden hat oder nicht.
 (2) Die Anfechtung ist ausgeschlossen, wenn der Konkurs in Umständen seinen Grund hat, die erst nach der Vereinbarung der Rückgewähr oder des Erlasses eingetreten sind.
 (3) Die Vorschriften der Konkursordnung über die Geltendmachung der Anfechtung und deren Wirkung finden Anwendung.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12021413","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 189","id":"NOR40078388","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Drittes Buch**
 **Rechnungslegung**
@@ -890,53 +1030,55 @@ Sechster Titel.
 (4) Für Unternehmen, die gemäß § 2 zur Eintragung ihres Unternehmens in das Firmenbuch verpflichtet sind, gelten die Vorschriften dieses Abschnittes schon von dem Zeitpunkt an, in dem diese Verpflichtung entstanden ist.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR12021915","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 190","id":"NOR40069927","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-**Führung der Handelsbücher**
-§ 190. (1) Bei der Führung der Handelsbücher und bei den sonst erforderlichen Aufzeichnungen hat sich der Kaufmann einer lebenden Sprache zu bedienen. Werden Abkürzungen, Zahlen, Buchstaben oder Symbole verwendet, muß im Einzelfall deren Bedeutung eindeutig festliegen.
-(2) Die Eintragungen in Büchern und die sonst erforderlichen Aufzeichnungen müssen vollständig, richtig, zeitgerecht und geordnet vorgenommen werden.
-(3) Eine Eintragung oder eine Aufzeichnung darf nicht in einer Weise verändert werden, daß der ursprüngliche Inhalt nicht mehr feststellbar ist. Auch solche Veränderungen dürfen nicht vorgenommen werden, deren Beschaffenheit es ungewiß läßt, ob sie ursprünglich oder erst später gemacht worden sind.
+**Führung der Bücher**
+§ 190. (1) Der Unternehmer hat Bücher zu führen und in diesen seine unternehmensbezogenen Geschäfte und die Lage seines Vermögens nach den Grundsätzen ordnungsmäßiger Buchführung ersichtlich zu machen. Die Buchführung muss so beschaffen sein, dass sie einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle und über die Lage des Unternehmens vermitteln kann. Die Geschäftsvorfälle müssen sich in ihrer Entstehung und Abwicklung verfolgen lassen.
+(2) Bei der Führung der Bücher und bei den sonst erforderlichen Aufzeichnungen hat sich der Unternehmer einer lebenden Sprache zu bedienen. Werden Abkürzungen, Zahlen, Buchstaben oder Symbole verwendet, so muss im Einzelfall deren Bedeutung eindeutig festliegen.
+(3) Die Eintragungen in Büchern und die sonst erforderlichen Aufzeichnungen müssen vollständig, richtig, zeitgerecht und geordnet vorgenommen werden.
+(4) Eine Eintragung oder eine Aufzeichnung darf nicht in einer Weise verändert werden, dass der ursprüngliche Inhalt nicht mehr feststellbar ist. Auch darf durch eine Veränderung keine Ungewissheit darüber entstehen, ob eine Eintragung oder Aufzeichnung ursprünglich oder zu einem späteren Zeitpunkt gemacht wurde.
+(5) Der Unternehmer kann zur ordnungsmäßigen Buchführung und zur Aufbewahrung seiner Geschäftsbriefe (§ 212 Abs. 1) Datenträger benützen. Hierbei muss die inhaltsgleiche, vollständige und geordnete, hinsichtlich der in § 212 Abs. 1 genannten Schriftstücke auch die urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfristen jederzeit gewährleistet sein. Werden solche Schriftstücke auf elektronischem Weg übertragen, so muss ihre Lesbarkeit in geeigneter Form gesichert sein. Soweit die Schriftstücke nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR12021916","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 191","id":"NOR40069928","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Inventar**
-§ 191. (1) Der Kaufmann hat zu Beginn seines Handelsgewerbes die diesem gewidmeten Vermögensgegenstände und Schulden genau zu verzeichnen und deren Wert anzugeben (Inventar).
+§ 191. (1) Der Unternehmer hat zu Beginn seines Unternehmens die diesem gewidmeten Vermögensgegenstände und Schulden genau zu verzeichnen und deren Wert anzugeben (Inventar).
 (2) Er hat für den Schluß eines jeden Geschäftsjahrs ein solches Inventar aufzustellen.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR12021917","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 192","id":"NOR40069929","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Inventurverfahren**
 § 192. (1) Die Vermögensgegenstände sind im Regelfall im Weg einer körperlichen Bestandsaufnahme zu erfassen.
 (2) Bei der Inventur für den Schluß eines Geschäftsjahrs bedarf es einer körperlichen Bestandsaufnahme der Vermögensgegenstände für diesen Zeitpunkt nicht, soweit durch Anwendung eines den Grundsätzen ordnungsmäßiger Buchführung entsprechenden anderen Verfahrens gesichert ist, daß der Bestand der Vermögensgegenstände nach Art, Menge und Wert auch ohne die körperliche Bestandsaufnahme für diesen Zeitpunkt festgestellt werden kann.
 (3) In dem Inventar für den Schluß eines Geschäftsjahrs müssen Vermögensgegenstände nicht verzeichnet werden, wenn
-- 1. der Kaufmann ihren Bestand auf Grund einer körperlichen Bestandsaufnahme oder auf Grund eines gemäß Abs. 2 zulässigen anderen Verfahrens nach Art, Menge und Wert in einem besonderen Inventar verzeichnet hat, das für einen Tag innerhalb der letzten drei Monate vor oder der beiden ersten Monate nach dem Schluß des Geschäftsjahrs aufgestellt ist, und
+- 1. der Unternehmer ihren Bestand auf Grund einer körperlichen Bestandsaufnahme oder auf Grund eines gemäß Abs. 2 zulässigen anderen Verfahrens nach Art, Menge und Wert in einem besonderen Inventar verzeichnet hat, das für einen Tag innerhalb der letzten drei Monate vor oder der ersten beiden Monate nach dem Schluß des Geschäftsjahrs aufgestellt ist, und
 - 2. auf Grund des besonderen Inventars durch Anwendung eines den Grundsätzen ordnungsmäßiger Buchführung entsprechenden Fortschreibungs- oder Rückrechnungsverfahrens gesichert ist, daß der am Schluß des Geschäftsjahrs vorhandene Bestand der Vermögensgegenstände für diesen Zeitpunkt ordnungsgemäß bewertet werden kann.
 (4) Bei der Inventur darf der Bestand von Vermögensgegenständen nach Art, Menge und Wert auch mit Hilfe anerkannter mathematischstatistischer Methoden auf Grund von Stichproben ermittelt werden. Das Verfahren muß den Grundsätzen ordnungsmäßiger Buchführung entsprechen. Der Aussagewert des auf diese Weise aufgestellten Inventars muß dem Aussagewert eines auf Grund einer körperlichen Bestandsaufnahme aufgestellten Inventars gleichkommen.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR12040482","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 193","id":"NOR40069930","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **ZWEITER TITEL**
 **Eröffnungsbilanz, Jahresabschluß**
 **Pflicht zur Aufstellung**
-§ 193. (1) Der Kaufmann hat zu Beginn seines Handelsgewerbes eine Eröffnungsbilanz nach den Grundsätzen ordnungsmäßiger Buchführung aufzustellen.
+§ 193. (1) Der Unternehmer hat zu Beginn seines Unternehmens eine Eröffnungsbilanz nach den Grundsätzen ordnungsmäßiger Buchführung aufzustellen.
 (2) Er hat sodann für den Schluß eines jeden Geschäftsjahrs in den ersten neun Monaten des Geschäftsjahrs für das vorangegangene Geschäftsjahr einen Jahresabschluß aufzustellen.
 (3) Die Dauer des Geschäftsjahrs darf zwölf Monate nicht überschreiten.
 (4) Der Jahresabschluß besteht aus der Bilanz und der Gewinn- und Verlustrechnung; er ist in Euro und in deutscher Sprache unbeschadet der volksgruppenrechtlichen Bestimmungen in der jeweils geltenden Fassung aufzustellen.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR12021919","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 194","id":"NOR40069931","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Unterzeichnung**
-§ 194. Der Jahresabschluß ist vom Kaufmann unter Beisetzung des Datums zu unterzeichnen. Sind mehrere persönlich haftende Gesellschafter vorhanden, so haben sie alle zu unterzeichnen.
+§ 194. Der Jahresabschluß ist vom Unternehmer unter Beisetzung des Datums zu unterzeichnen. Sind mehrere unbeschränkt haftende Gesellschafter vorhanden, so haben sie alle zu unterzeichnen.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR12021920","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 195","id":"NOR40069932","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Inhalt des Jahresabschlusses**
-§ 195. Der Jahresabschluß hat den Grundsätzen ordnungsmäßiger Buchführung zu entsprechen. Er ist klar und übersichtlich aufzustellen. Er hat dem Kaufmann ein möglichst getreues Bild der Vermögens- und Ertragslage des Unternehmens zu vermitteln.
+§ 195. Der Jahresabschluß hat den Grundsätzen ordnungsmäßiger Buchführung zu entsprechen. Er ist klar und übersichtlich aufzustellen. Er hat dem Unternehmer ein möglichst getreues Bild der Vermögens- und Ertragslage des Unternehmens zu vermitteln.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12021921","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -953,10 +1095,10 @@ Sechster Titel.
 (2) Für immaterielle Gegenstände des Anlagevermögens, die nicht entgeltlich erworben wurden, darf ein Aktivposten nicht angesetzt werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40043962","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 198","id":"NOR40069933","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Inhalt der Bilanz**
-§ 198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die unversteuerten Rücklagen, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern.
+§198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die unversteuerten Rücklagen, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des §195 aufzugliedern.
 (2) Als Anlagevermögen sind die Gegenstände auszuweisen, die bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
 (3) Die Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes dürfen als Aktivposten ausgewiesen werden. Der Posten ist in der Bilanz vor dem Posten „Anlagevermögen” unter der Bezeichnung „Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes” auszuweisen.
 (4) Als Umlaufvermögen sind die Gegenstände auszuweisen, die nicht bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
@@ -964,16 +1106,16 @@ Sechster Titel.
 (6) Als Rechnungsabgrenzungsposten sind auf der Passivseite Einnahmen vor dem Abschlußstichtag auszuweisen, soweit sie Ertrag für eine bestimmte Zeit nach diesem Tag sind.
 (7) Ist der Rückzahlungsbetrag einer Verbindlichkeit zum Zeitpunkt ihrer Begründung höher als der Ausgabebetrag, so darf der Unterschiedsbetrag in den Rechnungsabgrenzungsposten auf der Aktivseite aufgenommen und muß dann gesondert ausgewiesen werden. Der eingesetzte Betrag ist durch planmäßige jährliche Abschreibung zu tilgen.
 (8) Für Rückstellungen gilt folgendes:
-- 1. Rückstellungen sind für ungewisse Verbindlichkeiten und für drohende Verluste aus schwebenden Geschäften zu bilden, die am Abschlußstichtag wahrscheinlich oder sicher, aber hinsichtlich ihrer Höhe oder dem Zeitpunkt ihres Eintritts unbestimmt sind.
-- 2. Rückstellungen dürfen außerdem für ihrer Eigenart nach genau umschriebene, dem Geschäftsjahr oder einem früheren Geschäftsjahr zuzuordnende Aufwendungen gebildet werden, die am Abschlußstichtag wahrscheinlich oder sicher, aber hinsichtlich ihrer Höhe oder dem Zeitpunkt ihres Eintritts unbestimmt sind. Derartige Rückstellungen sind zu bilden, soweit dies den Grundsätzen ordnungsmäßiger Buchführung entspricht.
+- 1. Rückstellungen sind für ungewisse Verbindlichkeiten und für drohende Verluste aus schwebenden Geschäften zu bilden, die am Abschlußstichtag wahrscheinlich oder sicher, aber hinsichtlich ihrer Höhe oder des Zeitpunkts ihres Eintritts unbestimmt sind.
+- 2. Rückstellungen dürfen außerdem für ihrer Eigenart nach genau umschriebene, dem Geschäftsjahr oder einem früheren Geschäftsjahr zuzuordnende Aufwendungen gebildet werden, die am Abschlußstichtag wahrscheinlich oder sicher, aber hinsichtlich ihrer Höhe oder des Zeitpunkts ihres Eintritts unbestimmt sind. Derartige Rückstellungen sind zu bilden, soweit dies den Grundsätzen ordnungsmäßiger Buchführung entspricht.
 - 3. Andere Rückstellungen als die gesetzlich vorgesehenen dürfen nicht gebildet werden. Eine Verpflichtung zur Rückstellungsbildung besteht nicht, soweit es sich um Beträge von untergeordneter Bedeutung handelt.
 - 4. Rückstellungen sind insbesondere zu bilden für
   - a) Anwartschaften auf Abfertigungen,
   - b) laufende Pensionen und Anwartschaften auf Pensionen,
   - c) Kulanzen, nicht konsumierten Urlaub, Jubiläumsgelder, Heimfallasten und Produkthaftungsrisken,
   - d) auf Gesetz oder Verordnung beruhende Verpflichtungen zur Rücknahme und Verwertung von Erzeugnissen.
-(9) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu niedrig, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn niedriger als das handelsrechtliche Ergebnis ist, und gleicht sich der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so ist in Höhe der voraussichtlichen Steuerbelastung nachfolgender Geschäftsjahre eine Rückstellung zu bilden und in der Bilanz gesondert auszuweisen oder im Anhang gesondert anzugeben. Soweit eine unversteuerte Rücklage (§ 205) ausgewiesen ist, bedarf es einer solchen Rückstellung nicht. Die Rückstellung ist aufzulösen, sobald die höhere Steuerbelastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
-(10) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu hoch, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn höher als das handelsrechtliche Ergebnis ist, und gleicht sich der zu hohe Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so darf in Höhe der voraussichtlichen Steuerentlastung nachfolgender Geschäftsjahre ein Abgrenzungsposten auf der Aktivseite der Bilanz gebildet werden, der gesondert auszuweisen ist. Der Betrag ist aufzulösen, sobald die Steuerentlastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
+(9) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu niedrig, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn niedriger als das unternehmensrechtliche Ergebnis ist, und gleicht sich der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so ist in Höhe der voraussichtlichen Steuerbelastung nachfolgender Geschäftsjahre eine Rückstellung zu bilden und in der Bilanz gesondert auszuweisen oder im Anhang gesondert anzugeben. Soweit eine unversteuerte Rücklage (§205) ausgewiesen ist, bedarf es einer solchen Rückstellung nicht. Die Rückstellung ist aufzulösen, sobald die höhere Steuerbelastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
+(10) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu hoch, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn höher als das unternehmensrechtliche Ergebnis ist, und gleicht sich der zu hohe Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so darf in Höhe der voraussichtlichen Steuerentlastung nachfolgender Geschäftsjahre ein Abgrenzungsposten auf der Aktivseite der Bilanz gebildet werden, der gesondert auszuweisen ist. Der Betrag ist aufzulösen, sobald die Steuerentlastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12038623","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1036,7 +1178,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (3) (Anm.: aufgehoben durch BGBl. Nr. 304/1996)
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR12021929","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 205","id":"NOR40069934","since":"2007-01-01"} -->
 
 **Unversteuerte Rücklagen**
 § 205. (1) Sonderabschreibungen von Vermögensgegenständen des Anlagevermögens, die auf Grund steuerlicher Vorschriften vorgenommen worden sind (Bewertungsreserve), und sonstige unversteuerte Rücklagen sind unter Angabe der Vorschriften, nach denen sie gebildet sind, auf der Passivseite auszuweisen. Bei Vollabschreibung geringwertiger Vermögensgegenstände des Anlagevermögens ist nur dann entsprechend diesen Bestimmungen eine Rücklage zu bilden, wenn die Abschreibung betragsmäßig von wesentlichem Umfang ist.
@@ -1051,12 +1193,12 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (3) Bei Aufträgen, deren Ausführung sich über mehr als zwölf Monate erstreckt, dürfen angemessene Teile der Verwaltungs- und Vertriebskosten angesetzt werden, falls eine verläßliche Kostenrechnung vorliegt und soweit aus der weiteren Auftragsabwicklung keine Verluste drohen.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12038627","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 207","id":"NOR40069935","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Abschreibungen auf Gegenstände des Umlaufvermögens**
-§ 207. (1) Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um diese mit dem Wert anzusetzen, der sich aus einem niedrigeren Börsenkurs oder Marktpreis am Abschlußstichtag ergibt. Ist ein Börsenkurs oder Marktpreis nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den Wert, der dem Vermögensgegenstand am Abschlußstichtag beizulegen ist, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
-(2) Außerdem dürfen Gegenstände des Umlaufvermögens abgeschrieben werden, soweit dies nach vernünftiger kaufmännischer Beurteilung notwendig ist, um zu verhindern, daß in der nächsten Zukunft der Wertansatz dieses Vermögensgegenstands auf Grund von Wertschwankungen geändert werden muß. Der Betrag dieser Abschreibungen ist in der Gewinn- und Verlustrechnung gesondert auszuweisen.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 304/1996)
+§207. (1) Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um diese mit dem Wert anzusetzen, der sich aus einem niedrigeren Börsenkurs oder Marktpreis am Abschlußstichtag ergibt. Ist ein Börsenkurs oder Marktpreis nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den Wert, der dem Vermögensgegenstand am Abschlußstichtag beizulegen ist, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
+(2) Außerdem dürfen Gegenstände des Umlaufvermögens abgeschrieben werden, soweit dies nach vernünftiger unternehmerischer Beurteilung notwendig ist, um zu verhindern, daß in der nächsten Zukunft der Wertansatz dieses Vermögensgegenstands auf Grund von Wertschwankungen geändert werden muß. Der Betrag dieser Abschreibungen ist in der Gewinn- und Verlustrechnung gesondert auszuweisen.
+(3) (Anm.: aufgehoben durch BGBl. Nr.304/1996)
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12038628","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1080,39 +1222,39 @@ Wertansätze für Gegenstände des Anlagevermögens;
 §210. Die für das Ingangsetzen und Erweitern eines Betriebes aktivierten Beträge sind für jedes Geschäftsjahr zu mindestens einem Fünftel abzuschreiben. Bei der Bemessung des Abschreibungszeitraums ist auf den Grundsatz der Vorsicht (§201 Abs.2 Z4) Bedacht zu nehmen.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12038630","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 211","id":"NOR40069936","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Wertansätze von Passivposten**
-§ 211. (1) Verbindlichkeiten sind zu ihrem Rückzahlungsbetrag, Rentenverpflichtungen zum Barwert der zukünftigen Auszahlungen anzusetzen. Rückstellungen sind in der Höhe anzusetzen, die nach vernünftiger kaufmännischer Beurteilung notwendig ist. Im Rahmen der Bewertung ist auf den Grundsatz der Vorsicht (§ 201 Abs. 2 Z 4) Bedacht zu nehmen.
+§ 211. (1) Verbindlichkeiten sind zu ihrem Rückzahlungsbetrag, Rentenverpflichtungen zum Barwert der zukünftigen Auszahlungen anzusetzen. Rückstellungen sind in der Höhe anzusetzen, die nach vernünftiger unternehmerischer Beurteilung notwendig ist. Im Rahmen der Bewertung ist auf den Grundsatz der Vorsicht (§ 201 Abs. 2 Z 4) Bedacht zu nehmen.
 (2) Rückstellungen für laufende Pensionen und Anwartschaften auf Pensionen sowie ähnliche Verpflichtungen sind mit dem sich nach versicherungsmathematischen Grundsätzen ergebenden Betrag anzusetzen. Anwartschaften auf Abfertigungen sind entsprechend zu bewerten, wobei jedoch vereinfachend auch ein bestimmter Prozentsatz der fiktiven Ansprüche zum jeweiligen Bilanzstichtag angesetzt werden darf, sofern dagegen im Einzelfall keine erheblichen Bedenken bestehen.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12021936","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 212","id":"NOR40069937","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **VIERTER TITEL**
 **Aufbewahrung und Vorlage von Unterlagen**
 **Aufbewahrungspflicht, Aufbewahrungsfrist**
-§ 212. (1) Der Kaufmann hat seine Handelsbücher, Inventare, Eröffnungsbilanzen, Jahresabschlüsse samt den Lageberichten, Konzernabschlüsse samt den Konzernlageberichten, empfangene Handelsbriefe, Abschriften der abgesendeten Handelsbriefe und Belege für Buchungen in den von ihm gemäß § 189 Abs. 1 zu führenden Büchern (Buchungsbelege) sieben Jahre lang geordnet aufzubewahren; darüber hinaus noch solange, als sie für ein anhängiges gerichtliches oder behördliches Verfahren, in dem der Kaufmann Parteistellung hat, von Bedeutung sind.
-(2) Die Frist läuft vom Schluß des Kalenderjahrs an, für das die letzte Eintragung in das Handelsbuch vorgenommen, das Inventar aufgestellt, die Eröffnungsbilanz und der Jahresabschluß festgestellt, der Konzernabschluß aufgestellt oder der Handelsbrief empfangen oder abgesendet worden ist.
+§ 212. (1) Der Unternehmer hat seine Bücher, Inventare, Eröffnungsbilanzen, Jahresabschlüsse samt den Lageberichten, Konzernabschlüsse samt den Konzernlageberichten, empfangene Geschäftsbriefe, Abschriften der abgesendeten Geschäftsbriefe und Belege für Buchungen in den von ihm gemäß § 189 Abs. 1 zu führenden Büchern (Buchungsbelege) sieben Jahre lang geordnet aufzubewahren; darüber hinaus noch solange, als sie für ein anhängiges gerichtliches oder behördliches Verfahren, in dem der Unternehmer Parteistellung hat, von Bedeutung sind.
+(2) Die Frist läuft vom Schluß des Kalenderjahrs an, für das die letzte Bucheintragung vorgenommen, das Inventar aufgestellt, die Eröffnungsbilanz und der Jahresabschluß festgestellt, der Konzernabschluß aufgestellt oder der Geschäftsbrief empfangen oder abgesendet worden ist.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12021937","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 213","id":"NOR40069938","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Vorlage im Rechtsstreit**
-§ 213. (1) Im Laufe eines Rechtsstreits kann das Gericht auf Antrag oder von Amts wegen die Vorlage der Handelsbücher einer Partei anordnen.
+§ 213. (1) Im Laufe eines Rechtsstreits kann das Gericht auf Antrag oder von Amts wegen die Vorlage der Bücher einer Partei anordnen.
 (2) Die Vorschriften der Zivilprozeßordnung über die Verpflichtung des Prozeßgegners zur Vorlage von Urkunden bleiben unberührt.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR12021938","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 214","id":"NOR40069939","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Auszug bei Vorlage im Rechtsstreit**
-§ 214. Werden in einem Rechtsstreit Handelsbücher vorgelegt, so ist in sie, soweit sie den Streitpunkt betreffen, unter Zuziehung der Parteien Einsicht zu nehmen und geeignetenfalls ein Auszug davon anzufertigen. Der übrige Inhalt der Bücher ist dem Gericht insoweit offenzulegen, als es zur Prüfung ihrer ordnungsmäßigen Führung notwendig ist.
+§ 214. Werden in einem Rechtsstreit Bücher vorgelegt, so ist in sie, soweit sie den Streitpunkt betreffen, unter Zuziehung der Parteien Einsicht zu nehmen und geeignetenfalls ein Auszug davon anzufertigen. Der übrige Inhalt der Bücher ist dem Gericht insoweit offenzulegen, als es zur Prüfung ihrer ordnungsmäßigen Führung notwendig ist.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR12021939","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 215","id":"NOR40069940","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Vorlage bei Vermögensauseinandersetzungen**
-§ 215. Bei Vermögensauseinandersetzungen, insbesondere in Erbschafts-, Gütergemeinschafts- und Gesellschaftsteilungssachen, darf das Gericht die Vorlage der Handelsbücher zur Kenntnisnahme von ihrem ganzen Inhalt anordnen.
+§ 215. Bei Vermögensauseinandersetzungen, insbesondere in Erbschafts-, Gütergemeinschafts- und Gesellschaftsteilungssachen, darf das Gericht die Vorlage der Bücher zur Kenntnisnahme von ihrem ganzen Inhalt anordnen.
 
 ## § 216
 <!-- {"label":"§ 216","id":"NOR12021940","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1121,14 +1263,14 @@ Wertansätze für Gegenstände des Anlagevermögens;
 § 216. Wer Eintragungen oder Aufbewahrungen in der Form des § 189 Abs. 3 vorgenommen hat muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, die benötigte Anzahl ohne Hilfsmittel lesbarer, dauerhafter Wiedergaben beibringen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40061599","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 221","id":"NOR40069941","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **ZWEITER ABSCHNITT**
 Ergänzende Vorschriften für Kapitalgesellschaften
 (Aktiengesellschaften und Gesellschaften mit beschränkter Haftung)
-ERSTER TITEL
-Größenklassen
-Umschreibung
+**ERSTER TITEL**
+**Größenklassen**
+**Umschreibung**
 § 221. (1) Kleine Kapitalgesellschaften sind solche, die mindestens zwei der drei nachstehenden Merkmale nicht überschreiten:
 - 1. 3,65 Millionen Euro Bilanzsumme;
 - 2. 7,3 Millionen Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
@@ -1141,7 +1283,7 @@ Umschreibung
 (4) Die Rechtsfolgen der Größenmerkmale (Abs. 1 bis Abs. 3 erster Satz) treten ab dem folgenden Geschäftsjahr ein, wenn diese Merkmale
 - 1. an den Abschlußstichtagen von zwei aufeinanderfolgenden Geschäftsjahren überschritten beziehungsweise nicht mehr überschritten werden;
 - 2. bei Umgründungen (Verschmelzung, Umwandlung, Einbringung, Zusammenschluß, Realteilung oder Spaltung) und Neugründungen am ersten Abschlußstichtag nach der Umgründung oder Neugründung vorliegen; dies gilt auch bei der Aufgabe eines Betriebes oder eines Teilbetriebes, wenn die Größenmerkmale um mindestens die Hälfte unterschritten werden.
-(5) Ist bei einer Personengesellschaft des Handelsrechts kein persönlich haftender Gesellschafter mit Vertretungsbefugnis eine natürliche Person, so unterliegt die Personengesellschaft hinsichtlich der in den §§ 222 bis 243 und §§ 268 bis 283 geregelten Tatbestände den der Rechtsform ihres vertretungsbefugten Gesellschafters entsprechenden Rechtsvorschriften; ist dieser keine Kapitalgesellschaft, so gelten die Vorschriften für Gesellschaften mit beschränkter Haftung.
+(5) Ist bei einer unternehmerisch tätigen eingetragenen Personengesellschaft kein unbeschränkt haftender Gesellschafter eine natürliche Person, so unterliegt die Personengesellschaft hinsichtlich der in den §§ 222 bis 243 und §§ 268 bis 283 geregelten Tatbestände den der Rechtsform ihres unbeschränkt haftenden Gesellschafters entsprechenden Rechtsvorschriften; ist dieser keine Kapitalgesellschaft, so gelten die Vorschriften für Gesellschaften mit beschränkter Haftung.
 (6) Der Durchschnitt der Arbeitnehmeranzahl bestimmt sich nach der Arbeitnehmeranzahl an den jeweiligen Monatsletzten innerhalb des Geschäftsjahrs.
 (7) Der Bundesminister für Justiz wird ermächtigt, in Umsetzung von Rechtsvorschriften der Europäischen Union durch Verordnung an Stelle der in Abs. 1 und 2 angeführten Merkmale andere Zahlen festzusetzen.
 
@@ -1246,14 +1388,14 @@ davon im Rahmen der sozialen Sicherheit.
 E. Rechnungsabgrenzungsposten.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR12038634","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 225","id":"NOR40069942","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Vorschriften zu einzelnen Posten der Bilanz**
 § 225. (1) Ist das Eigenkapital durch Verluste aufgebraucht, so lautet dieser Posten „negatives Eigenkapital“. Im Anhang ist zu erläutern, ob eine Überschuldung im Sinne des Insolvenzrechts vorliegt.
 (2) Forderungen und Verbindlichkeiten gegenüber verbundenen Unternehmen und gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht, sind in der Regel als solche jeweils gesondert auszuweisen. Werden sie unter anderen Posten ausgewiesen, so ist dies zu vermerken.
 (3) Der Betrag der Forderungen mit einer Restlaufzeit von mehr als einem Jahr ist bei jedem gesondert ausgewiesenen Posten in der Bilanz anzumerken oder im Anhang anzugeben. Sind unter dem Posten „sonstige Forderungen und Vermögensgegenstände“ Erträge enthalten, die erst nach dem Abschlußstichtag zahlungswirksam werden, so müssen diese Beträge, soweit sie wesentlich sind, im Anhang erläutert werden.
 (4) Wechsel dürfen als Wertpapiere nur ausgewiesen werden, wenn dem Unternehmen nicht die der Ausstellung zugrunde liegende Forderung zusteht; anderenfalls ist bei Forderungen die wechselmäßige Verbriefung im Anhang anzugeben.
-(5) Eigene Anteile, Anteile an herrschenden oder mit Mehrheit beteiligten Unternehmen sind je nach ihrer Zweckbestimmung im Anlagevermögen oder im Umlaufvermögen in einem gesonderten Posten „eigene Anteile, Anteile an herrschenden oder mit Mehrheit beteiligten Unternehmen“ auszuweisen. In gleicher Höhe ist auf der Passivseite eine Rücklage gesondert auszuweisen. Diese Rücklage darf durch Umwidmung frei verfügbarer Kapital- und Gewinnrücklagen gebildet werden, soweit diese einen Verlustvortrag übersteigen. Sie ist insoweit aufzulösen, als diese Anteile aus dem Vermögen ausgeschieden oder für sie ein niedrigerer Betrag angesetzt wird.
+(5) Eigene Anteile, Anteile an herrschenden oder mit Mehrheit beteiligten Unternehmen sind je nach ihrer Zweckbestimmung im Anlagevermögen oder im Umlaufvermögen in einem gesonderten Posten „eigene Anteile, Anteile an herrschenden oder mit Mehrheit beteiligten Unternehmen“ auszuweisen. In gleicher Höhe ist auf der Passivseite eine Rücklage gesondert auszuweisen. Diese Rücklage darf durch Umwidmung frei verfügbarer Kapital- und Gewinnrücklagen gebildet werden, soweit diese einen Verlustvortrag übersteigen. Sie ist insoweit aufzulösen, als diese Anteile aus dem Vermögen ausgeschieden werden oder für sie ein niedrigerer Betrag angesetzt wird.
 (6) Der Betrag der Verbindlichkeiten mit einer Restlaufzeit bis zu einem Jahr ist bei jedem gesondert ausgewiesenen Posten in der Bilanz anzumerken oder im Anhang anzugeben. Erhaltene Anzahlungen auf Bestellungen sind, soweit Anzahlungen auf Vorräte nicht von einzelnen Posten der „Vorräte“ offen abgesetzt werden, unter den Verbindlichkeiten gesondert auszuweisen. Sind unter dem Posten „sonstige Verbindlichkeiten“ Aufwendungen enthalten, die erst nach dem Abschlußstichtag zahlungswirksam werden, so sind sie, wenn sie wesentlich sind, im Anhang zu erläutern.
 (7) Bei Grundstücken ist der Grundwert in der Bilanz anzumerken oder im Anhang anzugeben.
 
@@ -1274,7 +1416,7 @@ E. Rechnungsabgrenzungsposten.
 § 227. Forderungen mit einer Laufzeit von mindestens fünf Jahren sind jedenfalls als Ausleihungen auszuweisen. Ausleihungen mit einer Restlaufzeit bis zu einem Jahr sind im Anhang anzugeben.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR40061600","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 228","id":"NOR40069943","since":"2007-01-01"} -->
 
 **Beteiligungen, verbundene Unternehmen**
 § 228. (1) Beteiligungen sind Anteile an anderen Unternehmen, die bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesen Unternehmen zu dienen. Dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht. Als Beteiligungen gelten im Zweifel Anteile an einer Kapitalgesellschaft oder an einer Genossenschaft, die insgesamt den fünften Teil des Nennkapitals dieser Gesellschaft erreichen.
@@ -1282,10 +1424,10 @@ E. Rechnungsabgrenzungsposten.
 (3) Verbundene Unternehmen im Sinne dieser Vorschriften sind solche Unternehmen, die nach den Vorschriften über die vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung) in den Konzernabschluß eines Mutterunternehmens gemäß § 244 einzubeziehen sind, das als oberstes Mutterunternehmen den am weitestgehenden Konzernabschluß gemäß §§ 244 bis 267 aufzustellen hat, auch wenn die Aufstellung unterbleibt. Dies gilt sinngemäß, wenn das oberste Mutterunternehmen seinen Sitz im Ausland hat. Tochterunternehmen, die gemäß § 249 nicht einbezogen werden, sind ebenfalls verbundene Unternehmen.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR12040784","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
+<!-- {"label":"§ 229","id":"NOR40069944","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Eigenkapital**
-§ 229. (1) Das Nennkapital ist auf der Passivseite mit dem Betrag der übernommenen Einlagen anzusetzen. Die nicht eingeforderten ausstehenden Einlagen sind von diesem Posten offen abzusetzen. Der eingeforderte, aber noch nicht eingezahlte Betrag ist unter den Forderungen gesondert auszuweisen und entsprechend zu bezeichnen. Werden Aktien zur Einziehung gemäß § 65 Abs. 1 Z 7 oder 9 AktG erworben, so kann der Nennbetrag oder, falls ein solcher nicht vorhanden ist, der rechnerische Wert dieser Aktien in der Vorspalte offen von dem Posten Nennkapital abgesetzt werden. Dies gilt auch dann, wenn der Erwerb nicht zur Einziehung erfolgt ist, aber in dem Beschluß über den Rückkauf die spätere Veräußerung von einem Beschluß der Hauptversammlung abhängig gemacht worden ist. Im Fall der Absetzung des Nennbetrags oder des rechnerischen Wertes vom Nennkapital ist der Unterschiedsbetrag zwischen dem Nennbetrag oder dem rechnerischen Wert dieser Aktien und ihren Anschaffungskosten mit den nicht gebundenen Kapitalrücklagen und den freien Gewinnrücklagen (§ 224 Abs. 3 A. II Z 2 und III Z 3) zu verrechnen.
+§ 229. (1) Das Nennkapital ist auf der Passivseite mit dem Betrag der übernommenen Einlagen anzusetzen. Die nicht eingeforderten ausstehenden Einlagen sind von diesem Posten offen abzusetzen. Der eingeforderte, aber noch nicht eingezahlte Betrag ist unter den Forderungen gesondert auszuweisen und entsprechend zu bezeichnen. Werden Aktien zur Einziehung gemäß § 65 Abs. 1 Z 6 oder 8 AktG erworben, so kann der Nennbetrag oder, falls ein solcher nicht vorhanden ist, der rechnerische Wert dieser Aktien in der Vorspalte offen von dem Posten Nennkapital abgesetzt werden. Dies gilt auch dann, wenn der Erwerb nicht zur Einziehung erfolgt ist, aber in dem Beschluß über den Rückkauf die spätere Veräußerung von einem Beschluß der Hauptversammlung abhängig gemacht worden ist. Im Fall der Absetzung des Nennbetrags oder des rechnerischen Wertes vom Nennkapital ist der Unterschiedsbetrag zwischen dem Nennbetrag oder dem rechnerischen Wert dieser Aktien und ihren Anschaffungskosten mit den nicht gebundenen Kapitalrücklagen und den freien Gewinnrücklagen (§ 224 Abs. 3 A. II Z 2 und III Z 3) zu verrechnen.
 § 192 Abs. 5 AktG ist anzuwenden.
 (2) Als Kapitalrücklage sind auszuweisen:
 - 1. der Betrag, der bei der ersten oder einer späteren Ausgabe von Anteilen für einen höheren Betrag als den Nennbetrag oder den dem anteiligen Betrag des Grundkapitals entsprechenden Betrag über diesen hinaus erzielt wird;
@@ -1444,7 +1586,7 @@ Insbesondere sind anzugeben:
 - 4. bei Inanspruchnahme von § 206 Abs. 3 der im Geschäftsjahr und der insgesamt über die Herstellungskosten hinaus angesetzte Betrag.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR40061602","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 237","id":"NOR40069945","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Ergänzende Angaben zur Erläuterung der Bilanz**
 **und der Gewinn- und Verlustrechnung**
@@ -1461,15 +1603,15 @@ diese Haftungsverhältnisse sind aufzugliedern und zu erläutern; Haftungen gege
   - a) der Materialaufwand und Aufwendungen für bezogene Leistungen des Geschäftsjahrs gemäß § 231 Abs. 2 Z 5,
   - b) der Personalaufwand des Geschäftsjahrs, gegliedert gemäß § 231 Abs. 2 Z 6;
 - 5. wesentliche Verluste aus dem Abgang von Vermögensgegenständen des Anlagevermögens;
-- 6. zum in der Gewinn- und Verlustrechnung ausgewiesenen Posten „Steuern vom Einkommen und vom Ertrag”
-  - a) die Auswirkung der Veränderung der unversteuerten Rücklagen auf den Posten „Steuern vom Einkommen und vom Ertrag” des Geschäftsjahrs,
+- 6. zum in der Gewinn- und Verlustrechnung ausgewiesenen Posten “Steuern vom Einkommen und vom Ertrag”
+  - a) die Auswirkung der Veränderung der unversteuerten Rücklagen auf den Posten “Steuern vom Einkommen und vom Ertrag” des Geschäftsjahrs,
   - b) in welchem Umfang die Steuern vom Einkommen und vom Ertrag das Ergebnis der gewöhnlichen Geschäftstätigkeit und das außerordentliche Ergebnis belasten,
   - c) der gemäß § 198 Abs. 10 aktivierbare Betrag, wenn er in der Bilanz nicht gesondert ausgewiesen wird;
 - 7. Rückstellungen, die in der Bilanz nicht gesondert ausgewiesen werden, wenn sie einen erheblichen Umfang haben; diese Rückstellungen sind zu erläutern;
 - 8. der Gesamtbetrag der sonstigen finanziellen Verpflichtungen, die nicht in der Bilanz ausgewiesen und auch nicht gemäß § 199 anzugeben sind, sofern diese Angabe für die Beurteilung der Finanzlage von Bedeutung ist, davon sind gesondert auszuweisen
   - a) Verpflichtungen gegenüber verbundenen Unternehmen,
   - b) Verpflichtungen aus der Nutzung von in der Bilanz nicht ausgewiesenen Sachanlagen (§ 224 Abs. 2 A II), wobei der Betrag der Verpflichtungen des folgenden Geschäftsjahrs und der Gesamtbetrag der folgenden fünf Jahre anzugeben ist;
-- 9. die Aufgliederung der Umsatzerlöse nach Tätigkeitsbereichen sowie nach geographisch bestimmten Märkten, soweit sich, unter Berücksichtigung der Organisation des Verkaufs von für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Erzeugnissen und der für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Dienstleistungen, die Tätigkeitsbereiche und geographisch bestimmten Märkte untereinander erheblich unterscheiden; die Umsatzerlöse brauchen jedoch nicht aufgegliedert zu werden, soweit die Aufgliederung nach vernünftiger kaufmännischer Beurteilung geeignet ist, dem Unternehmen oder einem Unternehmen, von dem das Unternehmen mindestens den fünften Teil der Anteile besitzt einen erheblichen Nachteil zuzufügen; die Anwendung dieser Ausnahme ist im Anhang anzugeben;
+- 9. die Aufgliederung der Umsatzerlöse nach Tätigkeitsbereichen sowie nach geographisch bestimmten Märkten, soweit sich, unter Berücksichtigung der Organisation des Verkaufs von für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Erzeugnissen und der für die gewöhnliche Geschäftstätigkeit des Unternehmens typischen Dienstleistungen, die Tätigkeitsbereiche und geographisch bestimmten Märkte untereinander erheblich unterscheiden; die Umsatzerlöse brauchen jedoch nicht aufgegliedert zu werden, soweit die Aufgliederung nach vernünftiger unternehmerischer Beurteilung geeignet ist, dem Unternehmen oder einem Unternehmen, von dem das Unternehmen mindestens den fünften Teil der Anteile besitzt einen erheblichen Nachteil zuzufügen; die Anwendung dieser Ausnahme ist im Anhang anzugeben;
 - 10. der in der Bilanz nicht gesondert ausgewiesene Betrag der Einlagen von stillen Gesellschaftern;
 - 11. bei der Anwendung einer Bewertungsmethode gemäß § 209 Abs. 2 die Unterschiedsbeträge für die jeweilige Gruppe, wenn die Bewertung im Vergleich zu einer Bewertung auf der Grundlage des letzten vor dem Abschlußstichtag bekannten Börsenkurses oder Marktpreises einen erheblichen Unterschied aufweist;
 - 12. Name und Sitz des Mutterunternehmens der Gesellschaft, das den Konzernabschluß für den größten Kreis von Unternehmen aufstellt, und ihres Mutterunternehmens, das den Konzernabschluß für den kleinsten Kreis von Unternehmen aufstellt, sowie im Fall der Offenlegung der von diesen Mutterunternehmen aufgestellten Konzernabschlüsse der Ort, wo diese erhältlich sind;
@@ -1532,13 +1674,13 @@ ferner Name, Sitz und Rechtsform der Unternehmen, deren unbeschränkt haftender 
 - 9. das Bestehen einer wechselseitigen Beteiligung (§ 228 Abs. 1) unter Angabe des beteiligten Unternehmens.
 
 ## § 241
-<!-- {"label":"§ 241","id":"NOR12021961","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 241","id":"NOR40069946","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Unterlassen von Angaben**
 § 241. (1) Die Berichterstattung kann ausnahmsweise unterbleiben, soweit es die nationale Sicherheit des Bundes oder das wirtschaftliche Wohl des Bundes, der Länder, der Gemeinden oder Gemeindeverbände erfordert.
 (2) Die Angaben gemäß § 238 Z 2 können unterbleiben, soweit sie
 - 1. für die Darstellung der Vermögens-, Finanz- und Ertragslage des Unternehmens von untergeordneter Bedeutung sind oder
-- 2. nach vernünftiger kaufmännischer Beurteilung geeignet sind, dem Unternehmen oder dem anderen Unternehmen einen erheblichen Nachteil zuzufügen.
+- 2. nach vernünftiger unternehmerischer Beurteilung geeignet sind, dem Unternehmen oder dem anderen Unternehmen einen erheblichen Nachteil zuzufügen.
 Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn das Unternehmen, über das gemäß § 238 Z 2 zu berichten ist, seinen Jahresabschluß nicht offenzulegen hat und das berichtende Unternehmen weniger als die Hälfte der Anteile besitzt. Die Anwendung der Ausnahmeregelung gemäß Z 2 ist im Anhang anzugeben.
 (3) Bei der Berichterstattung gemäß § 238 Z 3 brauchen Einzelheiten nicht angegeben zu werden, soweit die Angaben nach vernünftiger kaufmännischer Beurteilung geeignet sind, dem Unternehmen oder einem verbundenen Unternehmen einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahmeregelung ist im Anhang anzugeben.
 (4) Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so kann sie unterbleiben.
@@ -1582,7 +1724,7 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 9. Bestand und wesentlicher Inhalt von Entschädigungsvereinbarungen zwischen der Gesellschaft und ihren Vorstands- und Aufsichtsratsmitgliedern oder Arbeitnehmern für den Fall eines öffentlichen Übernahmeangebots.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR12040490","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 244","id":"NOR40069947","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **DRITTER ABSCHNITT**
 **Konzernabschluß und Konzernlagebericht**
@@ -1595,7 +1737,7 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 2. das Recht zusteht, die Mehrheit der Mitglieder des Verwaltungs-, Leitungs- oder Aufsichtsorgans zu bestellen oder abzuberufen, und sie gleichzeitig Gesellschafter ist oder
 - 3. das Recht zusteht, einen beherrschenden Einfluß auszuüben, oder
 - 4. auf Grund eines Vertrages mit einem oder mehreren Gesellschaftern des Tochterunternehmens das Recht zur Entscheidung zusteht, wie Stimmrechte der Gesellschafter, soweit sie mit ihren eigenen Stimmrechten zur Erreichung der Mehrheit aller Stimmen erforderlich sind, bei Bestellung oder Abberufung der Mehrheit der Mitglieder des Leitungs- oder eines Aufsichtsorgans auszuüben sind.
-(3) Ist bei einer Personengesellschaft des Handelsrechts kein persönlich haftender Gesellschafter mit Vertretungsbefugnis eine natürliche Person, so unterliegt die Personengesellschaft hinsichtlich der in §§ 244 bis 267 geregelten Tatbestände den der Rechtsform ihres vertretungsbefugten Gesellschafters entsprechenden Rechtsvorschriften; ist dieser keine Kapitalgesellschaft, so gelten die Vorschriften für Gesellschaften mit beschränkter Haftung.
+(3) Ist bei einer unternehmerisch tätigen eingetragenen Personengesellschaft kein unbeschränkt haftender Gesellschafter eine natürliche Person, so unterliegt die Personengesellschaft hinsichtlich der in den §§ 244 bis 267 geregelten Tatbestände den der Rechtsform ihres unbeschränkt haftenden Gesellschafters entsprechenden Rechtsvorschriften; ist dieser keine Kapitalgesellschaft, so gelten die Vorschriften für Gesellschaften mit beschränkter Haftung.
 (4) Als Rechte, die einem Mutterunternehmen zustehen, gelten auch die einem Tochterunternehmen zustehenden Rechte und die für Rechnung des Mutterunternehmens oder der Tochterunternehmen anderer Personen zustehenden Rechte. Abzuziehen sind die Rechte, die
 - 1. mit Anteilen verbunden sind, die von dem Mutterunternehmen oder vom Tochterunternehmen für Rechnung einer anderen Person gehalten werden, oder
 - 2. mit Anteilen verbunden sind, die als Sicherheit gehalten werden, sofern diese Rechte nach Weisung des Sicherungsgebers oder in dessen Interesse auszuüben sind.
@@ -1603,7 +1745,7 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (6) Beteiligungen im Sinn des Abs. 1 müssen bei Kapitalgesellschaften und Genossenschaften den fünften Teil des Nennkapitals erreichen.
 (7) Bei Meinungsverschiedenheiten über das Vorliegen einer Verpflichtung zur Aufstellung des Konzernabschlusses und des Konzernlageberichts entscheidet der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 Vom Mutter- als auch vom Tochterunternehmen sind antragsberechtigt:
-jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen. Diese Regelung gilt sinngemäß für Personengesellschaften des Handelsrechts.
+jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen. Diese Regelung gilt sinngemäß für unternehmerisch tätige eingetragene Personengesellschaften.
 
 ## § 245
 <!-- {"label":"§ 245","id":"NOR40061604","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
@@ -1805,12 +1947,11 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (6) Es ist jeweils der letzte Jahresabschluß des angeschlossenen (assoziierten) Unternehmens zu Grunde zu legen. Stellt das angeschlossene (assoziierte) Unternehmen einen Konzernabschluß auf, so ist von diesem und nicht vom Jahresabschluß des angeschlossenen (assoziierten) Unternehmens auszugehen.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40061610","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 265","id":"NOR40069948","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **ACHTER TITEL**
 **Konzernanhang**
-**Erläuterung der Konzernbilanz und der Konzern-Gewinn-**
-**und Verlustrechnung, Angaben zum Beteiligungsbesitz**
+**Erläuterung der Konzernbilanz und der Konzern-Gewinn- und Verlustrechnung, Angaben zum Beteiligungsbesitz**
 § 265. (1) Im Konzernanhang sind die Konzernbilanz und die Konzern-Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns vermittelt wird. Insbesondere sind anzugeben:
 - 1. die auf die Posten der Konzernbilanz und der Konzern-Gewinn- und Verlustrechnung angewandten Bilanzierungs- und Bewertungsmethoden;
 - 2. die Grundlagen für die Umrechnung in Euro, sofern der Konzernabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung lauteten;
@@ -1820,11 +1961,11 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 - 2. Name und Sitz der angeschlossenen (assoziierten) Unternehmen, der Anteil am Kapital der angeschlossenen (assoziierten) Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochter unternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird. Die Anwendung des § 263 Abs. 2 ist jeweils anzugeben und zu begründen;
 - 3. Name und Sitz der Unternehmen, die gemäß § 262 nur anteilmäßig in den Konzernabschluß einbezogen worden sind, der Tatbestand, aus dem sich die Anwendung dieser Vorschrift ergibt, sowie der Anteil am Kapital dieser Unternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird;
 - 4. Name und Sitz anderer als der unter den Z 1 bis 3 bezeichneten Unternehmen, bei denen das Mutterunternehmen, ein Tochterunternehmen oder für Rechnung eines dieser Unternehmen eine andere Person mindestens den fünften Teil der Anteile besitzt, unter Angabe des Anteils am Kapital sowie der Höhe des Eigenkapitals und des Ergebnisses des letzten Geschäftsjahrs, für das ein Abschluß aufgestellt worden ist. Diese Angaben brauchen nicht gemacht zu werden, wenn sie für die Vermittlung eines möglichst getreuen Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns von untergeordneter Bedeutung sind. Das Eigenkapital und das Ergebnis brauchen nicht angegeben zu werden, wenn das in Anteilsbesitz stehende Unternehmen seinen Jahresabschluß nicht offenzulegen hat und das Mutterunternehmen, das Tochterunternehmen oder die andere Person weniger als die Hälfte der Anteile an diesem Unternehmen besitzt.
-(3) Die in Abs. 2 verlangten Angaben können insoweit unterlassen werden, soweit die Angaben nach vernünftiger kaufmännischer Beurteilung geeignet sind, dem Mutterunternehmen, einem Tochterunternehmen oder einem anderen in Abs. 2 bezeichneten Unternehmen einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahmeregelung ist im Konzernanhang anzugeben.
+(3) Die in Abs. 2 verlangten Angaben können insoweit unterlassen werden, soweit die Angaben nach vernünftiger unternehmerischer Beurteilung geeignet sind, dem Mutterunternehmen, einem Tochterunternehmen oder einem anderen in Abs. 2 bezeichneten Unternehmen einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahmeregelung ist im Konzernanhang anzugeben.
 (4) Die Angaben gemäß Abs. 2 dürfen statt im Anhang auch in einer Aufstellung des Anteilsbesitzes gesondert gemacht werden. Die Aufstellung ist Bestandteil des Anhangs. Auf die besondere Aufstellung des Anteilsbesitzes und den Ort ihrer Hinterlegung ist im Anhang hinzuweisen.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR40046937","since":"2004-01-01","amended_by":"BGBl. I Nr. 118/2003"} -->
+<!-- {"label":"§ 266","id":"NOR40069949","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Weitere Angaben**
 § 266. Im Konzernanhang sind ferner anzugeben:
@@ -1836,7 +1977,7 @@ die in lit. a bis c verlangten Angaben sind jeweils für jeden Posten der Verbin
 - 2. der Gesamtbetrag der sonstigen finanziellen Verpflichtungen, die nicht in der Konzernbilanz aufscheinen oder nicht gemäß § 251 Abs. 1 in Verbindung mit § 199 und § 237 Z 3 anzugeben sind, sofern diese Angabe für die Beurteilung der Finanzlage des Konzerns von Bedeutung ist, davon sind gesondert anzugeben
   - a) Verpflichtungen gegenüber Tochterunternehmen, die nicht in den Konzernabschluß einbezogen werden,
   - b) Verpflichtungen aus der Nutzung von in der Konzernbilanz nicht ausgewiesenen Sachanlagen, wobei der Betrag der Verpflichtungen des folgenden Geschäftsjahrs und der Gesamtbetrag der folgenden fünf Jahre gesondert anzugeben ist;
-- 3. die Aufgliederung der Umsatzerlöse nach Tätigkeitsbereichen sowie nach geographisch bestimmten Märkten, soweit sich, unter Berücksichtigung der Organisation des Verkaufs von für die gewöhnliche Geschäftstätigkeit des Konzerns typischen Erzeugnissen und von für die gewöhnliche Geschäftstätigkeit typischen Dienstleistungen, die Tätigkeitsbereiche und geographisch bestimmten Märkte untereinander erheblich unterscheiden; die Umsatzerlöse brauchen jedoch nicht aufgegliedert zu werden, soweit die Aufgliederung nach vernünftiger kaufmännischer Beurteilung geeignet ist, dem Unternehmen oder einem Unternehmen, von dem das Unternehmen mindestens den fünften Teil der Anteile besitzt einen erheblichen Nachteil zuzufügen; die Anwendung dieser Ausnahme ist im Konzernanhang anzugeben;
+- 3. die Aufgliederung der Umsatzerlöse nach Tätigkeitsbereichen sowie nach geographisch bestimmten Märkten, soweit sich, unter Berücksichtigung der Organisation des Verkaufs von für die gewöhnliche Geschäftstätigkeit des Konzerns typischen Erzeugnissen und von für die gewöhnliche Geschäftstätigkeit typischen Dienstleistungen, die Tätigkeitsbereiche und geographisch bestimmten Märkte untereinander erheblich unterscheiden; die Umsatzerlöse brauchen jedoch nicht aufgegliedert zu werden, soweit die Aufgliederung nach vernünftiger unternehmerischer Beurteilung geeignet ist, dem Unternehmen oder einem Unternehmen, von dem das Unternehmen mindestens den fünften Teil der Anteile besitzt einen erheblichen Nachteil zuzufügen; die Anwendung dieser Ausnahme ist im Konzernanhang anzugeben;
 - 4. die durchschnittliche Zahl der Arbeitnehmer der in den Konzernabschluß einbezogenen Unternehmen während des Geschäftsjahrs, getrennt nach Arbeitern und Angestellten, sowie der in dem Geschäftsjahr verursachte Personalaufwand, sofern er nicht gesondert in der Konzern-Gewinn- und Verlustrechnung ausgewiesen ist; die durchschnittliche Zahl der Arbeitnehmer von gemäß § 262 nur anteilmäßig einbezogenen Unternehmen ist gesondert anzugeben;
 - 5. die Beträge der den Mitgliedern des Vorstands, des Aufsichtsrats oder ähnlicher Einrichtungen gesondert für jede Personengruppe vom Mutterunternehmen und den Tochterunternehmen gewährten Vorschüsse und Kredite unter Angabe der Zinsen, der wesentlichen Bedingungen und der gegebenenfalls im Geschäftsjahr zurückgezahlten Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse;
 - 6. die Aufwendungen für Abfertigungen und Pensionen an die Beschäftigten des Mutterunternehmens und der Tochterunternehmen getrennt nach solchen für Vorstandsmitglieder und leitende Angestellte gemäß § 80 Abs. 1 AktG 1965 und für andere Arbeitnehmer;
@@ -1871,7 +2012,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (4) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 268
-<!-- {"label":"§ 268","id":"NOR40065492","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 268","id":"NOR40069950","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **VIERTER ABSCHNITT**
 **Vorschriften über die Prüfung, Offenlegung,**
@@ -1879,7 +2020,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 **ERSTER TITEL**
 **Abschlußprüfung**
 **Pflicht zur Abschlußprüfung**
-§ 268. (1) Der Jahresabschluß und der Lagebericht von Kapitalgesellschaften sind durch einen Abschlußprüfer zu prüfen. Dies gilt nicht für kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1), sofern diese nicht auf Grund gesetzlicher Vorschriften einen Aufsichtsrat haben müssen. Hat die erforderliche Prüfung nicht stattgefunden, so kann der Jahresabschluß nicht festgestellt werden. Umstände, die in einem Verfahren nach § 270 Abs. 3 HGB geltend gemacht werden können, hindern die Gültigkeit der Prüfung nur, wenn ein solches Verfahren zur Bestellung eines anderen Abschlussprüfers geführt hat.
+§ 268. (1) Der Jahresabschluß und der Lagebericht von Kapitalgesellschaften sind durch einen Abschlußprüfer zu prüfen. Dies gilt nicht für kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1), sofern diese nicht auf Grund gesetzlicher Vorschriften einen Aufsichtsrat haben müssen. Hat die erforderliche Prüfung nicht stattgefunden, so kann der Jahresabschluß nicht festgestellt werden. Umstände, die in einem Verfahren nach § 270 Abs. 3 geltend gemacht werden können, hindern die Gültigkeit der Prüfung nur, wenn ein solches Verfahren zur Bestellung eines anderen Abschlussprüfers geführt hat.
 (2) Der Konzernabschluß und der Konzernlagebericht von Gesellschaften sind durch einen Abschlußprüfer zu prüfen, bevor sie dem Aufsichtsrat der Muttergesellschaft vorgelegt werden.
 (3) Werden der Jahresabschluß, der Konzernabschluß, der Lagebericht oder der Konzernlagebericht nach Vorlage des Prüfungsberichts geändert, so ist die Änderung dem Abschlußprüfer bekanntzugeben, der sie mit ihren Auswirkungen zu prüfen hat. Über das Ergebnis der Prüfung ist zu berichten; der Bestätigungsvermerk ist gemäß § 274 entsprechend zu ergänzen, erforderlichenfalls einzuschränken oder zu versagen.
 
@@ -1946,12 +2087,12 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (3) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluß aufzustellen hat, haben dem Abschlußprüfer des Konzernabschlusses den Konzernabschluß, den Konzernlagebericht, die Jahresabschlüsse, Lageberichte und, wenn eine Prüfung stattgefunden hat, die Prüfungsberichte des Mutterunternehmens und der Tochterunternehmen vorzulegen. Der Abschlußprüfer hat die Rechte gemäß Abs. 1 und Abs. 2 bei dem Mutterunternehmen und den Tochterunternehmen, die Rechte gemäß Abs. 2 auch gegenüber den Abschlußprüfern des Mutterunternehmens und der Tochterunternehmen.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12039461","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 273","id":"NOR40069953","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Prüfungsbericht**
 § 273. (1) Der Abschlußprüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß, der Lagebericht, der Konzernabschluß und der Konzernlagebericht den gesetzlichen Vorschriften entsprechen und die gesetzlichen Vertreter die verlangten Aufklärungen und Nachweise erbracht haben. Die Posten des Jahresabschlusses sind aufzugliedern und zu erläutern. Nachteilige Veränderungen der Vermögens-, Finanz- und Ertragslage gegenüber dem Vorjahr und Verluste, die das Jahresergebnis nicht unwesentlich beeinflußt haben, sind anzuführen und zu erläutern. Werden Tatsachen nach Abs. 2 nicht festgestellt, so ist dies im Bericht ausdrücklich festzuhalten.
 (2) Stellt der Abschlußprüfer bei Wahrnehmung seiner Aufgaben Tatsachen fest, die den Bestand eines geprüften Unternehmens gefährden oder seine Entwicklung wesentlich beeinträchtigen können oder die schwerwiegende Verstöße der gesetzlichen Vertreter gegen Gesetz, Gesellschaftsvertrag oder Satzung erkennen lassen, so hat er darüber unverzüglich zu berichten. Der Abschlußprüfer hat auch unverzüglich zu berichten, wenn bei Prüfung des Jahresabschlusses das Vorliegen der Voraussetzungen für die Vermutung eines Reorganisationsbedarfs (§ 22 Abs. 1 Z 1 URG) festgestellt wird; im Bericht sind die Eigenmittelquote (§ 23 URG) und die fiktive Schuldentilgungsdauer (§ 24 URG) anzugeben.
-(3) Der Abschlußprüfer hat den Bericht zu unterzeichnen und den gesetzlichen Vertretern sowie den Mitgliedern des Aufsichtsrats vorzulegen. Ist bei einem persönlich haftenden Gesellschafter einer Personengesellschaft des Handelsrechts im Sinne des § 221 Abs. 5 ein Aufsichtsrat eingerichtet, so hat der Abschlußprüfer den Bericht hinsichtlich der Personengesellschaft auch den Mitgliedern dieses Aufsichtsrats vorzulegen.
+(3) Der Abschlußprüfer hat den Bericht zu unterzeichnen und den gesetzlichen Vertretern sowie den Mitgliedern des Aufsichtsrats vorzulegen. Ist bei einem unbeschränkt haftenden Gesellschafter einer unternehmerisch tätigen eingetragenen Personengesellschaft im Sinne des § 221 Abs. 5 ein Aufsichtsrat eingerichtet, so hat der Abschlußprüfer den Bericht hinsichtlich der Personengesellschaft auch den Mitgliedern dieses Aufsichtsrats vorzulegen.
 
 ## § 274
 <!-- {"label":"§ 274","id":"NOR40061612","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
@@ -2053,7 +2194,7 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 (3) Ist eine gebotene Veröffentlichung unterblieben, so hat das Gericht diese Tatsache ohne Durchführung eines Verbesserungsverfahrens auf Kosten der Gesellschaft bekanntzumachen, wenn dies ein Gesellschafter, Gläubiger, Betriebsrat (Zentralbetriebsrat) oder eine gesetzliche Interessenvertretung beantragt. Die Antragsberechtigung ist glaubhaft zu machen. Ein späterer Wegfall der Antragsberechtigung ist unschädlich. Der Antrag kann nicht zurückgenommen werden.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40078391","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 283","id":"NOR40078392","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Zwangsstrafen**
 § 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 244, 245, 247, 270, 272 und 277 bis 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 und im Fall einer inländischen Zweigniederlassung einer ausländischen Kapitalgesellschaft die für diese im Inland vertretungsbefugten Personen zur Befolgung des § 280a vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten.
@@ -2062,358 +2203,347 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 (4) Eine verhängte Zwangsstrafe ist auch dann zu vollstrecken, wenn die bestraften Personen ihrer Pflicht nachkommen oder deren Erfüllung unmöglich geworden ist.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR12021772","since":"1939-03-01"} -->
+<!-- {"label":"§ 343","id":"NOR40069956","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Viertes Buch.
-Handelsgeschäfte.
-**Erster Abschnitt.**
-**Allgemeine Vorschriften.**
-§ 343. (1) Handelsgeschäfte sind alle Geschäfte eines Kaufmanns, die zum Betriebe seines Handelsgewerbes gehören.
-(2) Die im § 1 Abs. 2 bezeichneten Geschäfte sind auch dann Handelsgeschäfte, wenn sie von einem Kaufmann im Betriebe seines gewöhnlich auf andere Geschäfte gerichteten Handelsgewerbes geschlossen werden.
+**Viertes Buch**
+**Unternehmensbezogene Geschäfte**
+**Erster Abschnitt**
+**Allgemeine Vorschriften**
+**Anwendungsbereich**
+§ 343. (1) Das Vierte Buch ist auf Unternehmer im Sinn der §§ 1 bis 3 sowie auf juristische Personen des öffentlichen Rechts anzuwenden.
+(2) Unternehmensbezogene Geschäfte sind alle Geschäfte eines Unternehmers, die zum Betrieb seines Unternehmens gehören.
+(3) Geschäfte, die eine natürliche Person vor Aufnahme des Betriebes ihres Unternehmens zur Schaffung der Voraussetzungen dafür tätigt, gelten noch nicht als unternehmensbezogene Geschäfte.
 
 ## § 344
-<!-- {"label":"§ 344","id":"NOR12021773","since":"1939-03-01"} -->
+<!-- {"label":"§ 344","id":"NOR40069957","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 344. (1) Die von einem Kaufmanne vorgenommenen Rechtsgeschäfte gelten im Zweifel als zum Betriebe seines Handelsgewerbes gehörig.
-(2) Die von einem Kaufmanne gezeichneten Schuldscheine gelten als im Betriebe seines Handelsgewerbes gezeichnet, sofern nicht aus der Urkunde sich das Gegenteil ergibt.
+**Vermutung unternehmensbezogener Geschäfte**
+§ 344. Die von einem Unternehmer vorgenommenen Rechtsgeschäfte gelten im Zweifel als zum Betrieb seines Unternehmens gehörig.
 
 ## § 345
-<!-- {"label":"§ 345","id":"NOR12021774","since":"1939-03-01"} -->
+<!-- {"label":"§ 345","id":"NOR40069958","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 345. Auf ein Rechtsgeschäft, das für einen der beiden Teile ein Handelsgeschäft ist, kommen die Vorschriften über Handelsgeschäfte für beide Teile gleichmäßig zur Anwendung, soweit nicht aus diesen Vorschriften sich ein anderes ergibt.
+**Einseitig unternehmensbezogene Geschäfte**
+§ 345. Auf ein Rechtsgeschäft, das für einen der beiden Teile ein unternehmensbezogenes Geschäft ist, kommen die Vorschriften des Vierten Buchs für beide Teile zur Anwendung, soweit sich aus diesen Vorschriften nicht ein anderes ergibt.
 
 ## § 346
-<!-- {"label":"§ 346","id":"NOR12021775","since":"1939-03-01"} -->
+<!-- {"label":"§ 346","id":"NOR40069959","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 346. Unter Kaufleuten ist in Ansehung der Bedeutung und Wirkung von Handlungen und Unterlassungen auf die im Handelsverkehre geltenden Gewohnheiten und Gebräuche Rücksicht zu nehmen.
+**Gebräuche im Geschäftsverkehr**
+§ 346. Unter Unternehmern ist in Hinblick auf die Bedeutung und Wirkung von Handlungen und Unterlassungen auf die im Geschäftsverkehr geltenden Gewohnheiten und Gebräuche Rücksicht zu nehmen.
 
 ## § 347
-<!-- {"label":"§ 347","id":"NOR12021776","since":"1939-03-01"} -->
+<!-- {"label":"§ 347","id":"NOR40069960","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 347. (1) Wer aus einem Geschäfte, das auf seiner Seite ein Handelsgeschäft ist, einem Anderen zur Sorgfalt verpflichtet ist, hat für die Sorgfalt eines ordentlichen Kaufmanns einzustehen.
-(2) Unberührt bleiben die Vorschriften des Bürgerlichen Gesetzbuchs, nach welchen der Schuldner in bestimmten Fällen nur grobe Fahrlässigkeit zu vertreten oder nur für diejenige Sorgfalt einzustehen hat, welche er in eigenen Angelegenheiten anzuwenden pflegt.
+**Sorgfaltspflicht**
+§ 347. Wer aus einem Geschäft, das auf seiner Seite unternehmensbezogen ist, einem anderen zur Sorgfalt verpflichtet ist, hat für die Sorgfalt eines ordentlichen Unternehmers einzustehen.
 
 ## § 348
-<!-- {"label":"§ 348","id":"NOR12021777","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 348","id":"NOR40069961","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 348. Eine Vertragsstrafe, die von einem Kaufmann im Betriebe seines Handelsgewerbes versprochen ist, kann nicht auf Grund der Vorschriften des § 1336 Abs. 2 des österreichischen Bürgerlichen Gesetzbuchs herabgesetzt werden.
+**Haftung als Gesamtschuldner**
+§ 348. Verpflichten sich mehrere Unternehmer gemeinschaftlich zu einer teilbaren Leistung, so haften sie im Zweifel als Gesamtschuldner.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR12021778","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 349","id":"NOR40069962","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 349. Ein Bürge, für den die Bürgschaft ein Handelsgeschäft ist, haftet als Bürge und Zahler nach § 1357 des österreichischen Bürgerlichen Gesetzbuchs.
-
-## § 350
-<!-- {"label":"§ 350","id":"NOR12021779","since":"1939-03-01"} -->
-
-§ 350. Auf eine Bürgschaft, die auf der Seite des Bürgen ein Handelsgeschäft ist, sind die Formvorschriften des § 1346 Abs. 2 des österreichischen Bürgerlichen Gesetzbuchs nicht anzuwenden.
+**Schadenersatz**
+§ 349. Unter Unternehmern umfasst der zu ersetzende Schaden auch den entgangenen Gewinn.
 
 ## § 351
-<!-- {"label":"§ 351","id":"NOR12021780","since":"1939-03-01"} -->
+<!-- {"label":"§ 351","id":"NOR40069963","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 351. Die Vorschriften der §§ 348 bis 350 finden auf die im § 4 bezeichneten Gewerbetreibenden keine Anwendung.
-
-## § 351a
-<!-- {"label":"§ 351a","id":"NOR12021781","since":"1979-10-01"} -->
-
-§ 351a. Derjenige, für den der Vertrag ein Handelsgeschäft ist, kann ihn nicht nach § 934 ABGB wegen Verkürzung über die Hälfte anfechten.
+**Verkürzung über die Hälfte**
+§ 351. Zulasten eines Unternehmers kann die Anwendung des § 934 ABGB vertraglich ausgeschlossen werden.
 
 ## § 352
-<!-- {"label":"§ 352","id":"NOR40034181","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
+<!-- {"label":"§ 352","id":"NOR40069964","since":"2007-01-01"} -->
 
 § 352. Ist in diesem Gesetzbuch die Verpflichtung zur Zahlung von Zinsen ausgesprochen, so findet auf ihre Höhe, sofern nicht Besonderes festgesetzt ist, der gesetzliche Zinssatz nach den Bestimmungen des ABGB Anwendung.
 
-## § 354
-<!-- {"label":"§ 354","id":"NOR12021784","since":"1939-03-01"} -->
+## § 353
+<!-- {"label":"§ 353","id":"NOR40069965","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 354. (1) Wer in Ausübung seines Handelsgewerbes einem anderen Geschäfte besorgt oder Dienste leistet, kann dafür auch ohne Verabredung Provision und, wenn es sich um Aufbewahrung handelt, Lagergeld nach den an dem Orte üblichen Sätzen fordern.
-(2) Für Darlehen, Vorschüsse, Auslagen und andere Verwendungen kann er vom Tage der Leistung an Zinsen berechnen.
+**Unanwendbarkeit von § 1335 ABGB**
+§ 353. § 1335 ABGB ist auf Geldforderungen gegen einen Unternehmer nicht anzuwenden.
+
+## § 354
+<!-- {"label":"§ 354","id":"NOR40069966","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+**Entgeltlichkeit**
+§ 354. (1) Ist in einem Geschäft kein Entgelt bestimmt und auch nicht Unentgeltlichkeit vereinbart, so gilt ein angemessenes Entgelt als bedungen.
+(2) Für Darlehen, Vorschüsse, Auslagen und andere Verwendungen können vom Tag der Leistung an Zinsen berechnet werden.
 
 ## § 355
-<!-- {"label":"§ 355","id":"NOR12021785","since":"1939-03-01"} -->
+<!-- {"label":"§ 355","id":"NOR40069967","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 355. (1) Steht Jemand mit einem Kaufmanne derart in Geschäftsverbindung, daß die aus der Verbindung entspringenden beiderseitigen Ansprüche und Leistungen nebst Zinsen in Rechnung gestellt und in regelmäßigen Zeitabschnitten durch Verrechnung und Feststellung des für den einen oder anderen Teil sich ergebenden Überschusses ausgeglichen werden (laufende Rechnung, Kontokorrent), so kann derjenige, welchem bei dem Rechnungsabschluß ein Überschuß gebührt, von dem Tage des Abschlusses an Zinsen von dem Überschusse verlangen, auch soweit in der Rechnung Zinsen enthalten sind.
-(2) Der Rechnungsabschluß geschieht jährlich einmal, sofern nicht ein anderes bestimmt ist.
-(3) Die laufende Rechnung kann im Zweifel auch während der Dauer einer Rechnungsperiode jederzeit mit der Wirkung gekündigt werden, daß derjenige, welchem nach der Rechnung ein Überschuß gebührt, dessen Zahlung beanspruchen kann.
+**Kontokorrent**
+§ 355. (1) Vereinbart jemand mit einem Unternehmer, mit dem er in Geschäftsverbindung steht, dass die aus der Verbindung entspringenden beiderseitigen Ansprüche und Leistungen nebst Zinsen in Rechnung gestellt und in regelmäßigen Zeitabschnitten durch Verrechnung und Feststellung des für den einen oder anderen Teil sich ergebenden Überschusses ausgeglichen werden (laufende Rechnung, Kontokorrent), so treten, soweit nicht ein anderes vereinbart ist, die in den folgenden Bestimmungen geregelten Rechtswirkungen ein.
+(2) Die Rechnungsperiode beträgt ein Jahr.
+(3) Zum Ende der Rechnungsperiode kommt es zur Verrechnung der beiderseitigen Ansprüche und Leistungen nebst Zinsen. Die §§ 1415 und 1416 ABGB sind anzuwenden.
+(4) Jeder Teil hat gegen den anderen einen Anspruch auf Feststellung des Rechnungsabschlusses. Liegt ein festgestellter Rechnungsabschluss vor, so kann derjenige, dem daraus ein Überschuss zusteht, sich zur Begründung seines Anspruchs auch auf diesen berufen. Die Einwendung des anderen Teils, der Gläubiger werde dadurch ungerechtfertigt bereichert, bleibt unberührt. Derjenige, dem beim Rechnungsabschluss ein Überschuss gebührt, kann vom Tag des Abschlusses an Zinsen vom Überschuss verlangen, auch soweit in der Rechnung Zinsen enthalten sind.
+(5) Die laufende Rechnung kann im Zweifel auch während der Dauer einer Rechnungsperiode jederzeit mit der Wirkung gekündigt werden, dass derjenige, dem nach der Rechnung ein Überschuss gebührt, dessen Zahlung beanspruchen kann.
+(6) Das Sich-Berufen auf einen Rechnungsabschluss, der unter Verwendung einer gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßenden Bedingung in Allgemeinen Geschäftsbedingungen oder Formblättern für Verträge aufgestellt wurde, steht einem Sich-Berufen auf eine solche Bedingung im Sinn des § 28 Abs. 1 letzter Satz KSchG gleich.
 
 ## § 356
-<!-- {"label":"§ 356","id":"NOR12021786","since":"1939-03-01"} -->
+<!-- {"label":"§ 356","id":"NOR40069968","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 356. (1) Wird eine Forderung, die durch Pfand, Bürgschaft oder in anderer Weise gesichert ist, in die laufende Rechnung aufgenommen, so wird der Gläubiger durch die Anerkennung des Rechnungsabschlusses nicht gehindert, aus der Sicherheit insoweit Befriedigung zu suchen, als sein Guthaben aus der laufenden Rechnung und die Forderung sich decken.
+**Sicherheiten**
+§ 356. (1) Wird eine Forderung, die durch Pfand, Bürgschaft oder in anderer Weise gesichert ist, in die laufende Rechnung aufgenommen, so wird der Gläubiger durch die Anerkennung des Rechnungsabschlusses nicht gehindert, aus der Sicherheit insoweit Befriedigung zu suchen, soweit die gesicherte Forderung nach § 355 Abs. 3 fortbesteht.
 (2) Haftet ein Dritter für eine in die laufende Rechnung aufgenommene Forderung als Gesamtschuldner, so findet auf die Geltendmachung der Forderung gegen ihn die Vorschrift des Abs. 1 entsprechende Anwendung.
 
 ## § 357
-<!-- {"label":"§ 357","id":"NOR12021787","since":"1939-03-01"} -->
+<!-- {"label":"§ 357","id":"NOR40069969","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Pfändung des Saldos**
 § 357. Hat der Gläubiger eines Beteiligten die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was seinem Schuldner als Überschuß aus der laufenden Rechnung zukommt, so können dem Gläubiger gegenüber Schuldposten, die nach der Pfändung durch neue Geschäfte entstehen, nicht in Rechnung gestellt werden. Geschäfte, die auf Grund eines schon vor der Pfändung bestehenden Rechtes oder einer schon vor diesem Zeitpunkte bestehenden Verpflichtung des Drittschuldners vorgenommen werden, gelten nicht als neue Geschäfte im Sinne dieser Vorschrift.
 
-## § 358
-<!-- {"label":"§ 358","id":"NOR12021788","since":"1939-03-01"} -->
-
-§ 358. Bei Handelsgeschäften kann die Leistung nur während der gewöhnlichen Geschäftszeit bewirkt und gefordert werden.
-
-## § 359
-<!-- {"label":"§ 359","id":"NOR12021789","since":"1939-03-01"} -->
-
-§ 359. (1) Ist als Zeit der Leistung das Frühjahr oder der Herbst oder ein in ähnlicher Weise bestimmter Zeitpunkt vereinbart, so entscheidet im Zweifel der Handelsgebrauch des Ortes der Leistung.
-(2) Ist eine Frist von acht Tagen vereinbart, so sind hierunter im Zweifel volle acht Tage zu verstehen.
-
-## § 360
-<!-- {"label":"§ 360","id":"NOR12021790","since":"1939-03-01"} -->
-
-§ 360. Wird eine nur der Gattung nach bestimmte Ware geschuldet, so ist Handelsgut mittlerer Art und Güte zu leisten.
-
-## § 361
-<!-- {"label":"§ 361","id":"NOR12021791","since":"1939-03-01"} -->
-
-§ 361. Maß, Gewicht, Währung, Zeitrechnung und Entfernungen, die an dem Orte gelten, wo der Vertrag erfüllt werden soll, sind im Zweifel als die vertragsmäßigen zu betrachten.
-
-## § 362
-<!-- {"label":"§ 362","id":"NOR12021792","since":"1939-03-01"} -->
-
-§ 362. (1) Geht einem Kaufmanne, dessen Gewerbebetrieb die Besorgung von Geschäften für Andere mit sich bringt, ein Antrag über die Besorgung solcher Geschäfte von jemand zu, mit dem er in Geschäftsverbindung steht, so ist er verpflichtet, unverzüglich zu antworten; sein Schweigen gilt als Annahme des Antrags. Das Gleiche gilt, wenn einem Kaufmann ein Antrag über die Besorgung von Geschäften von jemand zugeht, dem gegenüber er sich zur Besorgung solcher Geschäfte erboten hat.
-(2) Auch wenn der Kaufmann den Antrag ablehnt, hat er die mitgesendeten Waren auf Kosten des Antragstellers, soweit er für diese Kosten gedeckt ist und soweit es ohne Nachteil für ihn geschehen kann, einstweilen vor Schaden zu bewahren.
-
 ## § 363
-<!-- {"label":"§ 363","id":"NOR12021793","since":"1940-01-01","amended_by":"dRGBl. I S 205/1939"} -->
+<!-- {"label":"§ 363","id":"NOR40069970","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 363. (1) Anweisungen, die auf einen Kaufmann über die Leistung von Geld, Wertpapieren oder anderen vertretbaren Sachen ausgestellt sind, ohne daß darin die Leistung von einer Gegenleistung abhängig gemacht ist, können durch Indossament übertragen werden, wenn sie an Order lauten. Dasselbe gilt von Verpflichtungsscheinen, die von einem Kaufmann über Gegenstände der bezeichneten Art an Order ausgestellt sind, ohne daß darin die Leistung von einer Gegenleistung abhängig gemacht ist.
-(2) Ferner können Konnossemente der Verfrachter, Ladescheine der Frachtführer, Lagerscheine der staatlich zur Ausstellung solcher Urkunden ermächtigten Anstalten sowie Bodmereibriefe und Transportversicherungspolizen durch Indossament übertragen werden, wenn sie an Order lauten.
+**Unternehmerische Wertpapiere**
+§ 363. (1) Anweisungen, die auf einen Unternehmer über die Leistung von Geld, Wertpapieren oder anderen vertretbaren Sachen ausgestellt sind, ohne daß darin die Leistung von einer Gegenleistung abhängig gemacht ist, können durch Indossament übertragen werden, wenn sie an Order lauten. Dasselbe gilt von Verpflichtungsscheinen, die von einem Unternehmer über Gegenstände der bezeichneten Art an Order ausgestellt sind, ohne daß darin die Leistung von einer Gegenleistung abhängig gemacht ist.
+(2) Ferner können Konnossemente der Verfrachter, Ladescheine der Frachtführer, Lagerscheine der staatlich zur Ausstellung solcher Urkunden ermächtigten Anstalten sowie Transportversicherungspolizzen durch Indossament übertragen werden, wenn sie an Order lauten.
 
 ## § 364
-<!-- {"label":"§ 364","id":"NOR12021794","since":"1939-03-01"} -->
+<!-- {"label":"§ 364","id":"NOR40069971","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Indossament**
 § 364. (1) Durch das Indossament gehen alle Rechte aus dem indossierten Papier auf den Indossatar über.
-(2) Dem legitimierten Besitzer der Urkunde kann der Schuldner nur solche Einwendungen entgegensetzen, welche die Gültigkeit seiner Erklärung in der Urkunde betreffen oder sich aus dem Inhalte der Urkunde ergeben oder ihm unmittelbar gegen den Besitzer zustehen.
+(2) Dem legitimierten Inhaber der Urkunde kann der Schuldner nur solche Einwendungen entgegensetzen, welche die Gültigkeit seiner Erklärung in der Urkunde betreffen oder sich aus dem Inhalte der Urkunde ergeben oder ihm unmittelbar gegen den Inhaber zustehen.
 (3) Der Schuldner ist nur gegen Aushändigung der quittierten Urkunde zur Leistung verpflichtet.
 
 ## § 365
-<!-- {"label":"§ 365","id":"NOR12021795","since":"1939-03-01"} -->
+<!-- {"label":"§ 365","id":"NOR40069972","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 365. (1) In Betreff der Form des Indossaments, in Betreff der Legitimation des Besitzers und der Prüfung der Legitimation sowie in Betreff der Verpflichtung des Besitzers zur Herausgabe, finden die Vorschriften der Artikel 11 bis 13, 36, 74 der Wechselordnung entsprechende Anwendung.
-(2) Ist die Urkunde vernichtet oder abhanden gekommen, so unterliegt sie der Kraftloserklärung im Wege des Aufgebotsverfahrens. Ist das Aufgebotsverfahren eingeleitet, so kann der Berechtigte, wenn er bis zur Kraftloserklärung Sicherheit bestellt, Leistung nach Maßgabe der Urkunde von dem Schuldner verlangen.
-
-## § 366
-<!-- {"label":"§ 366","id":"NOR12021796","since":"1939-03-01"} -->
-
-§ 366. (1) Veräußert oder verpfändet ein Kaufmann im Betriebe seines Handelsgewerbes eine bewegliche Sache, so wird das Eigentum oder Pfandrecht auch dann erworben, wenn die Sache nicht dem Veräußerer oder Verpfänder gehört, es sei denn, daß der Erwerber beim Erwerb nicht in gutem Glauben ist. Der Erwerber ist nicht in gutem Glauben, wenn ihm bekannt oder infolge grober Fahrlässigkeit unbekannt ist, daß die Sache dem Veräußerer oder Verpfänder nicht gehört oder daß der Veräußerer oder der Verpfänder nicht befugt ist, über die Sache für den Eigentümer zu verfügen.
-(2) Ist die Sache mit dem Recht eines Dritten belastet, so erlischt dieses im Fall der Veräußerung mit dem Erwerb des Eigentums, es sei denn, daß der Erwerber beim Erwerb in Ansehung des Rechts des Dritten oder in Ansehung der Befugnis des Veräußerers, ohne Vorbehalt des Rechts über die Sache zu verfügen, nicht in gutem Glauben ist; im Fall der Verpfändung geht das Pfandrecht den Rechten, mit denen die Sache belastet ist, vor, es sei denn, daß der Pfandgläubiger beim Erwerb des Pfandrechts in Anlehnung des Rechts des Dritten oder in Ansehung der Befugnis des Verpfänders, ohne Vorbehalt des Rechts über die Sache zu verfügen, nicht in gutem Glauben ist.
-(3) Das gesetzliche Pfandrecht des Kommissionärs, des Spediteurs, des Lagerhalters und des Frachtführers steht hinsichtlich des Schutzes des guten Glaubens einem gemäß Abs. 1 durch Vertrag erworbenen Pfandrecht gleich.
-(4) An Sachen, die dem Eigentümer gestohlen worden, verlorengegangen oder sonst abhanden gekommen sind, wird auf Grund der vorstehenden Vorschriften Eigentum oder Pfandrecht nicht erworben. Dies gilt jedoch weder für Geld oder Inhaberpapiere noch für Sachen, die im Wege öffentlicher Versteigerung veräußert werden.
-(5) Für den gutgläubigen Erwerber günstigere Vorschriften des österreichischen Rechts bleiben unberührt.
+**Anwendung des Wechselrechts; Aufgebotsverfahren; Kraftloserklärung**
+§ 365. (1) Hinsichtlich der Form des Indossaments, der Legitimation des Inhabers und der Prüfung der Legitimation sowie der Verpflichtung des Inhabers zur Herausgabe finden die Vorschriften der Art. 13, 14, 16 und 40 des Wechselgesetzes entsprechende Anwendung.
+(2) Ist die Urkunde vernichtet oder abhanden gekommen, so unterliegt sie der Kraftloserklärung im Wege des Aufgebotsverfahrens. Ist das Aufgebotsverfahren eingeleitet, so kann der Berechtigte, wenn er bis zur Kraftloserklärung eine Sicherheit bestellt, vom Schuldner Leistung nach Maßgabe der Urkunde verlangen.
+(3) Das Aufgebotsverfahren und die Aufgebotsfrist richten sich nach den für Wechsel geltenden Vorschriften, soweit nicht für einzelne Arten der in § 363 bezeichneten Urkunden Sondervorschriften bestehen.
 
 ## § 367
-<!-- {"label":"§ 367","id":"NOR12021797","since":"1945-10-13","amended_by":"BGBl. Nr. 187/1945"} -->
+<!-- {"label":"§ 367","id":"NOR40069973","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 367. (1) Wird ein Inhaberpapier, das dem Eigentümer gestohlen worden, verloren gegangen oder sonst abhanden gekommen ist, an einen Kaufmann, der Bankier- oder Geldwechslergeschäfte betreibt, veräußert oder verpfändet, so gilt dessen guter Glaube als ausgeschlossen, wenn zur Zeit der Veräußerung oder Verpfändung der Verlust des Papiers in dem „Anzeiger“ bekanntgemacht und seit dem Ablauf des Jahres, in dem die Veröffentlichung erfolgt ist, nicht mehr als ein Jahr verstrichen war. Inhaberpapieren stehen an Order lautende Anleiheschuldverschreibungen sowie Namensaktien, Zwischenscheine und Reichsbankanteilscheine gleich, falls sie mit einem Blankoindossament versehen sind.
-(2) Der gute Glaube des Erwerbers wird durch die Veröffentlichung in dem „Anzeiger“ nicht ausgeschlossen, wenn der Erwerber die Veröffentlichung infolge besonderer Umstände nicht kannte und seine Unkenntnis nicht auf grober Fahrlässigkeit beruht.
-(3) Auf Zins-, Renten- und Gewinnanteilscheine, die nicht später als in den nächsten auf die Veräußerung oder Verpfändung folgenden Einlösungstermine fällig werden, sowie auf Banknoten und andere auf Sicht zahlbare unverzinsliche Inhaberpapiere finden diese Vorschriften keine Anwendung.
+**Gutgläubiger Erwerb gesetzlicher Pfandrechte**
+§ 367. Das gesetzliche Pfandrecht des Kommissionärs, des Spediteurs, des Lagerhalters und des Frachtführers steht hinsichtlich des Schutzes des guten Glaubens einem gemäß § 456 ABGB durch Vertrag erworbenen Pfandrecht gleich.
 
 ## § 368
-<!-- {"label":"§ 368","id":"NOR12021798","since":"1939-03-01"} -->
+<!-- {"label":"§ 368","id":"NOR40069974","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 368. (1) Bei dem Verkauf eines Pfandes tritt, wenn die Verpfändung auf der Seite des Pfandgläubigers und des Verpfänders ein Handelsgeschäft ist, an die Stelle der im § 1234 des Bürgerlichen Gesetzbuchs bestimmten Frist von einem Monat eine solche von einer Woche.
-(2) Diese Vorschrift findet auf das gesetzliche Pfandrecht des Kommissionärs, des Spediteurs, des Lagerhalters und des Frachtführers entsprechende Anwendung, auf das Pfandrecht des Spediteurs und des Frachtführers auch dann, wenn nur auf ihrer Seite der Speditions- oder Frachtvertrag ein Handelsgeschäft ist.
+**Pfandverwertung**
+§ 368. (1) Ist eine Verpfändung auf der Seite des Pfandgläubigers und des Pfandbestellers ein unternehmensbezogenes Geschäft, so tritt an die Stelle der in § 466b Abs. 1 ABGB bestimmten Frist von einem Monat eine solche von einer Woche.
+(2) Diese Vorschrift findet auf das gesetzliche Pfandrecht des Kommissionärs, des Spediteurs, des Lagerhalters und des Frachtführers entsprechende Anwendung, auf das Pfandrecht des Spediteurs und des Frachtführers auch dann, wenn der Speditions- oder Frachtvertrag nur auf ihrer Seite ein unternehmensbezogenes Geschäft ist.
 
 ## § 369
-<!-- {"label":"§ 369","id":"NOR12021799","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 369","id":"NOR40069975","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 369. (1) Ein Kaufmann hat wegen der fälligen Forderungen, welche ihm gegen einen anderen Kaufmann aus den zwischen ihnen geschlossenen beiderseitigen Handelsgeschäften zustehen, ein Zurückbehaltungsrecht an den beweglichen Sachen und Wertpapieren des Schuldners, welche mit dessen Willen auf Grund von Handelsgeschäften in seinen Besitz gelangt sind, sofern er sie noch im Besitze hat, insbesondere mittelst Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann. Das Zurückbehaltungsrecht ist auch dann begründet, wenn das Eigentum an dem Gegenstande von dem Schuldner auf den Gläubiger übergegangen oder von einem Dritten für den Schuldner auf den Gläubiger übertragen, aber auf den Schuldner zurückzuübertragen ist.
+**Zurückbehaltungsrecht**
+§ 369. (1) Ein Unternehmer hat für die fälligen Forderungen, die ihm gegen einen anderen Unternehmer aus den zwischen ihnen geschlossenen unternehmensbezogenen Geschäften zustehen, ein Zurückbehaltungsrecht an den beweglichen Sachen und Wertpapieren des Schuldners, die mit dessen Willen auf Grund von unternehmensbezogenen Geschäften in seine Innehabung gelangt sind, sofern er sie noch innehat, insbesondere mittels Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann. Das Zurückbehaltungsrecht ist auch dann begründet, wenn das Eigentum an dem Gegenstand vom Schuldner auf den Gläubiger übergegangen ist oder von einem Dritten für den Schuldner auf den Gläubiger übertragen wurde, aber auf den Schuldner zurückzuübertragen ist.
 (2) Einem dinglich berechtigten Dritten gegenüber besteht das Zurückbehaltungsrecht nicht.
 (3) Das Zurückbehaltungsrecht ist ausgeschlossen, wenn die Zurückbehaltung des Gegenstandes der von dem Schuldner vor oder bei der Übergabe erteilten Anweisung oder der von dem Gläubiger übernommenen Verpflichtung, in einer bestimmten Weise mit dem Gegenstande zu verfahren, widerstreitet.
 (4) Der Schuldner kann die Ausübung des Zurückbehaltungsrechts durch Sicherheitsleistung abwenden. Die Sicherheitsleistung durch Bürgen ist ausgeschlossen.
 
 ## § 370
-<!-- {"label":"§ 370","id":"NOR12021800","since":"1939-03-01"} -->
+<!-- {"label":"§ 370","id":"NOR40069976","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 370. (1) Das Zurückbehaltungsrecht kann auch wegen nicht fälliger Forderungen geltend gemacht werden:
+**Außerordentliches Zurückbehaltungsrecht**
+§370. (1) Das Zurückbehaltungsrecht kann auch wegen nicht fälliger Forderungen geltend gemacht werden:
 - 1. wenn über das Vermögen des Schuldners der Konkurs eröffnet ist oder der Schuldner seine Zahlungen eingestellt hat;
 - 2. wenn eine Zwangsvollstreckung in das Vermögen des Schuldners ohne Erfolg versucht ist.
-(2) Der Geltendmachung des Zurückbehaltungsrechts steht die Anweisung des Schuldners oder die Übernahme der Verpflichtung, in einer bestimmten Weise mit dem Gegenstande zu verfahren, nicht entgegen, sofern die im Abs. 1 Nr. 1, 2 bezeichneten Tatsachen erst nach der Übergabe des Gegenstandes oder nach der Übernahme der Verpflichtung dem Gläubiger bekannt werden.
+(2) Der Geltendmachung des Zurückbehaltungsrechts steht die Anweisung des Schuldners oder die Übernahme der Verpflichtung, in einer bestimmten Weise mit dem Gegenstande zu verfahren, nicht entgegen, sofern die im Abs.1 Nr.1, 2 bezeichneten Tatsachen erst nach der Übergabe des Gegenstandes oder nach der Übernahme der Verpflichtung dem Gläubiger bekannt werden.
 
 ## § 371
-<!-- {"label":"§ 371","id":"NOR12021801","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 371","id":"NOR40069977","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Befriedigungsrecht**
 § 371. (1) Der Gläubiger ist kraft des Zurückbehaltungsrechts befugt, sich aus dem zurückbehaltenen Gegenstande für seine Forderung zu befriedigen. Der Gläubiger hat gegenüber einem an dem Gegenstand nach der Entstehung des Zurückbehaltungsrechts durch Pfändung entstandenen Pfandrecht in Ansehung der Befriedigung aus dem Gegenstand den Vorrang.
-(2) Die Befriedigung erfolgt nach den für das Pfandrecht geltenden Vorschriften des Bürgerlichen Gesetzbuchs. An die Stelle der im § 1234 des Bürgerlichen Gesetzbuchs bestimmten Frist von einem Monate tritt eine solche von einer Woche.
-(3) Sofern die Befriedigung nicht im Wege der Zwangsvollstreckung stattfindet, ist sie erst zulässig, nachdem der Gläubiger einen vollstreckbaren Titel für sein Recht auf Befriedigung gegen den Eigentümer oder, wenn der Gegenstand ihm selbst gehört, gegen den Schuldner erlangt hat; in dem letzteren Falle finden die den Eigentümer betreffenden Vorschriften des Bürgerlichen Gesetzbuchs über die Befriedigung auf den Schuldner entsprechende Anwendung. In Ermangelung des vollstreckbaren Titels ist der Verkauf des Gegenstandes nicht rechtmäßig.
-(4) Die Klage auf Gestattung der Befriedigung kann bei dem Gericht, in dessen Bezirke der Gläubiger seinen allgemeinen Gerichtsstand oder den Gerichtsstand der Niederlassung hat, erhoben werden.
+(2) Die Befriedigung erfolgt nach den für das Pfandrecht geltenden Vorschriften. An die Stelle der in § 466b Abs. 1 ABGB bestimmten Frist von einem Monat tritt eine solche von einer Woche.
+(3) Sofern die Befriedigung nicht im Wege der Zwangsvollstreckung stattfindet, ist sie erst zulässig, nachdem der Gläubiger einen vollstreckbaren Titel für sein Recht auf Befriedigung gegen den Eigentümer oder, wenn der Gegenstand ihm selbst gehört, gegen den Schuldner erlangt hat; in dem letzteren Falle finden die den Eigentümer betreffenden Vorschriften des ABGB über die Befriedigung auf den Schuldner entsprechende Anwendung. In Ermangelung des vollstreckbaren Titels ist der Verkauf des Gegenstandes nicht rechtmäßig.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 372
-<!-- {"label":"§ 372","id":"NOR12021802","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 372","id":"NOR40069978","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 372. (1) In Ansehung der Befriedigung aus dem zurückbehaltenen Gegenstande gilt zu Gunsten des Gläubigers der Schuldner, sofern er bei dem Besitzerwerbe des Gläubigers der Eigentümer des Gegenstandes war, auch weiter als Eigentümer, sofern nicht der Gläubiger weiß, daß der Schuldner nicht mehr Eigentümer ist.
-(2) (Anm.: Aufgehoben durch Art. 8, § 16, Abs. 4 des dRGBl. I S 1999/1938.)
+**Eigentumsfiktion und Rechtskraftwirkung bei Befriedigungsrecht**
+§ 372. In Ansehung der Befriedigung aus dem zurückbehaltenen Gegenstande gilt zu Gunsten des Gläubigers der Schuldner, sofern er beim Erwerb der Innehabung des Gläubigers der Eigentümer des Gegenstandes war, auch weiter als Eigentümer, sofern nicht der Gläubiger weiß, daß der Schuldner nicht mehr Eigentümer ist.
 
 ## § 373
-<!-- {"label":"§ 373","id":"NOR12038568","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 373","id":"NOR40069979","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-**Zweiter Abschnitt.**
-**Handelskauf.**
+**Zweiter Abschnitt**
+**Warenkauf**
+**Annahmeverzug**
 § 373. (1) Ist der Käufer mit der Annahme der Ware im Verzuge, so kann der Verkäufer die Ware auf Gefahr und Kosten des Käufers in einem öffentlichen Lagerhaus oder sonst in sicherer Weise hinterlegen.
-(2) Er ist ferner befugt, nach vorgängiger Androhung die Ware öffentlich versteigern zu lassen; er kann, wenn die Ware einen Börsen- oder Marktpreis hat, nach vorgängiger Androhung den Verkauf auch aus freier Hand durch einen zu solchen Verkäufen öffentlich ermächtigten Handelsmakler oder durch eine zur öffentlichen Versteigerung befugte Person zum laufenden Preise bewirken. Ist die Ware dem Verderb ausgesetzt und Gefahr im Verzuge, so bedarf es der vorgängigen Androhung nicht; dasselbe gilt, wenn die Androhung aus anderen Gründen untunlich ist.
+(2) Er ist ferner befugt, nach vorgängiger Androhung die Ware durch einen dazu befugten Unternehmer öffentlich versteigern zu lassen; er kann, wenn die Ware einen Börsen- oder Marktpreis hat, nach vorgängiger Androhung den Verkauf auch aus freier Hand durch einen dazu befugten Unternehmer zum laufenden Preis bewirken. Ist die Ware dem Verderb ausgesetzt und Gefahr im Verzuge, so bedarf es der vorgängigen Androhung nicht; dasselbe gilt, wenn die Androhung aus anderen Gründen untunlich ist.
 (3) Der Selbsthilfeverkauf erfolgt für Rechnung des säumigen Käufers.
 (4) Der Verkäufer und der Käufer können bei der öffentlichen Versteigerung mitbieten.
 (5) Im Falle der öffentlichen Versteigerung hat der Verkäufer den Käufer von der Zeit und dem Orte der Versteigerung vorher zu benachrichtigen; von dem vollzogenen Verkaufe hat er bei jeder Art des Verkaufs dem Käufer unverzüglich Nachricht zu geben. Im Falle der Unterlassung ist er zum Schadenersatze verpflichtet. Die Benachrichtigungen dürfen unterbleiben, wenn sie untunlich sind.
 
 ## § 374
-<!-- {"label":"§ 374","id":"NOR12021804","since":"1939-03-01"} -->
+<!-- {"label":"§ 374","id":"NOR40069980","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 374. Durch die Vorschriften des § 373 werden die Befugnisse nicht berührt, welche dem Verkäufer nach dem Bürgerlichen Gesetzbuche zustehen, wenn der Käufer im Verzuge der Annahme ist.
-
-## § 375
-<!-- {"label":"§ 375","id":"NOR12021805","since":"1939-03-01"} -->
-
-§ 375. (1) Ist bei dem Kaufe einer beweglichen Sache dem Käufer die nähere Bestimmung über Form, Maß oder ähnliche Verhältnisse vorbehalten, so ist der Käufer verpflichtet, die vorbehaltene Bestimmung zu treffen.
-(2) Ist der Käufer mit der Erfüllung dieser Verpflichtung im Verzuge, so kann der Verkäufer die Bestimmung statt des Käufers vornehmen oder gemäß §§ 918, 920 und 921 des österreichischen Bürgerlichen Gesetzbuchs Schadensersatz wegen Nichterfüllung fordern oder vom Vertrage zurücktreten. Im ersteren Falle hat der Verkäufer die von ihm getroffene Bestimmung dem Käufer mitzuteilen und ihm zugleich eine angemessene Frist zur Vornahme einer anderweitigen Bestimmung zu setzen. Wird eine solche innerhalb der Frist von dem Käufer nicht vorgenommen, so ist die von dem Verkäufer getroffene Bestimmung maßgebend.
+**Anwendbarkeit der bürgerlich-rechtlichen Bestimmungen**
+§ 374. Durch die Vorschriften des § 373 werden die Befugnisse nicht berührt, welche dem Verkäufer nach anderen Bestimmungen zustehen, wenn der Käufer im Verzuge der Annahme ist.
 
 ## § 376
-<!-- {"label":"§ 376","id":"NOR12038569","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 376","id":"NOR40069981","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 376. (1) Ist bedungen, daß die Leistung des einen Teiles genau zu einer festbestimmten Zeit oder innerhalb einer festbestimmten Frist bewirkt werden soll, so kann der andere Teil, wenn die Leistung nicht zu der bestimmten Zeit oder nicht innerhalb der bestimmten Frist erfolgt, von dem Vertrage zurücktreten oder, falls der Schuldner im Verzug ist, statt der Erfüllung Schadensersatz wegen Nichterfüllung verlangen. Erfüllung kann er nur beanspruchen, wenn er sofort nach dem Ablaufe der Zeit oder der Frist dem Gegner anzeigt, daß er auf Erfüllung bestehe.
-(2) Wird Schadensersatz wegen Nichterfüllung verlangt und hat die Ware einen Börsen- oder Marktpreis, so kann der Unterschied des Kaufpreises und des Börsen- oder Marktpreises zur Zeit und am Orte der geschuldeten Leistung gefordert werden.
-(3) Das Ergebnis eines anderweit vorgenommenen Verkaufs oder Kaufes kann, falls die Ware einen Börsen- oder Marktpreis hat, dem Ersatzanspruche nur zu Grunde gelegt werden, wenn der Verkauf oder Kauf sofort nach dem Ablaufe der bedungenen Leistungszeit oder Leistungsfrist bewirkt ist. Der Verkauf oder Kauf muß, wenn er nicht in öffentlicher Versteigerung geschieht, durch einen zu solchen Verkäufen oder Käufen öffentlich ermächtigten Handelsmakler oder eine zur öffentlichen Versteigerung befugte Person zum laufenden Preise erfolgen.
-(4) Auf den Verkauf mittelst öffentlicher Versteigerung findet die Vorschrift des § 373 Abs. 4 Anwendung. Von dem Verkauf oder Kaufe hat der Gläubiger den Schuldner unverzüglich zu benachrichtigen; im Falle der Unterlassung ist er zum Schadensersatze verpflichtet.
+**Schadenersatz wegen Nichterfüllung**
+§ 376. (1) Wird Schadenersatz wegen Nichterfüllung verlangt und hat die Ware einen Börsen- oder Marktpreis, so kann der Unterschied des Kaufpreises und des Börsen- oder Marktpreises zur Zeit und am Orte der geschuldeten Leistung gefordert werden.
+(2) Das Ergebnis eines anderweit vorgenommenen Verkaufs oder Kaufes kann, falls die Ware einen Börsen- oder Marktpreis hat, dem Ersatzanspruche nur zu Grunde gelegt werden, wenn der Verkauf oder Kauf sofort nach dem Ablaufe der bedungenen Leistungszeit oder Leistungsfrist bewirkt ist. Der Verkauf oder Kauf muß, wenn er nicht in öffentlicher Versteigerung geschieht, durch einen zu solchen Verkäufen oder Käufen oder zu einer öffentlichen Versteigerung befugten Unternehmer zum laufenden Preise erfolgen.
+(3) Auf den Verkauf durch öffentliche Versteigerung findet die Vorschrift des § 373 Abs. 4 Anwendung. Von dem Verkauf oder Kaufe hat der Gläubiger den Schuldner unverzüglich zu benachrichtigen; im Falle der Unterlassung ist er zum Schadenersatz verpflichtet.
 
 ## § 377
-<!-- {"label":"§ 377","id":"NOR12021807","since":"1939-03-01"} -->
+<!-- {"label":"§ 377","id":"NOR40069982","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 377. (1) Ist der Kauf für beide Teile ein Handelsgeschäft, so hat der Käufer die Ware unverzüglich nach der Ablieferung durch den Verkäufer, soweit dies nach ordnungsmäßigem Geschäftsgange tunlich ist, zu untersuchen und, wenn sich ein Mangel zeigt, dem Verkäufer unverzüglich Anzeige zu machen.
-(2) Unterläßt der Käufer die Anzeige, so gilt die Ware als genehmigt, es sei denn, daß es sich um einen Mangel handelt, der bei der Untersuchung nicht erkennbar war.
-(3) Zeigt sich später ein solcher Mangel, so muß die Anzeige unverzüglich nach der Entdeckung gemacht werden; anderenfalls gilt die Ware auch in Ansehung dieses Mangels als genehmigt.
-(4) Zur Erhaltung der Rechte des Käufers genügt die rechtzeitige Absendung der Anzeige.
-(5) Hat der Verkäufer den Mangel arglistig verschwiegen, so kann er sich auf diese Vorschriften nicht berufen.
+**Mängelrüge**
+§ 377. (1) Ist der Kauf für beide Teile ein unternehmensbezogenes Geschäft, so hat der Käufer dem Verkäufer Mängel der Ware, die er bei ordnungsgemäßem Geschäftsgang nach Ablieferung durch Untersuchung festgestellt hat oder feststellen hätte müssen, binnen angemessener Frist anzuzeigen.
+(2) Unterlässt der Käufer die Anzeige, so kann er Ansprüche auf Gewährleistung (§§ 922 ff. ABGB), auf Schadenersatz wegen des Mangels selbst (§ 933a Abs. 2 ABGB) sowie aus einem Irrtum über die Mangelfreiheit der Sache (§§ 871 f. ABGB) nicht mehr geltend machen.
+(3) Zeigt sich später ein solcher Mangel, so muss er ebenfalls in angemessener Frist angezeigt werden; andernfalls kann der Käufer auch in Ansehung dieses Mangels die in Abs. 2 bezeichneten Ansprüche nicht mehr geltend machen.
+(4) Zur Erhaltung der Rechte des Käufers genügt die rechtzeitige Absendung der Anzeige; dies gilt auch dann, wenn die Anzeige dem Verkäufer nicht zugeht.
+(5) Der Verkäufer kann sich auf diese Vorschrift nicht berufen, wenn der Käufer beweist, dass der Verkäufer den Mangel vorsätzlich oder grob fahrlässig verursacht oder verschwiegen hat, oder wenn es sich um einen Viehmangel handelt, für den eine Vermutungsfrist (§ 925 ABGB) besteht.
 
 ## § 378
-<!-- {"label":"§ 378","id":"NOR12021808","since":"1939-03-01"} -->
+<!-- {"label":"§ 378","id":"NOR40069983","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rügeobliegenheit bei Falschlieferung oder Mengenfehlern**
 § 378. Die Vorschriften des § 377 finden auch dann Anwendung, wenn eine andere als die bedungene Ware oder eine andere als die bedungene Menge von Waren geliefert ist, sofern die gelieferte Ware nicht offensichtlich von der Bestellung so erheblich abweicht, daß der Verkäufer die Genehmigung des Käufers als ausgeschlossen betrachten mußte.
 
 ## § 379
-<!-- {"label":"§ 379","id":"NOR12021809","since":"1939-03-01"} -->
+<!-- {"label":"§ 379","id":"NOR40069984","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 379. (1) Ist der Kauf für beide Teile ein Handelsgeschäft, so ist der Käufer, wenn er die ihm von einem anderen Orte übersendete Ware beanstandet, verpflichtet, für ihre einstweilige Aufbewahrung zu sorgen.
+**Aufbewahrungspflicht**
+§ 379. (1) Ist der Kauf für beide Teile ein unternehmensbezogenes Geschäft, so ist der Käufer, wenn er die ihm von einem anderen Orte übersendete Ware beanstandet, verpflichtet, für ihre einstweilige Aufbewahrung zu sorgen.
 (2) Er kann die Ware, wenn sie dem Verderb ausgesetzt und Gefahr im Verzug ist, unter Beobachtung der Vorschriften des § 373 verkaufen lassen.
 
-## § 380
-<!-- {"label":"§ 380","id":"NOR12021810","since":"1939-03-01"} -->
-
-§ 380. (1) Ist der Kaufpreis nach dem Gewichte der Ware zu berechnen, so kommt das Gewicht der Verpackung (Taragewicht) in Abzug, wenn nicht aus dem Vertrag oder dem Handelsgebrauche des Ortes, an welchem der Verkäufer zu erfüllen hat, sich ein anderes ergibt.
-(2) Ob und in welcher Höhe das Taragewicht nach einem bestimmten Ansatz oder Verhältnisse statt nach genauer Ausmittelung abzuziehen ist, sowie, ob und wieviel als Gutgewicht zu Gunsten des Käufers zu berechnen ist oder als Vergütung für schadhafte oder unbrauchbare Teile (Refaktie) gefordert werden kann, bestimmt sich nach dem Vertrag oder dem Handelsgebrauche des Ortes, an welchem der Verkäufer zu erfüllen hat.
-
 ## § 381
-<!-- {"label":"§ 381","id":"NOR12021811","since":"1939-03-01"} -->
+<!-- {"label":"§ 381","id":"NOR40070000","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Anwendungsbereich**
 § 381. (1) Die in diesem Abschnitte für den Kauf von Waren getroffenen Vorschriften gelten auch für den Kauf von Wertpapieren.
-(2) Sie finden auch Anwendung, wenn aus einem von dem Unternehmer zu beschaffenden Stoffe eine nicht vertretbare bewegliche Sache herzustellen ist.
-
-## § 382
-<!-- {"label":"§ 382","id":"NOR12021812","since":"1939-03-01"} -->
-
-§ 382. § 377 gilt nicht für Viehmängel, für die eine Vermutungsfrist (§ 925 des österreichischen Bürgerlichen Gesetzbuchs) besteht.
+(2) Sie finden auch auf Werkverträge über die Herstellung körperlicher beweglicher Sachen und Tauschverträge über körperliche bewegliche Sachen Anwendung.
 
 ## § 383
-<!-- {"label":"§ 383","id":"NOR12021813","since":"1939-03-01"} -->
+<!-- {"label":"§ 383","id":"NOR40070001","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Dritter Abschnitt.**
 **Kommissionsgeschäft.**
-§ 383. Kommissionär ist, wer es gewerbsmäßig übernimmt, Waren oder Wertpapiere für Rechnung eines anderen (des Kommittenten) in eigenem Namen zu kaufen oder zu verkaufen.
+**Kommissionär, Kommissionsvertrag**
+§ 383. (1) Kommissionär ist, wer es übernimmt, Waren oder Wertpapiere für Rechnung eines anderen (des Kommittenten) in eigenem Namen zu kaufen oder zu verkaufen. Die Vorschriften dieses Abschnitts gelten auch für andere Geschäfte, insbesondere Werklieferungen, die ein Unternehmer für Rechnung eines anderen im eigenen Namen zu schließen übernimmt.
+(2) Kommissionsagent ist, wer von einem Kommittenten ständig mit Kommissionsgeschäften betraut ist. Die Vorschriften über das Kommissionsgeschäft finden auf das Verhältnis des Kommissionsagenten zu den Kunden Anwendung. Auf das Verhältnis zwischen Kommissionsagenten und Kommittenten sind die Vorschriften des Handelsvertretergesetzes anzuwenden.
 
 ## § 384
-<!-- {"label":"§ 384","id":"NOR12021814","since":"1939-03-01"} -->
+<!-- {"label":"§ 384","id":"NOR40070002","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 384. (1) Der Kommissionär ist verpflichtet, das übernommene Geschäft mit der Sorgfalt eines ordentlichen Kaufmanns auszuführen; er hat hierbei das Interesse des Kommittenten wahrzunehmen und dessen Weisungen zu befolgen.
+**Pflichten des Kommissionärs**
+§ 384. (1) Der Kommissionär ist verpflichtet, das übernommene Geschäft mit der Sorgfalt eines ordentlichen Unternehmers auszuführen; er hat hierbei das Interesse des Kommittenten wahrzunehmen und dessen Weisungen zu befolgen.
 (2) Er hat dem Kommittenten die erforderlichen Nachrichten zu geben, insbesondere von der Ausführung der Kommission unverzüglich Anzeige zu machen; er ist verpflichtet, dem Kommittenten über das Geschäft Rechenschaft abzulegen und ihm dasjenige herauszugeben, was er aus der Geschäftsbesorgung erlangt hat.
 (3) Der Kommissionär haftet dem Kommittenten für die Erfüllung des Geschäfts, wenn er ihm nicht zugleich mit der Anzeige von der Ausführung der Kommission den Dritten namhaft macht, mit dem er das Geschäft abgeschlossen hat.
 
 ## § 385
-<!-- {"label":"§ 385","id":"NOR12021815","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 385","id":"NOR40070003","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Weisungen des Kommittenten**
 § 385. (1) Handelt der Kommissionär nicht gemäß den Weisungen des Kommittenten, so ist er diesem zum Ersatze des Schadens verpflichtet; der Kommittent braucht das Geschäft nicht für seine Rechnung gelten zu lassen.
 (2) Der Kommissionär ist berechtigt, von den Weisungen des Kommittenten abzuweichen, wenn er den Umständen nach annehmen darf, daß dieser bei Kenntnis der Sachlage die Abweichung billigen würde. Der Kommissionär hat vor der Abweichung dem Kommittenten Anzeige zu machen und seine Entschließung abzuwarten, wenn nicht mit dem Aufschub Gefahr verbunden ist.
 
 ## § 386
-<!-- {"label":"§ 386","id":"NOR12021816","since":"1939-03-01"} -->
+<!-- {"label":"§ 386","id":"NOR40070004","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Preisgrenzen**
 § 386. (1) Hat der Kommissionär unter dem ihm gesetzten Preise verkauft oder hat er den ihm für den Einkauf gesetzten Preis überschritten, so muß der Kommittent, falls er das Geschäft als nicht für seine Rechnung abgeschlossen zurückweisen will, dies unverzüglich auf die Anzeige von der Ausführung des Geschäfts erklären; anderenfalls gilt die Abweichung von der Preisbestimmung als genehmigt.
 (2) Erbietet sich der Kommissionär zugleich mit der Anzeige von der Ausführung des Geschäfts zur Deckung des Preisunterschieds, so ist der Kommittent zur Zurückweisung nicht berechtigt. Der Anspruch des Kommittenten auf den Ersatz eines den Preisunterschied übersteigenden Schadens bleibt unberührt.
 
 ## § 387
-<!-- {"label":"§ 387","id":"NOR12021817","since":"1939-03-01"} -->
+<!-- {"label":"§ 387","id":"NOR40070005","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Vorteilhafterer Abschluss**
 § 387. (1) Schließt der Kommissionär zu vorteilhafteren Bedingungen ab, als sie ihm von dem Kommittenten gesetzt worden sind, so kommt dies dem Kommittenten zustatten.
 (2) Dies gilt insbesondere, wenn der Preis, für welchen der Kommissionär verkauft, den von dem Kommittenten bestimmten niedrigsten Preis übersteigt oder wenn der Preis, für welchen er einkauft, den von dem Kommittenten bestimmten höchsten Preis nicht erreicht.
 
 ## § 388
-<!-- {"label":"§ 388","id":"NOR12021818","since":"1939-03-01"} -->
+<!-- {"label":"§ 388","id":"NOR40070006","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Beschädigtes oder mangelhaftes Kommissionsgut**
 § 388. (1) Befindet sich das Gut, welches dem Kommissionär zugesendet ist, bei der Ablieferung in einem beschädigten oder mangelhaften Zustande, der äußerlich erkennbar ist, so hat der Kommissionär die Rechte gegen den Frachtführer oder Schiffer zu wahren, für den Beweis des Zustandes zu sorgen und dem Kommittenten unverzüglich Nachricht zu geben; im Falle der Unterlassung ist er zum Schadensersatze verpflichtet.
 (2) Ist das Gut dem Verderb ausgesetzt oder treten später Veränderungen an dem Gute ein, die dessen Entwertung befürchten lassen, und ist keine Zeit vorhanden, die Verfügung des Kommittenten einzuholen, oder ist der Kommittent in der Erteilung der Verfügung säumig, so kann der Kommissionär den Verkauf des Gutes nach Maßgabe der Vorschriften des § 373 bewirken.
 
 ## § 389
-<!-- {"label":"§ 389","id":"NOR12021819","since":"1939-03-01"} -->
+<!-- {"label":"§ 389","id":"NOR40070007","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Hinterlegung, Selbsthilfeverkauf**
 § 389. Unterläßt der Kommittent über das Gut zu verfügen, obwohl er dazu nach Lage der Sache verpflichtet ist, so hat der Kommissionär die nach § 373 dem Verkäufer zustehenden Rechte.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR12021820","since":"1939-03-01"} -->
+<!-- {"label":"§ 390","id":"NOR40070008","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 390. (1) Der Kommissionär ist für den Verlust und die Beschädigung des in seiner Verwahrung befindlichen Gutes verantwortlich, es sei denn, daß der Verlust oder die Beschädigung auf Umständen beruht, die durch die Sorgfalt eines ordentlichen Kaufmanns nicht abgewendet werden konnten.
+**Haftung des Kommissionärs für das Gut**
+§ 390. (1) Der Kommissionär ist für den Verlust und die Beschädigung des in seiner Verwahrung befindlichen Gutes verantwortlich, es sei denn, daß der Verlust oder die Beschädigung auf Umständen beruht, die durch die Sorgfalt eines ordentlichen Unternehmers nicht abgewendet werden konnten.
 (2) Der Kommissionär ist wegen der Unterlassung der Versicherung des Gutes nur verantwortlich, wenn er von dem Kommittenten angewiesen war, die Versicherung zu bewirken.
 
 ## § 391
-<!-- {"label":"§ 391","id":"NOR12021821","since":"1939-03-01"} -->
+<!-- {"label":"§ 391","id":"NOR40070009","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 391. Ist eine Einkaufskommission erteilt, die für beide Teile ein Handelsgeschäft ist, so finden in Bezug auf die Verpflichtung des Kommittenten, das Gut zu untersuchen und dem Kommissionär von den entdeckten Mängeln Anzeige zu machen, sowie in Bezug auf die Sorge für die Aufbewahrung des beanstandeten Gutes und auf den Verkauf bei drohendem Verderbe die für den Käufer geltenden Vorschriften der §§ 377 bis 379 entsprechende Anwendung. Der Anspruch des Kommittenten auf Abtretung der Rechte, die dem Kommissionär gegen den Dritten zustehen, von welchem er das Gut für Rechnung des Kommittenten gekauft hat, wird durch eine verspätete Anzeige des Mangels nicht berührt.
+**Untersuchungs- und Rügepflicht; Aufbewahrung, Notverkauf**
+§ 391. Ist eine Einkaufskommission erteilt, die für beide Teile ein unternehmensbezogenes Geschäft ist, so finden in Bezug auf die Verpflichtung des Kommittenten, das Gut zu untersuchen und dem Kommissionär von den entdeckten Mängeln Anzeige zu machen, sowie in Bezug auf die Sorge für die Aufbewahrung des beanstandeten Gutes und auf den Verkauf bei drohendem Verderbe die für den Käufer geltenden Vorschriften der §§ 377 bis 379 entsprechende Anwendung. Der Anspruch des Kommittenten auf Abtretung der Rechte, die dem Kommissionär gegen den Dritten zustehen, von welchem er das Gut für Rechnung des Kommittenten gekauft hat, wird durch eine verspätete Anzeige des Mangels nicht berührt.
 
 ## § 392
-<!-- {"label":"§ 392","id":"NOR12021822","since":"1939-03-01"} -->
+<!-- {"label":"§ 392","id":"NOR40070010","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Forderungen aus dem Ausführungsgeschäft**
 § 392. (1) Forderungen aus einem Geschäfte, das der Kommissionär abgeschlossen hat, kann der Kommittent dem Schuldner gegenüber erst nach der Abtretung geltend machen.
 (2) Jedoch gelten solche Forderungen, auch wenn sie nicht abgetreten sind, im Verhältnisse zwischen dem Kommittenten und dem Kommissionär oder dessen Gläubigern als Forderungen des Kommittenten.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR12021823","since":"1939-03-01"} -->
+<!-- {"label":"§ 393","id":"NOR40070011","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Vorschuss oder Kredite an Dritte**
 § 393. (1) Wird von dem Kommissionär ohne Zustimmung des Kommittenten einem Dritten ein Vorschuß geleistet oder Kredit gewährt, so handelt der Kommissionär auf eigene Gefahr.
-(2) Insoweit jedoch der Handelsgebrauch am Orte des Geschäfts die Stundung des Kaufpreises mit sich bringt, ist in Ermangelung einer anderen Bestimmung des Kommittenten auch der Kommissionär dazu berechtigt.
+(2) Soweit am Ort des Geschäfts nach den im Geschäftsverkehr geltenden Gewohnheiten und Gebräuchen die Stundung des Kaufpreises üblich ist, ist mangels einer anderen Bestimmung des Kommittenten auch der Kommissionär dazu berechtigt.
 (3) Verkauft der Kommissionär unbefugt auf Kredit, so ist er verpflichtet, dem Kommittenten sofort als Schuldner des Kaufpreises die Zahlung zu leisten. Wäre beim Verkaufe gegen bar der Preis geringer gewesen, so hat der Kommissionär nur den geringeren Preis und, wenn dieser niedriger ist als der ihm gesetzte Preis, auch den Unterschied nach § 386 zu vergüten.
 
 ## § 394
-<!-- {"label":"§ 394","id":"NOR12021824","since":"1939-03-01"} -->
+<!-- {"label":"§ 394","id":"NOR40070012","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 394. (1) Der Kommissionär hat für die Erfüllung der Verbindlichkeit des Dritten, mit dem er das Geschäft für Rechnung des Kommittenten abschließt, einzustehen, wenn dies von ihm übernommen oder am Orte seiner Niederlassung Handelsgebrauch ist.
+**Delkredere**
+§ 394. (1) Der Kommissionär hat für die Erfüllung der Verbindlichkeit des Dritten, mit dem er das Geschäft für Rechnung des Kommittenten abschließt, einzustehen, wenn dies von ihm übernommen oder am Orte seiner Niederlassung üblich ist.
 (2) Der Kommissionär, der für den Dritten einzustehen hat, ist dem Kommittenten für die Erfüllung im Zeitpunkte des Verfalls unmittelbar insoweit verhaftet, als die Erfüllung aus dem Vertragsverhältnisse gefordert werden kann. Er kann eine besondere Vergütung (Delkredereprovision) beanspruchen.
 
 ## § 395
-<!-- {"label":"§ 395","id":"NOR12021825","since":"1939-03-01"} -->
+<!-- {"label":"§ 395","id":"NOR40070013","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Wechselindossament**
 § 395. Ein Kommissionär, der den Ankauf eines Wechsels übernimmt, ist verpflichtet, den Wechsel, wenn er ihn indossiert, in üblicher Weise und ohne Vorbehalt zu indossieren.
 
 ## § 396
-<!-- {"label":"§ 396","id":"NOR12021826","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+<!-- {"label":"§ 396","id":"NOR40070014","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Provision des Kommissionärs; Ersatz von Aufwendungen**
 § 396. (1) Der Kommissionär kann die Provision fordern, wenn das Geschäft zur Ausführung gekommen ist. Ist das Geschäft nicht zur Ausführung gekommen, so hat er gleichwohl den Anspruch auf die Auslieferungsprovision, sofern eine solche ortsgebräuchlich ist; auch kann er die Provision verlangen, wenn die Ausführung des von ihm abgeschlossenen Geschäfts nur aus einem in der Person des Kommittenten liegenden Grunde unterblieben ist.
 (2) Der Kommittent ist zum Ersatz der Aufwendungen verpflichtet, die der Kommissionär zum Zweck der Ausführung des Auftrags gemacht hat und den Umständen nach für erforderlich halten durfte. Zu diesem Ersatz gehört auch die Vergütung für die Benutzung der Lagerräume und der Beförderungsmittel des Kommissionärs.
 
 ## § 397
-<!-- {"label":"§ 397","id":"NOR12021827","since":"1939-03-01"} -->
+<!-- {"label":"§ 397","id":"NOR40070015","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Gesetzliches Pfandrecht**
 § 397. Der Kommissionär hat an dem Kommissionsgute, sofern er es im Besitze hat, insbesondere mittelst Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann, ein Pfandrecht wegen der auf das Gut verwendeten Kosten, der Provision, der auf das Gut gegebenen Vorschüsse und Darlehen, der mit Rücksicht auf das Gut gezeichneten Wechsel oder in anderer Weise eingegangenen Verbindlichkeiten sowie wegen aller Forderungen aus laufender Rechnung in Kommissionsgeschäften.
 
 ## § 398
-<!-- {"label":"§ 398","id":"NOR12021828","since":"1939-03-01"} -->
+<!-- {"label":"§ 398","id":"NOR40070016","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Befriedigung aus eigenem Kommissionsgut**
 § 398. Der Kommissionär kann sich, auch wenn er Eigentümer des Kommissionsguts ist, für die im § 397 bezeichneten Ansprüche nach Maßgabe der für das Pfandrecht geltenden Vorschriften aus dem Gute befriedigen.
 
 ## § 399
-<!-- {"label":"§ 399","id":"NOR12021829","since":"1939-03-01"} -->
+<!-- {"label":"§ 399","id":"NOR40070017","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Befriedigung aus Forderungen**
 § 399. Aus den Forderungen, welche durch das für Rechnung des Kommittenten geschlossene Geschäft begründet sind, kann sich der Kommissionär für die im § 397 bezeichneten Ansprüche vor dem Kommittenten und dessen Gläubigern befriedigen.
 
 ## § 400
-<!-- {"label":"§ 400","id":"NOR12021830","since":"1939-03-01"} -->
+<!-- {"label":"§ 400","id":"NOR40070018","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Selbsteintritt des Kommissionärs**
 § 400. (1) Die Kommission zum Einkauf oder zum Verkaufe von Waren, die einen Börsen- oder Marktpreis haben, sowie von Wertpapieren, bei denen ein Börsen- oder Marktpreis amtlich festgestellt wird, kann, wenn der Kommittent nicht ein anderes bestimmt hat, von dem Kommissionär dadurch ausgeführt werden, daß er das Gut, welches er einkaufen soll, selbst als Verkäufer liefert oder das Gut, welches er verkaufen soll, selbst als Käufer übernimmt.
 (2) Im Falle einer solchen Ausführung der Kommission beschränkt sich die Pflicht des Kommissionärs, Rechenschaft über die Abschließung des Kaufes oder Verkaufs abzulegen, auf den Nachweis, daß bei dem berechneten Preise der zur Zeit der Ausführung der Kommission bestehende Börsen- oder Marktpreis eingehalten ist. Als Zeit der Ausführung gilt der Zeitpunkt, in welchem der Kommissionär die Anzeige von der Ausführung zur Absendung an den Kommittenten abgegeben hat.
 (3) Ist bei einer Kommission, die während der Börsen- oder Marktzeit auszuführen war, die Ausführungsanzeige erst nach dem Schlusse der Börse oder des Marktes zur Absendung abgegeben, so darf der berechnete Preis für den Kommittenten nicht ungünstiger sein als der Preis, der am Schlusse der Börse oder des Marktes bestand.
@@ -2421,156 +2551,169 @@ Handelsgeschäfte.
 (5) Bei Wertpapieren und Waren, für welche der Börsen- oder Marktpreis amtlich festgestellt wird, kann der Kommissionär im Falle der Ausführung der Kommission durch Selbsteintritt dem Kommittenten keinen ungünstigeren Preis als den amtlich festgestellten in Rechnung stellen.
 
 ## § 401
-<!-- {"label":"§ 401","id":"NOR12021831","since":"1939-03-01"} -->
+<!-- {"label":"§ 401","id":"NOR40070019","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Deckungsgeschäft bei Selbsteintritt**
 § 401. (1) Auch im Falle der Ausführung der Kommission durch Selbsteintritt hat der Kommissionär, wenn er bei Anwendung pflichtmäßiger Sorgfalt die Kommission zu einem günstigeren als dem nach § 400 sich ergebenden Preise ausführen konnte, dem Kommittenten den günstigeren Preis zu berechnen.
 (2) Hat der Kommissionär vor der Absendung der Ausführungsanzeige aus Anlaß der erteilten Kommission an der Börse oder am Markte ein Geschäft mit einem Dritten abgeschlossen, so darf er dem Kommittenten keinen ungünstigeren als den hierbei vereinbarten Preis berechnen.
 
 ## § 402
-<!-- {"label":"§ 402","id":"NOR12021832","since":"1939-03-01"} -->
+<!-- {"label":"§ 402","id":"NOR40070020","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Unabdingbarkeit**
 § 402. Die Vorschriften des § 400 Abs. 2 bis 5 und des § 401 können nicht durch Vertrag zum Nachteile des Kommittenten abgeändert werden.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR12021833","since":"1939-03-01"} -->
+<!-- {"label":"§ 403","id":"NOR40070021","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Provision und Kosten bei Selbsteintritt**
 § 403. Der Kommissionär, der das Gut selbst als Verkäufer liefert oder als Käufer übernimmt, ist zu der gewöhnlichen Provision berechtigt und kann die bei Kommissionsgeschäften sonst regelmäßig vorkommenden Kosten berechnen.
 
 ## § 404
-<!-- {"label":"§ 404","id":"NOR12021834","since":"1939-03-01"} -->
+<!-- {"label":"§ 404","id":"NOR40070022","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Gesetzliches Pfandrecht bei Selbsteintritt**
 § 404. Die Vorschriften der §§ 397, 398 finden auch im Falle der Ausführung der Kommission durch Selbsteintritt Anwendung.
 
 ## § 405
-<!-- {"label":"§ 405","id":"NOR12021835","since":"1939-03-01"} -->
+<!-- {"label":"§ 405","id":"NOR40070023","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Ausführungsanzeige und Selbsteintritt; Widerruf der Kommission**
 § 405. (1) Zeigt der Kommissionär die Ausführung der Kommission an, ohne ausdrücklich zu bemerken, daß er selbst eintreten wolle, so gilt dies als Erklärung, daß die Ausführung durch Abschluß des Geschäfts mit einem Dritten für Rechnung des Kommittenten erfolgt sei.
 (2) Eine Vereinbarung zwischen dem Kommittenten und dem Kommissionär, daß die Erklärung darüber, ob die Kommission durch Selbsteintritt oder durch Abschluß mit einem Dritten ausgeführt sei, später als am Tage der Ausführungsanzeige abgegeben werden dürfe, ist nichtig.
 (3) Widerruft der Kommittent die Kommission und geht der Widerruf dem Kommissionär zu, bevor die Ausführungsanzeige zur Absendung abgegeben ist, so steht dem Kommissionär das Recht des Selbsteintritts nicht mehr zu.
 
-## § 406
-<!-- {"label":"§ 406","id":"NOR12021836","since":"1939-03-01"} -->
-
-§ 406. (1) Die Vorschriften dieses Abschnitts kommen auch zur Anwendung, wenn ein Kommissionär im Betriebe seines Handelsgewerbes ein Geschäft anderer als der im § 383 bezeichneten Art für Rechnung eines Anderen in eigenem Namen zu schließen übernimmt. Das Gleiche gilt, wenn ein Kaufmann, der nicht Kommissionär ist, im Betriebe seines Handelsgewerbes ein Geschäft in der bezeichneten Weise zu schließen übernimmt.
-(2) Als Einkaufs- und Verkaufskommission im Sinne dieses Abschnitts gilt auch eine Kommission, welche die Lieferung einer nicht vertretbaren beweglichen Sache, die aus einem von dem Unternehmer zu beschaffenden Stoffe herzustellen ist, zum Gegenstande hat.
-
 ## § 407
-<!-- {"label":"§ 407","id":"NOR12021837","since":"1939-03-01"} -->
+<!-- {"label":"§ 407","id":"NOR40070032","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Vierter Abschnitt.**
 **Speditionsgeschäft.**
-§ 407. (1) Spediteur ist, wer es gewerbsmäßig übernimmt, Güterversendungen durch Frachtführer oder durch Verfrachter von Seeschiffen für Rechnung eines anderen (des Versenders) in eigenem Namen zu besorgen.
+**Spediteur, Anwendung des 3. Abschnitts**
+§ 407. (1) Spediteur ist, wer es übernimmt, Güterversendungen durch Frachtführer oder durch Verfrachter von Seeschiffen für Rechnung eines anderen (des Versenders) in eigenem Namen zu besorgen.
 (2) Auf die Rechte und Pflichten des Spediteurs finden, soweit dieser Abschnitt keine Vorschriften enthält, die für den Kommissionär geltenden Vorschriften, insbesondere die Vorschriften der §§ 388 bis 390 über die Empfangnahme, die Aufbewahrung und die Versicherung des Gutes, Anwendung.
 
 ## § 408
-<!-- {"label":"§ 408","id":"NOR12021838","since":"1939-03-01"} -->
+<!-- {"label":"§ 408","id":"NOR40070033","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 408. (1) Der Spediteur hat die Versendung, insbesondere die Wahl der Frachtführer, Verfrachter und Zwischenspediteure, mit der Sorgfalt eines ordentlichen Kaufmanns auszuführen; er hat hierbei das Interesse des Versenders wahrzunehmen und dessen Weisungen zu befolgen.
+**Pflichten des Spediteurs**
+§ 408. (1) Der Spediteur hat die Versendung, insbesondere die Wahl der Frachtführer, Verfrachter und Zwischenspediteure, mit der Sorgfalt eines ordentlichen Unternehmers auszuführen; er hat hierbei das Interesse des Versenders wahrzunehmen und dessen Weisungen zu befolgen.
 (2) Der Spediteur ist nicht berechtigt, dem Versender eine höhere als die mit dem Frachtführer oder dem Verfrachter bedungene Fracht zu berechnen.
 
 ## § 409
-<!-- {"label":"§ 409","id":"NOR12021839","since":"1939-03-01"} -->
+<!-- {"label":"§ 409","id":"NOR40070034","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Fälligkeit der Provision**
 § 409. Der Spediteur hat die Provision zu fordern, wenn das Gut dem Frachtführer oder dem Verfrachter zur Beförderung übergeben ist.
 
 ## § 410
-<!-- {"label":"§ 410","id":"NOR12021840","since":"1939-03-01"} -->
+<!-- {"label":"§ 410","id":"NOR40070035","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Gesetzliches Pfandrecht**
 § 410. Der Spediteur hat wegen der Fracht, der Provision, der Auslagen und Verwendungen sowie wegen der auf das Gut gegebenen Vorschüsse ein Pfandrecht an dem Gute, sofern er es noch im Besitze hat, insbesondere mittelst Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann.
 
 ## § 411
-<!-- {"label":"§ 411","id":"NOR12021841","since":"1939-03-01"} -->
+<!-- {"label":"§ 411","id":"NOR40070036","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Zwischenspediteur**
 § 411. (1) Bedient sich der Spediteur eines Zwischenspediteurs, so hat dieser zugleich die seinem Vormanne zustehenden Rechte, insbesondere dessen Pfandrecht, auszuüben.
 (2) Soweit der Vormann wegen seiner Forderung von dem Nachmanne befriedigt wird, geht die Forderung und das Pfandrecht des Vormanns auf den Nachmann über. Dasselbe gilt von der Forderung und dem Pfandrecht des Frachtführers, soweit der Zwischenspediteur ihn befriedigt.
 
 ## § 412
-<!-- {"label":"§ 412","id":"NOR12021842","since":"1939-03-01"} -->
+<!-- {"label":"§ 412","id":"NOR40070037","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Selbsteintritt des Spediteurs**
 § 412. (1) Der Spediteur ist, wenn nicht ein anderes bestimmt ist, befugt, die Beförderung des Gutes selbst auszuführen.
 (2) Macht er von dieser Befugnis Gebrauch, so hat er zugleich die Rechte und Pflichten eines Frachtführers oder Verfrachters; er kann die Provision, die bei Speditionsgeschäften sonst regelmäßig vorkommenden Kosten sowie die gewöhnliche Fracht verlangen.
 
 ## § 413
-<!-- {"label":"§ 413","id":"NOR12021843","since":"1939-03-01"} -->
+<!-- {"label":"§ 413","id":"NOR40070038","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Spedition zu festen Spesen; Sammelladung**
 § 413. (1) Hat sich der Spediteur mit dem Versender über einen bestimmten Satz der Beförderungskosten geeinigt, so hat er ausschließlich die Rechte und Pflichten eines Frachtführers. Er kann in einem solchen Falle Provisionen nur verlangen, wenn es besonders vereinbart ist.
 (2) Bewirkt der Spediteur die Versendung des Gutes zusammen mit den Gütern anderer Versender auf Grund eines für seine Rechnung über eine Sammelladung geschlossenen Frachtvertrags, so finden die Vorschriften des Abs. 1 Anwendung, auch wenn eine Einigung über einen bestimmten Satz der Beförderungskosten nicht stattgefunden hat. Der Spediteur kann in diesem Falle eine den Umständen nach angemessene Fracht, höchstens aber die für die Beförderung des einzelnen Gutes gewöhnliche Fracht verlangen.
 
 ## § 414
-<!-- {"label":"§ 414","id":"NOR12021844","since":"1939-03-01"} -->
+<!-- {"label":"§ 414","id":"NOR40070039","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Verjährung**
 § 414. (1) Die Ansprüche gegen den Spediteur wegen Verlustes, Minderung, Beschädigung oder verspäteter Ablieferung des Gutes verjähren in einem Jahre. Die Verjährungsfrist kann durch Vertrag verlängert werden.
 (2) Die Verjährung beginnt im Falle der Beschädigung oder Minderung mit dem Ablaufe des Tages, an welchem die Ablieferung stattgefunden hat, im Falle des Verlustes oder der verspäteten Ablieferung mit dem Ablaufe des Tages, an welchem die Ablieferung hätte bewirkt sein müssen.
 (3) Die im Abs. 1 bezeichneten Ansprüche können nach der Vollendung der Verjährung nur aufgerechnet werden, wenn vorher der Verlust, die Minderung, die Beschädigung oder die verspätete Ablieferung dem Spediteur angezeigt oder die Anzeige an ihn abgesendet worden ist. Der Anzeige an den Spediteur steht es gleich, wenn gerichtliche Beweisaufnahme zur Sicherung des Beweises beantragt oder in einem zwischen dem Versender und dem Empfänger oder einem späteren Erwerber des Gutes wegen des Verlustes, der Minderung, der Beschädigung oder der verspäteten Ablieferung anhängigen Rechtsstreite dem Spediteur der Streit verkündet wird.
 (4) Diese Vorschriften finden keine Anwendung, wenn der Spediteur den Verlust, die Minderung, die Beschädigung oder die verspätete Ablieferung des Gutes vorsätzlich herbeigeführt hat.
 
-## § 415
-<!-- {"label":"§ 415","id":"NOR12021845","since":"1939-03-01"} -->
-
-§ 415. Die Vorschriften dieses Abschnitts kommen auch zur Anwendung, wenn ein Kaufmann, der nicht Spediteur ist, im Betriebe seines Handelsgewerbes eine Güterversendung durch Frachtführer oder Verfrachter für Rechnung eines anderen in eigenem Namen zu besorgen übernimmt.
-
 ## § 416
-<!-- {"label":"§ 416","id":"NOR12021846","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 416","id":"NOR40070040","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Fünfter Abschnitt.**
 **Lagergeschäft.**
-§ 416. Lagerhalter ist, wer gewerbsmäßig die Lagerung und Aufbewahrung von Gütern übernimmt.
+**Lagerhalter**
+§ 416. Lagerhalter ist, wer die Lagerung und Aufbewahrung von Gütern übernimmt.
 
 ## § 417
-<!-- {"label":"§ 417","id":"NOR12021847","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 417","id":"NOR40070041","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rechte und Pflichten des Lagerhalters**
 § 417. (1) Auf die Rechte und Pflichten des Lagerhalters in Ansehung der Empfangnahme, Aufbewahrung und Versicherung des Gutes finden die für den Kommissionär geltenden Vorschriften der §§ 388 bis 390 Anwendung.
 (2) Treten Veränderungen an dem Gute ein, welche dessen Entwertung befürchten lassen, so hat der Lagerhalter den Einlagerer hiervon unverzüglich zu benachrichtigen. Versäumt er dies, so hat er den daraus entstehenden Schaden zu ersetzen.
 
 ## § 418
-<!-- {"label":"§ 418","id":"NOR12021848","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 418","id":"NOR40070042","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Besichtigung während der Geschäftszeit**
 § 418. Der Lagerhalter hat dem Einlagerer die Besichtigung des Gutes, die Entnahme von Proben und die zur Erhaltung des Gutes notwendigen Handlungen während der Geschäftsstunden zu gestatten.
 
 ## § 419
-<!-- {"label":"§ 419","id":"NOR12021849","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 419","id":"NOR40070043","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Sammellagerung**
 § 419. (1) Im Falle der Lagerung vertretbarer Sachen ist der Lagerhalter zu ihrer Vermischung mit anderen Sachen von gleicher Art und Güte nur befugt, wenn ihm dies ausdrücklich gestattet ist.
 (2) Der Lagerhalter erwirbt auch in diesem Falle nicht das Eigentum des Gutes; aus dem durch die Vermischung entstandenen Gesamtvorrate kann er jedem Einlagerer den ihm gebührenden Anteil ausliefern, ohne daß er hierzu der Genehmigung der übrigen Beteiligten bedarf.
 (3) Ist das Gut in der Art hinterlegt, daß das Eigentum auf den Lagerhalter übergehen und dieser verpflichtet sein soll, Sachen von gleicher Art, Güte und Menge zurückzugewähren, so finden die Vorschriften dieses Abschnitts keine Anwendung.
 
 ## § 420
-<!-- {"label":"§ 420","id":"NOR12021850","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 420","id":"NOR40070044","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Lagerkosten**
 § 420. (1) Der Lagerhalter hat Anspruch auf das bedungene oder ortsübliche Lagergeld sowie auf Erstattung der Auslagen für Fracht und Zölle und der sonst für das Gut gemachten Aufwendungen, soweit er sie den Umständen nach für erforderlich halten durfte.
 (2) Von den hiernach dem Lagerhalter zukommenden Beträgen (Lagerkosten) sind die baren Auslagen sofort zu erstatten. Die sonstigen Lagerkosten sind nach dem Ablaufe von je drei Monaten seit der Einlieferung oder, wenn das Gut in der Zwischenzeit zurückgenommen wird, bei der Rücknahme zu erstatten; wird das Gut teilweise zurückgenommen, so ist nur ein entsprechender Teil zu berichtigen, es sei denn, daß das auf dem Lager verbleibende Gut zur Sicherung des Lagerhalters nicht ausreicht.
 
 ## § 421
-<!-- {"label":"§ 421","id":"NOR12021851","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 421","id":"NOR40070045","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Gesetzliches Pfandrecht**
 § 421. Der Lagerhalter hat wegen der Lagerkosten ein Pfandrecht an dem Gute, solange er es im Besitze hat, insbesondere mittels Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann.
 
 ## § 422
-<!-- {"label":"§ 422","id":"NOR12021852","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 422","id":"NOR40070046","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rücknahme des Gutes**
 § 422. (1) Der Lagerhalter kann nicht verlangen, daß der Einlagerer das Gut vor dem Ablaufe der bedungenen Lagerzeit und, falls eine solche nicht bedungen ist, daß er es vor dem Ablaufe von drei Monaten nach der Einlieferung zurücknehme. Ist eine Lagerzeit nicht bedungen oder behält der Lagerhalter nach dem Ablaufe der bedungenen Lagerzeit das Gut auf dem Lager, so kann er die Rücknahme nur nach vorgängiger Kündigung unter Einhaltung einer Kündigungsfrist von einem Monate verlangen.
 (2) Der Lagerhalter ist berechtigt, die Rücknahme des Gutes vor dem Ablaufe der Lagerzeit und ohne Einhaltung einer Kündigungsfrist zu verlangen, wenn ein wichtiger Grund vorliegt.
 
 ## § 423
-<!-- {"label":"§ 423","id":"NOR12021853","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 423","id":"NOR40070047","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Verjährung**
 § 423. Auf die Verjährung der Ansprüche gegen den Lagerhalter wegen Verlustes, Minderung, Beschädigung oder verspäteter Ablieferung des Gutes finden die Vorschriften des § 414 entsprechende Anwendung. Im Falle des gänzlichen Verlustes beginnt die Verjährung mit dem Ablaufe des Tages, an welchem der Lagerhalter dem Einlagerer Anzeige von dem Verluste macht.
 
 ## § 424
-<!-- {"label":"§ 424","id":"NOR12021854","since":"1938-10-15","amended_by":"dRGBl. I S 1428/1938"} -->
+<!-- {"label":"§ 424","id":"NOR40070048","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Übergabe des Lagerscheins**
 § 424. Ist von dem Lagerhalter ein Lagerschein ausgestellt, der durch Indossament übertragen werden kann, so hat, wenn das Gut von dem Lagerhalter übernommen ist, die Übergabe des Lagerscheins an denjenigen, welcher durch den Schein zur Empfangnahme des Gutes legitimiert wird, für den Erwerb von Rechten an dem Gute dieselben Wirkungen wie die Übergabe des Gutes.
 
 ## § 425
-<!-- {"label":"§ 425","id":"NOR12021855","since":"1939-03-01"} -->
+<!-- {"label":"§ 425","id":"NOR40070049","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Sechster Abschnitt.**
 **Frachtgeschäft.**
-§ 425. Frachtführer ist, wer es gewerbsmäßig übernimmt, die Beförderung von Gütern zu Lande oder auf Flüssen oder sonstigen Binnengewässern auszuführen.
+**Frachtführer**
+§ 425. Frachtführer ist, wer es übernimmt, die Beförderung von Gütern zu Lande oder auf Flüssen oder sonstigen Binnengewässern auszuführen.
 
 ## § 426
-<!-- {"label":"§ 426","id":"NOR12021856","since":"1939-03-01"} -->
+<!-- {"label":"§ 426","id":"NOR40070050","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Frachtbrief**
 § 426. (1) Der Frachtführer kann die Ausstellung eines Frachtbriefs verlangen.
 (2) Der Frachtbrief soll enthalten:
 - 1. den Ort und den Tag der Ausstellung;
@@ -2585,72 +2728,85 @@ Handelsgeschäfte.
 (3) Der Absender haftet dem Frachtführer für die Richtigkeit und die Vollständigkeit der in den Frachtbrief aufgenommenen Angaben.
 
 ## § 427
-<!-- {"label":"§ 427","id":"NOR12021857","since":"1939-03-01"} -->
+<!-- {"label":"§ 427","id":"NOR40070051","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Begleitpapiere**
 § 427. Der Absender ist verpflichtet, dem Frachtführer die Begleitpapiere zu übergeben, welche zur Erfüllung der Zoll-, Steuer- oder Polizeivorschriften vor der Ablieferung an den Empfänger erforderlich sind. Er haftet dem Frachtführer, sofern nicht diesem ein Verschulden zur Last fällt, für alle Folgen, die aus dem Mangel, der Unzulänglichkeit oder der Unrichtigkeit der Papiere entstehen.
 
 ## § 428
-<!-- {"label":"§ 428","id":"NOR12021858","since":"1939-03-01"} -->
+<!-- {"label":"§ 428","id":"NOR40070052","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Lieferfrist; Verhinderung der Beförderung**
 § 428. (1) Ist über die Zeit, binnen welcher der Frachtführer die Beförderung bewirken soll, nichts bedungen, so bestimmt sich die Frist, innerhalb deren er die Reise anzutreten und zu vollenden hat, nach dem Ortsgebrauche. Besteht ein Ortsgebrauch nicht, so ist die Beförderung binnen einer den Umständen nach angemessenen Frist zu bewirken.
 (2) Wird der Antritt oder die Fortsetzung der Reise ohne Verschulden des Absenders zeitweilig verhindert, so kann der Absender von dem Vertrage zurücktreten; er hat jedoch den Frachtführer, wenn diesem kein Verschulden zur Last fällt, für die Vorbereitung der Reise, die Wiederausladung und den zurückgelegten Teil der Reise zu entschädigen. Über die Höhe der Entschädigung entscheidet der Ortsgebrauch; besteht ein Ortsgebrauch nicht, so ist eine den Umständen nach angemessene Entschädigung zu gewähren.
 
 ## § 429
-<!-- {"label":"§ 429","id":"NOR12021859","since":"1939-03-01"} -->
+<!-- {"label":"§ 429","id":"NOR40070053","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Haftung des Frachtführers**
 § 429. (1) Der Frachtführer haftet für den Schaden, der durch Verlust oder Beschädigung des Gutes in der Zeit von der Annahme bis zur Ablieferung oder durch Versäumung der Lieferzeit entsteht, es sei denn, daß der Verlust, die Beschädigung oder die Verspätung auf Umständen beruht, die durch die Sorgfalt eines ordentlichen Frachtführers nicht abgewendet werden konnten.
 (2) Für den Verlust oder die Beschädigung von Kostbarkeiten, Kunstgegenständen, Geld und Wertpapieren haftet der Frachtführer nur, wenn ihm diese Beschaffenheit oder der Wert des Gutes bei der Übergabe zur Beförderung angegeben worden ist.
+(3) Sondergesetzliche Haftungsansprüche bleiben unberührt.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR12021860","since":"1939-03-01"} -->
+<!-- {"label":"§ 430","id":"NOR40070054","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Umfang des Ersatzes**
 § 430. (1) Muß auf Grund des Frachtvertrags von dem Frachtführer für gänzlichen oder teilweisen Verlust des Gutes Ersatz geleistet werden, so ist der gemeine Handelswert und in dessen Ermangelung der gemeine Wert zu ersetzen, welchen Gut derselben Art und Beschaffenheit am Orte der Ablieferung in dem Zeitpunkte hatte, in welchem die Ablieferung zu bewirken war; hiervon kommt in Abzug, was in Folge des Verlustes an Zöllen und sonstigen Kosten sowie an Fracht erspart ist.
 (2) Im Falle der Beschädigung ist der Unterschied zwischen dem Verkaufswerte des Gutes im beschädigten Zustand und dem gemeinen Handelswert oder dem gemeinen Werte zu ersetzen, welchen das Gut ohne die Beschädigung am Orte und zur Zeit der Ablieferung gehabt haben würde; hiervon kommt in Abzug, was infolge der Beschädigung an Zöllen und sonstigen Kosten erspart ist.
 (3) Ist der Schaden durch Vorsatz oder grobe Fahrlässigkeit des Frachtführers herbeigeführt, so kann Ersatz des vollen Schadens gefordert werden.
 
 ## § 431
-<!-- {"label":"§ 431","id":"NOR12021861","since":"1939-03-01"} -->
+<!-- {"label":"§ 431","id":"NOR40070055","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Haftung für Gehilfen**
 § 431. Der Frachtführer hat ein Verschulden seiner Leute und ein Verschulden anderer Personen, deren er sich bei der Ausführung der Beförderung bedient, in gleichem Umfange zu vertreten wie eigenes Verschulden.
 
 ## § 432
-<!-- {"label":"§ 432","id":"NOR12021862","since":"1939-03-01"} -->
+<!-- {"label":"§ 432","id":"NOR40070056","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Mehrere aufeinanderfolgende Frachtführer**
 § 432. (1) Übergibt der Frachtführer zur Ausführung der von ihm übernommenen Beförderung das Gut einem anderen Frachtführer, so haftet er für die Ausführung der Beförderung bis zur Ablieferung des Gutes an den Empfänger.
 (2) Der nachfolgende Frachtführer tritt dadurch, daß er das Gut mit dem ursprünglichen Frachtbrief annimmt, diesem gemäß in den Frachtvertrag ein und übernimmt die selbständige Verpflichtung, die Beförderung nach dem Inhalte des Frachtbriefs auszuführen.
 (3) Hat auf Grund dieser Vorschriften einer der beteiligten Frachtführer Schadensersatz geleistet, so steht ihm der Rückgriff gegen denjenigen zu, welcher den Schaden verschuldet hat. Kann dieser nicht ermittelt werden, so haben die beteiligten Frachtführer den Schaden nach dem Verhältnis ihrer Anteile an der Fracht gemeinsam zu tragen, soweit nicht festgestellt wird, daß der Schaden nicht auf ihrer Beförderungsstrecke entstanden ist.
 
 ## § 433
-<!-- {"label":"§ 433","id":"NOR12021863","since":"1939-03-01"} -->
+<!-- {"label":"§ 433","id":"NOR40070057","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Verfügungsrecht des Absenders**
 § 433. (1) Der Absender kann den Frachtführer anweisen, das Gut anzuhalten, zurückzugeben oder an einen anderen als den im Frachtbriefe bezeichneten Empfänger auszuliefern. Die Mehrkosten, die durch eine solche Verfügung entstehen, sind dem Frachtführer zu erstatten.
 (2) Das Verfügungsrecht des Absenders erlischt, wenn nach der Ankunft des Gutes am Orte der Ablieferung der Frachtbrief dem Empfänger übergeben oder von dem Empfänger Klage gemäß § 435 gegen den Frachtführer erhoben wird. Der Frachtführer hat in einem solchen Falle nur die Anweisungen des Empfängers zu beachten; verletzt er diese Verpflichtung, so ist er dem Empfänger für das Gut verhaftet.
 
 ## § 434
-<!-- {"label":"§ 434","id":"NOR12021864","since":"1939-03-01"} -->
+<!-- {"label":"§ 434","id":"NOR40070058","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rechte des Empfängers vor der Ankunft des Gutes**
 § 434. Der Empfänger ist vor der Ankunft des Gutes am Orte der Ablieferung dem Frachtführer gegenüber berechtigt, alle zur Sicherstellung des Gutes erforderlichen Maßregeln zu ergreifen und dem Frachtführer die zu diesem Zwecke notwendigen Anweisungen zu erteilen. Die Auslieferung des Gutes kann er vor dessen Ankunft am Orte der Ablieferung nur fordern, wenn der Absender den Frachtführer dazu ermächtigt hat.
 
 ## § 435
-<!-- {"label":"§ 435","id":"NOR12021865","since":"1939-03-01"} -->
+<!-- {"label":"§ 435","id":"NOR40070059","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rechte des Empfängers nach der Ankunft des Gutes**
 § 435. Nach der Ankunft des Gutes am Orte der Ablieferung ist der Empfänger berechtigt, die durch den Frachtvertrag begründeten Rechte gegen Erfüllung der sich daraus ergebenden Verpflichtungen in eigenem Namen gegen den Frachtführer geltend zu machen, ohne Unterschied, ob er hierbei in eigenem oder in fremdem Interesse handelt. Er ist insbesondere berechtigt, von dem Frachtführer die Übergabe des Frachtbriefs und die Auslieferung des Gutes zu verlangen. Dieses Recht erlischt, wenn der Absender dem Frachtführer eine nach § 433 noch zulässige entgegenstehende Anweisung erteilt.
 
 ## § 436
-<!-- {"label":"§ 436","id":"NOR12021866","since":"1939-03-01"} -->
+<!-- {"label":"§ 436","id":"NOR40070060","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Zahlungspflicht des Empfängers**
 § 436. Durch Annahme des Gutes und des Frachtbriefs wird der Empfänger verpflichtet, dem Frachtführer nach Maßgabe des Frachtbriefs Zahlung zu leisten.
 
 ## § 437
-<!-- {"label":"§ 437","id":"NOR12021867","since":"1939-03-01"} -->
+<!-- {"label":"§ 437","id":"NOR40070061","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Ablieferungshindernisse**
 § 437. (1) Ist der Empfänger des Gutes nicht zu ermitteln oder verweigert er die Annahme oder ergibt sich ein sonstiges Ablieferungshindernis, so hat der Frachtführer den Absender unverzüglich hiervon in Kenntnis zu setzen und dessen Anweisungen einzuholen.
 (2) Ist dies den Umständen nach nicht tunlich oder der Absender mit der Erteilung der Anweisung säumig oder die Anweisung nicht ausführbar, so ist der Frachtführer befugt, das Gut in einem öffentlichen Lagerhaus oder sonst in sicherer Weise zu hinterlegen. Er kann, falls das Gut dem Verderben ausgesetzt und Gefahr im Verzug ist, das Gut auch gemäß § 373 Abs. 2 bis 4 verkaufen lassen.
 (3) Von der Hinterlegung und dem Verkaufe des Gutes hat der Frachtführer den Absender und den Empfänger unverzüglich zu benachrichtigen, es sei denn, daß dies untunlich ist; im Falle der Unterlassung ist er zum Schadensersatze verpflichtet.
 
 ## § 438
-<!-- {"label":"§ 438","id":"NOR12021868","since":"1939-03-01"} -->
+<!-- {"label":"§ 438","id":"NOR40070062","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Erlöschen der Ansprüche gegen den Frachtführer**
 § 438. (1) Ist die Fracht nebst den sonst auf dem Gute haftenden Forderungen bezahlt und das Gut angenommen, so sind alle Ansprüche gegen den Frachtführer aus dem Frachtvertrag erloschen.
 (2) Diese Vorschrift findet keine Anwendung, soweit die Beschädigung oder Minderung des Gutes vor dessen Annahme durch amtlich bestellte Sachverständige festgestellt ist.
 (3) Wegen einer Beschädigung oder Minderung des Gutes, die bei der Annahme äußerlich nicht erkennbar ist, kann der Frachtführer auch nach der Annahme des Gutes und der Bezahlung der Fracht in Anspruch genommen werden, wenn der Mangel in der Zeit zwischen der Übernahme des Gutes durch den Frachtführer und der Ablieferung entstanden ist und die Feststellung des Mangels durch amtlich bestellte Sachverständige unverzüglich nach der Entdeckung und spätestens binnen einer Woche nach der Annahme beantragt wird. Ist dem Frachtführer der Mangel unverzüglich nach der Entdeckung und binnen der bezeichneten Frist angezeigt, so genügt es, wenn die Feststellung unverzüglich nach dem Zeitpunkte beantragt wird, bis zu welchem der Eingang einer Antwort des Frachtführers unter regelmäßigen Umständen erwartet werden darf.
@@ -2658,8 +2814,9 @@ Handelsgeschäfte.
 (5) Der Frachtführer kann sich auf diese Vorschriften nicht berufen, wenn er den Schaden durch Vorsatz oder grobe Fahrlässigkeit herbeigeführt hat.
 
 ## § 439
-<!-- {"label":"§ 439","id":"NOR12021869","since":"1939-03-01"} -->
+<!-- {"label":"§ 439","id":"NOR40070063","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Verjährung**
 § 439. Auf die Verjährung der Ansprüche gegen den Frachtführer wegen Verlustes, Minderung, Beschädigung oder verspäteter Ablieferung des Gutes finden die Vorschriften des § 414 entsprechende Anwendung. Dies gilt nicht für die im § 432 Abs. 3 bezeichneten Ansprüche.
 
 ## § 439a
@@ -2670,39 +2827,45 @@ Handelsgeschäfte.
 (2) Im Sinne des Abs. 1 sind unter Fahrzeugen Kraftfahrzeuge, Sattelkraftfahrzeuge, Anhänger und Sattelanhänger gemäß Art. I lit. p, q, r und u des Übereinkommens über den Straßenverkehr, BGBl. Nr. 289/1982, zu verstehen.
 
 ## § 440
-<!-- {"label":"§ 440","id":"NOR12021870","since":"1939-03-01"} -->
+<!-- {"label":"§ 440","id":"NOR40070064","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Gesetzliches Pfandrecht**
 § 440. (1) Der Frachtführer hat wegen aller durch den Frachtvertrag begründeten Forderungen, insbesondere der Fracht- und Liegegelder, der Zollgelder und anderer Auslagen, sowie wegen der auf das Gut geleisteten Vorschüsse ein Pfandrecht an dem Gute.
 (2) Das Pfandrecht besteht, solange der Frachtführer das Gut noch im Besitze hat, insbesondere mittelst Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann.
 (3) Auch nach der Ablieferung dauert das Pfandrecht fort, sofern der Frachtführer es binnen drei Tagen nach der Ablieferung gerichtlich geltend macht und das Gut noch im Besitze des Empfängers ist.
-(4) Die im § 1234 Abs. 1 des Bürgerlichen Gesetzbuchs bezeichnete Androhung des Pfandverkaufs sowie die in den §§ 1237, 1241 des Bürgerlichen Gesetzbuchs vorgesehenen Benachrichtigungen sind an den Empfänger zu richten. Ist dieser nicht zu ermitteln oder verweigert er die Annahme des Gutes, so hat die Androhung und Benachrichtigung gegenüber dem Absender zu erfolgen.
+(4) Die Androhung des Pfandverkaufs und die übrigen in § 466b ABGB genannten Benachrichtigungen sind an den Empfänger zu richten. Ist dieser nicht zu ermitteln oder verweigert er die Annahme des Gutes, so hat die Androhung und Benachrichtigung gegenüber dem Absender zu erfolgen.
 
 ## § 441
-<!-- {"label":"§ 441","id":"NOR12021871","since":"1939-03-01"} -->
+<!-- {"label":"§ 441","id":"NOR40070065","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rechte und Pflichten des letzten Frachtführers**
 § 441. (1) Der letzte Frachtführer hat, falls nicht im Frachtbrief ein anderes bestimmt ist, bei der Ablieferung auch die Forderungen der Vormänner sowie die auf dem Gute haftenden Nachnahmen einzuziehen und die Rechte der Vormänner, insbesondere auch das Pfandrecht, auszuüben. Das Pfandrecht der Vormänner besteht so lange als das Pfandrecht des letzten Frachtführers.
 (2) Wird der vorhergehende Frachtführer von dem nachfolgenden befriedigt, so gehen seine Forderung und sein Pfandrecht auf den letzteren über.
 (3) In gleicher Art gehen die Forderung und das Pfandrecht des Spediteurs auf den nachfolgenden Spediteur und den nachfolgenden Frachtführer über.
 
 ## § 442
-<!-- {"label":"§ 442","id":"NOR12021872","since":"1939-03-01"} -->
+<!-- {"label":"§ 442","id":"NOR40070066","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Haftung des abliefernden Frachtführers**
 § 442. Der Frachtführer, welcher das Gut ohne Bezahlung abliefert und das Pfandrecht nicht binnen drei Tagen nach der Ablieferung gerichtlich geltend macht, ist den Vormännern verantwortlich. Er wird, ebenso wie die vorhergehenden Frachtführer und Spediteure, des Rückgriffs gegen die Vormänner verlustig. Der Anspruch gegen den Empfänger bleibt in Kraft.
 
 ## § 443
-<!-- {"label":"§ 443","id":"NOR12021873","since":"1939-03-01"} -->
+<!-- {"label":"§ 443","id":"NOR40070067","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Rang mehrerer Pfänder**
 § 443. (1) Bestehen an demselben Gut mehrere nach den §§ 397, 410, 421, 440 begründete Pfandrechte, so geht unter denjenigen Pfandrechten, welche durch die Versendung oder durch die Beförderung des Gutes entstanden sind, das später entstandene dem früher entstandenen vor.
 (2) Diese Pfandrechte haben sämmtlich den Vorrang vor dem nicht aus der Versendung entstandenen Pfandrechte des Kommissionärs und des Lagerhalters sowie vor dem Pfandrechte des Spediteurs und des Frachtführers für Vorschüsse.
 
 ## § 444
-<!-- {"label":"§ 444","id":"NOR12021874","since":"1939-03-01"} -->
+<!-- {"label":"§ 444","id":"NOR40070068","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Ladeschein**
 § 444. Über die Verpflichtung zur Auslieferung des Gutes kann von dem Frachtführer ein Ladeschein ausgestellt werden.
 
 ## § 445
-<!-- {"label":"§ 445","id":"NOR12021875","since":"1939-03-01"} -->
+<!-- {"label":"§ 445","id":"NOR40070069","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Inhalt des Ladescheins**
 § 445. (1) Der Ladeschein soll enthalten:
 - 1. den Ort und den Tag der Ausstellung;
 - 2. den Namen und den Wohnort des Frachtführers;
@@ -2715,49 +2878,37 @@ Handelsgeschäfte.
 (3) Der Absender hat dem Frachtführer auf Verlangen eine von ihm unterschriebene Abschrift des Ladescheins auszuhändigen.
 
 ## § 446
-<!-- {"label":"§ 446","id":"NOR12021876","since":"1939-03-01"} -->
+<!-- {"label":"§ 446","id":"NOR40070070","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Ladeschein und Frachtvertrag**
 § 446. (1) Der Ladeschein entscheidet für das Rechtsverhältnis zwischen dem Frachtführer und dem Empfänger des Gutes; die nicht in den Ladeschein aufgenommenen Bestimmungen des Frachtvertrags sind dem Empfänger gegenüber unwirksam, sofern nicht der Ladeschein ausdrücklich auf sie Bezug nimmt.
 (2) Für das Rechtsverhältnis zwischen dem Frachtführer und dem Absender bleiben die Bestimmungen des Frachtvertrags maßgebend.
 
 ## § 447
-<!-- {"label":"§ 447","id":"NOR12021877","since":"1939-03-01"} -->
+<!-- {"label":"§ 447","id":"NOR40070071","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Legitimation durch Ladeschein**
 § 447. (1) Zum Empfange des Gutes legitimiert ist derjenige, an welchen das Gut nach dem Ladeschein abgeliefert werden soll oder auf welchen der Ladeschein, wenn er an Order lautet, durch Indossament übertragen ist.
 (2) Der zum Empfange Legitimierte hat schon vor der Ankunft des Gutes am Ablieferungsorte die Rechte, welche dem Absender in Ansehung der Verfügung über das Gut zustehen, wenn ein Ladeschein nicht ausgestellt ist.
 (3) Der Frachtführer darf einer Anweisung des Absenders, das Gut anzuhalten, zurückzugeben oder an einen anderen als den durch den Ladeschein legitimierten Empfänger auszuliefern, nur Folge leisten, wenn ihm der Ladeschein zurückgegeben wird; verletzt er diese Verpflichtung, so ist er dem rechtmäßigen Besitzer des Ladescheins für das Gut verhaftet.
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR12021878","since":"1939-03-01"} -->
+<!-- {"label":"§ 448","id":"NOR40070072","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Frachtgut gegen Ladeschein**
 § 448. Der Frachtführer ist zur Ablieferung des Gutes nur gegen Rückgabe des Ladescheins, auf dem die Ablieferung des Gutes bescheinigt ist, verpflichtet.
 
 ## § 449
-<!-- {"label":"§ 449","id":"NOR12021879","since":"1939-03-01"} -->
+<!-- {"label":"§ 449","id":"NOR40070073","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Ladeschein und nachfolgende Frachtführer**
 § 449. Im Falle des § 432 Abs. 1 wird der nachfolgende Frachtführer, der das Gut auf Grund des Ladescheins übernimmt, nach Maßgabe des Scheines verpflichtet.
 
 ## § 450
-<!-- {"label":"§ 450","id":"NOR12021880","since":"1939-03-01"} -->
+<!-- {"label":"§ 450","id":"NOR40070074","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
+**Wirkungen der Übergabe des Ladescheins**
 § 450. Die Übergabe des Ladescheins an denjenigen, welcher durch den Schein zur Empfangnahme des Gutes legitimiert wird, hat, wenn das Gut von dem Frachtführer übernommen ist, für den Erwerb von Rechten an dem Gute dieselben Wirkungen wie die Übergabe des Gutes.
-
-## § 451
-<!-- {"label":"§ 451","id":"NOR12021881","since":"1939-03-01"} -->
-
-§ 451. Die Vorschriften der §§ 426 bis 450 kommen auch zur Anwendung, wenn ein Kaufmann, der nicht Frachtführer ist, im Betriebe seines Handelsgewerbes eine Beförderung von Gütern zu Lande oder auf Flüssen oder sonstigen Binnengewässern auszuführen übernimmt.
-
-## § 452
-<!-- {"label":"§ 452","id":"NOR12021882","since":"1939-03-01"} -->
-
-§ 452. Auf die Beförderung von Gütern durch die Postverwaltungen des Reichs und der Bundesstaaten finden die Vorschriften dieses Abschnitts keine Anwendung. Die bezeichneten Postverwaltungen gelten nicht als Kaufleute im Sinne dieses Gesetzbuchs.
-
-## § 453
-<!-- {"label":"§ 453","id":"NOR12022005","since":"1988-09-01"} -->
-
-**SIEBENTER ABSCHNITT**
-**Beförderung von Personen, Reisegepäck und Gütern auf allen dem öffentlichen Verkehr dienenden Eisenbahnen**
-§ 453. Für die Beförderung von Personen, Reisegepäck und Gütern auf allen dem öffentlichen Verkehr dienenden Eisenbahnen gilt dieses Gesetz nur insoweit, als das Eisenbahnbeförderungsgesetz, BGBl. Nr. 180/1988, in der jeweils geltenden Fassung keine besonderen Bestimmungen enthält.
 
 ## § 454
 <!-- {"label":"§ 454","id":"NOR40043963","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -2850,6 +3001,11 @@ gilt als der frühere Wert derjenige, welchen das Schiff bei dem Antritte der Re
 - 3. wenn der Anspruch auf das Verschulden einer Person der Schiffsbesatzung gegründet wird.
 (2) Diese Vorschrift findet in den Fällen der Nr. 1, 2 keine Anwendung, wenn den Reeder selbst in Ansehung der Vertragserfüllung ein Verschulden trifft oder wenn er die Vertragserfüllung besonders gewährleistet hat.
 
+## § 486a
+<!-- {"label":"§ 486a","id":"NOR40070075","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 486a. Die Vorschriften der § 485 und § 486 Abs. 1 Z 3 dieses Gesetzbuches finden auch Anwendung, wenn die Verwendung eines Schiffes zur Seefahrt nicht des Erwerbes wegen erfolgt.
+
 ## § 487
 <!-- {"label":"§ 487","id":"NOR12022018","since":"1939-03-01"} -->
 
@@ -2859,141 +3015,6 @@ gilt als der frühere Wert derjenige, welchen das Schiff bei dem Antritte der Re
 <!-- {"label":"§ 488","id":"NOR12022019","since":"1939-03-01"} -->
 
 § 488. Der Reeder als solcher kann wegen eines jeden Anspruchs, ohne Unterschied, ob er persönlich oder nur mit Schiff und Fracht haftet, vor dem Gerichte des Heimatshafens (§ 480) belangt werden.
-
-## § 489
-<!-- {"label":"§ 489","id":"NOR12022020","since":"1939-03-01"} -->
-
-§ 489. (1) Wird von mehreren Personen ein ihnen gemeinschaftlich zustehendes Schiff zum Erwerbe durch die Seefahrt für gemeinschaftliche Rechnung verwendet, so besteht eine Reederei.
-(2) Der Fall, wenn das Schiff einer Handelsgesellschaft gehört, wird durch die Vorschriften über die Reederei nicht berührt.
-
-## § 490
-<!-- {"label":"§ 490","id":"NOR12022021","since":"1939-03-01"} -->
-
-§ 490. Das Rechtsverhältnis der Mitreeder untereinander bestimmt sich zunächst nach dem zwischen ihnen geschlossenen Vertrage. Soweit eine Vereinbarung nicht getroffen ist, finden die nachstehenden Vorschriften Anwendung.
-
-## § 491
-<!-- {"label":"§ 491","id":"NOR12022022","since":"1941-01-01"} -->
-
-§ 491. (1) Für die Angelegenheiten der Reederei sind die Beschlüsse der Mitreeder maßgebend. Bei der Beschlußfassung entscheidet die Mehrheit der Stimmen. Die Stimmen werden nach der Größe der Anteile der Mitreeder (Schiffsparten) berechnet; die Stimmenmehrheit für einen Beschluß ist vorhanden, wenn der Person oder den Personen, die für den Beschluß gestimmt haben, zusammen mehr als die Hälfte der Gesamtheit der Anteile, nach der Größe berechnet, zusteht.
-(2) Einstimmigkeit sämtlicher Mitreeder ist erforderlich zu Beschlüssen, die eine Abänderung des Reedereivertrags bezwecken oder die den Bestimmungen des Reedereivertrags entgegen oder dem Zwecke der Reederei fremd sind.
-
-## § 492
-<!-- {"label":"§ 492","id":"NOR12022023","since":"1939-03-01"} -->
-
-§ 492. (1) Durch Beschluß der Mehrheit kann für den Reedereibetrieb ein Korrespondentreeder (Schiffsdirektor, Schiffsdisponent) bestellt werden. Zur Bestellung eines Korrespondentreeders, der nicht zu den Mitreedern gehört, ist ein einstimmiger Beschluß erforderlich.
-(2) Die Bestellung des Korrespondentreeders kann zu jeder Zeit durch Stimmenmehrheit widerrufen werden, unbeschadet des Anspruchs auf die vertragsmäßige Vergütung.
-
-## § 493
-<!-- {"label":"§ 493","id":"NOR12022024","since":"1939-03-01"} -->
-
-§ 493. (1) Im Verhältnisse zu Dritten ist der Korrespondentreeder kraft seiner Bestellung befugt, alle Geschäfte und Rechtshandlungen vorzunehmen, die der Geschäftsbetrieb einer Reederei gewöhnlich mit sich bringt.
-(2) Diese Befugnis erstreckt sich insbesondere auf die Ausrüstung, die Erhaltung und die Verfrachtung des Schiffes, auf die Versicherung der Fracht, der Ausrüstungskosten und der Havereigelder, sowie auf die mit dem gewöhnlichen Geschäftsbetriebe verbundene Empfangnahme von Geld.
-(3) Der Korrespondentreeder ist in demselben Umfange befugt, die Reederei vor Gericht zu vertreten.
-(4) Er ist befugt, den Schiffer anzustellen und zu entlassen; der Schiffer hat sich nur an dessen Anweisungen und nicht auch an die etwaigen Anweisungen der einzelnen Mitreeder zu halten.
-(5) Im Namen der Reederei oder einzelner Mitreeder Wechselverbindlichkeiten einzugehen oder Darlehen aufzunehmen, das Schiff oder Schiffsparten zu verkaufen oder zu verpfänden sowie für das Schiff oder für Schiffsparten Versicherung zu nehmen, ist der Korrespondentreeder nicht befugt, es sei denn, daß ihm eine Vollmacht hierzu besonders erteilt ist.
-
-## § 494
-<!-- {"label":"§ 494","id":"NOR12022025","since":"1939-03-01"} -->
-
-§ 494. (1) Durch ein Rechtsgeschäft, welches der Korrespondentreeder als solcher innerhalb der Grenzen seiner Befugnisse schließt, wird die Reederei dem Dritten gegenüber auch dann berechtigt und verpflichtet, wenn das Geschäft ohne Nennung der einzelnen Mitreeder geschlossen wird.
-(2) Ist die Reederei durch ein von dem Korrespondentreeder abgeschlossenes Geschäft verpflichtet, so haften die Mitreeder in gleichem Umfange (§ 486), als wenn das Geschäft von ihnen selbst geschlossen wäre.
-
-## § 495
-<!-- {"label":"§ 495","id":"NOR12022026","since":"1939-03-01"} -->
-
-§ 495. Eine Beschränkung der im § 493 bezeichneten Befugnisse des Korrespondentreeders kann die Reederei einem Dritten nur entgegensetzen, wenn die Beschränkung dem Dritten zur Zeit des Abschlusses des Geschäfts bekannt war.
-
-## § 496
-<!-- {"label":"§ 496","id":"NOR12022027","since":"1939-03-01"} -->
-
-§ 496. (1) Der Reederei gegenüber ist der Korrespondentreeder verpflichtet, die Beschränkungen einzuhalten, welche von ihr für den Umfang seiner Befugnisse festgesetzt sind; er hat sich ferner nach den gefaßten Beschlüssen zu richten und die Beschlüsse zur Ausführung zu bringen.
-(2) Im Übrigen ist der Umfang seiner Befugnisse auch der Reederei gegenüber nach den Vorschriften des § 493 mit der Maßgabe zu beurteilen, daß er zu neuen Reisen und Unternehmungen, zu außergewöhnlichen Reparaturen sowie zur Anstellung oder zur Entlassung des Schiffers vorher die Beschlüsse der Reederei einzuholen hat.
-
-## § 497
-<!-- {"label":"§ 497","id":"NOR12022028","since":"1939-03-01"} -->
-
-§ 497. Der Korrespondentreeder ist verpflichtet, in den Angelegenheiten der Reederei die Sorgfalt eines ordentlichen Reeders anzuwenden.
-
-## § 498
-<!-- {"label":"§ 498","id":"NOR12022029","since":"1939-03-01"} -->
-
-§ 498. Der Korrespondentreeder hat über seine die Reederei betreffende Geschäftsführung abgesondert Buch zu führen und die dazu gehörigen Belege aufzubewahren. Er hat auch jedem Mitreeder auf dessen Verlangen Kenntnis von allen Verhältnissen zu geben, die sich auf die Reederei, insbesondere auf das Schiff, die Reise und die Ausrüstung, beziehen; er hat ihm jederzeit die Einsicht der die Reederei betreffenden Bücher, Briefe und Papiere zu gestatten.
-
-## § 499
-<!-- {"label":"§ 499","id":"NOR12022030","since":"1939-03-01"} -->
-
-§ 499. Der Korrespondentreeder ist verpflichtet, jederzeit auf Beschluß der Reederei dieser Rechnung zu legen. Die Genehmigung der Rechnung sowie die Billigung der Verwaltung des Korrespondentreeders durch die Mehrheit hindert die Minderheit nicht, ihr Recht geltend zu machen.
-
-## § 500
-<!-- {"label":"§ 500","id":"NOR12022031","since":"1939-03-01"} -->
-
-§ 500. (1) Jeder Mitreeder hat nach dem Verhältnisse seiner Schiffspart zu den Ausgaben der Reederei, insbesondere zu den Kosten der Ausrüstung und der Reparatur des Schiffes, beizutragen.
-(2) Ist ein Mitreeder mit der Leistung seines Beitrags im Verzug und wird das Geld von Mitreedern für ihn vorgeschossen, so ist er diesen zur Entrichtung von Zinsen von dem Zeitpunkte der Vorschüsse an verpflichtet. Durch den Vorschuß wird ein versicherbares Interesse hinsichtlich der Schiffspart für die Mitreeder begründet. Im Falle der Versicherung dieses Interesses hat der säumige Mitreeder die Kosten der Versicherung zu ersetzen.
-
-## § 501
-<!-- {"label":"§ 501","id":"NOR12022032","since":"1939-03-01"} -->
-
-§ 501. (1) Wenn eine neue Reise oder wenn nach der Beendigung einer Reise die Reparatur des Schiffes oder wenn die Befriedigung eines Gläubigers beschlossen worden ist, dem die Reederei nur mit Schiff und Fracht haftet, so kann jeder Mitreeder, welcher dem Beschlusse nicht zugestimmt hat, sich von der Leistung der zur Ausführung des Beschlusses erforderlichen Einzahlungen dadurch befreien, daß er seine Schiffspart ohne Anspruch auf Entgelt aufgibt.
-(2) Der Mitreeder, welcher von dieser Befugnis Gebrauch machen will, muß dies den Mitreedern oder dem Korrespondentreeder binnen drei Tagen nach dem Tage des Beschlusses oder, wenn er bei der Beschlußfassung nicht anwesend und nicht vertreten war, binnen drei Tagen nach der Mitteilung des Beschlusses gerichtlich oder notariell kundgeben.
-(3) Die aufgegebene Schiffspart fällt den übrigen Mitreedern nach dem Verhältnisse der Größe ihrer Schiffsparten zu.
-
-## § 502
-<!-- {"label":"§ 502","id":"NOR12022033","since":"1939-03-01"} -->
-
-§ 502. (1) Die Verteilung des Gewinns und Verlustes geschieht nach der Größe der Schiffsparten.
-(2) Die Berechnung des Gewinns und Verlustes und die Auszahlung des etwaigen Gewinns erfolgt jedesmal nachdem das Schiff in den Heimatshafen zurückgekehrt ist oder nachdem es in einem anderen Hafen seine Reise beendigt hat und die Schiffsmannschaft entlassen ist.
-(3) Außerdem muß auch vor dem erwähnten Zeitpunkte das eingehende Geld, soweit es nicht zu späteren Ausgaben oder zur Deckung von Ansprüchen einzelner Mitreeder an die Reederei erforderlich ist, unter die einzelnen Mitreeder nach dem Verhältnisse der Größe ihrer Schiffsparten vorläufig verteilt und ausgezahlt werden.
-
-## § 503
-<!-- {"label":"§ 503","id":"NOR12022034","since":"1941-01-01"} -->
-
-§ 503. (1) Jeder Mitreeder kann seine Schiffspart jederzeit und ohne Einwilligung der übrigen Mitreeder ganz oder teilweise veräußern. Die Veräußerung bedarf der Eintragung in das Schiffsregister.
-(2) Die Veräußerung einer Schiffspart, infolge deren das Schiff das Recht, die Reichsflagge zu führen, verlieren würde, kann nur mit Zustimmung aller Mitreeder erfolgen.
-(3) Für die Belastung einer Schiffspart gelten die Vorschriften über die Belastung von Rechten.
-
-## § 504
-<!-- {"label":"§ 504","id":"NOR12022035","since":"1939-03-01"} -->
-
-§ 504. (1) Der Mitreeder, welcher seine Schiffspart veräußert hat, wird, solange die Veräußerung von ihm und dem Erwerber den Mitreedern oder dem Korrespondentreeder nicht angezeigt worden ist, im Verhältnisse zu den Mitreedern noch als Mitreeder betrachtet und bleibt wegen aller vor dieser Anzeige begründeten Verbindlichkeiten als Mitreeder den übrigen Mitreedern verhaftet.
-(2) Der Erwerber der Schiffspart ist jedoch im Verhältnisse zu den übrigen Mitreedern schon seit dem Zeitpunkte der Erwerbung als Mitreeder verpflichtet.
-(3) Er muß die Bestimmungen des Reedereivertrags, die gefaßten Beschlüsse und eingegangenen Geschäfte gleichwie der Veräußerer gegen sich gelten lassen; die übrigen Mitreeder können außerdem alle gegen den Veräußerer als Mitreeder begründeten Verbindlichkeiten in bezug auf die veräußerte Schiffspart gegen den Erwerber zur Aufrechnung bringen, unbeschadet des Rechtes des Erwerbers auf Gewährleistung gegen den Veräußerer.
-
-## § 505
-<!-- {"label":"§ 505","id":"NOR12022036","since":"1939-03-01"} -->
-
-§ 505. (1) Eine Änderung in den Personen der Mitreeder ist ohne Einfluß auf den Fortbestand der Reederei.
-(2) Stirbt ein Mitreeder oder wird der Konkurs über das Vermögen eines Mitreeders eröffnet, so hat dies die Auflösung der Reederei nicht zur Folge.
-(3) Eine Aufkündigung von seiten eines Mitreeders oder eine Ausschließung eines Mitreeders findet nicht statt.
-
-## § 506
-<!-- {"label":"§ 506","id":"NOR12022037","since":"1939-03-01"} -->
-
-§ 506. (1) Die Auflösung der Reederei kann durch Stimmenmehrheit beschlossen werden. Der Beschluß, das Schiff zu veräußern, steht dem Beschlusse der Auflösung gleich.
-(2) Ist die Auflösung der Reederei oder die Veräußerung des Schiffes beschlossen, so muß das Schiff öffentlich verkauft werden. Der Verkauf kann nur geschehen, wenn das Schiff zu einer Reise nicht verfrachtet ist und sich in dem Heimatshafen oder in einem inländischen Hafen befindet. Ist jedoch das Schiff als reparaturunfähig oder reparaturunwürdig kondemniert (§ 479), so kann der Verkauf, auch wenn das Schiff verfrachtet ist, und selbst im Ausland erfolgen. Soll von diesen Vorschriften abgewichen werden, so ist die Zustimmung aller Mitreeder erforderlich.
-
-## § 507
-<!-- {"label":"§ 507","id":"NOR12022038","since":"1939-03-01"} -->
-
-§ 507. (1) Die Mitreeder als solche haften Dritten, wenn ihre persönliche Haftung eintritt, nur nach dem Verhältnisse der Größe ihrer Schiffsparten.
-(2) Ist eine Schiffspart veräußert, so haften für die in der Zeit zwischen der Veräußerung und der im § 504 erwähnten Anzeige etwa begründeten persönlichen Verbindlichkeiten rücksichtlich dieser Schiffspart sowohl der Veräußerer als der Erwerber.
-
-## § 508
-<!-- {"label":"§ 508","id":"NOR12022039","since":"1939-03-01"} -->
-
-§ 508. (1) Die Mitreeder als solche können wegen eines jeden Anspruchs, ohne Unterschied, ob dieser von einem Mitreeder oder von einem Dritten erhoben wird, vor dem Gerichte des Heimatshafens (§ 480) belangt werden.
-(2) Diese Vorschrift kommt auch dann zur Anwendung, wenn die Klage nur gegen einen Mitreeder oder gegen einige Mitreeder gerichtet wird.
-
-## § 509
-<!-- {"label":"§ 509","id":"NOR12022040","since":"1939-03-01"} -->
-
-§ 509. (1) Auf die Vereinigung zweier oder mehrerer Personen, ein Schiff für gemeinschaftliche Rechnung zu erbauen und zur Seefahrt zu verwenden, finden die Vorschriften der §§ 490, 491, 500, 505 sowie des § 507, Abs. 1, und, sobald das Schiff vollendet und von dem Erbauer abgeliefert ist, außerdem die Vorschriften der §§ 503, 504, 506 sowie des § 507, Abs. 2, Anwendung; die Vorschrift des § 500 gilt auch für die Baukosten.
-(2) Ein Korrespondentreeder (§ 492) kann schon vor der Vollendung des Schiffes bestellt werden; er hat in diesem Falle sogleich nach seiner Bestellung in bezug auf den künftigen Reedereibetrieb die Rechte und Pflichten eines Korrespondentreeders.
-
-## § 510
-<!-- {"label":"§ 510","id":"NOR12022041","since":"1939-03-01"} -->
-
-§ 510. (1) Wer ein ihm nicht gehöriges Schiff zum Erwerbe durch die Seefahrt für seine Rechnung verwendet und es entweder selbst führt oder die Führung einem Schiffer anvertraut, wird im Verhältnisse zu Dritten als der Reeder angesehen.
-(2) Der Eigentümer kann denjenigen, welcher aus der Verwendung einen Anspruch als Schiffsgläubiger herleitet, an der Durchführung des Anspruchs nicht hindern, es sei denn, daß die Verwendung ihm gegenüber eine widerrechtliche und der Gläubiger nicht in gutem Glauben war.
 
 ## § 511
 <!-- {"label":"§ 511","id":"NOR12022042","since":"1939-03-01"} -->
@@ -4124,146 +4145,6 @@ durch Rechtsgeschäft im voraus nicht ausgeschlossen oder beschränkt werden. Da
 
 § 678. Die auf das Auswanderungswesen sich beziehenden Landesgesetze werden, auch soweit sie privatrechtliche Vorschriften enthalten, durch die Vorschriften dieses Abschnitts nicht berührt.
 
-## § 679
-<!-- {"label":"§ 679","id":"NOR12022216","since":"1939-03-01"} -->
-
-**Sechster Abschnitt.**
-**Bodmerei.**
-§ 679. Bodmerei im Sinne dieses Gesetzbuchs ist ein Darlehensgeschäft, welches von dem Schiffer als solchem kraft der in diesem Gesetzbuch ihm erteilten Befugnisse unter Zusicherung einer Prämie und unter Verpfändung von Schiff, Fracht und Ladung oder von einem oder mehreren dieser Gegenstände in der Art eingegangen wird, daß der Gläubiger wegen seiner Ansprüche nur an die verpfändeten (verbodmeten) Gegenstände nach der Ankunft des Schiffes an dem Orte sich halten kann, wo die Reise enden soll, für welche das Geschäft eingegangen ist (Bodmereireise).
-
-## § 680
-<!-- {"label":"§ 680","id":"NOR12022217","since":"1939-03-01"} -->
-
-§ 680. (1) Bodmerei kann von dem Schiffer nur in folgenden Fällen eingegangen werden:
-- 1. während sich das Schiff außerhalb des Heimatshafens befindet, zum Zwecke der Ausführung der Reise nach Maßgabe der §§ 528, 538 bis 540, 542;
-- 2. während der Reise im alleinigen Interesse der Ladungsbeteiligten zum Zwecke der Erhaltung und Weiterbeförderung der Ladung nach Maßgabe der §§ 535, 542, 632.
-(2) Im Falle des Abs. 1, Nr. 2, kann der Schiffer die Ladung allein verbodmen, in allen übrigen Fällen kann er zwar das Schiff oder die Fracht allein, die Ladung aber nur zusammen mit dem Schiffe und der Fracht verbodmen.
-(3) In der Verbodmung des Schiffes ohne Erwähnung der Fracht ist die Verbodmung der Fracht nicht enthalten. Werden aber Schiff und Ladung verbodmet, so gilt die Fracht als mitverbodmet.
-(4) Die Verbodmung der Fracht ist zulässig, solange diese der Seegefahr noch nicht entzogen ist.
-(5) Auch die Fracht desjenigen Teiles der Reise, welcher noch nicht angetreten ist, kann verbodmet werden.
-
-## § 681
-<!-- {"label":"§ 681","id":"NOR12022218","since":"1939-03-01"} -->
-
-§ 681. (1) Die Höhe der Bodmereiprämie ist ohne Beschränkung dem Übereinkommen der Parteien überlassen.
-(2) Die Prämie umfaßt in Ermangelung einer entgegenstehenden Vereinbarung auch die Zinsen.
-
-## § 682
-<!-- {"label":"§ 682","id":"NOR12022219","since":"1939-03-01"} -->
-
-§ 682. Über die Verbodmung muß von dem Schiffer ein Bodmereibrief ausgestellt werden. Ist dies nicht geschehen, so hat der Gläubiger diejenigen Rechte, welche ihm zustehen würden, wenn der Schiffer zur Befriedigung des Bedürfnisses ein einfaches Kreditgeschäft eingegangen wäre.
-
-## § 683
-<!-- {"label":"§ 683","id":"NOR12022220","since":"1939-03-01"} -->
-
-§ 683. (1) Der Bodmereigeber kann verlangen, daß der Bodmereibrief enthält:
-- 1. den Namen des Bodmereigläubigers;
-- 2. den Kapitalbetrag der Bodmereischuld;
-- 3. den Betrag der Bodmereiprämie oder den Gesamtbetrag der dem Gläubiger zu zahlenden Summe;
-- 4. die Bezeichnung der verbodmeten Gegenstände;
-- 5. die Bezeichnung des Schiffes und des Schiffers;
-- 6. die Bodmereireise;
-- 7. die Zeit, zu welcher die Bodmereischuld gezahlt werden soll;
-- 8. den Ort, wo die Zahlung erfolgen soll;
-- 9. die Bezeichnung der Urkunde im Texte als Bodmereibrief oder die Erklärung, daß die Schuld als Bodmereischuld eingegangen ist, oder eine andere das Wesen der Bodmerei genügend bezeichnende Erklärung;
-- 10. die Umstände, welche die Eingehung der Bodmerei notwendig gemacht haben;
-- 11. den Tag und den Ort der Ausstellung;
-- 12. die Unterschrift des Schiffers.
-(2) Die Unterschrift des Schiffers ist auf Verlangen in öffentlich beglaubigter Form zu erteilen.
-
-## § 684
-<!-- {"label":"§ 684","id":"NOR12022221","since":"1939-03-01"} -->
-
-§ 684. Auf Verlangen des Bodmereigebers ist der Bodmereibrief, sofern nicht das Gegenteil vereinbart ist, an die Order des Gläubigers oder lediglich an Order zu stellen. Im letzteren Falle ist unter der Order die Order des Bodmereigebers zu verstehen.
-
-## § 685
-<!-- {"label":"§ 685","id":"NOR12022222","since":"1939-03-01"} -->
-
-§ 685. Ist vor der Ausstellung des Bodmereibriefs die Notwendigkeit der Eingehung des Geschäfts von dem deutschen Konsul und in dessen Ermangelung von dem Gericht oder der sonst zuständigen Behörde des Ortes der Ausstellung, sofern es aber auch an einer solchen fehlt, von den Schiffsoffizieren urkundlich bezeugt, so wird angenommen, daß der Schiffer zur Eingehung des Geschäfts in dem vorliegenden Umfange befugt gewesen sei. Es findet jedoch der Gegenbeweis statt.
-
-## § 686
-<!-- {"label":"§ 686","id":"NOR12022223","since":"1939-03-01"} -->
-
-§ 686. (1) Der Bodmereigeber kann die Ausstellung des Bodmereibriefs in mehreren Exemplaren verlangen.
-(2) Werden mehrere Exemplare ausgestellt, so ist in jedem Exemplar anzugeben, wieviele erteilt sind.
-(3) Der Einwand, daß der Schiffer zur Eingehung des Geschäfts überhaupt oder in dem vorliegenden Umfange nicht befugt gewesen sei, ist auch gegen den Indossatar zulässig.
-
-## § 687
-<!-- {"label":"§ 687","id":"NOR12022224","since":"1939-03-01"} -->
-
-§ 687. (1) Die Bodmereischuld ist, sofern nicht in dem Bodmereibriefe selbst eine andere Bestimmung getroffen ist, in dem Bestimmungshafen der Bodmereireise und am achten Tage nach der Ankunft des Schiffes in diesem Hafen zu zahlen.
-(2) Von dem Zahlungstag an laufen Zinsen von der ganzen Bodmereischuld einschließlich der Prämie. Diese Vorschrift findet keine Anwendung, wenn die Prämie nach Zeit bedungen ist; die Zeitprämie läuft aber bis zur Zahlung des Bodmereikapitals.
-
-## § 688
-<!-- {"label":"§ 688","id":"NOR12022225","since":"1939-03-01"} -->
-
-§ 688. (1) Zur Zahlungszeit kann die Zahlung der Bodmereischuld dem legitimierten Inhaber auch nur eines Exemplars des Bodmereibriefs nicht verweigert werden.
-(2) Die Zahlung kann nur gegen Rückgabe dieses Exemplars verlangt werden, auf welchem über die Zahlung zu quittieren ist.
-
-## § 689
-<!-- {"label":"§ 689","id":"NOR12022226","since":"1939-03-01"} -->
-
-§ 689. (1) Melden sich mehrere legitimierte Bodmereibriefsinhaber, so sind sie sämtlich zurückzuweisen, die Gelder, wenn die verbodmeten Gegenstände befreit werden sollen, öffentlich oder, falls dies nicht tunlich ist, sonst in sicherer Weise zu hinterlegen und die Bodmereibriefsinhaber, die sich gemeldet haben, unter Angabe der Gründe des Verfahrens hievon zu benachrichtigen.
-(2) Kann eine öffentliche Hinterlegung nicht erfolgen, so ist der Hinterleger befugt, über sein Verfahren und dessen Gründe eine öffentliche Urkunde errichten zu lassen und die daraus entstehenden Kosten von der Bodmereischuld abzuziehen.
-
-## § 690
-<!-- {"label":"§ 690","id":"NOR12022227","since":"1939-03-01"} -->
-
-§ 690. (1) Dem Bodmereigläubiger fällt weder die große noch die besondere Haverei zur Last.
-(2) Soweit jedoch die verbodmeten Gegenstände durch große oder besondere Haverei zur Befriedigung des Bodmereigläubigers unzureichend werden, hat er den hieraus entstehenden Nachteil zu tragen.
-
-## § 691
-<!-- {"label":"§ 691","id":"NOR12022228","since":"1939-03-01"} -->
-
-§ 691. (1) Jeder der verbodmeten Gegenstände haftet dem Bodmereigläubiger für die ganze Bodmereischuld.
-(2) Sobald das Schiff im Bestimmungshafen der Bodmereireise angekommen ist, kann der Gläubiger die verbodmeten Gegenstände mit Arrest belegen lassen; zur Anordnung des Arrestes ist nicht erforderlich, daß ein Arrestgrund glaubhaft gemacht wird.
-
-## § 692
-<!-- {"label":"§ 692","id":"NOR12022229","since":"1939-03-01"} -->
-
-§ 692. (1) Der Schiffer hat für die Verwahrung und Erhaltung der verbodmeten Gegenstände zu sorgen; er darf ohne dringende Gründe keine Handlung vornehmen, durch welche die Gefahr für den Bodmereigeber eine größere oder eine andere wird, als dieser bei dem Abschlusse des Vertrags voraussetzen mußte.
-(2) Handelt der Schiffer diesen Vorschriften zuwider, so ist er dem Bodmereigläubiger für den daraus entstehenden Schaden verantwortlich (§ 512).
-
-## § 693
-<!-- {"label":"§ 693","id":"NOR12022230","since":"1939-03-01"} -->
-
-§ 693. Verändert der Schiffer willkürlich die Bodmereireise oder weicht er von dem ihr entsprechenden Wege willkürlich ab oder setzt er nach ihrer Beendigung die verbodmeten Gegenstände von neuem einer Seegefahr aus, ohne daß das Interesse des Gläubigers es gebietet, so haftet er dem Gläubiger für die Bodmereischuld insoweit persönlich, als dieser aus den verbodmeten Gegenständen seine Befriedigung nicht erhält, es sei denn, daß die unterbliebene Befriedigung durch die Veränderung der Reise oder die Abweichung oder die neue Seegefahr nicht verursacht ist.
-
-## § 694
-<!-- {"label":"§ 694","id":"NOR12022231","since":"1939-03-01"} -->
-
-§ 694. (1) Der Schiffer darf die verbodmete Ladung vor der Befriedigung oder Sicherstellung des Gläubigers weder ganz noch teilweise ausliefern, widrigenfalls er dem Gläubiger für die Bodmereischuld insoweit persönlich verpflichtet wird, als dieser aus den ausgelieferten Gütern zur Zeit der Auslieferung hätte befriedigt werden können.
-(2) Es wird vermutet, daß der Gläubiger seine vollständige Befriedigung hätte erlangen können.
-
-## § 695
-<!-- {"label":"§ 695","id":"NOR12022232","since":"1939-03-01"} -->
-
-§ 695. Hat der Reeder in den Fällen der §§ 692 bis 694 die Handlungsweise des Schiffers angeordnet, so kommen die Vorschriften des § 512, Abs. 2, 3, zur Anwendung.
-
-## § 696
-<!-- {"label":"§ 696","id":"NOR12022233","since":"1939-03-01"} -->
-
-§ 696. (1) Wird zur Zahlungszeit die Bodmereischuld nicht bezahlt, so kann sich der Gläubiger aus den verbodmeten Gegenständen befriedigen. Die Befriedigung erfolgt nach den für die Zwangsvollstreckung geltenden Vorschriften.
-(2) In Ansehung des Schiffes und der Fracht ist die Klage gegen den Schiffer oder den Reeder zu richten; das gegen den Schiffer ergangene Urteil ist auch gegenüber dem Reeder wirksam. In Ansehung der Ladung ist die Klage vor der Auslieferung gegen den Schiffer zu richten.
-(3) Zum Nachteil eines dritten Erwerbers, der den Besitz der verbodmeten Ladung in gutem Glauben erlangt hat, kann der Gläubiger von seinen Rechten keinen Gebrauch machen.
-
-## § 697
-<!-- {"label":"§ 697","id":"NOR12022234","since":"1939-03-01"} -->
-
-§ 697. Der Empfänger, dem bei der Annahme der verbodmeten Güter bekannt ist, daß auf ihnen eine Bodmereischuld haftet, wird dem Gläubiger für die Schuld bis zum dem Werte, welchen die Güter zur Zeit ihrer Auslieferung haben, insoweit persönlich verpflichtet, als der Gläubiger, falls die Auslieferung nicht erfolgt wäre, aus den Gütern hätte befriedigt werden können.
-
-## § 698
-<!-- {"label":"§ 698","id":"NOR12022235","since":"1939-03-01"} -->
-
-§ 698. (1) Wird vor dem Antritte der Bodmereireise die Unternehmung aufgegeben, so ist der Gläubiger befugt, die sofortige Bezahlung der Bodmereischuld an dem Orte zu verlangen, an welchem die Bodmerei eingegangen ist; er muß sich jedoch eine verhältnismäßige Herabsetzung der Prämie gefallen lassen; bei der Herabsetzung ist vorzugsweise das Verhältnis der bestandenen zu der übernommenen Gefahr maßgebend.
-(2) Wird die Bodmereireise in einem anderen als in ihrem Bestimmungshafen beendet, so ist die Bodmereischuld ohne einen Abzug von der Prämie in diesem anderen Hafen nach dem Ablaufe der vertragsmäßigen und in deren Ermangelung der achttägigen Zahlungsfrist (§ 687) zu zahlen. Die Zahlungsfrist wird von dem Tage der endgültigen Einstellung der Reise berechnet.
-(3) Soweit sich nicht aus den Vorschriften der Abs. 1, 2, ein anderes ergibt, kommen auch in diesen Fällen die Vorschriften der §§ 688 bis 697 zur Anwendung.
-
-## § 699
-<!-- {"label":"§ 699","id":"NOR12022236","since":"1939-03-01"} -->
-
-§ 699. Die Anwendung der Vorschriften dieses Abschnitts wird dadurch nicht ausgeschlossen, daß der Schiffer zugleich Miteigentümer oder Alleineigentümer des Schiffes oder der Ladung oder beider ist oder daß er auf Grund einer besonderen Anweisung der Beteiligten die Bodmerei eingegangen ist.
-
 ## § 700
 <!-- {"label":"§ 700","id":"NOR12022237","since":"1939-03-01"} -->
 
@@ -4534,6 +4415,11 @@ Dahin werden insbesondere gezählt der Verlust an den während der Reise verkauf
 
 § 739. (1) Die Vorschriften dieses Titels gelten auch dann, wenn bei dem Unfall ein der Binnenschiffahrt dienendes Schiff beteiligt ist.
 (2) Unberührt bleiben die Vorschriften über die Beschränkung der Haftung des Reeders auf Schiff und Fracht und über seine Haftung aus Verträgen sowie die Vorschriften, nach denen die zur Schiffsbesatzung gehörigen Personen verpflichtet sind, für die Folgen ihres Verschuldens aufzukommen.
+
+## § 739a
+<!-- {"label":"§ 739a","id":"NOR40070079","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+
+§ 739a. Die Vorschriften der §§ 734 bis 739 finden auch Anwendung, wenn die Verwendung eines Schiffes zur Seefahrt nicht des Erwerbes wegen erfolgt.
 
 ## § 740
 <!-- {"label":"§ 740","id":"NOR12022277","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
@@ -4870,10 +4756,10 @@ die von dem Versicherer übernommene Gefahr (Rückversicherung).
 § 792. Erreicht die Versicherungssumme den Versicherungswert nicht, so haftet der Versicherer im Falle eines teilweisen Schadens für den Betrag des letzteren nur nach dem Verhältnisse der Versicherungssumme zum Versicherungswerte.
 
 ## § 793
-<!-- {"label":"§ 793","id":"NOR12022330","since":"1939-03-01"} -->
+<!-- {"label":"§ 793","id":"NOR40070080","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 § 793. (1) Wird durch Vereinbarung der Parteien der Versicherungswert auf eine bestimmte Summe (Taxe) festgestellt (taxierte Police), so ist die Taxe unter den Parteien für den Versicherungswert maßgebend.
-(2) Der Versicherer kann jedoch eine Herabsetzung der Taxe fordern, wenn sie wesentlich übersetzt ist; ist imaginärer Gewinn taxiert, so kann der Versicherer eine Herabsetzung der Taxe fordern, wenn sie den Gewinn übersteigt, der zur Zeit des Abschlusses des Vertrags nach kaufmännischer Berechnung möglicherweise zu erwarten war.
+(2) Der Versicherer kann jedoch eine Herabsetzung der Taxe fordern, wenn sie wesentlich übersetzt ist; ist imaginärer Gewinn taxiert, so kann der Versicherer eine Herabsetzung der Taxe fordern, wenn sie den Gewinn übersteigt, der zur Zeit des Abschlusses des Vertrags nach unternehmerischer Berechnung möglicherweise zu erwarten war.
 (3) Eine Police mit der Bestimmung: „vorläufig taxiert“ wird, solange die Taxe nicht in eine feste verwandelt ist, einer nicht taxierten Police (offenen Police) gleichgeachtet.
 (4) Bei der Versicherung von Fracht ist die Taxe in bezug auf einen von dem Versicherer zu ersetzenden Schaden nur maßgebend, wenn es besonders bedungen ist.
 

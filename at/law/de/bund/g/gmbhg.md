@@ -52,14 +52,13 @@ language_status: "official"
 (3) Der Gesellschaftsvertrag bedarf der Beurkundung durch einen Notariatsakt. Die Unterzeichnung durch Bevollmächtigte setzt eine besondere, auf dieses einzelne Geschäft ausgestellte beglaubigte Vollmacht voraus, die dem Vertrage anzuschließen ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12022990","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 5","id":"NOR40070209","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 5.
-(1) Die Firma muß von dem Gegenstande des Unternehmens entlehnt sein oder die Namen aller Gesellschafter oder wenigstens eines derselben enthalten. Die Namen anderer Personen als der Gesellschafter dürfen in die Firma nicht aufgenommen werden. Die Beibehaltung der Firma eines auf die Gesellschaft übergegangenen Unternehmens wird hiedurch nicht ausgeschlossen.
-(2) Die Firma der Gesellschaft muß in allen Fällen die zusätzliche Bezeichnung: "Gesellschaft mit beschränkter Haftung" enthalten; die Bezeichnung kann entsprechend abgekürzt werden.
-(3) In die Firma darf keine Bezeichnung aufgenommen werden, die den nach besonderen Vorschriften errichteten, unter öffentlicher Verwaltung oder Aussicht stehenden Anstalten zukommt, als:
-Sparkasse, Landesbank, Landesanstalt u. dgl. m.
-(4) Als Sitz der Gesellschaft kann nur ein Ort im Inlande bestimmt werden.
+**§ 5.**
+(1) Die Firma der Gesellschaft muss, auch wenn sie nach § 22 UGB oder nach anderen gesetzlichen Vorschriften fortgeführt wird, die Bezeichnung „Gesellschaft mit beschränkter Haftung“ enthalten; die Bezeichnung kann abgekürzt werden.
+(2) Als Sitz der Gesellschaft ist der Ort zu bestimmen, an dem die Gesellschaft einen Betrieb hat, an dem sich die Geschäftsleitung befindet oder an dem die Verwaltung geführt wird. Von dieser Vorschrift darf aus wichtigem Grund abgewichen werden.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12040497","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
@@ -71,13 +70,13 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (4) Soll einem Gesellschafter die Vergütung für Vermögensgegenstände, die von der Gesellschaft übernommen werden, auf die Stammeinlage angerechnet oder sollen einem Gesellschafter besondere Begünstigungen eingeräumt werden, so sind die Person des Gesellschafters, der Gegenstand der Übernahme, der Geldwert, wofür die Vermögensgegenstände übernommen werden, und die besonders eingeräumten Begünstigungen im Gesellschaftsvertrage im einzelnen genau und vollständig festzusetzen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12022992","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 6a","id":"NOR40070210","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 § 6a.
 (1) Mindestens die Hälfte des Stammkapitals muß durch bar zu leistende Stammeinlagen voll aufgebracht werden, sofern diese nicht gemäß Abs. 2 bis 4 niedriger sind.
 (2) Wird eine Gesellschaft zum ausschließlichen Zwecke der Fortführung eines seit mindestens fünf Jahren bestehenden Unternehmens errichtet und sollen ihr nur der letzte Inhaber (Mitinhaber) des Unternehmens, dessen Ehegatte und Kinder (Stief-, Wahl- und Schwiegerkinder) als Gesellschafter angehören, so findet die Bestimmung des Absatzes 1 nur für denjenigen Teil des Stammkapitals Anwendung, der in anderer Weise als durch die Anrechnung des Unternehmens auf die Stammeinlagen der bezeichneten Gesellschafter aufgebracht wird. Wird die Gesellschaft zu dem angeführten Zwecke erst nach dem Tode des Inhabers (Mitinhabers) errichtet, so stehen den bezeichneten nahen Angehörigen sonstige zum Nachlaß des bisherigen Inhabers (Mitinhabers) berufene Personen gleich.
 (3) Die Bestimmungen des Absatzes 2 finden unter den dort angegebenen Voraussetzungen sinngemäß Anwendung, wenn eine Gesellschaft zum ausschließlichen Zwecke der Fortführung zweier oder mehrerer Unternehmen errichtet wird.
-(4) Soweit nach dem Gesellschaftsvertrag Stammeinlagen nicht bar zu leisten sind und den aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen entsprochen wird, ist Abs. 1 nicht anzuwenden; in diesem Fall sind die §§ 20, 24 bis 27, 29 Abs. 2 und 4, §§ 39 bis 44 sowie § 25 Abs. 4 des Aktiengesetzes 1965 unter Bedachtnahme auf § 271 Abs. 2 bis 4 HGB sinngemäß anzuwenden.
+(4) Soweit nach dem Gesellschaftsvertrag Stammeinlagen nicht bar zu leisten sind und den aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen entsprochen wird, ist Abs. 1 nicht anzuwenden; in diesem Fall sind die §§ 20, 24 bis 27, 29 Abs. 2 und 4, §§ 39 bis 44 sowie § 25 Abs. 4 des Aktiengesetzes 1965 unter Bedachtnahme auf § 271 Abs. 2 bis 4 UGB sinngemäß anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12022993","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -152,10 +151,10 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (3) Der Beschluss über die Bestellung des Geschäftsführers ist mit dessen Zustimmung sowie, sofern im Beschluss nichts anderes angeordnet ist, mit Zustellung an den Geschäftsführer wirksam.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12039462","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 16","id":"NOR40070211","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 § 16. (1) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen durch Beschluß der Gesellschafter jederzeit widerrufen werden.
-(2) Ein Geschäftsführer kann aus einem wichtigen Grund durch gerichtliche Entscheidung abberufen werden. Ist er zugleich Gesellschafter, so sind die §§ 117 und 127 HGB sinngemäß anzuwenden. Sonst können jene Gesellschafter, die nicht für die Abberufung des Geschäftsführers gestimmt haben, auf Zustimmung geklagt werden. Dem Geschäftsführer ist gerichtlich der Streit zu verkünden. Das Gericht kann zur Sicherung des Anspruchs auf Abberufung aus wichtigem Grund dem Geschäftsführer die weitere Geschäftsführung und Vertretung der Gesellschaft durch einstweilige Verfügung untersagen, wenn ein der Gesellschaft drohender unwiederbringlicher Nachteil glaubhaft gemacht wird.
+(2) Ein Geschäftsführer kann aus einem wichtigen Grund durch gerichtliche Entscheidung abberufen werden. Ist er zugleich Gesellschafter, so sind die § 117 Abs. 1 und § 127 UGB sinngemäß anzuwenden. Sonst können jene Gesellschafter, die nicht für die Abberufung des Geschäftsführers gestimmt haben, auf Zustimmung geklagt werden. Dem Geschäftsführer ist gerichtlich der Streit zu verkünden. Das Gericht kann zur Sicherung des Anspruchs auf Abberufung aus wichtigem Grund dem Geschäftsführer die weitere Geschäftsführung und Vertretung der Gesellschaft durch einstweilige Verfügung untersagen, wenn ein der Gesellschaft drohender unwiederbringlicher Nachteil glaubhaft gemacht wird.
 (3) Wenn die Bestellung der Geschäftsführer im Gesellschaftsvertrag erfolgt ist, kann die Zulässigkeit des Widerrufes auf wichtige Gründe beschränkt werden. In diesem Fall ist der Widerruf der Bestellung wirksam, solange nicht über seine Unwirksamkeit, insbesondere auch über das Vorliegen eines wichtigen Grundes rechtskräftig entschieden ist (§§ 41, 42 und 44).
 (4) Die Bestimmungen der vorhergehenden Absätze finden keine Anwendung auf Geschäftsführer, die gemäß einer Festsetzung des Gesellschaftsvertrages vom Bund, einem Land oder einer anderen öffentlichrechtlichen Körperschaft bestellt worden sind.
 
@@ -175,12 +174,12 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (3) Ist eine Person als Geschäftsführer eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12038607","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40070212","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 18.
+**§ 18.**
 (1) Die Gesellschaft wird durch die Geschäftsführer gerichtlich und außergerichtlich vertreten.
 (2) Zu Willenserklärungen, insbesondere zur Zeichnung der Geschäftsführer für die Gesellschaft bedarf es der Mitwirkung sämtlicher Geschäftsführer, wenn im Gesellschaftsvertrage nicht etwas anderes bestimmt ist. Die Zeichnung geschieht in der Weise, daß die Zeichnenden zu der Firma der Gesellschaft ihre Unterschrift hinzufügen.
-(3) Der Gesellschaftsvertrag kann, wenn mehrere Geschäftsführer vorhanden sind, zur Vertretung der Gesellschaft auch einen Geschäftsführer in Gemeinschaft mit einem Prokuristen, der zur Mitzeichnung der Firma berechtigt ist (Artikel 41, Absatz 3, H. G. B.), berufen.
+(3) Der Gesellschaftsvertrag kann, wenn mehrere Geschäftsführer vorhanden sind, zur Vertretung der Gesellschaft auch einen Geschäftsführer in Gemeinschaft mit einem Prokuristen, der zur Mitzeichnung der Firma berechtigt ist (§ 48 Abs. 2 UGB), berufen.
 (4) Die Abgabe einer Erklärung und die Behändigung von Vorladungen und anderen Zustellungen an die Gesellschaft geschieht mit rechtlicher Wirkung an jede Person, die zu zeichnen oder mitzuzeichnen befugt ist.
 (5) Über Rechtsgeschäfte, die der einzige Gesellschafter sowohl im eigenen Namen als auch im Namen der Gesellschaft abschließt, ist unverzüglich eine Urkunde zu errichten. Dabei ist vorzusorgen, daß nachträgliche Änderungen des Inhaltes und Zweifel über den Zeitpunkt des Abschlusses ausgeschlossen sind; die Bestellung eines Kurators ist nicht erforderlich.
 (6) Eine Urkunde muß nicht errichtet werden, wenn das Geschäft zum gewöhnlichen Geschäftsbetrieb gehört und zu geschäftsüblichen Bedingungen abgeschlossen wird.
@@ -213,9 +212,9 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 (3) Ist das Einsichtsrecht der Gesellschafter gemäß Abs. 2 ausgeschlossen, die hiefür bestehende gesetzliche Frist verkürzt oder sonstigen Beschränkungen unterworfen worden, so sind der Lagebericht, der Vorschlag der Geschäftsführer für die Gewinnverteilung, der Prüfungsbericht und der Konzernprüfungsbericht jedem Gesellschafter unverzüglich zuzusenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12023010","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 23","id":"NOR40070213","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 23. Auf große Gesellschaften (§ 221 HGB) sind die §§ 130 und 260 AktG 1965 sinngemäß anzuwenden.
+§ 23. Auf große Gesellschaften (§ 221 UGB) sind die §§ 130 und 260 AktG 1965 sinngemäß anzuwenden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12023011","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -296,14 +295,14 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 § 30. Der Aufsichtsrat besteht aus drei Mitgliedern. Es können auch mehr Mitglieder bestellt werden, soweit dies nicht einer Regelung der Mitgliederzahl im Gesellschaftsvertrag widerspricht.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40065363","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 30a","id":"NOR40070214","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 § 30a. (1) Die Mitglieder des Aufsichtsrats müssen natürliche Personen sein.
 (2) Mitglied des Aufsichtsrats kann nicht sein, wer
 - 1. bereits in zehn Kapitalgesellschaften Aufsichtsratsmitglied ist, wobei die Tätigkeit als Vorsitzender doppelt auf diese Höchstzahl anzurechnen ist,
-- 2. gesetzlicher Vertreter eines Tochterunternehmens (§ 228 Abs. 3 HGB) der Gesellschaft ist oder
-- 3. gesetzlicher Vertreter einer anderen Kapitalgesellschaft ist, deren Aufsichtsrat ein Geschäftsführer der Gesellschaft angehört, es sei denn, eine der Gesellschaften ist mit der anderen konzernmäßig verbunden oder an ihr unternehmerisch beteiligt (§ 228 Abs. 1 HGB).
-(3) Auf die Höchstzahlen nach Abs. 2 Z 1 sind bis zu zehn Sitze in Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder eines mit der Gesellschaft konzernmäßig verbundenen oder an ihr unternehmerisch beteiligten Unternehmens (§ 228 Abs. 1 HGB) zu wahren, nicht anzurechnen.
+- 2. gesetzlicher Vertreter eines Tochterunternehmens (§ 228 Abs. 3 UGB) der Gesellschaft ist oder
+- 3. gesetzlicher Vertreter einer anderen Kapitalgesellschaft ist, deren Aufsichtsrat ein Geschäftsführer der Gesellschaft angehört, es sei denn, eine der Gesellschaften ist mit der anderen konzernmäßig verbunden oder an ihr unternehmerisch beteiligt (§ 228 Abs. 1 UGB).
+(3) Auf die Höchstzahlen nach Abs. 2 Z 1 sind bis zu zehn Sitze in Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder eines mit der Gesellschaft konzernmäßig verbundenen oder an ihr unternehmerisch beteiligten Unternehmens (§ 228 Abs. 1 UGB) zu wahren, nicht anzurechnen.
 (4) Der Tätigkeit als Aufsichtsratsmitglied ist die Tätigkeit als Verwaltungsratsmitglied (§§ 38 ff SEG) gleichzuhalten.
 (5) Hat eine Person bereits so viele oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
 
@@ -333,9 +332,9 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (3) Das Gericht hat die von ihm bestellten Mitglieder abzuberufen, wenn die Voraussetzungen weggefallen sind.
 
 ## § 30e
-<!-- {"label":"§ 30e","id":"NOR40065365","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 30e","id":"NOR40070215","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 30e. (1) Die Aufsichtsratsmitglieder können nicht zugleich Geschäftsführer oder dauernd Vertreter von Geschäftsführern der Gesellschaft oder ihrer Tochterunternehmen (228 Abs. 3 HGB) sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
+§ 30e. (1) Die Aufsichtsratsmitglieder können nicht zugleich Geschäftsführer oder dauernd Vertreter von Geschäftsführern der Gesellschaft oder ihrer Tochterunternehmen (228 Abs. 3 UGB) sein. Sie können auch nicht als Angestellte die Geschäfte der Gesellschaft führen.
 (2) Nur für einen im voraus begrenzten Zeitraum können durch Gesellschafterbeschluß einzelne Aufsichtsratsmitglieder zu Vertretern von behinderten Geschäftsführern bestellt werden. In dieser Zeit dürfen sie keine Tätigkeit als Aufsichtsratsmitglied ausüben. Das Wettbewerbsverbot für Geschäftsführer gilt für sie nicht.
 
 ## § 30f
@@ -369,14 +368,14 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR40065368","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 30j","id":"NOR40070216","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 § 30j. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
 (2) Der Aufsichtsrat kann von den Geschäftsführern jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnen die Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
 (3) Der Aufsichtsrat kann die Bücher und Schriften der Gesellschaft sowie die Vermögensgegenstände, namentlich die Gesellschaftskasse und die Bestände an Wertpapieren und Waren, einsehen und prüfen, er kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
 (4) Der Aufsichtsrat hat eine Generalversammlung einzuberufen, wenn das Wohl der Gesellschaft es erfordert.
 (5) Folgende Geschäfte sollen jedoch nur mit Zustimmung des Aufsichtrats vorgenommen werden:
-- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 HGB) sowie der Erwerb, die Veräußerung und die Stillegung von Unternehmen und Betrieben,
+- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 UGB) sowie der Erwerb, die Veräußerung und die Stillegung von Unternehmen und Betrieben,
 - 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
 - 3. die Errichtung und die Schließung von Zweigniederlassungen;
 - 4. Investitionen, die bestimmte Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
@@ -385,7 +384,7 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 - 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
 - 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
 - 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an Geschäftsführer und leitende Angestellte im Sinne des § 80 Abs. 1 des Aktiengesetzes 1965;
-- 10. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 HGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat.
+- 10. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat.
 Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften hat er Betragsgrenzen festzusetzen. Der Gesellschaftsvertrag oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
 (6) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Der Gesellschaftsvertrag kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
@@ -663,16 +662,16 @@ Bei Gesellschaften, bei denen die Vermögenssubstanz durch den Geschäftsbetrieb
 (3) Die §§ 190 und 191 AktG sind sinngemäß anzuwenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12023060","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 61","id":"NOR40070217","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-II. Hauptstück.
-Rechtsverhältnisse der Gesellschaft und der Gesellschafter.
-Erster Abschnitt.
-Rechtsverhältnisse der Gesellschaft.
-§ 61.
+**II. Hauptstück.**
+**Rechtsverhältnisse der Gesellschaft und der Gesellschafter.**
+**Erster Abschnitt.**
+**Rechtsverhältnisse der Gesellschaft.**
+**§ 61.**
 (1) Die Gesellschaft mit beschränkter Haftung als solche hat selbständig ihre Rechte und Pflichten; sie kann Eigentum und andere dingliche Rechte an Grundstücken erwerben, vor Gericht klagen und geklagt werden.
 (2) Für die Verbindlichkeiten der Gesellschaft haftet ihren Gläubigern nur das Gesellschaftsvermögen.
-(3) Die Gesellschaft gilt als Handelsgesellschaft, auch wenn der Gegenstand des Unternehmens nicht im Betrieb eines Handelsgewerbes besteht.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12023062","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -903,10 +902,10 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 (5) Das in § 24 für die Geschäftsführer ausgesprochene Verbot findet auf die Liquidatoren keine Anwendung.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12023088","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 90","id":"NOR40070218","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 90.
-(1) Bei der Liquidation kommen die Vorschriften der Artikel 136, 137, Absatz 1, und 139 H. G. B. zur Anwendung.
+**§ 90.**
+(1) Bei der Liquidation kommen die Vorschriften der §§ 149, 150 Abs. 1 und 153 UGB zur Anwendung.
 (2) Die Liquidatoren haben, selbst wenn sie von dem Gerichte ernannt sind, bei der Geschäftsführung den von den Gesellschaftern gefaßten Beschlüssen Folge zu leisten.
 (3) Die Ausschreibung weiterer Einzahlungen auf nicht voll eingezahlte Stammeinlagen ist nach Auflösung der Gesellschaft nur insoweit zulässig, als es zur Befriedigung der Gläubiger erforderlich erscheint. Die Einzahlungen sind stets nach Verhältnis der bis zur Auflösung geleisteten Einzahlungen zu fordern.
 (4) Die Verwertung des Gesellschaftsvermögens durch Veräußerung des Vermögens als Ganzes kann nur auf Grund eines mit einer Mehrheit von drei Vierteilen der abgegebenen Stimmen gefaßten Beschlusses der Gesellschafter erfolgen.
@@ -1014,19 +1013,18 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 § 104. Der Bundesminister für Finanzen kann auch bei Gesellschaften mit beschränkter Haftung in den Fällen, in denen sonst kein Staatskommissär und Stellvertreter gemäß § 26 Abs. 1 Kreditwesengesetz zu bestellen ist, diese Aufsichtsorgane bestellen, wenn dies zur Ausübung des Aufsichtsrechtes des Bundesministers für Finanzen nach dem Kreditwesengesetz erforderlich ist.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12038618","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 107","id":"NOR40070219","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-VI. Hauptstück.
-Ausländische Gesellschaften.
-Zweigniederlassungen von Gesellschaften mit beschränkter
-Haftung mit Sitz im Ausland
+**VI. Hauptstück.**
+**Ausländische Gesellschaften.**
+**Zweigniederlassungen von Gesellschaften mit beschränkter Haftung mit Sitz im Ausland**
 § 107. (1) Liegt der Sitz einer Gesellschaft mit beschränkter Haftung im Ausland, so ist die Gesellschaft durch die Geschäftsführer zur Eintragung in das Firmenbuch anzumelden, wenn sie eine inländische Zweigniederlassung hat.
 (2) Gesellschaften, deren Personalstatut nicht das Recht eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, ist, haben für den gesamten Geschäftsbetrieb der Zweigniederlassung mindestens eine Person zu bestellen, die zur ständigen gerichtlichen und außergerichtlichen Vertretung der Gesellschaft befugt ist und ihren gewöhnlichen Aufenthalt im Inland hat; eine Beschränkung des Umfangs ihrer Vertretungsmacht ist Dritten gegenüber unwirksam. Die Vertretungsbefugnis kann jedoch an mehrere Personen gemeinschaftlich erteilt werden (Gesamtvertretung). Gesellschaften, deren Personalstatut das Recht eines Mitgliedstaats der Europäischen Union oder des Europäischen Wirtschaftsraums ist, können einen solchen ständigen Vertreter bestellen.
 (3) Die Geschäftsführer der Gesellschaft haben ihre Namensunterschrift zur Aufbewahrung beim Gericht zu zeichnen; wird ein ständiger Vertreter gemäß Abs. 2 bestellt, so hat auch dieser seine Namensunterschrift zur Aufbewahrung beim Gericht zu zeichnen.
-(4) Für die Anmeldung gilt § 13 Abs. 2 HGB. Der Anmeldung sind die für den Sitz der Gesellschaft ergangene gerichtliche Veröffentlichung und der Gesellschaftsvertrag in der geltenden Fassung in öffentlich beglaubigter Abschrift und, sofern der Gesellschaftsvertrag nicht in deutscher Sprache erstellt ist, eine beglaubigte Übersetzung in deutscher Sprache beizufügen.
-(5) In das Firmenbuch einzutragen sind neben den in § 13 Abs. 3 HGB geforderten auch die Angaben gemäß § 11 und gemäß §§ 3 und 5 FBG mit Ausnahme der Angaben über die Gesellschafter, die von ihnen übernommenen Stammeinlagen und die hierauf geleisteten Einzahlungen sowie der Angaben über die Aufsichtsratsmitglieder. Ist gemäß Abs. 2 ein ständiger Vertreter bestellt, so sind der Name, das Geburtsdatum und die für Zustellungen maßgebliche inländische Geschäftsanschrift dieses Vertreters sowie der Beginn und die Art (Einzel- oder Gesamtvertretung) seiner Vertretungsbefugnis einzutragen.
+(4) Für die Anmeldung gilt § 12 Abs. 2 UGB. Der Anmeldung sind der Gesellschaftsvertrag in der geltenden Fassung in öffentlich beglaubigter Abschrift und, sofern der Gesellschaftsvertrag nicht in deutscher Sprache erstellt ist, eine beglaubigte Übersetzung in deutscher Sprache beizufügen.
+(5) In das Firmenbuch einzutragen sind neben den in § 12 Abs. 3 UGB geforderten auch die Angaben gemäß § 11 und gemäß §§ 3 und 5 FBG mit Ausnahme der Angaben über die Gesellschafter, die von ihnen übernommenen Stammeinlagen und die hierauf geleisteten Einzahlungen sowie der Angaben über die Aufsichtsratsmitglieder. Ist gemäß Abs. 2 ein ständiger Vertreter bestellt, so sind der Name, das Geburtsdatum und die für Zustellungen maßgebliche inländische Geschäftsanschrift dieses Vertreters sowie der Beginn und die Art (Einzel- oder Gesamtvertretung) seiner Vertretungsbefugnis einzutragen.
 (6) Die Eröffnung oder die Abweisung eines Insolvenz- oder ähnlichen Verfahrens über das Vermögen der Gesellschaft sowie Änderungen des Gesellschaftsvertrags sind zur Eintragung in das Firmenbuch anzumelden. Für die Anmeldung der Änderung des Gesellschaftsvertrags gilt § 51 Abs. 1 und 2 sinngemäß, soweit nicht das ausländische Recht Abweichungen notwendig macht.
-(7) Für Anmeldungen zur Eintragung in das Firmenbuch, ausgenommen die Anmeldung gemäß Abs. 1, ist neben den Geschäftsführern auch der Vertreter gemäß Abs. 2 befugt. Im übrigen gilt § 13 Abs. 4 HGB.
+(7) Für Anmeldungen zur Eintragung in das Firmenbuch, ausgenommen die Anmeldung gemäß Abs. 1, ist neben den Geschäftsführern auch der Vertreter gemäß Abs. 2 befugt. Im übrigen gilt § 12 Abs. 4 UGB.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12023110","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1062,7 +1060,7 @@ Haftung mit Sitz im Ausland
 (Anm.: aufgehoben durch Art. III Z 17 BGBl. Nr. 475/1990)
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40078417","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 122","id":"NOR40078418","since":"2007-01-01"} -->
 
 § 122. (1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Geschäftsführer, Mitglied des Aufsichtsrates, Beauftragter oder Liquidator
 - 1. in Berichten, Darstellungen und Übersichten betreffend die Gesellschaft oder mit ihr verbundene Unternehmen, die an die Öffentlichkeit oder an die Gesellschafter gerichtet sind, wie insbesondere Jahresabschluss (Konzernabschluss) und Lagebericht
@@ -1079,7 +1077,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40078420","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 125","id":"NOR40078421","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 125.
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 bis 4 UGB ist anzuwenden.

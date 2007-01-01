@@ -724,11 +724,11 @@ Die Bestimmung der Zustellungsart obliegt dem Gerichte, dessen Urtheile, Beschl�
 Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Personen (Zustellungsorgane) zur Beschwerde Anlass gibt, so hat der Vorsitzende des Senates, der mit der Aufsicht über die Gerichtskanzlei betraute Richter oder der Gerichtsvorsteher, sobald er hievon Kenntnis erlangt, das Geeignete zu veranlassen, um Abhilfe zu gewähren. Der Beschwerdegrund kann mündlich angezeigt werden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12020226","since":"1898-01-01"} -->
+<!-- {"label":"§ 93","id":"NOR40070447","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 §. 93.
 (1) Hat eine Partei für einen Rechtsstreit Processvollmacht ertheilt, so haben bis zur Aufhebung der Processvollmacht (§. 36) alle diesen Rechtsstreit betreffenden Zustellungen an den namhaft gemachten Bevollmächtigten zu geschehen.
-(2) In Rechtssachen, die sich auf den Betrieb des Handelsgewerbes einer Person beziehen, kann die Zustellung für den Principal an den Procuristen geschehen.
+(2) In Rechtssachen, die sich auf den Betrieb des Unternehmens einer Person beziehen, kann die Zustellung für den Empfänger an den Prokuristen erfolgen.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12020230","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -759,10 +759,10 @@ Zustellungsbevollmächtigter
 § 103. Die Ersatzzustellung an eine im § 16 Abs. 2 des Zustellgesetzes genannte Person darf nicht erfolgen, wenn sie an dem Rechtsstreit als Gegner des Empfängers beteiligt ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40057880","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 106","id":"NOR40070448","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 Zustellung von Klagen
-§ 106. (1) Klagen und Schriftstücke, die wie Klagen zuzustellen sind, können nur zu eigenen Handen des Empfängers oder seines zur Übernahme von Klagen oder anderen wie solche zuzustellenden Schriftstücken ermächtigten Vertreters oder in Rechtssachen, die sich auf den Betrieb eines Handelsgewerbes beziehen, zu Handen eines Prokuristen (Gesamtprokuristen) des Empfängers zugestellt werden.
+§ 106. (1) Klagen und Schriftstücke, die wie Klagen zuzustellen sind, können nur zu eigenen Handen des Empfängers oder seines zur Übernahme von Klagen oder anderen wie solche zuzustellenden Schriftstücken ermächtigten Vertreters oder in Rechtssachen, die sich auf den Betrieb eines Unternehmens beziehen, zu Handen eines Prokuristen (Gesamtprokuristen) des Empfängers zugestellt werden.
 (2) Erfolgt die Zustellung im Ausland durch Behörden des Zustellstaates, so genügt die Einhaltung jener Vorschriften, die das Recht dieses Staates für die Zustellung entsprechender Schriftstücke vorsieht. Das gilt nicht, wenn die Anwendung dieser Vorschriften mit Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, unvereinbar wäre.
 
 ## § 112
@@ -2065,7 +2065,7 @@ Aus dem Umstande, dass die von einer ausländischen Behörde vorgenommene Beweis
 § 291c. Die Bestimmungen des § 291a Abs. 1 Z 2 und 3 sowie des § 291b sind auf eine im Ausland stattfindende Befundaufnahme durch einen Sachverständigen nicht anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR12020428","since":"1898-01-01"} -->
+<!-- {"label":"§ 292","id":"NOR40072247","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 Dritter Titel.
 Beweis durch Urkunden.
@@ -2082,7 +2082,7 @@ Beweiskraft der Urkunden.
 (2) Die außerhalb des Geltungsgebietes dieses Gesetzes errichteten Urkunden, welche am Orte ihrer Errichtung als öffentliche Urkunden gelten, genießen unter der Voraussetzung der Gegenseitigkeit auch im Geltungsgebiete dieses Gesetzes die Beweiskraft öffentlicher Urkunden, wenn sie mit den vorgeschriebenen Beglaubigungen versehen sind.
 
 ## § 294
-<!-- {"label":"§ 294","id":"NOR12020430","since":"1898-01-01"} -->
+<!-- {"label":"§ 294","id":"NOR40072248","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 294.
 Privaturkunden begründen, sofern sie von den Ausstellern unterschrieben oder mit ihrem gerichtlich oder notariell beglaubigten Handzeichen versehen sind, vollen Beweis dafür, dass die in denselben enthaltenen Erklärungen von den Ausstellern herrühren.
@@ -2123,7 +2123,7 @@ Hat die Partei nur eine Abschrift der Urkunde vorgelegt, so kann ihr auf Antrag 
 (3) Von der seitens des beauftragten oder ersuchten Richters zur Vorlage der Urkunde anberaumten Tagsatzung ist der Gegner des Beweisführers rechtzeitig zu verständigen. Wird die Urkunde bei dieser Tagsatzung nicht vorgelegt, so kann der Fortgang des Processes durch die Rücksicht auf dieses Beweismittel nicht weiter aufgehalten werden.
 
 ## § 301
-<!-- {"label":"§ 301","id":"NOR12020437","since":"1898-01-01"} -->
+<!-- {"label":"§ 301","id":"NOR40072249","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 301.
 (1) Der Antrag, die Vorlage einer als Beweismittel zu benützenden Urkunde zu veranlassen, welche sich bei einer öffentlichen Behörde oder in Verwahrung eines Notars befindet und deren Ausfolgung oder Vorlage die Partei im Wege unmittelbaren Einschreitens nicht zu erlangen vermag, kann auch während der mündlichen Verhandlung gestellt werden.
@@ -2249,7 +2249,7 @@ Eine Partei, welche die Echtheit einer Urkunde in muthwilliger Weise bestritten 
 Urkunden, deren Echtheit bestritten ist oder deren Inhalt verändert sein soll, können bis zur rechtskräftigen Erledigung des Processes bei Gericht zurückbehalten werden, sofern nicht ihre Ausfolgung an eine andere Behörde im Interesse der öffentlichen Ordnung erforderlich ist.
 
 ## § 317
-<!-- {"label":"§ 317","id":"NOR12020453","since":"1898-01-01"} -->
+<!-- {"label":"§ 317","id":"NOR40072250","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 Erneuerung von Urkunden.
 §. 317.
@@ -2664,12 +2664,12 @@ Beweis durch Vernehmung der Parteien.
 Parteien, in Ansehung deren Vernehmung oder Beeidigung einer der Ausschließungsgründe des § 320 vorliegt, dürfen nicht zum Zwecke der Beweisführung abgehört werden.
 
 ## § 373
-<!-- {"label":"§ 373","id":"NOR12020509","since":"1898-01-01"} -->
+<!-- {"label":"§ 373","id":"NOR40070449","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 §. 373.
 (1) Wird der Rechtsstreit von dem gesetzlichen Vertreter eines Pflegebefohlenen geführt, so bleibt es dem Ermessen des Gerichtes überlassen, die Vernehmung des gesetzlichen Vertreters oder, sofern dies nach §. 372 statthaft erscheint, des Pflegebefohlenen oder beider zu verfügen.
 (2) Ist eine Concursmasse Processpartei, so kann das Gericht die Vernehmung des Verwalters der Concursmasse oder des Gemeinschuldners oder beider anordnen.
-(3) In Rechtsstreitigkeiten einer offenen Handelsgesellschaft sind alle Gesellschafter, in Rechtsstreitigkeiten einer Commanditgesellschaft alle persönlich haftenden Gesellschafter und, wenn der Rechtsstreit von einer anderen Gesellschaft, einer Genossenschaft, einer Gemeinde, einem Vereine oder sonst von einem nicht zu den physischen Personen gehörigen Rechtssubjecte geführt wird, dessen gesetzliche Vertreter in Bezug auf die Vernehmung als Partei zu behandeln.
+(3) In Rechtsstreitigkeiten einer offene Gesellschaft sind alle Gesellschafter, in Rechtsstreitigkeiten einer Commanditgesellschaft alle persönlich haftenden Gesellschafter und, wenn der Rechtsstreit von einer anderen Gesellschaft, einer Genossenschaft, einer Gemeinde, einem Vereine oder sonst von einem nicht zu den physischen Personen gehörigen Rechtssubjecte geführt wird, dessen gesetzliche Vertreter in Bezug auf die Vernehmung als Partei zu behandeln.
 (4) Können hienach oder, weil auf Seiten einer Partei Streitgenossen auftreten, mehrere Personen vernommen werden, so hat das Gericht zu bestimmen, ob alle oder welche unter diesen Personen abzuhören sind.
 
 ## § 374

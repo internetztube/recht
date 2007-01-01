@@ -457,23 +457,23 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40021751","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40070365","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Handelsgerichte.**
 § 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 10 000 Euro übersteigt:
-- 1. Streitigkeiten aus Handelsgeschäften, wenn die Klage gegen einen Kaufmann, eine Handelsgesellschaft oder eine registrierte Genossenschaft gerichtet ist und das Geschäft auf seiten des Beklagten ein Handelsgeschäft ist;
-- 2. Streitigkeiten, die aus den Berufsgeschäften von Handelsmaklern (Sensalen), Wägern, Messern und anderen Personen, die zur Vornahme und Bestätigung solcher Geschäfte im Handelsverkehr bestellt sind, entstehen, wenn diese Streitigkeiten zwischen ihnen und ihren Auftraggebern geführt werden;
-- 3. Streitigkeiten aus den Rechtsverhältnissen der Kaufleute mit ihren Prokuristen, Handlungsbevollmächtigten und Handlungsgehilfen, ferner aus den Rechtsverhältnissen aller dieser Personen zu Dritten, denen sie sich im Gewerbe des Arbeitgebers verantwortlich gemacht haben, und aus den Rechtsverhältnissen zwischen Dritten und solchen Personen, die wegen mangelnder Prokura oder Handlungsvollmacht haften, soweit nicht das Gewerbegericht zuständig ist;
-- 4. Streitigkeiten aus der Veräußerung eines Handelsgewerbes zwischen den Vertragsteilen;
-- 5. Streitigkeiten über das Recht der Verwendung einer Handelsfirma und die sich aus diesem Recht ergebenden Streitigkeiten;
-- 6. Streitigkeiten aus dem Rechtsverhältnis zwischen den Mitgliedern einer Handelsgesellschaft oder zwischen dieser und ihren Mitgliedern, zwischen den Mitgliedern der Verwaltung und den Liquidatoren der Gesellschaft und der Gesellschaft oder deren Mitgliedern, zwischen dem stillen Gesellschafter und dem Inhaber des Handelsgewerbes, zwischen den Teilnehmern einer Vereinigung zu einzelnen Handelsgeschäften für gemeinschaftliche Rechnung sowie Streitigkeiten aus Rechtsverhältnissen aller dieser Personen zu Dritten, denen sie sich in dieser Eigenschaft verantwortlich gemacht haben, und zwar in allen diesen Fällen sowohl während des Bestandes als auch nach der Auflösung des gesellschaftlichen Verhältnisses, sofern nicht die Zuständigkeit des Arbeitsgerichts gegeben ist;
+- 1. Streitigkeiten aus unternehmensbezogenen Geschäften, wenn die Klage gegen einen im Firmenbuch eingetragenen Unternehmer gerichtet ist und das Geschäft auf Seiten des Beklagten ein unternehmensbezogenes Geschäft ist.
+- 2. Streitigkeiten, die aus den Berufsgeschäften von Handelsmaklern (Sensalen), Wägern, Messern und anderen Personen, die zur Vornahme und Bestätigung solcher Geschäfte im Geschäftsverkehr bestellt sind, entstehen, wenn diese Streitigkeiten zwischen ihnen und ihren Auftraggebern geführt werden;
+- 3. Streitigkeiten aus den Rechtsverhältnissen der Unternehmer mit ihren Prokuristen, Handlungsbevollmächtigten und Handlungsgehilfen, ferner aus den Rechtsverhältnissen aller dieser Personen zu Dritten, denen sie sich im Unternehmen des Arbeitgebers verantwortlich gemacht haben, und aus den Rechtsverhältnissen zwischen Dritten und solchen Personen, die wegen mangelnder Prokura oder Handlungsvollmacht haften, sofern es sich nicht um eine Arbeitsrechtssache handelt;
+- 4. Streitigkeiten aus der Veräußerung eines Unternehmens zwischen den Vertragsteilen;
+- 5. Streitigkeiten über das Recht der Verwendung einer Firma und die sich aus diesem Recht ergebenden Streitigkeiten;
+- 6. Streitigkeiten aus dem Rechtsverhältnis zwischen den Mitgliedern einer Handelsgesellschaft oder zwischen dieser und ihren Mitgliedern, zwischen den Mitgliedern der Verwaltung und den Liquidatoren der Gesellschaft und der Gesellschaft oder deren Mitgliedern, zwischen dem stillen Gesellschafter und dem Inhaber des Unternehmens, zwischen den Teilnehmern einer Vereinigung zu einzelnen unternehmensbezogenen Geschäften für gemeinschaftliche Rechnung sowie Streitigkeiten aus Rechtsverhältnissen aller dieser Personen zu Dritten, denen sie sich in dieser Eigenschaft verantwortlich gemacht haben, und zwar in allen diesen Fällen sowohl während des Bestandes als auch nach der Auflösung des gesellschaftlichen Verhältnisses, sofern es sich nicht um eine Arbeitsrechtssache handelt;
 - 7. sonstige Streitigkeiten nach dem Aktiengesetz und dem Gesetz über Gesellschaften mit beschränkter Haftung;
 - 8. Streitigkeiten aus Wechselgeschäften und aus scheckrechtlichen Rückgriffsansprüchen;
 - 8a. Streitigkeiten nach dem Produkthaftungsgesetz;
 - 8b. Streitigkeiten nach dem § 1330 ABGB wegen einer Veröffentlichung in einem Medium (§ 1 Abs. 1 Z 1 Mediengesetz).
 (2) Ohne Rücksicht auf den Wert des Streitgegenstandes gehören vor die Handelsgerichte:
 - 9. Streitigkeiten aus den Rechtsverhältnissen, die sich auf den Schutz und den Gebrauch von Erfindungen, Mustern, Modellen und Marken beziehen, insoweit hiefür nicht andere gesetzliche Vorschriften bestehen;
-- 10. Streitigkeiten wegen unlauteren Wettbewerbs – sofern nicht die Zuständigkeit des Arbeitsgerichtes gegeben ist –, nach dem Urheberrechtsgesetz und nach den §§ 28 bis 30 des Konsumentenschutzgesetzes;
+- 10. Streitigkeiten wegen unlauteren Wettbewerbs – sofern es sich nicht um eine Arbeitsrechtssache handelt –, nach dem Urheberrechtsgesetz, nach den §§ 28 bis 30 des Konsumentenschutzgesetzes und nach Artikel V des Zinsenrechts-Änderungsgesetzes, BGBl. I Nr. 118/2002;
 - 11. Streitigkeiten, die sich auf die Seeschiffe und Seefahrt beziehen, sowie aus allen sonstigen Rechtsverhältnissen, die nach dem Privatseerecht oder dem Recht der Binnenschiffahrt zu beurteilen sind, sofern nicht die Bestimmungen des § 49 Z 5 bis 7 zur Anwendung kommen oder hiefür andere gesetzliche Vorschriften bestehen.
 (3) Wo ein selbständiges Handelsgericht nicht besteht, wird die Gerichtsbarkeit in allen vorgenannten Rechtsstreitigkeiten durch die Handelssenate der Landesgerichte ausgeübt.
 
@@ -617,10 +617,10 @@ Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewö
 (2) Der allgemeine Gerichtsstand einer Gemeinde richtet sich nach dem Sitze der Gemeindevorstehung.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12020854","since":"1898-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40070366","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§. 75.
-(1) Sofern nichts anderes in allgemein verbindlicher Weise festgesetzt ist, bestimmt sich der allgemeine Gerichtsstand von offenen Handelsgesellschaften, Commanditgesellschaften, Actiengesellschaften, Genossenschaften, Gewerkschaften, öffentlichen Fonden und Corporationen, Kirchen, Pfründen, Stiftungen, zu öffentlichen Zwecken bestehenden Anstalten, Vermögensmassen, Vereinen und anderen nicht zu den physischen Personen gehörigen Rechtssubjecten, welche nicht unter die Bestimmungen des §. 74 fallen, nach ihrem Sitze. Als Sitz gilt im Zweifel der Ort, wo die Verwaltung geführt wird.
+**§. 75.**
+(1) Sofern nichts anderes in allgemein verbindlicher Weise festgesetzt ist, bestimmt sich der allgemeine Gerichtsstand von offenen Gesellschaften, Commanditgesellschaften, Actiengesellschaften, Genossenschaften, Gewerkschaften, öffentlichen Fonden und Corporationen, Kirchen, Pfründen, Stiftungen, zu öffentlichen Zwecken bestehenden Anstalten, Vermögensmassen, Vereinen und anderen nicht zu den physischen Personen gehörigen Rechtssubjecten, welche nicht unter die Bestimmungen des §. 74 fallen, nach ihrem Sitze. Als Sitz gilt im Zweifel der Ort, wo die Verwaltung geführt wird.
 (2) Hat für eines dieser Rechtssubjecte der Vertreter des Ärars oder eines Landes einzuschreiten oder untersteht dasselbe der Verwaltung einer Gemeinde, so ist der allgemeine Gerichtsstand nach den Bestimmungen des §. 74 zu beurtheilen.
 
 ## § 76
@@ -732,16 +732,16 @@ Streitigkeiten wegen Störung des Besitzes (§. 49, Z 4 (Anm.: richtig: § 49 Ab
 (3) Personen, welche ein mit Wohn- oder Wirtschaftsgebäuden versehenes Gut als Eigenthümer, Nutznießer oder Pächter bewirtschaften oder durch von ihnen Bestellte bewirtschaften lassen, können aus allen, auf die Bewirtschaftung des Gutes sich beziehenden Rechtsverhältnissen bei dem Gerichte geklagt werden, in dessen Sprengel das Gut gelegen ist.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR12020874","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 87a","id":"NOR40070367","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Gerichtsstand für Warenforderungen der Kaufleute.
-§ 87a. Gegen Kaufleute können protokollierte Kaufleute wegen ihrer Forderungen aus einem im Kreise ihres Geschäftes erfolgten Verkaufe innerhalb zweier Jahre von der letzten Bestellung an gerechnet auch vor dem Gerichte des Ortes ihrer Niederlassung klagen, wenn sie die als Grundlage der Forderung dienende Bestellung und die tatsächliche Übernahme (Ablieferung) der Ware urkundlich nachweisen. Bei Geschäften, die auf Grund einer Bevollmächtigung abgeschlossen wurden, muß die Vollmacht des Bestellers urkundlich nachgewiesen werden.
+**Gerichtsstand für Warenforderungen der Unternehmer.**
+§ 87a. Gegen Unternehmer können protokollierte Unternehmer wegen ihrer Forderungen aus einem im Kreise ihres Geschäftes erfolgten Verkaufe innerhalb zweier Jahre von der letzten Bestellung an gerechnet auch vor dem Gerichte des Ortes ihrer Niederlassung klagen, wenn sie die als Grundlage der Forderung dienende Bestellung und die tatsächliche Übernahme (Ablieferung) der Ware urkundlich nachweisen. Bei Geschäften, die auf Grund einer Bevollmächtigung abgeschlossen wurden, muß die Vollmacht des Bestellers urkundlich nachgewiesen werden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12020875","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 88","id":"NOR40070368","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 § 88. (1) Klagen auf Feststellung des Bestehens oder Nichtbestehens eines Vertrages, auf Erfüllung oder Aufhebung desselben sowie auf Entschädigung wegen Nichterfüllung oder wegen nicht gehöriger Erfüllung können bei dem Gerichte des Ortes erhoben werden, an welchem der Vertrag nach Übereinkunft der Parteien vom Beklagten zu erfüllen ist. Die Vereinbarung muß urkundlich nachgewiesen werden.
-(2) Unter Personen, welche ein Handelsgewerbe betreiben, wird der Gerichtsstand des Erfüllungsortes auch durch die Annahme einer zugleich mit der Ware oder schon vor ihrem Einlangen übersendeten Faktura begründet, welche mit dem Vermerke versehen ist, daß die Zahlung an einem bestimmten Orte zu leisten ist und daß an demselben Orte die Klagen aus dem Geschäfte angebracht werden können, es sei denn, daß dieser Vermerk oder die Faktura im allgemeinen als vertragswidrig beanständet oder die Faktura ohne Bemerkung zurückgestellt oder die fakturierte Sendung als nicht bestellt zurückgewiesen wird.
+(2) Unter Unternehmern wird der Gerichtsstand des Erfüllungsortes auch durch die Annahme einer zugleich mit der Ware oder schon vor ihrem Einlangen übersendeten Faktura begründet, welche mit dem Vermerke versehen ist, daß die Zahlung an einem bestimmten Orte zu leisten ist und daß an demselben Orte die Klagen aus dem Geschäfte angebracht werden können, es sei denn, daß dieser Vermerk oder die Faktura im allgemeinen als vertragswidrig beanständet oder die Faktura ohne Bemerkung zurückgestellt oder die fakturierte Sendung als nicht bestellt zurückgewiesen wird.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12020876","since":"1898-01-01"} -->
@@ -1051,7 +1051,7 @@ das Bezirksgericht, in dessen Sprengel die unbeweglichen Sachen ganz oder mit ih
 Die gerichtliche Aufkündigung einer Hypothekarforderung (§. 59 allgemeines Grundbuchsgesetz) hat stets bei dem Grundbuchsgerichte zu erfolgen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40078402","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 120","id":"NOR40078404","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 Führung des Firmenbuchs; gesellschaftsrechtliche
 Angelegenheiten
@@ -1136,19 +1136,14 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
 
 ## Art. 32
-<!-- {"label":"Art. 32","id":"NOR12160346","since":"1998-01-01"} -->
+<!-- {"label":"Art. 32","id":"NOR40071238","since":"2007-01-01"} -->
 
 **Artikel XXXII**
-**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmunge**
-**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 7a, 27a, 28, 29, 32, 42, 43, 44, 49, 51, 52, 56, 85 und 104 JN, RGBl. Nr. 111/1895)**
-(Anm.: Z 1 Inkrafttretensbestimmung)
-(Anm.: Z 2 Außerkrafttretensbestimmung)
-(Anm.: Z 3 bis Z 7 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG – soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
-(Anm.: Z 9 bis Z 13 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
-- 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI
-Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG – soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
-(Anm.: Z 15 bis Z 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 120/2005, zu den §§ 51, 87a und 88, RGBl. Nr. 111/1895)**
+Soweit in diesem Bundesgesetz keine besonderen Regelungen getroffen werden, gilt:
+(Anm.: Abs. 1 betrifft das Allgemeine Bürgerliche Gesetzbuch)
+(2) § 51 und § 87a JN in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, sind auf Klagen anzuwenden, die nach In-Kraft-Treten dieses Bundesgesetzes bei Gericht eingebracht werden. Für Unternehmer wird der Gerichtsstand des Erfüllungsortes gemäß § 88 Abs. 2 JN in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, begründet, wenn die Faktura nach In-Kraft-Treten des Handelsrechts-Änderungsgesetzes angenommen wurde.
 
 ## Art. 32 § 3
 <!-- {"label":"Art. 32 § 3","id":"NOR40047042","since":"2005-01-01"} -->
