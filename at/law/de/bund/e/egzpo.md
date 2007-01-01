@@ -114,7 +114,7 @@ Die Wirksamkeit der Börsenschiedsgerichte kann in dem Börsenstatut in der Rich
 Die Zuständigkeit des Schiedsgerichtes erstreckt sich auch auf die Streitigkeiten zwischen den Parteien und dem Handelsmakler.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR40073568","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+<!-- {"label":"Art. 14","id":"NOR40073569","since":"2007-01-01","amended_by":"BGBl. I Nr. 7/2006"} -->
 
 **Artikel XIV.**
 Die Wirksamkeit der Börsenschiedsgerichte kann in dem Börsenstatut ferner in der Richtung erweitert werden, daß dem Börsenschiedsgericht nach Streitigkeiten aus Warengeschäften, die außerhalb der Börse geschlossen wurden, unterworfen werden, jedoch lediglich unter den nachstehenden Voraussetzungen:
@@ -127,12 +127,12 @@ Falls eine der Parteien den landwirtschaftlichen Berufskreisen angehört, hat da
 Das Börsenstatut kann bestimmen, daß die im Absatz 1, Z 1, und im Absatz 3 enthaltenen Beschränkungen auf Ausländer keine Anwendung finden. Zum Statut kann ferner festgesetzt werden, daß Ausländer, auch wenn sie nicht protokollierte Kaufleute und nicht Mitglieder oder Besucher einer Börse sind, dem Börsenschiedsgericht im Sinne des Absatzes 1, Z 3, schon durch die Annahme eines Schlußbriefes unterworfen werden.
 
 ## Art. 14a
-<!-- {"label":"Art. 14a","id":"NOR12020088","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
+<!-- {"label":"Art. 14a","id":"NOR40070373","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Artikel XIVa.**
-Das Börsenstatut kann weiters bestimmen, daß unter den im Artikel XIV, Absatz 1, Z 1 und 2, aufgestellten Voraussetzungen protokollierte Kaufleute, Mitglieder oder Besucher einer Börse aus Geschäften, die zwischen ihnen an oder außerhalb der Börse durch Vermittlung einer zur Ausübung der Vermittlertätigkeit an dieser Börse von der Börseleitung legitimierten Person zustande kommen, dem Schiedsgerichte schon dann unterworfen werden, wenn beide Streitteile vom Vermittler unterfertigte Schlußbriefe erhalten haben, welche die Bestimmung enthalten, daß Rechtsstreitigkeiten aus dem Geschäfte vom Börsenschiedsgerichte zu entscheiden sind. Die Zuständigkeit des Schiedsgerichtes tritt jedoch nicht ein, wenn die Unterwerfung unter das Börsenschiedsgericht vor oder bei Erteilung des Auftrages an den Vermittler ausdrücklich ausgeschlossen wurde.
+Das Börsenstatut kann weiters bestimmen, daß unter den im Artikel XIV, Absatz 1, Z 1 und 2, aufgestellten Voraussetzungen protokollierte Unternehmer, Mitglieder oder Besucher einer Börse aus Geschäften, die zwischen ihnen an oder außerhalb der Börse durch Vermittlung einer zur Ausübung der Vermittlertätigkeit an dieser Börse von der Börseleitung legitimierten Person zustande kommen, dem Schiedsgerichte schon dann unterworfen werden, wenn beide Streitteile vom Vermittler unterfertigte Schlußbriefe erhalten haben, welche die Bestimmung enthalten, daß Rechtsstreitigkeiten aus dem Geschäfte vom Börsenschiedsgerichte zu entscheiden sind. Die Zuständigkeit des Schiedsgerichtes tritt jedoch nicht ein, wenn die Unterwerfung unter das Börsenschiedsgericht vor oder bei Erteilung des Auftrages an den Vermittler ausdrücklich ausgeschlossen wurde.
 Die Zuständigkeit des Schiedsgerichtes erstreckt sich auch auf die Streitigkeiten zwischen den Parteien und dem Vermittler.
-Das Börsenstatut kann festsetzen, daß die Vorschriften der vorhergehenden Absätze auf Ausländer auch dann Anwendung finden, wenn sie nicht protokollierte Kaufleute und nicht Mitglieder oder Besucher einer Börse sind.
+Das Börsenstatut kann festsetzen, daß die Vorschriften der vorhergehenden Absätze auf Ausländer auch dann Anwendung finden, wenn sie nicht protokollierte Unternehmer und nicht Mitglieder oder Besucher einer Börse sind.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12040415","since":"1998-04-03","amended_by":"BGBl. I Nr. 11/1998"} -->
