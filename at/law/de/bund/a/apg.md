@@ -49,7 +49,7 @@ versicherten Personen.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40071305","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40088332","since":"2007-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **ABSCHNITT 2**
 **Leistungen**
@@ -148,10 +148,10 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 - 2. der Gesamtgutschrift des dem betreffenden Kalenderjahr vorangegangenen Kalenderjahres, die mit der Aufwertungszahl (§ 108a ASVG) des dem betreffenden Kalenderjahr nachfolgenden Kalenderjahres zu vervielfachen ist; die Aufwertungszahlen für Kalenderjahre vor dem Jahr 2005 sind in der Anlage 2 zu diesem Bundesgesetz festgelegt. In dem Kalenderjahr, in das der Stichtag fällt, hat keine Aufwertung der Gesamtgutschrift des vorangegangenen Kalenderjahres zu erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40060237","since":"2005-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40085961","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
 
 **Kontomitteilung**
-§ 13. (1) Auf Verlangen der versicherten Person hat der zuständige Pensionsversicherungsträger erstmals im Jahr 2007 aus den jeweils für ein Kalenderjahr (vorläufig) kontenmäßig erfassten Daten rechtsunverbindlich Folgendes mitzuteilen:
+§ 13. (1) Auf Verlangen der versicherten Person hat der zuständige Pensionsversicherungsträger erstmals im Jahr 2008 aus den jeweils für ein Kalenderjahr (vorläufig) kontenmäßig erfassten Daten rechtsunverbindlich Folgendes mitzuteilen:
 - 1. die Beitragsgrundlagen des betreffenden Kalenderjahres;
 - 2. die von und für die versicherte Person für das betreffende Kalenderjahr entrichteten Beiträge;
 - 3. die im betreffenden Kalenderjahr erworbene Teilgutschrift;
@@ -168,7 +168,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (3) Die Übertragung der Teilgutschrift ist längstens bis zur Vollendung des 7. Lebensjahres des Kindes bei jenem Pensionsversicherungsträger zu beantragen, dem die antragstellende Person leistungszugehörig ist. Dem Antrag muss eine Vereinbarung der Eltern (Stiefeltern, Wahleltern, Pflegeeltern) über die Übertragung zugrunde liegen. Ein Widerruf der Übertragung ist unzulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40120611","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40120610","since":"2007-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT 4**
 **Parallelrechnung**
