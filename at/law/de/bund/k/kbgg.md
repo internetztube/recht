@@ -50,11 +50,12 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (2) Werden die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so beträgt das Kinderbetreuungsgeld ab dem 21. Lebensmonat des Kindes 7,27 Euro täglich.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40042975","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2003"} -->
+<!-- {"label":"§ 3a","id":"NOR40078537","since":"2007-01-01","amended_by":"BGBl. I Nr. 97/2006"} -->
 
 **Mehrlingsgeburten**
 § 3a. (1) Bei Mehrlingsgeburten erhöht sich das Kinderbetreuungsgeld für das zweite und jedes weitere Kind um 50 vH des Betrages gemäß § 3 Abs. 1.
-(2) Werden für das zweite oder weitere Mehrlingskind die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so reduziert sich der Zuschlag für dieses Mehrlingskind gemäß Abs. 1 ab dem 21. Lebensmonat dieses Kindes um 50 vH.
+(2) Bei einem neuen Anspruch auf Kinderbetreuungsgeld für ein weiteres Kind gebührt unbeschadet des § 5 Abs. 5 der Zuschlag nach Abs. 1 bis maximal zur Vollendung des 36. Lebensmonates des Mehrlingskindes weiter.
+(3) Werden für das zweite oder weitere Mehrlingskind die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so reduziert sich der Zuschlag für dieses Mehrlingskind gemäß Abs. 1 ab dem 21. Lebensmonat dieses Kindes um 50 vH.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40021455","since":"2002-01-01"} -->
