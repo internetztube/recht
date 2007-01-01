@@ -1,0 +1,45 @@
+---
+title: "Firmenbuch-Rückerfassungs-Verordnung"
+short: "FBR-V"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 492/2006"
+source_id: "20005177"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Firmenbuch-Rückerfassungs-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40085808","since":"2007-01-01"} -->
+
+**Verlangen auf Einsicht in elektronischer Form**
+§ 1. Das Verlangen auf Einsicht in elektronischer Form gemäß § 43 Abs. 4 dritter und vierter Satz des Firmenbuchgesetzes ist an das zuständige Firmenbuchgericht zu richten, und zwar entweder im elektronischen Rechtsverkehr oder mit E-Mail an die auf der Website „www.edikte.justiz.gv.at“ veröffentlichte E-Mail-Adresse des Gerichts. Die Urkunde, deren Einsicht begehrt wird, ist im Einsichtsverlangen nach Firmenbuchnummer, Rechtsträger und Art bestimmt zu bezeichnen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40085809","since":"2007-01-01"} -->
+
+**Gebühren**
+§ 2. (1) Der Antragsteller hat für die Aufnahme in die Datenbank des Firmenbuchs (Rückerfassung) eine Justizverwaltungsgebühr von 15 Euro je Urkunde zu entrichten.
+(2) Wird das Einsichtsverlangen im elektronischen Rechtsverkehr gestellt, so ist die Gebühr durch Abbuchung und Einziehung zu entrichten.
+(3) Wird das Einsichtsverlangen mit E-Mail gestellt, so ist die Gebühr durch Einzahlung oder Überweisung auf das Postscheck(Sonder) konto des zuständigen Firmenbuchgerichts zu entrichten; auf dem Einzahlungsbeleg oder Erlagschein ist der Vermerk „Rückerfassung“ anzubringen und die Firmenbuchnummer anzugeben. Der Antragsteller hat in seinem E-Mail das Datum der Einzahlung oder Überweisung bekannt zu geben. Enthält das E-Mail des Antragstellers keinen Hinweis auf eine bereits geschehene Gebührenentrichtung oder stellt sich heraus, dass die Gebühr trotz einer solchen Angabe nicht eingezahlt oder überwiesen wurde, so hat das Gericht dem Antragsteller mit einem an dessen Absendeadresse gerichteten E-Mail die Höhe der Gebühr und die vorgesehene Art der Gebührenentrichtung bekannt zu geben und darauf hinzuweisen, dass die Urkunde erst nach Entrichtung der Gebühr in die Datenbank des Firmenbuchs aufgenommen wird (§ 43 Abs. 4 sechster Satz des Firmenbuchgesetzes).
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40085810","since":"2007-01-01"} -->
+
+**Aufnahme in die Datenbank und Verständigung**
+§ 3. Nach Entrichtung der Gebühr hat das Gericht die Urkunde in die Datenbank des Firmenbuchs aufzunehmen und den Antragsteller darüber im elektronischen Rechtsverkehr beziehungsweise mit E-Mail zu verständigen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40085811","since":"2007-01-01"} -->
+
+**Verhältnis zur ERV 2006**
+§ 4. Soweit Anträge nach dieser Verordnung mit E-Mail gestellt und Erledigungen nach dieser Verordnung mit E-Mail übermittelt werden, ist die Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr (ERV 2006), BGBl. II Nr. 481/2005, darauf nicht anzuwenden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40085812","since":"2007-01-01"} -->
+
+**In-Kraft-Treten**
+§ 5. Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
