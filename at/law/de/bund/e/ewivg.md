@@ -13,13 +13,12 @@ language_status: "official"
 # EWIV-Ausführungsgesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12086700","since":"1995-10-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40070297","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Artikel I
-EWIV-Ausführungsgesetz
-Anzuwendende Bestimmungen
-§ 1. (1) Für eine Europäische wirtschaftliche Interessenvereinigung (EWIV) mit Sitz im Inland gilt die - in der Anlage wiedergegebene - Verordnung (EWG) Nr. 2137/85 des Rates vom 25. Juli 1985 über die Schaffung einer Europäischen wirtschaftlichen Interessenvereinigung ABl. Nr. L 199, im folgenden EWIV-Verordnung genannt. Soweit die EWIV-Verordnung keine Regelung enthält, sind auf eine solche Vereinigung die folgenden Bestimmungen, ergänzend die für eine offene Handelsgesellschaft geltenden Bestimmungen anzuwenden.
-(2) Die Vereinigung ist ohne Rücksicht auf den Gegenstand ihres Unternehmens eine Handelsgesellschaft im Sinn des Handelsgesetzbuchs und Vollkaufmann.
+**Artikel I**
+**EWIV-Ausführungsgesetz**
+**Anzuwendende Bestimmungen**
+§ 1. Für eine Europäische wirtschaftliche Interessenvereinigung (EWIV) mit Sitz im Inland gilt die – in der Anlage wiedergegebene – Verordnung (EWG) Nr. 2137/85 des Rates vom 25. Juli 1985 über die Schaffung einer Europäischen wirtschaftlichen Interessenvereinigung ABl. Nr. L 199, im folgenden EWIV-Verordnung genannt. Soweit die EWIV-Verordnung keine Regelung enthält, sind auf eine solche Vereinigung die folgenden Bestimmungen, ergänzend die für eine offene Gesellschaft geltenden Bestimmungen anzuwenden.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12086701","since":"1995-10-01"} -->
@@ -52,18 +51,17 @@ Anzuwendende Bestimmungen
 (2) Bei der Eintragung nach Abs. 1 Z 2 und 3 genügt die Bezugnahme auf die beim Firmenbuchgericht eingereichten Urkunden. Im Fall der Z 3 ist zusätzlich auch der geplante neue Sitz der Vereinigung einzutragen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40053039","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40070299","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Bekanntmachungen
+**Bekanntmachungen**
 § 4. (1) In die Veröffentlichung der Eintragungen ist auch der im Gründungsvertrag angeführte Unternehmensgegenstand aufzunehmen.
-(2) Das Gericht hat die nach Art. 11 der EWIV-Verordnung zu veröffentlichenden Angaben binnen eines Monats nach der Bekanntmachung in der Ediktsdatei (§ 10 Abs. 1 HGB) dem Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften mitzuteilen.
+(2) Das Gericht hat die nach Art. 11 der EWIV-Verordnung zu veröffentlichenden Angaben binnen eines Monats nach der Bekanntmachung in der Ediktsdatei (§ 10 Abs. 1 UGB) dem Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften mitzuteilen.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12086704","since":"1995-10-01"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40070298","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Firma
-§ 5. (1) Die Firma muß von dem Gegenstand der Vereinigung entlehnt sein oder die Namen aller Mitglieder oder wenigstens eines derselben enthalten. Die Namen anderer Personen als der Mitglieder dürfen in die Firma nicht aufgenommen werden.
-(2) Die Firma der Vereinigung muß in allen Fällen die Bezeichnung „Europäische wirtschaftliche Interessenvereinigung'' oder die Abkürzung „EWIV'' enthalten.
+**Firma**
+§ 5. Die Firma der Vereinigung muß in allen Fällen die Bezeichnung „Europäische wirtschaftliche Interessenvereinigung“ oder die Abkürzung „EWIV“ enthalten.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12086705","since":"1995-10-01"} -->
@@ -74,10 +72,10 @@ Firma
 (3) Die Ansprüche nach Abs. 2 verjähren in fünf Jahren.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12087767","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40070300","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Pflicht zur Aufstellung des Jahresabschlusses
-§ 7. Die Geschäftsführer haben für die ordnungsmäßige Buchführung der Vereinigung zu sorgen und den Jahresabschluß aufzustellen. § 221 Abs. 5 HGB ist nicht anzuwenden.
+**Pflicht zur Aufstellung des Jahresabschlusses**
+§ 7. Die Geschäftsführer haben für die ordnungsmäßige Buchführung der Vereinigung zu sorgen und den Jahresabschluß aufzustellen. § 221 Abs. 5 UGB ist nicht anzuwenden.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12086707","since":"1995-10-01"} -->
@@ -93,10 +91,10 @@ Pflicht zur Aufstellung des Jahresabschlusses
 §9. Wird über das Vermögen eines Mitglieds der Konkurs eröffnet, so scheidet dieses mit dem Zeitpunkt der Eröffnung des Konkurses aus der Vereinigung aus. Der Gründungsvertrag oder ein einstimmiger Beschluß der Mitglieder kann etwas anderes vorsehen.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR12086709","since":"1995-10-01"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40070302","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Kündigung durch den Privatgläubiger
-§ 10. Kündigt ein Privatgläubiger eines Mitglieds die Vereinigung nach § 135 HGB, so scheidet das Mitglied mit dem Ende des Geschäftsjahrs aus der Vereinigung aus.
+**Kündigung durch den Privatgläubiger**
+§ 10. Kündigt ein Privatgläubiger eines Mitglieds die Vereinigung nach § 135 UGB, so scheidet das Mitglied mit dem Ende des Geschäftsjahrs aus der Vereinigung aus.
 
 ## Art. 1 § 11
 <!-- {"label":"Art. 1 § 11","id":"NOR12086710","since":"1995-10-01"} -->
@@ -118,10 +116,10 @@ Kündigung durch den Privatgläubiger
 § 13. Über Angelegenheiten, die nach der EWIV-Verordnung oder nach diesem Bundesgesetz dem Gericht zugewiesen sind, verhandelt und entscheidet, sofern es sich nicht um bürgerliche Rechtsstreitigkeiten handelt, die dem Prozeßgericht zugewiesen sind, der für den Sitz der Vereinigung zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
 ## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR12086713","since":"1995-10-01"} -->
+<!-- {"label":"Art. 1 § 14","id":"NOR40070301","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Zwangsstrafen
-§ 14. Die Geschäftsführer oder die Abwickler sind zur Befolgung des Art. 25 der EWIV-Verordnung vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten. § 283 Abs. 2 HGB ist anzuwenden.
+**Zwangsstrafen**
+§ 14. Die Geschäftsführer oder die Abwickler sind zur Befolgung des Art. 25 der EWIV-Verordnung vom Gericht durch Zwangsstrafen bis zu 3.600 Euro anzuhalten. § 283 Abs. 2 UGB ist anzuwenden.
 
 ## Art. 1 § 15
 <!-- {"label":"Art. 1 § 15","id":"NOR12086714","since":"1995-10-01"} -->
