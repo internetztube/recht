@@ -1386,22 +1386,22 @@ Ergänzungszulage
 Dienstzulage
 § 44. Eine ruhegenußfähige Dienstzulage gebührt folgenden Staatsanwälten im nachgenannten Ausmaß:
 1. Leiter einer staatsanwaltschaftlichen Gruppe
-(Gruppenleiter) .................................... 224,8 €,
+(Gruppenleiter) .................................... 230,1 €,
 2. Erster Stellvertreter des Leiters einer
-Staatsanwaltschaft ................................. 283,0 €,
+Staatsanwaltschaft ................................. 289,7 €,
 3. Leiter einer Staatsanwaltschaft, der nicht unter
-Z 4 oder 5 angeführt ist, .......................... 591,1 €,
+Z 4 oder 5 angeführt ist, .......................... 605,0 €,
 4. a) Leiter einer Staatsanwaltschaft am Sitz eines
 Oberlandesgerichtes, soweit er nicht unter Z 5
 angeführt ist,
 b) Leiter der Staatsanwaltschaft Klagenfurt
-c) Leiter der Staatsanwaltschaft Salzburg .......... 782,6 €,
-5. Leiter der Staatsanwaltschaft Wien ................. 974,1 €,
+c) Leiter der Staatsanwaltschaft Salzburg .......... 801,0 €,
+5. Leiter der Staatsanwaltschaft Wien ................. 997,0 €,
 6. Erster Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft ............................. 716,1 €,
-7. Leiter einer Oberstaatsanwaltschaft ................ 91,7 €,
+Oberstaatsanwaltschaft ............................. 732,9 €,
+7. Leiter einer Oberstaatsanwaltschaft ................ 93,9 €,
 8. Erster Stellvertreter des Leiters der
-Generalprokuratur .................................. 258,3 €.
+Generalprokuratur .................................. 264,4 €.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40020246","since":"2002-01-01"} -->
@@ -5272,29 +5272,29 @@ Erster Stellvertreter des Leiters der
 Generalprokuratur
 (2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 Es beträgt:
-____________________________________________________
-in der in der Gehaltsgruppe
-Gehalts- ______________________________________
-stufe I II III
-______________________________________
+_________________________________________________
+in der Gehaltsgruppe
+in der ____________________________________
+Gehalts- I II III
+stufe ____________________________________
 Euro
-____________________________________________________
-1 2130,5 -- --
-2 2353,8 -- --
-3 2577,5 -- --
-4 2800,7 -- --
-5 3024,2 -- --
-6 3247,9 -- --
-7 3471,6 -- --
-8 3618,2 3805,7 --
-9 3830,5 4029,1 4081,3
-10 4043,1 4252,6 4304,7
-11 4256,0 4476,1 4752,0
-12 4468,4 4699,8 5422,5
-13 4680,8 4922,9 5645,9
-14 4904,3 5369,9 5869,6
-15 5127,9 5816,8 6092,9
-16 5351,5 6040,5 6316,5
+_________________________________________________
+1 2180,6 -- --
+2 2409,1 -- --
+3 2638,1 -- --
+4 2866,5 -- --
+5 3095,3 -- --
+6 3324,2 -- --
+7 3553,2 -- --
+8 3703,2 3895,1 --
+9 3920,5 4123,8 4177,2
+10 4138,1 4352,5 4405,9
+11 4356,0 4581,3 4863,7
+12 4573,4 4810,2 5549,9
+13 4790,8 5038,6 5778,6
+14 5019,6 5496,1 6007,5
+15 5248,4 5953,5 6236,1
+16 5477,3 6182,5 6464,9
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 anzuwenden.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs.4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
@@ -5306,7 +5306,7 @@ ____________________________________________________
 <!-- {"label":"§ 159","id":"NOR40085769","since":"2007-01-01"} -->
 
 Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
-§ 159. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 341,2 €. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+§ 159. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 349,2 €. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR40031201","since":"2001-07-01"} -->
@@ -5355,18 +5355,18 @@ Leistungsstrukturzulage für bestimmte Staatsanwälte der
 Gehaltsgruppen I und II
 § 161. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
 1. den Staatsanwälten der Gehaltsgruppe I
-in den Gehaltsstufen 6 bis 10 ........................ 104,0 €,
-in der Gehaltsstufe 11 ............................... 95,8 €,
-in der Gehaltsstufe 12 ............................... 87,4 €,
-in der Gehaltsstufe 13 ............................... 79,2 €,
-in der Gehaltsstufe 14 ............................... 70,9 €,
-in der Gehaltsstufe 15 ............................... 62,5 €,
-in der Gehaltsstufe 16 ............................... 54,0 €,
+in den Gehaltsstufen 6 bis 10 .................... 106,4 €,
+in der Gehaltsstufe 11 ........................... 98,1 €,
+in der Gehaltsstufe 12 ........................... 89,5 €,
+in der Gehaltsstufe 13 ........................... 81,1 €,
+in der Gehaltsstufe 14 ........................... 72,6 €,
+in der Gehaltsstufe 15 ........................... 64,0 €,
+in der Gehaltsstufe 16 ........................... 55,3 €,
 2. den Staatsanwälten der Gehaltsgruppe II
-in den Gehaltsstufen 10 bis 13 ....................... 74,9 €,
-in der Gehaltsstufe 14 ............................... 66,8 €,
-in der Gehaltsstufe 15 ............................... 58,3 €,
-in der Gehaltsstufe 16 ............................... 50,0 €.
+in den Gehaltsstufen 10 bis 13 ................... 76,7 €,
+in der Gehaltsstufe 14 ........................... 68,4 €,
+in der Gehaltsstufe 15 ........................... 59,7 €,
+in der Gehaltsstufe 16 ........................... 51,2 €.
 (2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 162
