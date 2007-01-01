@@ -2667,18 +2667,21 @@ Ergänzungszulage für bestimmte vorübergehende Verwendungen
 § 77a. (1) Dem Beamten des Exekutivdienstes gebührt eine ruhegenussfähige Ergänzungszulage, wenn
 - 1. er
   - a) gemäß § 145b Abs. 8 BDG 1979 in Verbindung mit § 145b Abs. 9 erster Satz BDG 1979 mit einer in diesen Bestimmungen angeführten Funktion betraut ist oder
-  - b) für einen sechs Monate überschreitenden Zeitraum mit einer Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 145b Abs. 8 BDG 1979 betraut zu sein, und
-- 2. ihm für den Fall einer dauernden Betrauung mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug des Beamten übersteigt.
+  - b) für einen sechs Monate überschreitenden Zeitraum mit einer Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 145d Abs. 1 oder § 145b Abs. 8 BDG 1979 betraut zu sein, und
+- 2. ihm für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 145d Abs. 1 BDG 1979 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug des Beamten übersteigt.
 (1a) Voraussetzung für eine Ergänzungszulage nach Abs. 1 ist, dass der Inhalt des Arbeitsplatzes, mit dem der Beamte gemäß Abs. 1 betraut ist, gleich geblieben ist. Ist die Identität dieses Arbeitsplatzes auf Grund von inhaltlichen Änderungen nicht mehr gegeben oder ist der Beamte mit einem neu eingerichteten Arbeitsplatz gemäß Abs. 1 betraut, gebührt eine Ergänzungszulage nach Abs. 1 nur unter der Bedingung, dass der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler ein Bewertungsverfahren nach den Kriterien des § 143 BDG 1979 durchgeführt hat. Dies gilt insbesondere für Projektarbeitsplätze, die zusätzlich folgende Kriterien erfüllen müssen:
 - 1. die Projektdauer beträgt mindestens sechs Monate und maximal zwei Jahre; in begründeten Ausnahmefällen ist das Überschreiten der Höchstdauer um bis zu sechs Monate möglich, und
 - 2. mit den Qualitäten des Stellenplanes kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
-- 1. wenn dem Beamten des Exekutivdienstes, dem eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
+- 1. wenn dem Beamten des Exekutivdienstes im Fall einer Betrauung gemäß § 145d Abs. 1 BDG 1979 ein Fixgehalt gebührte, in der Höhe des Unterschiedes zwischen
+  - a) seinem Monatsbezug - mit Ausnahme der Kinderzulage – sowie der Vergütungen nach § 82 bis § 83 und
+  - b) dem jeweiligen Fixgehalt,“
+- 2. wenn dem Beamten des Exekutivdienstes, dem eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
   - a) seiner Funktionszulage und
   - b) der jeweiligen höheren Funktionszulage,
 abzüglich einer allfälligen Ergänzungszulage nach § 77,
-- 2. wenn dem Beamten des Exekutivdienstes, dem keine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine Funktionszulage gebühren würde, in der Höhe dieser Funktionszulage abzüglich einer allfälligen Ergänzungszulage nach § 77.
-(3) Ist eine im Abs. 1 angeführte Verwendung einer der Funktionsgruppen 8 bis 11 der Verwendungsgruppe E 1 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen des Beamten des Exekutivdienstes in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 74 Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
+- 3. wenn dem Beamten des Exekutivdienstes, der sich nicht in der Ausbildungsphase befindet und dem weder ein Fixgehalt noch eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine Funktionszulage gebühren würde, in der Höhe dieser Funktionszulage abzüglich einer allfälligen Ergänzungszulage nach § 77.
+(3) Ist eine im Abs. 1 angeführte Verwendung einer der Funktionsgruppen 8 bis 12 der Verwendungsgruppe E 1 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen des Beamten des Exekutivdienstes in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 74 Abs. 4 letzter Satz oder gemäß § 74a Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40115357","since":"2005-07-01","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -3512,8 +3515,8 @@ medizinisch-technische Oberassistenten) .......... 294,3 €.
 
 Vergütung für Beamte des Krankenpflegedienstes
 § 112. (1) Den Beamten des Krankenpflegedienstes gebührt für die mit ihrer Dienstleistung verbundenen besonderen Belastungen eine monatliche Vergütung. Diese Vergütung beträgt
-- 1. 134,9 € in den Gehaltsstufen 1 bis 7 und im ersten Jahr in der Gehaltsstufe 8,
-- 2. 153,6 € im zweiten Jahr in der Gehaltsstufe 8 und in den höheren Gehaltsstufen.
+- 1. 138,1 € in den Gehaltsstufen 1 bis 7 und im ersten Jahr in der Gehaltsstufe 8,
+- 2. 157,2 € im zweiten Jahr in der Gehaltsstufe 8 und in den höheren Gehaltsstufen.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte den Dienst wieder antritt. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
 (3a) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
@@ -3521,7 +3524,7 @@ Vergütung für Beamte des Krankenpflegedienstes
 - 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
-in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
+in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend von Abs. 3a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
 
 ## § 112a
 <!-- {"label":"§ 112a","id":"NOR12117421","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
