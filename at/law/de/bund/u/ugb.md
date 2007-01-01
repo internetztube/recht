@@ -1188,7 +1188,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 
 **Unversteuerte Rücklagen**
 § 205. (1) Sonderabschreibungen von Vermögensgegenständen des Anlagevermögens, die auf Grund steuerlicher Vorschriften vorgenommen worden sind (Bewertungsreserve), und sonstige unversteuerte Rücklagen sind unter Angabe der Vorschriften, nach denen sie gebildet sind, auf der Passivseite auszuweisen. Bei Vollabschreibung geringwertiger Vermögensgegenstände des Anlagevermögens ist nur dann entsprechend diesen Bestimmungen eine Rücklage zu bilden, wenn die Abschreibung betragsmäßig von wesentlichem Umfang ist.
-(2) Die Bewertungsreserve ist insoweit aufzulösen, als die Vermögensgegenstände, für die sie gebildet wurde, aus dem Vermögen ausscheiden oder die steuerliche Wertminderung durch handelsrechtliche Abschreibungen zu ersetzen ist.
+(2) Die Bewertungsreserve ist insoweit aufzulösen, als die Vermögensgegenstände, für die sie gebildet wurde, aus dem Vermögen ausscheiden oder die steuerliche Wertminderung durch unternehmensrechtliche Abschreibungen zu ersetzen ist.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR12021930","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1426,7 +1426,7 @@ E. Rechnungsabgrenzungsposten.
 
 **Beteiligungen, verbundene Unternehmen**
 § 228. (1) Beteiligungen sind Anteile an anderen Unternehmen, die bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesen Unternehmen zu dienen. Dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht. Als Beteiligungen gelten im Zweifel Anteile an einer Kapitalgesellschaft oder an einer Genossenschaft, die insgesamt den fünften Teil des Nennkapitals dieser Gesellschaft erreichen.
-(2) Die Beteiligung als persönlich haftender Gesellschafter an einer Personengesellschaft des Handelsrechts gilt stets als Beteiligung; für andere Beteiligungen an Personengesellschaften des Handelsrechts gilt Abs. 1 sinngemäß.
+(2) Die Beteiligung als unbeschränkt haftender Gesellschafter an einer unternehmerisch tätigen eingetragenen Personengesellschaft gilt stets als Beteiligung; für andere Beteiligungen an unternehmerisch tätigen eingetragenen Personengesellschaften gilt Abs. 1 sinngemäß.
 (3) Verbundene Unternehmen im Sinne dieser Vorschriften sind solche Unternehmen, die nach den Vorschriften über die vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung) in den Konzernabschluß eines Mutterunternehmens gemäß § 244 einzubeziehen sind, das als oberstes Mutterunternehmen den am weitestgehenden Konzernabschluß gemäß §§ 244 bis 267 aufzustellen hat, auch wenn die Aufstellung unterbleibt. Dies gilt sinngemäß, wenn das oberste Mutterunternehmen seinen Sitz im Ausland hat. Tochterunternehmen, die gemäß § 249 nicht einbezogen werden, sind ebenfalls verbundene Unternehmen.
 
 ## § 229
@@ -2265,7 +2265,8 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 ## § 352
 <!-- {"label":"§ 352","id":"NOR40069964","since":"2007-01-01"} -->
 
-§ 352. Ist in diesem Gesetzbuch die Verpflichtung zur Zahlung von Zinsen ausgesprochen, so findet auf ihre Höhe, sofern nicht Besonderes festgesetzt ist, der gesetzliche Zinssatz nach den Bestimmungen des ABGB Anwendung.
+**Verzugszinsen**
+§ 352. Bei der Verzögerung der Zahlung von Geldforderungen zwischen Unternehmern aus unternehmensbezogenen Geschäften beträgt der gesetzliche Zinssatz acht Prozentpunkte über dem Basiszinssatz. Dabei ist der Basiszinssatz, der am letzten Kalendertag eines Halbjahres gilt, für das nächste Halbjahr maßgebend.
 
 ## § 353
 <!-- {"label":"§ 353","id":"NOR40069965","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->

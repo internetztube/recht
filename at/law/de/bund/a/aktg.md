@@ -2264,7 +2264,7 @@ Für den Umtausch der Geschäftsanteile gegen Aktien gilt § 67, bei Zusammenleg
 - 1. in Berichten, Darstellungen und Übersichten betreffend die Gesellschaft oder mit ihr verbundene Unternehmen, die an die Öffentlichkeit oder an die Gesellschafter gerichtet sind, wie insbesondere Jahresabschluss (Konzernabschluss) und Lagebericht (Konzernlagebericht),
 - 2. in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft,
 - 3. in Vorträgen oder Auskünften in der Hauptversammlung,
-- 4. in Auskünften, die nach § 272 HGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
+- 4. in Auskünften, die nach § 272 UGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
 - 5. in Berichten, Darstellungen und Übersichten an den Aufsichtsrat oder seinen Vorsitzenden
 die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erhebliche Umstände, auch wenn sie nur einzelne Geschäftsfälle betreffen, unrichtig wiedergibt, verschleiert oder verschweigt.
 (2) Ebenso ist zu bestrafen, wer als Mitglied des Vorstandes oder als Abwickler einen gemäß § 81 Abs. 1 angesichts einer drohenden Gefährdung der Liquidität der Gesellschaft gebotenen Sonderbericht nicht erstattet.

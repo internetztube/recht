@@ -1067,7 +1067,7 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 (Konzernlagebericht),
 - 2. in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft,
 - 3. in Vorträgen oder Auskünften in der Generalversammlung,
-- 4. in Auskünften, die nach § 272 HGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
+- 4. in Auskünften, die nach § 272 UGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
 - 5. in Berichten, Darstellungen und Übersichten an den Aufsichtsrat oder seinen Vorsitzenden
 die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erhebliche Umstände, auch wenn sie nur einzelne Geschäftsfälle betreffen, unrichtig wiedergibt, verschleiert oder verschweigt.
 (2) Ebenso ist zu bestrafen, wer
