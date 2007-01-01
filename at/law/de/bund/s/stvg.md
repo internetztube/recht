@@ -123,10 +123,10 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (5) Das Bundesministerium für Justiz hat durch Verordnung die Sprengel der Anstalten zum Vollzug von Freiheitsstrafen unter Bedachtnahme auf die Grundsätze des Strafvollzuges so festzusetzen, daß die zur Verfügung stehenden Einrichtungen am besten ausgenützt werden können.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12028170","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 10","id":"NOR40078620","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Strafvollzugsortsänderung**
-§ 10. (1) Das Bundesministerium für Justiz hat allgemein oder im Einzelfall die Zuständigkeit einer anderen als der nach § 9 zuständigen Anstalt anzuordnen,
+§ 10. (1) Die Vollzugsdirektion hat allgemein oder im Einzelfall die Zuständigkeit einer anderen als der nach § 9 zuständigen Anstalt anzuordnen,
 - 1. wenn dies unter Bedachtnahme auf die Grundsätze des Strafvollzuges (§ 20) zur besseren Ausnützung der Vollzugseinrichtungen oder aus Gründen der Sicherheit des Strafvollzuges zweckmäßig ist oder
 - 2. wenn dadurch die Wiedereingliederung des Verurteilten in die Gesellschaft gefördert wird und weder das Erfordernis einer zweckmäßigen Ausnützung der Vollzugseinrichtungen noch Gründe der Sicherheit des Strafvollzuges entgegenstehen.
 (2) Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, dürfen nur dann in Strafvollzugsanstalten vollzogen werden, wenn der Verurteilte damit einverstanden ist.
@@ -199,36 +199,40 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 § 11h. Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, und des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, jeweils in der geltenden Fassung, über die Entscheidungsdokumentation Justiz und die allgemeine Zugänglichkeit von Entscheidungen auch auf rechtskräftige Entscheidungen der Vollzugskammern, soweit sie von allgemeinem, über den Einzelfall hinausgehenden Interesse sind, sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40014471","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40078621","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Vollzugsoberbehörde**
-§ 12. (1) Für die gerichtlichen Gefangenenhäuser ist der Präsident des in Strafsachen tätigen Gerichtshofes erster Instanz, in dessen Sprengel die Gefangenenhäuser liegen, Vollzugsoberbehörde.
-(2) Der Vollzugsoberbehörde steht nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über die gerichtlichen Gefangenenhäuser zu.
+§ 12. (1) Vollzugsoberbehörde ist die Direktion für den Vollzug freiheitsentziehender Maßnahmen (Vollzugsdirektion); diese ist dem Bundesministerium für Justiz unmittelbar nachgeordnet.
+(2) Der Vollzugsdirektion obliegen die operative Durchführung des Straf- und Maßnahmenvollzuges nach den Bestimmungen dieses Bundesgesetzes einschließlich der Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen, die Planstellenbewirtschaftung und das operative Controlling. Die Vollzugsdirektion hat für den gesetzmäßigen Betrieb dieser Anstalten und, insbesondere auch durch Ziel- und Leistungsvereinbarungen mit den einzelnen Anstalten, für einen an den Vollzugszwecken und den Grundsätzen der Menschenwürde und Wiedereingliederung der Strafgefangenen und Untergebrachten orientierten, möglichst hohen Vollzugsstandard unter Bedachtnahme auf Sicherheit und Ordnung zu sorgen. Die Vollzugsdirektion führt nach Maßgabe dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und trifft die in den §§ 10 Abs. 1, 18 Abs. 8, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 84 Abs. 1, 84 Abs. 3, 91 Abs. 3, 101 Abs. 2, 134, 135 Abs. 2 sowie 161 vorgesehenen Verfügungen und Entscheidungen. Der Vollzugsdirektion ist die Bildungseinrichtung für den Straf- und Maßnahmenvollzug als eigene Organisationseinheit unterstellt.
+(3) Die personelle Ausstattung der Vollzugsdirektion hat auf die für ihre operativen Führungsaufgaben im Vollzug erforderlichen rechtlichen, exekutivdienstlichen, psychosozialen, betriebswirtschaftlichen und sonstigen Kenntnisse, Fähigkeiten und Eignungen sowie auf hinreichende Erfahrungen in der Vollzugspraxis Bedacht zu nehmen.
+(4) Auf die Ausschreibung der Funktion der Leitung der Vollzugsdirektion und der Stellvertretung der Leitung ist das Ausschreibungsgesetz 1989, BGBl. Nr. 85, anzuwenden, wobei eine Bestellung jeweils nach Einholung eines Gutachtens nach den Abschnitten II bis V von der Bundesministerin für Justiz für eine Funktionsperiode von fünf Jahren erfolgt. Dem Gutachten hat jeweils eine Ausschreibung zur allgemeinen Bewerbung durch das Bundesministerium für Justiz voranzugehen.
+(5) Auf Funktionen nach Abs. 4 sind die §§ 141 und 145d des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sowie § 68 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, ungeachtet der in den genannten Bestimmungen geforderten Mindestbewertungen anzuwenden.
+(6) Neuerliche befristete Bestellungen nach Abs. 4 sind zulässig. Abschnitt VI des Ausschreibungsgesetzes 1989, BGBl. Nr. 85, ist anzuwenden.
+(7) Die Kompetenz, fest- bzw. klarzustellen, welche Angelegenheiten der Fachaufsicht im Sinne des Abs. 2 von der Vollzugsdirektion wahrzunehmen sind, kommt der Bundesministerin für Justiz zu.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40014472","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40078622","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Oberste Vollzugsbehörde**
 § 13. (1) Oberste Vollzugsbehörde ist das Bundesministerium für Justiz.
-(2) Das Bundesministerium für Justiz hat für die Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen sowie dafür vorzusorgen, daß die Anstalten entsprechend den Bestimmungen dieses Bundesgesetzes betrieben werden können. Ihm stehen ferner nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und die Einrichtung dessen innerer Revision sowie die in den §§ 10, 18, 24, 25, 64, 69, 78, 84, 97, 101, 134 und 135 vorgesehenen Verfügungen und Entscheidungen zu.
+(2) Dem Bundesministerium für Justiz obliegen die strategische Planung und Steuerung sowie die oberste Leitung des Straf- und Maßnahmenvollzuges, das strategische Controlling, die innere Revision, die Wahrnehmung internationaler Angelegenheiten, die Grundsätze der Öffentlichkeitsarbeit sowie alle sonst der Zentralstelle eines Ressorts vorbehaltenen Aufgaben. Schließlich trifft das Bundesministerium für Justiz die in den §§ 9 Abs. 5, 11b Abs. 1, 11c Abs. 3, 11d Abs. 2, 15a Abs. 2, 18 Abs. 3, 18 Abs. 9, 25 Abs. 1, 52 Abs. 2, 69 Abs. 1, 78 Abs. 1, 97, 101 Abs. 3, 121 Abs. 5 und 179a Abs. 3 vorgesehenen Verfügungen und Entscheidungen.
 (3) Das Bundesministerium für Justiz hat in Fragen des Strafvollzugswesens, zu deren Beantwortung es besonderer Sachkunde bedarf, einen Sachverständigen zu hören.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40014473","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40078623","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Aufsicht über den Strafvollzug**
-§ 14. (1) Die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen ist von den Leitern der Anstalten zum Vollzug von Freiheitsstrafen innerhalb des Bereiches der ihnen unterstellten Einrichtungen, im übrigen, unbeschadet der Bestimmungen des Bundes-Verfassungsgesetzes in der Fassung vom Jahre 1929 über die richterliche Unabhängigkeit, innerhalb ihrer Sprengel durch die Vollzugsoberbehörden und im ganzen Bundesgebiet durch das Bundesministerium für Justiz zu überwachen.
+§ 14. (1) Die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen ist von den Leitern der Anstalten zum Vollzug innerhalb des Bereiches der ihnen unterstellten Einrichtungen und im ganzen Bundesgebiet durch die Vollzugsdirektion und das Bundesministerium für Justiz zu überwachen.
 (2) Die Vollzugsbehörden haben sich von dem gesamten Verwaltungs- und Vollzugsbetrieb in den von ihnen zu beaufsichtigenden Einrichtungen durch eigene Wahrnehmung Kenntnis zu verschaffen.
-(2a) Für die Vollzugsoberbehörde gilt Abs. 2 mit der Maßgabe sinngemäß, dass mit der Vornahme der regelmäßigen Nachschau ein Richter betraut werden kann.
-(2b) Über Missstände, die im eigenen Wirkungsbereich nicht abgestellt werden können, haben die Leiter der gerichtlichen Gefangenenhäuser der Vollzugsoberbehörde und die Leiter der Strafvollzugsanstalten sowie die Vollzugsoberbehörden dem Bundesminister für Justiz zu berichten.
-(3) Inwieweit die Vollzugskommissionen an der Aufsicht über den Vollzug mitzuwirken haben, ist im § 18 bestimmt.
+(3) Über Missstände, die im eigenen Wirkungsbereich nicht abgestellt werden können, haben die Leiter der Justizanstalten der Vollzugsdirektion und diese dem Bundesministerium für Justiz zu berichten.
+(4) Inwieweit die Vollzugskommissionen an der Aufsicht über den Vollzug mitzuwirken haben, ist in § 18 bestimmt.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12038319","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
+<!-- {"label":"§ 14a","id":"NOR40078624","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Innere Revision des Strafvollzuges**
-§ 14a. (1) Zur Sicherstellung einer gesetzmäßigen, zweckmäßigen, wirtschaftlichen und sparsamen Vollziehung hat das Bundesministerium für Justiz eine innere Revision einzurichten, die in allen Anstalten und bei den Vollzugsoberbehörden regelmäßig Untersuchungen durchzuführen hat.
-(2) Die innere Revision hat unter besonderer Bedachtnahme auf die Wahrung der Menschenwürde die Realisierung der Vollzugszwecke, die Gestaltung des Vollzuges, die Effizienz und die Funktionstüchtigkeit des Anstaltsbetriebes und der Vollzugsoberbehörden, die aufbau- und ablauforganisatorischen Gegebenheiten, die Gewährleistung der Sicherheit und Ordnung sowie das Erscheinungsbild zu untersuchen, Abweichungen von den Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen festzustellen, ihre Ursachen zu analysieren, auf Grund der Ergebnisse die untersuchte Anstalt oder Vollzugsoberbehörde zu beraten, über die Ergebnisse einen Bericht abzufassen und dabei
+§ 14a. (1) Zur Sicherstellung einer gesetzmäßigen, zweckmäßigen, wirtschaftlichen und sparsamen Vollziehung hat das Bundesministerium für Justiz eine innere Revision einzurichten, die in allen Anstalten und bei der Vollzugsdirektion regelmäßig Untersuchungen durchzuführen hat.
+(2) Die innere Revision hat unter besonderer Bedachtnahme auf die Wahrung der Menschenwürde die Realisierung der Vollzugszwecke, die Gestaltung des Vollzuges, die Effizienz und die Funktionstüchtigkeit des Anstaltsbetriebes und der Vollzugsdirektion, die aufbau- und ablauforganisatorischen Gegebenheiten, die Gewährleistung der Sicherheit und Ordnung sowie das Erscheinungsbild zu untersuchen, Abweichungen von den Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen festzustellen, ihre Ursachen zu analysieren, auf Grund der Ergebnisse die untersuchte Anstalt oder Vollzugsdirektion zu beraten, über die Ergebnisse einen Bericht abzufassen und dabei
 - 1. Empfehlungen, die sich auch auf die Wahrnehmung der Aufsicht selbst zu beziehen haben, an die Aufsichtsorgane zu richten und
 - 2. Vorschläge für eine zweckentsprechendere Aufgabenerfüllung unmittelbar an den Bundesminister für Justiz zu erstatten.
 (3) Der Bundesminister für Justiz ist ermächtigt, durch Verordnung die nähere Organisation der inneren Revision, insbesondere die Zuordnung und Ausgestaltung der Revisionseinrichtung und die Berufung und Stellung der Revisionsorgane, zu regeln.
@@ -249,10 +253,10 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (4) Die Übermittlung von Daten im Sinne des Abs. 1 durch den Dienstleister an andere Rechtsträger ist nur auf Grund eines Auftrags eines Auftraggebers (§ 11 DSG 2000) zulässig.
 
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR40007681","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 15b","id":"NOR40078625","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Datenverkehr**
-§ 15b. (1) Die Übermittlung von Daten zwischen Justizanstalten untereinander und mit dem Bundesministerium für Justiz, den Gerichten, den Staatsanwaltschaften, den Sicherheitsbehörden und den Einrichtungen der Bewährungshilfe sowie mit anderen Stellen, mit denen die Justizanstalten kraft Gesetzes Daten auszutauschen haben, hat nach Maßgabe der technischen Möglichkeiten und unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit automationsunterstützt zu erfolgen.
+§ 15b. (1) Die Übermittlung von Daten zwischen Justizanstalten untereinander und mit dem Bundesministerium für Justiz, der Vollzugsdirektion, den Gerichten, den Staatsanwaltschaften, den Sicherheitsbehörden und den Einrichtungen der Bewährungshilfe sowie mit anderen Stellen, mit denen die Justizanstalten kraft Gesetzes Daten auszutauschen haben, hat nach Maßgabe der technischen Möglichkeiten und unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit automationsunterstützt zu erfolgen.
 (2) Wird eine Person, die sich in polizeilichem Gewahrsam befindet, einer Justizanstalt überstellt (eingeliefert), dann sind von der Sicherheitsbehörde gemäß Abs. 1 alle Daten an die Justizanstalt zu übermitteln, die dort zum Vollzug benötigt werden.
 
 ## § 15c
@@ -304,7 +308,7 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos. Die Entscheidung über die Beschwerde steht dem Gerichtshofe zweiter Instanz zu.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12037084","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 18","id":"NOR40078626","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Vierter Unterabschnitt**
 **Vollzugskommission**
@@ -313,9 +317,9 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (3) Zur Vertrauensperson darf nur bestellt werden, wer fähig ist, das Amt eines Geschwornen oder Schöffen auszuüben. Vier Vertrauenspersonen, von denen mindestens zwei nicht im öffentlichen Dienst stehen dürfen und mindestens eine eine Frau sein muß, hat das Bundesministerium für Justiz auf Vorschlag des Landeshauptmannes des Bundeslandes, in dem die Kommission ihren Sitz hat, und je eine auf Vorschlag der Bundesministerien für Handel, Gewerbe und Industrie und für soziale Verwaltung zu bestellen; eine Vertrauensperson ist aus dem Verwaltungsbereich des Bundesministeriums für Justiz zu bestellen. Bei der Bestellung der Vertrauenspersonen ist besonders auf Personen Bedacht zu nehmen, die Verständnis für den Vollzug der Freiheitsstrafen erwarten lassen. Die Bestellung erstreckt sich jeweils auf fünf Jahre.
 (4) Die Kommission kann nur in Anwesenheit des Vorsitzenden und von mindestens drei weiteren Mitgliedern tätig werden.
 (5) Die Kommission hat einmal in jedem Jahr die in dem Bundesland, in dem die Kommission ihren Sitz hat, gelegenen Anstalten zum Vollzug von Freiheitsstrafen unangemeldet zu besuchen. Es steht den Kommissionen frei, darüber hinaus weitere Besuche durchzuführen. Die Anstalten haben der Kommission auf Verlangen die erforderlichen Auskünfte über die Strafgefangenen zu erteilen und Einsicht in die Vollzugsunterlagen zu gewähren.
-(6) Die Kommission hat dem Bundesministerium für Justiz alljährlich innerhalb des ersten Vierteljahres über ihre Tätigkeit im Vorjahr schriftlich zu berichten und, wenn sie es für nötig hält, Anregungen zu geben.
+(6) Die Kommission hat dem Bundesministerium für Justiz und der Vollzugsdirektion alljährlich innerhalb des ersten Vierteljahres über ihre Tätigkeit im Vorjahr schriftlich zu berichten und, wenn sie es für nötig hält, Anregungen zu geben.
 (7) Bei Wahrnehmung ihrer Aufgaben stehen die Vertrauenspersonen Beamten im Sinn des § 74 Z. 4 des Strafgesetzbuches gleich. Sie sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten, im Interesse eines Beteiligten geheimzuhaltenden Wahrnehmungen verpflichtet. Die Verletzung dieser Pflicht ist nach § 301 des Strafgesetzbuches zu bestrafen.
-(8) Die Vertrauenspersonen sind ehrenamtlich tätig. Für die Vergütung ihrer Reisekosten gelten die Bestimmungen der Reisegebührenvorschrift für Bundesbedienstete sinngemäß mit der Maßgabe, daß ihnen die Reisezulage in der Gebührenstufe 3 gebührt. Die Entscheidung über den Anspruch steht dem Bundesministerium für Justiz zu.
+(8) Die Vertrauenspersonen sind ehrenamtlich tätig. Für die Vergütung ihrer Reisekosten gelten die Bestimmungen der Reisegebührenvorschrift für Bundesbedienstete sinngemäß mit der Maßgabe, daß ihnen die Reisezulage in der Gebührenstufe 3 gebührt. Die Entscheidung über den Anspruch steht der Vollzugsdirektion zu.
 (9) Vertrauenspersonen, die ihr Amt mißbrauchen, sind vom Bundesministerium für Justiz zu entheben.
 
 ## § 19
@@ -355,12 +359,12 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (4) Die Strafgefangenen sind erforderlichenfalls über den Inhalt und auch über den Sinn jeder in Ansehung ihrer Person getroffenen oder bevorstehenden Maßnahme zu belehren und bei der Erfüllung ihrer Pflichten anzuleiten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12037086","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 24","id":"NOR40078627","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Vergünstigungen**
 § 24. (1) Einem Strafgefangenen, der erkennen läßt, daß er an der Erreichung der Zwecke des Strafvollzuges mitwirkt, sind auf sein Ansuchen geeignete Vergünstigungen zu gewähren.
 (2) Als Vergünstigungen dürfen nur solche Abweichungen von der in diesem Bundesgesetz bestimmten allgemeinen Art des Strafvollzuges gestattet werden, die die Zwecke dieses Vollzuges (§ 20) nicht beeinträchtigen, insbesondere solche, die die Vorbereitung des Strafgefangenen auf ein straffreies Leben in Freiheit fördern.
-(3) Über die Gewährung, Beschränkung und Entziehung von Vergünstigungen hat unbeschadet der Bestimmungen dieses Bundesgesetzes über das Verfahren bei Ordnungswidrigkeiten und bei Beschwerden der Anstaltsleiter zu entscheiden. Andere als die im folgenden besonders angeführten Vergünstigungen dürfen nur mit Genehmigung des Bundesministeriums für Justiz gewährt werden:
+(3) Über die Gewährung, Beschränkung und Entziehung von Vergünstigungen hat unbeschadet der Bestimmungen dieses Bundesgesetzes über das Verfahren bei Ordnungswidrigkeiten und bei Beschwerden der Anstaltsleiter zu entscheiden. Andere als die im folgenden besonders angeführten Vergünstigungen dürfen nur mit Genehmigung der Vollzugsdirektion gewährt werden:
 - 1. Tragen eigener Oberbekleidung;
 - 2. Benutzung eigener Sportgeräte und -bekleidung;
 - 3. Benutzung eigener Fernseh- oder Radioapparate sowie sonstiger technischer Geräte;
@@ -369,10 +373,10 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (4) Soweit ein Strafgefangener die ihm gewährten Vergünstigungen mißbraucht oder sonst die Voraussetzungen, unter denen sie gewährt worden sind, nachträglich wieder wegfallen, sind die Vergünstigungen zu beschränken oder zu entziehen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12028184","since":"1970-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40078628","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Hausordnung**
-§ 25. (1) Der Anstaltsleiter hat die Anordnungen über die Besuchszeiten (§ 94 Abs. 1), über das mündliche Vorbringen von Ansuchen und Beschwerden (§§ 119 und 120 Abs. 2) und andere unter Berücksichtigung der Verhältnisse der Anstalt ergehende allgemeine Anordnungen über den Vollzug, soweit sie das Verhalten der Strafgefangenen betreffen und ihrer Art nach nicht bloß vorübergehender Natur sind, in einer Hausordnung zusammenzufassen. Die Hausordnung bedarf der Genehmigung des Bundesministeriums für Justiz.
+§ 25. (1) Der Anstaltsleiter hat die Anordnungen über die Besuchszeiten (§ 94 Abs. 1), über das mündliche Vorbringen von Ansuchen und Beschwerden (§§ 119 und 120 Abs. 2) und andere unter Berücksichtigung der Verhältnisse der Anstalt ergehende allgemeine Anordnungen über den Vollzug, soweit sie das Verhalten der Strafgefangenen betreffen und ihrer Art nach nicht bloß vorübergehender Natur sind, in einer Hausordnung zusammenzufassen. Die Hausordnung bedarf der Genehmigung der Vollzugsdirektion auf der Grundlage der vom Bundesministerium für Justiz erstellten Richtlinien.
 (2) Je ein Abdruck der Hausordnung und der das Verhalten der Strafgefangenen betreffenden Bestimmungen dieses Bundesgesetzes ist in jedem Haftraum aufzulegen.
 
 ## § 26
@@ -576,9 +580,9 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (3) Bei unbefriedigender Arbeitsleistung eines Strafgefangenen, die auf Bosheit, Mutwillen oder Trägheit zurückzuführen ist, ist die Arbeitsvergütung nach vorangegangener Ermahnung in einem der Leistungsminderung entsprechenden Ausmaß zu kürzen oder zu entziehen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40023078","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 52","id":"NOR40078629","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
-Höhe der Arbeitsvergütung
+**Höhe der Arbeitsvergütung**
 § 52. (1) Die Höhe der Arbeitsvergütung beträgt für die geleistete Arbeitsstunde
 - a) für leichte Hilfsarbeiten 3,98 Euro
 - b) für schwere Hilfsarbeiten 4,48 Euro
@@ -586,7 +590,7 @@ Höhe der Arbeitsvergütung
 - d) für Facharbeiten 5,47 Euro
 - e) für Arbeiten eines Vorarbeiters 5,97 Euro.
 (2) Erhöht sich nach dem 1. Jänner 2001 bis zum 1. März eines Kalenderjahres der von der Statistik Österreich errechnete Tariflohnindex gegenüber dem Stand zum 1. März 2000 in einem Ausmaß, dass eine entsprechende Erhöhung des im Abs. 1 lit. a genannten Betrages 4 Cent beträgt, so hat der Bundesminister für Justiz durch Verordnung für das folgende Kalenderjahr die im Abs. 1 genannten Beträge entsprechend zu erhöhen.
-(3) Die Arbeitsvergütung kann statt als Zeitvergütung als Stückvergütung gewährt werden, insoweit dadurch ein Anreiz zu Mehrleistung zu erwarten ist. Die Höhe der Stückvergütung ist auf der Grundlage der Zeitvergütung nach Abs. 1 vom Anstaltsleiter mit Genehmigung des Bundesministeriums für Justiz festzusetzen.
+(3) Die Arbeitsvergütung kann statt als Zeitvergütung als Stückvergütung gewährt werden, insoweit dadurch ein Anreiz zu Mehrleistung zu erwarten ist. Die Höhe der Stückvergütung ist auf der Grundlage der Zeitvergütung nach Abs. 1 vom Anstaltsleiter mit Genehmigung der Vollzugsdirektion festzusetzen.
 (4) Zeiten, die ein Strafgefangener während seiner Arbeitszeit in therapeutischer Betreuung oder mit Gesprächen im Rahmen der sozialen Betreuung zubringt, gelten bis zu einem Höchstmaß von fünf Stunden pro Woche für die Gewährung der Arbeitsvergütung als Arbeitsstunden.
 
 ## § 53
@@ -676,11 +680,11 @@ Höhe der Arbeitsvergütung
 § 63. Die Strafgefangenen sind berechtigt, in der Freizeit in angemessenem Umfang zu zeichnen, zu malen oder sich sonst bildnerisch zu betätigen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12037109","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 64","id":"NOR40078630","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Gemeinsame Bestimmungen**
 § 64. (1) Die zur Ausübung der in den §§ 62 und 63 genannten Rechte erforderlichen Gegenstände sind auf Kosten des Strafgefangenen durch die Anstalt zu beschaffen. Hiefür dürfen Strafgefangene auch Gelder verwenden, die ihnen sonst für die Verschaffung von Leistungen im Strafvollzug nicht zur Verfügung stehen.
-(2) Die Aufzeichnungen und die Erzeugnisse der bildnerischen Betätigung des Strafgefangenen sind ihm auf sein Verlangen zu belassen, soweit nicht auf Grund bestimmter Tatsachen ein Mißbrauch zu befürchten ist oder die Ordnung im Haftraum leidet. Im übrigen sind sie unbeschadet des § 62 letzter Satz wie Verwahrnisse zu behandeln. Soweit sie sich unmittelbar auf eine vom Strafgefangenen begangene strafbare Handlung beziehen, bedarf ihre Veräußerung während der Haft der Genehmigung durch das Bundesministerium für Justiz.
+(2) Die Aufzeichnungen und die Erzeugnisse der bildnerischen Betätigung des Strafgefangenen sind ihm auf sein Verlangen zu belassen, soweit nicht auf Grund bestimmter Tatsachen ein Mißbrauch zu befürchten ist oder die Ordnung im Haftraum leidet. Im übrigen sind sie unbeschadet des § 62 letzter Satz wie Verwahrnisse zu behandeln. Soweit sie sich unmittelbar auf eine vom Strafgefangenen begangene strafbare Handlung beziehen, bedarf ihre Veräußerung während der Haft der Genehmigung durch die Vollzugsdirektion.
 (3) Abs. 1 und 2 gelten dem Sinne nach auch für die Gegenstände, die der Strafgefangene in Ausübung des im § 61 genannten Rechtes für sich oder seine Angehörigen anfertigt.
 
 ## § 65
@@ -809,11 +813,11 @@ Höhe der Arbeitsvergütung
 (4) Heilfürsorge und Versorgung nach Abs. 1 sind erforderlichenfalls auch nach der Entlassung fortzusetzen, soweit der Verletzte nicht Anspruch auf entsprechende Leistungen aus einer gesetzlichen Krankenversicherung hat. Der Verletzte ist zur fortgesetzten Heilfürsorge und Versorgung der Gebietskrankenkasse seines Wohnsitzes zuzuteilen. Zugeteilte erhalten die Heilfürsorge und Versorgung nach Art und Umfang, wie sie die Gebietskrankenkasse den bei ihr Pflichtversicherten auf Grund gesetzlicher oder satzungsmäßiger Vorschriften zu gewähren hat, Tag- und Familiengeld jedoch nur in der durch Abs. 3 festgesetzten Höhe.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12028239","since":"1970-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40078631","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Ersatzansprüche der Gebietskrankenkassen**
 § 78. (1) Der nach den Vorschriften dieses Bundesgesetzes zur Gewährung von Unfallfürsorge verpflichteten Gebietskrankenkasse werden die ihr entstandenen Kosten und der entsprechende Anteil an den Verwaltungskosten ersetzt. Der Bund kann diesen Ersatz in Pauschbeträgen gewähren. Das Bundesministerium für Justiz hat die Pauschbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung) im Einvernehmen mit dem Bundesministerium für Finanzen festzusetzen.
-(2) Die Ersatzansprüche nach Abs. 1 sind ausgeschlossen, wenn sie nicht spätestens sechs Monate nach Beendigung der Leistungen beim Bundesministerium für Justiz geltend gemacht werden.
+(2) Die Ersatzansprüche nach Abs. 1 sind ausgeschlossen, wenn sie nicht spätestens sechs Monate nach Beendigung der Leistungen bei der Vollzugsdirektion geltend gemacht werden.
 (3) Für Streitigkeiten über Ersatzansprüche gelten die Vorschriften über das Verfahren bei Streitigkeiten über Ersatzansprüche der Fürsorgeträger gemäß Abschnitt II des Fünften Teiles des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, dem Sinne nach.
 
 ## § 79
@@ -824,10 +828,10 @@ Höhe der Arbeitsvergütung
 (2) Die Vorschriften der §§ 182a, 183, 184, 205, 205a, 207, 215, 215a und 217 bis 220 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, über das Ausmaß der monatlichen Rente, die Neufeststellung der Rente, die Abfindung von Renten, die Bemessung der Versehrtenrente, die Zusatzrente für Schwerversehrte, den Kinderzuschuß, die Witwen(Witwer)rente, die Abfertigung und das Wiederaufleben der Witwen(Witwer)rente, die Eheschließung nach Eintritt des Versicherungsfalles, die Waisenrente, die Eltern- und Geschwisterrente und das Höchstausmaß der Hinterbliebenenrenten gelten dem Sinne nach.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12037114","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 80","id":"NOR40078632","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 § 80. (1) Für die aus Anlaß eines Unfalles (§ 76 Abs. 2 und 3) oder einer Krankheit (§ 76 Abs. 4) zu gewährenden Leistungen gelten die Vorschriften der §§ 85, 86, 89, 97, 98, 98a, 99, 100 Abs. 1 lit. b, 101, 102 Abs. 2 und 3, 103 Abs. 1 Z. 2 und 3 und Abs. 2, 104, 105, 106 bis 108, 110, 197, 208 bis 212 und 214 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, über das Entstehen der Leistungsansprüche, den Anfall der Leistungen, das Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt, den Wirksamkeitsbeginn von Änderungen in den Rentenansprüchen aus der Unfall- und Pensionsversicherung, die Übertragung und Verpfändung von Leistungsansprüchen, die Pfändung von Leistungsansprüchen, die Entziehung von Leistungsansprüchen, das Erlöschen von Leistungsansprüchen, die rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen, den Verfall von Leistungsansprüchen infolge Zeitablaufes, die Aufrechnung, die Auszahlung der Leistungen, die Rentensonderzahlungen, den Zahlungsempfänger, die Rückforderung zu Unrecht erbrachter Leistungen, die Bezugsberechtigung im Falle des Todes des Rentenempfängers, die sachliche Abgabenfreiheit, die Versagung der Versehrtenrente bei Zuwiderhandlung, das Ruhen der Versehrtenrente bei Anstaltspflege, die vorläufige Versehrtenrente, die Gesamtvergütung, die Entschädigung aus mehreren Versicherungsfällen, die Übergangsrente und das Übergangsgeld, das Versehrtengeld aus der Unfallversicherung und den Teilersatz der Bestattungskosten dem Sinne nach.
-(2) Die Rentenempfänger sind verpflichtet, jede Änderung in den für den Fortbestand ihrer Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes binnen zwei Wochen auch dem Bundesministerium für Justiz anzuzeigen.
+(2) Die Rentenempfänger sind verpflichtet, jede Änderung in den für den Fortbestand ihrer Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes binnen zwei Wochen auch der Vollzugsdirektion anzuzeigen.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12028242","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -849,12 +853,12 @@ Höhe der Arbeitsvergütung
 (2) Erbringt der Bund Leistungen nach diesem Bundesgesetz, die der Berechtigte auch auf Grund der Vorschriften des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, in der jeweils geltenden Fassung, hätte beanspruchen können, so kann der Bund Rückersatz nach den Vorschriften des Amtshaftungsgesetzes begehren.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12037729","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 84","id":"NOR40078633","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Verfahren**
-§ 84. (1) Über die nach diesem Bundesgesetz gebührenden Leistungen entscheidet das Bundesministerium für Justiz.
+§ 84. (1) Über die nach diesem Bundesgesetz gebührenden Leistungen entscheidet die Vollzugsdirektion.
 (2) Für das Verfahren in Angelegenheiten der Unfallfürsorge und Rentenversorgung gelten die auf die Unfallversicherung anwendbaren Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, dem Sinne nach.
-(3) Insoweit die Leistung der Unfallfürsorge den Gebietskrankenkassen übertragen ist, sind Streitigkeiten zwischen dem Verletzten und den Gebietskrankenkassen nach den im Siebenten Teil des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung für Leistungssachen (§ 354 ASVG) vorgesehenen Verfahrensbestimmungen, zu entscheiden; dieses Verfahren greift nicht Platz, wenn nur die Frage strittig ist, ob ein Unfall (§ 76 Abs. 2 und 3) oder eine Krankheit (§ 76 Abs. 4) mit der dem Verletzten zugewiesenen oder in der Freizeit auf Rechnung des Bundes oder für wohltätige Zwecke geleisteten Arbeit ursächlich zusammenhängt. Die Entscheidung darüber steht dem Bundesministerium für Justiz zu.
+(3) Insoweit die Leistung der Unfallfürsorge den Gebietskrankenkassen übertragen ist, sind Streitigkeiten zwischen dem Verletzten und den Gebietskrankenkassen nach den im Siebenten Teil des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung für Leistungssachen (§ 354 ASVG) vorgesehenen Verfahrensbestimmungen, zu entscheiden; dieses Verfahren greift nicht Platz, wenn nur die Frage strittig ist, ob ein Unfall (§ 76 Abs. 2 und 3) oder eine Krankheit (§ 76 Abs. 4) mit der dem Verletzten zugewiesenen oder in der Freizeit auf Rechnung des Bundes oder für wohltätige Zwecke geleisteten Arbeit ursächlich zusammenhängt. Die Entscheidung darüber steht der Vollzugsdirektion zu.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12037115","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -932,12 +936,12 @@ geöffnet werden. Gelesen werden dürfen solche Schreiben nur in den Fällen der
 - 2. allgemein anerkannte Vereinigungen und Einrichtungen, die sich mit der Beratung und Unterstützung von Angehörigen der Strafgefangenen und mit der Entlassenenbetreuung befassen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12037122","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 91","id":"NOR40078634","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Paket- und Geldsendungen sowie Erläge**
 § 91. (1) Pakete, die für einen Strafgefangenen einlangen, sind in seiner Gegenwart zu öffnen. Die darin enthaltenen Gegenstände sind dem Strafgefangenen auszufolgen, wenn ihm nach den Bestimmungen dieses Bundesgesetzes ihr Besitz gestattet wird. Andernfalls ist damit nach der Vorschrift des § 41 zu verfahren.
 (2) Die Strafgefangenen dürfen einmal im Vierteljahr eine Sendung von Nahrungs- und Genußmitteln im Gewicht von drei Kilogramm oder mehrere Sendungen im Gesamtgewicht von drei Kilogramm erhalten. Die Sendungen dürfen Blechkonserven, Arznei- und Heilmittel, berauschende Mittel sowie Nahrungs- und Genußmittel, die nicht ohne weitere Zubereitung genossen werden können, überhaupt nicht und Kaffee oder Kaffee-Extrakt sowie Tabakwaren nur bis zu einem Gesamtgewicht von je 250 g enthalten. Diese Sendungen können auch in Abwesenheit der Strafgefangenen geöffnet und geprüft werden.
-(3) Wenn auf Grund bestimmter Tatsachen die Gefahr besteht, daß Paketsendungen dazu mißbraucht werden, um Strafgefangenen Suchtgift oder andere Gegenstände zukommen zu lassen, von denen eine Gefahr für die Gesundheit der Strafgefangenen oder sonst für die Sicherheit und Ordnung in der Anstalt zu befürchten wäre, und die Aussonderung solcher Gegenstände nicht ohne unverhältnismäßigen Aufwand möglich ist, hat der Anstaltsleiter die betreffenden Strafgefangenen vom Empfang von Sendungen nach Abs. 2 auszuschließen. Soweit der Gefahr durch den Ausschluß einzelner Strafgefangener nicht wirksam begegnet werden kann, kann der Anstaltsleiter mit Genehmigung des Bundesministeriums für Justiz jeweils für einen bestimmten, sechs Monate nicht übersteigenden Zeitraum anordnen, daß sämtliche Strafgefangene der Anstalt oder eines Teiles der Anstalt vom Empfang von Sendungen nach Abs. 2 ausgeschlossen werden. Soweit es im Einzelfall vertretbar erscheint, kann der Anstaltsleiter jedoch Ausnahmen von einer solchen Anordnung gestatten.
+(3) Wenn auf Grund bestimmter Tatsachen die Gefahr besteht, daß Paketsendungen dazu mißbraucht werden, um Strafgefangenen Suchtgift oder andere Gegenstände zukommen zu lassen, von denen eine Gefahr für die Gesundheit der Strafgefangenen oder sonst für die Sicherheit und Ordnung in der Anstalt zu befürchten wäre, und die Aussonderung solcher Gegenstände nicht ohne unverhältnismäßigen Aufwand möglich ist, hat der Anstaltsleiter die betreffenden Strafgefangenen vom Empfang von Sendungen nach Abs. 2 auszuschließen. Soweit der Gefahr durch den Ausschluß einzelner Strafgefangener nicht wirksam begegnet werden kann, kann der Anstaltsleiter mit Genehmigung der Vollzugsdirektion jeweils für einen bestimmten, sechs Monate nicht übersteigenden Zeitraum anordnen, daß sämtliche Strafgefangene der Anstalt oder eines Teiles der Anstalt vom Empfang von Sendungen nach Abs. 2 ausgeschlossen werden. Soweit es im Einzelfall vertretbar erscheint, kann der Anstaltsleiter jedoch Ausnahmen von einer solchen Anordnung gestatten.
 (4) Strafgefangene, die vom Empfang von Sendungen nach Abs. 2 ausgeschlossen sind, die auf den Empfang solcher Sendungen im voraus verzichten oder für die keine solchen Sendungen einlangen, dürfen statt dessen jeweils Eigengeld bis zum Ausmaß von 50 vH des Höchstmaßes einer außerordentlichen Arbeitsvergütung (§ 53 Abs. 1 erster Satz) für den Bezug von Bedarfsgegenständen verwenden.
 (5) Mit Geldsendungen und Erlägen ist nach der Vorschrift des § 41 zu verfahren.
 
@@ -1032,7 +1036,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Abs. 1 gilt auch, wenn ein Strafgefangener wünscht, eine Trauung vor dem Seelsorger einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft zu erwirken.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12038321","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
+<!-- {"label":"§ 101","id":"NOR40079553","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Neunter Unterabschnitt**
 **Aufsicht**
@@ -1105,12 +1109,12 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 105a. Die Strafvollzugsbediensteten, die Strafgefangene auszuführen, zu überstellen oder außerhalb der Anstalt zu bewachen haben, sind ermächtigt, Unbeteiligte aus der unmittelbaren Umgebung eines Strafgefangenen wegzuweisen, soweit dies zum Schutz des Strafgefangenen oder zur Hintanhaltung der Behinderung einer Amtshandlung erforderlich ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12038326","since":"1997-01-01","amended_by":"BGBl. Nr. 763/1996"} -->
+<!-- {"label":"§ 106","id":"NOR40078636","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Flucht**
 § 106. (1) Ein Strafgefangener, der flüchtet, ist, soweit dies ohne Vernachlässigung der Aufsicht über andere Strafgefangene geschehen kann, unverzüglich und nachdrücklich zu verfolgen und wieder einzubringen. Die Strafvollzugsbediensteten sind ermächtigt, im Zuge der Nacheile Grundstücke und Räume zu betreten, sofern dies zur Wiedereinbringung des flüchtenden Strafgefangenen erforderlich ist, sowie Grundstücke, Räume und Kraftfahrzeuge nach dem flüchtenden Strafgefangenen zu durchsuchen, sofern auf Grund bestimmter Tatsachen anzunehmen ist, daß dieser sich dort aufhält. Für Durchsuchungen gelten die Bestimmungen der §§ 141 Abs. 3 sowie 142 Abs. 1 und 2 StPO sinngemäß. Auch beim Betreten von Grundstücken und Räumen haben die Strafvollzugsbediensteten mit Vermeidung unnötigen Aufsehens, jeder nicht unumgänglich nötigen Belästigung oder Störung betroffener Personen sowie mit möglichster Schonung ihres Rufes vorzugehen.
 (2) Kann man eines geflohenen Strafgefangenen nicht sogleich habhaft werden, so hat der Anstaltsleiter im Wege der nächsten Sicherheitsbehörde oder -dienststelle die Fahndung zu erwirken und rechtzeitig die Ausschreibung zur Festnahme zu beantragen.
-(3) Der unmittelbar aufsichtführende Strafvollzugsbedienstete hat jeden Fall einer gelungenen oder versuchten Flucht unverzüglich dem Anstaltsleiter zu melden. Dieser hat den Fall zu untersuchen. Die Untersuchung hat sich insbesondere auch darauf zu erstrecken, ob die Flucht durch ein pflichtwidriges Verhalten einer im Strafvollzug tätigen Person oder durch Mängel der Anstaltseinrichtungen begünstigt worden ist. Über Ausbrüche und aufsehenerregende Fluchtfälle sowie über solche Fluchtfälle, die durch pflichtwidriges Verhalten im Strafvollzug tätiger Personen ermöglicht worden sind, haben die Anstaltsleiter sogleich unmittelbar dem Bundesministerium für Justiz, die Leiter der gerichtlichen Gefangenenhäuser auch der Vollzugsoberbehörde zu berichten.
+(3) Der unmittelbar aufsichtführende Strafvollzugsbedienstete hat jeden Fall einer gelungenen oder versuchten Flucht unverzüglich dem Anstaltsleiter zu melden. Dieser hat den Fall zu untersuchen. Die Untersuchung hat sich insbesondere auch darauf zu erstrecken, ob die Flucht durch ein pflichtwidriges Verhalten einer im Strafvollzug tätigen Person oder durch Mängel der Anstaltseinrichtungen begünstigt worden ist. Über Ausbrüche und aufsehenerregende Fluchtfälle sowie über solche Fluchtfälle, die durch pflichtwidriges Verhalten im Strafvollzug tätiger Personen ermöglicht worden sind, haben die Anstaltsleiter sogleich unmittelbar der Vollzugsdirektion zu berichten und diese hat das Bundesministerium für Justiz zu verständigen.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40014479","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
@@ -1239,7 +1243,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 799/1993)
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40014485","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 121","id":"NOR40078637","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Verfahren bei Beschwerden**
 § 121. (1) Über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen hat der Anstaltsleiter zu entscheiden. Richtet sich die Beschwerde gegen den Anstaltsleiter oder gegen eine von ihm getroffene Entscheidung oder Anordnung und hilft er der Beschwerde nicht selbst ab, so steht die Entscheidung der Vollzugskammer zu.
@@ -1247,7 +1251,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (3) Soweit der Sachverhalt nicht genügend bekannt ist, sind vor der Erledigung Erhebungen anzustellen. Bei der Vorlage von Beschwerden hat der Anstaltsleiter einen kurzen Bericht anzuschließen, soweit sich der Sachverhalt nicht schon aus den etwa mitvorgelegten Akten ergibt. Die Vollzugskammer kann auch den Präsidenten des in Strafsachen tätigen Gerichtshofs erster Instanz, in dessen Sprengel die betroffene Anstalt gelegen ist, um Erhebungen ersuchen. Der Präsident kann die Erledigung eines solchen Ersuchens an einen anderen Richter des Gerichtshofs delegieren.
 (3a) Vor der Entscheidung ist der Beschwerdeführer zu hören, es sei denn, dass eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint, insbesondere weil der Sachverhalt bereits hinreichend geklärt scheint oder der Beschwerde insoweit zur Gänze stattgegeben wird.
 (4) Ein Beschwerdeerkenntnis hat, wenn sich die Beschwerde nicht gegen die Person des Anstaltsleiters gerichtet hat, dieser, sonst sein Stellvertreter dem Strafgefangenen zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer weiteren Beschwerde zu belehren. Auf sein Verlangen ist dem Strafgefangenen auch eine schriftliche Ausfertigung der Entscheidung zuzustellen.
-(5) Entscheidungen der Vollzugskammern unterliegen nicht der Aufhebung oder Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist einschließlich der Fälle des Art. 130 Abs. 1 lit. b des Bundes-Verfassungsgesetzes zulässig. Der Bundesminister für Justiz kann Amtsbeschwerde wegen Rechtswidrigkeit erheben.
+(5) Entscheidungen der Vollzugskammern unterliegen nicht der Aufhebung oder Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist einschließlich der Fälle des Art. 130 Abs. 1 lit. b des Bundes-Verfassungsgesetzes zulässig. Der Bundesminister für Justiz kann Amtsbeschwerde wegen Rechtswidrigkeit erheben. Die Vollzugsdirektion kann eine solche Amtsbeschwerde beim Bundesministerium für Justiz anregen.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12028284","since":"1970-01-01"} -->
@@ -1349,24 +1353,24 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (3) Die Entscheidung über den nachträglichen Aufschub steht dem Vollzugsgericht zu (§ 16 Abs. 2 Z 9).
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12028296","since":"1970-01-01"} -->
+<!-- {"label":"§ 134","id":"NOR40078638","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Zweiter Unterabschnitt**
 **Vollzugsplan**
 **Klassifizierung**
-§ 134. (1) Das Bundesministerium für Justiz hat längstens binnen sechs Wochen nach der Aufnahme zu bestimmen, in welcher Strafvollzugsanstalt, in welcher Form und nach welchen Grundsätzen innerhalb des durch die Bestimmungen dieses Bundesgesetzes geschaffenen Rahmens die Strafe im Einzelfall zu vollziehen ist.
+§ 134. (1) Die Vollzugsdirektion hat längstens binnen sechs Wochen nach der Aufnahme zu bestimmen, in welcher Strafvollzugsanstalt, in welcher Form und nach welchen Grundsätzen innerhalb des durch die Bestimmungen dieses Bundesgesetzes geschaffenen Rahmens die Strafe im Einzelfall zu vollziehen ist.
 (2) Bei der Bestimmung ist auf die Wesensart des Strafgefangenen, sein Vorleben, seine persönlichen Verhältnisse und die Beschaffenheit der Straftat, deren er schuldig erkannt worden ist, insoweit Bedacht zu nehmen, als es erforderlich ist, um die Erreichung der Zwecke des Strafvollzuges unter bestmöglicher Ausnützung der Vollzugseinrichtungen zu gewährleisten.
 (3) Zur Vorbereitung der Entscheidung ist in den Strafakt über das der Verurteilung zugrunde liegende Verfahren und, soweit die Beischaffung der sonstigen über den Verurteilten vorhandenen Strafakten und früher beim Vollzuge von Freiheitsstrafen oder mit Freiheitsentziehung verbundenen Maßnahmen der Sicherung und Besserung angelegten Personalakten zeitgerecht möglich ist, auch in diese Akten Einsicht zu nehmen. Soweit es darüber hinaus der Kenntnis weiterer Umstände des Einzelfalles bedarf, sind diese auf geeignete Weise zu erheben. Erforderlichenfalls kann auch angeordnet werden, daß der Strafgefangene zum Zwecke der Beobachtung durch sachverständige Personen vorübergehend in einer hiezu besonders eingerichteten Anstalt angehalten wird.
 (4) Ist die nähere Erforschung der Wesensart eines Strafgefangenen erforderlich, so ist er einer besonderen psychiatrischen oder psychologischen Beobachtung und Untersuchung zu unterziehen. Das hierüber erstellte Gutachten hat auch Vorschläge darüber zu enthalten, wie die Strafe vollzogen werden soll.
 (5) Vom Ergebnis der Klassifizierung sind die Leiter der zur Einleitung und Durchführung des Strafvollzuges zuständigen Anstalten zu verständigen. Der Strafgefangene ist davon insoweit in Kenntnis zu setzen, als es sich auf den unmittelbar anschließenden Strafvollzug bezieht, und in die zur Durchführung des weiteren Strafvollzuges zuständige Anstalt zu überstellen.
-(6) Erscheint es im späteren Verlaufe des Strafvollzuges unter Bedachtnahme auf die im Abs. 2 angeführten Umstände und zur Erreichung der dort genannten Zwecke erforderlich, den Strafvollzug in einer anderen Anstalt, in anderer Form oder nach anderen Grundsätzen fortzusetzen, so hat das Bundesministerium für Justiz die entsprechenden Änderungen anzuordnen. Die Abs. 3 bis 5 sind hiebei dem Sinne nach anzuwenden.
+(6) Erscheint es im späteren Verlaufe des Strafvollzuges unter Bedachtnahme auf die im Abs. 2 angeführten Umstände und zur Erreichung der dort genannten Zwecke erforderlich, den Strafvollzug in einer anderen Anstalt, in anderer Form oder nach anderen Grundsätzen fortzusetzen, so hat die Vollzugsdirektion die entsprechenden Änderungen anzuordnen. Die Abs. 3 bis 5 sind hiebei dem Sinne nach anzuwenden.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12037147","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 135","id":"NOR40078639","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Vollzugsplan**
 § 135. (1) Der Leiter der zum Strafvollzug bestimmten Anstalt hat festzulegen, wie die Strafe innerhalb des durch die Bestimmungen dieses Bundesgesetzes und das Ergebnis der Klassifizierung geschaffenen Rahmens vollzogen werden soll (Vollzugsplan). Der Vollzugsplan hat sich auf die Form des Strafvollzuges, auf die Arbeit, die erzieherische und ärztliche Betreuung, den Verkehr mit der Außenwelt und die Aufsicht zu erstrecken.
-(2) Jeder Strafgefangene hat zur Vorbereitung des Vollzugsplanes eigenhändig einen Lebenslauf zu schreiben; zu dem gleichen Zweck ist er zu hören. Wenn es zweckmäßig ist, können auch der Anstaltsarzt, der Anstaltspsychiater oder Anstaltspsychologe und andere mit der Wesensart des Strafgefangenen oder mit dem in Aussicht genommenen Vollzug vertraute Strafvollzugsbedienstete gehört werden. Hält der Anstaltsleiter eine Strafvollzugsortsänderung für zweckmäßig oder kann den im Ergebnis der Klassifizierung zum Ausdruck gebrachten Vorschlägen nicht Rechnung getragen werden, so bedarf der Vollzugsplan der Genehmigung des Bundesministeriums für Justiz.
+(2) Jeder Strafgefangene hat zur Vorbereitung des Vollzugsplanes eigenhändig einen Lebenslauf zu schreiben; zu dem gleichen Zweck ist er zu hören. Wenn es zweckmäßig ist, können auch der Anstaltsarzt, der Anstaltspsychiater oder Anstaltspsychologe und andere mit der Wesensart des Strafgefangenen oder mit dem in Aussicht genommenen Vollzug vertraute Strafvollzugsbedienstete gehört werden. Hält der Anstaltsleiter eine Strafvollzugsortsänderung für zweckmäßig oder kann den im Ergebnis der Klassifizierung zum Ausdruck gebrachten Vorschlägen nicht Rechnung getragen werden, so bedarf der Vollzugsplan der Genehmigung der Vollzugsdirektion.
 (3) Mit dem Strafgefangenen ist ein Gespräch über die für die Klassifizierung maßgebenden Erwägungen sowie über den Inhalt des Vollzugsplanes zu führen. Dies gilt für den Fall einer Strafvollzugsortsänderung dem Sinne nach.
 (4) Im übrigen gilt § 134 dem Sinne nach.
 
@@ -1532,10 +1536,10 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) In besonderen Abteilungen für gefährliche Rückfallstäter darf auch der Strafvollzug an Strafgefangenen durchgeführt werden (§ 10).
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12028324","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 161","id":"NOR40078640","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Bestimmung der Zuständigkeit**
-§ 161. Die Entscheidung darüber, in welcher von mehreren Anstalten für geistig abnorme Rechtsbrecher, für entwöhnungsbedürftige Rechtsbrecher und für gefährliche Rückfallstäter der Vollzug allgemein oder im Einzelfall durchzuführen ist, steht dem Bundesministerium für Justiz zu. Ebenso stehen die Entscheidungen darüber, ob ein Vollzug in den Fällen der §§ 158 Abs. 2, 4 und 5, 159 Abs. 1 und 2 und 160 Abs. 1 und 2 in einer der dort genannten Anstalten und in welcher davon durchzuführen ist, dem Bundesministerium für Justiz zu. § 10 Abs. 1 gilt dem Sinne nach.
+§ 161. Die Entscheidung darüber, in welcher von mehreren Anstalten für geistig abnorme Rechtsbrecher, für entwöhnungsbedürftige Rechtsbrecher und für gefährliche Rückfallstäter der Vollzug allgemein oder im Einzelfall durchzuführen ist, steht der Vollzugsdirektion zu. Ebenso stehen die Entscheidungen darüber, ob ein Vollzug in den Fällen der §§ 158 Abs. 2, 4 und 5, 159 Abs. 1 und 2 und 160 Abs. 1 und 2 in einer der dort genannten Anstalten und in welcher davon durchzuführen ist, der Vollzugsdirektion zu. § 10 Abs. 1 gilt dem Sinne nach.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12037160","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1682,7 +1686,7 @@ Verfahren
 (4) Davon, daß eine bedingte Entlassung endgültig geworden ist, ist die Sicherheitsbehörde des Aufenthaltsortes des Entlassenen zu benachrichtigen.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40078641","since":"2006-06-27","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 181","id":"NOR40079555","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **SECHSTER TEIL**
 **Schlußbestimmungen**
