@@ -47,10 +47,10 @@ language_status: "official"
 § 4. Der Unternehmer und der Handelsvertreter sind verpflichtet, dem anderen auf dessen Verlangen eine unterzeichnete Urkunde zu verschaffen, die den zu diesem Zeitpunkt gültigen Inhalt des Vertretungsvertrags wiedergibt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12036542","since":"1993-03-01"} -->
+<!-- {"label":"§ 5","id":"NOR40070334","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Pflichten des Handelsvertreters
-§ 5. Der Handelsvertreter hat sich um die Vermittlung oder den Abschluß von Geschäften zu bemühen. Er hat bei Ausübung seiner Tätigkeit das Interesse des Unternehmers mit der Sorgfalt eines ordentlichen Kaufmanns wahrzunehmen und ist insbesondere verpflichtet, ihm die erforderlichen Mitteilungen zu machen und ihn unverzüglich von jedem Geschäft in Kenntnis zu setzen, das er für ihn geschlossen hat.
+**Pflichten des Handelsvertreters**
+§ 5. Der Handelsvertreter hat sich um die Vermittlung oder den Abschluß von Geschäften zu bemühen. Er hat bei Ausübung seiner Tätigkeit das Interesse des Unternehmers mit der Sorgfalt eines ordentlichen Unternehmers wahrzunehmen und ist insbesondere verpflichtet, ihm die erforderlichen Mitteilungen zu machen und ihn unverzüglich von jedem Geschäft in Kenntnis zu setzen, das er für ihn geschlossen hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12036543","since":"1993-03-01"} -->
@@ -158,10 +158,10 @@ Pflichten des Handelsvertreters
 (3) Ist der Anspruch bei dem Unternehmer angemeldet worden, so ist die Verjährung bis zum Einlangen der schriftlichen Antwort des Unternehmers gehemmt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12036556","since":"1993-03-01"} -->
+<!-- {"label":"§ 19","id":"NOR40070335","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Zurückbehaltungsrecht
-§ 19. Dem Handelsvertreter steht unter den in den §§ 369 und 370 HGB angegebenen Voraussetzungen das kaufmännische Zurückbehaltungsrecht auch an den ihm vom Unternehmer übergebenen Mustern zu. Der § 369 Abs. 3 HGB steht der Geltendmachung des Zurückbehaltungsrechts an den Mustern nicht entgegen, wenn das Vertragsverhältnis gelöst worden ist. Doch ist der Handelsvertreter verpflichtet, die Muster ohne Verzug zurückzustellen, wenn der Unternehmer einen dem Werte der Muster oder der Höhe der Forderung entsprechenden Betrag bei Gericht erlegt oder anderweitig Sicherheit für diesen Betrag leistet.
+**Zurückbehaltungsrecht**
+§ 19. Dem Handelsvertreter steht unter den in den §§ 369 und 370 UGB angegebenen Voraussetzungen das Zurückbehaltungsrecht auch an den ihm vom Unternehmer übergebenen Mustern zu. Der § 369 Abs. 3 UGB steht der Geltendmachung des Zurückbehaltungsrechts an den Mustern nicht entgegen, wenn das Vertragsverhältnis gelöst worden ist. Doch ist der Handelsvertreter verpflichtet, die Muster ohne Verzug zurückzustellen, wenn der Unternehmer einen dem Werte der Muster oder der Höhe der Forderung entsprechenden Betrag bei Gericht erlegt oder anderweitig Sicherheit für diesen Betrag leistet.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12036557","since":"1993-03-01"} -->
@@ -273,7 +273,7 @@ Zurückbehaltungsrecht
 (2) Die Bestimmungen der §§ 4, 5 und 6 können im voraus durch Vertrag weder zum Nachteil des Handelsvertreters noch zum Nachteil des Unternehmers aufgehoben oder beschränkt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40078451","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 28","id":"NOR40078452","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 Verhältnis zu anderen Gesetzen
 § 28. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf die nach dem Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, zu beurteilenden Rechtsverhältnisse zwischen Dienstgebern und Dienstnehmern und auf die Rechtsverhältnisse der Makler im Sinne des Maklergesetzes.
