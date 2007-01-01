@@ -230,9 +230,10 @@ language_status: "official"
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40078387","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-§ 32. (1) Die Insolvenzgesetze bestimmen, inwieweit im Insolvenzverfahren ergangene Entscheidungen einzutragen sind. § 10 und § 15 sind nicht anzuwenden.
-(2) Für die Zwangsverwaltung gilt § 342 EO.
-(3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+**Eintragung der Bestellung eines Sachwalters oder eines Nachlassvertreters**
+§ 32. (1) Ist einem in das Firmenbuch eingetragenen Einzelunternehmer oder einem vertretungsbefugten Gesellschafter einer offenen Gesellschaft oder Kommanditgesellschaft ein Sachwalter nach § 273 ABGB bestellt, dessen Wirkungskreis die Führung eines Unternehmens oder die Ausübung von Gesellschafterrechten ganz oder teilweise umfasst, so ist dieser von Amts wegen in das Firmenbuch einzutragen. § 15 ist nicht anzuwenden.
+(2) Stirbt ein im Firmenbuch eingetragener Einzelunternehmer oder ein vertretungsbefugter Gesellschafter einer offenen Gesellschaft oder Kommanditgesellschaft, so ist auf Antrag einzutragen, wer berechtigt ist, die Verlassenschaft zu vertreten.
+(3) Für die nach den vorstehenden Absätzen einzutragenden Personen gilt § 31 Abs. 3 sinngemäß.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40069802","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -1019,15 +1020,20 @@ Liquidation der Gesellschaft.
 
 **Drittes Buch**
 **Rechnungslegung**
-**ERSTER ABSCHNITT**
-**Für Vollkaufleute geltende Vorschriften**
-**ERSTER TITEL**
-**Buchführung, Inventar**
-**Buchführungspflicht**
-§ 189. (1) Der Kaufmann hat Bücher zu führen und in diesen seine Handelsgeschäfte und die Lage seines Vermögens nach den Grundsätzen ordnungsmäßiger Buchführung ersichtlich zu machen. Die Buchführung muß so beschaffen sein, daß sie einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle und über die Lage des Unternehmens vermitteln kann. Die Geschäftsvorfälle müssen sich in ihrer Entstehung und Abwicklung verfolgen lassen.
-(2) Der Kaufmann hat eine Abschrift (Ablichtung oder Abdruck) der abgesendeten Handelsbriefe zurückzubehalten und diese Abschriften sowie die empfangenen Handelsbriefe geordnet aufzubewahren. Werden die Daten auf elektronischem Weg übertragen, so muß ihre Lesbarkeit in geeigneter Form gesichert sein.
-(3) Der Kaufmann kann zur ordnungsmäßigen Buchführung und zur Aufbewahrung der im Abs. 2 genannten Schriftstücke Datenträger benützen. Hiebei muß die inhaltsgleiche, vollständige und geordnete, hinsichtlich der im Abs. 2 genannten Schriftstücke auch die urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfristen (§ 212) jederzeit gewährleistet sein. Soweit solche Unterlagen nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
-(4) Für Unternehmen, die gemäß § 2 zur Eintragung ihres Unternehmens in das Firmenbuch verpflichtet sind, gelten die Vorschriften dieses Abschnittes schon von dem Zeitpunkt an, in dem diese Verpflichtung entstanden ist.
+**Erster Abschnitt**
+**Allgemeine Vorschriften**
+**Erster Titel**
+**Buchführung, Inventarerrichtung**
+**Anwendungsbereich**
+§189. (1) Soweit in der Folge nichts anderes bestimmt wird, ist das Dritte Buch anzuwenden auf:
+- 1. Kapitalgesellschaften und unternehmerisch tätige Personengesellschaften, bei denen kein unbeschränkt haftender Gesellschafter eine natürliche Person ist,
+- 2. alle anderen mit Ausnahme der in Abs.4 genannten Unternehmer, die hinsichtlich der einzelnen einheitlichen Betriebe jeweils mehr als 400.000Euro Umsatzerlöse im Geschäftsjahr erzielen.
+(2) Die Rechtsfolgen des Schwellenwertes (Abs.1 Z2) treten ein:
+- 1. ab dem zweitfolgenden Geschäftsjahr, wenn der Schwellenwert in zwei aufeinanderfolgenden Geschäftsjahren überschritten wird;
+sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgenden Geschäftsjahren nicht mehr überschritten wird;
+- 2. jedoch schon ab dem folgenden Geschäftsjahr, wenn der Schwellenwert um mindestens die Hälfte überschritten wird oder wenn bei Gesamt- oder bei Einzelrechtsnachfolge in den Betrieb oder Teilbetrieb eines Unternehmens der Rechtsvorgänger zur Rechnungslegung verpflichtet war, es sei denn, dass der Schwellenwert für den übernommenen Betrieb oder Teilbetrieb in den letzten zwei aufeinanderfolgenden Geschäftsjahren nicht erreicht wurde; sie entfallen ab dem folgenden Geschäftsjahr, wenn er bei Aufgabe eines Teilbetriebs um mindestens die Hälfte unterschritten wird.
+(3) Rechnungslegungsrechtliche Sonderbestimmungen gehen der Anwendung dieses Gesetzes vor.
+(4) Das Dritte Buch ist nicht anzuwenden auf Angehörige der freien Berufe, Land- und Forstwirte sowie Unternehmer, deren Einkünfte im Sinne des §2 Abs.4 Z2 EStG1988 im Überschuss der Einnahmen über die Werbungskosten liegen, auch wenn ihre Tätigkeit im Rahmen einer eingetragenen Personengesellschaft ausgeübt wird, es sei denn, dass es sich um eine Personengesellschaft im Sinn des Abs.1 Z1 handelt.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40069927","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
