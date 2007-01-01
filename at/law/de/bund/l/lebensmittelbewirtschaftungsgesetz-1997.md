@@ -13,12 +13,12 @@ language_status: "official"
 # Lebensmittelbewirtschaftungsgesetz 1997
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40022851","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"Art. 1","id":"NOR40078282","since":"2007-01-01","amended_by":"BGBl. I Nr. 87/2006"} -->
 
 Artikel I
 (Verfassungsbestimmung)
-(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2006 auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
-(2) Dieser Artikel tritt mit 1. Jänner 2002 in Kraft und mit Ablauf des 31. Dezember 2006 außer Kraft.
+(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Artikel II dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2016 auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
+(2) Dieser Artikel tritt mit 1. Jänner 2007 in Kraft und mit Ablauf des 31. Dezember 2016 außer Kraft.
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
