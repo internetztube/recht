@@ -2067,11 +2067,11 @@ Aus dem Umstande, dass die von einer ausländischen Behörde vorgenommene Beweis
 ## § 292
 <!-- {"label":"§ 292","id":"NOR40072247","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-Dritter Titel.
-Beweis durch Urkunden.
-Beweiskraft der Urkunden.
-§. 292.
-(1) Urkunden, welche im Geltungsgebiete dieses Gesetzes von einer öffentlichen Behörde innerhalb der Grenzen ihrer Amtsbefugnisse oder von einer mit öffentlichem Glauben versehenen Person innerhalb des ihr zugewiesenen Geschäftskreises in der vorgeschriebenen Form errichtet sind (öffentliche Urkunden), begründen vollen Beweis dessen, was darin von der Behörde amtlich verfügt oder erklärt, oder von der Behörde oder der Urkundsperson bezeugt wird. Das Gleiche gilt von den Urkunden, welche zwar außerhalb des Geltungsgebietes dieses Gesetzes, jedoch innerhalb der Grenzen ihrer Amtsbefugnisse von solchen öffentlichen Organen errichtet wurden, die einer Behörde unterstehen, welche im Geltungsgebiete dieses Gesetzes ihren Sitz hat.
+**Dritter Titel.**
+**Beweis durch Urkunden.**
+**Beweiskraft der Urkunden.**
+**§. 292.**
+(1) Urkunden, welche im Geltungsgebiete dieses Gesetzes von einer öffentlichen Behörde innerhalb der Grenzen ihrer Amtsbefugnisse oder von einer mit öffentlichem Glauben versehenen Person innerhalb des ihr zugewiesenen Geschäftskreises in der vorgeschriebenen Form auf Papier oder elektronisch errichtet sind (öffentliche Urkunden), begründen vollen Beweis dessen, was darin von der Behörde amtlich verfügt oder erklärt, oder von der Behörde oder der Urkundsperson bezeugt wird. Das Gleiche gilt von den Urkunden, welche zwar außerhalb des Geltungsgebietes dieses Gesetzes, jedoch innerhalb der Grenzen ihrer Amtsbefugnisse von solchen öffentlichen Organen errichtet wurden, die einer Behörde unterstehen, welche im Geltungsgebiete dieses Gesetzes ihren Sitz hat.
 (2) Der Beweis der Unrichtigkeit des bezeugten Vorganges oder der bezeugten Thatsache oder der unrichtigen Beurkundung ist zulässig.
 
 ## § 293
@@ -2084,8 +2084,8 @@ Beweiskraft der Urkunden.
 ## § 294
 <!-- {"label":"§ 294","id":"NOR40072248","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 294.
-Privaturkunden begründen, sofern sie von den Ausstellern unterschrieben oder mit ihrem gerichtlich oder notariell beglaubigten Handzeichen versehen sind, vollen Beweis dafür, dass die in denselben enthaltenen Erklärungen von den Ausstellern herrühren.
+**§. 294.**
+Auf Papier oder elektronisch errichtete Privaturkunden begründen, sofern sie von den Ausstellern unterschrieben oder mit ihrem gerichtlich oder notariell beglaubigten Handzeichen versehen sind, vollen Beweis dafür, dass die in denselben enthaltenen Erklärungen von den Ausstellern herrühren.
 
 ## § 296
 <!-- {"label":"§ 296","id":"NOR12020432","since":"1898-01-01"} -->
@@ -2125,9 +2125,9 @@ Hat die Partei nur eine Abschrift der Urkunde vorgelegt, so kann ihr auf Antrag 
 ## § 301
 <!-- {"label":"§ 301","id":"NOR40072249","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 301.
+**§. 301.**
 (1) Der Antrag, die Vorlage einer als Beweismittel zu benützenden Urkunde zu veranlassen, welche sich bei einer öffentlichen Behörde oder in Verwahrung eines Notars befindet und deren Ausfolgung oder Vorlage die Partei im Wege unmittelbaren Einschreitens nicht zu erlangen vermag, kann auch während der mündlichen Verhandlung gestellt werden.
-(2) Wird diesem Antrage stattgegeben, so hat der Vorsitzende die zur Herbeischaffung der Urkunde geeigneten Verfügungen zu treffen.
+(2) Wird diesem Antrag stattgegeben, so hat der Vorsitzende die zur Herbeischaffung der Urkunde oder Einsichtnahme in die Urkunde geeigneten Verfügungen zu treffen.
 
 ## § 302
 <!-- {"label":"§ 302","id":"NOR12020438","since":"1898-01-01"} -->
@@ -2251,9 +2251,9 @@ Urkunden, deren Echtheit bestritten ist oder deren Inhalt verändert sein soll, 
 ## § 317
 <!-- {"label":"§ 317","id":"NOR40072250","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-Erneuerung von Urkunden.
-§. 317.
-(1) Wird eine Privaturkunde unleserlich oder schadhaft, so kann deren Inhaber oder jeder andere Betheiligte vom Aussteller der Urkunde begehren, dass dieselbe auf Kosten des Antragstellers gerichtlich erneuert werde. Hiezu sind alle Personen zu laden, wider welche die Urkunde nach Lage der Sache zum Beweise dienen soll.
+**Erneuerung von Urkunden.**
+**§. 317.**
+(1) Wird eine auf Papier errichtete Privaturkunde unleserlich oder schadhaft, so kann deren Inhaber oder jeder andere Betheiligte vom Aussteller der Urkunde begehren, dass dieselbe auf Kosten des Antragstellers gerichtlich erneuert werde. Hiezu sind alle Personen zu laden, wider welche die Urkunde nach Lage der Sache zum Beweise dienen soll.
 (2) Im Falle der Weigerung kann der Aussteller zu solcher Erneuerung nur im Wege der Klage verhalten werden.
 
 ## § 318
