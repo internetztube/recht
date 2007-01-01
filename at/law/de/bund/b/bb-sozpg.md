@@ -235,16 +235,6 @@ ab Zustellung der Mitteilung nach § 20 Abs. 1a zustimmt. § 8a Abs. 1 zweiter S
 **Zeitlicher Geltungsbereich**
 § 22. Die §§ 20 und 21 gelten jeweils in den ersten fünf Jahren ab dem Zeitpunkt der Wirksamkeit der Ausgliederung, in deren Folge Arbeitsplätze wegen Übertragung ihrer Aufgaben an die jeweilige ausgegliederte Einrichtung aufzulassen sind. Auf vor Ablauf der jeweiligen Fünfjahresfrist angetretene Karenzurlaube nach § 20 sind die §§ 20 und 21 weiterhin anzuwenden.
 
-## § 22e
-<!-- {"label":"§ 22e","id":"NOR40072882","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
-
-**3. Unterabschnitt**
-**Karenzurlaub**
-§ 22e. Für in der Zeit vom 1. Jänner 2002 bis 31. Dezember 2006 angetretene, mindestens einjährige Karenzurlaube nach § 75 BDG 1979, § 29b VBG, § 58 LDG 1984, § 65 LLDG 1985 oder § 75 RDG gilt:
-- 1. Diese Karenzurlaube sind auf Antrag für einen Zeitraum von bis zu fünf Jahren für zeitabhängige Rechte zu berücksichtigen.
-- 2. Frühere bereits für zeitabhängige Rechte berücksichtigte Karenzurlaube sind auf das Höchstausmaß von fünf Jahren nach Z 1 anzurechnen.
-- 3. Die §§ 75a Abs. 3 BDG 1979, 29c Abs. 5 VBG, 58a Abs. 3 LDG 1984, 65a Abs. 3 LLDG 1985 und 75a Abs. 3 RDG sind anzuwenden.
-
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40024795","since":"2001-12-29","amended_by":"BGBl. I Nr. 155/2001"} -->
 
@@ -290,7 +280,7 @@ beträgt das Vorruhestandsgeld weiterhin 80% des Monatsbezuges oder Monatsentgel
 (6) An Stelle des Abs. 5 ist § 10 Abs. 4 bis zu demjenigen Monatsletzten, mit dessen Ablauf der Beamte auf Grund des § 10 Abs. 3 in der bis zum Ablauf des 31. Dezember 2003 geltenden Fassung in den Ruhestand zu versetzen gewesen wäre, weiter anzuwenden.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40072886","since":"2006-07-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 25a","id":"NOR40072888","since":"2007-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 **Versetzung in den Ruhestand**
 § 25a. (1) Ein sich am 31. Dezember 2004 in einem Karenzurlaub nach diesem Bundesgesetz befindlicher Beamter, dessen Versetzung in den Ruhestand durch § 25 Abs. 4 auf einen späteren als den sich aus seiner Erklärung oder aus § 10 Abs. 3 in der am 31. Dezember 2003 geltenden Fassung ergebenden Zeitpunkt verschoben worden ist, kann seine Versetzung in den Ruhestand gemäß § 15 in Verbindung mit § 236b, jeweils BDG 1979, auch vor dem sich aus § 10 Abs. 3 in der am 31. Dezember 2003 geltenden Fassung oder aus § 25 Abs. 4 ergebenden Zeitpunkt bewirken.
