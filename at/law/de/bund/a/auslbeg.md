@@ -598,7 +598,7 @@ mit Geldstrafe bis zu 2 400 Euro.
 (7) Wird ein Ausländer in Betriebsräumen, an Arbeitsplätzen oder auf auswärtigen Arbeitsstellen eines Unternehmens angetroffen, die im allgemeinen Betriebsfremden nicht zugänglich sind, ist das Vorliegen einer nach diesem Bundesgesetz unberechtigten Beschäftigung von der Bezirksverwaltungsbehörde ohne weiteres anzunehmen, wenn der Beschäftiger nicht glaubhaft macht, daß eine unberechtigte Beschäftigung nicht vorliegt.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40067786","since":"2006-01-01","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"§ 28a","id":"NOR40078604","since":"2007-01-01","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 **Beteiligung am Verwaltungsstrafverfahren und Bestellung von verantwortlichen Beauftragten**
 § 28a. (1) Die Abgabenbehörde hat in Verwaltungsstrafverfahren nach § 28 Abs. 1 Z 1, nach § 28 Abs. 1 Z 2 lit. c bis f dann, wenn die Übertretung die Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes durch die Abgabenbehörde betrifft, Parteistellung und ist berechtigt, Berufung gegen Bescheide sowie Einspruch gegen Strafverfügungen zu erheben. Der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen sind berechtigt, gegen Entscheidungen der Unabhängigen Verwaltungssenate in den Ländern Beschwerde an den Verwaltungsgerichtshof zu erheben. Die unabhängigen Verwaltungssenate haben Ausfertigungen solcher Bescheide unverzüglich dem Bundesministerium für Wirtschaft und Arbeit zu übermitteln.
@@ -663,9 +663,9 @@ Abgabenrechtliche Bestimmung
 (9) § 1 Abs. 2 lit. l und § 18 Abs. 12 bis 16 gelten ab dem 1. Juni 2004 sinngemäß auch für Staatsangehörige der Schweizerischen Eidgenossenschaft und für Arbeitgeber mit Betriebssitz in der Schweizerischen Eidgenossenschaft.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40067784","since":"2006-01-01","amended_by":"BGBl. I Nr. 101/2005"} -->
+<!-- {"label":"§ 32a","id":"NOR40078599","since":"2007-01-01","amended_by":"BGBl. I Nr. 85/2006"} -->
 
-Übergangsbestimmungen zur EU-Erweiterung
+**Übergangsbestimmungen zur EU-Erweiterung**
 § 32a. (1) § 1 Abs. 2 lit. l und m gilt - mit Ausnahme der Staatsangehörigen der Republik Malta und der Republik Zypern - nicht für Staatsangehörige jener Mitgliedstaaten der Europäischen Union, die am 1. Mai 2004 aufgrund des Vertrages über den Beitritt der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik zur Europäischen Union (Beitrittsvertrag), Amtsblatt der Europäischen Union Nr. L 236 vom 23. September 2003, Seite 17 und Nr. C 227 E vom 23. September 2003, der Europäischen Union beigetreten sind, es sei denn, sie sind Ehegatten, Kinder, Eltern oder Schwiegereltern eines freizügigkeitsberechtigten Staatsangehörigen eines anderen Mitgliedstaates des Europäischen Wirtschaftsraumes (EWR), der bereits vor In-Kraft-Treten des Beitrittsvertrages dem EWR angehörte, oder sie sind Ehegatten oder Kinder eines österreichischen Staatsbürgers oder eines Staatsangehörigen eines anderen EWR-Mitgliedstaates, der sein Recht auf Freizügigkeit nicht in Anspruch nimmt.
 (2) Den EU-Bürgern gemäß Abs. 1 ist vom Arbeitsmarktservice das Recht auf Zugang zum Arbeitsmarkt schriftlich zu bestätigen, wenn sie
 - 1. am Tag des Beitritts oder nach dem Beitritt rechtmäßig im Bundesgebiet beschäftigt sind und ununterbrochen mindestens zwölf Monate zum Arbeitsmarkt zugelassen waren oder
@@ -678,6 +678,7 @@ Abgabenrechtliche Bestimmung
 (7) Für die Beschäftigung von EU-Bürgern gemäß Abs. 1, die von einem Arbeitgeber mit Betriebssitz in einem nicht in Abs. 6 genannten EWR-Mitgliedstaat zur vorübergehenden Erbringung von Dienstleistungen in das Bundesgebiet entsandt werden, ist § 18 Abs. 12 anzuwenden.
 (8) Arbeitgebern, die EU-Bürger gemäß Abs. 1 als Schlüsselkräfte beschäftigen wollen, ist auf Antrag eine Beschäftigungsbewilligung zu erteilen, wenn die Voraussetzungen der §§ 2 Abs. 5, 4 Abs. 1 und 3 (mit Ausnahme der Z 7) und 4b vorliegen.
 (9) EU-Bürgern gemäß Abs. 1 sowie deren Ehegatten und Kindern erteilte Berechtigungen zur Arbeitsaufnahme bleiben – unbeschadet der Abs. 2 bis 4 – bis zum Ablauf ihrer jeweiligen Geltungsdauer gültig.
+(10) Die Abs. 1 bis 9 sind auf Staatsangehörige der Republik Bulgarien und Rumäniens und auf Arbeitgeber mit Betriebssitz in diesen Staaten ab dem jeweiligen Beitritt dieser Staaten zur Europäischen Union sinngemäß anzuwenden. Die Wartefrist von 18 Monaten gemäß Abs. 3 entfällt zwei Jahre nach dem jeweiligen Beitritt.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097780","since":"1976-01-01"} -->
