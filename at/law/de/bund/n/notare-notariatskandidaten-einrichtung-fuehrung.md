@@ -12,11 +12,6 @@ language_status: "official"
 
 # Notare, Notariatskandidaten - Einrichtung, Führung der Verzeichnisse
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR12023648","since":"1928-02-23"} -->
-
-§ 1. Jede Notariatskammer hat ein Verzeichnis der Notare und ein Verzeichnis der Notariatskandidaten ihres Sprengels in gebundenen Büchern zu führen.
-
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12023649","since":"1928-02-23"} -->
 
