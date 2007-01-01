@@ -1,0 +1,46 @@
+---
+title: "Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben"
+short: "Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 2/2007"
+source_id: "20005208"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40086153","since":"2007-01-01"} -->
+
+§1. Die Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheiten
+- 1. Österreichisches Staatsarchiv (Verordnung des Bundeskanzlers über die Bestimmung des Österreichischen Staatsarchivs als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt – ÖSTA-Flexibilisierungsverordnung, BGBl.II Nr.1/2007),
+- 2. Sicherheitsakademie (Verordnung des Bundesministers für Inneres über die Bestimmung der Sicherheitsakademie als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.610/2003),
+- 3. Bundesinstitut für Erwachsenenbildung (Verordnung der Bundesministerin für Bildung, Wissenschaft und Kultur über die Bestimmung des Bundesinstitutes für Erwachsenenbildung St. Wolfgang als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.621/2003),
+- 4. Support Unit Zentrales Melderegister (Verordnung des Bundesministers für Inneres über die Bestimmung der Support-Unit Zentrales Melderegister (ZMR) als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.20/2003)
+werden ermächtigt, in den einzelnen Finanzjahren des jeweiligen Projektzeitraumes bis 31.Dezember 2010 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr.213/1986, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.89/2006, zu leisten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40086154","since":"2007-01-01"} -->
+
+§ 2. Die Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheiten
+- 1. Justizanstalt St. Pölten (Verordnung des Bundesministers für Justiz über die Bestimmung der Justizanstalt St. Pölten als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 623/2003),
+- 2. Justizanstalt Sonnberg (Verordnung des Bundesministers für Justiz über die Bestimmung der Justizanstalt Sonnberg als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 624/2003),
+- 3. Justizanstalt Leoben (Verordnung des Bundesministers für Justiz über die Bestimmung der Justizanstalt Leoben als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 625/2003),
+- 4. Justizanstalt Graz-Jakomini (Verordnung der Bundesministerin für Justiz über die Bestimmung der Justizanstalt Graz-Jakomini als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 513/2004),
+werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes vom 1. Jänner 2004 bis 31. Dezember 2007 überplanmäßige Ausgaben nach Maßgabe des § 17a Abs. 3 BHG zu leisten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40086155","since":"2007-01-01"} -->
+
+§3. Der Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheit Heeresdruckerei (Verordnung des Bundesministers für Landesverteidigung über die Anwendung der Flexibilisierungsklausel auf die Heeresdruckerei, BGBl.II Nr.446/2006) wird ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes vom 1.Jänner 2007 bis 31.Dezember 2009 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 BHG zu leisten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40086176","since":"2007-01-01"} -->
+
+§ 5. (1) Diese Verordnung tritt am 1. Jänner 2007 in Kraft.
+(2) Mit Ablauf des 31. Dezember 2006 treten folgende Verordnungen außer Kraft:
+- 1. Verordnung des Bundesministers für Finanzen über die Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben, BGBl. II Nr. 640/2003,
+- 2. Verordnung des Bundesministers für Finanzen über die Ermächtigung des Leiters der „Support Unit Zentrales Melderegister“ zu überplanmäßigen Ausgaben, BGBl. II Nr. 21/2003, in der Fassung BGBl. II Nr. 217/2005.
