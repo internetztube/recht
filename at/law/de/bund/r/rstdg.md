@@ -745,7 +745,7 @@ Nebenbeschäftigung
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40120918","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40120917","since":"2007-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Gehalt des Richters**
 §66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -790,7 +790,7 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40072869","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 67","id":"NOR40085801","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
@@ -798,7 +798,7 @@ Gehalt des Richteramtsanwärters
 - 2. für Richteramtsanwärter mit Prüfung 2 079,7 €. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40072870","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 68","id":"NOR40085802","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
@@ -1231,11 +1231,10 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 - 2. er weder aus eigenem seine Versetzung in den Ruhestand beantragt noch der Aufforderung nach § 91 Abs. 2 nachkommt.
 
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR12114741","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 89a","id":"NOR40078349","since":"2007-01-01","amended_by":"BGBl. I Nr. 89/2006"} -->
 
-Ärztliche Untersuchung und Wirksamkeit der Versetzung in den
-Ruhestand
-§ 89a. (1) Bei der Versetzung in den zeitlichen oder in den dauernden Ruhestand ist - soweit die Beurteilung eines Rechtsbegriffes von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen - vom Bundespensionsamt Befund und Gutachten zu erstatten.
+**Ärztliche Untersuchung und Wirksamkeit der Versetzung in den Ruhestand**
+§ 89a. (1) Bei der Versetzung in den zeitlichen oder in den dauernden Ruhestand ist – soweit die Beurteilung eines Rechtsbegriffes von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen – von der Versicherungsanstalt öffentlich Bediensteter Befund und Gutachten zu erstatten.
 (2) Die Versetzung in den zeitlichen oder in den dauernden Ruhestand wird mit Ablauf des Monates, in dem der Bescheid oder das Erkenntnis rechtskräftig wird, oder mit Ablauf des darin festgesetzten späteren Monatsletzten wirksam.
 
 ## § 90
@@ -1970,7 +1969,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40120927","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 168","id":"NOR40120926","since":"2007-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 §168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2030,7 +2029,7 @@ ____________________________________________________
 (8) §66 Abs.5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40072873","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 168a","id":"NOR40085804","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -2065,13 +2064,13 @@ Begünstigungen für ehemals politisch Verfolgte
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40072874","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 169a","id":"NOR40085805","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
 § 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 341,2 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40072875","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 170","id":"NOR40085806","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
