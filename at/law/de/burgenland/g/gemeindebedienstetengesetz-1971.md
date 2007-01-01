@@ -13,16 +13,16 @@ language_status: "official"
 # Gemeindebedienstetengesetz 1971
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12001633","since":"1972-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40008392","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **I. Teil**
-**Gemeindebeamte**
+**Gemeindebeamtinnen und Gemeindebeamte**
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **§ 1**
 **Anwendungsbereich**
-(1) Dieser Teil des Gesetzes regelt das Dienstrecht der auf Grund dieses Gesetzes im öffentlich-rechtlichen (pragmatischen) Dienstverhältnis zu einer Gemeinde oder einem Gemeindeverband (III. Teil) stehenden Gemeindebeamten.
-(2) Dieser Teil des Gesetzes findet auf Beamte der Freistädte Eisenstadt und Rust keine Anwendung.
+(1) Dieser Teil des Gesetzes regelt das Dienstrecht der auf Grund dieses Gesetzes im öffentlich-rechtlichen (pragmatischen) Dienstverhältnis zu einer Gemeinde oder einem Gemeindeverband (III. Teil) stehenden Gemeindebeamtinnen und Gemeindebeamten.
+(2) Dieser Teil des Gesetzes findet auf Beamtinnen und Beamte der Freistädte Eisenstadt und Rust keine Anwendung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12001634","since":"1972-01-01"} -->
@@ -39,71 +39,71 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 Soweit dieser Teil des Gesetzes nicht anderes bestimmt, sind auf die Gemeindebeamten die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden. Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40010126","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 4","id":"LBG40008394","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 4**
 **Anstellungserfordernisse**
-(1) Zur Anstellung eines Gemeindebeamten ist erforderlich:
+(1) Zur Anstellung einer Gemeindebeamtin oder eines Gemeindebeamten ist erforderlich:
 - a) die österreichische Staatsbürgerschaft,
 - b) ein ehrenhaftes Vorleben,
 - c) volle Eignung zur Erfüllung der Dienstobliegenheiten,
 - d) das zum Zeitpunkt der Anstellung vollendete 18. Lebensjahr,
-- e) der Nachweis der erfolgreichen Ablegung der Reifeprüfung in einer höheren Schule.
-(2) Von der Anstellung als Gemeindebeamter sind ausgeschlossen:
+- e) der Nachweis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule.
+(2) Von der Anstellung als Gemeindebeamtin oder als Gemeindebeamter sind ausgeschlossen:
 - a) Personen, die auf Grund eines Disziplinarerkenntnisses aus einem öffentlichen Dienst entlassen worden sind,
 - b) Personen, deren Handlungsfähigkeit aus einem anderen Grund als dem der Minderjährigkeit beschränkt ist,
-- c) Personen, die das 40. Lebensjahr überschritten haben, soferne sie bei Erreichung dieses Lebensalters und seither bis zur Anstellung als Gemeindebeamter nicht im Dienst einer Gebietskörperschaft, eines Gemeindeverbandes oder einer Verwaltungsgemeinschaft (§ 23 der Bgld. Gemeindeordnung), gestanden sind.
-(3) Zum Leiter eines Gemeindeamtes (§ 46 Abs. 1 der Bgld. Gemeindeordnung) oder des Amtes eines Gemeindeverbandes kann nur bestellt werden, wer die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat.
-(4) Auf Landesbeamte anwendbare Vorschriften, die einen Ersatz des Anstellungserfordernisses gemäß Abs. 1 lit. e oder die Nachsicht von diesem Anstellungserfordernis vorsehen, finden auf Gemeindebeamte keine Anwendung.
+- c) Personen, die das 40. Lebensjahr überschritten haben, soferne sie bei Erreichung dieses Lebensalters und seither bis zur Anstellung als Gemeindebeamter nicht im Dienst einer Gebietskörperschaft, eines Gemeindeverbandes oder einer Verwaltungsgemeinschaft (§ 21 der Burgenländischen Gemeindeordnung 2003 - Bgld. GmO 2003, LGBl. Nr. 55), gestanden sind.
+(3) Zur Leiterin oder zum Leiter eines Gemeindeamtes (§ 47 Abs. 1 der Bgld. GemO 2003) oder des Amtes eines Gemeindeverbandes kann nur bestellt werden, wer die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat.
+(4) Auf Landesbeamtinnen oder Landesbeamte anwendbare Vorschriften, die einen Ersatz des Anstellungserfordernisses gemäß Abs. 1 lit. e oder die Nachsicht von diesem Anstellungserfordernis vorsehen, finden auf Gemeindebeamtinnen oder Gemeindebeamte keine Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12001636","since":"1972-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40008395","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 5**
 **Dienstpostenplan**
-(1) Der Gemeinderat hat einen besonderen Dienstpostenplan für Gemeindebeamte zu erstellen; in diesem ist unter Bedachtnahme auf den Umfang der Gemeindegeschäfte und die Zahl der Gemeindebediensteten die Zahl der erforderlichen Gemeindebeamten und deren dienstrechtliche Stellung festzusetzen. In dem Dienstpostenplan ist mindestens ein Dienstposten für einen Leiter des Gemeindeamtes vorzusehen.
+(1) Der Gemeinderat hat einen besonderen Dienstpostenplan für Gemeindebeamtinnen und Gemeindebeamte zu erstellen; in diesem ist unter Bedachtnahme auf den Umfang der Gemeindegeschäfte und die Zahl der Gemeindebediensteten die Zahl der erforderlichen Gemeindebeamtinnen oder Gemeindebeamten und deren dienstrechtliche Stellung festzusetzen. In dem Dienstpostenplan ist mindestens ein Dienstposten für eine Leiterin oder einen Leiter des Gemeindeamtes vorzusehen.
 (2) Hinsichtlich der Erstellung der Dienstpostenpläne für die Gemeindeverbände gilt Abs. 1 sinngemäß.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12001637","since":"1972-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40008396","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 6**
-**Vakanz der Gemeindebeamtenstelle, Stellenausschreibung**
-(1) Wird die Stelle eines Gemeindebeamten frei, hat die Gemeinde (der Gemeindeverband) die Stelle unverzüglich im Landesamtsblatt derart auszuschreiben, daß den Bewerbern für die an den Gemeinderat (Gemeindeverbandsausschuß) zu richtenden Gesuche eine Frist von mindestens sechs Wochen nach Erscheinen des Landesamtsblattes offensteht.
-(2) Das Gesuch ist mit der Geburtsurkunde, dem Staatsbürgerschaftsnachweis und mit dem Nachweis der Erfüllung des in § 4 Abs. 1 lit. e genannten Anstellungserfordernisses zu belegen. Dem Gesuche ist überdies ein amtsärztliches Zeugnis über den Gesundheitszustand des Bewerbers anzuschließen.
-(3) Jede freie Stelle eines Gemeindebeamten ist nach Maßgabe entsprechender Dienstpostenpläne (§ 5) ohne Verzug, spätestens jedoch binnen drei Monaten, zu besetzen.
-(4) Der Bürgermeister (Obmann des Gemeindeverbandsausschusses) hat über die erfolgte Anstellung eines Gemeindebeamten unter Vorlage des Gemeinderatsbeschlusses (Beschlusses des Gemeindeverbandsausschusses), des Bewerbungsgesuches und sämtlicher Beilagen unverzüglich der Landesregierung zu berichten.
+**Vakanz der Gemeindebeamtinnen- oder Gemeindebeamtenstelle, Stellenausschreibung**
+(1) Wird die Stelle einer Gemeindebeamtin oder eines Gemeindebeamten frei, hat die Gemeinde (der Gemeindeverband) die Stelle unverzüglich im Landesamtsblatt derart auszuschreiben, daß den Bewerberinnen und Bewerbern für die an den Gemeinderat (Gemeindeverbandsausschuß) zu richtenden Gesuche eine Frist von mindestens sechs Wochen nach Erscheinen des Landesamtsblattes offensteht.
+(2) Das Gesuch ist mit der Geburtsurkunde, dem Staatsbürgerschaftsnachweis und mit dem Nachweis der Erfüllung des in § 4 Abs. 1 lit. e genannten Anstellungserfordernisses zu belegen. Dem Gesuche ist überdies ein amtsärztliches Zeugnis über den Gesundheitszustand der Bewerberin oder des Bewerbers anzuschließen.
+(3) Jede freie Stelle einer Gemeindebeamtin oder eines Gemeindebeamten ist nach Maßgabe entsprechender Dienstpostenpläne (§ 5) ohne Verzug, spätestens jedoch binnen drei Monaten, zu besetzen.
+(4) Die Bürgermeisterin oder der Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) hat über die erfolgte Anstellung einer Gemeindebeamtin oder eines Gemeindebeamten unter Vorlage des Gemeinderatsbeschlusses (Beschlusses des Gemeindeverbandsausschusses), des Bewerbungsgesuches und sämtlicher Beilagen unverzüglich der Landesregierung zu berichten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40010127","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 7","id":"LBG40008397","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 7**
 **Angelobung**
-(1) Der Gemeindebeamte ist vor Antritt seines Amtes vom Bürgermeister (Obmann des Gemeindeverbandsausschusses) mit folgender Gelöbnisformel anzugeloben:
-„Ich gelobe, daß ich die Gesetze der Republik Österreich und des Bundeslandes Burgenland befolgen und alle mit meinem Amte verbundenen Pflichten treu und gewissenhaft erfüllen werde.“
-Der Gemeindebeamte antwortet unter Leistung eines Handschlages:
-„Ich gelobe.“
+(1) Die Gemeindebeamtin oder der Gemeindebeamte ist vor Antritt seines Amtes von der Bürgermeisterin oder vom Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) mit folgender Gelöbnisformel anzugeloben:
+“Ich gelobe, daß ich die Gesetze der Republik Österreich und des Bundeslandes Burgenland befolgen und alle mit meinem Amte verbundenen Pflichten treu und gewissenhaft erfüllen werde.”
+Die Gemeindebeamtin oder der Gemeindebeamte antwortet unter Leistung eines Handschlages:
+“Ich gelobe.”
 (2) Ein Gelöbnis unter Bedingungen oder mit Zusätzen gilt als verweigert; die Beifügung einer religiösen Eidesformel ist zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12001639","since":"1972-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40008398","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **2. Abschnitt**
-**Dienstverhältnis der Gemeindebeamten**
+**Dienstverhältnis der Gemeindebeamtinnen und Gemeindebeamten**
 **§ 8**
 **Provisorisches Dienstverhältnis**
-Das Dienstverhältnis ist zunächst provisorisch und wird auf Ansuchen des Gemeindebeamten nach vier Jahren sowie nach erfolgreicher Ablegung der Gemeindeverwaltungsdienstprüfung (3. Abschnitt) definitiv.
+Das Dienstverhältnis ist zunächst provisorisch und wird auf Ansuchen der Gemeindebeamtin oder des Gemeindebeamten nach vier Jahren sowie nach erfolgreicher Ablegung der Gemeindeverwaltungsdienstprüfung (3. Abschnitt) definitiv.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12001640","since":"1972-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40008399","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 9**
 **Einstufung**
-(1) Personen, die auf Grund dieses Gesetzes zu Gemeindebeamten ernannt werden, sind in die Verwendungsgruppe B einzustufen.
-(2) Bei einem Dienstwechsel eines Gemeindebeamten von einer Gemeinde (einem Gemeindeverband) zu einer anderen Gemeinde (einem anderen Gemeindeverband) ist dem Gemeindebeamten von der neuen Dienstbehörde die dienst- und besoldungsrechtliche Stellung zuzuerkennen, auf die er bisher Anspruch hatte.
+(1) Personen, die auf Grund dieses Gesetzes zu Gemeindebeamtinnen oder Gemeindebeamten ernannt werden, sind in die Verwendungsgruppe B einzustufen.
+(2) Bei einem Dienstwechsel einer Gemeindebeamtin oder eines Gemeindebeamten von einer Gemeinde (einem Gemeindeverband) zu einer anderen Gemeinde (einem anderen Gemeindeverband) ist der Gemeindebeamtin oder dem Gemeindebeamten von der neuen Dienstbehörde die dienst- und besoldungsrechtliche Stellung zuzuerkennen, auf die sie oder er bisher Anspruch hatte.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40010129","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 10","id":"LBG40008400","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 10**
 **Amtstitel**
@@ -114,16 +114,30 @@ IV - V den Amtstitel “Gemeindeoberamtmann”
 VI den Amtstitel “Gemeindeamtsrat”
 VII den Amtstitel “Gemeindeoberamtsrat”
 (2) Gemeindebeamte, die zum Leiter eines Gemeindeamtes (Amtes eines Gemeindeverbandes) bestellt sind, führen die Funktionsbezeichnung “Leiter des Gemeindeamtes”.
+(3) Gemeindebeamtinnen können anstelle der in den Abs. 1 und 2 angeführten Amtstitel und Funktionsbezeichnung folgende Amtstitel und folgende Funktionsbezeichnung führen:
+Gemeindeamtfrau statt Gemeindeamtmann
+Gemeindeoberamtfrau statt Gemeindeoberamtmann
+Gemeindeamtsrätin statt Gemeindeamtsrat
+Gemeindeoberamtsrätin statt Gemeindeoberamtsrat
+Leiterin des Gemeindeamtes statt Leiter des Gemeindeamtes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40010130","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+<!-- {"label":"§ 11","id":"LBG40008401","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **3. Abschnitt**
 **Gemeindeverwaltungsdienstprüfung**
 **§ 11**
 **Prüfungskommission**
-Die Prüfungskommission für die Gemeindeverwaltungsdienstprüfung wird beim Amt der Landesregierung errichtet. Sie besteht aus einem rechtskundigen Vorsitzenden oder dessen rechtskundigen Stellvertreter und vier weiteren Mitgliedern (Ersatzmitgliedern), die von der Landesregierung auf die Dauer von fünf Jahren bestellt werden. Der Vorsitzende, dessen Stellvertreter und zwei Mitglieder (Ersatzmitglieder) sind dem Stand der Landesbeamten, die anderen zwei Mitglieder (Ersatzmitglieder) dem Stand der Gemeindebeamten zu entnehmen.
-Ein Mitglied muß mindestens vier Jahre als Standesbeamter in einer Gemeinde des Burgenlandes tätig gewesen sein.
+Die Prüfungskommission für die Gemeindeverwaltungsdienstprüfung wird beim Amt der Landesregierung errichtet. Sie besteht aus einer oder einem rechtskundigen Vorsitzenden oder deren oder dessen rechtskundigen Stellvertreterin oder Stellvertreter und vier weiteren Mitgliedern (Ersatzmitgliedern), die von der Landesregierung auf die Dauer von fünf Jahren bestellt werden. Die oder der Vorsitzende, deren oder dessen Stellvertreterin oder Stellvertreter und zwei Mitglieder (Ersatzmitglieder) sind dem Stand der Landesbeamtinnen und Landesbeamten, die anderen zwei Mitglieder (Ersatzmitglieder) dem Stand der Gemeindebeamtinnen und Gemeindebeamten zu entnehmen. Ein Mitglied muß mindestens vier Jahre als Standesbeamtin oder Standesbeamter in einer Gemeinde des Burgenlandes tätig gewesen sein.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG40008402","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+
+**§ 12**
+**Zulassung zur Gemeindeverwaltungsdienstprüfung**
+(1) Gemeindebeamtinnen und Gemeindebeamte sind zur Ablegung der Gemeindeverwaltungsdienstprüfung zuzulassen, wenn sie den Besuch eines geeigneten Prüfungsvorbereitungskurses nachweisen. Als geeignet gilt ein Kurs, wenn er die Vermittlung von Kenntnissen und Fähigkeiten im Sinne des § 13 zum Ziel hat.
+(2) Die Zulassung zur Prüfung ist im Dienstwege bei der Prüfungskommission schriftlich zu beantragen. Die Bürgermeisterin oder der Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) hat den Antrag auf Zulassung zur Prüfung unverzüglich an die Prüfungskommission weiterzuleiten.
+(3) Über die Zulassung zur Prüfung hat die oder der Vorsitzende der Prüfungskommission mit Bescheid zu entscheiden. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"LBG40010132","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
@@ -134,11 +148,11 @@ Ein Mitglied muß mindestens vier Jahre als Standesbeamter in einer Gemeinde des
 (2) Im übrigen ist § 34 Abs. 1 bis 3 LBDG 1997 sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40010134","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+<!-- {"label":"§ 13","id":"LBG40008403","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 13**
 **Prüfungsgegenstände**
-(1) Im ersten Abschnitt der schriftlichen Prüfung hat der Beamte nachzuweisen, daß er in der Lage ist, auf Grund von zur Verfügung gestellten Unterlagen Erledigungen sowohl im behördlichen Bereich als auch im Bereich der Privatwirtschaftsverwaltung der Gemeinde zu entwerfen.
+(1) Im ersten Abschnitt der schriftlichen Prüfung hat die Beamtin oder der Beamte nachzuweisen, daß sie oder er in der Lage ist, auf Grund von zur Verfügung gestellten Unterlagen Erledigungen sowohl im behördlichen Bereich als auch im Bereich der Privatwirtschaftsverwaltung der Gemeinde zu entwerfen.
 (2) Der erste Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
 - 1. Bundes- und Landesverfassung,
 - 2. Behördenorganisation,
@@ -151,13 +165,13 @@ Ein Mitglied muß mindestens vier Jahre als Standesbeamter in einer Gemeinde des
 - 9. Grundzüge des Umweltrechtes, insbesondere Gewerberecht, Wasser- und Entsorgungsrecht, Naturschutzrecht,
 - 10. Grundzüge des Agrarrechtes, insbesondere Jagd- und Fischereirecht, Wein- und Weinbaurecht, Forstrecht, Grundverkehrsrecht und Bodenreform, Feldschutzrecht, Veterinärrecht,
 - 11. Grundzüge des Gesundheits- und Sozialrechtes, insbesondere Krankenanstaltenrecht, Leichen- und Bestattungswesen, Sozial- und Behindertenhilfe.
-(3) Im zweiten Abschnitt der schriftlichen Prüfung hat der Beamte nachzuweisen, daß er in der Lage ist, auf Grund beigestellter Unterlagen die im Rahmen der Haushaltsführung der Gemeinde anfallenden Aufgaben zu erfüllen.
+(3) Im zweiten Abschnitt der schriftlichen Prüfung hat die Beamtin oder der Beamte nachzuweisen, daß er in der Lage ist, auf Grund beigestellter Unterlagen die im Rahmen der Haushaltsführung der Gemeinde anfallenden Aufgaben zu erfüllen.
 (4) Der zweite Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
 - 1. Finanzverfassung und Finanzausgleich,
 - 2. Materielles Abgabenrecht und Abgabeverfahren,
 - 3. Haushaltsrecht, insbesonders Voranschlag und Rechnungsabschluß, Gebarungskontrollen und Vergaberichtlinien,
 - 4. Kassen- und Rechnungswesen.
-(5) Im dritten Abschnitt der schriftlichen Prüfung hat der Beamte nachzuweisen, daß er in der Lage ist, die Aufgaben der Personenstandsbehörde und der Staatsbürgerschaftsevidenz zu besorgen.
+(5) Im dritten Abschnitt der schriftlichen Prüfung hat die Beamtin oder der Beamte nachzuweisen, daß er in der Lage ist, die Aufgaben der Personenstandsbehörde und der Staatsbürgerschaftsevidenz zu besorgen.
 (6) Der dritte Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
 - 1. Personenstandsrecht, insbesondere Führung der Personenstandsbücher, Ausstellung von Urkunden aus den Personenstandsbüchern, Altmatrikenvorschriften und Verfahrensrecht,
 - 2. Personenrecht, Familienrecht (Ehe- und Kindschaftsrecht), Vormundschafts- und Pflegeschaftsrecht sowie die Bestimmungen über die Sachwalterschaft,
@@ -167,54 +181,52 @@ Ein Mitglied muß mindestens vier Jahre als Standesbeamter in einer Gemeinde des
 - 6. Gebühren- und Abgabenrecht auf dem Gebiet des Personenstands- und Staatsbürgerschaftsrechts.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40010136","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+<!-- {"label":"§ 14","id":"LBG40008404","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 14**
 **Schriftliche Prüfung**
-(1) Die Themen der schriftlichen Prüfung sind von dem Mitglied der Prüfungskommission, das für die Prüfung des betreffenden Gegenstandes bestimmt ist, im Einvernehmen mit dem Vorsitzenden der Prüfungskommission oder dessen Stellvertreter zu bestimmen, wobei gleichzeitig die für die Behandlung der Themen notwendigen Behelfe festzulegen sind. Die Benützung anderer Behelfe als Gesetzestexte ist unzulässig. Für die Bearbeitung der Themen muß dem Beamten ein Zeitraum von mindestens sechs Stunden zur Verfügung stehen.
-(2) Die schriftliche Prüfung ist unter Aufsicht abzuhalten. Der aufsichtsführende Beamte ist vom Vorsitzenden der Prüfungskommission zu bestimmen. Der Zeitpunkt der Übernahme der Prüfungsaufgabe und der Abgabe der Prüfungsarbeit ist in dem Prüfungsakt zu vermerken.
+(1) Die Themen der schriftlichen Prüfung sind von dem Mitglied der Prüfungskommission, das für die Prüfung des betreffenden Gegenstandes bestimmt ist, im Einvernehmen mit der oder dem Vorsitzenden der Prüfungskommission oder deren oder dessen Stellvertreterin oder Stellvertreter zu bestimmen, wobei gleichzeitig die für die Behandlung der Themen notwendigen Behelfe festzulegen sind. Die Benützung anderer Behelfe als Gesetzestexte ist unzulässig. Für die Bearbeitung der Themen muß der Beamtin oder dem Beamten ein Zeitraum von mindestens sechs Stunden zur Verfügung stehen.
+(2) Die schriftliche Prüfung ist unter Aufsicht abzuhalten. Die aufsichtsführende Beamtin oder der aufsichtsführende Beamte ist von der oder dem Vorsitzenden der Prüfungskommission zu bestimmen. Der Zeitpunkt der Übernahme der Prüfungsaufgabe und der Abgabe der Prüfungsarbeit ist in dem Prüfungsakt zu vermerken.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40010137","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+<!-- {"label":"§ 15","id":"LBG40008405","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 15**
 **Mündliche Prüfung**
-Bei der mündlichen Prüfung ist der Beamte aus den einzelnen Gegenständen von den vom Vorsitzenden der Prüfungskommission hiefür bestimmten Prüfungskommissären zu prüfen. Der Vorsitzende der Prüfungskommission ist berechtigt, Fragen aus allen Prüfungsgegenständen zu stellen.
+Bei der mündlichen Prüfung ist die Beamtin oder der Beamte aus den einzelnen Gegenständen von den von der oder dem Vorsitzenden der Prüfungskommission hiefür bestimmten Kommissionsmitgliedern zu prüfen. Die oder der Vorsitzende der Prüfungskommission ist berechtigt, Fragen aus allen Prüfungsgegenständen zu stellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40010139","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+<!-- {"label":"§ 16","id":"LBG40008416","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 16**
 **Ergebnis der Gemeindeverwaltungsdienstprüfung**
-(1) Über das Ergebnis eines jeden Abschnittes der Gemeindeverwaltungsdienstprüfung hat die Prüfungskommission in geheimer Beratung mit Stimmenmehrheit zu beschließen. Der Vorsitzende der Prüfungskommission hat seine Stimme zuletzt abzugeben.
-(2) Hat die Mehrheit der Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß der Beamte über die erforderlichen Kenntnisse und Fähigkeiten im jeweiligen Prüfungsabschnitt verfügt, so ist die Prüfung über diesen Prüfungsabschnitt bestanden.
-(3) Hat nicht die Mehrheit der Mitglieder der Prüfungskommission ausreichende Beherrschung des Prüfungsstoffes im jeweiligen Prüfungsabschnitt durch den Beamten festgestellt, so hat dieser die Prüfung nicht bestanden. In diesem Falle kann die Prüfung über diesen Prüfungsabschnitt frühestens nach drei Monaten wiederholt werden. Eine mehr als zweimalige Wiederholung jedes Prüfungsabschnittes ist unzulässig.
-(4) Über die bestandene Gesamtprüfung ist dem Beamten ein Zeugnis auszustellen, in dem der Prüfungserfolg anzuführen und das von allen Mitgliedern der Prüfungskommission zu unterfertigen ist. Haben alle Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß der Beamte die erforderlichen Kenntnisse und Fähigkeiten in dem Prüfungsabschnitt aufweist und ist die Mehrheit der Mitglieder der Prüfungskommission der Auffassung, daß der Prüfungserfolg in einzelnen Gegenständen als ausgezeichnet zu bewerten ist, so sind der Angabe des Prüfungserfolges die Worte “mit Auszeichnung aus ...”
-beizufügen.
-(5) Hat ein Beamter die Prüfung nicht bestanden, so ist er von dem Beschluß der Prüfungskommission in Kenntnis zu setzen. Diese Mitteilung ist kein Bescheid.
+(1) Über das Ergebnis eines jeden Abschnittes der Gemeindeverwaltungsdienstprüfung hat die Prüfungskommission in geheimer Beratung mit Stimmenmehrheit zu beschließen. Die oder der Vorsitzende der Prüfungskommission hat seine Stimme zuletzt abzugeben.
+(2) Hat die Mehrheit der Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß die Beamtin oder der Beamte über die erforderlichen Kenntnisse und Fähigkeiten im jeweiligen Prüfungsabschnitt verfügt, so ist die Prüfung über diesen Prüfungsabschnitt bestanden.
+(3) Hat nicht die Mehrheit der Mitglieder der Prüfungskommission ausreichende Beherrschung des Prüfungsstoffes im jeweiligen Prüfungsabschnitt durch die Beamtin oder den Beamten festgestellt, so hat diese oder dieser die Prüfung nicht bestanden. In diesem Falle kann die Prüfung über diesen Prüfungsabschnitt frühestens nach drei Monaten wiederholt werden. Eine mehr als zweimalige Wiederholung jedes Prüfungsabschnittes ist unzulässig.
+(4) Über die bestandene Gesamtprüfung ist der Beamtin oder dem Beamten ein Zeugnis auszustellen, in dem der Prüfungserfolg anzuführen und das von allen Mitgliedern der Prüfungskommission zu unterfertigen ist. Haben alle Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß die Beamtin oder der Beamte die erforderlichen Kenntnisse und Fähigkeiten in dem Prüfungsabschnitt aufweist und ist die Mehrheit der Mitglieder der Prüfungskommission der Auffassung, daß der Prüfungserfolg in einzelnen Gegenständen als ausgezeichnet zu bewerten ist, so sind der Angabe des Prüfungserfolges die Worte “mit Auszeichnung aus ...” beizufügen.
+(5) Hat eine Beamtin oder ein Beamter die Prüfung nicht bestanden, so ist sie oder er von dem Beschluß der Prüfungskommission in Kenntnis zu setzen. Diese Mitteilung ist kein Bescheid.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"LBG12001647","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+<!-- {"label":"§ 16a","id":"LBG40008417","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 16a**
 **Anrechnung auf die Gemeindeverwaltungsdienstprüfung**
-Hat der Beamte bereits eine andere Dienstprüfung erfolgreich abgelegt, kann der Vorsitzende der Prüfungskommission auf Antrag des Beamten mit Bescheid bestimmen, daß sich die Prüfung nicht auf jene Gegenstände zu erstrecken hat, die für die bereits abgelegte Prüfung zumindest im gleichen Umfang vorgesehen sind wie in der nunmehrigen Prüfung. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
+Hat die Beamtin oder der Beamte bereits eine andere Dienstprüfung erfolgreich abgelegt, kann der Vorsitzende der Prüfungskommission auf Antrag der Beamtin oder des Beamten mit Bescheid bestimmen, daß sich die Prüfung nicht auf jene Gegenstände zu erstrecken hat, die für die bereits abgelegte Prüfung zumindest im gleichen Umfang vorgesehen sind wie in der nunmehrigen Prüfung. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40010142","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
+<!-- {"label":"§ 17","id":"LBG40008418","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen über das Disziplinarverfahren**
 **§ 17**
 **Disziplinarbehörden**
 Disziplinarbehörden sind
-- 1. der Bürgermeister (Obmann des Gemeindeverbandsausschusses);
-dieser ist zuständig zur vorläufigen Suspendierung (§ 128 LBDG 1997) und zur Erlassung von Disziplinarverfügungen (§ 148 LBDG 1997) hinsichtlich der Gemeindebeamten;
-- 2. die Disziplinarkommission für Gemeindebeamte; diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung gegen Suspendierungen hinsichtlich der Gemeindebeamten;
-- 3. die Disziplinaroberkommission für Landesbeamte (§ 117 LBGD 1997); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Gemeindebeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Gemeindebeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
+- 1. die Bürgermeisterin oder der Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses); diese oder dieser ist zuständig zur vorläufigen Suspendierung (§ 128 LBDG 1997) und zur Erlassung von Disziplinarverfügungen (§ 148 LBDG 1997) hinsichtlich der Gemeindebeamtinnen und Gemeindebeamten;
+- 2. die Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte; diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Gemeindebeamtinnen und Gemeindebeamten;
+- 3. die Disziplinaroberkommission für Landesbeamtinnen und Landesbeamte (§ 117 LBDG 1997); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamtinnen und Landesbeamte steht kein ordentliches Rechtsmittel zu.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40010143","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 18","id":"LBG40008887","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen über das Disziplinarverfahren**
@@ -229,19 +241,19 @@ dieser ist zuständig zur vorläufigen Suspendierung (§ 128 LBDG 1997) und zur 
 (3) Ist ein Mitglied der Disziplinarkommission als Bürgermeister oder Leiter des Gemeindeamtes Vorgesetzter des Beschuldigen, so hat ihn im Disziplinarverfahren sein Ersatzmann zu vertreten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40010144","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 19","id":"LBG40008420","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 19**
-**Bestellung des Disziplinaranwaltes**
-Die Landesregierung hat für die Disziplinarkommission aus dem Stande der rechtskundigen Landesbeamten einen Disziplinaranwalt und dessen Stellvertreter zu bestellen.
+**Bestellung der Disziplinaranwältin oder des Disziplinaranwalts**
+Die Landesregierung hat für die Disziplinarkommission aus dem Stande der rechtskundigen Landesbeamtinnen und Landesbeamten eine Disziplinaranwältin oder einen Disziplinaranwalt und deren oder dessen Stellvertreterin oder Stellvertreter zu bestellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40010145","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 20","id":"LBG40008421","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 20**
 **Disziplinaranzeige**
 (1) Die Erstattung der Disziplinaranzeige obliegt dem Gemeinderat (Gemeindeverbandsausschuß).
-(2) Hat ein Beamter die Einleitung eines Disziplinarverfahrens gegen sich selbst beantragt, so ist auf Verlangen des Beamten dieser Antrag unverzüglich dem Vorsitzenden der Disziplinarkommission für Gemeindebeamte und dem Disziplinaranwalt zu übermitteln.
+(2) Hat eine Beamtin oder ein Beamter die Einleitung eines Disziplinarverfahrens gegen sich selbst beantragt, so ist auf Verlangen der Beamtin oder des Beamten dieser Antrag unverzüglich der oder dem Vorsitzenden der Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte und der Disziplinaranwältin oder dem Disziplinaranwalt zu übermitteln.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40010146","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
@@ -251,7 +263,7 @@ Die Landesregierung hat für die Disziplinarkommission aus dem Stande der rechts
 Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Disziplinarkommission fünf Mitglieder dafür aussprechen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40010148","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 22","id":"LBG40008888","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
 
 **5. Abschnitt**
 **Kostentragung**
@@ -266,12 +278,12 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 (4) Die Beiträge (Abs. 3) sind binnen eines Monates nach Fälligkeit der Bezüge dem Amt der Landesregierung zu überweisen. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40010149","since":"1979-08-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 23","id":"LBG40008423","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 23**
 **Überweisungsbetrag**
 (1) Die Gemeinden und Gemeindeverbände haben die bei Anrechnung von Ruhegenußvordienstzeiten ihnen als Dienstgeber gebührenden Überweisungsbeträge (§§ 308, 311 Abs. 2, 529 ASVG) und besonderen Pensionsbeiträge an das Land abzuführen.
-(2) Das Land hat den Gemeinden (Gemeindeverbänden) die bei Ausscheiden eines Gemeindebeamten aus dem Dienststand zu leistenden Überweisungsbeiträge (§ 311 ASVG) zu ersetzen. Ist die Gemeinde (der Gemeindeverband) gemäß § 26 Gehaltsgesetz 1956 zur Leistung einer Abfertigung an den ausscheidenden Gemeindebeamten verpflichtet und ist die Gemeinde (der Gemeindeverband) deshalb von der Leistung eines Überweisungsbetrages nach § 311 ASVG befreit, so hat das Land der Gemeinde (dem Gemeindeverband) einen Betrag in der Höhe dieses Überweisungsbetrages zu erstatten.
+(2) Das Land hat den Gemeinden (Gemeindeverbänden) die bei Ausscheiden einer Gemeindebeamtin oder eines Gemeindebeamten aus dem Dienststand zu leistenden Überweisungsbeiträge (§ 311 ASVG) zu ersetzen. Ist die Gemeinde (der Gemeindeverband) gemäß § 26 Gehaltsgesetz 1956 zur Leistung einer Abfertigung an die ausscheidende Gemeindebeamtin oder den ausscheidenden Gemeindebeamten verpflichtet und ist die Gemeinde (der Gemeindeverband) deshalb von der Leistung eines Überweisungsbetrages nach § 311 ASVG befreit, so hat das Land der Gemeinde (dem Gemeindeverband) einen Betrag in der Höhe dieses Überweisungsbetrages zu erstatten.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12001653","since":"1972-01-01"} -->
@@ -280,24 +292,45 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 **Aufbringung der Mittel durch die Gemeinden**
 Neben dem nach Maßgabe des § 22 zu ersetzenden Aufwand haben die Gemeinden (Gemeindeverbände) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
 
+## § 25
+<!-- {"label":"§ 25","id":"LBG40008424","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+
+**6. Abschnitt**
+**Behörden und deren Wirkungsbereich**
+**§ 25**
+**Dienstbehörde, Zuständigkeit**
+(1) Der Bürgermeisterin oder dem Bürgermeister obliegt, unbeschadet der Bestimmungen des 3. und 4. Abschnittes dieses Teiles dieses Gesetzes, die Durchführung aller Dienstrechtsangelegenheiten der Gemeindebeamtinnen und Gemeindebeamten, soweit durch Gesetz nicht die Zuständigkeit des Gemeinderates festgesetzt ist.
+(2) Über Berufungen gegen Bescheide der Bürgermeisterin oder des Bürgermeisters, sowie über die nachstehend angeführten Dienstrechtsangelegenheiten hat, unbeschadet der Bestimmungen des Abs. 5, der Gemeinderat zu entscheiden und zu beschließen:
+- 1. Erlassung von Verordnungen
+- 2. Erstellung und Änderung des Dienstpostenplanes (§ 5)
+- 3. Anstellung einer Gemeindebeamtin oder eines Gemeindebeamten
+- 4. Beförderung in eine höhere Dienstklasse
+- 5. Zuerkennung von Nebengebühren im Sinne des § 15 Gehaltsgesetz 1956, mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
+- 6. Zuerkennung von Geldzuwendungen, auf die kein Rechtsanspruch besteht
+- 7. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Landesbeamten-Dienstrechtsgesetzes 1997
+- 8. Dienstrechtliche Maßnahmen, die für den Fall des Übertrittes oder der Versetzung in den Ruhestand den Anspruch auf höhere Pension bewirken
+- 9. Versetzung in den Ruhestand gemäß § 15 LBDG 1997.
+(3) Hinsichtlich der Gemeindebeamtinnen und Gemeindebeamten der Gemeindeverbände übt der Bürgermeisterin oder dem Bürgermeister zugewiesenen Zuständigkeiten die Obfrau oder der Obmann des Gemeindeverbandsausschusses und die dem Gemeinderat zugewiesenen Zuständigkeiten der Gemeindeverbandsausschuß aus.
+(4) Der Instanzenzug gegen Bescheide der Obfrau oder des Obmannes des Gemeindeverbandsausschusses in Angelegenheiten des eigenen Wirkungsbereiches (§ 2) geht an den Gemeindeverbandsausschuß. Der Gemeindeverbandsausschuß übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
+(5) Die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage (§ 33 Abs. 5 des Burgenländischen Landesbeamten-Pensionsgesetzes 2002 - LBPG 2002, LGBl. Nr. 103) sowie die Erlassung von Verordnungen, mit der der Anpassungsfaktor, die Aufwertungsfaktoren, und die Höchstbeitragsgrundlage in ruhe- und versorgungsrechtlichen Angelegenheiten festgesetzt werden (§ 7 Abs. 1 Z 2, § 18 Abs. 1, § 19 Abs. 4, § 47 Abs. 3 und § 103 Abs. 5 LBPG 2002), obliegt der Landesregierung.
+
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40010177","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 26","id":"LBG40008425","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 26**
 **Aufsichtsbehörde**
-In Dienstrechtsangelegenheiten der Gemeindebeamten ist die Landesregierung Aufsichtsbehörde im Sinne des VI. Hauptstückes der Bgld. Gemeindeordnung.
+In Dienstrechtsangelegenheiten der Gemeindebeamtinnen und Gemeindebeamten ist die Landesregierung Aufsichtsbehörde im Sinne des VI. Hauptstückes der Bgld. Gemeindeordnung.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12001654","since":"1972-01-01"} -->
+<!-- {"label":"§ 27","id":"LBG40008426","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 27**
 **Genehmigungsvorbehalt**
 (1) Die in den Angelegenheiten des § 25 Abs. 2 Z 2, 4, 5, 7, 8 und 9 gefaßten Beschlüsse bedürfen der Genehmigung durch die Aufsichtsbehörde (§ 26).
 (2) Die Genehmigung darf nur versagt werden, wenn die beabsichtigte dienstrechtliche Maßnahme
 - a) gesetzliche Vorschriften verletzen würde,
-- b) einen finanziellen Aufwand erforderte, durch den die
-ordnungsgemäße Erfüllung der der Gemeinde gesetzlich obliegenden Aufgaben gefährdet würde,
-- c) im Sinne des § 22 finanzielle Leistungen des Landes zur Folge hätte, die höher sind, als die Leistungen, die das Land für vergleichbare Landesbeamte zu erbringen hat.
+- b) einen finanziellen Aufwand erforderte, durch den die ordnungsgemäße Erfüllung der der Gemeinde gesetzlich obliegenden Aufgaben gefährdet würde,
+- c) im Sinne des § 22 finanzielle Leistungen des Landes zur Folge hätte, die höher sind, als die Leistungen, die das Land für vergleichbare Landesbeamtinnen und Landesbeamte zu erbringen hat.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG12001655","since":"1972-01-01"} -->
@@ -307,22 +340,19 @@ ordnungsgemäße Erfüllung der der Gemeinde gesetzlich obliegenden Aufgaben gef
 Wer durch den Bescheid des Gemeindeverbandsausschusses in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Erlassung des Bescheides dagegen eine mit einem begründeten Antrag versehene Vorstellung bei der Aufsichtsbehörde (§ 26) erheben. Die Bestimmungen der Abs. 2 - 6 des § 77 der Bgld. Gemeindeordnung gelten sinngemäß.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG12001656","since":"1972-01-01"} -->
+<!-- {"label":"§ 29","id":"LBG40008427","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **7. Abschnitt**
 **Übergangsbestimmungen**
 **§ 29**
-**Gemeindebeamte des Dienststandes**
-(1) Gemeindeamtmänner im Sinne des Landesgesetzes vom 4. Dezember 1926, betreffend die Rechtsverhältnisse der Gemeindebeamten des Verwaltungsdienstes, LGBl. Nr. 96/1926, sind nunmehr Gemeindebeamte im Sinne dieses Gesetzes. Auf diese, deren Angehörige und Hinterbliebene finden die Bestimmungen dieses Gesetzes Anwendung.
-(2) Gemeindeamtmannanwärtern des Dienststandes, die im Zeitpunkt des Inkrafttretens dieses Gesetzes das 50. Lebensjahr vollendet haben, hat der Gemeinderat (Gemeindeverbandsausschuß) die Ablegung der Gemeindeverwaltungsdienstprüfung (3. Abschnitt) nachzusehen.
-(3) Gemeindeamtmänner des Dienststandes, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in die Verwendungsgruppe C eingestuft sind, sind unter Bedachtnahme auf die Bestimmungen des § 35 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der Fassung der 22. Gehaltsgesetz-Novelle, BGBl. Nr. 280/1971, binnen sechs Monaten in die Verwendungsgruppe B zu überstellen.
+**Gemeindebeamtinnen und Gemeindebeamte des Dienststandes**
+Gemeindeamtfrauen und Gemeindeamtmänner im Sinne des Landesgesetzes vom 4. Dezember 1926, betreffend die Rechtsverhältnisse der Gemeindebeamten des Verwaltungsdienstes, LGBl. Nr. 96/1926, sind nunmehr Gemeindebeamte im Sinne dieses Gesetzes. Auf diese, deren Angehörige und Hinterbliebene finden die Bestimmungen dieses Gesetzes Anwendung.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12001657","since":"1972-01-01"} -->
+<!-- {"label":"§ 30","id":"LBG40008428","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 30**
-**Gemeindevertragsbedienstete, die behördliche Gemeindegeschäfte zu besorgen haben**
-Gemeindevertragsbedienstete, die bei Inkrafttreten dieses Gesetzes gemäß § 5 des Landesgesetzes, LGBl. Nr. 96/1926, mit Zustimmung der Landesregierung behördliche Gemeindegeschäfte besorgen, sind, wenn sie binnen drei Jahren nach Inkrafttreten dieses Gesetzes die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg ablegen, binnen drei Monaten nach erfolgreicher Ablegung dieser Prüfung unter Einstufung in die Verwendungsgruppe B zu Gemeindebeamten zu ernennen. Legen sie diese Prüfung in der vorgeschriebenen Zeit nicht mit Erfolg ab, so bleibt die gemäß § 5 des Landesgesetzes, LGBl. Nr. 96/1926, getroffene Regelung bis zum Ausscheiden des Gemeindevertragsbediensteten aus dem Dienststand aufrecht.
+(Anm.: entfallen mit LGBl. Nr. 27/2008)
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG40010178","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
@@ -335,12 +365,14 @@ Gemeindevertragsbedienstete, die bei Inkrafttreten dieses Gesetzes gemäß § 5 
 (2) Dieser Teil des Gesetzes findet auf Vertragsbedienstete der Freistädte Eisenstadt und Rust keine Anwendung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40010181","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 32","id":"LBG40008429","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 32**
 **Anwendung anderer landesgesetzlicher Vorschriften**
-(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten die Bestimmungen des Landesvertragsbedienstetengesetz 1985 sinngemäß anzuwenden.
-(2) Die im Landesvertragsbedienstetengesetz 1985 der Landesregierung eingeräumten Befugnisse stehen, soweit gesetzlich nicht anderes bestimmt wird, dem Bürgermeister (Obmann des Gemeindeverbandsausschusses) zu.
+(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten die Bestimmungen des Landesvertragsbedienstetengesetz 1985, sinngemäß anzuwenden.
+(1a) Auf Vertragsbedienstete der Gemeinden und Gemeindeverbände ist § 35a LBBG 2001 mit den in § 3 Abs. 3 angeführten Abweichungen anzuwenden.
+(1b) Die §§ 3d bis 3n des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, sind auf Vertragsbedienstete der Gemeinden und Gemeindeverbände nicht anzuwenden.
+(2) Die im Landesvertragsbedienstetengesetz 1985 der Landesregierung eingeräumten Befugnisse stehen, soweit gesetzlich nicht anderes bestimmt wird, der Bürgermeisterin oder dem Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) zu.
 (2a) Dem Gemeindevorstand obliegt die Aufnahme nicht ständiger Bediensteter für länger als sechs Monate, jedoch nicht für mehr als ein Jahr, die einverständliche Lösung und die vorzeitige Auflösung ihres Dienstverhältnisses.
 (3) Über die nachstehend angeführten Angelegenheiten hat, unbeschadet der Bestimmungen des Abs. 4, der Gemeinderat (Gemeindeverbandsausschuß) zu entscheiden und zu beschließen:
 - 1. Erlassung von Verordnungen
@@ -348,33 +380,33 @@ Gemeindevertragsbedienstete, die bei Inkrafttreten dieses Gesetzes gemäß § 5 
 - 3. Zuerkennung von Nebengebühren im Sinne des § 22 Vertragsbedienstetengesetz 1948 mit Ausnahme der Reisegebühren, des Fahrtkostenzuschusses und der Personalzulage
 - 4. Zuerkennung von Geldzuwendungen, auf die kein Rechtsanspruch besteht
 - 5. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Vertragsbedienstetengesetzes 1948
-- 6. Kündigung, einverständliche Lösung und vorzeitige Auflösung des Dienstverhältnisses, zu dessen Begründung der Gemeinderat (Gemeindeverbandsausschuß) gemäß Z 2 zuständig ist.
+- 6. Kündigung, einverständliche Lösung und vorzeitige Auflösung des Dienstverhältnisses, zu dessen Begründung der Gemeinderat (Gemeindeverbandsausschuß) gemäß Z 2 zuständig ist
 - 7. Abschluß von Dienstverträgen mit Gemeindevertragsbediensteten, in denen Regelungen getroffen werden, die von den Bestimmungen des Vertragsbedienstetengesetzes 1948 abweichen.
 (4) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach dem Landesvertragsbediensteten 1985 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 70 Abs. 4), obliegt der Landesregierung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG12001659","since":"1972-01-01"} -->
+<!-- {"label":"§ 33","id":"LBG40008431","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **III. Teil**
 **Gemeindeverbände**
 **§ 33**
 **Bildung, Änderung und Auflösung**
-(1) Die Landesregierung kann zur gemeinsamen Anstellung von Gemeindebeamten und Gemeindevertragsbediensteten, zur Besorgung der dienstrechtlichen Maßnahmen hinsichtlich der zu einem Gemeindeverband im Dienstverhältnis stehenden Gemeindebediensteten, sowie zur Bereitstellung der erforderlichen Sachmittel durch Verordnung aus Gemeinden desselben politischen Bezirkes Gemeindeverbände bilden. Hiebei ist auf die Bevölkerungszahl, die Flächenausdehnung der Gemeinden, die wirtschaftlichen Verhältnisse und auf die von ihnen zu erfüllenden Aufgaben Bedacht zu nehmen.
+(1) Die Landesregierung kann zur gemeinsamen Anstellung von Gemeindebeamtinnen und Gemeindebeamten und Gemeindevertragsbediensteten, zur Besorgung der dienstrechtlichen Maßnahmen hinsichtlich der zu einem Gemeindeverband im Dienstverhältnis stehenden Gemeindebediensteten, sowie zur Bereitstellung der erforderlichen Sachmittel durch Verordnung aus Gemeinden desselben politischen Bezirkes Gemeindeverbände bilden. Hiebei ist auf die Bevölkerungszahl, die Flächenausdehnung der Gemeinden, die wirtschaftlichen Verhältnisse und auf die von ihnen zu erfüllenden Aufgaben Bedacht zu nehmen.
 (2) In der Verordnung ist unter Bedachtnahme auf die wirtschaftliche Bedeutung, die Einwohnerzahl und Verkehrslage der beteiligten Gemeinden zu bestimmen, in welcher verbandsangehörigen Gemeinde der Gemeindeverband seinen Sitz hat.
 (3) Der Gemeindeverband ist aufzulösen oder zu ändern, wenn er den Bedingungen seines Bestandes (Abs. 1) nicht mehr entspricht.
 (4) Vor Bildung, Änderung oder Auflösung von Gemeindeverbänden sind die Gemeinderäte der zu einem Gemeindeverband zusammenzuschließenden bzw. zusammengeschlossenen Gemeinden und, wenn hiebei eine Gemeinde einem Gemeindeverband angehört, die Gemeinderäte sämtlicher diesem Gemeindeverband angehörigen Gemeinden zu hören.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG12001660","since":"1972-01-01"} -->
+<!-- {"label":"§ 34","id":"LBG40008430","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 34**
 **Organe des Gemeindeverbandes**
-(1) Die Organe des Gemeindeverbandes sind der Gemeindeverbandsausschuß und der Obmann des Gemeindeverbandsausschusses.
+(1) Die Organe des Gemeindeverbandes sind der Gemeindeverbandsausschuß und die Obfrau oder der Obmann des Gemeindeverbandsausschusses.
 (2) Der Gemeindeverbandsausschuß faßt seine Beschlüsse in Sitzungen, die in der Sitzgemeinde (§ 33 Abs. 2) des Gemeindeverbandes abzuhalten sind. Er tritt hiezu nach Bedarf, mindestens jedoch einmal im Jahr zusammen.
-(3) Auf die Sitzungen und Beschlüsse des Gemeindeverbandsausschusses sind die Bestimmungen der §§ 36 - 42 und 44 Abs. 1 - 6 der Bgld. Gemeindeordnung sinngemäß anzuwenden; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle des Bürgermeisters der Obmann des Gemeindeverbandsausschusses.
+(3) Auf die Sitzungen und Beschlüsse des Gemeindeverbandsausschusses sind die Bestimmungen der §§ 36 - 42 und 44 Abs. 1 - 6 der Bgld. Gemeindeordnung sinngemäß anzuwenden; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle der Bürgermeisterin oder des Bürgermeisters die Obfrau oder der Obmann des Gemeindeverbandsausschusses.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG12001661","since":"1972-01-01"} -->
+<!-- {"label":"§ 35","id":"LBG40008432","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 35**
 **Mitglieder des Gemeindeverbandsausschusses**
@@ -386,12 +418,12 @@ mit 1501 bis 2000 Einwohnern 4
 mit 2001 bis 3000 Einwohnern 5
 und mit mehr als 3000 Einwohnern 6
 zu betragen.
-(3) Die Mitglieder (Ersatzmänner) des Gemeindeverbandsausschusses werden für die Funktionsdauer des Gemeinderates gewählt. Nach Ablauf der Funktionsdauer des Gemeinderates oder nach dessen Auflösung bleiben sie bis zur Durchführung der Neuwahl durch den Gemeinderat im Amt.
-(4) Scheidet ein Mitglied (Ersatzmann) vor Ablauf seiner Amtsdauer aus dem Gemeindeverbandsausschuß aus, ist für den Rest der Amtsdauer ein Nachfolger zu wählen.
+(3) Die Mitglieder (Ersatzmitglieder) des Gemeindeverbandsausschusses werden für die Funktionsdauer des Gemeinderates gewählt. Nach Ablauf der Funktionsdauer des Gemeinderates oder nach dessen Auflösung bleiben sie bis zur Durchführung der Neuwahl durch den Gemeinderat im Amt.
+(4) Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf seiner Amtsdauer aus dem Gemeindeverbandsausschuß aus, ist für den Rest der Amtsdauer eine Nachfolgerin oder ein Nachfolger zu wählen.
 (5) Das Amt des Mitgliedes des Gemeindeverbandsausschusses ist ein Ehrenamt. Den Mitgliedern des Gemeindeverbandsausschusses gebührt aus Mitteln der Gemeinde, die sie in den Gemeindeverbandsausschuß entsendet hat, die Vergütung der mit der Ausübung ihres Amtes verbundenen baren Auslagen sowie der Ersatz des tatsächlich entgangenen Arbeitsverdienstes. Im Streitfalle entscheidet der Gemeinderat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG12001662","since":"1972-01-01"} -->
+<!-- {"label":"§ 36","id":"LBG40008889","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
 
 **§ 36**
 **Wahl des Obmannes**
@@ -399,14 +431,14 @@ zu betragen.
 (2) In seiner ersten Sitzung hat der Gemeindeverbandsausschuß aus seiner Mitte den Obmann und den Obmannstellvertreter zu wählen. Bis zur Wahl des Obmannes führt der Bürgermeister der Sitzgemeinde den Vorsitz.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40010184","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 37","id":"LBG40008434","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 37**
 **Aufbringung der Mittel**
-(1) Von dem von den Gemeindeverbänden nach Maßgabe des I. und II. Teiles dieses Gesetzes zu tragenden Aufwand einschließlich des Beitrages zum Pensionsaufwand für Gemeindebeamte (§ 22 Abs. 4) haben ein Viertel vorweg die Gemeinden zu tragen, in welchen sich der Sitz des Gemeindeverbandes befindet. Die anderen drei Viertel tragen alle Gemeinden des Gemeindeverbandes einschließlich der Sitzgemeinde nach Maßgabe ihrer Einwohnerzahl. Die Einwohnerzahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
+(1) Von dem von den Gemeindeverbänden nach Maßgabe des I. und II. Teiles dieses Gesetzes zu tragenden Aufwand einschließlich des Beitrages zum Pensionsaufwand für Gemeindebeamtinnen und Gemeindebeamte (§ 22 Abs. 4) haben ein Viertel vorweg die Gemeinden zu tragen, in welchen sich der Sitz des Gemeindeverbandes befindet. Die anderen drei Viertel tragen alle Gemeinden des Gemeindeverbandes einschließlich der Sitzgemeinde nach Maßgabe ihrer Einwohnerzahl. Die Einwohnerzahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
 (2) Abweichungen von dem im Absatz 1 festgelegten Kostenteilungsschlüssel können durch übereinstimmende Gemeinderatsbeschlüsse der verbandsangehörigen Gemeinden verfügt werden.
-(3) Die Obmänner der Gemeindeverbandsausschüsse haben den von den Gemeindeverbänden voraussichtlich zu tragenden Aufwand den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
-(4) Für die Haushaltsführung der Gemeindeverbände gelten sinngemäß die Bestimmungen des IV. Hauptstückes der Bgld. Gemeindeordnung; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle des Bürgermeisters der Obmann des Gemeindeverbandsausschusses.
+(3) Die Obfrauen und die Obmänner der Gemeindeverbandsausschüsse haben den von den Gemeindeverbänden voraussichtlich zu tragenden Aufwand den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
+(4) Für die Haushaltsführung der Gemeindeverbände gelten sinngemäß die Bestimmungen des 4. Hauptstücks der Burgenländischen Gemeindeordnung 2003; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle der Bürgermeisterin oder des Bürgermeisters die Obfrau oder der Obmann des Gemeindeverbandsausschusses.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40008435","since":"2006-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
@@ -438,24 +470,24 @@ zu betragen.
 Die Freistädte Eisenstadt und Rust haben ihre in diesem Teil des Gesetzes geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40010193","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
+<!-- {"label":"§ 41","id":"LBG40008436","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **2. Abschnitt**
-**Bestimmungen über das Disziplinarverfahren gegen Beamte**
+**Bestimmungen über das Disziplinarverfahren gegen Beamtinnen und Beamte**
 **§ 41**
 **Disziplinarbehörden**
 Disziplinarbehörden sind
-- 1. der Stadtsenat; dieser ist zuständig zur virläufigen Suspendierung (§ 128 LBDG 1997) und zur Erlassung von Disziplinarverfügungen (§ 148 LBDG 1997) hinsichtlich der Beamten der Stadt;
-- 2. die Disziplinarkommission für Landesbeamte (§ 116 LBDG 1997), diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamten der Stadt;
-- 3. die Disziplinaroberkommission für Landesbeamte (§ 117 LBDG 1997); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landesbeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Landesbeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
+- 1. der Stadtsenat; dieser ist zuständig zur vorläufigen Suspendierung (§ 128 LBDG 1997) und zur Erlassung von Disziplinarverfügungen (§ 148 LBDG 1997) hinsichtlich der Beamtinnen und Beamten der Stadt;
+- 2. die Disziplinarkommission für Landesbeamtinnen und Landesbeamte (§ 116 LBDG 1997); diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamtinnen und Beamten der Stadt;
+- 3. die Disziplinaroberkommission für Landesbeamtinnen und Landesbeamte (§ 117 LBDG 1997); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landesbeamtinnen und Landesbeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Landesbeamtinnen und Landesbeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamtinnen und Landesbeamte steht kein ordentliches Rechtsmittel zu.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40010194","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 42","id":"LBG40008437","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 42**
 **Disziplinaranzeige**
 (1) Die Erstattung der Disziplinaranzeige obliegt dem Stadtsenat.
-(2) Hat ein Beamter die Einleitung eines Disziplinarverfahrens gegen sich selbst beantragt, so ist auf Verlangen des Beamten dieser Antrag unverzüglich dem Vorsitzenden der Disziplinarkommission für Landesbeamte und dem Disziplinaranwalt zu übermitteln.
+(2) Hat eine Beamtin oder ein Beamter die Einleitung eines Disziplinarverfahrens gegen sich selbst beantragt, so ist auf Verlangen der Beamtin oder des Beamten dieser Antrag unverzüglich der oder dem Vorsitzenden der Disziplinarkommission für Landesbeamtinnen und Landesbeamte und der Disziplinaranwältin oder dem Disziplinaranwalt zu übermitteln.
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG12001665","since":"1972-01-01"} -->
@@ -482,27 +514,34 @@ Disziplinarbehörden sind
 (5) (Verfassungsbestimmung) Der zweite Halbsatz des § 46 Abs. 2 der Bgld. Gemeindeordnung wird aufgehoben; an die Stelle des Strichpunktes ist ein Punkt zu setzen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG12006047","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 45","id":"LBG40008438","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
-**§ 45**
-**Sprachliche Gleichbehandlung**
-Soweit in diesem Gesetz personenbezogene Ausdrücke in geschlechtsspezifischer Form verwendet werden, gelten sie auch für Personen des jeweils anderen Geschlechts. Sie können, soweit dies sprachlich möglich ist, von Frauen in weiblicher Form geführt werden. Die weibliche Form der Amtstitel “Gemeindeamtmann” und “Gemeindeoberamtmann” ist “Gemeindeamtfrau” bzw. “Gemeindeoberamtfrau”.
+§ 45 entfällt laut LGBl. Nr. 27/2008.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40010195","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
+<!-- {"label":"§ 46","id":"LBG40008439","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 46**
 **Verweisungen auf andere Gesetze**
-Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist , sind diese Gesetze in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Burgenländische Gemeindeordnung, LGBl. Nr. 37/1965, in der jeweils geltenden Fassung;
-- 2. Landesbeamtengesetz 1985, LGBl. Nr. 48, in der jeweils geltenden Fassung;
-- 3. Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung;
-- 4. Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung;
-- 5. Gehaltsgesetz 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung;
-- 6. Pensionsgesetz 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung;
-- 7. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung;
-- 8. Allgemeines Sozialversicherungsgesetz - ASVG - BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 138/1998;
-- 9. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 158/1998.
+Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Gesetze in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
+- 1. Burgenländische Gemeindeordnung, LGBl. Nr. 55/2003, in der jeweils geltenden Fassung;
+- 2. Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung;
+- 3. Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung;
+- 4. Landesbeamten-Besoldungsrechtsgesetz 2001 - LBBG 2001, LGBl. Nr. 67, in der jeweils geltenden Fassung;
+- 5. Landesbeamten-Pensionsgesetz 2002 - LBPG 2002, LGBl. Nr. 103, in der jeweils geltenden Fassung;
+- 6. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung;
+- 7. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 76/2007;
+- 8. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2001;
+- 9. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 8/2005.
+
+## § 47
+<!-- {"label":"§ 47","id":"LBG40008440","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+
+**§ 47**
+**Inkrafttreten**
+In der Fassung des Gesetzes LGBl. Nr. 27/2008 treten in Kraft:
+- 1. § 3 Abs. 3 und § 38 Abs. 3 mit 1. Jänner 2006,
+- 2. der Titel, die Überschrift des I. Teils, § 1, § 3 Abs. 1 und 2, §§ 4, 5, die Überschrift zu § 6, § 6 Abs. 1, 2, 3 und 4, § 7 Abs. 1, §§ 8, 9, 10 Abs. 3, §§ 11 bis 18, § 19 samt Überschrift, § 20 Abs. 2, § 22 Abs. 1, 2 und 3, § 23 Abs. 2, §§ 25, 26, 27 Abs. 2, § 29 samt Überschrift, § 32 Abs. 1a, 1b und 2, § 33 Abs. 1, § 34 Abs. 1 und 3, § 35 Abs. 1, 3 und 4, die Überschrift zu § 36, § 36 Abs. 1 und 2, § 37 Abs. 1, 3 und 4, § 38 Abs. 1, 2 und 4 und die Überschrift zu § 38, die Überschrift des 2. Abschnitts des IV. Teils, § 41, § 42 Abs. 2, § 46, § 47 sowie der Entfall des § 39 Abs. 2 und 3, des § 30 und des § 45 mit 1. Jänner 2007.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
