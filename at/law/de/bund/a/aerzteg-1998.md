@@ -41,9 +41,9 @@ language_status: "official"
 (3) Jeder zur selbständigen Ausübung des Berufes berechtigte Arzt ist befugt, ärztliche Zeugnisse auszustellen und ärztliche Gutachten zu erstatten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40022818","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40080317","since":"2007-01-01","amended_by":"BGBl. I Nr. 122/2006"} -->
 
-§ 3. (1) Die selbstständige Ausübung des ärztlichen Berufes ist ausschließlich Ärzten für Allgemeinmedizin und approbierten Ärzten sowie Fachärzten vorbehalten. Die selbstständige Ausübung des ärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform einer offenen Erwerbsgesellschaft zulässig.
+§ 3. (1) Die selbstständige Ausübung des ärztlichen Berufes ist ausschließlich Ärzten für Allgemeinmedizin und approbierten Ärzten sowie Fachärzten vorbehalten. Die selbstständige Ausübung des ärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform einer offenen Gesellschaft zulässig.
 (2) Die selbständige Ausübung des ärztlichen Berufes besteht in der eigenverantwortlichen Ausführung der im § 2 Abs. 2 und 3 umschriebenen Tätigkeiten, gleichgültig, ob solche Tätigkeiten freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt werden.
 (3) Die in Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt befindlichen Ärzte (Turnusärzte) sind lediglich zur unselbstständigen Ausübung der im § 2 Abs. 2 und 3 umschriebenen Tätigkeiten in den gemäß §§ 9 bis 11 als Ausbildungsstätten anerkannten Einrichtungen, im Rahmen von Lehrpraxen bzw. Lehrgruppenpraxen oder in Lehrambulatorien unter Anleitung und Aufsicht der ausbildenden Ärzte berechtigt. Sofern krankenanstaltenrechtliche Organisationsvorschriften keine dauernde Anwesenheit eines Facharztes erfordern, können Turnusärzte, die bereits über die entsprechenden Kenntnisse und Fertigkeiten verfügen, vorübergehend auch ohne Aufsicht eines für die Ausbildung verantwortlichen Facharztes tätig werden.
 (4) Anderen als den in den Abs. 1 und 3 Genannten ist jede Ausübung des ärztlichen Berufes verboten.
@@ -681,20 +681,20 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 (5) Im Falle des Ablebens des bisherigen Ordinationsstätteninhabers oder des Wohnsitzarztes, sofern nicht Abs. 4 erster und zweiter Satz Anwendung findet, ist sein Erbe oder sonstiger Rechtsnachfolger unter Wahrung des Datenschutzes verpflichtet, die Dokumentation für die der Aufbewahrungspflicht entsprechende Dauer gegen Kostenersatz dem Amt der zuständigen Landesregierung oder einem von diesem Amt benannten Dritten zu übermitteln. Im Falle automationsunterstützter Führung der Dokumentation ist diese, falls erforderlich, nach entprechender Sicherung der Daten auf geeigneten Datenträgern zur Einhaltung der Aufbewahrungspflicht, unwiederbringlich zu löschen; dies gilt auch in allen anderen Fällen, insbesondere nach Ablauf der Aufbewahrungsfrist, in denen die Dokumentation nicht mehr weitergeführt wird.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40022864","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 52","id":"NOR40080325","since":"2007-01-01","amended_by":"BGBl. I Nr. 122/2006"} -->
 
 **Ordinations- und Apparategemeinschaften**
 § 52. (1) Die Zusammenarbeit von freiberuflich tätigen Ärzten im Sinne des § 49 Abs. 2 kann bei Wahrung der Eigenverantwortlichkeit eines jeden Arztes auch in der gemeinsamen Nutzung von Ordinationsräumen (Ordinationsgemeinschaft) und/oder von medizinischen Geräten (Apparategemeinschaft) bestehen.
 (2) Ordinations- und Apparategemeinschaften dürfen nur zwischen den im Abs. 1 genannten Ärzten begründet werden. Die Tätigkeit der Gemeinschaft muß ausschließlich als freiberufliche Tätigkeit im Sinne des § 49 Abs. 2 anzusehen sein, und es muß jeder einzelne Arzt im Rahmen der Gemeinschaft freiberuflich im Sinne des § 49 Abs. 2 tätig werden.
-(3) Ordinations- und Apparategemeinschaften dürfen unbeschadet von Abs. 2 darüber hinaus auch zwischen den im Abs. 1 genannten Ärzten und einer Gruppenpraxis in der Rechtsform einer offenen Erwerbsgesellschaft begründet werden.
+(3) Ordinations- und Apparategemeinschaften dürfen unbeschadet von Abs. 2 darüber hinaus auch zwischen den im Abs. 1 genannten Ärzten und einer Gruppenpraxis in der Rechtsform einer offenen Gesellschaft begründet werden.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40071976","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 52a","id":"NOR40080322","since":"2007-01-01","amended_by":"BGBl. I Nr. 122/2006"} -->
 
 **Gruppenpraxen**
 § 52a. (1) Die Zusammenarbeit von Ärzten kann weiters auch als selbstständig berufsbefugte (§ 3 Abs. 1) Gruppenpraxis erfolgen. Eine Gruppenpraxis kann auch mit einem Angehörigen des zahnärztlichen Berufs oder Dentistenberufs errichtet werden; in diesem Fall richtet sich die Frage der Berufsberechtigung auch nach dem Zahnärztegesetz.
 (2) Die Berufsbefugnis einer Gruppenpraxis ergibt sich aus der Berufsbefugnis der an der Gruppenpraxis als persönlich haftende Gesellschafter beteiligten Ärzte, Zahnärzte und Dentisten. Unter den Gesellschaftern mit gleicher Fachrichtung ist die freie Arztwahl des Patienten zu gewährleisten.
-(3) Die Zusammenarbeit als Gruppenpraxis hat in der Rechtsform einer offenen Erwerbsgesellschaft im Sinne des § 1 Erwerbsgesellschaftengesetz (EGG), BGBl. Nr. 257/1990, zu erfolgen.
+(3) Die Zusammenarbeit als Gruppenpraxis hat in der Rechtsform einer offenen Gesellschaft im Sinne des § 105 des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch - UGB), BGBl. I Nr. 120/2005, zu erfolgen.
 (4) Der Gruppenpraxis dürfen nur zur selbstständigen Berufsausübung berechtigte Ärzte, Zahnärzte und Dentisten als persönlich haftende Gesellschafter angehören. Andere Personen dürfen der Gruppenpraxis nicht als Gesellschafter angehören und daher am Umsatz oder Gewinn nicht beteiligt sein.
 (5) Jeder Gesellschafter ist allein zur Geschäftsführung und Vertretung befugt. Die vorübergehende Einstellung oder Untersagung der Berufsausübung bis zur Dauer von sechs Monaten hindert Ärzte nicht an der Zugehörigkeit zur Gesellschaft, wohl aber an der Vertretung und an der Geschäftsführung.
 (6) Über Fragen der Ausübung eines bestimmten Berufes (Abs. 2) entscheiden ausschließlich die entsprechend berufsbefugten Gesellschafter. Gegen den Willen jener Gesellschafter, die über die den Gegenstand einer Entscheidung überwiegend betreffende Berufsberechtigung verfügen, darf keine Entscheidung getroffen werden. Alle Gesellschafter müssen ihre Rechte in eigenem Namen und für eigene Rechnung innehaben. Die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig. Die selbstständige Ausübung des ärztlichen Berufes darf nicht an eine Weisung oder Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
