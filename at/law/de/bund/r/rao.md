@@ -13,7 +13,7 @@ language_status: "official"
 # Rechtsanwaltsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40058241","since":"2005-07-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40072079","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 Rechtsanwaltsordnung.
 I. Abschnitt.
@@ -28,14 +28,15 @@ Erfordernisse zur Ausübung der Rechtsanwaltschaft.
 - f) die Teilnahme an den nach den Richtlinien für die Ausbildung von Rechtsanwaltsanwärtern erforderlichen Ausbildungsveranstaltungen im Ausmaß von höchstens 42 Halbtagen, davon zwingend 6 Halbtage Mediationsausbildung;
 - g) der Abschluß einer Haftpflichtversicherung nach § 21a.
 (3) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist der österreichischen Staatsbürgerschaft gleichzuhalten.
+(4) Der Rechtsanwalt kann sich nur dann in das Firmenbuch eintragen lassen, wenn er die Rechtsanwaltschaft in Form einer Rechtsanwaltschafts-Gesellschaft ausübt.
+(5) Die Eintragung der Berufsbezeichnung "Rechtsanwalt" in das Firmenbuch darf nur unter Nachweis der Zustimmung der Rechtsanwaltskammer erfolgen.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40012428","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+<!-- {"label":"§ 1a","id":"NOR40072080","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 1a. (1) Die Ausübung der Rechtsanwaltschaft ist auch in der Rechtsform der Gesellschaft bürgerlichen Rechts, der eingetragenen Erwerbsgesellschaft (Rechtsanwalts-Partnerschaft) und der Gesellschaft mit beschränkter Haftung zulässig. Sie bedarf der Eintragung in die Liste der Rechtsanwalts-Gesellschaften bei der Rechtsanwaltskammer, in deren Sprengel die Gesellschaft ihren Kanzleisitz hat.
+§ 1a. (1) Die Ausübung der Rechtsanwaltschaft ist auch in der Rechtsform der Gesellschaft bürgerlichen Rechts, in der Rechtsform der offenen Gesellschaft oder der Kommanditgesellschaft (Rechtsanwalts-Partnerschaft) und der Gesellschaft mit beschränkter Haftung zulässig. Die Ausübung der Rechtsanwaltschaft darf nur im Einklang mit den berufsrechtlichen Vorschriften erfolgen. Sie bedarf der Eintragung in die Liste der Rechtsanwalts-Gesellschaften bei der Rechtsanwaltskammer, in deren Sprengel die Gesellschaft ihren Kanzleisitz hat.
 (2) Die beabsichtigte Errichtung der Gesellschaft ist unter Verwendung eines vom Österreichischen Rechtsanwaltskammertag aufzulegenden Formblatts beim Ausschuß der zuständigen Rechtsanwaltskammer anzumelden. Die Anmeldung hat zu enthalten:
-- 1. die Art der Gesellschaft und die Gesellschaftsbezeichnung, die einen Hinweis auf die Ausübung der Rechtsanwaltschaft zu enthalten hat, bei einer Rechtsanwalts-Partnerschaft und einer Gesellschaft mit beschränkter Haftung die Firma (§ 6 EGG;
-§ 1b);
+- 1. die Art der Gesellschaft und die Gesellschaftsbezeichnung, die einen Hinweis auf die Ausübung der Rechtsanwaltschaft zu enthalten hat, bei einer Rechtsanwalts-Partnerschaft und einer Gesellschaft mit beschränkter Haftung die Firma (§ 19 Abs. 1 Z 4 UGB; § 1b);
 - 2. Namen, Anschriften, Kanzleisitze und Berufsbezeichnungen der zur Vertretung und Geschäftsführung berechtigten Gesellschafter sowie Namen und Anschriften der übrigen Gesellschafter; § 12 Abs. 1 EuRAG, BGBl. I Nr. 27/2000, gilt sinngemäß;
 - 3. den Kanzleisitz der Gesellschaft;
 - 4. alle weiteren Angaben, aus denen hervorgeht, daß die Erfordernisse der §§ 21a und 21c erfüllt sind;
@@ -46,9 +47,9 @@ Erfordernisse zur Ausübung der Rechtsanwaltschaft.
 (6) Die Rechtsanwälte betreffenden Vorschriften gelten sinngemäß auch für Rechtsanwalts-Gesellschaften.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40012429","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+<!-- {"label":"§ 1b","id":"NOR40072081","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 1b. (1) Die Firma oder die Bezeichnung einer Rechtsanwalts-Gesellschaft darf nur die Namen eines oder mehrerer der folgenden Personen enthalten: eines Gesellschafters, der Rechtsanwalt im Sinn des § 21c Z 1 lit. a ist, oder eines ehemaligen Rechtsanwalts, der auf die Rechtsanwaltschaft verzichtet hat und im Zeitpunkt der Verzichtleistung Gesellschafter war oder dessen als Rechtsanwalts-Gesellschaft oder Einzelunternehmen geführte Kanzlei von der Gesellschaft fortgeführt wird. Die Namen anderer Personen dürfen in die Firma nicht aufgenommen werden. § 12 Abs. 1 EuRAG, BGBl. I Nr. 27/2000, gilt sinngemäß. Als Sachbestandteil ist nur ein Hinweis auf die Ausübung der Rechtsanwaltschaft aufzunehmen.
+§1b. (1) Die Firma oder die Bezeichnung einer Rechtsanwalts-Gesellschaft darf nur die Namen eines oder mehrerer der folgenden Personen enthalten: eines Gesellschafters, der Rechtsanwalt im Sinn des §21c Z1 lit.a ist, oder eines ehemaligen Rechtsanwalts, der auf die Rechtsanwaltschaft verzichtet hat und im Zeitpunkt der Verzichtleistung Gesellschafter war oder dessen als Rechtsanwalts-Gesellschaft oder Einzelunternehmen geführte Kanzlei von der Gesellschaft fortgeführt wird. Die Namen anderer Personen dürfen in die Firma nicht aufgenommen werden. §12 Abs.1 EuRAG, BGBl.I Nr.27/2000, gilt sinngemäß. Als Sachbestandteil ist nur ein Hinweis auf die Ausübung der Rechtsanwaltschaft aufzunehmen. An die Stelle der Bezeichnung “offene Gesellschaft” kann die Bezeichnung “Partnerschaft” oder - sofern die Firma nicht die Namen aller Gesellschafter enthält - der Zusatz “und () Partner”, an die Stelle der Bezeichnung “Kommanditgesellschaft” kann die Bezeichnung “Kommandit-Partnerschaft” treten.
 (2) Die Bezeichnung des Rechtsanwaltsunternehmens, das in Form einer Rechtsanwalts-Partnerschaft oder einer Gesellschaft mit beschränkter Haftung fortgesetzt wird, darf - jedoch nur mit einem die neue Rechtsform andeutenden Zusatz - weitergeführt werden.
 
 ## § 2
@@ -249,9 +250,12 @@ Hegt der Rechtsanwalt Zweifel, ob die Partei auf eigene Rechnung handelt, oder h
 - c) der Betrieb solcher Beschäftigungen, welche dem Ansehen des Rechtsanwaltsstandes zuwiderlaufen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40045404","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 21","id":"NOR40072082","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 21. Die Wahl und Aenderung des Kanzleisitzes ist dem Rechtsanwalt gestattet; jedoch hat er vor seiner Uebersiedlung die Anzeige hievon bei dem Ausschusse seiner Rechtsanwaltskammer, sowie bei jenem des neugewählten Kanzleisitzes zu erstatten. Diese Anzeige ist vom Ausschusse der Rechtsanwaltskammer im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) unverzüglich und allgemein zugänglich zu veröffentlichen und hievon das Oberlandesgericht, der oberste Gerichtshof und das Staatsamt für Justiz in Kenntniß zu setzen.
+§. 21. (1) Die Wahl und Aenderung des Kanzleisitzes ist dem Rechtsanwalt gestattet; jedoch hat er vor seiner Uebersiedlung die Anzeige hievon bei dem Ausschusse seiner Rechtsanwaltskammer, sowie bei jenem des neugewählten Kanzleisitzes zu erstatten. Diese Anzeige ist vom Ausschusse der Rechtsanwaltskammer im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) unverzüglich und allgemein zugänglich zu veröffentlichen und hievon das Oberlandesgericht, der oberste Gerichtshof und das Staatsamt für Justiz in Kenntniß zu setzen.
+(2) Der Rechtsanwalt ist berechtigt, sich im Rahmen seiner Berufstätigkeit einer sicheren elektronischen Signatur (§ 2 Z 3 SigG) als Rechtsanwalt zu bedienen, die seiner Berufsausübung als Rechtsanwalt vorbehalten ist (elektronische Anwaltssignatur). Das Verlangen auf Ausstellung des qualifizierten Zertifikats und der Ausweiskarte für die elektronische Anwaltssignatur ist gemäß § 8 Abs. 2 SigG bei der zuständigen Rechtsanwaltskammer einzubringen. In das qualifizierte Zertifikat ist die Berufsbezeichnung aufzunehmen. Die Verwendung eines Pseudonyms gemäß § 5 Abs. 1 Z 3 SigG ist unzulässig. Der Inhalt des qualifizierten Zertifikats ist vom Zertifizierungsdiensteanbieter im Internet gesichert abfragbar zu machen. Bei jeder Änderung der Daten im qualifizierten Zertifikat ist dieses zu widerrufen. Die davon betroffene Ausweiskarte ist der Rechtsanwaltskammer zurückzustellen. Diese hat auf Antrag eine Ausweiskarte, die mit einem neuen qualifizierten Zertifikat versehen ist, auszugeben.
+(3) Mit dem Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft (§ 34 Abs. 1) erlischt auch die Befugnis zur Verwendung der elektronischen Anwaltssignatur, die Ausweiskarte ist umgehend der zuständigen Rechtsanwaltskammer zurückzustellen; in den Fällen des § 34 Abs. 2 ruht auch die Befugnis zur Verwendung der elektronischen Anwaltssignatur. Die Rechtsanwaltskammer hat das Ruhen oder Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft unverzüglich dem Österreichischen Rechtsanwaltskammertag mitzuteilen und den Widerruf des Zertifikats beim Zertifizierungsdiensteanbieter zu veranlassen. In diesen Fällen hat der Zertifizierungsdiensteanbieter das Zertifikat auf Verlangen der Rechtsanwaltskammer unverzüglich zu widerrufen (§ 9 SigG). Das Ruhen oder Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft muss aus dem elektronischen Verzeichnis für die Anwaltssignaturen ersichtlich sein.
+(4) Die Ausweiskarte für die elektronische Anwaltssignatur berechtigt den Rechtsanwalt, mit Zustimmung der Partei öffentliche und private Urkunden im anwaltlichen Urkundenarchiv (§ 91c und § 91d GOG) unter Beifügung seiner elektronischen Anwaltssignatur zu speichern. Den Parteien ist vom Rechtsanwalt elektronischer Zugang zu diesen Urkunden zu ermöglichen (§ 91c Abs. 3 GOG). Ist ein mittlerweiliger Stellvertreter nach § 34 Abs. 4 bestellt, so hat dieser den Parteien den Zugang zu gewähren; fehlt ein solcher, ist den Parteien der Zugang zu diesen Urkunden vom Österreichischen Rechtsanwaltskammertag zu ermöglichen. Die Parteien sind berechtigt, in der in den Richtlinien vorgesehenen Form auch anderen Personen elektronischen Zugang zu diesen Urkunden einzuräumen. Außer den im Gesetz angeführten Fällen darf ein Zugriff auf diese Urkunden nur über gerichtlichen Auftrag dem Gericht oder im Rahmen der standesrechtlichen Aufsicht über Auftrag der zuständigen Rechtsanwaltskammer dieser ermöglicht werden.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40022103","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -270,7 +274,7 @@ Hegt der Rechtsanwalt Zweifel, ob die Partei auf eigene Rechnung handelt, oder h
 (2) Der Rechtsanwalt hat den Rechtsanwaltsanwärter sowie die sonstigen bei ihm Beschäftigten durch geeignete Maßnahmen mit den Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, vertraut zu machen. Diese Maßnahmen schließen unter anderem die Teilnahme des Rechtsanwalts und des Rechtsanwaltsanwärters an besonderen Fortbildungsprogrammen (§ 28 Abs. 2) zur Erkennung mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängender Geschäfte und richtigem Verhalten in solchen Fällen ein.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40012456","since":"2000-05-24","amended_by":"BGBl. I Nr. 27/2000"} -->
+<!-- {"label":"§ 21c","id":"NOR40072083","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 21c. Bei Gesellschaften zur Ausübung der Rechtsanwaltschaft müssen jederzeit folgende Erfordernisse erfüllt sein:
 - 1. Gesellschafter dürfen nur sein
@@ -290,9 +294,9 @@ eigene Rechnung innehaben; die treuhändige Übertragung und Ausübung von Gesel
 - 8. Rechtsanwälte dürfen keinem weiteren beruflichen
 Zusammenschluss in Österreich angehören. Der Gesellschaftsvertrag kann jedoch vorsehen, dass ein Rechtsanwalt die Rechtsanwaltschaft auch außerhalb der Gesellschaft ausüben darf. Die Beteiligung von Rechtsanwalts-Gesellschaften an anderen Zusammenschlüssen zur gemeinschaftlichen Berufsausübung in Österreich ist unzulässig.
 - 9. Alle der Gesellschaft angehörenden Rechtsanwälte müssen allein
-zur Vertretung und zur Geschäftsführung befugt sein. Sie können die Vertretung und Geschäftsführung jedoch nur im Rahmen ihrer eigenen beruflichen Befugnisse ausüben. Alle anderen Gesellschafter müssen von der Vertretung und Geschäftsführung ausgeschlossen sein.
+zur Vertretung und zur Geschäftsführung befugt sein. Sie können die Vertretung und Geschäftsführung jedoch nur im Rahmen ihrer eigenen beruflichen Befugnisse ausüben. Alle anderen Gesellschafter müssen von der Vertretung und Geschäftsführung ausgeschlossen sein. Dies gilt sinngemäß auch im Fall der Liquidation. Als Liquidator kann nur ein Rechtsanwalt bestellt werden, solange die Ausübung der Rechtsanwaltschaft noch nicht abgeschlossen ist. Soweit §§ 117 und 140 UGB zur Anwendung gelangen, steht der Entscheidung eines Gerichts auch ein im Schiedsverfahren wirksam ergangener Schiedsspruch gleich.
 - 9a. In einer Rechtsanwalts-Gesellschaft in Form einer Gesellschaft
-mit beschränkter Haftung dürfen andere Personen als Rechtsanwalts-Gesellschafter nicht zum Geschäftsführer bestellt werden. Prokura darf nicht erteilt werden.
+mit beschränkter Haftung dürfen andere Personen als Rechtsanwalts-Gesellschafter nicht zum Geschäftsführer bestellt werden. In einer Rechtsanwalts-Gesellschaft können Prokura und Handlungsvollmacht nicht wirksam erteilt werden.
 - 10. Am Kapital der Gesellschaft muss Rechtsanwälten die Mehrheit
 und bei der Willensbildung ein bestimmender Einfluss zukommen. Die Ausübung des Mandats durch den der Gesellschaft angehörenden Rechtsanwalt darf nicht an eine Weisung oder eine Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
 
@@ -318,12 +322,12 @@ und bei der Willensbildung ein bestimmender Einfluss zukommen. Die Ausübung des
 § 21g. Rechtsanwälte dürfen als Dienstnehmer ein Dienstverhältnis, dessen Gegenstand auch Tätigkeiten umfasst, die zu den befugten Aufgaben des Rechtsanwalts gehören, nur mit einem Rechtsanwalt oder einer Rechtsanwalts-Gesellschaft eingehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40012461","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 22","id":"NOR40072084","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-III. Abschnitt
-Die Rechtsanwaltskammer und deren Ausschuß.
+III. Abschnitt Die Rechtsanwaltskammer und deren Ausschuß.
 §. 22. (1) Die Rechtsanwaltskammern werden durch sämmtliche in die Liste eingetragene Rechtsanwälte, welche in dem derzeit bestehenden Sprengel jeder Kammer ihren Kanzleisitz haben, gebildet.
 (2) Die Rechtsanwaltskammern sind Körperschaften des öffentlichen Rechtes; sie sind berechtigt, das Staatswappen zu führen. Das Amtssiegel einer Rechtsanwaltskammer hat das Staatswappen und als Umschrift die Bezeichnung der Rechtsanwaltskammer zu enthalten.
+(3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Rechtsanwaltskammer hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Rechtsanwaltskammer (§19 Abs.3 E-GovG) und des Vermerks “als Präsident der Rechtsanwaltskammer” zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40072085","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
@@ -393,6 +397,11 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (2) Dem Ausschuß obliegen außerdem alle Aufgaben, die nicht durch Gesetz einem anderen Organ zugewiesen sind.
 (3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß für nötig findet oder wenn es ein Fünftel der Kammermitglieder verlangt.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40072087","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+
+§29. Auf Antrag und gegen Kostenersatz hat die Rechtsanwaltskammer ihren Mitgliedern Ausweiskarten auszustellen, die amtliche Lichtbildausweise im Sinn des §8b Abs.2 sein müssen und für die elektronische Anwaltssignatur zu verwenden sind.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40022105","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
@@ -418,7 +427,7 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (5) Das in den bestehenden Gesetzen über das Civil- und Strafverfahren begründete Recht zur Verhängung von Geldstrafen kann auch gegen Rechtsanwälte geübt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40073968","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40073970","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 IV. Abschnitt.
 Erlöschung der Rechtsanwaltschaft.
@@ -439,13 +448,14 @@ Erlöschung der Rechtsanwaltschaft.
 (6) Abs. 1 Z 1 und Abs. 5 gelten sinngemäß für den Verlust der Staatsangehörigkeit zu einem der in § 1 Abs. 3 und § 30 Abs. 5 genannten Staaten. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger eines der in § 1 Abs. 3 und § 30 Abs. 5 genannten Staaten bleibt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40045408","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 35","id":"NOR40072089","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-V. ABSCHNITT
-Österreichischer Rechtsanwaltskammertag
-§ 35. (1) Der Österreichische Rechtsanwaltskammertag setzt sich aus den Rechtsanwaltskammern Österreichs zusammen. Er ist eine Körperschaft des öffentlichen Rechtes und hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
-(2) Der Österreichische Rechtsanwaltskammertag ist berechtigt, das Staatswappen zu führen; sein Amtssiegel hat das Staatswappen und die Umschrift "Österreichischer Rechtsanwaltskammertag" zu enthalten.
+**V. ABSCHNITT**
+**Österreichischer Rechtsanwaltskammertag**
+§35. (1) Der Österreichische Rechtsanwaltskammertag setzt sich aus den Rechtsanwaltskammern Österreichs zusammen. Er ist eine Körperschaft des öffentlichen Rechtes und hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
+(2) Der Österreichische Rechtsanwaltskammertag ist berechtigt, das Staatswappen zu führen; sein Amtssiegel hat das Staatswappen und die Umschrift “Österreichischer Rechtsanwaltskammertag” zu enthalten.
 (3) Der Österreichische Rechtsanwaltskammertag ist, soweit die österreichische Rechtsanwaltschaft in ihrer Gesamtheit oder über den Wirkungsbereich einer einzelnen Rechtsanwaltskammer hinaus betroffen ist, zur Wahrung ihrer Rechte und Angelegenheiten sowie zu ihrer Vertretung berufen.
+(4) Der Österreichische Rechtsanwaltskammertag hat bei der Einstellung von Urkunden in das anwaltliche Urkundenarchiv (§91c und §91d GOG) jene Rechtsanwälte als Organe im Sinn des §91d GOG heranzuziehen, an die eine Ausweiskarte mit elektronischer Anwaltssignatur ausgegeben worden ist.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40072090","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
@@ -539,10 +549,11 @@ V. ABSCHNITT
 (5) Das Präsidium hat sich eine Geschäftsverteilung zu geben, die der Zustimmung des Präsidentenrats bedarf. Unbeschadet der Gesamtverantwortung des Präsidiums hat die Geschäftsverteilung zu bestimmen, welches Präsidiumsmitglied für welche Aufgaben verantwortlich ist. Diese Aufgaben sind unter Beachtung der Vorgaben des Budgets, gemäß den vom Präsidentenrat festgelegten Grundsätzen für die Standes- und Rechtspolitik unter Beachtung der Beschlüsse des Präsidentenrats und des Präsidiums des Österreichischen Rechtsanwaltskammertags zu besorgen.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40045416","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 42b","id":"NOR40072092","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 42b. (1) Der Präsident des Österreichischen Rechtsanwaltskammertags vertritt den Österreichischen Rechtsanwaltskammertag nach außen und vollzieht die Beschlüsse der Vertreterversammlung, des Präsidentenrats und des Präsidiums des Österreichischen Rechtsanwaltskammertags.
 (2) Im Verhinderungsfall oder auf Ersuchen des Präsidenten des Österreichischen Rechtsanwaltskammertags wird dieser durch den von ihm beauftragten, mangels einer solchen Beauftragung durch den nach der Geschäftsordnung des Österreichischen Rechtsanwaltskammertags zuständigen Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags vertreten.
+(3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte des Österreichischen Rechtsanwaltskammertags hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels des Österreichischen Rechtsanwaltskammertags (§ 19 Abs. 3 E-GovG) und des Vermerks „als Präsident des Österreichischen Rechtsanwaltskammertags“ zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40012482","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
