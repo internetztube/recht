@@ -521,21 +521,21 @@ Höchstgrenzen der Wochenarbeitszeit
 § 47. Dienstnehmern mit eigener Wirtschaft ist die zur Verrichtung von unaufschiebbaren Arbeiten notwendige Zeit in gegenseitigem Einvernehmen ohne Entlohnung freizugeben. Diese Freizeit bedeutet keine Unterbrechung des Dienstverhältnisses.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40061718","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 48","id":"NOR40072837","since":"2007-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Urlaub
-§ 48. (1) Dem Dienstnehmer gebührt für jedes Dienstjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 200 Stunden und erhöht sich nach Vollendung des 25. Jahres auf 240 Stunden.
+**Urlaub**
+§48. (1) Dem Dienstnehmer gebührt für jedes Dienstjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 200 Stunden und erhöht sich nach Vollendung des 25. Jahres auf 240 Stunden.
 (2) Der Anspruch auf Urlaub entsteht in den ersten sechs Monaten des ersten Dienstjahres im Verhältnis zu der im Dienstjahr zurückgelegten Dienstzeit, nach sechs Monaten in voller Höhe. Ab dem zweiten Dienstjahr entsteht der gesamte Urlaubsanspruch mit Beginn des Dienstjahres. Der Urlaubsanspruch wird durch Zeiten, in denen kein Anspruch auf Entgelt besteht, nicht verkürzt, sofern nicht gesetzlich ausdrücklich anderes bestimmt wird.
 (3) Alle Zeiten, die der Dienstnehmer in unmittelbar vorangegangenen Dienst(Lehr)verhältnissen zum Bund zurückgelegt hat, gelten für die Erfüllung der Wartezeit, die Bemessung des Urlaubsausmaßes und die Berechnung des Urlaubsjahres als Dienstzeiten.
-(4) Anstelle des Dienstjahres kann durch Kollektivvertrag oder Betriebsvereinbarung das Kalenderjahr als Urlaubsjahr festgelegt werden. Solche Vereinbarungen können unbeschadet der Bestimmung des § 89 vorsehen, daß
+(4) Anstelle des Dienstjahres kann durch Kollektivvertrag oder Betriebsvereinbarung das Kalenderjahr als Urlaubsjahr festgelegt werden. Solche Vereinbarungen können unbeschadet der Bestimmung des §89 vorsehen, daß
 - 1. Dienstnehmer, deren Dienstvertrag im laufenden Urlaubsjahr begründet wurde und welche die Wartezeit zu Beginn des neuen Urlaubsjahres noch nicht erfüllt haben, für jeden begonnenen Monat 1/12 des Jahresurlaubes erhalten; ist die Wartezeit erfüllt, gebührt der volle Urlaub;
 - 2. ein höheres Urlaubsausmaß erstmals in jenem Kalenderjahr (Jahreszeitraum) gebührt, in das (in den) der überwiegende Teil des Dienstjahres fällt;
 - 3. die Ansprüche der Dienstnehmer, deren Dienstverhältnis zu Beginn des neuen Urlaubsjahres mindestens ein Jahr gedauert hat, für den Umstellungszeitraum gesondert berechnet werden. Umstellungszeitraum ist der Zeitraum vom Beginn des Dienstjahres bis zum Ende des folgenden Kalenderjahres oder des sonstigen vereinbarten Jahreszeitraumes. Jedenfalls muß dem Dienstnehmer für den Umstellungszeitraum ein voller Urlaubsanspruch und ein zusätzlicher aliquoter Anspruch für den Zeitraum vom Beginn des Dienstjahres bis zum Beginn des neuen Urlaubsjahres zustehen. Auf den Urlaubsanspruch im Umstellungszeitraum ist ein für das Dienstjahr vor der Umstellung gebührender und bereits verbrauchter Urlaub anzurechnen.
-(5) Behinderte im Sinne des Behinderteneinstellungsgesetzes BGBl. Nr. 22/1970 haben in jedem Dienstjahr Anspruch auf einen Zusatzurlaub im Ausmaß von 20 Stunden.
-(6) Das in den Abs. 1 bis 5 ausgedrückte Urlaubsausmaß
-- 1. erhöht sich entsprechend, wenn der Dienstnehmer einer verlängerten Arbeitszeit im Sinne des § 37 Abs. 5 unterliegt,
+(5) Behinderte im Sinne des Behinderteneinstellungsgesetzes BGBl. Nr.22/1970 haben in jedem Dienstjahr Anspruch auf einen Zusatzurlaub im Ausmaß von 20 Stunden.
+(6) Das in den Abs.1 bis 5 ausgedrückte Urlaubsausmaß
+- 1. erhöht sich entsprechend, wenn der Dienstnehmer einer verlängerten Arbeitszeit im Sinne des §37 Abs.5 unterliegt,
 - 2. vermindert sich entsprechend, wenn der Dienstnehmer nicht vollbeschäftigt ist.
-(7) Anlässlich jeder Änderung des Beschäftigungsausmaßes im Sinne des Abs. 6 Z 1 oder 2 ist das gemäß Abs. 1 bis 6 ausgedrückte Urlaubsausmaß für das jeweilige Dienstjahr entsprechend dem über das gesamte Dienstjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Nicht verjährte Ansprüche auf Urlaub aus vorangegangenen Dienstjahren bleiben davon unberührt.
+(7) Bei einer Änderung des Beschäftigungsausmaßes ist das Ausmaß der noch nicht verbrauchten Urlaubsstunden an das jeweils aktuelle Beschäftigungsausmaß anzupassen, indem die noch nicht verbrauchten Urlaubsstunden mit demselben Faktor vervielfacht werden, um den sich das Beschäftigungsausmaß ändert. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
 (8) Dem Dienstnehmer sind für die Zeit seines Urlaubes so viele Urlaubsstunden als verbraucht anzurechnen, als er in diesem Zeitraum aufgrund der sich aus der regelmäßigen Wochenarbeitszeit ergebenden Arbeitszeit Arbeit zu leisten hätte.
 
 ## § 49
