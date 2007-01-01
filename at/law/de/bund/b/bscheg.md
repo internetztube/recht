@@ -182,3 +182,9 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 § 19. (1) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 tritt mit 1. Juli 1998 in Kraft. Für das Kalenderjahr 1998 ist der Pauschalbetrag gemäß § 12 Abs. 5 letzter Satz gesondert unter Berücksichtigung bereits einbehaltener Einhebungsvergütungen festzusetzen.
 (2) § 1 Abs. 5 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 treten mit 1. August 1998 in Kraft.
 (3) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 tritt mit 1. September 2005 in Kraft.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40088243","since":"2007-01-01","amended_by":"BGBl. I Nr. 35/2007"} -->
+
+**Übergangsbestimmungen**
+§ 20. In den Jahren 2007 bis 2009 ist zur Deckung des Aufwandes ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik in der Höhe von jeweils 2,5 Mio. € zu leisten. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
