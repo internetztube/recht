@@ -35,7 +35,7 @@ language_status: "official"
 § 1b. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12116000","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40080783","since":"2007-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **ABSCHNITT II**
 **Umfang der Versicherung**
@@ -44,7 +44,7 @@ language_status: "official"
 **Pflichtversicherung in der Krankenversicherung und in der Pensionsversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Krankenversicherung und in der Pensionsversicherung nach Maßgabe der folgenden Bestimmungen pflichtversichert:
 - 1. die Mitglieder der Kammern der gewerblichen Wirtschaft;
-- 2. die Gesellschafter einer offenen Handelsgesellschaft, die persönlich haftenden Gesellschafter einer Kommanditgesellschaft, die Gesellschafter einer offenen Erwerbsgesellschaft und die persönlich haftenden Gesellschafter einer Kommandit-Erwerbsgesellschaft, sofern diese Gesellschaften Mitglieder einer der in Z 1 bezeichneten Kammern sind;
+- 2. die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft und die unbeschränkt haftenden Gesellschafter/Gesellschafterinnen einer Kommanditgesellschaft, sofern diese Gesellschaften Mitglieder einer der in Z 1 bezeichneten Kammern sind;
 - 3. die zu Geschäftsführern bestellten Gesellschafter einer Gesellschaft mit beschränkter Haftung, sofern diese Gesellschaft Mitglied einer der in Z. 1 bezeichneten Kammern ist und diese Personen nicht bereits aufgrund ihrer Beschäftigung (§ 4 Abs. 1 Z 1 in Verbindung mit § 4 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) als Geschäftsführer der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen oder aufgrund dieser Pflichtversicherung Anspruch auf Kranken- oder Wochengeld aus der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz haben, auch wenn dieser Anspruch ruht, oder auf Rechnung eines Versicherungsträgers Anstaltspflege erhalten oder in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht sind oder Anspruch auf Ersatz der Pflegegebühren gemäß § 131 oder § 150 des Allgemeinen Sozialversicherungsgesetzes einem Versicherungsträger gegenüber haben;
 - 4. selbständig erwerbstätige Personen, die auf Grund einer betrieblichen Tätigkeit Einkünfte im Sinne der §§ 22 Z 1 bis 3 und 5 und (oder) 23 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, erzielen, wenn auf Grund dieser betrieblichen Tätigkeit nicht bereits Pflichtversicherung nach diesem Bundesgesetz oder einem anderen Bundesgesetz in dem (den) entsprechenden Versicherungszweig(en) eingetreten ist. Solange ein rechtskräftiger Einkommensteuerbescheid oder ein sonstiger maßgeblicher Einkommensnachweis nicht vorliegt, ist die Pflichtversicherung nur dann festzustellen, wenn der Versicherte erklärt, daß seine Einkünfte aus sämtlichen der Pflichtversicherung nach diesem Bundesgesetz unterliegenden Tätigkeiten im Kalenderjahr die in Betracht kommende Versicherungsgrenze (§ 4 Abs. 1 Z 5 oder Z 6) übersteigen werden. In allen anderen Fällen ist der Eintritt der Pflichtversicherung erst nach Vorliegen des rechtskräftigen Einkommensteuerbescheides oder eines sonstigen maßgeblichen Einkommensnachweises im nachhinein festzustellen.
 (2) Die Pflichtversicherung in der Pensionsversicherung besteht für die im Abs. 1 genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
@@ -444,7 +444,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40071532","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
+<!-- {"label":"§ 25","id":"NOR40085886","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -1512,7 +1512,7 @@ gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40071547","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
+<!-- {"label":"§ 100","id":"NOR40085889","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -2351,7 +2351,7 @@ für 2007: 172,19 €
 für 2008: 176,15 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40071101","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 150","id":"NOR40085894","since":"2007-01-01","amended_by":"BGBl. I Nr. 169/2006"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -2461,7 +2461,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40071571","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
+<!-- {"label":"§ 160","id":"NOR40085896","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
 
 **Medizinische Maßnahmen**
 § 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2542,7 +2542,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 168. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40071576","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
+<!-- {"label":"§ 169","id":"NOR40085898","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 169. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -4645,7 +4645,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (2) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
 ## § 316
-<!-- {"label":"§ 316","id":"NOR40085901","since":"2006-12-29","amended_by":"BGBl. I Nr. 169/2006"} -->
+<!-- {"label":"§ 316","id":"NOR40088276","since":"2007-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 169/2006**
 § 316. (1) § 150 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2006 tritt mit 1. Jänner 2007 in Kraft.
