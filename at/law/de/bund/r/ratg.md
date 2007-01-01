@@ -221,10 +221,12 @@ Einheitssatz für Nebenleistungen
 (10) Der Abs. 9 gilt nicht für Berufungsverfahren, in denen § 501 Abs. 1 ZPO anzuwenden ist.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40023523","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"§ 23a","id":"NOR40073646","since":"2007-01-01","amended_by":"BGBl. I Nr. 8/2006"} -->
 
 **Erhöhung der Entlohnung im elektronischen Rechtsverkehr**
-§ 23a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht, so gebührt dem Rechtsanwalt dafür eine Erhöhung der Entlohnung von 3,20 Euro; dieser Betrag ist bei der Bemessung des Einheitssatzes (§ 23) und des Streitgenossenzuschlags (§ 15) nicht zu berücksichtigen.
+§ 23a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht, so gebührt dem Rechtsanwalt dafür eine Erhöhung der Entlohnung von 3,20 Euro (Anm. 1); dieser Betrag ist bei der Bemessung des Einheitssatzes (§ 23) und des Streitgenossenzuschlags (§ 15) nicht zu berücksichtigen. Werden in Grundbuch- und Firmenbuchsachen sämtliche Urkunden, die auf Grund der mit der Eingabe beantragten Eintragung in die Urkundensammlung des Grundbuchs oder Firmenbuchs aufzunehmen sind, im elektronischen Rechtsverkehr übermittelt, so gebührt dem Rechtsanwalt dafür eine weitere Erhöhung der Entlohnung von 7 Euro.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 3,60 Euro)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40045483","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
