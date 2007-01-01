@@ -275,9 +275,9 @@ language_status: "official"
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40078452","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
-Verhältnis zu anderen Gesetzen
+**Verhältnis zu anderen Gesetzen**
 § 28. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf die nach dem Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, zu beurteilenden Rechtsverhältnisse zwischen Dienstgebern und Dienstnehmern und auf die Rechtsverhältnisse der Makler im Sinne des Maklergesetzes.
-(2) Insoweit dieses Bundesgesetz nicht etwas anderes bestimmt, sind die Vorschriften des HGB und des ABGB in der jeweils geltenden Fassung auf die in diesem Bundesgesetz geregelten Vertragsverhältnisse anzuwenden.
+(2) Insoweit dieses Bundesgesetz nicht etwas anderes bestimmt, sind die Vorschriften des UGB und des ABGB in der jeweils geltenden Fassung auf die in diesem Bundesgesetz geregelten Vertragsverhältnisse anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40078453","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
