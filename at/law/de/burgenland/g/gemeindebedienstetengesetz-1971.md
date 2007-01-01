@@ -228,17 +228,15 @@ Disziplinarbehörden sind
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40008887","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
 
-**4. Abschnitt**
-**Besondere Bestimmungen über das Disziplinarverfahren**
 **§ 18**
-**Disziplinarkommission für Gemeindebeamte**
-(1) Zur Durchführung des Disziplinarverfahrens gegen Gemeindebeamte wird beim Amt der Landesregierung eine Disziplinarkommission eingesetz. Diese besteht aus
-- 1. dem Vorsitzenden oder dessen Stellvertreter,
-- 2. dem Leiter der Bezirkshauptmannschaft, in deren Amtsbereich sich der Dienstort des Beschuldigten befindet, oder dessen Stellvertreter,
-- 3. zwei Bügermeister,
-- 4. zwei Gemeindebeamten, die Leiter von Gemeindeämtern sind.
-(2) Die Mitglieder der Disziplinarkommission, mit Ausnahme des unter Abs. 1 Z 2 angeführten Mitgliedes, werden von der Landesregierung auf die Dauer von vier Jahren bestellt. Für die unter Abs. 1 Z 3 und 4 angeführten Mitglieder sind auch Ersatzmänner zu bestellen. Der Vorsitzende und dessen Stellvertreter sind dem Stande der rechtskundigen Landesbeamten zu entnehmen.
-(3) Ist ein Mitglied der Disziplinarkommission als Bürgermeister oder Leiter des Gemeindeamtes Vorgesetzter des Beschuldigen, so hat ihn im Disziplinarverfahren sein Ersatzmann zu vertreten.
+**Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte**
+(1) Zur Durchführung des Disziplinarverfahrens gegen Gemeindebeamtinnen und Gemeindebeamte wird beim Amt der Landesregierung eine Disziplinarkommission eingesetzt. Diese besteht aus
+- 1. der oder dem Vorsitzenden oder deren oder dessen Stellvertreterin oder Stellvertreter,
+- 2. der Leiterin oder dem Leiter der Bezirkshauptmannschaft, in deren Amtsbereich sich der Dienstort der oder des Beschuldigten befindet, oder deren oder dessen Stellvertreterin oder Stellvertreter,
+- 3. zwei Bürgermeisterinnen oder Bürgermeistern,
+- 4. zwei Gemeindebeamtinnen oder Gemeindebeamten, die Leiterinnen oder Leiter von Gemeindeämtern sind.
+(2) Die Mitglieder der Disziplinarkommission, mit Ausnahme des unter Abs. 1 Z 2 angeführten Mitgliedes, werden von der Landesregierung auf die Dauer von vier Jahren bestellt. Für die unter Abs. 1 Z 3 und 4 angeführten Mitglieder sind auch Erstzmitglieder zu bestellen. Die oder der Vorsitzende und deren oder dessen Stellvertreterin oder Stellvertreter sind dem Stande der rechtskundigen Landesbeamtinnen und Landesbeamten zu entnehmen.
+(3) Ein Mitglied der Disziplinarkommission ist im Disziplinarverfahren durch sein Ersatzmitglied zu vertreten, wenn das Mitglied als Bürgermeisterin oder Bürgermeister oder als Leiterin oder Leiter des Gemeindeamtes Vorgesetzte oder Vorgesetzter der oder des Beschuldigten ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40008420","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
@@ -269,12 +267,12 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 **Kostentragung**
 **§ 22**
 **Aufwandsersatz des Landes**
-(1) Das Land hat, soferne in Abs. 2 nicht anderes bestimmt wird, den Gemeinden und Gemeindeverbänden den Aufwand zu ersetzen, der durch die Anwendung der für die Landesbeamten geltenden pensionsrechtlichen Bestimmungen auf Gemeindebeamte und deren Hinterbliebene erwächst.
-(2) Absatz 1 findet auf den Mehraufwand, der durch die Beförderung eines Gemeindebeamten in die Dienstklasse VII erwächst, nur dann Anwendung, wenn
-- a) der Gemeindebeamte Leiter eines Gemeindeamtes oder des Amtes eines Gemeindeverbandes ist,
-- b) der Gemeindebeamte eine für die Vorrückung in höhere Bezüge berücksichtigte Dienstzeit von mindestens 28 Jahren aufweist und
-- c) die Landesregierung unter Bedachtnahme auf die Fähigkeiten und Leistungen des Gemeindebeamten und den Umfang der Gemeindegeschäfte die Übernahme dieses Mehraufwandes bewilligt.
-(3) Die Gemeinden und Gemeindeverbände haben dem Land zu dem nach Maßgabe der Abs. 1 und 2 zu tragenden Pensionsaufwand einen Beitrag in der Höhe des dreifachen Pensionsbeitrages, den der Gemeindebeamte jeweils zu erbringen hat, zu leisten. In den Fällen, in denen Abs. 1 auf Gemeindebeamte der Dienstklasse VII hinsichtlich des Mehraufwandes keine Anwendung findet (Abs. 2), haben die Gemeinden und Gemeindeverbände dem Land einen Beitrag zu leisten, der sich nach dem Pensionsbeitrag bemißt, den der Gemeindebeamte zu entrichten hätte, wäre er nicht in die Dienstklasse VII befördert worden.
+(1) Das Land hat, soferne in Abs. 2 nicht anderes bestimmt wird, den Gemeinden und Gemeindeverbänden den Aufwand zu ersetzen, der durch die Anwendung der für die Landesbeamtinnen und Landesbeamten geltenden pensionsrechtlichen Bestimmungen auf Gemeindebamtinnen und auf Gemeindebeamte und deren Hinterbliebene erwächst.
+(2) Absatz 1 findet auf den Mehraufwand, der durch die Beförderung einer Gemeindebeamtin oder eines Gemeindebeamten in die Dienstklasse VII erwächst, nur dann Anwendung, wenn
+- a) die Gemeindebeamtin oder der Gemeindebeamte Leiterin oder Leiter eines Gemeindeamtes oder des Amtes eines Gemeindeverbandes ist,
+- b) die Gemeindebeamtin oder der Gemeindebeamte eine für die Vorrückung in höhere Bezüge berücksichtigte Dienstzeit von mindestens 28 Jahren aufweist und
+- c) die Landesregierung unter Bedachtnahme auf die Fähigkeiten und Leistungen der Gemeindebeamtin oder des Gemeindebeamten und den Umfang der Gemeindegeschäfte die Übernahme dieses Mehraufwandes bewilligt.
+(3) Die Gemeinden und Gemeindeverbände haben dem Land zu dem nach Maßgabe der Abs. 1 und 2 zu tragenden Pensionsaufwand einen Beitrag in der Höhe des dreifachen Pensionsbeitrages, den die Gemeindebeamtin oder der Gemeindebeamte jeweils zu erbringen hat, zu leisten. In den Fällen, in denen Abs. 1 auf Gemeindebeamtinnen und auf Gemeindebeamte der Dienstklasse VII hinsichtlich des Mehraufwandes keine Anwendung findet (Abs. 2), haben die Gemeinden und Gemeindeverbände dem Land einen Beitrag zu leisten, der sich nach dem Pensionsbeitrag bemißt, den die Gemeindebeamtin oder der Gemeindebeamte zu entrichten hätte, wäre sie oder er nicht in die Dienstklasse VII befördert worden.
 (4) Die Beiträge (Abs. 3) sind binnen eines Monates nach Fälligkeit der Bezüge dem Amt der Landesregierung zu überweisen. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 23
@@ -426,9 +424,9 @@ zu betragen.
 <!-- {"label":"§ 36","id":"LBG40008889","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
 
 **§ 36**
-**Wahl des Obmannes**
-(1) Die Mitglieder des Gemeindeverbandsausschusses sind zur ersten Sitzung vom Bürgermeister der Sitzgemeinde (§ 33 Abs. 2) ohne unnötigen Aufschub einzuberufen.
-(2) In seiner ersten Sitzung hat der Gemeindeverbandsausschuß aus seiner Mitte den Obmann und den Obmannstellvertreter zu wählen. Bis zur Wahl des Obmannes führt der Bürgermeister der Sitzgemeinde den Vorsitz.
+**Wahl der Obfrau oder des Obmannes**
+(1) Die Mitglieder des Gemeindeverbandsausschusses sind zur ersten Sitzung von der Bürgermeisterin oder vom Bürgermeister der Sitzgemeinde (§ 33 Abs. 2) ohne unnötigen Aufschub einzuberufen.
+(2) In seiner ersten Sitzung hat der Gemeindeverbandsausschuß aus seiner Mitte die Obfrau oder den Obmann sowie eine Stellvertreterin oder einen Stellvertreter für diese Funktion zu wählen. Bis zur Wahl der Obfrau oder des Obmannes führt die Bürgermeisterin oder der Bürgermeister der Sitzgemeinde den Vorsitz.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40008434","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
