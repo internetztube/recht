@@ -109,13 +109,14 @@ language_status: "official"
 (2) Niedergelassene europäische Rechtsanwälte haben der Rechtsanwaltskammer unverzüglich das Ruhen oder Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft im Herkunftsstaat, den Wechsel der Berufsorganisation, der sie im Herkunftsstaat angehören, sowie jede Änderung ihrer Berufsbezeichnung im Herkunftsstaat mitzuteilen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40007630","since":"2000-05-24"} -->
+<!-- {"label":"§ 13","id":"NOR40072364","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **Berufliche Stellung**
 § 13. Niedergelassene europäische Rechtsanwälte haben die Stellung eines in die Liste der Rechtsanwälte eingetragenen Rechtsanwalts. Sie sind jedoch nicht befugt,
 - 1. zu einem Organ der Rechtsanwaltskammer, des Österreichischen Rechtsanwaltskammertags, des Disziplinarrats, der Obersten Berufungs- und Disziplinarkommission sowie zum Kammeranwalt gewählt zu werden;
 - 2. Rechtsanwaltsanwärter auszubilden;
-- 3. zum Verfahrenshilfe-Rechtsanwalt, Verfahrenshilfe-Verteidiger oder Amtsverteidiger bestellt zu werden; niedergelassene europäische Rechtsanwälte haben daher auch keinen Anspruch auf Verwendung der Pauschalvergütung für ihre Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung.
+- 3. zum Verfahrenshilfe-Rechtsanwalt, Verfahrenshilfe-Verteidiger oder Amtsverteidiger bestellt zu werden; niedergelassene europäische Rechtsanwälte haben daher auch keinen Anspruch auf Verwendung der Pauschalvergütung für ihre Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung;
+- 4. als Organ des Österreichischen Rechtsanwaltskammertags Urkunden in das anwaltliche Urkundenarchiv (§ 91c und § 91d GOG) einzustellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40007631","since":"2000-05-24"} -->
