@@ -115,9 +115,9 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 
 **Versetzung in den dauernden Ruhestand bei Vorliegen von Schwerarbeitszeiten**
 § 2e. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag in den dauernden Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 504 Monaten, davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden.
-(Anm.: Abs. 2 tritt mit 1.1.2007 in Kraft)
+(2) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem mindestens 15 Tage Schwerarbeit vorliegen. Die Bundesregierung hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit vorliegt.
 (3) Der Bundestheaterbedienstete des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
-(Anm.: Abs. 4 tritt mit 1.1.2007 in Kraft)
+(4) § 2b Abs. 1 zweiter und dritter Satz ist anzuwenden.
 
 ## § 2f
 <!-- {"label":"§ 2f","id":"NOR40058655","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
