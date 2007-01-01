@@ -175,6 +175,29 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 - 7. die Bewerbungsfrist, die nicht weniger als einen Monat betragen darf.
 (3) Auf die Ausschreibung der Planstellen des Verwaltungspersonals ist das Ausschreibungsgesetz 1989, BGBl. Nr. 85, anzuwenden.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40075800","since":"2007-01-01"} -->
+
+**Organisationsplan**
+§ 29. Das Rektorat hat einen Organisationsplan zu erstellen, der nach Anhörung der Studienkommission vom Hochschulrat zu beschließen ist. Der Organisationsplan bedarf zu seiner Wirksamkeit der Genehmigung des zuständigen Regierungsmitglieds. Die Gliederung der Pädagogischen Hochschule in Organisationseinheiten hat unter Berücksichtigung organisatorischer und wirtschaftlicher Gesichtspunkte der bestmöglichen Erfüllung der ihr übertragenen Aufgaben zu dienen. Dabei können Institute vorgesehen werden.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR40075846","since":"2007-01-01"} -->
+
+**4. Hauptstück**
+**Liegenschaften, Bauwerke, Räumlichkeiten samt Inventar, Drittmittel**
+**Raumnutzung**
+§ 75. (1) Zur Sicherstellung einer optimalen Raumnutzung ist das Rektorat ermächtigt, Teile der Liegenschaft, des Bauwerks oder von Räumlichkeiten samt Inventar an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der Pädagogischen Hochschule (§ 8) nicht beeinträchtigt wird. Dabei sind Überlassungen für sportliche und künstlerische Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2005, BGBl. I Nr. 143/2005, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, sowie Überlassungen für Zwecke im Rahmen der eigenen Rechtspersönlichkeit gemäß § 3 vorrangig zu behandeln.
+(2) Über Überlassungen gemäß Abs. 1 sowie die Höhe des zu entrichtenden Entgelts (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) hat das Rektorat zu entscheiden.
+(3) Eingehobene Entgelte bzw. Beiträge sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Pädagogischen Hochschule zu verwenden.
+(4) Sofern durch die Überlassung gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes, BGBl. Nr. 520/1981.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR40075847","since":"2007-01-01"} -->
+
+**Mietrechte an Objekten der BIG und anderer Eigentümer**
+§ 76. Die Bestimmungen des § 75 finden auf von der Bundesimmobildiengesellschaft mit beschränkter Haftung gemäß BIG-Gesetz, BGBl. Nr. 419/1992, oder von anderen Dritten angemietete Liegenschaften, Bauwerke und Räumlichkeiten samt Inventar, die kurzfristig nicht zu hochschulischen Zwecken benötigt werden, Anwendung, soweit dies auf Grund des Mietvertrages und des Mietrechtsgesetzes, BGBl. Nr. 520/1981, zulässig ist.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40075854","since":"2006-04-01"} -->
 
