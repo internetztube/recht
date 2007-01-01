@@ -558,16 +558,16 @@ Forderungen der Ehegattin des Gemeinschuldners.
 (2) Das Datum einer Privaturkunde über den Empfang des Heiratsgutes stellt für sich allein diesen Beweis nicht her.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12023297","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 56","id":"NOR40070466","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Forderungen von Handelsgläubigern §56.
-Forderungen von Handelsgläubigern, denen die Rechte des Ehegatten des Gemeinschuldners aus den Ehepakten nach Artikel6 Nr.7 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24.Dezember 1938 (Reichsgesetzbl. IS. 1999) nachstehen, sind mit dem Betrage zu berücksichtigen, der auf sie ohne Rücksicht auf die Ehepakten aus der Konkursmasse entfallen würde. Der Mehrbetrag, der dadurch den Handelsgläubigern zukommt, ist aus dem Anteil zuzuweisen, der dem Ehegatten des Gemeinschuldners als Konkursgläubiger für den Anspruch aus den Ehepakten gebührt.
+**Forderungen von Unternehmensgläubigern**
+§56. Forderungen von Unternehmensgläubigern, denen die Rechte des Ehegatten des Gemeinschuldners aus den Ehepakten nach §36 UGB nachstehen, sind mit dem Betrage zu berücksichtigen, der auf sie ohne Rücksicht auf die Ehepakte aus der Konkursmasse entfallen würde. Der Mehrbetrag, der dadurch den Unternehmensgläubigern zukommt, ist aus dem Anteil zuzuweisen, der dem Ehegatten des Gemeinschuldners als Konkursgläubiger für den Anspruch aus den Ehepakten gebührt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12023298","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 57","id":"NOR40070467","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-**Forderungen der Gesellschaftsgläubiger gegen einen persönlich haftenden Gesellschafter**
-§57. Gläubiger einer Handelsgesellschaft sind im Konkurs gegen einen persönlich haftenden Gesellschafter, wenn auch über das Vermögen der Handelsgesellschaft der Konkurs oder das Ausgleichsverfahren eröffnet ist, nur mit dem Betrag zu berücksichtigen, der durch die anderweitige Geltendmachung nicht befriedigt wird. Auf die Begünstigungen, die dem Gesellschafter auf Grund eines Zwangsausgleichs oder Ausgleichs der Gesellschaft zustatten kommen, ist Bedacht zu nehmen.
+**Forderungen der Gesellschaftsgläubiger gegeneinen persönlich haftenden Gesellschafter**
+§57. Gläubiger einer eingetragenen Personengesellschaft sind im Konkurs gegen einen persönlich haftenden Gesellschafter, wenn auch über das Vermögen der eingetragenen Personengesellschaft der Konkurs oder das Ausgleichsverfahren eröffnet ist, nur mit dem Betrag zu berücksichtigen, der durch die anderweitige Geltendmachung nicht befriedigt wird. Auf die Begünstigungen, die dem Gesellschafter auf Grund eines Zwangsausgleichs oder Ausgleichs der Gesellschaft zustatten kommen, ist Bedacht zu nehmen.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40045380","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
@@ -638,10 +638,10 @@ Durch die Bestimmungen der §§59 bis 61 werden die rechtlichen Folgen der Aufhe
 §64. Das Handelsgericht Wien ist Konkursgericht für den Bereich des Landesgerichts für Zivilrechtssachen Wien.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12023306","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 65","id":"NOR40070468","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§65.
-Soll gleichzeitig mit der Eröffnung des Konkurses über das Vermögen einer Handelsgesellschaft oder im Laufe eines solchen Konkursverfahrens der Konkurs über das Privatvermögen eines persönlich haftenden Gesellschafters eröffnet werden, so ist das Gericht zuständig, bei dem das Verfahren im Gesellschaftskonkurs anhängig ist.
+**§65.**
+Soll gleichzeitig mit der Eröffnung des Konkurses über das Vermögen einer eingetragenen Personengesellschaft oder im Laufe eines solchen Konkursverfahrens der Konkurs über das Privatvermögen eines persönlich haftenden Gesellschafters eröffnet werden, so ist das Gericht zuständig, bei dem das Verfahren im Gesellschaftskonkurs anhängig ist.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12039482","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -657,27 +657,28 @@ Soll gleichzeitig mit der Eröffnung des Konkurses über das Vermögen einer Han
 (3) Zahlungsunfähigkeit setzt nicht voraus, daß Gläubiger andrängen. Der Umstand, daß der Schuldner Forderungen einzelner Gläubiger ganz oder teilweise befriedigt hat oder noch befriedigen kann, begründet für sich allein nicht die Annahme, daß er zahlungsfähig ist.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40045381","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 67","id":"NOR40070469","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Überschuldung.
-§67.
-(1) Die Eröffnung des Konkurses über Handelsgesellschaften, bei denen kein persönlich haftender Gesellschafter eine natürliche Person ist, über das Vermögen juristischer Personen und über Verlassenschaften findet, soweit besondere Gesetze nichts anderes bestimmen, auch bei Überschuldung statt.
+**Überschuldung.**
+**§67.**
+(1) Die Eröffnung des Konkurses über eingetragene Personengesellschaften, bei denen kein persönlich haftender Gesellschafter eine natürliche Person ist, über das Vermögen juristischer Personen und über Verlassenschaften findet, soweit besondere Gesetze nichts anderes bestimmen, auch bei Überschuldung statt.
 (2) Die auf die Zahlungsunfähigkeit sich beziehenden Vorschriften der Konkursordnung gelten in diesen Fällen sinngemäß auch für die Überschuldung.
 (3) Bei der Prüfung, ob rechnerische Überschuldung vorliegt, sind Verbindlichkeiten - auch solche aus Eigenkapital ersetzenden Leistungen - dann nicht zu berücksichtigen, wenn der Gläubiger erklärt, dass er Befriedigung erst nach Beseitigung eines negativen Eigenkapitals (§225 Abs.1 HGB) oder im Fall der Liquidation nach Befriedigung aller Gläubiger begehrt und dass wegen dieser Verbindlichkeiten kein Insolvenzverfahren eröffnet zu werden braucht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12023309","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 68","id":"NOR40070472","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§68. Nach der Auflösung einer juristischen Person oder einer Handelsgesellschaft ist die Eröffnung eines Konkurses zulässig, solange das Vermögen nicht verteilt ist.
+§68. Nach der Auflösung einer juristischen Person oder einer eingetragenen Personengesellschaft ist die Eröffnung eines Konkurses zulässig, solange das Vermögen nicht verteilt ist.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40045382","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 69","id":"NOR40070476","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Antrag des Schuldners §69.
+**Antrag des Schuldners**
+**§69.**
 (1) Auf Antrag des Schuldners ist der Konkurs sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag. Im Beschluss auf Eröffnung des Konkurses ist jedenfalls das Vorliegen der Voraussetzungen für die örtliche Zuständigkeit zu begründen.
 (2) Liegen die Voraussetzungen für die Konkurseröffnung (§§66 und 67) vor, so ist diese ohne schuldhaftes Zögern, spätestens aber sechzig Tage nach dem Eintritt der Zahlungsunfähigkeit zu beantragen. Schuldhaft verzögert ist der Antrag nicht, wenn die Eröffnung eines Ausgleichsverfahrens sorgfältig betrieben worden ist.
 (2a) Bei einer durch eine Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben oder ähnliche Katastrophe vergleichbarer Tragweite) eingetretenen Zahlungsunfähigkeit verlängert sich die Frist des Abs.2 auf 120 Tage.
-(3) Die Verpflichtung nach Abs.2 trifft natürliche Personen, die persönlich haftenden Gesellschafter und Liquidatoren einer Handelsgesellschaft und die organschaftlichen Vertreter juristischer Personen. Ist eine solche Person nicht voll handlungsfähig, so trifft diese Verpflichtung ihre gesetzlichen Vertreter. Ist ein zur Vertretung Berufener seinerseits Handelsgesellschaft oder juristische Person oder setzt sich die Verbindung in dieser Art fort, so gilt der erste Satz entsprechend.
+(3) Die Verpflichtung nach Abs.2 trifft natürliche Personen, die persönlich haftenden Gesellschafter und Liquidatoren einer eingetragenen Personengesellschaft und die organschaftlichen Vertreter juristischer Personen. Ist eine solche Person nicht voll handlungsfähig, so trifft diese Verpflichtung ihre gesetzlichen Vertreter. Ist ein zur Vertretung Berufener seinerseits eingetragene Personengesellschaft oder juristische Person oder setzt sich die Verbindung in dieser Art fort, so gilt der erste Satz entsprechend.
 (4) Geht der Antrag nicht von allen natürlichen Personen aus, deren Antragspflicht sich aus Abs.3 ergibt, so sind die übrigen über den Antrag zu vernehmen. Ist ein Einverständnis über den Antrag nicht zu erzielen oder die rechtzeitige Vernehmung nicht möglich, so ist der Konkurs nur dann zu eröffnen, wenn die Zahlungsunfähigkeit glaubhaft gemacht wird. Gleiches gilt, wenn die Eröffnung des Konkurses über eine Verlassenschaft nicht von allen Erben beantragt wird.
 (5) Die Konkursgläubiger können Schadenersatzansprüche wegen einer Verschlechterung der Konkursquote infolge einer Verletzung der Verpflichtung nach Abs.2 erst nach Rechtskraft der Aufhebung des Konkurses geltend machen.
 
@@ -1086,12 +1087,12 @@ Solange ein Gläubigerausschuß nicht bestellt ist, hat das Konkursgericht die d
 (4) Mit Ausnahme von Anträgen (Abs.2) kann in eigener Sache niemand mitstimmen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12023335","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 93","id":"NOR40070479","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§93.
+**§93.**
 (1) Zur Teilnahme an den Abstimmungen berechtigen die festgestellten Konkursforderungen.
 (2) Inwieweit ein Stimmrecht für Forderungen zu gewähren ist, die noch nicht geprüft, die bestritten oder bedingt sind, entscheidet nach vorläufiger Prüfung und Einvernehmung der Parteien das Konkursgericht.
-(3) Das Gleiche gilt von Forderungen der Absonderungsgläubiger und der Gläubiger einer Handelsgesellschaft im Konkurse eines persönlich haftenden Gesellschafters. Das Stimmrecht wird nur für den Teil der Forderungen gewährt, der voraussichtlich durch die anderweitige Geltendmachung nicht gedeckt ist.
+(3) Das Gleiche gilt von Forderungen der Absonderungsgläubiger und der Gläubiger einer eingetragenen Personengesellschaft im Konkurse eines persönlich haftenden Gesellschafters. Das Stimmrecht wird nur für den Teil der Forderungen gewährt, der voraussichtlich durch die anderweitige Geltendmachung nicht gedeckt ist.
 (4) Ein Rechtsmittel gegen die Entscheidung ist unzulässig, doch kann die Entscheidung auf Antrag abgeändert werden.
 
 ## § 94
@@ -1148,16 +1149,16 @@ Konkursgläubigern, die erst nach der Konkurseröffnung die Forderung durch Abtr
 Der Gemeinschuldner ist verpflichtet, dem Masseverwalter alle zur Geschäftsführung erforderlichen Aufklärungen zu erteilen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12023342","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 100","id":"NOR40070481","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Vermögensverzeichnis und Bilanz.
-§100.
+**Vermögensverzeichnis und Bilanz.**
+**§100.**
 (1) Das Konkursgericht hat einen Gemeinschuldner, der vor der Konkurseröffnung ein genaues Vermögensverzeichnis nicht überreicht hat, zu dessen unverzüglicher Vorlage anzuhalten. Vom Vermögensverzeichnis sind so viele gleichlautende Abschriften (Ablichtungen) vorzulegen, daß die Verständigungen (§75) bewirkt, eine Abschrift dem Masseverwalter zugeleitet und eine weitere für die Gerichtsakten zurückbehalten werden kann; das gilt auch für etwa überreichte Bilanzen.
 (2) In dem Verzeichnis sind die einzelnen Vermögensstücke und Forderungen mit der Angabe, ob und wieweit sie einbringlich sind, sowie alle Schulden unter Angabe der Adressen der Gläubiger und des zwischen ihnen und dem Gemeinschuldner etwa bestehenden Verhältnisses naher Angehörigkeit (§32) anzuführen.
 (3) Hat der Gemeinschuldner eine Bilanz vorgelegt, so ist sie vom Masseverwalter zu prüfen und zu berichtigen. Andernfalls kann das Konkursgericht dem Masseverwalter auftragen, unter Beobachtung der Vorschriften des §96, Absatz 2, selbst eine Bilanz aufzustellen.
 (4) Der Gemeinschuldner muß das Verzeichnis oder die von ihm vorgelegte Bilanz eigenhändig unterschreiben und sich zugleich bereiterklären, vor dem Konkursgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe.
 (5) Sobald der Aktivstand durch das Inventar richtiggestellt ist, hat der Gemeinschuldner das Vermögensverzeichnis vor dem Konkursgericht auf Antrag des Masseverwalters oder eines Konkursgläubigers oder auf Anordnung des Konkursgerichts zu unterfertigen. Zu dieser Tagsatzung sind der Masseverwalter, die Mitglieder des Gläubigerausschusses und der Antragsteller zu laden.
-(6) Ist eine Verlassenschaft, eine Handelsgesellschaft oder eine juristische Person Gemeinschuldner, so bestimmt das Konkursgericht, ob alle oder welche von den Erben, persönlich haftenden Gesellschaftern oder Liquidatoren oder von den zur Vertretung der juristischen Person berechtigten Personen das Vermögensverzeichnis vor dem Konkursgericht zu unterfertigen haben.
+(6) Ist eine Verlassenschaft, eine eingetragene Personengesellschaft oder eine juristische Person Gemeinschuldner, so bestimmt das Konkursgericht, ob alle oder welche von den Erben, persönlich haftenden Gesellschaftern oder Liquidatoren oder von den zur Vertretung der juristischen Person berechtigten Personen das Vermögensverzeichnis vor dem Konkursgericht zu unterfertigen haben.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12023343","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -1188,12 +1189,12 @@ Vermögensverzeichnis und Bilanz.
 (3) Absonderungsgläubiger, die ihre Forderungen auch als Konkursgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40030177","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 104","id":"NOR40070485","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 Einbringung und Behandlung der Anmeldungen.
 §104.
 (1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Ausfallgeld beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Ausfallgeld-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, mit dem gerichtlichen Eingangsvermerk versehene Stück der Forderungsanmeldung ist anzuschließen.
-(2) Mit der Anmeldung im Konkurs einer Handelsgesellschaft kann die Anmeldung derselben Forderung im Konkurs der Gesellschafter vereinigt werden.
+(2) Mit der Anmeldung im Konkurs einer eingetragenen Personengesellschaft kann die Anmeldung derselben Forderung im Konkurs der Gesellschafter vereinigt werden.
 (3) Schriftliche, nicht elektronisch eingebrachte Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen. Konkursgläubiger, die im Ausland ihren Wohnsitz oder ihre Niederlassung haben, müssen einen im Inlande wohnenden Zustellungsbevollmächtigten namhaft machen, widrigens ihnen ein solcher auf ihre Gefahr und Kosten vom Konkursgericht zu bestellen ist.
 (4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen oder der im elektronischen Rechtsverkehr eingebrachten Anmeldungen sowie Abschriften der Beilagen sind dem Masseverwalter zuzustellen. Im Anschlußkonkurs hat der Ausgleichsverwalter die früher bezeichneten, ihm vom Ausgleichsgericht zugestellten Schriftstücke dem Masseverwalter zu übergeben.
 (5) Die Beteiligten können in die Anmeldungen und deren Beilagen Einsicht nehmen.
@@ -1509,13 +1510,13 @@ Ist der Masseverwalter zugleich als Zwangsverwalter bestellt, so hat er über di
 (4) Vollstreckbare Forderungen gelten nur dann als bestritten, wenn der Bestreitende innerhalb der Frist seinen Widerspruch mit Klage geltend gemacht hat.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12023374","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 132","id":"NOR40070487","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Berücksichtigung der Absonderungs- und Ausfallsgläubiger bei der Verteilung.
-§132.
+**Berücksichtigung der Absonderungs- und Ausfallsgläubiger bei der Verteilung.**
+**§132.**
 (1) Konkursgläubiger, die zugleich Absonderungsgläubiger sind, sind bei Verteilungen, die der Verteilung des Erlöses aus der Sondermasse vorhergehen, mit dem ganzen Betrage ihrer Forderungen zu berücksichtigen.
 (2) Stellt sich bei der nachfolgenden Verteilung des Erlöses aus der Sondermasse heraus, daß der Gläubiger bei der Verteilung mehr erhalten hat, als der nach der Höhe des tatsächlichen Ausfalles zu bemessende Anteil beträgt, so ist der Mehrbetrag unmittelbar aus der Sondermasse an die allgemeine Masse zurückzustellen.
-(3) Die vorstehenden Bestimmungen gelten sinngemäß auch für die Forderungen der Gläubiger einer im Konkurse befindlichen Handelsgesellschaft, die ihre Forderungen zugleich im Konkurs eines persönlich haftenden Gesellschafters angemeldet haben.
+(3) Die vorstehenden Bestimmungen gelten sinngemäß auch für die Forderungen der Gläubiger einer im Konkurse befindlichen eingetragenen Personengesellschaft, die ihre Forderungen zugleich im Konkurs eines persönlich haftenden Gesellschafters angemeldet haben.
 (4) Konkursgläubiger, die zur Sicherung ihrer Ansprüche bestimmte Vermögensstücke des Gemeinschuldners, insbesondere Buchforderungen erworben haben oder denen für ihre Forderung ein Pfandrecht an einem nicht im Inlande gelegenen unbeweglichen Vermögen des Gemeinschuldners zusteht, sind nur mit dem Betrage des mutmaßlichen Ausfalles zu berücksichtigen. Die Höhe dieses Ausfalles ist von dem Konkursgläubiger bis zum Ablaufe der für die Anbringung von Erinnerungen festgesetzten Frist dem Masseverwalter glaubhaft zu machen und vom Konkursgericht zu genehmigen.
 (5) Die Bestimmungen des Absatzes 2 gelten auch für die im Absatz 4 genannten Konkursgläubiger. Wenn sie jedoch bei der Verteilung weniger erhalten haben, als der nach der Höhe des tatsächlichen Ausfalles zu bemessende Anteil beträgt, ist ihnen der Unterschied aus der Masse zu vergüten.
 
@@ -1822,12 +1823,11 @@ Die Bestätigung kann versagt werden:
 (3) Lehnt der Sachwalter die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Konkursgericht einen anderen Sachwalter zu bestellen. Die Bestellung eines anderen Sachwalters ist öffentlich bekanntzumachen; §80 Abs.2, 3 und 5 sowie §80b sind entsprechend anzuwenden.
 
 ## § 157e
-<!-- {"label":"§ 157e","id":"NOR12023406","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 157e","id":"NOR40070490","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-**Rechtsstellung des Sachwalters bei**
-**Übergabe von Vermögen**
+**Rechtsstellung des Sachwalters bei Übergabe von Vermögen**
 §157e. (1) Der Schuldner kann dem Sachwalter erteilte Ermächtigungen zur Verwaltung und zur Verwertung des Vermögens bis zur Beendigung der Tätigkeit des Sachwalters nicht widerrufen.
-(2) Die Vorschriften des bürgerlichen Rechtes und des Handelsrechts über die Haftung des Vermögensübernehmers sind auf den übernehmenden Sachwalter nicht anzuwenden.
+(2) Die Vorschriften des bürgerlichen Rechtes und des Unternehmensrechts über die Haftung des Vermögensübernehmers sind auf den übernehmenden Sachwalter nicht anzuwenden.
 (3) Rechtshandlungen des Schuldners, die das übergebene Vermögen betreffen, sind Gläubigern und Dritten gegenüber unwirksam, soweit ihn der Sachwalter hiezu nicht ermächtigt hat.
 (4) Der Sachwalter hat dem Gericht jährlich zu der im Ausgleich bezeichneten Zeit und überdies nach Beendigung seiner Tätigkeit Rechnung zu legen und erforderlichenfalls einen die Rechnung erläuternden Bericht zu erstatten; §121 Abs.2 und 3 sowie §122 sind entsprechend anzuwenden.
 
@@ -1903,26 +1903,25 @@ Die Vorschriften des §111 gelten auch nach der Aufhebung des Konkurses für die
 (3) Die vorstehenden Bestimmungen gelten sinngemäß auch dann, wenn ein Konkurs vor vollständiger Erfüllung eines im Ausgleichsverfahren geschlossenen Ausgleiches eröffnet wird.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12023415","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 164","id":"NOR40070491","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Ausgleich im Konkurs einer Handelsgesellschaft oder Verlassenschaft.
-§164.
-(1) Ist der Schuldner eine Handelsgesellschaft oder eine Verlassenschaft, so kann der Ausgleich nur mit Zustimmung sämtlicher persönlich haftenden Gesellschafter oder sämtlicher Erben geschlossen werden.
+**Ausgleich im Konkurs einer eingetragenen Personengesellschaft oder Verlassenschaft.**
+**§164.**
+(1) Ist der Schuldner eine eingetragene Personengesellschaft oder eine Verlassenschaft, so kann der Ausgleich nur mit Zustimmung sämtlicher persönlich haftenden Gesellschafter oder sämtlicher Erben geschlossen werden.
 (2) Die Rechtswirkungen des Ausgleiches kommen, soweit im Ausgleich nichts anderes bestimmt ist, einem jeden solchen Gesellschafter oder Erben gegenüber den Gesellschaftsgläubigern oder Erbschaftsgläubigern zustatten.
 
 ## § 164a
-<!-- {"label":"§ 164a","id":"NOR12023416","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 164a","id":"NOR40070492","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-**Haftung eines ausgeschiedenen**
-persönlich haftenden Gesellschafters
-164a. Der Ausgleich einer Handelsgesellschaft oder eines Schuldners, der das Unternehmen einer solchen ohne Liquidation mit Aktiven und Passiven übernommen hat, begrenzt auch den Umfang der auf dem Gesetz beruhenden Haftung eines aus der Handelsgesellschaft bereits ausgeschiedenen persönlich haftenden Gesellschafters. Zu dessen Nachteil kann hievon im Ausgleich nicht abgewichen werden.
+**Haftung eines ausgeschiedenen persönlich haftenden Gesellschafters**
+§ 164a. Der Ausgleich einer eingetragenen Personengesellschaft oder eines Schuldners, der das Unternehmen einer solchen ohne Liquidation mit Aktiven und Passiven übernommen hat, begrenzt auch den Umfang der auf dem Gesetz beruhenden Haftung eines aus der eingetragenen Personengesellschaft bereits ausgeschiedenen persönlich haftenden Gesellschafters. Zu dessen Nachteil kann hievon im Ausgleich nicht abgewichen werden.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR12023417","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 165","id":"NOR40070493","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Ausgleich im Konkurs eines persönlich haftenden Gesellschafters.
-§165.
-(1) Ist nur über das Privatvermögen eines persönlich haftenden Gesellschafters einer Handelsgesellschaft der Konkurs eröffnet worden und in diesem ein Ausgleich zustande gekommen, so wird hiedurch der Gesellschafter von einer weitergehenden Haftung für die Gesellschaftsschulden frei.
+**Ausgleich im Konkurs eines persönlich haftenden Gesellschafters.**
+**§165.**
+(1) Ist nur über das Privatvermögen eines persönlich haftenden Gesellschafters einer eingetragenen Personengesellschaft der Konkurs eröffnet worden und in diesem ein Ausgleich zustande gekommen, so wird hiedurch der Gesellschafter von einer weitergehenden Haftung für die Gesellschaftsschulden frei.
 (2) Ist gleichzeitig mit dem Konkurs über das Gesellschaftsvermögen ein Konkurs oder ein Ausgleichsverfahren über das Privatvermögen eines persönlich haftenden Gesellschafters anhängig, so werden durch den Ausgleich des Gesellschafters die Forderungen der Gesellschaftsgläubiger so weit getroffen, als sie in diesem Konkurs nach §57 oder in diesem Ausgleichsverfahren nach §27 AO überhaupt zu berücksichtigen sind.
 
 ## § 166
@@ -2748,12 +2747,13 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 §253. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40041860","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 254","id":"NOR40070494","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Inkrafttreten**
 §254. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
 (2) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.753/1996 tritt mit 1.Jänner 1997 in Kraft.
 (3) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.88/2001 tritt mit 1.August 2001 in Kraft.
+(4) §56, §57, §65, §67 Abs.1, §68, §69 Abs.3, §93 Abs.3, §100 Abs.6, §104 Abs.2, §132 Abs.3, §157e Abs.2, §164 Abs.1, §164a und §165 Abs.1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl.I Nr.120/2005, treten mit 1.Jänner 2007 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
