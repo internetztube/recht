@@ -211,7 +211,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (5) Die Parallelrechnung hat zu entfallen, wenn
 - 1. der Anteil der APG-Versicherungsmonate an den Gesamtversicherungsmonaten oder
 - 2. der Anteil der Altversicherungsmonate an den Gesamtversicherungsmonaten
-weniger als 5% oder weniger als 24 Versicherungsmonate beträgt. Im Fall der Z 1 ist die Leistung ausschließlich nach dem ASVG, GSVG, FSVG und BSVG, im Fall der Z 2 ausschließlich nach diesem Bundesgesetz zu berechnen.
+weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1 ist die Leistung ausschließlich nach dem ASVG, GSVG, FSVG und BSVG, im Fall der Z 2 ausschließlich nach diesem Bundesgesetz zu berechnen.
 (6) Im Fall der Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer nach dem ASVG, GSVG und BSVG (einschließlich einer vorzeitigen Alterspension nach § 607 Abs. 12 ASVG, § 298 Abs. 12 GSVG und § 287 Abs. 12 BSVG) ist diese als Altpension und die APG-Pension nach § 5 zu berechnen, wenn die Parallelrechnung anzuwenden ist. Für den Wegfall und die Erhöhung nach Vollendung des Regelpensionsalters der nach Abs. 1 Z 3 ermittelten Leistung ist ausschließlich § 9 anzuwenden.
 (7) Im Fall der Inanspruchnahme einer Schwerarbeitspension nach § 4 Abs. 3 ist diese als APG-Pension nach § 5 und die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach dem ASVG oder GSVG oder BSVG als Altpension zu berechnen, wenn die Parallelrechnung anzuwenden ist.
 
