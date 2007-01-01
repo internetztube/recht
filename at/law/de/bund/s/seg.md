@@ -34,11 +34,10 @@ language_status: "official"
 beizufügen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40053043","since":"2004-10-08"} -->
+<!-- {"label":"§ 3","id":"NOR40070321","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-Veranlassung der Bekanntmachung der Europäischen Gesellschaft
-(SE) im Amtsblatt der EG
-§ 3. Das Gericht hat die nach Art. 14 der Verordnung zu veröffentlichenden Angaben binnen eines Monats nach der Bekanntmachung in der Ediktsdatei (§ 10 Abs. 1 HGB) dem Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften mitzuteilen.
+**Veranlassung der Bekanntmachung der Europäischen Gesellschaft (SE) im Amtsblatt der EG**
+§ 3. Das Gericht hat die nach Art. 14 der Verordnung zu veröffentlichenden Angaben binnen eines Monats nach der Bekanntmachung in der Ediktsdatei (§ 10 Abs. 1 UGB) dem Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften mitzuteilen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40053044","since":"2004-10-08"} -->
@@ -62,11 +61,11 @@ Veranlassung der Bekanntmachung der Europäischen Gesellschaft
 § 6. Der Verlegungsplan hat neben den in Art. 8 Abs. 2 der Verordnung bezeichneten Angaben die Bedingungen der Barabfindung zu enthalten, die einem der Verlegung widersprechenden Aktionär von der Gesellschaft oder einem Dritten gegen Hingabe seiner Aktien angeboten wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40053047","since":"2004-10-08"} -->
+<!-- {"label":"§ 7","id":"NOR40070322","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Prüfung der Angemessenheit der Barabfindung**
 § 7. (1) Die Angemessenheit der Bedingungen der Barabfindung, die einem der Verlegung widersprechenden Aktionär von der Gesellschaft oder einem Dritten gegen Hingabe seiner Aktien angeboten wird, ist zu prüfen.
-(2) Der Prüfer wird vom Aufsichtsrat bestellt. Für die Auswahl, das Auskunftsrecht und die Verantwortlichkeit des Prüfers gelten die §§ 271, 272 und 275 HGB sinngemäß. Die Haftung besteht gegenüber der Gesellschaft und ihren Aktionären.
+(2) Der Prüfer wird vom Aufsichtsrat bestellt. Für die Auswahl, das Auskunftsrecht und die Verantwortlichkeit des Prüfers gelten die §§ 271, 272 und 275 UGB sinngemäß. Die Haftung besteht gegenüber der Gesellschaft und ihren Aktionären.
 (3) Der Prüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Der Bericht ist mit einer Erklärung darüber abzuschließen, ob die Bedingungen des Barabfindungsangebots angemessen sind. Dabei ist insbesondere anzugeben:
 - 1. nach welchen Methoden das vorgeschlagene Barabfindungsangebot ermittelt worden ist;
 - 2. aus welchen Gründen die Anwendung dieser Methoden angemessen ist;
@@ -243,13 +242,13 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (5) Sobald die Verschmelzung in das neue Register eingetragen ist, hat der Vorstand unter Anschluss der Mitteilung des Registers des neuen Sitzes die Eintragung der Durchführung der Verschmelzung und der Löschung der Gesellschaft zum Firmenbuch anzumelden. Ist diese Mitteilung nicht in deutscher Sprache verfasst, so ist überdies eine beglaubigte Übersetzung in die deutsche Sprache beizufügen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40053065","since":"2004-10-08"} -->
+<!-- {"label":"§ 25","id":"NOR40070323","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-2. Abschnitt
-Gründung einer Holding-SE
-Gründung einer Holding-SE
+**2. Abschnitt**
+**Gründung einer Holding-SE**
+**Gründung einer Holding-SE**
 § 25. (1) Die Satzung einer Holding-SE (Art. 2 Abs. 2 der Verordnung) kann erst festgestellt werden (§ 16 AktG), wenn nach Verstreichen der weiteren Frist gemäß Art. 33 Abs. 3 zweiter Satz der Verordnung die Personen feststehen, die die Europäische Gesellschaft (SE) gründen wollen.
-(2) Die weitere Frist gemäß Art. 33 Abs. 3 zweiter Satz der Verordnung beginnt mit dem Tag zu laufen, an dem die Eintragung der Erfüllung der Gründungsbedingungen gemäß § 10 HGB als bekannt gemacht gilt.
+(2) Die weitere Frist gemäß Art. 33 Abs. 3 zweiter Satz der Verordnung beginnt mit dem Tag zu laufen, an dem die Eintragung der Erfüllung der Gründungsbedingungen gemäß § 10 UGB als bekannt gemacht gilt.
 (3) Der Text der durch notarielle Beurkundung festzustellenden Satzung hat mit dem Text der in den Gründungsplan aufzunehmenden Fassung der Satzung (Art. 32 Abs. 2 in Verbindung mit Art. 20 Abs. 1 lit. h der Verordnung) überein zu stimmen. Im Gründungsplan ist es jedoch für die Bestimmung der Höhe des Grundkapitals ausreichend, dass der für die Gründung erforderliche Mindestbetrag und der Höchstbetrag angegeben werden, der bei Einbringung sämtlicher Anteile in die Europäische Gesellschaft (SE) erreicht würde.
 
 ## § 26
@@ -575,7 +574,7 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 (2) Wird der Verwaltungsrat von der Hauptversammlung ermächtigt, über die bedingte Kapitalerhöhung für die Einräumung von Aktienoptionen an leitende Angestellte und geschäftsführende Direktoren gemäß § 159 Abs. 3 AktG zu entscheiden, so hat der Verwaltungsrat hierüber einen Bericht gemäß § 159 Abs. 2 Z 3 AktG vor Zustandekommen des Beschlusses des Verwaltungsrats zu veröffentlichen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40053104","since":"2004-10-08"} -->
+<!-- {"label":"§ 64","id":"NOR40070326","since":"2007-01-01"} -->
 
 **5. Hauptstück**
 **Strafbestimmungen und Zwangsstrafen**
@@ -584,16 +583,16 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 - 1. in Berichten, Darstellungen und Übersichten betreffend die Gesellschaft oder mit ihr verbundene Unternehmen, die an die Öffentlichkeit oder an die Gesellschafter gerichtet sind, wie insbesondere Jahresabschluss (Konzernabschluss) und Lagebericht (Konzernlagebericht),
 - 2. in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft,
 - 3. in Vorträgen oder Auskünften in der Hauptversammlung,
-- 4. in Auskünften, die nach § 272 HGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
+- 4. in Auskünften, die nach § 272 UGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
 - 5. in Berichten, Darstellungen und Übersichten an den Aufsichtsrat, den Verwaltungsrat oder deren Vorsitzende die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erhebliche Umstände, auch wenn sie nur einzelne Geschäftsfälle betreffen, unrichtig wiedergibt, verschleiert oder verschweigt.
 (2) Ebenso ist zu bestrafen, wer als Mitglied des Vorstands, als geschäftsführender Direktor oder als Abwickler einen gemäß § 81 Abs. 1 AktG oder gemäß § 58 Abs. 1 angesichts einer drohenden Gefährdung der Liquidität der Europäischen Gesellschaft (SE) gebotenen Sonderbericht nicht erstattet.
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40065380","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 65","id":"NOR40070328","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Zwangsstrafen**
-§ 65. (1) Die Vorstandsmitglieder, die Verwaltungsratsmitglieder oder die geschäftsführenden Direktoren oder die Abwickler einer Europäischen Gesellschaft (SE), im Fall einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 AktG und der §§ 15 Abs. 5, 24 Abs. 5, 27 Abs. 5, 36, 39 Abs. 4, 41 Abs. 5, 42, 47 Abs. 1 und 58 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 HGB ist sinngemäß anzuwenden.
+§ 65. (1) Die Vorstandsmitglieder, die Verwaltungsratsmitglieder oder die geschäftsführenden Direktoren oder die Abwickler einer Europäischen Gesellschaft (SE), im Fall einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 AktG und der §§ 15 Abs. 5, 24 Abs. 5, 27 Abs. 5, 36, 39 Abs. 4, 41 Abs. 5, 42, 47 Abs. 1 und 58 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 UGB ist sinngemäß anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 AktG sowie den §§ 15 Abs. 1, 16 Abs. 1, 24 Abs. 1, 27 Abs. 1, 28 Abs. 1 und 32 dieses Bundesgesetzes werden nicht erzwungen.
 
 ## § 66
