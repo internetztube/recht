@@ -75,7 +75,7 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (4) Eine Versetzung in den dauernden Ruhestand nach Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40081432","since":"2006-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 2a","id":"NOR40080719","since":"2007-01-01","amended_by":"BGBl. I Nr. 129/2006"} -->
 
 Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten
 § 2a. (1) Der Beamte ist auf seinen schriftlichen Antrag in den Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 504 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten), davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden.
@@ -1093,7 +1093,7 @@ der Vollpension nicht überschreiten.
 (2) § 38 Abs. 1 lit. c in der am 31. Dezember 2003 geltenden Fassung ist auf vor dem 1. Jänner 2004 eingetretene Todesfälle weiterhin anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40072897","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 66","id":"NOR40085959","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
 
 **Abschnitt XII**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Beamte**
@@ -1103,7 +1103,7 @@ der Vollpension nicht überschreiten.
 (3) Neben dem Ruhebezug ist für den Beamten eine Pension unter Anwendung des APG zu bemessen. § 16 Abs. 5 APG ist dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
 (4) Nach § 9 zugerechnete Zeiten sind bei der Anwendung der Abs. 2, 3 und 6 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
 (5) Die Gesamtpension des Beamten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
-(6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 24 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
+(6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 36 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40115922","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
