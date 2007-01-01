@@ -210,22 +210,11 @@ zu bestrafen. Im Fall der Uneinbringlichkeit ist mit einer Ersatzfreiheitsstrafe
 § 16. Durch dieses Bundesgesetz wird die Richtlinie 2004/54/EG über Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen Straßennetz, ABl. Nr. L 201 vom 7.6.2004, S. 56 in österreichisches Recht umgesetzt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40077268","since":"2006-05-09"} -->
+<!-- {"label":"§ 17","id":"NOR40122699","since":"2007-01-01"} -->
 
 **Übergangsbestimmung**
-§ 17. (1) Die Verpflichtung zur Erlassung eines Bescheides gemäß § 7 entfällt bei folgenden Tunneln:
-- 1. Hub (Einhausung) im Zuge der A 10 Tauern Autobahn
-- 2. Tauerntunnel, Oströhre, im Zuge der A 10 Tauern Autobahn
-- 3. Pfändertunnel, Weströhre, im Zuge der A 14 Rheintal/Walgau Autobahn
-- 4. Tradenberg, Stetten, Kreuzenstein im Zuge der S 1 Wiener Außenring Schnellstraße
-- 5. Kaltenbachtal und Kirchdorf im Zuge der S 35 Brucker Schnellstraße
-- 6. Rothenthurn, St. Georgen, Unzmarkt im Zuge der S 36 Murtal Schnellstraße.
-(2) Die Verpflichtung zur Erlassung eines Bescheides gemäß § 10 in Verbindung mit § 7 entfällt vor der erstmaligen wesentlichen Änderung nach In-Kraft-Treten dieses Bundesgesetzes bei folgenden Tunneln:
-- 1. Lainberg, Bestandsröhre im Zuge der A 9 Pyhrn Autobahn
-- 2. Tauerntunnel, Weströhre, und Katschberg, Bestandsröhre im Zuge der A 10 Tauern Autobahn
-- 3. Roppen, Bestandsröhre im Zuge der A 12 Inntal Autobahn
-- 4. Pfändertunnel, Oströhre, im Zuge der A 14 Rheintal/Walgau Autobahn
-- 5. Tanzenberg und Ganzstein im Zuge der S 6 Semmering Schnellstraße.
+§ 17. (1) (Anm.: Tritt mit Ablauf des 31.12.2006 außer Kraft.)
+(2) (Anm.: Tritt mit Ablauf des 31.12.2006 außer Kraft.)
 (3) Die Abs. 1 und 2 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
 
 ## Anl. 1
