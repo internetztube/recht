@@ -92,23 +92,22 @@ Davon ausgenommen sind Anwendungsfälle des Artikels 215 Abs. 4 ZK.
 § 5a. Eine unrichtige Bezeichnung einer Partei in einer Entscheidung ist auf Antrag oder von Amts wegen zu berichtigen, wenn nach dem Inhalt der Entscheidung und nach den tatsächlich gegebenen Umständen, insbesondere durch die Anführung der Bezeichnung eines Unternehmens der Partei in deren Anbringen, über die Nämlichkeit der Partei kein Zweifel besteht. Die Entscheidung wird durch die Berichtigung für die Partei rückwirkend auf den Zeitpunkt ihrer Bekanntgabe wirksam.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40061871","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40078593","since":"2007-01-01","amended_by":"BGBl. I Nr. 99/2006"} -->
 
-Abschnitt B
-Zollverwaltung
-Aufgaben der Zollverwaltung
-§ 6. (1) Aufgaben der Zollverwaltung sind insbesondere
+**Abschnitt B**
+**Zollverwaltung**
+**Aufgaben der Zollverwaltung**
+§6. (1) Aufgaben der Zollverwaltung sind insbesondere
 - - die Vollziehung des Zollrechts,
 - - die Vollziehung der Gemeinsamen Marktordnungsorganisation einschließlich der Ausfuhrerstattungen, soweit die Zollbehörden zuständig sind,
 - - die Vollziehung der Verbrauchsteuervorschriften,
 - - die Erhebung des Altlastenbeitrages,
-- - die Vollziehung der gemäß § 9 übertragenen Kontrollbefugnisse,
-- - die Vollziehung der Verbote und Beschränkungen im Sinn des § 29,
-- - die Betrugsbekämpfung (§ 4 Abs. 2 Z 15),
+- - die Vollziehung der gemäß §9 übertragenen Kontrollbefugnisse,
+- - die Vollziehung der Verbote und Beschränkungen im Sinn des §29,
+- - die Betrugsbekämpfung (§4 Abs.2 Z15),
 - - die zwischenstaatliche Amtshilfe (Abschnitt G),
-- - die Vollziehung der mit dem Ausländerbeschäftigungsgesetz und Arbeitsvertragsrecht-Anpassungsgesetz sowie dem § 89 Abs. 3 des Einkommensteuergesetzes zugewiesenen Aufgaben,
 - - die Erhebung der Punzierungskontrollgebühr.
-(2) Die Organisation der Zollbehörden und Zollstellen sowie ihre sachlichen und örtlichen Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz, BGBl. Nr. 18/1975, soweit in diesem Bundesgesetz oder in den Verbrauchsteuergesetzen nicht besondere Regelungen getroffen werden. Ergibt sich nach diesen Bestimmungen keine örtliche Zuständigkeit, so gilt § 69 BAO.
+(2) Die Organisation der Zollbehörden und Zollstellen sowie ihre sachlichen und örtlichen Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz, BGBl. Nr.18/1975, soweit in diesem Bundesgesetz oder in den Verbrauchsteuergesetzen nicht besondere Regelungen getroffen werden. Ergibt sich nach diesen Bestimmungen keine örtliche Zuständigkeit, so gilt §69 BAO.
 (3) Für Zwecke der Betrugsbekämpfung haben die Zollbehörden eine regelmäßige Analyse der ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten vorzunehmen, um die Zollkontrollen auf jene Maßnahmen zu beschränken, die notwendig sind, um die Einhaltung des Zollrechts und die Zollaufsicht (Abschnitt C) zu gewährleisten.
 
 ## § 7
