@@ -329,15 +329,29 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (3) Nach Beendigung seiner Tätigkeit hat der Vermittler der Staatsanwaltschaft oder dem Gericht zu berichten.
 (4) Für die Tätigkeit des Vermittlers gilt § 29a Abs. 4 und 5 sinngemäß.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR40059110","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
+## § 29c
+<!-- {"label":"§ 29c","id":"NOR40079556","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-**SIEBENTER ABSCHNITT**
+**Siebenter Abschnitt**
+**Einrichtungen für Entlassenenhilfe**
+§ 29c. (1) Die Einrichtung und der Betrieb von Stellen, in denen Personen nach ihrer Entlassung aus dem Vollzug einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bei ihren Bemühungen um die Erlangung weiterer Hilfen zur Vermittlung von Unterkunft und Arbeit sowie überhaupt um die Wiedereingliederung in das Leben in Freiheit mit Rat und Tat unterstützt werden, und die Betreuung solcher Personen sind vom Bund zu fördern. Die Förderung hat zu erfolgen:
+- a) durch die Gewährung von Zuschüssen nach Maßgabe der hiefür nach dem jeweiligen Bundesfinanzgesetz verfügbaren Bundesmittel, wobei anzustreben ist, dass aus Mitteln anderer Gebietskörperschaften jeweils gleich hohe Zuschüsse geleistet werden;
+- b) dadurch, dass den Stellen geeignete Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Justiz (§ 26 Abs. 1 des Bewährungshilfegesetzes) zur Verfügung gestellt werden.
+Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
+(2) Zuschüsse nach Abs. 1 dürfen physischen und juristischen Personen nur zur Einrichtung und zum Betrieb solcher Stellen der im Abs. 1 bezeichneten Art gewährt werden, die mit Rücksicht auf die Zahl der Personen, die die dort gebotenen Hilfen in Anspruch nehmen, zweckmäßig und wirtschaftlich erscheinen.
+(3) Vor Gewährung von Zuschüssen hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung der Zuschüsse alljährlich Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Ferner hat sich der Förderungswerber zu verpflichten, bei nicht widmungsgemäßer Verwendung von Zuschüssen oder Nichteinhaltung der im Vorstehenden angeführten Verpflichtungen diese dem Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vH über den Basiszinssatz pro Jahr zu verzinsen ist.
+(4) Die Förderung erstreckt sich nicht auf allfällige Tätigkeiten der in Abs. 1 bezeichneten Stellen, die diese gegenüber Personen nach Ablauf des ersten auf den Tag der letzten Entlassung folgenden Jahres entfalten.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40079557","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+
+**Achter Abschnitt**
 **Schlußbestimmungen**
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Juli 1969 in Kraft.
 (2) Soweit das Bundesministerium für Justiz bereits vor dem Inkrafttreten dieses Bundesgesetzes entsprechende Maßnahmen zur Vollziehung des IV. Hauptstückes des Jugendgerichtsgesetzes 1961, BGBl. Nr. 278, getroffen hat, gelten diese als Maßnahmen im Sinne der §§ 24 Abs. 1, 25 und 26.
 (3) § 26e tritt mit Ablauf des 31. Dezember 2004 außer Kraft. Die §§ 26 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft. Abweichend von § 23 Abs. 2 lit. a PVG hat der bei In-Kraft-Treten bereits gewählte Dienststellenausschuss für die im § 26 genannten Beamten seine Aufgaben gemäß § 26a Abs. 3 ab dem 1. Jänner 2005 gegenüber dem Präsidenten des Oberlandesgerichtes Wien wahrzunehmen.
+(4) Der Siebente und der Achte Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Jänner 2007 in Kraft.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR40059111","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
@@ -352,26 +366,13 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40269310","since":"1988-03-01"} -->
-
-**ARTIKEL II**
-**Einrichtungen für Entlassenenhilfe**
-(1) Die Einrichtung und der Betrieb von Stellen, in denen Personen nach ihrer Entlassung aus dem Vollzug einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen bei ihren Bemühungen um die Erlangung weiterer Hilfen zur Vermittlung von Unterkunft und Arbeit sowie überhaupt um die Wiedereingliederung in das Leben in Freiheit mit Rat und Tat unterstützt werden, und die Betreuung solcher Personen sind vom Bund zu fördern. Die Förderung hat zu erfolgen:
-- a) durch die Gewährung von Zuschüssen nach Maßgabe der hiefür nach dem jeweiligen Bundesfinanzgesetz verfügbaren Bundesmittel, wobei anzustreben ist, daß aus Mitteln anderer Gebietskörperschaften jeweils gleich hohe Zuschüsse geleistet werden;
-- b) dadurch, daß den Stellen geeignete Beamte und Vertragsbedienstete des Planstellenbereiches Bewährungshilfe des Bundesministeriums für Justiz (§ 26 Abs. 1 des Bewährungshilfegesetzes) zur Verfügung gestellt werden.
-Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
-(2) Zuschüsse nach Abs. 1 dürfen physischen und juristischen Personen nur zur Einrichtung und zum Betrieb solcher Stellen der im Abs. 1 bezeichneten Art gewährt werden, die mit Rücksicht auf die Zahl der Personen, die die dort gebotenen Hilfen in Anspruch nehmen, zweckmäßig und wirtschaftlich erscheinen.
-(3) Vor Gewährung von Zuschüssen hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung der Zuschüsse alljährlich Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Ferner hat sich der Förderungswerber zu verpflichten, bei nichtwidmungsgemäßer Verwendung von Zuschüssen oder Nichteinhaltung der im Vorstehenden angeführten Verpflichtungen diese dem Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vH über den jeweils für Eskontierungen der Oesterreichischen Nationalbank geltenden Zinsfuß (Anm.: Basiszinssatz) pro Jahr zu verzinsen ist.
-(4) Die Förderung erstreckt sich nicht auf allfällige Tätigkeiten der in Abs. 1 bezeichneten Stellen, die diese gegenüber Personen nach Ablauf des ersten auf den Tag der letzten Entlassung folgenden Jahres entfalten.
-
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160214","since":"1981-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40269309","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **ARTIKEL III**
 **(Anm.: aus BGBl. Nr. 578/1980, zu § 12, BGBl. Nr. 146/1969)**
 (1) Dieses Bundesgesetz tritt mit 1. Jänner 1981 in Kraft.
-(2) Personen, die zu Aufgaben der Sicherheits- oder Kriminalpolizei verwendet werden (§ 12 Abs. 2 zweiter Satz des Bewährungshilfegesetzes), dürfen als ehrenamtlich tätige Bewährungshelfer nur noch in den Fällen tätig sein, in denen sie bereits vor dem Inkrafttreten dieses Bundesgesetzes als Bewährungshelfer bestellt worden sind.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 113/2006)
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40269311","since":"1981-01-01"} -->
