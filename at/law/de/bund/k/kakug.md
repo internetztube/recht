@@ -102,9 +102,9 @@ Stand der medizinischen Wissenschaft entsprechenden spezialisierten Einrichtunge
 (8) Durch die Landesgesetzgebung sind nähere Vorschriften über die Voraussetzungen zur Bewilligung der Errichtung und des Betriebes sowie die Sperre einer Krankenanstalt, die entgegen den Bestimmungen der Abs.2 bis 4 betrieben wird, zu erlassen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40051450","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 3a","id":"NOR40051451","since":"2007-01-01","amended_by":"BGBl. I Nr. 35/2004"} -->
 
-§ 3a. Bei der Errichtung und beim Betrieb von Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind die Erfordernisse der medizinischen Forschung und Lehre zu berücksichtigen.
+§3a. Bei der Errichtung und beim Betrieb von Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind die Erfordernisse der medizinischen Forschung und Lehre zu berücksichtigen. Das Zusammenwirken beim Betrieb der Krankenanstalt ist in einer Vereinbarung zwischen dem Träger der Krankenanstalt und dem Träger der Medizinischen Universität näher zu regeln.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40080191","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
