@@ -84,10 +84,12 @@ language_status: "official"
 (5) Erfüllt ein geeigneter Bewerber um die zu besetzende Stelle alle gesetzlichen Voraussetzungen mit Ausnahme der Dauer der praktischen Verwendung, so genügt zur Erlangung dieser Stelle eine praktische Verwendung in der Dauer von vier Jahren, wenn sonst kein geeigneter, allen gesetzlichen Voraussetzungen entsprechender Bewerber vorhanden ist. Von diesen vier Jahren müssen ohne Rücksicht auf den Zeitpunkt der Ablegung der Notariatsprüfung mindestens zwei Jahre als Notariatskandidat verbracht worden sein. Die übrige Zeit kann auch in einer anderen der im Abs. 2 angeführten Verwendungen verbracht worden sein. Nach Abs. 3 angerechnete Zeiten sind hiebei nicht zu berücksichtigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40015656","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 7","id":"NOR40072100","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 7. (1) Die Führung der Rechtsanwaltschaft oder eines besoldeten Staatsamtes, mit Ausnahme des Lehramtes, kann mit dem Amte des Notars nicht vereinigt werden.
 (2) Auch ist dem Notare jedes Geschäft untersagt, welches an sich oder dessen fortgesetzter Betrieb mit der Ehre und Würde des Standes unvereinbar ist, oder durch welches das volle Vertrauen in seine Unparteilichkeit und in die Glaubwürdigkeit der von ihm ausgehenden Urkunden erschüttert werden könnte.
+(3) Notare und Notariatskandidaten können sich nur als Gesellschafter einer Notar-Partnerschaft (§§ 22 ff) in das Firmenbuch eintragen lassen.
+(4) Die Eintragung der Berufsbezeichnung “öffentlicher Notar” in das Firmenbuch darf nur unter Nachweis der Zustimmung der Notariatskammer erfolgen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40015657","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
@@ -207,18 +209,18 @@ language_status: "official"
 (5) Die im Abs. 2 erster Satz vorgesehene Anzeigepflicht gilt sinngemäß für die Fälle, in denen der Notar wegen Krankheit, Unfalls oder aus anderen Gründen sein Amt nicht ausüben kann.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40015671","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 22","id":"NOR40072130","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **III. Hauptstück**
 **Gesellschaften**
-§ 22. (1) Notare können zum Zweck der Ausübung ihres Berufs mit einem oder mehreren anderen Notaren sowie mit Notariatskandidaten, die alle Erfordernisse zur Erlangung einer Notarstelle erfüllen, unter den Voraussetzungen des § 25 eingetragene Erwerbsgesellschaften (Notar-Partnerschaften) bilden.
+§ 22. (1) Notare können zum Zweck der Ausübung ihres Berufs mit einem oder mehreren anderen Notaren sowie mit Notariatskandidaten, die alle Erfordernisse zur Erlangung einer Notarstelle erfüllen, unter den Voraussetzungen der §§ 24, 25 offene Gesellschaften und Kommanditgesellschaften (Notar-Partnerschaften) bilden.
 (2) Die Bildung einer Notar-Partnerschaft bedarf der Genehmigung durch die Notariatskammer, in deren Sprengel die Partnerschaft ihren Kanzleisitz hat. Über den Antrag auf Genehmigung ist mit Bescheid zu entscheiden. Die Genehmigung ist zu erteilen, wenn der Gesellschaftsvertrag nicht gesetzlichen Bestimmungen oder Standespflichten widerspricht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40015672","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 23","id":"NOR40072131","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 23. (1) Der Antrag auf Genehmigung der Bildung einer Notar-Partnerschaft ist unter Verwendung eines von der Österreichischen Notariatskammer aufzulegenden Formblatts und Vorlage des Gesellschaftsvertrags an die zuständige Notariatskammer zu richten. Der Antrag hat zu enthalten:
-- 1. die Art der Gesellschaft und deren Firma (§ 6 EGG);
+- 1. die Art der Gesellschaft und deren Firma;
 - 2. Namen, Geburtsdaten, Anschriften und Kanzleisitz der zur Vertretung und Geschäftsführung berechtigten Gesellschafter sowie Namen, Geburtsdaten und Anschriften der übrigen Gesellschafter, bei Kommanditisten auch die Höhe der Vermögenseinlage;
 - 3. den Kanzleisitz der Gesellschaft;
 - 4. alle weiteren Angaben, aus denen hervorgeht, daß bei allen Gesellschaftern die Erfordernisse des § 25 erfüllt sind;
@@ -233,7 +235,7 @@ language_status: "official"
 (2) Die Notar-Partnerschaft darf nur einen Kanzleisitz haben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40015674","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 25","id":"NOR40072132","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 25. Bei einer Notar-Partnerschaft müssen ferner jederzeit folgende Erfordernisse erfüllt sein:
 - 1. Gesellschafter dürfen nur sein
@@ -247,6 +249,7 @@ language_status: "official"
 - 7. Notare und Notariatskandidaten dürfen im Rahmen der Partnerschaft ausschließlich ihren Beruf einschließlich der erforderlichen Hilfstätigkeiten und der Verwaltung des Gesellschaftsvermögens ausüben.
 - 8. Notare und Notariatskandidaten dürfen nur einer einzigen Gesellschaft angehören. Die Ausübung des Notariats außerhalb der Gesellschaft ist nur in den Fällen der §§ 119 ff zulässig.
 - 9. Bei der Willensbildung der Gesellschaft muß Notaren ein bestimmender Einfluß zukommen.
+- 10. Prokura und Handlungsvollmacht können nicht wirksam erteilt werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40015675","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
@@ -615,7 +618,7 @@ das entgegenstehende Hinderniß ausdrücklich angeführt und von den Actszeugen 
 (5) Der Notar hat die Parteien bei Errichtung des Notariatsakts auf das Nichtvorliegen einer ordnungsgemäßen Vollmacht hinzuweisen, sie über die damit verbundenen Rechtsfolgen zu belehren und dies im Akt ausdrücklich anzuführen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40072184","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 70","id":"NOR40072185","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **II. Abschnitt.**
 **Aufnahme von letztwilligen Anordnungen mit der Kraft gerichtlicher letztwilliger Anordnungen.**
@@ -793,12 +796,12 @@ h) Beurkundung thatsächlicher Vorgänge.
 (6) Wird dem Notar ein Schriftstück im Weg einer Telekopie übermittelt, so kann der Notar auf einer beglaubigten Abschrift oder Kopie der Telekopie einen Vermerk über Tag und Uhrzeit des Einlangens der Telekopie bei ihm setzen. Der Zuziehung von Zeugen bedarf es nicht. Die Eintragung in das Geschäftsregister und die Einlegung einer Urschrift in die Akten des Notars ist nicht erforderlich.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40015740","since":"1932-09-28","amended_by":"BGBl. Nr. 291/1932"} -->
+<!-- {"label":"§ 89","id":"NOR40072198","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-i) Proteste von Wechseln und kaufmännischen
-Papieren.
-§. 89. (1) Das Verfahren für die Aufnahme von Wechselprotesten richtet sich nach den Vorschriften des Wechselgesetzes.
-(2) Diese Vorschriften sind sinngemäß anzuwenden, wenn Protest für kaufmännische Papiere aufzunehmen ist, die an Order lauten (Artikel 301 und 302 H.G.B.).
+i) Proteste von Wechseln und unternehmerischen
+Wertpapieren.
+§. 89. (1) Das Verfahren für die Aufnahme von Wechselprotesten richtet sich nach den Vorschriften des Wechselgesetzes. Der Protest kann nicht in elektronischer Form erfolgen.
+(2) Diese Vorschriften sind sinngemäß anzuwenden, wenn Protest für unternehmerische Wertpapiere aufzunehmen ist, die an Order lauten.
 
 ## § 89a
 <!-- {"label":"§ 89a","id":"NOR40015741","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
@@ -997,10 +1000,10 @@ Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.
 (4) Anm.: Tritt mit 1.1.2007 in Kraft.)
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40015768","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 112","id":"NOR40079931","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 112. (1) Der Notar ist verpflichtet, ein allgemeines Geschäftsregister (Repertorium) zu führen, in welches er jede von ihm vorgenommene notarielle Amtshandlung in der Ordnung der Zeitfolge einzutragen hat.
-(2) Ausgenommen von der Eintragung in das Geschäftsregister sind außer den Protesten von Wechseln und kaufmännischen Papieren nur diejenigen Beurkundungen, bezüglich deren dieses Gesetz es ausdrücklich gestattet.
+(2) Ausgenommen von der Eintragung in das Geschäftsregister sind außer den Protesten von Wechseln und unternehmerischen Wertpapieren nur diejenigen Beurkundungen, bezüglich deren dieses Gesetz es ausdrücklich gestattet.
 (3) Das mit Seitenzahlen versehene Geschäftsregister wird dem Notar auf seine Kosten von der Notariatskammer übergeben. Der Präsident der Notariatskammer unterschreibt unter Angabe der Blätterzahl das letzte Blatt des hinausgegebenen Registers und fügt das Amtssiegel der Notariatskammer bei; er hält eine Vormerkung über die Zahl der Blätter und die Zeit ihrer Ausfolgung. Der Notar darf sich keines anderen Geschäftsregisters bedienen und ein neues erst benützen, wenn das alte vollgeschrieben und gehörig unterfertigt ist (§. 115).
 (4) Das Geschäftsregister kann auch durch automationsunterstützte, fortlaufende Aufzeichnungen geführt werden. In diesem Fall ist zum 31. Dezember eines jeden Jahres ein vom Notar unterfertigter Ausdruck des Registers herzustellen, zu binden, zu siegeln und dem Präsidenten der Notariatskammer zu übergeben, der in sinngemäßer Anwendung des § 115 zweiter und dritter Satz vorzugehen hat. § 82 Abs. 2 letzter Satz gilt sinngemäß.
 
