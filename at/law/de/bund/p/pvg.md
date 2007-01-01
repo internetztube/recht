@@ -195,17 +195,17 @@ hinsichtlich derer der Dienststellenausschuß Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40072879","since":"2005-07-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40089073","since":"2007-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
 - 1. bei den Landespolizeikommanden für die Bediensteten der Landespolizeikommanden sowie der ihnen nachgeordneten Dienststellen (Fachausschuss für die Bediensteten der Landespolizeikommanden), wobei der Fachausschuss für die Bediensteten des Landespolizeikommandos Wien darüber hinaus gegenüber der Bundespolizeidirektion Wien die Vertretung für die Bediensteten des öffentlichen Sicherheitswesens wahrnimmt,
 - 2. bei der Bundespolizeidirektion Wien einer und zwar für die nicht dem Landespolizeikommando Wien oder dessen nachgeordneten Dienststellen angehörenden Bediensteten der Sicherheitsverwaltung gemäß § 13 Abs. 1 Z 1 lit. b (Fachausschuss für die Bediensteten des Verwaltungsdienstes bei der Bundespolizeidirektion Wien),
 - 3. beim Bundesasylamt für die Bediensteten des Bundesasylamtes sowie der diesem nachgeordneten Dienststellen (Fachausschuss für die Bediensteten des Bundesasylamtes),
-- 4. bei den Oberlandesgerichten je zwei, und zwar je einer für
-  - a) die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
-  - b) die Bediensteten des Exekutivdienstes der Justizanstalten,
-  - c) hinsichtlich der im § 13 Abs. 1 Z 2 lit. d genannten Bediensteten hat, sofern nicht gemäß § 4 für einen gesamten Oberlandesgerichtssprengel ein einziger gemeinsamer Dienststellenausschuss beim Präsidenten des Oberlandesgerichtes gebildet wird, der nach § 13 Abs. 1 Z 2 lit. d eingerichtete Zentralausschuss auch die Aufgaben eines Fachausschusses wahrzunehmen.
+- 4. im Bereich des Bundesministeriums für Justiz
+  - a) bei den Oberlandesgerichten je einer für die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
+  - b) bei der Vollzugsdirektion einer für die Bediensteten des Exekutivdienstes des Planstellenbereiches Justizanstalten,
+  - c) hinsichtlich der im § 13 Abs. 1 Z 2 lit. d genannten Bediensteten hat, sofern nicht gemäß § 4 für den gesamten Zuständigkeitsbereich der nachgeordneten Dienstbehörde ein einziger gemeinsamer Dienststellenausschuss bei dieser nachgeordneten Dienstbehörde gebildet wird, der nach § 13 Abs. 1 Z 2 lit. d eingerichtete Zentralausschuss auch die Aufgaben eines Fachausschusses wahrzunehmen,
 - 5. bei den Landesschulräten je drei, und zwar je einer für
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
   - b) die Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
@@ -221,8 +221,8 @@ Fachausschüsse
   - a) die Bediensteten des Amtes der Bundesimmobilien, der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung und
   - b) die Bediensteten der Arbeitsinspektorate.
 - 9. beim Bundesamt für Eich- und Vermessungswesen,
-- 10. beim Kommando Landstreitkräfte, und zwar je einer für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftstreitkräfte und seiner nachgeordneten Dienststellen, des Kommandos Einsatzunterstützung und seiner nachgeordneten Dienststellen, des Heeres-Bau- und Vermessungsamtes und seiner nachgeordneten Dienststellen sowie der dem Bundesministerium für Landesverteidigung unmittelbar nachgeordneten Dienststellen,
-- 11. beim Kommando Luftstreitkräfte,
+- 10. beim Streitkräfteführungskommando je einer für dessen Bedienstete im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen und des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen,
+- 11. beim Streitkräfteführungskommando einer und zwar für die Bediensteten des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft und der Flieger- und Fliegerabwehrtruppenschule,
 - 12. beim Kommando Einsatzunterstützung,
 - 13. beim Heeres-Bau- und Vermessungsamt,
 - 14. beim Bundesamt für Soziales und Behindertenwesen.
