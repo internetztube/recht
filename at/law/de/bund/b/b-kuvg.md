@@ -321,12 +321,12 @@ Ab 1.1.2009 beträgt die Höchstbeitragsgrundlage 4 020,00 € (V, BGBl. II Nr. 
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40071320","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
+<!-- {"label":"§ 20","id":"NOR40085980","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,7% der Beitragsgrundlage (§ 19) zu leisten.
 (2) Versicherte gemäß § 1 Abs. 1 Z 7, 12 und 14 lit. b haben zusätzlich 0,8 % der Beitragsgrundlage (Abs. 1) als Beitrag zu leisten.
-(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 13,33 Euro; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
+(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 13,65 €; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12095483","since":"1992-01-01"} -->
@@ -958,7 +958,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 (9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden. Die Gebrauchsdauer darf für Brillen drei Jahre nicht unterschreiten.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40071326","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
+<!-- {"label":"§ 65a","id":"NOR40085983","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 62 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -969,7 +969,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 - 4. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln gemäß § 83 Abs. 5.
 (3) Betreffend die Vereinbarungen zur Durchführung der Rehabilitation gilt § 99e.
 (4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit (§ 70a) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
-(5) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 6,52 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der gemäß § 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes hiezu erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger. Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an die Versicherungsanstalt zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(5) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 6,68 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der gemäß § 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes hiezu erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger. Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an die Versicherungsanstalt zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
 
 ## § 65b
 <!-- {"label":"§ 65b","id":"NOR12095542","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -1031,7 +1031,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40071328","since":"2006-01-01","amended_by":"BGBl. II Nr. 446/2005"} -->
+<!-- {"label":"§ 70a","id":"NOR40085984","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1042,7 +1042,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
   - a) einer unmittelbar drohenden Krankheit,
   - b) der Verschlimmerung einer bestehenden Krankheit;
 - 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 gemäß § 83 Abs. 5.
-(3) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch die Versicherungsanstalt) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 6,52 € und höchstens 16,59 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der gemäß § 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger. Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an die Versicherungsanstalt zu entrichten.
+(3) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch die Versicherungsanstalt) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 6,68 € und höchstens 16,99 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der gemäß § 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger. Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an die Versicherungsanstalt zu entrichten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
 ## § 70b
