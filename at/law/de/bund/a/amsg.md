@@ -491,14 +491,6 @@ Beihilfen
 (7) Der Verwaltungsrat hat über Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen sowie der Art, Höhe und Dauer der Beihilfen festzulegen. Dabei ist auf die arbeitsmarktpolitischen Zielvorgaben des Bundesministers für Arbeit und Soziales (§ 59 Abs. 2) Bedacht zu nehmen.
 (8) Beihilfen gelten nicht als Entgelt im Sinne des Umsatzsteuergesetzes 1972, BGBl. Nr. 223.
 
-## § 34a
-<!-- {"label":"§ 34a","id":"NOR40069460","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
-
-Kombilohn
-§ 34a. (1) Zur Förderung der Beschäftigungsaufnahme von länger als ein Jahr langzeitbeschäftigungslosen Personen unter 25 sowie über 45 Jahren im Niedriglohnsektor können Beihilfen im Sinne des § 34 an und für arbeitslose Personen als Kombilohn gewährt werden.
-(2) Die Beihilfe für den Arbeitnehmer hat einen ausreichenden Anreiz für die Annahme einer Beschäftigung zu bieten. Die Beihilfe an den Arbeitnehmer gilt für die Sozialversicherung als Beihilfe zur Deckung des Lebensunterhaltes. Die Beihilfe an den Arbeitgeber erfolgt in Form eines Zuschusses in der Höhe von 15 vH des Bruttoentgeltes.
-(3) Der Verwaltungsrat hat über Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen des Kombilohnes festzulegen. Die Richtlinie hat vorzusehen, dass die Dauer der Beihilfengewährung höchstens ein Jahr beträgt, eine Entgeltobergrenze von 1 000 Euro nicht überschritten werden darf und Sonderzahlungen bei der Gewährung der Beihilfe zu berücksichtigen sind. Weiters hat das Arbeitsmarktservice für eine Evaluierung des Kombilohnes zu sorgen. Die Richtlinie bedarf der Zustimmung des Bundesministers für Wirtschaft und Arbeit.
-
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40066209","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
