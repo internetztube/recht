@@ -13,7 +13,7 @@ language_status: "official"
 # Genossenschaftsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12019860","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 1","id":"NOR40070224","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 I. Hauptstück.
 Allgemeine Bestimmungen.
@@ -21,8 +21,8 @@ Erster Abschnitt.
 Von der Errichtung der Genossenschaften und dem Rechtsverhältnisse
 ihrer Mitglieder.
 § 1. (1) Dieses Gesetz gilt für Vereine von nicht geschlossener Mitgliederzahl, die im wesentlichen der Förderung des Erwerbes oder der Wirtschaft ihrer Mitglieder dienen (Genossenschaften), wie für Kredit-, Einkauf-, Verkaufs-, Konsum-, Verwertungs-, Nutzungs,- Bau-, Wohnungs- und Siedlungsgenossenschaften.
-(2) Mittel zur Förderung kann auch die Beteiligung der Genossenschaft an juristischen Personen des Handels-, des Genossenschafts- und des Vereinsrechts sowie an Personengesellschaften des Handelsrechts sein, wenn diese Beteiligung der Erfüllung des satzungsmäßigen Zweckes der Genossenschaft und nicht überwiegend der Erzielung von Erträgnissen der Einlage dient.
-(3) Die Genossenschaften gelten, sofern für sie nach § 24 ein Aufsichtsrat bestellt werden muß, als Kaufleute im Sinne des Handelsgesetzbuches, dessen Bestimmungen auf sie anzuwenden sind, soweit dieses Gesetz keine abweichenden Vorschriften enthält.
+(2) Mittel zur Förderung kann auch die Beteiligung der Genossenschaft an juristischen Personen des Unternehmens-, des Genossenschafts- und des Vereinsrechts sowie an unternehmerisch tätigen eingetragenen Personengesellschaften sein, wenn diese Beteiligung der Erfüllung des satzungsmäßigen Zweckes der Genossenschaft und nicht überwiegend der Erzielung von Erträgnissen der Einlage dient.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40014545","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
@@ -43,10 +43,9 @@ ihrer Mitglieder.
 (2) Der Beitritt der einzelnen Genossenschafter geschieht durch schriftliche Erklärung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12019863","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 4","id":"NOR40070225","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 4. (1) Die Genossenschaftsfirma muß vom Gegenstande der Unternehmung entlehnt sein, die Bezeichnung "registrierte Genossenschaft" und je nach der Beschaffenheit der Haftung (§ 2) den Beisatz "mit unbeschränkter Haftung", "mit beschränkter Haftung" oder "mit Geschäftsanteilshaftung" enthalten.
-(2) Der Name von Genossenschaftern oder anderen Personen darf in der Firma nicht aufgenommen werden. Jede neue Firma muß sich von allen demselben Orte oder in derselben Gemeinde bereits bestehenden Firmen registrirter Genossenschaften deutlich unterscheiden.
+§ 4. Die Firma der Genossenschaft muss, auch wenn sie nach § 22 UGB oder nach anderen gesetzlichen Vorschriften fortgeführt wird, die Bezeichnung „eingetragene Genossenschaft“ enthalten; die Bezeichnung kann abgekürzt werden, insbesondere mit „e. Gen.“.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12019864","since":"1920-07-29","amended_by":"StGBl. Nr. 328/1920"} -->
@@ -68,7 +67,7 @@ Der Genossenschaftsvertrag muß enthalten:
 - 13. die Benennung der Mitglieder des ersten Vorstandes oder derjenigen Personen, welche die Registrirung der Genossenschaft zu erwirken haben.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40078736","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 5a","id":"NOR40078737","since":"2007-01-01","amended_by":"BGBl. I Nr. 104/2006"} -->
 
 § 5a. (1) Der Aufnahme in den Genossenschaftsvertrag bedarf es, wenn die Genossenschaft zulassen will
 - 1. die Ausdehnung des Zweckgeschäfts auf Nichtmitglieder, wobei die sich aus dem § 1 Abs. 1 ergebende Beschränkung ausdrücklich aufzunehmen ist, oder
@@ -130,12 +129,6 @@ Das Rechtsverhältniß der Genossenschafter unter einander richtet sich zunächs
 (1) Die Genossenschaft kann unter ihrer Firma Rechte erwerben und Verbindlichkeiten eingehen, Eigenthum und andere dingliche Rechte auch an Grundstücken erwerben, vor Gericht klagen und geklagt werden.
 (2) Ihr ordentlicher Gerichtsstand ist bei dem Gerichte, in dessen Bezirk sie ihren Sitz hat.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12019873","since":"1928-04-01"} -->
-
-§. 13.
-Für Genossenschaften, deren Unternehmen den Betrieb eines Handelsgewerbes (Artikel 4, Absatz 2 und 3, HGB.) zum Gegenstande hat, gelten, insoweit dieses Gesetz keine abweichenden Vorschriften enthält, die in betreff der Kaufleute gegebenen Bestimmungen des Handelsgesetzbuches.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12019874","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -192,15 +185,15 @@ Eide Namens der Genossenschaft werden durch den Vorstand geleistet.
 Zur Behändigung von Vorladungen und anderen Zustellungen an die Genossenschaft genügt es, wenn dieselbe an ein Mitglied des Vorstandes, welches zu zeichnen oder mitzuzeichnen befugt ist, oder an einen Beamten der Genossenschaft, welcher dieselbe vor Gericht zu vertreten berechtigt ist, geschieht.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12039221","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
+<!-- {"label":"§ 22","id":"NOR40070230","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 §. 22.
 § 22. (1) Der Vorstand hat dafür zu sorgen, daß die Bücher der Genossenschaft geführt werden.
 (2) Er hat ferner in den ersten fünf Monaten eines jeden Geschäftsjahres für das vorangegangene Geschäftsjahr einen Abschluß (Jahresabschluß oder sonstiger Rechnungsabschluß) sowie einen Bericht zu erstellen, der Angaben über den Geschäftsverlauf und die Lage des Unternehmens, über die Entwicklung des Mitgliederstandes, der Geschäftsanteile und der darauf entfallenden Haftsummen und geleisteten Beträge enthält, und dem Aufsichtsrat der Genossenschaft, falls ein solcher besteht, zur Prüfung und Weiterleitung an die Generalversammlung vorzulegen. Im Bericht ist auch auf die Erfüllung des Genossenschaftszwecks einzugehen.
-(3) Für Genossenschaften, die einen nach Art und Umfang kaufmännisch eingerichteten Geschäftsbetrieb erfordern, ohne ein Vollhandelsgewerbe zu betreiben und aufsichtsratspflichtig zu sein, gelten die Vorschriften des Ersten Abschnitts des Dritten Buches des HGB.
-(4) Für Genossenschaften, die mindestens zwei der in § 221 Abs. 1 HGB bezeichneten Merkmale überschreiten, gelten die ergänzenden Vorschriften des Zweiten Abschnitts des Dritten Buches des HGB mit der Maßgabe, daß das „Nennkapital'' im Sinn des § 224 Abs. 3 HGB als „Gesamtnennbetrag der Geschäftsanteile'' zu bezeichnen ist. Von den in Abs. 2 vorgesehenen Berichtsangaben sind jene über den Geschäftsverlauf und die Lage des Unternehmens in den Lagebericht, die übrigen in den Anhang aufzunehmen.
-(5) Stehen Unternehmen unter der einheitlichen Leitung einer Genossenschaft (Mutterunternehmen) mit Sitz im Inland und gehört dem Mutterunternehmen eine Beteiligung gemäß § 228 HGB an dem oder den anderen unter der einheitlichen Leitung stehenden Unternehmen (Tochterunternehmen), oder stehen ihr bei diesen Unternehmen die Rechte nach § 244 Abs. 2 HGB zu, so gelten die Bestimmungen des Dritten Abschnitts des Dritten Buches des HGB und die Bestimmungen über die Offenlegung und Prüfung des Konzernabschlusses nach dem Vierten Abschnitt des Dritten Buches einschließlich des § 283 HGB mit der Maßgabe, daß Abschlußprüfer des Konzerns der für das Mutterunternehmen bestellte Revisor ist, sofern nicht von dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Revisionsverband oder dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Gericht ein anderer Revisor als Abschlußprüfer des Konzerns gemäß den §§ 2 und 3 GenRevG 1997 bestellt wird. Für Betriebe, die unter die Bestimmungen des II. Teils des ArbVG, BGBl. Nr. 22/1974, fallen, gilt überdies § 108 Abs. 4 ArbVG.
-(6) Für Genossenschaften, die mindestens zwei der im § 221 Abs. 1 HGB bezeichneten Merkmale überschreiten, und für Genossenschaften, die nach § 24 einen Aufsichtsrat zu bestellen haben, gelten die Vorschriften des Vierten Abschnitts des Dritten Buches des HGB über die Prüfung, Offenlegung, Veröffentlichung und Zwangsstrafen mit der Maßgabe, daß Abschlußprüfer und Gutachter im Sinn des § 26 Abs. 1 URG die gemäß §§ 2 und 3 GenRevG 1997 bestellten Revisoren sind.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
+(4) Für Genossenschaften, die mindestens zwei der in § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, gelten die ergänzenden Vorschriften des Zweiten Abschnitts des Dritten Buches des UGB mit der Maßgabe, daß das "Nennkapital" im Sinn des § 224 Abs. 3 UGB als "Gesamtnennbetrag der Geschäftsanteile" zu bezeichnen ist. Von den in Abs. 2 vorgesehenen Berichtsangaben sind jene über den Geschäftsverlauf und die Lage des Unternehmens in den Lagebericht, die übrigen in den Anhang aufzunehmen.
+(5) Stehen Unternehmen unter der einheitlichen Leitung einer Genossenschaft (Mutterunternehmen) mit Sitz im Inland und gehört dem Mutterunternehmen eine Beteiligung gemäß § 228 UGB an dem oder den anderen unter der einheitlichen Leitung stehenden Unternehmen (Tochterunternehmen), oder stehen ihr bei diesen Unternehmen die Rechte nach § 244 Abs. 2 UGB zu, so gelten die Bestimmungen des Dritten Abschnitts des Dritten Buches des UGB und die Bestimmungen über die Offenlegung und Prüfung des Konzernabschlusses nach dem Vierten Abschnitt des Dritten Buches einschließlich des § 283 UGB mit der Maßgabe, daß Abschlußprüfer des Konzerns der für das Mutterunternehmen bestellte Revisor ist, sofern nicht von dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Revisionsverband oder dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Gericht ein anderer Revisor als Abschlußprüfer des Konzerns gemäß den §§ 2 und 3 GenRevG 1997 bestellt wird. Für Betriebe, die unter die Bestimmungen des II. Teils des ArbVG, BGBl. Nr. 22/1974, fallen, gilt überdies § 108 Abs. 4 ArbVG.
+(6) Für Genossenschaften, die mindestens zwei der im § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, und für Genossenschaften, die nach § 24 einen Aufsichtsrat zu bestellen haben, gelten die Vorschriften des Vierten Abschnitts des Dritten Buches des UGB über die Prüfung, Offenlegung, Veröffentlichung und Zwangsstrafen mit der Maßgabe, daß Abschlußprüfer und Gutachter im Sinn des § 26 Abs. 1 URG die gemäß §§ 2 und 3 GenRevG 1997 bestellten Revisoren sind.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12019883","since":"1873-07-01"} -->
