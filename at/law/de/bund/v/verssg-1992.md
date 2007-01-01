@@ -13,12 +13,12 @@ language_status: "official"
 # Versorgungssicherungsgesetz
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40025792","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
+<!-- {"label":"Art. 1","id":"NOR40078513","since":"2007-01-01","amended_by":"BGBl. I Nr. 91/2006"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
-(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des Versorgungssicherungsgesetzes – VerssG 1992, BGBl. Nr. 380, in der Fassung der Bundesgesetze BGBl. Nr. 836/1995, BGBl. Nr. 790/1996, BGBl. I Nr. 176/1998 und in den Z 2 bis 9 des Bundesgesetzes, mit dem das VerssG 1992 geändert wird, BGBl. I Nr. 148/2001, enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2006 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können – unbeschadet der Stellung des Landeshauptmannes gemäß Art. 102 Abs. 1 B-VG – nach Maßgabe des § 4 Abs. 3 von Einrichtungen der gesetzlichen Interessenvertretungen und nach Maßgabe des § 5 Abs. 1 von juristischen Personen im übertragenen Wirkungsbereich als Bundesbehörden unmittelbar versehen werden.
-(2) Dieser Artikel tritt mit 1. Jänner 2002 in Kraft.
+(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des Versorgungssicherungsgesetzes – VerssG 1992, BGBl. Nr. 380/1992, in der Fassung der Bundesgesetze BGBl. Nr. 836/1995, BGBl. Nr. 790/1996, BGBl. I Nr. 176/1998, BGBl. I Nr. 148/2001 und in den Z 2 bis 7 des Bundesgesetzes, mit dem das VerssG 1992 geändert wird, BGBl. I Nr. 91/2006, enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2011 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können – unbeschadet der Stellung des Landeshauptmannes gemäß Art. 102 Abs. 1 B-VG – nach Maßgabe des § 4 Abs. 3 von Einrichtungen der gesetzlichen Interessenvertretungen und nach Maßgabe des § 5 Abs. 1 von juristischen Personen im übertragenen Wirkungsbereich als Bundesbehörden unmittelbar versehen werden.
+(2) Dieser Artikel tritt mit 1. Jänner 2007 in Kraft.
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
@@ -132,19 +132,18 @@ zu hören. Die Anhörung des zuständigen Versorgungssicherungsausschusses hat b
 § 13. Die Gemeinden sind ermächtigt, zum Zwecke der Versorgungssicherung Meldedaten zu benützen.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40025833","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40078514","since":"2007-01-01","amended_by":"BGBl. I Nr. 91/2006"} -->
 
-Errichtung und Aufgaben der
-Versorgungssicherungsausschüsse
+**Errichtung und Aufgaben der Versorgungssicherungsausschüsse**
 § 14. (1) Zur Begutachtung von Verordnungen, zur Beratung und Empfehlung von Maßnahmen gemäß § 8 und anderen Vollzugsmaßnahmen sowie zur Beratung in grundsätzlichen Fragen der vorbeugenden Versorgungssicherung hat sich
 - 1. der Bundesminister für Wirtschaft und Arbeit eines Bundes-Versorgungssicherungsausschusses und
 - 2. der jeweilige Landeshauptmann eines Landes-Versorgungssicherungsausschusses zu bedienen.
 (2) Dem Bundes-Versorgungssicherungsausschuss haben als Mitglieder anzugehören:
-- 1. je zwei Vertreter des Bundeskanzlers und des Bundesministers für Wirtschaft und Arbeit sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für soziale Sicherheit und Generationen, für Finanzen, für Inneres, für Landesverteidigung, für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Verkehr, Innovation und Technologie,
+- 1. ein Vertreter des Bundeskanzlers, zwei Vertreter des Bundesministers für Wirtschaft und Arbeit sowie je ein Vertreter aller anderen Bundesminister,
 - 2. je vier Vertreter der Wirtschaftskammer Österreich und der Bundesarbeitskammer,
 - 3. je zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Gewerkschaftsbundes,
 - 4. je ein Vertreter jedes Bundeslandes.
-(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Vertreter des Bundeskanzlers und deren Ersatzmitglieder sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder sind von der entsendenden Interessenvertretung, die im Abs. 2 Z 4 genannten Mitglieder und deren Ersatzmitglieder sind durch den zuständigen Landeshauptmann namhaft zu machen und vom Bundesminister für Wirtschaft und Arbeit zu bestellen und zu entlassen. Sie üben ihre Funktion ehrenamtlich aus. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder haben Anspruch auf den Ersatz der ihnen aus ihrer Tätigkeit im Bundes-Versorgungssicherungsausschuss erwachsenden Barauslagen.
+(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Der Vertreter des Bundeskanzlers und dessen Ersatzmitglied sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder sind von der entsendenden Interessenvertretung, die im Abs. 2 Z 4 genannten Mitglieder und deren Ersatzmitglieder sind durch den zuständigen Landeshauptmann namhaft zu machen und vom Bundesminister für Wirtschaft und Arbeit zu bestellen und zu entlassen. Sie üben ihre Funktion ehrenamtlich aus. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder haben Anspruch auf den Ersatz der ihnen aus ihrer Tätigkeit im Bundes-Versorgungssicherungsausschuss erwachsenden Barauslagen.
 (4) Außer den in Abs. 2 genannten Mitgliedern können mit Zustimmung des Vorsitzenden weitere Personen als Sachverständige an den Sitzungen des Bundes-Versorgungssicherungsausschusses teilnehmen.
 
 ## Art. 2 § 15
@@ -183,9 +182,9 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (4) Bei vorsätzlich begangenen Verwaltungsübertretungen gemäß Abs. 1 können die den Gegenstand der strafbaren Handlung bildenden Waren und Einrichtungen (§ 2 Z 1 und 2), die dem Täter oder einem Beteiligten gehören, für verfallen erklärt werden. Der Wert der für verfallen erklärten Sachen darf jedoch nicht in einem Mißverhältnis zur Schwere der strafbaren Handlung stehen.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR40060666","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40078515","since":"2007-01-01","amended_by":"BGBl. I Nr. 91/2006"} -->
 
-§ 19. Die Bundespolizei, in Orten, in denen Bundespolizeidirektionen bestehen, die Organe des öffentlichen Sicherheitsdienstes dieser Behörden, haben an der Vollziehung des § 18 als Organe der Bezirksverwaltungsbehörden mitzuwirken durch
+§ 19. Die Bundespolizei, in Orten, in denen Bundespolizeidirektionen bestehen, die Organe des öffentlichen Sicherheitsdienstes, haben an der Vollziehung des § 18 als Organe der Bezirksverwaltungsbehörden mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen und
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
 
@@ -196,7 +195,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 § 20. Die auf Grund des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, in der Fassung BGBl. Nr. 334/1988 eingerichteten Versorgungssicherungsausschüsse gelten nach Maßgabe der §§ 4 und 16 als Versorgungssicherungsausschüsse im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40078516","since":"2006-06-24","amended_by":"BGBl. I Nr. 91/2006"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40078517","since":"2007-01-01","amended_by":"BGBl. I Nr. 91/2006"} -->
 
 Geltungsdauer und Vollziehung
 § 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
@@ -208,10 +207,10 @@ Geltungsdauer und Vollziehung
 (7) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2011 außer Kraft.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40025838","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40078518","since":"2007-01-01","amended_by":"BGBl. I Nr. 91/2006"} -->
 
 § 22. Mit der Vollziehung des Art. II dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler beziehungsweise nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für soziale Sicherheit und Generationen, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Verkehr, Innovation und Technologie;
+- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler bzw. nach Maßgabe ihrer Zuständigkeit die jeweiligen Bundesminister;
 - 2. hinsichtlich des § 16 Abs. 1 Z 1 nach Maßgabe ihrer Zuständigkeit der Bundesminister für Landesverteidigung und der Bundesminister für Inneres;
 - 3. hinsichtlich der §§ 13 zweiter Satz und 19 der Bundesminister für Inneres;
 - 4. hinsichtlich des § 7 Abs. 4 vierter bis siebenter Satz und des § 11 der Bundesminister für Justiz;
