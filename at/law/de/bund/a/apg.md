@@ -58,7 +58,9 @@ versicherten Personen.
 (2) Abweichend von Abs. 1 kann die Alterspension bereits nach Vollendung des 62. Lebensjahres beansprucht werden (Korridorpension), wenn die versicherte Person
 - 1. mindestens 450 für die Leistung zu berücksichtigende Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat und
 - 2. am Stichtag (§ 223 Abs. 2 ASVG) weder einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit unterliegt noch ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt.
-(3) (Anm.: Tritt mit 1.1.2007 in Kraft)
+(3) Abweichend von Abs. 1 kann bei Vorliegen von Schwerarbeitszeiten die Alterspension bereits nach Vollendung des 60. Lebensjahres beansprucht werden (Schwerarbeitspension), wenn die versicherte Person
+- 1. mindestens 540 Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat, von denen mindestens 120 Schwerarbeitsmonate (Abs. 4) sind, die innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 223 Abs. 2 ASVG) liegen, und
+- 2. am Stichtag (§ 223 Abs. 2 ASVG) weder einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit unterliegt noch ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt.
 (4) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit in einem Kalendermonat im Sinne dieses Bundesgesetzes vorliegt. Er hat dabei auf einen gemeinsamen Vorschlag der gesetzlichen beruflichen Interessenvertretungen der nach dem ASVG, GSVG, FSVG und BSVG pensionsversicherten Erwerbstätigen Bedacht zu nehmen. Die Verordnung hat auch Bestimmungen über die Meldung der Schwerarbeitszeiten zu enthalten. Sie bedarf der Zustimmung der Bundesregierung.
 (5) Für die Erfüllung der Mindestversicherungszeit nach Abs. 1 gelten als Versicherungsmonate, die auf Grund einer Erwerbstätigkeit erworben wurden, auch folgende Zeiten:
 - 1. Zeiten einer Selbstversicherung nach den §§ 18a und 18b ASVG;
@@ -70,7 +72,9 @@ versicherten Personen.
 nicht übersteigt;
 - 3. eine Pflichtversicherung in der Pensionsversicherung nach § 471g ASVG trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG);
 - 4. eine Pflichtversicherung in der Pensionsversicherung nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 ASVG bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit, und zwar unter der Voraussetzung, dass sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird;
-- 5. eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt nach § 11 Abs. 2 zweiter Satz ASVG.
+- 5. eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt nach § 11 Abs. 2 zweiter Satz
+ASVG.
+(7) Personen, die die Anspruchsvoraussetzungen für die Schwerarbeitspension – mit Ausnahme der in Abs. 3 Z 2 in Verbindung mit Abs. 6 genannten Voraussetzung – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40080769","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
