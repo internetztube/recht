@@ -1,0 +1,77 @@
+---
+title: "Schwerarbeitsverordnung"
+short: "Schwerarbeitsverordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 104/2006"
+source_id: "20004642"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Schwerarbeitsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40076335","since":"2007-01-01"} -->
+
+**Besonders belastende Berufstätigkeiten**
+§ 1. (1) Als Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht werden, gelten alle Tätigkeiten, die geleistet werden
+- 1. in Schicht- oder Wechseldienst auch während der Nacht (unregelmäßige Nachtarbeit), das heißt zwischen 22 Uhr und 6 Uhr, jeweils im Ausmaß von mindestens sechs Stunden und zumindest an sechs Arbeitstagen im Kalendermonat, sofern nicht in diese Arbeitszeit überwiegend Arbeitsbereitschaft fällt, oder
+- 2. regelmäßig unter Hitze oder Kälte im Sinne des Art. VII Abs. 2 Z 2 und 3 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, oder
+- 3. unter chemischen oder physikalischen Einflüssen im Sinne des Art. VII Abs. 2 Z 5, 6 und 8 NSchG oder
+- 4. als schwere körperliche Arbeit, die dann vorliegt, wenn bei einer achtstündigen Arbeitszeit von Männern mindestens 8 374 Arbeitskilojoule (2 000 Arbeitskilokalorien) und von Frauen mindestens 5 862 Arbeitskilojoule (1 400 Arbeitskilokalorien) verbraucht werden, oder
+- 5. zur berufsbedingten Pflege von erkrankten oder behinderten Menschen mit besonderem Behandlungs- oder Pflegebedarf, wie beispielsweise in der Hospiz- oder Palliativmedizin, oder
+- 6. trotz Vorliegens einer Minderung der Erwerbsfähigkeit (§ 14 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970) von mindestens 80%, sofern für die Zeit nach dem 30. Juni 1993 Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze bestanden hat.
+(2) Als besonders belastende Berufstätigkeiten gelten jedenfalls auch alle Tätigkeiten, für die ein Nachtschwerarbeits-Beitrag nach Art. XI Abs. 3 NSchG geleistet wurde, ohne dass daraus ein Anspruch auf Sonderruhegeld nach Art. X NSchG entstanden ist.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40076336","since":"2007-01-01"} -->
+
+**Tätigkeiten unter chemischen oder physikalischen Einflüssen**
+§ 2. Eine Tätigkeit im Sinne des § 1 Abs. 1 Z 3 gilt nur dann als besonders belastend, wenn dadurch eine Minderung der Erwerbsfähigkeit im Sinne des § 203 ASVG von mindestens 10% verursacht wurde.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40076337","since":"2007-01-01"} -->
+
+**Schwere körperliche Arbeit**
+§ 3. Ob eine bestimmte Tätigkeit als schwere körperliche Arbeit im Sinne des § 1 Abs. 1 Z 4 gilt, ist nach den in der Anlage zu dieser Verordnung festgeschriebenen Grundsätzen festzustellen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40076338","since":"2007-01-01"} -->
+
+**Schwerarbeitsmonat**
+§ 4. Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem eine oder mehrere Tätigkeiten nach § 1 Abs. 1 zumindest in jenem Ausmaß ausgeübt wurden, das einen Versicherungsmonat im Sinne des § 231 Z 1 lit. a ASVG begründet. Arbeitsunterbrechungen bleiben dabei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiter besteht.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40076339","since":"2007-01-01"} -->
+
+**Meldung der Schwerarbeitszeiten**
+§ 5. Die DienstgeberInnen haben dem Träger der Krankenversicherung ab dem 1. Jänner 2007 folgende Daten der bei ihnen beschäftigten männlichen Versicherten, die bereits das 40. Lebensjahr vollendet haben, und weiblichen Versicherten, die bereits das 35. Lebensjahr vollendet haben, gesondert zu melden:
+- 1. alle Tätigkeiten, die auf das Vorliegen von Schwerarbeit schließen lassen,
+- 2. die Namen und Versicherungsnummern jener Personen, die Tätigkeiten nach Z 1 verrichten, und
+- 3. die Dauer der Tätigkeiten nach Z 1.
+Die Meldung ist jeweils bis Ende Februar des Kalenderjahres, das der Verrichtung der Tätigkeiten nach Z 1 folgt, unter sinngemäßer Anwendung des § 41 ASVG zu erstatten. Personen, die nach dem GSVG oder FSVG oder BSVG versichert sind, haben die Meldung der Schwerarbeitszeiten ab dem 1. Jänner 2007 in gleicher Weise selbst zu erstatten.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40076340","since":"2007-01-01"} -->
+
+**In-Kraft-Treten**
+§ 6. Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40076341","since":"2007-01-01"} -->
+
+**Anlage**
+**Grundsätze für die Feststellung des Vorliegens einer schweren körperlichen Arbeit im Sinne des § 1 Abs. 1 Z 4**
+**1. Begriffsbestimmung und Kriterien**
+Schwere körperliche Arbeit setzt eine in Bezug auf die Intensität oder Dauer der Belastung über das normale Kräftepotential hinausgehende Verausgabung von Arbeitskraft voraus, bei der die gesamte Körpermuskulatur beansprucht wird.
+Kriterien für die Einstufung von beruflichen Tätigkeiten als schwere körperliche Arbeit sind neben der energetischen Belastung sowie der Herz- und Kreislaufbelastung auch die Belastung des passiven und aktiven Stütz- und Bewegungsapparates, also der Knochen und Gelenke sowie der Sehnen und Muskeln.
+**2. Bewertung von Tätigkeiten als Schwerarbeit nach der energetischen Belastung**
+**2.1. Arbeitsenergieumsatz-Grenzen von 8 374 Kilojoule (2 000 Kilokalorien) pro Tag bei Männern und 5 862 Kilojoule (1 400 Kilokalorien) pro Tag bei Frauen**
+Der Arbeitsenergieumsatz ergibt sich aus dem Gesamtenergieumsatz pro Arbeitstag abzüglich des Grundenergieumsatzes (differiert vor allem in Abhängigkeit vom Körpergewicht), dem Freizeitenergieumsatz (der je nach Freizeit-Aktivität unterschiedlich ist) und einem kleinen Anteil für Energieverluste.
+Für die Festlegung der Schwerarbeits-Grenze ist die Lage der „Energetischen Dauerleistungsgrenze“, die mit dem Tages-Arbeitsenergieumsatz gleichzusetzen ist, von Bedeutung. Sie liegt für Männer bei 8 374 Kilojoule (2 000 Kilokalorien) pro Tag, für Frauen bei 5 862 Kilojoule (1 400 Kilokalorien) pro Tag (gerundete Durchschnittswerte).
+**2.2. Einstufung von beruflichen Tätigkeiten als schwere körperliche Arbeit**
+Die Einstufung von beruflichen Tätigkeiten als „energetische Schwerarbeit“ erfolgt nach folgenden Grundsätzen:
+Die Arbeitsenergieumsatz-Richtwerte werden nach arbeitsmedizinischen Standards ermittelt. Auf dieser Grundlage werden Tätigkeitsbeschreibungen mit ihren Jouleverbrauchswerten erstellt und hinsichtlich ihrer Dimensionen umgerechnet.
+Schließlich wird geprüft, ob durch die mit einem bestimmten Beruf verbundenen Tätigkeiten (Tätigkeitsbilder) die vorgegebene Kilojoulegrenze (8 374 bei Männern bzw. 5 862 bei Frauen) pro Tag erreicht oder überschritten wird.
