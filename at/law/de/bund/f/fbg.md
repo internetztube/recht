@@ -21,27 +21,26 @@ language_status: "official"
 (2) Das Firmenbuch dient der Verzeichnung und Offenlegung von Tatsachen, die nach diesem Bundesgesetz oder nach sonstigen gesetzlichen Vorschriften einzutragen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40053032","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40070235","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Hauptbuch**
 § 2. Das Hauptbuch ist zur Eintragung der folgenden Rechtsträger bestimmt:
-- 1. Einzelkaufleute;
-- 2. offene Handelsgesellschaften;
+- 1. Einzelunternehmer;
+- 2. offene Gesellschaften;
 - 3. Kommanditgesellschaften;
-- 4. offene Erwerbsgesellschaften;
-- 5. Kommandit-Erwerbsgesellschaften;
-- 6. Aktiengesellschaften;
-- 7. Gesellschaften mit beschränkter Haftung;
-- 8. Erwerbs- und Wirtschaftsgenossenschaften;
-- 9. Versicherungsvereine auf Gegenseitigkeit;
-- 10. Sparkassen;
-- 11. Privatstiftungen;
-- 12. Europäische wirtschaftliche Interessenvereinigungen;
-- 13. Europäische Gesellschaften (SE);
-- 14. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
+- 4. Aktiengesellschaften;
+- 5. Gesellschaften mit beschränkter Haftung;
+- 6. Erwerbs- und Wirtschaftsgenossenschaften;
+- 7. Versicherungsvereine auf Gegenseitigkeit;
+- 8. Sparkassen;
+- 9. Privatstiftungen;
+- 10. Europäische wirtschaftliche Interessensvereinigungen;
+- 11. Europäische Gesellschaften (SE);
+- 12. Europäische Genossenschaften (SCE);
+- 13. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40078454","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40078455","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Allgemeine Eintragungen**
 § 3. (1) Bei allen Rechtsträgern sind einzutragen:
@@ -66,7 +65,7 @@ language_status: "official"
 (2) Bei der Eintragung natürlicher Personen ist auch deren Anschrift ersichtlich zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12038601","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40078456","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Besondere Eintragungen**
 § 4. Bei Einzelkaufleuten, Personengesellschaften des Handelsrechts und Erwerbsgesellschaften sind ferner einzutragen:
@@ -80,12 +79,12 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40053033","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40070259","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
 - 2. die Höhe des Grund- oder Stammkapitals, dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse sowie bei Aktiengesellschaften die Art der Aktien (Nennbetragsaktien oder Stückaktien) und bei Stückaktien deren Zahl;
-- 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 HGB) sowie deren Abschlußstichtag;
+- 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 UGB) sowie deren Abschlußstichtag;
 - 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG sowie die Spaltung nach dem SpaltG;
 - 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Gesellschaft auf eine Europäische Gesellschaft (SE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
@@ -100,7 +99,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 - 3. bei der Eintragung der Mitglieder des Verwaltungsrats (§ 3 Z 8) auch eine allfällige Funktion als Vorsitzender, Stellvertreter des Vorsitzenden oder geschäftsführender Direktor.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40078458","since":"2006-08-18","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40078459","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 § 6. (1) Bei Erwerbs- und Wirtschaftsgenossenschaften sind ferner einzutragen:
 - 1. das Datum des Genossenschaftsvertrags;
@@ -127,9 +126,9 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 § 8. Bei Sparkassen ist ferner die Verschmelzung nach § 25 SpG einzutragen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12035635","since":"1991-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40070261","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
-§ 9. Bei allen Rechtsträgern mit Ausnahme der Einzelkaufleute sind die Auflösung und Fortsetzung, bei Personengesellschaften des Handelsrechts und eingetragenen Erwerbsgesellschaften die Auflösung auch dann, wenn gleichzeitig ein neuer Rechtsträger eingetragen wird, einzutragen.
+§ 9. Bei allen Rechtsträgern mit Ausnahme der Einzelunternehmer sind die Auflösung und Fortsetzung, bei eingetragene Personengesellschaften die Auflösung auch dann, wenn gleichzeitig ein neuer Rechtsträger eingetragen wird, einzutragen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40061650","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
@@ -147,7 +146,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 § 11. Anmeldungen, die die für Zustellungen maßgebliche Geschäftsanschrift, den Geschäftszweig, den Vorsitzenden, seine Stellvertreter und die übrigen Mitglieder des Aufsichtsrats sowie die Gesellschafter einer Gesellschaft mit beschränkter Haftung, deren Stammeinlagen oder die darauf geleisteten Einzahlungen betreffen, bedürfen nicht der beglaubigten Form. Es genügt die Unterfertigung namens des Rechtsträgers durch vertretungsbefugte Personen in der zur Vertretung notwendigen Anzahl.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12035638","since":"1991-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40078460","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Urkundensammlung**
 § 12. Urkunden, auf Grund deren eine Eintragung im Hauptbuch vorgenommen wird oder für die die Aufbewahrung bei Gericht angeordnet ist, sind in die Urkundensammlung aufzunehmen. Dies gilt auch für die Anmeldung, wenn diese selbst Grundlage der Eintragung ist.
@@ -160,11 +159,11 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 (2) Die Gewerbebehörde ist verpflichtet, bei den nach § 2 eingetragenen Rechtsträgern den Gewerberechtswortlaut, Gewerbeinhaber, gewerberechtlichen Geschäftsführer oder Pächter, Fortbetriebsberechtigten, Standort und die Zwangsverpachtung oder Zwangsverwaltung sowie alle Änderungen und Löschungen der oben genannten Daten unverzüglich dem Gericht mitzuteilen. Dieser Mitteilungspflicht ist durch Verknüpfung der Daten des Zentralen Gewerberegisters mit der Datenbank des Firmenbuchs nachzukommen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12035640","since":"1991-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40070262","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Befassung der zuständigen gesetzlichen Interessenvertretung**
 § 14. (1) Das Gericht kann in Zweifelsfällen zur Vermeidung unrichtiger Eintragungen die zuständige gesetzliche Interessenvertretung befassen.
-(2) Hat das Gericht die Interessenvertretung um eine Stellungnahme zu einer Eintragungsvoraussetzung, etwa zur Zulässigkeit des Firmenwortlauts oder dazu, ob der Rechtsträger nach Art und Umfang einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, ersucht, und die Interessenvertretung binnen einer vom Gericht gesetzten, mindestens vierzehntägigen Frist keine Stellungnahme abgegeben, so ist anzunehmen, daß die Interessenvertretung die entsprechende Eintragungsvoraussetzung bejaht.
+(2) Hat das Gericht die Interessenvertretung um eine Stellungnahme zu einer Eintragungsvoraussetzung, etwa zur Zulässigkeit des Firmenwortlauts, ersucht, und die Interessenvertretung binnen einer vom Gericht gesetzten, mindestens vierzehntägigen Frist keine Stellungnahme abgegeben, so ist anzunehmen, daß die Interessenvertretung die entsprechende Eintragungsvoraussetzung bejaht.
 (3) Die zuständigen gesetzlichen Interessenvertretungen, bei Eintragungen von Erwerbs- oder Wirtschaftsgenossenschaften die hiefür gesetzlich zuständigen Revisionsverbände, haben das Gericht bei der Vermeidung unrichtiger Eintragungen, bei der Berichtigung und Vervollständigung des Firmenbuchs sowie beim Einschreiten wegen unzulässigen Firmengebrauchs zu unterstützen; sie können zu diesem Zweck Anträge stellen und Rechtsmittel erheben.
 
 ## § 15
@@ -212,24 +211,24 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 (2) Der Beschluß des Rechtsmittelgerichts, mit dem eine Eintragung rechtskräftig geändert oder aufgehoben wird, ist vom Gericht erster Instanz zu vollziehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40061654","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 21","id":"NOR40070263","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Zustellungen**
 § 21. (1) Der Beschluß über die Eintragung ist dem Antragsteller, der zuständigen gesetzlichen Interessenvertretung, bei Eintragungen von Erwerbs- und Wirtschaftsgenossenschaften dem zuständigen gesetzlichen Revisionsverband und dem Betroffenen zuzustellen.
 (2) Für Parteien, denen der Beschluss über die Eintragung nicht nach Abs. 1 zuzustellen ist, treten die Folgen der Zustellung mit der öffentlichen Bekanntmachung ein.
-(3) Misslingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), weil dort keine Abgabestelle besteht und eine andere nicht festgestellt werden kann, so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften des Kaufmanns bzw. der Mitglieder des vertretungsbefugten Organs der sonstigen Rechtsträger und eines Prokuristen zu versuchen. Bleibt dies gleichfalls erfolglos, so kann diese Zustellung wie alle weiteren Zustellungen durch Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) erfolgen; hierauf ist in der öffentlichen Bekanntmachung hinzuweisen. Die Zustellung gilt als bewirkt, wenn zwei Wochen seit Aufnahme in die Ediktsdatei verstrichen sind. Das Gericht hat den Umstand, dass eine für Zustellungen maßgebliche Geschäftsanschrift unbekannt ist, von Amts wegen in das Firmenbuch einzutragen (§ 3 Z 4a).
+(3) Misslingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), weil dort keine Abgabestelle besteht und eine andere nicht festgestellt werden kann, so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften des Unternehmers bzw. der Mitglieder des vertretungsbefugten Organs der sonstigen Rechtsträger und eines Prokuristen zu versuchen. Bleibt dies gleichfalls erfolglos, so kann diese Zustellung wie alle weiteren Zustellungen durch Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) erfolgen; hierauf ist in der öffentlichen Bekanntmachung hinzuweisen. Die Zustellung gilt als bewirkt, wenn zwei Wochen seit Aufnahme in die Ediktsdatei verstrichen sind. Das Gericht hat den Umstand, dass eine für Zustellungen maßgebliche Geschäftsanschrift unbekannt ist, von Amts wegen in das Firmenbuch einzutragen (§ 3 Z 4a).
 (4) Bekanntmachungen nach Abs. 3 sind ein Jahr lang abfragbar zu halten.
 (5) Sonstige gesetzliche Zustellungsanordnungen bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40053035","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40070264","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Benachrichtigungen**
 § 22. (1) Von allen Eintragungen ist das zuständige Finanzamt für Gebühren und Verkehrsteuern (in Vorarlberg das Finanzamt Feldkirch) zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
 (2) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist zu benachrichtigen
-- a) von der Eintragung eines persönlich haftenden Gesellschafters einer Personengesellschaft des Handelsrechts oder einer Erwerbsgesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen, jeweils unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
+- a) von der Eintragung eines unbeschränkt haftenden Gesellschafters einer eingetragenen Personengesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen, jeweils unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
 - b) von der Eintragung eines Gesellschafters einer Gesellschaft mit beschränkter Haftung und der Löschung solcher Eintragungen;
-- c) von Änderungen der Firma, der Rechtsform und des Sitzes einer Personengesellschaft des Handelsrechtes, einer Erwerbsgesellschaft oder einer Gesellschaft mit beschränkter Haftung.
+- c) von Änderungen der Firma, der Rechtsform und des Sitzes einer eingetragenen Personengesellschaft oder einer Gesellschaft mit beschränkter Haftung.
 (2a) Von allen Eintragungen ist die Oesterreichische Nationalbank, soweit sie diese Daten für ihr gesetzlich oder gemeinschaftsrechtlich zugewiesene Aufgaben benötigt, zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten anzuordnen, dass diese Benachrichtigungen gegen Kostenersatz auf elektronischem Weg erfolgen.
 (3) Diese Benachrichtigungen sind nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg durchzuführen.
 
@@ -246,13 +245,6 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 § 24. (1) Wer verpflichtet ist, eine Anmeldung, eine Zeichnung der Namensunterschrift oder eine Einreichung von Schriftstücken zum Firmenbuch vorzunehmen, oder wer eine ihm nicht zustehende Firma gebraucht, ist vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten, seine Verpflichtung zu erfüllen bzw. den Gebrauch der Firma zu unterlassen oder darzutun, daß die Verpflichtung nicht besteht bzw. der Gebrauch der Firma rechtmäßig ist.
 (2) Kommt der Betroffene einer gerichtlichen Anordnung nach Abs. 1 innerhalb von zwei Monaten nach Eintritt der Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nicht nach, so ist eine weitere Zwangsstrafe bis zu 3 600 Euro zu verhängen und der Beschluss über die verhängte Zwangsstrafe zu veröffentlichen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
 (3) Eine verhängte Zwangsstrafe ist auch dann zu vollstrecken, wenn der gerichtlichen Anordnung nachgekommen wurde oder deren Erfüllung unmöglich geworden ist.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12035651","since":"1991-01-01"} -->
-
-**Verlust der Vollkaufmannseigenschaft**
-§ 25. (1) Wird eine Firma wegen Verlustes der Vollkaufmannseigenschaft ihres Inhabers im Firmenbuch gelöscht, so kann auf Antrag des Inhabers der Bekanntmachung der Grund der Löschung erwähnt werden.
-(2) Verliert eine eingetragene Personengesellschaft des Handelsrechts die Eigenschaft als Vollkaufmann, so besteht sie als offene Erwerbsgesellschaft oder als Kommandit-Erwerbsgesellschaft weiter. Die Eintragung der Rechtsform und der Firma ist entsprechend den gesetzlichen Erfordernissen zu ändern.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12035652","since":"1991-01-01"} -->
@@ -276,7 +268,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 § 28. Der Bundesminister für Justiz wird ermächtigt, die Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung (ADV) nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit anzuordnen; dies auch nur für bestimmte Gerichte, bestimmte Rechtsträger nach § 2 oder bestimmte Teile des Firmenbuchs.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12035655","since":"1991-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40078462","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Datenbank des Firmenbuchs**
 § 29. (1) Das Hauptbuch ist durch Speicherung der Eintragungen in einer Datenbank zu führen (Datenbank des Firmenbuchs).
@@ -302,7 +294,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 (2) Nach dem Vollzug dürfen Eingabefehler nur noch im Verfahren nach § 26 berichtigt werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40053036","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40078463","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Auszüge und Einsichtnahme bei Gericht**
 § 33. (1) Die Einsicht in das Hauptbuch (§ 9 HGB) ist durch Ausdrucke (Firmenbuchauszüge) zu gewähren.
@@ -312,17 +304,17 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 (5) Auf Verlangen können auch die im § 13 Abs. 2 angeführten Daten aus dem zentralen Gewerberegister sowie die OeNB-Identnummer im Firmenbuchauszug wiedergegeben werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12036750","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 34","id":"NOR40078464","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Firmenbuchabfrage**
 § 34. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
 (2) Firmenbuchabfragen, die sich auf sämtliche Eintragungen aller Firmenbuchgerichte oder zumindest eines Firmenbuchgerichtes beziehen (Sammelabfragen), können nach Maßgabe der technischen und personellen Möglichkeiten durch Übermittlung eines Sammelauszugs auf einem besonderen Datenträger erledigt werden. Die Sammelabfrage ist bei einem Firmenbuchgericht schriftlich einzubringen. Die Eintragungen, die der Sammelauszug enthalten soll, sind dabei durch Angabe eines Stichtages, wenn sich die Abfrage aber auf die während eines bestimmten Zeitraums (bestimmter Zeiträume) geänderten und neu hinzugekommenen Eintragungen bezieht, durch Angabe der Stichtage für Beginn und Ende des Zeitraums zu bezeichnen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12035661","since":"1991-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40070266","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Einsicht bei Notaren**
-§ 35. Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen für die Firmenbuchabfrage mittels automationsunterstützter Datenübermittlung zu schaffen und jedermann Einsicht in das Firmenbuch zu gewähren (§ 9 HGB).
+§ 35. Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen für die Firmenbuchabfrage mittels automationsunterstützter Datenübermittlung zu schaffen und jedermann Einsicht in das Firmenbuch zu gewähren (§ 9 UGB).
 
 ## § 35a
 <!-- {"label":"§ 35a","id":"NOR12038604","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -347,19 +339,19 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 (2) Die Auflösung ist von Amts wegen in das Firmenbuch einzutragen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12040976","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+<!-- {"label":"§ 40","id":"NOR40070267","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Vermögenslosigkeit**
-§ 40. (1) Eine Kapitalgesellschaft, die kein Vermögen besitzt, kann auf Antrag der nach dem Sitz der Gesellschaft zuständigen gesetzlichen Interessenvertretung oder der Steuerbehörde oder von Amts wegen gelöscht werden; mit der Löschung gilt die Gesellschaft als aufgelöst. Eine Abwicklung findet nicht statt. Sofern das Vorhandensein von Vermögen nicht offenkundig ist, gilt eine Kapitalgesellschaft bis zum Beweis des Gegenteils auch dann als vermögenslos, wenn sie trotz Aufforderung durch das Gericht die Jahresabschlüsse und gegebenenfalls die Lageberichte (§§ 277 ff HGB) von zwei aufeinanderfolgenden Geschäftsjahren nicht vollständig vorlegt.
+§ 40. (1) Eine Kapitalgesellschaft, die kein Vermögen besitzt, kann auf Antrag der nach dem Sitz der Gesellschaft zuständigen gesetzlichen Interessenvertretung oder der Steuerbehörde oder von Amts wegen gelöscht werden; mit der Löschung gilt die Gesellschaft als aufgelöst. Eine Abwicklung findet nicht statt. Sofern das Vorhandensein von Vermögen nicht offenkundig ist, gilt eine Kapitalgesellschaft bis zum Beweis des Gegenteils auch dann als vermögenslos, wenn sie trotz Aufforderung durch das Gericht die Jahresabschlüsse und gegebenenfalls die Lageberichte (§§ 277 ff UGB) von zwei aufeinanderfolgenden Geschäftsjahren nicht vollständig vorlegt.
 (2) Vor der Löschung sind die nach dem Sitz der Gesellschaft zuständige gesetzliche Interessenvertretung und die Steuerbehörde zu hören, sofern diese nicht ohnehin selbst Antragsteller waren. Äußern sich diese Stellen binnen vier Wochen nicht, so gilt ihre Zustimmung als gegeben.
 (3) Gerichte und Steuerbehörden haben einander die erbetenen für die Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
 (4) Stellt sich nach der Löschung das Vorhandensein von Vermögen heraus, das der Verteilung unterliegt, so findet die Abwicklung statt. Die Abwickler sind auf Antrag eines Beteiligten vom Gericht zu ernennen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40061655","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40070268","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Zustellungen an Gesellschaften ohne gesetzlichen Vertreter**
-§ 41. Hat eine Gesellschaft mit beschränkter Haftung keine gesetzlichen Vertreter, so kann die Aufforderung gemäß § 40 Abs. 1 an die Gesellschafter durch einmonatige Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) zugestellt werden. Diese Aufforderung ist durch die Hinweise zu ergänzen, dass bei Nichtvorlage der fehlenden Jahresabschlüsse innerhalb von vier Monaten nach dem ersten Tag der öffentlichen Bekanntmachung die Vermögenslosigkeit der Gesellschaft vermutet wird und dass alle weiteren Zustellungen im Löschungsverfahren an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter an dieser Anschrift über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Der Löschungsbeschluss ist den Gesellschaftern an dieser Anschrift zuzustellen. Unabhängig von dieser Zustellung an die Gesellschafter gilt die Zustellung des Löschungsbeschlusses an die Gesellschaft und an die Gesellschafter vier Wochen nach Aufnahme in die Ediktsdatei (§ 10 Abs. 1 HGB) als bewirkt.
+§ 41. Hat eine Gesellschaft mit beschränkter Haftung keine gesetzlichen Vertreter, so kann die Aufforderung gemäß § 40 Abs. 1 an die Gesellschafter durch einmonatige Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) zugestellt werden. Diese Aufforderung ist durch die Hinweise zu ergänzen, dass bei Nichtvorlage der fehlenden Jahresabschlüsse innerhalb von vier Monaten nach dem ersten Tag der öffentlichen Bekanntmachung die Vermögenslosigkeit der Gesellschaft vermutet wird und dass alle weiteren Zustellungen im Löschungsverfahren an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter an dieser Anschrift über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Der Löschungsbeschluss ist den Gesellschaftern an dieser Anschrift zuzustellen. Unabhängig von dieser Zustellung an die Gesellschafter gilt die Zustellung des Löschungsbeschlusses an die Gesellschaft und an die Gesellschafter vier Wochen nach Aufnahme in die Ediktsdatei (§ 10 Abs. 1 UGB) als bewirkt.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12040979","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
@@ -494,14 +486,14 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 (3) Die Worte „Handelsregister“ und „Genossenschaftsregister“ werden in allen bundesgesetzlichen Regelungen durch das Wort „Firmenbuch“ ersetzt. Dasselbe gilt für Wortverbindungen, in denen diese Worte verwendet werden. Soweit in bundesgesetzlichen Regelungen auf die Abteilungen A oder B (des Handelsregisters) verwiesen wird, hat dieser Hinweis zu entfallen.
 
 ## Art. 23
-<!-- {"label":"Art. 23","id":"NOR12035685","since":"1991-01-01"} -->
+<!-- {"label":"Art. 23","id":"NOR40070269","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Artikel XXIII**
 **Übergangsbestimmungen**
 (1) Das Gericht hat den Beginn der Umstellung des Firmenbuchs auf ADV und den nach § 28 FBG angeordneten Umfang der Umstellung mit Edikt kundzumachen.
 (2) Ab diesem Zeitpunkt werden Neueintragungen nach §§ 3 ff. FBG ausschließlich in der Datenbank des Firmenbuchs (§ 29 FBG) vorgenommen, Folgeeintragungen nur dann, wenn der Rechtsträger nach § 2 FBG bereits zur Gänze in der Datenbank des Firmenbuchs eingetragen ist.
 (3) Das Edikt ist vor Beginn der Umstellung im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren.
-(4) Aus dem noch nicht auf ADV umgestellten Firmenbuch, den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern sowie den hiezu geführten Akten sind die aufrechten samt den nach §§ 3 ff. FBG zusätzlich vorzunehmenden Eintragungen - letztere nach Maßgabe der in den Akten vorhandenen Unterlagen - in die Datenbank des Firmenbuchs zu übertragen (Datenersterfassung). Bereits gelöschte Eintragungen dürfen in die Datenbank des Firmenbuchs übertragen werden; der Umfang dieser Übertragung ist nach § 28 FBG zu bestimmen.
+(4) Aus dem noch nicht auf ADV umgestellten Firmenbuch, den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern sowie den hiezu geführten Akten sind die aufrechten samt den nach §§ 3 ff. FBG zusätzlich vorzunehmenden Eintragungen letztere nach Maßgabe der in den Akten vorhandenen Unterlagen in die Datenbank des Firmenbuchs zu übertragen (Datenersterfassung). Bereits gelöschte Eintragungen dürfen in die Datenbank des Firmenbuchs übertragen werden; der Umfang dieser Übertragung ist nach § 28 FBG zu bestimmen.
 (5) Sind die aufrechten Eintragungen eines Rechtsträgers nach § 2 FBG zur Gänze in die Datenbank des Firmenbuchs übertragen, so sind die Blätter im noch nicht auf ADV umgestellten Firmenbuch bzw. in den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern durch einen entsprechenden Vermerk abzuschließen. Die Einsicht in diese Register ist weiterhin jedermann gestattet.
 (6) Ab dem Zeitpunkt der vollständigen Übertragung eines Rechtsträgers (Abs. 5) sind Firmenbuchauszüge nur noch nach § 33 FBG auszufertigen.
 (7) Mit diesem Zeitpunkt ist weiters ein solcher Auszug (einschließlich der übertragenen gelöschten Eintragungen) dem Rechtsträger (§ 2 FBG) mit dem Beifügen zuzustellen, daß er binnen vier Wochen die Berichtigung von Erfassungsfehlern begehren kann. Die Berichtigung umfaßt auch die Aufnahme fehlender Eintragungen.
@@ -512,7 +504,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 (12) § 14 HGB in der Fassung des Art. II Z 5 dieses Bundesgesetzes tritt mit 1. Jänner 1993 in Kraft, kann jedoch schon vor diesem Zeitpunkt vom Rechtsträger angewendet werden.
 (13) Die Liste nach § 26 Abs. 3 GmbHG ist letztmalig im Jänner 1991 vorzulegen.
 (14) Art. XX ist nur auf Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 1. Jänner 1991 begründet wird.
-(15) Eintragungen über Einzelkaufleute, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften, die in der Datenbank des Firmenbuchs vorgenommen wurden, gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
+(15) Eintragungen über Einzelunternehmer und eingetragene Personengesellschaften, die in der Datenbank des Firmenbuchs vorgenommen wurden, gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
 (16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
 
 ## Art. 24
