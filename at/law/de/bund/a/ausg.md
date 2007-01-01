@@ -42,7 +42,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40067126","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40078372","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -56,7 +56,7 @@ Leitung von nachgeordneten Dienststellen
   - a) Bundessozialamt,
   - b) Landesstellen des Bundessozialamtes,
 - 5. im Bereich des Bundesministeriums für Finanzen:
-  - a) Bundespensionsamt,
+  - a) (Anm.: aufgehoben durch BGBl. I Nr. 89/2006)
   - b) Finanzprokuratur,
   - c) Unabhängiger Finanzsenat,
 - 6. im Bereich des Bundesministeriums für Inneres:
@@ -66,8 +66,8 @@ Leitung von nachgeordneten Dienststellen
   - d) Bildungszentrum Traiskirchen,
   - e) das Bundesasylamt,
 - 7. im Bereich des Bundesministeriums für Justiz:
-  - a) Justizanstalten,
-  - b) Bundespersonalstelle für Bewährungshilfe,
+  - a) Vollzugsdirektion nach § 12 des Strafvollzugsgesetzes,
+  - b) Justizanstalten;
 - 8. im Bereich des Bundesministeriums für Landesverteidigung:
   - a) Kommando Landstreitkräfte,
   - b) Kommando Luftstreitkräfte,
@@ -91,17 +91,18 @@ Leitung von nachgeordneten Dienststellen
 Leitung einer in den Z 1 bis 11 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40061693","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40078376","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 **Sonstige auszuschreibende Arbeitsplätze**
-§4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter §3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
+§ 4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter § 3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
 - 1. der Funktionsgruppe 5 der Verwendungsgruppen A 1, M BO 1 oder M ZO 1 oder
 - 2. der Funktionsgruppe 8 der Verwendungsgruppen A 2, E 1, M BO 2 oder M ZO 2
 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordnet ist.
-(2) Arbeitsplätze der Verwendungsgruppen A, H 1 oder PT 1 sind den in Abs.1 Z1 angeführten Arbeitsplätzen und Arbeitsplätze der Verwendungsgruppen B, W 1, H 2 oder PT 2 (in dieser Verwendungsgruppe für Beamte ohne Universitätsausbildung) sind den in Abs.1 Z2 angeführten Arbeitsplätzen gleichzuhalten, wenn:
+(1a) Im Bereich des Bundesministeriums für Justiz sind auch die Funktionen der Stellvertretung der Leitung der Vollzugsdirektion und der Stellvertretungen der Leitungen der Justizanstalten auszuschreiben.
+(2) Arbeitsplätze der Verwendungsgruppen A, H 1 oder PT 1 sind den in Abs. 1 Z 1 angeführten Arbeitsplätzen und Arbeitsplätze der Verwendungsgruppen B, W 1, H 2 oder PT 2 (in dieser Verwendungsgruppe für Beamte ohne Universitätsausbildung) sind den in Abs. 1 Z 2 angeführten Arbeitsplätzen gleichzuhalten, wenn:
 - 1. ihnen zumindest gleiche dienstliche Bedeutung zukommt und
-- 2. die mit ihrer Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung eines entsprechenden Arbeitsplatzes nach Abs.1 erforderlich ist.
-(3) (Anm.: aufgehoben durch BGBl.I Nr.61/1997)
+- 2. die mit ihrer Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung eines entsprechenden Arbeitsplatzes nach Abs. 1 erforderlich ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40048697","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -110,13 +111,13 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40031490","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40078377","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
 Ausschreibung
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll.
-(1a) Abweichend von Abs. 1 erster Satz sind die Funktionen gemäß § 3 Z 7a vom Präsidenten des Oberlandesgerichtes auszuschreiben.
+(1a) Abweichend von Abs. 1 erster Satz sind Funktionen nach § 3 Z 7 lit. b vom Leiter der nachgeordneten Dienstbehörde auszuschreiben.
 (2) Die Ausschreibung hat neben den allgemeinen Voraussetzungen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder des Arbeitsplatzes verbundenen Anforderungen von den Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. Die Ausschreibung hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluß zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (2a) Für Bewerbungen um Funktionen oder Arbeitsplätze der Funktionsgruppe 5 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe hat die Ausschreibung den Hinweis zu enthalten, daß auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika im Gesamtausmaß von mindestens sechs Monaten in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll (zB in Wirtschaftsunternehmen), erwünscht sind. Als qualifizierte Tätigkeiten oder Praktika kommen auch solche bei einer Einrichtung der Europäischen Gemeinschaften oder bei einer sonstigen zwischenstaatlichen Einrichtung in Betracht.
 (2b) Liegt in einer bestimmten Funktion oder Verwendung gemäß § 4 der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für die zu besetzende Funktion (Arbeitsplatz) besonders erwünscht sind. Dies gilt nicht für Funktionen (Arbeitsplätze), für die ausschließlich Männer aufgenommen werden können.
