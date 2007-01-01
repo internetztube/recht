@@ -123,11 +123,10 @@ einzubringen.
 § 11. Dienstnehmer der Gesellschaft gemäß § 8 Abs. 1 Z 2 und gemäß § 9 sowie der Gesellschaft zur Dienstleistung zugewiesene Bedienstete sind hinsichtlich der Benutzung einer Dienst- oder Naturalwohnung so zu behandeln, als ob sie Bundesbedienstete wären; Bestandverhältnisse an den Wohnungen werden durch diese Bestimmung nicht begründet. Die Bestimmungen des § 80 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333, und der §§ 24a bis 24c des Gehaltsgesetzes 1956, BGBl. Nr. 54, finden weiterhin sinngemäß Anwendung. Die Vergütungen für Dienst- oder Naturalwohnungen sind an die Gesellschaft zu leisten. Die Rechte des Dienstgebers im Sinne des § 80 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333, nimmt der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wahr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40012735","since":"2000-11-25"} -->
+<!-- {"label":"§ 12","id":"NOR40079650","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-Berufstitel und Dienstkleidung
-§ 12. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Vorschriften über die Berufstitel, Dienstkleidung und Dienstabzeichen des Personals festzulegen.
-(2) Bis zur Erlassung einer Verordnung nach Abs. 1 bleibt die Verordnung der Bundesregierung über die Beistellung von Dienstkleidern und Dienstabzeichen an das aktive reitende Personal der Spanischen Reitschule, BGBl. Nr. 635/1976, als Bundesgesetz weiter in Kraft.
+**Berufstitel und Dienstkleidung**
+§ 12. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Vorschriften über die Berufstitel, Dienstkleidung und Dienstabzeichen des Personals festzulegen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40012736","since":"2000-11-25"} -->
