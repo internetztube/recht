@@ -68,14 +68,14 @@ language_status: "official"
 <!-- {"label":"§ 4","id":"NOR40078456","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Besondere Eintragungen**
-§ 4. Bei Einzelkaufleuten, Personengesellschaften des Handelsrechts und Erwerbsgesellschaften sind ferner einzutragen:
+§ 4. Bei Einzelunternehmern und eingetragenen Personengesellschaften sind ferner einzutragen:
 - 1. Ehepakte;
-- 2. die Bestellung eines Sachwalters, die Verlängerung der Minderjährigkeit und das Verlassenschaftsprovisorium (§ 32a HGB);
+- 2. die Bestellung eines Sachwalters, und das Verlassenschaftsprovisorium (§ 32 UGB);
 - 3. Substitutionen und Anordnungen, die ihnen nach den §§ 707 bis 709 ABGB gleichzuhalten sind;
-bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem:
-- 4. der Tag ihres Beginns;
+bei eingetragenen Personengesellschaften außerdem:
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 - 5. Name und Geburtsdatum der nicht vertretungsbefugten persönlich haftenden Gesellschafter, gegebenenfalls ihre Firmenbuchnummer;
-- 6. Name und Geburtsdatum der Kommanditisten, gegebenenfalls ihre Firmenbuchnummer sowie die Höhe ihrer Vermögenseinlagen;
+- 6. Name und Geburtsdatum der Kommanditisten, die Höhe ihrer Haftsummen, gegebenenfalls ihre Firmenbuchnummer sowie ein Nachfolgevermerk;
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
@@ -149,7 +149,8 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 <!-- {"label":"§ 12","id":"NOR40078460","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Urkundensammlung**
-§ 12. Urkunden, auf Grund deren eine Eintragung im Hauptbuch vorgenommen wird oder für die die Aufbewahrung bei Gericht angeordnet ist, sind in die Urkundensammlung aufzunehmen. Dies gilt auch für die Anmeldung, wenn diese selbst Grundlage der Eintragung ist.
+§ 12. (1) Urkunden, auf Grund deren eine Eintragung im Hauptbuch vorgenommen wird oder für die die Aufbewahrung bei Gericht angeordnet ist, sind in die Urkundensammlung aufzunehmen. Dies gilt auch für die Anmeldung, wenn diese selbst Grundlage der Eintragung ist. Wird eine Urkunde mehrfach vorgelegt, so ist sie nur einmal in die Urkundensammlung aufzunehmen.
+(2) Den Urkunden in deutscher Sprache können beglaubigte Übersetzungen der Urkunden in eine Amtssprache der Europäischen Gemeinschaft angeschlossen werden. Auf die Übersetzungen ist in der Datenbank des Firmenbuchs in geeigneter Weise hinzuweisen. Im Fall einer Abweichung zwischen den in deutscher Sprache offen gelegten Urkunden und Angaben und diesen Übersetzungen können letztere Dritten nicht entgegengehalten werden; diese können sich jedoch auf diese Übersetzungen berufen, es sei denn, derjenige, der die Urkunden eingereicht hat, weist nach, dass ihnen die deutsche Fassung bekannt war.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12039259","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
@@ -271,8 +272,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 <!-- {"label":"§ 29","id":"NOR40078462","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Datenbank des Firmenbuchs**
-§ 29. (1) Das Hauptbuch ist durch Speicherung der Eintragungen in einer Datenbank zu führen (Datenbank des Firmenbuchs).
-(2) Die Urkundensammlung ist nach Maßgabe der technischen Möglichkeiten als Teil der Datenbank des Firmenbuchs zu speichern.
+§ 29. Das Hauptbuch und die Urkundensammlung sind durch Speicherung in einer Datenbank zu führen (Datenbank des Firmenbuchs).
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12035656","since":"1991-01-01"} -->
@@ -297,8 +297,9 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 <!-- {"label":"§ 33","id":"NOR40078463","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
 
 **Auszüge und Einsichtnahme bei Gericht**
-§ 33. (1) Die Einsicht in das Hauptbuch (§ 9 HGB) ist durch Ausdrucke (Firmenbuchauszüge) zu gewähren.
-(2) In die in die Urkundensammlung aufgenommenen Urkunden ist in der Geschäftsstelle des Gerichts Einsicht zu gewähren. Soweit der Inhalt von Urkunden in der Datenbank des Firmenbuchs gespeichert ist (§ 29 Abs. 2), können auf Verlangen auch Ausdrucke dieser Urkunden ausgefertigt werden.
+§ 33. (1) Die Einsicht in das Hauptbuch (§ 9 UGB) ist durch Ausdrucke (Firmenbuchauszüge) zu gewähren.
+(2) Die Einsicht in die zur Urkundensammlung eingereichten Schriftstücke ist durch Ausdrucke dieser Urkunden zu gewähren.
+(2a) Auf Verlangen hat das Gericht kurze Mitteilungen über die in die Urkundensammlung aufgenommenen Urkunden mündlich zu erteilen; statt dessen kann eine dementsprechende Einsicht in die Urkundensammlung mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (3) Auszüge aus dem Firmenbuch sind von jedem in § 120 JN genannten Gerichtshof, nach Maßgabe der technischen Möglichkeiten auch von den Bezirksgerichten zu gewähren.
 (4) Gelöschte Eintragungen werden nur auf besonderen Antrag in den Auszug aufgenommen.
 (5) Auf Verlangen können auch die im § 13 Abs. 2 angeführten Daten aus dem zentralen Gewerberegister sowie die OeNB-Identnummer im Firmenbuchauszug wiedergegeben werden.
@@ -308,6 +309,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 
 **Firmenbuchabfrage**
 § 34. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
+(1a) Elektronische Auszüge aus der Datenbank des Firmenbuchs sind zu beglaubigen. Der Beglaubigungsvermerk besteht darin, dass mit der elektronischen Signatur der Justiz (§ 89c Abs. 3 GOG) bestätigt wird, dass die Urkunde mit den in der Firmenbuchdatenbank gespeicherten Daten übereinstimmt.
 (2) Firmenbuchabfragen, die sich auf sämtliche Eintragungen aller Firmenbuchgerichte oder zumindest eines Firmenbuchgerichtes beziehen (Sammelabfragen), können nach Maßgabe der technischen und personellen Möglichkeiten durch Übermittlung eines Sammelauszugs auf einem besonderen Datenträger erledigt werden. Die Sammelabfrage ist bei einem Firmenbuchgericht schriftlich einzubringen. Die Eintragungen, die der Sammelauszug enthalten soll, sind dabei durch Angabe eines Stichtages, wenn sich die Abfrage aber auf die während eines bestimmten Zeitraums (bestimmter Zeiträume) geänderten und neu hinzugekommenen Eintragungen bezieht, durch Angabe der Stichtage für Beginn und Ende des Zeitraums zu bezeichnen.
 
 ## § 35
@@ -322,6 +324,13 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 **Anmeldung bei Rechtsanwälten und Notaren**
 § 35a. (1) Rechtsanwälte haben über die technischen Voraussetzungen für die elektronische Anbringung von Anmeldungen zur Eintragung in das Firmenbuch zu verfügen (§ 9 Abs. 1a RAO).
 (2) Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen zur elektronischen Weiterleitung von Anmeldungen zur Eintragung in das Firmenbuch zu schaffen und sind gegenüber jedermann zur Entgegennahme schriftlicher Anmeldungen an Stelle des Gerichts und zur Weiterleitung der Anmeldungen verpflichtet. Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf die technischen Möglichkeiten des Firmenbuchs und die technischen Möglichkeiten der notariellen Amtsstellen sowie die Erfordernisse einer geordneten Rechtspflege mit Verordnung den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Weiterleitung von Anmeldungen zur Eintragung in das Firmenbuch geschaffen werden müssen, sowie die näheren Umstände der Entgegennahme und Weiterleitung zu regeln.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR40078465","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+
+**Elektronische Einbringung von Eingaben**
+§ 35b. (1) Eingaben im Firmenbuchverfahren können im Sinn der §§ 89a ff GOG bei Gericht elektronisch eingebracht werden, sofern sie und allfällige Beilagen nach Umfang und Struktur dafür geeignet sind.
+(2) Die nähere Vorgangsweise bei diesen elektronischen Anbringen, insbesondere die Sicherung der Identität der Einbringer und die Art und Weise, wie Beilagen vorzulegen sind, sowie die zulässigen elektronischen Formate sind in der Verordnung des Bundesministers für Justiz über den Elektronischen Rechtsverkehr (§ 89 Abs. 2 GOG) festzulegen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12035662","since":"1991-01-01"} -->
