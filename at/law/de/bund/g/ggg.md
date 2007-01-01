@@ -376,7 +376,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40079133","since":"2006-08-18","amended_by":"BGBl. II Nr. 252/2006"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40079134","since":"2007-01-01","amended_by":"BGBl. II Nr. 252/2006"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -573,8 +573,8 @@ zu entrichten.
 durch Einleitung des Abschöpfungsverfahrens (§ 200 Abs. 4 KO) beendet, so ist die Pauschalgebühr nach Tarifpost 6 lit. a Z 1 zu bemessen; die Regelung der Anmerkung 1 ist aber in diesen Fällen nicht anzuwenden.
 - 5. Für die Bemessung der Pauschalgebühr nach Tarifpost 6 hat die
 von der jeweiligen Entlohnung zu entrichtende Umsatzsteuer außer Betracht zu bleiben.
-- 6. Wenn ohne Berücksichtigung der Gebührenpflicht nach Tarifpost 6
-ein Geldbetrag zur Verteilung an die Konkursgläubiger verbliebe, nicht aber nach Abzug der in lit. a dieser Tarifpost vorgesehenen Pauschalgebühr, ist der Konkurs nach § 166 KO aufzuheben und der verbleibende Geldbetrag als Pauschalgebühr zu bezahlen. Die Regelungen über die Entrichtung der Pauschalgebühr für den Fall der Beendigung des Konkurses durch Verteilung (§ 139 KO) gelten entsprechend.
+- 6. Wenn ohne Berücksichtigung der Gebührenpflicht nach
+Tarifpost 6 ein Geldbetrag zur Verteilung an die Konkursgläubiger verbliebe, nicht aber nach Abzug der in lit. a dieser Tarifpost vorgesehenen Pauschalgebühr, ist der Konkurs nach § 166 KO aufzuheben und der verbleibende Geldbetrag als Pauschalgebühr zu bezahlen. Die Regelungen über die Entrichtung der Pauschalgebühr für den Fall der Beendigung des Konkurses durch Verteilung (§ 139 KO) gelten entsprechend.
 IV. Verfahren außer Streitsachen
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
@@ -666,8 +666,8 @@ I Verpfändung; I I
 I c) (Anm.: aufgehoben durch I I
 I BGBl. I Nr. 131/2001) I I
 I d) Abschriften aus dem I für je 850 I 9 Euro
-I Hauptbuch des Grundbuchs I angefangene I
-I und aus dessen I Zeilen I
+I Hauptbuch des I angefangene I
+I Grundbuchs und aus dessen I Zeilen I
 I Hilfsverzeichnissen I I
 Anmerkungen
 Zu a:
@@ -713,14 +713,13 @@ Schiffsregistersachen
 I. Firmenbuch
 a) Eingabengebühren für Eingaben
 folgender Rechtsträger:
-1. bei Einzelkaufleuten 21 Euro
-2. bei offenen
-Handelsgesellschaften 34 Euro
+1. bei Einzelunternehmern 21 Euro
+2. bei offenen Gesellschaften 34 Euro
 3. bei Kommanditgesellschaften 34 Euro
-4. bei offenen Erwerbsgesellschaften 34 Euro
-5. bei Kommandit-Erwerbsgesellschaften 34 Euro
+4. (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
+5. (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 6. bei Aktiengesellschaften und Europäischen
-Gesellschaften (SE) 131 Euro
+Gesellschaften (SE) 131 Eoro
 7. bei Gesellschaften mit beschränkter
 Haftung 34 Euro
 8. bei Erwerbs- und
@@ -743,9 +742,10 @@ der Niederlassung 8 Euro
 3. Geschäftsanschrift 8 Euro
 4. Kapital (auch Kapitalerhöhung und
 -herabsetzung) 131 Euro
-5. Einreichung des Jahresabschlusses,
-Konzernabschlusses, Durchführung der
-Revision 8 Euro
+5. Durchführung der Revision 8 Euro
+5a. Einreichung des
+Jahresabschlusses und des
+Konzernabschlusses 41 Euro
 6. Einbringung 78 Euro
 7. Vermögensübertragung 78 Euro
 8. Übernahme oder Übertragung von
@@ -753,8 +753,9 @@ Betrieben/Teilbetrieben 78 Euro
 9. Umwandlung einer Kapitalgesellschaft
 gemäß UmwG 307 Euro
 10. Umwandlung einer Kapitalgesellschaft
-gemäß AktG 1965 und SEG sowie einer
-Genossenschaft nach dem SCEG 175 Euro
+gemäß AktG 1965 und SEG
+sowie einer Genossenschaft nach
+dem SCEG 175 Euro
 11. Spaltung 281 Euro
 12. Realteilung einer
 Personengesellschaft 157 Euro
@@ -775,12 +776,13 @@ Mitgliedstaat, die beabsichtigte
 Verschmelzung durch Übertragung des
 Vermögens einer Gesellschaft auf eine
 Europäische Gesellschaft (SE) mit Sitz
-im Ausland, die beabsichtigte Verschmelzung
-durch Übertragung des Vermögens einer
-Genossenschaft auf eine Europäische
-Genossenschaft (SCE) mit Sitz im Ausland
-und die Erfüllung der Gründungsbedingungen
-für die beabsichtigte Gründung einer
+im Ausland, die beabsichtigte
+Verschmelzung durch Übertragung
+des Vermögens einer Genossenschaft
+auf eine Europäische Genossenschaft
+(SCE) mit Sitz im Ausland und die
+Erfüllung der Gründungsbedingungen für
+die beabsichtigte Gründung einer
 Holding-SE 131 Euro
 16. Änderung der zu Z 14 und 15
 genannten Urkunden 43 Euro
@@ -834,7 +836,7 @@ Seite 3 Euro
 Anmerkungen
 **Zu Z I lit. a:**
 - 1. Der Eingabengebühr nach Tarifpost 10 I lit. a unterliegen
-Anträge auf Eintragung in das Firmenbuch, sonstige verfahrenseinleitende Anträge auf Vornahme einer Amtshandlung des Firmenbuchgerichts, Einreichungen gemäß §§ 277 bis 281 HGB sowie Rechtsmittel in Firmenbuchsachen.
+Anträge auf Eintragung in das Firmenbuch, sonstige verfahrenseinleitende Anträge auf Vornahme einer Amtshandlung des Firmenbuchgerichts, Einreichungen gemäß §§ 277 bis 281 UGB sowie Rechtsmittel in Firmenbuchsachen.
 - 2. Die Eingabengebühr ist nur einmal zu entrichten; dies gilt auch
 dann, wenn die Eingabe mehrere Anträge enthält.
 - 3. Die Eingabengebühr bestimmt sich nach der bei Einbringung der Eingabe bestehenden Rechtsform des Rechtsträgers.
@@ -860,8 +862,8 @@ werden, weil sie im Inland eine Zweigniederlassung errichten, unterliegen der Ge
 unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. b.
 - 15. Im Fall der Löschung eines Rechtsträgers sind alle damit
 verbundenen Löschungen von den Eintragungsgebühren befreit.
-- 15a. Einreichungen gemäß §§ 277 bis 281 HGB, die nach Maßgabe der
-technischen Möglichkeiten im Weg des elektronischen Rechtsverkehrs vorgenommen werden, sind von der Eintragungsgebühr nach Tarifpost 10 I lit. b Z 5 befreit.
+- 15a. Einreichungen gemäß §§ 277 bis 281 UGB, die nach Maßgabe der
+technischen Möglichkeiten im Weg des elektronischen Rechtsverkehrs vorgenommen werden, sind von der Eintragungsgebühr nach Tarifpost 10 I lit. b Z 5a befreit.
 Zu Z II:
 - 16. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte
 für dieselbe Forderung an mehreren Schiffen erworben werden.
@@ -1084,12 +1086,10 @@ I 3. für Anträge um Eintragung in die I
 I Gerichtssachverständigen- und I
 I Gerichtsdolmetscherliste oder um I
 I Rezertifizierung (§§ 4, 6 SDG) I 47 Euro
-I 3a. für die Zusatzeintragung I
-I in die I
+I 3a. für die Zusatzeintragung in die I
 I Gerichtssachverständigen- und I
-I Gerichtsdolmetscherliste I
-I gemäß § 3a Abs. 5 SDG im I
-I ersten Kalenderjahr I 165 Euro
+I Gerichtsdolmetscherliste gemäß § 3a Abs. 5 I
+I SDG im ersten Kalenderjahr I 165 Euro
 I in jedem weiteren I
 I Kalenderjahr I 33 Euro
 I 4. für Anträge um Eintragung in die Liste der I 76 Euro
@@ -1140,11 +1140,11 @@ I a) für Abschriften (Duplikate, I für jede I 2 Euro
 I Abschriften aus der I angefangene I
 I Urkundensammlung des I Seite der I
 I Grundbuchs und des I Abschrift I
-I Firmenbuchs, aus den I I
-I Hilfsverzeichnissen des I I
+I Firmenbuchs, aus I I
+I den Hilfsverzeichnissen des I I
 I Firmenbuchs sowie aus den I I
-I Grundbuch-, Firmenbuch- und I I
-I Schiffsregisterakten), I I
+I Grundbuch-, Firmenbuch- I I
+I und Schiffsregisterakten), I I
 I die einer I I
 I Partei ausgestellt werden, I I
 I b) für Amtsbestätigungen I für jede I 3 Euro
