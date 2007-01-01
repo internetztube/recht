@@ -37,6 +37,11 @@ werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes vom 1. J
 
 §3. Der Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheit Heeresdruckerei (Verordnung des Bundesministers für Landesverteidigung über die Anwendung der Flexibilisierungsklausel auf die Heeresdruckerei, BGBl.II Nr.446/2006) wird ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes vom 1.Jänner 2007 bis 31.Dezember 2009 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 BHG zu leisten.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40086156","since":"2007-01-01","amended_by":"BGBl. II Nr. 8/2011"} -->
+
+§4. Soweit in dieser Verordnung auf andere Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, sofern nicht auf eine bestimmte Fassung verwiesen wird.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40086176","since":"2007-01-01"} -->
 
