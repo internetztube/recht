@@ -284,8 +284,8 @@ beträgt das Vorruhestandsgeld weiterhin 80% des Monatsbezuges oder Monatsentgel
 
 **Versetzung in den Ruhestand**
 § 25a. (1) Ein sich am 31. Dezember 2004 in einem Karenzurlaub nach diesem Bundesgesetz befindlicher Beamter, dessen Versetzung in den Ruhestand durch § 25 Abs. 4 auf einen späteren als den sich aus seiner Erklärung oder aus § 10 Abs. 3 in der am 31. Dezember 2003 geltenden Fassung ergebenden Zeitpunkt verschoben worden ist, kann seine Versetzung in den Ruhestand gemäß § 15 in Verbindung mit § 236b, jeweils BDG 1979, auch vor dem sich aus § 10 Abs. 3 in der am 31. Dezember 2003 geltenden Fassung oder aus § 25 Abs. 4 ergebenden Zeitpunkt bewirken.
-(2) Anm.: aufgehoben durch BGBl. I Nr. 165/2005)
-(3) Eine Versetzung in den Ruhestand nach § 15c BDG 1979 ist auch zu einem vor dem sich aus § 25 Abs. 4 ergebenden Zeitpunkt zulässig.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 165/2005)
+(3) Eine Versetzung in den Ruhestand nach § 15b oder nach § 15c BDG 1979 ist auch zu einem vor dem sich aus § 25 Abs. 4 ergebenden Zeitpunkt zulässig.
 
 ## § 25b
 <!-- {"label":"§ 25b","id":"NOR40061810","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
