@@ -189,14 +189,14 @@ language_status: "official"
 - 3. Entscheidungen, inwieweit für eine Forderung ein Stimmrecht zu gewähren ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40047201","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40070450","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
 **Wirkungskreis in Verlassenschaftssachen**
 § 18. (1) Der Wirkungskreis in Verlassenschaftssachen umfasst alle mit ihrer Führung zusammenhängenden Geschäfte.
 (2) Dem Richter bleiben vorbehalten:
 - 1. die Erledigung von Verlassenschaftssachen, wenn
   - a) die Aktiven des Nachlasses voraussichtlich den Wert von 150 000 Euro übersteigen,
-  - b) es sich um den Nachlass eines protokollierten Einzelkaufmanns oder eines persönlich haftenden Gesellschafters einer Personengesellschaft des Handelsrechts oder einer eingetragenen Erwerbsgesellschaft handelt,
+  - b) es sich um den Nachlass eines protokollierten Einzelunternehmers oder eines persönlich haftenden Gesellschafters einer eingetragenen Personengesellschaft handelt,
   - c) bei der Abhandlung besondere Erbteilungsvorschriften hinsichtlich bäuerlicher Liegenschaften anzuwenden sind,
   - d) eine fideikommissarische Substitution angeordnet ist;
 - 2. die Entscheidung über
