@@ -71,11 +71,11 @@ language_status: "official"
 (2) Das Finanzamt kann zur Sicherung der Einhaltung der Gebührenvorschriften bei nicht ordnungsgemäßer Entrichtung oder nicht ordnungsgemäßer Gebührenanzeige bei den im Abs. 1 genannten Gebühren zusätzlich eine Erhöhung bis zu 50 vH, bei den anderen Gebühren eine Erhöhung bis zum Ausmaß der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist insbesondere zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte, ob eine Gebührenanzeige geringfügig oder beträchtlich verspätet erstattet wurde sowie, ob eine Verletzung der Gebührenbestimmungen erstmalig oder wiederholt erfolgt ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40050268","since":"2004-03-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40050769","since":"2007-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
 
 **II. Abschnitt.**
 **Feste Stempelgebühren für Schriften und Amtshandlungen.**
-§ 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle, Rechnungen und Zeugnisse zu verstehen, Eingaben und Beilagen jedoch nur dann, wenn sie nicht elektronisch unter Verwendung der Bürgerkartenfunktion eingebracht wurden.
+§ 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle, Rechnungen und Zeugnisse zu verstehen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40025078","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
