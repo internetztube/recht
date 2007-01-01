@@ -197,13 +197,13 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR40078517","since":"2007-01-01","amended_by":"BGBl. I Nr. 91/2006"} -->
 
-Geltungsdauer und Vollziehung
+**Geltungsdauer und Vollziehung**
 § 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
 (2) § 4 Abs. 3 letzter Satz, § 14 Abs. 2 Z 1, § 14 Abs. 2 Z 2, § 18 Abs. 1 lit. b und § 22 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1995 treten mit 1. Jänner 1996 in Kraft.
 (3) § 14 Abs. 2 Z 1 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 790/1996 treten mit 1. Jänner 1997 in Kraft.
 (4) § 14 Abs. 2 Z 1, § 14 Abs. 3 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1998 treten mit 1. Jänner 1999 in Kraft.
 (5) § 1 Abs. 1, § 4 Abs. 1, 2 Z 1 und Abs. 3, § 5 Abs. 1 und 2, § 7 Abs. 1, 3 und 4, § 8 Abs. 1 und 4, § 9 Abs. 1, § 14, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 1, § 18 Abs. 1, § 21 Abs. 5 und 6, § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2001 treten mit 1. Jänner 2002 in Kraft.
-(6) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
+(6) § 14 Abs. 2 Z 1 und Abs. 3, § 19, § 21 Abs. 6, § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2006 treten mit 1. Jänner 2007 in Kraft.
 (7) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2011 außer Kraft.
 
 ## Art. 2 § 22
