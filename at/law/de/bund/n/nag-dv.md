@@ -77,10 +77,10 @@ Aufenthaltszwecke
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40073046","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40086214","since":"2007-01-09","amended_by":"BGBl. II Nr. 8/2007"} -->
 
 Urkunden und Nachweise für alle Aufenthaltstitel
-§ 7. (1) Dem Antrag auf Ausstellung eines Aufenthaltstitels (§ 1 Abs. 1) sind – unbeschadet weiterer Urkunden und Nachweise nach den §§ 8 und 9 – folgende Urkunden und Nachweise anzuschließen:
+§ 7. (1) Dem Antrag auf Ausstellung eines Aufenthaltstitels (§ 1) sind – unbeschadet weiterer Urkunden und Nachweise nach den §§ 8 und 9 – folgende Urkunden und Nachweise anzuschließen:
 - 1. Kopie des gültigen Reisedokuments (§ 2 Abs. 1 Z 2 und 3 NAG);
 - 2. Geburtsurkunde oder ein dieser gleichzuhaltendes Dokument (nur bei Erstanträgen);
 - 3. aktuelles Lichtbild des Antragstellers (von 3,5 x 4,5 cm bis 4,0 x 5,0 cm);
@@ -89,6 +89,7 @@ Urkunden und Nachweise für alle Aufenthaltstitel
 - 6. Nachweis über einen in Österreich leistungspflichtigen und alle Risken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht (§ 11 Abs. 2 Z 3 NAG);
 - 7. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung.
 (2) Beruft sich der Antragsteller betreffend Abs. 1 Z 5, 6 oder 7 auf Leistungen eines verpflichteten Dritten, so ist jeweils ein Nachweis dieser Leistung durch den Dritten anzuschließen.
+(3) Im Fall des erstmaligen Antrags eines Kindes nach § 23 Abs. 4 NAG binnen sechs Monaten nach der Geburt (§ 21 Abs. 2 Z 4 NAG) entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§ 2 Abs. 1 Z 2 und 3 NAG), das Erfordernis der Vorlage der Kopie des gültigen Reisedokuments (Abs. 1 Z 1).
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40073047","since":"2006-01-01"} -->
