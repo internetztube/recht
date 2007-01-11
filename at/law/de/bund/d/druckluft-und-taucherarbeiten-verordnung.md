@@ -36,10 +36,10 @@ language_status: "official"
 - g) Kombinierte Schleusen Räume, in denen die Druckänderung für das Ein- und Ausschleusen von Personen vorgenommen wird und die auch mit Einrichtungen ausgestattet sind, um Material und Gerät in die Arbeitskammer oder aus dieser heraus zu bringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40058276","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40086291","since":"2007-01-11","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Fachkundige Aufsicht
-§ 5. Arbeiten in Druckluft dürfen nur unter Aufsicht einer zuverlässigen Person ausgeführt werden, die die hiefür notwendigen Fachkenntnisse und Berufserfahrungen besitzt und in gesundheitlicher Hinsicht für die Ausübung ihrer Tätigkeit in Druckluft geeignet ist; bei Abwesenheit der fachkundigen Person obliegt die Aufsicht ihrem Stellvertreter, der den gleichen Anforderungen entsprechen muß.
+**Fachkundige Aufsicht**
+§ 5. Arbeiten in Druckluft dürfen nur unter Aufsicht einer zuverlässigen Person ausgeführt werden, die die notwendigen fachlichen Kenntnisse und Berufserfahrungen besitzt und in gesundheitlicher Hinsicht für die Ausübung ihrer Tätigkeit in Druckluft geeignet ist; bei Abwesenheit der fachkundigen Person obliegt die Aufsicht ihrem Stellvertreter, der den gleichen Anforderungen entsprechen muß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12096635","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -78,10 +78,10 @@ Fachkundige Aufsicht
 (5) Für die Untersuchung und die sonstige ärztliche Betreuung der Arbeitnehmer muß ein geeigneter heizbarer Raum im Bereich der Stelle, an der Druckluftarbeiten ausgeführt werden, zur Verfügung stehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12096639","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 10","id":"NOR40086292","since":"2007-01-11","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Beginn der Arbeiten in Druckluft
-§ 10. Mit Arbeiten in Druckluft darf erst begonnen werden, nachdem alle zum Schutz des Lebens und der Gesundheit der Arbeitnehmer notwendigen Maßnahmen und Vorkehrungen getroffen wurden, dem Arbeitsinspektorat die Fachkenntnisse und Berufserfahrungen der fachkundigen Aufsicht nachgewiesen wurden und dieses die Kenntnisnahme der Meldung nach § 7 Abs. 1 bestätigt hat.
+**Beginn der Arbeiten in Druckluft**
+§ 10. Mit Arbeiten in Druckluft darf erst begonnen werden, nachdem alle zum Schutz des Lebens und der Gesundheit der Arbeitnehmer notwendigen Maßnahmen und Vorkehrungen getroffen wurden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40057664","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
