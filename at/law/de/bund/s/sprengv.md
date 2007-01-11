@@ -403,9 +403,9 @@ Sprengarbeiten unter Wasser
 (2) Wer im Zeitpunkt der Erlassung dieser Verordnung als Schießbefugte/r im Sinne des § 52 der Bergpolizeiverordnung über verantwortliche Personen – BPV-Personen, BGBl. II Nr. 108/1997, zuletzt geändert durch BGBl. II Nr. 9/2003, tätig ist, darf weiterhin für die Tätigkeit als Sprengbefugte/r herangezogen werden, ohne die Voraussetzungen des § 3 Abs. 1 zu erfüllen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40056252","since":"2004-10-01"} -->
+<!-- {"label":"§ 30","id":"NOR40086283","since":"2007-01-11","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Schlussbestimmungen
+**Schlussbestimmungen**
 § 30. (1) Gemäß § 125 Abs. 8 des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994, zuletzt geändert durch BGBl. I Nr. 159/2001, wird festgestellt, dass gleichzeitig mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
 - 1. die in § 119 Abs. 1 ASchG übergeleiteten § 23 Abs. 6 und § 45 der Druckluft- und Taucherarbeiten-Verordnung, BGBl. Nr. 501/1973, zuletzt geändert durch BGBl. I Nr. 159/2001,
 - 2. die in § 120 ASchG übergeleiteten § 1 Abs. 2, § 2 Abs. 1, 3 und 4, §§ 3 bis 29 der Verordnung über den Schutz des Lebens und der Gesundheit von Dienstnehmern bei der Ausführung von Sprengarbeiten, BGBl. Nr. 77/1954, zuletzt geändert durch BGBl. Nr. 450/1994,
@@ -418,3 +418,4 @@ Schlussbestimmungen
 (5) Bescheide, mit denen Ausnahmen von den in Abs. 1 bis 4 angeführten Vorschriften bewilligt worden sind, bleiben unberührt.
 (6) Durch diese Verordnung wird die Richtlinie 92/104/EWG ABl. Nr. L 404 vom 31.12.1992 zu ihrer Bestimmung über Sprengstoffe und Zündmittel umgesetzt.
 (7) Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(8) § 3 Abs. 1 und § 24 Abs. 2 in der Fassung BGBl. II Nr. 13/2007, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
