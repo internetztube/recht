@@ -325,10 +325,10 @@ Die Zuordnung der Personalkosten zu Kostenartengruppen und Kostenarten ist nach 
 (2) Nicht abziehbare Vorsteuerbeträge (§ 3 Abs. 4) sind auf einer eigens dafür einzurichtenden Nebenkostenstelle zu erfassen und nicht weiter zu verrechnen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40048677","since":"2004-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40086255","since":"2007-01-18","amended_by":"BGBl. II Nr. 18/2007"} -->
 
-Kalkulatorische Kosten
-§ 32. (1) Für die in den Hauptgruppen 3, 5 und 9 des MLV angeführten Anlagegüter (§ 18) sind für die Dauer ihrer Nutzung jährlich kalkulatorische Abschreibungskosten nach der Methode gleich bleibender (linearer) Abschreibungen zu errechnen. Die Abschreibungskosten ergeben sich aus den Anschaffungs- oder Herstellungskosten vervielfacht mit den im MLV [Anhang B des Handbuches (§ 37)] festgelegten Abschreibungssätzen, sofern nicht die handelsrechtlichen planmäßigen wirtschaftlichen Nutzungsdauern in der Kostenrechnung zur Anwendung kommen bzw. nicht die handelsrechtlichen planmäßigen Abschreibungen als Abschreibungskosten von der Finanzbuchführung in die Kostenrechnung übernommen bzw. übergeleitet werden. Spätestens nach Ablauf der von der Bundesministerin bzw. vom Bundesminister für Gesundheit und Frauen durch Verordnung bekannt zu gebenden Übergangsfrist (§ 39), gelten die von der einzelnen Krankenanstalt für sich für die Finanzbuchführung bzw. für die Bilanzierung festgelegten Nutzungsdauern (Abschreibungsdauern) auch für die Kostenrechnung.
+**Kalkulatorische Kosten**
+§ 32. (1) Für die in den Hauptgruppen 3, 5 und 9 des MLV angeführten Anlagegüter (§ 18) sind für die Dauer ihrer Nutzung jährlich kalkulatorische Abschreibungskosten nach der Methode gleich bleibender (linearer) Abschreibungen zu errechnen. Die Abschreibungskosten ergeben sich aus den Anschaffungs- oder Herstellungskosten vervielfacht mit den im MLV [Anhang B des Handbuches (§ 37)] festgelegten Abschreibungssätzen, sofern nicht die handelsrechtlichen planmäßigen wirtschaftlichen Nutzungsdauern in der Kostenrechnung zur Anwendung kommen bzw. nicht die handelsrechtlichen planmäßigen Abschreibungen als Abschreibungskosten von der Finanzbuchführung in die Kostenrechnung übernommen bzw. übergeleitet werden. Ab 1. Jänner 2008 gelten die von der einzelnen Krankenanstalt für sich für die Finanzbuchführung bzw. für die Bilanzierung festgelegten Nutzungsdauern (Abschreibungsdauern) auch für die Kostenrechnung.
 (2) Sie sind auch dann anzusetzen, wenn das jeweilige Anlagegut keinen Restwert bzw. Restbuchwert mehr hat aber weiter genutzt wird; diese Abschreibungskosten sind zusätzlich gesondert gemäß Anhang H des Handbuches (§ 37) auszuweisen (§ 39 Abs. 2 Z 4).
 (3) Änderungen der Wiederbeschaffungskosten sind mit dem Ziel der realen Substanzerhaltung in Form von kalkulatorischen Zinsen zu berücksichtigen. Diese sind durch Multiplikation des halben Anschaffungs- und Herstellungskostenwertes am Ende des Kalenderjahres mit einem vom Bundesministerium für Gesundheit und Frauen bekannt gegebenen Zinssatz zu ermitteln (§ 39 Abs. 2 Z 5).
 (4) Werden Anlagegüter ausgeschieden oder endgültig stillgelegt, sind vorhandene Restwerte bzw. Restbuchwerte als Abschreibungen bei der entsprechenden Kostenstelle zu verrechnen; allfällige Veräußerungserlöse sind im Jahre der Veräußerung kostenmindernd bei der entsprechenden Kostenstelle zu berücksichtigen.
@@ -392,17 +392,17 @@ Die Festlegung des kalkulatorischen Anhangs und seiner Teile und deren inhaltlic
 § 38. Soweit in dieser Verordnung auf Bestimmungen von Bundesgesetzen und Verordnungen des Bundes verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40048684","since":"2004-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40086256","since":"2007-01-18","amended_by":"BGBl. II Nr. 18/2007"} -->
 
-Übergangsbestimmungen
-§ 39. (1) Zur Sicherstellung einer verlässlichen bundeseinheitlichen Datenbasis für die Kostenrechnung zur Gewinnung bzw. Bereitstellung vergleichbarer Dokumentationsergebnisse ist von den Rechtsträgern der Krankenanstalten, unabhängig von deren Größe und Rechtsform, dafür zu sorgen, dass ein auf handelsrechtlichen Normen basierendes pagatorisches Rechnungswesen (§ 1 Abs 2) nach Ablauf der von der Bundesministerin bzw. vom Bundesminister für Gesundheit und Frauen durch Verordnung bekannt zu gebenden Übergangsfrist geführt wird. Das Kostenrechnungssystem hat sich auf die Daten eines integrierten kalkulatorischen und pagatorischen Rechnungswesens mit einer den Grundsätzen ordnungsmäßiger Buchführung entsprechenden Finanzbuchführung zu stützen (§ 3 Abs. 2).
-(2) Spätestens nach Ablauf dieser Übergangsfrist ist Folgendes zwingend durchzuführen:
+**Übergangsbestimmungen**
+§ 39. (1) Zur Sicherstellung einer verlässlichen bundeseinheitlichen Datenbasis für die Kostenrechnung zur Gewinnung bzw. Bereitstellung vergleichbarer Dokumentationsergebnisse ist von den Rechtsträgern der Krankenanstalten, unabhängig von deren Größe und Rechtsform, dafür zu sorgen, dass ab 1. Jänner 2008 ein auf handelsrechtlichen Normen basierendes pagatorisches Rechnungswesen (§ 1 Abs. 2) geführt wird. Das Kostenrechnungssystem hat sich auf die Daten eines integrierten kalkulatorischen und pagatorischen Rechnungswesens mit einer den Grundsätzen ordnungsmäßiger Buchführung entsprechenden Finanzbuchführung zu stützen (§ 3 Abs. 2).
+(2) Ab 1. Jänner 2008 ist Folgendes zwingend durchzuführen:
 - 1. Für die Berechnung der kalkulatorischen Abschreibungskosten sind die von der einzelnen Krankenanstalt für sich für die Finanzbuchführung bzw. Bilanzierung festgelegten Nutzungsdauern (Abschreibungsdauern) auch für die Kostenrechnung anzuwenden (§ 32 Abs. 1).
 - 2. Der Kalkulatorische Anlagenspiegel (§ 34 Abs. 3 Z 2) ist zu erstellen und mit zu übermitteln (§ 35 Abs. 1).
 - 3. Die Kostenüberleitung gem. § 6 Abs. 5 ist im Sammel-Kostennachweis vollständig darzustellen, dh. es sind auch die Spalten Aufwand gemäß Finanzbuchführung, neutraler Aufwand und kalkulatorische Kosten darzustellen bzw. nachzuweisen.
 - 4. Die kalkulatorischen Abschreibungen, die kalkulatorischen Zinsen und die kalkulatorischen Mieten sind im Rahmen der primären Kostenartengruppe kalkulatorische Anlagekapitalkosten im Summenblatt des Sammel-Kostennachweises laut Anhang H des Handbuches (§ 37) getrennt darzustellen bzw. gesondert anzugeben (§ 6 Abs. 4).
-- 5. Die kalkulatorischen Zinsen sind entsprechend den Berechnungsregeln gemäß § 32 Abs. 3 zu ermitteln. Bis zum Ende der Übergangsfrist ist es auch zulässig, die kalkulatorischen Zinsen weiterhin nach den Bestimmungen gemäß § 30 Abs. 3 der Kostenrechnungsverordnung für Fondskrankenanstalten, BGBl. Nr. 784/1996, zu berechnen.
-(3) Es ist den Krankenanstalten freigestellt, bereits vor Ende der Übergangsfrist die in Abs. 1 und 2 angeführten Bestimmungen anzuwenden.
+- 5. Die kalkulatorischen Zinsen sind entsprechend den Berechnungsregeln gemäß § 32 Abs. 3 zu ermitteln. Bis zum 31. Dezember 2007 ist es auch zulässig, die kalkulatorischen Zinsen weiterhin nach den Bestimmungen gemäß § 30 Abs. 3 der Kostenrechnungsverordnung für Fondskrankenanstalten, BGBl. Nr. 784/1996, zu berechnen.
+(3) Es ist den Krankenanstalten freigestellt, bis 31. Dezember 2007 die in Abs. 1 und 2 angeführten Bestimmungen anzuwenden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40048685","since":"2004-01-01"} -->
