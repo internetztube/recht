@@ -13,30 +13,31 @@ language_status: "official"
 # Buschenschankgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40009471","since":"1993-01-01","amended_by":"LGBl. Nr. 17/1993"} -->
+<!-- {"label":"§ 1","id":"LBG40007498","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
 
 **§ 1**
 **Ausschankberechtigte**
-Besitzer von Weingärten und Obstgärten sind berechtigt, nach Maßgabe der Bestimmungen dieses Gesetzes Wein und Obstwein, Trauben- und Obstmost sowie Trauben- und Obstsaft aus eigener Fechsung entgeltlich auszuschenken (Buschenschank).
+Besitzer von Weingärten und Obstgärten sind berechtigt, nach Maßgabe der Bestimmungen dieses Gesetzes Wein und Obstwein, Trauben- und Obstmost, Trauben- und Obstsaft und Gemüsesäfte aus eigener Fechsung sowie selbst gebrannte geistige Getränke entgeltlich auszuschenken (Buschenschank).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12002289","since":"1979-09-27"} -->
+<!-- {"label":"§ 2","id":"LBG40007499","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
 
 **§ 2**
 **Ausschankfähige Getränke**
 (1) Ausgeschenkt werden dürfen:
 - 1. Wein, Sturm, Traubenmost und Traubensaft, ausgenommen versetzte Weine,
-- 2. Obstwein und Most, hergestellt durch begonnene oder vollendete alkoholische Gärung des Saftes oder der Maische von frischen Äpfeln, Birnen oder Beerenobst, oder einem Gemenge dieser Obstarten sowie Obstsaft aus Äpfeln, Birnen und Beerenobst.
-(2) Die im Abs. 1 bezeichneten Getränke dürfen nur ausgeschenkt werden, wenn deren Rohprodukt (Weintrauben, Äpfel, Birnen oder Beerenobst) im Burgenland erzeugt worden ist.
+- 2. Obstwein und Most, hergestellt durch begonnene oder vollendete alkoholische Gärung des Saftes oder der Maische von frischen Äpfeln, Birnen oder Beerenobst, oder einem Gemenge dieser Obstarten, Obstsaft aus Äpfeln, Birnen und Beerenobst sowie Gemüsesäfte aus heimischem Gemüse,
+- 3. selbst gebrannte geistige Getränke, soweit es sich um eigene Erzeugnisse handelt.
+(2) Die im Abs. 1 bezeichneten Getränke dürfen nur ausgeschenkt werden, wenn deren Rohprodukt im Burgenland erzeugt worden ist.
 (3) Ist deren Rohprodukt zwar außerhalb des Landesgebietes aber innerhalb des Bundesgebietes erzeugt worden, dürfen die im Abs. 1 bezeichneten Getränke jedoch dann ausgeschenkt werden, wenn der Weingarten oder der Obstgarten oder das Grundstück, auf dem er angelegt wurde, von einer im Burgenland gelegenen landwirtschaftlichen Hauptbetriebsstätte aus bewirtschaftet wird und von der Grenze der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte nicht mehr als 10 km (Luftlinie) entfernt ist. Grundstücke, deren Fläche zum Teil über diese Entfernung reicht, gelten als mit der Gesamtfläche innerhalb dieser Entfernung gelegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12002290","since":"1979-09-27"} -->
+<!-- {"label":"§ 3","id":"LBG40007500","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
 
 **§ 3**
 **Ausübung des Buschenschankes**
 (1) Den Buschenschank dürfen nur die im § 1 genannten Personen ausüben.
-(2) Der Buschenschenker darf nicht innerhalb der letzten zwei Jahre Trauben, Traubensaft, Maische, Most, Sturm, Wein, Preßobst, Obstsaft oder Obstwein (Obstmost) zugekauft haben. Im Falle eines Produktionsausfalles von mehr als 30 v.H. einer Durchschnittsernte darf jedoch für Zwecke der Vermarktung, nicht aber für den Buschenschank ein Zukauf bis zur Höhe des Produktionsausfalles erfolgen.
+(2) Der Ausschank von zugekauftem Wein oder aus zugekauften Trauben hergestelltem Wein im Buschenschank ist verboten.
 (3) Der Buschenschank darf sowohl in der Gemeinde der Erzeugungsstätte als auch in der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder Nebenbetriebsstätte ausgeübt werden.
 (4) Ausschankberechtigten, die die Landwirtschaft im Nebenberuf ausüben, steht das Recht des Ausschankes in der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder der Nebenbetriebsstätte jedoch nur dann zu, wenn die Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder Nebenbetriebsstätte an die Gemeinde der Erzeugungsstätte angrenzt oder von dieser nicht mehr als 10 km (Luftlinie), gemessen von Ortsmitte zur Ortsmitte, entfernt ist.
 (5) Erzeugungsstätte ist jene Liegenschaft, auf der das Rohprodukt erzeugt worden ist.
@@ -68,23 +69,23 @@ Der Buschenschenker hat während der Dauer des Ausschankes am Ausschanklokal das
 (4) Bei Wiederholung des Ausschankes innerhalb der gleichen Ortsgemeinde muß zwischen der Beendigung und dem Wiederbeginn des Ausschankes ein Zeitraum von mindestens vier Wochen liegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12002293","since":"1979-09-27"} -->
+<!-- {"label":"§ 7","id":"LBG40007501","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
 
 **§ 7**
 **Nebenbefugnisse**
-(1) Bei der Ausübung des Buschenschankes ist außer den im § 2 angeführten Getränken auch der Ausschank von Mineralwasser, Sodawasser und einer Sorte eines kohlensäurehältigen Erfrischungsgetränkes gestattet.
+(1) Bei der Ausübung des Buschenschankes ist außer den im § 2 angeführten Getränken auch der Ausschank von Mineralwasser, Sodawasser, kohlesäurehältigen Erfrischungsgetränken (alkoholfrei) und Milch gestattet.
 (2) Im Rahmen des Buschenschankes ist auch die Verabreichung von Schinken und geräuchertem Fleisch, allen heimischen Wurst- und Käsesorten, Speck, kaltem Fleisch und Geflügel, Salaten, Essiggemüse, hartgekochten Eiern, Brotaufstrichen aller Art, Grammeln, Salzmandeln, Erdnüssen, Weinbeissern, Kartoffelrohscheiben und Salzgebäck, Brot und Gebäck, sowie heimischem Obst und Gemüse in rohem Zustand gestattet.
 (3) Die Verabreichung von warmen Speisen ist nicht gestattet.
 (4) Es ist dem Buschenschenker verboten, bei Ausübung des Buschenschankes Tanzunterhaltungen sowie Spiele, mit Ausnahme von erlaubten Kartenspielen, zu veranstalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12002294","since":"1979-09-27"} -->
+<!-- {"label":"§ 8","id":"LBG40007502","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
 
 **§ 8**
 **Meldeverfahren**
 (1) Der Buschenschenker hat die Ausübung des Buschenschankes spätestens 2 Wochen vor Beginn des Ausschankes bei der Gemeinde des Ausschankortes anzumelden.
 (2) Die Anmeldung hat zu enthalten:
-Name und Wohnort des Buschenschenkers, Betriebsstandort (Erzeugungsstätte), die genaue Bezeichnung der Ausschankräumlichkeiten oder allfälliger sonstiger Betriebsflächen, Menge und Gattung der zum Ausschank bestimmten Getränke und die kalendermäßige Bezeichnung der Ausschankzeit. Außerdem muß die Anmeldung die Erklärung enthalten, daß ein Zukauf im Sinne des § 3 Abs. 2 nicht erfolgt ist.
+Name und Wohnort des Buschenschenkers, Betriebsstandort (Erzeugungsstätte), die genaue Bezeichnung der Ausschankräumlichkeiten oder allfälliger sonstiger Betriebsflächen, Menge und Gattung der zum Ausschank bestimmten Getränke und die kalendermäßige Bezeichnung der Ausschankzeit.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12002295","since":"1979-09-27"} -->
