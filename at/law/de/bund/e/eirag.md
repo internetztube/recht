@@ -338,35 +338,37 @@ Durch Artikel I (Änderung des § 26 sowie der Anlage zu § 1 des Bundesgesetzes
 (Anm.: Z 12 bis 30 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40052545","since":"2004-05-01","amended_by":"BGBl. I Nr. 59/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40086304","since":"2007-01-31","amended_by":"BGBl. II Nr. 24/2007"} -->
 
 **Anlage zu § 1**
 **Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Union, den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft**
-| – in Belgien: | Avocat/Advocaat/Rechtsanwalt |
-| – in Dänemark: | Advokat |
-| – in Deutschland: | Rechtsanwalt |
-| – in Estland: | Vandeadvokaat |
-| – in Finnland: | Asianajaja/Advokat |
-| – in Frankreich: | Avocat |
-| – in Griechenland: | Dikigóros |
-| – in Großbritannien: | Advocate/Barrister/Solicitor |
-| – in Irland: | Barrister/Solicitor |
-| – in Italien: | Avvocato |
-| – in Lettland: | Zverinats advokats |
-| – in Litauen: | Advokatas |
-| – in Luxemburg: | Avocat |
-| – in Malta: | Avukat/Prokuratur Legali |
-| – in den Niederlanden: | Advocaat |
-| – in Polen: | Adwokat/Radca prawny |
-| – in Portugal: | Advogado |
-| – in Schweden: | Advokat |
-| – in der Slowakei: | Advokát/Komercný právnik |
-| – in Slowenien: | Odvetnik/Odvetnica |
-| – in Spanien: | Abogdo/Advocat/Avogado/Abokatu |
-| – in der Tschechischen Republik: | Advokát |
-| – in Ungarn: | Ügyvéd |
-| – in Zypern: | Dikigóros |
-| – in Island: | Lögmaur |
-| – in Liechtenstein: | Rechtsanwalt |
-| – in Norwegen: | Advokat |
-| – in der Schweiz: | Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech/Avocat/Avvocato |
+| – | in Belgien: | Avocat/Advocaat/Rechtsanwalt |
+| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40086304/hauptdokument.img1is.jpg |
+| – | in Dänemark: | Advokat |
+| – | in Deutschland: | Rechtsanwalt |
+| – | in Estland: | Vandeadvokaat |
+| – | in Finnland: | Asianajaja/Advokat |
+| – | in Frankreich: | Avocat |
+| – | in Griechenland: | Dikigóros |
+| – | in Großbritannien: | Advocate/Barrister/Solicitor |
+| – | in Irland: | Barrister/Solicitor |
+| – | in Italien: | Avvocato |
+| – | in Lettland: | Zverinats advokats |
+| – | in Litauen: | Advokatas |
+| – | in Luxemburg: | Avocat |
+| – | in Malta: | Avukat/Prokuratur Legali |
+| – | in den Niederlanden: | Advocaat |
+| – | in Polen: | Adwokat/Radca prawny |
+| – | in Portugal: | Advogado |
+| – | in Rumänien: | Avocat |
+| – | in Schweden: | Advokat |
+| – | in der Slowakei: | Advokát/Komercný právnik |
+| – | in Slowenien: | Odvetnik/Odvetnica |
+| – | in Spanien: | Abogdo/Advocat/Avogado/Abokatu |
+| – | in der Tschechischen Republik: | Advokát |
+| – | in Ungarn: | Ügyvéd |
+| – | in Zypern: | Dikigóros |
+| – | in Island: | Lögmaur |
+| – | in Liechtenstein: | Rechtsanwalt |
+| – | in Norwegen: | Advokat |
+| – | in der Schweiz: | Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech/Avocat/Avvocato |
