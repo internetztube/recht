@@ -49,11 +49,16 @@ Durch die Errichtung des Geheges dürfen die Interessen der Jagd, insbesondere d
 Die Gehege haben ausreichende natürliche Äsungs- und künstliche Fütterungsmöglichkeiten, eine ausreichende Wasserversorgung sowie natürliche oder künstliche Deckungen aufzuweisen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40005053","since":"2005-02-01"} -->
+<!-- {"label":"§ 6","id":"LBG40007555","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 6**
 **Wilddichte**
-Als tragbare Wilddichte werden für Dam-, Muffel- und Schwarzwild höchstens 10 Stück pro ha, für Rotwild höchstens 5 Stück pro ha festgelegt.
+Als tragbare Wilddichte werden für
+- 1. Damwild höchstens 20 adulte Tiere pro ha
+- 2. Muffelwild höchstens 15 adulte Tiere pro ha
+- 3. Schwarzwild höchstens 5 adulte Tiere pro ha
+- 4. Rotwild höchstens 10 adulte Tiere pro ha
+festgelegt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40005054","since":"2005-02-01"} -->
@@ -81,13 +86,13 @@ Wählbar in den Jagdausschuss sind jene Mitglieder der Jagdgenossenschaft, die d
 Dies gilt auch bei nichteigenberechtigten Personen für deren gesetzliche Vertreterinnen und Vertreter, bei juristischen Personen, Personengesellschaften des Handelsrechtes sowie bei Miteigentümerinnen und Miteigentümern für deren bevollmächtigt Vertreterinnen und Vertreter.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40005057","since":"2005-02-01"} -->
+<!-- {"label":"§ 10","id":"LBG40007603","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 10**
 **Wahlkommissionen**
 (1) Zur Durchführung der Wahl sind Wahlkommissionen berufen. Für jedes selbständige Genossenschaftsjagdgebiet ist eine Wahlkommission zu bilden, bestehend aus der Bürgermeisterin oder dem Bürgermeister als Vorsitzender oder Vorsitzendem und vier weiteren Mitgliedern, die zum Jagdausschuss wählbar sein müssen.
 (2) Die Wahlkommission für die Wahl des Jagdausschusses eines gemeinschaftlichen Genossenschaftsjagdgebiets (§ 16 Abs. 1 und 2 Bgld. Jagdgesetz 2004) besteht aus den Bürgermeisterinnen und Bürgermeistern jener Gemeinden, in deren Bereich die das Genossenschaftsjagdgebiet bildenden Grundstücke liegen, und aus vier weiteren Mitgliedern, die zum Jagdausschuss wählbar sein müssen. Die Bürgermeisterin oder der Bürgermeister jener Gemeinde, deren Grundstücke den größten Teil des gemeinschaftlichen Genossenschaftsjagdgebiets bilden, hat den Vorsitz zu führen.
-(3) Die Mitglieder der Wahlkommission, die nicht Kraft ihres Amts als Bürgermeisterin oder Bürgermeister Mitglieder sind, werden von der Bezirksverwaltungsbehörde (in Städten mit eigenem Statut von der Landesregierung) auf Vorschlag der bei der vorangegangenen Landwirtschaftskammerwahl wahlwerbenden Gruppen im Verhältnis der Stärke dieser Gruppe in der Gemeinde bestellt. Für die Vorsitzende oder den Vorsitzenden und die weiteren Mitglieder sind Ersatzmitglieder zu bestellen.
+(3) Die Mitglieder der Wahlkommission, die nicht Kraft ihres Amts als Bürgermeisterin oder Bürgermeister Mitglieder sind, werden von der Bezirksverwaltungsbehörde (in Städten mit eigenem Statut von der Landesregierung) auf Vorschlag der bei der vorangegangenen Landwirtschaftskammerwahl wahlwerbenden Gruppen im Verhältnis der Stärke dieser Gruppe in der Gemeinde bestellt. Wenn nach dieser Berechnung zwei wahlwerbende Gruppen auf ein Mitglied den gleichen Anspruch haben, entscheidet das Los. Für die Vorsitzende oder den Vorsitzenden und die weiteren Mitglieder sind Ersatzmitglieder zu bestellen.
 (4) Die Bürgermeisterin oder der Bürgermeister (Abs. 1) oder die Bürgermeisterinnen oder Bürgermeister (Abs. 2) wird (werden) durch die Vizebürgermeisterin oder den Vizebürgermeister (die Vizebürgermeisterinnen oder Vizebürgermeister) vertreten.
 (5) Die Bildung der Wahlkommission hat spätestens vier Wochen nach erfolgter jeweiliger Feststellung des Jagdgebiets zu erfolgen. Die Tätigkeit der Wahlkommissionen endet im Zeitpunkt des ersten Zusammentretens der an ihre Stelle tretenden neu bestellten Wahlkommissionen.
 (6) Die Mitglieder der Wahlkommissionen haben vor Antritt ihres Amts in die Hand der oder des Vorsitzenden das Gelöbnis strenger Unparteilichkeit und gewissenhafter Erfüllung der mit ihrem Amt verbundenen Pflichten zu geloben.
@@ -106,13 +111,13 @@ Der Wahlkommission obliegt:
 - 5. die Durchführung der im § 20 Abs. 5, § 23 Abs. 2 und 4, § 25, § 26 Abs. 1 und 2, und § 27 angeführten Amtshandlungen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40005059","since":"2005-02-01"} -->
+<!-- {"label":"§ 12","id":"LBG40007604","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 12**
 **Wahlliste**
 (1) Zum Zwecke der Wahl des Jagdausschusses hat die Bürgermeisterin oder der Bürgermeister binnen vier Wochen nach erfolgter jeweiliger Feststellung des Jagdgebiets alle wahlberechtigten Mitglieder der Jagdgenossenschaft in einer Wahlliste zur Wahl des Jagdausschusses zu verzeichnen. In der Wahlliste ist ferner ein etwa vorliegendes Miteigentumsverhältnis und gegebenenfalls der Umstand, dass das Mitglied der Jagdgenossenschaft eine juristische Person ist, zu vermerken.
 (2) Die Wahlliste ist derart anzufertigen, dass die wahlberechtigten Mitglieder der Jagdgenossenschaft in alphabetischer Ordnung gereiht werden und neben jedem Namen die Größe der für das Wahlrecht maßgebenden Grundfläche nach Hektaren angeführt und die hienach entfallende Stimmenanzahl ersichtlich gemacht wird.
-(3) Die Stimmen sind nach dem Flächenausmaß der den einzelnen Mitgliedern der Jagdgenossenschaft gehörigen Grundstücke zu berechnen, und zwar derart, dass auf eine Grundfläche bis zu 2 ha eine Stimme, auf eine Grundfläche von mehr als 2 bis 5 ha zwei Stimmen, auf eine Grundfläche von mehr als 10 bis 15 ha sechs Stimmen und so fort bis zu 50 ha auf je weitere 5 ha zwei Stimmen mehr entfallen. Kein Mitglied der Jagdgenossenschaft kann, auch wenn die ihm gehörige Grundfläche das Ausmaß von 50 ha übersteigt, mehr als zwanzig Stimmen auf sich vereinigen. Grundstücke, auf denen die Jagd gemäß § 21 Bgld. Jagdgesetz 2004 ruht, bleiben bei der Berechnung des für die Stimmenanzahl maßgebenden Flächenausmaßes außer Betracht.
+(3) Die Stimmen sind nach dem Flächenausmaß der den einzelnen Mitgliedern der Jagdgenossenschaft gehörigen Grundstücke zu berechnen, und zwar derart, dass auf eine Grundfläche bis zu 2 ha eine Stimme, auf eine Grundfläche von mehr als 2 bis 5 ha zwei Stimmen, auf eine Grundfläche von mehr als 5 bis 10 ha vier Stimmen, auf eine Grundfläche von mehr als 10 bis 15 ha sechs Stimmen und so fort bis zu 50 ha auf je weitere 5 ha zwei Stimmen mehr entfallen. Kein Mitglied der Jagdgenossenschaft kann, auch wenn die ihm gehörige Grundfläche das Ausmaß von 50 ha übersteigt, mehr als zwanzig Stimmen auf sich vereinigen. Grundstücke, auf denen die Jagd gemäß § 21 Bgld. Jagdgesetz 2004 ruht, bleiben bei der Berechnung des für die Stimmenanzahl maßgebenden Flächenausmaßes außer Betracht.
 (4) Ist das im Bereich einer Gemeinde gelegene Genossenschaftsjagdgebiet in mehrere selbständige Genossenschaftsjagdgebiete gemäß § 16 Abs. 3 Bgld. Jagdgesetz 2004 zerlegt worden oder sind Teile dieses Genossenschaftsjagdgebiets mit einem benachbarten Genossenschaftsjagdgebiet gemäß § 16 Abs. 1 und 2 Bgld. Jagdgesetz 2004 vereinigt worden, so ist für jeden dieser Teile von der zuständigen Bürgermeisterin oder dem zuständigen Bürgermeister eine abgesonderte, den Bestimmungen der Abs. 2 und 3 entsprechende Wahlliste (Teilwahlliste) zu verfassen.
 (5) Die Teilwahllisten bei gemeinschaftlichen Genossenschaftsjagdgebieten sind unverzüglich an die Bürgermeisterin oder den Bürgermeister jener Gemeinde, deren Grundstücke den größten Teil des gemeinschaftlichen Genossenschaftsjagdgebiets bilden, weiterzuleiten. Die Bürgermeisterin oder der Bürgermeister hat die Teilwahllisten der anderen Gemeinden mit einer selbst angelegten Teilwahlliste zu einer Gesamtwahlliste, in der alle im gemeinschaftlichen Genossenschaftsjagdgebiet Wahlberechtigten enthalten sind, zu vereinigen.
 
@@ -134,7 +139,7 @@ Der Wahlkommission obliegt:
 (3) Jeder Einspruch darf sich nur auf eine einzelne Person beziehen und ist zu begründen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40005062","since":"2005-02-01"} -->
+<!-- {"label":"§ 15","id":"LBG40007605","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 15**
 **Entscheidung über Einsprüche; Abschluss der Wahlliste**
@@ -144,6 +149,7 @@ Der Wahlkommission obliegt:
 (4) Bei Städten mit eigenem Statut entscheidet über Einsprüche gegen die Wahlliste die Landesregierung.
 (5) Nach Abschluss des Einspruchsverfahrens hat die Bürgermeisterin oder der Bürgermeister die Wahlliste (Gesamtwahlliste) richtig zu stellen und abzuschließen, zu datieren, zu fertigen und mit dem Gemeindesiegel zu versehen.
 (6) An der Wahl dürfen nur Wahlberechtigte teilnehmen, deren Namen in der richtig gestellten und abgeschlossenen Wahlliste (Gesamtwahlliste) enthalten sind.
+(7) Die Bürgermeisterin oder der Bürgermeister hat auf Verlangen einer wahlwerbenden Gruppe, die sich an der Wahlwerbung beteiligen will, eine Ausfertigung der Wahlliste gegen Ersatz der Kosten auszufolgen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40005063","since":"2005-02-01"} -->
@@ -496,12 +502,12 @@ Für die Durchführung der Prüfung gilt § 42 sinngemäß.
 (5) Die Berechtigung zur Beizjagd ist nach bestandener Prüfung in der Jagdkarte zu vermerken.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40005096","since":"2005-02-01"} -->
+<!-- {"label":"§ 49","id":"LBG40007609","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 49**
 **Prüfungsgebühr**
 (1) Für die Abnahme der Prüfung gemäß § 39 hat jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 15 Euro zu entrichten.
-(2) Für die Abnahme der Prüfung gemäß § 45 hat jede Prüfungswerberin oder jeder Prüfungswerber eine Prüfungsgebühr von 40 Euro zu entrichten.
+(2) Für die Abnahme der Prüfung gemäß § 45 hat jede Prüfungswerberin oder jeder Prüfungswerber eine Prüfungsgebühr von 40,50 Euro zu entrichten.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40005097","since":"2005-02-01"} -->
@@ -566,21 +572,21 @@ Die Prüfung erstreckt sich auf die ausreichende Kenntnis
 (2) Das Ergebnis der Prüfung ist der Prüfungswerberin oder dem Prüfungswerber von der oder dem Vorsitzenden bekannt zu geben. Wurde die Prüfung nicht bestanden, so ist dieses Ergebnis der Prüfungswerberin oder dem Prüfungswerber gegenüber mündlich zu begründen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40005103","since":"2005-02-01"} -->
+<!-- {"label":"§ 56","id":"LBG40007606","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 56**
 **Zeugnis**
 (1) Jene Prüfungswerberinnen und Prüfungswerber, welche die Prüfung bestanden haben, erhalten ein nach dem Muster der Anlage 21 ausgefertigtes, von sämtlichen Mitgliedern der Prüfungskommission unterzeichnetes, mit dem Amtssiegel der Behörde, welcher die oder der Vorsitzende angehört, versehenes Zeugnis.
 (2) Über den Verlauf der Prüfung ist eine Niederschrift aufzunehmen. In der Prüfungsniederschrift sind jedenfalls der Tag der Prüfung, die Zusammensetzung der Prüfungskommission, die Personaldaten der Prüfungswerberinnen und Prüfungswerber und das Ergebnis der Prüfung festzuhalten. Die Niederschrift ist von den Mitgliedern der Prüfungskommission zu unterfertigen.
 (3) Die Prüfung darf jeweils erst nach Ablauf von drei Monaten, insgesamt aber nur zweimal wiederholt werden.
-(4) Jede Wiederholungsprüfung hat alle Prüfungsgegenstände zu umfassen.
+(4) Die Wiederholungsprüfung hat den gesamten Prüfungsstoff gemäß § 53 zu erfassen, wenn die Prüfungswerberin oder der Prüfungswerber im mündlichen Teil der Prüfung nicht entsprochen hat. Hat die Prüfungswerberin oder der Prüfungswerber nur im praktischen Teil nicht entsprochen, hat sich die Wiederholungsprüfung nur auf diesen Teil zu beschränken, wenn die Prüfung innerhalb eines Jahres wiederholt wird; andernfalls ist die gesamte Prüfung zu wiederholen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40005104","since":"2005-02-01"} -->
+<!-- {"label":"§ 57","id":"LBG40007610","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 57**
 **Prüfungsgebühr**
-Für die Abnahme der Prüfung hat jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 19 Euro zu entrichten. Die Prüfungsgebühr ist für die den Mitgliedern der Prüfungskommission zustehende Aufwandsentschädigung zu verwenden.
+Für die Abnahme der Prüfung hat jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 18,50 Euro zu entrichten. Die Prüfungsgebühr ist für die den Mitgliedern der Prüfungskommission zustehende Aufwandsentschädigung zu verwenden.
 
 ## § 58
 <!-- {"label":"§ 58","id":"LBG40005105","since":"2005-02-01"} -->
@@ -643,11 +649,11 @@ Die Prüfungswerberin und der Prüfungswerber hat bei der Prüfung ausreichende 
 (4) Das Zeugnis über die mit Erfolg abgelegte Prüfung zur Revierjägerin oder zum Revierjäger ist nach dem Muster der Anlage 22 auszufertigen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"LBG40005111","since":"2005-02-01"} -->
+<!-- {"label":"§ 64","id":"LBG40007611","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 64**
 **Prüfungsgebühr**
-Für die Abnahme der Prüfung zur Revierjägerin oder zum Revierjäger hat jede Prüfungswerberin und jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 29 Euro zu entrichten. Die Prüfungsgebühr ist für die den Mitgliedern der Prüfungskommission zustehende Aufwandsentschädigung zu verwenden.
+Für die Abnahme der Prüfung zur Revierjägerin oder zum Revierjäger hat jede Prüfungswerberin und jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 29,50 Euro zu entrichten. Die Prüfungsgebühr ist für die den Mitgliedern der Prüfungskommission zustehende Aufwandsentschädigung zu verwenden.
 
 ## § 65
 <!-- {"label":"§ 65","id":"LBG40005112","since":"2005-02-01"} -->
@@ -764,57 +770,53 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 - 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erste Hilfe.
 
 ## § 76
-<!-- {"label":"§ 76","id":"LBG40006001","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
+<!-- {"label":"§ 76","id":"LBG40007607","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **8. Abschnitt**
 **Schonvorschriften**
 **§ 76**
 **Schonzeiten**
 (1) Folgende jagdbare Tiere dürfen während der nachstehend angeführten Schonzeiten weder verfolgt noch gefangen noch erlegt werden:
-- 1. Haarwild:
-  - a) Rotwild:
-Hirsche der Klassen I, II, III vom 1. Jänner bis 31. Juli
-Schmaltiere des Rotwildes vom 1. Jänner bis 31. Mai
-Tiere und Nachwuchsstücke vom 1. Jänner bis 31. Juli
-  - b) Rehwild:
-Rehböcke der Klasse I und II vom 1. November bis 30. April
-Schmalgeißen des Rehwildes vom 1. Jänner bis 15. April
-Rehgeißen und Nachwuchsstücke vom 1. Jänner bis 31. August
-  - c) Damwild: vom 1. Jänner bis 31. August
-Schmaltiere des Damwildes vom 1. Jänner bis 31. Mai
-  - d) Muffelwild vom 1. Jänner bis 30. April
-  - e) Sikawild vom 1. Jänner bis 31. August
-  - f) Gamswild vom 1. Jänner bis 31. Juli
-  - g) Feldhase vom 1. Jänner bis 30. September
-  - h) Baum- oder Edelmarder vom 1. April bis 30. Juni
-  - i) Dachs vom 16. März bis 31. Mai
-  - j) Steppeniltis vom 16. März bis 31. Mai
-- 2. Federwild:
-  - a) Rebhuhn vom 1. Dezember bis 15. September
-  - b) Fasane:
-Fasanhahn vom 16. Jänner bis 30. September
-Fasanhenne vom 1. Jänner bis 31. Oktober
-  - c) Wachtel vom 1. Oktober bis 31. August
-  - d) Wildtruthuhn:
-Wildtruthahn vom 1. Jänner bis 30. April
-und vom 1. Juni bis 31. Oktober
-Wildtruthenne vom 1. Jänner bis 31. Oktober
-  - e) Wildtauben:
-Ringel- und Türkentaube vom 16. April bis 30. Juni
-Turteltaube vom 1. November bis 30. Juni
-  - f) Schnepfen:
-Waldschnepfe vom 1. Jänner bis 28. Feber und
-vom 16. April bis 30. September
-Bekassine vom 1. Dezember bis 15. August
-  - g) Wildgänse:
-Saatgans, Graugans, Kanadagans vom 1. Feber bis 31. Juli
-  - h) Wildenten:
-Stockente, Krickente, Knäkente,
-Pfeifente, Schnatterente, Spießente,
-Löffelente, Tafelente, Reiherente
-und Schellente vom 1. Jänner bis 15. August
-  - i) Rallen:
-Blässhuhn vom 1. Jänner bis 15. August
+| 1. | Haarwild: |
+| a) | Rotwild: |
+| Hirsche der Klassen I, II, III | vom 1. Jänner bis 31. Juli |
+| Schmaltiere des Rotwildes | vom 1. Jänner bis 31. Mai |
+| Tiere und Nachwuchsstücke | vom 1. Jänner bis 31. Juli |
+| b) | Rehwild: |
+| Rehböcke der Klasse I | vom 1. November bis 30. April |
+| Rehböcke der Klasse II | vom 1. November bis 15. April |
+| Schmalgeißen | vom 1. Jänner bis 15. April |
+| Rehgeißen und Nachwuchsstücke | vom 1. Jänner bis 31. August |
+| c) | Damwild: | vom 1. Jänner bis 31. August |
+| Schmaltiere des Damwildes | vom 1. Jänner bis 31. Mai |
+| d) | Muffelwild | vom 1. Jänner bis 30. April |
+| e) | Sikawild | vom 1. Jänner bis 31. August |
+| f) | Gamswild | vom 1. Jänner bis 31. Juli |
+| g) | Feldhase | vom 1. Jänner bis 30. September |
+| h) | Baum- oder Edelmarder | vom 1. April bis 30. Juni |
+| i) | Dachs | vom 16. März bis 31. Mai |
+| j) | Steppeniltis | vom 16. März bis 31. Mai |
+| 2. | Federwild: |
+| a) | Rebhuhn | vom 1. Dezember bis 15. September |
+| b) | Fasane: |
+| Fasanhahn | vom 16. Jänner bis 30. September |
+| Fasanhenne | vom 1. Jänner bis 31. Oktober |
+| c) | Wachtel | vom 1. Oktober bis 31. August |
+| d) | Wildtruthuhn: |
+| Wildtruthahn | vom 1. Jänner bis 30. April und vom 1. Juni bis 31. Oktober |
+| Wildtruthenne | vom 1. Jänner bis 31. Oktober |
+| e) | Wildtauben: |
+| Ringel- und Türkentaube | vom 16. April bis 30. Juni |
+| Turteltaube | vom 1. November bis 30. Juni |
+| f) | Schnepfen: |
+| Waldschnepfe | vom 1. Jänner bis 28. Feber und vom 16. April bis 30. September |
+| Bekassine | vom 1. Dezember bis 15. August |
+| g) | Wildgänse: |
+| Saatgans, Graugans, Kanadagans | vom 1. Feber bis 31. Juli |
+| h) | Wildenten: |
+| Stockente, Krickente, Knäkente, Pfeifente, Schnatterente, Spießente, Löffelente, Tafelente, Reiherente und Schellente | vom 1. Jänner bis 15. August |
+| i) | Rallen: |
+| Blässhuhn | vom 1. Jänner bis 15. August |
 (2) Für männliches Haarwild (Abs. 1 Z 1) gilt folgende Klasseneinteilung:
 - 1. Rotwild
   - a) Altersklasse I: Hirsche ab dem vollendeten 10. Lebensjahr;
@@ -982,28 +984,39 @@ Die Bezirksverwaltungsbehörde hat der Halterin oder dem Halter von Greifvögeln
 (4) Die oder der Jagdausübungsberechtigte hat zur Erstellung des Abschussplanes ausschließlich das in der Anlage 25 angeführte Muster zu verwenden und in jeder der fünf Ausfertigungen des Abschussplanes die Richtigkeit der darin enthaltenen Angaben durch eigenhändige Unterschrift zu bescheinigen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40005134","since":"2005-02-01"} -->
+<!-- {"label":"§ 87","id":"LBG40007608","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **§ 87**
 **Genehmigung des Abschussplanes**
-(1) Die Genehmigung des Abschussplanes ist in Anpassung an den gegebenen Wildstand und an den daraus zu erwartenden Zuwachs und unter Rücksichtnahme auf den für das betreffende Jagdgebiet anzustrebenden Wildstand zu erteilen. Bei den der Genehmigung zugrunde zu legenden Erwägungen sind insbesondere auch das im Jagdgebiet bestehende Geschlechterverhältnis sowie die dem Wildstand durch Wildseuchen, Naturkatastrophen oder sonstige Ursachen bereits zugefügten oder drohenden Verluste zu berücksichtigen. Anzustreben ist ein Geschlechterverhältnis 1:1.
-(2) Als kleinste Planungseinheit gilt beim Rotwild der Hegering. Zur Erreichung eines richtigen Altersklassenaufbaues dürfen bei Hirschen bei der Genehmigung des Abschussplanes in den einzelnen Klassen höchstens folgende Hundertsätze bewilligt werden:
-Altersklasse III: höchstens 50 %
-Altersklasse II: höchstens 20 %
-Altersklasse I: höchstens 30 %
-Bei der Abschussgliederung sind folgende Hundertsätze vorzusehen:
+(1) Die Genehmigung des Abschussplanes ist in Anpassung an den gegebenen Wildstand, an den daraus zu erwartenden Zuwachs und unter Rücksichtnahme auf den für das betreffende Jagdgebiet anzustrebenden Wildstand zu erteilen. Bei den der Genehmigung zugrunde zu legenden Erwägungen sind insbesondere auch das im Jagdgebiet bestehende Geschlechterverhältnis sowie die dem Wildstand durch Wildseuchen, Naturkatastrophen oder sonstige Ursachen bereits zugefügten oder drohenden Verluste zu berücksichtigen. Ist auf Grund eines forstlichen, landwirtschaftlichen oder jagdfachlichen Gutachtens eine Anpassung des Wildstandes oder ein Ausgleich des Geschlechterverhältnisses notwendig, ist dafür ein mehrjähriger Zeitraum vorzusehen. Anzustreben ist ein Geschlechterverhältnis 1:1 und ein biologisch günstiger Altersklassenaufbau.
+(2) Beim Rotwild gilt als kleinste Planungseinheit der Hegering. Auf einen allenfalls den Hegering überschreitenden Lebensraum des Rotwildes ist Bedacht zu nehmen.
+(3) Bei Vorliegen eines Geschlechterverhältnisses 1:1 und eines biologisch günstigen Altersklassenaufbaus sind bei Rotwild folgende Hundertsätze zu bewilligen:
 30 % Hirsche
 30 % Tiere
 40 % Nachwuchsstücke
-(3) Zur Erreichung eines richtigen Altersklassenaufbaues beim Rehwild sind bei der Genehmigung des Abschussplanes in den einzelnen Klassen folgende Hundertsätze einzuhalten:
-Altersklasse II: mindestens 40 %
-Altersklasse I: höchstens 60 %
-Bei der Abschussgliederung sind folgende Hundertsätze vorzusehen:
+Die Aufteilung der Hirsche in Altersklassen hat folgendermaßen zu erfolgen:
+Altersklasse III: 50 %
+Altersklasse II: 20 %
+Altersklasse I: 30 %
+Rundungen auf ganze Stücke sind vorzunehmen.
+(4) Sind beim Rotwild die Voraussetzungen gemäß Abs. 3 nicht gegeben, so ist zur Herstellung eines ausgeglichenen Geschlechterverhältnisses der Ab- oder Zuschlag für den aus dem jeweiligen Tierbestand errechneten Abschuss zu ermitteln. Um diese Stückzahl ist der Abschuss bei den Hirschen zu vermindern und bei den Tieren zu erhöhen oder nur bei den Tieren zu erhöhen.
+- 1. Bei Zielvorgaben, welche den Bestand vermehren sollen, ist der aus dem Tierbestand errechnete Abschuss dem Geschlechterverhältnis entsprechend zu vermindern.
+- 2. Bei Zielvorgaben, welche den Hirschbestand an den Tierbestand angleichen, ist der jährliche Hirschabschuss in jenem Ausmaß zu verringern, welcher aus der Differenz der beiden Geschlechter geteilt durch den Ausgleichszeitraum resultiert.
+- 3. Bei Zielvorgaben, welche einen Ausgleich des Geschlechterverhältnisses bei gleich bleibendem Bestand anstreben, ist der jährliche Hirschabschuss in jenem Ausmaß zu verringern, welcher aus der halben Differenz der beiden Geschlechter geteilt durch den Ausgleichszeitraum resultiert. Der Tierabschuss ist um dieses Ausmaß zu vermehren.
+- 4. Bei Zielvorgaben, welche eine allgemeine Bestandesreduktion anstreben, ist der aus dem Tierbestand errechnete Abschuss im notwendigen Ausmaß bei den Tieren zu vermehren.
+(5) Zur Herstellung einer Abs. 3 entsprechenden Altersklassenstruktur bei den Hirschen ist der aus dem Tierbestand errechnete Abschuss in jener Altersklasse zu vermindern oder ersatzlos zu streichen, in welcher Defizite im Bestand auftreten.
+(6) Beim Rehwild sind bei ausgeglichenem Geschlechterverhältnis folgende Hundertsätze zu bewilligen:
 33 % Böcke
 33 % Geißen
 34 % Nachwuchsstücke
-(4) Die Bezirksverwaltungsbehörde hat je eine mit der Genehmigungsklausel versehene Ausfertigung des Abschussplanes an die Verpächterin oder den Verpächter, die zur Jagdausübung berechtigte Person, den Landesjagdverband und die Hegeringleiterin oder den Hegeringleiter zuzustellen.
-(5) Die oder der Jagdausübungsberechtigte hat die genehmigten Abschusspläne in dem Jagdjahr, für das sie gültig sind, und im darauf folgenden Jagdjahr aufzubewahren und auf Verlangen der Bezirksverwaltungsbehörde zur Einsichtnahme vorzulegen.
+Rundungen auf ganze Stücke sind vorzunehmen.
+Die Aufteilung der Rehböcke in Altersklassen hat folgendermaßen zu erfolgen:
+Altersklasse II: mindestens 40 %
+Altersklasse I: höchstens 60 %
+Sind beim Rehwild diese Voraussetzungen nicht gegeben, so ist zur Herstellung eines ausgeglichenen Geschlechterverhältnisses jener Ab- oder Zuschlag für den aus dem jeweiligen Geißenbestand errechneten Abschuss zu ermitteln. Um diese Stückzahl ist der Abschuss beim männlichen Geschlecht zu vermindern und beim weiblichen Geschlecht zu vermehren oder nur beim weiblichen Geschlecht zu vermehren.
+(7) Für Damwild sind die Bestimmungen wie bei Rotwild, bei Muffelwild wie bei Rehwild sinngemäß anzuwenden.
+(8) Die Bezirksverwaltungsbehörde hat je eine mit der Genehmigungsklausel versehene Ausfertigung des Abschussplanes an die Verpächterin oder den Verpächter, die zur Jagdausübung berechtigte Person, den Landesjagdverband und die Hegeringleiterin oder den Hegeringleiter zuzustellen.
+(9) Die oder der Jagdausübungsberechtigte hat die genehmigten Abschusspläne in dem Jagdjahr, für das sie gültig sind, und im darauf folgenden Jagdjahr aufzubewahren und auf Verlangen der Bezirksverwaltungsbehörde zur Einsichtnahme vorzulegen.
 
 ## § 88
 <!-- {"label":"§ 88","id":"LBG40005135","since":"2005-02-01"} -->
@@ -1125,111 +1138,187 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 (2) Die Tafeln sind gut sichtbar, nicht höher als 3 m über dem Boden anzubringen. Es ist vorzusorgen, dass sie durch Gras, Äste und Unterwuchs nicht verdeckt werden.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40005146","since":"2005-02-01"} -->
+<!-- {"label":"§ 99","id":"LBG40007612","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **14. Abschnitt**
 **Ermittlung von Wildschäden im Wald**
 **§ 99**
-**Schäden an Hochwaldpflanzen; Arten der Schäden**
-(1) Bei der Ermittlung von Wildschäden im Wald ist zunächst festzustellen, ob Verbiss-, Schäl- oder Fegeschäden vorliegen und ob Einzelstammschädigung oder Bestandesschädigung eingetreten ist.
-(2) Eine Bestandesschädigung liegt vor, wenn durch Wildschäden die Stabilität eines Bestandes wesentlich vermindert wurde. Alle anderen Schäden sind als Einzelstammschäden anzusehen.
-(3) Eine wesentliche Verminderung der Stabilität eines Bestandes ist jedenfalls anzunehmen, wenn ein Absinken der Bestockung unterhalb von 0,7 der Normalbestockung zu erwarten ist.
+**Bewertungsmethoden; Arten der Schäden**
+(1) Für die Ermittlung von Wildschäden im Wald sind nachfolgende Bewertungsmethoden anzuwenden:
+Wildschäden sind
+- 1. im Hochwald und an Kernwüchsen im Mittelwald gemäß §§ 100 bis 104,
+- 2. auf Flächen gemäß § 115 Bgld. Jagdgesetz 2004 gemäß § 105 zu bewerten.
+(2) Wildschäden an zum forstlichen Bewuchs gehörenden, aber forstwirtschaftlich nicht zur Nutzung bestimmten Sträuchern oder Bäumen des Nebenbestandes, sind nicht zu bewerten.
+(3) Bei der Ermittlung von Wildschäden im Wald ist zunächst festzustellen, ob
+- 1. Verbiss-, Schäl- oder Fegeschäden vorliegen und
+- 2. eine Einzelpflanzen- oder Einzelstammschädigung oder eine Bestandesschädigung eingetreten ist.
+(4) Eine Bestandesschädigung liegt vor, wenn eine Verminderung der Bestandesstabilität, zB durch Ausfall von Mischbaumarten oder eine Verminderung der Pflanzenanzahl oder Stammzahl unterhalb 70 % der in den §§ 101 und 103 angegebenen maximal notwendigen Pflanzenanzahl beziehungsweise maximal zu bewertenden Stammzahl, zu erwarten ist.
+(5) Kann die Bestandesschädigung (Abs. 4) durch forstliche Maßnahmen verhindert werden und werden diese forstlichen Maßnahmen als Teil der Wildschadensentschädigung bewertet, so ist keine Bestandesschädigung eingetreten.
+(6) Alle sonstigen Schäden sind als Einzelpflanzen- bzw. Einzelstammschädigungen anzusehen.
+
+## § 99a
+<!-- {"label":"§ 99a","id":"LBG40007621","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**§ 99a**
+**Grundsätze der Schadensaufnahme und Schadensbewertung**
+(1) Eine Vollaufnahme ist durchzuführen:
+- 1. bei Verbiss- und Fegeschäden auf einer Beurteilungsfläche bis zu 1 000 m²,
+- 2. bei Schälschäden auf einer Beurteilungsfläche bis zu 5 000 m².
+(2) Bei allen das Ausmaß nach Abs. 1 übersteigenden Schadensflächen kann eine Stichprobenaufnahme erfolgen.
+(3) Bei der Stichprobenerhebung beträgt:
+- 1. das Mindestausmaß einer Probefläche 100 m² und
+- 2. die Anzahl der beprobten Flächen mindestens vier Probeflächen pro Hektar. Für jede Schadensfläche sind mindestens acht Probeflächen anzulegen. Die Mittelpunkte oder die Eckpunkte der Probeflächen sind dauerhaft zu kennzeichnen.
+(4) Bei sehr ungleichmäßiger Schadensverteilung auf der Schadensfläche sind Teilflächen mit annähernd gleichartigem Schadbild auszuscheiden. Für diese sind jeweils die Stichprobenergebnisse hochzurechnen.
+(5) Sind der Bewertung von Wildschäden nach dieser Verordnung die Entgelte für Lieferungen (zB Preise für Forstpflanzen oder Holz) oder sonstige Leistungen (zB Fremdarbeiten) zugrunde zu legen, ist die auf das Entgelt entfallende Umsatzsteuer
+- 1. unberücksichtigt zu lassen, wenn der Geschädigte mit dem betroffenen land- und forstwirtschaftlichen Betrieb umsatzsteuerrechtlich der Regelbesteuerung unterliegt,
+- 2. in allen übrigen Fällen, insbesondere bei land- und forstwirtschaftlicher Umsatzsteuerpauschalierung, als Bestandteil des Entgeltes mitzuberücksichtigen.
+(6) Grundsätzlich sind bei der Bewertung von Wildschäden nach dieser Verordnung jene Arbeitskosten zu unterstellen, die bei Einsatz ortsüblicher familienfremder Arbeitskräfte anfallen.
+(7) Die Bewertung von Einzelpflanzen bzw. Einzelstammschädigungen hat nach den §§ 100 bis 105 zu erfolgen.
+(8) Bei einer Bestandesschädigung ist zu dem nach Abs. 7 ermittelten Schaden, mit Ausnahme der nach § 101 Abs. 7 hinzuzuzählenden Kosten, ein Zuschlag von 40 % zuzurechnen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"LBG40005147","since":"2005-02-01"} -->
+<!-- {"label":"§ 100","id":"LBG40007613","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
-Verbissschäden
-§ 100. (1) Verbissschäden sind die durch das Abäsen der Höhentriebe oder Seitentriebe an Pflanzen des forstlichen Bewuchses verursachten Schäden. Als Abäsen des Triebes gilt bereits das Abäsen seiner Leitknospe.
+**§ 100**
+**Verbissschäden**
+(1) Verbissschäden sind die durch das Abäsen der Höhentriebe oder Seitentriebe an Pflanzen des forstlichen Bewuchses verursachten Schäden. Als Abäsen des Triebes gilt bereits das Abäsen seiner Leitknospe.
 (2) Bei Verbissschäden ist zu erheben:
-- 1. die gesamte Pflanzenanzahl;
-- 2. die Anzahl der verbissenen Pflanzen je Baumart und der Schädigungsgrad;
+- 1. die Anzahl der verbissenen Pflanzen je Baumart und der Schädigungsgrad;
+- 2. die gesamte Pflanzenanzahl, bei Mischbeständen die Flächenanteile der jeweiligen Baumarten in Zehntel;
 - 3. das Ausmaß der Schadensfläche;
 - 4. die Standortsgüte;
-- 5. das Alter der Pflanzen;
-- 6. die bisher durchgeführten Pflege- und Schutzmaßnahmen und deren Kosten;
-- 7. die schadensbedingt erforderlichen Maßnahmen und deren Kosten;
-- 8. der Zeitlohnindex.
-(3) Folgende Schädigungsgrade sind zu unterscheiden:
-- 1. Schädigungsgrad „schwach“: Leittrieb einschließlich Wipfelknospe ist vorhanden, aber mehr als 90 % der diesjährigen Seitentriebe sind verbissen;
-- 2. Schädigungsgrad „mittel“: Wipfelknospe fehlt;
-- 3. Schädigungsgrad „stark“: Wipfelknospe sowie mehr als 30 % der diesjährigen Seitentriebe sind verbissen; bei vier- und mehrjährigen Pflanzen fehlen außer dem Leittrieb mehr als 60 % der diesjährigen Seitentriebe der beiden obersten Quirle, bei Laubbaumarten 60 % aller Seitentriebe;
-- 4. Schädigungsgrad „sehr stark“: Verlust der Wipfelknospe und von mehr als 90 % aller diesjährigen Seitentriebe. In diesen Schädigungsgrad sind auch alle jene Pflanzen einzuordnen, für welche der Verbiss zum Ausfall oder zu einem solchen Kümmern führt, dass der Wachstumsanschluss an schwächer verbissene oder unverbissene Pflanzen nicht mehr erreicht werden kann.
-(4) Die Standortsgüte wird mit den Stufen „schlecht“, „mittel“ und „gut“ festgelegt. Zu ihrer Ermittlung ist die Oberhöhe mittelalter oder hiebsreifer Nachbarbestände als Richtwert heranzuziehen. Hiebei ist die Tabelle Anlage 28 anzuwenden. Als Oberhöhe gilt in einem gleichaltrigen Bestand die Mittelhöhe der vorherrschenden Bäume.
-(5) Der Zeitlohnindex resultiert aus der Teilung des Zeitlohnes in Euro, multipliziert mit 13,76, für Forstfacharbeiterinnen und Forstfacharbeiter mit Prüfung laut Mantelvertrag für Forstfacharbeiterinnen und Forstfacharbeiter in der Privatwirtschaft durch den Wert 50.
+- 5. das Wuchsalter der Pflanzen;
+- 6. der Zeitlohnindex;
+- 7. bei stark geschädigten Pflanzen die bisher durchgeführten Pflege- und Schutzmaßnahmen und deren Kosten;
+- 8. wenn eine Nachbesserung möglich ist, die Kosten der Nachbesserung, wenn eine Nachbesserung nicht möglich ist, der Jetztwert der vergangenen Aufforstungskosten.
+(3) Die gesamte Pflanzenanzahl pro ha ist die Summe aller geschädigten und ungeschädigten Pflanzen dividiert durch die Gesamtfläche des geschädigten Bestandes in ha.
+(4) Folgende Schädigungsgrade sind zu unterscheiden:
+- 1. Bei Nadelhölzern und Laubhölzern mit ausgeprägtem Leittrieb (alle außer Buche, Hainbuche, Eiche, Ulme und Linde):
+| Schädigungsgrad | Wipfelknospe und/oder Teil des Leittriebes | Verbiss der Seitentriebe |
+| I (schwach) | nicht verbissen | mehr als 90 % |
+| II (mittel) | fehlen | bis 90 % |
+| III (stark = Totalschaden) | fehlen | mehr als 90 % |
+Bei vier- und mehrjährigen Nadelbaumpflanzen ist die Einschätzung der Seitentriebverluste auf die obersten 3 Quirl zu beschränken.
+- 2. Bei Buche, Hainbuche, Eiche, Ulme und Linde:
+| Schädigungsgrad | Verbiss der Seitentriebe in der oberen Kronenhälfte |
+| I (schwach) | 30 bis 60 % |
+| II (mittel) | mehr als 60 bis 90 % |
+| III (stark = Totalschaden) | mehr als 90 % |
+Als Totalschaden im Sinne der Z 1 und 2 gilt weiters, wenn die geschädigte Pflanze den Wachstumsanschluss an schwach oder nicht verbissene Pflanzen nicht mehr erreichen kann.
+(5) Die Standortsgüte wird mit den Stufen „schlecht“, „mittel“ und „gut“ festgelegt. Zu ihrer Ermittlung sind vergleichbare Nachbarbestände heranzuziehen. Bei 40-jährigen und älteren Beständen von Fichten ist die Standortsgüte in Abhängigkeit von Alter und Oberhöhe aus der Tabelle Anlage 28 zu bestimmen. Als Oberhöhe gilt in einem gleichaltrigen Bestand die Mittelhöhe der vorherrschenden Bäume. Bei Beständen von Fichten die jünger als 40 Jahre sind, ist die Standortsgüte anhand des fünfjährigen Höhenzuwachses oberhalb der Brusthöhe herrschender Bäume aus der Tabelle Anlage 29 zu ermitteln. Sind vergleichbare Fichtenbestände nicht vorhanden, ist die Standortsgüte gutachtlich festzulegen.
+(6) Das Wuchsalter der Pflanzen ist gleich der Zahl der Jahre seit der Bestandesbegründung. Bei Naturverjüngungen ist ein wirtschaftliches Alter anzunehmen, das dem Alter einer vergleichbaren Kultur entspricht. Naturverjüngungen mit einem Alter von weniger als vier Jahren sind einer einjährigen Kultur gleichzuhalten. Bei annähernd gleichaltrigen Beständen ist mit einem mittleren Wuchsalter des Bestandes zu rechnen, bei besonders ungleichaltrigen Beständen können Altersgruppen gebildet werden.
+(7) Der Zeitlohnindex resultiert aus der Division des aktuellen Zeitlohnes in Euro für Forstfacharbeiter in der Privatwirtschaft durch den Betrag von 10 Euro.
 
 ## § 101
-<!-- {"label":"§ 101","id":"LBG40005148","since":"2005-02-01"} -->
+<!-- {"label":"§ 101","id":"LBG40007614","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
-Bewertung der Verbissschäden
-§ 101. (1) Sind noch 90 % der Hauptbaumarten in normal notwendiger Pflanzenanzahl annähernd gleichmäßig über die Fläche verteilt unbeschädigt geblieben, so ist ein Schaden nicht anzunehmen. Dies gilt nicht für erwünschte Mischbaumarten. Überschreitet die Zahl der geschädigten Pflanzen die nach waldbaulichen Grundsätzen normal notwendige Pflanzenanzahl, dann ist dieser Überschuss bei der Bewertung nicht zu berücksichtigen. Die nach waldbaulichen Grundsätzen normal notwendige Pflanzenanzahl für 1 ha beträgt bei den Baumarten Fichte, Tanne und Lärche 3000 Stück; bei Kiefer, Buche und Eiche 4000 Stück. Diese Stückzahlen gelten nur für Hochwald. Schäden im Niederwald und an forstlichen Spezialkulturen sind nach den Regeln der Waldwertrechnung zu ermitteln.
-(2) Bei Schädigungsgrad „schwach“, „mittel“ und „stark“ ist der Schaden wie folgt zu berechnen:
-Grundwert laut Tabelle Anlage 29 x Anzahl der geschädigten Pflanzen x Zeitlohnindex.
-(3) Bei Schädigungsgrad „sehr stark“ ist der Schaden wie folgt zu berechnen:
-Grundwert laut Tabelle Anlage 30 x Anzahl der geschädigten Pflanzen x Zeitlohnindex.
-(4) Bei Ausfall von Mischbaumarten oder Stabilisierungsbaumarten sind die nach Abs. 1 und 2 errechneten Werte mit folgenden Faktoren zu vervielfachen:
-- 1. in Nadelwaldgebieten:
-  - a) Fichte 1,0,
-  - b) Tanne 2,0,
-  - c) Lärche 1,5,
-  - d) Kiefer 1,5,
-  - e) Eiche, Rotbuche, Esche, Ahorn, Wildkirsche, Ulme 2,0,
-  - f) die übrigen Laubbaumarten 1,5.
-- 2. in Laubwaldgebieten:
-  - a) Laubbäume 1,0,
-  - b) Fichte 1,5,
-  - c) Tanne 2,0,
-  - d) Lärche 1,5,
-  - e) Kiefer 1,5.
-(5) Den nach Abs. 2 und 3 ermittelten Werten sind bei Vorliegen der Schädigungsgrade „schwach“, „mittel“ und „stark“ die schädigungsbedingten Pflege- und Schutzmaßnahmen hinzuzuzählen; schädigungsbedingte Pflege- und Schutzmaßnahmen, die schon einmal entschädigt wurden, sind dabei nicht zu berücksichtigen. Im Falle eines Totalschadens (Schädigungsgrad „sehr stark“) sind die gesamten bis zum Bewertungstag für Pflege und Schutz der geschädigten Pflanzen getätigten Aufwendungen und bei erforderlicher Nachbesserung die Nachbesserungskosten und, wenn die Nachbesserung nicht mehr aussichtsreich ist, der Jetztwert der auf die geschädigten Pflanzen entfallenden Aufforstungskosten, zuzuzählen.
-(6) Wird eine geschädigte Pflanze nach dem Schädigungsgrad „sehr stark“ bewertet, so sind bei der Schadensbemessung jene Werte abzuziehen, die für diese Pflanze in Vorjahren für einen Verbissschaden bereits ersetzt wurden.
+**§ 101**
+**Bewertung der Verbissschäden**
+(1) Der Schaden ist mit Null zu bewerten, wenn noch 90 % der Zielbestockung in nach waldbaulichen Grundsätzen maximal notwendiger Pflanzenzahl (Abs. 3), annähernd gleichmäßig über die Fläche verteilt, unbeschädigt geblieben sind. Bei Mischbeständen ist dabei von den Flächenanteilen der jeweiligen Baumarten auszugehen.
+(2) Der Bewertung sowie der Bestimmung der tatsächlich vorhandenen Pflanzenanzahl sind nur jene Pflanzen zugrunde zu legen, die mindestens ein Drittel der Oberhöhe der jeweiligen Baumart des Verjüngungsbestandes erreicht haben.
+(3) Die nach waldbaulichen Grundsätzen maximal notwendige Pflanzenanzahl je Hektar beträgt bei:
+- 1. Fichte und Tanne 2 500;
+- 2. Lärche und Douglasie 2 000;
+- 3. Kiefer und Laubholz 4 000.
+(4) Bei anderen Baumarten ist die maximal notwendige Pflanzenanzahl nach forstfachlichen Gesichtspunkten gutachtlich festzulegen.
+(5) Bei Überbestockung (höhere Pflanzenanzahl als die nach waldbaulichen Grundsätzen maximal notwendige) sind lineare Reduktionsfaktoren für die Pflanzen aller Schädigungsgrade in Anwendung zu bringen. Diese Reduktionsfaktoren ergeben sich für die einzelnen Baumarten aus der Division der maximal notwendigen Pflanzenanzahl durch die tatsächlich vorhandene. Bei Mischbeständen sind dabei die Flächenanteile der jeweiligen Baumarten zu berücksichtigen.
+(6) Die Schadenshöhe ist für die jeweiligen Schädigungsgrade durch Multiplikation des Grundwertes laut Tabellen der Anlagen 30 bis 32 mit der Anzahl der geschädigten Pflanzen sowie mit dem Zeitlohnindex zu ermitteln. Bei überbestockten Beständen sind die Schadensbeträge für die einzelnen Schädigungsgrade mit dem Reduktionsfaktor gemäß Abs. 4 zu reduzieren.
+(7) Bei Verbiss von Mischbaumarten mit dem Schädigungsgrad III (§ 100 Abs. 4) sind die nach Abs. 5 ermittelten Werte mit folgenden
+Faktoren zu vervielfachen:
+Fichte, Kiefer: 1,0
+Lärche, Douglasie, Buche, Ahorn, Esche,
+Erle, Vogelkirsche, Hainbuche: 1,5
+Tanne, Eiche, Ulme, Wildbirne, Wildapfel,
+Elsbeere, Eberesche, Speierling, Mehlbeere: 2,0
+Als Mischbaumart gilt eine Baumart, wenn ihr Anteil an der tatsächlichen Bestockung kleiner gleich 20 % ist.
+(8) Im Falle eines Totalschadens (Schädigungsgrad „stark“) sind die gesamten bis zum Bewertungstag für Pflege und Schutz der geschädigten Pflanzen getätigten Aufwendungen und bei erforderlicher Nachbesserung die Nachbesserungskosten, wenn die Nachbesserung nicht mehr aussichtsreich ist, der Jetztwert der auf die geschädigten Pflanzen entfallenden Aufforstungskosten zuzuzählen.
+(9) Wird eine geschädigte Pflanze nach dem Schädigungsgrad „stark“ bewertet, so ist diese dauerhaft zu markieren und bei Verbissschadensbewertungen in Folgejahren nicht mehr zu berücksichtigen.
+
+## § 101a
+<!-- {"label":"§ 101a","id":"LBG40007620","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**§ 101a**
+**Schadenersatz wegen ausbleibender Naturverjüngung**
+(1) Ein Naturverjüngungsbestand ist dann gegeben, wenn er das Hiebsunreifealter gemäß Forstgesetz 1975, BGBl. Nr. 440, in der Fassung des Gesetzes BGBl. I Nr. 87/2005, überschritten hat.
+(2) Die ausbleibende Naturverjüngung in Naturverjüngungsbeständen ist mittels geeigneter Kontrollzäune nachzuweisen. Kontrollzäune sind dann geeignet, wenn
+- 1. sie ein Mindestausmaß von 9 m² aufweisen,
+- 2. die dafür ausgewählte Fläche hinsichtlich der Verjüngungsbedingungen der Beurteilungsfläche entspricht und
+- 3. pro angefangene 10 ha Beurteilungsfläche mindestens ein Kontrollzaun vorhanden ist.
+(3) Ein Schadenersatzanspruch gebührt dann, wenn sich innerhalb des Kontrollzaunes eine Verjüngung eingestellt hat, die außerhalb des Zaunes eine bei wildschadensfreiem Wachstum ausreichende Verjüngung für die Schadensfläche erwarten ließe.
+(4) Die Schadenshöhe für die Schadensfläche ist in Abhängigkeit von der Standortsgüte (Tabelle Anlage 28 oder Tabelle Anlage 29) durch Multiplikation des Grundwertes laut Tabelle Anlage 33 mit dem Zeitlohnindex sowie mit der Schadensfläche in Hektar zu ermitteln.
+(5) Die Abgeltung eines Wildschadens wegen Ausbleiben der Naturverjüngung auf derselben Schadensfläche kann pro Vegetationsperiode nur einmal geltend gemacht werden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"LBG40005149","since":"2005-02-01"} -->
+<!-- {"label":"§ 102","id":"LBG40007615","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
-Schälschäden
-§ 102. Schälschäden sind die durch Abreißen der Rinde und Bloßlegen des Holzes oder Bastes an Stämmen oder Wurzeln des forstlichen Bewuchses verursachten Schäden. Nicht als Schälschäden gelten Kratzwunden bis zu 1 cm Breite, durch die das Holz nicht freigelegt wurde.
+**§ 102**
+**Schälschäden**
+(1) Schälschäden sind die durch Abreißen der Rinde und Bloßlegen des Holzes oder Bastes an Stämmen oder Wurzeln des forstlichen Bewuchses verursachten Schäden. Nicht als Schälschäden gelten Kratzwunden bis zu 1 cm Breite, durch die das Holz nicht freigelegt wurde.
+(2) Hat die geschädigte Pflanze zur Zeit der Verursachung des Schälschadens das Alter von 15 Jahren noch nicht erreicht, ist der Schälschaden wie ein Fegeschaden zu bewerten.
+(3) In allen anderen Fällen ist der Schaden nach § 103 zu bewerten.
 
 ## § 103
-<!-- {"label":"§ 103","id":"LBG40005150","since":"2005-02-01"} -->
+<!-- {"label":"§ 103","id":"LBG40007616","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
-Einstufung der Schälschäden
-§ 103.
-(1) Folgende Schälschäden sind zu unterscheiden:
-- 1. Schälgrad I liegt vor, wenn
-  - a) ein Schälschaden nur im Wurzelbereich des geschädigten Baumes verursacht wurde oder
-  - b) ein Schälschaden am Stamm des geschädigten Baumes verursacht wurde und die Breite des in der Schälwunde bloßgelegten Holzes oder Bastes 10 % des Stammdurchmessers nicht übersteigt.
-- 2. Schälgrad II liegt vor, wenn
-  - a) Schälschäden sowohl im Wurzelbereich als auch im Stamm des geschädigten Baumes verursacht wurden und Schälgrad
-III nicht erreicht ist oder
-  - b) ein Schälschaden am Stamm des geschädigten Baumes verursacht wurde und die Breite des in der Schälwunde bloßgelegten Holzes oder Bastes ein Drittel des Stammdurchmessers nicht übersteigt.
-- 3. Schälgrad III liegt vor, wenn ein Schälschaden am Stamm des geschädigten Baumes verursacht wurde und die Breite des in der Schälwunde bloßgelegten Holzes oder Bastes ein Drittel des Stammdurchmessers übersteigt.
-(2) Schälschäden im Wurzelbereich sind ab dem Alter von 70 Jahren des geschädigten Baumes bei der Einstufung in den zutreffenden Schälgrad nicht mehr zu berücksichtigen. Ebenso sind Schälschäden an Bäumen mit augenscheinlich anderen Schädigungen, wie Rindenbeschädigung durch Holzrückungen oder Steinschlag, Rotfäule und dergleichen, nicht zu berücksichtigen.
-(3) Für die Einstufung in den zutreffenden Schälgrad sind maßgebend:
-- 1. der in der Mitte des geschädigten Stammabschnittes ohne Schälschäden anzunehmende Stammdurchmesser,
-- 2. die größte Breite des in der Schälwunde bloßgelegten Holzes,
-- 3. bei an derselben Stammseite übereinander befindlichen Schälwunden die bei gedachter Verbindung zu einer einzigen Schälwunde anzunehmende größte Breite des bloßgelegten Holzes,
-- 4. bei an verschiedenen Stammseiten befindlichen Schälwunden die größte Gesamtbreite des in ihnen bloßgelegten Holzes.
-(4) Die Breite des in der Schälwunde bloßgelegten Holzes ist rechtwinkelig zur Stammachse zu messen.
+**§ 103**
+**Erhebung, Einstufung und Bewertung von Schälschäden**
+(1) Es sind zu erheben:
+- 1. das Wuchsalter;
+- 2. die Standortsgüte;
+- 3. die Stammzahl je Hektar und die Fläche des zu bewertenden Bestandes oder Bestandesteiles; bei Nadel-Laub-Mischbeständen die Flächenanteile von Nadelholz und Laubholz in Zehntel;
+- 4. die Baumzahl je Schädigungsgrad nach ausscheidendem Bestand und Endbestand getrennt; beim ausscheidenden Bestand genügt die Unterscheidung, ob ungeschädigt oder geschädigt (keine Bestimmung des Schädigungsgrades);
+- 5. der Blochholzerlös für Fichte, Güteklasse B, Stärkeklasse 2b frei Forststraße als Durchschnittswert der letzten fünf Jahre.
+(2) Das Wuchsalter ist das tatsächliche Alter des Baumes. Dieses ist
+- 1. aus vorhandenen Unterlagen (Forsteinrichtung) oder
+- 2. mittels Zuwachsbohrer (Anzahl der gezählten Jahrringe zuzüglich des Wuchsalters bis zur Bohrhöhe) oder
+- 3. durch Zählung der Jahrringe an vergleichbaren Stockabschnitten
+zu ermitteln.
+(3) Hinsichtlich der Standortsgüte werden die Stufen schlecht, mittel und gut unterschieden.
+Bei 40-jährigen und älteren Beständen ist die Standortsgüte in Abhängigkeit von Alter und Oberhöhe aus der Tabelle Anlage 28 zu bestimmen.
+Als Oberhöhe gilt in einem gleichaltrigen Bestand die Mittelhöhe der vorherrschenden Bäume.
+Bei Beständen von Fichte, die jünger als 40 Jahre sind, ist die Standortsgüte anhand des fünfjährigen Höhenzuwachses oberhalb der Brusthöhe vorherrschender Bäume aus der Tabelle Anlage 29 zu ermitteln. Bei anderen Baumarten ist die Standortsgüte gutachtlich zu ermitteln.
+(4) Die Stammzahl je Hektar ergibt sich aus der Division der Stammzahl auf der Schadensfläche durch das Flächenausmaß in Hektar. Die maximal zu bewertende Stammzahl je Hektar ist für Nadelholz der Tabelle Anlage 34 und für Laubholz der Tabelle Anlage 35 zu entnehmen.
+(5) Jeder geschädigte Baum ist nach forstfachlichen Gesichtspunkten gutachtlich entweder dem Endbestand oder dem ausscheidenden Bestand zuzuordnen. Im Endbestand ist von folgender Stammzahl je Hektar in ausreichender räumlicher Verteilung auszugehen:
+Nadelholz: 600
+Laubholz: 300.
+Die Bestimmung des Schädigungsgrades richtet sich nach der maximalen Schälwundenbreite. Bei mehreren Schälwunden sind die Ausmaße der Schälwundenbreiten zu addieren, wobei überlappende Bereiche nicht addiert werden.
+Beim Nadelholz werden beim Endbestand folgende Schädigungsgradeunterschieden:
+schwach: Breite bis 5 cm
+mittel: Breite über 5 cm bis zum halben Stammumfang
+stark: Breite größer als der halbe Stammumfang
+Beim Laubholz werden beim Endbestand folgende Schädigungsgrade unterschieden:
+schwach: Breite bis 5 cm
+stark: Breite über 5 cm
+(6) Bei Nadel-Laub-Mischbeständen sind bei der
+- 1. maximal zu bewertenden Stammzahl je Hektar (Abs. 4),
+- 2. Bestimmung von Endbestand und ausscheidendem Bestand (Abs. 5) sowie
+- 3. Berücksichtigung einer Bestockung (Abs. 7)
+die Flächenanteile des Nadelholzes bzw. des Laubholzes zu berücksichtigen.
+(7) Je nach Höhe des Blochholzerlöses für Fichte, Güteklasse B, Stärkeklasse 2b und der Standortsgüte erfolgt die Bewertung der Schälschäden mit Hilfe der Tabellen der Anlagen 36 bis 41. Liegt eine Überbestockung vor (tatsächliche Stammzahl je Hektar größer als die maximal zu bewertende Stammzahl je Hektar), ist der Schadenswert des ausscheidenden Bestandes mit einem Faktor zu reduzieren, der sich aus der Division der maximal zu bewertenden Stämme je Hektar durch die tatsächliche Stammzahl je Hektar errechnet.
+(8) Treten neue Schälschäden auf bereits geschälten Stämmen des Endbestandes auf, ist der neue Schaden dann zu bewerten, wenn der alte Schaden einen geringeren Schälgrad als den Schälgrad „stark“ aufweist. Bei der Bestimmung des Schälgrades eines bereits geschälten Stammes ist der alte Schaden mit zu berücksichtigen. Bei der Bewertung des neuen Schadens ist der Tabellenwert des alten Schadens in Abzug zu bringen.
 
 ## § 104
-<!-- {"label":"§ 104","id":"LBG40005151","since":"2005-02-01"} -->
+<!-- {"label":"§ 104","id":"LBG40007617","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
-Bewertung der Schälschäden
-§ 104. (1) Hat die geschädigte Pflanze zur Zeit der Verursachung des Schälschadens das Alter von 20 Jahren noch nicht überschritten, ist der Schälschaden wie ein Verbissschaden im Schädigungsgrad „sehr stark“ (Tabelle Anlage 30) zu bewerten.
-(2) In allen anderen Fällen ist der Schaden nach den folgenden Absätzen zu bewerten.
-(3) Festzustellen sind für jede Schadensfläche oder Teilfläche die Standortsgüte nach Tabelle Anlage 31 und Anlage 32 und die tatsächliche Anzahl der geschädigten Bäume, aufgeteilt nach Schälgrad, Altersklasse und Baumart.
-(4) Ist die Stammzahl geringer oder höher als die in den Tabellen Anlagen 33 und 34 genannte, so ist die Anzahl der geschädigten Stämme mit einem Faktor zu multiplizieren, der sich aus dem Verhältnis der Normstammzahl zur tatsächlichen Stammzahl ergibt. Die tatsächliche Stammzahl ist aber keinesfalls geringer als mit 60 % der Normstammzahl (N) in Rechnung zu stellen.
-(5) Der verursachte Ertragsausfall ist zu bewerten:
-- 1. durch Vervielfachung der Anzahl der geschädigten und der Bewertung zugrunde liegenden Bäume gesondert nach Baumarten, Altersklassen und Schälschäden mit den nach Tabellen Anlage 33 und Anlage 34 jeweils zutreffenden Faktoren und Bildung der Gesamtsumme für jede Baumart und
-- 2. durch Vervielfachen jeder nach Z 1 gebildeten Gesamtsumme mit dem für die jeweilige Baumart nach Abs. 6 ermittelten Stockzins und durch anschließende Bildung der Gesamtsumme, die den auf der Fläche verursachten Ertragsausfall in Euro ergibt.
-(6) Als Stockzins ist für jede betroffene Baumart der örtlich erzielbare Holzpreis je Festmeter in Rinde für zum Sägeverschnitt bestimmtes Blochholz der Güteklasse B und der Stärkeklasse 3 a frei Abfuhrstraße anzunehmen, jedoch abzüglich der nach der Lage der Schadensfläche und den Betriebsverhältnissen anzunehmenden Kosten je Festmeter für die Fällung, Ausformung und Bringung des hiebsreifen Holzes. Maßgebend für die Ermittlung des Stockzinses sind die Verhältnisse zur Zeit der Schadensverursachung.
+**§ 104**
+**Fegeschäden**
+(1) Fegeschäden sind die durch Abschlagen oder Abreiben der Rinde mit dem Geweih und durch Bloßlegen des Holzes oder Bastes an Stämmen des forstlichen Bewuchses verursachten Schäden. Einem Fegeschaden ist das beim Fegen bewirkte Herausziehen von Pflanzen des forstlichen Bewuchses gleichzuhalten.
+(2) Fegeschäden an Bäumen bis zu 15 Jahren sind wie Verbissschäden im Schädigungsgrad „stark“ und an Bäumen von über 15 Jahren wie Schälschäden zu bewerten.
 
 ## § 105
-<!-- {"label":"§ 105","id":"LBG40005152","since":"2005-02-01"} -->
+<!-- {"label":"§ 105","id":"LBG40007618","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
-Fegeschäden
-§ 105. (1) Fegeschäden sind die durch Abschlagen oder Abreiben der Rinde mit dem Geweih und durch Bloßlegen des Holzes oder Bastes an Stämmen des forstlichen Bewuchses verursachten Schäden. Einem Fegeschaden ist das beim Fegen bewirkte Herausziehen von Pflanzen des forstlichen Bewuchses gleichzuhalten.
-(2) Fegeschäden an Bäumen bis zu 20 Jahren sind wie Verbissschäden im Schädigungsgrad „sehr stark“ und an Bäumen von über 20 Jahren wie Schälschäden zu bewerten. Schäden an Heistern von Pappel, Weide, Esche, Ahorn und Wildkirsche sind gesondert zu bewerten.
+**§ 105**
+**Schadensbewertung an forstlichen Spezialkulturen**
+(1) Bei forstlichen Spezialkulturen im Sinne des § 115 Bgld. Jagdgesetz 2004 sind die verursachten Wildschäden nach den nachgewiesenen oder glaubhaft gemachten tatsächlichen Aufwänden, Ertragserwartungen und Schadensauswirkungen unter Zugrundelegung der zur Zeit der Schadensverursachung zutreffenden Werte zu bewerten. Ein Trittschaden, eine Gefahrenerhöhung oder der Wert einer besonderen Vorliebe bleiben bei der Schadensbewertung außer Betracht.
+(2) Soweit der Wildschaden an forstlichen Spezialkulturen (Abs. 1) einen erwarteten Ertrag verzögert, ist er mit dem höheren der beiden Werte
+- 1. Differenz der diskontierten Ertragswerte oder
+- 2. Verzinsung des Kostenwertes auf die Dauer der Verzögerung zu bewerten.
+(3) Soweit der Wildschaden an forstlichen Spezialkulturen (Abs. 1) nicht behebbare Verschlechterungen bewirkt, ist er mit dem höheren der beiden Werte
+- 1. diskontierter Wert des entfallenden Ertrages oder
+- 2. Wert des verlorenen Aufwandes und Verzinsung des Kostenwertes ab dem Zeitraum des jeweiligen Aufwandes bis zum Zeitpunkt der Leistung des Wildschadenersatzes
+zu bewerten.
+(4) Bei der Bewertung von Wildschäden an Christbaumkulturen und Forstgärten sind solche Schäden nur dann zu ersetzen, wenn erwiesen ist, dass der Besitzer vergeblich solche Vorkehrungen getroffen hat, durch die solche Anpflanzungen bei ordentlicher Wirtschaftsführung geschützt zu werden pflegen (§ 115 Bgld. Jagdgesetz 2004).
 
 ## § 106
 <!-- {"label":"§ 106","id":"LBG40005153","since":"2005-02-01"} -->
@@ -1455,13 +1544,15 @@ Der Landesjagdverband hat die aus der Jagdabgabe stammenden Mittel zur Erhaltung
 Antragstellerinnen und Antragsteller, die in Revieren Vorhaben nach § 122 planen, können mit Mitteln aus der Jagdabgabe unterstützt werden, wenn die Vorhaben beim Landesjagdverband eingebracht, diese von einer vom Vorstand nominierten, im Jagdwesen ausgebildeten Person positiv beurteilt wurden und die Antragstellerin oder der Antragsteller mindestens 20 % der erforderlichen Kosten trägt. Die Beschlussfassung erfolgt durch den Vorstand. Bei Projekten, die vom Vorstand wegen ihrer Bedeutung für die Jagd als Sonderprojekte anerkannt wurden, ist eine finanzielle Beteiligung der Antragstellerin oder des Antragstellers nicht erforderlich.
 
 ## § 124
-<!-- {"label":"§ 124","id":"LBG40005171","since":"2005-02-01"} -->
+<!-- {"label":"§ 124","id":"LBG40007619","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
-20. Abschnitt
-Schlussbestimmungen
-In-Kraft-Treten; Außer Kraft treten
-§ 124. (1) Diese Verordnung tritt mit 1. Feber 2005 in Kraft.
+**20. Abschnitt**
+**Schlussbestimmungen**
+**§ 124**
+**In-Kraft-Treten; Außer Kraft treten**
+(1) Diese Verordnung tritt mit 1. Feber 2005 in Kraft.
 (2) Mit dem In-Kraft-Treten dieser Verordnung tritt die Burgenländische Jagdverordnung, LGBl. Nr. 24/1989, zuletzt geändert durch die Verordnung LGBl. Nr. 83/2002, außer Kraft.
+(3) Die Änderungen der Verordnung in der Fassung der Novelle LGBl. Nr. 7/2007 treten mit 1. Februar 2007 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40013886","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
@@ -1589,7 +1680,7 @@ In-Kraft-Treten; Außer Kraft treten
 **Anlage 25**
 
 ## Anl. 26
-<!-- {"label":"Anl. 26","id":"LBG40013873","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 26","id":"LBG40013907","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 26**
 
@@ -1599,51 +1690,86 @@ In-Kraft-Treten; Außer Kraft treten
 **Anlage 27**
 
 ## Anl. 28
-<!-- {"label":"Anl. 28","id":"LBG40013875","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 28","id":"LBG40013908","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 28**
 
 ## Anl. 29
-<!-- {"label":"Anl. 29","id":"LBG40013876","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 29","id":"LBG40013909","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
-**Anlae 29**
+**Anlage 29**
 
 ## Anl. 30
-<!-- {"label":"Anl. 30","id":"LBG40013877","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 30","id":"LBG40013910","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 30**
 
 ## Anl. 31
-<!-- {"label":"Anl. 31","id":"LBG40013878","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 31","id":"LBG40013911","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 31**
 
 ## Anl. 32
-<!-- {"label":"Anl. 32","id":"LBG40013879","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 32","id":"LBG40013912","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 32**
 
 ## Anl. 33
-<!-- {"label":"Anl. 33","id":"LBG40013880","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 33","id":"LBG40013913","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 33**
 
 ## Anl. 34
-<!-- {"label":"Anl. 34","id":"LBG40013881","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 34","id":"LBG40013914","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 34**
 
 ## Anl. 35
-<!-- {"label":"Anl. 35","id":"LBG40013882","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 35","id":"LBG40013904","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 35**
 
 ## Anl. 36
-<!-- {"label":"Anl. 36","id":"LBG40013883","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 36","id":"LBG40013905","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 36**
 
 ## Anl. 37
-<!-- {"label":"Anl. 37","id":"LBG40013884","since":"2005-02-01"} -->
+<!-- {"label":"Anl. 37","id":"LBG40013906","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
 
 **Anlage 37**
+
+## Anl. 38
+<!-- {"label":"Anl. 38","id":"LBG40013897","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**Anlage 38**
+
+## Anl. 39
+<!-- {"label":"Anl. 39","id":"LBG40013898","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**Anlage 39**
+
+## Anl. 40
+<!-- {"label":"Anl. 40","id":"LBG40013899","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**Anlage 40**
+
+## Anl. 41
+<!-- {"label":"Anl. 41","id":"LBG40013900","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**Anlage 41**
+
+## Anl. 42
+<!-- {"label":"Anl. 42","id":"LBG40013901","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**Anlage 42**
+
+## Anl. 43
+<!-- {"label":"Anl. 43","id":"LBG40013902","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**Anlage 43**
+
+## Anl. 44
+<!-- {"label":"Anl. 44","id":"LBG40013903","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+
+**Anlage 44**
