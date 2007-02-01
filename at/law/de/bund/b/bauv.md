@@ -25,11 +25,11 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl.II Nr.368/1998)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12108432","since":"1995-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40086296","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 2. (1) Baustellen im Sinne dieser Verordnung sind jene Bereiche, in denen Arbeitnehmer Arbeiten nach § 1 Abs. 2 durchführen.
-(2) Fachkundige im Sinne dieser Verordnung sind Personen, die die erforderlichen Fachkenntnisse und Berufserfahrungen besitzen und auch die Gewähr für eine gewissenhafte Durchführung der ihnen übertragenen Arbeiten bieten. Als fachkundige Personen im Sinne dieser Verordnung gelten fachkundige Organe von Anstalten des Bundes oder eines Bundeslandes, von staatlich autorisierten Anstalten, sowie Ziviltechniker oder Gewerbetreibende, jeweils im Rahmen ihrer Befugnisse. Als fachkundige Personen können auch Betriebsangehörige eingesetzt werden.
+(2) Fachkundige im Sinne dieser Verordnung sind Personen, die die erforderlichen fachlichen Kenntnisse und Berufserfahrungen besitzen und auch die Gewähr für eine gewissenhafte Durchführung der ihnen übertragenen Arbeiten bieten. Als fachkundige Personen im Sinne dieser Verordnung gelten fachkundige Organe von Anstalten des Bundes oder eines Bundeslandes, von staatlich autorisierten Anstalten, sowie Ziviltechniker oder Gewerbetreibende, jeweils im Rahmen ihrer Befugnisse. Als fachkundige Personen können auch Betriebsangehörige eingesetzt werden.
 (3) Im übrigen gelten die Begriffsbestimmungen des § 1 Z 8 bis 16 und des § 2 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, in der jeweils geltenden Fassung.
 
 ## § 3
@@ -55,15 +55,15 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (6) Meldungen nach Abs. 1, 4 und 5 sind spätestens eine Woche vor Arbeitsbeginn zu erstatten. In Katastrophenfällen, bei unaufschiebbaren Arbeiten oder bei kurzfristig zu erledigenden Aufträgen ist die Meldung spätestens am Tage des Arbeitsbeginnes zu erstatten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40044992","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40086297","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Aufsicht und Koordination
+**Aufsicht und Koordination**
 § 4. (1) Bauarbeiten dürfen nur unter Aufsicht einer geeigneten Aufsichtsperson, mit der erforderlichen Sorgfalt und nach fachmännischen Grundsätzen durchgeführt werden. Als Aufsichtsperson kann der Arbeitgeber oder eine von ihm bevollmächtigte, mit entsprechenden Befugnissen ausgestattete Person tätig sein. Als Aufsichtsperson ist nur geeignet, wer
 - 1. die für die auszuführenden Arbeiten erforderlichen theoretischen und praktischen Kenntnisse und Erfahrungen in allen Fragen besitzt, die mit den in Betracht kommenden Arbeiten vom Standpunkt der Sicherheit zusammenhängen,
 - 2. Kenntnisse über die in Betracht kommenden Arbeitnehmerschutzvorschriften besitzt und
 - 3. die Gewähr für eine gewissenhafte Durchführung der übertragenen Aufgaben bietet.
-(2) Die erforderlichen Kenntnisse (Abs. 1 Z 2) sind durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder einer anderen im Sinne des § 63 Abs. 1 ASchG ermächtigten Einrichtung nachzuweisen.
-(3) Die Vorlage eines Zeugnisses gemäß Abs. 2 kann entfallen, wenn die Aufsichtsperson durch ein Zeugnis über die erfolgreiche Ablegung einer Prüfung, zB einer Meisterprüfung, nachweist, daß sie die erforderlichen Kenntnisse (Abs. 1 Z 2) besitzt.
+(2) (Anm.: aufgehoben durch BGBl. II Nr. 13/2007)
+(3) Die erforderlichen Kenntnisse gemäß Abs. 1 Z 2 sind in geeigneter Form nachzuweisen, zB. durch ein Zeugnis über die erfolgreiche Ablegung einer Meisterprüfung.
 (4) Wenn die Aufsichtsperson auf der Baustelle nicht ständig anwesend ist, ist ein auf der Baustelle beschäftigter geeigneter Arbeitnehmer zu bestellen, der in Abwesenheit der Aufsichtsperson auf die Durchführung und Einhaltung der zum Schutz der Arbeitnehmer notwendigen Maßnahmen zu achten hat. Es darf nur ein Arbeitnehmer bestellt werden, der
 - 1. die Gewähr für eine gewissenhafte Durchführung der übertragenen Aufgaben bietet,
 - 2. die für die auszuführenden Arbeiten erforderlichen praktischen Kenntnisse besitzt,
@@ -74,9 +74,9 @@ Aufsicht und Koordination
 (7) Soweit durch das Betreten von Baustellen durch Unbefugte Gefahren für Leben und Gesundheit von Arbeitnehmern herbeigeführt werden können, sind Unbefugte durch geeignete Maßnahmen, wie Absperrungen oder Verweisen, von der Baustelle fernzuhalten und ist das Betreten der Baustelle durch Unbefugte durch Anschlag zu verbieten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40034933","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40086298","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Eignung der Arbeitnehmer
+**Eignung der Arbeitnehmer**
 § 5. (1) Arbeitnehmer, von denen dem Arbeitgeber bekannt ist, daß sie an körperlichen Schwächen oder Gebrechen in einem Maße leiden, daß sie dadurch bei bestimmten Arbeiten einer besonderen Gefahr ausgesetzt wären oder andere gefährden könnten, dürfen mit Arbeiten dieser Art nicht beschäftigt werden.
 (2) Arbeitnehmer, die aus gesundheitlichen Gründen persönliche Schutzausrüstungen nicht verwenden können, dürfen mit Arbeiten, die das Tragen der Schutzausrüstungen erfordern, nicht betraut werden.
 (3) Arbeitnehmer, die sich offenbar in einem durch Alkohol, Arzneimittel oder Suchtgift beeinträchtigten Zustand befinden, in dem sie sich selbst oder andere auf der Baustelle Beschäftigte gefährden könnten, dürfen auf der Baustelle nicht beschäftigt werden.
@@ -95,7 +95,7 @@ Eignung der Arbeitnehmer
 (5) Zum Lenken und Führen von motorisch angetriebenen Fahrzeugen, wie Baggern, Planierraupen, Radladern oder Motorkarren, dürfen nur Arbeitnehmer herangezogen werden, die die hiefür notwendige Eignung und Ausbildung nachweisen. Arbeitnehmer, die zum Lenken und Führen von motorisch angetriebenen Fahrzeugen nicht auf Grund einer Lenkerberechtigung im Sinne der kraftfahrrechtlichen Vorschriften berechtigt sind, dürfen zu solchen Tätigkeiten im Baustellenbereich nur herangezogen werden, wenn sie eine entsprechende Ausbildung nachweisen. Zum Lenken und Führen von motorisch angetriebenen Fahrzeugen ist außerdem eine schriftliche Bewilligung des Arbeitgebers erforderlich. Sobald Umstände bekannt werden, die Zweifel an der Lenkfähigkeit eines solchen Arbeitnehmers entstehen lassen, ist diesem das Lenken und Führen eines motorisch angetriebenen Fahrzeuges zu untersagen und nötigenfalls die Bewilligung zu entziehen.
 (6) Zu Arbeiten mit schweren Baumaschinen, wie Baggern, Planierraupen oder Radladern, dürfen nur Arbeitnehmer herangezogen werden, die
 - 1. die erforderliche körperliche und geistige Eignung und Berufserfahrung besitzen und
-- 2. die vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse für die sichere Durchführung dieser Arbeiten durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder einer anderen im Sinne des § 63 Abs. 1 ASchG ermächtigten Einrichtung nachweisen.
+- 2. die vom Standpunkt des Arbeitnehmerschutzes notwendigen fachlichen Kenntnisse für die sichere Durchführung dieser Arbeiten besitzen.
 (7) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 6
@@ -1708,15 +1708,15 @@ nicht gefährdet werden.
 (2) Erforderlichenfalls ist in regelmäßigen Zeitabständen eine Desinfektion der in Abs. 1 angeführten Objekte, Einrichtungen, Mittel oder Gegenstände vorzunehmen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR12108584","since":"1995-01-01"} -->
+<!-- {"label":"§ 154","id":"NOR40086299","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Unterweisung
+**Unterweisung**
 § 154. (1) Arbeitnehmer müssen vor der erstmaligen Aufnahme der Tätigkeit auf der Baustelle in der sicheren Durchführung der Arbeiten unterwiesen werden. Die Unterweisung hat sich auch auf die fachgerechte Durchführung der Arbeiten zu erstrecken, soweit dies aufgrund des Ausbildungsstandes der Arbeitnehmer im Interesse des Schutzes von Leben und Gesundheit der Arbeitnehmer geboten ist.
 (2) Vor der erstmaligen Heranziehung von Arbeitnehmern zu Arbeiten mit gesundheitsgefährdenden, brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen, ferner zu Arbeitsvorgängen und Arbeitsverfahren, bei denen Einwirkungen durch solche Arbeitsstoffe auftreten können, müssen die Arbeitnehmer insbesondere über die wesentlichen Eigenschaften dieser Arbeitsstoffe, über die von ihnen ausgehenden Gesundheits-, Brand-, Explosions- oder Infektionsgefahren, über die zu beachtenden Schutzmaßnahmen sowie über die allenfalls zu tragende Schutzausrüstung mündlich und erforderlichenfalls auch schriftlich unterwiesen werden. Vom Erzeuger oder Vertreiber den Verpackungen beigegebenen Anleitungen, die bei der Verwendung der Arbeitsstoffe zu beachten sind, wie Sicherheitsdatenblätter, müssen den Arbeitnehmern bekanntgegeben oder ausgefolgt werden.
 (3) Vor der erstmaligen Heranziehung von Arbeitnehmern zu Arbeiten an Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmitteln sowie vor der erstmaligen Heranziehung zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer oder für andere Arbeitnehmer verbunden sind, müssen die Arbeitnehmer, sofern sie noch nicht über die geforderten Kenntnisse oder Erfahrungen verfügen, über die Arbeitsweise und ihr Verhalten sowie über die bestehenden oder anzuwendenden Schutzmaßnahmen mündlich und, sofern dies in dieser Verordnung verlangt wird, auch schriftlich unterwiesen werden. Vom Erzeuger oder Vertreiber solcher Einrichtungen und Mittel herausgegebene Bedienungsanleitungen und Wartungsvorschriften sind den Arbeitnehmern bekanntzugeben oder auszufolgen.
 (4) Die Unterweisung hat durch den Arbeitgeber zu erfolgen. Er kann diese Aufgabe der Aufsichtsperson oder sonstigen geeigneten fachkundigen Personen übertragen.
 (5) Die Unterweisung der Arbeitnehmer hat in mündlicher und erforderlichenfalls in schriftlicher Form zu erfolgen. Arbeitnehmer, die der deutschen Sprache nicht hinreichend mächtig sind, müssen in einer Sprache unterwiesen werden, die eine für sie verständliche Unterweisung ermöglicht. Die Unterweisung hat durch geeignete Personen und erforderlichenfalls in schriftlicher Form und bildlicher Darstellung zu erfolgen. Über die Durchführung der Unterweisung sind Aufzeichnungen zu führen. Nach erfolgter Unterweisung ist in geeigneter Form zu prüfen, ob die Unterweisung verstanden wurde. Für eine angemessene Aufsicht, insbesondere bei der erstmaligen Durchführung von Arbeiten, muß gesorgt sein.
-(6) Eine Unterweisung in fachlicher Hinsicht ist nicht erforderlich, wenn der Nachweis der Fachkenntnisse durch ein Zeugnis nach der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, erbracht wurde. Dies gilt auch in bezug auf die Verkehrsvorschriften für Fahrer von motorisch angetriebenen Fahrzeugen, die eine Lenkerberechtigung im Sinne der kraftfahrrechtlichen Vorschriften besitzen.
+(6) Eine Unterweisung in fachlicher Hinsicht ist nicht erforderlich, wenn der Nachweis der Fachkenntnisse durch ein Zeugnis nach der Verordnung über den Nachweis der Fachkenntnisse (Fachkenntnisnachweis-Verordnung – FK-V), BGBl. II Nr. 13/2007, erbracht wurde. Dies gilt auch in bezug auf die Verkehrsvorschriften für Fahrer von motorisch angetriebenen Fahrzeugen, die eine Lenkerberechtigung im Sinne der kraftfahrrechtlichen Vorschriften besitzen.
 (7) Unterweisungen sind nach Erfordernis, zumindest aber einmal im Kalenderjahr, in dem jeweils gebotenen Umfang zu wiederholen. Ein solches Erfordernis ist jedenfalls bei Änderungen auf der Baustelle gegeben, durch die eine neue Gefährdung für Leben oder Gesundheit der Arbeitnehmer hervorgerufen werden kann. Unterweisungen sind ferner nach Unfällen zu wiederholen, soweit dies zur Verhütung weiterer Unfälle nützlich erscheint. Dies gilt auch nach Ereignissen, die beinahe zu einem Unfall geführt hätten und von denen die Aufsichtsperson oder die für die Unterweisung zuständige Person Kenntnis erhalten hat.
 
 ## § 155
