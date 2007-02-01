@@ -44,14 +44,29 @@ language_status: "official"
 - 5. Lernkontrollen und Prüfungen müssen sich an Lernzielen orientieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40035716","since":"2002-10-01","amended_by":"BGBl. II Nr. 342/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40086293","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
 **Lernkontrollen und Prüfung**
 § 3. (1) Während der Fachausbildung ist der Lernfortschritt durch zweckentsprechende Lernkontrollen zu überprüfen.
 (2) Die Fachausbildung ist mit einer Prüfung abzuschließen. Die Prüfung ist sowohl schriftlich als auch mündlich abzuhalten. Die Prüfung kann wiederholt werden.
 (3) Über den erfolgreichen Abschluß der Fachausbildung ist ein Zeugnis auszustellen. Bei blockweiser Durchführung der Fachausbildung ist den Teilnehmern und Teilnehmerinnen eine Bestätigung über die Teilnahme an den einzelnen Ausbildungsabschnitten auszustellen.
-(4) Bei Personen, die im Ausland eine der Fachausbildung vergleichbare Ausbildung abgeschlossen haben, kann die der Abschlussprüfung vorausgehende Fachausbildung mit Ausnahme der Vermittlung der Kenntnisse gemäß § 1 Abs. 2 Z 1 und 2, die im Ausmaß von mindestens 24 Unterrichtseinheiten zu erfolgen hat, entfallen. Die Abschlußprüfung mit Ausnahme der Bewertung der Kenntnisse gemäß § 1 Abs. 2 Z 1 und 2 kann entfallen, wenn der Nachweis des Abschlusses einer im Hinblick auf das Ausbildungsziel, die Ausbildungsinhalte und den Ausbildungsumfang gleichwertigen Fachausbildung im Ausland erbracht wird.
-(5) Das Bundesministerium für Arbeit und Soziales und das Bundesministerium für öffentliche Wirtschaft und Verkehr sind vom Prüfungstermin zeitgerecht zu verständigen und sind berechtigt, eine(n) Vertreter(in) zur Prüfung zu entsenden.
+(4) Das Bundesministerium für Arbeit und Soziales und das Bundesministerium für öffentliche Wirtschaft und Verkehr sind vom Prüfungstermin zeitgerecht zu verständigen und sind berechtigt, eine(n) Vertreter(in) zur Prüfung zu entsenden.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40086294","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
+
+**Ausbildung im Ausland**
+§ 3a. (1) Eine Ausbildungseinrichtung mit gemäß § 6 anerkannter Fachausbildung, die als öffentlich-rechtliche Körperschaft eingerichtet ist, muss auf Antrag an Staatsangehörige eines Mitgliedstaates der Europäischen Union ohne Absolvierung einer Ausbildung und Ablegung einer Prüfung nach dieser Verordnung ein Zeugnis gemäß § 3 Abs. 3 ausstellen, wenn diese Person nachweist einen entsprechenden Befähigungs- oder Ausbildungsnachweis zu besitzen, der in einem anderen Mitgliedstaat erforderlich ist, um in dessen Hoheitsgebiet die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs zu erhalten.
+(2) Ist im Herkunftsmitgliedsstaat einer/eines Staatsangehörigen eines Mitgliedstaates der Europäischen Union kein Befähigungs- oder Ausbildungsnachweis erforderlich, um die Erlaubnis zur Aufnahme oder Ausübung der Tätigkeit einer Sicherheitsfachkraft (Fachkraft für Arbeitssicherheit) nach §§ 73ff ASchG in dessen Hoheitsgebiet zu erhalten (Art. 13 Abs. 2 der Richtlinie des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen 2005/36/EG, ABl. Nr. L 255/22), muss die Ausbildungseinrichtung (Abs. 1) ein Zeugnis zum Nachweis der Fachkenntnisse ausstellen, wenn die betreffende Person
+- 1. den Abschluss einer die jeweiligen Fachkenntnisse vermittelnden reglementierten Ausbildung im Sinn des Artikels 3 Abs. 1 lit. e) der Richtlinie 2005/36/EG oder
+- 2. eine einschlägige Berufserfahrung von zumindest zweijähriger Dauer im Ausmaß der Normalarbeitszeit in den letzten zehn Jahren
+nachweist.
+(3) Abs. 1 und 2 gilt sinngemäß für außerhalb der Europäischen Union nachweislich abgeschlossene Ausbildungen und erworbene Berufserfahrungen von Staatsangehörigen eines Mitgliedstaats der Europäischen Union oder von Staatsangehörigen eines Vertragsstaats des Europäischen Wirtschaftsraumes (EWR), der Schweizerischen Eidgenossenschaft oder der Türkei, wenn die Ausbildung in einem dieser Staaten abgeschlossen oder die Berufserfahrung in einem dieser Staaten erworben wurde.
+(4) Befähigungs- oder Ausbildungsnachweise, die außerhalb der Europäischen Union oder den in Abs. 3 genannten Staaten erworben wurden und bereits in einem Mitgliedstaat der Europäischen Union nach der Richtlinie über die Anerkennung von Berufsqualifikationen 2005/36/EG anerkannt worden sind, gelten als Nachweis der Fachkenntnisse und sind durch die Ausbildungseinrichtung (Abs. 1) auf Antrag durch Zeugnisausstellung gemäß § 3 Abs. 3 anzuerkennen. Wurden solche Befähigungs- oder Ausbildungsnachweise noch nicht in einem Mitgliedstaat der Europäischen Union anerkannt, haben Ausbildungseinrichtungen (Abs. 1) auf Antrag solche Nachweise durch Zeugnisausstellung gemäß § 3 als Nachweis der Fachkenntnisse nach dieser Verordnung anzuerkennen, wenn die Gewähr dafür gegeben ist, dass Fachkenntnisse im Sinn dieser Verordnung vorliegen. Ist auf Grund der vorgelegten Nachweise nicht eindeutig feststellbar, dass zumindest Fachkenntnisse vorliegen, die den Fachkenntnissen nach dieser Verordnung entsprechen, hat sich die Ausbildungseinrichtung vom Vorliegen ausreichender Fachkenntnisse durch eine theoretische und/oder praktische Prüfung zu überzeugen.
+(5) Antragsberechtigt ist jene Person, die über einen Befähigungs- oder Ausbildungsnachweis oder im Fall des Abs. 2 über eine nachweisliche einschlägige Berufserfahrung verfügt, oder deren Arbeitgeber/in im Inland.
+(6) Eine Ausbildungseinrichtung nach Abs. 1 gilt als zuständige benannte Stelle gemäß Artikel 56 Abs. 3 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen im Anwendungsbereich dieser Verordnung. Sie hat dem/der Antragsteller/in binnen eines Monats den Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Sie hat über Anträge ohne unnötigen Verzug, spätestens aber binnen drei Monaten nach Einreichung der vollständigen Unterlagen zu entscheiden.
+(7) Gegen Entscheidungen der ermächtigten Ausbildungseinrichtung ist eine Berufung an den Bundesminister für Wirtschaft und Arbeit zulässig.
+(8) Sind die Voraussetzungen gemäß Abs. 1, 2, 3 oder 4 nicht erfüllt, ist zur Erlangung eines Zeugnisses gemäß § 3 Abs. 3 die Absolvierung einer Ausbildung und erfolgreiche Ablegung einer Prüfung nach dieser Verordnung erforderlich.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12110328","since":"1995-06-01"} -->
