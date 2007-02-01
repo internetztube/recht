@@ -38,10 +38,10 @@ language_status: "official"
 (5) Versager sind Sprengmittel, die nach durchgeführter Zündung nur teilweise oder überhaupt nicht zur Umsetzung gekommen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40056225","since":"2004-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40086281","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Sprengbefugte und Sprenggehilfen/gehilfinnen
-§ 3. (1) Als Sprengbefugte dürfen nur Personen beschäftigt werden, die das 21. Lebensjahr vollendet haben und die nach §§ 62, 63 und 113 ASchG berechtigt sind, Sprengarbeiten durchzuführen.
+**Sprengbefugte und Sprenggehilfen/gehilfinnen**
+§ 3. (1) Als Sprengbefugte dürfen nur Personen beschäftigt werden, die das 21. Lebensjahr vollendet haben und die nach §§ 62, 63 ASchG berechtigt sind, Sprengarbeiten durchzuführen.
 (2) Sofern mehrere Sprengbefugte bei derselben Sprengung oder bei gleichzeitig durchgeführten Sprengungen mit einander überschneidenden Gefahrenbereichen beschäftigt werden, ist eine/r davon mit der Sprengaufsicht zu betrauen. Sind Sprengbefugte mehrerer Arbeitgeber/innen beschäftigt, so haben die betroffenen Arbeitgeber/innen die Bestellung einer Sprengaufsicht zu koordinieren. Es ist dafür sorgen, dass die übrigen Sprengbefugten den Anordnungen der Sprengaufsicht Folge leisten.
 (3) Es ist dafür zu sorgen, dass
 - 1. Sprengarbeiten, soweit im Folgenden nicht anderes bestimmt wird, nur von Sprengbefugten ausgeführt werden,
@@ -328,9 +328,9 @@ Drittes Signal: Dreimaliger kurzer Ton – Sprengen beendet
 (5) Arbeitnehmer/innen dürfen mit Sprengarbeiten nur beschäftigt werden, wenn der Kohlenstaub im Umkreis von wenigstens 20 m um die Sprengstelle unschädlich gemacht wird. Kann vorhandener Kohlenstaub nicht völlig unschädlich gemacht werden, so ist die Durchführung von Sprengarbeiten, auch bei Verwendung wettersicherer Sprengstoffe, nur gestattet, wenn bei Vorhandensein brandgefährlicher Gase deren Konzentration nicht über zehn Prozent der unteren Explosionsgrenze liegt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40056246","since":"2004-10-01"} -->
+<!-- {"label":"§ 24","id":"NOR40086282","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Sprengarbeiten unter Wasser
+**Sprengarbeiten unter Wasser**
 § 24. (1) Es ist dafür zu sorgen, dass
 - 1. die Lage der Sprengladungen an der Wasseroberfläche gekennzeichnet wird,
 - 2. Sprengladungen und Zündleitungen gegen Losreißen und Aufschwimmen gesichert werden,
@@ -338,7 +338,7 @@ Sprengarbeiten unter Wasser
 - 4. die Maschinen der im Gefahrenbereich befindlichen Schiffe abgestellt werden,
 - 5. bei erschwerten Verhältnissen, wie schlechter Sicht, schwerer Zugänglichkeit oder starker Strömung, zwei voneinander unabhängig wirkende Zündeinrichtungen angebracht werden,
 - 6. mehrere Sprengladungen unter Wasser nur in gleicher Zeitzündstufe gezündet werden.
-(2) Mit Taucherarbeiten im Zuge von Sprengarbeiten unter Wasser dürfen nur dafür geeignete Sprengbefugte, die auch über einen Nachweis der Fachkenntnisse für Taucherarbeiten gemäß §§ 62, 63 und 119 ASchG verfügen, beschäftigt werden.
+(2) Mit Taucherarbeiten im Zuge von Sprengarbeiten unter Wasser dürfen nur dafür geeignete Sprengbefugte, die auch über einen Nachweis der Fachkenntnisse für Taucherarbeiten gemäß §§ 62, 63 ASchG verfügen, beschäftigt werden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40056247","since":"2004-10-01"} -->
