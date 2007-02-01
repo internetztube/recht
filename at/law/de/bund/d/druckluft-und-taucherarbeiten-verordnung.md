@@ -278,33 +278,26 @@ language_status: "official"
 (3) Das Personal der Tauchergruppe muß für die ihm obliegenden Arbeiten in körperlicher und geistiger Hinsicht geeignet sein und aus hiefür ausgebildeten Personen bestehen. Alle Personen, die der Tauchergruppe angehören, müssen, soweit nachstehend nicht anderes bestimmt wird, mindestens das 19. Lebensjahr vollendet haben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40057669","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40086382","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Taucher
+**Taucher**
 § 31. (1) Als Taucher dürfen nur Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben, für diese Arbeiten in gesundheitlicher Hinsicht geeignet sind und die vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse und Berufserfahrungen besitzen. Arbeitnehmer, die das 40. Lebensjahr vollendet haben und als Taucher noch nicht verwendet worden sind, dürfen als solche nicht beschäftigt werden.
 (2) Die gesundheitliche Eignung für Taucherarbeiten ist von einem hiefür vom Bundesminister für soziale Verwaltung ermächtigten Arzt nach durchgeführter Untersuchung (§ 49 Abs. 1) zu bescheinigen. Eine Ermächtigung ist zu erteilen, wenn der betreffende Arzt entsprechende Kenntnisse über die Physiologie der Druckluftwirkung sowie über Tauchererkrankungen und deren Behandlung nachweist. Name, Anschrift und Fernsprechnummer des ermächtigten Arztes sind im Standort des Betriebes und auf jeder Arbeitsstelle, an der Taucherarbeiten ausgeführt werden, durch Aushang bekanntzugeben.
 (3) Bescheinigungen nach Abs. 2 gelten jeweils für die Dauer von 12 Monaten und nur für Arbeiten, für die die Untersuchung vorgenommen wurde. Eine Weiterverwendung als Taucher nach Ablauf dieses Zeitraumes ist nur gestattet, wenn die Eignung für diese Arbeiten durch eine neuerliche Untersuchung festgestellt wurde.
 (4) Eine Verwendung als Taucher nach Abs. 1 ist nur soweit gestattet, als das zuständige Arbeitsinspektorat auf Grund des Ergebnisses der ärztlichen Untersuchung dagegen keinen Einwand erhebt.
 (5) Unterbricht ein Arbeitnehmer wegen einer Tauchererkrankung die Arbeit, so darf er zu Taucherarbeiten erst wieder herangezogen werden, nachdem der ermächtigte Arzt zugestimmt hat. Dies gilt auch bei anderen Erkrankungen oder Beschwerden, die sich auf die gesundheitliche Eignung nachteilig auswirken können. Dies gilt auch bei Unterbrechung infolge einer Schwangerschaft.
-(6) Die Fachkenntnisse nach Abs. 1 müssen alle Bereiche umfassen, die für den Schutz von Leben und Gesundheit des Tauchers von grundsätzlicher Bedeutung sind. Insbesondere haben sich diese Kenntnisse zu erstrecken auf
-- 1. die physiologischen Vorgänge, die sich infolge der Einwirkung eines höheren als des atmosphärischen Druckes auf den menschlichen Organismus ergeben,
-- 2. die Maßnahmen zur Vermeidung einer Tauchererkrankung,
-- 3. den Aufbau und die Wirkungsweise der bei Taucherarbeiten verwendeten Geräte, Hilfsmittel und Ausrüstungsgegenstände sowie das Verhalten bei Taucherarbeiten,
-- 4. die Maßnahmen zur ersten Hilfeleistung und auf
-- 5. die Bestimmungen dieser Verordnung über Taucherarbeiten sowie sonstiger für diese Arbeiten wesentlicher Arbeitnehmerschutzvorschriften.
-(7) Die Fachkenntnisse sind durch ein Zeugnis einer Einrichtung, die vom Bundesminister für soziale Verwaltung nach § 6 Abs. 5 des Arbeitnehmerschutzgesetzes zur Ausstellung solcher Zeugnisse ermächtigt worden ist, oder durch ein anderes, nach § 6 Abs. 6 letzter Satz des genannten Bundesgesetzes vom Bundesminister für soziale Verwaltung anerkanntes Zeugnis nachzuweisen.
-(8) Die Berufserfahrungen nach Abs. 1 sind im Rahmen einer praktischen Ausbildung durch eine Verwendung im Ausmaß von mindestens 200 Stunden als Taucher unter Wasser zu erwerben. Zu einer solchen praktischen Ausbildung dürfen Arbeitnehmer abweichend vom Abs. 1 dann verwendet werden, wenn sie das 20. Lebensjahr vollendet haben, in gesundheitlicher Hinsicht hiefür geeignet sind, ihnen nachweislich die notwendigen Fachkenntnisse vermittelt worden sind und die Arbeiten unter Aufsicht eines Tauchers mit abgeschlossener Taucherausbildung durchgeführt werden. Die praktische Ausbildung ist durch den „Nachweis über Taucherarbeiten” (Abs. 9) nachzuweisen.
-(9) Jeder Taucher hat einen „Nachweis über Taucherarbeiten” nach Anhang 5 (Anm.: Anhang nicht darstellbar) zu führen. Die Eintragungen in diesen Nachweis sind mindestens einmal im Monat vom Arbeitgeber zur Kenntnis zu nehmen; er hat diese Kenntnisnahme durch seine Unterschrift zu bestätigen. Anläßlich der ärztlichen Untersuchungen gemäß Abs. 2, 3 und 5 ist der „Nachweis über Taucherarbeiten” dem untersuchenden Arzt vorzulegen.
+(Anm.: Abs. 6 bis 8 aufgehoben durch BGBl. II Nr. 13/2007)
+(9) Jeder Taucher hat einen „Nachweis über Taucherarbeiten“ nach Anhang 5 zu führen. Die Eintragungen in diesen Nachweis sind mindestens einmal im Monat vom Arbeitgeber zur Kenntnis zu nehmen; er hat diese Kenntnisnahme durch seine Unterschrift zu bestätigen. Anläßlich der ärztlichen Untersuchungen gemäß Abs. 2, 3 und 5 ist der „Nachweis über Taucherarbeiten“ dem untersuchenden Arzt vorzulegen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40057670","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40086383","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Signalpersonen
+**Signalpersonen**
 § 32. (1) Signalpersonen müssen das 20. Lebensjahr vollendet haben und die für ihre Tätigkeit vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse besitzen. Sie müssen ferner die verwendete Taucherausrüstung, die maßgebenden Vorschriften sowie die vorgeschriebenen und allenfalls zusätzlich vereinbarten Signale genau kennen und mit den Gefahren, die sich beim Tauchen, insbesondere durch Abstürzen oder Hochschießen des Tauchers ergeben können, sowie mit den Hilfsmaßnahmen in solchen Fällen vertraut sein.
-(2) Für die Fachkenntnisse nach Abs. 1 und deren Nachweis gilt § 31 Abs. 6 und 7 sinngemäß.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 13/2007)
 (3) Die Signalperson hat für das richtige Ankleiden des Tauchers und soweit als möglich für dessen Sicherheit beim Absteigen, während des Aufenthaltes unter Wasser und beim Auftauchen zu sorgen. Solange der Taucher unter Wasser ist, darf die Signalperson keine andere Tätigkeit ausüben; dies gilt auch für den Telefonisten, wenn Sprech- und Hörgeräte von Hand gehalten werden müssen.
 (4) Die Signalperson muß einen sicheren Standplatz haben und stets mit dem Taucher in Fühlung bleiben; sie muß sein Verhalten so einrichten, daß sie bei einem plötzlichen Abstürzen des Tauchers rasch eingreifen und dadurch ein weiteres Abstürzen desselben verhindern kann. In einem solchen Fall muß sie den Taucher sogleich festhalten und mehr Luft zuführen lassen. Die Signalperson hat ferner darauf zu achten, daß Sicherheitsleine und Luftschlauch gleichmäßig gespannt sind, möglichst parallel verlaufen und in seinem Sichtbereich nicht über scharfe Kanten gezogen werden.
-(5) Jede Signalperson hat einen "Nachweis über Taucherarbeiten" zu führen, für den § 31 Abs. 9 sinngemäß gilt.
+(5) Jede Signalperson hat einen „Nachweis über Taucherarbeiten“ zu führen, für den § 31 Abs. 9 sinngemäß gilt.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40057671","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
@@ -584,12 +577,13 @@ Ausschleuszeiten
 (Anm.: Anlage 4 ist als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40057683","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
+<!-- {"label":"Anl. 5","id":"NOR40086384","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Anhang 5
-------------
+**Anhang 5**
 NACHWEIS ÜBER TAUCHERARBEITEN
-(Anm.: Anhang nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen).
+(Anm.: Anlage 5 ist als PDF dokumentiert.
+Die Novellierungsanweisung Z 9 der Novelle BGBl. I Nr. 123/2004 konnte nicht eingearbeitet werden und lautet:
+9. In den §§ 30, 32 samt Überschrift, 33, 36, 37, 38, 39, 42, 44, 46 und in Anhang 5 und 7 werden die Worte „Signalmann“ bzw. „Signalmänner“ durch die Worte „Signalperson“ bzw. „Signalpersonen“ in der jeweiligen grammatikalisch entsprechenden Form ersetzt und die jeweiligen Artikelwörter grammatikalisch angepasst.)
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR12096691","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
