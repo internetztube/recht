@@ -13,9 +13,9 @@ language_status: "official"
 # Bühnen-Fachkenntnisse-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40044747","since":"2004-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40086284","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Allgemeine Bestimmungen
+**Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen mit der Vorbereitung und Organisation von bühnentechnischen und beleuchtungstechnischen Arbeiten gemäß Abs. 3 und 6 in Theaterbetrieben, sonstigen örtlich gebundenen Veranstaltungsstätten und Produktionsstätten für Hörfunk- oder Fernsehaufnahmen.
 (2) Diese Verordnung gilt nicht für Inszenierungen mit geringem szenischem Aufwand und ohne Einsatz bühnentechnischer Einrichtungen im Sinne des Abs. 4 Z 4 auf Bühnen- oder Szenenflächen mit maximal 100 m² Grundfläche. Als Grundfläche gilt bei Bühnen die Fläche hinter dem Vorhang, nicht aber die anschließend vor dem Vorhang liegende Spielfläche (Vorbühne). Szenenflächen sind Spielflächen für künstlerische oder ähnliche Darbietungen, die nicht als Bühne ausgebildet sind.
 (3) Mit der Vorbereitung und Organisation von bühnentechnischen und beleuchtungstechnischen Arbeiten im Sinne dieser Verordnung dürfen Arbeitgeber/innen nur Arbeitnehmer/innen beschäftigen, die die entsprechenden Fachkenntnisse durch ein Zeugnis gemäß § 2 Abs. 1 oder Abs. 7 nachweisen.
@@ -30,8 +30,8 @@ Allgemeine Bestimmungen
 - 3. Vorbereitung und Organisation der Verwendung von Laser-Einrichtungen, ausgenommen der Laser-Klasse 1.
 (6) Arbeitgeber/innen dürfen weiters mit der Auswahl und der Festlegung der Einsatzbedingungen von pyrotechnischen Gegenständen (insbesondere Leuchtsätze, Signalsätze, Rauchsätze, Nebelsätze oder Blitzlichtsätze) oder brandgefährlichen Arbeitsstoffen nur Arbeitnehmer/innen beschäftigen, die die Fachkenntnisse für die Vorbereitung und Organisation von bühnentechnischen oder beleuchtungstechnischen Arbeiten durch ein Zeugnis gemäß § 2 Abs. 1 oder Abs. 7 nachweisen.
 (7) Abs. 3 und 6 gilt nicht für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen, die aus dem Ausland nach Österreich zur vorübergehenden Arbeitsleistung entsendet wurden, wenn
-- 1. die Beschäftigung nicht länger als vier Wochen dauert, und
-- 2. die Arbeitnehmer/innen über die im Entsendestaat erforderlichen Nachweise für die sichere Durchführung der Arbeiten gemäß Abs. 3 und 6 verfügen.
+- 1. die Beschäftigung nicht länger als vier Wochen im Kalenderjahr dauert, und
+- 2. der/die Arbeitgeber/in über eine Bestätigung verfügt, wonach der/die Arbeitnehmer/in die im Entsendestaat gegebenenfalls erforderlichen Nachweise für die sichere Durchführung der Arbeiten besitzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40044748","since":"2003-10-01"} -->
@@ -108,17 +108,19 @@ angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nich
 (5) Wenn ein Originalzeugnis in Verlust geraten ist, hat die Ausbildungseinrichtung über von ihr ausgestellte Zeugnisse Duplikate auszustellen. Duplikate sind mit dem Vermerk “DUPLIKAT” zu versehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40044752","since":"2003-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40086285","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
 
-Ausbildung im Ausland
-§ 6. (1) Die Ausbildungseinrichtung muss ein Zeugnis zum Nachweis der jeweiligen Fachkenntnisse ohne Absolvierung einer Ausbildung gemäß §§ 2 und 3 und ohne Ablegung einer Prüfung gemäß § 4 an eine Person ausstellen, die den erfolgreichen Abschluss einer vergleichbaren Ausbildung im Ausland nachweisen kann, in der zumindest gleichwertige Fachkenntnisse auf den
-- 1. in § 2 Abs. 3 und 4 für bühnentechnische Vorbereitungs- und Organisationsarbeiten oder
-- 2. in § 2 Abs. 3 und 5 für beleuchtungstechnische Vorbereitungs- und Organisationsarbeiten
-angeführten Ausbildungsgebieten vermittelt wurden.
-(2) Bestehen wesentliche Unterschiede zwischen den im Ausland vermittelten Fachkenntnissen und den Ausbildungsinhalten gemäß § 2 Abs. 3 und 4 oder § 2 Abs. 3 und 5, muss die Ausbildungseinrichtung ein den jeweiligen Fachkenntnissen entsprechendes Zeugnis ausstellen,
-- 1. wenn die Person eine zumindest dreijährige einschlägige Berufserfahrung mit Arbeiten gemäß § 1 Abs. 3 und 6 nachweisen kann, oder
-- 2. wenn die wesentlichen Ausbildungsunterschiede durch Kenntnisse ausgeglichen werden, die diese Person im Rahmen einer nachweislichen einschlägigen Berufserfahrung mit Arbeiten gemäß § 1 Abs. 3 und 6 von entsprechender Dauer erworben hat, oder
-- 3. nachdem diese Person über die nicht oder nicht ausreichend vermittelten Ausbildungsinhalte eine Zusatzprüfung erfolgreich abgelegt hat, für die § 4 Abs. 4 bis 6 gilt.
+**Ausbildung im Ausland**
+§ 6. (1) Eine gemäß § 8 ermächtigte Ausbildungseinrichtung, die als öffentlich-rechtliche Körperschaft eingerichtet ist, muss auf Antrag an Staatsangehörige eines Mitgliedstaates der Europäischen Union ohne Absolvierung einer Ausbildung und Ablegung einer Prüfung nach dieser Verordnung ein Zeugnis gemäß § 5 ausstellen, wenn diese Person nachweist einen entsprechenden Befähigungs- oder Ausbildungsnachweis zu besitzen, der in einem anderen Mitgliedstaat erforderlich ist, um in dessen Hoheitsgebiet die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs zu erhalten.
+(2) Ist im Herkunftsmitgliedstaat einer/eines Staatsangehörigen eines Mitgliedstaates der Europäischen Union kein Befähigungs- oder Ausbildungsnachweis erforderlich, um die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs in dessen Hoheitsgebiet zu erhalten (Art. 13 Abs. 2 der Richtlinie des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen 2005/36/EG, ABl. Nr. L 255/22), muss die Ausbildungseinrichtung (Abs. 1) ein Zeugnis zum Nachweis der Fachkenntnisse ausstellen, wenn die betreffende Person
+- 1. den Abschluss einer die jeweiligen Fachkenntnisse vermittelnden reglementierten Ausbildung im Sinn des Artikels 3 Abs. 1 lit. e) der Richtlinie 2005/36/EG oder
+- 2. eine einschlägige Berufserfahrung von zumindest zweijähriger Dauer im Ausmaß der Normalarbeitszeit in den letzten zehn Jahren nachweist.
+(3) Abs. 1 und 2 gilt sinngemäß für außerhalb der Europäischen Union nachweislich abgeschlossene Ausbildungen und erworbene Berufserfahrungen von Staatsangehörigen eines Mitgliedstaats der Europäischen Union oder von Staatsangehörigen eines Vertragsstaats des Europäischen Wirtschaftsraumes (EWR), der Schweizerischen Eidgenossenschaft oder der Türkei, wenn die Ausbildung in einem dieser Staaten abgeschlossen oder die Berufserfahrung in einem dieser Staaten erworben wurde.
+(4) Befähigungs- oder Ausbildungsnachweise, die außerhalb der Europäischen Union oder den in Abs. 3 genannten Staaten erworben wurden und bereits in einem Mitgliedstaat der Europäischen Union nach der Richtlinie über die Anerkennung von Berufsqualifikationen 2005/36/EG anerkannt worden sind, gelten als Nachweis der Fachkenntnisse und sind durch die Ausbildungseinrichtung (Abs. 1) auf Antrag durch Zeugnisausstellung gemäß § 5 Z 2 anzuerkennen. Wurden solche Befähigungs- oder Ausbildungsnachweise noch nicht in einem Mitgliedstaat der Europäischen Union anerkannt, haben Ausbildungseinrichtungen (Abs. 1) auf Antrag solche Nachweise durch Zeugnisausstellung gemäß § 5 als Nachweis der Fachkenntnisse nach dieser Verordnung anzuerkennen, wenn die Gewähr dafür gegeben ist, dass Fachkenntnisse im Sinn dieser Verordnung vorliegen. Ist auf Grund der vorgelegten Nachweise nicht eindeutig feststellbar, dass zumindest Fachkenntnisse vorliegen, die den Fachkenntnissen nach dieser Verordnung entsprechen, hat sich die Ausbildungseinrichtung vom Vorliegen ausreichender Fachkenntnisse durch eine theoretische und/oder praktische Prüfung zu überzeugen.
+(5) Antragsberechtigt ist jene Person, die über einen Befähigungs- oder Ausbildungsnachweis oder im Fall des Abs. 2 über eine nachweisliche einschlägige Berufserfahrung verfügt, oder deren Arbeitgeber/in im Inland.
+(6) Eine ermächtigte Ausbildungseinrichtung nach Abs. 1 gilt als zuständige benannte Stelle gemäß Artikel 56 Abs. 3 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen im Anwendungsbereich dieser Verordnung. Sie hat dem/der Antragsteller/in binnen eines Monats den Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Sie hat über Anträge ohne unnötigen Verzug, spätestens aber binnen drei Monaten nach Einreichung der vollständigen Unterlagen zu entscheiden.
+(7) Gegen Entscheidungen der ermächtigten Ausbildungseinrichtung ist eine Berufung an den Bundesminister für Wirtschaft und Arbeit, unterliegt die Ausbildungseinrichtung oder deren Betreiber/in der Aufsicht der Verkehrs-Arbeitsinspektion, an den Bundesminister für Verkehr, Innovation und Technologie, zulässig.
+(8) Sind die Voraussetzungen gemäß Abs. 1, 2, 3 oder 4 nicht erfüllt, ist zur Erlangung eines Zeugnisses gemäß § 5 die Absolvierung einer Ausbildung und erfolgreiche Ablegung einer Prüfung nach dieser Verordnung erforderlich.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40044753","since":"2003-10-01"} -->
