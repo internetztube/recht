@@ -104,12 +104,13 @@ Als Bestandteil der Straßen gelten neben den unmittelbar dem Verkehr dienenden 
 (4) Bei der Erklärung von Straßen zu Landesstraßen, Gemeindestraßen oder öffentlichen Güterwegen durch Verordnung gemäß § 4 Abs. 5 ist auf die Ergebnisse der Anhörung Bedacht zu nehmen. Subjektive Rechte werden dadurch nicht begründet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40005844","since":"2005-10-01"} -->
+<!-- {"label":"§ 7","id":"LBG40007623","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
 
 **§ 7**
 **Grundsätze für den Bau und die Erhaltung von Straßen**
 (1) Straßen sind derart zu planen, zu bauen und zu erhalten, dass sie dem jeweiligen Stand der Technik entsprechend nach Maßgabe und bei Beachtung der straßenpolizeilichen und kraftfahrrechtlichen Vorschriften von allen Straßenbenützern unter Bedachtnahme auf die durch die Witterungsverhältnisse oder durch Elementarereignisse bestimmten Umstände ohne besondere Gefahr benützbar sind; hiebei sind auch die Interessen der Sicherheit, Leichtigkeit und Flüssigkeit des Verkehrs zu wahren.
 (2) Bei Bauvorhaben ist in besonderer Weise auf die Wirtschaftlichkeit des Bauvorhabens, den Naturschutz, den Denkmalschutz, die Umweltverträglichkeit nach den Erfordernissen des Verkehrs und darüber hinaus auf die funktionelle Bedeutung des Straßenzuges Bedacht zu nehmen.
+(2a) Planungen für Straßen sind, wenn die Voraussetzungen des § 10a des Burgenländischen Raumplanungsgesetzes sinngemäß vorliegen, einer Umweltprüfung nach den §§ 10a bis 10g des Burgenländischen Raumplanungsgesetzes und den dazu ergangenen Verordnungen zu unterziehen. Ein nochmaliges Anhörungsverfahren gemäß § 6 Abs. 2 kann in diesen Fällen entfallen. § 10a Abs. 6 des Burgenländischen Raumplanungsgesetzes gilt sinngemäß auch für Straßenbauvorhaben.
 (3) Für Bauführungen dürfen nur geeignete und dem Stand der Technik entsprechende Bauprodukte verwendet werden. Als geeignet gelten jedenfalls jene Bauprodukte, die nach den bauprodukte- und akkreditierungsrechtlichen Bestimmungen zugelassen sind.
 (4) Sämtliche im Zuge öffentlicher Straßen liegende Brücken, Durchlässe und Stützmauern sind vom Straßenerhalter regelmäßig auf ihre Standfestigkeit zu überprüfen. Nach außergewöhnlichen Ereignissen, wie Hochwasser, Erdbeben, Anprall von Fahrzeugen und dergleichen, hat jedenfalls eine Überprüfung zu erfolgen.
 (5) Der Winterdienst (Aufstellen von Schneezeichen und Schneezäunen, Schneeräumung und Streuung) auf den öffentlichen Straßen obliegt dem jeweiligen Straßenerhalter.
@@ -409,11 +410,11 @@ Auf Antrag der Straßenverwaltung kann die Behörde, wenn es Rücksichten des Be
 (7) Die Behörde hat auf Antrag der Straßenverwaltung die Beseitigung eines durch gesetzwidriges Verhalten (Abs. 1 bis 5) herbeigeführten Zustandes auf Kosten des Verursachers anzuordnen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40005872","since":"2005-10-01"} -->
+<!-- {"label":"§ 35","id":"LBG40007624","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
 
 **§ 35**
 **Anschlüsse von Straßen und Wegen, Zufahrten**
-(1) Anschlüsse von öffentlichen oder nicht öffentlichen Straßen sowie Anschlüsse von Zu- und Abfahrten zu einzelnen Grundstücken an Landesstraßen, Gemeindestraßen oder Interessentenwege dürfen nur mit Zustimmung der jeweiligen Straßenverwaltung angelegt oder abgeändert werden. Die Zustimmung ist zu erteilen, wenn hiedurch für die Leistungsfähigkeit der Straße keine Nachteile zu erwarten sind und dies den in den §§ 7 und 8 enthaltenen Grundsätzen nicht widerspricht. Wird die Zustimmung nicht binnen sechs Wochen ab Einlangen des Ansuchens erteilt, entscheidet die Behörde auf Antrag über die Ausnahmebewilligung. Die Kosten des Baues und der Erhaltung dieser Straßen und Weganschlüsse sowie ihrer allfälligen Änderungen sind von dem Erhalter der angeschlossenen Straße oder des angeschlossenen Grundstückes zu tragen; die Bestimmungen des § 16 Abs. 1 bleiben unberührt.
+(1) Anschlüsse von öffentlichen oder nicht öffentlichen Straßen sowie Anschlüsse von Zu- und Abfahrten zu einzelnen Grundstücken an Landesstraßen, Gemeindestraßen oder Güterwegen dürfen nur mit Zustimmung der jeweiligen Straßenverwaltung angelegt oder abgeändert werden. Die Zustimmung ist zu erteilen, wenn hiedurch für die Leistungsfähigkeit der Straße keine Nachteile zu erwarten sind und dies den in den §§ 7 und 8 enthaltenen Grundsätzen nicht widerspricht. Wird die Zustimmung nicht binnen sechs Wochen ab Einlangen des Ansuchens erteilt, entscheidet die Behörde auf Antrag über die Ausnahmebewilligung. Die Kosten des Baues und der Erhaltung dieser Straßen und Weganschlüsse sowie ihrer allfälligen Änderungen sind von dem Erhalter der angeschlossenen Straße oder des angeschlossenen Grundstückes zu tragen; die Bestimmungen des § 16 Abs. 1 bleiben unberührt.
 (2) Bei einer Änderung in der Art oder im Ausmaß der Benützung eines Anschlusses (Abs. 1) entscheidet auf Antrag der Straßenverwaltung die Behörde unter Bedachtnahme auf die Grundsätze der §§ 7 und 8 über die Anpassung des Anschlusses an die geänderten Verhältnisse; sie kann auch eine gänzliche Entfernung des Anschlusses anordnen. Die Kosten einer Änderung hat der Anschlussberechtigte zu tragen.
 (3) Die Behörde hat auf Antrag der Straßenverwaltung die Beseitigung eines ohne ihre Zustimmung herbeigeführten Zustandes (Abs. 1 und 2) auf Kosten des Betroffenen anzuordnen.
 
@@ -435,10 +436,72 @@ Auf Antrag der Straßenverwaltung kann die Behörde, wenn es Rücksichten des Be
 (3) Die Straßenverwaltung kann - sofern dies nicht den ausdrücklichen Bedingungen der Zustimmung zur Benützung widerspricht - jederzeit, ohne Entschädigung zu leisten, eine entsprechende Abänderung der hergestellten Einrichtungen verlangen, falls dies wegen einer baulichen Umgestaltung der Straße oder aus Verkehrsrücksichten notwendig wird. Die Behörde hat auf Antrag der Straßenverwaltung die Beseitigung eines ohne ihre Zustimmung herbeigeführten Zustandes auf Kosten des Verursachers anzuordnen.
 (4) Die Straßenverwaltung kann die Errichtung und Ausgestaltung von Haltestellen sowie damit in Verbindung stehende Straßenverbreiterungen, Ausweichen und dergleichen vom Ersatz der Kosten abhängig machen.
 
-## § 38
-<!-- {"label":"§ 38","id":"LBG40005875","since":"2005-10-01"} -->
+## § 37a
+<!-- {"label":"§ 37a","id":"LBG40007626","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
 
 **VI. Abschnitt**
+**Umgebungslärmschutz**
+**§ 37a**
+**Erhebung der Hauptverkehrsstraßen**
+(1) Die Landesregierung hat spätestens einen Monat ab Inkrafttreten dieses Gesetzes festzustellen, welche Straßen ein jährliches Verkehrsaufkommen von über sechs Millionen Kraftfahrzeugen aufweisen. Die Gemeinden sind verpflichtet, die von ihnen verwalteten Straßen, auf die diese Voraussetzungen zutreffen, der Landesregierung zeitgerecht bekannt zu geben. Die Meldung ist bis 31. Mai 2010, und danach alle fünf Jahre, zu aktualisieren.
+(2) Die Landesregierung hat bis spätestens 30. November 2008 festzustellen, welche Straßen ein jährliches Verkehrsaufkommen von über drei Millionen Kraftfahrzeuge aufweisen. Abs. 1 zweiter Satz gilt sinngemäß. Die Meldung ist alle fünf Jahre zu aktualisieren.
+(3) Die gemäß Abs. 1 und 2 festgestellten Hauptverkehrsstraßen und die aktualisierten Feststellungen sind spätestens einen Monat nach den genannten Terminen der Kommission der Europäischen Gemeinschaften im Wege der Bundesdienststellen mitzuteilen.
+
+## § 37b
+<!-- {"label":"§ 37b","id":"LBG40007627","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+
+**§ 37b**
+**Strategische Lärmkarten**
+(1) Die Landesregierung hat strategische Lärmkarten zur Bewertung der auf den Verkehr zurückzuführenden Lärmbelastung auszuarbeiten, und zwar
+- a) bis spätestens 31. Mai 2007: eine Karte zur Gesamtbewertung der Belastung, die auf den Lärm von Hauptverkehrsstraßen gemäß § 37a Abs. 1 zurückzuführen ist;
+- b) bis spätestens 31. Mai 2012: eine Karte zur Gesamtbewertung der Belastung, die auf den Lärm von Hauptverkehrsstraßen gemäß § 37a Abs. 2 zurückzuführen ist.
+(2) Die strategischen Lärmkarten (Abs. 1) haben den Anforderungen der Anhänge IV und VI der Richtlinie 2002/49/EG zu entsprechen. Die Lärmsituation ist mittels eines Tag-Abend-Nacht-Lärmindexes sowie eines Nachtlärmindexes darzustellen. Falls die Lärmbelastung ein Ausmaß erreicht, das zu gesundheitsschädlichen Auswirkungen oder unzumutbaren Belästigungen führen könnte, ist diese Überschreitung der Schwellenwerte gesondert darzustellen und die davon betroffene Wohnbevölkerung auszuweisen.
+(3) Im Rahmen der Ausarbeitung der Lärmkarten sind die betroffenen Gemeinden auf Verlangen der Landesregierung verpflichtet,
+- a) die betroffene Wohnbevölkerung zu erheben und die diesbezüglichen Daten zu übermitteln;
+- b) vorhandene Daten zu übermitteln, sofern sie für die Ausarbeitung der Lärmkarten erforderlich sind;
+- c) sonstige Daten zu erheben und zu übermitteln, soweit sie für die Darstellung der Lärmsituation aufgrund des Verkehrs auf Gemeindestraßen erforderlich sind.
+(4) Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Richtlinie 2002/49/EG durch Verordnung nähere Bestimmungen über die Erstellung der Lärmkarten zu erlassen, insbesondere über
+- a) die Lärmindizes sowie die hiefür anzuwendenden Bewertungsmethoden;
+- b) die Schwellenwerte für Straßenlärm;
+- c) die Mindestanforderungen für die Ausarbeitung strategischer Lärmkarten.
+(5) Die strategischen Lärmkarten sind der Europäischen Kommission im Wege der Bundesdienststellen zu übermitteln, und mindestens alle fünf Jahre nach dem Zeitpunkt ihrer Ausarbeitung zu überprüfen und bei Bedarf zu überarbeiten.
+
+## § 37c
+<!-- {"label":"§ 37c","id":"LBG40007628","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+
+**§ 37c**
+**Aktionspläne**
+(1) Die Landesregierung hat auf der Grundlage der strategischen Lärmkarten nach § 37b Abs. 1 Pläne zur Regelung der Lärmprobleme und von Lärmauswirkungen, erforderlichenfalls einschließlich der Lärmminderung (Aktionspläne) auszuarbeiten, und zwar
+- a) bis spätestens 31. Mai 2008: für Hauptverkehrsstraßen gemäß § 37a Abs. 1;
+- b) bis spätestens 31. Mai 2013: für Hauptverkehrsstraßen gemäß § 37a Abs. 2.
+(2) Die Aktionspläne gemäß Abs. 1 haben den Anforderungen des Anhanges V der Richtlinie 2002/49/EG zu entsprechen. Ist in der Lärmkarte ein Ausmaß an Lärmbelastungen ausgewiesen, das zu gesundheitsschädlichen Auswirkungen oder unzumutbaren Belästigungen führen könnte, so sind im betreffenden Aktionsplan Lärmschutzmaßnahmen vorrangig für dieses Gebiet vorzusehen.
+(3) Im Rahmen der Ausarbeitung der Aktionspläne sind die betroffenen Gemeinden verpflichtet, auf Verlangen der Landesregierung mitzuteilen, welche Maßnahmen sie hinsichtlich der von Gemeindestraßen ausgehenden Lärmbelastungen zu ergreifen beabsichtigen.
+(4) Falls Maßnahmen Teil der Aktionspläne werden sollen, die nicht in die Zuständigkeit des Landes fallen, dürfen diese nur mit Zustimmung der betroffenen Stelle aufgenommen werden.
+(5) Die Landesregierung kann unter Berücksichtigung der Erfordernisse der Richtlinie 2002/49/EG durch Verordnung nähere Bestimmungen über die Erstellung der Aktionspläne erlassen.
+(6) Die Aktionspläne sind der Europäischen Kommission im Wege der Bundesdienststellen zu übermitteln und mindestens alle fünf Jahre nach dem Zeitpunkt ihrer Ausarbeitung zu überprüfen und bei Bedarf zu überarbeiten.
+
+## § 37d
+<!-- {"label":"§ 37d","id":"LBG40007629","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+
+**§ 37d**
+**Anhörung und Veröffentlichung**
+(1) Die Landesregierung hat den Entwurf des Aktionsplanes und einen allgemein verständlichen Erläuterungsbericht, die zugehörige strategische Lärmkarte sowie eine verständliche Zusammenfassung der wichtigsten Punkte des Aktionsplanes während der Amtsstunden beim Amt der Landesregierung und den Bezirkshauptmannschaften mindestens sechs Wochen zur öffentlichen Einsicht aufzulegen und der Burgenländischen Landesumweltanwaltschaft zur Stellungnahme zu übermitteln. Die Auflage ist im Amtsblatt für das Land Burgenland kundzumachen.
+(2) Während der Auflagefrist kann jeder schriftlich zum Entwurf des Aktionsplanes Stellung nehmen. Darauf ist in der Kundmachung der Auflage hinzuweisen.
+(3) Die einlangenden Stellungnahmen sind zu würdigen und bei der Erlassung des Aktionsplanes zu berücksichtigen.
+(4) Die Landesregierung hat den von ihr beschlossenen Aktionsplan und die zugehörige strategische Lärmkarte beim Amt der Landesregierung zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Homepage für die Allgemeinheit abrufbar zu halten. Im Amtsblatt für das Land Burgenland ist auf die Auflage beim Amt der Landesregierung und die Fundstelle im Internet hinzuweisen.
+
+## § 37e
+<!-- {"label":"§ 37e","id":"LBG40007630","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+
+**§ 37e**
+**Umweltprüfung für Aktionspläne**
+(1) Ein Aktionsplan ist vor seiner Erlassung oder Änderung einer Umweltprüfung zu unterziehen, wenn die Voraussetzungen des § 10a des Burgenländischen Raumplanungsgesetzes sinngemäß vorliegen.
+(2) Die §§ 10a bis 10d, 10e Abs. 1, §§ 10f und 10g des Burgenländischen Raumplanungsgesetzes sind sinngemäß anzuwenden. Der Umweltbericht hat Teil des nach § 37d Abs. 1 mit dem Entwurf des Aktionsplanes aufzulegenden Erläuterungsberichtes zu sein. Die Erklärung nach § 10f Abs. 2 des Burgenländischen Raumplanungsgesetzes ist gemeinsam mit dem Aktionsplan nach § 37d Abs. 4 zu veröffentlichen.
+
+## § 38
+<!-- {"label":"§ 38","id":"LBG40007625","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+
+**VII. Abschnitt**
 **Zuständigkeiten; Straf-, Übergangs- und Schlussbestimmungen**
 **§ 38**
 **Straßenbehörden**
@@ -487,7 +550,7 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fal
 - l) entgegen § 37 Abs. 2 Straßengrund unbefugt benutzt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40005879","since":"2005-10-01"} -->
+<!-- {"label":"§ 42","id":"LBG40007631","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
 
 **§ 42**
 **Übergangsbestimmungen**
@@ -499,6 +562,7 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fal
 (6) Derzeit nach dem Bundesstraßengesetz 1971 anhängige Verwaltungsverfahren bezüglich der Straßen, die mit dem Bundesstraßenübertragungsgesetz BGBl. I Nr. 50/2002 dem Land Burgenland übertragen wurden, sind nach den Bestimmungen dieses Gesetzes unter Berücksichtigung der bisherigen Verfahrensergebnisse fortzuführen. Auch für Rückübereignungsansprüche hinsichtlich für Bundesstraßenzwecke enteigneter - aber nunmehr dem Land Burgenland übertragenen - Liegenschaften gelten die Bestimmungen des Burgenländischen Straßengesetzes 2004.
 (7) Trassenverordnungen gemäß § 4 BStG für Straßen, die mit dem Bundesstraßenübertragungsgesetz BGBl. I Nr. 50/2002 dem Land Burgenland übertragen wurden, aber noch nicht fertiggestellt wurden, gelten als Verordnungen der Landesregierung.
 (8) Dieses Landesgesetz wurde einem Informationsverfahren im Sinn der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, geändert durch die Richtlinie 98/48/EG des Europäischen Parlaments und des Rates vom 20. Juli 1998 unterzogen.
+(9) § 7 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 10/2007 gilt nur für Planungen von Straßen, mit deren Bau erst nach dem 1. März 2007 begonnen wird.
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG40005880","since":"2005-10-01"} -->
@@ -519,3 +583,13 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fal
 - c) Eisenbahnenteignungsgesetz 1954, BGBl. Nr. 71/1954, zuletzt geändert durch das Gesetz BGBl. I Nr. 112/2003,
 - d) Allgemeines bürgerliches Gesetzbuch (ABGB), JGS 946/1811, zuletzt geändert durch das Gesetz BGBl. I Nr. 51/2005.
 - e) Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. I Nr. 51/1991, zuletzt geändert durch das Gesetz BGBl. Nr. 10/2004
+
+## § 44
+<!-- {"label":"§ 44","id":"LBG40007632","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+
+**§ 44**
+**Umsetzungshinweise**
+Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften umgesetzt:
+- a) Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21. 07. 2001
+S. 30;
+- b) Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12.
