@@ -1,0 +1,174 @@
+---
+title: "Fachkundebeurteilungsverordnung"
+short: "FachKBV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 37/2007"
+source_id: "20005251"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Fachkundebeurteilungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40086452","since":"2007-02-21"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 1. Diese Verordnung gilt für die Beurteilung der erforderlichen Fachkunde bei der Zulassung von Umweltgutachtern und bei der Aufsicht über Umweltgutachter.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40086453","since":"2007-02-21"} -->
+
+**Ziel**
+§ 2. Diese Verordnung legt nähere Bestimmungen für die Beurteilung der erforderlichen Fachkunde bei der Zulassung von Umweltgutachtern und der Aufsicht über Umweltgutachter insbesondere hinsichtlich der gemäß §§ 2, 3 iVm § 9 UMG vorzulegenden Dokumentation und Unterlagen, hinsichtlich der gemäß § 4 UMG zu überprüfenden organisatorischen Strukturen und praktischen Fähigkeiten, hinsichtlich der gemäß §§ 4 und 9 UMG vorgesehenen Beurteilung der allgemeinen und sektoriellen Fachkunde im Rahmen von mündlichen Prüfungen sowie der sonstigen Anforderungen für eine Beurteilung der Fachkunde bei der Zulassung und Aufsicht fest.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40086454","since":"2007-02-21"} -->
+
+**Office Audit**
+§ 3. (1) Zur Überprüfung und Beurteilung gemäß § 4 Abs. 1 Z 1 UMG iVm Anhang V der EMAS-V (Verordnung Nr. 761/2001/EG des Europäischen Parlaments und des Rates vom 19. März 2001 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung, ABl. Nr. L 114/1 vom 24.4.2001), ob die organisatorischen Strukturen und sonstigen Vorkehrungen geeignet sind, die fachliche Qualität des Umweltgutachters sicherzustellen, sind der Zulassungsstelle bei der Erstzulassung und wiederkehrenden Aufsicht folgende Unterlagen vorzulegen:
+- 1. ein Organigramm, aus dem die Struktur der Umweltgutachterorganisation mit einer klaren Zuordnung der Verantwortlichkeiten, eine Definition des Arbeitsverhältnisses der einzelnen gutachterlich tätigen Mitglieder sowie Angaben über Art und Umfang der Zeichnungsberechtigung der einzelnen Mitglieder und deren Qualifizierung als leitende/r UmweltgutachterIn oder Teammitglied hervorgeht;
+- 2. eine Dokumentation über das Begutachtungsverfahren einschließlich Prüfungsgrundsätze, Regeln, Abläufe, Entscheidungsstrukturen;
+- 3. schriftlich festgelegte Verfahren für die Zusammensetzung des GutachterInnenteams zur Gewährleistung, dass die mit der Begutachtung von Organisationen beauftragten Mitglieder der Umweltweltgutachterorganisation in diesem Tätigkeitsbereich fachkundig sind und jeweils ein/e LeiterIn des Begutachtungsteams benannt ist;
+- 4. ein aktuelles Verzeichnis über die gutachterlich tätigen Mitglieder der Umweltgutachterorganisation, welches insbesondere folgende Angaben zu enthalten hat:
+  - a) Name und Anschrift,
+  - b) Ausbildung und Berufsbezeichnung,
+  - c) bisherige Tätigkeitsbereiche,
+  - d) Erfahrungen und Weiterbildung für die Tätigkeit der Umweltbegutachtungen,
+  - e) sektorielle Fachkunde;
+- 5. ein nachprüfbares System zur Gewährleistung der Unabhängigkeit und Integrität aller Mitglieder des GutachterInnenteams;
+- 6. ein Berichts- und Informationswesen, das auf Grundlage des Anhangs V der EMAS-V eine reibungslose Kommunikation zwischen Umweltgutachter und Unternehmen gewährleistet;
+- 7. ein Nachweis über die Dokumentations- und Überwachungsmechanismen im Sinne der EMAS-VO und des UMG zur Nachvollziehbarkeit von Daten und Informationen;
+- 8. bei der wiederkehrenden Aufsicht ist zusätzlich die Qualität der Begutachtungen insbesondere anhand der im Überwachungszeitraum durchgeführten Begutachtungsfälle nachzuweisen;
+- 9. bei der wiederkehrenden Aufsicht sind Nachweise bezüglich der Aufrechterhaltung der Qualifikation in den letzten 24 Monaten in Form einer Dokumentation von einschlägigen Tätigkeiten in der Begutachtung und Auditierung sowie von einschlägigen Schulungen vorzulegen.
+(2) Zur Überprüfung und Beurteilung gemäß § 4 UMG gilt für Einzelgutachter der Abs. 1 Z 2 und 5 bis 9 sinngemäß.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40086455","since":"2007-02-21"} -->
+
+**Witness Audit**
+§ 4. (1) Eine Überprüfung der erforderlichen Fähigkeiten des Umweltgutachters gemäß § 4 Abs. 1 Z 2 UMG bei seiner Arbeit in Organisationen erfolgt gemäß Anhang V der EMAS-V und insbesondere anhand nachstehender Kriterien:
+- 1. die Umsetzung der Prüfungsmethodologien und Verfahren gemäß § 3 Abs. 1 Z 2, 3 und 5;
+- 2. Vorliegen der grundlegenden Fachkenntnisse und sektoriellen Kenntnisse bei der Umsetzung der Anforderungen gemäß Anhang V
+5.2.1 lit. a bis g der EMAS-V;
+- 3. Überprüfung der Qualität der Begutachtungen insbesondere anhand der hiefür erforderlichen Dokumente und
+- 4. Überprüfung der Einhaltung der umweltrelevanten Rechtsvorschriften.
+(2) Der Zulassungsstelle sind zwei Wochen vor Durchführung der Überwachungsmaßnahme der Auditplan und weitere für die Begutachtung relevante Dokumente vorzulegen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40086456","since":"2007-02-21"} -->
+
+**Aufsicht**
+§ 5. Die Ausübung der Tätigkeit der Umweltgutachter unterliegt der Aufsicht der Zulassungsstelle gemäß Anhang V 5.3 der EMAS-V.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40086457","since":"2007-02-21"} -->
+
+**2. Abschnitt**
+**Fachkundeprüfung**
+**Zulassungsvoraussetzungen**
+§ 6. Der Zulassungsstelle ist ein schriftlicher Antrag auf Zulassung zur Prüfung zu übermitteln. Zur Prüfung
+- a) der grundlegenden Fachkenntnisse gemäß § 4 Abs. 1 Z 3 UMG ist zuzulassen, wer zumindest die Voraussetzungen für die Zulassung als Teammitglied gemäß § 3 Abs. 2 bis 5 UMG erfüllt;
+- b) der sektoriellen Fachkenntnisse ist zuzulassen, wer als Umwelteinzelgutachter, oder als Mitglied einer Umweltgutachterorganisation, als leitender Umweltgutachter oder als Teammitglied zugelassen ist. Das diesbezügliche Ansuchen hat Angaben über den/die beantragten NACE Code/s (Gruppengliederung) zu enthalten. Die Zulassungsstelle kann Unterlagen zum Nachweis der vorhandenen fachlichen Qualifikation im angesuchten Bereich verlangen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40086458","since":"2007-02-21"} -->
+
+**Prüfungstermin**
+§ 7. Auf Grund von Anträgen zur Prüfung sind nach Bedarf Prüfungstermine festzusetzen, jedoch mindestens einmal jährlich. Die Prüfungskandidaten werden von der Zulassungsstelle mindestens zwölf Wochen im Vorhinein vom Prüfungstermin in Kenntnis gesetzt. Der Antrag auf Zulassung zur Prüfung hat mindestens sechs Wochen vor dem festgesetzten Prüfungstermin zu erfolgen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40086459","since":"2007-02-21"} -->
+
+**Prüfungskommission**
+§ 8. (1) Die Prüfungskommission hinsichtlich der Prüfung der grundlegenden Fachkenntnisse setzt sich aus einem Vorsitzenden und mindestens drei weiteren PrüfungskommissärInnen zu den in § 9 Abs. 2 angeführten Bereichen zusammen.
+(2) Die Prüfungskommission der sektoriellen Fachkenntnisse setzt sich aus einem/r Vorsitzenden und zumindest aus einem/r weiteren PrüfungskommissärIn zu den in § 9 Abs. 3 angeführten Bereichen zusammen.
+(3) Der/die Vorsitzende der Prüfungskommission wird von der Zulassungsstelle bestellt.
+(4) Die PrüfungskommissärInnen sind aus der gemäß § 4 UMG Abs. 2 zu führenden Sachverständigenliste zu wählen und zu bestellen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40086460","since":"2007-02-21"} -->
+
+**Prüfungsinhalt**
+§ 9. (1) Die einschlägigen Kenntnisse und Fähigkeiten sind in einer mündlichen Prüfung nachzuweisen, wobei insbesondere der interdisziplinäre Zusammenhang der in den in Abs. 2 und 3 dargestellten Fachbereiche bewertet wird.
+(2) Die Prüfung der grundlegenden Fachkenntnisse hat die Beantwortung von Prüfungsfragen aus folgenden Fachgebieten zu umfassen:
+- 1. Methodologien der Umweltbetriebsprüfung, insbesondere Systemprüfung, Audittechnik, qualitative Methoden der Befragung, Beobachtung und Inhaltsanalyse;
+- 2. Managementinformation und –verfahren, insbesondere
+  - a) Kenntnis und Verständnis der EMAS-V einschließlich der von der Europäischen Kommission erstellten Leitlinien zur Anwendung der EMAS-V und der einschlägigen Normen,
+  - b) allgemeinen Funktionsweise von Umwelt- und Risikomanagement,
+  - c) Ökocontrolling,
+  - d) Umweltinformationssysteme, Risikokommunikation;
+  - e) ökologische Bewertungsmethoden und standortbezogene Umweltanalysen und
+  - f) Kenntnis der Begutachtung von Informationen (Umwelterklärung);
+- 3. Ökologie und naturwissenschaftliche Grundlagen, insbesondere
+  - a) Grundlagen ökologischer Kreisläufe und Systemzusammenhänge,
+  - b) Emissions-, Diffusions- und Immissionszusammenhänge zwischen Tätigkeiten von Organisationen und Ökosystemen und
+  - c) Beurteilung der Einwirkung von Schadstoffen, Lärm, Gerüchen, Strahlen und sonstigen Wirkmedien und -faktoren auf Mensch und Umwelt;
+- 4. Grundlagen des Umweltrechts insbesondere
+  - a) Betriebsanlagenrecht (insbesondere Gewerbeordnung),
+  - b) Luftreinhalterecht,
+  - c) Forstrecht,
+  - d) Abfallrecht,
+  - e) Wasserrecht,
+  - f) Chemikalienrecht,
+  - g) Allgemeines Umweltrecht wie insbesondere UMG, Umweltverträglichkeitsprüfungsgesetz, Umweltinformationsgesetz und einschlägige Vorschriften des Strafgesetzbuches und des Allgemeinen bürgerlichen Gesetzbuches und
+  - h) Gefahrguttransportrecht (GGBG, ADR, IATA-DGR, RID, ADN, IMDG);
+- 5. Allgemeine Umwelttechnik insbesondere
+  - a) Grundlagen der Verfahrenstechnik,
+  - b) Abfallbehandlungs- und Verwertungstechnologien,
+  - c) Technologien bei Emissionen in Luft, Wasser und Boden sowie bei Emissionen von Lärm,
+  - d) Grundzüge der Energietechnik und
+  - e) Sicherheits- oder Gefahrenanalyse;
+(3) Die Prüfung der sektoriellen Fachkenntnisse umfasst folgende Teilbereiche:
+- 1. Kenntnis und Verständnis von relevanten Umweltfragen;
+- 2. Grundlagen des Umweltrechts in dem/den beantragten Sektoren gemäß § 1a Abs. 6 UMG;
+- 3. Kenntnis und Überblick über umweltbezogene technische Aspekte in dem/den beantragten Sektoren und
+- 4. Kenntnis der Begutachtung von Informationen (Umwelterklärung) in dem/den beantragten Sektoren.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40086461","since":"2007-02-21"} -->
+
+**Prüfungsverlauf**
+§ 10. Die Prüfungen sind mündlich und in deutscher Sprache abzulegen. Die Prüfungen sind öffentlich.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40086462","since":"2007-02-21"} -->
+
+**Prüfung der allgemeinen Fachkenntnisse**
+§ 11. (1) Die Prüfung der allgemeinen Fachkenntnisse soll in einer Gesamtdauer von etwa 120 – 180 Minuten durchgeführt werden. In Ausnahmefällen kann die Prüfungsdauer unterschritten werden.
+(2) Über den Verlauf der Teilprüfung ist ein von dem/r jeweiligen PrüfungskommissärIn unterfertigtes Protokoll zu erstellen, das dem/r Vorsitzenden der Prüfungskommission zu übergeben ist. Im Prüfungsprotokoll sind die dem/r Prüfenden gestellten Fragen festzuhalten und anzugeben, ob die Teilprüfung als „bestanden“ oder „nicht bestanden“ zu qualifizieren ist. Im Falle einer Unterschreitung der Prüfungsdauer ist der Grund für die Abweichung sowie die tatsächliche Prüfungsdauer im Prüfungsprotokoll festzuhalten.
+(3) Eine Prüfung gilt als bestanden, wenn sämtliche Teilbereiche mit „bestanden“ beurteilt worden sind. Bei Nichtbestehen einzelner Teilbereiche der Prüfung sind nur diese zu wiederholen.
+(4) Die Ergebnisse der Prüfung sind dem/r Prüfungskandidaten/In von dem/r Vorsitzenden in Anwesenheit der Mitglieder der Prüfungskommission im Anschluss an die Prüfung bekannt zu geben.
+(5) Eine nicht bestandene Prüfung kann zweimal wiederholt werden. Die Wiederholung einer Prüfung kann frühestens einen Monat danach erfolgen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40086463","since":"2007-02-21"} -->
+
+**Zeugnis**
+§ 12. (1) Über die bestandene Prüfung ist ein Zeugnis auszustellen, das die Beurteilung des Prüfungsergebnisses zu enthalten hat.
+(2) Das Original des Zeugnisses ist dem Prüfling spätestens zwei Wochen nach der Prüfung auszuhändigen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40086464","since":"2007-02-21"} -->
+
+**Prüfung der sektoriellen Fachkenntnisse**
+§ 13. Die Dauer der Prüfung der sektoriellen Fachkenntnisse ist vom beantragten sektoriellen Zulassungsumfang abhängig. Die Dauer der Prüfung der sektoriellen Fachkenntnisse soll mindestens 60 Minuten betragen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40086466","since":"2007-02-21"} -->
+
+**Gebühren**
+§ 14. Der Antragsteller hat für die zur Prüfung herangezogenen Mitglieder der Prüfungskommission, sofern es sich dabei um amtliche Sachverständige handelt, Gebühren gemäß der Bundes-Kommissionsgebührenverordnung BGBl. Nr. 246/1976 i.d.F. BGBl. Nr. 526/1982 zu entrichten. Die Gebühren der PrüfungskomissärInnen, die nicht amtliche Sachverständige sind, sind vom Antragsteller zu tragen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40086467","since":"2007-02-21"} -->
+
+**3. Abschnitt**
+**Schlussbestimmungen**
+**In-Kraft-Treten**
+§ 15. (1) Mit In-Kraft-Treten dieser Verordnung tritt die Fachkundebeurteilungsverordnung – FachKBV, BGBl. Nr. 549/1996 außer Kraft.
+(2) Die in dieser Verordnung verwendeten Bezeichnungen sind geschlechtsneutral.
