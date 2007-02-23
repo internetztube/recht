@@ -259,7 +259,7 @@ Verkehr mit dem Ausland
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40086380","since":"2004-09-29","amended_by":"BGBl. I Nr. 6/2007"} -->
+<!-- {"label":"§ 17b","id":"NOR40086325","since":"2007-02-23","amended_by":"BGBl. I Nr. 6/2007"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -298,6 +298,15 @@ Verkehr mit dem Ausland
 (16) Abschnitt K Z 13 und Abschnitt L Z 1 des Teiles 2 der Anlage zu § 2 in der Fassung BGBl. I Nr. 73/2004 treten mit 1. September 2004 in Kraft.
 (16a) Abschnitt A Z 17 und Abschnitt E Z 2 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2004 tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages der Kundmachung des genannten Bundesgesetzes im Bundesgesetzblatt, in Kraft. Zugleich treten Abschnitt I Z 23 und Abschnitt J Z 17 des Teiles 2 der Anlage zu § 2 außer Kraft.
 (17) Abschnitt H des Teiles 2 der Anlage zu § 2 in der Fassung BGBl. I Nr. 92/2005 tritt mit 1. August 2005 in Kraft.
+(18) Für das In-Kraft-Treten durch die Bundesministeriengesetz-Novelle 2007, BGBl. I Nr. 6/2007, neu gefasster oder eingefügter Bestimmungen, für das Außer-Kraft-Treten durch dasselbe Bundesgesetz aufgehobener Teile dieses Bundesgesetzes sowie für den Übergang zur neuen Rechtslage gelten §§ 16 und 16a sowie die folgenden Bestimmungen:
+- 1. § 1 Abs. 1, § 12, § 15, § 17 Abs. 2 Z 8, Z 2 des Teiles 1 der Anlage zu § 2 sowie Abschnitt A Z 14 bis 17, die Überschrift des Abschnitts B, die Bezeichnungen der neuen Abschnitte J, C, D, E, F, G, H und I, Abschnitt C (neu) Z 2, die Überschrift des Abschnitts D (neu), Abschnitt D (neu) Z 2 bis 4 und Z 7 bis 13, Abschnitt E (neu) Z 3, Abschnitt G (neu), Abschnitt H (neu) Z 4, die Überschrift des Abschnitts I (neu), Abschnitt I (neu) Z 5, 6, 7 und 8, Abschnitt J (neu), Abschnitt K Z 13, Abschnitt L Z 1 und 5 sowie Abschnitt M des Teiles 2 der Anlage zu § 2 treten mit 1. März 2007 in Kraft. Zugleich tritt der bisherige Abschnitt J Z 7 bis 11, 13 und 14 des Teiles 2 der Anlage zu § 2 außer Kraft.
+- 2. § 17b Abs. 16a tritt mit 29. September 2004 in Kraft.
+- 3. § 16 Z 6 ist bezüglich
+  - a) der aus dem Bundeskanzleramt in das Bundesministerium für Unterricht, Kunst und Kultur,
+  - b) der aus dem Bundesministerium für Bildung, Wissenschaft und Kultur in das Bundesministerium für Wissenschaft und Forschung,
+  - c) der aus dem Bundesministerium für Gesundheit und Frauen in das Bundeskanzleramt sowie
+  - d) der aus dem Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz in das Bundesministerium für Gesundheit, Familie und Jugend
+übernommenen Bediensteten anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
