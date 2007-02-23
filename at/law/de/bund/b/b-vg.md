@@ -776,9 +776,9 @@ Artikel 63. (1) Eine behördliche Verfolgung des Bundespräsidenten ist nur zul�
 (2) Der Antrag auf Verfolgung des Bundespräsidenten ist von der zuständigen Behörde beim Nationalrat zu stellen, der beschließt, ob die Bundesversammlung damit zu befassen ist. Spricht sich der Nationalrat dafür aus, hat der Bundeskanzler die Bundesversammlung sofort einzuberufen.
 
 ## Art. 64
-<!-- {"label":"Art. 64","id":"NOR40045785","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 64","id":"NOR40086391","since":"2007-02-23","amended_by":"BGBl. I Nr. 5/2007"} -->
 
-Artikel 64. (1) Wenn der Bundespräsident verhindert ist, gehen alle seine Funktionen zunächst auf den Bundeskanzler über. Dauert die Verhinderung jedoch länger als 20 Tage, oder ist der Bundespräsident gemäß Art. 60 Abs. 6 an der ferneren Ausübung seines Amtes verhindert, so üben der Präsident, der zweite Präsident und der dritte Präsident des Nationalrates als Kollegium die Funktionen des Bundespräsidenten aus. Das Gleiche gilt, wenn die Stelle des Bundespräsidenten dauernd erledigt ist.
+Artikel 64. (1) Wenn der Bundespräsident verhindert ist, gehen alle seine Funktionen zunächst auf den Bundeskanzler über. Ein Aufenthalt in einem anderen Mitgliedstaat der Europäischen Union gilt nicht als Verhinderung. Dauert die Verhinderung jedoch länger als 20 Tage, oder ist der Bundespräsident gemäß Art. 60 Abs. 6 an der ferneren Ausübung seines Amtes verhindert, so üben der Präsident, der zweite Präsident und der dritte Präsident des Nationalrates als Kollegium die Funktionen des Bundespräsidenten aus. Das Gleiche gilt, wenn die Stelle des Bundespräsidenten dauernd erledigt ist.
 (2) Das nach Abs. 1 mit der Ausübung der Funktion des Bundespräsidenten betraute Kollegium entscheidet mit Stimmenmehrheit. Der Vorsitz im Kollegium obliegt dem Präsidenten des Nationalrates, ebenso dessen Vertretung in der Öffentlichkeit.
 (3) Ist einer oder sind zwei der Präsidenten des Nationalrates verhindert, oder ist deren Stelle dauernd erledigt, so bleibt das Kollegium auch ohne deren Mitwirkung beschlussfähig; entsteht dadurch Stimmengleichheit, so gibt die Stimme des ranghöheren Präsidenten den Ausschlag.
 (4) Im Falle der dauernden Erledigung der Stelle des Bundespräsidenten hat die Bundesregierung sofort die Wahl des neuen Bundespräsidenten anzuordnen; das Kollegium hat nach erfolgter Wahl die Bundesversammlung unverzüglich zur Angelobung des Bundespräsidenten einzuberufen.
@@ -807,6 +807,12 @@ Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung
 Artikel 67. (1) Alle Akte des Bundespräsidenten erfolgen, soweit nicht verfassungsmäßig anderes bestimmt ist, auf Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers. Inwieweit die Bundesregierung oder der zuständige Bundesminister hiebei selbst an Vorschläge anderer Stellen gebunden ist, bestimmt das Gesetz.
 (2) Alle Akte des Bundespräsidenten bedürfen, soweit nicht verfassungsgesetzlich anderes bestimmt ist, zu ihrer Gültigkeit der Gegenzeichnung des Bundeskanzlers oder der zuständigen Bundesminister.
 
+## Art. 67a
+<!-- {"label":"Art. 67a","id":"NOR40086392","since":"2007-02-23","amended_by":"BGBl. I Nr. 5/2007"} -->
+
+Artikel 67a. (1) Zur Unterstützung des Bundespräsidenten bei der Besorgung seiner Amtsgeschäfte ist die Präsidentschaftskanzlei berufen, die dem Bundespräsidenten untersteht.
+(2) Art. 67 gilt nicht für die Ernennung von Bediensteten der Präsidentschaftskanzlei und die Verleihung von Amtstiteln an diese sowie für Akte des Bundespräsidenten in Ausübung der Diensthoheit diesen gegenüber.
+
 ## Art. 68
 <!-- {"label":"Art. 68","id":"NOR40045788","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
@@ -815,11 +821,11 @@ Artikel 68. (1) Der Bundespräsident ist für die Ausübung seiner Funktionen de
 (3) Zu einem Beschluss, mit dem eine Anklage im Sinne des Art. 142 erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Mitglieder jedes der beiden Vertretungskörper und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 
 ## Art. 69
-<!-- {"label":"Art. 69","id":"NOR40045789","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 69","id":"NOR40086393","since":"2007-02-23","amended_by":"BGBl. I Nr. 5/2007"} -->
 
-2. Bundesregierung
+**2. Bundesregierung**
 Artikel 69. (1) Mit den obersten Verwaltungsgeschäften des Bundes sind, soweit diese nicht dem Bundespräsidenten übertragen sind, der Bundeskanzler, der Vizekanzler und die übrigen Bundesminister betraut. Sie bilden in ihrer Gesamtheit die Bundesregierung unter dem Vorsitz des Bundeskanzlers.
-(2) Der Vizekanzler ist zur Vertretung des Bundeskanzlers in dessen gesamtem Wirkungsbereich berufen. Für den Fall der gleichzeitigen Verhinderung des Bundeskanzlers und des Vizekanzlers betraut der Bundespräsident ein Mitglied der Bundesregierung mit der Vertretung. Sind der Bundeskanzler und der Vizekanzler gleichzeitig verhindert, ohne dass ein Vertreter bestellt worden ist, so wird der Bundeskanzler durch das dienstälteste, bei gleichem Dienstalter durch das an Jahren älteste, nicht verhinderte Mitglied der Bundesregierung vertreten.
+(2) Der Vizekanzler ist zur Vertretung des Bundeskanzlers in dessen gesamtem Wirkungsbereich berufen. Sind der Bundeskanzler und der Vizekanzler gleichzeitig verhindert, so wird der Bundeskanzler durch das dienstälteste, bei gleichem Dienstalter durch das an Jahren älteste, nicht verhinderte Mitglied der Bundesregierung vertreten.
 (3) Die Bundesregierung ist beschlussfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend ist.
 
 ## Art. 70
@@ -842,7 +848,7 @@ Artikel 72. (1) Die Mitglieder der Bundesregierung werden vor Antritt ihres Amte
 (3) Diese Bestimmungen sind auch auf die Fälle des Art. 71 sinngemäß anzuwenden.
 
 ## Art. 73
-<!-- {"label":"Art. 73","id":"NOR40045793","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 73","id":"NOR40086394","since":"2007-02-23","amended_by":"BGBl. I Nr. 57/2010"} -->
 
 Artikel 73. (1) Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut der Bundespräsident auf Vorschlag des Bundeskanzlers im Einvernehmen mit dem zu vertretenden Bundesminister oder, falls dies nicht möglich ist, im Einvernehmen mit dem Vizekanzler einen der Bundesminister, einen dem verhinderten Bundesminister beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit der Vertretung. Dieser Vertreter trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76). Ein Aufenthalt in einem anderen Mitgliedstaat der Europäischen Union gilt nicht als Verhinderung.
 (2) Der jeweils zuständige Bundesminister kann die Befugnis, an den Tagungen des Rates der Europäischen Union teilzunehmen und in diesem Rahmen zu einem bestimmten Vorhaben die Verhandlungen zu führen und die Stimme abzugeben, einem anderen Bundesminister oder einem Staatssekretär übertragen.
@@ -875,10 +881,10 @@ Artikel 77. (1) Zur Besorgung der Geschäfte der Bundesverwaltung sind die Bunde
 (4) Der Bundeskanzler und die übrigen Bundesminister können ausnahmsweise auch mit der Leitung eines zweiten Bundesministeriums betraut werden.
 
 ## Art. 78
-<!-- {"label":"Art. 78","id":"NOR12012631","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 78","id":"NOR40086395","since":"2007-02-23","amended_by":"BGBl. I Nr. 5/2007"} -->
 
 Artikel 78. (1) In besonderen Fällen können Bundesminister auch ohne gleichzeitige Betrauung mit der Leitung eines Bundesministeriums bestellt werden.
-(2) Den Bundesministern können zur Unterstützung in der Geschäftsführung und zur parlamentarischen Vertretung Staatssekretäre beigegeben werden, die in gleicher Weise wie die Bundesminister bestellt werden und aus dem Amt scheiden.
+(2) Den Bundesministern können zur Unterstützung in der Geschäftsführung und zur parlamentarischen Vertretung Staatssekretäre beigegeben werden, die in gleicher Weise wie die Bundesminister bestellt werden und aus dem Amt scheiden. Der Bundeskanzler kann seine Angelegenheiten im Nationalrat und im Bundesrat im Einvernehmen mit dem Vizekanzler, der mit der Leitung eines Bundesministeriums betraut ist, durch einen Staatssekretär, der diesem beigegeben ist, wahrnehmen lassen. Der Vizekanzler, der mit der Leitung eines Bundesministeriums betraut ist, kann seine Angelegenheiten im Nationalrat und im Bundesrat im Einvernehmen mit dem Bundeskanzler durch einen Staatssekretär, der diesem beigegeben ist, wahrnehmen lassen.
 (3) Der Bundesminister kann den Staatssekretär mit dessen Zustimmung auch mit der Besorgung bestimmter Aufgaben betrauen. Der Staatssekretär ist dem Bundesminister auch bei Erfüllung dieser Aufgaben unterstellt und an seine Weisungen gebunden.
 
 ## Art. 78a
