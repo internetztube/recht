@@ -194,17 +194,6 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 40% beträgt. §11 Abs.2 zweite
 **Vorrang bei der Aus- und Weiterbildung**
 § 11d. Frauen sind zur Teilnahme an Aus- und Weiterbildungsmaßnahmen, die zur Übernahme höherwertiger Verwendungen (Funktionen) qualifizieren, entsprechend den Vorgaben des Frauenförderungsplanes vorrangig zuzulassen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40052829","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
-
-3. Abschnitt
-Berichtswesen
-Bericht an die Bundesministerin oder den Bundesminister für
-Gesundheit und Frauen
-§ 12. (1) Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März des auf den Ablauf jedes zweijährigen Geltungszeitraumes der Frauenförderungspläne folgenden Jahres der Bundesministerin oder dem Bundesminister für Gesundheit und Frauen über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung in ihrem oder seinem Ressort im jeweils letzten Geltungszeitraum des Frauenförderungsplanes für das Ressort zu berichten.
-(2) Diese Berichte haben nach dienst- und besoldungsrechtlichen Kriterien gegliederte statistische und anonymisierte Daten sowie Vorschläge zum Abbau der Benachteiligungen von Frauen im Ressort zu enthalten. Die Bundesministerin oder der Bundesminister für Gesundheit und Frauen hat durch Verordnung festzulegen, welche statistische und anonymisierte Daten in diese Berichte aufzunehmen sind und welche dieser Daten automationsunterstützt ermittelt, verarbeitet, übermittelt sowie veröffentlicht werden dürfen.
-(3) Der von der Bundesministerin oder vom Bundesminister für Gesundheit und Frauen der Bundesregierung vorzulegende Bericht hat auch anonymisierte Angaben über die das 1. Hauptstück des I. Teiles dieses Bundesgesetzes betreffende Tätigkeit der Gleichbehandlungskommission, insbesondere über die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission, gegliedert nach Ressorts, sowie Vorschläge zur Verwirklichung der Gleichbehandlung nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes im Bundesdienst zu enthalten.
-
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40052830","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
 
@@ -397,14 +386,14 @@ Einteilung
 - 5. die Kontaktfrauen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40072903","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40089088","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 1. Abschnitt
 Gleichbehandlungskommission
 Einrichtung
-§ 22. (1) Beim Bundesministerium für Gesundheit und Frauen ist die Gleichbehandlungskommission des Bundes (in der Folge "Kommission" genannt) einzurichten.
+§ 22. (1) Beim Bundeskanzleramt ist die Gleichbehandlungskommission des Bundes (in der Folge "Kommission" genannt) einzurichten.
 (2) Der Kommission gehören als Mitglieder an:
-- 1. eine Vertreterin oder ein Vertreter des Bundesministeriums für Gesundheit und Frauen, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
+- 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. zwei Personen, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben haben,
 - 3. eine auf Vorschlag des Bundeskanzlers bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
 - 4. zwei Vertreterinnen oder Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
@@ -413,8 +402,8 @@ Einrichtung
   - b) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Fernmeldebediensteten.
 Die Mitglieder (Ersatzmitglieder) nach Z 1 bis 3 müssen den Abschluss der rechtswissenschaftlichen Studien aufweisen.
 (3) Für jedes der in Abs. 2 Z 1 bis 5 genannten Mitglieder ist mindestens ein Ersatzmitglied zu bestellen.
-(4) Die in Abs. 2 Z 1 bis 3 genannten Mitglieder (Ersatzmitglieder) werden von der Bundesministerin oder vom Bundesminister für Gesundheit und Frauen, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 4 und 5 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
-(5) Üben die in Abs. 2 Z 4 und 5 genannten Institutionen ihr Bestellungsrecht nicht binnen vier Wochen nach Aufforderung aus, so hat die Bundesministerin oder der Bundesminister für Gesundheit und Frauen die erforderlichen Mitglieder (Ersatzmitglieder) selbst zu bestellen. Wiederbestellungen sind zulässig.
+(4) Die in Abs. 2 Z 1 bis 3 genannten Mitglieder (Ersatzmitglieder) werden von der Bundesministerin oder vom Bundesminister für Frauen, Medien und öffentlichen Dienst, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 4 und 5 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
+(5) Üben die in Abs. 2 Z 4 und 5 genannten Institutionen ihr Bestellungsrecht nicht binnen vier Wochen nach Aufforderung aus, so hat die Bundesministerin oder der Bundesminister für Frauen, Medien und öffentlichen Dienst die erforderlichen Mitglieder (Ersatzmitglieder) selbst zu bestellen. Wiederbestellungen sind zulässig.
 (6) Im Bedarfsfall ist die Kommission durch Neubestellung von Mitgliedern für den Rest der Funktionsdauer zu ergänzen.
 (7) Die oder der Vorsitzende des Senates I hat die Tätigkeit der Kommission zu koordinieren und insbesondere die Senate zu bilden.
 
@@ -428,19 +417,19 @@ Die Mitglieder (Ersatzmitglieder) nach Z 1 bis 3 müssen den Abschluss der recht
 (2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der Rasse oder ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40072904","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 22b","id":"NOR40089089","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Zusammensetzung der Senate
 § 22b. (1) Jeder Senat hat aus der oder dem Vorsitzenden oder deren oder dessen Stellvertreterin oder Stellvertreter und weiteren Mitgliedern zu bestehen. Ein Mitglied kann auch beiden Senaten angehören.
 (2) Jedem Senat gehören als Mitglieder an:
-- 1. eine Vertreterin oder ein Vertreter des Bundesministeriums für Gesundheit und Frauen, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
+- 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. eine Person, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben hat,
 - 3. eine auf Vorschlag des Bundeskanzlers bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
 - 4. eine Vertreterin oder ein Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 5. zwei Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
   - b) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Fernmeldebediensteten.
-(3) Die Bundesministerin oder der Bundesminister für Gesundheit und Frauen hat je ein Mitglied jedes Senates
+(3) Die Bundesministerin oder der Bundesminister für Frauen, Medien und öffentlichen Dienst hat je ein Mitglied jedes Senates
 - 1. zur Vorsitzenden oder zum Vorsitzenden und
 - 2. zu deren oder dessen Stellvertreterin oder Stellvertreter zu bestellen.
 
@@ -452,7 +441,7 @@ Zusammensetzung der Senate
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40066916","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 23a","id":"NOR40089090","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Gutachten
 § 23a. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat der damit befasste Senat der Kommission ein Gutachten zu erstatten,
@@ -483,20 +472,23 @@ behauptet,
   - b) die für die Verletzung des Gebotes verantwortliche Bundesbedienstete oder den für die Verletzung des Gebotes verantwortlichen Bundesbediensteten nach den dienst- oder disziplinarrechtlichen Vorschriften zu verfolgen.
 (9) Betreffen die Vorschläge nach Abs. 7 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
 1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 11a aufzunehmen.
-(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundesministeriums für Gesundheit und Frauen kostenlos zu veröffentlichen.
+(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40052856","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40089091","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 § 24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
 (2) Ein Mitglied des Senates, das verhindert ist, seine Funktion auszuüben, ist durch sein Ersatzmitglied zu vertreten.
 (3) Der Senat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 (4) Der Senat hat seine Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
-(4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
-(5) (Verfassungsbestimmung) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-(6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundesministerin oder des Bundesministers für Gesundheit und Frauen näher zu regeln.
-(7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundesministerium für Gesundheit und Frauen aufzukommen.
+(4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates
+auch sonstige Fachleute mit beratender Stimme beziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
+(5) (Verfassungsbestimmung) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig
+und unabhängig.
+(6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundesministerin oder des Bundesministers für Frauen, Medien und öffentlichen Dienst näher zu regeln.
+(7) Für die Sacherfordernisse der Kommission und für die Besorgung
+ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40066921","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
@@ -565,11 +557,11 @@ Aufgaben der Gleichbehandlungsbeauftragten
 (3) Die Arbeitsgruppen können bei Bedarf der Leiterin oder dem Leiter der Zentralstelle bis Ende Jänner eines jeden Jahres einen schriftlichen Bericht über die Verwirklichung der Gleichbehandlung und Frauenförderung im Ressort im vorangegangenen Kalenderjahr vorlegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40052862","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 30","id":"NOR40089093","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Geschäftsführung der Arbeitsgruppen
 § 30. (1) Auf die Geschäftsführung der Arbeitsgruppen ist § 24 Abs. 1 bis 4 anzuwenden.
-(2) Die Geschäftsordnung der Arbeitsgruppen ist durch Verordnung der Bundesministerin oder des Bundesministers für Gesundheit und Frauen näher zu regeln.
+(2) Die Geschäftsordnung der Arbeitsgruppen ist durch Verordnung der Bundesministerin oder des Bundesministers für Frauen, Medien und öffentlichen Dienst näher zu regeln.
 (3) Für die Sacherfordernisse der Arbeitsgruppen und für die Besorgung ihrer Kanzleigeschäfte hat die jeweils zuständige Zentralstelle aufzukommen.
 
 ## § 31
@@ -580,17 +572,17 @@ Geschäftsführung der Arbeitsgruppen
 (2) Jede Vertreterin und jeder Vertreter des Dienstgebers im Ressort ist verpflichtet, der Arbeitsgruppe die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40052864","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40089094","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 4. Abschnitt
 Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen
 Einrichtung und Mitgliedschaft
-§ 32. (1) Beim Bundesministerium für Gesundheit und Frauen ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge "Interministerielle Arbeitsgruppe" genannt) einzurichten.
+§ 32. (1) Beim Bundeskanzleramt ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge "Interministerielle Arbeitsgruppe" genannt) einzurichten.
 (2) Der Interministeriellen Arbeitsgruppe gehören als Mitglieder an:
 - 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen sowie
 - 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten.
 (3) Die im Abs. 2 Z 2 genannten Mitglieder werden von den genannten Institutionen für die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
-(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister für Gesundheit und Frauen zu führen.
+(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister für Frauen, Medien und öffentlichen Dienst zu führen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40052865","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
