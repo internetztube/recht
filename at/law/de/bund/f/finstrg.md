@@ -576,19 +576,19 @@ Verwaltungsbehördliches Finanzstrafverfahren.
 (4) (Anm.: Aufgehoben durch Art. I Z 24 lit. b BG, BGBl. Nr. 335/1975)
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40047371","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40078589","since":"2007-03-01","amended_by":"BGBl. I Nr. 99/2006"} -->
 
 II. Hauptstück.
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
 A. Zuständigkeit.
 § 58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden erster Instanz zuständig:
-- a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, die Zollämter Wien, Linz, Salzburg, Graz, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
-- b) für Abgabenhehlerei und Monopolhehlerei die unter lit. a bezeichneten Zollämter, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
+- a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
+- b) für Abgabenhehlerei und Monopolhehlerei jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
 - c) (Anm.: aufgehoben durch BGBl. Nr. 681/1994)
 - d) in den Fällen des § 52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
 - e) in den Fällen der §§ 39 und 40 die Finanzämter Freistadt Rohrbach Urfahr, Salzburg-Land, Graz-Umgebung, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in den Ländern, in denen sie ihren Sitz haben, begangen oder entdeckt worden sind, und das Finanzamt für Gebühren und Verkehrsteuern in Wien, wenn diese Finanzvergehen in den Ländern Wien, Niederösterreich und Burgenland begangen oder entdeckt worden sind;
 - f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgabenvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
-- g) für die unter lit. a und b angeführten Finanzvergehen im vereinfachten Verfahren gemäß § 146 außer den unter lit. a bezeichneten Zollämtern auch alle anderen Zollämter, wenn sie solche Finanzvergehen entdecken oder auf andere Weise von ihnen zuerst Kenntnis erlangen.
+- g) (Anm.: aufgehoben durch BGBl. I Nr. 99/2006).
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde erster Instanz,
 - a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 11 000 Euro, bei allen übrigen Finanzvergehen 22 000 Euro übersteigt,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§ 143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß § 125 Abs. 3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
@@ -638,10 +638,10 @@ Die Durchführung des Rechtsmittelverfahrens vor der mündlichen Verhandlung obl
 (3) Wenn zwei Spruch- oder Berufungssenate die Zuständigkeit zur Durchführung der mündlichen Verhandlung und zur Entscheidung in demselben Strafverfahren in Anspruch nehmen oder ablehnen, so hat jener Senat das Verfahren weiterzuführen, der zuerst mit der Sache befaßt wurde.
 
 ## Art. 1 § 65
-<!-- {"label":"Art. 1 § 65","id":"NOR40062367","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"Art. 1 § 65","id":"NOR40078590","since":"2007-03-01","amended_by":"BGBl. I Nr. 99/2006"} -->
 
-B. Spruchsenate und Berufungssenate.
-§ 65. (1) Spruchsenate haben bei folgenden Finanzämtern und Zollämtern zu bestehen:
+**B. Spruchsenate und Berufungssenate.**
+§65. (1) Spruchsenate haben bei folgenden Finanzämtern und Zollämtern zu bestehen:
 - a) beim Finanzamt Wien 1/23 als Organ sämtlicher Finanzämter der Länder Wien, Niederösterreich und Burgenland,
 beim Finanzamt Linz als Organ sämtlicher Finanzämter des Landes Oberösterreich,
 beim Finanzamt Salzburg-Stadt als Organ sämtlicher Finanzämter des Landes Salzburg,
@@ -649,7 +649,7 @@ beim Finanzamt Graz-Stadt als Organ sämtlicher Finanzämter des Landes Steierma
 beim Finanzamt Klagenfurt als Organ sämtlicher Finanzämter des Landes Kärnten,
 beim Finanzamt Innsbruck als Organ sämtlicher Finanzämter des Landes Tirol und
 beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlberg;
-- b) bei den im § 58 Abs. 1 lit. a genannten Zollämtern als deren Organe.
+- b) beim Zollamt Wien als Organ sämtlicher Zollämter der Länder Wien, Niederösterreich und Burgenland, sowie bei den anderen Zollämtern als deren Organe.
 (2) Berufungssenate haben beim unabhängigen Finanzsenat als dessen Organe zu bestehen.
 
 ## Art. 1 § 66
@@ -1308,12 +1308,12 @@ Die Öffentlichkeit ist auszuschließen:
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
-<!-- {"label":"Art. 1 § 146","id":"NOR40051393","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"Art. 1 § 146","id":"NOR40078591","since":"2007-03-01","amended_by":"BGBl. I Nr. 99/2006"} -->
 
-§ 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 1 450 Euro verhängen und, soweit dies in den §§ 33, 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
+§146. (1) Die Zollämter können bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 1 450 Euro, verhängen und, soweit dies in den §§33, 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
 - a) Finanzordnungswidrigkeiten,
-- b) die Finanzvergehen nach den §§ 33 bis 37, § 44 Abs. 1 lit. b, §§ 45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1 lit. b) 800 Euro nicht übersteigt;
+- b) die Finanzvergehen nach den §§33 bis 37, §44 Abs.1 lit.b, §§45 und 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§53 Abs.1 lit.b) 800Euro nicht übersteigt;
 als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag oder der verkürzte Abgabenbetrag zu gelten.
 
 ## Art. 1 § 147
