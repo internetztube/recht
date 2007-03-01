@@ -44,27 +44,27 @@ language_status: "official"
 (5) Die Volksoper Wien ist als repräsentatives Repertoiretheater für Oper, Spieloper, Operette, Musical und für Ballett und modernen Tanz zu führen. Durch die Förderung sängerischer Entwicklungen soll ein genuines Volksopernensemble weiterentwickelt werden. Die „Volksoper“ soll eine Ergänzung und Erweiterung des österreichischen Musiktheater – und Tanzangebotes in Richtung Innovation hinsichtlich Spielplan und Interpreten sein und dadurch auf eine zeitgemäße Weiterentwicklung des Begriffes „Volksoper“ einwirken sowie den Aspekt der Kulturvermittlung für ein breites Publikum mitberücksichtigen. Die Stellung der Volksoper Wien im Kreis der internationalen Häuser ähnlicher Ausrichtung ist zu erhalten und auszubauen. Das qualitativ hervorragende Angebot an Operette und Spieloper ist zu erhalten. Wesentliche Grundlage der künstlerischen Qualität des Repertoiretheaters mit breitgefächertem Spielplan ist das Orchester, das im erforderlichen Umfang aufrechtzuerhalten ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12127478","since":"1998-08-04"} -->
+<!-- {"label":"§ 3","id":"NOR40087609","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **2. Abschnitt**
 **Allgemeine Bestimmungen**
 **Errichtung von Gesellschaften**
-§ 3. (1) Zur Führung des Betriebes im Sinne des kulturpolitischen Auftrages gemäß § 2 der im Bundestheaterverband vereinten Bühnen „Burgtheater“, „Staatsoper“ und „Volksoper“ wird der Bundeskanzler ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen folgende Gesellschaften mit beschränkter Haftung mit einem Stammkapital von jeweils zwei Millionen Schilling mit folgenden Firmen zu errichten:
-- 1. die „Bundestheater-Holding Gesellschaft mit beschränkter Haftung“, abgekürzt „Bundestheater-Holding GmbH“;
-- 2. die „Burgtheater Gesellschaft mit beschränkter Haftung“, abgekürzt „Burgtheater GmbH“;
-- 3. die „Wiener Staatsoper Gesellschaft mit beschränkter Haftung“,
-abgekürzt „Wiener Staatsoper GmbH“;
-- 4. die „Volksoper Wien Gesellschaft mit beschränkter Haftung“, abgekürzt „Volksoper Wien GmbH“;
-- 5. die „Theaterservice Gesellschaft mit beschränkter Haftung“, abgekürzt „Theaterservice GmbH“.
+§ 3. (1) Zur Führung des Betriebes im Sinne des kulturpolitischen Auftrages gemäß § 2 der im Bundestheaterverband vereinten Bühnen „Burgtheater”, „Staatsoper” und „Volksoper” wird der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen folgende Gesellschaften mit beschränkter Haftung mit einem Stammkapital von jeweils zwei Millionen Schilling mit folgenden Firmen zu errichten:
+- 1. die „Bundestheater-Holding Gesellschaft mit beschränkter Haftung”, abgekürzt „Bundestheater-Holding GmbH”;
+- 2. die „Burgtheater Gesellschaft mit beschränkter Haftung”, abgekürzt „Burgtheater GmbH”;
+- 3. die „Wiener Staatsoper Gesellschaft mit beschränkter Haftung”,
+abgekürzt „Wiener Staatsoper GmbH”;
+- 4. die „Volksoper Wien Gesellschaft mit beschränkter Haftung”, abgekürzt „Volksoper Wien GmbH”;
+- 5. die „Theaterservice Gesellschaft mit beschränkter Haftung”, abgekürzt „Theaterservice GmbH”.
 (2) Soweit dieses Gesetz keine abweichenden Vorschriften enthält, ist auf die Gesellschaften gemäß Abs. 1 das Gesetz über die Gesellschaften mit beschränkter Haftung (GmbHG), RGBl. Nr. 58/1906, anzuwenden.
-(3) Die Bundestheater-Holding GmbH steht zu 100% im Eigentum des Bundes und wird mit der Eintragung der Gesellschaften gemäß Abs. 1 Z 2 bis 5 in das Firmenbuch Eigentümerin aller Geschäftsanteile dieser Gesellschaften. Die Übertragung von Geschäftsanteilen an den Gesellschaften gemäß Abs. 1 Z 1 bis 4 an Dritte ist unzulässig. Ab dem 1. September 2004 ist der Bundeskanzler ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen bis zu 49 vH der Geschäftsanteile an der Theaterservice GmbH an Dritte zu übertragen. Die Übertragung bedarf der Zustimmung der Bundesregierung.
+(3) Die Bundestheater-Holding GmbH steht zu 100% im Eigentum des Bundes und wird mit der Eintragung der Gesellschaften gemäß Abs. 1 Z 2 bis 5 in das Firmenbuch Eigentümerin aller Geschäftsanteile dieser Gesellschaften. Die Übertragung von Geschäftsanteilen an den Gesellschaften gemäß Abs. 1 Z 1 bis 4 an Dritte ist unzulässig. Ab dem 1. September 2004 ist der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen bis zu 49 vH der Geschäftsanteile an der Theaterservice GmbH an Dritte zu übertragen. Die Übertragung bedarf der Zustimmung der Bundesregierung.
 (4) Die Gesellschaften gemäß Abs. 1 Z 2 bis 5 werden im folgenden auch als Tochtergesellschaften und die Gesellschaften gemäß Abs. 1 Z 2 bis 4 auch als Bühnengesellschaften bezeichnet.
-(5) Die Ausübung der Gesellschafterrechte an der Bundestheater-Holding GmbH für den Bund obliegt dem Bundeskanzler.
+(5) Die Ausübung der Gesellschafterrechte an der Bundestheater-Holding GmbH für den Bund obliegt der Bundesministerin für Unterricht, Kunst und Kultur.
 (6) Der Sitz der Gesellschaften ist Wien. Das Geschäftsjahr beginnt jeweils mit dem 1. September.
-(7) Die Gründererklärungen sind für alle Gesellschaften vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen abzugeben.
+(7) Die Gründererklärungen sind für alle Gesellschaften vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Finanzen abzugeben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12127479","since":"1998-08-04"} -->
+<!-- {"label":"§ 4","id":"NOR40087610","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Aufgaben der Gesellschaften**
 § 4. (1) Der Bundestheater-Holding GmbH obliegen insbesondere folgende Aufgaben:
@@ -80,7 +80,7 @@ abgekürzt „Wiener Staatsoper GmbH“;
   - i) der Abschluß von Verträgen, durch welche die Gesellschaft vorhandene oder herzustellende, dauernd zu ihrem Geschäftsbetriebe bestimmte Anlagen oder unbewegliche Gegenstände für eine den Betrag des fünften Teiles des Stammkapitals übersteigende Vergütung erwerben soll, sowie die Abänderung solcher Verträge zu Lasten der Gesellschaft, sofern es sich nicht um den Erwerb von Liegenschaften im Wege der Zwangsversteigerung handelt;
 - 2. die Erlassung von Richtlinien über das Zusammenwirken der Tochtergesellschaften;
 - 3. bis 31. August 2004 Festlegung der Kalkulationsgrundlagen und Regelung der Preisbildung für die Leistungen der Theaterservice GmbH und Festlegung der Grundsätze der Vertragsgestaltung zwischen den Bühnengesellschaften einerseits und der Theaterservice GmbH anderseits;
-- 4. die Instandhaltung der in den Fruchtgenuß übertragenen Liegenschaften und Gebäude;
+- 4. die Instandhaltungs- und Herstellungsmaßnahmen an den in den Fruchtgenuss übertragenen Liegenschaften und Gebäuden;
 - 5. die entgeltliche Überlassung der Liegenschaften und Gebäude gemäß Z 4 an die Bühnengesellschaften zur Nutzung, soweit dies für die Wahrnehmung ihrer Aufgaben erforderlich ist.
 (2) Aufgabe der Bühnengesellschaften ist es, die Bühnen entsprechend dem kulturpolitischen Auftrag gemäß § 2 zu führen. Soweit in diesem Bundesgesetz nichts anderes geregelt ist, obliegen der jeweiligen Bühnengesellschaft insbesondere folgende Aufgaben:
 - 1. die eigenständige Erstellung und Vermarktung des künstlerischen Angebotes;
@@ -155,37 +155,37 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 § 11. Die Bundestheater-Holding GmbH ist als Arbeitgeber für ihre Arbeitnehmer und für die Arbeitnehmer der Tochtergesellschaften kollektivvertragsfähig. Die Bundestheater-Holding GmbH ist zuständig, für die Tochtergesellschaften Kollektivverträge zu schließen. In den Kollektivverträgen sind die Tochtergesellschaften zu ermächtigen, Betriebsvereinbarungen zu schließen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12127487","since":"1998-08-04"} -->
+<!-- {"label":"§ 12","id":"NOR40087612","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **3. Abschnitt**
 **Organisation der Gesellschaften**
 **Vertretung der Gesellschaften**
 § 12. (1) Die Geschäftsführer der Gesellschaften gemäß § 3 Abs. 1 sind jeweils auf die Dauer bis zu fünf Jahren zu bestellen.
 (2) Die Bühnengesellschaften haben jeweils zwei Geschäftsführer, einen für die künstlerischen Angelegenheiten (künstlerischer Geschäftsführer) und einen für die kaufmännischen Angelegenheiten (kaufmännischer Geschäftsführer).
-(3) Auf die Bestellung der künstlerischen Geschäftsführer findet das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, mit der Maßgabe Anwendung, daß mit dieser Funktion auch Personen betraut werden können, die sich nicht im Rahmen der Ausschreibung um diese Funktion beworben haben. Die Bestellung der künstlerischen Geschäftsführer erfolgt durch den Bundeskanzler nach Anhörung des Aufsichtsrates der betreffenden Bühnengesellschaft. Sie können die Bezeichnung „Direktor“ führen und sind in künstlerischen Belangen weisungsfrei.
+(3) Auf die Bestellung der künstlerischen Geschäftsführer findet das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, mit der Maßgabe Anwendung, daß mit dieser Funktion auch Personen betraut werden können, die sich nicht im Rahmen der Ausschreibung um diese Funktion beworben haben. Die erstmalige Wiederbestellung kann ohne Ausschreibung erfolgen. Die Bestellung der künstlerischen Geschäftsführer erfolgt durch den Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur nach Anhörung des Aufsichtsrates der betreffenden Bühnengesellschaft. Sie können die Bezeichnung „Direktor” führen und sind in künstlerischen Belangen weisungsfrei.
 (4) Vor der Bestellung der kaufmännischen Geschäftsführer der Bühnengesellschaften ist der betreffende künstlerische Geschäftsführer zu hören.
 (5) Besteht in den Angelegenheiten der Geschäftsführung der Bühnengesellschaften, die vom kaufmännischen und künstlerischen Geschäftsführer gemeinsam zu besorgen sind, keine Einigung, ist die Auffassung des künstlerischen Geschäftsführers entscheidend (Dirimierungsrecht). Derartige Entscheidungen sind dem Aufsichtsrat zur Kenntnis zu bringen. Die Geschäftsführer sind an die Beschlüsse des Aufsichtsrates gebunden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12127488","since":"1998-08-04"} -->
+<!-- {"label":"§ 13","id":"NOR40087613","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Aufsichtsrat**
 § 13. (1) Die Gesellschaften gemäß § 3 Abs. 1 haben jeweils einen Aufsichtsrat.
 (2) In den Erklärungen gemäß § 3 Abs. 2 GmbHG (Gesellschaftsvertrag) ist die Bestellung von jeweils acht Aufsichtsräten vorzusehen.
 (3) Die Mitglieder des Aufsichtsrates werden bei der Bundestheater-Holding GmbH wie folgt bestellt:
-- 1. zwei Mitglieder werden vom Bundeskanzler bestellt,
-- 2. drei Mitglieder aus dem Kreis der Fachleute auf den Gebieten des Finanzwesens, des Bühnenwesens oder des Rechtswesens werden vom Bundeskanzler bestellt,
+- 1. zwei Mitglieder werden vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur bestellt,
+- 2. drei Mitglieder aus dem Kreis der Fachleute auf den Gebieten des Finanzwesens, des Bühnenwesens oder des Rechtswesens werden vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur bestellt,
 - 3. ein Mitglied wird vom Bundesminister für Finanzen entsandt,
-- 4. ein Mitglied wird vom Bundesminister für Unterricht und kulturelle Angelegenheiten entsandt und
+- 4. ein Mitglied wird vom Bundeskanzler entsandt und
 - 5. der Vorsitzende des Publikumsforums gemäß § 16 gilt mit seiner Wahl als bestellt.
 (4) Die Mitglieder des Aufsichtsrates werden bei den Tochtergesellschaften gemäß § 3 Abs. 4 wie folgt bestellt:
-- 1. zwei Mitglieder werden vom Bundeskanzler bestellt,
-- 2. drei Mitglieder aus dem Kreis der Fachleute auf den Gebieten des Finanzwesens, des Bühnenwesens oder des Rechtswesens werden vom Bundeskanzler bestellt,
+- 1. zwei Mitglieder werden vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur bestellt,
+- 2. drei Mitglieder aus dem Kreis der Fachleute auf den Gebieten des Finanzwesens, des Bühnenwesens oder des Rechtswesens werden vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur bestellt,
 - 3. ein Mitglied wird vom Bundesminister für Finanzen entsandt,
-- 4. ein Mitglied wird vom Bundesminister für Unterricht und kulturelle Angelegenheiten entsandt und
+- 4. ein Mitglied wird vom Bundeskanzler entsandt und
 - 5. ein Mitglied wird von der Bundestheater-Holding GmbH entsandt.
 (5) Die Aufsichtsräte gemäß Abs. 4 Z 1, Z 3 und 4 sind für die Tochtergesellschaften gemäß § 3 Abs. 4 jeweils personenident zu bestellen beziehungsweise zu entsenden.
-(6) Die Aufsichtsräte gemäß Abs. 3 Z 1, 3 und 4 sowie gemäß Abs. 4 Z 1, 3 und 4 sind gegenüber dem Bundeskanzler bzw. gegenüber dem entsendenden Bundesminister über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
+(6) Die Aufsichtsräte gemäß Abs. 3 Z 1, 3 und 4 sowie gemäß Abs. 4 Z 1, 3 und 4 sind gegenüber der Bundesministerin für Unterricht, Kunst und Kultur bzw. gegenüber dem entsendenden Bundesminister über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
 (7) Die Aufsichtsräte gemäß Abs. 3 und Abs. 4 werden auf die Funktionsdauer von fünf Jahren bestellt. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Aufsichtsrates. Scheidet ein Mitglied vorzeitig aus dem Aufsichtsrat aus, ist der Aufsichtsrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Aufsichtsrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Aufsichtsrat zusammentritt.
 (8) Die in Abs. 7 angeführten Aufsichtsratmitglieder können vor Ablauf der Funktionsperiode vom bestellenden oder entsendenden Organ von ihrer Funktion abberufen werden, wenn
 - 1. das Mitglied dies beantragt;
@@ -204,7 +204,7 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 - 10. Zustimmung zur Bestellung der Abschlußprüfer des Jahresabschlusses der Tochtergesellschaften;
 - 11. Zustimmung zur Feststellung des Jahresabschlusses der Tochtergesellschaften;
 - 12. Genehmigung der Controllingberichte der Holding;
-- 13. Genehmigung des Vorschlages gemäß § 7 Abs. 4 an den Bundeskanzler;
+- 13. Genehmigung des Vorschlages gemäß § 7 Abs. 4 an den Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur;
 - 14. Genehmigung der Geschäftsordnungen der Aufsichtsräte der Tochtergesellschaften.
 (10) Die Aufsichtsräte der Tochtergesellschaften haben jeweils folgende Aufgaben:
 - 1. Erstattung von Vorschlägen an die Bundestheater-Holding GmbH zur Bestellung der Abschlußprüfer des Jahresabschlusses und zur Feststellung des Jahresabschlusses der Gesellschaft;
@@ -220,7 +220,7 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 - 11. Erlassung einer Geschäftsordnung für die Geschäftsführung, in der unter Beachtung des § 30j GmbHG Betragsgrenzen für Investitionen, Kreditaufnahmen und Dienstverträge, ab denen die Zustimmung des Aufsichtsrates einzuholen ist, festzulegen sind;
 - 12. Genehmigung der Festlegung der grundlegenden Struktur der Eintritts- und Abonnementpreise der Bühnengesellschaft.
 (11) Die Aufsichtsräte nehmen die in Abs. 9 und 10 vorgesehenen Aufgaben zusätzlich zu den in anderen Bundesgesetzen normierten Aufgaben wahr.
-(12) Beschlüsse des Aufsichtsrates, zu deren Umsetzung zusätzliche Budgetmittel zu den in § 7 Abs. 2 vorgesehenen aufzuwenden sind, bedürfen der Zustimmung der vom Bundeskanzler gemäß § 13 Abs. 3 Z 1 und Abs. 4 Z 1 bestellten und der vom Bundesminister für Finanzen gemäß § 13 Abs. 3 Z 3 und Abs. 4 Z 3 entsandten Mitglieder
+(12) Beschlüsse des Aufsichtsrates, zu deren Umsetzung zusätzliche Budgetmittel zu den in § 7 Abs. 2 vorgesehenen aufzuwenden sind, bedürfen der Zustimmung der vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur gemäß § 13 Abs. 3 Z 1 und Abs. 4 Z 1 bestellten und der vom Bundesminister für Finanzen gemäß § 13 Abs. 3 Z 3 und Abs. 4 Z 3 entsandten Mitglieder
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12127489","since":"1998-08-04"} -->
@@ -253,24 +253,24 @@ Teilnahmeberechtigt und aktiv wahlberechtigt an der Wahlveranstaltung sind Perso
 (8) Über die Publikumsgespräche ist ein Protokoll anzufertigen, das vom Aufsichtsrat der Bundestheater-Holding GmbH zu diskutieren ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12127492","since":"1998-08-04"} -->
+<!-- {"label":"§ 17","id":"NOR40087614","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **4. Abschnitt**
 **Überleitung der Bediensteten**
 **Beamte der Bundestheater, Amt der Bundestheater**
-§ 17. (1) Für Beamte gemäß Abs. 2 wird das „Amt der Bundestheater“ eingerichtet. Diese Dienststelle ist dem Bundeskanzleramt nachgeordnet und wird vom Geschäftsführer der Bundestheater-Holding GmbH geleitet, der in dieser Funktion an die Weisungen des Bundeskanzlers gebunden ist.
-(2) Beamte des Bundes, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 im Planstellenbereich „Bundestheater“ ernannt sind, gehören ab dem Zeitpunkt der Gesamtrechtsnachfolge für die Dauer ihres Dienststandes der Dienststelle gemäß Abs. 1 an und sind entsprechend ihrer Verwendung und Aufgabenverteilung gemäß § 4 der jeweiligen Gesellschaft oder einer Gesellschaft, an der die Gesellschaft zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen, solange sie nicht zu einer anderen Bundesdienststelle versetzt oder einer Gesellschaft, an der sich eine der Gesellschaften zumindest mehrheitlich beteiligen wird, zur Dienstleistung zugewiesen worden sind. Die dem Planstellenbereich „Bundestheater“ zu diesem Zeitpunkt aus einem anderen Planstellenbereich dienstzugeteilten Bundesbeamten gelten ab dem Zeitpunkt der Gesamtrechtsnachfolge als diesem Amt dienstzugeteilt.
+§ 17. (1) Für Beamte gemäß Abs. 2 wird das „Amt der Bundestheater” eingerichtet. Diese Dienststelle ist dem Bundesministerium für Unterricht, Kunst und Kultur nachgeordnet und wird vom Geschäftsführer der Bundestheater-Holding GmbH geleitet, der in dieser Funktion an die Weisungen des Bundesministers / der Bundesministerin für Unterricht, Kunst und Kultur gebunden ist.
+(2) Beamte des Bundes, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 im Planstellenbereich „Bundestheater” ernannt sind, gehören ab dem Zeitpunkt der Gesamtrechtsnachfolge für die Dauer ihres Dienststandes der Dienststelle gemäß Abs. 1 an und sind entsprechend ihrer Verwendung und Aufgabenverteilung gemäß § 4 der jeweiligen Gesellschaft oder einer Gesellschaft, an der die Gesellschaft zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen, solange sie nicht zu einer anderen Bundesdienststelle versetzt oder einer Gesellschaft, an der sich eine der Gesellschaften zumindest mehrheitlich beteiligen wird, zur Dienstleistung zugewiesen worden sind. Die dem Planstellenbereich „Bundestheater” zu diesem Zeitpunkt aus einem anderen Planstellenbereich dienstzugeteilten Bundesbeamten gelten ab dem Zeitpunkt der Gesamtrechtsnachfolge als diesem Amt dienstzugeteilt.
 (3) Beamte gemäß Abs. 2 haben, wenn sie innerhalb von fünf Jahren ab dem Zeitpunkt der Gesamtrechtsnachfolge ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem dem Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur Gesellschaft zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmer geltenden Bestimmungen. Die beim Bund verbrachte Dienstzeit ist dabei für alle zeitabhängigen Ansprüche anzurechnen.
 (4) Für Beamte gemäß Abs. 2 gelten das Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, und das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994.
 (5) Für die Beamten gemäß Abs. 2 hat die Gesellschaft dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt 31 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einbehaltenen Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamten gemäß § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54, ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Verhältnis. Sind ab dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 von Versicherungsträgern Überweisungsbeiträge geleistet worden, sind diese in voller Höhe unverzüglich an den Bund zu überweisen. Die sonstigen Zahlungen der Gesellschaft an den Bund sind jeweils am 10. des betreffenden Monats fällig.
 (6) Auf Beamte der Bundesbaudirektion Wien, die ausschließlich oder überwiegend mit der bautechnischen Betreuung des Burgtheaters/Akademietheaters, der Staatsoper oder der Volksoper zum Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 befaßt sind, finden Abs. 1 bis 5 Anwendung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12127493","since":"1998-08-04"} -->
+<!-- {"label":"§ 18","id":"NOR40087615","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Vertragliche Bedienstete des Bundes**
-§ 18. (1) Bedienstete, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 zu Lasten einer Planstelle des Planstellenbereiches „Bundestheater“ in einem vertraglichen Dienstverhältnis zum Bund stehen, werden ab dem Zeitpunkt der Gesamtrechtsnachfolge entsprechend ihrer Verwendung und Aufgabenverteilung gemäß § 4 Arbeitnehmer der jeweiligen Gesellschaft. Die Gesellschaft setzt die Rechte und Pflichten des Bundes gegenüber den vertraglichen Bediensteten fort. Den Vertragsbediensteten bleiben die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 zustehenden Rechte, insbesondere hinsichtlich Vorrückungen, Beförderungen und Einbeziehung in die allgemeinen Bezugserhöhungen, gewahrt.
-(2) Die Arbeitnehmer gemäß Abs. 1 sind hinsichtlich der Nutzung von Dienst- oder Naturalwohnungen so zu behandeln, als ob sie Bundesbedienstete wären. Dadurch wird kein Bestandverhältnis an der Wohnung begründet und die Bestimmungen des § 80 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, und der §§ 24a bis 24c des Gehaltsgesetzes 1956 finden weiterhin sinngemäß Anwendung. Die Rechte des Dienstgebers im Sinne des § 80 des Beamten-Dienstrechtsgesetzes 1979 nimmt der Bundeskanzler wahr.
+§ 18. (1) Bedienstete, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 zu Lasten einer Planstelle des Planstellenbereiches „Bundestheater” in einem vertraglichen Dienstverhältnis zum Bund stehen, werden ab dem Zeitpunkt der Gesamtrechtsnachfolge entsprechend ihrer Verwendung und Aufgabenverteilung gemäß § 4 Arbeitnehmer der jeweiligen Gesellschaft. Die Gesellschaft setzt die Rechte und Pflichten des Bundes gegenüber den vertraglichen Bediensteten fort. Den Vertragsbediensteten bleiben die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 zustehenden Rechte, insbesondere hinsichtlich Vorrückungen, Beförderungen und Einbeziehung in die allgemeinen Bezugserhöhungen, gewahrt.
+(2) Die Arbeitnehmer gemäß Abs. 1 sind hinsichtlich der Nutzung von Dienst- oder Naturalwohnungen so zu behandeln, als ob sie Bundesbedienstete wären. Dadurch wird kein Bestandverhältnis an der Wohnung begründet und die Bestimmungen des § 80 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, und der §§ 24a bis 24c des Gehaltsgesetzes 1956 finden weiterhin sinngemäß Anwendung. Die Rechte des Dienstgebers im Sinne des § 80 des Beamten-Dienstrechtsgesetzes 1979 nimmt der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur wahr.
 (3) Wechseln die Arbeitnehmer gemäß Abs. 1 von diesem Dienstverhältnis zur Gesellschaft unmittelbar in ein Dienstverhältnis zum Bund, so sind sie so zu behandeln, als ob dieses Dienstverhältnis zur Gesellschaft ein solches zum Bund gewesen wäre.
 
 ## § 19
@@ -375,20 +375,20 @@ Teilnahmeberechtigt und aktiv wahlberechtigt an der Wahlveranstaltung sind Perso
 § 31a. § 7 Abs. 2 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12127506","since":"1998-08-04"} -->
+<!-- {"label":"§ 32","id":"NOR40087618","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Vollziehung**
 § 32. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. Hinsichtlich des § 3 Abs. 1, Abs. 3 und 7, § 7 Abs. 2 und 3, § 13 Abs. 12 und des § 27 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. hinsichtlich des § 5 Abs. 1 und 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler;
+- 1. Hinsichtlich des § 3 Abs. 1, Abs. 3 und 7, § 7 Abs. 2 und 3, § 13 Abs. 12 und des § 27 der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Finanzen;
+- 2. hinsichtlich des § 5 Abs. 1 und 2 der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Unterricht, Kunst und Kultur;
 - 3. hinsichtlich des § 5 Abs. 2 vorletzter Satz, § 7 Abs. 1, § 8, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, § 13 Abs. 3 Z 3, § 13 Abs. 4 Z 3, § 17 Abs. 5, § 21 Abs. 1 bis 3 der Bundesminister für Finanzen;
-- 4. hinsichtlich des § 11, § 17 Abs. 4, § 20, § 21 Abs. 4 und § 22 der Bundesminister für Arbeit, Gesundheit und Soziales;
-- 5. hinsichtlich des § 13 Abs. 3 Z 4 und § 13 Abs. 4 Z 4 der Bundesminister für Unterricht und kulturelle Angelegenheiten;
+- 4. hinsichtlich des § 11, § 17 Abs. 4, § 20, § 21 Abs. 4 und § 22 der Bundesminister für Wirtschaft und Arbeit;
+- 5. hinsichtlich des § 13 Abs. 3 Z 4 und § 13 Abs. 4 Z 4 der Bundeskanzler;
 - 6. hinsichtlich des § 8, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
-- 7. hinsichtlich des § 17 Abs. 6 und § 25 der Bundesminister für wirtschaftliche Angelegenheiten;
+- 7. hinsichtlich des § 17 Abs. 6 und § 25 der Bundesminister für Wirtschaft und Arbeit;
 - 8. hinsichtlich der §§ 24 und 31 der jeweils zuständige Bundesminister;
 - 9. hinsichtlich des § 3 Abs. 3, letzter Satz, die Bundesregierung;
-- 10. im übrigen der Bundeskanzler.
+- 10. im übrigen der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12127507","since":"1998-08-04"} -->
