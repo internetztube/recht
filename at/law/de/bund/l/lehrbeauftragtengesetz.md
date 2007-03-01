@@ -77,9 +77,9 @@ Formen des Fernunterrichtes oder des Fernstudiums einbezogen, sind die im Lehr- 
 § 2. Auf den Rückersatz zu Unrecht empfangener Vergütungen sind §§ 13a und 13b des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der jeweils geltenden Fassung, sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40026544","since":"2001-09-01","amended_by":"BGBl. I Nr. 10/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40091604","since":"2007-03-01","amended_by":"BGBl. I Nr. 71/2007"} -->
 
-§ 3. Der Bundesminister für Bildung, Wissenschaft und Kultur, bezüglich der land- und forstwirtschaftlichen Lehranstalten jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat durch Verordnung oder im Einzelfall festzulegen, welche Lehr- bzw. Unterrichtsveranstaltungen in die einzelnen Gruppen von Lehr- bzw. Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
+§ 3. Der Bundesminister für Unterricht, Kunst und Kultur, bezüglich der land- und forstwirtschaftlichen Lehranstalten jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat durch Verordnung oder im Einzelfall festzulegen, welche Lehr- bzw. Unterrichtsveranstaltungen in die einzelnen Gruppen von Lehr- bzw. Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40054744","since":"2004-08-10","amended_by":"BGBl. I Nr. 103/2004"} -->
