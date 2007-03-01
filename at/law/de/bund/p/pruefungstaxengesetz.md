@@ -23,10 +23,10 @@ language_status: "official"
 § 2. Die Bestimmungen des § 1 gelten auch für Personen, die nicht Bundesbedienstete oder Landeslehrer sind, sofern sie eine der in der Anlage genannten Tätigkeiten an öffentlichen Schulen des Bundes oder in Prüfungskommissionen des Bundes ausüben und für diese Prüfungen keine Prüfungsgebühren eingehoben werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40054745","since":"2004-09-01","amended_by":"BGBl. I Nr. 104/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40100913","since":"2007-03-01","amended_by":"BGBl. I Nr. 119/2008"} -->
 
 § 3. (1) Die in der Anlage I genannten Entschädigungen gebühren für jeden Prüfungskandidaten; sofern jedoch in der Anlage Prüfungsteile genannt werden, gebührt dem Prüfer die in der Anlage genannte Entschädigung für jeden Prüfungsteil. Soweit in Anlage I nicht Sonderbestimmungen bestehen, sind bei allen mündlichen Prüfungen, an denen mehrere Prüfer beteiligt sind, die Taxen nach der Anzahl der beteiligten Prüfer zu teilen. Bei schriftlichen, graphischen und praktischen Prüfungen bzw. Prüfungsteilen sind die Taxen jedoch nach dem zeitlichen Anteil der Prüfungstätigkeit an der Gesamtdauer der Prüfung bzw. des Prüfungsteiles im Sinne der jeweiligen Prüfungsvorschriften zu teilen.
-(2) Sofern bei schriftlichen Prüfungen im Rahmen von Externistenprüfungen (§ 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung BGBl. I Nr. 98/1999 bzw. § 42 des Schulunterrichtsgesetzes für Berufstätige, BGBl. I Nr. 33/1997, in der Fassung BGBl. I Nr. 99/1999) bei einer Prüfung nur über den Teilbereich eines Unterrichtsgegenstandes u. ä. Tests verwendet werden und dadurch der Arbeitsaufwand des Prüfers und sonstiger an der Prüfung Beteiligter geringer ist als bei der Durchführung sonstiger schriftlicher Prüfungen, hat der Bundesminister für Bildung, Wissenschaft und Kultur generell durch Verordnung oder im Einzelfall die Prüfungsentschädigung im Verhältnis zur Prüfungsentschädigung für Externistenprüfungen gemäß der Anlage I unter Bedachtnahme auf das Verhältnis des Arbeitsumfanges festzusetzen.
+(2) Sofern bei schriftlichen Prüfungen im Rahmen von Externistenprüfungen (§ 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung BGBl. I Nr. 98/1999 bzw. § 42 des Schulunterrichtsgesetzes für Berufstätige, BGBl. I Nr. 33/1997, in der Fassung BGBl. I Nr. 99/1999) bei einer Prüfung nur über den Teilbereich eines Unterrichtsgegenstandes u. ä. Tests verwendet werden und dadurch der Arbeitsaufwand des Prüfers und sonstiger an der Prüfung Beteiligter geringer ist als bei der Durchführung sonstiger schriftlicher Prüfungen, hat der Bundesminister für Unterricht, Kunst und Kultur generell durch Verordnung oder im Einzelfall die Prüfungsentschädigung im Verhältnis zur Prüfungsentschädigung für Externistenprüfungen gemäß der Anlage I unter Bedachtnahme auf das Verhältnis des Arbeitsumfanges festzusetzen.
 (3) Für die in der Anlage I Abschnitt II Z 2 im Rahmen der Fachbereichsarbeit geltenden Entschädigungen gebühren im Falle eines unterbrochenen bzw. nicht zu Ende geführten Betreuungsvorganges
 - a) dem ursprünglich vorgesehenen Prüfer, der
   - - aus Gründen die nicht er zu vertreten hat
@@ -67,9 +67,9 @@ Z 1, Z 3, Z 4, Z 5, Z 6, Z 7, Z 8, Abschnitt V lit. d sublit. aa Z 1, Z 2, subli
 (8) § 3 Abs. 1 und 4 sowie die Anlagen I und II in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2004 treten mit 1. September 2004 in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40026605","since":"2001-09-01","amended_by":"BGBl. I Nr. 13/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40100915","since":"2007-03-01","amended_by":"BGBl. I Nr. 119/2008"} -->
 
-§ 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Bildung, Wissenschaft und Kultur, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+§ 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40054747","since":"2004-09-01","amended_by":"BGBl. I Nr. 104/2004"} -->
