@@ -1663,7 +1663,7 @@ Der Anspruch nach Z 2 ist bei sonstigem Anspruchsverlust spätestens vor Ablauf 
 (7) Der Anspruch auf diese Freistellung ist bis zum dritten auf die Beendigung der Ausübung der akademischen Funktion folgenden Studienjahr geltend zu machen und möglichst ein Jahr vor dem beabsichtigten Antritt anzumelden.
 
 ## § 49f
-<!-- {"label":"§ 49f","id":"NOR40060275","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 49f","id":"NOR40089037","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 2. Unterabschnitt
 Professoren
@@ -1689,7 +1689,7 @@ Die Hochschulbildung im Sinne der Z 1 kann auch durch eine gleich zu wertende k�
 (5) Die Universität hat sich bei ihrer Meinungsbildung einer anerkannten Methode der Personalauswahl zu bedienen.
 (6) Im Dienstvertrag sind die Fachbezeichnung und die Universität anzuführen.
 (7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 4 und 6, 22a, 22b, 26, 27a Abs. 1 und 4 bis 8 und 10, 27c, 28b sowie 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
-(8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur und ist an die Zustimmung der beteiligten Universitäten gebunden.
+(8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt dem Bundesminister für Wissenschaft und Forschung und ist an die Zustimmung der beteiligten Universitäten gebunden.
 (9) § 32 Abs. 2 Z 4 und Abs. 3 bis 5 ist nicht anzuwenden. Eine Kündigung ist weiters dann nicht zulässig, wenn sie wegen der vom Universitätsprofessor in Forschung (Entwicklung und Erschließung der Künste) oder Lehre vertretenen Auffassung oder Methode (Vorliegen eines verpönten Motivs) erfolgt. § 32 Abs. 2 Z 7 ist mit der Maßgabe anzuwenden, dass eine Kündigung erst mit Wirksamkeit des Ablaufs des Studienjahres erfolgen darf, in dem der Professor das 65. Lebensjahr vollendet.
 
 ## § 49g
