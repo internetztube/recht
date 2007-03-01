@@ -42,17 +42,17 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40078372","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40089053","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes: Österreichisches Staatsarchiv,
-- 2. im Bereich des Bundesministeriums für auswärtige Angelegenheiten: Kulturinstitute,
+- 2. im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten: Kulturforen,
 - 3. im Bereich des Bundesministeriums für Wirtschaft und Arbeit:
   - a) Bundesamt für Eich- und Vermessungswesen,
   - b) Burghauptmannschaft,
   - c) Arbeitsinspektorate,
-- 4. im Bereich des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz:
+- 4. im Bereich des Bundesministeriums für Soziales und Konsumentenschutz:
   - a) Bundessozialamt,
   - b) Landesstellen des Bundessozialamtes,
 - 5. im Bereich des Bundesministeriums für Finanzen:
@@ -80,15 +80,15 @@ Leitung von nachgeordneten Dienststellen
   - i) Militärkommanden,
   - j) Heeresgeschichtliches Museum,
 - 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unmittelbar unterstellten Dienststellen,
-- 10. im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur:
-  - a) Bundesdenkmalamt,
-  - b) Zentralanstalt für Meteorologie und Geodynamik,
-  - c) Geologische Bundesanstalt,
-- 11. im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie:
+- 10. im Bereich des Bundesministeriums für Unterricht, Kunst und Kultur: Bundesdenkmalamt,
+- 11. im Bereich des Bundesministeriums für Wissenschaft und Forschung:
+  - a) Zentralanstalt für Meteorologie und Geodynamik,
+  - b) Geologische Bundesanstalt,
+- 12. im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie:
   - a) Österreichisches Patentamt,
   - b) Bundesanstalt für Verkehr,
-- 12. im Bereich sämtlicher Ressorts:
-Leitung einer in den Z 1 bis 11 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
+- 13. im Bereich sämtlicher Ressorts:
+Leitung einer in den Z 1 bis 12 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40078376","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
@@ -947,13 +947,13 @@ ab dem Tag der Befassung zu übermitteln.
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40079575","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 83","id":"NOR40089065","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Ausnahmen von der Anwendung des Abschnittes VII
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
 - 1. Funktionen, die dem Abschnitt II unterliegen,
 - 2. Höherer und Gehobener Dienst im Verwaltungsgerichtshof, im Rechnungshof und in der Volksanwaltschaft,
-- 3. Höherer, Gehobener und Mittlerer Dienst im Bundesministerium für auswärtige Angelegenheiten sowie Hilfsdienst und handwerklicher Dienst an österreichischen Dienststellen im Ausland,
+- 3. Höherer, Gehobener und Mittlerer Dienst im Bundesministerium für europäische und internationale Angelegenheiten sowie Hilfsdienst und handwerklicher Dienst an österreichischen Dienststellen im Ausland,
 - 4. Seelsorger,
 - 5. Tätigkeiten im Sinne des § 3 Abs. 1 und 2 des Ärztegesetzes 1998, BGBl. I Nr. 169 und
 - 6. Piloten und Pilotinnen sowie Flugverkehrsleiter und Flugverkehrsleiterinnen.
