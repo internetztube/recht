@@ -71,6 +71,28 @@ language_status: "official"
 **Vertretung der Gesellschaft**
 § 6. Die Gesellschaft hat bis zu zwei Geschäftsführer. Sie sind jeweils auf die Dauer bis zu fünf Jahren zu bestellen.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40087620","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+**Aufsichtsrat**
+§ 7. (1) Die Gesellschaft hat einen Aufsichtsrat.
+(2) In der Erklärung gemäß § 3 Abs. 2 GmbHG (Gesellschaftsvertrag) ist ein Aufsichtsrat mit sechs Mitgliedern vorzusehen, die wie folgt zu bestellen sind:
+- 1. zwei Mitglieder werden vom Bundeskanzler bestellt,
+- 2. je ein Mitglied wird vom Bundesminister für Finanzen und vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur entsandt und
+- 3. zwei Mitglieder werden von der Österreichischen Bundes-Sportorganisation entsandt.
+(3) Der Aufsichtsrat hat jedenfalls folgende Aufgaben:
+- 1. Erstattung von Vorschlägen an die Gesellschafter zur Bestellung des Abschlußprüfers des Jahresabschlusses und zur Feststellung des Jahresabschlusses der Gesellschaft;
+- 2. Genehmigung des Unternehmenskonzeptes gemäß § 4 und der Richtlinien gemäß § 9;
+- 3. Genehmigung der Controlling-Berichte der Gesellschaft;
+- 4. Genehmigung der mehrjährigen Gesamtplanungen der Gesellschaft;
+- 5. Genehmigung der Jahresbudgets der Gesellschaft im Rahmen der mehrjährigen Gesamtplanung;
+- 6. Genehmigung der Betriebsvereinbarungen mit der Gesellschaft;
+- 7. Genehmigung von Beteiligungen und Austöchterungen der Gesellschaft (§ 2 Abs. 4 Z 1) und der Übertragung an einen Sportverband (§ 2 Abs. 4 Z 2);
+- 8. Genehmigung des Erwerbs, der Veräußerung und Belastung von Liegenschaften der Gesellschaft;
+- 9. Erlassung einer Geschäftsordnung für die Geschäftsführung, in der unter Beachtung des § 30j GmbHG Betragsgrenzen für Investitionen, Kreditaufnahmen und Dienstverträge festzulegen sind, ab denen die Zustimmung des Aufsichtsrates einzuholen ist;
+- 10. Zustimmung zur Abberufung der Geschäftsführer der Gesellschaft mit zwei Drittel Mehrheit.
+(4) Der Aufsichtsrat nimmt die Aufgaben gemäß Abs. 3 zusätzlich zu den in anderen Bundesgesetzen normierten Aufgaben wahr.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12127982","since":"1998-08-21"} -->
 
@@ -162,6 +184,20 @@ language_status: "official"
 **Außerkrafttreten von Bestimmungen**
 § 20. § 2 Abs. 4 Z 2, § 4 und §§ 6 bis 8 treten außer Kraft, wenn kein Geschäftsanteil an der Gesellschaft mehr im Eigentum des Bundes steht.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40087623","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+**Vollziehung**
+§ 21. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. Hinsichtlich der § 1 Abs. 1, § 3 Abs. 1 und 2, § 5 Abs. 2 bis 4 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
+- 2. hinsichtlich des § 1 Abs. 2 und Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler;
+- 3. hinsichtlich der § 5 Abs. 1, § 11 Abs. 5, § 14, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, der Bundesminister für Finanzen;
+- 4. hinsichtlich der § 11 Abs. 4 und § 16 der Bundesminister für Wirtschaft und Arbeit;
+- 5. hinsichtlich des § 14, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
+- 6. hinsichtlich der §§ 15 und 19 der jeweils zuständige Bundesminister;
+- 7. hinsichtlich des § 3 Abs. 3 die Bundesregierung;
+- 8. im übrigen der Bundeskanzler.
+
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR12127979","since":"1998-08-21"} -->
 
@@ -171,28 +207,6 @@ language_status: "official"
 (3) Der Bund finanziert entsprechend dem Bedarf Investitionen der Gesellschaft, die unter Berücksichtigung der internationalen Entwicklung des Sportwesens der Erhaltung, Erweiterung und Verbesserung der den Bundessporteinrichtungen gemäß § 1 Abs. 2 angeschlossenen Sportanlagen im Sinne der §§ 11 bis 13 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, dienen.
 (4) Die Finanzierung gemäß Abs. 3 erfolgt nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel.
 
-## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12127981","since":"1998-08-21"} -->
-
-**Aufsichtsrat**
-§ 7. (1) Die Gesellschaft hat einen Aufsichtsrat.
-(2) In der Erklärung gemäß § 3 Abs. 2 GmbHG (Gesellschaftsvertrag) ist ein Aufsichtsrat mit sechs Mitgliedern vorzusehen, die wie folgt zu bestellen sind:
-- 1. zwei Mitglieder werden vom Bundeskanzler bestellt,
-- 2. je ein Mitglied wird vom Bundesminister für Finanzen und vom Bundesminister für Unterricht und kulturelle Angelegenheiten entsandt und
-- 3. zwei Mitglieder werden von der Österreichischen Bundes-Sportorganisation entsandt.
-(3) Der Aufsichtsrat hat jedenfalls folgende Aufgaben:
-- 1. Erstattung von Vorschlägen an die Gesellschafter zur Bestellung des Abschlußprüfers des Jahresabschlusses und zur Feststellung des Jahresabschlusses der Gesellschaft;
-- 2. Genehmigung des Unternehmenskonzeptes gemäß § 4 und der Richtlinien gemäß § 9;
-- 3. Genehmigung der Controlling-Berichte der Gesellschaft;
-- 4. Genehmigung der mehrjährigen Gesamtplanungen der Gesellschaft;
-- 5. Genehmigung der Jahresbudgets der Gesellschaft im Rahmen der mehrjährigen Gesamtplanung;
-- 6. Genehmigung der Betriebsvereinbarungen mit der Gesellschaft;
-- 7. Genehmigung von Beteiligungen und Austöchterungen der Gesellschaft (§ 2 Abs. 4 Z 1) und der Übertragung an einen Sportverband (§ 2 Abs. 4 Z 2);
-- 8. Genehmigung des Erwerbs, der Veräußerung und Belastung von Liegenschaften der Gesellschaft;
-- 9. Erlassung einer Geschäftsordnung für die Geschäftsführung, in der unter Beachtung des § 30j GmbHG Betragsgrenzen für Investitionen, Kreditaufnahmen und Dienstverträge festzulegen sind, ab denen die Zustimmung des Aufsichtsrates einzuholen ist;
-- 10. Zustimmung zur Abberufung der Geschäftsführer der Gesellschaft mit zwei Drittel Mehrheit.
-(4) Der Aufsichtsrat nimmt die Aufgaben gemäß Abs. 3 zusätzlich zu den in anderen Bundesgesetzen normierten Aufgaben wahr.
-
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR12127984","since":"1998-08-21"} -->
 
@@ -200,20 +214,6 @@ language_status: "official"
 § 10. (1) Der Bund hat für den jeweiligen Nutzer, dem gemäß § 9 ermäßigte Entgelte verrechnet wurden, der Gesellschaft die Differenz zum Normaltarif zu zahlen (Zuschuß). Die Höhe der Zuschüsse ist im Kalenderjahr mit 37,5 Millionen Schilling begrenzt.
 (2) Bis zum Ende des jeweiligen Quartals hat der Bund der Gesellschaft eine Akontierung auf die im folgenden Quartal voraussichtlich anfallenden Zuschüsse zu leisten. Bis spätestens 31. März des folgenden Kalenderjahres hat die Gesellschaft dem Bundeskanzler die Abrechnung der im vorangegangenen Kalenderjahr akontierten Zuschüsse vorzulegen. Rückzahlungen der Gesellschaft oder Nachzahlungen des Bundes haben innerhalb von sechs Wochen ab ordnungsgemäßer Abrechnung der Akontierung zu erfolgen.
 (3) Auf Beamte gemäß § 11 Abs. 2, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 1 Abs. 2 im Bundessportzentrum Südstadt ausschließlich im Rahmen des Leistungsmodells oder im „Nordischen Zentrum Eisenerz“ beschäftigt waren, ist auf die Dauer dieser Verwendung § 11 Abs. 5 nicht anzuwenden. Für Vertragsbedienstete gemäß § 12 Abs. 1, die derartig verwendet werden, hat der Bund auf die Dauer dieser Verwendung der Gesellschaft die Lohnkosten zu ersetzen. Außerdem hat der Bund der Gesellschaft die übrigen im Zusammenhang mit dem Leistungsmodell ihr nachweislich erwachsenen Kosten zu vergüten.
-
-## Art. 1 § 21
-<!-- {"label":"Art. 1 § 21","id":"NOR12127995","since":"1998-08-21"} -->
-
-**Vollziehung**
-§ 21. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. Hinsichtlich der § 1 Abs. 1, § 3 Abs. 1 und 2, § 5 Abs. 2 bis 4 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. hinsichtlich des § 1 Abs. 2 und Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler;
-- 3. hinsichtlich der § 5 Abs. 1, § 11 Abs. 5, § 14, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, der Bundesminister für Finanzen;
-- 4. hinsichtlich der § 11 Abs. 4 und § 16 der Bundesminister für Arbeit, Gesundheit und Soziales;
-- 5. hinsichtlich des § 14, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
-- 6. hinsichtlich der §§ 15 und 19 der jeweils zuständige Bundesminister;
-- 7. hinsichtlich des § 3 Abs. 3 die Bundesregierung;
-- 8. im übrigen der Bundeskanzler.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12127996","since":"1998-08-21"} -->
