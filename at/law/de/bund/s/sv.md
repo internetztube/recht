@@ -13,13 +13,14 @@ language_status: "official"
 # Suchtgiftverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12141417","since":"1998-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40085079","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 1. (1) Suchtgifte im Sinne des § 2 Abs. 1 Suchtmittelgesetz sind die im Anhang I unter I.1. sowie die in den Anhängen II und III dieser Verordnung erfaßten Stoffe und Zubereitungen.
 (2) Die in den Anhängen IV und V dieser Verordnung unter IV.1. und V.1. erfaßten Stoffe und Zubereitungen sind im Sinne des § 2 Abs. 2 Suchtmittelgesetz den Suchtgiften gemäß Abs. 1 gleichgestellt.
 (3) Die in den Anhängen I, IV und V dieser Verordnung unter I.2., IV.2. und V.2. erfaßten Stoffe und Zubereitungen sind im Sinne des § 2 Abs. 3 Suchtmittelgesetz den Suchtgiften gemäß Abs. 1 gleichgestellt.
 (4) Als Suchtgifte unterliegen dem Suchtmittelgesetz und dieser Verordnung sämtliche in den Anhängen I bis V angeführten Stoffe und Zubereitungen.
+(5) Bestimmungen des Suchtmittelgesetzes und dieser Verordnung, die sich auf die Gebarung mit Suchtgift oder suchtgifthaltigen Arzneimitteln im Rahmen der ärztlichen Berufsausübung beziehen, gelten in soweit auch für den zahnärztlichen Beruf, als die Gebarung mit Suchtgift oder suchtgifthaltigen Arzneimitteln nach Maßgabe des Zahnärztegesetzes, BGBl. I Nr. 126/2005, von der zahnärztlichen Berufsberechtigung umfasst ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12141418","since":"1998-01-01"} -->
@@ -205,10 +206,10 @@ Zubereitungen ............................ 0,4000 g,
 (2) Jede ärztliche oder tierärztliche Verschreibung von Suchtgift unterliegt den besonderen Formvorschriften der §§ 18 bis 22. Bei Verschreibung von Suchtgift für den Bedarf einer Krankenanstalt, der durch eine Anstaltsapotheke desselben Rechtsträgers gedeckt wird, sowie bei Verschreibung von Suchtgift für den Bedarf von Stationen innerhalb einer Krankenanstalt kann anstelle des Formblattes gemäß § 18 Abs. 1 auch ein anderes geeignetes Formblatt verwendet werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40069402","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40085080","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
 
-§ 18. (1) Suchtgifte der Anhänge I, II und IV dieser Verordnung sind, soweit sie nicht im Rahmen der Substitutionsbehandlung verschrieben werden (§ 21) und soweit der Arzt zur Ausfertigung von Arzneimittelverordnungen auf Kosten eines sozialen Krankenversicherungsträgers berechtigt ist, auf dem Rezeptformular der sozialen Krankenversicherung zu verschreiben. Andere sowie Tierärzte haben die Verschreibung auf einem Privatrezept vorzunehmen. In jedem Fall hat der Arzt oder Tierarzt durch Aufkleben der Suchtgiftvignette für die Suchtgift-Einzelverschreibung (§ 22 Abs. 1 Z 1) auf der Vorderseite des Rezeptes dieses als Suchtgift-Einzelverschreibung zu kennzeichnen.
-(2) Nur im Notfall (zB Leistung ärztlicher erster Hilfe außerhalb der Ordination) ist die Verschreibung von Suchtgift ausnahmsweise auch ohne Aufkleben der im Abs. 1 genannten Suchtgiftvignette oder, im Falle von Ärzten mit Berechtigung zur Ausfertigung von Arzneimittelverordnungen auf Kosten eines sozialen Krankenversicherungsträgers, auf anderen als den im Abs. 1 erster Satz genannten Rezeptformularen zulässig. Die Verschreibung ist in diesen Fällen durch den Vermerk „Notfall“ zu kennzeichnen. Eine Ablichtung der Notfallverschreibung ist von der abgebenden Apotheke dem Bundesministerium für Gesundheit und Frauen spätestens am Ende des Folgemonats zu übersenden. Kann die Notfallverschreibung wegen Verwendung zu Verrechnungszwecken nicht in Form des Originals als Ausgangsbeleg im Sinne des § 9 dem Suchtgiftvormerkbuch angeschlossen werden, so ist statt dessen eine Abschrift oder Ablichtung als Ausgangsbeleg zu verwenden.
+§ 18. (1) Suchtgifte der Anhänge I, II und IV sind, soweit sie nicht im Rahmen der Substitutionsbehandlung verschrieben werden (§ 21) und soweit der Arzt zur Verordnung von Arzneimitteln auf Kosten eines sozialen Krankenversicherungsträgers oder einer Krankenfürsorgeanstalt berechtigt ist, auf dem Rezeptformular der sozialen Krankenversicherung oder der Krankenfürsorgeanstalt zu verschreiben. Andere Ärzte sowie Tierärzte haben die Verschreibung auf einem Privatrezept vorzunehmen. In jedem Fall hat der Arzt oder Tierarzt durch Aufkleben der Suchtgiftvignette für die Suchtgift-Einzelverschreibung (§ 22 Abs. 1 Z 1) auf der Vorderseite des Rezeptes dieses als Suchtgift-Einzelverschreibung zu kennzeichnen.
+(2) Nur im Notfall (bei Gefahr für das Leben des Patienten) ist die Verschreibung von Suchtgift auch ohne Aufkleben der im Abs. 1 genannten Suchtgiftvignette oder, im Falle von Ärzten mit Berechtigung zur Verordnung mit Arzneimitteln auf Kosten eines sozialen Krankenversicherungsträgers oder einer Krankenfürsorgeanstalt, auf anderen als den im Abs. 1 erster Satz genannten Rezeptformularen zulässig. Die Verschreibung ist in diesen Fällen durch den Vermerk „Notfall“ zu kennzeichnen. Die Abgabe in Notfällen darf nur in der kleinsten im Handel erhältlichen Packung erfolgen. Die Apotheke hat den verschreibenden Arzt oder Tierarzt unverzüglich nach Vorlage der Notfallverschreibung und möglichst vor der Abgabe des Suchtgiftes über die Abgabe zu informieren. Dieser ist verpflichtet, unverzüglich die Verschreibung auf einer mit einer Suchtgiftvignette versehenen Suchtgift-Einzelverschreibung der Apotheke nachzureichen, die die Abgabe vorgenommen hat. Eine Ablichtung der Notfallverschreibung ist von der abgebenden Apotheke unmittelbar nach Abgabe des Arzneimittels, längstens jedoch vor Ablauf des der Abgabe folgenden Werktages, dem Bundesministerium für Gesundheit und Frauen oder, sofern es sich um eine Substitutionsverschreibung handelt, dem nach dem Wohnsitz des Patienten zuständigen Amtsarzt zu übersenden. Der Übersendung einer Ablichtung der Notfallverschreibung ist die Übermittlung mittels Fax oder automationsunterstützter Datenübertragung gleichzuhalten. Kann die Notfallverschreibung wegen Verwendung zu Verrechnungszwecken nicht in Form des Originals als Ausgangsbeleg im Sinne des § 9 dem Suchtgiftvormerkbuch angeschlossen werden, so ist stattdessen eine Abschrift oder Ablichtung als Ausgangsbeleg zu verwenden.
 (3) Die Verordnung des Suchtgiftes ist vom verschreibenden Arzt oder Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Nummer der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 19
@@ -232,8 +233,21 @@ Zubereitungen ............................ 0,4000 g,
 so darf der Apotheker nach eingeholter Weisung des Arztes diese nachtragen. Gleichzeitig hat der Arzt in der Dokumentation der Verschreibung (§ 18 Abs. 3) diesen Nachtrag vorzunehmen und als Nachtrag kenntlich zu machen.
 (4) Fehlt die Angabe des Geburtsjahres (Abs. 1 Z 2), so hat der Apotheker dieses nach Feststellung zu ergänzen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR40085081","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§ 20. (1) Einzelverschreibungen von Suchtgiften der Anhänge I, II und IV dieser Verordnung verlieren ihre Gültigkeit, wenn die Abgabe nicht spätestens 14 Tage nach dem auf ihnen angegebenen Ausstellungsdatum erfolgt.
+(2) Einzelverschreibungen von Suchtgiften der Anhänge I, II und IV sind, soweit es sich um Rezeptformulare der sozialen Krankenversicherung oder einer Krankenfürsorgeanstalt handelt, nach Abfertigung vom Apotheker oder hausapothekenführenden Arzt einzuziehen, soweit dies zu Verrechnungszwecken mit der sozialen Krankenversicherung oder der Krankenfürsorgeanstalt erforderlich ist.
+(3) Bei jeder Abgabe eines suchtgifthaltigen Arzneimittels ist auf dem Rezept die Bezeichnung der Apotheke, der Tag der Abgabe und das Kennzeichen des Expedierenden zu vermerken.
+(4) Sofern der Verschreibende dies auf dem Rezept nicht ausdrücklich angeordnet hat, ist die wiederholte Abgabe von folgenden Zubereitungen verboten:
+- 1. Zubereitungen von Codein, die außerdem keinen anderen Wirkstoff enthalten;
+- 2. Zubereitungen des Anhanges III, sofern diese außerdem Stoffe enthalten, deren wiederholte Abgabe nach dem Rezeptpflichtgesetz verboten ist;
+- 3. Zubereitungen von Dihydrocodein;
+- 4. Zubereitungen von Methaqualon;
+- 5. Zubereitungen von Tramadol.
+
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40069405","since":"2005-10-01","amended_by":"BGBl. II Nr. 314/2005"} -->
+<!-- {"label":"§ 21","id":"NOR40086649","since":"2007-03-01","amended_by":"BGBl. II Nr. 50/2007"} -->
 
 § 21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im § 14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen (Abs. 5 und 6), Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem Formblatt für die Substitutionsverschreibung (§ 22 Abs. 1 Z 3) zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Dauerverschreibung“ sowie
@@ -263,6 +277,117 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist. Der Arzt hat auf dem 
 
 §23. (1) Die Abgabe eines suchtgifthaltigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften der §§18 bis 22 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
 (2) Öffentliche Apotheken und Anstaltsapotheken haben einen begründeten Verdacht des Mißbrauchs von Suchtgift unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales mitzuteilen.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40085083","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+**Substitutionsbehandlung**
+§23a. (1) Substitutionsbehandlung im Sinne dieser Verordnung ist die ärztliche Behandlung von opioidabhängigen Personen mit oral zu verabreichenden opioidhaltigen Arzneimitteln als Ersatz für missbräuchlich zugeführte Opioide mit dem Ziel,
+- 1. das Risikoverhalten des Abhängigen zu reduzieren und sein Leben in gesundheitlicher und sozialer Hinsicht zu stabilisieren und zu bessern,
+- 2. die Abstinenz von Suchtmitteln schrittweise wiederherzustellen,
+- 3. die Behandlung einer neben der Opioidabhängigkeit bestehenden schweren Erkrankung zu unterstützen oder
+- 4. die Risiken einer Opioidabhängigkeit während einer Schwangerschaft oder unmittelbar nach der Geburt zu verringern.
+(2) Die Substitutionsbehandlung kann als Überbrückungs-, Reduktions- oder Erhaltungstherapie zum Einsatz kommen.
+(3) Wenn es aus Gründen der Qualitätssicherung der Behandlung oder der Behandlungssicherheit erforderlich ist, hat die Bundesministerin für Gesundheit und Frauen unter Bedachtnahme auf den Stand der medizinischen Wissenschaft und ärztlichen Erfahrung nähere Leitlinien zur Durchführung der Substitutionsbehandlung zu erlassen.
+(4) Die Beurteilung des Vorliegens einer Indikation zur Substitutionsbehandlung ist auf Grundlage umfassender diagnostischer Abklärung nach Maßgabe der medizinischen Wissenschaft und Erfahrung sowie unter Bedachtnahme auf das Behandlungsziel, auf allfällige unmittelbar abstinenzorientierte Behandlungsalternativen sowie auf allfällige im konkreten Einzelfall mit der Verschreibung suchtgifthaltiger Arzneimittel verbundene Sicherheitsrisiken vorzunehmen.
+(5) Bei kürzer als zwei Jahre bestehender Opioidabhängigkeit sowie bei Personen, die das 20. Lebensjahr noch nicht vollendet haben, ist die Indikation zur Substitutionsbehandlung in der für diese Altersgruppe besonders gebotenen Sorgfalt zu stellen und die Indikation für eine Abstinenzbehandlung besonders sorgfältig zu prüfen. Bei Personen, die das 20. Lebensjahr noch nicht vollendet haben, ist vom Arzt, wenn ihm dies zur Abklärung allfälliger Behandlungsalternativen geboten erscheint, bei Indikationsstellung die Meinung eines nach Maßgabe der Weiterbildungsverordnung orale Substitution, BGBl.II Nr.449/2006, zur Durchführung der Substitutionsbehandlung qualifizierten Facharztes für Psychiatrie einzuholen. Soweit dies nicht möglich ist, ist der Patient dem Arzt einer geeigneten Einrichtung oder Vereinigung gemäß §15 des Suchtmittelgesetzes zuzuführen; dieser hat auf die Einholung der psychiatrischen Fachmeinung hinzuwirken.
+(6) Bei Personen, die das 18. Lebensjahr noch nicht vollendet haben, ist in jedem Fall bei Indikationsstellung die Einholung der Meinung eines nach Maßgabe der Weiterbildungsverordnung orale Substitution zur Durchführung der Substitutionsbehandlung qualifizierten Facharztes für Psychiatrie einzuholen. Bei dieser Altersgruppe dürfen Arzneispezialitäten, die retardiertes Morphin enthalten, nur verordnet werden, sofern nur dadurch weitere abhängigkeitsbedingte Schäden hintan gehalten werden können.
+
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40085084","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§ 23b. (1) Eine Substitutionsbehandlung darf nur begonnen werden, wenn
+- 1. der Patient von keinem anderen Arzt ein Substitutionsmittel erhält,
+- 2. der Patient über die möglichen Risiken und Rahmenbedingungen der Behandlung einschließlich möglicher Nebenwirkungen des Substitutionsmittels aufgeklärt wurde,
+- 3. der Patient sich mit den Rahmenbedingungen der Behandlung nachweislich einverstanden erklärt hat, und
+- 4. zwischen Arzt und Patient ein schriftlicher Behandlungsvertrag nach Anhang VI abgeschlossen wurde. Auf das Erfordernis des schriftlichen Vertragsabschlusses kann nur ausnahmsweise aus besonderen Gründen, die zu dokumentieren sind, verzichtet werden.
+(2) Rahmenbedingungen der Behandlung im Sinne des Abs. 1 Z 2 sind
+- 1. die Einhaltung der vorgesehenen Einnahmemodalitäten (Abgabemodus) durch den Patienten (§ 23e),
+- 2. die Absolvierung der regelmäßigen ärztlichen Kontrollen einschließlich Harnkontrollen (§ 23f Abs. 2),
+- 3. die Behandlung des Beikonsums von Substanzen, die die Substitutionsbehandlung oder den Gesundheitszustand des Patienten gefährden,
+- 4. die Unterlassung der Weitergabe von Substitutionsmitteln durch den Patienten,
+- 5. die ärztliche Aufklärung des Patienten über Kriterien für den Abbruch der Behandlung,
+- 6. die Entbindung von der ärztlichen Verschwiegenheitspflicht gegenüber den anderen in die Behandlung eingebundenen Stellen,
+- 7. die Meldung des Beginns und der Beendigung der Substitutionsbehandlung beim Amtsarzt, und
+- 8. die Meldung der Einstellung auf das Substitutionsmittel sowie des Beginns und der Beendigung der Substitutionsbehandlung beim Bundesministerium für Gesundheit und Frauen (§ 23j).
+
+## § 23c
+<!-- {"label":"§ 23c","id":"NOR40085085","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§ 23c. Bei der Substitutionsbehandlung sind Methadon sowie auch Buprenorphin, jeweils in einer für die perorale Einnahme geeigneten und die i.v. Verwendung dieser Suchtmittel erschwerenden Zubereitung, Mittel der ersten Wahl. Nur bei Unverträglichkeit dieser Arzneimittel dürfen andere Substitutionsmittel verschrieben werden.
+
+## § 23d
+<!-- {"label":"§ 23d","id":"NOR40085086","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§ 23d. (1) Die Weiterbehandlung nach Einstellung des Patienten auf das Substitutionsmittel ist vom einstellenden Arzt sicherzustellen, wenn er sie nicht selbst durchführt. Im Befund für den weiterbehandelnden Arzt hat der einstellende Arzt eine genaue Dosisempfehlung und eine Empfehlung des Modus der Abgabe des Arzneimittels an den Patienten (§ 23e) darzulegen. Ferner hat der einstellende Arzt dem Patienten einen Nachweis nach Anhang VII darüber, dass sich der Patient einer Substitutionsbehandlung unterzieht, auszustellen, welcher den Patienten während der gesamten Behandlung begleitet. Der Nachweis hat zu enthalten
+- 1. den Namen, Vornamen, das Geburtsdatum, die Anschrift sowie die Sozialversicherungsnummer des Patienten,
+- 2. das Substitutionsmittel samt Tagesdosis, auf die der Patient eingestellt ist,
+- 3. den Namen und die Anschrift (Telefonnummer) jener Drogenhilfeeinrichtung, die gegebenenfalls die psychosoziale Begleitbetreuung des Patienten durchführt,
+- 4. den Namen, die Berufsbezeichnung und Anschrift (Telefonnummer) des einstellenden Arztes,
+- 5. das Datum und die Unterschrift des einstellenden Arztes,
+- 6. den Namen, die Berufsbezeichnung und Anschrift (Telefonnummer) des behandelnden Arztes,
+- 7. das Datum und die Unterschrift des behandelnden Arztes, und
+- 8. die Anschrift (Telefonnummer) der zuständigen Bezirksverwaltungsbehörde (Amtsarzt).
+(2) Der Landeshauptmann hat für die Bereitstellung der Formulare für den Nachweis gemäß Abs. 1 und § 23f Abs. 1 bei den Bezirksverwaltungsbehörden als Gesundheitsbehörden Sorge zu tragen.
+(3) Dem Nachweis nach Abs. 1 ist die Kopie einer gültigen Substitutions-Dauerverschreibung (§ 21) gleichzuhalten. Soweit ein Substitutionsnachweis nicht ausgestellt wird, ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
+
+## § 23e
+<!-- {"label":"§ 23e","id":"NOR40085087","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§23e. (1) Bei Ausstellung der Substitutionsverschreibung (§21) hat der Arzt, außer im Fall der Verschreibung von Buprenorphin, einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei sind dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag auszufolgen.
+(2) Unbeschadet des Abs.1 sind weitere Ausnahmen von der täglich kontrollierten Einnahme nur zulässig, wenn im Einzelfall keine Hinweise auf eine nicht bestimmungsgemäße Verwendung des Substitutionsmittels oder einen Beigebrauch anderer Substanzen, die die Substitutionsbehandlung oder den Gesundheitszustand des Patienten gefährden, vorliegen. Die Mitgabe des Substitutionsmittels zur eigenverantwortlichen Einnahme ist nur zulässig, wenn dem Patienten nachweislich
+- 1. auf Grund des zeitlichen Umfanges einer beruflichen Tätigkeit oder einer vom Arbeitsmarktservice geförderten Aus- oder Weiterbildungsmaßnahme oder
+- 2. aus anderen zeitlich begrenzten (wie insbesondere vorübergehende Erkrankung, Urlaub, vorübergehender Aufenthaltswechsel) oder zeitlich unbegrenzten, besonders berücksichtigungswürdigen Gründen
+die tägliche Einnahme an der Abgabestelle nicht möglich ist oder dem Patienten nicht zugemutet werden kann. Sofern es sich bei dem Substitutionsmittel um eine Arzneispezialität handelt, die retardiertes Morphin enthält, ist die Mitgabe nur zulässig, wenn keine andere, die kontrollierte Einnahme sicherstellende, Versorgung des Patienten mit dem Substitutionsmittel möglich ist.
+(3) Im Fall des Abs.2 Z1 dürfen nicht mehr als sieben Tagesdosen ausgefolgt werden; Voraussetzung für die Mitgabe des Substitutionsmittels ist überdies, dass der Patient sich bereits über einen Zeitraum von zumindest zwölf Wochen oder, sofern es sich bei dem Substitutionsmittel um eine Arzneispezialität handelt, die retardiertes Morphin enthält, über einen Zeitraum von zumindest sechs Monaten bei demselben Arzt einer Substitutionsbehandlung unterzieht.
+(4) Im Fall eines vorübergehenden Aufenthaltswechsels (Abs.2 Z2), insbesondere zu Urlaubszwecken, ist die Mitgabe des Substitutionsmittels nur zulässig, wenn keine andere, die kontrollierte Einnahme sicherstellende Versorgung des Patienten mit dem Substitutionsmittel möglich ist. Voraussetzung für die Mitgabe zu Urlaubszwecken ist, dass der Patient
+- 1. einer beruflichen Tätigkeit oder Maßnahme gemäß Abs.2 Z1 nachgeht und sich bereits über einen Zeitraum von zumindest sechs Monaten bei dem selben Arzt einer Substitutionsbehandlung unterzieht oder,
+- 2. sofern er keiner beruflichen Tätigkeit oder Maßnahme gemäß Abs.2 Z1 nachgeht, sich über einen Zeitraum von zumindest sechs Monaten bei dem selben Arzt einer Substitutionsbehandlung unterzieht.
+Im Falle der Z1 dürfen dem Patienten nicht mehr als 28 Tagesdosen, im Falle der Z2 nicht mehr als 14 Tagesdosen des Substitutionsmittels ausgefolgt werden.
+(5) Abweichend von den Absätzen 3 oder 4 sind Ausnahmen von der täglich kontrollierten Einnahme (Abs.1) nur zulässig, wenn dies im Einzelfall aus besonders berücksichtigungswürdigen Gründen, die zu dokumentieren sind, geboten ist und hierüber das Einvernehmen zwischen dem behandelnden Arzt und dem Amtarzt hergestellt wurde.
+(6) Im Falle einer Ausnahme von der täglich kontrollierten Einnahme ist die Anordnung der Mitgabe des Substitutionsmittels samt Begründung auf der Substitutionsverschreibung zu vermerken. Das Vorliegen der die Anordnung der Ausnahme von der täglich kontrollierten Einnahme rechtfertigenden Gründe (Abs.2) und Voraussetzungen (Abs.3, 4, 5) ist vom Amtsarzt zu prüfen. Der Amtsarzt hat bei Vidierung der Substitutions-Dauerverschreibung sicherzustellen, dass die zulässige Dauer der Mitgabe des Substitutionsmittels nicht überschritten wird.
+(7) Die Änderung des auf einer bereits vidierten Suchtgift-Dauerverschreibung verordneten Abgabemodus ist nur dann zulässig, wenn dies kurzfristig aus unvorhersehbaren Gründen (zB Erkrankung des Patienten, unvorhergesehener Reisebedarf) unerlässlich ist; sie bedarf der schriftlichen Begründung und Fertigung des behandelnden Arztes sowie der Vidierung durch den zuständigen Amtsarzt. In allen anderen Fällen hat der Arzt die bereits gültige Dauerverschreibung nachweislich zu stornieren und durch eine neue Dauerverschreibung mit dem geänderten Abgabemodus zu ersetzen.
+(8) Ist der Patient aus zwingenden Gründen (zB Erkrankung) an der auf der Verschreibung vermerkten täglich kontrollierten Einnahme gehindert, so hat der behandelnde Arzt durch geeignete Vorkehrungen, wie zB Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person, welche sich durch einen amtlichen Lichtbildausweis auszuweisen hat, vorzusorgen. Der Arzt hat die abgebende Stelle (§23e Abs.1), sofern er das Substitutionsmittel nicht selbst abgibt, rechtzeitig von der getroffenen Regelung in Kenntnis zu setzen. Die Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person ist von der abgebenden Stelle zu dokumentieren.
+(9) Im Fall, dass die Laufzeit der Dauerverschreibung während einer urlaubsbedingten oder sonstigen vorhersehbaren Abwesenheit des verschreibenden Arztes endet, hat dieser seinen Vertreter hievon zeitgerecht in Kenntnis zu setzen.
+
+## § 23g
+<!-- {"label":"§ 23g","id":"NOR40085089","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§ 23g. (1) Die Behandlung unterliegt der Kontrolle durch den zuständigen Amtsarzt. Dieser hat die Qualifikation des Arztes (Weiterbildungsverordnung orale Substitution) zu prüfen und bei Bedenken hinsichtlich der Verordnungskonformität der Indikationsstellung oder Behandlung Rücksprache mit dem behandelnden Arzt zu halten. Die Rücksprache ist zu dokumentieren. Der behandelnde Arzt hat dem Amtsarzt die erforderlichen Auskünfte zu erteilen und in den von diesem als erforderlich erachteten Fällen den Behandlungsvertrag (§ 23b Abs. 1 Z 4) vorzulegen. Führt die Rücksprache zu keinem Einvernehmen, so hat der Amtsarzt die Fertigung der Dauerverschreibung (§ 21 Abs. 2) zu verweigern. Der Amtsarzt hat die Verweigerung der Vidierung zu dokumentieren und dem behandelnden Arzt gegenüber zu begründen. Er hat erforderlichenfalls den Patienten bei der Auffindung einer geeigneten Behandlungsalternative zu unterstützen.
+(2) Stellt der Amtsarzt auf der Verschreibung offensichtliche Formalfehler (zB Schreibfehler, Datierungsmängel) oder sonstige offenbare Irrtümer, Mängel oder Ungereimtheiten fest, so hat er diese zu beheben oder fehlende Angaben zu ergänzen, die vorgenommenen Änderungen zu dokumentieren sowie diese dem behandelnden Arzt zur Kenntnis zu bringen.
+(3) Der Amtsarzt hat
+- 1. sich auch davon zu überzeugen, dass sich der Patient erforderlichenfalls weiteren gesundheitsbezogenen Maßnahmen (§ 12 Suchtmittelgesetz) unterzieht, und
+- 2. erforderlichenfalls motivierend auf den Patienten hinzuwirken.
+(4) Der Amtsarzt hat die Anschrift und Telefonnummer der für die Kontrolle der Behandlung zuständigen Bezirksverwaltungsbehörde auf dem Substitutionsnachweis (§ 23d) zu vermerken und den Eintrag mit seiner Unterschrift zu fertigen.
+
+## § 23h
+<!-- {"label":"§ 23h","id":"NOR40085090","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§ 23h. (1) Die Apotheke hat bei Verdacht von Unzukömmlichkeiten (wie insbesondere Nichterscheinen zur Einnahme oder Abholung des Substitutionsmittels, missbräuchliche Einnahme von Suchtmitteln, Umgehung der kontrollierten Einnahme, aggressives Verhalten, Vorlage von Rezepten über nicht vom die Substitutionsbehandlung durchführenden Arzt ausgestellte Suchtmittel) unverzüglich den behandelnden Arzt und den zuständigen Amtsarzt zu verständigen.
+(2) Versäumt der Patient die tägliche Einnahme, so dürfen die nichtbezogenen Dosen des Substitutionsmittels nicht an einem anderen Tag abgegeben werden. Gibt der Patient an, dass das abgegebene Substitutionsmittel in Verlust geraten oder erbrochen worden ist, ist dieses von der Apotheke nicht zu ersetzen. In diesen Fällen ist der verschreibende Arzt zu verständigen. Diesem obliegt es zu beurteilen, ob eine medikamentöse Behandlung im Hinblick auf Entzugsbeschwerden angezeigt ist.
+(3) Die Aufteilung auf mehrere Tagesportionen ist in der Apotheke dann vorzunehmen, wenn diese Abgabeform auf der Substitutionsverschreibung vermerkt und die kontrollierte Einnahme sichergestellt ist.
+(4) Im Falle, dass der Patient auf Grund einer Erkrankung an der kontrollierten Einnahme oder Abholung des Substitutionsmittels verhindert ist, darf die Apotheke dieses an eine vertrauenswürdige Person ausfolgen. Diese Person hat sich durch einen amtlichen Lichtbildausweis auszuweisen und die Erkrankung mittels ärztlicher Bestätigung nachzuweisen. Die Ausfolgung des Substitutionsmittels ist von der Apotheke zu dokumentieren. An Minderjährige darf das Substitutionsmittel nicht ausgefolgt werden.
+
+## § 23i
+<!-- {"label":"§ 23i","id":"NOR40085091","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§23i. (1) Der Landeshauptmann hat für die Einrichtung einer Sachverständigenkommission zur regionalen Koordination der Substitutionsbehandlung Sorge zu tragen.
+(2) Der Kommission gemäß Abs.1 sind der Drogen- oder Suchtkoordinator, Vertreter der Ärztekammer, der Landesgeschäftsstelle der Österreichischen Apothekerkammer sowie der weiteren in die Substitutionsbehandlung eingebundenen Berufsgruppen beizuziehen. Der Kommission können ferner sonstige hinsichtlich der Sicherheit oder Qualität in der Substitutionsbehandlung sachkundige Experten beigezogen werden.
+(3) Die Kommission kann zur Klärung von im Rahmen einer Substitutionsbehandlung auftretenden Konflikten sowie zur Beratung in allen Aspekten und Problemen der Substitutionsbehandlung, insbesondere von substituierenden Ärzten, Amtsärzten, Patienten oder Kostenträgern angerufen werden. Die Ermittlung und Verwendung personenbezogener Patientendaten zur Klärung von Konfliktfällen ist der Kommission nur mit ausdrücklicher Zustimmung des Patienten gestattet. Die Konfliktparteien haben die Kommission bei der Klärung des Konfliktfalles zu unterstützen und dabei mitzuwirken. Beschlüsse der Kommission haben empfehlenden Charakter und sind dem Landeshauptmann zur Kenntnis zu bringen.
+(4) In grundsätzlichen Fragen der Substitutionsbehandlung kann erforderlichenfalls der Ausschuss für Qualität und Sicherheit in der Substitutionsbehandlung (§23k) befasst werden.
+
+## § 23j
+<!-- {"label":"§ 23j","id":"NOR40085092","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§ 23j. (1) Die Bundesministerin für Gesundheit und Frauen hat zur Hintanhaltung von Mehrfachverschreibungen ein Substitutionsregister zu führen.
+(2) Jeder Arzt, der einen Patienten auf ein Substitutionsmittel einstellt, hat dem Bundesministerium für Gesundheit und Frauen die für den im Abs. 1 genannten Zweck notwendigen Daten über die Einstellung auf ein Substitutionsmittel schriftlich mit dem dafür vorgesehenen Meldeblatt (Anhang VIII) mitzuteilen.
+(3) Jeder Arzt, der die Weiterbehandlung des Patienten mit einem Substitutionsmittel durchführt, hat dem Bundesministerium für Gesundheit und Frauen die für den im Abs. 1 genannten Zweck notwendigen Daten über den Beginn und das Ende der Behandlung schriftlich mit dem jeweils dafür vorgesehenen Meldeblatt (Anhänge VIII und IX) mitzuteilen. Das Ende der Behandlung ist dem Bundesministerium für Gesundheit und Frauen vom behandelnden Arzt auch dann mitzuteilen, wenn die Behandlung auf Dauer von einem anderen Arzt fortgesetzt wird.
+(4) Das Bundesministerium für Gesundheit und Frauen darf die gemäß Abs. 2 und 3 erhobenen Daten automationsunterstützt verarbeiten. Es darf Auskünfte ausschließlich zu dem im Abs. 1 genannten Zweck bei Rückfragen von Ärzten, Amtsärzten oder Apotheken erteilen. Die Auskunft hat sich ausschließlich auf jenen Patienten zu beschränken, auf den sich die Rückfrage bezieht.
+
+## § 23k
+<!-- {"label":"§ 23k","id":"NOR40085093","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+§23k. (1) Zur Beratung der Bundesministerin für Gesundheit und Frauen in Angelegenheiten der Substitutionsbehandlung und der Qualifikation der in diese Behandlung eingebundenen Ärzte und Amtsärzte ist im Bundesministerium für Gesundheit und Frauen ein Ausschuss für Qualität und Sicherheit in der Substitutionsbehandlung einzurichten, dem sachkundige Vertreter der Ämter der Landesregierungen, der Drogen- oder Suchtkoordinationen der Bundesländer, der Österreichischen Ärztekammer, der Österreichischen Apothekerkammer, des Hauptverbandes der österreichischen Sozialversicherung, der Medizinischen Universitäten sowie der in die Substitutionsbehandlung eingebundenen Berufsgruppen und Einrichtungen beizuziehen sind. Dem Ausschuss können ferner Vertreter maßgeblicher Einrichtungen der Suchtforschung sowie sonstige hinsichtlich der Sicherheit oder Qualität in der Substitutionsbehandlung sachkundige Experten beigezogen werden. Die Mitglieder des Ausschusses üben ihre Tätigkeit im Rahmen des Ausschusses ehrenamtlich aus.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12141440","since":"1998-01-01"} -->
@@ -398,7 +523,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40071785","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40086651","since":"2007-03-01","amended_by":"BGBl. II Nr. 50/2007"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -670,3 +795,76 @@ die Ester, Äther und Molekülverbindungen der unter V.2. angeführten
 Suchtgifte
 die Salze der unter V.2. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt.
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40085095","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+**Anhang VI**
+BEHANDLUNGSVERTRAG SUBSTITUTION
+Name des Patienten/der Patientin ..........................
+Geburtsdatum ..............................................
+Anschrift .................................................
+Hiermit nehme ich die folgenden Bedingungen für meine
+Substitutionsbehandlung zur Kenntnis und erkläre mich bereit, diese
+einzuhalten.
+1. Art der Substitutionsbehandlung: Dauer-, Reduktions-,
+Überbrückungsbehandlung.
+2. Ich erhalte mittels Substitutions-Dauerverschreibung meine
+tägliche Dosis in der Höhe von ................... mg des
+Substitutionsmittels ............................... in der Apotheke
+oder an der Abgabestelle ..........................................,
+wo ich es unter Sicht oral einnehme.
+Verlorene Rationen werden, außer in medizinisch begründeten Fällen, nicht ersetzt: Ich wurde darüber aufgeklärt, dass das Substitutionsmittel Abhängigkeit verursacht und dass beim Absetzen Entzugssymptome auftreten.
+- 3. Ich werde mich den angeordneten Harnkontrollen unterziehen (Harnabgabe unter Sicht) und nehme zur Kenntnis, dass ein Beigebrauch anderer Substanzen, die die Substitutionsbehandlung oder meinen Gesundheitszustand gefährden, zum Ausschluss aus der Substitutionsbehandlung führen kann. Zum Abbruch der Substitutionsbehandlung kann ferner führen:
+3.1. die Weitergabe oder i.v.-Anwendung des Substitutionsmittels,
+3.2. widerrechtlicher Handel mit Suchtgiften oder suchtmittelhaltigen Arzneimitteln,
+3.3. missbräuchliche Verwendung von Rezepten,
+3.4. unentschuldigtes Fernbleiben zu den vereinbarten Terminen beim Arzt oder bei der Ärztin bzw. beim Betreuer oder der Betreuerin,
+3.5. Gewaltausübung bzw. –androhung.
+- 4. Ich wurde darüber informiert, dass die Weitergabe des Substitutionsmittels nach dem Suchtmittelgesetz gerichtlich strafbar ist.
+- 5. Ich verpflichte mich, mich den notwendigen medizinischen Untersuchungen und Behandlungen zu unterziehen und erforderlichenfalls regelmäßig an den mit der Beratungsstelle vereinbarten Einzel- und/oder Gruppensitzungen aktiv teilzunehmen.
+- 6. Ich bestätige, dass ich über die mit der Substitutionstherapie verbundenen Risiken, insbesondere im Hinblick auf die Gefährdung, die durch eine zusätzliche Einnahme von Drogen, Medikamenten und/oder Alkohol für mich bzw. durch illegale Weitergabe des Substitutionsmittels für Dritte entstehen kann, informiert wurde.
+- 7. Ich wurde davon in Kenntnis gesetzt, dass der Beginn und die Beendigung meiner Substitutionsbehandlung der Bezirksverwaltungsbehörde (Amtsarzt/Amtsärztin) gemeldet werden. Meine Behandlung wird ferner dem Amtsarzt/der Amtsärztin im Wege der Vidierung der Dauerverschreibung oder Vorlage der Einzelverschreibung bekannt gegeben. Weiters wird die Einstellung auf das Substitutionsmittel, der Beginn und die Beendigung der Behandlung zur Registrierung dem Bundesministerium für Gesundheit und Frauen gemeldet. Es ist ein Ausschlussgrund für die Behandlung, wenn ich bereits von einem anderen Arzt substituiert werde. Mehrfachsubstitution ist über das im Bundesministerium für Gesundheit und Frauen geführte Substitutionsregister zu erkennen.
+- 8. Ich wurde darauf aufmerksam gemacht, dass mir nach Maßgabe der einschlägigen Bestimmungen der Suchtgiftverordnung nur in besonders begründeten Ausnahmefällen mehrere Tagesdosen ausgefolgt werden dürfen und dass ich mit nach Hause genommene Substitutionsmittel für Kinder unerreichbar aufzubewahren habe.
+- 9. Ich nehme zur Kenntnis und bin einverstanden, dass ich den/die behandelnde/n Arzt/Ärztin im Interesse der notwendigen Gesamtkoordination der Behandlung von der ärztlichen Verschwiegenheitspflicht gegenüber allen anderen in die Substitutionsbehandlung eingebundenen Stellen, die im Rahmen der Behandlung gesundheitsbezogene Maßnahmen (§11 Abs.2 Suchtmittelgesetz) durchführen, entbinde.
+Zusätzliche Vereinbarungen:
+Ort: Datum:
+Unterschrift des Patienten/der Unterschrift des Arztes/der
+Patientin: Ärztin:
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40085096","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+**Anhang VII**
+(Anm.: Anlage ist als PDF dokumentiert.)
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40085097","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+
+Anhang VIII
+An das
+Bundesministerium für Gesundheit und Frauen
+Abteilung Drogen und Suchtmittel
+Radetzkystraße 2
+1030 Wien ........, am ........
+Vertraulich
+Mitteilung über
+____________________________________________________________________
+die Einstellung eines Substitutionspatienten auf ein
+Substitutionsmittel
+____________________________________________________________________
+den Beginn der Behandlung eines Substitutionspatienten
+____________________________________________________________________
+(Zutreffendes ankreuzen)
+Herr/Frau ..........................................................
+geb. am ............................................................
+wohnhaft in ........................................................
+wird gemäß den Bestimmungen der Suchtgiftverordnung
+____________________________________________________________________
+auf das Substitutionsmittel ........................ eingestellt
+____________________________________________________________________
+mit Beginn am ........ in die Substitutionsbehandlung aufgenommen
+____________________________________________________________________
+(Zutreffendes ankreuzen)
+....................................................................
+Bezeichnung/Adresse der meldenden Stelle/der Ärztin/des Arztes
