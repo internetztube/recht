@@ -477,7 +477,7 @@ Allgemeine Angelegenheiten der Besoldung sowie des Personalinformations- und Ber
 Hinwirken auf eine gleichwertige Entwicklung des Dienstrechtes, des Personalvertretungsrechtes und des Dienstnehmerschutzes der öffentlich Bediensteten des Bundes, der Länder und der Gemeinden.
 Angelegenheiten der Personalvertretungs-Aufsichtskommission sowie der Disziplinaroberkommission und der Berufungskommission.
 Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
-- 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für auswärtige Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
+- 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für europäische und internationale Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
 - 8. Führung der Kanzleigeschäfte der Bundesregierung und sonstiger Kollegialorgane, in denen der Bundeskanzler den Vorsitz führt.
 - 9. Angelegenheiten der OECD und der in ihrem Rahmen errichteten Organisationen, Einrichtungen und Unternehmungen sowie des Verkehrs mit diesen, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delegation bei der OECD in Paris.
@@ -485,16 +485,16 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 - 11. Allgemeine Angelegenheiten der Information und Dokumentation sowie des Datenschutzes.
 - 12. Angelegenheiten der Information über Fragen der gemeinsamen europäischen Währung.
 - 13. Angelegenheiten der Archive.
-- 14. Angelegenheiten der Kunst; Bundestheater.
-- 15. Angelegenheiten der Filmförderung, soweit es sich nicht um Schul- oder Kulturfilme handelt.
-- 16. Angelegenheiten des Sports.
-- 17. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
+- 14. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
+- 15. Koordination in Angelegenheiten des Gender Mainstreaming.
+- 16. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission und der Anwaltschaft für Gleichbehandlungsfragen; Angelegenheiten der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
+- 17. Angelegenheiten des Sports.
 
 ## Anl. 2B
 <!-- {"label":"Anl. 2B","id":"NOR40095778","since":"2007-03-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Anlage zu § 2**
-B. BUNDESMINISTERIUM FÜR AUSWÄRTIGE ANGELEGENHEITEN
+**B. Bundesministerium für europäische und internationale Angelegenheiten**
 Auswärtige Angelegenheiten, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
 Angelegenheiten der Außenpolitik in allen Bereichen der staatlichen Vollziehung.
@@ -507,7 +507,8 @@ Angelegenheiten des zwischenstaatlichen Zeremoniells. Angelegenheiten des Auszei
 Vermittlung von Rechts- und Amtshilfe.
 Angelegenheiten der wirtschaftlichen Integration. Allgemeine Angelegenheiten des Rechts der Europäischen Union mit Ausnahme der Vertretung der Republik Österreich vor dem Gerichtshof der Europäischen Gemeinschaften und dem Gericht erster Instanz der Europäischen Gemeinschaften. Koordination in Angelegenheiten der Europäischen Union. Angelegenheiten der Kooperation mit den Mittel- und Osteuropäischen Staaten und den Neuen Unabhängigen Staaten. Angelegenheiten der Internationalen Atomenergie-Organisation. Angelegenheiten der kulturellen Auslandsbeziehungen. Angelegenheiten der Diplomatischen Akademie.
 Angelegenheiten der Konsulargebühren.
-Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswärtige Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland. Angelegenheiten der Entwicklungszusammenarbeit sowie Koordination der internationalen Entwicklungspolitik. Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
+Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für europäische und internationale Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland.
+Angelegenheiten der Entwicklungszusammenarbeit sowie Koordination der internationalen Entwicklungspolitik. Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
 
 ## Anl. 2C
 <!-- {"label":"Anl. 2C","id":"NOR40086329","since":"2007-03-01","amended_by":"BGBl. I Nr. 6/2007"} -->
@@ -694,6 +695,60 @@ Angelegenheiten der militärischen Sperrgebiete. Angelegenheiten des Schutzes de
 Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
 Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig. Angelegenheiten der Verwaltung der Anteilsrechte des Bundes an der SIVBEG - Strategische Immobilien Verwertungs-, Beratungs- und Entwicklungsgesellschaft m. b. H., solange der Bund Gesellschafter ist, sowie die Aufsicht über diese Gesellschaft.
 Angelegenheiten der Europäischen Verteidigungsagentur.
+
+## Anl. 2H
+<!-- {"label":"Anl. 2H","id":"NOR40095781","since":"2007-03-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+
+Anlage zu § 2
+-------------
+H. Bundesministerium für Land- und Forstwirtschaft, Umwelt und
+Wasserwirtschaft
+- 1. Angelegenheiten der Agrarpolitik und des Landwirtschaftsrechts, Ernährungswesen ausgenommen Nahrungsmittelkontrolle.
+Dazu gehören insbesondere auch:
+Landwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
+Angelegenheiten der Entwicklung des ländlichen Raumes.
+- 2. Angelegenheiten der Forstpolitik und des Forstrechts.
+Dazu gehören insbesondere auch:
+Forstwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
+Wildbach- und Lawinenverbauung.
+- 3. Ordnung des Binnenmarktes hinsichtlich land-, ernährungs- und forstwirtschaftlicher Erzeugnisse sowie Saat- und Pflanzgut, Futter-, Dünge- und Pflanzenschutzmitteln einschließlich der Zulassung, sowie Pflanzenschutzgeräten mit Ausnahme der Preisregelung, Preisüberwachung und der Angelegenheiten der Preistreiberei.
+Dazu gehören insbesondere auch:
+Qualitätsklassenregelungen, Pflanzenzucht- und Saatgutwesen.
+Importausgleich; Absatz- und Verwertungsmaßnahmen.
+Zollbestätigungsverkehr.
+Vorratshaltung.
+- 4. Regelung der Ein- und Ausfuhr
+  - a) von Waren, die Gegenstand der Urproduktion der heimischen Landwirtschaft sind, sowie von Fleisch und Fleischwaren, Mehl und Grieß, Milchpulver, Butter, Käse und sonstigen Erzeugnissen der Milchwirtschaft, Weinen, Futtermittelzubereitungen sowie
+  - b) hinsichtlich phytosanitärer Belange.
+- 5. Weinrecht und Weinaufsicht.
+- 6. Angelegenheiten der Bodenreform und der Agrarbehörden; Verkehr mit land- und forstwirtschaftlichen Grundstücken; Entschuldung der Land- und Forstwirtschaft.
+- 7. Angelegenheiten des Wasserrechts und der Wasserwirtschaft mit Ausnahme der wasserbautechnischen Angelegenheiten der Wasserstraßen sowie der Wasserversorgung und Kanalisation.
+Dazu gehören insbesondere auch:
+Wasserwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
+Verwaltung des öffentlichen Wassergutes, soweit diese nicht in die Zuständigkeit des Bundesministeriums für Wirtschaft und Arbeit fällt.
+- 8. Angelegenheiten des Pflanzenschutzes.
+- 9. Angelegenheiten der Schulerhaltung der land- und forstwirtschaftlichen Bundesschulen sowie Dienstrechtsangelegenheiten der Lehrer an land- und forstwirtschaftlichen Schulen, soweit diese nicht dem Bundeskanzleramt obliegen.
+- 10. Land- und forstwirtschaftliches Börsewesen.
+- 11. Angelegenheiten der beruflichen Vertretung der auf dem Gebiet der Land- und Forstwirtschaft selbständig Erwerbstätigen.
+- 12. Angelegenheiten der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten.
+- 13. Verwaltung der spezifisch land- und forstwirtschaftlich genutzten Liegenschaften des Bundes einschließlich der Angelegenheiten der Österreichischen Bundesforste AG, der Bundesgärten und der Spanischen Reitschule.
+- 14. Angelegenheiten der Jagd und der Fischerei.
+- 15. Wahrung der wasserrechtlichen und wasserwirtschaftlichen Belange bezüglich aller Grenzgewässer und der wasserbautechnischen Belange bezüglich der Grenzgewässer gegenüber dem Ausland, soweit es sich dabei nicht um die schiffbaren Flüsse Donau und March und die Thaya von der Staatsgrenze bei Bernhardsthal bis zur Mündung in die March handelt.
+- 16. Allgemeine Angelegenheiten des Umweltschutzes.
+Dazu gehören insbesondere auch:
+Allgemeine Umweltschutzpolitik.
+Koordination auf allen Gebieten des Umweltschutzes. Allgemeine Angelegenheiten des Immissionsschutzes. Angelegenheiten der Siedlungswasserwirtschaft, die Umweltförderung sowie die Förderung der kommunalen und betrieblichen Siedlungswasserwirtschaft.
+Angelegenheiten der Umweltanwaltschaft.
+Allgemeine Angelegenheiten der Umweltverträglichkeitsprüfung. Angelegenheiten des Mess-, Auswerte- und Dokumentationswesens auf dem Gebiet des Umweltschutzes und der Umweltkontrolle. Forschung auf dem Gebiet des Umweltschutzes, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft und Forschung fällt.
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Umweltschutzverwaltung.
+- 17. Abfallwirtschaft; Altlastensanierung.
+Dazu gehören insbesondere auch Angelegenheiten der Ersatzvornahme bei Deponien, Ablagerungen und Altstandorten nach dem Wasserrechtsgesetz, dem Abfallwirtschaftsgesetz, dem Altlastensanierungsgesetz, der Gewerbeordnung und sonstigen Rechtsvorschriften, die Abfälle oder Altstandorte betreffen.
+- 18. Angelegenheiten des Artenschutzes.
+- 19. Angelegenheiten des Natur- und Landschaftsschutzes sowie der Naturhöhlen.
+- 20. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
+- 21. Allgemeine Angelegenheiten der Nuklearkoordination.
+- 22. Angelegenheiten des Giftverkehrs.
+- 23. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
 
 ## Anl. 2I
 <!-- {"label":"Anl. 2I","id":"NOR40086334","since":"2007-03-01","amended_by":"BGBl. I Nr. 6/2007"} -->
