@@ -13,30 +13,29 @@ language_status: "official"
 # Auslandsverwendungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40075715","since":"2006-03-01","amended_by":"BGBl. II Nr. 89/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40086653","since":"2007-03-06","amended_by":"BGBl. II Nr. 52/2007"} -->
 
-§ 1. Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 21g Abs. 4 Z 1 GehG in Pauschalbeträgen festzusetzen sind, werden -
-soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 60,20 €.
+§ 1. Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 21g Abs. 4 Z 1 GehG in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 60,90 €.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40075716","since":"2006-03-01","amended_by":"BGBl. II Nr. 89/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40086654","since":"2007-03-06","amended_by":"BGBl. II Nr. 52/2007"} -->
 
 Auslandsverwendungszulage
 § 2. (1) Die Auslandsverwendungszulage setzt sich aus dem Grundbetrag und allfälligen Zuschlägen zusammen.
 (2) Der Grundbetrag beträgt 8 WE.
 (3) Der Funktionszuschlag beträgt für Beamte an österreichischen Vertretungsbehörden
-- 1. 1 213,10 € bei einer dauernden dienstlichen Verwendung als
+- 1. 1 227,10 € bei einer dauernden dienstlichen Verwendung als
   - a) Leiter einer Botschaft;
   - b) Leiter einer Ständigen Vertretung bei internationalen Organisationen;
   - c) Leiter der Militärvertretung in Brüssel;
-- 2. 1 066,90 € bei einer dauernden dienstlichen Verwendung als
+- 2. 1 080,90 € bei einer dauernden dienstlichen Verwendung als
   - a) Leiter eines Generalkonsulates;
   - b) Leiter des Kulturforums in Budapest, Istanbul, London, New York, Rom oder Warschau;
   - c) Geschäftsträger e. p.;
-- 3. 1 019,70 € bei einer dauernden dienstlichen Verwendung als
+- 3. 1 033,70 € bei einer dauernden dienstlichen Verwendung als
   - a) Erstzugeteilter oder Verteidigungsattaché an der Botschaft in Berlin, London, Moskau, Paris oder Washington;
   - b) Erstzugeteilter an der Ständigen Vertretung bei der EU in Brüssel oder bei den Vereinten Nationen in New York oder Genf;
-- 4. 836,50 € bei einer dauernden dienstlichen Verwendung als
+- 4. 850,50 € bei einer dauernden dienstlichen Verwendung als
   - a) Erstzugeteilter oder Verteidigungsattaché an einer anderen als in Z 3 lit. a genannten Botschaft;
   - b) Erstzugeteilter an einer anderen als in Z 3 lit. b genannten Ständigen Vertretung bei internationalen Organisationen;
   - c) Erstzugeteilter an einem Generalkonsulat;
@@ -44,7 +43,7 @@ Auslandsverwendungszulage
   - e) Chef des Stabes und Stellvertreter des Leiters der Militärvertretung in Brüssel;
   - f) Militärberater in der Verwendungsgruppe M BO 1, Militärattaché oder leitender Planungsoffizier an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - g) Leiter der Rüstungsabteilung an der Militärvertretung in Brüssel;
-- 5. 728,40 € bei einer dauernden dienstlichen Verwendung als
+- 5. 742,40 € bei einer dauernden dienstlichen Verwendung als
   - a) Kanzler mit der Funktion des Erstzugeteilten an einer Botschaft;
   - b) Spezialattaché in der Verwendungsgruppe A 1 an einer Botschaft, einer Ständigen Vertretung bei internationalen Organisationen oder einem Generalkonsulat;
   - c) Erstzugeteilter am Kulturforum in London, New York oder Rom;
@@ -56,26 +55,26 @@ Auslandsverwendungszulage
   - i) Leiter der Verwaltungsabteilung an der Ständigen Vertretung bei der EU in Brüssel;
   - j) beigeordneter Verteidigungsattaché an einem anderen als in lit. d genannten Dienstort;
   - k) Planungsoffizier in der Verwendungsgruppe M BO 1 oder Referatsleiter in der Verwendungsgruppe M BO 1 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
-- 6. 614,20 € bei einer dauernden dienstlichen Verwendung als
+- 6. 628,20 € bei einer dauernden dienstlichen Verwendung als
   - a) zugeteilter Beamter in der Verwendungsgruppe A 1 an einer Vertretungsbehörde oder einem Kulturforum;
   - b) Planungsoffizier in der Verwendungsgruppe M BO 2 oder Referatsleiter in der Verwendungsgruppe M BO 2 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - c) zugeteilter Offizier in der Verwendungsgruppe M BO 1;
-- 7. 569,50 € bei einer dauernden dienstlichen Verwendung als
+- 7. 583,50 € bei einer dauernden dienstlichen Verwendung als
   - a) Kanzler;
   - b) Leiter einer Konsularabteilung;
   - c) Spezialattaché in der Verwendungsgruppe A 2;
   - d) Stellvertreter des Leiters der Verwaltungsabteilung an der Ständigen Vertretung bei der EU in Brüssel;
   - e) Leiter der Verwaltung der Militärvertretung in Brüssel;
   - f) Diplom-Dolmetscher, Diplom-Übersetzer oder selbstständiger Bibliothekar;
-- 8. 483,00 € bei einer dauernden dienstlichen Verwendung als
+- 8. 497,00 € bei einer dauernden dienstlichen Verwendung als
   - a) zugeteilter Beamter in der Verwendungsgruppe A 2;
   - b) zugeteilter Offizier in der Verwendungsgruppe M BO 2;
   - c) Beamter in der Verwendungsgruppe A 3, A 4 oder A 5 mit besonderen Anforderungen im fremdenrechtlichen Bereich im Rahmen der konsularischen Tätigkeit in Amman, Ankara, Bangkok, Belgrad, Bern, Bogotá, Bukarest, Islamabad, Istanbul, Jakarta, Kairo, Kiew, Lagos, Moskau, New Delhi, Peking, Pretoria, Riyadh, Sarajewo, Shanghai, Skopje, Taipei, Teheran, Tirana, Washington oder Zürich;
-- 9. 410,70 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 3 oder M BUO 1;
-- 10. 369,20 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 4, M BUO 2 oder
+- 9. 424,70 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 3 oder M BUO 1;
+- 10. 383,20 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 4, M BUO 2 oder
 A 5;
-- 11. 168,30 € bei einer dauernden dienstlichen Verwendung als Kraftfahrer;
-- 12. 142,00 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 6 oder A 7.
+- 11. 182,30 € bei einer dauernden dienstlichen Verwendung als Kraftfahrer;
+- 12. 156,00 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 6 oder A 7.
 Für weitere besondere Verwendungen an österreichischen Vertretungsbehörden oder an anderen Dienststellen im Ausland kann ein Funktionszuschlag mit Bedacht auf die in Z 1 bis 12 angeführten Verwendungen im Einzelfall festgesetzt werden.
 (4) Der Zonenzuschlag beträgt bei einer Verwendung in
 - 1. Agram, Budapest, Laibach oder Prag: 1 WE;
@@ -119,12 +118,12 @@ Für den Beamten, dem vom Dienstgeber eine aktive Öffentlichkeitsarbeit und Kon
 - 2. ab dem vollendeten 10. Lebensjahr: 1,6 WE zuzüglich 20% der allfälligen Zuschläge nach Abs. 4 bis 7.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40075718","since":"2006-03-01","amended_by":"BGBl. II Nr. 89/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40086655","since":"2007-03-06"} -->
 
 Kaufkraftausgleichszulage
-§ 3. (1) Das Verhältnis der Kaufkraft des Euro am ausländischen Dienst- und Wohnort des Beamten zur Kaufkraft des Euro im Inland (Parität) ist in regelmäßigen Zeitabständen zu erheben und zwischendurch monatlich fortzurechnen.
-(2) Anhand dieses Kaufkraftverhältnisses ist der Hundertsatz gemäß § 21g Abs. 4 Z 2 GehG jeweils kaufmännisch auf volle fünf Prozent gerundet für jeden Dienst- und Wohnort monatlich festzusetzen.
-(3) Für Dienst- und Wohnorte, an denen außerordentliche Gegebenheiten die Ermittlung eines Kaufkraftverhältnisses nach Abs. 1 nicht zulassen, kann, solange es die Verhältnisse erfordern, anderweitig ein näherungsweiser Hundertsatz nach Abs. 2 festgesetzt werden.
+§ 3. (1) Die Kaufkraft des Euro im Sinne des § 21b GehG ist in regelmäßigen Zeitabständen zu erheben und zwischendurch monatlich fortzurechnen.
+(2) Anhand des erhobenen bzw. fort gerechneten Kaufkraftunterschiedes ist der Hundertsatz gemäß § 21g Abs. 4 Z 2 GehG für jeden Dienstort kaufmännisch auf volle fünf Prozent gerundet monatlich festzusetzen.
+(3) Ist eine Erhebung gemäß Abs. 1 mangels verfügbarer Grundlagen für einzelne Dienstorte nicht möglich, kann für diese, solange es die Verhältnisse erfordern, anderweitig ein näherungsweiser Hundertsatz nach Abs. 2 festgesetzt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40063671","since":"2005-04-22"} -->
