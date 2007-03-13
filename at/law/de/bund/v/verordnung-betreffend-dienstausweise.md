@@ -50,7 +50,7 @@ language_status: "official"
 (5) Anlässlich des Übertritts bzw. der Versetzung eines Beamten in den Ruhestand ist bis 31. Dezember 2006 ein neuer Dienstausweis nur über seinen Antrag und auf seine Kosten nach Maßgabe der Anlage 2 (graues Formular) auszustellen. Ein solcher Dienstausweis muss zusätzlich den Schriftzug „im Ruhestand“ aufweisen und dient lediglich dem Nachweis der Identität des Inhabers.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40073911","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40086755","since":"2007-03-13","amended_by":"BGBl. II Nr. 59/2007"} -->
 
 **Inhalt**
 § 7. (1) Der Dienstausweis hat folgende Daten zu enthalten:
@@ -62,7 +62,7 @@ language_status: "official"
   - e) Schriftzug „Dienstnummer“ und die Personalnummer
   - f) Schriftzug „Gültig bis“ und das Datum
 - 2. Rückseite (Chipseite)
-  - a) Logo und Schriftzug „Bundesministerium für Finanzen“
+  - a) Logo und Schriftzug „Bundesministerium für Finanzen“ oder Schriftzug „Unabhängiger Finanzsenat“
   - b) Chip
   - c) Schriftzug „Ausstellungsdatum“ und das Datum
   - d) Schriftzug „Dienststelle“ und die erforderliche Bezeichnung
@@ -74,7 +74,7 @@ language_status: "official"
   - j) DVR-Nummer
   - k) Schriftzug „Gebühr entrichtet“
 - 3. Folgende Bezeichnungen der Behörde sind vorgesehen:
-Bundesfinanzakademie, Bundesministerium für Finanzen, Bundespensionsamt, Central Liaison Office, Finanzamt, Finanzprokuratur, Großbetriebsprüfung, Unabhängiger Finanzsenat und Zollamt.
+Bundesfinanzakademie, Bundesministerium für Finanzen, Central Liaison Office, Finanzamt, Finanzprokuratur, Großbetriebsprüfung, Steuerfahndung, Unabhängiger Finanzsenat und Zollamt.
 (2) Ferner kann der Dienstausweis auf der Vorderseite (Bildseite) die Bezeichnung der Funktion, der Organisationseinheit und/oder einer bestimmten Befugnis beinhalten.
 
 ## § 8
