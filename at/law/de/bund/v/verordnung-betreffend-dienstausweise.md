@@ -111,12 +111,13 @@ Bundesfinanzakademie, Bundesministerium für Finanzen, Central Liaison Office, F
 § 12. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40073917","since":"2006-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40086756","since":"2007-03-14","amended_by":"BGBl. II Nr. 59/2007"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit Wirksamkeit vom 1. Jänner 2006 in Kraft.
 (2) Dienstausweise, die vor diesem Zeitpunkt, jedoch frühestens am 1. Jänner 2005 ausgestellt worden sind und den Bestimmungen dieser Verordnung entsprechen, behalten ihre Gültigkeit bis zu dem auf der Vorderseite des Dienstausweises ausgewiesenen Gültigkeitsdatum.
 (3) Die Verordnung des Bundesministers für Finanzen betreffend Dienstkarten und Dienstausweise vom 20. April 1999, BGBl. II Nr. 120/1999 tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
+(4) § 7 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 59/2007 tritt mit der Verlautbarung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40073918","since":"2006-01-01"} -->
