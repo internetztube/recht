@@ -1601,7 +1601,7 @@ Datum der Prioritätenklassifizierung: 1.11.2006
 ____________________________________________________________________
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40082362","since":"2006-11-01","amended_by":"BGBl. II Nr. 372/2006"} -->
+<!-- {"label":"Anl. 4","id":"NOR40086705","since":"2007-03-15","amended_by":"BGBl. II Nr. 56/2007"} -->
 
 Anhang 4
 Oberösterreich
@@ -1643,20 +1643,21 @@ ____________________________________________________________________
 Bezirk: Vöcklabruck
 Gemeinde: Attnang-Puchheim
 Katastralgemeinde: Attnang-Puchheim (50303)
-Grundstücksnummern: 2320/2, 2320/6, 2404, 2405,
-2408
+Grundstücksnummern: 2320/6, 2320/8, 2405, 2408, 2411,
+2412, 2420/1, 2420/2, 2420/3
 Gemeinde: Redlham
 Katastralgemeinde: Redlham (50212)
-Grundstücksnummern: 3206, 3207, 3208, 3209, 3210,
-3211, 3213, 3217, 3218, 3219
+Grundstücksnummern: 3202/2, 3203, 3205, 3206, 3207, 3208,
+3209, 3210, 3211, 3212, 3213, 3217
 ____________________________________________________________________
 Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 1.3.1990
 ____________________________________________________________________
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.5.1990
+Datum der
+Prioritätenklassifizierung: 15.3.2007
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O4: Wageneder Schottergrube
@@ -2058,15 +2059,16 @@ ____________________________________________________________________
 Bezirk: Gmunden
 Gemeinde: Bad Ischl
 Katastralgemeinde: Ahorn (42001)
-Grundstücksnummern: 360, 361/1
+Grundstücksnummern: 360
 ____________________________________________________________________
 Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 25.1.1996
 ____________________________________________________________________
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 6.1.1998
+Datum der
+Prioritätenklassifizierung: 15.3.2007
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O29: Hoval
@@ -2275,15 +2277,16 @@ ____________________________________________________________________
 Bezirk: Ried im Innkreis
 Gemeinde: Ried im Innkreis
 Katastralgemeinde: Ried im Innkreis (46149)
-Grundstücksnummern: 646/9, 646/10, 646/11, 646/12
+Grundstücksnummern: 646/1
 ____________________________________________________________________
 Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 24.8.1998
 ____________________________________________________________________
-Prioritätenklasse: 3
+Prioritätenklasse: saniert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 19.2.1999
+Datum der
+Prioritätenklassifizierung: 15.3.2007
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O42: Mülldeponie Reitling
@@ -3748,7 +3751,7 @@ ____________________________________________________________________
 | Datum der Prioritätenklassifizierung: | 28.6.1995 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40064995","since":"2005-06-01","amended_by":"BGBl. II Nr. 151/2005"} -->
+<!-- {"label":"Anl. 9","id":"NOR40086706","since":"2007-03-15","amended_by":"BGBl. II Nr. 56/2007"} -->
 
 Anhang 9
 Wien
@@ -4469,17 +4472,18 @@ ALTLAST W17: VCF-Perstorp
 ____________________________________________________________________
 Bezirk: Floridsdorf
 Gemeinde: Wien, Floridsdorf
-Katastralgemeinde: Donaufeld (1603)
-Grundstücksnummern: 1296/1, 1320/1, 1320/19,
-1320/25, 1333/1
+Katastralgemeinde: Donaufeld (01603)
+Grundstücksnummern: 1296/1, 1320/1, 1320/19, 1320/25,
+1333/1
 ____________________________________________________________________
 Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 6.1.1995
 ____________________________________________________________________
-Prioritätenklasse: 1
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.5.1997
+Datum der
+Prioritätenklassifizierung: 15.3.2007
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST W18: Gaswerk Simmering
@@ -4564,6 +4568,40 @@ ____________________________________________________________________
 Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 1.6.2005
+____________________________________________________________________
+Prioritätenklasse: -
+____________________________________________________________________
+Datum der
+Prioritätenklassifizierung: -
+____________________________________________________________________
+____________________________________________________________________
+ALTLAST W23: Borfabrik Gotramgasse – Teilbereich Ost
+____________________________________________________________________
+Bezirk: Donaustadt
+Gemeinde: Wien, Donaustadt
+Katastralgemeinde: Stadlau (01665)
+Grundstücksnummern: 504/2, 505/2, 505/7
+____________________________________________________________________
+Art der Altlast: Altstandort
+____________________________________________________________________
+Datum der Altlastausweisung: 15.3.2007
+____________________________________________________________________
+Prioritätenklasse: 3
+____________________________________________________________________
+Datum der
+Prioritätenklassifizierung: 15.3.2007
+____________________________________________________________________
+____________________________________________________________________
+ALTLAST W24: Putzerei Counde
+____________________________________________________________________
+Bezirk: Liesing
+Gemeinde: Wien, Liesing
+Katastralgemeinde: Atzgersdorf (01801)
+Grundstücksnummern: 347
+____________________________________________________________________
+Art der Altlast: Altstandort
+____________________________________________________________________
+Datum der Altlastausweisung: 15.3.2007
 ____________________________________________________________________
 Prioritätenklasse: -
 ____________________________________________________________________
