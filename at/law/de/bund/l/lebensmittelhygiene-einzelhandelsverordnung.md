@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung regelt spezifische Hygieneanforderungen an Lebensmittel tierischen Ursprungs für Einzelhandelsunternehmen, die gemäß Artikel 1 Abs. 5 lit. a oder b nicht in den Anwendungsbereich der Verordnung (EG) Nr. 853/2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004, fallen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076217","since":"2006-03-02"} -->
+<!-- {"label":"§ 2","id":"NOR40086804","since":"2007-03-21","amended_by":"BGBl. II Nr. 65/2007"} -->
 
 **Fleisch**
 § 2. (1) Zur Deckung des Bedarfs eines anderen Betriebes ausgeübte Einzelhandelstätigkeiten von Lebensmittelunternehmen, die Fleisch im Sinne der Verordnung (EG) Nr. 853/2004 be- oder verarbeiten oder die Verarbeitungsprodukte weiterverarbeiten, stellen nur dann eine nebensächliche Tätigkeit auf lokaler Ebene von beschränktem Umfang im Sinne des Artikels 1 Abs. 5 lit. b sublit. ii der genannten Verordnung dar,
@@ -33,13 +33,13 @@ language_status: "official"
 - 2. Anhang III, Abschnitt II, Kapitel V, Z 1 lit. a, b bezüglich der Innentemperatur des Fleisches und Z 2;
 - 3. Anhang III, Abschnitt III mit der Maßgabe, dass nur Abschnitt I, Kapitel V, Z 2 lit. a, b bezüglich der Innentemperatur des Fleisches und der Nebenprodukte und c sowie
 Z 3 anzuwenden sind;
-- 4. Anhang III, Abschnitt V, Kapitel II und III, ausgenommen Kapitel III, Z 2 lit. c in den Fällen des Abs. 1 Z 2 lit. a oder b;
+- 4. Anhang III, Abschnitt V, Kapitel II und III, ausgenommen Kapitel III, Z 2 lit. c in den Fällen des Abs. 1 Z 2 lit. a und b. In diesen Fällen ist eine Abkühlung auf +4°C oder weniger einzuhalten;
 - 5. Anhang III, Abschnitt VI.
 (3) Die Bestimmungen des Abs. 2 gelten auch für Einzelhandelsunternehmen, die ausschließlich direkt an den Endverbraucher abgeben, nicht jedoch für Einrichtungen der Gemeinschaftsversorgung.
 (4) Einzelhandelsbetriebe, die Verarbeitungsprodukte von einem Lebensmittelunternehmen im Sinne des Abs. 1 beziehen, dürfen diese nur unter den in Abs. 1 genannten Bedingungen in Verkehr bringen, be- oder verarbeiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40076219","since":"2006-03-02"} -->
+<!-- {"label":"§ 3","id":"NOR40086805","since":"2007-03-21","amended_by":"BGBl. II Nr. 65/2007"} -->
 
 **Milch**
 § 3. (1) Zur Deckung des Bedarfs eines anderen Betriebes ausgeübte Einzelhandelstätigkeiten von Lebensmittelunternehmen, die Rohmilch im Sinne der Verordnung (EG) Nr. 853/2004 verarbeiten, stellen nur dann eine nebensächliche Tätigkeit auf lokaler Ebene von beschränktem Umfang im Sinne des Artikels 1 Abs. 5 lit. b sublit. ii der genannten Verordnung dar, wenn der belieferte Betrieb Teil eines Einzelhandelsunternehmens ist, in dem
@@ -55,6 +55,7 @@ haben die Anforderungen der Verordnung (EG) Nr. 853/2004 zu erfüllen. Dies gilt
 - 2. direkt an den Endverbraucher abgeben,
 haben die Anforderungen der Verordnung (EG) Nr. 853/2004 zu erfüllen. Dies gilt nicht für Einrichtungen der Gemeinschaftsversorgung, wo die Rohmilch im selben Betrieb zur Herstellung von erhitzten Speisen und Getränken dient, die unmittelbar zur direkten Abgabe an den Endverbraucher bestimmt sind.
 (4) Einzelhandelsbetriebe, die Verarbeitungsprodukte von einem Lebensmittelunternehmen im Sinne des Abs. 1 beziehen, dürfen diese nur unter den in Abs. 1 genannten Bedingungen in Verkehr bringen, be- oder verarbeiten.
+(5) Die Vorschriften gemäß Abs. 1 bis 4 gelten sinngemäß auch für Kolostrum.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40076220","since":"2006-03-02"} -->
