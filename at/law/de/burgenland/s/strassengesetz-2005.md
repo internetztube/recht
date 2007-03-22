@@ -550,7 +550,7 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fal
 - l) entgegen § 37 Abs. 2 Straßengrund unbefugt benutzt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40007631","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+<!-- {"label":"§ 42","id":"LBG40007651","since":"2007-03-22","amended_by":"LGBl. Nr. 20/2007"} -->
 
 **§ 42**
 **Übergangsbestimmungen**
@@ -562,7 +562,7 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fal
 (6) Derzeit nach dem Bundesstraßengesetz 1971 anhängige Verwaltungsverfahren bezüglich der Straßen, die mit dem Bundesstraßenübertragungsgesetz BGBl. I Nr. 50/2002 dem Land Burgenland übertragen wurden, sind nach den Bestimmungen dieses Gesetzes unter Berücksichtigung der bisherigen Verfahrensergebnisse fortzuführen. Auch für Rückübereignungsansprüche hinsichtlich für Bundesstraßenzwecke enteigneter - aber nunmehr dem Land Burgenland übertragenen - Liegenschaften gelten die Bestimmungen des Burgenländischen Straßengesetzes 2004.
 (7) Trassenverordnungen gemäß § 4 BStG für Straßen, die mit dem Bundesstraßenübertragungsgesetz BGBl. I Nr. 50/2002 dem Land Burgenland übertragen wurden, aber noch nicht fertiggestellt wurden, gelten als Verordnungen der Landesregierung.
 (8) Dieses Landesgesetz wurde einem Informationsverfahren im Sinn der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, geändert durch die Richtlinie 98/48/EG des Europäischen Parlaments und des Rates vom 20. Juli 1998 unterzogen.
-(9) § 7 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 10/2007 gilt nur für Planungen von Straßen, mit deren Bau erst nach dem 1. März 2007 begonnen wird.
+(9) § 7 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 11/2007 gilt nur für Planungen von Straßen, mit deren Bau erst nach dem 1. März 2007 begonnen wird.
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG40005880","since":"2005-10-01"} -->

@@ -40,9 +40,9 @@ Die Höhe der Landesumlage wird für das Jahr 2007 mit 7,8 % der ungekürzten re
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40007598","since":"2007-01-01","amended_by":"LGBl. Nr. 10/2007"} -->
+<!-- {"label":"§ 5","id":"LBG40007650","since":"2007-03-22","amended_by":"LGBl. Nr. 20/2007"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes verliert das Gesetz vom 13. Dezember 1988, LGBl. Nr. 20/1989, über die Einhebung der Landesumlage (Landesumlagegesetz) seine Wirksamkeit.
-(3) § 2 in der Fassung der Novelle LGBl. Nr. 9/2007 tritt mit 1. Jänner 2007 in Kraft.
+(3) § 2 in der Fassung der Novelle LGBl. Nr. 10/2007 tritt mit 1. Jänner 2007 in Kraft.
