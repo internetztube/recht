@@ -64,7 +64,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 309/2004)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40054906","since":"2005-07-01","amended_by":"BGBl. II Nr. 156/2005"} -->
+<!-- {"label":"§ 16","id":"NOR40086990","since":"2007-03-31","amended_by":"BGBl. II Nr. 77/2007"} -->
 
 **Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen in Betriebsräumen**
 § 16. (1) Betriebseinrichtungen, Arbeitsvorgänge und Arbeitsverfahren, mit denen eine erhebliche Beeinträchtigung der Arbeitnehmer durch Gase, Dämpfe, Schwebstoffe, blendendes Licht, schädliche Strahlen, Wärme, üblen Geruch oder ähnliche Einwirkungen verbunden ist, sind nach Möglichkeit in eigenen Räumen unterzubringen oder durchzuführen; anderenfalls müssen solche Betriebseinrichtungen, Arbeitsvorgänge und Arbeitsverfahren von den übrigen Arbeitsplätzen soweit als möglich getrennt sein oder die Arbeiten sind so auszuführen, daß die nicht unmittelbar mit solchen Arbeiten Beschäftigten Einwirkungen der angeführten Art nicht ausgesetzt sind. Sofern durch diese Einwirkungen die Gesundheit von Arbeitnehmern gefährdet werden kann, die wohl im selben Raum, jedoch nicht an Betriebseinrichtungen oder bei Arbeitsvorgängen und Arbeitsverfahren im Sinne des ersten Satzes beschäftigt sind, hat die Behörde die Beistellung eigener Räume oder andere Schutzmaßnahmen, wie Durchführung der Arbeitsvorgänge in geschlossenen Apparaten, vorzuschreiben.
@@ -74,7 +74,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (5) Den Betriebsräumen ist die der abgesaugten Luftmenge entsprechende Frischluftmenge, wenn notwendig vorgewärmt, unter Vermeidung schädlicher Zugluft zuzuführen.
 (6) Wenn Störungen oder Gebrechen an Absaugeanlagen auftreten können, die nicht ohne weiteres erkennbar sind und die zu einer akuten Gefährdung der Arbeitnehmer führen können, hat die Behörde vorzuschreiben, daß diese Störungen und Gebrechen den betroffenen Arbeitnehmern durch eine selbsttätig wirkende Warneinrichtung rechtzeitig anzuzeigen sind.
 (7) Absaugeanlagen einschließlich der Rohrleitungen sind nach Bedarf zu reinigen. Abscheideanlagen sind nach Bedarf zu entleeren und Filter rechtzeitig zu regenerieren oder auszutauschen.
-(8) Vor der erstmaligen Inbetriebnahme von Absaugeanlagen ist deren Wirksamkeit im Sinne der Abs. 2 durch Messungen nachzuweisen; die Absaugeanlagen dürfen erst in Betrieb genommen werden, wenn dieser Nachweis erbracht wurde. Weiters ist durch regelmäßige Kontrollmessungen die Wirksamkeit der Absaugeanlagen zu prüfen. Absaugeanlagen sind überdies mindestens einmal jährlich auf ihren ordnungsgemäßen Zustand zu prüfen. Die Messungen und Prüfungen sind von geeigneten, fachkundigen und hiezu berechtigten Personen durchführen zu lassen. Über das Ergebnis der Messungen und über die Prüfungen sind Vormerke zu führen.
+(Anm.: Abs. 8 aufgehoben durch BGBl. II Nr. 253/2001 idF BGBl. II Nr. 242/2006 und BGBl. II Nr. 77/2007)
 (9) Abgase von Betriebseinrichtungen sind so ins Freie abzuleiten, daß Arbeitnehmer nicht gefährdet sind; Abgase von Gasverbrauchseinrichtungen müssen dann nicht abgeleitet werden, wenn der Austritt der Abgase in den Raum auf Grund von anderen Rechtsvorschriften oder anerkannten Regeln der Technik zulässig ist. Heizeinrichtungen im Sinne des § 14 für feste oder flüssige Brennstoffe dürfen ohne Anschluß an eine Abgasanlage in geschlossenen Betriebsräumen nicht betrieben werden. Abgase offener Feuerstellen sind durch möglichst tief herabreichende Schwadenfänger zu erfassen und gefahrlos ins Freie abzuleiten.
 (10) Durch Verbrennungsmotoren angetriebene Betriebsmittel, wie Flurförderzeuge, dürfen in geschlossenen Betriebsräumen nur dann betrieben werden, wenn Abgasbestandteile, wie Kohlenoxide, Stickoxide, Ruß oder Ölnebel, in einer Konzentration im Sinne des Abs. 2 in der Raumluft nicht auftreten. Bei Prüf- und Wartungsarbeiten an Verbrennungsmotoren in geschlossenen Betriebsräumen sind entstehende Abgase zu erfassen und gefahrlos ins Freie abzuleiten.
 (11) In Arbeitsräumen, in denen sich durch Arbeitsvorgänge oder Arbeitsverfahren größere Dampfmengen entwickeln, müssen geeignete Vorkehrungen getroffen sein, durch die eine die Sicherheit der Arbeitnehmer gefährdende oder die Gesundheit nachteilig beeinflussende Dampfbildung verhindert ist.
@@ -154,7 +154,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (7) Arbeitstische und Werkbänke müssen eine nach Art der durchzuführenden Arbeit entsprechende Höhe, Form und Oberfläche aufweisen und nötigenfalls verstellbar sein; bei Arbeiten mit giftigen, ätzenden, infektiösen oder leicht zersetzlichen Arbeitsstoffen muß die Oberfläche glatt, dicht und leicht zu reinigen sein.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12108882","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 52","id":"NOR40086991","since":"2007-03-31","amended_by":"BGBl. Nr. 450/1994"} -->
 
 **Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen**
 § 52. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. Nr. 450/1994)
@@ -174,7 +174,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (Anm.: Abs. 7 bis 9 aufgehoben durch BGBl. II Nr. 309/2004 und BGBl. II Nr. 156/2005)
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12108885","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 55","id":"NOR40086992","since":"2007-03-31","amended_by":"BGBl. Nr. 450/1994"} -->
 
 **Ersatz von Arbeitsstoffen und Arbeitsverfahren, Verwendungsbeschränkungen, Meldepflicht**
 § 55. (Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 450/1994)
@@ -190,7 +190,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (11) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40054916","since":"2005-07-01","amended_by":"BGBl. II Nr. 156/2005"} -->
+<!-- {"label":"§ 59","id":"NOR40086993","since":"2007-03-31","amended_by":"BGBl. II Nr. 156/2005"} -->
 
 Befahren von Behältern, Silos, Schächten, Gruben, Rohrleitungen und
 ähnlichen Betriebseinrichtungen
