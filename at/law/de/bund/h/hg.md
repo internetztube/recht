@@ -181,6 +181,51 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 **Organisationsplan**
 § 29. Das Rektorat hat einen Organisationsplan zu erstellen, der nach Anhörung der Studienkommission vom Hochschulrat zu beschließen ist. Der Organisationsplan bedarf zu seiner Wirksamkeit der Genehmigung des zuständigen Regierungsmitglieds. Die Gliederung der Pädagogischen Hochschule in Organisationseinheiten hat unter Berücksichtigung organisatorischer und wirtschaftlicher Gesichtspunkte der bestmöglichen Erfüllung der ihr übertragenen Aufgaben zu dienen. Dabei können Institute vorgesehen werden.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40075801","since":"2007-04-01"} -->
+
+**Ziel- und Leistungsplan**
+§ 30. (1) Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der vom zuständigen Regierungsmitglied zu verordnenden Rahmenbedingungen einen Ziel- und Leistungsplan für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Beschlussfassung vorzulegen.
+(2) Inhalt des Ziel- und Leistungsplans sind insbesondere:
+- 1. strategische Ziele, Schwerpunkte, Profilbildung,
+- 2. die zur Erreichung der Ziele bzw. Schwerpunkte notwendigen Maßnahmen sowie zu erbringenden Leistungen in qualitativer und quantitativer Hinsicht.
+(3) Der Hochschulrat hat den vorgelegten Ziel- und Leistungsplan innerhalb von vier Wochen zu beschließen und an das zuständige Regierungsmitglied zur Genehmigung weiterzuleiten.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40075802","since":"2007-04-01"} -->
+
+**Ressourcenplan**
+§ 31. (1) Das Rektorat hat dem Hochschulrat einmal jährlich einen Ressourcenplan für das kommende Jahr zur Beschlussfassung vorzulegen.
+(2) Der Ressourcenplan hat unter Beachtung der Vorgaben des zuständigen Regierungsmitglieds den zur Erreichung der Ziele und Erbringung der Leistungen notwendigen Personal-, Raum-, Anlagen- und Aufwandsbedarf zu enthalten. Zusätzlich sind im Hinblick auf den Ziel- und Leistungsplan Angaben
+- 1. zum Grad der Zielerreichung,
+- 2. zum Erfolg der Maßnahmen bzw. zu notwendigen Anpassungen und
+- 3. zum Leistungsangebot
+aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlich eines Rechnungsabschlusses zur Tätigkeit der Pädagogischen Hochschule im Rahmen der eigenen Rechtspersönlichkeit, zum abgelaufenen Jahr sowie eine Darstellung der erwarteten Entwicklung des Leistungsangebots und der dafür einzusetzenden Ressourcen für die kommenden drei Jahre zu enthalten. In den Ressourcenplan sind darüber hinaus betriebs- und finanztechnische sowie outputorientierte Kennzahlen aufzunehmen.
+(3) Der Hochschulrat hat den Ressourcenplan nach der Beschlussfassung an das zuständige Regierungsmitglied zur Genehmigung weiterzuleiten.
+(4) Sämtliche Organe der Pädagogischen Hochschule sind verpflichtet, dem zuständigen Regierungsmitglied alle zweckdienlichen Auskünfte zu erteilen, Unterlagen vorzulegen und von ihm angeordnete Erhebungen durchzuführen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40075813","since":"2007-04-01"} -->
+
+**Curriculum**
+§ 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Fortbildungslehrgänge mit weniger als 30 ECTS-Credits) Curricula durch die Studienkommission zu verordnen.
+(2) Das zuständige Regierungsmitglied hat durch Verordnung nach den Aufgaben der Pädagogischen Hochschule sowie nach der Dauer der Ausbildung Grundsätze für die nähere Gestaltung der Curricula (einschließlich der Prüfungsordnungen) festzulegen, wenn dies im Hinblick auf eine einheitliche Ausbildung erforderlich ist. Die Verordnung hat insbesondere vorzusehen:
+- 1. die Bildungsziele,
+- 2. eine Gliederung in Studienabschnitte, wenn dies im Hinblick auf die Dauer und die Inhalte des Studiums zweckmäßig ist,
+- 3. den Umfang der jedenfalls verpflichtend vorzusehenden Studienfachbereiche,
+- 4. nähere Bestimmungen über die Bachelorprüfungen.
+(3) Die Curricula haben unter Bedachtnahme auf die Verordnung gemäß Abs. 2 sowie weiters unter Bedachtnahme auf die Bestimmungen dieses Bundesgesetzes jedenfalls zu enthalten:
+- 1. die verpflichtend vorgesehenen Studienveranstaltungen, deren Art und Ausmaß,
+- 2. die Bildungsziele und inhalte sowie die zu erwerbenden Kompetenzen,
+- 3. die Art der Studienveranstaltungen (zB Vorlesung, Seminar, Übung, Praktika),
+- 4. Art und Umfang sowie die näheren Bestimmungen über die Durchführung von Prüfungen (Prüfungsordnung),
+- 5. die Anzahl der durch die Studien zu erwerbenden ECTS-Credits.
+(4) Curricula sind vor deren Erlassung sowie vor wesentlichen Änderungen durch die Studienkommission einem Begutachtungsverfahren zu unterziehen. Im Rahmen dieses Begutachtungsverfahrens ist dem zu begutachtenden Curriculum ein Qualifikationsprofil anzuschließen, welches eine Beschreibung der Umsetzung der Aufgaben und der leitenden Grundsätze beinhaltet und die Vergleichbarkeit mit Curricula gleichartiger Studien darlegt. Die Curricula bedürfen der Genehmigung des Rektorats.
+(5) In den Curricula kann für die Anmeldung zu einzelnen Studien der Nachweis besonderer Vorkenntnisse vorgesehen werden, wenn diese zur Erfüllung des Curriculums erforderlich sind und der allgemeine Zugang dadurch nicht beeinträchtigt wird.
+(6) Im Sinne des Beschlusses 87/327/EWG über ein gemeinschaftliches Aktionsprogramm zur Förderung der Mobilität von Hochschulstudenten (ERASMUS), ABl. Nr. L 166 vom 25.06.1987 S. 20, hat die Studienkommission den Studien ECTS-Credits zuzuteilen. Mit diesen Credits ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Credits zugeteilt werden.
+(7) Die Curricula haben auf die zur Verfügung stehenden personellen und finanziellen Ressourcen Bedacht zu nehmen. Die Curricula sind samt den Qualifikationsprofilen dem Hochschulrat und dem zuständigen Regierungsmitglied unter gleichzeitiger Darlegung der personellen und finanziellen Ressourcen zur Kenntnis zu bringen. Das zuständige Regierungsmitglied hat die Curricula aufzuheben, wenn sie gesetzlichen Bestimmungen nicht entsprechen oder wegen ihrer finanziellen Auswirkungen nicht bedeckbar sind.
+(8) Die Curricula sind an der betreffenden Pädagogischen Hochschule rechtzeitig vor deren Wirksamwerden im Mitteilungsblatt kund zu machen. Den Studierenden ist auf Verlangen Einsicht zu gewähren.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40075846","since":"2007-01-01"} -->
 
