@@ -260,7 +260,7 @@ eigener als auch hinsichtlich fremder Grundstücke die Berufung offen.
 (3) Wenn es für die Durchführung des Zusammenlegungsverfahrens erforderlich ist, hat die Behörde auch Angelegenheiten, die in anderen Vorschriften der Bodenreform geregelt sind, in das Zusammenlegungsverfahren von Amts wegen einzubeziehen und nach Maßgabe der hiefür bestehenden besonderen materiellrechtlichen Bestimmungen die erforderlichen Maßnahmen in einem besonderen Bescheid oder im Zusammenlegungsplan zu verfügen. Ein Bescheid, womit die Einleitung eines derartigen Verfahrens oder die Einbeziehung in das Zusammenlegungsverfahren verfügt wird, ist nicht erforderlich.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"LBG40003789","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
+<!-- {"label":"§ 16a","id":"LBG40007686","since":"2007-04-03","amended_by":"LGBl. Nr. 22/2007"} -->
 
 **Umweltverträglichkeitsprüfung**
 **§ 16a**
@@ -276,11 +276,11 @@ hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander 
 - 3. wenn ein als Nationalpark oder ein durch Verwaltungsakt ausgewiesenes genau abgegrenztes Gebiet im Bereich des Natur- und Landschaftsschutzes oder ein nach der Richtlinie 79/409/EWG des Rates vom 2. April 1979 über die Erhaltung der wild lebenden Vogelarten (Vogelschutzrichtlinie), ABl. Nr. L 103/1 vom 25. April 1979, zuletzt geändert durch die Richtlinie 94/24/EG des Rates vom 8. Juni 1994, ABl. Nr. L 164/9 vom 30. Juni 1994, sowie nach der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wild lebenden Tiere und Pflanzen (Flora-Fauna-Habitat-Richtlinie), ABl. Nr. L 206/7 vom 22. Juli 1992 ausgewiesenes Schutzgebiet berührt wird und eine erhebliche Gefährdung des Schutzzwecks dieses Gebiets zu erwarten ist, oder
 - 4. wenn sich durch die vorgesehenen Maßnahmen und Anlagen die qualitative oder quantitative Ausstattung an naturnahen Strukturelementen im Zusammenlegungsgebiet nachhaltig insgesamt wesentlich verringern würde.
 (3) Das UVP-Verfahren ist im Rahmen des Verfahrens zur Erlassung des Plans der gemeinsamen Maßnahmen und Anlagen durchzuführen. Es besteht in der Erstellung einer Umweltverträglichkeitserklärung, ihrer öffentlichen Auflage und mündet in die Berücksichtigung der Ergebnisse bei der Erlassung des Plans der gemeinsamen Maßnahmen und Anlagen und seiner Ausführung.
-(4) Von der geplanten Erlassung des Plans der gemeinsamen Maßnahmen und Anlagen sind die mitwirkenden Behörden gemäß Abs. 5, die Burgenländische Umweltanwaltschaft und die Standortgemeinde unter Anschluss von Unterlagen, die eine Beurteilung der Auswirkungen gemäß Abs. 1 Z 1 bis 4 ermöglichen, zu informieren. Die Burgenländische Umweltanwaltschaft kann innerhalb von sechs Wochen ab Zustellung die Feststellung beantragen, ob für das Vorhaben eine UVP durchzuführen ist. Die Agrarbehörde hat über diesen Antrag innerhalb von drei Monaten mit Bescheid zu entscheiden. Die Burgenländische Umweltanwaltschaft hat Parteistellung mit den Rechten nach § 16b Abs. 8. Der wesentliche Inhalt dieser Entscheidung sowie die wesentlichen Entscheidungsgründe sind von der Agrarbehörde in geeigneter Form kundzumachen oder zur öffentlichen Einsichtnahme aufzulegen; dies gilt nicht, wenn für das Vorhaben jedenfalls eine UVP durchzuführen ist.
+(4) Von der geplanten Erlassung des Plans der gemeinsamen Maßnahmen und Anlagen sind die mitwirkenden Behörden gemäß Abs. 5, die Burgenländische Umweltanwaltschaft und die Standortgemeinde unter Anschluss von Unterlagen, die eine Beurteilung der Auswirkungen gemäß Abs. 1 Z 1 bis 4 ermöglichen, zu informieren. Die Burgenländische Umweltanwaltschaft kann innerhalb von sechs Wochen ab Zustellung die Feststellung beantragen, ob für das Vorhaben eine UVP durchzuführen ist. Die Agrarbehörde hat über diesen Antrag innerhalb von drei Monaten mit Bescheid zu entscheiden. Die Burgenländische Umweltanwaltschaft hat Parteistellung mit den Rechten nach § 16b Abs. 9. Der wesentliche Inhalt dieser Entscheidung sowie die wesentlichen Entscheidungsgründe sind von der Agrarbehörde in geeigneter Form kundzumachen oder zur öffentlichen Einsichtnahme aufzulegen; dies gilt nicht, wenn für das Vorhaben jedenfalls eine UVP durchzuführen ist.
 (5) Mitwirkende Behörden sind jene Behörden, bei denen nach § 88 Abs. 4 lit. d die Zuständigkeit der Agrarbehörde ausgeschlossen ist.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"LBG40003790","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
+<!-- {"label":"§ 16b","id":"LBG40007687","since":"2007-04-03","amended_by":"LGBl. Nr. 22/2007"} -->
 
 **Verfahren bei der Umweltverträglichkeitsprüfung**
 **§ 16b**
@@ -299,7 +299,9 @@ hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander 
 (5) Vor Abschluss der UVP darf der Plan der gemeinsamen Maßnahmen und Anlagen nicht erlassen werden. Der Plan hat auf die Sicherung und Entwicklung eines unter Bedachtnahme auf die Bewirtschaftungsverhältnisse möglichst ausgeglichenen und nachhaltigen Naturhaushalts Rücksicht zu nehmen. Maßnahmen, die erhebliche Belastungen der Umwelt durch nachhaltige Einwirkungen verursachen, jedenfalls solche, die geeignet sind, den Boden, den Pflanzenbestand oder den Tierbestand bleibend zu schädigen, sind zu vermeiden.
 (6) Bei der Entscheidung sind die Ergebnisse der UVP (Umweltverträglichkeitserklärung, Stellungnahmen) zu berücksichtigen.
 (7) Der Plan der gemeinsamen Maßnahmen und Anlagen ist zu begründen und in der Standortgemeinde mindestens zwei Wochen zur allgemeinen Einsicht aufzulegen.
-(8) Parteistellung haben neben den im § 91 Abs. 1 lit. a genannten Parteien die Burgenländische Umweltanwaltschaft und die Standortgemeinde. Die Burgenländische Umweltanwaltschaft ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt und der Vermeidung schädlicher Einwirkungen auf die Umwelt dienen, als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof und den Verfassungsgerichtshof zu erheben.
+(8) Parteistellung haben neben den im § 91 Abs. 1 lit. a genannten Parteien die Burgenländische Landesumweltanwaltschaft mit den Rechten nach Abs. 9, die Standortgemeinde und Umweltorganisationen gemäß § 19 Abs. 6 bis 9 des Umweltverträglichkeitsprüfungsgesetzes 2000 (UVP-G 2000), soweit diese Umweltorganisationen zur Ausübung der Parteienrechte im Burgenland befugt sind, mit den Rechten nach Abs. 10.
+(9) Die Burgenländische Landesumweltanwaltschaft ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt oder der von ihr wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof zu erheben.
+(10) Eine Umweltorganisation gemäß Abs. 8 ist berechtigt, die Einhaltung von Umweltschutzvorschriften im Verfahren geltend zu machen, soweit sie während der Auflagefrist gemäß § 16b Abs. 4 schriftlich Einwendungen erhoben hat. Sie ist auch berechtigt, Beschwerde an den Verwaltungsgerichtshof zu erheben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40009641","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
@@ -789,14 +791,13 @@ Hauptwohnsitz entweder in der Sitzgemeinde oder in der Gemeinde, in der im Eigen
 (2) Die Genehmigung zur Übertragung des Anteilsrechtes kann mit der Begründung des Erwerbs durch die Agrargemeinschaft nur dann versagt werden, wenn der von der Agrargemeinschaft angebotene Übernahmepreis mindestens so hoch wie das Gebot des Dritten ist.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40003794","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
+<!-- {"label":"§ 58","id":"LBG40007688","since":"2007-04-03","amended_by":"LGBl. Nr. 22/2007"} -->
 
 **Teilung und Übertragung einer Stammsitzliegenschaft**
 **§ 58**
 (1) Wird eine Stammsitzliegenschaft geteilt und wird in der Teilungsurkunde eine Bestimmung über das mit ihr verbundene Anteilsrecht nicht getroffen, so verbleibt das Anteilsrecht bei der Stammsitzliegenschaft. In diesem Falle ist eine Genehmigung der Agrarbehörde nicht erforderlich.
 (2) Wird eine Stammsitzliegenschaft geteilt und wird in der Teilungsurkunde eine Absonderung des mit ihr verbundenen Anteilsrechtes vorgesehen, so bedarf diese Absonderung zu ihrer Gültigkeit einer Genehmigung der Agrarbehörde. § 56 ist sinngemäß anzuwenden.
 (3) Ohne die nach Abs. 2 erforderliche Genehmigung darf die Teilung der Stammsitzliegenschaft im Grundbuch nicht bewilligt werden.
-(4) Wird eine Stammsitzliegenschaft ohne das Anteilsrecht übertragen, so hat das Grundbuchsgericht die Agrarbehörde vom Walzendwerden des Anteilsrechtes zu verständigen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG12001453","since":"1970-10-22"} -->
