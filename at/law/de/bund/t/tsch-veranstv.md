@@ -31,11 +31,11 @@ language_status: "official"
 (4) Die Betreuung der Tiere hat durch eine im Verhältnis zum Tierbestand ausreichend große Anzahl von geeigneten Betreuungspersonen zu erfolgen aus deren Werdegang oder Tätigkeit glaubhaft ist, dass sie die übliche erforderliche Versorgung der gehaltenen Tierarten sicherstellen und vornehmen können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40059968","since":"2005-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40087079","since":"2007-04-03","amended_by":"BGBl. II Nr. 80/2007"} -->
 
 Allgemeine Mindestanforderungen
 § 2. (1) Für die Haltung von Tieren im Rahmen von Tierausstellungen, Tierschauen, Tiermärkten und Tierbörsen gelten, sofern im Folgenden nichts anderes bestimmt wird, die Mindestanforderungen der 1. Tierhaltungsverordnung, BGBl. II Nr. 485/2004, und der 2. Tierhaltungsverordnung, BGBl. II Nr. 486/2004.
-(2) Wildfänge mit Ausnahme von Fischen dürfen weder ausgestellt noch zum Kauf oder Tausch angeboten werden.
+(2) (Anm.: aufgehoben durch VfGH, BGBl. II Nr. 80/2007)
 (3) Es dürfen nur offensichtlich gesunde, unverletzte, gut genährte und in ihrem Verhalten nicht gestörte Tiere in die Veranstaltungsörtlichkeit eingebracht, zur Prämierung zugelassen, zur Schau gestellt oder zum Tausch oder Verkauf angeboten werden.
 (4) Es dürfen nur solche Tiere in die Veranstaltungsörtlichkeit eingebracht werden, die keiner veterinärbehördlichen Verkehrsbeschränkung unterliegen. Vor Einbringung der Tiere in die Veranstaltungsörtlichkeit hat der Aussteller dem Veranstalter gegenüber schriftlich zu bestätigen, dass die eingebrachten Tiere aus Beständen stammen, die nicht wegen einer anzeigepflichtigen Tierseuche gesperrt sind.
 (5) Hochträchtige Säugetiere, die voraussichtlich während oder kurz nach der Veranstaltung gebären werden oder die in einem Zeitraum von sieben Tagen vor der Veranstaltung geboren haben, dürfen nicht an Veranstaltungen teilnehmen. Jungtiere, die noch gesäugt werden, dürfen nur mit ihrem Muttertier ausgestellt werden. Ohne ihr Muttertier dürfen Jungtiere erst dann ausgestellt werden, wenn sie schon zur selbstständigen Futter- und Wasseraufnahme fähig sind.
