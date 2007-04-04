@@ -312,10 +312,11 @@ In-Kraft-Treten
 - 14. Kollagen-Verordnung, BGBl. II Nr. 535/2003.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40076400","since":"2006-03-14"} -->
+<!-- {"label":"§ 30","id":"NOR40087008","since":"2007-04-04","amended_by":"BGBl. II Nr. 82/2007"} -->
 
-Übergangsbestimmung
-§ 30. Der Landeshauptmann hat die Untersuchungspläne gemäß § 7 Abs. 4 bis 31. August 2006 zu erstellen. Die Bestimmungen des § 10 Abs. 1 und 2 Fleischuntersuchungsverordnung, BGBl. Nr. 395/1994, zuletzt geändert durch die Verordnung BGBl. II Nr. 236/2004, bleiben bis 31. August 2006 weiter in Kraft.
+**Übergangsbestimmung**
+§30. (1) Der Landeshauptmann hat die Untersuchungspläne gemäß §7 Abs.4 bis 31.August 2006 zu erstellen. Die Bestimmungen des §10 Abs.1 und 2 Fleischuntersuchungsverordnung, BGBl. Nr.395/1994, zuletzt geändert durch die Verordnung BGBl.II Nr.236/2004, bleiben bis 31.August 2006 weiter in Kraft.
+(2) §1 Abs.2, §7 Abs.2, §16 Abs.2 und§17 Abs.4 in der Fassung der Verordnung BGBl.II Nr.82/2007, treten am 1.Mai 2007 in Kraft. §8 und §17 Abs.1 in der Fassung von BGBl.II Nr.82/2007, treten am 1.Jänner 2008 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40076401","since":"2006-03-14"} -->
