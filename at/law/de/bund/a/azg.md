@@ -285,17 +285,16 @@ und das nicht unter eine Ausnahme gemäß Art. 3 der Verordnung (EG) Nr. 561/200
 - 3. ein sonstiges Fahrzeug jedes Kraftfahrzeug, das nicht unter die Z 2 fällt;
 - 4. ein analoges Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85;
 - 5. ein digitales Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85.
-(Anm.: Abs. 2 und 3 treten mit 11.4.2007 in Kraft.)
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 138/2006)
-(Anm.: Abs. 5 tritt mit 10.4.2007 außer Kraft.)
+(2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 561/2006 verwiesen wird, ist dies ein Verweis auf die Verordnung (EG) Nr. 561/2006 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 102 vom 11.04.2006 S. 1.
+(3) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3821/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der Fassung der Verordnung (EG) Nr. 561/2006.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40080991","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Geltungsbereich
+**Geltungsbereich**
 § 13a. (1) Für die Beschäftigung von Lenkern von Kraftfahrzeugen auf öffentlichen Straßen gelten die Bestimmungen der Abschnitte 2 bis 3a mit den in den §§ 13b bis 17c genannten Abweichungen.
-(2) (Anm.: Tritt mit 11.4.2007 in Kraft.)
-(3) (Anm.: Tritt mit 11.4.2007 in Kraft.)
+(2) Für das Lenken von VO-Fahrzeugen gelten Vorschriften nach Maßgabe der Verordnung (EG) Nr. 561/2006 auch auf solchen Fahrtstrecken auf öffentlichen Straßen, die nicht unter Art. 2 Abs. 2 dieser Verordnung fallen.
+(3) Die §§ 14a bis 15d sind nur auf das Lenken sonstiger Fahrzeuge anzuwenden.
 
 ## § 13b
 <!-- {"label":"§ 13b","id":"NOR40080992","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -758,31 +757,37 @@ Aufzeichnungs- und Auskunftspflicht
 - 9. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 12b Abs. 1 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 20 Euro bis 436 Euro zu bestrafen.
 (1a) Arbeitgeber und deren Bevollmächtigte, die
-- 1. die tägliche Ruhezeit gemäß § 15a oder § 15b Abs. 2 und 3 nicht gewähren;
-- 2. die tägliche Ruhezeit gemäß Art. 8 Abs. 1, 2, 6 oder 7 oder Art. 9 der Verordnung (EWG) Nr. 3820/85 nicht gewähren;
+- 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß § 2 Abs. 2, § 13b Abs. 2 und 3 oder § 14 Abs. 2 hinaus einsetzen oder die Aufforderung nach § 13b Abs. 4 unterlassen;
+- 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren;
 - 3. Lenker über die gemäß § 14a Abs. 1 und 2 zulässige Lenkzeit hinaus einsetzen;
-- 4. Lenker über die gemäß Art. 6 Abs. 1 Unterabsatz 1 oder Abs. 2 der Verordnung (EWG) Nr. 3820/85 , zulässige Lenkzeit hinaus einsetzen;
-- 5. Lenkpausen gemäß § 15 Abs. 1 bis 4 nicht gewähren;
-- 6. Lenkpausen gemäß Art. 7 Abs. 1, 2 oder 4 der Verordnung (EWG) Nr. 3820/85 nicht gewähren;
-- 7. Lenker über die gemäß § 16 Abs. 2 bis 4 zulässige Einsatzzeit hinaus einsetzen;
-- 8. die Pflichten betreffend das Fahrtenbuch gemäß § 17 Abs. 1 und 2 verletzen,
-- 9. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art. 14 Abs. 1 bis 6 der Verordnung (EWG) Nr. 3820/85 verletzen;
-- 10. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten. (Anm.: richtig: Beistrich)
+- 4. Lenkpausen gemäß § 15 oder § 15a Abs. 4 nicht gewähren;
+- 5. die tägliche Ruhezeit gemäß § 15a Abs. 1 bis 3 oder § 15b Abs. 2 nicht gewähren;
+- 6. die Aufzeichnungspflichten gemäß § 15d verletzen;
+- 7. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten;
+- 8. Lenker über die gemäß § 16 Abs. 2 bis 4 zulässige Einsatzzeit hinaus einsetzen;
+- 9. die Pflichten betreffend das Fahrtenbuch gemäß § 17 Abs. 1 und 2 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro zu bestrafen.
 (1b) Arbeitgeber und deren Bevollmächtigte, die
-- 1. die Pflichten gemäß § 15d Satz 2 dieses Bundesgesetzes oder gemäß Art. 12 Satz 2 oder Art. 15 der Verordnung (EWG) Nr. 3820/85 verletzen;
-- 2. die Pflichten betreffend das analoge Kontrollgerät und das Schaublatt gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 Abs. 1 bis 3, 5, 5a, 7 oder 8 oder Art. 16 der Verordnung (EWG) Nr. 3821/85 verletzen;
-- 3. die Pflichten betreffend das digitale Kontrollgerät und dessen Ausdruck gemäß Anhang I B sowie die Pflichten betreffend die Fahrerkarte gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 Abs. 1 bis 3, 5, 5a, 7 oder 8 oder Art. 16 der Verordnung (EWG) Nr. 3821/85 verletzen;
-- 4. die Pflichten betreffend das digitale Kontrollgerät gemäß § 17a verletzen;
-- 5. die Aufzeichnungs- und Aufbewahrungspflichten gemäß § 17b verletzen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
+- 1. Lenker über die gemäß Art. 6 Abs. 1 bis 3 der Verordnung (EG) Nr. 561/2006 zulässige Lenkzeit hinaus einsetzen;
+- 2. Lenkpausen gemäß Art. 7 der Verordnung (EG) Nr. 561/2006 nicht gewähren;
+- 3. die tägliche Ruhezeit gemäß Art. 8 Abs. 2, 4 oder 5 oder Art. 9 der Verordnung (EG) Nr. 561/2006 nicht gewähren;
+- 4. die Pflichten gemäß Art. 6 Abs. 5 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 verletzen;
+- 5. die Pflichten gemäß Art. 10 Abs. 2 Verordnung (EG) Nr. 561/2006 verletzen, soweit sie sich auf das Kapitel II dieser Verordnung beziehen;
+- 6. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art. 16 Abs. 2 und 3 der Verordnung (EG) Nr. 561/2006 verletzen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro zu bestrafen.
 (1c) Arbeitgeber und deren Bevollmächtigte, die
+- 1. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck gemäß Anhang I B oder die Fahrerkarte gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 ausgenommen die Abs. 4 und 6 oder Art. 16 der Verordnung (EWG) Nr. 3821/85 verletzen;
+- 2. die Pflichten gemäß Art. 10 Abs. 2 der Verordnung (EG) Nr. 561/2006 verletzen, soweit sie sich auf die Verordnung (EWG) Nr. 3821/85 beziehen;
+- 3. die Pflichten betreffend das digitale Kontrollgerät gemäß § 17a verletzen;
+- 4. die Aufzeichnungs- und Aufbewahrungspflichten gemäß § 17b verletzen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
+(1d) Arbeitgeber und deren Bevollmächtigte, die
 - 1. Arbeitnehmer über die durch einen Bescheid gemäß § 18e festgelegten Arbeitszeiten hinaus beschäftigen, oder
 - 2. diesen Arbeitnehmern die durch einen Bescheid gemäß § 18e festgelegten täglichen Ruhezeiten nicht gewähren,
 sind, sofern die Tat nicht bereits gemäß § 169 des Luftfahrtgesetzes 1957 geahndet wurde, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro, zu bestrafen.
-(2) Abs. 1 bis 1c ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
-(3) Kommt im Straßenverkehr als verletzte Verwaltungsvorschrift entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
-(4) Für Verstöße gegen die im Abs. 1a und 1b angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
+(2) Abs. 1 bis 1d sind nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
+(3) Im Falle des § 13a Abs. 2 genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
+(4) Für Verstöße gegen die in Abs. 1a bis 1c angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
 (5) Wurden Verwaltungsübertretungen nach den Abs. 1 bis 1d nicht im Inland begangen, gelten sie an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 29
@@ -907,4 +912,4 @@ Bezugnahme auf Richtlinien
 - d) Hinsichtlich des Abschnittes 6a der Bundesminister für Arbeit, Gesundheit und Soziales;
 - e) hinsichtlich des § 15c Abs. 2 der Bundesminister für Justiz;
 - f) hinsichtlich des § 15e Abs. 2 die Bundesregierung.
-(5) Die in Abs. 4 lit. a und b genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EWG) Nr. 3820/85 und der Verordnung (EWG) Nr. 3821/85 betraut.
+(5) Die in Abs. 4 lit. a und b genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
