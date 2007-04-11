@@ -311,18 +311,15 @@ kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feier
 - 3. Zur Aufrechterhaltung der ordnungsgemäßen Bewachung kann eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR12113680","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 22a","id":"NOR40081021","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Abschnitt 5a
-Sonderbestimmungen für Lenker bestimmter Kraftfahrzeuge
-§ 22a. (1) Auf die Beschäftigung von Lenkern auf Kraftfahrzeugen, die
-- 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
-- 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
-sind die §§ 2 bis 5 und 19 nicht anzuwenden, soweit diese auf die Dauer der wöchentlichen Ruhezeit Bezug nehmen. Auf diese Lenker sind die §§ 22b und 22c anzuwenden.
-(1a) Für den Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km sind die Abweichungen gemäß Abs. 1 nur anzuwenden, wenn durch Kollektivvertrag oder Betriebsvereinbarung
+**Abschnitt 5a**
+**Lenker bestimmter Kraftfahrzeuge**
+§ 22a. (1) Auf die Beschäftigung von Lenkern von Kraftfahrzeugen, die unter die Verordnung (EG) Nr. 561/2006 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 102 vom 11.04.2006 S. 1, fallen, sind die §§ 2 bis 5 und 19 nicht anzuwenden, soweit diese auf die Dauer der wöchentlichen Ruhezeit Bezug nehmen. Für diese Lenker gelten Vorschriften über die wöchentliche Ruhezeit nach Maßgabe dieser Verordnung auch auf Fahrtstrecken, die nicht unter Art. 2 Abs. 2 dieser Verordnung fallen.
+(2) Für den Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km sind die §§ 2 bis 5 und 19, soweit sie auf die Dauer der wöchentlichen Ruhezeit Bezug nehmen, dann nicht anzuwenden, wenn durch Kollektivvertrag oder Betriebsvereinbarung
 - 1. eine Verlängerung der täglichen Lenkzeit auf mehr als zweimal wöchentlich neun Stunden zugelassen wurde (§ 14a Abs. 1 AZG) oder
 - 2. eine Verlängerung der wöchentlichen Lenkzeit zugelassen wurde (§ 14a Abs. 2 AZG).
-(2) Wiederholt eine Bestimmung dieses Abschnittes Bestimmungen der Verordnung (EWG) Nr. 3820/85 des Rates über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 1, oder ist eine Angleichung durch Kollektivvertrag erfolgt, ist die jeweilige Bestimmung dieses Abschnittes im Geltungsbereich der Verordnung (EWG) Nr. 3820/85 nicht anzuwenden.
+In diesem Fall gelten stattdessen die §§ 22b und 22c.
 
 ## § 22b
 <!-- {"label":"§ 22b","id":"NOR12108825","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
@@ -333,22 +330,36 @@ sind die §§ 2 bis 5 und 19 nicht anzuwenden, soweit diese auf die Dauer der w�
 (3) Zwischen zwei wöchentlichen Ruhezeiten dürfen höchstens sechs Tage liegen. Durch Kollektivvertrag kann zugelassen werden, daß im grenzüberschreitenden Personenverkehr mit Ausnahme des Linienverkehrs zwischen zwei wöchentlichen Ruhezeiten höchstens zwölf Tage liegen dürfen und die wöchentlichen Ruhezeiten in einem Durchrechnungszeitraum von zwei Wochen spätestens am Ende der zweiten Woche zusammen gewährt werden.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40060441","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 22c","id":"NOR40081022","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Abweichungen
-§ 22c. Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von diesem Abschnitt abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
-- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem analogen Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der Fassung der Verordnung (EG) Nr. 432/2004, ABl. Nr. L 71 vom 10.03.2004 S. 3, ausgerüstet ist,
-- 2. auf dem Ausdruck des Kontrollgeräts, wenn das Fahrzeug mit einem digitalen Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85, in der Fassung der Verordnung (EG) Nr. 432/2004, ausgerüstet ist,
-- 3. im Arbeitszeitplan in den Fällen des Art. 14 Abs. 1 der Verordnung (EWG) Nr. 3820/85,
+**Abweichungen**
+§ 22c. Im Falle des § 22a Abs. 2 kann der Lenker, wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, um einen geeigneten Halteplatz zu erreichen, von § 22b abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
+- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem analogen Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der Fassung der Verordnung (EG) Nr. 561/2006, ausgerüstet ist,
+- 2. auf dem Ausdruck des Kontrollgeräts, wenn das Fahrzeug mit einem digitalen Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85, in der Fassung der Verordnung (EG) Nr. 561/2006, ausgerüstet ist,
+- 3. im Arbeitszeitplan in den Fällen des Art. 16 Abs. 1 der Verordnung (EG) Nr. 561/2006,
 - 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40042429","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
+<!-- {"label":"§ 22d","id":"NOR40081023","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Abschnitt 5b
-Sonderbestimmungen für Arbeitnehmer in Verkaufsstellen und
-bestimmten Dienstleistungsbetrieben
-§ 22d. (1) Arbeitnehmer in Verkaufsstellen gemäß § 1 des Öffnungszeitengesetzes 2003 dürfen an Samstagen nach 13 Uhr beschäftigt werden, soweit die jeweils geltenden Öffnungszeitenvorschriften das Offenhalten dieser Verkaufsstellen zulassen. Mit Arbeiten gemäß § 3 Abs. 2 dürfen Arbeitnehmer höchstens eine weitere Stunde beschäftigt werden.
+**Informationspflichten**
+§ 22d. Der Dienstzettel gemäß § 2 Abs. 2 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, hat neben allen dort genannten Angaben auch einen Hinweis auf die im § 23 genannten Rechtsvorschriften sowie auf die Möglichkeiten zur Einsichtnahme zu enthalten.
+
+## § 22e
+<!-- {"label":"§ 22e","id":"NOR40081024","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+
+**Schadenersatz- und Regressansprüche**
+§ 22e. Bei Schadenersatz- und Regressansprüchen zwischen Arbeitgebern und Lenkern gelten als Grund für die Minderung oder den gänzlichen Ausschluss von Ersatz- oder Regressansprüchen im Sinne des § 2 Abs. 2 Z 4 und 5 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965,
+- 1. ein Verstoß des Arbeitgebers gegen die Informationspflicht gemäß § 22d, oder
+- 2. ein Verstoß gegen die Bestimmungen über die wöchentliche Ruhezeit,
+es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schadenshöhe keinen Einfluss haben konnten.
+
+## § 22f
+<!-- {"label":"§ 22f","id":"NOR40081029","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+
+**Abschnitt 5b**
+**Sonderbestimmungen für Arbeitnehmer in Verkaufsstellen und bestimmten Dienstleistungsbetrieben**
+§ 22f. (1) Arbeitnehmer in Verkaufsstellen gemäß § 1 des Öffnungszeitengesetzes 2003 dürfen an Samstagen nach 13 Uhr beschäftigt werden, soweit die jeweils geltenden Öffnungszeitenvorschriften das Offenhalten dieser Verkaufsstellen zulassen. Mit Arbeiten gemäß § 3 Abs. 2 dürfen Arbeitnehmer höchstens eine weitere Stunde beschäftigt werden.
 (2) Arbeitnehmer in Betriebseinrichtungen von Dienstleistungsbetrieben, die mit Betriebseinrichtungen gemäß § 1 Öffnungszeitengesetz 2003 vergleichbar sind, dürfen an Samstagen bis 18 Uhr, mit Arbeiten gemäß § 3 Abs. 2 bis 19 Uhr beschäftigt werden, soweit nicht durch Verordnung nach §§ 12 oder 13 oder Kollektivvertrag nach § 12a weiter gehende Ausnahmen zugelassen sind.
 (3) Der Kollektivvertrag kann Sonderbestimmungen für die Beschäftigung von Arbeitnehmern nach Abs. 1 und 2 festsetzen.
 (4) Abs. 1 und 3 gelten auch für Tätigkeiten gemäß § 9 des Öffnungszeitengesetzes 2003.
@@ -391,14 +402,15 @@ bestimmten Dienstleistungsbetrieben
 (4) Anzeigen gemäß §10 Abs.2, §11 Abs.2 und 4 und §12 Abs.3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40051230","since":"2004-04-28","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40081025","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Strafbestimmungen
-§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22d, 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
-(1a) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 6 Abs. 1 Unterabsatz 2 bis 4, Art. 8 Abs. 3 bis 6 oder Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 nicht gewähren.
-(2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
-(3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach der Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
-(4) Für Verstöße gegen die in Abs. 3 genannten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
+§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22f sowie 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
+(2) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 8 Abs. 6 und 7 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 nicht gewähren.
+(3) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
+(4) Im Falle des § 22a Abs. 1 zweiter Satz genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
+(5) Für Verstöße gegen die in Abs. 2 genannten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
+(6) Wurden Verwaltungsübertretungen nach den Abs. 1 und 2 nicht im Inland begangen, gelten sie an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12100016","since":"1984-07-01"} -->
@@ -465,15 +477,16 @@ Strafbestimmungen
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40060442","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
+<!-- {"label":"§ 32b","id":"NOR40081026","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Bezugnahme auf Richtlinien
 § 32b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
-- 1. Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung vom 23. November 1993 (ABl. Nr. L 307 vom 13.12.1993 S. 18), geändert durch die Richtlinie 2000/34/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 93/104/EG des Rates über bestimmte Aspekte der Arbeitszeitgestaltung hinsichtlich der Sektoren und Tätigkeitsbereiche, die von jener Richtlinie ausgeschlossen sind vom 22. Juni 2000 (ABl. Nr. L 195 vom 01.08.2000 S. 41);
+- 1. Richtlinie 2003/88/EG des Rates vom 4. November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. Nr. L 299 vom 18.11.2003 S. 9).
 - 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
 - 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
 - 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29);
-- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57).
+- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
+- 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35).
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40081027","since":"2006-08-04","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -495,13 +508,13 @@ Inkrafttreten
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40022374","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40081028","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Vollziehung
-§ 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+**Vollziehung**
+§34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
 - 2. der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
-- 3. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 4;
+- 3. der Bundesminister für Finanzen hinsichtlich des §26 Abs.4;
 - 4. im übrigen der Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. der Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich aller anderen Arbeitnehmer.
-(2) Die in Abs. 1 Z 1, 2 und 5 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EWG) Nr. 3820/85 und der Verordnung (EWG) Nr. 3821/85 betraut.
+(2) Die in Abs.1 Z1, 2 und 5 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr.561/2006 und der Verordnung (EWG) Nr.3821/85 betraut.

@@ -269,7 +269,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40080988","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40080989","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 **ABSCHNITT 4**
 **Sonderbestimmungen für Lenker von Kraftfahrzeugen**
@@ -290,7 +290,7 @@ und das nicht unter eine Ausnahme gemäß Art. 3 der Verordnung (EG) Nr. 561/200
 (Anm.: Abs. 5 tritt mit 10.4.2007 außer Kraft.)
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40080990","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 13a","id":"NOR40080991","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 Geltungsbereich
 § 13a. (1) Für die Beschäftigung von Lenkern von Kraftfahrzeugen auf öffentlichen Straßen gelten die Bestimmungen der Abschnitte 2 bis 3a mit den in den §§ 13b bis 17c genannten Abweichungen.
@@ -334,101 +334,109 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (6) Die Definition der Nacht gemäß § 12a Abs. 1 bleibt hinsichtlich des Versetzungsanspruches (§ 12c) und des Rechts auf Information (§ 12d), die Definition der Nacht gemäß § 12b Abs. 2 Z 1 hinsichtlich der Untersuchungen (§ 12b) unberührt.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12113703","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 14a","id":"NOR40080995","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Lenkzeit
-§ 14a. (1) Innerhalb der zulässigen Arbeitszeit darf die gesamte tägliche Lenkzeit zwischen zwei Ruhezeiten acht Stunden nicht überschreiten. Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann zulassen, daß die Lenkzeit bis auf neun Stunden, zweimal wöchentlich jedoch bis auf zehn Stunden ausgedehnt wird.
-(2) Innerhalb einer Woche darf die gesamte Lenkzeit 48 Stunden nicht überschreiten. Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann eine Verlängerung der wöchentlichen Lenkzeit bis auf 56 Stunden zulassen. Innerhalb eines Zeitraumes von zwei aufeinanderfolgenden Wochen darf die Lenkzeit 90 Stunden nicht überschreiten.
-(3) Bei Teilung der täglichen Ruhezeit beginnt eine neue tägliche Lenkzeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit, bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung nach Ablauf der gesamten Ruhezeit.
+**Unterabschnitt 4c**
+**Sonderbestimmungen für das Lenken sonstiger Fahrzeuge**
+**Lenkzeit**
+§ 14a. (1) Innerhalb der zulässigen Arbeitszeit darf die gesamte tägliche Lenkzeit zwischen zwei Ruhezeiten acht Stunden nicht überschreiten. Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann zulassen, dass die Lenkzeit bis auf neun Stunden, zweimal wöchentlich jedoch bis auf zehn Stunden ausgedehnt wird.
+(2) Innerhalb einer Woche darf die gesamte Lenkzeit 48 Stunden nicht überschreiten. Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann eine Verlängerung der wöchentlichen Lenkzeit bis auf 56 Stunden zulassen. Innerhalb eines Zeitraumes von zwei aufeinander folgenden Wochen darf die Lenkzeit 90 Stunden nicht überschreiten.
+(3) Bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung beginnt eine neue tägliche Lenkzeit nach Ablauf der gesamten Ruhezeit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12113704","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40080996","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Lenkpausen
+**Lenkpausen**
 § 15. (1) Nach einer Lenkzeit von höchstens vier Stunden ist eine Lenkpause von mindestens 30 Minuten einzulegen.
-(2) Abweichend von Abs. 1 ist beim Lenken von Kraftfahrzeugen, die
-- 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
-- 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
-nach einer Lenkzeit von höchstens viereinhalb Stunden eine Lenkpause von mindestens 45 Minuten einzulegen.
-(3) Durch Kollektivvertrag kann zugelassen werden, daß die Lenkpause von mindestens 45 Minuten durch mehrere Lenkpausen von mindestens 15 Minuten ersetzt wird, die in die Lenkzeit oder unmittelbar nach dieser so einzufügen sind, daß bei Beginn des letzten Teiles der Lenkpause die Lenkzeit von viereinhalb Stunden noch nicht überschritten ist.
-(4) Für den Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km kann durch Kollektivvertrag, in Betrieben, für die kein Kollektivvertrag wirksam ist, durch Betriebsvereinbarung, auch zugelassen werden, daß die Lenkpause ersetzt wird durch
-- 1. mehrere Lenkpausen von mindestens je zehn Minuten, wenn die Gesamtdauer der Lenkpausen mindestens ein Sechstel der fahrplanmäßigen Lenkzeit beträgt oder
-- 2. eine Lenkpause von mindestens 30 Minuten nach einer ununterbrochenen Lenkzeit von höchstens viereinhalb Stunden.
-(5) Zeiten, die der Lenker im fahrenden Fahrzeug verbringt, ohne es zu lenken, können auf Lenkpausen angerechnet werden. Andere Arbeiten dürfen nicht ausgeübt werden.
-(6) Lenkpausen dürfen nicht auf die tägliche Ruhezeit angerechnet werden.
+(2) Zeiten, die der Lenker im fahrenden Fahrzeug verbringt, ohne es zu lenken, können auf Lenkpausen angerechnet werden. Andere Arbeiten dürfen nicht ausgeübt werden.
+(3) Lenkpausen dürfen nicht auf die tägliche Ruhezeit angerechnet werden.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12095958","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 15a","id":"NOR40080997","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Tägliche Ruhezeit für Lenker bestimmter Kraftfahrzeuge
-§ 15a. (1) Abweichend von § 12 Abs. 1 und 2 ist Lenkern von Kraftfahrzeugen, die
-- 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
-- 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
-innerhalb jedes Zeitraumes von 24 Stunden eine ununterbrochene tägliche Ruhezeit von mindestens elf Stunden zu gewähren.
-(2) Durch Kollektivvertrag kann zugelassen werden, daß die tägliche Ruhezeit dreimal wöchentlich auf mindestens neun zusammenhängende Stunden verkürzt wird. Wird die tägliche Ruhezeit verkürzt, ist dem Lenker bis zum Ende der folgenden Woche eine zusätzliche Ruhezeit im Ausmaß der Verkürzung zu gewähren. Diese als Ausgleich zustehende Ruhezeit ist zusammen mit einer anderen mindestens achtstündigen Ruhezeit zu gewähren, und zwar über Verlangen des Lenkers am Aufenthaltsort des Fahrzeugs oder am Heimatort des Lenkers.
-(3) Weiters kann durch Kollektivvertrag zugelassen werden, daß an Tagen, an denen eine tägliche Ruhezeit von mindestens zwölf Stunden eingehalten wird, diese Ruhezeit in zwei oder drei Abschnitten genommen werden kann, wobei ein Teil mindestens acht zusammenhängende Stunden, die übrigen Teile jeweils mindestens eine Stunde betragen müssen.
-(4) Durch Kollektivvertrag kann zugelassen werden, daß innerhalb jedes Zeitraumes von 30 Stunden eine ununterbrochene tägliche Ruhezeit von mindestens acht Stunden zu gewähren ist, wenn sich im Fahrzeug mindestens zwei Lenker befinden.
+**Lenker im regionalen Kraftfahrlinienverkehr**
+§15a. (1) Für Lenker im Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km gelten die Abweichungen gemäß Abs.2 bis 5.
+(2) Abweichend von §12 Abs.1 kann durch Kollektivvertrag zugelassen werden, dass an Tagen, an denen eine tägliche Ruhezeit von mindestens zwölf Stunden eingehalten wird, diese Ruhezeit in zwei oder drei Abschnitten genommen werden kann, wobei ein Teil mindestens acht zusammenhängende Stunden, die übrigen Teile jeweils mindestens eine Stunde betragen müssen. In diesen Fällen beginnt abweichend von §13b Abs.1 zweiter Satz eine neue Tagesarbeitszeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit.
+(3) Durch Kollektivvertrag kann abweichend von §12 Abs.2 zugelassen werden, dass die tägliche Ruhezeit dreimal wöchentlich auf mindestens neun zusammenhängende Stunden verkürzt wird. Wird die tägliche Ruhezeit verkürzt, ist dem Lenker bis zum Ende der folgenden Woche eine zusätzliche Ruhezeit im Ausmaß der Verkürzung zu gewähren. Diese als Ausgleich zustehende Ruhezeit ist zusammen mit einer anderen mindestens achtstündigen Ruhezeit zu gewähren.
+(4) Abweichend von §15 Abs.1 ist nach einer Lenkzeit von höchstens viereinhalb Stunden eine Lenkpause von mindestens 45 Minuten einzulegen. Durch Kollektivvertrag kann zugelassen werden, dass diese Lenkpause ersetzt wird durch
+- 1. mehrere Lenkpausen von mindestens 15 Minuten, die in die Lenkzeit oder unmittelbar nach dieser so einzufügen sind, dass bei Beginn des letzten Teiles der Lenkpause die Lenkzeit von viereinhalb Stunden noch nicht überschritten sein darf, oder
+- 2. eine Lenkpause von mindestens 15 Minuten und eine Lenkpause von mindestens 30 Minuten, wobei bei Beginn der zweiten Lenkpause die Lenkzeit von viereinhalb Stunden noch nicht überschritten sein darf, oder
+- 3. mehrere Lenkpausen von mindestens je zehn Minuten, wenn die Gesamtdauer der Lenkpausen mindestens ein Sechstel der fahrplanmäßigen Lenkzeit beträgt, oder
+- 4. eine Lenkpause von mindestens 30 Minuten nach einer ununterbrochenen Lenkzeit von höchstens viereinhalb Stunden.
+(5) Für Betriebe, für die kein Kollektivvertrag wirksam ist, kann die Betriebsvereinbarung Abweichungen nach Abs.2 bis 4 zulassen.
 
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR12095959","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 15b","id":"NOR40080998","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Kombinierte Beförderung
-§ 15b. (1) Durch Kollektivvertrag kann zugelassen werden, daß Zeiten, in denen ein Lenker ein Fahrzeug begleitet, das auf einem Fährschiff oder der Eisenbahn befördert wird, je nach Dauer als Ruhepausen oder, sofern dem Lenker ein Bett oder eine Schlafkabine zur Verfügung steht, als Ruhezeiten gelten.
-(2) Durch Kollektivvertrag kann eine einmalige Unterbrechung der täglichen Ruhezeit zugelassen werden, wenn
+**Kombinierte Beförderung**
+§ 15b. (1) Durch Kollektivvertrag kann zugelassen werden, dass Zeiten, in denen ein Lenker ein Fahrzeug begleitet, das auf einem Fährschiff oder der Eisenbahn befördert wird, als Ruhepausen oder als Ruhezeiten gelten. Eine Ruhezeit ist dann gegeben, wenn
+- 1. diese Zeit mindestens drei Stunden beträgt und
+- 2. dem Lenker ein Bett oder eine Schlafkabine zur Verfügung steht.
+(2) Durch Kollektivvertrag kann eine zweimalige Unterbrechung der täglichen Ruhezeit zugelassen werden, wenn
 - 1. Zeiten unter den Bedingungen des Abs. 1 zum Teil an Land, zum Teil auf dem Fährschiff oder der Eisenbahn verbracht werden,
-- 2. die Unterbrechung so kurz wie möglich gehalten wird und den um eine Stunde verlängerten Zeitraum für die Verladung des Fahrzeugs oder das Verlassen von Schiff oder Eisenbahn einschließlich der Zollformalitäten nicht übersteigt, und
-- 3. dem Lenker während beider Teile der täglichen Ruhezeit ein Bett oder eine Schlafkabine zur Verfügung steht.
-(3) Wird die tägliche Ruhezeit unterbrochen, ist sie um zwei Stunden zu verlängern. Jeder Teil der täglichen Ruhezeit muß mindestens eine Stunde betragen.
+- 2. die Unterbrechung eine Stunde nicht übersteigt, und
+- 3. dem Lenker während der gesamten täglichen Ruhezeit ein Bett oder eine Schlafkabine zur Verfügung steht.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR12095960","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 15c","id":"NOR40080999","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Verbot bestimmter Arten des Entgelts
-§ 15c. (1) Lenker dürfen nicht nach Maßgabe der zurückgelegten Strecke oder der Menge der beförderten Güter entlohnt werden, auch nicht in Form von Prämien oder Zuschlägen für diese Fahrtstrecken oder Gütermengen, es sei denn, daß diese Entgelte nicht geeignet sind, die Sicherheit im Straßenverkehr zu beeinträchtigen.
-(2) Bei Schadenersatz- und Regreßansprüchen zwischen Arbeitgebern und Lenkern ist das Vorliegen einer Entgeltvereinbarung im Sinne des Abs. 1 ein Grund für die Minderung oder den gänzlichen Ausschluß von Ersatz- oder Regreßansprüchen im Sinne des § 2 Abs. 2 Z 4 und 5 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, es sei denn, daß die Entgeltvereinbarung auf den Eintritt des Schadens oder die Schadenshöhe keinen Einfluß haben konnte.
+**Verbot bestimmter Arten des Entgelts**
+§ 15c. Lenker dürfen nicht nach Maßgabe der zurückgelegten Strecke oder der Menge der beförderten Güter entlohnt werden, auch nicht in Form von Prämien oder Zuschlägen für diese Fahrtstrecken oder Gütermengen, es sei denn, dass diese Entgelte nicht geeignet sind, die Sicherheit im Straßenverkehr zu beeinträchtigen oder Verstöße gegen dieses Bundesgesetz zu begünstigen.
 
 ## § 15d
-<!-- {"label":"§ 15d","id":"NOR40060414","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 15d","id":"NOR40081000","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Abweichungen
-§ 15d. Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von den §§ 14 bis 15b sowie einer Verordnung gemäß § 15e abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
+**Abweichungen**
+§ 15d. Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von den §§ 14a, 15, 15a und 15b sowie einer Verordnung gemäß § 15e abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
 - 1. auf dem Schaublatt, wenn das Fahrzeug mit einem analogen Kontrollgerät ausgerüstet ist,
 - 2. auf dem Ausdruck des Kontrollgeräts, wenn das Fahrzeug mit einem digitalen Kontrollgerät ausgerüstet ist,
-- 3. im Arbeitszeitplan in den Fällen des Art. 14 Abs. 1 der Verordnung (EWG) Nr. 3820/85,
+- 3. im Arbeitszeitplan in den Fällen des Art. 16 Abs. 1 der Verordnung (EG) Nr. 561/2006,
 - 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
 ## § 15e
-<!-- {"label":"§ 15e","id":"NOR12095962","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 15e","id":"NOR40081001","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Ausnahmen durch Verordnung
-§ 15e. (1) Durch Verordnung können Abweichungen von den Bestimmungen der §§ 12 und 14 bis 15b und der Verordnung (EWG) Nr. 3820/85 zugelassen werden. Solche Verordnungen dürfen nur für den innerstaatlichen Straßenverkehr und nur für die in Art. 13 der Verordnung (EWG) 3820/85 genannten Kraftfahrzeuge erlassen werden, wenn
+**Unterabschnitt 4d**
+**Gemeinsame Bestimmungen**
+**Ausnahmen durch Verordnung**
+§15e. (1) Durch Verordnung können Abweichungen von den Bestimmungen der §§12 und 13b bis 15b oder der Verordnung (EG) Nr.561/2006 für die jeweils erfassten Fahrzeuge zugelassen werden. Solche Verordnungen dürfen nur für den innerstaatlichen Straßenverkehr und nur für die in Art.3 oder Art.13 der Verordnung (EG) Nr.561/2006 genannten Kraftfahrzeuge erlassen werden, wenn
 - 1. diese Abweichungen wegen der Art der Beförderung notwendig sind, und
 - 2. die Erholung der Lenker nicht beeinträchtigt wird.
-(2) Soweit die Bundesregierung zum Abschluß von Regierungsübereinkommen gemäß Art. 66 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ermächtigt ist, können für den grenzüberschreitenden Straßenverkehr Abweichungen gemäß Abs. 1 zugelassen werden.
+(2) Soweit die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art.66 Abs.2 B-VG, ermächtigt ist, können auch für den grenzüberschreitenden Straßenverkehr Abweichungen gemäß Abs.1 zugelassen werden.
+
+## § 15f
+<!-- {"label":"§ 15f","id":"NOR40081002","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+
+Schadenersatz- und Regressansprüche
+§ 15f. Bei Schadenersatz- und Regressansprüchen zwischen Arbeitgebern und Lenkern gelten als Grund für die Minderung oder den gänzlichen Ausschluss von Ersatz- oder Regressansprüchen im Sinne des § 2 Abs. 2 Z 4 und 5 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965,
+- 1. das Vorliegen einer Entgeltvereinbarung im Sinne des § 15c,
+- 2. ein Verstoß des Arbeitgebers gegen die Informationspflicht gemäß § 17c Abs. 1, oder
+- 3. ein Verstoß gegen die in § 28 Abs. 1a Z 1 bis 5, 7 und 8, oder des Abs. 1b Z 1 bis 3 genannten Bestimmungen,
+es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schadenshöhe keinen Einfluss haben konnten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12113705","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 16","id":"NOR40081003","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Einsatzzeit
-§ 16. (1) Die Einsatzzeit von Lenkern umfaßt die zwischen zwei Ruhezeiten anfallende Arbeitszeit und die Arbeitszeitunterbrechungen. Bei Teilung der täglichen Ruhezeit beginnt eine neue Einsatzzeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit, bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung nach Ablauf der gesamten Ruhezeit.
+**Einsatzzeit**
+§16. (1) Die Einsatzzeit von Lenkern umfasst die zwischen zwei Ruhezeiten anfallende Arbeitszeit und die Arbeitszeitunterbrechungen. Bei Teilung der täglichen Ruhezeit oder bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung beginnt eine neue Einsatzzeit nach Ablauf der gesamten Ruhezeit, bei Teilung der täglichen Ruhezeit im Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit.
 (2) Die Einsatzzeit darf zwölf Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
 (3) Für Lenker von Kraftfahrzeugen, die
 - 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt oder
 - 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
 kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung eine Verlängerung der Einsatzzeit soweit zulassen, daß die vorgeschriebene tägliche Ruhezeit eingehalten wird.
 (4) Für Lenker der übrigen Kraftfahrzeuge kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, eine Verlängerung der Einsatzzeit bis auf 14 Stunden zulassen.
-(5) Abs. 2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
+(5) Abs.2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40060416","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40081004","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
-Fahrtenbuch und Kontrollgerät
-§ 17. (1) Lenker, die nicht im Kraftlinienverkehr eingesetzt sind, haben während des Dienstes ein persönliches Fahrtenbuch mit sich zu führen, in welches laufend die Angaben über die Dauer der Lenkzeit, sonstiger Arbeitsleistungen, der Arbeitsbereitschaft, der Ruhepausen und der Ruhezeiten, nach Arbeitstagen getrennt, einzutragen sind. Das Fahrtenbuch ist den zur Kontrolle Berechtigten über deren Verlangen vorzuweisen.
-(2) Dem Arbeitgeber obliegt die Ausgabe der persönlichen Fahrtenbücher sowie die Führung des Verzeichnisses über die verwendeten persönlichen Fahrtenbücher. Das Verzeichnis muß den Namen und die Empfangsbestätigung des Lenkers, dem das Buch zugeteilt ist, sowie die Buchnummer, das Ausgabedatum und das Datum des letzten vom Lenker vor der endgültigen Rückgabe des Fahrtenbuches an den Arbeitgeber nach Gebrauch ausgefüllten Tageskontrollblattes enthalten. Der Arbeitgeber hat mindestens einmal monatlich zu überprüfen, ob die Angaben gemäß Abs. 1 eingetragen wurden. Die persönlichen Fahrtenbücher sind nach deren Abschluß vom Arbeitgeber mindestens 24 Monate lang aufzubewahren; diese sowie das Verzeichnis sind den Kontrollorganen auf Verlangen auszuhändigen. Die persönlichen Fahrtenbücher sowie das Verzeichnis sind nach Abschluß der persönlichen Fahrtenbücher mindestens 24 Monate lang aufzubewahren und den Kontrollorganen auf Verlangen auszuhändigen.
-(3) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung des persönlichen Fahrtenbuches sowie deren Überprüfung durch den Arbeitgeber gemäß Abs. 2 sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Fahrtenbücher gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
+**Fahrtenbuch und Kontrollgerät**
+§17. (1) Lenker, die nicht im Kraftlinienverkehr eingesetzt sind, haben während des Dienstes ein persönliches Fahrtenbuch mit sich zu führen, in welches laufend die Angaben über die Dauer der Lenkzeit, sonstiger Arbeitsleistungen, der Arbeitsbereitschaft, der Ruhepausen und der Ruhezeiten, nach Arbeitstagen getrennt, einzutragen sind. Das Fahrtenbuch ist den zur Kontrolle Berechtigten über deren Verlangen vorzuweisen.
+(2) Dem Arbeitgeber obliegt die Ausgabe der persönlichen Fahrtenbücher sowie die Führung des Verzeichnisses über die verwendeten persönlichen Fahrtenbücher. Das Verzeichnis muß den Namen und die Empfangsbestätigung des Lenkers, dem das Buch zugeteilt ist, sowie die Buchnummer, das Ausgabedatum und das Datum des letzten vom Lenker vor der endgültigen Rückgabe des Fahrtenbuches an den Arbeitgeber nach Gebrauch ausgefüllten Tageskontrollblattes enthalten. Der Arbeitgeber hat mindestens einmal monatlich zu überprüfen, ob die Angaben gemäß Abs.1 eingetragen wurden. Die persönlichen Fahrtenbücher sind nach deren Abschluß vom Arbeitgeber mindestens 24 Monate lang aufzubewahren; diese sowie das Verzeichnis sind den Kontrollorganen auf Verlangen auszuhändigen. Die persönlichen Fahrtenbücher sowie das Verzeichnis sind nach Abschluß der persönlichen Fahrtenbücher mindestens 24 Monate lang aufzubewahren und den Kontrollorganen auf Verlangen auszuhändigen.
+(3) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung des persönlichen Fahrtenbuches sowie deren Überprüfung durch den Arbeitgeber gemäß Abs.2 sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Fahrtenbücher gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
 (4) Im Nahverkehr ist das Fahrtenbuch oder ein anderer geeigneter Nachweis zu führen. Nahverkehr ist die Beförderung von Gütern oder Personen bis zu Entfernungen von 65 km, gerechnet in der Luftlinie vom Standort der Betriebsstätte. Ein geeigneter Nachweis liegt vor, wenn er Angaben über Beginn und Ende der Arbeitszeit, der Lenkzeit sowie der Lenkpausen und Ruhepausen enthält. Im Nachweis sind die Eintragungen laufend vorzunehmen. Der Arbeitgeber hat die vorgesehenen Nachweise dem für die Betriebsstätte zuständigen Arbeitsinspektorat zu übermitteln. Die Verwendung der Nachweise ist zulässig, wenn das Arbeitsinspektorat nicht innerhalb von vier Wochen schriftlich Einwendung erhebt. Der Arbeitgeber kann bei Einwendungen des Arbeitsinspektorates einen Feststellungsbescheid beantragen.
-(5) Die Abs. 1 bis 4 sind nicht anzuwenden, wenn das Kraftfahrzeug mit einem analogen oder digitalen Kontrollgerät ausgerüstet ist.
-(6) Ist ein Kraftfahrzeug, das von der Verordnung (EWG) Nr. 3821/85 ausgenommen ist, mit einem analogen oder digitalen Kontrollgerät ausgerüstet, gelten für die Verwendung des Kontrollgerätes, der Schaublätter oder der Fahrerkarte Vorschriften nach Maßgabe der Art. 13 bis 16 der Verordnung (EWG) Nr. 3821/85 sowie § 17a.
+(5) Die Abs.1 bis 4 sind nicht anzuwenden, wenn das Kraftfahrzeug mit einem analogen oder digitalen Kontrollgerät ausgerüstet ist.
+(6) Ist ein Kraftfahrzeug, das von der Verordnung (EWG) Nr.3821/85 ausgenommen ist, mit einem analogen oder digitalen Kontrollgerät ausgerüstet, gelten für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte Vorschriften nach Maßgabe des Art.6 Abs.5 der Verordnung (EG) Nr.561/2006, der Art.13 bis 16 der Verordnung (EWG) Nr.3821/85 sowie §17a.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40081005","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -686,7 +694,7 @@ Ausnahmen im öffentlichen Interesse
 § 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1 und 18d zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40034230","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40081012","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 **ABSCHNITT 8**
 **Gemeinsame Vorschriften**
@@ -694,7 +702,7 @@ Ausnahmen im öffentlichen Interesse
 § 24. Jeder Arbeitgeber hat in der Betriebsstätte an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle einen Abdruck
 - 1. dieses Bundesgesetzes,
 - 2. der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder Regierungsübereinkommen,
-- 3. der Verordnung (EWG) Nr. 3820/85 und
+- 3. der Verordnung (EG) Nr. 561/2006 und
 - 4. der Verordnung (EWG) Nr. 3821/85
 aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen, soweit diese Vorschriften für die Betriebsstätte in Betracht kommen.
 
@@ -735,7 +743,7 @@ Aufzeichnungs- und Auskunftspflicht
 (4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40081014","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 28","id":"NOR40081013","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
 - 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
@@ -866,7 +874,7 @@ Bezugnahme auf Richtlinien
 - 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40081018","since":"2006-08-04","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 33","id":"NOR40081019","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
