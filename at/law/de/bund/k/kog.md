@@ -21,7 +21,7 @@ language_status: "official"
 (2) Zur Kontrolle der Verwaltung in Angelegenheiten der Rundfunkregulierung und zur Rechtsaufsicht über den Österreichischen Rundfunk wird der Bundeskommunikationssenat eingerichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40063556","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40087239","since":"2007-04-26","amended_by":"BGBl. I Nr. 15/2007"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -34,7 +34,7 @@ language_status: "official"
 - 7. Beobachtung
   - a) der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der auf die Regelungen des 3. Abschnitts bezugnehmenden Bestimmungen des 4. Abschnittes des ORF-Gesetzes durch den ORF und seine Tochtergesellschaften (§ 9 Abs. 4 ORF G),
   - b) der Einhaltung der Bestimmungen der §§ 34 bis 46 des PrTV-G sowie der §§ 19 und 20 des PrR-G durch private Rundfunkveranstalter.
-Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern Auswertungen von Sendungen, die Werbung beinhalten, durchzuführen und die Ergebnisse dieser Auswertungen binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung in geeigneter Weise zu veröffentlichen. Zugleich hat die KommAustria jene Ergebnisse, bei denen sie eine Verletzung der in lit. a oder lit. b genannten Bestimmungen vermutet, dem ORF (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht einer Verletzung dieser Bestimmungen diese im Falle des ORF (seiner Tochtergesellschaft) beim Bundeskommunikationssenat anzuzeigen (§ 11a), im Falle eines privaten Rundfunkveranstalters die Verletzung von Amts wegen weiter zu verfolgen,
+Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern Auswertungen von Sendungen, die Werbung beinhalten, durchzuführen. Zugleich hat die KommAustria jene Ergebnisse, bei denen sie eine Verletzung der in lit. a oder lit. b genannten Bestimmungen vermutet, dem ORF (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht einer Verletzung dieser Bestimmungen diese im Falle des ORF (seiner Tochtergesellschaft) beim Bundeskommunikationssenat anzuzeigen (§ 11a), im Falle eines privaten Rundfunkveranstalters die Verletzung von Amts wegen weiter zu verfolgen,
 - 8. Verfahren nach dem KartellG und dem WettbewerbsG, soweit der KommAustria die Stellung einer Amtspartei zukommt.
 (2) Durch die gemäß Abs. 1 wahrzunehmenden Aufgaben der KommAustria sollen folgende Ziele erreicht werden:
 - 1. die Förderung des Marktzutritts neuer Anbieter;
