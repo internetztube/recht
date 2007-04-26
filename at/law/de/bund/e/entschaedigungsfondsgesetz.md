@@ -96,11 +96,12 @@ language_status: "official"
 § 9. Entschädigungen für Verluste oder Schäden im Sinne des § 7 können entweder im Wege des Forderungsverfahrens oder des Billigkeitsverfahrens beantragt werden. Im jeweiligen Verfahren kann nur ein Antrag gestellt werden, der Verluste und Schäden mehrerer Kategorien (§§ 14 und 19) umfassen kann. Gleichzeitige Antragstellung in beiden Verfahren auf Grund ein und desselben Verlustes oder Schadens ist jedoch unzulässig. Bei vollständiger und endgültiger Ablehnung eines Antrags im Forderungsverfahren wird das Antragskomitee den Antrag im Billigkeitsverfahren behandeln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40016496","since":"2001-05-28"} -->
+<!-- {"label":"§ 10","id":"NOR40087245","since":"2007-04-26","amended_by":"BGBl. I Nr. 20/2007"} -->
 
 **Berücksichtigung früherer Restitutionsmaßnahmen**
 § 10. (1) Für Forderungen betreffend Verluste und Schäden, die durch österreichische Gerichte oder Verwaltungsbehörden endgültig entschieden oder einvernehmlich geregelt wurden, ist, sofern in diesem Bundesgesetz nicht anderes bestimmt ist, keine Leistung zu erbringen.
 (2) In besonderen Einzelfällen, in denen das Antragskomitee einstimmig zu der Auffassung gelangt, dass eine solche Entscheidung oder einvernehmliche Regelung eine extreme Ungerechtigkeit dargestellt hat, kann jedoch ausnahmsweise eine Leistung zuerkannt werden (§ 15 Abs. 1 Z 2).
+(3) Soll an einen Antragsteller ein Kunstgegenstand gemäß den Bestimmungen des Bundes, der Länder und der Gemeinden über die Kunstrückgabe oder öffentliches Vermögen nach Teil 2 dieses Bundesgesetzes restituiert werden und hat er für diesen Vermögenswert bereits eine Zahlung nach den §§ 11a, 16 oder 20 erhalten, so hat der Antragsteller diesen Betrag an den Allgemeinen Entschädigungsfonds zurückzuzahlen. Eine derartige Rückabwicklung hat Zug um Zug zu erfolgen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40016497","since":"2001-05-28"} -->
@@ -270,10 +271,10 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 - 3. sich am 17. Jänner 2001 ausschließlich und unmittelbar im Eigentum des Bundes oder einer, unmittelbar oder mittelbar, im Alleineigentum des Bundes stehenden juristischen Person des öffentlichen oder privaten Rechts befanden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40071055","since":"2005-12-14","amended_by":"BGBl. I Nr. 142/2005"} -->
+<!-- {"label":"§ 29","id":"NOR40087246","since":"2007-04-26","amended_by":"BGBl. I Nr. 20/2007"} -->
 
 **Antragsfrist**
-§ 29. Anträge an die Schiedsinstanz sind bis spätestens 31. Dezember 2006 schriftlich beim Fonds einzubringen.
+§ 29. Anträge an die Schiedsinstanz sind bis spätestens 31. Dezember 2007 schriftlich beim Fonds einzubringen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40016516","since":"2001-05-28"} -->
@@ -343,11 +344,17 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 § 39. Der Fonds sorgt innerhalb von zwei Monaten nach In-Kraft-Treten dieses Bundesgesetzes für eine angemessene, weltweite Bekanntmachung der nach diesem Bundesgesetz möglichen Leistungen. Diese beinhaltet insbesondere Informationen über den Fonds, die Leistungsvoraussetzungen, Anmeldefristen und über in diesem Zusammenhang notwendige Datenüberprüfungen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40016526","since":"2001-05-28"} -->
+<!-- {"label":"§ 40","id":"NOR40087247","since":"2007-04-26","amended_by":"BGBl. I Nr. 20/2007"} -->
 
 **Auskunftserteilung**
 § 40. (1) Der Fonds und die nach diesem Bundesgesetz eingerichteten Organe sind berechtigt, von Behörden und anderen öffentlichen Einrichtungen Auskünfte einzuholen, die zur Erfüllung seiner Aufgaben erforderlich sind. Eine Auskunftserteilung darf nur unterbleiben, wenn besondere gesetzliche Bestimmungen dem entgegenstehen oder die schutzwürdigen Geheimhaltungsinteressen des Betroffenen die berechtigten Informationsinteressen des Fonds und der Organe überwiegen.
-(2) Die eingeholten Auskünfte dürfen nur für die Erfüllung der Zwecke nach diesem Bundesgesetz, personenbezogene Daten eines Antragstellers nur im Rahmen der Erbringung der Leistungen verwendet werden. Die Verwendung dieser Daten für andere Zwecke ist nur zulässig, wenn der Antragsteller ausdrücklich zustimmt.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 20/2007)
+
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40087248","since":"2007-04-26","amended_by":"BGBl. I Nr. 20/2007"} -->
+
+**Datenschutz**
+§ 40a. Der Fonds ist berechtigt, personenbezogene Daten einschließlich sensibler Daten im Sinne des § 4 Z 2 DSG 2000 zum Zwecke der Erfüllung seiner durch dieses Bundesgesetz zugewiesenen Aufgaben zu verwenden. Darüber hinaus ist eine Übermittlung dieser Daten nur an den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus zum Zwecke der Erfüllung der dem Nationalfonds zugewiesenen Aufgaben zulässig. Alle Verwendungen sensibler Daten sind im Sinne des § 14 Abs. 2 Z 7 und 8 DSG 2000 zu protokollieren und zu dokumentieren. Das Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung ist anwendbar.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40016527","since":"2001-05-28"} -->
