@@ -237,7 +237,7 @@ eigenen Forderungen und potentiellen Forderungen sind jene von Unternehmen, zu d
 - 71. vertragliche Netting-Vereinbarungen: bilaterale Schuldumwandlungsverträge und sonstige bilaterale Aufrechnungsvereinbarungen; ein bilateraler Schuldumwandlungsvertrag liegt vor, wenn gegenseitige Forderungen und Verbindlichkeiten automatisch so zusammengefasst werden, dass sich bei jeder Schuldumwandlung ein einziger Nettobetrag ergibt und ein einziger rechtsverbindlicher neuer Vertrag geschaffen wird, der die früheren Verträge erlöschen lässt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40081076","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40087260","since":"2007-04-26","amended_by":"BGBl. I Nr. 19/2007"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -267,8 +267,7 @@ eigenen Forderungen und potentiellen Forderungen sind jene von Unternehmen, zu d
 - 3. Unternehmen, die als gemeinnützige Bauvereinigungen anerkannt sind;
 - 4. Sozialversicherungsträger;
 - 5. Unternehmen, die das Pfandleihgewerbe betreiben;
-- 6. anerkannte Wertpapierfirmen gemäß § 2 Z 31 lit. b, Lokale Firmen, die Geschäfte gemäß Art. 2 Nummer 20 der Richtlinie 93/6/EWG betreiben und Unternehmen mit Sitz in einem Drittland gemäß § 15 Abs. 1 Z 4 BörseG, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfaßten Geschäfte beschränken;
-dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse (§ 15 Abs. 5 BörseG) getätigten Geschäfte sowie für die im Rahmen der Abwicklung von Börsegeschäften zu tätigenden Geschäfte einer anerkannten Clearingstelle. Diese Ausnahmevorschrift erstreckt sich nicht auf die §§ 39 Abs. 3, 40 und 41; die vorgenannten Unternehmen sind im definierten Umfang ihrer Tätigkeiten auch von der Anwendung der Bestimmungen der Gewerbeordnung ausgenommen.
+- 6. anerkannte Wertpapierfirmen gemäß § 2 Z 31 lit. b, Lokale Firmen, die Geschäfte im Sinne von Art. 3 Nummer 1 lit. p der Richtlinie 2006/49/EG betreiben und Unternehmen mit Sitz in einem Drittland gemäß § 15 Abs. 1 Z 4 BörseG, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfassten Geschäfte beschränken; dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse (§ 15 Abs. 5 BörseG) getätigten Geschäfte sowie für die im Rahmen der Abwicklung von Börsegeschäften zu tätigenden Geschäfte einer anerkannten Clearingstelle. Die Ausnahmevorschrift erstreckt sich nicht auf die §§ 39 Abs. 3, 40 und 41; die vorgenannten Unternehmen sind im definierten Umfang ihrer Tätigkeiten auch von der Anwendung der Bestimmungen der Gewerbeordnung ausgenommen.
 (4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass
 - 1. an Stelle von 5 Millionen Euro Anfangskapital 2,5 Millionen Euro treten. Wenn der Wert des Fondsvermögens der Kapitalanlagegesellschaft 250 Millionen Euro überschreitet, muss diese über zusätzliche Eigenmittel (§ 23 Abs. 1 Z 1 und 2) verfügen. Diese zusätzlichen Eigenmittel müssen wenigstens 0,02 vH des Betrags, um den der Wert der Portfolios der Kapitalanlagegesellschaft 250 Millionen Euro übersteigt, betragen. Soweit die auf diese Weise errechneten zusätzlichen Eigenmittel einen Betrag von 2 375 000 Euro nicht übersteigen, muss jedoch kein zusätzliches Kapital zugeführt werden. Maximal müssen 7,5 Millionen Euro an zusätzlichen Eigenmitteln gehalten werden. Für die Zwecke dieser Bestimmung gelten als Portfolios von der Kapitalanlagegesellschaft verwaltete Kapitalanlagefonds einschließlich Kapitalanlagefonds, mit deren Verwaltung sie Dritte beauftragt hat, nicht jedoch Kapitalanlagefonds, die sie selbst im Auftrag Dritter verwaltet; die §§ 22 bis 22q, 26, 26a, 39a sowie § 103 Z 9 lit. b sind auf Kreditinstitute mit einer Konzession gemäß § 1 Abs. 1 Z 13 nicht anwendbar;
 - 2. unabhängig von der Eigenmittelanforderung gemäß Z 1 die Eigenmittel der Kapitalanlagegesellschaft zu keiner Zeit unter den gemäß § 22 Abs. 2 WAG zu ermittelnden Betrag absinken dürfen.
@@ -1915,7 +1914,7 @@ sowie
 - 2. des Zahlungsauftrages unter Berücksichtigung allfälliger Valutierungsaufträge.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12057711","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 38","id":"NOR40087261","since":"2007-04-26","amended_by":"BGBl. I Nr. 19/2007"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so haben sie das Bankgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen. Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt.
@@ -1928,7 +1927,7 @@ sowie
 - 6. für allgemein gehaltene bankübliche Auskünfte über die wirtschaftliche Lage eines Unternehmens, wenn dieses der Auskunftserteilung nicht ausdrücklich widerspricht;
 - 7. soweit die Offenbarung zur Klärung von Rechtsangelegenheiten aus dem Verhältnis zwischen Kreditinstitut und Kunden erforderlich ist;
 - 8. hinsichtlich der Meldepflicht des § 25 Abs. 1 des Erbschafts- und Schenkungssteuergesetzes;
-- 9. im Fall der Verpflichtung zur Auskunftserteilung an die BWA gemäß dem WAG und dem BörseG.
+- 9. im Fall der Verpflichtung zur Auskunftserteilung an die FMA gemäß dem WAG und dem BörseG.
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Sicherungseinrichtungen, ausgenommen die gemäß den §§ 93 bis 93b erforderliche Zusammenarbeit mit anderen Sicherungssystemen sowie Einlagensicherungseinrichtungen und Anlegerentschädigungssystemen.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
@@ -3369,7 +3368,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Eine Einbeziehung von Aktivposten gemäß § 25 Abs. 11 Z 4 in die flüssigen Mittel zweiten Grades eines Kreditinstitutes darf vom 31. August bis zum 31. Dezember 2001 insoweit erfolgen, als das Kreditinstitut in diesem Zeitraum Wertpapiere zur Besicherung des Euro-Bargeldbestandes bei der Oesterreichischen Nationalbank hinterlegt hat.
 
 ## § 103e
-<!-- {"label":"§ 103e","id":"NOR40081164","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 103e","id":"NOR40087262","since":"2007-04-26","amended_by":"BGBl. I Nr. 19/2007"} -->
 
 § 103e. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 gelten folgende Übergangsbestimmungen:
 - 1. (zu §§ 21a, 21c bis 21g):
@@ -3427,8 +3426,8 @@ Bis zum 31. Dezember 2012 erfolgt der Abzug von Beteiligungen an Versicherungsun
 Bis zum 31. Dezember 2007 sind Großveranlagungen bei Kreditinstituten ungeachtet ihrer Laufzeit mit einem Gewicht von 20 vH anzusetzen. Bis zum 31. Dezember 2011 kann für die Zwecke von § 27 Abs. 3 Z 1 lit. q zweiter Halbsatz 100 vH des Marktwerts der betreffenden Immobilie anerkannt werden.
 - 15. (zu § 29a):
 Das Wahlrecht zur Anwendung der internationalen Rechnungslegungsstandards kann erstmals auf Geschäftsjahre angewendet werden, die nach dem 31. Dezember 2007 beginnen, wenn dies der FMA spätestens drei Monate vor Beginn dieses Geschäftsjahres angezeigt wurde.
-- 15a. (zu § 62 Z 15a):
-Der Ausschlussgrund des Fehlens einer Bescheinigung gemäß § 15 A-QSG ist erstmals auf die Bestellung von Bankprüfern für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen. Auf Bankprüfer, die sich nach § 4 Abs. 2 A-QSG in einem Abstand von jeweils sechs Jahren einer externen Qualitätsprüfung unterziehen müssen, ist § 62 Z 15a erstmalig für die Bestellung zum Bankprüfer für Geschäftsjahre, die nach dem 31. Dezember 2011 beginnen, anzuwenden.
+- 15a. (zu § 62 Z 16):
+Der Ausschlussgrund des Fehlens einer Bescheinigung gemäß § 15 A-QSG ist erstmals auf die Bestellung von Bankprüfern für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen. Auf Bankprüfer, die sich nach § 4 Abs. 2 A-QSG in einem Abstand von jeweils sechs Jahren einer externen Qualitätsprüfung unterziehen müssen, ist § 62 Z 16 erstmalig für die Bestellung zum Bankprüfer für Geschäftsjahre, die nach dem 31. Dezember 2011 beginnen, anzuwenden.
 - 16. (zu § 74):
 Kreditinstitute, die vom Wahlrecht gemäß Z 7 Gebrauch machen, haben für die Dauer dieser Wahlrechtsausübung an Stelle des § 74 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 den § 74 Abs. 1 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 mit der Maßgabe anzuwenden, dass nur jene Meldungen zu übermitteln sind, die die Einhaltung der Bestimmungen der §§ 22 bis 27 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 und der hierzu erlassenen Verordnungen betreffen. An Stelle von § 74 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 ist in diesen Fällen § 74 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 weiter anzuwenden.
 - 17. (zu § 74 Abs. 3 und 4):
