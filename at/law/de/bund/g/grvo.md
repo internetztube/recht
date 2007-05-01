@@ -18,6 +18,18 @@ language_status: "official"
 § 1. (1) Die Geschäftsführung und Verwaltung einer gemeinnützigen Bauvereinigung hat unter eigener Verantwortung der Organe (Vorstand, Geschäftsführer) auf der Grundlage der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes und der nach diesem Bundesgesetz erlassenen Verordnungen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu entsprechen.
 (2) Bei der Gestaltung oder bei der Abänderung der Genossenschaftsverträge (Gesellschaftsverträge, Satzungen) gemeinnütziger Bauvereinigungen ist darauf Bedacht zu nehmen, daß die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bei der Geschäftsgebarung und Verwaltung gewährleistet erscheinen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40087477","since":"2007-05-01","amended_by":"BGBl. II Nr. 109/2007"} -->
+
+§ 1a. (1) Von einer nicht übermäßigen Kapitalbindung einer Bauvereinigung gemäß § 7 Abs. 4 Z 3 und Abs. 4b Z 4 WGG im Rahmen von Beteiligungen ist jedenfalls dann auszugehen, wenn diese insgesamt höchstens ein Drittel des Kapitals nicht überschreitet, das im Zeitpunkt der Antragstellung an die Landesregierung (§ 7 Abs. 4 WGG) bzw. der Investitionsentscheidung (§ 7 Abs. 4b WGG) nicht zur Deckung langfristiger Vermögensbestände dient.
+(2) Eine Kapitalbindung gemäß Abs. 1 und 3 umfasst alle möglichen Formen eines Kapitaleinsatzes, insbesondere die unmittelbare Eigenkapitalbereitstellung, die Gewährung von Krediten aller Art sowie Haftungs- oder Patronatserklärungen.
+(3) Unbeschadet der Bestimmungen des Abs. 1 ist im Fall einer Beteiligung von Tochterunternehmen gemäß § 7 Abs. 4 und 4b WGG an Enkelgesellschaften davon auszugehen, dass dem Gebot einer nicht übermäßigen Kapitalbindung einer Bauvereinigung dann entsprochen wird, wenn nicht mehr als insgesamt 50 vH des Eigenkapitals des Tochterunternehmens dafür verwendet wird.
+
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40087478","since":"2007-05-01","amended_by":"BGBl. II Nr. 109/2007"} -->
+
+§ 1b. In den gemäß § 23 Abs. 4d WGG anzustellenden Vergleich sind insbesondere auch die Kosten aufzunehmen, die sich aus der als Erhaltung geltenden Maßnahme eines nachträglichen Einbaues eines Personenaufzuges in normaler Ausstattung gemäß § 14a Abs. 2 Z 7 WGG ergeben würden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40015367","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
 
@@ -49,9 +61,9 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 (3) Die Bauvereinigungen haben ihrer Buchführung den Kontenrahmen gemäß Anlage A und ihrer Abrechnung den Betriebsabrechnungsbogen gemäß Anlage B zugrunde zu legen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40015369","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40087479","since":"2007-05-01","amended_by":"BGBl. II Nr. 109/2007"} -->
 
-§ 6. Rabatte, Skonti und Provisionen, die im Zuge des Abschlusses von Rechtsgeschäften von gemeinnützigen Bauvereinigungen erzielt werden, sind kostenmindernd zu berücksichtigen und dürfen nicht als Ertrag vereinnahmt werden.
+§ 6. Rabatte, Skonti und Provisionen, die im Zuge des Abschlusses von Rechtsgeschäften von gemeinnützigen Bauvereinigungen (auch mit Generalunternehmern) erzielt werden, sind kostenmindernd zu berücksichtigen und dürfen nicht als Ertrag vereinnahmt werden.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40015370","since":"2001-01-01","amended_by":"BGBl. II Nr. 29/2001"} -->
