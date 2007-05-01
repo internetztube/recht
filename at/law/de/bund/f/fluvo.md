@@ -13,13 +13,13 @@ language_status: "official"
 # Fleischuntersuchungsverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40076371","since":"2006-03-14"} -->
+<!-- {"label":"§ 1","id":"NOR40087002","since":"2007-05-01","amended_by":"BGBl. II Nr. 82/2007"} -->
 
-1. Abschnitt
-Allgemeines
-Anwendungsbereich
+**1. Abschnitt**
+**Allgemeines**
+**Anwendungsbereich**
 § 1. (1) Diese Verordnung dient der Durchführung und Ergänzung der Bestimmungen der Verordnung (EG) Nr. 854/2004 vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Untersuchung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004) und Verordnung (EG) Nr. 853/2004 vom 29. April 2004 über spezifische Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABL. Nr. L 226 vom 25. Juni 2004) sowie der diesbezüglichen Durchführungsbestimmungen und Leitlinien der Kommission hinsichtlich der Schlachtung von Rindern, Schafen, Ziegen, Einhufern, Schweinen, Geflügel, Farmwild, Kaninchen, des Erlegens von freilebendem Wild und des Fangens von Fischen sowie hinsichtlich der Kontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben.
-(2) Diese Verordnung gilt nicht für die Untersuchung gemäß §§ 7 bis 10 der Lebensmittel-Direktvermarktungsverordnung, BGBl. II Nr. 108/2006.
+(2) Diese Verordnung gilt nicht für die Untersuchung gemäß §§ 5 bis 8 der Lebensmittel-Direktvermarktungsverordnung, BGBl. II Nr. 108/2006.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40076372","since":"2006-03-14"} -->
@@ -67,11 +67,11 @@ Schlachttieruntersuchung
 (5) Abweichend von Abs. 4 dürfen genussuntaugliche Teile außer in Schlachtbetrieben auch in anderen Betrieben in dem Umfang und zu den Bedingungen entfernt werden, wie dies in der Verordnung (EG) Nr. 999/2001 vom 21. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. Nr. L 147 vom 31. Mai 2001) vorgesehen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40076377","since":"2006-03-14"} -->
+<!-- {"label":"§ 7","id":"NOR40087003","since":"2007-05-01","amended_by":"BGBl. II Nr. 82/2007"} -->
 
 Zeitaufwand zur Fleischuntersuchung
 § 7. (1) Der Zeitaufwand, welcher für die Untersuchung der einzelnen Tierkörper, Nebenprodukte der Schlachtung und Eingeweide zumindest aufzuwenden ist, ergibt sich aus den Tabellen des Anhanges I zu dieser Verordnung.
-(2) Werden bei der Fleischuntersuchung amtliche Fachassistenten oder betriebseigene Hilfskräfte eingesetzt, so darf deren Verhältnis zu den amtlichen Tierärzten das Verhältnis 3:1 nicht überschreiten.
+(2) Werden bei der Fleischuntersuchung amtliche Fachassistenten eingesetzt, so darf deren Verhältnis zu den amtlichen Tierärzten 3:1 nicht überschreiten. Werden auch Tierärzte im Rahmen ihrer Ausbildung zu amtlichen Tierärzten eingesetzt, so darf pro Untersuchungsteam nur ein amtlicher Fachassistent durch maximal zwei Auszubildende ersetzt werden. Davon unberührt ist der Einsatz von betriebseigenen Hilfskräften gemäß Art. 5 Z 6 lit. a der Verordnung (EG) Nr. 854/2004.
 (3) Die maximale Arbeitszeit einer mit der Schlachttier- und Fleischuntersuchung betrauten Person darf inklusive aller Nebentätigkeiten nicht mehr als 8 Stunden täglich betragen. Eine Überschreitung der maximalen Tagesarbeitszeit um eine Stunde ist einmal pro Woche bei Bedarf zulässig.
 (4) Der Landeshauptmann hat unter Beachtung von Abs. 1 bis 3 unter Berücksichtigung der gegebenen Örtlichkeiten, Anlagen und Einrichtungen in Schlachthöfen, in denen mehr als
 1000 Großvieheinheiten Säugetiere oder 150.000 Stück Geflügel jährlich geschlachtet werden, einen Untersuchungsplan festzulegen. Der Betriebsinhaber hat dem hauptverantwortlichen Tierarzt gemäß Abs. 6 alle beabsichtigten Änderungen in der Betriebsanlage oder im Ablauf, welche Einfluss auf die Schlachttier- und Fleischuntersuchung haben, so rechtzeitig bekannt zu geben, dass eine Änderung des Untersuchungsplanes zeitgerecht erfolgen kann.
@@ -172,30 +172,29 @@ Beurteilung nach mikrobiologischen Kriterien
 § 15. Für die Kennzeichnung sind ausschließlich die Farben E 155 Braun HT, E 133 Brillantblau FCF oder E 129 Allurarot AC oder eine entsprechende Mischung von E 133 Brillantblau FCF und E 129 Allurarot AC zu verwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40076386","since":"2006-03-14"} -->
+<!-- {"label":"§ 16","id":"NOR40087005","since":"2007-05-01","amended_by":"BGBl. II Nr. 82/2007"} -->
 
-Brauchbarmachung des Fleisches
+**Brauchbarmachung des Fleisches**
 § 16. (1) Die Brauchbarmachung gemäß § 12 Z 2 hat gemäß Anhang III der Richtlinie 2002/99/EG unter amtlicher Kontrolle zu erfolgen.
-(2) Fleisch von schwachfinnigen Rindern ist unter Kontrolle des amtlichen Tierarztes durch Tiefgefrieren brauchbar zu machen.
-Hierbei sind folgende Bestimmungen einzuhalten:
+(2) Fleisch von schwachfinnigen Rindern, Schweinen, Schafen oder Ziegen ist unter Kontrolle des amtlichen Tierarztes durch Tiefgefrieren brauchbar zu machen. Hierbei sind folgende Bestimmungen einzuhalten:
 - 1. Das Verfahren der Brauchbarmachung darf nur in Gefrieranlagen durchgeführt werden, die über die hiefür notwendigen Einrichtungen verfügen und unter Kontrolle eines amtlichen Tierarztes stehen.
 - 2. Das Aufbewahren des Fleisches hat gesondert und unter amtlichem Verschluss zu erfolgen. Schwachfinniges Fleisch darf nicht gemeinsam mit anderem Fleisch eingefroren und gelagert werden.
-- 3. Das Fleisch ist bei einer Raumtemperatur von nicht höher als -10 Grad C wenigstens 144 Stunden lang aufzubewahren. Die Temperatur ist automatisch zu regeln und durch einen Thermographen laufend zu registrieren. Die Diagramme sind mit Jahr, Monat, Tag sowie Stunde des Beginns und Endes des Tiefgefrierens zu versehen. Sie sind ein Jahr lang aufzubewahren und auf Verlangen der Behörde zur Einsicht vorzulegen. Die Temperatur darf nicht direkt im Kälteluftstrom gemessen werden.
+- 3. Das Fleisch ist bei einer Raumtemperatur von nicht höher als 10 ºC wenigstens 144 Stunden lang aufzubewahren. Die Temperatur ist automatisch zu regeln und durch einen Thermographen laufend zu registrieren. Die Diagramme sind mit Jahr, Monat, Tag sowie Stunde des Beginns und Endes des Tiefgefrierens zu versehen. Sie sind ein Jahr lang aufzubewahren und auf Verlangen der Behörde zur Einsicht vorzulegen. Die Temperatur darf nicht direkt im Kälteluftstrom gemessen werden.
 - 4. Der Gefrierbehandlung können Tierkörperhälften, Tierkörperviertel oder kleinere Teilstücke des Tierkörpers unterzogen werden. Es müssen alle Teilstücke eines schwachfinnigen Rindes der Gefrierbehandlung unterzogen werden. Ausgenommen hievon sind die gemäß § 12 Z 1 für tauglich befundenen Teile oder Organe von schwachfinnigen Tieren.
 - 5. Beim Einfrieren und bei der Gefrierlagerung ist das Fleisch so aufzuhängen, dass es der Kaltluft allseitig zugänglich ist. Teilstücke können auch auf Tabletts oder in Regalen gelagert werden. Die Teilstücke müssen einzeln gelagert und dürfen nicht aufeinander gestapelt werden. Das Fleisch und die Tabletts dürfen nicht mit dem Fußboden in Berührung kommen.
 - 6. Auf den einzelnen Fleischteilen sind Jahr, Monat, Tag und Stunde des Einbringens in den Gefrierraum deutlich und haltbar zu vermerken. Sammelkennzeichnungen sind zulässig, wenn die Gefahr einer Verwechslung ausgeschlossen ist.
 - 7. Wird das Fleisch vor der Gefrierbehandlung entbeint, so ist es in Schutzhüllen zu füllen, die aus einem Material bestehen, das Wärme nicht isoliert und das Füllgut dicht umgibt.
 - 8. Die Dicke der Packstücke darf 50 cm nicht übersteigen. Die vom Fleisch befreiten Knochen sind entweder der gleichen Gefrierbehandlung wie das Fleisch zu unterziehen oder als genussuntauglich zu erklären und unschädlich zu beseitigen. Auf den einzufrierenden Packstücken sind Jahr, Monat, Tag und Stunde des Einbringens in den Gefrierraum deutlich und haltbar zu vermerken. Die Packstücke müssen so gelagert werden, dass sie der Kaltluft allseitig zugänglich sind. Packstücke dürfen nicht aufeinander gestapelt werden. Schwachfinniges Rindfleisch darf nur in einem Raum entbeint werden, in dem nicht gleichzeitig auch anderes Fleisch zerteilt wird.
-- 9. Beim Tiefgefrieren bei Temperaturen von nicht wärmer als –18 Grad C verkürzt sich die Aufbewahrungsdauer auf 72 Stunden. Eine weitere Verkürzung dieser Aufbewahrungsdauer ist nicht zulässig.
+- 9. Beim Tiefgefrieren bei Temperaturen von nicht wärmer als –18 ºC verkürzt sich die Aufbewahrungsdauer auf 72 Stunden. Eine weitere Verkürzung dieser Aufbewahrungsdauer ist nicht zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40076387","since":"2006-03-14"} -->
+<!-- {"label":"§ 17","id":"NOR40087006","since":"2007-05-01","amended_by":"BGBl. II Nr. 82/2007"} -->
 
 Verwertung von genussuntauglichem Fleisch und Schlachtabfällen
 § 17. (1) Genussuntaugliches Fleisch und tierische Nebenprodukte, die nicht für den menschlichen Verzehr vorgesehen sind, sind vom Verfügungsberechtigten oder auf dessen Veranlassung unter Einhaltung der Bestimmungen des Tiermaterialiengesetzes, BGBl. I Nr. 141/2003, und der Verordnung (EG) Nr. 1774/2002 vom 3. Oktober 2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr. L 273 vom 10. Oktober 2002) zu beseitigen beziehungsweise zu verwenden.
 (2) Werden Schlachtkörper, Nebenprodukte der Schlachtung oder Eingeweide als genussuntauglich beurteilt, so hat das Fleischuntersuchungsorgan die jeweiligen Mengen in die Aufzeichnungen gemäß § 8 einzutragen. Hierbei hat eine Mengenaufstellung nach Kategorien im Sinne der Verordnung (EG) Nr. 1774/2002 zu erfolgen.
 (3) Der amtliche Tierarzt hat die ordnungsgemäße Beseitigung der Abfälle durch stichprobenweise Überprüfung der Übernahmsbestätigungen und der Begleitscheine zu kontrollieren.
-(4) Die als genussuntauglich befundenen Schlachtkörper, Nebenprodukte der Schlachtung oder Eingeweide sowie die Schlachtabfälle sind bis zur Abholung in gekennzeichneten geeigneten Behältern unter Verschluss kühl zu verwahren. Ganze, als genussuntauglich gekennzeichnete Tierkörper, dürfen auch in anderer Weise - jedenfalls aber abgesondert von Lebensmitteln und unter Verschluss - verwahrt werden. Die Stoffe sind nach Kategorien im Sinne der Verordnung (EG) Nr. 1774/2002 voneinander getrennt zu sammeln, zu lagern und unschädlich zu beseitigen.
+(4) Die als genussuntauglich befundenen Schlachtkörper, Nebenprodukte der Schlachtung oder Eingeweide, die Schlachtabfälle sowie die zwar tauglichen aber nicht für den menschlichen Verzehr bestimmten Teile sind bis zur Abholung in gekennzeichneten geeigneten Behältern unter Verschluss kühl zu verwahren. Ganze, als genussuntauglich gekennzeichnete Tierkörper, dürfen auch in anderer Weise - jedenfalls aber abgesondert von Lebensmitteln und unter Verschluss - verwahrt werden. Die Stoffe sind nach Kategorien im Sinne der Verordnung (EG) Nr. 1774/2002 voneinander getrennt zu sammeln, zu lagern und unschädlich zu beseitigen.
 (5) Der befugte Abnehmer hat jede erfolgte Übernahme schriftlich zu bestätigen. Diese Übernahmsbestätigungen sind vom abgebenden Betrieb mindestens bis zum Ablauf des folgenden Kalenderjahres aufzubewahren und der Behörde auf Verlangen zur Einsicht vorzulegen. Enthält das abzuliefernde Material Tierseuchenerreger oder auf den Menschen übertragbare Erreger, so hat der amtliche Tierarzt nachweislich (zum Beispiel durch Kennzeichnung des betreffenden Behältnisses mit einem Warnhinweis) auf diesen Umstand aufmerksam zu machen.
 
 ## § 18
