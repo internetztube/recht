@@ -31,7 +31,7 @@ language_status: "official"
 (2) Dieses Bundesgesetz dient ferner der Umsetzung und Durchführung von Rechtsakten der Europäischen Gemeinschaft, die den Geltungsbereich dieses Gesetzes betreffen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40080924","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40087574","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 Begriffsbestimmungen
 § 3. Für dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
@@ -58,8 +58,8 @@ Als Lebensmittelzusatzstoffe gelten nicht:
   - d) Gegenstände, die bestimmungsgemäß äußerlich mit dem menschlichen Körper oder den Schleimhäuten in Berührung kommen zu dem ausschließlichen oder überwiegenden Zweck der Körperhygiene, sofern sie nicht kosmetische Mittel oder Medizinprodukte sind;
   - e) Spielzeug für Kinder bis zum vollendeten 14. Lebensjahr.
 - 8. Kosmetische Mittel: Stoffe oder Zubereitungen, die dazu bestimmt sind, äußerlich mit den verschiedenen Teilen des menschlichen Körpers (Haut, Behaarungssystem, Nägel, Lippen und intime Regionen) oder mit den Zähnen und den Schleimhäuten der Mundhöhle in Berührung zu kommen, und zwar zu dem ausschließlichen oder überwiegenden Zweck, diese zu reinigen, zu parfümieren, ihr Aussehen zu verändern oder den Körpergeruch zu beeinflussen oder um sie zu schützen oder in gutem Zustand zu halten.
-- 9. Inverkehrbringen: Inverkehrbringen gemäß Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
-Davon abweichend ist als Inverkehrbringen bei auf Grund des Lebensmittelgesetzes 1975 - LMG 1975, BGBl. Nr. 86/1975, erlassenen Verordnungen das Gewinnen, Herstellen, Behandeln, Einführen, Lagern, Verpacken, Bezeichnen, Feilhalten, Ankündigen, Werben, Verkaufen, jedes sonstige Überlassen und das Verwenden für andere zu verstehen, sofern es zu Erwerbszwecken oder für Zwecke der Gemeinschaftsversorgung geschieht. Bei Beurteilung einer Ware ist jedoch auch zu berücksichtigen, ob sich ihre etwaige den lebensmittelrechtlichen Vorschriften gemäß Z 13 nicht entsprechende Beschaffenheit bloß aus der Besonderheit jener Phase des Inverkehrbringens ergibt, aus der sie stammt. Ein Inverkehrbringen liegt nicht vor, wenn sichergestellt ist, dass die Ware in ihrer den lebensmittelrechtlichen Vorschriften nicht entsprechenden Beschaffenheit nicht zum Verbraucher gelangt. Die Befugnisse der Aufsichtsorgane gemäß §§ 35, 39 und 41 bleiben davon unberührt.
+- 9. Inverkehrbringen: Inverkehrbringen gemäß Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel. Für Wasser für den menschlichen Gebrauch gilt auch die Abgabe zum Zweck der Gemeinschaftsversorgung als Inverkehrbringen, sofern diese nicht im Rahmen des familiären Verbandes erfolgt.
+Davon abweichend ist als Inverkehrbringen bei ursprünglich auf Grund des Lebensmittelgesetzes 1975 – LMG 1975, BGBl. Nr. 86, erlassenen Verordnungen das Gewinnen, Herstellen, Behandeln, Einführen, Lagern, Verpacken, Bezeichnen, Feilhalten, Ankündigen, Werben, Verkaufen, jedes sonstige Überlassen und das Verwenden für andere zu verstehen, sofern es zu Erwerbszwecken oder für Zwecke der Gemeinschaftsversorgung geschieht. Bei Beurteilung einer Ware ist jedoch auch zu berücksichtigen, ob sich ihre etwaige den lebensmittelrechtlichen Vorschriften gemäß Z 13 nicht entsprechende Beschaffenheit bloß aus der Besonderheit jener Phase des Inverkehrbringens ergibt, aus der sie stammt. Ein Inverkehrbringen liegt nicht vor, wenn sichergestellt ist, dass die Ware in ihrer den lebensmittelrechtlichen Vorschriften nicht entsprechenden Beschaffenheit nicht zum Verbraucher gelangt. Die Befugnisse der Aufsichtsorgane gemäß §§ 35, 39 und 41 bleiben davon unberührt.
 - 10. Unternehmen: Lebensmittelunternehmen gemäß Art. 3 Z 2 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 2 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
 Als Lebensmittelunternehmen gelten auch Unternehmen, die Wasser für den menschlichen Gebrauch bereitstellen.
 - 11. Unternehmer: Lebensmittelunternehmer gemäß Art. 3 Z 3 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 3 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
@@ -67,10 +67,11 @@ Als Lebensmittelunternehmer gelten auch Unternehmer, die Wasser für den menschl
 - 12. Betrieb: jede Einheit eines Unternehmens.
 - 13. Lebensmittelrechtliche Vorschriften: Vorschriften dieses Bundesgesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen sowie die im Rahmen dieses Bundesgesetzes zu vollziehenden unmittelbar anwendbaren Rechtsakte der Europäischen Gemeinschaft und zu kontrollierenden Rechtsvorschriften.
 - 14. Waren: Lebensmittel, Wasser für den menschlichen Gebrauch, Gebrauchsgegenstände und kosmetische Mittel.
-- 15. Amtlicher Tierarzt: der bestellte, in einem Dienstverhältnis zu einer Gebietskörperschaft stehende Tierarzt gemäß § 24 Abs. 3 und der beauftragte freiberuflich tätige Tierarzt gemäß § 24 Abs. 4. 16. Amtlicher Fachassistent: eine Person gemäß § 24 Abs. 5,
+- 15. Amtlicher Tierarzt: der bestellte, in einem Dienstverhältnis zu einer Gebietskörperschaft stehende Tierarzt gemäß § 24 Abs. 3 und der beauftragte freiberuflich tätige Tierarzt gemäß § 24 Abs. 4.
+- 16. Amtlicher Fachassistent: eine Person gemäß § 24 Abs. 5,
 - 17. Agentur: die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH gemäß § 7 des Gesundheits- und Ernährungssicherheitsgesetzes - GESG, BGBl. I Nr. 63/2002.
-- 18. Untersuchungsanstalt der Länder: eine Untersuchungsanstalt gemäß § 72. 19. Schlachten: das Töten eines Tieres durch Blutentzug und
-nachfolgendes Ausweiden zum Zweck der Fleischgewinnung.
+- 18. Untersuchungsanstalt der Länder: eine Untersuchungsanstalt gemäß § 72.
+- 19. Schlachten: das Töten eines Tieres durch Blutentzug und nachfolgendes Ausweiden zum Zweck der Fleischgewinnung.
 - 20. Notschlachtung: Schlachtung eines Tieres auf Grund eines Unfalls.
 Im Übrigen gelten die in den unmittelbar anwendbaren, den Geltungsbereich dieses Gesetzes betreffenden, Rechtsakten der Europäischen Gemeinschaft angeführten Definitionen.
 
@@ -272,13 +273,13 @@ in Verkehr zu bringen.
 sicherzustellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40074117","since":"2006-01-21"} -->
+<!-- {"label":"§ 23","id":"NOR40087576","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-7. Abschnitt
-Gebühren
-Entrichtung von Gebühren für Antragsverfahren und Meldungen
-§ 23. (1) Wird die Bundesministerin für Gesundheit und Frauen auf Grund dieses Bundesgesetzes auf Antrag oder im Rahmen einer Meldung tätig, so hat derjenige, der diese behördlichen Tätigkeiten in Anspruch nimmt, nach Maßgabe einer Gebührentarifverordnung, die von der Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen ist, Gebühren nach kostendeckenden Tarifen zu entrichten.
-(2) Für die Erstbewertung im Rahmen von Antragsverfahren gemäß § 4 Abs. 4 ist vom Antragsteller eine Gebühr nach Maßgabe eines Tarifs gemäß § 66 an die Agentur zu entrichten.
+**7. Abschnitt**
+**Gebühren**
+**Entrichtung von Gebühren für Antragsverfahren und Meldungen**
+§23. (1) Wird die Bundesministerin für Gesundheit und Frauen auf Grund dieses Bundesgesetzes auf Antrag oder im Rahmen einer Meldung tätig, so hat derjenige, der diese behördlichen Tätigkeiten in Anspruch nimmt, nach Maßgabe einer Gebührentarifverordnung, die von der Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen ist, Gebühren nach kostendeckenden Tarifen zu entrichten. Die Kosten für die Bewertung durch die Agentur sind direkt an diese zu entrichten.
+(2) Für die Erstbewertung im Rahmen von Antragsverfahren gemäß §4 Abs.4 ist vom Antragsteller eine Gebühr nach Maßgabe eines Tarifs gemäß §66 an die Agentur zu entrichten.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40080932","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
@@ -345,15 +346,15 @@ Allgemeines
 - 2. mit Ablauf des Jahres, in dem der amtliche Tierarzt oder der amtliche Fachassistent das 68. Lebensjahr vollendet hat.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40080934","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 29","id":"NOR40087577","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Aus -und Weiterbildung
-§ 29. (1) Die Bundesministerin für Gesundheit und Frauen hat mit Verordnung nähere Vorschriften über die Aus -und Weiterbildung von Organen nach § 24 Abs. 3 bis 6 zu erlassen. Die Verordnung hat unter Berücksichtigung des Anhangs II Kapitel I der Verordnung (EG) Nr. 882/2004 die Voraussetzungen für die Zulassung zur Ausbildung, Art und Umfang der Aus -und Weiterbildung sowie Umfang der Prüfungsfächer und der Prüfungskommission festzulegen, wobei hinsichtlich der Ausbildung von amtlichen Tierärzten und amtlichen Fachassistenten auf die Bestimmungen des Anhangs I Abschnitt III Kapitel IV der Verordnung (EG) Nr. 854/2004 Bedacht zu nehmen ist. Die Bundesministerin für Gesundheit und Frauen kann dabei für bestimmte Organe den Umfang der Aus -und Weiterbildung einschränken, um
+**Aus -und Weiterbildung**
+§29. (1) Die Bundesministerin für Gesundheit und Frauen hat mit Verordnung nähere Vorschriften über die Aus -und Weiterbildung von Organen nach §24 Abs.3 bis 6 zu erlassen. Die Verordnung hat unter Berücksichtigung des Anhangs II Kapitel I der Verordnung (EG) Nr.882/2004 die Voraussetzungen für die Zulassung zur Ausbildung, Art und Umfang der Aus -und Weiterbildung sowie Umfang der Prüfungsfächer und der Prüfungskommission festzulegen, wobei hinsichtlich der Ausbildung von amtlichen Tierärzten und amtlichen Fachassistenten auf die Bestimmungen des Anhangs I Abschnitt III Kapitel IV der Verordnung (EG) Nr.854/2004 Bedacht zu nehmen ist. Die Bundesministerin für Gesundheit und Frauen kann dabei für bestimmte Organe den Umfang der Aus -und Weiterbildung einschränken, um
 - 1. dem spezifischen Aufgabenbereich von amtlichen Tierärzten sowie amtlichen Fachassistenten oder
 - 2. einer nachgewiesenen spezifischen Aus -und Weiterbildung Rechnung zu tragen.
-(2) Die beauftragten amtlichen Tierärzte gemäß § 24 Abs. 4 und beauftragten amtlichen Fachassistenten
+(2) Die beauftragten amtlichen Tierärzte gemäß §24 Abs.4 und beauftragten amtlichen Fachassistenten
 - 1. sind verpflichtet, sich beruflich weiterzubilden und sich mit dem letzten Stand der einschlägigen Vorschriften vertraut zu machen, und
-- 2. haben vom Landeshauptmann vorgesehene Lehrgänge zu besuchen und jährlich den Nachweis darüber dem Landeshauptmann vorzulegen.
+- 2. haben vom Landeshauptmann vorgesehene Weiterbildungsveranstaltungen zu besuchen und jährlich den Nachweis darüber dem Landeshauptmann vorzulegen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40074125","since":"2007-01-01"} -->
@@ -531,24 +532,24 @@ Beschlagnahme
 (4) Die Bundesministerin für Gesundheit und Frauen kann durch Verordnung nähere Vorschriften für die Gestaltung der Berichte gemäß Abs.2 erlassen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40080941","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 45","id":"NOR40087578","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Kontrolle nach den Verordnungen (EG) Nr. 509/2006 und 510/2006
-§ 45. (1) Die Kontrolle der Einhaltung der Produktspezifikation nach Art. 15 der Verordnung (EG) Nr. 509/2006 und Art. 11 der Verordnung (EG) Nr. 510/2006 wird von nach Abs. 4 für die Produktspezifikation zugelassenen Kontrollstellen durchgeführt.
-(2) Jede Vereinigung gemäß Art. 2 Abs. 1 lit. d der Verordnung (EG) Nr. 509/2006 und Art. 5 Abs. 1 der Verordnung (EG) Nr. 510/2006, die einen Antrag auf Eintragung gestellt hat, hat dem Bundesministerium für Gesundheit und Frauen vor der Vermarktung des Agrarerzeugnisses oder Lebensmittels eine Kontrollstelle namhaft zu machen, die die Einhaltung der Produktspezifikation kontrolliert. Änderungen der Kontrollstelle sind dem Bundesministerium für Gesundheit und Frauen unverzüglich mitzuteilen.
-(3) Jeder Unternehmer, der Erzeugnisse in Verbindung mit geschützten Angaben, Bezeichnungen oder Namen nach den Verordnungen gemäß Abs. 1 herstellt, ist verpflichtet, seine Tätigkeit der Kontrolle gemäß Abs. 1 zu unterstellen und dies dem Landeshauptmann zu melden.
+**Kontrolle nach den Verordnungen (EG) Nr.509/2006 und 510/2006**
+§45. (1) Die Kontrolle der Einhaltung der Produktspezifikation nach Art.15 der Verordnung (EG) Nr.509/2006 und Art.11 der Verordnung (EG) Nr.510/2006 wird von nach Abs.4 für die Produktspezifikation zugelassenen Kontrollstellen durchgeführt.
+(2) Jede Vereinigung gemäß Art.2 Abs.1 lit.d der Verordnung (EG) Nr.509/2006 und Art.5 Abs.1 der Verordnung (EG) Nr.510/2006, die einen Antrag auf Eintragung gestellt hat, hat dem Bundesministerium für Gesundheit und Frauen vor der Vermarktung des Agrarerzeugnisses oder Lebensmittels eine Kontrollstelle namhaft zu machen, die die Einhaltung der Produktspezifikation kontrolliert. Änderungen der Kontrollstelle sind dem Bundesministerium für Gesundheit und Frauen unverzüglich mitzuteilen.
+(3) Jeder Unternehmer, der Erzeugnisse in Verbindung mit geschützten Angaben, Bezeichnungen oder Namen nach den Verordnungen gemäß Abs.1 herstellt, ist verpflichtet, seine Tätigkeit der Kontrolle gemäß Abs.1 zu unterstellen und dies dem Landeshauptmann zu melden.
 (4) Die Zulassung als Kontrollstelle hat auf Grund eines schriftlichen Antrages an den Landeshauptmann unter Nachweis der folgenden Voraussetzungen mit Bescheid zu erfolgen:
-- 1. Akkreditierung gemäß § 17 des Akkreditierungsgesetzes - AkkG, BGBl. Nr. 468/1992, oder bei einer Kontrollstelle mit Sitz in einem anderen Mitglied- oder Vertragsstaat der EU oder EWR -Staat eine dieser gleichzuhaltende Akkreditierung,
-- 2. Einhaltung der Bedingungen gemäß Art. 5 Abs. 2 der Verordnung (EG) Nr. 882/2004 und der Mindestanforderungen und Verfahren für die Kontrolle in Bezug auf das Agrarerzeugnis oder Lebensmittel.
-Die Zulassung kann bis zum Nachweis der Voraussetzung nach Z 1 längstens auf zwei Jahre befristet erteilt werden. Die Zulassung wird für das gesamte Bundesgebiet erteilt.
+- 1. Akkreditierung gemäß §17 des Akkreditierungsgesetzes - AkkG, BGBl. Nr.468/1992, oder bei einer Kontrollstelle mit Sitz in einem anderen Mitglied- oder Vertragsstaat der EU oder EWR -Staat eine dieser gleichzuhaltende Akkreditierung,
+- 2. Einhaltung der Bedingungen gemäß Art.5 Abs.2 der Verordnung (EG) Nr.882/2004 und der Mindestanforderungen und Verfahren für die Kontrolle in Bezug auf das Agrarerzeugnis oder Lebensmittel.
+Die Zulassung kann bis zum Nachweis der Voraussetzung nach Z1 längstens auf zwei Jahre befristet erteilt werden. Die Zulassung wird für das gesamte Bundesgebiet erteilt.
 (5) Der Landeshauptmann hat die Tätigkeit der Kontrollstellen regelmäßig zu überprüfen. Er kann Anordnungen zur Behebung von Mängeln treffen. Den Anordnungen und Weisungen des Landeshauptmannes ist Folge zu leisten. Über jede Kontrolle ist ein Bericht zu erstellen.
-(6) Der Landeshauptmann hat einen Bescheid gemäß Abs. 3 zurückzunehmen, wenn die Voraussetzungen für dessen Erteilung weggefallen sind oder die Kontrollstelle ihrer Kontrollaufgabe nicht mehr oder in nicht ausreichendem Maße nachkommt.
-(7) Über Berufungen gegen Bescheide gemäß Abs. 6 entscheidet die Bundesministerin für Gesundheit und Frauen.
-(8) Der Kontrollstelle stehen die Befugnisse und Pflichten zu, die nach § 35 mit Ausnahme des Abs. 7 den Aufsichtsorganen zukommen. Stellt die Kontrollstelle fest, dass ein mit einer geschützten Bezeichnung versehenes Agrarerzeugnis oder Lebensmittel österreichischer Herkunft oder dass ein Agrarerzeugnis oder Lebensmittel, für das eine auf Antrag einer Vereinigung ausgestellte Anerkennung als traditionelle Spezialität vorliegt, die Anforderungen der Produktspezifikation nicht erfüllt, ist gemäß EN 45011 vorzugehen. Die Kontrollstelle hat von ihr wahrgenommene Verstöße gegen die in Abs. 1 genannten Rechtsvorschriften und nicht vorschriftsmäßig geduldete oder unterstützte Kontrollen unverzüglich dem Landeshauptmann, in dessen Bundesland die Vereinigung ihren und der Unternehmer seinen Geschäftssitz haben, mitzuteilen.
-(9) Die Kontrollstellen übermitteln dem Landeshauptmann einen Tätigkeitsbericht über das abgelaufene Jahr bis zum 1. März des Folgejahres. Die Bundesministerin für Gesundheit und Frauen kann mit Erlass Form und Umfang des Tätigkeitsberichtes festlegen.
-(10) Die Kontrollstelle hat jede wesentliche Änderung der für die Zulassung maßgeblichen Umstände dem Landeshauptmann unverzüglich schriftlich anzuzeigen. Diese Mitteilungen sind von den Gebühren im Sinne des Gebührengesetzes 1957 befreit.
-(11) Die Kontrollstelle hat jede wesentliche Änderung der für die Zulassung maßgeblichen Umstände dem Landeshauptmann unverzüglich schriftlich anzuzeigen. Diese Mitteilungen sind von den Gebühren im Sinne des Gebührengesetzes 1957 befreit.
-(12) Die Kosten der nach den Verordnungen gemäß Abs. 1 vorgesehenen Kontrollen sind von den Verwendern der eingetragenen Angaben und Bezeichnungen zu tragen.
+(6) Der Landeshauptmann hat einen Bescheid gemäß Abs.3 zurückzunehmen, wenn die Voraussetzungen für dessen Erteilung weggefallen sind oder die Kontrollstelle ihrer Kontrollaufgabe nicht mehr oder in nicht ausreichendem Maße nachkommt.
+(7) Über Berufungen gegen Bescheide gemäß Abs.6 entscheidet die Bundesministerin für Gesundheit und Frauen.
+(8) Der Kontrollstelle stehen die Befugnisse und Pflichten zu, die nach §35 mit Ausnahme des Abs.7 den Aufsichtsorganen zukommen. Stellt die Kontrollstelle fest, dass ein mit einer geschützten Bezeichnung versehenes Agrarerzeugnis oder Lebensmittel österreichischer Herkunft oder dass ein Agrarerzeugnis oder Lebensmittel, für das eine auf Antrag einer Vereinigung ausgestellte Anerkennung als traditionelle Spezialität vorliegt, die Anforderungen der Produktspezifikation nicht erfüllt, ist gemäß EN 45011 vorzugehen. Die Kontrollstelle hat von ihr wahrgenommene Verstöße gegen die in Abs.1 genannten Rechtsvorschriften und nicht vorschriftsmäßig geduldete oder unterstützte Kontrollen unverzüglich dem Landeshauptmann, in dessen Bundesland die Vereinigung ihren und der Unternehmer seinen Geschäftssitz haben, mitzuteilen.
+(9) Die Kontrollstellen übermitteln dem Landeshauptmann einen Tätigkeitsbericht über das abgelaufene Jahr bis zum 1.März des Folgejahres. Die Bundesministerin für Gesundheit und Frauen kann mit Erlass Form und Umfang des Tätigkeitsberichtes festlegen.
+(10) Die Kontrollstelle hat jede wesentliche Änderung der für die Zulassung maßgeblichen Umstände dem Landeshauptmann unverzüglich schriftlich anzuzeigen. Diese Mitteilungen sind von den Gebühren im Sinne des Gebührengesetzes1957 befreit.
+(11) (Anm.: aufgehoben durch BGBl.I Nr.24/2007)
+(12) (Anm.: aufgehoben durch BGBl.I Nr.24/2007)
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40074141","since":"2006-01-21"} -->
@@ -736,10 +737,10 @@ zu entrichten haben.
 (3) Die Kosten für die Untersuchung und Begutachtung im Rahmen der in Abs. 1 genannten Kontrolltätigkeit sind gemäß dem Gebührentarif (§ 66) der betreffenden Untersuchungsstelle gemäß §§ 65 oder 72 durch den Unternehmer zu ersetzen. Die Kosten können im Verwaltungsweg eingebracht werden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40074158","since":"2006-01-21"} -->
+<!-- {"label":"§ 62","id":"NOR40087581","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Zulassung von Kontrollstellen
-§ 62. (1) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung der Landeshauptmänner mit Verordnung die Höhe von Verwaltungsabgaben für die Zulassung von Kontrollstellen gemäß § 45 Abs. 3 im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
+**Zulassung von Kontrollstellen**
+§62. (1) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung der Landeshauptmänner mit Verordnung die Höhe von Verwaltungsabgaben für die Zulassung von Kontrollstellen gemäß §45 Abs.4 im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
 (2) Die Verwaltungsabgaben sind von der in der Sache in erster Instanz zuständigen Behörde einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde zu tragen hat.
 
 ## § 63
@@ -905,13 +906,13 @@ bedarf hiezu einer Bewilligung der Bundesministerin für Gesundheit und Frauen.
 (2) Die Geschäftsordnung der Codexkommission gilt sinngemäß.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40074176","since":"2006-01-21"} -->
+<!-- {"label":"§ 80","id":"NOR40087584","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-FAO/WHO Codex Alimentarius – Kommission (WECO)
-§ 80. (1) Die Bundesministerin für Gesundheit und Frauen hat zu ihrer Beratung in Fragen des FAO/WHO Codex Alimentarius eine Kommission (WECO) zu bestellen. Der Vorsitzende der WECO und sein Stellvertreter sind aus den Reihen der Mitglieder der Codexkommission zu bestellen.
+**FAO/WHO Codex Alimentarius – Kommission (WECO)**
+§80. (1) Die Bundesministerin für Gesundheit und Frauen hat zu ihrer Beratung in Fragen des FAO/WHO Codex Alimentarius eine Kommission (WECO) zu bestellen. Der Vorsitzende der WECO und sein Stellvertreter sind aus den Reihen der Mitglieder der Codexkommission zu bestellen.
 (2) Der WECO haben als Mitglieder anzugehören:
 - a) zwei Vertreter des Bundesministeriums für Gesundheit und Frauen
-- b) ein Vertreter der Bundesministerien für soziale Sicherheit, Generationen und Konsumentenschutz,
+- b) ein Vertreter des Bundesministeriums für Soziales und Konsumentenschutz
 - c) ein Vertreter des Bundesministeriums für Wirtschaft und Arbeit,
 - d) ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
 - e) ein Vertreter der Bundesarbeitskammer,
@@ -920,7 +921,7 @@ FAO/WHO Codex Alimentarius – Kommission (WECO)
 - h) ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
 - i) ein fachkundiger Bediensteter der Agentur oder der Untersuchungsanstalten der Länder,
 - j) Vertreter der einschlägigen Fachgebiete.
-(3) Die in Abs. 2 aufgezählten Mitglieder der WECO werden auf die Dauer von fünf Jahren bestellt. Für jedes unter Abs. 2 lit. a bis i genannte Mitglied ist ein Ersatzmitglied zu bestellen. Die Unterlassung eines Vorschlages hindert nicht die Konstituierung der WECO.
+(3) Die in Abs.2 aufgezählten Mitglieder der WECO werden auf die Dauer von fünf Jahren bestellt. Für jedes unter Abs.2 lit.a bis i genannte Mitglied ist ein Ersatzmitglied zu bestellen. Die Unterlassung eines Vorschlages hindert nicht die Konstituierung der WECO.
 (4) Die WECO kann zur Bearbeitung bestimmter Sachgebiete fallweise Sachverständige mit beratender Stimme beiziehen.
 (5) Die WECO hat sich eine Geschäftsordnung zu geben, die der Genehmigung der Bundesministerin für Gesundheit und Frauen bedarf.
 
@@ -1066,7 +1067,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 94. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40080950","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 95","id":"NOR40087585","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 5. Hauptstück
 Schlussbestimmungen
@@ -1102,6 +1103,8 @@ In-Kraft-Treten und Außer-Kraft-Treten
 (10) Mit In-Kraft-Treten dieses Bundesgesetzes tritt § 4 der Gebührentarifverordnung, BGBl. 189/1989, außer Kraft.
 (11) Bescheide gemäß § 9 Abs. 3 LMG 1975 treten mit Erlassung von diesen Gegenstand regelnden Rechtsakten der Europäischen Gemeinschaft außer Kraft.
 (12) Die §§ 58 bis 64 LMG 1975 sind auf strafbare Handlungen, die vor dem In-Kraft-Treten dieses Bundesgesetzes begangen worden sind, weiter anzuwenden.
+(13) § 8 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, tritt mit 1. Jänner 2008 in Kraft.
+(14) § 61 Abs. 1, 4 und 5 sowie § 67 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. Jänner 2009 in Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
@@ -1180,34 +1183,35 @@ In-Kraft-Treten und Außer-Kraft-Treten
 § 106. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40074204","since":"2006-01-21"} -->
+<!-- {"label":"§ 107","id":"NOR40087586","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Umsetzungshinweis
-§ 107. Dieses Bundesgesetz dient der Umsetzung folgender Rechtsakte der Europäischen Gemeinschaft:
-- 1. Richtlinie 76/768/EWG vom 27. Juli 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über kosmetische Mittel (ABl. Nr. L 262 vom 27. September 1976),
-- 2. Richtlinie 89/107/EWG vom 21. Dezember 1988 zur Angleichnung der Rechtsvorschriften der Mitgliedstaaten über Zusatzstoffe, die in Lebensmitteln verwendet werden dürfen (ABl. Nr. L 40 vom 11. Februar 1989),
-- 3. Richtlinie 89/398/EWG vom 3. Mai 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Lebensmittel, die für eine besondere Ernährung bestimmt sind (ABl. Nr. L 186 vom 30. Juni 1989),
-- 4. Richtlinie 89/662/EWG vom 11. Dezember 1989 zur Regelung der veterinärrechtlichen Kontrollen im innergemeinschaftlichen Handel im Hinblick auf den gemeinsamen Binnenmarkt (ABl. Nr. L 395 vom 30. Dezember 1989),
-- 5. Richtlinie 96/23/EG vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinie 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. Nr. L 125 vom 23. Mai 1996),
-- 6. Richtlinie 97/78/EG vom 18. Dezember 1997 zur Festlegung von Grundregeln für die Veterinärkontrollen von aus Drittländern in die Gemeinschaft eingeführten Erzeugnissen (ABl. L 24 vom 30.01.1998),
-- 7. Richtlinie 98/83/EG vom 3. November 1998 über die Qualität von Wasser für den menschlichen Gebrauch (ABl. Nr. L 330 vom 5. Dezember 1998),
-- 8. Richtlinie 2000/13/EG vom 20. März 2000 zur Angleichnung der Rechtsvorschriften der Mitgliedstaaten über die Etikettierung und Aufmachung von Lebensmitteln sowie die Werbung hierfür (ABl. Nr. L 109 vom 6. Mai 2000),
-- 9. Richtlinie 2002/46/EG vom 10. Juni 2002 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Nahrungsergänzungsmittel (ABl. Nr. L 183 vom 12. Juli 2002),
-- 10. Richtlinie 2004/41/EG vom 21. April 2004 zur Aufhebung bestimmter Richtlinien über Lebensmittelhygiene und Hygienevorschriften für die Herstellung und das Inverkehrbringen von bestimmten, zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs sowie zur Änderung der Richtlinien 89/662/EWG und 92/118/EWG und der Entscheidung 95/408/EG (ABl. Nr. L 157 vom 30. April 2004, berichtigt durch ABl. Nr. L 195 vom 2. Juni 2004).
+**Umsetzungshinweis**
+§107. Dieses Bundesgesetz dient der Umsetzung folgender Rechtsakte der Europäischen Gemeinschaft:
+- 1. Richtlinie 76/768/EWG vom 27.Juli 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über kosmetische Mittel (ABl. Nr.L262 vom 27.September 1976),
+- 2. Richtlinie 89/107/EWG vom 21.Dezember 1988 zur Angleichnung der Rechtsvorschriften der Mitgliedstaaten über Zusatzstoffe, die in Lebensmitteln verwendet werden dürfen (ABl. Nr.L40 vom 11.Februar 1989),
+- 3. Richtlinie 89/398/EWG vom 3.Mai 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Lebensmittel, die für eine besondere Ernährung bestimmt sind (ABl. Nr.L186 vom 30.Juni 1989),
+- 4. Richtlinie 89/662/EWG vom 11.Dezember 1989 zur Regelung der veterinärrechtlichen Kontrollen im innergemeinschaftlichen Handel im Hinblick auf den gemeinsamen Binnenmarkt (ABl. Nr.L395 vom 30.Dezember 1989),
+- 5. Richtlinie 96/23/EG vom 29.April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinie 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. Nr.L125 vom 23.Mai 1996),
+- 6. Richtlinie 97/78/EG vom 18.Dezember 1997 zur Festlegung von Grundregeln für die Veterinärkontrollen von aus Drittländern in die Gemeinschaft eingeführten Erzeugnissen (ABl. L 24 vom 30.01.1998),
+- 7. Richtlinie 98/83/EG vom 3.November 1998 über die Qualität von Wasser für den menschlichen Gebrauch (ABl. Nr.L330 vom 5.Dezember 1998),
+- 8. Richtlinie 2000/13/EG vom 20.März 2000 zur Angleichnung der Rechtsvorschriften der Mitgliedstaaten über die Etikettierung und Aufmachung von Lebensmitteln sowie die Werbung hierfür (ABl. Nr.L109 vom 6.Mai 2000),
+- 9. Richtlinie 2002/46/EG vom 10.Juni 2002 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Nahrungsergänzungsmittel (ABl. Nr.L183 vom 12.Juli 2002),
+- 10. Richtlinie 2004/41/EG vom 21.April 2004 zur Aufhebung bestimmter Richtlinien über Lebensmittelhygiene und Hygienevorschriften für die Herstellung und das Inverkehrbringen von bestimmten, zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs sowie zur Änderung der Richtlinien 89/662/EWG und 92/118/EWG und der Entscheidung 95/408/EG (ABl. Nr.L157 vom 30.April 2004, berichtigt durch ABl. Nr.L195 vom 2.Juni 2004),
+- 11. Richtlinie 2006/141/EG über Säuglingsanfangsnahrung und Folgenahrung und zur Änderung der Richtlinie 1999/21/EG (ABl. Nr.L401 vom 30.Dezember 2006).
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40074205","since":"2006-01-21"} -->
+<!-- {"label":"§ 108","id":"NOR40087587","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Vollziehung
-§ 108. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. die Bundesministerin für Gesundheit und Frauen hinsichtlich des § 6 Abs. 2 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit;
-- 2. die Bundesministerin für Gesundheit und Frauen hinsichtlich der §§ 11, 13 Abs. 2, 14 und 15 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
-- 3. der Bundesminister für Landesverteidigung hinsichtlich des § 26;
-- 4. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hinsichtlich des § 30 Abs. 1, soweit diese Bestimmung die Zuständigkeit des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft berührt;
-- 5. die Bundesministerin für Inneres hinsichtlich des § 35 Abs. 6;
-- 6. die Bundesministerin für Gesundheit und Frauen hinsichtlich der §§ 8 Abs. 3, 23 Abs. 1, 46 Abs. 2, 47 Abs. 2, 61 Abs. 1, 62 Abs. 1, 63, 64 Abs. 4 und 66 im Einvernehmen mit dem Bundesminister für Finanzen;
-- 7. der Bundesminister für Finanzen hinsichtlich der §§ 45 Abs. 11 und 64 Abs. 2 und 3 sowie hinsichtlich der §§ 30 und 46 Abs. 3, soweit diese Bestimmungen die Zuständigkeit des Bundesministers für Finanzen berühren;
-- 8. die Bundesministerin für Justiz hinsichtlich der §§ 71 Abs. 2 und 81 bis 89;
+**Vollziehung**
+§108. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. die Bundesministerin für Gesundheit und Frauen hinsichtlich des §6 Abs.2 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit;
+- 2. die Bundesministerin für Gesundheit und Frauen hinsichtlich der §§11, 13 Abs.2, 14 und 15 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 3. der Bundesminister für Landesverteidigung hinsichtlich des §26;
+- 4. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hinsichtlich des §30 Abs.1, soweit diese Bestimmung die Zuständigkeit des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft berührt;
+- 5. die Bundesministerin für Inneres hinsichtlich des §35 Abs.6;
+- 6. die Bundesministerin für Gesundheit und Frauen hinsichtlich der §§8 Abs.3, 23 Abs.1, 46 Abs.2, 47 Abs.2, 61 Abs.1, 62 Abs.1, 63, 64 Abs.4 und 66 im Einvernehmen mit dem Bundesminister für Finanzen;
+- 7. der Bundesminister für Finanzen hinsichtlich der §§45 Abs.10 und 64 Abs.2 und 3 sowie hinsichtlich der §§30 und 46 Abs.3, soweit diese Bestimmungen die Zuständigkeit des Bundesministers für Finanzen berühren;
+- 8. die Bundesministerin für Justiz hinsichtlich der §§71 Abs.2 und 81 bis 89;
 - 9. hinsichtlich aller übrigen Bestimmungen die Bundesministerin für Gesundheit und Frauen.
 
 ## Anl. 1
