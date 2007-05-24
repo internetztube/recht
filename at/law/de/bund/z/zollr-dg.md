@@ -1227,7 +1227,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (2) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40078597","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 120","id":"NOR40087565","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1246,6 +1246,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (1l) § 97 Abs. 1, § 105 und § 108 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 treten mit 1. März 2005 in Kraft.
 (1m) § 4 Abs. 2 Z 1 und Z 18, § 10 Abs. 3 und 4, § 11 Abs. 6, § 99 Abs. 1 und § 100 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2005 treten mit 1. Juli 2005 in Kraft. Abfertigungen außerhalb des Amtsplatzes nach Maßgabe des § 11 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 659/1994 können bis zum Ablauf des 31. März 2006 auf Antrag bewilligt und durchgeführt werden mit der Maßgabe, dass die Kostenpflicht im Sinne des § 99 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/1998 gegeben ist. § 59 und § 77 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2005 treten mit jenem Zeitpunkt in Kraft, zu dem die Vorschriften gemäß Art. 3 Abs. 4 der Verordnung (EG) Nr. 2286/2003 der Kommission verbindlich anzuwenden sind.
 (1n) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 tritt mit 1. Jänner 2007 in Kraft. Die §§ 17b Abs. 1 und 2 und 17c Abs. 1 und 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. August 2006, § 17b Abs. 3 und 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 15. Juni 2007 in Kraft.
+(1o) § 9 Abs. 1a, § 11 Abs. 1, 2 und 9, § 20 Abs. 2 Z 3, § 23 Abs. 2a, § 29 Abs. 4, § 31 Abs. 1, § 34, § 55 Abs. 4, § 85c Abs. 8 und § 99 Abs. 1 Z 3 (Anm.: richtig: Z 4) in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. Juli 2007 in Kraft. § 11 Abs. 3 wird mit Ablauf des 30. Juni 2007 aufgehoben.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
