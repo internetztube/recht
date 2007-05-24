@@ -623,7 +623,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40065351","since":"2005-07-05","amended_by":"BGBl. I Nr. 57/2005"} -->
+<!-- {"label":"§ 53","id":"NOR40087636","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -640,3 +640,4 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 - 2. § 11 Abs. 3 Z 5 tritt mit 27. März 2002 in Kraft. Zugleich tritt § 11 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2002 außer Kraft.
 - 3. § 13 Abs. 4 bis 6, § 43 Abs. 3 und § 46 Abs. 3 treten mit 21. August 2003 in Kraft.
 (11) § 24 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2005 tritt mit 1. Juli 2005 in Kraft.
+(12) Die Abschnittsüberschriften, § 6 Abs. 2d dritter Satz, § 35 Abs. 1 erster Satz sowie die Überschriften zu § 49 und zu § 50 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. Jänner 2007 in Kraft. Gleichzeitig treten § 28 Z 3 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2005 und die Abschnittsüberschriften vor § 50 und § 51 außer Kraft.
