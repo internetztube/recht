@@ -665,14 +665,14 @@ gewährleisten, auf Ansuchen fördern.
 (2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40059685","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 39g","id":"NOR40087571","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2005 und 2006 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen Euro zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
+§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2007 und 2008 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
 
 ## § 39h
-<!-- {"label":"§ 39h","id":"NOR40059686","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 39h","id":"NOR40087572","since":"2007-05-24"} -->
 
-§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2005 und 2006 je ein Betrag von 14 535 000 Euro zu zahlen.
+§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2007 und 2008 je ein Betrag von 14 535 000 € zu zahlen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
@@ -1081,11 +1081,12 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40085665","since":"2006-12-29","amended_by":"BGBl. I Nr. 168/2006"} -->
+<!-- {"label":"§ 55","id":"NOR40087573","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
 (3) § 3 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2006 tritt mit 1. Juli 2006 in Kraft.
+(4) Die §§ 39g und 39h in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit dem der Kundmachung des Budgetbegleitgesetzes 2007 folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
