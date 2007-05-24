@@ -230,6 +230,12 @@ Bundesmittel
 (7) Werden Tätigkeiten im Auftrag des Eigentümers von der Agentur wahrgenommen, die über das jährlich festgelegte Arbeitsprogramm gemäß § 8a Abs. 1 hinausgehen, so sind die damit verbundenen Aufwendungen durch das jeweils übertragende bzw. beauftragende Bundesministerium zu tragen.
 (8) Im Jahre 2009, jedoch längstens bis zum 30. Juni des genannten Jahres, ist die wirtschaftliche Entwicklung der Agentur anhand geeigneter von der Agentur vorzulegender Unterlagen zu überprüfen. Entsprechend dem Ergebnis der Bewertung der wirtschaftlichen Entwicklung, die durch den Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzunehmen ist, hat erforderlichenfalls eine Kürzung oder Erhöhung der Basiszuwendung zu erfolgen.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40087603","since":"2007-05-24","amended_by":"BGBl. I Nr. 25/2007"} -->
+
+**Weitere Mittel der Agentur**
+§12a. Der Bundesminister für Gesundheit, Familie und Jugend kann mit Verordnung für jede im Inland in Verkehr gebrachte Handelspackung einer Arzneispezialität eine vom Bundesamt für Sicherheit im Gesundheitswesen einzuhebende Abgabe, zweckgebunden für die Aufgaben der Agentur nach §§6a und 8 Abs.2 Z13 bis 15, festlegen, soweit dies aufgrund von besonderen Bedürfnissen der Pharmakovigilanz oder der Marküberwachung zur Sicherstellung einer umfassenden Arzneimittelüberwachung notwendig ist. Diese Abgabe ist von den Zulassungsinhabern der jeweiligen Arzneispezialitäten zu leisten. In einer solchen Verordnung hat der Bundesminister die Höhe der Abgabe und das Verfahren zu ihrer Einhebung festzulegen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40081034","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
 
@@ -355,11 +361,11 @@ Schlussbestimmungen
 (22) § 6a Abs. 1, 4 und 8, § 8 Abs. 2 Z 4, 6 und 7, § 8 Abs. 3 Z 2, § 8a, § 12, § 13 Abs. 3a und § 20 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2006 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40081036","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40087604","since":"2007-05-24","amended_by":"BGBl. I Nr. 25/2007"} -->
 
-Vollzugsklausel
-§ 20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs. 2 bis 5 nicht anderes bestimmen, der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar hinsichtlich des § 7 Abs. 2 zweiter Satz, Abs. 4 und Abs. 5 zweiter Satz im Einvernehmen mit dem Bundesminister für Finanzen.
-(2) Mit der Vollziehung der §§ 6a - hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft -, 8 Abs. 2 Z 1 bis 7 und Z 13 bis 15, 8 Abs. 8, 8a Abs. 2 und 3, 10 Abs. 2 zweiter Satz, 10 Abs. 3 Z 1, 11 Abs. 2, 3, 5a und 6, 13 Abs. 1 Z 2, Abs. 1a, Abs. 2a, Abs. 7a und Abs. 8a, 13 Abs. 14 zweiter Satz, 18 Abs. 1 und 1a und 19 Abs. 19 und 20 dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Frauen betraut.
-(3) Mit der Vollziehung der §§ 6 - hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen -, 8 Abs. 2 Z 8 bis 12, 10 Abs. 2 dritter Satz, 10 Abs. 3 Z 2, 11 Abs. 4, 5 und 7, 13 Abs. 1 Z 1, 13 Abs. 2, 13 Abs. 3, 13 Abs. 4, 13 Abs. 5, 13 Abs. 6, 13 Abs. 8, 13 Abs. 9, 13 Abs. 10, 13 Abs. 11, 13 Abs. 14 erster Satz, 18 Abs. 2 und 19 Abs. 2 dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-(4) Mit der Vollziehung der §§ 12, 13 Abs. 13, 14 Abs. 1 dritter Satz, 14 Abs. 2 dritter Satz und 15 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Gesundheit und Frauen betraut.
-(5) Mit der Vollziehung des § 10 Abs. 3 Z 3 ist der Bundesminister für Finanzen betraut.
+**Vollzugsklausel**
+§20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs.2 bis 5 nicht anderes bestimmen, der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar hinsichtlich des §7 Abs.2 zweiter Satz, Abs.4 und Abs.5 zweiter Satz im Einvernehmen mit dem Bundesminister für Finanzen.
+(2) Mit der Vollziehung der §§6a - hinsichtlich des Abs.4 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft -, 8 Abs.2 Z1 bis 7 und Z13 bis 15, 8 Abs.8, 8a Abs.2 und 3, 10 Abs.2 zweiter Satz, 10 Abs.3 Z1, 11 Abs.2, 3, 5a und 6, §12a, 13 Abs.1 Z2, Abs.1a, Abs.2a, Abs.7a und Abs.8a, 13 Abs.14 zweiter Satz, 18 Abs.1 und 1a und 19 Abs.19 und 20 dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Frauen betraut.
+(3) Mit der Vollziehung der §§6 - hinsichtlich des Abs.4 im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen -, 8 Abs.2 Z8 bis 12, 10 Abs.2 dritter Satz, 10 Abs.3 Z2, 11 Abs.4, 5 und 7, 13 Abs.1 Z1, 13 Abs.2, 13 Abs.3, 13 Abs.4, 13 Abs.5, 13 Abs.6, 13 Abs.8, 13 Abs.9, 13 Abs.10, 13 Abs.11, 13 Abs.14 erster Satz, 18 Abs.2 und 19 Abs.2 dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+(4) Mit der Vollziehung der §§12, 13 Abs.13, 14 Abs.1 dritter Satz, 14 Abs.2 dritter Satz und 15 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Gesundheit und Frauen betraut.
+(5) Mit der Vollziehung des §10 Abs.3 Z3 ist der Bundesminister für Finanzen betraut.
