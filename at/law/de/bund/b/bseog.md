@@ -63,6 +63,15 @@ language_status: "official"
 § 4. (1) Die erste Geschäftsführung, welche nach der Errichtung der Gesellschaft bestellt wird, hat innerhalb von sechs Monaten ab Bestellung ein Unternehmenskonzept auszuarbeiten und dem Aufsichtsrat zur Genehmigung vorzulegen. Das Konzept hat insbesondere die von der Gesellschaft angestrebten Unternehmensziele, die von ihr verfolgten Strategien, die der Gesellschaft zugrundeliegende Organisation einschließlich der Pläne für den Personal- und Sachmitteleinsatz und Investitionsvorhaben zu enthalten.
 (2) Die Geschäftsführung der Gesellschaft hat weiters für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten durch die Unternehmensleitung nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanz-Controllings gewährleistet und dieses System solange aufrecht zu erhalten, als ein Geschäftsanteil an der Gesellschaft im Eigentum des Bundes steht.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40087619","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+**Bundeshaftung und Bundeszuschüsse**
+§ 5. (1) Für die Befriedigung der bezugsrechtlichen Ansprüche der Bediensteten gemäß § 12 hat der Bund wie ein Ausfallsbürge (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich zum Tag der Gesamtrechtsnachfolge gemäß § 1 Abs. 2 aus der für die genannten Bediensteten maßgeblich gewesenen besoldungsrechtlichen Stellung unter Berücksichtigung ihrer Verwendung zu diesem Zeitpunkt ergibt, zuzüglich der nach diesem Zeitpunkt zurückgelegten Dienstzeit, der vorgesehenen regelmäßigen Vorrückungen und allgemeinen Gehaltserhöhungen.
+(2) Der Bund finanziert entsprechend dem Bedarf Investitionen der Gesellschaft zur Erweiterung und Verbesserung der den Sportanlagen angeschlossenen Unterkünfte und Einrichtungen der Verpflegung im Gesamtausmaß von 55 Millionen Schilling innerhalb der ersten drei Jahre ab der Gesamtrechtsnachfolge gemäß § 1 Abs. 2.
+(3) Der Bund finanziert entsprechend dem Bedarf Investitionen der Gesellschaft, die unter Berücksichtigung der internationalen Entwicklung des Sportwesens der Erhaltung, Erweiterung und Verbesserung der den Bundessporteinrichtungen gemäß § 1 Abs. 2 angeschlossenen Sportanlagen im Sinne des § 1 Abs. 3 Z 4 und Abs. 4 des Bundes-Sportförderungsgesetzes 2005 – BSFG, BGBl. I Nr. 143, dienen.
+(4) Die Finanzierung gemäß Abs. 3 erfolgt nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12127980","since":"1998-08-21"} -->
 
@@ -184,6 +193,12 @@ language_status: "official"
 **Außerkrafttreten von Bestimmungen**
 § 20. § 2 Abs. 4 Z 2, § 4 und §§ 6 bis 8 treten außer Kraft, wenn kein Geschäftsanteil an der Gesellschaft mehr im Eigentum des Bundes steht.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40087622","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+**In-Kraft-Treten, Übergangsbestimmungen**
+§ 20a. Es treten mit 1. März 2007 § 7 Abs. 2 und § 21 Z 4 und mit 1. Jänner 2008 § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007 in Kraft. Für den Zeitraum vom 1. August 2007 bis 31. Dezember 2007 hat der Bund der „Bundessporteinrichtungen Gesellschaft mbH“ zusätzlich zum Zuschuss gemäß § 10 Abs. 1 in der Fassung BGBl. I Nr. 149/1998 einen Zuschuss in der Höhe von 80 000 Euro zu leisten.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40087623","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
@@ -197,15 +212,6 @@ language_status: "official"
 - 6. hinsichtlich der §§ 15 und 19 der jeweils zuständige Bundesminister;
 - 7. hinsichtlich des § 3 Abs. 3 die Bundesregierung;
 - 8. im übrigen der Bundeskanzler.
-
-## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12127979","since":"1998-08-21"} -->
-
-**Bundeshaftung und Bundeszuschüsse**
-§ 5. (1) Für die Befriedigung der bezugsrechtlichen Ansprüche der Bediensteten gemäß § 12 hat der Bund wie ein Ausfallsbürge (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich zum Tag der Gesamtrechtsnachfolge gemäß § 1 Abs. 2 aus der für die genannten Bediensteten maßgeblich gewesenen besoldungsrechtlichen Stellung unter Berücksichtigung ihrer Verwendung zu diesem Zeitpunkt ergibt, zuzüglich der nach diesem Zeitpunkt zurückgelegten Dienstzeit, der vorgesehenen regelmäßigen Vorrückungen und allgemeinen Gehaltserhöhungen.
-(2) Der Bund finanziert entsprechend dem Bedarf Investitionen der Gesellschaft zur Erweiterung und Verbesserung der den Sportanlagen angeschlossenen Unterkünfte und Einrichtungen der Verpflegung im Gesamtausmaß von 55 Millionen Schilling innerhalb der ersten drei Jahre ab der Gesamtrechtsnachfolge gemäß § 1 Abs. 2.
-(3) Der Bund finanziert entsprechend dem Bedarf Investitionen der Gesellschaft, die unter Berücksichtigung der internationalen Entwicklung des Sportwesens der Erhaltung, Erweiterung und Verbesserung der den Bundessporteinrichtungen gemäß § 1 Abs. 2 angeschlossenen Sportanlagen im Sinne der §§ 11 bis 13 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, dienen.
-(4) Die Finanzierung gemäß Abs. 3 erfolgt nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR12127984","since":"1998-08-21"} -->
