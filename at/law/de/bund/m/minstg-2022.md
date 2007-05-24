@@ -895,6 +895,12 @@ zu erstatten oder zu vergüten.
 (6) Betriebe, in denen ausschließlich Mineralöl der im § 2 Abs. 8 Z 5 oder 6 bezeichneten Art hergestellt, gelagert oder verwendet wird, gelten bis zum Ablauf eines Jahres nach dem im Abs. 1 genannten Zeitpunkt als Steuerlager im Sinne dieses Bundesgesetzes, wenn ihre Eröffnung oder ihr Betrieb dem Zollamt, in dessen Bereich sich der Betrieb befindet, bis zu dem im Abs. 1 genannten Zeitpunkt schriftlich unter Angabe der Lage des Betriebes angezeigt wurde.
 (7) Durch das Bundesgesetz BGBl. I Nr. 180/2004 wird die Richtlinie 2003/96/EG ABl. Nr. L 283 vom 31.10.2003 S. 51 in österreichisches Recht umgesetzt.
 
+## § 64i
+<!-- {"label":"§ 64i","id":"NOR40087538","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+§ 64i. (1) § 3 Abs. 1 Z 1 bis 4, Z 6 und 7, Abs. 2, § 4 Abs. 1 Z 1, § 7 Abs. 1, § 7a Abs. 3, § 8 Abs. 1, § 24 Abs. 1 und § 26 Abs. 3 Z 1 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. Juli 2007 in Kraft.
+(2) § 3 Abs. 1 Z 1 bis 4, Z 6 und 7, Abs. 2, § 4 Abs. 1 Z 1, § 7 Abs. 1, § 7a Abs. 3 und § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Juli 2007 entstanden ist.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
 

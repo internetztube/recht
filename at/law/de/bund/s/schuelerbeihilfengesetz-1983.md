@@ -68,23 +68,23 @@ ist sie bei der Anwendung dieses Bundesgesetzes so zu behandeln, als ob das Öff
 (4) Schüler, die nur wegen mangelnder Kenntnis der Unterrichtssprache (§3 Abs.1 lit.b des Schulunterrichtsgesetzes, BGBl. Nr.472/1986, oder gleichartige Bestimmung) oder wegen Zulassung zur Ablegung einer Einstufungsprüfung (§3 Abs.6 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§29 Abs.5 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) als außerordentliche Schüler aufgenommen wurden, sind ordentlichen Schülern gleichgestellt. Ferner sind jene außerordentlichen Schüler ordentlichen Schülern gleichgestellt, die alle Pflichtgegenstände besuchen, ausgenommen jene, deren Besuch in Folge einer Behinderung ausgeschlossen ist, sofern die besuchten Pflichtgegenstände beurteilt werden und das Ausmaß dieser Pflichtgegenstände die in Abs.1 angeführte Mindestzahl an Wochen- bzw. Unterrichtsstunden erreicht.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12128488","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40087588","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Voraussetzungen**
-§2. (1) Voraussetzung für die Gewährung von Schulbeihilfen und Heimbeihilfen (einschließlich Fahrtkostenbeihilfen) ist außer den in §1a, sowie den §§9, 11 und 11a genannten Bedingungen, dass der Schüler
+§ 2. (1) Voraussetzung für die Gewährung von Schulbeihilfen und Heimbeihilfen (einschließlich Fahrtkostenbeihilfen) ist außer den in § 1a, sowie den §§ 9, 11 und 11a genannten Bedingungen, dass der Schüler
 - 1. bedürftig ist,
 - 2. zumindest einen günstigen Schulerfolg nachweist,
 - 3. die gleiche Schulstufe noch nicht besucht hat und
-- 4. den Schulbesuch, für den Schülerbeihilfe beantragt wird, vor Vollendung des 30. Lebensjahres begonnen hat; diese Altersgrenze erhöht sich für Selbsterhalter im Sinne des §12 Abs.2 Z2 und 3
+- 4. den Schulbesuch, für den Schülerbeihilfe beantragt wird, vor Vollendung des 30. Lebensjahres begonnen hat; diese Altersgrenze erhöht sich für Selbsterhalter im Sinne des § 12 Abs. 2 Z 2 und 3
   - a) um ein weiteres Jahr für jedes volle Jahr, in dem sie sich länger als vier Jahre zur Gänze selbst erhalten haben, sowie
   - b) um die Hälfte der Zeit, die sie Kinder auf Grund einer gesetzlichen Verpflichtung bis zum vollendeten zweiten Lebensjahr gepflegt und erzogen haben,
 höchstens jedoch um insgesamt fünf Jahre.
 (2) Der günstige Schulerfolg ist nicht nachzuweisen, wenn der Schüler eine Schulstufe freiwillig, wegen Nichtablegung einer Nachtragsprüfung oder wegen Nichtbestehens einer Nachtragsprüfung wiederholt oder der günstige Schulerfolg nicht erreicht wurde, weil die für die Gewährung einer Nachtragsprüfung vorgesehenen Gründe vorlagen. Im letzteren Falle hat die zur Entscheidung in erster Instanz zuständige Behörde ein Gutachten der Lehrerkonferenz einzuholen.
 (3) Blinde und gehörlose Schüler und Schüler, die hochgradig seh- bzw. hörbehindert sind, sodaß ihre Behinderung bezüglich der schulischen Leistungsfähigkeit den Auswirkungen der Blindheit bzw. Gehörlosigkeit nahekommt, haben den günstigen Schulerfolg nicht nachzuweisen, sofern sie keine einschlägige Sonderform besuchen.
-(4) Die freiwillige Wiederholung einer Schulstufe (§27 Abs.2 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) und die Wiederholung einer Schulstufe wegen Nichtantritts zu einer vorgesehenen Nachtragsprüfung (§20 Abs.3 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen Nichtbestehens einer Nachtragsprüfung steht der Gewährung von Schülerbeihilfen nicht entgegen.
+(4) Die freiwillige Wiederholung einer Schulstufe (§ 27 Abs. 2 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) und die Wiederholung einer Schulstufe wegen Nichtantritts zu einer vorgesehenen Nachtragsprüfung (§ 20 Abs. 3 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen Nichtbestehens einer Nachtragsprüfung steht der Gewährung von Schülerbeihilfen nicht entgegen.
 (5) Der Besuch der 5. Klasse einer allgemeinbildenden höheren Schule oder der 1. Klasse/des I. Jahrganges einer mittleren Schule oder höheren Schule gilt nicht als Wiederholung der 9. Schulstufe, wenn im unmittelbar vorangehenden Schuljahr
 - 1. eine Übergangsstufe oder die Polytechnische Schule erfolgreich besucht wurde, oder
-- 2. eine mittlere oder höhere Schule deshalb besucht wurde, weil der Schüler trotz Erfüllung der Aufnahmsvoraussetzungen wegen Platzmangel nicht aufgenommen werden konnte und während diesem Schuljahr keine Beihilfe nach diesem Bundesgesetz bezogen wurde.
+- 2. eine mittlere oder höhere Schule deshalb besucht wurde, weil der Schüler trotz Erfüllung der Aufnahmsvoraussetzungen wegen Platzmangels nicht aufgenommen werden konnte und während dieses Schuljahres keine Beihilfe nach diesem Bundesgesetz bezogen wurde.
 
 ## Art. 2 § 3
 <!-- {"label":"Art. 2 § 3","id":"NOR40019349","since":"2001-09-01","amended_by":"BGBl. I Nr. 75/2001"} -->
@@ -176,12 +176,12 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (5) Erhält der Schüler eine Leistung auf Grund des Arbeitsmarktförderungsgesetzes oder des Arbeitslosenversicherungsgesetzes1977, so vermindert sich die besondere Schulbeihilfe um jenen Betrag, der sich durch den Abzug der Hälfte der nach Abs.1 bis 1b zustehenden besonderen Schulbeihilfe von den Leistungen auf Grund des Arbeitsmarktförderungsgesetzes oder des Arbeitslosenversicherungsgesetzes1977 für den selben Zeitraum ergibt.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40019353","since":"2001-09-01","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40087592","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Heimbeihilfe**
 §11. (1) Heimbeihilfe gebührt nach Maßgabe dieses Bundesgesetzes für den Besuch einer Polytechnischen Schule oder einer mittleren oder höheren Schule auf der 9. Schulstufe als ordentlicher Schüler sowie für den Besuch einer in §9 Abs.1 genannten Schule als ordentlicher Schüler, wenn der Schulbesuch außerhalb des Wohnortes der Eltern erfolgt, weil
 - 1. dieser Wohnort vom Schulort soweit entfernt ist, daß der tägliche Hin- und Rückweg nicht zumutbar ist und die Aufnahme in eine gleichartige öffentliche Schule, bei der der Hin- und Rückweg zumutbar wäre, nicht möglich war, oder
-- 2. sie eine Höhere Internatsschule (§38 des Schulorganisationsgesetzes) besuchen oder
+2.(Anm.: aufgehoben durch BGBl.I Nr.24/2007)
 - 3. sie auf Grund des §123 des Fortgesetzes1975 in dem mit einer Forstfachschule verbundenen Schülerheim untergebracht sind oder
 - 4. sie wegen des Besuches einer land- oder forstwirtschaftlichen Schule gesetzlich verpflichtet sind, in einem mit der Schule verbundenen Schülerheim zu wohnen.
 An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines Elternteils, bei Vollwaisen der Wohnort sonstiger Unterhaltsverpflichteter und bei Vollwaisen ohne Unterhaltsverpflichteten der eigener gewöhnliche Wohnort.
@@ -245,14 +245,14 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (11) (Anm.: aufgehoben durch BGBl. Nr.640/1994)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40019356","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40087596","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Zuständigkeit**
 §13. Zuständig ist in Beihilfenangelegenheiten von Schülern
-- 1. an Zentrallehranstalten (§3 Abs.4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr.240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Bildung, Wissenschaft und Kultur;
-- 2. an den nicht unter Z1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Bildung, Wissenschaft und Kultur;
-- 3. an den Schulen für den medizinisch-technischen Fachdienst in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für soziale Sicherheit und Generationen;
-- 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Bildung, Wissenschaft und Kultur.
+- 1. an Zentrallehranstalten (§3 Abs.4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr.240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht, Kunst und Kultur;
+- 2. an den nicht unter Z1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur;
+- 3. an den Schulen für den medizinisch-technischen Fachdienst in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Gesundheit, Familie und Jugend;
+- 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR12128498","since":"1999-04-10","amended_by":"BGBl. I Nr. 54/1999"} -->
@@ -297,13 +297,13 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 (2) Im Falle eines Anspruches auf Erhöhung der Beihilfe gebührt je ein zehntel der erhöhten Beihilfe für jeden auf den Eintritt des maßgeblichen Ereignisses folgenden Monat, wobei Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen sind. Für den betreffenden Zeitraum bereits gewährte Beihilfen gleicher Art sind anzurechnen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12128500","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40087597","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Auszahlung und Ausmaß der Beihilfen**
-§18. (1) Die Beihilfen sind in der für das Schuljahr gebührenden Höhe (an Schulen für Berufstätige für ein Halbjahr im halben Ausmaß der für ein Schuljahr gebührenden Höhe) unverzüglich nach ihrer Zuerkennung zu überweisen.
-(2) Die Beihilfen gemäß §§9, 11 und 11a gebühren bei Ableben des Schülers, Abbruch des einen Beihilfenanspruchs begründenden Schulbesuches sowie bei Wegfall der Voraussetzung des §1a nur bis zum Ablauf jenes Monats, in dem eines der erwähnten Ereignisse eintritt. In gleicher Weise erlischt der Anspruch auf Heimbeihilfe (einschließlich der Fahrtkostenbeihilfe) bei Wegfall der Voraussetzungen des §11 Abs.1. In den angeführten Fällen gebührt für jeden Monat ein Zehntel der für das Schuljahr bzw. an Schulen für Berufstätige für jeden Monat ein Fünftel der für das Halbjahr zugestandenen Beihilfe gemäß §§9, 11 und 11a.
-(3) Die Beihilfen gemäß §§9, 11 und 11a gebühren im vollen Ausmaß bzw. gemäß Abs.2 in dem dort genannten Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember bzw. an Schulen für Berufstätige bis zum Ende des auf den Beginn des Halbjahres folgenden Dezember oder Mai eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate.
-(4) Die besondere Schulbeihilfe gemäß §10 ist möglichst in dem Monat auszuzahlen, für den sie gebührt.
+§ 18. (1) Die Beihilfen sind in der für das Schuljahr gebührenden Höhe (an Schulen für Berufstätige für ein Halbjahr im halben Ausmaß der für ein Schuljahr gebührenden Höhe) unverzüglich nach ihrer Zuerkennung zu überweisen.
+(2) Die Beihilfen gemäß §§ 9, 11 und 11a gebühren bei Ableben des Schülers, Abbruch des einen Beihilfenanspruchs begründenden Schulbesuches sowie bei Wegfall der Voraussetzung des § 1a nur bis zum Ablauf jenes Monats, in dem eines der erwähnten Ereignisse eintritt. In gleicher Weise erlischt der Anspruch auf Heimbeihilfe (einschließlich der Fahrtkostenbeihilfe) bei Wegfall der Voraussetzungen des § 11 Abs. 1. In den angeführten Fällen gebührt für jeden Monat ein Zehntel der für das Schuljahr bzw. an Schulen für Berufstätige für jeden Monat ein Fünftel der für das Halbjahr zugestandenen Beihilfe gemäß §§ 9, 11 und 11a.
+(3) Die Beihilfen gemäß §§ 9, 11 und 11a gebühren im vollen Ausmaß bzw. gemäß Abs. 2 in dem dort genannten Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember bzw. an Schulen für Berufstätige bis zum Ende des auf den Beginn des Halbjahres folgenden Dezember oder Mai eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate.
+(4) Die besondere Schulbeihilfe gemäß § 10 ist möglichst in dem Monat auszuzahlen, ab dem sie gebührt.
 (5) Die einem minderjährigen Schüler gebührenden Beihilfen sind dem Erziehungsberechtigten auszuzahlen, zu dessen Haushalt der Schüler gehört; mit der schriftlichen Zustimmung dieses Erziehungsberechtigten sind sie dem Schüler selbst oder der natürlichen oder juristischen Person auszuzahlen, bei der der Schüler wohnt.
 
 ## Art. 2 § 19
@@ -375,16 +375,16 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004, S 77, in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004, S. 35.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR40019361","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40087599","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 §25. Mit der Vollziehung sind betraut:
 - 1. des §1 Abs.2 und des §21 Abs.6 erster Satz der Bundesminister für Justiz,
 - 2. des §15 Abs.5, des §21 Abs.6 zweiter Satz und des §22 der Bundesminister für Finanzen,
-- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst der Bundesminister für soziale Sicherheit und Generationen und
-- 4. im übrigen der Bundesminister für Bildung, Wissenschaft und Kultur.
+- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst der Bundesminister für Gesundheit, Familie und Jugend und
+- 4. im übrigen der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40074718","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40087600","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 §26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 (2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
@@ -403,6 +403,10 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 3. §16 Abs.3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (8) §15 Abs.1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (9) §1a Z2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.20/2006 tritt mit 1.Jänner 2006 in Kraft.
+(10) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Budgetbegleitgesetzes2007, BGBl.I Nr.24, treten wie folgt in Kraft bzw. außer Kraft:
+- 1. §2 Abs.5, §13, §18 Abs.4 sowie §25 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. §4 Abs.4, §9 Abs.1a, §10 Abs.1a, §11 Abs.2, §11a Abs.1, §12 Abs.2 bis 10 sowie §20a treten mit 1.September 2007 in Kraft,
+- 3. §11 Abs.1 Z2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
