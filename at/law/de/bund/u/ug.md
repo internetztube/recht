@@ -221,7 +221,7 @@ durchzuführen.
 (9) Der Aufwand für von der Bundesministerin oder vom Bundesminister veranlasste Evaluierungen ist vom Bund zu tragen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40033909","since":"2002-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40087601","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **3. Unterabschnitt**
 **Gebarung und Rechnungswesen**
@@ -232,6 +232,7 @@ durchzuführen.
 (4) Die Begründung von Verbindlichkeiten, die über die laufende Geschäftstätigkeit der Universität hinausgehen, bedarf der Zustimmung des Universitätsrats. Dieser kann das Rektorat ermächtigen, Verbindlichkeiten bis zu einer bestimmten Höhe ohne seine vorherige Zustimmung einzugehen.
 (5) Für Verbindlichkeiten der Universitäten trifft den Bund keine Haftung, sofern gesetzlich nicht anderes bestimmt ist.
 (6) Die Gebarung der Universitäten unterliegt der Prüfung durch den Rechnungshof.
+(7) Die Universitäten unterliegen dem Beteiligungs- und Finanzcontrolling gemäß § 15b des Bundeshaushaltsgesetzes – BHG, BGBl. Nr. 213/1986.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40033910","since":"2002-10-01"} -->
@@ -347,7 +348,7 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 (15) Das Rektorat, die Vorsitzende oder der Vorsitzende des Senats, die oder der Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen und die oder der Vorsitzende der Hochschülerschaft an der betreffenden Universität haben das Recht, in den Sitzungen des Universitätsrats zu Tagesordnungspunkten angehört zu werden, die ihren Aufgabenbereich betreffen. Die Vorsitzenden der Betriebsräte sind zu allen Sitzungen des Universitätsrats einzuladen und sind im Rahmen der ihnen nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, zukommenden Aufgaben anzuhören.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40033916","since":"2002-10-01"} -->
+<!-- {"label":"§ 22","id":"NOR40087602","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Rektorat**
 § 22. (1) Das Rektorat leitet die Universität und vertritt diese nach außen. Es hat alle Aufgaben wahrzunehmen, die durch dieses Bundesgesetz nicht einem anderen Organ zugewiesen sind. Zu seinen Aufgaben zählen insbesondere:
@@ -366,7 +367,8 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 - 13. Einrichtung eines Rechnungs- und Berichtswesens;
 - 14. Budgetzuteilung;
 - 15. Erstellung des jährlichen Leistungsberichts, des Rechnungsabschlusses und der Wissensbilanz;
-- 16. Erlassung von Richtlinien für die Bevollmächtigung von Arbeitnehmerinnen und Arbeitnehmern der Universität gemäß § 28 Abs. 1.
+- 16. Erlassung von Richtlinien für die Bevollmächtigung von Arbeitnehmerinnen und Arbeitnehmern der Universität gemäß § 28 Abs. 1;
+- 17. die Errichtung eines Planungs- und Berichterstattungssystems, das die Erfüllung der Berichterstattungspflichten durch die Universitäten nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanzcontrolling gewährleistet.
 (2) Dem Rektorat unterstehen alle Einrichtungen der Universität. Das Rektorat kann Entscheidungen anderer Organe mit Ausnahme der Beschlüsse des Universitätsrats zurückverweisen, wenn diese Entscheidungen nach Auffassung des Rektorats im Widerspruch zu Gesetzen und Verordnungen einschließlich der Satzung stehen. Der Universitätsrat ist in schwerwiegenden Fällen zu informieren.
 (3) Das Rektorat besteht aus der Rektorin oder dem Rektor und bis zu vier Vizerektorinnen oder Vizerektoren. Bei der Zusammensetzung des Rektorats ist sicherzustellen, dass dieses über entsprechende Kompetenzen im Bereich der Wissenschaft sowie Management- und Verwaltungsführungskompetenzen verfügt.
 (4) Die Rektorin oder der Rektor ist Vorsitzende oder Vorsitzender des Rektorats und dessen Sprecherin oder Sprecher.
