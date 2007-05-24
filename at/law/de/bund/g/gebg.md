@@ -442,6 +442,11 @@ Tarifpost
 18 Amtshandlungen nach dem Gesetz vom 23. Mai 1883, RGBl. Nr. 83, über die Evidenzhaltung des Grundsteuerkatasters in der Fassung des Bundesgesetzes, BGBl. Nr. 86/1921
 (Anm.: Aufgehoben durch § 58 Z 3 BG, BGBl. Nr. 306/1968)
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40087680","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+§ 14a. Der Bundesminister für Finanzen wird ermächtigt, zur Abgeltung der Inflation die festen Gebührensätze des § 14 einmal jährlich im Verordnungsweg zu erhöhen. Der Vergleichsstichtag für die erste Inflationsanpassung ist der 31. Dezember 2005. Die Verordnung ist bis spätestens 30. Juni eines jeden Kalenderjahres im Bundesgesetzblatt kundzumachen und gilt für die jeweiligen Gebühren ab 1. Juli des Jahres der Kundmachung.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12051943","since":"1992-12-09","amended_by":"BGBl. Nr. 780/1992"} -->
 
@@ -595,7 +600,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40068110","since":"2005-10-01","amended_by":"BGBl. I Nr. 105/2005"} -->
+<!-- {"label":"§ 33","id":"NOR40087681","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -629,7 +634,7 @@ gewisse Zeit und gegen einen bestimmten Preis erhält, nach dem Wert
 (3) Bei unbestimmter Vertragsdauer sind die wiederkehrenden Leistungen mit dem Dreifachen des Jahreswertes zu bewerten, bei bestimmter Vertragsdauer mit dem dieser Vertragsdauer entsprechend vervielfachten Jahreswert, höchstens jedoch dem Achtzehnfachen des Jahreswertes. Ist die Vertragsdauer bestimmt, aber der Vorbehalt des Rechtes einer früheren Aufkündigung gemacht, so bleibt dieser Vorbehalt für die Gebührenermittlung außer Betracht. Abweichend vom ersten Satz sind bei Bestandverträgen über Gebäude oder Gebäudeteile, die überwiegend Wohnzwecken dienen, einschließlich sonstiger selbständiger Räume und anderer Teile der Liegenschaft (wie Keller- und Dachbodenräume, Abstellplätze und Hausgärten, die typischerweise Wohnräumen zugeordnet sind) die wiederkehrenden Leistungen höchstens mit dem Dreifachen des Jahreswertes anzusetzen.
 (4) Gebührenfrei sind
 - 1. Verträge über die Miete von Wohnräumen bis zu einer Dauer von drei Monaten. Wird ein Mietverhältnis über diesen Zeitraum hinaus fortgesetzt, so wird der Mietvertrag im Zeitpunkt der Fortsetzung gebührenpflichtig und gilt mangels anderer beurkundeter Parteienvereinbarung vertraglich als auf unbestimmte Zeit verlängert;
-- 2. Werknutzungsverträge sowie Patent-, Marken- und Musterlizenzverträge;
+- 2. Urheberrechtliche und leistungsschutzrechtliche Nutzungsverträge sowie Patent-, Marken- und Musterlizenzverträge;
 - 3. Bestandverträge, bei denen der für die Gebührenbemessung maßgebliche Wert 150 Euro nicht übersteigt;
 - 4. Aufforderungsschreiben, mit denen die Entrichtung eines Erhaltungsbeitrages gemäß § 45 MRG begehrt wird.
 (5) 1. Die Hundertsatzgebühr ist vom Bestandgeber, der im Inland einen Wohnsitz, den gewöhnlichen Aufenthalt, seine Geschäftsleitung oder seinen Sitz hat oder eine inländische Betriebsstätte unterhält, selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt zu entrichten, in dessen Amtsbereich der Bestandgeber seinen (Haupt)Wohnsitz, seinen gewöhnlichen Aufenthalt, den Ort der Geschäftsleitung oder seinen Sitz hat oder sich die wirtschaftlich bedeutendste Betriebsstätte befindet.
@@ -843,7 +848,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 - 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk “Gebührenfrei gemäß § 35 Abs. 5 GebG 1957” anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40076241","since":"2006-03-31","amended_by":"BGBl. I Nr. 44/2006"} -->
+<!-- {"label":"§ 37","id":"NOR40087682","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -864,6 +869,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (16) § 35 Abs. 5 tritt mit 1. Juli 2005 in Kraft und ist auf alle Sachverhalte anzuwenden, die nach dem 30. Juni 2005 verwirklicht werden.
 (17) § 14 Tarifpost 2 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2006 tritt gleichzeitig mit dem Bundesgesetz, mit dem das Staatsbürgerschaftsgesetz geändert wird, BGBl. I. Nr. 37/2006, in Kraft und ist auf Sachverhalte anzuwenden, für die die Gebührenschuld ab diesem Zeitpunkt entsteht. § 14 Tarifpost 2 Abs. 1 Z 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 37/2006 ist letztmalig auf Sachverhalte anzuwenden, für die die Gebührenschuld vor dem In-Kraft-Treten des Bundesgesetzes, mit dem das Staatsbürgerschaftsgesetz geändert wird, BGBl. I Nr. 37/2006, entsteht.
 (18) § 14 Tarifpost 9 Abs. 1, Abs. 2 Z 2 und Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2006, treten gleichzeitig mit dem Bundesgesetz, mit dem das Passgesetz geändert wird, BGBl. I Nr. 44/2006, in Kraft und sind auf Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem In-Kraft-Treten des Bundesgesetzes, mit dem das Passgesetz geändert wird, BGBl. I Nr. 44/2006, entsteht. § 14 Tarifpost 9 Abs. 1, Abs. 2 Z 2 und Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 44/2006 sind letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem In-Kraft-Treten des Bundesgesetzes, mit dem das Passgesetz geändert wird, BGBl. I Nr. 44/2006, entsteht.
+(19) § 14 Tarifpost 8 Abs. 1 Z 1 bis 3, Abs. 1a und 1b sowie Abs. 2 Z 2 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, tritt mit 1. Juni 2007 in Kraft und ist auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 31. Mai 2007 entsteht. § 33 Tarifpost 5 Abs. 4 Z 2 in der Fassung des Budgetbegleitgesetzes 2007 ist auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Dezember 2001 entstanden ist. § 14 Tarifpost 8 Abs. 1 Z 1 bis 3 in der Fassung vor dem Budgetbegleitgesetz 2007 ist letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. Juni 2007 entsteht.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
