@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40068126","since":"2005-08-20","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40087569","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -36,7 +36,7 @@ language_status: "official"
 - 8. die Veranlassung von wirtschaftlich sinnvollen Umschuldungsmaßnahmen nach Artikel II § 2 Abs. 1 des Bundesgesetzes über die Regelung finanzieller Beziehungen zwischen dem Bund und der Österreichischen Industrieholding Aktiengesellschaft,
 - 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
 - 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen für sonstige Rechtsträger und Sonderkonten des Bundes nach Aufforderung des Bundesministers für Finanzen.
-(2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Kreditoperationen mit Auswirkungen auf den Bundeshaushalt sowie zum Risikomanagement und zum Finanzcontrolling beim Bund zu äußern. Gemeinden und Gemeindeverbände können sich in Finanzierungsfragen nach Befassung des Bundesministers für Finanzen durch die ÖBFA beraten lassen.
+(2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Kreditoperationen mit Auswirkungen auf den Bundeshaushalt sowie zum Risikomanagement und zum Finanzcontrolling beim Bund zu äußern. Alle anderen Teilsektoren des Sektors Staat gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen 95 (ESVG 95) sowie Rechtsträger, die jeweils im überwiegenden unmittelbaren oder mittelbaren Eigentum dieser Teilsektoren oder des Bundes stehen oder jeweils durch von ihnen bestellte Organe verwaltet oder beaufsichtigt werden, können sich nach Befassung des Bundesministers für Finanzen bei Kreditoperationen, dem Risikomanagement und dem Finanzcontrolling von der ÖBFA beraten lassen.
 (3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Binnenschifffahrtsfondsgesetzes, BGBl. I Nr. 69/2000, zu besorgen.
 (4) Die Österreichische Bundesfinanzierungsagentur hat nach Aufforderung durch den Bundesminister für Finanzen im Namen und für Rechnung des Bundes unter Beachtung der Ziele gemäß § 2 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986,
 - 1. Kreditoperationen für Länder durchzuführen und abzuschließen und ihnen sodann aus diesen Mitteln Darlehen zu gewähren,
@@ -97,9 +97,9 @@ language_status: "official"
 (3) Die ÖBFA hat eine Innenrevision einzurichten und kann sich dabei eines Wirtschaftstreuhänders bedienen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12055937","since":"1997-11-01","amended_by":"BGBl. I Nr. 124/1997"} -->
+<!-- {"label":"§ 9","id":"NOR40087570","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-§ 9. Die ÖBFA ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln, die im Rahmen ihres gesetzlichen Aufgabenbereiches keine Erwerbszwecke verfolgt. Die Durchführung der Aufgaben gemäß § 2 unterliegt nicht den bundesgesetzlich geregelten Abgaben und Gebühren.
+§ 9. Die ÖBFA ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln, die im Rahmen ihres gesetzlichen Aufgabenbereiches keine Erwerbszwecke verfolgt. Die Durchführung der Aufgaben gemäß § 2 und die damit verbundenen Rechtsgeschäfte unterliegen nicht den bundesgesetzlich geregelten Abgaben und Gebühren.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12051477","since":"1992-12-05"} -->
