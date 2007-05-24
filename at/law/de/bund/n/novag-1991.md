@@ -13,14 +13,15 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12057935","since":"1999-07-23","amended_by":"BGBl. I Nr. 122/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40087539","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
-- 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen sowie von Vorführkraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1972) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung oder zur gewerblichen Vermietung.
-- 2. Die gewerbliche Vermietung im Inland von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen und von Vorführkraftfahrzeugen durch einen Unternehmer, ausgenommen die gewerbliche Vermietung von Vorführkraftfahrzeugen an Unternehmer im Sinne der Z 1 und zum Zwecke der gewerblichen Weitervermietung. Der Ort der Vermietung richtet sich nach § 3 Abs. 11 UStG 1972; § 28 Abs. 7 UStG 1994 ist nicht anzuwenden.
-- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, ausgenommen von Vorführkraftfahrzeugen, sofern die Steuerpflicht nicht bereits nach Z 1 oder 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 Abs. 1 erfolgt ist. Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis über die Entrichtung der Normverbrauchsabgabe erbracht.
-- 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 1 Abs. 1 Z 2 lit. a UStG 1972) und die Änderung der begünstigten Nutzung von nach § 3 Z 3 befreiten Kraftfahrzeugen und von Vorführkraftfahrzeugen, weiters der Wegfall der Voraussetzungen für eine Steuerbefreiung nach § 3 Z 4. Inland ist das Bundesgebiet, ausgenommen Zollausschlußgebiete (§ 1 Abs. 2 Zollgesetz 1988).
+- 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1994) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung.
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 24/2007)
+- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, sofern die Steuerpflicht nicht bereits nach Z 1 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 oder § 12a erfolgt ist. Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis über die Entrichtung der Normverbrauchsabgabe erbracht.
+- 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 3 Abs. 2 UStG 1994) und die Änderung der begünstigten Nutzung von nach § 3 Z 3 befreiten Kraftfahrzeugen, weiters der Wegfall der Voraussetzungen für die Steuerbefreiung nach § 3 Z 4.
+Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und Jungholz.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12054297","since":"1995-01-01","amended_by":"BGBl. Nr. 21/1995"} -->
@@ -31,24 +32,33 @@ language_status: "official"
 - 2. Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen (Position 8703 der Kombinierten Nomenklatur).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40062102","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40087540","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Steuerbefreiungen**
 § 3. Von der Normverbrauchsabgabe sind befreit:
-- 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten.
+- 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) des Fahrzeuges.
 - 2. Vorgänge in Bezug auf mehrspurige Kleinkrafträder der Klasse L 2 und in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702) einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterposition 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
-- 3. Vorgänge in Bezug auf Fahrschulkraftfahrzeuge, Miet-, Taxi- und Gästewagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung, für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, Leichenwagen, Einsatzfahrzeuge der Feuerwehren und Begleitfahrzeuge für Sondertransporte. Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, dass der begünstigte Verwendungszweck nachgewiesen wird.
+- 3. Vorgänge in Bezug auf
+  - - Vorführkraftfahrzeuge,
+  - - Fahrschulkraftfahrzeuge,
+  - - Miet-, Taxi- und Gästewagen,
+  - - Kraftfahrzeuge, die zur kurzfristigen Vermietung verwendet werden,
+  - - Kraftfahrzeuge, die für Zwecke der Krankenbeförderung und im Rettungswesen verwendet werden,
+  - - Leichenwagen,
+  - - Einsatzfahrzeuge der Feuerwehren und
+  - - Begleitfahrzeuge für Sondertransporte.
+Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, dass der begünstigte Verwendungszweck nachgewiesen wird.
   - 4. a) Vorgänge in den Fällen des § 1 Z 1 und 2 nach Maßgabe der folgenden Voraussetzungen im Wege der Vergütung: Personen und Einrichtungen, die nach dem Bundesgesetz, BGBl. Nr. 257/1976, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen oder berufskonsularischen Rang stehenden Mitglieder, oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, haben auch Anspruch auf eine Entlastung von der Normverbrauchsabgabe. Hinsichtlich des Verfahrens und der Bedingungen für die Entlastung gelten die Bestimmungen des Bundesgesetzes, BGBl. Nr. 257/1976.
   - b) Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
   - c) Unterliegt die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die Lieferung (§ 1 Z 1) auch nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d UStG 1994 ist sinngemäß anzuwenden. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 IStVG zu erfolgen.
-  - d) Unterläge die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die gewerbliche Vermietung (§ 1 Z 2) nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d UStG 1994 ist sinngemäß anzuwenden. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 IStVG zu erfolgen.
+  - d) (Anm.: aufgehoben durch BGBl. I Nr. 24/2007)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12051112","since":"1991-12-31"} -->
+<!-- {"label":"§ 4","id":"NOR40087541","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Abgabenschuldner**
 § 4. Abgabenschuldner ist
-- 1. in den Fällen der Lieferung (§ 1 Z 1 und 4), der gewerblichen Vermietung (§ 1 Z 2), des Eigenverbrauchs und der Nutzungsänderung (§ 1 Z 4) der Unternehmer, der die Lieferung oder die gewerbliche Vermietung ausführt oder einen der sonstigen Tatbestände des § 1 Z 4 setzt,
+- 1. in den Fällen der Lieferung (§ 1 Z 1 und 4), des Eigenverbrauchs und der Nutzungsänderung (§ 1 Z 4) der Unternehmer, der die Lieferung ausführt oder einen der sonstigen Tatbestände des § 1 Z 4 setzt,
 - 2. im Falle der erstmaligen Zulassung (§ 1 Z 3) derjenige, für den das Kraftfahrzeug zugelassen wird. Wird das Kraftfahrzeug für mehrere Personen zugelassen, so sind diese Gesamtschuldner (§ 6 Abs. 1 BAO).
 
 ## § 5
@@ -76,12 +86,12 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12051115","since":"1991-12-31"} -->
+<!-- {"label":"§ 7","id":"NOR40087542","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Entstehen der Steuerschuld**
 § 7. (1) Die Steuerschuld entsteht
-- 1. im Fall der Lieferung (§ 1 Z 1 und 4), der gewerblichen Vermietung (§ 1 Z 2), des Eigenverbrauches und der Nutzungsänderung (§ 1 Z 4) mit Ablauf des Kalendermonats, in dem die Lieferung ausgeführt worden ist, die gewerbliche Vermietung begonnen hat oder der Eigenverbrauch oder die Nutzungsänderung stattgefunden hat,
-- 2. im Fall der Zulassung nach § 1 Z 3 für einen Unternehmer, der Kraftfahrzeuge gewerblich veräußert oder gewerblich vermietet, mit Ablauf des Kalendermonats dieser Zulassung,
+- 1. im Falle der Lieferung (§ 1 Z 1 und 4), des Eigenverbrauches und der Nutzungsänderung (§ 1 Z 4) mit Ablauf des Kalendermonats, in dem die Lieferung ausgeführt worden ist oder der Eigenverbrauch oder die Nutzungsänderung stattgefunden hat,
+- 2. im Falle der Zulassung nach § 1 Z 3 für einen Unternehmer, der Kraftfahrzeuge gewerblich veräußert, mit Ablauf des Kalendermonats dieser Zulassung,
 - 3. in allen anderen Fällen mit dem Tag der Zulassung.
 (2) Abweichend von Abs. 1 Z 1 haben Unternehmer, die ihre Umsatzsteuer auf Grund der Bestimmungen des Umsatzsteuergesetzes 1972 nach den vereinnahmten Entgelten berechnen (Istbesteuerung), diese Besteuerungsart für Lieferungen auch auf die Normverbrauchsabgabe anzuwenden § 17 UStG 1972 ist anzuwenden.
 (3) Im Fall der Änderung der Bemessungsgrundlage einer Lieferung oder des Durchschnittsverbrauchs entsteht die Steuerschuld mit Ablauf des Kalendermonats, in dem die Änderung eingetreten ist.
@@ -119,33 +129,33 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 (3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40034457","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40087543","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Vergütung**
 § 12. (1) Eine von einem Unternehmer zu entrichtende Abgabe ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
 - 1. feststeht, daß eine Zulassung zum Verkehr im Inland aus rechtlichen oder tatsächlichen Gründen nicht oder nicht mehr in Betracht kommt oder
 - 2. innerhalb von fünf Jahren ab der Lieferung tatsächlich keine Zulassung erfolgt ist oder
 - 3. eine Steuerbefreiung gemäß § 3 Z 3 vorliegt.
-(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt-)-Wohnsitz oder seinen gewöhnlichen Aufenthalt hat in den Fällen der Z 3 das für die Erhebung der, Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird. Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer und der Motornummer (des Motorcodes) des Fahrzeuges, für das die Vergütung beantragt wird.
+(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt-)-Wohnsitz oder seinen gewöhnlichen Aufenthalt hat in den Fällen der Z 3 das für die Erhebung der Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird. Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) des Fahrzeuges, für das die Vergütung beantragt wird.
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40081197","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
+<!-- {"label":"§ 12a","id":"NOR40087544","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 § 12a. Wird ein Fahrzeug
 - - durch den Zulassungsbesitzer selbst nachweisbar ins Ausland verbracht
 - - nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweisbar ins Ausland verbracht oder
 - - durch einen befugten Fahrzeughändler nachweisbar ins Ausland verbracht bzw. geliefert,
 dann wird die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet.
-Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer und der Motornummer (des Motorcodes) des Fahrzeuges, für das die Vergütung beantragt wird.
+Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) des Fahrzeuges, für das die Vergütung beantragt wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40078587","since":"2007-01-01","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40087545","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Mitwirkung anderer Behörden**
-§ 13. (1) Im Falle einer erstmaligen Zulassung zum Verkehr im Inland hat die Zulassungsbehörde zu überprüfen, ob eine Bescheinigung im Sinne des § 10 vorliegt. Liegt keine Bescheinigung vor, so hat die Zulassungsbehörde auf Grund der zur Zulassung vorgelegten Unterlagen zu prüfen, ob das Kraftfahrzeug von einem inländischen Unternehmer im Inland erworben wurde oder von einem inländischen Unternehmer angemietet worden ist. Die Zulassungsbehörde hat eine Kopie der Bescheinigung gemäß § 10 bei den Zulassungsunterlagen sieben Jahre aufzubewahren.
-(2) Liegen die Voraussetzungen des Abs. 1 nicht vor und ist der Vorgang nicht gemäß § 3 Z 2 bis 4 befreit, dann darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß hinsichtlich der Normverbrauchsabgabe gegen eine Zulassung keine steuerlichen Bedenken bestehen. Die Bescheinigung ist auszustellen, wenn der Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe entrichtet worden ist. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, dann ist die entrichtete Normverbrauchsabgabe vom Finanzamt zu erstatten.
-Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Bundesministeriums für auswärtige Angelegenheiten vorliegt, dass das Fahrzeug von der Normverbrauchsabgabe befreit ist.
+§ 13. (1) Bei der Zulassung zum Verkehr im Inland hat die Zulassungsstelle zu überprüfen, ob gegen die Zulassung steuerliche Bedenken bestehen. Liegen derartige steuerliche Bedenken vor, so hat der Zulassungswerber gegenüber dem Finanzamt nachzuweisen, dass die Normverbrauchsabgabe entrichtet worden ist und keine Vergütung gemäß § 12 oder § 12a stattgefunden hat.
+(2) Kann der Zulassungswerber die steuerlichen Bedenken nicht ausräumen, so hat er den Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe zu entrichten. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, so ist die entrichtete Normverbrauchsabgabe vom Finanzamt zu erstatten.
+Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Bundesministeriums für europäische und internationale Angelegenheiten vorliegt, dass das Kraftfahrzeug von der Normverbrauchsabgabe befreit ist.
 (3) Die Abgabenbehörden sind berechtigt zu überprüfen, ob für im Inland nicht zugelassene Fahrzeuge die Steuerpflicht gemäß § 1 Z 3 entstanden ist. Soweit Organe der Zollbehörden Maßnahmen im Sinne dieses Absatzes setzen, ist ihr Handeln dem zuständigen Finanzamt zuzurechnen.
 
 ## § 14
@@ -165,7 +175,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur d
 (2) Die Befreiungen gemäß § 3 Z 3 sind nicht anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40081199","since":"2006-08-12","amended_by":"BGBl. I Nr. 143/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40087546","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -176,6 +186,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur d
 (6) § 3 Z 4 lit. c und d sind auf Vorgänge nach dem 31. Dezember 2003 anzuwenden. In diesen Fällen ist § 3 Z 4 lit. a nicht mehr anzuwenden.
 (7) § 13 Abs. 1 und 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. Jänner 2007 in Kraft.
 (8) § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2006 ist auf Vorgänge nach dem 31. Dezember 2006 anzuwenden.
+(9) Die §§ 1, 3, 4, 7 und 13 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, sind auf Vorgänge nach dem 30. Juni 2007 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
