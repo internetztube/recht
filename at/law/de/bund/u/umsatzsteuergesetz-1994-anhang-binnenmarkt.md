@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40062053","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"Art. 1","id":"NOR40087651","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -45,7 +45,7 @@ Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in
   - c) eine juristische Person, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt, und
 - 2. der Gesamtbetrag der Entgelte für Erwerbe im Sinne des Abs. 2 Z 1 und des Abs. 3 hat den Betrag von 11 000 Euro im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen (Erwerbsschwelle); ab dem Entgelt für den Erwerb, mit dem im laufenden Jahr die Erwerbsschwelle überstiegen wird, unterliegt der Erwerb der Besteuerung. In die Erwerbsschwelle sind die Entgelte für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren nicht einzubeziehen.
 (5) Der Erwerber kann auf die Anwendung des Abs. 4 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, schriftlich zu erklären und bindet den Erwerber mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
-(6) Abs. 4 gilt nicht für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren. Verbrauchsteuerpflichtige Waren im Sinne dieses Gesetzes sind Mineralöle, Alkohol und alkoholische Getränke sowie Tabakwaren.
+(6) Abs. 4 gilt nicht für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren. Verbrauchsteuerpflichtige Waren im Sinne dieses Gesetzes sind Alkohol und alkoholische Getränke, Tabakwaren sowie Energieerzeugnisse, jeweils im Sinne der geltenden Gemeinschaftsvorschriften, nicht jedoch über das Erdgasverteilungsnetz geliefertes Gas sowie Elektrizität.
 Erwerb neuer Fahrzeuge
 (7) Der Erwerb eines neuen Fahrzeugs durch einen Erwerber, der nicht zu den in Abs. 2 Z 2 genannten Personen gehört, ist unter den Voraussetzungen des Abs. 2 Z 1 innergemeinschaftlicher Erwerb.
 (8) Fahrzeuge im Sinne des Abs. 7 sind
