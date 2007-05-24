@@ -13,7 +13,7 @@ language_status: "official"
 # Bundestheaterorganisationsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12127476","since":"1998-08-04"} -->
+<!-- {"label":"§ 1","id":"NOR40087608","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **1. Abschnitt**
 **Zielbestimmung, kulturpolitischer Auftrag**
@@ -294,6 +294,15 @@ Teilnahmeberechtigt und aktiv wahlberechtigt an der Wahlveranstaltung sind Perso
 (3) Die Bundestheater-Holding GmbH nimmt im Auftrag des Bundes gegenüber den Anspruchsberechtigten die sich aus dem Bundestheaterpensionsgesetz ergebenden Rechte und Pflichten des Bundes wahr. Die Aufwendungen für die Ansprüche nach dem Bundestheaterpensionsgesetz trägt der Bund.
 (4) Auf Bedienstete gemäß Abs. 1 findet ab dem Zeitpunkt, ab dem sie sich in einem unkündbaren Dienstverhältnis zu einer der Gesellschaften gemäß § 3 Abs. 1 befinden, das Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, keine Anwendung.
 
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40087616","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+**Besondere Datenübermittlung**
+§ 21a. (1) Die Gesellschaften sind verpflichtet,
+- 1. dem Bundeskanzler und dem Bundesminister für Finanzen die mit dem Dienstverhältnis zusammenhängenden Daten der Arbeitnehmer, auf die das Bundestheaterpensionsgesetz Anwendung findet, und der Beamten nach § 17 anonymisiert und aggregiert zu übermitteln, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben hinsichtlich dieser Arbeitnehmer und Beamten und für die Kontrolle der vom Bund nach § 21 Abs. 3 zu tragenden Aufwendungen erforderlich ist, und
+- 2. dem Bundesminister für Finanzen die Daten, die für die Erstellung des Bundesvoranschlages und des Bundesrechnungsabschlusses sowie für die Kontrolle des Beitrages erforderlich sind, der zur Deckung des Pensionsaufwandes nach Abs. 2 zu entrichten ist, zu übermitteln.
+(2) Die zu übermittelnden Daten und die Art der Übermittlung sind vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12127497","since":"1998-08-04"} -->
 
@@ -370,9 +379,10 @@ Teilnahmeberechtigt und aktiv wahlberechtigt an der Wahlveranstaltung sind Perso
 § 31. Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag sind, soweit nicht bereits erfolgt, alle Maßnahmen zu setzen, die für eine unverzügliche Aufnahme der Tätigkeit der Gesellschaften erforderlich sind. Der Vorsitzende des Aufsichtsrates der Bundestheater-Holding GmbH hat unverzüglich nach Eintritt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 die Wahl der Mitglieder des Publikumsforums gemäß § 16 Abs. 2 durchzuführen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40023940","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 31a","id":"NOR40087617","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-§ 31a. § 7 Abs. 2 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+§ 31a. (1) § 7 Abs. 2 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(2) Es treten mit 1. Jänner 2007 § 7 Abs. 2 und 4 sowie mit 1. März 2007 §§ 3, 4, 12, 13, 17, 18 und 32 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40087618","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
