@@ -1125,7 +1125,7 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40043934","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 158","id":"NOR40087547","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **E. Beistandspflicht.**
 §158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1136,6 +1136,7 @@ automationsunterstützt geführte zentrale Melderegister, in das
 automationsunterstützt geführte zentrale Gewerberegister in das
 automationsunterstützt geführte zentrale Vereinsregister, und in das
 automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß §47 Abs.4 des Kraftfahrgesetzes1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen. Die Berechtigung zur Einsicht in das Zentrale Melderegister umfasst auch Verknüpfungsabfragen im Sinne des §16a Abs.3 Meldegesetz1991.
+(4a) Dem Bundesministerium für Finanzen sind in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser Daten zu übermitteln. Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung dieses Bundesgesetzes nicht mehr benötigt werden, sind im Datenbestand des Bundesministeriums für Finanzen sofort zu löschen.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
@@ -1612,9 +1613,9 @@ Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszin
 (5) In den Fällen des § 19 Abs. 2 ist die Gebarung der Abgaben der Personenvereinigung (Personengemeinschaft) auch nach erfolgter Beendigung zusammengefaßt zu verbuchen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40047424","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 214","id":"NOR40087548","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-§214. (1) In den Fällen einer zusammengefaßten Verbuchung der Gebarung sind Zahlungen und sonstige Gutschriften, soweit im folgenden nicht anderes bestimmt ist, auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten zu verrechnen; an die Stelle des Fälligkeitstages hat der davon abweichende zuletzt maßgebliche gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungstermin zu treten. Haben mehrere Abgabenschuldigkeiten denselben Fälligkeitstag oder denselben davon abweichenden Zahlungstermin und reicht ein zu verrechnender Betrag zur Tilgung aller gleichzeitig zu entrichtenden Abgabenschuldigkeiten nicht aus, so hat die Verrechnung bei demselben Zahlungstermin auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten und bei demselben Fälligkeitstag auf die früher verbuchten Abgabenschuldigkeiten zu erfolgen. Die Verbuchung von Abgabenschuldigkeiten ist ohne unnötigen Aufschub und in einer von sachlichen Gesichtspunkten bestimmten Reihenfolge vorzunehmen.
+§214. (1) In den Fällen einer zusammengefaßten Verbuchung der Gebarung sind Zahlungen und sonstige Gutschriften, soweit im folgenden nicht anderes bestimmt ist, auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten zu verrechnen; an die Stelle des Fälligkeitstages hat der davon abweichende zuletzt maßgebliche gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungstermin zu treten. Haben mehrere Abgabenschuldigkeiten denselben Fälligkeitstag oder denselben davon abweichenden Zahlungstermin und reicht ein zu verrechnender Betrag zur Tilgung aller gleichzeitig zu entrichtenden Abgabenschuldigkeiten nicht aus, so hat die Verrechnung bei demselben Zahlungstermin auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten und bei demselben Fälligkeitstag auf die früher verbuchten Abgabenschuldigkeiten zu erfolgen. Abgabenschuldigkeiten, für welche ein Pfandrecht besteht, gelten als dem Fälligkeitstag nach jüngste verbuchte Abgabenschuldigkeiten, es sei denn, das Pfandrecht wurde vertraglich eingeräumt. Die Verbuchung von Abgabenschuldigkeiten ist ohne unnötigen Aufschub und in einer von sachlichen Gesichtspunkten bestimmten Reihenfolge vorzunehmen.
 (2) In den Fällen einer gemäß §201 Abs.4 zusammengefaßten Festsetzung von Abgaben gilt Abs.1 mit der Maßgabe, daß als Fälligkeitstag der gesamten Abgabennachforderung der Fälligkeitstag der jüngsten zusammengefaßt festgesetzten Abgabenschuldigkeit anzusehen ist.
 (3) Die in Bewilligungen von Zahlungserleichterungen vorgesehenen Zahlungstermine sind bei Anwendung des Abs.1 nur dann maßgeblich, wenn im Zeitpunkt der Zahlung oder sonstigen Gutschrift diese Bewilligung wirksam ist oder ein Zahlungsaufschub im Sinn des §212 Abs.2 zweiter Satz für die den Gegenstand der Bewilligung bildenden Abgaben besteht.
 Eine Verrechnung auf Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, darf nur nach Maßgabe des §212a Abs.8 erfolgen.
@@ -1728,6 +1729,16 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des §214 Abs.4 i
 D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 **1. Rückstandsausweis.**
 § 229. Als Grundlage für die Einbringung ist über die vollstreckbar gewordenen Abgabenschuldigkeiten ein Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Abgabepflichtigen, den Betrag der Abgabenschuld, zergliedert nach Abgabenschuldigkeiten, und den Vermerk zu enthalten, daß die Abgabenschuld vollstreckbar geworden ist (Vollstreckbarkeitsklausel). Der Rückstandsausweis ist Exekutionstitel für das finanzbehördliche und gerichtliche Vollstreckungsverfahren.
+
+## § 229a
+<!-- {"label":"§ 229a","id":"NOR40087549","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+§229a. (1) Das Finanzamt (Abs.3) hat auf Antrag des Abgabepflichtigen eine Bescheinigung über die Höhe des Rückstandes (Abs.2) auszustellen (Rückstandsbescheinigung).
+(2) Die Bescheinigung hat zu enthalten:
+- a) den beim Finanzamt vollstreckbar aushaftenden Rückstand,
+- b) einschließlich jener Beträge, deren Einbringung gemäß §231 ausgesetzt ist,
+- c) ausschließlich jener Beträge, deren Einbringung, außer in den Fällen des §230 Abs.1, gehemmt ist.
+(3) Die Ausstellung der Bescheinigung obliegt dem Finanzamt, das für die Erhebung der Abgaben vom Einkommen des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, das für die einheitliche und gesonderte Feststellung der Einkünfte (§188) zuständig ist.
 
 ## § 230
 <!-- {"label":"§ 230","id":"NOR40032008","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
