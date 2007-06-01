@@ -188,7 +188,7 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 (3) Dem Bund, vertreten durch das Hauptzollamt, wird das Recht eingeräumt, Beschwerde gemäß Art. 131 Abs. 2 B-VG an den Verwaltungsgerichtshof zu erheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40043917","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40087624","since":"2007-06-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Zweckbindung**
 § 11. (1) Der Beitrag ist eine ausschließliche Bundesabgabe.
@@ -198,16 +198,17 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 - 3. zur teilweisen oder gänzlichen Finanzierung der Maßnahmen zur Altlastensicherung und sanierung, einschließlich der erforderlichen Vorleistungen,
 - 4. zur Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind,
 - 5. für Studien und Projekte, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien,
-- 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 des Umweltförderungsgesetzes (UFG), BGBl. Nr. 185/1993, für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten.
+- 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 des Umweltförderungsgesetzes (UFG), BGBl. Nr. 185/1993, für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten,
+- 7. zur Finanzierung von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40059772","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 12","id":"NOR40087625","since":"2007-06-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Überweisung der Altlastenbeiträge**
 § 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
 (2) 15 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten sowie zur Abgeltung der gemäß § 11 Abs. 2 Z 6 anfallenden Abwicklungskosten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach §§ 30 ff UFG zu verwenden.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht. Für die Besorgung der Aufgaben des Landeshauptmanns gemäß § 13 können angemessene Vorschüsse geleistet werden. Die Endabrechnung des Landeshauptmanns mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat längstens zwei Monate nach Vorliegen der Endabrechnung des Auftragnehmers zu erfolgen.
-(4) Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2005 und 2006 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür in beiden Jahren insgesamt bis zu 15 Millionen Euro aus den Mitteln der Altlastenbeiträge zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal- und Amtssachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
+(4) Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2007 und 2008 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten oder von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002 erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür pro Jahr bis zu 7,5 Millionen Euro aus den Mitteln der Altlastenbeiträge zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal- und Amtssachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40059773","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
