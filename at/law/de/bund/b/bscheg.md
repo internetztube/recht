@@ -98,9 +98,9 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 § 8. Dem Arbeitgeber sind auf Antrag nach den folgenden Bestimmungen die als Schlechtwetterentschädigung ausbezahlten Beträge rückzuerstatten zuzüglich eines Pauschbetrages im Ausmaß von 30 v. H. der ausbezahlten Schlechtwetterentschädigung als Abgeltung für die in der Zeit des Arbeitsausfalles geleisteten Sozialabgaben. Die Auf- und Abrundung der zur Rückerstattung beantragten Beträge ist nach gleichen Grundsätzen wie bei der Lohnverrechnung im Betrieb zulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40028073","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 9","id":"NOR40088241","since":"2007-06-01","amended_by":"BGBl. I Nr. 35/2007"} -->
 
-§ 9. Die Durchführung der Rückerstattung obliegt der Urlaubs- und Abfertigungskasse Im Rahmen eines eigenen Sachbereiches. Für die Verwaltung dieses Sachbereiches sind die Verwaltungsorgane des Sachbereiches der Urlaubsregelung nach Maßgabe der Bestimmungen des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972, in der jeweils geltenden Fassung, zuständig. Die administrativen Kosten (Sach- und Personalkosten) der Durchführung sind diesem Sachbereich anteilig im Verhältnis des Aufwandes für die Rückerstattung zum Aufwand - ohne Verwaltungskosten - der Sachbereiche für die Urlaubsregelung und für die Abfertigungsregelung (§ 21 Abs. 1 BUAG) anzulasten.
+§9. Die Durchführung der Rückerstattung obliegt der Urlaubs- und Abfertigungskasse Im Rahmen eines eigenen Sachbereiches. Die administrativen Kosten (Sach- und Personalkosten) der Durchführung sind diesem Sachbereich anteilig im Verhältnis des Aufwandes für die Rückerstattung zum Aufwand - ohne Verwaltungskosten - der Sachbereiche für die Urlaubsregelung und für die Abfertigungsregelung (§21 Abs.1 BUAG) anzulasten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40028074","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
