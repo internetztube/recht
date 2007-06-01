@@ -13,7 +13,7 @@ language_status: "official"
 # Garantiegesetz 1977
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40053109","since":"2004-07-01","amended_by":"BGBl. I Nr. 68/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40088316","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
 
 Abschnitt I
 § 1. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (im folgenden Gesellschaft genannt) nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Finanzierung von Unternehmen mit Sitz oder Betriebsstätte im Inland auf Grund dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können. Finanzierungen von Unternehmen im Sinne dieses Bundesgesetzes können in Form von Eigenkapital oder von Fremdkapital erfolgen.
@@ -25,21 +25,18 @@ Abschnitt I
 dienen,
 - 2. auf Grund der von der Gesellschaft zu beurteilenden Vorschauen die wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Finanzierung die Garantie übernommen wird, erwarten lassen, daß das garantierte Eigenkapital werthaltig bleibt oder die garantierten Verbindlichkeiten während der Laufzeit der Garantie vereinbarungsgemäß erfüllt werden können, und
 - 3. die Gesamtlaufzeit der Garantie 20 Jahre nicht übersteigt.
-(3) Für die Übernahme der Garantien hat die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die der Zustimmung des Bundesministers für Finanzen bedürfen und insbesondere nachstehende Regelungen enthalten müssen:
+(3) Für die Übernahme der Garantien hat der Bundesminister für Finanzen unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die insbesondere nachstehende Regelungen enthalten müssen:
 - 1. Festlegung des Kreises der begünstigten Unternehmen.
 - 2. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien.
 - 3. Grundsätze der Festlegung von Garantieentgelten.
 (4) Die Garantie der Gesellschaft ist auf Grund der vom Bund übernommenen Verpflichtung der Haftung öffentlich-rechtlicher Körperschaften gleichzuhalten.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40034474","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
+<!-- {"label":"§ 1b","id":"NOR40088318","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
 
-§ 1b. (1) Zur Förderung der Finanzierung von Investitionen von besonderem gesamtwirtschaftlichen Interesse ist die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes ermächtigt, nach Maßgabe der ihr vom Bund zur Verfügung gestellten Mittel Annuitäten-, Zinsen- und Kreditkostenzuschüsse oder sonstige Zuschüsse an Unternehmungen mit Sitz oder Betriebsstätte im Inland zu gewähren, wenn
+§ 1b. Zur Förderung der Finanzierung von Investitionen von besonderem gesamtwirtschaftlichen Interesse ist die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes ermächtigt, nach Maßgabe der ihr vom Bund zur Verfügung gestellten Mittel Annuitäten-, Zinsen- und Kreditkostenzuschüsse oder sonstige Zuschüsse an Unternehmungen mit Sitz oder Betriebsstätte im Inland zu gewähren, wenn
 - 1. auf Grund der von der Gesellschaft zu beurteilenden Vorschauen nach angemessener Anlaufzeit eine nachhaltige Verbesserung der Ertragslage der Unternehmung erwartet werden kann und
 - 2. sich die Finanzierung auf inländische industrielle Produktions- oder Forschungsunternehmungen erstreckt.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 130/2002)
-(3) (Anm.: aufgehoben durch BGBl. Nr. 424/1996)
-(4) (Anm.: aufgehoben durch BGBl. Nr. 424/1996)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40053110","since":"2004-07-01","amended_by":"BGBl. I Nr. 68/2004"} -->
@@ -73,13 +70,9 @@ dienen,
 (Anm. Abs. 4 aufgehoben durch BGBl. I Nr. 79/1998)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40034495","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40088320","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
 
-§ 7. (1) Für die Übernahme von Verpflichtungen des Bundes gemäß §§ 1 sowie 11 und der Haftung des Bundes gemäß § 6 ist kein Entgelt zu erheben.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 130/2002)
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 130/2002)
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 130/2002)
-(5) (Anm.: aufgehoben durch BGBl. Nr. 424/1996)
+§7. Für die Übernahme von Verpflichtungen des Bundes gemäß §§1 sowie 11 und der Haftung des Bundes gemäß §6 ist kein Entgelt zu erheben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12055250","since":"1996-08-01","amended_by":"BGBl. Nr. 424/1996"} -->
@@ -98,14 +91,14 @@ dienen,
 § 10. Unter der Bezeichnung „Ost-West-Fonds“ wird für die Gesellschaft nach Maßgabe dieses Abschnittes ein weiterer Garantierahmen geschaffen. Die Gesellschaft hat die entsprechenden Garantien im Jahresabschluß gesondert auszuweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40053112","since":"2004-07-01","amended_by":"BGBl. I Nr. 68/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40088321","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
 
 § 11. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Garantien genannt) auf Grund von Abschnitt II dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können.
 (2) Der Bundesminister für Finanzen darf vorbehaltlich des § 4 Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1 Milliarde Euro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
 - 1. die Gesellschaft gegenüber Unternehmen mit Sitz oder Betriebsstätte im Inland Garantien zur Deckung von wirtschaftlichen Risken im Zusammenhang mit Beteiligungen oder sonstigen Investitionen im Ausland übernimmt oder
 - 2. die Gesellschaft Garantien zur Förderung der langfristigen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen mit Sitz oder Betriebsstätte im Inland übernimmt.
 (3) Garantien gemäß Abs. 2 dürfen nur dann übernommen werden, wenn auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Gunsten die Garantie übernommen wird, erwartet werden kann, daß die Beteiligung oder sonstige Investition im Ausland einen positiven Beitrag zur wirtschaftlichen Entwicklung des Unternehmens leistet und bei Garantieübernahme gemäß Abs. 2 Z 2 die Verbindlichkeiten aus den garantierten Finanzierungen vereinbarungsgemäß zurückgezahlt werden können.
-(4) Für die Übernahme der Garantien gemäß Abs. 2 hat die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die der Zustimmung durch den Bundesminister für Finanzen bedürfen und insbesondere nachstehende Regelungen enthalten müssen:
+(4) Für die Übernahme der Garantien gemäß Abs. 2 hat der Bundesminister für Finanzen unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die insbesondere nachstehende Regelungen enthalten müssen:
 - 1. Festlegung der Staaten, die als Standort der Beteiligungen oder sonstigen Investitionen in Betracht kommen;
 - 2. Festlegung des Kreises der begünstigten Unternehmen mit Sitz im Inland;
 - 3. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien;
@@ -118,18 +111,23 @@ dienen,
 § 13. Für fondsgebundene und kapitalmarktbezogene Garantien (Kapitalgarantien) der Gesellschaft, welche keine Beihilfeelemente im Sinne des Europäischen Beihilfekontrollrechts enthalten, wird zum Zwecke der Verbesserung der Aufbringung von Eigenkapital und Fremdkapital über die Kapitalmärkte ein weiterer Garantierahmen (§ 14) geschaffen. Für die Übernahme der Verpflichtungen durch den Bund hat die Gesellschaft ein angemessenes Entgelt zu leisten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40053113","since":"2004-07-01","amended_by":"BGBl. I Nr. 68/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40088322","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
 
 § 14. (1) Der Bundesminister für Finanzen ist zur Verbesserung der Kapitalaufbringung für Finanzierungen gemäß Abs. 2 ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus kapitalmarktbezogenen und fondsgebundenen Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Kapitalgarantien genannt) Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können.
 (2) Der Bundesminister für Finanzen darf vorbehaltlich des § 4 Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1 Milliarde Euro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
 - 1. die von der Gesellschaft zu übernehmenden Kapitalgarantien entweder im Zusammenhang mit der Finanzierung von Unternehmen mit Sitz oder Betriebsstätte im Inland zum Zwecke der Aufbringung von Eigenkapital oder langfristigem Fremdkapital oder im Zusammenhang mit der Finanzierung von Beteiligungen oder sonstigen Investitionen außerhalb des EWR übernommen werden;
 - 2. auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen und rechtlichen Verhältnisse der Finanzierenden und der Unternehmen, Beteiligungen oder sonstigen Investitionen, zu deren Finanzierung die Kapitalgarantien übernommen werden, zu erwarten ist, daß das garantierte Eigenkapital werthaltig bleibt oder die garantierten Verbindlichkeiten während der Laufzeit der Garantie vereinbarungsgemäß erfüllt werden können und
 - 3. die Gesamtlaufzeit der Garantie 20 Jahre nicht übersteigt.
-(3) Für die Übernahme der Garantien gemäß Abs. 2 hat die Gesellschaft nichtdiskriminierende Richtlinien zu erlassen, die sicherstellen, daß die Kapitalgarantien keine Beihilfeelemente im Sinne des europäischen Beihilfenkontrollrechtes enthalten, die der Zustimmung durch den Bundesminister für Finanzen bedürfen und insbesondere nachstehende Regelungen enthalten müssen:
+(3) Für die Übernahme der Garantien gemäß Abs. 2 hat der Bundesminister für Finanzen nichtdiskriminierende Richtlinien zu erlassen, die sicherstellen, daß die Kapitalgarantien keine Beihilfeelemente im Sinne des europäischen Beihilfenkontrollrechtes enthalten, und insbesondere nachstehende Regelungen enthalten müssen:
 - 1. Kriterien für die zu finanzierenden Unternehmen;
 - 2. Kriterien für die finanzierenden Unternehmen oder Finanzanleger;
 - 3. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien und gegebenenfalls zu vereinbarenden Gegenleistungen;
 - 4. Grundsätze der Festlegung von Garantie- und Bearbeitungsentgelten.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40088323","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
+
+§ 14a. Der Bundesminister für Finanzen hat vor Erlassung der Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 die mit der Eigentümervertretung der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung betrauten Bundesminister anzuhören. Die Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Garantien gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, dass Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo diese erhältlich sind. Die Gesellschaft hat die Richtlinien auch im Internet zur Abfrage bereit zu halten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40034500","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
