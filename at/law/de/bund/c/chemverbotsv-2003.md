@@ -434,6 +434,16 @@ Sofern nationale Normen anderer EWR-Staaten den unter Z 1 bis 3 angeführten ÖN
 - 3. zur Imprägnierung von strapazierfähigen industriellen Textilien und von zu deren Herstellung vorgesehenen Garnen
 bestimmt sind, sind verboten.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40087735","since":"2007-06-15"} -->
+
+**Toluol, Trichlorbenzol**
+§ 18a. (1) Das Inverkehrsetzen und die Verwendung von Toluol (CAS-Nr. 108-88-3) als Stoff sowie als Bestandteil von Stoffen und Zubereitungen in einer Konzentration von 0,1 Masseprozent oder mehr in Klebstoffen und Sprühfarben, die für die breite Öffentlichkeit bestimmt sind, sind verboten.
+(2) Das Inverkehrsetzen und die Verwendung von Trichlorbenzol (CAS-Nr. 120-82-1) als Stoff sowie als Bestandteil von Stoffen und Zubereitungen in einer Konzentration von 0,1 Masseprozent oder mehr sind verboten; dieses Verbot gilt jedoch nicht für folgende Einsatzzwecke:
+- 1. als Synthese-Zwischenprodukt,
+- 2. als Prozesslösungsmittel in geschlossenen chemischen Anwendungen für Chlorierungsreaktionen oder
+- 3. zur Herstellung von 1,3,5-Trinitro-2,4,6-triaminobenzol (TATB).
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40045995","since":"2003-08-01"} -->
 
