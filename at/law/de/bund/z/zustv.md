@@ -203,10 +203,11 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 (6) Bei Abmeldung, bei Änderung, Berichtigungen und Ergänzungen der Daten in der Zulassungsbescheinigung, bei Ein- bzw. Ausschluss eines Fahrzeuges zu einem Wechselkennzeichen, bei Zuweisung eines Ersatzkennzeichens nach Diebstahl oder Verlust, bei Zuweisung eines Wunschkennzeichens bei bereits aufrechter Zulassung und bei Neuausgabe von beschädigten Zulassungsbescheinigungen sind grundsätzlich beide Teile der Zulassungsbescheinigung abzuliefern. Kann allerdings lediglich Teil 2 nicht vorgelegt werden, reicht eine Erklärung des Zulassungsbesitzers über den Grund darüber aus.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40062217","since":"2005-02-09","amended_by":"BGBl. II Nr. 33/2005"} -->
+<!-- {"label":"§ 14","id":"NOR40087854","since":"2007-06-19","amended_by":"BGBl. II Nr. 131/2007"} -->
 
 **In-Kraft-Treten**
-§ 14. § 7a Abs. 2 Z 6, § 7a Abs. 2 Z 7 lit. c, § 8 Abs. 1 Z 6 und die Anlage 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 33/2005, treten mit 1. März 2005 in Kraft.
+§ 14. (1) § 7a Abs. 2 Z 6, § 7a Abs. 2 Z 7 lit. c, § 8 Abs. 1 Z 6 und die Anlage 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 33/2005, treten mit 1. März 2005 in Kraft.
+(2) § 7a Abs. 2 Z 5.1 lit. c, Z 5.5 lit. c, Z 7 lit. a und d und Z 9, § 8 Abs. 2 und 3, § 12, § 13 Abs. 4 bis 6, § 13a, Anlage 3, Anlage 4 und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 131/2007 treten mit 1. Juli 2007 in Kraft. § 7a Abs. 2 Z 8 tritt mit Ablauf des 30. Juni 2007 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12159186","since":"1998-12-31"} -->
