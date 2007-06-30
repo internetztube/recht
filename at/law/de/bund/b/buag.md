@@ -698,9 +698,9 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40068677","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 40","id":"NOR40088260","since":"2007-06-30","amended_by":"BGBl. I Nr. 35/2007"} -->
 
-Wirksamkeitsbeginn
+**Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
 (1a) §§ 13a Abs. 1 Z 7 und 8, Abs. 1a und 13c Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 treten mit 1. Juli 1993 in Kraft.
 (1b) § 4 Abs. 3 lit. g in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 tritt mit 1. November 1995 in Kraft. § 6, § 11 Abs. 1, § 15 Abs. 5 erster Satz, § 20 Abs. 1, § 21a Abs. 4 und § 34 Abs. 2 letzter Satz (Anm.: richtig: § 34 Abs. 3 letzter Satz) in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -721,6 +721,7 @@ Wirksamkeitsbeginn
 (5) Die Anrechnung der Beschäftigungszeiten nach § 33a Abs. 3 hat unter sinngemäßer Anwendung der Bestimmung des § 21 Abs. 3 Z 1 lit. a zu erfolgen, wobei kollektivvertragliche Lohnerhöhungen zu berücksichtigen sind. Die Beiträge für diese Beschäftigungszeiten sind vom Sachbereich der Abfertigungsregelung spätestens bis 31. März 2003 zu leisten.
 (6) § 13a Abs. 2 Z 2, Abs. 3 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 tritt mit 1. Juli 2004 in Kraft.
 (7) §§ 18a sowie 33c bis 33i in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 treten mit 1. September 2005 in Kraft. Mit Ablauf des 31. August 2005 treten die §§ 37 und 39a außer Kraft. §§ 6 Abs. 1 bis 3, 13k Abs. 3, 21a Abs. 2, 4 und 7 (Anm.: richtig 8), 22 Abs. 4 und 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 treten mit 1. Mai 2006 in Kraft. § 22 Abs. 6 tritt mit 30. April 2006 außer Kraft.
+(8) §§ 14 Abs. 4, 31 Abs. 1 und 33g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007, treten mit 1. Juli 2007 in Kraft. §§ 8 Abs. 2, 13f, 13j Abs. 2, 13k Abs. 5 erster Satz, 14 Abs. 3 und 5, 15 bis 18 sowie § 19 Abs. 1 bis 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007, treten mit 1. Oktober 2007 in Kraft. Mit Ablauf des 30. September 2007 tritt § 33b Abs. 2 außer Kraft. Die am 30. September 2007 bestehenden Landesstellen mit den ihnen zu diesem Zeitpunkt zugeordneten Aufgaben bleiben bis zum In-Kraft-Treten des Beschlusses des Ausschusses gemäß § 14 Abs. 3 bestehen. Mit 30. September 2007 endet die Amtsdauer folgender zu diesem Zeitpunkt bestehender Verwaltungsorgane: des Ausschusses für den Sachbereich der Urlaubsregelung, des Ausschusses für den Sachbereich der Abfertigungsregelung, des Vorstandes für den Sachbereich der Urlaubsregelung, des Vorstandes für den Sachbereich der Abfertigungsregelung, des Kontrollausschusses für den Sachbereich der Urlaubsregelung und des Kontrollausschusses für den Sachbereich der Abfertigungsregelung. Die Amtsdauer der Verwaltungsorgane gemäß § 15 Abs. 1 erster Satz, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007, beginnt mit 1. Oktober 2007. Die Entsendung und Konstituierung nach § 15 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007, hat so rechtzeitig zu erfolgen, dass die Verwaltungsorgane gemäß § 15 Abs. 1 erster Satz, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007, ihre Tätigkeit mit 1. Oktober 2007 aufnehmen können.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
