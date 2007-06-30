@@ -4985,6 +4985,31 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (2) Die Richtsätze nach § 141 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2006 sind abweichend von § 141 Abs. 2 in Verbindung mit § 47 für das Kalenderjahr 2007 nicht zu vervielfachen.
 (3) Personen, die im Jänner 2007 Anspruch auf Ausgleichszulage haben, gebührt keine Einmalzahlung nach § 305. Ergibt sich jedoch auf Grund der Anpassung mit dem Anpassungsfaktor und der Einmalzahlung nach § 305 ein höherer Betrag als auf Grund der Erhöhung der Ausgleichszulagenrichtsätze mit 1. Jänner 2007, so ist der Unterschiedsbetrag als besondere Einmalzahlung auszuzahlen. Auf die besondere Einmalzahlung ist § 305 Abs. 2 anzuwenden.
 
+## § 307
+<!-- {"label":"§ 307","id":"NOR40088330","since":"2007-06-30","amended_by":"BGBl. I Nr. 31/2007"} -->
+
+**Schlussbestimmungen zu Art. 3 Teil 1 des Bundesgesetzes BGBl. I Nr. 31/2007 (32. Novelle)**
+§ 307. (1) Die §§ 78 Abs. 6 bis 8, 148f Abs. 3 Z 2 und 3 sowie vorletzter Satz, 148i Abs. 1 erster und zweiter Satz sowie Abs. 2 bis 5, 148j Abs. 2, 148z Abs. 3 sowie 149d Abs. 1 Z 2 und vorletzter Satz, 149g Abs. 3, 149l Abs. 1 dritter Satz, 149n Abs. 2 und 149s in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 treten mit 1. Juli 2007 in Kraft.
+(2) § 304 Abs. 3 und 4 treten rückwirkend mit Ablauf des 27. Juli 2006 außer Kraft.
+(3) Personen, die nach § 78 Abs. 7 Z 1 in der am 30. Juni 2007 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt bereits das 27. Lebensjahr vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert.
+(4) Personen, die nach § 78 Abs. 7 Z 1 in der am 30. Juni 2007 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt das 27. Lebensjahr noch nicht vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert, längstens jedoch bis zum Ablauf des 31. Dezember 2010.
+(5) § 149d Abs. 1 Z 2 und Abs. 1 vorletzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist nur auf Versicherungsfälle anzuwenden, die nach dem 30. Juni 2007 eingetreten sind.
+(6) § 149l Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist nur auf nach dem 30. Juni 2007 zu bildende Gesamtrenten anzuwenden.
+
+## § 308
+<!-- {"label":"§ 308","id":"NOR40088331","since":"2007-06-30","amended_by":"BGBl. I Nr. 31/2007"} -->
+
+**Schlussbestimmungen zu Art. 3 Teil 2 des Bundesgesetzes BGBl. I Nr. 31/2007 (32. Novelle)**
+§ 308. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2007 die §§ 28 Abs. 7, 287 Abs. 7, 12, 13a und 13b sowie 295 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007;
+- 2. mit 1. Jänner 2008 die §§ 186 Überschrift und Abs. 1, 2 und 2a sowie 195 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007;
+- 3. mit 1. Jänner 2011 § 186 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007;
+- 4. rückwirkend mit 1. Jänner 2007 § 306 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007;
+- 5. rückwirkend mit 1. Jänner 2006 § 23a in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007.
+(2) § 188 Abs. 5 tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
+(3) Der Anwendung des § 23a in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 steht die Rechtskraft bereits ergangener Entscheidungen nicht entgegen.
+(4) § 287 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Antrag des Pensionsbeziehers/der Pensionsbezieherin auch auf Alterspensionen mit Stichtag nach dem 31. Dezember 2003 und vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
