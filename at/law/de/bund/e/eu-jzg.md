@@ -58,13 +58,13 @@ Grundlagen
 (3) Bestimmungen über die Auslieferung in anderen Bundesgesetzen beziehen sich auch auf die in diesem Bundesgesetz geregelte Übergabe zwischen den Mitgliedstaaten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40051979","since":"2004-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40088404","since":"2007-06-30","amended_by":"BGBl. I Nr. 38/2007"} -->
 
 Anwendungsbereich des Europäischen Haftbefehls
 § 4. (1) Ein Europäischer Haftbefehl kann zur Strafverfolgung wegen einer Handlung erlassen oder vollstreckt werden, deren Begehung nach dem Recht des Ausstellungsstaats mit einer Freiheitsstrafe, deren Obergrenze mindestens ein Jahr beträgt, oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in dieser Dauer bedroht ist, wenn sie unabhängig von ihrer gesetzlichen Bezeichnung auch nach dem Recht des Vollstreckungsstaats eine mit gerichtlicher Strafe bedrohte Handlung darstellt. Ob in einem anderen Ausstellungsstaat ein nach österreichischem Recht zur Verfolgung notwendiger Antrag oder eine solche Ermächtigung vorliegt, ist unbeachtlich.
 (2) Ein Europäischer Haftbefehl kann zur Vollstreckung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme erlassen oder vollstreckt werden, wenn das Urteil wegen einer der in Abs. 1 angeführten mit Strafe bedrohten Handlungen ergangen ist und noch mindestens vier Monate zu vollstrecken sind. Mehrere Freiheitsstrafen oder ihre zu vollstreckenden Reste sind zusammenzurechnen.
-(3) Für eine Entscheidung nach Abs. 1 oder 2 ist die beiderseitige Strafbarkeit nicht zu prüfen, wenn die dem Europäischen Haftbefehl zu Grunde liegende mit Strafe bedrohte Handlung von der ausstellenden Justizbehörde einer der in Anhang I angeführten Kategorie von Straftaten zugeordnet wurde und nach dem Recht des Ausstellungsstaats mit einer Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in dieser Dauer bedroht ist.
-(4) Für die Einordnung einer Handlung in eine der Kategorien von Straftaten nach Anhang I durch die ausstellende Justizbehörde ist die wörtliche Übereinstimmung mit Begriffen des Rechts des Vollstreckungsstaats nicht erforderlich.
+(3) Für eine Entscheidung nach Abs. 1 oder 2 ist die beiderseitige Strafbarkeit nicht zu prüfen, wenn die dem Europäischen Haftbefehl zu Grunde liegende mit Strafe bedrohte Handlung von der ausstellenden Justizbehörde einer der in Anhang I, Teil A, angeführten Kategorie von Straftaten zugeordnet wurde und nach dem Recht des Ausstellungsstaats mit einer Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in dieser Dauer bedroht ist.
+(4) Für die Einordnung einer Handlung in eine der Kategorien von Straftaten nach Anhang I, Teil A, durch die ausstellende Justizbehörde ist die wörtliche Übereinstimmung mit Begriffen des Rechts des Vollstreckungsstaats nicht erforderlich.
 (5) Ist nach Abs. 1 oder 2 die Vollstreckung eines Europäischen Haftbefehls zulässig, so erfolgt die Übergabe auf Grund dieses Europäischen Haftbefehls zusätzlich auch zur Verfolgung wegen anderer Straftaten oder zur Vollstreckung anderer Freiheitsstrafen oder anderer mit Freiheitsentziehung verbundener vorbeugender Maßnahmen, wenn die Vollstreckung sonst wegen der Höhe der Strafdrohung (Abs. 1) oder des Ausmaßes der Strafe oder Maßnahme (Abs. 2) unzulässig wäre.
 
 ## § 5
@@ -189,12 +189,12 @@ Anbot der Übergabe
 (2) Für die Übergabehaft gelten die Bestimmungen über die Auslieferungshaft nach § 29 ARHG sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40051994","since":"2004-05-01"} -->
+<!-- {"label":"§ 19","id":"NOR40088405","since":"2007-06-30","amended_by":"BGBl. I Nr. 38/2007"} -->
 
 Prüfung des Europäischen Haftbefehls
 § 19. (1) Die Voraussetzungen für eine Übergabe sind an Hand des Inhalts des Europäischen Haftbefehls zu prüfen. Eine Verdachtsprüfung ist nur im Umfang des § 33 Abs. 2 ARHG vorzunehmen.
 (2) Ist der Untersuchungsrichter der Ansicht, dass der Inhalt des Europäischen Haftbefehls und die sonst von der ausstellenden Justizbehörde zur Verfügung gestellten Angaben nicht ausreichen, um über die Übergabe entscheiden zu können, so hat er von der ausstellenden Justizbehörde unverzüglich die erforderlichen zusätzlichen Angaben zu verlangen. Für das Einlangen der zusätzlichen Angaben ist eine angemessene Frist zu bestimmen. Die Entscheidungsfristen nach den §§ 20 und 21 bleiben dadurch unverändert.
-(3) Ist die rechtliche Würdigung als Straftat nach Anhang I offensichtlich fehlerhaft oder hat die betroffene Person dagegen begründete Einwände erhoben, so hat der Untersuchungsrichter nach Abs. 2 vorzugehen, wenn sonst die Übergabe unzulässig wäre.
+(3) Ist die rechtliche Würdigung als Straftat nach Anhang I, Teil A, offensichtlich fehlerhaft oder hat die betroffene Person dagegen begründete Einwände erhoben, so hat der Untersuchungsrichter nach Abs. 2 vorzugehen, wenn sonst die Übergabe unzulässig wäre.
 (4) Die Vollstreckung des Europäischen Haftbefehls ist auf Grund von Einwänden der betroffenen Person abzulehnen, wenn ihre Übergabe die in Art. 6 des Vertrags über die Europäische Union anerkannten Grundsätze verletzen würde oder objektive Anhaltspunkte dafür vorliegen, dass der Haftbefehl zum Zweck der Verfolgung oder Bestrafung der betroffenen Person aus Gründen ihres Geschlechts, ihrer Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache oder politischen Überzeugung oder sexuellen Ausrichtung erlassen worden ist oder die Stellung dieser Person aus einem dieser Gründe sonst beeinträchtigt würde. Eine Prüfung der Einwände kann unterbleiben, wenn die betroffene Person die Einwände vor den zuständigen Justizbehörden des Ausstellungsstaats, vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Gemeinschaften hätte geltend machen können.
 
 ## § 20
@@ -514,10 +514,11 @@ Vollstreckung ausländischer Geldstrafen
 (2) Einem Ersuchen eines Mitgliedstaats um Vollstreckung einer rechtskräftig verhängten Geldstrafe darf nur entsprochen werden, wenn gewährleistet ist, dass der ersuchende Mitgliedstaat einem gleichartigen österreichischem Ersuchen entsprechen würde oder völkerrechtliche Übereinkommen zur Vollstreckung solcher Geldstrafen verpflichten. Im Übrigen gilt § 3 ARHG.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40052029","since":"2004-05-01"} -->
+<!-- {"label":"§ 54","id":"NOR40088454","since":"2007-06-30"} -->
 
-Fünfter Abschnitt
-Erwirkung der Vollstreckung
+**Fünfter Abschnitt**
+**Vollstreckung von Freiheitsstrafen und vorbeugenden Maßnahmen**
+**Erwirkung der Vollstreckung**
 § 54. (1) Die Vollstreckung österreichischer strafgerichtlicher Entscheidungen durch andere Mitgliedstaaten ist gemäß den Bestimmungen des § 76 ARHG zu erwirken.
 (2) Beträgt der Rest der zu vollstreckenden Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme mehr als ein Jahr, so ist die Möglichkeit der Übernahme der Strafvollstreckung durch den Mitgliedstaat zu prüfen in dem der Betroffene seinen Wohnsitz hatte.
 (3) Bedarf es auf Grund zwischenstaatlicher Vereinbarungen nicht der Zustimmung des Betroffenen zur Vollstreckung in einem Mitgliedstaat, so ist das Ersuchen um Übernahme der Strafvollstreckung unter der Bedingung der Beachtung des Grundsatzes des § 31 zu stellen.
@@ -730,9 +731,9 @@ Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe
 (2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Mitgliedstaat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zu Grunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter die Geltung der österreichischen Gesetze fallenden Straftat dient.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40059167","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 77","id":"NOR40088456","since":"2007-06-30","amended_by":"BGBl. I Nr. 38/2007"} -->
 
-**In-Kraft-Treten und Übergangsbestimmungen**
+In-Kraft-Treten und Übergangsbestimmungen
 § 77. (1) Dieses Bundesgesetz tritt mit Ausnahme des Zweiten Abschnitts des III. Hauptstücks mit 1. Mai 2004 in Kraft. Ab diesem Zeitpunkt sind im Verhältnis zu jenen Mitgliedstaaten, die den europäischen Haftbefehl bereits anwenden, folgende völkerrechtliche Vereinbarungen durch dieses Bundesgesetz ersetzt:
 - 1. das Europäische Auslieferungsübereinkommen vom 13. Dezember 1957, BGBl. Nr. 320/1969, das dazugehörige Zweite Zusatzprotokoll vom 17. März 1978, BGBl. Nr. 297/1983, der Vertrag vom 31. Jänner 1972 zwischen der Republik Österreich und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung, BGBl. Nr. 35/1977, der Vertrag vom 20. Februar 1973 zwischen der Republik Österreich und der Italienischen Republik über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung, BGBl. Nr. 559/1977, und das Europäische Übereinkommen zur Bekämpfung des Terrorismus vom 27. Jänner 1977, BGBl. Nr. 446/1978, soweit es sich auf die Auslieferung bezieht,
 - 2. das Übereinkommen zwischen den Mitgliedstaaten der Europäischen Gemeinschaften über die Vereinfachung und Modernisierung der Verfahren zur Übermittlung von Auslieferungsersuchen vom 26. Mai 1989, BGBl. III Nr. 136/1999,
@@ -749,6 +750,7 @@ Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe
 (9) In diesem Bundesgesetz enthaltene Verweisungen auf andere Rechtsvorschriften des Bundes oder völkerrechtliche Vereinbarungen sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 (10) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz und für Inneres – je nach ihrem Wirkungsbereich – betraut.
 (11) Abs. 6 und 7 und die §§ 24, 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
+(12) Die §§ 1, 2, 52 bis 52n und 53 bis 53m sowie die Anhänge I, V und VI in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2007 treten mit 1. Juli 2007 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40052053","since":"2004-05-01"} -->
