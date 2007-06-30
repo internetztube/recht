@@ -171,12 +171,13 @@ für den einzelnen Verletzten begrenzt.
 § 20. Für Klagen, die auf Grund dieses Bundesgesetzes erhoben werden, ist auch das Gericht zuständig, in dessen Sprengel sich der Unfall ereignet hat. Bei diesem Gericht können auch anderweitige aus dem Schadenfall abgeleitete Klageansprüche gegen den Betriebsunternehmer oder den Halter oder einen sonst Ersatzpflichtigen erhoben werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40055774","since":"2004-08-11","amended_by":"BGBl. I Nr. 115/2004"} -->
+<!-- {"label":"§ 21","id":"NOR40088476","since":"2007-06-30","amended_by":"BGBl. I Nr. 37/2007"} -->
 
-Inkrafttreten.
+**Inkrafttreten.**
 § 21. (1) Dieses Bundesgesetz tritt mit dem ersten Tage des auf die Kundmachung folgenden dritten Monats in Kraft.
 (2) Die §§ 15, 16 und 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 31. Dezember 2001 ereignet haben.
 (3) Die §§ 2, 3, 15, 16 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2004 treten mit 1. Oktober 2004 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 30. September 2004 ereignet haben.
+(4) Die §§ 15 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2007 treten mit 1. Juli 2007 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 30. Juni 2007 ereignet haben.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40055775","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
@@ -222,6 +223,13 @@ Inkrafttreten.
 (1) Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
 (2) Dieses Bundesgesetz ist nur auf Unfälle anzuwenden, die sich nach seinem Inkrafttreten ereignen. Für Unfälle, die sich vorher ereignet haben, gelten die bisherigen Vorschriften.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Verkehr betraut.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40088477","since":"2007-06-30"} -->
+
+**Artikel X**
+**(Anm.: aus BGBl. I Nr. 37/2007, zu den §§ 15 und 16, BGBl. Nr. 48/1959)**
+Mit diesem Bundesgesetz wird die Richtlinie 2005/14/EG des Europäischen Parlamentes und des Rates vom 11. Mai 2005 zur Änderung der Richtlinien 72/166/EWG, 84/5/EWG, 88/357/EWG und 90/232/EWG des Rates sowie der Richtlinie 2000/26/EG des Europäischen Parlaments und des Rates über die Kraftfahrzeug-Haftpflichtversicherung (ABl. Nr. L 149 vom 11. 6. 2005, S. 14) umgesetzt.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160353","since":"1998-01-01"} -->
