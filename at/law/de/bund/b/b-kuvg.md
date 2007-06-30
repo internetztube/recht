@@ -2553,6 +2553,15 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 2. mit 1. August 2006 die §§ 20b Abs. 3 Z 2 und 56 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006.
 (Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 32/2007)
 
+## § 217
+<!-- {"label":"§ 217","id":"NOR40088228","since":"2007-06-30","amended_by":"BGBl. I Nr. 32/2007"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 32/2007**
+§ 217. (1) §§ 7a Abs. 1, 56 Abs. 6 und 6a treten mit 1. Juli 2007 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2007 in Kraft.
+(2) § 216 Abs. 2 und 3 treten rückwirkend mit Ablauf des 27. Juli 2006 außer Kraft.
+(3) Mit dem (der) Versicherten nicht verwandte, andersgeschlechtliche Personen, die nach § 56 Abs. 6 in der am 30. Juni 2007 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt bereits das 27. Lebensjahr vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert.
+(4) Mit dem (der) Versicherten nicht verwandte, andersgeschlechtliche Personen, die nach § 56 Abs. 6 in der am 30. Juni 2007 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt das 27. Lebensjahr noch nicht vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert, längstens jedoch bis zum Ablauf des 31. Dezember 2010.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
