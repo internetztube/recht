@@ -1205,25 +1205,21 @@ Gebührenfreiheit
 
 § 126. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
-## § 127
-<!-- {"label":"§ 127","id":"NOR12014024","since":"1993-05-01"} -->
-
-§ 127. (1) (Verfassungsbestimmung) Mit dem Wirksamwerden dieses Bundesgesetzes tritt § 62a der Nationalrats-Wahlordnung 1971, BGBl. Nr. 391/1970, in der Fassung des Bundesgesetzes BGBl. Nr. 148/1990, außer Kraft.
-(2) Mit dem Wirksamwerden dieses Bundesgesetzes treten unbeschadet des Abs. 3 die übrigen Bestimmungen der Nationalrats-Wahlordnung 1971, BGBl. Nr. 391/1970, in der Fassung der Bundesgesetze BGBl. Nr. 194/1971, 280/1973, 403/1977, 93/1979, 136/1983, 232/1984, 148/1990 und der Kundmachung BGBl. Nr. 19/1988, außer Kraft.
-(3) Die allfällige Berufung von nicht gewählten Bewerbern in den vor dem Inkrafttreten dieses Bundesgesetzes zuletzt gewählten Nationalrat obliegt den nach der Nationalrats-Wahlordnung 1971 bestellten Wahlbehörden. Diese haben auch bis zur Konstituierung der nach diesem Bundesgesetz gebildeten Wahlbehörden die nach dem Wählerevidenzgesetz 1973, BGBl. Nr. 601/1973 in der Fassung der Bundesgesetze BGBl. Nr. 427/1985 und 148/1990, den Wahlbehörden zukommenden Aufgaben zu besorgen. Hiebei sind auf diese Wahlbehörden die Bestimmungen der Nationalrats-Wahlordnung 1971 anzuwenden.
-
 ## § 128
 <!-- {"label":"§ 128","id":"NOR12014025","since":"1993-05-01"} -->
 
 § 128. Der Bundesminister für Inneres hat unmittelbar nach dem Inkrafttreten dieses Bundesgesetzes auf Grund des endgültigen Ergebnisses der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung die Zahl der auf jeden Wahlkreis gemäß § 4 entfallenden Mandate zu ermitteln und im Bundesgesetzblatt kundzumachen. § 5 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40045238","since":"2003-10-29","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 129","id":"NOR40088082","since":"2007-06-30","amended_by":"BGBl. I Nr. 28/2007"} -->
 
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
 (1a) § 24 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (1b) Die §§ 28 Abs. 4, 43 Abs. 4, 58 Abs. 3, 62 Abs. 3, 64 Abs. 2, 66 Abs. 4 und 77 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (1c) § 21 Abs. 1, § 23 Abs. 1 und 3, § 41, § 42 Abs. 2 und 3 und § 129 Abs. 2 letzter Satz sowie die Anlage 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
+(1d) Die §§ 2 Abs. 2, 4 Abs. 2 und 3, 5, 12 Abs. 2, 15 Abs. 2 und 3, 20a samt Überschrift, 21 Abs. 1, 25 Abs. 4 und 5, 26 Abs. 1, 38 Abs. 1, 39, 40 Abs. 1 und 3, 41, 42 Abs. 3, 45 samt Überschrift, 46 Abs. 3, 49 Abs. 6, 52 Abs. 2, 6 und 7, 54, 56 Abs. 1, 59, 60 samt Überschrift, 61 Abs. 1, 65 samt Überschrift, 66 Abs. 3, 67 Abs. 3, 68 samt Überschrift, 69 Abs. 1, 71 samt Überschrift, 72 Abs. 1, 73, 76 Abs. 3, 77 Abs. 1, 78 Abs. 1, 79 Abs. 3, 84, 85, 86 Abs. 2, 87
+Abs. 2, 90, 94 Abs. 2, 95, 96, 98 Abs. 2 und 5, 99 Abs. 2 und 5, 102
+Abs. 2, 103 Abs. 2 und 5, 104, 106, 108 Abs. 5, 111 Abs. 2 und 4, 114 Abs. 1, 118 Abs. 2 und 4, 119 samt Überschrift, 124 Abs. 2 und 3, 125, 128 samt Überschrift, 129 Abs. 2 sowie die Anlage 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2007 treten mit 1. Juli 2007 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des § 60 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 125 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## Anl. 1
