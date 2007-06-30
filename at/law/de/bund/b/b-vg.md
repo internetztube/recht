@@ -1696,7 +1696,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40069538","since":"2005-10-28","amended_by":"BGBl. I Nr. 121/2005"} -->
+<!-- {"label":"Art. 151","id":"NOR40088002","since":"2007-06-30","amended_by":"BGBl. I Nr. 27/2007"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1755,6 +1755,10 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (33) Art.129a, Art.129b und Art.129c Abs.1, 3, 5 und 7 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2005 treten mit 1.Jänner 2006 Kraft.
 (34) Art.9a Abs.3 und 4, Art.10 Abs.1 Z15 und Art.102 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.106/2005 treten mit 1.Jänner 2006 in Kraft.
 (35) Art.88a in der Fassung des Bundesgesetzes BGBl.I Nr.121/2005 tritt mit 1.November 2005 in Kraft.
+(36) Für das In-Kraft-Treten der durch das Bundesverfassungsgesetz BGBl.I Nr.27/2007 geänderten oder eingefügten Bestimmungen und das Außer-Kraft-Treten der durch dieses Bundesverfassungsgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. Art.23a Abs.1, 3 und 4, Art.26 Abs.1, 4, 6 und 8, Art.30 Abs.3, Art.41 Abs.3, Art.46, Art.49b Abs.1 erster Satz und Abs.3 zweiter Satz, Art.60 Abs.1 und Abs.3 erster Satz, Art.95 Abs.1, 2, 4 und 5, Art.117 Abs.2 und 6 sowie Art.151 Abs.33a treten mit 1.Juli 2007 in Kraft; gleichzeitig tritt Art.23a Abs.5 und 6 außer Kraft. Die landesrechtlichen Vorschriften sind bis zum Ablauf des 31.Dezember 2007 der neuen Rechtslage anzupassen.
+- 2. Art.26a tritt mit 1.Juli 2007 in Kraft. Die Umbildung der Bundeswahlbehörde nach dieser Bestimmung hat bis zum Ablauf des 31.August 2007 zu erfolgen; die näheren Bestimmungen darüber werden durch die Wahlordnung zum Nationalrat getroffen.
+- 3. Art.27 Abs.1, Art.92 Abs.2 zweiter Satz, Art.122 Abs.5, Art.134 Abs.5 und Art.147 Abs.5 treten mit Beginn der XXIV. Gesetzgebungsperiode in Kraft. Auf Personen, die am Beginn der XXIV. Gesetzgebungsperiode bereits eine Funktion im Sinne des Art.92 Abs.2 zweiter Satz, Art.122 Abs.5, Art.134 Abs.5 und Art.147 Abs.5 ausüben, sind diese Bestimmungen in der bis zu diesem Zeitpunkt geltenden Fassung weiterhin anzuwenden.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
