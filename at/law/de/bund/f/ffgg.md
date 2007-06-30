@@ -13,15 +13,15 @@ language_status: "official"
 # Forschungsförderungsgesellschaftsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40053624","since":"2004-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40088293","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
 
 **Errichtung der Österreichischen Forschungsförderungsgesellschaft mbH**
-§ 1. (1) Zur Durchführung von Maßnahmen, die der Forschung, Technologieentwicklung und Innovation in Österreich dienen, wird die Österreichische Forschungsförderungsgesellschaft mbH (in weiterer Folge “Gesellschaft”) errichtet. Die Gesellschaft entsteht mit In-Kraft-Treten dieses Bundesgesetzes. § 2 Abs. 1 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz - GmbHG), RGBl. Nr. 58/1906, ist nicht anzuwenden. Sämtliche Geschäftsanteile der Gesellschaft stehen im Eigentum des Bundes.
-(2) Die Gesellschafterrechte sind vom Bundesminister für Verkehr, Innovation und Technologie und vom Bundesminister für Wirtschaft und Arbeit gemeinsam auszuüben. In Angelegenheiten, die die europäischen Rahmenprogramme für Forschung und Entwicklung sowie deren Begleitprogramme behandeln, ist das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur herzustellen.
+§ 1. (1) Zur Durchführung von Maßnahmen, die der Forschung, Technologieentwicklung und Innovation in Österreich dienen, wird die Österreichische Forschungsförderungsgesellschaft mbH (in weiterer Folge „Gesellschaft“) errichtet. Die Gesellschaft entsteht mit In-Kraft-Treten dieses Bundesgesetzes. § 2 Abs. 1 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, ist nicht anzuwenden. Sämtliche Geschäftsanteile der Gesellschaft stehen im Eigentum des Bundes.
+(2) Die Gesellschafterrechte sind vom Bundesminister für Verkehr, Innovation und Technologie und vom Bundesminister für Wirtschaft und Arbeit gemeinsam auszuüben. In Angelegenheiten, die die europäischen Rahmenprogramme für Forschung und Entwicklung sowie deren Begleitprogramme behandeln, ist das Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung herzustellen.
 (3) Das Stammkapital der Gesellschaft beträgt 35 000,-- Euro und ist vor Anmeldung der Gesellschaft je zur Hälfte vom Bundesminister für Verkehr, Innovation und Technologie und vom Bundesminister für Wirtschaft und Arbeit einzuzahlen. Das Stammkapital wird mit Eintragung der Übertragungen des Vermögens gemäß § 2 Abs. 1 bis 4 in das Firmenbuch der Gesellschaft von 35 000,-- Euro um 14 535 000,-- Euro auf 14 570 000,-- Euro erhöht. Die durch die Erhöhung des Stammkapitals neu geschaffene Stammeinlage im Nennbetrag von 14 535 000,-- Euro ist durch die Übertragung des Vermögens gemäß § 2 Abs. 1 bis 4 zur Gänze aufgebracht.
 (4) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma oder der Abkürzung ihrer Firma (einschließlich Logo) das Bundeswappen beizusetzen.
-(5) Die Gesellschaft ist unter Beifügung der Errichtungserklärung und der gemäß GmbH-Gesetz - GmbHG geforderten Angaben beim Handelsgericht Wien rückwirkend zum Stichtag ihres Entstehens zum Firmenbuch anzumelden.
-(6) Soweit dieses Gesetz keine oder keine abweichenden Bestimmungen enthält, ist auf die Gesellschaft das GmbH-Gesetz - GmbHG anzuwenden.
+(5) Die Gesellschaft ist unter Beifügung der Errichtungserklärung und der gemäß GmbH-Gesetz – GmbHG geforderten Angaben beim Handelsgericht Wien rückwirkend zum Stichtag ihres Entstehens zum Firmenbuch anzumelden.
+(6) Soweit dieses Gesetz keine oder keine abweichenden Bestimmungen enthält, ist auf die Gesellschaft das GmbH-Gesetz – GmbHG anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40053625","since":"2004-09-01"} -->
@@ -36,11 +36,11 @@ language_status: "official"
 (7) Für Zwecke der Eintragung der Kapitalerhöhung in das Firmenbuch sind die nach handelsrechtlichen Grundsätzen aufgestellten und geprüften Jahresabschlüsse der TIG, des FFF und des BIT vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40053626","since":"2004-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40088294","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
 
 **Aufgaben der Gesellschaft**
 § 3. (1) Aufgabe der Gesellschaft ist die Förderung von Forschung, Technologie, Entwicklung und Innovation (FTE) zum Nutzen Österreichs.
-(2) Die Gesellschaft ist zur Durchführung und Abwicklung von jeglichen Maßnahmen und Tätigkeiten, die der FTE-Förderung dienen, berechtigt. Dazu zählen insbesondere:
+(2) Die Gesellschaft ist zur Durchführung und Abwicklung von jeglichen Maßnahmen und Tätigkeiten auf nationaler und internationaler Ebene, die der FTE-Förderung dienen, berechtigt. Dazu zählen insbesondere:
 - 1. Förderung von Forschungs- und Entwicklungsvorhaben natürlicher und juristischer Personen;
 - 2. Durchführung strategischer Fördermaßnahmen und -programme für FTE;
 - 3. Förderung der Kooperation von Wissenschaft und Wirtschaft;
@@ -72,14 +72,14 @@ language_status: "official"
 - 6. sonstigen Einnahmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40053629","since":"2004-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40088295","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
 
 **Aufsichtsrat**
 § 6. (1) Die Gesellschaft hat einen Aufsichtsrat. Der Aufsichtsrat besteht aus zehn Mitgliedern. Bei Stimmengleichheit gibt, außer im Falle von einstimmig oder mit qualifizierter Mehrheit zu fassenden Beschlüssen, die Stimme des Aufsichtsratsvorsitzenden den Ausschlag.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie bestellt den Vorsitzenden und ein weiteres Mitglied, der Bundesminister für Bildung, Wissenschaft und Kultur bestellt den Stellvertreter des Vorsitzenden des Aufsichtsrates. Je ein Aufsichtsratsmitglied wird vom Bundesminister für Wirtschaft und Arbeit, vom Bundesminister für Finanzen, von der Wirtschaftskammer Österreich, von der Vereinigung der Österreichischen Industrie sowie von der Bundesarbeitskammer entsandt. Zwei weitere Mitglieder mit unternehmerischer Erfahrung werden vom Bundesminister für Verkehr, Innovation und Technologie und vom Bundesminister für Wirtschaft und Arbeit einvernehmlich bestellt.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie entsendet den Vorsitzenden sowie zwei weitere Mitglieder, der Bundesminister für Wirtschaft und Arbeit den stellvertretenden Vorsitzenden sowie zwei weitere Mitglieder des Aufsichtsrates. Die Bundesminister haben bei der Ausübung ihrer Entsendungsrechte darauf zu achten, dass jeweils zumindest eines der zu entsendenden Mitglieder über unternehmerische Erfahrung verfügt. Je ein Aufsichtsratsmitglied wird von der Vereinigung der Österreichischen Industrie, der Wirtschaftskammer Österreich, der Bundesarbeiterkammer, sowie dem Österreichischen Gewerkschaftsbund entsandt.
 (3) Der Vorsitzende des Aufsichtsrates hat über unternehmerische Erfahrung zu verfügen.
 (4) Der Vorsitzende und der Stellvertreter des Vorsitzenden des Rates für Forschung und Technologieentwicklung sowie der Vorsitzende des Aufsichtsrates des Fonds zur Förderung der wissenschaftlichen Forschung (Wissenschaftsfonds) sind den Sitzungen des Aufsichtsrates zur Beratung beizuziehen.
-(5) Auf die Entsendung der Mitglieder der betrieblichen Arbeitnehmervertretung sind die einschlägigen Bestimmungen des Bundesgesetzes betreffend die Arbeitsverfassung (Arbeitsverfassungsgesetz - ArbVG), BGBl. Nr. 22/1974, anzuwenden.
+(5) Auf die Entsendung der Mitglieder der betrieblichen Arbeitnehmervertretung sind die einschlägigen Bestimmungen des Bundesgesetzes betreffend die Arbeitsverfassung (Arbeitsverfassungsgesetz – ArbVG), BGBl. Nr. 22/1974, anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40053630","since":"2004-09-01"} -->
@@ -90,12 +90,12 @@ language_status: "official"
 (3) Der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Wirtschaft und Arbeit haben gemeinsam ehestmöglich die für die Bestellung der ersten Geschäftsführung der Gesellschaft erforderlichen Veranlassungen zu treffen, insbesondere die Stellenausschreibung gemeinsam vorzunehmen und die Bestellungs- und Entsendungsakte zu setzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40053631","since":"2004-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40088296","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
 
 **Programme und Unternehmenskonzept**
 § 8. (1) Die Gesellschaft hat unter Bedachtnahme auf die Ziele und Prinzipien der gesamtösterreichischen Forschungs- und Technologiepolitik, insbesondere der Forschungsstrategien des Bundes, Mehrjahresprogramme für die Umsetzung der in § 3 genannten Aufgaben zu erstellen.
 (2) Die Mehrjahresprogramme sind durch jährliche Arbeitsprogramme zu operationalisieren. Die Gesellschaft hat bis 30. September eines jeden Jahres ein Arbeitsprogramm samt Jahresbudget für das Folgejahr und Vorschaurechnungen vorzulegen. Für 2005 ist ein interimistisches Arbeitsprogramm bis spätestens 31. Oktober 2004 zur Genehmigung vorzulegen.
-(3) Die Programme werden von den Geschäftsführern erarbeitet, vom Aufsichtsrat beschlossen und sind dem Bundesminister für Verkehr, Innovation und Technologie sowie dem Bundesminister für Wirtschaft und Arbeit zur Genehmigung vorzulegen. Diese Bundesminister haben hinsichtlich der europäischen Rahmenprogramme für Forschung und Entwicklung das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur herzustellen. Das Mehrjahresprogramm ist der Öffentlichkeit zugänglich zu machen und dem Präsidenten des Nationalrates zur Information der Abgeordneten zu übermitteln.
+(3) Die Programme werden von den Geschäftsführern erarbeitet, vom Aufsichtsrat beschlossen und sind dem Bundesminister für Verkehr, Innovation und Technologie sowie dem Bundesminister für Wirtschaft und Arbeit zur Genehmigung vorzulegen. Diese Bundesminister haben hinsichtlich der europäischen Rahmenprogramme für Forschung und Entwicklung das Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung herzustellen. Das Mehrjahresprogramm ist der Öffentlichkeit zugänglich zu machen und dem Präsidenten des Nationalrates zur Information der Abgeordneten zu übermitteln.
 (4) Das erste Mehrjahresprogramm ist bis spätestens 12 Monate nach In-Kraft-Treten dieses Gesetzes vorzulegen. Gleichzeitig mit dem ersten Mehrjahresprogramm hat die Gesellschaft ein vom Aufsichtsrat beschlossenes Unternehmenskonzept zur angestrebten Weiterentwicklung der Gesellschaft und ihrer Geschäftsbereiche dem Bundesminister für Verkehr, Innovation und Technologie sowie dem Bundesminister für Wirtschaft und Arbeit zur Genehmigung vorzulegen.
 
 ## § 9
@@ -168,14 +168,14 @@ language_status: "official"
 § 17. Dieses Bundesgesetz tritt mit 1. September 2004 in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40053641","since":"2004-09-01"} -->
+<!-- {"label":"§ 18","id":"NOR40088297","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
 
 § 18. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 3 sowie der §§ 11 bis 15 der Bundesminister für Finanzen,
 - 2. hinsichtlich des § 4 Abs. 1 der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen,
-- 3. hinsichtlich des § 6 Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie oder der Bundesminister für Wirtschaft und Arbeit oder der Bundesminister für Bildung, Wissenschaft und Kultur oder der Bundesminister für Finanzen,
+- 3. hinsichtlich des § 6 Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie oder der Bundesminister für Wirtschaft und Arbeit,
 - 4. hinsichtlich des § 14 Abs. 2 der Bundesminister für Justiz,
-- 5. hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Wirtschaft und Arbeit gemeinsam, hinsichtlich des § 1 Abs. 2 2. Satz sowie des § 8 Abs. 3 2. Satz im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur.
+- 5. hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Wirtschaft und Arbeit gemeinsam, hinsichtlich des § 1 Abs. 2 2. Satz sowie des § 8 Abs. 3 2. Satz im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053642","since":"2004-09-01"} -->
