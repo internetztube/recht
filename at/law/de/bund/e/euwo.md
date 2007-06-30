@@ -779,7 +779,7 @@ zum Europäischen Parlament gleichzeitig mit anderen Wahlen
 § 90. Mit der Vollziehung der §§ 2 Abs. 1 und 2 sowie 89 Abs. 7 ist die Bundesregierung, mit der Vollziehung des § 89 Abs. 1 bis 6 sind je nach ihrem Wirkungsbereich der Bundesminister für Inneres und der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der übrigen Bestimmungen dieses Artikels mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres und hinsichtlich des § 46 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40054260","since":"2004-07-31","amended_by":"BGBl. I Nr. 89/2004"} -->
+<!-- {"label":"§ 91","id":"NOR40088023","since":"2007-06-30","amended_by":"BGBl. I Nr. 28/2007"} -->
 
 **In-Kraft-Treten**
 § 91. (1) Die §§ 16 Abs. 4, 31 Abs. 5 und 6, 45 Abs. 3, 48 Abs. 3, 50 Abs. 2, 52 Abs. 4 und 61 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -788,6 +788,7 @@ zum Europäischen Parlament gleichzeitig mit anderen Wahlen
 (4) In der Fassung des Bundesgesetzes BGBl. I Nr. 89/2004 treten in Kraft:
 - 1. § 91 Abs. 1 und Abs. 3 neu mit Ablauf des 30. Dezember 2003;
 - 2. das Inhaltsverzeichnis gleichzeitig mit dem Beschluss des Rates der Europäischen Union vom 25. Juni 2002 (2002/772/EG, Euratom) zur Änderung des Akts zur Einführung allgemeiner unmittelbarer Wahlen der Abgeordneten des Europäischen Parlaments im Anhang zum Beschluss 76/787/EGKS, EWG, Euratom.
+(5) Die §§ 1, 3 Abs. 2, 4, 9a samt Überschrift, 10, 13 Abs. 4 und 5, 14 Abs. 1, 26 Abs. 1, 27, 28 Abs. 3, 29, 30 Abs. 2, 31 Abs. 4, 33 samt Überschrift, 34 Abs. 1, 36 Abs. 1, 39 Abs. 2, 7 und 8, 41, 46 samt Überschrift, 47 Abs. 1, 51 samt Überschrift, 54 Abs. 2, 55 Abs. 1, 58 Abs. 1, 59, 66 Abs. 1, 67 Abs. 2 und 6, 68 Abs. 2, 69 Abs. 2, 72, 74, 75 Abs. 3, 76 Abs. 1 und 3, 77 Abs. 5, 78 Abs. 6, 82 samt Überschrift, 85 Abs. 2 und 3, 86, 90, die Anlage 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2007 treten mit 1. Juli 2007 in Kraft. (Anm.: in der Aufzählung fehlt der Titel)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12015745","since":"1996-03-15"} -->
