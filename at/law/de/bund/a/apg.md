@@ -254,6 +254,16 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 **(3. Novelle)**
 § 19. Die §§ 13 Abs. 1 und 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 treten mit 1. Jänner 2007 in Kraft.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR40088335","since":"2007-06-30","amended_by":"BGBl. I Nr. 31/2007"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 31/2007 (4. Novelle)**
+§ 20. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2007 die §§ 15 Abs. 4 Z 2 und 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007;
+- 2. rückwirkend mit 1. Jänner 2007 § 4 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007.
+(2) § 4 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Schwerarbeitspensionen mit Stichtag ab dem 1. Jänner 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+(3) § 15 Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auch auf Korridorpensionen mit Stichtag vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40080772","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
