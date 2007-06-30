@@ -177,11 +177,12 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 (8) Die §§ 1 Abs. 4, 4 Abs. 5 und 7, 8 Abs. 2, 12 Abs. 5, 6 und 8 sowie 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40068663","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40088242","since":"2007-06-30","amended_by":"BGBl. I Nr. 35/2007"} -->
 
 § 19. (1) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 tritt mit 1. Juli 1998 in Kraft. Für das Kalenderjahr 1998 ist der Pauschalbetrag gemäß § 12 Abs. 5 letzter Satz gesondert unter Berücksichtigung bereits einbehaltener Einhebungsvergütungen festzusetzen.
 (2) § 1 Abs. 5 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 treten mit 1. August 1998 in Kraft.
 (3) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 tritt mit 1. September 2005 in Kraft.
+(4) § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007 tritt mit 1. Juni 2007, § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007 tritt mit 1. Jänner 2007 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40088243","since":"2007-01-01","amended_by":"BGBl. I Nr. 35/2007"} -->
