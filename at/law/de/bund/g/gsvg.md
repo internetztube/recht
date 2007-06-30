@@ -4652,6 +4652,24 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (2) Die Richtsätze nach § 150 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2006 sind abweichend von § 150 Abs. 2 in Verbindung mit § 51 für das Kalenderjahr 2007 nicht zu vervielfachen.
 (3) Personen, die im Jänner 2007 Anspruch auf Ausgleichszulage haben, gebührt keine Einmalzahlung nach § 315. Ergibt sich jedoch auf Grund der Anpassung mit dem Anpassungsfaktor und der Einmalzahlung nach § 315 ein höherer Betrag als auf Grund der Erhöhung der Ausgleichszulagenrichtsätze mit 1. Jänner 2007, so ist der Unterschiedsbetrag als besondere Einmalzahlung auszuzahlen. Auf die besondere Einmalzahlung ist § 315 Abs. 2 anzuwenden.
 
+## § 317
+<!-- {"label":"§ 317","id":"NOR40088277","since":"2007-06-30","amended_by":"BGBl. I Nr. 31/2007"} -->
+
+**Schlussbestimmungen zu Art. 2 Teil 1 des Bundesgesetzes BGBl. I Nr. 31/2007 (32. Novelle)**
+§ 317. (1) Die §§ 83 Abs. 8 und 195 Abs. 1, 3, 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 treten mit 1. Juli 2007 in Kraft.
+(2) § 195 Abs. 6 tritt mit Ablauf des 30. Juni 2007 außer Kraft.
+
+## § 318
+<!-- {"label":"§ 318","id":"NOR40088278","since":"2007-06-30","amended_by":"BGBl. I Nr. 31/2007"} -->
+
+**Schlussbestimmungen zu Art. 2 Teil 2 des Bundesgesetzes BGBl. I Nr. 31/2007 (32. Novelle)**
+§ 318. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2007 die §§ 33 Abs. 10, 298 Abs. 7, 12, 13a und 13b sowie 306 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007;
+- 2. rückwirkend mit 1. Jänner 2007 der § 316 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007;
+- 3. rückwirkend mit 1. Jänner 2006 § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007.
+(2) Der Anwendung des § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 steht die Rechtskraft bereits ergangener Entscheidungen nicht entgegen.
+(3) § 298 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Antrag des Pensionsbeziehers/der Pensionsbezieherin auch auf Alterspensionen mit Stichtag nach dem 31. Dezember 2003 und vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
