@@ -602,7 +602,7 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (5) In den Fällen des § 9 Abs. 1 zweiter Satz ist eine niedrigere Einstufung gegenüber der Einstufung nach dem jeweiligen Landespflegegeldgesetz wegen der gesetzlichen Änderung der Anspruchsvoraussetzungen gemäß § 4 Abs. 2 oder wegen des Außerkrafttretens der §§ 7 und 8 der Einstufungsverordnung nur dann zulässig, wenn auch eine wesentliche Veränderung im Ausmaß des Pflegebedarfes eingetreten ist. Dies gilt sinngemäß auch für Fälle, in denen die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Jänner 1999 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Diese Bestimmungen sind auch im gerichtlichen Verfahren anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40078379","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
+<!-- {"label":"§ 49","id":"NOR40088341","since":"2007-06-30","amended_by":"BGBl. I Nr. 34/2007"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -616,6 +616,8 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (7) § 5, § 44 Abs. 5 und § 47 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 (8) § 12 Abs. 1 Z 1 und Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005 tritt mit 1. Jänner 2006 in Kraft.
 (9) § 22 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2006 tritt mit 1. Jänner 2007 in Kraft.
+(10) § 12 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 tritt mit 1. Juli 2007 in Kraft.
+(11) §§ 12 Abs. 3 Z 1, 21b und 25a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2007 treten mit 1. Juli 2007 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->
