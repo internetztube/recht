@@ -100,6 +100,11 @@ Unberührt bleiben die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs wo
 
 § 9c. Die §§ 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2004 treten mit 1. Oktober 2004 in Kraft. Die geänderten Bestimmungen sind auf Schadensereignisse anzuwenden, die sich nach dem 30. September 2004 ereignet haben.
 
+## § 9d
+<!-- {"label":"§ 9d","id":"NOR40088495","since":"2007-06-30","amended_by":"BGBl. I Nr. 37/2007"} -->
+
+§ 9d. Die §§ 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2007 treten mit 1. Juli 2007 in Kraft. Die geänderten Bestimmungen sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 2007 ereignet haben.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160134","since":"1943-09-01"} -->
 
@@ -109,6 +114,13 @@ Für die Alpen- und Donau-Reichsgaue und für den Reichsgau Sudetenland gilt fol
 - 1. im Artikel 1 Nr. 1 dieses Gesetzes (§ 1a Abs. 4 des Reichshaftpflichtgesetzes) tritt an Stelle des § 254 des Bürgerlichen Gesetzbuchs der § 1304 des Allgemeinen Bürgerlichen Gesetzbuchs;
 - 2. im Artikel 1 Nr. 7 dieses Gesetzes (§ 9a des Reichshaftpflichtgesetzes) treten an Stelle der Worte „Unberührt bleiben die reichsgesetzlichen Vorschriften“ die Worte „Unberührt bleiben die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs“;
 - 3. sind bei einem durch eine Anlage im Sinne des § 1a verursachten Schaden mehrere Haftpflichtige vorhanden, so haften sie zur ungeteilten Hand, auch soweit sie nicht Inhaber einer schädigenden Anlage sind.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40088496","since":"2007-06-30"} -->
+
+**Artikel X**
+**(Anm.: aus BGBl. I Nr. 37/2007, zu den §§ 7a und 7b, dRGBl. S 207/1871)**
+Mit diesem Bundesgesetz wird die Richtlinie 2005/14/EG des Europäischen Parlamentes und des Rates vom 11. Mai 2005 zur Änderung der Richtlinien 72/166/EWG, 84/5/EWG, 88/357/EWG und 90/232/EWG des Rates sowie der Richtlinie 2000/26/EG des Europäischen Parlaments und des Rates über die Kraftfahrzeug-Haftpflichtversicherung (ABl. Nr. L 149 vom 11. 6. 2005, S. 14) umgesetzt.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160345","since":"1998-01-01"} -->
