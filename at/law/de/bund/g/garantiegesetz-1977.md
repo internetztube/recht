@@ -130,14 +130,16 @@ dienen,
 § 14a. Der Bundesminister für Finanzen hat vor Erlassung der Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 die mit der Eigentümervertretung der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung betrauten Bundesminister anzuhören. Die Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Garantien gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, dass Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo diese erhältlich sind. Die Gesellschaft hat die Richtlinien auch im Internet zur Abfrage bereit zu halten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40034500","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40088324","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
 
+**Abschnitt IV – Schlussbestimmungen**
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40034504","since":"2002-08-14","amended_by":"BGBl. I Nr. 130/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40088326","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
 
-§ 16. § 9, Abschnitt III und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/1998 treten mit 1. Juli 1998 in Kraft. Die Änderungen im Gesetzestitel und in § 1 Abs. 1, § 1 Abs. 2, § 1b Abs. 2, § 2, § 3, § 5, § 6 Abs. 1 und Abs. 3 lit. a und lit. b, § 7, § 7a, § 10, § 11 Abs. 1 und 2, § 12, § 14 Abs. 1 und 2 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2002 treten mit 1. Oktober 2002 in Kraft.
+§ 16. (1) § 9, Abschnitt III und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/1998 treten mit 1. Juli 1998 in Kraft. Die Änderungen im Gesetzestitel und in § 1 Abs. 1, § 1 Abs. 2, § 1b Abs. 2, § 2, § 3, § 5, § 6 Abs. 1 und Abs. 3 lit. a und lit. b, § 7, § 7a, § 10, § 11 Abs. 1 und 2, § 12, § 14 Abs. 1 und 2 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2002 treten mit 1. Oktober 2002 in Kraft.
+(2) § 1 Abs. 3, § 1b, § 7, § 11 Abs. 4, § 14 Abs. 3 und § 14a in der Fassung des Bundesgesetzes, BGBl. I Nr. 36/2007, treten mit 1. Juni 2007 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160529","since":"1981-08-01"} -->
