@@ -2772,6 +2772,13 @@ eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BP
 - 2. deren Dienstverhältnis erst nach Ablauf des Jahres 1998 begonnen hat, die aber während eines vor dem Beginn des Jahres 1999 gelegenen Zeitraumes in einem Bundesdienstverhältnis gestanden sind,
 gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1999 liegen, nur bis zum Höchstausmaß von einem Jahr auf die Fünfjahresfrist anzurechnen sind.
 
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR40093706","since":"2007-07-01"} -->
+
+**Überstellung**
+§ 80a. (1) Weist ein Vertragsbediensteter, der am 30. Juni 2007 ein aufrechtes Dienstverhältnis hatte, aufgrund der Nichterfüllung des Erfordernisses des abgeschlossenen Hochschulstudiums einen Überstellungsabzug auf, der bei Anwendung der Anlage 1 Z 1.12 lit. b BDG 1979 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 nicht zum Tragen gekommen wäre, ist seine besoldungsrechtliche Stellung auf seinen Antrag entsprechend zu verbessern.
+(2) Wird der Antrag bis spätestens 30. Juni 2008 gestellt, ist die besoldungsrechtliche Stellung mit Wirksamkeit vom 1. Juli 2007 zu verbessern. Wird der Antrag nach Ablauf des 30. Juni 2008 gestellt, wird die Verbesserung der besoldungsrechtlichen Stellung mit dem Monatsersten wirksam, der dem Tag der Antragstellung folgt.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12116854","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
