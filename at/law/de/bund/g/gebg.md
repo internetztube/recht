@@ -109,17 +109,17 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40087869","since":"2007-06-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40087870","since":"2007-07-01","amended_by":"BGBl. II Nr. 128/2007"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
 1 Abschriften
 (1) 1. Amtliche Abschriften, wenn sie von anderen Behörden als
 Gerichten ausgestellt und beglaubigt werden, von jedem Bogen feste
-Gebühr ................................................. 13 Euro,
+Gebühr ................................................. 13,20 Euro,
 2. nichtamtliche Abschriften, von den Parteien selbst verfasste,
 wenn sie von anderen Behörden als Gerichten beglaubigt werden,
-von jedem Bogen feste Gebühr ........................... 6,50 Euro.
+von jedem Bogen feste Gebühr ........................... 6,60 Euro.
 (2) Werden auf einem Bogen die Abschriften mehrerer Urkunden (Schriften) und deren Beilagen vereint und beglaubigt, so ist die Gebühr für jede Abschrift gesondert zu entrichten.
 (3) Wird vom Patentamt zur Geltendmachung von Prioritätsrechten in anderen Ländern gleichzeitig die Herstellung mehrerer Abschriften von Patentanmeldungen oder Gebrauchsmusteranmeldungen begehrt, so ist die Gebühr nur für eine Abschrift zu entrichten; auf der zweiten und jeder weiteren Abschrift ist vom Patentamt ein Vermerk über die Gebührenfreiheit nach dieser Bestimmung anzubringen.
 (4) (anm.: aufgehoben durch BGBl. I Nr. 130/1997)
@@ -130,10 +130,10 @@ feste Gebühr
 (1) 1. Erteilung einer Befugnis oder Anerkennung
 einer Befähigung oder sonstigen gesetzlichen
 Voraussetzung zur Ausübung einer Erwerbstätigkeit,
-sofern nicht unten besonders angeführt ................ 76 Euro,
+sofern nicht unten besonders angeführt ................ 77 Euro,
 2. Ernennung zum Notare, Handelsmakler, Zulassung als
 Steuerberater oder Wirtschaftsprüfer, Eintragung als
-Rechtsanwalt oder Patentanwalt ........................ 260 Euro,
+Rechtsanwalt oder Patentanwalt ........................ 263,40 Euro,
 3. Verleihung der österreichischen Staatsbürgerschaft
 a) in den Fällen des § 10 StbG, soweit es sich
 nicht um solche des § 10 Abs. 4 StbG handelt, . 900 Euro,
@@ -142,27 +142,27 @@ oder 25 Abs. 2 StbG .......:................... 200 Euro,
 c) in den Fällen der §§ 12 Z 3 und 17 ............ 200 Euro,
 d) in anderen als in lit. a bis c genannten
 Fällen ........................................ 700 Euro,
-4. Bergführerbücher ................................. 15 Euro,
-5. Trägerlegitimationen ............................. 13 Euro,
-6. Ausstellung eines Leichenpasses .................. 76 Euro,
+4. Bergführerbücher ................................. 15,20 Euro,
+5. Trägerlegitimationen ............................. 13,20 Euro,
+6. Ausstellung eines Leichenpasses .................. 77 Euro,
 7. Bewilligung zur Enterdigung einer
-Leiche ................................................ 76 Euro,
+Leiche ................................................ 77 Euro,
 8. Erteilung einer bergrechtlichen Suchbewilligung
 oder Verlängerung von deren Geltungsdauer, Erteilung
 einer bergrechtlichen Bewilligung zum Suchen und
 Erforschen nichtkohlenwasserstofführender geologischer
-Strukturen ............................................ 348 Euro,
+Strukturen ............................................ 352,50 Euro,
 9. a) Verleihung einer Bergwerksberechtigung für ein
 Grubenmaß oder eine Überschar, Genehmigung der
 Übertragung einer Bergwerksberechtigung durch
-Rechtsgeschäft unter Lebenden .................... 87 Euro,
+Rechtsgeschäft unter Lebenden .................... 88,10 Euro,
 b) Anerkennung eines bergrechtlichen
 Gewinnungsfeldes, Erteilung einer bergrechtlichen
 Speicherbewilligung oder Genehmigung der
 Übertragung einer Speicherbewilligung durch
-Rechtsgeschäft unter Lebenden .................... 725 Euro,
+Rechtsgeschäft unter Lebenden .................... 734,40 Euro,
 10. Bewilligung zur Änderung des Familiennamens oder
-des Vornamens ......................................... 348 Euro.
+des Vornamens ......................................... 352,50 Euro.
 (2) Wird die unter Z 10 genannte Bewilligung mittels eines Bescheides gleichzeitig einer Mehrheit von
 Personen erteilt, für die sie nicht schon kraft
 gesetzlicher Bestimmung gilt, so ist die Gebühr so
@@ -174,9 +174,9 @@ Tarifpost
 4 Auszüge
 (1) 1. Auszüge aus Amtsschriften und amtlich
 verwahrten Privatschriften im allgemeinen wie amtliche Abschriften;
-- 2. Auszüge, Abschriften aus Personenstandsbüchern, Registern und Matriken sowie Bescheinigungen über Geburten, Aufgebote, Trauungen und Sterbefälle von jedem Bogen feste Gebühr ................... 6,50 Euro.
+- 2. Auszüge, Abschriften aus Personenstandsbüchern, Registern und Matriken sowie Bescheinigungen über Geburten, Aufgebote, Trauungen und Sterbefälle von jedem Bogen feste Gebühr ................... 6,60 Euro.
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
-(2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle in einer Ausfertigung bestätigt, so ist die Gebühr von 6,50 Euro so oft zu entrichten, als Fälle bestätigt werden.
+(2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle in einer Ausfertigung bestätigt, so ist die Gebühr von 6,60 Euro so oft zu entrichten, als Fälle bestätigt werden.
 (3) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die von gesetzlich anerkannten Kirchen oder Religionsgesellschaften ausgestellt werden, sind gebührenfrei.
 Tarifpost
 5 Beilagen
@@ -190,8 +190,8 @@ geldvertretenden Papiere.
 Tarifpost
 6 Eingaben
 (1) Eingaben von Privatpersonen (natürlichen und juristischen Personen) an Organe der Gebietskörperschaften in Angelegenheiten ihres öffentlich-rechtlichen Wirkungskreises, die die Privatinteressen der Einschreiter betreffen, feste
-Gebühr ................................................ 13 Euro.
-(2) Der erhöhten Eingabengebühr von 43 Euro unterliegen
+Gebühr ................................................ 13,20 Euro.
+(2) Der erhöhten Eingabengebühr von 43,60 Euro unterliegen
 - 1. Ansuchen um Erteilung einer Befugnis oder die Anerkennung einer Befähigung oder sonstigen
 gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit;
 - 2. Ansuchen um Ernennung zum Notar, Handelsmakler, um Zulassung als Steuerberater oder Wirtschaftsprüfer, um Eintragung als Patentanwalt;
@@ -240,22 +240,22 @@ vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protok
 2. Befunde und Vernehmungen anläßlich der Erteilung
 eines amtlichen Zeugnisses oder einer amtlichen
 Bewilligung auf Einschreiten von Privatpersonen von
-jedem Bogen feste Gebühr .............................. 13 Euro;
+jedem Bogen feste Gebühr .............................. 13,20 Euro;
 3. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 4. Protokolle (Niederschriften) über
 a) eine Hauptversammlung einer Aktiengesellschaft vom
-ersten Bogen feste Gebühr ........................ 260 Euro,
+ersten Bogen feste Gebühr ........................ 263,40 Euro,
 b) eine Versammlung der Gesellschafter einer
 Gesellschaft mit beschränkter Haftung vom ersten
-Bogen feste Gebühr ............................... 130 Euro.
+Bogen feste Gebühr ............................... 131,70 Euro.
 c) (Anm.: Aufgehoben durch Art. I Z 15 BG, BGBl.
 Nr. 668/1976)
 5. Protokolle (Niederschriften) über Verlosungen oder
 Auslosungen von Wertpapieren vom ersten Bogen feste
-Gebühr ................................................ 98 Euro;
+Gebühr ................................................ 99,30 Euro;
 6. Protokolle über die Aufnahme eines
 Wechsel(Scheck)protestes, wenn sie vom Notar
-aufgenommen werden .................................... 13 Euro.
+aufgenommen werden .................................... 13,20 Euro.
 (2) Protokolle (Niederschriften) nach Abs. 1 Z 4 lit. a und b,
 die ausschließlich die Anpassung der Satzungen oder der
 Gesellschaftsverträge an die Bestimmungen des
@@ -270,10 +270,10 @@ Tarifpost
 Durchreisevisum (Visum B) oder Reisevisum
 (Visum C) für 5 bis 50 Personen ............. 60 Euro
 plus 1 Euro pro Person.
-4. Aufenthaltsvisum (Visum D) .................. 43 Euro.
+4. Aufenthaltsvisum (Visum D) .................. 43,60 Euro.
 - 5. Aufenthaltsvisum, das gleichzeitig als Visum
 für den kurzfristigen Aufenthalt Gültigkeit
-besitzt (Visum D + C) ....................... 75 Euro.
+besitzt (Visum D + C) ....................... 76 Euro.
 (1a) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen betreffend eine Änderung der Visumgebühren geschlossen hat, wird für die unter Abs. 1 Z 1 bis 3 genannten Visa durch diese Abkommen festgesetzt.
 (1b) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen – aufgrund eines Mandates des Rates, das vor dem 1. 1. 2007 erteilt wurde – verhandelt, beträgt bis zum Ende dieser Verhandlungen, längstens aber bis zum 1. 1. 2008 für die unter Abs. 1 Z 1 bis 3 genannten Visa 35 Euro.
 (2) 1. Die Erteilung von Einreisetiteln gemäß Abs. 1 sowie die Ausstellung von Diplomatenvisa und Dienstvisa, sind von den Verwaltungsabgaben des Bundes befreit;
@@ -307,21 +307,21 @@ Tarifpost
 9 Reisedokumente
 (1) Reisepässe
 1. gewöhnlicher Reisepass, Fremdenpass,
-Konventionsreisepass ............................. 69 Euro
+Konventionsreisepass ............................. 69,90 Euro
 2. Reisepass gemäß § 17 Abs. 2 Passgesetz
 (Expresspass) .................................... 100 Euro
 3. Reisepass ohne Datenträger gemäß § 8 Abs. 5
-Passgesetz ....................................... 26 Euro
+Passgesetz ....................................... 26,30 Euro
 4. Reisepass ohne Datenträger gemäß § 17 Abs. 2
 Passgesetz (Expresspass) ......................... 38 Euro
-5. Erweiterung des Geltungsbereiches ................ 60 Euro
-6. nachträgliche Miteintragung von Kindern .......... 26 Euro
+5. Erweiterung des Geltungsbereiches ................ 60,80 Euro
+6. nachträgliche Miteintragung von Kindern .......... 26,30 Euro
 7. sonstige über Antrag erfolgte Änderungen oder
 Ergänzungen, ohne Rücksicht auf deren
-Anzahl............................................ 26 Euro
-8. Ausstellung eines Identitätsausweises ............ 56 Euro
+Anzahl............................................ 26,30 Euro
+8. Ausstellung eines Identitätsausweises ............ 56,70 Euro
 (2) Passersätze
-1. Personalausweis ................................... 56 Euro,
+1. Personalausweis ................................... 56,70 Euro,
 2. sonstiger Passersatz (zB Grenzkarte, Ausflugsschein)
 a) Bewilligung zum einmaligen Grenzübertritt ...... 1 Euro,
 b) Bewilligung zum mehrmaligen Grenzübertritt
@@ -360,14 +360,14 @@ ausländische Urkundspersonen, sofern die die Beglaubigung
 enthaltende Schrift geeignet ist, die Echtheit der
 Unterschriften oder Handzeichen nicht nur gegenüber einer
 bestimmten Behörde oder einem bestimmten Gericht zu bekunden,
-von jedem Bogen feste Gebühr ........................... 13 Euro.
+von jedem Bogen feste Gebühr ........................... 13,20 Euro.
 Tarifpost
 14 Zeugnisse
 (1) Amtliche Zeugnisse, das sind Schriften, die von Organen der
 Gebietskörperschaften oder von ausländischen Behörden oder Gerichten
 ausgestellt werden und durch die persönliche Eigenschaften oder
 Fähigkeiten oder tatsächliche Umstände bekundet werden, von jedem
-Bogen feste Gebühr ..................................... 13 Euro.
+Bogen feste Gebühr ..................................... 13,20 Euro.
 (2) Der Gebühr unterliegen nicht
 - 1. Armutszeugnisse, auch als Beilagen stempelpflichtiger Eingaben und Protokolle;
 - 2. Zeugnisse, die im öffentlichen Fürsorgewesen
@@ -407,10 +407,10 @@ Nr. 267, in der jeweils geltenden Fassung, eingerichteten
 Zulassungsstelle
 a) aus Anlaß der Zulassung zum Verkehr über die
 erfolgte Zulassung ausgestellt werden
-(Zulassungsschein), feste Gebühr ................. 109 Euro,
+(Zulassungsschein), feste Gebühr ................. 110,40 Euro,
 b) über die erteilte Bewilligung von
 Überstellungsfahrten ausgestellt werden
-(Überstellungsfahrtschein), feste Gebühr ......... 76 Euro.
+(Überstellungsfahrtschein), feste Gebühr ......... 77 Euro.
 (2) Die Gebührenschuld entsteht mit der Ausfertigung des Zulassungsscheines (Überstellungsfahrtscheines) durch die Zulassungsstelle. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Zulassungsschein (Überstellungsfahrtschein) ausgestellt wird. Die Gebühr ist bei der Zulassungsstelle einzuzahlen. § 241 Abs. 2 und Abs. 3 BAO gilt sinngemäß. Die Zulassungsstelle darf den Zulassungsschein (Überstellungsfahrtschein) nur nach erfolgter Zahlung der Gebühr aushändigen.
 (3) Der Rechtsträger der Zulassungsstelle haftet für die Gebühr. Er hat gesondert für jede von ihm eingerichtete Zulassungsstelle die Gebühr für die in einem Kalendermonat erteilten Zulassungen und bewilligten Überstellungsfahrten bis zum 15. des nächstfolgenden Monats (Fälligkeitstag) an das Finanzamt für Gebühren und Verkehrsteuern in Wien zu entrichten.
 (4) Die Gebührenpflicht gemäß TP 14 für Zulassungsscheine (Überstellungsfahrtscheine), die von Behörden des Bundes oder der Länder ausgestellt sind, bleibt unberührt.
@@ -418,28 +418,28 @@ b) über die erteilte Bewilligung von
 Tarifpost
 16 Führerscheine
 (1) Führerscheine, ausgestellt
-1. auf Grund der Erteilung der Lenkberechtigung ...... 55 Euro,
+1. auf Grund der Erteilung der Lenkberechtigung ...... 55,70 Euro,
 ausgenommen solche gemäß § 22 Abs. 1 FSG, BGBl. I
 Nr. 120/1997, in der jeweils geltenden Fassung,
-2. als Duplikat ...................................... 45 Euro,
+2. als Duplikat ...................................... 45,60 Euro,
 3. auf Grund der Umschreibung einer ausländischen
-Lenkberechtigung .................................. 55 Euro,
+Lenkberechtigung .................................. 55,70 Euro,
 4. auf Grund der Verlängerung einer befristeten
-Lenkberechtigung .................................. 45 Euro,
+Lenkberechtigung .................................. 45,60 Euro,
 ausgenommen solche gemäß §§ 20 Abs. 4 oder 21
 Abs. 2 FSG, BGBl. I Nr. 120/1997, in der jeweils
 geltenden Fassung,
 5. auf Grund der Ausdehnung der Lenkberechtigung auf
-weitere Klassen oder Unterklassen ................. 45 Euro,
+weitere Klassen oder Unterklassen ................. 45,60 Euro,
 6. auf Grund von sonstigen Änderungen oder
-Ergänzungen, ohne Rücksicht auf ihre Anzahl ....... 45 Euro.
+Ergänzungen, ohne Rücksicht auf ihre Anzahl ....... 45,60 Euro.
 (2) 1. Vornahme von Änderungen oder Ergänzungen in
 einem Führerschein, ohne Rücksicht auf ihre
-Anzahl ........................................ 32,70 Euro,
+Anzahl ........................................ 33,10 Euro,
 2. Wiederausfolgung des Führerscheines nach
-Ablauf der Entziehungsdauer ................... 36 Euro.
+Ablauf der Entziehungsdauer ................... 36,50 Euro.
 (3) Ausstellung eines Mopedausweises für eine Person,
-die das 16. Lebensjahr noch nicht vollendet hat ........ 36 Euro.
+die das 16. Lebensjahr noch nicht vollendet hat ........ 36,50 Euro.
 (4) Die in den Abs. 1 bis 3 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 21,80 Euro, in allen anderen Fällen 19,60 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
