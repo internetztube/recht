@@ -653,7 +653,7 @@ Aufgaben der Kontaktfrauen (Frauenbeauftragten)
 <!-- {"label":"§ 39","id":"NOR40159872","since":"2007-07-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ruhen und Enden der Mitgliedschaft und von Funktionen**
-§ 39. (1) Die Mitgliedschaft zur Kommission, zu den Arbeitsgruppen und zur Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie die Funktionen als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter und Kontaktfrau ruhen
+§ 39. (1) Die Mitgliedschaft zur Kommission, zu den Arbeitsgruppen und zur Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie die Funktionen als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter und Kontaktfrau (Frauenbeauftragte) ruhen
 - 1. ab der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss und
 - 2. während der Zeit
   - a) der Suspendierung,
@@ -667,8 +667,8 @@ Aufgaben der Kontaktfrauen (Frauenbeauftragten)
 - 4. mit dem Wechsel der Dienstbehörde,
 - 5. mit dem Ausscheiden aus dem Dienststand oder aus dem Personalstand des Ressorts, soweit das Ausscheiden aus dem Personalstand des Ressorts nicht auf eine Änderung der Zuständigkeiten für die Angelegenheiten der Bundes-Gleichbehandlungskommission durch eine Änderung des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, zurückzuführen ist,
 - 6. durch Verzicht und
-- 7. bei Gleichbehandlungsbeauftragten und Kontaktfrauen durch Ausscheiden aus dem betreffenden Vertretungsbereich oder der betreffenden Dienststelle.
-(3) Die bestellenden Organe haben Mitglieder der Kommission, der Arbeitsgruppen und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie Gleichbehandlungsbeauftragte und Kontaktfrauen von ihrer Funktion zu entheben, wenn diese
+- 7. bei Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) durch Ausscheiden aus dem betreffenden Vertretungsbereich oder der betreffenden Dienststelle.
+(3) Die bestellenden Organe haben Mitglieder der Kommission, der Arbeitsgruppen und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie Gleichbehandlungsbeauftragte und Kontaktfrauen (Frauenbeauftragte) von ihrer Funktion zu entheben, wenn diese
 - 1. aus gesundheitlichen Gründen ihr Amt nicht mehr ausüben können oder
 - 2. die ihnen obliegenden Amtspflichten grob verletzt oder dauernd vernachlässigt haben.
 
