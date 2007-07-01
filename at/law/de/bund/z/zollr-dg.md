@@ -145,13 +145,14 @@ wenn der Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausre
 (6) In jenen Fällen, in denen die Behörde über die Daten des Betroffenen vollständig oder nur in dem Umfang Auskunft erteilt, in dem kein Sachverhalt nach Absatz 2 vorliegt, hat die Auskunft mit dem Satz zu enden: „Im übrigen wurden keine der Auskunftspflicht unterliegenden Daten verwendet.“ Abs. 2 letzter Satz ist anwendbar.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12056524","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40087555","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Übertragung von Aufgaben anderer Behörden auf Zollstellen
-§ 9. (1) Der Bundesminister für Finanzen hat durch Verordnung im Einvernehmen (§ 5 Abs. 3 des Bundesministeriengesetzes 1986) mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister zu bestimmen, daß alle oder bestimmte Zollstellen auf Grund bundesgesetzlicher oder gemeinschaftsrechtlicher Vorschriften im Warenverkehr über die Grenzen des Anwendungsgebietes durch andere Behörden oder Organe auszustellende Bewilligungen, Lizenzen oder sonstige Urkunden auszustellen oder zu ändern oder vorzunehmende Kontrollen (Besichtigungen, Probenentnahmen, Untersuchungen u. dgl.) vorzunehmen haben, soweit dies der zweckmäßigen, einfachen und kostensparenden Durchführung dieser Maßnahmen dient und die Organe der in Betracht kommenden Zollstellen entsprechend geschult und in der Lage sind, diese Maßnahmen neben der Wahrnehmung ihrer Aufgaben nach dem Zollrecht zu setzen.
-(2) Läßt der Anmelder den Zollstellen übertragene Kontrollen nicht zu oder ergibt die Kontrolle die Unzulässigkeit der beabsichtigten Beförderung oder Verwendung einer Ware, so hat die Zollstelle die Ware dem Anmelder erst zu überlassen, wenn der Zollstelle ein die Zulässigkeit aussprechender Bescheid oder eine entsprechende Bescheinigung der nach den betreffenden Rechtsvorschriften (Abs. 1) zuständigen Behörde vorgewiesen wird.
+**Übertragung von Aufgaben anderer Behörden auf Zollstellen**
+§9. (1) Der Bundesminister für Finanzen hat durch Verordnung im Einvernehmen (§5 Abs.3 des Bundesministeriengesetzes1986) mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister zu bestimmen, daß alle oder bestimmte Zollstellen auf Grund bundesgesetzlicher oder gemeinschaftsrechtlicher Vorschriften im Warenverkehr über die Grenzen des Anwendungsgebietes durch andere Behörden oder Organe auszustellende Bewilligungen, Lizenzen oder sonstige Urkunden auszustellen oder zu ändern oder vorzunehmende Kontrollen (Besichtigungen, Probenentnahmen, Untersuchungen u. dgl.) vorzunehmen haben, soweit dies der zweckmäßigen, einfachen und kostensparenden Durchführung dieser Maßnahmen dient und die Organe der in Betracht kommenden Zollstellen entsprechend geschult und in der Lage sind, diese Maßnahmen neben der Wahrnehmung ihrer Aufgaben nach dem Zollrecht zu setzen.
+(1a) Die den Zollstellen gemäß Abs.1 übertragenen Kontrollen können auf Antrag auch an zugelassenen Warenorten durchgeführt werden, sofern in den anwendbaren Rechtsvorschriften nicht anderes bestimmt ist, entsprechende Einrichtungen vorhanden sind und der Kontrollzweck dadurch nicht vereitelt wird. §99 Abs.1 findet Anwendung, soweit die Rechtsvorschriften betreffend die übertragenen Kontrollen keine einschlägigen Kostenregelungen enthalten.
+(2) Läßt der Anmelder den Zollstellen übertragene Kontrollen nicht zu oder ergibt die Kontrolle die Unzulässigkeit der beabsichtigten Beförderung oder Verwendung einer Ware, so hat die Zollstelle die Ware dem Anmelder erst zu überlassen, wenn der Zollstelle ein die Zulässigkeit aussprechender Bescheid oder eine entsprechende Bescheinigung der nach den betreffenden Rechtsvorschriften (Abs.1) zuständigen Behörde vorgewiesen wird.
 (3) Bei der Übertragung der Ausstellung oder Änderung von Bewilligungen, Lizenzen oder sonstigen Urkunden kann zur Vereinfachung des Verfahrens auch bestimmt werden, daß mit der Annahme der Anmeldung die Urkunden als im Sinn der Angaben in der Anmeldung ausgestellt oder geändert gelten.
-(4) Auf das Verfahren der Zollstellen in den Fällen der Abs. 1 bis 3 findet das Zollrecht sinngemäß Anwendung.
+(4) Auf das Verfahren der Zollstellen in den Fällen der Abs.1 bis 3 findet das Zollrecht sinngemäß Anwendung.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40064720","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
@@ -165,17 +166,18 @@ wenn der Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausre
 (4) Der Bundesminister für Finanzen kann zur Erleichterung des Warenverkehrs weitere Fälle durch Verordnung festlegen, in denen die Gestellung und Abfertigung von Waren außerhalb der Öffnungszeiten der Zollstellen erfolgen kann.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40072385","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40087556","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Amtsplatz
-§ 11. (1) Für jede Zollstelle sind nach Maßgabe der Bedürfnisse des Warenverkehrs Räume, Verkehrsflächen, Umschlageinrichtungen und sonstige Anlagen als Amtsplatz für die Prüfung gestellter Waren zu bestimmen. Bahnhöfe, öffentliche Häfen und Länden sowie Flugplätze, bilden in ihrer gesamten Ausdehnung den Amtsplatz einer dort eingerichteten Zollstelle; in ausgedehnten Anlagen hat die Zollstelle unter Berücksichtigung der Bedürfnisse des Betreibers jene Teile des Amtsplatzes zu bestimmen, in die Waren zur Vornahme einer Beschau verbracht werden müssen (Beschauplätze).
-(2) Die Ausdehnung des Amtsplatzes sowie die Beschauplätze sind durch Anschlag bei der Zollstelle kundzumachen.
-(3) Teile der nach Abs. 1 bestimmten Anlagen, die von deren Betreiber einem anderen als der Zollstelle zur Benutzung überlassen worden sind, sind nicht Amtsplatz.
+**Amtsplatz**
+§ 11. (1) Jedes Zollamt hat nach Maßgabe der Bedürfnisse des Warenverkehrs Räume, Verkehrsflächen, Umschlageinrichtungen und sonstige Anlagen einer Zollstelle als Amtsplatz für die Prüfung gestellter Waren zu bestimmen.
+(2) Die Ausdehnung des Amtsplatzes ist kundzumachen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 24/2007)
 (4) Als Amtsplatz gelten auch öffentliche Verkehrsmittel, in denen die Abfertigung während der Fahrt stattfindet. Eine solche Abfertigung ist nur zulässig, wenn hiefür ein verkehrstechnischer Bedarf gegeben ist und diese Art der Abfertigung unter Berücksichtigung des Personalstandes und des Dienstbetriebes der Zollstelle möglich ist. Die Zollstelle hat die Verkehrsmittel, bei denen die Voraussetzungen für eine Abfertigung während der Fahrt vorliegen, durch Anschlag an ihrer Amtstafel kundzumachen. Betrifft die kundgemachte Regelung einen längeren Zeitraum, so ist die Zollstelle trotz der Kundmachung berechtigt, die Abfertigung nicht während der Fahrt vorzunehmen, wenn der Personalstand oder der Dienstbetrieb diese Abweichung erfordert.
 (5) Personen, die den Amtsplatz für nicht der Zollbehandlung dienende Zwecke benutzen, haben diesen über Verlangen der Zollstelle zu verlassen sowie behindernde Sachen zu entfernen, wenn durch die zweckwidrige Benutzung die Aufdeckung von Zollzuwiderhandlungen erschwert oder der Verkehrsfluß behindert oder schutzwürdige Interessen von Parteien des Zollverfahrens beeinträchtigt werden. Im Falle der Weigerung gilt § 50 des Sicherheitspolizeigesetzes mit der Maßgabe, daß die dort den Organen des öffentlichen Sicherheitsdienstes eingeräumten Befugnisse und Verpflichtungen von den Zollorganen wahrzunehmen sind.
 (6) Alle zollamtlichen Amtshandlungen sind, sofern sie nicht ihrer Natur nach nur außerhalb des Amtsplatzes stattfinden können, auf den Amtsplätzen der Zollstellen oder an zugelassenen Warenorten (§ 4 Abs. 2 Z 18) durchzuführen.
 (7) Die Zollstellen bewilligen Wirtschaftsbeteiligten die Gestellung und Abfertigung von Waren an zugelassenen Warenorten, wenn Anmeldungen oder Mitteilungen im Informatikverfahren abgegeben werden, die notwendigen Einrichtungen zur Durchführung von Informatikverfahren und von Zollkontrollen vorhanden sind und der über die Örtlichkeit Verfügungsberechtigte Gewähr für die Einhaltung der Zollvorschriften bietet.
 (8) Ist aus rechtlichen Gründen die Abgabe einer Anmeldung oder Mitteilung im Informatikverfahren nicht möglich, können die Zollstellen fallweise über Ansuchen Abfertigungen außerhalb des Amtsplatzes bewilligen, wenn dies nach dem Personalstand und Dienstbetrieb der Zollstelle ohne Beeinträchtigung des laufenden Abfertigungsdienstes möglich ist. Für die Dauer der Amtshandlungen gilt der Ort der bewilligten Abfertigung auch ohne die Voraussetzungen des Abs. 7 als zugelassener Warenort.
+(9) Der Bundesminister für Finanzen kann zur Erleichterung des Warenverkehrs mit Verordnung die Voraussetzungen festlegen, unter denen fallweise über Antrag die Durchführung von Amtshandlungen außerhalb des Amtsplatzes bewilligt werden kann, wenn dies nach dem Personalstand und Dienstbetrieb der Zollstelle ohne Beeinträchtigung des laufenden Abfertigungsdienstes möglich ist. Für die Dauer der bewilligten Amtshandlungen gilt der Ort ihrer Durchführung als bewilligter Warenort.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12055234","since":"1996-09-01","amended_by":"BGBl. Nr. 422/1996"} -->
@@ -284,14 +286,14 @@ Eine zollamtliche Überwachung im Sinn dieser Bestimmung darf nur dann angeordne
 (3) Die Zollorgane sind befugt, zur Verhinderung von Zollzuwiderhandlungen Personen, die sich ohne erkennbaren gerechtfertigten Grund in unmittelbarer Nähe der Zollgrenze aufhalten, zum Verlassen dieses Gebietes aufzufordern.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40047802","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40087557","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Zollstraßen**
 § 20. (1) Waren dürfen, soweit im Zollrecht nicht Ausnahmen zugelassen sind, nur auf Zollstraßen über die Zollgrenze verbracht werden.
 (2) Zollstraßen sind die nachstehend genannten Verkehrswege zwischen der Zollgrenze und der an diesem Verkehrsweg gelegenen Zollstelle, bei der die Verpflichtung nach Artikel 38 Abs. 1 Buchstabe a ZK zu erfüllen ist:
 - 1. öffentliche Eisenbahnlinien, die über die Zollgrenze führen;
 - 2. öffentliche Häfen und Länden an Gewässern, durch die die Zollgrenze verläuft, sowie ihre Zufahrten;
-- 3. Land- und Wasserstraßen, die über die Zollgrenze führen und an denen eine Zollstelle errichtet ist; diese Straßen sind vom Bundesminister für Finanzen im Bundesgesetzblatt und, wenn ihr Verlauf ansonsten unklar wäre, von den Zollämtern durch Tafeln zu kennzeichnen.
+- 3. Land- und Wasserstraßen, die über die Zollgrenze führen und an denen eine Zollstelle errichtet ist; diese Straßen sind von dem für den örtlichen Bereich zuständigen Zollamt kundzumachen und, wenn ihr Verlauf ansonsten unklar wäre, durch Tafeln zu kennzeichnen.
 (3) Zollstraßen sind ferner Rohrleitungen und elektrische Leitungen, die über die Zollgrenze führen.
 (4) Der Weg auf der Zollstraße muß ohne Abweichung, ohne Verzögerung und ohne Änderung der Ladung zurückgelegt werden, sofern nicht das Zollamt für öffentliche Verkehrsunternehmen aus Betriebsgründen Ausnahmen gestattet. Durch unvorhergesehene Ereignisse oder durch natürliche Einflüsse auf der Zollstraße eingetretene Beförderungsunterbrechungen oder Änderungen der Ladung sind der Zollstelle sofort anzuzeigen. Ebenso ist die Änderung der Fahrtrichtung auf der Zollstraße vor dem Erreichen des Ortes, wo die Zollkontrolle erfolgt, nur über behördliche Anordnung zulässig.
 (5) Das Zollamt kann für Zeiten geringen Verkehrs die Verbringung von Waren über die Zollgrenze auf Zollstraßen im Sinn des Abs. 2 Nr. 3 untersagen oder dort nur den Grenzübertritt mit Waren zulassen, die durch andere Formen der Willensäußerung (Artikel 233 ZK-DVO) angemeldet werden können und keinen Verboten und Beschränkungen unterliegen, wenn den Bedürfnissen des grenzüberschreitenden Verkehrs über nahegelegene andere Zollstraßen oder Nebenwege ausreichend Rechnung getragen ist. Solche Verordnungen sind durch Anschlag an der betreffenden Zollstraße und beim Gemeindeamt der Ortsgemeinde, in deren Gebiet sich die Zollstraße befindet, kundzumachen.
@@ -317,9 +319,9 @@ Nebenwegverkehr
 (4) Ist die Ausübung der Befugnis nach Abs. 2 oder 3 an Ort und Stelle nicht tunlich, so hat sie bei der nächstgelegenen der Zollverwaltung zur Verfügung stehenden Einrichtung zu erfolgen, welche die dafür erforderlichen Voraussetzungen bietet. Dies gilt für körperliche Durchsuchungen auch dann, wenn es die angehaltene Person verlangt. Bei der Durchsuchung von Personen sind § 31 Abs. 2 Z 6 und § 40 Abs. 4 des Sicherheitspolizeigesetzes sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40072386","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40087558","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Führung von Aufzeichnungen
+**Führung von Aufzeichnungen**
 § 23. (1) Personen,
 - 1. die im Rahmen ihrer gewerblichen oder beruflichen Tätigkeit als Abgabepflichtige oder Haftende (§ 77 BAO) hinsichtlich von Einfuhr- oder Ausfuhrabgaben in Betracht kommen oder sonst am Warenverkehr über die Grenze des Anwendungsgebietes hinsichtlich der der zollamtlichen Überwachung unterliegenden Waren beteiligt sind oder
 - 2. denen im Rahmen des Zollrechts Begünstigungen oder Verfahrenserleichterungen zustehen, die an ein Verhalten dieser Personen gebunden sind, oder
@@ -327,6 +329,7 @@ Führung von Aufzeichnungen
 - 4. die im Rahmen ihrer gewerblichen oder beruflichen Tätigkeit im Auftrag der Zollbehörden Waren, die der zollamtlichen Überwachung unterliegen, zur Aufbewahrung, Bearbeitung oder Veräußerung übernehmen,
 treffen besondere Aufzeichnungspflichten.
 (2) Die in Abs. 1 Z 1 bis 3 genannten Personen haben alle Belege über die Durchführung des Zollverfahrens, die von der Zollbehörde mit Mitteln der Datenverarbeitung übermittelten Daten und ihre die zollrechtlich bedeutsamen Vorgänge betreffenden kaufmännischen und sonstigen Belege (wie Handelsrechnungen, Frachtrechnungen, Präferenznachweise, Lieferantenerklärungen) sowie die diesbezüglichen Bücher und Aufzeichnungen nach einer zeitlichen und sachlichen Ordnung so zu bezeichnen und durch drei Jahre aufzubewahren, daß deren Vollständigkeit und Zusammengehörigkeit ohne besonderen Aufwand und ohne wesentliche zeitliche Verzögerung festgestellt werden kann. Werden Belege einem anderen weitergegeben, so ist dies in den Aufzeichnungen festzuhalten; von Belegen, die in das Ausland weitergegeben werden, sind Kopien aufzubewahren. Für die in Abs. 1 Z 4 genannten Personen gelten die vorstehenden Sätze im Hinblick auf die ihnen zur Verfügung stehenden zollrechtlichen, kaufmännischen und sonstigen Belege.
+(2a) Belege und Aufzeichnungen im Sinne des Abs. 2 sind für den Fall anhängiger Verfahren, in denen diejenigen Personen Parteistellung haben, die Aufzeichnungspflichten treffen, über die Dauer von 3 Jahren hinausgehend so lange aufzubewahren, als sie für das jeweilige Verfahren von Bedeutung sind.
 (3) Der Anmelder hat den inländischen Versendern oder Empfängern von Waren, denen er keine Belege über die Durchführung des Zollverfahrens weitergeben kann, die Daten der zollrechtlichen Behandlung der Waren schriftlich oder elektronisch bekanntzugeben.
 (4) Sofern die Anmeldung mit Mitteln der Datenverarbeitung abgegeben wird, haben die in Abs. 1 genannten Personen auf Anforderung der Zollbehörden die in Abs. 2 genannten Belege papiermäßig oder elektronisch zu übermitteln. Die Abs. 2 und 3 gelten im Falle einer Anmeldung, die mittels Datenverarbeitung abgegeben wird, sinngemäß.
 (5) Das Führen von Aufzeichnungen mit Mitteln der Datenverarbeitung ist zulässig, sofern sich aus den anwendbaren Rechtsvorschriften nicht gegenteiliges ergibt. Die Aufbewahrung von Belegen auf Datenträgern ist zulässig, sofern die Anmeldung im Informatikverfahren abgegeben wird und die im Einzelfall anwendbaren Rechtsvorschriften keine Aufbewahrung der Originale erforderlich machen.
@@ -390,12 +393,13 @@ Nachschauen
 - 4. den Verantwortlichen abzulehnen, wenn er den Erfordernissen der Nr. 2 nicht entspricht.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40051433","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40087559","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Überwachung bei Verboten und Beschränkungen
+**Überwachung bei Verboten und Beschränkungen**
 § 29. (1) Die Zollbehörden und die Zollorgane haben an der Vollziehung von Verboten und Beschränkungen des Besitzes, der Verbringung oder der Verwendung von Waren im Verkehr über die Grenzen des Anwendungsgebietes nach Maßgabe der nachstehenden Absätze mitzuwirken, selbst wenn ihnen dies in den die einzelnen Verbote oder Beschränkungen betreffenden Rechtsvorschriften nicht eigens aufgetragen und der Bundesminister für Finanzen nicht zur Vollziehung dieser Rechtsvorschriften zuständig ist. Die Zuständigkeit zur Vollziehung der Rechtsvorschriften betreffend diese Verbote und Beschränkungen wird hiedurch nicht berührt. Sofern diese Rechtsvorschriften eine Zuständigkeit mehrerer Sicherheitsbehörden vorsehen, insbesondere dann, wenn der Besitz, die Verbringung oder die Verwendung der Waren eine allgemeine Gefahr (§ 16 Sicherheitspolizeigesetz - SPG) darstellt, und soweit Zollorgane Maßnahmen nach den Abs. 2 bis 4 setzen, ist das Handeln der Zollorgane der Sicherheitsdirektion jenes Bundeslandes zuzurechnen, in dem sie einschreiten.
 (2) Wird eine Ware, die einem Verbot oder er Beschränkung im Sinn des Abs. 1 unterliegt oder von der nach den Umständen des Falles anzunehmen ist, daß sie einem solchen Verbot oder einer solchen Beschränkung unterliegt, zu einem Zollverfahren angemeldet oder sonst bei Anwendung des Zollrechts entdeckt, so ist unbeschadet der Annahme der Anmeldung die unzulässige Verfügung über die Ware zu untersagen. Abweichende Regelungen der Aufgaben und Befugnisse der Zollverwaltung und ihrer Organe in diesen Fällen bleiben unberührt.
 (3) Im Fall des Absatzes 2 ist die jeweils zuständige Behörde unverzüglich zu verständigen. Die befassten Zollbehörden und Zollorgane sind befugt, die zur Beweissicherung und zur Aufklärung des Falles notwendigen und keinen Aufschub duldenden Maßnahmen zu setzen sowie bei Gefahr im Verzug die Ware zu beschlagnahmen. § 26 Abs. 3 und 4 ist anzuwenden. Weitergehende gesetzliche Regelungen über die Zuständigkeit der Zollbehörden bei der Verfolgung von Zuwiderhandlungen gegen Verbote und Beschränkungen des Warenverkehrs bleiben unberührt.
+(4) Die Zollämter haben ihre örtlichen und sachlichen Zuständigkeitsbereiche zur Vollziehung der Rechtsvorschriften über Verbote und Beschränkungen sowie die der ihnen zugeordneten Zollstellen kundzumachen. Die betroffenen Zollämter und Zollstellen haben die für die Durchführung der übertragenen Befugnisse erforderlichen Zulassungskriterien zu erfüllen und entsprechende Zulassungsverfahren einzuhalten.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12056529","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
@@ -405,12 +409,13 @@ Nachschauen
 (2) Die der gewerbsmäßigen Beförderung von Personen oder Waren über die Zollgrenze dienenden Unternehmen sind verpflichtet, den Zollstellen und Zollorganen über Aufforderung für Zwecke der Ausübung der Zollaufsicht Auskünfte über ihnen vorliegende Daten wie Name, Herkunft und Bestimmung der beförderten Personen sowie über Herkunft, Bestimmung, Versender und Empfänger der beförderten Waren zu geben und den Zollorganen Einblick in die diesbezüglich vorhandenen Aufzeichnungen zu gestatten, selbst wenn diese automationsunterstützt geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40061873","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40087560","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 Überwachung im Luftverkehr
 § 31. (1) Aus Drittstaaten eingeflogene oder zum Abflug nach Drittstaaten bestimmte Luftfahrzeuge dürfen im Anwendungsgebiet nur landen oder abfliegen
 - 1. auf einem Flugplatz, auf dem eine Zollstelle eingerichtet ist (Zollflugplatz), oder
 - 2. außerhalb eines solchen Flugplatzes nach Maßgabe des § 21 Abs. 1 und 2, zur und nach Hilfeleistung bei Elementarereignissen oder Unglücksfällen sowie im Falle akuter Krankheits- oder anderer medizinisch begründeter Fälle.
+Die Einrichtung einer Zollstelle auf einem Flugplatz (Zollflugplatz) obliegt dem für den örtlichen Bereich zuständigen Zollamt nach Maßgabe der Verkehrsbedürfnisse sowie einer zweckmäßigen, einfachen und kostensparenden Vollziehung und ist entsprechend kundzumachen.
 (2) Vor der Landung und nach dem Abflug im Sinn des Abs. 1 dürfen aus dem Luftfahrzeug im Anwendungsgebiet Waren nur mit Zustimmung der Zollstelle abgeworfen werden. Die Zustimmung ist zu erteilen, wenn sichergestellt ist, daß der zollamtlichen Überwachung unterliegende Waren dem vorgesehenen Zollverfahren zugeführt werden.
 (3) Von Notlandungen, Notabwürfen und Notabsprüngen ist die nächstgelegene Zollstelle, allenfalls im Weg der nächstgelegenen Dienststelle der Zollverwaltung, der Sicherheitsbehörden, der Bundespolizei, zu verständigen. Zur Wahrung der zollamtlichen Überwachung sind einschreitende Zoll- oder Sicherheitsorgane befugt, in die die Waren betreffenden Aufzeichnungen Einsicht zu nehmen und das Luftfahrzeug und die Waren unter Aufsicht zu nehmen.
 (4) Der Halter eines Zollflugplatzes hat auf diesem unter Beachtung diesbezüglichen Gemeinschaftsrechts Sorge zu tragen, daß ein Bereich eingerichtet ist, in dem sich Personen vor der Anmeldung von Waren anläßlich der Ankunft aus Drittstaaten oder nach der Anmeldung von Waren anläßlich des Abflugs nach Drittstaaten oder zwischen der Ankunft und dem Abflug aufhalten und Waren während dieser Zeiten aufbewahrt werden können. Der Verkehr zwischen diesem Bereich und dem übrigen Anwendungsgebiet ist nur über die von der Zollstelle zugelassenen Zu- und Abgänge gestattet. Diese sind vom Flugplatzhalter unter Sperre oder Aufsicht zu halten, soweit sie nicht durch Behördenorgane überwacht werden. Personen dürfen sich in diesem Bereich nur aufhalten, wenn ihnen der Zutritt nach den für die Benützung des Zivilflugplatzes geltenden Rechtsvorschriften gestattet ist und sie sich als berechtigt ausweisen können.
@@ -449,10 +454,11 @@ Nachschauen
 benutzbaren Verbindung stehen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12053838","since":"1995-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40087561","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Mitwirkung an Finanzstrafverfahren
-§ 34. Die Zollorgane haben, unbeschadet ihrer sonstigen Aufgaben, auch Zollzuwiderhandlungen zu verhindern, aufzudecken und deren nähere Umstände zu erforschen. Ihre Befugnisse richten sich dabei nach dem Finanzstrafgesetz. Bei gerichtlich zu ahndenden Zollzuwiderhandlungen dürfen die Zollorgane bei Gefahr im Verzug Hausdurchsuchungen auch ohne richterlichen Befehl vornehmen.
+**Vorgehen bei Zuwiderhandlungen**
+§ 34. (1) Die Zollorgane haben, unbeschadet ihrer sonstigen Aufgaben, im Rahmen und nach Maßgabe der ihnen zur Vollziehung übertragenen Rechtsvorschriften auch Zuwiderhandlungen gegen diese Rechtsvorschriften zu verhindern, aufzudecken und deren nähere Umstände zu erforschen sowie erforderliche Maßnahmen zu setzen. Ihre Befugnisse richten sich dabei nach dem Finanzstrafgesetz, soweit sich nicht aus § 29 etwas anderes ergibt. Bei gerichtlich zu ahndenden Zollzuwiderhandlungen dürfen die Zollorgane bei Gefahr im Verzug Hausdurchsuchungen auch ohne richterlichen Befehl vornehmen.
+(2) Die Zollorgane sind ermächtigt, nach Maßgabe der §§ 37 und 37a VStG im Falle von Zuwiderhandlungen gegen die ihnen zur Vollziehung übertragenen Rechtsvorschriften vorläufige Sicherheiten bis zum Betrag von 180 Euro festzusetzen und einzuheben. Sie sind weiters ermächtigt, bei geringfügigen Verstößen mit Organstrafverfügung gemäß § 50 VStG Geldstrafen bis zu 120 Euro einzuheben.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40030674","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
@@ -582,7 +588,7 @@ Zu Art. 61 ZK
 (4) Die Verordnung nach Abs. 1 ist über elektronische Medien kundzumachen. Die Kundmachung hat in der Form zu erfolgen, dass die Verordnung im Internet unter der Adresse www.bmf.gv.at zur Abfrage bereit gehalten wird. Außerdem ist die Stammfassung der Verordnung mit geändertem Wortlaut bei den Zollämtern zur Einsichtnahme aufzulegen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40061876","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 55","id":"NOR40087562","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 § 55. (1) Der Bundesminister für Finanzen hat unter Anordnung von dem Stand der Datentechnik entsprechenden Maßnahmen zur Wahrung der Sicherheit und des Schutzes der Daten mit Verordnung zu bestimmen, welche schriftlich zu erledigenden Förmlichkeiten auf der Grundlage von Informatikverfahren (Artikel 4a ZK-DVO) durchgeführt werden können. In dieser Verordnung ist weiters zu bestimmen:
 - 1. die Art des Informatikverfahrens (Datenübertragung oder Übergabe von Datenträgern) und
@@ -592,7 +598,7 @@ Zu Art. 61 ZK
 - 2. Anmeldungen, die zunächst nicht im Informatikverfahren abgegeben worden sind, für die Durchführung des weiteren Zollverfahrens im Informatikverfahren zu wiederholen sind.
 Der Bundesminister für Finanzen kann mit der in Abs. 1 genannten Verordnung Ausnahmen von der Bewilligungspflicht festlegen.
 (3) Nachrichten im Informatikverfahren bedürfen nicht der eigenhändigen Unterschrift, müssen aber eine Angabe darüber enthalten, wer sie abgefaßt hat.
-(4) Erledigungen von in einem Informatikverfahren übermittelten Schriften erfolgen im selben Verfahren. Die Daten der so bekanntgegebenen Erledigungen dürfen nicht verändert werden. Durch die Teilnehmer am Verfahren hergestellte Ausdrucke solcher Erledigungen gelten als von der Zollstelle ausgestellte schriftliche Ausfertigungen der Erledigung (öffentliche Urkunde).
+(4) Erledigungen von in einem Informatikverfahren übermittelten Schriften erfolgen im selben Verfahren. Sie gelten als zugestellt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Die Daten der so bekanntgegebenen Erledigungen dürfen nicht verändert werden. Durch die Teilnehmer am Verfahren hergestellte Ausdrucke solcher Erledigungen gelten als von der Zollstelle ausgestellte schriftliche Ausfertigungen der Erledigung (öffentliche Urkunde).
 (5) Wenn übermittelte Daten wiederholt zur automationsunterstützten Verarbeitung ungeeignet sind, oder die ausgedruckten Daten mit den übermittelten Daten nicht übereinstimmen, ist dies dem Teilnehmer am Verfahren unverzüglich mitzuteilen. Der Teilnehmer hat unverzüglich Maßnahmen zur Behebung des Mangels zu setzen.
 (6) Die Verordnung nach Abs. 1 ist über elektronische Medien kundzumachen. Die Kundmachung hat in der Form zu erfolgen, dass die Verordnung im Internet unter der Adresse www.bmf.gv.at zur Abfrage bereit gehalten wird. Außerdem ist die Stammfassung der Verordnung mit geändertem Wortlaut bei den Zollämtern zur Einsichtnahme aufzulegen.
 
@@ -861,7 +867,7 @@ In den Fällen des § 85a Abs. 1 Z 3 besteht keine Befristung; eine solche Beruf
 (5) Gegen die Berufungsvorentscheidung ist ein Rechtsbehelf nur gemäß § 85c zulässig.
 
 ## § 85c
-<!-- {"label":"§ 85c","id":"NOR40032059","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 85c","id":"NOR40087563","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 § 85c. (1) Gegen Berufungsvorentscheidungen sowie wegen Verletzung der Entscheidungspflicht durch die Berufungsbehörde der ersten Stufe ist als Rechtsbehelf der zweiten Stufe (Artikel 243 Abs. 2 Buchstabe b ZK) die Beschwerde an den unabhängigen Finanzsenat (§ 1 UFSG) zulässig. Für die für Beschwerden zuständigen Berufungssenate gelten die in den folgenden Absätzen geregelten Besonderheiten.
 (2) Die Beschwerde ist bei einer der Außenstellen des unabhängigen Finanzsenates einzubringen; im Fall der Beschwerde gegen eine Berufungsvorentscheidung kann sie auch bei der Berufungsbehörde der ersten Stufe, die diese Entscheidung erlassen hat, eingebracht werden. Eine Beschwerde gegen eine Berufungsvorentscheidung ist innerhalb der Berufungsfrist einzubringen, diese beträgt einen Monat ab dem Zeitpunkt der Zustellung der Berufungsvorentscheidung. Zur Einbringung der Beschwerde ist jeder befugt, an den die Berufungsvorentscheidung ergangen ist, bei Verletzung der Entscheidungspflicht derjenige, über dessen Berufung nicht fristgerecht entschieden wurde. Für Beschwerden wegen Verletzung der Entscheidungspflicht gilt § 85b Abs. 1 letzter Satz.
@@ -872,7 +878,7 @@ In den Fällen des § 85a Abs. 1 Z 3 besteht keine Befristung; eine solche Beruf
 (5) Parteien des Verfahrens sind der Beschwerdeführer, eine der Berufung gemäß § 257 BAO beigetretene Person und, ausgenommen bei Beschwerden wegen Verletzung der Entscheidungspflicht, die belangte Behörde. Auf Antrag einer Partei in der Beschwerde oder in der Beitrittserklärung ist eine mündliche Verhandlung anzuberaumen. Der Referent kann eine mündliche Verhandlung auch von Amts wegen anberaumen; im Fall der Entscheidung durch alle drei Senatsmitglieder kann eine mündliche Verhandlung außerdem angeordnet werden, wenn es der Vorsitzende für erforderlich hält oder wenn es der Berufungssenat auf Antrag des dritten Senatsmitgliedes beschließt. Der Ort der mündlichen Verhandlung ist so zu bestimmen, dass sowohl den Parteiinteressen als auch Zweckmäßigkeitskriterien entsprochen wird.
 (6) Im Fall der Beschwerde wegen Verletzung der Entscheidungspflicht der Berufungsbehörde ist über den bei der säumigen Behörde gestellten Antrag abzusprechen; eine solche Beschwerde ist abzuweisen, wenn die Verletzung der Entscheidungspflicht nicht auf ein überwiegendes Verschulden der Berufungsbehörde zurückzuführen ist.
 (7) Das Recht, gegen die Entscheidung eines Berufungssenates wegen Rechtswidrigkeit ihres Inhalts oder wegen Rechtswidrigkeit infolge Verletzung von Verfahrensvorschriften die Beschwerde gem. Art. 131 Abs. 2 Bundes-Verfassungsgesetz an den Verwaltungsgerichtshof zu erheben, wird auch der Berufungsbehörde der ersten Stufe eingeräumt, gegen deren Berufungsvorentscheidung bzw. wegen deren Verletzung der Entscheidungspflicht Beschwerde eingelegt wurde; wurde die Berufung beim Bundesminister für Finanzen eingelegt, steht das Beschwerderecht diesem zu.
-(8) Für die Einbringung der Beschwerde, das Verfahren des unabhängigen Finanzsenates sowie dessen Entscheidungen gelten die diesbezüglichen Bestimmungen der BAO, soweit die in diesem Bundesgesetz enthaltenen Regelungen nicht entgegenstehen, sinngemäß.
+(8) Für die Einbringung der Beschwerde, das Verfahren des unabhängigen Finanzsenates sowie dessen Entscheidungen gelten die diesbezüglichen Bestimmungen der BAO, soweit die in diesem Bundesgesetz enthaltenen Regelungen nicht entgegenstehen, sinngemäß. Zur Vertretung im Verfahren vor dem unabhängigen Finanzsenat ist auch der in § 38 Abs. 1 genannte Personenkreis befugt.
 
 ## § 85d
 <!-- {"label":"§ 85d","id":"NOR40032060","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -1018,13 +1024,14 @@ ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfrei
 (5) Zinsen auf Ausgleichszinsen, Aussetzungszinsen, Kreditzinsen oder Säumniszinsen sind nicht zu erheben.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40064736","since":"2005-07-01","amended_by":"BGBl. I Nr. 34/2005"} -->
+<!-- {"label":"§ 99","id":"NOR40087564","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Kommissionsgebühren
+**Kommissionsgebühren**
 § 99. (1) Den Kommissionsgebühren (§ 98 Abs. 1 Z 1 Buchstabe a) unterliegt
 - 1. die Abfertigung von Waren am Amtsplatz, wenn sie auf Antrag außerhalb der Öffnungszeiten der Zollstelle (§ 10) vorgenommen wird;
 - 2. die ständige Überwachung einer Betriebsstätte nach § 28 Z 3;
-- 3. die Abfertigung von Waren an einem zugelassenen Warenort, wenn diese über gesonderten Antrag, und nicht im Rahmen eines zugelassenen Informatikverfahrens durchgeführt wird.
+- 3. die Abfertigung von Waren an einem zugelassenen Warenort, wenn diese über gesonderten Antrag, und nicht im Rahmen eines zugelassenen Informatikverfahrens durchgeführt wird;
+- 4. die Durchführung bewilligter Amtshandlungen außerhalb des Amtsplatzes im Sinne von § 11 Abs. 9.
 (2) Von den Kommissionsgebühren sind Amtshandlungen im Sinn des § 10 Abs. 2 und Amtshandlungen im Rahmen eines zugelassenen Nebenweges ausgenommen.
 (3) Der Bundesminister für Finanzen kann zur Erleichterung des Warenverkehrs noch weitere außerhalb der Öffnungszeiten durchzuführende Amtshandlungen von der Kostenpflicht ausnehmen.
 (4) Schuldner der Kommissionsgebühren ist, wer die Amtshandlung beantragt hat. Liegt kein solcher Antrag vor, so ist Kostenpflichtiger, wer die Waren im Zeitpunkt des Beginnes der kostenpflichtigen Amtshandlung in Gewahrsam hatte, in den Fällen der ständigen Überwachung nach § 28 Nr. 3 der Begünstigte.
