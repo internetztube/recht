@@ -329,7 +329,7 @@ Zuschlag für Winterfeiertage
 (5) Zur Durchführung der Winterfeiertagsregelung hat die Urlaubskasse einen eigenen Sachbereich einzurichten, der von den Organen des Sachbereichs der Urlaubsregelung unter sinngemäßer Anwendung der für diesen geltenden Bestimmungen zu verwalten ist. Als Geschäftsjahr gilt in diesem Sachbereich jeweils der Zeitraum von 1. April bis 31. März.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40040280","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+<!-- {"label":"§ 14","id":"NOR40088249","since":"2007-07-01","amended_by":"BGBl. I Nr. 35/2007"} -->
 
 ABSCHNITT IV
 ORGANISATION DER BAUARBEITER-URLAUBS- UND ABFERTIGUNGSKASSE
@@ -337,7 +337,7 @@ Zweck und Wirkungsbereich; Mitglieder der Verwaltungsorgane
 § 14. (1) Die Einhebung der Mittel für die Befriedigung der Ansprüche nach diesem Bundesgesetz und die Durchführung der damit zusammenhängenden Aufgaben obliegt der Bauarbeiter-Urlaubs- und Abfertigungskasse (Urlaubs- und Abfertigungskasse). Sie kann diese Aufgaben mittels einer elektronischen Datenverarbeitungsanlage erfüllen.
 (2) Die Urlaubs- und Abfertigungskasse ist eine Körperschaft öffentlichen Rechts mit dem Sitz in Wien. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
 (3) Für den Bereich jedes Landes ist mit der Durchführung der in diesem Bundesgesetz angeführten Aufgaben eine Landesstelle betraut.
-(4) Die Urlaubs- und Abfertigungskasse wird gemeinsam von Vertretern der Arbeitgeber und Arbeitnehmer verwaltet, die von den zuständigen gesetzlichen Interessenvertretungen in die Verwaltungsorgane (§ 15) entsendet und, soweit es erforderlich ist, abberufen werden. Entsendet können nur österreichische Staatsangehörige werden, die das 24. Lebensjahr vollendet haben, eigenberechtigt sind und nicht nach dem Geschwornen- und Schöffenlistengesetz, BGBl. Nr. 135/1946, in der jeweils geltenden Fassung, wegen einer strafgerichtlichen Verurteilung zum Amte eines Geschwornen oder Schöffen unfähig sind. Treten Hinderungsgründe erst nach der Entsendung ein, so hat die entsprechende Körperschaft diesen Vertreter abzuberufen.
+(4) Die Urlaubs- und Abfertigungskasse wird gemeinsam von Vertretern der Arbeitgeber und Arbeitnehmer verwaltet, die von den zuständigen gesetzlichen Interessenvertretungen in die Verwaltungsorgane (§ 15) entsendet und, soweit es erforderlich ist, abberufen werden. Entsendet können nur österreichische Staatsangehörige werden, die das 24. Lebensjahr vollendet haben, eigenberechtigt sind und nicht nach dem Geschworenen- und Schöffengesetz 1990 - GSchG, BGBl. Nr. 256/1990, in der jeweils geltenden Fassung, wegen einer strafgerichtlichen Verurteilung vom Amt eines Geschworenen oder Schöffen ausgeschlossen sind. Treten Hinderungsgründe erst nach der Entsendung ein, so hat die entsprechende Körperschaft diesen Vertreter abzuberufen.
 (5) Die Mitglieder der Verwaltungsorgane üben ihre Tätigkeit ehrenamtlich aus. Sie haben jedoch Anspruch auf Ersatz der ihnen bei der Ausübung ihrer Tätigkeit erwachsenen Barauslagen. Dem Obmann (Stellvertreter) und den Mitgliedern des Vorstandes, dem Vorsitzenden (Stellvertreter) und den Mitgliedern des Kontrollausschusses, ferner den Vorsitzenden (Stellvertreter) und den Mitgliedern des für den Sachbereich der Abfertigungsregelung errichteten Vorstandes und Kontrollausschusses sowie den Obmännern (Stellvertretern) der Beiräte kann eine ihrer Funktion und dem Umfang ihrer Aufgaben angemessene Funktionsgebühr zuerkannt werden, deren Höhe vom Ausschuß festgesetzt wird. Mitglieder dieser Verwaltungskörper, die mehrere Funktionen ausüben, haben nur Anspruch auf eine Funktionsgebühr.
 
 ## § 15
@@ -529,10 +529,10 @@ Aufgaben der Verwaltungsorgane
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40040299","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40088257","since":"2007-07-01","amended_by":"BGBl. I Nr. 35/2007"} -->
 
-Zusammenarbeit
-§ 31. (1) Die zuständigen Krankenversicherungsträger sind verpflichtet, der Bauarbeiter-Urlaubs- und Abfertigungskasse zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und der Einbringung von Zuschlägen folgende Daten zu übermitteln: Namen von Beschäftigten, Geburtsdaten, Sozialversicherungsnummern, Meldungen als Arbeiter oder als Angestellte, bei den Krankenversicherungsträgern gemeldete Versicherungszeiten, Dienstgeberbezeichnungen und deren Wirtschaftsklassenzuordnungen.
+**Zusammenarbeit**
+§ 31. (1) Die zuständigen Krankenversicherungsträger sind verpflichtet, der Urlaubs- und Abfertigungskasse zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und der Einbringung von Zuschlägen folgende Daten im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 Abs. 4 Z 3 lit. b ASVG) zu übermitteln: Namen des Beschäftigten, Geburtsdatum, Sozialversicherungsnummer, Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter oder Beschäftigung als freier Dienstnehmer), bei den Krankenversicherungsträgern gemeldete Versicherungszeiten, Bezeichnung des Dienstgebers und dessen Wirtschaftsklassenzuordnung. Die Urlaubs- und Abfertigungskasse ist in diesem Zusammenhang berechtigt, die Übermittlung dieser Daten nicht nur bezogen auf einen oder mehrere bestimmte Arbeitnehmer zu verlangen, sondern auch bezogen auf einen Dienstgeber dahingehend, dass sämtliche von diesem Dienstgeber gemeldeten Beschäftigten und deren Daten im Sinne des ersten Satzes abgefragt werden können.
 (2) Die Bauarbeiter-Urlaubs- und Abfertigungskasse ist berechtigt, auf automationsunterstütztem Weg Einsicht in das
 automationsunterstützt geführte Firmenbuch, in das
 automationsunterstützt geführte Grundbuch und in das zentrale Gewerberegister zu nehmen, soweit dies zur Erfüllung der ihr übertragenen Aufgaben, insbesondere zur Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und zur Einbringung von Zuschlägen, erforderlich ist. Die Berechtigung zur Einsichtnahme in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsichtnahme in das Firmenbuch umfasst auch die bundesweite Suche nach in Zusammenhang mit den Rechtsträgern gespeicherten Personen.
@@ -613,10 +613,10 @@ nach Österreich entsandt werden.
 - 3. Anzahl der damit finanzierten Urlaubstage.
 
 ## § 33g
-<!-- {"label":"§ 33g","id":"NOR40068673","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 33g","id":"NOR40088259","since":"2007-07-01","amended_by":"BGBl. I Nr. 35/2007"} -->
 
-Meldepflicht
-§ 33g. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 33c beschäftigt, unterliegt der Meldepflicht gegenüber der Urlaubs- und Abfertigungskasse nach § 22. Die Erstmeldung gemäß § 22 Abs. 1 hat zu umfassen:
+**Meldepflicht**
+§ 33g. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 33d beschäftigt, unterliegt der Meldepflicht gegenüber der Urlaubs- und Abfertigungskasse nach § 22. Die Erstmeldung gemäß § 22 Abs. 1 hat zu umfassen:
 - 1. Name und Anschrift des Arbeitgebers,
 - 2. bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung Name und Anschrift des Beschäftigers,
 - 3. Name des mit der Ausübung des Weisungsrechts des Arbeitgebers gegenüber den entsandten Arbeitnehmern Beauftragten,
