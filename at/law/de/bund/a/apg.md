@@ -172,7 +172,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (3) Die Übertragung der Teilgutschrift ist längstens bis zur Vollendung des 7. Lebensjahres des Kindes bei jenem Pensionsversicherungsträger zu beantragen, dem die antragstellende Person leistungszugehörig ist. Dem Antrag muss eine Vereinbarung der Eltern (Stiefeltern, Wahleltern, Pflegeeltern) über die Übertragung zugrunde liegen. Ein Widerruf der Übertragung ist unzulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40120610","since":"2007-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40120609","since":"2007-07-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT 4**
 **Parallelrechnung**
@@ -248,10 +248,9 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 (2) Die Anlage 1 tritt mit Ablauf des 30. Juni 2006 außer Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40085963","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40088334","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
-**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 170/2006**
-**(3. Novelle)**
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 170/2006 (3. Novelle)**
 § 19. Die §§ 13 Abs. 1 und 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 treten mit 1. Jänner 2007 in Kraft.
 
 ## § 20
