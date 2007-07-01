@@ -12,6 +12,106 @@ language_status: "official"
 
 # Marktordnungs-Überleitungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40089441","since":"2007-07-01"} -->
+
+**Weitergeltung von Verordnungen**
+§ 1. (1) Soweit nicht im Nachstehenden angeführte, auf Grund des Abschnitts F des MOG (Marktordnungsgesetz 1985 – MOG, BGBl. Nr. 210) erlassene Verordnungen als Bundesgesetz in Geltung bleiben, werden alle auf Grund des Abschnitts F des MOG erlassenen Verordnungen aufgehoben.
+(2) Als Bundesgesetz in Geltung bleiben:
+- 1. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Gewährung von Beihilfen für Magermilch, die zu Kasein und Kaseinat verarbeitet worden ist (Kasein-Beihilfen-Verordnung), BGBl. Nr. 1065/1994 zuletzt geändert durch BGBl. II Nr. 327/1998,
+- 2. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Verwendung von Kasein und Kaseinat zur Herstellung von Käse und Erzeugnissen aus Käse (Kasein-Verwendungs-Verordnung), BGBl. Nr. 1066/1994,
+- 3. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Registrierung von Verträgen über die Vermehrung von Saatgut in Drittländern, BGBl. Nr. 99/1995 in der Fassung BGBl. II Nr. 108/1999,
+- 4. Verordnung des Bundesministers für Land- und Forstwirtschaft über die private Lagerhaltung von lagerfähigen Käsesorten, BGBl. Nr. 316/1995 zuletzt geändert durch BGBl. II Nr. 337/2004,
+- 5. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Anerkennung von Erzeugerorganisationen für Fischereierzeugnisse, BGBl. Nr. 455/1995 in der Fassung BGBl. II Nr. 223/1998,
+- 6. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Überwachung der Verwendung und/oder Bestimmung von Getreide aus Interventionsbeständen zur Ausfuhr oder zur Verarbeitung zu bestimmten Erzeugnissen (Getreide-Überwachungsverordnung - GÜV), BGBl. Nr. 575/1995,
+- 7. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Anerkennung von Erzeugergemeinschaften und deren Vereinigungen, BGBl. Nr. 726/1995 in der Fassung BGBl. II Nr. 351/1999,
+- 8. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Gewährung von Vergütungen für die Entnahme von frischem Obst und Gemüse aus dem Handel (Obst- und Gemüse-Vergütungsverordnung), BGBl. II Nr. 243/1997,
+- 9. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Kennzeichnung und Registrierung von Rindern (Rinderkennzeichnungs-Verordnung 1998), BGBl. II Nr. 408/1997 zuletzt geändert durch BGBl. II Nr. 489/2006,
+- 10. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Intervention von Butter und Rahm sowie zur Bestimmung der Butterqualität (Interventionsbutter-Verordnung 1998), BGBl. II Nr. 270 in der Fassung BGBl. II Nr. 90/2000,
+- 11. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung von Beihilfen für Magermilch und Magermilchpulver für Futterzwecke (Magermilch-Beihilfen-Verordnung 2000), BGBl. II Nr. 236,
+- 12. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über Meldepflichten in der Milchwirtschaft (Milch-Meldeverordnung 2001), BGBl. II Nr. 241 in der Fassung BGBl. II Nr. 154/2005,
+- 13. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die öffentliche Lagerhaltung von Magermilchpulver (MMP-Verordnung 2001), BGBl. II Nr. 406,
+- 14. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Einfuhr von Hanf aus Drittstaaten, BGBl. II Nr. 179/2002,
+- 15. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Vorbehaltung der Bewilligung von Zahlungen im Bereich der gemeinsamen Marktorganisation für Wein, BGBl. II Nr. 394/2002,
+- 16. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betreffend die Gewährung von Produktionserstattungen für die Verwendung von Stärke und Zucker (Stärke/Zucker-Produktionserstattungs-Verordnung 2002), BGBl. II Nr. 419,
+- 17. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über den technischen Prüfdienst der bei der AMA eingerichteten Zahlstelle im Weinbereich, BGBl. II Nr. 242/2003 in der Fassung BGBl. II Nr. 39/2004,
+- 18. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über Erzeugerorganisationen für Obst und Gemüse sowie über Vereinigungen von Erzeugerorganisationen für Obst und Gemüse, BGBl. II Nr. 70/2004 zuletzt geändert durch BGBl. II Nr. 214/2006,
+- 19. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Zahlung einer Beihilfe für Stärkekartoffeln und einer Prämie für Kartoffelstärke (Stärkekartoffelbeihilfe- und Kartoffelstärkeprämien-Verordnung 2004), BGBl. II Nr. 174 in der Fassung BGBl. II Nr. 106/2005,
+- 20. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über eine auf ein geographisches Informationssystem gestützte Flächenidentifizierung (INVEKOS-GIS-Verordnung), BGBl. II Nr. 335/2004,
+- 21. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Durchführung der Intervention von Getreide (Getreide-Interventionsverordnung 2004), BGBl. II Nr. 412 in der Fassung BGBl. II Nr. 50/2006,
+- 22. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Durchführung von gemeinschaftlichen Marktordnungsmaßnahmen im Weinbereich BGBl. II Nr. 98/2005 in der Fassung BGBl. II Nr. 154/2007,
+- 23. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer Beihilfe für die Erzeugung von Trockenfutter (Trockenfutterbeihilfe-Verordnung 2005), BGBl. II Nr. 127,
+- 24. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über Absatzmaßnahmen für Rahm, Butter und Butterfett (Butterabsatz-Verordnung), BGBl. II Nr. 407/2005,
+- 25. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Zuteilung von Referenzmengen im Rahmen der GMO Milch (Referenzmengen-Zuteilungs-Verordnung 2006 – RZV 2006), BGBl. II Nr. 102,
+- 26. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Durchführung der Zuckermarktordnung, der befristeten Beihilfe für Österreich sowie von Übergangsmaßnahmen (Zuckermarktordnungs-Durchführungsverordnung 2006 – ZMODV), BGBl. II Nr. 257/2006 und
+- 27. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Durchführungsbestimmungen zu den präferenziellen Zuckereinfuhren, zum Drittlandszuckerhandel, zu den LDC-Zuckereinfuhren, zur Ordnung des Binnenmarktes und zur Quotenregelung für Zucker, sowie zur Nichtquotenerzeugung im Zuckersektor (Zuckermarktverordnung 2006 – ZuckerMV), BGBl. II Nr. 429/2006.
+(3) Bis längstens 31. Jänner 2008 bleiben als Bundesgesetz in Geltung:
+- 1. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Einbeziehung von durch Landesgesetz eingerichteten Rechtsträgern bei der Flächen-Basiserfassung (Flächen-Basiserfassungsverordnung - FBV), BGBl. Nr. 964/1994,
+- 2. Verordnung des Bundesministers für Land- und Forstwirtschaft zur Durchführung der Intervention von Rindfleisch, Schweinefleisch und Schaf- und Ziegenfleisch, BGBl. Nr. 1018/1994 in der Fassung BGBl. II Nr. 311/1997,
+- 3. Verordnung des Bundesministers für Land- und Forstwirtschaft über Sicherheiten für Marktordnungswaren, BGBl. Nr. 1021/1994 zuletzt geändert durch BGBl. II Nr. 154/2006,
+- 4. Verordnung des Bundesministers für Land- und Forstwirtschaft über Meldepflichten in der Vieh-, Fleisch-, Eier- und Geflügelwirtschaft (Vieh-Meldeverordnung), BGBl. Nr. 800/1995 in der Fassung BGBl. II Nr. 54/1998,
+- 5. Verordnung des Bundesministers für Land- und Forstwirtschaft zur Durchführung der Gemeinsamen Marktorganisation für Rohtabak (Rohtabak-Durchführungsverordnung), BGBl. II Nr. 97/1999 zuletzt geändert durch BGBl. II Nr. 241/2003,
+- 6. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung von Beihilfen für an Schüler abgegebene Milchprodukte (Schulmilch-Beihilfen-Verordnung 2001 - SBV), BGBl. II Nr. 413/2000 zuletzt geändert durch BGBl. II Nr. 359/2006,
+- 7. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung von Beihilfen für die Erstverarbeitung von Flachs und Hanf (Flachs- und Hanfverarbeitungsbeihilfenverordnung 2001), BGBl. II Nr. 300 in der Fassung BGBl. II Nr. 329/2006,
+- 8. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über Lizenzen für Marktordnungswaren, BGBl. II Nr. 59/2002 zuletzt geändert durch BGBl. II Nr. 465/2005,
+- 9. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Einhaltung der anderweitigen Verpflichtungen und über das integrierte Verwaltungs- und Kontrollsystem im Bereich der Direktzahlungen (INVEKOS-Umsetzungs-Verordnung 2005), BGBl. II Nr. 474/2004 zuletzt geändert durch BGBl. II Nr. 485/2006 und
+- 10. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über produktspezifische Beihilferegelungen nach Titel IV der Verordnung (EG) Nr. 1782/2003 und über den Anbau von nachwachsenden Rohstoffen im Rahmen der Gemeinsamen Agrarpolitik (GAP-Beihilfen-Verordnung), BGBl. II Nr. 482/2004 in der Fassung BGBl. II Nr. 484/2006.
+(4) Bis zur Erlassung von ihren Gegenstand regelnden, auf Grund des Vermarktungsnormengesetzes erlassenen Verordnungen bleiben als Bundesgesetz in Geltung:
+- 1. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Kontrolle von Vermarktungsnormen für Fischereierzeugnisse und zulässige Mindestgrößen für Fische, BGBl. II Nr. 113/2000 in der Fassung BGBl. II Nr. 177/2002,
+- 2. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Kontrolle der Verbraucherinformationen bei Erzeugnissen der Fischerei und Aquakultur, BGBl. II Nr. 153/2002 und
+- 3. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über besondere Vermarktungsvorschriften für Olivenöl, BGBl. II Nr. 467/2002 in der Fassung BGBl. II Nr. 531/2003.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40089442","since":"2007-07-01"} -->
+
+**Weitere Anwendbarkeit von Verordnungen**
+§ 2. (1) Folgende auf Grund des Abschnitts F des MOG erlassene Verordnungen bleiben als Bundesgesetze für jene Sachverhalte, die im entsprechenden Jahr, auf das sich die Verordnung bezieht, verwirklicht wurden, weiter in Kraft:
+- 1. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer zusätzlichen Mutterkuhprämie im Jahr 2001 (Mutterkuhzusatzprämien-Verordnung 2001), BGBl. II Nr. 271,
+- 2. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Festsetzung der repräsentativen Erträge der Ernte 2002 für bestimmte Produkte, die als nachwachsende Rohstoffe auf stillgelegten Flächen angebaut werden, BGBl. II Nr. 282/2002 in der Fassung BGBl. II Nr. 356/2002,
+- 3. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer zusätzlichen Mutterkuhprämie im Jahr 2002 (Mutterkuhzusatzprämien-Verordnung 2002), BGBl. II Nr. 452,
+- 4. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Festsetzung der repräsentativen Erträge der Ernte 2003 für bestimmte Produkte, die als nachwachsende Rohstoffe auf stillgelegten Flächen angebaut werden, BGBl. II Nr. 320/2003 in der Fassung BGBl. II Nr. 435/2003,
+- 5. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer zusätzlichen Mutterkuhprämie im Jahr 2003 (Mutterkuhzusatzprämien-Verordnung 2003), BGBl. II Nr. 504,
+- 6. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Festsetzung der repräsentativen Erträge der Ernte 2004 für bestimmte Produkte, die als nachwachsende Rohstoffe auf stillgelegten Flächen angebaut werden, BGBl. II Nr. 298/2004 in der Fassung BGBl. II Nr. 369/2004,
+- 7. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer zusätzlichen Mutterkuhprämie im Jahr 2004 (Mutterkuhzusatzprämien-Verordnung 2004), BGBl. II Nr. 520,
+- 8. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über das Verzeichnis der Hartweizensorten, die im Jahr 2005 für die Hartweizenqualitätsprämie in Betracht kommen, BGBl. II Nr. 16/2005,
+- 9. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Festlegung der im Milchwirtschaftsjahr 2005/2006 meldepflichtigen Käsesorten, BGBl. II Nr. 157/2005,
+- 10. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Festsetzung der repräsentativen Erträge der Ernte 2005 für Energiepflanzen und für bestimmte Produkte, die als nachwachsende Rohstoffe auf stillgelegten Flächen angebaut werden, BGBl. II Nr. 208/2005 in der Fassung BGBl. II Nr. 292/2005,
+- 11. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über das Verzeichnis der Hartweizensorten, die im Jahr 2006 für die Hartweizenqualitätsprämie in Betracht kommen, BGBl. II Nr. 310/2005 in der Fassung BGBl. II Nr. 456/2005,
+- 12. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer zusätzlichen Mutterkuhprämie im Jahr 2005 (Mutterkuhzusatzprämien-Verordnung 2005), BGBl. II Nr. 326,
+- 13. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Festsetzung der Einheitsmenge für Flachs- und Hanffasern für das Wirtschaftsjahr 2005/2006, BGBl. II Nr. 17/2006,
+- 14. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Festlegung der im Milchwirtschaftsjahr 2006/2007 meldepflichtigen Käsesorten, BGBl. II Nr. 201/2006,
+- 15. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Festsetzung der repräsentativen Erträge der Ernte 2006 für Energiepflanzen und für bestimmte Produkte, die als nachwachsende Rohstoffe auf stillgelegten Flächen angebaut werden, BGBl. II Nr. 258/2006 in der Fassung BGBl. II Nr. 316/2006,
+- 16. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über das Verzeichnis der Hartweizensorten, die ab dem Jahr 2007 für die Hartweizenqualitätsprämie in Betracht kommen, BGBl. II Nr. 352/2006 in der Fassung BGBl. II Nr. 522/2006,
+- 17. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer zusätzlichen Mutterkuhprämie im Jahr 2006 (Mutterkuhzusatzprämien-Verordnung 2006), BGBl. II Nr. 428,
+- 18. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Festsetzung der Einheitsmenge für Flachs- und Hanffasern für das Wirtschaftsjahr 2006/2007, BGBl. II Nr. 498/2006,
+- 19. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Nutzung von als stillgelegt angemeldeten Flächen zu Fütterungszwecken im Jahr 2007, BGBl. II Nr. 105/2007 und
+- 20. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Festlegung der im Milchwirtschaftsjahr 2007/08 meldepflichtigen Käsesorten, BGBl. II Nr. 124/2007.
+(2) Die Verordnung des Bundesministers für Land- und Forstwirtschaft über die Gewährung einer Beihilfe für Saatgut (Saatgutbeihilfenverordnung 1999), BGBl. II Nr. 109 in der Fassung BGBl. II Nr. 10/2001, bleibt als Bundesgesetz für Sachverhalte, die sich auf Beihilfeanträge bis einschließlich 2004 beziehen, weiterhin in Geltung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40089443","since":"2007-07-01"} -->
+
+**Abwicklung der Tierprämien**
+§ 3. Für Anträge auf Tierprämien gemäß Art. 4 bis 16 der Verordnung (EG) Nr. 1254/1999, ABl. Nr. L 160 vom 26.6.1999, S. 21 bis einschließlich 2004 gilt zusätzlich zu den gemeinschaftsrechtlichen Bestimmungen Folgendes:
+- 1. Der Grenzwert für die Gewährung der Sonderprämie für männliche Rinder je Altersklasse und Betrieb beträgt 200 Stück. Bei der Gewährung der Mutterkuhprämie besteht keine Mengenbegrenzung hinsichtlich der einzelbetrieblichen Referenzmenge.
+- 2. Die Futterfläche muss als zusammenhängende Fläche mindestens 0,1 ha groß sein, ausgenommen es handelt sich um ein eigenes Feldstück. Die Futterfläche muss im Zeitraum von 1. Jänner bis 31. Juli desselben Jahres für die Tierhaltung zur Verfügung stehen.
+- 3. Für die Gewährung der Extensivierungsprämie darf die Besatzdichte des Betriebs, die anhand von fünf Zählterminen im betreffenden Kalenderjahr zu ermitteln ist, 1,4 GVE/ha nicht überschreiten. Als Weideland gilt Grünland, wobei mindestens ein Aufwuchs als Weide für Rinder oder Schafe genutzt wird.
+- 4. Zur Bestätigung der durchschnittlichen Milchleistung des Milchkuhbestandes sind die von der Zentralen Arbeitsgemeinschaft österreichischer Rinderzüchter ermittelten Abschlüsse zu berücksichtigen, wenn sie mindestens sechs aufeinanderfolgende innerhalb eines Kontrolljahres gelegene Monate umfassen. Die Daten sind nur dann zu berücksichtigen, wenn sie sich im Zeitpunkt der Antragstellung auf das Antragsjahr oder auf das der Antragstellung vorangehende Kontrolljahr beziehen.
+- 5. Die Mutterkuhprämie ist für Kalbinnen (Färsen) und Mutterkühe getrennt zu verwalten. Dabei beträgt die nationale Höchstgrenze für Kalbinnen jene Anzahl an Prämienansprüchen, die im jeweiligen Jahr aus der nationalen Reserve nicht zugeteilt wurden. Die Prämie ist für Kalbinnen mit einem Alter zu Beginn des Haltungszeitraums von acht bis höchstens 20 Monaten zu gewähren, die auf einem österreichischen Zuchtbetrieb gehalten werden oder im Jahr 2004 auch für Antragsteller, die die Mutterkuhprämie beantragen und deren Betriebe über keine Anlieferungs-Referenzmenge zu Beginn des Zwölfmonatszeitraums der Antragstellung verfügen, höchstens jedoch für 20% der Anzahl der im Jahr 2004 beantragten Mutterkühe. Die Mutterkuhprämie für Kalbinnen kann höchstens einmal im Leben einer Kalbin beantragt werden. Der Zuchtbetrieb hat zum Zeitpunkt der Antragstellung Mitglied einer von der jeweiligen Landwirtschaftskammer oder Landesregierung anerkannten Zuchtorganisation zu sein und sich mit Rinderzucht zu befassen. Dieser Zuchtbetrieb hat hinsichtlich aller Rinder, bei denen dies aufgrund des Alters und der Zuchtrichtung möglich ist, Leistungserhebungen gemäß den Bestimmungen der Zentralen Arbeitsgemeinschaft österreichischer Rinderzüchter durch den zuständigen Kontrollverband durchzuführen. Die Mutterkuhprämie für Kalbinnen ist für Antragsteller, die über eine individuelle Höchstgrenze aber deren Betriebe über keine Anlieferungsmenge verfügen, vorrangig gegenüber Zuchtbetrieben zu bedienen. Für Zuchtbetriebe, die über eine individuelle Höchstgrenze aber deren Betriebe über keine Anlieferungs-Referenzmenge verfügen, kann die Mutterkuhquote nur im Rahmen der Gewährung für Zuchtbetriebe gewährt werden.
+- 6. Ergänzungsbeträge sind zu gewähren für
+  - a) Kalbinnen von Milchrassen, die auf einem österreichischen Zuchtbetrieb gehalten werden und die die Voraussetzungen für die Mutterkuhprämie für Kalbinnen, jedoch mit Ausnahme der Zugehörigkeit zu einer Fleischrasse, erfüllen, als Bestandsprämie: Die Besatzdichte für Kalbinnen von Milchrassen beträgt bis einschließlich das Jahr 2001 2 GVE/ha, im Jahr 2002 1,9 GVE/ha und ab dem Jahr 2003 1,8 GVE/ha und Kalenderjahr. Der Ergänzungsbetrag ist im gleichen Ausmaß wie die Mutterkuhprämie für Kalbinnen unter Berücksichtigung der zusätzlichen nationalen Prämie zu gewähren. Kommt es bei der Mutterkuhprämie für Kalbinnen zu einer Kürzung der prämienfähigen Tiere, so wird die Zahl der prämienfähigen Kalbinnen von Milchrassen im gleichen Ausmaß gekürzt;
+  - b) Milchkühe im nationalen Berggebiet, wenn in Bezug auf das betreffende Kalenderjahr die Besatzdichte des Betriebs 1,4 GVE/ha nicht überschreitet. Die Bestimmungen gemäß Z 3 gelten sinngemäß. Der Ergänzungsbetrag beträgt 21,50 Euro je Tonne der prämienfähigen Referenzmenge, die im Betrieb am 31. März des jeweiligen Jahres verfügbar ist, wobei 4 650 kg Referenzmenge je beantragter Milchkuh zugrunde zu legen ist;
+  - c) Schlachtkalbinnen als zusätzlicher Betrag zur Schlachtprämie, wobei der Ergänzungsbetrag im Kalenderjahr 2003 67,80 Euro und im Kalenderjahr 2004 60,80 Euro beträgt, und
+  - d) männliche Rinder mit Ausnahme von Ochsen, für die die Sonderprämie beantragt wurde, als zusätzlicher Betrag zur Schlachtprämie, wobei der Ergänzungsbetrag im Kalenderjahr 2003 17,80 Euro und im Kalenderjahr 2004 15,50 Euro beträgt.
+- 7. Hat ein Erzeuger in einem Kalenderjahr Anträge auf die Sonderprämie, die Mutterkuhprämie und Ergänzungsbeträge für Kalbinnen gestellt, so ist zuerst über den Antrag hinsichtlich der Mutterkühe im Rahmen der Mutterkuhprämie, dann über den Antrag auf die Sonderprämie, in der Folge über den Antrag hinsichtlich der Kalbinnen im Rahmen der Mutterkuhprämie und zuletzt über den Antrag auf den Ergänzungsbetrag zu entscheiden.
+- 8. Die Schlachtprämie ist nur für jene Rinder zu gewähren, die in Schlachthöfen und Schlachtstätten geschlachtet werden, denen eine Veterinärkontrollnummer für die Schlachtung gemäß § 44 Abs. 1 des Fleischuntersuchungsgesetzes, BGBl. Nr. 522/1982, in der jeweils geltenden Fassung, zugeordnet wurde. Im Fall der Schlachtung in einem anderen Mitgliedstaat haben die Schlachthöfe der Richtlinie 64/433/EWG zur Regelung gesundheitlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit frischen Fleisch, ABl. Nr. L 121 vom 29. Juli 1964, S. 2012, zu entsprechen. Die Schlachthöfe haben ein Schlachtprotokoll zu führen. Für Kälber im Alter von fünf Monaten bis weniger als sieben Monaten hat dieses das Schlachtgewicht zu enthalten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40089444","since":"2007-07-01"} -->
+
+**Gewährung der Milchprämie**
+§ 4. In den Jahren 2004 bis 2006 werden die Ergänzungszahlungen gemäß Art. 96 der Verordnung (EG) Nr. 1782/2003, ABl. Nr. L 270 vom 21.10.2003, S. 1 auf Basis der am 31. März des betreffenden Zwölfmonatszeitraums einzelbetrieblich zur Verfügung stehenden Referenzmengen in Form eines linearen Prämienzuschlags gewährt.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40089445","since":"2005-01-01"} -->
 
@@ -58,3 +158,17 @@ zu begrenzen.
 (9) Die gemäß Abs. 3 Z 1 bis 5, Abs. 4 und 5 aus der nationalen Reserve zuzuweisenden Zahlungsansprüche sind nach Verfügbarkeit von entsprechenden Mitteln in der nationalen Reserve gegebenenfalls nur wertmäßig teilweise zuzuteilen und in den Folgejahren auf den ermittelten Wert zu erhöhen.
 (10) Der Betriebsinhaber hat das Vorliegen eines Sonderfalls durch geeignete Unterlagen zu belegen und die Auswirkungen auf die Produktion und die Berechnung darzulegen.
 (11) Erhält ein Betriebsinhaber im Rahmen eines Kaufs, einer Pacht oder einer sonstigen Übertragung von Flächen vom Übergeber die im Bezugszeitraum für diese Flächen ermittelten Zahlungsansprüche mit übertragen, hat der übernehmende Betriebsinhaber diese Zahlungsansprüche spätestens bei der erstmaligen Aktivierung für den eigenen Betrieb geltend zu machen. Mit dieser Geltendmachung gelten diese Zahlungsansprüche gleichzeitig auch für den Übergeber beantragt. Für Zwecke der Vorabübertragung von Zahlungsansprüchen gemeinsam mit Flächen ist ein Betriebsinhaber, der eine landwirtschaftliche Tätigkeit ausübt, auch jemand, der im Bezugszeitraum eine landwirtschaftliche Tätigkeit ausgeübt hat und nunmehr seine landwirtschaftliche Tätigkeit deshalb eingeschränkt hat, weil er entsprechende landwirtschaftliche Flächen abgegeben hat.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40089446","since":"2007-07-01"} -->
+
+**Verweisung auf das MOG**
+§ 6. Soweit in den in §§ 1 und 2 genannten Verordnungen auf das MOG verwiesen wird, gelten diese Bezugnahmen als Bezugnahmen auf die entsprechenden Bestimmungen des MOG 2007.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40089447","since":"2007-07-01"} -->
+
+**In-Kraft-Treten**
+§ 7. Dieses Bundesgesetz tritt
+- 1. hinsichtlich des § 5 mit 1. Jänner 2005 und
+- 2. hinsichtlich der übrigen Bestimmungen mit 1. Juli 2007 in Kraft.
