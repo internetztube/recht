@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40073574","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40087520","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 Entstehung der Gebührenpflicht
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -38,7 +38,7 @@ Entstehung der Gebührenpflicht
     - bb) für das Ausgleichsverfahren mit der Zustellung des im § 14a Abs. 1 GEG angeführten Beschlusses an den (Ausgleichs)Schuldner;
     - cc) für das Reorganisationsverfahren mit seiner Aufhebung oder Einstellung (§§ 12 und 13 URG);
   - g) für die Verlassenschaftsabhandlung mit dem Zeitpunkt der Abgabe des Einantwortungsbeschlusses an die Geschäftsstelle zur Ausfertigung;
-  - h) für die in der Tarifpost 12 lit. a bis c angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
+  - h) für die in der Tarifpost 12 lit. a bis c und f angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
   - i) für die in der Tarifpost 12 lit. d angeführten außerstreitigen Verfahren mit deren Beendigung;
 - 2. bei Eingabengebühren mit der Überreichung der Eingabe, bei
 Protokollaranträgen mit dem Beginn der Niederschrift;
@@ -90,10 +90,10 @@ Beginn.
 (3) Wenn ein Betrag in anderer Währung als Euro die Grundlage für die Gebührenermittlung bildet, so ist der entsprechende Eurobetrag nach den für den Bereich der Verkehrsteuern vom Bundesminister für Finanzen verlautbarten Umrechnungswerten zu ermitteln.
 
 ## Art. 1 § 6a
-<!-- {"label":"Art. 1 § 6a","id":"NOR40073575","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"Art. 1 § 6a","id":"NOR40087521","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Elektronische Einsicht
-§ 6a. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung ist bei einer Einsicht in Geschäftsbehelfe des Exekutionsverfahrens (§ 73a der Exekutionsordnung) eine Justizverwaltungsgebühr von 0,04 Cent je dem Einsichtnehmenden übermitteltem Zeichen, bei einer Einsicht in die Geschäftsregister der Verfahrensautomation Justiz eine Justizverwaltungsgebühr von einem Euro je abgefragtem Geschäftsfall und bei einer Einsicht in die Urkundensammlung des Grundbuchs eine Justizverwaltungsgebühr von 70 Cent je abgefragter Urkunde zu entrichten. Wird zur Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist die Justizverwaltungsgebühr dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
+**Elektronische Einsicht**
+§ 6a. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung ist bei einer Einsicht in Geschäftsbehelfe des Exekutionsverfahrens (§ 73a der Exekutionsordnung) eine Justizverwaltungsgebühr von 0,04 Cent je dem Einsichtnehmenden übermitteltem Zeichen, bei einer Einsicht in die Geschäftsregister der Verfahrensautomation Justiz eine Justizverwaltungsgebühr von 20 Cent je abgefragtem Geschäftsfall und bei einer Einsicht in die Urkundensammlung des Grundbuchs eine Justizverwaltungsgebühr von 70 Cent je abgefragter Urkunde zu entrichten. Wird zur Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist die Justizverwaltungsgebühr dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
 (2) § 31a ist auf die in Abs. 1 angeführten Gebührenbeträge nicht anzuwenden.
 (3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
@@ -129,19 +129,15 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (2) Die Gebührenfreiheit auf Grund der Verfahrenshilfe gilt nur für das Verfahren, für das sie bewilligt wurde, einschließlich des Rechtsmittelverfahrens und des Exekutionsverfahrens, solange keine Änderung an der Gewährung der Verfahrenshilfe eintritt. Die Gebührenfreiheit im Exekutionsverfahren gilt auch für die sich im Laufe und aus Anlass des Exekutionsverfahrens ergebenden Streitigkeiten.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR40023410","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40087522","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Persönliche Gebührenfreiheit aus anderen Gründen
+**Persönliche Gebührenfreiheit aus anderen Gründen**
 § 10. (1) Soweit Staatsverträge nicht entgegenstehen, sind in gesetzlichen Vorschriften vorgesehene persönliche Befreiungen von den Gerichts- und Justizverwaltungsgebühren unwirksam. Ausgenommen hievon sind die Befreiungen von den Gerichts- und Justizverwaltungsgebühren nach § 45 Bundesimmobiliengesetz, § 12 Abs. 2 Bundesforstegesetz 1996 und § 44 Abs. 4 ORF-Gesetz sowie die sich aus § 10 Bundesstatistikgesetz 2000 ergebende Gebührenbefreiung der Organe der Bundesstatistik für die Einsicht in die Register sowie die Abfrage und Datenübermittlung daraus.
 (2) Nach Abs. 1 weiterhin bestehende Gebührenbefreiungen treten nur ein, wenn sie in der Eingabe, bei Aufnahme des Protokolls oder Vornahme einer sonstigen Amtshandlung unter Hinweis auf die gesetzliche Grundlage in Anspruch genommen werden.
 (3) Von der Zahlung der Gerichts- und Justizverwaltungsgebühren sind befreit:
-- 1. der Masseverwalter (Konkursmasse) und der Gläubigerausschuss, dies mit Ausnahme
-  - a) der Gebühren für Rechtsstreitigkeiten, sofern die Konkursmasse als Klägerin oder Rechtsmittelwerberin auftritt, und
-  - b) der Pauschalgebühren;
-- 2. der Ausgleichsverwalter und der Gläubigerbeirat, ausgenommen bei Rechtsstreitigkeiten, die im Anschluss an das Ausgleichsverfahren geführt werden;
-- 3. der Staatsanwalt;
-- 4. die Gerichte und die Behörden der Justizverwaltung;
-- 5. die Sicherheitsbehörden und -dienststellen im Rahmen der Erfüllung ihrer kriminal- und sicherheitspolizeilichen Aufgaben.
+- 1. der Staatsanwalt;
+- 2. die Gerichte und die Behörden der Justizverwaltung;
+- 3. die Sicherheitsbehörden und dienststellen im Rahmen der Erfüllung ihrer kriminal- und sicherheitspolizeilichen Aufgaben.
 
 ## Art. 1 § 11
 <!-- {"label":"Art. 1 § 11","id":"NOR12033547","since":"1985-01-01"} -->
@@ -173,16 +169,16 @@ Persönliche Gebührenfreiheit aus anderen Gründen
 § 14. Bemessungsgrundlage ist, soweit nicht im folgenden etwas anderes bestimmt wird, der Wert des Streitgegenstandes nach den Bestimmungen der §§ 54 bis 60 JN.
 
 ## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR40058246","since":"2005-01-02","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"Art. 1 § 15","id":"NOR40087523","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Besondere Bestimmungen
+**Besondere Bestimmungen**
 § 15. (1) Als Wert einer unbeweglichen Sache ist das Dreifache des Einheitswerts anzusehen. Wird vom Zahlungspflichtigen nachgewiesen, dass der Verkehrswert der Sache geringer ist als das Dreifache des Einheitswerts, so ist der Verkehrswert maßgebend; Gleiches gilt, wenn für die Sache kein Einheitswert festgestellt ist.
 (2) Mehrere in einem zivilgerichtlichen Verfahren von einer einzelnen Partei oder von Streitgenossen geltend gemachte Ansprüche sind zusammenzurechnen; die Summe der geltend gemachten Ansprüche bildet, soweit nicht im folgenden etwas anderes bestimmt wird, eine einheitliche Bemessungsgrundlage für das ganze Verfahren.
 (3) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist nur der eingeklagte Teil der Gebührenermittlung zugrunde zu legen.
-(3a) Ist ein Geldbetrag in anderer Weise als in einem Leistungsbegehren, etwa durch ein Feststellungs- oder Unterlassungsbegehren, Gegenstand einer Klage, so bildet - ungeachtet einer Bewertung durch den Kläger nach § 56 Abs. 2 der Jurisdiktionsnorm – dieser Geldbetrag die Bemessungsgrundlage.
+(3a) Ist ein Geldbetrag in anderer Weise als in einem Leistungsbegehren, etwa durch ein Feststellungs- oder Unterlassungsbegehren, Gegenstand einer Klage, so bildet ungeachtet einer Bewertung durch den Kläger nach § 56 Abs. 2 der Jurisdiktionsnorm – dieser Geldbetrag die Bemessungsgrundlage.
 (4) Bei einstweiligen Verfügungen außerhalb eines Zivilprozesses dient der Wert des zu sichernden Anspruchs als Bemessungsgrundlage.
 (5) Für Klagen auf künftige Leistung von Ehegattenunterhalt (einschließlich des nachehelichen Unterhalts) ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen. Wird der Anspruch aber auf eine kürzere Zeit als ein Jahr geltend gemacht, so dient der Gesamtbetrag der beanspruchten Leistungen als Bemessungsgrundlage. Bei gemeinsamer Geltendmachung von künftigem und bereits fällig gewordenem Unterhalt sind der sich nach den vorstehenden Regelungen ergebende Betrag für den künftigen Unterhalt und der für die Vergangenheit geforderte Betrag zusammenzurechnen.
-(6) Bei Streitigkeiten über die Aufhebung eines Schiedsspruches (§§ 595 ff. ZPO, Artikel XXIII und XXV EGZPO) ist, mit der aus § 18 Abs. 2 Z 3 sich ergebenden Einschränkung, der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend.
+(6) Für Klagen auf Aufhebung eines Schiedsspruchs (§ 611 ZPO, Artikel XXIII und XXV EGZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend. Für eine nur teilweise Anfechtung eines Schiedsspruchs durch Aufhebungsklage und für die Erhebung von Aufhebungsklagen durch beide Seiten ist § 18 Abs. 2 Z 3 entsprechend anzuwenden. Betrifft eine Aufhebungsklage nur die Entscheidung des Schiedsgerichts über seine Zuständigkeit (§ 611 Abs. 1 zweiter Satz ZPO), so hat abweichend von der Regel des ersten Satzes der Kläger den Wert des Streitgegenstandes in der Aufhebungsklage anzugeben; unterlässt er eine Bewertung, so gilt der Betrag von 4 000 Euro als Streitwert. Für eine Klage auf Feststellung des Bestehens eines Schiedsspruchs (§ 612 ZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend, für eine Klage auf Feststellung des Nichtbestehens eines Schiedsspruchs (§ 612 ZPO) der Wert des Streitgegenstandes, über den nach den Klagsbehauptungen kein Schiedsspruch ergangen ist.
 
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR40079128","since":"2006-08-01","amended_by":"BGBl. II Nr. 252/2006"} -->
@@ -356,17 +352,17 @@ VIII. Abschriftgebühr im Strafverfahren
 (4) Der Anspruch auf Rückzahlung erlischt fünf Jahre nach Ablauf des Kalenderjahrs, in dem die Gebühr entrichtet wurde.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40041457","since":"2004-01-01","amended_by":"BGBl. I Nr. 29/2003"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40087524","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-E. FEHLBETRÄGE UND HAFTUNG
-§ 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder die Einziehung erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 290 Euro nicht übersteigen. Gleiches gilt im Fall des § 4 Abs. 6 letzter Halbsatz, wenn die Einziehung erfolglos geblieben ist.
+**E. FEHLBETRÄGE UND HAFTUNG**
+§ 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder die Einziehung erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 400 Euro nicht übersteigen. Gleiches gilt im Fall des § 4 Abs. 6 letzter Halbsatz, wenn die Einziehung erfolglos geblieben ist.
 (2) Für den Mehrbetrag nach Abs. 1 haften als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen die Bevollmächtigten und die gesetzlichen Vertreter, die den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Gebühr begründet wird, verfaßt oder überreicht haben.
 (3) Eine Verpflichtung zur Entrichtung des im Abs. 1 angeführten Mehrbetrages entsteht aber nicht, wenn
 - a) die Gerichtsgebühren spätestens am Tag der Überreichung der Eingabe auf das Postscheck(Sonder)konto des Gerichtes eingezahlt werden oder
 - b) im Fall der Überweisung der Gerichtsgebühren der Überweisungsauftrag spätestens am Tag der Überreichung der Eingabe von dem Kreditinstitut (§ 1 Abs. 1 KWG) entgegengenommen und der Betrag innerhalb von 10 Tagen nach dem jeweiligen im § 2 angeführten Zeitpunkt dem Postscheck(Sonder)konto des Gerichtes gutgeschrieben wird;
 - c) die Eingabe von einem nach § 64 Abs. 1 Z 3 ZPO beigegebenen Rechtsanwalt verfaßt oder überreicht wird.
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
-(5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 290 Euro nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 bzw. § 23a Abs. 1 des Erbschafts- und Schenkungssteuergesetzes 1955 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
+(5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 400 Euro nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 bzw. § 23a Abs. 1 des Erbschafts- und Schenkungssteuergesetzes 1955 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
 
 ## Art. 1 § 31a
 <!-- {"label":"Art. 1 § 31a","id":"NOR40023421","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
@@ -376,7 +372,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40079134","since":"2007-01-01","amended_by":"BGBl. II Nr. 252/2006"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40087525","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -887,7 +883,7 @@ I a) 1. Beglaubigungen von I für jede I
 I Unterschriften bei I Unterschrift I
 I einer I I
 I Bemessungsgrundlage I I
-I bis 360 Euro I I 2 Euro
+I bis 360 Euro I I 3 Euro
 I über 360 Euro bis 730 Euro I I 6 Euro
 I über 730 Euro bis 3 630 Euro I I 11 Euro
 I über 3 630 Euro bis 7 270 Euro I I 23 Euro
@@ -897,7 +893,7 @@ I über 72 670 Euro I I
 I für jede weitere angefangene I I je 23 Euro
 I 72 670 Euro I I mehr
 I 2. wenn der Wert nicht I I
-I bestimmbar ist I I 4 Euro
+I bestimmbar ist I I 11 Euro
 I b) Beglaubigungen von I für jede I 2 Euro
 I Abschriften, die von den I angefangene I
 I Parteien überreicht werden; I Seite der I
@@ -919,8 +915,11 @@ I Ausfertigungen, Auszügen, I setz für die gleichen
 I Abschriften oder I Amtshandlungen vorgesehe-
 I Zeugnissen aus den im I nen Gebühren
 I Notariatsarchiv I
-I befindlichen Akten. I
-I I
+I befindlichen Akten; I
+I d) Aufnahme von I
+I Vorsorgevollmachten (§ 284f I I
+I ABGB). I I 76 Euro
+I I I
 Anmerkungen
   - 1. Die Gebühr für die Beglaubigung einer Unterschrift auf einer Urkunde wird nach dem Wert des Gegenstandes ohne Abzug von Schulden, Barauslagen und Gebühren bemessen. Nebengebühren sind aber bei Bestimmung des Wertes des Gegenstandes nicht zu berücksichtigen.
   - 2. Bei der Beglaubigung von Unterschriften auf einer Schuld- und Pfandbestellungsurkunde ist der Berechnung der Beglaubigungsgebühr nach Tarifpost 11 lit. a Z 1 der Nennbetrag (Höchstbetrag) zugrunde zu legen; die Nebengebührensicherstellung bleibt hiebei unberücksichtigt.
@@ -1038,7 +1037,15 @@ gemäß § 20 des Wert-
 papierbereinigungs-
 gesetzes;
 e) Verfahren nach dem 363 Euro
-Privatstiftungsgesetz.
+Privatstiftungsgesetz;
+f) Verfahren zur gerichtlichen
+Bestellung eines Schieds-
+richters (§ 587 ZPO), über
+die Ablehnung eines Schieds-
+richters (§ 589 Abs. 3 ZPO)
+und über die Beendigung des
+Amtes eines Schiedsrichters
+(§ 590 ZPO). 363 Euro
 Anmerkungen
   - 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird. Neben den Pauschalgebühren nach Tarifpost 12 sind – mit Ausnahme der in der Anmerkung 3 erwähnten Gebühr für die Vereinbarung nach § 55a Abs. 2 EheG sowie mit Ausnahme der in der Anmerkung 2a zur Tarifpost 1 vorgesehenen Vergleichsgebühr – keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
   - 2. Die Pauschalgebühr nach Tarifpost 12 lit. a Z 1 ist für einen Antrag nach § 98 EheG nicht zu entrichten, wenn dieser in einem Verfahren über die Scheidung einer Ehe nach § 55a EheG gestellt wird.
@@ -1136,7 +1143,7 @@ post I I Gebührenbemes- I Gebühren
 I I sung I
 ------I----------------------------------I-----------------I---------
 15 I Gebühren I I
-I a) für Abschriften (Duplikate, I für jede I 2 Euro
+I a) für Abschriften (Duplikate, I für jede I 90 Cent
 I Abschriften aus der I angefangene I
 I Urkundensammlung des I Seite der I
 I Grundbuchs und des I Abschrift I
@@ -1168,11 +1175,13 @@ anzusehen.
 die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren nachträglich zu entrichten, wenn die Abschrift zu einem anderen Zweck verwendet wird. Die Befreiung und ihr Grund sind auf der Abschrift zu vermerken. Dies gilt sinngemäß für Auszüge aus den öffentlichen Büchern und Registern.
   - 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die Gebühr beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
   - 6. Für unbeglaubigte Aktenabschriften oder -ablichtungen ist
-eine Gebühr in Höhe von 40 Cent zu entrichten. § 31a ist auf diesen Gebührenbetrag mit der Maßgabe anzuwenden, dass der aus dem Verhältnis der Indexzahlen berechnete Betrag auf die nächsten vollen 10 Cent aufzurunden ist.
+eine Gebühr in Höhe von 40 Cent zu entrichten.
   - 6a. Für Ausdrucke aus der Ediktsdatei, die im Weg der
 automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 9 Euro.
   - 7. Abschriften (Duplikate, Abschriften aus der Urkundensammlung
 des Grundbuchs und des Firmenbuchs, aus den Hilfsverzeichnissen des Firmenbuchs sowie aus den Grundbuch-, Firmenbuch- und Schiffsregisterakten) und Amtsbestätigungen (Zeugnisse) werden erst ausgefertigt, wenn die Gebühr hiefür beigebracht wird.
+  - 8. § 31a ist auf die Gebührenbeträge in Tarifpost 15 lit. a und b
+sowie in der Anmerkung 6 zur Tarifpost 15 mit der Maßgabe anzuwenden, dass der aus dem Verhältnis der Indexzahlen berechnete Betrag auf die nächsten vollen 10 Cent aufzurunden ist.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40047086","since":"2003-12-17"} -->
