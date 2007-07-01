@@ -210,7 +210,7 @@ erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungssti
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40093407","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Überstellung
+**Überstellung**
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
 (2) Für die Ermittlung des in der neuen Besoldungs- oder Verwendungsgruppe gebührenden Gehaltes werden die nachstehenden Besoldungs- und Verwendungsgruppen wie folgt zusammengefaßt:
 - 1. Verwendungsgruppen A 1 bis A 7, B, C, D, E, P 1 bis P 5, L 2b,
@@ -218,25 +218,19 @@ L 3, E 1, E 2a, E 2b, E 2c, W 1, W 2, M BO 1, M BO 2,
 M BUO 1, M B UO 2, M ZO 1, M ZO 2, M ZUO 1, M ZUO 2, M ZCh,
 H 2, PT 1 bis PT 9, PF 1 bis PF 6 und K 1 bis K 6;
 - 2. Verwendungsgruppen L 2a;
-- 3. Verwendungsgruppen A, L PA, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte, Universitätsdozenten und Universitätsassistenten.
+- 3. Verwendungsgruppen A, L PH, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte, Universitätsdozenten und Universitätsassistenten.
 (3) Wird ein Beamter aus einer Besoldungs- oder Verwendungsgruppe in eine gleichwertige oder höhere Besoldungs- oder Verwendungsgruppe derselben Ziffer des Abs. 2 überstellt,so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte.
 (4) Wird ein Beamter aus einer Verwendungsgruppe in eine höhere Besoldungs- oder Verwendungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der bisherigen Verwendungsgruppe anrechenbare Gesamtdienstzeit in dem Ausmaß in der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
-------------------+-----------------------------------+--------------
-Überstellung I I
-von der in die I Ausbildung im Sinne der I Zeitraum
-------------------I Ernennungserfordernisse der I--------------
-Besoldungs- oder I Anlage 1 zum Beamten- I
-Verwendungsgruppe I Dienstrechtsgesetz 1979 I Jahre
-gemäß Abs. 2 Z I I
-------------------+-----------------------------------+--------------
-1 2 I 2
-1 3 I mit abgeschlossenem Hochschulstudium 4
-1 3 I in den übrigen Fällen 6
-2 3 I mit abgeschlossenem Hochschulstudium 2
-2 3 I in den übrigen Fällen 4
+| Überstellung | Ausbildung im Sinne der Ernennungserfordernisse der Anlage 1 zum Beamten- Dienstrechtsgesetz 1979 | Zeitraum |
+| von der | in die |
+| Besoldungs- oder Verwendungsgruppe gemäß Abs. 2 Z | Jahre |
+| 1 | 2 | 2 |
+| 1 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 | 4 |
+| 1 | 3 | in den übrigen Fällen | 6 |
+| 2 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 | 2 |
+| 2 | 3 | in den übrigen Fällen | 4 |
 (5) Erfüllt ein Beamter das im Abs. 4 angeführte
-Erfordernis des abgeschlossenen Hochschulstudiums erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten
-Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
+Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
 (6) Wird ein Beamter in eine niedrigere Verwendungsgruppe überstellt, so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben hätte, wenn er die in der bisherigen Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der niedrigeren Verwendungsgruppe zurückgelegt hätte.
 (7) Ist ein Beamter in eine höhere Besoldungs- oder Verwendungsgruppe überstellt worden und wird er nachher in eine niedrigere Verwendungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Verwendungsgruppe in der Verwendungsgruppe geblieben wäre, aus der er in die höhere Besoldungs- oder Verwendungsgruppe überstellt worden ist.
 (8) Bei Überstellungen nach den Abs. 3, 4, 6 und 7 und bei einer Änderung der besoldungsrechtlichen Stellung nach Abs. 5 ist die in der höchsten Gehaltsstufe einer Besoldungs- oder Verwendungsgruppe oder einer Dienstklasse, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, verbrachte Zeit bis zum Ausmaß von vier Jahren für die Vorrückung und den Anfall der Dienstalterszulage zu berücksichtigen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
@@ -1247,10 +1241,10 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40093434","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Überstellung
+**Überstellung**
 § 40. (1) Bei einer Überstellung aus einer Verwendungsgruppe des Allgemeinen Verwaltungsdienstes in eine andere Verwendungsgruppe des Allgemeinen Verwaltungsdienstes ändern sich die Gehaltsstufenbezeichnung und der nächste Vorrückungstermin nicht.
 (2) Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen anzuwenden.
-(3) Wird ein Beamter, der kein abgeschlossenes Hochschulstudium aufweist, in die Verwendungsgruppe A 1 ernannt,
+(3) Wird ein Beamter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 aufweist, in die Verwendungsgruppe A 1 ernannt,
 - 1. gebühren dem Beamten im Falle des Abs. 1 die der Bezeichnung nach nächstniedrigere Gehaltsstufe und derselbe Vorrückungstermin,
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
 
