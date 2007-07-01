@@ -168,12 +168,12 @@ Ruhegenußberechnungsgrundlage
 (4) An die Stelle des in Abs. 3 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40080716","since":"2006-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 5b","id":"NOR40089191","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
 (2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monates liegt, zu dem der Bundestheaterbedienstete frühestens seine Ruhestandsversetzung auf Antrag nach § 2b Abs. 1 in Verbindung mit § 18h Abs. 1 bewirken hätte können, ist die Ruhegenussbemessungsgrundlage von 80% um 0,28 Prozentpunkte zu kürzen.
-(2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,12 Prozentpunkte pro Monat.
+(2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,12 Prozentpunkte pro Monat, bei einer Ruhestandsversetzung nach § 2f 0,14 Prozentpunkte pro Monat.
 (2b) Abs. 2 ist im Falle einer Versetzung in den Ruhestand nach § 2b Abs. 1 in Verbindung mit § 18g nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach diesen Bestimmungen vor dem 1. Jänner 2008 erfüllt werden.
 (3) Dauert das Dienstverhältnis des Bundestheaterbediensteten über die Vollendung seines 65. Lebensjahres hinaus an, so ist die Ruhegenussbemessungsgrundlage für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten und dem Monatsersten nach dem Ausscheiden aus dem Dienstverhältnis liegt, um 0,28 Prozentpunkte zu erhöhen.
 (4) Eine Kürzung nach Abs. 2 findet nicht statt, wenn
