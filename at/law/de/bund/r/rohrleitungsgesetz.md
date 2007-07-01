@@ -128,11 +128,11 @@ befinden.
 (2) Der § 5 Abs. 2 und die §§ 6 bis 8, 10 bis 14, 15 Abs. 2 und die §§ 17 bis 20 und 23 Eisenbahn- und Kraftfahrzeughaftpflichtgesetz, BGBl. Nr. 48/1959, gelten sinngemäß.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40055793","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40088497","since":"2007-07-01","amended_by":"BGBl. I Nr. 37/2007"} -->
 
 **Haftungsgrenzen**
 § 11. (1) Die in diesem Bundesgesetz festgesetzte Haftung ist hinsichtlich jedes schädigenden Vorgangs in folgender Weise begrenzt:
-- 1. hinsichtlich der Tötung oder der Verletzung von Menschen mit einem Kapitalsbetrag von 800 000 Euro oder mit einem Rentenbetrag von jährlich 48 000 Euro für den einzelnen Verletzten; im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis ist die Haftung mit dem Dreifachen dieser Beträge begrenzt;
+- 1. hinsichtlich der Tötung oder der Verletzung von Menschen mit einem Kapitalsbetrag von 1 600 000 Euro oder mit einem Rentenbetrag von jährlich 100 000 Euro für den einzelnen Verletzten; im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis ist die Haftung mit dem Dreifachen dieser Beträge begrenzt;
 - 2. hinsichtlich der Schäden an Sachen mit einem Betrag von 8 760 000 Euro, auch wenn mehrere Sachen beschädigt worden sind; sind Schäden an Liegenschaften darunter, so erhöht sich dieser Betrag auf 18 250 000 Euro, wobei der Mehrbetrag von 9 490 000 Euro nur für den Ersatz dieser Schäden verwendet werden darf.
 (2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 (3) Unberührt bleiben Vorschriften, nach welchen der in § 10 genannte Haftpflichtige für den verursachten Schaden in weiterem Umfang als nach den Bestimmungen dieses Bundesgesetzes haftet oder nach denen ein anderer zum Schadenersatz verpflichtet ist.
