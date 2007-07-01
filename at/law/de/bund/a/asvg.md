@@ -190,7 +190,7 @@ Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden,
   - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40121093","since":"2007-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40121092","since":"2007-07-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -486,10 +486,10 @@ alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nich
 - 3. wenn der fällige Beitrag nicht binnen einem Monat nach schriftlicher Mahnung gezahlt worden ist, mit dem Ende des Monates, für den zuletzt ein Beitrag entrichtet worden ist.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40066276","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 19a","id":"NOR40088140","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Selbstversicherung bei geringfügiger Beschäftigung**
-§ 19a. (1) Personen, die von der Vollversicherung gemäß § 5 Abs. 1 Z 2 oder Teilversicherung nach § 7 Z 4 ausgenommen und auch sonst weder in der Krankenversicherung noch in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert sind, können sich, solange sie ihren Wohnsitz im Inland haben, auf Antrag in der Kranken- und Pensionsversicherung selbstversichern. Ausgeschlossen von dieser Selbstversicherung sind jedoch die im § 123 Abs. 9 und 10 genannten Personen sowie Personen, die einen bescheidmäßig zuerkannten Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung haben. Die Selbstversicherung für Personen, die von der Teilversicherung nach § 7 Z 4 ausgenommen sind, erfolgt in der Pensionsversicherung nach diesem Bundesgesetz und in der Krankenversicherung nach dem B-KUVG (§ 7a B-KUVG).
+§ 19a. (1) Personen, die von der Vollversicherung gemäß § 5 Abs. 1 Z 2 oder Teilversicherung nach § 7 Z 4 ausgenommen und auch sonst weder in der Krankenversicherung noch in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert sind, können sich, solange sie ihren Wohnsitz im Inland haben, auf Antrag in der Kranken- und Pensionsversicherung selbstversichern. Die Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. g dieses Bundesgesetzes, nach § 3 Abs. 3 Z 4 GSVG und nach § 4a Z 4 BSVG gilt nicht als Pflichtversicherung im Sinne des ersten Satzes. Ausgeschlossen von dieser Selbstversicherung sind jedoch die im § 123 Abs. 9 und 10 genannten Personen sowie Personen, die einen bescheidmäßig zuerkannten Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung haben. Die Selbstversicherung für Personen, die von der Teilversicherung nach § 7 Z 4 ausgenommen sind, erfolgt in der Pensionsversicherung nach diesem Bundesgesetz und in der Krankenversicherung nach dem B-KUVG (§ 7a B-KUVG).
 (2) Die Selbstversicherung beginnt
   - 1. a) bei der erstmaligen Inanspruchnahme mit dem Tag des Beginnes der geringfügigen Beschäftigung, wenn der Antrag binnen sechs Wochen nach diesem Zeitpunkt gestellt wird, und
   - b) bei Personen, die mit Dienstleistungsscheck entlohnt werden, mit dem Tag des Beginnes der ersten Beschäftigung, wenn der Antrag spätestens bis zum Ablauf des nächsten Kalendermonates gestellt wird,
@@ -1176,7 +1176,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - c) einer Minderung der Beitragsgrundlage infolge Ausübung eines öffentlichen Mandates der Betrag, der auf den letzten Beitragszeitraum unmittelbar vor der Minderung der Beitragsgrundlage entfiel.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40080726","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 49","id":"NOR40088154","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1210,7 +1210,8 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - 23. Beträge, die vom Dienstgeber im betrieblichen Interesse für die Ausbildung oder Fortbildung des Dienstnehmers aufgewendet werden; unter den Begriff Ausbildungskosten fallen nicht Vergütungen für die Lehr- und Anlernausbildung;
 - 24. Prämien für Verbesserungsvorschläge im Betrieb, wenn sie auf Grund einer lohngestaltenden Regelung im Sinne des § 68 Abs. 5 Z 1 bis 7 des Einkommensteuergesetzes 1988 gezahlt werden;
 - 25. Nachlässe des Dienstgebers bei Versicherungsprämien seiner Dienstnehmer, soweit diese Nachlässe für alle Dienstnehmer oder bestimmte Gruppen seiner Dienstnehmer gewährt werden und der Preisvorteil für den einzelnen Dienstnehmer nicht über jenen Vorteil hinausgeht, den der Dienstgeber üblicherweise auch anderen Personen, insbesondere anderen Versicherungsnehmern (Groß- und Dauerkunden) gewährt, wenn sie auf Grund einer lohngestaltenden Regelung im Sinne des § 68 Abs. 5 Z 1 bis 7 des Einkommensteuergesetzes 1988 gezahlt werden;
-- 26. Entgelte der Ärzte für die Behandlung von Pfleglingen der Sonderklasse (einschließlich ambulatorischer Behandlung), soweit diese Entgelte nicht von einer Krankenanstalt im eigenen Namen vereinnahmt werden.
+- 26. Entgelte der Ärzte für die Behandlung von Pfleglingen der Sonderklasse (einschließlich ambulatorischer Behandlung), soweit diese Entgelte nicht von einer Krankenanstalt im eigenen Namen vereinnahmt werden;
+- 27. für Au-pair-Kräfte nach Abs. 8 neben dem Wert der vollen freien Station samt Verpflegung jene Beträge, die der Dienstgeber für ihren privaten Krankenversicherungsschutz und für ihre Teilnahme an Sprachkursen und kulturellen Veranstaltungen aufwendet.
 (4) Der Hauptverband kann, wenn dies zur Wahrung einer einheitlichen Beurteilung der Beitragspflicht bzw. Beitragsfreiheit von Bezügen dient, nach Anhörung der Interessenvertretungen der Dienstnehmer und Dienstgeber feststellen, ob und inwieweit Bezüge im Sinne des Abs. 3 Z 1, 2, 6 oder 11 nicht als Entgelt im Sinne des Abs. 1 gelten. Die Feststellung hat auch das Ausmaß (Höchstausmaß) der Bezüge bzw. Bezugsteile zu enthalten, das nicht als Entgelt im Sinne des Abs. 1 gilt. Derartige Feststellungen sind im Internet zu verlautbaren und für alle Sozialversicherungsträger und Behörden verbindlich. Die Feststellungen sind rückwirkend ab dem Wirksamkeitsbeginn der zugrundeliegenden Regelungen im Sinne des Abs. 3 vorzunehmen.
 (5) Die Bestimmungen der Abs. 1 bis 4 sind auf den Arbeitsverdienst der im § 44 Abs. 1 Z. 4 bezeichneten Personen sinngemäß anzuwenden. Die besonderen Lohnzuschläge (Unkostenzuschläge) gelten jedoch bei den Heimarbeitern, soweit sie 10 v. H. des Entgelts nicht übersteigen, bei den den Heimarbeitern arbeitsrechtlich gleichgestellten Personen (Zwischenmeister, Stückmeister), soweit sie 25 v. H. des Entgelts nicht übersteigen, nicht als Entgelt im Sinne der Abs. 1 und 2. Bei den Zwischenmeistern (Stückmeistern) gelten ferner die Beträge, die von diesen Personen an die in ihrem Betrieb beschäftigten Dienstnehmer und Heimarbeiter als Arbeitslohn gezahlt werden, ferner die Dienstgeberanteile am Sozialversicherungsbeitrag (Arbeitslosenversicherungsbeitrag), der Dienstgeberanteil am Wohnbauförderungsbeitrag, der Dienstgeberbeitrag nach den besonderen Vorschriften über den Familienlastenausgleich und der Entgeltfortzahlungsbeitrag nach dem Entgeltfortzahlungsgesetz nicht als Entgelt im Sinne der Abs. 1 und 2. Über das im zweiten Satz bestimmte Ausmaß hinaus werden besondere Lohnzuschläge (Unkostenzuschläge) nur dann als nicht zum Entgelt gehörend anerkannt, wenn und insoweit sich dies auf Grund von Nachweisungen im Einzelfall bei sinngemäßer Anwendung des Abs. 3 als gerechtfertigt erweist.
 (6) Die Versicherungsträger und die Verwaltungsbehörden sind an rechtskräftige Entscheidungen der Gerichte, in denen Entgeltansprüche des Dienstnehmers (Lehrlings) festgestellt werden, gebunden. Dieser Bindung steht die Rechtskraft der Beitragsvorschreibung nicht entgegen. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt oder ein gerichtlicher Vergleich geschlossen wurde. Die Gerichte erster Instanz haben je eine Ausfertigung der rechtskräftigen Entscheidungen über Entgeltansprüche von Dienstnehmern (Lehrlingen) binnen vier Wochen ab Rechtskraft an die Gebietskrankenkasse jenes Landes zu übersenden, in dem der Sitz des Gerichtes liegt; gleiches gilt für gerichtliche Vergleiche über die genannten Ansprüche.
@@ -1218,6 +1219,13 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - 1. im Sport- und Kulturbereich Beschäftigte;
 - 2. Lehrende an Einrichtungen, die vorwiegend Erwachsenenbildung im Sinne des § 1 Abs. 2 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, betreiben;
 - 3. Beschäftigte, die in Unternehmen, die mindestens wöchentlich erscheinende periodische Druckwerke, die auf Grund ihres Inhaltes über den Kreis der reinen Fachpresse hinausreichen sowie vorwiegend der politischen, allgemeinen, wirtschaftlichen und kulturellen Information und Meinungsbildung dienen und weder Kundenzeitschriften noch Presseorgane von Interessenvertretungen sein dürfen, herstellen oder vertreiben, diese periodischen Druckwerke vertreiben oder zustellen.
+(8) Au-pair-Kräfte im Sinne des Abs. 3 Z 27 sind Personen, die
+- - mindestens 18 und höchstens 28 Jahre alt und keine österreichischen StaatsbürgerInnen sind,
+- - sich zum Zweck einer Au-pair-Tätigkeit, die der Vervollkommnung der Kenntnisse der deutschen Sprache und dem Kennenlernen der österreichischen Kultur dient, in Österreich aufhalten,
+- - eine dem Hausgehilfen- und Hausangestelltengesetz unterliegende und höchstens zwölf Monate dauernde Beschäftigung im Haushalt einer Gastfamilie ausüben,
+- - in die Hausgemeinschaft aufgenommen sind und
+- - im Rahmen ihres Beschäftigungsverhältnisses Kinder der Gastfamilie betreuen.
+Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, anzuwenden ist, muss eine entsprechende Anzeigebestätigung des Arbeitsmarktservice und erforderlichenfalls eine gültige Aufenthaltsbewilligung vorliegen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093498","since":"1956-01-01"} -->
@@ -1714,7 +1722,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) des Kale
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40085862","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 77","id":"NOR40088155","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Ausmaß und Entrichtung.**
 § 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen sowie ein Ergänzungsbeitrag nach § 51e zu entrichten. Die §§ 51b Abs. 1 erster Satz und 51d sind anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
@@ -1729,6 +1737,10 @@ An die Stelle der Beträge von 10 359,91 € und 15 616,33 € treten ab 1. Jän
 (6) Weiterversicherte nach § 17, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben in der Pensionsversicherung nur die Beitragsteile, die nach § 51 Abs. 3 Z 2 auf den Versicherten entfallen, zu tragen; die nach der genannten Bestimmung auf den Dienstgeber entfallenden Beitragsteile sind aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
 (7) Für die nach § 18a Selbstversicherten sind die Beiträge zur Gänze aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 (8) Die nach § 18b Selbstversicherten haben nur die Beitragsteile zu tragen, die nach § 51 Abs. 3 Z 2 auf die versicherte Person entfallen; die nach dieser Bestimmung auf den Dienstgeber entfallenden Beitragsteile sind aus Mitteln des Bundes zu tragen.
+(9) Abweichend von den Abs. 6 und 8 trägt der Bund für insgesamt längstens 48 Kalendermonate je Pflegefall
+- 1. auch 50 % des auf die versicherte Person entfallenden Beitragsteiles, wenn ein naher Angehöriger (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze gepflegt wird, oder
+- 2. die Beiträge zur Gänze, wenn ein naher Angehöriger (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 5 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze gepflegt wird.
+Der Lauf der im ersten Satz genannten Frist wird für die Dauer des Wegfalles des Anspruches auf Pflegegeld zumindest in Höhe der Stufe 4 gehemmt.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12113465","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -2408,7 +2420,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40080748","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 123","id":"NOR40088179","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2435,21 +2447,19 @@ Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das K
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (5) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (6) Kommt eine mehrfache Angehörigeneigenschaft in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, bei dem die Leistung zuerst in Anspruch genommen wird.
-(7) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
+(7) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 (7a) Als Angehörige/r gilt auch eine mit dem/der Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin nicht vorhanden ist, wenn
-- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
-- b) sie Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
-- c) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
-(8) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, daß
-- a) auch andere als die in den Abs. 2 und 4 bis 7 bezeichneten Verwandten und die Wahl- und Stiefeltern des (der) Versicherten als Angehörige gelten, wenn sie mit dem (der) Versicherten in Hausgemeinschaft leben und von ihm (ihr) ganz oder überwiegend erhalten werden;
-(Anm.: lit. b aufgehoben durch VfGH, BGBl. I Nr. 138/2005)
-(9) Eine im Abs. 2 Z 1 sowie Abs. 7 und 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
+- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat oder
+- b) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
+Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen, sich der Kindererziehung (lit. a) zu widmen oder den Versicherten/die Versicherte (lit. b) zu pflegen.
+(8) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, dass auch andere als die in den Abs. 2 und 4 bis 7 bezeichneten Verwandten und die Wahl- und Stiefeltern der versicherten Person als Angehörige gelten, wenn sie mit der versicherten Person in Hausgemeinschaft leben und von ihr ganz oder überwiegend erhalten werden.
+(9) Eine im Abs. 2 Z 1 sowie Abs. 7, 7a und 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist, oder
 - b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
-(10) Eine im Abs. 2 Z 1, Abs. 4 Z 3 sowie Abs. 7 und 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+(10) Eine im Abs. 2 Z 1, Abs. 4 Z 3 sowie Abs. 7, 7a und 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (11) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
 - 2. ständig in Hausgemeinschaft leben.
@@ -2568,18 +2578,19 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Die Träger der Krankenversicherung haben auch für Personen, für die nicht bereits auf Grund einer Pflichtversicherung oder einer freiwilligen Versicherung nach diesem oder einem anderen Bundesgesetz ein Anspruch auf diese Leistung besteht, Vorsorge(Gesunden)untersuchungen vorzunehmen. Der Bund hat den tatsächlich entstandenen nachgewiesenen Aufwand der Träger der Krankenversicherung an derartigen Untersuchungskosten zu ersetzen und dem Hauptverband zu überweisen. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz unter Bedachtnahme auf die Zahl der von den einzelnen Trägern der Krankenversicherung vorzunehmenden Untersuchungen und die durchschnittlichen Kosten der Untersuchungen festzusetzen ist. Der Hauptverband hat diesen Betrag auf die von dem genannten Personenkreis in Anspruch genommenen Träger der Krankenversicherung im Verhältnis der Inanspruchnahme durch diesen Personenkreis aufzuteilen. Im übrigen sind auf diese Vorsorge(Gesunden)untersuchungen die Bestimmungen der Abs. 2 bis 4 entsprechend mit der Maßgabe anzuwenden, daß die Personen, für die nicht bereits auf Grund einer Pflicht- oder freiwilligen Versicherung ein Anspruch auf diese Leistung besteht, gegenüber den untersuchenden Stellen bei der Durchführung der Vorsorge(Gesunden)untersuchungen den Versicherten bzw. ihren Angehörigen (§ 123) gleichgestellt sind.
 
 ## § 132c
-<!-- {"label":"§ 132c","id":"NOR12093616","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+<!-- {"label":"§ 132c","id":"NOR40088180","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
 § 132c. (1) Maßnahmen zur Erhaltung der Volksgesundheit sind insbesondere
 - 1. humangenetische Vorsorgemaßnahmen insbesondere durch genetische Familienberatung, pränatale Diagnose und zytogenetische Untersuchungen;
 - 2. Impfung (aktive Immunisierung) gegen die Frühsommermeningoencephalitis;
-- 3. sonstige vordringliche Maßnahmen zur Erhaltung der Volksgesundheit.
-(2) Der Bundesminister für Gesundheit und Umweltschutz hat im Einvernehmen mit dem Bundesminister für soziale Verwaltung unter Bedachtnahme auf den Fortschritt der medizinischen Wissenschaft durch Verordnung zu bezeichnen:
+- 3. sonstige vordringliche Maßnahmen zur Erhaltung der Volksgesundheit;
+- 4. Impfung gegen Influenza mit dem Influenzapandemieimpfstoff, wenn und solange die Weltgesundheitsorganisation (WHO) eine Influenzapandemie ausgerufen hat.
+(2) Die Bundesministerin für Gesundheit, Familie und Jugend kann unter Bedachtnahme auf den Fortschritt der medizinischen Wissenschaft durch Verordnung festlegen:
 - 1. sonstige vordringliche Maßnahmen im Sinne des Abs. 1 Z 3;
 - 2. das Ziel der im Abs. 1 Z 1 bis 3 bezeichneten Maßnahmen sowie den Kreis der hiefür in Betracht kommenden Personen.
-(3) Die Durchführung der in Abs. 1 Z 1 bezeichneten Maßnahmen ist den Trägern der Krankenversicherung übertragen. Hinsichtlich der in Abs. 1 Z 2 und 3 festgelegten vordringlichen Maßnahmen zur Erhaltung der Volksgesundheit hat der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz den Trägern der Krankenversicherung nach Anhörung des Hauptverbandes durch Verordnung die Mitwirkung durch Leistung eines Kostenzuschusses zu übertragen. Hiebei ist auf die sonstigen Leistungen der Träger der Krankenversicherung Bedacht zu nehmen. Die Höhe des Kostenzuschusses ist in der Satzung des Trägers der Krankenversicherung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit zu regeln. § 132b Abs. 2 vorletzter Satz gilt entsprechend.
-(4) Die Ergebnisse der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit sind über Verlangen dem Bundesministerium für Gesundheit und Umweltschutz sowie dem Bundesministerium für soziale Verwaltung bekanntzugeben.
+(3) Die Durchführung der in Abs. 1 Z 1 und 4 bezeichneten Maßnahmen ist den Trägern der Krankenversicherung übertragen. Hinsichtlich der Maßnahmen nach Abs. 1 Z 2 und 3 hat die Bundesministerin für Gesundheit, Familie und Jugend den Trägern der Krankenversicherung nach Anhörung des Hauptverbandes durch Verordnung die Mitwirkung durch Leistung eines Kostenzuschusses zu übertragen. Hiebei ist auf die sonstigen Leistungen der Träger der Krankenversicherung Bedacht zu nehmen. Die Höhe des Kostenzuschusses ist in der Satzung des Trägers der Krankenversicherung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit zu regeln. § 132b Abs. 2 vorletzter Satz gilt entsprechend. Die Durchführung einer Maßnahme nach Abs. 1 Z 4 gilt als Krankenbehandlung und ist Inhalt der Gesamtverträge (§ 342). § 132b Abs. 2 letzter Satz ist anzuwenden. Die §§ 136 Abs. 2 und 350 sind mit der Maßgabe anzuwenden, dass neben die Apotheken und die hausapothekenführenden Ärzte auch andere nach Vorschriften auf dem Gebiet des Arzneimittelwesens vorgesehene abgebende Stellen treten können. § 136 Abs. 4 gilt nicht.
+(4) Die Ergebnisse der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit sind auf Verlangen dem Bundesministerium für Gesundheit, Familie und Jugend bekannt zu geben.
 (5) Die im Zusammenhang mit der Durchführung der Maßnahmen entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 135 Abs. 4 zu ersetzen.
 (6) § 132b Abs. 6 findet bei der Durchführung der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit entsprechend Anwendung.
 
@@ -5178,7 +5189,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR40071504","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 338","id":"NOR40088183","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **SECHSTER TEIL.**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Angehörigen des ärztlichen und zahnärztlichen Berufs, des Dentisten-, Hebammen-, und Apothekerberufs sowie zu den Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen**
@@ -5187,7 +5198,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 **Regelung durch Verträge.**
 § 338. (1) Die Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den freiberuflich tätigen Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Gruppenpraxen nach den §§ 52a und 52b des Ärztegesetzes 1998 und § 26 des Zahnärztegesetzes, BGBl. I Nr. 126/2005, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen, freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Pflegepersonen, die medizinische Hauskrankenpflege nach § 151 erbringen, und anderen Vertragspartnern/Vertragspartnerinnen werden durch privatrechtliche Verträge nach Maßgabe der folgenden Bestimmungen geregelt. Diese Verträge bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form.
 (2) Durch die Verträge nach Abs. 1 ist die ausreichende Versorgung der Versicherten und ihrer anspruchsberechtigten Angehörigen mit den gesetzlich und satzungsmäßig vorgesehenen Leistungen sicherzustellen. Eigene Einrichtungen der Versicherungsträger dürfen für die Versorgung mit diesen Leistungen nur nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften herangezogen werden.
-(2a) Die Versicherungsträger haben sich beim Abschluss von Verträgen nach Abs. 1 an einen vom Bund festzulegenden Großgeräteplan zu halten. Dieser Großgeräteplan ist nach Abstimmung mit der Sozialversicherung, bezüglich der nicht landesfondsfinanzierten Krankenanstalten sowie des extramuralen Bereiches auch nach Abstimmung mit der für diese Krankenanstalten in Betracht kommenden gesetzlichen Interessensvertretung im Einvernehmen mit den Ländern festzulegen. Verträge die dem widersprechen, sind ungültig.
+(2a) Die Versicherungsträger haben sich beim Abschluss von Verträgen nach Abs. 1 an den von der Bundesgesundheitskommission im Rahmen des Österreichischen Strukturplans Gesundheit (ÖSG) beschlossenen Großgeräteplan zu halten. Dieser Großgeräteplan ist nach Abstimmung mit der Sozialversicherung, bezüglich der nicht landesfondsfinanzierten Krankenanstalten sowie des extramuralen Bereiches auch nach Abstimmung mit der für diese Krankenanstalten in Betracht kommenden gesetzlichen Interessensvertretung im Einvernehmen mit den Ländern festzulegen. Verträge die dem widersprechen, sind ungültig.
 (3) Die Abs. 1, 2 und 2a gelten entsprechend für die Regelung der Beziehungen der Träger der Sozialversicherung zu den Krankenanstalten.
 (4) Die Versicherungsträger sind ermächtigt, den Vertragspartnern alle die Versicherten (Angehörigen) betreffenden Informationen zu erteilen, soweit sie für die Erbringung von Leistungen aus dem Vertrag notwendig sind.
 
@@ -5209,10 +5220,10 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (3) Die Aufgaben und die Tätigkeit des Bundes-Ärzteausschusses und der Landes-Ärzteausschüsse regeln Geschäftsordnungen, die zwischen der Österreichischen Ärztekammer und dem Hauptverband vereinbart werden.
 
 ## § 340a
-<!-- {"label":"§ 340a","id":"NOR40027932","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 340a","id":"NOR40088186","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Elektronische Abrechnung**
-§ 340a. Die Vertragsärzte sind verpflichtet, spätestens ab 1. Jänner 2003 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Diese Grundsätze sind bis 30. Juni 2002 vom Hauptverband festzulegen.
+§340a. Die Vertragsärzte sind verpflichtet, spätestens ab 1.Jänner 2003 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen.
 
 ## § 341
 <!-- {"label":"§ 341","id":"NOR40023712","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -5426,13 +5437,13 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (2) Gegen Entscheidungen der Bundesschiedskommission oder im Fall ihrer Säumnis ist in Angelegenheiten gemäß § 348c, § 348d und § 348e Beschwerde an den Verwaltungsgerichtshof zulässig.
 
 ## § 348g
-<!-- {"label":"§ 348g","id":"NOR40034275","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 348g","id":"NOR40088188","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Elektronische Abrechnung**
-§ 348g. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Diese Grundsätze sind bis 31. Dezember 2002 vom Hauptverband festzulegen.
+§348g. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1.Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40071515","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 349","id":"NOR40088191","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **ABSCHNITT IV**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu anderen Vertragspartnern.**
@@ -5440,15 +5451,15 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 § 349. (1) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen Dentisten werden durch Gesamtverträge geregelt. Hiebei finden die Bestimmungen der § 340 Abs. 1, 341 bis 343a und 343c mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammern die Österreichische Zahnärztekammer tritt.
 (2) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen klinischen Psychologen bzw. den freiberuflich tätigen Psychotherapeuten werden durch je einen Gesamtvertrag mit beruflichen Interessenvertretungen der klinischen Psychologen, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychologenbeirates (§ 20 Abs. 1 Z 8 des Psychologengesetzes), sowie beruflichen Interessenvertretungen der Psychotherapeuten, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychotherapiebeirates (§ 21 Abs. 1 Z 9 des Psychotherapiegesetzes) vom Bundesminister für Gesundheit, Sport und Konsumentenschutz mit Bescheid festgestellt worden ist, geregelt. Hiebei finden die §§ 341, 342 und 343 Abs. 1 bis 3 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die jeweilige freiwillige berufliche Interessenvertretung tritt. Stehen keine Gesamtverträge in Geltung, können für die Träger der Krankenversicherung vom Hauptverband Einzelverträge mit freiberuflich tätigen klinischen Psychologen bzw. mit freiberuflich tätigen Psychotherapeuten nach einheitlichen Grundsätzen abgeschlossen werden. Diese Einzelverträge bedürfen der Zustimmung des Trägers der Krankenversicherung, für den sie abgeschlossen werden.
 (2a) Die Beziehungen zwischen den Trägern der Krankenversicherung und den in § 149 Abs. 3 genannten Krankenanstalten werden durch Gesamtverträge geregelt, die für diese Krankenanstalten von der in Betracht kommenden gesetzlichen Interessenvertretung abzuschließen sind.
-(2b) Die Beziehungen zwischen den Trägern der Krankenversicherung und jenen Krankenanstalten, die ambulante Untersuchungen mit Großgeräten im Sinne des vom Österreichischen Bundesinstitut für Gesundheitswesen herausgegebenen Großgeräteplanes in der jeweils geltenden Fassung durchführen, werden hinsichtlich dieser Leistungen durch Gesamtverträge geregelt. Diese Gesamtverträge, welche die in § 342 Abs. 1 aufgezählten Gegenstände in sinngemäßer Anwendung zu regeln haben, werden für die genannten Krankenanstalten von der in Betracht kommenden gesetzlichen Interessenvertretung abgeschlossen.
+(2b) Die Beziehungen zwischen den Trägern der Krankenversicherung und jenen Krankenanstalten, die ambulante Untersuchungen mit Großgeräten im Sinne des von der Bundesgesundheitskommission im Rahmen des Österreichischen Strukturplans Gesundheit (ÖSG) beschlossenen Großgeräteplanes in der jeweils geltenden Fassung durchführen, werden hinsichtlich dieser Leistungen durch Gesamtverträge geregelt. Diese Gesamtverträge, welche die in § 342 Abs. 1 aufgezählten Gegenstände in sinngemäßer Anwendung zu regeln haben, werden für die genannten Krankenanstalten von der in Betracht kommenden gesetzlichen Interessenvertretung abgeschlossen.
 (3) Die Beziehungen zwischen den Sozialversicherungsträgern und anderen Vertragspartnern/Vertragspartnerinnen als Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Gruppenpraxen, Dentisten/Dentistinnen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen bzw. freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen und Krankenanstalten können durch Gesamtverträge geregelt werden. Hiebei finden die Bestimmungen des § 341 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die zuständige gesetzliche berufliche Vertretung tritt.
 (4) Sieht ein gemäß Abs. 3 abgeschlossener Gesamtvertrag vor, daß ohne Abschluß von Einzelverträgen die im Gesamtvertrag angeführten Verbandsangehörigen die Sachleistungen für Rechnung der Träger der Krankenversicherung zu erbringen haben, dann regelt der Gesamtvertrag selbst mit verbindlicher Wirkung die Beziehungen zwischen den Verbandsangehörigen und den Versicherungsträgern.
 
 ## § 349a
-<!-- {"label":"§ 349a","id":"NOR40034276","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 349a","id":"NOR40088192","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Elektronische Abrechnung**
-§ 349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Diese Grundsätze sind bis 31. Dezember 2002 vom Hauptverband festzulegen.
+§349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1.Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen.
 
 ## § 350
 <!-- {"label":"§ 350","id":"NOR40071520","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
@@ -8873,7 +8884,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (8) § 135a Abs. 4 in der am 31. März 2003 geltenden Fassung ist für das Kalenderjahr 2003 weiterhin anzuwenden.
 
 ## § 607
-<!-- {"label":"§ 607","id":"NOR40080735","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 607","id":"NOR40088205","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Schlussbestimmungen zu Art. 73 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 607. (1) Es treten in Kraft:
@@ -8915,7 +8926,7 @@ im Jahr 2026 durch 456 und
 im Jahr 2027 durch 468
 monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die um ein Sechstel erhöhte Zahl dieser Gesamtbeitragsgrundlagen ersetzt wird.
 (6) § 239 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist in der Zeit vom 1. Jänner 2004 bis zum Ablauf des Jahres 2027 so anzuwenden, dass der Prozentsatz von 50 für jedes Kalenderjahr vor dem Jahr 2028 um 2 zu vermindern ist.
-(7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension (Knappschaftsalterspension) spätestens am 31. Dezember 2003 erfüllen, sind die §§ 238, 239, 253, 261, 261c, 284, 284c, 285 und 563 Abs. 19 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist.
+(7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension (Knappschaftsalterspension) spätestens am 31. Dezember 2003 erfüllen, sind die §§ 238, 239, 253, 261, 261c, 284, 284c, 285 und 563 Abs. 19 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. Gleiches gilt für Personen, die trotz Vorliegens der Voraussetzungen nach Abs. 9 erster Satz nicht die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer), sondern die Alterspension (Knappschaftsalterspension) in Anspruch nehmen.
 (8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit (vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit) oder auf vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) oder auf Gleitpension (Knappschaftsgleitpension) haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
 (8a) Auf Personen, die Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer mit einem Stichtag nach dem 31. Dezember 2003 und vor dem 2. Juni 2004 haben, sind, sofern nicht Abs. 9 anzuwenden ist, die §§ 253 Abs. 3 sowie 253b Abs. 2 und 3 in der am 30. Juni 2004 geltenden Fassung ab 1. Juli 2004 weiterhin anzuwenden. Abs. 11 gilt entsprechend.
 (9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – spätestens am 31. Dezember 2003 erfüllen, sind die §§ 238, 239, 253b, 261, 261b, 284, 284b und 588 Abs. 7 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 588 Abs. 7 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
@@ -9004,17 +9015,17 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
   - – im Jänner oder Februar oder März 2014 der 719. Lebensmonat,
   - – im April oder Mai oder Juni 2014 der 720. Lebensmonat.
 (11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 253b Abs. 2 weggefallen ist, ist die Leistung nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55 % zu erhöhen. Bei der Ermittlung der Witwen(Witwer)pension nach § 264 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
-(12) Auf männliche Versicherte, die vor dem 1. Juli 1950 geboren sind, und auf weibliche Versicherte, die vor dem 1. Juli 1955 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der §§ 108h Abs. 1, 238, 239, 261, 261b, 284 Z 3 und 284b – so anzuwenden, dass abweichend von § 253b Abs. 1
+(12) Auf männliche Versicherte, die vor dem 1. Jänner 1951 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1956 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der §§ 108h Abs. 1, 238, 239, 261, 261b, 284 Z 3 und 284b – so anzuwenden, dass abweichend von § 253b Abs. 1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei gilt § 231 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
 - – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 227a oder 228a dieses Bundesgesetzes oder §§ 116a oder 116b GSVG oder §§ 107a oder 107b BSVG), die sich nicht mit Beitragsmonaten decken,
 - – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3), die sich nicht mit Ersatzmonaten nach § 227a oder nach § 228a decken,
 - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder § 116 Abs. 1 Z 3 GSVG oder § 107 Abs. 1 Z 3 BSVG).
-§ 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 15 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte bzw. in der knappschaftlichen Pensionsversicherung das Ausmaß von 1,955 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch 2,175 Steigerungspunkte, im Jahr 2008 durch 2,125 Steigerungspunkte, im Jahr 2009 durch 2,075 Steigerungspunkte und im Jahr 2010 durch 2,025 Steigerungspunkte ersetzt wird; Abs. 15 zweiter und dritter Satz sind anzuwenden. § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2007 erfüllt sind. Ab 1. Jänner 2008 ist § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+§ 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 15 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte bzw. in der knappschaftlichen Pensionsversicherung das Ausmaß von 1,955 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch 2,175 Steigerungspunkte, im Jahr 2008 durch 2,125 Steigerungspunkte, im Jahr 2009 durch 2,075 Steigerungspunkte und im Jahr 2010 durch 2,025 Steigerungspunkte ersetzt wird; Abs. 15 zweiter und dritter Satz sind anzuwenden. § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2010 erfüllt sind. Ab 1. Jänner 2011 ist § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
-(14) Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 223 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden, erworben hat; abweichend von Abs. 12 vorletzter Satz ist § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat unter Berücksichtigung von berufskundlichen und arbeitsmedizinischen Gutachten sowie nach Anhörung der gesetzlichen beruflichen Interessenvertretungen und unter Bedachtnahme auf die Liste der Berufskrankheiten (Anlage 1) bis längstens 31. Dezember 2006 mit Verordnung festzustellen, welche Tätigkeiten als besonders belastend im Sinne des ersten Satzes gelten. Diese Verordnung bedarf der Zustimmung der Bundesregierung. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jährlich bis zum 31. Oktober des Folgejahres, erstmals für das Kalenderjahr 2007 bis zum 31. Oktober 2008, der Bundesregierung einen Bericht über die statistischen und finanziellen Auswirkungen dieser Regelung vorzulegen.
-(Anm.: Abs. 14a aufgehoben durch BGBl. I Nr. 142/2004)
+(14) Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 223 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden, erworben hat; abweichend von Abs. 12 vorletzter Satz ist § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat unter Berücksichtigung von berufskundlichen und arbeitsmedizinischen Gutachten sowie nach Anhörung der gesetzlichen beruflichen Interessenvertretungen und unter Bedachtnahme auf die Liste der Berufskrankheiten (Anlage 1) bis längstens 31. Dezember 2006 mit Verordnung festzustellen, welche Tätigkeiten als besonders belastend im Sinne des ersten Satzes gelten. Diese Verordnung bedarf der Zustimmung der Bundesregierung. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jährlich bis zum 31. Oktober des Folgejahres, erstmals für das Kalenderjahr 2007 bis zum 31. Oktober 2008, der Bundesregierung einen Bericht über die statistischen und finanziellen Auswirkungen dieser Regelung vorzulegen.
+(14a) Personen, die die Anspruchsvoraussetzungen für eine vorzeitige Alterspension nach Abs. 14 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 (15) § 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,78 Steigerungspunkten ersetzt wird durch
 - 1. 1,96 Steigerungspunkte bei Stichtagen im Kalenderjahr 2004,
 - 2. 1,92 Steigerungspunkte bei Stichtagen im Kalenderjahr 2005,
@@ -9284,7 +9295,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (11) Die Überweisungen nach den Abs. 4 bis 9 an die Krankenversicherungsträger haben jeweils gleichzeitig und der Höhe nach im Verhältnis der Teilbeträge zueinander zu erfolgen.
 
 ## § 617
-<!-- {"label":"§ 617","id":"NOR40071046","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 617","id":"NOR40088207","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 142/2004 (62. Novelle)**
 § 617. (1) Es treten in Kraft:
@@ -9305,15 +9316,13 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (10) Abweichend von § 227 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 sind nach dem 31. Dezember 2004 gelegene Monate des Besuches einer Bildungseinrichtung nach Z 1 dieser Bestimmung weiterhin als Versicherungsmonate für die Erfüllung der Wartezeit für Leistungen aus dem Versicherungsfall des Todes zu berücksichtigen.
 (11) Abweichend von § 253 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
 (12) Das am 31. Dezember 2004 im Ausgleichsfonds der Pensionsversicherungsträger befindliche Vermögen ist nach dem für das Geschäftsjahr 2004 geltenden Schlüssel auf die Träger der Pensionsversicherung nach diesem Bundesgesetz, dem GSVG, dem FSVG und dem BSVG aufzuteilen, und zwar bis längstens 1. März 2005. Ab 1. Jänner 2005 dürfen dem Ausgleichsfonds der Pensionsversicherungsträger keine Einnahmen mehr zufließen.
-(13) § 607 Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1955 geboren sind, und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1960 geboren sind, anzuwenden, und zwar wie folgt: Liegt der Tag der Geburt in dem in der linken Spalte genannten Zeitraum, so tritt
+(13) § 607 Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1950 und vor dem 1. Jänner 1955 geboren sind, und auf weibliche Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1960 geboren sind, anzuwenden, und zwar wie folgt: Liegt der Tag der Geburt in dem in der linken Spalte genannten Zeitraum, so tritt
 - 1. bei männlichen Versicherten an die Stelle des 738. Lebensmonates nicht das 60. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
-  - – 1. Juli 1950 bis 31. Dezember 1950 60,5. Lebensjahr;
   - – 1. Jänner 1951 bis 31. Dezember 1951 61. Lebensjahr;
   - – 1. Jänner 1952 bis 31. Dezember 1952 62. Lebensjahr;
   - – 1. Jänner 1953 bis 31. Dezember 1953 63. Lebensjahr;
   - – 1. Jänner 1954 bis 31. Dezember 1954 64. Lebensjahr;
 - 2. bei weiblichen Versicherten an die Stelle des 678. Lebensmonates nicht das 55. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
-  - – 1. Juli 1955 bis 31. Dezember 1955 55,5. Lebensjahr;
   - – 1. Jänner 1956 bis 31. Dezember 1956 56. Lebensjahr;
   - – 1. Jänner 1957 bis 31. Dezember 1957 57. Lebensjahr;
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
