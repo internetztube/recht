@@ -68,7 +68,7 @@ language_status: "official"
 (4) Von der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer sind diese Daten über die Statistik Österreich als Dienstleister den zuständigen Anforderungsbehörden im Sinne des § 31 des Militärbefugnisgesetzes, BGBl. I Nr. 86/2000, auf deren Verlangen zu übermitteln, sofern diese Daten eine wesentliche Voraussetzung für eine Anforderung von Leistungen bilden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40062215","since":"2005-03-01","amended_by":"BGBl. II Nr. 33/2005"} -->
+<!-- {"label":"§ 7a","id":"NOR40087849","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
 
 **Antragstellung**
 § 7a. (1) Vorzulegende Dokumente sind grundsätzlich im Original beizubringen, wobei die Vorlage einer Kopie des Gewerbescheines oder des Auszuges aus dem Gewerberegister als ausreichend anerkannt wird. Leasing- oder Kammerbestätigungen und Prüfgutachten gemäß § 57a KFG 1967, die vom Aussteller per Fax oder Mailübermittlung direkt an die Zulassungsstelle übermittelt werden, sowie Meldenachweise, die von der Meldebehörde direkt übermittelt werden, gelten ebenfalls als Originaldokumente.
@@ -101,7 +101,7 @@ Bedient sich der Antragsteller eines Vertreters, so ist eine Ablichtung der Voll
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
   - a) gültiger Meldezettel mit Hauptwohnsitz
   - b) sonstige Bestätigung einer Meldebehörde zum Nachweis des Hauptwohnsitzes
-  - c) Abfrage beim Zentralen Melderegister
+  - c) Abfrage beim Zentralen Melderegister; die Kosten dieser Anfrage können an den Antragsteller weiterverrechnet werden.
 5.2. Personen mit Legitimationskarten des Bundesministeriums für auswärtige Angelegenheiten, die nicht österreichische Staatsbürger sind
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
 Adresse laut Angabe des Antragstellers.
@@ -120,26 +120,26 @@ Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuge
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
 Bestätigung des vertretungsbefugten Organs.
     - c) Vereine
-Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
-Eine inhaltlich aktuelle Amtsbescheinigung der Vereinsbehörde im Original oder Kopie über den Wortlaut, die Vertretung und den Sitz des Vereins.
+Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
+      - aa) ein inhaltlich aktueller Vereinsregisterauszug oder
+      - bb) Abfrage beim Zentralen Vereinsregister.
 - 6. Bei der beabsichtigten Verwendungsbestimmung im Rahmen des Schaustellergewerbes, ist ein Nachweis über die entsprechende Gewerbeberechtigung vorzulegen.
 - 7. Bei der Zulassung vorzulegende Unterlagen gemäß § 37 Abs. 2 KFG 1967:
-  - a) Zu § 37 Abs. 2 lit. a KFG 1967
-Ein Typenschein, ein Einzelgenehmigungsbescheid oder ein Nachweis für die Zulassung ist ausgenommen die Fälle der Z 8 unbedingt vorzulegen.
+  - a) Zu § 37 Abs. 2 lit. a KFG 1967:
+Bei der erstmaligen Zulassung ist ein entsprechender Genehmigungsnachweis für das Fahrzeug vorzulegen (Typenschein bei Fahrzeugen mit nationaler Typengenehmigung, Nachweis für die Zulassung, gültige Übereinstimmungsbescheinigung oder Datenauszug aus der Genehmigungsdatenbank bei Fahrzeugen mit EG-Betriebserlaubnis, Bescheid über die Einzelgenehmigung bei einzeln genehmigten Fahrzeugen), bei Fahrzeugen, die bereits in einem anderen Mitgliedstaat zugelassen waren, zusätzlich – sofern vorhanden - die Zulassungsbescheinigung im Sinne der Richtlinie 1999/37/EG, zuletzt geändert durch die Richtlinie 2006/103/EG;
+bei neuerlicher Zulassung ist das bei der letzten Zulassung hergestellte Fahrzeug-Genehmigungsdokument vorzulegen;
   - b) Zu § 37 Abs. 2 lit. b KFG 1967
 Eine Versicherungsbestätigung kann im Original einzeln vorgelegt werden oder im Zulassungsantrag integriert sein. Bei der Anmeldung eines Fahrzeuges zu einem Wechselkennzeichen ist für alle aufrechten Fahrzeuge eine gültige Versicherungsbestätigung desselben Versicherers (in einem gemeinsamen Dokument oder in Einzeldokumenten) vorzulegen.
   - c) Zu § 37 Abs. 2 lit. c KFG 1967: Wenn ein Antrag auf Zulassung eines Fahrzeuges unter der Verwendungsbestimmung 20, 22, 25 oder 29 gestellt wird, so ist eine Bestätigung der zuständigen gesetzlichen Interessensvertretung vorzulegen. Vorfragen dazu sind nicht von den Zulassungsstellen zu beurteilen.
-  - d) Zu § 37 Abs. 2 lit. d und e KFG 1967
-Bei der Zulassung eines Fahrzeuges nach Eigenimport ist eine Bestätigung des Finanzamtes über die steuerliche Unbedenklichkeit vorzulegen. Bei der Zulassung eines Fahrzeuges für Diplomaten ist eine Bestätigung des Bundesministeriums für auswärtige Angelegenheiten über die völkerrechtliche Steuerbefreiung vorzulegen.
+  - d) Zu § 37 Abs. 2 lit. d und e KFG 1967:
+Bei der Zulassung eines Fahrzeuges für Diplomaten ist eine Bestätigung des Bundesministeriums für europäische und internationale Angelegenheiten über die völkerrechtliche Steuerbefreiung vorzulegen.
   - e) Zu § 37 Abs. 2 lit. h KFG 1967
 Bei Fahrzeugen die der wiederkehrenden Begutachtung unterliegen, ist ein gültiges, positives Prüfgutachten (Prüfergebnis: “Das Fahrzeug entspricht den Erfordernissen der Verkehrs- und Betriebssicherheit.”) vorzulegen, sofern bereits eine wiederkehrende Begutachtung fällig geworden ist, wobei die viermonatige Toleranzfrist gemäß § 57a Abs. 3 KFG 1967 jedenfalls zu berücksichtigen ist.
-- 8. Bei der Zulassung vorzulegende Unterlagen gemäß § 37 Abs. 4 KFG 1967
-Bei Fehlen eines Nachweises gemäß § 37 Abs. 2 lit. a KFG 1967 ist ein Prüfgutachten gemäß § 29 Abs. 4 oder § 31 Abs. 2 oder § 56 Abs. 1 KFG 1967 vorzulegen.
-- 9. Als Nachweis des Verlustes oder Diebstahls von Kennzeichentafeln oder Zulassungsschein oder des Teils 1 der Zulassungsbescheinigung gilt:
-Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes und zwar auch dann, wenn der Verlust oder Diebstahl im Ausland erfolgt ist. Bei Verlust des Teils 2 der Zulassungsbescheinigung ist eine Erklärung gegenüber der Zulassungsstelle über den Verlust ausreichend.
+- 8. (Anm.: aufgehoben durch BGBl. II Nr. 131/2007)
+- 9. Als Nachweis des Verlustes oder Diebstahls von Kennzeichentafeln gilt eine Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes und zwar auch dann, wenn der Verlust oder Diebstahl im Ausland erfolgt ist. Bei Verlust des Zulassungsscheines oder von Teil 1 oder Teil 2 der Zulassungsbescheinigung ist eine Erklärung gegenüber der Zulassungsstelle über den Verlust ausreichend.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40062931","since":"2005-03-01","amended_by":"BGBl. II Nr. 33/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40087850","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
 
 **Aktenführung**
 § 8. (1) Über die übertragenen Tätigkeiten haben die Zulassungsstellen Akten anzulegen und den Vorgang zu dokumentieren. Für die ersten drei Monate muss der Akt jedenfalls in Papierform in der Zulassungsstelle vorhanden sein. Danach kann die Aktenführung sowohl elektronisch als auch in Papierform erfolgen. Dabei ist es nicht erforderlich, dass die Archivierung in der Zulassungsstelle selbst erfolgt. Es ist jedoch sicherzustellen, dass ein Akt bei Bedarf binnen drei Arbeitstagen in Papierform vor Ort rekonstruiert werden kann. Bei elektronisch gespeicherten Akten dürfen die Papierunterlagen sofort vernichtet werden.
@@ -150,8 +150,8 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 - 4. Vollmacht (grundsätzlich in Kopie),
 - 5. Meldezettel, Meldebestätigung (grundsätzlich in Kopie),
 - 6. Kopie des Nachweises gemäß § 7a Abs. 2 Z 6.
-(2) Im Falle einer befristeten Zulassung gemäß § 37 Abs. 4 KFG 1967 sind die Interimsbescheinigung oder der positive Prüfbefund in Kopie zum Akt zu nehmen. Die erfolgte Zulassung ist auf dem Originaldokument zu bestätigen.
-(3) Bei der Zuweisung eines Kennzeichens nach Diebstahl oder Verlust der Kennzeichentafel bzw. bei Ausfertigung eines Duplikats der Zulassungsbescheinigung ist die diesbezügliche Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes einzuziehen und zum Akt zu nehmen. Bei Vorlage einer Verlustbestätigung oder einer Diebstahlsanzeigenbestätigung, welche sich auf mehrere Dokumente (wie zB Führerschein, Pass, Zulassungsschein ...) bezieht, ist auf der Originalbestätigung der Vermerk “Duplikat-Zulassungsbescheinigung ausgestellt am xx. xx. xxxx”, mit dem Zulassungsstellenstempel zu bestätigen und dem Antragsteller wieder auszufolgen. Eine Kopie dieser Verlustbestätigung bzw. Diebstahlsanzeigenbestätigung ist zum Akt zu nehmen.
+(2) Fahrzeuge, die bereits in einem anderen Mitgliedstaat zugelassen waren und erstmals in Österreich zugelassen werden, sind in einer Liste zu vermerken. Die Zulassungsbescheinigung im Sinne der Richtlinie 1999/37/EG ist - sofern vorhanden – einzuziehen und zum Akt zu nehmen.
+(3) Bei der Zuweisung eines Kennzeichens nach Diebstahl oder Verlust der Kennzeichentafel ist die diesbezügliche Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes einzuziehen und zum Akt zu nehmen. Bei Vorlage einer Verlustbestätigung oder einer Diebstahlsanzeigenbestätigung, welche sich auf mehrere Dokumente (wie zB Führerschein, Pass, Zulassungsschein, ...) bezieht, ist auf der Originalbestätigung der Vermerk „Duplikat-Zulassungsbescheinigung ausgestellt am xx. xx. xxxx“, mit dem Zulassungsstellenstempel zu bestätigen und dem Antragsteller wieder auszufolgen. Eine Kopie dieser Verlustbestätigung bzw. Diebstahlsanzeigenbestätigung ist zum Akt zu nehmen. Wird der Zulassungsstelle lediglich eine Erklärung über den Verlust des Zulassungsscheines oder von Teil 1 oder Teil 2 der Zulassungsbescheinigung abgegeben, so ist diese Erklärung zum Akt zu nehmen. Ebenso sind Anträge samt den erforderlichen Erklärungen im Sinne des § 13a Abs. 2 zum Akt zu nehmen.
 (4) Andere als in den Absätzen 1 bis 3 genannte Unterlagen sind nicht zum Akt zu nehmen. Die Rekonstruktion eines Aktes in Papierform muss jedenfalls bis zu sieben Jahre nach der Abmeldung des Fahrzeuges möglich sein.
 (5) Die Ausgabe der Kennzeichentafeln mit Probefahrtkennzeichen ist unter Angabe der Anzahl der ausgefolgten Kennzeichentafeln ebenso auf der Probefahrtbewilligung zu vermerken wie alle weiteren Vorgänge im Rahmen einer Probefahrtbewilligung und mit Zulassungsstellenstempel und Unterschrift zu bestätigen.
 
@@ -176,16 +176,16 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 § 11. Die Zulassungsstelle hat die benötigten Kennzeichentafeln direkt bei den ermächtigten Kennzeichentafelherstellern abzurufen. Über die ausgegebenen Kennzeichentafeln hat die Zulassungsstelle genaue Aufzeichnungen zu führen. Diese Aufzeichnungen sind der Behörde auf Verlangen vorzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12159184","since":"1998-12-31"} -->
+<!-- {"label":"§ 12","id":"NOR40087851","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
 
 **Formblätter**
-§ 12. (1) Anträge auf Zulassung, auf vorübergehende Zulassung oder auf Erteilung von Bewilligungen zur Durchführung von Überstellungsfahrten von Kraftfahrzeugen oder Anhängern oder Anträge auf Ausgabe von Kennzeichentafeln für eingeschränkte Zulassung, Probefahrten oder für Anhänger mit ausländischem Kennzeichen sind bei den Zulassungsstellen mit einem Formblatt nach dem Muster der Anlage 3 (Anm.: Anlage 3 nicht darstellbar) einzubringen. Der Antragsteller hat die für ihn in Betracht kommenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen.
-(2) Auf dem Antragsformular gemäß Abs. 1 ist auch die Erklärung über die beabsichtigte Verwendungsbestimmung des Fahrzeuges unter Angabe der Kennziffer im Sinne der Anlage 4 abzugeben.
-(3) Die Abmeldung eines Kraftfahrzeuges oder Anhängers ist bei den Zulassungsstellen mit einem Formblatt nach dem Muster der Anlage 5 (Anm.: Anlage 5 nicht darstellbar) einzubringen. Der Einbringer hat die für ihn in Betracht kommenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen.
-(4) Formblätter gemäß Abs. 1 und 2 können nach Beendigung des Probebetriebes und Start des Echtbetriebes auch im Verfahren vor Bezirksverwaltungsbehörden und Bundespolizeibehörden verwendet werden, sofern diese auf das automationsunterstützte Zulassungssystem der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer zugreifen. Bei für den Probebetrieb bestimmten Behörden gilt dies auch bereits während des Probebetriebes.
+§ 12. (1) Anträge auf Zulassung, auf vorübergehende Zulassung oder auf Erteilung von Bewilligungen zur Durchführung von Überstellungsfahrten von Kraftfahrzeugen oder Anhängern oder Anträge auf Ausgabe von Kennzeichentafeln für eingeschränkte Zulassung oder für Probefahrten sind bei den Zulassungsstellen mit einem Formblatt nach dem Muster der Anlage 3 einzubringen. Der Antragsteller hat durch Unterschrift die Richtigkeit der Angaben des Formblattes zu bestätigen.
+(2) Auf dem Antragsformular gemäß Abs. 1 ist auch die Erklärung über die beabsichtigte Verwendungsbestimmung des Fahrzeuges unter Angabe der Kennziffer im Sinne der Anlage 4 abzugeben. Es sind auch Kombinationen von Verwendungsbestimmungen zulässig, sofern diese einander nicht ausschließen. Nicht zulässig sind jedenfalls die Angabe der Kennziffer 01 (zu keiner besonderen Verwendung bestimmt) mit einer anderen Kennziffer und die Kombination der Kennziffern 25 (zur Verwendung im Rahmen des Taxigewerbes bestimmt) und 29 (zur Verwendung für die entgeltliche Personenbeförderung im Rahmen des Ausflugswagen-, Stadtrundfahrten-, Mietwagen- oder Gästewagengewerbes bestimmt).
+(3) Die Abmeldung eines Kraftfahrzeuges oder Anhängers ist bei den Zulassungsstellen mit einem Formblatt nach dem Muster der Anlage 5 einzubringen. Der Antragsteller hat durch Unterschrift die Richtigkeit der Angaben des Formblattes zu bestätigen.
+(4) Die Formblätter gemäß Abs. 1 und 3 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40030768","since":"2002-05-25","amended_by":"BGBl. II Nr. 200/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40087852","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
 
 **Zulassungsbescheinigung**
 § 13. (1) Die von den Zulassungsstellen ausgestellte Zulassungsbescheinigung entspricht funktionell dem bisherigen Zulassungsschein. Die Zulassungsbescheinigung hat nach Form und Inhalt dem Muster der Anlage 6 (Anm.: Anlage 6 nicht darstellbar) zu entsprechen; ihre Farbe ist gelb, wobei auf der Außenseite jeweils der untere Bereich bei Teil I rot und bei Teil II blau gefärbt ist; ihre Gesamtabmessungen haben zu betragen:
@@ -198,9 +198,16 @@ Breite 223 mm.
 In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nach dem letzten Stand der Technik schwer nachgeahmt oder vervielfältigt werden können. Das Material muß ein Wasserzeichen beinhalten. Auf der Innenseite ist ein ca. 4 cm breiter Streifen in der Tagesleuchtfarbe orange angebracht.
 (2) Die Zulassungsbescheinigung besteht aus einem Teil I und einem Teil II. Die Auflagen und behördlichen Eintragungen sind nur im Teil I enthalten. Lediglich Teil I der Zulassungsbescheinigung ist auf Fahrten mitzuführen und den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht auf Verlangen zur Überprüfung auszuhändigen.
 (3) Die Zulassungsbescheinigungen dürfen nur von der Österreichischen Staatsdruckerei AG hergestellt werden. Zulassungsbescheinigungen können von Behörden, von ermächtigten Versicherern oder direkt von Zulassungsstellen bezogen werden.
-(4) Der Name der Behörde ist durch die Zulassungsstelle auf der Vorderseite der Zulassungsbescheinigung mittels Stampiglie aufzubringen. Zulassungsbescheinigungen weisen eine fortlaufende Nummer auf. Im Feld A 1 der Zulassungsbescheinigung kann entweder der Name der Versicherung oder die Zulassungsstellennummer angegeben sein. Die Zulassungsstelle hat über verdruckte, beschädigte oder sonst unbrauchbar gewordene Zulassungsbescheinigungsformulare genaue Aufzeichnungen (Eintragung in eine Liste) zu führen.
-(5) Zulassungsbescheinigungen können nach Beendigung des Probebetriebes und Start des Echtbetriebes auch von Behörden, die auf das automationsunterstützte Zulassungssystem der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer zugreifen, anstelle eines Zulassungsscheines ausgestellt werden. Für den Probebetrieb bestimmte Behörden können auch schon während des Probebetriebes Zulassungsbescheinigungen ausstellen.
-(6) Bei Abmeldung, bei Änderung, Berichtigungen und Ergänzungen der Daten in der Zulassungsbescheinigung, bei Ein- bzw. Ausschluss eines Fahrzeuges zu einem Wechselkennzeichen, bei Zuweisung eines Ersatzkennzeichens nach Diebstahl oder Verlust, bei Zuweisung eines Wunschkennzeichens bei bereits aufrechter Zulassung und bei Neuausgabe von beschädigten Zulassungsbescheinigungen sind grundsätzlich beide Teile der Zulassungsbescheinigung abzuliefern. Kann allerdings lediglich Teil 2 nicht vorgelegt werden, reicht eine Erklärung des Zulassungsbesitzers über den Grund darüber aus.
+(4) Zulassungsbescheinigungen weisen eine fortlaufende Nummer auf. Der Name der Behörde ist durch die Zulassungsstelle auf der Vorderseite der Zulassungsbescheinigung mittels Stampiglie aufzubringen. Im Feld A 1 der Zulassungsbescheinigung kann entweder der Name der Versicherung oder die Zulassungsstellennummer angegeben sein. Wird gemäß § 33 Abs. 3 oder 3a KFG 1967 eine neue Zulassungsbescheinigung durch den Landeshauptmann ausgestellt, so ist auf der Vorderseite anstelle des Namens der zuständigen Behörde der jeweilige Amtsstempel des Landeshauptmannes anzubringen. Im Feld A 1 ist in diesem Fall anstelle der Zulassungsstelle einzutragen, dass die Ausstellung vom Landeshauptmann für die jeweils zuständige Zulassungsbehörde erfolgt ist. Die Zulassungsstelle hat über verdruckte, beschädigte oder sonst unbrauchbar gewordene Zulassungsbescheinigungsformulare genaue Aufzeichnungen (Eintragung in eine Liste) zu führen. Im Falle der Ausstellung eines Duplikates kann auch nur ein Duplikat des jeweils verlorenen Teiles 1 oder 2 der Zulassungsbescheinigung ausgestellt werden.
+(5) Zulassungsbescheinigungen nach dem Muster der Anlage 6 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
+(6) Bei Abmeldung, bei Änderungen, Berichtigungen und Ergänzungen der Daten in der Zulassungsbescheinigung, bei Ein- bzw. Ausschluss eines Fahrzeuges zu einem Wechselkennzeichen, bei Zuweisung eines Ersatzkennzeichens nach Diebstahl oder Verlust, bei Zuweisung eines Wunschkennzeichens bei bereits aufrechter Zulassung und bei Neuausgabe von beschädigten Zulassungsbescheinigungen sind grundsätzlich beide Teile der Zulassungsbescheinigung abzuliefern. Können diese nicht vorgelegt werden, so ist eine Erklärung des Zulassungsbesitzers über den Grund darüber abzugeben. Die Abmeldung ist auf der Zulassungsbescheinigung Teil 1 zu bestätigen und diese ist dem Antragsteller wieder auszufolgen, sofern nicht im Zuge der gleichen Amtshandlung eine neuerliche Zulassung des Fahrzeuges erfolgt oder einer der in § 43 Abs. 2 KFG genannten Fälle für die Nicht-Wiederausfolgung vorliegt.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40087853","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
+
+**Fahrzeug-Genehmigungsdokument**
+§ 13a. (1) Im Zuge einer Zulassung oder bei Änderungen, die Eintragungen in die Zulassungsbescheinigung betreffen, wird die als Bestätigung über die Zulassung ausgedruckte Zulassungsbescheinigung Teil 2 von der Zulassungsstelle mit dem vorgelegten Genehmigungsnachweis zum Fahrzeug-Genehmigungsdokument verbunden. Die Abmeldung des Fahrzeuges wird auch auf der Zulassungsbescheinigung Teil 2 vermerkt. Im Falle einer neuerlichen Zulassung wird der bisherige Teil 2 durch einen neuen ersetzt. Auf diesem ist auch die Anzahl der bisherigen Zulassungen ab dem 1. Juli 2007 anzugeben. Bei Fahrzeugen, die vor dem 1. Juli 2007 zugelassen worden sind und die nach dem 1. Juli 2007 abgemeldet werden bzw. deren Zulassung nach diesem Termin aufgehoben wird, ist dieser Umstand in den bisherigen Genehmigungsnachweis einzutragen.
+(2) Wird der Verlust des Fahrzeug-Genehmigungsdokumentes glaubhaft gemacht, so hat die Zulassungsstelle bei Fahrzeugen, deren Daten vollständig in der Genehmigungsdatenbank enthalten sind, auf Antrag des Zulassungsbesitzers oder bei nicht zugelassenen Fahrzeugen auf Antrag des letzten Zulassungsbesitzers des Fahrzeuges einen aktuellen Datenausdruck aus der Genehmigungsdatenbank herzustellen und mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil 2 zu einem Duplikat-Genehmigungsdokument zu verbinden. Handelt es sich bei dem Antragsteller um einen Leasingnehmer, so ist dem Antrag eine Zustimmungserklärung des Leasinggebers anzuschließen. In allen anderen Fällen hat der Antragsteller schriftlich zu erklären, ob er der Eigentümer des Fahrzeuges ist oder bei nicht zugelassenen Fahrzeugen der Eigentümer während der Zulassung des Fahrzeuges gewesen ist und, falls er nicht der Eigentümer des Fahrzeuges ist oder war, eine Zustimmungserklärung des Eigentümers anzuschließen. Bei Fahrzeugen, deren Daten nicht vollständig in der Genehmigungsdatenbank enthalten sind, ist vom jeweiligen Aussteller des bisherigen Genehmigungsnachweises ein Duplikat dieses Nachweises herzustellen und von der Zulassungsstelle mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil 2 zu einem Duplikat-Genehmigungsdokument zu verbinden. Das Duplikat-Genehmigungsdokument ist als solches zu bezeichnen und es ist jeweils anzugeben, um das wievielte Duplikat es sich handelt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40087854","since":"2007-06-19","amended_by":"BGBl. II Nr. 131/2007"} -->
@@ -224,15 +231,14 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 /Dokumente/Bundesnormen/NOR12159187/image001.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12159188","since":"1998-12-31"} -->
+<!-- {"label":"Anl. 3","id":"NOR40087855","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
 
 **Anlage 3**
-(§ 12 Abs. 1)
-(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+| (§ 12 Abs. 1) |
+(Anm.: Anlage (Formular) wird nicht darstellgestellt, es wird auf die Kundmachung des BGBl. II Nr. 131/2007 im RIS verwiesen:)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40062218","since":"2005-03-01","amended_by":"BGBl. II Nr. 33/2005"} -->
+<!-- {"label":"Anl. 4","id":"NOR40087856","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
 
 Anlage 4
 (§ 12 Abs. 2)
@@ -279,6 +285,9 @@ bestimmt
 31 ausschließlich oder vorwiegend zur Verwendung für
 Arbeiten des Straßendienstes auf beleuchteten Straßen
 bestimmt
+--------------------------------------------------------------------
+32 zur Verwendung im Bereich der Kanalwartung und
+–revision gemäß § 27 Abs. 5 StVO 1960 bestimmt
 --------------------------------------------------------------------
 40 zur Verwendung für den Pannenhilfsdienst bestimmt
 --------------------------------------------------------------------
@@ -328,9 +337,8 @@ feierlichen Anlässen bestimmt
 /Dokumente/Bundesnormen/NOR12159190/image001.png
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12159191","since":"1998-12-31"} -->
+<!-- {"label":"Anl. 6","id":"NOR40087857","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
 
 **Anlage 6**
-(§ 13)
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+**(§ 13)**
+(Anm.: Anlage (Muster) wird nicht dargestellt, es wird auf die Kundmachung der BGBl. II Nr. 464/1998 und BGBl. II Nr. 131/2007im RIS verwiesen.)
