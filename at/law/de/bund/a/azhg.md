@@ -345,10 +345,10 @@ zu Tode kommt.
 (4) (Anm.: Tritt mit Ablauf des 31. 12. 2004 außer Kraft)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40067156","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 29","id":"NOR40088926","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Rückerstattung und Ersatz zu Unrecht empfangener Leistungen**
-§ 29. (1) Personen, deren Auslandseinsatzbereitschaft aus Gründen des § 25 Abs. 4 Z 1 und 2 vorzeitig endet, haben, sofern während ihrer Auslandseinsatzbereitschaft
+§ 29. (1) Personen, deren Auslandseinsatzbereitschaft aus Gründen des § 25 Abs. 4 Z 1 und 2 vorzeitig endet, haben, sofern während ihrer jeweiligen Auslandseinsatzbereitschaft
 - 1. kein Auslandseinsatz geleistet wurde, die seit Beginn ihres jeweiligen Verpflichtungszeitraumes, oder
 - 2. keine Auslandseinsätze in der Dauer von insgesamt mindestens sechs Monaten geleistet wurden, die seit Beendigung des letzten Auslandseinsatzes
 bezogenen Bereitstellungsprämien rückzuerstatten.
