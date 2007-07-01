@@ -340,15 +340,14 @@ Artikel 23. (1) Der Bund, die Länder, die Gemeinden und die sonstigen Körpersc
 (5) Ein Bundesgesetz kann auch bestimmen, inwieweit auf dem Gebiet des Post- und Fernmeldewesens von den in den Abs. 1 bis 3 festgelegten Grundsätzen abweichende Sonderbestimmungen gelten.
 
 ## Art. 23a
-<!-- {"label":"Art. 23a","id":"NOR40045749","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 23a","id":"NOR40087967","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
-B. Europäische Union
-Artikel 23a. (1) Die von der Republik Österreich zu entsendenden Abgeordneten zum Europäischen Parlament werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die spätestens mit Ablauf des Tages der Wahl das 18. Lebensjahr vollendet haben und am Stichtag der Wahl entweder die österreichische Staatsbürgerschaft besitzen und nicht nach Maßgabe des Rechts der Europäischen Union vom Wahlrecht ausgeschlossen sind oder die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen und nach Maßgabe des Rechts der Europäischen Union wahlberechtigt sind, nach den Grundsätzen der Verhältniswahl gewählt. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren getroffen.
+**B. Europäische Union**
+Artikel 23a. (1) Die Mitglieder des Europäischen Parlaments werden in Österreich auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der Männer und Frauen, die am Wahltag das 16. Lebensjahr vollendet haben und am Stichtag der Wahl entweder die österreichische Staatsbürgerschaft besitzen und nicht nach Maßgabe des Rechts der Europäischen Union vom Wahlrecht ausgeschlossen sind oder die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen und nach Maßgabe des Rechts der Europäischen Union wahlberechtigt sind, nach den Grundsätzen der Verhältniswahl gewählt.
 (2) Das Bundesgebiet bildet für die Wahlen zum Europäischen Parlament einen einheitlichen Wahlkörper.
-(3) Wählbar sind alle Männer und Frauen, die spätestens mit Ablauf des Tages der Wahl das 19. Lebensjahr vollendet haben und am Stichtag der Wahl entweder die österreichische Staatsbürgerschaft besitzen und nicht nach Maßgabe des Rechts der Europäischen Union vom Wahlrecht ausgeschlossen sind oder die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen und nach Maßgabe des Rechts der Europäischen Union wahlberechtigt sind.
-(4) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung sein.
-(5) Die Durchführung und Leitung der Wahlen zum Europäischen Parlament obliegt den für die Wahlen zum Nationalrat bestellten Wahlbehörden. Die Stimmabgabe im Ausland muss nicht vor einer Wahlbehörde erfolgen. Die näheren Bestimmungen über die Stimmabgabe im Ausland können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
-(6) Die Wählerverzeichnisse werden von den Gemeinden im übertragenen Wirkungsbereich angelegt.
+(3) Wählbar sind die in Österreich zum Europäischen Parlament Wahlberechtigten, die am Wahltag das 18. Lebensjahr vollendet haben.
+(4) Art. 26 Abs. 5 bis 8 ist sinngemäß anzuwenden.
+(Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 27/2007)
 
 ## Art. 23b
 <!-- {"label":"Art. 23b","id":"NOR40024399","since":"2002-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
@@ -408,15 +407,21 @@ Artikel 25. (1) Der Sitz des Nationalrates ist die Bundeshauptstadt Wien.
 (2) Für die Dauer außerordentlicher Verhältnisse kann der Bundespräsident auf Antrag der Bundesregierung den Nationalrat in einen anderen Ort des Bundesgebietes berufen.
 
 ## Art. 26
-<!-- {"label":"Art. 26","id":"NOR40045754","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 26","id":"NOR40087968","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
-Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die spätestens mit Ablauf des Tages der Wahl das 18. Lebensjahr vollendet haben, nach den Grundsätzen der Verhältniswahl gewählt. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren getroffen.
+Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der Männer und Frauen, die am Wahltag das 16. Lebensjahr vollendet haben, nach den Grundsätzen der Verhältniswahl gewählt.
 (2) Das Bundesgebiet wird in räumlich geschlossene Wahlkreise geteilt, deren Grenzen die Landesgrenzen nicht schneiden dürfen; diese Wahlkreise sind in räumlich geschlossene Regionalwahlkreise zu untergliedern. Die Zahl der Abgeordneten wird auf die Wahlberechtigten der Wahlkreise (Wahlkörper) im Verhältnis der Zahl der Staatsbürger, die nach dem Ergebnis der letzten Volkszählung im jeweiligen Wahlkreis den Hauptwohnsitz hatten, vermehrt um die Zahl der Staatsbürger, die am Zähltag im Bundesgebiet zwar nicht den Hauptwohnsitz hatten, aber in einer Gemeinde des jeweiligen Wahlkreises in der Wählerevidenz eingetragen waren, verteilt; in gleicher Weise wird die Zahl der einem Wahlkreis zugeordneten Abgeordneten auf die Regionalwahlkreise verteilt. Die Wahlordnung zum Nationalrat hat ein abschließendes Ermittlungsverfahren im gesamten Bundesgebiet vorzusehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
 (3) Der Wahltag muss ein Sonntag oder ein anderer öffentlicher Ruhetag sein. Treten Umstände ein, die den Anfang, die Fortsetzung oder die Beendigung der Wahlhandlung verhindern, so kann die Wahlbehörde die Wahlhandlung auf den nächsten Tag verlängern oder verschieben.
-(4) Wählbar sind alle Männer und Frauen, die am Stichtag die österreichische Staatsbürgerschaft besitzen und spätestens mit Ablauf des Tages der Wahl das 19. Lebensjahr vollendet haben.
+(4) Wählbar sind die zum Nationalrat Wahlberechtigten, die am Stichtag die österreichische Staatsbürgerschaft besitzen und am Wahltag das 18. Lebensjahr vollendet haben.
 (5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung sein.
-(6) Zur Durchführung und Leitung der Wahlen zum Nationalrat, der Wahl des Bundespräsidenten und von Volksabstimmungen sowie zur Mitwirkung bei der Überprüfung von Volksbegehren und Volksbefragungen sind Wahlbehörden zu bestellen, denen als stimmberechtigte Beisitzer Vertreter der wahlwerbenden Parteien anzugehören haben, bei der Bundeswahlbehörde überdies Beisitzer, die dem richterlichen Stand angehören oder angehört haben. Die in der Wahlordnung festzusetzende Anzahl dieser Beisitzer ist - abgesehen von den dem richterlichen Berufsstande entstammenden Beisitzern - auf die wahlwerbenden Parteien nach ihrer bei der letzten Wahl zum Nationalrat festgestellten Stärke aufzuteilen. Die Stimmabgabe im Ausland bei Wahlen zum Nationalrat, der Wahl des Bundespräsidenten sowie bei Volksabstimmungen muss nicht vor einer Wahlbehörde erfolgen. Die näheren Bestimmungen über die Stimmabgabe im Ausland können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
+(6) Wahlberechtigte, die voraussichtlich am Wahltag verhindert sein werden, ihre Stimme vor der Wahlbehörde abzugeben, etwa wegen Ortsabwesenheit, aus gesundheitlichen Gründen oder wegen Aufenthalts im Ausland, können ihr Wahlrecht auf Antrag unter Angabe des Grundes durch Briefwahl ausüben. Die Identität des Antragstellers ist glaubhaft zu machen. Der Wahlberechtigte hat durch Unterschrift an Eides statt zu erklären, dass die Stimmabgabe persönlich und geheim erfolgt ist.
 (7) Die Wählerverzeichnisse werden von den Gemeinden im übertragenen Wirkungsbereich angelegt.
+(8) Die näheren Bestimmungen über das Wahlverfahren werden durch Bundesgesetz getroffen.
+
+## Art. 26a
+<!-- {"label":"Art. 26a","id":"NOR40087969","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
+
+Artikel 26a. Die Durchführung und Leitung der Wahlen zum Europäischen Parlament, der Wahlen zum Nationalrat, der Wahl des Bundespräsidenten und von Volksabstimmungen sowie die Mitwirkung bei der Überprüfung von Volksbegehren und Volksbefragungen obliegt Wahlbehörden, die vor jeder Wahl zum Nationalrat neu gebildet werden. Diesen haben als stimmberechtigte Beisitzer Vertreter der wahlwerbenden Parteien anzugehören, der Bundeswahlbehörde auch Richter des Dienst- oder Ruhestandes; die Zahl der Beisitzer ist in der Wahlordnung zum Nationalrat festzusetzen. Die nichtrichterlichen Beisitzer werden auf Grund von Vorschlägen der wahlwerbenden Parteien entsprechend ihrer bei der letzten Wahl zum Nationalrat festgestellten Stärke berufen. Im zuletzt gewählten Nationalrat vertretene wahlwerbende Parteien, die danach keinen Anspruch auf Berufung von Beisitzern hätten, sind jedoch berechtigt, einen Beisitzer für die Bundeswahlbehörde vorzuschlagen.
 
 ## Art. 27
 <!-- {"label":"Art. 27","id":"NOR40045755","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -442,11 +447,11 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 (3) Nach einer gemäß Abs. 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR40045878","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 30","id":"NOR40087979","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz über die Geschäftsordnung des Nationalrates kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
-(3) Zur Unterstützung der parlamentarischen Aufgaben und zur Besorgung der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes sowie gleichartiger Aufgaben und Verwaltungsangelegenheiten, die die von der Republik Österreich entsendeten Abgeordneten zum Europäischen Parlament betreffen, ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommt.
+(3) Zur Unterstützung der parlamentarischen Aufgaben und zur Besorgung der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes sowie gleichartiger Aufgaben und Verwaltungsangelegenheiten, die die in Österreich gewählten Mitglieder des Europäischen Parlaments betreffen, ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommt.
 (4) Dem Präsidenten des Nationalrates stehen insbesondere auch die Ernennung der Bediensteten der Parlamentsdirektion und alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu.
 (5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Bedienstete der Parlamentsdirektion zur Dienstleistung zuweisen.
 (6) Bei der Vollziehung der nach diesem Artikel dem Präsidenten des Nationalrates zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich in diesem Artikel geregelte Verwaltungsangelegenheiten betreffen.
@@ -518,11 +523,12 @@ Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzen
 (2) Die Beschlüsse der Bundesversammlung über eine Kriegserklärung sind vom Bundeskanzler amtlich kundzumachen.
 
 ## Art. 41
-<!-- {"label":"Art. 41","id":"NOR40045764","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 41","id":"NOR40087980","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
-D. Der Weg der Bundesgesetzgebung
+**D. Der Weg der Bundesgesetzgebung**
 Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge seiner Mitglieder, des Bundesrates oder eines Drittels der Mitglieder des Bundesrates sowie als Vorlagen der Bundesregierung.
 (2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundeswahlbehörde dem Nationalrat zur Behandlung vorzulegen. Stimmberechtigt bei Volksbegehren ist, wer am letzten Tag des Eintragungszeitraums das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat. Das Volksbegehren muss eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden.
+(3) Die näheren Bestimmungen über das Verfahren für das Volksbegehren werden durch Bundesgesetz getroffen.
 
 ## Art. 42
 <!-- {"label":"Art. 42","id":"NOR40045765","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -552,11 +558,11 @@ Artikel 45. (1) In der Volksabstimmung entscheidet die unbedingte Mehrheit der g
 (2) Das Ergebnis der Volksabstimmung ist amtlich zu verlautbaren.
 
 ## Art. 46
-<!-- {"label":"Art. 46","id":"NOR40045243","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"Art. 46","id":"NOR40087982","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
-Artikel 46. (1) Das Verfahren für das Volksbegehren und die Volksabstimmung wird durch Bundesgesetz geregelt.
+Artikel 46. (1) Der Bundespräsident ordnet die Volksabstimmung an.
 (2) Stimmberechtigt bei Volksabstimmungen ist, wer am Abstimmungstag das Wahlrecht zum Nationalrat besitzt.
-(3) Der Bundespräsident ordnet die Volksabstimmung an.
+(3) Die näheren Bestimmungen über das Verfahren für die Volksabstimmung werden durch Bundesgesetz getroffen. Art. 26 Abs. 6 ist sinngemäß anzuwenden.
 
 ## Art. 47
 <!-- {"label":"Art. 47","id":"NOR40045880","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -592,11 +598,11 @@ Artikel 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesmini
 (3) Soweit nicht ausdrücklich anderes bestimmt ist, treten das wiederverlautbarte Bundesgesetz (der wiederverlautbarte Staatsvertrag) und die sonstigen in der Kundmachung enthaltenen Anordnungen mit Ablauf des Kundmachungstages in Kraft.
 
 ## Art. 49b
-<!-- {"label":"Art. 49b","id":"NOR40045770","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 49b","id":"NOR40087985","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
-Artikel49b. (1) Eine Volksbefragung über eine Angelegenheit von grundsätzlicher und gesamtösterreichischer Bedeutung, zu deren Regelung der Bundesgesetzgeber zuständig ist, hat stattzufinden, sofern der Nationalrat dies auf Grund eines Antrages seiner Mitglieder oder der Bundesregierung nach Vorberatung im Hauptausschuss beschließt. Wahlen sowie Angelegenheiten, über die ein Gericht oder eine Verwaltungsbehörde zu entscheiden hat, können nicht Gegenstand einer Volksbefragung sein.
-(2) Ein Antrag gemäß Abs.1 hat einen Vorschlag für die der Volksbefragung zugrunde zu legende Fragestellung zu enthalten. Diese hat entweder aus einer mit „ja“ oder „nein“ zu beantwortenden Frage oder aus zwei alternativen Lösungsvorschlägen zu bestehen.
-(3) Volksbefragungen sind unter sinngemäßer Anwendung von Art.45 und 46 durchzuführen. Stimmberechtigt bei Volksbefragungen ist, wer am Befragungstag das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat. Die Bundeswahlbehörde hat das Ergebnis einer Volksbefragung dem Nationalrat sowie der Bundesregierung vorzulegen.
+Artikel 49b. (1) Eine Volksbefragung über eine Angelegenheit von grundsätzlicher und gesamtösterreichischer Bedeutung, zu deren Regelung die Bundesgesetzgebung zuständig ist, hat stattzufinden, sofern der Nationalrat dies auf Grund eines Antrages seiner Mitglieder oder der Bundesregierung nach Vorberatung im Hauptausschuss beschließt. Wahlen sowie Angelegenheiten, über die ein Gericht oder eine Verwaltungsbehörde zu entscheiden hat, können nicht Gegenstand einer Volksbefragung sein.
+(2) Ein Antrag gemäß Abs. 1 hat einen Vorschlag für die der Volksbefragung zugrunde zu legende Fragestellung zu enthalten. Diese hat entweder aus einer mit „ja“ oder „nein“ zu beantwortenden Frage oder aus zwei alternativen Lösungsvorschlägen zu bestehen.
+(3) Volksbefragungen sind unter sinngemäßer Anwendung von Art. 45 und 46 durchzuführen. Stimmberechtigt bei Volksbefragungen ist, wer am Befragungstag das Wahlrecht zum Nationalrat besitzt. Die Bundeswahlbehörde hat das Ergebnis einer Volksbefragung dem Nationalrat sowie der Bundesregierung vorzulegen.
 
 ## Art. 50
 <!-- {"label":"Art. 50","id":"NOR40045771","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -743,15 +749,15 @@ Die Mitglieder gemäß Z 3 bis 5 sind vom Bundespräsidenten zu ernennen, wobei 
 (3) Das Mitglied des Nationalrates oder des Bundesrates, das öffentlich Bediensteter ist, ist verpflichtet, der Kommission jährlich mitzuteilen, welche Regelung es betreffend seine Dienstfreistellung oder Außerdienststellung gemäß Art. 59a getroffen hat und auf welche Weise die von ihm zu erbringende Arbeitsleistung überprüft wird. Für Erhebungen der Kommission gilt Art. 53 Abs. 3 sinngemäß. Die Kommission gibt sich eine Geschäftsordnung. Die Kommission hat jährlich dem Nationalrat – soweit Mitglieder des Bundesrates betroffen sind, dem Bundesrat – einen Bericht zu erstatten, der zu veröffentlichen ist.
 
 ## Art. 60
-<!-- {"label":"Art. 60","id":"NOR40045783","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 60","id":"NOR40087987","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
-Drittes Hauptstück
-Vollziehung des Bundes
-A. Verwaltung
-1. Bundespräsident
-Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes gewählt; stellt sich nur ein Wahlwerber der Wahl, so ist die Wahl in Form einer Abstimmung durchzuführen. Stimmberechtigt ist jeder zum Nationalrat Wahlberechtigte. Für die Wahl besteht Wahlpflicht in den Bundesländern, in denen dies durch Landesgesetz angeordnet wird. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren und die allfällige Wahlpflicht getroffen. In diesem Bundesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
+**Drittes Hauptstück**
+**Vollziehung des Bundes**
+**A. Verwaltung**
+**1. Bundespräsident**
+Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der zum Nationalrat wahlberechtigten Männer und Frauen gewählt; stellt sich nur ein Wahlwerber der Wahl, so ist die Wahl in Form einer Abstimmung durchzuführen. Art. 26 Abs. 5 bis 8 ist sinngemäß anzuwenden.
 (2) Gewählt ist, wer mehr als die Hälfte aller gültigen Stimmen für sich hat. Ergibt sich keine solche Mehrheit, so findet ein zweiter Wahlgang statt. Bei diesem können gültigerweise nur für einen der beiden Wahlwerber, die im ersten Wahlgang die meisten Stimmen erhalten haben, Stimmen abgegeben werden.
-(3) Zum Bundespräsidenten kann nur gewählt werden, wer das Wahlrecht zum Nationalrat besitzt und spätestens mit Ablauf des Tages der Wahl das 35. Lebensjahr vollendet hat. Ausgeschlossen von der Wählbarkeit sind Mitglieder regierender Häuser oder solcher Familien, die ehemals regiert haben.
+(3) Zum Bundespräsidenten kann nur gewählt werden, wer das Wahlrecht zum Nationalrat besitzt und am Wahltag das 35. Lebensjahr vollendet hat. Ausgeschlossen von der Wählbarkeit sind Mitglieder regierender Häuser oder solcher Familien, die ehemals regiert haben.
 (4) Das Ergebnis der Wahl des Bundespräsidenten ist vom Bundeskanzler amtlich kundzumachen.
 (5) Das Amt des Bundespräsidenten dauert sechs Jahre. Eine Wiederwahl für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig.
 (6) Vor Ablauf der Funktionsperiode kann der Bundespräsident durch Volksabstimmung abgesetzt werden. Die Volksabstimmung ist durchzuführen, wenn die Bundesversammlung es verlangt. Die Bundesversammlung ist zu diesem Zweck vom Bundeskanzler einzuberufen, wenn der Nationalrat einen solchen Antrag beschlossen hat. Zum Beschluss des Nationalrates ist die Anwesenheit von mindestens der Hälfte der Mitglieder und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich. Durch einen derartigen Beschluss des Nationalrates ist der Bundespräsident an der ferneren Ausübung seines Amtes verhindert. Die Ablehnung der Absetzung durch die Volksabstimmung gilt als neue Wahl und hat die Auflösung des Nationalrates (Art. 29 Abs. 1) zur Folge. Auch in diesem Fall darf die gesamte Funktionsperiode des Bundespräsidenten nicht mehr als zwölf Jahre dauern.
@@ -1060,15 +1066,16 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR40045807","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 95","id":"NOR40087992","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
-Viertes Hauptstück
-Gesetzgebung und Vollziehung der Länder
-A. Allgemeine Bestimmungen
-Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Deren Mitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Landesbürger gewählt. Durch Landesgesetz werden die näheren Bestimmungen über das Wahlverfahren und über die allfällige Wahlpflicht getroffen. In diesem Landesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
-(2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Bundesverfassung für Wahlen zum Nationalrat.
+**Viertes Hauptstück**
+**Gesetzgebung und Vollziehung der Länder**
+**A. Allgemeine Bestimmungen**
+Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Die Landtage werden auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Landesbürger nach den Grundsätzen der Verhältniswahl gewählt. Die Landesverfassung kann vorsehen, dass auch Staatsbürger, die vor Verlegung ihres Hauptwohnsitzes in das Ausland, einen Wohnsitz im Land hatten, für die Dauer ihres Auslandsaufenthalts, längstens jedoch für einen Zeitraum von zehn Jahren, zum Landtag wahlberechtigt sind.
+(2) Die Landtagswahlordnungen dürfen die Bedingungen des Wahlrechtes und der Wählbarkeit nicht enger ziehen als die Bundesverfassung für Wahlen zum Nationalrat.
 (3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muss und die in räumlich geschlossene Regionalwahlkreise unterteilt werden können. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Die Landtagswahlordnung kann ein abschließendes Ermittlungsverfahren im gesamten Landesgebiet vorsehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
-(4) Für öffentlich Bedienstete, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, gilt Art. 59a, strengere Regelungen sind zulässig. Durch Landesverfassungsgesetz kann eine Einrichtung mit den gleichen Befugnissen und der gleichen Pflicht zur Veröffentlichung eines Berichtes wie die der Kommission gemäß Art. 59b geschaffen werden.
+(4) Die näheren Bestimmungen über das Wahlverfahren werden durch die Landtagswahlordnungen getroffen. Art. 26 Abs. 6 ist sinngemäß anzuwenden.
+(5) Für öffentlich Bedienstete, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, gilt Art. 59a, strengere Regelungen sind zulässig. Durch Landesverfassungsgesetz kann eine Einrichtung mit den gleichen Befugnissen und der gleichen Pflicht zur Veröffentlichung eines Berichtes wie die der Kommission gemäß Art. 59b geschaffen werden.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40045808","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1198,17 +1205,17 @@ Artikel 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches
 (5) Die Zuständigkeit zur Regelung der von den Gemeindeverbänden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR40045823","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 117","id":"NOR40087994","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
-Artikel117. (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
-- a) der Gemeinderat, das ist ein von den Wahlberechtigten der Gemeinde zu wählender allgemeiner Vertretungskörper;
-- b) der Gemeindevorstand (Stadtrat), bei Städten mit eigenem Statut der Stadtsenat;
-- c) der Bürgermeister.
-(2) Die Wahlen in den Gemeinderat finden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechts aller Staatsbürger statt, die in der Gemeinde den Hauptwohnsitz haben; die Landesgesetze können jedoch vorsehen, dass auch Staatsbürger, die in der Gemeinde einen Wohnsitz, nicht aber den Hauptwohnsitz haben, wahlberechtigt sind. In der Wahlordnung dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger gezogen sein als in der Wahlordnung zum Landtag. Es kann jedoch bestimmt werden, dass das aktive und passive Wahlrecht in den Gemeinderat Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten, dann nicht zukommt, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Unter den von den Ländern festzulegenden Bedingungen steht das aktive und passive Wahlrecht auch den Staatsbürgern anderer Mitgliedstaaten der Europäischen Union zu. Die Bestimmungen über die Wahlpflicht bei den Wahlen zum Landtag (Art.95 Abs.1 letzter Satz) finden für die Wahlen in den Gemeinderat sinngemäß Anwendung. Die Wahlordnung kann bestimmen, dass die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muss. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig. Für den Fall, dass keine Wahlvorschläge eingebracht werden, kann in der Wahlordnung bestimmt werden, dass Personen als gewählt gelten, deren Namen auf den Stimmzetteln am häufigsten genannt werden.
+Artikel 117. (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
+  - a) der Gemeinderat, das ist ein von den Wahlberechtigten der Gemeinde zu wählender allgemeiner Vertretungskörper;
+  - b) der Gemeindevorstand (Stadtrat), bei Städten mit eigenem Statut der Stadtsenat;
+  - c) der Bürgermeister.
+(2) Der Gemeinderat wird auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der männlichen und weiblichen Staatsbürger, die in der Gemeinde ihren Hauptwohnsitz haben, nach den Grundsätzen der Verhältniswahl gewählt. Die Wahlordnung kann jedoch vorsehen, dass auch Staatsbürger, die in der Gemeinde einen Wohnsitz, nicht aber den Hauptwohnsitz haben, wahlberechtigt sind. Die Wahlordnung darf die Bedingungen des Wahlrechtes und der Wählbarkeit nicht enger ziehen als die Landtagswahlordnung; es kann jedoch bestimmt werden, dass Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten, dann nicht wahlberechtigt und wählbar sind, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Unter den in der Wahlordnung festzulegenden Bedingungen sind auch Staatsangehörige anderer Mitgliedstaaten der Europäischen Union wahlberechtigt und wählbar. Die Wahlordnung kann bestimmen, dass die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muss. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig. Art. 26 Abs. 6 ist sinngemäß anzuwenden. Für den Fall, dass keine Wahlvorschläge eingebracht werden, kann in der Wahlordnung bestimmt werden, dass Personen als gewählt gelten, deren Namen auf den Stimmzetteln am häufigsten genannt werden.
 (3) Zu einem Beschluss des Gemeinderates ist die einfache Mehrheit der in beschlussfähiger Anzahl anwesenden Mitglieder desselben erforderlich; es können jedoch für bestimmte Angelegenheiten andere Beschlussfassungserfordernisse vorgesehen werden.
 (4) Die Sitzungen des Gemeinderates sind öffentlich, es können jedoch Ausnahmen vorgesehen werden. Wenn der Gemeindevoranschlag oder der Gemeinderechnungsabschluss behandelt wird, darf die Öffentlichkeit nicht ausgeschlossen werden.
 (5) Im Gemeinderat vertretene Wahlparteien haben nach Maßgabe ihrer Stärke Anspruch auf Vertretung im Gemeindevorstand.
-(6) Der Bürgermeister wird vom Gemeinderat gewählt. In der Landesverfassung kann vorgesehen werden, dass die zur Wahl des Gemeinderates Berechtigten den Bürgermeister wählen.
+(6) Der Bürgermeister wird vom Gemeinderat gewählt. In der Landesverfassung kann vorgesehen werden, dass die zur Wahl des Gemeinderates Berechtigten den Bürgermeister wählen. In diesem Fall ist Art. 26 Abs. 6 sinngemäß anzuwenden.
 (7) Die Geschäfte der Gemeinden werden durch das Gemeindeamt (Stadtamt), jene der Städte mit eigenem Statut durch den Magistrat besorgt. Zum Leiter des inneren Dienstes des Magistrates ist ein rechtskundiger Verwaltungsbeamter als Magistratsdirektor zu bestellen.
 (8) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
@@ -1696,7 +1703,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40088002","since":"2007-06-30","amended_by":"BGBl. I Nr. 27/2007"} -->
+<!-- {"label":"Art. 151","id":"NOR40088004","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
