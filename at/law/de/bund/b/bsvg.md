@@ -515,7 +515,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40080829","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 24b","id":"NOR40110709","since":"2007-07-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 24b. (1) Für Angehörige (§ 78) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -593,7 +593,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (3) Überschneiden sich Zeiten des Besuches einer Bildungseinrichtung, für die eine Selbstversicherung nach §10a besteht, mit anderen Beitragszeiten nach diesem oder einem anderen Bundesgesetz, so ist die Beitragsgrundlage für die Selbstversicherung nach §10a abweichend von Abs.1 so festzusetzen, dass sie zusammen mit den übrigen Beitragsgrundlagen im jeweiligen Kalendermonat die nach der zeitlichen Lagerung geltende monatliche Höchstbeitragsgrundlage (§48 GSVG) nicht übersteigt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40071169","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 28","id":"NOR40088287","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Beiträge zur Weiterversicherung in der Pensionsversicherung**
 § 28. (1) Beitragsgrundlage für die Weiterversicherung in der Pensionsversicherung ist ein Zwölftel der Summe der Beitragsgrundlagen des letzten Kalenderjahres vor dem Ausscheiden aus der Pflichtversicherung. Sind hiebei vorläufige Beitragsgrundlagen anzuwenden, so gelten diese im Sinne des § 23 Abs. 12 dieses Bundesgesetzes und des § 25 Abs. 7 GSVG als endgültige. Die Beitragsgrundlage darf die Höchstbeitragsgrundlage (§ 48 GSVG) nicht übersteigen; sie ist mit dem sich nach § 33 Abs. 2 GSVG ergebenden Faktor zu vervielfachen.
@@ -602,6 +602,10 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (4) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem sich gemäß § 33 Abs. 5 des Gewerblichen Sozialversicherungsgesetzes ergebenden Faktor zu vervielfachen. Der vervielfachte Betrag ist auf Cent zu runden.
 (5) Die Weiterversicherten haben als Beitrag 22,8% der Beitragsgrundlage zu leisten, soweit in Abs. 6 nicht anderes bestimmt wird.
 (6) Weiterversicherte nach § 9, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
+(7) Abweichend von Abs. 6 trägt der Bund für insgesamt längstens 48 Kalendermonate je Pflegefall
+- 1. auch 50 % des auf die versicherte Person entfallenden Beitragsteiles, wenn ein naher Angehöriger (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze gepflegt wird, oder
+- 2. die Beiträge zur Gänze, wenn ein naher Angehöriger (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 5 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze gepflegt wird.
+Der Lauf der im ersten Satz genannten Frist wird für die Dauer des Wegfalles des Anspruches auf Pflegegeld zumindest in Höhe der Stufe 4 gehemmt.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40006042","since":"1988-07-01","amended_by":"BGBl. Nr. 283/1988"} -->
@@ -1173,7 +1177,7 @@ gewährt werden.
 § 77. Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40080831","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 78","id":"NOR40088289","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1200,20 +1204,18 @@ Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das K
 - 3. an einem Programm der Europäischen Gemeinschaften zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (5) Kommt eine mehrfache Angehörigeneigenschaft nach diesem und einem anderen Bundesgesetz in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger bei dem die Leistung zuerst in Anspruch genommen wird.
-(6) Eine im Abs. 2 Z 1 sowie Abs. 7 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
+(6) Eine im Abs. 2 Z 1, Abs. 6a sowie Abs. 7 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist oder
 - b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht, oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
 (6a) Als Angehörige/r gilt auch eine mit dem/der Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin nicht vorhanden ist, wenn
-- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
-- b) sie Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
-- c) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
-(7) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, dass eine Person den im Abs. 2 genannten Personen gleichgestellt ist,
-- 1. die mit dem (der) Versicherten nicht verwandt und nicht verschwägert ist und die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt und ein im gemeinsamen Haushalt lebender Ehegatte nicht vorhanden ist; Angehörige(r) aus diesem Grund kann nur eine einzige und andersgeschlechtliche Person sein;
-- 2. die ihren Lebensunterhalt überwiegend aus dem Ertrag des Betriebes bestreitet und hauptberuflich keiner Beschäftigung außerhalb des Betriebes nachgeht oder die von einem gemäß § 4 Z 1 Pflichtversicherten überwiegend erhalten wird.
-(8) Eine im Abs. 2 Z 1, Abs. 4 Z 3 sowie im Abs. 7 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat oder
+- b) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
+Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen, sich der Kindererziehung (lit. a) zu widmen oder den Versicherten/die Versicherte (lit. b) zu pflegen.
+(7) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, dass eine Person, die ihren Lebensunterhalt überwiegend aus dem Ertrag des Betriebes bestreitet und hauptberuflich keiner Beschäftigung außerhalb des Betriebes nachgeht oder die von einem nach § 4 Z 1 Pflichtversicherten überwiegend erhalten wird, den im Abs. 2 genannten Personen gleichgestellt ist.
+(8) Eine im Abs. 2 Z 1, Abs. 4 Z 3, Abs. 6a sowie im Abs. 7 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (10) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
@@ -2412,21 +2414,77 @@ sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdr�
 (2) Eine Krankheit, die ihrer Art nach nicht in der Anlage 1 zum ASVG enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn der Versicherungsträger auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Tätigkeit entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales.
 
 ## § 148f
-<!-- {"label":"§ 148f","id":"NOR40077447","since":"2006-05-10","amended_by":"BGBl. I Nr. 60/2006"} -->
+<!-- {"label":"§ 148f","id":"NOR40088292","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Bemessungsgrundlage für die Geldleistungen**
 § 148f. (1) Für die gemäß § 3 Abs. 1 Versicherten gilt, mit Ausnahme der Fälle des Abs. 3, als Bemessungsgrundlage ein jährlicher Betrag von 15 033,54 € (Anm. 1); dies gilt auch, wenn mehrere gemäß § 3 Abs. 1 versicherte Tätigkeiten vorliegen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag.
 (2) Abweichend von Abs. 1 ist auch die Bemessungsgrundlage nach § 179 Abs. 1 ASVG zu bilden und mit der Bemessungsgrundlage nach Abs. 1 zu vergleichen. Als Bemessungsgrundlage für die Geldleistungen ist die höhere Bemessungsgrundlage heranzuziehen.
 (3) Für die nach § 3 Abs. 1 Versicherten,
 - 1. deren Arbeitsunfall oder Berufskrankheit sich in Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung ereignet, sofern sie nicht aus dem Ertrag dieser Tätigkeit überwiegend ihren Lebensunterhalt bestreiten (§ 5 Abs. 1 Z 1),
-- 2. die zum Zeitpunkt des Rentenanfalles nach § 149d bereits eine Pension aus eigener Pensionsversicherung nach dem ASVG oder GSVG beziehen,
-- 3. die zum Zeitpunkt des Rentenanfalles nach § 149d bereits eine Pension aus eigener Pensionsversicherung nach diesem Bundesgesetz beziehen und der Versicherungsfall in einem Versicherungsverhältnis eintritt, welches erstmals nach dem Anfall einer Pension aus eigener Pensionsversicherung nach diesem Bundesgesetz begründet wurde,
-gilt als Bemessungsgrundlage für die Betriebsrente für Schwerversehrte (§ 149e Abs. 3) und für die Witwen(Witwer)rente jährlich ein Betrag von 10 196,76 € (Anm. 2), in allen übrigen Fällen jährlich ein Betrag von 5 097,99 € (Anm. 3). Abs. 1 letzter Satz ist anzuwenden.
+- 2. die zum Zeitpunkt des Rentenanfalles nach § 149d bereits eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem ASVG oder Erwerbsunfähigkeit nach dem GSVG bzw. einen Ruhegenuss wegen Dienstunfähigkeit beziehen,
+- 3. die zum Zeitpunkt des Rentenanfalles nach § 149d bereits eine Pension aus dem Versicherungsfall der Erwerbsunfähigkeit nach diesem Bundesgesetz beziehen und der Versicherungsfall in einem Versicherungsverhältnis eintritt, welches erstmals nach dem Anfall dieser Pension begründet wurde,
+gilt als Bemessungsgrundlage für die Betriebsrente für Schwerversehrte (§ 149e Abs. 3), für das Versehrtengeld (§ 149g Abs. 3) und für die Witwen(Witwer)rente jährlich ein Betrag von 10 196,76 € (Anm. 2), in allen übrigen Fällen jährlich ein Betrag von 5 097,99 € (Anm. 3). Abs. 1 letzter Satz ist anzuwenden.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 446/2005 für 2006: 16 050,54 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 16 307,35 €
+Anm. 1: gemäß BGBl. II Nr. 532/2006 für 2007: 16 307,35 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 16 584,57 €
+gemäß BGBl. II Nr. 7/2009 für 2009: 17 148,45 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 17 405,68 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 17 614,55 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 18 090,14 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 18 596,66 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 19 042,98 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 19 366,71 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 19 599,11 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 19 755,90 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 20 071,99 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 20 473,43 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 20 841,95 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 21 154,58 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 21 535,36 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 22 784,41 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 24 994,50 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 26 144,25 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 26 850,14 €
 Anm. 2: für 2007: 10 359,91 €
-Anm. 3: für 2007: 5 179,56 €)
+für 2008: 10 536,03 €
+für 2009: 10 894,26 €
+für 2010: 11 057,67 €
+für 2011: 11 190,36 €
+für 2012: 11 492,50 €
+für 2013: 11 814,29 €
+für 2014: 12 097,83 €
+für 2015: 12 303,49 €
+für 2016: 12 451,13 €
+für 2017: 12 550,74 €
+für 2018: 12 751,55 €
+für 2019: 13 006,58 €
+für 2020: 13 240,70 €
+für 2021: 13 439,31 €
+für 2022: 13 681,22 €
+für 2023: 14 474,73 €
+für 2024: 15 878,78 €
+für 2025: 16 609,20 €
+für 2026: 17 057,65 €
+Anm. 3: für 2007: 5 179,56 €
+für 2008: 5 267,61 €
+für 2009: 5 446,71 €
+für 2010: 5 528,41 €
+für 2011: 5 594,75 €
+für 2012: 5 745,81 €
+für 2013: 5 906,69 €
+für 2014: 6 048,45 €
+für 2015: 6 151,27 €
+für 2016: 6 225,09 €
+für 2017: 6 274,89 €
+für 2018: 6 375,29 €
+für 2019: 6 502,80 €
+für 2020: 6 619,85 €
+für 2021: 6 719,15 €
+für 2022: 6 840,09 €
+für 2023: 7 236,82 €
+für 2024: 7 938,79 €
+für 2025: 8 303,97 €
+für 2026: 8 528,18 €)
 
 ## § 148g
 <!-- {"label":"§ 148g","id":"NOR40006206","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2442,20 +2500,21 @@ Anm. 3: für 2007: 5 179,56 €)
 (2) Sind zwei Jahre nach Eintritt des Versicherungsfalles abgelaufen oder ist innerhalb dieser Frist die Dauerrente (§ 149k) festgestellt worden, so kann die Rente immer nur in Zeiträumen von mindestens einem Jahr nach der letzten Feststellung neu festgestellt werden. Diese Frist gilt nicht, wenn in der Zwischenzeit eine Heilbehandlung abgeschlossen oder eine vorübergehende Verschlimmerung der Folgen des Arbeitsunfalles oder der Berufskrankheit wieder behoben wurde.
 
 ## § 148i
-<!-- {"label":"§ 148i","id":"NOR40066245","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 148i","id":"NOR40088298","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Wegfall von Renten bei Pensionsanfall oder Betriebsaufgabe**
-§ 148i. (1) Betriebsrenten, die als Dauerrenten (§ 149e) festgestellt wurden, fallen mit dem Tag des Anfalls einer Pension aus dem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit bzw. Erwerbsunfähigkeit oder mit dem Tag der Aufgabe des Betriebes weg. Im Falle der befristeten Zuerkennung einer Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit bzw. der Erwerbsunfähigkeit, ist der Wegfall der Betriebsrente mit der Dauer des befristeten Pensionsbezuges begrenzt. Fällt der befristete Pensionsbezug wieder weg, lebt die Betriebsrente mit dem auf den Wegfall der Pension folgenden Monatsersten – für die ersten drei Kalendermonate der Bezugsdauer jedenfalls im ursprünglichen Ausmaß – wieder auf. Die Auszahlung ist jedoch frühestens zu dem Zeitpunkt wiederaufzunehmen, in dem die dreimonatige Antragsfrist auf Weitergewährung des befristeten Pensionsbezuges ungenutzt verstrichen ist bzw. kein Anspruch auf Weitergewährung besteht.
-(2) Besteht zum Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe ein Anspruch auf eine vorläufige Betriebsrente und ist auf Grund der Entwicklung der Unfallfolgen die Zuerkennung einer Dauerrente (§ 149e) zu erwarten, so fällt die Betriebsrente ebenfalls mit dem Tag des Anfalls der Pension oder der Betriebsaufgabe weg. Abs.1 zweiter und dritter Satz sind anzuwenden.
-(3) Besteht zum Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe ein Anspruch auf eine vorläufige Betriebsrente und ist auf Grund der Entwicklung der Unfallfolgen die Zuerkennung einer Dauerrente (§ 149e) nicht zu erwarten, so ist die Betriebsrente entsprechend ihres zum Zeitpunkt des Pensionsanfalles bzw. der Betriebsaufgabe gegebenen Ausmaßes und entsprechend der voraussichtlichen weiteren Bezugsdauer mit einer Einmalzahlung abzufinden.
-(4) Abweichend von Abs. 1 wird unter der Voraussetzung, dass der Pensionsanspruch oder die Betriebsaufgabe kausal durch den Arbeitsunfall oder die Berufskrankheit verursacht worden ist, eine Betriebsrente weiter gewährt, wenn das im Kalendermonat nach dem Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe verbleibende Einkommen mit Ausnahme von Unterhaltsansprüchen den eineinhalbfachen Richtsatz (§ 141 Abs. 1 lit. a) nicht übersteigt. Bei der Einkommensermittlung ist § 140 mit der Maßgabe anzuwenden, dass die über den Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe hinaus gebührende Betriebsrente außer Ansatz zu bleiben hat. Die Betriebsrente fällt auf Antrag mit dem Ende des Kalendermonates weg, in dem der Antrag gestellt wurde, wenn das Einkommen im Kalendermonat vor der Antragstellung den eineinhalbfachen Richtsatz (§ 141 Abs. 1 lit. a) übersteigt, spätestens jedoch mit dem Monatsersten nach Erreichen des Regelpensionsalters.
+§ 148i. (1) Betriebsrenten, die als Dauerrenten (§ 149e) festgestellt wurden, fallen, soweit im Folgenden nichts anderes bestimmt ist, mit dem Tag der Aufgabe des Betriebes, spätestens mit dem Tag des Anfalls einer Pension aus dem Versicherungsfall des Alters nach diesem oder einem anderen Bundesgesetz oder einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit nach diesem Bundesgesetz weg; hiebei ist der Bezug eines Ruhegenusses einer Pension aus dem Versicherungsfall des Alters gleichzuhalten. Im Falle der befristeten Zuerkennung einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit nach diesem Bundesgesetz ist der Wegfall der Betriebsrente mit der Dauer des befristeten Pensionsbezuges begrenzt. Fällt der befristete Pensionsbezug wieder weg, lebt die Betriebsrente mit dem auf den Wegfall der Pension folgenden Monatsersten – für die ersten drei Kalendermonate der Bezugsdauer jedenfalls im ursprünglichen Ausmaß – wieder auf. Die Auszahlung ist jedoch frühestens zu dem Zeitpunkt wiederaufzunehmen, in dem die dreimonatige Antragsfrist auf Weitergewährung des befristeten Pensionsbezuges ungenutzt verstrichen ist bzw. kein Anspruch auf Weitergewährung besteht.
+(2) Besteht zum Zeitpunkt der Betriebsaufgabe oder des Anfalles einer der in Abs. 1 erster Satz genannten Pensionen ein Anspruch auf eine vorläufige Betriebsrente und ist auf Grund der Entwicklung der Unfallfolgen die Zuerkennung einer Dauerrente (§ 149e) zu erwarten, so fällt die Betriebsrente ebenfalls mit dem Tag des Anfalls der Pension oder der Betriebsaufgabe weg. Abs.1 zweiter und dritter Satz sind anzuwenden.
+(3) Besteht zum Zeitpunkt der Betriebsaufgabe oder des Anfalles einer der in Abs. 1 erster Satz genannten Pensionen ein Anspruch auf eine vorläufige Betriebsrente und ist auf Grund der Entwicklung der Unfallfolgen die Zuerkennung einer Dauerrente (§ 149e) nicht zu erwarten, so ist die Betriebsrente entsprechend ihres zum Zeitpunkt des Pensionsanfalles bzw. der Betriebsaufgabe gegebenen Ausmaßes und entsprechend der voraussichtlichen weiteren Bezugsdauer mit einer Einmalzahlung abzufinden.
+(4) Abweichend von Abs. 1 wird unter der Voraussetzung, dass die Betriebsaufgabe oder der Anspruch auf eine Pension aus dem Versicherungsfall der Erwerbsunfähigkeit nach diesem Bundesgesetz kausal durch den Arbeitsunfall oder die Berufskrankheit verursacht worden ist, eine Betriebsrente weiter gewährt, wenn das im Kalendermonat nach dem Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe verbleibende Einkommen mit Ausnahme von Unterhaltsansprüchen den eineinhalbfachen Richtsatz (§ 141 Abs. 1 lit. a) nicht übersteigt. Bei der Einkommensermittlung ist § 140 mit der Maßgabe anzuwenden, dass die über den Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe hinaus gebührende Betriebsrente außer Ansatz zu bleiben hat. Die Betriebsrente fällt auf Antrag mit dem Ende des Kalendermonates weg, in dem der Antrag gestellt wurde, wenn das Einkommen im Kalendermonat vor der Antragstellung den eineinhalbfachen Richtsatz (§ 141 Abs. 1 lit. a) übersteigt, spätestens jedoch mit dem Monatsersten nach Erreichen des Regelpensionsalters.
+(5) Als Dauerrenten (§ 149e) festgestellte Betriebsrenten, die neben dem Bezug einer Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem ASVG oder der Erwerbsunfähigkeit nach dem GSVG oder der Erwerbsunfähigkeit nach diesem Bundesgesetz – letztere nur soweit sie kausal durch einen Arbeitsunfall oder eine Berufskrankheit herbeigeführt worden ist (§ 149d Abs. 1 Z 2) – oder eines Ruhegenusses wegen Dienstunfähigkeit bezogen werden, fallen spätestens mit dem Monatsersten nach Erreichen des Regelpensionsalters weg. Die Abs. 2 und 3 sind sinngemäß anzuwenden.
 
 ## § 148j
-<!-- {"label":"§ 148j","id":"NOR40066246","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 148j","id":"NOR40088299","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Abfindung von Renten**
 § 148j. (1) Betriebsrenten können mit Zustimmung des/der Versehrten durch Gewährung eines der Hälfte des Wertes der Rente entsprechenden Kapitals ganz oder teilweise abgefunden werden. Nach erfolgter Abfindung wird die Betriebsrente im halben Ausmaß bis zum Wegfall nach § 148i Abs. 1 erster Satz weitergewährt. Bei der Beurteilung einer Schwerversehrtheit (§ 149e Abs. 3) ist das Ausmaß der Betriebsrente zum Zeitpunkt der Abfindung zu berücksichtigen. Bei einem Ausmaß der Betriebsrente von mehr als 25% der Vollrente (§ 149e Abs. 2 Z 1) ist vor Entscheidung über die Abfindung der zuständige Träger der Sozialhilfe anzuhören.
-(2) Anstelle der nach § 148i Abs. 1 erster Satz und Abs. 2 weggefallenen Betriebsrenten gebührt – außer bei einer nach einer Abfindung nach Abs. 1 weitergewährten Betriebsrente – eine Abfindung mit dem der Hälfte des Wertes der Betriebsrente entsprechenden Kapital. In den Fällen der unbefristeten Zuerkennung einer vormals befristeten Pension ist die Betriebsrente zum Zeitpunkt des auf die unbefristete Zuerkennung der Pension nächstfolgenden Monatsersten abzufinden, wobei der Ermittlung des Abfindungskapitals das Rentenausmaß zum Zeitpunkt des erstmaligen, sei es auch befristeten Wegfalls bzw. im Falle einer späteren Gesamtrente zum Zeitpunkt der Bildung derselben zu Grunde zu legen ist.
+(2) Anstelle der nach § 148i Abs. 1 erster Satz und Abs. 2, 4 und 5 weggefallenen Betriebsrenten gebührt – außer bei einer nach einer Abfindung nach Abs. 1 weitergewährten Betriebsrente – eine Abfindung mit dem der Hälfte des Wertes der Betriebsrente entsprechenden Kapital. In den Fällen der unbefristeten Zuerkennung einer vormals befristeten Pension ist die Betriebsrente zum Zeitpunkt des auf die unbefristete Zuerkennung der Pension nächstfolgenden Monatsersten abzufinden, wobei der Ermittlung des Abfindungskapitals das Rentenausmaß zum Zeitpunkt des erstmaligen, sei es auch befristeten Wegfalls bzw. im Falle einer späteren Gesamtrente zum Zeitpunkt der Bildung derselben zu Grunde zu legen ist.
 (3) Das Abfindungskapital ist nach versicherungsmathematischen Grundsätzen zu berechnen. Das Nähere wird durch Verordnung der Bundesministerin für Gesundheit und Frauen geregelt. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates. Wird die laufende Rente über den Stichtag der Rentenabfindung hinaus ausbezahlt, ist der zu viel ausbezahlte Betrag auf das Abfindungskapital anzurechnen.
 (4) Der Anspruch auf Rente besteht trotz der Abfindung gemäß Abs. 1, solange die Folgen des Arbeitsunfalles oder der Berufskrankheit nachträglich eine wesentliche Verschlimmerung (§ 148h Abs. 1 zweiter Satz) erfahren. Die neuzubemessende Rente wird um den Betrag gekürzt, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
 (5) Durch die Abfindung werden Ansprüche auf Heilbehandlung und berufliche Rehabilitation, Ansprüche auf Versorgung mit Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln und die Ansprüche der Hinterbliebenen nicht berührt.
@@ -2586,12 +2645,12 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Bei der Durchführung der Maßnahmen nach Abs. 1 Z 4 bzw. nach Abs. 3 hat der Versicherungsträger, soweit er die Durchführung dieser Maßnahmen nicht nach § 149 überträgt, mit dem Arbeitsmarktservice zusammenzuarbeiten.
 
 ## § 148z
-<!-- {"label":"§ 148z","id":"NOR40022091","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 148z","id":"NOR40088300","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Übergangsgeld**
 § 148z. (1) Der Versicherungsträger hat dem Versehrten für die Dauer einer Ausbildung gemäß § 148y Abs. 2 Z 1 ein Übergangsgeld zu leisten.
 (2) Das Übergangsgeld gebührt im Ausmaß von 40% der Bemessungsgrundlage. Das Übergangsgeld ist für die Angehörigen von Versehrten (§ 78) zu erhöhen, und zwar für den Ehegatten um 10% und für jeden sonstigen Angehörigen um 5% der Bemessungsgrundlage. Das Gesamtausmaß des erhöhten Übergangsgeldes darf die Bemessungsgrundlage nicht übersteigen. Es gebührt monatlich in der Höhe eines Zwölftels des Jahresbetrages, gerundet auf Cent.
-(3) Auf das Übergangsgeld sind ein dem Versehrten gebührendes Erwerbseinkommen, eine sonst gebührende Geldleistung aus der Unfallversicherung, eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit bzw. eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
+(3) Auf das Übergangsgeld sind ein dem Versehrten gebührendes Erwerbseinkommen, eine sonst gebührende Geldleistung aus der Unfallversicherung, eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit nach dem GSVG oder nach diesem Bundesgesetz oder ein Ruhegenuss wegen Dienstunfähigkeit bzw. eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
 (4) Während der Dauer einer Ausbildung gemäß § 148y Abs. 2 Z 1 kann der Versicherungsträger neben dem Übergangsgeld dem Versehrten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 78) leisten, soweit billigerweise anzunehmen ist, daß der Versehrte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
 
 ## § 149
@@ -2630,13 +2689,13 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Hat der Versehrte die Hilfsmittel selbst beschafft oder instand setzen lassen, so gebührt ihm, wenn die Beschaffung oder Instandsetzung erforderlich und zweckmäßig war, der Ersatz in dem Betrag, den der Versicherungsträger hätte aufwenden müssen.
 
 ## § 149d
-<!-- {"label":"§ 149d","id":"NOR40077448","since":"2006-05-10","amended_by":"BGBl. I Nr. 60/2006"} -->
+<!-- {"label":"§ 149d","id":"NOR40088302","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Anspruch auf Betriebsrente und Anfall der Betriebsrente**
 § 149d. (1) Anspruch auf Betriebsrente besteht, wenn
 - 1. die Erwerbsfähigkeit der/des Versehrten durch die Folgen eines Arbeitsunfalls oder einer Berufskrankheit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus um mindestens 20% vermindert ist und
-- 2. die/der Versehrte zum Zeitpunkt des Rentenanfalles nach Abs. 3 noch keine Pension aus eigener Pensionsversicherung nach diesem Bundesgesetz bezieht.
-Die Voraussetzung der Z 2 entfällt, wenn sich der Arbeitsunfall oder die Berufskrankheit in Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung ereignet, sofern nicht aus dem Ertrag dieser Tätigkeit überwiegend der Lebensunterhalt bestritten wird (§ 5 Abs. 1 Z 1), oder der Versicherungsfall in einem Versicherungsverhältnis eintritt, welches erstmals nach dem Anfall einer Pension aus eigener Pensionsversicherung nach diesem Bundesgesetz begründet wurde. Die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20%.
+- 2. die/der Versehrte zum Zeitpunkt des Rentenanfalles nach Abs. 3 noch keine Pension aus dem Versicherungsfall des Alters nach diesem oder einem anderen Bundesgesetz, keinen Ruhegenuss bezieht oder im Falle eines Pensionsanspruchs aus den Versicherungsfällen der geminderten Arbeitsfähigkeit nach dem ASVG oder der Erwerbsunfähigkeit nach dem GSVG oder eines Ruhegenusses wegen Dienstunfähigkeit das Regelpensionsalter noch nicht erreicht hat; bei einem Anspruch auf eine Pension aus dem Versicherungsfall der Erwerbsunfähigkeit nach diesem Bundesgesetz gilt dies unter der Voraussetzung, dass der Pensionsbezug kausal durch den Arbeitsunfall oder die Berufskrankheit herbeigeführt worden und der Pensionsanfall binnen Jahresfrist nach dem Eintritt des Versicherungsfalles gelegen ist.
+Die Voraussetzung der Z 2 entfällt, wenn sich der Arbeitsunfall oder die Berufskrankheit in Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung ereignet, sofern nicht aus dem Ertrag dieser Tätigkeit überwiegend der Lebensunterhalt bestritten wird (§ 5 Abs. 1 Z 1), oder der Versicherungsfall in einem Versicherungsverhältnis eintritt, welches erstmals nach dem Anfall einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit nach diesem Bundesgesetz, aber noch vor Erreichen des Regelpensionsalters begründet wurde. Die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20%.
 (2) Wegen einer Berufskrankheit im Sinne des § 148e Abs. 2 besteht nur dann Anspruch auf Betriebsrente, wenn die dadurch bewirkte Minderung der Erwerbsfähigkeit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus mindestens 50% beträgt; die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 50%.
 (3) Die Betriebsrente fällt ein Jahr nach dem Eintritt des Versicherungsfalles an.
 
@@ -2661,20 +2720,37 @@ ihrer Betriebsrente.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Betriebsrente entsprechend anzuwenden.
 
 ## § 149g
-<!-- {"label":"§ 149g","id":"NOR40066248","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 149g","id":"NOR40088303","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Versehrtengeld aus der Unfallversicherung**
 § 149g. (1) Unter der Voraussetzung, dass nach Ablauf eines Jahres nach Eintritt des Versicherungsfalles ausschließlich aus diesem Versicherungsfall noch eine Minderung der Erwerbsfähigkeit von zumindest 30% zu erwarten ist, hat der Versicherungsträger im Jahr zwischen Eintritt des Versicherungsfalles und Anfall der Betriebsrente, soweit und solange dieses nötig ist, ein Versehrtengeld in nachstehenden Fällen zu gewähren:
 - 1. An Personen, die einen land(forst)wirtschaftlichen Betrieb auf eigene Rechnung und Gefahr führen, sofern der Eintritt des Versicherungsfalles einen nicht durch die Leistungen der Unfallversicherung (§§ 148u, 148v, 148y) kompensierbaren kausalen Einkommensentfall in einem erheblichen Ausmaß zur Folge hat.
 - 2. An andere Versehrte, wenn und solange dieselben keinen Anspruch auf Arbeitsverdienst oder auf Krankengeld aus der gesetzlichen Krankenversicherung haben oder keine Einkünfte aus der die Versicherung begründenden Tätigkeit.
 (2) In den Fällen des Abs. 1 beträgt das Versehrtengeld 8,87 € (Anm. 1) täglich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag. § 149i ist anzuwenden.
-(3) Anstelle eines Versehrtengeldes nach Abs. 1 wird unter der alleinigen Voraussetzung einer nach einem Jahr nach Eintritt des Versicherungsfalles ausschließlich aus diesem Versicherungsfall zu erwartenden Schwerversehrtheit ein Versehrtengeld in Form einer Einmalzahlung gewährt. Dieses Versehrtengeld beträgt 60% der Bemessungsgrundlage nach § 148f Abs. 1.
+(3) Anstelle eines Versehrtengeldes nach Abs. 1 wird unter der alleinigen Voraussetzung einer nach einem Jahr nach Eintritt des Versicherungsfalles ausschließlich aus diesem Versicherungsfall zu erwartenden Schwerversehrtheit ein Versehrtengeld in Form einer Einmalzahlung gewährt. Dieses Versehrtengeld beträgt 60% der Bemessungsgrundlage nach 148f Abs. 1 bzw. 3.
 (4) Auf das Versehrtengeld nach Abs. 1 ist ein noch zur Verfügung stehendes Einkommen im Sinne des § 140 Abs. 3 mit Ausnahme von Unterhaltsansprüchen und eines Einkommens aus der Land- bzw. Forstwirtschaft anzurechnen. Die Anrechnung erfolgt aliquot. In besonders berücksichtigungswürdigen Fällen kann der Versicherungsträger unter Heranziehung der Familien- und Einkommensverhältnisse von einer Anrechnung zur Gänze oder teilweise absehen.
 (5) Das Versehrtengeld fällt mit dem Tag an, ab dem die Minderung der Erwerbsfähigkeit nach Abs. 1 oder 3 vorliegt.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 9,24 €
-gemäß BGBl. II Nr. 446/2005 für 2006: 9,47 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 9,62 €)
+Anm. 1: gemäß BGBl. II Nr. 532/2006 für 2007: 9,62 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 9,78 €
+gemäß BGBl. II Nr. 7/2009 für 2009: 10,11 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 10,26 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 10,38 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 10,66 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 10,96 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 11,22 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 11,41 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 11,55 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 11,64 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 11,83 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 12,07 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 12,29 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 12,47 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 12,69 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 13,43 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 14,73 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 15,41 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 15,83 €)
 
 ## § 149h
 <!-- {"label":"§ 149h","id":"NOR40006234","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2702,10 +2778,10 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 9,62 €)
 § 149k. Kann die Betriebsrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Versicherungsträger die Betriebsrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Betriebsrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 148h Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
 
 ## § 149l
-<!-- {"label":"§ 149l","id":"NOR40066250","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 149l","id":"NOR40088306","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Entschädigung aus mehreren Versicherungsfällen**
-§ 149l. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei einer Berufskrankheit im Sinne des § 148e Abs. 2 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an die Gesamtrente festzustellen. Bei einer verspäteten Feststellung der Gesamtrente sind die bis zur Wirksamkeit der Gesamtrentenbildung ausbezahlten Betriebsrenten als zu Recht erbracht anzusehen. Der Gesamtrente ist die Bemessungsgrundlage nach § 148f Abs. 1 zu Grunde zu legen. Liegt die Leistungshöhe der in die Gesamtrente einzubeziehenden Betriebsrente über der Leistungshöhe der Gesamtrente, so gebührt die Gesamtrente in der Höhe dieser Betriebsrente. Eine abgefundene Betriebsrente ist bei Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zu Grunde gelegten Minderung der Erwerbsfähigkeit entspricht.
+§ 149l. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei einer Berufskrankheit im Sinne des § 148e Abs. 2 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an die Gesamtrente festzustellen. Bei einer verspäteten Feststellung der Gesamtrente sind die bis zur Wirksamkeit der Gesamtrentenbildung ausbezahlten Betriebsrenten als zu Recht erbracht anzusehen. Der Gesamtrente ist die Bemessungsgrundlage nach § 148f Abs. 1 zu Grunde zu legen, es sei denn, dass alle für die Gesamtrentenbildung maßgeblichen Versicherungsfälle eine andere Bemessungsgrundlage als die nach § 148f Abs. 1 aufweisen; diesfalls ist die Bemessungsgrundlage des jüngst in die Gesamtrente einbezogenen Versicherungsfalls heranzuziehen. Liegt die Leistungshöhe der in die Gesamtrente einzubeziehenden Betriebsrente über der Leistungshöhe der Gesamtrente, so gebührt die Gesamtrente in der Höhe dieser Betriebsrente. Eine abgefundene Betriebsrente ist bei Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zu Grunde gelegten Minderung der Erwerbsfähigkeit entspricht.
 (2) Eine Gesamtrente gemäß Abs. 1 ist auch zu bilden, wenn neben einer Betriebsrente ein Anspruch auf eine Versehrtenrente besteht, für die gemäß § 28 ASVG die Sozialversicherungsanstalt der Bauern leistungszuständig ist. Abs. 1 vorletzter Satz ist entsprechend anzuwenden.
 (3) Wird das rentenbegründende Gesamtausmaß der Minderung der Erwerbsfähigkeit für die erstmalige Feststellung einer Dauerrente oder einer Gesamtrente zwar nicht aus Versicherungsfällen nach diesem Bundesgesetz, aber unter Berücksichtigung
 - a) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§ 175 bis 177 ASVG oder
@@ -2728,13 +2804,13 @@ erreicht, sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag ab
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 und 2, insbesondere über das Ausmaß der Leistung, sind in vom Vorstand im Einvernehmen mit der Kontrollversammlung des Versicherungsträgers zu erlassenden Richtlinien zu regeln, die der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales bedürfen. Die Richtlinien haben auf das wirtschaftliche Bedürfnis der Versicherten sowie auf den Grad der Beeinträchtigung von Körperfunktionen, den Grad der Verunstaltung des äußerlichen Erscheinungsbildes des Versicherten sowie den Grad einer unfall- oder berufskrankheitsbedingten seelischen Störung Bedacht zu nehmen. Die Richtlinien sind im Internet zu verlautbaren.
 
 ## § 149n
-<!-- {"label":"§ 149n","id":"NOR40066251","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 149n","id":"NOR40088308","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **4. Unterabschnitt**
 **Leistungen im Falle des Todes des Versicherten**
 **Hilfe wegen durch den Todesfall entstandener besonderer finanzieller Belastungen**
 § 149n. (1) Wurde durch einen Arbeitsunfall oder eine Berufskrankheit der Tod des Versehrten verursacht, gebührt ein Teilersatz der Bestattungskosten aus der Unfallversicherung.
-(2) Der Teilersatz gebührt im Ausmaß des fünfzehnten Teiles der Bemessungsgrundlage. Der Teilersatz wird an den bezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 3 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, verbleibt der Überschuß dem Versicherungsträger.
+(2) Der Teilersatz gebührt im Ausmaß des fünfzehnten Teiles der Bemessungsgrundlage nach § 148f Abs. 1. Der Teilersatz wird an den bezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 3 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, verbleibt der Überschuß dem Versicherungsträger.
 (3) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtungen von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern, den Stiefkindern, den Eltern, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
 (4) In den Fällen des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen weiters einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
 (5) Bei Betriebsfortführung durch die Witwe (den Witwer) oder durch Waisen gilt § 148u mit der Maßgabe, dass ein Teilersatz bis zu zwei Jahre nach dem Todesfall gebührt.
@@ -2790,10 +2866,10 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Die Waisenrente beträgt für jedes einfach verwaiste Kind jährlich 20%, für jedes doppelt verwaiste Kind jährlich 30% der Bemessungsgrundlage.
 
 ## § 149s
-<!-- {"label":"§ 149s","id":"NOR40006244","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 149s","id":"NOR40088310","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Höchstausmaß der Hinterbliebenenrenten**
-§ 149s. Alle Hinterbliebenenrenten dürfen zusammen 80% der Bemessungsgrundlage nicht übersteigen und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen.
+§ 149s. Alle Hinterbliebenenrenten dürfen zusammen 80% der Bemessungsgrundlage nicht übersteigen und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen. Hiebei gilt in Fällen des § 148f Abs. 3, wenn eine Witwen(Witwer)rente beteiligt ist, der höhere, in allen übrigen Fällen der niedrigere Betrag als Bemessungsgrundlage. Eine Witwen(Witwer)rente nach § 149o Abs. 2 und 3 ist nicht zu berücksichtigen.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40006245","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -4601,7 +4677,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 26 Abs. 1a in der Fassung der Z 3 tritt rückwirkend mit Ablauf des 31. März 2003 außer Kraft.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40080827","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 287","id":"NOR40088325","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Schlussbestimmungen zu Art. 75 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 287. (1) Es treten in Kraft:
@@ -4638,7 +4714,7 @@ im Jahr 2026 durch 456 und
 im Jahr 2027 durch 468
 monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die um ein Sechstel erhöhte Zahl dieser Gesamtbeitragsgrundlagen ersetzt wird.
 (6) § 114 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist in der Zeit vom 1. Jänner 2004 bis zum Ablauf des Jahres 2027 so anzuwenden, dass der Prozentsatz von 50 für jedes Kalenderjahr vor dem Jahr 2028 um 2 zu vermindern ist.
-(7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 121, 130, 134a und 255 Abs. 18 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist.
+(7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 121, 130, 134a und 255 Abs. 18 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. Gleiches gilt für Personen, die trotz Vorliegens der Voraussetzungen nach Abs. 9 erster Satz nicht die vorzeitige Alterspension bei langer Versicherungsdauer, sondern die Alterspension in Anspruch nehmen.
 (8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit oder auf vorzeitige Alterspension bei langer Versicherungsdauer oder auf Gleitpension haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
 (8a) Auf Personen, die Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer mit einem Stichtag nach dem 31. Dezember 2003 und vor dem 2. Juni 2004 haben, sind, sofern nicht Abs. 9 anzuwenden ist, die §§ 121 Abs. 3 sowie 122 Abs. 2 und 3 in der am 30. Juni 2004 geltenden Fassung ab 1. Juli 2004 weiterhin anzuwenden. Abs. 11 gilt entsprechend.
 (9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 122, 130, 134 und 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
@@ -4727,7 +4803,7 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
   - – im Jänner oder Februar oder März 2014 der 719. Lebensmonat,
   - – im April oder Mai oder Juni 2014 der 720. Lebensmonat.
 (11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 122 Abs. 2 weggefallen ist, ist die Leistung nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Bei der Ermittlung der Witwen(Witwer)pension nach § 136 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
-(12) Auf männliche Versicherte, die vor dem 1. Juli 1950 geboren sind, und auf weibliche Versicherte, die vor dem 1. Juli 1955 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der §§ 46 Abs. 1, 113, 114, 130 und 134 – so anzuwenden, dass abweichend von § 122 Abs. 1
+(12) Auf männliche Versicherte, die vor dem 1. Jänner 1951 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1956 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der §§ 46 Abs. 1, 113, 114, 130 und 134 – so anzuwenden, dass abweichend von § 122 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei gilt § 110 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
@@ -4735,10 +4811,10 @@ dabei gilt § 110 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherun
 - – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG), die sich nicht mit Ersatzmonaten nach § 227a ASVG oder nach § 228a ASVG decken,
 - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 107 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 116 Abs. 1 Z 3 GSVG).
 § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch
-1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2007 erfüllt sind. Ab 1. Jänner 2008 ist § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2010 erfüllt sind. Ab 1. Jänner 2011 ist § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
-(13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 104 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat. Abweichend von Abs. 12 vorletzter Satz ist § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt.
-(Anm.: Abs. 13b aufgehoben durch BGBl. I Nr. 142/2004)
+(13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 104 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat. Abweichend von Abs. 12 vorletzter Satz ist § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt.
+(13b) Personen, die die Anspruchsvoraussetzungen für eine vorzeitige Alterspension nach Abs. 13a – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 (14) § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,78 Steigerungspunkten ersetzt wird durch
 - 1. 1,96 Steigerungspunkte bei Stichtagen im Kalenderjahr 2004,
 - 2. 1,92 Steigerungspunkte bei Stichtagen im Kalenderjahr 2005,
@@ -4849,7 +4925,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (4) Personen, die nach den §§ 262 Abs. 3 und 277 Abs. 5 am 30. September 2004 von der Krankenversicherung ausgenommen sind, bleiben ab 1. Oktober 2004 nur dann weiterhin ausgenommen, sofern die für den Betrieb maßgebliche Beitragsgrundlage den Betrag von 1 015 € nicht übersteigt. Hiebei ist für die Beurteilung der die Pflichtversicherung auslösenden Bewirtschaftungsverhältnisse jener Sachverhalt maßgeblich, der am 30. Mai 2004 bestanden hat.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40079901","since":"2006-07-19","amended_by":"BGBl. I Nr. 110/2006"} -->
+<!-- {"label":"§ 295","id":"NOR40088327","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 142/2004 (28. Novelle)**
 § 295. (1) Es treten in Kraft:
@@ -4868,15 +4944,13 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (8) § 118b Abs. 1 und 2 in der am 31. Dezember 2004 geltenden Fassung ist weiterhin auf Beiträge anzuwenden, die für Beitragszeiträume vor dem 1. Jänner 2005 entrichtet wurden.
 (9) Abweichend von § 121 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
 (Anm.: Abs. 10 aufgehoben durch VfGH, BGBl. I Nr. 110/2006)
-(11) § 287 Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1955 geboren sind, und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1960 geboren sind, anzuwenden, und zwar wie folgt: Liegt der Tag der Geburt in dem in der linken Spalte genannten Zeitraum, so tritt
+(11) § 287 Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1950 und vor dem 1. Jänner 1955 geboren sind, und auf weibliche Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1960 geboren sind, anzuwenden, und zwar wie folgt: Liegt der Tag der Geburt in dem in der linken Spalte genannten Zeitraum, so tritt
 - 1. bei männlichen Versicherten an die Stelle des 738. Lebensmonates nicht das 60. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
-  - – 1. Juli 1950 bis 31. Dezember 1950 60,5. Lebensjahr;
   - – 1. Jänner 1951 bis 31. Dezember 1951 61. Lebensjahr;
   - – 1. Jänner 1952 bis 31. Dezember 1952 62. Lebensjahr;
   - – 1. Jänner 1953 bis 31. Dezember 1953 63. Lebensjahr;
   - – 1. Jänner 1954 bis 31. Dezember 1954 64. Lebensjahr;
 - 2. bei weiblichen Versicherten an die Stelle des 678. Lebensmonates nicht das 55. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
-  - – 1. Juli 1955 bis 31. Dezember 1955 55,5. Lebensjahr;
   - – 1. Jänner 1956 bis 31. Dezember 1956 56. Lebensjahr;
   - – 1. Jänner 1957 bis 31. Dezember 1957 57. Lebensjahr;
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
@@ -4986,7 +5060,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (3) Personen, die im Jänner 2007 Anspruch auf Ausgleichszulage haben, gebührt keine Einmalzahlung nach § 305. Ergibt sich jedoch auf Grund der Anpassung mit dem Anpassungsfaktor und der Einmalzahlung nach § 305 ein höherer Betrag als auf Grund der Erhöhung der Ausgleichszulagenrichtsätze mit 1. Jänner 2007, so ist der Unterschiedsbetrag als besondere Einmalzahlung auszuzahlen. Auf die besondere Einmalzahlung ist § 305 Abs. 2 anzuwenden.
 
 ## § 307
-<!-- {"label":"§ 307","id":"NOR40088330","since":"2007-06-30","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 307","id":"NOR40105294","since":"2007-07-01","amended_by":"BGBl. I Nr. 33/2009"} -->
 
 **Schlussbestimmungen zu Art. 3 Teil 1 des Bundesgesetzes BGBl. I Nr. 31/2007 (32. Novelle)**
 § 307. (1) Die §§ 78 Abs. 6 bis 8, 148f Abs. 3 Z 2 und 3 sowie vorletzter Satz, 148i Abs. 1 erster und zweiter Satz sowie Abs. 2 bis 5, 148j Abs. 2, 148z Abs. 3 sowie 149d Abs. 1 Z 2 und vorletzter Satz, 149g Abs. 3, 149l Abs. 1 dritter Satz, 149n Abs. 2 und 149s in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 treten mit 1. Juli 2007 in Kraft.
