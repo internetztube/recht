@@ -1,0 +1,531 @@
+---
+title: "Berufskraftfahrer/Berufskraftfahrerin - Ausbildungsordnung"
+short: "Berufskraftfahrer/Berufskraftfahrerin - Ausbildungsordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 190/2007"
+source_id: "20005412"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Berufskraftfahrer/Berufskraftfahrerin - Ausbildungsordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40090463","since":"2007-07-01"} -->
+
+Lehrberuf Berufskraftfahrer/Berufskraftfahrerin
+§ 1. (1) Der Lehrberuf Berufskraftfahrer/Berufskraftfahrerin ist mit einer Lehrzeit von drei Jahren und folgenden Schwerpunkten eingerichtet:
+- 1. Güterbeförderung,
+- 2. Personenbeförderung.
+(2) Der Lehrbetrieb hat neben dem Allgemeinen Teil zumindest einen Schwerpunkt zu vermitteln. Eine Zusatzausbildung in einzelnen Fertigkeiten und Kenntnissen anderer Schwerpunkte ist möglich.
+(3) Die Schwerpunktausbildung ist jedenfalls im Lehrvertrag und im Lehrabschlussprüfungszeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken. Die Schwerpunktausbildung kann auch im Lehrzeugnis und im Lehrbrief vermerkt werden.
+(4) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Berufskraftfahrer bzw. Berufskraftfahrerin) zu bezeichnen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40090464","since":"2007-07-01"} -->
+
+Berufsprofil
+§ 2. Durch die Berufsausbildung im Lehrbetrieb und in der Berufsschule soll der im Lehrberuf Berufskraftfahrer/Berufskraftfahrerin ausgebildete Lehrling allgemeine Kenntnisse in allen Schwerpunkten der Güter- und Personenbeförderung erwerben und befähigt werden, die nachfolgenden Tätigkeiten fachgerecht, selbstständig und eigenverantwortlich auszuführen:
+- 1. Berufskraftfahrer/Berufskraftfahrerin – Schwerpunkt Güterbeförderung:
+  - a) Überprüfen der Kraftfahrzeuge auf Fahrbereitschaft, Betriebssicherheit und Verkehrssicherheit,
+  - b) Warten der Fahrzeuge,
+  - c) systematisches Erkennen und Beurteilen von Störungen an den Fahrzeugen sowie Beheben von einfachen Störungen,
+  - d) sicheres und gewandtes Lenken von Lastkraftwagen, Kraftwagenzügen und Sattelkraftfahrzeugen unter Beachtung der einschlägigen kraftfahrrechtlichen und verkehrsrechtlichen Bestimmungen sowie Anwenden einer verkehrssicheren, wirtschaftlichen, umweltbewussten und rücksichtsvollen Fahrweise, sowie Leistung Erster Hilfe,
+  - e) richtiges Verhalten bei Verkehrsunfällen, sonstigen Zwischenfällen und außergewöhnlichen Situationen, sodass auch Vorkommnisse mit weiteren beteiligten Personen abgedeckt sind,
+  - f) Behandeln der Beförderungsgüter bei der Lagerung und beim Transport,
+  - g) Laden, Stauen und Sichern des Ladegutes,
+  - h) Streckenplanung und Terminplanung,
+  - i) richtiges Abfassen und Weitergeben von Meldungen über Beschädigungen, Verletzungen und andere Vorkommnisse,
+  - j) richtiges Verhalten beim grenzüberschreitenden Güterkraftverkehr einschließlich der Kenntnis der erforderlichen Genehmigungen und der zu leistenden Abgaben,
+  - k) Anwenden der Vorschriften über den Güterverkehr,
+  - l) kundenorientiertes Verhalten und Betreuung von Kunden,
+  - m) rechtzeitiges Erkennen der Auswirkungen von leistungsbeeinflussenden Faktoren.
+- 2. Berufskraftfahrer/Berufskraftfahrerin – Schwerpunkt Personenbeförderung:
+  - a) Überprüfen der Kraftfahrzeuge auf Fahrbereitschaft, Betriebssicherheit und Verkehrssicherheit,
+  - b) Warten der Fahrzeuge,
+  - c) systematisches Erkennen und Beurteilen von Störungen an den Fahrzeugen sowie Beheben von einfachen Störungen,
+  - d) sicheres und gewandtes Lenken von Fahrzeugen zur Personenbeförderung unter Beachtung der einschlägigen kraftfahrrechtlichen und verkehrsrechtlichen Bestimmungen sowie Anwenden einer verkehrssicheren, wirtschaftlichen, umweltbewussten und rücksichtsvollen Fahrweise, sowie Leistung Erster Hilfe,
+  - e) richtiges Verhalten bei Verkehrsunfällen, sonstigen Zwischenfällen und außergewöhnlichen Situationen, sodass auch Vorkommnisse mit Passagieren abgedeckt sind,
+  - f) Befördern der Fahrgäste unter Berücksichtigung der Besonderheit der Beförderung bestimmter Fahrgastgruppen und deren Sicherheit und Komfort,
+  - g) Laden, Stauen und Sichern des Gepäcks,
+  - h) Streckenplanung und Terminplanung,
+  - i) richtiges Abfassen und Weitergeben von Meldungen über Beschädigungen, Verletzungen und andere Vorkommnisse,
+  - j) richtiges Verhalten beim grenzüberschreitenden Personenverkehr einschließlich der Kenntnis der erforderlichen Genehmigungen und der zu leistenden Abgaben,
+  - k) Anwenden der Vorschriften über den Personenverkehr,
+  - l) kundenorientiertes Verhalten und Betreuung von Kunden sowie von Fahrgästen,
+  - m) rechtzeitiges Erkennen der Auswirkungen von leistungsbeeinflussenden Faktoren.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40090465","since":"2007-07-01"} -->
+
+Berufsbild
+§ 3. (1) Für die Ausbildung im Lehrberuf Berufskraftfahrer/Berufskraftfahrerin wird folgender allgemeiner Teil festgelegt. Die angeführten Fertigkeiten und Kenntnisse sind spätestens in dem jeweils angeführten Lehrjahr beginnend derart zu vermitteln, dass der Lehrling zur Ausübung qualifizierter Tätigkeiten im Sinne des Berufsprofils befähigt wird, die insbesondere selbstständiges Planen, Durchführen, Kontrollieren und Optimieren einschließt.
+(2) Für die Details der zu vermittelnden Kenntnisse und Fertigkeiten der Berufsbildpositionen 2, 10, 11, 21, 22, 24, 30, 33, 34 und 35 des allgemeinen Teils wird auf die Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- und Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 und der Richtlinie 91/439/EWG sowie zur Aufhebung der Richtlinie 76/914/EWG, ABl. Nr. L 226 vom 10.9.2003, S.4, in der jeweils gültigen Fassung verwiesen.
+___________________________________________________________________
+Pos. 1. Lehrjahr 2. Lehrjahr 3. Lehrjahr
+_____________________________________________________________________
+1. Kenntnis über die Aufgaben und den –
+organisatorischen Aufbau des Betriebes
+sowie über die betrieblichen
+Arbeitsabläufe
+_____________________________________________________________________
+2. Kenntnis über Marktstellung und Organisation des Betriebes
+(Betriebsbereiche) sowie über das wirtschaftliche Umfeld und
+den Markt (RL 2003/59/EG)
+____________________________________________________________
+3. Handhaben und Instandhalten der berufsbezogenen Werkzeuge,
+Maschinen, Vorrichtungen, Einrichtungen, Arbeitsbehelfe,
+Messgeräte, Prüfgeräte und einfachen Testgeräte
+____________________________________________________________
+4. Kenntnisse der Werkstoffe und Hilfsstoffe, ihrer
+Eigenschaften und Verwendungsmöglichkeiten; Grundkenntnisse
+der Bearbeitungsmöglichkeiten
+____________________________________________________________
+5. Einfache Einfache –
+berufsbezogene berufsbezogene
+Fertigkeiten der Fertigkeiten im
+Metallbearbeitung Weichlöten,
+Hartlöten,
+Gasschmelzschweißen
+und Elektroschweißen
+____________________________________________________________
+6. Grundkenntnisse der Grundkenntnisse des -
+Pneumatik und Aufbaus und der
+Hydraulik Wirkungsweise der
+mechanischen,
+hydraulischen und
+pneumatischen
+Systeme der
+Fahrzeuge
+____________________________________________________________
+7. Grundkenntnisse der Elektrik und -
+Elektronik im Fahrzeug
+____________________________________________________________
+8. Kenntnis der im – –
+Betrieb verwendeten
+Fahrzeuge,
+Fahrzeugteile und
+des Zubehörs
+____________________________________________________________
+9. Kenntnis und Verwenden der einschlägigen -
+Treibstoffe, Schmierstoffe,
+Reinigungsmittel, Schutzmittel,
+Pflegemittel und Frostschutzmittel
+____________________________________________________________
+10. Kenntnis des Aufbaus und der Wirkungsweise –
+der Kraftfahrzeugmotoren und der
+Eigenschaften der kinematischen Kette für
+eine optimierte Nutzung sowie der
+elektrischen Kraftfahrzeuganlagen
+(RL 2003/59/EG)
+____________________________________________________________
+11. Kenntnis des Fahrgestells, der –
+Karosserie, der Lenksysteme, der
+Bremssysteme (Bremsvorgänge) und anderer
+Sicherheitsausstattungen (RL 2003/59/EG)
+____________________________________________________________
+12. Grundkenntnisse der – –
+Fahrzeugwartung
+____________________________________________________________
+13. Einfache Wartungsarbeiten an Fahrzeugen (wie Motor,
+Auspuffanlage, Batterie, Lichtanlage, Filter, Reifen, Felgen,
+Kraftübertragungsanlage, Bremsanlage)
+____________________________________________________________
+14. Einführung in die Erkennen und Beurteilen von Störungen,
+Fehlerfeststellung Beheben von einfachen Störungen
+____________________________________________________________
+15. – Prüfen und Feststellen der
+Fahrbereitschaft, Betriebssicherheit
+und Verkehrssicherheit im Sommerbetrieb
+und im Winterbetrieb
+____________________________________________________________
+16. Ausführen von kaufmännischen Arbeiten für den Transport
+(kaufmännisches Rechnen, Schriftverkehr, Ausfertigen von für
+den Transport erforderlichen Papieren)
+____________________________________________________________
+17. Kenntnis des einschlägigen –
+Zahlungsverkehrs
+____________________________________________________________
+18. – Handhaben der für die jeweilige
+Beförderung erforderlichen Papiere
+____________________________________________________________
+19. Lesen von Straßenkarten, Landkarten und Handhabung von
+Stadtplänen, Kenntnis der wichtigsten Navigations-
+inländischen und ausländischen systemen
+(europäischen) Verkehrswege (stationär oder
+mobil)
+____________________________________________________________
+20. – Strecken- und Terminplanung auch unter
+Berücksichtigung von Alternativrouten
+____________________________________________________________
+21. – Kenntnis der für das Lenken von
+Kraftfahrzeugen erforderlichen
+kraftfahrrechtlichen und
+verkehrsrechtlichen Vorschriften
+(RL 2003/59/EG)
+____________________________________________________________
+22. – – Kenntnis und
+Anwendung einer
+praxis-
+orientierten,
+verkehrssicheren,
+wirtschaftlichen,
+umweltbewussten
+und
+rücksichtsvollen
+Fahrweise
+(RL 2003/59/EG)
+____________________________________________________________
+23. – – An- und
+Abschleppen,
+Rangieren,
+Einfahren in und
+Ausfahren aus
+Parklücken und
+Stellplätzen
+____________________________________________________________
+24. – Kenntnis der Richtiges
+Berufsspezifischen Verhalten bei
+Unfallrisken Verkehrsunfällen,
+sonstigen
+Zwischenfälle und
+außergewöhnlichen
+Situationen im
+Straßenverkehr
+sowie Leistung
+Erster Hilfe
+(RL 2003/59/EG)
+____________________________________________________________
+25. – – Erkennen und
+Beurteilen von im
+Fahrdienst sich
+ankündigenden
+oder auftretenden
+Pannen oder
+Schäden am
+Fahrzeug
+____________________________________________________________
+26. – – Richtiges
+Abfassen und
+Weitergeben von
+Meldungen über
+Beschädigungen,
+Verletzungen und
+andere
+Vorkommmnisse
+____________________________________________________________
+27. – – Richtiges
+Verhalten im
+Umgang mit
+Behörden und
+Kunden
+____________________________________________________________
+28. – – Bedienen des
+Kontrollgerätes;
+Kenntnis des
+Führens des
+Fahrtenbuches
+____________________________________________________________
+29. – Absolvierung von praktischen Stunden
+unter Aufsicht eines Ausbilders/einer
+Ausbilderin in einem Fahrtechnikzentrum
+oder in einem leistungsfähigen
+Simulator
+____________________________________________________________
+30. Kenntnis des kundengerechten Verhaltens und der
+kundengerechten Kommunikation (RL 2003/59/EG)
+____________________________________________________________
+31. Kenntnis der einschlägigen Beschäftigungs- und
+Berufsvorschriften und Beförderungsbedingungen im
+Straßenverkehr
+____________________________________________________________
+32. Berufsspezifische Grundkenntnisse des bürgerlichen Rechts und
+Handelsrechts (unter besonderer Berücksichtigung des
+Schadenersatzrechts und des Dienstnehmerhaftpflichtrechts),
+der Zollvorschriften, des Strafrechts und des
+Verwaltungsstrafrechts sowie der wesentlichen berufsbezogenen
+Vorschriften der Europäischen Union
+____________________________________________________________
+33. Kenntnis und Anwendung von Vorbeugemaßnahmen um der
+Kriminalität und der Schleusung illegaler Einwanderer
+vorzubeugen, auch unter Verwendung von Checklisten
+(RL 2003/59/EG)
+____________________________________________________________
+34. Grundkenntnisse der Ergonomie (RL 2003/59/EG)
+____________________________________________________________
+35. Kenntnis der menschlichen Leistungsfähigkeit und möglicher
+leistungsbeeinflussender Faktoren wie zB Stress, Krankheit,
+Schlaf und Müdigkeit, Medikamente und Suchtmittel sowie der
+daraus entstehenden Fehler und deren Auswirkungen
+(RL 2003/59/EG)
+____________________________________________________________
+36. Die für den Beruf relevanten Maßnahmen und Vorschriften zum
+Schutz der Umwelt: Grundkenntnisse der betrieblichen
+Maßnahmen zum sinnvollen Energieeinsatz im berufsrelevanten
+Arbeitsbereich; Grundkenntnisse der im berufsrelevanten
+Arbeitsbereich anfallenden Reststoffe und über deren
+Trennung, Verwertung sowie über die Entsorgung des Abfalls
+____________________________________________________________
+37. Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutz des
+Lebens und der Gesundheit (insbesondere der gültigen arbeits-
+und sozialrechtlichen Vorschriften)
+____________________________________________________________
+38. Kenntnis der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+____________________________________________________________
+39. Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+____________________________________________________________
+(3) Für die Ausbildung in den Schwerpunkten werden folgende ergänzende Berufsbildpositionen festgelegt. Die angeführten Fertigkeiten und Kenntnisse sind spätestens in dem jeweils angeführten Lehrjahr beginnend derart zu vermitteln, dass der Lehrling zur Ausübung qualifizierter Tätigkeiten im Sinne des Berufsprofils befähigt wird, die insbesondere selbstständiges Planen, Durchführen, Kontrollieren und Optimieren einschließt.
+(4) Für die Details der zu vermittelnden Kenntnisse und Fertigkeiten der Berufsbildpositionen 1, 2, 6 und 10 des Schwerpunktes Güterbeförderung bzw. der Berufsbildpositionen 1, 2, 5 und 9 des Schwerpunktes Personenbeförderung wird auf die Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- und Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 und der Richtlinie 91/439/EWG sowie zur Aufhebung der Richtlinie 76/914/EWG, in der jeweils gültigen Fassung verwiesen.
+- 1. Schwerpunkt Güterbeförderung:
+____________________________________________________________
+Pos. 1. Lehrjahr 2. Lehrjahr 3. Lehrjahr
+____________________________________________________________
+1. – Kenntnis der Behandeln von
+Behandlung von Gütern beim
+Gütern bei der Transport
+Lagerung und (RL 2003/59/EG)
+beim Transport,
+einschließlich
+der einschlägigen
+Warenkunde
+(RL 2003/59/EG)
+____________________________________________________________
+2. Kenntnis der Kenntnis der Laden, Stauen,
+Ladehilfen Ladetechnik und Sichern des
+(RL 2003/59/EG) der Stautechnik Ladegutes, auch
+(RL 2003/59/EG) unter Verwendung
+entsprechender
+Geräte und
+Vorrichtungen
+(wie Kipp-
+einrichtungen,
+Ladebagger,
+Ladebordwand,
+Ladekran)
+(RL 2003/59/EG)
+____________________________________________________________
+3. – – Kenntnis über
+den Transport
+gefährlicher
+Güter auf der
+Straße
+____________________________________________________________
+4. Kenntnisse der wichtigsten Fachausdrücke -
+für die Güterbeförderung
+____________________________________________________________
+5. Kenntnisse der Beförderungsverträge –
+____________________________________________________________
+6. – Kenntnis der für den
+Straßengütertransport wesentlichen
+Bestimmungen des
+Güterbeförderungsrechts (RL 2003/59/EG)
+____________________________________________________________
+7. – Kenntnisse der für den
+Straßengütertransport wesentlichen
+Versicherungen (Transport, Lagerung,
+Fahrzeuge)
+____________________________________________________________
+8. – Kenntnis der für das Lenken von
+Lastkraftwagen, Kraftwagenzügen
+und Sattelkraftfahrzeugen
+erforderlichen kraftfahrtechnischen
+Vorschriften
+____________________________________________________________
+9. – – Lenken von
+Lastkraftwagen
+(auch über 3,5 t
+Gesamtgewicht),
+von
+Kraftwagenzügen
+und Sattelkraft-
+fahrzeugen sowie
+das Ziehen von
+Anhängern unter
+Beachtung der
+einschlägigen
+kraftfahrrecht-
+lichen und ver-
+kehrsrechtlichen
+Bestimmungen
+____________________________________________________________
+10. – – Ladungsschonende
+Fahrweise
+(RL 2003/59/EG)
+____________________________________________________________
+11. – Grundkenntnisse der wichtigsten
+fremdsprachigen Fachausdrücke für die
+Güterbeförderung
+____________________________________________________________
+2. Schwerpunkt Personenbeförderung:
+____________________________________________________________
+Pos. 1. Lehrjahr 2. Lehrjahr 3. Lehrjahr
+____________________________________________________________
+1. Kenntnis über den Umgang mit Fahrgästen -
+auch mit besonderen Fahrgastgruppen wie
+zB Behinderten und Kindern (RL 2003/59/EG)
+____________________________________________________________
+2. – – Verstauen und
+Sichern des
+Gepäcks
+(RL 2003/59/EG)
+____________________________________________________________
+3. Kenntnisse der wichtigsten Fachausdrücke -
+für die Personenbeförderung
+____________________________________________________________
+4. Kenntnisse der Formulare und Verträge für -
+die Personenbeförderung
+____________________________________________________________
+5. – Kenntnis der für die
+Personenbeförderung wesentlichen
+Bestimmungen des
+Personenbeförderungsrechts (unter
+besonderer Berücksichtigung des
+Gelegenheits- und
+Kraftfahrlinienrechtes) (RL 2003/59/EG)
+____________________________________________________________
+6. – Kenntnisse der für die
+Personenbeförderung wesentlichen
+Versicherungen (Personen, Unfall, usw.)
+____________________________________________________________
+7. – Kenntnis der für das Lenken von
+Omnibussen erforderlichen
+kraftfahrtechnischen Vorschriften
+____________________________________________________________
+8. – – Lenken von
+Omnibussen sowie
+das Ziehen von
+Anhängern unter
+Beachtung der
+einschlägigen
+kraftfahrrecht-
+lichen und ver-
+kehrsrechtlichen
+Bestimmungen
+____________________________________________________________
+9. – – Schonende
+Fahrweise zur
+Gewährleistung
+der Sicherheit
+und des Komforts
+der Fahrgäste
+(RL 2003/59/EG)
+____________________________________________________________
+10. – Grundkenntnisse der wichtigsten
+fremdsprachigen Fachausdrücke für die
+Personenbeförderung
+____________________________________________________________
+(5) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40090466","since":"2007-07-01"} -->
+
+§ 4. (1) Dem Lehrling sind die im Berufsbild und im § 5 festgelegten Fertigkeiten und Kenntnisse derart zu vermitteln, dass er
+- 1. spätestens zwei Monate nach Beginn des 3. Lehrjahres zur theoretischen Fahrprüfung zwecks Erwerb des Lernfahrausweises (§ 122a Abs. 1 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der geltenden Fassung),
+- 2. ab den letzten zwei Monaten der Lehrzeit, jedenfalls aber vor der Lehrabschlussprüfung, zur praktischen Fahrprüfung zumindest für die Klassen B und C oder D und
+- 3. nach der erfolgreichen Ablegung der praktischen Fahrprüfung oder dem Erwerb der Lenkberechtigung, jeweils zumindest für die Klassen B und C oder D, zur Lehrabschlussprüfung antreten kann.
+(2) Sofern der Lehrling auf Grund seines Lebensalters den Lernfahrausweis bereits vor Beginn des letzten Lehrjahres erwirbt, kann mit der praktischen Fahrausbildung bereits ab diesem Zeitpunkt begonnen werden. Der Lehrling kann in diesem Fall bereits ab Beginn des letzten Lehrjahres zur praktischen Fahrprüfung für die Klassen B und C oder D antreten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40090467","since":"2007-07-01"} -->
+
+§ 5. Dem Berufskraftfahrerlehrling ist vom Lehrberechtigten im Laufe des 3. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung in Erster Hilfe zu besuchen, sofern diese Unterweisung nicht von der Berufsschule vermittelt oder dort angeboten wird.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40090468","since":"2007-07-01"} -->
+
+§ 6. (1) Die für die theoretische Fahrprüfung (§ 11 Abs. 2 des Führerscheingesetzes, BGBl. I Nr. 120/1997, in der geltenden Fassung) erforderliche Ausbildung und die praktische Fahrgrundausbildung sind im Rahmen eines Ausbildungsverbunds mit einer Fahrschule durchzuführen, sofern der Ausbildungsbetrieb keine Ermächtigung gemäß § 122a Abs. 4 des Kraftfahrgesetzes 1967 besitzt.
+(2) Die praktische Fahrausbildung (Berufsbildpositionen 22, 23 des allgemeinen Teils, Berufsbildposition 9 des Schwerpunktes Güterbeförderung bzw. Berufsbildposition 8 des Schwerpunktes Personenbeförderung) kann zur Gänze oder teilweise im Rahmen eines Ausbildungsverbunds von einer Fahrschule oder von einem anderen hiefür geeigneten Lehrbetrieb durchgeführt werden. Dies ist im Lehrvertrag zu vereinbaren.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40090480","since":"2007-07-01"} -->
+
+Vorbereitung auf die Lehrabschlussprüfung
+gemäß § 23 Abs. 5 lit. a des Berufsausbildungsgesetzes
+§ 18. (1) Ein Kurs zur Vorbereitung auf die Lehrabschlussprüfung gemäß § 23 Abs. 5 lit. a des Berufsausbildungsgesetzes hat zumindest 280 Lehreinheiten zu je 50 Minuten zu umfassen.
+(2) Der Kurs hat sich jedenfalls auf die nachstehenden Gegenstände mit der hiebei angegebenen Mindestanzahl an Lehreinheiten zu erstrecken. In den Gegenständen sind die Fertigkeiten und Kenntnisse der angegebenen Berufsbildpositionen zu vermitteln.
+____________________________________________________________
+Pos. Allgemeine Gegenstände Mindestanzahl
+(Die in Klammer angeführten der
+Berufsbildpositionen beziehen sich auf den Lehreinheiten
+allgemeinen Teil des Berufsbildes.)
+____________________________________________________________
+1. Einfache berufsbezogene Fertigkeiten der 40
+Metallbearbeitung
+(Berufsbildpositionen 3 bis 5)
+____________________________________________________________
+2. Fahrzeugkunde und Fahrzeugwartung 60
+(Berufsbildpositionen 6 bis 15 und 25)
+____________________________________________________________
+3. Kaufmännische Tätigkeit und Administration 50
+(Berufsbildpositionen 16 bis 20 und 26 bis 28)
+____________________________________________________________
+4. Fachrechnen (Maß-, Volums- und 28
+Masseberechnung, Achslast,
+Kraftstoffverbrauch, Hubraum, Leistung und
+Leistungsgewicht, geradlinige und
+kreisförmige Bewegung, gleichförmige und
+ungleichförmige Bewegung, Reibung und
+Reibungskräfte, Kräfte- und Druckverhältnisse
+an Brems- und Hebeanlagen, Steigung und
+Neigung, Bremsweg, Anhalteweg, fachbezogene
+Devisen- und Valutenrechnung)
+____________________________________________________________
+5. Rechtsvorschriften, die für den 36
+Berufskraftfahrer von Bedeutung sind
+(Berufsbildpositionen 21, 31, 37 und 39)
+____________________________________________________________
+6. Unfallverhütung und Gesundheitsschutz 8
+(Berufsbildpositionen 24 und 36)
+____________________________________________________________
+Pos. Gegenstände für den Schwerpunkt Mindestanzahl
+Güterbeförderung der
+(Die in Klammer angeführten Lehreinheiten
+Berufsbildpositionen beziehen sich auf den
+Schwerpunkt Güterbeförderung.)
+____________________________________________________________
+7a. Ladegut und Ladetechnik (einschließlich 20
+Gefahrgut) sowie Fahrdynamik
+(Berufsbildpositionen 1 bis 3 und 10)
+____________________________________________________________
+8a. Kaufmännische Tätigkeit und Administration 10
+(Berufsbildpositionen 3 bis 5 und 7)
+____________________________________________________________
+9a. Rechtsvorschriften, die für den 8
+Berufskraftfahrer von Bedeutung sind
+(Berufsbildpositionen 3, 6 und 8)
+____________________________________________________________
+10a. Fremdsprachige Fachausdrücke für die 20
+Güterbeförderung (Berufsbildposition 11)
+____________________________________________________________
+Pos. Gegenstände für den Schwerpunkt Mindestanzahl
+Personenbeförderung der
+(Die in Klammer angeführten Lehreinheiten
+Berufsbildpositionen beziehen sich auf den
+Schwerpunkt Personenbeförderung.)
+____________________________________________________________
+7b. Umgang mit Fahrgästen auch mit besonderen 10
+Fahrgastgruppen wie Behinderten und Kindern
+und Ladetechnik (Berufsbildpositionen 1, 2
+und 9)
+____________________________________________________________
+8b. Kaufmännische Tätigkeit und Administration 10
+(Berufsbildpositionen 3, 4 und 6)
+____________________________________________________________
+9b. Rechtsvorschriften, die für den 18
+Berufskraftfahrer von Bedeutung sind
+(Berufsbildpositionen 5 bis 7)
+____________________________________________________________
+10b. Fremdsprachige Fachausdrücke für die 20
+Personenbeförderung (Berufsbildposition 10)
+____________________________________________________________
+(3) Voraussetzung zur Aufnahme in den Kurs ist der Nachweis (Zeugnis oder Beschäftigungsbestätigung), dass der Bewerber zumindest eineinhalb Jahre lang Kraftfahrzeuge mit mindestens der Führerscheinklasse B berufsmäßig gelenkt hat. Lenkzeiten im Rahmen des Präsenz- oder Ausbildungs- oder Zivildienstes sind über Antrag einzurechnen.
+(4) Für Kursbesucher, die den Erwerb einschlägiger Kenntnisse und Fertigkeiten der Metallbearbeitung nachweisen, entfällt der Gegenstand Pos. 1 „Einfache berufsbezogene Fertigkeiten der Metallbearbeitung“.
+(5) Wer einen Kurs gemäß Abs. 1 und 2 durchführen will, hat einen diesbezüglichen Antrag an den Bundesminister für Wirtschaft und Arbeit zu stellen und die die Kursveranstaltung betreffenden Unterlagen anzuschließen. Ergibt sich auf Grund der Prüfung, dass durch den Kurs die im Abs. 2 angeführten Kenntnisse und Fertigkeiten im erforderlichen Ausmaß vermittelt werden, so hat der Bundesminister für Wirtschaft und Arbeit dem Antragsteller die Bewilligung zur Durchführung eines solchen Kurses zu erteilen.
+(6) Die von den Wirtschaftskammern und Arbeiterkammern sowie von Bildungseinrichtungen, die von diesen Interessenvertretungen getragen werden, angebotenen Kurse bedürfen keiner Bewilligung gemäß Abs. 5.
+(7) Wenn die Voraussetzungen gemäß Abs. 5 nicht mehr gegeben sind, ist dem Bewilligungsinhaber eine angemessene, höchstens sechswöchige Frist zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so hat der Bundesminister für Wirtschaft und Arbeit die Bewilligung zu widerrufen.
+(8) Andere als die in Abs. 6 genannten Kursanbieter, die mit Stichtag 30. Juni 2007 gemäß der vor dem In-Kraft-Treten dieser Verordnung geltenden Rechtslage Kurse ohne Bewilligung durchführen, haben spätestens bis Ablauf des 30. November 2007 einen Antrag auf Bewilligung zur Fortführung des Kurses an den Bundesminister für Wirtschaft und Arbeit zu stellen.
