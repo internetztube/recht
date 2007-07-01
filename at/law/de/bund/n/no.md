@@ -22,6 +22,11 @@ language_status: "official"
 (2) Den Notaren obliegt auch die Durchführung von Amtshandlungen als Beauftragte des Gerichtes nach besonderen gesetzlichen Vorschriften.
 (3) Soweit der Notar auf Grund gesetzlicher Bestimmungen öffentlich-rechtliche Tätigkeiten ausübt, geschieht dies in Ausübung öffentlicher Gewalt.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40072097","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+
+§ 1a. Sämtliche bei den Amtsgeschäften nach § 1 entsprechend den Bestimmungen dieses Bundesgesetzes von dem Notar oder vor dem Notar gesetzten oder bekräftigten elektronischen Signaturen entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB; § 4 Abs. 2 SigG ist insoweit nicht anzuwenden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40015650","since":"1871-09-14"} -->
 
@@ -140,19 +145,22 @@ language_status: "official"
 (2) Sind in dem Lande, wo sich der Amtssitz des Notars befindet, mehrere Sprachen üblich, so kann dem Notare jederzeit die Befugniß zur Aufnahme von Notariatsurkunden in allen diesen Sprachen von dem Oberlandesgerichte ertheilt werden, wenn er seine Kenntniß dieser Sprachen ausweist. Diese Befugniß kann dem Notare vom Oberlandesgerichte auch wieder entzogen werden, wenn er bei der Aufnahme von Notariatsurkunden solche Fehler begeht, aus welchen seine nicht genügende Kenntniß dieser Sprachen sich ergibt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40015662","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 13","id":"NOR40072125","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 13. (1) Der neuernannte Notar hat vor seiner Angelobung den Entwurf des Siegels, das er bei seinen Amtsgeschäften gebrauchen will, der Notariatskammer zur Genehmigung vorzulegen.
-(2) Das Amtssiegel muß enthalten: das österreichische Wappen, den Vor- und Zunamen des Notars, seine Eigenschaft als öffentlicher Notar, den Namen des Landes und seines Amtssitzes.
+§ 13. (1) Der neuernannte Notar hat der Notariatskammer vor seiner Angelobung den Entwurf des Siegels, das er bei seinen Amtsgeschäften gebrauchen will, zur Genehmigung vorzulegen. Zum Zweck der elektronischen Unterfertigung bei den Amtsgeschäften nach § 1 ist der Notar verpflichtet, sich einer sicheren elektronischen Signatur (§ 2 Z 3 SigG) zu bedienen, die der Errichtung öffentlicher Urkunden vorbehalten ist (elektronische Beurkundungssignatur). Der Notar ist berechtigt, sich bei der Besorgung der Amtsgeschäfte nach § 5 einer sicheren elektronischen Signatur (§ 2 Z 3 SigG) als Notar zu bedienen (elektronische Notarsignatur). Das Verlangen auf Ausstellung der qualifizierten Zertifikate und der Ausweiskarten für die elektronische Beurkundungssignatur und die elektronische Notarsignatur ist gemäß § 8 Abs. 2 SigG bei der zuständigen Notariatskammer einzubringen. Für den Nachweis der Eigenschaft als Notar gilt § 8 Abs. 3 SigG. Der Inhalt der qualifizierten Zertifikate des Notars ist vom Zertifizierungsdiensteanbieter im Internet gesichert abfragbar zu machen. Mit dem Erlöschen des Amtes (§ 19 Abs. 1) oder der Suspension (§§ 32 Abs. 2 lit. c, 158, 180) erlischt auch die Befugnis zur Verwendung der elektronischen Beurkundungssignatur und der elektronischen Notarsignatur. Der Notar hat die Ausweiskarten umgehend der Notariatskammer zurückzustellen und den Widerruf der Zertifikate nach § 9 SigG zu veranlassen.
+(2) Das Amtssiegel muss enthalten: Eine laufende Nummer, das Staatswappen, den Vor- und Familiennamen des Notars, seine Eigenschaft als öffentlicher Notar, den Staatsnamen Republik Österreich, den Namen des Landes und des Amtssitzes. Mit Ausnahme der laufenden Nummer und des Staatswappens muss der Inhalt des Amtssiegels im qualifizierten Zertifikat der elektronischen Beurkundungssignatur nachweisbar sein, welches auch einen Hinweis auf die Tätigkeit des Notars als Urkundsperson zu enthalten hat. Bei Gebrauch der elektronischen Beurkundungssignatur ist das Amtssiegel zusätzlich noch im Unterschriftsvermerk am Schluss des Textes der elektronisch zu unterzeichnenden Urkunde abzubilden (§ 19 Abs. 3 E-GovG). Für die Prüfbarkeit der elektronischen Beurkundungssignatur und die Rückführbarkeit von Ausdrucken gelten § 19 Abs. 3 und § 20 E-GovG, soweit die Rückführung der Ansicht des gesamten Dokuments in eine Form, die die Signaturprüfung zulässt, möglich ist. Die Berufsbezeichnung ist auch in das qualifizierte Zertifikat der elektronischen Notarsignatur aufzunehmen. Die Verwendung eines Pseudonyms gemäß § 5 Abs. 1 Z 3 SigG ist unzulässig.
 (3) Die Notare sind berechtigt, in Ausübung ihres Berufes das Staatswappen zu führen.
+(4) Bei jeder Änderung der Daten im qualifizierten Zertifikat ist dieses zu widerrufen. Die davon betroffenen Ausweiskarten mit der elektronischen Beurkundungssignatur und/oder der elektronischen Notarsignatur sind sodann der Notariatskammer zurückzustellen. Diese hat Ausweiskarten, die mit neuen qualifizierten Zertifikaten versehen sind, auszugeben.
+(5) Die Notariatskammer hat das Erlöschen der Amtstätigkeit oder die Suspension des Notars unverzüglich der Österreichischen Notariatskammer mitzuteilen und den Widerruf der Zertifikate beim Zertifizierungsdiensteanbieter zu veranlassen. In diesen Fällen hat der Zertifizierungsdiensteanbieter die Zertifikate auf Verlangen der Notariatskammer unverzüglich zu widerrufen (§ 9 SigG). Das Erlöschen der Amtstätigkeit oder die Suspension muss aus dem elektronischen Verzeichnis für die Beurkundungs- und Notarsignaturen ersichtlich sein.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40015663","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40072126","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 14. Nach der Genehmigung des Amtssiegels hat der Notar beim Oberlandesgerichtspräsidenten um seine Angelobung anzusuchen. Diesem Ansuchen sind anzuschließen:
-- a) der Nachweis der Genehmigung des Amtssiegels,
-- b) die erforderliche Anzahl von Siegelabdrücken und von Ausfertigungen der Unterschrift des Notars und
-- c) der Nachweis des Abschlusses der Haftpflichtversicherung (§ 30).
+§ 14. (1) Nach Genehmigung des Amtssiegels und Behebung der Ausweiskarten für die elektronische Beurkundungssignatur und die elektronische Notarsignatur bei der Notariatskammer hat der Notar beim Präsidenten des Oberlandesgerichts um seine Angelobung anzusuchen. Diesem Ansuchen sind anzuschließen:
+- 1. der Nachweis der Genehmigung des Amtssiegels,
+- 2. die erforderliche Anzahl von Siegelabdrucken und von Ausfertigungen der händischen Unterschrift des Notars und
+- 3. der Nachweis des Abschlusses der Haftpflichtversicherung (§ 30).
+(2) Nach der Angelobung sind die qualifizierten Zertifikate für die elektronische Beurkundungssignatur und die elektronische Notarsignatur des Notars im elektronischen Verzeichnis für die Beurkundungs- und Notarsignaturen ersichtlich zu machen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40015664","since":"1963-01-01","amended_by":"BGBl. Nr. 139/1962"} -->
@@ -166,9 +174,9 @@ language_status: "official"
 § 16. Nach der Angelobung hat der Oberlandesgerichtspräsident ein Dekret auszufertigen, in dem die Angelobung des Notars und dessen Ermächtigung zum Antritt seines Amtes beurkundet wird. Der Tag der Angelobung ist vom Oberlandesgerichtspräsidenten im Amtsblatt zur “Wiener Zeitung” kundzumachen und der Notariatskammer sowie den unterstellten Gerichtshöfen erster Instanz unter Anschluß je eines Siegelabdruckes und der Unterschrift des Notars mitzuteilen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40015666","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 17","id":"NOR40072127","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 17. (1) Wird der Notar an einen anderen Ort übersetzt, so ist eine neue Angelobung nicht erforderlich. Er hat nur die Genehmigung seines neuen Siegels bei der Notariatskammer seines neuen Amtssitzes zu erwirken.
+§ 17. (1) Wird der Notar an einen anderen Ort übersetzt, so ist eine neue Angelobung nicht erforderlich. Er hat nur die Genehmigung seines neuen Siegels bei der Notariatskammer sowie die Ausstellung einer neuen Ausweiskarte für seine neue elektronische Beurkundungssignatur und erforderlichenfalls auch für seine elektronische Notarsignatur bei dieser Kammer zu erwirken und die bisherigen Ausweiskarten zurückzustellen.
 (2) Der Notar hat unter Einhaltung der Vorschriften des § 14 beim Oberlandesgerichtspräsidenten um die Bestimmung des Tages anzusuchen, an dem er von seinem bisherigen Amt abzutreten und an dem er sein neues Amt anzutreten hat. Der Oberlandesgerichtspräsident hat diese Tage nach § 16 bekanntzumachen. Bei Versetzung in den Sprengel eines anderen Oberlandesgerichtes haben die in Betracht kommenden Oberlandesgerichtspräsidenten das Einvernehmen herzustellen.
 
 ## § 18
@@ -291,14 +299,14 @@ language_status: "official"
 (4) Der Notar hat seine Kanzlei durch ein Amtsschild zu bezeichnen, welches das österreichische Wappen, den Vor- und Zunamen des Notars mit einem Hinweis auf die Eigenschaft als öffentlicher Notar und im Fall einer Notar-Partnerschaft deren Firma zu enthalten hat. Die Namen anderer Personen dürfen auf dem Amtsschild nicht angeführt sein. Es darf aber von der Notariatskammer zugelassene Zusatzbezeichnungen und Bildzeichen enthalten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40015681","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 32","id":"NOR40072133","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 32. (1) Ein neu ernannter Notar darf sein Amt nicht vor Ablegung des vorgeschriebenen Eides ausüben, ein Notar, welcher an eine andere Stelle übersetzt worden ist, nicht früher, als er zur Uebernahme seiner neuen Stelle für berechtigt erklärt ist (§§. 16, 17).
+§ 32. (1) Ein neu ernannter Notar darf sein Amt nicht vor Ablegung des vorgeschriebenen Eides ausüben, ein Notar, welcher an eine andere Stelle übersetzt worden ist, nicht früher, als er zur Uebernahme seiner neuen Stelle für berechtigt erklärt ist (§§. 16, 17).
 (2) Der Notar kann sein Amt mit Wirksamkeit nicht fortsetzen
 - a) in den Fällen des § 19 Abs. 1 lit. b, c, d und f, sobald ihm der Enthebungsbescheid des Bundesministeriums für Justiz zugestellt worden ist,
 - b) im Falle des § 19 Abs. 1 lit. e, sobald sein Amt erloschen ist,
 - c) in den Fällen des § 19 Abs. 1 lit. g sowie im Falle der Suspension oder der Entsetzung vom Amte (§§ 158, 180), sobald die gerichtliche Entscheidung darüber rechtskräftig wird.
-(3) Eine diesen Vorschriften zuwider aufgenommene Notariatsurkunde hat nicht die Kraft einer öffentlichen Urkunde.
+(3) Eine diesen Vorschriften zuwider aufgenommene Notariatsurkunde hat nicht die Kraft einer öffentlichen Urkunde. Eine Verwendung der elektronischen Beurkundungssignatur oder der elektronischen Notarsignatur, die diesen Vorschriften widerspricht, entfaltet nicht die Wirkungen der elektronischen Beurkundungssignatur oder der elektronischen Notarsignatur.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40015682","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -386,17 +394,18 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 § 40. Ein Notar kann in einer bürgerlichen Streitsache, in welcher ihm durch die bestehenden Gesetze die Parteienvertretung gestattet ist, als Proceßbevollmächtigter einer Partei nicht zugelassen werden, wenn in dem Rechtsstreite eine von ihm oder einem Gesellschafter (§§ 22 bis 29) aufgenommene Notariatsurkunde als Beweismittel gebraucht werden soll.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40015690","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 41","id":"NOR40072136","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 41. (1) Der Notar muß sein Amtssiegel unter Sperre verwahren. Geräth ihm dasselbe in Verlust, so muß er sogleich die Anzeige an die Notariatskammer erstatten.
+§ 41. (1) Der Notar muß sein Amtssiegel unter Sperre verwahren. Geräth ihm dasselbe in Verlust, so muß er sogleich die Anzeige an die Notariatskammer erstatten.
 (2) Die Genehmigung des anzuschaffenden neuen Siegels, welches von dem verlorenen unterscheidbar sein muß, hat er auf die im §. 13 bezeichnete Weise zu erwirken.
-(3) Außer diesem Falle findet eine Aenderung des Siegels nur aus wichtigen Gründen über Bewilligung der Notariatskammer statt.
-(4) Die Bestimmung des vorhergehenden Absatzes gilt auch für den Fall, daß ein Notar seine Unterschrift ändern will.
+(3) Außer diesem Falle findet eine Änderung des Siegels nur aus wichtigen Gründen mit Bewilligung der Notariatskammer statt. Gleiches gilt auch für den Fall, dass ein Notar seine händische Unterschrift ändern will.
+(4) In Ansehung der elektronischen Beurkundungssignatur ist der Notar über die Pflichten nach § 21 SigG hinaus verpflichtet, die Ausweiskarte unter Sperre sicher zu verwahren und deren Verlust, Unbrauchbarkeit sowie jegliche Anhaltspunkte für eine Kompromittierung der Signaturerstellungsdaten oder der Signaturerstellungseinheit umgehend der Notariatskammer und dem Präsidenten des Oberlandesgerichts zu melden.
+(5) Sobald der Notar oder die Notariatskammer das Unwirksamwerden einer Ausweiskarte sowie der elektronischen Beurkundungssignatur oder der elektronischen Notarsignatur bekanntgeben, muss dieser Umstand - unter Angabe des Datums für das Unwirksamwerden der Verwendung dieser Signatur - im elektronischen Verzeichnis für die Beurkundungs- und Notarsignaturen ersichtlich sein.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40015691","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 42","id":"NOR40072137","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 42. (1) Wenn ein Notar sein Amtssiegel oder seine Unterschrift ändert, so hat der Oberlandesgerichtspräsident auf Anzeige der Notariatskammer die im § 16 bezeichneten Behörden nach der Vorschrift dieses Paragraphen zu verständigen.
+§. 42. (1) Wenn ein Notar sein Amtssiegel oder seine händische Unterschrift ändert, so hat der Oberlandesgerichtspräsident auf Anzeige der Notariatskammer die im § 16 bezeichneten Behörden nach der Vorschrift dieses Paragraphen zu verständigen.
 (2) Hört die Amtswirksamkeit eines Notars gänzlich auf, wird er versetzt oder wird ihm eine Aenderung des Amtssiegels gestattet, so ist das bisher gebrauchte Amtssiegel, und wenn das in Verlust gerathene Siegel wieder gefunden wird, dieses an das Notariatsarchiv abzuliefern, durch einen Einschnitt, der das Erkennen nicht hindert, unbrauchbar zu machen und in diesem Zustande aufzubewahren.
 
 ## § 43
@@ -425,30 +434,31 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 § 46. Inwieferne den Vorschriften der §§. 44 und 45 zuwiderlaufende Mängel einer Notariatsurkunde deren Glaubwürdigkeit ganz oder in einzelnen Theilen schwächen oder aufheben, bleibt in vorkommenden Fällen der Beurtheilung des Gerichtes überlassen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40015696","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 47","id":"NOR40072142","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 47. (1) Die Notariatsurkunde muß mit Seitenzahlen, und wenn sie der Eintragung in das Geschäftsregister unterliegt, mit der Geschäftszahl versehen sein.
-(2) Der Notar hat die Urkunde am Schluß zu unterzeichnen. Seiner Unterschrift sind ein Hinweis auf seine Eigenschaft als öffentlicher Notar beizufügen und sein Amtssiegel beizudrücken.
-(3) Die Betheiligten und die etwa zugezogenen Zeugen haben, soferne sie nach den Bestimmungen dieses Gesetzes zur Unterzeichnung berufen sind, am Schlusse zu unterzeichnen.
+§ 47. (1) Die Notariatsurkunde muß mit Seitenzahlen, und wenn sie der Eintragung in das Geschäftsregister unterliegt, mit der Geschäftszahl versehen sein.
+(2) Der Notar hat die Papierurkunde am Schluss mit einem Hinweis auf seine Eigenschaft als öffentlicher Notar zu unterzeichnen und sein Amtssiegel beizufügen. Die Beteiligten und die etwa zugezogenen Zeugen haben, sofern sie nach den Bestimmungen dieses Gesetzes zur Unterzeichnung berufen sind, am Schluss händisch zu unterzeichnen. Am Schluss der Urkunde sind der Name des Notars samt Hinweis auf seine Eigenschaft als öffentlicher Notar und die Namen der Beteiligten samt Hinweis auf deren Eigenschaft als Unterzeichnende anzuführen (Unterschriftsvermerk).
+(3) Nach Beifügung des Unterschriftsvermerks am Schluss einer elektronischen Urkunde haben die Beteiligten und die etwa zugezogenen Zeugen, sofern sie nach den Bestimmungen dieses Gesetzes zur Unterfertigung berufen sind, die elektronisch errichtete Urkunde vor der Unterfertigung durch den Notar elektronisch zu unterzeichnen. Als letzter hat der Notar die Notariatsurkunde mit seiner elektronischen Beurkundungssignatur zu unterzeichnen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40015697","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 48","id":"NOR40072145","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 48. (1) Besteht eine Notariatsurkunde aus mehreren Bogen, so sind dieselben mit einer Schnur zu heften, welche am Ende der Urkunde mit dem Amtssiegel des Notars befestigt wird.
-(2) Auf gleiche Weise sind, wenn thunlich, Vollmachten oder andere Beilagen mit der Urkunde zu verbinden. Eignen sich derlei Beilagen nicht zur Anheftung, so sind dieselben mit dem Beilagenzeichen und mit der Geschäftszahl der Notariatsurkunde zu versehen.
+§ 48. (1) Besteht eine nicht elektronisch errichtete Notariatsurkunde aus mehreren Bogen, so sind dieselben mit einer Schnur zu heften, welche am Ende der Urkunde mit dem Amtssiegel des Notars befestigt wird. Gleiches gilt für Beilagen, deren Inhalt von den Parteien zum Bestandteil ihrer Erklärungen in der Notariatsurkunde gemacht wird oder deren Beiheftung gesetzlich angeordnet ist.
+(2) Auf gleiche Weise sind, wenn thunlich, Vollmachten oder andere Beilagen mit der Urkunde zu verbinden. Eignen sich derlei Beilagen nicht zur Anheftung oder haben die Parteien darauf verzichtet, so sind dieselben mit dem Beilagenzeichen und der Geschäftszahl der Notariatsurkunde zu versehen und gemeinsam mit dieser aufzubewahren.
+(3) Elektronische Beilagen, deren Inhalt von den Parteien zum Bestandteil ihrer Erklärungen in der elektronisch errichteten Notariatsurkunde gemacht werden sollen, sind von den Beteiligten sowie den etwa zugezogenen Zeugen, sofern diese nach den Bestimmungen dieses Gesetzes zur Unterfertigung berufen sind, und sodann vom Notar mit dieser gemeinsam wie eine Notariatsurkunde elektronisch zu unterzeichnen (§ 47 Abs. 3) oder der bereits errichteten Notariatsurkunde beizufügen, indem sie mit dieser gemeinsam elektronisch unterzeichnet werden. Andere elektronische Beilagen sind gemeinsam mit der Notariatsurkunde aufzubewahren.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40045496","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 49","id":"NOR40072146","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 49. (1) In der Regel werden die Notariatsurkunden in Urschrift, und zwar von demjenigen Notare aufbewahrt, der sie aufgenommen hat. Statt der Urschriften erhalten die Parteien Ausfertigungen.
-(2) Die Fälle, in welchen die Herausgabe der Urschrift einer Notariatsurkunde stattfindet, sind in diesem Gesetze bestimmt.
+§. 49. (1) In der Regel werden die nicht elektronisch errichteten Notariatsurkunden in Urschrift, und zwar von demjenigen Notare aufbewahrt, der sie aufgenommen hat. Statt der Urschriften erhalten die Parteien Ausfertigungen. Bei elektronisch errichteten Notariatsurkunden sind den Parteien beglaubigte Ausdrucke auszufolgen.
+(2) Die Fälle, in welchen die Herausgabe der Urschrift der nicht elektronisch errichteten Notariatsurkunde stattfindet, sind in diesem Gesetz bestimmt. Außer den in diesem Gesetz angeführten Fällen darf ein Zugriff auf die vom Notar nach § 110 Abs. 3 im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichernden Urkunden nur über gerichtlichen Auftrag dem Gericht oder über Auftrag der Notariatskammer dieser ermöglicht werden.
 (3) Die Verpflichtung zur Aufbewahrung von Unterlagen nach § 36b Abs. 4 endet frühestens nach fünf Jahren von dem Zeitpunkt an gerechnet, an dem das Auftragsverhältnis mit der Partei beendet worden ist.
 (4) Belege und Aufzeichnungen über eines der in § 36a Abs. 1 Z 1 und 2 angeführten Geschäfte sind mindestens fünf Jahre ab Abschluss des betreffenden Geschäfts aufzubewahren.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40015699","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 50","id":"NOR40072147","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 50. (1) Außer den in diesem Gesetze angeführten besonderen Fällen darf ein Notar die Urschrift einer Notariatsurkunde nur über gerichtlichen Auftrag dem Gericht oder über Auftrag der Notariatskammer dieser ausfolgen.
+§ 50. (1) Außer den in diesem Gesetze angeführten besonderen Fällen darf ein Notar die Urschrift einer nicht elektronisch errichteten Notariatsurkunde nur über gerichtlichen Auftrag dem Gericht oder über Auftrag der Notariatskammer dieser ausfolgen.
 (2) In einem solchen Falle hat der Notar seinen Acten am Platze der Urschrift eine stämpelfreie beglaubigte Abschrift, die auch gerichtlich oder von der Notariatskammer zu beglaubigen ist, einzulegen und nach Zurücklangen der Urschrift mit dieser aufzubewahren.
 (3) Die Anfertigung dieser Abschrift hat nach eben jenen Bestimmungen zu geschehen, welche für Ausfertigungen in diesem Gesetze gegeben sind. (§§. 98, 99.)
 (4) Bis zum Zurücklangen der Urschrift kann der Notar, wofern das Gericht oder die Kammer es nicht untersagt hat, von dieser Abschrift Ausfertigungen ertheilen; doch ist er verpflichtet, die Ertheilung solcher Ausfertigungen sowohl auf der in seinen Acten befindlichen Abschrift, als auch auf der Urschrift, sobald diese zurückgelangt ist, anzumerken.
@@ -476,16 +486,16 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 § 53. Wollen die Parteien in den Notariatsact dunkle oder zweideutige Bestimmungen aufnehmen, welche leicht Anlaß zu einem Rechtsstreite geben könnten, oder welche von keiner rechtlichen Wirkung wären, oder ist mit Grund zu besorgen, daß eine Bestimmung die Uebervortheilung eines der Contrahenten bezwecke, so hat der Notar den Parteien diese Bedenken vorzutragen und sie angemessen zu belehren. Bestehen die Parteien dessen ungeachtet auf solchen Bestimmungen, so hat er zwar den Act aufzunehmen, in demselben aber die von ihm gemachte Vorstellung ausdrücklich anzuführen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40072149","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 54","id":"NOR40072150","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 54. (1) Wollen die an einer Urkunde Beteiligten oder einige derselben unter sich eine bereits errichtete Privaturkunde notariell bekräftigen oder will ein aus der Urkunde Verpflichteter seine Verpflichtung notariell bekräftigen, so ist hierüber ein Notariatsakt aufzunehmen.
 (2) Die Privaturkunde muß dem Notare vorgelegt, von ihm nach Vorschrift der §§. 34, 36, 52 und 53 geprüft, und wenn der Aufnahme des Actes kein Hinderniß entgegensteht, von ihm und den etwa zuzuziehenden Actszeugen (§. 56) unterzeichnet werden.
 (3) Die Urkunde ist sohin dem nach den allgemeinen Vorschriften aufzunehmenden Notariatsacte beizuheften und bildet mit ihrem Inhalte einen ergänzenden Bestandtheil desselben.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40045497","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 55","id":"NOR40072151","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 55. (1) Sofern der Notar die Partei nicht persönlich und dem Namen nach selbst kennt, ist ihm ihre Identität zu bestätigen
+§ 55. (1) Sofern der Notar die Partei nicht persönlich und dem Namen nach selbst kennt, ist ihm ihre Identität zu bestätigen
 - 1. durch einen amtlichen Lichtbildausweis (§ 36b Abs. 2 zweiter Satz),
 - 2. durch zwei ihm persönlich und dem Namen nach bekannte oder durch amtlichen Lichtbildausweis (§ 36b Abs. 2 zweiter Satz) ausgewiesene Zeugen,
 - 3. durch einen solcherart bekannten oder ausgewiesenen Zeugen und eine von der Partei vorgewiesene andere Urkunde als einen amtlichen Lichtbildausweis, deren Besitz für die Annahme der Identität des Vorweisenden mit demjenigen, für den die Urkunde bestimmt ist, spricht, sofern sich gegen diese Annahme keine Bedenken ergeben, oder
@@ -495,6 +505,7 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 - 2. am Akt beteiligt oder darin begünstigt oder
 - 3. ihrer Körper- oder Geistesbeschaffenheit nach unvermögend sind, ein Zeugnis abzulegen.
 (3) Soll der Notar das Geburtsdatum beurkunden, so ist dieses, sofern es ihm nicht persönlich bekannt ist, auf eine der im Abs. 1 Z 1, 2 oder 4 angeführten Arten oder durch Vorlage einer der in Z 3 genannten, das Geburtsdatum enthaltenden Urkunden zu bestätigen.
+(4) Die elektronischen Abbilder der Identitätsnachweise der Parteien, notwendigen Zeugen, Dolmetscher und Vertrauenspersonen können vom Notar automationsunterstützt gespeichert werden.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40015705","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -540,17 +551,17 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 (4) Ueber das Verständniß der Zeichensprache von Seite des Tauben muß sich der Notar durch Versuche, welche sich nicht auf den Gegenstand des Actes beziehen, gehörig überzeugen. Daß dieß geschehen, muß in dem Acte ausdrücklich angeführt werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40015710","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 61","id":"NOR40072153","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 61. (1) Ist ein Notariatsact mit einem Stummen oder Taubstummen aufzunehmen, welcher des Lesens und Schreibens kundig ist, so muß er den Notariatsact selbst lesen und eigenhändig darauf schreiben, daß er denselben gelesen und seinem Willen entsprechend gefunden habe.
+§. 61. (1) Ist ein Notariatsact mit einem Stummen oder Taubstummen aufzunehmen, welcher des Lesens und Schreibens kundig ist, so muß er den Notariatsact selbst lesen und eigenhändig darauf schreiben, daß er denselben gelesen und seinem Willen entsprechend gefunden habe. Im Falle eines elektronisch errichteten Notariatsaktes muss er diese Bestätigung eigenhändig auf einen Papierausdruck dieses Notariatsaktes schreiben. Ein elektronisches Abbild dieses Papierausdrucks ist sodann dem Notariatsakt als Beilage beizufügen und mit diesem unter der Geschäftszahl des Notariatsakts im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichern.
 (2) Ist er des Lesens oder Schreibens nicht kundig, so müssen zwei seiner Zeichensprache kundige Personen seines Vertrauens beigezogen werden.
 (3) Die Vorschriften des §. 60, Absatz 3 und 4, finden auch in diesem Falle Anwendung.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40015711","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 62","id":"NOR40072155","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 62. (1) Ein Notariatsakt darf in einer fremden Sprache nur dann aufgenommen werden, wenn die Parteien es ausdrücklich verlangen und wenn der Notar oder sein Substitut, der den Akt aufnimmt, als allgemein beeideter und gerichtlich zertifizierter Dolmetscher in der betreffenden Sprache bestellt ist oder die Diplomprüfung für Dolmetscher oder die Fachprüfung für Übersetzer bestanden hat. Daß dies der Fall ist, muß im Akt ausdrücklich angeführt werden.
-(2) In einem solchen Falle hat der Notar oder sein Substitut, nachdem er die Willensmeinung der Parteien erforscht hat, den Act in der fremden Sprache aufzunehmen und demselben eine vollständige Uebersetzung in einer der Landessprachen seines Sprengels beizuheften.
+(2) In einem solchen Falle hat der Notar oder sein Substitut, nachdem er die Willensmeinung der Parteien erforscht hat, den Act in der fremden Sprache aufzunehmen und demselben eine vollständige Uebersetzung in einer der Landessprachen seines Sprengels beizuheften oder in elektronischer Form beizufügen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40015712","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
@@ -576,45 +587,42 @@ Hegt der Notar Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er G
 § 66. Ein Notariatsact, welcher mit Außerachtlassung der in den §§. 54 bis 65 gebotenen Förmlichkeiten und Vorsichten aufgenommen worden ist, hat nicht die Kraft einer öffentlichen Urkunde.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40015716","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 67","id":"NOR40072158","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 67. (1) Wenn ein Notariatsact über einen Erbvertrag oder über eine andere letztwillige Anordnung aufgenommen wird, so müssen auch die besonderen Vorschriften des allgemeinen bürgerlichen Gesetzbuches, welche die Giltigkeit einer solchen Anordnung bedingen, beobachtet werden.
+§ 67. (1) Wenn ein Notariatsact über einen Erbvertrag oder über eine andere letztwillige Anordnung aufgenommen wird, so müssen auch die besonderen Vorschriften des allgemeinen bürgerlichen Gesetzbuches, welche die Giltigkeit einer solchen Anordnung bedingen, beobachtet werden. Dieser Notariatsakt kann nicht in elektronischer Form errichtet werden.
 (2) Der Notar und die zugezogenen Actszeugen können, wenn sie die Eignung dazu besitzen, auch Zeugen des letzten Willens sein, und es entfällt die Nothwendigkeit der Zuziehung eines dritten Zeugen, wenn im Falle der Zuziehung zweier Notare beide die gesetzliche Eignung als Zeugen des letzten Willens besitzen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40045522","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 68","id":"NOR40072159","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 68. (1) Jeder Notariatsact muß bei Verlust der Kraft einer öffentlichen Urkunde enthalten:
+§ 68. (1) Jeder Notariatsact muß bei Verlust der Kraft einer öffentlichen Urkunde enthalten:
 - a) den Ort, dann Jahr, Monat und Tag der stattgehabten Verhandlung;
 - b) den Vor- und Familiennamen, sowie den Amtssitz des Notars, und falls ein zweiter Notar zugegen war (§. 56, zweiter Absatz), auch des letzteren;
 - c) den Vor- und Familiennamen der Parteien und der etwa beigezogenen Acts- und Identitätszeugen, Vertrauenspersonen und Dolmetsche;
 (Anm.: lit. d aufgehoben durch dRGBl. I S 87/1942)
 - e) den Inhalt des Geschäftes unter Hinweis auf die allfälligen Vollmachten oder andere Beilagen, sofern diese nicht angeheftet sind (§ 48 Abs. 2);
 - f) am Schlusse die Anführung, daß der Act den Parteien vorgelesen worden, oder die Bezeichnung derjenigen Förmlichkeiten, durch welche nach den Bestimmungen dieses Gesetzes die Vorlesung ersetzt wurde und die Anführung der Genehmigung des Actes durch die Parteien;
-- g) die Unterschrift der Parteien, sowie, wenn die Zuziehung von Zeugen, Vertrauenspersonen oder Dolmetschen nach den Bestimmungen dieses Gesetzes nothwendig ist, auch die Unterschrift dieser Personen.
-Identitätszeugen können ihre Unterschriften entweder am
-Schlusse der Urkunde oder nach der Anführung über die Bestätigung der Identität beisetzen.
-Kann eine Partei oder ein Zeuge nicht schreiben, so müssen
-sie ihr Handzeichen beifügen, und es muß im ersten Falle der Name der Partei von einem Zeugen oder dem zweiten Notare, im zweiten Falle der Name des schreibunkundigen Zeugen von dem zweiten Zeugen beigesetzt werden.
-Kann eine Partei auch ein Handzeichen nicht beifügen, so muß
-das entgegenstehende Hinderniß ausdrücklich angeführt und von den Actszeugen besonders bestätigt werden.
-- h) Die Unterschrift des Notars unter Beidrückung seines Amtssiegels, und im Falle des zweiten Absatzes des §. 56 beider Notare.
-(2) Der Notar hat außerdem im Akt die Anschrift der Parteien, Akts- und Identitätszeugen, Vertrauenspersonen und Dolmetscher nach Angabe oder eigener Kenntnis anzuführen und ferner anzugeben, ob er diese Personen kennt oder auf welche Art ihm ihre Identität bestätigt worden ist. Wird im Notariatsakt auch das Geburtsdatum der Partei beurkundet, so hat der Notar anzugeben, ob ihm dieses bekannt oder auf welche Art es ihm bestätigt worden ist. Ein Verstoß gegen diese Bestimmungen benimmt jedoch dem Akt nicht die Eigenschaft einer öffentlichen Urkunde.
+- g) die Unterschrift der Parteien sowie, wenn die Zuziehung von Zeugen, Vertrauenspersonen oder Dolmetschern nach den Bestimmungen dieses Gesetzes notwendig ist, auch von diesen Personen. Identitätszeugen können ihre Unterschriften entweder am Schluss der Urkunde oder nach der Anführung über die Bestätigung der Identität beisetzen.
+Wird der Notariatsakt auf Papier errichtet, so sind alle notwendigen Unterschriften auf Papier beizusetzen (§ 47 Abs. 2), wird der Notariatsakt elektronisch errichtet, so sind alle notwendigen Unterschriften in elektronischer Form beizufügen (§ 47 Abs. 3). Der Notariatsakt kann nur dann elektronisch errichtet werden, wenn alle Personen, die ihn zu unterfertigen haben, elektronische Signaturen (§ 2 Z 1 SigG) verwenden.
+Kann eine Partei oder ein Zeuge nicht schreiben, so müssen sie bei der Fertigung auf Papier ihr Handzeichen beifügen und es muss im ersten Falle der Name der Partei von einem Zeugen oder dem zweiten Notar, im zweiten Falle der Name des schreibunkundigen Zeugen von dem zweiten Zeugen beigesetzt werden.
+Kann eine Partei auch ein Handzeichen nicht beifügen, so muss das entgegenstehende Hindernis ausdrücklich angeführt und von den Aktszeugen besonders bestätigt werden.
+- h) wird der Notariatsakt auf Papier errichtet, die Unterschrift des Notars auf Papier unter Beidrückung seines Amtssiegels (§ 47 Abs. 2); wird der Notariatsakt elektronisch errichtet, die elektronische Beurkundungssignatur des Notars (§ 47 Abs. 3), nachdem alle anderen Unterschriften bereits beigesetzt worden sind; im Fall des § 56 Abs. 2 die Amtsunterschriften beziehungsweise die elektronischen Beurkundungssignaturen beider Notare.
+(2) Der Notar hat außerdem im Akt die Anschrift der Parteien, Akts- und Identitätszeugen, Vertrauenspersonen und Dolmetscher nach Angabe oder eigener Kenntnis anzuführen und ferner anzugeben, ob er diese Personen kennt oder auf welche Art ihm ihre Identität bestätigt worden ist. Wird im Notariatsakt auch das Geburtsdatum der Partei beurkundet, so hat der Notar anzugeben, ob ihm dieses bekannt oder auf welche Art es ihm bestätigt worden ist. Gegebenenfalls ist im Akt ferner anzuführen, dass er in elektronischer Form errichtet wird. Ein Verstoß gegen diese Bestimmungen benimmt jedoch dem Akt nicht die Eigenschaft einer öffentlichen Urkunde.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40015718","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 69","id":"NOR40072160","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 69. (1) Vollmachten, die zur Errichtung eines Notariatsaktes dienen, müssen entweder öffentliche Urkunden oder solche Privaturkunden sein, auf denen die Unterschrift des Vollmachtgebers gerichtlich, notariell oder von einer österreichischen Vertretungsbehörde im Ausland beglaubigt ist; die Vollmachten bedürfen, sofern sie im Ausland errichtet wurden, keiner weiteren Beglaubigung. Vorschriften, die für die Verwendung von Urkunden vor Behörden etwas anderes bestimmen, bleiben unberührt.
 (1a) Eine Vollmacht nach Abs. 1 genügt auch zum Abschluß aller Rechtsgeschäfte und zur Abgabe aller Rechtserklärungen, die zur ihrer Gültigkeit des Notariatsaktes bedürfen, wenn in ihr sowohl der rechtsgeschäftliche Vorgang einzeln oder, sofern nicht nach anderen Vorschriften eine auf das einzelne Geschäft ausgestellte Vollmacht notwendig ist, zumindest der Gattung nach angeführt ist.
-(2) Die Vollmachten müssen dem Notar in Urschrift oder in einer von ihm beglaubigten Abschrift vorliegen. Der Notar hat die ihm vorgelegten Vollmachtsurkunden oder davon angefertigte, von ihm beglaubigte Abschriften dem Notariatsakt anzuschließen.
+(2) Die auf Papier oder elektronisch errichteten Vollmachten müssen dem Notar im Original oder in einer von ihm beglaubigten Abschrift vorliegen. Der Notar hat die ihm vorgelegten Vollmachtsurkunden oder davon angefertigte, von ihm beglaubigte Abschriften oder Ausdrucke dem auf Papier errichteten Notariatsakt anzuschließen beziehungsweise dem elektronisch errichteten Notariatsakt beizufügen und im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichern. Ist die Vollmachtsurkunde bereits in diesem Urkundenarchiv gespeichert, so kann die Beifügung durch einen Hinweis auf die bereits vorgenommene Speicherung erfolgen.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40015719","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 69a","id":"NOR40072161","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 69a. (1) Liegt dem Notar eine schriftliche Vollmacht in Urschrift, Abschrift oder Kopie vor, jedoch nicht in der im § 69 Abs. 1 vorgeschriebenen Form, so kann dennoch ein Notariatsakt errichtet werden.
 (2) Ein auf diese Art errichteter Notariatsakt erlangt erst dann die Kraft einer öffentlichen Urkunde, wenn die Vollmacht in der vorgeschriebenen Form dem Notar vorliegt, und nur dann, wenn dies innerhalb von 30 Tagen nach Errichtung des Notariatsakts geschieht. Wenn alle Parteien zustimmen, kann auch eine längere, höchstens jedoch sechsmonatige Frist in den Notariatsakt aufgenommen werden. Daß alle Parteien zugestimmt haben, muß im Notariatsakt ausdrücklich angeführt werden.
 (3) Die Beglaubigung der Unterschrift des Vollmachtgebers auf der nachträglich vorgelegten Vollmacht kann auch nach Errichtung des Notariatsakts vorgenommen worden sein.
-(4) Sobald die Vollmacht in der vorgeschriebenen Form einlangt, ist sie oder eine beglaubigte Abschrift nach § 69 Abs. 2 mit der Urkunde unter Anführung des Tages ihres Einlangens als Beilage zu verbinden. Davor ist der Notar nicht berechtigt, Ausfertigungen oder beglaubigte Abschriften von der Urschrift des Notariatsakts herauszugeben. Abgabenrechtliche Bestimmungen werden dadurch nicht berührt.
+(4) Sobald die Vollmacht in der vorgeschriebenen Form einlangt, ist sie oder eine beglaubigte Abschrift nach § 69 Abs. 2 mit der Urkunde unter Anführung des Tages ihres Einlangens als Beilage zu verbinden. Davor ist der Notar nicht berechtigt, Ausfertigungen oder beglaubigte Abschriften von der Urschrift des Notariatsakts herauszugeben oder den Zugang zum Notariatsakt im Urkundenarchiv des österreichischen Notariats nach § 140e zu ermöglichen. Abgabenrechtliche Bestimmungen werden dadurch nicht berührt.
 (5) Der Notar hat die Parteien bei Errichtung des Notariatsakts auf das Nichtvorliegen einer ordnungsgemäßen Vollmacht hinzuweisen, sie über die damit verbundenen Rechtsfolgen zu belehren und dies im Akt ausdrücklich anzuführen.
 
 ## § 70
@@ -657,19 +665,19 @@ das entgegenstehende Hinderniß ausdrücklich angeführt und von den Actszeugen 
 (4) Gleiches gilt, wenn dem Notar eine beglaubigte Abschrift eines in Form der §§ 70 bis 73 oder eines Notariatsakts errichteten Widerrufs übermittelt wird.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40015726","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 76","id":"NOR40072186","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **III. Abschnitt.**
-Beurkundung von Thatsachen und Erklärungen.
-§. 76. (1) Die Notare sind berufen, gemäß den Bestimmungen dieses Abschnittes, Beurkundungen zu ertheilen:
-- a) über die Uebereinstimmung von Abschriften mit Urkunden (Vidimirung);
+**Beurkundung von Thatsachen und Erklärungen.**
+§ 76. (1) Die Notare sind berufen, gemäß den Bestimmungen dieses Abschnittes, Beurkundungen zu ertheilen:
+- a) über die Übereinstimmung von Papierabschriften (Papierkopien) mit Papierurkunden, über die Übereinstimmung von Papierausdrucken mit elektronischen Urkunden und über die Übereinstimmung von elektronischen Abschriften (elektronischen Abbildern, elektronischen Kopien) mit Papierurkunden (Vidimierung);
 - b) über die Richtigkeit von Uebersetzungen;
 - c) über die Echtheit von Unterschriften (Legalisierung) sowie über die Echtheit der Schrift;
 - d) über den Zeitpunct der Vorweisung von Urkunden;
 - e) über das Leben von Personen;
 - f) über Bekanntmachung von Erklärungen sowie über die Zustellung von Urkunden;
 - g) über Beratungen und Beschlüsse;
-- h) über Proteste von Wechseln und kaufmännischen Papieren;
+- h) über Proteste von Wechseln und unternehmerischen Wertpapieren;
 - i) über andere thatsächliche Vorgänge;
 - j) über Eintragungen in öffentlichen Büchern und solchen Registern;
 - k) über Tatsachen, die sich aus öffentlichen oder öffentlich beglaubigten Urkunden oder aus Akten von Gerichten und Verwaltungsbehörden ergeben;
@@ -677,73 +685,80 @@ Beurkundung von Thatsachen und Erklärungen.
 (2) Die Beweiskraft öffentlicher Urkunden kommt diesen Beurkundungen dann zu, wenn dieselben mit Beobachtung der für die Ertheilung jeder derselben in den folgenden §§. 77-90 gegebenen Vorschriften aufgenommen und ertheilt worden sind.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40015727","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 77","id":"NOR40072187","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 a) Vidimirung von Abschriften.
-§ 77. (1) Zur Beglaubigung der Übereinstimmung einer Abschrift oder sonstigen Kopie mit einer Urkunde ist der Notar berufen, wenn er diese Urkunde eindeutig lesen kann. Zur Beglaubigung der Übereinstimmung einer auf fotomechanischem oder ähnlichem Weg hergestellten Kopie einer Urkunde, eines Planes, eines Bildes und dergleichen genügt es, wenn die Kopie unter der Aufsicht des Notars hergestellt worden ist; ist eine solche Kopie keine vollständige Wiedergabe einer ganzen Seite, so sind in der Kopie die Auslassungen kenntlich zu machen.
-(2) Der Notar hat die Kopie mit der Urkunde sorgfältig zu vergleichen und die Übereinstimmung auf der Kopie zu beglaubigen.
+§ 77. (1) Zur Beglaubigung der Übereinstimmung einer Papierabschrift, einer elektronischen Abschrift oder eines Papierausdruckes mit einer Urkunde (§ 76 Abs. 1 lit. a) ist der Notar berufen, wenn er diese Urkunde eindeutig lesen kann. Zur Beglaubigung der Übereinstimmung einer auf elektronischem, fotomechanischem oder ähnlichem Weg hergestellten Kopie einer Urkunde, eines Planes, eines Bildes und dergleichen genügt es, wenn die Kopie unter der Aufsicht des Notars hergestellt worden ist; ist eine solche Kopie keine vollständige Wiedergabe einer ganzen Seite, so sind in der Kopie die Auslassungen kenntlich zu machen. Gleiches gilt in Ansehung von Papierausdrucken elektronischer Urkunden.
+(2) Der Notar hat die Abschrift (Kopie) mit der Urkunde sorgfältig zu vergleichen und die Übereinstimmung auf der Papierabschrift (-kopie) oder dem Papierausdruck zu beglaubigen beziehungsweise den Beglaubigungsvermerk der elektronischen Abschrift beizufügen.
 (3) Die Beglaubigungsklausel hat ferner die Angabe zu enthalten,
-- 1. ob die vorgewiesene Urkunde ein Original, eine Ausfertigung oder eine Kopie ist,
-- 2. ob und mit welcher Stempelmarke sie versehen ist,
-- 3. ob die Kopie die ganze Urkunde oder nur einen Teil davon und welchen wiedergibt,
-- 4. gegebenenfalls daß die vorgewiesene Urkunde zerrissen oder nach
-ihrer äußeren Form auffallend bedenklich ist,
-- 5. gegebenenfalls daß in ihr Stellen geändert, durchgestrichen,
-eingeschaltet oder am Rand hinzugesetzt sind. Der unter den Z 2 und 5 genannten Angaben bedarf es nicht, wenn die Kopie auf fotomechanischem oder ähnlichem Weg hergestellt worden ist und die angeführten Umstände aus der Kopie ersichtlich sind.
+- 1. ob die vorgewiesene Urkunde eine Papierurkunde oder elektronische Urkunde, eine Urschrift, Ausfertigung, Abschrift (Kopie) oder ein Ausdruck ist,
+- 2. ob und mit welchen Signaturen, Sicherheitsmerkmalen oder Stampiglien die Urkunde versehen ist,
+- 3. ob die Abschrift (Kopie) oder der Ausdruck die ganze Urkunde oder nur einen Teil davon und welchen wiedergibt,
+- 4. gegebenenfalls daß die vorgewiesene Urkunde zerrissen oder nach ihrer äußeren Form auffallend bedenklich ist,
+- 5. gegebenenfalls daß in ihr Stellen geändert, durchgestrichen, eingeschaltet oder am Rand hinzugesetzt sind. Der unter den Z 2 und 5 genannten Angaben bedarf es nicht, wenn die Kopie auf fotomechanischem oder ähnlichem Weg hergestellt worden ist und die angeführten Umstände aus der Kopie ersichtlich sind.
 (4) Die Eintragung in das Geschäftsregister und die Einlegung einer Urschrift in die Akten des Notars sind nicht erforderlich.
 (5) Die vorstehenden Bestimmungen gelten sinngemäß für die Beglaubigung eines unter Aufsicht des Notars mittels technischer Vorrichtungen hergestellten Ausdrucks aus einer automationsunterstützt geführten Datenbank.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40015728","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 78","id":"NOR40072188","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 b) Beglaubigung von Uebersetzungen.
-§. 78. (1) Notare oder deren Substituten, die für eine fremde Sprache als allgemein beeideter und gerichtlich zertifizierter Dolmetscher bestellt sind oder die Diplomprüfung für Dolmetscher oder die Fachprüfung für Übersetzer bestanden haben, sind auch berufen, die Richtigkeit der in dieser Sprache oder aus derselben von ihnen selbst gemachten oder geprüften Übersetzungen notariell zu beurkunden.
+§. 78. (1) Notare oder deren Substituten, die für eine fremde Sprache als allgemein beeideter und gerichtlich zertifizierter Dolmetscher bestellt sind oder die Diplomprüfung für Dolmetscher oder
+die Fachprüfung für Übersetzer bestanden haben, sind auch berufen, die Richtigkeit der in dieser Sprache oder aus derselben von ihnen selbst gemachten oder geprüften Übersetzungen notariell zu beurkunden.
 (2) Das Gleiche gilt in Ansehung der Beglaubigung von Uebersetzungen aus einer Landessprache in die andere, soferne der Notar die Befugniß erhalten hat, in beiden Sprachen Notariatsurkunden aufzunehmen.
-(3) Die Beurkundung ist auf der Uebersetzung selbst in Urschrift auszufertigen und die Uebersetzung mit der übersetzten Urkunde mittelst eines Fadens und des Amtssiegels zu verbinden.
+(3) Die Beurkundung ist auf der Übersetzung selbst in Urschrift auszufertigen. Erfolgt die Übersetzung auf Papier, so ist die Übersetzung mit der übersetzten Papierurkunde mittels eines Fadens und des Amtssiegels zu verbinden. Erfolgt die Übersetzung in elektronischer Form, so ist der Übersetzung ein elektronisches Abbild der übersetzten Papierurkunde beziehungsweise die übersetzte elektronisch errichtete Urkunde als Beilage beizufügen. Die Übersetzung ist gemeinsam mit der Urkunde vom Notar mit seiner elektronischen Beurkundungssignatur zu unterfertigen.
 (4) Die Eintragung in das Geschäftsregister und die Einlegung einer Urschrift in die Acten des Notars ist nicht erforderlich.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40045523","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 79","id":"NOR40072189","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-c) Beglaubigung von Unterschriften und Handzeichen sowie der Echtheit der Schrift
-§. 79. (1) Der Notar kann die Echtheit einer Unterschrift (Firmazeichnung) oder eines Handzeichens beurkunden, wenn die Partei in seiner Gegenwart eigenhändig unterschrieben oder das Handzeichen gesetzt oder vor ihm eine Unterzeichnung als die ihre anerkannt hat.
-(2) Die Echtheit der Unterschrift (Firmazeichnung) von gesetzlichen Vertretern oder Prokuristen von Gebietskörperschaften, verstaatlichten Unternehmen oder sonstigen unter öffentlicher Aufsicht stehenden juristischen Personen kann der Notar auch dann beurkunden, wenn die betreffende Person die Echtheit dem Notar gegenüber schriftlich anerkennt und von ihr bei dem Notar eine für künftige Beglaubigungen abgegebene, von ihm beglaubigte und entgegengenommene Musterunterschrift aufliegt. Dies gilt auch für Handlungsbevollmächtigte der im ersten Satz angeführten Rechtsträger, sofern diese durch eine beim Notar aufliegende beglaubigte Vollmacht ausgewiesen sind.
-(3) Für die Feststellung der Identität der Partei, gegebenenfalls auch deren Geburtsdatum, gilt der § 55.
+- c) Beglaubigung von Unterschriften und Handzeichen sowie der Echtheit der Schrift
+§. 79. (1) Der Notar kann die Echtheit einer händischen Unterschrift (firmenmäßigen Zeichnung) oder eines Handzeichens auf einer Papierurkunde beziehungsweise die Echtheit einer elektronischen Signatur (firmenmäßigen Zeichnung) auf einer elektronisch errichteten Urkunde beurkunden, wenn die Partei
+- 1. ihre Identität und gegebenenfalls auch ihr Geburtsdatum durch eines der im § 55 genannten Mittel ausweist und
+- 2. im Falle der Verwendung einer elektronischen Signatur auch nachweist, dass die elektronische Signatur ihr zugeordnet ist, und
+- 3. sie die Unterschrift oder das Handzeichen beziehungsweise die Signatur vor dem Notar setzt oder ausdrücklich anerkennt, dass die Unterschrift oder das Handzeichen oder die Signatur von ihr stammt.
+(2) Die Echtheit einer händischen Unterschrift (firmenmäßigen Zeichnung) von gesetzlichen Vertretern oder Prokuristen von Gebietskörperschaften, verstaatlichten Unternehmen oder sonstigen unter öffentlicher Aufsicht stehenden juristischen Personen kann der Notar auch dann beurkunden, wenn die betreffende Person die Echtheit dem Notar gegenüber schriftlich anerkennt und von ihr bei dem Notar eine für künftige Beglaubigungen abgegebene, von ihm beglaubigte und entgegengenommene Musterunterschrift aufliegt. Dies gilt auch für Handlungsbevollmächtigte der im ersten Satz angeführten juristischen Personen, sofern diese durch eine beim Notar aufliegende beglaubigte Vollmacht ausgewiesen sind.
+(2a) Die Echtheit einer sicheren elektronischen Signatur (firmenmäßigen Zeichnung) von gesetzlichen Vertretern oder Prokuristen von Gebietskörperschaften, verstaatlichten Unternehmen oder sonstigen unter öffentlicher Aufsicht stehenden juristischen Personen kann der Notar auch dann beurkunden, wenn
+- 1. die betreffende Person die Echtheit der Signatur dem Notar gegenüber schriftlich anerkennt,
+- 2. der Inhalt des von ihr dem Notar für künftige Beglaubigungen zu Vergleichszwecken zur Verfügung gestellten qualifizierten Zertifikats bei dem Notar verfügbar ist, und
+- 3. die betreffende Person in Gegenwart des Notars dieses qualifizierte Zertifikat ausdrücklich als das ihre anerkannt und diese Erklärung nach Abs. 1 beglaubigt unterfertigt hat.
+Dies gilt auch für Handlungsbevollmächtigte der im ersten Satz angeführten juristischen Personen, sofern diese durch eine beim Notar aufbewahrte beglaubigte Vollmacht ausgewiesen sind.
+(3) Die Zuordnung einer elektronischen Signatur zu einer bestimmten Person ist durch ein geeignetes Zertifikat (§ 2 Z 8 SigG) nachzuweisen.
 (4) Ein Verstoß gegen die Bestimmungen der Abs. 1 bis 3 benimmt der Beglaubigung nicht deren Kraft als öffentliche Urkunde, wenn die beglaubigte Unterschrift echt ist.
-(5) Die Beurkundung geschieht durch einen Vermerk, der die Geschäftszahl des Beurkundungsregisters, Vor- und Familiennamen der Partei gegebenenfalls auch deren Geburtsdatum, und die Bestätigung der Echtheit der Unterschrift (Firmazeichnung) oder des Handzeichens zu enthalten hat. Die Anschrift der Partei ist nach deren Angaben beizufügen. Ist die Urkunde für das Ausland bestimmt, so kann der Notar auch die eingehaltenen Förmlichkeiten sowie hiezu von der Partei abgegebene kurze Erklärungen in den Vermerk aufnehmen.
-(6) Der Notar hat von dem Inhalte der Urkunde nur soweit Kenntnis zu nehmen, als dies zur Eintragung in das Beurkundungsregister notwendig ist. Für den Inhalt der Urkunde oder die Berechtigung der Partei ist der Notar nicht verantwortlich. Die Vorschrift des § 34 findet keine Anwendung.
+(5) Die Beurkundung geschieht durch einen Vermerk, der die Geschäftszahl des Beurkundungsregisters, den Vor- und Familiennamen der Partei, gegebenenfalls auch deren Geburtsdatum, und die Bestätigung der Echtheit der Unterschrift (firmenmäßigen Zeichnung) oder des Handzeichens zu enthalten hat. Die Anschrift der Partei ist nach deren Angaben beizufügen. Ist die Urkunde für das Ausland bestimmt, so kann der Notar auf Antrag auch die nach dem Recht des Vorlagestaates eingehaltenen Förmlichkeiten sowie hiezu von der Partei abgegebene kurze Erklärungen und erforderlichenfalls auch die von ihm im Hinblick auf dieses Recht vorgenommenen inhaltlichen Prüfungen und Belehrungen in den Vermerk aufnehmen. Der Beurkundungsvermerk ist auf der Papierurkunde händisch anzubringen beziehungsweise dem Text der elektronisch errichteten Urkunde beizufügen.
+(6) Der Notar hat von dem Inhalte der Urkunde nur soweit Kenntnis zu nehmen, als dies für den Beurkundungsvermerk und für die Eintragung in das Beurkundungsregister notwendig ist. Für den Inhalt der Urkunde oder die Berechtigung der Partei ist der Notar nicht verantwortlich. § 34 findet keine Anwendung.
 (7) Ist der Beteiligte blind oder des Lesens unkundig, so soll ihm vor der Beglaubigung der Unterschrift oder des Handzeichens die Urkunde vorgelesen werden.
-(8) Der Notar kann auch die Echtheit der Schrift der Partei beurkunden, wenn die Partei die Schrift vor dem Notar eigenhändig gesetzt oder als eigenhändig von ihr stammend anerkannt hat. Die Abs. 3 bis 7 gelten sinngemäß.
+(8) Der Notar kann auch die Echtheit der Schrift der Partei beurkunden, wenn die Partei die Schrift vor dem Notar eigenhändig gesetzt oder als eigenhändig von ihr stammend anerkannt hat. Abs. 1 und 4 bis 7 gelten sinngemäß.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40045524","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 80","id":"NOR40072190","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 d) Beurkundung über den Zeitpunct der Vorweisung
 einer Urkunde.
-§. 80. (1) Die Beurkundung über den Zeitpunkt, in dem eine Urkunde dem Notar vorgewiesen wird, geschieht durch einen Vermerk auf der Urkunde selbst, in dem der Tag, der Monat und das Jahr und, wenn nötig, auch die Stunde der Vorweisung, die Geschäftszahl des Beurkundungsregisters, Vor- und Familiennamen und der Anschrift der vorweisenden Partei angegeben sind.
+§. 80. (1) Die Beurkundung über den Zeitpunkt, in dem eine Urkunde dem Notar vorgewiesen wird, geschieht durch einen Vermerk auf der Urkunde selbst, in dem der Tag, das Monat und das Jahr und, wenn nötig, auch die Stunde der Vorweisung, die Geschäftszahl des Beurkundungsregisters, der Vor- und Familienname und die Anschrift der vorweisenden Partei angegeben sind. Im Fall einer elektronisch errichteten Urkunde ist dieser Vermerk der Urkunde beizufügen und gemeinsam mit dieser vom Notar mit seiner elektronischen Beurkundungssignatur zu unterfertigen.
 (2) Auf Verlangen ist auch die Identität der Person des Vorweisenden festzustellen und in der Beurkundung anzugeben, auf welcher Grundlage die Identität als festgestellt angenommen worden ist. Für die Feststellung der Identität gilt der § 55. Außer diesem Fall haftet der Notar nicht für die Identität der vorweisenden Partei.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40015731","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 81","id":"NOR40072191","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 **e) Lebenszeugnisse.**
 § 81. (1) Lebenszeugnisse hat der Notar nur dann zu erteilen, wenn er die Person, deren Leben bestätigt werden soll, persönlich und dem Namen nach selbst kennt oder wenn ihm ihre Identität nach § 55 bestätigt wird.
-(2) Die Beurkundung ist in Urschrift auszustellen. In der Beurkundung ist zu bestätigen, daß die Person, deren Leben bezeugt wird, persönlich vor dem Notar erschienen ist. Hiebei sind Tag, Monat und Jahr sowie auf Verlangen die Stunde des Vorganges und ferner anzugeben, auf welcher Grundlage die Identität als festgestellt angenommen worden ist.
+(2) Die Beurkundung ist in Urschrift auf Papier oder in elektronischer Form auszustellen. In der Beurkundung ist zu bestätigen, daß die Person, deren Leben bezeugt wird, persönlich vor dem Notar erschienen ist. Hiebei sind Tag, Monat und Jahr sowie auf Verlangen die Stunde des Vorganges und ferner anzugeben, auf welcher Grundlage die Identität als festgestellt angenommen worden ist.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40045525","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 82","id":"NOR40072192","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 82. (1) Die in den Beurkundungen nach den §§ 79 bis 81 bestätigten Tatsachen sind in ein Beurkundungsregister einzutragen. Das Beurkundungsregister hat Spalten für die fortlaufende Beurkundungsregisterzahl, für Vor- und Familiennamen, Anschrift und Unterschrift der Parteien, für Eintragungen über Art, Gegenstand und Tag der Beurkundung sowie über die Art der Feststellung der Identität der Parteien, für die Unterschrift allfälliger Identitätszeugen sowie für Anmerkungen zu enthalten. Näheres ist durch Richtlinien der Österreichischen Notariatskammer zu regeln.
+§ 82. (1) Die in den Beurkundungen nach den §§ 79 bis 81 bestätigten Tatsachen sind in ein Beurkundungsregister einzutragen. Das Beurkundungsregister hat Spalten für die fortlaufende Beurkundungsregisterzahl, für Vor- und Familiennamen, Anschrift und Unterschrift der Parteien, für Eintragungen über Art, Gegenstand und Tag der Beurkundung, Form der Errichtung sowie über die Art der Feststellung der Identität der Parteien, für die Unterschrift allfälliger Identitätszeugen sowie für Anmerkungen zu enthalten. Näheres ist durch Richtlinien der Österreichischen Notariatskammer zu regeln.
 (2) Die Eintragung in das Register ist von den Beteiligten und den Zeugen zu unterfertigen. Kann eine Partei nicht schreiben, so hat sie ihr Handzeichen beizusetzen und es sind zwei Zeugen zuzuziehen, deren einer den Namen des Unterzeichneten beizusetzen hat. Kann ein Zeuge nicht schreiben, so ist sein Handzeichen durch den zweiten Zeugen zu bestätigen. Wird das Beurkundungsregister durch automationsunterstützte Datenverarbeitung geführt, so sind die Unterschriften oder Handzeichen in einem gesonderten Unterschriftenregister zu leisten, dessen Form und Inhalt durch Richtlinien der Österreichischen Notariatskammer geregelt werden. Für die Führung des Beurkundungsregisters durch automationsunterstützte Datenverarbeitung sind in den Richtlinien auch Datenschutzmaßnahmen, insbesondere hinsichtlich Datensicherung, Zugangskontrolle undManipulationssicherheit, vorzusehen.
 (3) Die Beurkundung kann auch auf einem gesonderten Blatt vermerkt werden; dieser Vermerk ist von den Beteiligten und den Zeugen zu unterfertigen und nachträglich im Beurkundungsregister ersichtlich zu machen. In diesem Fall ist der erste Satz des Abs. 2 nicht anzuwenden.
-(4) Beglaubigt der Notar die Echtheit der Unterschrift (Firmazeichnung) auf Grund schriftlicher Anerkennung nach § 79 Abs. 2, so ersetzt die Anerkennungserklärung die nach den Abs. 2 oder 3 vorzunehmende Unterfertigung der Partei. Die Anerkennungserklärungen sind zusammen mit den Vermerkblättern geordnet aufzubewahren.
-(5) Eine Eintragung der in den §§ 79 bis 81 genannten Beurkundungen in das allgemeine Geschäftsregister (§ 112) unterbleibt.
+(4) Beglaubigt der Notar die Echtheit der Unterschrift (firmenmäßigen Zeichnung) auf Grund schriftlicher Anerkennung nach § 79 Abs. 2 oder 2a, so ersetzt die Anerkennungserklärung die nach den Abs. 2 oder 3 vorzunehmende Unterfertigung der Partei. Die Anerkennungserklärungen sind zusammen mit den Vermerkblättern geordnet aufzubewahren. Sind sie in elektronischer Form errichtet, so können sie im Urkundenarchiv des österreichischen Notariats nach § 140e gespeichert werden. Dieser Umstand ist im Beurkundungsregister ersichtlich zu machen.
+(5) Eine Eintragung der in den §§ 79 bis 81 genannten Beurkundungen in das Geschäftsregister (§ 112) unterbleibt.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40015733","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 83","id":"NOR40072193","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 f) Beurkundung über die Bekanntmachung von Erklärungen sowie über die Zustellung von Urkunden
-§. 83. (1) Beurkundung über Erklärungen, welche eine Partei einer anderen machen will, ist der Notar berufen, zu ertheilen, wenn durch die Erklärung rechtliche Wirkungen begründet werden sollen.
+§. 83. (1) Beurkundung über Erklärungen, welche eine Partei einer anderen machen will, ist der Notar berufen, zu ertheilen, wenn durch die Erklärung rechtliche Wirkungen begründet werden sollen. Die Beurkundung über die Bekanntmachung von Erklärungen sowie über die Zustellung von Urkunden kann nicht in elektronischer Form erfolgen.
 (2) Ueber das Verlangen der Partei hat der Notar ein Protokoll aufzunehmen und darin die bekannt zu machende Erklärung wörtlich anzuführen. Das Protokoll ist von der Partei zu unterzeichnen. (§. 82.)
 (3) Mit dem Protokolle hat sich der Notar in das von der ansuchenden Partei angegebene Locale zu der Gegenpartei zu begeben und ihr die Erklärung vorzutragen.
 (4) Ueber die Thatsache der Bekanntmachung und den Zeitpunct derselben hat der Notar eine Fortsetzung des Protokolls aufzunehmen. Die von der Gegenpartei ertheilte Antwort darf nur dann in das Protokoll aufgenommen werden, wenn die letztere dieß verlangt oder gestattet, und zum Zeichen ihrer Zustimmung das Protokoll unterzeichnet. (§. 82, Absatz 2.)
@@ -764,9 +779,9 @@ f) Beurkundung über die Bekanntmachung von Erklärungen sowie über die Zustell
 (2) Der Vorgang ist in dem Protokolle und in der Beurkundung anzuführen und zugleich zu bemerken, was zur Verständigung der Gegenpartei vorgekehrt worden ist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40015736","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 86","id":"NOR40072194","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 86. (1) Die Partei, welche einer anderen eine Erklärung bekannt machen will (§. 83), kann das Verlangen an den Notar auch brieflich oder telegraphisch stellen; der Brief oder das Telegramm vertritt in diesem Falle die Stelle des Protokollaransuchens und ist dem aufzunehmenden Protokolle beizuheften.
+§ 86. (1) Die Partei, welche einer anderen eine Erklärung bekannt machen will (§. 83), kann das Verlangen an den Notar auch brieflich, telegraphisch, per Telefax oder auf elektronischem Weg stellen; der Brief, das Telegramm, das Telefax oder der Papierausdruck der elektronischen Zusendung vertritt in diesem Falle die Stelle des Protokollaransuchens und ist dem aufzunehmenden Protokolle beizuheften.
 (2) In der Beurkundung hat der Notar anzuführen, daß ein Ersuchen in der obigen Weise an ihn gestellt worden sei.
 
 ## § 86a
@@ -775,16 +790,16 @@ f) Beurkundung über die Bekanntmachung von Erklärungen sowie über die Zustell
 § 86a. Wurde eine Erklärung der Gegenpartei unter Einhaltung der in den §§ 83 ff angeführten Vorschriften bekannt gemacht, so gilt dies als Nachweis der ordnungsgemäßen Bekanntmachung der Erklärung an die Gegenpartei.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40015738","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 87","id":"NOR40072195","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 g) Beurkundung von Beratungen und Beschlüssen.
-§. 87. (1) Über Beratungen und Beschlüsse hat der Notar ein Protokoll aufzunehmen, in dem er Ort und Zeit sowie den Inhalt der Beratungen und der Beschlüsse und alle in seiner Gegenwart vorgekommenen Ereignisse und abgegebenen Erklärungen anzuführen hat, soweit diese Ereignisse und Erklärungen für die Beurteilung der Regelmäßigkeit des Vorganges von Bedeutung sind.
+§. 87. (1) Über Beratungen und Beschlüsse hat der Notar ein Protokoll aufzunehmen, in dem er Ort und Zeit sowie den Inhalt der Beratungen und der Beschlüsse und alle in seiner Gegenwart vorgekommenen Ereignisse und abgegebenen Erklärungen anzuführen hat, soweit diese Ereignisse und Erklärungen für die Beurteilung der Regelmäßigkeit des Vorganges von Bedeutung sind. Das Protokoll und die Beurkundung sind auf Papier oder in elektronischer Form zu erstellen und zu unterfertigen.
 (2) Das Protokoll ist vom Vorsitzenden, der die Beratung oder Beschlußfassung geleitet hat, wenn aber niemand den Vorsitz geführt hat, von allen Teilnehmern zu unterschreiben.
 (3) Sofern die Voraussetzungen hiezu vorliegen (§ 55), ist auf Verlangen des Vorsitzenden anzugeben, ob der Notar den Vorsitzenden oder andere in der Versammlung anwesende Personen kennt oder auf welche Art ihm die Identität bestätigt worden ist. Außer diesem Fall haftet der Notar nicht für die Identität der in dem Protokoll genannten Personen.
 (4) Die in Urschrift zu erteilende Beurkundung kann sich auf einzelne Teile des Protokolles beschränken; dies ist in der Beurkundung ersichtlich zu machen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40072196","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 88","id":"NOR40072197","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 h) Beurkundung thatsächlicher Vorgänge.
 §. 88. (1) Zur Beurkundung anderer thatsächlicher Vorgänge, wie insbesondere von Offertverhandlungen, Auslosungen oder der Vorweisung von Gegenständen ist der Notar berufen, wenn dadurch rechtliche Wirkungen begründet werden sollen, und wenn der thatsächliche Vorgang in Gegenwart des Notars stattgehabt hat.
@@ -848,22 +863,17 @@ Ertheilung von Ausfertigungen, Abschriften, Auszügen und Zeugnissen.
 (2) Inwieferne hiervon im Falle von Verzögerungen und Substitutionen eine Ausnahme eintritt, ist in den §§. 103 und 123 bestimmt. Ertheilt in einem solchen Falle ein anderer Notar eine Ausfertigung oder eine Beurkundung, so muß in derselben der erhaltene amtliche Auftrag angeführt werden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40015746","since":"1871-09-14"} -->
+<!-- {"label":"§ 92","id":"NOR40072200","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 92. Von Notariatsacten werden Ausfertigungen und beglaubigte oder einfache Abschriften ertheilt. Daß die Urkunde eine Ausfertigung oder blos eine Abschrift sei, muß durch die Aufschrift an der Spitze derselben ersichtlich gemacht sein.
+§ 92. Von Notariatsakten werden Ausfertigungen sowie beglaubigte oder einfache Abschriften beziehungsweise Ausdrucke erteilt. Diese können auf Papier oder in elektronischer Form erstellt werden. Dass die Urkunde eine Ausfertigung oder bloß eine Abschrift oder ein Ausdruck ist, muss durch eine Beifügung zu derselben ersichtlich gemacht sein.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40015747","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 93","id":"NOR40072201","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 93. (1) Ausfertigungen von Notariatsacten dürfen, soferne in dem Acte nicht ein Anderes bedungen ist, nur den an der Errichtung der Urkunde betheiligten Personen und jeder derselben nur einmal hinausgegeben werden. Dabei sind die Bestimmungen des § 69a Abs. 4 zu berücksichtigen.
+§. 93. (1) Ausfertigungen von Notariatsakten dürfen, soferne im Notariatsakt nicht anderes bedungen oder im Gesetz nicht anderes vorgesehen ist, nur den an der Errichtung der Urkunde beteiligten Parteien und den von diesen Berechtigten - auch wiederholt - hinausgegeben werden. Dabei sind die Bestimmungen des § 69a Abs. 4 zu berücksichtigen.
 (2) Wiederholte Ausfertigungen darf der Notar diesen Personen nur dann hinausgeben, wenn die an dem Acte Betheiligten ihre Zustimmung geben, oder wenn die, die Ausfertigung verlangende Person die ihr früher ertheilte Ausfertigung wegen eines Gebrechens dem Notare zurückstellt oder nachweist, daß die ihr hinausgehende Ausfertigung wegen Verlustes amortisirt worden sei, oder wenn der Notar durch gerichtlichen Auftrag hiezu angewiesen wird.
 (3) Ein solcher Auftrag kann nur dann erlassen werden, wenn der Gesuchsteller hinreichend glaubhaft macht, daß er einer weiteren Ausfertigung bedürfe, und wenn zugleich ein begründetes Bedenken nicht vorhanden ist.
 (4) Das Gesuch ist bei dem Gerichtshofe erster Instanz, in dessen Sprengel der Notar seinen Amtssitz hat, anzubringen und mittelst Bescheides zu erledigen. Im Falle der Bewilligung sind die an dem Acte Betheiligten zu verständigen. Gegen die Bewilligung findet der Recurs nicht statt.
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR40015748","since":"1871-09-14"} -->
-
-§. 94. Ueber die Zustimmung der Betheiligten zur Hinausgabe einer wiederholten Ausfertigung ist ein Notariatsact aufzunehmen. In diesem, sowie in den anderen Fällen des zweiten Absatzes des §. 93, muß in der Beglaubigungsclausel der Grund, aus welchem eine wiederholte Ausfertigung ertheilt wird, ausdrücklich angeführt und zugleich angemerkt werden, ob dieselbe ein Duplicat, ein Triplicat oder eine weitere wiederholte Ausfertigung sei.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40015749","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -882,9 +892,9 @@ Ertheilung von Ausfertigungen, Abschriften, Auszügen und Zeugnissen.
 der Tag der Übernahme der letztwilligen Anordnung ist auf der Ausfertigung, Beurkundung oder Abschrift anzumerken.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40015751","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 97","id":"NOR40072203","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 97. (1) Beurkundungen der in §§. 81-89a bezeichneten Art hat der Notar auch wiederholt und allen jenen Personen, welche ein rechtliches Interesse an der Sache darthun, hinauszugeben. Eben diesen Personen sind auf Verlangen auch beglaubigte Abschriften des aus Anlaß der Beurkundung aufgenommenen Protokolles zu ertheilen.
+§ 97. (1) Beurkundungen der in §§. 81-89a bezeichneten Art hat der Notar auch wiederholt und allen jenen Personen, welche ein rechtliches Interesse an der Sache darthun, hinauszugeben. Eben diesen Personen sind auf Verlangen auch beglaubigte Abschriften des aus Anlaß der Beurkundung aufgenommenen Protokolles auf Papier oder in elektronischer Form zu ertheilen.
 (2) Gegen die Verweigerung der Hinausgabe einer solchen Beurkundung oder Abschrift ist die Beschwerde an die Notariatskammer zulässig.
 
 ## § 98
@@ -895,42 +905,35 @@ der Tag der Übernahme der letztwilligen Anordnung ist auf der Ausfertigung, Beu
 (3) Soferne es sich nicht um die Ausfertigung eines Notariatsactes handelt, welchem die Executionsfähigkeit zukommt (§. 3), können die Beilagen über Verlangen der Parteien in der Ausfertigung übergangen werden. Das Verlangen der Partei muß in der Beglaubigungsclausel ausdrücklich angeführt werden.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40015753","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 99","id":"NOR40072204","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 99. (1) Jede Ausfertigung muß von dem Notare beglaubigt werden. Die Beglaubigungsclausel ist am Schlusse der Ausfertigung beizusetzen. Sie enthält die Bestätigung der Uebereinstimmung der Ausfertigung mit der in den Acten des Notars befindlichen Urschrift, die Angabe, für welche Person die Ausfertigung bestimmt ist, und das Datum der Ausfertigung.
-(2) Der Notar muß dieselbe unterzeichnen und sein Amtssiegel beidrücken.
+§ 99. Jede Ausfertigung ist vom Notar zu beglaubigen. Die Beglaubigungsklausel ist der Ausfertigung beizufügen. Sie enthält die Bestätigung der Übereinstimmung der Ausfertigung mit der in den Akten des Notars befindlichen beziehungsweise im Urkundenarchiv des österreichischen Notariats nach § 140e gespeicherten Urschrift und das Datum der Ausfertigung. Der Notar muss die Ausfertigung sodann unterzeichnen und bei händischer Fertigung auch sein Amtssiegel beidrücken.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40015754","since":"1963-01-01","amended_by":"BGBl. Nr. 139/1962"} -->
 
 § 100. Eine Ausfertigung, die den Vorschriften des § 99 nicht entspricht, hat nicht die Kraft einer öffentlichen Urkunde.
 
-## § 101
-<!-- {"label":"§ 101","id":"NOR40015755","since":"1989-08-01"} -->
-
-§. 101. (1) Auf der in seinen Acten befindlichen Urschrift oder, bei Mangel des Raumes, auf einem derselben anzuheftenden Bogen, hat der Notar die Ertheilung jeder Ausfertigung mit Bezeichnung der Person, für welche sie geschehen, und des Tages der Ausfertigung anzumerken.
-(2) Im Falle der Ertheilung einer wiederholten Ausfertigung muß der erhaltene gerichtliche Auftrag oder die zurückgestellte Ausfertigung bei der Urschrift aufbewahrt und auf der zurückerhaltenen Ausfertigung auch angemerkt werden, daß dieselbe zurückgestellt worden sei und die Kraft einer öffentlichen Urkunde verloren habe.
-
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40015756","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 102","id":"NOR40072205","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 102. (1) Wenn eine Notariatsurkunde mehrere selbständige Rechtsgeschäfte umfaßt, so kann den Betheiligten anstatt einer vollständigen Ausfertigung auch ein Auszug aus der Urkunde in Ansehung einzelner dieser Rechtsgeschäfte ertheilt werden.
-(2) Daß die Ausfertigung nur ein Auszug sei, muß in derselben ersichtlich gemacht werden. Einem Auszuge kommt die im §. 3 bezeichnete Executionsfähigkeit nicht zu.
+§ 102. (1) Wenn eine Notariatsurkunde mehrere selbständige Rechtsgeschäfte umfaßt, so kann den Betheiligten anstatt einer vollständigen Ausfertigung oder eines vollständigen Ausdruckes auch ein Auszug aus der Urkunde in Ansehung einzelner dieser Rechtsgeschäfte ertheilt werden.
+(2) Daß die Ausfertigung nur ein Auszug sei, muß in der Beglaubigungsklausel derselben ersichtlich gemacht werden. Einem Auszuge kommt die im §. 3 bezeichnete Executionsfähigkeit nicht zu.
 (3) Bei der Ertheilung von Auszügen sind die in diesem Abschnitte für die Ertheilung von Ausfertigungen gegebenen Vorschriften zu beobachten.
 (4) Zeugnisse über das Vorhandensein eines Notariatsactes hat der Notar Denjenigen zu ertheilen, welche berechtigt sind, eine beglaubigte Abschrift eines solchen zu erheben.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40015757","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 103","id":"NOR40072206","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 103. (1) Der Notar ist verpflichtet, Ausfertigungen, Auszüge und Abschriften, welche nicht über drei Bogen ausmachen, ohne Verzug und längstens binnen drei Tagen, bei größerem Umfange aber in einer angemessenen Frist zu besorgen.
+§ 103. (1) Der Notar ist verpflichtet, Ausfertigungen, Ausdrucke, Auszüge und Abschriften, welche nicht über drei Bogen ausmachen, ohne Verzug und längstens binnen drei Tagen, bei größerem Umfange aber in einer angemessenen Frist zu besorgen.
 (2) Beschwerden wegen Verzögerung sind bei der Notariatskammer anzubringen, welche nach Umständen einen anderen Notar zur Besorgung abzuordnen hat.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40015758","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 104","id":"NOR40072207","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-V. Abschnitt.
-Uebernahme von Urkunden zur Verwahrung, und von Geldern und Werthpapieren zur Ausfolgung an Dritte oder zum Erlage bei Behörden.
-§. 104. (1) Die Notare sind berufen, Urkunden jeder Art, worunter auch Wechsel, in Verwahrung zu übernehmen.
+**V. Abschnitt.**
+**Uebernahme von Urkunden zur Verwahrung, und von Geldern und Werthpapieren zur Ausfolgung an Dritte oder zum Erlage bei Behörden.**
+§ 104. (1) Die Notare sind berufen, auf Papier errichtete Urkunden jeder Art, worunter auch Wechsel, in Verwahrung zu übernehmen.
 (2) Bares Geld jedoch, öffentliche Schuldverschreibungen und andere im gemeinen Verkehre stehende Werthpapiere ist der Notar kraft seines Amtes nur in einstweilige Verwahrung gemäß den Bestimmungen der §§. 107 bis 109 zu übernehmen berufen.
 
 ## § 105
@@ -953,10 +956,10 @@ Uebernahme von Urkunden zur Verwahrung, und von Geldern und Werthpapieren zur Au
 § 106a. Die §§ 104 bis 106 sind sinngemäß auf die nach § 88 Abs. 5 in Verwahrung genommenen Informationsträger anzuwenden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40015762","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 107","id":"NOR40072208","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 107. (1) Bares Geld, öffentliche Schuldverschreibungen und andere im gemeinen Verkehre stehende Werthpapiere ist der Notar nur dann kraft seines Amtes zu übernehmen berufen, wenn ihm dieselben aus Anlaß der Aufnahme einer Notariatsurkunde von einer Partei zur Ausfolgung an einen bestimmten Empfänger oder zum Erlage bei Behörden übergeben werden.
-(2) Bei der Uebernahme hat der Notar ein Protokoll aufzunehmen, in welchem die Geschäftszahl des allgemeinen Geschäftsregisters, Ort und Zeit der Uebernahme, die genaue Angabe der übernommenen Beträge und Papiere, und der Name des Uebergebers und dessen Erklärung über die mit dem Gelde und den Werthpapieren zu treffenden Verfügungen anzuführen ist.
+§ 107. (1) Bares Geld, öffentliche Schuldverschreibungen und andere im gemeinen Verkehre stehende Werthpapiere ist der Notar nur dann kraft seines Amtes zu übernehmen berufen, wenn ihm dieselben aus Anlaß der Aufnahme einer Notariatsurkunde von einer Partei zur Ausfolgung an einen bestimmten Empfänger oder zum Erlage bei Behörden übergeben werden.
+(2) Bei der Uebernahme hat der Notar ein Protokoll aufzunehmen, in welchem die Geschäftszahl des Geschäftsregisters, Ort und Zeit der Uebernahme, die genaue Angabe der übernommenen Beträge und Papiere, und der Name des Uebergebers und dessen Erklärung über die mit dem Gelde und den Werthpapieren zu treffenden Verfügungen anzuführen ist.
 (3) Im Falle der brieflichen Einsendung ist der Brief dem aufzunehmenden Protokolle beizuheften.
 (4) Dem Uebergeber ist ein Empfangsschein auszufertigen. Die übernommenen Gegenstände sind in gesonderten Packeten zu verwahren.
 
@@ -983,16 +986,16 @@ Uebernahme von Urkunden zur Verwahrung, und von Geldern und Werthpapieren zur Au
 (6) Die Österreichische Notariatskammer hat in Richtlinien näher zu regeln, welche Aufträge ihrer Art nach zu den notariellen Treuhandschaften zu zählen und welche eintragungspflichtig sind, wann eine geringfügige Treuhandschaft vorliegt, wie die Treuhandschaft zu sichern und der schriftliche Treuhandauftrag zu gestalten ist, wie eine Haftpflichtversicherung zur Sicherung der Rechte der Treugeber, insbesondere auch hinsichtlich des Deckungsumfangs, zu gestalten ist und wie die Treugeber über die Treuhandsache und über den Versicherungsschutz zu informieren sind. Weiters sind in den Richtlinien die Voraussetzungen für die Anerkennung von Kreditinstituten nach Abs. 5 näher zu regeln.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40015766","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 110","id":"NOR40072209","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-VI. Hauptstück.
-Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.
-§. 110. (1) Der Notar muß sowohl die von ihm selbst aufgenommenen, als die ihm von den Parteien übergebenen oder von der Notariatskammer zugewiesenen Acten, nach der laufenden Geschäftszahl geordnet, an einem sicheren und trockenen Orte seiner Wohnung oder Kanzlei unter Sperre sorgfältig verwahren.
+**VI. Hauptstück.**
+**Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.**
+§ 110. (1) Der Notar muß sowohl die von ihm selbst aufgenommenen, als die ihm von den Parteien übergebenen oder von der Notariatskammer zugewiesenen Acten, nach der laufenden Geschäftszahl geordnet, an einem sicheren und trockenen Orte seiner Wohnung oder Kanzlei unter Sperre sorgfältig verwahren.
 (2) Wird eine Notariatsurkunde von zwei Notaren aufgenommen, so hat derjenige Notar die Urschrift zu verwahren, welcher die Verhandlung geleitet hat.
-(3) Die in das allgemeine Geschäftsregister einzutragenden Urkunden hat der Notar nach Maßgabe der Richtlinien nach § 140e Abs. 3 zusätzlich im „Urkundenarchiv des österreichischen Notariats” (§ 140e) zu speichern und die Übereinstimmung der Daten mit der Urschrift im Sinn des § 77 zu bestätigen.
+(3) Die in das Geschäftsregister einzutragenden Urkunden hat der Notar im Urkundenarchiv des österreichischen Notariats nach § 140e unter Beifügung seiner elektronischen Beurkundungssignatur zu speichern. Den Parteien ist vom Notar elektronischer Zugang zu diesen Urkunden zu ermöglichen (§ 91c Abs. 3 GOG). Die Parteien sind berechtigt, in der in den Richtlinien vorgesehenen Form auch anderen Personen elektronischen Zugang zu diesen Urkunden einzuräumen. Außer den in diesem Gesetz angeführten Fällen darf ein Zugriff auf diese Urkunden nur über gerichtlichen Auftrag dem Gericht oder im Rahmen der standesrechtlichen Aufsicht über Auftrag der Notariatskammer dieser ermöglicht werden.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40072210","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 111","id":"NOR40072211","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 111. (1) Sobald ein Notar Kenntnis vom Tod einer Person erlangt, über deren letztwillige Anordnung (Testament, Kodizill und Widerrufserklärung), Vermächtnis-, Erb- oder Pflichtteilsvertrag beziehungsweise -verzichtsvertrag oder Aufhebung eines solchen Vertrages er einen Notariatsakt aufgenommen oder eine Urkunde gemäß § 104 oder § 5 nur in Verwahrung genommen hat, oder welche vor ihm eine solche Anordnung gemäß § 70 oder § 75 mündlich oder schriftlich errichtet hat, hat er, ohne einen Auftrag abzuwarten, die Urschrift der Urkunde, sofern es sich aber um eine notarielle Urkunde handelt eine beglaubigte Abschrift derselben, dem zuständigen Gerichtskommissär samt dem etwa gemäß § 73 aufgenommenen Protokoll zur Übernahme gegen Empfangsbestätigung zu übermitteln. Die Kosten der Abschriftnahme hat die Verlassenschaft zu tragen.
 (2) Eine Verpflichtung zur Übermittlung nach Abs. 1 besteht nicht, wenn die letztwillige Anordnung nach § 75 widerrufen, der Widerruf vom Notar angemerkt worden ist und mit dem Widerruf die ausdrückliche Erklärung verbunden wird, dass die früheren Verfügungen wieder aufleben sollen.
@@ -1000,7 +1003,7 @@ Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.
 (4) Anm.: Tritt mit 1.1.2007 in Kraft.)
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40079931","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 112","id":"NOR40072212","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 §. 112. (1) Der Notar ist verpflichtet, ein allgemeines Geschäftsregister (Repertorium) zu führen, in welches er jede von ihm vorgenommene notarielle Amtshandlung in der Ordnung der Zeitfolge einzutragen hat.
 (2) Ausgenommen von der Eintragung in das Geschäftsregister sind außer den Protesten von Wechseln und unternehmerischen Wertpapieren nur diejenigen Beurkundungen, bezüglich deren dieses Gesetz es ausdrücklich gestattet.
@@ -1008,14 +1011,14 @@ Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.
 (4) Das Geschäftsregister kann auch durch automationsunterstützte, fortlaufende Aufzeichnungen geführt werden. In diesem Fall ist zum 31. Dezember eines jeden Jahres ein vom Notar unterfertigter Ausdruck des Registers herzustellen, zu binden, zu siegeln und dem Präsidenten der Notariatskammer zu übergeben, der in sinngemäßer Anwendung des § 115 zweiter und dritter Satz vorzugehen hat. § 82 Abs. 2 letzter Satz gilt sinngemäß.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40045528","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 113","id":"NOR40072213","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 113. Das Geschäftsregister muß folgende Rubriken enthalten:
+§ 113. Das Geschäftsregister muß folgende Rubriken enthalten:
 - a) für die fortlaufende Geschäftszahl;
 - b) für das Datum des Actes;
 - c) für Vor- und Familiennamen sowie Wohnort der Parteien;
 - d) für den Gegenstand des Vertrages oder Geschäftes mit Angabe des Wertes, wenn dieser in der Urkunde bestimmt ist;
-- e) (Anm.: aufgehoben durch BGBl. Nr. 162/1977)
+- e) für die Form der Errichtung;
 - f) für allfällige Anmerkungen.
 
 ## § 114
@@ -1030,11 +1033,11 @@ Behandlung der aufzubewahrenden Acten und Führung der Verzeichnisse.
 § 115. Der Notar hat das Geschäftsregister, wenn es vollgeschrieben ist, dem Präsidenten der Notariatskammer zu übergeben. Dieser hat es zu prüfen, die Behebung wahrgenommener Mängel nach Tunlichkeit selbst zu veranlassen oder an die Notariatskammer die geeigneten Anträge zu stellen. Er hat das Geschäftsregister am Schluß zu unterzeichnen und dem Notar auszufolgen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40015772","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 116","id":"NOR40072214","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 116. (1) Außer dem allgemeinen Geschäftsregister hat der Notar noch folgende Bücher, Verzeichnisse und Sammlungen zu führen:
+§ 116. (1) Außer dem Geschäftsregister hat der Notar noch folgende Bücher, Verzeichnisse und Sammlungen zu führen:
 - a) ein alphabetisches Verzeichniß aller Parteien, rücksichtlich welcher in dem Geschäftsregister Eintragungen vorkommen, mit Beifügung aller Geschäftszahlen der diese Partei betreffenden Eintragungen im Register;
-- b) die nach den Zahlen des Beurkundungsregisters geordneten Sammlungen der Vermerkblätter und Anerkennungserklärungen (§ 82 Abs. 4);
+- b) ein Beurkundungsregister sowie die nach den Zahlen des Beurkundungsregisters geordneten Sammlungen der Vermerkblätter und Anerkennungserklärungen (§ 82 Abs. 4);
 - c) eine alphabetisch geordnete Sammlung der Musterunterschriften (§ 79 Abs. 2);
 - d) eine zeitlich geordnete Sammlung der Protestvermerke;
 - e) ein Tagebuch (Journal); in diesem ist in zeitlicher Reihenfolge unter durch das Kalenderjahr fortlaufenden Nummern jeder Ein- und Ausgang an Bargeld, an Wertpapieren und Wertgegenständen sowie auf Konten für fremde Rechnung (Anderkonten) in gesonderten Spalten einzutragen;
@@ -1098,10 +1101,10 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 (3) Vor der Streichung ist der Notariatskandidat, in den Fällen des Abs. 1 Buchstaben b und k auch der Notar, zu hören. Gegen die Streichung steht den Anhörungsberechtigten die Berufung (§ 138) zu. Wird der Austritt eines Notariatskandidaten angezeigt, der zum Dauersubstituten des Notars bestellt gewesen ist, und wird diese Anzeige vom Notariatskandidaten nicht mitunterschrieben, so hat die Notariatskammer im Sinn des § 134 Abs. 2 Z 3 zu vermitteln.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40015777","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 119","id":"NOR40072215","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 119.
-(1) Wird durch Urlaub, Krankheit, Abwesenheit, Suspension, Amtsentsetzung, Tod oder Austritt eines Notars oder aus anderen Gründen die Substituirung desselben nothwendig, so ist auf Antrag der Notariatskammer von dem Präsidenten des Gerichtshofes erster Instanz am Sitze der Kammer ein Substitut zu bestellen.
+(1) Wird durch Urlaub, Krankheit, Abwesenheit, Suspension, Amtsentsetzung, Tod oder Austritt eines Notars oder aus anderen Gründen die Substituirung desselben nothwendig, so ist auf Antrag der Notariatskammer von dem Präsidenten des Gerichtshofes erster Instanz am Sitze der Kammer ein Substitut zu bestellen. Zum Zweck der elektronischen Unterfertigung bei den Amtsgeschäften nach § 1 ist der Substitut verpflichtet, sich einer sicheren elektronischen Signatur (§ 2 Z 3 SigG) zu bedienen, die den Amtsgeschäften nach § 1 vorbehalten ist (elektronische Beurkundungssignatur des Substituten). Der Substitut ist berechtigt, sich bei der Besorgung der Amtsgeschäfte nach § 5 einer sicheren elektronischen Signatur (§ 2 Z 3 SigG) als Substitut zu bedienen (elektronische Notarsignatur des Substituten). §§ 13, 17 Abs. 1, 32 Abs. 3 und 41 Abs. 3 bis 5 sind in Ansehung dieser Signaturen sinngemäß anzuwenden. Ist der Substitut kein Notariatssubstitut, so kann die Angabe des Amtssitzes im qualifizierten Zertifikat entfallen. Der Amtssitz, auf den sich die Signaturberechtigung bezieht, muss jedoch aus dem elektronischen Verzeichnis für die Beurkundungs- und Notarsignaturen ersichtlich sein.
 (2) Im Falle eines Urlaubes oder einer Krankheit hat der zu substituirende Notar, in anderen Fällen die Notariatskammer einen geeigneten Substituten in Vorschlag zu bringen.
 (3) Als Substitut ist ein Notar desselben Kammersprengels zu bestellen; es kann jedoch auch ein geeigneter Notariatskandidat desselben Kammersprengels oder eine andere geeignete Person zum Substituten bestellt werden, wenn der Betreffende alle Erfordernisse zur Erlangung einer Notarstelle aufweist; hinsichtlich des Erfordernisses nach § 6 Abs. 1 Buchstabe d genügt jedoch für diese Person eine vierjährige praktische Verwendung nach § 6 Abs. 2, davon mindestens zwei Jahre als Notariatskandidat; nach § 6 Abs. 3 angerechnete Zeiten sind nicht zu berücksichtigen. Eine mindestens zweijährige Verwendung als Notariatskandidat genügt, wenn sonst eine Substituierung nicht möglich oder die Bestellung eines anderen Substituten nicht angebracht wäre, doch bedarf die Bestellung in diesem Fall der Zustimmung des Bundesministers für Justiz.
 (4) Ist ein Substitut weder Notar noch Notariatskandidat, so gilt er für die Dauer der Ausübung der Substitution als Notariatskandidat und ist mit dem Zeitpunkt des Beginnes seiner Tätigkeit in das Verzeichnis der Notariatskandidaten einzutragen.
@@ -1137,11 +1140,11 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 (2) Der Präsident des Gerichtshofes erster Instanz hat den Tag zu bestimmen, an dem der Substitut sein Amt anzutreten hat, oder das Kalenderjahr zu bezeichnen, für das der Dauersubstitut (§ 120) bestellt wird. Davon sind die Notariatskammer und der Gerichtshof erster Instanz zu verständigen, in dessen Sprengel der zu substituierende Notar seinen Amtssitz hat; dieser Verständigung ist eine Ausfertigung der Unterschrift des Substituten anzuschließen, falls er nicht Notar ist. Dem Substituten ist ein Bestellungsdekret auszufolgen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40015783","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 123","id":"NOR40072217","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 123. (1) Der Substitut hat alle Geschäfte des Notars zu besorgen und die Geschäftsregister und Verzeichnisse des Notars weiterzuführen. Die dem Notar erteilten Vollmachten gelten auch für den Substituten.
+§. 123. (1) Der Substitut hat alle Geschäfte des Notars zu besorgen und die Geschäftsregister und Verzeichnisse des Notars weiterzuführen. Die dem Notar erteilten Vollmachten gelten auch für den Substituten. Die Österreichische Notariatskammer hat dem Substituten Zugang zu den vom Notar im Urkundenarchiv des österreichischen Notariats nach § 140e gespeicherten Urkunden zu ermöglichen.
 (2) Der Substitut hat in den Notariatsurkunden seine Eigenschaft als Substitut und den Vor- und Zunamen sowie den Amtssitz des von ihm vertretenen Notars anzuführen und seiner Unterschrift einen gleichen Hinweis beizufügen.
-(3) Sofern er nicht selbst Notar ist, hat er sich des Amtssiegels des Notars zu bedienen, dessen Stelle er vertritt.
+(3) Sofern er nicht selbst Notar ist, hat er sich bei händischen Unterschriften des Amtssiegels des Notars zu bedienen, dessen Stelle er vertritt.
 (4) Die für Notare gegebenen Vorschriften finden auch auf ihn Anwendung.
 (5) Solange die Substitution dauert, ist es dem substituierenden Notar nicht gestattet, selbst notarielle Amtshandlungen vorzunehmen, es sei denn, daß dies dringend notwendig ist, um die Partei vor Schaden zu bewahren.
 (6) Die Nichtbeachtung der Abs. 2, 3 und 5 oder des § 120 Abs. 3 letzter Satz nimmt einer Notariatsurkunde nicht die Kraft einer öffentlichen Urkunde.
@@ -1243,16 +1246,16 @@ des Standes und seiner Angestellten und die Schaffung und Regelung der solchen Z
 (3) Über die Wichtigkeit der geltend gemachten Gründe entscheidet in beiden Fällen die Notariatskammer. Gegen die Entscheidung ist ein Rechtsmittel nicht zulässig.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40015793","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
+<!-- {"label":"§ 133","id":"NOR40072218","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 133.
-(1) Der Präsident wird im Falle der Verhinderung durch einen von der Kammer aus den dem Notarenstand angehörigen Kammermitgliedern gewählten Stellvertreter und, wenn ein solcher nicht gewählt ist, durch jenes dem Notarenstand angehörige Mitglied der Kammer vertreten, das am längsten das Amt eines Notars versieht.
+**§ 133.**
+(1) Der Präsident wird im Falle der Verhinderung durch einen von der Kammer aus den dem Notarenstand angehörigen Kammermitgliedern gewählten Stellvertreter und, wenn ein solcher nicht gewählt ist, durch jenes dem Notarenstand angehörige Mitglied der Kammer vertreten, das am längsten das Amt eines Notars versieht. Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Notariatskammer hat sich der Präsident seiner elektronischen Notarsignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Notariatskammer (§ 19 Abs. 3 E-GovG) und des Vermerks „als Präsident der Notariatskammer“ zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 (2) Wenn der Präsident ausscheidet, hat das Notariatskollegium einen anderen Präsidenten zu wählen.
 (3) Wenn ein Kammermitglied ausscheidet, kann die Kammer eine Ergänzungswahl für den Rest der Amtsdauer anordnen. Eine solche Ergänzungswahl muß vorgenommen werden, wenn die Mitgliederzahl auf die zur Beschlußfähigkeit der Kammer erforderliche Zahl oder die Zahl der Mitglieder aus dem Kandidatenstande unter die Hälfte sinkt.
 (4) Für ein Mitglied aus dem Kandidatenstande, das durch Unterbrechung der Praxis ausscheidet, ist eine Ergänzungswahl vorzunehmen. Vor Ablauf der im § 130, Absatz 3, genannten Frist kann eine Ergänzungswahl nur vorgenommen werden, wenn dieses Mitglied sich einem anderen Berufe zuwendet.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40072219","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 134","id":"NOR40072220","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 134.
 (1) Der Notariatskammer obliegt die Wahrung der Ehre und Würde des Standes und die Vertretung der Standesinteressen.
@@ -1346,7 +1349,7 @@ Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die 
 - 12. die Erlassung von Richtlinien für die Ausstellung und die Ausgabe der Ausweiskarten mit elektronischer Beurkundungssignatur und elektronischer Notarsignatur einschließlich der Höhe und der Art der notwendigen Gebühren sowie die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarten.
 
 ## § 140b
-<!-- {"label":"§ 140b","id":"NOR40015802","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 140b","id":"NOR40079932","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
 § 140b. (1) Die Österreichische Notariatskammer ist ermächtigt, nach Maßgabe der folgenden Bestimmungen
 - 1. das „Österreichische Zentrale Testamentsregister”,
@@ -1376,9 +1379,9 @@ zu übermitteln.
 (2) Jeder Treugeber ist berechtigt, von der Österreichischen Notariatskammer darüber Auskunft zu verlangen, ob die ihn betreffende Treuhandschaft im THR registriert ist und in welcher Höhe dafür Versicherungsschutz besteht.
 
 ## § 140e
-<!-- {"label":"§ 140e","id":"NOR40015805","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 140e","id":"NOR40072225","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§ 140e. (1) Das „Urkundenarchiv des österreichischen Notariats” dient insbesondere der Speicherung der Urkunden nach § 110 Abs. 3. Auf Ersuchen der Parteien können von einem Notar in sinngemäßer Anwendung des § 110 Abs. 3 auch Privaturkunden gespeichert werden.
+§ 140e. (1) Das Urkundenarchiv des österreichischen Notariats dient der Speicherung der Urkunden nach § 110 Abs. 3. Auf Antrag der Parteien hat der Notar in sinngemäßer Anwendung des § 110 Abs. 3 auch sonstige Urkunden zu speichern. Das Urkundenarchiv dient auch der Speicherung von Urkunden, die für den elektronischen Urkundenverkehr mit den Gerichten bestimmt sind. Insoweit ist den Anforderungen der Verordnung nach § 91b Abs. 5 Z 2 bis 5 GOG zu entsprechen. § 91c und § 91d GOG sind anzuwenden.
 (2) Der Notar hat grundsätzlich unbeschränkten Zugriff zu den von ihm im Urkundenarchiv gespeicherten Daten. Zu Daten der von ihm nicht errichteten Urkunden sowie zu Daten, die von einem anderen Notar gespeichert wurden, hat ein Notar nur mit Zustimmung desjenigen Zugriff, den die Partei beim Ersuchen auf Speicherung der Urkunde als Berechtigten bezeichnet hat. Die Bestimmung des Berechtigten kann von der Partei geändert werden. Die Bestimmungen des IV. Abschnitts des V. Hauptstücks sind sinngemäß anzuwenden.
 (3) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien sind unter Bedachtnahme auf die technischen und personellen Möglichkeiten auch die Art der speicherbaren Privaturkunden und der Zeitpunkt der Aufnahme des Betriebs des Urkundenarchivs und der Speicherungspflicht zu regeln.
 
@@ -1408,12 +1411,12 @@ zu übermitteln.
 (4) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien ist auch der nach Maßgabe der technischen und personellen Möglichkeiten festzusetzende Zeitpunkt der Aufnahme des Betriebs des Zeitstempelregisters zu regeln.
 
 ## § 140h
-<!-- {"label":"§ 140h","id":"NOR40015808","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 140h","id":"NOR40094862","since":"2007-07-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 140h. Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung der von der Österreichischen Notariatskammer eingerichteten Register und Archive haftet die Österreichische Notariatskammer. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist auf die Haftung der Österreichischen Notariatskammer und ihrer Organe das Amtshaftungsgesetz, BGBl. Nr. 20/1949, sinngemäß anzuwenden.
 
 ## § 140i
-<!-- {"label":"§ 140i","id":"NOR40015809","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 140i","id":"NOR40079136","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
 § 140i. Die von der Österreichischen Notariatskammer und den Notariatskammern erlassenen Richtlinien sind in der Österreichischen Notariats-Zeitung und, soweit von den Bestimmungen der Richtlinien nicht nur das Notariat betroffen ist, auch im Amtsblatt zur Wiener Zeitung kundzumachen.
 
@@ -1462,7 +1465,7 @@ zu übermitteln.
 (4) In dringenden oder einfachen Fällen kann der Präsident einen Beschluß des Delegiertentags außerhalb einer Sitzung durch schriftliche Abstimmung herbeiführen. Die Abs. 2 und 3 gelten hiebei sinngemäß mit der Abweichung, daß sich die Mehrheit nach der Gesamtzahl der Stimmberechtigten bestimmt.
 
 ## § 141e
-<!-- {"label":"§ 141e","id":"NOR40072227","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 141e","id":"NOR40072228","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
 § 141e. (1) Der Präsident hat die laufenden Geschäfte, soweit sie dringend oder minder wichtig sind, zu erledigen; er hat hierüber in der nächsten Sitzung des Ständigen Ausschusses oder des Delegiertentags zu berichten; er hat die Österreichische Notariatskammer nach außen zu vertreten, die Beschlüsse des Delegiertentags und des Ständigen Ausschusses zu vollziehen und die von der Österreichischen Notariatskammer ausgehenden Schriftstücke zu zeichnen.
 (2) Der Präsident hat die Verhandlungen des Delegiertentags und des ständigen Ausschusses zu leiten; er stimmt bei der Beschlußfassung dieser Organe mit.
@@ -1527,10 +1530,10 @@ Notariatsarchive.
 (3) Zur Besetzung der übrigen Stellen hat die Notariatskammer den Vorschlag an das Oberlandesgericht zu erstatten.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40015824","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 146","id":"NOR40072230","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-§. 146. (1) Nach dem Erlöschen des Amtes (§ 19 Abs. 1), dem Tode oder der Versetzung eines Notars sind die von ihm verwahrten Akten, Geschäftsregister, Verzeichnisse und sein Amtssiegel durch die Notariatskammer an das Notariatsarchiv seines Sprengels abzuführen. Wenn eine Vorkehrung in Ansehung dieser Akten notwendig ist, hat die Notariatskammer für die mittlerweilige Verwahrung, Erteilung von Ausfertigungen, Beurkundungen und Abschriften durch einen von ihr zu bestellenden Notar Sorge zu tragen.
-(2) (Anm.: aufgehoben durch BGBl. Nr. 692/1993)
+§. 146. (1) Nach dem Erlöschen des Amtes (§ 19 Abs. 1), dem Tode oder der Versetzung eines Notars sind die von ihm verwahrten Akten, Geschäftsregister, Verzeichnisse und sein Amtssiegel durch die Notariatskammer an das Notariatsarchiv seines Sprengels abzuführen. Wenn eine Vorkehrung in Ansehung dieser Akten notwendig ist, hat die Notariatskammer für die mittlerweilige Verwahrung, Erteilung von Ausfertigungen, Beurkundungen und Abschriften durch einen von ihr zu bestellenden Notar Sorge zu tragen. Die zurückgestellten Ausweiskarten für die elektronische Beurkundungssignatur sind von der Notariatskammer unter Verschluss aufzubewahren und können nach Ablauf von zehn Jahren seit ihrer letzten Verwendung ausgeschieden und unter Aufsicht der Notariatskammer der Vernichtung zugeführt werden.
+(2) Die Österreichische Notariatskammer hat dem nach Abs. 1 zu bestellenden Notar Zugang zu den vom versetzten, außer Amt getretenen oder verstorbenen Notar im Urkundenarchiv des österreichischen Notariats nach § 140e gespeicherten Urkunden zu ermöglichen. Ist kein Notar nach Abs. 1 bestellt, ist den Parteien der Zugang zu diesen Urkunden von der Österreichischen Notariatskammer zu ermöglichen.
 
 ## § 147
 <!-- {"label":"§ 147","id":"NOR40015825","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
@@ -2010,7 +2013,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 § 15. Auf alle Urkunden, die am 31. Dezember 2006 bereits im Urkundenarchiv des österreichischen Notariats (§ 140e NO) gespeichert sind, sind die bisher geltenden Bestimmungen weiter anzuwenden, es sei denn, sie werden den Anforderungen des § 91c GOG entsprechend in das dort vorgesehene Archiv eingestellt.
 
 ## Art. 13 § 18
-<!-- {"label":"Art. 13 § 18","id":"NOR40072245","since":"2005-12-31"} -->
+<!-- {"label":"Art. 13 § 18","id":"NOR40079138","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
 **(Anm.: Zu den §§ 1a, 3, 6, 7, 11, 13, 14, 17, 19, 20, 22, 23,**
 **25, 32, 40, 41, 42, 44, 47, 48, 49, 50, 54, 55, 61, 62, 65, 67,**
@@ -2022,7 +2025,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 § 18. Ein Notar, der vor dem 1. Jänner 2007 Urkunden, die einer Eintragung im Grundbuch oder Firmenbuch dienen sollen und die dem Notar in Papierform in Urschrift vorliegen, in das Urkundenarchiv des österreichischen Notariats zum Zweck der Vorlage im elektronischen Rechtsverkehr einspeichert, ist hiebei als Gerichtskommissär tätig und bestätigt mit seiner elektronischen Signatur die Vollständigkeit und Richtigkeit der Übertragung der Urschrift der Papierurkunde in die elektronische Form. Zur Vorlage der Originalurkunde im Grundbuchs- oder Firmenbuchverfahren ist es diesfalls ausreichend, dem Gericht einen Link auf die gespeicherte Urkunde zu übermitteln, der im Wege des elektronischen Rechtsverkehrs einen Zugriff auf die gespeicherte Urkunde ermöglicht.
 
 ## Art. 13 § 19
-<!-- {"label":"Art. 13 § 19","id":"NOR40072246","since":"2005-12-31"} -->
+<!-- {"label":"Art. 13 § 19","id":"NOR40079139","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
 **(Anm.: Zu den §§ 1a, 3, 6, 7, 11, 13, 14, 17, 19, 20, 22, 23,**
 **25, 32, 40, 41, 42, 44, 47, 48, 49, 50, 54, 55, 61, 62, 65, 67,**
