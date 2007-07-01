@@ -667,15 +667,16 @@ Allgemeine Pflichten
 (4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40072865","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+<!-- {"label":"§ 63","id":"NOR40089119","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Nebenbeschäftigung
+**Nebenbeschäftigung**
 § 63. (1) Nebenbeschäftigung ist jede Beschäftigung, die der Richter außerhalb seines Dienstverhältnisses und einer allfälligen Nebentätigkeit ausübt.
 (2) Der Richter darf keine Nebenbeschäftigung ausüben, die der Würde seines Amtes widerstreiten oder die ihn bei Erfüllung seiner Dienstpflichten behindern oder die Vermutung der Befangenheit in Ausübung des Dienstes hervorrufen oder sonstige wesentliche dienstliche Interessen gefährden könnte. Im Zusammenhang mit der Ausübung von Nebenbeschäftigungen - ausgenommen wissenschaftliche Nebenbeschäftigungen - hat der Richter jeden Hinweis auf sein Richteramt zu unterlassen und dafür zu sorgen, daß ein solcher Hinweis von anderer Seite unterbleibt.
 (3) Dem Richter ist die Ausübung von Nebenbeschäftigungen untersagt, soweit das zeitliche Ausmaß oder die Zeit der Ausübung entweder eine Behinderung bei der Erfüllung der Dienstpflichten mit sich bringen könnte oder im Falle einer Herabsetzung der Auslastung, der Teilauslastung oder der Karenzierung zur Pflege eines behinderten Kindes dem Grunde für die Herabsetzung, Teilauslastung oder Karenzierung widerstreitet.
 (4) Dem Richter ist es untersagt, dem Vorstand, dem Aufsichtsrat, dem Verwaltungsrat oder einem sonstigen Organ einer auf Gewinn gerichteten juristischen Person anzugehören. Im Falle der Zugehörigkeit des Richters zu einem Organ einer anderen juristischen Person darf für diese Beschäftigung weder dem Richter selbst noch einer anderen Person ein Entgelt zufließen.
 (5) Die Eintragung von Richtern des Dienststandes in die von den Präsidenten der Gerichtshöfe I. Instanz zu führenden Sachverständigenliste ist unzulässig. Richter des Dienststandes dürfen eine Bestellung als Schiedsrichter im Sinne des Vierten Abschnitts des Sechsten Teils der Zivilprozessordnung, RGBl. Nr. 113/1895, nicht annehmen.
 (6) Die Aufnahme, die Art und das Ausmaß einer erwerbsmäßigen Nebenbeschäftigung sowie deren Beendigung sind unverzüglich der Dienstbehörde zu melden. Wesentliche Änderungen sind gleichfalls unverzüglich bekanntzugeben.
+(7) Die Ausübung einer aus den Gründen des Abs. 2 unzulässigen Nebenbeschäftigung ist von der Dienstbehörde unverzüglich mit schriftlicher Weisung zu untersagen.
 
 ## § 63a
 <!-- {"label":"§ 63a","id":"NOR12106087","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
@@ -1011,17 +1012,17 @@ gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf J
 (8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"NOR40002034","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 75c","id":"NOR40089120","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Pflegefreistellung
 § 75c. (1) Der Richter hat - unbeschadet des § 74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
-- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
+- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt oder
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr sechs Werktage nicht übersteigen.
 (4) Darüber hinaus besteht - unbeschadet des § 74 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß von weiteren sechs Werktagen im Kalenderjahr, wenn der Richter
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
-- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes, Wahl- oder Pflegekindes, das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
+- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
 (5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach § 71 Abs. 3 angetreten werden.
 
 ## § 75d
