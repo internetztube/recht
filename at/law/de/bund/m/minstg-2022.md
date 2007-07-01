@@ -72,57 +72,63 @@ sowie Gemische dieser Waren mit anderen Mineralölen;
 ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40062108","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40087531","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
 - 1. für 1 000 l Benzin der Unterpositionen 2710 11 31 (soweit der Bleigehalt 0,013 g je Liter nicht übersteigt), 2710 11 41, 2710 11 45 und 2710 11 49 der Kombinierten Nomenklatur,
-  - a) wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Oktober 2007 entsteht,
+  - a) wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Juli 2007 entsteht,
     - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 417 Euro;
     - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 432 Euro;
-  - b) wenn die Steuerschuld nach dem 30. September 2007 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 412 Euro;
-    - bb) ansonsten 445 Euro;
+  - b) wenn die Steuerschuld nach dem 30. Juni 2007 und vor dem 1. Oktober 2007 entsteht,
+    - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 447 Euro;
+    - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 462 Euro;
+  - c) wenn die Steuerschuld nach dem 30. September 2007 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 442 Euro;
+    - bb) ansonsten 475 Euro;
 - 2. für 1 000 l Benzin der Unterpositionen 2710 11 31, 2710 11 51 und 2710 11 59 der Kombinierten Nomenklatur,
-  - a) wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Oktober 2007 entsteht,
+  - a) wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Juli 2007 entsteht,
     - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 489 Euro;
     - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 504 Euro;
-  - b) wenn die Steuerschuld nach dem 30. September 2007 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 484 Euro;
-    - bb) ansonsten 517 Euro;
+  - b) wenn die Steuerschuld nach dem 30. Juni 2007 und vor dem 1. Oktober 2007 entsteht,
+    - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 519 Euro;
+    - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 534 Euro;
+  - c) wenn die Steuerschuld nach dem 30. September 2007 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 514 Euro;
+    - bb) ansonsten 547 Euro;
 - 3. für 1 000 l mittelschwere Öle der Unterpositionen 2710 19 21 und 2710 19 25 der Kombinierten Nomenklatur,
-  - a) 317 Euro, wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Oktober 2005 entsteht,
-  - b) 325 Euro, wenn die Steuerschuld nach dem 30. September 2005 entsteht;
+  - a) 325 Euro, wenn die Steuerschuld nach dem 30. September 2005 und vor dem 1. Juli 2007 entsteht;
+  - b) 355 Euro, wenn die Steuerschuld nach dem 30. Juni 2007 entsteht;
 - 4. für 1 000 l Gasöle der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, ausgenommen gekennzeichnetes Gasöl,
-  - a) wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Oktober 2005 entsteht,
-    - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 302 Euro;
-    - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 317 Euro;
-  - b) wenn die Steuerschuld nach dem 30. September 2005 entsteht,
-    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 297 Euro,
-    - bb) ansonsten 325 Euro;
-- 5. für 1 000 l gekennzeichnetes Gasöl (§ 9) 98 €;
-- 6. für 1 000 kg gasförmige Kohlenwasserstoffe nach § 2 Abs. 1 Z 5, die als Treibstoff verwendet werden, 261 €;
-- 7. für Heizöle der Unterpositionen 2710 19 61 bis 2710 19 69 der Kombinierten Nomenklatur,
-  - a) wenn sie zum Verheizen oder zu einem nach § 4 Abs. 1 Z 9 lit. a begünstigten Zweck verwendet werden, für 1 000 kg 60 Euro,
-  - b) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Oktober 2005 entsteht,
-    - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 302 Euro;
-    - bb) mit einem Schwefelgehalt von mehr als 10 mg/kg 317 Euro;
-  - c) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 30. September 2005 entsteht,
+  - a) wenn die Steuerschuld nach dem 30. September 2005 und vor dem 1. Juli 2007 entsteht,
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 297 Euro;
     - bb) ansonsten 325 Euro;
+  - b) wenn die Steuerschuld nach dem 30. Juni 2007 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
+    - bb) ansonsten 375 Euro;
+- 5. für 1 000 l gekennzeichnetes Gasöl (§ 9) 98 €;
+- 6. für 1 000 kg gasförmige Kohlenwasserstoffe, die als Treibstoff verwendet werden, ausgenommen Erdgas, 261 €;
+- 7. für Heizöle der Unterpositionen 2710 19 61 bis 2710 19 69 der Kombinierten Nomenklatur,
+  - a) wenn sie zum Verheizen oder zu einem nach § 4 Abs. 1 Z 9 lit. a begünstigten Zweck verwendet werden, für 1 000 kg 60 Euro,
+  - b) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 30. September 2005 und vor dem 1. Juli 2007 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 297 Euro;
+    - bb) ansonsten 325 Euro;
+  - c) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 30. Juni 2007 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
+    - bb) ansonsten 375 Euro;
 - 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 261 €, ansonsten 43 €;
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
 (1a) Zur Erreichung des Gehaltes an biogenen Stoffen im Sinne von Abs. 1 können Bioethanol, Fettsäuremethylester, Biogas, Biomethanol, Biodimethylether, Bio-ETBE, Bio-MTBE, synthetische Biokraftstoffe, Biowasserstoff und reines Pflanzenöl eingesetzt werden, wobei die Anrechnung auf den Anteil mit biogenem Ursprung beschränkt ist, insbesondere im Falle von Bio-ETBE auf einen Anteil in Höhe von 47% des beigemischten Bio-ETBE und im Falle von Bio-MTBE auf einen Anteil von 36% des beigemischten Bio-MTBE.
-(2) Die Mineralölsteuer für Kraftstoffe beträgt 445 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 325 Euro.
+(2) Die Mineralölsteuer für Kraftstoffe beträgt 475 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 375 Euro.
 (3) Die Mineralölsteuer für Heizstoffe beträgt 98 € für 1 000 l.
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40062109","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40087532","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Mineralölsteuer sind befreit:
-- 1. Mineralöl, das als Luftfahrtbetriebsstoff an Luftfahrtunternehmen für die gewerbsmäßige Beförderung von Personen oder Sachen oder für sonstige gewerbsmäßige Dienstleistungen, die mittels eines Luftfahrzeuges entgeltlich erbracht werden, aus Steuerlagern oder Zollagern abgegeben wird;
+- 1. Mineralöl, das als Luftfahrtbetriebsstoff an Luftfahrtunternehmen für die gewerbsmäßige Beförderung von Personen oder Sachen oder für sonstige gewerbsmäßige Dienstleistungen, die mittels eines Luftfahrzeuges erbracht werden, aus Steuerlagern oder Zollagern abgegeben wird;
 - 2. Mineralöl, das als Schiffsbetriebsstoff an Schiffahrtunternehmen für die gewerbsmäßige Beförderung von Personen oder Sachen (einschließlich Werksverkehr) auf der Donau oder auf dem Bodensee aus Steuerlagern oder Zollagern abgegeben wird und Kraftstoffe, die an solche Unternehmen zum Einsatz zu diesen Zwecken auf diesen Gewässern abgegeben werden;
 - 3. Mineralöl, das für Zwecke der amtlichen Aufsicht oder sonstigen behördlichen Aufsicht entnommen wird;
 - 4. Mineralöl, das für Zwecke des Steuerlagers (§ 25 Abs. 2) untersucht und dabei verbraucht wird;
@@ -187,20 +193,20 @@ zu erstatten oder zu vergüten.
 (Anm.: Abs. 5 und Abs. 6 aufgehoben durch BGBl. I Nr. 180/2004)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40062113","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40087533","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Begünstigung für Schienenfahrzeuge**
-§ 7. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Zollamt Wien ein Betrag von 0,199 € je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Zollamt Wien zu stellen.
+§ 7. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Zollamt Wien ein Betrag von 0,249 € je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Zollamt Wien zu stellen.
 (2) Eisenbahnunternehmen im Sinne des Abs. 1 sind Betreiber von Haupt- und Nebenbahnen.
 (3) Eine Vergütung ist ausgeschlossen für Gasöl, das von Schienenfahrzeugen verwendet wurde, die auch zum Einsatz im nicht schienengebundenen Verkehr geeignet sind.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40062115","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 7a","id":"NOR40087534","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Agrardiesel**
 § 7a. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das in land- und forstwirtschaftlichen Fahrzeugen, Maschinen und Geräten zum Antrieb unmittelbar für land- und forstwirtschaftliche Zwecke eingesetzt wird, ist auf Antrag ein gemäß Abs. 3 errechneter Betrag zu vergüten. Als land- und forstwirtschaftliche Zwecke gelten die Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung sowie land- und forstwirtschaftliche Nebengewerbe, soweit sie im Zusammenhang mit Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung stehen.
 (2) Vergütungsberechtigt ist der Betriebsinhaber eines land- und forstwirtschaftlichen Betriebes.
-(3) Der zu vergütende Betrag beträgt 0,199 € je Liter. Die Vergütung errechnet sich nach
+(3) Der zu vergütende Betrag beträgt 0,249 € je Liter. Die Vergütung errechnet sich nach
 - 1. dem tatsächlichen Verbrauch bis zu einer durch Verordnung gemäß Abs. 7 festzulegenden Obergrenze oder
 - 2. einem Pauschalverbrauchsatz, der sich aus der Art und dem Ausmaß der bewirtschafteten Fläche ergibt, in einem vereinfachten Verfahren gemäß Abs. 7.
 (4) Übersteigen insgesamt die gemäß Abs. 1 beantragten Vergütungssummen in einem Kalenderjahr den Betrag von 50 Millionen Euro, wird den Antragstellern der zu vergütende Betrag aliquot bis zu einem Gesamtbetrag der Vergütung von 50 Millionen Euro gekürzt.
@@ -213,10 +219,10 @@ Sie bedient sich geeigneter Dritter, die über die erforderlichen Daten verfüge
 (7) Nähere Bestimmungen betreffend Antragstellung, Antragsfristen, Verfahren, Nachweis der gemäß § 3 Abs. 1 Z 4 entrichteten Mineralölsteuer, Nachweis des tatsächlichen Verbrauchs, Obergrenzen gemäß Abs. 2 Z 1 sowie Festlegung pauschaler Verbrauchssätze sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40062116","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40087535","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Begünstigte Anlagen zur Erzeugung von Wärme und elektrischer Energie**
-§ 8. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das zum Antrieb von Motoren begünstigter Anlagen verwendet wurde, ist von der darauf entfallenden Mineralölsteuer auf Antrag ein Betrag von 0,199 € je Liter zu vergüten.
+§ 8. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das zum Antrieb von Motoren begünstigter Anlagen verwendet wurde, ist von der darauf entfallenden Mineralölsteuer auf Antrag ein Betrag von 0,249 € je Liter zu vergüten.
 (2) Begünstigte Anlagen sind
 - 1. stationäre Anlagen zur gemeinsamen Erzeugung von elektrischer Energie und Wärme (Gesamtenergieanlagen),
 - 2. stationäre Anlagen, die ausschließlich zur Erzeugung elektrischer Energie dienen,
@@ -398,10 +404,10 @@ durch eine Verwendung nach dieser Abgabe und in jenen Fällen, in denen der Kraf
 (8) Ein Bescheid nach § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Steuerschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 oder Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40014015","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 24","id":"NOR40087536","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Nachversteuerung**
-§ 24. (1) Mineralöl, Kraftstoffe und Heizstoffe, für die die Mineralölsteuer zu einem niedrigeren Steuersatz entrichtet wurde, weil sie für einen bestimmten Zweck vorgesehen waren, dürfen ohne vorherige Anzeige bei dem im Abs. 3 angeführten Zollamt zu keinem Zweck verwendet werden, für welchen die Anwendung eines höheren Steuersatzes vorgesehen ist. Die wissentliche Weitergabe zu einem solchen Zweck gilt als Verwendung.
+§ 24. (1) Mineralöl, Kraftstoffe und Heizstoffe, für die die Mineralölsteuer zu einem niedrigeren Steuersatz entrichtet wurde, weil sie für einen bestimmten Zweck vorgesehen waren, dürfen zu keinem Zweck verwendet werden, für welchen die Anwendung eines höheren Steuersatzes vorgesehen ist. Nur in besonders berücksichtigungswürdigen Einzelfällen ist die Verwendung oder Weitergabe zu einem Zweck, für welchen die Anwendung eines höheren Steuersatzes vorgesehen ist, nach vorheriger Anzeige und Entrichtung der Mineralölsteuer bei dem im Abs. 3 bezeichneten Zollamt, zulässig. Die wissentliche Weitergabe zu einem solchen Zweck gilt als Verwendung.
 (2) Wer Mineralöl, Kraftstoffe oder Heizstoffe der im Abs. 1 bezeichneten Art verbotswidrig verwendet oder abgibt, hat für die verbotswidrig verwendeten oder abgegebenen Mengen den Unterschiedsbetrag zwischen der entrichteten und der auf Grund der Verwendung zur Anwendung kommenden Mineralölsteuer zu entrichten (Nachversteuerung). Er hat die verbotswidrige Verwendung oder Abgabe unverzüglich dem Zollamt, in dessen Bereich diese stattgefunden hat oder festgestellt wurde, anzuzeigen und die für die Steuerbemessung maßgeblichen Angaben zu machen. Das Zollamt setzt durch Bescheid den Unterschiedsbetrag fest, der binnen einer Woche nach Bekanntgabe des Bescheides zu entrichten ist. In jenen Fällen, in denen zur Nachversteuerung derselben Mineralöl-, Kraftstoff- oder Heizstoffmenge mehrere Personen verpflichtet sind, ist der Unterschiedsbetrag nur einmal zu entrichten.
 (3) In jenen Fällen, in denen die Verwendung oder Abgabe vorher dem Zollamt, in dessen Bereich diese stattfinden soll, angezeigt wurde (Abs. 1), ist der Unterschiedsbetrag zwischen der entrichteten und der auf Grund der Verwendung zur Anwendung kommenden Mineralölsteuer innerhalb der Fristen des § 23 Abs. 1, 2 und 5 selbst zu berechnen, schriftlich anzumelden und zu entrichten (Nachversteuerung). Wird dieses Verfahren nicht eingehalten, gilt Abs. 2 sinngemäß. In jenen Fällen, in denen zur Nachversteuerung derselben Mineralöl-, Kraftstoff- oder Heizstoffmenge mehrere Personen verpflichtet sind, ist der Unterschiedsbetrag nur einmal zu entrichten.
 (4) Wer Mineralöl der im § 2 Abs. 5 und im § 3 Abs. 1 Z 7 bezeichneten Art gemäß § 4 Abs. 1 Z 9 lit. c auf Grund eines Freischeines unversteuert bezieht und zu anderen Zwecken als zur Erzeugung elektrischer Energie verwendet, hat für jene Mineralölmengen, die nicht auf die Erzeugung elektrischer Energie entfallen, die Mineralölsteuer zu entrichten (Nachversteuerung). Wird das Mineralöl zum Betrieb einer stationären Anlage verwendet, die ausschließlich zur Erzeugung von elektrischer Energie und Wärme dient und in der im Verhältnis zur Wärmeerzeugung zu mindestens einem Drittel elektrische Energie erzeugt wird, ist auf Antrag des zur Nachversteuerung Verpflichteten anstelle dieser Nachversteuerung für die gesamte zum Betrieb der Anlage verwendete Mineralölmenge die Mineralölsteuer zu entrichten, wobei die Mineralölsteuer in diesem Fall für 1 000 kg Flüssiggase oder Heizöle 14,5 Euro beträgt. Die Mineralölsteuer ist innerhalb der Fristen des § 23 Abs. 1 und 5 selbst zu berechnen, bei dem im § 12 Abs. 4 angeführten Zollamt schriftlich anzumelden und zu entrichten.
@@ -417,7 +423,7 @@ Begriff
 (2) Steuerlager im Sinne dieses Bundesgesetzes sind Herstellungsbetriebe oder Mineralöllager, soweit diesen eine Bewilligung nach § 27 oder § 29 erteilt worden ist, sowie in anderen Mitgliedstaaten gelegene Betriebe, die nach den Bestimmungen dieser Mitgliedstaaten als Steuerlager zugelassen sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40062121","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40087537","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
 **Herstellungsbetriebe, Begriff**
 § 26. (1) Herstellungsbetriebe im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe, in welchen Mineralöl gewonnen oder bearbeitet (hergestellt) wird. Ein Bearbeiten ist auch das Mischen von Mineralölen miteinander oder mit anderen Stoffen, wenn das Gemisch ein Mineralöl ist, es sei denn, das Mischen erfolgt in einem Mineralöllager oder bei der Verwendung von steuerfreiem Mineralöl in einem Verwendungsbetrieb.
@@ -427,7 +433,7 @@ Begriff
 - 3. beim Reinigen von Putzstoffen, Arbeitskleidung oder Altpapier,
 wenn das Mineralöl nicht weiter bearbeitet und nicht zum Antrieb von Motoren oder zum Verheizen verwendet, aus dem Steuergebiet verbracht oder vernichtet wird.
 (3) Nicht als Mineralölherstellung gilt, sofern ein Betrieb nicht schon aus einem anderen Grund ein Mineralölherstellungsbetrieb ist,
-- 1. das Mischen von Mineralölen miteinander oder mit Kraftstoffen, Heizstoffen oder anderen Waren, wenn das Gemisch keinem höheren Steuersatz unterliegt als ein der Mineralölsteuer unterliegender Bestandteil oder das Gemisch vom Verbraucher oder bei der Abgabe an den Verbraucher hergestellt wird;
+- 1. das Mischen von Mineralölen miteinander oder mit Kraftstoffen, Heizstoffen oder anderen Waren, wenn die Mineralölsteuer für die einzelnen steuerpflichtigen Bestandteile entrichtet worden ist und die entrichteten Beträge insgesamt nicht niedriger sind als der Mineralölsteuerbetrag, mit dem das Gemisch zu besteuern wäre oder das Gemisch bei der Abgabe in den Hauptbehälter eines Fahrzeuges hergestellt wird;
 - 2. das Beimischen von Schmierstoffen zu Mineralölen zur Herstellung von Zweitaktergemischen;
 - 3. das Beimischen von Kleinstmengen anderer Stoffe zum Verbessern oder zum Kennzeichnen von Mineralölen;
 - 4. ein Vorgang, bei dem gasförmige Kohlenwasserstoffe in einem nach § 4 Abs. 1 Z 11 befreiten Verfahren gewonnen werden;
