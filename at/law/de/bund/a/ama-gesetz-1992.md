@@ -13,9 +13,9 @@ language_status: "official"
 # AMA-Gesetz 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40022986","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40089448","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-§ 1. (Verfassungsbestimmung). Die Erlassung und Aufhebung von Vorschriften wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde versehen werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12078575","since":"1993-07-01"} -->
@@ -41,14 +41,13 @@ language_status: "official"
 - 3. Abwicklung der Förderungsverwaltung im Bereich der Gemeinsamen Agrarpolitik, soweit sie vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der AMA übertragen wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12078577","since":"1993-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40089449","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Organe
+**Organe**
 § 4. (1) Organe der AMA sind
 - 1. der Vorstand,
-- 2. der Verwaltungsrat,
-- 3. die Fachausschüsse und
-- 4. der Kontrollausschuß.
+- 2. der Verwaltungsrat und
+- 3. der Kontrollausschuss.
 (2) Die Mitglieder der Organe müssen zum Nationalrat wählbar sein.
 
 ## § 5
@@ -124,9 +123,9 @@ Verwaltungsrat
 (6) In gleicher Weise wie die Mitglieder ist eine der Mitgliederzahl entsprechende Zahl von Ersatzmitgliedern zu bestellen, die wahlweise zur Vertretung berufen sind. Bezüglich der Ersatzmitglieder sind die Abs. 3 bis 5 anzuwenden. Im Falle der Verhinderung des Vorsitzenden oder eines Vorsitzenden-Stellvertreters hat das für ihn eintretende Ersatzmitglied nur die Befugnisse eines einfachen Mitglieds.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40022990","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40089451","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Rechte und Aufgaben des Verwaltungsrats
+**Rechte und Aufgaben des Verwaltungsrats**
 § 12. Der Verwaltungsrat
 - 1. bestellt die Mitglieder des Vorstands und den Vorstandsvorsitzenden und schließt die Dienstverträge mit ihnen ab,
 - 2. erläßt die Geschäftsordnung und deren Änderungen,
@@ -134,14 +133,11 @@ Rechte und Aufgaben des Verwaltungsrats
 - 4. erläßt grundsätzliche Richtlinien für die Tätigkeit des Vorstands,
 - 5. überwacht die Geschäftsführung des Vorstands,
 - 6. kann sich bei Maßnahmen der Geschäftsführung, die besondere Bedeutung oder Auswirkungen haben, das Zustimmungsrecht vorbehalten. Derartige Maßnahmen sind insbesondere der Erwerb, die Veräußerung und die Belastung von Liegenschaften sowie Investitionen, die bestimmte Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr übersteigen,
-- 7. setzt Fachausschüsse ein und bestellt deren Vorsitzende sowie deren Stellvertreter,
-- 8. setzt einen Kontrollausschuß zur Prüfung der Gebarung der AMA und des Jahresabschlusses ein, bestellt dessen Mitglieder sowie dessen Vorsitzenden und dessen Stellvertreter und beruft sie ab,
-- 9. unterbreitet dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Vorschläge in Angelegenheiten der landwirtschaftlichen Märkte,
-- 10. vollzieht die Aufgaben des eigenen Wirkungsbereichs, soweit hiefür nicht der Vorstand zuständig ist,
-- 11. kann in Angelegenheiten, in denen ein Fachausschuß zur Entscheidung zuständig ist, die Zuständigkeit an sich ziehen, wenn der jeweilige Fachausschuß innerhalb von drei Monaten keinen gültigen Beschluß faßt oder ein Viertel der Mitglieder des jeweiligen Fachausschusses den Übergang der Zuständigkeit zur Entscheidung an den Verwaltungsrat verlangt,
-- 12. kann durch Verordnung nähere Vorschriften erlassen, die für die Markt- und Preisberichterstattung gemäß § 3 Abs. 1 zur Wahrnehmung der durch Gesetz oder Verordnungen übertragenen Aufgaben notwendig sind und soweit keine Verordnungen gemäß § 113 Marktordnungsgesetz zu erlassen sind,
-- 13. kann Fachbeiräte einsetzen, wobei diese Fachbeiräte aus mindestens je einem Vertreter der in § 11 Abs. 1 genannten Stellen bestehen und den Vorsitz ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs namhaft gemachtes Mitglied führt. Die näheren Bestimmungen sind in der Geschäftsordnung festzulegen. Für die Teilnahme an den Sitzungen ist hinsichtlich der Reise- und Aufenthaltsgebühren § 13 Abs. 2 anzuwenden,
-- 14. hat durch Verordnung kostendeckende Tarife für die Leistungen des Qualitätslabors festzulegen. Diese Verordnung bedarf der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen.
+- 7. setzt einen Kontrollausschuß zur Prüfung der Gebarung der AMA und des Jahresabschlusses ein, bestellt dessen Mitglieder sowie dessen Vorsitzenden und dessen Stellvertreter und beruft sie ab,
+- 8. unterbreitet dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Vorschläge in Angelegenheiten der landwirtschaftlichen Märkte,
+- 9. vollzieht die Aufgaben des eigenen Wirkungsbereichs, soweit hiefür nicht der Vorstand zuständig ist,
+- 10. kann durch Verordnung nähere Vorschriften erlassen, die für die Markt- und Preisberichterstattung gemäß § 3 Abs. 1 zur Wahrnehmung der durch Gesetz oder Verordnungen übertragenen Aufgaben notwendig sind und soweit keine Verordnungen gemäß § 23 MOG 2007 zu erlassen sind und
+- 11. kann Fachbeiräte einsetzen, wobei diese Fachbeiräte aus mindestens je einem Vertreter der in § 11 Abs. 1 genannten Stellen bestehen und den Vorsitz ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs (Landwirtschaftskammer Österreich – LKÖ) namhaft gemachtes Mitglied führt. Die näheren Bestimmungen sind in der Geschäftsordnung festzulegen. Für die Teilnahme an den Sitzungen ist hinsichtlich der Reise- und Aufenthaltsgebühren § 13 Abs. 2 anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40022991","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
@@ -159,90 +155,53 @@ Rechte und Aufgaben des Verwaltungsrats
 (3) Der Verwaltungsrat faßt gültige Beschlüsse mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen.
 (4) Beschlüsse des Verwaltungsrats sind vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR12086590","since":"1995-05-05"} -->
-
-Fachausschüsse
-§ 15. (1) Der Verwaltungsrat setzt für die warenbezogenen Fachbereiche Fachausschüsse ein. Die Fachausschüsse haben ihre behördliche Tätigkeit mit 1. Juli 1993 aufzunehmen.
-(2) Für folgende Geschäftsbereiche sind Fachausschüsse einzurichten:
-- 1. Milch und Milchprodukte,
-- 2. Getreide und daraus hergestellte Erzeugnisse sowie Pflanzen aus Alternativkulturen des Getreidebaus
-- 3. Mühlen (Vermahlung von Weizen, Roggen und Triticale zu Mahlprodukten in Mühlen) und
-- 4. Vieh und Fleisch.
-(3) Die Fachausschüsse bestehen aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 bis 6 anzuwenden.
-(4) An den Sitzungen der Fachausschüsse hat das für den jeweiligen Geschäftsbereich zuständige Vorstandsmitglied mit beratender Stimme teilzunehmen. Weiter kann der Vorstandsvorsitzende mit beratender Stimme teilnehmen.
-(5) Den Vorsitz in den Fachausschüssen gemäß Abs. 2 Z 1, 2 und 4 führt jeweils ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und im Fachausschuß gemäß Abs. 2 Z 3 ein von der Wirtschaftskammer Österreich namhaft gemachtes Mitglied. Hinsichtlich des Vorsitzenden-Stellvertreters legt die Geschäftsordnung jeweils eine weitere gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der ein Mitglied für diese Funktion namhaft zu machen ist.
-(6) Die Mitglieder (Ersatzmitglieder) sind ehrenamtlich tätig. § 13 Abs. 2 ist anzuwenden.
-(7) Die Fachausschüsse sind beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muß, anwesend sind. Gültige Beschlüsse sind mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen zu fassen. Beschlüsse der Fachausschüsse sind jeweils vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
-(8) Jede der in § 11 Abs. 1 genannten Stellen ist berechtigt, zu den Sitzungen der Fachausschüsse Sachverständige heranzuziehen. Den Sachverständigen gebühren für ihre Tätigkeit weder Sitzungsgelder noch Reise- und Aufenthaltsgebühren.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR12078589","since":"1993-07-01"} -->
-
-Aufgaben der Fachausschüsse
-§ 16. Mit Ausnahme der dem Verwaltungsrat vorbehaltenen Aufgaben hat
-- 1. der Fachausschuß für Milch und Milchprodukte die dem Milchwirtschaftsfonds übertragenen Angelegenheiten,
-- 2. der Fachausschuß für Getreide, daraus hergestellte Verarbeitungserzeugnisse sowie Pflanzen aus Alternativkulturen des Getreidebaus die dem Getreidewirtschaftsfonds übertragenen Angelegenheiten,
-- 3. der Fachausschuß für Mühlen (Vermahlung von Weizen, Roggen und Triticale zu Mahlprodukten in Mühlen) die dem Mühlenfonds übertragenen Angelegenheiten und
-- 4. der Fachausschuß Vieh und Fleisch die der Vieh- und Fleischkommission und der Unterkommission der Vieh- und Fleischkommission übertragenen Angelegenheiten
-wahrzunehmen, soweit diese nicht auf Grund der Geschäftsordnung zur selbständigen Erledigung dem Vorstand oder einzelnen Vorstandsmitgliedern übertragen wurden.
-
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40022992","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40089452","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Kontrollausschuß
+**Kontrollausschuß**
 § 17. (1) Der Kontrollausschuß besteht aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 und 4 mit der Maßgabe anzuwenden, daß an die Stelle des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Verwaltungsrat tritt. Ferner ist § 11 Abs. 5 und 6 anzuwenden.
 (2) Den Vorsitz im Kontrollausschuß führt jeweils ein von der Bundesarbeitskammer namhaft gemachtes Mitglied. Hinsichtlich dessen Stellvertreter legt die Geschäftsordnung die gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der dieser Stellvertreter namhaft zu machen ist.
 (3) Die Ersatzmitglieder sind wahlweise zur Vertretung der Mitglieder berufen. Im Falle der Verhinderung des Vorsitzenden oder dessen Stellvertreters hat das für ihn eintretende Ersatzmitglied nur die Befugnisse eines einfachen Mitglieds.
 (4) Der Vorsitzende und dessen Stellvertreter haben Anspruch auf eine angemessene Entschädigung. § 13 Abs. 1 ist dabei anzuwenden. Die übrigen Mitglieder und Ersatzmitglieder des Kontrollausschusses sind ehrenamtlich tätig. § 13 Abs. 2 ist für die übrigen Mitglieder und Ersatzmitglieder anzuwenden.
 (5) Der Kontrollausschuß ist beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muß, anwesend sind. Gültige Beschlüsse sind mit einfacher Stimmenmehrheit zu fassen. Mitglieder des Kontrollausschusses, deren Anträge nicht die erforderliche Mehrheit erreicht haben, können die Aufnahme eines Minderheitsberichts in den Bericht gemäß Abs. 6 verlangen.
 (6) Der Kontrollausschuß hat die Gebarung und den Jahresabschluß zu prüfen und darüber dem Verwaltungsrat einen Bericht zu erstatten.
-(7) Mitglieder (Ersatzmitglieder) des Kontrollausschusses dürfen nicht Mitglied des Vorstands, des Verwaltungsrats oder eines Fachausschusses sein.
+(7) Mitglieder (Ersatzmitglieder) des Kontrollausschusses dürfen nicht Mitglied des Vorstands oder des Verwaltungsrats sein.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40022993","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40089453","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-**Einschaltung von Wirtschaftsprüfern und Auskunftspflicht**
-**des Vorstands**
-§ 18. (1) Der Jahresabschluß der gemäß § 39a errichteten Gesellschaft ist durch einen beeideten Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft zu prüfen.
+**Einschaltung von Wirtschaftsprüfern und Auskunftspflicht des Vorstands**
+§ 18. (1) Der Jahresabschluß der gemäß § 39a errichteten Gesellschaften ist durch einen beeideten Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft zu prüfen.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, der Bundesminister für Finanzen, der Vorstand oder der Verwaltungsrat können beeidete Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft mit der Prüfung der Gebarung beauftragen, wenn es insbesondere aus Gründen der Überprüfung der Sparsamkeit und Effizienz der Verwendung von Mitteln und des Arbeitsumfanges notwendig erscheint.
 (3) Die Wirtschaftsprüfer können vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung ihrer Prüfungspflicht erfordert. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß und der Geschäftsbericht, soweit er den Jahresabschluß erläutert, den einschlägigen Vorschriften entsprechen und der Vorstand die verlangten Aufklärungen und Nachweise erbracht hat. Der Bericht ist dem Vorstand, dem Verwaltungsrat und den Bundesministern für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Finanzen vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40022994","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40089454","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Finanzplan (Voranschlag)
+**Finanzplan (Voranschlag)**
 § 19. (1) Der Vorstand hat für jedes Finanzjahr (= Kalenderjahr) einen Finanzplan (einschließlich des Personalplanes) aufzustellen, der bei Vorliegen der Zustimmung gemäß Abs. 5 und 6 bei der Haushaltsführung und Personalbewirtschaftung eine bindende Grundlage darstellt.
-(2) Im Finanzplan sind - mit Ausnahme der der gemäß § 39a errichteten Gesellschaft zur Verfügung stehenden Mittel und der aus dem Gemeinschaftshaushalt sowie der von Bund und Ländern zur Abwicklung von gemeinschaftsrechtlichen Maßnahmen oder sonstigen Förderungsmaßnahmen zur Verfügung zu stellenden Mittel - sämtliche im folgenden Jahr zu erwartenden Einnahmen und voraussichtlich zu leistenden Ausgaben der AMA voneinander getrennt in voller Höhe (brutto) aufzunehmen. Die Voranschlagsbeträge sind zu errechnen, wenn dies nicht möglich ist, zu schätzen.
+(2) Im Finanzplan sind – mit Ausnahme der der gemäß § 39a errichteten Gesellschaften zur Verfügung stehenden Mittel und der aus dem Gemeinschaftshaushalt sowie der von Bund und Ländern zur Abwicklung von gemeinschaftsrechtlichen Maßnahmen oder sonstigen Förderungsmaßnahmen zur Verfügung zu stellenden Mittel – sämtliche im folgenden Jahr zu erwartenden Einnahmen und voraussichtlich zu leistenden Ausgaben der AMA voneinander getrennt in voller Höhe (brutto) aufzunehmen. Die Voranschlagsbeträge sind zu errechnen, wenn dies nicht möglich ist, zu schätzen.
 (3) Durch den Personalplan des jährlichen Finanzplanes ist die zulässige Anzahl der Bediensteten der AMA festzulegen. Hiebei dürfen Planstellen nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben der AMA zwingend notwendig sind.
-(4) Der Finanzplan für das nächste Jahr (einschließlich des Personalplanes) ist samt Erläuterung dem Verwaltungsrat bis 15. April des laufenden Jahres zur Beschlußfassung vorzulegen. Der Beschluß des Verwaltungsrates ist dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen bis spätestens 15. Mai des laufenden Jahres zu übermitteln.
-(5) Der Finanzplan (einschließlich des Personalplanes) bedarf vor seinem Wirksamwerden der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen. Die Zustimmung gilt als erteilt, wenn sie nicht bis 30. Oktober des laufenden Jahres versagt wird.
+(4) Der Finanzplan für das nächste Jahr (einschließlich des Personalplanes) ist samt Erläuterung dem Verwaltungsrat bis 30. Juni des laufenden Jahres zur Beschlussfassung vorzulegen. Der Beschluss des Verwaltungsrates ist dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen bis spätestens 15. Juli des laufenden Jahres zu übermitteln. Soweit dies zur Erstellung des Bundeshaushalts erforderlich erscheint, hat die AMA auf Aufforderung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vor dem im ersten Satz genannten Termin eine Schätzung des Mittelbedarfs vorzulegen.
+(5) Der Finanzplan (einschließlich des Personalplanes) bedarf vor seinem Wirksamwerden der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen. Die Zustimmung gilt als erteilt, wenn sie nicht bis 31. Oktober des laufenden Jahres versagt wird.
 (6) Für Änderungen des Finanzplanes (einschließlich des Personalplanes) sind die Abs. 4 und 5 mit der Maßgabe anzuwenden, daß die Änderungen unverzüglich nach Beschlußfassung den Bundesministern für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Finanzen vorzulegen sind und die Zustimmung als erteilt gilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Beschlusses bei den Bundesministern (Datum des Eingangsstempels) versagt wird.
 (7) Durch eine im Finanzplan (einschließlich des Personalplanes) angeführte bindende Grundlage werden Ansprüche oder Verbindlichkeiten weder begründet noch aufgehoben.
-(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen unter sinngemäßer Heranziehung der haushaltsrechtlichen Vorschriften des Bundes durch Verordnung nähere Bestimmungen über die inhaltliche Ausgestaltung des Finanzplanes und des Personalplanes sowie hinsichtlich der Mittelanforderung und - bereitstellung und sonstiger damit in Zusammenhang stehender Meldungen zu erlassen.
-
-## § 19a
-<!-- {"label":"§ 19a","id":"NOR12089243","since":"1998-01-01"} -->
-
-Zeitliche Abgrenzung
-§ 19a. (1) Für die Zugehörigkeit zur Rechnung eines Finanzjahres ist unter Berücksichtigung der Abs. 2 und 3 der Zeitpunkt maßgebend, in dem die Einnahmen zufließen und die Ausgaben geleistet werden. Die Ausgaben gelten im Rahmen der Rechnungslegung auch als tatsächlich geleistet, wenn der für die Zahlung der AMA bestimmte Datenträger oder sein Inhalt von der Buchhaltung an die Kreditunternehmung weitergegeben worden ist.
-(2) Ausgaben für Schulden, die im abgelaufenen Finanzjahr entstanden und fällig geworden sind und über die entweder eine Rechnung bis spätestens zum Ablauf dieses Finanzjahres eingelangt ist oder die bis zu diesem Zeitpunkt anerkannt worden sind, dürfen noch bis zum 20. Jänner des folgenden Jahres zu Lasten des Finanzplanes des abgelaufenen Finanzjahres geleistet werden.
-(3) Zahlungen der AMA, die wegen ihrer zeitgerechten Leistung im folgenden Finanzjahr vor dessen Beginn angewiesen werden, sind dem Finanzjahr zuzurechnen, in dem die Fälligkeit liegt.
+(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen unter sinngemäßer Heranziehung der haushaltsrechtlichen Vorschriften des Bundes durch Verordnung nähere Bestimmungen über die inhaltliche Ausgestaltung des Finanzplanes und des Personalplanes sowie hinsichtlich der Mittelanforderung und – bereitstellung und sonstiger damit in Zusammenhang stehender Meldungen zu erlassen.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40022995","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 19b","id":"NOR40089455","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Ermächtigung zur Kreditaufnahme
-§ 19b. Die AMA wird ermächtigt, zur Finanzierung der Durchführung von Maßnahmen im Rahmen der gemeinsamen Marktorganisationen gemäß Abschnitt F des Marktordnungsgesetzes 1985 Kredite aufzunehmen. Die Kreditaufnahme erfolgt in dem Umfang, in dem Ausgaben geleistet werden müssen und entsprechende Mittel aus dem Gemeinschaftshaushalt noch nicht zur Verfügung gestellt sind. Zur Aufnahme der Kredite ist die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen erforderlich.
+**Ermächtigung zur Kreditaufnahme**
+§ 19b. Die AMA wird ermächtigt, zur Finanzierung der Durchführung von Maßnahmen im Rahmen der gemeinsamen Marktorganisationen gemäß MOG 2007 Kredite aufzunehmen. Die Kreditaufnahme erfolgt in dem Umfang, in dem Ausgaben geleistet werden müssen und entsprechende Mittel aus dem Gemeinschaftshaushalt noch nicht zur Verfügung gestellt sind. Zur Aufnahme der Kredite ist die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen erforderlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40022996","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40089456","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Jahresabschluß
-§ 20. (1) Die Abschlußrechnung über die im Rahmen des Finanzplanes getätigten Einnahmen und Ausgaben ist unter Beachtung der Bestimmungen über die zeitliche Abgrenzung mit Stichtag 31. Dezember eines jeden Jahres in Form eines Jahresabschlusses durch Gegenüberstellung des genehmigten Finanzplanes mit dem tatsächlichen Gebarungsvollzug samt Erläuterungen entsprechend den Bestimmungen der Rechnungslegungsverordnung, BGBl. Nr. 150/1990, in der jeweils geltenden Fassung aufzustellen. Die im Jahresabschluß ausgewiesenen Ergebnisse müssen mit den Verrechnungsdaten der Buchhaltung übereinstimmen.
+**Jahresabschluß**
+§ 20. (1) Der Jahresabschluss des Haushaltsbereiches und der Lagebericht sind unter sinngemäßer Anwendung der §§ 189 – ausgenommen § 198 Abs. 8 Z 4 lit. b) – bis 243 Unternehmensgesetzbuch – UGB, dRGBl. S. 219/1897 in der jeweils geltenden Fassung, zu erstellen und durch einen Abschlussprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 UGB zu prüfen.
 (2) Der Jahresabschluß ist dem Verwaltungsrat vom Vorstand zur Beschlußfassung vorzulegen. Vor Beschlußfassung über den Jahresabschluß hat der Kontrollausschuß dem Verwaltungsrat über das Ergebnis seiner Prüfung des Jahresabschlusses zu berichten.
 (3) Bei ordnungsgemäßer Geschäftsführung hat der Verwaltungsrat den Vorstand zu entlasten.
-(4) Der Vorstand hat den Jahresabschluß und, soweit ein Entlastungsbeschluß vorliegt, den Entlastungsbeschluß des Verwaltungsrates bis 15. März des der Gültigkeit des Finanzplanes nachfolgenden Jahres dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen vorzulegen. Die Entlastung wird nur wirksam, wenn sie von den Bundesministern für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Finanzen bestätigt worden ist. Diese Bestätigung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Entlastungsbeschlusses bei den Bundesministern (Datum des Eingangsstempels) versagt wird.
+(4) Der Vorstand hat den Jahresabschluss und den Lagebericht und, soweit ein Entlastungsbeschluss vorliegt, den Entlastungsbeschluss des Verwaltungsrates bis 31. Mai des nachfolgenden Jahres dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen vorzulegen. Die Entlastung wird nur wirksam, wenn sie von beiden Bundesministern bestätigt worden ist. Diese Bestätigung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Entlastungsbeschlusses bei den Bundesministern (Datum des Poststempels) versagt wird.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12078594","since":"1992-07-01"} -->
@@ -257,44 +216,48 @@ Jahresabschluß
 § 21. Die Organe der AMA haben für die Haushaltsführung die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR12087831","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 21a","id":"NOR40089457","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-2. Abschnitt
-Aufbringung von Beiträgen zur Förderung des Agrarmarketings
-Beitragszweck
-§ 21a. Der Agrarmarketingbeitrag (im folgenden Beitrag genannt) wird für folgende Zwecke erhoben:
-- 1. zur Förderung und Sicherung des Absatzes von inländischen land- und forstwirtschaftlichen Erzeugnissen und daraus hergestellten Erzeugnissen;
+**2. Abschnitt**
+**Beitragszweck**
+§ 21a. (1) Der Agrarmarketingbeitrag (im folgenden Beitrag genannt) wird für folgende Zwecke erhoben:
+- 1. zur Förderung und Sicherung des Absatzes von land- und forstwirtschaftlichen Erzeugnissen und daraus hergestellten Erzeugnissen;
 - 2. zur Erschließung und Pflege von Märkten für diese Erzeugnisse im In- und Ausland;
 - 3. zur Verbesserung des Vertriebs dieser Erzeugnisse;
-- 4. zur Förderung von allgemeinen Maßnahmen zur Qualitätsverbesserung und -sicherung bezüglich dieser Erzeugnisse (insbesondere der entsprechenden landwirtschaftlichen Erzeugnisse) sowie zur Vermittlung von für die Verbraucher relevanten Informationen hinsichtlich Qualität und sonstiger Produkteigenschaften dieser Erzeugnisse;
-- 5. zur Förderung sonstiger Marketingmaßnahmen (insbesondere damit zusammenhängen der Serviceleistungen und Personalkosten).
+- 4. zur Förderung von allgemeinen Maßnahmen zur Qualitätsverbesserung und sicherung bezüglich dieser Erzeugnisse (insbesondere der entsprechenden landwirtschaftlichen Erzeugnisse) sowie zur Vermittlung von für die Verbraucher relevanten Informationen hinsichtlich Qualität, Aspekte des Verbraucherschutzes und des Wohlergehens der Tiere sowie sonstiger Produkteigenschaften dieser Erzeugnisse;
+- 5. zur Förderung sonstiger Marketingmaßnahmen (insbesondere damit zusammenhängender Serviceleistungen und Personalkosten).
+(2) Im Rahmen der Maßnahmen gemäß Abs. 1 wird die AMA ermächtigt, Richtlinien für die Vergabe und Verwendung von Gütezeichen zur Kennzeichnung qualitativ hochwertiger landwirtschaftlicher Erzeugnisse und daraus hergestellter Erzeugnisse festzulegen. Diese Richtlinien bedürfen der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen kein schriftlicher Widerspruch durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erfolgt.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR12092169","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
+<!-- {"label":"§ 21b","id":"NOR40089458","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 21b. Im Sinne dieses Abschnitts sind:
 - 1. Milch: Kuhmilch, frisch, weder eingedickt noch gezuckert;
 - 2. Versand: die Übernahme von Milch und deren Weiterleitung zur Bearbeitung oder Verarbeitung;
 - 3. Bearbeitungs- und Verarbeitungsbetrieb:
-Abnehmer im Sinne des Art. 9 lit. e der Verordnung (EWG) Nr. 3950/92 des Rates über die Erhebung einer Zusatzabgabe im Milchsektor;
+Abnehmer im Sinne des Art. 5 lit. e der Verordnung (EG) Nr. 1788/2003 über die Erhebung einer Abgabe im Milchsektor (ABl. Nr. L 270 vom 21.10.2003, S. 123);
 - 4. Getreide: Weizen, Roggen, Gerste, Mais, Hafer, Triticale und Menggetreide, für den menschlichen Genuß;
 - 5. Handelsvermahlung: jede Vermahlung, die keine Lohnvermahlung für landwirtschaftliche Selbstversorger ist;
 - 6. Schlachtgeflügel: Masthühner und Truthühner, die zum Schlachten bestimmt sind;
 - 7. Legehennen: Hennen ab dem ersten Legebeginn;
-- 8. Kälber: Jungrinder bis 220 kg, die zum Schlachten bestimmt sind und ausschließlich mit Milch und Milchaustauschfutter gefüttert werden;
+- 8. Kälber: Jungrinder bis zu sechs Monaten, die zum Schlachten bestimmt sind;
 - 9. Obst: Kern-, Stein- und Beerenobst;
 - 10. Gartenbauerzeugnisse: Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut);
 - 11. Großhandel: Weiterverkauf einer Ware ohne eigene Bearbeitung oder Verarbeitung an andere als an Letztverbraucher;
 - 12. Übernahme: Erwerb der Verfügungsmacht über eine Ware;
 - 13. Erzeugerzusammenschluß: Vereinigung mehrerer Erzeuger in welcher Rechtsform auch immer zum Zweck der gemeinsamen Vermarktung von Obst, Gemüse und Kartoffeln;
 - 14. Weingartenflächen: im Rebflächenverzeichnis eingetragene und bepflanzte Flächen;
-- 15. Wein: Tafelwein, Landwein und Qualitätswein im Sinne des Weingesetzes 1999, BGBl. I Nr. 141/1999.
+- 15. Wein: Tafelwein, Landwein und Qualitätswein im Sinne des Weingesetzes 1999, BGBl. I Nr. 141/1999;
+- 16. Erstmaliges Inverkehrbringen von Wein:
+  - a) Zukauf von Wein in Behältnissen mit einem Inhalt über 50 Liter samt Abfüllung dieses zugekauften Weines in Behältnissen mit einem Inhalt bis zu 50 Liter oder
+  - b) Erzeugung von Wein aus zugekauften Trauben samt Abfüllung dieses aus zugekauften Trauben erzeugten Weines in Behältnissen mit einem Inhalt bis zu 50 Liter oder
+  - c) Verbringung oder Export dieses zugekauften oder aus zugekauften Trauben erzeugten Weines in Behältnissen mit einem Inhalt über 50 Liter außerhalb des Bundesgebietes.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR12092170","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
+<!-- {"label":"§ 21c","id":"NOR40089459","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Beitragsgegenstand
+**Beitragsgegenstand**
 § 21c. (1) Bei
 - 1. Übernahme von Milch zum Versand oder zur Bearbeitung oder Verarbeitung,
 - 2. Vermahlung von Getreide im Rahmen einer Handelsvermahlung,
@@ -304,72 +267,71 @@ Beitragsgegenstand
 - 6. Erzeugung von Kartoffeln (ausgenommen Kartoffeln zur Stärke- und Alkoholerzeugung),
 - 7. Erzeugung oder Kultivierung von Gartenbauerzeugnissen,
 - 8. Bewirtschaftung von Weingartenflächen,
-- 9. erstmaligem Inverkehrbringen von Wein in Behältnissen mit einem Inhalt bis zu 50 Liter sowie in Behältnissen mit einem Inhalt über 50 Liter, soweit diese außerhalb des Bundesgebietes verbracht werden,
+- 9. erstmaligem Inverkehrbringen von Wein
 ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (2) Auf eingeführte Waren mit Ursprung im Ausland werden keine Beiträge erhoben, wenn vom Beitragsschuldner der Ursprung im Ausland nachgewiesen wird.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40022997","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 21d","id":"NOR40089460","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 Beitragshöhe
-§ 21d. (1) Die AMA hat bis Ende Oktober jedes Jahres für das nächstfolgende Kalenderjahr durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 Z 1 bis 7 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
-(1a) Für das Kalenderjahr 1996 sind die Beitragssätze für die in Abs. 2 Z 9 bis 16 genannten Erzeugnisse abweichend von Abs. 1 durch die AMA bis 31. August 1996 festzusetzen.
-(2) Der Höchstbeitrag beträgt für
-Euro je Bezugseinheit
-1. Milch ................... 5,45 € je t übernommene Milch
-2. Getreide ................ 3,27 € je t Handelsvermahlung
-3. Rinder, zum Schlachten
-bestimmt ................ 10,90 € je Stück geschlachtetes
-Rind
-4. Kälber, zum Schlachten
-bestimmt ................ 2,18 € je Stück geschlachtetes
-Kalb
+§ 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 Z 1 bis 7 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
+(1a) Die durch Verordnung der AMA, Verlautbarungsblatt der AMA Nr. 11/2006, für das Kalenderjahr 2007 festgesetzten Beitragssätze bleiben bis zu einer Neufestsetzung gemäß Abs. 1 weiter in Geltung.
+(2) Der Höchstbeitrag in Euro je Bezugseinheit beträgt für
+1. Milch ......................... 5,50 € je t übernommene Milch
+2. Getreide ...................... 3,50 € je t Handelsvermahlung
+3. Rinder, zum Schlachten bestimmt 11,00 € je Stück
+geschlachtetes Rind
+4. Kälber, zum Schlachten bestimmt 2,50 € je Stück
+geschlachtetes Kalb
 5. Schweine, zum Schlachten
-bestimmt ................ 2,18 € je Stück geschlachtetes
-Schwein
-6. Lämmer, Schafe, zum
-Schlachten bestimmt ..... 2,18 € je Stück geschlachtetes
-Lamm, Schaf
-7. Schlachtgeflügel ........ 2,18 € je 100 kg Lebendgewicht
-8. Legehennen .............. 6,54 € je 100 Stück Legehennen
-9. Gemüse, im Glashaus
-gezogen ................. 726,73 € je ha
-10. Gemüse, im Folienhaus
-gezogen ................. 508,71 € je ha
-11. Frischmarktgemüse
-intensiv (mit mindestens
-zwei Ernten pro Jahr und
-Fläche) ................. 94,47 € je ha
-12. Frischmarktgemüse
-extensiv (eine Ernte pro
-Jahr und Fläche) ........ 47,24 € je ha
-13. Einlegegurken ........... 36,34 € je ha
-14. sonstiges
-Verarbeitungsgemüse ..... 14,53 € je ha
-15. Intensivobstbau ......... 72,67 € je ha
-16. Kartoffeln .............. 29,07 € je ha
-17. Gartenbauerzeugnisse .... 2,18 € je zehn Flächeneinheiten
+bestimmt ...................... 2,50 € je Stück
+geschlachtetes Schwein
+6. Lämmer, Schafe, zum Schlachten
+bestimmt ...................... 2,50 € je Stück
+geschlachtetes Lamm, Schaf
+7. Schlachtgeflügel .............. 2,50 € je 100 kg
+Lebendgewicht
+8. Legehennen .................... 7,00 € je 100 Stück
+Legehennen
+9. Gemüse, im Glashaus gezogen ... 727,00 € je ha
+10. Gemüse, im Folienhaus gezogen . 509,00 € je ha
+11. Frischmarktgemüse intensiv (mit
+mindestens zwei Ernten pro Jahr
+und Fläche) ................... 94,50 € je ha
+12. Frischmarktgemüse extensiv
+(eine Ernte pro Jahr und
+Fläche) ....................... 47,50 € je ha
+13. Einlegegurken ................. 36,50 € je ha
+14. sonstiges Verarbeitungsgemüse . 15,00 € je ha
+15. Intensivobstbau ............... 73,00 € je ha
+16. Kartoffeln .................... 29,50 € je ha
+17. Gartenbauerzeugnisse .......... 2,50 € je zehn
+Flächeneinheiten.
 (3) Der Beitrag beträgt für Wein 54,50 € je ha Weingartenfläche sowie 1,09 € je 100 l Wein.
+(4) Die AMA wird ermächtigt, durch Verordnung hinsichtlich der Entrichtung des Agrarmarketingbeitrags für Wein nähere Bestimmungen festzulegen, insbesondere die Voraussetzungen und näheren Bedingungen, unter denen ein bereits entrichteter Flächenbeitrag auf den Literbeitrag angerechnet werden kann.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40077589","since":"2006-01-21","amended_by":"BGBl. I Nr. 13/2006"} -->
+<!-- {"label":"§ 21e","id":"NOR40089462","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Beitragsschuldner**
 § 21e. (1) Beitragsschuldner ist:
 - 1. für Milch der Versender oder der Inhaber des Bearbeitungs- und Verarbeitungsbetriebs, soweit nicht bereits ein Versender oder Inhaber eines anderen Bearbeitungs- und Verarbeitungsbetriebs beitragspflichtig ist;
 - 2. für Getreide der Inhaber der Mühle;
-- 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. Nr. 522/1982 (Anm.: richtig: BGBl. I Nr. 13/2006), unterliegenden Tiere geschlachtet werden und monatlich jeweils mehr als fünf Tiere geschlachtet werden;
+- 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006 in der jeweils geltenden Fassung(Anm. 1), unterliegenden Tiere geschlachtet werden und monatlich jeweils mehr als fünf Tiere geschlachtet werden;
 - 4. für Schlachtgeflügel der Inhaber der Geflügelschlächterei, sofern jährlich mindestens 5 000 Tiere geschlachtet werden;
 - 5. für Legehennen der Inhaber des Betriebs, der mehr als 500 Legehennen hält;
-- 6. für Gemüse und Obst der Bewirtschafter der Gemüse- und Obstanbauflächen, soweit die Flächen je Bewirtschafter bei Glashaus- oder Folienhausbewirtschaftung ein Mindestausmaß von 400 m2, bei Freilandbewirtschaftung ein Mindestausmaß von 0,25 ha aufweisen;
+- 6. für Gemüse und Obst der Bewirtschafter der Gemüse- und Obstanbauflächen, soweit die Flächen je Bewirtschafter bei Glashaus- oder Folienbewirtschaftung ein Mindestausmaß von 400 m², bei Freilandbewirtschaftung ein Mindestausmaß von 0,5 ha aufweisen;
 - 7. für Kartoffeln der Bewirtschafter der Kartoffelanbauflächen, die je Bewirtschafter ein Mindestausmaß von 0,5 ha aufweisen;
 - 8. für Gartenbauerzeugnisse der Inhaber des Betriebs, der Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut) auf einer Mindestgrundfläche von 200 Flächeneinheiten erzeugt oder kultiviert. Als Flächeneinheiten gelten folgende Anbauflächen:
   - a) bei Schnittblumen, Zierpflanzen oder deren Pflanzgut:
-10,0 m2 Freiland, 2,0 m2 Niederglasflächen (befestigte Mist- und Frühbeete), 1,0 m2 Gewächshaus oder beheizbares Folienhaus.
+10,0 m² Freiland, 2,0 m² Niederglasflächen (befestigte Mist- und Frühbeete), 1,0 m² Gewächshaus oder beheizbares Folienhaus.
   - b) bei Zier- und Nutzgehölzen oder deren Pflanzgut: 20,0 m2 Freiland.
 Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen Wechsel oder gemischt angebaut, gelten als Flächeneinheit die Quadratmetersätze derjenigen Pflanzen, deren Anbau überwiegt;
-- 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen, die je Bewirtschafter ein Gesamtausmaß von 0,3 ha übersteigen, sowie hinsichtlich des Beitrags auf die abgefüllte Menge die Winzergenossenschaft oder der Inhaber des Handelsbetriebes, die (der) Wein, der in Behältnissen mit einem Inhalt bis zu 50 Liter abgefüllt ist, erstmals in Verkehr bringt oder in Behältnissen mit einem Inhalt über 50 Liter außerhalb des Bundesgebietes verbringt.
+- 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen, die je Bewirtschafter ein Gesamtausmaß von 0,5 ha übersteigen, sowie hinsichtlich des Literbeitrags die Winzergenossenschaft oder der Inhaber des Handelsbetriebes, die (der) Wein erstmals in Verkehr bringt.
 (2) Der Verwaltungsrat kann festlegen, in welchem Ausmaß in den Fällen des Abs. 1 Z 1, 2, 3 und 4 der zu entrichtende Beitrag auf den jeweiligen Erzeuger überwälzt werden kann.
+______________
+(Anm. 1: Art. 3 Z 23 der Novelle BGBl. I Nr. 55/2007 lautet: „In § 21e Abs. 1 Z 3 wird die Wortfolge „Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982“ durch die Wortfolge „Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006 in der jeweils geltenden Fassung,“ ersetzt.“. Die Anweisung konnte nur teilweise durchgeführt werden, da der Begriff „Fleischuntersuchungsgeetz“ bereits mit Novelle BGBl. I Nr. 13/2006 ersetzt wurde.
 
 ## § 21f
 <!-- {"label":"§ 21f","id":"NOR40022998","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
@@ -389,12 +351,12 @@ Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen W
 (3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 363 € ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 363 € beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40022999","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 21g","id":"NOR40089463","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Beitragserklärung
-§ 21g. (1) Der Beitragsschuldner hat bis zu dem in § 21f Abs. 2 oder 3 genannten Termin unter Verwendung eines hiefür von der AMA aufgelegten Vordrucks eine Beitragserklärung einzureichen, in der er in den Fällen des § 21f Abs. 1 Z 1 bis 3 den für den Vormonat zu entrichtenden Beitrag, in den Fällen des § 21f Abs. 1 Z 5 den für das Vorjahr und in den Fällen des § 21f Abs. 1 Z 4 und 6 den für die jeweils vorangehenden drei Monate zu entrichtenden Beitrag selbst zu berechnen hat.
+**Beitragserklärung**
+§ 21g. (1) Der Beitragsschuldner hat bis zu dem in § 21f Abs. 2 oder 3 genannten Termin unter Verwendung eines hiefür von der AMA aufgelegten Vordrucks eine Beitragserklärung einzureichen, in der er in den Fällen des § 21f Abs. 1 Z 1 bis 3 den für den Vormonat zu entrichtenden Beitrag, in den Fällen des § 21f Abs. 1 Z 5 lit. a den für das laufende Jahr und in den Fällen des § 21f Abs. 1 Z 5 lit. b und c den für das Vorjahr und in den Fällen des § 21f Abs. 1 Z 4 und 6 den für die jeweils vorangehenden drei Monate zu entrichtenden Beitrag selbst zu berechnen hat.
 (2) Wird der Beitrag vom Beitragsschuldner nicht, nicht rechtzeitig oder nicht in der richtigen Höhe entrichtet, so hat die AMA den Beitrag mit Bescheid vorzuschreiben.
-(3) Stellt die AMA fest, dass der Beitrag nicht oder nicht in der richtigen Höhe entrichtet wurde, kann sie eine Erhöhung bis zum Zweifachen des Beitrags vorschreiben. Bei der Festsetzung dieser Erhöhung ist zu berücksichtigen, inwieweit dem Beitragsschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Beitragsschuld zugemutet werden konnte und die Nichtentrichtung oder nicht richtige Entrichtung erstmalig oder wiederholt erfolgt ist. Bei verspäteter Entrichtung kann die AMA, soweit es im Einzelfall keine unbillige Härte bedeutet, Verzugszinsen vorschreiben, deren Höhe den Basiszinssatz um 3 vH übersteigt.
+(3) Stellt die AMA fest, dass der Beitrag nicht oder nicht in der richtigen Höhe entrichtet wurde, kann sie eine Erhöhung bis zum Zweifachen des Beitrags vorschreiben. Bei der Festsetzung dieser Erhöhung ist zu berücksichtigen, inwieweit dem Beitragsschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Beitragsschuld zugemutet werden konnte und die Nichtentrichtung oder nicht richtige Entrichtung erstmalig oder wiederholt erfolgt ist. Bei verspäteter Entrichtung kann die AMA, soweit es im Einzelfall keine unbillige Härte bedeutet, Säumniszuschläge vorschreiben.
 
 ## § 21h
 <!-- {"label":"§ 21h","id":"NOR12092173","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
@@ -443,14 +405,15 @@ Beitragserklärung
 (2) In den Fällen des § 21c Abs. 1 Z 8 und 9 wird - unbeschadet der Kontrolle durch Organe der AMA oder von ihr beauftragte Sachverständige - auch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (Bundeskellereiinspektion) ermächtigt, Kontrollen gemäß Abs. 1 durchzuführen.
 
 ## § 21l
-<!-- {"label":"§ 21l","id":"NOR40023002","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 21l","id":"NOR40089464","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Strafbestimmung
+**Strafbestimmung**
 § 21l. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, ist wegen Verwaltungsübertretung von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 630 € zu bestrafen, wer
 - 1. seinen Verpflichtungen gemäß § 21g Abs. 1 oder § 21h Abs. 1 nicht nachkommt oder
 - 2. eine Prüfung, Besichtigung oder Einsichtnahme in geschäftliche Unterlagen nicht duldet oder sonst einer Verpflichtung gemäß § 21k nicht nachkommt oder
 - 3. durch unrichtige oder unvollständige Angaben bewirkt, daß der Beitrag ganz oder teilweise nicht entrichtet wird.
 (2) Der Versuch ist strafbar. Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
+(2a) Für Bestrafungen gemäß Abs. 1 ist in erster Instanz jene Bezirksverwaltungsbehörde zuständig, in deren Sprengel der Beitragsschuldner seinen Hauptwohnsitz hat. Ist der Beitragsschuldner eine juristische Person, eine Personengesellschaft des Handelsrechts oder eine eingetragene Erwerbsgesellschaft, so ist für die örtliche Zuständigkeit deren Sitz maßgebend; bei Fehlen eines Sitzes der Ort, in dem hauptsächlich die Tätigkeit ausgeübt wird.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsstrafbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieses Abschnitts anhängigen Strafverfahren zu verständigen.
 
 ## § 22
@@ -500,10 +463,10 @@ Personal
 (7) Zusätzlich zu der gemäß Abs. 5 möglichen Übertragung von Angelegenheiten auf einzelne Abteilungen und Referate können innerhalb eines Geschäftsbereichs Angelegenheiten der Vollziehung von Maßnahmen zur selbständigen Behandlung auf einzelne Bedienstete durch das für den jeweiligen Geschäftsbereich zuständige Vorstandsmitglied übertragen werden, soweit dies für eine rasche und zweckmäßige Geschäftsbehandlung erforderlich ist und die sachliche und rechtliche Ordnungsgemäßheit der Geschäftsbehandlung gewährleistet ist. Die Abs. 5 und 6 sind anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40023006","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40089466","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Aufsicht
-§ 25. (1) Zur Ausübung des Aufsichtsrechts ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu den Sitzungen des Verwaltungsrates und der Fachausschüsse einzuladen. Er kann sich durch Bedienstete seines Bundesministeriums vertreten lassen.
+**Aufsicht**
+§ 25. (1) Zur Ausübung des Aufsichtsrechts ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu den Sitzungen des Verwaltungsrates einzuladen. Er kann sich durch Bedienstete seines Bundesministeriums vertreten lassen.
 (2) Die mit der Ausübung des Aufsichtsrechts betrauten Bediensteten sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu bestellen und abzuberufen. Sie nehmen an den Sitzungen der in Abs. 1 genannten Organe mit beratender Stimme teil.
 (3) Dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind die Protokolle über die Sitzungen der in Abs. 1 genannten Organe vorzulegen.
 (4) Zur Ausübung des Aufsichtsrechts ist dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft von den in § 4 Abs. 1 genannten Organen jede verlangte Auskunft, die zur Ausübung der Aufgaben erforderlich ist, zu erteilen. Ferner sind von der AMA die erforderlichen Unterlagen auf Verlangen vorzulegen.
@@ -542,14 +505,14 @@ Aufsicht
 § 28b. Die AMA ist berechtigt, bei Abdeckung der auftretenden Kosten Dienstleistungen im Auftrag Dritter zu übernehmen, soweit diese Dienstleistungen im engen Zusammenhang mit anderen von der AMA zu vollziehenden Aufgaben stehen. Die nähere Ausgestaltung dieses Dienstleistungsverhältnisses, insbesondere auch die Frage der Kostenabgeltung, ist zwischen AMA und Auftraggeber durch vertragliche Vereinbarung, die der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen bedarf, zu regeln.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40023011","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40089467","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Verwaltungsvorschriften**
 § 29. (1) Die AMA hat bei der Durchführung von Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz anzuwenden, soweit nicht ausdrücklich anderes angeordnet ist.
 (1a) Ausfertigungen der AMA, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Zeichnungsberechtigten des auf der Ausfertigung bezeichneten Organs der AMA genehmigt.
 (2) Das Recht, Beiträge und Zuschüsse festzusetzen oder zu beanspruchen oder zu Unrecht geleistete Beiträge und Zuschüsse zurückzufordern, unterliegt der Verjährung. Die Verjährungsfrist beträgt fünf Jahre, bei Vorliegen einer gerichtlich strafbaren Handlung zehn Jahre. Die Verjährungsfrist beginnt mit Ablauf des Kalenderjahres, für das die Leistungspflicht oder der Leistungsanspruch entstanden ist oder für das zu Unrecht Leistungen erbracht wurden. Hinsichtlich der Unterbrechung der Verjährung ist § 209 Abs. 1 und § 238 BAO anzuwenden.
-(3) Soweit auf Grund des Marktordnungsgesetzes 1985, des Mühlengesetzes 1981 oder des Viehwirtschaftsgesetzes 1983 Berufungen zulässig sind, kann gegen Bescheide des zuständigen Organs der AMA Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und hinsichtlich des Geschäftsbereichs Mühlen jedoch an den Bundesminister für wirtschaftliche Angelegenheiten erhoben werden.
-(4) Soweit bei der Durchführung von Verwaltungsverfahren die Vorschriften der Bundesabgabenordnung anzuwenden sind, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter sinngemäßer Heranziehung des § 86a BAO durch Verordnung festlegen, daß und unter welchen Voraussetzungen Anbringen im Wege automationsunterstützter Datenübertragung eingereicht werden können.
+(3) Soweit auf Grund des Marktordnungsgesetzes 1985, des Mühlengesetzes 1981, des Viehwirtschaftsgesetzes 1983 oder des MOG 2007 Berufungen zulässig sind, kann gegen Bescheide des zuständigen Organs der AMA Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und hinsichtlich des Geschäftsbereichs Mühlen an den Bundesminister für wirtschaftliche Angelegenheiten erhoben werden.
+(4) Soweit bei der Durchführung von Verwaltungsverfahren die Vorschriften der Bundesabgabenordnung anzuwenden sind, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter sinngemäßer Heranziehung der §§ 86a, 90a und 97 Abs. 3 BAO durch Verordnung festlegen, dass und unter welchen Voraussetzungen Anbringen im Wege automationsunterstützter Datenübertragung eingereicht werden können.
 (5) Für die Durchführung von Kontrollen vor Ort haben sich die Kontrollorgane der AMA mit einem von der AMA ausgestellten Ausweis zu legitimieren und den Gegenstand der Prüfung darzulegen.
 
 ## § 30
@@ -559,12 +522,12 @@ Aufsicht
 § 30. Die AMA ist berechtigt, in den von ihr durchzuführenden behördlichen Verfahren die Bezirksverwaltungsbehörden um Beweisaufnahmen und Erhebungen zu ersuchen (§ 55 AVG).
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12086601","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 31","id":"NOR40089468","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Gebühren- und Abgabenbefreiung
-§ 31. (1) Die AMA ist von den Stempel- und Rechtsgebühren, den Bundesverwaltungsabgaben und den Gerichts- und Justizverwaltungsgebühren befreit.
+**Gebühren- und Abgabenbefreiung**
+§ 31. (1) Die AMA ist von den Stempel- und Rechtsgebühren und von den Bundesverwaltungsabgaben befreit.
 (2) Zuschüsse, die von der AMA geleistet werden, sind beim Empfänger keine Entgelte im Sinne der umsatzsteuerrechtlichen Vorschriften.
-(3) Eingaben und Amtshandlungen im Rahmen der Vollziehung des gemeinschaftlichen Marktordnungsrechts im Sinne des § 94 Marktordnungsgesetz 1985 sind von den Stempelgebühren sowie von den Bundesverwaltungsabgaben befreit.
+(3) Eingaben und Amtshandlungen im Rahmen der Vollziehung des gemeinschaftlichen Marktordnungsrechts im Sinne des § 3 MOG 2007 sind von den Stempelgebühren sowie von den Bundesverwaltungsabgaben befreit.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR12086602","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
@@ -655,24 +618,26 @@ zu bedecken.
 (3) Ab dem Jahr 1995 ist abweichend von Abs. 1 der nicht aus anderen Mitteln finanzierte Verwaltungsaufwand der AMA durch Mittel des Bundes nach Maßgabe des Finanzplans zu bedecken. § 21j bleibt unberührt.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR12086605","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 39a","id":"NOR40089469","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Errichtung von Gesellschaften
-§ 39a. Die AMA kann für die Durchführung der Aufgaben des Agrarmarketings eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung errichten.
+**Errichtung von Gesellschaften**
+§ 39a. Die AMA kann für die Durchführung der ihr gemäß § 3 Abs. 1 zugewiesenen Aufgaben Kapitalgesellschaften in Form von Gesellschaften mit beschränkter Haftung errichten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40023015","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 40","id":"NOR40089470","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Datenverkehr
+**Datenverkehr**
 § 40. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann der AMA konventionell oder automationsunterstützt verarbeitete personenbezogene Daten betreffend den Außenhandel mit Waren sowie Daten betreffend absatzfördernde Maßnahmen für solche Waren übermitteln, soweit diese Daten zur Vollziehung der der AMA gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
 (2) Die AMA hat über Aufforderung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft konventionell oder automationsunterstützt verarbeitete personenbezogene Daten betreffend die Erzeugung, die Anlieferung, die Qualität, die Lagerung und die Vermarktung von Waren sowie den Außenhandel mit Waren zu übermitteln, soweit diese Daten der AMA auf Grund der ihr gesetzlich übertragenen Aufgaben zur Verfügung stehen.
-(3) Die AMA kann personenbezogene Daten gemäß den Abs. 1 und 2 auch Abnehmern im Sinne des Art. 9 lit. e der Verordnung (EWG) Nr. 3950/92 des Rates vom 28. November 1992 über die Erhebung einer Zusatzabgabe im Milchsektor (ABl. Nr. L 405 vom 31. Dezember 1992, S 1) übermitteln, soweit dies zur Vollziehung der Aufgaben, die auf Grund dieses Bundesgesetzes oder auf Grund anderer Rechtsvorschriften diesen Abnehmern übertragen wurden, eine wesentliche Voraussetzung bildet.
+(3) Die AMA kann personenbezogene Daten gemäß den Abs. 1 und 2 auch Abnehmern im Sinne des Art. 5 lit. e der Verordnung (EG) Nr. 1788/2003 übermitteln, soweit dies zur Vollziehung der Aufgaben, die auf Grund dieses Bundesgesetzes oder auf Grund anderer Rechtsvorschriften diesen Abnehmern übertragen wurden, eine wesentliche Voraussetzung bildet.
 (4) Die AMA kann personenbezogene Daten, die im Rahmen der Vollziehung des Systems zur Kennzeichnung und Registrierung von Rindern ermittelt werden, den zur Vollziehung der Tierzuchtgesetze der Länder zuständigen Stellen bzw. deren Beauftragten übermitteln, soweit diese Daten auch eine wesentliche Voraussetzung zur Vollziehung der Tierzuchtgesetze bilden.
-(5) Daten, die von der AMA im Rahmen der Vollziehung von gemäß § 3 Abs. 2 Z 3 oder gemäß Abschnitt F des Marktordnungsgesetzes 1985 übertragenen Aufgaben oder im Rahmen der Vollziehung des 2. Abschnitts ermittelt und verarbeitet werden, dürfen abweichend von § 21h Abs. 2 innerhalb der AMA zum Zwecke des wechselweisen Datenabgleichs übermittelt werden.
-(6) Die AMA kann Daten, die im Rahmen der Vollziehung von gemäß § 3 Abs. 2 Z 3 oder Abschnitt F des Marktordnungsgesetzes 1985 übertragenen Aufgaben ermittelt und verarbeitet werden,
+(5) Daten, die von der AMA im Rahmen der Vollziehung von gemäß § 3 Abs. 2 Z 3 oder gemäß MOG 2007 übertragenen Aufgaben oder im Rahmen der Vollziehung des 2. Abschnitts ermittelt und verarbeitet werden, dürfen abweichend von § 21h Abs. 2 innerhalb der AMA zum Zwecke des wechselweisen Datenabgleichs übermittelt werden.
+(6) Die AMA kann Daten, die im Rahmen der Vollziehung von gemäß § 3 Abs. 2 Z 3 oder MOG 2007 übertragenen Aufgaben ermittelt und verarbeitet werden,
 - 1. den mit der Vollziehung des Tierseuchengesetzes, RGBl. Nr. 177/1909, in der jeweils geltenden Fassung betrauten Stellen und
 - 2. den mit der Vollziehung des Titels II der Verordnung (EG) Nr. 1760/2000 zur Einführung eines Systems zur Kennzeichnung und Registrierung von Rindern und über die Etikettierung von Rindfleisch und Rindfleischerzeugnissen, ABl. L Nr. 204 vom 11. August 2000, S 1, betrauten Stellen
 übermitteln, soweit dies zur Erfüllung der diesen Stellen gesetzlich übertragenen Aufgaben erforderlich ist.
+(7) Der AMA sind personenbezogene Daten, die im Rahmen des Veterinärinformationssystems (VIS) gemäß § 3 Tierkennzeichnungs- und Registrierungsverordnung 2005, BGBl. II Nr. 210, erstellt wurden, zu übermitteln, soweit diese Daten eine wesentliche Voraussetzung für die Vollziehung der ihr übertragenen Aufgaben bilden.
+(8) Daten, die von der AMA im Rahmen der Vollziehung von ihr gemäß § 3 Abs. 2 Z 3 übertragenen Aufgaben ermittelt und verarbeitet werden, dürfen im Rahmen der Durchführung der Klassifizierungssysteme innerhalb der AMA und mit den von den zugelassenen Klassifizierungsdiensten erhobenen Daten zum Zwecke des wechselweisen Datenabgleichs übermittelt werden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12078615","since":"1992-07-01"} -->
