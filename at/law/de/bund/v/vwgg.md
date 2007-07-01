@@ -652,12 +652,6 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 § 69. Die Bewilligung der Verfahrenshilfe für den Rechtsstreit vor dem antragstellenden Gericht gilt auch für das Verfahren nach diesem Unterabschnitt.
 (BGBl. Nr. 569/1973, Art. V Z 5)
 
-## § 70
-<!-- {"label":"§ 70","id":"NOR12011255","since":"1985-01-05"} -->
-
-**Ergänzende Bestimmungen**
-§ 70. Soweit sich aus den §§ 64 bis 69 nicht anderes ergibt, gelten die §§ 22 bis 25, 29, 31 bis 34, 36 Abs. 8, 40, 41 Abs. 1, 43 Abs. 1, 2, 3, 4, 5, 7 und 8, §§ 45, 46 und 62 sinngemäß.
-
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12011256","since":"1985-01-05"} -->
 

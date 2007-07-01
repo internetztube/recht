@@ -2073,6 +2073,28 @@ zu enthalten.
 **Veröffentlichung der Register**
 § 123. Die Infrastrukturregister und Schienenfahrzeugregister sind im Internet zu veröffentlichen und im Jahresabstand zu aktualisieren. Der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH sind unentgeltlich zwei Ausfertigungen dieser Register sowie deren jährliche Aktualisierung vorzulegen. Eine Ausfertigung dieser Register sowie der jährlichen Aktualisierung hat die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH der Europäischen Eisenbahnagentur zu übermitteln.
 
+## § 123a
+<!-- {"label":"§ 123a","id":"NOR40079055","since":"2007-07-01"} -->
+
+**4. Hauptstück**
+**Einstellungsregister**
+**Errichtung und Führung**
+§ 123a. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat für die Erfassung aller in Betrieb genommenen, unter den 8. Teil fallenden Schienenfahrzeuge ein Einstellungsregister zu errichten und zu führen. Sie hat den vom Einstellungsregister erfassten Schienenfahrzeugen einen alphanumerischen Code zuzuweisen. Diese Schienenfahrzeuge sind von Eisenbahnverkehrsunternehmen und sonstigen Unternehmen, die solche Schienenfahrzeuge für den Verkehr zur Verfügung stellen, zur Erfassung im Einstellungsregister und zur Zuweisung eines alphanumerischen Codes anzumelden.
+
+## § 123b
+<!-- {"label":"§ 123b","id":"NOR40079056","since":"2007-07-01"} -->
+
+**Inhalt**
+§ 123b. Das Einstellungsregister hat den gemeinsamen Spezifikationen, die in einem Verfahren nach Art. 21 Abs. 2 der Richtlinien 96/48/EG und 2001/16/EG festgelegt werden, zu entsprechen.
+
+## § 123c
+<!-- {"label":"§ 123c","id":"NOR40079057","since":"2007-07-01"} -->
+
+**Zugang zu Daten**
+§ 123c. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat Vorkehrungen zu treffen, dass Zugang zu den im Einstellungsregister enthaltenen Daten erhält:
+- 1. der Bundesminister für Verkehr, Innovation und Technologie;
+- 2. bei Glaubhaftmachung eines berechtigten Interesses auch andere, wie insbesondere die Europäische Eisenbahnagentur, die Schienen-Control GmbH und Eisenbahninfrastrukturunternehmen.
+
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40079058","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
 
