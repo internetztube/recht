@@ -207,7 +207,7 @@ und in Stufe 7 ................................... 1 562,10 Euro.
 (7) Pflegegelder, die für einen nach dem Zeitpunkt des Todes liegenden Zeitraum ausgezahlt wurden, sind zu ersetzen. Empfang in gutem Glauben kann nicht eingewendet werden. Abs. 5 und 6 gelten sinngemäß.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40071314","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40088337","since":"2007-07-01","amended_by":"BGBl. I Nr. 34/2007"} -->
 
 **Ruhen des Anspruches**
 § 12. (1) Der Anspruch auf Pflegegeld ruht
@@ -217,8 +217,12 @@ und in Stufe 7 ................................... 1 562,10 Euro.
 - 4. für die Dauer der Unterbringung des Anspruchsberechtigten auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, für entwöhnungsbedürftige Rechtsbrecher gemäß § 22 StGB oder für gefährliche Rückfallstäter gemäß § 23 StGB.
 (2) Die Träger der Kranken- und Unfallversicherung sowie die Krankenfürsorgeanstalten sind verpflichtet, dem zuständigen Entscheidungsträger einen stationären Aufenthalt gemäß Abs. 1 Z 1 eines Pflegegeldbeziehers umgehend zu melden.
 (3) Das Pflegegeld ist auf Antrag weiter zu leisten
-- 1. für die Dauer von höchstens drei Monaten des stationären Aufenthaltes gemäß Abs. 1 Z 1 in dem Umfang, in dem pflegebedingte Aufwendungen nachgewiesen werden, die sich aus einem der Pflichtversicherung nach dem ASVG unterliegenden Dienstverhältnis (Vollversicherung oder Teilversicherung in der Unfallversicherung) eines Pflegegeldbeziehers mit einer Pflegeperson oder der Erfüllung des Tatbestandes gemäß § 2 Abs. 1 Z 4 GSVG ergeben. Das Pflegegeld ist jedoch über diesen Zeitraum hinaus weiter zu leisten, wenn damit für den Pflegebedürftigen eine besondere Härte vermieden wird;
-- 2. für die Dauer des stationären Aufenthaltes gemäß Abs. 1 Z 1 in dem Umfang der Beitragshöhe für die Weiterversicherung einer Pflegeperson gemäß § 77 Abs. 6 ASVG, § 33 Abs. 9 GSVG, § 8 FSVG oder § 28 Abs. 6 BSVG, der Beitragshöhe für die Selbstversicherung einer Pflegeperson gemäß § 77 Abs. 8 ASVG oder der Beitragshöhe für die Selbstversicherung einer Pflegeperson gemäß § 589 Abs. 5 ASVG;
+- 1. für die Dauer von höchstens drei Monaten des stationären Aufenthaltes gemäß Abs. 1 Z 1 in dem Umfang, in dem pflegebedingte Aufwendungen nachgewiesen werden, die sich aus
+  - a) einem der Pflichtversicherung nach dem ASVG unterliegenden Dienstverhältnis (Vollversicherung oder Teilversicherung in der Unfallversicherung) eines Pflegegeldbeziehers mit einer Pflegeperson oder
+  - b) der Erfüllung des Tatbestandes gemäß § 2 Abs. 1 Z 4 GSVG oder
+  - c) einem vertraglichen Betreuungsverhältnis eines Pflegegeldbeziehers oder seines Angehörigen gemäß § 1 Abs. 2 des Bundesgesetzes, mit dem Bestimmungen über die Betreuung von Personen in privaten Haushalten erlassen werden (Hausbetreuungsgesetz – HBeG), BGBl. I Nr. 33/2007, oder gemäß § 159 der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194, ergeben.
+Das Pflegegeld ist jedoch über diesen Zeitraum hinaus weiter zu leisten, wenn damit für den Pflegebedürftigen eine besondere Härte vermieden wird;
+- 2. für die Dauer des stationären Aufenthaltes gemäß Abs. 1 Z 1 in dem Umfang der Beitragshöhe für die Weiterversicherung einer Pflegeperson gemäß § 77 Abs. 6 und 9 ASVG, § 33 Abs. 9 und 10 GSVG, § 8 FSVG oder § 28 Abs. 6 und 7 BSVG, der Beitragshöhe für die Selbstversicherung einer Pflegeperson gemäß § 77 Abs. 8 und 9 ASVG oder der Beitragshöhe für die Selbstversicherung einer Pflegeperson gemäß § 589 Abs. 5 ASVG;
 - 3. während des stationären Aufenthaltes gemäß Abs. 1 Z 1, wenn und solange auch die Pflegeperson als Begleitperson stationär aufgenommen wurde, weil der Aufenthalt ohne diese nicht möglich wäre oder bei Kindern, unmündigen Minderjährigen oder geistig Behinderten in deren Interesse erforderlich ist.
 (4) Wird das Pflegegeld aliquotiert, so ist der Kalendermonat einheitlich mit 30 Tagen anzunehmen. Für die Zeit des Ruhens des Anspruches auf Pflegegeld gemäß Abs. 1 Z 2 gebührt ein Taschengeld in Höhe von 10 vH des Pflegegeldes der Stufe 3.
 (5) Bescheide über das Ruhen des Pflegegeldes gemäß Abs. 1 Z 1 und über die Anrechnung gemäß Abs. 6 sind nur dann zu erlassen, wenn dies der Pflegegeldbezieher innerhalb einer Frist von drei Monaten nach dem Wegfall des Ruhensgrundes beantragt.
@@ -389,12 +393,13 @@ Für Personen nach
 (4) Anträge auf Zuerkennung oder Erhöhung des Pflegegeldes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit Rechtskraft der letzten Entscheidung noch kein Jahr verstrichen ist und keine wesentliche Änderung der Anspruchsvoraussetzungen glaubhaft bescheinigt ist.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12114981","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 25a","id":"NOR40088339","since":"2007-07-01","amended_by":"BGBl. I Nr. 34/2007"} -->
 
 **Begutachtung**
 § 25a. (1) Auf Wunsch des Pflegebedürftigen, seines gesetzlichen Vertreters oder Sachwalters ist bei der Untersuchung die Anwesenheit und Anhörung einer Person seines Vertrauens zu ermöglichen. Hieraus entstehende Kosten werden nicht ersetzt.
 (2) Bei der Begutachtung von pflegebedürftigen Personen in stationären Einrichtungen sind zur Beurteilung der konkreten Pflegesituation auch Informationen des Pflegepersonals einzuholen und die Pflegedokumentation zu berücksichtigen.
 (3) Bei pflegebedürftigen Personen, die durch ambulante Dienste betreut werden, sind bei der Begutachtung zur Verfügung gestellte Pflegedokumentationen zu berücksichtigen.
+(4) Bei pflegebedürftigen Personen, die im Rahmen eines Betreuungsverhältnisses im Sinne des HBeG oder gemäß § 159 GewO 1994 betreut werden, sind bei der Begutachtung Informationen der Betreuungskräfte zur Beurteilung der konkreten Pflegesituation einzuholen und zur Verfügung gestellte Betreuungsdokumentationen und Haushaltsbücher zu berücksichtigen. Die Betreuungskräfte sind dabei zur Auskunft verpflichtet; hieraus entstehende Kosten werden nicht ersetzt.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12107021","since":"1993-07-01"} -->
