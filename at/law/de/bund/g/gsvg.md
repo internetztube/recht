@@ -660,7 +660,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (3) Überschneiden sich Zeiten des Besuches einer Bildungseinrichtung, für die eine Selbstversicherung nach §13a besteht, mit anderen Beitragszeiten nach diesem oder einem anderen Bundesgesetz, so ist die Beitragsgrundlage für die Selbstversicherung nach §13a abweichend von Abs.1 so festzusetzen, dass sie zusammen mit den übrigen Beitragsgrundlagen im jeweiligen Kalendermonat die nach der zeitlichen Lagerung geltende monatliche Höchstbeitragsgrundlage (§48) nicht übersteigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40071079","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 33","id":"NOR40088271","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Beiträge zur Weiterversicherung und zur Höherversicherung in der Pensionsversicherung**
 § 33. (1) Beitragsgrundlage für die Weiterversicherung in der Pensionsversicherung ist ein Zwölftel der Summe der Beitragsgrundlagen des letzten Kalenderjahres vor dem Ausscheiden aus der Pflichtversicherung. Sind hiebei vorläufige Beitragsgrundlagen anzuwenden, so gelten diese im Sinne des § 25 Abs. 7 dieses Bundesgesetzes und des § 23 Abs. 12 BSVG als endgültige. Die Beitragsgrundlage darf die Höchstbeitragsgrundlage (§ 48) nicht übersteigen; sie ist mit dem sich nach Abs. 2 ergebenden Faktor zu vervielfachen.
@@ -672,6 +672,10 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (7) Für die Höherversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf sechs Siebentel der doppelten Höchstbeitragsgrundlage gemäß § 48 Abs. 3 nicht übersteigen.
 (8) Die Beiträge nach den Abs. 6 und 7 sind vom Versicherten selbst zu tragen, soweit im folgenden Absatz nichts anderes bestimmt wird. Die Beiträge zur Weiterversicherung sind zu Beginn eines jeden Kalendermonates fällig. Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
 (9) Weiterversicherte nach § 12, die aus einer Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
+(10) Abweichend von Abs. 9 trägt der Bund für insgesamt längstens 48 Kalendermonate je Pflegefall
+- 1. auch 50 % des auf die versicherte Person entfallenden Beitragsteiles, wenn ein naher Angehöriger (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze gepflegt wird, oder
+- 2. die Beiträge zur Gänze, wenn ein naher Angehöriger (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 5 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze gepflegt wird.
+Der Lauf der im ersten Satz genannten Frist wird für die Dauer des Wegfalles des Anspruches auf Pflegegeld zumindest in Höhe der Stufe 4 gehemmt.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"NOR40049997","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -1211,7 +1215,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft und bei Bezug von Teilzeitbeihilfe bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40080786","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 83","id":"NOR40088272","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 83. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -1244,9 +1248,9 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
 (7) Eine im Abs. 2 Z 1, Abs. 4 Z 3 sowie Abs. 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (8) Als Angehörige/r gilt auch eine mit dem/der Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin nicht vorhanden ist, wenn
-- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
-- b) sie Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
-- c) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
+- a) sie sich der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach Abs. 4 erster Satz widmet oder sich durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat oder
+- b) sie den Versicherten/die Versicherte mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
+Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen, sich der Kindererziehung (lit. a) zu widmen oder den Versicherten/die Versicherte (lit. b) zu pflegen.
 (9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (10) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
@@ -2820,17 +2824,17 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 194a. Der Versicherungsträger hat in Verwaltungssachen auf Antrag mit Bescheid festzustellen, ob die in § 2 Abs. 1 Z 4 erster Satz genannten Voraussetzungen vorliegen. Dabei darf das Vorliegen der Pflichtversicherung gemäß § 4 Abs. 4 ASVG als Vorfrage nicht beurteilt werden. Der Versicherungsträger hat vielmehr die Einleitung des Verfahrens beim zuständigen Krankenversicherungsträger zu beantragen und das eigene Verfahren bis zur Rechtskraft der Entscheidung im Verwaltungsverfahren auszusetzen (zu unterbrechen). Der zuständige Krankenversicherungsträger hat binnen einem Monat ab Zustellung des Antrages des Versicherungsträgers zu entscheiden, widrigenfalls der Versicherungsträger über die Vorfrage selbst zu entscheiden hat. Die Entscheidung über die Vorfrage ist für den darüber als Hauptfrage zur Entscheidung zuständigen Krankenversicherungträger solange bindend, als er nicht selbst einen Bescheid erläßt (§ 10 Abs. 1a ASVG).
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40027131","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 195","id":"NOR40088273","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **VIERTER TEIL**
 **Aufbau der Verwaltung**
 **ABSCHNITT I**
 **Haupt-, Landes- und Außenstellen**
-§ 195. (1) Die Verwaltung des Versicherungsträgers ist durch die Hauptstelle, durch Landesstellen nach Maßgabe der Abs. 3, 5, 6 und 7 und, soweit dies nach Abs. 4 vorgesehen ist, durch Außenstellen zu führen.
+§ 195. (1) Die Verwaltung des Versicherungsträgers ist durch die Hauptstelle, durch Landesstellen nach Maßgabe der Abs. 3, 5 und 7 und, soweit dies nach Abs. 4 vorgesehen ist, durch Außenstellen zu führen.
 (2) Die Hauptstelle ist am Sitz des Versicherungsträgers eingerichtet. Die Hauptstelle hat die Verwaltung des Versicherungsträgers zu führen, soweit nicht einzelne Aufgaben durch Gesetz den Landesstellen zugewiesen sind.
-(3) Der Versicherungsträger führt die Verwaltung durch Landesstellen in Wien für das Land Wien, in Linz für das Land Oberösterreich, in Salzburg für das Land Salzburg, in Innsbruck für das Land Tirol, in Feldkirch für das Land Vorarlberg, in Klagenfurt für das Land Kärnten, in Graz für das Land Steiermark und in Eisenstadt für das Land Burgenland. Die Landesstelle für das Land Niederösterreich ist nach Maßgabe des Abs. 6 in Wien und in Baden bei Wien eingerichtet.
+(3) Der Versicherungsträger führt die Verwaltung durch Landesstellen in Wien für das Land Wien und das Land Niederösterreich, in Linz für das Land Oberösterreich, in Salzburg für das Land Salzburg, in Innsbruck für das Land Tirol, in Feldkirch für das Land Vorarlberg, in Klagenfurt für das Land Kärnten, in Graz für das Land Steiermark und in Eisenstadt für das Land Burgenland.
 (4) Der Versicherungsträger kann, soweit eine im Verhältnis zu den Versicherten örtlich nahe Verwaltung zweckmäßig ist, Außenstellen einrichten.
-(5) Die Landesstellen haben unbeschadet des Abs. 6 für den Bereich ihres Sprengels folgende Aufgaben zu besorgen:
+(5) Die Landesstellen haben für den Bereich ihres Sprengels folgende Aufgaben zu besorgen:
 - 1. Entgegennahme der Meldungen;
 - 2. Standesführung und Kontrolle der Versicherten und Leistungsempfänger;
 - 3. Feststellung der Versicherungspflicht und der Versicherungsberechtigung;
@@ -2841,18 +2845,9 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 8. Mitwirkung bei der Durchführung der Gesamtverträge und der damit verbundenen Kontroll- und Verrechnungstätigkeit;
 - 9. Bestellung von Bevollmächtigten zur Vertretung des Versicherungsträgers bei den für ihren Sprengel in Betracht kommenden Landesgerichten als Arbeits- und Sozialgerichte bzw. dem Arbeits- und Sozialgericht Wien, dem Oberlandesgericht und dem Landeshauptmann sowie bei anderen Behörden für das in Betracht kommende Land;
 - 10. Verwaltung des Liegenschaftsvermögens der aufgelösten Gewerblichen Selbständigenkrankenkassen, die im Bereich ihres Sprengels ihren Sitz hatten.
-(6) Die Landesstelle für Niederösterreich hat an ihrem Sitz in Baden bei Wien für den Bereich ihres Sprengels folgende Aufgaben zu besorgen:
-- 1. im Bereich der Kranken- und Pensionsversicherung
-  - a) Standesführung der Versicherten;
-  - b) Feststellung der Versicherungspflicht und der Versicherungsberechtigung;
-  - c) Mitwirkung an der Vorschreibung, Einhebung und Eintreibung der Beiträge;
-- 2. im Bereich der Krankenversicherung
-  - a) Entgegennahme der Meldungen und Kontrolle der Versicherten und Leistungsempfänger;
-  - b) Mitwirkung an der Vorschreibung, Einhebung und Eintreibung der Kostenanteile;
-  - c) Entgegennahme von Leistungsanträgen und Feststellung der Leistungen.
-Die Besorgung aller übrigen den Landesstellen gemäß Abs. 5 zustehenden Aufgaben hat die Landesstelle für Niederösterreich an ihrem Sitz in Wien vorzunehmen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 31/2007)
 (7) Die örtliche Zuständigkeit der Landesstelle richtet sich nach dem Standort des Betriebes bzw. in Ermangelung eines solchen nach dem Wohnsitz des Versicherten.
-(8) Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 ist hinsichtlich der im Abs. 5 und 6 genannten Aufgaben stets die Hauptstelle des Versicherungsträgers.
+(8) Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 ist hinsichtlich der im Abs. 5 genannten Aufgaben stets die Hauptstelle des Versicherungsträgers.
 (9) Die den Landesstellen nach den am 31. Dezember 1993 in Geltung stehenden Satzungsbestimmungen übertragenen Aufgaben gelten ab 1. Jänner 1994 als durch den Vorstand gemäß § 207 Abs. 1 übertragene Obliegenheiten.
 
 ## § 196
@@ -4294,9 +4289,9 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40080780","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 298","id":"NOR40088274","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
-**Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
+Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71
 § 298. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2004 die §§ 25 Abs. 6a, 33a samt Überschrift, 43a letzter Satz, 50 Abs. 1, 60 Abs. 1 und 2, 71 Abs. 2, 116 Abs. 7, 118 Abs. 2 lit. h und i, 120 Abs. 7, 122 Abs. 1 und 2, 123 Abs. 1, 139 Abs. 2 bis 5, 141 Abs. 1, 143 samt Überschrift, 143a Abs. 1, 149 Abs. 1 und 7, 150 Abs. 1 lit. a sublit. aa sowie 219 Abs. 1a, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003;
 - 2. mit 1. Juli 2004 die §§ 112 Abs. 1 Z 1, 119a Abs. 2, 120 Abs. 6, 132 Abs. 1 Z 3 sowie 145 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003;
@@ -4330,7 +4325,7 @@ im Jahr 2026 durch 456 und
 im Jahr 2027 durch 468
 monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die um ein Sechstel erhöhte Zahl dieser Gesamtbeitragsgrundlagen ersetzt wird.
 (6) § 123 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist in der Zeit vom 1. Jänner 2004 bis zum Ablauf des Jahres 2027 so anzuwenden, dass der Prozentsatz von 50 für jedes Kalenderjahr vor dem Jahr 2028 um 2 zu vermindern ist.
-(7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension spätestens am 31. Dezember 2003 erfüllen, sind die §§ 122, 123, 130, 139, 143a und 266 Abs. 18 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist.
+(7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension spätestens am 31. Dezember 2003 erfüllen, sind die §§ 122, 123, 130, 139, 143a und 266 Abs. 18 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. Gleiches gilt für Personen, die trotz Vorliegens der Voraussetzungen nach Abs. 9 erster Satz nicht die vorzeitige Alterspension bei langer Versicherungsdauer, sondern die Alterspension in Anspruch nehmen.
 (8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit oder auf vorzeitige Alterspension bei langer Versicherungsdauer oder auf Gleitpension haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
 (8a) Auf Personen, die Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer mit einem Stichtag nach dem 31. Dezember 2003 und vor dem 2. Juni 2004 haben, sind, sofern nicht Abs. 9 anzuwenden ist, die §§ 130 Abs. 3 sowie 131 Abs. 2 und 3 in der am 30. Juni 2004 geltenden Fassung ab 1. Juli 2004 weiterhin anzuwenden. Abs. 11 gilt entsprechend.
 (9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – spätestens am 31. Dezember 2003 erfüllen, sind die §§ 122, 123, 131, 139, 143 und 286 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 286 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
@@ -4419,17 +4414,17 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
   - – im Jänner oder Februar oder März 2014 der 719. Lebensmonat,
   - – im April oder Mai oder Juni 2014 der 720. Lebensmonat.
 (11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 131 Abs. 2 weggefallen ist, ist die Leistung nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Bei der Ermittlung der Witwen(Witwer)pension nach § 145 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
-(12) Auf männliche Versicherte, die vor dem 1. Juli 1950 geboren sind, und auf weibliche Versicherte, die vor dem 1. Juli 1955 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 50 Abs. 1, 122, 123, 139 und 143 – so anzuwenden, dass abweichend von § 131 Abs. 1
+(12) Auf männliche Versicherte, die vor dem 1. Jänner 1951 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1956 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 50 Abs. 1, 122, 123, 139 und 143 – so anzuwenden, dass abweichend von § 131 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei gilt § 119 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
 - – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 116a oder 116b dieses Bundesgesetzes oder §§ 227a oder 228a ASVG oder §§ 107a oder 107b BSVG), die sich nicht mit Beitragsmonaten decken,
 - – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG), die sich nicht mit Ersatzmonaten nach § 227a ASVG oder nach § 228a ASVG decken,
 - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 116 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 107 Abs. 1 Z 3 BSVG).
-§ 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2007 erfüllt sind. Ab 1. Jänner 2008 ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+§ 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2010 erfüllt sind. Ab 1. Jänner 2011 ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
-(13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 113 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat. Abweichend von Abs. 12 vorletzter Satz ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt.
-(Anm.: Abs. 13b aufgehoben durch BGBl. I Nr. 142/2004)
+(13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 113 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat. Abweichend von Abs. 12 vorletzter Satz ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt.
+(13b) Personen, die die Anspruchsvoraussetzungen für eine vorzeitige Alterspension nach Abs. 13a – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 (14) § 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,78 Steigerungspunkten ersetzt wird durch
 - 1. 1,96 Steigerungspunkte bei Stichtagen im Kalenderjahr 2004,
 - 2. 1,92 Steigerungspunkte bei Stichtagen im Kalenderjahr 2005,
@@ -4533,7 +4528,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 § 305. Die §§ 4 Abs. 1 Z 7 lit. b, 5 Abs. 2, 25 Abs. 6a, 145 Abs. 1 Z 1, 229d sowie 298 Abs. 2 Z 2 und Abs. 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004 treten mit 1. Juli 2004 in Kraft.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40071108","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 306","id":"NOR40088275","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 142/2004 (29. Novelle)**
 § 306. (1) Es treten in Kraft:
@@ -4551,15 +4546,13 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (7) Abweichend von § 116 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 sind nach dem 31. Dezember 2004 gelegene Monate des Besuches einer Bildungseinrichtung nach dieser Bestimmung weiterhin als Versicherungsmonate für die Erfüllung der Wartezeit für Leistungen aus dem Versicherungsfall des Todes zu berücksichtigen.
 (8) § 127b Abs. 1 und 2 in der am 31. Dezember 2004 geltenden Fassung ist weiterhin auf Beiträge anzuwenden, die für Beitragszeiträume vor dem 1. Jänner 2005 entrichtet wurden.
 (9) Abweichend von § 130 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
-(10) § 298 Abs. 12 ist auch auf männliche Versicherte, die nach dem 30. Juni 1950 und vor dem 1. Jänner 1955 geboren sind, und auf weibliche Versicherte, die nach dem 30. Juni 1955 und vor dem 1. Jänner 1960 geboren sind, anzuwenden, und zwar wie folgt: Liegt der Tag der Geburt in dem in der linken Spalte genannten Zeitraum, so tritt
+(10) § 298 Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1950 und vor dem 1. Jänner 1955 geboren sind, und auf weibliche Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1960 geboren sind, anzuwenden, und zwar wie folgt: Liegt der Tag der Geburt in dem in der linken Spalte genannten Zeitraum, so tritt
 - 1. bei männlichen Versicherten an die Stelle des 738. Lebensmonates nicht das 60. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
-  - – 1. Juli 1950 bis 31. Dezember 1950 60,5. Lebensjahr;
   - – 1. Jänner 1951 bis 31. Dezember 1951 61. Lebensjahr;
   - – 1. Jänner 1952 bis 31. Dezember 1952 62. Lebensjahr;
   - – 1. Jänner 1953 bis 31. Dezember 1953 63. Lebensjahr;
   - – 1. Jänner 1954 bis 31. Dezember 1954 64. Lebensjahr;
 - 2. bei weiblichen Versicherten an die Stelle des 678. Lebensmonates nicht das 55. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
-  - – 1. Juli 1955 bis 31. Dezember 1955 55,5. Lebensjahr;
   - – 1. Jänner 1956 bis 31. Dezember 1956 56. Lebensjahr;
   - – 1. Jänner 1957 bis 31. Dezember 1957 57. Lebensjahr;
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
