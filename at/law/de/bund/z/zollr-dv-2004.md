@@ -13,36 +13,16 @@ language_status: "official"
 # Durchführung des Zollrechts
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40066454","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40087933","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
 
-Abschnitt A
-Kontrollbefugnisse (§ 9 Abs. 1 ZollR-DG)
-§ 1. Die Einfuhr- und Ausfuhrkontrollen nach den Bestimmungen des Qualitätsklassengesetzes hinsichtlich von Obst, Gemüse, Hühnereiern, Bruteiern und Küken sowie Geflügelfleisch sind durch folgende Zollstellen vorzunehmen:
-- 1. Zollamt Wien;
-- 2. Zollamt Flughafen Wien;
-- 3. im Bereich des Zollamtes Eisenstadt: Zollstellen Nickelsdorf und Heiligenkreuz;
-- 4. Zollamt Linz;
-- 5. Zollamt Wels;
-- 6. im Bereich des Zollamtes Graz: Zollstellen Containerterminal Werndorf und Spielfeld;
-- 7. im Bereich des Zollamtes Villach: Zollstelle Karawankentunnel;
-- 8. Zollamt Salzburg;
-- 9. im Bereich des Zollamtes Innsbruck: Zollstellen Flughafen Innsbruck und Freilager Hall;
-- 10. im Bereich des Zollamtes Feldkirch: Zollstellen Feldkirch/Straße und Tisis;
-- 11. im Bereich des Zollamtes Wolfurt: Zollstellen Wolfurt Straße/Bahn und Höchst.
+**Abschnitt A**
+**Kontrollbefugnisse (§9 Abs.1 ZollR-DG)**
+§1. Die Einfuhr- und Ausfuhrkontrollen nach den Bestimmungen des Qualitätsklassengesetzes hinsichtlich von Obst, Gemüse, Hühnereiern, Bruteiern und Küken sowie Geflügelfleisch sind durch die in der Verordnung des Bundesministers für Land- und Forstwirtschaft über die Durchführung der Qualitätskontrolle, BGBl. Nr.576/1995 in der geltenden Fassung, festgelegten Zollstellen vorzunehmen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40051804","since":"2004-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR40087934","since":"2007-07-01"} -->
 
-§ 2. Die dem amtlichen Pflanzenschutzdienst anlässlich der Einfuhr oder Durchfuhr von Früchten, Kartoffeln, ausgenommen Saatkartoffeln, Kräutern, Gewürzen, Gemüse und Schnittblumen, Saatgut und Nährsubstrat (Erde, ausgenommen reiner Torf), sonstiger Gegenstände, einschließlich forstlichen Materials sowie von Pflanzen, zum Anpflanzen bestimmt, einschließlich Forstpflanzen, obliegenden Kontrollen sind durch folgende Zollstellen vorzunehmen:
-- 1. im Bereich des Zollamtes Wien: Zollstelle Südbahn/Post;
-- 2. Zollamt Flughafen Wien;
-- 3. im Bereich des Zollamtes Linz: Zollstelle Flughafen Linz;
-- 4. im Bereich des Zollamtes Graz: Zollstelle Flughafen Graz;
-- 5. im Bereich des Zollamtes Klagenfurt: Zollstelle Klagenfurt Flughafen/Straße (im Flugverkehr);
-- 6. im Bereich des Zollamtes Salzburg: Zollstelle Flughafen Salzburg;
-- 7. im Bereich des Zollamtes Innsbruck: Zollstellen Flughafen Innsbruck und Innsbruck/Post;
-- 8. im Bereich des Zollamtes Feldkirch: Zollstelle Tisis;
-- 9. im Bereich des Zollamtes Wolfurt: Zollstellen Höchst, Wolfurt/Post und St. Margrethen.
+§ 2. Die dem amtlichen Pflanzenschutzdienst anlässlich der Einfuhr oder Durchfuhr von Früchten, Kartoffeln, ausgenommen Saatkartoffeln, Kräutern, Gewürzen, Gemüse und Schnittblumen, Saatgut und Nährsubstrat (Erde, ausgenommen reiner Torf), sonstiger Gegenstände, einschließlich forstlichen Materials sowie von Pflanzen, zum Anpflanzen bestimmt, einschließlich Forstpflanzen, obliegenden Kontrollen sind durch die in der Eintrittsstellen-Verordnung 2004, BGBl. II Nr. 186/2004 in der geltenden Fassung, festgelegten Zollstellen vorzunehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40087935","since":"2006-07-01"} -->
@@ -50,53 +30,19 @@ Kontrollbefugnisse (§ 9 Abs. 1 ZollR-DG)
 § 3. Die Einfuhrkontrollen nach Art. 1 Abs. 3 Buchstabe b der Verordnung (EG) Nr. 1635/2006 zur Festlegung der Durchführungsbestimmungen der Verordnung (EWG) Nr. 737/90 über die Einfuhrbedingungen für landwirtschaftliche Erzeugnisse mit Ursprung in Drittländern nach dem Unfall im Kernkraftwerk Tschernobyl sind durch jene Zollstellen vorzunehmen, welche in der auf Grund der genannten Verordnung Nr. 1635/2006 im Amtsblatt der Europäischen Union für diesen Zweck veröffentlichten Liste enthalten sind.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40066456","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 3a","id":"NOR40087936","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
 
-Abschnitt B
-Öffnungszeiten (§ 10 ZollR-DG), Amtsplatz (§ 11 ZollR-DG),
-Zollstraßen (§ 20 Abs. 2 Z 3 ZollR-DG) und Zollflugplätze (§ 31
-Abs. 1 Z 1 ZollR-DG)
-Öffnungszeiten (§ 10 ZollR-DG)
+**Abschnitt B**
+**Öffnungszeiten (§ 10 ZollR-DG), Amtsplatz (§ 11 ZollR-DG)**
+**Öffnungszeiten (§ 10 ZollR-DG)**
 § 3a. (1) In anderen als in § 10 Abs. 2 ZollR-DG genannten Fällen können die Zollstellen auf Antrag, der während der Öffnungszeiten einzubringen ist, außerhalb der Öffnungszeiten die Gestellung und Abfertigung von Waren auf dem Amtsplatz zulassen, wenn dies hinsichtlich des erforderlichen Personalaufwandes vertretbar ist.
-(2) Die Gestellung und Abfertigung von Waren an zugelassenen Warenorten kann nach Maßgabe des § 11 Abs. 7 und 8 ZollR-DG auch außerhalb der Öffnungszeiten der zuständigen Zollstelle erfolgen.
+(2) Die Gestellung und Abfertigung von Waren an zugelassenen Warenorten kann nach Maßgabe des § 11 Abs. 7 und 8 ZollR-DG sowie die Durchführung bewilligter Amtshandlungen nach Maßgabe des § 11 Abs. 9 ZollR-DG auch außerhalb der Öffnungszeiten der zuständigen Zollstelle erfolgen.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR40066455","since":"2005-07-20"} -->
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40087937","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
 
-Zollstraßen
-§ 4. Zollstraßen sind die nachstehend angeführten Straßen von der Zollgrenze bis zu den jeweils in Klammer angeführten Zollstellen:
-- 1. im Bereich des Zollamtes Innsbruck:
-  - a) Landesstraße B 185 Martinsbrucker Straße (Zollstelle Martinsbruck);
-  - b) Landesstraße B 184 Engadiner Straße (Zollstelle Pfunds);
-  - c) Landesstraße L 348 (Zollstelle Spiss);
-- 2. im Bereich des Zollamtes Feldkirch:
-  - a) Landesstraße L 191 Liechtensteiner Straße (Zollstelle Tisis);
-  - b) Landesstraße L 61 Tostner Straße (Zollstelle Tosters);
-  - c) Gemeindestraße Oberfresch (Zollstelle Fresch);
-  - d) Landesstraße L 60 Nofler Straße (Zollstelle Nofels);
-  - e) Landesstraße L 53 Bangser Straße (Zollstelle Bangs);
-  - f) Landesstraße L 52 Meininger Straße (Zollstelle Meiningen);
-  - g) Landesstraße L 59 Montlinger Straße (Zollstelle Koblach);
-  - h) Landesstraße L 58 Mäderer Straße (Zollstelle Mäder);
-- 3. im Bereich des Zollamtes Wolfurt:
-  - a) Landesstraße L 46 Diepoldsauer Straße (Zollstelle Hohenems);
-  - b) Landesstraße L 45 Schmittern-Straße (Zollstelle Schmitterbrücke);
-  - c) Landesstraße L 44 Widnauer Straße (Zollstelle Wiesenrain);
-  - d) Landesstraße L 204 Lustenauer Straße (Zollstelle Lustenau);
-  - e) Landesstraße L 202 Schweizer Straße (Zollstelle Höchst);
-  - f) Landesstraße L 19 Gaißauer Straße (Zollstelle Gaißau).
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40051807","since":"2004-05-01"} -->
-
-Zollflugplätze
-§ 5. Zollflugplätze mit den in Klammer angeführten Zollstellen sind:
-- 1. Flughafen Wien (Zollamt Flughafen Wien);
-- 2. Flughafen Linz (Zollstelle Flughafen Linz im Bereich des Zollamtes Linz);
-- 3. Flughafen Salzburg (Zollstelle Flughafen Salzburg im Bereich des Zollamtes Salzburg);
-- 4. Flughafen Graz (Zollstelle Flughafen Graz im Bereich des Zollamtes Graz);
-- 5. Flughafen Klagenfurt (Zollstelle Klagenfurt Flughafen/Straße im Bereich des Zollamtes Klagenfurt);
-- 6. Flughafen Innsbruck (Zollstelle Flughafen Innsbruck im Bereich des Zollamtes Innsbruck).
+**Amtsplatz (§ 11 ZollR-DG)**
+§ 3b. Die Zollstellen können nach Maßgabe des § 11 Abs. 9 ZollR-DG fallweise über Ansuchen die Durchführung von Amtshandlungen außerhalb des Amtsplatzes, welche nicht in Zusammenhang mit einer konkreten Abfertigung stehen, bewilligen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40051808","since":"2004-05-01"} -->
@@ -172,15 +118,14 @@ Zu Art. 230 Buchstabe d ZK-DVO
 § 14. Die buchmäßige Erfassung von Abgabenbeträgen hat zu unterbleiben, wenn der Gesamtbetrag der Abgaben 10 Euro im Einzelfall nicht erreicht; im Post- und Reiseverkehr sowie bei der Erhebung von Säumniszinsen im Sinne von Art. 232 ZK gilt diese Regelung für einen Gesamtbetrag von 3 Euro im Einzelfall.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40066457","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40087938","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
 
-Abschnitt E
-Verwaltung von Zollkontingenten und Zollplafonds sowie
-gemeinschaftliche Überwachung (§ 46 ZollR-DG)
+**Abschnitt E**
+**Verwaltung von Zollkontingenten und Zollplafonds sowie gemeinschaftliche Überwachung (§ 46 ZollR-DG)**
 § 15. Der Antrag auf Gewährung eines ermäßigten Abgabensatzes im Rahmen von Zollkontingenten (Kontingentzollsatz) oder von Zollplafonds (Plafondzollsatz) kann nur bei Überführung in den zollrechtlich freien Verkehr gestellt werden, und zwar
 - 1. in der schriftlichen Zollanmeldung, oder
 - 2. in einer im Informatikverfahren abgegebenen Zollanmeldung oder
-- 3. im Fall des Art. 76 Abs. 1 Buchstabe c ZK in der Meldung an das Zollamt Wels oder
+- 3. im Fall des Art. 76 Abs. 1 Buchstabe c ZK in der Meldung an das Zollamt Linz Wels oder
 - 4. bei Zollplafonds auch in einer mündlichen Zollanmeldung, oder
 - 5. im Falle der Wiedereröffnung oder rückwirkenden Eröffnung eines Zollkontingents - ausgenommen bei Zutreffen des § 21 - in einem Antrag an das Zollamt.
 Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, die für die Anwendung des beantragten Zollsatzes erforderlich sind.
@@ -191,10 +136,10 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 § 16. Der Antrag in der Meldung nach § 15 Z 3 ist erst dann zulässig, wenn die Ware am zugelassenen Warenort eingetroffen und in der Buchführung angeschrieben ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40066460","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40087939","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
 
-§ 17. (1) In einer Zollanmeldung gestellte Anträge nach § 15 Z 4 sind von der Zollstelle am Tag der Annahme der Zollanmeldung und der Überlassung der Ware mittels Fernkopie an das Zollamt Wels zu übermitteln.
-(2) In einer Meldung (§ 15 Z 3) gestellte Anträge, ausgenommen Zollplafondanträge, sind vom Begünstigten am Tag der Anschreibung in der Buchführung mittels Fernkopie an das Zollamt Wels zu übermitteln.
+§ 17. (1) In einer Zollanmeldung gestellte Anträge nach § 15 Z 4 sind von der Zollstelle am Tag der Annahme der Zollanmeldung und der Überlassung der Ware mittels Fernkopie an das Zollamt Linz Wels zu übermitteln.
+(2) In einer Meldung (§ 15 Z 3) gestellte Anträge, ausgenommen Zollplafondanträge, sind vom Begünstigten am Tag der Anschreibung in der Buchführung mittels Fernkopie an das Zollamt Linz Wels zu übermitteln.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40066461","since":"2005-07-20"} -->
@@ -202,9 +147,9 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 § 18. Die Meldung nach § 15 Z 3 kann auch im Zeitpunkt der Abgabe der ergänzenden Anmeldung abgegeben werden. In diesem Fall gilt der Antrag erst in diesem Zeitpunkt als gestellt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40066462","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40087940","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
 
-§ 19. Das Zollamt Wels hat alle eingehenden
+§ 19. Das Zollamt Linz Wels hat alle eingehenden
 - 1. Zollkontingentanträge an die Europäische Kommission – im Folgenden: Kommission – zu übermitteln, es sei denn, dass die Kommission die Erschöpfung des Kontingents bekannt gegeben hat;
 - 2. Zollplafondanträge in Evidenz zu nehmen und der Kommission zu den von dieser bekannt gegebenen Zeitpunkten zu melden.
 
@@ -214,9 +159,9 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 § 20. Bei Zollkontingenten und Zollplafonds ist bei der Berechnung der Abgaben der Kontingentzollsatz bzw. der Plafondzollsatz anzuwenden. Bei Zollkontingenten ist außerdem eine Sicherheitsleistung gemäß Art. 190 Abs. 1 ZK zu erheben. Die Sicherheitsleistung ist in Höhe der Differenz zwischen den Abgaben, berechnet nach dem Kontingentzollsatz und den Abgaben, berechnet nach dem nächst günstigeren Zollsatz, der außerhalb des Kontingents vorgesehen ist und für den die Voraussetzungen erfüllt sind, zu erheben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40066463","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 21","id":"NOR40087941","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
 
-§ 21. Zollkontingentanträge, bei denen auf Grund der Kontingenterschöpfung der Kontingentzollsatz nicht oder nur teilweise zur Anwendung kommt, sind vom Zollamt Wels in Evidenz zu nehmen, wenn die Antragstellung vor der Veröffentlichung der Erschöpfung in der automatisierten Datenbank des Gebrauchszolltarifs erfolgt ist. Die Evidenznahme ist vom Zollamt Wels im Rahmen der Nacherhebung oder bei Anträgen gemäß § 15 Z 3 dem Antragsteller bekannt zu geben, ansonsten in der Zollanmeldung zu vermerken. Wird ein bereits erschöpftes Zollkontingent wieder eröffnet, sind Kontingentanträge, die vom Zollamt Wels in Evidenz genommen wurden, von Amts wegen vor der jeweiligen Ziehung an die Kommission zu übermitteln.
+§21. Zollkontingentanträge, bei denen auf Grund der Kontingenterschöpfung der Kontingentzollsatz nicht oder nur teilweise zur Anwendung kommt, sind vom Zollamt Linz Wels in Evidenz zu nehmen, wenn die Antragstellung vor der Veröffentlichung der Erschöpfung in der automatisierten Datenbank des Gebrauchszolltarifs erfolgt ist. Die Evidenznahme ist vom Zollamt Linz Wels im Rahmen der Nacherhebung oder bei Anträgen gemäß §15 Z3 dem Antragsteller bekannt zu geben, ansonsten in der Zollanmeldung zu vermerken. Wird ein bereits erschöpftes Zollkontingent wieder eröffnet, sind Kontingentanträge, die vom Zollamt Linz Wels in Evidenz genommen wurden, von Amts wegen vor der jeweiligen Ziehung an die Kommission zu übermitteln.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40051824","since":"2004-05-01"} -->
@@ -224,12 +169,12 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 §22. Die Zollkontingente und Zollplafonds sind im Österreichischen Gebrauchszolltarif angeführt. Der von der Kommission bekannt gegebene Stand über die Eröffnung, Wiedereröffnung oder Erschöpfung von Kontingenten bzw. über die Nichtanwendung von Zollplafonds ist in der automatisierten Datenbank des Gebrauchszolltarifs (§45 Abs.3 ZollR-DG) enthalten. Soweit dieser Stand nicht durch Verordnung festgelegt wird, ist die automatisierte Datenbank des Gebrauchszolltarifs verbindlich.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40066464","since":"2005-07-20","amended_by":"BGBl. II Nr. 215/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40087942","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
 
-§ 23. (1) Bei Waren, die einer gemeinschaftlichen Überwachung nach Art. 308d ZK-DVO unterliegen, ist bei Überführung in den zollrechtlich freien Verkehr und bei der Ausfuhr in der Zollanmeldung die laufende Nummer der gemeinschaftlichen Überwachung sowie die Menge der Ware in der durch Verordnung festgelegten Einheit anzugeben. Im Falle des Art. 76 Abs. 1 Buchstabe c ZK sind diese Angaben in die Meldung an das Zollamt Wels aufzunehmen.
-(2) Die Zollanmeldung oder die Meldung ist in gleicher Weise wie jene mit Zollkontingent- oder Zollplafondanträgen an das Zollamt Wels zu übermitteln (§ 17 Abs. 1 bis 2), wobei jedoch im Falle des Art. 76 Abs. 1 Buchstabe c ZK die Meldung stets am Tag der Anschreibung in der Buchführung zu übermitteln ist.
-(3) Die Meldung nach Abs. 2 unterbleibt bei Zollanmeldungen nach Art. 76 Abs. 1 Buchstabe c ZK, sofern die in der die gemeinschaftliche Überwachung anordnenden Verordnung festgelegte Frist nicht kürzer ist als die Frist, innerhalb derer die ergänzende Anmeldung abzugeben ist.
-(4) Das Zollamt Wels hat alle eingehenden Zollanmeldungen oder Meldungen in Evidenz zu nehmen und die jeweiligen Gesamtmengen zu den festgelegten Zeitpunkten der Kommission zu melden.
+§23. (1) Bei Waren, die einer gemeinschaftlichen Überwachung nach Art.308d ZK-DVO unterliegen, ist bei Überführung in den zollrechtlich freien Verkehr und bei der Ausfuhr in der Zollanmeldung die laufende Nummer der gemeinschaftlichen Überwachung sowie die Menge der Ware in der durch Verordnung festgelegten Einheit anzugeben. Im Falle des Art.76 Abs.1 Buchstabe c ZK sind diese Angaben in die Meldung an das Zollamt Linz Wels aufzunehmen.
+(2) Die Zollanmeldung oder die Meldung ist in gleicher Weise wie jene mit Zollkontingent- oder Zollplafondanträgen an das Zollamt Linz Wels zu übermitteln (§17 Abs.1 bis 2), wobei jedoch im Falle des Art.76 Abs.1 Buchstabe c ZK die Meldung stets am Tag der Anschreibung in der Buchführung zu übermitteln ist.
+(3) Die Meldung nach Abs.2 unterbleibt bei Zollanmeldungen nach Art.76 Abs.1 Buchstabe c ZK, sofern die in der die gemeinschaftliche Überwachung anordnenden Verordnung festgelegte Frist nicht kürzer ist als die Frist, innerhalb derer die ergänzende Anmeldung abzugeben ist.
+(4) Das Zollamt Linz Wels hat alle eingehenden Zollanmeldungen oder Meldungen in Evidenz zu nehmen und die jeweiligen Gesamtmengen zu den festgelegten Zeitpunkten der Kommission zu melden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40051826","since":"2004-05-01"} -->
