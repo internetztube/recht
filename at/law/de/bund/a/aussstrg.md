@@ -1071,33 +1071,35 @@ Besondere Verfahrensbestimmungen
 (6) Die Ergebnisse der Beweisaufnahme sind in der mündlichen Verhandlung zu erörtern.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40046750","since":"2005-01-01"} -->
+<!-- {"label":"§ 122","id":"NOR40079144","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Einstellung
+**Einstellung**
 § 122. (1) Gelangt das Gericht zum Ergebnis, dass ein Sachwalter nicht zu bestellen ist, so hat es das Verfahren in jeder Lage einzustellen.
 (2) Ein Beschluss über die Einstellung ist nur dann zu fällen, wenn
 - 1. die betroffene Person von der Anregung (§ 117) oder dem Verfahren bereits Kenntnis erlangt hat oder
 - 2. ein Gericht oder eine Behörde die Verfahrenseinleitung angeregt hat.
-(3) Der Beschluss über die Einstellung ist der betroffenen Person und ihrem Vertreter zuzustellen. Gerichte oder Behörden, die die Einleitung des Verfahrens angeregt haben, sind von der Einstellung zu verständigen; dabei ist der Schutz des Privat- oder Familienlebens der betroffenen Person zu gewährleisten.
+(3) Der Beschluss über die Einstellung hat den Ausspruch zu enthalten, ob die Vertretungsbefugnis nächster Angehöriger (§§ 284b bis 284e ABGB) besteht.
+(4) Der Beschluss über die Einstellung ist der betroffenen Person, ihrem Vertreter und ihren nächsten Angehörigen, deren Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284e Abs. 2 ABGB), zuzustellen. Gerichte oder Behörden, die die Einleitung des Verfahrens angeregt haben, sind von der Einstellung zu verständigen; dabei ist der Schutz des Privat- oder Familienlebens der betroffenen Person zu gewährleisten.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40046751","since":"2005-01-01"} -->
+<!-- {"label":"§ 123","id":"NOR40079145","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Bestellung
+**Bestellung**
 § 123. (1) Der Beschluss über die Bestellung des Sachwalters hat zu enthalten:
 - 1. den Ausspruch, dass der betroffenen Person ein Sachwalter bestellt wird;
 - 2. die Umschreibung der Angelegenheiten, die der Sachwalter zu besorgen hat;
 - 3. gegebenenfalls, inwieweit die betroffene Person frei verfügen oder sich verpflichten kann;
 - 4. die Bezeichnung der Person des Sachwalters;
 - 5. den Hinweis auf die besondere Formvorschrift für die Errichtung einer letztwilligen Verfügung (§ 568 ABGB);
-- 6. den Ausspruch über die Kosten.
+- 6. den Ausspruch über die Kosten;
+- 7. gegebenenfalls, ob daneben die Vertretungsbefugnis nächster Angehöriger (§§ 284b bis 284e ABGB) besteht.
 (2) Der Beschluss über die Bestellung eines Sachwalters auf Antrag der betroffenen Person ist stets zu begründen.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40046752","since":"2005-01-01"} -->
+<!-- {"label":"§ 124","id":"NOR40079146","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Zustellung und Erläuterung des Bestellungsbeschlusses
-§ 124. (1) Der Beschluss über die Bestellung eines Sachwalters ist der betroffenen Person zu eigenen Handen sowie ihrem Vertreter und dem Sachwalter zuzustellen.
+**Zustellung und Erläuterung des Bestellungsbeschlusses**
+§ 124. (1) Der Beschluss über die Bestellung eines Sachwalters ist der betroffenen Person zu eigenen Handen und ihrem Vertreter, ihren nächsten Angehörigen, deren Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284e Abs. 2 ABGB), sowie dem Sachwalter zuzustellen.
 (2) Besteht kein Zweifel daran, dass die betroffene Person den Zustellvorgang oder den Inhalt der Entscheidung auch nicht annähernd begreifen kann, so ist die Zustellung wirksam, wenn die Ausfertigung des Beschlusses auf eine Weise in den körperlichen Nahebereich der betroffenen Person gelangt, dass sie sich ohne ihre psychische Krankheit oder geistige Behinderung Kenntnis von deren Inhalt verschaffen könnte.
 (3) Das Gericht hat der betroffenen Person in geeigneter Weise den Inhalt des Beschlusses zu erläutern. Wenn dies zweckmäßig ist, kann das Gericht den Sachwalter mit der Erläuterung beauftragen.
 
@@ -1108,18 +1110,19 @@ Zustellung und Erläuterung des Bestellungsbeschlusses
 § 125. Dem Beschluss, mit dem der Sachwalter bestellt wird, kann keine vorläufige Wirksamkeit zuerkannt werden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40046754","since":"2005-01-01"} -->
+<!-- {"label":"§ 126","id":"NOR40079147","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Verständigungspflichten
-§ 126. (1) Von der Bestellung des Sachwalters sind auf geeignete Weise diejenigen Personen und Stellen zu verständigen, die nach den Ergebnissen des Verfahrens, insbesondere nach den Angaben des Sachwalters, ein begründetes Interesse daran haben.
+**Verständigungspflichten**
+§ 126. (1) Von der Bestellung des Sachwalters sind auf geeignete Weise der Notar, der die Vertretungsbefugnis eines nächsten Angehörigen registriert hat (§ 140h Abs. 5 NO), und Bevollmächtigte, bei denen das Wirksamwerden der Vorsorgevollmacht im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284h Abs. 2 ABGB), sowie diejenigen Personen und Stellen zu verständigen, die nach den Ergebnissen des Verfahrens, insbesondere nach den Angaben des Sachwalters, ein begründetes Interesse daran haben.
 (2) Weiters hat das Gericht zu veranlassen, dass die Bestellung des Sachwalters in die öffentlichen Bücher und Register eingetragen wird, wenn der Wirkungskreis des Sachwalters die in dem betreffenden Buch oder Register eingetragenen Rechte umfasst.
-(3) Überdies hat das Gericht jedermann, der ein rechtliches Interesse glaubhaft macht, auf Anfrage über die Bestellung des Sachwalters und dessen Wirkungskreis Auskunft zu erteilen.
+(3) Das Gericht hat dem Notar, der die Vertretungsbefugnis eines nächsten Angehörigen im Österreichischen Zentralen Vertretungsverzeichnis registrieren soll, auf Anfrage über die Bestellung des Sachwalters, dessen Wirkungsbereich und über den Stand des Sachwalterschaftsverfahrens Auskunft zu erteilen.
+(4) Überdies hat das Gericht jedermann, der ein rechtliches Interesse glaubhaft macht, auf Anfrage über die Bestellung des Sachwalters und dessen Wirkungskreis Auskunft zu erteilen.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40046755","since":"2005-01-01"} -->
+<!-- {"label":"§ 127","id":"NOR40079148","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Rekurs im Bestellungsverfahren
-§ 127. Der Rekurs steht der betroffenen Person, ihrem Vertreter, dem Verfahrenssachwalter und der Person, die zum Sachwalter bestellt werden soll, zu. § 119 letzter Satz gilt entsprechend. § 46 Abs. 3 ist nicht anzuwenden.
+**Rekurs im Bestellungsverfahren**
+§ 127. Der Rekurs steht der betroffenen Person, ihrem Vertreter, dem Verfahrenssachwalter, der Person, die zum Sachwalter bestellt werden soll, und den nächsten Angehörigen zu, deren Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284e Abs. 2 ABGB). § 119 letzter Satz gilt entsprechend. § 46 Abs. 3 ist nicht anzuwenden.
 
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40046756","since":"2005-01-01"} -->
@@ -1135,10 +1138,10 @@ Rekurs im Bestellungsverfahren
 § 129. Wird ein Sachwalter bestellt, die Sachwalterschaft erweitert oder ein Verfahren nach § 131 durchgeführt, so sind die dem Bund erwachsenen Kosten der betroffenen Person aufzuerlegen, soweit dadurch nicht ihr notwendiger Unterhalt oder der ihrer Familie, für die sie zu sorgen hat, gefährdet wird. Im Übrigen hat der Bund die Kosten endgültig zu tragen.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40046758","since":"2005-01-01"} -->
+<!-- {"label":"§ 130","id":"NOR40079149","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Berichtspflicht
-§ 130. Der Sachwalter hat dem Gericht in angemessenen, längstens dreijährigen Abständen über seine persönlichen Kontakte mit der betroffenen Person, deren Lebensweise sowie deren geistiges und körperliches Befinden zu berichten. Das Gericht kann dem Sachwalter auch einen Auftrag zu einem solchen Bericht erteilen.
+**Berichtspflicht**
+§ 130. Der Sachwalter hat dem Gericht in angemessenen Abständen, mindestens jedoch jährlich, über seine persönlichen Kontakte mit der betroffenen Person, deren Lebensverhältnisse sowie deren geistiges und körperliches Befinden zu berichten. Das Gericht kann dem Sachwalter auch einen Auftrag zu einem solchen Bericht erteilen.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR40046759","since":"2005-01-01"} -->
@@ -1766,3 +1769,10 @@ Durchführung der freiwilligen Feilbietung
 
 **Vollziehung**
 § 208. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40079152","since":"2007-07-01"} -->
+
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 92/2006, zu den §§ 122, 123, 124, 126, 127, 130 und 204, BGBl. I Nr. 111/2003)**
+§ 2. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
