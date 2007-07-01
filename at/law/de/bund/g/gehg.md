@@ -115,7 +115,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40120948","since":"2005-12-31","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40120947","since":"2007-07-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
@@ -208,7 +208,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 8 oder der Abs. 2a bis 2e, 6 oder 7 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40034585","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 12a","id":"NOR40093407","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Überstellung
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
@@ -627,15 +627,15 @@ Kaufkraftausgleichszulage
 § 21b. Dem Beamten gebührt eine Kaufkraftausgleichszulage, wenn die Kaufkraft des Euro am ausländischen Dienst- und Wohnort des Beamten geringer ist als in Wien.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40060315","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 21c","id":"NOR40088994","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Wohnkostenzuschuss
+**Wohnkostenzuschuss**
 § 21c. (1) Dem Beamten, dem am ausländischen Dienstort keine Dienst- oder Naturalwohnung zugewiesen oder sonst überlassen worden ist, gebührt ein Wohnkostenzuschuss zu den Kosten für die Anmietung einer eigenen, nach Art, Lage, Größe und Ausstattung angemessenen Wohnung. Bei der Beurteilung der Angemessenheit sind zu berücksichtigen:
 - 1. Familienangehörige, für die der Beamte Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat,
 - 2. besondere ortsübliche, von den Verhältnissen im Inland wesentlich abweichende Lebens- und Wohnverhältnisse am ausländischen Dienstort,
 - 3. ein allfälliger Raumbedarf zur Entfaltung einer dem Beamten vom Dienstgeber aufgetragenen aktiven Öffentlichkeitsarbeit und Kontaktpflege und
 - 4. das Mietpreisniveau am ausländischen Dienst- und Wohnort.
-(2) Dem Beamten, der bis zum Bezug oder bis zur Erlangung einer Wohnung am ausländischen Dienstort eine vorübergehende Unterkunft benützen muss, gebührt auf die hierfür unbedingt notwendige Dauer ein Wohnkostenzuschuss zu den entstandenen Kosten für die angemessene Unterbringung des Beamten und seiner Familienangehörigen, für die er Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat.
+(2) Dem Beamten, der aus zwingenden Gründen am ausländischen Dienstort eine vorübergehende Unterkunft benützen muss, gebührt auf die hierfür unbedingt notwendige Dauer ein Wohnkostenzuschuss zu den entstandenen Kosten für die angemessene Unterbringung des Beamten und seiner Familienangehörigen, für die er Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat.
 
 ## § 21d
 <!-- {"label":"§ 21d","id":"NOR40072497","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
@@ -649,10 +649,10 @@ Zuschüsse für Familienangehörige
 Der Anspruch für einen Familienangehörigen auf einen Zuschuss nach Z2 und 3 ist ausgeschlossen, solange der Beamte für diesen Familienangehörigen Anspruch auf einen Zuschlag gemäß §21a Z7 oder 8 hat.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40060317","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 21e","id":"NOR40088995","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Ausstattungszuschuss
-§ 21e. Dem Beamten, der nach der Natur des Dienstes im Verlauf seiner gesamten Bundesdienstzeit immer wieder in das Ausland zu versetzen sein wird, gebührt anlässlich einer Versetzung vom Inland ins Ausland, insgesamt jedoch anlässlich höchstens zweier solcher Versetzungen jeweils ein Ausstattungszuschuss zur Bestreitung der Kosten für notwendige Erstanschaffungen nach Maßgabe seiner Verwendungsgruppe, besonderer tropischer oder arktischer Klimaverhältnisse am ausländischen Dienst- und Wohnort und der Familienangehörigen, für die er Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat.
+**Ausstattungszuschuss**
+§ 21e. Dem Beamten, der nach der Natur des Dienstes im Verlauf seiner gesamten Bundesdienstzeit immer wieder in das Ausland zu versetzen sein wird, gebührt anlässlich einer Versetzung vom Inland ins Ausland, insgesamt jedoch anlässlich höchstens zweier solcher Versetzungen jeweils ein Ausstattungszuschuss zur Bestreitung der Kosten für notwendige Erstanschaffungen nach Maßgabe seiner Verwendungsgruppe, besonderer tropischer oder arktischer Klimaverhältnisse am ausländischen Dienst- und Wohnort und der Familienangehörigen, für die er zum Zeitpunkt der Versetzung vom Inland ins Ausland Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat.
 
 ## § 21f
 <!-- {"label":"§ 21f","id":"NOR40060318","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
@@ -666,7 +666,7 @@ Ausstattungszuschuss
 entstanden sind, deren Ursache zwingend in der früheren Verwendung im Ausland liegt und die der Beamte nicht selbst zu vertreten hat.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40066719","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 21g","id":"NOR40094317","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Gemeinsame Bestimmungen zu den §§ 21a bis 21f
 § 21g. (1) Der Anspruch auf Zulagen und Zuschüsse gemäß den §§ 21a bis 21e kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
@@ -677,10 +677,7 @@ Gemeinsame Bestimmungen zu den §§ 21a bis 21f
 - 2. die Kaufkraftausgleichszulage in einem Hundertsatz des Monatsbezuges, der Sonderzahlung und der Auslandsverwendungszulage und
 - 3. die Zuschüsse gemäß § 21c, § 21d Z 1 und § 21f im jeweils zu bemessenden Betrag.
 (5) Die Auslandsverwendungszulage und die Kaufkraftausgleichszulage sind mit dem jeweiligen Monatsbezug im Voraus auszuzahlen. Abrechnungszeitraum für die Zuschüsse gemäß den §§ 21c, 21d und 21f ist der Kalendermonat, in dem die besonderen Kosten entstanden sind.
-(6) Der Anspruch auf die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend und
-- 1. hält er sich am ausländischen Dienst- und Wohnort auf, ruht der Funktionszuschlag gemäß § 21a Z 2, oder
-- 2. hält er sich nicht am ausländischen Dienst- und Wohnort auf, ruhen die Auslandsverwendungszulage und die Kaufkraftausgleichszulage;
-das Ruhen tritt mit dem auf den Ablauf dieser Frist folgenden Tag ein und wirkt bis zum letzten Tag der Abwesenheit vom Dienst.
+(6) Der Anspruch auf die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalls nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, ruht der Funktionszuschlag gemäß § 21a Z 2 von dem auf den Ablauf dieser Frist folgenden Tag an bis zum letzten Tag der Abwesenheit vom Dienst. Innerhalb dieses Ruhenszeitraumes ruhen weiters die Auslandsverwendungszulage und die Kaufkraftausgleichszulage jeweils für Zeiträume, in denen sich der Beamte nicht am ausländischen Dienst- und Wohnort aufhält.
 (7) Der Anspruch auf die Zuschläge gemäß § 21a Z 7 und 8 wird nicht berührt, solange außerordentliche Ereignisse im Aufenthaltsland es erfordern, dass Familienangehörige des Beamten den Dienst- und Wohnort des Beamten verlassen. Ist der Familienangehörige aus einem anderen Grund innerhalb eines Kalenderjahres mehr als 91 Kalendertage vom Dienst- und Wohnort des Beamten abwesend, ruht während des verbleibenden Kalenderjahres der jeweilige Zuschlag gemäß § 21a Z 7 oder 8 ab dem 92. Tag bis zum letzten Tag der Abwesenheit.
 (8) Neu zu bemessen sind
 - 1. die Auslandsverwendungszulage mit dem Tag einer wesentlichen Änderung des ihrer Bemessung zugrunde liegenden Sachverhaltes und
@@ -695,12 +692,14 @@ das Ruhen tritt mit dem auf den Ablauf dieser Frist folgenden Tag ein und wirkt 
 - 2. wenn der Beamte nachweist, dass er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40060320","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 21h","id":"NOR40088997","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Besondere Auszahlungsbestimmungen
-§ 21h. Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung des Bundeskanzlers ausgezahlt werden:
-- 1. sämtliche Bezüge ganz oder teilweise in einer ausländischen Währung,
-- 2. die Auslandsverwendungszulage und die Kaufkraftausgleichszulage bis zu drei Monate im Voraus. Ein solcher Vorgriff ist längstens binnen einem Jahr durch Abzug von den gebührenden Bezügen hereinzubringen.
+§ 21h. (1) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung des Bundeskanzlers sämtliche Bezüge ganz oder teilweise in einer ausländischen Währung ausgezahlt werden.
+(2) Dem Beamten kann – unbeschadet des § 23 – auf seinen Antrag,
+- 1. wenn besondere Verhältnisse es erfordern, ein Vorschuss bis zur Höhe des Dreifachen oder,
+- 2. wenn ihm aus Anlass der Anmietung einer Wohnung für ortsübliche Mietvorauszahlungen oder Kautionen nachweislich höhere Kosten entstanden sind, ein Vorschuss bis zur Höhe des Sechsfachen
+seiner Auslandsverwendungszulage und Kaufkraftausgleichszulage ausgezahlt werden. Ein Vorschuss nach Z 1 ist längstens binnen einem Jahr, nach Z 2 längstens binnen zwei Jahren durch Abzug von den gebührenden Bezügen hereinzubringen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40072505","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
@@ -1246,7 +1245,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. I Nr. 94/2000)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12109216","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 40","id":"NOR40093434","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Überstellung
 § 40. (1) Bei einer Überstellung aus einer Verwendungsgruppe des Allgemeinen Verwaltungsdienstes in eine andere Verwendungsgruppe des Allgemeinen Verwaltungsdienstes ändern sich die Gehaltsstufenbezeichnung und der nächste Vorrückungstermin nicht.
@@ -2959,20 +2958,19 @@ ______________________________________________________________
 (3) § 13 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40060383","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 90","id":"NOR40089009","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Abfertigung
+**Abfertigung**
 § 90. (1) Der Militärperson auf Zeit, die wegen Ablaufes der Bestellungsdauer oder wegen einer Kündigung durch den Bund gemäß § 151 Abs. 4 Z 1 oder 4 BDG 1979 aus dem Dienstverhältnis ausscheidet, gebührt eine Abfertigung. Eine Abfertigung gebührt nicht, wenn sich die Militärperson im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses in einem weiteren Dienstverhältnis zu einer inländischen Gebietskörperschaft befindet.
-(2) Die Abfertigung beträgt nach einer Dauer des
-Dienstverhältnisses von
-drei Jahren ........................................ das Zweifache
-sechs Jahren ....................................... das Dreifache
-neun Jahren ........................................ das Vierfache
+(2) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
+- drei Jahren das Zweifache
+- sechs Jahren das Dreifache
+- neun Jahren das Vierfache
 des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (3) Die Abfertigung nach Abs. 2 gebührt einmalig in doppelter Höhe, wenn innerhalb von 36 Monaten
 - 1. nach dem Ausscheiden aus dem Dienstverhältnis die im Militärberufsförderungsgesetz 2004, BGBl. I Nr. 130/2003, vorgesehenen Maßnahmen zur Berufsförderung nicht in Anspruch genommen werden und
 - 2. kein aufrechtes Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
-(4) Wird eine Militärperson auf Zeit innerhalb von sechs Monaten nach Ablauf des befristeten Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat sie dem Bund die anläßlich der Beendigung des bisherigen befristeten Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
+(4) Wird eine Militärperson auf Zeit innerhalb von sechs Monaten nach Ablauf des befristeten Dienstverhältnisses in ein öffentlichrechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat sie dem Bund die anlässlich der Beendigung des bisherigen befristeten Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses der Militärperson auf Zeit zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind anzuwenden.
 
 ## § 91
@@ -3285,7 +3283,7 @@ Vergütung im militärluftfahrttechnischen Dienst
 (3) § 40b Abs. 3 bis 5 ist auf die im Abs. 1 angeführten Militärpersonen anzuwenden.
 
 ## § 101a
-<!-- {"label":"§ 101a","id":"NOR40085745","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 101a","id":"NOR40089010","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Vergütung für Kräfte für internationale Operationen
 § 101a. (1) Der Bundesminister für Landesverteidigung hat Organisationseinheiten des Bundesheeres mit hohem Bereitschaftsgrad für die Entsendung zu Auslandseinsätzen festzulegen.
@@ -3314,10 +3312,11 @@ gebührt eine monatliche Vergütung.
 - 1. kein Auslandseinsatz geleistet wurde, oder
 - 2. keine Auslandseinsätze in der Dauer von insgesamt mindestens sechs Monaten geleistet wurden, ab dem Ende des letzten Auslandseinsatzes
 keine Vergütung.
+(11a) Abs. 11 ist nicht anzuwenden, wenn die mangelnde Eignung gemäß Abs. 8 Z 2 auf Grund eines Dienstunfalls festgestellt wurde.
 (12) Für die Vollziehung ist § 30 AZHG anzuwenden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12109268","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 102","id":"NOR40093515","since":"2007-07-01"} -->
 
 Überstellung
 § 102. (1) Bei einer Überstellung aus einer Verwendungsgruppe des Militärischen Dienstes in eine andere Verwendungsgruppe des Militärischen Dienstes ändern sich die Gehaltsstufenbezeichnung und der nächste Vorrückungstermin nicht.
@@ -3638,14 +3637,14 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 (15) (Anm.: Tritt mit 31.8.2010 in Kraft.)
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"NOR40072676","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 113a","id":"NOR40089011","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Vorrückungsstichtag und europäische Integration
 § 113a. (1) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten
 - 1. gemäß § 12 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat, oder
 - 2. gemäß § 12 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001, oder
 - 3. gemäß § 12 Abs. 2f Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003, oder
-- 4. gemäß § 12 Abs. 2f Z 1
+- 4. gemäß § 12 Abs. 2f Z 1 oder 4
 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, und die nun auf Grund des jeweils angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern.
 (2) Antragsberechtigt sind weiters
 - 1. bei Zutreffen der Voraussetzungen auch ehemalige Beamte und
