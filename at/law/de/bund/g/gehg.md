@@ -3312,13 +3312,13 @@ keine Vergütung.
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40093515","since":"2007-07-01"} -->
 
-Überstellung
+**Überstellung**
 § 102. (1) Bei einer Überstellung aus einer Verwendungsgruppe des Militärischen Dienstes in eine andere Verwendungsgruppe des Militärischen Dienstes ändern sich die Gehaltsstufenbezeichnung und der nächste Vorrückungstermin nicht.
 (2) Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe des Militärischen Dienstes überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen anzuwenden.
-(3) Wird ein Beamter, der kein abgeschlossenes Hochschulstudium aufweist, in die Verwendungsgruppe M BO 1 oder M ZO 1 ernannt,
+(3) Wird ein Beamter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 aufweist, in die Verwendungsgruppe M BO 1 oder M ZO 1 ernannt,
 - 1. gebühren ihm im Falle des Abs. 1 die der Bezeichnung nach nächstniedrigere Gehaltsstufe und derselbe Vorrückungstermin,
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
-(4) Bei der Anwendung der Überstellungsbestimmungen gilt die für Militärpersonen der Verwendungsgruppen M BO 1 oder M ZO 1 an Stelle einer Hochschulbildung vorgeschriebene besondere Ausbildung als abgeschlossenes Hochschulstudium.
+(4) Bei der Anwendung der Überstellungsbestimmungen gilt die für Militärpersonen der Verwendungsgruppen M BO 1 oder M ZO 1 an Stelle einer Hochschulbildung vorgeschriebene besondere Ausbildung als abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR40013920","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -3592,6 +3592,13 @@ vorgesehene Wertsicherung.
 § 112j. (1) Unter den Voraussetzungen der §§ 17a und 17b des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, insbesondere des § 17a Abs. 5 letzter Satz und des § 17b Abs. 2 letzter Satz, können vom Leiter der in diesen Bestimmungen umschriebenen Organisationseinheit einem Beamten für die Leistungen und seine Leistungsbereitschaft, mit denen er zum Erreichen des haushaltsrechtlichen Erfolges in einem bestimmten Kalenderjahr beigetragen hat, eine Leistungsprämie nach Abs. 2 oder Belohnungen nach Abs. 3 gewährt werden.
 (2) Die jederzeit widerrufbare Leistungsprämie umfasst einen Geldbetrag, der bezogen auf ein Kalenderjahr einen halben Monatsbezug des betreffenden Beamten nicht unterschreiten darf. Eine Unterschreitung ist jedoch insoweit zulässig, als der Beamte nicht während des gesamten abgelaufenen Kalenderjahres der betreffenden Organisationseinheit angehört hat.
 (3) An Stelle oder neben der im Abs. 2 angeführten Leistungsprämie können auch Belohnungen in Form von nichtmonetären, aber geldwerten Leistungen gewährt werden. Solche Leistungen können insbesondere darin bestehen, dem Beamten eine von ihm angestrebte, nicht im Rahmen des allgemeinen Fortbildungsplanes vorgesehene berufliche Fortbildung zu ermöglichen, oder Freizeit einzuräumen. Der Gegenwert solcher Belohnungen ist auf die im Abs. 2 angeführte Untergrenze anzurechnen.
+
+## § 112k
+<!-- {"label":"§ 112k","id":"NOR40093519","since":"2007-07-01"} -->
+
+**Überstellung**
+§ 112k. (1) Weist ein Beamter, der am 30. Juni 2007 dem Dienststand angehört hat, aufgrund der Nichterfüllung des Erfordernisses des abgeschlossenen Hochschulstudiums einen Überstellungsabzug auf, der bei Anwendung der Anlage 1 Z 1.12 lit. b BDG 1979 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 nicht zum Tragen gekommen wäre, ist seine besoldungsrechtliche Stellung auf seinen Antrag entsprechend zu verbessern.
+(2) Wird der Antrag bis spätestens 30. Juni 2008 gestellt, ist die besoldungsrechtliche Stellung mit Wirksamkeit vom 1. Juli 2007 zu verbessern. Wird der Antrag nach Ablauf des 30. Juni 2008 gestellt, wird die Verbesserung der besoldungsrechtlichen Stellung mit dem Monatsersten wirksam, der dem Tag der Antragstellung folgt.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40120967","since":"2004-05-01","amended_by":"BGBl. I Nr. 82/2010"} -->
