@@ -165,11 +165,11 @@ zusammen. Als Gewinn gelten auch Ausschüttungen von inländischen Grundstücks-
 (5) Wertpapier- und Liquiditätsgewinne sind Gewinne aus Zinsen von Vermögen gemäß den §§ 32 und 33.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40043690","since":"2003-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40080882","since":"2007-07-01","amended_by":"BGBl. I Nr. 134/2006"} -->
 
 **Beendigung der Verwaltung durch die Kapitalanlagegesellschaft**
 § 15. (1) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung eines Immobilienfonds nach Einholung der Bewilligung der Finanzmarktaufsichtsbehörde unter Einhaltung einer Kündigungsfrist von mindestens sechs Monaten durch öffentliche Bekanntmachung (§ 19) kündigen. Die Bewilligung ist dann zu erteilen, wenn die Interessen der Anleger ausreichend gewahrt sind.
-(2) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung unter gleichzeitiger Anzeige an die Finanzmarktaufsichtsbehörde ohne Einhaltung einer Kündigungsfrist mit dem Tag der öffentlichen Bekanntmachung kündigen, wenn das Fondsvermögen 300 000 Euro unterschreitet.
+(2) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung unter gleichzeitiger Anzeige an die Finanzmarktaufsichtsbehörde ohne Einhaltung einer Kündigungsfrist mit dem Tag der öffentlichen Bekanntmachung kündigen, wenn das Fondsvermögen 30 Millionen Euro unterschreitet.
 (3) Das Recht der Kapitalanlagegesellschaft für Immobilien zur Verwaltung eines Immobilienfonds erlischt mit dem Wegfall der Konzession für das Immobilienfondsgeschäft oder mit dem Beschluss ihrer Auflösung.
 (4) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung eines Immobilienfonds mit Bewilligung der Finanzmarktaufsichtsbehörde ohne Kündigung nach Abs. 1 durch Übertragung der zum Fondsvermögen gehörenden Vermögenswerte in einen anderen, von der gleichen oder einer anderen Kapitalanlagegesellschaft für Immobilien verwalteten Immobilienfonds oder durch Zusammenlegung im Wege der Neubildung beenden. Die Bestimmungen des § 3 Abs. 2 sind anzuwenden. Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten entstehen.
 (5) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung eines Immobilienfonds mit Bewilligung der Finanzmarktaufsichtsbehörde ohne Kündigung nach Abs. 1 auf eine andere Kapitalanlagegesellschaft für Immobilien übertragen. Die Bestimmungen des § 3 Abs. 2 sind sinngemäß anzuwenden. Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten entstehen.
