@@ -123,25 +123,25 @@ ist für die Zukunft durch Entrichtung einer Geldrente zu leisten.
 (4) Der Anspruch auf Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Ersatzberechtigten Unterhalt zu gewähren hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40055772","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40088474","since":"2007-07-01","amended_by":"BGBl. I Nr. 37/2007"} -->
 
-Haftungshöchstbeträge.
+**Haftungshöchstbeträge.**
 § 15. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Tötung und Verletzung von Menschen ist der Höhe nach mit
-- 1. einem Kapitalsbetrag von 800 000 Euro oder
-- 2. einem jährlichen Rentenbetrag von 48 000 Euro
+- 1. einem Kapitalsbetrag von 1 600 000 Euro oder
+- 2. einem jährlichen Rentenbetrag von 100 000 Euro
 für den einzelnen Verletzten begrenzt.
 (2) Treffen Schäden, die mit einem Kapitalsbetrag abzufinden sind, mit Schäden zusammen, für die eine Rente zu gewähren ist, so kürzt sich der im Abs. 1 für die Rente festgesetzte Höchstbetrag um den Hundertsatz, den der zu leistende Kapitalsbetrag vom Kapitalshöchstbetrag ausmacht.
 (3) Im Falle der Tötung oder der Verletzung mehrerer Menschen durch dasselbe Ereignis haftet der Halter eines Kraftfahrzeugs insgesamt nur bis zu den im folgenden genannten Höchstbeträgen. Hierbei bleiben hinsichtlich der einzelnen Verletzten die in Abs. 1 genannten Höchstbeträge unberührt. Übersteigen die mehreren Menschen zu leistenden Ersätze die nachstehenden Höchstbeträge, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht. Die Gesamthöchstbeträge sind:
-- 1. für den Halter eines jeden Kraftfahrzeugs 2 400 000 Euro;
-- 2. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen (Sitz- und Stehplätzen) außer dem Lenkerplatz sowie für den Halter eines Lastkraftwagens mit mehr als acht, jedoch nicht mehr als 19 Plätzen außer dem Lenkerplatz überdies 2 400 000 Euro bezüglich der beförderten Menschen, für den Halter eines Omnibusses und den Halter eines Lastkraftwagens mit mehr als 19 Plätzen außer dem Lenkerplatz für je weitere angefangene fünf Plätze überdies je 1 200 000 Euro bezüglich der beförderten Menschen;
-- 3. für den Halter eines Kraftfahrzeugs, mit dem gefährliche Güter gemäß den in § 2 Z 1 des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, in der jeweils geltenden Fassung angeführten Vorschriften befördert werden und das gemäß diesen Vorschriften zu kennzeichnen ist, überdies 3 600 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes.
+- 1. für den Halter eines jeden Kraftfahrzeugs 5 000 000 Euro;
+- 2. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen (Sitz- und Stehplätzen) außer dem Lenkerplatz sowie für den Halter eines Lastkraftwagens mit mehr als acht, jedoch nicht mehr als 19 Plätzen außer dem Lenkerplatz überdies 6 000 000 Euro bezüglich der beförderten Menschen, für den Halter eines Omnibusses und den Halter eines Lastkraftwagens mit mehr als 19 Plätzen außer dem Lenkerplatz für je weitere angefangene fünf Plätze überdies je 3 000 000 Euro bezüglich der beförderten Menschen;
+- 3. für den Halter eines Kraftfahrzeugs, mit dem gefährliche Güter gemäß den in § 2 Z 1 des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, in der jeweils geltenden Fassung angeführten Vorschriften befördert werden und das gemäß diesen Vorschriften zu kennzeichnen ist, überdies 7 000 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40055773","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40088475","since":"2007-07-01","amended_by":"BGBl. I Nr. 37/2007"} -->
 
 § 16. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Schäden an Sachen ist, selbst wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden, der Höhe nach mit folgenden Beträgen begrenzt:
-- 1. für den Halter eines jeden Kraftfahrzeugs oder den Betriebsunternehmer einer Eisenbahn (§ 2) bei einem Unfall aus dem Betrieb des Kraftfahrzeugs oder der Eisenbahn mit 400 000 Euro;
-- 2. für den Halter eines Kraftfahrzeugs, mit dem gefährliche Güter gemäß den in § 2 Z 1 des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, in der jeweils geltenden Fassung angeführten Vorschriften befördert werden und das gemäß diesen Vorschriften zu kennzeichnen ist, überdies mit 3 600 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes.
+- 1. für den Halter eines jeden Kraftfahrzeugs oder den Betriebsunternehmer einer Eisenbahn (§ 2) bei einem Unfall aus dem Betrieb des Kraftfahrzeugs oder der Eisenbahn mit 1 000 000 Euro;
+- 2. für den Halter eines Kraftfahrzeugs, mit dem gefährliche Güter gemäß den in § 2 Z 1 des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, in der jeweils geltenden Fassung angeführten Vorschriften befördert werden und das gemäß diesen Vorschriften zu kennzeichnen ist, überdies mit 11 000 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes.
 (2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 (3) Für Schäden an Liegenschaften durch einen Unfall aus dem Betrieb einer Eisenbahn gelten die Haftungsbegrenzungen des Abs. 1 nicht.
 
