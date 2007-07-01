@@ -135,12 +135,12 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) An die Stelle des in Abs. 2 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40080720","since":"2006-07-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40089199","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Ruhegenussbemessungsgrundlage**
 § 5. (1) 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
 (2) Für jeden vollen Monat, der zwischen dem Tag der Wirksamkeit der Versetzung in den Ruhestand und dem Tag liegt, mit dessen Ablauf der Beamte frühestens jeweils seine Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 in Verbindung mit § 54a Abs. 1 oder 2 bewirken hätte können, ist der Ruhebezug (mit Ausnahme der Kinderzulage) um 0,35% zu vermindern. Die Kürzung darf insgesamt 15% nicht überschreiten.
-(3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,15% pro Monat.
+(3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,15% pro Monat, bei einer Ruhestandsversetzung nach § 2b 0,175% pro Monat.
 (4) Bleibt der Beamte nach Vollendung seines 65. Lebensjahres im Dienststand, so ist der Ruhebezug für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsletzten und dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand liegt, um 0,35% zu erhöhen. Die Erhöhung darf insgesamt 12,6% nicht überschreiten.
 (5) Abs. 2 ist nur auf Beamte anzuwenden, die nach dem 31. Dezember 1954 geboren sind.
 
@@ -312,7 +312,7 @@ tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2005, der unter B
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40048630","since":"2005-10-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 16","id":"NOR40089201","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Kinderzulage zu berücksichtigen gewesen ist.
@@ -343,7 +343,7 @@ des angemessenen Lebensunterhaltes ausreichen.
 - c) die Geldleistungen nach § 4 des Bundesgesetzes über die Entsendung von Soldaten zur Hilfeleistung in das Ausland, BGBl. I Nr. 55/2001,
 - d) die Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, und
 - e) die Barbezüge (abzüglich des Quartiergeldes, des Kleidergeldes, des Ersatzes der Kosten für Wasch- und Putzzeug sowie der Reisekostenvergütung), die Verpflegung, der Familienunterhalt und die Wohnkostenbeihilfe nach dem Zivildienstgesetz 1986, BGBl. Nr. 679.
-Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind, das sich in Schulausbildung befindet, auf Grund einer ausschließlich während der Schul(Hochschul)ferien ausgeübten Beschäftigung bezieht.
+Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind, das sich in Schulausbildung befindet, auf Grund einer ausschließlich während der Schul-, Hochschul- oder Universitätsferien ausgeübten Beschäftigung bezieht. Als Beschäftigung während der Ferien gilt dabei auch eine Beschäftigung im Zeitraum von jeweils sieben Tagen vor oder nach den Ferien, wenn über diesen Zeitraum hinaus keine weitere Beschäftigung ausgeübt wird.
 (12) Werden Einkünfte für einen längeren Zeitraum bezogen als für einen Monat, so sind sie verhältnismäßig umzurechnen. Hiebei gelten Einkünfte, die für einen nicht feststellbaren Zeitraum zufließen, als jährliche Einkünfte des betreffenden Kalenderjahres.
 (13) Die Bestimmungen der §§ 13 Abs. 5 und 18 Abs. 2 zweiter und dritter Satz sind sinngemäß anzuwenden.
 (14) Der Waisenversorgungsgenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Waisenversorgungsbezug.
