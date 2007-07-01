@@ -1759,7 +1759,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 (33) In der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.81/2005 treten in Kraft:
 - 1. Art.151 Abs.31 mit Ablauf des 30.Dezember 2004;
 - 2. Art.8 Abs.3 mit Ablauf des Monats der Kundmachung dieses Bundesverfassungsgesetzes.
-(33) Art.129a, Art.129b und Art.129c Abs.1, 3, 5 und 7 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2005 treten mit 1.Jänner 2006 Kraft.
+(33a) Art.129a, Art.129b und Art.129c Abs.1, 3, 5 und 7 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2005 treten mit 1.Jänner 2006 Kraft.
 (34) Art.9a Abs.3 und 4, Art.10 Abs.1 Z15 und Art.102 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.106/2005 treten mit 1.Jänner 2006 in Kraft.
 (35) Art.88a in der Fassung des Bundesgesetzes BGBl.I Nr.121/2005 tritt mit 1.November 2005 in Kraft.
 (36) Für das In-Kraft-Treten der durch das Bundesverfassungsgesetz BGBl.I Nr.27/2007 geänderten oder eingefügten Bestimmungen und das Außer-Kraft-Treten der durch dieses Bundesverfassungsgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
