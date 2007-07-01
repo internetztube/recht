@@ -348,7 +348,7 @@ ______________________________________________________________
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40019811","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40093678","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Überstellung
 § 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
@@ -540,7 +540,7 @@ Vorschuß und Geldaushilfe
 worden ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40121132","since":"2005-12-31","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40121131","since":"2007-07-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -832,17 +832,17 @@ Karenzurlaub zur Pflege eines behinderten Kindes
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 29f
-<!-- {"label":"§ 29f","id":"NOR40072731","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 29f","id":"NOR40089030","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Pflegefreistellung
 § 29f. (1) Der Vertragsbedienstete hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
-- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
+- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt oder
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Vertragsbediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit des Vertragsbediensteten nach § 48 Abs. 2 oder 6 BDG 1979 nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
 (4) Darüber hinaus besteht - unbeschadet des § 29a - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
-- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes, Wahl- oder Pflegekindes, das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
+- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
 (5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Verrichtet der Vertragsbedienstete jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen.
 (6) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
@@ -2412,7 +2412,7 @@ angerechnet werden, soweit sie für die Verwendung des Vertragsbediensteten von 
 - 2. Vertragsbedienstete während ihrer Verwendung im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40072798","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 67","id":"NOR40093698","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Dienstliche Ausbildung
 § 67. (1) Der 3. Abschnitt des Allgemeinen Teils des BDG 1979 ist nach Maßgabe der Abs. 2 bis 4 auf Vertragsbedienstete anzuwenden. Nicht anzuwenden sind die Bestimmungen, die für die Zuweisung zur Grundausbildung oder für die Zulassung zur Dienstprüfung die Absolvierung ausbildungsbezogener Ernennungserfordernisse (zB den Abschluss eines Hochschulstudiums oder die Ablegung der Reife- und Diplomprüfung bzw. Reifeprüfung) oder die Zurücklegung von Zeiten im Dienstverhältnis oder in einer bestimmten Verwendung erfordern.
@@ -2707,7 +2707,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 (5) Für die Leistungsprämie sind alljährlich 0,25% der Entgeltsumme (Monatsentgelte, Zulagen und Sonderzahlungen) der Vertragsbediensteten der Entlohnungsschemata v und h bereitzustellen. Diese finanziellen Mittel sind auf die einzelnen Dienststellen oder Teile von Dienststellen entsprechend ihren Personalständen an Vertragsbediensteten der Entlohnungsschemata v und h aufzuteilen und den Fachvorgesetzten anteilig zur Vergabe von Leistungsprämien zur Verfügung zu stellen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12116842","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 77","id":"NOR40093705","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Überstellung
 § 77. (1) Bei einer Überstellung aus einer Entlohnungsgruppe der Entlohnungsschemata v oder h in eine andere Entlohnungsgruppe dieser Entlohnungsschemata ändern sich die Entlohnungsstufe und der nächste Vorrückungstermin nicht.
@@ -2819,14 +2819,14 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 - 2. ist §26 Abs.1a anzuwenden.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR40072804","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 82a","id":"NOR40089039","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Vorrückungsstichtag und europäische Integration
 § 82a. (1) Weist ein Vertragsbediensteter Vordienstzeiten
 - 1. gemäß § 26 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat, oder
 - 2. gemäß § 26 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001, oder
 - 3. gemäß § 26 Abs. 2f Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003, oder
-- 4. gemäß § 26 Abs. 2f Z 1
+- 4. gemäß § 26 Abs. 2f Z 1 oder 4
 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, und die nun auf Grund des jeweils angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern.
 (2) Antragsberechtigt sind weiters
 - 1. bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete und
@@ -2888,7 +2888,7 @@ Sonderurlaub
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40072805","since":"2005-07-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 84","id":"NOR40089042","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Abfertigung
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
@@ -2948,11 +2948,16 @@ des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses geb
 - 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
 Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
 (6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
-(7) Wird ein Vertragsbediensteter, der gemäß Abs. 3,
+(7) Wird ein Vertragsbediensteter, der gemäß Abs. 3
 - 1. das Dienstverhältnis gekündigt oder
 - 2. seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt hat,
-innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft oder in ein Arbeitsverhältnis zu einer Universität aufgenommen, so hat er dem Bund oder der Universität, von der er die Abfertigung anlässlich der Beendigung des bisherigen Dienstverhältnisses bzw. Arbeitsverhältnisses erhalten hat, diese zurückzuerstatten.
+innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund oder der Universität die Abfertigung, die er anlässlich der Beendigung des bisherigen Dienstverhältnisses bzw. Arbeitsverhältnisses erhalten hat, zurückzuerstatten.
 (8) Auf die Berücksichtigung der im § 3a angeführten Zeit ist für die Bemessung der Abfertigung im nachfolgenden Dienstverhältnis Abs. 5 Z 3 anzuwenden.
+
+## § 84a
+<!-- {"label":"§ 84a","id":"NOR40089044","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+
+§ 84a. Bei Aufnahme in ein Dienstverhältnis zum Bund nach dem 30. Juni 2007, auf das dieses Bundesgesetz anzuwenden ist, ist § 54 Abs. 3 GehG nicht anzuwenden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40031297","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -3081,16 +3086,14 @@ Lehrer an Akademien für Sozialarbeit
 § 92b. Die Entlohnungsgruppen l 2b 2 und l 2b 3 werden aufgelassen. Vertragslehrer, die am 31. August 2002 einer dieser Entlohnungsgruppen angehören und nicht mit Ablauf dieses Tages aus dem Dienstverhältnis ausscheiden, sind mit Wirksamkeit vom 1. September 2002 Vertragslehrer der Entlohnungsgruppe l 2a 1 des betreffenden Entlohnungsschemas. Auf diese Überleitung sind bei Lehrern des Entlohnungsschemas I L die Überstellungsbestimmungen des § 15 anzuwenden.
 
 ## § 92c
-<!-- {"label":"§ 92c","id":"NOR40033163","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 92c","id":"NOR40089045","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Abfertigung der Vertragslehrer
 § 92c. (1) § 84 Abs. 2 Z 1 ist nicht anzuwenden, wenn das Dienstverhältnis auf die Dauer von Unterrichtsperioden (§ 38 Abs. 2) eingegangen und ohne Unterbrechung erneuert oder verlängert wurde. Schulferien gelten dabei nicht als Unterbrechung im Sinne dieser Bestimmung.
 (2) Für die Bemessung der Abfertigung sind diese Dienstzeiten wie Zeiten eines einzigen durchgehenden Dienstverhältnisses zu behandeln; eine Abfertigung gebührt daher nach Abs. 1 in Verbindung mit § 84 lediglich am Ende dieser gesamten Periode.
 (3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage das Monatsentgelt und die Kinderzulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
 (4) Wird ein Vertragslehrer des Entlohnungsschemas II L gemäß § 42g in das Entlohnungsschema I L eingereiht, besteht kein Anspruch auf Abfertigung.
-(5) Ist ein Vertragslehrer des Entlohnungsschemas II L aus dem Dienstverhältnis ausgeschieden und wird er innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses
-- 1. in ein Dienstverhältnis als Vertragslehrer oder
-- 2. in ein öffentlich-rechtliches Dienstverhältnis als Lehrer zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
+(5) Ist ein Vertragslehrer des Entlohnungsschemas II L aus dem Dienstverhältnis ausgeschieden und wird er innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein öffentlichrechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anlässlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12116859","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
