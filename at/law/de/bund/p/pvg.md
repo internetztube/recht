@@ -100,7 +100,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiter der zusammengefaßten Dienststelle
 (4) Ein Bundesbediensteter (ausgenommen Lehrling des Bundes) gehört im Sinne dieses Bundesgesetzes jener Dienststelle an, der er zur dauernden Dienstleistung zugewiesen ist. Der vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleibt Angehöriger dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40061594","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40089072","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -149,7 +149,8 @@ bei der Anordnung von mehr als zwölf Überstunden für einen Bediensteten, wenn
 - j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben;
 - k) die Verständigung vom Angebot eines Ersatzarbeitsplatzes bei einer wegen Bedarfsmangels möglichen Kündigung;
 - l) die beabsichtigte Ausgliederung, Auflassung oder Zusammenlegung von Dienststellen oder die beabsichtigte Auflassung von Arbeitsplätzen;
-- m) die Absicht, einem Bediensteten Telearbeit anzuordnen.
+- m) die Absicht, einem Bediensteten Telearbeit anzuordnen;
+- n) welche Arten von personenbezogenen Daten der Bediensteten automationsunterstützt aufgezeichnet und welche Verarbeitungen und Übermittlungen vorgesehen werden.
 Die Mitteilung einer beabsichtigten Aufnahme, Versetzung oder Betrauung mit einer Vorgesetztenfunktion hat spätestens zwei Wochen vor ihrer Durchführung zu erfolgen; in den übrigen Fällen der lit. a sowie in den Fällen der lit. b und e hat die Mitteilung spätestens zwei Wochen vor ihrer Durchführung, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginns zu erfolgen. Im Fall der lit. l hat die Mitteilung ehestmöglich, jedenfalls aber so rechtzeitig vor der Maßnahme zu erfolgen, daß eine Beratung über deren Gestaltung noch durchgeführt werden kann.
 (4) Weiters obliegt es dem Dienststellenausschuß:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
@@ -275,7 +276,7 @@ Zentralausschüsse
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12114018","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 14","id":"NOR40089077","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 14. (1) Aufgabe des Zentralausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuß errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
@@ -287,6 +288,7 @@ Zentralausschüsse
 - g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuß errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken;
 - h) in Angelegenheiten des § 12 Abs. 1 lit. e, wenn kein zuständiger Fachausschuß errichtet ist, mitzuwirken.
 (2) Im Falle des Abs. 1 lit. a, g und h ist § 10 anzuwenden.
+(3) Bei der Einführung von Kontrollmaßnahmen bezüglich des Umgangs von Bediensteten mit automationsunterstützten Datenverarbeitungssystemen ist mit dem Zentralausschuss im Sinne des § 10 das Einvernehmen herzustellen. Näheres wird durch Verordnung der Bundesregierung geregelt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12117577","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
