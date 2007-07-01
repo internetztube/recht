@@ -637,10 +637,13 @@ Müßte der Exekutionstitel im Ausland erwirkt oder müßten die angeführten Ex
 (3) Überdies kann der Bürge, dem der Rechtsstreit gegen den Hauptschuldner rechtzeitig verkündet worden ist (§ 21 ZPO), dem Gläubiger Einwendungen, die nicht in seiner Person begründet sind, nur entgegenhalten, soweit sie auch der Hauptschuldner erheben kann.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12024843","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 102","id":"NOR40079142","since":"2007-07-01"} -->
 
+**Dritter Abschnitt**
+**Sondervorschriften für Österreich**
+**B. Ergänzungsvorschriften**
 § 102. (1) Unter Geschäftsunfähigen sind Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, zu verstehen.
-(2) Unter beschränkt Geschäftsfähigen sind Minderjährige über sieben Jahre und Personen zu verstehen, denen ein Sachwalter nach § 273 ABGB bestellt ist.
+(2) Unter beschränkt Geschäftsfähigen sind Minderjährige über sieben Jahre und Personen zu verstehen, denen ein Sachwalter nach § 268 ABGB bestellt ist.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12024845","since":"1938-08-01"} -->
