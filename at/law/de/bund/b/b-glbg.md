@@ -371,19 +371,19 @@ Fristen
 § 20b. Die Dienstnehmerinnen oder die Dienstnehmer dürfen durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch eine andere Dienstnehmerin oder ein anderer Dienstnehmer, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer Dienstnehmerin oder eines Dienstnehmers unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 20a ist anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40052850","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 21","id":"NOR40089085","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-II. Teil
-Institutionen und Verfahren
-1. Hauptstück
-Institutionen
-Einteilung
-§ 21. Personen und Institutionen, die sich mit der Gleichbehandlung und Frauenförderung im Sinne dieses Bundesgesetzes besonders zu befassen haben, sind:
+**II. Teil**
+**Institutionen und Verfahren**
+**1. Hauptstück**
+**Institutionen**
+**Einteilung**
+§21. Personen und Institutionen, die sich mit der Gleichbehandlung und Frauenförderung im Sinne dieses Bundesgesetzes besonders zu befassen haben, sind:
 - 1. die Gleichbehandlungskommission des Bundes,
 - 2. die Gleichbehandlungsbeauftragten,
 - 3. die Arbeitsgruppen für Gleichbehandlungsfragen,
 - 4. die Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen und
-- 5. die Kontaktfrauen.
+- 5. die Kontaktfrauen (Frauenbeauftragten).
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40089088","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -524,14 +524,14 @@ Verfahren vor der Gleichbehandlungskommission
 - 2. der Vertretung weiblicher Bediensteter in Personalvertretungsorganen oder in Gremien der Gewerkschaft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40052859","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40089092","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Aufgaben der Gleichbehandlungsbeauftragten
-§ 27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
+**Aufgaben der Gleichbehandlungsbeauftragten**
+§27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
 (2) Die Gleichbehandlungsbeauftragten haben Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen einzelner Bediensteter ihres Vertretungsbereiches zu Fragen der Gleichbehandlung entgegenzunehmen, zu beantworten oder der Arbeitsgruppe für Gleichbehandlungfragen, der sie angehören, weiterzugeben. Über Wünsche Beschwerden, Anzeigen und Anregungen zur Gleichbehandlung haben sie dieser jedenfalls zu berichten, sofern dies von einer oder einem Bediensteten verlangt wird.
-(3) Die Gleichbehandlungsbeauftragten sind verpflichtet, mindestens einmal jährlich eine Besprechung mit den Kontaktfrauen ihres Vertretungsbereiches abzuhalten.
-(4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§ 4 und 5 bis 8a, 13 Abs. 1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
-(5) Gleichbehandlungsbeauftragte sind in Angelegenheiten, in denen sie selbst gemäß Abs. 4 Disziplinaranzeige erstattet haben, von der betroffenen Disziplinarkommission als Zeuginnen oder Zeugen zu vernehmen.
+(3) Die Gleichbehandlungsbeauftragten sind verpflichtet, mindestens einmal jährlich eine Besprechung mit den Kontaktfrauen (Frauenbeauftragten) ihres Vertretungsbereiches abzuhalten.
+(4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§4 und 5 bis 8a, 13 Abs.1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
+(5) Gleichbehandlungsbeauftragte sind in Angelegenheiten, in denen sie selbst gemäß Abs.4 Disziplinaranzeige erstattet haben, von der betroffenen Disziplinarkommission als Zeuginnen oder Zeugen zu vernehmen.
 (6) Gleichbehandlungsbeauftragte sind berechtigt, in Angelegenheiten, die ihren Vertretungsbereich betreffen, an den Sitzungen der Gleichbehandlungskommission mit beratender Stimme teilzunehmen.
 
 ## § 28
@@ -603,38 +603,37 @@ Einrichtung und Mitgliedschaft
 (2) Auf die Geschäftsführung der Interministeriellen Arbeitsgruppe ist § 24 Abs. 3, 4, 6 und 7 anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40052867","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40089095","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-5. Abschnitt
-Kontaktfrauen
-Bestellung der Kontaktfrauen
-§ 35. (1) In jeder Dienststelle, in der mindestens fünf Dienstnehmerinnen beschäftigt sind, kann die oder der Vorsitzende der Arbeitsgruppe eine Dienstnehmerin zur Kontaktfrau bestellen, solange an dieser Dienststelle eine Frauenförderung gemäß § 11 geboten ist. Für zwei oder mehrere Dienststellen kann eine gemeinsame Kontaktfrau bestellt werden, wenn dies unter Berücksichtigung der Personalstruktur der Dienststellen der Verwirklichung der Gleichbehandlung und Frauenförderung nach dem
-1. Hauptstück des I. Teiles dieses Bundesgesetzes am besten entspricht.
-(2) In Dienststellen mit bis zu 300 Dienstnehmerinnen kann eine Kontaktfrau, in Dienststellen mit mehr als 300 Dienstnehmerinnen eine weitere Kontaktfrau bestellt werden.
-(3) Die Kontaktfrauen sind auf die Dauer von fünf Jahren zu bestellen.
+**5. Abschnitt**
+**Kontaktfrauen (Frauenbeauftragten)**
+**Bestellung der Kontaktfrauen (Frauenbeauftragten)**
+§ 35. (1) In jeder Dienststelle, in der mindestens fünf Dienstnehmerinnen beschäftigt sind, kann die oder der Vorsitzende der Arbeitsgruppe eine Dienstnehmerin zur Kontaktfrau (Frauenbeauftragten) bestellen, solange an dieser Dienststelle eine Frauenförderung gemäß § 11 geboten ist. Für zwei oder mehrere Dienststellen kann eine gemeinsame Kontaktfrau (Frauenbeauftragte) bestellt werden, wenn dies unter Berücksichtigung der Personalstruktur der Dienststellen der Verwirklichung der Gleichbehandlung und Frauenförderung nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes am besten entspricht.
+(2) In Dienststellen mit bis zu 300 Dienstnehmerinnen kann eine Kontaktfrau (Frauenbeauftragte), in Dienststellen mit mehr als 300 Dienstnehmerinnen eine weitere Kontaktfrau (Frauenbeauftragte) bestellt werden.
+(3) Die Kontaktfrauen (Frauenbeauftragten) sind auf die Dauer von fünf Jahren zu bestellen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40052868","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 36","id":"NOR40089096","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Aufgaben der Kontaktfrauen
-§ 36. (1) Die Kontaktfrauen haben sich mit den die Gleichbehandlung und Frauenförderung in ihrer Dienststelle betreffenden Fragen im Sinne des 1. Hauptstück des I. Teiles dieses Bundesgesetzes zu befassen.
-(2) Die Kontaktfrauen haben Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen einzelner Dienstnehmerinnen entgegenzunehmen und die Dienstnehmerinnen ihrer Dienststelle zu beraten und zu unterstützen.
+Aufgaben der Kontaktfrauen (Frauenbeauftragten)
+§ 36. (1) Die Kontaktfrauen (Frauenbeauftragten) haben sich mit den die Gleichbehandlung und Frauenförderung in ihrer Dienststelle betreffenden Fragen im Sinne des 1. Hauptstück des I. Teiles dieses Bundesgesetzes zu befassen.
+(2) Die Kontaktfrauen (Frauenbeauftragten) haben Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen einzelner Dienstnehmerinnen entgegenzunehmen und die Dienstnehmerinnen ihrer Dienststelle zu beraten und zu unterstützen.
 (3) Gegenstand der Beratung und Unterstützung gemäß Abs. 2 ist
 - 1. die Information der Dienstnehmerinnen über ihre Rechte,
 - 2. ihre Möglichkeiten zu deren Geltendmachung nach diesem Bundesgesetz und
 - 3. die Verfolgung von Pflichtverletzungen nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40052869","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 37","id":"NOR40089097","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **2. Hauptstück**
 **Verfahren**
 **Rechtsstellung**
-§ 37. (1) (Verfassungsbestimmung) Die Gleichbehandlungsbeauftragten und Kontaktfrauen sind in Ausübung ihrer Tätigkeit selbständig und unabhängig.
-(2) Die Tätigkeit als Kontaktfrau ist ein unbesoldetes Ehrenamt, das neben den Berufspflichten und möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben ist. Dabei ist auf die zusätzliche Belastung aus dieser Tätigkeit Rücksicht zu nehmen.
+§ 37. (1) (Verfassungsbestimmung) Die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) sind in Ausübung ihrer Tätigkeit selbständig und unabhängig.
+(2) Die Tätigkeit als Kontaktfrau (Frauenbeauftragte) ist ein unbesoldetes Ehrenamt, das neben den Berufspflichten und möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben ist. Dabei ist auf die zusätzliche Belastung aus dieser Tätigkeit Rücksicht zu nehmen.
 (3) Den Gleichbehandlungsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
-(4) Die Leiterinnen und Leiter der Dienststellen dürfen die Gleichbehandlungsbeauftragten und Kontaktfrauen in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in ihrem beruflichen Fortkommen kein Nachteil erwachsen.
-(5) Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleiterin oder der Dienststellenleiter den Gleichbehandlungsbeauftragten und Kontaktfrauen die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf folgenden Gebieten zu ermöglichen:
+(4) Die Leiterinnen und Leiter der Dienststellen dürfen die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in ihrem beruflichen Fortkommen kein Nachteil erwachsen.
+(5) Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleiterin oder der Dienststellenleiter den Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf folgenden Gebieten zu ermöglichen:
 - 1. Gleichbehandlungsrecht und Frauenförderung,
 - 2. Menschenrechte,
 - 3. Dienst- und Besoldungsrecht (einschließlich Dienstrechtsverfahren),
@@ -643,15 +642,15 @@ Aufgaben der Kontaktfrauen
 (Anm.: Abs. 6 bis 9 aufgehoben durch BGBl. I Nr. 65/2004)
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40052870","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 38","id":"NOR40089098","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Verschwiegenheitspflicht
-§ 38. (1) Die Gleichbehandlungsbeauftragten und Kontaktfrauen haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strengste Verschwiegenheit zu bewahren.
-(2) Die in Abs. 1 genannten Bediensteten sind außerdem zur Verschwiegenheit über alle ihnen von einzelnen Dienstnehmerinnen oder Dienstnehmern gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der Dienstnehmerinnen oder Dienstnehmer vertraulich zu behandeln sind.
-(3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau fort.
+**Verschwiegenheitspflicht**
+§38. (1) Die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strengste Verschwiegenheit zu bewahren.
+(2) Die in Abs.1 genannten Bediensteten sind außerdem zur Verschwiegenheit über alle ihnen von einzelnen Dienstnehmerinnen oder Dienstnehmern gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der Dienstnehmerinnen oder Dienstnehmer vertraulich zu behandeln sind.
+(3) Die Verpflichtung zur Verschwiegenheit nach den Abs.1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau (Frauenbeauftragte) fort.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40159873","since":"2004-07-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40159872","since":"2007-07-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ruhen und Enden der Mitgliedschaft und von Funktionen**
 § 39. (1) Die Mitgliedschaft zur Kommission, zu den Arbeitsgruppen und zur Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie die Funktionen als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter und Kontaktfrau ruhen
