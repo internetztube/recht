@@ -1352,15 +1352,18 @@ Rückstandsausweise und rechtskräftige Beschlüsse der Kammer über die an die 
 <!-- {"label":"§ 140b","id":"NOR40079932","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
 § 140b. (1) Die Österreichische Notariatskammer ist ermächtigt, nach Maßgabe der folgenden Bestimmungen
-- 1. das „Österreichische Zentrale Testamentsregister”,
-- 2. das „Treuhandregister des österreichischen Notariats”,
-- 3. das „Urkundenarchiv des österreichischen Notariats”,
-- 4. das „Teilzeitnutzungsregister des österreichischen Notariats” und
-- 5. das „Zeitstempelregister des österreichischen Notariats”
+- 1. das “Österreichische Zentrale Testamentsregister”,
+- 2. das “Treuhandregister des österreichischen Notariats”,
+- 3. das nach § 91d Abs. 2 GOG hoheitlich zu führende “Urkundenarchiv des österreichischen Notariats” sowie ein elektronisches Verzeichnis für die Beurkundungs- und Notarsignaturen (§ 91c Abs. 2 erster Satz GOG),
+- 4. das “Teilzeitnutzungsregister des österreichischen Notariats”,
+- 5. das “Zeitstempelregister des österreichischen Notariats” und
+- 6. das „Österreichische Zentrale Vertretungsverzeichnis
 einzurichten, zu führen und zu überwachen.
-(2) Das Urkundenarchiv und die Register können mittels automationsunterstütztem Datenverkehr geführt werden. Die Österreichische Notariatskammer hat dabei die erforderliche, dem jeweiligen Stand der Technik entsprechende Datensicherheit zu gewährleisten. Die Heranziehung Dritter zu Dienstleistungen im Datenverkehr ist zulässig, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist.
+(2) Das Urkundenarchiv und die Register (einschließlich des Österreichischen Zentralen Vertretungsverzeichnisses) können mittels automationsunterstützten Datenverkehrs geführt werden. Die Österreichische Notariatskammer hat dabei die erforderliche, dem jeweiligen Stand der Technik entsprechende Datensicherheit zu gewährleisten. Die Heranziehung Dritter zu Dienstleistungen im Datenverkehr ist zulässig, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist.
 (3) Für die Eintragungen, Abfragen und Löschungen sowie für die Einsichtnahme ist eine zur Deckung des Aufwands notwendige Gebühr zu entrichten.
-(4) Die Österreichische Notariatskammer hat in Richtlinien nähere Vorschriften über die Führung des Urkundenarchivs und der Register zu erlassen, die insbesondere Inhalt und Form der Meldungen (Eintragungen), der Abfragen und der zu erteilenden Auskünfte sowie die Höhe und die Art der Entrichtung der Gebühren zu regeln haben.
+(4) Aus dem elektronischen Verzeichnis für die Beurkundungs- und Notarsignaturen müssen die Berechtigungen für die elektronischen Beurkundungssignaturen und die elektronischen Notarsignaturen der Notare und ihrer Substituten ersichtlich sein. Dieses Verzeichnis kann auch im Rahmen des Verzeichnisses nach § 140a Abs. 2 Z 11 geführt werden und muss über die Homepage der Österreichischen Notariatskammer zugänglich sein.
+(5) Die Österreichische Notariatskammer hat in Richtlinien nähere Vorschriften für die Führung des Urkundenarchivs des österreichischen Notariats nach § 140e und des elektronischen Verzeichnisses für die Beurkundungs- und Notarsignaturen sowie die Register zu erlassen, insbesondere über Gestaltung und Form der Eintragungen, der Protokollierung in Ansehung der Speichervorgänge, der Abfrage und der zu erteilenden Auskünfte sowie die Modalitäten des elektronischen Zugangs und der Einsichtnahme einschließlich der Erteilung und zeitlichen Ausgestaltung der Einsichtsberechtigungen der Parteien und der von diesen ermächtigten Personen und die Höhe und die Art der Entrichtung der dafür notwendigen Gebühren. Soweit das Urkundenarchiv des österreichischen Notariats der Speicherung von Urkunden dient, die für den elektronischen Rechtsverkehr mit den Gerichten bestimmt sind, haben die Richtlinien allen Anforderungen der Verordnung nach § 91b Abs. 5 Z 2 bis 5 GOG zu entsprechen.
+(6) Die Österreichische Notariatskammer hat bei der Einstellung von Urkunden in das Urkundenarchiv des österreichischen Notariats nach § 140e jene Mitglieder der Notariatskollegien als Organe im Sinn des § 91d GOG heranzuziehen, an die Ausweiskarten für die elektronische Beurkundungssignatur ausgegeben worden sind.
 
 ## § 140c
 <!-- {"label":"§ 140c","id":"NOR40015803","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
@@ -1418,7 +1421,12 @@ zu übermitteln.
 ## § 140i
 <!-- {"label":"§ 140i","id":"NOR40079136","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-§ 140i. Die von der Österreichischen Notariatskammer und den Notariatskammern erlassenen Richtlinien sind in der Österreichischen Notariats-Zeitung und, soweit von den Bestimmungen der Richtlinien nicht nur das Notariat betroffen ist, auch im Amtsblatt zur Wiener Zeitung kundzumachen.
+§ 140i. Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung der von der Österreichischen Notariatskammer eingerichteten Register und Archive haftet die Österreichische Notariatskammer. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist auf die Haftung der Österreichischen Notariatskammer und ihrer Organe das Amtshaftungsgesetz, BGBl. Nr. 20/1949, sinngemäß anzuwenden.
+
+## § 140j
+<!-- {"label":"§ 140j","id":"NOR40079137","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+
+§ 140j. Die von der Österreichischen Notariatskammer und den Notariatskammern erlassenen Richtlinien sind in der Österreichischen Notariats-Zeitung und, soweit von den Bestimmungen der Richtlinien nicht nur das Notariat betroffen ist, auch im Amtsblatt zur Wiener Zeitung kundzumachen.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40015810","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
@@ -1958,6 +1966,21 @@ Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
 **(Anm.: aus BGBl. I Nr. 76/2002, zu § 188, RGBl. Nr. 75/1871)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
 
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40079140","since":"2007-07-01"} -->
+
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 92/2006, zu den §§ 140b und 140h, RGBl. Nr. 75/1871)**
+§ 2. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 10 § 4
+<!-- {"label":"Art. 10 § 4","id":"NOR40079141","since":"2007-07-01"} -->
+
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 92/2006, zu den §§ 140b und 140h, RGBl. Nr. 75/1871)**
+§ 4. (Anm.: Abs. 1 und 2 betreffen andere Rechtsvorschrifent)
+(3) Artikel VI ist auf alle Erklärungen anzuwenden, die nach dem 30. Juni 2007 beim Notar oder Rechtsanwalt bzw. bei der Österreichischen Notariatskammer einlangen.
+
 ## Art. 13 § 4
 <!-- {"label":"Art. 13 § 4","id":"NOR40072237","since":"2005-12-31"} -->
 
@@ -2015,26 +2038,14 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 ## Art. 13 § 18
 <!-- {"label":"Art. 13 § 18","id":"NOR40079138","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-**(Anm.: Zu den §§ 1a, 3, 6, 7, 11, 13, 14, 17, 19, 20, 22, 23,**
-**25, 32, 40, 41, 42, 44, 47, 48, 49, 50, 54, 55, 61, 62, 65, 67,**
-**68, 69, 69a, 70, 76, 77, 78, 79, 80, 81, 82, 83, 86, 87, 88, 89,**
-**90, 92, 93, 94, 96, 97, 99, 101, 102, 103, 104, 107, 110, 111,**
-**112, 113, 116, 119, 122, 123, 133, 134, 135, 137, 140a, 140b,**
-**140e, 141b, 141e, 141i, 146, 151, 154, 160, 178, 180 und 183,**
-**RGBl. Nr. 75/1871)**
-§ 18. Ein Notar, der vor dem 1. Jänner 2007 Urkunden, die einer Eintragung im Grundbuch oder Firmenbuch dienen sollen und die dem Notar in Papierform in Urschrift vorliegen, in das Urkundenarchiv des österreichischen Notariats zum Zweck der Vorlage im elektronischen Rechtsverkehr einspeichert, ist hiebei als Gerichtskommissär tätig und bestätigt mit seiner elektronischen Signatur die Vollständigkeit und Richtigkeit der Übertragung der Urschrift der Papierurkunde in die elektronische Form. Zur Vorlage der Originalurkunde im Grundbuchs- oder Firmenbuchverfahren ist es diesfalls ausreichend, dem Gericht einen Link auf die gespeicherte Urkunde zu übermitteln, der im Wege des elektronischen Rechtsverkehrs einen Zugriff auf die gespeicherte Urkunde ermöglicht.
+**(Anm.: aus BGBl. I Nr. 164/2005, zu den §§ 1a, 3, 6, 7, 11, 13, 14, 17, 19, 20, 22, 23, 25, 32, 40, 41, 42, 44, 47, 48, 49, 50, 54, 55, 61, 62, 65, 67, 68, 69, 69a, 70, 76, 77, 78, 79, 80, 81, 82, 83, 86, 87, 88, 89, 90, 92, 93, 94, 96, 97, 99, 101, 102, 103, 104, 107, 110, 111, 112, 113, 116, 119, 122, 123, 133, 134, 135, 137, 140a, 140b, 140e, 141b, 141e, 141i, 146, 151, 154, 160, 178, 180 und 183, RGBl. Nr. 75/1871)**
+§ 18. Ein Notar, der vor dem 1. Juli 2007 Urkunden, die einer Eintragung im Grundbuch oder Firmenbuch dienen sollen und die dem Notar in Papierform in Urschrift vorliegen, in das Urkundenarchiv des österreichischen Notariats zum Zweck der Vorlage im elektronischen Rechtsverkehr einspeichert, ist hiebei als Gerichtskommissär tätig und bestätigt mit seiner elektronischen Signatur die Vollständigkeit und Richtigkeit der Übertragung der Urschrift der Papierurkunde in die elektronische Form. Zur Vorlage der Originalurkunde im Grundbuchs- oder Firmenbuchverfahren ist es diesfalls ausreichend, dem Gericht einen Link auf die gespeicherte Urkunde zu übermitteln, der im Wege des elektronischen Rechtsverkehrs einen Zugriff auf die gespeicherte Urkunde ermöglicht.
 
 ## Art. 13 § 19
 <!-- {"label":"Art. 13 § 19","id":"NOR40079139","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-**(Anm.: Zu den §§ 1a, 3, 6, 7, 11, 13, 14, 17, 19, 20, 22, 23,**
-**25, 32, 40, 41, 42, 44, 47, 48, 49, 50, 54, 55, 61, 62, 65, 67,**
-**68, 69, 69a, 70, 76, 77, 78, 79, 80, 81, 82, 83, 86, 87, 88, 89,**
-**90, 92, 93, 94, 96, 97, 99, 101, 102, 103, 104, 107, 110, 111,**
-**112, 113, 116, 119, 122, 123, 133, 134, 135, 137, 140a, 140b,**
-**140e, 141b, 141e, 141i, 146, 151, 154, 160, 178, 180 und 183,**
-**RGBl. Nr. 75/1871)**
-§ 19. Liegt kein Grund für die Neuanschaffung oder Änderung des Amtssiegels vor, so können die bis zum 31. Dezember 2005 in Verwendung stehenden Amtssiegel nach der Notariatsordnung auch nach dem 31. Dezember 2005 weiterverwendet werden.
+**(Anm.: aus BGBl. I Nr. 164/2005, zu den §§ 1a, 3, 6, 7, 11, 13, 14, 17, 19, 20, 22, 23, 25, 32, 40, 41, 42, 44, 47, 48, 49, 50, 54, 55, 61, 62, 65, 67, 68, 69, 69a, 70, 76, 77, 78, 79, 80, 81, 82, 83, 86, 87, 88, 89, 90, 92, 93, 94, 96, 97, 99, 101, 102, 103, 104, 107, 110, 111, 112, 113, 116, 119, 122, 123, 133, 134, 135, 137, 140a, 140b, 140e, 141b, 141e, 141i, 146, 151, 154, 160, 178, 180 und 183, RGBl. Nr. 75/1871)**
+§ 19. Liegt kein Grund für die Neuanschaffung oder Änderung des Amtssiegels vor, so können die bis zum 30. Juni 2007 in Verwendung stehenden Amtssiegel nach der Notariatsordnung auch nach dem 30. Juni 2007 weiterverwendet werden.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40046867","since":"2005-01-01"} -->
