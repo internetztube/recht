@@ -823,12 +823,11 @@ language_status: "official"
 (4) Das Gericht hat vor seiner Entscheidung die Eltern, den gesetzlichen Vertreter, weitere Erziehungsberechtigte, den Jugendwohlfahrtsträger und jedenfalls das bereits zehnjährige Kind zu hören. § 181a Abs. 2 gilt sinngemäß.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40013337","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 187","id":"NOR40079096","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Viertes Hauptstück
-Von der Obsorge einer anderen Person, der Sachwalterschaft und
-der Kuratel
-I. Von der Obsorge einer anderen Person
+**Viertes Hauptstück**
+**Von der Obsorge einer anderen Person**
+**I. Von der Obsorge einer anderen Person**
 § 187. Soweit nach dem dritten Hauptstück weder Eltern noch Großeltern oder Pflegeeltern mit der Obsorge betraut sind oder betraut werden können und kein Fall des § 211 vorliegt, hat das Gericht unter Beachtung des Wohles des Kindes eine andere geeignete Person mit der Obsorge zu betrauen.
 
 ## § 188
@@ -884,18 +883,19 @@ I. Von der Obsorge einer anderen Person
 § 215a. Sofern nicht anderes angeordnet ist, fallen die Aufgaben dem Bundesland als Jugendwohlfahrtsträger zu, in dem das minderjährige Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat. Fehlt ein Aufenthalt im Inland, so ist, sofern das minderjährige Kind österreichischer Staatsbürger ist, für im Inland zu besorgende Aufgaben das Bundesland als Jugendwohlfahrtsträger zuständig, in dem der Minderjährige seinen letzten Aufenthalt gehabt hat, dann dasjenige, in dem ein Elternteil seinen Aufenthalt hat oder zuletzt gehabt hat. Wechselt das minderjährige Kind seinen Aufenthalt in ein anderes Bundesland, so kann der Jugendwohlfahrtsträger seine Aufgaben dem anderen mit dessen Zustimmung übertragen. Hievon ist das Gericht zu verständigen, wenn es mit den Angelegenheiten des minderjährigen Kindes bereits befasst war.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR40013346","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 216","id":"NOR40079097","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Besondere Pflichten und Rechte anderer mit der Obsorge betrauter
-Personen
-a) in Angelegenheiten der Pflege und Erziehung
-§ 216. Ist eine andere Person mit der Obsorge betraut, so hat sie, soweit nicht anderes bestimmt ist, in wichtigen, die Person des Kindes betreffenden Angelegenheiten, insbesondere in den Angelegenheiten des § 154 Abs. 2, die Genehmigung des Gerichtes einzuholen. Ohne Genehmigung getroffene Maßnahmen oder Vertretungshandlungen sind unzulässig und unwirksam, sofern nicht Gefahr im Verzug vorliegt.
+**Besondere Pflichten und Rechte anderer mit der Obsorge betrauter Personen**
+**a) in Angelegenheiten der Pflege und Erziehung**
+§ 216. (1) Ist eine andere Person mit der Obsorge betraut, so hat sie, soweit nicht anderes bestimmt ist, in wichtigen, die Person des Kindes betreffenden Angelegenheiten, insbesondere in den Angelegenheiten des § 154 Abs. 2, die Genehmigung des Gerichtes einzuholen. Ohne Genehmigung getroffene Maßnahmen oder Vertretungshandlungen sind unzulässig und unwirksam, sofern nicht Gefahr im Verzug vorliegt.
+(2) Einer medizinischen Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, kann die mit der Obsorge betraute Person nur zustimmen, wenn ein vom behandelnden Arzt unabhängiger Arzt in einem ärztlichen Zeugnis bestätigt, dass das Kind nicht über die erforderliche Einsichts- und Urteilsfähigkeit verfügt und die Vornahme der Behandlung zur Wahrung seines Wohles erforderlich ist. Wenn ein solches Zeugnis nicht vorliegt oder das Kind zu erkennen gibt, dass es die Behandlung ablehnt, bedarf die Zustimmung der Genehmigung des Gerichts. Erteilt die mit der Obsorge betraute Person die Zustimmung zu einer medizinischen Behandlung nicht und wird dadurch das Wohl des Kindes gefährdet, so kann das Gericht die Zustimmung ersetzen oder die Obsorge an eine andere Person übertragen.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR40013364","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 229","id":"NOR40079098","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-b) in Angelegenheiten der Vermögensverwaltung
-§ 229. Die mit der gesetzlichen Vertretung in Angelegenheiten der Vermögensverwaltung betraute Person hat bei Antritt der Obsorge nach gründlicher Erforschung des Vermögensstandes dem Gericht gegenüber das Vermögen im Einzelnen anzugeben und bei Beendigung der Obsorge Rechnung zu legen. Das Gericht hat die Tätigkeit des gesetzlichen Vertreters zur Vermeidung einer Gefährdung des Wohls des minderjährigen Kindes zu überwachen und die dazu notwendigen Aufträge zu erteilen. Näheres wird in den Verfahrensgesetzen bestimmt.
+**b) in Angelegenheiten der Vermögensverwaltung**
+§ 229. (1) Die mit der gesetzlichen Vertretung in Angelegenheiten der Vermögensverwaltung betraute Person hat bei Antritt der Obsorge nach gründlicher Erforschung des Vermögensstandes dem Gericht gegenüber das Vermögen im Einzelnen anzugeben und bei Beendigung der Obsorge Rechnung zu legen. Das Gericht hat die Tätigkeit des gesetzlichen Vertreters zur Vermeidung einer Gefährdung des Wohls des minderjährigen Kindes zu überwachen und die dazu notwendigen Aufträge zu erteilen. Näheres wird in den Verfahrensgesetzen bestimmt.
+(2) Auf Vertretungshandlungen und Einwilligungen in Vermögensangelegenheiten ist § 154 Abs. 3 und 4 sinngemäß anzuwenden.
 
 ## § 230
 <!-- {"label":"§ 230","id":"NOR40013365","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -993,16 +993,37 @@ b) in Angelegenheiten der Vermögensverwaltung
 (2) Zur zweckentsprechenden Ausübung der Obsorge notwendige Barauslagen, tatsächliche Aufwendungen und die Kosten der Versicherung der Haftpflicht nach § 264 sind der mit der Obsorge betrauten Person vom minderjährigen Kind jedenfalls zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden.
 (3) Ansprüche nach den Abs. 1 und 2 bestehen insoweit nicht, als durch sie die Befriedigung der Lebensbedürfnisse des Kindes gefährdet wäre.
 
-## § 269
-<!-- {"label":"§ 269","id":"NOR40013390","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+## § 268
+<!-- {"label":"§ 268","id":"NOR40079099","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-II. Von der Kuratel und der Sachwalterschaft
-§ 269. (Anm.: aufgehoben durch BGBl. I Nr. 135/2000)
+**Fünftes Hauptstück**
+**Von der Sachwalterschaft, der sonstigen gesetzlichen Vertretung und der Vorsorgevollmacht**
+**Voraussetzungen für die Bestellung eines Sachwalters oder Kurators**
+**a) für behinderte Personen;**
+§ 268. (1) Vermag eine volljährige Person, die an einer psychischen Krankheit leidet oder geistig behindert ist (behinderte Person), alle oder einzelne ihrer Angelegenheiten nicht ohne Gefahr eines Nachteils für sich selbst zu besorgen, so ist ihr auf ihren Antrag oder von Amts wegen dazu ein Sachwalter zu bestellen.
+(2) Die Bestellung eines Sachwalters ist unzulässig, soweit Angelegenheiten der behinderten Person durch einen anderen gesetzlichen Vertreter oder im Rahmen einer anderen Hilfe, besonders in der Familie, in Pflegeeinrichtungen, in Einrichtungen der Behindertenhilfe oder im Rahmen sozialer oder psychosozialer Dienste, im erforderlichen Ausmaß besorgt werden. Ein Sachwalter darf auch dann nicht bestellt werden, soweit durch eine Vollmacht, besonders eine Vorsorgevollmacht, oder eine verbindliche Patientenverfügung für die Besorgung der Angelegenheiten der behinderten Person im erforderlichen Ausmaß vorgesorgt ist. Ein Sachwalter darf nicht nur deshalb bestellt werden, um einen Dritten vor der Verfolgung eines, wenn auch bloß vermeintlichen, Anspruchs zu schützen.
+(3) Je nach Ausmaß der Behinderung sowie Art und Umfang der zu besorgenden Angelegenheiten ist der Sachwalter zu betrauen
+- 1. mit der Besorgung einzelner Angelegenheiten, etwa der Durchsetzung oder der Abwehr eines Anspruchs oder der Eingehung und der Abwicklung eines Rechtsgeschäfts,
+- 2. mit der Besorgung eines bestimmten Kreises von Angelegenheiten, etwa der Verwaltung eines Teiles oder des gesamten Vermögens, oder,
+- 3. soweit dies unvermeidlich ist, mit der Besorgung aller Angelegenheiten der behinderten Person.
+(4) Sofern dadurch nicht das Wohl der behinderten Person gefährdet wird, kann das Gericht auch bestimmen, dass die Verfügung oder Verpflichtung hinsichtlich bestimmter Sachen, des Einkommens oder eines bestimmten Teiles davon vom Wirkungsbereich des Sachwalters ausgenommen ist.
+
+## § 269
+<!-- {"label":"§ 269","id":"NOR40079100","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+
+**b) für Ungeborne;**
+§ 269. In Rücksicht auf Ungeborne wird ein Kurator entweder für die Nachkommenschaft überhaupt, oder für eine bereits vorhandene Leibesfrucht (§ 22) aufgestellet. Im ersten Falle hat der Kurator dafür zu sorgen, daß die Nachkommenschaft bey einem ihr bestimmten Nachlasse nicht verkürzet werde; im zweyten Falle aber, daß die Rechte des noch ungebornen Kindes erhalten werden.
+
+## § 270
+<!-- {"label":"§ 270","id":"NOR40079101","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+
+**c) für Abwesende und für unbekannte Teilnehmer an einem Geschäft;**
+§ 270. Die Bestellung eines Curators für Abwesende, oder für die dem Gerichte zur Zeit noch unbekannten Theilnehmer an einem Geschäfte findet dann Statt, wenn sie keinen ordentlichen Vertreter zurückgelassen haben, ohne solchen aber ihre Rechte durch Verzug gefährdet, oder die Rechte eines Andern in ihrem Gange gehemmet würden und nicht in anderer Weise, etwa durch die Bestellung eines Kurators in einem bestimmten gerichtlichen Verfahren durch das dort zur Entscheidung berufene Gericht, für die Wahrung dieser Rechte Sorge getragen werden kann. Ist der Aufenthaltsort eines Abwesenden bekannt, so muß ihn sein Curator von der Lage seiner Angelegenheiten unterrichten, und diese Angelegenheiten, wenn keine andere Verfügung getroffen wird, wie jene eines Minderjährigen besorgen.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR40013391","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 271","id":"NOR40079102","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-a) im Kollisionsfall
+**d) im Kollisionsfall;**
 § 271. (1) Widerstreiten einander in einer bestimmten Angelegenheit die Interessen einer minderjährigen oder sonst nicht voll handlungsfähigen Person und jene ihres gesetzlichen Vertreters, so hat das Gericht der Person zur Besorgung dieser Angelegenheiten einen besonderen Kurator zu bestellen.
 (2) Der Bestellung eines Kurators bedarf es nicht, wenn eine Gefährdung der Interessen des minderjährigen Kindes oder der sonst nicht voll handlungsfähigen Person nicht zu besorgen ist und die Interessen des minderjährigen Kindes oder der sonst nicht voll handlungsfähigen Person vom Gericht ausreichend wahrgenommen werden können. Dies gilt im Allgemeinen in Verfahren zur Durchsetzung der Rechte des Kindes nach § 140 und § 148, auch wenn es durch den betreuenden Elternteil vertreten wird, sowie in Verfahren über Ansprüche nach § 266 Abs. 1 und 2 oder § 267.
 
@@ -1013,68 +1034,147 @@ a) im Kollisionsfall
 (2) § 271 Abs. 2 gilt entsprechend.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR40013393","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 273","id":"NOR40079103","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-**b) für behinderte Personen;**
-§273. (1) Vermag eine volljährige Person, die an einer psychischen Krankheit leidet oder geistig behindert ist, alle oder einzelne ihrer Angelegenheiten nicht ohne Gefahr eines Nachteils für sich selbst zu besorgen, so ist ihr auf ihren Antrag oder von Amts wegen dazu ein Sachwalter zu bestellen.
-(2) Die Bestellung eines Sachwalters ist unzulässig, wenn der Betreffende durch andere Hilfe, besonders im Rahmen seiner Familie oder von Einrichtungen der öffentlichen oder privaten Behindertenhilfe, in die Lage versetzt werden kann, seine Angelegenheiten im erforderlichen Ausmaß zu besorgen. Ein Sachwalter darf nicht nur deshalb bestellt werden, um einen Dritten vor der Verfolgung eines, wenn auch bloß vermeintlichen, Anspruchs zu schützen.
-(3) Je nach Ausmaß der Behinderung sowie Art und Umfang der zu besorgenden Angelegenheiten ist der Sachwalter zu betrauen
-- 1. mit der Besorgung einzelner Angelegenheiten, etwa der Durchsetzung oder der Abwehr eines Anspruchs oder der Eingehung und der Abwicklung eines Rechtsgeschäfts,
-- 2. mit der Besorgung eines bestimmten Kreises von Angelegenheiten, etwa der Verwaltung eines Teiles oder des gesamten Vermögens, oder
-- 3. mit der Besorgung aller Angelegenheiten der behinderten Person.
-
-## § 273a
-<!-- {"label":"§ 273a","id":"NOR12018000","since":"1984-07-01"} -->
-
-§ 273a. (1) Die behinderte Person kann innerhalb des Wirkungskreises des Sachwalters ohne dessen ausdrückliche oder stillschweigende Einwilligung rechtsgeschäftlich weder verfügen noch sich verpflichten. Sofern dadurch nicht das Wohl der behinderten Person gefährdet wird, kann das Gericht bestimmen, daß die behinderte Person innerhalb des Wirkungskreises des Sachwalters hinsichtlich bestimmter Sachen oder ihres Einkommens oder eines bestimmten Teiles davon frei verfügen und sich verpflichten kann.
-(2) Schließt die behinderte Person im Rahmen des Wirkungskreises des Sachwalters ein Rechtsgeschäft, das eine geringfügige Angelegenheit des täglichen Lebens betrifft, so wird dieses Rechtsgeschäft, auch wenn die Voraussetzungen des Abs. 1 zweiter Satz nicht vorliegen, mit der Erfüllung der die behinderte Person treffenden Pflichten rückwirkend rechtswirksam.
-(3) Die behinderte Person hat das Recht, von beabsichtigten wichtigen Maßnahmen in ihre Person oder ihr Vermögen betreffenden Angelegenheiten vom Sachwalter rechtzeitig verständigt zu werden und sich hierzu, wie auch zu anderen Maßnahmen, in angemessener Frist zu äußern; diese Äußerung ist zu berücksichtigen, wenn der darin ausgedrückte Wunsch dem Wohl der behinderten Person nicht weniger entspricht.
+**Bestellung**
+§ 273. (1) Bei der Auswahl des Sachwalters oder Kurators ist auf die Art der Angelegenheiten, die für die zu vertretende Person (den Pflegebefohlenen) zu besorgen sind, zu achten.
+(2) Mit der Sachwalterschaft oder Kuratel dürfen nicht betraut werden
+- 1. nicht eigenberechtigte Personen;
+- 2. Personen, von denen, besonders auch wegen einer strafgerichtlichen Verurteilung, eine dem Wohl des Pflegebefohlenen förderliche Ausübung der Sachwalterschaft oder Kuratel nicht zu erwarten ist.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40013394","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 274","id":"NOR40079104","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-d) für Ungeborne;
-§ 274. In Rücksicht auf Ungeborne wird ein Kurator entweder für die Nachkommenschaft überhaupt, oder für eine bereits vorhandene Leibesfrucht (§ 22) aufgestellet. Im ersten Falle hat der Kurator dafür zu sorgen, daß die Nachkommenschaft bey einem ihr bestimmten Nachlasse nicht verkürzet werde; im zweyten Falle aber, daß die Rechte des noch ungebornen Kindes erhalten werden.
+§ 274. (1) Derjenige, den das Gericht zum Sachwalter (Kurator) bestellen will, hat alle Umstände, die ihn dafür ungeeignet erscheinen lassen, dem Gericht mitzuteilen. Unterlässt er diese Mitteilung schuldhaft, so haftet er für alle dem Pflegebefohlenen daraus entstehenden Nachteile.
+(2) Ein Rechtsanwalt oder Notar kann die Übernahme einer Sachwalterschaft (Kuratel) nur ablehnen, wenn ihm diese unter Berücksichtigung seiner persönlichen, familiären, beruflichen und sonstigen Verhältnisse nicht zugemutet werden kann. Dies wird bei mehr als fünf Sachwalterschaften (Kuratelen) vermutet.
+
+## § 275
+<!-- {"label":"§ 275","id":"NOR40079105","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+
+**Rechte und Pflichten**
+§ 275. (1) Die Sachwalterschaft (Kuratel) umfasst alle Tätigkeiten, die erforderlich sind, um die dem Sachwalter (Kurator) übertragenen Angelegenheiten zu besorgen. Der Sachwalter (Kurator) hat dabei das Wohl des Pflegebefohlenen bestmöglich zu fördern.
+(2) In wichtigen, die Person des Pflegebefohlenen betreffenden Angelegenheiten hat der Sachwalter (Kurator) die Genehmigung des Gerichts einzuholen. Ohne Genehmigung getroffene Maßnahmen oder Vertretungshandlungen sind unzulässig und unwirksam, sofern nicht Gefahr im Verzug vorliegt.
+(3) In Vermögensangelegenheiten gelten die §§ 229 bis 234 sinngemäß.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40013395","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 276","id":"NOR40079106","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-f) für Abwesende und für unbekannte Theilnehmer
-an einem Geschäfte;
-§ 276. Die Bestellung eines Curators für Abwesende, oder für die dem Gerichte zur Zeit noch unbekannten Theilnehmer an einem Geschäfte findet dann Statt, wenn sie keinen ordentlichen Vertreter zurückgelassen haben, ohne solchen aber ihre Rechte durch Verzug gefährdet, oder die Rechte eines Andern in ihrem Gange gehemmet würden und nicht in anderer Weise, etwa durch die Bestellung eines Kurators in einem bestimmten gerichtlichen Verfahren durch das dort zur Entscheidung berufene Gericht, für die Wahrung dieser Rechte Sorge getragen werden kann. Ist der Aufenthaltsort eines Abwesenden bekannt, so muß ihn sein Curator von der Lage seiner Angelegenheiten unterrichten, und diese Angelegenheiten, wenn keine andere Verfügung getroffen wird, wie jene eines Minderjährigen besorgen.
+**Entschädigung, Entgelt und Aufwandersatz**
+§ 276. (1) Dem Sachwalter (Kurator) gebührt unter Bedachtnahme auf Art und Umfang seiner Tätigkeit, insbesondere auch im Bereich der Personensorge, und des damit gewöhnlich verbundenen Aufwands an Zeit und Mühe eine jährliche Entschädigung. Diese beträgt fünf Prozent sämtlicher Einkünfte nach Abzug der hievon zu entrichtenden Steuern und Abgaben, wobei Bezüge, die kraft besonderer gesetzlicher Anordnung zur Deckung bestimmter Aufwendungen dienen, nicht als Einkünfte zu berücksichtigen sind; bei besonders umfangreichen und erfolgreichen Bemühungen des Sachwalters kann das Gericht die Entschädigung auch mit bis zu zehn Prozent dieser Einkünfte bemessen. Übersteigt der Wert des Vermögens des Pflegebefohlenen 10 000 Euro, so ist darüber hinaus pro Jahr zwei Prozent des Mehrbetrags an Entschädigung zu gewähren. Das Gericht hat die Entschädigung zu mindern, wenn es dies aus besonderen Gründen für angemessen hält.
+(2) Nützt der Sachwalter (Kurator) für Angelegenheiten, deren Besorgung sonst einem Dritten entgeltlich übertragen werden müsste, seine besonderen beruflichen Kenntnisse und Fähigkeiten, so hat er hiefür einen Anspruch auf angemessenes Entgelt. Dieser Anspruch besteht für die Kosten einer rechtsfreundlichen Vertretung jedoch nicht, soweit beim Pflegebefohlenen die Voraussetzungen für die Bewilligung der Verfahrenshilfe gegeben sind oder diese Kosten nach gesetzlichen Vorschriften vom Gegner ersetzt werden.
+(3) Die zur zweckentsprechenden Ausübung der Sachwalterschaft (Kuratel) notwendigen Barauslagen, die tatsächlichen Aufwendungen und die Kosten einer zur Deckung der Haftung nach § 277 abgeschlossenen Haftpflichtversicherung sind dem Sachwalter vom Pflegebefohlenen jedenfalls zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden.
+(4) Ansprüche nach den vorstehenden Absätzen bestehen insoweit nicht, als durch sie die Befriedigung der Lebensbedürfnisse des Pflegebefohlenen gefährdet wäre.
+
+## § 277
+<!-- {"label":"§ 277","id":"NOR40079107","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+
+**Haftung**
+§ 277. Der Sachwalter (Kurator) haftet dem Pflegebefohlenen für jeden durch sein Verschulden verursachten Schaden. Der Richter kann die Ersatzpflicht insoweit mäßigen oder ganz erlassen, als sie den Sachwalter (Kurator) unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder eines besonderen Naheverhältnisses zwischen dem Pflegebefohlenen und dem Sachwalter (Kurator), unbillig hart träfe.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12018004","since":"1939-07-15","amended_by":"dRGBl. I S 1186/1939"} -->
+<!-- {"label":"§ 278","id":"NOR40079108","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-§ 278. Der Tag, an welchem eine Todeserklärung ihre Rechtskraft erlangt hat, wird für den rechtlichen Sterbetag eines Abwesenden gehalten, doch schließt eine Todeserklärung den Beweis nicht aus, daß der Abwesende früher oder später gestorben; oder, daß er noch am Leben sey. Kommt ein solcher Beweis zu Stande, so ist derjenige, welcher auf den Grund der gerichtlichen Todeserklärung ein Vermögen in Besitz genommen hat, wie ein anderer redlicher Besitzer zu behandeln.
+**Änderung und Beendigung**
+§ 278. (1) Das Gericht hat die Sachwalterschaft (Kuratel) auf Antrag oder von Amts wegen einer anderen Person zu übertragen, wenn der Sachwalter (Kurator) stirbt, nicht die erforderliche Eignung aufweist, ihm die Ausübung des Amtes nicht zugemutet werden kann, einer der Umstände des § 273 Abs. 2 eintritt oder bekannt wird oder das Wohl des Pflegebefohlenen dies aus anderen Gründen erfordert. § 145 Abs. 3 ist sinngemäß anzuwenden.
+(2) Der Sachwalter (Kurator) ist auf Antrag oder von Amts wegen zu entheben, wenn die Voraussetzungen für seine Bestellung nach den §§ 268 bis 272 wegfallen; fallen diese Voraussetzungen nur für einen Teil der dem Sachwalter (Kurator) übertragenen Angelegenheiten weg, so ist sein Wirkungskreis einzuschränken. Sein Wirkungskreis ist zu erweitern, wenn dies erforderlich ist. Stirbt der Pflegebefohlene, so erlischt die Sachwalterschaft (Kuratel). § 172 Abs. 2 sind sinngemäß anzuwenden.
+(3) Das Gericht hat in angemessenen, fünf Jahre nicht überschreitenden Zeitabständen zu prüfen, ob das Wohl des Pflegebefohlenen die Beendigung oder Änderung der Sachwalterschaft (Kuratel) erfordert.
+
+## § 279
+<!-- {"label":"§ 279","id":"NOR40079109","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+
+Besondere Vorschriften für die Sachwalterschaft
+a) Auswahl des Sachwalters;
+§ 279. (1) Bei der Auswahl des Sachwalters ist besonders auf die Bedürfnisse der behinderten Person und darauf Bedacht zu nehmen, dass der Sachwalter nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zu einer Krankenanstalt, einem Heim oder einer sonstigen Einrichtung steht, in der sich die behinderte Person aufhält oder von der sie betreut wird. Wünsche der behinderten Person, insbesondere solche, die sie vor Verlust der Geschäftsfähigkeit und Einsichts- und Urteilsfähigkeit geäußert hat (Sachwalterverfügung), und Anregungen nahe stehender Personen sind zu berücksichtigen, sofern sie dem Wohl der behinderten Person entsprechen.
+(2) Einer behinderten Person ist eine geeignete, ihr nahe stehende Person zum Sachwalter zu bestellen. Wird eine behinderte Person volljährig, so ist ein bisher mit der Obsorge betrauter Elternteil zum Sachwalter zu bestellen, sofern dies dem Wohl der behinderten Person nicht widerspricht.
+(3) Ist eine geeignete, nahe stehende Person nicht verfügbar, so ist ein geeigneter Verein mit dessen Zustimmung zum Sachwalter zu bestellen. Kommt auch ein Verein nicht in Betracht, so ist nach Maßgabe des § 274 Abs. 2 ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) oder eine andere geeignete Person mit deren Zustimmung zu bestellen.
+(4) Ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) ist vor allem dann zum Sachwalter zu bestellen, wenn die Besorgung der Angelegenheiten vorwiegend Rechtskenntnisse erfordert, ein geeigneter Verein vor allem dann, wenn sonst besondere Anforderungen mit der Sachwalterschaft verbunden sind.
+(5) Eine Person darf nur so viele Sachwalterschaften übernehmen, wie sie unter Bedachtnahme auf die Pflichten eines Sachwalters, insbesondere jene zur persönlichen Kontaktnahme, ordnungsgemäß besorgen kann. Eine Person – ausgenommen ein geeigneter Verein – darf insgesamt nicht mehr als fünf, ein Rechtsanwalt oder Notar nicht mehr als 25 Sachwalterschaften übernehmen; Sachwalterschaften zur Besorgung einzelner Angelegenheiten bleiben dabei außer Betracht.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR12018006","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 280","id":"NOR40079110","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Bestellung
-§ 280. Bei der Auswahl des Sachwalters oder Kurators ist auf die Art der Angelegenheiten, die er zu besorgen hat, bei der Auswahl des Sachwalters für eine behinderte Person besonders auch auf deren persönliche Bedürfnisse zu achten.
+**b) Geschäftsfähigkeit der behinderten Person;**
+§ 280. (1) Die behinderte Person kann innerhalb des Wirkungskreises des Sachwalters ohne dessen ausdrückliche oder stillschweigende Einwilligung rechtsgeschäftlich weder verfügen noch sich verpflichten.
+(2) Schließt die behinderte Person im Rahmen des Wirkungskreises des Sachwalters ein Rechtsgeschäft, das eine geringfügige Angelegenheit des täglichen Lebens betrifft, so wird dieses Rechtsgeschäft mit der Erfüllung der die behinderte Person treffenden Pflichten rückwirkend rechtswirksam.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40052773","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+<!-- {"label":"§ 281","id":"NOR40079111","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-§281. (1) Einer behinderten Person ist, wenn ihr Wohl nicht anderes erfordert, eine geeignete, ihr nahestehende Person, zum Sachwalter zu bestellen.
-(2) Erfordert es das Wohl der behinderten Person, so ist, soweit verfügbar, ein Sachwalter aus dem Kreis der von einem geeigneten Verein namhaft gemachten Personen zu bestellen.
-(3) Erfordert die Besorgung der Angelegenheit der behinderten Person vorwiegend Rechtskenntnisse, so ist ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) zum Sachwalter zu bestellen.
+**c) Berücksichtigung des Willens und der Bedürfnisse der behinderten Person;**
+§ 281. (1) Der Sachwalter hat danach zu trachten, dass die behinderte Person im Rahmen ihrer Fähigkeiten und Möglichkeiten ihre Lebensverhältnisse nach ihren Wünschen und Vorstellungen gestalten kann.
+(2) Die behinderte Person hat das Recht, von beabsichtigten, ihre Person oder ihr Vermögen betreffenden wichtigen Maßnahmen vom Sachwalter rechtzeitig verständigt zu werden und sich hiezu, wie auch zu anderen Maßnahmen, in angemessener Frist zu äußern; diese Äußerung ist zu berücksichtigen, wenn der darin ausgedrückte Wunsch dem Wohl der behinderten Person nicht weniger entspricht.
+(3) Ist der Sachwalter mit der Verwaltung des Vermögens oder des Einkommens der behinderten Person betraut, so hat er diese vorrangig zur Deckung der den persönlichen Lebensverhältnissen entsprechenden Bedürfnisse der behinderten Person zu verwenden.
+(4) Ist das Wohl der behinderten Person gefährdet, so hat das Gericht jederzeit, von wem immer es angerufen wird, die zur Sicherung ihres Wohles nötigen Verfügungen zu treffen.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40064837","since":"2006-01-01","amended_by":"BGBl. I Nr. 43/2005"} -->
+<!-- {"label":"§ 282","id":"NOR40079112","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Rechte und Pflichten
-§ 282. (1) Soweit nicht anderes bestimmt ist, sind die Bestimmungen des dritten Hauptstücks sowie die Bestimmungen dieses Hauptstücks für sonstige mit der Obsorge betraute Personen auch auf die Rechte und Pflichten des Sachwalters (Kurators) entsprechend anzuwenden.
-(2) Der Sachwalter hat persönlichen Kontakt mit der behinderten Person zu halten und sich darum zu bemühen, dass die gebotene ärztliche und soziale Betreuung der behinderten Person gewährt wird.
-(3) Der Sachwalter kann einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der behinderten Person zum Ziel hat, nicht zustimmen, es sei denn, dass sonst wegen eines dauerhaften körperlichen Leidens eine ernste Gefahr für das Leben oder einer schweren Schädigung der Gesundheit der behinderten Person besteht. Ebenso kann der Sachwalter einer Forschung, die mit einer Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit der behinderten Person verbunden ist, nicht zustimmen, es sei denn, die Forschung kann für deren Gesundheit oder Wohlbefinden von unmittelbarem Nutzen sein. Die Zustimmung bedarf in jedem Fall einer gerichtlichen Genehmigung.
+**d) Personensorge;**
+§ 282. Der Sachwalter hat mit der behinderten Person in dem nach den Umständen des Einzelfalls erforderlichen Ausmaß persönlichen Kontakt zu halten und sich darum zu bemühen, dass der behinderten Person die gebotene ärztliche und soziale Betreuung gewährt wird. Sofern der Sachwalter nicht bloß zur Besorgung einzelner Angelegenheiten bestellt ist, soll der Kontakt mindestens einmal im Monat stattfinden.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40052774","since":"2005-01-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+<!-- {"label":"§ 283","id":"NOR40079113","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Beendigung der Sachwalterschaft (Kuratel)
-§ 283. (1) Der Sachwalter oder Kurator ist auf Antrag oder von Amts wegen zu entheben, wenn der Pflegebefohlene nicht mehr seiner Hilfe bedarf. § 253 ist sinngemäß anzuwenden.
-(2) Das Gericht hat in angemessenen Zeitabständen zu überprüfen, ob das Wohl des Pflegebefohlenen die Aufhebung oder Änderung der Sachwalterschaft (Kuratel) erfordert.
+§ 283. (1) In eine medizinische Behandlung kann eine behinderte Person, soweit sie einsichts- und urteilsfähig ist, nur selbst einwilligen. Sonst ist die Zustimmung des Sachwalters erforderlich, dessen Wirkungsbereich die Besorgung dieser Angelegenheit umfasst.
+(2) Einer medizinischen Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, kann der Sachwalter nur zustimmen, wenn ein vom behandelnden Arzt unabhängiger Arzt in einem ärztlichen Zeugnis bestätigt, dass die behinderte Person nicht über die erforderliche Einsichts- und Urteilsfähigkeit verfügt und die Vornahme der Behandlung zur Wahrung ihres Wohles erforderlich ist. Wenn ein solches Zeugnis nicht vorliegt oder die behinderte Person zu erkennen gibt, dass sie die Behandlung ablehnt, bedarf die Zustimmung der Genehmigung des Gerichts. Erteilt der Sachwalter die Zustimmung zu einer medizinischen Behandlung nicht und wird dadurch das Wohl der behinderten Person gefährdet, so kann das Gericht die Zustimmung des Sachwalters ersetzen oder die Sachwalterschaft einer anderen Person übertragen.
+(3) Die Einwilligung der einsichts- und urteilsfähigen behinderten Person, die Zustimmung des Sachwalters und die Entscheidung des Gerichts sind nicht erforderlich, wenn die Behandlung so dringend notwendig ist, dass der mit der Einholung der Einwilligung, der Zustimmung oder der gerichtlichen Entscheidung verbundene Aufschub das Leben der behinderten Person gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre.
+
+## § 284
+<!-- {"label":"§ 284","id":"NOR40079114","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+
+§ 284. Der Sachwalter kann einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der behinderten Person zum Ziel hat, nicht zustimmen, es sei denn, dass sonst wegen eines dauerhaften körperlichen Leidens eine ernste Gefahr für das Leben oder einer schweren Schädigung der Gesundheit der behinderten Person besteht. Ebenso kann der Sachwalter einer Forschung, die mit einer Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit der behinderten Person verbunden ist, nicht zustimmen, es sei denn, die Forschung kann für deren Gesundheit oder Wohlbefinden von unmittelbarem Nutzen sein. Die Zustimmung bedarf in jedem Fall einer gerichtlichen Genehmigung.
+
+## § 284a
+<!-- {"label":"§ 284a","id":"NOR40079115","since":"2007-07-01"} -->
+
+§ 284a. (1) Über ihren Wohnort entscheidet eine behinderte Person, soweit sie einsichts- und urteilsfähig ist, selbst.
+(2) Sonst hat der Sachwalter diese Aufgabe zu besorgen, soweit dies zur Wahrung des Wohles der behinderten Person erforderlich ist und sein Wirkungskreis die Besorgung dieser Angelegenheit umfasst. Soll der Wohnort der behinderten Person dauerhaft geändert werden, so bedarf dies der gerichtlichen Genehmigung.
+
+## § 284b
+<!-- {"label":"§ 284b","id":"NOR40079116","since":"2007-07-01"} -->
+
+**Vertretungsbefugnis nächster Angehöriger**
+§ 284b. (1) Vermag eine volljährige Person aufgrund einer psychischen Krankheit oder geistigen Behinderung Rechtsgeschäfte des täglichen Lebens nicht selbst zu besorgen und hat sie dafür keinen Sachwalter und auch sonst keinen gesetzlichen oder gewillkürten Vertreter, so kann sie bei diesen Rechtsgeschäften, soweit sie ihren Lebensverhältnissen entsprechen, von einem nächsten Angehörigen vertreten werden. Gleiches gilt für Rechtsgeschäfte zur Deckung des Pflegebedarfs sowie die Geltendmachung von Ansprüchen, die aus Anlass von Alter, Krankheit, Behinderung oder Armut zustehen, insbesondere von sozialversicherungsrechtlichen Ansprüchen, Ansprüchen auf Pflegegeld und Sozialhilfe sowie Gebührenbefreiungen und anderen Begünstigungen.
+(2) Der nächste Angehörige ist befugt, über laufende Einkünfte der vertretenen Person und pflegebezogene Leistungen an diese insoweit zu verfügen, als dies zur Besorgung der Rechtsgeschäfte des täglichen Lebens und zur Deckung des Pflegebedarfs erforderlich ist.
+(3) Die Vertretungsbefugnis des nächsten Angehörigen umfasst auch die Zustimmung zu einer medizinischen Behandlung, sofern diese nicht gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist und der vertretenen Person die erforderliche Einsichts- und Urteilsfähigkeit fehlt.
+
+## § 284c
+<!-- {"label":"§ 284c","id":"NOR40079117","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+
+§284c. (1) Nächste Angehörige sind die Eltern, volljährige Kinder, der im gemeinsamen Haushalt mit der vertretenen Person lebende Ehegatte und der Lebensgefährte, wenn dieser mit der vertretenen Person seit mindestens drei Jahren im gemeinsamen Haushalt lebt.
+(2) Sind mehrere Angehörige vertretungsbefugt, so genügt die Erklärung einer Person. Liegen dem Erklärungsempfänger widerstreitende Erklärungen vor, so ist keine wirksam. Für die Vertretung in zivilgerichtlichen Verfahren gilt §154a sinngemäß.
+
+## § 284d
+<!-- {"label":"§ 284d","id":"NOR40079118","since":"2007-07-01"} -->
+
+§ 284d. (1) Der nächste Angehörige hat die vertretene Person von der Wahrnehmung seiner Vertretungsbefugnis zu informieren.
+(2) Die Vertretungsbefugnis eines nächsten Angehörigen tritt nicht ein oder endet, soweit ihr die vertretene Person ungeachtet des Verlusts ihrer Geschäftsfähigkeit oder Einsichts- und Urteilsfähigkeit widersprochen hat oder widerspricht.
+
+## § 284e
+<!-- {"label":"§ 284e","id":"NOR40079119","since":"2007-07-01"} -->
+
+§ 284e. (1) Bei Wahrnehmung seiner Vertretungsbefugnisse hat der nächste Angehörige das Wohl der vertretenen Person bestmöglich zu fördern und danach zu trachten, dass sie im Rahmen ihrer Fähigkeiten und Möglichkeiten ihre Lebensverhältnisse nach ihren Wünschen und Vorstellungen gestalten kann.
+(2) Der nächste Angehörige hat seine Vertretungsbefugnis vor der Vornahme einer Vertretungshandlung im Österreichischen Zentralen Vertretungsverzeichnis registrieren zu lassen. Ein Dritter darf auf die Vertretungsbefugnis eines nächsten Angehörigen vertrauen, wenn ihm dieser bei Vornahme einer Vertretungshandlung nach § 284b eine Bestätigung über die Registrierung der Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis vorlegt. Dies gilt für Geldbezüge von einem Konto der vertretenen Person, soweit sie den erhöhten allgemeinen Grundbetrag des Existenzminimums (§ 291a Abs. 2 Z 1 EO) monatlich nicht überschreiten. Das Vertrauen des Dritten ist nicht geschützt, wenn ihm die mangelnde Vertretungsbefugnis des nächsten Angehörigen bekannt oder fahrlässig unbekannt ist.
+
+## § 284f
+<!-- {"label":"§ 284f","id":"NOR40079120","since":"2007-07-01"} -->
+
+**Vorsorgevollmacht**
+§ 284f. (1) Eine Vorsorgevollmacht ist eine Vollmacht, die nach ihrem Inhalt dann wirksam werden soll, wenn der Vollmachtgeber die zur Besorgung der anvertrauten Angelegenheiten erforderliche Geschäftsfähigkeit oder Einsichts- und Urteilsfähigkeit oder seine Äußerungsfähigkeit verliert. Die Angelegenheiten, zu deren Besorgung die Vollmacht erteilt wird, müssen bestimmt angeführt sein. Der Bevollmächtigte darf nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zu einer Krankenanstalt, einem Heim oder einer sonstigen Einrichtung stehen, in der sich der Vollmachtgeber aufhält oder von der dieser betreut wird.
+(2) Die Vorsorgevollmacht muss vom Vollmachtgeber eigenhändig geschrieben und unterschrieben werden. Hat der Vollmachtgeber die Vollmacht zwar eigenhändig unterschrieben, nicht aber eigenhändig geschrieben, so muss er in Gegenwart dreier unbefangener, eigenberechtigter und sprachkundiger Zeugen bekräftigen, dass der Inhalt der von ihm unterschriebenen Vollmachtsurkunde seinem Willen entspricht. Die Einhaltung dieses Formerfordernisses ist von den Zeugen unmittelbar nach der Erklärung des Vollmachtgebers mit einem auf ihre Zeugeneigenschaft hinweisenden Zusatz auf der Urkunde zu bestätigen. Unterschreibt der Vollmachtgeber die Vollmachtsurkunde nicht, so muss ein Notar die Bekräftigung durch den Vollmachtgeber beurkunden. Die Vorsorgevollmacht kann immer auch als Notariatsakt aufgenommen werden.
+(3) Soll die Vorsorgevollmacht auch Einwilligungen in medizinische Behandlungen im Sinn des § 283 Abs. 2, Entscheidungen über dauerhafte Änderungen des Wohnorts sowie die Besorgung von Vermögensangelegenheiten, die nicht zum ordentlichen Wirtschaftsbetrieb gehören, umfassen, so muss sie unter ausdrücklicher Bezeichnung dieser Angelegenheiten vor einem Rechtsanwalt, einem Notar oder bei Gericht errichtet werden. Dabei ist der Vollmachtgeber über die Rechtsfolgen einer solchen Vorsorgevollmacht sowie die Möglichkeit des jederzeitigen Widerrufs zu belehren. Der Rechtsanwalt, der Notar oder das Gericht hat die Vornahme dieser Belehrung in der Vollmachtsurkunde unter Angabe seines Namens und seiner Anschrift durch eigenhändige Unterschrift zu dokumentieren.
+
+## § 284g
+<!-- {"label":"§ 284g","id":"NOR40079121","since":"2007-07-01"} -->
+
+§ 284g. Eine behinderte Person, die eine Vorsorgevollmacht erteilt hat, bedarf insoweit keines Sachwalters, es sei denn, dass der Bevollmächtigte nicht oder nicht im Sinn des Bevollmächtigungsvertrags tätig wird, durch seine Tätigkeit sonst ihr Wohl gefährdet oder die behinderte Person zu erkennen gibt, dass sie vom Bevollmächtigten nicht mehr vertreten sein will. Von der Bestellung eines Sachwalters kann auch dann abgesehen werden, wenn eine Vollmacht zwar nicht die Voraussetzungen des § 284f erfüllt, aber auf Grund der Umstände des Einzelfalles nicht zu befürchten ist, dass der Bevollmächtigte seine Aufgaben zum Nachteil der behinderten Person besorgen wird.
+
+## § 284h
+<!-- {"label":"§ 284h","id":"NOR40079122","since":"2007-07-01"} -->
+
+§ 284h. (1) Der Bevollmächtigte hat bei Besorgung der anvertrauten Angelegenheiten dem Willen des Vollmachtgebers, wie er in dem Bevollmächtigungsvertrag zum Ausdruck gebracht wird, zu entsprechen. Einem Willen des Vollmachtgebers, der nach Eintritt des Vorsorgefalls aus Äußerungen des Vollmachtgebers oder sonst aus den Umständen des Einzelfalls hervorgeht, hat der Bevollmächtigte Rechnung zu tragen, wenn er dem Wohl des Vollmachtgebers nicht weniger entspricht. Mangels eines feststellbaren Willens hat der Bevollmächtigte das Wohl des Vollmachtgebers bestmöglich zu fördern.
+(2) Ein Dritter darf auf den Eintritt des Vorsorgefalls vertrauen, wenn ihm der Bevollmächtigte bei Vornahme einer Vertretungshandlung eine Bestätigung über die Registrierung des Wirksamwerdens der Vorsorgevollmacht im Österreichischen Zentralen Vertretungsverzeichnis vorlegt. Das Vertrauen des Dritten ist nicht geschützt, wenn ihm bekannt oder fahrlässig unbekannt ist, dass der Vorsorgefall nicht eingetreten ist.
+(3) Der Bevollmächtigte kann die Vollmacht zur Einwilligung in eine medizinische Behandlung oder zur Entscheidung über Änderungen des Wohnorts nicht weitergeben.
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
@@ -1246,11 +1346,11 @@ Beendigung der Sachwalterschaft (Kuratel)
 § 309. Wer eine Sache in seiner Macht oder Gewahrsame hat, heißt ihr Inhaber. Hat der Inhaber einer Sache den Willen, sie als die seinige zu behalten, so ist er ihr Besitzer.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR12018036","since":"1973-07-01","amended_by":"BGBl. Nr. 108/1973"} -->
+<!-- {"label":"§ 310","id":"NOR40079123","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Erwerbung des Besitzes.
-Fähigkeit der Person zur Besitzerwerbung.
-§ 310. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, können - außer in den Fällen des § 151 Abs. 3 - Besitz nur durch ihren gesetzlichen Vertreter erwerben. Im übrigen ist die Fähigkeit zum selbstständigen Besitzerwerb gegeben.
+**Erwerbung des Besitzes.**
+**Fähigkeit der Person zur Besitzerwerbung.**
+§ 310. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, können - außer in den Fällen des § 151 Abs. 3 und § 280 Abs. 2 - Besitz nur durch ihren gesetzlichen Vertreter erwerben. Im übrigen ist die Fähigkeit zum selbständigen Besitzerwerb gegeben.
 
 ## § 311
 <!-- {"label":"§ 311","id":"NOR12018037","since":"1812-01-01"} -->
@@ -4289,11 +4389,11 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 § 864a. Bestimmungen ungewöhnlichen Inhaltes in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern, die ein Vertragsteil verwendet hat, werden nicht Vertragsbestandteil, wenn sie dem anderen Teil nachteilig sind und er mit ihnen auch nach den Umständen, vor allem nach dem äußeren Erscheinungsbild der Urkunde, nicht zu rechnen brauchte; es sei denn, der eine Vertragsteil hat den anderen besonders darauf hingewiesen.
 
 ## § 865
-<!-- {"label":"§ 865","id":"NOR40013401","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 865","id":"NOR40079124","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Erfordernisse eines gültigen Vertrages:
-1) Fähigkeiten der Personen;
-§ 865. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, sind - außer in den Fällen des § 151 Abs. 3 - unfähig, ein Versprechen zu machen oder es anzunehmen. Andere Minderjährige oder Personen, denen ein Sachwalter bestellt ist, können zwar ein bloß zu ihrem Vorteil gemachtes Versprechen annehmen; wenn sie aber eine damit verknüpfte Last übernehmen oder selbst etwas versprechen, hängt - außer in den Fällen des § 151 Abs. 3 und des § 273a Abs. 2 - die Gültigkeit des Vertrages nach den in dem dritten und vierten Hauptstück des ersten Teiles gegebenen Vorschriften in der Regel von der Einwilligung des Vertreters oder zugleich des Gerichtes ab. Bis diese Einwilligung erfolgt, kann der andere Theil nicht zurücktreten, aber eine angemessene Frist zur Erklärung verlangen.
+**Erfordernisse eines gültigen Vertrages:**
+**1) Fähigkeiten der Personen.**
+§ 865. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, sind - außer in den Fällen des § 151 Abs. 3 - unfähig, ein Versprechen zu machen oder es anzunehmen. Andere Minderjährige oder Personen, denen ein Sachwalter bestellt ist, können zwar ein bloß zu ihrem Vorteil gemachtes Versprechen annehmen; wenn sie aber eine damit verknüpfte Last übernehmen oder selbst etwas versprechen, hängt - außer in den Fällen des § 151 Abs. 3 und des § 280 Abs. 2 - die Gültigkeit des Vertrages nach den in dem dritten und vierten Hauptstück des ersten Teiles gegebenen Vorschriften in der Regel von der Einwilligung des Vertreters oder zugleich des Gerichtes ab. Bis diese Einwilligung erfolgt, kann der andere Theil nicht zurücktreten, aber eine angemessene Frist zur Erklärung verlangen.
 
 ## § 867
 <!-- {"label":"§ 867","id":"NOR12018590","since":"1812-01-01"} -->
@@ -5265,10 +5365,10 @@ Von dem Darleihensvertrage.
 § 1033. Besteht aber zwischen dem Borgnehmer und dem Borggeber ein ordentliches Einschreibebuch, worin die ausgeborgten Sachen aufgezeichnet werden; so gilt die Vermuthung, daß der Ueberbringer dieses Buches bevollmächtiget sey, die Waare auf Borg zu nehmen.
 
 ## § 1034
-<!-- {"label":"§ 1034","id":"NOR40013402","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 1034","id":"NOR40079125","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
 **Gerichtliche und gesetzliche Bevollmächtigung.**
-§1034. Das Recht der Großeltern, der Pflegeeltern, anderer mit der Obsorge betrauter Personen, der Sachwalter und Kuratoren, die Geschäfte ihrer Pflegebefohlenen zu verwalten, gründet sich auf die Anordnung des Gerichtes. Die Eltern (ein Elternteil) werden unmittelbar durch das Gesetz mit der Vertretung ihrer minderjährigen Kinder betraut.
+§ 1034. Das Recht der Großeltern, der Pflegeeltern, anderer mit der Obsorge betrauter Personen, der Sachwalter und Kuratoren, die Geschäfte ihrer Pflegebefohlenen zu verwalten, gründet sich auf die Anordnung des Gerichts. Die Eltern (ein Elternteil) werden unmittelbar durch das Gesetz mit der Vertretung ihrer minderjährigen Kinder betraut; Gleiches gilt nach Maßgabe der §§ 211, 212 und 215 Abs. 1 letzter Satz für Jugendwohlfahrtsträger und nach Maßgabe der §§ 284b bis 284e für nächste Angehörige.
 
 ## § 1035
 <!-- {"label":"§ 1035","id":"NOR12018764","since":"1812-01-01"} -->
@@ -8037,6 +8137,32 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 5. Soweit in anderen Bundesgesetzen auf Bestimmungen, besonders auf den Begriff der „Entmündigung“, verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Sinn aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 6. (1) Mit der Vollziehung dieses Bundesgesetzes ist, ausgenommen die Art. VII und VIII, der Bundesminister für Justiz betraut; er hat hinsichtlich des Art. IX Z 6 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 (2) Mit der Vollziehung des Art. VII ist die Bundesregierung, mit der Vollziehung des Art. VIII der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz betraut.
+
+## Art. 10 § 1
+<!-- {"label":"Art. 10 § 1","id":"NOR40079126","since":"2007-07-01"} -->
+
+**Artikel X**
+**Schluss- und Übergangsbestimmungen**
+**Verweisungen**
+**(Anm.: aus BGBl. I Nr. 92/2006, zu den §§ 268 und 273, JGS Nr. 946/1811)**
+§ 1. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in anderen Bundesgesetzen auf die Sachwalterschaft nach § 273 ABGB verwiesen wird, tritt an die Stelle dieser Verweisung die Verweisung auf § 268 ABGB.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40079127","since":"2007-07-01"} -->
+
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 92/2006, zu den §§ 187, 216, 229, 268, 269, 270, 271, 273 bis 284h, 310, 865 und 1034, JGS Nr. 946/1811)**
+§ 2. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 10 § 4
+<!-- {"label":"Art. 10 § 4","id":"NOR40079129","since":"2007-07-01"} -->
+
+Übergangsbestimmung
+(Anm.: Zu den §§ 279 und 281, JGS Nr. 946/1811)
+§ 4. (1) Wurde ein Sachwalter gemäß § 281 Abs. 2 ABGB in der bisher geltenden Fassung bestellt, so geht die Sachwalterschaft mit dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 92/2006 auf den Verein über, der ihn namhaft gemacht hat. Der bisherige Sachwalter gilt als die vom Verein gemäß § 279 Abs. 2 ABGB in der Fassung dieses Bundesgesetzes bekannt gemachte Person, die mit der Wahrnehmung der Sachwalterschaft betraut ist (Vereinssachwalter).
+(2) § 279 ABGB in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 ist bei der erstmaligen Bestellung zum Sachwalter ab dem 1. Juli 2007 anzuwenden. Zudem hat das Gericht in angemessenen Zeitabständen zu überprüfen, ob anstelle eines Sachwalters, der die Voraussetzungen des § 279 Abs. 5 ABGB nicht erfüllt, ein anderer Sachwalter in Betracht kommt. Bis zum 1. Juli 2010 sollen tunlichst alle Sachwalter diese Voraussetzungen erfüllen.
+(3) (Anm.: betrifft andere Rechtsvorschrift)
 
 ## Art. 18 § 2
 <!-- {"label":"Art. 18 § 2","id":"NOR40013555","since":"2001-07-01"} -->

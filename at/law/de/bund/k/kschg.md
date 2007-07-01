@@ -501,17 +501,16 @@ insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger
 § 27c. Der Heimträger hat Interessenten, die er in seine Einrichtung aufnehmen kann, auf deren Verlangen schriftlich über alle für den Vertragsabschluss sowie die Unterkunft, die Betreuung und die Pflege im Heim wesentlichen Belange zu informieren. Er hat in jeder Werbung für seine Einrichtung anzugeben, wo diese Informationen angefordert werden können.
 
 ## § 27d
-<!-- {"label":"§ 27d","id":"NOR40050344","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
+<!-- {"label":"§ 27d","id":"NOR40079153","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
 
-Inhalt und Form des Heimvertrags
+**Inhalt und Form des Heimvertrags**
 § 27d. (1) Der Heimvertrag hat zumindest Angaben zu enthalten über
 - 1. den Namen (die Firma) und die Anschrift der Vertragsteile;
 - 2. die Dauer des Vertragsverhältnisses;
-- 3. die Räumlichkeiten (Wohnräume, in denen der Bewohner untergebracht wird, sowie Gemeinschaftsräume
-und -einrichtungen), deren Ausstattung, die Wäscheversorgung und die Reinigung der Wohnräume;
+- 3. die Räumlichkeiten (Wohnräume, in denen der Bewohner untergebracht wird, sowie Gemeinschaftsräume und -einrichtungen), deren Ausstattung, die Wäscheversorgung und die Reinigung der Wohnräume;
 - 4. die allgemeine Verpflegung der Heimbewohner;
 - 5. die Leistungen im Rahmen der Grundbetreuung, wie etwa die Pflege bei kurzen Erkrankungen, die Einrichtung eines Bereitschaftsdienstes und die Unterstützung des Bewohners in persönlichen Angelegenheiten;
-- 6. die Fälligkeit und die Höhe des Entgelts sowie eine Aufschlüsselung des Entgelts für Unterkunft, Verpflegung und Grundbetreuung, für besondere Pflegeleistungen und für zusätzliche Leistungen sowie
+- 6. die Fälligkeit und die Höhe des Entgelts, eine Aufschlüsselung des Entgelts jeweils für Unterkunft, Verpflegung, Grundbetreuung, besondere Pflegeleistungen und zusätzliche Leistungen sowie die vom Träger der Sozial- oder Behindertenhilfe gedeckten Leistungen und
 - 7. die Vorgangsweise des Heimträgers bei Beendigung des Vertragsverhältnisses.
 (2) Sofern und soweit der Heimträger solche Leistungen erbringt, vermittelt oder verlangt, hat der Heimvertrag zudem Angaben zu enthalten über
 - 1. die besonderen Verpflegungsleistungen, wie etwa Diätkostangebote;
@@ -531,6 +530,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 - 7. Recht auf persönliche Kleidung und auf eigene Einrichtungsgegenstände.
 (4) Die einzelnen Inhalte des Vertrags sind einfach und verständlich, aber doch umfassend und genau zu umschreiben.
 (5) Der Heimvertrag ist bis zur Aufnahme des Heimbewohners, bei auf unbestimmte Zeit laufenden Vertragsverhältnissen aber spätestens innerhalb von drei Monaten ab der Aufnahme, schriftlich zu errichten. Der Heimträger hat dem Heimbewohner, dessen Vertreter und der Vertrauensperson (§ 27e Abs. 1) eine Abschrift der Vertragsurkunde auszufolgen. Auf den Mangel der Form kann sich nur der Heimbewohner berufen.
+(6) Der Sachwalter einer behinderten Person (§ 268 ABGB) bedarf für den Abschluss eines Heimvertrags nicht der gerichtlichen Genehmigung, wenn der Heimvertrag die inhaltlichen und formellen Voraussetzungen der Abs. 1 bis 5 erfüllt und das Entgelt in den Einkommens- und Vermögensverhältnissen der behinderten Person Deckung findet oder durch die Sozialhilfe getragen wird.
 
 ## § 27e
 <!-- {"label":"§ 27e","id":"NOR40050345","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
