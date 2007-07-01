@@ -33,9 +33,9 @@ language_status: "official"
 § 3. Für denselben Befragungstag und Stichtag können auch zwei oder mehrere Volksbefragungen angeordnet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12014510","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 4","id":"NOR40088213","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
-§ 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, (NRWO) im Amt sind. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO anzuwenden.
+§ 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, (NRWO) jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO), sinngemäß anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40045228","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
@@ -43,20 +43,20 @@ language_status: "official"
 § 5. Stimmberechtigt ist, wer am Tag der Befragung das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12014511","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 5a","id":"NOR40088215","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
 § 5a. (1) Jeder Stimmberechtigte hat nur eine Stimme; er darf in den Stimmlisten nur einmal eingetragen sein.
-(2) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechtes mittels Stimmkarte sind im übrigen die Bestimmungen der §§ 36 bis 39 Abs. 1, 2 und 4 sowie 40 NRWO sinngemäß mit den Maßgaben anzuwenden, daß eine Stimmenabgabe im Ausland nicht erfolgen kann und die Stimmkarten nicht als Briefumschlag herzustellen, sondern auf einfachem Papier zu drucken sind.
+(2) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechts mittels Stimmkarte sind im Übrigen die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40045229","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40088217","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
-§ 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) (Anm.: Anlage nicht darstellbar) herzustellen.
+§ 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) herzustellen.
 (2) Zunächst ist über allfällige nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 2) anhängige Einsprüche und Berufungen unter Beobachtung der in den §§ 29 bis 32 NRWO für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag eingelangte Einsprüche sind nicht mehr zu berücksichtigen.
 (3) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
-- a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren und dort ihren Hauptwohnsitz haben;
-- b) die spätestens mit Ablauf des Tages der Befragung das 18. Lebensjahr vollendet haben;
-- c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs(Berufungs)verfahrens festgestellt wurde.
+- a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren;
+- b) die spätestens am Tag der Befragung das 16. Lebensjahr vollendet haben;
+- c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs- oder Berufungsverfahrens festgestellt wurde.
 (4) Die Stimmlisten müssen spätestens am 21. Tag nach dem Stichtag fertiggestellt sein.
 (5) Die Gemeinden haben den im Nationalrat vertretenen Parteien auf ihr Verlangen Abschriften der Stimmlisten gegen Ersatz der Kosten auszufolgen.
 
@@ -67,9 +67,9 @@ language_status: "official"
 (2) Der Kundmachung ist beizufügen, daß die Einsichtnahme in die Fragestellung in einem allgemein zugänglichen Amtsraum jedem Stimmberechtigten durch zehn Tage innerhalb bestimmter Tagesstunden, die nicht unter vier Stunden bemessen sein dürfen, gestattet ist. Bei der Festsetzung der für die Einsichtnahme bestimmten Stunden ist darauf Bedacht zu nehmen, daß den Stimmberechtigten außerhalb ihrer normalen Arbeitszeit die Einsicht ermöglicht wird. In größeren Gemeinden oder Gemeinden mit weit auseinanderliegenden Ortsteilen (Streulage) hat die Auflegung an mehreren Stellen zu erfolgen. Wenn Amtsräume nicht zur Verfügung stehen, kann die Einsichtnahme auch in anderen Räumen stattfinden; es ist jedoch Vorsorge zu treffen, daß dem Stimmberechtigten der Zutritt in diese Räume gewahrt wird. In Wien hat die Auflegung wenigstens bei jedem Magistratischen Bezirksamt zu erfolgen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12014513","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 8","id":"NOR40088218","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
-§ 8. Für das Befragungsverfahren, das nach den in der NRWO vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 52 bis 59, 61 bis 68 Abs. 1 erster und zweiter Satz mit der Ergänzung, daß der Wahlleiter auch dem Stimmkartenwähler das Stimmkuvert und den amtlichen Stimmzettel zu übergeben hat, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie 69 bis 74 NRWO sinngemäß anzuwenden, der § 61 jedoch mit der Maßgabe, daß Befragungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
+§ 8. Für das Befragungsverfahren, das nach den in der NRWO vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 52 bis 68 Abs. 1 erster und zweiter Satz mit der Ergänzung, dass der Wahlleiter dem Stimmkartenwähler nach Öffnung des ihm von diesem zu übergebenden Briefumschlages den inliegenden amtlichen Stimmzettel samt einem leeren blauen Wahlkuvert zu übergeben und das inliegende verschließbare, beige-farbene Wahlkuvert zu vernichten hat, wobei einem Stimmberechtigten, dem der mit der Stimmkarte ausgehändigte Stimmzettel nicht mehr zur Verfügung steht, neuerlich ein Stimmzettel auszufolgen ist, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie §§ 69 bis 74 NRWO sinngemäß anzuwenden, der § 61 jedoch mit der Maßgabe, dass stimmberechtigte Befragungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12014514","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
@@ -85,12 +85,12 @@ language_status: "official"
 § 10. Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, weiters, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für eine Volksbefragung bestimmt sind, auf irgendeine Weise kennzeichnet, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12014516","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 11","id":"NOR40088219","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
 § 11. (1) Zur Stimmabgabe darf nur der vom Wahlleiter gleichzeitig mit dem Stimmkuvert dem Stimmberechtigten übergebene amtliche Stimmzettel verwendet werden.
-(2) Der Stimmzettel ist gültig ausgefüllt, wenn aus ihm der Wille des Stimmberechtigten eindeutig zu erkennen ist. Dies ist der Fall, wenn der Stimmberechtigte am Stimmzettel in einem der neben den Worten ,ja` oder ,nein` vorgedruckten Kreise ein liegendes Kreuz oder ein sonstiges Zeichen mit Tinte, Farbstift, Bleistift oder dergleichen anbringt, aus dem unzweideutig hervorgeht, ob er die Frage mit ,ja` oder mit ,nein` beantwortet. Der Stimmzettel ist weiters gültig ausgefüllt, wenn der Stimmberechtigte am Stimmzettel in einem der neben den beiden alternativen Lösungsvorschlägen vorgedruckten Kreise ein Kreuz anbringt. Der Stimmzettel ist auch gültig ausgefüllt, wenn der Wille des Stimmberechtigten auf andere Weise, zB durch Anhaken oder Unterstreichen der Worte „ja” oder „nein”, durch Ankreuzen oder Unterstreichen eines der beiden alternativen Lösungsvorschläge oder durch sonstige entsprechende Bezeichnung eindeutig zu erkennen ist.
+(2) Der Stimmzettel ist gültig ausgefüllt, wenn aus ihm der Wille des Stimmberechtigten eindeutig zu erkennen ist. Dies ist der Fall, wenn der Stimmberechtigte am Stimmzettel in einem der neben den Worten „ja“ oder „nein“ vorgedruckten Kreise ein liegendes Kreuz oder ein sonstiges Zeichen mit Kugelschreiber, Farbstift, Bleistift oder dergleichen anbringt, aus dem unzweideutig hervorgeht, ob er die Frage mit „ja“ oder mit „nein“ beantwortet. Der Stimmzettel ist weiters gültig ausgefüllt, wenn der Stimmberechtigte am Stimmzettel in einem der neben den beiden alternativen Lösungsvorschlägen vorgedruckten Kreise ein Kreuz anbringt. Der Stimmzettel ist auch gültig ausgefüllt, wenn der Wille des Stimmberechtigten auf andere Weise, zB durch Anhaken oder Unterstreichen der Worte „ja“ oder „nein“, durch Ankreuzen oder Unterstreichen eines der beiden alternativen Lösungsvorschläge oder durch sonstige entsprechende Bezeichnung eindeutig zu erkennen ist.
 (3) Enthält ein Stimmkuvert mehrere amtliche Stimmzettel, so zählen sie für einen gültigen, wenn
-- 1. in allen Stimmzetteln, die bei der Volksbefragung gestellte Frage in gleicher Weise mit „ja” oder „nein” beantwortet wurde, oder in allen Stimmzetteln in gleicher Weise einer der zwei alternativen Lösungsvorschläge angekreuzt wurde, oder
+- 1. in allen Stimmzetteln, die bei der Volksbefragung gestellte Frage in gleicher Weise mit „ja“ oder „nein“ beantwortet wurde, oder in allen Stimmzetteln in gleicher Weise einer der zwei alternativen Lösungsvorschläge angekreuzt wurde, oder
 - 2. neben einem gültig ausgefüllten amtlichen Stimmzettel die übrigen amtlichen Stimmzettel entweder unausgefüllt sind oder ihre Gültigkeit gemäß § 11 Abs. 4 nicht beeinträchtigt ist.
 (4) Sonstige, nichtamtliche Stimmzettel, die sich neben einem gültig ausgefüllten amtlichen Stimmzettel im Stimmkuvert befinden, beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
@@ -107,9 +107,9 @@ language_status: "official"
 (3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Stimmkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12014517","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 13","id":"NOR40088220","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
-§ 13. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3 und 4, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 1 mit der Ergänzung, daß das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, 99, 103, 104 und 105 Abs. 2 NRWO sinngemäß mit den Maßgaben anzuwenden, daß eine Stimmenabgabe im Ausland nicht erfolgen kann und von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
+§ 13. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3 bis 6, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 1 mit der Ergänzung, dass das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, 99, 103, 104 und 105 Abs. 2 NRWO sinngemäß mit der Maßgabe anzuwenden, dass von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
 (2) Werden an einem Volksbefragungstag zwei oder mehrere Volksbefragungen durchgeführt, so findet die Stimmenzählung getrennt für jede Volksbefragung statt. In diesem Fall sind die nach der NRWO vorgeschriebenen Niederschriften so zu gestalten, daß die Ergebnisse der einzelnen Volksbefragungen getrennt in der Niederschrift beurkundet werden.
 
 ## § 14
@@ -147,22 +147,22 @@ language_status: "official"
 (3) Soweit Termine, die in der NRWO festgesetzt sind, auch im Verfahren bei Volksbefragungen zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 6 NRWO.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40042625","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
+<!-- {"label":"§ 19","id":"NOR40088221","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
-§ 19. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Volksbefragung verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 0,50 Euro pro Stimmberechtigten zu leisten.
-(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2004, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2003 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2002 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er im Bundesgesetzblatt kundzumachen.
-(3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem Befragungstag an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten.
+§ 19. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Volksbefragung verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 0,50 Euro (Anm.: gem. BGBl. II Nr. 147/2008 ab 8.5.2008 0,56 Euro) pro Stimmberechtigten zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2004, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2003 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2002 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er auf einen ganzen Eurocent-Betrag zu runden und im Bundesgesetzblatt kundzumachen.
+(3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem Befragungstag an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten. Hat nach einer Volksbefragung eine Anpassung nach Abs. 2 stattgefunden, so ist dennoch der zum Zeitpunkt der Volksbefragung in Geltung gewesene Vergütungssatz anzuwenden.
 (4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der im Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12014523","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 20","id":"NOR40088222","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
 § 20. (1) Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
-(2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
+(2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40088223","since":"2007-06-30","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40088224","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
 § 21. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut; die Vollziehung des § 20 fällt bezüglich der Stempelgebühren und der Bundesverwaltungsabgaben in die Zuständigkeit des Bundesministers für Finanzen.
 (2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
