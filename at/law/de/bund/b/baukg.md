@@ -26,10 +26,10 @@ Geltungsbereich
 (5) Dieses Bundesgesetz gilt unbeschadet der im Bundesgesetz über Sicherheit und Gesundheitsschutz bei der Arbeit (ArbeitnehmerInnenschutzgesetz - ASchG), BGBl. Nr. 450/1994, geregelten Verpflichtungen der Arbeitgeber, für Sicherheit und Gesundheitsschutz der Arbeitnehmer bei der Arbeit zu sorgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12116326","since":"1999-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40083841","since":"2007-07-01","amended_by":"BGBl. I Nr. 154/2006"} -->
 
 Vorbereitung des Bauprojekts
-§ 4. (1) Der Bauherr hat dafür zu sorgen, daß die allgemeinen Grundsätze der Gefahrenverhütung gemäß § 7 ASchG bei Entwurf, Ausführungsplanung und Vorbereitung des Bauprojekts berücksichtigt werden, insbesondere bei der architektonischen, technischen und organisatorischen Planung, bei der Einteilung der Arbeiten, die gleichzeitig oder nacheinander durchgeführt werden, und bei der Abschätzung der voraussichtlichen Dauer für die Durchführung dieser Arbeiten.
+§ 4. (1) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 154/2006)
 (2) Der Planungskoordinator hat
 - 1. die Umsetzung der allgemeinen Grundsätze der Gefahrenverhütung gemäß § 7 ASchG bei Entwurf, Ausführungsplanung und Vorbereitung des Bauprojekts zu koordinieren,
 - 2. einen Sicherheits- und Gesundheitsschutzplan gemäß § 7 auszuarbeiten oder ausarbeiten zu lassen,
