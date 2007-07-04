@@ -30,11 +30,13 @@ language_status: "official"
 - 2. für das verwendete Plasma ein Plasma-Master-File (PMF) vorliegt, das von der Bundesministerin für Gesundheit und Frauen, der Europäischen Arzneimittel-Agentur oder der zuständigen Behörde einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zertifiziert wurde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40065536","since":"2005-06-23"} -->
+<!-- {"label":"§ 4","id":"NOR40088572","since":"2007-07-04","amended_by":"BGBl. II Nr. 156/2007"} -->
 
 § 4. (1) Arzneimittel, die menschliches Blut enthalten oder aus menschlichem Blut hergestellt werden, und aus einem Staat außerhalb des Europäischen Wirtschaftsraumes importiert werden, dürfen von einem inländischen Hersteller, Depositeur oder Arzneimittel-Großhändler nur in Verkehr gebracht oder weiterverarbeitet werden, wenn
-- 1. gleichwertige Anforderungen zu jenen im Sinne des § 1 erfüllt wurden, und
-- 2. das Arzneimittel jedenfalls allen Erfordernissen gemäß §§ 3 und 4 des Arzneimittelgesetzes entspricht.
+- 1. gleichwertige Anforderungen zu jenen im Sinne des § 1 erfüllt wurden,
+- 2. das Arzneimittel jedenfalls allen Erfordernissen gemäß §§ 3 und 4 des Arzneimittelgesetzes entspricht und
+- 3. und in den Blutspendeeinrichtungen ein Rückverfolgbarkeitssystem eingerichtet ist, das dem in Artikel 2 Abs. 2 bis 5 der Richtlinie 2005/61/EG zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Rückverfolgbarkeit und die Meldung ernster Zwischenfälle und ernster unerwünschter Reaktionen, ABl. Nr. 256 vom 1.10.2005,
+S. 32, festgelegten System gleichwertig ist.
 (2) Den Voraussetzungen nach Abs. 1 ist gleichzuhalten, wenn für das verwendete Plasma ein Plasma-Master-File (PMF) vorliegt, das von der Bundesministerin für Gesundheit und Frauen, der Europäischen Arzneimittel-Agentur oder der zuständigen Behörde einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zertifiziert wurde.
 
 ## § 5
@@ -57,11 +59,6 @@ language_status: "official"
 
 § 7. Blut und Blutbestandteile müssen entsprechend den im Anhang B genannten Bedingungen gelagert, transportiert und verteilt werden.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40065540","since":"2005-06-23"} -->
-
-§ 8. Soweit in dieser Verordnung keine abweichenden Regelungen getroffen werden, gilt die Arzneimittelbetriebsordnung 2005, BGBl. II Nr. 479/2004, auch für Betriebe, die menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeiten, testen, lagern und abgeben.
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40065541","since":"2005-06-23"} -->
 
@@ -78,11 +75,12 @@ language_status: "official"
 (2) Bei Eigenblut und Eigenblutbestandteilen ist zusätzlich zu den Angaben des Abs. 1 der Warnhinweis „NUR ZUR EIGENBLUTTRANSFUSION“ aufzunehmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40065542","since":"2005-06-23"} -->
+<!-- {"label":"§ 10","id":"NOR40088573","since":"2007-07-04","amended_by":"BGBl. II Nr. 156/2007"} -->
 
 § 10. Durch diese Verordnung werden nachstehende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates vom 27. Jänner 2003 (ABl. Nr. L 033 vom 8.2.2003, S 0030-0040);
-- 2. Richtlinie 2004/33/EG der Kommission vom 22. März 2004 (ABl. Nr. L 091 vom 30.3.2004, S 0025-0039).
+- 2. Richtlinie 2004/33/EG der Kommission vom 22. März 2004 (ABl. Nr. L 091 vom 30.3.2004, S 0025-0039);
+- 3. Richtlinie 2005/61/EG der Kommission vom 30. September 2005 (ABl. Nr. L 256 vom 1. 10. 2005, S 0032-00400).
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40065543","since":"2005-06-23"} -->
