@@ -13,23 +13,22 @@ language_status: "official"
 # Errichtung von örtlichen Tourismusverbänden
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12004876","since":"1993-07-23"} -->
+<!-- {"label":"§ 1","id":"LBG40007894","since":"2007-07-05","amended_by":"LGBl. Nr. 43/2007"} -->
 
-Gemeinde Ortsklasse
-Badersdorf II
-Rauchwart II
-Andau IV
-Bocksdorf IV
-Burgauberg-Neudauberg IV
-Eberau IV
-Gerersdorf-Sulz IV
-Güttenbach IV
-Kittsee IV
-Markt Allhau IV
-Olbendorf IV
-Ollersdorf IV
-Pöttsching IV
-Rohr im Burgenland IV
-Rudersdorf IV
-Unterkohlstätten IV
-Winden am See IV
+| Gemeinde | Ortsklasse |
+| Rauchwart | II |
+| Andau | IV |
+| Bocksdorf | IV |
+| Burgauberg-Neudauberg | IV |
+| Eberau | IV |
+| Gerersdorf-Sulz | IV |
+| Güttenbach | IV |
+| Kittsee | IV |
+| Markt Allhau | IV |
+| Olbendorf | IV |
+| Ollersdorf | IV |
+| Pöttsching | IV |
+| Rohr im Burgenland | IV |
+| Rudersdorf | IV |
+| Unterkohlstätten | IV |
+| Winden am See | IV |
