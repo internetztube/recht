@@ -12,10 +12,18 @@ language_status: "official"
 
 # Bauarbeitenkoordinationsgesetz
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR40026533","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40088549","since":"2007-07-10","amended_by":"BGBl. I Nr. 42/2007"} -->
 
-Geltungsbereich
+**Artikel I**
+**(Verfassungsbestimmung)**
+Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie in Art. II des Bauarbeitenkoordinationsgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in jenen Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
+
+## Art. 2 § 1
+<!-- {"label":"Art. 2 § 1","id":"NOR40088550","since":"2007-07-10","amended_by":"BGBl. I Nr. 42/2007"} -->
+
+**Artikel II**
+**Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz soll Sicherheit und Gesundheitsschutz der Arbeitnehmer auf Baustellen durch die Koordinierung bei der Vorbereitung und Durchführung von Bauarbeiten gewährleisten.
 (2) Dieses Bundesgesetz gilt für alle Baustellen, auf denen Arbeitnehmer beschäftigt werden.
 (3) Dieses Bundesgesetz gilt nicht für die Beschäftigung von
@@ -23,19 +31,7 @@ Geltungsbereich
 - 2. Arbeitnehmern des Bundes in Dienststellen, auf die das Bundes-Bedienstetenschutzgesetz (B-BSG), BGBl. I Nr. 70/1999, anzuwenden ist;
 - 3. Arbeitnehmern in land- und forstwirtschaftlichen Betrieben im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287.
 (4) Dieses Bundesgesetz gilt nicht für Bohr- und Förderarbeiten in mineralgewinnenden Betrieben, die dem Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, unterliegen.
-(5) Dieses Bundesgesetz gilt unbeschadet der im Bundesgesetz über Sicherheit und Gesundheitsschutz bei der Arbeit (ArbeitnehmerInnenschutzgesetz - ASchG), BGBl. Nr. 450/1994, geregelten Verpflichtungen der Arbeitgeber, für Sicherheit und Gesundheitsschutz der Arbeitnehmer bei der Arbeit zu sorgen.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR40083841","since":"2007-07-01","amended_by":"BGBl. I Nr. 154/2006"} -->
-
-Vorbereitung des Bauprojekts
-§ 4. (1) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 154/2006)
-(2) Der Planungskoordinator hat
-- 1. die Umsetzung der allgemeinen Grundsätze der Gefahrenverhütung gemäß § 7 ASchG bei Entwurf, Ausführungsplanung und Vorbereitung des Bauprojekts zu koordinieren,
-- 2. einen Sicherheits- und Gesundheitsschutzplan gemäß § 7 auszuarbeiten oder ausarbeiten zu lassen,
-- 3. darauf zu achten, daß der Bauherr oder der Projektleiter, wenn ein solcher eingesetzt ist, den Sicherheits- und Gesundheitsschutzplan berücksichtigt,
-- 4. eine Unterlage für spätere Arbeiten gemäß § 8 zusammenzustellen,
-- 5. darauf zu achten, daß der Bauherr oder der Projektleiter, wenn ein solcher eingesetzt ist, die Unterlage gemäß § 8 berücksichtigt.
+(5) Dieses Bundesgesetz gilt unbeschadet der im Bundesgesetz über Sicherheit und Gesundheitsschutz bei der Arbeit (ArbeitnehmerInnenschutzgesetz ASchG), BGBl. Nr. 450/1994, geregelten Verpflichtungen der Arbeitgeber, für Sicherheit und Gesundheitsschutz der Arbeitnehmer bei der Arbeit zu sorgen.
 
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR40026534","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
@@ -62,6 +58,18 @@ Vorbereitung des Bauprojekts
 (4) Die Bestellung des Planungskoordinators hat zu Beginn der Planungsarbeiten zu erfolgen. Die Bestellung des Baustellenkoordinators hat spätestens bei Auftragsvergabe zu erfolgen. Die Bestellung mehrerer Personen zu nacheinander tätigen Planungs- oder Baustellenkoordinatoren ist zulässig. Die Bestellung mehrerer Personen zu nebeneinander tätigen Planungs- oder Baustellenkoordinatoren ist nur zulässig, wenn deren Verantwortungsbereiche räumlich klar voneinander abgegrenzt sind.
 (5) Ist in Katastrophenfällen, bei unaufschiebbaren oder bei kurzfristig zu erledigenden Arbeiten eine rechtzeitige Bestellung gemäß Abs. 4 nicht möglich und müssen die Arbeiten aber fortgesetzt werden, so ist die Bestellung so rasch wie möglich, spätestens jedoch am Tag des Beginns der fortgesetzten Arbeiten, nachzuholen.
 (6) Die Bestellung hat schriftlich zu erfolgen. Sie ist nur wirksam, wenn ihr der Bestellte nachweislich zugestimmt hat.
+
+## Art. 2 § 4
+<!-- {"label":"Art. 2 § 4","id":"NOR40088571","since":"2007-07-10","amended_by":"BGBl. I Nr. 42/2007"} -->
+
+**Vorbereitung des Bauprojekts**
+§ 4. (1) Der Bauherr hat dafür zu sorgen, dass die allgemeinen Grundsätze der Gefahrenverhütung gemäß § 7 ASchG bei Entwurf, Ausführungsplanung und Vorbereitung des Bauprojekts berücksichtigt werden, insbesondere bei der architektonischen, technischen und organisatorischen Planung, bei der Einteilung der Arbeiten, die gleichzeitig oder nacheinander durchgeführt werden, und bei der Abschätzung der voraussichtlichen Dauer für die Durchführung dieser Arbeiten.
+(2) Der Planungskoordinator hat
+- 1. die Umsetzung der allgemeinen Grundsätze der Gefahrenverhütung gemäß § 7 ASchG bei Entwurf, Ausführungsplanung und Vorbereitung des Bauprojekts zu koordinieren,
+- 2. einen Sicherheits- und Gesundheitsschutzplan gemäß § 7 auszuarbeiten oder ausarbeiten zu lassen,
+- 3. darauf zu achten, daß der Bauherr oder der Projektleiter, wenn ein solcher eingesetzt ist, den Sicherheits- und Gesundheitsschutzplan berücksichtigt,
+- 4. eine Unterlage für spätere Arbeiten gemäß § 8 zusammenzustellen,
+- 5. darauf zu achten, daß der Bauherr oder der Projektleiter, wenn ein solcher eingesetzt ist, die Unterlage gemäß § 8 berücksichtigt.
 
 ## Art. 2 § 5
 <!-- {"label":"Art. 2 § 5","id":"NOR40026536","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
