@@ -172,15 +172,15 @@ spätestens bis zum Ablauf des 31. März 2008 durchgeführt oder angelegt werden
 § 12. Diese Verordnung tritt mit 1. April 2007 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40086865","since":"2007-04-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40088841","since":"2007-07-11","amended_by":"BGBl. II Nr. 163/2007"} -->
 
-Anhang 1
-Produkte, für die besondere Sicherheitsvorkehrungen zu treffen sind
+**Anhang 1**
+**Produkte, für die besondere Sicherheitsvorkehrungen zu treffen sind**
 - 1. aktive nicht implantierbare Medizinprodukte/Systeme zur/zum
   - a) Erzeugung und Anwendung elektrischer Energie zur unmittelbaren Beeinflussung der Funktion von Nerven und/oder Muskeln einschließlich Defibrillatoren,
   - b) Anwendung am zentralen Herz-/Kreislaufsystem,
   - c) Erzeugung und Anwendung jeglicher Energie zur unmittelbaren Koagulation, Gewebezerstörung oder Abtragung, Zertrümmerung von Ablagerungen in Organen oder im Blutkreislauf,
-  - d) unmittelbaren Einbringung von Substanzen und Flüssigkeiten (auch aufbereitete oder speziell behandelte körpereigene sein, deren Einbringen mit einer Entnahmefunktion direkt gekoppelt ist) in den Blutkreislauf unter potentiellem Druckaufbau. Substanzen und Flüssigkeiten können
+  - d) unmittelbaren Einbringung von Substanzen und Flüssigkeiten (auch aufbereitete oder speziell behandelte körpereigene, deren Einbringen mit einer Entnahmefunktion direkt gekoppelt ist) in den Blutkreislauf unter potentiellem Druckaufbau,
   - e) maschinellen Beatmung mit oder ohne Anästhesie,
   - f) Diagnose mit bildgebenden Verfahren nach dem Prinzip der Magnetresonanz mit supraleitenden Spulen,
   - g) Therapie mittels Hypothermie,
@@ -190,34 +190,29 @@ Produkte, für die besondere Sicherheitsvorkehrungen zu treffen sind
 - 4. Druckkammern
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40086866","since":"2007-04-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40088842","since":"2007-07-11","amended_by":"BGBl. II Nr. 163/2007"} -->
 
-Anhang 2
-Medizinprodukte, die messtechnischen Kontrollen unterliegen
-Nach-
-prüffrist
-in Jahren
-1. Medizinprodukte zur akustischen Bestimmung der 1
-Hörfähigkeit (zB Ton- und Sprachaudiometer)
-2. Medizinprodukte zur Bestimmung der Körpertemperatur:
-a) Elektrothermometer 2
-b) Medizinprodukte mit austauschbaren Temperaturfühlern 2
-c) Infrarot-Strahlungsthermometer 1
-3. Medizinprodukte zur Druckmessung:
-a) Medizinprodukte zur nichtinvasiven Blutdruckmessung 2
-b) Medizinprodukte zur Bestimmung des Augeninnendrucks 2
-(Augentonometer)
-4. Diagnostische Tretkurbelergometer für 2
-Belastungsuntersuchungen an der Patientin/am
-Patienten
-- 5. Therapie- und Diagnostikdosimeter
-- 6. medizinische Personenwaagen (Waagen für Heilzwecke)
+**Anhang 2**
+**Medizinprodukte, die messtechnischen Kontrollen unterliegen**
+| Nachprüffrist in Jahren |
+| 1. Medizinprodukte zur akustischen Bestimmung der Hörfähigkeit (zB Ton- und Sprachaudiometer) | 1 |
+| 2. Medizinprodukte zur Bestimmung der Körpertemperatur: |
+| a) Elektrothermometer | 2 |
+| b) Medizinprodukte mit austauschbaren Temperaturfühlern | 2 |
+| c) Infrarot-Strahlungsthermometer | 1 |
+| 3. Medizinprodukte zur Druckmessung: |
+| a) Medizinprodukte zur nichtinvasiven Blutdruckmessung | 2 |
+| b) Medizinprodukte zur Bestimmung des Augeninnendrucks (Augentonometer) | 2 |
+| 4. Diagnostische Tretkurbelergometer für Belastungsuntersuchungen an der Patientin/am Patienten | 2 |
+| 5. Therapie- und Diagnostikdosimeter | gemäß Maß- und Eichgesetz |
+| 6. medizinische Personenwaagen (Waagen für Heilzwecke) | gemäß Maß- und Eichgesetz |
+Die Nachprüffrist bei Medizinprodukten der Z 5 und 6 bestimmt sich nach dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 137/2004 und BGBl. I Nr. 6/2007.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40086867","since":"2007-04-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40088843","since":"2007-07-11","amended_by":"BGBl. II Nr. 163/2007"} -->
 
-Anhang 3
-Eignung für wiederkehrende sicherheitstechnische Prüfungen Anforderungen an die Prüferin/den Prüfer und Prüfstellen:
+**Anhang 3**
+**Eignung für wiederkehrende sicherheitstechnische Prüfungen Anforderungen an die Prüferin/den Prüfer und Prüfstellen:**
 - 1. Ausbildung und Sachkenntnis der Prüferin/des Prüfers:
   - a) Abschluss einer einschlägigen technischen Fachausbildung
   - b) Kenntnis der Funktionsweise und des besonderen Gefährdungspotentials der zu prüfenden Geräte
@@ -226,21 +221,21 @@ Eignung für wiederkehrende sicherheitstechnische Prüfungen Anforderungen an di
   - e) ausreichende Prüfpraxis im Bereich Medizintechnik
 - 2. Erforderliche Mess- und Prüfmittel für die Durchführung der Prüfungen
 - 3. Zuverlässigkeit
-- 4. Organisatorische Voraussetzungen für die Planung, Durchführung und Auswertung von Prüfungen sowie eine einschlägige Gewerbeberechtigung
+- 4. Organisatorische Voraussetzungen für die Planung, Durchführung und Auswertung von Prüfungen sowie gegebenenfalls eine einschlägige Gewerbeberechtigung
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40086868","since":"2007-04-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40088844","since":"2007-07-11","amended_by":"BGBl. II Nr. 163/2007"} -->
 
-Anhang 4
-Eignung für messtechnische Kontrollen
-Anforderungen an die Prüferin/den Prüfer und Stellen:
+**Anhang 4**
+**Eignung für messtechnische Kontrollen**
+**Anforderungen an die Prüferin/den Prüfer und Stellen:**
 - 1. Ausbildung und Sachkenntnis der Prüferin/des Prüfers:
   - a) Abschluss einer einschlägigen technischen Fachausbildung,
   - b) laufende Fort- und Weiterbildung
   - c) Kenntnis der für die messtechnischen Kontrollen relevanten Gesetze, Verordnungen und Normen
 - 2. Erforderliche Mess- und Prüfmittel für die Durchführung der Prüfungen (Eignung, Rückführbarkeit auf nationale oder internationale Normale, Angabe der Besitzverhältnisse; Wartung, Rekalibrierung):
 - 3. Zuverlässigkeit
-- 4. Organisatorische Voraussetzungen für Planung, Durchführung und Auswertung von Kalibrierungen und Prüfungen sowie eine einschlägige Gewerbeberechtigung
+- 4. Organisatorische Voraussetzungen für die Planung, Durchführung und Auswertung von Kalibrierungen und Prüfungen sowie gegebenenfalls eine einschlägige Gewerbeberechtigung
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40086869","since":"2007-04-01"} -->
