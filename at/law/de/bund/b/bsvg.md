@@ -4913,7 +4913,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 § 293. § 136 Abs. 2 bis 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2004 tritt mit 1. Juli 2004 in Kraft und ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 eingetreten sind.
 
 ## § 294
-<!-- {"label":"§ 294","id":"NOR40056561","since":"2004-10-07","amended_by":"BGBl. I Nr. 119/2004"} -->
+<!-- {"label":"§ 294","id":"NOR40088833","since":"2007-07-12","amended_by":"BGBl. I Nr. 49/2007"} -->
 
 **Schlussbestimmungen zu Art. 3 des Sozialrechts-Änderungsgesetzes 2004, BGBl. I Nr. 105**
 § 294. (1) Es treten in Kraft:
@@ -4921,7 +4921,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 2. mit 1. Oktober 2004 § 24 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004;
 - 3. mit 1. Jänner 2005 die §§ 20a, 20b, 23 Abs. 10 lit. a, 30 Abs. 1 sowie 204 Abs. 6 und die Z 3.2 und 5 in der Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004.
 (2) § 280 Abs. 5 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
-(3) Die §§ 20a, 20b, 23 Abs. 10 lit. a, 30 Abs. 1 sowie die Z 3.2 und 5 in der Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004 sind erstmals für das Beitragsjahr 2004 anzuwenden.
+(3) Die §§ 20a, 20b, 23 Abs. 10 lit. a, 30 Abs. 1 sowie die Z 5 in der Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004 sind erstmals für das Beitragsjahr 2004 anzuwenden.
 (4) Personen, die nach den §§ 262 Abs. 3 und 277 Abs. 5 am 30. September 2004 von der Krankenversicherung ausgenommen sind, bleiben ab 1. Oktober 2004 nur dann weiterhin ausgenommen, sofern die für den Betrieb maßgebliche Beitragsgrundlage den Betrag von 1 015 € nicht übersteigt. Hiebei ist für die Beurteilung der die Pflichtversicherung auslösenden Bewirtschaftungsverhältnisse jener Sachverhalt maßgeblich, der am 30. Mai 2004 bestanden hat.
 
 ## § 295
