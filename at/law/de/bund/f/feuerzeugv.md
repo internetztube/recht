@@ -66,11 +66,11 @@ Beschränkungen des In-Verkehr-Bringens, Nachweispflichten
 - (b) Prüfstellen, deren Prüfberichte über Kindersicherungstests von einem der Länder, in denen Kindersicherungsanforderungen gelten, die mit den durch diese Verordnung festgelegten Anforderungen gleichwertig sind, anerkannt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40082347","since":"2007-03-11"} -->
+<!-- {"label":"§ 6","id":"NOR40088897","since":"2007-07-18","amended_by":"BGBl. II Nr. 174/2007"} -->
 
-In-Kraft-Treten und Schlussbestimmungen
+**In-Kraft-Treten und Schlussbestimmungen**
 § 6. (1) Diese Verordnung tritt mit 11. März 2007 in Kraft.
-(2) Auf Feuerzeuge, die nachweislich vor dem 11. März 2007 erstmalig in einem Mitgliedstaat der Europäischen Union in Verkehr gebracht wurden, finden die Bestimmungen dieser Verordnung keine Anwendung.
+(2) § 1 Z 4 lit. c, § 2 und § 7 treten in der Fassung der Verordnung BGBl. II Nr. 174/2007 mit 11. März 2008 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40082349","since":"2007-03-11"} -->
