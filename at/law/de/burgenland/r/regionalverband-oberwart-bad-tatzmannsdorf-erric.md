@@ -17,3 +17,29 @@ language_status: "official"
 
 **§ 1**
 In der Region Oberwart wird im Interesse der Förderung des Tourismus der Regionalverband Oberwart-Bad Tatzmannsdorf errichtet.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40007913","since":"2007-07-19","amended_by":"LGBl. Nr. 47/2007"} -->
+
+**§ 2**
+Diesem Regionalverband gehören die örtlichen Tourismusverbände der folgenden Gemeinden an:
+Bad Tatzmannsdorf
+Bernstein
+Deutsch Schützen - Eisenberg
+Grafenschachen
+Großpetersdorf
+Hannersdorf
+Kohfidisch
+Loipersdorf - Kitzladen
+Mariasdorf
+Markt Allhau
+Markt Neuhodis
+Neustift an der Lafnitz
+Oberschützen
+Oberwart
+Pinkafeld
+Rechnitz
+Stadtschlaining
+Unterkohlstätten
+Unterwart
+Wolfau
