@@ -103,16 +103,17 @@ language_status: "official"
 (2) Nach der Bestellung eines Bewerbers zu einem Vorstandsmitglied hat der Verwaltungsrat alle Bewerber, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40022989","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40089450","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-Verwaltungsrat
+**Verwaltungsrat**
 § 11. (1) Mitglieder des Verwaltungsrats sind:
-- 1. vier Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, darunter der Vorsitzende,
-- 2. vier Vertreter der Bundesarbeitskammer, darunter der erste Stellvertreter des Vorsitzenden,
-- 3. vier Vertreter der Wirtschaftskammer Österreich, darunter der zweite Stellvertreter des Vorsitzenden und
-- 4. vier Vertreter des Österreichischen Gewerkschaftsbunds, darunter der dritte Stellvertreter des Vorsitzenden.
+- 1. drei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs (Landwirtschaftskammer Österreich – LKÖ), darunter der Vorsitzende,
+- 2. drei Vertreter der Bundesarbeitskammer, darunter der erste Stellvertreter des Vorsitzenden,
+- 3. drei Vertreter der Wirtschaftskammer Österreich, darunter der zweite Stellvertreter des Vorsitzenden und
+- 4. drei Vertreter des Österreichischen Gewerkschaftsbunds, darunter der dritte Stellvertreter des Vorsitzenden.
 (2) An den Sitzungen des Verwaltungsrats nehmen die Mitglieder des Vorstands mit beratender Stimme teil.
 (3) Die in Abs. 1 genannten Mitglieder werden vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Vorschlag der jeweils entsendungsberechtigten Stelle bestellt. Ist ein vorgeschlagenes Mitglied nicht zum Nationalrat wählbar, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Bescheid dessen Bestellung abzulehnen. In diesem Verfahren ist jene entsendungsberechtigte Stelle Partei, die diese Person namhaft gemacht hat.
+(3a) Für die mit Wirksamkeit vom 1. August 2007 geänderte Zusammensetzung des Verwaltungsrats haben die gemäß Abs. 1 entsendenden Stellen bis 8. August 2007 die aus dem Verwaltungsrat ausscheidenden Mitglieder bekannt zu geben.
 (4) Vor Aufnahme ihrer Tätigkeit sind die Mitglieder vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft anzugeloben. Mit ihrer Angelobung erlangen die Mitglieder die Stellung, für die sie namhaft gemacht worden sind.
 (5) Die Mitgliedschaft erlischt,
 - 1. wenn jene Stelle, die das Mitglied namhaft gemacht hat, die Namhaftmachung widerruft,
@@ -661,7 +662,7 @@ zu bestrafen.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40023017","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40089471","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
@@ -677,7 +678,11 @@ zu bestrafen.
 - 10. (Verfassungsbestimmung) hinsichtlich des § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/1997 mit Ablauf des Tages der Kundmachung,
 - 11. hinsichtlich der §§ 19, 19a und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/1997 mit 1. Jänner 1998, wobei die §§ 19a und 20 erstmalig auf den für das Finanzjahr 1998 zu erstellenden Finanzplan, der § 19 jedoch erstmalig auf den für das Finanzjahr 1999 zu erstellenden Finanzplan anzuwenden sind,
 - 12. hinsichtlich der §§ 5 Abs. 9, 12 Z 14, 18 Abs. 1, 19b, 21, 22 Abs. 5, 25, 26, 27, 28b, 29 Abs. 4, 34 Abs. 3 sowie 40 Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/1997 mit Ablauf des Tages der Kundmachung,
-- 13. hinsichtlich der §§ 21d Abs. 2 und 3, 21f Abs. 3, 21l Abs. 1 und § 42a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 mit 1. Jänner 2002
+- 13. hinsichtlich der §§ 21d Abs. 2 und 3, 21f Abs. 3, 21l Abs. 1 und § 42a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 mit 1. Jänner 2002,
+- 14. (Verfassungsbestimmung) hinsichtlich des § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 mit 1. Juli 2007,
+- 15. hinsichtlich des § 4 Abs. 1, des § 12 Z 7 bis 11, des Entfalls von § 12 Z 14, des Entfalls der §§ 15 und 16, des § 17 Abs. 7, des § 18 Abs. 1, des § 19 Abs. 2, 4 und 5, des Entfalls von § 19a, des § 19b, des § 20 Abs. 1 und 4, des § 21a, des § 21b Z 3, 8 und 16, des § 21c Abs. 1 Z 9, des § 21d Abs. 1, 1a, 2 und 4, des § 21e Abs. 1 Z 3, 6 und 9, des § 21g Abs. 1 und 3, des § 21l Abs. 2a, des § 25 Abs. 1, des § 29 Abs. 3 und 4, des § 31 Abs. 1 und 3, des § 39a und des § 40 Abs. 3 und 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 mit 1. Juli 2007,
+- 16. hinsichtlich des § 11 Abs. 1 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 mit 1. August 2007,
+- 17. hinsichtlich des § 21d Abs. 3 und des § 22 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 mit 1. Jänner 2008
 in Kraft.
 (2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
 (3) Verordnungen gemäß § 21d können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. November 1994 in Kraft.
