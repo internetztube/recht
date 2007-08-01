@@ -1858,13 +1858,12 @@ bei besonders erschwerenden Umständen
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40066792","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 166d","id":"NOR40089121","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
 § 166d. (1) § 87 ist auf Richter, die in den in der linken Spalte der folgenden Tabelle angegebenen Zeiträumen geboren sind, mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter sein in der rechten Spalte der Tabelle angeführtes Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist:
-bis einschließlich 30. Juni 1950 60.
-1. Juli 1950 bis 31. Dezember 1950 60,5.
+bis einschließlich 31. Dezember 1950 60.
 1. Jänner 1951 bis 31. Dezember 1951 61.
 1. Jänner 1952 bis 31. Dezember 1952 62.
 1. Jänner 1953 bis 31. Dezember 1953 63.
@@ -1873,7 +1872,7 @@ bis einschließlich 30. Juni 1950 60.
 - 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
-- 4. Zeiten der Kindererziehung im Sinne der §§ 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
+- 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
 - 5. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
 (3) Der Richter des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
 (4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach
@@ -2122,7 +2121,7 @@ in der Gehaltsstufe 16 .......................... 51,2 €.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40085807","since":"2006-12-28","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 173","id":"NOR40089122","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2144,9 +2143,11 @@ in der Gehaltsstufe 16 .......................... 51,2 €.
 (5) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2, § 75b samt Überschrift und § 76 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
 (6) Es treten in Kraft:
 - 1. § 171 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Jänner 1993,
-- 2. § 66 Abs. 2 in der Fassung des Art. VII Z 2 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 Z 4 in der Fassung des Art. VII Z 4 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 7 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 in der Fassung des Art. VII Z 11 des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Jänner 1993,
+- 2. § 66 Abs. 2 in der Fassung des Art. VII Z 2 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 Z 4 in der Fassung des Art. VII
+Z 4 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 7 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 in der Fassung des Art. VII Z 11 des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Jänner 1993,
 - 3. § 65a samt Überschrift, § 68a Abs. 3 und § 68e samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Juli 1993,
-- 4. § 66 Abs. 2 in der Fassung des Art. VII Z 3 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 in der Fassung des Art. VII Z 5 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 8 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 und 5 in der Fassung des Art. VII Z 12 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
+- 4. § 66 Abs. 2 in der Fassung des Art. VII Z 3 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 in der Fassung des Art. VII Z 5
+des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 8 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 und 5 in der Fassung des Art. VII Z 12 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
 (7) § 65a, § 66 Abs. 2, § 67 Abs. 1 und § 68d Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
 (8) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, in Kraft:
 - 1. § 68a Abs. 4 Z 2 lit. a mit 1. Jänner 1994,
@@ -2221,11 +2222,16 @@ mit 1. Jänner 2002.
 - 2. § 9a Abs. 8, § 72 Abs. 7, § 76c Abs. 3 und § 76d Abs. 1 Z 2 mit 1. Juli 2005.
 (39) § 65a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2005 tritt mit 1. November 2005 in Kraft.
 (40) § 63 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2006 tritt mit 1. Juli 2006 in Kraft.
-(41) § 64 samt Überschrift, § 66 Abs. 1, § 67, § 68, § 75e Abs. 1 und 3, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. Jänner 2006 in Kraft. Gleichzeitig tritt § 64a samt Überschrift außer Kraft. § 75e Abs. 3 in der Fassung des Bundesgesetzes BGBl. I 165/2005 gilt für eine Betreuung von schwersterkrankten Kindern, die nach dem 31. Dezember 2005 gewährt wird. Richterinnen und Richtern ist auf ihr Ansuchen bei einer Betreuung von schwersterkrankten Kindern, die vor dem 1. Jänner 2006 gewährt wurde, eine Verlängerung der Maßnahme auf insgesamt höchstens neun Monate zu gewähren.
+(41) § 64 samt Überschrift, § 66 Abs. 1, § 67, § 68, § 75e Abs. 1 und 3, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. Jänner 2006 in Kraft. Gleichzeitig tritt § 64a samt Überschrift außer Kraft. § 75e Abs. 3 in der Fassung des Bundesgesetzes BGBl. I 165/2005 gilt für eine Betreuung von schwersterkrankten Kindern, die
+nach dem 31. Dezember 2005 gewährt wird. Richterinnen und Richtern ist auf ihr Ansuchen bei einer Betreuung von schwersterkrankten Kindern, die vor dem 1. Jänner 2006 gewährt wurde, eine Verlängerung
+der Maßnahme auf insgesamt höchstens neun Monate zu gewähren.
 (42) § 89a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2006 tritt mit 1. Jänner 2007 in Kraft.
 (Anm.: Abs. 43 wurde nicht vergeben)
 (44) § 75e Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2006 tritt mit 1. Juli 2006 in Kraft.
 (45) § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2006 treten mit 1. Jänner 2007 in Kraft.
+(46) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
+- 1. § 63 Abs. 7, § 75c Abs. 1 Z 1 und 2 und § 75c Abs. 4 Z 2 mit 1. Juli 2007 und
+- 2. § 32 Abs. 7 und § 49 Abs. 8 und 9 mit 1. Jänner 2008.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
