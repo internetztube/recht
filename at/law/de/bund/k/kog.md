@@ -21,7 +21,7 @@ language_status: "official"
 (2) Zur Kontrolle der Verwaltung in Angelegenheiten der Rundfunkregulierung und zur Rechtsaufsicht über den Österreichischen Rundfunk wird der Bundeskommunikationssenat eingerichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40087239","since":"2007-04-26","amended_by":"BGBl. I Nr. 15/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40089236","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -32,9 +32,9 @@ language_status: "official"
 - 5. sonstige Verfahren gemäß § 120 TKG 2003,
 - 6. Wahrnehmung der Rechtsaufsicht über private Rundfunkveranstalter sowie Verwaltungsstrafverfahren nach den Bestimmungen des PrR-G und des PrTV-G sowie nach dem ZuKG,
 - 7. Beobachtung
-  - a) der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der auf die Regelungen des 3. Abschnitts bezugnehmenden Bestimmungen des 4. Abschnittes des ORF-Gesetzes durch den ORF und seine Tochtergesellschaften (§ 9 Abs. 4 ORF G),
+  - a) der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-Gesetz durch den ORF und seine Tochtergesellschaften,
   - b) der Einhaltung der Bestimmungen der §§ 34 bis 46 des PrTV-G sowie der §§ 19 und 20 des PrR-G durch private Rundfunkveranstalter.
-Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern Auswertungen von Sendungen, die Werbung beinhalten, durchzuführen. Zugleich hat die KommAustria jene Ergebnisse, bei denen sie eine Verletzung der in lit. a oder lit. b genannten Bestimmungen vermutet, dem ORF (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht einer Verletzung dieser Bestimmungen diese im Falle des ORF (seiner Tochtergesellschaft) beim Bundeskommunikationssenat anzuzeigen (§ 11a), im Falle eines privaten Rundfunkveranstalters die Verletzung von Amts wegen weiter zu verfolgen,
+Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern Auswertungen von Sendungen, die Werbung beinhalten, durchzuführen und binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung, jene Ergebnisse, bei denen sie eine Verletzung der in lit. a oder lit. b genannten Bestimmungen vermutet, dem ORF (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht einer Verletzung dieser Bestimmungen diese im Falle des ORF (seiner Tochtergesellschaft) beim Bundeskommunikationssenat anzuzeigen (§ 11a), im Falle eines privaten Rundfunkveranstalters die Verletzung von Amts wegen weiter zu verfolgen,
 - 8. Verfahren nach dem KartellG und dem WettbewerbsG, soweit der KommAustria die Stellung einer Amtspartei zukommt.
 (2) Durch die gemäß Abs. 1 wahrzunehmenden Aufgaben der KommAustria sollen folgende Ziele erreicht werden:
 - 1. die Förderung des Marktzutritts neuer Anbieter;
@@ -277,12 +277,12 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 (5) Sitz des Bundeskommunikationssenats ist Wien.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40063565","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 11a","id":"NOR40089237","since":"2007-08-01"} -->
 
 **Anzeige beim Bundeskommunikationssenat**
-§ 11a. (1) Der Bundeskommunikationssenat hat über Anzeige der KommAustria über Verletzungen der Bestimmungen der §§ 13 bis 17 sowie der § 9 Abs. 4 und § 18 ORF-Gesetz, soweit sich diese beiden Regelungen auf einzelne Bestimmungen der §§ 13 bis 17 ORF-Gesetz beziehen, zu entscheiden. Dazu kann er die KommAustria anhören.
+§ 11a. (1) Der Bundeskommunikationssenat hat über Anzeige der KommAustria über Verletzungen der Bestimmungen der §§ 13 bis 17 ORF-Gesetz sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-Gesetz zu entscheiden. Dazu kann er die KommAustria anhören.
 (2) § 36 Abs. 5 und 10 ORF-Gesetz sind mit der Maßgabe anzuwenden, dass die Aufzeichnungen der KommAustria auf Anforderung zur Verfügung zu stellen sind.
-(3) Im Fall der Erstattung einer Anzeige ist diese von der KommAustria innerhalb von vier Wochen gerechnet vom Zeitpunkt der Veröffentlichung (§ 2 Abs. 1 Z 7) einzubringen.
+(3) Im Fall der Erstattung einer Anzeige ist diese von der KommAustria innerhalb von vier Wochen gerechnet vom Zeitpunkt der Zustellung der Ergebnisse zur Stellungnahme (§ 2 Abs. 1 Z 7) einzubringen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40017149","since":"2001-04-01"} -->
@@ -333,7 +333,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 16a. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40073978","since":"2006-01-14","amended_by":"BGBl. I Nr. 9/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40089238","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -352,6 +352,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
   - e) Abs. 14 zur Gänze
 entfallen.
 (8) Die §§ 3, 5a Abs. 1, 7 Abs. 1, 10a, 11 Abs. 1 und 4 sowie § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2006 treten mit 1. Juli 2006 in Kraft.
+(9) §§ 2 und 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2007 treten mit 1. August 2007 in Kraft.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40063570","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
