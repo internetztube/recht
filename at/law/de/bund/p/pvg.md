@@ -558,17 +558,17 @@ sind für jene Organe der Personalvertretung wahlberechtigt, für die sie im Fal
 im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwendung. Dies gilt nicht für den Personalvertreter, der in ein bei einer österreichischen Dienststelle im Ausland errichtetes Personalvertretungsorgan gewählt wurde, für die Dauer der Verwendung bei dieser Dienststelle.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40010261","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 39","id":"NOR40089079","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **ABSCHNITT IV**
 **Aufsicht über die Personalvertretung**
 **Personalvertretungs-Aufsichtsbehörde**
-§ 39. (1) Beim Bundesministerium für öffentliche Leistung und Sport ist die Personalvertretungs-Aufsichtskommission (in der Folge „Kommission“ genannt) zu errichten.
+§ 39. (1) Beim Bundeskanzleramt ist die Personalvertretungs-Aufsichtskommission (in der Folge „Kommission“ genannt) zu errichten.
 (2) Die Kommission hat aus drei Richtern, einem Bundesbediensteten als Vertreter des Dienstgebers und einem Bundesbediensteten als Vertreter der Dienstnehmer zu bestehen. Der Vorsitzende, dessen Stellvertreter und die weiteren Mitglieder der Kommission sind vom Bundespräsidenten auf Vorschlag der Bundesregierung mit Wirkung vom 1. Jänner eines Kalenderjahres für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied sind zwei Ersatzmitglieder zu bestellen, die in der Reihenfolge, in der sie bestellt werden, das Mitglied im Verhinderungsfalle vertreten. Auf die Ersatzmitglieder finden die für die Kommissionsmitglieder geltenden Bestimmungen sinngemäß Anwendung. Der Vorsitzende und dessen Stellvertreter müssen Richter sein. Eine neuerliche Bestellung ist zulässig.
 (3) (Verfassungsbestimmung) Ein Mitglied und zwei Ersatzmitglieder sind auf Vorschlag des Präsidenten des Nationalrates mit Wirkung vom 1. Jänner eines Kalenderjahres für die Dauer von fünf Jahren zu bestellen.
 (Anm.: Abs. 4 aufgehoben gemäß der Kundmachung BGBl. Nr. 550/1977)
-(5) Macht die Gewerkschaft Öffentlicher Dienst innerhalb von vier Wochen nach Aufforderung durch den Bundesminister für öffentliche Leistung und Sport den Dienstnehmervertreter nicht namhaft, so obliegt die Namhaftmachung dem Bundesminister für öffentliche Leistung und Sport.
-(6) Wird die Kommission in einer Angelegenheit tätig, die die Personalvertretung beim Parlament betrifft, so hat in der Kommission an die Stelle des vom Bundesminister für öffentliche Leistung und Sport namhaft gemachten Vertreters der Dienstgeber der vom Präsidenten des Nationalrates namhaft gemachte Vertreter der Dienstgeber zu treten.
+(5) Macht die Gewerkschaft Öffentlicher Dienst innerhalb von vier Wochen nach Aufforderung durch den Bundeskanzler den Dienstnehmervertreter nicht namhaft, so obliegt die Namhaftmachung dem Bundeskanzler.
+(6) Wird die Kommission in einer Angelegenheit tätig, die die Personalvertretung beim Parlament betrifft, so hat in der Kommission an die Stelle des vom Bundeskanzler namhaft gemachten Vertreters der Dienstgeber der vom Präsidenten des Nationalrates namhaft gemachte Vertreter der Dienstgeber zu treten.
 (7) Die Mitglieder der Kommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 40
@@ -609,16 +609,16 @@ im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwe
 (2) Die Kommission faßt ihre Beschlüsse mit Stimmenmehrheit. Eine Stimmenthaltung ist unzulässig.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR40010262","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 41b","id":"NOR40089080","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Kanzleigeschäfte
-§ 41b. Die Kanzleigeschäfte der Kommission sind vom Bundesministerium für öffentliche Leistung und Sport zu führen.
+**Kanzleigeschäfte**
+§ 41b. Die Kanzleigeschäfte der Kommission sind vom Bundeskanzleramt zu führen.
 
 ## § 41c
-<!-- {"label":"§ 41c","id":"NOR40010270","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 41c","id":"NOR40089081","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Vergütung
-§ 41c. Die Mitglieder der Kommission haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die vom Bundesminister für öffentliche Leistung und Sport festzusetzen ist.
+**Vergütung**
+§ 41c. Die Mitglieder der Kommission haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die vom Bundeskanzler festzusetzen ist.
 
 ## § 41d
 <!-- {"label":"§ 41d","id":"NOR12105648","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -688,10 +688,11 @@ Schlußbestimmungen
 § 44a. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40078643","since":"2006-06-27","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 45","id":"NOR40089083","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Inkrafttreten**
-§ 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
+§ 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des
+Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
 (2) § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 523/1994 tritt mit 1. Oktober 1994 in Kraft.
 (3) Die §§ 11 Abs. 1 und 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 (4) § 15 Abs. 5 und 5a und § 37 in der Fassung des Bundesgesetzes BGBl. Nr. 389/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -699,7 +700,9 @@ Schlußbestimmungen
 (6) § 11 Abs. 1 Z 1 und 1a in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (7) § 37a Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (8) § 9 Abs. 3 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
-(9) § 8 Abs. 1, 3 und 4, § 11 Abs. 1 und 3, § 13 Abs. 1 und 4, § 15 Abs. 2, § 16 Abs. 4, § 20 Abs. 1 und 3, § 27 Abs. 5, § 30 Abs. 1 und § 46 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/ 1995 treten mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag in Kraft.
+(9) § 8 Abs. 1, 3 und 4, § 11 Abs. 1 und 3, § 13 Abs. 1 und 4, § 15 Abs. 2, § 16 Abs. 4, § 20 Abs. 1 und 3, § 27 Abs. 5, § 30 Abs. 1
+und § 46 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr.
+522/ 1995 treten mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag in Kraft.
 (10) § 13 Abs. 1 Z 5 bis 7 und § 46 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 (11) In der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten in Kraft:
 - 1. § 1 Abs. 2 mit 1. Mai 1996,
@@ -719,7 +722,8 @@ Schlußbestimmungen
 - 2. die Aufhebung des § 46 samt Überschrift und der Entfall des § 11 Abs. 1 Z 1a mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung.
 (19) § 35 Abs. 4 Z 1, § 36 Abs. 1, § 39 Abs. 1, 5 und 6, § 41b, § 41c und § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 (21) § 13 Abs. 1 Z 5 und § 36a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten mit 30. September 2001 in Kraft.
-(22) § 11 Abs. 1 Z 4 und § 13 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. September 2004 in Kraft. Bis 31. Dezember 2004 hat die Aufgaben der Personalvertretung gegenüber den Präsidenten der Oberlandesgerichte, soweit diese als nachgeordnete Dienstbehörden für die Bediensteten des Planstellenbereiches Justizanstalten tätig werden, wahrzunehmen:
+(22) § 11 Abs. 1 Z 4 und § 13 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. September 2004 in Kraft. Bis 31. Dezember 2004 hat die Aufgaben der Personalvertretung
+gegenüber den Präsidenten der Oberlandesgerichte, soweit diese als nachgeordnete Dienstbehörden für die Bediensteten des Planstellenbereiches Justizanstalten tätig werden, wahrzunehmen:
 - 1. für die Bediensteten des Sozialen Dienstes und der Wiener Jugendgerichtshilfe der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachausschuss,
 - 2. hinsichtlich der nicht von lit. a erfassten Bediensteten der Justizanstalten der nach § 13 Abs. 1 Z 2 lit. c in der bisherigen Fassung eingerichtete Zentralausschuss.
 Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachausschuss hat gegenüber dem Bundesministerium für Justiz ab 1. Jänner 2002 nur mehr die Personalvertretungsaufgaben für die Beamten der Bewährungshilfe wahrzunehmen.
@@ -733,7 +737,13 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 (26) § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. Jänner 2005 in Kraft.
 (27) § 4 Abs. 2, § 11 Abs. 1 Z 1 bis 4, § 13 Abs. 1 Z 1 und Abschnitt Va samt Überschriften und den §§ 42a und 42b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten mit 1. Juli 2005 in Kraft.
 (28) § 11 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Juli 2005 in Kraft.
-(29) § 11 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2006 tritt mit 1. Jänner 2007 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden. Die im Zeitpunkt der Kundmachung dieses Bundesgesetzes eingerichteten Fachausschüsse bei den Oberlandesgerichten für die Bediensteten des Exekutivdienstes der Justizanstalten gelten bis zum Ablauf der gesetzlichen Tätigkeitsdauer als bei der Vollzugsdirektion eingerichtet und haben die Aufgaben der Personalvertretung dieser gegenüber soweit wahrzunehmen, als diese als nachgeordnete Dienstbehörde für die Bediensteten des Exekutivdienstes des Planstellenbereiches Justizanstalten tätig wird. Gleiches gilt sinngemäß auch für allfällige gemäß § 4 für den gesamten Zuständigkeitsbereich einer nachgeordneten Dienstbehörde gebildete einzige gemeinsame Dienststellenausschüsse nach § 11 Abs. 1 Z 4 lit. c.
+(29) § 11 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2006 tritt mit 1. Jänner 2007 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden. Die im Zeitpunkt der Kundmachung dieses Bundesgesetzes eingerichteten Fachausschüsse bei den Oberlandesgerichten für die Bediensteten des Exekutivdienstes der Justizanstalten gelten bis zum Ablauf der gesetzlichen Tätigkeitsdauer als bei der Vollzugsdirektion eingerichtet und haben
+die Aufgaben der Personalvertretung dieser gegenüber soweit wahrzunehmen, als diese als nachgeordnete Dienstbehörde für die Bediensteten des Exekutivdienstes des Planstellenbereiches Justizanstalten tätig wird. Gleiches gilt sinngemäß auch für allfällige gemäß § 4 für den gesamten Zuständigkeitsbereich einer nachgeordneten Dienstbehörde gebildete einzige gemeinsame Dienststellenausschüsse nach § 11 Abs. 1 Z 4 lit. c.
+(30) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
+- 1. § 11 Abs. 1 Z 10 und 11 mit 1. Jänner 2007,
+- 2. § 11 Abs. 1 Z 6 mit 1. März 2007,
+- 3. § 9 Abs. 3 und § 14 Abs. 3 mit 1. Juli 2007 und
+- 4. § 1 Abs. 2 Z 4, § 11 Abs. 1 Z 5, § 13 Abs. 1 Z 3 und 4, § 35 Abs. 1, 3 und 4 und § 42c samt Überschrift mit 1. Oktober 2007.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
