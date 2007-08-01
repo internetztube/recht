@@ -97,12 +97,13 @@ language_status: "official"
 § 11. Wer entgegen den Bestimmungen dieses Bundesgesetzes seine Verkaufsstelle nicht geschlossen hält, Waren verkauft, Bestellungen entgegennimmt oder die für seine Verkaufsstelle geltenden Ladenöffnungszeiten nicht kundmacht, ist nach den Bestimmungen der Gewerbeordnung 1994 zu bestrafen. Übertretungen von Verordnungen nach § 5 Abs. 3 sind nach den Bestimmungen des § 27 des Arbeitsruhegesetzes zu bestrafen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40042369","since":"2003-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR40090397","since":"2007-08-01","amended_by":"BGBl. I Nr. 62/2007"} -->
 
 **Geschlechtergerechter Sprachgebrauch, Außer-Kraft-Treten des Öffnungszeitengesetzes 1991, Übergangsbestimmung**
 § 12. (1) Alle personenbezogenen Bezeichnungen sind in der Form zu verwenden, die das Geschlecht des Trägers zum Ausdruck bringt.
 (2) Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Öffnungszeitengesetz 1991, BGBl. Nr. 50/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 4/1997 außer Kraft.
 (3) Die nach dem Öffnungszeitengesetz 1991 erlassenen Verordnungen, die ein Offenhalten der Verkaufsstellen über die Regelung des § 4 Abs. 3 hinaus vorsehen, gelten innerhalb ihres räumlichen Geltungsbereiches als Bundesgesetze weiter und treten mit Erlassung einer Verordnung gemäß § 4 Abs. 2 dieses Bundesgesetzes außer Kraft. Bis zum In-Kraft-Treten der Verordnungen gemäß § 7 Z 1 dürfen die im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Verkaufsstellen im Sinne des § 7 Z 1 mit einer größeren Verkaufsfläche als 80 Quadratmeter weiter betrieben werden.
+(4) § 2 Z 2 und 3, § 3, § 4, § 4a, § 5 Abs. 1 und 2, § 6 Abs. 1 und 2 und § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40042370","since":"2003-08-01"} -->
