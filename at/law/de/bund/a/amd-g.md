@@ -13,17 +13,17 @@ language_status: "official"
 # Audiovisuelle Mediendienste-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40054498","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40089206","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Anwendungsbereich**
-§1. (1) Dieses Bundesgesetz regelt die Veranstaltung von Fernsehen auf drahtlosem terrestrischen Weg (Terrestrisches Fernsehen) sowie von Hörfunk und Fernsehen in Kabelnetzen (Kabelrundfunk) und über Satellit (Satellitenrundfunk).
+§1. (1) Dieses Bundesgesetz regelt die Veranstaltung von Fernsehen auf drahtlosem terrestrischen Weg (terrestrisches und mobiles terrestrisches Fernsehen) sowie von Hörfunk und Fernsehen in Kabelnetzen (Kabelrundfunk) und über Satellit (Satellitenrundfunk).
 (2) Zweck dieses Bundesgesetzes ist die Weiterentwicklung des dualen Rundfunksystems durch Förderung des privaten Rundfunks sowie die Weiterentwicklung des digitalen Rundfunks.
 (3) Das ORF-Gesetz, BGBl. Nr.379/1984, bleibt unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40054499","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40089207","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Begriffsbestimmungen**
 §2. Im Sinne dieses Gesetzes ist
@@ -43,6 +43,9 @@ language_status: "official"
 - 14. Kabelnetz: eine für die Verbreitung und Weiterverbreitung genutzte Kabelinfrastruktur;
 - 15. Verbreitung: die auf drahtlosem terrestrischen Weg oder über Kabelnetz oder Satellit übertragene Darbietung von Programmen oder Zusatzdiensten, die an die Allgemeinheit gerichtet sind;
 - 16. Weiterverbreitung: der Empfang und die gleichzeitige, vollständige und unveränderte Übertragung von für die Allgemeinheit empfangbaren Fernsehprogrammen auf drahtlosem terrestrischen Wege oder von Hörfunk- oder Fernsehprogrammen in Kabelnetzen oder über Satellit. Als Weiterverbreitung gilt auch die Übertragung eines Rahmenprogramms, sofern die Dauer der darin eingefügten Fensterprogramme den Zeitraum von insgesamt 120 Minuten täglich nicht überschreitet oder die Einfügung regionaler Sendungen des Österreichischen Rundfunks (§3 Abs.2 ORF-G) in bundesweit ausgestrahlte Programme des Österreichischen Rundfunks durch einen Kabelnetzbetreiber;
+- 16a. Programmaggregator: wer Rundfunkprogramme und Zusatzdienste zur Verbreitung oder Weiterverbreitung über Satellit oder auf drahtlosem terrestrischem Wege zu einem Programmpaket zusammenfasst und dieses an Endkunden vertreibt;
+- 16b. mobiler terrestrischer Rundfunk: die Verbreitung oder Weiterverbreitung von Rundfunkprogrammen auf drahtlosem terrestrischem Weg über eine Multiplex-Plattform unter Nutzung von Standards, die speziell für den Fernsehempfang auf mobilen kleinformatigen Endgeräten optimiert sind;
+- 16c. Basispaket: jene Rundfunkprogramme, die über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk verbreitet werden und unter Aufwendungen für ein Zugangsberechtigungssystem, jedoch unabhängig davon, mit welchem Programmaggregator eine diesbezügliche Vereinbarung besteht, empfangen werden können;
 - 17. Vollprogramm: ein Rundfunkprogramm mit vielfältigen Inhalten, in welchem insbesondere Information, Bildung und Unterhaltung einen wesentlichen Teil des Gesamtprogramms bilden;
 - 18. Spartenprogramm: ein Rundfunkprogramm mit im Wesentlichen gleichartigen Inhalten;
 - 19. Fensterprogramm: ein zeitlich begrenztes Rundfunkprogramm, das im Rahmen eines von einem anderen Rundfunkveranstalter veranstalteten Programms (Rahmenprogramm), welches den überwiegenden Teil der Sendezeit in Anspruch nimmt, ausgestrahlt wird;
@@ -118,10 +121,10 @@ Eine Niederlassung nach Z1 und Z2 liegt nur dann vor, wenn der Sendebetrieb erst
 (10) In den Fällen des Abs.9 ist die Veranstaltung von terrestrischem Fernsehen durch den bisherigen Zulassungsinhaber bis zum Ablauf des zehnten Tages ab Zustellung des aufhebenden Erkenntnisses zulässig. Hat der bisherige Zulassungsinhaber fristgerecht einen Antrag auf einstweilige Bewilligung zur Veranstaltung von terrestrischem Fernsehen gestellt, so hat er das Recht, bis zum Ablauf des Tages der Zustellung der diesen Antrag betreffenden Entscheidung der Regulierungsbehörde terrestrisches Fernsehen in dem Umfang zu veranstalten, der der bisherigen Zulassung entspricht.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40054501","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40089208","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
-**Änderungen bei Satellitenprogrammen**
-§6. Der Inhaber einer Zulassung zur Veranstaltung von Satellitenrundfunk hat wesentliche Änderungen der Programmgattung, der Programmdauer, der Anzahl und des zeitlichen Umfangs bei Fensterprogrammen sowie die Verbreitung des Programms über andere Satelliten der Regulierungsbehörde im Vorhinein anzuzeigen. Die Änderungen sind von der Regulierungsbehörde zu genehmigen, wenn die Einhaltung der Bestimmungen des 7. Abschnittes dieses Bundesgesetzes gewährleistet ist.
+**Änderungen bei Satellitenprogrammen und digitalen terrestrischen Programmen**
+§6. Der Inhaber einer Zulassung zur Veranstaltung von Satellitenrundfunk oder digitalem terrestrischem Rundfunk hat wesentliche Änderungen der Programmgattung, der Programmdauer, der Anzahl und des zeitlichen Umfangs bei Fensterprogrammen sowie die Verbreitung des Programms über andere Satelliten oder weitere terrestrische Multiplex-Plattformen oder Multiplex-Plattformen für mobilen terrestrischen Rundfunk der Regulierungsbehörde im Vorhinein anzuzeigen. Die Änderungen sind von der Regulierungsbehörde zu genehmigen, wenn die Einhaltung der Bestimmungen des 3. und 7. Abschnittes dieses Bundesgesetzes gewährleistet ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40019481","since":"2001-08-01"} -->
@@ -143,16 +146,17 @@ Eine Niederlassung nach Z1 und Z2 liegt nur dann vor, wenn der Sendebetrieb erst
 - 2. von dem auf Grund des vorgelegten Programmkonzeptes eine programminhaltliche Ergänzung in Hinblick auf die bereits im Versorgungsgebiet verbreiteten Fernsehprogramme zu erwarten ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40054502","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40089209","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
-**Anzeige von Kabelrundfunkveranstaltungen**
+**Anzeigepflichtige Dienste**
 §9. (1) Kabelrundfunkveranstaltungen sind vom Kabelrundfunkveranstalter eine Woche vor Aufnahme der Verbreitung der Regulierungsbehörde sowie den betroffenen Ländern und Gemeinden anzuzeigen.
 (2) Die Anzeige hat neben Namen, Adresse und allfälligen Vertretern und Zustellungsbevollmächtigten des Kabelrundfunkveranstalters Nachweise über die Erfüllung der Anforderungen der §§10 und 11 zu enthalten. Weiters ist darzulegen, ob es sich bei dem Programm um ein Voll-, Sparten-, Fenster- oder Rahmenprogramm handelt sowie überdies die maximale Programmdauer, bei Fensterprogrammen deren Anzahl und zeitlicher Umfang anzugeben.
 (3) Kabelnetzbetreiber sind verpflichtet, der Regulierungsbehörde auf Verlangen die verbreiteten oder weiterverbreiteten Programme sowie die für diese verantwortlichen Rundfunkveranstalter mitzuteilen.
 (4) Die Kabelrundfunkveranstalter haben die in Abs.2 genannten Daten jährlich zu aktualisieren und bis 31.Dezember eines jeden Jahres der Regulierungsbehörde zu übermitteln. Die Regulierungsbehörde hat ein aktuelles Verzeichnis der Kabelrundfunkveranstalter zu führen und geeignet zu veröffentlichen.
+(5) Die Tätigkeit als Programmaggregator ist der Regulierungsbehörde eine Woche vor Beginn der Verbreitung oder Weiterverbreitung anzuzeigen. Die Anzeige hat neben Namen, Adresse und allfälligen Vertretern und Zustellungsbevollmächtigten Angaben über die zu einem Programmpaket zusammengefassten Programme und Zusatzdienste zu enthalten sowie über die für diese verantwortlichen Rundfunkveranstalter. Abs.4 gilt auch für Programmaggregatoren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40059209","since":"2005-01-01","amended_by":"BGBl. I Nr. 169/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40089210","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **4. Abschnitt**
 **Zulassungsvoraussetzungen**
@@ -165,7 +169,7 @@ Eine Niederlassung nach Z1 und Z2 liegt nur dann vor, wenn der Sendebetrieb erst
 - 4. ausländische Rechtspersonen, die den in Z1 bis 3 genannten Rechtsträgern gleichzuhalten sind;
 - 5. juristische Personen oder Personengesellschaften, an denen die in den Z1 bis 4 genannten Rechtsträger unmittelbar beteiligt sind.
 Davon abweichend dürfen juristische Personen des öffentlichen Rechts und juristische Personen und Personengesellschaften, an denen juristische Personen des öffentlichen Rechts unmittelbar beteiligt sind, Kabelrundfunkprogramme mit einer Dauer von nicht mehr als 120 Minuten pro Tag veranstalten, wobei Wiederholungen der Programme oder von Teilen dieser Programme sowie die Übertragung von Sitzungen allgemeiner Vertretungskörper nicht in diesen Zeitraum eingerechnet werden, ebenso Programme in einem Gebäude oder Gebäudekomplex in einem funktionellen Zusammenhang mit den dort zu erfüllenden Aufgaben, Kabelinformationsprogramme, die keine Werbung enthalten, und Teletext.
-(3) Ist der Rundfunkveranstalter in der Rechtsform einer Kapitalgesellschaft, Personengesellschaft oder Genossenschaft organisiert, dürfen höchstens 49vH der Anteile im Eigentum Fremder oder im Eigentum von juristischen Personen oder Personengesellschaften stehen, die unter der einheitlichen Leitung eines Fremden oder eines Unternehmens mit Sitz im Ausland stehen oder bei welchem Fremde oder juristische Personen oder Personengesellschaften mit Sitz im Ausland die in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Handelsgesetzbuches, dRGBl.S 219/1897, geregelten Einflussmöglichkeiten haben.
+(3) Ist der Rundfunkveranstalter in der Rechtsform einer Kapitalgesellschaft, Personengesellschaft oder Genossenschaft organisiert, dürfen höchstens 49vH der Anteile im Eigentum Fremder oder im Eigentum von juristischen Personen oder Personengesellschaften stehen, die unter der einheitlichen Leitung eines Fremden oder eines Unternehmens mit Sitz im Ausland stehen oder bei welchem Fremde oder juristische Personen oder Personengesellschaften mit Sitz im Ausland die in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten haben.
 (4) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern, juristische Personen und Personengesellschaften mit Sitz im Hoheitsgebiet einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind solchen mit Sitz im Inland gleichgestellt.
 (5) Aktien des Rundfunkveranstalters und seiner Gesellschafter haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Anteile einer Privatstiftung, BGBl. Nr.694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in §11 Abs.5 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
 (6) Der Rundfunkveranstalter hat die zum Zeitpunkt der Antragstellung um eine Zulassung oder einer Anzeige bestehenden Eigentumsverhältnisse oder Mitgliederverhältnisse zusammen mit dem Antrag oder der Anzeige sowie alle diesbezüglichen Änderungen binnen 14 Tagen ab Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde mitzuteilen. Stehen Anteile des Rundfunkveranstalters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungsverpflichtungen unberührt.
@@ -173,7 +177,7 @@ Davon abweichend dürfen juristische Personen des öffentlichen Rechts und juris
 (8) (Anm.: aufgehoben durch BGBl.I Nr.97/2004)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40054504","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40089211","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Beteiligungen von Medieninhabern**
 §11. (1) Eine Person oder Personengesellschaft kann Inhaber mehrerer Zulassungen für analoges terrestrisches Fernsehen sein, solange sich die von den Zulassungen umfassten Versorgungsgebiete nicht überschneiden. Ferner dürfen sich die einer Person oder Personengesellschaft zuzurechnenden Versorgungsgebiete für analoges terrestrisches Fernsehen nicht überschneiden. Ein Versorgungsgebiet ist einer Person dann zuzurechnen, wenn sie bei einem Zulassungsinhaber unmittelbar über Beteiligungs- oder Einflussmöglichkeiten im Sinne des Abs.6 Z1 verfügt.
@@ -188,17 +192,17 @@ Davon abweichend dürfen juristische Personen des öffentlichen Rechts und juris
 - 3. Wochenpresse (mehr als 30vH Reichweite im Verbreitungsgebiet),
 - 4. Kabelnetz (mehr als 30vH Versorgungsgrad der Bevölkerung mittels Kabelnetzen im Verbreitungsgebiet).
 (4) Personen oder Personengesellschaften desselben Medienverbundes dürfen denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over), mit nicht mehr als einem terrestrischen Hörfunkprogramm und einem analogen terrestrischen Fernsehprogramm versorgen.
-(5) Eine Person oder Personengesellschaft oder Personen oder Personengesellschaften desselben Medienverbundes dürfen denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over), mit nicht mehr als zwei digitalen terrestrischen Fernsehprogrammen versorgen.
+(5) Eine Person oder Personengesellschaft oder Personen oder Personengesellschaften desselben Medienverbundes dürfen denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over), mit nicht mehr als zwei digitalen terrestrischen Fernsehprogrammen versorgen. Dieser Absatz gilt nicht für Fernsehprogramme, die über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk verbreitet werden.
 (6) Als mit einem Medieninhaber verbunden gelten Personen oder Personengesellschaften,
-- 1. die bei einem Medieninhaber mehr als 25vH der Kapitalanteile oder Stimmrechte halten oder einen beherrschenden Einfluss haben oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Handelsgesetzbuches geregelten Einflussmöglichkeiten verfügen;
-- 2. bei welchen eine der in Z1 genannten Personen oder Personengesellschaften mehr als 25vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Handelsgesetzbuches geregelten Einflussmöglichkeiten verfügt;
-- 3. bei welchen ein Medieninhaber mehr als 25vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Handelsgesetzbuches aufgezählten Einflussmöglichkeiten verfügt.
+- 1. die bei einem Medieninhaber mehr als 25vH der Kapitalanteile oder Stimmrechte halten oder einen beherrschenden Einfluss haben oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügen;
+- 2. bei welchen eine der in Z1 genannten Personen oder Personengesellschaften mehr als 25vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügt;
+- 3. bei welchen ein Medieninhaber mehr als 25vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Unternehmensgesetzbuches aufgezählten Einflussmöglichkeiten verfügt.
 Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von mehr als 25vH gleichgestellt, wenn eine oder mehrere mittelbare Beteiligungen bestehen und die Beteiligung auf jeder Stufe mehr als 25vH erreicht. Beteiligungen von Medieninhabern oder von mit diesen gemäß diesem Absatz verbundenen Personen auf derselben Stufe sind für die Ermittlung der 25vH Grenze zusammenzurechnen.
 (7) Die Erhebung der Reichweiten und Versorgungsgrade gemäß Abs.2 und 3 erfolgt durch die Regulierungsbehörde oder von ihr beauftragte Dritte nach anerkannten wissenschaftlichen Methoden und Analysen. Die Erhebungsergebnisse sind bis zum 31.März eines jeden Jahres in geeigneter Weise bekannt zu machen. Für den Fall, dass die Richtigkeit der erhobenen Reichweiten bestritten wird, hat die Regulierungsbehörde auf Antrag des betroffenen Medieninhabers einen Feststellungsbescheid zu erlassen. Die Reichweiten und Versorgungsgrade sind jedenfalls vor Ausschreibung einer Zulassung nach diesem Bundesgesetz zu erheben und zu veröffentlichen.
 (8) Das Kartellgesetz1988, BGBl. Nr.600, bleibt unberührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40019486","since":"2001-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR40089212","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **5. Abschnitt**
 **Frequenzen und Verbreitungsauftrag**
@@ -208,7 +212,7 @@ Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von meh
 - 2. In der Anlage 1 angeführte Übertragungskapazitäten sind auf Antrag zur Schaffung eines bundesweiten Versorgungsgebietes für analoges terrestrisches Fernsehen im Rahmen einer bundesweiten Zulassung zuzuordnen.
 - 3. Die in der Anlage 2 angeführten Übertragungskapazitäten sind, soweit sie sich nach Überprüfung durch die Regulierungsbehörde als geeignet erweisen, zur Einführung von digitalem terrestrischen Fernsehen zu reservieren und nach Maßgabe des Digitalisierungskonzeptes (§21) zur Planung von Multiplex-Plattformen zur Verfügung zu stellen (§23).
 - 4. Übertragungskapazitäten der Anlage 1, die nicht zur Schaffung eines bundesweiten Versorgungsgebietes für analoges terrestrisches Fernsehen im Rahmen einer Ausschreibung gemäß §16 Abs.1 einer bundesweiten Zulassung zugeordnet wurden, sind im Rahmen einer Ausschreibung gemäß §16 Abs.2 auf Antrag zur Schaffung nicht-bundesweiter Versorgungsgebiete für analoges terrestrisches Fernsehen zuzuordnen.
-- 5. Darüber hinaus zur Verfügung stehende Übertragungskapazitäten der Anlage 1, Übertragungskapazitäten, deren Nutzung nicht innerhalb von zwei Jahren nach In-Kraft-Treten dieses Bundesgesetzes zur Schaffung von nicht-bundesweiten Versorgungsgebieten im Rahmen einer nicht-bundesweiten Zulassung beantragt wurde, Übertragungskapazitäten, die gemäß §14 dem bisherigen Nutzer entzogen worden sind, sowie weitere verfügbare Übertragungskapazitäten sind von der Regulierungsbehörde auf ihre Eignung zur Einführung von digitalem terrestrischen Fernsehen zu überprüfen, gegebenenfalls dafür zu reservieren und nach Maßgabe des Digitalisierungskonzeptes (§21) zur Planung von Multiplex-Plattformen zur Verfügung zu stellen (§23). Bei Nichteignung sind sie auf Antrag entweder zur Erweiterung oder Verbesserung der Versorgung bestehender Versorgungsgebiete oder zur Schaffung neuer Versorgungsgebiete für analoges terrestrisches Fernsehen heranzuziehen. Bei dieser Auswahl ist auf die Meinungsvielfalt in einem Verbreitungsgebiet, die Bevölkerungsdichte, die Wirtschaftlichkeit sowie auf politische, soziale und kulturelle Zusammenhänge Bedacht zu nehmen.
+- 5. Darüber hinaus zur Verfügung stehende Übertragungskapazitäten der Anlage 1, Übertragungskapazitäten, deren Nutzung nicht innerhalb von zwei Jahren nach In-Kraft-Treten dieses Bundesgesetzes zur Schaffung von nicht-bundesweiten Versorgungsgebieten im Rahmen einer nicht-bundesweiten Zulassung beantragt wurde, Übertragungskapazitäten, die gemäß §14 dem bisherigen Nutzer entzogen worden sind, sowie weitere verfügbare Übertragungskapazitäten sind von der Regulierungsbehörde auf ihre Eignung zur Einführung von digitalem terrestrischen Fernsehen zu überprüfen, gegebenenfalls dafür zu reservieren und nach Maßgabe des Digitalisierungskonzeptes (§21) zur Planung von Multiplex-Plattformen zur Verfügung zu stellen (§§23 und 25a). Bei Nichteignung sind sie auf Antrag entweder zur Erweiterung oder Verbesserung der Versorgung bestehender Versorgungsgebiete oder zur Schaffung neuer Versorgungsgebiete für analoges terrestrisches Fernsehen heranzuziehen. Bei dieser Auswahl ist auf die Meinungsvielfalt in einem Verbreitungsgebiet, die Bevölkerungsdichte, die Wirtschaftlichkeit sowie auf politische, soziale und kulturelle Zusammenhänge Bedacht zu nehmen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40077574","since":"2001-08-01"} -->
@@ -321,16 +325,15 @@ Ein Auftrag nach Z3 kann nur erteilt werden, wenn durch den Kabelnetzbetreiber n
 (2) Die Regulierungsbehörde hat dem Österreichischen Rundfunk und Fernsehveranstaltern im Sinne dieses Bundesgesetzes zur Erprobung digitaler Übertragungstechniken und programmlicher Entwicklungen (Pilotversuche) nach Maßgabe zur Verfügung stehender Übertragungskapazitäten Bewilligungen zu erteilen. Die Bewilligung ist von der Regulierungsbehörde auf höchstens ein Jahr zu befristen und kann auf Antrag jeweils um ein Jahr verlängert werden. Für die dabei verbreiteten Programme gelten die inhaltlichen Anforderungen und Werberegelungen nach dem 2. und 3. Abschnitt des ORF-Gesetzes, für private Fernsehveranstalter die inhaltlichen Anforderungen und Werberegelungen des 7. Abschnittes des PrTV-G.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40054509","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40089213","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
-**Ausschreibung der Zulassung zu Errichtung und Betrieb einer**
-**terrestrischen Multiplex-Plattform**
-§23. (1) Nach Maßgabe des von der Regulierungsbehörde mit Unterstützung der “Digitalen Plattform Austria” erstellten Digitalisierungskonzeptes und verfügbarer Übertragungskapazitäten hat die Regulierungsbehörde die Planung, den technischen Ausbau und den Betrieb einer terrestrischen Multiplex-Plattform durch Bekanntmachung im “Amtsblatt zur Wiener Zeitung”, in weiteren österreichischen Tageszeitungen und in sonstiger geeigneter Weise auszuschreiben. Die Regulierungsbehörde hat bei der Ausschreibung eine mindestens dreimonatige Frist zu bestimmen, innerhalb derer Anträge auf Erteilung einer Zulassung zum Betrieb einer terrestrischen Multiplex-Plattform gestellt werden können.
+**Ausschreibung der Zulassung zu Errichtung und Betrieb einer terrestrischen Multiplex-Plattform**
+§23. (1) Nach Maßgabe des von der Regulierungsbehörde mit Unterstützung der “Digitalen Plattform Austria” erstellten Digitalisierungskonzeptes und verfügbarer Übertragungskapazitäten hat die Regulierungsbehörde die Planung, den technischen Ausbau und den Betrieb einer terrestrischen Multiplex-Plattform durch Bekanntmachung im “Amtsblatt zur Wiener Zeitung”, in weiteren österreichischen Tageszeitungen und in sonstiger geeigneter Weise auszuschreiben. Die Regulierungsbehörde hat bei der Ausschreibung eine mindestens zweimonatige Frist zu bestimmen, innerhalb derer Anträge auf Erteilung einer Zulassung zum Betrieb einer terrestrischen Multiplex-Plattform gestellt werden können.
 (2) Der Antragsteller hat glaubhaft zu machen, dass er die technischen, finanziellen und organisatorischen Voraussetzungen für die kontinuierliche Verbreitung der digitalen Programme und Zusatzdienste erfüllt.
 (3) Anträge auf Erteilung einer Zulassung haben jedenfalls zu enthalten:
 - 1. bei juristischen Personen oder Personengesellschaften den Gesellschaftsvertrag oder die Satzung;
 - 2. eine Darlegung der Mitglieder- und Eigentumsverhältnisse;
-- 3. Angaben über die digitalen Programme und Zusatzdienste, die verbreitet werden sollen;
+- 3. Angaben über die digitalen Programme und Zusatzdienste, die verbreitet werden sollen, im Fall der Bewerbung um eine Multiplexplattform gemäß §25a die Vorlage der mit Programmaggregatoren und Rundfunkveranstaltern getroffenen Vereinbarungen über die konkrete Programmbelegung im Basispaket sowie die Aufteilung der Datenrate;
 - 4. eine Darstellung über die technischen Parameter der geplanten digitalen Verbreitung, insbesondere das geplante Versorgungsgebiet, den/die geplanten Sendestandort(e), die geplante(n) Frequenz(en), die Sendestärke(n), die Datenraten und die Datenvolumina.
 (4) Weitere Ausschreibungen zur Planung, Errichtung und zum Betrieb von terrestrischen Multiplex-Plattformen haben nach Maßgabe der zur Verfügung stehenden Übertragungskapazitäten unter Berücksichtigung des Digitalisierungskonzeptes zu erfolgen.
 
@@ -349,14 +352,14 @@ Ein Auftrag nach Z3 kann nur erteilt werden, wenn durch den Kabelnetzbetreiber n
 (3) In einer Verordnung nach Abs. 2 kann die Regulierungsbehörde festlegen, durch welche Unterlagen Antragsteller die finanziellen Voraussetzungen glaubhaft zu machen haben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40054511","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 25","id":"NOR40089214","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Erteilung der Zulassung und Auflagen für den terrestrischen Multiplex-Betreiber**
 §25. (1) Die Multiplex-Zulassung ist von der Regulierungsbehörde auf zehn Jahre zu erteilen. Sie ist bei sonstiger Nichtigkeit schriftlich zu erteilen.
 (2) Die Regulierungsbehörde hat bei Erteilung der Multiplex-Zulassung durch Vorschreibung entsprechender Auflagen sicherzustellen,
 - 1. dass digitale Programme und Zusatzdienste unter fairen, gleichberechtigten und nicht-diskriminierenden Bedingungen verbreitet werden;
-- 2. dass die zwei vom Österreichischen Rundfunk analog ausgestrahlten Fernsehprogramme (§3 ORF-G) auf Nachfrage und gegen angemessenes Entgelt in das digitale Programmpaket im jeweiligen Versorgungsgebiet eingebunden sind und dass ausreichend Datenvolumen für deren Verbreitung zur Verfügung steht, sofern diese Programme im jeweiligen Versorgungsgebiet noch nicht digital terrestrisch verbreitet werden;
-- 3. dass das Programm jenes Rundfunkveranstalters, dem eine Zulassung für bundesweites analoges terrestrisches Fernsehen erteilt wurde, auf Nachfrage und gegen angemessenes Entgelt, in das digitale Programmpaket im jeweiligen Versorgungsgebiet eingebunden wird und dass ausreichend Datenvolumen zu dessen Verbreitung zur Verfügung steht, sofern dieses Programm im jeweiligen Versorgungsgebiet noch nicht digital terrestrisch verbreitet wird;
+- 2. dass die zwei vom Österreichischen Rundfunk analog ausgestrahlten Fernsehprogramme (§3 ORF-G) auf Nachfrage und gegen angemessenes Entgelt in das digitale Programmpaket im jeweiligen Versorgungsgebiet eingebunden sind und dass ausreichend Datenvolumen für deren Verbreitung zur Verfügung steht, sofern diese Programme im jeweiligen Versorgungsgebiet noch nicht digital terrestrisch (mit Ausnahme der Verbreitung über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk) verbreitet werden;
+- 3. dass das Programm jenes Rundfunkveranstalters, dem eine Zulassung für bundesweites analoges terrestrisches Fernsehen erteilt wurde, auf Nachfrage und gegen angemessenes Entgelt, in das digitale Programmpaket im jeweiligen Versorgungsgebiet eingebunden wird und dass ausreichend Datenvolumen zu dessen Verbreitung zur Verfügung steht, sofern dieses Programm im jeweiligen Versorgungsgebiet noch nicht digital terrestrisch (mit Ausnahme der Verbreitung über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk) verbreitet wird;
 - 4. dass ein überwiegender Teil der für digitale Signale zur Verfügung stehenden Frequenzkapazität für die Verbreitung digitaler Programme verwendet wird;
 - 5. dass die bei der technischen Verbreitung der digitalen Programme und der Zusatzdienste anfallenden Kosten den Anbietern jeweils anteilsmäßig vom Multiplex-Betreiber in Rechnung gestellt werden;
 - 6. dass, für den Fall, dass die digitalen Programme und Zusatzdienste zu einem Gesamtangebot unter einem elektronischen Programmführer (Navigator) zusammengefasst werden, alle digitalen Programme und Zusatzdienste unter fairen, gleichberechtigten und nicht-diskriminierenden Bedingungen für den Konsumenten auffindbar sind;
@@ -370,14 +373,50 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (5) Die Regulierungsbehörde hat die Einhaltung der Auflagen gemäß Abs.2 von Amts wegen oder auf Antrag zu überprüfen. Bei wiederholten oder schwer wiegenden Verstößen gegen Auflagen gemäß Abs.2 ist ein Verfahren zum Entzug der Zulassung gemäß §63 einzuleiten.
 (6) Werden mehr als 50vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung beim Multiplex-Betreiber bestehen, an Dritte übertragen, hat der Multiplex-Betreiber diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Die Regulierungsbehörde hat die Zulassung zu widerrufen, wenn unter den geänderten Verhältnissen vom Multiplex-Betreiber die Voraussetzungen für eine Zulassung nach diesem Bundesgesetz nicht mehr erfüllt sind. Mehrere Übertragungen sind zusammenzurechnen.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40089215","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
+
+**Multiplex-Plattform für mobilen terrestrischen Rundfunk**
+§25a. (1) Nach Maßgabe der technischen Entwicklung und Verfügbarkeit von Übertragungskapazitäten sowie des gemäß §21 erstellten Digitalisierungskonzeptes hat die Regulierungsbehörde die Planung, den technischen Ausbau und den Betrieb einer Multiplex-Plattform für mobilen terrestrischen Rundfunk auszuschreiben. Für die Ausschreibung der Zulassung gilt §23.
+(2) Bewerben sich mehrere Antragsteller, die die gesetzlichen Voraussetzungen (§23 Abs.2) erfüllen, um eine Multiplex-Zulassung für mobilen terrestrischen Rundfunk, so hat die Regulierungsbehörde jenem Antragsteller den Vorzug einzuräumen, der aufgrund der vorgelegten Vereinbarungen mit Programmaggregatoren und Rundfunkveranstaltern Folgendes besser gewährleistet:
+- 1. einen rasch erreichten, möglichst flächendeckenden Versorgungsgrad der Bevölkerung unter Bedachtnahme auf einen kontinuierlichen Ausbau auch außerhalb der städtischen Ballungszentren;
+- 2. eine den europäischen Standards entsprechende technische Qualität der Signale;
+- 3. die Einbindung der Fachkenntnis von Rundfunkveranstaltern oder Programmaggregatoren beim Aufbau und Betrieb der Multiplex-Plattform;
+- 4. ein Konzept für die Förderung der Verbreitung von Endgeräten zum Empfang von mobilem terrestrischem Rundfunk;
+- 5. ein für die Konsumenten nutzerfreundliches Konzept, insbesondere im Hinblick auf die Kosten für die Empfangsgeräte sowie auf die allfälligen laufenden Kosten des Zugangs zu den verbreiteten Programmen (§2 Z26);
+- 6. ein meinungsvielfältiges Angebot an digitalen Programmen jedenfalls in einem Basispaket.
+(3) Die Regulierungsbehörde hat vor einer Ausschreibung mit Verordnung die in Abs.2 angeführten Auswahlgrundsätze im Hinblick auf das Digitalisierungskonzept (§21), auf technische, wirtschaftliche und nutzerorientierte Anforderungen an einen Multiplex-Betreiber unter Berücksichtigung europäischer Standards näher festzulegen. §24 Abs.2 und 3 sind anzuwenden.
+(4) Die Zulassung für die Multiplex-Plattform ist von der Regulierungsbehörde auf zehn Jahre zu erteilen. Sie ist bei sonstiger Nichtigkeit schriftlich zu erteilen.
+(5) Die Regulierungsbehörde hat bei Erteilung der Multiplex-Zulassung durch entsprechende Auflagen sicherzustellen,
+- 1. dass die verfügbare Datenrate für die im Basispaket verbreiteten Programme und Zusatzdienste unter fairen, gleichberechtigten und nicht-diskriminierenden Bedingungen und unter Bedachtnahme auf Abs.2 Z4 bis 6 vergeben wird;
+- 2. dass die darüber hinaus verfügbare Datenrate für weitere Pakete an die Programmaggregatoren zu fairen, gleichberechtigten und nicht-diskriminierenden Bedingungen und unter Bedachtnahme auf Abs.2 Z4 und 5 vergeben wird;
+- 3. dass die Vergabe der Datenrate gemäß Z1 und 2 durch den Multiplex-Betreiber in einem transparenten Verfahren und unter laufender Einbeziehung der betroffenen Rundfunkveranstalter und Programmaggregatoren sowie der Regulierungsbehörde erfolgt;
+- 4. dass ein überwiegender Teil der für digitale Signale zur Verfügung stehenden Datenrate für die Verbreitung digitaler Programme in einem Basispaket verwendet wird, wobei dieser Anteil bei erweislich fehlender Nachfrage auf bis zu 30vH herabgesetzt werden kann;
+- 5. dass ein meinungsvielfältiges Angebot an digitalen Programmen in einem Basispaket verbreitet wird;
+- 6. dass die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl.I Nr.52/2007 bundesweit terrestrisch ausgestrahlten Fernsehprogramme auf Nachfrage und gegen angemessenes Entgelt in das Basispaket aufgenommen werden, sofern diese Programme im jeweiligen Versorgungsgebiet noch nicht über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk verbreitet werden;
+- 7. dass die bei der technischen Verbreitung der digitalen Programme und der Zusatzdienste anfallenden Kosten jeweils anteilsmäßig abhängig von der benötigten Datenrate vom Multiplex-Betreiber in Rechnung gestellt werden;
+- 8. dass alle im Basispaket enthaltenen digitalen Programme und Zusatzdienste in ihrer optischen Gestaltung, Auffindbarkeit und Übersichtlichkeit gleichberechtigt angeboten werden und ein unmittelbares Einschalten der einzelnen Programme und Zusatzdienste ermöglicht wird;
+- 9. dass die technische Qualität der Multiplex-Plattform europäischen Standards entspricht und ein kontinuierlicher technischer Ausbau der Plattform gewährleistet ist.
+Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassung weitere zur Sicherung der Einhaltung dieses Gesetzes notwendige Auflagen vorschreiben.
+(6) Der Multiplex-Betreiber hat die notwendigen technischen Planungsarbeiten in Zusammenarbeit mit der Regulierungsbehörde durchzuführen. Fernmelderechtliche Bewilligungen werden dem Multiplex-Betreiber zeitgleich mit der Zulassung nach Abs.1 oder nach Maßgabe der technischen Planungsarbeiten zu einem späteren Zeitpunkt erteilt. Bewilligungen werden längstens für die Dauer der Zulassung nach Abs.1 erteilt.
+(7) Der Multiplexbetreiber ist auf das Betreiben eines Kommunikationsdienstes beschränkt. Dem Multiplexbetreiber einer Plattform gemäß §25a ist es untersagt,
+- 1. selbst Rundfunk zu veranstalten,
+- 2. selbst als Programmaggregator zu fungieren,
+- 3. die inhaltliche Gestaltung des elektronischen Programmführers dieser Plattform einem Medienunternehmen oder einem Unternehmen, das mit einem Medienunternehmen im Sinn des §11 Abs.6 verbunden ist, zu übertragen,
+- 4. auf die Programmbelegung des Basispakets Einfluss zu nehmen oder nachträglich den Transport des Signals eines Rundfunkveranstalters aus anderen als technischen Gründen abzulehnen.
+(8) Dem Multiplexbetreiber dürfen keine Zustimmungsrechte oder gleichwertige Instrumente hinsichtlich der Programmbelegung eingeräumt sein. Ferner dürfen hinsichtlich der Programmbelegung keine Weisungsrechte, Zustimmungsrechte, Widerspruchsrechte oder diesen vergleichbare Rechte von Gesellschaftern des Multiplexbetreibers oder von Gesellschaften, die mit dem Multiplexbetreiber in sinngemäßer Anwendung des §11 Abs.6 verbunden sind oder von Gesellschaften, die mit einem Medienunternehmen im Sinne des §11 Abs.6 verbunden sind, eingeräumt sein.
+(9) Die Regulierungsbehörde hat die Einhaltung der Bestimmungen der Abs.5, 7 und 8 und auf der Grundlage dieser Bestimmungen erteilter Auflagen von Amts wegen oder auf Antrag zu überprüfen. Die Regulierungsbehörde hat dabei allenfalls festzustellen, ob und durch welchen Sachverhalt eine Bestimmung oder eine Auflage verletzt wurde. Wird eine Verletzung festgestellt, die im Zeitpunkt der Feststellung noch andauert, so hat der Multiplexbetreiber unverzüglich einen der Rechtsansicht der Regulierungsbehörde entsprechenden Zustand herzustellen. Im Falle wiederholter oder schwer wiegender Rechtsverletzungen ist das Verfahren zum Entzug der Zulassung einzuleiten und unter sinngemäßer Anwendung der Regelungen des §63 Abs.2 und §63 Abs.3 Z1 und Z2 erster Fall zu führen.
+(10) Änderungen bei der Programmbelegung im Basispaket und Änderungen der nach Abs.5 Z4 für die Verbreitung digitaler Programme in einem Basispaket zur Verfügung stehenden Datenrate sind der Regulierungsbehörde im Vorhinein anzuzeigen. Die Regulierungsbehörde hat innerhalb von sechs Wochen festzustellen, ob und unter welchen Voraussetzungen mit der Vorschreibung weiterer Auflagen den Grundsätzen des Abs.2, 3 und 5 weiterhin entsprochen wird. Im Fall von Änderungen ohne vorhergehende Feststellung der Regulierungsbehörde oder entgegen einer Feststellung ist das Verfahren zum Entzug der Zulassung (Abs.9 letzter Satz) einzuleiten.
+(11) Werden mehr als 50vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung beim Multiplex-Betreiber bestehen, an Dritte übertragen, hat der Multiplex-Betreiber diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Die Regulierungsbehörde hat die Zulassung zu widerrufen, wenn unter den geänderten Verhältnissen vom Multiplex-Betreiber die Voraussetzungen für eine Zulassung nach diesem Bundesgesetz nicht mehr erfüllt sind. Mehrere Übertragungen sind zusammenzurechnen.
+
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40054512","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40089217","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Rückgabe und Umplanung analoger Übertragungskapazitäten**
-§26. (1) Inhaber einer Zulassung zur Ausstrahlung von analogem terrestrischen Fernsehen nach diesem Bundesgesetz, deren Programm über eine terrestrische Multiplex-Plattform verbreitet wird und dadurch mehr als 70vH der Bevölkerung eines bisher analog versorgten Gebietes erreicht werden, haben nach Aufforderung durch die Regulierungsbehörde die Nutzung der ihnen zugeordneten analogen Übertragungskapazitäten für dieses Gebiet innerhalb einer von der Regulierungsbehörde unter Berücksichtigung des Digitalisierungskonzeptes (§21) und der Ausstattung der Konsumenten mit Endgeräten festgelegten Frist unter Verzicht auf die weitere Nutzung der Übertragungskapazitäten einzustellen.
+§26. (1) Inhaber einer Zulassung zur Ausstrahlung von analogem terrestrischen Fernsehen nach diesem Bundesgesetz, deren Programm über eine terrestrische Multiplex-Plattform (mit Ausnahme von Multiplex-Plattformen für mobilen terrestrischen Rundfunk) verbreitet wird und dadurch mehr als 70vH der Bevölkerung eines bisher analog versorgten Gebietes erreicht werden, haben nach Aufforderung durch die Regulierungsbehörde die Nutzung der ihnen zugeordneten analogen Übertragungskapazitäten für dieses Gebiet innerhalb einer von der Regulierungsbehörde unter Berücksichtigung des Digitalisierungskonzeptes (§21) und der Ausstattung der Konsumenten mit Endgeräten festgelegten Frist unter Verzicht auf die weitere Nutzung der Übertragungskapazitäten einzustellen.
 (2) Kommt ein Zulassungsinhaber innerhalb der in Abs.1 genannten Frist der Aufforderung der Regulierungsbehörde nicht nach, so hat diese die Nutzungsberechtigung für die Übertragungskapazität zu entziehen.
-(3) Die durch Verzicht oder Entzug frei werdenden analogen Übertragungskapazitäten können zum weiteren Ausbau von terrestrischen Multiplex-Plattformen oder für andere Dienste herangezogen werden (§23).
-(4) Die Bestimmungen dieses Paragraphen sind auf Übertragungskapazitäten, die dem Österreichischen Rundfunk zugeordnet sind mit der Maßgabe anzuwenden, dass die Verpflichtung gemäß Abs.1 besteht, sofern die Fernsehprogramme des Österreichischen Rundfunks (§3 ORF-G) über eine terrestrische Multiplex-Plattform verbreitet werden und dadurch mehr als 95vH der Bevölkerung eines bisher analog versorgten Gebietes erreicht werden.
+(3) Die durch Verzicht oder Entzug frei werdenden analogen Übertragungskapazitäten können zum weiteren Ausbau von terrestrischen Multiplex-Plattformen oder für andere Dienste herangezogen werden (§§23 und 25a).
+(4) Die Bestimmungen dieses Paragraphen sind auf Übertragungskapazitäten, die dem Österreichischen Rundfunk zugeordnet sind mit der Maßgabe anzuwenden, dass die Verpflichtung gemäß Abs.1 besteht, sofern die Fernsehprogramme des Österreichischen Rundfunks (§3 ORF-G) über eine terrestrische Multiplex-Plattform (mit Ausnahme von Multiplex-Plattformen für mobilen terrestrischen Rundfunk) verbreitet werden und dadurch mehr als 95vH der Bevölkerung eines bisher analog versorgten Gebietes erreicht werden.
 (5) Die Regulierungsbehörde kann in begründeten Einzelfällen nach Anhörung des Nutzungsberechtigten und unter Berücksichtigung der wirtschaftlichen Zumutbarkeit zur Ermöglichung der Errichtung einer terrestrischen Multiplex-Plattform oder zur Optimierung der Versorgung einer terrestrischen Multiplex-Plattform in einem Gebiet analoge Übertragungskapazitäten umplanen und dem bisherigen Nutzungsberechtigten der Übertragungskapazität in Abänderung der fernmelderechtlichen Bewilligung andere analoge Übertragungskapazitäten zuordnen, sofern dadurch eine der bisherigen Versorgung vergleichbare Versorgung gewährleistet ist.
 (6) Die Regulierungsbehörde kann unter Berücksichtigung des Digitalisierungskonzeptes und der Ausstattung der Konsumenten mit Endgeräten, sofern das Programm eines Inhabers einer Zulassung zur Ausstrahlung von analogem terrestrischen Fernsehen nach diesem Bundesgesetz oder des Österreichischen Rundfunks über eine terrestrische Multiplex-Plattform verbreitet wird, in begründeten Einzelfällen nach Anhörung des Nutzungsberechtigten und unter Berücksichtigung der wirtschaftlichen Zumutbarkeit zur Ermöglichung des Ausbaus oder zur Optimierung der Versorgung dieser Multiplex-Plattform den Nutzungsberechtigten auffordern, die Nutzung einer ihm zugeordneten analogen Übertragungskapazität unter Verzicht auf die weitere Nutzung innerhalb einer gemäß Abs.1 festgelegten Frist einzustellen. Abs.2 gilt sinngemäß. Die Regulierungsbehörde hat dem Multiplex-Betreiber diese oder andere geeignete Übertragungskapazitäten in diesem Gebiet zuzuordnen. Dabei hat die Regulierungsbehörde unter Berücksichtigung der technischen Realisierbarkeit und der wirtschaftlichen Interessen des Nutzungsberechtigten festzulegen, innerhalb welcher Frist die Übertragungskapazität vom Multiplex-Betreiber in Betrieb zu nehmen ist.
 
@@ -415,10 +454,10 @@ Zugang zu Multiplex-Plattformen
 § 27c. Die Regulierungsbehörde hat mit Verordnung Anforderungen für die Interoperabilität von Digitalfernsehgeräten festzulegen. Die Regulierungsbehörde berücksichtigt dabei die Bestimmungen des Anhangs VI der Richtlinie 2002/22/EG („Universaldienstrichtlinie“).
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40054517","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40089218","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Zulassung zur Verbreitung digitaler Programme**
-§28. (1) Anträge auf Zulassung zur Verbreitung digitaler Programme über eine terrestrische Multiplex-Plattform können jederzeit bei der Regulierungsbehörde eingebracht werden. Anträge haben Nachweise gemäß §4 Abs.2 bis 4 sowie über das Vorliegen von Vereinbarungen über die Nutzung von Übertragungskapazitäten eines Multiplex-Betreibers für den Fall der Zulassung zu enthalten.
+§28. (1) Anträge auf Zulassung zur Verbreitung digitaler Programme über eine terrestrische Multiplex-Plattform oder eine Multiplex-Plattform für mobilen terrestrischen Rundfunk können jederzeit bei der Regulierungsbehörde eingebracht werden. Anträge haben Nachweise gemäß §4 Abs.2 bis 4 sowie über das Vorliegen von Vereinbarungen über die Nutzung von Übertragungskapazitäten eines Multiplex-Betreibers für den Fall der Zulassung zu enthalten.
 (2) Die Zulassung ist zu erteilen, wenn der Antragsteller die im §4 Abs.2 und 3 genannten Anforderungen erfüllt.
 (3) Die Zulassung ist von der Regulierungsbehörde für die Dauer von zehn Jahren zu erteilen. Sie ist bei sonstiger Nichtigkeit schriftlich zu erteilen. Bei einer neuerlichen Antragstellung eines Zulassungsinhabers hat die Regulierungsbehörde insbesondere zu berücksichtigen, ob die bisherige Zulassung entsprechend dem Gesetz ausgeübt wurde.
 (4) In der Zulassung sind die Programmgattung, das Programmschema und die Programmdauer zu genehmigen.
@@ -670,7 +709,7 @@ Zugang zu Multiplex-Plattformen
 (5) Bei wiederholten und schwer wiegenden Verletzungen des Abs. 1 durch einen Rundfunkveranstalter (§ 2 Z 1) hat der Bundeskommunikationssenat von Amts wegen das Verfahren zum Entzug der Zulassung oder zur Untersagung der Kabelrundfunkveranstaltung gemäß § 63 einzuleiten. In diesem Fall ist das Verfahren gemäß § 63 vom Bundeskommunikationssenat durchzuführen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40019530","since":"2001-08-01"} -->
+<!-- {"label":"§ 56","id":"NOR40089219","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **9. Abschnitt**
 **Rechtsaufsicht**
@@ -678,7 +717,7 @@ Zugang zu Multiplex-Plattformen
 §56. (1) Die Regulierungsbehörde hat die Weiterverbreitung eines Fernsehprogramms aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum bis zu einer Dauer von sechs Monaten durch Verordnung vorläufig zu untersagen, wenn
 - 1. Sendungen in diesem Programm in offensichtlichem, ernstem und schwer wiegendem Widerspruch zu den Anforderungen des §31 Abs.2 oder §32 Abs.1 und 2 stehen;
 - 2. der Tatbestand der Z1 bereits mindestens zweimal während der vorangegangenen zwölf Monate verwirklicht wurde;
-- 3. die Regulierungsbehörde dem Rundfunkveranstalter, dem Inhaber des Kabelnetzes oder Satelliten und der Kommission der Europäischen Gemeinschaften schriftlich die Annahme der Verwirklichung der Tatbestände der Z1 und 2 sowie die Absicht der vorläufigen Untersagung im Falle der Wiederholung des Tatbestandes nach Z1 mitgeteilt hat und
+- 3. die Regulierungsbehörde dem Rundfunkveranstalter, dem Inhaber des Kabelnetzes oder Satelliten, dem Multiplex-Betreiber oder dem Programmaggregator im Falle der Verbreitung des Programms im Rahmen seines Programmpakets und der Kommission der Europäischen Gemeinschaften schriftlich die Annahme der Verwirklichung der Tatbestände der Z1 und 2 sowie die Absicht der vorläufigen Untersagung im Falle der Wiederholung des Tatbestandes nach Z1 mitgeteilt hat und
 - 4. die Konsultationen mit dem Staat, in dem das Programm verbreitet wird, und der Kommission der Europäischen Gemeinschaften innerhalb von 15 Tagen ab der in Z3 genannten Mitteilung zu keiner gütlichen Regelung geführt haben und der Tatbestand nach Z1 erneut verwirklicht wird.
 (2) Von der Mitteilung an die Kommission der Europäischen Gemeinschaften gemäß Abs.1 Z3 ist die Bundesregierung zu informieren.
 
@@ -765,13 +804,13 @@ Zugang zu Multiplex-Plattformen
 Bei der Entscheidung ist zu berücksichtigen, inwieweit sich für die Tätigkeit des Fernsehveranstalters maßgebliche Umstände seit der Erteilung der Zulassung ohne dessen Zutun geändert haben. Vor der Entscheidung ist im Falle von Programmänderungen nicht-bundesweiter Zulassungen der Landesregierung, in deren Gebiet sich das Versorgungsgebiet dieser nicht-bundesweiten Zulassung befindet, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40054532","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 64","id":"NOR40089220","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Verwaltungsstrafbestimmungen**
 §64. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 4000€ zu bestrafen, wer
 - 1. der Anzeigepflicht nach §4 Abs.6,
 - 2. der Anzeigepflicht nach §6,
-- 3. der Anzeigepflicht nach §9 Abs.1, 3 oder 4,
+- 3. der Anzeigepflicht nach §9,
 - 4. der Anzeigepflicht nach §10 Abs.6 oder 7,
 - 5. der Anzeigepflicht nach §25 Abs.6,
 - 6. der Anzeigepflicht nach §29 Abs.1 oder 3,
@@ -822,7 +861,7 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40077577","since":"2006-05-20","amended_by":"BGBl. I Nr. 66/2006"} -->
+<!-- {"label":"§ 69","id":"NOR40089221","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **In-Kraft-Treten**
 §69. (1) Dieses Bundesgesetz tritt mit 1.August 2001 in Kraft.
@@ -831,6 +870,7 @@ nicht nachkommt.
 (4) Die §§1, 2, 5, 6, 9, 10, 11 Abs.1 und 7, 17 Abs.1, 19, 20 Abs.2, 3 und 7, 21 Abs.1 und 6, 23, 24, 25, 26, 27, 27a bis 27c, 28 Abs.1, 31 Abs.1, 34 Abs.2, 36, 42, 43 Abs.1, 44 Abs.2, 47 Abs.4, 49 Abs.13, 55, 61 Abs.1, 62 Abs.2, 63 Abs.1 und 5, 63a, 64 sowie 67 Abs.7, in der Fassung des Bundesgesetzes BGBl.I Nr.97/2004 treten mit 1.August 2004 in Kraft. Gleichzeitig tritt das Bundesgesetz über die Anwendung von Normen für Fernsehsignale (FS-G), BGBl.I Nr.50/2000 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001, außer Kraft. §32 Abs.4 tritt mit 1.Oktober 2004 in Kraft.
 (5) §10 Abs.5 und §46 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.169/2004 treten mit 1.Jänner 2005 in Kraft.
 (6) §13 samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.66/2006 tritt mit 1.August 2001 in Kraft. Vertragliche Vereinbarungen, die auf Grundlage des §13 in der Fassung des Bundesgesetzes BGBl.I Nr.84/2001 abgeschlossen wurden, bleiben unberührt. §20 Abs.2 und §67 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.66/2006 treten mit 1.Juli 2006 in Kraft.
+(7) §§1, 2, 6, 9, 10, 11, 12, 23, 25, 25a, 26, 28 und 56 samt Überschriften in der Fassung des Bundesgesetzes BGBl.I Nr.52/2007 treten mit 1.August 2007 in Kraft. Mit Ablauf des 31.Dezember 2009 tritt die Bestimmung des §25a Abs.5 Z6 außer Kraft; auf diese Bestimmung gestützte Auflagen sind entsprechend zu befristen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40019544","since":"2001-08-01"} -->
