@@ -41,14 +41,14 @@ language_status: "official"
 (5) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweise auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40069493","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40090399","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
 **Anzuwendende Vorschriften**
 § 2. Für die Beförderung gefährlicher Güter gemäß § 1 Abs. 1 gelten folgende Vorschriften:
 - 1. für die Beförderung gemäß § 1 Abs. 1 Z 1
-das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung der Anlagen A und B, BGBl. III Nr. 156/2004 und der hierzu kundgemachten Fehlerberichtigungen;
+das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung der Anlagen A und B, BGBl. III Nr. 21/2007 und der hierzu kundgemachten Fehlerberichtigungen;
 - 2. für die Beförderung gemäß § 1 Abs. 1 Z 2
-das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), Anhang B - Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern (CIM), Anlage I - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 123/2004 sowie der Änderung BGBl. III Nr. 109/2004 und der hierzu kundgemachten Fehlerberichtigungen;
+das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), BGBl. III Nr. 122/2006, Anhang C - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), in der Fassung der Änderung der Anlage, BGBl. III Nr. 14/2007 und der hierzu kundgemachten Fehlerberichtigungen;
 - 3. für die Beförderung gemäß § 1 Abs. 1 Z 3
 die §§ 5, 9, 12, 13, 14, 16, 35, 40, 103, 109 und 119 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 in der Fassung BGBl. I Nr. 41/2005 und die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 13/2005 in der jeweils geltenden Fassung;
 - 4. für die Beförderung gemäß § 1 Abs. 1 Z 4:
@@ -61,7 +61,7 @@ Kapitel VII des SOLAS-Übereinkommens gemäß § 2 Abs. 1 SSEG, BGBl. Nr. 387/19
   - f) Code for Existing Ships Carrying Liquified Gases in Bulk und
 - 5. für die Beförderung gemäß § 1 Abs. 1 Z 5:
 Anhang 18 des Abkommens über die internationale Zivilluftfahrt, BGBl. Nr. 97/1949, mit nachstehenden technischen Anweisungen:
-International Civil Aviation Organization - Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO - TI) Edition 2005-2006.
+International Civil Aviation Organization - Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO - TI) Edition 2007-2008.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40069494","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
@@ -191,22 +191,20 @@ Der Verlader kann jedoch in den Fällen der Z 1, 4 und 5 auf die ihm von anderen
 Ein Fahrzeug oder Container darf erst zurückgestellt oder wieder verwendet werden, wenn die vorstehend genannten Vorschriften beachtet worden sind. Nimmt der Empfänger die Dienste anderer Beteiligter (Entlader, Reiniger, Entgiftungsstelle usw.) in Anspruch, so hat er geeignete Maßnahmen zu ergreifen, damit gewährleistet ist, dass diesen Vorschriften entsprochen wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40030696","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40090400","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
 **Beförderungsgenehmigung**
 § 8. (1) Beförderungen gefährlicher Güter bedürfen der Genehmigung der Behörde, wenn in den gemäß § 2 in Betracht kommenden Vorschriften eine solche Genehmigung vorgeschrieben ist.
 (2) Über Anträge auf Genehmigungen gemäß Abs. 1 hat der Bundesminister für Verkehr, Innovation und Technologie zu entscheiden.
 (3) Der Antrag hat zu enthalten:
 - 1. die genaue Bezeichnung und Beschreibung der zur Beförderung bestimmten gefährlichen Güter, insbesondere hinsichtlich ihrer chemischen und physikalischen Beschaffenheit,
-- 2. alle in den gemäß § 2 in Betracht kommenden Vorschriften jeweils vorgeschriebenen Angaben und Bescheinigungen,
-- 3. genaue und vollständige Angaben zu den Beförderungsstrecken, Entladeorten, Zeitpunkten des Beginnes und voraussichtlichen Zeitpunkten der Beendigung der Beförderungen sowie Zeitpunkten und Orten der in Aussicht genommenen Fahrtunterbrechungen,
-- 4. den Nachweis, daß die Verwendung der Verpackungen, einschließlich Großverpackungen und Großpackmittel (IBC) als Versandstücke oder der Container oder der Tanks für diese Beförderung zulässig ist, und
-- 5. den Nachweis, daß die Verwendung der zur Beförderung bestimmten Fahrzeuge für diese Beförderung zulässig ist.
-(4) Reichen die gemäß Abs. 3 vorgelegten Unterlagen zur Feststellung des maßgebenden Sachverhaltes zur Entscheidung über den Antrag nicht aus, so hat der Antragsteller auf Verlangen der Behörde weitere Beweismittel beizubringen.
-(5) Die Beförderungsgenehmigung ist zu erteilen, wenn die Zulässigkeit der Beförderung im Sinne dieses Bundesgesetzes gegeben ist. Sie ist, wenn dies nach der Art und Gefährlichkeit der zu befördernden Güter oder wegen anderer Gegebenheiten erforderlich oder im jeweiligen Genehmigungsbescheid festgesetzt ist, unter den entsprechenden Auflagen und zeitlichen, örtlichen oder sachlichen Einschränkungen der Gültigkeit zu erteilen. Ist es zum Schutz der Beförderung vor unbefugten Eingriffen Dritter, zur Wahrung der äußeren und inneren Sicherheit Österreichs, zur Einhaltung der von Österreich übernommenen völkerrechtlichen Verpflichtungen oder um den Schutz von Menschen, fremden Sachen oder sonstigen wichtigen Rechtsgütern zu sichern erforderlich, so hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Inneres die Überwachung der Beförderung durch Organe des öffentlichen Sicherheitsdienstes anzuordnen. Die Genehmigung kann für eine einzelne Beförderung oder für eine begrenzte oder unbegrenzte Anzahl von Beförderungen innerhalb eines bestimmten Zeitraumes erteilt werden. Ein Anspruch auf Genehmigung der Beförderung für eine bestimmte Beförderungsstrecke besteht nicht.
-(6) Wird die Genehmigung gemäß Abs. 5 erteilt, so hat der Bundesminister für Verkehr, Innovation und Technologie die Landeshauptmänner und die Landesregierungen, in deren örtlichem Wirkungsbereich die Beförderung(en) erfolgen soll(en), und die örtlich zuständigen Sicherheitsdirektoren von der Erteilung der Beförderungsgenehmigung unverzüglich zu verständigen und diesen eine Gleichschrift des Genehmigungsbescheides zuzustellen.
+- 2. alle in den gemäß § 2 in Betracht kommenden Vorschriften jeweils vorgeschriebenen Angaben und Bescheinigungen sowie
+- 3. Angaben darüber, wann und wo die Beförderungen stattfinden sollen.
+(4) Reichen die gemäß Abs. 3 vorgelegten Unterlagen zur Feststellung des maßgebenden Sachverhaltes zur Entscheidung über den Antrag nicht aus, so hat der Antragsteller auf Verlangen der Behörde Nachweise der Eignung der vorgesehenen Umschließungsmittel, Fahrzeuge und Beförderungsstrecken oder sonst erforderliche Beweismittel beizubringen.
+(5) Die Beförderungsgenehmigung ist zu erteilen, wenn die Zulässigkeit der Beförderung im Sinne dieses Bundesgesetzes gegeben ist. Sie ist, wenn dies nach der Art und Gefährlichkeit der zu befördernden Güter oder wegen anderer Gegebenheiten erforderlich ist, unter den entsprechenden Auflagen sowie zeitlichen, örtlichen oder sachlichen Einschränkungen der Gültigkeit zu erteilen. Die Genehmigung kann für eine einzelne Beförderung oder für eine begrenzte oder unbegrenzte Anzahl von Beförderungen innerhalb eines bestimmten Zeitraumes erteilt werden. Ein Anspruch auf Genehmigung der Beförderung für eine bestimmte Beförderungsstrecke besteht nicht.
+(6) Ist es zum Schutz der Beförderung vor unbefugten Eingriffen Dritter, zur Wahrung der äußeren und inneren Sicherheit Österreichs, zur Einhaltung der von Österreich übernommenen völkerrechtlichen Verpflichtungen oder um den Schutz von Menschen, fremden Sachen oder sonstigen wichtigen Rechtsgütern zu sichern erforderlich, so hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Inneres die Überwachung der Beförderung durch Organe des öffentlichen Sicherheitsdienstes anzuordnen. Der Bundesminister für Verkehr, Innovation und Technologie hat in diesem Fall die Landeshauptmänner und die Landesregierungen, in deren örtlichem Wirkungsbereich die Beförderung(en) erfolgen soll(en), und die örtlich zuständigen Sicherheitsdirektoren von der Erteilung der Beförderungsgenehmigung unverzüglich zu verständigen und diesen eine Gleichschrift des Genehmigungsbescheides zuzustellen.
 (7) Für die Gültigkeitserklärung von im Ausland erteilten Beförderungsgenehmigungen auf Grund der gemäß § 2 in Betracht kommenden Vorschriften gelten die Abs. 1 bis 6 sinngemäß.
-(8) Die Beförderungsgenehmigung ist unverzüglich zu entziehen oder, wenn dadurch die weitere Beförderung ohne unmittelbare Gefährdung von Personen, Sachen oder der Umwelt möglich ist, durch Auflagen oder zeitliche, örtliche oder sachliche Beschränkungen der Gültigkeit einzuschränken, wenn und insoweit die Voraussetzungen für die Erteilung der Genehmigung nicht mehr gegeben sind. Die Beförderungsgenehmigung ist auch unverzüglich zu entziehen oder einzuschränken, wenn sich die zur Einschränkung der durch die Beförderung entstehenden Gefahren getroffenen Sicherheitsvorschriften oder Maßnahmen als unzureichend erweisen.
+(8) Die Beförderungsgenehmigung ist unverzüglich zu entziehen oder einzuschränken, wenn oder insoweit die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind oder sich die darin festgelegten Vorschriften oder Maßnahmen zur Gewährleistung der Sicherheit der Beförderung als unzureichend erweisen.
 (9) Ein Rechtsmittel gegen einen Bescheid gemäß Abs. 8 hat keine aufschiebende Wirkung.
 (10) Für die Erteilung der Beförderungsgenehmigung ist eine Verwaltungsabgabe in Höhe von 109 Euro zu entrichten.
 
@@ -301,10 +299,10 @@ Anerkennung ...................................... 145 Euro.
 - 2. die Maßnahmen gemäß Z 1 der Europäischen Kommission mitgeteilt und von dieser genehmigt worden sind.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40069497","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+<!-- {"label":"§ 12a","id":"NOR40090401","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
 **Meldungen von Ereignissen**
-§ 12a. Meldungen von Ereignissen mit gefährlichen Gütern an die zuständige Behörde auf Grund der gemäß § 2 in Betracht kommenden Vorschriften sind an das Bundesministerium für Verkehr, Innovation und Technologie zu richten.
+§ 12a. Sind auf Grund der gemäß § 2 in Betracht kommenden Vorschriften Ereignisse mit gefährlichen Gütern an die zuständige Behörde zu melden, sind diese Meldungen im Falle der Vorschriften gemäß § 2 Z 5 an die Austro Control GmbH, sonst an das Bundesministerium für Verkehr, Innovation und Technologie zu richten.
 
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR40069498","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
@@ -340,7 +338,7 @@ Anerkennung ...................................... 145 Euro.
 nicht größer sind als die Mengen, die in den gemäß § 2 in Betracht kommenden Vorschriften als von den Bestimmungen für die Sicherung freigestellt angeführt sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40069499","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40090402","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
 **4. Abschnitt**
 Besondere Bestimmungen über die Beförderung gefährlicher Güter auf
@@ -352,7 +350,7 @@ der Straße
 (1a) Der Beförderer hat im Rahmen des § 7 Abs. 1
 - 1. zu prüfen, ob die zu befördernden gefährlichen Güter nach den gemäß § 2 Z 1 in Betracht kommenden Vorschriften zur Beförderung zugelassen sind;
 - 2. sich zu vergewissern, dass die vorgeschriebenen Unterlagen in der Beförderungseinheit mitgeführt werden;
-- 3. sich durch eine Sichtprüfung zu vergewissern, dass die Fahrzeuge und die Ladung keine offensichtlichen Mängel, keine Undichtheiten oder Risse aufweisen, dass keine Ausrüstungsteile fehlen usw.;
+- 3. sich durch eine Sichtprüfung zu vergewissern, dass die Fahrzeuge und die Ladung keine den gemäß § 2 Z 1 in Betracht kommenden Vorschriften widersprechenden offensichtlichen Mängel, insbesondere keine Undichtheiten oder Risse aufweisen und dass keine Ausrüstungsteile fehlen;
 - 4. sich zu vergewissern, dass bei Tankfahrzeugen, Batterie-Fahrzeugen, festverbundenen Tanks, Aufsetztanks, ortsbeweglichen Tanks, Tankcontainern und Gascontainern mit mehreren Elementen (MEGC) das Datum der nächsten Prüfung nicht überschritten ist;
 - 5. zu prüfen, dass die Fahrzeuge nicht überladen sind;
 - 6. sich zu vergewissern, dass die für die Fahrzeuge vorgeschriebenen Großzettel (Placards) und Kennzeichnungen angebracht sind;
@@ -413,41 +411,33 @@ Anerkennung ...................................... 72 Euro.
 (4) In Gefahrenkategorie III ist einzustufen, wenn der Mangel mit geringer Gefahr hinsichtlich Verletzung von Personen oder Schädigung der Umwelt verbunden und nicht in Gefahrenkategorie I oder II einzustufen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40069503","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+<!-- {"label":"§ 16","id":"NOR40090403","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
-**Anordnung der Unterbrechung und vorläufige Untersagung der Beförderung**
+**Anordnung der Unterbrechung der Beförderung**
 § 16. (1) Bestehen Bedenken, ob die Zulässigkeit der Beförderung gegeben ist, so haben die Behörde oder Organe gemäß § 15 Abs. 1 die Unterbrechung der Beförderung anzuordnen. Die Anordnung der Unterbrechung ist aufzuheben, wenn
 - 1. keine Mängel festgestellt wurden oder
 - 2. nur Mängel festgestellt wurden, welche gemäß § 15a in Gefahrenkategorie III einzustufen sind, und die gegebenenfalls gemäß § 27 Abs. 4 festgesetzte Sicherheit geleistet wurde, oder
-- 3. festgestellte Mängel, welche gemäß § 15a in Gefahrenkategorie II oder I einzustufen sind und an Ort und Stelle (§ 15 Abs. 5) ohne Gefährdung von Personen, Sachen oder der Umwelt und ohne Hilfe von besonders geschulten Personen sowie ohne besondere Werkzeuge und Vorrichtungen behoben werden können, behoben worden sind, und die gegebenenfalls gemäß § 27 Abs. 4 festgesetzte Sicherheit geleistet wurde.
+- 3. festgestellte Mängel, welche gemäß § 15a in Gefahrenkategorie II oder I einzustufen sind und ohne Gefährdung von Personen, Sachen oder der Umwelt und ohne Hilfe von besonders geschulten Personen sowie ohne besondere Werkzeuge und Vorrichtungen behoben werden können, behoben worden sind, und die gegebenenfalls gemäß § 27 Abs. 4 festgesetzte Sicherheit geleistet wurde.
 (2) Solange die Anordnung der Unterbrechung aufrecht ist, darf die Beförderungseinheit, mit der gefährliche Güter befördert werden, nur nach den von der Behörde gemäß § 15 Abs. 1 oder von deren Organen erteilten Anweisungen in Betrieb genommen oder gelenkt werden. Bei drohender Zuwiderhandlung gegen die Anordnung der Unterbrechung oder gegen die Anweisungen sind die Behörde gemäß § 15 Abs. 1 und deren Organe berechtigt, die Fortsetzung der Beförderung durch angemessene Zwangsmaßnahmen, wie Abnahme der Fahrzeugschlüssel, Absperren der Fahrzeuge, Anlegen von technischen Sperren, zu verhindern. Die Zwangsmaßnahmen sind aufzuheben, wenn der Grund für ihre Anordnung weggefallen ist.
 (3) Bei Gefahr im Verzug haben die Behörden oder deren Organe die nächste Katastropheneinsatzstelle unter Bekanntgabe der im oder am Fahrzeug verfügbaren Informationen sowie der sonstigen zur Einleitung der notwendigen Katastrophenbekämpfungsmaßnahmen erforderlichen Angaben unverzüglich zu verständigen. Insoweit dies erforderlich ist, sind von der Behörde und deren Organen, allenfalls unter Heranziehung von Sachverständigen, die zur Verhinderung einer Gefährdung von Personen, Sachen und der Umwelt erforderlichen vorbeugenden Sicherheitsmaßnahmen zu treffen.
 (4) Ergibt sich aus den im oder am Fahrzeug verfügbaren Informationen oder aus den Feststellungen von Sachverständigen, daß die Fortsetzung der Beförderung zur Vermeidung von Gefahren unerläßlich ist, so ist die Anordnung der Unterbrechung aufzuheben. Für die weitere Beförderung sind jedoch von der Behörde gemäß § 15 Abs. 1 und deren Organen die erforderlichen Vorsichtsmaßnahmen zu treffen oder anzuordnen. Die Aufhebung darf nur unter der Bedingung ausgesprochen werden, daß diese Vorsichtsmaßnahmen eingehalten werden. Der Lenker und die Begleitpersonen haben diese Vorsichtsmaßnahmen zu beachten und die Anordnungen zu befolgen, soweit sie ihren Aufgabenbereich betreffen.
-(5) Wird die Anordnung der Unterbrechung der Beförderung nicht aufgehoben, so hat die Behörde gemäß § 15 Abs. 1 dem Beförderer die Beförderung vorläufig zu untersagen. Bei der vorläufigen Untersagung hat die Behörde auch darüber zu entscheiden, was mit der Beförderungseinheit, mit der gefährliche Güter befördert werden, oder mit den beförderten gefährlichen Gütern bis zur Erlassung eines Bescheides gemäß § 8 Abs. 8 oder § 17 Abs. 1 zu geschehen hat. Zu dieser Entscheidung kann die Behörde Sachverständige beiziehen. Bei Beförderungen, die auf Grund einer Beförderungsgenehmigung erfolgen, ist das Dokument über die Beförderungsgenehmigung abzunehmen.
-(6) Gegen die vorläufige Untersagung ist ein abgesondertes Rechtsmittel nicht zulässig. Sie erlischt mit der Erlassung eines Bescheides gemäß § 8 Abs. 8 oder § 17 Abs. 1.
-(7) Die Behörde gemäß § 15 Abs. 1 hat unverzüglich von der vorläufigen Untersagung
-- 1. bei Beförderungen, die auf Grund einer Beförderungsgenehmigung gemäß § 8 erfolgen, den Bundesminister für Verkehr, Innovation und Technologie,
-- 2. in allen anderen Fällen den Landeshauptmann
-zu verständigen und die Bezug habenden Akten sowie die gemäß Abs. 5 abgenommenen Dokumente vorzulegen.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 63/2007)
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 63/2007)
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 63/2007)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12159133","since":"1998-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40090404","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
-**Untersagung und Einschränkung der Beförderung**
-§ 17. (1) Der gemäß § 16 Abs. 7 Z 2 verständigte Landeshauptmann hat dem Beförderer die Beförderung gefährlicher Güter zu untersagen, wenn die weitere Beförderung nicht ohne unmittelbare Gefährdung von Personen, Sachen oder der Umwelt möglich ist. Kann die unmittelbare Gefährdung durch Auflagen oder Bedingungen beseitigt werden, so ist die weitere Beförderung nur unter diesen Auflagen und Bedingungen zu genehmigen. Ist die weitere Beförderung auch ohne zusätzliche Auflagen oder Bedingungen ohne unmittelbare Gefährdung möglich, so ist die vorläufige Untersagung aufzuheben.
-(2) Bei der Untersagung oder Einschränkung gemäß Abs. 1 ist, insoweit hierüber nicht schon bei der vorläufigen Untersagung entschieden worden ist, auch auszusprechen, welche Maßnahmen, insbesondere zum Schutz der Sicherheit des Lebens und der Gesundheit von Menschen und der Sicherheit von Sachen und der Umwelt, zu treffen sind. Wird die Beförderung untersagt, so hat der Landeshauptmann auch anzuordnen, auf welche Weise und unter welchen Maßnahmen die Beförderungseinheit, mit der gefährliche Güter befördert werden, oder die gefährlichen Güter auf kürzestem Weg von den Straßen mit öffentlichem Verkehr zu entfernen sind. Hiebei hat er darauf Bedacht zu nehmen, daß diese Entfernung unter möglichster Vermeidung von unmittelbaren Gefahren für Personen, Sachen oder die Umwelt erfolgen kann und transportwirtschaftlich zumutbar ist.
-(3) Ein Rechtsmittel gegen einen auf Grund des Abs. 1 erlassenen Bescheid hat keine aufschiebende Wirkung.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR12159134","since":"1998-09-01"} -->
-
-Verfahren bei der Untersagung und Einschränkung der Beförderung und
-der Entziehung und Einschränkung der Beförderungsgenehmigung
-§ 18. (1) Die gemäß § 16 Abs. 7 jeweils verständigte Behörde hat unverzüglich zu prüfen, ob die Beförderungsgenehmigung gemäß § 8 Abs. 8 zu entziehen oder einzuschränken oder die Beförderung gemäß § 17 Abs. 1 zu untersagen oder einzuschränken ist.
-(2) Der Lenker hat auf Verlangen der Behörde gemäß Abs. 1 alle Nachweise und sonstigen Unterlagen, die bei der Beförderung mitgeführt werden müssen, vorzulegen. Wenn dies für eine Prüfung im Sinne des Abs. 1 erforderlich, ohne Gefährdung von Personen, Sachen oder der Umwelt möglich und nach den gemäß § 2 Z 1 in Betracht kommenden Vorschriften zulässig ist, sind auf Verlangen der Behörde gemäß Abs. 1 die hiefür notwendigen Mengen oder Teile beförderter Stoffe ohne Anspruch auf Entschädigung zur Verfügung zu stellen.
-(3) Wird die Entziehung oder Einschränkung der Beförderungsgenehmigung ausgesprochen, so ist der Bescheid über die Beförderungsgenehmigung, wenn er nicht gemäß § 16 Abs. 5 abgenommen worden ist, unverzüglich abzunehmen.
-(4) Der Lenker hat den Bescheid über die Einschränkung der Beförderung oder der Beförderungsgenehmigung bei den Begleitpapieren mitzuführen und ihn auf Verlangen eines Organes des öffentlichen Sicherheitsdienstes diesem auszuhändigen.
-(5) Der Lenker gilt hinsichtlich der gemäß § 8 Abs. 8 sowie gemäß §§ 16 und 17 erlassenen Anordnungen und Bescheide als Vertreter des Beförderers, wenn nicht dieser selbst oder ein von ihm schriftlich Bevollmächtigter an der Beförderung teilnimmt.
+**Genehmigung der weiteren Beförderung, Einschränkung oder Untersagung der Beförderung**
+§ 17. (1) Wurde die Anordnung der Unterbrechung der Beförderung nicht gemäß § 16 aufgehoben, so hat die Behörde unverzüglich zu prüfen, ob die weitere Beförderung einzuschränken oder zu untersagen ist. Hierfür hat der Lenker auf ihr Verlangen alle Nachweise und sonstigen Unterlagen, die bei der Beförderung mitgeführt werden müssen, vorzulegen. Wenn dies ohne Gefährdung von Personen, Sachen und der Umwelt möglich und nach den gemäß § 2 Z 1 in Betracht kommenden Vorschriften zulässig ist, sind ihr außerdem auf Verlangen die für die Prüfung notwendige Mengen oder Teile beförderter Stoffe ohne Anspruch auf Entschädigung zur Verfügung zu stellen.
+(2) Je nach Ergebnis der Prüfung gemäß Abs. 1 hat die Behörde mit Bescheid
+- 1. die weitere Beförderung zu genehmigen, wenn diese ohne zusätzliche Auflagen oder Bedingungen ohne unmittelbare Gefährdung möglich ist, oder
+- 2. die weitere Beförderung unter Auflagen und Bedingungen zu genehmigen, wenn die unmittelbare Gefährdung nur durch diese Auflagen oder Bedingungen beseitigt werden kann, oder
+- 3. die Beförderung gefährlicher Güter zu untersagen, wenn die weitere Beförderung nicht ohne unmittelbare Gefährdung von Personen, Sachen oder der Umwelt möglich ist.
+(3) Bei der Einschränkung oder Untersagung gemäß Abs. 2 Z 2 und 3 ist auszusprechen, welche Maßnahmen, insbesondere zum Schutz der Sicherheit des Lebens und der Gesundheit von Menschen und der Sicherheit von Sachen und der Umwelt, zu treffen sind. Bei der Untersagung gemäß Abs. 2 Z 3 ist auch anzuordnen, auf welche Weise und unter welchen Maßnahmen die Beförderungseinheit, mit der gefährliche Güter befördert werden, oder die gefährlichen Güter auf kürzestem Weg von den Straßen mit öffentlichem Verkehr zu entfernen sind. Hierbei ist darauf Bedacht zu nehmen, dass diese Entfernung unter möglichster Vermeidung von unmittelbaren Gefahren für Personen, Sachen oder die Umwelt erfolgen kann und transportwirtschaftlich zumutbar ist.
+(4) Wurde ein Bescheid gemäß Abs. 2 Z 1 oder 2 erlassen, so ist dieser vom Lenker während der weiteren Beförderung bei den Begleitpapieren mitzuführen und auf Verlangen eines Organes des öffentlichen Sicherheitsdienstes diesem auszuhändigen.
+(5) Der Lenker gilt hinsichtlich der gemäß §§ 16 und 17 erlassenen Anordnungen und Bescheide als Vertreter des Beförderers, wenn nicht dieser selbst oder ein von ihm schriftlich Bevollmächtigter an der Beförderung teilnimmt.
+(6) Rechtsmittel gegen einen auf Grund des Abs. 2 erlassenen Bescheid haben keine aufschiebende Wirkung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40069504","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
@@ -573,12 +563,12 @@ Anerkennung ...................................... 72 Euro.
 Anerkennung ...................................... 145 Euro.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40069511","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+<!-- {"label":"§ 25","id":"NOR40090405","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
 **9. Abschnitt**
 **Behörden und Sachverständige, Strafbestimmungen, Schluß- und Übergangsbestimmungen**
 **Zuständige Behörden**
-§ 25. (1) Für die auf Grund dieses Bundesgesetzes durchzuführenden Amtshandlungen und für die Durchführung der Verwaltungsstrafverfahren wegen Übertretungen im Sinne des § 27 sind, wenn in diesem Bundesgesetz nicht anderes bestimmt ist, die in den verkehrsträgerspezifischen generellen Vorschriften (§ 3 Z 9) bestimmten Behörden zuständig.
+§ 25. (1) Für die auf Grund dieses Bundesgesetzes durchzuführenden Amtshandlungen und für die Durchführung der Verwaltungsstrafverfahren wegen Übertretungen im Sinne des § 27 sind, wenn in diesem Bundesgesetz nicht anderes bestimmt ist, die in den verkehrsträgerspezifischen generellen Vorschriften (§ 3 Z 9) bestimmten Behörden zuständig. Bei Beförderungen gemäß § 1 Abs. 1 Z 2 bis 5 sind die Verwaltungsstrafverfahren wegen Übertretungen im Sinne des § 27 von den Bezirksverwaltungsbehörden zu führen.
 (2) Bei Beförderungen gemäß § 1 Abs. 1 Z 1 hat an der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde, die Bundespolizeidirektion und den Landeshauptmann die Bundespolizei mitzuwirken. Die Bundespolizei hat
 - 1. die Einhaltung der Vorschriften dieses Bundesgesetzes, der auf Grund dieses Bundesgesetzes erlassenen Verordnungen und der anderen gemäß § 2 in Betracht kommenden Vorschriften zu überwachen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu treffen und
@@ -586,7 +576,7 @@ Anerkennung ...................................... 145 Euro.
 (3) Die Erlassung von Verordnungen auf Grund dieses Bundesgesetzes obliegt dem Bundesminister für Verkehr, Innovation und Technologie.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40069512","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+<!-- {"label":"§ 26","id":"NOR40090406","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
 **Sachverständige**
 § 26. (1) Behördlich anerkannte Prüfstellen und Sachverständige im Sinne der gemäß § 2 in Betracht kommenden Vorschriften sind, im Rahmen ihrer Befugnisse,
@@ -597,9 +587,10 @@ Anerkennung ...................................... 145 Euro.
 Für die gemäß Z 2, 3 oder 4 Tätigen dürfen keine Interessenskonflikte vorliegen.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie hat Prüfstellen und Sachverständigen gemäß Abs. 1 auf deren Antrag die zur Kennzeichnung der von ihnen geprüften, überprüften oder zugelassenen Verpackungen, einschließlich Großverpackungen und Großpackmittel (IBC) oder der von ihnen geprüften, überprüften oder zugelassenen Tanks auf Grund der gemäß § 2 in Betracht kommenden Vorschriften erforderliche Kurzbezeichnung oder Art der Zulassungsnummer zuzuweisen, aus welcher die Prüfstelle oder der Sachverständige feststellbar ist.
 (3) Die Kennzeichnung der Verpackungen und Tanks gemäß Abs. 2 hat „A/X..... – Y.....“ zu lauten, wobei X für die gemäß Abs. 2 zugewiesene bzw. gemäß § 29 Abs. 2 weiterhin gültige Kurzbezeichnung der Prüfstelle oder des Sachverständigen und Y für eine von der Prüfstelle oder dem Sachverständigen frei gewählte numerische oder alphanumerische Zeichenfolge zwecks Registrierung steht. Sind Gefäße nach den Bestimmungen der Verordnung des Bundesministers für Wirtschaft und Arbeit über ortsbewegliche Druckgeräte (ortsbewegliche Druckgeräteverordnung - ODGVO), BGBl. II Nr. 291/2001 in der jeweils geltenden Fassung gekennzeichnet, so gilt diese Kennzeichnung auch als solche gemäß diesem Absatz.
+(4) Bei der Ausstellung von Zulassungsbescheinigungen für Fahrzeuge gemäß den in § 2 Z 1 GGBG angeführten Vorschriften haben Prüfstellen und Sachverständige gemäß Abs. 1 in dem dafür vorgesehenen Feld eine Bescheinigungsnummer einzutragen, die folgendermaßen lautet: A/X – Y. Dabei steht X für eine vom Bundesminister für Verkehr, Innovation und Technologie der Prüfstelle oder dem Sachverständigen auf Antrag zu diesem Zweck zugewiesene Identifizierungsnummer und Y für eine von der Prüfstelle oder dem Sachverständigen zur Registrierung frei gewählte numerische oder alphanumerische Zeichenfolge. Diese Zulassungsbescheinigungen sind öffentliche Urkunden. Werden sie nicht vom Aussteller verlängert, sind sie neu auszustellen. Über Ausstellung und Verlängerung sowie die zugrundeliegenden Untersuchungen hat der Aussteller ein Verzeichnis zu führen, das mindestens sieben Jahre lang aufzubewahren und den mit Angelegenheiten des Kraftfahr- oder Gefahrgutwesens befassten Behörden auf Verlangen vorzulegen ist. Enthalten Genehmigungsbescheide auf Grund außer Kraft getretener Bestimmungen auch Angaben, die in den Zulassungsbescheinigungen enthalten sein müssen oder mussten, wie insbesondere Fahrzeugbezeichnung, Tankcodierung und Wirkung der Dauerbremsanlage, so sind diese unbeachtlich.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40069513","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+<!-- {"label":"§ 27","id":"NOR40090407","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
 **Strafbestimmungen, besondere Vorschriften für das Strafverfahren**
 § 27. (1) Wer
@@ -609,39 +600,35 @@ Für die gemäß Z 2, 3 oder 4 Tätigen dürfen keine Interessenskonflikte vorli
 - 4. Lehrgänge zur besonderen Ausbildung gemäß § 24c Abs. 1 veranstaltet, ohne dass diese von der Behörde anerkannt worden sind,
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1000 Euro bis 50 000 Euro, im Fall ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Wer
-- 1. als Absender gefährliche Güter entgegen § 7 Abs. 3 Z 1 zur Beförderung übergibt oder
-- 2. als Verlader gefährliche Güter entgegen § 7 Abs. 8 Z 1 verlädt oder übergibt oder
-- 3. als Beförderer gefährliche Güter entgegen § 13 Abs. 1a Z 1 oder 8, § 23 Abs. 2 1. Satz oder Z 1 oder 4 oder § 24a Abs. 1 Z 1 oder 8 befördert oder
-- 4. entgegen § 11 Abs. 1 keinen oder einen nicht ausreichend qualifizierten Gefahrgutbeauftragten benennt oder einen Gefahrgutbeauftragten benennt oder einsetzt, obwohl dieser entgegen § 11 Abs. 5 keinen gültigen Schulungsnachweis besitzt,
-begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 750 Euro bis 50 000 Euro, im Fall ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
-(3) Wer
-  - 1. als Absender gefährliche Güter entgegen § 7 Abs. 3 Z 2 oder 4 oder § 13 Abs. 1 Z 1 oder § 23 Abs. 1 zur Beförderung übergibt oder
-  - 2. als Auftraggeber gefährliche Güter entgegen § 7 Abs. 4 befördern lässt oder
-  - 3. als Befüller entgegen § 7 Abs. 6, § 23 Abs. 3 oder § 24a Abs. 3 Tanks, Ladetanks, Batterie-Fahrzeuge, Batteriewagen oder Gascontainer mit mehreren Elementen (MEGC) oder Fahrzeuge oder Container für Güter in loser Schüttung befüllt oder die gefährlichen Güter zur Beförderung vorbereitet oder Fahrzeuge nicht kontrolliert oder
-  - 4. als Verlader gefährliche Güter entgegen § 7 Abs. 8 Z 2, 3, 4 oder 5 oder § 24a Abs. 4 verlädt oder übergibt oder
-  - 5. als Beförderer gefährliche Güter entgegen § 13 Abs. 1a Z 2, 3, 4, 6, 7, 9 oder 10 oder § 23 Abs. 2 Z 2, 3 oder 6 oder § 24a Abs. 1 Z 2, 3, 4, 5, 6 oder 7 befördert oder
-  - 6. als Lenker entgegen § 13 Abs. 2 bis 4, § 15 Abs. 5 und 6 oder § 18 Abs. 2 und 4 eine Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb nimmt oder lenkt, Begleitpapiere oder Ausstattungsgegenstände nicht mitführt oder nicht auf Verlangen aushändigt, der Behörde nicht auf Verlangen die notwendigen Mengen oder Teile der beförderten gefährlichen Güter zur Verfügung stellt oder die in § 18 Abs. 2 angeführten Nachweise oder sonstigen Unterlagen vorlegt oder den Bescheid über die Einschränkung der Beförderung oder der Beförderungsgenehmigung nicht mitführt oder nicht auf Verlangen aushändigt oder
-  - 7. als Verpacker entgegen § 7 Abs. 5 gefährliche Güter verpackt oder Versandstücke mit gefährlichen Gütern zur Beförderung vorbereitet oder
-  - 8. als Betreiber eines Tankcontainers, eines ortsbeweglichen Tanks oder eines Kesselwagens entgegen § 7 Abs. 7 nicht für die Einhaltung der ihn betreffenden Bestimmungen sorgt oder
-  - 9. als Empfänger entgegen § 7 Abs. 9 oder § 24a Abs. 5 die ihn betreffenden Bestimmungen nicht einhält oder
-- 10. als Unternehmensleiter entgegen § 11 Abs. 2 seine Verantwortung hinsichtlich des Gefahrgutbeauftragten nicht wahrnimmt oder
-- 11. als Gefahrgutbeauftragter entgegen § 11 Abs. 2 seine Aufgaben nicht wahrnimmt oder
-- 12. entgegen § 16 Abs. 2 erster Satz eine Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb nimmt oder lenkt oder
-- 13. entgegen § 16 Abs. 4 letzter Satz die getroffenen Vorsichtsmaßnahmen nicht beachtet oder Anordnungen nicht befolgt oder
-- 14. einer gemäß § 16 Abs. 5 getroffenen Entscheidung zuwiderhandelt oder
-- 15. die gemäß § 17 Abs. 1 und 2 angeordneten Maßnahmen nicht trifft oder nicht befolgt oder
-- 16. in sonstiger Weise den in § 2 Z 1 bis 4 angeführten Vorschriften oder den Vorschriften dieses Bundesgesetzes zuwiderhandelt oder
-- 17. den auf Grund dieses Bundesgesetzes erlassenen Verordnungen zuwiderhandelt oder
-- 18. den auf Grund der in § 2 Z 1 bis 4 angeführten Vorschriften, dieses Bundesgesetzes oder einer Verordnung erlassenen Bescheiden zuwiderhandelt,
+- 1. als Absender gefährliche Güter entgegen § 7 Abs. 3 oder § 13 Abs. 1 oder § 23 Abs. 1 zur Beförderung übergibt oder
+- 2. als Auftraggeber gefährliche Güter entgegen § 7 Abs. 4 befördern lässt oder
+- 3. als Verpacker entgegen § 7 Abs. 5 gefährliche Güter verpackt oder Versandstücke mit gefährlichen Gütern zur Beförderung vorbereitet oder
+- 4. als Befüller entgegen § 7 Abs. 6, § 23 Abs. 3 oder § 24a Abs. 3 Tanks, Ladetanks, Batterie-Fahrzeuge, Batteriewagen oder Gascontainer mit mehreren Elementen (MEGC) oder Fahrzeuge oder Container für Güter in loser Schüttung befüllt oder die gefährlichen Güter zur Beförderung vorbereitet oder Fahrzeuge nicht kontrolliert oder
+- 5. als Betreiber eines Tankcontainers, eines ortsbeweglichen Tanks oder eines Kesselwagens entgegen § 7 Abs. 7 nicht für die Einhaltung der ihn betreffenden Bestimmungen sorgt oder
+- 6. als Verlader gefährliche Güter entgegen § 7 Abs. 8 oder § 24a Abs. 4 verlädt oder übergibt oder
+- 7. als Empfänger entgegen § 7 Abs. 9 oder § 24a Abs. 5 die ihn betreffenden Bestimmungen nicht einhält oder
+- 8. als Beförderer gefährliche Güter entgegen § 13 Abs. 1a oder § 23 Abs. 2 oder § 24a Abs. 1 befördert oder
+- 9. als Lenker entgegen § 13 Abs. 2 bis 4, § 15 Abs. 5 und 6 oder § 17 Abs. 1 und 4 eine Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb nimmt oder lenkt, Begleitpapiere oder Ausstattungsgegenstände nicht mitführt oder nicht auf Verlangen aushändigt, der Behörde nicht auf Verlangen die notwendigen Mengen oder Teile der beförderten gefährlichen Güter zur Verfügung stellt oder nicht die in § 17 Abs. 1 angeführten Nachweise oder sonstigen Unterlagen vorlegt oder nicht den Bescheid gemäß § 17 Abs. 4 mitführt oder diesen nicht auf Verlangen aushändigt,
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist,
-  - a) wenn gemäß § 15a in Gefahrenkategorie I einzustufen ist, mit einer Geldstrafe von 750 Euro bis 50 000 Euro oder
-  - b) wenn gemäß § 15a in Gefahrenkategorie II einzustufen ist, mit einer Geldstrafe von 100 Euro bis 4000 Euro oder
-  - c) wenn gemäß § 15a in Gefahrenkategorie III einzustufen ist mit einer Geldstrafe bis 70 Euro,
+  - a) wenn gemäß § 15a in Gefahrenkategorie I einzustufen ist, mit einer Geldstrafe von 750 Euro bis 50 000 Euro, im Fall der Ziffer 9 mit einer Geldstrafe von 150 Euro bis 6000 Euro oder
+  - b) wenn gemäß § 15a in Gefahrenkategorie II einzustufen ist, mit einer Geldstrafe von 110 Euro bis 4000 Euro oder
+  - c) wenn gemäß § 15a in Gefahrenkategorie III einzustufen ist mit einer Geldstrafe bis 80 Euro,
 im Fall der Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe zu bestrafen, die bei Geldstrafen gemäß lit. a oder b bis zu sechs Wochen betragen kann. Geldstrafen gemäß lit. c können auch durch Organstrafverfügung gemäß § 50 VStG eingehoben werden.
-(4) Als vorläufige Sicherheit im Sinne des § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung gemäß Abs. 2 oder gemäß Abs. 3 lit. a ein Betrag bis 7 500 Euro, bei Verdacht einer Übertretung gemäß Abs. 3 lit. b ein Betrag bis 2 500 Euro festgesetzt werden. Der Lenker der Beförderungseinheit gilt als Vertreter des Beförderers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
+(3) Wer
+- 1. entgegen § 11 Abs. 1 keinen oder einen nicht ausreichend qualifizierten Gefahrgutbeauftragten benennt oder einen Gefahrgutbeauftragten benennt oder einsetzt, obwohl dieser entgegen § 11 Abs. 5 keinen gültigen Schulungsnachweis besitzt, oder
+- 2. als Unternehmensleiter entgegen § 11 Abs. 2 seine Verantwortung hinsichtlich des Gefahrgutbeauftragten nicht wahrnimmt oder
+- 3. als Gefahrgutbeauftragter entgegen § 11 Abs. 2 seine Aufgaben nicht wahrnimmt oder
+- 4. entgegen § 16 Abs. 2 erster Satz eine Beförderungseinheit, mit der gefährliche Güter befördert werden, in Betrieb nimmt oder lenkt oder
+- 5. entgegen § 16 Abs. 4 letzter Satz die getroffenen Vorsichtsmaßnahmen nicht beachtet oder Anordnungen nicht befolgt oder
+- 6. die gemäß § 17 Abs. 2 und 3 angeordneten Maßnahmen nicht trifft oder nicht befolgt oder
+- 7. in sonstiger Weise den in § 2 Z 1 bis 4 angeführten Vorschriften oder den Vorschriften dieses Bundesgesetzes zuwiderhandelt oder
+- 8. den auf Grund dieses Bundesgesetzes erlassenen Verordnungen zuwiderhandelt oder
+- 9. den Auflagen eines auf Grund der in § 2 Z 1 bis 4 angeführten Vorschriften, dieses Bundesgesetzes oder einer Verordnung erlassenen Bescheides zuwiderhandelt,
+begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 110 Euro bis 4000 Euro, im Fall ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+(4) Als vorläufige Sicherheit im Sinne des § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung gemäß Abs. 2 ein Betrag festgesetzt werden, der im Falle der lit. a Z 1 bis 8 7 500 Euro, im Falle der Z 9 sowie der lit. b 2 500 Euro und im Falle der lit. c das Höchstmaß der angedrohten Geldstrafe nicht übersteigt, und bei Verdacht einer Übertretung gemäß Abs. 3 ein Betrag bis 2 500 Euro festgesetzt werden. Der Lenker der Beförderungseinheit gilt als Vertreter des Beförderers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 (5) Die Behörde hat im Straferkenntnis im Sinne des § 57 VStG auch über die aus einer Übertretung gemäß Abs. 2 oder 3 abgeleiteten privatrechtlichen Ansprüche des Straßenerhalters und der den Aufwand der Katastropheneinsatzorgane tragenden Gebietskörperschaft gegen die Beschuldigten zu entscheiden.
 (6) Bei der Einbringung von Fahrzeugen in das Bundesgebiet sind Übertretungen gemäß Abs. 2 oder 3 auch strafbar, wenn sie auf dem Wege von einer österreichischen Grenzabfertigungsstelle, die auf ausländischem Gebiet liegt, zur Staatsgrenze begangen werden. Auch der Versuch einer solchen Übertretung ist strafbar.
-(7) In den Fällen des Abs. 2 Z 3 und Abs. 3 Z 5 gilt als Tatort der Ort der Betretung.
+(7) In den Fällen des Abs. 2 Z 8 gilt als Tatort der Ort der Betretung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12159144","since":"1998-09-01"} -->
@@ -662,12 +649,13 @@ im Fall der Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe zu bestrafen, die
 - 12. die Verordnung des Bundesministers für Verkehr über die Beförderung gefährlicher Güter mit österreichischen Frachtschiffen, BGBl. Nr. 565/1982.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40069514","since":"2005-10-28","amended_by":"BGBl. I Nr. 118/2005"} -->
+<!-- {"label":"§ 29","id":"NOR40090408","since":"2007-08-01","amended_by":"BGBl. I Nr. 63/2007"} -->
 
 **Übergangsbestimmungen**
 § 29. (1) Fahrzeuge gemäß § 3 Z 8 lit. a, die vor dem 1. Jänner 1997 gebaut wurden, dürfen, wenn sie zwar nicht diesem Bundesgesetz entsprechen, aber nach den am 31. Dezember 1996 geltenden österreichischen Rechtsvorschriften gebaut wurden, bis zum 31. Dezember 2011 für den Vorschriften gemäß § 2 Z 1 unterliegende Beförderungen weiter verwendet werden, wenn sie auf dem nach den am 31. Dezember 1996 geltenden österreichischen Rechtsvorschriften erforderlichen Sicherheitsstand gehalten werden. Dasselbe gilt für die Weiterverwendung von Fahrzeugen gemäß § 3 Z 8 lit. b für den Vorschriften gemäß § 2 Z 2 unterliegende Beförderungen.
 (2) Ungeachtet des in § 28 bestimmten Außerkrafttretens der dort genannten Rechtsvorschriften bleiben auf deren Grundlage erteilte Genehmigungen, Bewilligungen, Anerkennungen und Bestätigungen sowie ausgestellte Bescheinigungen und angebrachte Kennzeichnungen im bisherigen Ausmaß gültig. Hatten die betreffenden Erteilungen, Ausstellungen und Anbringungen eine befristete Geltung, so erlischt ihre Gültigkeit mit Fristablauf. Verlängerungen auf Grundlage dieses Bundesgesetzes oder einer Verordnung hierzu sind jedoch bei Einhaltung der Bestimmungen dieses Bundesgesetzes und der Verordnung zulässig.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 118/2005)
+(3) Bis 30. November 2007 dürfen Zulassungsbescheinigungen gemäß § 26 Abs. 4 unter Verwendung von Kurzbezeichnungen gemäß § 26 Abs. 3 anstelle der vorgesehenen Identifizierungsnummern ausgestellt werden.
+(4) Verfahren gemäß den §§ 16 bis 18 sind nach deren bisheriger Fassung zu Ende zu führen, wenn zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 63/2007 bereits eine vorläufige Untersagung erlassen worden ist.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40030716","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
@@ -679,25 +667,22 @@ im Fall der Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe zu bestrafen, die
 - 3. in allen übrigen Fällen der Bundesminister für Verkehr, Innovation und Technologie.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40069515","since":"2005-10-28"} -->
+<!-- {"label":"Art. 2","id":"NOR40090409","since":"2007-08-01"} -->
 
 **Artikel 2**
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
-**(Anm.: aus BGBl. I Nr. 118/2005, zu den §§ 2, 3, 7, 11, 12a, 12b, 13, 14, 15, 15a, 16, 19, 20, 22, 23, 24, 24a, 24c, 25, 26, 27 und 29, BGBl. I Nr. 145/1998)**
-Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.7.1998, S. 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5.8.1998, S. 18, unter der Notifikationsnummer 2004/30/A notifiziert.
+**(Anm.: aus BGBl. I Nr. 63/2007, zu den §§ 2, 8, 12a, 13, 16, 17, 25, 26, 27 und 29, BGBl. I Nr. 145/1998)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.7.1998, S. 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5.8.1998, S. 18, unter der Notifikationsnummer 2007/168/A notifiziert.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40069516","since":"2005-10-28"} -->
+<!-- {"label":"Art. 3","id":"NOR40090410","since":"2007-08-01"} -->
 
 **Artikel 3**
 **Bezugnahme auf Richtlinien**
-**(Anm.: aus BGBl. I Nr. 118/2005, zu den §§ 0, 2, 3, 7, 11, 12a, 12b, 14, 15, 15a, 16, 19, 20, 21, 23, 27 und 29, BGBl. I Nr. 145/1998)**
+**(Anm.: aus BGBl. I Nr. 63/2007, u § 1, BGBl. I Nr. 145/1998)**
 Es werden in österreichisches Recht umgesetzt:
-- 1. durch Artikel 1 Z 1, 2, 4, 5, 8, 10, 13, 25 und 38 dieses Bundesgesetzes
-  - a) die Richtlinie 2004/111/EG zur fünften Anpassung der Richtlinie 94/55/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für den Gefahrguttransport auf der Straße an den technischen Fortschritt, ABl. Nr. L 365 vom 10.12.2004, S. 25 und
-  - b) die Richtlinie 2004/89/EG zur fünften Anpassung der Richtlinie 96/49/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter an den technischen Fortschritt, ABl. Nr. L 293 vom 16.09.2004, S. 14 und
-  - c) die Richtlinie 2004/110/EG zur sechsten Anpassung der Richtlinie 96/49/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter an den technischen Fortschritt, ABl. Nr. L 365 vom 10.12.2004, S. 24.
-- 2. durch Artikel 1 Z 1, 15, 16, 18 bis 23 und 37 dieses Bundesgesetzes die Richtlinie der Kommission 2004/112/EG zur Anpassung der Richtlinie 95/50/EG des Rates über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße an den technischen Fortschritt, ABl. Nr. L 367 vom 14.12.2004, S. 23.
+- 1. durch Artikel 1 Z 1 dieses Bundesgesetzes die Richtlinie 2006/89/EG zur sechsten Anpassung der Richtlinie 94/55/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für den Gefahrguttransport auf der Straße an den technischen Fortschritt, ABl. Nr. L 305 vom 4.11.2006, S. 4 und
+- 2. durch Artikel 1 Z 2 dieses Bundesgesetzes die Richtlinie 2006/90/EG zur siebten Anpassung der Richtlinie 96/49/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter an den technischen Fortschritt, ABl. Nr. L 305 vom 4.11.2006, S. 6.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40030718","since":"2002-05-25"} -->
