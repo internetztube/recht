@@ -36,9 +36,9 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 § 2a. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Rechtsgeschäfte abzuschließen, durch die das Risiko des Gesamtportfolios aus Haftungen gemäß §§ 1 und 2 verbessert wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40009655","since":"2000-07-28","amended_by":"BGBl. I Nr. 63/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40089508","since":"2007-08-01","amended_by":"BGBl. I Nr. 58/2007"} -->
 
-§ 3. (1) Der jeweils ausstehende Gesamtbetrag der gemäß §§ 1 und 2 übernommenen Haftungen darf 35 Milliarden Euro nicht übersteigen.
+§ 3. (1) Der jeweils ausstehende Gesamtbetrag der gemäß §§ 1 und 2 übernommenen Haftungen darf 45 Milliarden Euro nicht übersteigen.
 (2) Auf den Haftungsrahmen sind anzurechnen:
 - 1. die gedeckten Grundbeträge (Höchstbeträge im Ausmaß der Deckungsquote) aus Haftungen gemäß § 1 Abs. 1 und 3;
 - 2. die Summe des gemeldeten Finanzierungsbedarfes und der bei Nichtmeldung als Finanzierungsbedarf geltenden Höchstbeträge aus Haftungen gemäß § 2.
@@ -97,11 +97,11 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 § 9. (Verfassungsbestimmung) Das Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200/1964, in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 267/1980 tritt am 31. Mai 1981 außer Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40067420","since":"2005-08-12","amended_by":"BGBl. I Nr. 95/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40089509","since":"2007-08-01","amended_by":"BGBl. I Nr. 58/2007"} -->
 
 § 10. (Verfassungsbestimmung) (1) Diese Bundesgesetz tritt am 1. Juni 1981 in Kraft.
 (2) Die zu seiner Durchführung zu erlassenden Verordnungen können schon an dem auf die Kundmachung folgenden Tag erlassen werden, sie treten jedoch frühestens gleichfalls am 1. Juni 1981 in Kraft.
-(3) Das Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215 in der Fassung BGBl. I Nr. 95/2005 tritt mit Ablauf des 31. Dezember 2010 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
+(3) Das Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der Fassung BGBl. I Nr. 58/2007 tritt mit Ablauf des 31. Dezember 2012 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12073213","since":"1981-06-01"} -->
