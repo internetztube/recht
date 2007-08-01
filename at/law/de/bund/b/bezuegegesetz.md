@@ -728,12 +728,13 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
   - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen um jeweils 11,7 Prozentpunkte.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40085967","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40089070","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 ABSCHNITT III
 **Artikel VII**
 **Übergangsbestimmungen**
-§ 45. (1) Dieses Bundesgesetz tritt am 1. Juli 1972 in Kraft. In diesem Zeitpunkt treten die Bundesgesetze vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes und vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird, außer Kraft.
+§ 45. (1) Dieses Bundesgesetz tritt am 1. Juli 1972 in Kraft. In diesem Zeitpunkt treten die Bundesgesetze vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes und vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden und das Bundesgesetz vom 29.
+Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird, außer Kraft.
 (2) Es treten in Kraft:
 - 1. Die §§ 44a, 45a und 45b in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
 - 2. die §§ 29 bis 29b, § 34 Abs. 3, § 43 und § 49b in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
@@ -743,13 +744,14 @@ ABSCHNITT III
 - 2. § 28 Abs. 2 in der Fassung des Art. VI Z 1 lit. b des Bundesgesetzes BGBl. Nr. 665/1994, § 31 in der Fassung des Art. VI Z 2 lit. b des Bundesgesetzes BGBl. Nr. 665/1994, § 34 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 und § 44 Abs. 1 in der Fassung des Art. VI Z 4 lit. b des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994.
 (5) (Verfassungsbestimmung) § 16a Abs. 2 Z 1 und 2 und Abs. 7a bis 8 und § 50 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 treten mit 1. Jänner 1995 in Kraft.
 (6) Es treten in Kraft:
-- 1. hinsichtlich der obersten Organe nach § 1: § 14 Abs. 1 bis 3 und 5 bis 10 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 9. Oktober 1994,
+- 1. hinsichtlich der obersten Organe nach § 1: § 14 Abs. 1 bis 3 und 5 bis 10 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 Mit 9. Oktober 1994,
 - 2. der Titel, § 1 Abs. 1, § 6, § 7 Abs. 2 bis 4, § 9 Abs. 2, § 10 Abs. 1 bis 3, § 16 Abs. 3, § 17 Abs. 2, § 18 Abs. 1, § 19 Abs. 1, § 19a, Art. IIIa (§§ 23a bis 23i), § 25 Abs. 2 lit. a, § 25 Abs. 4 und 5, § 29, § 29a Abs. 3 und 6, § 35 Abs. 1 und 4, § 38, § 41 Abs. 3 Art. VIa (§§ 44a bis 44l), Art. VIb, § 44m und § 47a in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
 - 3. hinsichtlich des Entfalls des Vizepräsidenten des Rechnungshofes: § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
 - 4. hinsichtlich der Mitglieder des Europäischen Parlaments: § 10 Abs. 3, § 14 Abs. 1 bis 3 und 5 bis 10 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
 - 5. § 27 Abs. 1 und 3, § 39 Abs. 1 und 3, § 44d Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1996.
 (7) Es treten in Kraft:
-- 1. § 7 Abs. 2, § 10 Abs. 1 und 4 bis 6, § 14 Abs. 1, 2, 6 bis 8 und 10 bis 12, § 16 Abs. 4 bis 6, § 23e Abs. 2, § 23h Abs. 3, § 25 Abs. 2 lit. a, § 35 Abs. 3, § 41 Abs. 3, § 44b Abs. 2 Z 1, § 44k und § 47c in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Jänner 1995,
+- 1. § 7 Abs. 2, § 10 Abs. 1 und 4 bis 6, § 14 Abs. 1, 2, 6 bis 8 und 10 bis 12, § 16 Abs. 4 bis 6, § 23e Abs. 2, § 23h Abs. 3, § 25 Abs. 2 lit. a, § 35 Abs. 3, § 41 Abs. 3, § 44b Abs. 2 Z 1, § 44k
+und § 47c in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Jänner 1995,
 - 2. § 12 Abs. 2 und 3, § 23g Abs. 2 und 3 und § 45a in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Mai 1995.
 (8) Mit Ablauf des 30. April 1995 treten außer Kraft:
 - 1. § 31 zweiter Satz,
@@ -764,7 +766,8 @@ ABSCHNITT III
 - 2. § 44m mit 1. Juni 1996.
 (12) Die §§ 29a Abs. 2, 29b, 36 Abs. 2, 44g Abs. 2 und 44h in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten mit 1. Mai 1996 in Kraft.
 (13) (Verfassungsbestimmung) Es treten in Kraft:
-- 1. § 36 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 mit 1. Jänner 1997,
+- 1. § 36 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996
+mit 1. Jänner 1997,
 - 2. § 16a Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 mit 1. April 1997.
 (14) Es treten in Kraft:
 - 1. § 10 Abs. 1, § 12 Abs. 1, § 23g Abs. 1, Art. IIIb (§ 23j) samt Überschrift, § 31, § 34, § 44 Abs. 1, § 44j und § 49c in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 mit 1. Jänner 1997,
@@ -782,6 +785,7 @@ ABSCHNITT III
 - 2. § 12 Abs. 3 bis 5, § 23g Abs. 3 und 5, § 26 Abs. 4, § 27 Abs. 3, § 27a, § 37 Abs. 4, § 39 Abs. 3, § 44c Abs. 4, § 44d Abs. 3, § 49g Abs. 7 und Artikel VIIIa samt Überschriften mit 1. Jänner 2005.
 (21) § 49l Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
 (22) § 491 (Anm.: richtig: § 49l) Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 tritt mit 1. Jänner 2007 in Kraft.
+(23) § 34 Abs. 2 und § 42 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten mit 1. Juli 2004 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
