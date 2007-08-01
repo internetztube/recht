@@ -1047,7 +1047,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40067170","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 77","id":"NOR40089051","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1056,7 +1056,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 (3) §7 Abs.2, §10 Abs.8, §22 Abs.6, §27 Abs.2 und 4, die §§43 und 44 samt Überschrift, §69 samt Überschrift, §72 Abs.1 und §74 Satz 1 in der Fassung des Bundesgesetzes BGBl. Nr.550/1994 treten mit 1.Jänner 1995 in Kraft.
 (4) §45 in der Fassung des Bundesgesetzes BGBl. Nr.507/1994 tritt mit 1.Jänner 1995 in Kraft.
 (5) Es treten in Kraft:
-- 1. §1 Abs.4, §4 Z2 und 3, §7 Abs.1 und 5, §11 Abs.1 und 6, §13 Abs.1 und 7, §17 Abs.3, §18 Abs.3, §19, §23 Abs.1 und 3, §25d Abs.2 und 3, §30 Abs.1, §34 Abs.6 und 7, §36, §36a, §39 Abs.2, §48a samt Überschrift, §49a Abs.2, §64 Abs.1, §73 samt Überschrift, §74 Z1 und 2 und §75a in der Fassung des Bundesgesetzes BGBl. Nr.665/1994 mit 1.April 1994,
+- 1. §1 Abs.4, §4 Z2 und 3, §7 Abs.1 und 5, §11 Abs.1 und 6, §13 Abs.1 und 7, §17 Abs.3, §18 Abs.3, §19, §23 Abs.1 und 3, §25d Abs.2 und 3, §30 Abs.1, §34 Abs.6 und 7, 36, §36a, §39 Abs.2, §48a samt Überschrift, §49a Abs.2, §64 Abs.1, §73 samt Überschrift, §74 Z1 und 2 und §75a in der Fassung des Bundesgesetzes BGBl. Nr.665/1994 mit 1.April 1994,
 - 2. §3 Abs.1 in der Fassung der Z2 bis 4 des Bundesgesetzes BGBl. Nr.665/1994 mit 1.April 1994,
 - 3. §3 Abs.1 und 2 in der Fassung der Z5 des Bundesgesetzes BGBl. Nr.665/1994 mit 1.Jänner 1995.
 (6) §10 Abs.3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr.20/1995 tritt mit 1.August 1994 in Kraft.
@@ -1104,6 +1104,9 @@ Mit Ablauf des 31.Juli 1999 tritt §62 samt Überschrift in der bis zu diesem Ze
 - 3. §1 Abs.5, §39 Abs.3 mit 1.Jänner 2005.
 (24) §22 Abs.7, §26 Abs.1, §35a, §35e und §35j Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.176/2004 treten mit 1.Jänner 2005 in Kraft; die §§35f und 35g treten mit Ablauf des 31.Dezember 2004 außer Kraft.
 (25) §39 samt Überschrift und die §§40 bis 44 in der Fassung des Bundesgesetzes BGBl.I Nr.80/2005 treten mit 1.Juli 2005 in Kraft.
+(26) In der Fassung des Bundesgesetzes BGBl.I Nr.53/2007 treten in Kraft:
+- 1. §3 Abs.1 Z2 lit.h sublit.aa und bb, §3 Abs.1 Z3 lit.h sublit.aa und bb und §3 Abs.1 Z4 lit.g sublit.aa bis cc mit 1.Jänner 2006 und
+- 2. §49a Abs.1 Z2 und Abs.2 Z2 mit 1.Oktober 2007.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
