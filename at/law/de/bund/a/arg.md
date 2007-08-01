@@ -489,7 +489,7 @@ Bezugnahme auf Richtlinien
 - 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35).
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40081027","since":"2006-08-04","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 33","id":"NOR40090348","since":"2007-08-01","amended_by":"BGBl. I Nr. 61/2007"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -505,6 +505,7 @@ Inkrafttreten
 (1j) Die §§ 7 Abs. 3, 19 Abs. 4 und 5 sowie 32b Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2004 treten mit 1. Jänner 2005 in Kraft. Gleichzeitig tritt § 1 Abs. 2 Z 3 außer Kraft.
 (1k) § 22c in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2004 tritt mit 5. Mai 2005 in Kraft.
 (1l) Die §§ 22a, 22c bis 22f, 27, 32b Z 1 und 6 sowie 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 11. April 2007 in Kraft.
+(1m) § 3 Abs. 2a und § 27 Abs. 1, 2 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2007 treten mit 1. Jänner 2008 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34

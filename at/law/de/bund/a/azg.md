@@ -879,7 +879,7 @@ Bezugnahme auf Richtlinien
 - 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40081019","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 33","id":"NOR40090345","since":"2007-08-01","amended_by":"BGBl. I Nr. 61/2007"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -903,6 +903,7 @@ Bezugnahme auf Richtlinien
 (1r) Die §§ 13, 15d, 17 Abs. 2, 5 und 6, 17a, 17b sowie 28 Abs. 1b und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2004 treten mit 5. Mai 2005 in Kraft.
 (1s) Die §§ 6 Abs. 1, 9 Abs. 2, 3 und 5 Z 3, 13 Abs. 1, 13a Abs. 1, 13b, 13c, 14, 17a Abs. 1 und 3, 17c, 18 Abs. 1, 18e, 20, 23, 28 Abs. 5, 32 Z 1 und 6, 32b und 32c Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 1. Juli 2006 in Kraft. Mit diesem Zeitpunkt tritt § 13 Abs. 4 außer Kraft.
 (1t) Die §§ 13 Abs. 2 und 3, 13a Abs. 2 und 3, 14a, 15 bis 15f, 16 Abs. 1, 17 Abs. 6, 24 Z 3, 28 Abs. 1a bis 4 sowie § 33 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 11. April 2007 in Kraft. Mit diesem Zeitpunkt tritt § 13 Abs. 5 außer Kraft.
+(1u) § 1a, § 4, § 4a Abs. 2 und 4, § 4b Abs. 4, § 5 (Anm.: richtig: § 5a) Abs. 4, § 6 Abs. 1a, § 7 Abs. 4, 4a, 6 und 6a, § 9 Abs. 2, § 15f Z 3, § 18 Abs. 5, § 19d Abs. 1, 2, 3a bis 3f und 8, § 19f, § 26 Abs. 8 sowie § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2007 treten mit 1. Jänner 2008 in Kraft. § 26 Abs. 8 ist nur auf Verfallsfristen anzuwenden, die ab diesem Zeitpunkt zu laufen beginnen würden.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -910,6 +911,6 @@ Bezugnahme auf Richtlinien
 - b) hinsichtlich aller anderen Arbeitnehmer der Bundesminister für Arbeit, Gesundheit und Soziales;
 - c) hinsichtlich § 26 Abs. 7 und § 27 Abs. 4 der Bundesminister für Finanzen;
 - d) Hinsichtlich des Abschnittes 6a der Bundesminister für Arbeit, Gesundheit und Soziales;
-- e) hinsichtlich des § 15c Abs. 2 der Bundesminister für Justiz;
+- e) hinsichtlich des § 15f der Bundesminister für Justiz;
 - f) hinsichtlich des § 15e Abs. 2 die Bundesregierung.
 (5) Die in Abs. 4 lit. a und b genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
