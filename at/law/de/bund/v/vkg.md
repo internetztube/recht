@@ -222,7 +222,7 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40052599","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40089052","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
@@ -252,9 +252,7 @@ liegen.
 - 4. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
 - 5. § 8f ist mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 MSchG ergeben.
 - 6. Bei der stundenmäßigen Festlegung der Zeiträume, in denen der Beamte Dienst zu versehen hat, ist auf die persönlichen Verhältnisse des Beamten, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, so weit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
-- 7. Die Dienstbehörde kann auf Antrag des Beamten die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
-  - a) der Grund für die Teilzeitbeschäftigung weggefallen ist und
-  - b) keine wichtigen dienstlichen Interessen entgegenstehen.
+- 7. Die Dienstbehörde kann auf Antrag des Beamten eine Änderung des Ausmaßes oder die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 - 8. Auf Landeslehrer, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 47 Abs. 3 und 3a LDG 1984 anzuwenden.
 (11) Lassen bei den in Abs. 10 angeführten Beamten die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrern an Unterrichtsstunden) nicht zu, so ist es so weit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
 (12) Ein im Abs. 10 angeführter Beamter kann über die für ihn maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrern ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrer nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
@@ -269,7 +267,7 @@ RDG.
 (16) § 9a ist nicht anzuwenden auf
 - 1. öffentlich-rechtliche Dienstnehmer und
 - 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
-(17) §§ 8a, 8c, 8f Abs. 2 letzter Satz und 8h sind auf öffentlichrechtliche Dienstnehmer nicht anzuwenden.
+(17) §§ 8a, 8c, 8f Abs. 2 letzter Satz und 8h sind auf öffentlich-rechtliche Dienstnehmer nicht anzuwenden.
 (18) §§ 8c Abs. 1 und 8d Abs. 1 sind für Dienststellen, die nicht unter den II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, fallen, mit der Maßgabe anzuwenden, dass an die Stelle des Betriebsrates die Personalvertretung tritt.
 (19) § 8e ist auf Beamte mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß Abs. 10 Z 3 der Dienstnehmer an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Bescheiderlassung Karenz beanspruchen kann.
 
