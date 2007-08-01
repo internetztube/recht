@@ -47,7 +47,7 @@ language_status: "official"
 - 2. der Aufsichtsrat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40028737","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40089473","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 **Vorstand**
 § 5. (1) Der Vorstand der FMA besteht aus zwei Mitgliedern.
@@ -111,7 +111,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (5) Umlaufbeschlüsse sind nur in begründeten Ausnahmefällen, und wenn kein Mitglied des Aufsichtsrates widerspricht, zulässig. Die kooptierten Mitglieder des Aufsichtsrates können der Beschlussfassung im Umlaufweg nur dann widersprechen, wenn Beschlüsse in Angelegenheiten gemäß § 10 Abs. 2 Z 1 bis 4, 8 oder 9 gefasst werden sollen und nicht die Beschlussfassung im Umlaufweg zur Abwehr eines schwerwiegenden Schadens erforderlich ist. Umlaufbeschlüsse können nur mit der Stimmenmehrheit aller stimmberechtigten Mitglieder des Aufsichtsrates gefasst werden. Eine Stimmenthaltung ist nicht zulässig. Umlaufbeschlüsse sind vom Vorsitzenden (Stellvertreter) schriftlich festzuhalten, über das Ergebnis der Beschlussfassung ist in der nächstfolgenden Sitzung des Aufsichtsrates Bericht zu erstatten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40020495","since":"2001-08-08"} -->
+<!-- {"label":"§ 10","id":"NOR40089474","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 § 10. (1) Der Aufsichtsrat hat die Leitung und Geschäftsführung der FMA zu überwachen. § 95 Abs. 2 und 3 Aktiengesetz 1965 - AktG, BGBl. Nr. 98/1965, ist anzuwenden.
 (2) Maßnahmen der Leitung und Geschäftsführung der FMA können dem Aufsichtsrat nicht übertragen werden. Der Genehmigung des Aufsichtsrates bedürfen jedoch:
@@ -259,7 +259,7 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 - 2. in den übrigen Fällen die FMA letztmalig in der betreffenden Angelegenheit tätig gewesen ist.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40076164","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 22a","id":"NOR40089298","since":"2007-08-01","amended_by":"BGBl. I Nr. 56/2007"} -->
 
 **Säumnisgebühr**
 § 22a. Kommt ein der Aufsicht der FMA gemäß § 1 unterliegendes Unternehmen oder eine sonstige Person oder Einrichtung
@@ -271,17 +271,15 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
   - e) § 30a Abs. 1 PKG,
   - f) § 36 Abs. 2 und 3 PKG,
   - g) § 24a Abs. 3 zweiter Satz VAG,
-  - h) § 79b Abs. 1 dritter Satz und Abs. 1a erster und zweiter Satz VAG,
+  - h) § 79b Abs. 1 dritter Satz und Abs. 1a erster Satz VAG,
   - i) § 83 Abs. 1 bis 4 VAG,
 - 2. den Vorlagepflichten auf Grund einer Anordnung gemäß
   - a) § 70 Abs. 1 Z 1 und 2 BWG,
   - b) § 24 Abs. 2 WAG,
   - c) § 33 Abs. 3 Z 1 und 2 PKG,
-  - d) § 74 VAG,
-  - e) § 79b Abs. 1 letzter Satz, Abs. 1a letzter Satz und Abs. 2
-VAG,
-  - f) § 85a Abs. 1 VAG,
-  - g) § 86 Abs. 4 Z 1 VAG oder
+  - d) § 79b Abs. 1 fünfter Satz und Abs. 2,
+  - e) § 85a Abs. 1 und 2,
+  - f) § 86 Abs. 4 Z 1 VAG oder
 - 3. einer mit einer Fristsetzung verbundenen Anordnung gemäß
   - a) § 33b PKG,
   - b) § 104 VAG,
@@ -392,7 +390,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40066377","since":"2005-07-29","amended_by":"BGBl. I Nr. 78/2005"} -->
+<!-- {"label":"§ 28","id":"NOR40089480","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -415,7 +413,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40081239","since":"2006-08-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40089481","since":"2007-08-01"} -->
 
 **Artikel 1**
 **(Anm.: aus BGBl. I Nr. 141/2006, zu § 26, BGBl. I Nr. 97/2001)**
