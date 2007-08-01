@@ -117,14 +117,6 @@ Für den Beamten, dem vom Dienstgeber eine aktive Öffentlichkeitsarbeit und Kon
 - 1. vor der Vollendung des 10. Lebensjahres: 1,2 WE zuzüglich 15% der allfälligen Zuschläge nach Abs. 4 bis 7;
 - 2. ab dem vollendeten 10. Lebensjahr: 1,6 WE zuzüglich 20% der allfälligen Zuschläge nach Abs. 4 bis 7.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40086655","since":"2007-03-06"} -->
-
-Kaufkraftausgleichszulage
-§ 3. (1) Die Kaufkraft des Euro im Sinne des § 21b GehG ist in regelmäßigen Zeitabständen zu erheben und zwischendurch monatlich fortzurechnen.
-(2) Anhand des erhobenen bzw. fort gerechneten Kaufkraftunterschiedes ist der Hundertsatz gemäß § 21g Abs. 4 Z 2 GehG für jeden Dienstort kaufmännisch auf volle fünf Prozent gerundet monatlich festzusetzen.
-(3) Ist eine Erhebung gemäß Abs. 1 mangels verfügbarer Grundlagen für einzelne Dienstorte nicht möglich, kann für diese, solange es die Verhältnisse erfordern, anderweitig ein näherungsweiser Hundertsatz nach Abs. 2 festgesetzt werden.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40063671","since":"2005-04-22"} -->
 
