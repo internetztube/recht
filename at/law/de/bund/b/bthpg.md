@@ -111,10 +111,10 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 § 2d. Versetzungen in den Ruhestand haben so zu erfolgen, daß sie mit Ablauf eines Monatsletzten wirksam werden.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40080715","since":"2007-01-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 2e","id":"NOR40089190","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Versetzung in den dauernden Ruhestand bei Vorliegen von Schwerarbeitszeiten**
-§ 2e. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag in den dauernden Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 504 Monaten, davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden.
+§ 2e. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag in den dauernden Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 504 Monaten, davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden. Bundestheaterbediensteten, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
 (2) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem mindestens 15 Tage Schwerarbeit vorliegen. Die Bundesregierung hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit vorliegt.
 (3) Der Bundestheaterbedienstete des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
 (4) § 2b Abs. 1 zweiter und dritter Satz ist anzuwenden.
@@ -168,7 +168,7 @@ Ruhegenußberechnungsgrundlage
 (4) An die Stelle des in Abs. 3 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40089191","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 5b","id":"NOR40089192","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
@@ -453,7 +453,7 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 (5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 18g
-<!-- {"label":"§ 18g","id":"NOR40089194","since":"2005-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 18g","id":"NOR40089195","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -608,6 +608,12 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 142/2004**
 § 18l. § 5b Abs. 2b, § 11 Abs. 1 und § 18k Abs. 1b sind auf vor dem 1. Jänner 2005 angefallene Ruhegenüsse anzuwenden.
 
+## § 18m
+<!-- {"label":"§ 18m","id":"NOR40089196","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 53/2007**
+§ 18m. § 5b Abs. 2a gilt auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40085964","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
 
@@ -662,7 +668,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40085966","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"§ 22","id":"NOR40089197","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -728,7 +734,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 - 1. § 5b Abs. 2b und § 18k Abs. 1b sowie die Aufhebung des § 18j Abs. 3 und 4 mit 1. Jänner 2004,
 - 2. § 2f samt Überschrift, § 5b Abs. 2, 2a und 3 bis 5, § 10 Abs. 2a bis 3a, § 11, die Abschnittsüberschrift des Abschnitts II, § 18g Abs. 1 und 7, § 18k Abs. 1a, § 18l samt Überschrift, Abschnitt III samt Überschrift und den §§ 19 bis 21c und die Abschnittsüberschrift des Abschnitts IV mit 1. Jänner 2005,
 - 3. § 2e samt Überschrift mit 1. Jänner 2007,
-- 4. § 5b Abs. 6 mit 1. Jänner 2008.
+- 4. § 5b Abs. 6 mit 1. Jänner 2011.
 (27) In der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten in Kraft:
 - 1. § 5b Abs. 7 und 8 und § 18a Abs. 1 Z 4 mit 1. Jänner 2002,
 - 2. § 5a Abs. 3 und § 18g Abs. 7 mit 1. Jänner 2005,
@@ -736,6 +742,9 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (28) § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft.
 (29) § 2e Abs. 1 und 3 und § 5b Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 treten mit 1. Juli 2006 in Kraft.
 (30) § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 tritt mit 1. Jänner 2007 in Kraft.
+(31) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
+- 1. § 18g Abs. 2 Z 5 rückwirkend mit 1. Jänner 2005,
+- 2. § 5b Abs. 2a mit 1. Juli 2007.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
