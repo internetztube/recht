@@ -263,7 +263,7 @@ bestmöglich zur Geltung kommen und sichergestellt sind.
 (3) Die Gültigkeit der Anmeldung erlischt, wenn die angemeldete Rodung nicht innerhalb eines Jahres ab Einlangen der Anmeldung bei der Behörde durchgeführt wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40029315","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40089488","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Rodungsbewilligung; Vorschreibungen**
 § 18. (1) Die Rodungsbewilligung ist erforderlichenfalls an Bedingungen, Fristen oder Auflagen zu binden, durch welche gewährleistet ist, dass die Walderhaltung über das bewilligte Ausmaß hinaus nicht beeinträchtigt wird. Insbesondere sind danach
@@ -272,8 +272,8 @@ bestmöglich zur Geltung kommen und sichergestellt sind.
 - 3. Maßnahmen vorzuschreiben, die
   - a) zur Hintanhaltung nachteiliger Wirkungen für die umliegenden Wälder oder
   - b) zum Ausgleich des Verlustes der Wirkungen des Waldes (Ersatzleistung)
-geeignet sind.”
-(2) In der die Ersatzleistung betreffenden Vorschreibung ist der Rodungswerber im Interesse der Wiederherstellung der durch die Rodung entfallenden Wirkungen des Waldes zur Aufforstung einer Nichtwaldfläche (Ersatzaufforstung) oder zu Maßnahmen zur Verbesserung des Waldzustandes zu verpflichten. Die Vorschreibung kann auch dahin lauten, dass der Rodungswerber die Ersatzaufforstung oder die Maßnahmen zur Verbesserung des Waldzustands auf Grundflächen eines anderen Grundeigentümers in der näheren Umgebung der Rodungsfläche auf Grund einer nachweisbar getroffenen Vereinbarung durchzuführen hat.
+geeignet sind.
+(2) In der die Ersatzleistung betreffenden Vorschreibung ist der Rodungswerber im Interesse der Wiederherstellung der durch die Rodung entfallenden Wirkungen des Waldes zur Aufforstung einer Nichtwaldfläche (Ersatzaufforstung) oder zu Maßnahmen zur Verbesserung des Waldzustandes zu verpflichten. Die Vorschreibung kann auch dahin lauten, dass der Rodungswerber die Ersatzaufforstung oder die Maßnahmen zur Verbesserung des Waldzustands auf Grundflächen eines anderen Grundeigentümers in der näheren Umgebung der Rodungsfläche auf Grund einer nachweisbar getroffenen Vereinbarung durchzuführen hat. Kann eine Vereinbarung zum Zeitpunkt der Erteilung der Rodungsbewilligung nicht nachgewiesen werden, ist die Vorschreibung einer Ersatzleistung mit der Wirkung möglich, dass die bewilligte Rodung erst durchgeführt werden darf, wenn der Inhaber der Rodungsbewilligung die schriftliche Vereinbarung mit dem Grundeigentümer über die Durchführung der Ersatzleistung der Behörde nachgewiesen hat.
 (3) Ist eine Vorschreibung gemäß Abs. 2 nicht möglich oder nicht zumutbar, so hat der Rodungswerber einen Geldbetrag zu entrichten, der den Kosten der Neuaufforstung der Rodungsfläche, wäre sie aufzuforsten, entspricht. Der Geldbetrag ist von der Behörde unter sinngemäßer Anwendung der Kostenbestimmungen der Verwaltungsverfahrensgesetze vorzuschreiben und einzuheben. Er bildet eine Einnahme des Bundes und ist für die Durchführung von Neubewaldungen oder zur rascheren Wiederherstellung der Wirkungen des Waldes (§ 6 Abs. 2) nach Katastrophenfällen zu verwenden.
 (4) Geht aus dem Antrag hervor, dass der beabsichtigte Zweck der Rodung nicht von unbegrenzter Dauer sein soll, so ist im Bewilligungsbescheid die beantragte Verwendung ausdrücklich als vorübergehend zu erklären und entsprechend zu befristen (befristete Rodung). Ferner ist die Auflage zu erteilen, dass die befristete Rodungsfläche nach Ablauf der festgesetzten Frist wieder zu bewalden ist.
 (5) Abs. 1 Z 3 lit. b und Abs. 2 und 3 finden auf befristete Rodungen im Sinn des Abs. 4 keine Anwendung.
@@ -1260,25 +1260,25 @@ zuständig.
 (5) Der Landeshauptmann kann vom Nachweis der österreichischen Staatsbürgerschaft befreien, wenn im Staate, dem der Antragsteller angehört, österreichische Staatsbürger für die Anstellung im Forstdienst den Angehörigen dieses Staates gleichgestellt sind, der Antragsteller seine forstliche Ausbildung im Inland erworben hat oder seine Ausbildung im Ausland als eine dem entsprechenden inländischen Ausbildungsgang im Sinne des § 109 gleichgestellte Ausbildung anerkannt wurde.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40067058","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
+<!-- {"label":"§ 105","id":"NOR40089490","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Ausbildungsgang für Forstorgane**
 § 105. (1) Es haben nachzuweisen:
 - 1. der Forstassistent die erfolgreiche Absolvierung
-  - a) der Diplomstudien der Studienzweige „Forstwirtschaft“ oder „Wildbach- und Lawinenverbauung“ der Studienrichtung „Forst- und Holzwirtschaft“ und der in der Verordnung nach Abs. 1a hinsichtlich des Studienzweiges „Forstwirtschaft“ bezeichneten Lehrveranstaltungen an der Universität für Bodenkultur Wien oder
-  - b) des Bakkalaureatsstudiums „Forstwirtschaft“ und einer in der Verordnung nach Abs. 1a bezeichneten Ausbildung an der Universität für Bodenkultur Wien oder
+  - a) der Diplomstudien der Studienzweige „Forstwirtschaft“ oder „Wildbach- und Lawinenverbauung“ der Studienrichtung „Forst- und Holzwirtschaft“ und der in der Verordnung nach Abs. 1a hinsichtlich des Studienzweiges „Forstwirtschaft“ bezeichneten Lehrveranstaltungen an der Universität für Bodenkultur Wien oder gemäß § 106 Abs. 3a Z 2 oder
+  - b) des Bachelorstudiums „Forstwirtschaft“ und einer in der Verordnung nach Abs. 1a bezeichneten Ausbildung an der Universität für Bodenkultur Wien oder
   - c) einer Höheren Lehranstalt für Forstwirtschaft (Försterschule) gemäß § 11 Abs. 1 Z 7 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, und einer in der Verordnung nach Abs. 1a bezeichneten Ausbildung an der Universität für Bodenkultur Wien,
 - 2. der Forstadjunkt die erfolgreiche Absolvierung
   - a) einer Höheren Lehranstalt für Forstwirtschaft (Försterschule) gemäß § 11 Abs. 1 Z 7 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, oder
-  - b) des Bakkalaureatsstudiums „Forstwirtschaft“ an der Universität für Bodenkultur Wien,
+  - b) des Bachelorstudiums „Forstwirtschaft“ an der Universität für Bodenkultur Wien,
 - 3. der Forstwirt die Ausbildung nach Z 1 und die erfolgreiche Ablegung der Staatsprüfung für den leitenden Forstdienst (Staatsprüfung für den höheren Forstdienst),
 - 4. der Förster die Ausbildung nach Z 2 und die erfolgreiche Ablegung der Staatsprüfung für den leitenden Forstdienst (Staatsprüfung für den Försterdienst),
 - 5. der Forstwart den erfolgreichen Besuch der Forstfachschule.
-(1a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung jene Magisterstudien und erforderlichenfalls die zur Ergänzung dieser Magisterstudien oder des Diplomstudiums des Studienzweiges „Forstwirtschaft“ notwendigen Lehrveranstaltungen zu bezeichnen, die nach ihren Inhalten in Verbindung mit den weiteren in Abs. 1 Z 1 genannten Ausbildungen zur Tätigkeit als Forstassistent befähigen.
+(1a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung jene Masterstudien und erforderlichenfalls die zur Ergänzung dieser Masterstudien oder des Diplomstudiums des Studienzweiges „Forstwirtschaft“ notwendigen Lehrveranstaltungen zu bezeichnen, die nach ihren Inhalten in Verbindung mit den weiteren in Abs. 1 Z 1 genannten Ausbildungen zur Tätigkeit als Forstassistent befähigen.
 (2) Wer einen Ausbildungsgang nach Abs. 1 nachweisen kann, ist berechtigt, die nach Abs. 1 Z 1 bis 5 in Betracht kommende Berufsbezeichnung während seiner forstlichen Tätigkeit zu führen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40029349","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
+<!-- {"label":"§ 106","id":"NOR40089491","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Staatsprüfung für den leitenden Forstdienst**
 § 106. (1) Die Staatsprüfung für den leitenden Forstdienst hat die fachliche Befähigung zur richtigen Anwendung der erworbenen forstfachlichen und forstbetrieblichen Kenntnisse auf allen für die Berufsausübung als leitendes Forstorgan maßgeblichen Gebieten zu erweisen. Die Staatsprüfung für den leitenden Forstdienst ist abzuhalten als
@@ -1288,6 +1288,12 @@ zuständig.
 (3) Für die Zulassung zur Staatsprüfung für den leitenden Forstdienst hat der Prüfungswerber nachzuweisen:
 - 1. die erfolgreiche Vollendung der Ausbildung nach § 105 Abs. 1 Z 1 oder 2 und
 - 2. eine mindestens zweijährige praktische Tätigkeit auf für die Berufsausübung als leitendes Forstorgan maßgeblichen Gebieten nach Vollendung der unter Z 1 genannten Ausbildung.
+(3a) Im Falle der erfolgreichen Absolvierung des Diplomstudiums des Studienzweiges „Forstwirtschaft“ der Studienrichtung „Forst- und Holzwirtschaft“ gemäß den Studienplänen 2000 oder 2002 an der Universität für Bodenkultur Wien sind für die Zulassung zur Staatsprüfung für den höheren Forstdienst anzuerkennen:
+- 1. abweichend von Abs. 3 die bis spätestens 29. Februar 2008 begonnenen Zeiten der praktischen Tätigkeit im Sinne des Abs. 3 Z 2, die nach der Absolvierung des Studiums und vor der Absolvierung der ergänzenden Lehrveranstaltungen liegen, und
+- 2. abweichend von § 105 Abs. 1 Z 1 die Nachweise der erfolgreichen Absolvierung
+  - a) der vom Bundesforschungs- und Ausbildungszentrum für Wald, Naturgefahren und Landschaft abgehaltenen Lehrveranstaltungen oder
+  - b) der von der Universität für Bodenkultur Wien abgehaltenen Weiterbildungsveranstaltungen,
+sofern diese den Lehrveranstaltungen im Sinne des § 105 Abs. 1 Z 1 lit. a inhaltlich gleichwertig sind.
 (4) Über die Zulassung zur Staatsprüfung entscheidet der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Der Prüfungswerber hat bei Vorliegen der gesetzlichen Voraussetzungen Anspruch auf Zulassung zur Prüfung.
 (5) Den Kostenaufwand der Prüfung, die Entschädigung der Mitglieder der Prüfungskommission und deren Reisekosten hat der Bund zu tragen. Die Tätigkeit der Prüfer, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen, ist eine Nebentätigkeit im Sinne des § 37 Abs. 1 Beamten-Dienstrechtsgesetz 1979 und ist nach § 25 Abs. 1 Gehaltsgesetz 1956 zu vergüten. Die Tätigkeit der Prüfer, die nicht in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen, ist im gleichen Ausmaß zu vergüten.
 
@@ -1367,11 +1373,11 @@ zuständig.
 (2) Der Waldeigentümer hat die Beendigung der Tätigkeit seiner Forstorgane (§ 104) oder Forstschutzorgane (§ 110) innerhalb eines Monates der Behörde mitzuteilen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40029357","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
+<!-- {"label":"§ 117","id":"NOR40089497","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **B. Forstfachschule**
 **Errichtung einer Forstfachschule**
-§ 117. (1) Zum Zwecke der Ausbildung von weiterem Forstpersonal hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft namens des Bundes im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Bildung, Wissenschaft und Kultur eine Forstfachschule (kurz Fachschule) zu errichten und zu erhalten. Die Fachschule ist eine berufsbildende Schule mit einer Schulstufe.
+§ 117. (1) Zum Zwecke der Ausbildung von weiterem Forstpersonal hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft namens des Bundes im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Unterricht, Kunst und Kultur eine Forstfachschule (kurz Fachschule) zu errichten und zu erhalten. Die Fachschule ist eine berufsbildende Schule mit einer Schulstufe.
 (2) Den Sitz der Fachschule hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu bestimmen.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat
 - 1. die Möglichkeit einer internatsmäßigen Unterbringung der Schüler in einem Schülerheim und
@@ -1388,11 +1394,11 @@ sicherzustellen.
 § 118. Die Fachschule hat die Aufgabe, den Schülern die erforderlichen fachlichen Kenntnisse zu vermitteln, die sie befähigen, bei der Durchführung des forst- und jagdlichen Betriebsdienstes mitzuwirken sowie den Forstschutz- und forstlichen Beratungsdienst zu versehen. Im übrigen hat sie die im § 2 Abs. 1 des Land- und Forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, umschriebenen Aufgaben.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40029358","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
+<!-- {"label":"§ 119","id":"NOR40089498","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Unterricht und Lehrplan**
 § 119. (1) Der theoretische Unterricht ist durch Übungen und durch praktischen Unterricht zu ergänzen. Das Ausmaß des theoretischen und praktischen Unterrichtes sowie der Übungen hat in den Pflichtgegenständen mindestens 1 200 Stunden zu umfassen.
-(2) Den Lehrplan hat der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung festzusetzen, wobei als Pflichtgegenstände vorzusehen sind:
+(2) Den Lehrplan hat der Bundesminister für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung festzusetzen, wobei als Pflichtgegenstände vorzusehen sind:
 - a) allgemeinbildende Gegenstände (einschließlich Religion),
 - b) forstliche Fachgegenstände, und zwar: Waldbau, Forstnutzung, Forsttechnik und Baukunde, Meßkunde und Holzverwertung, Forstschutz, Wildkunde und Jagdbetrieb,
 - c) Gesetzeskunde,
@@ -1422,10 +1428,10 @@ sicherzustellen.
 (2) Die Einhebung von kostendeckenden Lern- und Arbeitsmittelbeiträgen ist zulässig.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40029360","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
+<!-- {"label":"§ 122","id":"NOR40089499","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Schulbehörde, Lehrer**
-§ 122. (1) Die Fachschule ist dem Bundesminister für Bildung, Wissenschaft und Kultur, soweit es sich jedoch um die Schulerhaltung sowie um Dienstrechtsangelegenheiten der Lehrer handelt, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unmittelbar unterstellt.
+§ 122. (1) Die Fachschule ist dem Bundesminister für Unterricht, Kunst und Kultur, soweit es sich jedoch um die Schulerhaltung sowie um Dienstrechtsangelegenheiten der Lehrer handelt, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unmittelbar unterstellt.
 (2) Die Leitung der Fachschule obliegt dem Direktor, der Forstwirt sein muß.
 (3) Der ständige Lehrkörper besteht aus dem Direktor und den Lehrern. Für den Lehrforst und die praktischen Übungen ist der Schule Fachpersonal in ausreichender Zahl beizugeben.
 
@@ -1748,7 +1754,7 @@ zu.
 § 178. Schriften und Amtshandlungen nach diesem Bundesgesetz sind von den Bundesverwaltungsabgaben befreit.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR40029543","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 179","id":"NOR40089500","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Inkrafttreten**
 § 179. (1) Dieses Bundesgesetz tritt am 1. Jänner 1976 in Kraft.
@@ -1758,6 +1764,7 @@ zu.
 (5) § 174 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
 (5a) § 1, § 1a, § 2 Abs. 3, § 4 Abs. 1 und 1a, § 5 Abs. 1, 2 und 2a, § 6 Abs. 1 und 2 lit. c, § 7, § 8 Abs. 3, § 9 Abs. 3 und 6, § 11 Abs. 1 und 6, § 13 Abs. 2 bis 4, § 14 Abs. 3 und 5 lit. a, § 16 Abs. 4 und 6, § 17, § 17a, § 18, § 19, § 21, § 22 Abs. 3, 3a und 4, § 24 Abs. 5, § 25 Abs. 2 und 3, § 27 Abs. 1, § 31 Abs. 1, § 32, § 32a, § 34 Abs. 10, § 35 Abs. 1 und 2, § 36 Abs. 1, 4 und 6, § 37 Abs. 3, § 43 Abs. 1, § 44 Abs. 1 lit. a und Abs. 3, § 45, § 48 Abs. 1, § 59 Abs. 1 bis 3, § 61 Abs. 2, § 62 Abs. 1, 1a und 2 bis 4, § 64, § 65 Abs. 2 und 3, § 80 Abs. 4 und 7 lit. b, § 81 Abs. 7, § 85 Abs. 2, § 87 Abs. 4, § 92 Abs. 1, § 96 Abs. 1, § 98 Abs. 1, § 102 Abs. 1, 4, 5 und 7, § 104 Abs. 1 und 2, § 105, § 106, § 109 Abs. 1 bis 3, 5 und 7, § 110 Abs. 1 lit. b und c, § 112, § 113, § 114, § 115 Abs. 2, § 116 Abs. 1 und 2, § 117 Abs. 1 bis 3, § 119 Abs. 2, § 121 Abs. 2, § 122 Abs. 1 und 2, § 129, § 130, § 141, § 142, § 143, § 145 Abs. 1 bis 3, § 147 Abs. 3 und 6, § 170 Abs. 3 und 8, § 171 Abs. 1 und 3, § 172 Abs. 3, § 173 Abs. 2 lit. b und c, § 174 Abs. 1 lit. a Z 26, 27 und 30, lit. b Z 2, 13 und 16 bis 18 und lit. c Z 12, § 174 Abs. 2 bis 7, § 180 Abs. 3, § 185 und der Anhang in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2002 treten mit 1. Juni 2002 in Kraft. Im selben Zeitpunkt treten § 12, § 39, § 43 Abs. 3, § 59 Abs. 3, § 62 Abs. 5, § 63 Abs. 5, § 65 Abs. 2, §§ 74 bis 79, § 83, § 84, § 93, § 94, § 107, § 108, § 115 Abs. 2, § 116 Abs. 1 bis 3, § 123, § 124, §§ 129 bis 140, § 143 Abs. 5 und 6, § 144, § 146, § 174 Abs. 1 lit. a Z 8 und 12, lit. b Z 12, 19, 20, 22 bis 24 und 28 und lit. c Z 6 und 9 und § 174 Abs. 2 in der in diesem Zeitpunkt geltenden Fassung außer Kraft.
 (6) § 170 Abs. 5 und 6 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. Zugleich treten § 170 Abs. 5, 7 und 8 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft. In diesem Zeitpunkt anhängige Verfahren sind nach der bis zum In-Kraft-Treten des Verwaltungsreformgesetzes 2001 geltenden Rechtslage zu Ende zu führen.
+(7) § 104 Abs. 4, § 106 Abs. 3 Z 1, § 109 Abs. 3 bis 7, § 109a, § 109b und § 183b in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 treten mit 20. Oktober 2007 in Kraft.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR40029395","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
@@ -1886,7 +1893,7 @@ Personen, die am 31. Dezember 1975, unbeschadet ihrer Funktionsbezeichnung (wie 
 - 17. Für am 31. Dezember 1987 in Verwendung stehende Wildwintergatter gelten bis 30. Juni 1988 die Benützungsbeschränkungen des § 34 in der bisherigen Fassung.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40067059","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
+<!-- {"label":"§ 185","id":"NOR40089502","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 **Vollziehung**
 § 185. (1) Mit der Vollziehung dieses Bundesgesetzes und der zu einzelnen Bestimmungen erlassenen Ausführungsgesetze der Länder ist, sofern die Abs. 2 bis 6 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar im Einvernehmen mit dem
@@ -1894,7 +1901,7 @@ Personen, die am 31. Dezember 1975, unbeschadet ihrer Funktionsbezeichnung (wie 
 - 2. Bundesminister für Finanzen hinsichtlich der §§ 117 Abs. 1 und 2, 129 Abs. 1 und 147 Abs. 3;
 - 3. Bundesminister für Inneres hinsichtlich des § 33 Abs. 6, soweit sich diese Bestimmung auf die Organe des öffentlichen Sicherheitsdienstes bezieht;
 - 4. Bundesminister für Landesverteidigung hinsichtlich des § 17 Abs. 6;
-- 5. Bundesminister für Bildung, Wissenschaft und Kultur hinsichtlich des § 117 Abs. 1;
+- 5. Bundesminister für Unterricht, Kunst und Kultur hinsichtlich des § 117 Abs. 1;
 - 6. Bundesminister für Verkehr, Innovation und Technologie hinsichtlich der §§ 48 und 58 Abs. 6.
 (2) Mit der Vollziehung der §§ 50 Abs. 2 und 51 Abs. 2 ist, soweit deren Bestimmungen Verfahren gemäß den
 - a) gewerbe-, berg-, dampfkessel- oder energierechtlichen Vorschriften zum Gegenstand haben, der Bundesminister für Wirtschaft und Arbeit,
@@ -1902,8 +1909,8 @@ Personen, die am 31. Dezember 1975, unbeschadet ihrer Funktionsbezeichnung (wie 
 betraut.
 (3) Mit der Vollziehung des § 18 Abs. 3 dritter Satz ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (4) Mit der Vollziehung der §§ 14 Abs. 1 vierter bis sechster Satz, 31 Abs. 8 bis 10, 33 Abs. 4 dritter und vierter Satz sowie Abs. 5, 37 Abs. 6 zweiter Satz, 49 Abs. 7 vierter Satz, soweit sich diese Bestimmungen auf gerichtliche Verfahren beziehen, sowie der §§ 53 bis 57 ist der Bundesminister für Justiz betraut, hinsichtlich der §§ 67 Abs. 5 und 6, 176 und 177 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
-(5) Mit der Vollziehung des § 117 Abs. 3 und 4, der §§ 118 bis 121, des § 122 Abs. 1, soweit er sich nicht auf die Schulerhaltung sowie die Dienstrechtsangelegenheiten der Lehrer bezieht, des § 122 Abs. 2 und 3 ist der Bundesminister für Bildung, Wissenschaft und Kultur, hinsichtlich des § 119 Abs. 2 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, betraut.
-(6) Mit der Vollziehung der §§ 18 bis 20, 81 Abs. 1 lit. b, 82 Abs. 3 lit. d, 85 bis 88 und 90 bis 92 ist, soweit es sich um Wald handelt, der für Eisenbahnanlagen in Anspruch genommen werden soll, der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut. Dieser hat dabei auf die gesamten Auswirkungen der geplanten Anlage Bedacht zu nehmen.
+(5) Mit der Vollziehung des § 117 Abs. 3 und 4, der §§ 118 bis 121, des § 122 Abs. 1, soweit er sich nicht auf die Schulerhaltung sowie die Dienstrechtsangelegenheiten der Lehrer bezieht, des § 122 Abs. 2 und 3 ist der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich des § 119 Abs. 2 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, betraut.
+(6) Mit der Vollziehung der §§ 17 bis 20, 81 Abs. 1 lit. b, 82 Abs. 3 lit. d, 85 bis 88 und 90 bis 92 ist, soweit es sich um Wald handelt, der für Eisenbahnanlagen in Anspruch genommen werden soll, der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut. Dieser hat dabei auf die gesamten Auswirkungen der geplanten Anlage Bedacht zu nehmen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40029397","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
