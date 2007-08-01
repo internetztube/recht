@@ -244,13 +244,13 @@ ab Zustellung der Mitteilung nach § 20 Abs. 1a zustimmt. § 8a Abs. 1 zweiter S
 § 23. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese sofern nicht ausdrücklich anderes angeordnet wird in der jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40072884","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40088925","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Inkrafttreten**
 § 24. (1) Der Gesetzestitel und die Abschnitte 1 bis 6 samt Überschriften treten mit 1. Jänner 2001 in Kraft.
 (2) § 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 tritt mit 1. Jänner 2001 in Kraft.
-(3) Der Gesetzestitel, § 3 Abs. 1 und 1a, § 5 Abs. 1 und 5, § 5a samt Überschrift, § 12 Abs. 1 und 1a, § 13 Abs. 1, § 16 Abs. 1 und 1a, § 17 Abs. 1 und 4, § 17a samt Überschrift, § 20 Abs. 1 und 1a, § 21 Abs. 1, § 25 und die Aufhebung des § 5 Abs. 5 und des § 17 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2001 treten mit 1. Jänner 2002 in Kraft. Abschnitt 6 tritt mit Ausnahme des § 22e mit Ablauf des 31. Dezember 2003 außer Kraft. § 22e tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
-(4) Zustimmungen zu Karenzierungen nach § 22a Abs. 1 Z 2 und § 22c Abs. 1 Z 2 können nur bis zum Ablauf des 31. Dezember 2002 wirksam erteilt werden. Karenzurlaube nach den Abschnitten 2 bis 6 - mit Ausnahme der Karenzurlaube nach § 22e - können nur vor dem 1. Jänner 2004 angetreten werden. Karenzurlaube nach § 22e können nur vor dem 1. Jänner 2007 angetreten werden. Auf diese Karenzurlaube sind die entsprechenden Bestimmungen der Abschnitte 2 bis 6 auch für Zeiträume anzuwenden, die nach dem 31. Dezember 2003 liegen.
+(3) Der Gesetzestitel, § 3 Abs. 1 und 1a, § 5 Abs. 1 und 5, § 5a samt Überschrift, § 12 Abs. 1 und 1a, § 13 Abs. 1, § 16 Abs. 1 und 1a, § 17 Abs. 1 und 4, § 17a samt Überschrift, § 20 Abs. 1 und 1a, § 21 Abs. 1, § 25 und die Aufhebung des § 5 Abs. 5 und des § 17 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2001 treten mit 1. Jänner 2002 in Kraft. Abschnitt 6 tritt mit Ausnahme des § 22e mit Ablauf des 31. Dezember 2003 außer Kraft. § 22e tritt mit Ablauf des 31. Dezember 2006 außer Kraft. Anträge nach § 22e Z 1 können auch nach dem 31. Dezember 2006 gestellt werden.
+(4) Zustimmungen zu Karenzierungen nach § 22a Abs. 1 Z 2 und § 22c Abs. 1 Z 2 können nur bis zum Ablauf des 31. Dezember 2002 wirksam erteilt werden. Karenzurlaube nach den Abschnitten 2 bis 6 mit Ausnahme der Karenzurlaube nach § 22e können nur vor dem 1. Jänner 2004 angetreten werden. Karenzurlaube nach § 22e können nur vor dem 1. Jänner 2007 angetreten werden. Auf diese Karenzurlaube sind die entsprechenden Bestimmungen der Abschnitte 2 bis 6 auch für Zeiträume anzuwenden, die nach dem 31. Dezember 2003 liegen.
 (5) § 12 Abs. 3, § 20 Abs. 3 und § 22c Abs. 4 treten in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 mit 1. Juli 2002 in Kraft.
 (6) § 22e in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit 1. Jänner 2002 in Kraft.
 (7) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
