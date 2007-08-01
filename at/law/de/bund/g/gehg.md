@@ -184,7 +184,7 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist, oder
 - 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist, oder
-- 3. nach dem 1. Juni 2002 bei einer vergleichbaren Einrichtung der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002) zurückgelegt worden sind,
+- 3. bei einer vergleichbaren Einrichtung der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002) zurückgelegt worden sind,
 - 4. bei einer Einrichtung der Europäischen Union oder bei einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, zurückgelegt worden sind.
 (3) Zeiten gemäß Abs. 1 Z 2, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist. Solche Zeiten können jedoch höchstens in folgendem Ausmaß zur Gänze berücksichtigt werden:
 - 1. in den Verwendungsgruppen A 1, A 2 oder in gleichwertigen Verwendungsgruppen fünf Jahre,
@@ -622,8 +622,10 @@ des Beamten, für das er gemäß § 4 Anspruch auf Kinderzulage hat, solange es 
 ## § 21b
 <!-- {"label":"§ 21b","id":"NOR40088993","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Kaufkraftausgleichszulage
-§ 21b. Dem Beamten gebührt eine Kaufkraftausgleichszulage, wenn die Kaufkraft des Euro am ausländischen Dienst- und Wohnort des Beamten geringer ist als in Wien.
+**Kaufkraftausgleichszulage**
+§ 21b. (1) Dem Beamten gebührt, solange für seinen ausländischen Dienstort ein Hundertsatz nach Abs. 2 festgesetzt ist, eine Kaufkraftausgleichszulage im Ausmaß dieses Hundertsatzes seines Monatsbezuges, seiner Sonderzahlung und seiner Auslandsverwendungszulage.
+(2) Der Bundesminister für europäische und internationale Angelegenheiten hat im Einvernehmen mit dem Bundeskanzler für Dienstorte im Ausland, an denen die Kaufkraft des Euro geringer ist als in Wien, durch Verordnung monatliche Hundertsätze für die Bemessung von Kaufkraftausgleichszulagen festzusetzen. Der kundgemachte Hundertsatz gilt jeweils für den in der Verordnung festgesetzten Monat.
+(3) Zum Zwecke der Festsetzung der monatlichen Hundertsätze nach Abs. 2 sind die Ergebnisse von wirtschaftswissenschaftlichen Kaufkrafterhebungs- und Kaufkraftberechnungsverfahren heranzuziehen, die auf möglichst zeitnahen Wirtschaftsdaten beruhen. Können für einzelne Dienstorte Kaufkrafterhebungen und Kaufkraftberechnungen auf Grund außerordentlicher Ereignisse im Aufenthaltsland nicht oder nur unter Aufbietung unverhältnismäßig hoher Mittel durchgeführt werden, sind für diese Dienstorte mit Bedacht auf die Gegebenheiten des jeweiligen Landes Hundertsätze näherungsweise festzusetzen.
 
 ## § 21c
 <!-- {"label":"§ 21c","id":"NOR40088994","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -670,19 +672,14 @@ entstanden sind, deren Ursache zwingend in der früheren Verwendung im Ausland l
 Gemeinsame Bestimmungen zu den §§ 21a bis 21f
 § 21g. (1) Der Anspruch auf Zulagen und Zuschüsse gemäß den §§ 21a bis 21e kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
 (2) Die Zuschläge gemäß § 21a Z 7 und 8 sowie die Zuschüsse gemäß den §§ 21c bis 21f gebühren nur auf Antrag des Beamten.
-(3) Die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f gelten als Aufwandsentschädigung. Die Bundesregierung kann die anspruchsbegründenden Umstände und die Bemessung durch Verordnung näher regeln. Die Bemessung im Einzelfall obliegt dem zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler.
+(3) Die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f gelten als Aufwandsentschädigung. Die Bundesregierung kann die anspruchsbegründenden Umstände und die Bemessung der Zulagen und Zuschüsse gemäß den §§ 21a und 21c bis 21f durch Verordnung näher regeln. Die Bemessung im Einzelfall obliegt dem zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler.
 (4) Festzusetzen sind
-- 1. die Auslandsverwendungszulage und die Zuschüsse gemäß § 21d Z 2 bis 4 und § 21e in Pauschalbeträgen,
-- 2. die Kaufkraftausgleichszulage in einem Hundertsatz des Monatsbezuges, der Sonderzahlung und der Auslandsverwendungszulage und
-- 3. die Zuschüsse gemäß § 21c, § 21d Z 1 und § 21f im jeweils zu bemessenden Betrag.
+- 1. die Auslandsverwendungszulage und die Zuschüsse gemäß § 21d Z 2 bis 4 und § 21e in Pauschalbeträgen und
+- 2. die Zuschüsse gemäß § 21c, § 21d Z 1 und § 21f im jeweils zu bemessenden Betrag.
 (5) Die Auslandsverwendungszulage und die Kaufkraftausgleichszulage sind mit dem jeweiligen Monatsbezug im Voraus auszuzahlen. Abrechnungszeitraum für die Zuschüsse gemäß den §§ 21c, 21d und 21f ist der Kalendermonat, in dem die besonderen Kosten entstanden sind.
 (6) Der Anspruch auf die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalls nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, ruht der Funktionszuschlag gemäß § 21a Z 2 von dem auf den Ablauf dieser Frist folgenden Tag an bis zum letzten Tag der Abwesenheit vom Dienst. Innerhalb dieses Ruhenszeitraumes ruhen weiters die Auslandsverwendungszulage und die Kaufkraftausgleichszulage jeweils für Zeiträume, in denen sich der Beamte nicht am ausländischen Dienst- und Wohnort aufhält.
 (7) Der Anspruch auf die Zuschläge gemäß § 21a Z 7 und 8 wird nicht berührt, solange außerordentliche Ereignisse im Aufenthaltsland es erfordern, dass Familienangehörige des Beamten den Dienst- und Wohnort des Beamten verlassen. Ist der Familienangehörige aus einem anderen Grund innerhalb eines Kalenderjahres mehr als 91 Kalendertage vom Dienst- und Wohnort des Beamten abwesend, ruht während des verbleibenden Kalenderjahres der jeweilige Zuschlag gemäß § 21a Z 7 oder 8 ab dem 92. Tag bis zum letzten Tag der Abwesenheit.
-(8) Neu zu bemessen sind
-- 1. die Auslandsverwendungszulage mit dem Tag einer wesentlichen Änderung des ihrer Bemessung zugrunde liegenden Sachverhaltes und
-- 2. die Kaufkraftausgleichszulage
-  - a) mit dem auf eine Änderung des Hundertsatzes nach Abs. 4 Z 2 folgenden Monatsersten oder, wenn die Änderung mit einem Monatsersten erfolgt, mit diesem Tag oder
-  - b) mit dem Tag einer sonstigen wesentlichen Änderung des ihrer Bemessung zugrunde liegenden Sachverhaltes.
+(8) Die Auslandsverwendungszulage ist mit dem Tag einer wesentlichen Änderung des ihrer Bemessung zugrunde liegenden Sachverhaltes neu zu bemessen.
 (9) Die Auslandsverwendungszulage und die in monatlichen Pauschalbeträgen festgesetzten Zuschüsse gebühren dem Beamten jeweils in jenem Ausmaß, das seinem Beschäftigungsausmaß entspricht.
 (10) Sind die Voraussetzungen für den Anspruch auf die Auslandsverwendungszulage, die Kaufkraftausgleichszulage und die in monatlichen Pauschalbeträgen festgesetzten Zuschüsse nicht für den Zeitraum eines vollen Kalendermonates gegeben, ist für jeden Kalendertag, an dem kein Anspruch besteht, der verhältnismäßige Teil des jeweiligen Monatsbetrages abzuziehen. Ändert sich im Laufe des Monates die Höhe dieser Zulagen und Zuschüsse, entfällt auf jeden Kalendertag der verhältnismäßige Teil des jeweils entsprechenden Monatsbetrages. Bereits ausgezahlte, nicht gebührende Beträge sind hereinzubringen.
 (11) Fließen dem Ehegatten des Beamten selbst Zuwendungen gemäß § 21 oder gleichartige Zuwendungen von dritter Seite zu, sind diese nach ihrem inhaltlichen Zweck auf die jeweils entsprechenden Zuschläge gemäß § 21a Z 7 und 8 sowie Zuschüsse gemäß den §§ 21c bis 21f anzurechnen. Auf den Kinderzuschuss gemäß § 21d Z 2 für ein Stiefkind sind Unterhaltsansprüche des Stiefkindes gegen Dritte anzurechnen.
@@ -3657,11 +3654,7 @@ auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung
 - 1. bei Zutreffen der Voraussetzungen auch ehemalige Beamte und
 - 2. Personen, denen als Angehörige oder Hinterbliebene ein Versorgungsanspruch nach einem von Abs. 1 erfassten Beamten oder ehemaligen Beamten zusteht.
 Zuständig ist in beiden Fällen jene Dienstbehörde, die zuletzt für die Beamten zuständig war.
-(3) Rechtswirksam sind Anträge
-- 1. gemäß Abs. 1 Z 1, wenn sie vor Ablauf des 31. Juli 2003,
-- 2. gemäß Abs. 1 Z 2, wenn sie vor Ablauf des 31. Juli 2002,
-- 3. gemäß Abs. 1 Z 3 oder Z 4, wenn sie vor Ablauf des 31. Dezember 2006
-gestellt werden.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 53/2007)
 (4) Eine Verbesserung des Vorrückungsstichtages wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit nachstehendem Datum wirksam:
 - 1. in den Fällen des Abs. 1 Z 1 mit 1. Jänner 1994,
 - 2. in den Fällen des Abs. 1 Z 2
