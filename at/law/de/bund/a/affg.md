@@ -13,35 +13,30 @@ language_status: "official"
 # Ausfuhrfinanzierungsförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40067359","since":"2005-08-12","amended_by":"BGBl. I Nr. 94/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40089510","since":"2007-08-01","amended_by":"BGBl. I Nr. 59/2007"} -->
 
-§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2011 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215/1981, (AFG) in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
-(a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften
-oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung, übernommen hat, oder
-(b) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften
-oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die ein von dem Bevollmächtigten des Bundes überprüfter Kreditversicherer die Haftung übernommen hat, oder
-(c) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften
-oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die eine Haftung der Austria Wirtschaftsservice G.m.b.H. übernommen wurde, oder
-(d) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften
-oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die eine internationale Organisation, deren Bonität außer Zweifel steht, eine Haftung übernommen hat, oder
-(e) zur Zwischenveranlagung im Rahmen des Exportfinanzierungsverfahrens durch den vom Bund Bevollmächtigten, oder
-(f) zur Bezahlung von Verpflichtungen des vom Bund
-Bevollmächtigten, für die Garantien nach diesem Bundesgesetz übernommen worden sind,
+§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2013 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
+- (a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung, übernommen hat, oder
+- (b) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die ein von dem Bevollmächtigten des Bundes überprüfter Kreditversicherer die Haftung übernommen hat, oder
+- (c) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die eine Haftung der Austria Wirtschaftsservice G.m.b.H. übernommen wurde, oder
+- (d) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die eine internationale Organisation, deren Bonität außer Zweifel steht, eine Haftung übernommen hat, oder
+- (e) zur Zwischenveranlagung im Rahmen des Exportfinanzierungsverfahrens durch den vom Bund Bevollmächtigten, oder
+- (f) zur Bezahlung von Verpflichtungen des vom Bund Bevollmächtigten, für die Garantien nach diesem Bundesgesetz übernommen worden sind,
 dient.
 (2) Die Garantien werden übernommen
-(a) zu Gunsten der Gläubiger des vom Bund Bevollmächtigten für die Erfüllung von dessen Verpflichtungen aus Kreditoperationen gemäß Abs. 1;
-(b) zu Gunsten des vom Bund Bevollmächtigten für den Bestand eines
-bestimmten Austauschverhältnisses zwischen Euro und einer anderen Währung (Kursrisiko) bei der Erfüllung von Verpflichtungen aus Kreditoperationen gemäß Abs. 1 für den jeweiligen Zeitraum, für den der Erlös der Kreditoperation zur Finanzierung gemäß Abs. 1 in Euro verwendet wird; die Garantien gemäß dieses Absatzes können für die gesamte Dauer der Kreditoperation oder jeweils für Teilabschnitte der Laufzeit der Kreditoperation übernommen werden.
+- (a) zu Gunsten der Gläubiger des vom Bund Bevollmächtigten für die Erfüllung von dessen Verpflichtungen aus Kreditoperationen gemäß Abs. 1;
+- (b) zu Gunsten des vom Bund Bevollmächtigten für den Bestand eines bestimmten Austauschverhältnisses zwischen Euro und einer anderen Währung (Kursrisiko) bei der Erfüllung von Verpflichtungen aus Kreditoperationen gemäß Abs. 1 für den jeweiligen Zeitraum, für den der Erlös der Kreditoperation zur Finanzierung gemäß Abs. 1 in Euro verwendet wird; die Garantien gemäß dieses Absatzes können für die gesamte Dauer der Kreditoperation oder jeweils für Teilabschnitte der Laufzeit der Kreditoperation übernommen werden.
 (3) Garantien gemäß Abs. 2 dürfen im Falle eines Wechsels des Bevollmächtigen auch für den bisherigen Bevollmächtigten übernommen werden, soweit dies erforderlich ist, um aus dem Erlös von neu vorzunehmenden Kreditoperationen im Zeitpunkt des Wechsels des Bevollmächtigten bestehende Finanzierungen aufrecht halten zu können. Nach dem Wechsel eines Bevollmächtigungsverhältnisses ist der bisherige Bevollmächtigte verpflichtet, Rückflüsse aus Finanzierungen, einschließlich allfälliger Erträgnisse aus interimistisch erfolgten Veranlagungen, zur Rückzahlung jener Kreditoperationen zu verwenden, deren Erlöse in der Exportfinanzierung eingesetzt wurden.
-(4) Der Bundesminister für Finanzen ist ermächtigt, für jeweils höchstens 20 Milliarden Euro der in Abs. 1 genannten Kreditoperationen (Nettoerlös der Kreditoperation ohne Zinsen und Kosten) die Beschaffungskosten durch Zuschüsse zu vermindern.
+(4) Der Bundesminister für Finanzen ist ermächtigt, für jeweils höchstens 20 Milliarden Euro der in Abs. 1 genannten Kreditoperationen (Nettoerlös der Kreditoperation ohne Zinsen und Kosten) die Finanzierungskosten durch Zuschüsse zu vermindern.
+(5) Zur Finanzierbarkeit von Rechtsgeschäften oder Rechten, für die eine Haftung gemäß § 1 Abs. 1 lit. b oder d vorliegt, muss die vorliegende Haftung für wirtschaftliche oder politische Risiken, die mit dem jeweiligen Rechtsgeschäft oder Recht verbunden sind, mit einer Haftung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, vergleichbar sein.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40067360","since":"2005-08-12","amended_by":"BGBl. I Nr. 94/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40089511","since":"2007-08-01","amended_by":"BGBl. I Nr. 59/2007"} -->
 
 § 2. (1) Der Bundesminister für Finanzen darf Haftungen gemäß § 1
 nur übernehmen
-- 1. wenn der jeweils ausstehende Gesamtbetrag der Haftungen 30 Milliarden Euro nicht übersteigt; dieser Haftungsrahmen bezieht sich auf Grundbeträge der Haftungssummen ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
-- 2. wenn die Kreditoperation im Einzelfall den Betrag (Gegenwert) von 2,2 Milliarden Euro nicht übersteigt; dieser Haftungsrahmen bezieht sich auf den Grundbetrag der Haftungssumme ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
+- 1. wenn der jeweils ausstehende Gesamtbetrag der Haftungen 40 Milliarden Euro nicht übersteigt; dieser Haftungsrahmen bezieht sich auf Grundbeträge der Haftungssummen ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
+- 2. wenn die Kreditoperation im Einzelfall den Betrag (Gegenwert) von 3,3 Milliarden Euro nicht übersteigt; dieser Haftungsrahmen bezieht sich auf den Grundbetrag der Haftungssumme ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
 - 3. wenn die Laufzeit der Kreditoperationen gemäß § 1 40 Jahre nicht übersteigt;
 - 4. wenn bei Kreditoperationen die prozentuelle Gesamtbelastung definiert als interner Zinsfuß gemäß § 2 Abs. 3 bezogen auf ein Jahr im nachhinein, für den Bund nicht mehr als 15 Prozentpunkte über der am Vortag der Festlegung der Konditionen geltenden Sekundärmarktrendite der entsprechenden Staatsschuldverschreibung beträgt; dabei ist jene in nationaler Währung begebene Staatsschuldverschreibung maßgeblich, deren Restlaufzeit der Laufzeit der Kreditoperation bei Begebung am nächsten kommt; existieren keine Staatsschuldverschreibungen mit vergleichbarer Restlaufzeit, so sind analog in der angegebenen Reihenfolge staatsgarantierte oder von Gebietskörperschaften emittierte Schuldverschreibungen, Schuldverschreibungen internationaler Emittenten oder die Zinssätze im Bankenmarkt maßgeblich (jeweils der „geltende marktübliche Referenzsatz”);
 - 5. wenn bei Kreditoperationen, bei welchen die Zins- oder Kapitalzahlungen variabel in Abhängigkeit von einem geltenden marktüblichen Referenzsatz oder Referenzpreis bestimmt sind, die in Prozent ausgedrückten Kostenbestandteile, definiert als Provisionen, Margen und Agios bezogen auf ein Jahr im nachhinein und berechnet am Vortag der Festlegung der Konditionen nicht mehr als 15 Prozentpunkte über dem am Vortag der Festlegung der Konditionen geltenden marktüblichen Referenzsatz oder Referenzpreis betragen;
