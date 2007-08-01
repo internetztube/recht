@@ -742,7 +742,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40079154","since":"2006-06-24","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 41a","id":"NOR40090165","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -766,11 +766,19 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (17) Die §§ 27b bis 27i, 28a und 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2004 treten mit 1. Juli 2004 in Kraft. Sie sind nur auf Sachverhalte anzuwenden, die nach diesem Zeitpunkt verwirklicht werden.
 (18) Die §§ 5b, 13a und 31a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2004 treten mit 1. Oktober 2004 in Kraft. Auf Verträge, die vor diesem Zeitpunkt abgeschlossen wurden, sind diese Bestimmungen in ihrer bisher geltenden Fassung anzuwenden.
 (19) § 27d Abs. 1 Z 6 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 tritt mit 1. Juli 2007 in Kraft. Die in § 27d Abs. 1 Z 6 vorgesehene Offenlegung der vom Träger der Sozial- oder Behindertenhilfe gedeckten Leistungen und § 27d Abs. 6 sind auf Verträge, die vor diesem Zeitpunkt geschlossen worden sind, nicht anzuwenden.
+(20) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 tritt mit 1. November 2007 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
 
 § 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 27b Abs. 2 der Bundesminister für Finanzen, hinsichtlich des § 32 der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40090166","since":"2007-08-01"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 60/2007, zu § 28a, BGBl. Nr. 140/1979)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2006/31/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente in Bezug auf bestimmte Fristen (ABl. Nr. L 114 vom 27.04.2006, S. 60) und der Richtlinie 2006/73/EG der Kommission zur Durchführung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. Nr. L 241 vom 02.09.2006, S. 26).
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160237","since":"1985-01-01"} -->
