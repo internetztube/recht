@@ -174,7 +174,7 @@ Ruhegenußberechnungsgrundlage
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
 (2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monates liegt, zu dem der Bundestheaterbedienstete frühestens seine Ruhestandsversetzung auf Antrag nach § 2b Abs. 1 in Verbindung mit § 18h Abs. 1 bewirken hätte können, ist die Ruhegenussbemessungsgrundlage von 80% um 0,28 Prozentpunkte zu kürzen.
 (2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,12 Prozentpunkte pro Monat, bei einer Ruhestandsversetzung nach § 2f 0,14 Prozentpunkte pro Monat.
-(2b) Abs. 2 ist im Falle einer Versetzung in den Ruhestand nach § 2b Abs. 1 in Verbindung mit § 18g nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach diesen Bestimmungen vor dem 1. Jänner 2008 erfüllt werden.
+(2b) Abs. 2 ist im Falle einer Versetzung in den Ruhestand nach § 2b Abs. 1 in Verbindung mit § 18g nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach diesen Bestimmungen vor dem 1. Jänner 2011 erfüllt werden.
 (3) Dauert das Dienstverhältnis des Bundestheaterbediensteten über die Vollendung seines 65. Lebensjahres hinaus an, so ist die Ruhegenussbemessungsgrundlage für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten und dem Monatsersten nach dem Ausscheiden aus dem Dienstverhältnis liegt, um 0,28 Prozentpunkte zu erhöhen.
 (4) Eine Kürzung nach Abs. 2 findet nicht statt, wenn
 - 1. der Bundestheaterbedienstete im Dienststand verstorben ist oder
@@ -458,8 +458,7 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
 § 18g. (1) § 2b Abs. 1 ist auf Bundestheaterbedienstete, die in den in der linken Spalte der folgenden Tabelle angegebenen Zeiträumen geboren sind, mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem der Bundestheaterbedienstete sein in der rechten Spalte der Tabelle angeführtes Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist:
-bis einschließlich 30. Juni 1950 60.
-1. Juli 1950 bis 31. Dezember 1950 60,5.
+bis einschließlich 31. Dezember 1950 60.
 1. Jänner 1951 bis 31. Dezember 1951 61.
 1. Jänner 1952 bis 31. Dezember 1952 62.
 1. Jänner 1953 bis 31. Dezember 1953 63.
