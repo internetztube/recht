@@ -27,16 +27,17 @@ language_status: "official"
 § 2. Bund, Länder und Gemeinden sind verpflichtet, das Verständnis der Öffentlichkeit und insbesondere der Jugend für den Tierschutz zu wecken und zu vertiefen und haben nach Maßgabe budgetärer Möglichkeiten tierfreundliche Haltungssysteme, wissenschaftliche Tierschutzforschung sowie Anliegen des Tierschutzes zu fördern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40055108","since":"2005-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40089276","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Geltungsbereich**
 § 3. (1) Dieses Bundesgesetz gilt für alle Tiere.
 (2) Die §§ 7 bis 11 und das 2. Hauptstück, mit Ausnahme des § 32, gelten nur für Wirbeltiere, Kopffüßer und Zehnfußkrebse.
 (3) Durch dieses Bundesgesetz werden andere bundesgesetzliche Bestimmungen zum Schutz von Tieren, insbesondere
 - 1. das Tierversuchsgesetz, BGBl. Nr. 501/1989,
-- 2. das Tiertransportgesetz-Straße, BGBl. Nr. 411/1994,
-- 3. das Tiertransportgesetz-Luft, BGBl. Nr. 152/1996,
-- 4. das Tiertransportgesetz-Eisenbahn, BGBl. I Nr. 43/1998, in der jeweils geltenden Fassung nicht berührt.
+- 2. das Tiertransportgesetz 2007, BGBl. I Nr. 54/2007,
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 54/2007)
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 54/2007)
+in der jeweils geltenden Fassung nicht berührt.
 (4) Dieses Bundesgesetz gilt nicht für die Ausübung der Jagd und der Fischerei. Nicht als Ausübung der Jagd oder der Fischerei gelten
 - 1. die Haltung von Tieren, die zur Unterstützung der Jagd oder der Fischerei eingesetzt werden,
 - 2. die Haltung von Tieren in Gehegen zu anderen als jagdlichen Zwecken,
@@ -62,7 +63,7 @@ language_status: "official"
 - 13. Schlachten: das Töten eines Tieres durch Blutentzug und nachfolgende Ausweidung zum Zweck der Fleischgewinnung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40055110","since":"2005-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40089277","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Verbot der Tierquälerei**
 § 5. (1) Es ist verboten, einem Tier ungerechtfertigt Schmerzen, Leiden oder Schäden zuzufügen oder es in schwere Angst zu versetzen.
@@ -91,8 +92,8 @@ language_status: "official"
 - 4. Maßnahmen der Ausbildung von Diensthunden der Sicherheitsexekutive und des Bundesheeres, bei denen von besonders geschulten Personen unter Wahrung der Verhältnismäßigkeit Korallenhalsbänder angewendet werden. Unter einem Korallenhalsband ist ein Metallgliederhalsband mit Kehlkopfschutz mit schräg nach innen gerichteten abgerundeten metallenen Fortsätzen mit einem Drahtdurchmesser von mindestens 3,5 mm zu verstehen.
 (4) Der Erwerb und der Besitz von Gegenständen, die gemäß Abs. 2 Z 3 lit. a nicht verwendet werden dürfen, ist verboten. Ausgenommen sind der Erwerb und der Besitz von Korallenhalsbändern für die in Abs. 3 Z 4 genannten Zwecke.
 (5) Durch Verordnung
-- 1. hat der Bundesminister für Gesundheit und Frauen, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, festzulegen, welche Züchtungen jedenfalls unter Abs. 2 Z 1 und 2 fallen;
-- 2. hat der Bundesminister für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Inneres und dem Bundesminister für Landesverteidigung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden der Sicherheitsexekutive bzw. des Bundesheeres festzulegen.
+- 1. hat der Bundesminister für Gesundheit, Familie und Jugend, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, festzulegen, welche Züchtungen jedenfalls unter Abs. 2 Z 1 und 2 fallen;
+- 2. hat der Bundesminister für Gesundheit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Inneres und dem Bundesminister für Landesverteidigung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden der Sicherheitsexekutive bzw. des Bundesheeres festzulegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40055111","since":"2005-01-01"} -->
@@ -143,12 +144,12 @@ language_status: "official"
 § 10. Für Tierversuche (§ 2 des Tierversuchsgesetzes, BGBl. Nr. 501/1989) in Angelegenheiten, die nach dem Bundes-Verfassungsgesetz in der Vollziehung Landessache sind, gilt das Tierversuchsgesetz sinngemäß, und zwar mit der Maßgabe, dass an die Stelle des Landeshauptmannes die Landesregierung zu treten hat und ein Instanzenzug an einen Bundesminister ausgeschlossen ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40055116","since":"2005-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40089278","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Transport von Tieren**
-§ 11. (1) Soweit der Transport, einschließlich der Be- und Entladung, von Tieren nicht den Bestimmungen des Tiertransportgesetzes-Straße, des Tiertransportgesetzes-Luft und des Tiertransportgesetzes-Eisenbahn unterliegt, ist beim Transport sicherzustellen, dass die Tiere über einen angemessenen, ausreichend belüfteten Raum verfügen, Schutz vor ungünstigen Witterungseinflüssen haben und mit dem erforderlichen Wasser und Futter versorgt werden. Beim Transport von Wassertieren ist darauf zu achten, dass das Wasservolumen der Anzahl der beförderten Tiere angepasst ist, eine Erwärmung des Wassers und Absinken des Sauerstoffgehaltes vermieden wird und eine Fütterung zu unterbleiben hat.
+§ 11. (1) Soweit Transporte, einschließlich der Ver- und Entladung, nicht unter die Bestimmungen der Verordnung (EG) Nr. 1/2005 über den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sowie zur Änderung der Richtlinien 64/432/EWG und 93/119/EG und der Verordnung (EG) Nr. 1255/97, ABl. Nr. L 3 S. 1, oder sonst unter das Tiertransportgesetz 2007, BGBl. I Nr. 54/2007 fallen, gelten Art. 3 sowie der Anhang I Kapitel I, II und III der Verordnung (EG) Nr. 1/2005 sinngemäß. Beim Transport von Wassertieren ist darauf zu achten, dass das Wasservolumen der Anzahl der beförderten Tiere angepasst ist, eine Erwärmung des Wassers und ein Absinken des Sauerstoffgehaltes vermieden wird und eine Fütterung unterbleibt.
 (2) Ist die aufrechte Stellung des Behältnisses, mit dem ein Tier transportiert werden soll, nicht ohne Weiteres von außen erkennbar, so ist das Transportbehältnis mit einem Zeichen zu versehen, das die aufrechte Stellung des Behältnisses anzeigt. Ist auf Grund der Beschaffenheit des Transportbehältnisses nicht ohne Weiteres von außen erkennbar, dass damit ein Tier transportiert wird, so ist auf dem Transportbehältnis ein Hinweis anzubringen, aus dem hervorgeht, welches Tier transportiert wird.
-(3) Der Bundesminister für Gesundheit und Frauen hat, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unter Bedachtnahme auf die Zielsetzung und die sonstigen allgemeinen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung nähere Bestimmungen über die Größe, Beschaffenheit und Ausrüstung von Transportbehältnissen, Transportmitteln und bei der Ver- und Entladung zu benützenden Hilfsmitteln sowie über die Behandlung der Tiere während ihres Transports zu treffen.
+(3) Der Bundesminister für Gesundheit, Familie und Jugend kann, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unter Bedachtnahme auf die Zielsetzungen und die sonstigen allgemeinen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung nähere Bestimmungen über die Größe, Beschaffenheit und Ausrüstung von Transportbehältnissen, Transportmitteln, bei der Be- und Entladung zu benützenden Hilfsmitteln sowie über die Behandlung der Tiere während des Transportes erlassen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40055117","since":"2005-01-01"} -->
@@ -183,13 +184,13 @@ language_status: "official"
 § 15. Weist ein Tier Anzeichen einer Krankheit oder Verletzung auf, so muss es unverzüglich ordnungsgemäß versorgt werden, erforderlichenfalls unter Heranziehung eines Tierarztes. Kranke oder verletzte Tiere sind diesen besonderen Ansprüchen angemessen und erforderlichenfalls gesondert unterzubringen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40055121","since":"2005-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40089279","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Bewegungsfreiheit**
 § 16. (1) Die Bewegungsfreiheit eines Tieres darf nicht so eingeschränkt sein, dass dem Tier Schmerzen, Leiden oder Schäden zugefügt werden oder es in schwere Angst versetzt wird.
 (2) Das Tier muss über einen Platz verfügen, der seinen physiologischen und ethologischen Bedürfnissen angemessen ist.
 (3) Die dauernde Anbindehaltung ist verboten.
-(4) Rindern sind geeignete Bewegungsmöglichkeiten oder geeigneter Auslauf oder Weidegang an mindestens 90 Tagen im Jahr zu gewähren, soweit dem nicht zwingende rechtliche oder technische Gründe entgegenstehen. Der Bundesminister für Gesundheit und Frauen hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung festzulegen, welche Gegebenheiten als zwingende rechtliche oder technische Gründe anzusehen sind.
+(4) Rindern sind geeignete Bewegungsmöglichkeiten oder geeigneter Auslauf oder Weidegang an mindestens 90 Tagen im Jahr zu gewähren, soweit dem nicht zwingende rechtliche oder technische Gründe entgegenstehen. Der Bundesminister für Gesundheit, Familie und Jugend hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung festzulegen, welche Gegebenheiten als zwingende rechtliche oder technische Gründe anzusehen sind.
 (5) Hunde dürfen keinesfalls, auch nicht vorübergehend, an der Kette oder in sonst einem angebundenen Zustand gehalten werden.
 (6) Wildtiere dürfen keinesfalls, auch nicht vorübergehend, angebunden gehalten werden. Unberührt bleibt die Ausbildung von Greifvögeln im Rahmen der Beizjagd.
 
@@ -204,7 +205,7 @@ language_status: "official"
 (5) Die Fütterungs- und Tränkeeinrichtungen sind sauber zu halten und müssen so gestaltet sein, dass eine artgemäße Futter- und Wasseraufnahme möglich ist. Sie müssen so angeordnet sein und betrieben werden, dass alle Tiere ihren Bedarf decken können.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40055123","since":"2005-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40089280","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Bauliche Ausstattung und Haltungsvorrichtungen**
 § 18. (1) Das für die bauliche Ausstattung der Unterkünfte und die Haltungsvorrichtungen verwendete Material, mit dem die Tiere in Berührung kommen können, muss für die Tiere ungefährlich sein und sich angemessen reinigen lassen.
@@ -219,7 +220,7 @@ language_status: "official"
 - 3. Die Zulassung neuer Haltungssysteme, die über die Anforderungen gemäß Art. 6 der Richtlinie 1999/74/EG hinausgehen und nicht den Anforderungen gemäß Art. 4 der genannten Richtlinie genügen, aber eine Verbesserung zu bestehenden Haltungssystemen entsprechend §§ 13 und 24 bedeuten, erfolgt nach einer Zertifizierung gemäß Abs. 6.
 (4) Tiere dürfen weder in ständiger Dunkelheit noch in künstlicher Dauerbeleuchtung ohne Unterbrechung durch angemessene Dunkelphasen gehalten werden. Dies gilt nicht für die Kükenaufzucht. Reicht der natürliche Lichteinfall nicht aus, um die Bedürfnisse der Tiere zu decken, muss eine geeignete künstliche Beleuchtung vorgesehen werden. Dabei ist auf den natürlichen Ruhe- und Aktivitätsrhythmus der Tiere Rücksicht zu nehmen.
 (5) Die Luftzirkulation, der Staubgehalt der Luft, die Temperatur, die relative Luftfeuchtigkeit und die Gaskonzentration - bei Wassertieren, die Temperatur, die Schadstoffkonzentration und der Sauerstoffgehalt des Wassers - müssen in einem Bereich gehalten werden, der für die Tiere unschädlich ist. Hängt das Wohlbefinden der Tiere von einer Lüftungsanlage ab, ist eine geeignete Ersatzvorrichtung vorzusehen, die bei Ausfall der Anlage einen für die Erhaltung des Wohlbefindens der Tiere ausreichenden Luftaustausch gewährleistet; es ist ein Alarmsystem vorzusehen, das den Ausfall der Lüftungsanlage meldet. Das Alarmsystem ist regelmäßig zu überprüfen.
-(6) Zur Erhöhung der Rechtssicherheit von Tierhaltern und zur Erleichterung des Vollzugs ist für neuartige serienmäßig hergestellte Aufstallungssysteme und neuartige technische Ausrüstungen für Tierhaltungen ein verpflichtendes behördliches Zulassungsverfahren vorzusehen. Der Bundesminister für Gesundheit und Frauen ist, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, ermächtigt, eine Kennzeichnung serienmäßig hergestellter Haltungssysteme und Stalleinrichtungen sowie Heimtierunterkünfte und Heimtierzubehör, die den Anforderungen dieses Bundesgesetzes entsprechen, durch Verordnung zu regeln.
+(6) Zur Erhöhung der Rechtssicherheit von Tierhaltern und zur Erleichterung des Vollzugs ist für neuartige serienmäßig hergestellte Aufstallungssysteme und neuartige technische Ausrüstungen für Tierhaltungen ein verpflichtendes behördliches Zulassungsverfahren vorzusehen. Der Bundesminister für Gesundheit, Familie und Jugend ist, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, ermächtigt, eine Kennzeichnung serienmäßig hergestellter Haltungssysteme und Stalleinrichtungen sowie Heimtierunterkünfte und Heimtierzubehör, die den Anforderungen dieses Bundesgesetzes entsprechen, durch Verordnung zu regeln.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40055124","since":"2005-01-01"} -->
@@ -244,11 +245,11 @@ language_status: "official"
 (2) Diese Aufzeichnungen sind, soweit in bundesgesetzlichen Vorschriften nicht längere Fristen vorgesehen sind, für mindestens fünf Jahre aufzubewahren und der Behörde anlässlich einer Kontrolle oder auf Anforderung zur Verfügung zu stellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40055127","since":"2005-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40089281","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Zuchtmethoden**
 § 22. (1) Natürliche oder künstliche Zuchtmethoden, die das Wohlbefinden der Tiere länger oder dauerhaft beeinträchtigen, sind verboten.
-(2) Diese Bestimmung schließt nicht die Anwendung von Verfahren aus, die nur geringe oder vorübergehende Beeinträchtigungen des Wohlbefindens verursachen. Der Bundesminister für Gesundheit und Frauen kann, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unter Berücksichtigung der Ziele und sonstigen Bestimmungen dieses Bundesgesetzes sowie des anerkannten Standes wissenschaftlicher Erkenntnisse durch Verordnung regeln, welche Methoden und Verfahren zur Zucht von Tieren jedenfalls verboten sind.
+(2) Diese Bestimmung schließt nicht die Anwendung von Verfahren aus, die nur geringe oder vorübergehende Beeinträchtigungen des Wohlbefindens verursachen. Der Bundesminister für Gesundheit, Familie und Jugend kann, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unter Berücksichtigung der Ziele und sonstigen Bestimmungen dieses Bundesgesetzes sowie des anerkannten Standes wissenschaftlicher Erkenntnisse durch Verordnung regeln, welche Methoden und Verfahren zur Zucht von Tieren jedenfalls verboten sind.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40055128","since":"2005-01-01"} -->
@@ -262,49 +263,49 @@ language_status: "official"
 - 5. Stellt die Behörde fest, dass die Tierhaltung nicht mehr den Bewilligungsvoraussetzungen entspricht oder die vorgeschriebenen Auflagen oder Bedingungen nicht eingehalten werden, hat sie mit Bescheid die zur Erreichung des rechtmäßigen Zustandes notwendigen Maßnahmen vorzuschreiben und dem Bewilligungsinhaber den Entzug der Bewilligung anzudrohen. Kommt der Bewilligungsinhaber innerhalb der im Bescheid festgesetzten Frist den Vorschreibungen nicht nach, hat die Behörde die Bewilligung zu entziehen. Die betroffenen Tiere sind abzunehmen und solchen Vereinigungen, Institutionen oder Personen zu übergeben, die Gewähr für eine diesem Bundesgesetz entsprechende Haltung bieten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40055129","since":"2005-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40089364","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **2. Abschnitt**
 **Besondere Bestimmungen**
 **Tierhaltungsverordnung**
-§ 24. (1) Unter Berücksichtigung der Zielsetzung und der sonstigen Bestimmungen dieses Bundesgesetzes sowie unter Bedachtnahme auf den anerkannten Stand der wissenschaftlichen Erkenntnisse und die ökonomischen Auswirkungen hat der Bundesminister für Gesundheit und Frauen, in Bezug auf Tiere gemäß Z 1 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für die Haltung
+§ 24. (1) Unter Berücksichtigung der Zielsetzung und der sonstigen Bestimmungen dieses Bundesgesetzes sowie unter Bedachtnahme auf den anerkannten Stand der wissenschaftlichen Erkenntnisse und die ökonomischen Auswirkungen hat der Bundesminister für Gesundheit, Familie und Jugend, in Bezug auf Tiere gemäß Z 1 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für die Haltung
 - 1. von Pferden und Pferdeartigen, Schweinen, Rindern, Schafen, Ziegen, Schalenwild, Lamas, Kaninchen, Hausgeflügel, Straußen und Nutzfischen sowie
 - 2. anderer Wirbeltiere
 durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Haltungsbedingungen und erforderlichenfalls Bestimmungen hinsichtlich zulässiger Eingriffe sowie sonstiger zusätzlicher Haltungsanforderungen zu erlassen.
-(2) Für Tierarten, deren Haltung einer Bewilligung bedarf, jedoch nicht durch Verordnung geregelt ist, hat die Behörde aus Anlass eines Antrages (§ 23 Z 1) eine Stellungnahme des Tierschutzrates (§ 42) über die nach dem anerkannten Stand der wissenschaftlichen Erkenntnisse einzuhaltenden Mindestanforderungen einzuholen. Der Bundesminister für Gesundheit und Frauen hat die Stellungnahme des Tierschutzrates in den Amtlichen Veterinärnachrichten (AVN) zu verlautbaren. Liegt eine solche Verlautbarung vor, so hat die Behörde keine Stellungnahme des Tierschutzrates einzuholen.
-(3) Der Bundesminister für Gesundheit und Frauen hat durch Verordnung Vorschriften über die Kennzeichnung von Hunden und Katzen zum Zweck der Zurückführung entlaufener, ausgesetzter oder zurückgelassener Tiere auf ihren Halter sowie über die Registrierung und Verwaltung dieser Kennzeichen und allfälliger anderer für die Haltung des Tieres bedeutsamer Daten zu erlassen.
+(2) Für Tierarten, deren Haltung einer Bewilligung bedarf, jedoch nicht durch Verordnung geregelt ist, hat die Behörde aus Anlass eines Antrages (§ 23 Z 1) eine Stellungnahme des Tierschutzrates (§ 42) über die nach dem anerkannten Stand der wissenschaftlichen Erkenntnisse einzuhaltenden Mindestanforderungen einzuholen. Der Bundesminister für Gesundheit, Familie und Jugend hat die Stellungnahme des Tierschutzrates in den Amtlichen Veterinärnachrichten (AVN) zu verlautbaren. Liegt eine solche Verlautbarung vor, so hat die Behörde keine Stellungnahme des Tierschutzrates einzuholen.
+(3) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung Vorschriften über die Kennzeichnung von Hunden und Katzen zum Zweck der Zurückführung entlaufener, ausgesetzter oder zurückgelassener Tiere auf ihren Halter sowie über die Registrierung und Verwaltung dieser Kennzeichen und allfälliger anderer für die Haltung des Tieres bedeutsamer Daten zu erlassen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40055130","since":"2005-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40089282","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Wildtiere**
-§ 25. (1) Wildtiere, die - etwa im Hinblick auf Klima, Ernährung, Bewegungsbedürfnis oder Sozialverhalten - besondere Ansprüche an die Haltung stellen, dürfen bei Erfüllung der vorgeschriebenen Voraussetzungen nur auf Grund einer binnen zwei Wochen vorzunehmenden Anzeige der Wildtierhaltung bei der Behörde gehalten werden. In Gehegen, in denen Schalenwild ausschließlich zur Fleischgewinnung gehalten wird, darf dieses bei Erfüllung der vorgeschriebenen Voraussetzungen ebenfalls nur auf Grund einer Anzeige der Wildtierhaltung bei der Behörde gehalten werden. Die Anzeige hat den Namen und die Anschrift des Halters, die Art und Höchstzahl der gehaltenen Tiere, den Ort der Haltung und weitere Angaben zu enthalten, die zur Beurteilung durch die Behörde erforderlich sind; das Nähere ist durch Verordnung des Bundesministers für Gesundheit und Frauen, in Bezug auf Gehege, in denen Schalenwild ausschließlich zur Fleischgewinnung gehalten wird, im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, zu regeln.
+§ 25. (1) Wildtiere, die - etwa im Hinblick auf Klima, Ernährung, Bewegungsbedürfnis oder Sozialverhalten - besondere Ansprüche an die Haltung stellen, dürfen bei Erfüllung der vorgeschriebenen Voraussetzungen nur auf Grund einer binnen zwei Wochen vorzunehmenden Anzeige der Wildtierhaltung bei der Behörde gehalten werden. In Gehegen, in denen Schalenwild ausschließlich zur Fleischgewinnung gehalten wird, darf dieses bei Erfüllung der vorgeschriebenen Voraussetzungen ebenfalls nur auf Grund einer Anzeige der Wildtierhaltung bei der Behörde gehalten werden. Die Anzeige hat den Namen und die Anschrift des Halters, die Art und Höchstzahl der gehaltenen Tiere, den Ort der Haltung und weitere Angaben zu enthalten, die zur Beurteilung durch die Behörde erforderlich sind; das Nähere ist durch Verordnung des Bundesministers für Gesundheit, Familie und Jugend, in Bezug auf Gehege, in denen Schalenwild ausschließlich zur Fleischgewinnung gehalten wird, im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, zu regeln.
 (2) Einer Anzeige nach Abs. 1 bedürfen nicht:
 - 1. Einrichtungen, die dem Tierversuchsgesetz, BGBl. Nr. 501/1989, unterliegen,
 - 2. Zoos,
 - 3. Tierheime,
 - 4. die Haltung von Tieren im Rahmen gewerblicher Tätigkeiten.
-(3) Der Bundesminister für Gesundheit und Frauen hat durch Verordnung unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse
+(3) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse
 - 1. jene Wildtiere zu bezeichnen, die besondere Anforderungen an die Haltung stellen und
 - 2. die Haltung bestimmter Wildtierarten aus Gründen des Tierschutzes zu verbieten. Ein solches Verbot gilt nicht für Zoos, die über eine Bewilligung gemäß § 26 verfügen, sowie für wissenschaftliche Einrichtungen, die ihre Wildtierhaltung gemäß Abs. 1 angezeigt haben.
 (4) Für die Haltung von Wildtieren, die keine besonderen Anforderungen an Haltung und Pflege stellen, in gewerbsmäßig betriebenen Einrichtungen gilt Abs. 1 entsprechend.
 (5) Die Haltung von Pelztieren zur Pelzgewinnung ist verboten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40055131","since":"2005-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40089283","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Haltung von Tieren in Zoos**
 § 26. (1) Die Haltung von Tieren in Zoos bedarf einer Bewilligung nach § 23.
-(2) Nähere Bestimmungen über Mindestanforderungen für Zoos in Bezug auf die Ausstattung, Betreuung von Tieren, Betriebsführung, über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung sowie über von Zoos, mit Ausnahme von Einrichtungen, in denen keine bedeutende Anzahl von Tieren oder Arten zur Schau gestellt werden und die nicht für den Schutz wildlebender Tiere oder die Erhaltung der biologischen Vielfalt bedeutend sind, zu erbringende Leistungen (Arterhaltung, Aufklärung der Öffentlichkeit, wissenschaftliche Forschung) hat der Bundesminister für Gesundheit und Frauen unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse und die Ansprüche der gehaltenen Tierarten durch Verordnung festzulegen.
+(2) Nähere Bestimmungen über Mindestanforderungen für Zoos in Bezug auf die Ausstattung, Betreuung von Tieren, Betriebsführung, über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung sowie über von Zoos, mit Ausnahme von Einrichtungen, in denen keine bedeutende Anzahl von Tieren oder Arten zur Schau gestellt werden und die nicht für den Schutz wildlebender Tiere oder die Erhaltung der biologischen Vielfalt bedeutend sind, zu erbringende Leistungen (Arterhaltung, Aufklärung der Öffentlichkeit, wissenschaftliche Forschung) hat der Bundesminister für Gesundheit, Familie und Jugend unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse und die Ansprüche der gehaltenen Tierarten durch Verordnung festzulegen.
 (3) Wird der Zoo gänzlich oder teilweise geschlossen, so hat die Behörde für den Fall, dass der Eigentümer der Tiere nicht in der Lage ist, für eine diesem Bundesgesetz entsprechende Haltung zu sorgen, zu verfügen, dass die betroffenen Tiere solchen Vereinigungen, Institutionen oder Personen übergeben werden, die Gewähr für eine diesem Bundesgesetz entsprechende oder, sofern die Haltung im Ausland erfolgen soll, gleichwertige Haltung bieten. Ist all dies nicht möglich, kann das Tier schmerzlos getötet werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40055132","since":"2005-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40089284","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Haltung von Tieren in Zirkussen, Varietés und ähnlichen**
 **Einrichtungen**
 § 27. (1) In Zirkussen, Varietés und ähnlichen Einrichtungen dürfen keine Arten von Wildtieren gehalten oder zur Mitwirkung verwendet werden.
-(2) Der Bundesminister für Gesundheit und Frauen hat unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie nach dem anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung die Voraussetzungen und Mindestanforderungen für die Haltung und die Mitwirkung von Tieren in Zirkussen und ähnlichen Einrichtungen sowie für die erforderliche Sachkunde der Betreuungspersonen näher zu regeln.
+(2) Der Bundesminister für Gesundheit, Familie und Jugend hat unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie nach dem anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung die Voraussetzungen und Mindestanforderungen für die Haltung und die Mitwirkung von Tieren in Zirkussen und ähnlichen Einrichtungen sowie für die erforderliche Sachkunde der Betreuungspersonen näher zu regeln.
 (3) Die Haltung und Mitwirkung von Tieren in Zirkussen, Varietés und ähnlichen Einrichtungen, insbesondere auch die Erhöhung der Zahl der Tiere oder die Haltung anderer als der bewilligten Tiere, bedarf einer behördlichen Bewilligung. Die Bewilligung gilt für das gesamte Bundesgebiet. Die Zuständigkeit für Maßnahmen nach § 23 Z 5 richtet sich nach dem jeweiligen Standort.
 (4) Die Bewilligung ist nach Maßgabe des § 23 und nur dann zu erteilen, wenn sichergestellt ist, dass
 - 1. die Haltung der Tiere den Anforderungen dieses Bundesgesetzes und der darauf gegründeten Verordnungen entspricht,
@@ -314,16 +315,16 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
 (6) § 26 Abs. 3 gilt sinngemäß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40055133","since":"2005-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40089285","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Verwendung von Tieren bei sonstigen Veranstaltungen**
 § 28. (1) Die Verwendung von Tieren bei sonstigen Veranstaltungen sowie die Mitwirkung von Tieren bei Film- und Fernsehaufnahmen bedarf einer behördlichen Bewilligung nach § 23, soweit nicht eine Bewilligung nach den veterinärrechtlichen Vorschriften erforderlich ist. Eine Bewilligung der Mitwirkung kann auch als Dauerbewilligung erteilt werden. In einem solchen Fall ist die jeweilige Mitwirkung der Behörde rechtzeitig anzuzeigen.
 (2) Der Antrag auf Erteilung der Bewilligung muss mindestens vier Wochen vor dem Tag der geplanten Veranstaltung bei der Behörde einlangen und hat eine Auflistung aller mitgeführten Tiere (Arten und Anzahl) zu enthalten und die Haltung der Tiere sowie die Art ihrer Verwendung darzulegen.
-(3) Der Bundesminister für Gesundheit und Frauen hat für nach Abs. 1 bewilligungspflichtige Tierausstellungen, Tierschauen, Tiermärkte und Tierbörsen unter Bedachtnahme auf die Zielsetzungen und die sonstigen Bestimmungen dieses Bundesgesetzes sowie des anerkannten Standes der wissenschaftlichen Erkenntnisse durch Verordnung nähere Bestimmungen hinsichtlich Meldung, Dauer, Haltung der Tiere während der Veranstaltung sowie Aufzeichnungsverpflichtungen zu erlassen.
+(3) Der Bundesminister für Gesundheit, Familie und Jugend hat für nach Abs. 1 bewilligungspflichtige Tierausstellungen, Tierschauen, Tiermärkte und Tierbörsen unter Bedachtnahme auf die Zielsetzungen und die sonstigen Bestimmungen dieses Bundesgesetzes sowie des anerkannten Standes der wissenschaftlichen Erkenntnisse durch Verordnung nähere Bestimmungen hinsichtlich Meldung, Dauer, Haltung der Tiere während der Veranstaltung sowie Aufzeichnungsverpflichtungen zu erlassen.
 (4) Bei Veranstaltungen nach Abs. 1 und der damit verbundenen Tierhaltung sind die in diesem Bundesgesetz und in den darauf gegründeten Verordnungen festgelegten Mindestanforderungen sowie die allenfalls erteilten Bedingungen und Auflagen einzuhalten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40055134","since":"2005-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40089286","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Tierheime**
 § 29. (1) Das Betreiben eines Tierheimes bedarf einer Bewilligung der Behörde nach § 23.
@@ -331,7 +332,7 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
 - 1. die regelmäßige veterinärmedizinische Betreuung der Tiere sichergestellt ist und
 - 2. mindestens eine Person mit einschlägiger Fachausbildung ständig bei der Leitung des Tierheimes mitarbeitet.
 (3) Die Leitung des Tierheimes hat ein Vormerkbuch zu führen, in dem unter laufender Zahl der Tag der Aufnahme, wenn möglich Name und Wohnort des Eigentümers bzw. Überbringers, eine Beschreibung des äußeren Erscheinungsbildes sowie der Gesundheitszustand der aufgenommenen Tiere einzutragen sind. Beim Abgang der Tiere sind Datum und Art des Abganges sowie, im Fall der Vergabe, Name und Wohnort des Übernehmers festzuhalten. Diese Aufzeichnungen sind drei Jahre lang aufzubewahren und der Behörde auf Verlangen vorzulegen.
-(4) Nähere Bestimmungen über die Mindestanforderungen für Tierheime in Bezug auf die Ausstattung, Betreuung von Tieren, Betriebsführung sowie über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung hat der Bundesminister für Gesundheit und Frauen unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung festzulegen.
+(4) Nähere Bestimmungen über die Mindestanforderungen für Tierheime in Bezug auf die Ausstattung, Betreuung von Tieren, Betriebsführung sowie über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung hat der Bundesminister für Gesundheit, Familie und Jugend unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung festzulegen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40055135","since":"2005-01-01"} -->
@@ -347,17 +348,17 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
 (8) Die Ausfolgung von Tieren im Sinne des Abs. 1 an Personen, die ein Eigentumsrecht an diesen Tieren geltend machen, bedarf der Zustimmung der Behörde.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40055136","since":"2005-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40089287","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Haltung von Tieren im Rahmen gewerblicher Tätigkeiten**
 § 31. (1) Die Haltung von Tieren im Rahmen einer gewerblichen Tätigkeit (§ 1 der Gewerbeordnung, BGBl. Nr. 194/1994) bedarf einer Bewilligung nach § 23.
 (2) In jeder Betriebsstätte, in der Tiere im Rahmen einer gewerblichen Tätigkeit gehalten werden, muss eine ausreichende Anzahl von Personen mit Kenntnissen über artgemäße Tierhaltung regelmäßig und dauernd tätig sein. In Tierhandlungen sind diese Personen verpflichtet, Kunden über die tiergerechte Haltung und die erforderlichen Impfungen der zum Verkauf angebotenen Tiere zu beraten sowie über allfällige Bewilligungspflichten zu informieren. Die Erfüllung dieser Verpflichtung muss der Behörde, etwa in Form der Bereithaltung entsprechender Informationsangebote, glaubhaft gemacht werden können.
-(3) Der Bundesminister für Gesundheit und Frauen hat im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung Vorschriften über die Haltung von Tieren im Rahmen gewerblicher Tätigkeiten, insbesondere auch über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung, zu erlassen.
-(4) Die gewerbliche Haltung von Tieren zum Zweck der Zucht ist vom Halter der Behörde vor Aufnahme der Tätigkeit zu melden. Die Behörde hat die Haltung zu untersagen, sofern dies aus Gründen des Tierschutzes erforderlich ist. Die Anzeige hat den Namen und die Anschrift des Halters, die Art und Höchstzahl der gehaltenen Tiere, den Ort der Haltung und weitere Angaben zu enthalten, die zur Beurteilung durch die Behörde erforderlich sind; das Nähere ist durch Verordnung des Bundesministers für Gesundheit und Frauen zu regeln. Die Tierhaltung ist binnen sechs Wochen zu untersagen, wenn sie nicht den Grundsätzen nach § 13 entspricht. Kommen nachträglich Untersagungsgründe hervor, so ist § 23 Z 5 sinngemäß anzuwenden.
+(3) Der Bundesminister für Gesundheit, Familie und Jugend hat im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung Vorschriften über die Haltung von Tieren im Rahmen gewerblicher Tätigkeiten, insbesondere auch über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung, zu erlassen.
+(4) Die gewerbliche Haltung von Tieren zum Zweck der Zucht ist vom Halter der Behörde vor Aufnahme der Tätigkeit zu melden. Die Behörde hat die Haltung zu untersagen, sofern dies aus Gründen des Tierschutzes erforderlich ist. Die Anzeige hat den Namen und die Anschrift des Halters, die Art und Höchstzahl der gehaltenen Tiere, den Ort der Haltung und weitere Angaben zu enthalten, die zur Beurteilung durch die Behörde erforderlich sind; das Nähere ist durch Verordnung des Bundesministers für Gesundheit, Familie und Jugend zu regeln. Die Tierhaltung ist binnen sechs Wochen zu untersagen, wenn sie nicht den Grundsätzen nach § 13 entspricht. Kommen nachträglich Untersagungsgründe hervor, so ist § 23 Z 5 sinngemäß anzuwenden.
 (5) Hunde und Katzen dürfen im Rahmen gewerblicher Tätigkeiten gemäß Abs. 1 in Zoofachgeschäften und anderen gewerblichen Einrichtungen, in denen Tiere angeboten werden, zum Zwecke des Verkaufes nicht gehalten oder ausgestellt werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40055137","since":"2005-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40089288","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Schlachtung oder Tötung**
 § 32. (1) Unbeschadet des Verbotes der Tötung nach § 6 darf die Tötung eines Tieres nur so erfolgen, dass jedes ungerechtfertigte Zufügen von Schmerzen, Leiden, Schäden oder schwerer Angst vermieden wird.
@@ -372,7 +373,7 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
 - 5. die Tiere unmittelbar nach dem Eröffnen der Blutgefäße wirksam betäubt werden,
 - 6. sofort nach dem Schnitt die Betäubung wirksam wird und
 - 7. die zur rituellen Schlachtung bestimmten Tiere erst dann in die dafür vorgesehene Position gebracht werden, wenn der Betäuber zur Vornahme der Betäubung bereit ist.
-(6) Der Bundesminister für Gesundheit und Frauen hat entsprechend dem anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung nähere Vorschriften über das Töten oder Schlachten von Tieren zu erlassen. Er kann bestimmte Tötungs- oder Schlachtmethoden verbieten, von einer Bewilligung abhängig machen, zulassen oder gebieten. Er hat insbesondere Regelungen über
+(6) Der Bundesminister für Gesundheit, Familie und Jugend hat entsprechend dem anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung nähere Vorschriften über das Töten oder Schlachten von Tieren zu erlassen. Er kann bestimmte Tötungs- oder Schlachtmethoden verbieten, von einer Bewilligung abhängig machen, zulassen oder gebieten. Er hat insbesondere Regelungen über
 - 1. die Anforderungen an Schlachthöfe,
 - 2. das Verbringen und Unterbringen von Tieren in Schlachthöfen,
 - 3. das Ruhigstellen der Tiere vor dem Betäuben, Schlachten oder Töten,
@@ -407,14 +408,14 @@ mitzuwirken.
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben außerdem der nach diesem Bundesgesetz zuständigen Behörde über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 35 bis 39 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40055140","since":"2005-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40089289","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Behördliche Überwachung**
 § 35. (1) Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte obliegt der Behörde.
 (2) Landwirtschaftliche Nutztierhaltungen sowie Tierhaltungen gemäß § 25 Abs. 1 zweiter Satz und Abs. 4, §§ 26, 27, 29 und 31 sind von der Behörde unter Vornahme einer Risikoanalyse in systematischen Stichproben an Ort und Stelle auf die Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte zu kontrollieren, wobei die Kontrollen nach Möglichkeit gemeinsam mit sonstigen aufgrund von Gesetzen oder Verordnungen durchzuführenden Kontrollen vorzunehmen sind.
-(3) Der Bundesminister für Gesundheit und Frauen hat, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, durch Verordnung nähere Vorschriften über die Kontrolle, insbesondere über die von den Kontrollen erfassten Tierarten und Haltungssysteme sowie über die Anzahl der Kontrollen, zu erlassen, um die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte zu gewährleisten.
+(3) Der Bundesminister für Gesundheit, Familie und Jugend hat, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, durch Verordnung nähere Vorschriften über die Kontrolle, insbesondere über die von den Kontrollen erfassten Tierarten und Haltungssysteme sowie über die Anzahl der Kontrollen, zu erlassen, um die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte zu gewährleisten.
 (4) Die Behörde ist berechtigt, Tierhaltungen sowie die Einhaltung von Tierhaltungsverboten unter Wahrung der Verhältnismäßigkeit jederzeit zu kontrollieren. Unbeschadet der Abs. 2 und 3 hat die Behörde die Haltung von Tieren zu kontrollieren, wenn im Hinblick auf Verstöße gegen Tierschutzrechtsvorschriften, deretwegen eine gerichtliche oder verwaltungsbehördliche Strafe verhängt worden ist, die Besorgnis weiterer Verstöße gegen Tierschutzrechtsvorschriften besteht. Ebenso hat die Behörde eine Kontrolle durchzuführen, wenn der Verdacht eines solchen Verstoßes besteht.
-(5) Die Behörde hat sich bei der Kontrolle solcher Personen zu bedienen, die über eine ausreichende fachliche Qualifikation verfügen. Das Nähere ist durch Verordnung des Bundesministers für Gesundheit und Frauen festzulegen.
+(5) Die Behörde hat sich bei der Kontrolle solcher Personen zu bedienen, die über eine ausreichende fachliche Qualifikation verfügen. Das Nähere ist durch Verordnung des Bundesministers für Gesundheit, Familie und Jugend festzulegen.
 (6) Stellt die Behörde bei einer Überwachungshandlung fest, dass Tiere nicht den Bestimmungen dieses Bundesgesetzes oder den darauf gegründeten Verordnungen oder Bescheiden entsprechend gehalten werden, sind dem Tierhalter Änderungen der Haltungsform oder der Anlagen, in denen die Tiere gehalten werden, oder sonstige Maßnahmen vorzuschreiben, mit denen innerhalb einer angemessenen Frist eine den Zielen und sonstigen Bestimmungen dieses Bundesgesetzes entsprechende Haltung erreicht werden kann.
 (7) Das Bundes-Berichtspflichtengesetz, BGBl. I Nr. 65/2002, ist hinsichtlich der Kontrollen gemäß Abs. 2 bis 6 auch insoweit anzuwenden, als keine gemeinschaftsrechtlichen oder internationalen Aufzeichnungs-, Melde- oder Berichtspflichten zu erfüllen sind, und zwar mit der Maßgabe, dass an die Stelle des Landeshauptmannes die Landesregierung zu treten hat.
 
@@ -473,25 +474,25 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (3) Der bisherige Halter hat der Behörde die durch die vorläufige Verwahrung verbundenen Kosten sowie die Kosten der Tötung zu ersetzen. Einen erzielten Erlös hat die Behörde dem bisherigen Eigentümer unter Abzug der für das Tier aufgewendeten Kosten auszufolgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40055146","since":"2005-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40089290","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Tierschutzombudsmann**
-§ 41. (1) Jedes Land hat gegenüber dem Bundesminister für Gesundheit und Frauen einen Tierschutzombudsmann zu bestellen.
+§ 41. (1) Jedes Land hat gegenüber dem Bundesminister für Gesundheit, Familie und Jugend einen Tierschutzombudsmann zu bestellen.
 (2) Zum Tierschutzombudsmann können nur Personen bestellt werden, die über ein abgeschlossenes Studium der Veterinärmedizin, Zoologie oder Agrarwissenschaften oder eine vergleichbare Ausbildung und über eine Zusatzausbildung im Bereich des Tierschutzes verfügen. Die Funktionsperiode des Tierschutzombudsmannes beträgt fünf Jahre; eine Wiederbestellung ist zulässig.
 (3) Der Tierschutzombudsmann hat die Aufgabe, die Interessen des Tierschutzes zu vertreten.
-(4) Der Tierschutzombudsmann hat in Verwaltungsverfahren nach diesem Bundesgesetz Parteistellung. Er ist berechtigt, in alle Verfahrensakten Einsicht zu nehmen sowie alle einschlägigen Auskünfte zu verlangen. Die Behörden haben den Tierschutzombudsmann bei der Ausübung seines Amtes zu unterstützen.
+(4) Der Tierschutzombudsmann hat in Verwaltungsverfahren einschließlich Verwaltungsstrafverfahren nach diesem Bundesgesetz Parteistellung. Er ist berechtigt, in alle Verfahrensakten Einsicht zu nehmen sowie alle einschlägigen Auskünfte zu verlangen. Die Behörden haben den Tierschutzombudsmann bei der Ausübung seines Amtes zu unterstützen.
 (5) (Verfassungsbestimmung) In Ausübung seines Amtes unterliegt der Tierschutzombudsmann keinen Weisungen.
 (6) Der Tierschutzombudsmann hat der Landesregierung über seine Tätigkeit zu berichten.
 (7) Der Tierschutzombudsmann darf während seiner Funktionsperiode keine Tätigkeiten ausüben, die mit seinen Obliegenheiten unvereinbar oder geeignet sind, den Anschein der Befangenheit hervorzurufen.
 (8) Die Funktionsperiode des Tierschutzombudsmannes endet durch Ablauf der Bestellungsdauer, durch Verzicht oder durch begründete Abberufung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40055147","since":"2005-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40089291","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Tierschutzrat, Tierschutzbericht**
-§ 42. (1) Beim Bundesministerium für Gesundheit und Frauen wird ein Tierschutzrat (im Folgenden: Rat) eingerichtet.
+§ 42. (1) Beim Bundesministerium für Gesundheit, Familie und Jugend wird ein Tierschutzrat (im Folgenden: Rat) eingerichtet.
 (2) Dem Rat haben als Mitglieder anzugehören:
-- 1. ein Vertreter des Bundesministeriums für Gesundheit und Frauen,
+- 1. ein Vertreter des Bundesministeriums für Gesundheit, Familie und Jugend,
 - 2. ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
 - 3. ein je Land namhaft gemachter Tierschutzombudsmann,
 - 4. je ein Vertreter der Wirtschaftskammer Österreich, der Bundesarbeitskammer, der Präsidentenkonferenz der Landwirtschaftskammern und der österreichischen Tierärztekammer,
@@ -500,20 +501,20 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 - 7. ein von den Universitäten, an denen das Fach Zoologie in Wissenschaft und Lehre vertreten ist, namhaft gemachter Vertreter,
 - 8. ein Vertreter der Österreichischen Zoo-Organisation,
 - 9. ein Vertreter des Zentralverbandes der Tierschutzvereine Österreichs.
-(3) Die Vertreter werden dem Bundesminister für Gesundheit und Frauen namhaft gemacht. Für jedes Mitglied des Tierschutzrates ist ein Stellvertreter namhaft zu machen, der das Mitglied bei dessen Verhinderung zu vertreten hat.
-(4) Der Bundesminister für Gesundheit und Frauen benennt einen Vorsitzenden sowie dessen Stellvertreter aus dem Kreis der unter Abs. 2 Z 5 und 6 genannten Vertretern. Zu einem Beschluss des Rates ist die Anwesenheit von mehr als der Hälfte der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Der Rat gibt sich eine Geschäftsordnung. Erforderlichenfalls können Experten, die dem Rat nicht angehören, zu Beratungen beigezogen werden.
+(3) Die Vertreter werden dem Bundesminister für Gesundheit, Familie und Jugend namhaft gemacht. Für jedes Mitglied des Tierschutzrates ist ein Stellvertreter namhaft zu machen, der das Mitglied bei dessen Verhinderung zu vertreten hat.
+(4) Der Bundesminister für Gesundheit, Familie und Jugend benennt einen Vorsitzenden sowie dessen Stellvertreter aus dem Kreis der unter Abs. 2 Z 5 und 6 genannten Vertretern. Zu einem Beschluss des Rates ist die Anwesenheit von mehr als der Hälfte der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Der Rat gibt sich eine Geschäftsordnung. Erforderlichenfalls können Experten, die dem Rat nicht angehören, zu Beratungen beigezogen werden.
 (5) Die Tätigkeit im Rat ist ehrenamtlich. Allfällige Reisekosten sind den Mitgliedern des Rates oder deren Stellvertretern bzw. beigezogenen Experten nach der höchsten Gebührenstufe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen.
-(6) Zur Unterstützung des Vorsitzenden ist im Bundesministerium für Gesundheit und Frauen eine Geschäftsstelle des Rates einzurichten.
+(6) Zur Unterstützung des Vorsitzenden ist im Bundesministerium für Gesundheit, Familie und Jugend eine Geschäftsstelle des Rates einzurichten.
 (7) Zu den Aufgaben des Tierschutzrates zählen:
-- 1. Beratung des Bundesministers für Gesundheit und Frauen in Fragen des Tierschutzes,
+- 1. Beratung des Bundesministers für Gesundheit, Familie und Jugend in Fragen des Tierschutzes,
 - 2. Erstellen von Stellungnahmen zu Verordnungsentwürfen auf Grund dieses Bundesgesetzes,
 - 3. Erarbeitung von Richtlinien, die für eine einheitliche Vollziehung dieses Bundesgesetzes in den Ländern notwendig sind,
 - 4. Beantwortung von Anfragen und Formulierung von Empfehlungen, die sich aus dem Vollzug dieses Bundesgesetzes ergeben,
 - 5. Evaluierung des Vollzugs dieses Bundesgesetzes sowie Erarbeiten von Vorschlägen zur Verbesserung des Vollzugs,
 - 6. Erstellung eines im Rahmen des Veterinärjahresberichtes zu veröffentlichenden Berichtes über die Tätigkeit des Tierschutzrates.
 (8) Die Organe der Länder sind verpflichtet, dem Rat auf Verlangen alle zur Besorgung seiner Aufgaben erforderlichen Auskünfte zu erteilen.
-(9) Vom Bundesminister für Gesundheit und Frauen können Stellungnahmen gemäß Abs. 7 Z 2 und Richtlinien gemäß Abs. 7 Z 3 nach Anhörung des Tierschutzrates in den Amtlichen Veterinärnachrichten kundgemacht werden.
-(10) Der Bundesminister für Gesundheit und Frauen hat dem Nationalrat nach Befassung des Tierschutzrates alle zwei Jahre einen Tierschutzbericht vorzulegen.
+(9) Vom Bundesminister für Gesundheit, Familie und Jugend können Stellungnahmen gemäß Abs. 7 Z 2 und Richtlinien gemäß Abs. 7 Z 3 nach Anhörung des Tierschutzrates in den Amtlichen Veterinärnachrichten kundgemacht werden.
+(10) Der Bundesminister für Gesundheit, Familie und Jugend hat dem Nationalrat nach Befassung des Tierschutzrates alle zwei Jahre einen Tierschutzbericht vorzulegen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40055148","since":"2005-01-01"} -->
@@ -523,7 +524,7 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40055149","since":"2005-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40089293","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -551,7 +552,8 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (10) Entsteht die Bewilligungs- oder Anzeigepflicht oder das Haltungsverbot (Abs. 8) durch eine Verordnung nach diesem Bundesgesetz, so gelten die vorstehenden Bestimmungen mit der Maßgabe, dass an die Stelle des In-Kraft-Tretens dieses Bundesgesetzes das In-Kraft-Treten der betreffenden Verordnung tritt.
 (11) Die Betreuungspersonen bzw. sonstigen sachkundigen Personen in Tierhaltungen gemäß §§ 7 Abs. 3, 11, 25 Abs. 1 zweiter Satz und Abs. 4, 26, 27, 28, 29 und 31 müssen spätestens mit 1. Jänner 2008 über die erforderliche Eignung sowie die erforderlichen Kenntnisse und beruflichen Fähigkeiten (§ 14) verfügen.
 (12) Die Verordnung gemäß § 24 Abs. 3 hat vorzusehen, dass alle im Bundesgebiet gehaltenen Hunde und Katzen binnen einem Jahr nach ihrem In-Kraft-Treten zu kennzeichnen sind.
-____________________________________________________________________ *1) LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
+(13) § 3 Abs. 3, § 11 Abs. 1 und 3 sowie § 41 Abs. 4 Satz 1, in der Fassung von BGBl. I Nr. 54/2007, treten mit dem ersten Tag des auf die Kundmachung folgenden Monats in Kraft. § 42 Abs. 2, 3, 4, 4a, 5 erster Satz, Abs. 6 und 7 Z 7 sowie § 48 Z 5 lit. d treten mit 1. Jänner 2008 in Kraft.
+(14) Mitglieder und deren Stellvertreter, welche dem Tierschutzrat im Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 54/2007, angehören, gelten als gemäß § 42 Abs. 3 bestellt. Die Amtsperiode dieser Mitglieder endet – sofern sie nicht gemäß § 42 Abs. 3 ihres Amtes enthoben werden – mit Ablauf des 31. Dezember 2009. Der gemäß § 42 Abs. 4 TSchG, in der Fassung BGBl. I Nr. 118/2004, benannte Vorsitzende und dessen Stellvertreter bleiben bis zu Bestellung eines Vorsitzenden und Stellvertreters gemäß § 42 Abs. 4 TSchG, in der Fassung BGBl. I Nr. 54/2007, im Amt. ____________________________________________________________________ *1) LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40055150","since":"2005-01-01"} -->
@@ -582,7 +584,7 @@ S. 1,
 § 47. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40055153","since":"2005-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40089294","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Vollziehungsklausel**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind
@@ -590,7 +592,7 @@ S. 1,
 - 2. hinsichtlich des § 34 der Bundesminister für Inneres,
 - 3. hinsichtlich des § 39 Abs. 4 der Bundesminister für Justiz,
 - 4. hinsichtlich der §§ 43 bis 45 der gemäß Z 2, 3 und 5 jeweils zuständige Bundesminister,
-- 5. im Übrigen der Bundesminister für Gesundheit und Frauen, und zwar
+- 5. im Übrigen der Bundesminister für Gesundheit, Familie und Jugend, und zwar
   - a) hinsichtlich des § 5 Abs. 3 Z 4 und Abs. 4 Z 2 im Einvernehmen mit dem Bundesminister für Inneres und dem Bundesminister für Landesverteidigung,
   - b) hinsichtlich des § 31 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit sowie
   - c) hinsichtlich des § 24 Abs. 1 Z 1 sowie in Bezug auf landwirtschaftliche Nutztiere hinsichtlich der §§ 1 bis 23, 32 Abs. 4 Z 6, 33 und 35 bis 40 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
