@@ -52,8 +52,8 @@ language_status: "official"
 **Vorstand**
 § 5. (1) Der Vorstand der FMA besteht aus zwei Mitgliedern.
 (2) Die Mitglieder des Vorstandes werden auf Vorschlag der Bundesregierung vom Bundespräsidenten bestellt; die Wiederbestellung ist zulässig. Die Funktionsperiode beträgt bei der erstmaligen Bestellung einer Person zum Mitglied des Vorstandes drei Jahre, bei einer Wiederbestellung jedoch fünf Jahre.
-(3) Vor der Bestellung von Mitgliedern des Vorstandes hat der Bundesminister für Finanzen eine Ausschreibung zu veranlassen, das Ausschreibungsgesetz 1989, BGBl. Nr. 85/1989, ist anzuwenden. Auf Grund der Ergebnisse des Ausschreibungsverfahrens haben für den Vorschlag der Bundesregierung gemäß Abs. 2 aus dem Kreis der Bewerber namhaft zu machen:
-- 1. bei der Bestellung des ersten Vorstandes der FMA der Bundesminister für Finanzen und die Oesterreichische Nationalbank je eine Person,
+(3) Vor der Bestellung von Mitgliedern des Vorstandes hat der Bundesminister für Finanzen eine Ausschreibung zu veranlassen; das Stellenbesetzungsgesetz 1998, BGBl. I Nr. 26/1998, ist anzuwenden. Auf Grund der Ergebnisse des Ausschreibungsverfahrens haben für den Vorschlag der Bundesregierung gemäß Abs. 2 aus dem Kreis der Bewerber namhaft zu machen:
+- 1. Bei der Bestellung des ersten Vorstandes der FMA der Bundesminister für Finanzen und die Oesterreichische Nationalbank je eine Person,
 - 2. bei jeder weiteren Bestellung von Mitgliedern des Vorstandes jene Institution, die das Mitglied des Vorstandes namhaft gemacht hat, dessen Funktionsbeendigung (§ 7 Abs. 1) die Bestellung eines neuen Vorstandsmitglieds erfordert, eine Person.
 Die Einbringung des Antrags zur Beschlussfassung der Bundesregierung über die von ihr zur Bestellung vorzuschlagenden Personen obliegt dem Bundesminister für Finanzen; dieser ist hinsichtlich des von der Oesterreichischen Nationalbank namhaft gemachten Vorstandsmitglieds an den Vorschlag der Oesterreichischen Nationalbank gebunden.
 (4) Zu Mitgliedern des Vorstandes dürfen nur Personen bestellt werden, die zumindest in einem der in § 2 genannten Aufsichtsbereiche fachkundig sind und die nicht vom Wahlrecht in den Nationalrat ausgeschlossen sind. Sie dürfen ihre Funktion nur hauptberuflich ausüben.
@@ -113,16 +113,16 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40089474","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
-§ 10. (1) Der Aufsichtsrat hat die Leitung und Geschäftsführung der FMA zu überwachen. § 95 Abs. 2 und 3 Aktiengesetz 1965 - AktG, BGBl. Nr. 98/1965, ist anzuwenden.
+§ 10. (1) Der Aufsichtsrat hat die Leitung und Geschäftsführung der FMA zu überwachen. § 95 Abs. 2 und 3 Aktiengesetz 1965 – AktG, BGBl. Nr. 98/1965, ist anzuwenden.
 (2) Maßnahmen der Leitung und Geschäftsführung der FMA können dem Aufsichtsrat nicht übertragen werden. Der Genehmigung des Aufsichtsrates bedürfen jedoch:
 - 1. der vom Vorstand zu erstellende Finanzplan einschließlich des Investitions- und Stellenplans;
-- 2. Investitionen, soweit sie nicht durch den Investitionsplan genehmigt sind, und Kreditaufnahmen, die jeweils 75 000 ( überschreiten;
+- 2. Investitionen, soweit sie nicht durch den Investitionsplan genehmigt sind, und Kreditaufnahmen, die jeweils 75 000 € überschreiten;
 - 3. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
 - 4. der vom Vorstand zu erstellende Jahresabschluss;
 - 5. die Geschäftsordnung gemäß § 6 Abs. 2 sowie deren Änderung;
 - 6. die Compliance-Ordnung gemäß § 6 Abs. 4 sowie deren Änderung;
 - 7. die Ernennung von FMA-Bediensteten in unmittelbar dem Vorstand nachgeordnete Leitungsfunktionen (zweite Führungsebene) sowie deren Abberufung und Kündigung;
-- 8. der gemäß § 16 Abs. 4 zu erstellende Jahresbericht;
+- 8. der gemäß § 16 Abs. 3 zu erstellende Jahresbericht;
 - 9. der Abschluss von Kollektivverträgen und Betriebsvereinbarungen.
 (3) Vor der Beschlussfassung über Kollektivverträge und Betriebsvereinbarungen (Abs. 2 Z 9) ist die für die Arbeitnehmervertretung der FMA-Bediensteten zuständige Einrichtung zu hören.
 (4) Den stimmberechtigten Mitgliedern des Aufsichtsrates gebührt eine angemessene Vergütung, die aus Mitteln der FMA zu erstatten ist. Die Höhe der Vergütung wird vom Bundesminister für Finanzen nach Anhörung der Oesterreichischen Nationalbank festgesetzt.
@@ -403,6 +403,8 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (8) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2005 tritt mit 1. Juni 2005 in Kraft.
 (9) § 3 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2005 tritt mit 1. Juli 2005 in Kraft.
 (10) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2005 tritt mit 10. August 2005 in Kraft.
+(11) § 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2007 tritt mit 1. August 2007 in Kraft.
+(12) § 2 Abs. 3, § 19 Abs. 4 und 10, § 22a, § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 treten mit 1. November 2007 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -416,5 +418,5 @@ betraut.
 <!-- {"label":"Art. 1","id":"NOR40089481","since":"2007-08-01"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 141/2006, zu § 26, BGBl. I Nr. 97/2001)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
+**(Anm.: aus BGBl. I Nr. 60/2007, zu den §§ 2, 5, 10, 19, 22a, 22b, 22c und 22d, BGBl. I Nr. 97/2001)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2006/31/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente in Bezug auf bestimmte Fristen (ABl. Nr. L 114 vom 27.04.2006, S. 60) und der Richtlinie 2006/73/EG der Kommission zur Durchführung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. Nr. L 241 vom 02.09.2006, S. 26).
