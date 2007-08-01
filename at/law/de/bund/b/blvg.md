@@ -21,7 +21,7 @@ Anwendungsbereich
 (3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Universitäten - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40035066","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40089148","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Ausmaß der Lehrverpflichtung
 § 2. (1) Das Ausmaß der Lehrverpflichtung der Lehrer (Erzieher) beträgt 20 Wochenstunden. Die Unterrichtsstunden in den einzelnen Unterrichtsgegenständen sind auf die Lehrverpflichtung mit folgenden Werteinheiten je Wochenstunde anzurechnen:
@@ -43,26 +43,26 @@ gruppe V (Anlage 5) ................................... 0,875
 gruppe Va (Anlage 5a) ................................. 0,825
 9. für Unterrichtsgegenstände der Lehrverpflichtungs-
 gruppe VI (Anlage 6) .................................. 0,75.
-(2) Die Unterrichtsstunden der Lehrer der Verwendungsgruppe L PA sind auf die Lehrverpflichtung mit 1,290 Werteinheiten je Wochenstunde anzurechnen.
-(3) Für die Praxisbetreuung im Rahmen der Schulpraktischen Studien der Pädagogischen Akademien, Berufspädagogischen Akademien und Religionspädagogischen Akademien in dem in den Studienplänen vorgesehenen Umfang gebührt je tatsächlich betreuter Unterrichtsstunde
-- 1. Lehrern der Verwendungsgruppe L PA eine Einrechnung in die Lehrverpflichtung im Ausmaß von 1,290 Werteinheiten,
+(2) Die Unterrichtsstunden der Lehrer der Verwendungsgruppe L PH sind auf die Lehrverpflichtung mit 1,290 Werteinheiten je Wochenstunde anzurechnen.
+(3) Für die Praxisbetreuung im Rahmen der Schulpraktischen Studien der Pädagogischen Hochschulen in dem in den Studienplänen vorgesehenen Umfang gebührt je tatsächlich betreuter Unterrichtsstunde
+- 1. Lehrern der Verwendungsgruppe L PH eine Einrechnung in die Lehrverpflichtung im Ausmaß von 1,290 Werteinheiten,
 - 2. Lehrern der Verwendungsgruppe L 1 eine Einrechnung in die Lehrverpflichtung im Ausmaß von 1,050 Werteinheiten,
 wobei die Einrechnung nur einem Lehrer gebührt.
-(4) Die Unterrichtsstunden der Lehrer an Übungsschulen entsprechen der Lehrverpflichtungsgruppe III. Die Teilnahme dieser Lehrer an der Praxisbetreuung im Rahmen der Schulpraktischen Studien ist dem Unterricht an diesen Übungsschulen gleichzuhalten.
+(4) Die Unterrichtsstunden der Lehrer an Praxisschulen entsprechen der Lehrverpflichtungsgruppe III. Die Teilnahme dieser Lehrer an der Praxisbetreuung im Rahmen der Schulpraktischen Studien ist dem Unterricht an diesen Praxisschulen gleichzuhalten.
 (5) Für das Ausmaß der Lehrverpflichtung der Lehrer an der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich und an den Berufsschulen des Bundes im Bereich der Justizanstalten gelten die Bestimmungen des LDG 1984, BGBl. Nr. 302, über das Ausmaß der Lehrverpflichtung der Berufsschullehrer.
 (6) Die Unterrichtsstunden der Lehrer am Bundes-Blindenerziehungsinstitut in Wien und am Bundesinstitut für Gehörlosenbildung in Wien sind mit einer Werteinheit von eins anzurechnen; für Lehrer, die praktischen Unterricht im Korbflechten und Bürstenmachen erteilen, gelten jedoch die Werteinheiten der Lehrverpflichtungsgruppe VI.
 (7) Die Beschäftigungsstunden der Kindergärtnerinnen, Sonderkindergärtnerinnen und Horterzieherinnen an Übungskindergärten, Übungs-Sonderkindergärten und Übungshorten sind je Beschäftigungsstunde mit 0,875 Werteinheiten auf die Lehrverpflichtung anzurechnen.
 (8) Die Lehrer sind nach Möglichkeit im vollen Ausmaß ihrer Lehrverpflichtung zur Unterrichtserteilung heranzuziehen.
-(9) Im Rahmen der Supplierreserve einer Übungsschule tätige Lehrer haben abwesende Lehrer der Übungsschule zu vertreten, soweit nicht der Abteilungsleiter gemäß § 3 Abs. 7 zweiter Satz zur Vertretung verpflichtet ist. Wird der Lehrer nicht in dem Ausmaß zur Vertretung herangezogen, das dem Prozentsatz seiner Lehrverpflichtung entspricht, mit dem er der Supplierreserve zugewiesen ist, hat er in dem auf diesen Prozentsatz fehlenden Ausmaß seiner Arbeitszeit im Rahmen der Ausbildungsorganisation, primär an der Organisation der schulpraktischen Ausbildung, mitzuarbeiten. Diese Mitarbeit ist dabei für je zwei tatsächlich aufgewendete Arbeitsstunden mit einer Werteinheit auf die Lehrverpflichtung anzurechnen.
-(10) Die Bildung einer Supplierreserve an Übungsschulen im Sinne des Abs. 9 ist, soweit es die Aufrechterhaltung des übungsschulmäßigen Unterrichtes zwingend erfordert, bis zu jener Zahl von Werteinheiten zulässig, die sich ergibt aus
+(9) Im Rahmen der Supplierreserve einer Praxisschule tätige Lehrer haben abwesende Lehrer der Praxisschule zu vertreten, soweit nicht der Abteilungsleiter gemäß § 3 Abs. 7 zweiter Satz zur Vertretung verpflichtet ist. Wird der Lehrer nicht in dem Ausmaß zur Vertretung herangezogen, das dem Prozentsatz seiner Lehrverpflichtung entspricht, mit dem er der Supplierreserve zugewiesen ist, hat er in dem auf diesen Prozentsatz fehlenden Ausmaß seiner Arbeitszeit im Rahmen der Ausbildungsorganisation, primär an der Organisation der schulpraktischen Ausbildung, mitzuarbeiten. Diese Mitarbeit ist dabei für je zwei tatsächlich aufgewendete Arbeitsstunden mit einer Werteinheit auf die Lehrverpflichtung anzurechnen.
+(10) Die Bildung einer Supplierreserve an Praxisschulen im Sinne des Abs. 9 ist, soweit es die Aufrechterhaltung des übungsschulmäßigen Unterrichtes zwingend erfordert, bis zu jener Zahl von Werteinheiten zulässig, die sich ergibt aus
 - 1. 7% der an der Übungsvolksschule oder 6% der an der Übungshauptschule für die Unterrichtserteilung vorgesehenen Werteinheiten und
 - 2. - sofern nicht ein eigener Abteilungsleiter für die schulpraktische Ausbildung bestellt ist -
 2,00 Werteinheiten bei bis zu 50 Studierenden, 2,75 Werteinheiten bei 51 bis 100 Studierenden, 3,50 Werteinheiten bei 101 bis 150 Studierenden, 4,25 Werteinheiten bei 151 bis 200 Studierenden, 5,00 Werteinheiten bei 201 bis 250 Studierenden, 5,75 Werteinheiten bei 251 bis 300 Studierenden und 6,50 Werteinheiten bei über 300 Studierenden des betreffenden Diplomstudiums, die im jeweiligen Studienjahr schulpraktische Studien absolvieren.
-(11) Die Bildung der Supplierreserve an Übungsschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Übungsschule zu verwenden.
-(12) Wenn das in der Stundentafel vorgesehene Stundenausmaß dem Lehrplan entsprechend ganz oder teilweise in Form eines Blockunterrichtes erfüllt wird, reduziert oder erhöht sich die gesetzlich vorgeschriebene wöchentliche Lehrverpflichtung um das Ausmaß von Wochenstunden, das der durch die Blockung bedingten Verschiebung der jeweiligen Wochenstunden in die andere Unterrichtswoche (in die anderen Unterrichtswochen) entspricht. Das gleiche gilt bei einem nicht in vollem Beschäftigungsausmaß verwendeten Lehrer hinsichtlich seiner Wochenlehrverpflichtung.
+(11) Die Bildung der Supplierreserve an Praxisschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Praxisschule zu verwenden.
+(12) In dem dem Beginn des Studienjahres vorangehenden Kalendermonat obliegt dem Lehrpersonal an den Pädagogischen Hochschulen an der Stelle der Unterrichtsverpflichtung die Wahrnehmung von den in § 18 Abs. 5 des Hochschulgesetzes 2005 vorgesehenen Aufgaben, die Vorbereitung des Studienbetriebes sowie die Betreuung der Studierenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40035070","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40089149","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -81,17 +81,17 @@ wobei die Einrechnung nur einem Lehrer gebührt.
 vermindert sich um je eine Wochenstunde der Lehrverpflichtungsgruppe I für jede ihnen unterstehende Klasse, höchstens jedoch um 14 Wochenstunden der Lehrverpflichtungsgruppe I.
 (6) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände, die nicht unter Abs. 5 fallen, und der Fachvorstände gemäß § 58 Abs. 1 Z 16 bis 18 des Gehaltsgesetzes 1956 vermindert sich um zwei Wochenstunden der Lehrverpflichtungsgruppe V und zusätzlich um je eine Wochenstunde der Lehrverpflichtungsgruppe V für jede ihnen unterstehende Klasse, höchstens jedoch um 18 Wochenstunden der Lehrverpflichtungsgruppe V.
 (7) Abteilungsleiter von Pädagogischen Akademien eingegliederten
-Übungsschulen mit mehr als sieben Klassen sind von der
+Praxisschulen mit mehr als sieben Klassen sind von der
 Unterrichtserteilung befreit. Sie sind jedoch verpflichtet,
 -------------------------------------------------------------------
-an Übungsvolks- oder -haupt- ! abwesende Übungsschullehrer bis
+an Übungsvolks- oder -haupt- ! abwesende Praxisschullehrer bis
 schulen mit ! zum Ausmaß von
 ---------------------------------!---------------------------------
 bis zu 4 Klassen ! 4
 5 oder 6 Klassen ! 3
 7 bis 9 Klassen ! 2
 10 bis 12 Klassen ! 1
-Unterrichtsstunde(n) pro Woche zu vertreten. Hiefür gebührt ihnen abweichend vom § 61 des Gehaltsgesetzes 1956 keine Vergütung. Die Lehrverpflichtung des Abteilungsleiters für eine Übungsschule mit weniger als acht Klassen richtet sich je nach Schulart nach § 48 Abs. 6 oder § 49 Abs. 3 LDG 1984 in der bis zum 31. August 2001 geltenden Fassung mit der Maßgabe, dass die dort genannten Wochenstunden als Wochenstunden der Lehrverpflichtungsgruppe V zu bewerten sind.
+Unterrichtsstunde(n) pro Woche zu vertreten. Hiefür gebührt ihnen abweichend vom § 61 des Gehaltsgesetzes 1956 keine Vergütung. Die Lehrverpflichtung des Abteilungsleiters für eine Praxisschule mit weniger als acht Klassen richtet sich je nach Schulart nach § 48 Abs. 6 oder § 49 Abs. 3 LDG 1984 in der bis zum 31. August 2001 geltenden Fassung mit der Maßgabe, dass die dort genannten Wochenstunden als Wochenstunden der Lehrverpflichtungsgruppe V zu bewerten sind.
 (8) Das Ausmaß der Lehrverpflichtung der Leiter von Akademien für Sozialarbeit vermindert sich um 18 Wochenstunden der Lehrverpflichtungsgruppe III. Das Ausmaß der Lehrverpflichtung der Abteilungsleiter für ein Lehramt an Pädagogischen und Religionspädagogischen Akademien vermindert sich um
 - 1. 16 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsleiter nicht mehr als 200 Studierende in seinem Bereich betreut,
 - 2. 17 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsleiter mehr als 200 Studierende in seinem Bereich betreut,
@@ -112,7 +112,7 @@ des betreffenden Diplomstudiums, die im jeweiligen Studienjahr schulpraktische S
 - 2. 17 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsleiter mehr als 100 Studierende in seinem Bereich betreut.
 Bei Abteilungsleitern, die zwei oder mehrere Abteilungen an Berufspädagogischen Akademien leiten, vermindert sich die Lehrverpflichtung zusätzlich um eine Wochenstunde der Lehrverpflichtungsgruppe III, insgesamt jedoch höchstens um die in Z 2 angeführte Wochenstundenzahl. Ändert sich die Zahl der Studierenden während des Schuljahres, so wird eine sich allenfalls ergebende Änderung der Lehrpflichtermäßigung mit dem Ersten des Monates wirksam, in dem die hiefür maßgebende Änderung der Zahl der Studierenden eingetreten ist.
 (9a) Abteilungsleiter an Pädagogischen und Religionspädagogischen Akademien für ein Lehramt oder Abteilungsleiter an Pädagogischen und Religionspädagogischen Akademien für die schulpraktische Ausbildung, die gleichzeitig mit der jeweils anderen der genannten Funktionen betraut sind, sind für die Dauer dieser Mehrfachbetrauung von der Unterrichtserteilung befreit.
-(10) Von der Unterrichtserteilung befreite Abteilungsleiter für eine einer Pädagogischen Akademie eingegeliederte Übungsschule, die überdies mit den Aufgaben eines Abteilungsleiters für ein Lehramt betraut sind, sind von der Anwendung des Abs. 7 zweiter Satz und des Abs. 8 ausgenommen.
+(10) Von der Unterrichtserteilung befreite Abteilungsleiter für eine einer Pädagogischen Akademie eingegeliederte Praxisschule, die überdies mit den Aufgaben eines Abteilungsleiters für ein Lehramt betraut sind, sind von der Anwendung des Abs. 7 zweiter Satz und des Abs. 8 ausgenommen.
 (11) Abteilungsleiter an Pädagogischen Instituten sind von der Unterrichtserteilung befreit. Üben sie dennoch eine Unterrichtstätigkeit aus, so gebührt hiefür abweichend vom § 61 des Gehaltsgesetzes 1956, wenn die von ihnen geleitete Abteilung gemäß § 57 Abs. 9 des Gehaltsgesetzes 1956
 - 1. der Dienstzulagengruppe I zugewiesen ist, bis zum Ausmaß von einer Wochenstunde,
 - 2. der Dienstzulagengruppe II zugewiesen ist, bis zum Ausmaß von drei Wochenstunden,
@@ -320,7 +320,7 @@ erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständi
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40080189","since":"2006-07-25","amended_by":"BGBl. I Nr. 117/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40089154","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
@@ -354,7 +354,7 @@ erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständi
 - 2. die Aufhebung des § 7 Abs. 3
 mit 1. September 1996.
 (12) § 14a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 und die Aufhebung des § 8 Abs. 8 und 9 durch das Bundesgesetz BGBl. I Nr. 61/1997 treten mit 1. Juli 1997 in Kraft.
-(13) § 4 und § 9 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit 1. September 1998 in Kraft. § 4 Abs. 2 und die Absatzbezeichnung des § 4 Abs. 1 treten mit Ablauf des 31. August 2007 außer Kraft.
+(13) § 4 und § 9 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit 1. September 1998 in Kraft. § 4 Abs. 2 und die Absatzbezeichnung des § 4 Abs. 1 treten mit Ablauf des 31. August 2008 außer Kraft.
 (14) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
 - 1. § 11 Abs. 5 Z 1 mit 15. Februar 1997,
 - 2. § 8 Abs. 3 Z 2 und § 14a Abs. 3 mit 1. Juli 1998,
@@ -378,6 +378,9 @@ mit 1. September 1996.
 (23) In der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten in Kraft:
 - 1. § 4 Abs. 1 in der Fassung des Art. 10 Z 8 mit 1. September 2006,
 - 2. § 1 Abs. 1, § 2 Abs. 2, 3 und 12, § 3, § 4 Abs. 1 in der Fassung des Art. 10 Z 9 und § 7 Abs. 3, § 9 Abs. 4 mit 1. Oktober 2007.
+(24) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
+- 1. § 11 Abs. 5 Z 1 mit 1. März 2007 und
+- 2. § 2 Abs. 4, der Entfall des § 2 Abs. 9 bis 11, § 3 Abs. 7a und § 9 Abs. 2 (Anm.: richtig: § 9 Abs. 2e) mit 1. Oktober 2007.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
