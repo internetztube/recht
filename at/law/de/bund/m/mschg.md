@@ -486,7 +486,7 @@ Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet:
 (2) Unbeschadet der im § 12 Abs. 2 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß die Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes oder anderer österreichischer Rechtsvorschriften ausgeschlossen hätten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40052574","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40088924","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
@@ -506,20 +506,13 @@ zu gewähren.
 liegen.
 - 3. Eine Teilzeitbeschäftigung darf von der Dienstbehörde nur dann abgelehnt werden, wenn die Beamtin infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
 - 4. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
-- 5. Im § 15n Abs. 1 ist die Verweisung auf die §§ 10 und 12 mit
-den
-Änderungen anzuwenden, die sich aus den §§ 20 bis 22 ergeben.
+- 5. Im § 15n Abs. 1 ist die Verweisung auf die §§ 10 und 12 mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 ergeben.
 - 6. Bei der stundenmäßigen Festlegung der Zeiträume, in denen die Beamtin Dienst zu versehen hat, ist auf die persönlichen Verhältnisse der Beamtin, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, so weit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
-- 7. Die Dienstbehörde kann auf Antrag der Beamtin eine Änderung des Ausmaßes oder die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
-  - a) der Grund für die Teilzeitbeschäftigung weggefallen ist und
-  - b) keine wichtigen dienstlichen Interessen entgegenstehen.
+- 7. Die Dienstbehörde kann auf Antrag der Beamtin eine Änderung des Ausmaßes oder die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 - 8. Auf Landeslehrerinnen, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 47 Abs. 3 und 3a LDG 1984 anzuwenden.
-(9) Lassen bei den in Abs. 8 angeführten Beamtinnen die besonderen
-Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrerinnen an Unterrichtsstunden) nicht zu, so ist es so weit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
+(9) Lassen bei den in Abs. 8 angeführten Beamtinnen die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrerinnen an Unterrichtsstunden) nicht zu, so ist es so weit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
 (10) Eine im Abs. 8 angeführte Beamtin kann über die für sie maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrerinnen ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrerinnen nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
-(11) § 15h Abs. 1 ist auf Richteramtsanwärterinnen und Richterinnen mit der Maßgabe anzuwenden, dass sie Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben.
-Die Bestimmungen des § 15h Abs. 1 betreffend Ausmaß der Teilzeitbeschäftigung und des § 15j Abs. 5 und 6 sind auf Richteramtsanwärterinnen und Richterinnen mit folgenden Abweichungen
-anzuwenden:
+(11) § 15h Abs. 1 ist auf Richteramtsanwärterinnen und Richterinnen mit der Maßgabe anzuwenden, dass sie Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 15h Abs. 1 betreffend Ausmaß der Teilzeitbeschäftigung und des § 15j Abs. 5 und 6 sind auf Richteramtsanwärterinnen und Richterinnen mit folgenden Abweichungen anzuwenden:
 - 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes auf die Hälfte zu verstehen.
 - 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
 RDG.
@@ -530,8 +523,7 @@ RDG.
 (14) § 15e Abs. 2 ist auf Richterinnen nicht anzuwenden.
 (15) § 15r ist nicht anzuwenden auf
 - 1. öffentlich-rechtliche Dienstnehmerinnen und
-- 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas
-anderes angeordnet wird.
+- 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
 (16) §§ 15i, 15k, 15n Abs. 2 letzter Satz und 15p sind auf öffentlich-rechtliche Dienstnehmerinnen nicht anzuwenden.
 (17) § 15m ist auf Beamtinnen mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß Abs. 8 Z 3 die Dienstnehmerin an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Bescheiderlassung Karenz beanspruchen kann.
 
