@@ -947,7 +947,7 @@ ab dem Tag der Befassung zu übermitteln.
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40089065","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 83","id":"NOR40089066","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Ausnahmen von der Anwendung des Abschnittes VII
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
@@ -1027,7 +1027,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40078374","since":"2006-06-27","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 90","id":"NOR40089067","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
@@ -1069,12 +1069,18 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
   - b) § 4 Abs. 2 mit 1. Jänner 2004,
   - c) § 1 Abs. 4, § 3 Z 6 lit. d und § 9 Abs. 3 mit 1. Jänner 2005,
 - 25. § 3 Z 6 lit. c, Z 8 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 mit 1. Juli 2005,
-- 26. § 3 Z 7, § 4 Abs. 1a und § 5 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2006 mit 1. Jänner 2007. Administrative Vorbereitungsmaßnahmen können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
+- 26. § 3 Z 7, § 4 Abs. 1a und § 5 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2006 mit 1. Jänner 2007. Administrative Vorbereitungsmaßnahmen können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden,
+- 27. in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007
+  - a) § 3 Z 2, 4, 10, 11, 12, 13 und § 83 Abs. 1 Z 3 mit 1. März 2007,
+  - b) § 3 Z 8, § 5 Abs. 2 in der Fassung der Z 8, § 7 Abs. 2 (nicht für den Militärischen Dienst), § 8 Z 2, § 10 in der Fassung der Z 12, § 12 Abs. 1a, § 15 Abs. 4, § 30 Abs. 1 erster Satz und § 35 Abs. 1a mit 1. Jänner 2008,
+  - c) § 7 Abs. 2 für den Militärischen Dienst mit 1. Jänner 2009,
+  - d) § 5 Abs. 2 in der Fassung der Z 9 und § 10 in der Fassung der Z 13 mit 1. Jänner 2010.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
 - 2. ist die Verpflichtung zur Ausschreibung in der Wiener Zeitung, die im § 21 Abs. 1 in der bis zum Ablauf des 31. August 1991 geltenden Fassung enthalten ist, bereits im Juli 1991 nicht mehr anzuwenden.
 (5) § 3 Z 5 lit. a tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
+(6) Für am 1. Jänner 2008 anhängige Verfahren sind auf die Zusammensetzung der Kommissionen § 7 Abs. 2 und § 30 Abs. 1, jeweils in der bis zum Ablauf des 31. Dezember 2007 geltenden Fassung, anzuwenden. Zur Herstellung der ab 1. Jänner 2008 geltenden Zusammensetzung gemäß § 7 Abs. 1 Z 2 in Verbindung mit Abs. 2 und § 29 in Verbindung mit § 30 Abs. 1 sind die Kommissionsmitglieder und Ersatzmitglieder bei Bedarf entsprechend neu zu bestellen. Für den Militärischen Dienst gelten diese Regelungen jeweils um ein Jahr später.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
