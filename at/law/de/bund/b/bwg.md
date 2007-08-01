@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40076172","since":"2007-01-01","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40089819","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -65,7 +65,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 - 5. die Erteilung von Handelsauskünften;
 - 6. die Erbringung von Schließfachverwaltungsdiensten.
 (3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 19, 22 und 23 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
-(4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
+(4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit zu erlassen.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
 
@@ -818,7 +818,7 @@ unbeschadet § 21f dürfen andere als die in lit. a und b genannten Wechsel nur 
 (8) Der Bankprüfer hat die Zulässigkeit und Richtigkeit der Netting-Vereinbarungen sowie die Erfüllung der von der FMA per Verordnung erlassenen Bedingungen für die Anwendung von vertraglichen Netting-Vereinbarungen zu prüfen und im bankaufsichtlichen Prüfungsbericht zu erläutern. Die Oesterreichische Nationalbank hat der FMA auf deren Verlangen gutachtliche Äußerungen über die Zulässigkeit und Richtigkeit der Netting-Vereinbarungen zu erstatten. Die Oesterreichische Nationalbank ist berechtigt, hierüber erforderliche Informationen und Unterlagen von den zuständigen Behörden im Ausland einzuholen. Bestehen für die FMA auf Grund der gutachtlichen Äußerungen sowie der eingeholten Informationen oder anderer Umstände Zweifel an der Rechtswirksamkeit der Netting-Vereinbarung, so hat sie dies dem Kreditinstitut mitzuteilen. Das Kreditinstitut hat eine Abschrift dieser Mitteilung dem Kontrahenten zur Verfügung zu stellen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40081094","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 22a","id":"NOR40089786","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 **2. Unterabschnitt: Kreditrisiko**
 **Kreditrisiko-Standardansatz**
@@ -878,7 +878,7 @@ Die Verordnung hat hinsichtlich der Z 1 bis 3 dem Anhang VI, Teil 1 sowie dem Ar
   - b) eine Finanz-Holdinggesellschaft,
   - c) ein Finanzinstitut,
   - d) ein Anbieter von Nebendienstleistungen oder
-  - e) ein Wertpapierdienstleistungsunternehmen gemäß § 20 Abs. 2 Z 2 WAG;
+  - e) eine Wertpapierfirma gemäß § 3 Abs. 2 Z 2 und 4 WAG 2007;
 - 3. der Kontrahent ist in die Vollkonsolidierung gemäß § 24 Abs. 1 einbezogen;
 - 4. bei dem Kontrahenten werden die gleichen Risikobewertungs-, Risikomess- und Risikokontrollverfahren durchgeführt wie bei dem Kreditinstitut;
 - 5. der Kontrahent und das Kreditinstitut haben ihren Sitz im Inland;
@@ -3433,6 +3433,22 @@ Kreditinstitute, die vom Wahlrecht gemäß Z 7 Gebrauch machen, haben für die D
 - 17. (zu § 74 Abs. 3 und 4):
 Meldungen gemäß § 74 Abs. 4 sind erstmalig für das Kalenderjahr 2007 zu erstatten. Der gesonderte Ausweis der einzelnen Verpflichteten gemäß § 74 Abs. 3 Z 1 ist erstmalig auf Meldungen anzuwenden, die nach dem 31. Dezember 2007 zu erstatten sind.
 
+## § 103f
+<!-- {"label":"§ 103f","id":"NOR40089813","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+
+§ 103f. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 60/2007 gelten folgende Übergangsbestimmungen:
+- 1. (zu § 1 Abs. 1 Z 7a):
+Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes auf Grund der GewO 1994 bestehende Berechtigungen zum Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Abs. 1 Z 6 lit. e bis g und j WAG 2007 erlöschen mit Ablauf des 30. Juni 2008. Falls bis zu diesem Datum bei der FMA ein Konzessionsantrag gemäß § 1 Abs. 1 Z 7a gestellt wurde, kann dieses Gewerbe weiterhin bis zum 31. Dezember 2008 ausgeübt werden. Berechtigungen zum Handel durch Personen gemäß § 2 Abs. 1 Z 11 und 13 WAG 2007 erlöschen jedoch nicht auf Grund dieser Übergangsbestimmung.
+- 2. (zu § 1 Abs. 1 Z 7a):
+Kreditinstitute, deren Haupttätigkeit ausschließlich den Betrieb des Bankgeschäfts gemäß § 1 Abs. 1 Z 7a umfasst und die nicht zum Betrieb von anderen Bankgeschäften berechtigt sind sowie keiner Kreditinstitutsgruppe angehören, deren Haupttätigkeit auch andere Geschäfte als die gemäß § 1 Abs. 1 Z 7a umfasst, sind bis zum Ablauf des 31. Dezember 2010 von den §§ 22 bis 26 ausgenommen. Darüber hinaus finden auf diese Kreditinstitute bis zum Ablauf des 31. Dezember 2010 die §§ 27 und 75 keine Anwendung, und § 74 nur hinsichtlich Abs. 1 Z 1 Anwendung, sofern diese Kreditinstitute
+  - a) den Handel mit Finanzinstrumenten gemäß § 1 Abs. 1 Z 6 lit. e bis g und j WAG 2007 nicht für Rechnung von Privatkunden betreiben,
+  - b) über eine dokumentierte Strategie für die Verwaltung und insbesondere die Kontrolle und Beschränkung von Risiken verfügen, die sich aus der Konzentration von Aktivposten oder außerbilanzmäßigen Geschäften ergeben,
+  - c) der FMA unverzüglich diese Strategie sowie alle wesentlichen Änderungen dieser Strategie anzeigen,
+  - d) die erforderlichen Vorkehrungen treffen, um eine kontinuierliche Überwachung der Bonität der Kreditnehmer nach Maßgabe ihrer Bedeutung für das Konzentrationsrisiko sicherzustellen, und auf Grund dieser Vorkehrungen in der Lage sind, angemessen und rechtzeitig auf eine Verschlechterung der Bonität zu reagieren, und
+  - e) bei Überschreitung der gemäß der in lit. b genannten Strategie festgelegten internen Obergrenzen der FMA unverzüglich die Art und Umfang der Überschreitung sowie die Gegenpartei anzeigen.
+- 3. (zu § 10):
+Nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 60/2007 ist eine Anzeige und deren Weiterleitung nur für jene Wertpapierdienstleistungen gemäß § 1 Z 2 WAG 2007 erforderlich, die nicht bereits vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 60/2007 der FMA angezeigt wurden.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3481,7 +3497,7 @@ Meldungen gemäß § 74 Abs. 4 sind erstmalig für das Kalenderjahr 2007 zu erst
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40081166","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 107","id":"NOR40089832","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3541,27 +3557,28 @@ Meldungen gemäß § 74 Abs. 4 sind erstmalig für das Kalenderjahr 2007 zu erst
 (51) Die Gliederung, § 2 Z 3, § 2 Z 5, 5a und 5b, § 2 Z 6 lit. a, § 2 Z 7 lit. b, § 2 Z 9a und 9b, § 2 Z 11a und 11b, § 2 Z 15 und 16, § 2 Z 22 bis 24, § 2 Z 25 lit. b, § 2 Z 25a und 25b, § 2 Z 27, § 2 Z 34 und 35, § 2 Z 36, § 2 Z 37, § 2 Z 44 und 45, § 2 Z 57a bis 57e, § 2 Z 58, § 2 Z 60 bis 71, § 3 Abs. 1 Z 7, 9 und 10, § 3 Abs. 2, § 3 Abs. 3 Z 6, § 3 Abs. 4 Z 1 und 2, § 3 Abs. 4a, § 3 Abs. 6, § 3 Abs. 7 lit. c und d, § 4 Abs. 3 Z 3, § 4 Abs. 5 Z 1 bis 3, § 9 Abs. 1 und 6, § 10 Abs. 2 Z 4, § 10 Abs. 6, § 11 Abs. 1 und Abs. 2 Z 1, § 11 Abs. 4, § 13 Abs. 1, § 13 Abs. 2 Z 3 und 5, § 15 Abs. 5, § 17 Abs. 4, § 20 Abs. 2a, § 20 Abs. 8 Z 1, 3 und 5, § 21 Abs. 2, § 21a bis § 21g, § 22, § 22a, § 22b Abs. 1 bis 7 und 9 bis 11, § 22c bis § 22k, § 22m bis § 22q, § 23 Abs. 1, § 23 Abs. 3 Z 6, § 23 Abs. 6, § 23 Abs. 7 Z 5, § 23 Abs. 8 Z 1, § 23 Abs. 8a Z 1 und 3, § 23 Abs. 13 Z 1, Z 4a bis 4d und Z 6 lit. a, § 23 Abs. 14 Z 2, 4, 7 und 8, § 24 Abs. 1 und 3a, § 24a und § 24b, § 26 und § 26a, § 27 Abs. 1, 2 und 2a, § 27 Abs. 2c, § 27 Abs. 3 bis 3d, § 27 Abs. 4a, § 27 Abs. 5, § 27 Abs. 8, § 27 Abs. 9a und 9b, § 27 Abs. 11, § 29 Abs. 1 bis 3, § 29 Abs. 5 bis 8, § 30 Abs. 1 und 2, § 30 Abs. 4, § 30 Abs. 7, § 30 Abs. 9a, § 30 Abs. 10, § 39 Abs. 1 bis 2c und Abs. 4, § 39a, § 42 Abs. 4 Z 2, § 42 Abs. 4 Z 4 bis 6, § 44 Abs. 1, 2, 4, 5 und 7, § 60 Abs. 3, § 61 Abs. 2, § 62 Z 12, 13, 16 und 17, § 63 Abs. 1, § 63 Abs. 3, § 63 Abs. 4, § 63a Abs. 3, § 64 Abs. 1 Z 15, § 65 Abs. 3 und 4, § 69, § 69a Abs. 2, § 69b, § 70 Abs. 1, § 70 Abs. 4a, § 73 Abs. 1 Z 12, § 73 Abs. 1 Z 16 bis 19, § 73 Abs. 4, 4a und 5, § 74, § 77 Abs. 4, § 77 Abs. 5, § 77 Abs. 6a, § 77 Abs. 7, § 77 Abs. 8, § 77a Abs. 1 Z 1 und 2, § 77a Abs. 2 und 4, § 78 Abs. 1, § 79 Abs. 2, § 81 Abs. 3, § 83 Abs. 5, § 93a Abs. 1, § 98 Abs. 2 Z 2 und Z 11, § 99 Z 10 und Schlussteil, § 105 Abs. 4 und 5, die jeweiligen Überschriften zu den vorgenannten Bestimmungen, Anlage 1 zu § 22 Z 1 lit. j bis l, Anlage 1 zu § 22 Z 3 lit. b und c und Z 4 lit. a, die Überschrift von Anlage 2 zu § 22 und die Anlage 2 zu § 22 Z 1, 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 treten mit 1. Jänner 2007 in Kraft.
 (52) § 2 Z 18 bis 21, § 2 Z 38 und 39, § 2 Z 46 und 47, § 2 Z 50 bis 52, § 8, die Überschriften zu den früheren § 12 und § 14, § 25 Abs. 2, § 26b, § 27 Abs. 10, § 73 Abs. 6, § 103 Z 9 lit. a und d, 11a, 11d, 14, 15, 16, 17, 18, 18a, 19, 20a, 22, 22a, 25a, 28a, 30c, 31, 33, Anlage 1 zu § 22 Z 2 lit. c, Anlage 3 zu § 22 und die Anlage zu § 73 Abs. 6 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
 (53) § 22b Abs. 8, § 22l, § 29a, § 75 und die jeweiligen Überschriften zu den vorgenannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 treten mit 1. Jänner 2008 in Kraft.
+(54) § 1 Abs. 1 Z 7 und 7a und Abs. 3, § 2 Z 7, 29 bis 32 und 37, § 3 Abs. 1 Z 9, Abs. 4 Z 2, Abs. 4a Z 2 und Abs. 7 lit. d, § 9 Abs. 1, 6, 7 und 8, § 10 Abs. 6, § 23 Abs. 9 Z 2, § 25 Abs. 10 Z 4, § 44 Abs. 6, § 51 Abs. 5, § 56 Abs. 4 und 5, § 63 Abs. 4 Z 2a, Abs. 6 und 7, § 93 Abs. 2a, 3b, 5 Z 6 und Z 8 bis 11 und Abs. 7a, § 93a Abs. 9, § 93c, § 94 Abs. 1 und § 105 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 treten mit 1. November 2007 in Kraft. § 101 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 tritt mit 1. Jänner 2008 in Kraft. § 1 Abs. 1 Z 19, § 3 Abs. 5, § 9a samt Überschrift, § 44 Abs. 5a, § 63 Abs. 6a treten mit Ablauf des 31. Oktober 2007 außer Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12055653","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 108","id":"NOR40089833","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 § 108. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 78 Abs. 1 bis 3 die Bundesregierung;
 - 2. hinsichtlich des § 41 Abs. 7, § 82 Abs. 1 und 4, § 83 bis § 91 sowie § 100 und § 101 der Bundesminister für Justiz;
 - 3. hinsichtlich des § 41 Abs. 1, 2, 3 und 6 zweiter Satz der Bundesminister für Inneres;
 - 4. hinsichtlich des § 2 Z 1 bis 4 sowie Z 11 und 12, § 5 Abs. 2, § 6 Abs. 4 und 5, § 7 Abs. 2, § 20 Abs. 6 Z 3, § 21 Abs. 2 und 3, § 38 Abs. 1 und 2, § 43, § 44 Abs. 1, § 63 Abs. 2 letzter Satz und Abs. 3, § 66 bis § 68, § 92 Abs. 4 und 9, § 94, § 102 sowie § 103 Z 20 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
-- 5. hinsichtlich § 1 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
+- 5. hinsichtlich § 1 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit;
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40081169","since":"2006-08-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40089837","since":"2007-08-01"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 141/2006, zu den §§ 2, 3, 4, 9, 10, 11, 13, 15, 17, 20, 21, 21a bis 21g, 22, 22a bis 22q, 23, 24, 24a, 24b, 25, 26, 26a, 27, 29, 29a, 30, 39, 39a, 42, 44, 60, 61, 62, 63, 63a, 64, 65, 69, 69a, 69b, 70, 73, 74, 75, 77, 77a, 78, 79, 81, 83, 93a, 98, 99, 103, 103e, 105, Anlagen 1 und 2, BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
+**(Anm.: aus BGBl. I Nr. 60/2007, zu den §§ 1, 2, 3, 9, 10, 22a, 23, 25, 44, 51, 56, 63, 93, 93a, 93c, 94, 101, 103f, und 105, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2006/31/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente in Bezug auf bestimmte Fristen (ABl. Nr. L 114 vom 27.04.2006, S. 60) und der Richtlinie 2006/73/EG der Kommission zur Durchführung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. Nr. L 241 vom 02.09.2006, S. 26).
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
