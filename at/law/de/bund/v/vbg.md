@@ -641,7 +641,7 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 § 27. Der Vertragsbedienstete hat in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40066759","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 27a","id":"NOR40089027","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Ausmaß des Erholungsurlaubes
 § 27a. (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr
@@ -652,7 +652,7 @@ Ausmaß des Erholungsurlaubes
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
 (5) Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli. Das für das höhere Urlaubsausmaß maßgebende Dienstalter gilt auch dann als am 1. Juli erreicht, wenn es vor Ablauf des dem Stichtag folgenden 30. September vollendet wird.
 (6) Unter Dienstalter im Sinne der Abs. 1 bis 5 ist die Zeit zu verstehen, die für die Vorrückung in höhere Bezüge maßgebend ist; zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zum Bund zurückgelegte Zeit. Zeiten, die dem Vertragsbediensteten wegen der Überstellung in eine höhere Entlohnungsgruppe nicht angerechnet wurden, sind für den Urlaub in dem Ausmaß anzurechnen, in dem sie in einer niedrigeren Entlohnungsgruppe anrechenbar wären. Dem Vertragsbediensteten, der ein abgeschlossenes Hochschulstudium aufweist und einer Entlohnungsgruppe angehört, für die die volle Hochschulbildung vorgeschrieben ist, ist die Zeit dieses Studiums für die Bemessung des Urlaubsausmaßes bis zu einem Höchstausmaß von fünf Jahren anzurechnen. Der für das Studium angerechnete Zeitraum vermindert sich insoweit, als dem Vertragsbediensteten die Zeit des Studiums bei der Feststellung des Dienstalters bereits berücksichtigt wurde.
-(7) Ist dem Dienstverhältnis ein Verwaltungspraktikum gemäß Abschnitt Ia unmittelbar vorangegangen, so ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des Verwaltungspraktikums begonnen hätte. Die Zahl der Stunden, die der Vertragsbedienstete während des Verwaltungspraktikums vom Urlaubsanspruch im Sinne des § 36b Abs. 6 verbraucht hat, ist in diesem Fall vom gesamten Urlaubsanspruch abzuziehen.
+(7) Ist dem Dienstverhältnis ein Dienst-, Ausbildungs- oder Lehrverhältnis zum Bund unmittelbar vorangegangen, ist bei der Bemessung des Urlaubsausmaßes und der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des früheren Dienst-, Ausbildungs- oder Lehrverhältnisses begonnen hätte. Der im vorangegangenen Dienst-, Ausbildungs- oder Lehrverhältnis zum Bund verbrauchte Erholungsurlaub oder vergleichbare Freistellungsanspruch ist vom gesamten Urlaubsanspruch abzuziehen.
 (8) Das in den Abs. 1 bis 5 und § 27b ausgedrückte Urlaubsausmaß erhöht sich entsprechend, wenn der Vertragsbedienstete einem verlängerten Dienstplan im Sinne des § 48 Abs. 6 BDG 1979 unterliegt.
 (9) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Dem Vertragsbediensteten sind für die Zeit seines Erholungsurlaubes so viele Urlaubsstunden als verbraucht anzurechnen, als er in diesem Zeitraum nach dem Dienstplan Dienst zu leisten hätte. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs. 2 oder 3 oder gemäß § 27c ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
 (10) Fällt während der Zeit des Erholungsurlaubes eines Vertragsbediensteten, für den die Fünftagewoche gilt, ein gesetzlicher Feiertag auf einen Samstag, so hat er Anspruch auf einen zusätzlichen Urlaub von acht Stunden. Der Anspruch auf einen zusätzlichen Urlaub von acht Stunden besteht auch dann, wenn ein Samstagfeiertag an das Ende eines mindestens fünf Arbeitstage dauernden Erholungsurlaubes anschließt.
@@ -1078,28 +1078,30 @@ nach Anhörung der Gewerkschaft Öffentlicher Dienst.
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40072733","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 36a","id":"NOR40089031","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Abschnitt Ia
-Verwaltungspraktikum
-Allgemeines
-§ 36a. (1) Um Personen die Möglichkeit einzuräumen, ihre Berufsvorbildung durch eine entsprechende praktische Tätigkeit in der Bundesverwaltung zu ergänzen und zu vertiefen und auf diese Weise die Verwendungen im Bundesdienst kennen zu lernen, kann mit ihnen ein Ausbildungsverhältnis als Verwaltungspraktikant (Verwaltungspraktikum) begründet werden. Durch das Eingehen dieses Ausbildungsverhältnisses wird kein Dienstverhältnis begründet. Der Zugang zum Verwaltungspraktikum ist mit nachstehender Vorbildung möglich:
+**Abschnitt Ia**
+**Verwaltungspraktikum**
+**Allgemeines**
+§ 36a. (1) Um Personen die Möglichkeit einzuräumen, ihre Berufsvorbildung oder Schulbildung durch eine entsprechende praktische Tätigkeit in der Bundesverwaltung zu ergänzen und zu vertiefen und auf diese Weise die Verwendungen im Bundesdienst kennen zu lernen, kann mit ihnen ein Ausbildungsverhältnis als Verwaltungspraktikant (Verwaltungspraktikum) begründet werden. Durch das Eingehen dieses Ausbildungsverhältnisses wird kein Dienstverhältnis begründet. Der Zugang zum Verwaltungspraktikum ist mit nachstehender Vorbildung möglich:
 - 1. Abschluss eines Universitätsstudiums,
 - 2. Abschluss einer Fachhochschule,
 - 3. Abschluss einer höheren Schule (Reife- und Diplomprüfung bzw. Reifeprüfung),
-- 4. Abschluss einer mittleren Schule oder
-- 5. Lehrabschluss nach dem Berufsausbildungsgesetz.
+- 4. Abschluss einer mittleren Schule,
+- 5. Lehrabschluss nach dem Berufsausbildungsgesetz oder
+- 6. beendete Schulpflicht.
 (2) Das Verwaltungspraktikum umfasst eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung sowie die praktische Erprobung auf einem Arbeitsplatz. Das Verwaltungspraktikum endet spätestens nach einer Gesamtdauer von zwölf Monaten.
 (3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme der §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50d BDG 1979 bezieht, §§ 21 bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40080156","since":"2006-07-01","amended_by":"BGBl. I Nr. 117/2006"} -->
+<!-- {"label":"§ 36b","id":"NOR40089032","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Rechte des Verwaltungspraktikanten
-§ 36b. (1) Dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt 50% des Monatsentgelts eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2 oder v3, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzunehmen:
-- 1. Universitätsabsolventen zur Entlohnungsgruppe v1,
-- 2. Fachhochschulabsolventen und Maturanten zur Entlohnungsgruppe v2 und
-- 3. Absolventen einer mittleren Schule oder nach Erlernung eines Lehrberufes zur Entlohnungsgruppe v3.
+§ 36b. (1) Dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt 50% des Monatsentgelts eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2, v3 oder v4, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzunehmen:
+- 1. Universitätsabsolventen und Absolventen eines Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges gemäß § 5 Abs. 2 des Fachhochschul-Studiengesetzes zur Entlohnungsgruppe v1,
+- 2. sonstige Fachhochschulabsolventen und Maturanten zur Entlohnungsgruppe v2,
+- 3. Absolventen einer mittleren Schule oder nach Erlernung eines Lehrberufes zur Entlohnungsgruppe v3 und
+- 4. sonstige Verwaltungspraktikanten zur Entlohnungsgruppe v4.
 (2) Außer dem monatlichen Ausbildungsbeitrag gebührt dem Verwaltungspraktikanten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50% des Ausbildungsbeitrages und der Kinderzulage, die ihm für den Monat der Auszahlung zustehen. Steht der Verwaltungspraktikant während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuss des vollen Ausbildungsbeitrages und der vollen Kinderzulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Beendigung des Verwaltungspraktikums jedenfalls der Monat des Ausscheidens.
 (3) Gebührt der Ausbildungsbeitrag nur für einen Teil des Monats, so entfällt auf jeden Kalendertag der verhältnismäßige Teil des monatlichen Ausbildungsbeitrages.
 (4) Hinsichtlich der Ansprüche bei Verhinderung an der Teilnahme durch Unfall oder Krankheit ist § 24 Abs. 1 mit der Maßgabe anzuwenden, dass ein Anspruch auf den Ausbildungsbeitrag nach Abs. 1 und die Kinderzulage bis zur Dauer von höchstens 28 Kalendertagen besteht.
@@ -2664,9 +2666,9 @@ b) ab dem sechsten Jahr ......................... 8 282,9 €.
 (5) Wird ein Vertragsbediensteter der Bewertungsgruppe v1/5, v1/6 oder v1/7 in eine andere Entlohnungsgruppe eingestuft, kommt für ihn eine allfällige Ergänzungszulage nach § 15a nicht in Betracht.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40060297","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 75","id":"NOR40089038","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Ergänzungszulage aus Anlaß einer Einstufungsänderung
+**Ergänzungszulage aus Anlaß einer Einstufungsänderung**
 § 75. (1) Wird ein Vertragsbediensteter in eine niedrigere Bewertungsgruppe seiner Entlohnungsgruppe eingestuft, gebührt ihm eine Ergänzungszulage, wenn das jeweilige Monatsentgelt in der neuen Verwendung niedriger ist als das Monatsentgelt, auf das der Vertragsbedienstete bisher Anspruch gehabt hat.
 (2) Die Höhe der Ergänzungszulage ergibt sich aus der Differenz zwischen
 - 1. dem jeweiligen Monatsentgelt, auf das der Vertragsbedienstete nach seiner Abberufung Anspruch hat, und
@@ -2676,7 +2678,7 @@ Spätere Vorrückungen sind nur bei dem in Z 1 angeführten Monatsentgelt zu ber
 - 1. die Höhe des jeweiligen Monatsentgeltes, das dem Vertragsbediensteten in der neuen Verwendung gebührt, die Höhe des Betrages erreicht, der dem Monatsentgelt, auf das der Vertragsbedienstete unmittelbar vor der Abberufung Anspruch gehabt hat, entspricht, oder
 - 2. der Vertragsbedienstete neuerlich in dieselbe oder in eine höhere Bewertungsgruppe eingestuft wird als jene, der er vor der Abberufung, die den Anspruch auf Ergänzungszulage begründete, angehörte, oder
 - 3. der Vertragsbedienstete der Aufforderung des Dienstgebers, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt, oder
-- 4. der fünfjährige Zeitraum der befristeten Bestellung des Vertragsbediensteten gemäß § 68 bei Beibehalten des Arbeitsplatzes enden würde.
+- 4. der Zeitraum der befristeten Bestellung des Vertragsbediensteten gemäß § 68 bei Beibehalten des Arbeitsplatzes enden würde.
 (4) Voraussetzung für das Erlöschen nach Abs. 3 Z 3 ist, daß
 - 1. die ausgeschriebene Funktion derselben Bewertungsgruppe zugeordnet ist wie die Funktion, von der der Vertragsbedienstete abberufen worden ist,
 - 2. der Vertragsbedienstete die Ernennungserfordernisse und sonstigen ausbildungsbezogenen Ausschreibungsbedingungen für den ausgeschriebenen Arbeitsplatz erfüllt, und
@@ -2832,7 +2834,7 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 - 2. ist §26 Abs.1a anzuwenden.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR40089039","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 82a","id":"NOR40089040","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Vorrückungsstichtag und europäische Integration
 § 82a. (1) Weist ein Vertragsbediensteter Vordienstzeiten
@@ -2866,17 +2868,10 @@ gestellt werden.
 nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes anzurechnen.
 
 ## § 82b
-<!-- {"label":"§ 82b","id":"NOR40060300","since":"2004-05-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 82b","id":"NOR40089041","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Heimaturlaub
-§ 82b. (1) Hat ein Vertragsbediensteter am 1. Jänner 2003 die für seinen Dienstort gemäß § 2 Abs. 1 der Heimaturlaubsverordnung, BGBl. Nr. 120/1985, zuletzt geändert durch die Verordnung BGBl. II Nr. 174/2002, erforderliche Verwendungsdauer vollendet, so ist auf den fälligen Heimaturlaub die bisherige Regelung anzuwenden.
-(2) Befindet sich ein Vertragsbediensteter am 1. Jänner 2003 im Heimaturlaub, so ist auf diesen Heimaturlaub die bisherige Regelung anzuwenden.
-
-## § 82c
-<!-- {"label":"§ 82c","id":"NOR40060301","since":"2004-05-01"} -->
-
-Erholungsurlaub
-§ 82c. Ein bis zum 31. Dezember 2004 nicht in Stunden ausgedrückter, nicht verbrauchter Erholungsurlaub (Heimaturlaub) ist ab 1. Jänner 2005 derart in Stunden umzurechnen, dass jedem Tag des nicht verbrauchten Erholungsurlaubes (Heimaturlaubes) acht Stunden entsprechen.
+**Erholungsurlaub**
+§82b. §27a Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.53/2007 ist auf Dienstverhältnisse anzuwenden, die nach In-Kraft-Treten dieser Bestimmung begründet werden.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40019881","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2888,12 +2883,6 @@ Erholungsurlaub
 (4) § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist nicht auf Karenzurlaube anzuwenden, die am Tag des In-Kraft-Tretens des § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren.
 (5) Für Karenzurlaube nach § 29c Abs. 4 Z 2, die am Tag des In-Kraft-Tretens des § 29c Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren, läuft die Frist für eine Antragstellung nach § 29c Abs. 5 bis 30. Juni 2002.
 
-## § 83a
-<!-- {"label":"§ 83a","id":"NOR40031296","since":"2002-05-29"} -->
-
-Sonderurlaub
-§ 83a. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 29a für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 29a für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
-
 ## § 83b
 <!-- {"label":"§ 83b","id":"NOR40060302","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
@@ -2901,7 +2890,7 @@ Sonderurlaub
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40089042","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 84","id":"NOR40089043","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Abfertigung
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
@@ -3254,7 +3243,7 @@ Sonderverträge und Teuerungszulage
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40085797","since":"2006-12-28","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 100","id":"NOR40093710","since":"2007-08-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
