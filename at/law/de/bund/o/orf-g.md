@@ -13,7 +13,7 @@ language_status: "official"
 # ORF-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40019547","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40089222","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **1. Abschnitt**
 **Einrichtung und Aufgaben des Österreichischen Rundfunks**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (1) Mit diesem Bundesgesetz wird eine Stiftung des öffentlichen Rechts mit der Bezeichnung „Österreichischer Rundfunk“ eingerichtet. Die Stiftung hat ihren Sitz in Wien und besitzt Rechtspersönlichkeit.
 (2) Zweck der Stiftung ist die Erfüllung des öffentlichrechtlichen Auftrages des Österreichischen Rundfunks im Rahmen des Unternehmensgegenstandes (§ 2). Der öffentlich-rechtliche Auftrag umfasst den Versorgungsauftrag gemäß § 3, den Programmauftrag gemäß § 4 und die besonderen Aufträge gemäß § 5.
 (3) Der Österreichische Rundfunk hat bei Erfüllung seines Auftrages auf die Grundsätze der österreichischen Verfassungsordnung, insbesondere auf die bundesstaatliche Gliederung nach dem Grundsatz der Gleichbehandlung der Länder sowie auf den Grundsatz der Freiheit der Kunst, Bedacht zu nehmen und die Sicherung der Objektivität und Unparteilichkeit der Berichterstattung, der Berücksichtigung der Meinungsvielfalt und der Ausgewogenheit der Programme sowie die Unabhängigkeit von Personen und Organen des Österreichischen Rundfunks, die mit der Besorgung der Aufgaben des Österreichischen Rundfunks beauftragt sind, gemäß den Bestimmungen dieses Bundesgesetzes zu gewährleisten.
-(4) Der Österreichische Rundfunk ist, soweit seine Tätigkeit im Rahmen des öffentlich-rechtlichen Auftrags erfolgt, nicht auf Gewinn gerichtet; er ist im Firmenbuch beim Handelsgericht Wien zu protokollieren und gilt als Kaufmann im Sinne des Handelsgesetzbuches.
+(4) Der Österreichische Rundfunk ist, soweit seine Tätigkeit im Rahmen des öffentlich-rechtlichen Auftrags erfolgt, nicht auf Gewinn gerichtet; er ist im Firmenbuch beim Handelsgericht Wien zu protokollieren und gilt als Unternehmer im Sinne des Unternehmensgesetzbuches.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40019548","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
@@ -36,7 +36,7 @@ language_status: "official"
 (4) Die vertragliche Zusammenarbeit des Österreichischen Rundfunks mit anderen Unternehmen hat zu nichtdiskriminierenden Bedingungen zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40071730","since":"2006-01-01","amended_by":"BGBl. I Nr. 159/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40089223","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Versorgungsauftrag**
 § 3. (1) Der Österreichische Rundfunk hat unter Mitwirkung aller Studios
@@ -46,7 +46,7 @@ zu sorgen.
 Der Österreichische Rundfunk hat nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit dafür zu sorgen, dass in Bezug auf Programm- und Empfangsqualität alle zum Betrieb eines Rundfunkempfangsgerätes (Hörfunk und Fernsehen) berechtigten Bewohner des Bundesgebietes gleichmäßig und ständig mit jeweils einem bundeslandweit und zwei österreichweit empfangbaren Programmen des Hörfunks und zwei österreichweit empfangbaren Programmen des Fernsehens versorgt werden.
 (2) Die neun bundeslandweit empfangbaren Programme des Hörfunks werden von den Landesstudios gestaltet. Einzelne von den Landesstudios gestaltete Hörfunksendungen, an denen ein besonderes öffentliches Informationsinteresse besteht, können auch bundesländerübergreifend ausgestrahlt werden (Ringsendungen). In den Programmen des Fernsehens sind durch regelmäßige regionale Sendungen sowie durch angemessene Anteile an den österreichweiten Programmen die Interessen der Länder zu berücksichtigen. Die Beiträge werden von den Landesdirektoren festgelegt.
 (3) Die Programme nach Abs. 1 Z 1 und 2 sind jedenfalls terrestrisch zu verbreiten. Für das dritte österreichweit empfangbare in seinem Wortanteil überwiegend fremdsprachige Hörfunkprogramm gilt abweichend von Abs. 1 zweiter Satz jener Versorgungsgrad, wie er am 1. Mai 1997 für dieses Programm bestanden hat.
-(4) Nach Maßgabe der technischen Entwicklung und Verfügbarkeit von Übertragungskapazitäten, der wirtschaftlichen Tragbarkeit sowie nach Maßgabe des gemäß § 21 des Privatfernsehgesetzes, BGBl. I Nr. 84/2001, erstellten Digitalisierungskonzeptes hat der Österreichische Rundfunk dafür zu sorgen, dass die Programme gemäß Abs. 1 unter Nutzung digitaler Technologie terrestrisch verbreitet werden. Die Ausstrahlung von Programmen über Satellit hat nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit unter Nutzung digitaler Technologien zu erfolgen.
+(4) Nach Maßgabe der technischen Entwicklung und Verfügbarkeit von Übertragungskapazitäten, der wirtschaftlichen Tragbarkeit sowie nach Maßgabe des gemäß § 21 des Privatfernsehgesetzes, BGBl. I Nr. 84/2001, erstellten Digitalisierungskonzeptes hat der Österreichische Rundfunk dafür zu sorgen, dass die Programme gemäß Abs. 1 unter Nutzung digitaler Technologie terrestrisch (unter Nutzung des Übertragungsstandards DVB-T im Hinblick auf die Programme gemäß Abs. 1 Z 2) verbreitet werden. Die Ausstrahlung von Programmen über Satellit hat nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit unter Nutzung digitaler Technologien zu erfolgen.
 (5) Zum Versorgungsauftrag gehört auch die Veranstaltung von mit Rundfunkprogrammen nach Abs. 1 in Zusammenhang stehenden Online-Diensten und Teletext, die der Erfüllung des Programmauftrags (§ 4) dienen. Die weiteren Anforderungen an derartige Online-Dienste und Teletext bestimmen sich nach § 18.
 (6) Der Österreichische Rundfunk kann zudem nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit sowie nach Maßgabe außerhalb des UKW-Bereichs zur Verfügung stehender Übertragungskapazitäten ein Hörfunkprogramm und einen ausreichenden Online-Dienst (§ 2 Abs. 1 Z 2) für Österreicher im Ausland und zur Darstellung Österreichs in der Welt gestalten (Auslandsdienst) und verbreiten.
 (7) Der Österreichische Rundfunk kann nach Maßgabe fernmelderechtlicher Bewilligungen unter Nutzung von im Mittelwellen-Bereich zur Verfügung stehenden Übertragungskapazitäten ein Hörfunkprogramm gestalten und verbreiten.
@@ -120,11 +120,11 @@ zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verf
 (2) Der Teil des Jahresberichts, der die Durchführung des § 11 betrifft, ist gleichzeitig mit der Übermittlung an den Nationalrat und den Bundesrat an den Bundeskanzler, zur Wahrnehmung der Berichtspflicht gegenüber der Europäischen Kommission gemäß Art. 4 Abs. 3 der Richtlinie Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S 60, zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40019555","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40089224","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Spartenprogramme und Umfang sonstiger Aktivitäten**
 § 9. (1) Der Österreichische Rundfunk kann im Rahmen seines Unternehmensgegenstandes über die Aufträge nach den §§ 3 bis 5 hinaus durch
-- 1. Tochtergesellschaften, bei denen der Österreichische Rundfunk über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Handelsgesetzbuches geregelten Einflussmöglichkeiten verfügen muss, oder
+- 1. Tochtergesellschaften, bei denen der Österreichische Rundfunk über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügen muss, oder
 - 2. diese Tochtergesellschaften in vertraglicher Zusammenarbeit mit anderen Unternehmen
 Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenprogramme) unter Nutzung anderer als terrestrischer Übertragungskapazitäten veranstalten. Für die vertragliche Zusammenarbeit gilt § 2 Abs. 4 sinngemäß.
 (2) Die Veranstaltung derartiger Programme bedarf der Zustimmung des Stiftungsrates.
@@ -144,6 +144,19 @@ Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenp
 (3) Das Sport-Spartenprogramm ist über Satellit zu verbreiten und kann über digitale terrestrische Multiplex-Plattformen verbreitet werden. § 25 Abs. 2 Z 2 PrTV-G bleibt unberührt. § 20 Abs. 1 PrTV-G ist anzuwenden.
 (4) Für den Fall, dass auf demselben Kanal ein weiteres Programm nach § 9 verbreitet wird, ist für eine ausreichende Unterscheidbarkeit durch entsprechende Kennzeichnung Sorge zu tragen.
 (5) Auf die Veranstaltung des Sport-Spartenprogramms finden mit Ausnahme des § 4 Abs. 3 erster und zweiter Satz, des § 5 Abs. 1 und 2 und des § 11 die Bestimmungen dieses Bundesgesetzes Anwendung. Für die Berechnung der Dauer der höchstzulässigen täglichen Werbezeit ist abweichend von § 13 Abs. 7 erster und zweiter Satz die Anzahl der täglich ausgestrahlten Programmstunden mit 1 Minute und 45 Sekunden zu multiplizieren.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40089225","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
+
+**Mobiles terrestrisches Fernsehen**
+§ 9b. (1) Der Österreichische Rundfunk kann im Rahmen seines Unternehmensgegenstandes über die Aufträge nach den §§ 3 bis 5 hinaus durch
+- 1. Tochtergesellschaften, bei denen der Österreichische Rundfunk über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügen muss, oder
+- 2. diese Tochtergesellschaften in vertraglicher Zusammenarbeit mit anderen Unternehmen
+höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung aufbereiteten und zur Verbreitung über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk nach § 25a PrTV-G bestimmten Inhalten veranstalten. Eines dieser beiden Fernsehprogramme ist auf die Aufbereitung und Verwertung des Angebots des im Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 52/2007 nach § 9 veranstalteten Programms beschränkt, wobei Änderungen dieses Programms im Hinblick auf eine verstärkte Informationsausrichtung zu übernehmen sind. Für die vertragliche Zusammenarbeit gilt § 2 Abs. 4 sinngemäß.
+(2) Die Veranstaltung derartiger Programme bedarf der Zustimmung des Stiftungsrates.
+(3) Die Veranstaltung dieser Programme ist organisatorisch und rechnerisch von Tätigkeiten im Rahmen des Versorgungsauftrages (§ 3) zu trennen und kann gewinnorientiert erfolgen. Dafür dürfen keine Mittel aus dem Programmentgelt (§ 31) herangezogen werden.
+(4) Für die Veranstaltung dieser Programme finden § 10 Abs. 1, 2 und Abs. 11 bis 14, § 11, § 12, § 13 Abs. 1 bis 4 erster Satz, Abs. 5 zweiter und dritter Satz, Abs. 7 vorletzter und letzter Satz und Abs. 8, § 14 Abs. 1 bis 6 sowie die §§ 15 bis 17 sinngemäß Anwendung.
+(5) Werbesendungen in diesen Programmen dürfen 10 vH der täglichen Sendezeit nicht überschreiten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40019556","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
@@ -219,10 +232,10 @@ Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenp
 (8) Bei Sportsendungen, die aus eigenständigen Teilen bestehen, darf die Werbung nur zwischen die eigenständigen Teile eingefügt werden, wobei die Sportsendung für jeden vollen Zeitraum von 15 Minuten (berechnet nach der programmierten Sendedauer der Sendung ohne Einrechnung der Dauer der Werbung) einmal unterbrochen werden darf und innerhalb jeder vom Beginn der Sendung an gerechneten vollen Stunde höchstens vier Unterbrechungen zulässig sind. Bei Sportübertragungen und Sendungen über ähnlich strukturierte Ereignisse und Darbietungen mit Pausen darf die Werbung nur in die Pausen eingefügt werden. Das Unterbrechen anderer Fernsehsendungen in Programmen nach § 3 durch Werbung (Unterbrecherwerbung) ist unzulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40019572","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40089226","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
-**Unterbrecherwerbung für Spartenprogramme**
-§ 15. (1) Für Programme nach § 9 gelten hinsichtlich der Unterbrecherwerbung die Bestimmungen der nachfolgenden Absätze.
+**Unterbrecherwerbung für Spartenprogramme und mobiles terrestrisches Fernsehen**
+§ 15. (1) Für Programme nach §§ 9 und 9b gelten hinsichtlich der Unterbrecherwerbung die Bestimmungen der nachfolgenden Absätze.
 (2) Fernsehwerbung ist grundsätzlich in Blöcken zwischen einzelnen Sendungen auszustrahlen. Einzeln gesendete Werbespots müssen die Ausnahme bilden. Unter den in den Abs. 3 bis 6 genannten Voraussetzungen kann Fernsehwerbung auch in die laufenden Sendungen eingefügt werden, sofern sie den Zusammenhang und den Wert der Sendung nicht beeinträchtigt, wobei die natürlichen Sendungsunterbrechungen und die Länge und Art der Sendung zu berücksichtigen sind; gegen die Rechte von Rechteinhabern darf nicht verstoßen werden.
 (3) Bei Sendungen, die aus eigenständigen Teilen bestehen, oder bei Sportsendungen und Sendungen über ähnlich strukturierte Ereignisse und Darbietungen mit Pausen darf die Werbung nur zwischen die eigenständigen Teile oder in die Pausen eingefügt werden.
 (4) Die Übertragung audiovisueller Werke wie Kinospielfilme und Fernsehfilme (mit Ausnahme von Serien, Reihen, Unterhaltungssendungen und Dokumentarfilmen) kann für jeden vollen Zeitraum von 45 Minuten einmal unterbrochen werden, sofern ihre programmierte Sendezeit mehr als 45 Minuten beträgt. Eine weitere Unterbrechung ist zulässig, wenn die programmierte Sendedauer um mindestens 20 Minuten über zwei oder mehrere volle 45 Minuten Zeiträume hinausgeht.
@@ -288,7 +301,7 @@ Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenp
 (4) Sämtliche Mitglieder der Stiftungsorgane sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen im Rahmen ihrer Tätigkeit bekannt werdenden Umstände der Stiftung und der mit ihr verbundenen Unternehmen verpflichtet. Diese Geheimhaltungsverpflichtung besteht auch nach ihrem Ausscheiden als Mitglied eines Stiftungsorgans fort. Bei Ausscheiden sind alle schriftlichen Unterlagen, welche Angelegenheiten der Stiftung und der mit ihr verbundenen Unternehmen betreffen, an die Stiftung zurückzustellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40019606","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40089227","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Stiftungsrat**
 § 20. (1) Die Mitglieder des Stiftungsrates werden nach Maßgabe der nachfolgenden Bestimmungen bestellt:
@@ -303,7 +316,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 (2) Die Mitglieder des Stiftungsrates haben dieselbe Sorgfaltspflicht und Verantwortlichkeit wie Aufsichtsratsmitglieder einer Aktiengesellschaft. Über Ansprüche gegen Mitglieder des Stiftungsrates entscheiden die ordentlichen Gerichte nach den Bestimmungen der Zivilprozessordnung.
 (3) Zum Mitglied des Stiftungsrats dürfen nicht bestellt werden:
 - 1. Personen, die in einem Arbeitsverhältnis zum Österreichischen Rundfunk stehen; dieser Ausschlussgrund gilt nicht für die gemäß Abs. 1 Z 5 bestellten Mitglieder;
-- 2. Personen, die in einem Arbeitsverhältnis zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 HGB verbundenen Unternehmen stehen;
+- 2. Personen, die in einem Arbeitsverhältnis zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 UGB verbundenen Unternehmen stehen;
 - 3. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind; dieser Ausschlussgrund gilt nicht für die gemäß Abs. 1 Z 4 bestellten Mitglieder;
 - 4. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
 - 5. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers, ferner Personen die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben;
@@ -321,7 +334,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 (10) Wenn der Stiftungsrat drei Monate nach Ausschreibung der Funktion des Generaldirektors (§ 27 Abs. 1) keinen Generaldirektor bestellt, ein Monat nach vorzeitiger Vakanz der Funktion des Generaldirektors keine geeignete Person mit der vorläufigen Führung der Geschäfte des Generaldirektors betraut (§ 22 Abs. 1) oder in einer Angelegenheit des § 21 Abs. 1 Z 3 bis 15 und Abs. 2 innerhalb von drei Monaten nach der erstmaligen Befassung nicht entscheidet, ist dies vom Bundeskommunikationssenat unverzüglich festzustellen. Ist innerhalb von vier Wochen nach dieser Feststellung noch immer keine Erledigung erfolgt, stellt der Bundeskommunikationssenat die Auflösung des Stiftungsrates fest. In diesem Fall sind die Mitglieder des Stiftungsrates unverzüglich neu zu bestellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40019608","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40089228","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Aufgaben des Stiftungsrates**
 § 21. (1) Dem Stiftungsrat obliegt, abgesehen von den sonstigen ihm durch dieses Bundesgesetz übertragenen Aufgaben,
@@ -342,7 +355,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 - 15. auf Vorschlag des Generaldirektors die Festlegung des Umfangs und der Art der Verbreitung des Hörfunkprogrammes und Online-Dienstes gemäß § 3 Abs. 6.
 (2) Weiters ist die Zustimmung des Stiftungsrates in den nachstehend angeführten Fällen notwendig:
 - 1. zu den vom Generaldirektor zu erlassenden allgemeinen Richtlinien für die Programmgestaltung, Programmerstellung und Programmkoordinierung in Hörfunk und Fernsehen (§ 23 Abs. 2 Z 1);
-- 2. zu den unter Beachtung der langfristigen Programmpläne (Abs. 1 Z 6) und der Programmrichtlinien (Z 1) vom Generaldirektor zu erstellenden und dem Stiftungsrat bis zum 15. November jeweils für das folgende Kalenderjahr vorzulegenden Sendeschemen für Hörfunk und Fernsehen (Jahressendeschemen) sowie zur Veranstaltung von Spartenprogrammen (§ 9 Abs. 2) sowie zur Festlegung des Werbeumfangs gemäß § 18;
+- 2. zu den unter Beachtung der langfristigen Programmpläne (Abs. 1 Z 6) und der Programmrichtlinien (Z 1) vom Generaldirektor zu erstellenden und dem Stiftungsrat bis zum 15. November jeweils für das folgende Kalenderjahr vorzulegenden Sendeschemen für Hörfunk und Fernsehen (Jahressendeschemen) sowie zur Veranstaltung von Spartenprogrammen (§ 9 Abs. 2) sowie zur Festlegung des Werbeumfangs gemäß § 18, sowie zur Veranstaltung von mobilem terrestrischem Fernsehen (§ 9b);
 - 3. zum Erwerb, zur Veräußerung oder Belastung von Liegenschaften, wenn der Verkehrswert der Liegenschaft den Betrag von 500 000 € übersteigt;
 - 4. zur Übernahme von Bürgschaften oder sonstigen Haftungen zu Gunsten Dritter;
 - 5. zur Vornahme aller Geschäfte, die eine dauernde Belastung oder eine über den Rahmen des gewöhnlichen Geschäftsbetriebes hinausgehende Verpflichtung mit sich bringen, soweit diese nicht ohnehin im Rahmen der jährlichen Finanzpläne genehmigt wurden;
@@ -353,7 +366,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 - 10. zur Aufnahme von Anleihen, Darlehen und Krediten über 2 Millionen Euro;
 - 11. zum Erwerb und zur Veräußerung von Patent- und von Verwertungsrechten an Urheberrechten, deren Wert im Einzelfall 1 Million Euro übersteigt;
 - 12. zur Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehören;
-- 13. zum Erwerb, zur Veräußerung und zur Belastung von Beteiligungen (§ 228 HGB) sowie zum Erwerb, zur Veräußerung und zur Stilllegung von Unternehmen und Betrieben;
+- 13. zum Erwerb, zur Veräußerung und zur Belastung von Beteiligungen (§ 228 UGB) sowie zum Erwerb, zur Veräußerung und zur Stilllegung von Unternehmen und Betrieben;
 - 14. zur Errichtung und zur Schließung von Zweigniederlassungen sowie zur Gründung von Tochtergesellschaften;
 - 15. zur Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
 - 16. zur Erteilung von Prokura und Handlungsvollmacht an Direktoren und leitende Angestellte;
@@ -408,7 +421,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 (3) Die Direktoren und Landesdirektoren haben das Recht, vom Stiftungsrat gehört zu werden, wenn der Generaldirektor Vorschlägen von ihrer Seite nicht Rechnung trägt. In diesem Falle sind die Betroffenen den diesbezüglichen Beratungen des Stiftungsrates beizuziehen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019615","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40089229","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Qualifikation**
 § 26. (1) Personen, die im Österreichischen Rundfunk die Funktion des Generaldirektors, eines Direktors, eines Landesdirektors oder eines leitenden Angestellten ausüben, müssen folgende Voraussetzungen erfüllen:
@@ -416,7 +429,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 - 2. sie müssen eine entsprechende Vorbildung oder eine fünfjährige einschlägige oder verwandte Berufserfahrung nachweisen können.
 (2) Mit den Funktionen des Generaldirektors, eines Direktors oder eines Landesdirektors dürfen Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers, ferner Personen, die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben, nicht betraut werden.
 Mit den Funktionen des Generaldirektors, eines Direktors oder eines Landesdirektors dürfen ferner
-- 1. Personen, die in einem Arbeitsverhältnis zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 HGB verbundenen Unternehmens stehen;
+- 1. Personen, die in einem Arbeitsverhältnis zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 UGB verbundenen Unternehmens stehen;
 - 2. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind;
 - 3. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
 - 4. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes;
@@ -435,12 +448,12 @@ nicht betraut werden.
 (2) Bei der Auswahl von Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40019617","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40089230","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Publikumsrat**
 § 28. (1) Zur Wahrung der Interessen der Hörer und Seher ist am Sitz des Österreichischen Rundfunks ein Publikumsrat einzurichten, der aus 35 Mitgliedern besteht.
 (2) Dem Publikumsrat dürfen nicht angehören:
-- 1. Personen, die in einem Arbeitsverhältnis zum Österreichischen Rundfunk oder zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 HGB verbundenen Unternehmens stehen;
+- 1. Personen, die in einem Arbeitsverhältnis zum Österreichischen Rundfunk oder zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 UGB verbundenen Unternehmens stehen;
 - 2. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind; dieser Ausschlussgrund gilt nicht für die vom Publikumsrat bestellten Mitglieder des Stiftungsrates;
 - 3. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
 - 4. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers, ferner Personen, die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben;
@@ -624,10 +637,10 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 (4) Der Bundeskommunikationssenat kann auf Veröffentlichung seiner Entscheidung erkennen und dem Österreichischen Rundfunk oder einer Tochtergesellschaft auftragen, wann, in welcher Form und in welchem Programm diese Veröffentlichung zu erfolgen hat.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40019630","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 38","id":"NOR40089231","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Verwaltungsstrafen**
-§ 38. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 36 000 € zu bestrafen, wer als Rundfunkveranstalter nach diesem Bundesgesetz – soweit die nachfolgend und in Abs. 2 genannten Bestimmungen auf seine Tätigkeit Anwendung finden (§ 9 Abs. 4) –
+§ 38. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 36 000 € zu bestrafen, wer als Rundfunkveranstalter nach diesem Bundesgesetz – soweit die nachfolgend und in Abs. 2 genannten Bestimmungen auf seine Tätigkeit Anwendung finden (§ 9 Abs. 4 und § 9b Abs. 4) –
 - 1. die Programmgrundsätze des § 10 Abs. 1, Abs. 2 oder Abs. 11 bis 13 verletzt oder
 - 2. den §§ 13 Abs. 2 bis 4, Abs. 5 zweiter Satz oder Abs. 6 und 7 oder den §§ 14 bis 17 zuwiderhandelt.
 (2) Ein Rundfunkveranstalter nach diesem Bundesgesetz begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe in der Höhe von 36 000 € bis zu 58 000 € zu bestrafen, wenn er gegen die Bestimmung des § 12 verstößt.
@@ -635,29 +648,29 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 (4) Verwaltungsstrafen gemäß Abs. 1 oder 2 sind durch den Bundeskommunikationssenat zu verhängen. Die Strafgelder fließen dem Bund zu.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40019631","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 39","id":"NOR40089232","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **9. Abschnitt**
 **Finanzielle Kontrolle**
 **Rechnungslegung**
-§ 39. (1) Der Generaldirektor hat die Bücher der Stiftung zu führen. Hierbei sind die §§ 189 bis 216, §§ 222 bis 234, §§ 236 bis 239, § 243 sowie die §§ 244 bis 267 HGB über den Konzernabschluss und den Konzernlagebericht sinngemäß anzuwenden.
+§ 39. (1) Der Generaldirektor hat die Bücher der Stiftung zu führen. Hierbei sind die §§ 189 bis 216, §§ 222 bis 234, §§ 236 bis 239, § 243 sowie die §§ 244 bis 267 UGB über den Konzernabschluss und den Konzernlagebericht sinngemäß anzuwenden.
 (2) Der sich aus dem Jahresabschluss ergebende Jahresüberschuss, zuzüglich eines Gewinnvortrages, abzüglich eines Verlustvortrages, ist nach Zuweisung der nach einkommenssteuerlichen Vorschriften zulässigen Rücklagen einer gesonderten Rücklage (Widmungsrücklage) zuzuführen oder auf neue Rechnung vorzutragen. Die Widmungsrücklage darf nur zur Erfüllung des öffentlich-rechtlichen Auftrags nach den §§ 3 bis 5 (einschließlich der Abdeckung von Verlusten, welche aus der Erfüllung des öffentlich-rechtlichen Auftrags entstehen) verwendet werden. Die Dotierung sowie die Auflösung der Widmungsrücklage bedürfen der Zustimmung des Stiftungsrates.
-(3) Für die Offenlegung des Jahresabschlusses und des Lageberichts sowie des Konzernabschlusses und des Konzernlageberichts gelten die §§ 277, 280 und 281 HGB sinngemäß.
+(3) Für die Offenlegung des Jahresabschlusses und des Lageberichts sowie des Konzernabschlusses und des Konzernlageberichts gelten die §§ 277, 280 und 281 UGB sinngemäß.
 (4) Bei der Buchführung gemäß Abs. 1 ist sicherzustellen, dass den Anforderungen der Richtlinie 80/723/EWG der Kommission über die Transparenz der finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen in der Fassung der Richtlinie 2000/52/EG, ABl. Nr. L 193, vom 29. Juli 2000, S 75, hinsichtlich der Erstellung einer getrennten Buchführung mit einer nach den verschiedenen Geschäftsbereichen getrennten Aufstellung der Kosten und Erlöse sowie einer genauen Angabe der Methode, nach der die Kosten und Erlöse den verschiedenen Geschäftsbereichen zugeordnet und zugewiesen werden, entsprochen wird und dabei
 - 1. die internen Konten, die den verschiedenen Geschäftsbereichen entsprechen, getrennt geführt werden,
 - 2. alle Kosten und Erlöse auf der Grundlage einheitlich angewandter und objektiv gerechtfertigter Kostenrechnungsgrundsätze korrekt zugeordnet werden und
 - 3. die Kostenrechnungsgrundsätze, die der getrennten Buchführung zugrunde liegen, eindeutig bestimmt sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40019632","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 40","id":"NOR40089233","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Prüfungskommission**
 § 40. (1) Der Jahresabschluss und der Lagebericht sowie der Konzernabschluss und der Konzernlagebericht sind – unbeschadet der Kontrolle durch den Rechnungshof – durch eine Prüfungskommission bestehend aus mindestens zwei Mitgliedern zu prüfen, welche die Prüfung gemeinsam durchzuführen und hierüber einen gemeinsamen Bericht zu erstatten haben. Falls die Mitglieder der Prüfungskommission zu unterschiedlichen Ergebnissen kommen, ist dies im Prüfbericht gesondert festzuhalten.
-(2) Die Mitglieder der Prüfungskommission sind vom Stiftungsrat für die Dauer von drei Geschäftsjahren zu bestellen. Zum Mitglied der Prüfungskommission dürfen nur Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften bestellt werden. Im Übrigen gilt für die Auswahl der Abschlussprüfer § 271 HGB sinngemäß. Für die Vergütung der Mitglieder der Prüfungskommission gilt § 270 Abs. 5 HGB sinngemäß.
-(3) Die Prüfungskommission hat den Jahresabschluss einschließlich der Buchführung und den Lagebericht innerhalb von drei Monaten ab Vorlage zu prüfen. Für den Gegenstand und Umfang der Prüfung gilt § 269 HGB sinngemäß. Ferner hat sich die Prüfung auch auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Führung der Geschäfte sowie auf deren Übereinstimmung mit den gesetzlichen Vorschriften zu erstrecken.
-(4) Sämtliche Organe und Bedienstete des Österreichischen Rundfunks und der mit ihm verbundenen Unternehmen haben den Mitgliedern der Prüfungskommission Einsicht in alle Unterlagen zu gewähren und alle erforderlichen Auskünfte zu erteilen. Im Übrigen gilt § 272 HGB sinngemäß.
-(5) Die §§ 273 und 274 HGB über den Prüfungsbericht und den Bestätigungsvermerk sind sinngemäß anzuwenden. Der Prüfungsbericht ist den übrigen Organen der Stiftung vorzulegen.
-(6) Die Mitglieder der Prüfungskommission trifft keine Verschwiegenheitspflicht gegenüber anderen Stiftungsorganen und gegenüber den nach den gesetzlichen Vorschriften mit Prüfungsaufträgen betrauten Personen. Für die Verantwortlichkeit der Mitglieder der Prüfungskommission gilt § 275 HGB sinngemäß.
+(2) Die Mitglieder der Prüfungskommission sind vom Stiftungsrat für die Dauer von drei Geschäftsjahren zu bestellen. Zum Mitglied der Prüfungskommission dürfen nur Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften bestellt werden. Im Übrigen gilt für die Auswahl der Abschlussprüfer § 271 UGB sinngemäß. Für die Vergütung der Mitglieder der Prüfungskommission gilt § 270 Abs. 5 UGB sinngemäß.
+(3) Die Prüfungskommission hat den Jahresabschluss einschließlich der Buchführung und den Lagebericht innerhalb von drei Monaten ab Vorlage zu prüfen. Für den Gegenstand und Umfang der Prüfung gilt § 269 UGB sinngemäß. Ferner hat sich die Prüfung auch auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Führung der Geschäfte sowie auf deren Übereinstimmung mit den gesetzlichen Vorschriften zu erstrecken.
+(4) Sämtliche Organe und Bedienstete des Österreichischen Rundfunks und der mit ihm verbundenen Unternehmen haben den Mitgliedern der Prüfungskommission Einsicht in alle Unterlagen zu gewähren und alle erforderlichen Auskünfte zu erteilen. Im Übrigen gilt § 272 UGB sinngemäß.
+(5) Die §§ 273 und 274 UGB über den Prüfungsbericht und den Bestätigungsvermerk sind sinngemäß anzuwenden. Der Prüfungsbericht ist den übrigen Organen der Stiftung vorzulegen.
+(6) Die Mitglieder der Prüfungskommission trifft keine Verschwiegenheitspflicht gegenüber anderen Stiftungsorganen und gegenüber den nach den gesetzlichen Vorschriften mit Prüfungsaufträgen betrauten Personen. Für die Verantwortlichkeit der Mitglieder der Prüfungskommission gilt § 275 UGB sinngemäß.
 (7) Bei Meinungsverschiedenheiten zwischen den Mitgliedern der Prüfungskommission untereinander und zwischen der Prüfungskommission und anderen Stiftungsorganen über die Auslegung und Anwendung von gesetzlichen Vorschriften entscheidet der Bundeskommunikationssenat.
 
 ## § 41
@@ -678,13 +691,13 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 § 42. Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, verhandelt und entscheidet über Angelegenheiten, die in diesem Bundesgesetz dem Gericht zugewiesen sind, das Handelsgericht Wien nach den Bestimmungen der Zivilprozessordnung.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40019635","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40089234","since":"2007-08-01"} -->
 
 **Strafbestimmungen**
 § 43. Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied eines Stiftungsorgans oder als Beauftragter
 - 1. in Darstellungen oder in Übersichten über den Vermögensstand der Stiftung, insbesondere in Jahresabschlüssen, die Verhältnisse der Stiftung unrichtig wiedergibt oder erhebliche Umstände verschweigt;
-- 2. in Auskünften, die nach § 272 HGB den Mitgliedern der Prüfungskommission oder den sonstigen Prüfern der Stiftung zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Stiftung unrichtig wiedergibt oder sonst falsche Angaben macht oder
-- 3. über die im Anhang (§§ 236 bis 239 HGB) oder im Lagebericht (§ 243 HGB) anzugebenden Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
+- 2. in Auskünften, die nach § 272 UGB den Mitgliedern der Prüfungskommission oder den sonstigen Prüfern der Stiftung zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Stiftung unrichtig wiedergibt oder sonst falsche Angaben macht oder
+- 3. über die im Anhang (§§ 236 bis 239 UGB) oder im Lagebericht (§ 243 UGB) anzugebenden Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40019636","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
@@ -738,7 +751,7 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 (6) Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40071736","since":"2005-12-31","amended_by":"BGBl. I Nr. 159/2005"} -->
+<!-- {"label":"§ 49","id":"NOR40089235","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -747,6 +760,7 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 (4) § 32 Abs. 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (5) § 36 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2004 treten am 1. August 2004 in Kraft. Auf Verfahren, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2004 beim Bundeskommunikationssenat anhängig gemacht wurden, sind die Bestimmungen des § 36 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 anzuwenden.
 (6) §§ 3, 9a, 14 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2005 treten am 1. Jänner 2006 in Kraft.
+(7) §§ 1, 3, 9, 9b, 15, 20, 21, 26, 28, 39, 40 und 43 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2007 treten mit 1. August 2007 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
