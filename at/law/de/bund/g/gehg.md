@@ -115,7 +115,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40120947","since":"2007-07-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40120946","since":"2007-08-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
@@ -620,7 +620,7 @@ als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, w
 des Beamten, für das er gemäß § 4 Anspruch auf Kinderzulage hat, solange es sich ständig am ausländischen Dienst- und Wohnort des Beamten aufhält.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40088992","since":"2005-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 21b","id":"NOR40088993","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Kaufkraftausgleichszulage
 § 21b. Dem Beamten gebührt eine Kaufkraftausgleichszulage, wenn die Kaufkraft des Euro am ausländischen Dienst- und Wohnort des Beamten geringer ist als in Wien.
@@ -665,7 +665,7 @@ Der Anspruch für einen Familienangehörigen auf einen Zuschuss nach Z2 und 3 is
 entstanden sind, deren Ursache zwingend in der früheren Verwendung im Ausland liegt und die der Beamte nicht selbst zu vertreten hat.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40094317","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 21g","id":"NOR40088996","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Gemeinsame Bestimmungen zu den §§ 21a bis 21f
 § 21g. (1) Der Anspruch auf Zulagen und Zuschüsse gemäß den §§ 21a bis 21e kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
@@ -2280,7 +2280,7 @@ Landeslehrern
 (5) Bei Schulen mit einem gemäß Schulzeitgesetz abweichenden Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61e
-<!-- {"label":"§ 61e","id":"NOR40085714","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 61e","id":"NOR40089008","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Vergütungen für die Führung der Klassenvorstandsgeschäfte,
 Kustodiate und Nebenleistungen an land- und forstwirtschaftlichen
@@ -2292,7 +2292,7 @@ Berufs- und Fachschulen
   - b) der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger),
   - c) der Schreib- und Büromaschinen,
   - d) der Laboratoriumseinrichtungen,
-  - e) der Einrichtungen für Leibesübungen einschließlich der Sportgeräte,
+  - e) der Einrichtungen für Bewegung und Sport einschließlich der Sportgeräte,
   - f) der Lehrmittelsammlung für den allgemeinbildenden Unterricht,
   - g) der Lehrmittelsammlung fur den fachtheoretischen Unterricht,
 sofern diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer halben Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 45,1 €,
@@ -2301,6 +2301,7 @@ sofern diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tats�
 - 1. für die Führung der Klassenvorstandsgeschäfte an land- und forstwirtschaftlichen Fachschulen
   - a) für Lehrer der Verwendungsgruppe L 1 in der Höhe von 155,6 €,
   - b) für Lehrer der übrigen Verwendungsgruppen in der Höhe von 139,3 €,
+bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der jeweils doppelten Höhe,
 - 2. für die Verwaltung
   - a) der Schüler- und Lehrerbüchereien,
   - b) der Schülerbücherei und
@@ -2311,7 +2312,7 @@ sofern diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tats�
 sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 2 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 122,9 €,
 für Lehrer der übrigen Verwendungsgruppen in der Höhe von 106,4 €,
 - 3. für die Verwaltung
-  - a) der Einrichtungen für Leibesübungen einschließlich der Sportgeräte,
+  - a) der Einrichtungen für Bewegung und Sport einschließlich der Sportgeräte,
   - b) der Schreib- und Büromaschinen,
   - c) der Lehrmittelsammlung für den allgemeinbildenden Unterricht,
 sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 102,4 €, für Lehrer der übrigen Verwendungsgruppen in der Höhe von 90,1 €,
@@ -3643,7 +3644,7 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 (15) (Anm.: Tritt mit 31.8.2010 in Kraft.)
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"NOR40089011","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 113a","id":"NOR40089012","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Vorrückungsstichtag und europäische Integration
 § 113a. (1) Weist ein Beamter des Dienststandes oder des Ruhestandes Vordienstzeiten
@@ -4339,14 +4340,14 @@ und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes entsprechen.
 gebührt.
 
 ## § 132a
-<!-- {"label":"§ 132a","id":"NOR40072691","since":"2005-12-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 132a","id":"NOR40089014","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-§ 132a. Abweichend von § 100 Abs. 3 sind anspruchsbegründende Tätigkeiten im Sinne des § 100 Abs. 1 auch Tätigkeiten des gehobenen medizinisch-technischen Dienstes, des gehobenen Dienstes für Gesundheits- und Krankenpflege, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sofern diese im Rahmen einer einschlägigen Verwendung nach dem 1. Bundesgesetz über die Regelung der gehobenen
-medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
+§ 132a. Abweichend von § 100 Abs. 3 sind anspruchsbegründende Tätigkeiten im Sinne des § 100 Abs. 1 auch Tätigkeiten des gehobenen medizinisch-technischen Dienstes, des gehobenen Dienstes für Gesundheits- und Krankenpflege, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sofern diese im Rahmen einer einschlägigen Verwendung nach dem
+- 1. Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
 - 2. GuKG,
-- 3. Bundesgesetz über Ausbildung, Tätigkeiten und Beruf der Sanitäter (Sanitätergesetz - SanG), BGBl. I Nr. 30/2002, oder
+- 3. Bundesgesetz über Ausbildung, Tätigkeiten und Beruf der Sanitäter (Sanitätergesetz SanG), BGBl. I Nr. 30/2002, oder
 - 4. MTF-SHD-G
-ausgeübt werden und die Militärperson oder der Beamte in Unteroffiziersfunktion die zur Ausübung erforderliche Berufsberechtigung bis zum Ablauf des 31. Dezember 2006 nachweist.
+ausgeübt werden und die Militärperson oder der Beamte in Unteroffiziersfunktion die zur Ausübung erforderliche Berufsberechtigung bis zum Ablauf des 31. Dezember 2007 nachweist.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12109285","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -5602,7 +5603,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40085772","since":"2006-12-28","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 175","id":"NOR40089016","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5791,7 +5792,8 @@ Die Aufhebung des § 48 Abs. 5 letzter Satz tritt mit 1. März 1998 in Kraft.
 - 10. § 113c Abs. 1 Z 1 mit 1. Jänner 2003.
 Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Mit Ablauf des 31. August 1999 tritt § 68 samt Überschrift in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Mit Ablauf des 30. Juni 2001 tritt § 160 Abs. 1 letzter Satz in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 113a Abs. 6 bis 8 tritt mit Ablauf des 31. Dezember 2003 außer Kraft. § 113a Abs. 6 bis 8 ist jedoch auch noch im Jahr 2004 anzuwenden, wenn damit Leistungen abgegolten werden, die vor dem Ablauf des 31. Dezember 2003 gemäß § 113a Abs. 6 erbracht worden sind.
 (33) In der Fassung des Bundesgesetzes BGBl. I Nr. 9/1999 treten in Kraft:
-- 1. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 74 Abs. 1, § 81 Abs. 2, § 82a Abs. 1, § 82b Abs. 4, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 103 Abs. 2, 3 und 5, § 105 Abs. 1, 2 und 4, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 Z 1 bis 6 und Abs. 3, § 115 Abs. 1, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Abs. 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 156b Abs. 2, § 156c und § 156e Abs. 1 mit 1. Jänner 1999,
+- 1. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a
+Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 74 Abs. 1, § 81 Abs. 2, § 82a Abs. 1, § 82b Abs. 4, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 103 Abs. 2, 3 und 5, § 105 Abs. 1, 2 und 4, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 Z 1 bis 6 und Abs. 3, § 115 Abs. 1, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Abs. 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 156b Abs. 2, § 156c und § 156e Abs. 1 mit 1. Jänner 1999,
 - 2. § 63b Abs. 1 und 5 mit 1. April 1999.
 (34) § 2, § 12a Abs. 2 Z 1, § 103 Abs. 1, § 104 Abs. 1 und 2, § 105 Abs. 1 und 3, der Unterabschnitt D des XI. Abschnittes und die Änderung der Bezeichnungen der Unterabschnitte D bis H des XI. Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 161/1999 treten mit 1. September 1999 in Kraft. Gleichzeitig tritt § 105 Abs. 2 in der bis dahin geltenden Fassung außer Kraft.
 (35) In der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten in Kraft:
@@ -5849,8 +5851,7 @@ mit 1. Jänner 2002.
 - 6. § 23 Abs. 5 und die §§ 83b und 83c jeweils samt Überschrift mit 1. Mai 2002,
 - 7. § 40c Abs. 1 und § 53b Abs. 1 mit 1. Juli 2002,
 - 8. § 12c Abs. 4 und § 12e Abs. 1 in der Fassung des Art. 2 Z 8a und 8b des eingangs genannten Bundesgesetzes und § 22 Abs. 3a und 10 mit 1. September 2002.
-Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 12 treten mit Ablauf des 31. August 2013 außer Kraft.
-§ 121 Abs. 8 tritt mit Ablauf des 31. März 2005 außer Kraft. Auf die Fortgebühr der Verwendungszulage ist § 121 Abs. 8 auch über den Ablauf des 31. März 2005 hinaus anzuwenden, wenn ihr eine Organisationsänderung im Sinne des § 113e Abs. 1 zugrunde liegt, die vor dem Ablauf des 31. März 2005 erfolgt ist. § 83a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 ist auf ab dem 1. Juli 2002 neu anfallende Ruhegenüsse von Amts wegen, auf ab dem 1. Jänner 1998 angefallene Ruhegenüsse dagegen nur auf Antrag anzuwenden. § 23 Abs. 5 ist auf Anzeigen, die ab dem 1. Mai 2002 beim Staatsanwalt oder Gericht einlangen, anzuwenden. § 83c ist auf Dienst- und Arbeitsunfälle, die sich ab dem 1. September 2001 ereignet haben, anzuwenden.
+Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mit Ablauf des 31. März 2005 außer Kraft. Auf die Fortgebühr der Verwendungszulage ist § 121 Abs. 8 auch über den Ablauf des 31. März 2005 hinaus anzuwenden, wenn ihr eine Organisationsänderung im Sinne des § 113e Abs. 1 zugrunde liegt, die vor dem Ablauf des 31. März 2005 erfolgt ist. § 83a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 ist auf ab dem 1. Juli 2002 neu anfallende Ruhegenüsse von Amts wegen, auf ab dem 1. Jänner 1998 angefallene Ruhegenüsse dagegen nur auf Antrag anzuwenden. § 23 Abs. 5 ist auf Anzeigen, die ab dem 1. Mai 2002 beim Staatsanwalt oder Gericht einlangen, anzuwenden. § 83c ist auf Dienst- und Arbeitsunfälle, die sich ab dem 1. September 2001 ereignet haben, anzuwenden.
 (42) In der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten in Kraft:
 - 1. § 12 Abs. 1 Z 2, § 12 Abs. 3, 3a, 7 und 10, § 25 Abs. 1 und 1a, § 55 Abs. 1, § 56, § 57 Abs. 1, 6 und 9, § 57 Abs. 2 lit. c und Abs. 5, § 59 Abs. 6, § 59a Abs. 5, § 60 Abs. 1 und 2, § 61b Abs. 3 erster Satz, § 71a Abs. 1 in der Fassung des Art. 2 Z 33 (Anm.: richtig: Z 37), § 113 Abs. 16, § 114 Abs. 2 Z 4, § 167 und § 169 Abs. 2 sowie die Aufhebung des § 12 Abs. 5 mit 1. September 2002,
 - 2. die Aufhebung des § 40c Abs. 5, des § 53b Abs. 5, des § 61a Abs. 3, des § 61b Abs. 4, des § 61c Abs. 2, des § 61d Abs. 2, des § 61e Abs. 3, des § 71 Abs. 5 und 7 und des § 112 Abs. 2 mit Ablauf des 31. Dezember 2002,
@@ -5897,6 +5898,15 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 
 - 3. § 61c Abs. 1 Z 1 und 2 mit 1. September 2006.
 (54) § 51a Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2006 treten mit 1. Jänner 2004 in Kraft.
 (55) § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2, § 59a Abs. 1 bis 3 und 5a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1 und § 165 Abs. 1, 3 und 4 sowie die Aufhebung des § 20b Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2006 treten mit 1. Jänner 2007 in Kraft.
+(56) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
+- 1. § 21b in der Fassung des Art. 2 Z 7 mit 1. Jänner 2005,
+- 2. § 167 mit 1. März 2007,
+- 3. § 12 Abs. 2, § 12 Abs. 2f Z 4, § 21c Abs. 2, § 21e, § 21g Abs. 3, 4, 6 und 8, § 21h, § 27 Abs. 4, § 90 Abs. 4, § 101a Abs. 11a und § 113a Abs. 1 Z 4 mit 1. Juli 2007,
+- 4. § 21b in der Fassung des Art. 2 Z 8 mit 1. August 2007,
+- 5. § 12g samt Überschrift und § 22 Abs. 12 mit 1. September 2007,
+- 6. § 50a Abs. 4 Z 1, § 58 Abs. 8, § 59 Abs. 2 und Abs. 5 Z 1, § 59a Abs. 4, 5 und 5a Z 3, § 60 Abs. 7 und 8, § 61a Abs. 2, § 61b Abs. 1 Z 3, § 116b Abs. 1 sowie Anlage 2 lit. A Z 4 mit 1. Oktober 2007,
+- 7. die Aufhebung des § 114a mit Ablauf des 30. September 2010.
+(57) § 12g ist ab 1. Jänner 2013 nur mehr auf Lehrer anzuwenden.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
