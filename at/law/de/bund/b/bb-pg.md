@@ -75,10 +75,10 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (4) Eine Versetzung in den dauernden Ruhestand nach Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40080719","since":"2007-01-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 2a","id":"NOR40089198","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten
-§ 2a. (1) Der Beamte ist auf seinen schriftlichen Antrag in den Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 504 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten), davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden.
+**Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten**
+§ 2a. (1) Der Beamte ist auf seinen schriftlichen Antrag in den Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 504 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten), davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden. Beamten, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
 (2) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem mindestens 15 Tage Schwerarbeit vorliegen. Die Bundesregierung hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit im Sinne des Abs. 1 vorliegt.
 (3) Der Beamte des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
 (4) § 2 Abs. 1 letzter Satz ist anzuwenden.
@@ -563,12 +563,12 @@ Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst m
 (3) Die in § 617 Abs. 9 ASVG festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2004 im Dienststand befinden, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40085957","since":"2006-12-29","amended_by":"BGBl. I Nr. 169/2006"} -->
+<!-- {"label":"§ 37a","id":"NOR40089202","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Einmalzahlung für das Jahr 2007**
 § 37a. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Jänner 2007 Anspruch auf eine oder mehrere monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben, gebührt für das Jahr 2007 bei Pensionen bis insgesamt pro Person von 1.380,- € pro Monat eine Einmalzahlung von 60,- €, bei Pensionen bis insgesamt pro Person von 1.920,- € pro Monat eine Einmalzahlung von 45,- € und bei Personen mit insgesamt pro Person höheren Pensionen eine Einmalzahlung von 25,- €. Die Einmalzahlung ist zusammen mit der (höchsten) monatlich wiederkehrenden Geldleistung zum 1. Februar 2007 auszuzahlen.
 (2) Die Einmalzahlung ist kein Bestandteil des Ruhebezuges und zählt nicht zum monatlichen Gesamteinkommen nach § 24. Von der Einmalzahlung ist weder ein Beitrag zur Krankenversicherung noch ein Pensionssicherungsbeitrag nach § 52 Abs. 3c und 4 des Bundesbahngesetzes 1992 zu entrichten.
-(3) Personen, die im Jänner 2007 Anspruch auf Ergänzungszulage nach § 24 haben, gebührt keine Einmalzahlung. Ergibt sich jedoch auf Grund der Anpassung mit dem Anpassungsfaktor und der Einmalzahlung nach § 629 ein höherer Betrag als auf Grund der Erhöhung der Ausgleichszulagenrichtsätze mit 1. Jänner 2007, so ist der Unterschiedsbetrag als besondere Einmalzahlung auszuzahlen. Auf die besondere Einmalzahlung ist Abs. 2 anzuwenden.
+(3) Personen, die im Jänner 2007 Anspruch auf Ergänzungszulage nach § 24 haben, gebührt keine Einmalzahlung. Ergibt sich jedoch auf Grund der Anpassung mit dem Anpassungsfaktor und der Einmalzahlung nach Abs. 1 ein höherer Betrag als auf Grund der Erhöhung der Ergänzungszulagenrichtsätze mit 1. Jänner 2007, so ist der Unterschiedsbetrag als besondere Einmalzahlung auszuzahlen. Auf die besondere Einmalzahlung ist Abs. 2 anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40067081","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
@@ -979,7 +979,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40080723","since":"2006-01-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 60","id":"NOR40089203","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1000,6 +1000,7 @@ der Vollpension nicht überschreiten.
 (8) Die Aufhebung des § 37a gilt auch für Personen, die am 31. Dezember 2004 Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz hatten.
 (9) § 38 und die Aufhebung der §§ 39 bis 41 gelten für Todesfälle ab 1. Juli 2005.
 (10) § 14 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 ist auf Todesfälle anzuwenden, die nach dem 31. Dezember 2005 eingetreten sind. Auf Antrag der Witwe (des Witwers) ist diese Bestimmung auch auf Todesfälle anzuwenden, die nach dem 1. Juni 2004 und vor dem 1. Jänner 2006 eingetreten sind; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Derartige Anträge können bis 31. Dezember 2008 gestellt werden.
+(11) Die §§ 5 Abs. 3 und 16 Abs. 11 gelten auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
@@ -1012,7 +1013,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40085958","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"§ 62","id":"NOR40089204","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1049,6 +1050,9 @@ der Vollpension nicht überschreiten.
 - 2. § 14 Abs. 3 und Abs. 4 Z 4 sowie § 60 Abs. 10 mit 1. Jänner 2006,
 - 3. § 2a Abs. 1 und 3 sowie § 5 Abs. 3 mit 1. Juli 2006.
 (15) § 66 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2006 tritt mit 1. Jänner 2007 in Kraft.
+(16) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
+- 1. § 14b Abs. 1 rückwirkend mit 1. Jänner 2005,
+- 2. § 5 Abs. 3 und § 16 Abs. 11 mit 1. Juli 2007.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
@@ -1091,6 +1095,13 @@ der Vollpension nicht überschreiten.
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 130/2003**
 § 65. (1) § 16 Abs. 3 und 4 in der Fassung dieses Bundesgesetzes gilt auch für Personen, die am 30. September 2005 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben. Die Nachweise nach § 16 Abs. 4 sind erstmals für das Studienjahr 2004/05 zu erbringen.
 (2) § 38 Abs. 1 lit. c in der am 31. Dezember 2003 geltenden Fassung ist auf vor dem 1. Jänner 2004 eingetretene Todesfälle weiterhin anzuwenden.
+
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR40089205","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 134/2004**
+§ 65a. (1) Die §§ 14 bis 14c in der Fassung dieser Novelle sind bei der Bemessung von Witwen- und Witwerversorgungsgenüssen, die ab 1. Juli 2004 gebühren, anzuwenden.
+(2) Bei der Bemessung von Witwen- und Witwerversorgungsgenüssen nach Todesfällen von Beamten und Beamtinnen, die im Zeitraum von 1. Juni 2004 bis 30. November 2004 eintreten, sind die §§ 14 bis 14c in der bis zum 30. Juni 2004 geltenden Fassung weiter anzuwenden, sofern ausschließlich Berechnungsgrundlagen nach § 14 Abs. 1 Z 2, Abs. 1a Z 2 oder Abs. 2, jeweils in der bis zum 30. Juni 2004 geltenden Fassung, heranzuziehen sind.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40085959","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
