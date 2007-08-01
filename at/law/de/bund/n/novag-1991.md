@@ -165,11 +165,11 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40062103","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 14a","id":"NOR40090577","since":"2007-08-01"} -->
 
 **Fahrzeuge mit fortschrittlichem Abgasverhalten**
 § 14a. (1) Für Fahrzeuge im Sinne des § 2 Z 2, die mit Dieselmotoren angetrieben werden, gilt folgendes:
-- 1. Die Steuerschuld vermindert sich zwischen dem 1. Juli 2005 und dem 30. Juni 2007 um 300 Euro, wenn das Fahrzeug eine partikelförmige Luftverunreinigung von höchstens 0,005 g/km aufweist.
+- 1. Die Steuerschuld vermindert sich zwischen dem 1. Juli 2005 und dem 30. Juni 2008 um 300 Euro, wenn das Fahrzeug eine partikelförmige Luftverunreinigung von höchstens 0,005 g/km aufweist.
 - 2. Die Steuerschuld erhöht sich zwischen dem 1. Juli 2005 und dem 30. Juni 2006 um 0,75% der Bemessungsgrundlage, höchstens um 150 Euro und ab dem 1. Juli 2006 um 1,5% der Bemessungsgrundlage, höchstens um 300 Euro, wenn die partikelförmige Luftverunreinigung mehr als 0,005 g/km beträgt.
 - 3. Für Fahrzeuge mit einer Leistung von höchstens 80 kW tritt jeweils an die Stelle des Datums 1. Juli 2005 das Datum 1. Jänner 2006.
 (2) Die Befreiungen gemäß § 3 Z 3 sind nicht anzuwenden.
