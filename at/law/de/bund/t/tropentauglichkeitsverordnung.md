@@ -72,6 +72,7 @@ ist.
 § 9. Bedienstete, die sich vor dem Inkrafttreten dieser Verordnung noch keiner Untersuchung auf Tropentauglichkeit unterzogen haben, und die in einer Dienststelle des Bundes in einem Tropenland Dienst versehen, sind anläßlich des nächsten Heimaturlaubes von der Dienstbehörde (vom Dienstgeber) aufzufordern, sich einer Tropentauglichkeitsuntersuchung nach § 3 zu unterziehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12100115","since":"1984-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40090855","since":"2007-08-31","amended_by":"BGBl. II Nr. 227/2007"} -->
 
-§ 10. Diese Verordnung tritt mit 1. Jänner 1984 in Kraft.
+§ 10. (1) Diese Verordnung tritt mit 1. Jänner 1984 in Kraft.
+(2) § 3 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 227/2007 tritt mit 1. Oktober 2007 in Kraft.
