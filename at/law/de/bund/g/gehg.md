@@ -302,7 +302,7 @@ aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, herabgesetz
 (4) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie - bei Erfüllung der dort genannten Anspruchsvoraussetzungen - auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 1 bis 3 und von § 12e unberührt.
 
 ## § 12g
-<!-- {"label":"§ 12g","id":"NOR40031041","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 12g","id":"NOR40093411","since":"2007-09-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Bezüge bei Herabsetzung der Lehrverpflichtung mit
 geblockter Dienstleistung
@@ -698,9 +698,9 @@ Besondere Auszahlungsbestimmungen
 seiner Auslandsverwendungszulage und Kaufkraftausgleichszulage ausgezahlt werden. Ein Vorschuss nach Z 1 ist längstens binnen einem Jahr, nach Z 2 längstens binnen zwei Jahren durch Abzug von den gebührenden Bezügen hereinzubringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40072505","since":"2006-01-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40088998","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Pensionsbeitrag
+**Pensionsbeitrag**
 § 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
 (1a) Der Pensionsbeitrag beträgt für Beamte der in der folgenden Tabelle angeführten Geburtsjahrgänge den sich aus der folgenden Tabelle ergebenden Prozentsatz der Bemessungsgrundlage:
 anstelle des für sie im anstelle des für sie im
@@ -779,7 +779,7 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistun
 Zivildienst nach dem Zivildienstgesetz 1986
 keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 (11) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
-(12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 12g Abs. 1 und 2 ergibt.
+(12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 in der bis zum 31. August 2007 geltenden Fassung bzw. § 78e BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 12g Abs. 1 und 2 ergibt.
 (13) Die Zeit der Außerdienststellung gemäß Art. 147 Abs. 2 vierter Satz B-VG ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nur dann zu berücksichtigen, wenn der Beamte dies innerhalb des ersten Jahres der Außerdienststellung beantragt. In diesem Fall hat er Pensionsbeiträge von den durch die Außerdienststellung entfallenden Monatsbezügen und Sonderzahlungen zu entrichten.
 (14) Sofern bundesgesetzlich nicht anderes angeordnet ist, ist von ausgegliederten Einrichtungen während einer für zeitabhängige Rechte anrechenbaren Dienstfreistellung (Karenzurlaub, Außerdienststellung) ein bundesgesetzlich vorgesehener Beitrag zur Deckung des Pensionsaufwandes in der jeweils vorgesehenen Höhe weiterhin an den Bund zu leisten.
 (15) Auf vor dem 1. Jänner 1955 geborene Beamte sind
