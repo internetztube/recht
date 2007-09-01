@@ -44,19 +44,18 @@ zuerkannt werden.
 - 2. gleichgestellte Ausländer und Staatenlose (§ 4).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40010130","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40088692","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
 **Österreichische Staatsbürger**
 § 3. (1) Folgende österreichische Staatsbürger können Förderungen erhalten:
 - 1. ordentliche Studierende an österreichischen Universitäten,
 - 2. ordentliche Studierende an österreichischen Universitäten der Künste,
 - 3. Studierende an einer in Österreich gelegenen Theologischen Lehranstalt (Art. V § 1 Abs. 1 des Konkordates, BGBl. II Nr. 2/1934) nach Ablegung einer Reifeprüfung,
-- 4. ordentliche Studierende an öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen Akademien, Berufspädagogischen Akademien oder Akademien für Sozialarbeit (ausgenommen deren Vorbereitungslehrgang),
-- 5. ordentliche Studierende an Privatschulen, wenn diese mit dem Öffentlichkeitsrecht ausgestattet sind, ein eigenes Organisationsstatut haben und ihre Vergleichbarkeit mit den Pädagogischen Akademien oder Berufspädagogischen Akademien oder Akademien für Sozialarbeit auf Grund gleicher Bildungshöhe und gleichen Bildungsumfanges durch Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur festgestellt ist,
-- 6. ordentliche Studierende an öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Land- und forstwirtschaftlichen berufspädagogischen Akademien,
+- 4. ordentliche Studierende an österreichischen Fachhochschul-Studiengängen,
+- 5. ordentliche Studierende an österreichischen öffentlichen Pädagogischen Hochschulen,
+- 6. ordentliche Studierende an österreichischen anerkannten privaten Pädagogischen Hochschulen,
 - 7. ordentliche Studierende an mit dem Öffentlichkeitsrecht ausgestatteten Konservatorien, wenn sie die durch Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur bezeichneten Hauptstudiengänge besuchen (§ 5 Abs. 2),
-- 8. Studierende an medizinisch-technischen Akademien und an Hebammenakademien,
-- 9. Studierende von Fachhochschul-Studiengängen.
+- 8. Studierende an medizinisch-technischen Akademien und an Hebammenakademien.
 (2) Den im Abs. 1 genannten österreichischen Bildungseinrichtungen sind gleichgestellt:
 - 1. in Österreich gelegene Bildungseinrichtungen, die nach den Bestimmungen des Universitäts-Akkreditierungsgesetzes – UniAkkG, BGBl. I Nr. 168/1999, als Privatuniversitäten akkreditiert sind,
 - 2. (Verfassungsbestimmung) in Südtirol gelegene öffentliche Fachhochschulen und Universitäten.
@@ -64,7 +63,7 @@ zuerkannt werden.
 (4) Den im Abs. 1 genannten, mit Öffentlichkeitsrecht ausgestatteten Schulen sind Privatschulen gleichgestellt,
 - 1. die erstmals um das Öffentlichkeitsrecht angesucht haben oder
 - 2. denen im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen (und nicht entzogen) worden ist, wenn sie für das laufende Schuljahr um die neuerliche Verleihung angesucht haben.
-(5) Unter Akademien werden im folgenden die im Abs. 1 Z 4, 5 und 6 genannten Einrichtungen verstanden.
+(5) Studierende an privaten Studiengängen im Sinne des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, sind im Hinblick auf Förderungsmaßnahmen nach diesem Bundesgesetz Studierenden an Pädagogischen Hochschulen gleichgestellt.
 (6) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Semester, für die eine Inskription oder grundsätzlich im vollen Umfang die Zulassung zum Studien- und Prüfungsbetrieb besteht, sind für die Anspruchsdauer (§ 18) des Studiums zu berücksichtigen.
 
 ## § 4
@@ -328,23 +327,12 @@ Studienerfolg an Theologischen Lehranstalten
 (2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein vorgeschriebenes Berufspraktikum ohne Erfolg absolviert oder wenn ein Studierender wegen Nichterreichens des Ausbildungszieles vom weiteren Besuch des Fachhochschul-Studienganges ausgeschlossen wurde.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40010140","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 23","id":"NOR40088693","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
-Studienerfolg an Akademien
-§ 23. (1) An Pädagogischen Akademien ist der Nachweis des günstigen Studienerfolges zu erbringen:
-- 1. im ersten Semester durch die Aufnahme als ordentlicher Studierender;
-- 2. im zweiten Semester durch die Vorlage von Zeugnissen über Vorprüfungen, Kolloquien, Seminare oder Übungen im Umfang von mindestens sieben Wochenstunden aus den Pflichtgegenständen des ersten Semesters, deren Notendurchschnitt nicht schlechter als 2,5 sein darf;
-- 3. nach dem zweiten Semester durch die Vorlage von Zeugnissen über Vorprüfungen, Kolloquien, Seminare oder Übungen im Umfang von mindestens zehn Wochenstunden aus den Pflichtgegenständen des zweiten Semesters, deren Notendurchschnitt nicht schlechter als 2,5 sein darf;
-- 4. nach dem vierten und sechsten Semester durch Vorlage von Zeugnissen über Vorprüfungen, Kolloquien, Seminare, Übungen oder Teile der Lehramtsprüfung im Umfang von mindestens zwanzig Wochenstunden aus den Pflichtgegenständen der beiden vorhergehen den Semester, deren Notendurchschnitt nicht schlechter als 2,5 sein darf, sowie der Zeugnisse über die Lehrübungen im Rahmen der schulpraktischen Ausbildung aus den beiden vorhergehenden Semestern, deren Noten nicht schlechter als 3 sein dürfen.
-(2) An Berufspädagogischen Akademien ist der Nachweis des günstigen Studienerfolges zu erbringen:
-- 1. im ersten Semester durch die Aufnahme als ordentlicher Studierender;
-- 2. im zweiten Semester durch die Vorlage von Zeugnissen über Vorprüfungen, Kolloquien, Seminare oder Übungen im Umfang von mindestens sieben Wochenstunden aus den Pflichtgegenständen des ersten Semesters, deren Notendurchschnitt nicht schlechter als 2,5 sein darf;
-- 3. nach dem zweiten Semester durch die Vorlage von Zeugnissen über Vorprüfungen, Kolloquien, Seminare oder Übungen im Umfang von mindestens zehn Wochenstunden aus den Pflichtgegenständen des zweiten Semesters, deren Notendurchschnitt nicht schlechter als 2,5 sein darf;
-- 4. nach dem vierten und sechsten Semester durch Vorlage von Zeugnissen über Vorprüfungen, Kolloquien, Seminare, Übungen oder Teile der Lehramtsprüfung im Umfang von mindestens zwanzig Wochenstunden aus den Pflichtgegenständen der beiden vorhergehenden Semester, deren Notendurchschnitt nicht schlechter als 2,5 sein darf, sowie der Zeugnisse über die schulpraktischen Übungen aus den beiden vorhergehenden Semestern, deren Noten nicht schlechter als 3 sein dürfen.
-(3) An den Akademien für Sozialarbeit und an Akademien für Sozialarbeit für Berufstätige gilt für den Nachweis des günstigen Studienerfolges der Abs. 2 sinngemäß. Anstelle der Zeugnisse über schulpraktische Übungen ist das Zeugnis über die erfolgreiche Absolvierung des Praxissemesters vorzulegen.
-(4) An Land- und forstwirtschaftlichen berufspädagogischen Akademien ist der Nachweis des günstigen Studienerfolges im ersten Semester durch die Vorlage des Reifeprüfungszeugnisses einer höheren land- und forstwirtschaftlichen Lehranstalt zu erbringen. Für den Nachweis eines günstigen Studienerfolges im zweiten und in den folgenden Semestern gilt der Abs. 2 Z 2 und 3.
-(5) Die Festlegung der Erfordernisse für den Nachweis des günstigen Studienerfolges an Privatschulen mit eigenem Organisationsstatut, die mit Pädagogischen Akademien, Berufspädagogischen Akademien oder Akademien für Sozialarbeit vergleichbar sind, hat durch Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur zu erfolgen. Für den Nachweis des günstigen Studienerfolges sind dabei unter Bedachtnahme auf das Organisationsstatut gleiche Leistungen zu verlangen wie an den zunächst vergleichbaren öffentlichen Lehranstalten.
-(6) Sofern die im Lehrplan vorgesehenen Pflichtfächer das in den vorstehenden Absätzen vorgesehene Mindestausmaß nicht erreichen, kann der Nachweis des günstigen Studienerfolges auch durch den Nachweis über die erfolgreiche Absolvierung eines im betreffenden Semester vorgeschriebenen Berufspraktikums erbracht werden. In diesem Fall entsprechen fünf Wochen einer erfolgreich absolvierten Berufspraxis einer Wochenstunde aus einem Pflichtgegenstand.
+**Studienerfolg an Pädagogischen Hochschulen**
+§ 23. An Pädagogischen Hochschulen ist der Nachweis des günstigen Studienerfolges zu erbringen:
+- 1. im ersten Studienjahr durch die Aufnahme als ordentliche Studierende;
+- 2. ab dem zweiten Studienjahr durch Studien- und Prüfungsleistungen im Ausmaß von mindestens 30 ECTS-Punkten aus den beiden vorangegangenen Semestern.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40010141","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
@@ -376,13 +364,15 @@ Studienerfolg an Akademien
 (2) Ein günstiger Studienerfolg liegt auch nicht vor, wenn ein Studierender ein Ausbildungsjahr wiederholt oder wegen Nichterreichung des Ausbildungszieles gemäß § 31 Abs. 1 HebG vom weiteren Besuch der Einrichtung ausgeschlossen wurde.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40044369","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 26","id":"NOR40088694","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
-5. Abschnitt
-Höchststudienbeihilfen
-Allgemeine Höchststudienbeihilfe
-§ 26. (1) Die Höchststudienbeihilfe beträgt monatlich 424 Euro (jährlich 5 088 Euro), soweit im Folgenden nichts anderes festgelegt ist.
-(2) Die Höchststudienbeihilfe beträgt monatlich 606 Euro (jährlich 7 272 Euro) für
+**5. Abschnitt**
+**Höchststudienbeihilfen**
+**Allgemeine Höchststudienbeihilfe**
+§26. (1) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß §30 Abs.5
+– monatlich 424Euro (jährlich 5 088 Euro), soweit im Folgenden nichts Anderes festgelegt ist.
+(2) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß §30 Abs.5
+– monatlich 606Euro (jährlich 7 272 Euro) für
 - 1. Vollwaisen,
 - 2. verheiratete Studierende,
 - 3. Studierende, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, und
@@ -391,18 +381,18 @@ Allgemeine Höchststudienbeihilfe
 (4) Der Bundesminister für Bildung, Wissenschaft und Kultur hat im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen durch Verordnung jene Gemeinden zu bezeichnen, die wegen ihrer verkehrsgünstigen Lage zum Studienort diesem gleichgesetzt werden können.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40010143","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 27","id":"NOR40088695","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
-Höchststudienbeihilfe für Selbsterhalter
-§ 27. (1) Die Höchststudienbeihilfe beträgt monatlich 606 Euro (jährlich 7 272 Euro) für Studierende, die sich vor der ersten Zuerkennung von Studienbeihilfe durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben.
+**Höchststudienbeihilfe für Selbsterhalter**
+§ 27. (1) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß § 30 Abs. 5 – monatlich 606 Euro (jährlich 7 272 Euro) für Studierende, die sich vor der ersten Zuerkennung von Studienbeihilfe durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben.
 (2) Ein Selbsterhalt liegt nur dann vor, wenn das jährliche Einkommen im Sinne dieses Bundesgesetzes während dieser Zeit wenigstens die Höhe der jährlichen Höchststudienbeihilfe gemäß Abs. 1 erreicht hat.
 (3) Zeiten des Präsenz- oder Ausbildungs- oder Zivildienstes sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40044371","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 28","id":"NOR40088696","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
 Zuschläge für Studierende mit Kindern
-§ 28. Studierenden, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, gebührt ein Zuschlag von monatlich 60 € (jährlich 720 €).
+§ 28. Studierenden, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, gebührt ein Zuschlag von monatlich 67 Euro (jährlich 804 Euro).
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40010145","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
@@ -411,7 +401,7 @@ Zuschläge für behinderte Studierende
 § 29. Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 Zuschläge zur Studienbeihilfe festzulegen. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40044373","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40088697","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
 6. Abschnitt
 Berechnung der Studienbeihilfe
@@ -425,7 +415,7 @@ Höhe der Studienbeihilfe
 - 5. den Jahresbetrag des Kinderabsetzbetrages gemäß § 33 Abs. 4 Z 3 EStG 1988, der für den Studierenden zusteht.
 (3) Für Selbsterhalter ist die Höchststudienbeihilfe nicht um die zumutbare Unterhaltsleistung der Eltern zu vermindern.
 (4) Auf die Studienbeihilfe sind Beihilfen auf Grund des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, und Unterhaltsleistungen des geschiedenen Ehegatten des Studierenden anzurechnen. Gebühren diese Leistungen nicht für denselben Zeitraum, so ist nur der auf diesen Zeitraum entfallende Teil anzurechnen; von einer Schul- und Heimbeihilfe ist für jeden Monat der zehnte Teil der zuerkannten Beihilfe anzurechnen.
-(5) Der so errechnete Jahresbetrag ist durch zwölf zu teilen und dann auf ganze Euro zu runden.
+(5) Der so errechnete Jahresbetrag ist um 12 % zu erhöhen, durch zwölf zu teilen und dann auf ganze Euro zu runden.
 (6) Wenn die so errechnete monatliche Studienbeihilfe 15 Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
 
 ## § 31
@@ -525,14 +515,14 @@ Senate der Studienbeihilfenbehörde
 (4) Vorsitzender des Senates ist das rechtskundige Mitglied. Diesem gebührt ein Sitzungsgeld, das durch Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur unter Berücksichtigung der zeitlichen Belastung festzulegen ist, und der Ersatz des durch die Sitzungen verursachten Baraufwandes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40044382","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 39","id":"NOR40088698","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
 8. Abschnitt
 Verfahren
 Anträge
 § 39. (1) Studienbeihilfen werden auf Antrag zuerkannt. Der Antrag gilt für die wiederholte Zuerkennung von Studienbeihilfe während des gesamten weiteren Studiums, sofern seit dem Antrag ununterbrochen Anspruch auf Studienbeihilfe besteht.
 (2) Anträge sind im Wintersemester in der Zeit vom 20. September bis 15. Dezember und im Sommersemester in der Zeit vom 20. Februar bis 15. Mai zu stellen. An medizinisch-technischen Akademien und Hebammenakademien, deren Ausbildungsjahr bis spätestens 30. April beginnt, sind Anträge in der Zeit vom 20. Februar bis 15. Mai, ansonsten in der Zeit vom 20. September bis 15. Dezember zu stellen. Innerhalb der Antragsfrist eingebrachte Anträge bewirken eine Zuerkennung der Studienbeihilfe ab Beginn des Auszahlungszeitraumes des jeweiligen Semesters (des Ausbildungsjahres), außer wenn der Antragsteller die Zuerkennung ab einem späteren Monat beantragt. Nach Ende der Antragsfrist eingebrachte Anträge bewirken die Zuerkennung der Studienbeihilfe erst ab dem der Antragstellung folgenden Monat. Vor Beginn der Antragsfrist eingebrachte Anträge gelten ab dem ersten Tag der Frist eingebracht. Anträge sind auch dann rechtzeitig eingebracht, wenn sie nachweislich spätestens am letzten Tag der Frist zur Post gegeben wurden.
-(3) Die Anträge sind bei der zuständigen Stipendienstelle einzubringen. Studierende an Akademien, medizinisch-technischen Akademien und Hebammenakademien können Anträge auch bei der Direktion der besuchten Lehranstalt einbringen.
+(3) Die Anträge sind bei der zuständigen Stipendienstelle einzubringen. Studierende an medizinisch-technischen Akademien und Hebammenakademien können Anträge auch bei der Direktion der besuchten Lehranstalt einbringen.
 (4) Für die Anträge sind Formblätter zu verwenden, die der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen durch Verordnung festzulegen hat. Die Formblätter haben Hinweise auf die gemäß § 40 vorzunehmende Datenübermittlung zu enthalten. Die Verordnung ist durch Auflegen im Bundesministerium für Bildung, Wissenschaft und Kultur kundzumachen. Die Tatsache des erfolgten Auflegens sowie der Zeitpunkt des Inkrafttretens sind vom Bundesminister für Bildung, Wissenschaft und Kultur gemäß § 2 Abs. 2 des Bundesgesetzes über das Bundesgesetzblatt 1985, BGBl. Nr. 200, im Bundesgesetzblatt kundzumachen.
 (5) Studierende haben für die Erledigung ihres Antrages die maßgeblichen Familien- und Einkommensverhältnisse und die sonst für die Vollziehung dieses Bundesgesetzes erforderlichen Informationen wahrheitsgemäß und vollständig anzugeben, sofern diese nicht von der Studienbeihilfenbehörde automationsunterstützt ermittelt werden. Anträge auf Studienbeihilfe können auch im elektronischen Verfahren eingebracht werden. Der für die Studienbeihilfenbehörde zuständige Bundesminister hat den Beginn und die Durchführung dieser Form der Antragstellung nach Maßgabe der technischen und organisatorischen Möglichkeiten unter Verwendung sicherer elektronischer Signaturen nach dem Signaturgesetz, BGBl. I Nr. 190/1999, durch Verordnung zu bestimmen.
 (6) Die für die Beurteilung des Anspruches erforderlichen Nachweise sind anzuschließen. Wenn dafür Formblätter bestehen, sind diese zu verwenden.
@@ -610,13 +600,14 @@ Erledigung des Antrages
 (3) Über die Beratung und Abstimmung des Senates ist eine Niederschrift aufzunehmen, die vom Vorsitzenden und vom Schriftführer zu unterfertigen ist. Kein Mitglied darf die Abgabe der Stimme über eine zur Beschlußfassung gestellte Frage verweigern. Das Beratungs- und Abstimmungsprotokoll ist, wenn eine mündliche Verhandlung stattgefunden hat, von der hierüber aufgenommenen Niederschrift zu trennen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40010157","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 46","id":"NOR40088699","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
-Berufung gegen die Senatsentscheidung
+**Berufung gegen die Senatsentscheidung**
 § 46. (1) Für Berufungen gegen Bescheide des Senates der Studienbeihilfenbehörde sind zuständig:
-- 1. der Bundesminister für Bildung, Wissenschaft und Kultur für Studierende an Universitäten, Universitäten der Künste, Privatuniversitäten, Theologischen Lehranstalten, von Fachhochschul-Studiengängen sowie für die in § 5 Abs. 1 und 2 genannten Studierenden; weiters für Studierende an Pädagogischen Akademien und Berufspädagogischen Akademien sowie an diesen vergleichbaren Privatschulen mit eigenem Organisationsstatut, ferner an öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Land- und forstwirtschaftlichen berufspädagogischen Akademien;
-- 2. der Landesschulrat für Studierende an Akademien für Sozialarbeit, an diesen vergleichbaren Privatschulen mit eigenem Organisationsstatut und an Konservatorien;
-- 3. der Landeshauptmann für Schüler an medizinisch-technischen Akademien und an Hebammenakademien.
+- 1. der Bundesminister für Wissenschaft und Forschung für Studierende an Universitäten, Universitäten der Künste, Privatuniversitäten, Theologischen Lehranstalten, von Fachhochschul-Studiengängen sowie für die in § 5 Abs. 1 und 2 genannten Studierenden;
+- 2. die Bundesministerin für Unterricht, Kunst und Kultur für Studierende an Pädagogischen Hochschulen;
+- 3. der Landesschulrat für Studierende an Konservatorien;
+- 4. der Landeshauptmann für Studierende an medizinisch-technischen Akademien und an Hebammenakademien.
 (2) Der § 64a AVG (Berufungsvorentscheidung) ist nicht anzuwenden.
 (3) Gegen Berufungsbescheide ist kein weiteres ordentliches Rechtsmittel zulässig.
 
@@ -739,13 +730,13 @@ Studienzuschuss
 (7) Für das Erlöschen und für die Rückzahlung des Studienzuschusses sind die §§ 50 und 51 anzuwenden. § 49 ist nicht anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40044394","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 53","id":"NOR40088700","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
-2. Abschnitt
-Förderung von Auslandsstudien
-Studienbeihilfe während Auslandsstudien
+**2. Abschnitt**
+**Förderung von Auslandsstudien**
+**Studienbeihilfe während Auslandsstudien**
 § 53. (1) Studierende an Universitäten, Universitäten der Künste, Fachhochschul-Studiengängen (Fachhochschulen) und Theologischen Lehranstalten haben während eines Auslandsstudiums in der Dauer von höchstens vier Semestern weiterhin Anspruch auf Studienbeihilfe.
-(2) Studierende an Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit, Land- und forstwirtschaftlichen berufspädagogischen Akademien sowie an medizinisch-technischen Akademien und an Hebammenakademien haben während eines Auslandsstudiums in der Dauer von höchstens zwei Semestern weiterhin Anspruch auf Studienbeihilfe.
+(2) Studierende an Pädagogischen Hochschulen, an medizinischtechnischen Akademien und an Hebammenakademien haben während eines Auslandsstudiums in der Dauer von höchstens zwei Semestern weiterhin Anspruch auf Studienbeihilfe.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40062814","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
@@ -779,7 +770,7 @@ Studierende haben
 (6) Semester eines Auslandsstudiums, für die Studienbeihilfe oder eine Beihilfe für ein Auslandsstudium gewährt wurde, sind in die Anspruchsdauer auf Studienbeihilfe einzurechnen.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40044397","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 56a","id":"NOR40088701","since":"2007-09-01"} -->
 
 Beihilfe für ein Auslandsstudium an Akademien
 § 56a. (1) Zur Unterstützung der Auslandsstudien von Studierenden an Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit, Land- und forstwirtschaftlichen berufspädagogischen Akademien sowie an medizinisch-technischen Akademien und an Hebammenakademien, die Studienbeihilfe beziehen, besteht Anspruch auf Beihilfe für ein Auslandsstudium in der Dauer von höchstens insgesamt zwölf Monaten.
@@ -842,24 +833,24 @@ Zuweisung der Förderungsmittel
 (2) Das Vorliegen der Voraussetzungen ist vom zuerkennenden Organ zu beurteilen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40044404","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 61","id":"NOR40088702","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
 Zuerkennung
-§ 61. (1) Ein Leistungsstipendium darf die Höhe des allgemeinen Studienbeitrages nach dem Hochschul-Taxengesetz 1972 für zwei Semester nicht unterschreiten und 1 500 Euro nicht überschreiten.
+§ 61. (1) Ein Leistungsstipendium darf die Höhe des Studienbeitrages gemäß § 91 Abs. 1 des Universitätsgesetzes 2002 für zwei Semester nicht unterschreiten und 1 500 Euro nicht überschreiten.
 (2) Die Zuerkennung der Leistungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Bewerbungen der Studierenden. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (3) Die Zuerkennung der Leistungsstipendien erfolgt durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden. Bei Förderung wissenschaftlicher Arbeiten ist § 66 sinngemäß anzuwenden.
 (4) Die Bewerber sind von der Entscheidung über ihre Bewerbung unverzüglich zu verständigen.
 (5) Die Bildungseinrichtungen haben dem Bundesministerium für Bildung, Wissenschaft und Kultur jährlich einen Bericht über ihre Strategie bei der Leistungsförderung, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Leistungsstipendien zu übermitteln.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40010172","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 62","id":"NOR40088703","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
-4. Abschnitt
-Leistungsstipendien an Akademien
-§ 62. (1) Den Akademien ist pro Studienjahr insgesamt ein Betrag von 2% der im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur, Vollziehungsbereich Bildung (Budgetkapitel 12), im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel für Leistungsstipendien zur Verfügung zu stellen. Dieser Betrag dient
-- 1. zur Anerkennung von hervorragenden Leistungen, die vom Studierenden innerhalb der letzten zwei Semester des Studiums erbracht wurden und
+**4. Abschnitt**
+**Leistungsstipendien an Pädagogischen Hochschulen**
+§ 62. (1) Den Pädagogischen Hochschulen ist pro Studienjahr insgesamt ein Betrag von 2 % der im Bereich des Bundesministeriums für Unterricht, Kunst und Kultur (Budgetkapitel 12) im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel für Leistungsstipendien zur Verfügung zu stellen. Dieser Betrag dient
+- 1. zur Anerkennung von hervorragenden Leistungen, die von Studierenden innerhalb der letzten zwei Semester des Studiums erbracht wurden, und
 - 2. zur Unterstützung von Studierenden ordentlicher Studien bei der Anfertigung wissenschaftlicher oder künstlerischer Arbeiten.
-(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Akademien nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
+(2) Die Budgetmittel sind durch Verordnung auf die einzelnen Hochschulen nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
 (3) Die Zuerkennung der Leistungsstipendien erfolgt durch den Leiter der jeweiligen Anstalt nach Anhörung der an der Anstalt bestehenden Vertretung der Studierenden.
 (4) Ein Leistungsstipendium darf 700 Euro nicht unterschreiten und 1 500 Euro nicht überschreiten.
 (5) Im übrigen sind die §§ 59 bis 61 sinngemäß anzuwenden.
@@ -976,7 +967,7 @@ Studienunterstützungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40074722","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 75","id":"NOR40088704","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -1007,15 +998,19 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (23) Durch § 4 Abs. 1 werden die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004, S 77, in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004, S. 35, und die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004, S. 44, umgesetzt.
 (24) § 50 Abs. 6 ist erstmals für Studierende anzuwenden, die ein Magisterstudium im Studienjahr 2005/06 aufnehmen.
 (25) § 15 Abs. 3 Z 2 ist nicht anzuwenden, wenn unter Beibehaltung der Studienrichtung vom Diplomstudium auf das Bakkalaureatsstudium gewechselt wurde.
+(26) Für Studierende an Akademien für Sozialarbeit sind die §§ 3 Abs. 1 Z 4, 23 Abs. 2 und 3, 46 Abs. 1 Z 2, 53 Abs. 2, 56a und 62 in der bis 31. August 2007 geltenden Fassung weiterhin anzuwenden.
+(27) Studierende, die ein Studium an einer Pädagogischen Akademie vor dem Studienjahr 2007/08 aufgenommen haben, können den günstigen Studienerfolg auch gemäß § 23 in der bis 31. August 2007 geltenden Fassung nachweisen.
+(28) Für Studierende an Pädagogischen Hochschulen, die ein Lehramtsstudium vor dem Studienjahr 2006/07 an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, begonnen haben und dieses ab dem Studienjahr 2007/08 als Bachelorstudium fortführen, verlängert sich die Anspruchsdauer um weitere zwei Semester.
+(29) Bei Studierenden, denen eine Studienbeihilfe für das Sommersemester 2007 und das Wintersemester 2007/08 bewilligt wurde, ist die Studienbeihilfe für das Wintersemester 2007/08 unter Berücksichtigung der ab 1. September 2007 geltenden Bestimmungen um 12% zu erhöhen. Die Studierenden sind über diese Erhöhung zu informieren.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40044655","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 76","id":"NOR40088705","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
 
-Vollziehung
+**Vollziehung**
 § 76. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der Universitäten, der Universitäten der Künste, der Theologischen Lehranstalten und der Fachhochschul-Studiengänge der Bundesminister für Bildung, Wissenschaft und Kultur,
-- 2. hinsichtlich der Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit sowie der diesen vergleichbaren Privatschulen mit eigenem Organisationsstatut, Konservatorien und Land- und forstwirtschaftlichen berufspädagogischen Akademien der Bundesminister für Bildung, Wissenschaft und Kultur und
-- 3. hinsichtlich der medizinisch-technischen Akademien und der Hebammenakademien der Bundesminister für soziale Sicherheit und Generationen.
+- 1. hinsichtlich der Universitäten, der Universitäten der Künste, der Privatuniversitäten, der Theologischen Lehranstalten und der Fachhochschul-Studiengänge der Bundesminister für Wissenschaft und Forschung,
+- 2. hinsichtlich der Pädagogischen Hochschulen, der Akademien für Sozialarbeit und der Konservatorien die Bundesministerin für Unterricht, Kunst und Kultur und
+- 3. hinsichtlich der medizinisch-technischen Akademien und der Hebammenakademien die Bundesministerin für Gesundheit, Familie und Jugend.
 (2) Bei der Erlassung von Verordnungen ist mit Ausnahme der §§ 20 und 21 im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
 
 ## § 77
