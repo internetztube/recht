@@ -355,14 +355,14 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (5) Zur knappschaftlichen Pensionsversicherung gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40027848","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40110948","since":"2007-09-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **3. UNTERABSCHNITT.**
 **Freiwillige Versicherung.**
 **Selbstversicherung in der Krankenversicherung**
 § 16. (1) Personen, die nicht in einer gesetzlichen Krankenversicherung pflichtversichert sind, können sich, solange ihr Wohnsitz im Inland gelegen ist, in der Krankenversicherung auf Antrag selbstversichern.
 (2) Abs. 1 gilt für
-- 1. ordentliche Studierende an einer Lehranstalt im Sinne des § 3 Abs. 1 Z 1 bis 7 des Studienförderungsgesetzes 1992 und Studierende von Fachhochschul-Studiengängen im Sinne des § 3 Abs. 1 Z 9 des Studienförderungsgesetzes 1992, die im Rahmen des für die betreffende Studienart vorgeschriebenen normalen Studienganges inskribiert (zum Studium zugelassen) sind,
+- 1. ordentliche Studierende an einer Lehranstalt oder eines Fachhochschul-Studienganges im Sinne des § 3 Abs. 1 Z 1 bis 7 des Studienförderungsgesetzes 1992, die im Rahmen des für die betreffende Studienart vorgeschriebenen normalen Studienganges inskribiert (zum Studium zugelassen) sind,
 - 2. Personen, die im Hinblick auf das Fehlen der Gleichwertigkeit ihres Reifezeugnisses Lehrveranstaltungen, Hochschulkurse oder Hochschullehrgänge, die der Vorbereitung auf das Hochschulstudium dienen, besuchen,
 - 3. Personen, die zur Studienberechtigungsprüfung im Sinne des Studienberechtigungsgesetzes zugelassen sind oder sich auf Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten und die zwecks Vorbereitung auf diese Prüfungen Kurse bzw. Lehrgänge an Universitäten, Hochschulen, Einrichtungen der Erwachsenenbildung, privaten Werkmeisterschulen mit Öffentlichkeitsrecht, Einrichtungen, die Fachhochschul-Studiengänge durchführen, oder staatlich organisierte Lehrgänge besuchen, sowie
 - 4. Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie in Wien
