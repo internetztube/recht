@@ -475,6 +475,20 @@ Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen 
 - 4. für Sendungen von Schlachtgeflügel, die aus anderen Staaten bezogen werden, eine Bescheinigung vorgelegt wird, die den Bestimmungen der EBVO 2001 entspricht.
 (3) Die Bestätigungen beziehungsweise Bescheinigungen gemäß Abs. 1 sind vom Betriebsinhaber mindestens bis zum Ablauf des folgenden Kalenderjahres aufzubewahren und auf Verlangen der Behörde zur Einsicht vorzulegen.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40087349","since":"2007-09-01"} -->
+
+6. HAUPTSTÜCK
+Besondere Bestimmungen für Legehennenbetriebe
+1. Abschnitt
+Betriebliche Arbeitweise und Hygiene
+Einstallung
+§ 39. (1) Legehennenbetriebe dürfen Tiere nur dann einstallen, wenn
+- 1. zum Zeitpunkt der Einstallung Untersuchungsergebnisse vorliegen, wonach diese Tiere frei von Salmonellen sind und diese Ergebnisse auf Grund folgender Probenahmen erzielt wurden:
+  - a) Probenziehung gemäß § 41 Abs. 2 lit. a und b;
+  - b) die Proben sind im Junghennenaufzuchtbetrieb am ersten Tag, in der achten bis zwölften Woche sowie in der 14. bis 18. Woche durch den Betreuungstierarzt zu entnehmen;
+- 2. die Tiere gemäß § 10 gegen Salmonella enteritidis geimpft sind.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40087350","since":"2007-05-01"} -->
 
