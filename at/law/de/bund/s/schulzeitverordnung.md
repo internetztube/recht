@@ -96,10 +96,9 @@ vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schül
 § 9. Für die Schüler des III. Jahrganges sowie des 2. Semesters des Kollegs beginnen die Hauptferien am 1. Juni. Für die Schüler des IV. Jahrganges beginnt das Schuljahr am 1. Montag im Oktober.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40061155","since":"2006-09-01","amended_by":"BGBl. II Nr. 519/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40061157","since":"2007-09-01","amended_by":"BGBl. II Nr. 519/2004"} -->
 
-Sonderbestimmungen für die höheren land- und
-forstwirtschaftlichen Lehranstalten
+**Sonderbestimmungen für die höheren land- und forstwirtschaftlichen Lehranstalten**
 § 10. (1) Für die höheren land- und forstwirtschaftlichen Lehranstalten gelten hinsichtlich des Schuljahres folgende Sonderbestimmungen:
 - 1. Für die Schüler der II. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen „Garten- und Landschaftsgestaltung“ und „Gartenbau“ zwei Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 2. Für die Schüler der II. Jahrgänge der vierjährigen Sonderformen endet das Unterrichtsjahr vier Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
@@ -107,7 +106,14 @@ forstwirtschaftlichen Lehranstalten
   - a) „Landwirtschaft“, „Landtechnik“ und „Lebensmittel- und Biotechnologie“ vier Wochen,
   - b) „Wein- und Obstbau“ und „Land- und Ernährungswirtschaft“ fünf Wochen sowie
   - c) „Garten- und Landschaftsgestaltung“, „Gartenbau“ und „Forstwirtschaft“ sechs Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
-- 4. Für die Schüler der II. Jahrgänge in den 4jährigen Sonderformen endet das Unterrichtsjahr 4 Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
+- 4. Für die Schüler der IV. Jahrgänge beginnt das Unterrichtsjahr in den Fachrichtungen
+  - a) „Landwirtschaft“ und „Landtechnik“ sechs Wochen sowie
+  - b) „Wein- und Obstbau“ und „Land- und Ernährungswirtschaft“ fünf Wochen
+nach dem im Schulzeitgesetz 1985 geregelten Beginn des Schuljahres.
+- 5. Für die Schüler der IV. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen
+  - a) „Garten- und Landschaftsgestaltung“ und „Gartenbau“ zwei Wochen sowie
+  - b) „Lebensmittel- und Biotechnologie“ vier Wochen
+vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (2) Folgende Tage des Unterrichtsjahres sind schulfrei: Der 23. Dezember und der 7. Jänner.
 
 ## § 10a
