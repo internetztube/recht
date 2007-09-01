@@ -13,15 +13,15 @@ language_status: "official"
 # Beiträge für Schülerheime und ganztägige Schulformen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40021592","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40090823","since":"2007-09-01","amended_by":"BGBl. II Nr. 218/2007"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Diese Verordnung regelt die Beiträge von Schülern, die
 - 1. in vom Bund erhaltenen Schülerheimen (ausgenommen in Schülerheimen, die ausschließlich oder vorwiegend für Schüler an land- und forstwirtschaftlichen Schulen bestimmt sind) und
-- 2. in vom Bund erhaltenen ganztägig geführten öffentlichen allgemeinbildenden Pflichtschulen (einschließlich der Übungsschulen an öffentlichen Pädagogischen Akademien) und allgemeinbildenden höheren Schulen (Unterstufe) zum Betreuungsteil angemeldet sind.
-(2) Zu den Schülerheimen im Sinne des Abs. 1 Z 1 zählen insbesondere Bundeskonvikte, Schülerheime im Rahmen von Höheren Internatsschulen des Bundes, Tagesschulheime und offene Studiersäle (letztere jedoch nur, wenn die Betreuung der Schüler durch Bundeslehrer oder Bundeserzieher erfolgt).
+- 2. in vom Bund erhaltenen ganztägig geführten öffentlichen allgemeinbildenden Pflichtschulen (einschließlich der in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) und allgemeinbildenden höheren Schulen (Unterstufe) zum Betreuungsteil angemeldet sind.
+(2) Zu den Schülerheimen im Sinne des Abs. 1 Z 1 zählen insbesondere Bundeskonvikte, Tagesschulheime und offene Studiersäle (letztere jedoch nur, wenn die Betreuung der Schüler durch Bundeslehrer oder Bundeserzieher erfolgt).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40021593","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
@@ -50,39 +50,35 @@ language_status: "official"
 (6) Für Verpflegungsbeiträge können aus Gründen der Zweckmäßigkeit von Abs. 1 bis 5 abweichende Entrichtungstermine vorgesehen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40021597","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40090824","since":"2007-09-01","amended_by":"BGBl. II Nr. 218/2007"} -->
 
 **2. ABSCHNITT**
 **Betreuungsbeitrag**
 **Höhe des Betreuungsbeitrages**
 § 5. (1) Der Betreuungsbeitrag gemäß § 2 Z 1 beträgt:
-- 1. im Bundesinstitut für Gehörlosenbildung in Wien XIII monatlich 160 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist,
-- 2. im Bundes-Blindenerziehungsinstitut in Wien II monatlich 160 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist,
-- 3. in der Höheren technischen Bundeslehranstalt, Bundeshandelsakademie und Bundeshandelsschule in Wien III monatlich 160 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist, und
-- 4. im Übrigen monatlich 80 Euro.
+- 1. im Bundesinstitut für Gehörlosenbildung in Wien XIII monatlich 176 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist,
+- 2. im Bundes-Blindenerziehungsinstitut in Wien II monatlich 176 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist,
+- 3. in der Höheren technischen Bundeslehranstalt, Bundeshandelsakademie und Bundeshandelsschule in Wien III monatlich 176 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist, und
+- 4. im Übrigen monatlich 88 Euro.
 (2) Im Falle eines Antrages auf Ermäßigung des Betreuungsbeitrages ist der in Abs. 1 Z 1 bis 4 genannte Betreuungsbeitrag gemäß § 6 wie folgt festzusetzen:
-____________________________________________________________________
-bei einem jährlichen Einkommen Betreuungsbeitrag monatlich
-gemäß § 6 Abs. 2 Ermäßigung in
-Euro %
-____________________________________________________________________
-bis 10 202,99 100
-von 10 203 bis 11 478,99 90
-von 11 479 bis 12 626,99 80
-von 12 627 bis 13 646,99 70
-von 13 647 bis 14 539,99 60
-von 14 540 bis 15 346,99 50
-von 15 347 bis 16 069,99 40
-von 16 070 bis 16 707,99 30
-von 16 708 bis 17 260,99 20
-von 17 261 bis 17 728,00 10
+| bei einem jährlichen Einkommen gemäß § 6 Abs. 2 € | Betreuungsbeitrag monatlich Ermäßigung in % |
+| bis 11 222,99 | 100 |
+| von 11 223 bis 12 626,99 | 90 |
+| von 12 627 bis 13 889,99 | 80 |
+| von 13 890 bis 15 011,99 | 70 |
+| von 15 012 bis 15 993,99 | 60 |
+| von 15 994 bis 16 881,99 | 50 |
+| von 16 882 bis 17 676,99 | 40 |
+| von 17 677 bis 18 378,99 | 30 |
+| von 18 379 bis 18 986,99 | 20 |
+| von 18 987 bis 19 500 | 10 |
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40021598","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40090825","since":"2007-09-01","amended_by":"BGBl. II Nr. 218/2007"} -->
 
 **Ermäßigung des Betreuungsbeitrages**
 § 6. (1) Ein Antrag auf Ermäßigung des Betreuungsbeitrages ist bei der Leitung des Schülerheimes oder der ganztägig geführten Schule innerhalb eines Monats nach Aufnahme einzubringen. Sofern eine Anmeldung für einen Weiterbesuch im folgenden Schuljahr nicht erforderlich ist, ist der Antrag auf Ermäßigung vor Beginn dieses Schuljahres zu stellen.
-(2) Über den Antrag auf Ermäßigung des Betreuungsbeitrages hat die Schulbehörde erster Instanz zu entscheiden. Bei der Festlegung des ermäßigten Betreuungsbeitrages gemäß § 5 Abs. 2 gilt als jährliches Einkommen der gemäß § 12 Abs. 9 und 10 unter Bedachtnahme auf § 3 Abs. 2 bis 6 des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, in seiner jeweils geltenden Fassung, als Bemessungsgrundlage festzusetzende Betrag. Sofern die Eltern nicht in Wohngemeinschaft leben und ein Elternteil auf Grund eines Exekutionstitels gegenüber dem Schüler zur Unterhaltsleistung verpflichtet ist, bleibt das Einkommen dieses Elternteiles außer Betracht und erhöht sich die Bemessungsgrundlage um 25 vH des 1 454 Euro übersteigenden Betrages der jährlichen Unterhaltsleistung.
+(2) Über den Antrag auf Ermäßigung des Betreuungsbeitrages hat die Schulbehörde erster Instanz zu entscheiden. Bei der Festlegung des ermäßigten Betreuungsbeitrages gemäß § 5 Abs. 2 gilt als jährliches Einkommen der gemäß § 12 Abs. 9 und 10 unter Bedachtnahme auf § 3 Abs. 2 bis 6 des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, in seiner jeweils geltenden Fassung, als Bemessungsgrundlage festzusetzende Betrag. Sofern die Eltern nicht in Wohngemeinschaft leben und ein Elternteil auf Grund eines Exekutionstitels gegenüber dem Schüler zur Unterhaltsleistung verpflichtet ist, bleibt das Einkommen dieses Elternteiles außer Betracht und erhöht sich die Bemessungsgrundlage um 25 vH des 1 599 Euro übersteigenden Betrages der jährlichen Unterhaltsleistung.
 (3) Bis zur Entscheidung über einen Antrag gemäß Abs. 1 wird die Entrichtung des Betreuungsbeitrages im ersten Schuljahr des Besuches des Schülerheimes oder des Betreuungsteiles gestundet; In den folgenden Schuljahren ist bis zur Entscheidung der Beitrag des vergangenen Schuljahres zu leisten.
 (4) Tritt nach Stellung des Antrages auf Ermäßigung des Betreuungsbeitrages durch den Tod, eine schwere Erkrankung, die Pensionierung oder Arbeitslosigkeit eines leiblichen Elternteiles oder ein gleich schweres, von außen kommend es Ereignis oder durch die Änderung von gemäß § 12 Abs. 9 und 10 des Schülerbeihilfengesetzes 1983 zu berücksichtigenden Sachverhalten eine Minderung des zu berücksichtigenden Einkommens ein, ist ein neuerlicher Antrag auf Ermäßigung zulässig. Im Falle eines Anspruches auf eine weitergehende Ermäßigung des Betreuungsbeitrages ist der geringere Beitrag für die auf den Eintritt des maßgeblichen Ereignisses folgenden Monate festzusetzen.
 
@@ -98,16 +94,16 @@ von 17 261 bis 17 728,00 10
 | 4 Tage | 80vH“ |
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40021599","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
+<!-- {"label":"§ 7a","id":"NOR40090826","since":"2007-09-01","amended_by":"BGBl. II Nr. 218/2007"} -->
 
-2a. ABSCHNITT
-Betreuungs- und Nächtigungsbeitrag
-Höhe des Betreuungs- und Nächtigungsbeitrages
+**2a. ABSCHNITT**
+**Betreuungs- und Nächtigungsbeitrag**
+**Höhe des Betreuungs- und Nächtigungsbeitrages**
 § 7a. (1) Der Betreuungs- und Nächtigungsbeitrag gemäß § 2 Z 2 beträgt:
-- 1. im Bundesinstitut für Gehörlosenbildung in Wien XIII monatlich 882 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist,
-- 2. im Bundes-Blindenerziehungsinstitut in Wien II monatlich 1 080 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist,
-- 3. in der Höheren technischen Bundeslehranstalt, Bundeshandelsakademie und Bundeshandelsschule in Wien III monatlich 455 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist, und
-- 4. im Übrigen monatlich 184 Euro.
+- 1. im Bundesinstitut für Gehörlosenbildung in Wien XIII monatlich 970 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist,
+- 2. im Bundes-Blindenerziehungsinstitut in Wien II monatlich 1 188 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist,
+- 3. in der Höheren technischen Bundeslehranstalt, Bundeshandelsakademie und Bundeshandelsschule in Wien III monatlich 501 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist, und
+- 4. im Übrigen monatlich 202 Euro.
 (2) Der Leiter des Schülerheimes oder der Leiter der Schule kann mit Zustimmung der Schulbehörde erster Instanz im Hinblick auf Besonderheiten bei der Betriebsführung des Schülerheimes einen gegenüber Abs. 1 niedrigeren oder höheren, jedoch höchstens kostendeckenden, Beitrag festsetzen. Bei der Festsetzung eines höheren Beitrages ist weiters auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen.
 
 ## § 7b
