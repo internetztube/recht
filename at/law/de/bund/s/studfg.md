@@ -772,15 +772,15 @@ Studierende haben
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40088701","since":"2007-09-01"} -->
 
-Beihilfe für ein Auslandsstudium an Akademien
-§ 56a. (1) Zur Unterstützung der Auslandsstudien von Studierenden an Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit, Land- und forstwirtschaftlichen berufspädagogischen Akademien sowie an medizinisch-technischen Akademien und an Hebammenakademien, die Studienbeihilfe beziehen, besteht Anspruch auf Beihilfe für ein Auslandsstudium in der Dauer von höchstens insgesamt zwölf Monaten.
+**Beihilfe für ein Auslandsstudium an Pädagogischen Hochschulen und Akademien**
+§ 56a. (1) Zur Unterstützung der Auslandsstudien von Studierenden an Pädagogischen Hochschulen, an medizinisch-technischen Akademien und an Hebammenakademien, die Studienbeihilfe beziehen, besteht Anspruch auf Beihilfe für ein Auslandsstudium in der Dauer von höchstens insgesamt zwölf Monaten.
 (2) Voraussetzung ist
-- 1. die Absolvierung von mindestens zwei Semestern (einem Ausbildungsjahr) an der Akademie,
+- 1. die Absolvierung von mindestens zwei Semestern (einem Ausbildungsjahr) an der Ausbildungseinrichtung,
 - 2. eine Dauer des Auslandsstudiums von mindestens einem Monat und
-- 3. die Durchführung des Auslandsstudiums an einer der Akademie gleichwertigen Einrichtung.
-(3) Der Antrag auf Gewährung der Beihilfe für ein Auslandsstudium hat eine Bestätigung der Leitung der Akademie über die Gleichwertigkeit des geplanten Auslandsstudiums zu enthalten.
-(4) Sofern keine Bestätigung der Leitung der Akademie über die erfolgreiche Absolvierung des Auslandsstudiums vorgelegt wird, ist die bezogene Beihilfe für das Auslandsstudium zurückzuzahlen.
-(5) Im übrigen sind die Bestimmungen der §§ 55 und 56 anzuwenden.
+- 3. die Durchführung des Auslandsstudiums an einer der Ausbildungseinrichtung gleichwertigen Einrichtung.
+(3) Der Antrag auf Gewährung der Beihilfe für ein Auslandsstudium hat eine Bestätigung der Leitung der Ausbildungseinrichtung über die Gleichwertigkeit des geplanten Auslandsstudiums zu enthalten.
+(4) Sofern keine Bestätigung der Leitung über die erfolgreiche Absolvierung des Auslandsstudiums vorgelegt wird, ist die bezogene Beihilfe für das Auslandsstudium zurückzuzahlen.
+(5) Im Übrigen sind die Bestimmungen der §§ 55 und 56 anzuwenden.
 
 ## § 56b
 <!-- {"label":"§ 56b","id":"NOR40010167","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
