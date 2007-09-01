@@ -58,7 +58,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (6) Der Dienstgeber hat für eine geeignete Sicherheits- und Gesundheitsschutzkennzeichnung zu sorgen, wenn Gefahren für Sicherheit oder Gesundheit der Bediensteten nicht durch sonstige technische und organisatorische Maßnahmen vermieden oder ausreichend begrenzt werden können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40048786","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40089103","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Ermittlung und Beurteilung der Gefahren**
 **Festlegung von Maßnahmen**
@@ -79,7 +79,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 - 4. bei Einführung neuer Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren,
 - 5. bei neuen Erkenntnissen im Sinne des § 3 Abs. 2 und
 - 6. auf begründetes Verlangen des Arbeitsinspektorates.
-(6) Bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen sind erforderlichenfalls geeignete Fachleute heranzuziehen. Mit der Ermittlung und Beurteilung der Gefahren können auch die Sicherheitsfachkräfte und Arbeitsmediziner eines arbeitsmedizinischen Zentrums beauftragt werden.
+(6) Bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen sind erforderlichenfalls geeignete Fachleute heranzuziehen. Mit der Ermittlung und Beurteilung der Gefahren können auch die Sicherheitsfachkräfte und Arbeitsmediziner beauftragt werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12117039","since":"1999-06-01"} -->
@@ -159,7 +159,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (9) Die Bestellung von Sicherheitsvertrauenspersonen berührt nicht die Verantwortlichkeit des Dienstgebers für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen. Den Sicherheitsvertrauenspersonen kann diese Verantwortlichkeit nicht rechtswirksam übertragen werden. § 15 gilt auch für Sicherheitsvertrauenspersonen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12117045","since":"1999-06-01"} -->
+<!-- {"label":"§ 11","id":"NOR40089104","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Aufgaben und Beteiligung der Sicherheitsvertrauenspersonen**
 § 11. (1) Die Sicherheitsvertrauenspersonen haben in allen Fragen der Sicherheit und des Gesundheitsschutzes
@@ -173,15 +173,17 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (2) (Verfassungsbestimmung) Die Sicherheitsvertrauenspersonen sind bei Ausübung ihrer in diesem Bundesgesetz geregelten Aufgaben an keine Weisungen gebunden.
 (3) Die Sicherheitsvertrauenspersonen sind berechtigt, in allen Fragen der Sicherheit und des Gesundheitsschutzes beim Dienstgeber die notwendigen Maßnahmen zu verlangen, Vorschläge für die Verbesserung der Arbeitsbedingungen zu erstatten und die Beseitigung von Mängeln zu verlangen.
 (4) Der Dienstgeber ist verpflichtet, die Sicherheitsvertrauenspersonen in allen Angelegenheiten der Sicherheit und des Gesundheitsschutzes anzuhören.
-(5) Die Sicherheitsvertrauenspersonen sind vor der Bestellung und Abberufung von Sicherheitsfachkräften, von arbeitsmedizinischen Zentren sowie von für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständigen Personen zu informieren. Die beabsichtigte Bestellung oder Abberufung ist mit den Sicherheitsvertrauenspersonen zu beraten, außer wenn Personalvertretungsorgane errichtet sind.
+(5) Die Sicherheitsvertrauenspersonen sind zur etwaigen Hinzuziehung externer Präventivdienste im Voraus zu hören und vor der Bestellung und Abberufung von Sicherheitsfachkräften, von Arbeitsmedizinern sowie von für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständigen Personen zu informieren. Die beabsichtigte Bestellung oder Abberufung ist mit den Sicherheitsvertrauenspersonen zu beraten, außer wenn Personalvertretungsorgane errichtet sind.
 (6) Der Dienstgeber ist verpflichtet,
 - 1. den Sicherheitsvertrauenspersonen Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten sowie zu den Aufzeichnungen und Berichten über Arbeitsunfälle zu gewähren,
 - 2. den Sicherheitsvertrauenspersonen folgende Unterlagen zur Verfügung zu stellen:
   - a) die Unterlagen betreffend die Erkenntnisse gemäß § 3 Abs. 2,
   - b) die Ergebnisse von Messungen betreffend gefährliche Arbeitsstoffe und Lärm sowie sonstiger Messungen und Untersuchungen, die mit dem Bedienstetenschutz im Zusammenhang stehen, und
   - c) die Aufzeichnungen betreffend Arbeitsstoffe und Lärm,
-- 3. die Sicherheitsvertrauenspersonen über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen unverzüglich zu informieren und
-- 4. die Sicherheitsvertrauenspersonen über Auflagen, Vorschreibungen und Bewilligungen auf dem Gebiet des Bedienstetenschutzes zu informieren.
+- 3. die Sicherheitsvertrauenspersonen über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen unverzüglich zu informieren,
+- 4. die Sicherheitsvertrauenspersonen über Auflagen, Vorschreibungen, Bewilligungen und behördliche Informationen auf dem Gebiet des Arbeitnehmerschutzes zu informieren und zu den Informationen, die sich aus den Schutzmaßnahmen und Maßnahmen zur Gefahrenverhütung ergeben, im Voraus anzuhören,
+- 5. die Sicherheitsvertrauenspersonen zu den Informationen über die Gefahren für Sicherheit und Gesundheit sowie über Schutzmaßnahmen und Maßnahmen zur Gefahrenverhütung im Allgemeinen und für die einzelnen Arten von Arbeitsplätzen bzw. Aufgabenbereichen im Voraus anzuhören,
+- 6. die Sicherheitsvertrauenspersonen zur Information der Arbeitgeber von betriebsfremden Arbeitnehmern über die in Z 5 genannten Punkte sowie über die für Erste Hilfe, Brandbekämpfung und Evakuierung gesetzten Maßnahmen, im Voraus anzuhören.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12117046","since":"1999-06-01"} -->
@@ -222,11 +224,11 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Die Unterweisung kann auch schriftlich erfolgen. Erforderlichenfalls sind den Bediensteten schriftliche Betriebsanweisungen und sonstige Anweisungen zur Verfügung zu stellen. Diese Anweisungen sind erforderlichenfalls an der Dienststelle auszuhängen. Abs. 4 zweiter und dritter Satz gilt auch für schriftliche Anweisungen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40048790","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40089105","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Pflichten der Bediensteten**
 § 15. (1) Bedienstete haben die zum Schutz des Lebens, der Gesundheit und der Sittlichkeit nach diesem Bundesgesetz und den dazu erlassenen Verordnungen gebotenen Schutzmaßnahmen anzuwenden, und zwar gemäß ihrer Unterweisung und den Anweisungen des Dienstgebers. Sie haben sich so zu verhalten, daß eine Gefährdung soweit wie möglich vermieden wird.
-(2) Bedienstete sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der Vorgesetzten die Arbeitsmittel ordnungsgemäß zu benutzen und die ihnen zur Verfügung gestellte, diesem Bundesgesetz entsprechende persönliche Schutzausrüstung zweckentsprechend zu benutzen.
+(2) Bedienstete sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der Vorgesetzten die Arbeitsmittel ordnungsgemäß zu benutzen und die ihnen zur Verfügung gestellte, diesem Bundesgesetz entsprechende persönliche Schutzausrüstung zweckentsprechend zu benutzen und sie nach Benutzung an dem dafür vorgesehenen Platz zu lagern.
 (3) Bedienstete dürfen Schutzeinrichtungen nicht entfernen, außer Betrieb setzen, willkürlich verändern oder umstellen, soweit dies nicht aus arbeitstechnischen Gründen, insbesondere zur Durchführung von Einstellungs-, Reparatur- oder Wartungsarbeiten, unbedingt notwendig ist. Sie sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der zuständigen Vorgesetzten die Schutzeinrichtungen ordnungsgemäß zu benutzen.
 (4) Bedienstete dürfen sich nicht durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzen, in dem sie sich oder andere Personen gefährden können.
 (5) Bedienstete haben jeden Arbeitsunfall, jedes Ereignis, das beinahe zu einem Unfall geführt hätte, und jede von ihnen festgestellte ernste und unmittelbare Gefahr für Sicherheit oder Gesundheit sowie jeden an den Schutzsystemen festgestellten Defekt unverzüglich den Vorgesetzten oder den sonst dafür zuständigen Personen zu melden.
@@ -329,25 +331,25 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (3) Verkehrswege und sonstige Stellen oder Einrichtungen im Freien, die von den Bediensteten im Rahmen ihrer Tätigkeit benutzt oder betreten werden müssen, sind so zu gestalten und zu erhalten, daß sie je nach ihrem Bestimmungszweck sicher begangen oder befahren werden können und daß in der Nähe beschäftigte Bedienstete nicht gefährdet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12117059","since":"2002-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40089106","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Brandschutz und Explosionsschutz**
 § 25. (1) Der Dienstgeber hat geeignete Vorkehrungen zu treffen, um das Entstehen eines Brandes und im Falle eines Brandes eine Gefährdung des Lebens und der Gesundheit der Bediensteten zu vermeiden.
 (2) Der Dienstgeber hat geeignete Maßnahmen zu treffen, die zur Brandbekämpfung und Evakuierung der Bediensteten erforderlich sind.
 (3) Es müssen ausreichende und geeignete Feuerlöscheinrichtungen und erforderlichenfalls Brandmelder und Alarmanlagen vorhanden sein. Die Feuerlöscheinrichtungen müssen gut sichtbar und dauerhaft gekennzeichnet sein.
-(4) Der Dienstgeber hat erforderlichenfalls Personen zu bestellen, die für die Brandbekämpfung und Evakuierung der Bediensteten zuständig sind. Eine ausreichende Anzahl von Bediensteten muß mit der Handhabung der Feuerlöscheinrichtungen vertraut sein.
+(4) Der Dienstgeber hat Personen zu bestellen, die für die Brandbekämpfung und Evakuierung der Bediensteten zuständig sind. Eine ausreichende Anzahl von Bediensteten muß mit der Handhabung der Feuerlöscheinrichtungen vertraut sein.
 (5) Wenn es wegen der besonderen Verhältnisse für einen wirksamen Schutz der Bediensteten erforderlich ist, hat der Leiter der Zentralstelle die Aufstellung einer besonders ausgebildeten und entsprechend ausgerüsteten Brandschutzgruppe vorzuschreiben.
 (6) Der Dienstgeber hat geeignete Vorkehrungen zu treffen, um Explosionen zu verhindern und die Folgen einer Explosion zu begrenzen.
 (7) Arbeitsstätten müssen erforderlichenfalls mit Blitzschutzanlagen versehen sein.
 (8) Bei Vorkehrungen und Maßnahmen gemäß den Abs. 1 bis 7 sind die Art der Arbeitsvorgänge und Arbeitsverfahren, die Art und Menge der vorhandenen Arbeitsstoffe, die vorhandenen Einrichtungen und Arbeitsmittel, die Lage, Abmessungen und Nutzung der Arbeitsstätte sowie die höchstmögliche Anzahl der anwesenden Personen zu berücksichtigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12117060","since":"1999-06-01"} -->
+<!-- {"label":"§ 26","id":"NOR40089107","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Erste Hilfe**
 § 26. (1) Der Dienstgeber hat geeignete Vorkehrungen zu treffen, damit Bediensteten bei Verletzungen oder plötzlichen Erkrankungen Erste Hilfe geleistet werden kann.
 (2) Es müssen ausreichende und geeignete Mittel und Einrichtungen für die Erste Hilfe samt Anleitungen vorhanden sein. Die Aufbewahrungsstellen der für die Erste Hilfe notwendigen Mittel und Einrichtungen müssen gut erreichbar sein sowie gut sichtbar und dauerhaft gekennzeichnet sein.
-(3) Werden in einer Arbeitsstätte regelmäßig mindestens fünf Bedienstete beschäftigt, sind in ausreichender Anzahl Personen zu bestellen, die für die Erste Hilfe zuständig sind. Diese Personen müssen über eine ausreichende Ausbildung für die Erste Hilfe verfügen. Es ist dafür zu sorgen, daß während der Dienststunden entsprechend der Anzahl der in der Arbeitsstätte regelmäßig gleichzeitig anwesenden Bediensteten für die Erste Hilfe zuständige Personen in ausreichender Anzahl anwesend sind.
+(3) Es sind in ausreichender Anzahl Personen zu bestellen, die für die Erste Hilfe zuständig sind. Diese Personen müssen über eine ausreichende Ausbildung für die Erste Hilfe verfügen. Es ist dafür zu sorgen, daß während der Dienststunden entsprechend der Anzahl der in der Arbeitsstätte regelmäßig gleichzeitig anwesenden Bediensteten für die Erste Hilfe zuständige Personen in ausreichender Anzahl anwesend sind.
 (4) Für die Erste Hilfe müssen Sanitätsräume vorgesehen sein, wenn in einer Arbeitsstätte regelmäßig mehr als 250 Bedienstete beschäftigt werden oder wenn es wegen der besonderen Verhältnisse für eine rasche und wirksame Erste Hilfe erforderlich ist. Sanitätsräume müssen mit den erforderlichen Einrichtungen und Mitteln ausgestattet und leicht zugänglich sein. Sie müssen gut sichtbar und dauerhaft gekennzeichnet sein.
 (5) Bei Vorkehrungen und Maßnahmen gemäß den Abs. 1 bis 4 sind die Art der Arbeitsvorgänge und Arbeitsverfahren, die Art und Menge der vorhandenen Arbeitsstoffe, die vorhandenen Einrichtungen und Arbeitsmittel, das Unfallrisiko, die Lage, Abmessungen und Nutzung der Arbeitsstätte sowie die Anzahl der in der Arbeitsstätte beschäftigten Bediensteten zu berücksichtigen.
 
@@ -935,12 +937,12 @@ zu erbringen.
 - 6. die Tätigkeiten und Bedingungen, bei denen Arbeitskleidung zur Verfügung gestellt werden muß.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40048799","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 73","id":"NOR40089108","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
 **Bestellung von Sicherheitsfachkräften**
-§ 73. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung kann erfüllt werden:
+§ 73. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung ist gemäß folgender Z 1 oder - wenn der Dienstgeber an der betreffenden Dienststelle nicht über entsprechend fachkundiges Personal verfügt - gemäß folgender Z 2 oder 3 zu erfüllen:
 - 1. durch Beschäftigung von Sicherheitsfachkräften im Rahmen eines Dienstverhältnisses (eigene Sicherheitsfachkräfte) oder
 - 2. durch Inanspruchnahme externer Sicherheitsfachkräfte oder
 - 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren des Bundesministers für Wirtschaft und Arbeit enthalten ist.
@@ -994,20 +996,28 @@ Stunden.
 - 9. die Koordination der Tätigkeit mehrerer Sicherheitsfachkräfte.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40010282","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 76","id":"NOR40089109","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Arbeitsmedizinische Betreuung**
 § 76. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen eine arbeitsmedizinische Betreuung einzurichten.
-(2) Die arbeitsmedizinische Betreuung hat durch arbeitsmedizinische Zentren gemäß § 80 ASchG, die in der aktuellen Liste der arbeitsmedizinischen Zentren des Bundesministers für Wirtschaft und Arbeit enthalten sind, zu erfolgen.
+(2) Diese Verpflichtung ist gemäß folgender Z 1 oder - wenn der Dienstgeber an der betreffenden Dienststelle nicht über entsprechend fachkundiges Personal verfügt - gemäß folgender Z 2 oder 3 zu erfüllen:
+- 1. durch Beschäftigung von geeigneten Ärzten im Rahmen eines Dienstverhältnisses (eigene Arbeitsmediziner) oder
+- 2. durch Inanspruchnahme externer Arbeitsmediziner oder
+- 3. durch Inanspruchnahme eines arbeitsmedizinischen Zentrums gemäß § 80 ASchG.
+(3) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt sind und eine vom Bundesminister für Soziales und Konsumentenschutz anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert haben.
+(4) Die Bestimmungen des Ärztegesetzes 1998 bleiben unberührt.
+(5) Der Dienstgeber ist verpflichtet, das für die arbeitsmedizinische Betreuung notwendige Fach- und Hilfspersonal zu beschäftigen.
+(6) Der Dienstgeber ist verpflichtet, für die notwendige Fortbildung des von ihm beschäftigten Fachpersonals während der Dienstzeit zu sorgen.
+(7) Der Dienstgeber ist verpflichtet, die für die arbeitsmedizinische Betreuung notwendigen Räume, Ausstattung und Mittel zur Verfügung zu stellen.
+(8) Bei Inanspruchnahme eines arbeitsmedizinischen Zentrums entfällt die Verpflichtung des Dienstgebers zur Beschäftigung von Fach- und Hilfspersonal und zur Bereitstellung der notwendigen Ausstattung und Mittel. Bei Inanspruchnahme externer Arbeitsmediziner entfällt diese Verpflichtung des Dienstgebers insoweit, als diese Arbeitsmediziner nachweislich das notwendige Fach- und Hilfspersonal und die notwendige Ausstattung und die notwendigen Mittel beistellen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40048801","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 77","id":"NOR40089110","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-**Aufgaben, Information und Beiziehung des arbeitsmedizinischen**
-**Zentrums**
-§ 77. (1) Das arbeitsmedizinische Zentrum hat die Aufgabe, den Dienstgeber, die Bediensteten, die Sicherheitsvertrauenspersonen und das zuständige Personalvertretungsorgan auf dem Gebiet des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung zu beraten und den Dienstgeber bei der Erfüllung seiner Pflichten auf diesen Gebieten zu unterstützen.
-(2) Der Dienstgeber hat dem arbeitsmedizinischen Zentrum alle zur Erfüllung seiner Aufgaben erforderlichen Informationen und Unterlagen zur Verfügung zu stellen, insbesondere betreffend die Sicherheits- und Gesundheitsschutzdokumente, Aufzeichnungen und Berichte über Dienst- und Arbeitsunfälle, die Ergebnisse von Messungen betreffend gefährliche Arbeitsstoffe und Lärm sowie von sonstigen für die Sicherheit und den Gesundheitsschutz maßgebenden Messungen und Untersuchungen. Das arbeitsmedizinische Zentrum ist gesondert zu informieren, wenn Bedienstete aufgenommen oder der betreffenden Dienststelle länger als drei Monate dienstzugeteilt werden oder wenn Bedienstete/Arbeitnehmer auf Grund einer kürzeren Dienstzuteilung oder einer Überlassung gemäß § 9 beschäftigt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
-(3) Der Dienstgeber hat das arbeitsmedizinische Zentrum und erforderlichenfalls weitere geeignete Fachleute hinzuzuziehen:
+**Aufgaben, Information und Beiziehung der Arbeitsmediziner**
+§ 77. (1) Die Arbeitsmediziner haben die Aufgabe, den Dienstgeber, die Bediensteten, die Sicherheitsvertrauenspersonen und das zuständige Personalvertretungsorgan auf dem Gebiet des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung zu beraten und den Dienstgeber bei der Erfüllung seiner Pflichten auf diesen Gebieten zu unterstützen.
+(2) Der Dienstgeber hat den Arbeitsmedizinern alle zur Erfüllung seiner Aufgaben erforderlichen Informationen und Unterlagen zur Verfügung zu stellen, insbesondere betreffend die Sicherheits- und Gesundheitsschutzdokumente, Aufzeichnungen und Berichte über Dienst- und Arbeitsunfälle, die Ergebnisse von Messungen betreffend gefährliche Arbeitsstoffe und Lärm sowie von sonstigen für die Sicherheit und den Gesundheitsschutz maßgebenden Messungen und Untersuchungen. Die Arbeitsmediziner sind gesondert zu informieren, wenn Bedienstete aufgenommen oder der betreffenden Dienststelle länger als drei Monate dienstzugeteilt werden oder wenn Bedienstete/Arbeitnehmer auf Grund einer kürzeren Dienstzuteilung oder einer Überlassung gemäß § 9 beschäftigt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
+(3) Der Dienstgeber hat die Arbeitsmediziner und erforderlichenfalls weitere geeignete Fachleute hinzuzuziehen:
 - 1. in allen Fragen der Erhaltung und Förderung der Gesundheit am Arbeitsplatz und der Verhinderung arbeitsbedingter Erkrankungen,
 - 2. bei der Planung von Arbeitsstätten,
 - 3. bei der Beschaffung oder Änderung von Arbeitsmitteln,
@@ -1019,24 +1029,24 @@ Stunden.
 - 9. bei der Ermittlung und Beurteilung der Gefahren,
 - 10. bei der Festlegung von Maßnahmen zur Gefahrenverhütung und
 - 11. bei der Organisation der Unterweisung und bei der Erstellung von Betriebsanweisungen.
-(4) Der Dienstgeber hat dafür zu sorgen, daß die Arbeitsmediziner des arbeitsmedizinischen Zentrums
+(4) Der Dienstgeber hat dafür zu sorgen, daß die Arbeitsmediziner
 - 1. den Bediensteten, den Sicherheitsvertrauenspersonen und den zuständigen Personalvertretungsorganen auf Verlangen die erforderlichen Auskünfte erteilen, soweit dem nicht die ärztliche Verschwiegenheitspflicht entgegensteht,
 - 2. die Bediensteten und die Sicherheitsvertrauenspersonen beraten und
 - 3. das zuständige Personalvertretungsorgan auf Verlangen beraten.
 (5) Der Dienstgeber hat dafür zu sorgen, daß alle Bediensteten sich auf Wunsch einer regelmäßigen geeigneten Überwachung der Gesundheit je nach den Gefahren für ihre Sicherheit und Gesundheit am Arbeitsplatz durch die Arbeitsmediziner unterziehen können. Die Regelungen über besondere Eignungs- und Folgeuntersuchungen bleiben unberührt.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40048802","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 78","id":"NOR40089111","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-**Tätigkeiten des arbeitsmedizinischen Zentrums**
-§ 78. (1) Die Arbeitsmediziner des arbeitsmedizinischen Zentrums sind mindestens im Ausmaß von 75 vH der für sie gemäß Abs. 2 und 3 ermittelten jährlichen Präventionszeit zu beschäftigen. Zumindest im Ausmaß der restlichen 25 vH der jährlichen Präventionszeit hat der Dienstgeber je nach der in der Dienststelle gegebenen Gefährdungs- und Belastungssituation gemäß § 74 Abs. 3 oder § 77 Abs. 3 beizuziehende sonstige geeignete Fachleute, wie Chemiker, Toxikologen, Ergonomen, insbesondere jedoch Arbeitspsychologen, oder die Präventivfachkräfte zu beschäftigen.
+**Tätigkeiten der Arbeitsmediziner**
+§ 78. (1) Die Arbeitsmediziner sind mindestens im Ausmaß von 75 vH der für sie gemäß Abs. 2 und 3 ermittelten jährlichen Präventionszeit zu beschäftigen. Zumindest im Ausmaß der restlichen 25 vH der jährlichen Präventionszeit hat der Dienstgeber je nach der in der Dienststelle gegebenen Gefährdungs- und Belastungssituation gemäß § 74 Abs. 3 oder § 77 Abs. 3 beizuziehende sonstige geeignete Fachleute, wie Chemiker, Toxikologen, Ergonomen, insbesondere jedoch Arbeitspsychologen, oder die Präventivfachkräfte zu beschäftigen.
 (2) Die Präventionszeit richtet sich nach der Anzahl der in einer Dienststelle (Dienststellenteil) beschäftigten Bediensteten und den darin auftretenden Gefährdungen für die Gesundheit und Sicherheit der Bediensteten (Gefährdungspotential). Teilzeitbeschäftigte Bedienstete sind bei der Berechnung der Anzahl der Bediensteten entsprechend dem Umfang ihrer Beschäftigung anteilsmäßig einzurechnen.
 (3) Die Präventionszeit beträgt pro Bediensteten und Kalenderjahr an Dienststellen (Dienststellenteilen) mit einem
 - 1. hohen Gefährdungspotential 1,0,
 - 2. mittleren Gefährdungspotential 0,6 und
 - 3. geringen Gefährdungspotential 0,3
 Stunden.
-(4) In die Präventionszeit der Arbeitsmediziner des arbeitsmedizinischen Zentrums darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
+(4) In die Präventionszeit der Arbeitsmediziner darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
 - 1. die Beratung und Unterstützung des Dienstgebers in Angelegenheiten gemäß § 77 Abs. 3,
 - 2. die Beratung der Bediensteten, der Sicherheitsvertrauenspersonen und des zuständigen Personalvertretungsorganes in Angelegenheiten des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
@@ -1057,10 +1067,10 @@ Stunden.
 (4) Besteht in der Arbeitsstätte ein Arbeitsschutzausschuss (§ 84) und findet eine Sitzung des Ausschusses während der Beschäftigung sonstiger Fachleute innerhalb der Präventionszeit statt, sind sie der Sitzung beizuziehen und hat die Tagesordnung dieser Sitzung die Behandlung ihrer Berichte vorzusehen. Für diese gilt § 80 Abs. 2 zweiter Satz.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40048804","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 79","id":"NOR40089112","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Gemeinsame Bestimmungen**
-§ 79. (1) Die nachstehenden Bestimmungen gelten für Sicherheitsfachkräfte und Arbeitsmediziner der arbeitsmedizinischen Zentren gleichermaßen. Sicherheitsfachkräfte und Arbeitsmediziner werden im folgenden als Präventivfachkräfte bezeichnet.
+§ 79. (1) Die nachstehenden Bestimmungen gelten für Sicherheitsfachkräfte und Arbeitsmediziner gleichermaßen. Sicherheitsfachkräfte und Arbeitsmediziner werden im folgenden als Präventivfachkräfte bezeichnet.
 (2) Wenn ein Arbeitsschutzausschuß besteht, ist er vor der Bestellung von Präventivfachkräften anzuhören.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
 (4) Die Bestellung von Präventivfachkräften hat jeweils für eine Dienststelle zu erfolgen. Bei zentralen Beschaffungsvorgängen, die durch die Zentralstellen für den Bereich der nachgeordneten Dienststellen durchgeführt werden, sind bei Maßnahmen, die eine Hinzuziehung der Präventivfachkräfte erforderlich machen, Präventivfachkräfte aus dem Kreis der für diese Dienststellen bestellten Präventivfachkräfte heranzuziehen.
@@ -1106,7 +1116,7 @@ Stunden.
 (4) Wenn kein Arbeitsschutzausschuß besteht, hat der Dienstgeber im Falle einer Mitteilung nach Abs. 2 gegenüber dem Arbeitsinspektorat binnen vier Wochen zu den Beanstandungen schriftlich Stellung zu nehmen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40048806","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 84","id":"NOR40089113","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 **Arbeitsschutzausschuss**
 § 84. (1) Der Dienstgeber ist verpflichtet, in Dienststellen, in denen er regelmäßig mindestens 100 Bedienstete beschäftigt, einen Arbeitsschutzausschuss einzurichten. Diese Verpflichtung gilt für Dienststellen mit einem geringen Gefährdungspotential erst ab der regelmäßigen Beschäftigung von mindestens 250 Bediensteten. Die auf auswärtigen Arbeitsstellen beschäftigten Bediensteten sind einzurechnen.
@@ -1115,7 +1125,7 @@ Stunden.
 - 1. Der Dienststellenleiter oder die von ihm beauftragte Person;
 - 2. die für die Einhaltung der Bedienstetenschutzvorschriften in der Dienststelle sonst verantwortlichen Personen;
 - 3. die Sicherheitsfachkraft oder, wenn mehrere Sicherheitsfachkräfte für die Dienststelle bestellt sind, deren Leiter;
-- 4. die Arbeitsmediziner des arbeitsmedizinischen Zentrums;
+- 4. die Arbeitsmediziner;
 - 5. die Sicherheitsvertrauenspersonen;
 - 6. ein vom zuständigen Dienststellenausschuss zu bestellender Vertreter.
 Sind an der Dienststelle mehrere Personalvertretungsorgane eingerichtet, ist der Vertreter nach Z 6 durch jenen Dienststellenausschuss zu bestellen, der bei der letzten Personalvertretungswahl die größte Zahl an Wahlberechtigten aufgewiesen hat.
@@ -1155,14 +1165,10 @@ Sind an der Dienststelle mehrere Personalvertretungsorgane eingerichtet, ist der
 (7) § 84 Abs. 3 letzter Satz ist auf die Nominierung der Vertreter nach Abs. 2 Z 2 und Abs. 3 Z 2 mit der Maßgabe anzuwenden, dass an die Stelle des Begriffes „Dienststellenausschuss“ der Begriff „Zentralausschuss“ tritt. § 84 Abs. 6 und Abs. 7 sowie Abs. 8 erster, dritter und vierter Satz sind anzuwenden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40048808","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 85","id":"NOR40089114","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-**Verordnungen über Präventivdienste**
-§ 85. Die Bundesregierung hat in Durchführung des 7. Abschnittes durch Verordnung näher zu regeln:
-- 1. das notwendige Fach- und Hilfspersonal für Sicherheitsfachkräfte,
-- 2. Feststellung, welche der unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen (Dienststellenteile) ein hohes, mittleres oder geringes Gefährdungspotential aufweisen,
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+**Gefahrenklassenverordnung**
+§ 85. Die Bundesregierung hat durch Verordnung zu regeln, welche der unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen (Dienststellenteile) ein hohes, mittleres oder geringes Gefährdungspotential aufweisen.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12117120","since":"1999-06-01"} -->
@@ -1330,22 +1336,14 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 7. § 73 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 71 Abs. 1 die Arbeitskleidung regelt.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40048819","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 102","id":"NOR40089115","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-**Bestellung von Sicherheitsfachkräften und arbeitsmedizinischen**
-**Zentren sowie Einrichtung der Arbeitsschutzausschüsse**
-§ 102. (1) Für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen (Dienststellenteile) tritt die Verpflichtung zur Bestellung von Sicherheitsfachkräften nach Maßgabe der folgenden Bestimmungen in Kraft:
-- 1. für Dienststellen (Dienststellenteile) mit einem hohen und mittleren Gefährdungspotential mit 1. Jänner 2000,
-- 2. für Dienststellen (Dienststellenteile) mit einem geringen Gefährdungspotential mit 1. Jänner 2001.
-(2) Bedienstete, die vor dem 1. Juni 1999 nachweislich als Sicherheitstechniker in einer Dienststelle des Bundes bestellt wurden und seither ununterbrochen als Sicherheitstechniker tätig waren, oder vor dem 1. Juni 1999 nachweislich mindestens drei Jahre als Sicherheitstechniker in einer Dienststelle des Bundes bestellt waren und einen Lehrgang für Sicherheitstechniker in der Dauer von mindestens zwei Wochen absolviert haben, dürfen ohne den gemäß § 73 Abs. 2 erforderlichen Nachweis der Fachkenntnisse als Sicherheitsfachkraft an Dienststellen des Bundes bestellt werden, wenn folgende Voraussetzungen vorliegen:
+**Bestellung von Sicherheitsfachkräften und Arbeitsmedizinern sowie Einrichtung der Arbeitsschutzausschüsse**
+§ 102. (1) Bedienstete, die vor dem 1. Juni 1999 nachweislich als Sicherheitstechniker in einer Dienststelle des Bundes bestellt wurden und seither ununterbrochen als Sicherheitstechniker tätig waren, oder vor dem 1. Juni 1999 nachweislich mindestens drei Jahre als Sicherheitstechniker in einer Dienststelle des Bundes bestellt waren und einen Lehrgang für Sicherheitstechniker in der Dauer von mindestens zwei Wochen absolviert haben, dürfen ohne den gemäß § 73 Abs. 2 erforderlichen Nachweis der Fachkenntnisse als Sicherheitsfachkraft an Dienststellen des Bundes bestellt werden, wenn folgende Voraussetzungen vorliegen:
 - 1. Im Zeitpunkt der erstmaligen Beschäftigung als Sicherheitstechniker mußten diese Bediensteten zumindest jene Fachkenntnisse besitzen, die jenen entsprachen, die nach den hiefür zu diesem Zeitpunkt geltenden Rechtsvorschriften für die Verleihung der Standesbezeichnung “Ingenieur” Voraussetzung waren.
 - 2. Ferner müssen diese Bediensteten das für ihre Tätigkeit notwendige Wissen auf dem Gebiet der Sicherheitstechnik sowie entsprechende Erfahrungen in Betrieben oder Bundesdienststellen und Kenntnisse über die Bundesbedienstetenschutzvorschriften besitzen.
-(3) Der Dienstgeber kann Bedienstete, die ein Drittel der Fachausbildung als Sicherheitsfachkraft absolviert haben, für einen Zeitraum von höchstens zwei Jahren als Sicherheitsfachkräfte bestellen, wenn sie seit mindestens drei Jahren in einer Dienststelle des Bundes beschäftigt sind.
-(4) Für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen (Dienststellenteile) tritt die Verpflichtung zur Bestellung eines arbeitsmedizinischen Zentrums nach Maßgabe der folgenden Bestimmungen in Kraft:
-- 1. für Dienststellen (Dienststellenteile) mit einem hohen und mittleren Gefährdungspotential mit 1. Juni 1999,
-- 2. für Dienststellen (Dienststellenteile) mit einem geringen Gefährdungspotential mit 1. Jänner 2000.
-(5) Die Verordnung der Bundesregierung über die Zuordnung von Dienststellen und Dienststellenteilen zu Gefahrenklassen (Gefahrenklassenverordnung), BGBl. Nr. 637/1995, gilt als Verordnung zu § 85 Z 2 dieses Bundesgesetzes, mit der Maßgabe, daß anstelle der Worte “höheres Gefährdungspotential” die Worte “hohes Gefährdungspotential” treten.
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+(2) Der Dienstgeber kann Bedienstete, die ein Drittel der Fachausbildung als Sicherheitsfachkraft absolviert haben, für einen Zeitraum von höchstens zwei Jahren als Sicherheitsfachkräfte bestellen, wenn sie seit mindestens drei Jahren in einer Dienststelle des Bundes beschäftigt sind.
+(3) Die Verordnung der Bundesregierung über die Zuordnung von Dienststellen und Dienststellenteilen zu Gefahrenklassen (Gefahrenklassenverordnung), BGBl. Nr. 637/1995, gilt als Verordnung zu § 85 dieses Bundesgesetzes, mit der Maßgabe, daß anstelle der Worte “höheres Gefährdungspotential” die Worte “hohes Gefährdungspotential” treten.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12117137","since":"1999-06-01"} -->
