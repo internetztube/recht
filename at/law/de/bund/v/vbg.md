@@ -451,6 +451,38 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 (2) Durch die Anwendung des § 50a BDG 1979 darf 50% des für die Vollbeschäftigung vorgesehenen Beschäftigungsausmaßes nicht unterschritten werden. Beansprucht der Vertragsbedienstete die Anwendung der §§ 50a oder 50b BDG 1979, tritt diese für die Dauer der Herabsetzung der regelmäßigen Wochendienstzeit nach der betreffenden Gesetzesbestimmung an die Stelle einer allenfalls bestehenden Teilbeschäftigung anderer Art. Die §§ 50a und 50b BDG 1979 sind auf nicht vollbeschäftigte Vertragsbedienstete nur anzuwenden, wenn dadurch ein bestehendes oder für die Zukunft vereinbartes Beschäftigungsausmaß nicht erhöht wird.
 (3) Durch die Abs. 1 und 2 wird die Möglichkeit nicht beschränkt, außerhalb des Anwendungsbereiches der §§ 50a und 50b BDG 1979 dienstvertraglich befristete oder unbefristete Teilbeschäftigung zu vereinbaren.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40089023","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+
+**Sabbatical**
+§ 20a. (1) Mit einem Vertragsbediensteten kann eine Dienstfreistellung in der Dauer von mindestens sechs und höchstens zwölf Monaten gegen anteilige Kürzung der Bezüge innerhalb einer Rahmenzeit von zwei bis fünf vollen Jahren vereinbart werden, wenn
+- 1. keine wichtigen dienstlichen Gründe entgegenstehen und
+- 2. der Vertragsbedienstete seit mindestens fünf Jahren im Bundesdienst steht.
+(2) Beginn und Dauer der Rahmenzeit sowie Beginn und Ende der Freistellung sind schriftlich zwischen Vertragsbediensteten und Personalstelle zu vereinbaren. Die Personalstelle darf eine derartige Vereinbarung nicht eingehen, wenn für die Dauer der Freistellung voraussichtlich eine Vertretung erforderlich sein wird und nicht gewährleistet ist, dass die erforderliche Vertretung entweder durch einen geeigneten vorhandenen Bundesbediensteten oder durch einen ausschließlich zum Zweck dieser Vertretung in ein befristetes vertragliches Dienstverhältnis aufzunehmenden geeigneten Bundesbediensteten wahrgenommen werden können wird.
+(3) Die Freistellung darf im Falle einer zwei- oder dreijährigen Rahmenzeit erst nach Zurücklegung einer einjährigen und im Falle einer vier- oder fünfjährigen Rahmenzeit erst nach Zurücklegung einer zweijährigen Dienstleistungszeit angetreten werden. Sie ist ungeteilt zu verbrauchen. Der Vertragsbedienstete darf während der Freistellung nicht zur Dienstleistung herangezogen werden.
+(4) Während der übrigen Rahmenzeit (Dienstleistungszeit) hat der Vertragsbedienstete entsprechend demjenigen Beschäftigungsausmaß, das für ihn ohne Sabbatical gelten würde, Dienst zu leisten.
+(5) Auf Ansuchen des Vertragsbediensteten kann das Sabbatical beendet werden, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
+(6) Das Sabbatical endet bei
+- 1. Karenzurlaub oder Karenz,
+- 2. gänzlicher Dienstfreistellung oder Außerdienststellung,
+- 3. Präsenz-, Ausbildungs- oder Zivildienst,
+- 4. Suspendierung,
+- 5. unentschuldigter Abwesenheit vom Dienst oder
+- 6. Beschäftigungsverbot nach dem MSchG,
+sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreitet.
+
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR40089024","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+
+**Bezüge während des Sabbaticals**
+§ 20b. (1) Für die Dauer der Rahmenzeit nach § 20a gebührt dem Vertragsbediensteten das Monatsentgelt in dem Ausmaß, das
+- 1. seiner besoldungsrechtlichen Stellung und
+- 2. dem Anteil der Dienstleistungszeit an der gesamten Rahmenzeit entspricht.
+(2) Der Anspruch auf allfällige Nebengebühren, Vergütungen und Abgeltungen besteht während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn kein Sabbatical nach § 20a gewährt worden wäre. Während der Freistellung besteht kein Anspruch auf Nebengebühren, Vergütungen und Abgeltungen abgesehen von einer allfälligen Jubiläumszuwendung.
+(3) Besteht während der Dienstleistungszeit ein unterschiedliches Beschäftigungsausmaß oder ändert sich dieses während der Dienstleistungszeit, ist Abs. 1 mit der Maßgabe anzuwenden, dass das Monatsentgelt während der (restlichen) Dienstleistungszeit bei möglichst gleichmäßiger Aufteilung über die (restliche) Rahmenzeit höchstens in dem Ausmaß gebührt, das dem jeweiligen Beschäftigungsausmaß entspricht. Wird die Freistellung vorzeitig beendet, so sind die Bezüge entsprechend der Dauer der abgelaufenen Rahmenzeit abzurechnen. Gegen eine sich daraus allenfalls ergebende Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden.
+(4) Wird das Sabbatical vorzeitig beendet, sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zur Beendigung tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Bundesforderung ist, sofern möglich, durch Abzug von den Bezügen des Vertragsbediensteten hereinzubringen. Gegen eine solche Bundesforderung kann Verbrauch in gutem Glauben nicht eingewendet werden. Besteht wegen Karenz kein Anspruch auf Bezüge, ist die Bundesforderung auf Antrag bis zum Wiederantritt des Dienstes zu stunden.
+(5) Abs. 4 ist nicht anzuwenden, wenn der Vertragsbedienstete unmittelbar nach Beendigung des vertraglichen Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis aufgenommen wird. In diesem Fall ist das Sabbatical nach den für Beamte geltenden Bestimmungen weiterzuführen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12116815","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
@@ -821,13 +853,13 @@ gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf J
 betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienststelle ist nach Möglichkeit auf Wünsche des Vertragsbediensteten Bedacht zu nehmen, die sich auf die örtliche Lage des Arbeitsplatzes beziehen.
 
 ## § 29e
-<!-- {"label":"§ 29e","id":"NOR40059919","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 29e","id":"NOR40089029","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Karenzurlaub zur Pflege eines behinderten Kindes
+**Karenzurlaub zur Pflege eines behinderten Kindes**
 § 29e. (1) Dem Vertragsbediensteten ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), solange er während dieses Zeitraumes seinen Wohnsitz im Inland hat, längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 (2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
 - 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflege bedarf,
-- 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und Pflege bedarf,
+- 2. während der Dauer der allgemeinen Schulpflicht entweder vom Besuch der Schule befreit ist (§ 15 des Schulpflichtgesetzes 1985) oder ständiger persönlicher Hilfe und Pflege bedarf,
 - 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 40. Lebensjahres dauernd bettlägerig ist oder ständiger persönlicher Hilfe und Pflege bedarf.
 (3) Der Vertragsbedienstete hat den Antrag auf Gewährung des Karenzurlaubes spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
 (4) Der Vertragsbedienstete hat den Wegfall einer der Voraussetzungen für die Karenzierung (Abs. 1 und 2) innerhalb von zwei Wochen zu melden.
@@ -1147,10 +1179,10 @@ sinngemäß anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR12113054","since":"1997-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 37a","id":"NOR40089033","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
-§ 37a. (1) Der Besetzung einer freien Planstelle eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203l und 207m BDG 1979 nach Maßgabe der folgenden Absätze anzuwenden.
+§ 37a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203l und 207 bis 207m BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, daß zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einem Vertragslehrer besetzt werden. Dabei sind Personen nach sinngemäßer Anwendung der Kriterien der §§ 203h bis 203l BDG 1979 heranzuziehen.
 (3) Nach Abs. 2 aufgenommene Vertragslehrer dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur auf Grund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 (4) Bewerben sich um eine ausgeschriebene Planstelle ausschließlich Personen, die die vorgeschriebenen Einreihungsvoraussetzungen nicht aufweisen, dürfen auch solche Personen als Vertragslehrer aufgenommen werden, wenn sie die Erfordernisse des Art. X des Bundesgesetzes BGBl. Nr. 350/1982 erfüllen. Unter mehreren solcher Personen sind zur Aufnahme heranzuziehen:
@@ -1535,14 +1567,16 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 (3) § 13e GehG ist auf Vertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40042900","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 47a","id":"NOR40089036","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung
-§ 47a. (1) Dem Vertragslehrer des Entlohnungsschemas I L, der zumindest zehn Jahre ununterbrochen im Dienst einer inländischen Gebietskörperschaft gestanden ist, kann auf Antrag eine Herabsetzung der Lehrverpflichtung mit Freistellung gewährt werden, wenn kein wichtiger dienstlicher Grund entgegensteht.
-(2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von zwei, drei, vier oder fünf Schuljahren in der Dauer eines Schuljahres gewährt werden. Während der übrigen Rahmenzeit (Dienstleistungszeit) hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf im Fall der zwei-, drei- oder vierjährigen Rahmenzeit erst nach Zurücklegung einer einjährigen und im Fall der fünfjährigen Rahmenzeit erst nach Zurücklegung einer zweijährigen Dienstleistungszeit angetreten werden.
+**Sabbatical**
+§ 47a. Die §§ 20a und 20b sind auf Vertragslehrer des Entlohnungsschemas I L mit folgenden Abweichungen anzuwenden:
+- 1. Die Rahmenzeit und die Freistellung haben grundsätzlich volle Schuljahre zu umfassen. Als Schuljahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
+- 2. Auf die nach Abschnitt V des Gehaltsgesetzes 1956 gebührenden Dienstzulagen und Ergänzungszulagen und auf die Erzieherzulage ist die Aliquotierungsbestimmung des § 20b Abs. 1 nicht anzuwenden.
+- 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 47b
-<!-- {"label":"§ 47b","id":"NOR40042902","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 47b","id":"NOR40161065","since":"2014-03-01","amended_by":"BGBl. I Nr. 8/2014"} -->
 
 § 47b. (1) Dem Vertragslehrer des Entlohnungsschemas I L kann auf Antrag eine Herabsetzung der Lehrverpflichtung mit Freistellung gewährt werden, wenn kein wichtiger dienstlicher Grund entgegensteht.
 (2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von bis zu zehn Schuljahren in der Dauer von bis zu fünf Schuljahren gewährt werden, wobei die Dienstleistungszeit mindestens die Hälfte der Rahmenzeit betragen muss. Sowohl die Dienstleistungszeit als auch die Zeit der Freistellung haben grundsätzlich volle Schuljahre zu umfassen. Endet die Freistellung gemäß Abs. 3 Z 2 während eines Schuljahres, so kann die höchstzulässige Rahmenzeit um den Zeitraum von Beginn des Schuljahres bis zum Ende der Freistellung überschritten werden und die Dienstleistungszeit entsprechend weniger als die Rahmenzeit betragen. Sofern das Dienstverhältnis des Vertragslehrers durch Kündigung wegen der Inanspruchnahme einer vorzeitigen Alterspension während eines Schuljahres endet, muss die Freistellungsphase im letzten Schuljahr nicht das ganze Schuljahr umfassen.
@@ -1552,7 +1586,7 @@ Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung
 Das Dienstverhältnis des Vertragslehrers gilt als mit Ablauf des Monats, in dem die Freistellung endet, gemäß § 84 Abs. 3b Z 1 lit. b gekündigt.
 
 ## § 47c
-<!-- {"label":"§ 47c","id":"NOR40042903","since":"2003-09-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 47c","id":"NOR40246086","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 § 47c. (1) Der Antrag auf Gewährung einer Freistellung nach § 47a oder § 47b hat Angaben über Beginn und Dauer der Rahmenzeit sowie über Beginn und Dauer der Freistellung zu enthalten.
 (2) Die Freistellung ist ungeteilt zu verbrauchen. Der Vertragslehrer darf während ihrer Dauer nicht zur Dienstleistung herangezogen werden.
