@@ -176,7 +176,10 @@ Schrankverbau mit Kühlladen, Kühlschrank, Abwäsche, Espressomaschine, Mixger�
 - 10. 160 vH für die Verwaltung der industriellen Werkstätten im Bereich der Lehramtsausbildung der Fachrichtungen Mode und Bekleidungstechnik.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40039059","since":"2003-01-25","amended_by":"BGBl. II Nr. 24/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40091100","since":"2007-09-28","amended_by":"BGBl. II Nr. 257/2007"} -->
 
-§ 6. (1) Diese Verordnung tritt am 1. September 2001 in Kraft.
-(2) Die Promulgationsklausel sowie § 5 Z 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 24/2003 treten mit 1. Februar 2003 in Kraft.
+§6. (1) Diese Verordnung tritt am 1.September 2001 in Kraft.
+(2) Die Promulgationsklausel sowie §5 Z1 dieser Verordnung in der Fassung der Verordnung BGBl.II Nr.24/2003 treten mit 1.Februar 2003 in Kraft.
+(3) Die nachstehenden Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl.II Nr.257/2007 treten wie folgt in Kraft:
+- 1. Der Titel mit 1.März 2007,
+- 2. §1 Abs.1 sowie §5 mit 1.Oktober 2007.
