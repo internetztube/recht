@@ -350,12 +350,12 @@ ______________________________________________________________
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40093679","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Überstellung
+**Überstellung**
 § 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
 (2) Für die Ermittlung des in der neuen Entlohnungsgruppe gebührenden Monatsentgelts werden die Entlohnungsgruppen wie folgt zusammengefaßt:
 - 1. Entlohnungsgruppen b, c, d, e, p 1 bis p 5, l2b, l3, u1, k 1 bis k 6, v1 bis v5 und h1 bis h5;
 - 2. Entlohnungsgruppen l 2a;
-- 3. Entlohnungsgruppen a, l pa und l 1, Vertragsassistenten an Universitäten und Universitäten der Künste und Vertragsdozenten an Universitäten und Universitäten der Künste.
+- 3. Entlohnungsgruppen a, l ph und l 1, Vertragsassistenten an Universitäten und Universitäten der Künste und Vertragsdozenten an Universitäten und Universitäten der Künste.
 (3) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine gleichwertige oder höhere Entlohnungsgruppe derselben Ziffer des Abs. 2 überstellt, so ändern sich seine Entlohnungsstufe und sein Vorrückungstermin nicht.
 (4) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine höhere Entlohnungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in seiner bisherigen Entlohnungsgruppe maßgebend war, in dem Ausmaß in der neuen Entlohnungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
 ---------------------+-------------------------------+-------------
@@ -373,8 +373,8 @@ Anlage 1 Z 1.12 BDG 1979
 1 3 in den übrigen Fällen 6
 2 3 mit abgeschlossener 2
 Hochschulbildung gemäß
-Anlage 1 Z 1.12 BDG 1979
-2 3 in den übrigen Fällen 4
+2 3 Anlage 1 Z 1.12 BDG 1979 4
+in den übrigen Fällen
 (5) Erfüllt ein Vertragsbediensteter das im Abs. 4 angeführte Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten Entlohnungsgruppen, sind seine Entlohnungsstufe und sein Vorrückungstermin mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
 (6) Wird ein Vertragsbediensteter in eine niedrigere Entlohnungsgruppe überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben hätten, wenn er die Zeit, die für die Vorrückung in der bisherigen Entlohnungsgruppe maßgebend war, als Vertragsbediensteter der niedrigeren Entlohnungsgruppe zurückgelegt hätte.
 (7) Ist ein Vertragsbediensteter in eine höhere Entlohnungsgruppe überstellt worden und wird er nachher in eine niedrigere Entlohnungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Entlohnungsgruppe in der Entlohnungsgruppe geblieben wäre, aus der er in die höhere Entlohnungsgruppe überstellt worden ist.
@@ -1181,14 +1181,14 @@ sinngemäß anzuwenden.
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40089034","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
+**Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
 § 37a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203l und 207 bis 207m BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, daß zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einem Vertragslehrer besetzt werden. Dabei sind Personen nach sinngemäßer Anwendung der Kriterien der §§ 203h bis 203l BDG 1979 heranzuziehen.
 (3) Nach Abs. 2 aufgenommene Vertragslehrer dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur auf Grund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 (4) Bewerben sich um eine ausgeschriebene Planstelle ausschließlich Personen, die die vorgeschriebenen Einreihungsvoraussetzungen nicht aufweisen, dürfen auch solche Personen als Vertragslehrer aufgenommen werden, wenn sie die Erfordernisse des Art. X des Bundesgesetzes BGBl. Nr. 350/1982 erfüllen. Unter mehreren solcher Personen sind zur Aufnahme heranzuziehen:
 - 1. zunächst jene mit einer mindestens zweijährigen erfolgreichen Verwendung als Lehrer,
 - 2. sodann jene, die die höchst- und bestmögliche einschlägige Qualifikation für die vorgesehene Verwendung besitzen.
-(5) Abs. 1 bis 4 ist auf Vertragslehrer im Bereich der Justizanstalten nicht anzuwenden.
+(5) Abs. 1 bis 4 ist auf Vertragslehrer an Pädagogischen Hochschulen und auf Vertragslehrer im Bereich der Justizanstalten nicht anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12116824","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -1249,7 +1249,7 @@ _________________________________________________________________
 in der in der
 Entloh- Entlohnungsgruppe
 nungs- _______________________________________________________
-stufe l pa l 1 l 2a 2 l 2a 1 l 2b 1 l 3
+stufe l ph l 1 l 2a 2 l 2a 1 l 2b 1 l 3
 _______________________________________________________
 Euro
 _________________________________________________________________
@@ -1416,7 +1416,7 @@ Entloh- gegenstände der stunde
 nungs- Lehrverpflich- ___________________
 gruppe tungsgruppe Euro
 ____________________________________________________
-l pa 1996,8
+l ph 1996,8
 ____________________________________________________
 I 1528,8
 II 1447,2
