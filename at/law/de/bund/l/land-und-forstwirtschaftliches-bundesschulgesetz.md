@@ -13,15 +13,12 @@ language_status: "official"
 # Land- und forstwirtschaftliches Bundesschulgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12118748","since":"1989-09-01","amended_by":"BGBl. Nr. 328/1988"} -->
+<!-- {"label":"§ 1","id":"NOR40079545","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-I. HAUPTSTÜCK
-Allgemeine Bestimmungen
-Geltungsbereich
-§ 1. Dieses Bundesgesetz gilt für
-- 1. die höheren land- und forstwirtschaftlichen Lehranstalten,
-- 2. die Akademien für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen, sowie der Berater im land- und forstwirtschaftlichen Beratungswesen,
-- 3. die Schülerheime, die ausschließlich oder vorwiegend für Schüler der unter Z 1 und 2 genannten Schulen bestimmt sind.
+**I. HAUPTSTÜCK**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 1. Dieses Bundesgesetz gilt für die höheren land- und forstwirtschaftlichen Lehranstalten einschließlich der Schülerheime, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12118749","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
@@ -73,27 +70,27 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40019449","since":"2001-09-01","amended_by":"BGBl. Nr. 769/1996"} -->
+<!-- {"label":"§ 6","id":"NOR40079546","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-Schulversuche
+**Schulversuche**
 § 6. (1) Der Bundesminister für Bildung, Wissenschaft und Kultur kann zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen abweichend von den Bestimmungen des II. Hauptstückes Schulversuche an öffentlichen Schulen durchführen. Hiezu zählen auch Schulversuche zur Entwicklung neuer Lehrplaninhalte sowie zur Verbesserung didaktischer und methodischer Arbeitsformen (insbesondere sozialer Arbeitsformen) an einzelnen Schularten.
 (2) Als Grundlage für Schulversuche sind Schulversuchspläne aufzustellen, die das Ziel der einzelnen Schulversuche, die Einzelheiten ihrer Durchführung und ihre Dauer festlegen. Die Schulversuchspläne sind in den Schulen, an denen sie durchgeführt werden, durch Anschlag während eines Monats kundzumachen und anschließend bei den betreffenden Schulleitungen zu hinterlegen; auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren.
 (3) Soweit die Durchführung von Schulversuchen an öffentlichen Schulen Angelegenheiten der Schulerhaltung sowie Dienstrechtsangelegenheiten der Lehrer betrifft, ist vor der Durchführung der Schulversuche das Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herzustellen.
 (4) An Privatschulen mit Öffentlichkeitsrecht bedarf ein vom Schulerhalter beabsichtigter Schulversuch der Bewilligung des Bundesministers für Bildung, Wissenschaft und Kultur. Die Bewilligung ist zu erteilen, wenn die Bestimmungen des Abs. 1 erfüllt werden, ein Schulversuchsplan gemäß Abs. 2 vorliegt und der im Abs. 6 angeführte Hundertsatz nicht überschritten wird. Die Bewilligung umfaßt auch die Genehmigung des Schulversuchsplanes.
-(4a) Vor der Einführung eines Schulversuches an einer höheren Lehranstalt ist der Schulgemeinschaftsausschuss und vor der Einführung eines Studienversuches an den Land- und forstwirtschaftlichen berufspädagogischen Akademien ist die Studienkommission zu hören.
-(5) Die Schulversuche sind vom Bundesministerium für Bildung, Wissenschaft und Kultur zu betreuen, zu kontrollieren und auszuwerten, wobei Einrichtungen von Land- und forstwirtschaftlichen berufspädagogischen Akademien und Instituten herangezogen werden können.
+(4a) Vor der Einführung eines Schulversuches an einer höheren Lehranstalt ist der Schulgemeinschaftsausschuss zu hören.
+(5) Die Schulversuche sind vom Bundesministerium für Bildung, Wissenschaft und Kultur zu betreuen, zu kontrollieren und auszuwerten, wobei das Bundesinstitut für Bildungsfoschung, Innovation und Entwicklung des Bildungswesens gemäß § 20b Abs. 1 Z 3 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, oder die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden können.
 (6) Die Anzahl der Klassen, an denen Schulversuche durchgeführt werden, darf 5 vH, bei Schulversuchen betreffend Lehrpläne 10 vH der Anzahl der Klassen im Bundesgebiet nicht übersteigen.
-(7) An den Land- und forstwirtschaftlichen berufspädagogischen Akademien können zur Vorbereitung der Entwicklung von Hochschulstudien für die Ausbildung der Lehrer an land- und forstwirtschaftlichen Schulen Versuche geführt werden. Die Genehmigung durch den Bundesminister für Bildung, Wissenschaft und Kultur und den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft darf nach Anhörung der Evaluierungs- und Planungskommission nur dann erfolgen, wenn die Bedeckung der finanziellen Auswirkungen gegeben ist, sowie die erforderlichen organisatorischen und inhaltlichen Voraussetzungen vorliegen. Der Versuch bedarf eines Antrages oder der Anhörung der Studienkommission. Wird ein Versuch von mehreren Akademien gemeinsam durchgeführt, so ist die Anhörung aller beteiligten Akademien erforderlich. Die Durchführung eines Versuches an einer Akademie ist an der betreffenden Akademie auf geeignete Weise kundzumachen.
-(8) Für Versuche im Sinne des Abs. 7 ist § 6 Abs. 1 bis 4, 5 und 6 sinngemäß anzuwenden.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40019450","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40079547","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Begriffsbestimmungen**
 § 7. Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - 1. unter öffentlichen Schulen jene Schulen, die vom Bund errichtet und erhalten werden (§ 8 Abs. 1);
 - 2. unter Privatschulen jene Schulen, die nicht vom Bund errichtet und erhalten werden und gemäß dem Land- und forstwirtschaftlichen Privatschulgesetz, BGBl. Nr. 318/1975, zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind;
-- 2a. unter Schülern auch Studierende an den Land- und forstwirtschaftlichen berufspädagogischen Akademien;
+- 2a. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 - 3. unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit oder im Falle des Religionsunterrichtes auf Grund der Bestimmungen des Religionsunterrichtsgesetzes vom Besuch abgemeldet worden sind;
 - 4. unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen gewählt werden kann, und der gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
 - 5. unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben;
@@ -114,12 +111,12 @@ Schulversuche
 (6) Den im § 1 genannten öffentlichen Schulen sind bei Bedarf vom gesetzlichen Schulerhalter Schülerheime anzuschließen; diese gelten hinsichtlich der Errichtung und Erhaltung als Bestandteil der Schule. Mit der Aufnahme in die Schule ist in der Regel die internatsmäßige Unterbringung im Schülerheim verbunden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40019452","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 8a","id":"NOR40079548","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-Führung von alternativen Pflichtgegenständen, Freigegenständen,
-unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung
-des Unterrichtes bei einzelnen Unterrichtsgegenständen in
-Schülergruppen
+**Führung von alternativen Pflichtgegenständen, Freigegenständen,**
+**unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung**
+**des Unterrichtes bei einzelnen Unterrichtsgegenständen in**
+**Schülergruppen**
 § 8a. (1) Der Bundesminister für Bildung, Wissenschaft und Kultur hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft für die öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
 - 1. bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand zu führen ist,
 - 2. bei welcher Mindestzahl von Anmeldungen ein Freigegenstand oder eine unverbindliche Übung zu führen und beim Unterschreiten welcher Mindestzahl von teilnehmenden Schülern ein solcher Unterrichtsgegenstand ab dem Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist,
@@ -128,7 +125,7 @@ Schülergruppen
 Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden.
 (2) Wenn den einzelnen Schulen ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch den Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
 (3) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen, und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
-(4) Die in Abs. 1 genannten Bestimmungen sind hinsichtlich der öffentlichen Land- und forstwirtschaftlichen berufspädagogischen Akademien und Institute nach Maßgabe der zur Verfügung stehenden sachlichen, planstellenmäßigen und finanziellen Ressourcen durch die Studienkommission zu erlassen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 
 ## § 8b
 <!-- {"label":"§ 8b","id":"NOR40067449","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
@@ -137,34 +134,11 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 § 8b. (1) Der Unterricht in Bewegung und Sport ist getrennt nach Geschlechtern zu erteilen; hiebei können Schüler mehrerer Klassen zusammengefasst werden, soweit hiedurch die gemäß § 15 festgelegten Klassenschülerhöchstzahlen nicht überschritten werden.
 (2) Im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung des Bundesministers für Bildung, Wissenschaft und Kultur, die des Einvernehmens mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf, der Unterricht im Pflichtgegenstand Bewegung und Sport auch ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
 
-## § 8c
-<!-- {"label":"§ 8c","id":"NOR40019454","since":"2001-09-01"} -->
-
-Ersatz der Reifeprüfung bzw. der Reife- und Diplomprüfung
-als Aufnahmsvoraussetzung
-§ 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung bzw. der Reife- und Diplomprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese ersetzt durch
-- 1. den Erwerb des Diplomgrades gemäß § 35 AHStG bzw. eines akademischen Grades gemäß § 66 Abs. 1 UniStG,
-- 2. den Erwerb des Akademischen Grades gemäß § 5 des FHStG,
-- 3. den erfolgreichen Abschluß eines anderen Schulbesuches, für den die Reifeprüfung Aufnahmsvoraussetzung ist,
-- 4. den Erwerb eines ausländischen Zeugnisses, wobei die Gleichwertigkeit dann gegeben ist, wenn mit diesem Zeugnis im Ausstellungsland die allgemeine Voraussetzung zu einem Hochschulbesuch oder zu einem Hochschulbesuch der dem beabsichtigten Schulbesuch entsprechenden Richtung ohne zusätzliche Voraussetzung verbunden ist,
-- 5. die erfolgreiche Ablegung einer einschlägigen Studienberechtigungsprüfung.
-(2) Zur Studienberechtigungsprüfung sind Aufnahmsbewerber zuzulassen, die das 22. Lebensjahr vollendet haben und eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende erfolgreiche berufliche oder außerberufliche Vorbildung für die angestrebte Schulart (Fachrichtung) nachweisen. Bewerber, die eine Lehrabschlußprüfung gemäß dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969, oder gemäß dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz, BGBl. Nr. 298/1990, eine mittlere Schule oder eine nach Umfang und Anforderungen gleichwertige inländische Berufsausbildung erfolgreich abgeschlossen und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung eines weiteren Bildungsganges) erreicht haben, sind bereits nach Vollendung des 20. Lebensjahres zuzulassen.
-(3) Die Studienberechtigungsprüfung hat folgende Prüfungsgebiete zu umfassen:
-- 1. einen Aufsatz über ein allgemeines Thema,
-- 2. höchstens drei weitere Fächer, die im Hinblick auf Vorkenntnisse oder Fertigkeiten für die angestrebte Schulart (Form, Fachrichtung) erforderlich sind (Pflichtfächer) und
-- 3. weitere Prüfungsgebiete nach Wahl des Aufnahmsbewerbers aus dem Bereich der angestrebten Schulart (Fachrichtung, Lehramtsausbildung, Studiengang), seiner fachlichen Voraussetzungen oder der angestrebten Schulart (Fachrichtung) entsprechenden beruflichen Tätigkeitsfelder (Wahlfächer).
-Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu betragen.
-(4) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung unter Bedachtnahme auf die Aufgabe der Studienberechtigungsprüfung und die einzelnen Schularten nähere Bestimmungen betreffend den Aufsatz zu erlassen sowie die Pflichtfächer und die Art der Durchführung der Prüfung (schriftlich, mündlich oder praktisch) festzulegen. Hiebei können für die einzelnen Prüfungsfächer Kurse zur Ergänzung des Selbststudiums vorgesehen werden.
-(5) Für die Zulassung und Durchführung der Studienberechtigungsprüfung ist § 42 des Schulunterrichtsgesetzes anzuwenden, soweit in den vorstehenden Absätzen nicht anderes bestimmt wird.
-(6) Die Studienberechtigungsprüfung ist an der Schule abzulegen, die der Aufnahmsbewerber besuchen will. Eine erfolgreich abgelegte Studienberechtigungsprüfung gilt auch für andere Schulen gleicher Art (Fachrichtung).
-(7) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
-
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40019455","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40079549","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **II. HAUPTSTÜCK**
 **Besondere Bestimmungen über die Schulorganisation**
-**TEIL A**
 **Höhere land- und forstwirtschaftliche Lehranstalten**
 **Aufgabe**
 § 9. Die höheren land- und forstwirtschaftlichen Lehranstalten haben die Aufgabe, den Schülern eine höhere allgemeine und fachliche Bildung zu vermitteln, die sie zur Ausübung einer gehobenen Berufstätigkeit auf land- und forstwirtschaftlichem Gebiet befähigt und sie zugleich zur Universitätsreife zu führen. Hiebei ist durch praktischen Unterricht in den entsprechenden Lehreinrichtungen auch eine sichere praktische Fertigkeit zu vermitteln.
@@ -268,91 +242,6 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 (1) Höhere land- und forstwirtschaftliche Lehranstalten können nach Maßgabe des Bedarfes durch Verordnung errichtet werden, wenn die räumlichen, sachlichen und personellen Voraussetzungen sichergestellt sind.
 (2) Ein Bedarf ist anzunehmen, wenn mit einem hohen Grad der Wahrscheinlichkeit für mehrere Jahre mit einer Schülerzahl von 30 je Klasse gerechnet werden kann.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR40019459","since":"2001-09-01"} -->
-
-TEIL B
-Akademien für die Aus-, Weiter- und Fortbildung der Lehrer an
-land- und forstwirtschaftlichen Schulen sowie der Berater im
-land- und forstwirtschaftlichen Beratungswesen
-a) Land- und forstwirtschaftliche berufspädagogische Akademien
-Aufgabe
-§ 21. Die Land- und forstwirtschaftlichen berufspädagogischen Akademien haben die Aufgabe, Personen zu Lehrern für land- und forstwirtschaftliche Schulen heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Lehr- und Erziehungsaufgabe im land- und forstwirtschaftlichen Bereich zu erfüllen; ebenso sollen die Absolventen befähigt werden, im land- und forstwirtschaftlichen Beratungs- und Förderungsdienst zu wirken.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40019460","since":"2001-09-01"} -->
-
-Aufbau
-§ 22. (1) Die Land- und forstwirtschaftlichen berufspädagogischen Akademien umfassen
-- 1. sechssemestrige Diplomstudien,
-- 2. einsemestrige Aufbaustudien für Absolventen der Universität für Bodenkultur und für Absolventen von einschlägigen Fachhochschul-Studiengängen.
-(2) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen, Schul- und Internatspraxis sowie Beratungspraxis.
-(3) Für die Land- und forstwirtschaftlichen berufspädagogischen Akademien sind zur schul- und internatspraktischen sowie zur beratungspraktischen Ausbildung geeignete Schulen, Schülerheime und Institutionen der land- und forstwirtschaftlichen Beratung als Besuchseinrichtungen zu bestimmen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 79/2001)
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR40019461","since":"2001-09-01"} -->
-
-Aufnahmsvoraussetzungen
-§ 24. Voraussetzung für die Aufnahme in Land- und forstwirtschaftliche berufspädagogische Akademien für eine Ausbildung gemäß
-- 1. § 22 Abs. 1 Z 1 ist
-  - a) die erfolgreiche Ablegung der Reifeprüfung bzw. der Reife- und Diplomprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt oder
-  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung an einer berufsbildenden höheren Schule in Verbindung mit dem erfolgreichen Abschluß einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule oder
-  - c) die erfolgreiche Ablegung der Reifeprüfung oder der Reife- und Diplomprüfung einer höheren Schule oder der Berufsreifeprüfung gemäß dem Bundesgesetz über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, und die erfolgreiche Ablegung der Ausbildung zum Meister gemäß Abschnitt 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
-und
-- 2. § 22 Abs. 1 Z 2 ist die Erwerbung des Diplomgrades gemäß § 35 AHStG bzw. eines akademischen Grades gemäß § 66 Abs. 1 UniStG an der Universität für Bodenkultur oder der erfolgreiche Abschluss eines einschlägigen Fachhochschul-Studienganges; die Studienkommission hat durch Verordnung im Hinblick auf die Aufgaben der Land- und forstwirtschaftlichen berufspädagogischen Akademien festzulegen, welche Fachhochschul-Studiengänge einschlägig im Sinne dieser Bestimmung sind.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR40019462","since":"2001-09-01"} -->
-
-Diplomprüfung für das Lehramt und Befähigungsprüfung für den
-land- und forstwirtschaftlichen Beratungs- und Förderungsdienst
-§ 25. Die Ausbildung an Land- und forstwirtschaftlichen berufspädagogischen Akademien schließt mit der Diplomprüfung für das Lehramt und der Befähigungsprüfung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst ab.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR40019463","since":"2001-09-01"} -->
-
-Akademielehrer
-§ 26. (1) Für jede Land- und forstwirtschaftliche berufspädagogische Akademie sind ein Direktor und die erforderliche Zahl an Akademielehrern zu bestellen.
-(2) Bei Bedarf können Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Akademielehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
-(3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12118778","since":"1989-09-01"} -->
-
-Errichtung
-§ 27. § 20 findet sinngemäß auf die Land- und forstwirtschaftlichen berufspädagogischen Akademien Anwendung.
-b) Land- und forstwirtschaftliche berufspädagogische Institute
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR40019464","since":"2001-09-01"} -->
-
-Aufgabe
-§ 28. (1) Die Land- und forstwirtschaftlichen berufspädagogischen Institute dienen:
-- 1. der Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen, wobei auch die Vorbereitung und Abhaltung der Lehr- und Befähigungsprüfungen erfolgen kann,
-- 2. der Fortbildung der Berater im land- und forstwirtschaftlichen Beratungs- und Förderungsdienst,
-- 3. Personen mit abgeschlossener Erstausbildung zur Erlangung zusätzlicher Befähigungen weiterzubilden.
-(2) An den Land- und forstwirtschaftlichen berufspädagogischen Instituten können Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen, die zur Erfüllung besonderer Unterrichtszwecke dienen, abgehalten werden. Solche Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen können auch außerhalb des Standortes des land- und forstwirtschaftlichen berufspädagogischen Institutes und auch während der nach Maßgabe des Schulzeitgesetzes 1985 vorlesungsfreien Zeit veranstaltet werden.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR40019465","since":"2001-09-01"} -->
-
-Aufbau
-§ 29. Die Bildungsaufgaben der Land- und forstwirtschaftlichen berufspädagogischen Institute sind durch Vorlesungen, Seminare, Übungen und Exkursionen zu erfüllen.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR40019466","since":"2001-09-01"} -->
-
-Akademielehrer
-§ 30. (1) Für jedes Land- und forstwirtschaftliche berufspädagogische Institut sind die erforderlichen Akademielehrer und - sofern es nicht in organisatorischer Verbindung mit einer Land- und forstwirtschaftlichen berufspädagogischen Akademie oder einer höheren land- und forstwirtschaftlichen Lehranstalt geführt wird - ein Direktor zu bestellen.
-(2) § 26 Abs. 2 und 3 findet Anwendung.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR12118782","since":"1989-09-01"} -->
-
-Errichtung
-§ 31. § 20 findet sinngemäß auf die Land- und forstwirtschaftlichen berufspädagogischen Institute Anwendung.
-
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR40079550","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
 
@@ -405,13 +294,6 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Bildung, Wissenschaft und Kultur.
 (2) Sachlich zuständige Schulbehörde für die Angelegenheiten der Schulerrichtung, -erhaltung und -auflassung sowie sachlich zuständige Behörde für das Lehrerdienstrecht ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 
-## § 33
-<!-- {"label":"§ 33","id":"NOR40019469","since":"2001-09-01"} -->
-
-Bezeichnung bereits bestehender land- und forstwirtschaftlicher
-Bundeslehranstalten
-§ 33. Die öffentliche Land- und forstwirtschaftliche berufspädagogische Akademie und das öffentliche Land- und forstwirtschaftliche berufspädagogische Institut in Wien-Ober-St. Veit bilden eine Lehranstalt mit der Bezeichnung „Agrarpädagogische Akademie”.
-
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12118787","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
 
@@ -454,15 +336,15 @@ Bundeslehranstalten
 (4) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40019471","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 36","id":"NOR40079552","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-Vollziehung
+**Vollziehung**
 § 36. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 26, § 30, § 31b und § 32 Abs. 2 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 31b und § 32 Abs. 2 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
 - 1a. hinsichtlich § 31a und § 31c Abs. 5, 8 und 11 der gemäß § 32 jeweils sachlich zuständige Bundesminister;
 - 2. hinsichtlich § 6 Abs. 3 und 7, § 8a, § 8b Abs. 2, § 15 zweiter Satz und § 31c Abs. 4 der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 79/2001)
-- 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2, § 20, § 27 und § 31 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
+- 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur und dem Bundesminister für Finanzen;
 - 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung, Wissenschaft und Kultur.
 
