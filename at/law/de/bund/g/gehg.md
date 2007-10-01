@@ -153,18 +153,19 @@ zurückgelegt worden ist;
 M BO 2, M ZO 2, H 2, K 1 oder K 2 über das Erfordernis der erfolgreichen Ablegung der Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reife- und Diplomprüfungszeugnisses bzw. Reifeprüfungszeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
 - 6. bei Beamten, die in die Verwendungsgruppen A 1, A 2, B, L 2b,
-M BO 1, M ZO 1, M BO 2, M ZO 2, H 2, PT 1 bis PT 4, K 1 oder K 2 oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
+M BO 1, M ZO 1, M BO 2, M ZO 2, H 2, PT 1 bis PT 4, K 1 oder
+K 2 oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
   - a) an einer höheren Schule oder
   - b) - solange der Beamte damals noch keine Reife- und Diplomprüfung bzw. Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
 bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Beamte der Verwendungsgruppe L 2a 2 oder L 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist,
-  - c) eines abgeschlossenen Studiums an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe
-L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
-- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten in einer der Verwendungsgruppen A 1, A, L PA, L 1,
+  - c) eines abgeschlossenen Studiums an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
+- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten in einer der Verwendungsgruppen A 1, A, L PH, L 1,
 M BO 1, M ZO 1, H 1, PT 1 oder PT 2 (mit Hochschulbildung) oder für einen Richteramtsanwärter, Richter, Staatsanwalt oder Universitätsassistenten Ernennungserfordernis gewesen ist;
-- 9. die Zeit eines abgeschlossenen Studiums an einer Fachhochschule (Bundesgesetzes über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Beamten in der Verwendungsgruppe A1 Ernennungserfordernis gewesen ist, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums.
+- 9. die Zeit eines abgeschlossenen Studiums an einer Fachhochschule
+(Bundesgesetzes über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Beamten in der Verwendungsgruppe A1 Ernennungserfordernis gewesen ist, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums.
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfasst
 - 1. bei Bakkalaureats- und Magisterstudien, auf die ausschließlich das Universitätsgesetz 2002, BGBl. I Nr. 120/2002, anzuwenden ist, höchstens die Studiendauer, die sich bei Teilung der in den für die betreffenden Bakkalaureats- und Magisterstudien erlassenen Curricula insgesamt vorgesehenen ECTS-Anrechnungspunkte durch 60 ergibt. Sollten Curricula einer inländischen Universität für die Bakkalaureats- und Magisterstudien der entsprechenden Studienrichtung insgesamt eine geringere Anzahl an ECTS-Anrechnungspunkten vorsehen, so sind diese durch 60 zu teilen;
 - 2. bei Diplomstudien gemäß § 54 Abs. 2 des Universitätsgesetzes 2002, die in der Anlage 1 des Universitäts-Studiengesetzes (UniStG), BGBl. I Nr. 48/1997, für die betreffende Studienrichtung vorgesehene Studiendauer;
@@ -181,7 +182,8 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2c) Hat der Beamte nach einem Diplomstudium, auf das weder das Universitätsgesetz 2002, das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
 (2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse lediglich den Abschluß des entsprechenden Diplom- oder Magisterstudiums vorschreiben.
 (2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
-(2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
+(2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann
+zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist, oder
 - 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist, oder
 - 3. bei einer vergleichbaren Einrichtung der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002) zurückgelegt worden sind,
@@ -2168,7 +2170,7 @@ zur Gänze unterbleibt.
 - 2. bei einem Lehrer, der auf Grund der Diensteinteilung an sechs Tagen der Woche Unterricht zu erteilen hat, ein Sechstel
 der Vergütung gemäß Abs. 1 und 2. Unterbleibt der Unterricht während einer gesamten Woche, ist die Vergütung gemäß Abs. 1 und 2 (mit Ausnahme des Abs. 5 Z 6) zur Gänze einzustellen.
 (8) Einem Lehrer, der außerhalb seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten gehinderten Lehrers herangezogen wird, gebührt für jede Vertretungsstunde, die in der jeweiligen Woche über eine Vertretungsstunde hinausgeht, eine Vergütung. Diese Vergütung beträgt
-- 1. 29,9 € für Lehrer der Verwendungsgruppen L 1 und L PA,
+- 1. 29,9 € für Lehrer der Verwendungsgruppen L 1 und L PH,
 - 2. 25,9 € für Lehrer anderer Verwendungsgruppen.
 Für die Lehrer, auf die Abs. 4 anzuwenden ist, beträgt diese Vergütung für die Verwendungsgruppe L 1 26,3 €, für andere Verwendungsgruppen 22,6 €.
 (8a) Für die Vertretung eines Lehrers, der an der Erfüllung seiner Erziehertätigkeit oder Aufsichtsführung gemäß den §§ 10 und 12 Abs. 3 BLVG gehindert ist, gebühren die in Abs. 8 Z 1 und 2 genannten Beträge im Ausmaß von
@@ -2356,14 +2358,14 @@ Abgeltung für die Vorbereitung auf die mündliche Prüfung im
 Rahmen einer Reifeprüfung, Reife- und Diplomprüfung,
 Diplomprüfung und Abschlußprüfung
 § 63b. (1) Für die Vorbereitung von Prüfungskandidaten auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach der Klausurprüfung gebührt
-- 1. Lehrern der Verwendungsgruppen L PA und L 1 eine Abgeltung von 226,8 € und
+- 1. Lehrern der Verwendungsgruppen L PH und L 1 eine Abgeltung von 226,8 € und
 - 2. Lehrern der übrigen Verwendungsgruppen eine Abgeltung von 197,6 €
 für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprüfung für ihn an dieser Klasse vorgesehenen einschlägigen Unterrichtsstunden. Im Fall einer Unterschreitung des Ausmaßes einer Monatswochenstunde gebührt die Abgeltung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
 (2) War in dem für die Zulassung zur Prüfung maßgebenden Jahrgang der betreffende Unterrichtsgegenstand nicht stundenplanmäßig zu unterrichten, ist bei der Anwendung des Abs. 1 von der Zahl der Monatswochenstunden auszugehen, die für diesen Gegenstand stundenplanmäßig in jenem Jahrgang vorgesehen waren, in dem dieser Gegenstand zuletzt unterrichtet worden ist.
 (3) Sind für die gemäß Abs. 1 für eine Klasse vorgesehene Prüfung mehrere Prüfungstermine vorgesehen, gebührt die Abgeltung nach Abs. 1 ausschließlich für einen Prüfungstermin.
 (4) Hatte der Lehrer in einem bestimmten Unterrichtsgegenstand eine Gruppe von Schülern verschiedener Klassen stundenplanmäßig gemeinsam zu unterrichten, zählt diese Gruppe für den Lehrer bei der Anwendung der Abs. 1 bis 3 als eine einzelne Klasse.
 (5) Die Abgeltung nach Abs. 1 erhöht sich
-- 1. für Lehrer der Verwendungsgruppen L PA und L 1 um 29,1 € und
+- 1. für Lehrer der Verwendungsgruppen L PH und L 1 um 29,1 € und
 - 2. für Lehrer der übrigen Verwendungsgruppen um 25,4 €
 für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 
