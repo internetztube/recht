@@ -13,15 +13,15 @@ language_status: "official"
 # Bundeslehrer-Lehrverpflichtungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40010294","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40072844","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz findet auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer) an Schulen, mit Ausnahme der Universitäten und Universitäten der Künste, sowie an Schülerheimen Anwendung.
+**Anwendungsbereich**
+§ 1. (1) Dieses Bundesgesetz findet auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer) an Schulen und Pädagogischen Hochschulen sowie an Schülerheimen Anwendung.
 (2) Die Bestimmungen dieses Bundesgesetzes sind ferner über die im Abs. 1 genannten Bundeslehrer hinaus auf Personen anzuwenden, die an den unter Abs. 1 fallenden Schulen im Unterricht verwendet werden.
 (3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Universitäten - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40089148","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40093827","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Ausmaß der Lehrverpflichtung
 § 2. (1) Das Ausmaß der Lehrverpflichtung der Lehrer (Erzieher) beträgt 20 Wochenstunden. Die Unterrichtsstunden in den einzelnen Unterrichtsgegenständen sind auf die Lehrverpflichtung mit folgenden Werteinheiten je Wochenstunde anzurechnen:
@@ -62,7 +62,7 @@ wobei die Einrechnung nur einem Lehrer gebührt.
 (12) In dem dem Beginn des Studienjahres vorangehenden Kalendermonat obliegt dem Lehrpersonal an den Pädagogischen Hochschulen an der Stelle der Unterrichtsverpflichtung die Wahrnehmung von den in § 18 Abs. 5 des Hochschulgesetzes 2005 vorgesehenen Aufgaben, die Vorbereitung des Studienbetriebes sowie die Betreuung der Studierenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40089149","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40089150","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -168,7 +168,7 @@ sind drei gehaltene Unterrichtsstunden als vier Wochenstunden zu werten. Diese U
 vorgesehen ist, hat der zuständige Bundesminister unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40010296","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40072850","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 § 7. (1) Der zuständige Bundesminister hat für Unterrichtsgegenstände, die
 - 1. vom § 2 nicht erfaßt sind oder
@@ -178,7 +178,7 @@ das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hief
 - 1. im Rahmen schulautonomer Lehrplanbestimmungen oder zusätzlicher Lehrplanbestimmungen der Landesschulräte (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen oder
 - 2. im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelnen Schulen geführt
 werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreffenden Schulen kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
-(3) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn es sich um Unterrichtsgegenstände handelt, die im Rahmen der Studienpläne als nicht verpflichtend zu inskribierende Lehrveranstaltungen an einzelnen Akademien geführt werden. In diesen Fällen sind solche Verordnungen durch Anschlag in der betreffenden Akademie kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Akademie in Kraft.
+(3) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn es sich um Unterrichtsgegenstände handelt, die im Rahmen der Studienpläne als nicht verpflichtend zu inskribierende Lehrveranstaltungen an einzelnen Pädagogischen Hochschulen geführt werden. In diesen Fällen sind solche Verordnungen durch Anschlag in der betreffenden Pädagogischen Hochschule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Pädagogischen Hochschule in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40035079","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -200,7 +200,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40067135","since":"2005-09-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40089151","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist, wird als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule in die Lehrverpflichtung eingerechnet.
