@@ -1211,17 +1211,17 @@ Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40089035","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Entlohnungsgruppen des Entlohnungsschemas I L
-§ 40. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
-(2) Die im § 4a, im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
-der Verwendungsgruppe L PA die Entlohnungsgruppe l pa,
+**Entlohnungsgruppen des Entlohnungsschemas I L**
+§ 40. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l ph, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
+(2) Die im § 4a, im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l ph, l 1, l 2 und l 3. Hiebei entsprechen
+der Verwendungsgruppe L PH die Entlohnungsgruppe l ph,
 der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
 der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
 der Verwendungsgruppe L 2a 1 die Entlohnungsgruppe l 2a 1,
 der Verwendungsgruppe L 2b 1 die Entlohnungsgruppe l 2b 1 und
 der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (3) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2b 1 einzureihen:
-- 1. bei Verwendung als Lehrer an Berufsschulen, für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten sowie für Werken und den praktischen Unterricht an Werkschulheimen: Personen, die die betreffende Lehramtsprüfung noch nicht abgelegt haben, jedoch die Aufnahmeerfordernisse nach § 113 des Schulorganisationsgesetzes einschließlich der vorgeschriebenen Mindestdauer der Berufspraxis nachweisen,
+- 1. bei Verwendung als Lehrer an Berufsschulen, für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten sowie für Werken und den praktischen Unterricht an Werkschulheimen: Personen, die die entsprechende Lehrbefähigung noch nicht erlangt haben, jedoch die Zulassungsvoraussetzungen nach § 51 des Hochschulgesetzes 2005 erfüllen,
 - 2. bei Verwendung als
   - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
   - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder
