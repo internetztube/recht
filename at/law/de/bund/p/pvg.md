@@ -198,7 +198,7 @@ hinsichtlich derer der Dienststellenausschuß Einwendungen oder Gegenvorschläge
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40089075","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Fachausschüsse
+**Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
 - 1. bei den Landespolizeikommanden für die Bediensteten der Landespolizeikommanden sowie der ihnen nachgeordneten Dienststellen (Fachausschuss für die Bediensteten der Landespolizeikommanden), wobei der Fachausschuss für die Bediensteten des Landespolizeikommandos Wien darüber hinaus gegenüber der Bundespolizeidirektion Wien die Vertretung für die Bediensteten des öffentlichen Sicherheitswesens wahrnimmt,
 - 2. bei der Bundespolizeidirektion Wien einer und zwar für die nicht dem Landespolizeikommando Wien oder dessen nachgeordneten Dienststellen angehörenden Bediensteten der Sicherheitsverwaltung gemäß § 13 Abs. 1 Z 1 lit. b (Fachausschuss für die Bediensteten des Verwaltungsdienstes bei der Bundespolizeidirektion Wien),
@@ -209,8 +209,8 @@ Fachausschüsse
   - c) hinsichtlich der im § 13 Abs. 1 Z 2 lit. d genannten Bediensteten hat, sofern nicht gemäß § 4 für den gesamten Zuständigkeitsbereich der nachgeordneten Dienstbehörde ein einziger gemeinsamer Dienststellenausschuss bei dieser nachgeordneten Dienstbehörde gebildet wird, der nach § 13 Abs. 1 Z 2 lit. d eingerichtete Zentralausschuss auch die Aufgaben eines Fachausschusses wahrzunehmen,
 - 5. bei den Landesschulräten je drei, und zwar je einer für
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
-  - b) die Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
-  - c) die Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
+  - b) die Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
+  - c) die Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
 - 6. beim Bundesministerium für Gesundheit, Familie und Jugend für die der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zur dauernden Dienstleistung zugewiesenen Bundesbediensteten und die Bediensteten des Bundesinstitutes für Arzneimittel.
 - 7. beim Bundesministerium für Finanzen fünf, und zwar je einer für die Bediensteten der der Steuer- und Zollkoordination unterstehenden Dienststellen in der
   - a) Region Wien,
