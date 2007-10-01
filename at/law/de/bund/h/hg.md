@@ -228,8 +228,8 @@ zu erstellen.
 - 4. mit Erfahrung in der internationalen Bildungskooperation
 oder eine außerhalb einer Pädagogischen Hochschule tätige Person mit gleichzuhaltender Qualifikation bestellt werden.
 (3) Die Ausschreibung der Funktion des Rektors bzw. der Rektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die einlangenden Bewerbungen sind dem Dienststellenausschuss zu übermitteln; dieser hat das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Dreiervorschlag für die Bestellung zum Rektor bzw. zur Rektorin vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren.
-(4) (Anm.: Tritt mit 1.10.2007 in Kraft)
-(5) (Anm.: Tritt mit 1.10.2007 in Kraft)
+(4) Zwölf Monate vor Ablauf der Funktionsperiode hat der Hochschulrat die Funktion auszuschreiben.
+(5) Kommt bis zum Ablauf der Funktionsperiode die Bestellung eines neuen Organs nicht zustande, hat das bis dahin im Amt gewesene Organ seine Funktion bis zur Bestellung eines neuen Organs vorübergehend weiter auszuüben.
 (6) Der Rektor bzw. die Rektorin steht in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Rektor bzw. zur Rektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
 
 ## § 14
@@ -238,7 +238,7 @@ oder eine außerhalb einer Pädagogischen Hochschule tätige Person mit gleichzu
 **Vizerektoren, Vizerektorinnen**
 § 14. (1) An der Pädagogischen Hochschule ist ein Vizerektor bzw. eine Vizerektorin oder sind unter Bedachtnahme auf die innere Struktur der Pädagogischen Hochschule auch zwei Vizerektoren bzw. Vizerektorinnen zu bestellen. Der oder die Vizerektor(en) bzw. Vizerektorinnen sind Mitglieder des Rektorats und haben den Rektor bzw. die Rektorin im Verhinderungsfall zu vertreten und auf den ihnen vom Hochschulrat zugeordneten Aufgabengebieten zu unterstützen.
 (2) Die Ausschreibung der Funktion des Vizerektors bzw. der Vizerektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die einlangenden Bewerbungen sind dem Dienststellenausschuss zu übermitteln; dieser hat das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Dreiervorschlag für die Bestellung zum Vizerektor bzw. zur Vizerektorin sowie eine diesbezügliche Stellungnahme des Rektors bzw. der Rektorin vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren.
-(3) (Anm.: Tritt mit 1.10.2007 in Kraft.)
+(3) § 13 Abs. 4 und 5 finden Anwendung.
 (4) Die Vizerektoren bzw. die Vizerektorinnen stehen in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Vizerektor bzw. zur Vizerektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
 
 ## § 15
