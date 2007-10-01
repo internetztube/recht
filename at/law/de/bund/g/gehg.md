@@ -3934,6 +3934,21 @@ Bezüglich dieser Nebenleistungen sind mit Wirksamkeit vom 1. September 2001 ent
 nicht anzuwenden.
 (4) Durch die Vergütung für die Führung der Klassenvorstandsgeschäfte gemäß den §§ 61c und 61e Abs. 1 Z 1 und Abs. 2 Z 1 gilt diese Tätigkeit als abgegolten. Die bisher dafür gewährte Belohnung entfällt mit Ende des Schuljahres 2000/01.
 
+## § 116b
+<!-- {"label":"§ 116b","id":"NOR40115390","since":"2007-10-01"} -->
+
+**Lehrer an Akademien**
+§ 116b. (1) Auf Lehrer, die auf Planstellen für leitende Funktionen ernannt sind und deren Leitungsfunktionen gemäß § 84 Abs. 5 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, enden, ist § 113e Abs. 1 mit der Maßgabe anzuwenden, dass an Stelle der Funktionszulage die Dienstzulagen gemäß § 57 Abs. 1 und 9 und gemäß § 58 Abs. 1 Z 9 bis 12 treten. Eine weitere Erhöhung gemäß § 57 Abs. 3 und 4 findet nicht statt. § 59d in der bis 30. September 2007 geltenden Fassung ist nicht anzuwenden. Der Anspruch auf diese Weiterzahlung endet spätestens mit Ablauf des 30. September 2010. Er endet vorzeitig zu dem Zeitpunkt, mit dem eine der folgenden Maßnahmen wirksam wird:
+- 1. Betrauung des Lehrers mit der Funktion eines Institutsleiters (§ 16 des Hochschulgesetzes 2005),
+- 2. Ernennung auf eine Planstelle für leitende Funktionen im Schulwesen (§ 207 Abs. 2 BDG 1979) oder Betrauung mit einer solchen Funktion,
+- 3. Ernennung auf eine Planstelle eines Schul- oder Fachinspektors oder Betrauung mit der Funktion eines Schul- oder Fachinspektors (§ 71),
+- 4. Überstellung in eine andere Besoldungsgruppe und
+- 5. Betrauung des Lehrers mit der Leitung einer Praxisschule gemäß § 22 Abs. 1 des Hochschulgesetzes 2005.
+Die Lehrverpflichtung richtet sich nach der tatsächlichen Verwendung.
+(2) Lehrern, die auf Planstellen für leitende Funktionen ernannt sind und deren Leitungsfunktionen gemäß § 85 Abs. 3 des Hochschulgesetzes 2005, enden, gebühren die Dienstzulagen gemäß § 57 Abs. 1 und 9 und gemäß § 58 Abs. 1 Z 9, 10 und 13 weiter. Eine weitere Erhöhung gemäß § 57 Abs. 3 und 4 findet nicht statt. § 59d in der bis 30. September 2007 geltenden Fassung ist nicht anzuwenden. Abs. 1 vierter bis sechster Satz ist anzuwenden.
+(3) Die am 30. September 2007 einer Pädagogischen Akademie, Berufspädagogischen Akademie, Agrarpädagogischen Akademie oder Religionspädagogischen Akademie, einem Pädagogischen Institut oder Religionspädagogischen Institut zur dauernden Dienstleistung zugewiesenen Bundeslehrer der Verwendungsgruppe L PA (der Entlohnungsgruppe l pa) gelten ab 1. Oktober 2007 als Lehrer der Verwendungsgruppe L PH (der Entlohnungsgruppe l ph).
+(4) Lehrer gemäß Abs. 1 und 2, denen ab 1. Oktober 2007 eine Dienstzulage gemäß § 59 Abs. 2 gebührt, erhalten diese bis zum 30. September 2010 in der Höhe, die sich gemäß Abs. 1 oder 2 ohne die Wirksamkeit einer Maßnahme nach Abs. 1 Z 1 oder 5 ergibt.
+
 ## § 116c
 <!-- {"label":"§ 116c","id":"NOR40072682","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
@@ -6075,16 +6090,15 @@ Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nac
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40089017","since":"2007-10-01"} -->
 
-Anlage 2
-------------
-Nebenleistungen gemäß § 61b Abs. 1 Z 1 des Gehaltsgesetzes 1956
-A. Die Verwaltung der
+**Anlage 2**
+**Nebenleistungen gemäß § 61b Abs. 1 Z 1 des Gehaltsgesetzes 1956**
+- A. Die Verwaltung der
 - 1. Lehrerbücherei,
 - 2. Schülerbücherei,
 - 3. Fachbücherei (soweit sie von der Lehrerbücherei getrennt verwaltet wird und mindestens 1 000 Bände umfaßt),
-- 4. audio-visuellen Unterrichtsbehelfe (ausgenommen an Pädagogischen und Berufspädagogischen Akademien),
+- 4. audio-visuellen Unterrichtsbehelfe (ausgenommen an Pädagogischen Hochschulen),
 - 5. Laboratorien an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen sowie an der Bundesfachschule für Technik.
-B. Die Verwaltung der Lehrmittelsammlung für
+- B. Die Verwaltung der Lehrmittelsammlung für
 - 1. Geographie einschließlich Wirtschaftsgeographie und Geschichte einschließlich Sozialkunde und Staatsbürgerkunde,
 - 2. Physik (Naturlehre) oder Physik und angewandte Physik oder Physik (einschließlich Wetterkunde),
 - 3. Chemie oder Chemie und angewandte Chemie oder Chemie und chemische Technologie,
