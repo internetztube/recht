@@ -24,9 +24,9 @@ Bei einer Expositur mit 1 bis 3 Klassen im Ausmaß von 8 Wochenstunden, mit 4 bi
 § 2. Die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer und Nächtigung ist im Ausmaß von 4,33 Stunden der Lehrverpflichtungsgruppe III für die Woche, in der die jeweilige Schulveranstaltung endet, in die Lehrverpflichtung einzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40059420","since":"2004-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40091573","since":"2007-10-01","amended_by":"BGBl. II Nr. 294/2007"} -->
 
-§ 3. (1) Die Verwaltung folgender organisationsmäßig vorgesehener und tatsächlich bestehender Lehrmittelsammlungen (Kustodiate) sowie folgende von einem Lehrer auftragsgemäß erbrachte Nebenleistungen an den mittleren und höheren Schulen für wirtschaftliche Berufe, an den mittleren und höheren Schulen für Tourismus sowie an den Fachschulen für Sozialberufe, werden, sofern sie nicht bereits durch § 9 Abs. des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer erfasst sind, im nachstehenden Ausmaß in die Lehrverpflichtung eingerechnet:
+§ 3. (1) Die Verwaltung folgender auftragsgemäß erbrachter Nebenleistungen an den mittleren und höheren Schulen für wirtschaftliche Berufe, an den mittleren und höheren Schulen für Tourismus sowie an den Fachschulen für Sozialberufe werden im nachstehenden Ausmaß in die Lehrverpflichtung eingerechnet:
 - 1. Die Leitung der Betriebsküchen,
 in denen lehrplanmäßig
 Betriebsküchenunterricht
@@ -93,7 +93,7 @@ Halbtagspraktikum,
 Lehrverpflichtungsgruppe
 II je Gruppe bei einem
 Ganztagspraktikum.
-(2) Sind an einer Schule jeweils mehrere Lehrer mit der Verwaltung der in Z 2 und 3 genannten Lehrmittelsammlungen (Kustodiate) betraut, so ist die in diesen Ziffern bestimmte Gesamteinrechnung auf diese Lehrer in aliquotem Ausmaß aufzuteilen.
+(2) Sind an einer Schule jeweils mehrere Lehrer mit der Wahrnehmung der in Z 1 bis 3 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamteinrechnung auf diese Lehrer in aliquotem Ausmaß aufzuteilen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40059421","since":"2004-12-01"} -->
@@ -107,14 +107,14 @@ Ganztagspraktikum.
 (3) Für Studienkoordinatoren an Schulen im Sinne des Abs. 1 erhöht sich die Zahl der in Abs. 2 Z 1 bis 4 angeführten Werteinheiten um je eine Werteinheit, wenn diese Schulen als selbstständige Abendschulen geführt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40059422","since":"2004-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR40091574","since":"2007-10-01","amended_by":"BGBl. II Nr. 294/2007"} -->
 
 § 5. (1) Die Tätigkeit der Werkstättenleiter (Bauhofleiter) an technischen Lehranstalten sowie am Werkschulheim Felbertal in Ebenau ist je Schule in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
 - 1. 0,5 Wochenstunden der Lehrverpflichtungsgruppe II je Werkstätte, sofern sich diese innerhalb der Schulliegenschaft(en) befindet,
 - 2. 0,75 Wochenstunden der Lehrverpflichtungsgruppe II je Werkstätte, sofern sich diese außerhalb der Schulliegenschaft(en) befindet, für die Dauer des Einsatzes,
-- 3. 0,5 Wochenstunden der Lehrverpflichtungsgruppe II je Jahrgang (Klasse), für den der Unterricht im Pflichtgegenstand "Werkstätte" durchgeführt wird,
-- 4. an Stelle der in Z 3 vorgesehenen Einrechnung 0,8 Wochenstunden der Lehrverpflichtungsgruppe II je Jahrgang (Klasse), für den (die) im Bauhof (Werkstätten der Bautechnik) der Pflichtgegenstand "Bautechnisches Praktikum" bzw. "Praktische Bauarbeiten" sowie im Bereich der Holzverarbeitung der Pflichtgegenstand "Werkstätte" durchgeführt wird,
-- 5. 0,5 Wochenstunden der Lehrverpflichtungsgruppe II je Jahrgang (Klasse) für den Unterricht im Pflichtgegenstand "Werkstättenlaboratorium", sofern für den betreffenden Jahrgang (die betreffende Klasse) eine Berücksichtigung auf Grund der Z 3 oder 4 nicht erfolgt,
+- 3. 0,5 Wochenstunden der Lehrverpflichtungsgruppe II je Jahrgang (Klasse), für den der Unterricht im Pflichtgegenstand „Werkstätte“ bzw. „Werkstätte und Produktionstechnik“ durchgeführt wird,
+- 4. an Stelle der in Z 3 vorgesehenen Einrechnung 0,8 Wochenstunden der Lehrverpflichtungsgruppe II je Jahrgang (Klasse), für den (die) im Bauhof (Werkstätten der Bautechnik) der Pflichtgegenstand „Bautechnisches Praktikum“ bzw. „Bautechnisches Praktikum und Produktionstechnik“ bzw. „Praktische Bauarbeiten“ sowie im Bereich der Holzverarbeitung der Pflichtgegenstand „Werkstätte“ bzw. „Werkstätte und Produktionstechnik“ durchgeführt wird,
+- 5. 0,5 Wochenstunden der Lehrverpflichtungsgruppe II je Jahrgang (Klasse) für den Unterricht im Pflichtgegenstand „Werkstättenlaboratorium“, sofern für den betreffenden Jahrgang (die betreffende Klasse) eine Berücksichtigung auf Grund der Z 3 oder 4 nicht erfolgt,
 - 6. 1 Wochenstunde der Lehrverpflichtungsgruppe II je Fachrichtung bis einschließlich drei Fachrichtungen, 1,5 Wochenstunden der Lehrverpflichtungsgruppe II für jede die Zahl 3 übersteigende Fachrichtung, sofern in den betreffenden Fachrichtungen ein Unterricht im Sinne der Z 3 bis 5 durchgeführt wird.
 (2) Die Tätigkeit der Werkstättenleiter an gewerblichen Lehranstalten ist je Schule in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
 - 1. für die Werkstätte für industrielle Fertigung 0,5 Wochenstunden der Lehrverpflichtungsgruppe II sowie eine Einrechnung gemäß Abs. 1 Z 3 und 6, wobei als Fachrichtung jeder Ausbildungsgang mit eigenem Lehrplan gilt,
@@ -161,7 +161,7 @@ mehr als 1 000 Schüler je Schulstandort 2 Wochenstunden
 der Lehrverpflichtungsgruppe II. § 6 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40059425","since":"2004-12-01"} -->
+<!-- {"label":"§ 8","id":"NOR40091575","since":"2007-10-01","amended_by":"BGBl. II Nr. 294/2007"} -->
 
 § 8. (1) Die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht an technischen und gewerblichen Lehranstalten zur Erreichung facheinschlägiger Berufsqualifikationen erforderlichen IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz (insbesondere CAD-, CAM-, CAE- oder CAX- Anlagen) ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich jedenfalls
 - 1. die anwendungsnahe Hard- und Softwareunterstützung einschließlich Internetanbindung und Anwenderprogramme,
@@ -170,7 +170,7 @@ der Lehrverpflichtungsgruppe II. § 6 Abs. 3 ist sinngemäß anzuwenden.
 - 4. Mitwirkung am facheinschlägigen Beschaffungswesen,
 - 5. die Führung der Fachbibliothek und
 - 6. die Erstellung eigener und die Evidenthaltung elektronischer Publikationen des Fachgebietes sowie gegebenenfalls
-- 7. je nach Spezifikation der Fachrichtung oder Abteilung CAD/CAM-Anlagen, CAE- oder CAXAnlagen, Anlagen für analoge und digitale Simulation und Schaltungsentwürfe in der Elektronik, Arbeitsplätze für die multimediale Ausbildung von Multimedia-Designern oder -Producern, Arbeitsplätze für die elektronisch unterstützte Arbeitsvorbereitung und an Lehranstalten für Textiltechnik und Mode- und Bekleidungstechnik und für künstlerische Gestaltung Anlagen für elektronisch unterstützte Schnittgradierung und Textilmusterentwurf.
+- 7. je nach Spezifikation der Fachrichtung oder Abteilung CAD/CAM-Anlagen, CAE- oder CAXAnlagen, Anlagen für analoge und digitale Simulation und Schaltungsentwürfe in der Elektronik, Arbeitsplätze für die multimediale Ausbildung von Multimedia-Designern oder -Producern, Arbeitsplätze für die elektronisch unterstützte Arbeitsvorbereitung und an Lehranstalten für Textiltechnik und Mode- und Bekleidungstechnik und für künstlerische Gestaltung sowie Anlagen für elektronisch unterstützte Schnittgradierung und Textilmusterentwurf.
 (2) Das Ausmaß der Einrechnung in die Lehrverpflichtung beträgt bis 10 IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz 2 Wochenstunden der Lehrverpflichtungsgruppe II, von 11 bis 15 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz 3 Wochenstunden der Lehrverpflichtungsgruppe II und für jede weitere begonnene Einheit von 5 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz je eine weitere Wochenstunde, höchstens jedoch 10 Wochenstunden der Lehrverpflichtungsgruppe II.
 (3) Für die Bemessung der Anzahl der IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz ist § 6 Abs. 3 letzter Satz sinngemäß anzuwenden.
 (4) Gebührt eine Einrechnung gemäß Abs. 1 und 2, so sind die von diesen Absätzen erfassten ITArbeitsplätze bei der Bemessung der Einrechnung nach § 6 nicht neuerlich zu berücksichtigen.
@@ -186,53 +186,64 @@ der Lehrverpflichtungsgruppe II. § 6 Abs. 3 ist sinngemäß anzuwenden.
 § 10. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamteinrechnung gemäß den §§ 6 bis 8 nur einmal erfolgen, wobei im Falle der §§ 6 und 7 die Schüler der betreffenden Schulen zusammenzuzählen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40059428","since":"2004-12-01"} -->
+<!-- {"label":"§ 11","id":"NOR40091576","since":"2007-10-01"} -->
 
-§ 11. (1) Die pädagogisch-fachliche Betreuung von IT-Arbeitsplätzen an Pädagogischen Akademien und an Berufspädagogischen Akademien ist in dem unten angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
+§ 11. (1) Die pädagogisch-fachliche Betreuung von IT-Arbeitsplätzen an den öffentlichen Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 8 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, ist in dem unten angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
 - 1. die anwendungsnahe Hard- und Softwareunterstützung einschließlich Internetanbindung und Anwenderprogramme,
 - 2. unterrichtsorganisatorische Arbeiten,
-- 3. die Betreuung der Lehrer und der Studierenden im IT-Betrieb der Akademie,
-- 4. Mitwirkung am facheinschlägigen Beschaffungswesen,
+- 3. die Betreuung der Lehrer und der Studierenden im IT-Betrieb der Pädagogischen Hochschule,
+- 4. die Mitwirkung am facheinschlägigen Beschaffungswesen,
 - 5. die Führung der Fachbibliothek und
 - 6. die Erstellung eigener und die Evidenthaltung elektronischer Publikationen des Fachgebietes.
 (2) Das Ausmaß der Einrechnung in die Lehrverpflichtung beträgt für
-10 bis 30 IT-Arbeitsplätze 4 Wochenstunden,
-31 bis 60 IT-Arbeitsplätze 5 Wochenstunden,
-61 bis 90 IT-Arbeitsplätze 6 Wochenstunden,
-91 bis 120 IT-Arbeitsplätze 7 Wochenstunden
-der Lehrverpflichtungsgruppe II und für jede weitere begonnene Einheit von 30 IT-Arbeitsplätzen je eine weitere Wochenstunde der Lehrverpflichtungsgruppe II. Diese Einrechnung gebührt jedoch nur in folgendem Höchstausmaß:
-Bis zu 150 Studierenden je Standort 2 Wochenstunden,
-von 151 bis 500 Studierenden je Standort 4 Wochenstunden,
-von 501 bis 900 Studierenden je Standort 6 Wochenstunden,
-von 901 bis 1 300 Studierenden je Standort 8 Wochenstunden,
-von 1 301 bis 1 700 Studierenden je Standort 10 Wochenstunden,
-von 1 701 bis 2 100 Studierenden je Standort 12 Wochenstunden,
-von 2 100 bis 3 000 Studierenden je Standort 14 Wochenstunden,
-mehr als 3 000 Studierende je Standort 16 Wochenstunden
+10 bis 30 IT-Arbeitsplätze ..................... 4 Wochenstunden,
+31 bis 60 IT-Arbeitsplätze ..................... 5 Wochenstunden,
+61 bis 90 IT-Arbeitsplätze ..................... 6 Wochenstunden,
+91 bis 120 IT-Arbeitsplätze .................... 7 Wochenstunden
+der Lehrverpflichtungsgruppe II und für jede weitere begonnene
+Einheit von 30 IT-Arbeitsplätzen je eine weitere Wochenstunde der
+Lehrverpflichtungsgruppe II. Diese Einrechnung gebührt jedoch nur in
+folgendem Höchstausmaß:
+Bis zu 150 Studierenden je Pädagogische
+Hochschule ..................................... 2 Wochenstunden,
+von 151 bis 500 Studierenden je Pädagogische
+Hochschule ..................................... 4 Wochenstunden,
+von 501 bis 900 Studierenden je Pädagogische
+Hochschule ..................................... 6 Wochenstunden,
+von 901 bis 1 300 Studierenden je Pädagogische
+Hochschule ..................................... 8 Wochenstunden,
+von 1 301 bis 1 700 Studierenden je
+Pädagogische Hochschule ........................ 10 Wochenstunden,
+von 1 701 bis 2 100 Studierenden je
+Pädagogische Hochschule ........................ 12 Wochenstunden,
+von 2 100 bis 3 000 Studierenden je
+Pädagogische Hochschule ........................ 14 Wochenstunden,
+mehr als 3 000 Studierende je Pädagogische
+Hochschule ....................................... 16 Wochenstunden
 der Lehrverpflichtungsgruppe II.
-(3) Unter IT-Arbeitsplätzen im vorstehenden Sinn sind sowohl nicht vernetzte als auch vernetzte inventarisierte IT-Arbeitsplätze (einschließlich Intranet) zu verstehen, die für den Unterricht notwendig sind. Die Anzahl der IT-Arbeitsplätze sowie die Anzahl der Studierenden bemisst sich für das jeweilige Studienjahr auf Grund des Stichtags der österreichischen Schulstatistik.
-(4) Werden dieselben IT-Arbeitsplätze von mehreren Pädagogischen Akademien bzw. Berufspädagogischen Akademien benutzt, so darf die Gesamteinrechnung gemäß § 1 nur einmal erfolgen, wobei die Studierenden der betreffenden Pädagogischen Akademien bzw. Berufspädagogischen Akademien zusammenzuzählen sind.
+(3) Unter IT-Arbeitsplätzen im vorstehenden Sinn sind sowohl nicht vernetzte als auch vernetzte inventarisierte IT-Arbeitsplätze (einschließlich Intranet) zu verstehen, die für den Unterricht notwendig sind. Die Anzahl der IT-Arbeitsplätze sowie die Anzahl der Studierenden bemessen sich für das jeweilige Studienjahr auf Grund des Stichtags der Gesamtevidenz der Studierenden an der Pädagogischen Hochschule.
+(4) Werden dieselben IT-Arbeitsplätze von mehreren Pädagogischen Hochschulen benutzt, so darf die Gesamteinrechnung gemäß § 11 nur einmal erfolgen, wobei die Studierenden der betreffenden Pädagogischen Hochschulen zusammenzuzählen sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40059429","since":"2004-12-01"} -->
+<!-- {"label":"§ 12","id":"NOR40091577","since":"2007-10-01"} -->
 
-§ 12. (1) Die pädagogisch-fachliche Betreuung der für den Unterricht auf Grundlage der Studienpläne zur Erreichung facheinschlägiger Berufsqualifikationen erforderlichen IT-Arbeitsplätze an Pädagogischen Akademien und an Berufspädagogischen Akademien mit hochwertigem und umfassendem Softwareeinsatz (insbesondere CAD, CAM-, CAE- oder CAX- Anlagen) ist in dem nachfolgend angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich jedenfalls
+§ 12. (1) Die pädagogisch-fachliche Betreuung der für den Unterricht auf der Grundlage der Curricula zur Erreichung facheinschlägiger Berufsqualifikationen erforderlichen IT-Arbeitsplätze an den öffentlichen Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 8 des Hochschulgesetzes 2005 mit hochwertigem und umfassendem Softwareeinsatz (insbesondere CAD, CAM-, CAE- oder CAX-Anlagen) ist in dem nachfolgend angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich jedenfalls
 - 1. die anwendungsnahe Hard- und Softwareunterstützung einschließlich Internetanbindung und Anwenderprogramme,
 - 2. unterrichtsorganisatorische Arbeiten,
-- 3. die Betreuung der Lehrer und der Studierenden im IT-Betrieb der Akademie,
-- 4. Mitwirkung am facheinschlägigen Beschaffungswesen,
-- 5. die Führung der Fachbibliothek und
+- 3. die Betreuung der Lehrer und der Studierenden im IT-Betrieb der Pädagogischen Hochschule,
+- 4. die Mitwirkung am facheinschlägigen Beschaffungswesen,
+- 5. die Führung der Fachbibliothek,
 - 6. die Erstellung eigener und die Evidenthaltung elektronischer Publikationen des Fachgebietes sowie gegebenenfalls
-- 7. je nach Spezifikation der Abteilung CAD/CAM-Anlagen, CAE- oder CAX- Anlagen, Anlagen für analoge und digitale Simulation und Schaltungsentwürfe in der Elektronik, Arbeitsplätze für die multimediale Ausbildung von Multimedia-Designern oder - Producern, Arbeitsplätze für die elektronisch unterstützte Arbeitsvorbereitung und für künstlerische Gestaltung Anlagen für elektronisch unterstützte Schnittgradierung und Textilmusterentwurf.
+- 7. je nach Spezifikation der Abteilung CAD/CAM-Anlagen, CAE- oder CAX-Anlagen, Anlagen für analoge und digitale Simulation und Schaltungsentwürfe in der Elektronik, Arbeitsplätze für die multimediale Ausbildung von Multimedia-Designern oder -Producern, Arbeitsplätze für die elektronisch unterstützte Arbeitsvorbereitung und für künstlerische Gestaltung sowie Anlagen für elektronisch unterstützte Schnittgradierung und Textilmusterentwurf.
 (2) Das Ausmaß der Einrechnung in die Lehrverpflichtung beträgt bis 10 IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz 2 Wochenstunden der Lehrverpflichtungsgruppe II, von 11 bis 15 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz 3 Wochenstunden der Lehrverpflichtungsgruppe II und für jede weitere begonnene Einheit von 5 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz je eine weitere Wochenstunde, höchstens jedoch 10 Wochenstunden der Lehrverpflichtungsgruppe II.
-(3) Unter IT-Arbeitsplätzen im vorstehenden Sinn sind sowohl nicht vernetzte als auch vernetzte inventarisierte IT-Arbeitsplätze (einschließlich Intranet) zu verstehen, die für den Unterricht notwendig sind. Die Anzahl dieser IT-Arbeitsplätze bemisst sich für das jeweilige Studienjahr auf Grund des Stichtags der österreichischen Schulstatistik.
-(4) Werden dieselben IT-Arbeitsplätze von mehreren Pädagogischen Akademien bzw. Berufspädagogischen Akademien benutzt, so darf die Gesamteinrechnung gemäß § 12 nur einmal erfolgen, wobei die Studierenden der betreffenden Pädagogischen Akademien bzw. Berufspädagogischen Akademien zusammenzuzählen sind. Erfolgt eine Einrechnung auf Grund des § 12, so ist für diese IT-Arbeitsplätze § 11 nicht anzuwenden.
+(3) Unter IT-Arbeitsplätzen im vorstehenden Sinn sind sowohl nicht vernetzte als auch vernetzte inventarisierte IT-Arbeitsplätze (einschließlich Intranet) zu verstehen, die für den Unterricht notwendig sind. Die Anzahl dieser IT-Arbeitsplätze bemisst sich für das jeweilige Studienjahr auf Grund des Stichtags der Gesamtevidenz der Studierenden an der Pädagogischen Hochschule.
+(4) Werden dieselben IT-Arbeitsplätze von mehreren Pädagogischen Hochschulen benutzt, so darf die Gesamteinrechnung gemäß § 12 nur einmal erfolgen, wobei die Studierenden der betreffenden Pädagogischen Hochschulen zusammenzuzählen sind. Erfolgt eine Einrechnung auf Grund des § 12, so ist für diese IT-Arbeitsplätze § 11 nicht anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40059430","since":"2004-12-01"} -->
+<!-- {"label":"§ 13","id":"NOR40091578","since":"2007-10-01"} -->
 
-§ 13. Die nachstehende durch § 9 Abs. 2 des Bundeslehrer-Lehrverpflichtungsgesetzes nicht erfasste Nebenleistung an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten ist, soweit sie von Lehrern der Verwendungsgruppen L 1 und L 2 erbracht wird, im nachstehenden Ausmaß in die Lehrverpflichtung einzurechnen:
-2 Wochenstunden der Lehrverpflichtungsgruppe II je Schule die Leitung der Betriebsküchen, in denen Betriebsküchenunterricht erteilt wird.
+§ 13. Die nachstehende durch § 9 Abs. 3 des Bundeslehrer-Lehrverpflichtungsgesetzes nicht erfasste Nebenleistung an den öffentlichen Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 8 des Hochschulgesetzes 2005 ist, soweit sie von Lehrern der Verwendungsgruppen L 1 und L 2 erbracht wird, im nachstehenden Ausmaß in die Lehrverpflichtung einzurechnen:
+2 Wochenstunden der Lehrverpflichtungsgruppe II je Pädagogische Hochschule die Leitung der Betriebsküchen, in denen Betriebsküchenunterricht erteilt wird.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40059431","since":"2004-12-01"} -->
