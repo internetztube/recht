@@ -348,7 +348,7 @@ ______________________________________________________________
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40093678","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 15","id":"NOR40093679","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Überstellung
 § 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
@@ -1179,7 +1179,7 @@ sinngemäß anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40089033","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 37a","id":"NOR40089034","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 § 37a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203l und 207 bis 207m BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
@@ -1209,7 +1209,7 @@ Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 (3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40072735","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 40","id":"NOR40089035","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
@@ -1240,7 +1240,7 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40085777","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 41","id":"NOR40085778","since":"2007-10-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1398,14 +1398,14 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (4) Stehen mehrere Vertragslehrer des Entlohnungsschemas II L gleichzeitig zur Einreihung in das Entlohnungsschema I L heran und können nicht alle verwendet werden, so sind zunächst jene in das Entlohnungsschema I L einzureihen, die die längere Verwendungsdauer als Lehrer aufweisen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40034675","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 43","id":"NOR40072740","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Entlohnungsgruppen des Entlohnungsschemas II L
-§ 43. (1) Das Entlohnungsschema II L umfasst die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
+**Entlohnungsgruppen des Entlohnungsschemas II L**
+§ 43. (1) Das Entlohnungsschema II L umfasst die Entlohnungsgruppen l ph, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
 (2) § 40 Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40085779","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 44","id":"NOR40085780","since":"2007-10-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -3066,10 +3066,10 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 
 ## § 92a
-<!-- {"label":"§ 92a","id":"NOR40031301","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 92a","id":"NOR40072806","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Lehrer an Akademien für Sozialarbeit
-§ 92a. (1) § 248b Abs. 1 bis 3 BDG 1979 ist auf Vertragslehrer der Entlohnungsgruppen l 2, l 1 und l pa an Akademien für Sozialarbeit anzuwenden.
+**Lehrer an Akademien für Sozialarbeit**
+§ 92a. (1) § 248b Abs. 1 bis 3 BDG 1979 ist auf Vertragslehrer der Entlohnungsgruppen l 2, l 1 und l pa an Akademien für Sozialarbeit anzuwenden. Auf Lehrer der Entlohnungsgruppe l pa sind die für Lehrer der Entlohnungsgruppe l ph geltenden Entgeltansätze anzuwenden.
 (2) Der Rechtsträger des Fachhochschul-Studienganges hat dem Bund den dem Ausmaß der Verwendung des Vertragslehrers am Fachhochschul-Studiengang entsprechenden Aktivitätsaufwand samt Nebenkosten zu erstatten.
 
 ## § 92b
