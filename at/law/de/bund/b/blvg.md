@@ -23,26 +23,17 @@ language_status: "official"
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40093827","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Ausmaß der Lehrverpflichtung
+**Ausmaß der Lehrverpflichtung**
 § 2. (1) Das Ausmaß der Lehrverpflichtung der Lehrer (Erzieher) beträgt 20 Wochenstunden. Die Unterrichtsstunden in den einzelnen Unterrichtsgegenständen sind auf die Lehrverpflichtung mit folgenden Werteinheiten je Wochenstunde anzurechnen:
-1. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe I (Anlage 1) ................................... 1,167
-2. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe II (Anlage 2) .................................. 1,105
-3. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe III (Anlage 3) ................................. 1,050
-4. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe IV (Anlage 4) .................................. 0,913
-5. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe IVa (Anlage 4a) ................................ 0,955
-6. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe IVb (Anlage 4b) ................................ 0,977
-7. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe V (Anlage 5) ................................... 0,875
-8. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe Va (Anlage 5a) ................................. 0,825
-9. für Unterrichtsgegenstände der Lehrverpflichtungs-
-gruppe VI (Anlage 6) .................................. 0,75.
+| 1. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe I (Anlage 1) …………………. | 1,167 |
+| 2. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe II (Anlage 2) ………………… | 1,105 |
+| 3. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe III (Anlage 3) ………………... | 1,050 |
+| 4. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe IV (Anlage 4) ………………... | 0,913 |
+| 5. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe IVa (Anlage 4a) ……………… | 0,955 |
+| 6. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe IVb (Anlage 4b) ……………... | 0,977 |
+| 7. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe V (Anlage 5) ………………… | 0,875 |
+| 8. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe Va (Anlage 5a) ………………. | 0,825 |
+| 9. | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe VI (Anlage 6) ………………... | 0,75. |
 (2) Die Unterrichtsstunden der Lehrer der Verwendungsgruppe L PH sind auf die Lehrverpflichtung mit 1,290 Werteinheiten je Wochenstunde anzurechnen.
 (3) Für die Praxisbetreuung im Rahmen der Schulpraktischen Studien der Pädagogischen Hochschulen in dem in den Studienplänen vorgesehenen Umfang gebührt je tatsächlich betreuter Unterrichtsstunde
 - 1. Lehrern der Verwendungsgruppe L PH eine Einrechnung in die Lehrverpflichtung im Ausmaß von 1,290 Werteinheiten,
@@ -51,11 +42,11 @@ wobei die Einrechnung nur einem Lehrer gebührt.
 (4) Die Unterrichtsstunden der Lehrer an Praxisschulen entsprechen der Lehrverpflichtungsgruppe III. Die Teilnahme dieser Lehrer an der Praxisbetreuung im Rahmen der Schulpraktischen Studien ist dem Unterricht an diesen Praxisschulen gleichzuhalten.
 (5) Für das Ausmaß der Lehrverpflichtung der Lehrer an der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich und an den Berufsschulen des Bundes im Bereich der Justizanstalten gelten die Bestimmungen des LDG 1984, BGBl. Nr. 302, über das Ausmaß der Lehrverpflichtung der Berufsschullehrer.
 (6) Die Unterrichtsstunden der Lehrer am Bundes-Blindenerziehungsinstitut in Wien und am Bundesinstitut für Gehörlosenbildung in Wien sind mit einer Werteinheit von eins anzurechnen; für Lehrer, die praktischen Unterricht im Korbflechten und Bürstenmachen erteilen, gelten jedoch die Werteinheiten der Lehrverpflichtungsgruppe VI.
-(7) Die Beschäftigungsstunden der Kindergärtnerinnen, Sonderkindergärtnerinnen und Horterzieherinnen an Übungskindergärten, Übungs-Sonderkindergärten und Übungshorten sind je Beschäftigungsstunde mit 0,875 Werteinheiten auf die Lehrverpflichtung anzurechnen.
+(7) Die Beschäftigungsstunden der Kindergärtnerinnen, Sonderkindergärtnerinnen und Horterzieherinnen an Übungskindergärten, Übungssonderkindergärten und Übungshorten sind je Beschäftigungsstunde mit 0,875 Werteinheiten auf die Lehrverpflichtung anzurechnen.
 (8) Die Lehrer sind nach Möglichkeit im vollen Ausmaß ihrer Lehrverpflichtung zur Unterrichtserteilung heranzuziehen.
 (9) Im Rahmen der Supplierreserve einer Praxisschule tätige Lehrer haben abwesende Lehrer der Praxisschule zu vertreten, soweit nicht der Abteilungsleiter gemäß § 3 Abs. 7 zweiter Satz zur Vertretung verpflichtet ist. Wird der Lehrer nicht in dem Ausmaß zur Vertretung herangezogen, das dem Prozentsatz seiner Lehrverpflichtung entspricht, mit dem er der Supplierreserve zugewiesen ist, hat er in dem auf diesen Prozentsatz fehlenden Ausmaß seiner Arbeitszeit im Rahmen der Ausbildungsorganisation, primär an der Organisation der schulpraktischen Ausbildung, mitzuarbeiten. Diese Mitarbeit ist dabei für je zwei tatsächlich aufgewendete Arbeitsstunden mit einer Werteinheit auf die Lehrverpflichtung anzurechnen.
-(10) Die Bildung einer Supplierreserve an Praxisschulen im Sinne des Abs. 9 ist, soweit es die Aufrechterhaltung des übungsschulmäßigen Unterrichtes zwingend erfordert, bis zu jener Zahl von Werteinheiten zulässig, die sich ergibt aus
-- 1. 7% der an der Übungsvolksschule oder 6% der an der Übungshauptschule für die Unterrichtserteilung vorgesehenen Werteinheiten und
+(10) Die Bildung einer Supplierreserve an Praxisschulen im Sinne des Abs. 9 ist, soweit es die Aufrechterhaltung des praxisschulmäßigen Unterrichtes zwingend erfordert, bis zu jener Zahl von Werteinheiten zulässig, die sich ergibt aus
+- 1. 7% der an der Praxisvolksschule oder 6% der an der Praxishauptschule für die Unterrichtserteilung vorgesehenen Werteinheiten und
 - 2. - sofern nicht ein eigener Abteilungsleiter für die schulpraktische Ausbildung bestellt ist -
 2,00 Werteinheiten bei bis zu 50 Studierenden, 2,75 Werteinheiten bei 51 bis 100 Studierenden, 3,50 Werteinheiten bei 101 bis 150 Studierenden, 4,25 Werteinheiten bei 151 bis 200 Studierenden, 5,00 Werteinheiten bei 201 bis 250 Studierenden, 5,75 Werteinheiten bei 251 bis 300 Studierenden und 6,50 Werteinheiten bei über 300 Studierenden des betreffenden Diplomstudiums, die im jeweiligen Studienjahr schulpraktische Studien absolvieren.
 (11) Die Bildung der Supplierreserve an Praxisschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Praxisschule zu verwenden.
