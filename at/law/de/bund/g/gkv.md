@@ -26,23 +26,23 @@ language_status: "official"
 (5) „Alveolengängige Fraktion“ ist der Massenanteil der eingeatmeten Partikel, der bis in die nicht-ciliierten Luftwege vordringt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40020028","since":"2001-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40090994","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
 **1. Abschnitt**
 **Grenzwerte**
 **Maximale Arbeitsplatzkonzentration (MAK-Werte)**
-§ 2. (1) Als MAK-Werte im Sinne des § 45 Abs. 1 ASchG werden die in Anhang I (Stoffliste mit MAK-Werten) angeführten Werte festgelegt.
+§ 2. (1) Als MAK-Werte im Sinne des § 45 Abs. 1 ASchG werden die in Anhang I (Stoffliste mit MAK-Werten und TRK-Werten) angeführten Werte festgelegt.
 (2) MAK-Werte werden für gesunde Personen im erwerbsfähigen Alter festgelegt. Bei Einhaltung der MAK-Werte wird im Allgemeinen die Gesundheit von ArbeitnehmerInnen nicht beeinträchtigt und werden diese nicht unangemessen belästigt. Im Einzelfall, insbesondere bei schwangeren oder stillenden Arbeitnehmerinnen, kann jedoch auch bei Einhaltung der MAK-Werte eine gesundheitliche Beeinträchtigung oder unangemessene Belästigung nicht ausgeschlossen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40020029","since":"2001-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40090995","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
 **Technische Richtkonzentration (TRK-Werte)**
-§ 3. (1) Als TRK-Werte im Sinne des § 45 Abs. 2 ASchG werden die in Anhang II (TRK-Liste) angeführten Werte festgelegt.
+§ 3. (1) Als TRK-Werte im Sinne des § 45 Abs. 2 ASchG werden die in Anhang I (Stoffliste mit MAK-Werten und TRK-Werten) angeführten Werte festgelegt.
 (2) Die Einhaltung der TRK-Werte soll das Risiko einer Beeinträchtigung der Gesundheit vermindern, vermag dieses jedoch nicht vollständig auszuschließen. TRK-Werte werden für solche gesundheitsgefährdenden Arbeitsstoffe aufgestellt, für die nach dem Stand der Wissenschaft keine als unbedenklich anzusehende Konzentration angegeben werden kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40020030","since":"2001-10-01"} -->
+<!-- {"label":"§ 4","id":"NOR40090996","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
 **Beurteilungszeitraum für MAK-Werte und TRK-Werte**
 § 4. (1) Der Beurteilungszeitraum für Grenzwerte im Sinne des § 45 Abs. 1 und 2 ASchG (MAK-Werte und TRK-Werte) wird wie folgt festgelegt:
@@ -50,25 +50,25 @@ language_status: "official"
 - 2. Wenn der Grenzwert als „Jahresmittelwert“ angegeben ist, gilt als Beurteilungszeitraum ein Jahr.
 - 3. Wenn der Grenzwert als „Kurzzeitwert“ angegeben ist, gilt als Beurteilungszeitraum
   - a) ein Zeitraum von 15 Minuten oder
-  - b) wenn in Anhang I (Spalte 7) für einen bestimmten Arbeitsstoff ein anderer Zeitraum festgelegt ist, dieser Zeitraum.
+  - b) wenn in Anhang I (Spalte 10) für einen bestimmten Arbeitsstoff ein anderer Zeitraum festgelegt ist, dieser Zeitraum.
 (2) Kurzzeitwerte mit einem Beurteilungszeitraum von 15 Minuten dürfen innerhalb von acht Stunden insgesamt höchstens eine Stunde lang erreicht werden.
-(3) Für Kurzzeitwerte mit einem anderen, in Anhang I (Spalte 7) festgelegten Beurteilungszeitraum gilt Folgendes:
+(3) Für Kurzzeitwerte mit einem anderen, in Anhang I (Spalte 10) festgelegten Beurteilungszeitraum gilt Folgendes:
 - 1. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens in der Häufigkeit erreicht werden, die in Anhang I für den bestimmten Arbeitsstoff jeweils festgelegt ist.
 - 2. Zwischen den Expositionsspitzen, in denen der Tagesmittelwert überschritten wird, muss ein Zeitabstand von mindestens dem Dreifachen der zulässigen Kurzzeitwertdauer liegen.
 - 3. Gemittelt über jeden dieser Zeitabstände darf der Konzentrationswert des Tagesmittelwerts nicht überschritten werden.
 (4) Als „Momentanwert“ wird ein Kurzzeitwert bezeichnet, dessen Höhe in seinem Beurteilungszeitraum zu keiner Zeit, das ist die nach dem Stand der Technik kürzestmögliche Mess- oder Anzeigezeit des Messverfahrens, überschritten werden darf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40050741","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40090997","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
 **MAK-Werte für biologisch inerte Schwebstoffe**
 § 5. (1) Treten in der Luft am Arbeitsplatz Schwebstoffe auf, die außer der Eigenschaft „biologisch inert“ keine anderen gesundheitsgefährdenden Eigenschaften im Sinne des § 40 Abs. 3 ASchG aufweisen, gelten die folgenden MAK-Werte.
 (2) Der MAK-Wert für biologisch inerte Schwebstoffe beträgt als Tagesmittelwert:
-- 1. 15 mg/m³ einatembare Fraktion,
-- 2. 6 mg/m³ alveolengängige Fraktion.
+- 1. 10 mg/m³ einatembare Fraktion,
+- 2. 5 mg/m³ alveolengängige Fraktion.
 (3) Der MAK-Wert für biologisch inerte Schwebstoffe beträgt als Kurzzeitwert:
-- 1. 30 mg/m³ einatembare Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
-- 2. 12 mg/m³ alveolengängige Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
+- 1. 20 mg/m³ einatembare Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
+- 2. 10 mg/m³ alveolengängige Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40050742","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
@@ -104,32 +104,31 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (5) Bei Kontrollmessungen kann anstatt der Erfassung aller Stoffe eines Stoffgemisches entsprechend Abs. 2 Z 1 eine auf Leitkomponenten reduzierte Erfassung vorgenommen werden, wenn die Konzentrationsverhältnisse der Komponenten in der Luft untereinander gleich bleibend sind. Voraussetzung ist ausreichendes Vorwissen auf der Grundlage von Arbeitsbereichsanalysen, das sich auf Messungen der Konzentration der Komponenten gefährlicher Stoffe in der Luft am Arbeitsplatz stützt. Die Festlegung der Leitkomponenten hat unter Mitwirkung aller im Betrieb für den Arbeitnehmerschutz verantwortlichen Stellen zu erfolgen. Kriterien für die Auswahl einer oder mehrerer Leitkomponenten sind die Toxizität der bei der Arbeitsbereichsanalyse ermittelten Einzelstoffe, ihre Konzentrationsanteile in der Luft sowie ihre analytische Erfassbarkeit. Der Grenzwert für den aus einer bzw. mehreren Leitkomponenten ermittelten Bewertungsindex berechnet sich aus den Ergebnissen der bei der Arbeitsbereichsanalyse gewonnenen Erkenntnisse entsprechend den Anteilen der Leitkomponenten des Stoffgemisches in der Luft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40020034","since":"2001-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40090998","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
 **Information der ArbeitnehmerInnen**
 § 8. (1) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, für den ein Grenzwert besteht, sind über diese Tatsache zu informieren.
-(2) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I mit dem Hinweis „S“ versehen ist, sind darüber zu informieren, dass der Arbeitsstoff in weit überdurchschnittlichem Maß Überempfindlichkeitsreaktionen allergischer Art auslöst.
-(3) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I mit dem Hinweis „H“ versehen ist, sind darüber zu informieren, dass hinsichtlich des Arbeitsstoffes eine besondere Gefahr der Aufnahme durch die Haut besteht.
+(2) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „S“ versehen ist, sind darüber zu informieren, dass der Arbeitsstoff in weit überdurchschnittlichem Maß Überempfindlichkeitsreaktionen allergischer Art auslöst.
+(3) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „H“ versehen ist, sind darüber zu informieren, dass hinsichtlich des Arbeitsstoffes eine besondere Gefahr der Aufnahme durch die Haut besteht.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40079284","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40090999","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
-**Handhabung der Anhänge I und II**
-§ 9. (1) In Anhang I und Anhang II werden MAK-Werte und TRK-Werte von Gasen, Dämpfen und flüchtigen Schwebstoffen angegeben:
+**Handhabung des Anhangs I**
+§ 9. (1) In Anhang I werden MAK-Werte und TRK-Werte von Gasen, Dämpfen und flüchtigen Schwebstoffen angegeben:
 - 1. als Volumen pro Volumeneinheit in der im Allgemeinen von Temperatur und Luftdruck unabhängigen Einheit „ml/m³“ (Milliliter pro Kubikmeter) oder „ppm“ (parts per million) und
 - 2. als in der Einheit des Luftvolumens befindliche Masse eines Stoffes in der von Temperatur und Luftdruck abhängigen Einheit „mg/m³“ (Milligramm pro Kubikmeter) für eine Temperatur von 20 °C und einen Luftdruck von 1013 hPa (1013 mbar).
 (2) Ergeben sich zwischen den in Abs. 1 genannten Werten Umrechnungsdifferenzen, so ist vom Wert nach Abs. 1 Z 1 auszugehen.
-(3) In Anhang I und Anhang II werden MAK-Werte und TRK-Werte von nichtflüchtigen Schwebstoffen in „mg/m³“ (Milligramm pro Kubikmeter) angegeben.
-(4) In Anhang I (Spalte 10) sind
-- 1. sensibilisierende Arbeitsstoffe, die auch bei Einhaltung des MAK-Wertes allergische Reaktionen in weit überdurchschnittlichem Maß auslösen, mit „S“ gekennzeichnet und
+(3) In Anhang I werden MAK-Werte und TRK-Werte von nichtflüchtigen Schwebstoffen in „mg/m³“ (Milligramm pro Kubikmeter) angegeben.
+(4) In Anhang I (Spalte 12) sind
+- 1. sensibilisierende Arbeitsstoffe, die auch bei Einhaltung des MAK-Wertes oder des TRK-Wertes allergische Reaktionen in weit überdurchschnittlichem Maß auslösen, mit „S“ gekennzeichnet und
 - 2. Arbeitsstoffe, die die äußere Haut leicht zu durchdringen vermögen und bei deren Verwendung die Gefahr der Aufnahme durch die Haut daher wesentlich größer sein kann als durch Einatmung, mit „H“ gekennzeichnet. Diese Kennzeichnung weist jedoch nicht auf eine eventuelle Hautreizungsgefahr hin, da die Hautresorption auch ohne jede Hautreizung erfolgen kann.
-(5) In Anhang I sind MAK-Werte für Schwebstoffe
+(5) In Anhang I sind MAK-Werte und TRK-Werte für Schwebstoffe
 - 1. mit „E“ gekennzeichnet, wenn sie sich auf die einatembare Fraktion beziehen und
 - 2. mit „A“ gekennzeichnet, wenn sie sich auf die alveolengängige Fraktion beziehen.
-(6) In Anhang I (Spalte 3 und 4) finden sich bei krebserzeugenden Arbeitsstoffen Verweise auf
-- 1. Anhang II (TRK-Liste), sofern ein TRK-Wert besteht oder
-- 2. Anhang III (Liste krebserzeugender Arbeitsstoffe).
-(7) In Anhang II werden TRK-Werte von Fasern als Konzentration in Fasern pro Kubikmetern (F/m³) angegeben. Eine Faser im Sinne des Anhangs II hat bei einem Verhältnis von Länge zu Durchmesser von größer als 3 : 1 eine Länge von mehr als fünf Mikrometer und einen Durchmesser von weniger als drei Mikrometer.
+(6) In Anhang I (Spalte 4) findet sich bei krebserzeugenden Arbeitsstoffen ein Verweis auf Anhang III (Liste krebserzeugender Arbeitsstoffe).
+(7) In Anhang I werden TRK-Werte von Fasern als Konzentration in Fasern pro Kubikmetern (F/m³) angegeben. Eine Faser im Sinne des Anhangs I hat bei einem Verhältnis von Länge zu Durchmesser von größer als 3 : 1 eine Länge von mehr als fünf Mikrometer und einen Durchmesser von weniger als drei Mikrometer.
+(8) Wenn in Anhang I allgemein oder im Besonderen auf die Salze eines organischen Arbeitsstoffes Bezug genommen wird, ist, sofern nicht anderes angegeben, zur Beurteilung der Konzentration die Stammverbindung, von welcher das Salz abgeleitet ist, heranzuziehen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40020036","since":"2001-10-01"} -->
@@ -207,12 +206,12 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
   - c) die gesamte Staubbeladung in der rückgeführten Luft darf insgesamt 1 mg/m³ nicht überschreiten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40020042","since":"2001-10-01"} -->
+<!-- {"label":"§ 16","id":"NOR40091000","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
 **3. Abschnitt**
 **Sonderbestimmungen für Holzstaub**
 **Holzstaub: TRK-Wert und Pflicht zur Absaugung**
-§ 16. (1) Abweichend von § 3 Abs. 1 gilt bei Verwendung der in Anhang IV, Listen A und B angeführten Maschinenarten an Stelle des in Anhang II mit 2 mg/m³ festgelegten TRK-Wertes für Holzstaub ein TRK-Wert von 5 mg/m³. In diesen Fällen sind jedoch alle technisch und organisatorisch möglichen Maßnahmen so auszuschöpfen, dass dieser Grenzwert im Einzelfall so weit als möglich unterschritten wird.
+§ 16. (1) Abweichend von § 3 Abs. 1 gilt bei Verwendung der in Anhang IV, Listen A und B angeführten Maschinenarten an Stelle des in Anhang I mit 2 mg/m³ festgelegten TRK-Wertes für Holzstaub ein TRK-Wert von 5 mg/m³. In diesen Fällen sind jedoch alle technisch und organisatorisch möglichen Maßnahmen so auszuschöpfen, dass dieser Grenzwert im Einzelfall so weit als möglich unterschritten wird.
 (2) Bei Verwendung der Maschinen laut Anhang IV, Liste A ist eine wirksame Absaugung nach dem Stand der Technik in der Regel nicht möglich, sodass im Sinne des § 43 Abs. 2 Z 5 ASchG keine Verpflichtung zur Absaugung von Holzstaub besteht.
 
 ## § 17
@@ -441,7 +440,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (4) Die Prüfungen müssen von geeigneten, fachkundigen und hiezu berechtigten Personen (zB befugte Gewerbetreibende, akkreditierte Prüf- und Überwachungsstellen, Ziviltechniker/innen, Technische Büros - Ingenieurbüros, qualifizierte Betriebsangehörige) nach den Regeln der Technik durchgeführt werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40079298","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 33","id":"NOR40091001","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -449,6 +448,13 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 § 33. (1) Für die mit In-Kraft-Treten des 5. Abschnittes bereits bestehenden Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen müssen die Bestimmungen des 5. Abschnittes, ausgenommen bei Verwendung von Asbest, erst 12 Monate nach dem in § 34 Abs. 10 genannten Zeitpunkt erfüllt sein.
 (2) Messungen, die bereits vor In-Kraft-Treten des 5. Abschnittes durchgeführt wurden, gelten als Grenzwert-Vergleichsmessungen, sofern sie die Voraussetzungen nach § 28 Abs. 2 oder § 31 Abs. 1 erfüllen.
 (3) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
+(4) Bis zum 30. September 2009 beträgt abweichend von § 5 Abs. 2 und 3 für das Schmelzen und Entformen bei Sandgussarbeiten in Gießereien sowie für Arbeiten an Brechanlagen, Klassieranlagen (Siebmaschinen), Mahlanlagen und an untertägigen Förderanlagen bei der Sand-, Kies- und Schottergewinnung und –aufbereitung der MAK-Wert für biologisch inerte Schwebstoffe
+- 1. als Tagesmittelwert:
+  - a. 15 mg/m³ einatembare Fraktion,
+  - b. 6 mg/m³ alveolengängige Fraktion.
+- 2. als Kurzzeitwert:
+  - a. 30 mg/m³ einatembare Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
+  - b. 12 mg/m³ alveolengängige Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40091002","since":"2007-09-12","amended_by":"BGBl. II Nr. 243/2007"} -->
@@ -469,11 +475,12 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (11) Der Titel der Verordnung „Grenzwerteverordnung 2007 – GKV 2007, das Inhaltsverzeichnis zu § 9, § 2 Abs. 1, § 3 Abs. 1, § 4 Abs. 1 Z 3 lit. b, § 4 Abs. 3, § 5 Abs. 2 und 3, § 8 Abs. 2 und 3, die Überschrift zu § 9, § 9 Abs. 1 und 3, § 9 Abs. 4, § 9 Abs. 4 Z 1, § 9 Abs. 5 bis 8, § 16 Abs. 1, § 33 Abs. 4, Anhang I/2007 (Stoffliste), in der Fassung BGBl. II Nr. 243/2007 treten mit 1. Oktober 2007 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40081448","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40091003","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
 
-**Anhang I/2003**
-STOFFLISTE
-(Anm.: Anhang I/2003 und 1. und 2. Änderung als PDF dokumentiert)
+**Anhang I/2007**
+**Stoffliste**
+**(MAK-Werte und TRK-Werte)**
+(Anm.: Anhang I/2007 als PDF dokumentiert)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40050748","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
