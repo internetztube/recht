@@ -101,9 +101,9 @@ language_status: "official"
 § 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule, Hauptschule oder Unterstufe einer allgemeinbildenden höheren Schule gemäß § 8a oder nicht die Polytechnische Schule im Rahmen eines Schulversuches auf Grund anderer schulrechtlicher Vorschriften besuchen, haben ihre allgemeine Schulpflicht in einer ihrer Eigenart und Schulfähigkeit entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12121408","since":"1985-02-22"} -->
+<!-- {"label":"§ 9","id":"NOR40079565","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-Schulbesuch und Fernbleiben vom Unterricht
+**Schulbesuch und Fernbleiben vom Unterricht**
 § 9. (1) Die in eine im § 5 genannte Schule aufgenommenen Schüler haben den Unterricht während der vorgeschriebenen Schulzeit regelmäßig und pünktlich zu besuchen, auch am Unterricht in den unverbindlichen Lehrgegenständen, für die sie zu Beginn des Schuljahres angemeldet wurden, regelmäßig teilzunehmen und sich an den verpflichtend vorgeschriebenen sonstigen Schulveranstaltungen zu beteiligen.
 (2) Ein Fernbleiben von der Schule ist während der Schulzeit nur im Falle gerechtfertigter Verhinderung des Schülers zulässig.
 (3) Als Rechtfertigungsgründe für die Verhinderung gelten insbesondere:
@@ -114,8 +114,7 @@ Schulbesuch und Fernbleiben vom Unterricht
 - 5. Ungangbarkeit des Schulweges oder schlechte Witterung, wenn die Gesundheit des Schülers dadurch gefährdet ist.
 (4) Die Verwendung von Schülern zu häuslichen, landwirtschaftlichen, gewerblichen oder sonstigen Arbeiten sowie die Mitnahme von Schülern auf die Wanderschaft durch Personen, die eine Wanderbeschäftigung ausüben, ist nicht als Rechtfertigungsgrund für eine Verhinderung anzusehen.
 (5) Die Eltern oder sonstigen Erziehungsberechtigten des Kindes haben den Klassenlehrer (Klassenvorstand) oder den Schulleiter von jeder Verhinderung des Schülers ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes zu benachrichtigen. Auf Verlangen des Schulleiters hat die Benachrichtigung jedenfalls schriftlich und bei einer länger als eine Woche dauernden Erkrankung oder Erholungsbedürftigkeit allenfalls unter Vorlage eines ärztlichen Zeugnisses zu erfolgen.
-(6) Im übrigen kann die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu einem Tag der Klassenlehrer (Klassenvorstand) und für mehrere Tage bis zu einer Woche der Schulleiter erteilen. Die Entscheidung des Klassenlehrers (Klassenvorstandes) bzw. des Schulleiters ist im Instanzenzug der Verwaltung durch Rechtsmittel nicht anfechtbar. Für die Erlaubnis zu längerem Fernbleiben ist die Schulbehörde erster Instanz, für die allgemeinbildenden Übungsschulen jedoch der Bezirksschulrat zuständig, gegen deren Entscheidung kein ordentliches Rechtsmittel zulässig ist. (BGBl. Nr. 322/1975, Art. I Z 6)
-(7) (Entfällt; BGBl. Nr. 322/1975, Art. I Z 7)
+(6) Im übrigen kann die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu einem Tag der Klassenlehrer (Klassenvorstand) und für mehrere Tage bis zu einer Woche der Schulleiter erteilen. Die Entscheidung des Klassenlehrers (Klassenvorstandes) bzw. des Schulleiters ist im Instanzenzug der Verwaltung durch Rechtsmittel nicht anfechtbar. Für die Erlaubnis zu längerem Fernbleiben ist die Schulbehörde erster Instanz, für die allgemeinbildenden Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, jedoch der Bezirksschulrat zuständig, gegen deren Entscheidung kein ordentliches Rechtsmittel zulässig ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12126172","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
