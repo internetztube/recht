@@ -115,7 +115,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40120946","since":"2007-08-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40120945","since":"2007-10-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
@@ -1534,7 +1534,7 @@ Dienstalterszulage
 (4) Die Dienstalterszulage des Universitätsprofessors beträgt 634,5 €.
 
 ## § 50a
-<!-- {"label":"§ 50a","id":"NOR40047553","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 50a","id":"NOR40089000","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Besondere Dienstalterszulage
 § 50a. (1) Einem Universitätsprofessor, der eine fünfzehnjährige Dienstzeit in dieser Verwendungsgruppe im Dienststand an österreichischen Universitäten aufweist und vier Jahre im Dienststand im Bezug der Dienstalterszulage gemäß § 50 Abs. 4 gestanden ist, gebührt ab dem Zusammentreffen beider Voraussetzungen eine ruhegenußfähige besondere Dienstalterszulage in der Höhe der Dienstalterszulage gemäß § 50 Abs. 4.
@@ -1642,7 +1642,7 @@ gemäß § 49 Abs. 2,
 (3) Wird ein ehemaliger Universitätsassistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst oder in ein Arbeitsverhältnis zu einer Universität aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Kinderzulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40085683","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 55","id":"NOR40085684","since":"2007-10-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 ABSCHNITT V
 Lehrer
@@ -1684,7 +1684,7 @@ _________________________________________________________________
 § 56. Dem Lehrer, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40085695","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 57","id":"NOR40085696","since":"2007-10-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Dienstzulagen
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
@@ -1777,7 +1777,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (11) Die Dienstzulage eines Leiters, dessen Funktion gemäß § 207k BDG 1979 oder § 26a LDG 1984 oder § 26a LLDG 1985 endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40085697","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 58","id":"NOR40089001","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1835,7 +1835,7 @@ Werkerziehung an Polytechnischen Schulen um 11,1 €.
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40085699","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 59","id":"NOR40089002","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 223,5 €.
@@ -1904,7 +1904,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (13) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40085700","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 59a","id":"NOR40089003","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 75,1 €,
@@ -2046,17 +2046,12 @@ von 104,7 €. Die Dienstzulage gebührt je Polytechnischer Schule nur einem Leh
 der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter seiner Schule wäre.
 
 ## § 59d
-<!-- {"label":"§ 59d","id":"NOR12112950","since":"2003-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 59d","id":"NOR40072608","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-§ 59d. Für die Zeit, während der ein Abteilungsleiter an einem Pädagogischen Institut zusätzlich mit der Leitung des Pädagogischen Institutes betraut ist, gebührt ihm eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen der Dienstzulage, die ihm gemäß § 57 Abs. 9 gebührt, und jener Dienstzulage, die ihm gemäß § 57 Abs. 2 gebühren würde, wenn diese Bestimmung auf Leiter eines Pädagogischen Institutes anwendbar wäre. Bei der Ermittlung des Betrages, der sich nach § 57 Abs. 2 ergibt, sind die Bemessungskriterien des § 57 Abs. 9 erster bis dritter Satz mit der Maßgabe anzuwenden, daß sich die Dienstzulagengruppe nach der Zahl der Lehrer des Betreuungsbereiches des gesamten Pädagogischen Institutes richtet.
-
-## § 59e
-<!-- {"label":"§ 59e","id":"NOR12114580","since":"2003-01-01"} -->
-
-§ 59e. Die Dienstzulagen nach den §§ 57 bis 59d, 71 und 71a und die Ergänzungszulage nach § 58 Abs. 8 sind ruhegenußfähig.
+§ 59d. Die Dienstzulagen nach den §§ 57 bis 59c, 71 und 71a und die Ergänzungszulagen nach § 58 Abs. 8 sind ruhegenussfähig.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40085703","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 60","id":"NOR40089004","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -2146,7 +2141,7 @@ L 3 252,5 264,9 288,6 314,6 341,0
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40085705","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 61","id":"NOR40085706","since":"2007-10-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Überschreitet der Lehrer durch
@@ -2199,7 +2194,7 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,15% des Gehaltes des Lehrers.
 
 ## § 61a
-<!-- {"label":"§ 61a","id":"NOR40085707","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 61a","id":"NOR40089005","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Vergütung für die Führung der Klassenvorstandsgeschäfte
 § 61a. (1) Einem Lehrer, der mit der Führung der Klassenvorstandsgeschäfte für ein Schuljahr betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von
@@ -2211,7 +2206,7 @@ Vergütung für die Führung der Klassenvorstandsgeschäfte
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40085709","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 61b","id":"NOR40089006","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Vergütung für Kustodiate und Nebenleistungen
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
@@ -2339,29 +2334,26 @@ pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studie
 (6) Mit den Vergütungen gemäß Abs. 2 sind sämtliche im Zusammenhang mit der Betreuung von Studierenden in der schulpraktischen Ausbildung stehenden Tätigkeiten abgegolten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12104082","since":"1988-09-01","amended_by":"BGBl. Nr. 344/1989"} -->
+<!-- {"label":"§ 63","id":"NOR40072624","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Vergütung für Unterrichtspraktika
-§ 63. (1) Dem Lehrer der Verwendungsgruppe L 1 oder allenfalls einer niedrigeren Verwendungsgruppe, der mit der Betreuung eines Unterrichtspraktikanten betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 15 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PA.
+**Vergütung für Unterrichtspraktika**
+§ 63. (1) Dem Lehrer der Verwendungsgruppe L 1 oder allenfalls einer niedrigeren Verwendungsgruppe, der mit der Betreuung eines Unterrichtspraktikanten betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 15 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 12 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 11 der Verwendungsgruppe L PH.
 (2) Die Vergütung nach Abs. 1 gebührt für die Betreuung eines Unterrichtsgegenstandes, in dem bis zu drei Wochenstunden zu unterrichten sind. Für die Betreuung eines Unterrichtsgegenstandes, in dem vier Wochenstunden zu unterrichten sind, erhöht sich der Vergütungsbetrag auf 20 vH, für die Betreuung eines Unterrichtsgegenstandes, in dem fünf Wochenstunden zu unterrichten sind, auf 25 vH des im Abs. 1 genannten Unterschiedsbetrages.
 (3) Die Vergütung gebührt von dem Monat an, in dem der Unterrichtspraktikant seine Tätigkeit an der Schule antritt, bis zu dem Monat, in dem das Unterrichtspraktikum endet oder vorzeitig beendet wird oder der Unterrichtspraktikant einem anderen Betreuungslehrer zugewiesen wird. Für Monate während des Unterrichtsjahres, in denen dem Unterrichtspraktikanten wegen Verhinderung oder vorzeitiger Beendigung des Unterrichtspraktikums kein bzw. nur ein gekürzter Ausbildungsbeitrag zusteht, gebührt keine bzw. nur eine entsprechend gekürzte Vergütung. Wird während eines Monates ein anderer Lehrer mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut, ist die Vergütung für diesen Monat unter den Lehrern entsprechend der Dauer der Betrauung aufzuteilen.
 (4) Die Vergütungen für Unterrichtspraktika sind semesterweise im nachhinein abzurechnen.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR12116728","since":"1998-09-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+<!-- {"label":"§ 63a","id":"NOR40072625","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-Abgeltung für mehrtägige Schulveranstaltungen
-§ 63a. Dem Lehrer gebührt für die Teilnahme an mindestens
-zweitägigen Schulveranstaltungen mit Nächtigung, sofern er die
-pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine
-Abgeltung. Sie beträgt für jeden Tag
-in den Verwendungsgruppen L PA und L 1 ....... 11,6 Promille
-in den Verwendungsgruppen L 2 ................ 9,4 Promille und
-in der Verwendungsgruppe L 3 ................. 6,0 Promille
+**Abgeltung für mehrtägige Schulveranstaltungen**
+§ 63a. Dem Lehrer gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen mit Nächtigung, sofern er die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung. Sie beträgt für jeden Tag
+| in den Verwendungsgruppen L PH und L 1 ............................................... | 11,6 | Promille |
+| in den Verwendungsgruppen L 2 ............................................................... | 9,4 | Promille und |
+| in der Verwendungsgruppe L 3 .................................................................. | 6,0 | Promille |
 des Gehalts der Gehaltsstufe 11 der Verwendungsgruppe L 1.
 
 ## § 63b
-<!-- {"label":"§ 63b","id":"NOR40085721","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 63b","id":"NOR40085722","since":"2007-10-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Abgeltung für die Vorbereitung auf die mündliche Prüfung im
 Rahmen einer Reifeprüfung, Reife- und Diplomprüfung,
@@ -3795,7 +3787,7 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. D
 (6) Die Abs. 1a bis 4 sind nur auf jene Beamten des Bundesministeriums für Landesverteidigung anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 1. Juli 2007 erfolgt ist. Eine weitere Verlängerung um 12 Monate ist möglich.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40085749","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
+<!-- {"label":"§ 114","id":"NOR40085750","since":"2007-10-01","amended_by":"BGBl. I Nr. 166/2006"} -->
 
 Maßnahmen für ehemals politisch Verfolgte
 § 114. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -3944,6 +3936,12 @@ Bezüglich dieser Nebenleistungen sind mit Wirksamkeit vom 1. September 2001 ent
 - 4. Land- und forstwirtschaftliche Landesvertragslehrer abweichend von § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969,
 nicht anzuwenden.
 (4) Durch die Vergütung für die Führung der Klassenvorstandsgeschäfte gemäß den §§ 61c und 61e Abs. 1 Z 1 und Abs. 2 Z 1 gilt diese Tätigkeit als abgegolten. Die bisher dafür gewährte Belohnung entfällt mit Ende des Schuljahres 2000/01.
+
+## § 116c
+<!-- {"label":"§ 116c","id":"NOR40072682","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+
+**Lehrer an Akademien für Sozialarbeit**
+§ 116c. Auf Lehrer der Verwendungsgruppe L PA sind die für Lehrer der Verwendungsgruppe L PH geltenden Gehaltsansätze anzuwenden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12111228","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -6078,7 +6076,7 @@ Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nac
 - e) viereinhalb Jahre für alle übrigen Studienrichtungen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40014452","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Anl. 2","id":"NOR40089017","since":"2007-10-01"} -->
 
 Anlage 2
 ------------
@@ -6120,7 +6118,7 @@ B. Die Verwaltung der Lehrmittelsammlung für
 - 6. fraulich-lebenskundliche Unterrichtsgegenstände an wirtschaftskundlichen Realgymnasien für Mädchen (Frauenoberschulen), an Handelsakademien und Handelsschulen, an den für Mädchen bestimmten gewerblichen, technischen und kunstgewerblichen Fachschulen, an Fachschulen für wirtschaftliche Frauenberufe und an berufspädagogischen Lehranstalten, sowie an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung landwirtschaftliche Frauenberufe.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40014477","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Anl. 4","id":"NOR40093560","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Anlage 4
 ------------
