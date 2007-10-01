@@ -13,12 +13,12 @@ language_status: "official"
 # Schulorganisationsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12118404","since":"1963-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40079508","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **I. HAUPTSTÜCK.**
 **Allgemeine Bestimmungen über die Schulorganisation.**
 **§ 1. Geltungsbereich.**
-Dieses Bundesgesetz gilt für die allgemeinbildenden und berufsbildenden Pflichtschulen, mittleren Schulen und höheren Schulen sowie für die Anstalten der Lehrerbildung und der Erzieherbildung. Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind die land- und forstwirtschaftlichen Schulen.
+Dieses Bundesgesetz gilt für die allgemeinbildenden und berufsbildenden Pflichtschulen, mittleren Schulen und höheren Schulen sowie für die höheren Anstalten der Lehrerbildung und der Erzieherbildung. Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind die land- und forstwirtschaftlichen Schulen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12118405","since":"1994-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
@@ -36,19 +36,19 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 § 2a. Personenbezogene Bezeichnungen in diesem Bundesgesetz sowie in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, wie zB „Schüler“, „Lehrer“, umfassen Knaben und Mädchen bzw. Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40067200","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40079514","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 3. Gliederung der österreichischen Schulen.
 (1) Das österreichische Schulwesen stellt in seinem Aufbau eine Einheit dar. Seine Gliederung wird durch die Alters- und Reifestufen, die verschiedenen Begabungen und durch die Lebensaufgaben und Berufsziele bestimmt. Der Erwerb höherer Bildung und der Übertritt von einer Schulart in eine andere ist allen hiefür geeigneten Schülern zu ermöglichen. Schüler und Eltern sind über die Aufgaben und Voraussetzungen der verschiedenen Schularten zu informieren und insbesondere in der 4. und 8. Schulstufe sowie vor dem Abschluß einer Schulart über den nach den Interessen und Leistungen des Schülers empfehlenswerten weiteren Bildungsweg zu beraten.
 (2) Die Schulen gliedern sich
 - 1. nach ihrem Bildungsinhalt in:
   - a) allgemeinbildende Schulen,
-  - b) berufsbildende Schulen,
+  - b) berufsbildende Schulen.
   - c) Anstalten der Lehrerbildung und der Erzieherbildung;
 - 2. nach ihrer Bildungshöhe in:
   - a) Primarschulen,
-  - b) Sekundarschulen,
-  - c) Akademien.
+  - b) Sekundarschulen.
+(Anm.: lit. c aufgehoben durch BGBl. I Nr. 113/2006)
 (3) Primarschulen sind
 - 1. die Volksschule bis einschließlich der 4. Schulstufe,
 - 2. die entsprechenden Stufen der Sonderschule.
@@ -60,10 +60,7 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 - 5. die Berufsschulen,
 - 6. die mittleren Schulen,
 - 7. die höheren Schulen.
-(5) Akademien sind
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 91/2005)
-- 2. die Pädagogische und die Berufspädagogische Akademie,
-- 3. das Pädagogische Institut.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 113/2006)
 (6) Pflichtschulen sind
 - 1. die allgemeinbildenden Pflichtschulen (Volksschulen, Hauptschulen, Sonderschulen, Polytechnische Schulen),
 - 2. die berufsbildenden Pflichtschulen (Berufsschulen).
@@ -92,10 +89,10 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (3) Die Beiträge für Schülerheime und den Betreuungsteil ganztägiger Schulformen gemäß Abs. 2 Z 2 sind durch Verordnung festzulegen, wobei diese höchstens kostendeckend sein dürfen, auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen ist und eine Durchschnittsberechnung für alle in Betracht kommenden Schularten zulässig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40074647","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40079521","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
-Lehrpläne
-§ 6. (1) Der zuständige Bundesminister hat für die in diesem Bundesgesetz geregelten Schulen, mit Ausnahme der in § 3 Abs. 5 Z 2 und 3 genannten Akademien, Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Landesschulräte sind vor Erlassung solcher Verordnungen zu hören. Der zuständige Bundesminister hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen sowie im Rahmen von Schulkooperationen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen derselben Schulart (Schulform, Fachrichtung) und der Übertrittsmöglichkeiten im Sinne des § 3 Abs. 1 vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, haben die Schulbehörden erster Instanz die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen. Für Berufsschulen können bei Bedarf die zusätzlichen Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten erlassen werden. Der Bundesminister kann bei Bedarf bestimmen, dass zusätzliche Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten zu erlassen sind; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten erfolgen.
+**Lehrpläne**
+§ 6. (1) Der zuständige Bundesminister hat für die in diesem Bundesgesetz geregelten Schulen, Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Landesschulräte sind vor Erlassung solcher Verordnungen zu hören. Der zuständige Bundesminister hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen sowie im Rahmen von Schulkooperationen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen derselben Schulart (Schulform, Fachrichtung) und der Übertrittsmöglichkeiten im Sinne des § 3 Abs. 1 vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, haben die Schulbehörden erster Instanz die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen. Für Berufsschulen können bei Bedarf die zusätzlichen Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten erlassen werden. Der Bundesminister kann bei Bedarf bestimmen, dass zusätzliche Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten zu erlassen sind; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten erfolgen.
 (2) Die Lehrpläne haben zu enthalten:
 - a) die allgemeinen Bildungsziele,
 - b) die Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und didaktische Grundsätze,
@@ -103,13 +100,13 @@ Lehrpläne
 - d) die Aufteilung des Lehrstoffes auf die einzelnen Schulstufen, soweit dies im Hinblick auf die Bildungsaufgabe der betreffenden Schulart (Schulform, Fachrichtung) sowie die Übertrittsmöglichkeiten erforderlich ist und
 - e) die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel),
 - f) soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben.
-(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt mit Ausnahme der in § 3 Abs. 5 Z 2 und 3 genannten Akademien dem Schulforum bzw. dem Schulgemeinschaftsausschuss. Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten, an Berufsschulen auch den Lehrberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind der Schulbehörde erster Instanz zur Kenntnis zu bringen. Die Schulbehörde erster Instanz hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
+(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt dem Schulforum bzw. dem Schulgemeinschaftsausschuss. Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten, an Berufsschulen auch den Lehrberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind der Schulbehörde erster Instanz zur Kenntnis zu bringen. Die Schulbehörde erster Instanz hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
 (4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) in den Lehrplänen vorzusehen sind, wird im II. Hauptstück für die einzelnen Schularten festgesetzt. Im Lehrplan kann bestimmt werden, daß zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Ferner kann in den Lehrplänen für Schulen für Berufstätige die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Besuches dieser Schulen ohne Einschränkung des Bildungszieles zweckmäßig ist. Weiters können auf Grund der Aufgaben der einzelnen Schularten sowie der österreichischen Schule (§ 2) durch schulautonome Lehrplanbestimmungen im Rahmen der Ermächtigung (Abs. 1) zusätzlich zu den im II. Hauptstück genannten Unterrichtsgegenständen weitere Pflichtgegenstände und verbindliche Übungen festgelegt werden.
 (4a) Betreuungspläne sind für die gegenstandsbezogene und individuelle Lernzeit ganztägiger Schulformen festzusetzen. Hiebei ist festzulegen, daß die Lernzeit der Festigung und Förderung der Unterrichtsarbeit im Unterrichtsteil, nicht jedoch der Erarbeitung neuer Lehrinhalte zu dienen hat. Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen. Die Bestimmungen über schulautonome Lehrplanbestimmungen finden Anwendung.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung Bedacht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40019368","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40079524","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 Schulversuche
 § 7. (1) Soweit dem Bund die Vollziehung auf dem Gebiet des Schulwesens zukommt, kann der zuständige Bundesminister oder mit dessen Zustimmung der Landesschulrat (Kollegium) zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen abweichend von den Bestimmungen des II. Hauptstückes Schulversuche an öffentlichen Schulen durchführen. Hiezu zählen auch Schulversuche zur Entwicklung neuer Lehrplaninhalte sowie zur Verbesserung didaktischer und methodischer Arbeitsformen (insbesondere sozialer Arbeitsformen) an einzelnen Schularten.
@@ -117,18 +114,18 @@ Schulversuche
 (3) Soweit bei der Durchführung von Schulversuchen an öffentlichen Pflichtschulen deren äußere Organisation berührt wird, bedarf es einer vorherigen Vereinbarung zwischen dem Bund und dem betreffenden Bundesland.
 (4) An Privatschulen mit Öffentlichkeitsrecht bedarf ein vom Schulerhalter beabsichtigter Schulversuch der Bewilligung des zuständigen Bundesministers, um die im Wege des Landesschulrates anzusuchen ist. Die Bewilligung ist zu erteilen, wenn die Bestimmungen des Abs. 1 erfüllt werden, ein Schulversuchsplan gemäß Abs. 2 vorliegt und der im Abs. 7 angeführte Hundertsatz nicht überschritten wird. Die Bewilligung umfaßt auch die Genehmigung des Schulversuchsplanes.
 (5) Vor der Einführung eines Schulversuches an einer Schule ist das Schulforum bzw. der Schulgemeinschaftsausschuß zu hören.
-(5a) Schulversuche dürfen an einer Schule nur eingerichtet werden, wenn die Erziehungsberechtigten von mindestens zwei Dritteln der Schüler und mindestens zwei Drittel der Lehrer der betreffenden Schule dem Schulversuch zustimmen. Ist ein Schulversuch nur für einzelne Klassen einer Schule geplant, darf ein derartiger Schulversuch nur eingerichtet werden, wenn die Erziehungsberechtigten von mindestens zwei Dritteln der Schüler, welche diese Klasse voraussichtlich besuchen werden, und mindestens zwei Drittel der Lehrer, welche in dieser Klasse voraussichtlich unterrichten werden, zustimmen; diese Zustimmung gilt auch für eine Fortsetzung des Schulversuches in den aufsteigenden Klassen. An Berufsschulen tritt an die Stelle der erforderlichen Zustimmung der Erziehungsberechtigten die entsprechende Zustimmung der Schüler. Dieser Absatz gilt nicht für Schulversuche zur Erprobung neuer Fachrichtungen an berufsbildenden Schulen und für Schulversuche an Akademien.
-(6) Die Schulversuche sind von der Schulbehörde erster Instanz, bei allgemeinbildenden Pflichtschulen von der Schulbehörde zweiter Instanz, zu betreuen, zu kontrollieren und auszuwerten, wobei Einrichtungen der Lehreraus- und -fortbildung herangezogen werden können. Hiebei kommt gemäß § 9 des Artikels II der 4. Schulorganisationsgesetz-Novelle, BGBl. Nr. 234/1971, für den betreffenden Bereich geschaffenen Einrichtungen zur Schulentwicklung beratende Tätigkeit zu.
+(5a) Schulversuche dürfen an einer Schule nur eingerichtet werden, wenn die Erziehungsberechtigten von mindestens zwei Dritteln der Schüler und mindestens zwei Drittel der Lehrer der betreffenden Schule dem Schulversuch zustimmen. Ist ein Schulversuch nur für einzelne Klassen einer Schule geplant, darf ein derartiger Schulversuch nur eingerichtet werden, wenn die Erziehungsberechtigten von mindestens zwei Dritteln der Schüler, welche diese Klasse voraussichtlich besuchen werden, und mindestens zwei Drittel der Lehrer, welche in dieser Klasse voraussichtlich unterrichten werden, zustimmen; diese Zustimmung gilt auch für eine Fortsetzung des Schulversuches in den aufsteigenden Klassen. An Berufsschulen tritt an die Stelle der erforderlichen Zustimmung der Erziehungsberechtigten die entsprechende Zustimmung der Schüler. Dieser Absatz gilt nicht für Schulversuche zur Erprobung neuer Fachrichtungen an berufsbildenden Schulen.
+(6) Die Schulversuche sind von der Schulbehörde erster Instanz, bei allgemeinbildenden Pflichtschulen von der Schulbehörde zweiter Instanz, zu betreuen, zu kontrollieren und auszuwerten, wobei Einrichtungen der Lehreraus- und -fortbildung herangezogen werden können. Hiebei kommt gemäß § 20b Abs. 1 Z 3 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, dem Bundesinstitut für Bildungsfoschung, Innovation und Entwicklung des Bildungswesens beratende Tätigkeit zu.
 (7) Die Anzahl der Klassen an öffentlichen Schulen, an denen Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an öffentlichen Schulen im Bundesgebiet, soweit es sich aber um Pflichtschulklassen handelt, 5 vH der Anzahl der Klassen an öffentlichen Pflichtschulen im jeweiligen Bundesland nicht übersteigen. Gleiches gilt sinngemäß für Privatschulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40067203","since":"2005-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40079526","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 § 8. Begriffsbestimmungen
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - a) Unter öffentlichen Schulen jene Schulen, die von gesetzlichen Schulerhaltern (Artikel 14 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215) errichtet und erhalten werden;
 - b) unter Privatschulen jene Schulen, die von anderen als den gesetzlichen Schulerhaltern errichtet und erhalten werden und gemäß den Bestimmungen des Privatschulgesetzes, BGBl. Nr. 244/1962, zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind;
-- c) unter Schülern auch Studierende an Schulen für Berufstätige und an Akademien;
+- c) unter Schülern auch Studierende an Schulen für Berufstätige;
 - d) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit oder im Falle des Religionsunterrichtes auf Grund der Bestimmungen des Religionsunterrichtsgesetzes vom Besuch abgemeldet worden sind;
 - e) unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen gewählt werden kann und der gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
 - f) unter verbindlichen Übungen jene Unterrichtsveranstaltungen, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit sind, und die nicht beurteilt werden;
@@ -144,7 +141,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
   - cc) jedenfalls Freizeit (einschließlich Verpflegung).
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40079531","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 8a","id":"NOR40079532","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
 § 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
@@ -471,6 +468,15 @@ Organisationsformen
 
 § 33. Klassenschülerzahl
 Die Klassenschülerzahl an der Polytechnischen Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart.
+
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40079537","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+
+5. Praxisschulen
+Organisation der Praxisschulen
+§ 33a. (1) In öffentliche Pädagogische Hochschulen als Praxisschulen eingegliederte Volksschulen oder Hauptschulen sind Bundesschulen.
+(2) Neben den in Abs. 1 genannten Praxisschulen können mit Zustimmung des Schulerhalters auch andere öffentliche Schulen als Praxisschulen herangezogen werden.
+(3) Für Praxisschulen gemäß Abs. 1 finden die für die betreffende Schulart geltenden Bestimmungen dieses Teiles mit der Maßgabe Anwendung, dass die näheren Festlegungen über den Aufbau, die Organisationsform, die Lehrer und die Klassenschülerzahl unter Bedachtnahme auf die landesgesetzlichen Bestimmungen desjenigen Bundeslandes, in dem die Pädagogische Hochschule ihren Sitz hat, sowie weiters unter Bedachtnahme auf die zusätzlichen Aufgaben der Praxisschulen gemäß § 23 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, durch den Rektor der Pädagogischen Hochschule zu treffen sind. Diese Festlegungen haben im Ziel- und Leistungsplan sowie im Ressourcenplan (§§ 30 und 31 des Hochschulgesetzes 2005) ihre Deckung zu finden und sind durch Anschlag in der Praxisschule kund zu machen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40019372","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
@@ -945,12 +951,10 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (4) Bei berufsbildenden höheren Bundesschulen für Berufstätige ist der im Abs. 2 angeführten Bezeichnung der Ausdruck „für Berufstätige“ anzufügen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40019382","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 94","id":"NOR40079539","since":"2007-10-01"} -->
 
 **TEIL C.**
-**Anstalten der Lehrerbildung und der Erzieherbildung.**
-**Abschnitt I.**
-**Höhere Anstalten der Lehrerbildung und der Erzieherbildung**
+**Höhere Anstalten der Lehrerbildung und der Erzieherbildung.**
 **1. Bildungsanstalten für Kindergartenpädagogik**
 **Aufgabe der Bildungsanstalten für Kindergartenpädagogik**
 § 94. (1) Die Bildungsanstalten für Kindergartenpädagogik haben die Aufgabe, den Schülern jene Berufsgesinnung sowie jenes Berufswissen und Berufskönnen zu vermitteln, die für die Erfüllung der Erziehungs- und Bildungsaufgaben in den Kindergärten erforderlich sind, und sie zugleich zur Universitätsreife zu führen.
@@ -1082,205 +1086,6 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 **§ 109. Bundes-Bildungsanstalten für Sozialpädagogik.**
 (1) Die öffentlichen Bildungsanstalten für Sozialpädagogik sind als „Bundes-Bildungsanstalten für Sozialpädagogik“ zu bezeichnen. Zur näheren Kennzeichnung kann neben der genannten Bezeichnung die Dauer des Lehrganges angeführt werden.
 (2) Bundes-Bildungsanstalten für Sozialpädagogik im Sinne des § 103 Abs. 4 führen die Bezeichnung „Bundesinstitut für Sozialpädagogik“.
-
-## § 110
-<!-- {"label":"§ 110","id":"NOR12128651","since":"1999-09-01"} -->
-
-Abschnitt II
-Akademien
-1. Berufspädagogische Akademien
-Aufgabe der Berufspädagogischen Akademien
-§ 110. Die Berufspädagogischen Akademien haben die Aufgabe,
-- 1. Personen, die eine höhere Schule, eine Meisterausbildung oder eine gleichwertige Befähigung erfolgreich abgeschlossen haben, im Rahmen einer Erstausbildung jene Berufsgesinnung sowie jenes Berufswissen und Berufskönnen zu vermitteln, das sie befähigt, den Lehrberuf des Berufsschullehrers, des Lehrers für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht an berufsbildenden mittleren und höheren Schulen, des Lehrers für den technischen und gewerblichen Fachunterricht an berufsbildenden mittleren und höheren Schulen sowie des Lehrers für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie) auszuüben, und
-- 2. in Kooperation mit den Pädagogischen Instituten Personen mit abgeschlossener Erstausbildung (Z 1) in einem Aufbaustudium zur Ausübung eines zusätzlichen in Z 1 genannten Lehramtes zu befähigen oder zur Erlangung zusätzlicher Befähigungen weiterzubilden.
-
-## § 111
-<!-- {"label":"§ 111","id":"NOR12128652","since":"1999-09-01"} -->
-
-**§ 111. Aufbau der Berufspädagogischen Akademien**
-(1) Das Diplomstudium (Erstausbildung) an Berufspädagogischen Akademien umfasst sechs Semester.
-(2) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen sowie Schul- und Erziehungspraxis.
-(3) Für jede Berufspädagogische Akademie sind zur schulpraktischen Ausbildung geeignete Schulen in der erforderlichen Zahl als Besuchsschulen zu bestimmen.
-(4) Die Berufspädagogischen Akademien können in folgende Abteilungen gegliedert werden:
-- a) Abteilung für das Lehramt für Berufsschulen,
-- b) Abteilung für das Lehramt für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht,
-- c) Abteilung für das Lehramt für den technischen und gewerblichen Fachunterricht,
-- d) Abteilung für das Lehramt für Textverarbeitung.
-(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 96/1999)
-(6) An den Berufspädagogischen Akademien sind Studienbibliotheken einzurichten, die der Lehrerausbildung und Lehrerfortbildung zu dienen haben.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 96/1999)
-
-## § 113
-<!-- {"label":"§ 113","id":"NOR12128653","since":"1999-09-01"} -->
-
-**§ 113. Aufnahmsvoraussetzungen**
-(1) Voraussetzung für die Aufnahme in eine Berufspädagogische
-Akademie, Abteilung für das Lehramt für Berufsschulen, ist:
-- a) für allgemeinbildende und betriebswirtschaftliche
-Unterrichtsgegenstände: die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule und eine einschlägige Ausbildung,
-- b) für die fachlich-theoretischen Unterrichtsgegenstände: die erfolgreiche Ablegung der Reifeprüfung einer einschlägigen höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und einer einschlägigen Lehrabschlußprüfung sowie der erfolgreiche Abschluß der Berufsschule oder eine gleichwertige einschlägige Befähigung,
-- c) für die fachlich-praktischen Unterrichtsgegenstände: der erfolgreiche Abschluß der achten Schulstufe sowie die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung,
-- d) in allen Fällen: die Zurücklegung einer Berufspraxis.
-(2) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für das Lehramt für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht, ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule.
-(3) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für das Lehramt für den technischen und gewerblichen Fachunterricht, ist:
-- a) für die fachlich-theoretischen Unterrichtsgegenstände: die erfolgreiche Ablegung einer Reifeprüfung einer einschlägigen höheren technischen oder gewerblichen Lehranstalt, wenn jedoch eine solche nicht besteht, die erfolgreiche Ablegung einer Reifeprüfung und einer einschlägigen Lehrabschlußprüfung und der erfolgreiche Abschluß der Berufsschule oder eine gleichwertige einschlägige Befähigung;
-- b) für die fachlich-praktischen Unterrichtsgegenstände: der erfolgreiche Abschluß der achten Schulstufe sowie die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung;
-- c) in beiden Fällen: die Zurücklegung einer Berufspraxis.
-(4) Voraussetzung für die Aufnahme in eine Berufspädagogische Akademie, Abteilung für das Lehramt für Textverarbeitung, ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule.
-(5) Die Studienkommission hat in den Studienplänen für die einzelnen Lehramtsdiplomstudien auf der Grundlage der Abs. 1 bis 4 nähere Festlegungen über die Aufnahmsvoraussetzungen zu treffen.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 96/1999)
-
-## § 114
-<!-- {"label":"§ 114","id":"NOR40019386","since":"2001-07-13"} -->
-
-Diplomprüfung für das Lehramt
-§ 114. (1) Die Ausbildung an den Berufspädagogischen Akademien schließt ab:
-- a) beim Lehramt für Berufsschulen mit der Diplomprüfung für das Lehramt an Berufsschulen;
-- b) beim Lehramt für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht mit der Diplomprüfung für das Lehramt für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht an berufsbildenden mittleren und höheren Schulen;
-- c) beim Lehramt für den technischen und gewerblichen Fachunterricht mit der Diplomprüfung für das Lehramt für den technischen und gewerblichen Fachunterricht an berufsbildenden mittleren und höheren Schulen;
-- d) beim Lehramt für Textverarbeitung mit der Diplomprüfung für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie).
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 77/2001)
-
-## § 115
-<!-- {"label":"§ 115","id":"NOR12128655","since":"1999-09-01"} -->
-
-§ 115. Lehrer
-(1) Für jede Berufspädagogische Akademie sind ein Direktor sowie die erforderliche Zahl an Abteilungsleitern und Akademielehrern zu bestellen. Für die Bestellung von Lehrbeauftragten sind die Bestimmungen des § 123 Abs. 2 anzuwenden.
-(2) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
-
-## § 116
-<!-- {"label":"§ 116","id":"NOR12118527","since":"1983-09-01"} -->
-
-**§ 116. Berufspädagogische Akademien des Bundes**
-Die öffentlichen Berufspädagogischen Akademien führen die Bezeichnung „Berufspädagogische Akademien des Bundes“. Zur näheren Kennzeichnung kann neben dieser Bezeichnung die Abteilung angeführt werden.
-
-## § 117
-<!-- {"label":"§ 117","id":"NOR40019387","since":"2001-07-13"} -->
-
-**§ 117. Kuratorien der Berufspädagogischen Akademien des Bundes**
-(1) An jeder Berufspädagogischen Akademie des Bundes ist ein Kuratorium einzurichten, dem die unmittelbare Verwaltung der Berufspädagogischen Akademie auf dem Gebiete der Schulerhaltung, die Erstattung von Dreiervorschlägen für die Bestellung des Direktors, der Abteilungsleiter und der Lehrer der Berufspädagogischen Akademie sowie die Beratung des Direktors obliegen.
-(2) Dem Kuratorium haben als Mitglieder anzugehören:
-- a) mit beschließender Stimme:
-der Präsident des Landesschulrates (der Amtsführende Präsident des Landesschulrates), in dessen örtlichem Zuständigkeitsbereich die Berufspädagogische Akademie des Bundes liegt, als Vorsitzender und zehn weitere vom Kollegium des Landesschulrates zu bestellende Mitglieder;
-- b) mit beratender Stimme:
-der Amtsdirektor des Landesschulrates, der (die) für die berufsbildenden Schulen zuständige(n) Landesschulinspektor(en), der Direktor der Berufspädagogischen Akademie des Bundes und vier weitere vom Lehrerkollegium der Berufspädagogischen Akademie des Bundes aus seiner Mitte zu entsendende Lehrer sowie zwei Vertreter der Studierenden und je ein Vertreter der Kammer der gewerblichen Wirtschaft und der Arbeiterkammer des betreffenden Bundeslandes.
-(3) Die nach Abs. 2 lit. a stimmberechtigten Mitglieder des Kuratoriums sind nach dem Stärkeverhältnis der Parteien im Landtag zu bestellen. Für jedes stimmberechtigte Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen.
-(4) Zur Beschlußfassung im Kuratorium ist die Anwesenheit von mindestens der Hälfte der nach Abs. 2 lit. a stimmberechtigten Mitglieder des Kuratoriums erforderlich. Jedem stimmberechtigten Mitglied kommt eine Stimme zu. Eine Übertragung der Stimme auf eine andere Person ist unzulässig und unwirksam. Die Beschlüsse werden mit absoluter Stimmenmehrheit gefaßt. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
-(5) Der Amtsführende Präsident des Landesschulrates ist berechtigt, an den Sitzungen des Kuratoriums, in denen der Landeshauptmann als Präsident des Landesschulrates den Vorsitz führt, mit beratender Stimme teilzunehmen.
-(6) Die näheren Bestimmungen über die Entsendung der Mitglieder, die Beratung, die Beschlußfassung, das Zusammentreten und die Geschäftsbehandlung der Kuratorien der Berufspädagogischen Akademien des Bundes sind vom zuständigen Bundesminister durch eine Verordnung über die Geschäftsordnung der Kuratorien der Berufspädagogischen Akademien des Bundes festzusetzen.
-
-## § 118
-<!-- {"label":"§ 118","id":"NOR12128657","since":"1999-09-01"} -->
-
-**2. Pädagogische Akademien**
-**Aufgabe der Pädagogischen Akademien**
-§ 118. Die Pädagogischen Akademien haben die Aufgabe,
-- 1. Personen, die eine höhere Schule erfolgreich abgeschlossen haben, im Rahmen einer Erstausbildung jene Berufsgesinnung sowie jenes Berufswissen und Berufskönnen zu vermitteln, das sie befähigt, den Lehrberuf des Volksschullehrers, des Hauptschullehrers, des Sonderschullehrers und des Lehrers für Polytechnische Schulen auszuüben, und
-- 2. in Kooperation mit den Pädagogischen Instituten Personen mit abgeschlossener Erstausbildung (Z 1) in einem Aufbaustudium zur Ausübung eines zusätzlichen in Z 1 genannten Lehramtes zu befähigen oder zur Erlangung zusätzlicher Befähigungen weiterzubilden.
-
-## § 119
-<!-- {"label":"§ 119","id":"NOR40074658","since":"2006-09-01"} -->
-
-§ 119. Aufbau der Pädagogischen Akademien
-(1) Die Pädagogischen Akademien können in folgende Abteilungen gegliedert werden:
-- 1. Abteilung für das Lehramt für Volksschulen,
-- 2. Abteilung für das Lehramt für Hauptschulen und für Polytechnische Schulen,
-- 3. Abteilung für das Lehramt für Sonderschulen,
-- 4. Abteilung für die Übungsschule,
-- 5. Abteilung für die schulpraktische Ausbildung.
-(2) Die Studiengänge haben 6 Semester zu umfassen.
-(3) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen sowie Schul- und Erziehungspraxis.
-(4) Jeder Pädagogischen Akademie ist eine Übungsschule einzugliedern. Diese kann umfassen: eine Volksschule, eine Hauptschule und eine Sonderschule. Neben den Übungsschulen sind geeignete Schulen in der erforderlichen Zahl als Besuchsschulen zu bestimmen, wobei auch Polytechnische Schulen mit einzuschließen sind.
-(5) Die Übungsschule hat die Aufgabe, an der Einführung der Studierenden in die Erziehungs- und Unterrichtspraxis mitzuwirken sowie neue Wege der Unterrichtsgestaltung zu erproben. Die Besuchsschule hat insbesondere die Aufgabe, die erziehungs- und unterrichtspraktische Ausbildung im Hinblick auf die Schulwirklichkeit zu ergänzen und zu festigen.
-(6) Die Übungsvolksschule ist als vierklassige Volksschule für die erste bis vierte Schulstufe zu führen; sie kann auch eine Vorschulstufe umfassen. Die Zahl der Schüler in einer Klasse der Übungsvolksschule darf 30 nicht übersteigen. Insoweit die Ausführungsgesetzgebung des Landes, in dem die Pädagogische Akademie ihren Standort hat, für Volksschulen keine Trennung des Unterrichtes in Bewegung und Sport nach Geschlechtern vorsieht (§ 8a Abs. 3 lit. a), kann der Leiter der Pädagogischen Akademie den gemeinsamen Unterricht von Knaben und Mädchen in Bewegung und Sport an der Übungsvolksschule vorsehen.
-(7) Die Übungshauptschule umfaßt vier Schulstufen. Jeder Schulstufe hat eine Klasse zu entsprechen. Die Schüler einer Schulstufe sind in den Pflichtgegenständen Deutsch, Mathematik und lebende Fremdsprache entsprechend der Einstufung in die Leistungsgruppen nach Möglichkeit in Schülergruppen, in den übrigen Unterrichtsgegenständen ohne Berücksichtigung ihrer Leistungsfähigkeit in Klassen zusammenzufassen. Die Zahl der Schüler in einer Klasse der Übungshauptschule darf 30 nicht übersteigen.
-(8) Eine Übungssonderschule hat eine mindestens dreiklassige Allgemeine Sonderschule sowie mindestens eine Klasse für mehrfach behinderte Kinder zu umfassen. Die Zahl der Schüler in einer Klasse einer Übungssonderschule darf höchstens 15 betragen, in Klassen mit mehrfach behinderten Kindern höchstens 10.
-(8a) Übungsschulen können auch als ganztägige Schulen geführt werden.
-(8b) In den Schuljahren 2006/07 und 2007/08 können in Übungsvolksschulen Sprachförderkurse geführt werden. Sprachförderkurse dauern höchstens ein Unterrichtsjahr und können auch schulstufenübergreifend geführt werden. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen. § 9 Abs. 4 und § 10 Abs. 5 sind anzuwenden.
-(9) An den Pädagogischen Akademien sind Studienbibliotheken einzurichten, die der Lehrerausbildung und der Lehrerfortbildung zu dienen haben.
-(10) (Anm.: aufgehoben durch BGBl. I Nr. 96/1999)
-
-## § 121
-<!-- {"label":"§ 121","id":"NOR12118532","since":"1978-09-01"} -->
-
-§ 121. Aufnahmsvoraussetzungen
-Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule. Ferner ist die körperliche Eignung für die Ausbildung an der Pädagogischen Akademie nachzuweisen.
-
-## § 122
-<!-- {"label":"§ 122","id":"NOR40019388","since":"2001-07-13"} -->
-
-**Diplomprüfung für das Lehramt**
-§ 122. (1) Die Ausbildung an den Pädagogischen Akademien schließt ab:
-- a) beim Lehramt für Volksschulen mit der Diplomprüfung für das Lehramt an Volksschulen;
-- b) beim Lehramt für Hauptschulen und für Polytechnische Schulen mit der Diplomprüfung für das Lehramt an Hauptschulen und an Polytechnischen Schulen;
-- c) beim Lehramt für Sonderschulen mit der Diplomprüfung für das Lehramt an Sonderschulen.
-Sofern die Ausbildung im Diplomstudium für das Lehramt an Hauptschulen und an Polytechnischen Schulen einen nur an einer dieser Schularten geführten Unterrichtsgegenstand erfasst, hat sich die Diplomprüfung auf diesen Bereich zu beschränken.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 77/2001)
-
-## § 123
-<!-- {"label":"§ 123","id":"NOR12128660","since":"1999-09-01"} -->
-
-§ 123. Lehrer
-(1) Für jede Pädagogische Akademie sind ein Direktor sowie die erforderliche Zahl an Abteilungsleitern und Akademielehrern zu bestellen.
-(2) Bei Bedarf können Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
-(3) Der Unterricht in den Klassen der Übungsvolksschule und der Übungssonderschule mit der Volksschule vergleichbarer Organisationsform ist, von einzelnen Gegenständen abgesehen, durch Klassenlehrer zu erteilen. Der Unterricht in den Klassen der Übungshauptschule und der Übungssonderschule mit der Hauptschule vergleichbarer Organisationsform ist durch Fachlehrer zu erteilen.
-(4) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
-(5) An ganztägigen Übungsschulen sind für die gegenstandsbezogene Lernzeit die erforderlichen Lehrer und für die individuelle Lernzeit und die Freizeit die erforderlichen Lehrer oder Erzieher zu bestellen.
-
-## § 124
-<!-- {"label":"§ 124","id":"NOR40019389","since":"2001-07-13"} -->
-
-§ 124. Pädagogische Akademien des Bundes.
-(1) Die öffentlichen Pädagogischen Akademien haben die Bezeichnung „Pädagogische Akademien des Bundes“ unter Anführung des Bundeslandes, in dem sie errichtet sind, zu führen.
-(2) An jeder Pädagogischen Akademie des Bundes ist ein Kuratorium einzurichten, dem die unmittelbare Verwaltung der Pädagogischen Akademie auf dem Gebiete der Schulerhaltung, die Erstattung von Dreiervorschlägen für die Bestellung des Direktors, der Abteilungsleiter und der Lehrer der Pädagogischen Akademie sowie die Beratung des Direktors obliegen.
-(3) Dem Kuratorium haben als Mitglieder anzugehören:
-- a) mit beschließender Stimme:
-Der Präsident des Landesschulrates (der Amtsführende Präsident des Landesschulrates) als Vorsitzender und zehn weitere vom Kollegium des Landesschulrates zu bestellende Mitglieder;
-- b) mit beratender Stimme:
-Der Amtsdirektor des Landesschulrates, der (die) für die Volks-, Haupt- und Sonderschulen zuständige(n) Landesschulinspektor(en), der Direktor der Pädagogischen Akademie des Bundes und drei weitere vom Lehrerkollegium der Pädagogischen Akademie des Bundes aus seiner Mitte zu entsendende Lehrer sowie zwei Vertreter der Studierenden.
-(4) Die nach Abs. 3 lit. a stimmberechtigten Mitglieder des Kuratoriums sind nach dem Stärkeverhältnis der Parteien im Landtag zu bestellen. Für jedes stimmberechtigte Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen.
-(5) Zur Beschlußfassung im Kuratorium ist die Anwesenheit von mindestens der Hälfte der nach Abs. 3 lit. a stimmberechtigten Mitglieder des Kuratoriums erforderlich. Jedem stimmberechtigten Mitglied kommt eine Stimme zu. Eine Übertragung der Stimme auf eine andere Person ist unzulässig und unwirksam. Die Beschlüsse werden mit absoluter Stimmenmehrheit gefaßt. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
-(6) Der Amtsführende Präsident des Landesschulrates ist berechtigt, an den Sitzungen des Kuratoriums, in denen der Landeshauptmann als Präsident des Landesschulrates den Vorsitz führt, mit beratender Stimme teilzunehmen.
-(7) Die näheren Bestimmungen über die Entsendung der Mitglieder, die Beratung, die Beschlußfassung, das Zusammentreten und die Geschäftsbehandlung der Kuratorien der Pädagogischen Akademien des Bundes sind vom zuständigen Bundesministerium für Unterricht durch eine Verordnung über die Geschäftsordnung der Kuratorien der Pädagogischen Akademien des Bundes festzusetzen.
-
-## § 125
-<!-- {"label":"§ 125","id":"NOR12128662","since":"1999-09-01"} -->
-
-**3. Pädagogische Institute**
-**Aufgabe der Pädagogischen Institute**
-§ 125. Die Pädagogischen Institute haben die Aufgabe,
-- 1. Personen mit abgeschlossener Erstausbildung fortzubilden,
-- 2. Unterrichtspraktikanten gemäß § 11 des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, in Lehrgängen zur konkreten Einführung in die praktische Unterrichtstätigkeit und zur theoretischen und praktischen Begleitung der Unterrichtspraxis auszubilden,
-- 3. in einem Dienstverhältnis zum Bund oder zu einem Land stehende Lehrer, die eine höhere Schule, eine Meisterausbildung oder eine gleichwertige Befähigung erfolgreich abgeschlossen haben, im Rahmen des ersten Studienabschnittes der Erstausbildung auf den zweiten Studienabschnitt des betreffenden Lehramtsdiplomstudiums vorzubereiten und
-- 4. in Kooperation mit den Berufspädagogischen Akademien bzw. mit den Pädagogischen Akademien Personen mit abgeschlossener Erstausbildung in einem Aufbaustudium unter sinngemäßer Anwendung der §§ 110, 113, 114, 118, 121 und 122 zur Ausübung eines zusätzlichen Lehramtes zu befähigen oder zur Erlangung zusätzlicher Befähigungen weiterzubilden.
-Ferner können an Pädagogischen Instituten Personen, die die Ausbildung an einer Bildungsanstalt für Kindergartenpädagogik oder einer Bildungsanstalt für Sozialpädagogik erfolgreich abgeschlossen haben, fortgebildet werden.
-
-## § 126
-<!-- {"label":"§ 126","id":"NOR12118537","since":"1993-09-01"} -->
-
-**Aufbau der Pädagogischen Institute**
-§ 126. (1) Die Pädagogischen Institute sind in folgende Abteilungen zu gliedern:
-- a) Abteilung für Lehrer an allgemeinbildenden Pflichtschulen,
-- b) Abteilung für Lehrer an Berufsschulen,
-- c) Abteilung für Lehrer an allgemeinbildenden höheren Schulen (die auch der Fortbildung der Lehrer an Bildungsanstalten für Kindergartenpädagogik und Bildungsanstalten für Sozialpädagogik dient),
-- d) Abteilung für Lehrer an berufsbildenden Schulen (ausgenommen die Berufsschullehrer).
-Die Einrichtung einzelner Abteilungen kann entfallen, wenn im betreffenden Bundesland diese Abteilungen an einem anderen öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen Institut bestehen.
-(2) Die Bildungsaufgaben der Pädagogischen Institute sind durch Vorlesungen, Seminare und Übungen zu erfüllen, die auch abteilungsübergreifend geführt werden können, sofern dies vom Inhalt der Veranstaltung zweckmäßig ist; sie können auch im Zusammenwirken mit Pädagogischen Akademien und Berufspädagogischen Akademien, mit Universitäten und Hochschulen sowie mit Einrichtungen der Erwachsenenbildung durchgeführt werden.
-
-## § 127
-<!-- {"label":"§ 127","id":"NOR12118539","since":"1983-09-01"} -->
-
-**Lehrer**
-§ 127. (1) Für jede Abteilung ist ein Leiter zu bestellen. In begründeten Fällen kann ein Leiter mit der Leitung einer weiteren Abteilung betraut werden.
-(2) Die Leitung des Pädagogischen Institutes obliegt abwechselnd jeweils einem Leiter einer Abteilung für die Höchstdauer von drei Jahren in der im § 126 Abs. 1 genannten Reihenfolge der Abteilungen; ist der Leiter einer Abteilung mit der Leitung einer weiteren Abteilung betraut, bleibt in der Reihenfolge die weitere Abteilung außer Betracht.
-(3) Für jedes Pädagogische Institut sind die erforderlichen Lehrer bzw. Lehrbeauftragten zu bestellen. Für die Bestellung von Lehrbeauftragten sind die Bestimmungen des § 123 Abs. 2 anzuwenden.
-(4) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
-
-## § 128
-<!-- {"label":"§ 128","id":"NOR12118540","since":"1983-09-01"} -->
-
-**Pädagogische Institute des Bundes**
-§ 128. Die vom Bund erhaltenen Pädagogischen Institute haben die Bezeichnung „Pädagogische Institute des Bundes“ unter Anführung des Bundeslandes, in dem sie errichtet sind, zu führen.
 
 ## § 128a
 <!-- {"label":"§ 128a","id":"NOR40079540","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
@@ -1435,12 +1240,6 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 4. § 129 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft,
 - 5. § 3 Abs. 2 Z 3 und Abs. 5, § 8a Abs. 3a, die Überschrift des Teil C Abschnitt I des II. Hauptstückes, Teil C Abschnitt II des II. Hauptstückes (§§ 110 bis 128) sowie § 131e treten mit Ablauf des 30. September 2007 außer Kraft,
 - 6. (Grundsatzbestimmung) § 4 Abs. 4, § 8a Abs. 3, § 8b Abs. 3, § 8d Abs. 3 sowie § 130 Abs. 3 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Oktober 2007 in Kraft bzw. mit Ablauf des 30. September 2007 außer Kraft zu setzen.
-
-## § 131e
-<!-- {"label":"§ 131e","id":"NOR40019392","since":"2001-07-13"} -->
-
-§ 131e. (1) Zur Vorbereitung der Entwicklung von Hochschulstudien für die Ausbildung der Pflichtschullehrer im Sinne des § 1 des Bundesgesetzes über die Studien an Akademien und über die Schaffung von Hochschulen für pädagogische Berufe können Versuche an Akademien durchgeführt werden. Die Genehmigung durch den zuständigen Bundesminister darf nur dann erfolgen, wenn die Bedeckung der finanziellen Auswirkungen gegeben ist, die erforderlichen organisatorischen und inhaltlichen Voraussetzungen vorliegen und die Evaluierungs- und Planungskommission positiv Stellung genommen hat. Der Versuch an einer Akademie bedarf eines Antrages oder der Anhörung der Studienkommission der Akademie, an der das Studium durchgeführt wird. Wird ein Versuch von mehreren Akademien gemeinsam durchgeführt, so ist die Anhörung aller beteiligten Akademien erforderlich. Dem örtlich zuständigen Landesschulrat und bei Religionspädagogischen Akademien und Religionspädagogischen Instituten den jeweils kirchlichen oder religionsgesellschaftlichen Stellen ist Gelegenheit zur Stellungnahme zu geben. Die Durchführung eines Versuches an einer Akademie ist an der betreffenden Akademie auf geeignete Weise kundzumachen.
-(2) Für Schulversuche im Sinne des Abs. 1 ist § 7 Abs. 1 bis 4, 6 und 7 sinngemäß anzuwenden.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
