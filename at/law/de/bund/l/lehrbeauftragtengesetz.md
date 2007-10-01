@@ -76,7 +76,7 @@ Formen des Fernunterrichtes oder des Fernstudiums einbezogen, sind die im Lehr- 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40091605","since":"2007-10-01","amended_by":"BGBl. I Nr. 71/2007"} -->
 
-§ 3. Der Bundesminister für Unterricht, Kunst und Kultur, bezüglich der land- und forstwirtschaftlichen Lehranstalten jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat durch Verordnung oder im Einzelfall festzulegen, welche Lehr- bzw. Unterrichtsveranstaltungen in die einzelnen Gruppen von Lehr- bzw. Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
+§ 3. Der Bundesminister für Unterricht, Kunst und Kultur, bezüglich der land- und forstwirtschaftlichen Lehranstalten und der Hochschule für Agrar- und Umweltpädagogik Wien jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat durch Verordnung oder im Einzelfall festzulegen, welche Lehr- bzw. Unterrichtsveranstaltungen in die einzelnen Gruppen von Lehr- bzw. Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40091608","since":"2007-10-01","amended_by":"BGBl. I Nr. 71/2007"} -->
