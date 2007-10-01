@@ -13,17 +13,17 @@ language_status: "official"
 # Bundes-Personalvertretungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40053716","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40089071","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-ABSCHNITT I
+**ABSCHNITT I**
 Personalvertretung bei den Dienststellen des Bundes.
-Geltungsbereich
+**Geltungsbereich**
 § 1. (1) Dieser Abschnitt gilt, soweit die Abschnitte II, III und V keine Sonderregelungen enthalten, für alle Dienststellen des Bundes, nicht jedoch für jene Betriebe, auf die der II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, anzuwenden ist.
 (2) Bedienstete im Sinne dieses Bundesgesetzes sind
 - 1. Bundesbeamte des Dienststandes,
 - 2. Personen, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen,
 - 3. Lehrlinge des Bundes,
-- 4. Landeslehrer an den Akademien nach dem Akademien-Studiengesetz 1999, BGBl. I Nr. 94/1999.
+- 4. Landeslehrer an Pädagogischen Hochschulen gemäß § 1 Abs. 1 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006.
 (3) Dieser Abschnitt ist auf die Richter und auf die Richteramtsanwärter nicht anzuwenden.
 (4) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (5) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt und die einzelnen Bundesministerien sowie Dienststellen, die keinem Bundesministerium nachgeordnet sind. Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
@@ -196,7 +196,7 @@ hinsichtlich derer der Dienststellenausschuß Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40089074","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40089075","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -243,9 +243,9 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40066888","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40089076","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Zentralausschüsse
+**Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
 - 1. beim Bundesministerium für Inneres zwei, und zwar je einer für
   - a) die Bediensteten der Landespolizeikommanden sowie der ihnen nachgeordneten Dienststellen, des Bundeskriminalamtes, des Einsatzkommandos Cobra, des Bundesamtes für Verfassungsschutz und Terrorismusbekämpfung sowie der ihm nachgeordneten Landesämter, der Sicherheitsakademie einschließlich der ihr nachgeordneten Bildungszentren, sowie alle Bediensteten der Besoldungsgruppen Exekutivdienst und Wachebeamte bzw. die in vertraglicher Verwendung stehenden Exekutivbediensteten, unbeschadet der Zugehörigkeit zu einer bestimmten Dienststelle (Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens),
@@ -255,14 +255,14 @@ Zentralausschüsse
   - b) die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
   - c) die Bediensteten des Exekutivdienstes der Justizanstalten,
   - d) die nicht dem Exekutivdienst zugeordneten Bediensteten des Planstellenbereiches Justizanstalten und die Beamten der Bewährungshilfe,
-- 3. beim Bundesministerium für Bildung, Wissenschaft und Kultur sechs, und zwar je einer für
-  - a) die Bundeslehrer an allgemeinbildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
-  - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung mit Ausnahme der lit. c und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
-  - c) die Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien, Pädagogischen Instituten, land- und forstwirtschaftlichen Berufspädagogischen Akademien und Berufspädagogischen Instituten nach dem Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, sowie an Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962,
-  - d) die beim Bundesministerium für Bildung, Wissenschaft und Kultur und den nachgeordneten Dienststellen im Bereich Bildung und Kultur verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher, sowie Beamte an den Bundesmuseen und der Österreichischen Nationalbibliothek
-  - e) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
-  - f) Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer, Bedienstete an den nachgeordneten Dienststellen im Bereich Wissenschaft sowie Bundesbedienstete an den wissenschaftlichen Anstalten (mit Ausnahme der Bundesmuseen und der Österreichischen Nationalbibliothek).
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 76/2004)
+- 3. beim Bundesministerium für Unterricht, Kunst und Kultur vier, und zwar je einer für
+  - a) die Bundeslehrer an allgemein bildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
+  - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
+  - c) die Bundeslehrer an Pädagogischen Hochschulen gemäß § 1 Abs. 1 Hochschulgesetz 2005 sowie an Einrichtungen gemäß § 4 Hochschulgesetz 2005,
+  - d) die beim Bundesministerium für Unterricht, Kunst und Kultur und den nachgeordneten Dienststellen verwendeten Bundesbediensteten (ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher und die an Pädagogischen Hochschulen und Einrichtungen gemäß § 4 Hochschulgesetz 2005 verwendeten Bundeslehrer) sowie Beamte an den Bundesmuseen und der Österreichischen Nationalbibliothek,
+- 4. beim Bundesministerium für Wissenschaft und Forschung zwei, und zwar je einer für
+  - a) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
+  - b) die beim Bundesministerium für Wissenschaft und Forschung, an den nachgeordneten Dienststellen und an den wissenschaftlichen Anstalten (mit Ausnahme der Bundesmuseen und der Österreichischen Nationalbibliothek) verwendeten Bundesbediensteten, Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer.
 - 5. beim Bundesministerium für Verkehr, Innovation und Technologie zwei, und zwar je einer für
   - a) die Bediensteten mit Ausnahme der Post- und Fernmeldehoheitsverwaltung und
   - b) die Bediensteten der Post- und Fernmeldehoheitsverwaltung,
@@ -512,18 +512,20 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) Anläßlich der erstmaligen Wahl der Personalvertretungen obliegt die Bestellung der Wahlausschüsse den Leitern der Dienststellen, bei denen diese Ausschüsse zu bilden sind. Bei der erstmaligen Zusammensetzung der Wahlausschüsse ist davon auszugehen, daß jede für den betreffenden Ausschuß wahlwerbende Gruppe mindestens einen Vertreter entsenden kann, und zwar auch dann, wenn dadurch die in den §§ 16 Abs. 2, 17 Abs. 1 und 18 Abs. 1 festgelegten Zahlen der Mitglieder der Wahlausschüsse überschritten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40010259","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 35","id":"NOR40089078","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-ABSCHNITT II
-Sonderbestimmungen für Bundeslehrer
-§ 35. (1) Bundeslehrer, die am Tage der Ausschreibung der Wahl bei einer anderen Dienststelle des Bundes als einer Schule verwendet werden, sind für die Wahl des Dienststellenausschusses bei dieser Dienststelle wahlberechtigt.
-(2) Bundeslehrer, die am Tag der Ausschreibung der Wahl nicht an einer Dienststelle des Bundes verwendet werden, sind nur für folgende Organe der Personalvertretung wahlberechtigt:
+**ABSCHNITT II**
+**Sonderbestimmungen für Bundeslehrer**
+§ 35. (1) Bundeslehrer, die am Tage der Ausschreibung der Wahl bei einer anderen Dienststelle des Bundes als einer Schule (Pädagogischen Hochschule) verwendet werden, sind für die Wahl des Dienststellenausschusses bei dieser Dienststelle wahlberechtigt.
+(2) Bundeslehrer, die am Tag der Ausschreibung der Wahl nicht an einer Dienststelle des Bundes verwendet werden, sind nur für folgende
+Organe der Personalvertretung wahlberechtigt:
 - 1. für den Zentralausschuß und
 - 2. für den nach ihrem Dienstort zuständigen Fachausschuß, wenn ein solcher für Bundeslehrer an vergleichbaren Bundesschulen besteht.
-(3) Wenn der betreffende Schulerhalter zustimmt, können diese Bundeslehrer auch Vertrauenspersonen an der Schule wählen, der sie zur Dienstleistung zugeteilt sind. Für die Anzahl und die Aufgaben der Vertrauenspersonen gelten die Bestimmungen über den Dienststellenausschuß, für die Wahl der Vertrauenspersonen die Bestimmungen über den Dienststellenwahlausschuß.
-(4) Hat der Schulerhalter der Wahl von Vertrauenspersonen nicht zugestimmt und besteht daher kein Wahlausschuß nach Abs. 3, so obliegen die Aufgaben des Dienststellenwahlausschusses
-- 1. für die Bundeslehrer an privaten Pädagogischen und Berufspädagogischen Akademien dem entsprechenden Zentralwahlausschuß beim Bundesministerium für Bildung, Wissenschaft und Kultur und
-- 2. für die Bundeslehrer an sonstigen Privatschulen dem zuständigen Fachwahlausschuß beim Landesschulrat.
+(3) Wenn der betreffende Rechtsträger zustimmt, können diese Bundeslehrer auch Vertrauenspersonen an der Schule oder der Einrichtung gemäß § 4 Hochschulgesetz 2005 wählen, der sie zur Dienstleistung zugeteilt sind. Für die Anzahl und die Aufgaben der Vertrauenspersonen gelten die Bestimmungen über den Dienststellenausschuss, für die Wahl der Vertrauenspersonen die Bestimmungen über den Dienststellenwahlausschuss.
+(4) Hat der Rechtsträger der Wahl von Vertrauenspersonen nicht zugestimmt und besteht daher kein Wahlausschuss nach Abs. 3, so obliegen die Aufgaben des Dienststellenwahlausschusses
+- 1. für die Bundeslehrer an Einrichtungen gemäß § 4 Hochschulgesetz
+2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Unterricht, Kunst und Kultur und
+- 2. für die Bundeslehrer an Privatschulen dem zuständigen Fachwahlausschuss beim Landesschulrat.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40010260","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -667,6 +669,14 @@ im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwe
 § 42b. (1) Für alle beim Bundesministerium für Inneres bereits eingerichteten oder ab 1. Juli 2005 einzurichtenden Personalvertretungsorgane sind für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane Neuwahlen durchzuführen. § 20 ist anzuwenden.
 (2) Die Personalvertretungen bei Polizeiinspektionen auf Bezirks- und Stadtebene gelten für die Durchführung der Neuwahl nach Abs. 1 mit der Personalvertretung bei dem betreffenden Bezirks- oder Stadtpolizeikommando als zusammengefasst im Sinne des § 4 Abs. 1. Darüber hinausgehende Verordnungen gemäß § 4 Abs. 3 sind längstens bis 31. August 2005 zu erlassen. Die Erlassung der Verordnungen sowie die Vorbereitung und die Durchführung der Wahlen für den Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens erfolgt von den Zentralausschüssen gemäß § 42a Abs. 1 Z 1 im Einvernehmen.
 (3) Die §§ 24 und 24a sind mit der Maßgabe anzuwenden, dass sämtliche Wahlausschüsse vom jeweils zuständigen Zentralausschuss gemäß § 42a Abs. 1 Z 1 und 2 in sinngemäßer Anwendung der §§ 16ff zu bestellen sind. Bei der Zusammensetzung der Wahlausschüsse ist auf das Verhältnis der Mandatsstärken der in den jeweiligen bisherigen Personalvertretungsorganen vertretenen Wählergruppen Bedacht zu nehmen. § 34 Abs. 2 zweiter Satz gilt sinngemäß.
+
+## § 42c
+<!-- {"label":"§ 42c","id":"NOR40089082","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 53/2007**
+**Weiterführung der Geschäfte**
+§ 42c. (1) Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nimmt der gemäß § 13 Abs. 1 Z 3 lit. c in der bis zum 30. September 2007 geltenden Fassung beim Bundesministerium für Unterricht, Kunst und Kultur eingerichtete Zentralausschuss für die Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien, Pädagogischen Instituten, land- und forstwirtschaftlichen Berufspädagogischen Akademien und Berufspädagogischen Instituten nach dem Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, sowie an Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962, die Aufgaben weiter wahr, die dem ab 1. Oktober 2007 gemäß § 13 Abs. 1 Z 3 lit. c beim Bundesministerium für Unterricht, Kunst und Kultur eingerichteten Zentralausschuss für die Bundeslehrer an Pädagogischen Hochschulen gemäß § 1 Abs. 1 Hochschulgesetz 2005 sowie an Einrichtungen gemäß § 4 Hochschulgesetz 2005 zukommen.
+(2) Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nehmen die im Bereich der Pädagogischen Akademien, Berufspädagogischen Akademien, Pädagogischen Institute, land- und forstwirtschaftlichen Berufspädagogischen Akademien und Berufspädagogischen Institute nach dem Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, am 30. September 2007 eingerichteten Dienststellenausschüsse die Aufgaben weiter wahr, die den Dienststellenausschüssen bei den Pädagogischen Hochschulen gemäß § 1 Abs. 1 Hochschulgesetz 2005 zukommen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40031487","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
