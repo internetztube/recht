@@ -1536,12 +1536,12 @@ Dienstalterszulage
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR40089000","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Besondere Dienstalterszulage
+**Besondere Dienstalterszulage**
 § 50a. (1) Einem Universitätsprofessor, der eine fünfzehnjährige Dienstzeit in dieser Verwendungsgruppe im Dienststand an österreichischen Universitäten aufweist und vier Jahre im Dienststand im Bezug der Dienstalterszulage gemäß § 50 Abs. 4 gestanden ist, gebührt ab dem Zusammentreffen beider Voraussetzungen eine ruhegenußfähige besondere Dienstalterszulage in der Höhe der Dienstalterszulage gemäß § 50 Abs. 4.
 (2) § 48 Abs. 3 und 5 ist auf die besondere Dienstalterszulage nicht anzuwenden.
 (3) Mit dem Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 in der bis 28. Februar 1998 geltenden Fassung zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
 (4) Bei der Berechnung der fünfzehnjährigen Dienstzeit gemäß Abs. 1 sind auch Zeiten heranzuziehen, die
-- 1. nach dem 7. November 1968 in einer vergleichbaren Verwendung an einer Universität eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist oder
+- 1. in einer vergleichbaren Verwendung an einer Universität eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist oder
 - 2. nach dem 31. Dezember 1979 in einer vergleichbaren Verwendung an einer Universität des Staates, mit dem das Assoziierungsabkommen vom 29. Dezember 1964, 1229/1964, geschlossen worden ist oder
 - 3. nach dem 1. Juni 2002 in einer vergleichbaren Verwendung an einer Universität der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002)
 zurückgelegt worden sind.
@@ -1801,11 +1801,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (2) Die Dienstzulage beträgt:
 - 1. für den Inhaber der im Abs. 1 Z 1 bis 10 und 12 bis 18 angeführten Funktion zwei Drittel der Dienstzulage, die in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre;
 - 2. für den Inhaber der im Abs. 1 Z 11 angeführten Funktion 559,6 €.
-(3) Die Dienstzulage gemäß Abs. 2 erhöht sich um 12,5 vH
-- 1. für Abteilungsleiter an Pädagogischen Akademien und Religionspädagogischen Akademien für ein Lehramt, die auch mit der Betreuung eines anderen Lehramtes oder mehrerer anderer Lehrämter oder der Abteilung für die Übungsschule oder der Abteilung für die schulpraktische Ausbildung betraut sind,
-- 2. für Abteilungsleiter an Berufspädagogischen Akademien, die auch mit der Betreuung einer anderen Abteilung oder mehrerer anderer Abteilungen betraut sind,
-- 3. für Abteilungsleiter für die Übungsschule an Pädagogischen Akademien, die auch mit der Betreuung eines Lehramtes oder mehrerer Lehrämter oder mit der Betreuung der schulpraktischen Studien einer Schulart oder der Abteilung für die schulpraktische Ausbildung oder einer weiteren Abteilung für die Übungsschule betraut sind und
-- 4. für Abteilungsleiter für die schulpraktische Ausbildung an Pädagogischen Akademien und Religionspädagogischen Akademien, die auch mit der Betreuung eines Lehramtes oder mehrerer Lehrämter oder der Abteilung für die Übungsschule betraut sind.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 165/2005)
 (4) Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 67,6 €. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 123,8 €.
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
 - 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Schulen,
@@ -1831,18 +1827,18 @@ Verwendungsgruppe L 2b 1 erhöht sich die im ersten Satz angeführte
 Dienstzulage bei den im Abs. 5 Z 3 genannten Lehrern für
 Werkerziehung an Polytechnischen Schulen um 11,1 €.
 (7) Wird ein Lehrer, auf den die Bestimmungen der Abs. 4 bis 6 anzuwenden sind, nur zum Teil in einer den Anspruch auf die Dienstzulage begründenden Verwendung oder in Verwendungen beschäftigt, die den Anspruch auf verschiedene Dienstzulagen begründen, so gebührt die jeweilige Dienstzulage nur im Verhältnis des Beschäftigungsausmaßes in der den Anspruch begründenden Verwendung zur vollen Lehrverpflichtung in dieser Verwendung.
-(8) Lehrern der Verwendungsgruppe L 1 an Übungsschulen der Pädagogischen Akademien und Religionslehrern der Verwendungsgruppe L1 an Übungsschulen der Religionspädagogischen Akademien gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Bezug als Lehrer der Verwendungsgruppe L 1 und dem Bezug, der ihnen gebühren würde, wenn sie in der vor der Ernennung zu Lehrern der Verwendungsgruppe L 1 innegehabten Verwendungsgruppe geblieben wären und als Lehrer an Übungsschulen der Pädagogischen Akademien oder als Religionslehrer an Übungsschulen der Religionspädagogischen Akademien verwendet würden (§ 59a Abs. 4 Z 3 lit. b).
+(8) Lehrern der Verwendungsgruppe L 1 an Praxisschulen an Pädagogischen Hochschulen und Religionslehrern der Verwendungsgruppe L1 an Praxisschulen an Pädagogischen Hochschulen gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Bezug als Lehrer der Verwendungsgruppe L 1 und dem Bezug, der ihnen gebühren würde, wenn sie in der vor der Ernennung zu Lehrern der Verwendungsgruppe L 1 innegehabten Verwendungsgruppe geblieben wären und als Lehrer an Praxisschulen an Pädagogischen Hochschulen oder als Religionslehrer an Praxisschulen an Pädagogischen Hochschulen verwendet würden (§ 59a Abs. 4 Z 3 lit. b).
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40089002","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
-(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 223,5 €.
-(3) Lehrern der Verwendungsgruppe L 1, die an Akademien in Lehrveranstaltungen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PA (Anlage 1 Z 22 zum Beamten-Dienstrechtsgesetz) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PA erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PA in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
+(2) Lehrern, die mit der Leitung eines Instituts einer Pädagogischen Hochschule oder einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 500 Euro.
+(3) Lehrern der Verwendungsgruppe L 1, die an Pädagogischen Hochschulen in Studienveranstaltungen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PH (Anlage 1 Z 22 zum BDG 1979) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PH erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PH in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
 (4) Lehrern der Verwendungsgruppe L 2a 2, die
-- 1. an Pädagogischen Akademien, Religionspädagogischen Akademien oder Berufspädagogischen Akademien in den Fachdidaktischen Studienveranstaltungen und Schulpraktische Studien sowie in ergänzenden Studienveranstaltungen,
-- 2. an Berufspädagogischen Akademien in den fachwissenschaftlichen und fachdidaktischen Studienveranstaltungen sowie in den Studienveranstaltungen der Schulpraktischen Studien,
+- 1. an Pädagogischen Hochschulen in den Fachdidaktischen Studienveranstaltungen und Schulpraktische Studien sowie in ergänzenden Studienveranstaltungen,
+- 2. in Studiengängen für Lehrämter im Bereich der Berufsbildung an Pädagogischen Hochschulen in den fachwissenschaftlichen und fachdidaktischen Studienveranstaltungen sowie in den Studienveranstaltungen der Schulpraktischen Studien,
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 176/2004)
 unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L 1 erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage.
 (4a) Die Dienstzulage gemäß Abs. 4 gebührt
@@ -1850,7 +1846,7 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
 - 2. in den übrigen Fällen im Ausmaß des Unterschiedsbetrages zwischen dem Gehalt des Lehrers und dem Gehalt, das ihm im Falle seiner Überstellung in die Verwendungsgruppe L 1 gebühren würde.
 § 58 Abs. 7 ist anzuwenden.
 (5) Lehrern
-- 1. der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz oder an einer Übungsschule verwendet werden,
+- 1. der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz oder an einer einer Pädagogischen Hochschule eingegliederten Praxisschule verwendet werden,
 - 2. der Verwendungsgruppe L 2b 1, die als Lehrer für Werkerziehung die weiterführende Ausbildung zum Hauptschullehrer erfolgreich abgeschlossen haben, die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und als Hauptschullehrer in beiden ihrer Ausbildung entsprechenden Gegenständen verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 jener Gehaltsstufe, der sie im Falle einer Überstellung in diese Verwendungsgruppe angehören würden; § 58 Abs. 7 gilt sinngemäß.
 (6) Lehrern der Verwendungsgruppe L 2b 1, die die bis zum 31. Dezember 1977 geltenden Erfordernisse für die Anstellung in der Verwendungsgruppe L 2b 2 oder L 2b 3 erfüllen und auf einem für Lehrer einer der beiden Verwendungsgruppen vorgesehenen Arbeitsplatz verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem
 Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das sie im Fall einer Überstellung in die Verwendungsgruppe L 2a 1 erhalten würden.
@@ -1915,24 +1911,24 @@ Diese Dienstzulage gebührt nicht aus Anlaß des Unterrichtes eines oder mehrere
 (2a) Lehrern im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 2 auf sie nicht anzuwenden ist, eine Dienstzulage von 16,3 €.
 (3) Lehrern an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten haben oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage von 113,7 €; § 58 Abs. 7 gilt sinngemäß.
 (4) Eine Dienstzulage gebührt
-- 1. Klassenlehrern der Verwendungsgruppe L 2a 1 oder L 2a 2 an Volksschulen, die mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2a 1 oder
-L 2a 2, die als Besuchsschullehrer an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Religionsunterrichts betraut sind,
-- 2. Klassenlehrern der Verwendungsgruppe L 2b 1 an Volksschulen, die mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2b 1, die als Besuchsschullehrer an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Religionsunterrichts betraut sind,
+- 1. Klassenlehrern der Verwendungsgruppe L 2a 1 oder L 2a 2 an Volksschulen, die mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2a 1 oder
+L 2a 2, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
+- 2. Klassenlehrern der Verwendungsgruppe L 2b 1 an Volksschulen, die mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2b 1, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
 - 3. Lehrern der Verwendungsgruppe L 2a 2, die
-  - a) an Hauptschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts im Umfang des Unterrichts an Übungsschulen betraut sind,
-  - b) als Übungsschullehrer an Pädagogischen Akademien oder als Religionslehrer an Übungsschulen der Religionspädagogischen Akademien verwendet werden,
-  - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig übungsschulmäßig eingerichteten Besuchsschulklasse betraut sind,
-- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in den im Rahmen der Hauptschullehrer-Ausbildung vorgesehenen Gegenständen "Textiles Werken" und "Ernährung und Haushalt" oder an Volksschulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand "Textiles Werken" jeweils im Umfang des Unterrichts an Übungsschulen betraut sind,
+  - a) an Hauptschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts im Umfang des Unterrichts an Praxisschulen betraut sind,
+  - b) als Praxisschullehrer an Pädagogischen Hochschulen oder als Religionslehrer an Praxisschulen der Pädagogischen Hochschulen verwendet werden,
+  - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig praxisschulmäßig eingerichteten Berufsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind,
+- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen, an Polytechnischen Schulen oder an Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in den im Rahmen der Hauptschullehrer- oder Sonderschullehrer-Ausbildung vorgesehenen Gegenständen „Textiles Werken“ und „Ernährung und Haushalt“ oder an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand „Textiles Werken“ jeweils im Umfang des Unterrichts an Praxisschulen betraut sind,
 - 5. Lehrern der Verwendungsgruppen
   - a) L 3,
   - b) L 2b 1 und
   - c) L 2a 1,
-die an Volks- oder Hauptschulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts in einer Fremdsprache im Umfang des Unterrichts an Übungsschulen betraut sind oder
+die an Volks- oder Hauptschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in einer Fremdsprache im Umfang des Unterrichts an Praxisschulen betraut sind oder
 - 6. Lehrern der Verwendungsgruppen
   - a) L 3 und
   - b) L 2b 1,
-die an allgemeinbildenden Pflichtschulen ganzjährig mit der Erteilung übungsschulmäßigen Unterrichts als Religionslehrer (für Studierende der Religionspädagogischen Akademien) betraut sind.
-(5) Wird der Unterricht im Umfang des Unterrichts an Übungsschulen erteilt, beträgt die Dienstzulage gemäß Abs. 4 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das dem Lehrer gebühren würde, wenn er in jene Verwendungsgruppe ernannt worden wäre, die sich aus der nachstehenden Tabelle ergibt:
+die an allgemein bildenden Pflichtschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts als Religionslehrer (für Studierende der Pädagogischen Hochschulen) betraut sind.
+(5) Wird der Unterricht im Umfang des Unterrichts an den Pädagogischen Hochschulen eingegliederten Praxisschulen erteilt, beträgt die Dienstzulage gemäß Abs. 4 den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das dem Lehrer gebühren würde, wenn er in jene Verwendungsgruppe ernannt worden wäre, die sich aus der nachstehenden Tabelle ergibt:
 ---------------------------------------------------------------------
 aus der in die Verwendungsgruppe
 im Falle des Abs. 4 Verwendungsgruppe
@@ -1949,7 +1945,7 @@ L 2a 2 L 1
 (5a) Abweichend vom Abs. 5 gilt folgendes:
 - 1. Ist auf einen Lehrer der Verwendungsgruppe L 2a 2 § 64a anzuwenden, so bemißt sich der Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt, das dem Lehrer gebühren würde, wenn er ausgehend von der sich aus § 64a ergebenden besoldungsrechtlichen Stellung zum Lehrer der Verwendungsgruppe L 1 ernannt worden wäre.
 - 2. Im Falle des Abs. 4 Z 3 beträgt die Dienstzulage mindestens 90,3 €.
-- 3. Wird der Unterricht im halben Umfang des Unterrichts an einer Übungsschule erteilt, so gebührt die Hälfte des sich aus Abs. 5 und den Z 1 und 2 ergebenden Betrages.
+- 3. Wird der Unterricht im halben Umfang des Unterrichts an einer einer Pädagogischen Hochschule eingegliederten Praxisschule erteilt, so gebührt die Hälfte des sich aus Abs. 5 und den Z 1 und 2 ergebenden Betrages.
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59b
@@ -2096,10 +2092,10 @@ eine Dienstzulage von 44,2 €. Sie erhöht sich bei den an Polytechnischen Schu
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
 (6) Lehrern, auf die § 59a Abs. 4 nur deswegen nicht anzuwenden ist, weil sie mit der Erteilung des in dieser Bestimmung angeführten Unterrichtes nicht ganzjährig, sondern nur während eines Semesters betraut sind, gebührt für die Dauer der Erteilung dieses Unterrichtes eine Dienstzulage nach der entsprechenden Bestimmung des § 59a Abs. 5 und Abs. 5a Z 1 und 2.
 (7) Die Dienstzulage nach Abs. 6 gebührt,
-- 1. wenn der übungsschulmäßige Unterricht während des gesamten Wintersemesters erteilt wurde, für die Monate September bis einschließlich Feber,
-- 2. wenn der übungsschulmäßige Unterricht während des gesamten Sommersemesters erteilt wurde, für die Monate Feber bis einschließlich Juli,
-- 3. wenn der übungsschulmäßige Unterricht nur während eines Teiles eines Semesters erteilt wurde, für jeden Monat, in dem der Lehrer durch mehr als 14 Tage in diesem Unterricht verwendet wurde.
-(8) Wenn in den Fällen des Abs. 6 der Unterricht nur im halben Umfang des Unterrichtes an einer Übungsschule erteilt wird, gebührt die nach Abs. 7 zustehende Dienstzulage im halben Ausmaß.
+- 1. wenn der praxisschulmäßige Unterricht während des gesamten Wintersemesters erteilt wurde, für die Monate September bis einschließlich Feber,
+- 2. wenn der praxisschulmäßige Unterricht während des gesamten Sommersemesters erteilt wurde, für die Monate Feber bis einschließlich Juli,
+- 3. wenn der praxisschulmäßige Unterricht nur während eines Teiles eines Semesters erteilt wurde, für jeden Monat, in dem der Lehrer durch mehr als 14 Tage in diesem Unterricht verwendet wurde.
+(8) Wenn in den Fällen des Abs. 6 der Unterricht nur im halben Umfang des Unterrichtes an einer Praxisschule erteilt wird, gebührt die nach Abs. 7 zustehende Dienstzulage im halben Ausmaß.
 
 ## § 60a
 <!-- {"label":"§ 60a","id":"NOR40085704","since":"2007-01-01","amended_by":"BGBl. I Nr. 166/2006"} -->
@@ -2200,7 +2196,7 @@ Vergütung für die Führung der Klassenvorstandsgeschäfte
 § 61a. (1) Einem Lehrer, der mit der Führung der Klassenvorstandsgeschäfte für ein Schuljahr betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von
 - 1. 163,9 € in der Verwendungsgruppe L 1,
 - 2. 143,4 € in den übrigen Verwendungsgruppen.
-(2) Abs. 1 ist auf Lehrer der Verwendungsgruppe LP A sowie auf Klassenlehrer an allgemein bildenden Übungsschulen nicht anzuwenden.
+(2) Abs. 1 ist auf Lehrer der Verwendungsgruppe L PH sowie auf Klassenlehrer an allgemein bildenden Praxisschulen, die einer Pädagogischen Hochschule eingegliedert sind, nicht anzuwenden.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (4) Wird während eines Monates ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
@@ -2212,20 +2208,21 @@ Vergütung für Kustodiate und Nebenleistungen
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
 1. für die in der Anlage 2 angeführten Tätigkeiten jeweils im
 Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe II
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 131,1 €,
+a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 131,1 €,
 b) für Lehrer der übrigen Verwendungsgruppen ....... 110,6 €,
 2. für die in der Anlage 3 angeführten Tätigkeiten
 jeweils im Ausmaß einer Wochenstunde der
 Lehrverpflichtungsgruppe V
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 102,4 €,
+a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 102,4 €,
 b) für Lehrer der übrigen Verwendungsgruppen ....... 90,1 €,
 3. für die in der Anlage 4 Abschnitt A und B angeführten
-Tätigkeiten an allgemein bildenen Übungsschulen sowie
-die in der Anlage 4 Abschnitt C Z 1 angeführten
+Tätigkeiten an allgemein bildenen Praxisschulen, die
+einer Pädagogischen Hochschule eingegliedert sind,
+sowie die in der Anlage 4 Abschnitt C Z 1 angeführten
 Tätigkeiten an mittleren und höheren Schulen jeweils
 im Ausmaß einer Wochenstunde der
 Lehrverpflichtungsgruppe VI
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 90,1 €,
+a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 90,1 €,
 b) für Lehrer der übrigen Verwendungsgruppen ....... 73,7 €,
 4. für die in der Anlage 4 Abschnitt C Z 2 angeführten
 Tätigkeiten an mittleren und höheren Schulen im Ausmaß
