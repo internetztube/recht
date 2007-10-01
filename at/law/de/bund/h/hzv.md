@@ -1,0 +1,181 @@
+---
+title: "Hochschul-Zulassungsverordnung"
+short: "HZV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 112/2007"
+source_id: "20005333"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Hochschul-Zulassungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40087485","since":"2007-10-01"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 1. Diese Verordnung gilt für die in § 1 Abs. 1 Z 1 bis 9 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, genannten öffentlichen Pädagogischen Hochschulen. Sie regelt die Grundsätze für
+- 1. das Verfahren zur Feststellung der Eignung zum Bachelorstudium sowie besondere Voraussetzungen für die Zulassung zu Studiengängen für Lehrämter im Bereich der Berufsbildung (Abschnitte 2 und 3),
+- 2. die Festlegung von Voraussetzungen zum Studium von (Hochschul)Lehrgängen (Abschnitt 4) sowie
+- 3. das Aufnahmeverfahren (Abschnitt 5).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40087486","since":"2007-10-01"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Anwendungsbereich dieser Verordnung sind zu verstehen:
+- 1. Unter „Lehramt“ die mit dem erfolgreichen Abschluss von sechssemestrigen Lehramts-Studien verbundene grundsätzliche Befähigung zur Ausübung des Lehrberufes (eingeschränkt auf Schularten oder Fachbereiche oder Unterrichtsfächer);
+- 2. unter „Lehrbefähigung“ die mit dem entsprechenden Lehramt verbundene Berechtigung zur Ausübung des Lehrberufes in bestimmten
+  - a) Unterrichtsgegenständen an Hauptschulen,
+  - b) Unterrichtsgegenständen und Fachbereichen an Polytechnischen Schulen sowie
+  - c) Fachgruppen bzw. Fachbereichen an Berufsschulen sowie an berufsbildenden mittleren und höheren Schulen;
+- 3. unter „Bachelor of Education (BEd)“ der anlässlich des erstmaligen erfolgreichen Abschlusses eines Lehramtsstudiums gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 zu verleihende akademische Grad.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40087487","since":"2007-10-01"} -->
+
+**2. Abschnitt**
+**Eignung**
+**Eignung zum Bachelorstudium**
+§ 3. (1) Die allgemeine Eignung zum Bachelorstudium umfasst:
+- 1. Die grundsätzliche persönliche Eignung für die Ausübung des Lehrberufes;
+- 2. die für die Ausübung des Lehrberufes erforderliche Kenntnis der deutschen Sprache in Wort und Schrift sowie die erforderliche Sprech- und Stimmleistung;
+- 3. die im Curriculum für den jeweiligen Studiengang festgelegte fachliche Eignung, wie insbesondere
+  - a) die musikalisch-rhythmische Eignung für die Bachelorstudien zur Erlangung des Lehramtes für Volksschulen und für Sonderschulen sowie für die Lehrbefähigung „Musikerziehung“ im Rahmen des Lehramtes für Hauptschulen und
+  - b) die körperlich-motorische Eignung für die Bachelorstudien zur Erlangung des Lehramtes für Volksschulen und für Sonderschulen sowie für die Lehrbefähigung „Bewegung und Sport“ im Rahmen des Lehramtes für Hauptschulen und für Polytechnische Schulen.
+(2) Neben der allgemeinen Universitätsreife (§ 51 Abs. 1 und 2 des Hochschulgesetzes 2005) und der allgemeinen Eignung zum Bachelorstudium gemäß Abs. 1 umfasst die besondere Eignung zum Bachelorstudium für Lehrämter im Bereich der Berufsbildung:
+- 1. Für das Lehramt für Berufsschulen:
+  - a) für die Fachgruppe I (allgemein bildende und betriebswirtschaftliche Unterrichtsgegenstände) und die Fachgruppe II (fachtheoretische Unterrichtsgegenstände) die erfolgreiche Ablegung der Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
+  - b) für die Fachgruppe III (fachpraktische Unterrichtsgegenstände) die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung und
+  - c) in allen Fällen die Zurücklegung einer mindestens dreijährigen einschlägigen Berufspraxis.
+- 2. Für das Lehramt für den technisch-gewerblichen Fachbereich an berufsbildenden mittleren und höheren Schulen:
+  - a) Für die Fachgruppe A (fachtheoretische Unterrichtsgegenstände) die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
+  - b) für die Fachgruppe B (fachpraktische Unterrichtsgegenstände) die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung und
+  - c) in beiden Fällen die Zurücklegung einer einschlägigen Berufspraxis, die für Absolventinnen und Absolventen einer einschlägigen berufsbildenden höheren Schule mindestens zwei, im Übrigen mindestens drei Jahre zu umfassen hat.
+- 3. Für das Lehramt für den Fachbereich Mode und Design an berufsbildenden mittleren und höheren Schulen:
+  - a) Für die fachtheoretischen Unterrichtsgegenstände die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
+  - b) für die fachpraktischen Unterrichtsgegenstände die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung.
+- 4. Für das Lehramt für den Fachbereich Information und Kommunikation an berufsbildenden mittleren und höheren Schulen:
+  - a) die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder
+  - b) die erfolgreiche Ablegung einer Reifeprüfung und eine gleichwertige einschlägige Befähigung.
+- 5. Für das Lehramt für den Fachbereich Ernährung an berufsbildenden mittleren und höheren Schulen:
+  - a) die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder
+  - b) die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung.
+- 6. Für das Lehramt für land- und forstwirtschaftliche Berufs- und Fachschulen sowie für den Fachbereich Agrar und Umwelt an höheren land- und forstwirtschaftlichen Schulen:
+  - a) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer höheren land- und forstwirtschaftlichen Lehranstalt oder
+  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung einer anderen berufsbildenden höheren Schule in Verbindung mit dem erfolgreichen Abschluss einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule oder
+  - c) die erfolgreiche Ablegung der Reifeprüfung und
+    - aa) die erfolgreiche Ausbildung zum Meister gemäß Abschnitt 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, oder
+    - bb) der erfolgreiche Abschluss eines einschlägigen Universitätsstudiums oder
+    - cc) der erfolgreiche Abschluss eines einschlägigen Fachhochschulstudiums.
+- 7. Für das Lehramt für fachpraktische Unterrichtsgegenstände des Fachbereiches Umwelt an berufsbildenden mittleren und höheren Schulen:
+  - a) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer höheren land- und forstwirtschaftlichen Lehranstalt oder einer anderen berufsbildenden höheren Schule oder
+  - b) die erfolgreiche Ablegung der Reifeprüfung und
+    - aa) die erfolgreiche Ausbildung zum Meister gemäß Abschnitt 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, oder
+    - bb) der erfolgreiche Abschluss einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule oder
+    - cc) der erfolgreiche Abschluss eines einschlägigen Universitätsstudiums oder
+    - dd) der erfolgreiche Abschluss eines einschlägigen Fachhochschulstudiums.
+(3) Die Studienkommissionen haben durch Verordnung die erforderlichen näheren Festlegungen zu Abs. 1 und 2 zu treffen. Dabei sind insbesondere
+- 1. die Anforderungen an die grundsätzliche persönliche Eignung für die Ausübung des Lehrberufes gemäß Abs. 1 Z 1 in der Weise zu konkretisieren, dass keine in der Person der Zulassungsbewerberin oder des Zulassungsbewerbers gelegenen Gründe vorliegen, die der Ausübung des angestrebten Lehrberufes auch nach dem erfolgreichen Abschluss der Lehramtsausbildung, um deren Zulassung angesucht wurde, entgegenstehen;
+- 2. die Anforderungen an die für die Ausübung des Lehrberufes erforderlichen Kenntnisse der deutschen Sprache in Wort und Schrift sowie an die für die Ausübung des Lehrberufes erforderliche Sprech- und Stimmleistung gemäß Abs. 1 Z 2 in der Weise zu konkretisieren, dass – auch entsprechend den Festlegungen der Curricula sowie unter Bedachtnahme auf die Lehrplanverordnungen der betreffenden Schularten – sämtliche für die Unterrichtsarbeit notwendigen (schrift)sprachlichen und stimmlichen Qualitätskriterien erfüllt sind;
+- 3. die Anforderungen an die fachliche Eignung, insbesondere an die musikalisch-rhythmische und die körperlich-motorische Eignung gemäß Abs. 1 Z 3 entsprechend den Festlegungen der Curricula sowie unter Bedachtnahme auf die Lehrplanverordnungen der betreffenden Schularten zu konkretisieren;
+- 4. die Unterrichtsgegenstände den Fachgruppen gemäß Abs. 2 Z 1 bis 2 zuzuordnen;
+- 5. die Mindestdauer und Art der Berufspraxis gemäß Abs. 2 Z 1 und 2 festzulegen, wobei auf die besondere Situation von Studierenden in der Übergangsphase Bedacht zu nehmen ist
+- 6. die höheren Schulen, Ausbildungen, Meisterprüfungen, Befähigungen sowie Universitäts- und Fachhochschulstudien, die im Sinne der Z 1 bis 7 einschlägig bzw. gleichwertig sind, festzulegen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40087488","since":"2007-10-01"} -->
+
+**3. Abschnitt**
+**Eignungsfeststellung**
+**Kooperationsverpflichtung**
+§ 4. Die Zulassungskriterien sowie die Instrumente zur Eignungsfeststellung sind durch die Pädagogische Hochschule in Wahrnehmung der Kooperationsverpflichtung gemäß § 10 des Hochschulgesetzes 2005 so zu entwickeln, dass bei Beachtung internationaler Maßstäbe und gleichzeitiger Orientierung an in- und ausländischen postsekundären Bildungseinrichtungen die Vergleichbarkeit in den Anforderungen für die einzelnen Lehramtsstudien gewährleistet ist.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40087489","since":"2007-10-01"} -->
+
+**Verfahren zur Feststellung der Eignung**
+§ 5. (1) Rechtzeitig vor Beginn der Zulassungsfrist hat eine spezielle Information (§ 6) über das Studium und den Lehrberuf stattzufinden. Weiters sind, ebenfalls zeitgerecht vor Beginn der Zulassungsfrist, Selbsteinschätzungsinstrumentarien (§ 7) sowie ein Informations- und Orientierungsworkshop (§ 8) so zur Verfügung zu stellen, dass ein Einblick in das Berufsfeld und die Möglichkeit der Selbsterkundung zur Eignung für den Lehrberuf gewährleistet sind.
+(2) Die Feststellung der Eignung zum Bachelorstudium erfolgt nach dem Antrag auf Zulassung in Form eines individuellen Eignungs- und Beratungsgespräches (§ 9) und bei Bedarf durch spezielle Eignungsfeststellungen (§ 10). Die Feststellung der Eignung kann auch in Form von Nachweisen (§ 11) erfolgen, die von der Aufnahmewerberin oder vom Aufnahmewerber vorgelegt werden, wobei das individuelle Eignungs- und Beratungsgespräch – vorbehaltlich der Bestimmung des § 11 Abs. 2 – jedenfalls durchzuführen ist.
+(3) Die Ergebnisse des individuellen Eignungs- und Beratungsgespräches (einschließlich der Ergebnisse allenfalls durchgeführter spezieller Eignungsfeststellungen gemäß § 10) sind schriftlich festzuhalten und dem Rektorat zu übermitteln.
+(4) Erfolgt auf Grund mangelnder Eignung eine Nichtzulassung zum Bachelorstudium, so hat dies mit schriftlichem und ausreichend begründeten Bescheid (§ 25 des Hochschulgesetzes 2005) zu erfolgen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40087490","since":"2007-10-01"} -->
+
+**Spezielle Information**
+§ 6. Auf der gemäß § 32 des Hochschulgesetzes 2005 einzurichtenden Homepage sind jene Informationen bereitzustellen, die über die spezifischen Anforderungen der an der betreffenden Pädagogischen Hochschule angebotenen Bachelorstudien sowie der entsprechenden Lehrberufe Auskunft geben. Dabei ist im Besonderen auf die physischen und psychischen Anforderungen des Lehrberufes hinzuweisen und sind ausreichende Informationen über die aktuelle und künftige Beschäftigungssituation im Lehrberuf zur Verfügung zu stellen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40087491","since":"2007-10-01"} -->
+
+**Selbsteinschätzungsinstrumentarien**
+§ 7. (1) An den Pädagogischen Hochschulen sind Selbsteinschätzungsinstrumentarien (Verfahren der Eignungs- und Berufsberatung) auszuwählen, die geeignet sind, zur persönlichen Selbsteinschätzung der Aufnahmewerberinnen und Aufnahmewerber hinsichtlich der Berufseignung hinzuführen.
+(2) Die Selbsteinschätzungsinstrumentarien sind auf der Homepage der Pädagogischen Hochschulen einzurichten und zur Verfügung zu stellen. Darüber hinaus ist deren Zugänglichkeit auch am Standort der Pädagogischen Hochschulen zu gewährleisten.
+(3) Die Anwendung hat so konzipiert zu sein, dass sie aussagekräftige Ergebnisse zum Vorliegen der Eignung liefert.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40087492","since":"2007-10-01"} -->
+
+**Informations- und Orientierungsworkshops**
+§ 8. Zum Zweck der Eignungserkundung sind mindestens eintägige Informations- und Orientierungsworkshops einzurichten, die eine erste Praxisbegegnung ermöglichen und eine ausführliche Information über berufsspezifische Anforderungen vermitteln.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40087493","since":"2007-10-01"} -->
+
+**Individuelles Eignungs- und Beratungsgespräch**
+§ 9. (1) Mit jeder Aufnahmewerberin und mit jedem Aufnahmewerber ist ein Eignungs- und Beratungsgespräch zu führen. Ziel des Eignungs- und Beratungsgespräches ist das Feststellen der Eignung zum Bachelorstudium gemäß § 3 und der auf Grund dieser Bestimmung ergangenen Verordnung der Studienkommission sowie die Beratung hinsichtlich der Studienwahl.
+(2) Das Eignungs- und Beratungsgespräch ist durch geeignetes Lehrpersonal gemäß § 18 Abs. 1 Z 1 bis 3 des Hochschulgesetzes 2005 durchzuführen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40087494","since":"2007-10-01"} -->
+
+**Spezielle Eignungsfeststellungen**
+§ 10. (1) Spezielle Eignungsfeststellungen zu einzelnen Anforderungskriterien gemäß § 3 und der auf Grund dieser Bestimmung ergangenen Verordnung der Studienkommission haben dann zur Anwendung zu kommen, wenn auf der Grundlage des individuellen Eignungs- und Beratungsgespräches nicht mit Sicherheit festgestellt werden kann, ob die Aufnahmewerberin oder der Aufnahmewerber die Eignung zum Bachelorstudium aufweist. Die Art der speziellen Eignungsfeststellung ist im Einzelfall festzulegen.
+(2) Die Durchführung der speziellen Eignungsfeststellungen hat durch fachlich qualifiziertes Lehrpersonal der Pädagogischen Hochschule gemäß § 18 Abs. 1 Z 1 bis 3 des Hochschulgesetzes 2005 sowie erforderlichenfalls auch durch anderes qualifiziertes Fachpersonal zu erfolgen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40087495","since":"2007-10-01"} -->
+
+**Nachweise**
+§ 11. (1) Als Nachweis im Sinne des § 5 Abs. 2 letzter Satz dient alles, was das Vorliegen der geforderten Eignung glaubhaft darzulegen vermag. Vorgebrachte Nachweise sind im Rahmen des – vorbehaltlich der Bestimmung des Abs. 2 – jedenfalls durchzuführenden individuellen Eignungs- und Beratungsgespräches zu berücksichtigen und Entscheidungen über allenfalls durchzuführende spezielle Eignungsfeststellungen davon abhängig zu machen.
+(2) Als Nachweis der Eignung gilt jedenfalls eine anlässlich der Begründung eines Lehrer-Dienstverhältnisses nach dienstrechtlichen Bestimmungen geführte Eignungsfeststellung, sofern das Vorliegen der in dieser Verordnung festgelegten Eignungsanforderungen überprüft und in dieser bescheinigt wird. In diesem Fall ist das individuelle Eignungs- und Beratungsgespräch nicht durchzuführen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40087496","since":"2007-10-01"} -->
+
+**4. Abschnitt**
+**Voraussetzungen zum Studium von (Hochschul)Lehrgängen**
+**Festlegung von Voraussetzungen**
+§ 12. Bei der Festlegung von Voraussetzungen zum Studium von (Hochschul)Lehrgängen sind je nach inhaltlicher Ausrichtung des (Hochschul)Lehrganges die erforderlichen Qualifikationen zu definieren und die von den Aufnahmewerberinnen und Aufnahmewerbern zu erbringenden Nachweise zu beschreiben. Dabei ist zB auf die geforderte Vorbildung, die Berufspraxis, die Berufserfahrungen und auf die Anforderungen des Berufes sowie die Durchlässigkeit zu anderen Bildungsangeboten der Pädagogischen Hochschule und zu anderen postsekundären Bildungsangeboten Bedacht zu nehmen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40087497","since":"2007-10-01"} -->
+
+**5. Abschnitt**
+**Aufnahmeverfahren**
+**Antrag auf Zulassung zum Studium**
+§ 13. (1) Der Antrag auf Zulassung zum Studium ist innerhalb der gemäß § 52 des Hochschulgesetzes 2005 festzulegenden Zulassungsfrist bei der Pädagogischen Hochschule einzubringen. Der Antrag hat jedenfalls zu enthalten:
+- 1. den (die) Vornamen und den Nachnamen,
+- 2. das Geburtsdatum,
+- 3. das gewählte Studium und
+- 4. bei Bachelorstudien den Nachweis der allgemeinen Universitätsreife, sofern dieser nicht gemäß § 51 Abs. 1 zweiter Satz des Hochschulgesetzes 2005 zu einem späteren Zeitpunkt zu erbringen ist, und, sofern es sich nicht um im Dienst stehende Lehrerinnen oder Lehrer handelt, einen höchstens sechs Monate alten Auszug aus dem Strafregister.
+(2) Sämtliche Informationen über die grundlegenden Anforderungen des Studiums, über das Erfordernis der Eignung zum Bachelorstudium sowie über das Verfahren zur Feststellung der Eignung, über Zulassungsvoraussetzungen, über Termine und Fristen sowie über sonstige für die Zulassung zum Studium wesentliche Umstände sind rechtzeitig vor Beginn der Zulassungsfrist so bereitzustellen, dass sie den Aufnahmewerberinnen und Aufnahmewerbern am Standort der Pädagogischen Hochschule sowie auf der im Internet einzurichtenden Homepage der Pädagogischen Hochschule zugänglich sind.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40087498","since":"2007-10-01"} -->
+
+**6. Abschnitt**
+**Schlussbestimmungen**
+**Geltung und Wirksamkeit anderer Rechtsvorschriften**
+§ 14. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem In-Kraft-Treten dieser Verordnung geltenden Fassung anzuwenden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40087499","since":"2007-10-01"} -->
+
+**In-Kraft-Treten**
+§ 15. Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
