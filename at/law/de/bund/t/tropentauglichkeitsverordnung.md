@@ -23,7 +23,7 @@ language_status: "official"
 § 2. Tropenländer im Sinne dieser Verordnung sind jene Länder, in denen infolge der dort herrschenden Einwirkungen die Gefahr besteht, daß die sich dort aufhaltenden Bediensteten an einer Tropenkrankheit erkranken. Als Tropenländer gelten jedenfalls die in Lateinamerika und Afrika gelegenen Länder sowie die Länder des Nahen, Mittleren und Fernen Ostens.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12100108","since":"1984-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40090854","since":"2007-10-01","amended_by":"BGBl. II Nr. 227/2007"} -->
 
 § 3. (1) Zu Tätigkeiten in Dienststellen des Bundes in Tropenländern darf ein Bediensteter nur dann herangezogen werden, wenn sein Gesundheitszustand eine Tätigkeit in dem jeweiligen Tropenland zuläßt (Tropentauglichkeit). Die Tropentauglichkeit ist durch eine Tropentauglichkeitsuntersuchung festzustellen.
 (2) Beabsichtigt die Dienstbehörde (der Dienstgeber) einen Bediensteten zu Tätigkeiten in Dienststellen des Bundes in Tropenländern heranzuziehen, so ist der Bedienstete aufzufordern, sich einer Tropentauglichkeitsuntersuchung zu unterziehen. Durch die Tropentauglichkeitsuntersuchung ist festzustellen, ob der Bedienstete
@@ -31,7 +31,7 @@ language_status: "official"
 - 2. beschränkt tropentauglich (dh. nur für bestimmte Tropenländer tauglich) oder
 - 3. tropenuntauglich
 ist.
-(3) Die Tropentauglichkeitsuntersuchungen und Kontrolluntersuchungen (§ 4) sind von Ärzten oder Einrichtungen in Österreich durchzuführen, die eine entsprechende Ausbildung oder besondere Erfahrung auf dem Gebiete der Tropenmedizin besitzen, und vom Leiter der zuständigen Zentralstelle nach Anhörung des zuständigen Trägers der Unfallversicherung zur Durchführung der Tropentauglichkeitsuntersuchungen ermächtigt wurden.
+(3) Die Tropentauglichkeitsuntersuchungen und Kontrolluntersuchungen (§ 4) sind von hiezu vom Bundesminister für Wirtschaft und Arbeit gemäß § 56 B-BSG in Verbindung mit § 56 ASchG ermächtigten Ärzten, die eine entsprechende Ausbildung oder besondere Erfahrung auf dem Gebiete der Tropenmedizin besitzen, durchzuführen und zu beurteilen.
 (4) Die Tropentauglichkeitsuntersuchung hat jedenfalls eine klinische Untersuchung mit Blutbild und Differentialblutbild, Harnbefund und Sediment, Blutsenkungsreaktion und blutchemisch-serologischer Untersuchung sowie EKG und Thorax-Röntgen zu umfassen.
 (5) Bei der Beurteilung der Tropentauglichkeit ist vom untersuchenden Arzt auch auf die Gefahr einer klimatischen Schädigung Bedacht zu nehmen.
 
