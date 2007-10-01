@@ -6120,7 +6120,7 @@ B. Die Verwaltung der Lehrmittelsammlung für
 Anlage 4
 ------------
 Nebenleistungen gemäß § 61b Abs. 1 Z 3 und 4 des Gehaltsgesetzes 1956
-A. An Übungsvolksschulen die Verwaltung der
+A. An Praxisvolksschulen die Verwaltung der
 - 1. Lehrmittelsammlung für den Sachunterricht und die Bildnerische Erziehung,
 - 2. Lehrmittelsammlung für die Musikerziehung und der audio-visuellen Unterrichtsbehelfe,
 - 3. Bücherei,
