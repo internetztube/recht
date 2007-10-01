@@ -45,7 +45,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundeskanzler festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40089049","since":"2006-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40093862","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -820,15 +820,16 @@ gewährt werden.
 § 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40048887","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 49a","id":"NOR40089050","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 §49a. (1) Für die Aufwendungen, die mit der Teilnahme an
 - 1. Schulveranstaltungen im Sinne der Schulveranstaltungenverordnung, BGBl. Nr.498/1995, und
-- 2. gleichwertigen Schulveranstaltungen, die an den Pädagogischen und Berufspädagogischen Akademien durchgeführt werden,
+- 2. gleichwertigen Veranstaltungen, die an den Pädagogischen Hochschulen durchgeführt werden,
 verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen sind.
-(2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I 1. der Gebührenstufe 2a (für Lehrer an Pflichtschulen) und
-2. der Gebührenstufe 2b (für Lehrer an mittleren und höheren Schulen, an Pädagogischen und Berufspädagogischen Akademien)
-auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung teilnehmende Schüler je Nacht zu tragen haben.
+(2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung bzw. Veranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I
+- 1. der Gebührenstufe 2a (für Lehrer an Pflichtschulen) und
+- 2. der Gebührenstufe 2b (für Lehrer an mittleren und höheren Schulen und Pädagogischen Hochschulen)
+auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung bzw. Veranstaltung teilnehmende Schüler je Nacht zu tragen haben.
 (3) Abweichend von §25 Abs.2 erster Satz bedürfen Auslandsdienstreisen anläßlich der Leitung oder Begleitung einer Schulveranstaltung gemäß der Schulveranstaltungenverordnung nicht der Zustimmung des zuständigen Bundesministers.
 
 ## § 50
@@ -956,7 +957,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40035438","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 74","id":"NOR40093863","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
