@@ -13,10 +13,10 @@ language_status: "official"
 # Qualitätszielverordnung Chemie Oberflächengewässer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40076254","since":"2006-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40091241","since":"2007-10-06","amended_by":"BGBl. II Nr. 267/2007"} -->
 
-Ziel
-§ 1. Ziel dieser Verordnung ist die Festlegung eines Zielzustandes für Oberflächengewässer. Dies erfolgt durch Umweltqualitätsnormen zur Beschreibung des guten chemischen Zustandes und der chemischen Komponenten des guten ökologischen Zustandes für synthetische und nicht-synthetische Schadstoffe in Oberflächenwasserkörpern, sowie durch Beschreibung der maßgeblichen Zustände für die Anwendung des Verschlechterungsverbots.
+**Ziel**
+§1. Ziel dieser Verordnung ist die Festlegung eines Zielzustandes für Oberflächengewässer. Dies erfolgt durch Umweltqualitätsnormen zur Beschreibung des guten chemischen Zustandes und der chemischen Komponenten des guten ökologischen Zustandes für synthetische und nicht-synthetische Schadstoffe sowie für allgemeine physikalischchemische Schadstoffe, bei denen die Qualitätsnorm unabhängig vom Gewässertyp festgelegt wird in Oberflächenwasserkörpern, sowie durch Beschreibung der maßgeblichen Zustände für die Anwendung des Verschlechterungsverbots.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40076255","since":"2006-04-01"} -->
@@ -25,23 +25,24 @@ Ziel
 § 2. Diese Verordnung gilt für alle Oberflächenwasserkörper (§ 30a Abs. 3 Z 2 WRG 1959) einschließlich erheblich veränderter und künstlicher Oberflächenwasserkörper (§ 30b Abs. 3 Z 1 und 2 WRG 1959).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40076256","since":"2006-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40091242","since":"2007-10-06","amended_by":"BGBl. II Nr. 267/2007"} -->
 
-Begriffsbestimmungen
-§ 3. Im Sinne dieser Verordnung gelten als:
-- 1. Parameter: Ein durch ein Messverfahren erfasster Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959 oder eine durch ein Messverfahren erfasste Summe von Schadstoffen gemäß § 30a Abs. 3 Z 6 WRG 1959, für den bzw. die in den Anlagen A und B eine Umweltqualitätsnorm festgelegt wird;
-- 2. Synthetischer Schadstoff: Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959, der ausschließlich oder überwiegend aufgrund von anthropogenen Tätigkeiten in Oberflächengewässer gelangen kann. Hierzu zählen auch jene Schadstoffe, die sich durch chemische Umwandlungen in Gewässern aus synthetischen Schadstoffen bilden können;
-- 3. Nicht-synthetischer Schadstoff: Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959, der nicht nur aufgrund anthropogener Tätigkeiten sondern in erheblichem Umfang auch durch natürliche Einträge aufgrund der geologisch-lithologischen Beschaffenheit des Bodens in Oberflächengewässer gelangen kann;
+**Begriffsbestimmungen**
+§3. Im Sinne dieser Verordnung gelten als:
+- 1. Parameter: Ein durch ein Messverfahren erfasster Schadstoff gemäß §30a Abs.3 Z6 WRG1959 oder eine durch ein Messverfahren erfasste Summe von Schadstoffen gemäß §30a Abs.3 Z6 WRG1959, für den bzw. die in den Anlagen A und B eine Umweltqualitätsnorm festgelegt wird;
+- 2. Synthetischer Schadstoff: Schadstoff gemäß §30a Abs.3 Z6 WRG1959, der ausschließlich oder überwiegend aufgrund von anthropogenen Tätigkeiten in Oberflächengewässer gelangen kann. Hierzu zählen auch jene Schadstoffe, die sich durch chemische Umwandlungen in Gewässern aus synthetischen Schadstoffen bilden können;
+- 3. Nicht-synthetischer Schadstoff: Schadstoff gemäß §30a Abs.3 Z6 WRG1959, der nicht nur aufgrund anthropogener Tätigkeiten sondern in erheblichem Umfang auch durch natürliche Einträge aufgrund der geologisch-lithologischen Beschaffenheit des Bodens in Oberflächengewässer gelangen kann;
 - 4. Gemeinschaftsrechtlich geregelte Schadstoffe: Schadstoffe, für die auf gemeinschaftsrechtlicher Ebene Umweltziele festgelegt werden oder wurden;
 - 5. Sonstige relevante Schadstoffe: Spezifische synthetische und nicht-synthetische Schadstoffe, die in die österreichischen Oberflächengewässer
   - a) in signifikanten Mengen eingetragen oder
   - b) in signifikanten Konzentrationen vorgefunden werden;
-- 6. Umweltqualitätsnorm: Zahlenmäßig festgelegte Konzentration eines Parameters, der den in Oberflächenwasserkörpern zu erreichenden guten chemischen Zustand bzw. eine chemische Komponente des zu erreichenden guten ökologischen Zustandes beschreibt. Für nicht-synthetische Schadstoffe errechnet sich die Umweltqualitätsnorm als Summe aus der in den Anlagen A und B festgelegten zulässigen Zusatzkonzentration und der in Anlage C angegebenen geogenen Hintergrundkonzentration;
-- 7. Analytische Bestimmungsgrenze: Die nach den Bestimmungen der Anlage D festzulegende niedrigste Konzentration eines Parameters in Oberflächengewässern, bei der eine Quantifizierung der Konzentration mit der vorgegebenen statistischen Sicherheit noch möglich ist;
-- 8. Analytische Nachweisgrenze: Die nach den Bestimmungen der Anlage D festzulegende niedrigste Konzentration eines Parameters in Oberflächengewässern, bei der ein qualitativer Nachweis des Schadstoffes mit der vorgegebenen statistischen Sicherheit noch möglich ist;
-- 9. Messreihe: Alle innerhalb eines bestimmten Beobachtungszeitraumes aufeinander folgenden Messwerte für einen Parameter an einer definierten Messstelle;
-- 10. Basisnormmethode: Normvorschrift, die das Trennverfahren und die Detektionsmethode zur analytischen Bestimmung der Konzentration eines Parameters in Wasser beschreibt;
-- 11. Einmischungsbereich: Der örtliche Bereich nach einer Abwassereinleitung in einen Oberflächenwasserkörper, in dem sich das Abwasser in das aufnehmende Gewässer schon eingemischt hat (Abwasserfahne);
+- 6. allgemein physikalisch-chemischer Schadstoff: allgemein chemischer und physikalischchemischer Schadstoff in Unterstützung der biologischen Komponenten;
+- 7. Umweltqualitätsnorm: Zahlenmäßig festgelegte Konzentration eines Parameters, der den in Oberflächenwasserkörpern zu erreichenden guten chemischen Zustand bzw. eine chemische Komponente des zu erreichenden guten ökologischen Zustandes beschreibt. Für nicht-synthetische Schadstoffe errechnet sich die Umweltqualitätsnorm als Summe aus der in den Anlagen A und B festgelegten zulässigen Zusatzkonzentration und der in Anlage C angegebenen geogenen Hintergrundkonzentration;
+- 8. Analytische Bestimmungsgrenze: Die nach den Bestimmungen der Anlage D festzulegende niedrigste Konzentration eines Parameters in Oberflächengewässern, bei der eine Quantifizierung der Konzentration mit der vorgegebenen statistischen Sicherheit noch möglich ist;
+- 9. Analytische Nachweisgrenze: Die nach den Bestimmungen der Anlage D festzulegende niedrigste Konzentration eines Parameters in Oberflächengewässern, bei der ein qualitativer Nachweis des Schadstoffes mit der vorgegebenen statistischen Sicherheit noch möglich ist;
+- 10. Messreihe: Alle innerhalb eines bestimmten Beobachtungszeitraumes aufeinander folgenden Messwerte für einen Parameter an einer definierten Messstelle;
+- 11. Basisnormmethode: Normvorschrift, die das Trennverfahren und die Detektionsmethode zur analytischen Bestimmung der Konzentration eines Parameters in Wasser beschreibt;
+- 12. Einmischungsbereich: Der örtliche Bereich nach einer Abwassereinleitung in einen Oberflächenwasserkörper, in dem sich das Abwasser in das aufnehmende Gewässer schon eingemischt hat (Abwasserfahne);
 - 12. Gewässerbreite: Die benetzte Breite eines Gewässers beim niedrigsten Jahresmittelwasser (NJMQ) des Abflusses.
 
 ## § 4
@@ -285,11 +286,11 @@ ____________________________________________________________________
 *2) Zu erfassen ist die Summe aller quantifizierbaren Strukturisomeren des 4-Nonylphenol und des 2-Nonylphenol *3) 4-tert-Octylphenol
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40076264","since":"2006-04-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40091243","since":"2007-10-06","amended_by":"BGBl. II Nr. 267/2007"} -->
 
-Anlage B
-Umweltqualitätsnormen zur Beschreibung der chemischen Komponenten
-des guten ökologischen Zustands gemäß § 4 Abs. 2
+**Anlage B**
+**Umweltqualitätsnormen zur Beschreibung der chemischen Komponenten**
+des guten ökologischen Zustands gemäß §4 Abs.2
 Die in den nachstehenden Tabellen angegebenen Umweltqualitätsnormen beziehen sich auf die unfiltrierte Gesamtprobe, ausgenommen jene Parameter, für die in Spalte 5 (Anmerkungen) ausdrücklich angegeben ist, dass sich die Umweltqualitätsnorm auf die filtrierte Probe bezieht.
 Tabelle B.1: Umweltqualitätsnormen für synthetische Schadstoffe
 ____________________________________________________________________
@@ -444,7 +445,7 @@ UQN N-NH tief 4 Umweltqualitätsnorm für Ammonium
 pH pH-Wert
 T Temperatur in °C
 Tabelle B.2:Umweltqualitätsnormen für nicht-synthetische Schadstoffe
-Für die in Tabelle B.2 angegebenen Parameter ergibt sich die Umweltqualitätsnorm gemäß § 4 Abs. 3 aus der Summe der in Tabelle B.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
+Für die in Tabelle B.2 angegebenen Parameter ergibt sich die Umweltqualitätsnorm gemäß §4 Abs.3 aus der Summe der in Tabelle B.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
 ____________________________________________________________________
 Zulässige
 Nummer Parameter CAS. Nr. Zusatzkon- Anmerkungen
@@ -499,8 +500,61 @@ CaCO
 tief 3/l:
 52,0
 ____________________________________________________________________
+B.3 Umweltqualitätsnormen für physikalisch-chemische Schadstoffe,
+bei denen die Qualitätsnorm unabhängig vom Gewässertyp festgelegt
+wird:
+Die in der nachstehenden Tabelle angegebene Umweltqualitätsnorm bezieht sich auf die unfiltrierte Gesamtprobe.
+_____________________________________________________________________
+Nummer Parameter CAS.Nr. Umweltqualitäts- Anmerkungen
+norm (mg/l)
+_____________________________________________________________________
+Der Wert kann
+überschritten
+werden, soweit
+die
+Überschreitung
+nicht über den
+Bereich
+hinausgeht,
+innerhalb dessen
+die von Chlorid
+abhängige die
+Fließ- 150 Funktionsfähig-
+gewässer keit des
+typspezifischen
+Ökosystems und
+die von Chlorid
+abhängige
+Einhaltung der
+Werte der
+biologischen
+Qualitäts-
+komponenten
+gewährleistet
+sind.
+1 Chlorid ______________________________________________________
+Der Wert darf
+nicht über den
+Bereich
+hinausgehen,
+innerhalb dessen
+die von Chlorid
+abhängige Funk-
+tionsfähigkeit des
+typspezifischen
+Seen Ökosystems und die
+von Chlorid
+abhängige
+Einhaltung der
+Werte der
+biologischen
+Qualitäts-
+komponenten
+gewährleistet
+sind.
+_____________________________________________________________________
 ____________________________________________________________________
-*1) Salmonidengewässer sind nach § 2 Abs. 2 Fischgewässerverordnung gemäß § 55b WRG 1959, Amtsblatt zur Wiener Zeitung Nr. 240 vom 15. Dezember 2000, jene Gewässer, in denen das Leben von Fischen solcher Art wie Lachse (Salmo salar), Forellen (Salmo trutta), Äschen (Thymallus thymallus) und Renken (Coregnus) erhalten wird oder erhalten werden könnte.
+*1) Salmonidengewässer sind nach §2 Abs.2 Fischgewässerverordnung gemäß §55b WRG1959, Amtsblatt zur Wiener Zeitung Nr.240 vom 15.Dezember 2000, jene Gewässer, in denen das Leben von Fischen solcher Art wie Lachse (Salmo salar), Forellen (Salmo trutta), Äschen (Thymallus thymallus) und Renken (Coregnus) erhalten wird oder erhalten werden könnte.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40076265","since":"2006-04-01"} -->
