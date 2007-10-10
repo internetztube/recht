@@ -50,11 +50,11 @@ Das Auftreten oder der Verdacht des Auftretens des Schadorganismus bei Kartoffel
 (3) Geben weitere amtliche Untersuchungen dazu Anlaß, ist das Ausmaß der wahrscheinlichen Kontamination gemäß § 4 Abs. 1 Z 2 neu zu bestimmen und die Sicherheitszone gemäß § 4 Abs. 1 Z 3 neu abzugrenzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12007049","since":"1998-02-25"} -->
+<!-- {"label":"§ 5","id":"LBG40007975","since":"2007-10-10","amended_by":"LGBl. Nr. 63/2007"} -->
 
 **§ 5**
 **Schutzmaßnahmen**
-(1) Gemäß § 4 Abs. 1 Z 1 für kontaminiert erklärte Pflanzen oder Knollen dürfen nicht angebaut werden. Sie sind unter Aufsicht der Bezirksverwaltungsbehörde zu vernichten oder unter Berücksichtigung der Bestimmungen des Anhanges IV Z 1 der Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der bakteriellen Ringfäule der Kartoffel, ABl. Nr. L259 vom 18. Oktober 1993, S.1, zu beseitigen, sofern nachweislich keine Gefahr einer Verschleppung des Schadorganismus besteht (z. B. industrielle Verarbeitung).
+(1) Gemäß § 4 Abs. 1 Z 1 für kontaminiert erklärte Pflanzen oder Knollen dürfen nicht angebaut werden. Sie sind unter Aufsicht der Bezirksverwaltungsbehörde zu vernichten oder unter Berücksichtigung der Bestimmungen des Anhanges IV Z 1 der Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der bakteriellen Ringfäule der Kartoffel, ABl. Nr. L 259 vom 18. Oktober 1993, S.1, in der Fassung der Richtlinie 2006/56/EG, zu beseitigen, sofern nachweislich keine Gefahr einer Verschleppung des Schadorganismus besteht (z. B. industrielle Verarbeitung).
 (2) Gemäß § 4 Abs. 1 Z 2 für wahrscheinlich kontaminiert erklärte Knollen oder Pflanzen dürfen nicht angebaut werden. Sie sind unter Aufsicht der Bezirksverwaltungsbehörde einer Verwendung oder Behandlung gemäß Anhang IV Z 2 der in Abs. 1 genannten Richtlinie zuzuführen, sofern nachweislich keine Gefahr einer Verschleppung des Schadorganismus besteht (z. B. Verwendung als Speise- oder Wirtschaftskartoffeln).
 (3) Gemäß § 4 Abs. 1 Z 1 und 2 für kontaminiert bzw. wahrscheinlich kontaminiert erklärte Maschinen, Geräte, Fahrzeuge, Lagerräume und sonstige Gegenstände einschließlich Verpackungsmaterial sind entweder gemäß Anhang IV Z 3 der in Abs. 1 genannten Richtlinie zu reinigen und zu desinfizieren oder zu vernichten.
 (4) Bei einer Sicherheitszone gemäß § 4 Abs. 1 Z 3 sind die Maßnahmen gemäß Anhang IV Z 4 der in Abs. 1 genannten Richtlinie anzuwenden.
@@ -79,3 +79,18 @@ Das Halten des Erregers der bakteriellen Ringfäule der Kartoffel sowie das Arbe
 **§ 8**
 **Ausnahmen**
 Ausgenommen von den Bestimmungen der §§ 4, 5 und 6 ist Material für wissenschaftliche Untersuchungen und Versuche sowie für Züchtungsvorhaben, sofern dadurch die Bekämpfung des Schadorganismus nicht beeinträchtigt wird und keine Gefahr seiner Verschleppung besteht.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG40007976","since":"2007-10-10","amended_by":"LGBl. Nr. 63/2007"} -->
+
+**§ 9**
+**Umsetzungshinweise**
+(1) Mit der Verordnung der Burgenländischen Landesregierung vom 3. Feber 1998 betreffend die Bekämpfung der bakteriellen Ringfäule der Kartoffel, LGBl. Nr. 25/1998, wird die Richtlinie 93/85/EWG zur Bekämpfung der bakteriellen Ringfäule der Kartoffel, ABl. Nr. L 259 vom 18. 10. 1993 S. 2, umgesetzt.
+(2) Mit der Änderung durch die Novelle LGBl. Nr. 63/2007 wird die Richtlinie 2006/56/EG zur Änderung der Anhänge der Richtlinie 93/85/EWG zur Bekämpfung der bakteriellen Ringfäule der Kartoffel, ABl. Nr. L 182 vom 04. 07. 2006 S. 1, umgesetzt.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG40007977","since":"2007-10-10","amended_by":"LGBl. Nr. 63/2007"} -->
+
+**§ 10**
+**Inkrafttreten**
+Die Änderung des § 5 Abs. 1 sowie die Anfügung des § 9 durch die Novelle LGBl. Nr. 63/2007 treten mit dem der Kundmachung folgenden Tag in Kraft.
