@@ -13,7 +13,7 @@ language_status: "official"
 # Eisenbahn-ArbeitnehmerInnenschutzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40060811","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40091411","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -26,7 +26,8 @@ language_status: "official"
 5. Abschnitt dieser Verordnung keine Abweichungen vorsieht.
 (5) Die Bestimmungen der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
 (6) Der 7. Abschnitt dieser Verordnung ist nicht anzuwenden auf Arbeitsmittel, die nach den im Anhang A angeführten Vorschriften der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, in Verkehr gebracht wurden oder nach den im Anhang B angeführten Vorschriften der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, aufgestellt wurden oder betrieben werden.
-(7) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
+(7) (Anm.: tritt mit 1.1.2008 in Kraft)
+(8) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40001329","since":"2000-01-01"} -->
@@ -256,13 +257,12 @@ language_status: "official"
 (3) Durch die Benutzung der persönlichen Schutzausrüstung darf die Wahrnehmbarkeit der Warnsignale nicht beeinträchtigt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40002139","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+<!-- {"label":"§ 23","id":"NOR40091413","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
 
 **Ausrüstung mit Arbeitsmitteln**
 § 23. (1) Den Arbeitnehmern sind die zur sicheren Durchführung der Arbeitsvorgänge erforderlichen Arbeitsmittel zur Verfügung zu stellen.
-(2) Hemmschuhe müssen der Schienenart entsprechen. Sie müssen auffallend gekennzeichnet sein, wenn dies zu ihrer Unterscheidung erforderlich ist. Für Hemmschuhe müssen geeignete und leicht erreichbare Ablagestellen vorhanden sein.
-(3) Für Arbeitnehmer in Schienenfahrzeugen müssen Einrichtungen für die Ablage von Kleidung sowie für die sichere Verwahrung der mitzuführenden Ausrüstung vorhanden sein.
-(4) Im besetzten Führerstand von Triebfahrzeugen und Steuerwagen muß beim Befahren von Tunneln von Haupt- und Nebenbahnen mit einer Länge von über 1 000 m eine tragbare Einrichtung für die Versorgung von Atemluft vorhanden sein.
+(2) Für Arbeitnehmer in Schienenfahrzeugen müssen Einrichtungen für die Ablage von Kleidung sowie für die sichere Verwahrung der mitzuführenden Ausrüstung vorhanden sein.
+(3) Im besetzten Führerstand von Triebfahrzeugen und Steuerwagen muß beim Befahren von Tunneln von Haupt- und Nebenbahnen mit einer Länge von über 1 000 m eine tragbare Einrichtung für die Versorgung von Atemluft vorhanden sein.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40002140","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
@@ -316,11 +316,17 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 - a) ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und die Arbeiten rechtzeitig einstellen können und
 - b) ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 80 km/h zu beschränken.
 
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40091414","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
+
+**Sicherungsmaßnahmen für Dritte**
+§ 26b. Werden im Gefahrenraum der Gleise Arbeitsvorgänge oder Bauarbeiten von Arbeitnehmern anderer Arbeitgeber durchgeführt, so hat das Eisenbahnunternehmen für diese Arbeitnehmer Sicherungsmaßnahmen gemäß §§ 26 und 26a vorzusehen.
+
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40002143","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40091415","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
 
 **Einsatz der Sicherungsaufsicht**
-§ 27. (1) Für Bauarbeiten im Gefahrenraum von Gleisen hat das Eisenbahnunternehmen eine geeignete Person mit der Aufsicht über die Durchführung und Einhaltung der Sicherungsmaßnahmen gemäß § 26 zu beauftragen (Sicherungsaufsicht).
+§ 27. (1) Für Bauarbeiten im Gefahrenraum von Gleisen hat das Eisenbahnunternehmen eine geeignete Person mit der Aufsicht über die Durchführung und Einhaltung der Sicherungsmaßnahmen gemäß §§ 26, 26a und 26b zu beauftragen (Sicherungsaufsicht).
 (2) Die Sicherungsaufsicht muß die erforderlichen Fachkenntnisse über die mit Tätigkeiten im Gefahrenraum von Gleisen verbundenen Gefahren und spezifischen Arbeitsbedingungen und über die hierfür erforderlichen Sicherungsmaßnahmen nachweisen.
 
 ## § 28
@@ -408,10 +414,10 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 35. Arbeitgeber haben dafür zu sorgen, daß Arbeiten an Weichen erst dann durchgeführt werden, nachdem diese gegen Bewegungen gesichert wurden. Davon ausgenommen sind Arbeiten, die nur durch Umstellen der bewegbaren Teile ausgeführt werden können.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40002152","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+<!-- {"label":"§ 36","id":"NOR40091416","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
 
 **Arbeiten in der Nähe des Gefahrenraumes von Gleisen**
-§ 36. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, bei denen Arbeitnehmer oder Arbeitsmittel in den Gefahrenraum der Gleise geraten können, so sind die erforderlichen Maßnahmen gemäß §§ 25, 26 und 32 durchzuführen. Soweit dies möglich ist, ist ein Eindringen in den Gefahrenraum der Gleise durch technische Maßnahmen zu verhindern.
+§ 36. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, bei denen Arbeitnehmer und Arbeitsmittel in den Gefahrenraum der Gleise geraten können, so sind die erforderlichen Maßnahmen gemäß §§ 25, 26, 26a, 26b und 32 durchzuführen. Soweit dies möglich ist, ist ein Eindringen in den Gefahrenraum der Gleise durch technische Maßnahmen zu verhindern.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40049802","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
@@ -555,8 +561,9 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (10) Die Bestimmungen der §§ 43 Abs. 2, 44, 46 Abs. 2, Abs. 3, Abs. 7 und Abs. 11 sowie 47 Abs. 1 letzter Satz und Abs. 3 dieser Verordnung gelten nicht für Arbeitsmittel, für die vor dem 1. Juli 2005 die eisenbahnrechtliche Baugenehmigung gemäß § 36 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40060826","since":"2004-12-22","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 49","id":"NOR40091556","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
 
 **Inkrafttreten**
 § 49. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
 (2) Die Bestimmungen der §§ 1 Abs. 5 und Abs. 6, 26 sowie 38 bis 47 treten am 1. Jänner 2005 in Kraft.
+(3) Die Bestimmungen der §§ 1 Abs. 7 und 48 bis 52 sowie die Anhänge 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007 treten am 1. Jänner 2008 in Kraft.
