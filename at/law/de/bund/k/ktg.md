@@ -118,34 +118,45 @@ zu dokumentieren.
 § 10. Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung nach den Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40078476","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 11","id":"NOR40097307","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Qualifikationsnachweis - EWR**
-§ 11. (1) Eine in einem anderen EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im kardiotechnischen Dienst gilt als Qualifikationsnachweis, wenn diese
-- 1. einem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG), CELEX-Nr.: 389L0048, oder
-- 2. einem Diplom oder Prüfungszeugnis im Sinne der Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG, CELEX-Nr.: 392L0051,
-entspricht, sofern diese Ausbildung der österreichischen Ausbildung gleichwertig ist.
-(2) EWR-Staatsangehörige, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, ist vom Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Kardiotechnikerbeirates auf Antrag die Zulassung zur Berufsausübung im kardiotechnischen Dienst zu erteilen.
-(3) Die Zulassung zur Berufsausübung ist an die Bedingung
-- 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung oder
-- 2. des Nachweises von Berufserfahrung
-zu knüpfen, wenn sich die absolvierte Ausbildung wesentlich von der österreichischen Ausbildung unterscheidet.
-(4) Ein Anpassungslehrgang gemäß Abs. 3 Z 1 ist die Ausübung des kardiotechnischen Dienstes in Österreich unter der Verantwortung eines diplomierten Kardiotechnikers.
-(5) Eine Eignungsprüfung gemäß Abs. 3 Z 1 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung vor dem Kardiotechnikerbeirat, mit der die Fähigkeiten des Antragstellers, in Österreich den kardiotechnischen Dienst auszuüben, beurteilt werden.
-(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
-(7) Die Entscheidung über die Zulassung zur Berufsausübung gemäß Abs. 2 hat innerhalb von vier Monaten zu erfolgen.
-(8) Nähere Vorschriften über die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
+§ 11. (1) Qualifikationsnachweise im kardiotechnischen Dienst, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im kardiotechnischen Dienst (Drittlanddiplom), sofern sein Inhaber
+- 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des kardiotechnischen Dienstes berechtigt ist und
+- 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den kardiotechnischen Dienst im Hoheitsgebiet dieses Staates ausgeübt hat.
+(3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
+- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen,
+sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(4) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Diplom gemäß Artikel 11 lit. c, d oder e der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung im kardiotechnischen Dienst zu erteilen.
+(5) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung im kardiotechnischen Dienst unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem Antragsteller zu.
+(6) Ein Anpassungslehrgang gemäß Abs. 5 ist die Ausübung des kardiotechnischen Dienstes in Österreich unter der Verantwortung eines qualifizierten Angehörigen des kardiotechnischen Dienstes, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
+(7) Eine Eignungsprüfung gemäß Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich den kardiotechnischen Dienst auszuüben, beurteilt wird.
+(8) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
+(9) Der Antragsteller hat
+- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 3 einen Nachweis des Aufenthaltstitels,
+- 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
+vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
+(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(11) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
+- 1. neue Nachweise gemäß Abs. 9 Z 3 und 4 und
+- 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 9 Z 1 und 5
+vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12142420","since":"1999-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40097308","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Qualifikationsnachweis – außerhalb des EWR**
-§ 12. Eine von einem EWR-Staatsangehörigen außerhalb des EWR oder von einer Person, die nicht EWR-Staatsangehörige ist, erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im kardiotechnischen Dienst gilt als Qualifikationsnachweis, wenn
-- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 13 (Nostrifikation) festgestellt und
+§ 12. Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im kardiotechnischen Dienst, die nicht unter § 11 fällt, gilt als Qualifikationsnachweis, wenn
+- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 13 (Nostrifikation) festgestellt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12142421","since":"1999-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40097309","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Nostrifikation**
 § 13. (1) Personen, die
@@ -161,7 +172,7 @@ sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkund
 (3) Die in Abs. 2 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch einen gerichtlich beeidigten Übersetzer vorzulegen.
 (4) Von der Vorlage einzelner Unterlagen gemäß Abs. 2 Z 3 und 4 kann abgesehen werden, wenn innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen.
 (5) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt – unbeschadet Abs. 4 – die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
-(6) Der Bundesminister für Arbeit, Gesundheit und Soziales hat nach Anhörung des Kardiotechnikerbeirates zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Einschlägige Berufserfahrungen können bei der Beurteilung der praktischen Ausbildung berücksichtigt werden, sofern diese die fehlenden Fachgebiete inhaltlich abdecken.
+(6) Der Bundesminister für Arbeit, Gesundheit und Soziales hat nach Anhörung des Kardiotechnikerbeirates zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation sind von Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Drittstaatsangehörigen gemäß § 11 Abs. 3 im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und weitere Ausbildung im kardiotechnischen Dienst zu berücksichtigen. Einschlägige Berufserfahrungen können bei der Beurteilung der praktischen Ausbildung berücksichtigt werden, sofern diese die fehlenden Fachgebiete inhaltlich abdecken.
 (7) Bei Erfüllung sämtlicher Voraussetzungen hat der Bundesminister für Arbeit, Gesundheit und Soziales die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
 (8) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
 - 1. erfolgreiche Ablegung einer kommissionellen Ergänzungsprüfung,
