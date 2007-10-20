@@ -172,43 +172,33 @@ Qualifikationsnachweis - Inland
 - 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu erstatten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40078432","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40097177","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-**Qualifikationsnachweis – EWR**
-§ 12. (1) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die von einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) nach dessen Inkrafttreten ausgestellt wurden, gelten als Qualifikationsnachweise, wenn diese im Anhang der Richtlinie 80/154/EWG vom 21. Jänner 1980 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für Hebammen und über die Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (CELEX-Nr.: 380L0154) angeführt sind.
-(2) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise, die von den Vertragsparteien des EWR-Abkommens gegenseitig anzuerkennen sind, durch Verordnung bekanntzugeben.
-(3) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die von einer Vertragspartei des EWR-Abkommens vor dessen Inkrafttreten ausgestellt wurden und den Mindestanforderungen des Artikels 1 der Richtlinie 80/155/EWG vom 21. Jänner 1980 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend die Aufnahme und Ausübung der Tätigkeiten der Hebamme (CELEX-Nr.: 380L0155) entsprechen, gelten vorbehaltlich Abs. 4 als Qualifikationsnachweise, wenn
-- 1. sie einer der in der Verordnung gemäß Abs. 2 genannten Bezeichnungen entsprechen oder
-- 2. durch eine beigefügte Bescheinigung des Heimat- oder Herkunftsstaates der Nachweis erbracht wird, daß sie den in Abs. 1 angeführten Diplomen, Prüfungszeugnissen oder sonstigen Befähigungsnachweisen gleichgestellt werden.
-(4) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die den Mindestanforderungen des Artikels 1 der Richtlinie 80/155/EWG entsprechen, für deren Anerkennung jedoch gemäß Artikel 2 der Richtlinie 80/154/EWG der Nachweis über eine Berufspraxis erforderlich ist, gelten als Qualifikationsnachweise nur, wenn
-- 1. sie vor Beginn der Anwendung der Richtlinie 80/155/EWG ausgestellt wurden, hinsichtlich der im Gebiet der ehemaligen Deutschen Demokratischen Republik absolvierten Ausbildungen, wenn sie vor Herstellung der deutschen Einheit aufgenommen wurden, und
-- 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß die/der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens zwei Jahre lang tatsächlich und rechtmäßig den Beruf einer Hebamme ausgeübt hat.
-(4a) Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise,
-- 1. die einem Staatsangehörigen einer Vertragspartei des EWR-Abkommens durch eine Vertragspartei des EWR-Abkommens ausgestellt worden sind und
-- 2. die nicht einer der in der Verordnung gemäß Abs. 2 genannten Bezeichnungen entsprechen,
-gelten dann als Qualifikationsnachweise, wenn sie mit einer Bescheinigung des Heimat- oder Herkunftsstaates versehen sind, aus der hervorgeht, dass sie eine Ausbildung entsprechend der Richtlinie 80/155/EWG abschließen und im Heimat- oder Herkunftsstaat den in der Verordnung gemäß Abs. 2 angeführten Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen gleichgestellt sind.
-(5) Vorbehaltlich der Abs. 5a, 5b, 5c, 5d und 5e gelten Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die Staatsangehörigen einer Vertragspartei des EWR-Abkommens (EWR-Staatsangehörigen) von einer Vertragspartei des EWR-Abkommens ausgestellt wurden, die nicht den Mindestanforderungen des Artikels 1 der Richtlinie 80/155/EWG entsprechen, als Qualifikationsnachweise nur, wenn
-- 1. diese vor Beginn der Anwendung der Richtlinie 80/155/EWG ausgestellt wurden und
-- 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, dass die/der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig den Beruf einer Hebamme ausgeübt hat.
-(5a) EWR-Staatsangehörigen ausgestellte Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise, die eine Ausbildung abschließen, die im Gebiet der ehemaligen Deutschen Demokratischen Republik vor Herstellung der deutschen Einheit aufgenommen oder absolviert wurde und nicht den Mindestanforderungen des Artikels 1 der Richtlinie 80/155/EWG entspricht, gelten als Qualifikationsnachweise, wenn eine Bescheinigung der zuständigen deutschen Behörde darüber vorgelegt wird,
-- 1. dass dieser Befähigungsnachweis das Recht auf Ausübung des Hebammenberufs im gesamten Gebiet Deutschlands unter den gleichen Voraussetzungen verleiht wie der entsprechende im Anhang der Richtlinie 80/154/EWG angeführte Befähigungsnachweis und
-- 2. dass die/der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig den Beruf einer Hebamme in Deutschland ausgeübt hat.
-(5b) EWR-Staatsangehörigen ausgestellte Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise, die eine Ausbildung abschließen, die in der ehemaligen Tschechoslowakei vor dem 1. Jänner 1993 aufgenommen oder absolviert wurde, gelten als Qualifikationsnachweise, wenn eine Bescheinigung der zuständigen Behörde der Tschechischen Republik oder der Slowakei darüber vorgelegt wird,
-- 1. dass dieser Befähigungsnachweis für die Ausübung des Hebammenberufs im tschechischen bzw. slowakischen Hoheitsgebiet die gleichen Rechte verleiht wie der entsprechende im Anhang der Richtlinie 80/154/EWG angeführte Befähigungsnachweis und
-- 2. dass die/der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig den Beruf einer Hebamme in der Tschechischen Republik bzw. in der Slowakei ausgeübt hat.
-(5c) EWR-Staatsangehörigen ausgestellte Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise, die eine Ausbildung abschließen, die in der ehemaligen Sowjetunion vor dem 20. August 1991 aufgenommen oder absolviert wurde, gelten als Qualifikationsnachweise, wenn eine Bescheinigung der zuständigen Behörde Estlands, Lettlands oder Litauens darüber vorgelegt wird,
-- 1. dass dieser Befähigungsnachweis für die Ausübung des Hebammenberufs im estnischen, lettischen bzw. litauischen Hoheitsgebiet die gleichen Rechte verleiht wie der entsprechende im Anhang der Richtlinie 80/154/EWG angeführte Befähigungsnachweis und
-- 2. dass die/der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig den Beruf einer Hebamme in Estland, Lettland bzw. Litauen ausgeübt hat.
-(5d) EWR-Staatsangehörigen ausgestellte Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise, die eine Ausbildung abschließen, die in Jugoslawien vor dem 25. Juni 1991 aufgenommen oder absolviert wurde, gelten als Qualifikationsnachweise, wenn eine Bescheinigung der zuständigen Behörde Sloweniens darüber vorgelegt wird,
-- 1. dass dieser Befähigungsnachweis für die Ausübung des Hebammenberufs im slowenischen Hoheitsgebiet die gleichen Rechte verleiht wie der entsprechende im Anhang der Richtlinie 80/154/EWG angeführte Befähigungsnachweis und
-- 2. dass die/der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig den Beruf einer Hebamme in Slowenien ausgeübt hat.
-(5e) Für in Polen ausgestellte Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise für Hebammen gilt Abs. 5 nicht. Folgende EWR-Staatsangehörigen ausgestellte Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise, die eine Ausbildung abschließen, die in Polen vor dem 1. Mai 2004 aufgenommen oder absolviert wurde und nicht den Mindestanforderungen des Artikels 1 der Richtlinie 80/155/EWG entspricht, gelten als Qualifikationsnachweise, wenn eine Bescheinigung der zuständigen Behörde Polens darüber vorgelegt wird, dass die/der Betreffende im angeführten Zeitraum den Beruf der Hebamme in Polen ausgeübt hat:
-- 1. „dyplom licencjata poloznictwa“ (Bakkalaureat zur Hebamme) mit einer entsprechenden ununterbrochenen Berufstätigkeit von mindestens drei Jahren in den letzten fünf Jahren vor Ausstellung der Bescheinigung;
-- 2. „dyplom poloznej“ (Hebammendiplom mit postsekundärer Ausbildung erworben an einer medizinischen Fachschule) mit einer entsprechenden ununterbrochenen Berufstätigkeit von mindestens fünf Jahren in den letzten sieben Jahren vor Ausstellung der Bescheinigung.
-(6) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 bis 5e ausgestellt wurde, ist vom Österreichischen Hebammengremium auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
-(7) Die Antragstellerin/Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
-(8) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von drei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(9) Bescheide des Österreichischen Hebammengremiums gemäß Abs. 6 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat jenes Landes, in dessen Bereich der Hauptwohnsitz oder der in Aussicht genommene Wohnsitz, Berufssitz oder Dienstort gelegen ist, angefochten werden.
+**Qualifikationsnachweis - EWR**
+§12. (1) Folgende Qualifikationsnachweise, die einer/einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als Qualifikationsnachweis der Hebamme nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen:
+- 1. Ausbildungsnachweise der Hebamme gemäß Anhang V Nummer 5.5.2. der Richtlinie 2005/36/EG, die den Modalitäten des Artikels 41 der Richtlinie entsprechen;
+- 2. Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel23 Abs.1, 2, 3, 4, 5 oder 6 oder Artikel43 Abs.1 oder 2 der Richtlinie 2005/36/EG;
+- 3. polnische bzw. rumänische Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel43 Abs.3 oder 4 bzw. Artikel43a der Richtlinie 2005/36/EG;
+- 4. Ausbildungsnachweise der Hebamme gemäß Artikel10 lit.b der Richtlinie 2005/36/EG;
+- 5. außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellte Ausbildungsnachweise der Hebamme (Drittlanddiplome) einschließlich einer Bescheinigung gemäß Artikel3 Abs.3 der Richtlinie 2005/36/EG.
+(2) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl.I Nr.100/2005, verfügen oder
+- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreicherinnen/Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß §54 NAG verfügen,
+sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(3) Die Bundesministerin/Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs.1 Z1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
+(4) Das Österreichische Hebammengremium hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs.2, denen ein Qualifikationsnachweis gemäß Abs.1 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
+(5) Die Antragstellerin/Der Antragsteller hat
+- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs.2 einen Nachweis des Aufenthaltstitels,
+- 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 5. einen Nachweis eines Wohnsitzes oder einer/eines Zustellungsbevollmächtigten in Österreich
+vorzulegen. Nachweise gemäß Z3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat die Antragstellerin/der Antragsteller die Behörde umgehend zu benachrichtigen.
+(6) Das Österreichische Hebammengremium hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs.1 Z1 bis 3) innerhalb von drei Monaten und
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs.1 Z4 und 5), innerhalb von vier Monaten
+nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(7) Gegen Bescheide des Österreichischen Hebammengremiums gemäß Abs.4 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes, in dessen Bereich der Wohnsitz der Antragstellerin/des Antragstellers oder der/des Zustellungsbevollmächtigten gelegen ist, offen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40066128","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
@@ -308,16 +298,28 @@ Freiberufliche Berufsausübung
 § 20. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40066130","since":"2002-06-01","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 21","id":"NOR40097183","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Vorübergehende freiberufliche Berufsausübung - EWR
-§ 21. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die über eine Berechtigung zur Ausübung des Hebammenberufes im Herkunftsstaat verfügen, können ihren Beruf in Österreich vorübergehend ausüben, wenn
-- 1. sie dies dem Landeshauptmann des Bundeslandes, in dem der Beruf ausgeübt werden soll, vorher anzeigen, wobei in dringenden Fällen die Anzeige unverzüglich nach Erbringung der Dienstleistung erfolgen kann,
-- 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß die/der Betreffende die Tätigkeit als Hebamme im Mitgliedstaat ihrer/seiner Niederlassung rechtmäßig ausübt, und
-- 3. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß die/der Betreffende im Besitz eines Diploms, Prüfungszeugnisses oder eines sonstigen Befähigungsnachweises gemäß § 12 ist.
-(2) Die Bescheinigungen gemäß Abs. 1 Z 2 und 3 dürfen bei ihrer Vorlage nicht älter als 12 Monate sein.
-(3) Die in Abs. 1 genannten Personen haben bei Erbringung der Dienstleistungen die gleichen Rechte und Pflichten wie österreichische Staatsbürger. Wird einer Behörde ein Verstoß einer dieser Personen gegen diese Pflichten bekannt, so ist unverzüglich die zuständige Behörde des Mitgliedstaates der Niederlassung davon zu unterrichten.
-(4) Das Österreichische Hebammengremium hat österreichischen Hebammen sowie Staatsangehörigen der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft, die den Hebammenberuf in Österreich rechtmäßig ausüben, auf Antrag für Zwecke der Dienstleistungserbringung in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes eine Bescheinigung darüber auszustellen, daß die/der Betreffende den Hebammenberuf in Österreich rechtmäßig ausübt und über den erforderlichen Qualifikationsnachweis verfügt.
+**Vorübergehende freiberufliche Berufsausübung - EWR**
+§ 21. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den Hebammenberuf in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen der Hebamme in Österreich ohne Eintragung in das Hebammenregister zu erbringen.
+(2) Vor der erstmaligen Erbringung einer vorübergehenden Dienstleistung als Hebamme in Österreich, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat die Dienstleistungserbringerin/der Dienstleistungserbringer dem Österreichischen Hebammengremium unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
+- 1. Nachweis über die Staatsangehörigkeit,
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass die Dienstleistungserbringerin/der Dienstleistungserbringer den Hebammenberuf rechtmäßig ausübt und dass ihr/ihm die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
+- 3. Qualifikationsnachweis gemäß § 12.
+(3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn die Dienstleistungserbringerin/der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen als Hebamme zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
+(4) Legt eine Dienstleistungserbringerin/ein Dienstleistungserbringer bei der Meldung gemäß Abs. 2 einen Qualifikationsnachweis gemäß § 12 Abs. 1 Z 4 oder 5 vor, hat das Österreichische Hebammengremium vor Aufnahme der vorübergehenden Dienstleistung zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit der Dienstleistungsempfängerin auf Grund mangelnder Berufsqualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers deren/dessen Qualifikation nachzuprüfen.
+(5) Das Österreichische Hebammengremium hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 die Dienstleistungserbringerin/den Dienstleistungserbringer über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit der Dienstleistungsempfängerin gefährden könnte, hat das Österreichische Hebammengremium der Dienstleistungserbringerin/dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann die Dienstleistungserbringerin/der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat das Österreichische Hebammengremium dieser/diesem die vorübergehende Erbringung von Dienstleistungen als Hebamme mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(7) Die Erbringung der vorübergehenden Dienstleistung darf
+- 1. in Fällen des Abs. 4 nach positiver Entscheidung des Österreichischen Hebammengremiums oder nach Ablauf der in Abs. 5 und 6 angeführten Fristen,
+- 2. ansonsten nach vollständiger Meldung gemäß Abs. 2
+aufgenommen werden.
+(8) Die Dienstleistungserbringerinnen/Dienstleistungserbringer
+- 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Hebammen geltenden Berufspflichten und
+- 2. haben die Dienstleistung unter der Berufsbezeichnung gemäß § 1 zu erbringen.
+(9) Personen, die in Österreich den Hebammenberuf rechtmäßig ausüben, hat das Österreichische Hebammengremium zum Zweck der vorübergehenden Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass
+- 1. die/der Betreffende den Hebammenberuf in Österreich rechtmäßig ausübt und
+- 2. ihr/ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht zurückgenommen ist.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40066132","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
@@ -566,11 +568,18 @@ Wirkungskreis
 (4) Das Österreichische Hebammengremium ist im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung zur Ermittlung und Verarbeitung von persönlichen berufsbezogenen Daten der Hebammen ermächtigt. Eine Weitergabe dieser Daten ist untersagt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12137415","since":"1994-04-29"} -->
+<!-- {"label":"§ 41","id":"NOR40097188","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 Verhältnis zu Behörden und zur Sozialversicherung
 § 41. (1) Die Behörden, Kammern und sonstige zur Vertretung von Standesinteressen berufenen Körperschaften öffentlichen Rechts sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Österreichischen Hebammengremium auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Das Österreichische Hebammengremium ist gegenüber diesen Einrichtungen zu dem gleichen Verhalten verpflichtet.
 (2) Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung dem Österreichischen Hebammengremium zukommt, sind dem Österreichischen Hebammengremium unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
+(3) (Anm.: Tritt mit 10.4.2008 in Kraft.)
+(4) (Anm.: Tritt mit 10.4.2008 in Kraft.)
+(5) (Anm.: Tritt mit 10.4.2008 in Kraft.)
+(6) Das Österreichische Hebammengremium hat innerhalb seines Wirkungsbereichs den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG erforderlichen Auskünfte gemäß Abs. 7 zu erteilen.
+(7) Die Auskunftspflicht gemäß Abs. 6 umfasst Informationen betreffend Hebammen,
+- 1. die in Österreich in das Hebammenregister eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des Hebammenberufs auswirken könnten, und
+- 2. die in Österreich den Hebammenberuf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend Dienstleistungen als Hebamme erbringen wollen, über die Rechtmäßigkeit der Berufsausübung der/des Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen strafrechtlichen Sanktionen vorliegen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12137416","since":"1994-04-29"} -->
@@ -764,6 +773,17 @@ enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 <!-- {"label":"§ 61a","id":"NOR40029557","since":"2003-01-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 61a. Die zum 1. Jänner 2003 anhängigen Verfahren gemäß § 12 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+
+## § 61b
+<!-- {"label":"§ 61b","id":"NOR40097197","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+Umsetzung von Gemeinschaftsrecht
+§61b. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr.L255 vom 30.09.2005S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr.L363 vom 20.12.2006S. 141;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr.L114 vom 30.04.2002S. 6, BGBl.III Nr.133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr.L89 vom 28.03.2006S. 30, BGBl.III Nr.162/2006;
+- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr.L16 vom 23.01.2004S. 44;
+- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr.1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr.L158 vom 30.04.2004S. 77, in der berichtigten Fassung, ABl. Nr.L229 vom 29.06.2004S. 35;
+in österreichisches Recht umgesetzt.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40031688","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->

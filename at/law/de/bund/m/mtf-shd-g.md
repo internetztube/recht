@@ -215,15 +215,12 @@ zu beschränken.
 (6) Eine Bewilligung gemäß Abs. 1 ist für Staatsangehörige des Europäischen Wirtschaftsraumes, die gemäß § 52 Abs. 1 zur berufsmäßigen Ausübung der allgemeinen Krankenpflege berechtigt sind, nicht erforderlich.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40049878","since":"2002-06-01","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 52b","id":"NOR40097363","since":"2007-10-20"} -->
 
-Nostrifikation ausländischer Urkunden
-§ 52b. (1) Außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung, die einer durch dieses Bundesgesetz geregelten Ausbildung entsprechen, ausgenommen Sonderausbildungen, sind vom Landeshauptmann als österreichischen Zeugnissen oder Diplomen gleichwertig anzuerkennen, wenn nachgewiesen wird, daß die im Ausland absolvierte Ausbildung die für die Ausübung des entsprechenden Berufes in Österreich notwendigen Kenntnisse und Fähigkeiten vermittelt hat. Für den Nachweis der Gleichwertigkeit kann ein Sachverständigengutachten eines (einer) Direktors (Direktorin) einer Krankenpflegeschule oder einer medizinischtechnischen Akademie eingeholt werden.
+**Nostrifikation ausländischer Urkunden**
+§ 52b. (1) Außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung, die einer durch dieses Bundesgesetz geregelten Ausbildung entsprechen und nicht unter § 52e fallen, sind vom Landeshauptmann als österreichischen Zeugnissen oder Diplomen gleichwertig anzuerkennen, wenn nachgewiesen wird, daß die im Ausland absolvierte Ausbildung die für die Ausübung des entsprechenden Berufes in Österreich notwendigen Kenntnisse und Fähigkeiten vermittelt hat. Im Rahmen der Nostrifikation sind von Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Drittstaatsangehörigen gemäß § 52e Abs. 3 im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und weitere Ausbildung im medizinisch-technischen Fachdienst oder dem entsprechenden Sanitätshilfsdienst zu berücksichtigen. Für den Nachweis der Gleichwertigkeit kann ein Sachverständigengutachten eines (einer) Direktors (Direktorin) einer Krankenpflegeschule oder einer medizinisch-technischen Akademie eingeholt werden.
 (2) Die Anerkennung kann an die Bedingungen geknüpft werden, daß die im Ausland zurückgelegte Ausbildung durch eine theoretische und/oder praktische Ausbildung an einer gemäß diesem Bundesgesetz bewilligten Ausbildungseinrichtung ergänzt wird und/oder kommissionelle Ergänzungsprüfungen mit Erfolg abgelegt bzw. Nachweise über erfolgreich absolvierte Praktika erbracht werden.
-(3) Eine Nostrifikation gemäß Abs. 1 und 2 ist für Staatsangehörige des Europäischen Wirtschaftsraumes, die gemäß § 52 Abs. 1 zur berufsmäßigen Ausübung der allgemeinen Krankenpflege berechtigt sind, nicht erforderlich (Anm.: vgl. § 68 Abs. 9 idF BGBl. I Nr. 108/1997).
-(3) Abweichend von Abs. 1 und 2 gilt § 52e für
-- 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem Vertragsstaat des EWR-Abkommens ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung in einem durch dieses Bundesgesetz geregelten Beruf ausgestellt wurde, und
-- 2. Staatsangehörige einer Vertragspartei des EWR-Abkommens, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung in einem durch dieses Bundesgesetz geregelten Beruf ausgestellt wurde.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 57/2008)
 
 ## § 52c
 <!-- {"label":"§ 52c","id":"NOR12130884","since":"1993-01-01"} -->
@@ -242,21 +239,37 @@ Nostrifikation ausländischer Urkunden
 (4) Personen, deren ausländische Urkunde über eine erfolgreich abgeschlossene Ausbildung im Krankenpflegefachdienst gemäß § 52b Abs. 2 unter Bedingungen bescheidmäßig nostrifiziert wurde, oder denen eine Bestätigung gemäß § 52c Abs. 2 ausgestellt wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides oder ab Ausstellung der Bestätigung im Rahmen eines Dienstverhältnisses als Pflegehelfer(in) die erforderliche Ergänzungsausbildung machen. Diese Frist ist nicht verlängerbar.
 
 ## § 52e
-<!-- {"label":"§ 52e","id":"NOR40078398","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 52e","id":"NOR40097364","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Zulassung zur Berufsausübung - EWR
-§ 52e. (1) Staatsangehörigen eines Vertragsstaates des EWR-Abkommens, denen von einem Vertragsstaat des EWR-Abkommens ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis im Sinne der
-- 1. Richtlinie des Rates vom 21. Dezember über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG), CELEX-Nr.: 31989L0048, oder
-- 2. Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG, CELEX-Nr.: 31992L0051,
-ausgestellt wurde, mit dem eine Ausbildung im medizinisch-technischen Fachdienst oder in einem Sanitätshilfsdienst mit Erfolg abgeschlossen wurde, ist vom Bundesminister für Gesundheit und Frauen die Zulassung zur Berufsausübung im medizinisch-technischen Fachdienst oder in dem entsprechenden Sanitätshilfsdienst zu erteilen, sofern die Voraussetzungen gemäß § 9 Abs. 1 lit. c und d erfüllt sind.
-(2) Die Zulassung zur Berufsausübung ist an die Bedingung
-- 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung oder
-- 2. des Nachweises von Berufserfahrung
-zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Zur Beurteilung der ausländischen Ausbildung kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
-(3) Ein Anpassungslehrgang ist die Ausübung des entsprechenden Berufes in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzschulung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
-(4) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich den medizinisch-technischen Fachdienst oder den entsprechenden Sanitätshilfsdienst auszuüben, beurteilt wird.
-(5) Der Antragsteller hat neben dem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis insbesondere den Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Unbescholtenheit vorzulegen.
-(6) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten ab vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+**Zulassung zur Berufsausübung - EWR**
+§52e. (1) Qualifikationsnachweise im medizinisch-technischen Fachdienst und in den Sanitätshilfsdiensten, die einem (einer) Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr.L255 vom 30.09.2005S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr.L363 vom 20.12.2006S. 141, anzuerkennen.
+(2) Einem Qualifikationsnachweis gemäß Abs.1 gleichgestellt ist ein einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im medizinisch-technischen Fachdienst oder einem Sanitätshilfsdienst (Drittlanddiplom), sofern sein (seine) Inhaber(in)
+- 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des medizinisch-technischen Fachdienstes bzw. des entsprechenden Sanitätshilfsdienstes berechtigt ist und
+- 2. eine Bescheinigung des Staates gemäß Z1 darüber vorlegt, dass er (sie) drei Jahre den medizinisch-technischen Fachdienst bzw. den entsprechenden Sanitätshilfsdienst im Hoheitsgebiet dieses Staates ausgeübt hat.
+(3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl.I Nr.100/2005, verfügen oder
+- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern(-innen) zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß §54 NAG verfügen,
+sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(4) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs.3, denen ein Qualifikationsnachweis gemäß Abs.1 ausgestellt wurde, der einem Zeugnis oder Diplom gemäß Art.11 lit.b bis e der Richtlinie 2005/36/EG bzw. bei Sanitätshilfsdiensten auch einem Befähigungsnachweis gemäß Artikel11 lit.a der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung im medizinisch-technischen Fachdienst bzw. im entsprechenden Sanitätshilfsdienst zu erteilen.
+(5) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem (der) Antragsteller(in) zu.
+(6) Ein Anpassungslehrgang gemäß Abs.5 ist die Ausübung
+- 1. des medizinisch-technischen Fachdienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Angehörigen des entsprechenden gehobenen medizinisch-technischen Dienstes oder eines (einer) entsprechend qualifizierten Arztes (Ärztin) bzw.
+- 2. des entsprechenden Sanitätshilfsdienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, des entsprechenden gehobenen medizinisch-technischen Dienstes oder eines (einer) entsprechend qualifizierten Arztes (Ärztin),
+hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
+(7) Eine Eignungsprüfung gemäß Abs.5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des (der) Antragstellers(-in) betreffende Prüfung, mit der die Fähigkeit des (der) Antragstellers(-in), in Österreich den medizinisch-technischen Fachdienst bzw. den entsprechenden Sanitätshilfsdienst auszuüben, beurteilt wird.
+(8) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der (die) Bundesminister(in) für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
+(9) Der (Die) Antragsteller(in) hat
+- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs.3 einen Nachweis des Aufenthaltstitels,
+- 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
+vorzulegen. Nachweise gemäß Z3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller (in) die Behörde umgehend zu benachrichtigen.
+(10) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(11) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs.5 die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der (die) Antragsteller(in) berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
+- 1. neue Nachweise gemäß Abs.9 Z3 und 4 und
+- 2. bei Änderungen aktualisierte Nachweise gemäß Abs.9 Z1 und 5
+vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12130886","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
