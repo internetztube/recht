@@ -417,49 +417,53 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 3. einer Schule für die psychiatrische Gesundheits- und Krankenpflege nach den Bestimmungen dieses Bundesgesetzes oder
 - 4. einer Krankenpflegeschule, einer Kinderkrankenpflegeschule oder einer Ausbildungsstätte für die psychiatrische Krankenpflege nach den Bestimmungen des Krankenpflegegesetzes.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR40078437","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40097133","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-**Qualifikationsnachweise - EWR**
-§ 29. (1) Ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis, der einem EWR-Staatsangehörigen von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) am oder nach dem 1. Jänner 1994 ausgestellt wurde, gilt als Qualifikationsnachweis, wenn dieses im Anhang der Richtlinie 77/452/EWG vom 27. Juni 1977 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, und über Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr, CELEX-Nr.: 377L0452, angeführt ist.
-(2) Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise gemäß Abs. 1, die von den EWR-Vertragsstaaten gegenseitig anzuerkennen sind, durch Verordnung bekanntzugeben.
-(3) Ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis, der einem EWR-Staatsangehörigen von einem EWR-Vertragsstaat vor dem 1. Jänner 1994 ausgestellt wurde und den Mindestanforderungen des Artikels 1 der Richtlinie 77/453/EWG vom 27. Juni 1977 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, CELEX-Nr.: 377L0453, entspricht, gilt als Qualifikationsnachweis, wenn
-- 1. dieses einer der in der Verordnung gemäß Abs. 2 genannten Bezeichnungen entspricht oder
-- 2. durch eine beigefügte Bescheinigung des Heimat- oder Herkunftsstaates der Nachweis erbracht wird, daß dieses den in Abs. 1 angeführten Diplomen, Prüfungszeugnissen oder sonstigen Befähigungsnachweisen gleichgestellt wird.
-(3a) Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise, die
-- 1. einem EWR-Staatsangehörigen von einem EWR-Vertragsstaat ausgestellt wurden und
-- 2. nicht einer der in der Verordnung gemäß Abs. 2 genannten Bezeichnungen entsprechen,
-gelten dann als Qualifikationsnachweise, wenn sie mit einer Bescheinigung des Heimat- oder Herkunftsstaates versehen sind, aus der hervorgeht, dass sie eine Ausbildung entsprechend der Richtlinie 77/453/EWG abschließen und im Heimat- oder Herkunftsstaat den in der Verordnung gemäß Abs. 2 angeführten Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen gleichgestellt sind.
-(4) Vorbehaltlich der Abs. 4a bis 4e gilt ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis in der allgemeinen Krankenpflege, der einem EWR-Staatsangehörigen von einem EWR-Vertragsstaat ausgestellt wurde und nicht den Mindestanforderungen des Artikels 1 der Richtlinie 77/453/EWG entspricht, als Qualifikationsnachweis nur, wenn
-- 1. dieses vor Beginn der Anwendung der Richtlinie 77/453/EWG ausgestellt wurde und
-- 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, dass der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig die allgemeine Krankenpflege berufsmäßig ausgeübt hat.
-(4a) Ein einem EWR-Staatsangehörigen ausgestelltes Diplom, Prüfungszeugnis und sonstiger Befähigungsnachweis, der eine Ausbildung abschließt, die im Gebiet der ehemaligen Deutschen Demokratischen Republik vor Herstellung der deutschen Einheit aufgenommen oder absolviert wurde und nicht den Mindestanforderungen des Artikels 1 der Richtlinie 77/453/EWG entspricht, gilt als Qualifikationsnachweis, wenn eine Bescheinigung der zuständigen deutschen Behörde darüber vorgelegt wird, dass
-- 1. dieser Befähigungsnachweis das Recht auf Ausübung der allgemeinen Krankenpflege im gesamten Gebiet Deutschlands unter den gleichen Voraussetzungen verleiht wie der im Anhang der Richtlinie 77/452/EWG für Deutschland angeführte Befähigungsnachweis und
-- 2. der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig die allgemeine Krankenpflege unter voller Verantwortung für die pflegerische Planung, Organisation und Ausführung in Deutschland berufsmäßig ausgeübt hat.
-(4b) Ein einem EWR-Staatsangehörigen ausgestelltes Diplom, Prüfungszeugnis und sonstiger Befähigungsnachweis, der eine Ausbildung abschließt, die in der ehemaligen Tschechoslowakei vor dem 1. Jänner 1993 aufgenommen oder absolviert wurde, gilt als Qualifikationsnachweis, wenn eine Bescheinigung der zuständigen Behörde der Tschechischen Republik oder der Slowakei darüber vorgelegt wird, dass
-- 1. dieser Befähigungsnachweis für die Ausübung der allgemeinen Krankenpflege im tschechischen bzw. slowakischen Hoheitsgebiet die gleichen Rechte verleiht wie der entsprechende im Anhang der Richtlinie 77/452/EWG angeführte Befähigungsnachweis und
-- 2. der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig die allgemeine Krankenpflege in der Tschechischen Republik bzw. in der Slowakei berufsmäßig ausgeübt hat.
-(4c) Ein einem EWR-Staatsangehörigen ausgestelltes Diplom, Prüfungszeugnis und sonstiger Befähigungsnachweis, der eine Ausbildung abschließt, die in der ehemaligen Sowjetunion vor dem 20. August 1991 aufgenommen oder absolviert wurde, gilt als Qualifikationsnachweis, wenn eine Bescheinigung der zuständigen Behörde Estlands, Lettlands oder Litauens darüber vorgelegt wird, dass
-- 1. dieser Befähigungsnachweis für die Ausübung der allgemeinen Krankenpflege im estnischen, lettischen bzw. litauischen Hoheitsgebiet die gleichen Rechte verleiht wie der entsprechende im Anhang der Richtlinie 77/452/EWG angeführte Befähigungsnachweis und
-- 2. der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig die allgemeine Krankenpflege in Estland, Lettland bzw. Litauen berufsmäßig ausgeübt hat.
-(4d) Ein einem EWR-Staatsangehörigen ausgestelltes Diplom, Prüfungszeugnis und sonstiger Befähigungsnachweis, der eine Ausbildung abschließt, die in Jugoslawien vor dem 25. Juni 1991 aufgenommen oder absolviert wurde, gilt als Qualifikationsnachweis, wenn eine Bescheinigung der zuständigen Behörde Sloweniens darüber vorgelegt wird, dass
-- 1. dieser Befähigungsnachweis für die Ausübung der allgemeinen Krankenpflege im slowenischen Hoheitsgebiet die gleichen Rechte verleiht wie der im Anhang der Richtlinie 77/452/EWG für Slowenien angeführte Befähigungsnachweis und
-- 2. der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig die allgemeine Krankenpflege in Slowenien berufsmäßig ausgeübt hat.
-(4e) Für in Polen ausgestellte Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise in der allgemeinen Krankenpflege gilt nicht Abs. 4. Folgende EWR-Staatsangehörigen ausgestellte Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise, die eine Ausbildung abschließen, die in Polen vor dem 1. Mai 2004 aufgenommen oder absolviert wurde und nicht den Mindestanforderungen des Artikels 1 der Richtlinie 77/453/EWG entspricht, gelten als Qualifikationsnachweise, wenn eine Bescheinigung der zuständigen Behörde Polens darüber vorgelegt wird, dass der Betreffende im angeführten Zeitraum die allgemeine Krankenpflege unter voller Verantwortung für die pflegerische Planung, Organisation und Ausführung in Polen berufsmäßig ausgeübt hat:
-- 1. „dyplom licencjata pielegniarstwa“ (Bakkalaureat in der Krankenpflege) mit einer entsprechenden ununterbrochenen Berufstätigkeit von mindestens drei Jahren in den letzten fünf Jahren vor Ausstellung der Bescheinigung;
-- 2. „dyplom pielegniarki albo pielegniarki dyplomowanej“ (Krankenpflegediplom mit postsekundärer Ausbildung erworben an einer medizinischen Fachschule) mit einer entsprechenden ununterbrochenen Berufstätigkeit von mindestens fünf Jahren in den letzten sieben Jahren vor Ausstellung der Bescheinigung.
-(5) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 bis 4e ausgestellt wurde, ist vom Bundesminister für Gesundheit und Frauen auf Antrag die Zulassung zur Berufsausübung in der allgemeinen Gesundheits- und Krankenpflege zu erteilen.
-(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
-(7) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von drei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+**EWR-Berufszulassung**
+§ 28a. (1) Qualifikationsnachweise im gehobenen Dienst für Gesundheits- und Krankenpflege, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im gehobenen Dienst für Gesundheits- und Krankenpflege (Drittlanddiplom), sofern sein Inhaber
+- 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt ist und
+- 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege im Hoheitsgebiet dieses Staates ausgeübt hat.
+(3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
+- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen,
+sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(4) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß §§ 29 oder 30 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege zu erteilen.
+(5) Der Antragsteller hat
+- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 3 einen Nachweis des Aufenthaltstitels,
+- 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
+vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
+(6) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 1 bis 3), innerhalb von drei Monaten und
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30), innerhalb von vier Monaten
+nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(7) In Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30) und im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt wurden, die die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
+- 1. neue Nachweise gemäß Abs. 5 Z 3 und 4 und
+- 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 5 Z 1 und 5
+vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40097135","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**EWR-Qualifikationsnachweise – allgemeine Gesundheits- und Krankenpflege**
+§ 29. (1) Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind folgende Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
+- 1. Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, gemäß Anhang V Nummer 5.2.2. der Richtlinie 2005/36/EG;
+- 2. Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 3, 4, 5 oder 6 der Richtlinie 2005/36/EG;
+- 3. polnische bzw. rumänische Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, einschließlich einer Bescheinigung gemäß Artikel 33 Abs. 2 oder 3 bzw. Artikel 33a der Richtlinie 2005/36/EG;
+- 4. Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
+- 5. Ausbildungsnachweise von spezialisierten Krankenschwestern und Krankenpflegern, die keine Ausbildung für die allgemeine Pflege absolviert haben, gemäß Artikel 10 lit. f der Richtlinie 2005/36/EG;
+- 6. Drittlanddiplome in der allgemeinen Gesundheits- und Krankenpflege gemäß § 28a Abs. 2.
+(2) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 6 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40078438","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40097137","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-§ 30. (1) Eine in einem anderen EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Kinderkrankenpflege, in der psychiatrischen Krankenpflege, in der Intensivpflege, in der Anästhesiepflege, in der Pflege bei Nierenersatztherapie, in der Pflege im Operationsbereich, in der Krankenhaushygiene oder für Lehr- oder Führungsaufgaben gilt als Qualifikationsnachweis, wenn diese
-- 1. einem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG), CELEX-Nr.: 389L0048, oder
-- 2. einem Diplom oder Prüfungszeugnis im Sinne der Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG, CELEX-Nr.: 392L0051,
-entspricht, sofern diese Ausbildung der entsprechenden österreichischen Ausbildung gleichwertig ist.
-(2) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, ist vom Bundesminister für Arbeit, Gesundheit und Soziales auf Antrag die Zulassung zur Berufsausübung
+**EWR-Qualifikationsnachweise – Spezial-, Lehr- und Führungsaufgaben**
+§ 30. (1) Als Qualifikationsnachweise
 - 1. in der Kinder- und Jugendlichenpflege,
 - 2. in der psychiatrischen Gesundheits- und Krankenpflege,
 - 3. in der Intensivpflege,
@@ -467,35 +471,24 @@ entspricht, sofern diese Ausbildung der entsprechenden österreichischen Ausbild
 - 5. in der Pflege bei Nierenersatztherapie,
 - 6. in der Pflege im Operationsbereich,
 - 7. in der Krankenhaushygiene,
-- 8. für Lehraufgaben oder
+- 8. für Lehraufgaben und
 - 9. für Führungsaufgaben
-zu erteilen. Voraussetzung für eine Zulassung zur Berufsausübung gemäß Z 3 bis 9 ist eine Berufsberechtigung im gehobenen Dienst für Gesundheits- und Krankenpflege.
-(3) Die Zulassung zur Berufsausübung ist an die Bedingung
-- 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung oder
-- 2. des Nachweises von Berufserfahrung
-zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen unterscheidet.
-(4) Ein Anpassungslehrgang gemäß Abs. 3 Z 1 ist die Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege in dem entsprechenden erweiterten oder speziellen Tätigkeitsbereich in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
-(5) Eine Eignungsprüfung gemäß Abs. 3 Z 1 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeiten des Antragstellers, in Österreich den jeweiligen gehobenen Dienst für Gesundheits- und Krankenpflege auszuüben, beurteilt wird.
-(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
-(7) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
+sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen, sofern sie einem Zeugnis oder Diplom gemäß Art. 11 lit. b bis e der Richtlinie 2005/36/EG entsprechen und eine Ausbildung abschließen, die der entsprechenden österreichischen Ausbildung gleichwertig ist.
+(2) Die Zulassung zur Berufsausübung in Spezial-, Lehr- und Führungsaufgaben gemäß § 28a Abs. 4 ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Im Rahmen der Berufszulassung in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege steht dem Antragsteller die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
+(3) Ein Anpassungslehrgang gemäß Abs. 2 ist die Ausübung der entsprechenden Spezial-, Lehr- oder Führungsaufgaben in Österreich unter der Verantwortung eines qualifizierten Angehörigen des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
+(4) Eine Eignungsprüfung gemäß Abs. 2 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich die jeweiligen Spezial-, Lehr- oder Führungsaufgaben auszuüben, beurteilt wird.
+(5) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40066076","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40097140","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-**Qualifikationsnachweis - außerhalb des EWR**
-§ 31. (1) Eine von einem EWR-Staatsangehörigen außerhalb des EWR oder von einer Person, die nicht EWR-Staatsangehörige ist, erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Krankenpflege, gilt als Qualifikationsnachweis, wenn
-- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 32 (Nostrifikation) festgestellt oder die Urkunde nach dem Krankenpflegegesetz als gleichwertig anerkannt wurde und
+**Qualifikationsnachweis – außerhalb des EWR**
+§ 31. Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, die nicht unter §§ 28a ff fällt, gilt als Qualifikationsnachweis, wenn
+- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 32 (Nostrifikation) festgestellt oder die Urkunde den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als gleichwertig anerkannt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
-(2) Abweichend von Abs. 1 gelten die §§ 29 und 30 für
-- 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem EWR-Vertragsstaat ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellt wurde, und
-- 2. EWR-Staatsangehörige, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellt wurde.
-(3) Abs. 1 ist auch auf eine Urkunde über eine erfolgreich absolvierte Ausbildung in der allgemeinen Krankenpflege anzuwenden, die
-- 1. von einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erworben wurde und
-- 2. nicht als Qualifikationsnachweis gemäß § 29 gilt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40049963","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40097141","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Nostrifikation**
 § 32. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege absolviert haben und beabsichtigen, in Österreich eine Tätigkeit im gehobenen Dienst für Gesundheits- und Krankenpflege auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege beim Landeshauptmann jenes Landes, in dessen Bereich
@@ -514,21 +507,11 @@ gelegen ist, zu beantragen.
 (3) Die in Abs. 2 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch einen gerichtlich beeidigten Übersetzer vorzulegen.
 (4) Von der Vorlage einzelner Urkunden gemäß Abs. 2 Z 3 und 4 kann abgesehen werden, wenn innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen.
 (5) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
-(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Einschlägige Berufserfahrungen können bei der Beurteilung der praktischen Ausbildung berücksichtigt werden, sofern diese die fehlenden Fachgebiete inhaltlich abdecken. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
+(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation sind von Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Drittstaatsangehörigen gemäß § 28a Abs. 3 im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und weitere Ausbildung in der Gesundheits- und Krankenpflege zu berücksichtigen. Einschlägige Berufserfahrungen können bei der Beurteilung der praktischen Ausbildung berücksichtigt werden, sofern diese die fehlenden Fachgebiete inhaltlich abdecken. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
 (7) Bei Erfüllung sämtlicher Voraussetzungen gemäß Abs. 2 bis 6 hat der Landeshauptmann die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
 (8) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
 - 1. erfolgreiche Ablegung einer oder mehrerer kommissioneller Ergänzungsprüfungen,
 - 2. erfolgreiche Absolvierung eines Praktikums oder mehrerer Praktika an einer Schule für Gesundheits- und Krankenpflege.
-
-## § 32a
-<!-- {"label":"§ 32a","id":"NOR40049964","since":"2004-02-17"} -->
-
-**Drittlanddiplome**
-§ 32a. (1) Bei Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die
-- 1. außerhalb des Europäischen Wirtschaftsraumes oder der Schweizerischen Eidgenossenschaft eine Urkunde über eine Ausbildung in der allgemeinen Gesundheits- und Krankenpflege erworben haben und
-- 2. in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft zur Berufsausübung in der allgemeinen Gesundheits- und Krankenpflege berechtigt sind,
-sind im Rahmen der Nostrifikation gemäß § 32 die im Europäischen Wirtschaftraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und Ausbildung in der Gesundheits- und Krankenpflege zu berücksichtigen.
-(2) Über eine Nostrifikation gemäß Abs. 1 hat der Landeshauptmann innerhalb von drei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu entscheiden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12140604","since":"1997-09-01"} -->
@@ -610,26 +593,39 @@ erfolgen.
 § 38. Im Zusammenhang mit der freiberuflichen Berufsausübung und der Berufsausübung gemäß § 35 Abs. 1 Z 6 ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40049967","since":"2002-06-01","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 39","id":"NOR40097144","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Vorübergehende freiberufliche Ausübung der allgemeinen Gesundheits- und Krankenpflege - EWR und Schweizerische Eidgenossenschaft
-§ 39. (1) EWR-Staatsangehörige und Staatsangehörige der Schweizerischen Eidgenossenschaft, die im Herkunftsstaat zur freiberuflichen Ausübung des Berufs des Krankenpflegers, der für die allgemeine Pflege verantwortlich ist, berechtigt sind, können ihren Beruf in Österreich vorübergehend ausüben, wenn
-- 1. sie dies dem Landeshauptmann des Bundeslandes, in dem der Beruf ausgeübt werden soll, vorher anzeigen, wobei in dringenden Fällen die Anzeige unverzüglich nach Erbringung der Dienstleistung erfolgen kann,
-- 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß der Betreffende die Tätigkeit als Krankenpfleger, der für die allgemeine Pflege verantwortlich ist, im Mitgliedstaat seiner Niederlassung rechtmäßig ausübt, und
-- 3. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß der Betreffende im Besitz eines Diploms, Prüfungszeugnisses oder eines sonstigen Befähigungsnachweises gemäß § 29 ist.
-(2) Die Bescheinigungen gemäß Abs. 1 Z 2 und 3 dürfen bei ihrer Vorlage nicht älter als zwölf Monate sein.
-(3) Die in Abs. 1 genannten Personen haben bei Erbringung der Dienstleistungen die gleichen Rechte und Pflichten wie österreichische Staatsbürger. Jede Behörde, der ein Verstoß gegen diese Pflichten durch eine Person gemäß Abs. 1 bekannt wird, hat unverzüglich die zuständige Behörde des Vertragsstaates der Niederlassung davon zu unterrichten.
-(4) Der Bundesminister für Gesundheit und Frauen hat österreichischen Staatsangehörigen sowie Staatsangehörigen eines anderen EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die die allgemeine Gesundheits- und Krankenpflege in Österreich rechtmäßig ausüben, zum Zweck der Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung auszustellen, aus der hervorgeht, dass der Betreffende
-- 1. die allgemeine Gesundheits- und Krankenpflege in Österreich rechtmäßig ausübt und
-- 2. über den erforderlichen Qualifikationsnachweis verfügt.
+**Vorübergehende Erbringung von Dienstleistungen**
+§ 39. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den gehobenen Dienst für Gesundheits- und Krankenpflege in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen der Gesundheits- und Krankenpflege in Österreich zu erbringen.
+(2) Vor der erstmaligen Erbringung einer vorübergehenden Dienstleistung der Gesundheits- und Krankenpflege in Österreich, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der Dienstleistungserbringer dem Landeshauptmann jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
+- 1. Nachweis über die Staatsangehörigkeit,
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der Dienstleistungserbringer den gehobenen Dienst für Gesundheits- und Krankenpflege rechtmäßig ausübt und dass ihm die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
+- 3. Qualifikationsnachweis gemäß §§ 28a ff.
+(3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen der Gesundheits- und Krankenpflege in Österreich zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
+(4) Legt ein Dienstleistungserbringer bei der Meldung gemäß Abs. 2
+- 1. einen Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege gemäß § 29 Abs. 1 Z 4 bis 6 oder
+- 2. einen Qualifikationsnachweis für Spezial-, Lehr- oder Führungsaufgaben gemäß § 30
+vor, hat der Landeshauptmann vor Aufnahme der vorübergehenden Dienstleistung zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des Dienstleistungsempfängers auf Grund mangelnder Berufsqualifikation des Dienstleistungserbringers dessen Qualifikation nachzuprüfen.
+(5) Der Landeshauptmann hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 den Dienstleistungserbringer über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit des Dienstleistungsempfängers gefährden könnte, hat der Landeshauptmann dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung (§ 30 Abs. 4) die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat der Landeshauptmann diesem die vorübergehende Erbringung von Dienstleistungen in der Gesundheits- und Krankenpflege mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(7) Die Erbringung der vorübergehenden Dienstleistung darf
+- 1. in Fällen des Abs. 4 nach positiver Entscheidung des Landeshauptmanns oder nach Ablauf der in Abs. 5 und 6 angeführten Fristen,
+- 2. ansonsten nach vollständiger Meldung gemäß Abs. 2
+aufgenommen werden.
+(8) Die Dienstleistungserbringer
+- 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege geltenden Berufspflichten und
+- 2. haben die Dienstleistung unter der entsprechenden Berufsbezeichnung gemäß § 12 zu erbringen.
+(9) Personen, die in Österreich den gehobenen Dienst für Gesundheits- und Krankenpflege rechtmäßig ausüben, hat die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde zum Zweck der vorübergehenden Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass
+- 1. der Betreffende den gehobenen Dienst für Gesundheits- und Krankenpflege in Österreich rechtmäßig ausübt und
+- 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40049968","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 40","id":"NOR40097145","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Entziehung der Berufsberechtigung**
 § 40. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 27 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
 (2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
-- 1. das Diplom gemäß § 28 oder der Zulassungsbescheid gemäß § 29 Abs. 5 oder § 30 Abs. 2 oder der Nostrifikationsbescheid gemäß § 32 Abs. 7 und
+- 1. das Diplom gemäß § 28 oder der Zulassungsbescheid gemäß § 28a Abs. 4 oder der Nostrifikationsbescheid gemäß § 32 Abs. 7 und
 - 2. der Berufsausweis (§ 10)
 einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
 (3) Wenn
@@ -1103,7 +1099,7 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 2. Eliminationsverfahren.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40066085","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 68a","id":"NOR40097149","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Spezielle Sonderausbildung in der Kinderintensivpflege**
 § 68a. (1) Für die besonderen Bedürfnisse der Intensivpflege von Früh- und Neugeborenen, Kindern und Jugendlichen kann für Angehörige der Kinder- und Jugendlichenpflege eine spezielle Sonderausbildung in der Kinderintensivpflege durchgeführt werden.
@@ -1114,7 +1110,7 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 1. Spezielle Pflege von Früh- und Neugeborenen, Kindern und Jugendlichen im Intensivbereich
 - 2. Grundlagen der Intensivtherapie bei Früh- und Neugeborenen, Kindern und Jugendlichen.
 (4) Die Absolvierung der speziellen Sonderausbildung in der Kinderintensivpflege berechtigt nur zur Ausübung der Intensivpflege von Früh- und Neugeborenen, Kindern und Jugendlichen.
-(5) Die §§ 30 und 32 sind anzuwenden.
+(5) Die §§ 28a, 30 und 32 sind anzuwenden.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12140640","since":"1997-09-01"} -->
@@ -1316,41 +1312,29 @@ In diesen Fällen hat die anordnende Person nachträglich die Durchführung zu k
 - 2. eines Lehrganges für die Ausbildung von Pflegehelfern nach den Bestimmungen des Krankenpflegegesetzes.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40078470","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 87","id":"NOR40097152","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Qualifikationsnachweis - EWR**
-§ 87. (1) Eine in einem anderen EWR-Vertragsstaat von einem EWR-Staatsangehörigen erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Pflegehilfe gilt als Qualifikationsnachweis, wenn diese
-- 1. einem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der Richtlinie 89/48/EWG oder
-- 2. einem Diplom oder Prüfungszeugnis im Sinne der Richtlinie 92/51/EWG
-entspricht.
-(2) EWR-Staatsangehörigen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, ist vom Bundesminister für Arbeit, Gesundheit und Soziales auf Antrag die Zulassung zur Berufsausübung in der Pflegehilfe zu erteilen.
-(2a) EWR-Staatsangehörigen, denen von einem EWR-Vertragsstaat eine Urkunde über eine erfolgreich absolvierte Ausbildung als
-- 1. Diplom-Sozialbetreuer
-  - a) mit dem Schwerpunkt Altenarbeit,
-  - b) mit dem Schwerpunkt Familienarbeit oder
-  - c) mit dem Schwerpunkt Behindertenarbeit
-oder
-- 2. Fach-Sozialbetreuer
-  - a) mit dem Schwerpunkt Altenarbeit oder
-  - b) mit dem Schwerpunkt Behindertenarbeit
-(Artikel 1 Abs. 2 Z 1 lit. a, b oder c oder Z 2 lit. a oder b der Vereinbarung gemäß Artikel 15a B-VG über Sozialbetreuungsberufe) ausgestellt wurde, die einem Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der Richtlinie 89/48/EWG oder einem Diplom oder Prüfungszeugnis im Sinne der Richtlinie 92/51/EWG entspricht, ist vom Landeshauptmann auf Antrag die Zulassung zur Berufsausübung in der Pflegehilfe zu erteilen.
+§ 87. (1) Qualifikationsnachweise in der Pflegehilfe, die einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen.
+(2) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft bzw. Drittstaatsangehörigen gemäß § 28a Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 in der Pflegehilfe ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung in der Pflegehilfe zu erteilen.
+(2a) Der Landeshauptmann hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft bzw. Drittstaatsangehörigen gemäß § 28a Abs. 3, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als
+- 1. Diplom-Sozialbetreuer mit dem Schwerpunkt Altenarbeit, mit dem Schwerpunkt Familienarbeit oder mit dem Schwerpunkt Behindertenarbeit oder
+- 2. Fach-Sozialbetreuer mit dem Schwerpunkt Altenarbeit oder mit dem Schwerpunkt Behindertenarbeit
+(Artikel 1 Abs. 2 Z 1 lit. a, b oder c oder Z 2 lit. a oder b der Vereinbarung gemäß Artikel 15a B-VG über Sozialbetreuungsberufe) ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung in der Pflegehilfe zu erteilen.
 (3) Die Zulassung zur Berufsausübung gemäß Abs. 2 und 2a ist an die Bedingung der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung in der Pflegehilfe unterscheidet.
 (4) Ein Anpassungslehrgang gemäß Abs. 3 ist die Ausübung der Pflegehilfe in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (5) Eine Eignungsprüfung gemäß Abs. 3 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeiten des Antragstellers, in Österreich die Pflegehilfe auszuüben, beurteilt wird.
-(6) Der Antragsteller hat neben dem Qualifikationsnachweis insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen gesundheitlichen Eignung sowie der Vertrauenswürdigkeit als Voraussetzung für die Zulassung zur Berufsausübung vorzulegen.
-(7) Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(6) § 28a Abs. 2, 3 und 5 bis 7 ist anzuwenden.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 57/2008)
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40049983","since":"2002-06-01","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 88","id":"NOR40097153","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-**Qualifikationsnachweis - außerhalb des EWR**
-§ 88. (1) Eine von einem EWR-Staatsangehörigen außerhalb des EWR oder von einer Person, die nicht EWR-Staatsangehörige ist, erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Pflegehilfe gilt als Qualifikationsnachweis, wenn
-- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Zeugnis gemäß § 89 (Nostrifikation) festgestellt oder die Urkunde nach dem Krankenpflegegesetz als gleichwertig anerkannt wurde und
+**Qualifikationsnachweis – außerhalb des EWR**
+§ 88. Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Pflegehilfe, die nicht unter § 87 fällt, gilt als Qualifikationsnachweis, wenn
+- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Zeugnis gemäß § 89 (Nostrifikation) festgestellt oder die Urkunde nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als gleichwertig anerkannt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
-(2) Abweichend von Abs. 1 gilt § 87 für
-- 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem EWR-Vertragsstaat ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung in der Pflegehilfe ausgestellt wurde, und
-- 2. EWR-Staatsangehörige, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung in der Pflegehilfe ausgestellt wurde.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40049984","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
