@@ -78,12 +78,16 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist nicht zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40071839","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40097449","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Amtshilfe
+**Amtshilfe**
 § 7. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind gegenüber den Organen des Bundes, der Länder und der Gemeinden im Rahmen ihres gesetzmäßigen Wirkungsbereichs zur Hilfeleistung verpflichtet.
 (2) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereichs der Österreichischen Zahnärztekammer und den Landeszahnärztekammern auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
 (3) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den Behörden, gesetzlichen beruflichen Vertretungen, den Trägern der Sozialversicherung, den gesetzlich eingerichteten Patientenanwaltschaften sowie der Volksanwaltschaft auf Verlangen die zur Erfüllung derer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
+(4) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaaten) und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141, erforderlichen Auskünfte gemäß Abs. 5 zu erteilen.
+(5) Die Auskunftspflicht gemäß Abs. 4 umfasst Informationen betreffend Angehörige des zahnärztlichen Berufs,
+- 1. die in Österreich in die Zahnärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des zahnärztlichen Berufs auswirken könnten, und
+- 2. die in Österreich den zahnärztlichen Beruf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend zahnärztliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Ausübung des zahnärztlichen Berufs des/der Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen disziplinarrechtlichen oder strafrechtlichen Sanktionen vorliegen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40071840","since":"2006-01-01"} -->
@@ -256,9 +260,9 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Kundmachung der von der Österreichischen Zahnärztekammer erlassenen Verordnungen und Richtlinien sowie zur Information der Kammermitglieder über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40078166","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40097450","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Übertragener Wirkungsbereich
+**Übertragener Wirkungsbereich**
 § 20. (1) Im übertragenen Wirkungsbereich hat die Österreichische Zahnärztekammer folgende Aufgaben wahrzunehmen:
 - 1. Führung der Liste der zur Berufsausübung berechtigten Angehörigen des zahnärztlichen Berufs und des Dentistenberufs (Zahnärzteliste);
 - 2. Entgegennahme der Anmeldungen für die Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
@@ -269,9 +273,10 @@ in die Zahnärzteliste eintragen lassen.
 - 7. Verleihung und Zurücknahme der Berechtigung zur Führung des Berufstitels „Primarius“/„Primaria“;
 - 7a. Erteilung und Zurücknahme der Befugnis zur praktischen Ausbildung in der Zahnmedizin;
 - 7b. Anerkennung und Zurücknahme der Anerkennung von zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien und sonstigen zahnärztlichen Ausbildungsstätten;
-- 8. Ausstellung von Bescheinigungen gemäß Artikel 19b der Richtlinie 78/686/EWG des Rates vom 25. Juli 1978 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Zahnarztes und für Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (§ 55 Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005);
-- 9. Ausstellung von Bescheinigungen gemäß Artikel 15 Abs. 3 der Richtlinie 78/686/EWG (§ 31 Abs. 4 ZÄG);
-- 10. Durchführung von Sachverhaltsprüfungen gemäß Artikel 9 Abs. 3 und 10 Abs. 2 der Richtlinie 78/686/EWG (§ 21).
+- 8. Ausstellung von Bescheinigungen gemäß Artikel 37 der Richtlinie 2005/36/EG (§ 55 Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005);
+- 9. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des zahnärztlichen Berufs in Österreich gemäß § 31 Abs. 4 ZÄG;
+- 10. Entgegennahme von Meldungen über die vorübergehende Erbringung von zahnärztlichen Dienstleistungen gemäß § 31 Abs. 2 und 2a ZÄG;
+- 11. Entscheidung über die Nachprüfung der Qualifikation von Dienstleistungserbringern/Dienstleistungserbringerinnen sowie die Untersagung der vorübergehenden Erbringung von zahnärztlichen Dienstleistungen gemäß § 31 Abs. 2b bis 2d ZÄG.
 (2) Für die in den Angelegenheiten gemäß Abs. 1 durchzuführenden Verfahren
 - 1. ist das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51, anzuwenden und
 - 2. kann die Österreichische Zahnärztekammer nach den Bestimmungen der Bearbeitungsgebührenverordnung (Abs. 4 Z 3) eine Bearbeitungsgebühr einheben.
@@ -280,19 +285,6 @@ in die Zahnärzteliste eintragen lassen.
 - 1. Vorschriften über Form und Inhalt des Zahnärzte- und Dentistenausweises (Zahnärzteausweisverordnung);
 - 2. Vorschriften über die zahnärztliche Qualitätssicherung (Qualitätssicherungsverordnung);
 - 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung).
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40071853","since":"2006-01-01"} -->
-
-Prüfung der Vertrauenswürdigkeit – EWR
-§ 21. (1) Die Österreichische Zahnärztekammer hat über Ersuchen eines der übrigen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaaten) oder der Schweizerischen Eidgenossenschaft vom ersuchenden Staat mitgeteilte Sachverhalte betreffend Personen, die in Österreich in die Zahnärzteliste eingetragen sind oder waren und beabsichtigen, im ersuchenden Staat eine zahnärztliche Tätigkeit auszuüben, zu prüfen, die
-- 1. sich im Bundesgebiet der Republik Österreich vor Niederlassung der betreffenden Person im betreffenden Staat ereignet haben sollen,
-- 2. genau bestimmt sind und
-- 3. nach Auffassung des ersuchenden Staats geeignet sein könnten, sich auf die für die Ausübung des zahnärztlichen Berufs erforderliche Vertrauenswürdigkeit auszuwirken.
-(2) Im Rahmen der Prüfung ist
-- 1. eine Stellungnahme des/der betroffenen Berufsangehörigen einzuholen sowie
-- 2. festzustellen, ob gegen ihn/sie wegen dieses Sachverhalts in Österreich ermittelt wird, ein verwaltungs- oder verwaltungsstrafrechtliches oder strafrechtliches Verfahren anhängig ist oder eine verwaltungs- oder verwaltungsstrafrechtliche Maßnahme oder eine strafgerichtliche Maßnahme verhängt wurde.
-(3) Das Ergebnis dieser Prüfung sowie eine Beurteilung, ob die verhängte Maßnahme geeignet ist, die Vertrauenswürdigkeit der Person im Hinblick auf die zahnärztliche Berufsausübung in Zweifel zu ziehen, ist dem ersuchenden Staat binnen drei Monaten zu übermitteln.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40071854","since":"2006-01-01"} -->
