@@ -22,15 +22,14 @@ language_status: "official"
 § 1. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40078157","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40097410","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Umsetzung von Gemeinschaftsrecht
+**Umsetzung von Gemeinschaftsrecht**
 § 2. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie des Rates vom 25. Juli 1978 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Zahnarztes und für Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (78/686/EWG), ABl. Nr. L 233 vom 24. August 1978 S. 1, zuletzt geändert durch den Beitrittsvertrag der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei zur Europäischen Union, ABl. Nr. L 236 vom 23. September 2003, BGBl. III Nr. 20/2004, (EU-Beitrittsvertrag 2003),
-- 2. die Richtlinie des Rates vom 25. Juli 1978 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des Zahnarztes (78/687/EWG), ABl. Nr. L 233 vom 24. August 1978
-S. 10, zuletzt geändert durch den EU-Beitrittsvertrag 2003,
-- 3. die Richtlinie des Rates vom 14. Dezember 1981 zur Ergänzung der Richtlinien 75/362/EWG, 77/452/EWG, 78/686/EWG und 78/1026/EWG über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Arztes, der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes und des Tierarztes hinsichtlich der erworbenen Rechte (81/1057/EWG), ABl. Nr. L 385 vom 31. Dezember 1981 S. 25, sowie
-- 4. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/6 vom 30. April 2002, BGBl. III Nr. 133/2002,
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
 in österreichisches Recht umgesetzt.
 
 ## § 3
@@ -104,13 +103,13 @@ ist verboten.
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des/der Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des zahnärztlichen Berufs zu befürchten ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40070380","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40097412","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Qualifikationsnachweise
+**Qualifikationsnachweise**
 § 7. (1) Als Qualifikationsnachweis für die Ausübung des zahnärztlichen Berufs gilt
 - 1. ein an einer Medizinischen Universität oder der Medizinischen Fakultät einer Universität in der Republik Österreich erworbenes Doktorat der Zahnheilkunde,
 - 2. ein in einem EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft erworbener zahnärztlicher Qualifikationsnachweis gemäß § 9,
-- 3. ein Drittlanddiplom gemäß § 10 oder
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 57/2008)
 - 4. ein im Ausland erworbener und in Österreich als Doktorat der Zahnheilkunde nostrifizierter akademischer Grad.
 (2) Für Flüchtlinge, denen in Österreich Asyl gewährt worden ist, kann, sofern die Vorlage von Nachweisen gemäß Abs. 1 nicht möglich ist, der Qualifikationsnachweis auch durch eine mit Erfolg abgelegte Prüfung,
 - 1. die in Inhalt und Anforderungen einer zahnmedizinischen Diplomprüfung vergleichbar ist und
@@ -127,24 +126,20 @@ erbracht werden.
 gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40070382","since":"2006-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40097413","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Qualifikationsnachweise – EWR
-§ 9. (1) Folgende Qualifikationsnachweise, die einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 78/686/EWG anzuerkennen:
-- 1. Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise des/der Zahnarztes/Zahnärztin gemäß Anhang A der Richtlinie 78/686/EWG;
-- 2. Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise des/der Zahnarztes/Zahnärztin einschließlich einer Bescheinigung gemäß Artikel 7 Abs. 1 oder 3, Artikel 7a Abs. 1 oder Artikel 7b Abs. 1, 2, 3 oder 4 der Richtlinie 78/686/EWG;
-- 3. Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise des/der Zahnarztes/Zahnärztin einschließlich einer Bescheinigung gemäß Artikel 1 der Richtlinie 81/1057/EWG;
-- 4. Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise des/der Zahnarztes/Zahnärztin einschließlich einer Bescheinigung gemäß Artikel 23b der Richtlinie 78/686/EWG;
-- 5. Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise des/der Arztes/Ärztin einschließlich einer Bescheinigung gemäß Artikel 19, 19a, 19c oder 19d der Richtlinie 78/686/EWG.
-(2) Der/Die Bundesminister/Bundesministerin für Gesundheit und Frauen hat durch Verordnung nähere Bestimmungen über die zum Nachweis der fachlichen Qualifikation gemäß Abs. 1 Z 1 bis 5 erforderlichen Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise festzulegen.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40070383","since":"2006-01-01"} -->
-
-Drittlanddiplome
-§ 10. Als Qualifikationsnachweise gemäß § 7 Abs. 1 Z 3 gelten zahnärztliche Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sofern
-- 1. dieser/diese in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft zur selbständigen Ausübung des zahnärztlichen Berufs berechtigt ist und
-- 2. von der Österreichischen Zahnärztekammer die Gleichwertigkeit der Qualifikation unter Berücksichtigung der im Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft erworbenen zahnärztlichen Berufserfahrung und Ausbildung festgestellt wurde.
+**Qualifikationsnachweise – EWR**
+§ 9. (1) Folgende Qualifikationsnachweise, die einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als zahnärztliche Qualifikationsnachweise nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
+- 1. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Anhang V Nummer 5.3.2 in Verbindung mit Artikel 21 Abs. 1 der Richtlinie 2005/36/EG;
+- 2. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 4, 5 oder 6 der Richtlinie 2005/36/EG;
+- 3. Ausbildungsnachweise des/der Arztes/Ärztin einschließlich einer Bescheinigung gemäß Artikel 37 Abs. 1 oder 2 der Richtlinie 2005/36/EG;
+- 4. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
+- 5. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Artikel 10 lit. g einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
+(2) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
+- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern/Österreicherinnen zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen,
+sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(3) Der/Die Bundesminister/Bundesministerin für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40070384","since":"2006-01-01"} -->
@@ -185,9 +180,9 @@ in die Zahnärzteliste eintragen lassen. Diese Daten dürfen bei Auskünften aus
 zu gliedern.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40070385","since":"2006-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40097416","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Eintragung in die Zahnärzteliste
+**Eintragung in die Zahnärzteliste**
 § 12. (1) Personen, die den zahnärztlichen Beruf in Österreich auszuüben beabsichtigen und die Erfordernisse gemäß § 6 Abs. 1 Z 1 bis 5 erfüllen, haben sich vor Aufnahme ihrer zahnärztlichen Tätigkeit bei der Österreichischen Zahnärztekammer im Wege der örtlich zuständigen Landeszahnärztekammer mittels eines von der Österreichischen Zahnärztekammer hiefür aufzulegenden Formblatts und unter eigenhändiger Unterschriftsleistung oder mittels elektronischer Signatur anzumelden und die erforderlichen Personal- und Ausbildungsnachweise vorzulegen.
 (2) Personen gemäß Abs. 1, die die Ausübung des zahnärztlichen Berufs im Rahmen eines Dienstverhältnisses anstreben und unter die Bestimmungen des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, fallen, haben bei der Anmeldung gemäß Abs. 1 zusätzlich die Erfüllung der ausländerbeschäftigungsrechtlichen Voraussetzungen für eine Beschäftigung in Österreich nachzuweisen.
 (3) Zum Nachweis der Vertrauenswürdigkeit (§ 6 Abs. 1 Z 2) sind
@@ -198,7 +193,10 @@ vorzulegen, die zum Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei
 (5) Hat die Österreichische Zahnärztekammer von einem Sachverhalt Kenntnis, der außerhalb des Bundesgebiets eingetreten ist und geeignet sein könnte, Zweifel im Hinblick auf die Vertrauenswürdigkeit des Eintragungswerbers zu begründen, so kann sie die zuständige Stelle dieses Staats davon unterrichten und sie ersuchen, den Sachverhalt zu prüfen und ihr innerhalb von drei Monaten mitzuteilen, ob wegen dieses Sachverhalts gegen die betreffende Person in diesem Staat ermittelt wird, ein disziplinarrechtliches, verwaltungsstrafrechtliches oder strafrechtliches Verfahren anhängig ist oder eine disziplinarrechtliche, verwaltungsstrafrechtliche oder strafrechtliche Maßnahme verhängt wurde.
 (6) Die Nachweise gemäß Abs. 1, 3 und 4 sind, sofern sie nicht in deutscher Sprache ausgestellt sind, auch in beglaubigter Übersetzung vorzulegen.
 (7) Erfüllt die betreffende Person die Erfordernisse gemäß Abs. 1 und 2, so hat die Österreichische Zahnärztekammer sie in die Zahnärzteliste einzutragen. Die zahnärztliche Tätigkeit darf erst nach Erhalt der Bestätigung über die Eintragung in die Zahnärzteliste aufgenommen werden.
-(8) Die Österreichische Zahnärztekammer hat jede Anmeldung ohne unnötigen Aufschub, spätestens aber binnen drei Monaten nach Einlangen der vollständigen Unterlagen zu erledigen. Diese Frist wird im Falle eines Ersuchens gemäß Abs. 5 bis zu dem Zeitpunkt gehemmt, in dem die Auskünfte der ersuchten ausländischen Stelle einlangen. In diesem Fall hat die Österreichische Zahnärztekammer das Verfahren unverzüglich nach Einlangen der Auskünfte oder, sofern die Auskünfte nicht innerhalb von drei Monaten nach Übermittlung des Ersuchens gemäß Abs. 5 einlangen, unverzüglich nach Ablauf der drei Monate fortzusetzen.
+(8) Die Österreichische Zahnärztekammer hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen, und die Anmeldung ohne unnötigen Aufschub,
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 9 Abs. 1 Z 4 und 5) spätestens innerhalb von vier Monaten,
+- 2. in allen anderen Fällen spätestens innerhalb von drei Monaten
+nach vollständiger Vorlage der Unterlagen zu erledigen. Diese Frist wird im Falle eines Ersuchens gemäß Abs. 5 bis zu dem Zeitpunkt gehemmt, in dem die Auskünfte der ersuchten ausländischen Stelle einlangen. In diesem Fall hat die Österreichische Zahnärztekammer das Verfahren unverzüglich nach Einlangen der Auskünfte oder, sofern die Auskünfte nicht innerhalb von drei Monaten nach Übermittlung des Ersuchens gemäß Abs. 5 einlangen, unverzüglich nach Ablauf der drei Monate fortzusetzen.
 (9) Die Österreichische Zahnärztekammer hat jede Eintragung in die Zahnärzteliste ohne Verzug im Wege der jeweiligen Landeszahnärztekammer dem nach dem gewählten Berufssitz, Dienstort oder Wohnsitz zuständigen Landeshauptmann mitzuteilen.
 
 ## § 13
@@ -418,18 +416,34 @@ ausüben.
 (3) Personen gemäß Abs. 1 unterliegen bei ihrer Tätigkeit im Inland den für Angehörige des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, geltenden Berufspflichten und Disziplinarvorschriften. Bei einem Verstoß gegen diese Pflichten hat die Österreichische Zahnärztekammer dies unverzüglich der zuständigen Behörde des Herkunftsstaats anzuzeigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40070404","since":"2006-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40097421","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Freier Dienstleistungsverkehr
-§ 31. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den zahnärztlichen Beruf in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend in Österreich ohne Eintragung in die Zahnärzteliste zahnärztlich tätig werden.
-(2) Vor Ausübung einer Tätigkeit im Sinne des Abs. 1, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der/die Dienstleistungserbringer/Dienstleistungserbringerin der Österreichischen Zahnärztekammer im Wege der Landeszahnärztekammer jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll,
-- 1. mittels eines von der Landeszahnärztekammer aufzulegenden Formblatts zumindest den Zeitpunkt, die Dauer, die Art und den Ort der Tätigkeit schriftlich mitzuteilen sowie
-- 2. eine Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats vorzulegen, die bei Vorlage nicht älter als zwölf Monate sein darf, aus der hervorgeht, dass der/die Dienstleistungserbringer/Dienstleistungserbringerin die für die Ausübung des zahnärztlichen Berufs erforderlichen Diplome, Prüfungszeugnisse oder sonstigen Befähigungsnachweise besitzt und den zahnärztlichen Beruf im Herkunftsstaat rechtmäßig ausübt.
-Sofern eine vorherige Anzeige aus Gründen der Dringlichkeit, insbesondere im Fall der drohenden Lebensgefahr für den/die Patienten/Patientin, nicht möglich ist, hat die Verständigung unverzüglich nach Erbringung der Dienstleistung zu erfolgen.
+**Freier Dienstleistungsverkehr**
+§ 31. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den zahnärztlichen Beruf in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend in Österreich ohne Eintragung in die Zahnärzteliste unter der Berufsbezeichnung gemäß § 5 Abs. 1 zahnärztlich tätig werden.
+(2) Vor der erstmaligen Erbringung einer zahnärztlichen Dienstleistung in Österreich, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der/die Dienstleistungserbringer/Dienstleistungserbringerin der Österreichischen Zahnärztekammer im Wege der Landeszahnärztekammer jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
+- 1. Nachweis über die Staatsangehörigkeit,
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der/die Dienstleistungserbringer/Dienstleistungserbringerin rechtmäßig zur Ausübung des zahnärztlichen Berufs niedergelassen ist und dass ihm/ihr die Ausübung des zahnärztlichen Berufs zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
+- 3. Qualifikationsnachweis gemäß § 9.
+(2a) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn der/die Dienstleistungserbringer/Dienstleistungserbringerin beabsichtigt, während des betreffenden Jahres vorübergehend zahnärztliche Dienstleistungen in Österreich zu erbringen. Im Fall einer wesentlichen Änderung gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden Urkunden neuerlich vorzulegen.
+(2b) Legt ein/eine
+Dienstleistungserbringer/Dienstleistungserbringerin bei der Meldung gemäß Abs. 2
+- 1. einen in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erworbenen
+  - a. zahnärztlichen Ausbildungsnachweis, der nicht alle Anforderungen an die Ausbildung gemäß Artikel 34 der Richtlinie 2005/36/EG erfüllt, oder
+  - b. ärztlichen Ausbildungsnachweis gemäß Artikel 37 der Richtlinie 2005/36/EG,
+ohne die für die automatische Anerkennung erforderliche tatsächliche und rechtmäßige selbständige zahnärztliche Berufsausübung nachweisen zu können (Artikel 10 lit. b der Richtlinie 2005/36/EG), oder
+- 2. einen außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellten zahnärztlichen Ausbildungsnachweis (Drittlanddiplom) einschließlich einer Bescheinigung über eine dreijährige zahnärztliche Berufserfahrung im Hoheitsgebiet jenes EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, der diesen Ausbildungsnachweis anerkannt hat (Artikel 10 lit. g in Verbindung mit Artikel 3 Abs. 3 der Richtlinie 2005/36/EG),
+vor, hat die Österreichische Zahnärztekammer vor Aufnahme der vorübergehenden zahnärztlichen Dienstleistung in Österreich die zahnärztliche Qualifikation des/der Dienstleistungserbringers/Dienstleistungserbringerin zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des/der Dienstleistungsempfängers/Dienstleistungsempfängerin auf Grund mangelnder Berufsqualifikation des/der Dienstleistungserbringers/Dienstleistungserbringerin nachzuprüfen.
+(2c) Über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 2b bzw. deren Ergebnis hat die Österreichische Zahnärztekammer den/die Dienstleistungserbringer/Dienstleistungserbringerin innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 zu unterrichten. Treten Schwierigkeiten auf, die zu einer Verzögerung der Entscheidung führen könnten, ist der/die Dienstleistungserbringer/Dienstleistungserbringerin innerhalb eines Monats über die Gründe der Verzögerung sowie über den Zeitplan der Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 2b hat spätestens innerhalb von zwei Monaten nach Vorlage der vollständigen Unterlagen zu erfolgen.
+(2d) Ergibt die Nachprüfung gemäß Abs. 2b, dass ein wesentlicher Unterschied zwischen der zahnärztlichen Qualifikation des/der Dienstleistungserbringers/Dienstleistungserbringerin und dem zahnärztlichen Qualifikationsnachweis gemäß § 7 Abs. 1 Z 1 besteht, der die Gesundheit des/der
+Dienstleistungsempfängers/Dienstleistungsempfängerin gefährden könnte, hat die Österreichische Zahnärztekammer dem/der Dienstleistungserbringer/Dienstleistungserbringerin innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der/die Dienstleistungserbringer/Dienstleistungserbringerin die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat die Österreichische Zahnärztekammer diesem/dieser die vorübergehende Erbringung von zahnärztlichen Dienstleistungen mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(2e) Die Erbringung der vorübergehenden Dienstleistung darf
+- 1. in Fällen des Abs. 2b nach positiver Entscheidung der Österreichischen Zahnärztekammer oder nach Ablauf der in Abs. 2c und 2d angeführten Fristen,
+- 2. ansonsten nach vollständiger Meldung gemäß Abs. 2
+aufgenommen werden.
 (3) Personen gemäß Abs. 1 unterliegen bei Erbringung der Dienstleistung den für Angehörige des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, geltenden Berufspflichten und Disziplinarvorschriften. Verstößt der/die Dienstleistungserbringer/Dienstleistungserbringerin gegen diese Pflichten, so hat die Österreichische Zahnärztekammer dies unverzüglich bei der zuständigen Behörde seines Herkunftsstaats anzuzeigen.
 (4) Die Österreichische Zahnärztekammer hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den zahnärztlichen Beruf in Österreich ausüben und in die Zahnärzteliste eingetragen sind, zum Zweck der Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass der/die Betreffende
 - 1. den zahnärztlichen Beruf in Österreich rechtmäßig ausübt und
-- 2. den für die Berufsausübung erforderlichen Qualifikationsnachweis besitzt.
+- 2. ihm/ihr zum Zeitpunkt der Ausstellung der Bescheinigung nicht die Berechtigung zur Berufsausübung entzogen oder die Berufsausübung vorläufig oder befristet untersagt ist.
 Wird dem/der Betreffenden die Berechtigung zur Ausübung des zahnärztlichen Berufs entzogen (§ 45) oder die Berufsausübung untersagt (§§ 46 f), so ist diese Bescheinigung für die Dauer der Entziehung oder Untersagung einzuziehen.
 
 ## § 32
@@ -747,16 +761,16 @@ zu führen.
 ist verboten.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40070428","since":"2006-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40097426","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Bescheinigung gemäß Artikel 19b der Richtlinie 78/686/EWG
+Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG
 § 55. (1) Die Österreichische Zahnärztekammer hat Fachärzten/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde, die
 - 1. einen Qualifikationsnachweis gemäß § 53 erworben haben und
 - 2. während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang ununterbrochen, tatsächlich, rechtmäßig und hauptsächlich eine zahnärztliche Tätigkeit ausgeübt haben,
-auf Antrag eine Bescheinigung gemäß Artikel 19b der Richtlinie 78/686/EWG über diese Tatsachen auszustellen, aus der weiters hervorgeht, dass sie berechtigt sind, diese Tätigkeit unter denselben Bedingungen auszuüben wie die in die Zahnärzteliste eingetragenen Inhaber/Inhaberinnen eines an einer Medizinischen Universität in der Republik Österreich erworbenen Doktorats der Zahnheilkunde.
+auf Antrag eine Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG über diese Tatsachen auszustellen, aus der weiters hervorgeht, dass sie berechtigt sind, diese Tätigkeit unter denselben Bedingungen auszuüben wie die in die Zahnärzteliste eingetragenen Inhaber/Inhaberinnen eines an einer Medizinischen Universität in der Republik Österreich erworbenen Doktorats der Zahnheilkunde.
 (2) Vom Nachweis gemäß Abs. 1 Z 2 sind Personen befreit, die
 - 1. eine dreijährige Ausbildung nach der Verordnung betreffend die Regelung der Ausbildung zum Zahnarzt, in der Fassung des Bundesgesetzes BGBl. Nr. 829/1995, absolviert haben und
-- 2. eine Bescheinigung einer Medizinischen Universität in der Republik Österreich vorlegen, wonach diese Ausbildung der im Artikel 1 der Richtlinie 78/687/EWG genannten Ausbildung gleichwertig ist.
+- 2. eine Bescheinigung einer Medizinischen Universität in der Republik Österreich vorlegen, wonach diese Ausbildung der im Artikel 34 der Richtlinie 2005/36/EG genannten Ausbildung gleichwertig ist.
 (3) Liegen die Voraussetzungen der Abs. 1 und 2 nicht vor, so hat die Österreichische Zahnärztekammer die Ausstellung der Bescheinigung mit Bescheid zu versagen.
 (4) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 3 steht die Berufung an den Landeshauptmann offen, in dessen Bereich
 - 1. der Hauptwohnsitz,
