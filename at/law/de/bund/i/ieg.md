@@ -158,11 +158,19 @@ Vor der Entscheidung ist eine Stellungnahme des Dachverbands der Schuldnerberatu
 (4) §89j Abs.5 GOG ist anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40030034","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40091647","since":"2007-10-25","amended_by":"BGBl. I Nr. 73/2007"} -->
 
-Schlußbestimmung.
-§ 16. (1) Diese Kaiserliche Verordnung tritt am 1. Jänner 1915 in Wirksamkeit.
+**Schlußbestimmung.**
+§16. (1) Diese Kaiserliche Verordnung tritt am 1.Jänner 1915 in Wirksamkeit.
 (2) Mit dem Vollzuge ist Mein Justizminister im Einvernehmen mit den übrigen beteiligten Ministern beauftragt.
+(3) Die §§12 und 12a in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007 treten mit 1.Jänner 2008 in Kraft.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40091648","since":"2007-10-25","amended_by":"BGBl. I Nr. 73/2007"} -->
+
+**Übergangsbestimmungen**
+§17. (1) Vor dem 1.Jänner 2008 bevorrechtete Schuldnerberatungsstellen gelten mit 1.Jänner 2008 als anerkannte Schuldenberatungsstellen und unterliegen den §§12 und 12a in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007.
+(2) §12 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007 ist ab 1.Jänner 2008 – mit Ausnahme der geänderten Behördenzuständigkeit – auch auf anhängige Verfahren anzuwenden.
 
 ## Art. 6 § 2
 <!-- {"label":"Art. 6 § 2","id":"NOR40041899","since":"2003-06-14"} -->
@@ -198,3 +206,9 @@ Schlußbestimmung.
 (11) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
 (12) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
 (13) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40091649","since":"2007-10-25","amended_by":"BGBl. I Nr. 73/2007"} -->
+
+**Anlage A**
+/Dokumente/Bundesnormen/NOR40091649/image001.png
