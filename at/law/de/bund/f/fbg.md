@@ -65,7 +65,7 @@ language_status: "official"
 (2) Bei der Eintragung natürlicher Personen ist auch deren Anschrift ersichtlich zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40078456","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40091684","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Besondere Eintragungen**
 § 4. Bei Einzelunternehmern und eingetragenen Personengesellschaften sind ferner einzutragen:
@@ -73,8 +73,8 @@ language_status: "official"
 - 2. die Bestellung eines Sachwalters, und das Verlassenschaftsprovisorium (§ 32 UGB);
 - 3. Substitutionen und Anordnungen, die ihnen nach den §§ 707 bis 709 ABGB gleichzuhalten sind;
 bei eingetragenen Personengesellschaften außerdem:
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
-- 5. Name und Geburtsdatum der nicht vertretungsbefugten persönlich haftenden Gesellschafter, gegebenenfalls ihre Firmenbuchnummer;
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 120/2005)
+- 5. Name und Geburtsdatum der nicht vertretungsbefugten unbeschränkt haftenden Gesellschafter, gegebenenfalls ihre Firmenbuchnummer;
 - 6. Name und Geburtsdatum der Kommanditisten, die Höhe ihrer Haftsummen, gegebenenfalls ihre Firmenbuchnummer sowie ein Nachfolgevermerk;
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
@@ -369,13 +369,14 @@ bei eingetragenen Personengesellschaften außerdem:
 § 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40078466","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 43","id":"NOR40091686","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
 (2) §§ 4, 12, 29, 33, 34, 35b in der Fassung des Bundesgesetzes BGBl. I. Nr. 103/2006 treten am 1. Jänner 2007, § 24 in der Fassung des Bundesgesetzes BGBl. I. Nr. 103/2006 tritt am 1. Juli 2006 in Kraft.
 (3) § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 ist auf Schriftstücke anzuwenden, die nach dem 31. Dezember 2006 eingereicht wurden. Urkunden, die bereits vor dem 31. Dezember 2006 eingereicht und noch nicht in die Datenbank des Firmenbuchs aufgenommen wurden, sind in diese aufzunehmen, sobald einem Verlangen auf Offenlegung in elektronischer Form stattgegeben wird. Im übrigen ist die Urkundensammlung nach Maßgabe der technischen Möglichkeiten als Teil der Datenbank des Firmenbuchs zu führen.
 (4) In die Teile der Urkundensammlung, die in Papierform geführt werden, ist in der Geschäftsstelle des Gerichts Einsicht zu gewähren. Auf Verlangen sind von nur in Papierform vorliegenden Schriftstücken Ablichtungen zu übermitteln. In diese Schriftstücke wird darüber hinaus auf Verlangen Einsicht in elektronischer Form gewährt, wenn sie Kapitalgesellschaften betreffen und nicht mehr als zehn Jahre vor dem Einlangen des Einsichtsverlangens eingereicht wurden. Die Einsicht in elektronischer Form ist dadurch zu gewähren, dass die gewünschte Urkunde in die Datenbank des Firmenbuchs aufgenommen und der Einsichtswerber hievon zum Zweck der Abfrage nach § 34 verständigt wird. Die Gebühren für die Aufnahme von Urkunden in die Datenbank des Firmenbuchs zum Zweck der Abfrage nach § 34 bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung ebenso wie die nähere Vorgehensweise bei der Aufnahme von Urkunden in die Datenbank durch Verordnung. Die Urkunden werden erst dann in die Datenbank des Firmenbuchs aufgenommen, wenn die Gebühr hiefür beigebracht wird. Die Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden.
+(5) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt am der Kundmachung folgenden Tag, § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt am 15. Dezember 2007 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160382","since":"1999-07-01"} -->
