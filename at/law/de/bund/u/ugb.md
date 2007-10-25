@@ -5512,7 +5512,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40078386","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 906","id":"NOR40091678","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5531,6 +5531,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (14) Die §§ 1 bis 24, 28 bis 40, 48 bis 58, 105 bis 180, (Anm.: in der Aufzählung fehlt § 183) 185 bis 195, 198, 205, 207, 211 bis 215, 221, 225, 228, 229, 237, 241, 244, 265, 266, 268, 273, 283, 343 bis 349, 351 bis 357, 363 bis 365, 367 bis 374, 376 bis 379, 381, 383 bis 405, 407 bis 414, 416 bis 439, 440 bis 450, 486a, 739a und 793 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. Die §§ 25 bis 27, 32a, (Anm.: in der Aufzählung fehlt § 350) 358 bis 362, 366, 375, 380, 382, 406, 415, 451 bis 453, 489 bis 510 und 679 bis 699 treten mit Ablauf des 31. Dezember 2006 außer Kraft. Soweit im folgenden nichts anderes bestimmt ist, sind auf Sachverhalte, die sich vor diesem Zeitpunkt ereignet haben, die bisher geltenden Bestimmungen weiter anzuwenden. Die §§ 270 Abs. 3, 271a Abs. 1 und 275 Abs. 2 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2006 in Kraft.
 (15) § 243a und § 267 Abs. 3a treten mit 20. Mai 2006 in Kraft und sind auf Jahresabschlüsse (Konzernabschlüsse) für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2005 beginnen.
 (16) § 32 und § 189 Abs. 1 Z 2 und Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 1. Jänner 2007 in Kraft. §§ 277, 281 und 283 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 1. Juli 2006 in Kraft; § 277 Abs. 6 erster bis dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 gilt erstmals für Einreichungen für Geschäftsjahre, die am 31. Dezember 2007 enden.
+(17) §§ 221, 243a, 245, 246, 267 und 906 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 treten am 15. Dezember 2007 in Kraft.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40078393","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
