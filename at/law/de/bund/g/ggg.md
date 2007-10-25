@@ -1210,7 +1210,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40087526","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 6","id":"NOR40091651","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 ARTIKEL VI
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -1268,6 +1268,7 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
   - l) dem Bundesgesetz, mit dem eine Gerichtsgebührenbefreiung im Zusammenhang mit der Hochwasserhilfe des Jahres 2005 gewährt wird, BGBl. I Nr. 113/2005,
   - m) § 907 Abs. 4 Z 3 UGB und
   - n) § 5 des Bundesgesetzes betreffend die Haftungsübernahme zur Zukunftssicherung der BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse AG, BGBl. I Nr. 61/2006.
+- 29. Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt mit 15. Dezember 2007 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
