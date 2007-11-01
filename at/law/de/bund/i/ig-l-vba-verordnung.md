@@ -1,0 +1,41 @@
+---
+title: "IG-L-VBA-Verordnung"
+short: "IG-L-VBA-Verordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 302/2007"
+source_id: "20005516"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# IG-L-VBA-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40091742","since":"2007-11-01"} -->
+
+§ 1. (1) Bei der Festsetzung der Parameter für die In- und Außerkraftsetzung der Geschwindigkeitsbeschränkungen in einer Verordnung gemäß § 14 Abs. 6a ff IG-L hat der Landeshauptmann sicherzustellen, dass der ganzjährige Einsatz des flexiblen Verkehrsbeeinflussungssystems
+- 1. einen mindestens ebenso hohen Effekt wie eine permanente Geschwindigkeitsbeschränkung von 100 km/h im hochrangigen Straßennetz (Autobahnen und Schnellstraßen) im Winterhalbjahr oder
+- 2. einen Effekt von mindestens 75 % im Verhältnis zu einer ganzjährigen permanenten Geschwindigkeitsbeschränkung von 100 km/h im hochrangigen Straßennetz (Autobahnen und Schnellstraßen)
+erzielt.
+(2) Die Schaltung des flexiblen Verkehrsbeeinflussungssystems hat so weit vor Überschreitung des numerischen Wertes des niedrigsten für den jeweiligen Schadstoff geltenden Kurzzeitgrenzwertes, das ist ein Halbstunden-, Einstunden- oder Tagesmittelwert, gemäß Anlage 1 oder einer Verordnung gemäß § 3 Abs. 3 IG-L, zu erfolgen, dass dessen Überschreitung hintan gehalten wird. Sofern es zur Vermeidung schädlicher Einflüsse auf die menschliche Gesundheit und die Umwelt insgesamt gerechtfertigt ist, kann die Schaltung des flexiblen Verkehrsbeeinflussungssystems bei Überschreitung der Zielwerte gemäß Anlage 5 IG-L erfolgen.
+(3) Sieht ein Rechenmodell als Auslöser für die Schaltung des flexiblen Verkehrsbeeinflussungssystems einen errechneten Schwellenwert der Immissionsbeiträge der PKW vor, so hat dieser Schwellenwert unter dem numerischen Wert des niedrigsten für den jeweiligen Schadstoff geltenden Grenzwertes gemäß Anlage 1 oder einer Verordnung gemäß § 3 Abs. 3 IG-L zu liegen. Sofern es zur Vermeidung schädlicher Einflüsse auf die menschliche Gesundheit und Umwelt insgesamt gerechtfertigt ist, kann der Schwellenwert unter dem numerischen Wert des niedrigsten für den jeweiligen Schadstoff geltenden Zielwerts gemäß Anlage 5 IG-L liegen. Bei der Berechnung des Schwellenwertes ist der jeweils herrschende Anteil der PKW-Emissionen an der jeweiligen Immissionsbelastung zu berücksichtigen.
+(4) (Anm.: Tritt mit 1.11.2008 in Kraft)
+(5) Wenn die Voraussetzungen für die Schaltung der Geschwindigkeitsbeschränkung weggefallen sind, ist diese durch entsprechende Schaltung wieder aufzuheben.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40091744","since":"2007-11-01"} -->
+
+§ 2. Der Landeshauptmann hat ab dem erstmaligen Einsatz des flexiblen Verkehrsbeeinflussungssystems jeweils bis zum 30. September für den Zeitraum 1. Mai des Vorjahres bis zum 30. April des laufenden Jahres eine Evaluierung über die Erfüllung der in § 1 vorgegebenen Kriterien an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Ist eines der Kriterien in § 1 nicht erfüllt, hat der Landeshauptmann die Verordnung gemäß § 14 Abs. 6a ff IG-L umgehend zu novellieren.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40091745","since":"2007-11-01"} -->
+
+§ 3. Liegen zeitgleich sowohl die Voraussetzungen für eine Geschwindigkeitsbeschränkung gemäß § 14 Abs. 6a ff IG-L als auch die Voraussetzungen für eine Kundmachung einer zumindest gleich strengen Verkehrsbeschränkung gemäß §§ 44 Abs. 1a und 44 c StVO vor, dann tritt die Geschwindigkeitsbeschränkung gemäß § 14 Abs. 6a ff IG-L solange nicht in Kraft, bis die Aufhebung der Verkehrsbeschränkung gemäß §§ 44 Abs. 1a und 44 c StVO kundgemacht wurde.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40091746","since":"2007-11-01"} -->
+
+§ 4. (1) Diese Verordnung tritt, mit Ausnahme des § 1 Abs. 4, mit 1. November 2007 in Kraft.
+(2) § 1 Abs. 4 dieser Verordnung tritt mit 1. November 2008 in Kraft.
