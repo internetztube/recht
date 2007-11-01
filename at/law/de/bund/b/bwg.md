@@ -32,7 +32,8 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
   - d) Zinsterminkontrakten, Zinsausgleichsvereinbarungen (Forward Rate Agreements, FRA), Zins- und Devisenswaps sowie Swaps auf Substanzwerte oder auf Aktienindices („equity swaps”);
   - e) Wertpapieren (Effektengeschäft);
   - f) von lit. b bis e abgeleiteten Instrumenten,
-sofern der Handel nicht für das Privatvermögen erfolgt.
+sofern der Handel nicht für das Privatvermögen erfolgt;
+- 7a. der Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Abs. 1 Z 6 lit. e bis g und j Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, ausgenommen der Handel durch Personen gemäß § 2 Abs. 1 Z 11 und 13 WAG 2007;
 - 8. die Übernahme von Bürgschaften, Garantien und sonstigen Haftungen für andere, sofern die übernommene Verpflichtung auf Geldleistungen lautet (Garantiegeschäft);
 - 9. die Ausgabe von Pfandbriefen, Kommunalschuldverschreibungen und fundierten Bankschuldverschreibungen und die Veranlagung des Erlöses nach den hiefür geltenden besonderen Rechtsvorschriften (Wertpapieremissionsgeschäft);
 - 10. die Ausgabe anderer festverzinslicher Wertpapiere zur Veranlagung des Erlöses in anderen Bankgeschäften (sonstiges Wertpapieremissionsgeschäft);
@@ -49,10 +50,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
   - b) Z 3 ausgenommen die im Rahmen der Gewerbe der Immobilienmakler und der Vermittlung von Personalkrediten, Hypothekarkrediten und Vermögensberatung vorgenommene Vermittlung von Hypothekar- und Personalkrediten;
   - c) Z 7 lit. a, soweit diese das Devisengeschäft betrifft;
   - d) Z 8.
-- 19. die Erbringung folgender Dienstleistungen in bezug auf Finanzinstrumente, sofern diese Dienstleistungen das Halten von Geld, Wertpapieren oder sonstigen Instrumenten nicht umfassen, sodaß der Erbringer der Dienstleistungen diesbezüglich zu keiner Zeit Schuldner seiner Kunden werden kann (Finanzdienstleistungsgeschäft):
-  - a) die Beratung über die Veranlagung von Kundenvermögen;
-  - b) die Verwaltung von Kundenportefeuilles mit Verfügungsvollmacht im Auftrag des Kunden;
-  - c) die Vermittlung von Geschäftsgelegenheiten zum Erwerb oder zur Veräußerung von einem oder mehrerer der in Z 7 lit. b bis f genannten Instrumente;
+- 19. (Anm.: aufgehoben durch BGBl. I Nr. 60/2007)
 - 20. die Ausgabe von elektronischem Geld (E-Geldgeschäft)
 - 21. die Hereinnahme und Veranlagung von Abfertigungsbeiträgen (Mitarbeitervorsorgekassengeschäft)
 - 22. der schaltermäßige Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und der schaltermäßige Verkauf von ausländischen Geldsorten sowie von Reiseschecks (Wechselstubengeschäft);
@@ -64,7 +62,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 - 4. (Anm.: aufgehoben durch BGBl. Nr. 753/1996)
 - 5. die Erteilung von Handelsauskünften;
 - 6. die Erbringung von Schließfachverwaltungsdiensten.
-(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 19, 22 und 23 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
+(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 und 23 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Durchführung der in § 3 Abs. 2 Z 1 bis 3 WAG 2007 genannten Tätigkeiten berechtigt.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit zu erlassen.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
