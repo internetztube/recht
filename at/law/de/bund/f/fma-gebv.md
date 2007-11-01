@@ -53,11 +53,11 @@ language_status: "official"
 (4) Z 59 und Z 66 bis 68b im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 268/2007 treten mit 1. November 2007 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40085332","since":"2007-01-01","amended_by":"BGBl. II Nr. 465/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40091245","since":"2007-11-01","amended_by":"BGBl. II Nr. 268/2007"} -->
 
-2. Teil
-Gebühren
-1. Abschnitt
+**2. Teil**
+**Gebühren**
+**1. Abschnitt**
 Allgemeine Gebühren
 Euro
 1. Bescheide, durch die auf Parteiansuchen eine
@@ -412,10 +412,9 @@ b) eines anderen Versicherungsunternehmens ........... 500
 Rechnungskreis 3 (Wertpapieraufsicht)
 Börsegesetz
 Euro
-59. Erteilung der Konzession zur Leitung und Verwaltung
-einer Börse (§ 2 Abs. 2 des Börsegesetzes 1989 -
-BörseG, BGBl. Nr. 555/1989, zuletzt geändert durch
-das Bundesgesetz BGBl. I Nr. 123/2003) ............... 10 000
+59. Erteilung einer Konzession zur Leitung und
+Verwaltung eines geregelten Marktes oder einer
+sonstigen Wertpapierbörse (§ 2 Abs. 2 BörseG) ........ 10 000
 60. Bewilligung der Verschmelzung (§ 7 Abs. 1 Z 1
 BörseG) .............................................. 1 250
 61. Bewilligung für das Erreichen, Überschreiten oder
@@ -432,33 +431,29 @@ Geschäftsbedingungen eines Börseunternehmens
 65. Bestellung zum Börsesensal (§ 32 Abs. 2 BörseG) ...... 500
 Wertpapieraufsichtsgesetz
 66. Erteilung der Konzession zur Erbringung von
-Wertpapierdienstleistungen inkl. § 1 Abs. 1 Z 19
-lit. b BWG (§ 19 Abs. 2 des
-Wertpapieraufsichtsgesetzes - WAG, BGBl.
-Nr. 753/1996, zuletzt geändert durch das
-Bundesgesetz BGBl. I Nr. 80/2003) .................... 1 500
+Wertpapierdienstleistungen gemäß § 3 Abs. 2
+WAG 2007 ohne § 3 Abs. 2 Z 4 WAG 2007 ................ 1 500
 67. Erteilung der Konzession zur Erbringung von
-Wertpapierdienstleistungen ohne § 1 Abs. 1 Z 19
-lit. b BWG (§ 19 Abs. 2 WAG) ......................... 1 000
+Wertpapierdienstleistungen gemäß § 3 Abs. 2
+WAG 2007 ohne § 3 Abs. 2 Z 2 und 4 WAG 2007 .......... 1 000
 68. Erweiterung der Konzession zur Erbringung von
-Wertpapierdienstleistungen (§ 19 Abs. 2 WAG) ......... 500
-68a. Bewilligung für die Verschmelzung oder
-Vereinigung von
-Wertpapierdienstleistungsunternehmen; Bewilligung
-für die Änderung der Rechtsform; Bewilligung für
-die Spaltung von
-Wertpapierdienstleistungsunternehmen; Bewilligung
-für die Verschmelzung oder Vereinigung mit nicht
-nach dem WAG konzessionierten Unternehmen;
-Bewilligung für die Errichtung von Zweigstellen
-in einem Drittland (§ 21 Abs. 1 WAG, § 21 Abs. 1
-BWG) ................................................ 500
-68b. Bewilligung für das Erreichen, Überschreiten oder
-Unterschreiten der Grenzen der Stimmrechte oder
-des Kapitals; Bewilligung für die Erweiterung des
-Geschäftsgegenstandes um Tätigkeiten der
-Versicherungsvermittlung gemäß § 137 GewO (§ 21
-Abs. 1 WAG, § 21 Abs. 1 BWG) ........................ 250
+Wertpapierdienstleistungen außer um die
+Konzession gemäß § 3 Abs. 2 Z 4 WAG 2007.. ........... 500
+68a. Erteilung der Konzession zur Erbringung von
+Wertpapierdienstleistungen gemäß § 3 Abs. 2
+Z 4 WAG 2007 ........................................ 6 000
+68b. Bewilligung für die Verschmelzung oder
+Vereinigung von Wertpapierfirmen und
+Wertpapierdienstleistungsunternehmen;
+Bewilligung für die Änderung der Rechtsform;
+Bewilligung für die Spaltung von
+Wertpapierfirmen und
+Wertpapierdienstleistungsunternehmen;
+Bewilligung für die Verschmelzung oder
+Vereinigung mit nicht nach dem WAG 2007
+konzessionierten Unternehmen; Bewilligung für
+die Errichtung von Zweigstellen in einem
+Drittland (§ 6 WAG 2007, § 21 Abs. 1 BWG) ........... 500
 Rechnungskreis 4 (Pensionskassenaufsicht)
 Pensionskassengesetz
 Euro
