@@ -21,11 +21,11 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40066376","since":"2005-08-10","amended_by":"BGBl. I Nr. 78/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40089472","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz - BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz - SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Investmentfondsgesetz, BGBl. Nr. 532/1993 Art. II, im Depotgesetz, BGBl. Nr. 424/1969, im Beteiligungsfondsgesetz, BGBl. Nr. 111/1982, im E-Geldgesetz, BGBl. I Nr. 45/2002, im Betrieblichen Mitarbeitervorsorgegesetz, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, und im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz - VAG, BGBl. Nr. 569/1978, im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, im Bundesgesetz vom 2. Juni 1977 über den erweiterten Schutz der Verkehrsopfer, BGBl. Nr. 322/1977,im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998 und im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, geregelt und der FMA zugewiesen sind.
-(3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz - WAG, BGBl. Nr. 753/1996, im Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Kapitalmarktgesetz, BGBl. Nr. 625/1991, geregelt und der FMA zugewiesen sind.
+(3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, im Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Kapitalmarktgesetz, BGBl. Nr. 625/1991, geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Pensionskassengesetz - PKG, BGBl. Nr. 281/1990, und im Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, geregelt und der FMA zugewiesen sind.
 
 ## § 3
@@ -205,7 +205,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40020505","since":"2002-04-01"} -->
+<!-- {"label":"§ 19","id":"NOR40089475","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -216,7 +216,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Kostenabrechnung zu erstellen.
 (2) Die FMA hat auf Grund der für die Rechnungskreise 1 bis 4 ermittelten direkt zurechenbaren Kosten die Verhältniszahlen der Kosten je Rechnungskreis zueinander zu ermitteln. Unter Anwendung dieser Verhältniszahlen sind die nicht gemäß Abs. 1 direkt einem Rechnungskreis zuordenbaren Kosten auf die einzelnen Rechnungskreise aufzuteilen. Zu den nicht direkt zuordenbaren Kosten zählt auch die gemäß § 20 erlaubte Rücklagendotierung.
 (3) Die Summe der gemäß Abs. 1 direkt und Abs. 2 verhältnismäßig einem Rechnungskreis zugeordneten Kosten bilden die Gesamtkosten des Rechnungskreises. Die Summe der Gesamtkosten der Rechnungskreise 1 bis 4 bilden die Gesamtkosten der FMA.
-(4) Der Bund leistet pro Geschäftsjahr der FMA einen Beitrag von 3,5 Millionen Euro. Dieser Beitrag sowie Erträge, die nicht auf Grund des Ersatzes von Aufsichtskosten oder diesbezüglichen Vorauszahlungen oder gemäß Abs. 10 der FMA zufließen, sind von den Gesamtkosten der FMA abzuziehen. Der verbleibende Differenzbetrag ist in Anwendung der Verhältniszahlen gemäß Abs. 2 auf die Rechnungskreise 1 bis 4 aufzuteilen. Die sich hieraus je Rechnungskreis ergebenden Beträge stellen nach Abzug der auf Grund von Abs. 10 erhaltenen Bewilligungsgebühren jene Kosten dar, die von den der Aufsicht der FMA unterliegenden natürlichen und juristischen Personen gemäß den Bestimmungen des BWG, des VAG, des WAG und des PKG nach Vorschreibung durch die FMA zu ersetzen sind.
+(4) Der Bund leistet pro Geschäftsjahr der FMA einen Beitrag von 3,5 Millionen Euro. Dieser Beitrag sowie Erträge, die nicht auf Grund des Ersatzes von Aufsichtskosten oder diesbezüglichen Vorauszahlungen oder gemäß Abs. 10 der FMA zufließen, sind von den Gesamtkosten der FMA abzuziehen. Der verbleibende Differenzbetrag ist in Anwendung der Verhältniszahlen gemäß Abs. 2 auf die Rechnungskreise 1 bis 4 aufzuteilen. Die sich hieraus je Rechnungskreis ergebenden Beträge stellen nach Abzug der auf Grund von Abs. 10 erhaltenen Bewilligungsgebühren jene Kosten dar, die von den der Aufsicht der FMA unterliegenden natürlichen und juristischen Personen gemäß den Bestimmungen des BWG, des VAG, des WAG 2007 und des PKG nach Vorschreibung durch die FMA zu ersetzen sind.
 (5) Die FMA hat auf der Grundlage eines jeden Jahresabschlusses unverzüglich die auf die einzelnen Kostenpflichtigen gemäß Abs. 4 letzter Satz entfallenden Kosten für das vorangegangene Geschäftsjahr zu errechnen. Der errechnete Betrag ist mit den erhaltenen Vorauszahlungen für das vorangegangene Geschäftsjahr gegenzurechnen. Der Differenzbetrag hieraus ist zur Zahlung vorzuschreiben, sofern sich nicht ein Guthaben zugunsten des Kostenpflichtigen ergibt; Guthaben sind auszuzahlen. Für das nächstfolgende FMA-Geschäftsjahr sind den Kostenpflichtigen Vorauszahlungen in Höhe von 105 vH des gemäß dem ersten Satz jeweils errechneten Betrages vorzuschreiben. Auf Grund dieser Vorschreibungen haben die Kostenpflichtigen den vorgeschriebenen Betrag in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Jahres zu leisten.
 (6) Die FMA hat in den Kostenbescheiden gemäß Abs. 5 abzusprechen über:
 - 1. die Höhe der auf den einzelnen Kostenpflichtigen im jeweiligen Rechnungskreis entfallenden Kosten aus der Jahresabrechnung für das vorangegangene Geschäftsjahr;
@@ -226,7 +226,7 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 (7) Die FMA hat nähere Regelungen über die Durchführung der Vorauszahlungen und der Kostenerstattung, insbesondere die Termine für die Vorschreibung und Fristen für die Zahlung, sofern nicht Abs. 5 oder § 26 anderes anordnen, durch Verordnung festzusetzen.
 (8) Für den Finanzplan gemäß § 17 ist eine rechnungskreisbezogene Kostenschätzung zu erstellen, hierbei ist gemäß Abs. 1 bis 4 vorzugehen.
 (9) Zusätzlich zum Beitrag gemäß Abs. 4 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diesen Zweck vorgesehenen Mittel einen weiteren Kostenbeitrag leisten, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der FMA zur Abdeckung notwendiger Aufsichtskosten erforderlich ist. Auch dieser Beitrag ist von den Gesamtkosten der FMA vor Aufteilung der FMA-Kosten auf die Rechnungskreise (Abs. 4) abzuziehen.
-(10) Für die Bewilligung von Tatbeständen gemäß den Tarifposten 44, 45 und 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983, BGBl. Nr. 24/1983, in der Fassung des BGBl. II Nr. 146/2000 sind an Stelle der Bundesverwaltungsabgaben Bewilligungsgebühren entsprechend der von der FMA zu erlassenden Gebührenverordnung an die FMA zu entrichten. Dies gilt ebenso für die Amtshandlungen gemäß den Tarifposten 1 bis 5, soweit diese Amtshandlungen in den Zuständigkeitsbereich der FMA fallen. Die Gebühren dürfen die durch die Bewilligung oder sonstige Amtshandlung durchschnittlich entstehenden Kosten, unter Berücksichtigung eines Fixkostenanteiles, nicht überschreiten. Die Bewilligungsgebühren sind rechnungskreisbezogen zuzuordnen und im jeweiligen Rechnungskreis unter Berücksichtigung der Subrechnungskreise gemäß § 7 Abs. 1 WAG kostenmindernd anzusetzen.
+(10) Für die Bewilligung von Tatbeständen gemäß den Tarifposten 44, 45 und 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983, BGBl. Nr. 24/1983, in der Fassung des BGBl. II Nr. 146/2000 sind an Stelle der Bundesverwaltungsabgaben Bewilligungsgebühren entsprechend der von der FMA zu erlassenden Gebührenverordnung an die FMA zu entrichten. Dies gilt ebenso für die Amtshandlungen gemäß den Tarifposten 1 bis 5, soweit diese Amtshandlungen in den Zuständigkeitsbereich der FMA fallen. Die Gebühren dürfen die durch die Bewilligung oder sonstige Amtshandlung durchschnittlich entstehenden Kosten, unter Berücksichtigung eines Fixkostenanteiles, nicht überschreiten. Die Bewilligungsgebühren sind rechnungskreisbezogen zuzuordnen und im jeweiligen Rechnungskreis unter Berücksichtigung der Subrechnungskreise gemäß § 90 Abs. 1 WAG 2007 kostenmindernd anzusetzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40020506","since":"2002-04-01"} -->
@@ -259,14 +259,14 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 - 2. in den übrigen Fällen die FMA letztmalig in der betreffenden Angelegenheit tätig gewesen ist.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40089298","since":"2007-08-01","amended_by":"BGBl. I Nr. 56/2007"} -->
+<!-- {"label":"§ 22a","id":"NOR40089476","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 **Säumnisgebühr**
 § 22a. Kommt ein der Aufsicht der FMA gemäß § 1 unterliegendes Unternehmen oder eine sonstige Person oder Einrichtung
 - 1. den Pflichten oder Anordnungen gemäß
   - a) § 44 BWG,
-  - b) § 23 Abs. 2 und 4 WAG,
-  - c) § 23a Abs. 2 und 4 WAG,
+  - b) § 73 Abs. 2 und 4 WAG 2007,
+  - c) § 74 Abs. 2 und 4 WAG 2007,
   - d) § 21 Abs. 8 PKG,
   - e) § 30a Abs. 1 PKG,
   - f) § 36 Abs. 2 und 3 PKG,
@@ -275,7 +275,7 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
   - i) § 83 Abs. 1 bis 4 VAG,
 - 2. den Vorlagepflichten auf Grund einer Anordnung gemäß
   - a) § 70 Abs. 1 Z 1 und 2 BWG,
-  - b) § 24 Abs. 2 WAG,
+  - b) § 91 Abs. 3 Z 1 bis 4 und 8 WAG 2007,
   - c) § 33 Abs. 3 Z 1 und 2 PKG,
   - d) § 79b Abs. 1 fünfter Satz und Abs. 2,
   - e) § 85a Abs. 1 und 2,
@@ -287,16 +287,16 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40076165","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 22b","id":"NOR40089477","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 **Unerlaubter Geschäftsbetrieb**
-§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 BWG, § 26 Abs. 1 WAG, § 48 Abs. 1 Z 1 BörseG, § 47 PKG und § 110 VAG genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
+§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 BWG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 BörseG, § 47 PKG und § 110 VAG genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 (2) Nach anderen Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40076166","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 22c","id":"NOR40089478","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
-§ 22c. Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gegen § 98 Abs. 1 BWG, § 26 Abs. 1 WAG, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
+§ 22c. Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gegen § 98 Abs. 1 BWG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
 - 1. Im Falle einer Amtshandlung in einem laufenden Verfahren hat die FMA die Nennung der Namen der betroffenen Beteiligten zu unterlassen, es sei denn, diese sind bereits öffentlich bekannt oder es besteht ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis dieser Namen.
 - 2. Im Falle der Verhängung einer Sanktion kann die FMA die Namen der Personen oder Unternehmen, gegen die die Sanktion verhängt wurde, die Namen der Unternehmen, für die Personen verantwortlich sind, gegen die eine Sanktion verhängt wurde, sowie die verhängte Sanktion beauskunften oder veröffentlichen. Als Sanktionen im Sinne dieser Bestimmung gelten alle von der FMA nach Abschluss eines Verfahrens mit Bescheid gesetzten Rechtsakte.
 - 3. Die FMA hat von der Erteilung einer Auskunft über Amtshandlungen oder einer diesbezüglichen Veröffentlichung abzusehen, wenn
@@ -305,9 +305,9 @@ nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Perso
   - c) durch die Erteilung der Auskunft die Durchführung eines Verfahrens oder Maßnahmen, die im öffentlichen Interesse liegen, vereitelt, erschwert, verzögert oder gefährdet werden könnten.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40076167","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 22d","id":"NOR40089479","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
-§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 BWG, § 26 Abs. 1 WAG, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
+§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 BWG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
 (2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 zweiter Satz nicht mehr vor und ist zu erwarten, dass in Hinkunft jene konzessionsrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 1 zweiter Satz bestimmend waren, von dem Unternehmen eingehalten werden, das die Tätigkeit ausüben will, so hat die FMA auf Antrag dieses Unternehmens die mit Bescheid gemäß Abs. 1 zweiter Satz getroffenen Maßnahmen ehestens zu widerrufen.
 
 ## § 22e
