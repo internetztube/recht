@@ -13,7 +13,7 @@ language_status: "official"
 # Saatgutverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40088399","since":"2007-06-29","amended_by":"BGBl. II Nr. 150/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40091740","since":"2007-11-01","amended_by":"BGBl. II Nr. 301/2007"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -27,8 +27,8 @@ language_status: "official"
 - 5. Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut, ABl. Nr. L 193 vom 20.7.2002 S. 33, zuletzt geändert durch die Richtlinie 2006/124/EG, ABl. Nr. L 339 vom 6.12.2006 S. 12;
 - 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Richtlinie 2003/61/EG, ABl. Nr. L 165 vom 3.7.2003 S. 23;
 - 7. Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen, ABl. Nr. L 193 vom 20.7.2002 S. 74, zuletzt geändert durch die Richtlinie 2004/117/EG, ABl. Nr. L 14 vom 18.1.2005 S. 18;
-- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Art. 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2005/91/EG, ABl. Nr. L 331 vom 17.12.2005 S. 24;
-- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2006/127/EG, ABl. Nr. L 343 vom 8.12.2006 S. 82;
+- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Art. 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2007/48/EG, ABl. Nr. L 195 vom 27.7.2007 S. 29;
+- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2007/49/EG, ABl. Nr. L 195 vom 27.7.2007 S. 33;
 - 10. Entscheidung 2004/371/EG der Kommission über die Bedingungen für das Inverkehrbringen von Saatgutmischungen für Futterpflanzen, ABl. Nr. L 116 vom 22.4.2004 S. 39;
 - 11. Entscheidung 2004/842/EG der Kommission über Durchführungsbestimmungen, nach denen die Mitgliedstaaten das Inverkehrbringen von Saatgut der Sorten genehmigen können, für die die Aufnahme in den einzelstaatlichen Sortenkatalog für landwirtschaftliche Pflanzenarten oder für Gemüsearten beantragt wurde, ABl. Nr. L 362 vom 9.12.2004 S. 21;
 - 12. Verordnung 2006/217/EG mit Regeln für die Anwendung der Richtlinien 66/401/EWG, 66/402/EG, 2002/55/EG und 2002/57/EG des Rates hinsichtlich der Ermächtigung der Mitgliedstaaten, den Anforderungen in Bezug auf die Mindestkeimfähigkeit nicht entsprechendes Saatgut vorübergehend zum Verkehr zuzulassen, ABl. Nr. L 38 vom 9.2.2006 S. 17;
@@ -227,6 +227,20 @@ Termine für Anträge auf Anerkennung oder Zulassung
 - 5. dem Bundesamt für Ernährungssicherheit Einsicht in alle Unterlagen zur genauen Untersuchung der Ergebnisse und Tätigkeiten der von autorisierten Personen oder autorisierten Einrichtungen selbst durchgeführten internen Audits oder der Eignungsuntersuchung zu gewähren und damit im Zusammenhang stehende Auskünfte zu erteilen,
 - 6. Angaben und Ergebnisse, die im Zusammenhang mit der Autorisierung erstellt werden, mit einem Hinweis auf die Autorisierung ausschließlich im Verkehr mit dem Bundesamt für Ernährungssicherheit zu verwenden,
 - 7. das Bundesamt für Ernährungssicherheit unverzüglich über jede Änderung zu unterrichten, die Auswirkungen auf die Erfüllung der Anforderungen an die Autorisierung hat und die Kompetenz, Leistungsfähigkeit oder den Tätigkeitsbereich der autorisierten Person oder autorisierten technischen Einrichtung berührt.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40091741","since":"2007-11-01","amended_by":"BGBl. II Nr. 301/2007"} -->
+
+**4. Abschnitt**
+**Schlussbestimmung**
+**In-Kraft-Treten**
+§ 15. (1) Diese Verordnung tritt mit 15. November 2006, § 1 Abs. 2 Z 8 und 9 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 301/2007 mit 1. November 2007 in Kraft.
+(2) Mit dem In-Kraft-Treten dieser Verordnung treten außer Kraft:
+- 1. die Saatgutverordnung, BGBl. II Nr. 299/1997;
+- 2. der Saatgutgebührentarif, BGBl. II Nr. 203/1998, zuletzt geändert durch BGBl. II Nr. 221/2003;
+- 3. die Saatgut-Organisations-Verordnung, BGBl. II Nr. 204/1998;
+- 4. die Saatgut-Autorisierungs-Verordnung, BGBl. II Nr. 209/1999.
+(3) Die in der Richtlinie 2006/124/EG Art. 3 Abs. 1 zweiter Unterabsatz vorgesehene Übergangsbestimmung findet Anwendung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40088401","since":"2007-06-29","amended_by":"BGBl. II Nr. 150/2007"} -->
