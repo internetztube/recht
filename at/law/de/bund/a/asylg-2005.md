@@ -145,7 +145,7 @@ wenn eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in seine
 (2) Die Aberkennung des Status des subsidiär Schutzberechtigten ist mit dem Entzug der Aufenthaltsberechtigung als subsidiär Schutzberechtigter zu verbinden. Der Fremde hat nach Rechtskraft der Aberkennung Karten, die den Status des subsidiär Schutzberechtigten bestätigen, der Behörde zurückzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40067712","since":"2006-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40091854","since":"2007-11-09","amended_by":"BGBl. I Nr. 75/2007"} -->
 
 **5. Abschnitt**
 **Gemeinsame Bestimmungen**
@@ -158,7 +158,7 @@ wenn eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in seine
 (2) Ausweisungen nach Abs. 1 sind unzulässig, wenn
 - 1. dem Fremden im Einzelfall ein nicht auf dieses Bundesgesetz gestütztes Aufenthaltsrecht zukommt oder
 - 2. diese eine Verletzung von Art. 8 EMRK darstellen würden.
-(3) Wenn die Durchführung der Ausweisung aus Gründen, die in der Person des Asylwerbers liegen, eine Verletzung von Art. 3 EMRK darstellen würde und diese nicht von Dauer sind, ist gleichzeitig mit der Ausweisung auszusprechen, dass die Durchführung für die notwendige Zeit aufzuschieben ist.
+(3) Wenn die Durchführung der Ausweisung aus Gründen, die in der Person des Asylwerbers liegen, eine Verletzung von Art. 3 EMRK darstellen würde und diese nicht von Dauer sind, ist die Durchführung für die notwendige Zeit aufzuschieben.
 (4) Eine Ausweisung, die mit einer Entscheidung gemäß Abs. 1 Z 1 verbunden ist, gilt stets auch als Feststellung der Zulässigkeit der Zurückweisung, Zurückschiebung oder Abschiebung in den betreffenden Staat. Besteht eine durchsetzbare Ausweisung, hat der Fremde unverzüglich auszureisen.
 
 ## § 11
