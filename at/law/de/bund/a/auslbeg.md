@@ -700,7 +700,7 @@ Abgabenrechtliche Bestimmung
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40078601","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 34","id":"NOR40091885","since":"2007-11-14","amended_by":"BGBl. I Nr. 78/2007"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -735,7 +735,8 @@ Abgabenrechtliche Bestimmung
 (30) § 26, § 28, § 28a, § 30, § 30a und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2005 treten mit 1. Jänner 2006 in Kraft.
 (31) § 1 Abs. 5 und § 5 Abs. 1, 1a und 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2005 treten mit 1. Jänner 2006 in Kraft.
 (32) § 32a Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2006 tritt gleichzeitig mit dem Wirksamwerden des Beitritts der Republik Bulgarien bzw. des Beitritts Rumäniens zur Europäischen Union auf Grund des EU-Beitrittsvertrages vom 25. April 2005 (ABl. Nr. L 157 vom 21. Juni 2005) in Kraft.
-(32) § 28a Abs. 1 und Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 tritt mit 1. Jänner 2007 in Kraft.
+(33) § 28a Abs. 1 und Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 tritt mit 1. Jänner 2007 in Kraft.
+(34) Die §§ 1 Abs. 2 lit. a, e, f und i, 2 Abs. 3 lit. d und Abs. 11, 4 Abs. 3 Z 7 und Abs. 8, 5 Abs. 3, 3a, 4 und 5, 13 Abs. 2, 15 Abs. 3, 18 Abs. 12, 26 Abs. 5, 27 Abs. 4, § 28 Abs. 1 Z 5 und § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2007 treten mit 1. Jänner 2008 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2007 ereignen. Die §§ 4 Abs. 3 Z 15, 14d und 28 Abs. 1 Z 3 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
