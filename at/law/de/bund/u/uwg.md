@@ -163,6 +163,14 @@ Anspruch auf Unterlassung
 - 2. der in der Veröffentlichung angegebene Zweck der Einrichtung diese Klagsführung rechtfertigt.
 (3) Die Veröffentlichung nach Abs. 2 ist bei Klagseinbringung nachzuweisen.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40091896","since":"2007-11-14","amended_by":"BGBl. I Nr. 79/2007"} -->
+
+**Auskunftsanspruch**
+§ 14a. (1) Unternehmer, die Postdienste oder Telekommunikationsdienste anbieten und die im geschäftlichen Verkehr die von ihren Nutzern angegebenen Namen und Anschriften für die Diensteerbringung verarbeiten, haben diese Daten binnen angemessener Frist auf schriftliches Verlangen (Abs. 2) einer der gemäß § 14 Abs. 1 zweiter und dritter Satz klagebefugten Einrichtungen oder des Schutzverbandes gegen unlauteren Wettbewerb bei deren begründetem Verdacht einer unlauteren Geschäftspraktik dieses Nutzers gemäß §§ 1, 1a oder § 2 schriftlich bekanntzugeben. Sie sind nur insoweit zur Auskunft verpflichtet, als diese Daten ohne weitere Nachforschungen verfügbar sind und ein inländisches Postfach oder eine nicht in einem allgemein zugänglichen Teilnehmerverzeichnis eingetragene inländische Rufnummer betreffen.
+(2) Der Auskunftswerber hat bei sonstigem Verlust seines Auskunftsanspruches in seinem Verlangen die Gründe für seinen Verdacht anzugeben und darzulegen, dass er die in Abs. 1 genannten Daten für die Rechtsverfolgung unlauterer Geschäftspraktiken nach §§ 1, 1a oder § 2 benötigt, ausschließlich dafür verwendet und nicht durch allgemein zugängliche Informationsquellen beschaffen kann.
+(3) Der Auskunftswerber, ausgenommen die Bundeswettbewerbsbehörde, hat dem zur Auskunft verpflichteten Diensteanbieter die angemessenen Kosten der Auskunftserteilung zu ersetzen. Auch hat er ihn für alle aus der Auskunftserteilung allenfalls erwachsenden Ansprüche seiner Nutzer schadlos zu halten. Eine Kopie seines schriftlichen Verlangens hat er für die Dauer von drei Jahren aufzubewahren.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12033588","since":"1984-11-23"} -->
 
@@ -218,16 +226,16 @@ Anspruch auf Unterlassung
 § 24. Zur Sicherung der in diesem Gesetz bezeichneten Ansprüche auf Unterlassung können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen. (BGBl. Nr. 135/1983, Art. XVII § 3 Z 3)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12033598","since":"1984-11-23"} -->
+<!-- {"label":"§ 25","id":"NOR40091900","since":"2007-11-14","amended_by":"BGBl. I Nr. 79/2007"} -->
 
 **Urteilsveröffentlichung**
 § 25. (1) In den Fällen der §§ 4 und 10 kann angeordnet werden, daß das verurteilende Erkenntnis auf Kosten des Verurteilten zu veröffentlichen sei.
-(2) In den Fällen der §§ 4 und 10 kann das Gericht dem freigesprochenen Angeklagten auf seinen Antrag die Befugnis zusprechen, das freisprechende Urteil innerhalb bestimmter Frist auf Kosten des Privatanklägers zu veröffentlichen. (BGBl. Nr. 120/1980, Art. I Z 12)
-(3) Wird, ausgenommen die Fälle der §§ 11 und 12, auf Unterlassung geklagt, so hat das Gericht der obsiegenden Partei, wenn diese daran ein berechtigtes Interesse hat, auf Antrag die Befugnis zuzusprechen, das Urteil innerhalb bestimmter Frist auf Kosten des Gegners zu veröffentlichen. (BGBl. Nr. 120/1980, Art. I Z 12)
-(4) Die Veröffentlichung umfaßt den Urteilsspruch. Die Art der Veröffentlichung ist im Urteil zu bestimmen. (BGBl. Nr. 120/1980, Art. I Z 12)
-(5) Im Zivilverfahren kann das Gericht auf Antrag der obsiegenden Partei einen vom Urteilsspruch nach Umfang oder Wortlaut abweichenden oder ihn ergänzenden Inhalt der Veröffentlichung bestimmen. Dieser Antrag ist spätestens vier Wochen nach Rechtskraft des Urteils zu stellen. Ist der Antrag erst nach Schluß der mündlichen Streitverhandlung gestellt worden, so hat hierüber das Erstgericht nach Rechtskraft des Urteils mit Beschluß zu entscheiden. (BGBl. Nr. 120/1980, Art. I Z 12)
-(6) Das Gericht erster Instanz hat auf Antrag der obsiegenden Partei die Kosten der Veröffentlichung festzusetzen und deren Ersatz dem Gegner aufzutragen. (BGBl. Nr. 120/1980, Art. I Z 12)
-(7) Die Veröffentlichung auf Grund eines rechtskräftigen Urteils oder eines anderen vollstreckbaren Exekutionstitels ist vom Medienunternehmer ohne unnötigen Aufschub vorzunehmen. (BGBl. Nr. 120/1980, Art. I Z 12)
+(2) In den Fällen der §§ 4 und 10 kann das Gericht dem freigesprochenen Angeklagten auf seinen Antrag die Befugnis zusprechen, das freisprechende Urteil innerhalb bestimmter Frist auf Kosten des Privatanklägers zu veröffentlichen.
+(3) Wird, ausgenommen die Fälle der §§ 11 und 12, auf Unterlassung geklagt, so hat das Gericht der obsiegenden Partei, wenn diese daran ein berechtigtes Interesse hat, auf Antrag die Befugnis zuzusprechen, das Urteil innerhalb bestimmter Frist auf Kosten des Gegners zu veröffentlichen
+(4) Die Veröffentlichung umfaßt den Urteilsspruch. Die Art der Veröffentlichung ist im Urteil zu bestimmen.
+(5) Im Zivilverfahren kann das Gericht auf Antrag der obsiegenden Partei einen vom Urteilsspruch nach Umfang oder Wortlaut abweichenden oder ihn ergänzenden Inhalt der Veröffentlichung bestimmen. Dieser Antrag ist spätestens vier Wochen nach Rechtskraft des Urteils zu stellen. Ist der Antrag erst nach Schluß der mündlichen Streitverhandlung gestellt worden, so hat hierüber das Erstgericht nach Rechtskraft des Urteils mit Beschluß zu entscheiden.
+(6) Das Gericht erster Instanz hat auf Antrag der obsiegenden Partei die Kosten der Veröffentlichung festzusetzen und dem Gegner deren Ersatz aufzutragen. Auf Antrag der obsiegenden Partei kann es der unterlegenen Partei auch die Vorauszahlung der voraussichtlich für die Veröffentlichung auflaufenden Kosten binnen einer Frist von vier Wochen auftragen. Von einem Auftrag zur Vorauszahlung der Kosten ist abzusehen, wenn die unterlegene Partei bescheinigt, dass ihre Einkommens- und Vermögensverhältnisse eine solche Leistung derzeit nicht zulassen. Der Lauf der Frist zur Urteilsveröffentlichung wird durch einen Antrag auf Erlag der voraussichtlichen Veröffentlichungskosten bis zum Tag des Einlangens der Vorauszahlung oder der Abweisung dieses Antrags gehemmt. Die obsiegende Partei hat nach erfolgter Veröffentlichung der unterlegenen Partei hierüber unter Bekanntgabe der tatsächlich aufgelaufenen Kosten einen Mehrbetrag samt Zinsen zurückzuerstatten.
+(7) Die Veröffentlichung auf Grund eines rechtskräftigen Urteils oder eines anderen vollstreckbaren Exekutionstitels ist vom Medienunternehmer ohne unnötigen Aufschub vorzunehmen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12033599","since":"1984-11-23"} -->
@@ -432,7 +440,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40079934","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
+<!-- {"label":"§ 44","id":"NOR40091905","since":"2007-11-14","amended_by":"BGBl. I Nr. 79/2007"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -441,6 +449,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (4) § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 tritt mit 1. September 2000 in Kraft.
 (5) Die §§ 9a Abs. 2 Z 8, 29 Abs. 2, 30 Abs. 2, 31 Abs. 3, 33 Abs. 1 und 33f in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (6) § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) Die §§ 1, 1a, 2, 2a, 3 Abs. 1, 4 Abs. 1 bis 3, 5, 6 Abs. 2, 8 Abs. 1, 14 Abs. 1 und 2, 18, 21, 27 Abs. 5, 28a, 31 Abs. 4, 33a Abs. 3, 45 und der Anhang in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2007 treten mit 12. Dezember 2007 in Kraft. Die §§ 4 Abs. 4, 6a und 19 Abs. 2 treten mit 12. Dezember 2007 außer Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161818","since":"1999-08-20"} -->
