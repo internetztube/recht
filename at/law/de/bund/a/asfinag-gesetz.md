@@ -63,9 +63,14 @@ language_status: "official"
 § 8. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft wird ermächtigt, im Bereich der Gemeinde Erl Kosten für die Errichtung einer Lärmschutzwand entlang der Autobahn Rosenheim Kiefersfelden auf deutschem Staatsgebiet zu übernehmen.
 
 ## Art. 2 § 8a
-<!-- {"label":"Art. 2 § 8a","id":"NOR40074795","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
+<!-- {"label":"Art. 2 § 8a","id":"NOR40091935","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
 
-§ 8a. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist verpflichtet, Rückstellungen im Ausmaß von 20 v.H. der auf der A 13 Brenner Autobahn nach dem Bundesstraßen-Mautgesetz 2002, BGBl. I Nr. 109/2002, ab 1. Jänner 2006 eingehobenen Netto-Benützungsentgelte für die einer besonderen gesetzlichen Regelung vorbehaltenen Leistung von Beiträgen zur Finanzierung des auf österreichischem Staatsgebiet zu errichtenden Teiles des Eisenbahnbasistunnels auf der Brennerachse zu bilden.
+§ 8a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist verpflichtet, Rückstellungen im Ausmaß von 20 v.H. der auf der A 13 Brenner Autobahn nach dem Bundesstraßen-Mautgesetz 2002, BGBl. I Nr. 109/2002, ab 1. Jänner 2006 bis zum Eintritt der Verpflichtung gemäß Abs. 2 eingehobenen Netto-Benützungsentgelte für die Leistung von Beiträgen zur Finanzierung des auf österreichischem Staatsgebiet zu errichtenden Teiles des Eisenbahnbasistunnels auf der Brennerachse zu bilden.
+(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist verpflichtet, die auf der A 13 Brenner Autobahn auf Grund einer Tariffestsetzung gemäß § 9 Abs. 7 lit. b des Bundesstraßen-Mautgesetzes 2002, BGBl. I Nr. 109/2002, zusätzlich eingehobenen Netto-Benützungsentgelte zweckgebunden an den Bund als Beitrag zur Finanzierung des in Abs. 1 genannten Vorhabens zu leisten.
+(3) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist verpflichtet, die auf anderen Mautstrecken in Bergregionen auf Grund einer Tariffestsetzung gemäß § 9 Abs. 7 lit. b des Bundesstraßen-Mautgesetzes 2002, BGBl. I Nr. 109/2002, zusätzlich eingehobenen Netto-Benützungsentgelte zweckgebunden an den Bund als Beitrag zur Finanzierung von vorrangigen, auf derselben Verkehrsachse wie die betroffenen Mautstrecken liegenden Vorhaben von europäischem Interesse gemäß Anhang III der Entscheidung Nr. 884/2004/EG zu leisten.
+(4) Netto-Benützungsentgelte sind Entgelte, die der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft durch ordnungsgemäße Entrichtung der fahrleistungsabhängigen Maut nach den Bestimmungen des Bundesstraßen-Mautgesetzes 2002, BGBl. I Nr. 109/2002, zufließen.
+(5) Die Netto-Benützungsentgelte sind unverzinst nach Abzug der auf sie entfallenden Gebühren, Spesen und Abschläge, die von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu tragen sind, zu überweisen.
+(6) Die Termine für die Überweisung der Mittel gemäß Abs. 2 und 3 sind zwischen dem Bund und der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft vertraglich zu regeln. Die gemäß Abs. 1 rückgestellten Mittel sind gemeinsam mit der ersten Überweisung der Mittel gemäß Abs. 2 zweckgebunden an den Bund zu leisten.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR40061699","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
@@ -77,6 +82,11 @@ language_status: "official"
 <!-- {"label":"Art. 2 § 10","id":"NOR40061700","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
 § 10. Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, hat nach Maßgabe der im jährlichen Bundesfinanzgesetz erteilten Ermächtigung dafür Sorge zu tragen, daß der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die zur Erfüllung ihrer Aufgaben und Aufrechterhaltung der Liquidität und des Eigenkapitals notwendigen Mittel zur Verfügung stehen, soweit die Aufgaben in den jährlich im vorhinein mit dem Bund abgestimmten Plan-Gewinn- und Verlustrechnungen und Plan-Bilanzen umfaßt sind.
+
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR40091936","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+
+§ 11. Die Bestimmung des § 8a dient der Umsetzung des Artikels 7 Abs. 11 der Richtlinie 1999/62/EG des Europäischen Parlaments und des Rates vom 17. Juni 1999 über die Erhebung von Gebühren für die Benutzung bestimmter Verkehrswege durch schwere Nutzfahrzeuge, ABl. Nr. L 187 vom 20. Juli 1999 S. 42, in der Fassung der Richtlinie 2006/38/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006, ABl. Nr. L 157 vom 9. Juni 2006 S. 8.
 
 ## Art. 2 § 12
 <!-- {"label":"Art. 2 § 12","id":"NOR12157545","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -96,9 +106,9 @@ language_status: "official"
 § 15. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft sowie die Gesellschaften, an denen die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft beteiligt ist und auf die sie einen bestimmenden Einfluß hat, können sich von der Finanzprokuratur gemäß Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane, rechtlich beraten und vertreten lassen.
 
 ## Art. 2 § 15a
-<!-- {"label":"Art. 2 § 15a","id":"NOR40061701","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
+<!-- {"label":"Art. 2 § 15a","id":"NOR40091937","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
 
-§ 15a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist mit Wirksamkeit vom 1. 1. 2004 ermächtigt, jährlich höchstens 1 v.H. von den im Jahr 2003 nach dem Arlberg-Schnellstraßen-Finanzierungsgesetz, BGBl. Nr. 113/1973, dem Bundesgesetz betreffend die Finanzierung der Autobahn Innsbruck-Brenner, BGBl. Nr. 135/1964, dem Karawanken-Autobahn-Finanzierungsgesetz, BGBl. Nr. 442/1978, dem Pyhrn-Autobahn-Finanzierungsgesetz, BGBl. Nr. 479/1971, und dem Tauernautobahn-Finanzierungsgesetz, BGBl. Nr. 115/1969, eingehobenen Netto-Benützungsentgelten für Maßnahmen zur Verbesserung der Umweltsituation in der Umgebung der von den oben genannten Finanzierungsgesetzen erfassten Strecken den Bundesländern zur Verfügung zu stellen. Verändern sich in den Folgejahren die der Autobahnen- und Schnellstraßen-Finanzierung-Aktiengesellschaft auf den genannten Strecken zufließenden Netto-Benützungsentgelte, so sind diese Beträge als Berechnungsgrundlage heranzuziehen.
+§ 15a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist mit Wirksamkeit vom 1. 1. 2004 ermächtigt, jährlich höchstens 1 v.H. von den im Jahr 2003 nach dem Arlberg-Schnellstraßen-Finanzierungsgesetz, BGBl. Nr. 113/1973, dem Bundesgesetz betreffend die Finanzierung der Autobahn Innsbruck-Brenner, BGBl. Nr. 135/1964, dem Karawanken-Autobahn-Finanzierungsgesetz, BGBl. Nr. 442/1978, dem Pyhrn-Autobahn-Finanzierungsgesetz, BGBl. Nr. 479/1971, und dem Tauernautobahn-Finanzierungsgesetz, BGBl. Nr. 115/1969, eingehobenen Netto-Benützungsentgelten für Maßnahmen zur Verbesserung der Umweltsituation in der Umgebung der von den oben genannten Finanzierungsgesetzen erfassten Strecken den Bundesländern zur Verfügung zu stellen. Verändern sich in den Folgejahren die der Autobahnen- und Schnellstraßen-Finanzierung-Aktiengesellschaft auf den genannten Strecken zufließenden Netto-Benützungsentgelte, so sind diese Beträge als Berechnungsgrundlage heranzuziehen. Netto-Benützungsentgelte, die der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Grund einer Tariffestsetzung gemäß § 9 Abs. 7 lit. b des Bundesstraßen-Mautgesetzes 2002, BGBl. I Nr. 109/2002, zusätzlich zufließen, sind bei der Ermittlung der Berechnungsgrundlage nicht zu berücksichtigen.
 (2) Diese Beträge sind quartalsweise auszuzahlen.
 
 ## Art. 2 § 16
@@ -124,7 +134,7 @@ Der Bundesminister für Finanzen wird ermächtigt, das Eigentum an Liegenschafte
 (3) Die Bestimmungen der Art. II §§ 3 und 13, der Art. IV und VIII treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
 ## Art. 11 § 2
-<!-- {"label":"Art. 11 § 2","id":"NOR40061703","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
+<!-- {"label":"Art. 11 § 2","id":"NOR40091938","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
 
 § 2. Mit der Vollziehung sind betraut:
-Hinsichtlich des Artikels II § 2 Abs. 1 und 2, §§ 6 und 14 bis 16 der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des Artikels II §§ 4 und 7 bis 10 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Artikels II der Bundesminister für Finanzen, hinsichtlich des Artikels X der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie.
+Hinsichtlich des Artikels II § 2 Abs. 1 und 2, §§ 6 und 14 bis 16 der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des Artikels II §§ 4 und 7 bis 11 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Artikels II der Bundesminister für Finanzen, hinsichtlich des Artikels X der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie.
