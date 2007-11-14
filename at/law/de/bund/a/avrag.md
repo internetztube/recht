@@ -328,7 +328,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40075986","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40091873","since":"2007-11-14","amended_by":"BGBl. I Nr. 78/2007"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
@@ -352,6 +352,7 @@ begründet ist.
 - 17. § 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2005 tritt mit 1. Jänner 2006 in Kraft.
 - 18. Die §§ 1 Abs. 4, 2c und 2d samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 treten mit dem der Kundmachung folgenden Tag in Kraft und gelten für nach dem In-Kraft-Treten dieses Bundesgesetzes neu abgeschlossene Vereinbarungen über eine Konkurrenzklausel oder den Ausbildungskostenrückersatz. Im Zeitpunkt des In-Kraft-Tretens bestehende Normen der kollektiven Rechtsgestaltung betreffend den Ausbildungskostenrückersatz werden durch die Regelungen dieses Bundesgesetzes nicht berührt.
 - 19. § 14a Abs. 1 und § 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 treten mit dem der Kundmachung folgenden Tag in Kraft. § 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 gilt für eine Begleitung von schwersterkrankten Kindern, die nach dem In-Kraft-Treten dieses Bundesgesetzes verlangt wird. Arbeitnehmer und Arbeitgeber können bei einer Begleitung von schwersterkrankten Kindern, die vor dem In-Kraft-Treten dieses Bundesgesetzes verlangt wurde, vereinbaren, dass die Maßnahme bei ihrem Ablauf von sechs Monaten auf insgesamt höchstens neun Monate verlängert wird.
+- 20. § 7b Abs. 4 Z 4, 9 und 10 und Abs. 5 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2007 ereignen.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
