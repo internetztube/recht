@@ -19,11 +19,11 @@ language_status: "official"
 § 1. Schutzzertifikate, die in Österreich geltende Patente ergänzen, werden vom Österreichischen Patentamt nach Maßgabe von Verordnungen der Europäischen Gemeinschaft über die Schaffung ergänzender Schutzzertifikate erteilt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40059676","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40092070","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-Anmeldung
-§ 2. (1) Die Anmeldung eines ergänzenden Schutzzertifikats hat beim Patentamt schriftlich zu erfolgen.
-(2) Entspricht die Anmeldung nicht den vorgeschriebenen Erfordernissen, so ist der Anmelder aufzufordern, die Mängel innerhalb einer angemessenen Frist zu beheben. Werden die Mängel nicht innerhalb der gesetzten Frist behoben, so ist die Anmeldung zurückzuweisen.
+**Anmeldung und Antrag auf Verlängerung**
+§ 2. (1) Die Anmeldung eines ergänzenden Schutzzertifikats und der Antrag auf Verlängerung der Laufzeit eines ergänzenden Schutzzertifikats haben beim Patentamt schriftlich zu erfolgen.
+(2) Entspricht die Anmeldung oder der Antrag auf Verlängerung der Laufzeit eines ergänzenden Schutzzertifikats nicht den vorgeschriebenen Erfordernissen, so ist der Anmelder aufzufordern, die Mängel innerhalb einer angemessenen Frist zu beheben. Werden die Mängel nicht innerhalb der gesetzten Frist behoben, so ist die Anmeldung oder der Antrag auf Verlängerung zurückzuweisen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12039249","since":"1997-01-11"} -->
@@ -33,10 +33,10 @@ Anmeldung
 (2) Lizenzen, Vorbenützerrechte sowie Zwischenbenützerrechte am Grundpatent gelten, soweit keine entgegenstehenden Vereinbarungen getroffen wurden oder Entscheidungen ergangen sind, auch für das ergänzende Schutzzertifikat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40059677","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40092071","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-Zuständigkeit für Erledigungen
-§ 5. (1) Zur Beschlußfassung und zu den sonstigen Erledigungen in Angelegenheiten von ergänzenden Schutzzertifikaten ist, soweit nichts anderes bestimmt ist, das Österreichische Patentamt zuständig. Im Patentamt richtet sich die Zuständigkeit nach der Geschäftsverteilung in Patentangelegenheiten, wobei die Zuständigkeit für das Verfahren zur Erteilung von ergänzenden Schutzzertifikaten jener für das Verfahren zur Erteilung von Patenten entspricht.
+**Zuständigkeit für Erledigungen**
+§ 5. (1) Zur Beschlussfassung und zu den sonstigen Erledigungen in Angelegenheiten von ergänzenden Schutzzertifikaten ist, soweit nichts anderes bestimmt ist, das Patentamt zuständig. Im Patentamt richtet sich die Zuständigkeit nach der Geschäftsverteilung in Patentangelegenheiten, wobei die Zuständigkeit für die Verfahren zur Erteilung von ergänzenden Schutzzertifikaten und zur Verlängerung der Laufzeit von ergänzenden Schutzzertifikaten jener für das Verfahren zur Erteilung von Patenten entspricht.
 (2) Über die Nichtigerklärung eines Schutzzertifikats auf Grund des Erlöschens des Grundpatentes vor Ende der gesetzlichen Höchstdauer oder des vollständigen Widerrufs oder der vollständigen Nichtigerklärung des Grundpatentes entscheidet die Nichtigkeitsabteilung auf Antrag oder von Amts wegen durch ein rechtskundiges Mitglied ohne Durchführung einer mündlichen Verhandlung.
 
 ## § 6
@@ -78,11 +78,12 @@ Zuständigkeit für Erledigungen
 (3) Für Jahresgebühren, deren Fälligkeitstag vor dem In-Kraft-Treten des genannten Bundesgesetzes liegt, sind § 4 und § 11 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Jahresgebühren, deren Fälligkeitstag nach dem In-Kraft-Treten des genannten Bundesgesetzes liegt, die aber vor dem In-Kraft-Treten des genannten Bundesgesetzes bereits ordnungsgemäß gezahlt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40059682","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40092072","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 § 11. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Schutzzertifikatsgesetz, BGBl. Nr. 635/1994, außer Kraft.
 (2) § 2 Abs. 1 und § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
 (3) § 2 Abs. 1, § 5 Abs. 2, § 6 Abs. 2, §§ 7, 10 und 10a in der Fassung des BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten die Überschrift des § 4 und § 4 außer Kraft.
+(4) Die Überschrift des § 2, die §§ 2 und 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40024965","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
