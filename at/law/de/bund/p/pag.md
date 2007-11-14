@@ -199,27 +199,26 @@ für das zehnte Jahr ......................... 190 Euro.
 (5) Anstelle der jährlichen Zahlung der Jahresgebühren für das sechste bis zehnte Jahr kann eine Pauschalgebühr von 820 Euro gezahlt werden. Die Fälligkeit dieser Gebühr sowie die Zahlungsfristen hiefür richten sich nach den Bestimmungen, die auf die Jahresgebühr für das sechste Jahr anzuwenden sind (Abs. 1 und 3). Bei Zahlung nach Fälligkeit ist neben dieser Pauschalgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40059724","since":"2005-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40092102","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 **6. Abschnitt**
 **Schutzzertifikatsanmeldungen und Schutzzertifikate**
-**Anmeldegebühr**
-§ 17. Für die Anmeldung eines ergänzenden Schutzzertifikates ist eine Anmeldegebühr von 250 Euro zu zahlen.
+**Anmeldegebühr und Verlängerungsgebühr**
+§ 17. Für die Anmeldung eines ergänzenden Schutzzertifikates ist eine Anmeldegebühr von 250 Euro zu zahlen. Für den Antrag auf Verlängerung der Laufzeit eines ergänzenden Schutzzertifikates ist eine Gebühr von 150 Euro zu zahlen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40059725","since":"2005-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40092103","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 Jahresgebühren
-§ 18. (1) Für jedes ergänzende Schutzzertifikat sind nach
-Maßgabe der in Anspruch genommenen Dauer Jahresgebühren zu
-zahlen. Die Jahresgebühr beträgt
-für das erste Jahr .............................. 2 200 Euro,
-für das zweite Jahr ............................. 2 500 Euro,
-für das dritte Jahr ............................. 2 800 Euro,
-für das vierte Jahr ............................. 3 100 Euro,
-für das fünfte Jahr ............................. 3 400 Euro.
+§ 18. (1) Für jedes ergänzende Schutzzertifikat sind nach Maßgabe der in Anspruch genommenen, gegebenenfalls verlängerten Laufzeit Jahresgebühren zu zahlen. Die Jahresgebühr beträgt
+| für das erste Jahr | 2 200 Euro, |
+| für das zweite Jahr | 2 500 Euro, |
+| für das dritte Jahr | 2 800 Euro, |
+| für das vierte Jahr | 3 100 Euro, |
+| für das fünfte Jahr | 3 400 Euro, |
+| für das begonnene sechste Jahr | 2 500 Euro. |
 (2) Die Jahresgebühren werden jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Tag des Wirksamwerdens fällt. Sie können drei Monate vor ihrem Fälligkeitstag gezahlt werden und sind spätestens innerhalb von sechs Monaten nach dem Fälligkeitstag zu zahlen. Bei jeder Zahlung nach dem Fälligkeitstag ist neben der Jahresgebühr ein Zuschlag von 20 vH zu zahlen.
-(3) Wird das Schutzzertifikat erst nach dem Tag des Wirksamwerdens rechtskräftig erteilt, so sind die inzwischen fällig gewordenen Jahresgebühren innerhalb von sechs Monaten ab Zustellung des Erteilungsbeschlusses ohne Zuschlag zu zahlen.
+(3) Wird das Schutzzertifikat erst nach dem Tag des Wirksamwerdens rechtskräftig erteilt, so sind die inzwischen fällig gewordenen Jahresgebühren innerhalb von sechs Monaten ab Zustellung des Erteilungsbeschlusses ohne Zuschlag zu zahlen. Wird die Verlängerung der Laufzeit erst nach Ablauf der Laufzeit des Schutzzertifikats rechtskräftig bewilligt, so sind die inzwischen fällig gewordenen Jahresgebühren innerhalb von sechs Monaten ab Zustellung des Beschlusses über die Verlängerung der Laufzeit ohne Zuschlag zu zahlen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40059726","since":"2005-07-01"} -->
@@ -302,13 +301,15 @@ Erneuerungsgebühren
 § 25. Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 100 Euro zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40059733","since":"2005-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40092104","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 **11. Abschnitt**
 **Geographische Angaben und Ursprungsbezeichnungen**
-**Antragsgebühr**
-§ 26. (1) Für den Antrag auf Eintragung einer geographischen Angabe oder Ursprungsbezeichnung ist eine Gebühr in Höhe von 580 Euro zu zahlen.
-(2) Von der im Abs. 1 festgesetzten Gebühr ist die Hälfte zurückzuerstatten, wenn der Antrag zurückgewiesen oder vor der Weiterleitung an die Kommission der Europäischen Gemeinschaften zurückgezogen worden ist.
+**Antragsgebühr und Einspruchsgebühr**
+§ 26. (1) Für den Antrag auf Eintragung einer geographischen Angabe oder Ursprungsbezeichnung ist eine Gebühr von 580 Euro zu zahlen.
+(2) Werden gleichzeitig mehrere getrennte Anträge eingereicht, die sich auf ein Grunderzeugnis und daraus hergestellte Verarbeitungsprodukte beziehen, so ist für den zweiten und jeden weiteren Antrag statt der unter Abs. 1 festgesetzten Gebühr eine Gebühr von 200 € zu zahlen.
+(3) Von der im Abs. 1 festgesetzten Gebühr ist die Hälfte zurückzuerstatten, wenn der Antrag zurückgewiesen oder vor der Weiterleitung an die Kommission der Europäischen Gemeinschaften zurückgezogen worden ist.
+(4) Für den Einspruch gemäß § 68a Markenschutzgesetz 1970 ist eine Gebühr von 150 Euro zu zahlen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40059734","since":"2005-07-01"} -->
@@ -429,12 +430,13 @@ Erneuerungsgebühren
 § 39. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40070581","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
+<!-- {"label":"§ 40","id":"NOR40092105","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 § 40. (1) Dieses Bundesgesetz tritt mit Beginn des siebenten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2004 folgenden Monats in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (3) § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 tritt mit Beginn des auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 131/2005 folgenden Tages außer Kraft.
 (4) § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
+(5) Der 6. und 11. Abschnitt des 2. Hauptstückes des Inhaltsverzeichnisses, die Überschrift des § 17, §§ 17, 18 Abs. 1 und 3, die Überschrift des § 26 und § 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40059748","since":"2005-07-01"} -->
