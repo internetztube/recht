@@ -405,13 +405,13 @@ bestehen.
 (6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen. Auf Antrag können bei Vorliegen eines Geschäfts- oder Betriebsgeheimnisses oder eines sonstigen berücksichtigungswürdigen Grundes auch Aktenteile von der Einsicht ausgenommen werden, deren Offenlegung nicht zur Information der Öffentlichkeit erforderlich ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40059641","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 39","id":"NOR40092062","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-Vertreter
+**Vertreter**
 § 39. (1) Wer in Angelegenheiten des Gebrauchsmusterschutzes vor dem Patentamt oder vor dem Obersten Patent- und Markensenat als Vertreter einschreitet, muss seinen Wohnsitz oder seine Niederlassung im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
 (2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
-(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
+(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
 (5) Ergänzend zu § 83c JN gilt der Ort, an dem
 - 1. der Vertreter seinen inländischen Wohnsitz oder seine inländische Niederlassung hat, oder
 - 2. der Zustellungsbevollmächtigte seinen inländischen Wohnsitz hat, oder
@@ -508,10 +508,12 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (8) § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40070514","since":"2005-11-19","amended_by":"BGBl. I Nr. 130/2005"} -->
+<!-- {"label":"§ 53a","id":"NOR40092064","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-§ 53a. (1) § 4 Abs. 1 und § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
-(2) Die §§ 15 und 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit 1. Jänner 2006 in Kraft.
+§53a. (1) §4 Abs.1 und §33 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(2) Die §§15 und 17 Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.130/2005 treten mit 1.Jänner 2006 in Kraft.
+(3) §1 Abs.1, §3 Abs.2 und 3, §4 Abs.2 und §51a Abs.9 in der Fassung des Bundesgesetzes BGBl.I Nr.81/2007 treten mit dem In-Kraft-Treten der revidierten Fassung des Europäischen Patentübereinkommens in Kraft.
+(4) §39 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.81/2007 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40059648","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
