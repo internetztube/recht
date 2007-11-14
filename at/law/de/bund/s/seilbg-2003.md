@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz findet auf Seilbahnen gemäß § 2 Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40046130","since":"2003-11-22"} -->
+<!-- {"label":"§ 2","id":"NOR40092115","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 § 2. Seilbahnen im Sinne dieses Bundesgesetzes sind Eisenbahnen, deren Fahrbetriebsmittel durch Seile spurgebunden bewegt werden sowie Schlepplifte. Seilbahnen sind:
 - 1. Standseilbahnen, deren Fahrbetriebsmittel auf Schienen oder anderen festen Führungen fahren und durch ein oder mehrere Seile bewegt werden;
@@ -30,8 +30,9 @@ language_status: "official"
   - b) Seilschwebebahnen, deren Fahrbetriebsmittel auf beiden Fahrbahnseiten umlaufend bewegt werden (Umlaufseilbahnen).
 Das sind:
     - ba) Umlaufseilbahnen, deren allseits geschlossene Fahrbetriebsmittel mit dem Seil betrieblich lösbar oder nicht lösbar verbunden sind (Kabinenseilbahnen);
-    - bb) Umlaufseilbahnen, deren nicht allseits geschlossene Fahrbetriebsmittel mit dem Seil betrieblich lösbar verbunden sind (Sesselbahnen);
-    - bc) Umlaufseilbahnen, deren nicht allseits geschlossene Fahrbetriebsmittel mit dem Seil betrieblich nicht lösbar verbunden sind (Sessellifte);
+    - bb) Umlaufseilbahnen mit allseits geschlossenen Fahrbetriebsmitteln und nicht allseits geschlossenen Fahrbetriebsmitteln (Kombibahnen);
+    - bc) Umlaufseilbahnen, deren nicht allseits geschlossene Fahrbetriebsmittel mit dem Seil betrieblich lösbar verbunden sind (Sesselbahnen);
+    - bd) Umlaufseilbahnen, deren nicht allseits geschlossene Fahrbetriebsmittel mit dem Seil betrieblich nicht lösbar verbunden sind (Sessellifte);
 - 3. Schlepplifte, bei denen die mit Skiern oder anderen Sportgeräten auf dem Boden gleitenden oder fahrenden Personen durch ein Seil bewegt werden;
 - 4. Seilschwebebahnen, die im Winter als Schlepplifte betrieben werden (Kombilifte);
 - 5. Materialseilbahnen mit Werksverkehr oder beschränkt öffentlichem Verkehr.
@@ -96,32 +97,50 @@ Das sind:
 
 § 12. EG-Konformitätserklärungen sind die für Sicherheitsbauteile und Teilsysteme einer Seilbahn gemäß Anhang IV und Anhang VI der Richtlinie 2000/9/EG auszustellenden Dokumente. Für die Konformitätsbewertung von Sicherheitsbauteilen sind die in Anhang V der Richtlinie 2000/9/EG angeführten Module maßgebend.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40092116","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
+
+§ 12a. Der Stand der Technik im Sinne dieses Bundesgesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen, Bau- und Betriebsweisen, deren Funktionstüchtigkeit erwiesen und erprobt ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen und die Verhältnismäßigkeit zwischen dem Aufwand für die nach der vorgesehenen Betriebsform erforderlichen technischen Maßnahmen und dem dadurch bewirkten Nutzen für die jeweils zu schützenden Interessen zu berücksichtigen.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40092117","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
+
+§ 12b. (1) Zubauten sind Baumaßnahmen, bei denen in eine Seilbahn Bauteile eingebaut werden, die bisher nicht bei der Seilbahn vorhanden waren und Aufgaben wahrnehmen, welche bisher durch kein anderes Bauteil erfüllt worden sind.
+(2) Umbauten sind Baumaßnahmen, bei denen an einer Seilbahn Änderungen erfolgen, die weder als Zubauten gemäß Abs. 1 noch als Ersatz von Bauteilen durch Ersatzteile einzustufen sind.
+(3) Unter Zu- und Umbauten sind auch Teilabtragungen zu verstehen.
+
+## § 12c
+<!-- {"label":"§ 12c","id":"NOR40092118","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
+
+§ 12c. Wiederaufstellen einer Seilbahn umfasst die Demontage, den Transport und die Montage an einem neuen Standort, bei der der überwiegende Teil der maschinenbautechnischen und seilbahnspezifisch elektrotechnischen Bauteile einer bestehenden Seilbahn weiter verwendet wird.
+
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40046141","since":"2003-11-22"} -->
+<!-- {"label":"§ 13","id":"NOR40092119","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 **Abschnitt 2**
 **Behörden**
-§ 13. (1) Behörde für Sesselbahnen, Sessellifte, Kombilifte und nicht öffentliche Seilbahnen (Schlepplifte, Materialseilbahnen mit Werksverkehr oder beschränkt öffentlichem Verkehr) ist, sofern sich aus diesem Bundesgesetz nichts anderes ergibt, der Landeshauptmann. Dieser ist insbesondere zuständig zur
+§ 13. (1) Behörde für Sesselbahnen, Sessellifte, Kombilifte und nicht öffentliche Seilbahnen (Schlepplifte, Seilbahnen mit Werksverkehr oder beschränkt öffentlichem Verkehr) ist, sofern sich aus diesem Bundesgesetz nichts anderes ergibt, der Landeshauptmann. Dieser ist insbesondere zuständig zur
 - 1. Erteilung, Erklärung des Erlöschens, Entzug sowie Verlängerung oder Neuerteilung von Konzessionen für Sessellifte und Kombilifte;
 - 2. Beurteilung der Bauentwürfe sowie Erteilung der Baugenehmigung für Sessellifte und nicht öffentliche Seilbahnen;
 - 3. Erteilung der Betriebsbewilligung für Sesselbahnen, Sessellifte und nicht öffentliche Seilbahnen;
 - 4. Zulassung eines Werksverkehrs oder beschränkt öffentlichen Verkehrs bei Materialseilbahnen;
 - 5. Überwachung der Einhaltung der Rechtsvorschriften durch die Seilbahnunternehmen hinsichtlich der in seine Kompetenz fallenden Seilbahnen;
+- 6. Beurteilung der Bauentwürfe sowie Erteilung der Baugenehmigung und Betriebsbewilligung für Zu- und Umbauten bei Sesselbahnen.
 (2) Der Landeshauptmann ist weiters zuständig für Verfahren zur Abtragung von Seilbahnanlagen gemäß § 2.
 (3) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Landeshauptmann hinsichtlich der Schlepplifte die örtlich zuständige Bezirksverwaltungsbehörde zur Wahrnehmung seiner Aufgaben und Befugnisse ermächtigen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40046142","since":"2003-11-22"} -->
+<!-- {"label":"§ 14","id":"NOR40092121","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 14. (1) Behörde für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen und hinsichtlich des Konzessions- und Baugenehmigungsverfahrens für Sesselbahnen ist der Bundesminister für Verkehr, Innovation und Technologie. Dieser ist insbesondere zuständig zur
-- 1. Erteilung, Erklärung des Erlöschens, Entzug sowie Verlängerung oder Neuerteilung von Konzessionen für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen und Sesselbahnen;
+§ 14. (1) Behörde für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen, Kombibahnen und hinsichtlich des Konzessions- und Baugenehmigungsverfahrens für Sesselbahnen ist der Bundesminister für Verkehr, Innovation und Technologie. Dieser ist insbesondere zuständig zur
+- 1. Erteilung, Erklärung des Erlöschens, Entzug sowie Verlängerung oder Neuerteilung von Konzessionen für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen, Kombibahnen und Sesselbahnen;
 - 2. Beurteilung der Bauentwürfe sowie Erteilung der Baugenehmigung hinsichtlich der unter Z 1 angeführten Seilbahnen;
-- 3. Erteilung der Betriebsbewilligung für Standseilbahnen, Pendelseilbahnen und Kabinenseilbahnen;
+- 3. Erteilung der Betriebsbewilligung für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen und Kombibahnen.
 - 4. Überwachung der Einhaltung der Rechtsvorschriften durch die Seilbahnunternehmen hinsichtlich der unter Z 3 angeführten Seilbahnen.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie kann sich vorbehalten, unabhängig von der Behördenzuständigkeit bei Seilbahnanlagen mit innovativen Projektsmerkmalen die Betriebsbewilligungsverfahren selbst durchzuführen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie ist weiters zuständig zur
 - 1. Erlassung von auf Grundlage dieses Bundesgesetzes ergehenden Verordnungen;
-- 2. Festlegung besonderer Bedingungen von erstmals zur Ausführung kommenden Sicherheitsbauteilen oder Teilsystemen von Seilbahnen; Typengenehmigungen;
+- 2. Festlegung besonderer Bedingungen von erstmals zur Ausführung kommenden Sicherheitsbauteilen oder Teilsystemen von Seilbahnen;
 - 3. Entscheidung von Vorfragen gemäß § 15;
 - 4. fachlichen Mitwirkung in Akkreditierungsverfahren für zu benennende Stellen gemäß § 72 und für Seilbahnüberprüfungsstellen;
 - 5. Erlassung genereller Anordnungen, insbesondere auch aus Anlass von Unfällen;
@@ -156,19 +175,20 @@ Das sind:
 § 16. Zum Bau und Betrieb öffentlicher Seilbahnen ist eine Konzession gemäß § 21, zum Bau und Betrieb nicht öffentlicher Seilbahnen eine Genehmigung gemäß § 110 erforderlich.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40046145","since":"2003-11-22"} -->
+<!-- {"label":"§ 17","id":"NOR40092122","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 17. Für den Bau und Betrieb von Seilbahnen sowie für Zu- und Umbauten und Abtragungen von Seilbahnanlagen sind, sofern nicht die Vorraussetzungen gemäß § 18 vorliegen, eine Baugenehmigung und Betriebsbewilligung erforderlich.
+§ 17. (1) Für den Bau und Betrieb von Seilbahnen sowie für Zu- und Umbauten von Seilbahnanlagen sind, sofern nicht die Vorraussetzungen gemäß § 18 vorliegen, eine Baugenehmigung und eine Betriebsbewilligung erforderlich.
+(2) Für die Abtragung von Seilbahnen ist eine Genehmigung gemäß § 52 erforderlich.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40046146","since":"2003-11-22"} -->
+<!-- {"label":"§ 18","id":"NOR40092123","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 **Genehmigungsfreie Bauvorhaben**
-§ 18. (1) Für geringfügige Zu- und Umbauten sowie für geringfügige Abtragungsmaßnahmen ist eine Baugenehmigung und Betriebsbewilligung nicht erforderlich, sofern die Voraussetzungen gemäß § 19 vorliegen und
+§ 18. (1) Für nicht umfangreiche Zu- und Umbauten sowie für damit verbundene Abtragungsmaßnahmen ist eine Baugenehmigung und eine Betriebsbewilligung nicht erforderlich, sofern die Voraussetzungen gemäß § 19 vorliegen und
 - 1. die Maßnahmen unter Leitung einer Person gemäß § 20 durchgeführt werden oder
-- 2. es sich um geringfügige Maßnahmen handelt, für die eine Beiziehung einer Person gemäß § 20 nicht erforderlich ist.
+- 2. es sich um Maßnahmen handelt, für die eine Beiziehung einer Person gemäß § 20 nicht erforderlich ist.
 (2) Welche Maßnahmen gemäß Abs. 1 Z 1 oder 2 genehmigungsfrei sind, hat der Bundesminister für Verkehr, Innovation und Technologie im Rahmen einer Verordnung festzulegen. Dabei sind die Auswirkungen der Maßnahmen auf die Sicherheit der Seilbahn sowie auf Sicherheitsbauteile, Teilsysteme oder auf die Infrastruktur, auf die betrieblichen Erfordernisse sowie der Umfang der Zu- und Umbauten oder Abtragungen maßgebend.
-(3) Für eine Änderung von Sicherheitsbauteilen ist eine eisenbahnrechtliche Baugenehmigung und Betriebsbewilligung nicht erforderlich, wenn
+(3) Für eine Änderung von Sicherheitsbauteilen ist eine seilbahnrechtliche Baugenehmigung und Betriebsbewilligung nicht erforderlich, wenn
 - 1. die Voraussetzungen gemäß Abschnitt 7 dieses Bundesgesetzes vorliegen;
 - 2. mit dieser Änderung auf Grundlage einer Sicherheitsanalyse und Beurteilung durch eine Benannte Stelle keine Rückwirkung auf andere Sicherheitsbauteile, Teilsysteme oder die Infrastruktur zu erwarten ist;
 - 3. dadurch keine sonstigen zu berücksichtigenden Belange, wie etwa Brandschutz, betroffen sind;
@@ -199,9 +219,9 @@ Das sind:
 § 21. Die Konzession ist die Voraussetzung für den Bau und Betrieb einer öffentlichen Seilbahn. Durch die Konzessionserteilung wird die Gemeinnützigkeit dieser Seilbahn festgestellt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40046150","since":"2003-11-22"} -->
+<!-- {"label":"§ 22","id":"NOR40092124","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 22. Im Konzessionsverfahren sind vom Konzessionswerber die Ausführbarkeit der Seilbahn anhand des vorzulegenden Bauentwurfes, die Maßnahmen zur Ausschaltung allfällig vorhandener Gefährdungen durch äußere Einflüsse, wie Lawinen oder Wildbäche, das Vorliegen des öffentlichen Interesses an der Realisierung des Projektes sowie die Rentabilität und die Finanzierung durch Vorlage der in § 24 angeführten Unterlagen nachzuweisen. Die Behörde kann die Vorlage weiterer Unterlagen, die für die Beurteilung des Konzessionsantrages erforderlich sind, bestimmen.
+§ 22. Im Konzessionsverfahren sind vom Konzessionswerber die Ausführbarkeit der Seilbahn anhand des vorzulegenden kurz gefassten Bauentwurfes, die Maßnahmen zur Ausschaltung allfällig vorhandener Gefährdungen durch äußere Einflüsse, wie Lawinen oder Wildbäche, das Vorliegen des öffentlichen Interesses an der Realisierung des Projektes sowie die Rentabilität und die Finanzierung durch Vorlage der in § 24 angeführten Unterlagen nachzuweisen. Die Behörde kann die Vorlage weiterer Unterlagen, die für die Beurteilung des Konzessionsantrages erforderlich sind, bestimmen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40046151","since":"2003-11-22"} -->
@@ -210,12 +230,12 @@ Das sind:
 (2) Im Konzessionsverfahren für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen und Sesselbahnen ist dem örtlich zuständigen Landeshauptmann, in allen übrigen Konzessionsverfahren dem Bundesminister für Verkehr, Innovation und Technologie sowie in allen Fällen denjenigen Gemeinden, deren örtlicher Wirkungsbereich durch die geplante Seilbahn berührt wird, innerhalb einer angemessenen, höchstens jedoch dreiwöchigen Frist Gelegenheit zur Stellungnahme zu geben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40046152","since":"2003-11-22"} -->
+<!-- {"label":"§ 24","id":"NOR40092125","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 § 24. Dem Konzessionsantrag sind zur Beurteilung des öffentlichen Interesses insbesondere nachfolgende Unterlagen anzuschließen:
 - 1. Gesellschaftsvertrag (Satzung) und Firmenbuchauszug des zukünftigen Konzessionärs sowie Bilanzen der vorhergehenden Geschäftsjahre;
 - 2. eine umfassende Beschreibung des Bauvorhabens mit Darstellung der örtlichen Gegebenheiten einschließlich der geografischen Ortsbezeichnungen; Angaben über den Zweck der Seilbahn;
-- 3. Bauentwurf gemäß § 31;
+- 3. kurz gefasster Bauentwurf;
 - 4. das vorgesehene Bau- und Betriebsprogramm (einschließlich Betriebsbedingungen und Betriebsbeschränkungen);
 - 5. Baukostenaufstellung samt Firmenanboten;
 - 6. Wirtschaftlichkeitsprognose sowie den Baukosten entsprechende Nachweise über die Aufbringung der erforderlichen Eigen- und Fremdmittel. Diese Unterlagen sind von einem hiezu Befugten, wie Wirtschaftstreuhänder, Steuer- oder Unternehmensberater, zu prüfen und mit dessen Unterschrift zu bestätigen;
@@ -253,17 +273,17 @@ Das sind:
 - 3. sich der Konzessionsinhaber trotz Ermahnung so verhält, dass die Voraussetzungen für eine sichere Betriebsführung auf Grund der Beurteilung durch die zuständige Behörde nicht mehr gegeben sind.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40046156","since":"2003-11-22"} -->
+<!-- {"label":"§ 28","id":"NOR40092126","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 28. (1) Eine Verlängerung der Konzession ist zulässig. Ein Antrag hiefür ist spätestens ein Jahr vor Ablauf der Konzession bei der Behörde einzubringen.
-(2) Voraussetzung für die Verlängerung der Konzession ist, dass das öffentliche Interesse am Betrieb der Seilbahn weiterhin gegeben ist und der technische Zustand der Seilbahnanlage unter Berücksichtigung des Standes der Technik für die Sicherheitsbauteile auch für den Verlängerungszeitraum einen sicheren und ordnungsgemäßen Betrieb erwarten lässt.
-(3) Der Verlängerungszeitraum ist im Einzelfall unter Berücksichtigung der Voraussetzungen gemäß Abs. 2 festzulegen. Wird über einen rechtzeitig eingebrachten Antrag nicht spätestens sechs Monate vor Ablauf der Konzessionsdauer entschieden, so gilt, sofern die Fristüberschreitung nicht auf das Verhalten des Antragstellers zurückzuführen ist, diese als auf ein Jahr verlängert.
+§ 28. (1) Eine Verlängerung der Konzession ist zulässig. Ein Antrag hiefür ist spätestens ein Jahr vor Ablauf der Konzession bei der Behörde einzubringen, andernfalls ist der Antrag zulässig, gilt aber als verspätet eingebracht.
+(2) Voraussetzung für die Verlängerung der Konzession ist, dass das öffentliche Interesse am Betrieb der Seilbahn weiterhin gegeben ist und der technische Zustand der Seilbahn auch für den Verlängerungszeitraum einen sicheren und ordnungsgemäßen Betrieb erwarten lässt. Dabei können bei jenen öffentlichen Seilbahnen, welche vor dem 3.5.2004 genehmigt bzw. errichtet wurden, als Grundlage jene Regelwerke und Nachweisverfahren herangezogen werden, welche unmittelbar vor dem In-Kraft-Treten dieses Bundesgesetzes für die betreffende Seilbahn angewendet worden sind.
+(3) Der Verlängerungszeitraum ist im Einzelfall unter Berücksichtigung der Voraussetzungen gemäß Abs. 2 festzulegen. Wird über einen rechtzeitig eingebrachten Antrag nicht spätestens sechs Monate vor Ablauf der Konzessionsdauer entschieden, so gilt, sofern die Fristüberschreitung nicht auf das Verhalten des Antragstellers zurückzuführen ist, diese als auf ein Jahr verlängert. Wird der Antrag verspätet eingebracht und kann die Behörde nicht vor Konzessionsablauf über den Antrag entscheiden, so gilt die Konzession bis zur Entscheidung durch die Behörde als verlängert.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40046157","since":"2003-11-22"} -->
+<!-- {"label":"§ 29","id":"NOR40092127","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 29. (1) Die Neuerteilung einer Konzession an einen Dritten ist bei Vorliegen der Voraussetzungen gemäß § 28 auf Antrag zulässig, wobei diese neue Konzession für die restliche Dauer der ursprünglichen zu erteilen ist. Dabei ist insbesondere zu prüfen, ob der neue Konzessionär über die notwendige Kapitalausstattung für den Betrieb, die Wartung und den Erhalt der Seilbahn verfügt, eine entsprechende Haftpflichtversicherung besteht und die Rechte zur Grundstücksinanspruchnahme weiterhin gegeben sind.
-(2) Bei Verschmelzungen, Spaltungen und übertragenden Umwandlungen hat die Behörde im Einzelfall zu prüfen, ob eine Neuerteilung der Konzession erforderlich ist.
+§ 29. (1) Die Neuerteilung einer Konzession an einen Dritten ist auf Antrag zulässig, wobei diese neue Konzession für die restliche Dauer der ursprünglichen zu erteilen ist. Dabei ist insbesondere zu prüfen, ob der neue Konzessionär über die notwendige Kapitalausstattung für den Betrieb, die Wartung und den Erhalt der Seilbahn verfügt, eine entsprechende Haftpflichtversicherung besteht und die Rechte zur Grundstücksinanspruchnahme weiterhin gegeben sind.
+(2) Bei Gesamtrechtsnachfolge ist eine Neuerteilung der Konzession nicht erforderlich.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40046158","since":"2003-11-22"} -->
@@ -271,30 +291,30 @@ Das sind:
 § 30. Die Behörde kann zu den Aufsichtsratsitzungen oder Gesellschafterversammlungen des Seilbahnunternehmens einen Vertreter entsenden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40046159","since":"2003-11-22"} -->
+<!-- {"label":"§ 31","id":"NOR40092128","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 **Prüfung des Bauentwurfes**
-§ 31. Für den Bau von Seilbahnanlagen und für die Veränderung der Infrastruktur, von Teilsystemen sowie von Sicherheitsbauteilen ist ein Bauentwurf zu erstellen, sofern es sich nicht um geringfügige Maßnahmen im Sinne § 18 Abs. 1 Z 2 handelt.
+§ 31. Für den Bau von Seilbahnen und für die Veränderung der Infrastruktur, von Teilsystemen sowie von Sicherheitsbauteilen ist ein Bauentwurf zu erstellen, sofern es sich nicht um Maßnahmen im Sinne § 18 Abs. 1 Z 2 handelt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40046160","since":"2003-11-22"} -->
+<!-- {"label":"§ 32","id":"NOR40092129","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 32. Bauentwürfe sind der Behörde im Rahmen des Konzessionsverfahrens, für nicht öffentliche Seilbahnen im Rahmen des Baugenehmigungsverfahrens, in vierfacher Ausfertigung vorzulegen. Die Behörde kann dem Antragsteller die Vorlage weiterer Gleichstücke des Bauentwurfes oder einzelner Beilagen auftragen.
+§ 32. Bauentwürfe sind der Behörde im Rahmen des Baugenehmigungsverfahrens, in vierfacher Ausfertigung vorzulegen. Die Behörde kann dem Antragsteller die Vorlage weiterer Gleichstücke des Bauentwurfes oder einzelner Beilagen auftragen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40046161","since":"2003-11-22"} -->
+<!-- {"label":"§ 33","id":"NOR40092130","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 33. Der Bauentwurf hat auf Grundlage des Sicherheitsberichtes die erforderlichen Unterlagen bezüglich der Infrastruktur, der Teilsysteme und Sicherheitsbauteile, die hiezu erforderlichen Sicherheitsanalysen und, sofern dies zum Zeitpunkt der Erstellung des Bauentwurfes möglich ist, die diesbezüglichen EG-Konformitätserklärungen zu enthalten. Ferner müssen alle Unterlagen beigelegt werden, in denen die Betriebsbedingungen und Betriebsbeschränkungen festgelegt sind und Hinweise im Hinblick auf die Instandhaltung gegeben werden.
+§ 23. (Anm.: richtig: § 33.) Der Bauentwurf hat projektbezogene Unterlagen bezüglich der Infrastruktur, der Teilsysteme und Sicherheitsbauteile und die hiezu erforderlichen Sicherheitsanalysen sowie einen Sicherheitsbericht zu enthalten. Ferner müssen alle Unterlagen beigelegt werden, in denen die Betriebsbedingungen und Betriebsbeschränkungen festgelegt sind.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40046162","since":"2003-11-22"} -->
+<!-- {"label":"§ 34","id":"NOR40092131","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 34. Bei Beurteilung des Bauentwurfes ist die Vollständigkeit der Unterlagen und deren Übereinstimmung mit dem Sicherheitsbericht, den Sicherheitsanalysen und den vorliegenden EG-Konformitätserklärungen zu prüfen und unter Einbeziehung der Infrastruktur festzustellen, ob für einen sicheren und ordnungsgemäßen Bau und späteren Betrieb allenfalls noch ergänzende Maßnahmen zur Einhaltung der grundlegenden Anforderungen gemäß § 11 erforderlich sind. Sofern EG-Konformitätserklärungen nicht bereits im Bauentwurf enthalten sind, sind diese spätestens im Rahmen des Betriebsbewilligungsverfahrens vorzulegen.
+§ 34. Bei Beurteilung des Bauentwurfes ist die Vollständigkeit der Unterlagen und deren Übereinstimmung mit dem Sicherheitsbericht und den Sicherheitsanalysen zu prüfen und unter Einbeziehung der Infrastruktur festzustellen, ob für einen sicheren und ordnungsgemäßen Bau und späteren Betrieb allenfalls noch ergänzende Maßnahmen zur Einhaltung der grundlegenden Anforderungen gemäß § 11 erforderlich sind. EG-Erklärungen sind spätestens im Betriebsbewilligungsverfahren vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40046163","since":"2003-11-22"} -->
+<!-- {"label":"§ 35","id":"NOR40092132","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 35. Weist ein Sicherheitsbauteil oder ein Teilsystem innovative, bisher nicht ausgeführte Planungs- oder Baumerkmale auf, können durch den Bundesminister für Verkehr, Innovation und Technologie besondere Bedingungen für den Bau und die Inbetriebnahme dieses Bauteiles oder des Teilsystems festgelegt werden, die über die grundlegenden Anforderungen gemäß § 11 hinausgehen.
+§ 35. Weist eine Seilbahn innovative, bisher nicht ausgeführte Planungs- oder Baumerkmale auf, können durch den Bundesminister für Verkehr, Innovation und Technologie, sofern damit sicherheitsrelevante Auswirkungen verbunden sind, besondere Bedingungen für den Bau und/oder die Inbetriebnahme dieser Seilbahn festgelegt werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40046164","since":"2003-11-22"} -->
@@ -318,9 +338,9 @@ Das sind:
 § 39. Den Behörden, deren örtlicher und sachlicher Wirkungsbereich berührt wird sowie den Parteien gemäß § 40 ist Gelegenheit zu geben, im Rahmen des Baugenehmigungsverfahrens zum Bauentwurf Stellung zu nehmen. Dem Baugenehmigungsverfahren sind diejenigen Sachverständigen beizuziehen, deren Wissensgebiet durch das geplante Bauvorhaben berührt wird. Erachtet es die Behörde als erforderlich oder zweckmäßig, im Rahmen einer mündlichen Verhandlung auch Sachverständige für die durch die Sicherheitsanalysen bereits abgedeckten Fachbereiche beizuziehen, so sind, sofern diese Sicherheitsanalysen nicht ohnedies durch Amtssachverständige oder von der Behörde anerkannte nichtamtliche Sachverständige vorgenommen wurden, zusätzlich auch diejenigen Personen oder Stellen zu laden, welche die im Bauentwurf enthaltenen Sicherheitsanalysen erstellt haben.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40046168","since":"2003-11-22"} -->
+<!-- {"label":"§ 40","id":"NOR40092133","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 40. Parteien sind insbesondere der Bauwerber, die Eigentümer der betroffenen Liegenschaften und die an diesen dinglich Berechtigten, die Wasserberechtigten und die Bergwerksberechtigten. Betroffene Liegenschaften sind außer den durch den Bau selbst in Anspruch genommenen Liegenschaften auch die, die in den Bauverbotsbereich zu liegen kommen sowie diejenigen, die wegen ihrer Lage im Gefährdungsbereich Veränderungen oder Beschränkungen unterworfen werden könnten.
+§ 40. Parteien sind der Bauwerber, die Eigentümer der betroffenen Liegenschaften und die an diesen dinglich Berechtigten, die Wasserberechtigten und die Bergwerksberechtigten. Betroffene Liegenschaften sind außer den durch den Bau selbst in Anspruch genommenen Liegenschaften auch die, die in den Bauverbotsbereich zu liegen kommen sowie diejenigen, die wegen ihrer Lage im Gefährdungsbereich Veränderungen oder Beschränkungen unterworfen werden könnten.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40046169","since":"2003-11-22"} -->
@@ -334,10 +354,10 @@ Das sind:
 § 42. Einwendungen, die eine Verletzung subjektiv-öffentlicher Rechte zum Inhalt haben, sind als unbegründet abzuweisen, wenn der durch die Baugenehmigung entstehende Vorteil für die Öffentlichkeit größer ist als der Nachteil, welcher der Partei durch die Genehmigung des Bauvorhabens erwächst.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40046171","since":"2003-11-22"} -->
+<!-- {"label":"§ 43","id":"NOR40092160","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 § 43. (1) Vor Erteilung der Baugenehmigung darf mit Bauarbeiten nicht begonnen werden.
-(2) In der Baugenehmigung ist eine angemessene, höchstens jedoch zweijährige Frist vorzuschreiben, innerhalb welcher der Bau auszuführen ist. Die Behörde kann auf rechtzeitig gestellten Antrag diese Frist verlängern, sofern sich der Stand der Technik nicht verändert hat. Wird die Frist ohne zwingende Gründe nicht eingehalten, so hat die Behörde die Baugenehmigung für erloschen zu erklären.
+(2) In der Baugenehmigung ist eine angemessene, höchstens jedoch zweijährige Frist vorzuschreiben, innerhalb welcher der Bau auszuführen ist. Die Behörde kann auf rechtzeitig gestellten Antrag diese Frist verlängern, sofern Sicherheitsinteressen dem nicht entgegen stehen. Wird die Frist ohne zwingende Gründe nicht eingehalten, so hat die Behörde die Baugenehmigung für erloschen zu erklären.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40046172","since":"2003-11-22"} -->
@@ -388,10 +408,16 @@ Das sind:
 (2) Bei zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Seilbahnen hat die erste derartige Überprüfung bis 1. November 2004 zu erfolgen, sofern nicht durch die Behörde einem begründeten Antrag um Verlängerung dieser Frist stattgegeben wird.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40046180","since":"2003-11-22"} -->
+<!-- {"label":"§ 52","id":"NOR40092161","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 **Abtragung**
-§ 52. Für den Fall der gänzlichen und dauernden Betriebseinstellung hat der Landeshauptmann zu entscheiden, ob und welche Seilbahnanlagen zu beseitigen sind sowie ob weitere Maßnahmen zur Herstellung jenes Zustandes zu treffen sind, der vor dem Bau der Seilbahnanlage bestanden hat. Dabei ist auf öffentliche Interessen, insbesondere Belange der öffentlichen Sicherheit, Bedacht zu nehmen. Die Kosten für die Abtragungsmaßnahmen hat das Seilbahnunternehmen, ein allfälliger Rechtsnachfolger oder die Konkursmasse zu tragen.
+§ 52. (1) Abtragungen, welche im Rahmen eines Zu- oder Umbaus erfolgen, werden im Rahmen der Erteilung der Baugenehmigung für den Zu- oder Umbau von der Behörde mitbeurteilt. Für alle anderen Abtragungen sind der Behörde Unterlagen vorzulegen, aus denen die geplanten Abtragungsmaßnahmen ersichtlich sind. Die Behörde erteilt für die Abtragung eine Bewilligung bzw. ordnet diese an, gegebenenfalls unter Vorschreibung von ergänzenden Maßnahmen.
+(2) Für den Fall der gänzlichen und dauernden Betriebseinstellung hat der Landeshauptmann zu entscheiden, ob und welche Teile der Seilbahnanlage zu beseitigen sind sowie ob weitere Maßnahmen erforderlich sind. Dabei ist auf öffentliche Interessen, insbesondere Belange der öffentlichen Sicherheit, Bedacht zu nehmen. Die Kosten für die Abtragungsmaßnahmen hat das Seilbahnunternehmen, ein allfälliger Rechtsnachfolger oder die Konkursmasse zu tragen.
+
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR40092162","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
+
+§ 52a. Die näheren Voraussetzungen für das Wiederaufstellen werden durch den Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festgelegt.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40046181","since":"2003-11-22"} -->
@@ -425,9 +451,10 @@ Das sind:
 (2) Sicherheitsanalysen sind unter Berücksichtigung von Art und Umfang des Bauvorhabens für die Bereiche Seilbahntechnik, Elektrotechnik, Sicherungstechnik, Brandschutz, Hochbau, Geologie und Arbeitnehmerschutz sowie für sonstige den örtlichen Gegebenheiten entsprechende Gefährdungsbilder durchzuführen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40046186","since":"2003-11-22"} -->
+<!-- {"label":"§ 58","id":"NOR40092163","since":"2007-11-14"} -->
 
 § 58. (1) Bei der Sicherheitsanalyse ist jeder geplanten Betriebsart Rechnung zu tragen. Die Sicherheitsanalyse muss nach einer anerkannten oder feststehenden Methode durchgeführt werden, wobei der Stand der Technik und die Komplexität der Anlage zu berücksichtigen sind. Durch die Sicherheitsanalyse muss auch sichergestellt werden, dass bei Planung und Ausführung das örtliche Umfeld und die ungünstigsten Bedingungen berücksichtigt werden.
+(1a) Bei Umbauten ist in der Sicherheitsanalyse der Stand der Technik zu beachten, soweit dies zur Erfüllung der grundlegenden Anforderungen gemäß Anhang II der Richtlinie 2000/9/EG erforderlich ist. Soweit es sich nicht um einen generellen Umbau handelt, können bei Umbauten jener öffentlicher Seilbahnen, welche vor dem 3.5.2004 genehmigt bzw. errichtet wurden, als Grundlage jene Regelwerke und Nachweisverfahren, welche unmittelbar vor dem In-Kraft-Treten dieses Bundesgesetzes für den umzubauenden Bauteil angewendet worden sind, herangezogen werden, es sei denn, dass gesetzliche Bestimmungen etwas anderes vorsehen.
 (2) Die Sicherheitsanalyse erstreckt sich insbesondere auch auf die Sicherheitseinrichtungen und deren Wirkung auf die Seilbahn und die dabei eingesetzten Teilsysteme; damit wird bezweckt, dass diese Sicherheitseinrichtungen
 - 1. entweder beim ersten Anzeichen einer Störung oder einen Ausfalls reagieren können, um dann in einem die Sicherheit gewährleistenden Zustand, in einer ausfallsicheren Betriebsart oder im Zwangshalt zu bleiben, oder
 - 2. redundant sind und überwacht werden oder
@@ -439,9 +466,11 @@ Das sind:
 § 59. Die Sicherheitsanalysen führen zur Erstellung eines Verzeichnisses der Risiken und Gefahrensituationen und zur Festlegung einer Liste der Sicherheitsbauteile. Das Ergebnis der Sicherheitsanalyse ist in einem Sicherheitsbericht zusammenzufassen, in dem die geplanten Maßnahmen zur Behebung von Risiken und Gefahrensituationen anzuführen sind.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40046188","since":"2003-11-22"} -->
+<!-- {"label":"§ 60","id":"NOR40092165","since":"2007-11-14"} -->
 
-§ 60. Zur Erstellung des Sicherheitsberichtes sind ausschließlich Personen oder Stellen heranzuziehen, die im Verzeichnis des Bundesministers für Verkehr, Innovation und Technologie gemäß § 14 Abs. 3 Z 11 für diesen Zweck eingetragen sind. Sie müssen die in Betracht kommenden einschlägigen Normen berücksichtigen und anwenden. Der Sicherheitsbericht ist eine öffentliche Urkunde, in der auch die Einhaltung des Standes der Technik zu bestätigen ist.
+§ 60. (1) Zur Erstellung des Sicherheitsberichtes sind ausschließlich Personen oder Stellen heranzuziehen, die im Verzeichnis des Bundesministers für Verkehr, Innovation und Technologie gemäß § 14 Abs. 3 Z 11 für diesen Zweck eingetragen sind. Sie müssen die in Betracht kommenden einschlägigen Normen berücksichtigen und anwenden. Der Sicherheitsbericht ist eine öffentliche Urkunde, in der auch die Einhaltung der grundlegenden Anforderungen gemäß Anhang II der Richtlinie 2000/9/EG zu bestätigen ist.
+(2) Bei Neuerrichtungen und Zubauten ist weiters der Stand der Technik zu bestätigen.
+(3) Bei Umbauten hat der Sicherheitsbericht den Stand der Technik zu beachten, soweit dessen Einhaltung zur Erfüllung der grundlegenden Anforderungen gemäß Anhang II der Richtlinie 2000/9/EG erforderlich ist. Bei Umbauten jener Seilbahnen, welche vor dem 3.5.2004 genehmigt bzw. errichtet wurden, können als Grundlage jene Regelwerke und Nachweisverfahren, welche unmittelbar vor dem In-Kraft-Treten dieses Bundesgesetzes für den umzubauenden Bauteil angewendet worden sind, herangezogen werden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40046189","since":"2003-11-22"} -->
@@ -591,12 +620,12 @@ heranzuziehen.
 § 80. Besteht die Auffassung, dass die europäischen Spezifikationen den grundlegenden Anforderungen nicht in vollem Umfang entsprechen, ist durch den Bundesminister für Verkehr, Innovation und Technologie der Seilbahnausschuss der Europäischen Kommission unter Darlegung der Gründe zu befassen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40046209","since":"2003-11-22"} -->
+<!-- {"label":"§ 81","id":"NOR40092166","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 **Abschnitt 12**
 **Betriebsleiter, Betriebspersonal**
 § 81. (1) Das Seilbahnunternehmen hat für jede Seilbahn einen verantwortlichen Betriebsleiter zu bestellen, der gemäß den Bestimmungen der Betriebsvorschrift für die Aufrechterhaltung von Sicherheit und Ordnung des Seilbahnbetriebes und Seilbahnverkehrs verantwortlich ist. Die Verantwortung der Organe des Seilbahnunternehmens bleibt davon unberührt. Für den Betriebsleiter sind mindestens ein, höchstens jedoch drei Betriebsleiter-Stellvertreter je Seilbahn zu bestellen.
-(2) Die Bestellung eines gemeinsamen verantwortlichen Betriebsleiters oder Betriebsleiter-Stellvertreters für mehrere Seilbahnen ist nur dann zulässig, wenn diese Seilbahnen in angemessener Zeit vom jeweiligen Standort des Betriebsleiters erreichbar sind.
+(2) Die Bestellung eines gemeinsamen verantwortlichen Betriebsleiters oder Betriebsleiter-Stellvertreters für mehrere Seilbahnen ist zulässig. Bei der Diensteinteilung hat das Seilbahnunternehmen darauf zu achten, dass der diensthabende Betriebsleiter die von ihm betreuten Seilbahnen in angemessener Zeit vom jeweiligen Standort aus erreichen kann.
 (3) Die Behörde kann die Bestellung eines Betriebsleiters oder Betriebsleiter-Stellvertreters bescheidmäßig untersagen, wenn die Voraussetzungen gemäß Abs. 1 und 2, gemäß § 82 Abs. 1, gemäß § 84 oder der Verordnung gemäß § 82 Abs. 2 nicht gegeben sind.
 
 ## § 82
@@ -696,9 +725,9 @@ zurückzuführen ist.
 § 96. Das Seilbahnunternehmen hat hinsichtlich öffentlicher Seilbahnen das ausschließliche Recht auf den Bau und Betrieb der Seilbahn insofern, als während der Konzessionsdauer niemandem gestattet werden darf, andere Seilbahnen zu errichten, die eine dem Seilbahnunternehmen nicht zumutbare Konkurrenzierung bedeuten würde.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40046225","since":"2003-11-22"} -->
+<!-- {"label":"§ 97","id":"NOR40092167","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 97. Das Seilbahnunternehmen hat auf Grundlage der Konzession hinsichtlich öffentlicher Seilbahnen das Enteignungsrecht nach Maßgabe des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71.
+§ 97. Das Seilbahnunternehmen hat auf Grundlage der Konzession hinsichtlich öffentlicher Seilbahnen das Enteignungsrecht nach Maßgabe des Eisenbahn-Enteignungsentschädigungsgesetzes, BGBl. Nr. 71/1954.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40046226","since":"2003-11-22"} -->
@@ -706,11 +735,11 @@ zurückzuführen ist.
 § 98. Das Seilbahnunternehmen ist berechtigt, die für den Bau, Betrieb und Verkehr der Seilbahn erforderlichen Hilfseinrichtungen selbst zu errichten und zu betreiben sowie alle Arbeiten, die dem Bau, Betrieb und Verkehr der Seilbahn dienen, vorzunehmen, sofern es über entsprechende, zur Durchführung dieser Maßnahmen befugte Fachleute verfügt.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40046227","since":"2003-11-22"} -->
+<!-- {"label":"§ 99","id":"NOR40092168","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 **Abschnitt 16**
 **Pflichten der Seilbahnunternehmen**
-§ 99. Das Seilbahnunternehmen ist verpflichtet, die Seilbahnanlage unter Berücksichtigung der Sicherheit, der Ordnung und der Erfordernisse des Seilbahnbetriebes und des Seilbahnverkehrs nach Maßgabe der Rechtsvorschriften, der Konzession sowie der behördlichen Auflagen und Bedingungen unter Beachtung der allgemein anerkannten Regeln der Technik zu bauen, zu betreiben, zu warten und zu erhalten.
+§ 99. Das Seilbahnunternehmen ist verpflichtet, die Seilbahnanlage unter Berücksichtigung der Sicherheit, der Ordnung und der Erfordernisse des Seilbahnbetriebes und des Seilbahnverkehrs nach Maßgabe der Rechtsvorschriften, der Konzession bzw. der Genehmigung gemäß § 110 sowie der behördlichen Auflagen und Bedingungen zu bauen, zu betreiben, zu warten, zu erhalten und erforderlichenfalls nach- bzw. umzurüsten, sodass die Sicherheit jederzeit gewährleistet ist.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40046228","since":"2003-11-22"} -->
@@ -766,16 +795,19 @@ zurückzuführen ist.
 § 109. Die Bestimmungen der §§ 106 bis 108 sind im Bereich der Kartenverkaufsstellen der Seilbahn kundzumachen.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40046238","since":"2003-11-22"} -->
+<!-- {"label":"§ 110","id":"NOR40092169","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 **Abschnitt 18**
 **Besondere Bestimmungen für nicht öffentliche Seilbahnen**
-§ 110. Im Verfahren zur Erteilung einer Genehmigung für nicht öffentliche Seilbahnen (Schlepplifte und Materialseilbahnen mit Werksverkehr oder beschränkt öffentlichem Verkehr) gemäß § 16 ist insbesondere zu prüfen, ob die Zuverlässigkeit des Genehmigungswerbers gegeben ist und ob dieser finanziell in der Lage ist, das beabsichtigte Bauvorhaben auszuführen. Dem Genehmigungsantrag sind eine Darstellung des Bauvorhabens, die voraussichtlichen Projektkosten, sowie ein Bau- und Betriebsprogramm anzuschließen. Weiters sind Unterlagen, aus denen allfällig notwendige Rodungen sowie die Zulässigkeit des Bauvorhabens aus dem Gesichtspunkt des Natur- und Landschaftsschutzes ersichtlich sind sowie eine Aufstellung über die nächstgelegenen öffentlichen Seilbahnen beizugeben.
+§ 110. (1) Im Verfahren zur Erteilung einer Genehmigung für nicht öffentliche Seilbahnen (Schlepplifte und Seilbahnen mit Werksverkehr oder beschränkt öffentlichem Verkehr) gemäß § 16 ist insbesondere zu prüfen, ob die Zuverlässigkeit des Genehmigungswerbers gegeben ist und ob dieser finanziell in der Lage ist, das beabsichtigte Bauvorhaben auszuführen. Dem Genehmigungsantrag sind eine Darstellung des Bauvorhabens, die voraussichtlichen Projektkosten, sowie ein Bau- und Betriebsprogramm anzuschließen. Weiters sind Unterlagen, aus denen allfällig notwendige Rodungen sowie die Zulässigkeit des Bauvorhabens aus dem Gesichtspunkt des Natur- und Landschaftsschutzes ersichtlich sind sowie eine Aufstellung über die nächstgelegenen öffentlichen Seilbahnen beizugeben.
+(2) Die Genehmigung gemäß Abs. 1 erlischt, wenn der Betrieb der nicht öffentlichen Seilbahn nicht binnen fünf Jahren nach erteilter Genehmigung aufgenommen oder durch mehr als fünf Jahre hindurch unterbrochen wird. Dies gilt als gänzliche und dauernde Betriebseinstellung.
+(3) Der Behörde ist die gänzliche oder dauernde Betriebseinstellung unter gleichzeitiger Vorlage der Unterlagen gemäß § 52 Abs. 1 anzuzeigen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40046239","since":"2003-11-22"} -->
+<!-- {"label":"§ 111","id":"NOR40092170","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
-§ 111. Für nicht öffentliche Seilbahnen können durch den Bundesminister für Verkehr, Innovation und Technologie im Rahmen einer Verordnung erleichternde Bestimmungen hinsichtlich der sich aus den §§ 51, 53, 81 Abs. 2, 82 Abs. 1 (Betriebsleiterpatent) und 84 ergebenden Verpflichtungen erlassen werden, sofern die grundlegenden Anforderungen der Richtlinie 2000/9/EG nicht entgegensprechen.
+§ 111. (1) Für nicht öffentliche Seilbahnen können durch den Bundesminister für Verkehr, Innovation und Technologie im Rahmen einer Verordnung erleichternde Bestimmungen hinsichtlich der sich aus den §§ 51, 53, 81 Abs. 2, 82 Abs. 1 (Betriebsleiterpatent) und 84 ergebenden Verpflichtungen erlassen werden, sofern die grundlegenden Anforderungen der Richtlinie 2000/9/EG nicht entgegensprechen.
+(2) Weiters können für Schlepplifte durch den Bundesminister für Verkehr, Innovation und Technologie im Rahmen einer Verordnung ergänzend erleichternde Bestimmungen hinsichtlich der sich aus den §§ 17, 18, 36, 49, 52, 52a, 57, 58, 59, 60, 81 Abs. 1 und 3 sowie 82 Abs. 2 ergebenden Verpflichtungen erlassen werden, sofern die grundlegenden Anforderungen der Richtlinie 2000/9/EG nicht entgegen stehen.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40046240","since":"2003-11-22"} -->
@@ -786,12 +818,12 @@ zurückzuführen ist.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen für die durch die jeweiligen Behörden zu führenden Verwaltungsverfahren mit Verordnung kostenträgerpflichtige Tatbestände und die Höhe der Kostenbeiträge festlegen. Bei der Ermittlung der Höhe der Kostenbeiträge sind das Kostendeckungsprinzip sowie die Höhe bestehender Abgaben und Gebühren zu beachten. Bei Amtshandlungen, die in die Zuständigkeit des Landeshauptmannes fallen, sind die Kostenbeiträge an diesen zu entrichten.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40046241","since":"2003-11-22"} -->
+<!-- {"label":"§ 113","id":"NOR40092171","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
 
 **Abschnitt 20**
 **Strafbestimmungen**
 § 113. (1) Wer den Bestimmungen der §§ 53, 55, 56, 106, 107 und 108 zuwider handelt, begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe bis zu 3 000 € zu bestrafen.
-(2) Wer als Organ oder Bediensteter eines Seilbahnunternehmens trotz Ermahnung den Bestimmungen der §§ 81, 83, 84, 86, 87, 88 und 99 bis 105, den Bestimmungen der Betriebsvorschrift oder den auf Grund dieses Bundesgesetzes ergehenden sonstigen behördlichen Anordnungen nicht Folge leistet, begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe bis zu 8 000 €, zu bestrafen.
+(2) Wer als Organ oder Bediensteter eines Seilbahnunternehmens trotz Ermahnung den Bestimmungen der §§ 81, 83, 84, 86, 87, 88 und 99 bis 105, den Bestimmungen der Verordnungen, den Bestimmungen der Betriebsvorschrift oder den auf Grund dieses Bundesgesetzes oder einer Verordnung ergehenden sonstigen behördlichen Anordnungen nicht Folge leistet, begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe bis zu 8 000 €, zu bestrafen.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40046242","since":"2003-11-22"} -->
