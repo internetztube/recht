@@ -480,14 +480,14 @@ verlangen.
 § 60c. Wer den Vorschriften einer auf Grund des § 9 erlassenen Verordnung zuwiderhandelt, wird von der Bezirksverwaltungsbehörde mit Geld bis zu 72 € oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. Im Fall der Verurteilung ist stets auf den Verfall der betreffenden Waren zu erkennen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12041102","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 61","id":"NOR40092080","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-V. ABSCHNITT
-Vertreter
+**V. ABSCHNITT**
+**Vertreter**
 § 61. (1) Wer als Vertreter vor dem Patentamt oder vor dem Obersten Patent- und Markensenat einschreitet, muß seinen Wohnsitz im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
 (2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
-(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Beschwerdeabteilung und vor der Nichtigkeitsabteilung des Patentamtes sowie vor dem Obersten Patent- und Markensenat kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
+(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Beschwerdeabteilung und vor der Nichtigkeitsabteilung des Patentamtes sowie vor dem Obersten Patent- und Markensenat kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
 (5) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere Marken anzumelden, Anmeldungen zurückzuziehen, auf Markenrechte zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
 (6) Die Bevollmächtigung gemäß Abs. 5 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
 (7) Soll ein Vertreter, der nicht Rechtsanwalt, Patentantwalt oder Notar ist, auch ermächtigt sein, auf eine Marke ganz oder zum Teil zu verzichten, so muß er hiezu ausdrücklich bevollmächtigt sein.
@@ -541,45 +541,45 @@ für die die Marke betreffenden Angelegenheiten als Wohnsitz oder Niederlassung 
 § 67. Der nach den geltenden Bestimmungen bestehende Anspruch des Verbandes auf Entschädigung wegen unbefugter Benutzung der Verbandsmarke umfaßt auch den einem Mitglied erwachsenen Schaden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40059568","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40092081","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 VII. Abschnitt
-Geographische Angaben und Ursprungsbezeichnungen gemäß der
-Verordnung (EWG) Nr. 2081/92 zum Schutz von geographischen
-Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und
-Lebensmittel, ABl. Nr. L 208 vom 24. Juli 1992 S. 1,
-zuletzt geändert durch die Verordnung (EG) Nr. 692/2003, ABl.
-Nr. L 99 vom 17. April 2003 S. 1
-§ 68. (1) Anträge auf Eintragung und Löschung einer geographischen Angabe oder Ursprungsbezeichnung in das von der Kommission der Europäischen Gemeinschaften geführte Verzeichnis der geschützten Ursprungsbezeichnungen und der geschützten geographischen Angaben sowie Beilagen hierzu sind beim Patentamt in dreifacher Ausfertigung einzureichen.
-(2) Durch Verordnung des Präsidenten des Patentamtes können Form und Inhalt des Antrages näher geregelt werden. Bei der Erlassung dieser Verordnung ist auf möglichste Zweckmäßigkeit und Einfachheit sowie, ausgenommen bei Anträgen auf Löschung einer geographischen Angabe oder Ursprungsbezeichnung, auf die Erfordernisse der Veröffentlichung des Antrages Bedacht zu nehmen.
+**Geographische Angaben und Ursprungsbezeichnungen gemäß der Verordnung (EG) Nr. 510/2006 zum Schutz von geographischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 93 S. 12, in der Fassung der Verordnung (EG) Nr. 1791/2006, ABl. Nr. L 363 vom 20.12.2006, S.1**
+§ 68. (1) Anträge auf Eintragung einer Bezeichnung als geographische Angabe oder Ursprungsbezeichnung gemäß der Verordnung (EG) Nr. 510/2006, auf Änderung der Spezifikation oder auf Löschung einer eingetragenen Bezeichnung sind beim Patentamt einzureichen und von diesem zu prüfen.
+(2) Durch Verordnung des Präsidenten des Patentamtes können Form und Inhalt dieser Anträge näher geregelt sowie Ort und Art der im Rahmen der Vollziehung der Verordnung (EG) Nr. 510/2006 durchzuführenden Veröffentlichungen festgelegt werden. Dabei ist auf möglichste Zweckmäßigkeit und Einfachheit sowie bei elektronischen Veröffentlichungen besonders auf die Erkennbarkeit des Datums der Veröffentlichung und des Verfahrensstatus, die erforderliche Datensicherheit und die einfache aber dauerhafte Zugänglichkeit der Daten während des Bestehens des Gemeinschaftsschutzes Bedacht zu nehmen.
 (3) Entspricht der Antrag nicht den vorgeschriebenen Anforderungen, so ist der Antragsteller aufzufordern, die Mängel innerhalb einer bestimmten, auf Antrag verlängerbaren Frist zu beheben. Nicht verbesserte Anträge sind mit Beschluss zurückzuweisen.
 (4) Sofern in diesem Abschnitt nichts anderes bestimmt ist, finden die übrigen Vorschriften dieses Bundesgesetzes auf die Verfahren gemäß diesem Abschnitt sinngemäß Anwendung.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12041108","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68a","id":"NOR40092083","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-§ 68a. (1) Ergibt die Prüfung, daß der Antrag die Anforderungen des Gemeinschaftsrechts betreffend die gemeinschaftsweite Unterschutzstellung geographischer Angaben oder Ursprungsbezeichnungen erfüllt, so sind der Name und die Anschrift des Antragstellers, die geographische Angabe oder Ursprungsbezeichnung, die Art des zu kennzeichnenden Agrarerzeugnisses oder Lebensmittels, bei Anträgen gemäß § 68c die Benennung des von der Änderung erfaßten Teils der Spezifikation, sowie ein Hinweis auf die Möglichkeit zur Abgabe einer Stellungnahme gemäß Abs. 2 im Patentblatt zu veröffentlichen. Andernfalls ist der Antrag mit Beschluß abzuweisen.
-(2) Innerhalb von drei Monaten ab dem Tag der Veröffentlichung kann von jedermann eine schriftliche Stellungnahme zum Antrag beim Patentamt eingebracht werden, welche in das amtliche Prüfungsverfahren miteinzubeziehen ist. Hierdurch erwirbt der Einschreiter weder Parteistellung noch Anspruch auf Kostenersatz. Ebensowenig ist der Einschreiter vom Ergebnis des Prüfungsverfahrens in Kenntnis zu setzen. Verspätet eingebrachte Stellungnahmen bleiben unberücksichtigt.
-(3) Langen keine Stellungnahmen ein oder ergibt auch die auf Grund der eingelangten Stellungnahmen fortgesetzte Prüfung, daß der Antrag die Anforderungen des Gemeinschaftsrechts betreffend die gemeinschaftsweite Unterschutzstellung geographischer Angaben oder Ursprungsbezeichnungen erfüllt, so ist der Antragsteller hiervon in Kenntnis zu setzen und der Antrag mit allen entscheidungsrelevanten Aktenteilen an die Kommission der Europäischen Gemeinschaften weiterzuleiten. Andernfalls ist der Antrag mit Beschluß abzuweisen.
+§ 68a. (1) Das Patentamt veröffentlicht den ordnungsgemäßen Antrag in elektronischer Form sowie einen Hinweis auf diese Veröffentlichung im Patentblatt. Innerhalb von vier Monaten ab dem Tag der elektronischen Veröffentlichung kann gegen diesen Antrag beim Patentamt schriftlich Einspruch erhoben werden. Der begründete Einspruch muss zusammen mit allen Beilagen spätestens am letzten Tag der Frist im Patentamt eingelangt sein. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Einspruchsfrist oder der Beschwerdefrist (Abs. 7) findet nicht statt.
+(2) Der zulässige Einspruch ist der antragstellenden Vereinigung zur Erstattung einer schriftlichen Äußerung innerhalb einer angemessenen, aus rücksichtswürdigen Gründen verlängerbaren Frist zuzustellen. Unterbleibt eine rechtzeitige schriftliche Äußerung, so gilt dies als Rücknahme des Antrages.
+(3) Nach fristgerechter Äußerung trifft der zuständige Bearbeiter wegen eines etwa notwendigen Schriftwechsels, Herbeischaffung der von den Parteien angebotenen Beweismittel sowie der Aufnahme von Beweisen die entsprechenden Verfügungen. Er hat auf Antrag einer Partei, oder wenn er dies im Einzelfall zur Entscheidung über den Einspruch für erforderlich hält, von Amts wegen eine mündliche Verhandlung anzuberaumen, die er eröffnet und leitet. Er hat sich von der Identität der Erschienenen zu überzeugen, ihre Parteistellung und die etwaige Vertretungsbefugnis zu prüfen sowie die Verhandlung ohne Zulassung von Abschweifungen oder Weitläufigkeiten so zu führen, dass den Parteien das Recht auf Gehör gewahrt wird. Als Verhandlungsleiter bestimmt er die Reihenfolge, in der die Parteien zu hören, die Beweise aufzunehmen und die Ergebnisse früher aufgenommener Beweise oder Erhebungen vorzutragen und zu erörtern sind. Er entscheidet über Beweisanträge und hat offensichtlich unerhebliche Anträge zurückzuweisen. Darüber hinaus steht ihm die Befugnis zu, die Verhandlung nach Bedarf zu unterbrechen und zu vertagen und den Zeitpunkt für die Fortsetzung der Verhandlung mündlich zu bestimmen. Über die Verhandlung ist ein Protokoll aufzunehmen. Der Bearbeiter hat unter freier Würdigung des vorliegenden Tatsachen- und Beweismaterials zu entscheiden.
+(4) Die Parteien haben die Kosten des Einspruchsverfahrens selbst zu tragen. Das Gebührenanspruchsgesetz 1975, BGBl. Nr. 136, ist anzuwenden.
+(5) Entspricht der Antrag den Anforderungen der Verordnung (EG) Nr. 510/2006 und den zu ihrer Anwendung erlassenen nationalen und gemeinschaftsrechtlichen Bestimmungen, so stellt dies das Patentamt, gegebenenfalls unter gleichzeitiger Abweisung eines erhobenen Einspruches, mit Beschluss fest und veröffentlicht diese positive Entscheidung in elektronischer Form. Andernfalls ist, sofern nicht nach Abs. 8 vorzugehen ist, der Antrag mit Beschluss abzuweisen.
+(6) In der positiven Entscheidung kann unter den Voraussetzungen des Art. 5 Abs. 6 der Verordnung (EG) Nr. 510/2006 eine den Umständen des Einzelfalles angemessene Anpassungsfrist festgesetzt werden.
+(7) Gegen die Entscheidung gemäß Abs. 5 steht jeder natürlichen oder juristischen Person mit einem berechtigten Interesse und Sitz oder Niederlassung im Inland innerhalb von zwei Monaten ab der elektronischen Veröffentlichung der Entscheidung das Rechtsmittel der Beschwerde offen.
+(8) Wird im Rahmen der Prüfung der vorgebrachten Einspruchsgründe festgestellt, dass die gemäß Abs. 1 veröffentlichten Angaben des einzigen Dokuments nicht bloß geringfügig abgeändert werden müssen, so ist das vorstehend festgelegte Verfahren erneut durchzuführen.
 
 ## § 68b
-<!-- {"label":"§ 68b","id":"NOR12041109","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68b","id":"NOR40092084","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-§ 68b. (1) Einsprüche gegen die beabsichtigte Eintragung einer geographischen Angabe oder Ursprungsbezeichnung nach Art. 7 Abs. 3 der Verordnung (EWG) Nr. 2081/92 sind innerhalb von drei Monaten ab der diesbezüglichen Veröffentlichung im Amtsblatt der Europäischen Gemeinschaften gemäß Art. 6 Abs. 2 dieser Verordnung beim Patentamt zu erheben und innerhalb dieser Frist zu begründen. Der begründete Einspruch sowie allfällige Beilagen müssen spätestens am letzten Tag der Frist in dreifacher Ausfertigung im Patentamt eingelangt sein.
-(2) Im Einspruch sind die Umstände, aus denen sich das berechtigte Interesse des Einsprechenden ergibt, anzugeben.
-(3) Verspätete oder nicht fristgerecht begründete Einsprüche sowie solche, die keine Ausführungen gemäß Abs. 2 enthalten, gelten als nicht erhoben. Dies ist dem Einsprechenden formfrei mitzuteilen. Diese Mitteilung oder ihr Unterbleiben ist für den Eintritt der Rechtswirkung ohne Belang.
-(4) Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Frist zur Vornahme der in den Abs. 1 und 2 vorgesehenen Handlungen findet nicht statt.
-(5) Zuständige Behörde für Verfahren nach Art. 7 Abs. 5 der Verordnung (EWG) Nr. 2081/92 ist das Patentamt.
+§ 68b. (1) Einsprüche nach Art. 7 Abs. 2 der Verordnung (EG) Nr. 510/2006 sind innerhalb von vier Monaten ab der bezughabenden Veröffentlichung im Amtsblatt der Europäischen Gemeinschaften gemäß Art. 6 Abs. 2 dieser Verordnung beim Patentamt zu erheben und innerhalb dieser Frist zu begründen. Der begründete Einspruch muss zusammen mit allen Beilagen spätestens am letzten Tag der Frist im Patentamt eingelangt sein. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Einspruchsfrist findet nicht statt.
+(2) Verspätete oder nicht mittels oder nach dem Muster des vorgesehenen Formblattes eingereichte Einsprüche gelten als nicht erhoben. Darüber ist der Einsprechende in Kenntnis zu setzen. Diese Mitteilung oder ihr Unterbleiben ist für den Eintritt der Rechtswirkung ohne Belang.
+(3) Zuständige Behörde für Verfahren nach Art. 7 Abs. 5 der Verordnung (EG) Nr. 510/2006 ist das Patentamt.
 
 ## § 68c
-<!-- {"label":"§ 68c","id":"NOR40059569","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 68c","id":"NOR40092086","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-§ 68c. Anträge auf Änderung der Spezifikation sind beim Patentamt einzureichen. Der § 68 Abs. 2, 3 und 4 sowie die §§ 68a und 68b sind sinngemäß anzuwenden.
+§ 68c. (1) Auf Anträge zur Änderung der Spezifikation gemäß Art. 9 Abs. 2 1. Satz der Verordnung (EG) Nr. 510/2006 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a entsprechend anzuwenden.
+(2) Auf Anträge auf Löschung einer eingetragenen Bezeichnung gemäß Art. 12 Abs. 2 der Verordnung (EG) Nr. 510/2006 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a Abs. 1 bis 5, 7 und 8 entsprechend anzuwenden.
 
 ## § 68d
-<!-- {"label":"§ 68d","id":"NOR12041135","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68d","id":"NOR40092088","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-§ 68d. In Verfahren nach diesem Abschnitt kann das Patentamt Stellungnahmen insbesondere von Bundesministerien, Gebietskörperschaften sowie von Verbänden, Organisationen und Institutionen der Wirtschaft einholen.
+§ 68d. (1) In Verfahren nach diesem Abschnitt kann das Patentamt Stellungnahmen insbesondere von Bundesministerien, Gebietskörperschaften sowie von Verbänden, Organisationen und Institutionen der Wirtschaft einholen.
+(2) In Fragen betreffend die namhaft zu machenden Kontrollstellen und deren besondere Aufgaben ist das Einvernehmen mit dem Bundesminister für Gesundheit, Familie und Jugend herzustellen.
 
 ## § 68e
 <!-- {"label":"§ 68e","id":"NOR12041111","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -587,9 +587,9 @@ Nr. L 99 vom 17. April 2003 S. 1
 § 68e. Wenn ein berechtigtes Interesse glaubhaft gemacht wird, so hat das Patentamt in Verfahren nach den §§ 68 bis 68c Akteneinsicht zu gewähren sowie die Anfertigung von Abschriften zu gestatten. § 50 Abs. 2 bis 5 ist sinngemäß anzuwenden.
 
 ## § 68f
-<!-- {"label":"§ 68f","id":"NOR40059570","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 68f","id":"NOR40092089","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-§ 68f. (1) Wer im geschäftlichen Verkehr Handlungen vornimmt, die gegen Art. 8 oder 13 der Verordnung (EWG) Nr. 2081/92 verstoßen, kann von zur Verwendung der geschützten geographischen Angabe oder Ursprungsbezeichnung Berechtigten oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden, von der Bundesarbeitskammer, der Bundeskammer der gewerblichen Wirtschaft, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund auf Unterlassung und, soweit ihm die Verfügung darüber zusteht, auch auf Beseitigung des den genannten Bestimmungen widerstreitenden Zustandes in Anspruch genommen werden. § 52 Abs. 2 bis 6 ist sinngemäß anzuwenden.
+§ 68f. (1) Wer im geschäftlichen Verkehr Handlungen vornimmt, die gegen Art. 8 Abs. 1 oder Art. 13 der Verordnung (EG) Nr. 510/2006 verstoßen, kann von zur Verwendung der geschützten geographischen Angabe oder Ursprungsbezeichnung Berechtigten oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden, von der Bundesarbeitskammer, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund auf Unterlassung und, soweit ihm die Verfügung darüber zusteht, auch auf Beseitigung des den genannten Bestimmungen widerstreitenden Zustandes in Anspruch genommen werden. § 52 Abs. 2 bis 6 ist sinngemäß anzuwenden.
 (2) Wird eine der im Abs. 1 genannten Handlungen schuldhaft vorgenommen, so stehen dem zur Verwendung der geschützten geographischen Angabe oder Ursprungsbezeichnung Berechtigten Ansprüche in Geld in sinngemäßer Anwendung des § 53 Abs. 2, 4 und 5 zu.
 (3) Der Inhaber eines Unternehmens kann gemäß Abs. 1 auf Unterlassung geklagt werden, wenn eine der im Abs. 1 genannten Handlungen im Betrieb seines Unternehmens von einem Bediensteten oder Beauftragten begangen wird oder droht. Er ist zur Beseitigung nach Abs. 1 verpflichtet, wenn er Eigentümer der Eingriffsgegenstände oder Eingriffsmittel ist.
 (4) Hat ein Bediensteter oder Beauftragter im Betrieb eines Unternehmens eine der im Abs. 1 genannten Handlungen vorgenommen, so kann der Inhaber des Unternehmens, unbeschadet einer allfälligen Haftung dieser Personen, auf Schadenersatz unter sinngemäßer Anwendung des § 53 Abs. 2 und 4 und auf Rechnungslegung in Anspruch genommen werden, wenn ihm die Rechtsverletzung bekannt war oder bekannt sein musste.
@@ -739,13 +739,14 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 § 79. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40059574","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 80","id":"NOR40092092","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 § 80. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§ 10, 10a, 10b, 12, 14, 23 und 57 der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Justiz,
-- 2. hinsichtlich des § 6 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
+- 1. hinsichtlich der §§ 10, 10a, 10b, 12, 14, 23 und 57 der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Justiz,
+- 2. hinsichtlich des § 6 Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
 - 3. hinsichtlich der §§ 13, 51 bis 56, 58 bis 60b, des § 67 und der §§ 68f bis 68j der Bundesminister für Justiz,
-- 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für wirtschaftliche Angelegenheiten.
+- 4. hinsichtlich des § 68d Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Gesundheit, Familie und Jugend,
+- 5. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40071372","since":"2005-12-24","amended_by":"BGBl. I Nr. 151/2005"} -->
@@ -760,10 +761,11 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (8) § 60 Abs. 4 und § 68h Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## § 81a
-<!-- {"label":"§ 81a","id":"NOR40078581","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
+<!-- {"label":"§ 81a","id":"NOR40092093","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-§ 81a. (1) § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
-(2) §§ 55a, 56, 59 Abs. 2, § 68g Abs. 1, §§ 69b und 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+§81a. (1) §24 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.131/2005 tritt mit 1.Jänner 2006 in Kraft.
+(2) §§55a, 56, 59 Abs.2, §68g Abs.1, §§69b und 83 in der Fassung des Bundesgesetzes BGBl.I Nr.96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(3) §61 Abs.4, die Überschrift des VII. Abschnittes, §68 Abs.1 und 2, die §§68a bis 68d, §68f Abs.1 und §80 in der Fassung des Bundesgesetzes BGBl.I Nr.81/2007 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40024998","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
