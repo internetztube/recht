@@ -974,7 +974,7 @@ Verständigung vom Verfahrensausgang
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40078771","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 98","id":"NOR40091871","since":"2007-11-14","amended_by":"BGBl. I Nr. 77/2007"} -->
 
 FÜNFTES HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
@@ -996,6 +996,7 @@ Inkrafttreten
 (13) § 4 Abs. 1 und § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2005 treten mit 1. Jänner 2006 in Kraft.
 (14) § 5d und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 treten mit dem 18. August 2006 in Kraft.
 (15) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 tritt am 1. Juli 2006 in Kraft.
+(15) § 5d Abs. 2 Z 2, § 5e und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2007 treten mit dem 15. Dezember 2007 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
