@@ -35,11 +35,11 @@ einzutragen.
 (3) Die in §46 des Familienlastenausgleichsgesetzes1967 genannten Gebietskörperschaften und Krankenanstalten haben im Lohnkonto einzutragen, ob sie für den Arbeitnehmer im Kalendermonat den Aufwand an Familienbeihilfe aus eigenen Mitteln zu tragen haben oder zu tragen hätten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40067431","since":"2005-08-24"} -->
+<!-- {"label":"§ 2","id":"NOR40092095","since":"2007-11-15","amended_by":"BGBl. II Nr. 316/2007"} -->
 
-§ 2. Folgende Bezüge, die nicht zum steuerpflichtigen Arbeitslohn gehören (§§ 3 und 26 EStG 1988), sind in das Lohnkonto aufzunehmen:
-- 1. Die steuerfreien Bezüge gemäß §§ 3 Abs. 1 Z 4 lit. a, 5 lit. a und c, 8, 9, 10, 11, 12, 15 lit. a, b und c, 16, soweit es sich um freiwillige Zuwendungen zur Beseitigung von Katastrophenschäden handelt, 22, 23, 24 und 30 EStG 1988 und
-- 2. die nicht steuerbaren Leistungen gemäß § 26 Z 4 EStG 1988, soweit es sich um Tagesgelder, Kilometergelder und pauschale Nächtigungsgelder handelt, sowie gemäß § 26 Z 6 und 7 lit. a EStG 1988.
+§2. Folgende Bezüge, die nicht zum steuerpflichtigen Arbeitslohn gehören (§§3 und 26 EStG1988), sind in das Lohnkonto aufzunehmen:
+- 1. Die steuerfreien Bezüge gemäß §§3 Abs.1 Z4 lit.a, 5 lit.a und c, 8, 9, 10, 11, 12, 15 lit.a, b und c, 16, soweit es sich um freiwillige Zuwendungen zur Beseitigung von Katastrophenschäden handelt, 22, 23, 24 und 30 EStG1988 und
+- 2. die steuerfreien Bezüge gemäß §3 Abs.1 Z16 lit.b EStG1988, die nicht steuerbaren Leistungen gemäß §26 Z4 EStG1988, soweit es sich um Tagesgelder, Kilometergelder und pauschale Nächtigungsgelder handelt, sowie gemäß §26 Z6 und 7 lit.a EStG1988.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40067433","since":"2005-08-24"} -->
