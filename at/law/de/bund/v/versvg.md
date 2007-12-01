@@ -1338,12 +1338,13 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Soweit der Versicherungsschutz nach den Grundsätzen der Schadensversicherung gewährt wird, sind neben dem Ersten Abschnitt die §§ 49 bis 60 und §§ 62 bis 68a entsprechend anzuwenden. Die Bestimmungen über die Gefahrerhöhung (§§ 23 bis 30) sind auf die Krankenversicherung nicht anzuwenden.
 
 ## § 178b
-<!-- {"label":"§ 178b","id":"NOR12037712","since":"1994-09-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 178b","id":"NOR40078524","since":"2007-12-01","amended_by":"BGBl. I Nr. 95/2006"} -->
 
 § 178b. (1) Bei der Krankheitskostenversicherung ist der Versicherer verpflichtet, die Aufwendungen für medizinisch notwendige Heilbehandlung wegen Krankheit oder Unfallfolgen und für sonstige vereinbarte Leistungen einschließlich medizinischer Betreuung und Behandlung bei Schwangerschaft und Entbindung im vereinbarten Umfang zu ersetzen.
 (2) Bei der Krankenhaustagegeldversicherung ist der Versicherer verpflichtet, bei medizinisch notwendiger stationärer Heilbehandlung das vereinbarte Krankenhaustagegeld zu leisten.
 (3) Bei der Krankengeldversicherung ist der Versicherer verpflichtet, den als Folge von Krankheit oder Unfall durch Arbeitsunfähigkeit verursachten Verdienstausfall durch das vereinbarte Krankengeld zu ersetzen.
 (4) In der Pflegekrankenversicherung ist der Versicherer verpflichtet, im Fall der Pflegebedürftigkeit die Aufwendungen, die für die Pflege der versicherten Person entstehen, im vereinbarten Umfang zu ersetzen (Pflegekostenversicherung) oder das vereinbarte Tagegeld zu leisten (Pflegetagegeldversicherung).
+(5) Die Kosten und Risiken der medizinischen Betreuung und Behandlung im Zusammenhang mit der Schwangerschaft, der Entbindung und der Mutterschaft dürfen in der Krankenversicherung nicht zu unterschiedlichen Prämien oder Leistungen zwischen Frauen und Männern führen.
 
 ## § 178c
 <!-- {"label":"§ 178c","id":"NOR12038777","since":"1996-09-01","amended_by":"BGBl. Nr. 447/1996"} -->
@@ -1424,9 +1425,9 @@ Bloß vom Älterwerden des Versicherten oder von der Verschlechterung seines Ges
 (6) Der Versicherer hat jeden Gruppenversicherten bei Eintritt in den Gruppenversicherungsvertrag nachweislich darauf hinzuweisen, unter welchen Voraussetzungen seine Versicherung endet und welche Folgen sich für die Höhe der Prämie bei der Fortsetzung als Einzelversicherung ergeben würden.
 
 ## § 178n
-<!-- {"label":"§ 178n","id":"NOR12037724","since":"1994-09-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 178n","id":"NOR40078525","since":"2007-12-01","amended_by":"BGBl. I Nr. 95/2006"} -->
 
-§ 178n. Auf eine Vereinbarung, die von § 178a Abs. 2 und 3 und von den §§ 178c bis 178m zum Nachteil des Versicherungsnehmers oder des Versicherten abweicht, kann sich der Versicherer nicht berufen.
+§ 178n. Auf eine Vereinbarung, die von § 178a Abs. 2 und 3, § 178b Abs. 5 und von den §§ 178c bis 178m zum Nachteil des Versicherungsnehmers oder des Versicherten abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12037725","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
