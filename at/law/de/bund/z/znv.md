@@ -1,0 +1,332 @@
+---
+title: "Zivilluftfahrt-Vorfall- und Notfall-Maßnahmen-Verordnung"
+short: "ZNV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 318/2007"
+source_id: "20005536"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Zivilluftfahrt-Vorfall- und Notfall-Maßnahmen-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40092134","since":"2007-12-01"} -->
+
+**I. Abschnitt**
+**ALLGEMEINES**
+**Geltungsbereich**
+§ 1. (1) Mit dieser Verordnung werden, unbeschadet anderer Vorschriften, jene Maßnahmen, die bei einem Vorfall, einem Flugnotfall oder einem Notfall in der Zivilluftfahrt zu treffen sind, geregelt.
+(2) Die für Zivilflugplätze geltenden Bestimmungen dieser Verordnung sind für Militärflugplätze insoweit anzuwenden, als der Bundesminister für Landesverteidigung die Benützung von Militärflugplätzen für Zwecke der Zivilluftfahrt bewilligt hat und im Rahmen dieser Bewilligung internationaler Luftverkehr mit den hiefür erforderlichen ständigen Einrichtungen betrieben wird (§ 62 Abs. 3 des Luftfahrtgesetzes, BGBl. Nr. 253/1957 in der jeweils geltenden Fassung). Diesfalls tritt an die Stelle des Zivilflugplatzhalters bzw. des Halters eines Flughafens der Inhaber der Bewilligung gemäß § 62 des Luftfahrtgesetzes und an die Stelle der für die Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Landesverteidigung.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40092135","since":"2007-12-01"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne dieser Verordnung gilt, soweit sich aus einzelnen Bestimmungen nichts anderes ergibt, als:
+- 1. Störung: eine Störung oder eine schwere Störung gemäß § 2 Abs. 6 und 7 des Unfalluntersuchungsgesetzes, BGBl. I Nr. 123/2005;
+- 2. Flugunfall: ein Unfall im Bereich der Luftfahrt gemäß § 2 Abs. 3 des Unfalluntersuchungsgesetzes;
+- 3. Vorfall: eine Störung oder ein Flugunfall;
+- 4. Flugnot: ein Ereignis, bei welchem ein Luftfahrzeug vermisst wird, einen Flugunfall erlitten hat oder auf andere Weise in Not geraten ist;
+- 5. Flugverkehrsdienststellen: jene Stellen der Austro Control GmbH, die den Flugverkehrskontrolldienst (ATC), den Fluginformationsdienst (FIS) sowie den Alarmdienst ausüben;
+- 6. Notfall: Ereignis innerhalb der Flugplatzgrenzen, welches zB durch Naturkatastrophen, Brände, Gefahrguttransporte udgl. hervorgerufen wird und die Sicherheit der Luftfahrt gefährden kann;
+- 7. Einsatzleiter: die zur Leitung von Such- und Rettungsmaßnahmen innerhalb der Flugplatzrettungsbereiche (§ 6 Abs. 1) von den Zivilflugplatzhaltern bestellte Personen;
+- 8. Notsender (ELT): Ein Gerät, welches nach einem Unfall automatisch oder manuell ausgelöst, charakteristische Signale auf den dafür vorgesehenen Frequenzen abstrahlt;
+- 9. Notsignal: Signale und Zeichen im Sinne des Anhanges A der Luftverkehrsregeln 1967 (LVR 1967), BGBl. Nr. 56/1967 in der jeweils geltenden Fassung;
+- 10. Einsatzübung:
+  - a) umfassende Einsatzübung: Übung, die zur Überprüfung des Einsatzplanes, aller Einrichtungen und des Zusammenwirkens aller Stellen, die Such- und/oder Rettungs- bzw. Notarztdienst durchzuführen bzw. an deren Durchführung mitzuwirken haben, dient; die ausführliche Analyse dieser umfassenden Einsatzübung unter Beiziehung aller an der Übung beteiligten Stellen ist Bestandteil dieser Übung;
+  - b) Teil-Einsatzübung: Übung, die zur Überprüfung der Behebung von Unzulänglichkeiten, die bei der Durchführung der umfassenden Einsatzübung aufgetreten sind, dient;
+- 11. Flugplatzbezugspunkt: der Flugplatzbezugspunkt im Sinne des § 1 der Zivilflugplatzverordnung (ZFV 1972), BGBl. Nr. 313/1972;
+- 12. Notlandungen: Notlandungen im Sinne des § 10 Abs. 1 lit. a des Luftfahrtgesetzes;
+- 13. verantwortlicher Pilot: verantwortlicher Pilot im Sinne des § 2 LVR 1967;
+- 14. Anhang 14: Anhang 14, Band 1, zum Abkommen über die Internationale Zivilluftfahrt (AIZ), BGBl. Nr. 97/1949 in der jeweils geltenden Fassung;
+- 15. ärztlicher Leiter: eine in Österreich zur selbständigen Ausübung des ärztlichen Berufes befugte Person, welche zusätzlich die Qualifikation eines Notarztes im Sinne des § 40 des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998 in der jeweils geltenden Fassung, aufzuweisen hat.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40092136","since":"2007-12-01"} -->
+
+**II. Abschnitt**
+**ZIVILLUFTFAHRT-SUCH- UND RETTUNGSDIENST**
+**Aufgaben des Such- und Rettungsdienstes**
+§ 3. (1) Der Such- und Rettungsdienst hat im österreichischen Hoheitsgebiet in Flugnot befindliche Zivilluftfahrzeuge zu suchen sowie die allfällig notwendige Rettung der Insassen und nach Möglichkeit auch die Bergung von Post und Fracht zu veranlassen. Auf Ersuchen der zuständigen Stellen benachbarter Staaten hat der Such- und Rettungsdienst bei den Such- und Rettungsaktionen der benachbarten Staaten mitzuwirken. Soweit nicht in § 6 etwas anderes bestimmt ist, verbleibt die Leitung und Durchführung der Rettungsmaßnahmen bei den gemäß den landesrechtlichen Vorschriften über den Katastrophenschutz bzw. über die Katastrophenhilfe und über das Hilfs- und Rettungswesen zuständigen Behörden und Stellen.
+(2) Bei Flugnotfällen österreichischer Militärluftfahrzeuge hat der Such- und Rettungsdienst die unaufschiebbaren Such- und Rettungsmaßnahmen bis zum Eintreffen des militärischen Such- und Rettungsdienstes zu veranlassen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40092137","since":"2007-12-01"} -->
+
+**Such- und Rettungszentrale**
+§ 4. Die Durchführung der allfälligen Suchmaßnahmen auf dem Luftweg (§ 18) sowie die zusammenfassende Lenkung aller Suchmaßnahmen und die allfällig notwendige Einleitung von Rettungsmaßnahmen (Alarmdienst) obliegen der Austro Control GmbH als Such- und Rettungszentrale. § 3 Abs. 1 letzter Satz bleibt unberührt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40092138","since":"2007-12-01"} -->
+
+**Mitwirkung an Such- und Rettungsmaßnahmen**
+§ 5. (1) Die Flugverkehrsdienststellen haben bei der Durchführung von Suchmaßnahmen mitzuwirken.
+(2) Bei der Durchführung der Suchmaßnahmen und bei der Durchführung von Rettungsmaßnahmen innerhalb des Flugplatzrettungsbereiches (§ 6) während der Betriebszeit eines Zivilflugplatzes sind, soweit es sich als notwendig erweist, vor allem
+- 1. die Sicherheitsbehörden um Hilfeleistung im Rahmen ihrer gesetzlichen Aufgaben zu ersuchen;
+- 2. das Bundesheer nach Maßgabe der Bestimmungen des Art. 79 Abs. 2 Z 2 des Bundes-Verfassungsgesetzes, BGBl. Nr. 1/1930 idF BGBl. I Nr. 121/2005, unmittelbar in Anspruch zu nehmen;
+- 3. Hilfs- und Rettungsorganisationen bzw. Notarztdienste, deren Zweck die Hilfeleistung bei Elementarereignissen oder sonstigen Unglücksfällen ist, heranzuziehen;
+- 4. alle Personen, die hiezu die Möglichkeit haben, insbesondere die Besatzung von in der Nähe befindlichen Luftfahrzeugen, um Aufrechterhaltung der Hörbereitschaft zwecks Nachrichtenübermittlungen von in Flugnot geratenen Luftfahrzeugen beziehungsweise von funktionsfähig gebliebenen Sprechfunkgeräten und erforderlichenfalls auch um Hilfeleistung zu ersuchen.
+(3) Die landesrechtlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe bleiben unberührt. Der Einsatzleiter (§ 2 Z 7) hat bei Auftreten eines Flugnotfalles innerhalb des Flugplatzrettungsbereiches oder eines Notfalles (§ 2 Z 6) gegebenenfalls die nach den jeweiligen landesgesetzlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden so schnell wie möglich zu informieren.
+(4) Für die Durchführung bzw. die Mitwirkung an der Durchführung der Rettungsmaßnahmen außerhalb des Flugplatzrettungsbereiches und außerhalb der Betriebszeit eines Zivilflugplatzes sind die landesrechtlichen Vorschriften maßgeblich.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40092139","since":"2007-12-01"} -->
+
+**Flugplatzrettungsbereich; Such- und Rettungsmaßnahmen der Zivilflugplatzhalter**
+§ 6. (1) Die für die Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde hat für jeden Zivilflugplatz einen Flugplatzrettungsbereich entsprechend den Erfordernissen der Sicherheit der Luftfahrt und des Flugplatzbetriebes unter Berücksichtigung der Geländebeschaffenheit innerhalb eines Umkreises von höchstens 8 km um den Flugplatzbezugspunkt mit Bescheid festzulegen. Vor Erlassung dieses Bescheides ist die Austro Control GmbH anzuhören.
+(2) Für die Leitung der Such- und Rettungsmaßnahmen innerhalb des Flugplatzrettungsbereiches ist vom Zivilflugplatzhalter eine verlässliche und fachlich qualifizierte Person als Einsatzleiter sowie eine entsprechende Anzahl von Stellvertretern zu bestellen. Diese Personen müssen vom Zivilflugplatzhalter bzw. dessen Beauftragten nachweislich über die besonderen Erfordernissen des Flugplatzbetriebes unterrichtet worden sein und mit diesen ausreichend vertraut sein. Bei Flugfeldern müssen diese Personen darüber hinaus im Umgang mit den gemäß § 7 Abs. 1 vorgeschriebenen Rettungs- und Feuerlöschgeräten sowie den sonstigen Hilfsmitteln vertraut sein. Der Einsatzleiter bzw. ein Stellvertreter müssen während der Betriebszeit des Zivilflugplatzes auf diesem jederzeit erreichbar sein.
+(3) Die Zivilflugplatzhalter sind während der Betriebszeiten im Falle eines Flugnotfalles innerhalb des Flugplatzrettungsbereiches oder eines Notfalles zur raschen und wirksamen Durchführung von Such- und/oder Rettungsmaßnahmen verpflichtet. Bei Vorliegen einer Katastrophe liegt die Durchführung der Rettungsmaßnahmen bis zum Eintreffen der nach den jeweiligen landesrechtlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden und Stellen zunächst beim Zivilflugplatzhalter. Danach obliegt die Durchführung der Rettungsmaßnahmen den nach den jeweiligen landesrechtlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden und Stellen, wobei der Einsatzleiter (Abs. 2) von diesen bezüglich der flugplatzspezifischen Gegebenheiten beizuziehen ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40092140","since":"2007-12-01"} -->
+
+**Bereitstellung und Einsatz von Geräten und Hilfsmitteln durch die Zivilflugplatzhalter**
+§ 7. (1) Die Zivilflugplatzhalter sind verpflichtet, während der Betriebszeit auf den Flugplätzen geeignete Rettungs- und Feuerlöschgeräte sowie sonstige Hilfsmittel (wie Sanitätsmaterial, Krankentragen, Decken und geeignete Nachrichtenmittel) im jeweils erforderlichen Ausmaß einsatzfähig bereitzuhalten und erforderlichenfalls einzusetzen.
+(2) Halter von Flughäfen sind außerdem verpflichtet, eine Flughafenfeuerwehr und eine Erste-Hilfe-Station einzurichten. Diese müssen über entsprechend geschultes Personal und über die geeignete Ausrüstung verfügen, insbesondere auch über geeignete Feuerlösch- und Rettungsfahrzeuge.
+(3) Halter von Flughäfen haben hinsichtlich der Flughafenfeuerwehr eine dokumentierte Darstellung der Aufbau- und Ablauforganisation einschließlich des Objektbrandschutzes in Form eines Feuerwehrbetriebshandbuches zu erstellen und jeweils auf dem letzten Stand zu halten. In diesem Feuerwehrbetriebshandbuch sind die Organisationsstruktur, die Verfahren und Ressourcen zur Verwirklichung der Aufgaben der Flughafenfeuerwehr und die Verantwortlichkeiten und Kompetenzen festzulegen. Es hat insbesondere zu enthalten:
+- 1. die relevanten Bestimmungen des Anhanges 14,
+- 2. Verfahren, welche sicherstellen, dass die gemäß Anhang 14 geforderte Reaktionszeit von drei Minuten (empfohlen zwei Minuten) eingehalten werden kann,
+- 3. den Namen des Feuerwehrkommandanten, seiner Stellvertreter sowie der übrigen Mitglieder,
+- 4. ein Ausbildungs- und Fortbildungsprogramm (entsprechend den diesbezüglichen Bestimmungen des Anhanges 14),
+- 5. den jeweils aktuellen Stand der Ausbildung der einzelnen Mitglieder,
+- 6. Angaben über die jeweilige Flughafenkategorie gemäß den entsprechenden Bestimmungen des Anhanges 14 sowie die entsprechend diesen Anforderungen vorhandenen Fahrzeuge, Löschmittel und Löschmittelreserven und
+- 7. ein Verzeichnis aller Feuerwehrfahrzeuge und der sonstigen Ausrüstung.
+(4) Das Verzeichnis gemäß Abs. 3 Z 6 ist der für die Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde zur Genehmigung vorzulegen. Die Genehmigung ist zu erteilen, wenn den Anforderungen des Anhanges 14 entsprochen wird. Die Genehmigung ist zu widerrufen, wenn die Anforderungen nicht mehr erfüllt werden.
+(5) Halter von Flughäfen haben hinsichtlich der Erste-Hilfe-Station im Einvernehmen mit dem ärztlichen Leiter eine dokumentierte Darstellung der Aufbau- und Ablauforganisation in Form eines Betriebshandbuches zu erstellen und jeweils auf dem letzten Stand zu halten. In diesem Betriebshandbuch sind die Organisationsstruktur, die Verfahren und Ressourcen zur Verwirklichung der Aufgaben der Erste-Hilfe-Station und die Verantwortlichkeiten und Kompetenzen festzulegen. Es hat insbesondere zu enthalten:
+- 1. den Namen des ärztlichen Leiters der Erste-Hilfe-Station und eventueller Stellvertreter sowie des sonstigen Personals,
+- 2. ein Ausbildungs- und Fortbildungsprogramm sowie den jeweils aktuellen Stand der Ausbildung des Personals,
+- 3. ein Verzeichnis der Hilfsmittel gemäß Abs. 1 sowie der Ausrüstung der jeweiligen Erste-Hilfe-Station und der Rettungsfahrzeuge und
+- 4. Regelungen hinsichtlich der Rufbereitschaft des ärztlichen Leiters und, sofern dieser während der Betriebszeiten nicht permanent anwesend ist, seiner Stellvertreter während der Betriebszeiten.
+(6) Die für die Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde kann den Zivilflugplatzhaltern erforderlichenfalls zur Wahrung der Sicherheit der Luftfahrt geeignete zusätzliche Maßnahmen mit Bescheid vorschreiben.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40092141","since":"2007-12-01"} -->
+
+**Notausrüstungsverzeichnisse der Zivilluftfahrzeughalter**
+§ 8. (1) Halter von Zivilluftfahrzeugen österreichischer Staatszugehörigkeit haben über die an Bord ihrer Luftfahrzeuge befindliche Notausrüstung ein Verzeichnis zu führen. In diesem Verzeichnis ist auch zu vermerken, an welcher Stelle des Luftfahrzeuges gegebenenfalls ein Notsender eingebaut ist.
+(2) Befindet sich ein Zivilluftfahrzeug in Flugnot, so hat dessen Halter der Austro Control GmbH auf Anforderung dieses Verzeichnis unverzüglich bekannt zu geben.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40092142","since":"2007-12-01"} -->
+
+**Meldeplan der Such- und Rettungszentrale**
+§ 9. (1) Die Austro Control GmbH hat zur Sicherstellung einer raschen und wirksamen Hilfeleistung bei Flugnotfällen in Zusammenarbeit mit den Sicherheitsbehörden, dem Bundesheer, den nach den landesgesetzlichen Bestimmungen über den Katastrophenschutz bzw. die Katastrophenhilfe zuständigen Behörden und den für die Durchführung von Such- und Rettungsmaßnahmen in Betracht kommenden Hilfs- und Rettungsorganisationen einen Meldeplan zu erstellen.
+(2) Der Meldeplan hat jedenfalls zu enthalten:
+- 1. die Anschrift, die Fernsprech- und Telefaxnummern, die E-Mail-Adressen, die Adressen des festen Flugfernmeldenetzes (AFTN) sowie die Funkfrequenz der Such- und Rettungszentrale,
+- 2. die Anschrift, die Fernsprech- und Telefaxnummern, gegebenenfalls die E-Mail-Adressen, die AFTN sowie allfälligen Funkfrequenzen der Dienststellen, Personen und Hilfs- und Rettungsorganisationen, die für die Durchführung von Such- und Rettungsmaßnahmen in Betracht kommen, und der nach den landesgesetzlichen Bestimmungen über den Katastrophenschutz bzw. die Katastrophenhilfe zuständigen Behörden,
+- 3. die Fernsprech- und Telefaxnummern, gegebenenfalls die E-Mail-Adressen, die AFTN sowie Funkfrequenzen der benachbarten ausländischen Such- und Rettungszentralen und
+- 4. entsprechende Karten des Bundesgebietes, in welchen die Zivilflugplätze, die kontrollierten Lufträume, die Luftraumbeschränkungsgebiete und die Ausnahmebereiche eingezeichnet sind.
+(3) Die Änderungen der im Abs. 2 Z 1 bis 3 angeführten Angaben des Meldeplanes sind der Austro Control GmbH und den am Such- und Rettungsdienst mitwirkenden Stellen (§ 5) unverzüglich bekannt zu geben.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40092143","since":"2007-12-01"} -->
+
+**Einsatzpläne der Zivilflugplatzhalter**
+§ 10. (1) Zur Sicherstellung eines raschen und wirksamen Einsatzes während der Betriebszeiten des Zivilflugplatzes bei Flugnotfällen innerhalb des Flugplatzrettungsbereiches sowie Notfällen sind von den Zivilflugplatzhaltern Einsatzpläne zu erstellen.
+(2) Die Einsatzpläne haben zu enthalten:
+- 1. die für die Auslösung von Rettungs- und Feuerlöschmaßnahmen vorgesehenen Alarmzeichen (zum Beispiel Sirenengeheul, Glockenzeichen oder Feuerwerkskörper);
+- 2. den Namen des Zivilflugplatzhalters, des Einsatzleiters und gegebenenfalls des ärztlichen Leiters sowie deren Stellvertreter;
+- 3. die Fernsprechnummer der in Z 2 genannten Personen;
+- 4. die Fernsprech- und Telefaxnummern sowie Anschriften der nächsten Polizeidienststelle, der nach den landesgesetzlichen Bestimmungen über den Katastrophenschutz bzw. die Katastrophenhilfe zuständigen Behörden, der nächstgelegenen Feuerwehr- und Rettungsstellen, Krankenanstalten und niedergelassenen Ärzte;
+- 5. die Anschrift, die Fernsprech- und Telefaxnummern, die E-Mail-Adressen, die Adressen des festen Flugfernmeldenetzes (AFTN) sowie die Funkfrequenz der Such- und Rettungszentrale;
+- 6. die Abgrenzung der Aufgaben der nach dem Einsatzplan Mitwirkenden;
+- 7. soweit es unter Bedachtnahme auf den Betriebsumfang des Zivilflugplatzes und die örtlichen Verhältnisse erforderlich erscheint, eine in Planquadrate unterteilte Karte des Flugplatzrettungsbereiches (Maßstab 1 : 25 000 oder 1 : 50 000), in welcher die vorhandenen Wasserentnahmestellen sowie alle Zufahrtswege und natürlichen Bodenerhebungen besonders gekennzeichnet sein müssen;
+- 8. Anzahl, Art und Weise und Umfang der Einsatzübungen gemäß § 11.
+(3) Der Zivilflugplatzhalter hat den Einsatzplan der zur Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde zur Genehmigung vorzulegen. Diese Genehmigung ist zu erteilen, wenn auf Grund des Einsatzplanes unter Bedachtnahme auf den Betriebsumfang des betreffenden Zivilflugplatzes und die örtlichen Verhältnisse ein rascher und wirksamer Einsatz gewährleistet erscheint. Vor der Genehmigung des Einsatzplanes sind die Austro Control GmbH, die örtlichen Sicherheitsbehörden, die örtlich zuständige Landesregierung und der Landeskatastrophendienst zu hören. Die Genehmigung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die Sicherheit der Luftfahrt erforderlich ist. Die Genehmigung ist zu widerrufen, wenn eine der Genehmigungsvoraussetzungen nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen worden ist. Änderungen des Einsatzplanes sind nur dann zur Genehmigung vorzulegen, wenn dadurch der Ablauf des Einsatzes berührt wird.
+(4) Der Einsatzplan ist vom Zivilflugplatzhalter immer am letzten Stand zu halten und an einer allgemein zugänglichen, auffallenden Stelle am Zivilflugplatz aufzulegen. Der genehmigte Einsatzplan und jede Änderung des Einsatzplanes sind der Austro Control GmbH sowie allen für die Durchführung von Such- und Rettungsmaßnahmen im Flugplatzrettungsbereich in Betracht kommenden Stellen und den nach den jeweiligen landesgesetzlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden unverzüglich zu übermitteln und von diesen zu beachten. Nicht genehmigungspflichtige Änderungen des Einsatzplanes sind außerdem der zur Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde vom Zivilflugplatzhalter unverzüglich bekannt zu geben.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40092144","since":"2007-12-01"} -->
+
+**Einsatzübungen**
+§ 11. (1) Alle Stellen, die gemäß den Bestimmungen dieser Verordnung einen Such- oder/und Rettungs- bzw. Notarztdienst durchzuführen haben bzw. an der Durchführung mitzuwirken haben (§ 5), müssen zur Sicherstellung eines raschen und wirksamen Einsatzes die im Interesse eines wirksamen Such- und Rettungsdienstes erforderlich erscheinenden Einsatzübungen durchführen. Zivilflugplatzhalter haben jedenfalls längstens alle zwei Jahre eine umfassende Einsatzübung und im Zeitraum zwischen zwei umfassenden Einsatzübungen eine Teil-Einsatzübung durchzuführen, wobei innerhalb von drei Monaten nach einer erfolgten Einsatzübung der für die Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde und der Austro Control GmbH darüber ein schriftlicher Bericht vorzulegen ist.
+(2) Für die Durchführung der Einsatzübungen innerhalb des Flugplatzrettungsbereiches von Flughäfen sind die diesbezüglichen Bestimmungen des Anhanges 14 anzuwenden.
+(3) Ist seit der letzten umfassenden Einsatzübung ein Notfall bzw. innerhalb des Flugplatzrettungsbereiches ein Flugnotfall eingetreten, welche umfassende Such- und Rettungsmaßnahmen erforderlich gemacht haben, kann die Frist gemäß Abs. 1 zur Durchführung der nächsten umfassenden Einsatzübung vom Zivilflugplatzhalter um zwei Jahre verlängert werden, sofern auf Grund der durchgeführten Such- und Rettungsmaßnahmen dem Zweck einer Einsatzübung entsprechende Erkenntnisse erlangt werden konnten. Der Zivilflugplatzhalter hat die für die Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde und die Austro Control GmbH unter Darlegung der Gründe über diese Fristverlängerung zu benachrichtigen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40092145","since":"2007-12-01"} -->
+
+**Alarmdienst und Alarmmeldung**
+§ 12. (1) Erlangen die Flugverkehrsdienststellen davon Kenntnis, dass sich ein Luftfahrzeug in Flugnot befindet, haben diese unter Bedachtnahme auf die im § 14 bezeichneten Alarmstufen die Such- und Rettungszentrale der Austro Control GmbH zu alarmieren.
+(2) Ist innerhalb eines Flugplatzrettungsbereiches ein Luftfahrzeug in Flugnot geraten oder ein Flugnotfall zu erwarten, haben die im Abs. 1 bezeichneten Stellen während der Betriebszeit des Flugplatzes zunächst unverzüglich den Einsatzleiter des betreffenden Flugplatzes und sodann die Such- und Rettungszentrale der Austro Control GmbH zu alarmieren.
+(3) Unbeschadet der Verpflichtungen gemäß Abs. 1 und 2 haben die im Abs. 1 bezeichneten Stellen mit Hilfe aller ihnen zur Verfügung stehenden Mittel zu versuchen, mit dem in Flugnot befindlichen Luftfahrzeug Verbindung aufzunehmen und aufrechtzuerhalten.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40092146","since":"2007-12-01"} -->
+
+**Inhalt der Alarmmeldung**
+§ 13. Die Alarmmeldung (§ 12) hat möglichst folgende Angaben zu enthalten:
+- 1. die Bezeichnung der Alarmstufe (§ 14),
+- 2. die alarmierende Stelle,
+- 3. die Art des Flugnotfalles,
+- 4. Herstellerbezeichnung und Kennzeichen des in Flugnot befindlichen Luftfahrzeuges sowie sonstige wesentliche Angaben aus dem geltenden Flugplan (wie insbesondere die Anzahl der Personen an Bord, die Zeit, für die der Betriebsstoffvorrat des Luftfahrzeuges ausreicht),
+- 5. wann, wo und gegebenenfalls auf welcher Funkfrequenz die letzte Meldung von dem Luftfahrzeug eingelangt ist,
+- 6. die letzte Standortmeldung des Luftfahrzeuges,
+- 7. die Farbe und die besonderen Merkmale des Luftfahrzeuges,
+- 8. welche Maßnahmen von der meldenden Stelle bereits getroffen wurden,
+- 9. allfällige sonstige für Such- und Rettungsmaßnahmen wesentliche Angaben und Hinweise (wie zum Beispiel über an Bord befindliche gefährliche Güter und dergleichen).
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40092147","since":"2007-12-01"} -->
+
+**Alarmstufen**
+§ 14. (1) Die Alarmstufe 1 (Ungewissheitsstufe) ist gegeben, wenn über die Sicherheit eines Luftfahrzeuges und seiner Insassen Zweifel bestehen, insbesondere wenn
+- 1. über ein Luftfahrzeug 30 Minuten nach einer fälligen Meldung oder 30 Minuten nach dem ersten erfolglosen Versuch zur Wiederaufnahme der Funkverbindung keine Nachricht vorliegt, oder
+- 2. ein Luftfahrzeug innerhalb von 30 Minuten nach der aus der in einem Flugplan angegebenen voraussichtlichen Gesamtflugdauer errechneten Ankunftszeit nicht angekommen ist.
+(2) Die Alarmstufe 2 (Bereitschaftsstufe) ist gegeben, wenn Besorgnis über die Sicherheit eines Luftfahrzeuges und seiner Insassen besteht, insbesondere wenn
+- 1. Nachforschungen der Flugsicherungsstellen über ein gemäß Abs. 1 überfälliges Luftfahrzeug erfolglos verlaufen sind, oder
+- 2. ein Luftfahrzeug nach Erhalt bzw. Übermittlung bzw. Bestätigung der Landefreigabe fünf Minuten nach der voraussichtlichen Landezeit nicht gelandet ist und keine Funkverbindung mehr hergestellt werden konnte, oder
+- 3. bekannt wird, dass die Betriebssicherheit eines im Flug befindlichen Luftfahrzeuges zwar beeinträchtigt, aber eine Notlandung nicht wahrscheinlich ist.
+(3) Die Alarmstufe 3 (Notstufe) ist gegeben, wenn weitgehende Gewissheit darüber besteht, dass einem Luftfahrzeug und seinen Insassen schwere und unmittelbare Gefahr droht und sofortige Hilfe benötigt wird, insbesondere wenn
+- 1. eingehende Nachforschungen der Flugsicherungsstellen über ein gemäß Abs. 1 oder 2 überfälliges Luftfahrzeug erfolglos verlaufen sind, oder
+- 2. anzunehmen ist, dass der Betriebsstoffvorrat eines Luftfahrzeuges aufgebraucht ist oder nicht ausreicht, um es in Sicherheit zu bringen, oder
+- 3. bekannt wird, dass die Betriebssicherheit eines im Fluge befindlichen Luftfahrzeuges so beeinträchtigt ist, dass eine Notlandung wahrscheinlich ist, oder
+- 4. bekannt wird oder mit Sicherheit anzunehmen ist, dass ein Luftfahrzeug im Begriff ist, eine Notlandung durchzuführen, oder bereits durchgeführt hat.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40092148","since":"2007-12-01"} -->
+
+**Flugnotmeldungen**
+§ 15. (1) Verantwortliche Piloten, Zivilluftfahrzeughalter, Zivilflugplatzhalter, die Flugsicherungsstellen und die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, der Such- und Rettungszentrale der Austro Control GmbH unverzüglich (fernmündlich, fernschriftlich, per Telefax, per Funk oder in jeder anderen technisch möglichen Weise) alle Wahrnehmungen zu melden, die zur Annahme berechtigen, dass sich ein Luftfahrzeug in Flugnot befindet.
+(2) Flugnotmeldungen haben insbesondere zu enthalten:
+- 1. das Stichwort „Flugnot“,
+- 2. die Angaben, wann und wo das in Flugnot befindliche Luftfahrzeug gesichtet wurde oder die Angaben, wann und wo es sich zu dem Zeitpunkt befunden hat, in dem die letzte Nachricht von ihm eingelangt ist,
+- 3. die Bezeichnung der Art des Flugnotfalles und
+- 4. sonstige wichtige Umstände, welche die Auffindung des Luftfahrzeuges erleichtern können (zum Beispiel Angaben über Herstellerbezeichnung und Kennzeichen des Luftfahrzeuges, über Flugrichtung und Flughöhe).
+(3) Nimmt der verantwortliche Pilot eines Luftfahrzeuges ein Notsignal, ein Such- und Rettungssignal oder eine Notmeldung eines anderen Luftfahrzeuges auf, so hat er den Empfang zu bestätigen, gegebenenfalls den Standort dieses Luftfahrzeuges aufzuzeichnen und die Austro Control GmbH im Wege der in Betracht kommenden Flugverkehrsdienststelle hiervon unverzüglich in Kenntnis zu setzen, sofern er nicht auch die Bestätigung des Empfanges durch eine Flugverkehrsdienststelle aufgenommen hat.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40092149","since":"2007-12-01"} -->
+
+**Vorbereitung von Such- und Rettungsmaßnahmen**
+§ 16. (1) Werden Such- und Rettungsmaßnahmen außerhalb eines Flugplatzrettungsbereiches oder außerhalb der Betriebszeit eines Zivilflugplatzes erforderlich, so hat die Such- und Rettungszentrale der Austro Control GmbH
+- 1. alle hierfür wesentlichen Angaben über das betreffende Luftfahrzeug, insbesondere über Herstellerbezeichnung, Insassen und Flugplatz einzuholen, soweit diese Angaben nicht aus den Meldungen (§§ 13 und 15) ersichtlich sind,
+- 2. den Flugweg des in Flugnot befindlichen Luftfahrzeuges festzustellen und
+- 3. das Suchgebiet abzugrenzen.
+(2) Außerdem hat die Such- und Rettungszentrale der Austro Control GmbH
+- 1. wenn die Alarmstufe 1 (Ungewissheitsstufe) gegeben ist, mit den Flugverkehrsdienststellen und anderen in Betracht kommenden Stellen Verbindung aufzunehmen und aufrechtzuerhalten, um eine rasche Auswertung der einlangenden Meldungen sicherzustellen;
+- 2. wenn die Alarmstufe 2 (Bereitschaftsstufe) gegeben ist, hiervon die für eine allfällige Such- und Rettungsaktion in Betracht kommenden Stellen (§ 5) zu benachrichtigen;
+- 3. wenn die Alarmstufe 3 (Notstufe) gegeben ist, hiervon unverzüglich die für die Such- und Rettungsaktion in Betracht kommenden Stellen (§ 5) in Kenntnis zu setzen und die Durchführung der notwendigen Maßnahmen zu veranlassen. § 3 Abs. 1 letzter Satz bleibt unberührt.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40092150","since":"2007-12-01"} -->
+
+**Verständigungen**
+§ 17. (1) Die Such- und Rettungszentrale der Austro Control GmbH hat, wenn die Alarmstufe 3 (Notstufe) gegeben ist, unbeschadet der Verpflichtung nach § 16 Abs. 2 Z 3 unverzüglich
+- 1. den Halter und allenfalls den gewerbsmäßigen Betreiber des in Flugnot geratenen Zivilluftfahrzeuges sowie bei ausländischen Luftfahrzeugen die zuständige Luftfahrtbehörde des Registerstaates,
+- 2. die benachbarten ausländischen Such- und Rettungszentralen, wenn dies geboten erscheint, sowie
+- 3. die Unfalluntersuchungsstelle des Bundes und zwar unter Darstellung des Sachverhaltes und aller für eine allfällige Flugunfalluntersuchung sonst zweckdienlichen Umstände, von dem Flugnotfall zu verständigen.
+(2) Außerdem hat die Austro Control GmbH bei Flugnotfällen österreichischer Militärluftfahrzeuge das Bundesministerium für Landesverteidigung und bei Flugnotfällen ausländischer Staatsluftfahrzeuge (Art. 3 lit. b AIZ) die Bundesministerien für Inneres, für Landesverteidigung und für auswärtige Angelegenheiten in Kenntnis zu setzen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40092151","since":"2007-12-01"} -->
+
+**Einsatz von Such- und Rettungsluftfahrzeugen**
+§ 18. Soweit Such- und Rettungsmaßnahmen für ein in Flugnot befindliches Zivilluftfahrzeug auf dem Luftweg möglich sind und dadurch besonders rasche und zweckdienliche Hilfe gewährleistet erscheint, hat die Such- und Rettungszentrale der Austro Control GmbH ohne weiteren Aufschub Suchluftfahrzeuge einzusetzen oder deren Einsatz zu veranlassen und die zur Durchführung von Rettungsmaßnahmen zuständigen und betroffenen Stellen über den Sucheinsatz und/oder die Möglichkeit des Einsatzes von Rettungsluftfahrzeugen zu informieren. Eingesetzte Suchluftfahrzeuge haben eine betriebsbereite Einrichtung zur elektronischen Suche nach Notsendern an Bord mitzuführen, wenn dies für den Sucheinsatz notwendig ist.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40092152","since":"2007-12-01"} -->
+
+**Einsatz von Such- und Rettungsmannschaften**
+§ 19. Die Such- und Rettungszentrale der Austro Control GmbH hat den Einsatz von Suchmannschaften zur Auffindung von in Flugnot befindlichen Zivilluftfahrzeugen sowie von Rettungsmannschaften zur Rettung der Überlebenden und Bergung von Post und Fracht zu veranlassen, wenn dies geboten erscheint, insbesondere wenn Hilfe auf dem Luftweg (zum Beispiel wegen Schlechtwetters) nicht möglich ist. Hierbei ist das Suchgebiet möglichst genau abzugrenzen. § 3 Abs. 1 letzter Satz bleibt unberührt.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40092153","since":"2007-12-01"} -->
+
+**Meldungen über den Verlauf von Such- und Rettungsmaßnahmen**
+§ 20. (1) Alle an Such- und Rettungsmaßnahmen mitwirkenden Stellen haben der Such- und Rettungszentrale der Austro Control GmbH sowie bei Such- und Rettungsmaßnahmen in Flugplatzrettungsbereichen die Einsatzleiter über den Stand der jeweiligen Such- und Rettungsmaßnahmen fernmündlich, fernschriftlich, per Telefax, per Funk oder in jeder anderen technisch möglichen Weise zu informieren.
+(2) Die Such- und Rettungszentrale der Austro Control GmbH und die Einsatzleiter haben alle am Such- und Rettungsdienst mitwirkenden und um Hilfeleistung ersuchten Stellen zu verständigen, wenn ihre Hilfeleistung nicht mehr erforderlich ist.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40092154","since":"2007-12-01"} -->
+
+**Sicherstellung von Beweismitteln**
+§ 21. (1) Die Austro Control GmbH, die Einsatzleiter und die eingesetzten Such- und Rettungsmannschaften haben darauf Bedacht zu nehmen, dass keine Veränderungen vorgenommen werden, welche die gesetzlich vorgesehenen Untersuchungen erschweren könnten. Von den Rettungsarbeiten abgesehen dürfen an der Unfallstelle Veränderungen nur vorgenommen werden, soweit dies aus Sicherheitsgründen erforderlich ist.
+(2) Andere Veränderungen dürfen erst vorgenommen werden, wenn die für die gesetzlichen Untersuchungen zuständigen Stellen diese für zulässig erklärt haben (Freigabe des Bruches).
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40092155","since":"2007-12-01"} -->
+
+**Such- und Rettungssignale**
+§ 22. (1) Wenn eine Funkverbindung nicht möglich ist, sind bei Flugnotfällen für die Verständigung zwischen Luftfahrzeuginsassen und Personen am Boden optische Zeichen nach den im Anhang dieser Verordnung kundgemachten Schlüsseln zu verwenden.
+(2) Piloten, die ein Zeichen am Boden erkannt und verstanden haben, haben dies durch Signale nach Punkt 3 des Anhanges dieser Verordnung zu bestätigen.
+(3) Die Bestimmungen des Abs. 1 und 2 schließen nicht aus, dass jedes andere zur Verständigung zweckdienliche Mittel verwendet werden darf.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40092156","since":"2007-12-01"} -->
+
+**III. Abschnitt**
+**Schluss- und Übergangsbestimmungen**
+**Kosten**
+§ 23. Ob und inwieweit für die Kosten von Such- und Rettungsmaßnahmen Ersatz zu leisten ist, richtet sich nach den Bestimmungen des Sozialversicherungs- und Zivilrechts.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40092157","since":"2007-12-01"} -->
+
+**Übergangsbestimmungen**
+§ 24. (1) Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende Bescheide gemäß der Zivilluftfahrt- Such- und Rettungsdienstverordnung 1999 (ZSRV 1999), BGBl. II Nr. 376, gelten als auf Grund dieser Verordnung erlassen.
+(2) Die Halter von Flughäfen haben bis längstens 31. März 2008 die Betriebshandbücher gemäß § 7 Abs. 3 und 5 zu erstellen und die gemäß § 7 Abs. 4 erforderliche Genehmigung zu beantragen. Diese Betriebshandbücher und die gemäß § 7 Abs. 4 erteilte Genehmigung ersetzen die hinsichtlich der Flughafenfeuerwehr und Sanitätsstelle erteilten Genehmigungen gemäß der ZSRV 1999.
+(3) Die Zivilflugplatzhalter haben die Einsatzpläne bis längstens 31. März 2008 an die Anforderungen gemäß § 10 Abs. 2 anzupassen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40092158","since":"2007-12-01"} -->
+
+**In- und Außerkrafttreten**
+§ 25. (1) Diese Verordnung tritt mit 1. Dezember 2007 in Kraft.
+(2) Mit Inkrafttreten dieser Verordnung tritt die Zivilluftfahrt-Such- und Rettungsdienstverordnung 1999 (ZSRV 1999), BGBl. II Nr. 376, mit Ausnahme des § 27 Abs. 2, außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40092159","since":"2007-12-01"} -->
+
+**Anhang**
+| Such- und Rettungssignale |
+| 1. | Signale mit Bodenfahrzeugen und für Bodenfahrzeuge |
+| 1.1 | Die folgenden, aufeinander folgend mit einem Luftfahrzeug ausgeführten Flugmanöver bedeuten, dass mit diesem Luftfahrzeug ein Bodenfahrzeug zu einem in Not befindlichen Luftfahrzeug oder Bodenfahrzeug geleitet werden soll: |
+| a) | mindestens einmaliges Umkreisen des Bodenfahrzeuges; |
+| b) | nahes Kreuzen des geplanten Fahrweges des Bodenfahrzeuges in geringer Höhe und |
+| 1. | wechselseitiges Betätigen der Querruder oder allenfalls |
+| 2. | Gasgeben und Motordrosseln beziehungsweise |
+| 3. | wechselndes Propellerverstellen; |
+| c) | Steuern in die Richtung, in welche das Bodenfahrzeug geleitet werden soll. |
+| Wiederholungen solcher Flugmanöver haben dieselbe Bedeutung. |
+| 1.1.1 | Folgende Antworten können mit Bodenfahrzeugen auf Signale gemäß 1.1 gegeben werden: |
+| - | um anzuzeigen, dass empfangene Signale verstanden wurden: |
+| 1. | Hissen des Signalwimpels „Verstanden“ (vertikale rote und weiße Streifen); |
+| 2. | wiederholtes Blinken des Buchstaben „T“ des Morsealphabetes (—) mit einer Signallampe; |
+| 3. | Kursänderung, um dem Luftfahrzeug zu folgen; |
+| - | um anzuzeigen, dass den Signalen nicht entsprochen werden kann: |
+| 1. | Hissen der internationalen Flagge „N“ (ein blau und weiß kariertes Quadrat); |
+| 2. | wiederholtes Blinken des Buchstaben „N“ des Morsealphabetes (— .). |
+| 1.2 | Die folgenden, mit einem Luftfahrzeug ausgeführten Flugmanöver bedeuten, dass die Hilfe des Bodenfahrzeuges, dem das Signal gegeben wird, nicht länger benötigt wird: |
+| – | nahes Kreuzen des Fahrweges des Bodenfahrzeuges hinter diesem Fahrzeug in geringer Höhe und |
+| 1. | wechselseitiges Betätigen der Querruder oder allenfalls |
+| 2. | Gasgeben und Motordrosseln beziehungsweise |
+| 3. | wechselndes Propellerverstellen. |
+| 2. | Boden-Luft-Sicht-Signalschlüssel |
+| 2.1 | Boden-Luft-Sicht-Signalschlüssel für die Verwendung durch Überlebende |
+| Nummer | Meldung | Zeichen |
+| 1 | Brauchen Hilfe | /Dokumente/Bundesnormen/NOR40092159/image001.png |
+| 2 | Brauchen ärztliche Hilfe | /Dokumente/Bundesnormen/NOR40092159/image002.png |
+| 3 | Nein oder negativ | /Dokumente/Bundesnormen/NOR40092159/image003.png |
+| 4 | Ja oder positiv | /Dokumente/Bundesnormen/NOR40092159/image004.png |
+| 5 | Begeben uns in diese Richtung | /Dokumente/Bundesnormen/NOR40092159/image005.png |
+| 2.2 | Boden-Luft-Sicht-Signalschlüssel für die Verwendung durch Rettungseinheiten |
+| Nummer | Meldung | Zeichen |
+| 1 | Einsatz beendet | /Dokumente/Bundesnormen/NOR40092159/image006.png |
+| 2 | Wir haben alle Personen gefunden | /Dokumente/Bundesnormen/NOR40092159/image007.png |
+| 3 | Wir haben nur einige Personen gefunden | /Dokumente/Bundesnormen/NOR40092159/image008.png |
+| 4 | Wir können nicht weiter, kehren zurück | /Dokumente/Bundesnormen/NOR40092159/image009.png |
+| 5 | Wir, haben uns in zwei Gruppen geteilt, die sich in die angegebenen Richtungen begeben | /Dokumente/Bundesnormen/NOR40092159/image010.png |
+| 6 | Information erhalten, dass sich das Luftfahrzeug in dieser Richtung befindet | /Dokumente/Bundesnormen/NOR40092159/image011.png |
+| 7 | Nichts gefunden, werden weitersuchen | /Dokumente/Bundesnormen/NOR40092159/image012.png |
+| 2.3 | Die Zeichen können auf jede geeignete Weise dargestellt werden, so zum Beispiel mit Hilfe von Textilien, Holzstücken, Steinen und dergleichen. Sie sollen mindestens 2,50 m groß sein, sich gut vom Untergrund abheben und so auffallend wie möglich dargestellt werden. |
+| 3. | Luft-Boden-Signale |
+| 3.1 | Die folgenden, mit einem Luftfahrzeug ausgeführten Signale bedeuten, dass die Bodensignale verstanden worden sind |
+| a) | Bei Tageslicht |
+| – | wechselseitiges Betätigen der Querruder; |
+| b) | bei Dunkelheit |
+| – | Ein- und Ausschalten der Landescheinwerfer oder (wenn nicht vorhanden) Ein- und Ausschalten der Positionslichter. |
+| 3.2 | Das Unterlassen der vorstehenden Signale zeigt an, dass das Bodensignal nicht verstanden wird |
