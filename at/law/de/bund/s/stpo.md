@@ -4240,12 +4240,12 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (9) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40077316","since":"2006-05-09"} -->
+<!-- {"label":"Art. 6","id":"NOR40093926","since":"2007-12-05"} -->
 
 **Artikel VI**
 **Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 56/2006, zu § 9, BGBl. Nr. 631/1975)**
-Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**(Anm.: aus BGBl. I Nr. 93/2007, zu BGBl. Nr. 631/1975)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40050447","since":"2004-03-02"} -->
