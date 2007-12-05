@@ -1664,16 +1664,17 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 § 124a. Die Universitätsberechtigungsverordnung – UBVO 1998, BGBl. II Nr. 44, ist sinngemäß auch für Reifezeugnisse anzuwenden, die nicht in Österreich ausgestellt wurden.
 
 ## § 124b
-<!-- {"label":"§ 124b","id":"NOR40078135","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 124b","id":"NOR40092456","since":"2007-12-05","amended_by":"BGBl. I Nr. 87/2007"} -->
 
 **Ergänzende Bestimmungen für die Zulassung zu den vom deutschen**
 **Numerus Clausus betroffenen Studien**
-§ 124b. (1) Im Zeitraum Wintersemester 2005/2006 bis einschließlich Wintersemester 2007/2008 kann das Rektorat in den Bakkalaureats-, Magister-, Diplom- und Doktoratsstudien, die von den deutschen bundesweiten Numerus-Clausus-Studien Biologie, Medizin, Pharmazie, Psychologie, Tiermedizin, Zahnmedizin und dem bisherigen deutschen NC-Studium Betriebswirtschaft sowie Kommunikationswissenschaften und Publizistik betroffen sind, den Zugang entweder durch ein Aufnahmeverfahren vor der Zulassung oder durch die Auswahl der Studierenden bis längstens zwei Semester nach der Zulassung beschränken. Vor dieser Festlegung ist dem Senat Gelegenheit zu einer Stellungnahme zu geben, die innerhalb einer Frist von zwei Wochen erstattet werden muss. Die Festlegung samt allfälliger Stellungnahme des Senats hat das Rektorat dem Universitätsrat zur Genehmigung vorzulegen. Entscheidet der Universitätsrat nicht innerhalb von zwei Wochen ab Vorlage, gilt die Festlegung als genehmigt.
+§ 124b. (1) Das Rektorat kann in den Bachelor-, Master-, Diplom- und Doktoratsstudien, die von den deutschen bundesweiten Numerus-Clausus-Studien Medizin, Psychologie, Tiermedizin, Zahnmedizin und dem bisherigen deutschen NC-Studium Betriebswirtschaft sowie Kommunikationswissenschaften und Publizistik betroffen sind, den Zugang entweder durch ein Aufnahmeverfahren vor der Zulassung oder durch die Auswahl der Studierenden bis längstens zwei Semester nach der Zulassung beschränken. Vor dieser Festlegung ist dem Senat Gelegenheit zu einer Stellungnahme zu geben, die innerhalb einer Frist von zwei Wochen erstattet werden muss. Die Festlegung samt allfälliger Stellungnahme des Senats hat das Rektorat dem Universitätsrat zur Genehmigung vorzulegen. Entscheidet der Universitätsrat nicht innerhalb von zwei Wochen ab Vorlage, gilt die Festlegung als genehmigt.
 (2) Bei der Festsetzung der Zahl der Studierenden ist sicher zu stellen, dass in den jeweiligen Studien mindestens gleich vielen Studierenden wie bisher das Studium möglich ist.
 (3) Sofern in den Auswahlverfahren Prüfungen vorgesehen sind, gelten für die Wiederholungen die Bestimmungen dieses Bundesgesetzes. Die Wiederholung positiv beurteilter Prüfungen ist zulässig. Prüfungstermine sind grundsätzlich einmal im Semester anzubieten. § 54 Abs. 8 ist nicht anzuwenden.
 (4) § 124b gilt für alle Studierenden unabhängig von der Staatsangehörigkeit, die ab dem 7. Juli 2005 zum Studium zugelassen werden. Studierende, die vor dem 7. Juli 2005 zu dem betreffenden Studium zugelassen wurden, bleiben von § 124b unberührt, sofern ein Aufnahmeverfahren vor der Zulassung zum Studium vorgesehen ist.
 (5) Um einer schwerwiegenden Störung der Homogenität des Bildungssystems zu begegnen, ist die Bundesministerin oder der Bundesminister berechtigt, durch Verordnung jene Studien gemäß Abs. 1 festzulegen, bei denen ein erhöhter Zustrom von Inhaberinnen und Inhabern nicht in Österreich ausgestellter Reifezeugnisse gegeben ist. Eine schwerwiegende Homogenitätsstörung liegt vor, wenn der erhöhte Zustrom das Recht auf Bildung und den Zugang zur Hochschulbildung der Inhaberinnen und Inhaber in Österreich ausgestellter Reifezeugnisse stark beschränkt. In den Studien Human- und Zahnmedizin ist dies insbesondere der Fall, wenn die öffentliche Gesundheit einschließlich der Wahrung einer ausgewogenen, allen zugänglichen und auf hohem Niveau stehenden ärztlichen Versorgung der Bevölkerung beeinträchtigt ist. Unbeschadet der Aufnahmeverfahren gemäß Abs. 1 sind zum Schutz der Homogenität des Bildungssystems in den in der Verordnung genannten Studien 95 vH der jeweiligen Gesamtstudienplätze für Studienanfängerinnen und Studienanfänger den EU-Bürgerinnen und EU-Bürgern und ihnen im Hinblick auf den Studienzugang gleichgestellte Personen vorbehalten. 75 vH der jeweiligen Gesamtstudienplätze für Studienanfängerinnen und Studienanfänger stehen den Inhaberinnen und Inhabern in Österreich ausgestellter Reifezeugnisse zur Verfügung.
-(6) Die Bundesministerin oder der Bundesminister hat die Auswirkungen des § 124b in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Jänner 2007 über das Ergebnis der Evaluierung einen Bericht vorzulegen. Die Auswirkungen des § 124b im Falle der Aufnahmeverfahren vor der Zulassung sowie im Falle des Abs. 5 sind überdies gesondert zu dokumentieren.
+(6) Die Bundesministerin oder der Bundesminister hat die Auswirkungen des § 124b in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im März 2009 über das Ergebnis einen Bericht vorzulegen. Die Auswirkungen des § 124b im Falle der Aufnahmeverfahren vor der Zulassung sowie im Falle des Abs. 5 sind überdies gesondert zu dokumentieren.
+(7) Die Bundesministerin oder der Bundesminister kann durch Verordnung weitere Studien im Sinne des Abs. 1 festlegen, wenn durch die erhöhte Nachfrage ausländischer Staatsangehöriger die Studienbedingungen in diesen Studien unvertretbar sind.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40034019","since":"2002-10-01"} -->
@@ -1863,7 +1864,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40078136","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 143","id":"NOR40092457","since":"2007-12-05","amended_by":"BGBl. I Nr. 87/2007"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -1876,7 +1877,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (8) § 112 tritt mit 1. Oktober 2013 außer Kraft.
 (9) Die Bestimmungen des Universitäts-Studiengesetzes (UniStG) mit Ausnahme der Verfassungsbestimmungen treten mit Ablauf des 31. Dezember 2003 außer Kraft.
 (10) Das Inhaltsverzeichnis, § 13 Abs. 1 bis 3 und Abs. 8 bis 10, § 13a, § 31 Abs. 4, § 32 Abs. 1 erster Satz und Abs. 2, § 94 Abs. 1 und 3, § 122 Abs. 2 Z 5, 9, 10 und 11, § 135 Abs. 3 sowie § 141 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2004 treten mit 1. Oktober 2004 in Kraft.
-(11) § 124b tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
+(11) § 124b tritt mit Ablauf des 31. Jänner 2010 außer Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
