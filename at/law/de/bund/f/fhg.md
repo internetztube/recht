@@ -50,7 +50,7 @@ language_status: "official"
 Doppeldiplom-Programme sind Studien, die auf Grund von Vereinbarungen zwischen einem oder mehreren österreichischen Erhaltern von Fachhochschul-Studiengängen und einer oder mehreren ausländischen anerkannten postsekundären Bildungseinrichtungen gemeinsam durchgeführt werden, wobei in diesen Vereinbarungen festgelegt sein muss, welche Leistungen die betreffenden Studierenden an den beteiligten Einrichtungen zu erbringen haben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40076147","since":"2006-03-31","amended_by":"BGBl. I Nr. 43/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40092461","since":"2007-12-05","amended_by":"BGBl. I Nr. 89/2007"} -->
 
 **Studierende**
 § 4. (1) Fachhochschul-Studiengänge sind bei Erfüllung der fachlichen Voraussetzungen, ohne Unterschied der Geburt, des Geschlechts, der Rasse, des Standes, der Klasse und des Bekenntnisses allgemein zugänglich.
@@ -66,6 +66,23 @@ Doppeldiplom-Programme sind Studien, die auf Grund von Vereinbarungen zwischen e
 (6) Studienanfänger mit einschlägiger beruflicher Qualifikation haben die vorgeschriebenen Zusatzprüfungen entweder vor Aufnahme des Studiums abzulegen oder bis zu einem bestimmten Zeitpunkt des Studiums, jedenfalls vor Eintritt in das zweite Studienjahr, nachzuweisen. Im Falle eines Teilzeitstudiums kann eine angemessene Verlängerung dieser Frist vorgesehen werden. Die Zusatzprüfungen und die dafür erforderlichen Qualifikationen können an Einrichtungen der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt sind, an staatlich organisierten Lehrgängen, an privaten Werkmeisterschulen mit Öffentlichkeitsrecht, oder an Einrichtungen, die Fachhochschul-Studiengänge durchführen, abgelegt bzw. erworben werden.
 (7) Ist im Akkreditierungsbescheid für einen Studiengang die Beherrschung der deutschen Sprache gefordert, so hat der Studierende den entsprechenden Nachweis zu erbringen.
 (8) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen hat die zuständige Bundesministerin oder der zuständige Bundesminister durch Verordnung festzulegen, in welcher Form der Anhang zum Diplom (“Diploma Supplement”) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, auszustellen ist.
+(9) Studierende an Fachhochschul-Studiengängen und Teilnehmerinnen und Teilnehmer an Lehrgängen zur Weiterbildung gehören der Österreichischen Hochschülerinnen- und Hochschülerschaft gemäß Hochschülerinnen- und Hochschülerschaftsgesetz 1998 – HSG 1998, BGBl. I Nr. 22/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 12/2007, an.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40092462","since":"2007-12-05","amended_by":"BGBl. I Nr. 89/2007"} -->
+
+**Studierendenvertretung an den Einrichtungen zur Durchführung**
+**von Fachhochschul-Studiengängen**
+§ 4a. (1) Erhalter von Fachhochschul-Studiengängen sind Bildungseinrichtungen im Sinne des § 1 Abs. 1 HSG 1998, die §§ 4, 4a Abs. 1 und 11 Abs. 1 HSG 1998 sind sinngemäß auf diese Erhalter anzuwenden. § 20b Abs. 2 und Abs. 3 HSG 1998 sind sinngemäß anzuwenden. Es ist eine Vorsitzendenkonferenz der Fachhochschul-Studienvertretungen einzurichten, dabei ist § 7a HSG 1998 sinngemäß anzuwenden.
+(2) Bei den Erhaltern sind folgende Vertretungseinrichtungen einzurichten:
+- 1. die Fachhochschul-Studienvertretung,
+- 2. die Studiengangsvertretungen und
+- 3. die Jahrgangsvertretungen.
+(3) Die Fachhochschul-Studienvertretung hat eine Satzung zu erlassen. In dieser können weitere Vertretungseinrichtungen (zB Referate, Standortvertretung, Gruppenvertretung) eingerichtet werden. Mitglieder der Fachhochschul-Studienvertretung sind alle Vorsitzenden der Studiengangsvertretungen. Bei weniger als fünf Studiengängen sind zusätzlich alle Vorsitzenden der Jahrgangsvertretungen Mitglieder der Fachhochschul-Studienvertretung. Die §§ 7 Abs. 1 Z 4, 13 Abs. 2 und 3, 14 Z 1, Z 5 und Z 8, 26 und 30 Abs. 3 HSG 1998 gelten für die Fachhochschul-Studienvertretung.
+§ 17 Abs. 1 HSG 1998 ist auf Studiengangsvertretungen sinngemäß anzuwenden.
+§§ 21 und 22 HSG 1998 sind sinngemäß anzuwenden. Die lehrveranstaltungsbezogene Anwesenheitsvorgabe gilt für Studierendenvertreterinnen und Studierendenvertreter nicht.
+(4) Es gelten die Wahlgrundsätze gemäß § 34 Abs. 1 HSG 1998. Bei Jahrgangs- oder Studiengangsvertretungen sind alle Studierenden des Wirkungsbereichs aktiv und passiv wahlberechtigt. §§ 20a Abs. 4 und 7 und 45a HSG 1998 gelten sinngemäß. Für die Durchführung der Wahlen ist der Erhalter beziehungsweise eine von ihm bestimmte Person zuständig. Die Wahlen der Jahrgangs- und Studiengangsvertretungen finden jährlich in den letzten beiden Monaten des Studienjahres statt. Studierende des ersten Studienjahres wählen innerhalb des ersten Monats ihre Jahrgangsvertretung. Die Anzahl der Jahrgangs- und Studiengangsvertreterinnen und Studiengangsvertreter sind in der Satzung festzulegen. Die Jahrgangs- und Studiengangsvertretung wählt aus ihrer Mitte die Vorsitzende oder den Vorsitzenden. Die Fachhochschul-Studienvertretung wählt innerhalb eines Monats nach der Wahl der Studiengangsvertretungen eine Vorsitzende oder einen Vorsitzenden mit vier Stellvertreterinnen oder Stellvertretern. Passiv wahlberechtigt sind alle Studierenden des jeweiligen Erhalters.
+(5) Die Fachhochschul-Studienvertretungen von Erhaltern mit weniger als 1000 Studierenden gehören der Wahlgemeinschaft gemäß § 35a Abs. 4 HSG 1998 an. Die Fachhochschul-Studienvertretungen von Erhaltern mit mindestens 1000 Studierenden haben eine Studierendenvertreterin oder einen Studierendenvertreter sowie eine Ersatzperson in die Bundesvertretung der Studierenden gemäß § 7 Abs. 1 HSG 1998 zu wählen. § 35a Abs. 3 HSG 1998 gilt sinngemäß.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40076148","since":"2006-03-31","amended_by":"BGBl. I Nr. 43/2006"} -->
@@ -78,6 +95,18 @@ Doppeldiplom-Programme sind Studien, die auf Grund von Vereinbarungen zwischen e
 (3a) Die jeweils in Betracht kommenden Doktoratsstudien und die erforderlichen ergänzenden Lehrveranstaltungen und Prüfungen werden vom Fachhochschulrat im Einvernehmen mit dem zuständigen Organ der jeweiligen Universität durch Verordnung festgelegt. Wird eine solche Verordnung nicht innerhalb von drei Monaten nach der Akkreditierung des betreffenden Studienganges erlassen, hat die zuständige Bundesministerin oder der zuständige Bundesminister eine entsprechende Verordnung zu erlassen. Die ergänzenden Lehrveranstaltungen und Prüfungen haben sich an den fachspezifischen Anforderungen der Dissertation zu orientieren.
 (4) Über einen Antrag auf Nostrifizierung eines an einer ausländischen Fachhochschule erworbenen Grades entscheidet der Fachhochschulrat. Wird der Antrag aber an eine Einrichtung gestellt, der die Bezeichnung “Fachhochschule” verliehen ist und die den entsprechenden Studiengang durchführt, so entscheidet das Fachhochschulkollegium. Das Fachhochschulkollegium oder der Fachhochschulrat haben zu prüfen, ob das ausländische Studium des Antragstellers hinsichtlich der Anforderungen, des Gesamtumfanges sowie der Studieninhalte so aufgebaut ist, daß es mit dem im Antrag genannten inländischen Fachhochschul-Studiengang als gleichwertig anzusehen ist. Sofern die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, hat der Antragsteller das Recht, diese vom Fachhochschulkollegium oder vom Fachhochschulrat bekanntgegebenen Lehrveranstaltungen und Prüfungen zu absolvieren.
 (5) Die Antragstellung auf Nostrifizierung eines an einer ausländischen Fachhochschule erworbenen akademischen Grades setzt den Nachweis voraus, dass die Nostrifizierung zwingend für die Berufsausübung oder für die Fortsetzung der Ausbildung der Antragstellerin oder des Antragstellers in Österreich erforderlich ist.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40092463","since":"2007-12-05","amended_by":"BGBl. I Nr. 89/2007"} -->
+
+**Lehr- und Forschungspersonal**
+§ 5a. (1) Das Lehr- und Forschungspersonal an Fachhochschulen und an Fachhochschul-Studiengängen besteht aus hauptberuflich und aus nebenberuflich tätigen Personen.
+(2) Nebenberuflich tätige Personen sind Personen, die
+- 1. ausschließlich in der Lehre tätig sind und
+- 2. nicht mehr als sechs Semesterwochenstunden lehren und
+- 3. nachweislich einer anderen voll sozialversicherungspflichtigen Erwerbstätigkeit nachgehen.
+(3) Nebenberufliches Lehrpersonal gemäß Abs. 2 kann sich von anderen geeigneten Personen vertreten lassen.
+(4) § 98 ArbVG (personelles Informationsrecht) gilt auch für die Gruppe der nebenberuflich tätigen Personen, selbst wenn ein freies Dienstverhältnis oder eine selbständige Tätigkeit vorliegt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40046581","since":"2004-02-01"} -->
@@ -216,7 +245,7 @@ Doppeldiplom-Programme sind Studien, die auf Grund von Vereinbarungen zwischen e
 (5) Eine Verleihung gemäß Abs. 1 ist zu widerrufen, wenn eine der im Abs. 2 genannten Voraussetzungen nicht mehr vorliegt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40046590","since":"2004-02-01","amended_by":"BGBl. I Nr. 110/2003"} -->
+<!-- {"label":"§ 16","id":"NOR40092464","since":"2007-12-05"} -->
 
 **Fachhochschulkollegium**
 § 16. (1) Zur Durchführung und Organisation des Lehr- und Prüfungsbetriebes ist an jeder Fachhochschule ein Fachhochschulkollegium einzurichten. Dieses hat mindestens zweimal jährlich zusammenzutreten.
@@ -235,7 +264,7 @@ Doppeldiplom-Programme sind Studien, die auf Grund von Vereinbarungen zwischen e
 - 1. die Zulassung zu Prüfungen, Zuteilung von Prüfern, Festsetzung von Prüfungsterminen;
 - 2. die Anrechnung und Anerkennung von Studien und Prüfungen im Einzelfall;
 - 3. die Aberkennung von Prüfungen;
-- 4. die Erteilung von Anweisungen an Mitglieder des Lehr- und Forschungspersonals zu Art und Umfang der Ausübung ihrer Lehrverpflichtung, soweit dies zur ordnungsgemäßen Aufrechterhaltung des Studienbetriebes nach Maßgabe der Studienpläne erforderlich ist;
+- 4. sofern es hauptberuflich tätige Personen sind, die Erteilung von Anweisungen an Mitglieder des Lehr- und Forschungspersonals zu Art und Umfang der Ausübung ihrer Lehrverpflichtung, soweit dies zur ordnungsgemäßen Aufrechterhaltung des Studienbetriebes nach Maßgabe der Studienpläne erforderlich ist;
 - 5. die Erteilung von Lehraufträgen auf Grund von Vorschlägen oder nach Anhörung des Fachhochschulkollegiums;
 - 6. die Vertretung des Fachhochschulkollegiums nach außen sowie die Vollziehung der Beschlüsse des Fachhochschulkollegiums.
 (5) Gegen Entscheidungen des Fachhochschulkollegiums gemäß Abs. 3 Z 9 und gegen Entscheidungen des Leiters des Fachhochschulkollegiums gemäß Abs. 4 Z 1, 2 und 3 haben die Antragsteller das Recht einer Beschwerde an den Fachhochschulrat; dieser hat über diese Beschwerde mit Bescheid zu entscheiden.
