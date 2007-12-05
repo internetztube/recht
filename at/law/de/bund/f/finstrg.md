@@ -2252,7 +2252,7 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40088811","since":"2007-07-10","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40093050","since":"2007-12-05","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2265,6 +2265,7 @@ ARTIKEL III.
 (1h) Die §§ 68 und 99 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 treten mit 1. Jänner 2006 in Kraft. § 28 Abs. 1 in der vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 geltenden Fassung ist auf vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 begangene Finanzvergehen weiter anzuwenden.
 (1i) Die §§ 58 Abs. 1 lit. a, b und 65 Abs. 1 lit. b sowie 146 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. März 2007 in Kraft. § 58 Abs. 1 lit. g in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 tritt mit Ablauf des 28. Februar 2007 außer Kraft.
 (1j) Die §§ 5 Abs. 3, 6, 24 Abs. 1, 31 Abs. 3 und 4, 32 Abs. 3, 53 Abs. 1 und 4, 54, 57, 77 Abs. 1, 78 Abs. 3, 82 Abs. 2, 83 Abs. 2, 84, 85 Abs. 2, 87 Abs. 7, 89 Abs. 4, 114 Abs. 3, 124 Abs. 2, 195 Abs. 1, 196, 196a, 199 Abs. 2, 200, 201, 202, 202a, 205, 206 Abs. 1, 207 Abs. 1, 207a, 209, 212, 220, 221 Abs. 1 und 2, 233 und 251 Abs. 1 sowie die Überschriften vor den §§ 25, 196a, 199, 200, 200a, 201, 202, 202a, 205, 206, 208, 209, 210 und 220 und die Überschrift des Dritten Unterabschnittes jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2007 treten mit 1. Jänner 2008 in Kraft. Die §§ 6 Abs. 2, 25 Abs. 3, 54 Abs. 3, 197, 198, 203, 204 und 214 Abs. 3 sowie die Überschriften vor den §§ 197 und 203 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
+(1k) § 232 sowie die Überschriften vor den §§ 220, 231 und 246 treten mit 1. Jänner 2008 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (4) (Verfassungsbestimmung). Soweit die Regelung der Abs. 1 und 3 den § 429 Abs. 1 der Abgabenordnung vom 22. Mai 1931, Deutsches RGBl. I S. 161 (in Österreich eingeführt durch die Verordnung vom 14. April 1938, Deutsches RGBl. I S. 389), in der Fassung des Bundesgesetzes vom 17. Dezember 1956, BGBl. Nr. 248, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geändert wird, betrifft, gilt sie als Verfassungsbestimmung.
