@@ -24,12 +24,12 @@ language_status: "official"
 - 4. Jugendstrafsache: ein Strafverfahren wegen einer Jugendstraftat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12034427","since":"1989-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40093103","since":"2007-12-05","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **ZWEITER ABSCHNITT**
 **Familien- und jugendwohlfahrtsrechtliche Verfügungen**
 **Allgemeines**
-§ 2. (1) Wird einem Unmündigen oder Jugendlichen eine mit Strafe bedrohte Handlung angelastet und ist aus diesem Anlaß eine Gefährdung seiner persönlichen Entwicklung zu besorgen, so ist zu prüfen, ob familienrechtliche oder jugendwohlfahrtsrechtliche Verfügungen erforderlich sind.
+§ 2. (1) (Anm.: aufgehoben durch BGBl. I Nr. 93/2007)
 (2) Ob Verfügungen nach Abs. 1 zu treffen sind, entscheidet das Vormundschafts- oder Pflegschaftsgericht, während eines gegen einen Jugendlichen anhängigen Strafverfahrens jedoch das Strafgericht.
 
 ## § 3
@@ -313,9 +313,9 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (2) Im Fall eines außergerichtlichen Tatausgleichs ist von einem Pauschalkostenbeitrag nach § 388 StPO abzusehen, wenn die Zahlung dieses Beitrags das Fortkommen des Jugendlichen erschweren würde.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40016962","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
+<!-- {"label":"§ 46","id":"NOR40093039","since":"2007-12-05","amended_by":"BGBl. I Nr. 93/2007"} -->
 
-§ 46. (1) Ist einem Rechtsbrecher die Weisung erteilt worden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder einer medizinischen Behandlung zu unterziehen (§ 51 Abs. 3 StGB) und hat weder er selbst noch ein anderer für ihn Anspruch auf entsprechende Leistungen aus einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers, so hat die Kosten der Behandlung der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkäme, wenn der Rechtsbrecher in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-, Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat er nicht zu erbringen. Die Entscheidung über die Übernahme der Kosten steht dem für die Erteilung der Weisung zuständigen Gericht zu.
+§ 46. (1) Ist einem Rechtsbrecher die Weisung erteilt worden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder einer medizinischen Behandlung zu unterziehen (§ 51 Abs. 3 StGB) und hat weder er selbst noch ein anderer für ihn Anspruch auf entsprechende Leistungen aus einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlichrechtlichen Dienstgebers, so hat die Kosten der Behandlung der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkäme, wenn der Rechtsbrecher in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat er nicht zu erbringen. Der Bund hat die Kosten der Behandlung auch dann zu übernehmen, wenn sich ein Beschuldigter ausdrücklich bereit erklärt hat, während der Probezeit bestimmte Pflichten zu erfüllen, die als Weisungen (§ 51 StGB) erteilt werden könnten (§ 203 Abs. 2 StPO). Die Entscheidung über die Übernahme der Kosten steht dem Gericht zu, das die Weisung erteilt hat, oder das für die Erteilung der Weisung zuständig wäre.
 (2) Der Bundesminister für Justiz kann mit gemeinnützigen therapeutischen Einrichtungen oder Vereinigungen über die Höhe der nach Abs. 1 vom Bund zu übernehmenden Kosten Verträge nach bürgerlichem Recht abschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig. Der Bundesminister für Justiz kann die Grundsätze der Pauschalierung mit Verordnung festlegen. Dabei ist insbesondere das Betreuungsangebot der Einrichtung oder Vereinigung zu berücksichtigen.
 
 ## § 46a
@@ -472,8 +472,16 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (3) Für Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG in der Fassung des Art. I Z 9 dieses Bundesgesetzes), die vor dem 1. Juli 2001 anhängig geworden sind, bleibt das bisher zuständige Gericht auch nach dem 30. Juni 2001 weiterhin zuständig. Dies gilt auch für Verfahrenshandlungen, Entscheidungen und Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren vorzunehmen sind oder vorgenommen werden, nicht aber für den Fall der Erneuerung des Strafverfahrens (§§ 292, 359, 362, 363a StPO). § 28 JGG ist in diesen Strafsachen nicht anzuwenden.
 (4) Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können organisatorische und personelle Maßnahmen im Zusammenhang mit den sich aus Art. I Z 9 (§ 46a Abs. 1 JGG) und Art. III Z 1 und 2 (§§ 26 Abs. 7 und 32 Abs. 6 des Gerichtsorganisationsgesetzes) ergebenden Änderungen der Zuständigkeit und der Geschäftsverteilung getroffen werden.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40093045","since":"2007-12-05"} -->
+
+**Artikel VI**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 93/2007, zu den §§ 4, 5, 6, 7, 8, 27, 29, 32, 33, 34, 35, 36, 37, 38, 39, 40, 43, 44, 45, 46, 48, 49 und 50, BGBl. Nr. 599/1988)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR40059163","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"Art. 8","id":"NOR40093043","since":"2007-12-05","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Artikel VIII**
 **Inkrafttreten**
@@ -482,17 +490,19 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (3) Mit Ablauf des 31. Dezember 1988 tritt mit den sich aus dem Art. IX ergebenden Einschränkungen das Bundesgesetz vom 26. Oktober 1961, BGBl. Nr. 278, über die Behandlung junger Rechtsbrecher (Jugendgerichtsgesetz 1961 - JGG 1961) in seiner geltenden Fassung außer Kraft. Mit diesem Zeitpunkt tritt auch, soweit diese Rechtsvorschrift noch als Bundesgesetz in Geltung steht, die Verordnung vom 27. Feber 1855, RGBl. Nr. 39, außer Kraft.
 (4) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 (4a) Die §§ 32 Abs. 2 und 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. März 2005 in Kraft.
+(4b) Die §§ 2 Abs. 2, 3, 4 Abs. 2, 5 Z 7, 6 bis 8, 27, 29, 32 bis 40, 43, 44, 45 Abs. 2, 48, 49 Abs. 2 und 50 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2007, treten mit 1. Jänner 2008 in Kraft.
 (5) Die am 31. Dezember 2004 beim Bezirksgericht Linz-Land anhängigen Straf-, Pflegschafts- und Jugendschutzsachen (§§ 24 Abs. 3 und 25 JGG) sind von den jeweils örtlich zuständigen Bezirksgerichten weiterzuführen.
 (6) Soweit durch Abs. 5 keine Änderung in der Person des Richters eintritt, sind Verhandlungen nicht neu durchzuführen.
 (7) Abs. 5 ist auch anzuwenden, wenn nach der rechtskräftigen Beendigung von Verfahren, die beim Bezirksgericht Linz-Land anhängig waren, Verfahrenshandlungen, Entscheidungen oder Verfügungen - etwa auch in Folge eines Antrags auf Wiederaufnahme des Verfahrens - vorzunehmen sind oder vorgenommen werden.
 (8) Schriftsätze, die in den in Abs. 5 erwähnten Straf- und Pflegschaftssachen an das Bezirksgericht Linz-Land gerichtet werden, gelten als beim nunmehr zuständigen Gericht angebracht.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12034485","since":"1989-01-01"} -->
+<!-- {"label":"Art. 9","id":"NOR40093044","since":"2007-12-05"} -->
 
 **Artikel IX**
 **Übergangs- und Schlußbestimmungen**
 (1) Der dritte und vierte Abschnitt dieses Bundesgesetzes, die durch den Art. II geänderten Bestimmungen des Strafgesetzbuches und die durch Art. V Z 1 bis 4 geänderten Bestimmungen des Finanzstrafgesetzes sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil oder Erkenntnis in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils oder Erkenntnisses infolge Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(1a) § 516 StPO ist sinngemäß anzuwenden.
 (2) Die nachträgliche Straffestsetzung zu einer bedingten Verurteilung richtet sich nach den §§ 15 und 16 dieses Bundesgesetzes.
 (3) Soweit in einem Strafverfahren vor Inkrafttreten dieses Bundesgesetzes vormundschafts- oder pflegschaftsbehördliche oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden, gelten für die Erhebung eines Rechtsmittels und das Verfahren hierüber die bisherigen Bestimmungen.
 (4) Änderungen der sachlichen Zuständigkeit und der Zusammensetzung der Gerichte durch dieses Bundesgesetz haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens aufgehoben wird.
