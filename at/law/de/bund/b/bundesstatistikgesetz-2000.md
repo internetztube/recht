@@ -520,13 +520,13 @@ ersetzt.
 § 43. Der Jahresabschluß und der Lagebericht der Bundesanstalt sind unter sinngemäßer Anwendung der §§ 189 bis 243 des Handelsgesetzbuches zu erstellen und durch einen Abschlußprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 leg. cit. zu prüfen. Der festgestellte Jahresabschluß ist beim Firmenbuch einzureichen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12067276","since":"2000-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40092598","since":"2007-12-05","amended_by":"BGBl. I Nr. 92/2007"} -->
 
-Errichtung des Statistikrates
+**Errichtung des Statistikrates**
 § 44. (1) Die Bundesanstalt hat einen Statistikrat.
-(2) Der Statistikrat besteht aus 15 Mitgliedern, die wie folgt bestellt werden:
+(2) Der Statistikrat besteht aus 16 Mitgliedern, die wie folgt bestellt werden:
 - 1. vier Mitglieder werden vom Bundeskanzler bestellt,
-- 2. je ein Mitglied wird vom Bundesminister für Finanzen, vom Bundesminister für wirtschaftliche Angelegenheiten, vom Bundesminister für Arbeit, Gesundheit und Soziales und vom Bundesminister für Land- und Forstwirtschaft entsandt,
+- 2. je ein Mitglied wird von der Bundesministerin/vom Bundesminister für Finanzen, von der Bundesministerin/vom Bundesminister für Wirtschaft und Arbeit, von der Bundesministerin/vom Bundesminister für Gesundheit, Familie und Jugend, von der Bundesministerin/vom Bundesminister für Soziales und Konsumentenschutz und von der Bundesministerin/vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft entsandt,
 - 3. je ein Mitglied wird von der Oesterreichischen Nationalbank, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Bundeskammer für Arbeiter und Angestellte, des Österreichischen Gemeindebundes, des Österreichischen Städtebundes und von der Landeshauptmännerkonferenz entsandt.
 (3) Die Mitglieder müssen die für die Wahrnehmung der Aufgaben des Statistikrates erforderliche Fachkunde besitzen. Die Mitglieder des Statistikrates werden auf die Funktionsdauer von fünf Jahren bestellt (entsandt). Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Statistikrates. Scheidet ein Mitglied vorzeitig aus, ist der Statistikrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Statistikrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Statistikrat zusammentritt.
 (4) Die Mitglieder des Statistikrates können vor Ablauf der Funktionsperiode vom bestellenden oder entsendenden Organ von ihrer Funktion abberufen werden, wenn
@@ -842,19 +842,15 @@ Errichtung des Statistikrates
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40042669","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 73","id":"NOR40092599","since":"2007-12-05","amended_by":"BGBl. I Nr. 92/2007"} -->
 
-Inkrafttreten, Übergangsbestimmungen
-§ 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
-(2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesstatistikgesetz 1965, BGBl. Nr. 91, außer Kraft.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
-(4) Die Verordnung über die Statistische Zentralkommission und Fachbeiräte, BGBl. Nr. 31/1966, gilt als Verordnung gemäß § 65 Abs. 2 weiter. Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes berufenen Mitglieder und Ersatzmitglieder der Statistischen Zentralkommission und die Mitglieder der Fachbeiräte gelten nach diesem Bundesgesetz bestellt.
-(5) § 23 Abs. 2 lit. c des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, findet auf den zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes tätigen Zentralausschuß beim Bundeskanzleramt keine Anwendung.
-(6) Die Vorkehrungen für die Möglichkeit der Auskunftspflicht auf elektronischem Wege gemäß § 28 und die Veröffentlichung über das Internet gemäß § 30 Abs. 1 haben bis 31. Dezember 2001 abgeschlossen zu sein.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
-(8) Investitionsmehrkosten der Bundesanstalt, die durch die Anwendbarkeit des ArbeitnehmerInnenschutzgesetzes verursacht sind, sowie die durch die Konsumerhebung und durch die Großzählung 2001 der Bundesanstalt zusätzlich erwachsenden Kosten werden der Bundesanstalt nach Bedarf durch den Bund gesondert ersetzt, soweit sie nicht bereits beim Kostenersatz gemäß § 32 berücksichtigt wurden.
-(9) § 32 Abs. 5 und Abs. 6 Z 3 sowie § 66 Abs. 1 in der Fassung BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
-(9) § 5 Abs. 2, § 8 Abs. 2, § 32 Abs. 3 bis 5, 7 und 8, § 73 Abs. 3, 7 und 9, § 74 Z 9 sowie die Anlage II in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2003 in Kraft. Mit 31. März 2004 tritt das Bundesgesetz über den Beirat für die Statistik des Außenhandels beim Österreichischen Statistischen Zentralamt, BGBl. Nr. 11/1947, außer Kraft. Die zum 31. März 2004 dem Beirat für die Statistik des Außenhandels angehörenden Mitglieder werden zu Mitgliedern der Wirtschaftskurie.
+**Inkrafttreten, Übergangsbestimmungen**
+§73. (1) Dieses Bundesgesetz tritt mit 1.Jänner 2000 in Kraft.
+(2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesstatistikgesetz1965, BGBl. Nr.91, außer Kraft.
+(3) Die Verordnung über die Statistische Zentralkommission und Fachbeiräte, BGBl. Nr.31/1966, gilt als Verordnung gemäß §65 Abs.2 weiter. Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes berufenen Mitglieder und Ersatzmitglieder der Statistischen Zentralkommission und die Mitglieder der Fachbeiräte gelten nach diesem Bundesgesetz bestellt.
+(4) §32 Abs.5 und Abs.6 Z3 sowie §66 Abs.1 in der Fassung BGBl.I Nr.136/2001 treten mit 1.Jänner 2002 in Kraft.
+(5) §5 Abs.2, §8 Abs.2, §32 Abs.3 bis 5, 7 und 8, §73 Abs.3, 7 und 9, §74 Z9 sowie die Anlage II in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 treten mit 1.Jänner 2003 in Kraft. Mit 31.März 2004 tritt das Bundesgesetz über den Beirat für die Statistik des Außenhandels beim Österreichischen Statistischen Zentralamt, BGBl. Nr.11/1947, außer Kraft. Die zum 31.März 2004 dem Beirat für die Statistik des Außenhandels angehörenden Mitglieder werden zu Mitgliedern der Wirtschaftskurie.
+(6) Die Funktion des gemäß §44 Abs.2 Z2 in der Fassung BGBl.I Nr.92/2007 erstmals von der Bundesministerin/vom Bundesminister für Gesundheit, Familie und Jugend in den Statistikrat zu entsendende Mitglied ist abweichend von §44 Abs.3 bis zum Ende der laufenden Funktionsperiode des Statistikrates befristet.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40042670","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
