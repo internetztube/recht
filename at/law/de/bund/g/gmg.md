@@ -13,18 +13,18 @@ language_status: "official"
 # Gebrauchsmustergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12037449","since":"1994-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40092059","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 **I. ALLGEMEINE BESTIMMUNGEN**
 **Gegenstand**
-§1. (1) Als Gebrauchsmuster werden auf Antrag Erfindungen geschützt, die neu sind (§3), auf einem erfinderischen Schritt beruhen und gewerblich anwendbar sind.
-(2) Als Erfindung im Sinne des Abs.1 wird auch die Programmlogik angesehen, die Programmen für Datenverarbeitungsanlagen zugrunde liegt.
-(3) Als Erfindungen im Sinne des Abs.1 werden insbesondere nicht angesehen:
+§ 1. (1) Als Gebrauchsmuster werden auf Antrag Erfindungen auf allen Gebieten der Technik geschützt, sofern sie neu sind (§ 3), auf einem erfinderischen Schritt beruhen und gewerblich anwendbar sind.
+(2) Als Erfindung im Sinne des Abs. 1 wird auch die Programmlogik angesehen, die Programmen für Datenverarbeitungsanlagen zugrunde liegt.
+(3) Als Erfindungen im Sinne des Abs. 1 werden insbesondere nicht angesehen:
 - 1. Entdeckungen sowie wissenschaftliche Theorien und mathematische Methoden;
 - 2. ästhetische Formschöpfungen;
 - 3. Pläne, Regeln und Verfahren für gedankliche Tätigkeiten, für Spiele oder für geschäftliche Tätigkeiten sowie Programme für Datenverarbeitungsanlagen;
 - 4. die Wiedergabe von Informationen.
-(4) Abs.3 steht dem Schutz der dort genannten Gegenstände oder Tätigkeiten als Gebrauchsmuster nur insoweit entgegen, als für sie als solche Schutz begehrt wird.
+(4) Abs. 3 steht dem Schutz der dort genannten Gegenstände oder Tätigkeiten als Gebrauchsmuster nur insoweit entgegen, als für sie als solche Schutz begehrt wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40064763","since":"2005-06-10","amended_by":"BGBl. I Nr. 42/2005"} -->
@@ -36,27 +36,28 @@ language_status: "official"
 - 3. Pflanzen, Tiere und biologisches Material sowie Verfahren zu deren Züchtung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12040296","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40092060","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 **Neuheit**
 §3. (1) Eine Erfindung gilt als neu, wenn sie nicht zum Stand der Technik gehört. Den Stand der Technik bildet alles, was der Öffentlichkeit vor dem Prioritätstag der Anmeldung durch schriftliche oder mündliche Beschreibung, durch Benützung oder in sonstiger Weise zugänglich gemacht worden ist.
 (2) Als Stand der Technik gilt auch der Inhalt prioritätsälterer
 - 1. Gebrauchsmusteranmeldungen auf Grund dieses Bundesgesetzes,
 - 2. Patentanmeldungen auf Grund des Patentgesetzes1970, BGBl. Nr.259,
-- 3. internationaler Anmeldungen im Sinne des §1 Z6 des Patentverträge-Einführungsgesetzes, BGBl. Nr.52/1979, wenn die Voraussetzungen gemäß §16 Abs.2 des Patentverträge-Einführungsgesetzes erfüllt sind, und
-- 4. europäischer Patentanmeldungen im Sinne des §1 Z4 des Patentverträge-Einführungsgesetzes, sofern die Voraussetzungen des Artikels 79 Abs.2 des Europäischen Patentübereinkommens, BGBl. Nr.350/1979, oderund, wenn die europäische Patentanmeldung aus einer internationalen Anmeldung hervorgegangen ist, des Artikels 158 Abs.2 des Europäischen Patentübereinkommens erfüllt sind,
-in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag der jüngeren Anmeldung oder danach amtlich veröffentlicht worden ist. Bei der Beurteilung der Frage, ob sich die Erfindung für den Fachmann nicht in naheliegender Weise aus dem Stand der Technik ergibt, werden solche prioritätsälteren Anmeldungen nicht in Betracht gezogen.
-(3) Die Schutzfähigkeit von Stoffen oder Stoffgemischen, die zum Stand der Technik gehören, wird durch Abs.1 nicht ausgeschlossen, sofern sie zur Anwendung in einem Verfahren nach §2 Z2 oder in einem derartigen Verfahren für Tiere bestimmt sind und ihre Anwendung in einem dieser Verfahren nicht zum Stand der Technik gehört.
+- 3. internationaler Anmeldungen im Sinne des §1 Z6 des Patentverträge-Einführungsgesetzes, BGBl. Nr.52/1979, wenn die Voraussetzungen gemäß §16 Abs.2 des Patentverträge-Einführungsgesetzes erfüllt sind,
+- 4. europäischer Patentanmeldungen im Sinne des §1 Z4 des Patentverträge-Einführungsgesetzes, und
+- 5. europäischer Patentanmeldungen im Sinne des §1 Z4 des Patentverträge-Einführungsgesetzes, wenn die europäische Patentanmeldung aus einer internationalen Anmeldung hervorgegangen ist, aber nur sofern die Voraussetzungen des Artikels 153 Abs.5 des Europäischen Patentübereinkommens, BGBl. Nr.350/1979, erfüllt sind,
+in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag der jüngeren Anmeldung oder danach amtlich veröffentlicht worden ist. Bei der Beurteilung der Frage, ob sich die Erfindung auf einem erfinderischen Schritt beruht, werden solche prioritätsälteren Anmeldungen nicht in Betracht gezogen.
+(3) Die Schutzfähigkeit von Stoffen oder Stoffgemischen, die zum Stand der Technik gehören, wird durch die Abs.1 und 2 nicht ausgeschlossen, sofern sie zur Anwendung in einem Verfahren nach §2 Z2 oder in einem derartigen Verfahren für Tiere bestimmt sind und ihre Anwendung in einem dieser Verfahren nicht zum Stand der Technik gehört. Ebenso wenig wird die Schutzfähigkeit der genannten Stoffe oder Stoffgemische zur spezifischen Anwendung in einem der genannten Verfahren durch die Abs.1 und 2 ausgeschlossen, wenn diese Anwendung nicht zum Stand der Technik gehört.
 (4) Für die Anwendung des Abs.1 bleibt eine Offenbarung der Erfindung außer Betracht, die nicht früher als sechs Monate vor dem Anmeldetag erfolgt ist und unmittelbar oder mittelbar zurückgeht:
 - 1. auf den Anmelder oder seinen Rechtsvorgänger oder
 - 2. auf einen offensichtlichen Mißbrauch zum Nachteil des Anmelders oder seines Rechtsvorgängers.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40070509","since":"2005-11-19","amended_by":"BGBl. I Nr. 130/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40092061","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 **Wirkung**
-§4. (1) Das Gebrauchsmuster berechtigt den Gebrauchsmusterinhaber, andere davon auszuschließen, den Gegenstand der Erfindung betriebsmäßig herzustellen, in Verkehr zu bringen, feilzuhalten oder zu gebrauchen oder zu den genannten Zwecken einzuführen oder zu besitzen. Bei einem Verfahren erstreckt sich die Wirkung auch auf die durch dieses Verfahren unmittelbar hergestellten Erzeugnisse. Die Wirkung des Gebrauchsmusters erstreckt sich nicht auf Studien und Versuche sowie die sich daraus ergebenden praktischen Anforderungen, soweit sie für die Erlangung einer arzneimittelrechtlichen Genehmigung, Zulassung oder Registrierung für das Inverkehrbringen erforderlich sind.
-(2) Der Schutzbereich des Gebrauchsmusters wird durch den Inhalt der geltenden Ansprüche bestimmt. Die Beschreibung und die Zeichnungen sind zur Auslegung der Ansprüche heranzuziehen. Dabei ist das Protokoll über die Auslegung des Art.69 des Europäischen Patentübereinkommens, BGBl. Nr.350/1979, sinngemäß anzuwenden.
+§ 4. (1) Das Gebrauchsmuster berechtigt den Gebrauchsmusterinhaber, andere davon auszuschließen, den Gegenstand der Erfindung betriebsmäßig herzustellen, in Verkehr zu bringen, feilzuhalten oder zu gebrauchen oder zu den genannten Zwecken einzuführen oder zu besitzen. Bei einem Verfahren erstreckt sich die Wirkung auch auf die durch dieses Verfahren unmittelbar hergestellten Erzeugnisse. Die Wirkung des Gebrauchsmusters erstreckt sich nicht auf Studien und Versuche sowie die sich daraus ergebenden praktischen Anforderungen, soweit sie für die Erlangung einer arzneimittelrechtlichen Genehmigung, Zulassung oder Registrierung für das Inverkehrbringen erforderlich sind.
+(2) Der Schutzbereich des Gebrauchsmusters wird durch die geltenden Ansprüche bestimmt. Die Beschreibung und die Zeichnungen sind zur Auslegung der Ansprüche heranzuziehen. Dabei ist das Protokoll über die Auslegung des Art. 69 des Europäischen Patentübereinkommens sinngemäß anzuwenden. Jedoch bestimmt das Gebrauchsmuster in seiner im Nichtigkeitsverfahren geänderten Fassung rückwirkend den Schutzbereich, soweit dieser nicht erweitert wird.
 (3) Auf Fahrzeuge und auf Einrichtungen an Fahrzeugen, die nur vorübergehend aus Anlaß ihrer Benützung im Verkehr in das Inland gelangen, erstreckt sich die Wirkung eines Gebrauchsmusters nicht.
 
 ## § 4a
@@ -471,18 +472,19 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (7) Im übrigen gelten für das Feststellungsverfahren die Bestimmungen über das Verfahren vor der Nichtigkeitsabteilung (§ 36).
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR40059646","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 51a","id":"NOR40092063","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
 
 **IX. ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
 **Übergangsbestimmungen**
-§51a. (1) Für Gebrauchsmusteranmeldungen ist §15a Abs.1 Z3 in der vor dem In-Kraft-Treten des Bundesgesetzes BGBl.I Nr.149/2004 geltenden Fassung weiter anzuwenden, wenn für die Patentanmeldung, deren Anmeldetag in Anspruch genommen wird, §107 des Patentgesetzes1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden ist.
-(2) §21 letzter Satz in der Fassung des Bundesgesetzes BGBl.I Nr.149/2004 ist für Umwandlungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, nicht anzuwenden.
-(3) Eine schriftliche Vollmacht gemäß §39 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.149/2004 kann nur dann als Bezugsvollmacht herangezogen werden, wenn sie nach dem In-Kraft-Treten des genannten Bundesgesetzes dem Patentamt vorgelegt wird.
-(4) §37a in der Fassung des Bundesgesetzes BGBl.I Nr.149/2004 ist anzuwenden, wenn die Entscheidung der Beschwerdeabteilung nach dem vor dem In-Kraft-Treten des genannten Bundesgesetzes liegenden Tag gefasst wird.
-(5) Auf vor dem In-Kraft-Treten des Bundesgesetzes BGBl.I Nr.149/2004 eingebrachte Klagen sind §150 Abs.3, §156 Abs.3 bis 5 und §161 des Patentgesetzes1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden.
-(6) Für Anmeldungen, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl.I Nr.149/2004 eingereicht werden, ist §16 Abs.3 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Veröffentlichungsgebühren, zu deren Zahlung vor dem In-Kraft-Treten des genannten Bundesgesetzes gemäß §19 Abs.3 aufgefordert wird, ist §46 Abs.2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
-(7) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl.I Nr.149/2004 eingereicht werden, sind §17 Abs.2, §46 Abs.3 und §48 Abs.1, 2 und 3 erster Satz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Anträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, ist §132 Abs.1 und 3 des Patentgesetzes1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden.
-(8) Für Jahresgebühren, deren Fälligkeitstag vor dem In-Kraft-Treten des Bundesgesetzes BGBl.I Nr.149/2004 liegt, ist §47 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Jahresgebühren, deren Fälligkeitstag nach dem In-Kraft-Treten des genannten Bundesgesetzes liegt, die aber vor dem In-Kraft-Treten des genannten Bundesgesetzes bereits ordnungsgemäß gezahlt werden.
+§ 51a. (1) Für Gebrauchsmusteranmeldungen ist § 15a Abs. 1 Z 3 in der vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 geltenden Fassung weiter anzuwenden, wenn für die Patentanmeldung, deren Anmeldetag in Anspruch genommen wird, § 107 des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden ist.
+(2) § 21 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 ist für Umwandlungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, nicht anzuwenden.
+(3) Eine schriftliche Vollmacht gemäß § 39 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 kann nur dann als Bezugsvollmacht herangezogen werden, wenn sie nach dem In-Kraft-Treten des genannten Bundesgesetzes dem Patentamt vorgelegt wird.
+(4) § 37a in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 ist anzuwenden, wenn die Entscheidung der Beschwerdeabteilung nach dem vor dem In-Kraft-Treten des genannten Bundesgesetzes liegenden Tag gefasst wird.
+(5) Auf vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingebrachte Klagen sind § 150 Abs. 3, § 156 Abs. 3 bis 5 und § 161 des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden.
+(6) Für Anmeldungen, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, ist § 16 Abs. 3 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Veröffentlichungsgebühren, zu deren Zahlung vor dem In-Kraft-Treten des genannten Bundesgesetzes gemäß § 19 Abs. 3 aufgefordert wird, ist § 46 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(7) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, sind § 17 Abs. 2, § 46 Abs. 3 und § 48 Abs. 1, 2 und 3 erster Satz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Anträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, ist § 132 Abs. 1 und 3 des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden.
+(8) Für Jahresgebühren, deren Fälligkeitstag vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 liegt, ist § 47 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Jahresgebühren, deren Fälligkeitstag nach dem In-Kraft-Treten des genannten Bundesgesetzes liegt, die aber vor dem In-Kraft-Treten des genannten Bundesgesetzes bereits ordnungsgemäß gezahlt werden.
+(9) Für Gebrauchsmuster und Gebrauchsmusteranmeldungen, deren Anmeldetag vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I. Nr. 81/2007 liegt, ist § 3 Abs. 2 Z 4 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. § 3 Abs. 3 zweiter Satz ist auf alle bei In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2007 anhängigen Gebrauchsmusteranmeldungen anzuwenden, soweit eine Entscheidung über die Registrierung des Gebrauchsmusters noch nicht ergangen ist.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40059645","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
