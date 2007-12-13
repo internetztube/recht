@@ -27,11 +27,11 @@ language_status: "official"
 - 8. „GMG“das Gebrauchsmustergesetz, BGBl. Nr. 211/1994.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12031404","since":"1979-02-15"} -->
+<!-- {"label":"§ 2","id":"NOR40092065","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-Patentanmeldungen und Patente auf Grund des EPÜ
-Einreichung beim Österreichischen Patentamt
-§ 2. Patentanmeldungen auf Grund des EPÜ können, abgesehen von den in Art. 75 Abs. 1 lit. a EPÜ vorgesehenen Einreichungsstellen, beim Österreichischen Patentamt in einer der nach Art. 14 EPÜ zulässigen Sprache eingereicht werden, wenn zumindest die in Art. 80 lit. a bis c EPÜ bezeichneten Angaben in deutscher, englischer oder französischer Sprache abgefaßt sind. Anmeldungen, die diesen Voraussetzungen nicht entsprechen, gelten als nicht eingereicht.
+**Patentanmeldungen und Patente auf Grund des EPÜ**
+**Einreichung beim Österreichischen Patentamt**
+§ 2. Patentanmeldungen auf Grund des EPÜ können beim Österreichischen Patentamt eingereicht werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40059577","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -48,11 +48,11 @@ Einreichung beim Österreichischen Patentamt
 (2) Ist die europäische Patentanmeldung nicht in deutscher Sprache veröffentlicht worden, so besteht der Anspruch gemäß Abs. 1 erst von dem Tag an, an dem eine vom Anmelder eingereichte Übersetzung der Patentansprüche ins Deutsche vom Patentamt nach Zahlung der Veröffentlichungsgebühr veröffentlicht und ein Hinweis darauf im Patentblatt bekanntgemacht worden ist oder dem Benützer des Gegenstandes der Anmeldung übermittelt worden ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40059579","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40092066","since":"2007-12-13"} -->
 
-Übersetzung der europäischen Patentschrift
+**Übersetzung der europäischen Patentschrift**
 § 5. (1) Wird die europäische Patentschrift nicht in deutscher Sprache herausgegeben, so ist spätestens drei Monate nach der Veröffentlichung des Hinweises auf die Erteilung des europäischen Patentes im Europäischen Patentblatt beim Patentamt eine Übersetzung der Patentschrift ins Deutsche einzureichen und eine Veröffentlichungsgebühr zu zahlen. Die Übersetzung wird vom Patentamt veröffentlicht.
-(2) Abs. 1 ist sinngemäß auf die Vorlage der Übersetzung der durch die Entscheidung der Einspruchsabteilung geänderten Fassung der europäischen Patentschrift (Art. 102 Abs. 3 EPÜ) anzuwenden.
+(2) Abs. 1 ist sinngemäß anzuwenden, wenn das europäische Patent in geänderter oder beschränkter Fassung aufrechterhalten wird. In diesem Fall ist die Übersetzung spätestens drei Monate nach der Veröffentlichung des Hinweises auf die Aufrechterhaltung in geänderter oder beschränkter Fassung im Europäischen Patentblatt einzureichen.
 (3) Wird die Frist (Abs. 1 und 2) zur Einreichung der erforderlichen Übersetzung nicht eingehalten, werden innerhalb der hiefür einzuräumenden Frist die Zahlung der Veröffentlichungsgebühr nicht ordnungsgemäß nachgewiesen oder sonstige Formalmängel nicht behoben, so gelten die Wirkungen des europäischen Patentes als von Anfang an nicht eingetreten.
 
 ## § 6
@@ -71,10 +71,10 @@ Einreichung beim Österreichischen Patentamt
 § 7. Eintragungen zu europäischen Patenten sind in einen besonderen Teil des Patentregisters (§ 80 PatG) vorzunehmen und haben dieselbe Wirkung wie Eintragungen im übrigen Teil des Registers.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40059581","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40092067","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-Umwandlung
-§ 9. (1) Auf Antrag des Anmelders einer europäischen Patentanmeldung leitet das Österreichische Patentamt das Verfahren auf Erteilung eines Patentes oder auf Registrierung eines Gebrauchsmusters ein, wenn die europäische Patentanmeldung nach Art. 77 Abs. 5 EPÜ als zurückgenommen gilt (Umwandlungsantrag).
+**Umwandlung**
+§ 9. (1) Auf Antrag des Anmelders einer europäischen Patentanmeldung leitet das Österreichische Patentamt das Verfahren auf Erteilung eines Patentes oder auf Registrierung eines Gebrauchsmusters ein, wenn die europäische Patentanmeldung nach Art. 77 Abs. 3 EPÜ als zurückgenommen gilt (Umwandlungsantrag).
 (2) Ist der Umwandlungsantrag dem Österreichischen Patentamt übermittelt worden oder, wenn der Antrag beim Österreichischen Patentamt zu stellen war, dort eingereicht worden, so ist der Antragsteller aufzufordern, innerhalb einer verlängerbaren Frist von zwei Monaten
 - 1. die Gebühr für die Umwandlung zu zahlen und
 - 2. wenn die Patentanmeldung nicht in deutscher Sprache eingereicht wurde, eine Übersetzung der europäischen Patentanmeldung ins Deutsche vorzulegen, und zwar der ursprünglich eingereichten Fassung sowie gegebenenfalls einer geänderten Fassung, die der Anmelder dem Verfahren vor dem Österreichischen Patentamt zugrunde zu legen wünscht.
@@ -88,12 +88,12 @@ Umwandlung
 § 9a. Für Verfahren im Sinn des Art. 1 des Anerkennungsprotokolls, BGBl. Nr. 350/1979, ist in Österreich die Nichtigkeitsabteilung des Patentamtes zuständig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40059583","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40092068","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
 
-Nichtigkeitsgründe
+**Nichtigkeitsgründe**
 § 10. (1) Europäische Patente können aus den im Art. 138 Abs. 1 lit. a bis d EPÜ, im § 48 Abs. 1 Z 1 PatG in Verbindung mit § 3 Abs. 2 PatG und im § 48 Abs. 1 Z 4 PatG vorgesehenen Gründen nichtig erklärt und aus dem im Art. 138 Abs. 1 lit. e EPÜ vorgesehenen Grund aberkannt werden.
-(2) Soweit und solange ein Vorbehalt Österreichs gemäß Art. 167 Abs. 2 lit. a EPÜ wirksam ist, können europäische Patente nichtig erklärt werden, soweit sie Schutz für chemische Erzeugnisse als solche, für Nahrungsmittel als solche für Menschen oder für Arzneimittel als solche gewähren, es sei denn, das Patent betrifft ein Verfahren zur Herstellung oder Verwendung eines chemischen Erzeugnisses oder ein Verfahren zur Herstellung eines Nahrungsmittels für Menschen oder eines Arzneimittels.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 175/1998)
+(2) Soweit und solange ein Vorbehalt Österreichs gemäß Art. 167 Abs. 2 lit. a EPÜ in der Fassung vor dem In-Kraft-Treten der revidierten Fassung wirksam ist, können europäische Patente nichtig erklärt werden, soweit sie Schutz für chemische Erzeugnisse als solche, für Nahrungsmittel als solche für Menschen oder für Arzneimittel als solche gewähren, es sei denn, das Patent betrifft ein Verfahren zur Herstellung oder Verwendung eines chemischen Erzeugnisses oder ein Verfahren zur Herstellung eines Nahrungsmittels für Menschen oder eines Arzneimittels.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 175/1998)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12031413","since":"1979-02-15"} -->
