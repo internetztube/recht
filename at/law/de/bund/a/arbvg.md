@@ -373,11 +373,11 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (5) Die den zuständigen freiwilligen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer eingeräumten Befugnisse kommen nur jenen freiwilligen Berufsvereinigungen zu, denen gemäß § 5 Kollektivvertragsfähigkeit zuerkannt wurde.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40078751","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 40","id":"NOR40091855","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
 
-2. HAUPTSTÜCK
-ORGANISATIONSRECHT
-Organe der Arbeitnehmerschaft
+**2. HAUPTSTÜCK**
+**ORGANISATIONSRECHT**
+**Organe der Arbeitnehmerschaft**
 § 40. (1) In jedem Betrieb, in dem dauernd mindestens fünf stimmberechtigte (§ 49 Abs. 1) Arbeitnehmer beschäftigt werden, sind nach Maßgabe der folgenden Bestimmungen von der Arbeitnehmerschaft Organe zu bilden. Bei der Berechnung dieser Zahl haben Heimarbeiter und die gemäß § 53 Abs. 3 Z 1 vom passiven Wahlrecht zum Betriebsrat ausgeschlossenen Familienangehörigen des Betriebsinhabers außer Betracht zu bleiben.
 (2) Erfüllt sowohl die Gruppe der Arbeiter als auch die Gruppe der Angestellten (§ 41 Abs. 3) die Voraussetzungen des Abs. 1, so sind folgende Organe zu bilden:
 - 1. Die Betriebshauptversammlung;
@@ -400,6 +400,7 @@ Organe der Arbeitnehmerschaft
 (4b) In Unternehmen bzw. Unternehmensgruppen im Sinne des V. Teiles ist nach Maßgabe des V. Teiles ein besonderes Verhandlungsgremium einzusetzen sowie ein Europäischer Betriebsrat zu errichten oder ein Verfahren zur Unterrichtung und Anhörung der Arbeitnehmer zu schaffen.
 (4c) In den Unternehmen im Sinne des VI. Teiles ist nach Maßgabe des VI. Teiles ein besonderes Verhandlungsgremium einzusetzen sowie ein SE-Betriebsrat zu errichten oder ein anderes Verfahren zur Beteiligung der Arbeitnehmer zu schaffen.
 (4d) In den Unternehmen im Sinne des VII. Teiles ist nach Maßgabe des VII. Teiles ein besonderes Verhandlungsgremium einzusetzen sowie ein SCE-Betriebsrat zu errichten oder ein anderes Verfahren zur Beteiligung der Arbeitnehmer zu schaffen.
+(4e) In den Unternehmen im Sinne des VIII. Teiles ist nach Maßgabe des VIII. Teiles ein besonderes Verhandlungsgremium oder ein besonderes Entsendungsgremium einzusetzen.
 (5) Unbeschadet der Bestimmungen der Abs. 1 bis 4a sind in Betrieben, in denen dauernd mindestens fünf jugendliche Arbeitnehmer (§ 123 Abs. 3) beschäftigt sind, nach den Bestimmungen des fünften Hauptstückes Jugendvertretungen zu errichten.
 
 ## § 41
@@ -1281,7 +1282,7 @@ binnen drei Tagen ab Kenntnisnahme beim Betriebsinhaber Einspruch erheben. Diese
 (4) Für die in der Anlage zu § 2 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, Teil 2 A Z 11 genannten Betriebe und Unternehmungen ist beim Bundeskanzleramt unter dem Vorsitz des Bundeskanzlers oder eines von ihm bestellten Vertreters, für die nach der Anlage zu § 2 des Bundesministeriengesetzes 1973, Teil 2 M in die Kompetenz des Bundesministeriums für Verkehr fallenden Betriebe und Unternehmungen ist beim Bundesministerium für Verkehr, für die übrigen Betriebe und Unternehmungen ist beim Bundesministerium für Handel, Gewerbe und Industrie unter dem Vorsitz des zuständigen Bundesministers oder eines von ihm bestellten Vertreters eine Staatliche Wirtschaftskommission zu errichten. Die übrigen Mitglieder der beim Bundeskanzleramt, beim Bundesministerium für Verkehr und Bundesministerium für Handel, Gewerbe und Industrie errichteten Wirtschaftskommission werden in gleicher Anzahl von der Wirtschaftskammer Österreich und von der Bundeskammer für Arbeiter und Angestellte entsendet.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40078754","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 113","id":"NOR40091856","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
 
 **Abschnitt 5**
 **Organzuständigkeit**
@@ -1303,7 +1304,8 @@ binnen drei Tagen ab Kenntnisnahme beim Betriebsinhaber Einspruch erheben. Diese
 - 8. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 217, 218), in den SE-Betriebsrat (§ 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Gesellschaft (§ 247);
 - 9. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
 - 10. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 257 iVm §§ 217, 218), in den SCE-Betriebsrat (§ 257 iVm § 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Genossenschaft (§ 257 iVm § 247);
-- 11. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
+- 11. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
+- 12. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 260 iVm §§ 217, 218) oder in das besondere Entsendungsgremium (§ 261 iVm §§ 217, 218) und in den Aufsichts- oder Verwaltungsrat der aus der grenzüberschreitenden Verschmelzung hervorgegangenen Gesellschaft (§ 260 bzw. § 261 iVm § 247).
 Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betriebsausschuß nicht vertretenen Arbeitnehmergruppe betreffen, können vom Betriebsausschuß nicht ausgeübt werden.
 (3) In Betrieben, in denen ein gemeinsamer Betriebsrat (§ 40 Abs. 3) errichtet ist, werden von diesem sowohl die Befugnisse gemäß Abs. 1 als auch jene gemäß Abs. 2 ausgeübt.
 (4) In Unternehmen, in denen ein Zentralbetriebsrat zu errichten ist, werden folgende Befugnisse von diesem ausgeübt:
@@ -1323,7 +1325,8 @@ Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betri
 - 7. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 217, 218), in den SE-Betriebsrat (§ 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Gesellschaft (§ 247);
 - 8. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
 - 9. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 257 iVm §§ 217, 218), in den SCE-Betriebsrat (§ 257 iVm § 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Genossenschaft (§ 257 iVm § 247);
-- 10. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
+- 10. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
+- 11. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 260 iVm §§ 217, 218) oder in das besondere Entsendungsgremium (§ 261 iVm §§ 217, 218) und in den Aufsichts- oder Verwaltungsrat der aus der grenzüberschreitenden Verschmelzung hervorgegangenen Gesellschaft (§ 260 bzw. § 261 iVm § 247).
 (5) In Konzernen, in denen eine Konzernvertretung errichtet ist, werden folgende Befugnisse von dieser ausgeübt:
 - 1. Entsendung von Arbeitnehmervertretern in den Aufsichtsrat gemäß § 110 Abs. 6b;
 - 2. soweit die Interessen der Arbeitnehmerschaft von mehr als einem Unternehmen im Konzern betroffen sind:
@@ -1340,7 +1343,8 @@ Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betri
 - 7. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 217, 218), in den SE-Betriebsrat (§ 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Gesellschaft (§ 247);
 - 8. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
 - 9. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 257 iVm §§ 217, 218), in den SCE-Betriebsrat (§ 257 iVm § 234) und in den Aufsichts- oder Verwaltungsrat der Europäischen Genossenschaft (§ 257 iVm § 247);
-- 10. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen.
+- 10. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach § 257 iVm den §§ 230 oder 231 abgeschlossenen Vereinbarungen;
+- 11. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§ 260 iVm §§ 217, 218) oder in das besondere Entsendungsgremium (§ 261 iVm §§ 217, 218) und in den Aufsichts- oder Verwaltungsrat der aus der grenzüberschreitenden Verschmelzung hervorgegangenen Gesellschaft (§ 260 bzw. § 261 iVm § 247).
 Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konzernleitung bzw. an die Unternehmensleitung des in Österreich herrschenden Unternehmens. Von der Konzernvertretung abgeschlossene Betriebsvereinbarungen sind für jene Unternehmen verbindlich, deren Leitungen der Vereinbarung beigetreten sind.
 
 ## § 114
@@ -1639,14 +1643,13 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 § 133a. In Betrieben des Österreichischen Rundfunks, in denen Arbeitsverhältnisse mit journalistischen und programmgestaltenden Mitarbeitern gemäß § 32 Abs. 5 des ORF-Gesetzes jeweils nur auf bestimmte Dauer abgeschlossen werden, endet ein solches Arbeitsverhältnis eines Betriebsratsmitgliedes, das diesem Personenkreis angehört, ohne seine Zustimmung nicht vor Ablauf der Tätigkeitsdauer des Betriebsrates. Die Bestimmungen der §§ 62, 64 sowie 120 bis 122 bleiben unberührt.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40078755","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 134","id":"NOR40091857","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
 
 **Unternehmen und Betriebe des öffentlichen Personen-, Güter- und Nachrichtenverkehrs**
 § 134. (1) Arbeitsstätten von
 - 1. Straßenbahn- und Obusunternehmungen im Sinne des § 5 Eisenbahngesetz 1957, BGBl. Nr. 60, mit Ausnahme jener in Städten mit mehr als 500.000 Einwohnern,
 - 2. Seilbahnunternehmen im Sinne des § 2 Seilbahngesetz 2003, BGBl. I Nr. 103,
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 104/2006)
-- 4. Kraftfahrlinienunternehmen im Sinne des § 1 Abs. 1 Kraftfahrliniengesetz (KfLG), BGBl. I Nr. 203/1999,
+- 3. Kraftfahrlinienunternehmen im Sinne des § 1 Abs. 1 Kraftfahrliniengesetz (KfLG), BGBl. I Nr. 203/1999,
 gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsstätten solcher Unternehmungen, die neben einem Hauptbetrieb bestehen, gelten jedoch als Betrieb, wenn sie die Voraussetzungen des § 34 Abs. 1 erfüllen, vom Hauptbetrieb räumlich weit entfernt sind und hinsichtlich Aufgabenbereich und Organisation Eigenständigkeit besitzen. § 35 ist auf diese Arbeitsstätten nicht anzuwenden.
 (2) Arbeitsstätten von Schifffahrtsunternehmen im Sinne des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 sowie im Sinne der §§ 3 und 7 ff. des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981 (Schiffe, die die österreichische Flagge führen) gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1. § 35 ist auf diese Arbeitsstätten nicht anzuwenden.
 (3) Arbeitsstätten von Luftverkehrsunternehmen im Sinne der §§ 101 ff. des Luftfahrtgesetzes, BGBl. Nr. 253/1957, gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1. § 35 ist auf diese Arbeitsstätten nicht anzuwenden.
@@ -2451,10 +2454,9 @@ einzuberufen, sofern wesentliche Änderungen der Struktur der Europäischen Gese
 (2) Als Änderungen im Sinn des Abs. 1 gelten bis zum Beweis des Gegenteils alle Änderungen der Struktur der Europäischen Gesellschaft im Sinne des § 228, sofern diese innerhalb eines Jahres nach deren Eintragung erfolgen.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40053883","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 230","id":"NOR40091858","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
 
-Vereinbarung über die Beteiligung der Arbeitnehmer in der
-Europäischen Gesellschaft
+**Vereinbarung über die Beteiligung der Arbeitnehmer in der Europäischen Gesellschaft**
 § 230. (1) Wenn das besondere Verhandlungsgremium und das zuständige Organ der beteiligten Gesellschaften eine Vereinbarung über die Beteiligung der Arbeitnehmer in der Europäischen Gesellschaft abschließen, haben sie in dieser Vereinbarung jedenfalls
 - 1. die von der Vereinbarung erfasste Europäische Gesellschaft, ihre Tochtergesellschaften und Betriebe;
 - 2. die Zusammensetzung des SE-Betriebsrates, die Anzahl der Mitglieder, die Sitzverteilung und die Mandatsdauer einschließlich der Auswirkungen von wesentlichen Änderungen der Struktur der Europäischen Gesellschaft sowie von erheblichen Änderungen der Zahl der in der Europäischen Gesellschaft und ihren Tochtergesellschaften Beschäftigten (§ 228 Abs. 2);
@@ -2465,7 +2467,7 @@ Europäischen Gesellschaft
 festzulegen.
 (2) Falls die Parteien beschließen, ein Verfahren der Mitbestimmung einzuführen, haben sie in dieser Vereinbarung jedenfalls
 - 1. die Zahl der Mitglieder des Aufsichts- oder Verwaltungsrates, die die Arbeitnehmer wählen oder bestellen können oder deren Bestellung sie empfehlen oder ablehnen können;
-- 2. das Verfahren, nach denen die Arbeitnehmer diese Mitglieder wählen oder bestellen oder deren Bestellung empfehlen oder ablehnen können sowie
+- 2. die Verfahren, nach denen die Arbeitnehmer diese Mitglieder wählen oder bestellen oder deren Bestellung empfehlen oder ablehnen können sowie
 - 3. die Rechte dieser Mitglieder
 festzulegen.
 (3) Im Fall einer Europäischen Gesellschaft, die durch Umwandlung gegründet werden soll, müssen in der Vereinbarung die Rechte der Arbeitnehmer auf Unterrichtung, Anhörung und Mitbestimmung zumindest in dem Ausmaß gewährleistet werden, wie sie in der umzuwandelnden Gesellschaft bestehen.
@@ -2753,6 +2755,57 @@ zu erfolgen hat.
 (5) § 252 Abs. 2 zweiter Satz ist mit der Maßgabe anzuwenden, dass § 110 auch auf jene Europäischen Genossenschaften Anwendung findet, die gemäß § 254 den Bestimmungen des VII. Teiles nicht unterliegen.
 (6) Wird der Sitz einer Europäischen Genossenschaft, in der Vorschriften über die Mitbestimmung bestehen, die aber den Bestimmungen des VII. Teiles nicht unterliegt, ins Inland verlegt, so ist den Arbeitnehmern weiterhin zumindest dasselbe Niveau an Mitbestimmungsrechten zu gewährleisten.
 (7) Auf die nach den Bestimmungen dieses Teiles in den Verwaltungsrat einer Europäischen Genossenschaft entsendeten Arbeitnehmervertreter finden jene Bestimmungen in Aufsichtsgesetzen keine Anwendung, die für Mitglieder des Verwaltungsrates eine besondere fachliche Eignung, besondere Qualifikationserfordernisse oder ähnliche Voraussetzungen vorschreiben, es sei denn die Arbeitnehmervertreter werden gemäß § 25 Abs. 1 des SCE-Gesetzes, BGBl. I Nr. 104/2006, zu geschäftsführenden Direktoren des Verwaltungsrates bestimmt.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR40091859","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
+
+**VIII. Teil**
+**Mitbestimmung der Arbeitnehmer bei einer grenzüberschreitenden**
+**Verschmelzung von Kapitalgesellschaften**
+**Geltungsbereich**
+§ 258. (1) Die Bestimmungen dieses Teiles gelten für Unternehmen, die unter den II. Teil fallen, aus einer grenzüberschreitenden Verschmelzung von Kapitalgesellschaften hervorgehen oder hervorgehen sollen und ihren Sitz im Inland haben oder haben werden, wenn
+- 1. in den sechs Monaten vor der Veröffentlichung des Verschmelzungsplanes mindestens eine der an der Verschmelzung beteiligten Gesellschaften durchschnittlich mehr als 500 Arbeitnehmer beschäftigt und in dieser Gesellschaft ein System der Mitbestimmung im Sinne des § 212 Abs. 4 besteht, oder
+- 2. das österreichische Recht für die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft nicht mindestens den gleichen Umfang an Mitbestimmungsrechten der Arbeitnehmer vorsieht, wie er in den jeweiligen an der Verschmelzung beteiligten Gesellschaften bestanden hat, oder
+- 3. das österreichische Recht für die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft für Arbeitnehmer in Betrieben dieser Gesellschaft, die sich in anderen Mitgliedstaaten befinden, nicht den gleichen Anspruch auf Mitbestimmung der Arbeitnehmer vorsieht, wie er den Arbeitnehmern in Österreich gewährt wird.
+(2) Der Umfang der Mitbestimmungsrechte der Arbeitnehmer im Sinne des Abs. 1 Z 2 bemisst sich nach dem Anteil der Arbeitnehmervertreter im Verwaltungs- oder Aufsichtsorgan oder in dessen Ausschüssen oder im Leitungsgremium, das für die Ergebniseinheiten einer Gesellschaft zuständig ist.
+(3) Im Fall einer grenzüberschreitenden Verschmelzung durch Aufnahme gelten die Bestimmungen des VI. Teiles, sofern an der Verschmelzung eine Europäische Gesellschaft als aufnehmende Gesellschaft beteiligt ist. In allen übrigen von Abs. 1 Z 1 bis 3 nicht erfassten Fällen einer grenzüberschreitenden Verschmelzung bleibt § 110 von den Bestimmungen dieses Teiles unberührt.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR40091860","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
+
+**Begriffsbestimmungen**
+§ 259. (1) Unter beteiligten Gesellschaften im Sinne dieses Teiles sind die an einer grenzüberschreitenden Verschmelzung beteiligten Kapitalgesellschaften zu verstehen.
+(2) Unter Tochtergesellschaft einer beteiligten Gesellschaft im Sinne dieses Teiles ist ein Unternehmen zu verstehen, auf das die betreffende Gesellschaft einen beherrschenden Einfluss im Sinne des § 176 ausübt.
+(3) Unter betroffener Tochtergesellschaft ist eine Tochtergesellschaft einer beteiligten Gesellschaft zu verstehen, die zur Tochtergesellschaft der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft werden soll.
+(4) Unter betroffenem Betrieb ist ein Betrieb einer beteiligten Gesellschaft zu verstehen, der zum Betrieb der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft werden soll.
+
+## § 260
+<!-- {"label":"§ 260","id":"NOR40091861","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
+
+**Anwendbarkeit der Bestimmungen über die Beteiligung der Arbeitnehmer in der Europäischen Gesellschaft**
+§ 260. (1) Im Übrigen gelten für Unternehmen im Sinne des § 258 die Bestimmungen des VI. Teiles über die Beteiligung der Arbeitnehmer in der Europäischen Gesellschaft, soweit sich diese auf das Recht auf Mitbestimmung beziehen, mit der Maßgabe, dass in jenen Fällen, in denen in diesen Bestimmungen nach der Art der Gründung der Europäischen Gesellschaft unterschieden wird, die für den Fall der Gründung durch Verschmelzung geltende Rechtsvorschrift anzuwenden ist.
+(2) Wenn innerhalb des gemäß § 226 für die Verhandlungen bestimmten Zeitraumes keine Vereinbarung über die Mitbestimmung der Arbeitnehmer zustande gekommen ist, sind die §§ 246 und 247 mit der Maßgabe anzuwenden, dass das besondere Verhandlungsgremium an die Stelle des SE-Betriebsrates tritt.
+(3) Wenn das besondere Verhandlungsgremium einen Beschluss gemäß § 227 Abs. 1 fasst, so sind auf die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft die Bestimmungen des VI. Teiles anzuwenden, sofern es sich um eine Verschmelzung durch Aufnahme handelt und an der Verschmelzung eine Europäische Gesellschaft als aufnehmende Gesellschaft beteiligt ist. In allen übrigen Fällen ist auf die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft § 110 anzuwenden. § 227 Abs. 3 und 4 ist nicht anzuwenden.
+(4) § 244 Abs. 2 Z 2 gilt mit der Maßgabe, dass an die Stelle des in dieser Bestimmung festgelegten Anteiles von mindestens 25% der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften der Anteil von mindestens einem Drittel der Gesamtzahl der Arbeitnehmer aller beteiligten Gesellschaften tritt.
+(5) § 251 Abs. 2 kommt für österreichische Arbeitnehmervertreter im Aufsichts- oder Verwaltungsrat der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft zur Anwendung, sofern diese Gesellschaft Betriebe in mindestens zwei Mitgliedstaaten hat und soweit die österreichischen Arbeitnehmervertreter keinen Anspruch gemäß dieser Bestimmung als Mitglieder des SE-Betriebsrates haben.
+
+## § 261
+<!-- {"label":"§ 261","id":"NOR40091862","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
+
+**Anwendung der Bestimmungen über die Mitbestimmung kraft Gesetzes ohne Verhandlungen**
+§ 261. (1) Die zuständigen Leitungs- und Verwaltungsorgane der beteiligten Gesellschaften können beschließen, keine Verhandlungen gemäß § 260 in Verbindung mit den Bestimmungen des 2. Hauptstückes des VI. Teiles zu führen. Wird ein solcher Beschluss gefasst, so gelten in der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft die Bestimmungen über die Mitbestimmung kraft Gesetzes gemäß dem 3. Abschnitt des 3. Hauptstückes des VI. Teiles mit Ausnahme des § 244.
+(2) Die zuständigen Leitungs- und Verwaltungsorgane haben die Arbeitnehmervertreter oder die Arbeitnehmer – nach Maßgabe des anzuwendenden Rechtes – der beteiligten Gesellschaften von einem Beschluss nach Abs. 1 erster Satz unverzüglich zu informieren und auf das Erfordernis der Errichtung eines besonderen Entsendungsgremiums hinzuweisen. Im Übrigen gilt § 215 Abs. 3 Z 2 bis 5 sowie Abs. 4 und 5 sinngemäß mit der Maßgabe, dass an die Stelle des besonderen Verhandlungsgremiums das besondere Entsendungsgremium tritt.
+(3) Das besondere Entsendungsgremium ist unter sinngemäßer Anwendung der Bestimmungen über das besondere Verhandlungsgremium (§ 216 Abs. 1) zu errichten. Die Entsendung der österreichischen Mitglieder in das besondere Entsendungsgremium erfolgt gemäß § 217.
+(4) Die Einladung zur konstituierenden Sitzung des besonderen Entsendungsgremiums kann durch jedes seiner Mitglieder erfolgen. Im Fall mehrerer Einberufungen ist die Einberufung jenes Mitgliedes maßgeblich, das die größere Zahl an Arbeitnehmern vertritt.
+(5) Das besondere Entsendungsgremium hat die Aufgabe, über die Verteilung der Sitze im Aufsichts- oder Verwaltungsrat der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft auf die Arbeitnehmervertreter aus verschiedenen Mitgliedstaaten der in den einzelnen Mitgliedstaaten beschäftigten Arbeitnehmer dieser Gesellschaft, ihrer Tochtergesellschaften und Betriebe gemäß § 246 zu entscheiden. Die Entsendung der österreichischen Arbeitnehmervertreter erfolgt gemäß § 247. Soweit über die Besetzung der anderen Mitgliedstaaten gemäß dem ersten Satz zugewiesenen Sitze in diesen Mitgliedstaaten keine Regelung getroffen ist, bestimmt das besondere Entsendungsgremium die Entsendung der Arbeitnehmervertreter.
+(6) Tritt in der Struktur oder der Arbeitnehmerzahl der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft eine solche Änderung ein, dass diese gegenüber der ersten Beschlussfassung gemäß Abs. 4 eine andere Verteilung der Sitze im Aufsichts- oder Verwaltungsrat oder gegebenenfalls eine andere Entsendung der österreichischen Arbeitnehmervertreter bedingt hätte, so hat das besondere Entsendungsgremium über die Verteilung der Sitze im Aufsichts- oder Verwaltungsrat gemäß § 246 und gegebenenfalls über die Entsendung der österreichischen Arbeitnehmervertreter gemäß § 247 unter Berücksichtigung der eingetretenen Änderung neu zu entscheiden.
+(7) Für das besondere Entsendungsgremium gelten im Übrigen die Bestimmungen der §§ 219 Abs. 2, 220 Abs. 2, 221 Abs. 1, 224, 250 und 251 Abs. 1.
+
+## § 262
+<!-- {"label":"§ 262","id":"NOR40091863","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
+
+**Weitere Anwendbarkeit bestehender Systeme der Mitbestimmung im Fall nachfolgender innerstaatlicher Verschmelzungen**
+§ 262. Wenn die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft in der Folge mit einer Gesellschaft mit Sitz in Österreich verschmolzen wird, gilt, sofern es sich nicht um einen Fall des § 258 Abs. 3 erster Satz handelt, für die aus dieser Verschmelzung hervorgehende Gesellschaft § 110, es sei denn, dass dessen Anwendung zu einer Minderung der Mitbestimmungsrechte gemäß § 221 Abs. 4 führen würde. In diesem Fall gelten für diese Gesellschaft für eine Dauer von fünf Jahren nach Wirksamwerden der grenzüberschreitenden Verschmelzung jene Mitbestimmungsregelungen weiter, die bisher für die aus der grenzüberschreitenden Verschmelzung hervorgegangene Gesellschaft maßgeblich waren.
 
 ## § 263
 <!-- {"label":"§ 263","id":"NOR40091864","since":"2007-11-14","amended_by":"BGBl. I Nr. 77/2007"} -->
