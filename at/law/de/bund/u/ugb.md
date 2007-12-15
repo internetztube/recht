@@ -1269,7 +1269,7 @@ Wertansätze für Gegenstände des Anlagevermögens;
 § 216. Wer Eintragungen oder Aufbewahrungen in der Form des § 189 Abs. 3 vorgenommen hat muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, die benötigte Anzahl ohne Hilfsmittel lesbarer, dauerhafter Wiedergaben beibringen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40069941","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 221","id":"NOR40091673","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **ZWEITER ABSCHNITT**
 Ergänzende Vorschriften für Kapitalgesellschaften
@@ -1285,7 +1285,7 @@ Ergänzende Vorschriften für Kapitalgesellschaften
 - 1. 14,6 Millionen Euro Bilanzsumme;
 - 2. 29,2 Millionen Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag;
 - 3. im Jahresdurchschnitt 250 Arbeitnehmer.
-(3) Große Kapitalgesellschaften sind solche, die mindestens zwei der drei in Abs. 2 bezeichneten Merkmale überschreiten. Eine Kapitalgesellschaft gilt stets als groß, wenn Aktien oder andere von ihr ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 2 Z 37 BWG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
+(3) Große Kapitalgesellschaften sind solche, die mindestens zwei der drei in Abs. 2 bezeichneten Merkmale überschreiten. Eine Kapitalgesellschaft gilt stets als groß, wenn Aktien oder andere von ihr ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
 (4) Die Rechtsfolgen der Größenmerkmale (Abs. 1 bis Abs. 3 erster Satz) treten ab dem folgenden Geschäftsjahr ein, wenn diese Merkmale
 - 1. an den Abschlußstichtagen von zwei aufeinanderfolgenden Geschäftsjahren überschritten beziehungsweise nicht mehr überschritten werden;
 - 2. bei Umgründungen (Verschmelzung, Umwandlung, Einbringung, Zusammenschluß, Realteilung oder Spaltung) und Neugründungen am ersten Abschlußstichtag nach der Umgründung oder Neugründung vorliegen; dies gilt auch bei der Aufgabe eines Betriebes oder eines Teilbetriebes, wenn die Größenmerkmale um mindestens die Hälfte unterschritten werden.
@@ -1716,10 +1716,10 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (5) Für große Kapitalgesellschaften umfasst die Analyse nach Abs. 2 letzter Satz auch die wichtigsten nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange. Abs. 3 bleibt unberührt.
 
 ## § 243a
-<!-- {"label":"§ 243a","id":"NOR40078383","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 243a","id":"NOR40091674","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
-§ 243a. Im Lagebericht von Aktiengesellschaften, deren Aktien zum Handel auf einem Markt zugelassen sind, der in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragen ist, ist überdies offenzulegen:
-- 1. die Zusammensetzung des Kapitals einschließlich der Aktien, die nicht auf einem in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragenen Markt gehandelt werden, sowie gegebenenfalls die Angabe der verschiedenen Aktiengattungen und zu jeder Aktiengattung die Angabe der mit dieser Gattung verbundenen Rechte und Pflichten sowie des Anteils dieser Gattung am Gesellschaftskapital;
+§ 243a. Im Lagebericht von Aktiengesellschaften, deren Aktien zum Handel auf einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG zugelassen sind, ist überdies offenzulegen:
+- 1. die Zusammensetzung des Kapitals einschließlich der Aktien, die nicht auf einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG gehandelt werden, sowie gegebenenfalls die Angabe der verschiedenen Aktiengattungen und zu jeder Aktiengattung die Angabe der mit dieser Gattung verbundenen Rechte und Pflichten sowie des Anteils dieser Gattung am Gesellschaftskapital;
 - 2. alle Beschränkungen, die Stimmrechte oder die Übertragung von Aktien betreffen, auch wenn sie in Vereinbarungen zwischen Gesellschaftern enthalten sind, soweit sie dem Vorstand der Gesellschaft bekannt sind;
 - 3. direkte oder indirekte Beteiligungen am Kapital, die zumindest 10 vom Hundert betragen;
 - 4. die Inhaber von Aktien mit besonderen Kontrollrechten und eine Beschreibung dieser Rechte;
@@ -1754,14 +1754,14 @@ Vom Mutter- als auch vom Tochterunternehmen sind antragsberechtigt:
 jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen. Diese Regelung gilt sinngemäß für unternehmerisch tätige eingetragene Personengesellschaften.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR40061604","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 245","id":"NOR40091675","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Befreiende Konzernabschlüsse und Konzernlageberichte**
 § 245. (1) Tochterunternehmen, die in Österreich ihren Sitz haben und in einen Konzernabschluß samt Konzernlagebericht einbezogen sind, der nach österreichischen oder diesen gleichwertigen ausländischen Vorschriften aufgestellt und geprüft worden ist, haben nur dann einen Teilkonzernabschluß aufzustellen, wenn dies spätestens sechs Monate vor Ablauf des Konzerngeschäftsjahres vom Aufsichtsrat oder von einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, verlangt wird; ist eine inländische Tochtergesellschaft nur in einen ausländischen Konzernabschluß einbezogen, so können Anteilsberechtigte, die über den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von anteiligen Betrag von 700 000 Euro verfügen, das Verlangen stellen.
 (2) Ist nach ausländischem Recht ein Zwischenabschluß im Sinne des § 252 Abs. 2 nicht aufzustellen, so ist dennoch der ausländische Konzernabschluß gleichwertig, wenn der Abschlußstichtag um höchstens drei Monate vor dem Stichtag des Konzernabschlusses liegt.
 (3) Bei Wegfall der Befreiung gemäß Abs. 1 gilt § 246 Abs. 2 sinngemäß.
 (4) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung festzustellen, ob die in einem anderen Staat geltenden Vorschriften für die Konzernabschlüsse und Konzernlageberichte gleichwertig sind, welche Voraussetzungen im Ausland aufgestellte Konzernabschlüsse und Konzernlageberichte erfüllen müssen und wie die Befähigung von Abschlußprüfern beschaffen sein muß, damit der Konzernabschluß nach Abs. 1 gleichwertig ist. Erforderlichenfalls sind zusätzliche Angaben und Erläuterungen zum Konzernabschluß vorzuschreiben, um die Gleichwertigkeit dieser Konzernabschlüsse und Konzernlageberichte mit solchen nach diesem Gesetz herzustellen.
-(5) Die Befreiung nach Abs. 1 darf nicht in Anspruch genommen werden, wenn von dem zu befreienden Tochterunternehmen Aktien oder andere von ihm ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 2 Z 37 BWG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
+(5) Die Befreiung nach Abs. 1 darf nicht in Anspruch genommen werden, wenn von dem zu befreienden Tochterunternehmen Aktien oder andere von ihm ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
 
 ## § 245a
 <!-- {"label":"§ 245a","id":"NOR40061605","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
@@ -1773,7 +1773,7 @@ jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minder
 (3) Ein Mutterunternehmen, das einen Konzernabschluss nach den in Abs. 1 bezeichneten Rechnungslegungsstandards aufstellt, hat bei der Offenlegung ausdrücklich darauf hinzuweisen, dass es sich um einen nach den in Abs. 1 bezeichneten Rechnungslegungsstandards aufgestellten Konzernabschluss und Konzernlagebericht handelt.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR40061606","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 246","id":"NOR40091676","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Größenabhängige Befreiungen**
 § 246. (1) Ein Mutterunternehmen ist von der Pflicht, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, befreit, wenn
@@ -1787,7 +1787,7 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
   - b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 29,2 Millionen Euro.
   - c) Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt.
 (2) Die Rechtsfolgen der Merkmale gemäß Abs. 1 Z 1 und 2 treten, wenn diese Merkmale an den Abschlußstichtagen von zwei aufeinanderfolgenden Geschäftsjahren zutreffen, ab dem folgenden Geschäftsjahr ein.
-(3) Abs. 1 ist nicht anzuwenden, wenn am Abschlussstichtag Aktien oder andere von dem Mutterunternehmen oder einem in den Konzernabschluss des Mutterunternehmens einbezogenen Tochterunternehmen ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 2 Z 37 BWG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
+(3) Abs. 1 ist nicht anzuwenden, wenn am Abschlussstichtag Aktien oder andere von dem Mutterunternehmen oder einem in den Konzernabschluss des Mutterunternehmens einbezogenen Tochterunternehmen ausgegebene Wertpapiere an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zum Handel zugelassen sind.
 (4) § 221 Abs. 7 gilt sinngemäß für die in Abs. 1 Z 1 und 2 angeführten Merkmale.
 
 ## § 247
@@ -2000,7 +2000,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
   - b) die Gründe für das Unterlassen einer Abschreibung gemäß § 204 Abs. 2 und jene Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR40078384","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 267","id":"NOR40091677","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **NEUNTER TITEL**
 **Konzernlagebericht**
@@ -2014,7 +2014,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 - 4. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung ist; diesfalls sind anzugeben
   - a) die Risikomanagementziele und -methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
   - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
-(3a) Bei einem Mutterunternehmen, dessen Aktien zum Handel auf einem Markt zugelassen sind, der in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragen ist, hat der Konzernlagebericht auch die Angaben nach § 243a zu enthalten.
+(3a) Bei einem Mutterunternehmen, dessen Aktien zum Handel auf einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG zugelassen sind, hat der Konzernlagebericht auch die Angaben nach § 243a zu enthalten.
 (4) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 268
@@ -5512,7 +5512,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40091678","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 906","id":"NOR40091679","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.

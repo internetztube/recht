@@ -272,15 +272,16 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (2) Der Jahresbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrats mündlich zu erläutern; sie sind jedem Aufsichtsratsmitglied auszuhändigen. Die Sonderberichte sind schriftlich oder mündlich zu erstatten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12040499","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 29","id":"NOR40091657","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
-2. Titel.
+**2. Titel.**
 **Der Aufsichtsrat.**
-§ 29. (1) Ein Aufsichtrat muß bestellt werden, wenn
+§ 29. (1) Ein Aufsichtsrat muß bestellt werden, wenn
 - 1. das Stammkapital 70 000 Euro und die Anzahl der Gesellschafter fünfzig übersteigen, oder
 - 2. die Anzahl der Arbeitnehmer im Durchschnitt dreihundert übersteigt, oder
 - 3. die Gesellschaft Aktiengesellschaften, aufsichtsratspflichtige Gesellschaften mit beschränkter Haftung oder Gesellschaften mit beschränkter Haftung im Sinn des Abs. 2 Z 1 einheitlich leitet (§ 15 Abs. 1 Aktiengesetz 1965) oder auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht und in beiden Fällen die Anzahl der Arbeitnehmer jener Gesellschaft und dieser Gesellschaften zusammen im Durchschnitt dreihundert übersteigt, oder
-- 4. die Gesellschaft persönlich haftender Gesellschafter einer Kommanditgesellschaft ist und die Anzahl der Arbeitnehmer in ihrem Unternehmen und im Unternehmen der Kommanditgesellschaft im Durchschnitt zusammen dreihundert übersteigt.
+- 4. die Gesellschaft persönlich haftender Gesellschafter einer Kommanditgesellschaft ist und die Anzahl der Arbeitnehmer in ihrem Unternehmen und im Unternehmen der Kommanditgesellschaft im Durchschnitt zusammen dreihundert übersteigt, oder
+- 5. aufgrund des VIII. Teils des Arbeitsverfassungsgesetzes die Organe zur Vertretung der Arbeitnehmer einer aus einer grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft das Recht haben, einen Teil der Mitglieder des Aufsichtsrates zu wählen oder zu bestellen oder deren Bestellung zu empfehlen oder abzulehnen.
 (2) Keine Pflicht zur Bestellung eines Aufsichtsrats besteht
 - 1. im Fall des Abs. 1 Z 2, wenn die Gesellschaft unter einheitlicher Leitung einer aufsichtsratspflichtigen Kapitalgesellschaft steht oder von einer solchen auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht wird und in beiden Fällen die Anzahl der Arbeitnehmer der Gesellschaft im Durchschnitt fünfhundert nicht übersteigt, oder
 - 2. im Fall des Abs. 1 Z 4, wenn neben der Gesellschaft eine natürliche Person, die von der Vertretung der Kommanditgesellschaft nicht ausgeschlossen ist, persönlich haftender Gesellschafter der Kommanditgesellschaft ist.
@@ -825,10 +826,10 @@ Wenn der Gesellschaftsvertrag bestimmt, daß die Zustimmung der Gesellschaft zur
 (2) Rechtshandlungen, die von der Gesellschaft gegenüber dem Inhaber des Geschäftsanteiles vorzunehmen sind, geschehen, wenn nicht der Gesellschaft ein gemeinsamer Vertreter bekanngegeben worden ist, mit rechtlicher Wirkung gegenüber jedem der Mitberechtigten.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12023080","since":"1906-06-15"} -->
+<!-- {"label":"§ 81","id":"NOR40091658","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
-§ 81.
-Der Erwerb und die Pfandnahme eigener Geschäftsanteile durch die Gesellschaft ist verboten und wirkungslos. Zulässig ist der Erwerb im Exekutionswege zur Hereinbringung eigener Forderungen der Gesellschaft.
+**§ 81.**
+Der Erwerb und die Pfandnahme eigener Geschäftsanteile durch die Gesellschaft ist verboten und wirkungslos. Zulässig ist der Erwerb im Exekutionswege zur Hereinbringung eigener Forderungen der Gesellschaft. Auf den unentgeltlichen Erwerb eigener Anteile, auf den Erwerb eigener Anteile im Weg der Gesamtrechtsnachfolge und auf den Erwerb eigener Anteile zur Entschädigung von Minderheitsgesellschaftern sind die entsprechenden, für den Erwerb eigener Aktien geltenden Vorschriften sinngemäß anzuwenden.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12023081","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->

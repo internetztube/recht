@@ -517,18 +517,18 @@ Die Aktionäre und ihre Vormänner können von ihren Leistungspflichten nach den
 Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär während eines bestimmten Zeitraums Inhaber der Aktie gewesen ist, so steht dem Eigentum ein Anspruch auf Übereignung gegen ein Kreditinstitut gleich. Die Eigentumszeit eines Rechtsvorgängers wird dem Aktionär zugerechnet, wenn er die Aktie unentgeltlich von seinem Treuhänder, als Gesamtrechtsnachfolger, bei Auseinandersetzung einer Gemeinschaft oder im Zug einer durch die Versicherungsaufsichtsbehörde genehmigten Vermögensübertragung erworben hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40070140","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 65","id":"NOR40091660","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Erwerb eigener Aktien**
 § 65. (1) Die Gesellschaft darf eigene Aktien nur erwerben,
 - 1. wenn es zur Abwendung eines schweren, unmittelbar bevorstehenden Schadens notwendig ist;
 - 2. wenn der Erwerb unentgeltlich oder in Ausführung einer Einkaufskommission durch ein Kreditinstitut erfolgt;
 - 3. durch Gesamtrechtsnachfolge;
-- 4. auf Grund einer höchstens 18 Monate geltenden Ermächtigung der Hauptversammlung, wenn die Aktien Arbeitnehmern, leitenden Angestellten und Mitgliedern des Vorstands oder Aufsichtsrats der Gesellschaft oder eines mit ihr verbundenen Unternehmens zum Erwerb angeboten werden sollen;
+- 4. auf Grund einer höchstens 30 Monate geltenden Ermächtigung der Hauptversammlung, wenn die Aktien Arbeitnehmern, leitenden Angestellten und Mitgliedern des Vorstands oder Aufsichtsrats der Gesellschaft oder eines mit ihr verbundenen Unternehmens zum Erwerb angeboten werden sollen;
 - 5. zur Entschädigung von Minderheitsaktionären, soweit dies gesetzlich vorgesehen ist;
 - 6. auf Grund eines Beschlusses der Hauptversammlung zur Einziehung nach den Vorschriften über die Herabsetzung des Grundkapitals;
-- 7. wenn sie ein Kreditinstitut ist, auf Grund einer Genehmigung der Hauptversammlung zum Zweck des Wertpapierhandels; der Beschluß über die Genehmigung muß bestimmen, daß der Handelsbestand der zu diesem Zweck zu erwerbenden Aktien fünf von Hundert des Grundkapitals am Ende jeden Tages nicht übersteigen darf und muß den niedrigsten und den höchsten Gegenwert festlegen; die Ermächtigung darf höchstens 18 Monate gelten;
-- 8. auf Grund einer höchstens 18 Monate geltenden Ermächtigung der Hauptversammlung, wenn die Aktien der Gesellschaft an einem geregelten Markt im Sinne des § 2 Z 37 BWG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zugelassen sind. Der Handel in eigenen Aktien ist als Zweck des Erwerbs ausgeschlossen. Die Hauptversammlung kann den Vorstand auch ermächtigen, die eigenen Aktien ohne weiteren Hauptversammlungsbeschluss einzuziehen.
+- 7. wenn sie ein Kreditinstitut ist, auf Grund einer Genehmigung der Hauptversammlung zum Zweck des Wertpapierhandels; der Beschluß über die Genehmigung muß bestimmen, daß der Handelsbestand der zu diesem Zweck zu erwerbenden Aktien fünf von Hundert des Grundkapitals am Ende jeden Tages nicht übersteigen darf und muß den niedrigsten und den höchsten Gegenwert festlegen; die Ermächtigung darf höchstens 30 Monate gelten;
+- 8. auf Grund einer höchstens 30 Monate geltenden Ermächtigung der Hauptversammlung, wenn die Aktien der Gesellschaft an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zugelassen sind. Der Handel in eigenen Aktien ist als Zweck des Erwerbs ausgeschlossen. Die Hauptversammlung kann den Vorstand auch ermächtigen, die eigenen Aktien ohne weiteren Hauptversammlungsbeschluss einzuziehen.
 (1a) Der Beschluss der Hauptversammlung nach Abs. 1 Z 4 und Z 8 hat den Anteil der zu erwerbenden Aktien am Grundkapital, die Geltungsdauer der Ermächtigung sowie den niedrigsten und den höchsten Gegenwert festzulegen. Börsenotierte Gesellschaften im Sinne von Abs. 1 Z 8 haben einen Beschluss gemäß Abs. 1 Z 4, 6 und 8 sowie unmittelbar vor der Durchführung das darauf beruhende Rückkaufprogramm, insbesondere dessen Dauer, zu veröffentlichen; dasselbe gilt sinngemäß für die Veräußerung eigener Aktien mit Ausnahme von Veräußerungen nach Abs. 1 Z 7.
 (1b) Auf Erwerb und Veräußerung eigener Aktien ist § 47a anzuwenden; Erwerb und Veräußerung über die Börse oder durch ein öffentliches Angebot genügen diesem Erfordernis. Die Hauptversammlung kann eine andere Art der Veräußerung beschließen; § 153 Abs. 3 und 4 ist in diesem Fall sinngemäß anzuwenden. Die Hauptversammlung kann den Vorstand zu einer anderen Art der Veräußerung auch ermächtigen; diesfalls sind die §§ 169 bis 171 sinngemäß anzuwenden. Keiner Beschlussfassung der Hauptversammlung bedarf die Veräußerung eigener Aktien zur Bedienung von Aktienoptionen des in Abs. 1 Z 4 genannten Personenkreises.
 (2) Der mit den von der Gesellschaft gemäß Abs. 1 Z 1, 4, 7 und 8 erworbenen Aktien verbundene Anteil am Grundkapital darf zusammen mit den anderen eigenen Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 7 und 8 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft die gemäß § 225 Abs. 5 UGB vorgeschriebene Rücklage für eigene Anteile bilden kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 7 und 8 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Ausgabebetrag voll geleistet ist.
@@ -875,14 +875,14 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 (3) Die Vorschriften dieses Abschnittes gelten nicht, wenn gesellschaftsfremde Sondervorteile durch Stimmrechtsausübung verfolgt werden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40052994","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 102","id":"NOR40091661","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **VIERTER ABSCHNITT**
 **Hauptversammlung**
 § 102. Allgemeines
 (1) Die Aktionäre üben ihre Rechte in den Angelegenheiten der Gesellschaft in der Hauptversammlung aus, soweit das Gesetz nichts anderes bestimmt.
 (2) Die Mitglieder des Vorstands und des Aufsichtsrats haben, auch wenn sie nicht Aktionäre sind, das Recht, an der Hauptversammlung teilzunehmen.
-(3) Die Satzung kann bestimmen, dass die Gesellschaft die Hauptversammlung in Ton und Bild aufzeichnen darf. Börsenotierte Gesellschaften dürfen die Aufzeichnungen öffentlich übertragen.
+(3) Die Satzung kann bestimmen, dass die Gesellschaft die Hauptversammlung in Ton und Bild aufzeichnen darf. Gesellschaften, deren Aktien börsenotiert im Sinn des § 65 Abs. 1 Z 8 sind, dürfen die Aufzeichnungen öffentlich übertragen.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12027348","since":"1966-01-01"} -->
@@ -1562,14 +1562,14 @@ Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der 
 (2) Aktionäre sind zu einer Anfechtung, die darauf gestützt wird, daß durch den Beschluß Abschreibungen, Wertberichtigungen, Rücklagen oder Rückstellungen über das nach Gesetz oder Satzung statthafte Maß hinaus vorgenommen seien, nur befugt, wenn ihre Anteile zusammen den zwanzigsten Teil des Grundkapitals erreichen.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR12027442","since":"1966-01-01"} -->
+<!-- {"label":"§ 197","id":"NOR40091662","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 § 197. Anfechtungsklage
 (1) Zur Entscheidung über die Anfechtungsklage ist der für den Sitz der Gesellschaft zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz ausschließlich zuständig.
 (2) Die Klage kann nur innerhalb eines Monats nach der Beschlußfassung erhoben werden. Sie ist gegen die Gesellschaft zu richten. Die Gesellschaft wird durch Vorstand und Aufsichtsrat und, wenn der Vorstand klagt, durch den Aufsichtsrat vertreten.
-(3) Die erste Tagsatzung hat nicht vor Ablauf der Monatsfrist des Abs. 2 stattzufinden. Mehrere Anfechtungsprozesse sind zur gemeinsamen Verhandlung und Entscheidung zu verbinden.
+(3) Die Klagebeantwortung soll nicht vor Ablauf der Monatsfrist des Abs. 2 aufgetragen werden. Mehrere Anfechtungsprozesse sind zur gemeinsamen Verhandlung und Entscheidung zu verbinden.
 (4) Macht die Gesellschaft glaubhaft, daß ihr auf Grund des § 198 Abs. 2 oder anderer Vorschriften gegen den klagenden Aktionär ein Ersatzanspruch zusteht oder erwachsen kann, so hat das Prozeßgericht auf ihren Antrag anzuordnen, daß der klagende Aktionär der Gesellschaft angemessene Sicherheit leiste. Die Vorschriften der Zivilprozeßordnung über die Festsetzung einer Frist zur Sicherheitsleistung und über die Folgen der Versäumung der Frist sind sinngemäß anzuwenden.
-(5) Der Vorstand hat die Erhebung der Klage und den Termin der ersten Tagsatzung unverzüglich in den Bekanntmachungsblättern zu veröffentlichen.
+(5) Der Vorstand hat die Erhebung der Klage unverzüglich in den Bekanntmachungsblättern zu veröffentlichen.
 (6) Das Prozeßgericht hat auf Antrag einer Partei den Wert des Streitgegenstandes nach den gesamten im einzelnen Fall gegebenen Verhältnissen unter Berücksichtigung des Interesses der Gesellschaft an der Aufrechterhaltung des angefochtenen Beschlusses festzusetzen; das Prozeßgericht ist an den vom Kläger in der Klage angegebenen Wert hiebei nicht gebunden. Der Antrag kann bis zum Schluß der Verhandlung (§ 193 Zivilprozeßordnung) gestellt werden; gegen den den Wert des Streitgegenstandes festgesetzten Beschluß ist in jedem Fall der Rekurs zulässig.
 
 ## § 198
@@ -1946,11 +1946,11 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (6) Der gemeinsame Vertreter hat das Verfahren nach Rücknahme sämtlicher Anträge von Aktionären weiterzuführen, soweit nach seiner pflichtgemäßen Beurteilung ein Erfolg seines Antrags zu erwarten ist.
 
 ## § 225g
-<!-- {"label":"§ 225g","id":"NOR40070170","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 225g","id":"NOR40091663","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Gremium zur Überprüfung des Umtauschverhältnisses**
 § 225g. (1) Das Gericht kann ein Gutachten des Gremiums zur Überprüfung des Umtauschverhältnisses einholen; auf Antrag einer Partei ist ein solches Gutachten einzuholen. Das Gutachten ist unverzüglich zu erstatten.
-(2) Das Gremium hat sich aus einem Vorsitzenden und zwei Beisitzern gemäß § 225m Abs. 2 Z 2 zusammenzusetzen; wenn an der Verschmelzung eine börsennotierte Gesellschaft beteiligt ist, so haben dem Gremium je ein weiterer Beisitzer gemäß § 225m Abs. 2 Z 3 lit. a und b anzugehören.
+(2) Das Gremium hat sich aus einem Vorsitzenden und zwei Beisitzern gemäß § 225m Abs. 2 Z 2 zusammenzusetzen; wenn an der Verschmelzung eine Gesellschaft, deren Aktien börsenotiert im Sinn des § 65 Abs. 1 Z 8 sind, beteiligt ist, so haben dem Gremium je ein weiterer Beisitzer gemäß § 225m Abs. 2 Z 3 lit. a und b anzugehören.
 (3) Die Geschäftsführung für das Gremium und dessen Kanzleigeschäfte obliegen der FMA.
 (4) Der Vorsitzende leitet die Sitzungen des Gremiums und hat dieses unverzüglich einzuberufen, wenn ein Gericht einen Auftrag zur Erstattung eines Gutachtens erteilt hat.
 (5) Das Gremium ist beschlußfähig, wenn alle gemäß Abs. 2 erforderlichen Mitglieder anwesend sind; bei vorhersehbarer Verhinderung eines Mitglieds hat der Vorsitzende oder dessen Stellvertreter für die Ladung eines Ersatzmitglieds zu sorgen. Die Beschlußfassung des Gremiums erfordert mehr als die Hälfte sämtlicher Stimmen; eine Stimmenthaltung ist unzulässig.
@@ -1994,14 +1994,15 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (3) Entsprechen die in den Verschmelzungsberichten (§ 220a), den Prüfungsberichten (§ 220b) oder den Berichten der Aufsichtsräte (§ 220c) enthaltenen Erläuterungen des Umtauschverhältnisses oder der baren Zuzahlungen nicht den gesetzlichen Bestimmungen, so ist ein Antrag gemäß § 225c Abs. 2 jedenfalls als zur zweckentsprechenden Rechtsverfolgung gestellt anzusehen (Abs. 1) und hat die übernehmende Gesellschaft überdies die Kosten der rechtsfreundlichen Vertretung der antragstellenden Aktionäre bis zu jenem Zeitpunkt zur Gänze zu tragen, ab dem diese voraussehen konnten, daß sie einen nicht zweckentsprechenden Verfahrensaufwand verursachen.
 
 ## § 225m
-<!-- {"label":"§ 225m","id":"NOR40052998","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"§ 225m","id":"NOR40091664","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
-**Bestellung, Verschwiegenheitspflicht und Vergütungsansprüche der Mitglieder des Gremiums**
+**Bestellung, Verschwiegenheitspflicht und**
+**Vergütungsansprüche der Mitglieder des Gremiums**
 § 225m. (1) Zu Mitgliedern des Gremiums dürfen nur Personen bestellt werden, die das 75. Lebensjahr noch nicht vollendet haben und die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
 (2) Der Bundesminister für Justiz hat zu bestellen:
 - 1. den Vorsitzenden und zumindest einen Stellvertreter, die Richter des Ruhestands sein müssen;
 - 2. nach Einholung eines Vorschlags des Präsidiums der Kammer der Wirtschaftstreuhänder zwei Beisitzer und eine ausreichende Anzahl von Ersatzmitgliedern, die die Befugnisse eines Wirtschaftsprüfers und Steuerberaters haben oder diese Befugnisse höchstens zehn Jahre vor ihrer Ernennung durch Verzicht gemäß § 42 Abs. 1 lit. a WTBO verloren haben müssen;
-- 3. für den Fall der Beteiligung von börsennotierten Gesellschaften an der Verschmelzung:
+- 3. für den Fall der Beteiligung von Gesellschaften, deren Aktien börsenotiert im Sinn des § 65 Abs. 1 Z 8 sind, an der Verschmelzung:
   - a) nach Einholung eines Vorschlags der Bundesarbeitskammer einen weiteren Beisitzer und zumindest ein Ersatzmitglied,
   - b) nach Einholung eines Vorschlags der Wirtschaftskammer Österreich einen weiteren Beisitzer und zumindest ein Ersatzmitglied.
 (3) Die Mitglieder des Gremiums werden für eine einheitliche Funktionsperiode von fünf Jahren bestellt; ihre Wiederbestellung ist zulässig. Die Funktionsperiode von Mitgliedern, die innerhalb der einheitlichen Funktionsperiode bestellt worden sind, endet mit deren Ablauf.
@@ -2077,15 +2078,39 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (6) In die Veröffentlichung der Eintragung der neuen Gesellschaft sind außer deren Inhalt (§ 33 Abs. 1) die Bestimmungen des Verschmelzungsvertrags über die Zahl und, wenn mehrere Gattungen bestehen, die Gattung der Aktien, die die neue Gesellschaft den Aktionären der übertragenden Gesellschaft gewährt, und über die Art und den Zeitraum der Zuteilung dieser Aktien aufzunehmen.
 
 ## § 234
-<!-- {"label":"§ 234","id":"NOR40070177","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 234","id":"NOR40091665","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Zweiter Abschnitt**
-**Verschmelzung einer Gesellschaft mit beschränkter Haftung mit**
-**einer Aktiengesellschaft**
+**Rechtsformübergreifende Verschmelzung**
+**Verschmelzung einer Gesellschaft mit beschränkter**
+**Haftung mit einer Aktiengesellschaft**
 § 234. (1) Eine Gesellschaft mit beschränkter Haftung kann mit einer Aktiengesellschaft durch Übertragung des Vermögens der Gesellschaft im Weg der Gesamtrechtsnachfolge an die Aktiengesellschaft gegen Gewährung von Aktien dieser Gesellschaft verschmolzen werden.
 (2) Soweit sich aus den nachfolgenden Bestimmungen nichts anderes ergibt, gelten die §§ 220 bis 233 sinngemäß. An die Stelle des Vorstands und der Hauptversammlung der übertragenden Aktiengesellschaft treten die Geschäftsführer und die Generalversammlung der Gesellschaft mit beschränkter Haftung.
 (3) Die §§ 97 bis 100 GmbHG sind auf die übertragende Gesellschaft mit beschränkter Haftung anzuwenden.
 (4) Wird bei der übernehmenden Aktiengesellschaft auf Grund der Verschmelzung das Grundkapital erhöht oder eine Verschmelzung durch Neugründung vorgenommen, so ist eine Prüfung gemäß § 223 Abs. 2 jedenfalls dann vorzunehmen, wenn für die übertragende Gesellschaft nach den Vorschriften des UGB eine Abschlußprüfung nicht vorgeschrieben war.
+
+## § 234a
+<!-- {"label":"§ 234a","id":"NOR40091666","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
+
+**Verschmelzung einer Aktiengesellschaft mit einer Gesellschaft mit beschränkter Haftung**
+§ 234a. (1) Eine Aktiengesellschaft kann mit einer Gesellschaft mit beschränkter Haftung durch Übertragung des Vermögens der Aktiengesellschaft im Weg der Gesamtrechtsnachfolge auf die Gesellschaft mit beschränkter Haftung gegen Gewährung von Geschäftsanteilen verschmolzen werden.
+(2) Soweit sich aus den nachfolgenden Bestimmungen nichts anderes ergibt, gelten die §§ 220 bis 233 nach Maßgabe des § 96 Abs. 2 GmbHG und § 240 sinngemäß. An die Stelle der Geschäftsführer und der Generalversammlung der übertragenden Gesellschaft mit beschränkter Haftung treten der Vorstand und die Hauptversammlung der Aktiengesellschaft.
+(3) Die §§ 220 ff sind auf die übertragende Aktiengesellschaft anzuwenden.
+
+## § 234b
+<!-- {"label":"§ 234b","id":"NOR40091667","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
+
+**Barabfindung bei rechtsformübergreifender Verschmelzung**
+§ 234b. (1) Wenn eine übertragende Gesellschaft eine andere Rechtsform als die übernehmende oder neue Gesellschaft hat, hat der Verschmelzungsvertrag oder dessen Entwurf auch die Bedingungen der Barabfindung zu enthalten, die einem Anteilsinhaber dieser übertragenden Gesellschaft von der übernehmenden bzw. neuen Gesellschaft oder einem Dritten angeboten wird. Diese Angaben sind nicht erforderlich, wenn alle Gesellschafter der übertragenden Gesellschaft schriftlich in einer gesonderten Erklärung darauf verzichten. Die Erklärung eines Dritten, eine Barabfindung anzubieten, muss gerichtlich oder notariell beglaubigt unterfertigt sein.
+(2) Im Rahmen der Prüfung der Verschmelzung ist auch die Angemessenheit der Bedingungen der Barabfindung zu prüfen. Der Prüfungsbericht hat auch dazu eine Erklärung abzugeben, ob die Bedingungen des Barabfindungsangebots angemessen sind, und dabei insbesondere anzugeben,
+- 1. nach welchen Methoden das vorgeschlagene Barabfindungsangebot ermittelt worden ist;
+- 2. aus welchen Gründen die Anwendung dieser Methoden angemessen ist;
+- 3. welches Ergebnis sich bei der Anwendung verschiedener Methoden, sofern mehrere angewendet worden sind, jeweils ergeben würde;
+- 4. zugleich ist dazu Stellung zu nehmen, welche Gewichtung diesen Methoden beigemessen wurde, und darauf hinzuweisen, ob und welche besonderen Schwierigkeiten bei der Bewertung aufgetreten sind.
+Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn sich alle Anteile der Gesellschaft in der Hand eines Gesellschafters befinden oder sämtliche Gesellschafter schriftlich oder in der Niederschrift zur Gesellschafterversammlung auf ihr Recht auf Barabfindung verzichten.
+(3) Jedem Anteilsinhaber einer übertragenden Gesellschaft, der gegen den Verschmelzungsbeschluss Widerspruch zur Niederschrift erklärt hat, steht gegenüber der übernehmenden oder neuen Gesellschaft oder dem Dritten, der die Barabfindung angeboten hat, das Recht auf angemessene Barabfindung gegen Hingabe seiner Anteile zu, wenn er vom Zeitpunkt der Beschlussfassung der Gesellschafterversammlung bis zur Geltendmachung des Rechts Gesellschafter war. Das Angebot kann nur binnen zwei Monaten nach dem Tag angenommen werden, an dem die Eintragung der Verschmelzung gemäß § 10 UGB als bekanntgemacht gilt. Die Zahlung ist binnen zwei Monaten ab Zugang der Annahmeerklärung fällig und verjährt in drei Jahren. Der Erwerber hat die Kosten der Übertragung zu tragen. Für die Erfüllung der angebotenen Barabfindung einschließlich der Übertragungskosten ist den Abfindungsberechtigten Sicherheit zu leisten.
+(4) Im Gesellschaftsvertrag einer Gesellschaft mit beschränkter Haftung kann das Recht auf angemessene Barabfindung ausgeschlossen oder eingeschränkt werden. Durch eine Änderung des Gesellschaftsvertrags kann das Recht ausgeschlossen oder eingeschränkt werden, wenn alle Gesellschafter der Änderung zustimmen.
+(5) Eine Klage auf Anfechtung des Verschmelzungsbeschlusses der übertragenden Gesellschaft kann nicht darauf gestützt werden, dass die angebotene Barabfindung nicht angemessen festgelegt ist oder dass die in den Verschmelzungsberichten, den Prüfungsberichten oder in den Berichten der Aufsichtsräte enthaltenen Erläuterungen des Barabfindungsangebots den gesetzlichen Bestimmungen nicht entsprechen. Anteilsinhaber, die das Barabfindungsangebot angenommen haben, können bei Gericht den Antrag stellen, dass die angebotene Barabfindung überprüft und eine höhere Barabfindung festgelegt wird; sie haben glaubhaft zu machen, dass sie vom Zeitpunkt der Beschlussfassung der Gesellschafterversammlung der übertragenden Gesellschaft bis zur Antragstellung Anteilsinhaber waren. Für das Verfahren auf gerichtliche Überprüfung gelten die §§ 225d bis 225m, ausgenommen § 225e Abs. 3 zweiter Satz und § 225j Abs. 2, sinngemäß. Wird die gerichtliche Überprüfung der angebotenen Barabfindung begehrt, so endet die Frist für die Annahme des Barabfindungsangebots einen Monat nach dem Tag der letzten Bekanntmachung gemäß § 225k Abs. 1.
 
 ## § 235
 <!-- {"label":"§ 235","id":"NOR12038754","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -2164,13 +2189,13 @@ Für den Umtausch der Aktien gegen Geschäftsanteile gilt § 67, bei Zusammenleg
 Den Gläubigern der Gesellschaft, deren Forderungen vor der Veröffentlichung der Eintragung der Umwandlung in das Firmenbuch begründet sind, ist, wenn sie sich binnen sechs Monaten nach der Veröffentlichung der Eintragung zu diesem Zwecke melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Veröffentlichung auf dieses Recht hinzuweisen.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR12027489","since":"1966-01-01"} -->
+<!-- {"label":"§ 244","id":"NOR40091668","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
-§ 244. Widersprechende Gesellschafter
-(1) Jeder Aktionär, der gegen die Umwandlung Widerspruch zur Niederschrift erklärt hat, kann seinen Geschäftsanteil der Gesellschaft zur Verfügung stellen. Die Geschäftsführer können den Gesellschaftern hiefür eine Ausschlußfrist von mindestens drei Monaten setzen. Die Fristsetzung ist erst nach der Eintragung der Umwandlung zulässig. Sie ist, wenn der Gesellschafter bekannt ist, ihm besonders mitzuteilen, sonst ist sie dreimal in den Bekanntmachungsblättern zu veröffentlichen.
-(2) Die der Gesellschaft zur Verfügung gestellten Geschäftsanteile sind durch die Gesellschaft für Rechnung des Gesellschafters durch öffentliche Versteigerung zu verkaufen. § 179 Abs. 3 Satz 2 bis 6 gilt sinngemäß.
-(3) Durch Abs. 1 und 2 wird das Recht des Gesellschafters, seinen Geschäftsanteil selbst zu veräußern, nicht berührt.
-(4) Satzungsmäßige Verfügungsbeschränkungen stehen einer Veräußerung nach Abs. 2 und 3 nicht entgegen.
+**Barabfindung widersprechender Aktionäre**
+§ 244. (1) Jedem Aktionär, der gegen die Umwandlung Widerspruch zur Niederschrift erklärt hat, steht gegenüber der Gesellschaft oder einem Dritten, der die Barabfindung angeboten hat, das Recht auf angemessene Barabfindung gegen Hingabe seiner Geschäftsanteile zu.
+(2) Der Vorstand hat den Aktionären spätestens zusammen mit der Einberufung der Hauptversammlung, die den Formwechsel beschließen soll, die Bedingungen der Barabfindung mitzuteilen, die widersprechenden Aktionären angeboten wird.
+(3) Die Angemessenheit der Bedingungen der Barabfindung ist durch einen sachverständigen Prüfer zu prüfen. Der Prüfungsbericht ist mindestens während 14 Tagen vor dem Tag der Hauptversammlung am Sitz der Gesellschaft zur Einsicht der Aktionäre aufzulegen und auf Verlangen jedem Aktionär in Abschrift unverzüglich und kostenlos zur Verfügung zu stellen. Spätestens mit der Einberufung der Hauptversammlung sind die Aktionäre auf ihre Rechte nach diesem Absatz hinzuweisen.
+(4) Im übrigen gilt § 234b sinngemäß.
 
 ## § 245
 <!-- {"label":"§ 245","id":"NOR12038757","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -2232,13 +2257,10 @@ Unverzüglich nach der Eintragung hat der Vorstand in den Bekanntmachungsblätte
 Für den Umtausch der Geschäftsanteile gegen Aktien gilt § 67, bei Zusammenlegung von Geschäftsanteilen § 179 über die Kraftloserklärung von Aktien sinngemäß; einer Genehmigung des Gerichts bedarf es nicht.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR12027498","since":"1966-01-01"} -->
+<!-- {"label":"§ 253","id":"NOR40091669","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
-§ 253. Widersprechende Gesellschafter
-(1) Jeder Gesellschafter, der gegen die Umwandlung Widerspruch zur Niederschrift erklärt hat, kann seine Aktie der Gesellschaft zur Verfügung stellen. Der Vorstand kann den Aktionären hiefür eine Ausschlußfrist von mindestens drei Monaten setzen. Die Fristsetzung ist erst nach der Eintragung der Umwandlung zulässig. Sie ist, wenn der Aktionär bekannt ist, ihm besonders mitzuteilen, sonst ist sie dreimal in den Bekanntmachungsblättern zu veröffentlichen.
-(2) Die der Gesellschaft zur Verfügung gestellten Aktien sind durch die Gesellschaft für Rechnung des Aktionärs zum Börsenpreis, beim Fehlen eines solchen durch öffentliche Versteigerung zu verkaufen; § 179 Abs. 3 Satz 2 bis 6 gilt sinngemäß.
-(3) Durch Abs. 1 und 2 wird das Recht des Aktionärs, seine Aktien selbst zu veräußern, nicht berührt.
-(4) Satzungsgemäße Verfügungsbeschränkungen stehen einer Veräußerung nach Abs. 2 und 3 nicht entgegen.
+**Barabfindung widersprechender Gesellschafter**
+§ 253. Jedem Gesellschafter, der gegen die Umwandlung Widerspruch zur Niederschrift erklärt hat, steht gegenüber der Gesellschaft oder einem Dritten, der die Barabfindung angeboten hat, das Recht auf angemessene Barabfindung gegen Hingabe seiner Aktien zu. § 244 Abs. 2 und 3 und § 234b gelten mit der Maßgabe sinngemäß, dass der Prüfungsbericht den Gesellschaftern zu übersenden ist. Zwischen dem Tag der Aufgabe der Sendung zur Post und der Beschlussfassung muss mindestens ein Zeitraum von 14 Tagen liegen.
 
 ## § 254
 <!-- {"label":"§ 254","id":"NOR40070182","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
