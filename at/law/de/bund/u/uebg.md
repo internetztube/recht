@@ -13,7 +13,7 @@ language_status: "official"
 # Übernahmegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40078248","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40091680","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **1. Teil**
 **Allgemeines**
@@ -26,7 +26,7 @@ language_status: "official"
 - 5. Börsetag: ein Tag, an dem das Handelssystem der Wiener Börse zum Geschäftsabschluß zur Verfügung steht.
 - 6. Gemeinsam vorgehende Rechtsträger: natürliche oder juristische Personen, die mit dem Bieter auf der Grundlage einer Absprache zusammenarbeiten, um die Kontrolle über die Zielgesellschaft zu erlangen oder auszuüben, insbesondere durch Koordination der Stimmrechte, oder die aufgrund einer Absprache mit der Zielgesellschaft zusammenarbeiten, um den Erfolg des Übernahmeangebots zu verhindern. Hält ein Rechtsträger eine unmittelbare oder mittelbare kontrollierende Beteiligung (§ 22 Abs. 2 und 3) an einem oder mehreren anderen Rechtsträgern, so wird vermutet, dass alle diese Rechtsträger gemeinsam vorgehen; dasselbe gilt, wenn mehrere Rechtsträger eine Absprache über die Ausübung ihrer Stimmrechte bei der Wahl der Mitglieder des Aufsichtsrats getroffen haben.
 - 7. Betriebsrat: ein Betriebsrat im Sinn des § 50 Abs. 1 ArbVG oder eine vergleichbare Arbeitnehmervertretung. Falls der Bieter oder die Zielgesellschaft über keine Arbeitnehmervertreter verfügt, bestehen die Pflichten gegenüber den Arbeitnehmern selbst.
-- 8. Geregelter Markt: ein Markt, der in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragen ist.
+- 8. Geregelter Markt: ein Markt gemäß § 1 Abs. 2 BörseG.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40078249","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
@@ -160,7 +160,7 @@ language_status: "official"
 (3) Verbesserungen der Gegenleistung gelten auch für zu diesem Zeitpunkt bereits erklärte Annahmen, ebenso sonstige Änderungen zugunsten des Beteiligungspapierinhabers, es sei denn, dass dieser widerspricht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40078258","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 16","id":"NOR40091681","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Transaktionen in Beteiligungspapieren der Zielgesellschaft**
 § 16. (1) Sobald eine Bekanntmachung betreffend ein Angebot (§ 5 Abs. 2 und 3, § 6 Abs. 2) oder eine Anzeige (§ 10 Abs. 1) erfolgt ist, dürfen der Bieter und die mit ihm gemeinsam vorgehenden Rechtsträger (§ 1 Z 6) keine rechtsgeschäftlichen Erklärungen, die auf den Erwerb von Beteiligungspapieren der Zielgesellschaft zu besseren Bedingungen als im Angebot gerichtet sind, abgeben, es sei denn, der Bieter verbessert das öffentliche Angebot (§ 15) oder die Übernahmekommission gestattet aus wichtigem Grund eine Ausnahme; solche Erklärungen sind jedenfalls unverzüglich zu veröffentlichen (§ 11 Abs. 1a).
@@ -169,7 +169,7 @@ language_status: "official"
 (4) Ist der Bieter oder ein mit ihm gemeinsam vorgehender Rechtsträger (§ 1 Z 6) ein Kreditinstitut, so ist dieses vom Verbot betreffend Transaktionen in Beteiligungspapieren der Zielgesellschaft gemäß Abs. 1 bis 3 ausgenommen, soweit die folgenden Bedingungen erfüllt werden:
 - 1. Es muss sich um Transaktionen handeln, die folgende Bestände beziehungsweise Bankgeschäfte zum Gegenstand haben:
   - a) Positionen des Handelsbuchs (§ 2 Z 35 BWG) einschließlich aus Verpflichtungen als Market Maker oder Specialist an einer österreichischen Wertpapierbörse oder einer vergleichbaren Funktion an einer ausländischen Wertpapierbörse;
-  - b) Vermögensverwaltung für Einzelkunden und auf Sammelkonten für Kundengemeinschaften (§ 1 Abs. 1 Z 19 lit. b BWG);
+  - b) Vermögensverwaltung für Einzelkunden (§ 3 Abs. 2 Z 2 WAG);
   - c) das Investmentfonds- und Beteiligungsfondsgeschäft (§ 1 Abs. 1 Z 13 und 14 BWG);
   - d) das Effektenkommissionsgeschäft und Depotgeschäft (§ 1 Abs. 1 Z 5 und 7 BWG).
 - 2. Die Transaktionen entsprechen nach Art und Umfang dem Geschäftsbetrieb vergleichbarer Kreditinstitute, es sei denn, dass es sich in den Fällen der Z 1 lit. b und d um ein Geschäft handelt, das über eine auf Initiative des Kunden von diesem abgegebene Weisung abgeschlossen wird.
@@ -399,10 +399,10 @@ Die Anzeige hat unverzüglich, spätestens aber innerhalb von 20 Börsetagen ab 
 (3) Sind die Wertpapiere einer Aktiengesellschaft mit Sitz in einem anderen Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des EWR zwar zum Handel auf einem geregelten Markt in Österreich zugelassen, findet Abs. 2 aber keine Anwendung, so kann die Übernahmekommission die Veröffentlichung der Angebotsunterlage nur untersagen, wenn die Veröffentlichung im Staat der zuständigen Aufsichtsstelle unzulässig ist. Die Übernahmekommission kann die Aufnahme zusätzlicher Angaben in die Angebotsunterlage verlangen, wenn diese Angaben für den inländischen Wertpapiermarkt spezifisch sind und wenn sie sich auf Förmlichkeiten, die bei der Annahme des Angebots und für den Erhalt der bei Schließung des Angebots fälligen Gegenleistung zu beachten sind, oder auf die steuerliche Behandlung der den Inhabern von Beteiligungspapieren angebotenen Gegenleistung beziehen; ebenso kann die Übernahmekommission die Übersetzung der Angebotsunterlage in die deutsche oder englische Sprache verlangen.
 
 ## § 27d
-<!-- {"label":"§ 27d","id":"NOR40078278","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 27d","id":"NOR40091682","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Internationale Zusammenarbeit der Aufsichtsstellen**
-§ 27d. Die Übernahmekommission und die Finanzmarktaufsichtsbehörde haben mit den Aufsichtsstellen und anderen Stellen zur Beaufsichtigung der Kapitalmärkte der anderen Mitgliedstaaten der Europäischen Gemeinschaft und Vertragsstaaten des EWR, insbesondere mit den zuständigen Stellen gemäß den Richtlinien 93/22/EWG, 2001/34/EG, 2003/6/EG und 2003/71/EG, zusammenzuarbeiten und ihnen Auskünfte zu erteilen, wenn dies zur Anwendung dieses Bundesgesetzes oder anderer auf Grund der Richtlinie 2004/25/EG erlassener Vorschriften, insbesondere in den in § 27b und § 27c genannten Fällen, erforderlich ist. Die Zusammenarbeit umfasst die Zustellung der von den zuständigen Stellen verfassten Schriftstücke sowie angemessene Unterstützung in anderer Form.
+§ 27d. Die Übernahmekommission und die Finanzmarktaufsichtsbehörde haben mit den Aufsichtsstellen und anderen Stellen zur Beaufsichtigung der Kapitalmärkte der anderen Mitgliedstaaten der Europäischen Gemeinschaft und Vertragsstaaten des EWR, insbesondere mit den zuständigen Stellen gemäß den Richtlinien 2001/34/EG, 2003/6/EG, 2003/71/EG und 2004/39/EG, zusammenzuarbeiten und ihnen Auskünfte zu erteilen, wenn dies zur Anwendung dieses Bundesgesetzes oder anderer auf Grund der Richtlinie 2004/25/EG erlassener Vorschriften, insbesondere in den in § 27b und § 27c genannten Fällen, erforderlich ist. Die Zusammenarbeit umfasst die Zustellung der von den zuständigen Stellen verfassten Schriftstücke sowie angemessene Unterstützung in anderer Form.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40078279","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
