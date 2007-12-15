@@ -244,16 +244,16 @@ language_status: "official"
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40078423","since":"2006-06-27","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 22","id":"NOR40091653","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
 § 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte.
 (2) Dem Richter bleiben vorbehalten:
 - 1. der Beschluß über die erste Eintragung
-  - a) der im § 2 Z 6, 8, 9 und 11 FBG genannten Rechtsträger, soweit sich die Eintragung nicht auf die Zweigniederlassung des Rechtsträgers bezieht;
+  - a) der im § 2 Z 4, 6, 7, 8 und 9 FBG genannten Rechtsträger, soweit sich die Eintragung nicht auf die Zweigniederlassung des Rechtsträgers bezieht;
   - b) einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital ab 70 000 Euro;
   - c) einer Zweigniederlassung einer ausländischen Gesellschaft mit beschränkter Haftung;
-  - d) einer Privatstiftung;
+(Anm.: lit. d aufgehoben durch BGBl. I Nr. 72/2007)
 - 2. Beschlüsse über die Eintragungen
   - a) von Änderungen einer Satzung, eines Gesellschaftsvertrags, eines Genossenschaftsvertrags und einer Stiftungsurkunde, mit Ausnahme von Änderungen eines Gesellschaftsvertrags einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von weniger als 70 000 Euro,
   - b) der Auflösung von Kapitalgesellschaften, Genossenschaften, Versicherungsvereinen auf Gegenseitigkeit und Privatstiftungen, ausgenommen die Fälle, in denen die Auflösung schon auf Grund gesetzlicher Vorschriften erfolgt ist,
@@ -262,12 +262,12 @@ language_status: "official"
   - a) gesetzlichen Vertretern, besonderen Vertretern und Aufsichtsratsmitgliedern;
   - b) Gründungs-, Stiftungs-, Sonder- oder Abschlußprüfern, Stiftungskuratoren, Revisoren und Abwicklern (Liquidatoren), wenn die Entscheidung nicht ausschließlich die Auswahl einer bestimmten Person betrifft;
 - 4. Maßnahmen auf Grund von Anmeldungen auf Eintragung in das Firmenbuch im Zusammenhang mit
-  - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz und nach den §§ 59, 60 VAG,
-  - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften und nach § 61 VAG,
+  - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz, nach den §§ 59, 60, 61f VAG, nach § 27c SpG und nach dem EU-VerschG,
+  - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, nach §§ 61, 61e VAG und nach § 27a SpG,
   - c) Angelegenheiten nach dem Artikel I (SpaltG) und Artikel V Z 1 lit. b (§ 3 Z 15 FBG) des GesRÄG 1993;
 - 5. Angelegenheiten nach dem EWIVG;
-- 6. Angelegenheiten nach dem SEG, ausgenommen § 49 SEG;
-- 7. Angelegenheiten nach dem SCEG, ausgenommen Beschlüsse über Eintragungen nach § 3 Z 8 und § 5a Z 3 FBG.
+- 6. Angelegenheiten nach dem SEG und dem SCEG, ausgenommen Beschlüsse über Eintragungen nach § 3 Z 8 und § 5a Z 3 FBG;
+- 7. Angelegenheiten nach dem GesAusG.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12033916","since":"1986-01-01"} -->
