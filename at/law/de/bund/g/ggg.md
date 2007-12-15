@@ -372,7 +372,7 @@ VIII. Abschriftgebühr im Strafverfahren
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40087525","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40091650","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -771,14 +771,14 @@ Genossenschaft (SCE) in einen anderen
 Mitgliedstaat, die beabsichtigte
 Verschmelzung durch Übertragung des
 Vermögens einer Gesellschaft auf eine
-Europäische Gesellschaft (SE) mit Sitz
-im Ausland, die beabsichtigte
-Verschmelzung durch Übertragung
-des Vermögens einer Genossenschaft
-auf eine Europäische Genossenschaft
-(SCE) mit Sitz im Ausland und die
-Erfüllung der Gründungsbedingungen für
-die beabsichtigte Gründung einer
+Kapitalgesellschaft oder eine Europäische
+Gesellschaft (SE) mit Sitz im Ausland, die
+beabsichtigte Verschmelzung durch
+Übertragung des Vermögens einer
+Genossenschaft auf eine Europäische
+Genossenschaft (SCE) mit Sitz im Ausland
+und die Erfüllung der Gründungsbedingungen
+für die beabsichtigte Gründung einer
 Holding-SE 131 Euro
 16. Änderung der zu Z 14 und 15
 genannten Urkunden 43 Euro
