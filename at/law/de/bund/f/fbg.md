@@ -79,14 +79,14 @@ bei eingetragenen Personengesellschaften außerdem:
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40070259","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40091685","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
 - 2. die Höhe des Grund- oder Stammkapitals, dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse sowie bei Aktiengesellschaften die Art der Aktien (Nennbetragsaktien oder Stückaktien) und bei Stückaktien deren Zahl;
 - 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 UGB) sowie deren Abschlußstichtag;
-- 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG sowie die Spaltung nach dem SpaltG;
-- 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Gesellschaft auf eine Europäische Gesellschaft (SE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE;
+- 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG, die Spaltung nach dem SpaltG sowie die grenzüberschreitende Verschmelzung nach dem EU-VerschG;
+- 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
 - 6. bei Gesellschaften mit beschränkter Haftung außerdem Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen; gehören alle Anteile an einer Aktiengesellschaft alleine oder neben der Gesellschaft einem Aktionär, dieser Umstand sowie sein Name, gegenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer.
 
