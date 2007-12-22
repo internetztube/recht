@@ -257,9 +257,10 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 § 12. Die §§ 6 bis 9 sind auf Verfahren, die vor dem In-Kraft-Treten dieser Verordnung bereits anhängig waren, aber noch nicht rechtskräftig entschieden worden sind, nicht anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40073052","since":"2006-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40093164","since":"2007-12-22","amended_by":"BGBl. II Nr. 385/2007"} -->
 
-§ 13. Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
+§ 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
+(2) § 2 Abs. 4 und 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 385/2007, tritt mit 1. Jänner 2008 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40073053","since":"2006-01-01"} -->
