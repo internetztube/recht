@@ -867,22 +867,23 @@ Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht w
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40023400","since":"2001-09-01"} -->
+<!-- {"label":"§ 81","id":"NOR40095734","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-8. Abschnitt
-Schluss- und Übergangsbestimmungen
-§ 81. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft.
-(2) Die §§ 1 bis 18, § 19 Abs. 1 bis 6 und die §§ 20 bis 28 des Apothekerkammergesetzes, BGBl. Nr. 152/1947, treten mit dem der Kundmachung folgenden Monatsersten außer Kraft.
+**8. Abschnitt**
+**Schluss- und Übergangsbestimmungen**
+§81. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft.
+(2) Die §§1 bis 18, §19 Abs.1 bis 6 und die §§20 bis 28 des Apothekerkammergesetzes, BGBl. Nr.152/1947, treten mit dem der Kundmachung folgenden Monatsersten außer Kraft.
 (3) Durchführungsverordnungen zu diesem Bundesgesetz dürfen bereits vor In-Kraft-Treten dieses Bundesgesetzes erlassen werden. Sie dürfen jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
 (4) Mit dem In-Kraft-Treten dieses Bundesgesetzes gilt die zu diesem Zeitpunkt in Kraft befindliche
-- 1. Funktionsgebührenrichtlinie als Festsetzung gemäß § 12 Abs. 2 Z 2,
-- 2. Dienstordnung als Festsetzung gemäß § 12 Abs. 2 Z 3 und
-- 3. Berufsordnung als Richtlinie gemäß § 10 Abs. 2 Z 4.
-(5) Die Funktionsperiode der nach diesem Bundesgesetz gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 beginnt am 1. April 2002.
-(6) Die Funktionsperiode der nach dem Apothekerkammergesetz 1947 bestellten Disziplinarrates endet am 7. März 2004, jene des Disziplinarberufungssenates am 5. Juni 2004.
-(7) Auf im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bereits anhängige Disziplinarverfahren sind die Verfahrensbestimmungen des Apothekerkammergesetzes 1947 in der geltenden Fassung anzuwenden.
+- 1. Funktionsgebührenrichtlinie als Festsetzung gemäß §12 Abs.2 Z2,
+- 2. Dienstordnung als Festsetzung gemäß §12 Abs.2 Z3 und
+- 3. Berufsordnung als Richtlinie gemäß §10 Abs.2 Z4.
+(5) Die Funktionsperiode der nach diesem Bundesgesetz gewählten Organe gemäß §9 Abs.1 Z1 bis 10 beginnt am 1.April 2002.
+(6) Die Funktionsperiode der nach dem Apothekerkammergesetz1947 bestellten Disziplinarrates endet am 7.März 2004, jene des Disziplinarberufungssenates am 5.Juni 2004.
+(7) Auf im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bereits anhängige Disziplinarverfahren sind die Verfahrensbestimmungen des Apothekerkammergesetzes1947 in der geltenden Fassung anzuwenden.
 (8) Im Zeitpunkt des In-Kraft-Tretens dieses Gesetzes bestehende Verträge zwischen Apothekerkammer und Arbeitnehmern sowie Verträge mit sonstigen Vertragspartnern bleiben in Geltung.
 (9) Soweit dieses Bundesgesetz auf andere Bundesgesetzes verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden. Soweit dieses Bundesgesetz auf Rechtsakte der Europäischen Union verweist, sind diese in ihrer im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes geltenden Fassung anzuwenden.
+(10) Die §§40, 45, 46, 47, 56, 60 und 61 in der Fassung des Bundesgesetzes, BGBl.I Nr.112/2007 treten mit 1.Jänner 2008 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40023401","since":"2001-09-01"} -->
@@ -894,3 +895,11 @@ Schluss- und Übergangsbestimmungen
   - a) hinsichtlich der §§ 3 und 4 im Einvernehmen mit den jeweils zuständigen Bundesminister,
   - b) hinsichtlich des § 46 und des § 47 Abs. 6 sowie der Bestellung des Vorsitzenden des Disziplinarberufungssenates der Apothekerkammer beim Bundesministerium für soziale Sicherheit und Generationen und seines Stellvertreters im Einvernehmen mit dem Bundesminister für Justiz
 betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095735","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 40, 45, 46, 47, 56, 60 und 61, BGBl. I Nr. 111/2001)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
