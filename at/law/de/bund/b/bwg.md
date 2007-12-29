@@ -3483,7 +3483,7 @@ Nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 60/2007 ist eine Anzeige und
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40089832","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 107","id":"NOR40094685","since":"2007-12-29","amended_by":"BGBl. I Nr. 108/2007"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3544,6 +3544,10 @@ Nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 60/2007 ist eine Anzeige und
 (52) § 2 Z 18 bis 21, § 2 Z 38 und 39, § 2 Z 46 und 47, § 2 Z 50 bis 52, § 8, die Überschriften zu den früheren § 12 und § 14, § 25 Abs. 2, § 26b, § 27 Abs. 10, § 73 Abs. 6, § 103 Z 9 lit. a und d, 11a, 11d, 14, 15, 16, 17, 18, 18a, 19, 20a, 22, 22a, 25a, 28a, 30c, 31, 33, Anlage 1 zu § 22 Z 2 lit. c, Anlage 3 zu § 22 und die Anlage zu § 73 Abs. 6 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
 (53) § 22b Abs. 8, § 22l, § 29a, § 75 und die jeweiligen Überschriften zu den vorgenannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 treten mit 1. Jänner 2008 in Kraft.
 (54) § 1 Abs. 1 Z 7 und 7a und Abs. 3, § 2 Z 7, 29 bis 32 und 37, § 3 Abs. 1 Z 9, Abs. 4 Z 2, Abs. 4a Z 2 und Abs. 7 lit. d, § 9 Abs. 1, 6, 7 und 8, § 10 Abs. 6, § 23 Abs. 9 Z 2, § 25 Abs. 10 Z 4, § 44 Abs. 6, § 51 Abs. 5, § 56 Abs. 4 und 5, § 63 Abs. 4 Z 2a, Abs. 6 und 7, § 93 Abs. 2a, 3b, 5 Z 6 und Z 8 bis 11 und Abs. 7a, § 93a Abs. 9, § 93c, § 94 Abs. 1 und § 105 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 treten mit 1. November 2007 in Kraft. § 101 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 tritt mit 1. Jänner 2008 in Kraft. § 1 Abs. 1 Z 19, § 3 Abs. 5, § 9a samt Überschrift, § 44 Abs. 5a, § 63 Abs. 6a treten mit Ablauf des 31. Oktober 2007 außer Kraft.
+(55) Das Inhaltsverzeichnis hinsichtlich der §§ 28a und 40 bis 41, § 1 Abs. 1 Z 21, § 2 Z 59, 59a und 71 bis 75, § 3 Abs. 1 Z 3, Abs. 4 Z 1, Abs. 4a Z 1 und Abs. 7, § 21 Abs. 1a, § 21d Abs. 1a und 3, § 23 Abs. 4 Z 5, § 25 Abs. 13, § 28a samt Überschrift, die Überschrift vor § 40, § 40 Abs. 1 bis 6 und 8, § 40a, § 40b, § 40c, § 40d samt Überschriften, die Überschrift vor § 41, § 41 Abs. 1 bis 7, § 42 Abs. 3 und 4 Z 3, § 63a Abs. 4, § 69 Abs. 1, 2 und 3, § 70 Abs. 1 bis 1d, 4 und 10, § 70a Abs. 1 und 2, § 73 Abs. 1 Z 17a, § 76 Abs. 1, § 77 Abs. 6, § 77a Abs. 1, § 79 Abs. 2, 3, 4, 4a und 4b, § 93 Abs. 2a Z 4 und 3d Z 3, § 93b Abs. 1, § 98 Abs. 2 Z 4a und 6, § 99 Z 8 und Z 17 bis Z 19, § 103g und § 108 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 treten mit 1. Jänner 2008 in Kraft.
+(56) § 38 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 tritt am 1. Jänner 2008 in Kraft.
+(57) (Verfassungsbestimmung) § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 tritt mit 1. Jänner 2008 in Kraft.
+(58) § 39 Abs. 3, § 40 Abs. 9 und § 41 Abs. 8 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
