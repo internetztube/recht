@@ -144,6 +144,11 @@ sind den Trägern der Sozialversicherung von der Bundesgesundheitsagentur gemä�
 (3) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2000 ist weiterhin auf jene Fälle anzuwenden, in denen Kindererziehungszeiten nach den österreichischen Rechtsvorschriften als Ersatzzeiten gelten und nach Art. 15 Abs. 1 lit. c der Durchführungsverordnung bei Zusammentreffen mit Zeiten einer Pflichtversicherung aus einem anderen Mitgliedstaat verdrängt werden.
 (4) §§ 4 und 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2000 sind weiterhin auf Versicherungsfälle mit einem Stichtag vor dem 1. Jänner 2004 anzuwenden.
 
+## § 9i
+<!-- {"label":"§ 9i","id":"NOR40094785","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+
+§ 9i. § 7a Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007 treten mit 1. Jänner 2008 in Kraft.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12108124","since":"1994-01-01"} -->
 
