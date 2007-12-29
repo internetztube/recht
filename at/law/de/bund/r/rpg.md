@@ -238,7 +238,7 @@ Kinderzulage und Fahrtkostenzuschuß
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40034563","since":"2002-08-14","amended_by":"BGBl. I Nr. 136/2002"} -->
+<!-- {"label":"§ 29","id":"NOR40095561","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Aufhebung von Rechtsvorschriften,
 Inkrafttreten und Vollziehung
@@ -251,11 +251,20 @@ Inkrafttreten und Vollziehung
 - 1. § 4 Abs. 1, § 17 Abs. 2 und § 18 Abs. 1 und 2 mit 1. Juli 2001,
 - 2. § 17 Abs. 1 mit 1. Jänner 2002.
 (2c) § 6 Abs. 3 und § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2002 treten mit 1. September 2002 in Kraft.
+(2d) §§ 5 Abs. 2, 4 Abs. 2 und 6 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
 - 3. die Verordnung RGBl. Nr. 5/1911 zum Vollzuge des Gesetzes über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des § 24 im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095562","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 4, 5 und 6, BGBl. Nr. 644/1987)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160270","since":"1992-03-01"} -->
