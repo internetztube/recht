@@ -3409,7 +3409,7 @@ mit 30. September 2001,
 - 4. § 27c Abs. 2 mit 1. Jänner 2007,
 - 5. § 15 Abs. 2 Z 3, § 37a Abs. 5, § 40 Abs. 1 und 2, § 41 Abs. 1, § 43 Abs. 1, § 44 und § 92a Abs. 1 mit 1. Oktober 2007.
 § 29k Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 gilt für eine Betreuung von schwersterkrankten Kindern, die nach dem 31. Dezember 2005 gewährt wird. Vertragsbediensteten ist auf ihr Ansuchen bei einer Betreuung von schwersterkrankten Kindern, die vor dem 1. Jänner 2006 gewährt wurde, eine Verlängerung der Maßnahme auf insgesamt höchstens neun Monate zu gewähren.
-(42) § 73 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft und mit Ablauf des 31. Dezember 2007 außer Kraft. Erklärungen für das Kalenderjahr 2006 können bis zum 31. März 2006 abgegeben werden.
+(42) § 73 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. Jänner 2006 in Kraft und mit Ablauf des 31. Dezember 2009 außer Kraft. Erklärungen für das Kalenderjahr 2008 können bis zum 31. März 2008 abgegeben werden.
 (44) In der Fassung des Bundesgesetzes BGBl. I Nr. 117/2006 treten in Kraft:
 - 1. § 29 Abs. 2 und 4 mit 1. November 2005,
 - 2. § 29k Abs. 1 und 4 und § 36b Abs. 4a mit 1. Juli 2006,
@@ -3421,7 +3421,11 @@ mit 30. September 2001,
 - 3. § 26 Abs. 2, § 26 Abs. 2f Z 4, § 29f Abs. 1 Z 1 und 2 und Abs. 4 Z 2 und § 82a Abs. 1 Z 4, § 84 Abs. 7, § 84a und § 92c Abs. 5 mit 1. Juli 2007,
 - 4. die die §§ 20a, 20b und 47a betreffenden Zeilen des Inhaltsverzeichnisses, § 20a samt Überschrift, § 20b samt Überschrift, § 29e Abs. 2 Z 2, § 37a Abs. 1 und § 47a samt Überschrift mit 1. September 2007 und
 - 5. § 40 Abs. 3 Z 1 mit 1. Oktober 2007.
-(47) Vereinbarungen gemäß § 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 können bereits von dem der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag an geschlossen werden, sie dürfen jedoch frühestens mit 1. Jänner 2008, bei Vertragslehrern des Entlohnungsschemas I L mit 1. September 2007, rechtswirksam werden. Die §§ 20a und 20b sind mit den in § 47a vorgesehenen Maßgaben ab 1. Jänner 2013 nur mehr auf Vertragslehrer des Entlohnungsschemas I L anzuwenden. Für alle anderen Vertragsbediensteten hat die Rahmenzeit im Sinne des § 20a Abs. 1 spätestens mit Ablauf des 31. Dezember 2012 zu enden.
+(47) Vereinbarungen gemäß § 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 können bereits von dem der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag an geschlossen werden, sie dürfen jedoch frühestens mit 1. Jänner 2008, bei Vertragslehrern des Entlohnungsschemas I L mit 1. September 2007, rechtswirksam werden. Die §§ 20a und 20b sind mit den in § 47a vorgesehenen Maßgaben ab 1. Jänner 2014 nur mehr auf Vertragslehrer des Entlohnungsschemas I L anzuwenden. Für alle anderen Vertragsbediensteten hat die Rahmenzeit im Sinne des § 20a Abs. 1 spätestens mit Ablauf des 31. Dezember 2013 zu enden.
+(48) In der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten in Kraft:
+- 1. § 2 mit 10. August 2002,
+- 2. § 15 Abs. 4 und 5, § 67 Abs. 1, § 77 Abs. 3, § 80a samt Überschrift und § 100 Abs. 46 Z 3 mit 1. Juli 2007,
+- 3. § 3b Abs. 1 und 2, § 11 Abs. 1, § 14 Abs. 1, § 17 Abs. 3, § 22 Abs. 1 und 2, § 26 Abs. 10 und 11, § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1 und 2, § 56, § 56e Abs. 1, § 61 Abs. 1, § 63 Abs. 2, § 68 Abs. 6, § 69 Abs. 7, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 86 Abs. 3, § 95 Abs. 1 und 1a, § 95a mit 1. Jänner 2008.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
