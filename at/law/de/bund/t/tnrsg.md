@@ -250,18 +250,22 @@ versehen werden.
 § 16. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Union verweist, sind deren Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40059204","since":"2004-12-31","amended_by":"BGBl. I Nr. 167/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40094372","since":"2007-12-29","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 § 17. (1) Die Bestimmungen der § 1 Z 11, § 2 Abs. 2 und 3, § 13 und § 13a treten mit 1. Jänner 2005 in Kraft.
 (2) Die Bestimmungen der § 1 Z 7 und 7a sowie § 11 treten mit 31. Juli 2005 in Kraft.
 (3) Die Bestimmung des § 14a tritt mit 1. Jänner 2007 in Kraft.
 (4) Die Bestimmungen des § 11 Abs. 4 Z 5 und 6 treten mit Ablauf des 31. Dezembers 2006 außer Kraft.
+(5) § 5 Abs. 2 Z 10 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 tritt mit 1. Juli 2008 in Kraft.
+(6) § 7a und § 14 Abs. 1 Z 1a dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 treten mit 1. Jänner 2008 in Kraft und mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40044340","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40094374","since":"2007-12-29","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
+(3) Tabakerzeugnisse, die dem § 5 Abs. 2 Z 10 in Verbindung mit § 5 Abs. 3 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 nicht entsprechen und vor Ablauf des 30. Juni 2008 vermarktet worden sind, dürfen bis zum Ablauf des 31. Dezember 2008 in Verkehr gebracht werden.
+(4) Tabakerzeugnisse, die im Zeitraum zwischen dem 1. Jänner 2008 und dem 31. Dezember 2010 den Gegenstand einer nach § 14 Abs. 1 Z 1a strafbaren Handlung bilden, sind einzuziehen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40044341","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
