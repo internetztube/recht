@@ -1699,7 +1699,7 @@ Verfahren
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde aber dieser zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40079555","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 181","id":"NOR40093818","since":"2007-12-29","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1717,7 +1717,8 @@ Verfahren
 (12) Die §§ 6 Abs. 1, 11h, 15c und 116 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2004 treten mit 1. Mai 2004 in Kraft.
 (13) Die §§ 32a Abs. 2, 54a Abs. 2 und 113 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1.Jänner 2005 in Kraft.
 (14) Die §§ 10 Abs. 1, 12, 13 Abs. 2, 14, 14a, 15b Abs. 1, 18 Abs. 6 und 8, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 78 Abs. 2, 80 Abs. 2, 84 Abs. 1 und 3, 91 Abs. 3, 101 Abs. 2, 106 Abs. 3, 121 Abs. 5, 134 Abs. 1 und 6, 135 Abs. 2 und 161 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2006 treten mit 1. Jänner 2007 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
-(14) § 101 sowie der Sechste und der Siebente Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Jänner 2007 in Kraft.
+(15) § 101 sowie der Sechste und der Siebente Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Jänner 2007 in Kraft.
+(16) Die §§ 3 Abs. 1, 3 und 5, 3a, 7 Abs. 2, 9 Abs. 1 bis 3, 15, 16, 17, 32 Abs. 4, 65, 99 Abs. 5, 99a Abs. 3, 106 Abs. 1, 118 Abs. 1 bis 3, 121 Abs. 3, 126 Abs. 5, 131 Abs. 1, 133a, 147 Abs. 2, 152 Abs. 1 und 2, 152a Abs. 1 und 3, 162 Abs. 1, 179 Abs. 1 und 2 und 180 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1727,12 +1728,12 @@ Verfahren
 - b) der §§ 66 bis 74 und 164 bis 170 das Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz zu pflegen.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40050437","since":"2004-03-02"} -->
+<!-- {"label":"Art. 7","id":"NOR40095453","since":"2007-12-29"} -->
 
 **Artikel VII**
 **Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 15/2004, zu den §§ 6, 11h, 15c und 116, BGBl. Nr. 144/1969)**
-Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**(Anm.: aus BGBl. I Nr. 109/2007, zu den §§ 3, 3a, 7, 9, 15, 16, 17, 32, 65, 99, 99a, 106, 118, 121, 126, 131, 133a, 147, 152, 152a, 162, 179 und 180, BGBl. Nr. 144/1969)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033878","since":"2002-08-14"} -->
