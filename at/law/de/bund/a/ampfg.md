@@ -153,7 +153,7 @@ Sonstige Beiträge und Überweisungen
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40087638","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40094339","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 Inkrafttreten
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -187,6 +187,8 @@ Inkrafttreten
 (28) § 1 Abs. 2 Z 12 und § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2005 treten mit 1. Jänner 2006 in Kraft.
 (29) § 1 Abs. 2 Z 2 und 12 sowie § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2005 treten mit 1. Jänner 2006 in Kraft.
 (30) § 6 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, tritt mit 1. Jänner 2007 in Kraft.
+(31) § 1 Abs. 2 Z 12 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
+(32) § 2 Abs. 1, 5 und 7, § 4 und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2009 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40017953","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
