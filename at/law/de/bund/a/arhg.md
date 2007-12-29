@@ -740,3 +740,11 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 
 **(Anm.: aus BGBl. Nr. 756/1992, zu § 55 Abs. 1, BGBl. Nr. 529/1979)**
 § 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können Durchführungsverordnungen erlassen und organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I bis III und V sowie dem § 2 vorbereitet werden. Solche Verordnungen und Maßnahmen dürfen aber erst mit dem im § 1 genannten Zeitpunkt in Wirksamkeit gesetzt werden.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095073","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 9, 26 32, 34 37, 39, 40, 48, 49, 51, 54, 55, 56, 58, 59, 60, 63, 66 70 und 73 76, BGBl. Nr. 529/1979)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
