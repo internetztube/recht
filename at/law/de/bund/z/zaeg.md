@@ -906,7 +906,7 @@ ist verboten.
 (2) Mit Ablauf des 31. Dezember 2005 anhängige Verfahren gemäß §§ 22, 27, 29, 30, 37, 56, 58a, 59, 62 und 63 ÄrzteG 1998, in der Fassung der 6. Ärztegesetz-Novelle, die Angehörige des zahnärztlichen Berufs betreffen, sind mit 1. Jänner 2006 nach den entsprechenden Bestimmungen dieses Bundesgesetzes fortzusetzen und abzuschließen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40078165","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+<!-- {"label":"§ 72","id":"NOR40095655","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 4. Abschnitt
 Schlussbestimmungen
@@ -917,9 +917,18 @@ In-Kraft-Treten
 - 2. im 1. Hauptstück der 7a. Abschnitt sowie
 - 3. in § 51 Abs. 3 Z 1 die Paragraphen- und Satzzeichenfolge „§ 50a Abs. 1 (Anm.: richtig: § 50a Abs. 2), § 50e Abs. 1 bis 4,“
 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 außer Kraft.
+(3) Mit 1. Jänner 2008 tritt § 46 Abs. 3 Z 2 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007 in Kraft.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40070446","since":"2006-01-01"} -->
 
 **Vollziehung**
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit und Frauen betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095657","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu § 46, BGBl. I Nr. 126/2005)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
