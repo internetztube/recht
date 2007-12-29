@@ -1067,7 +1067,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 94. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40087585","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 95","id":"NOR40095649","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 5. Hauptstück
 Schlussbestimmungen
@@ -1105,6 +1105,7 @@ In-Kraft-Treten und Außer-Kraft-Treten
 (12) Die §§ 58 bis 64 LMG 1975 sind auf strafbare Handlungen, die vor dem In-Kraft-Treten dieses Bundesgesetzes begangen worden sind, weiter anzuwenden.
 (13) § 8 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, tritt mit 1. Jänner 2008 in Kraft.
 (14) § 61 Abs. 1, 4 und 5 sowie § 67 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. Jänner 2009 in Kraft.
+(15) Die §§ 41, 71 und 88 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
@@ -1213,6 +1214,14 @@ In-Kraft-Treten und Außer-Kraft-Treten
 - 7. der Bundesminister für Finanzen hinsichtlich der §§45 Abs.10 und 64 Abs.2 und 3 sowie hinsichtlich der §§30 und 46 Abs.3, soweit diese Bestimmungen die Zuständigkeit des Bundesministers für Finanzen berühren;
 - 8. die Bundesministerin für Justiz hinsichtlich der §§71 Abs.2 und 81 bis 89;
 - 9. hinsichtlich aller übrigen Bestimmungen die Bundesministerin für Gesundheit und Frauen.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095650","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 41, 71 und 88, BGBl. I Nr. 13/2006)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40088471","since":"2007-07-03","amended_by":"BGBl. II Nr. 151/2007"} -->
