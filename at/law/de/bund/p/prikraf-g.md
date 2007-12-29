@@ -254,11 +254,12 @@ Geschäftsordnung der Fondskommission
 § 23. Der Privatkrankenanstalten-Finanzierungsfonds ist von allen bundesgesetzlich geregelten Abgaben befreit.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40059191","since":"2005-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40094012","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
 
-In-Kraft-Tretens- und Übergangsbestimmung
-§ 24. (1) Das Gesetz tritt mit 1. Jänner 2005 in und mit 31. Dezember 2008 außer Kraft. Der PRIKRAF hat jedenfalls die Verpflichtungen, die vor und während der Geltungsdauer dieses Gesetzes entstanden sind, auch nach dem 31. Dezember 2008 zu erfüllen.
-(2) Verfahren vor der Schiedskommission, die bei Außer-Kraft-Treten dieses Gesetzes noch anhängig sind, sind zu Ende zu führen.
+**In-Kraft-Tretens- und Übergangsbestimmung**
+§ 24. (1) Das Gesetz tritt mit 1. Jänner 2005 in und mit 31. Dezember 2013 außer Kraft. Der PRIKRAF hat jedenfalls die Verpflichtungen, die vor und während der Geltungsdauer dieses Gesetzes entstanden sind, auch nach dem 31. Dezember 2013 zu erfüllen.
+(2) Verfahren vor der Schiedskommission, die bei Außerkrafttreten dieses Gesetzes noch anhängig sind, sind zu Ende zu führen.
+(3) Die §§ 12 Abs. 1 und 13 Abs. 3 sowie die Anlage 1 i.d.F. des BGBl. I Nr. 101/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40059192","since":"2005-01-01"} -->
