@@ -972,6 +972,34 @@ Vollziehung
 - 4. Maßnahmen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Sie dürfen frühestens mit dem Inkrafttreten der betreffenden Bestimmung in Wirksamkeit gesetzt werden.
 - 5. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40095150","since":"2007-12-29"} -->
+
+**Artikel XVI**
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 1 – 3, 21, 23a, 25, 31 – 35, 38, 39, 40, 41, 43 und 52 – 54, BGBl. Nr. 136/1975)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
+- 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
+
+## Art. 17 § 19
+<!-- {"label":"Art. 17 § 19","id":"NOR40095151","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 21, 40 und 41, BGBl. Nr. 136/1975)**
+§ 19. §§ 21 Abs. 2, 40 Abs. 1 und 41 Abs. 1 Gebührenanspruchsgesetz (Art. XIII) sind auf Entscheidungen anzuwenden, die nach dem 31. Dezember 2007 ergangen sind.
+
+## Art. 17 § 20
+<!-- {"label":"Art. 17 § 20","id":"NOR40095152","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 25, BGBl. Nr. 136/1975)**
+§ 20. § 25 Abs. 1 Gebührenanspruchsgesetz (Art. XIII) ist auf Aufträge anzuwenden, die nach dem 31. Dezember 2007 erteilt werden.
+
+## Art. 17 § 21
+<!-- {"label":"Art. 17 § 21","id":"NOR40095153","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 36, 43, 53 und 54, BGBl. Nr. 136/1975)**
+§ 21. §§ 36, 43 Abs. 1, 53 Abs. 1 und 54 Gebührenanspruchsgesetz (Art. XIII) sind auf Tätigkeiten anzuwenden, die nach dem 31. Dezember 2007 vorgenommen werden.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160357","since":"1998-01-01"} -->
 
