@@ -133,10 +133,10 @@ Keine Strafe ohne Schuld.
 (3) Bei Finanzvergehen, deren Ahndung nicht dem Gericht vorbehalten ist, darf eine Freiheitsstrafe nur in den Fällen des §58 Abs.2 lit.a verhängt werden; sie darf das Höchstmaß von drei Monaten nicht übersteigen.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40051961","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40093319","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-Geldstrafen.
-§ 16. Die Mindestgeldstrafe beträgt 10 Euro. Die Geldstrafen fließen dem Bund zu.
+**Geldstrafen.**
+§ 16. Die Mindestgeldstrafe beträgt 20 Euro. Die Geldstrafen fließen dem Bund zu.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR12054009","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
@@ -397,16 +397,16 @@ Daneben ist nach Maßgabe des §15 auf Freiheitsstrafe bis zu drei Jahren, bei e
 (2) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs.1 bezeichneten erschwerenden Umstände umfaßt.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR40024954","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40093320","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-Wertzeichenvergehen.
-§ 39. (1) Des Wertzeichenvergehens macht sich schuldig, wer verwendete inländische Stempelwertzeichen vorsätzlich wiederverwendet oder mit dem Vorsatz, daß sie wiederverwendet werden, sich verschafft, feilhält oder einem anderen überläßt.
-(2) Das Wertzeichenvergehen wird mit einer Geldstrafe bis zu 14 500 Euro geahndet. Auf Verfall der zur Wiederverwendung bestimmten Wertzeichen ist nach Maßgabe des § 17 zu erkennen; ein Wertersatz ist jedoch nicht aufzuerlegen.
+**Wertzeichenvergehen.**
+§39. (1) Des Wertzeichenvergehens macht sich schuldig, wer verwendete inländische Stempelwertzeichen vorsätzlich wiederverwendet oder mit dem Vorsatz, daß sie wiederverwendet werden, sich verschafft, feilhält oder einem anderen überläßt.
+(2) Das Wertzeichenvergehen wird mit einer Geldstrafe bis zu 20000Euro geahndet. Auf Verfall der zur Wiederverwendung bestimmten Wertzeichen ist nach Maßgabe des §17 zu erkennen; ein Wertersatz ist jedoch nicht aufzuerlegen.
 
 ## Art. 1 § 40
-<!-- {"label":"Art. 1 § 40","id":"NOR40024956","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 40","id":"NOR40093321","since":"2007-12-29"} -->
 
-§ 40. Wer verwendete inländische Stempelwertzeichen fahrlässig wiederverwendet, macht sich eines Finanzvergehens schuldig und wird mit einer Geldstrafe bis zu 7 250 Euro bestraft.
+§40. Wer verwendete inländische Stempelwertzeichen fahrlässig wiederverwendet, macht sich eines Finanzvergehens schuldig und wird mit einer Geldstrafe bis zu 10000Euro bestraft.
 
 ## Art. 1 § 41
 <!-- {"label":"Art. 1 § 41","id":"NOR12057368","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
@@ -456,33 +456,33 @@ Wertzeichenvergehen.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
 ## Art. 1 § 48
-<!-- {"label":"Art. 1 § 48","id":"NOR40024958","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 48","id":"NOR40093322","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-Verletzung der Verschlußsicherheit.
+**Verletzung der Verschlußsicherheit.**
 § 48. (1) Der Verletzung der Verschlußsicherheit macht sich schuldig, wer vorsätzlich oder fahrlässig
 - a) Verschlußmittel oder Nämlichkeitszeichen, die in einem Abgaben- oder Monopolverfahren oder in einem verwaltungsbehördlichen Finanzstrafverfahren angelegt oder anerkannt wurden, beschädigt, ablöst oder unwirksam macht;
 - b) Räume, Anlagen, Umschließungen oder Vorrichtungen, die durch Verschlußmittel gesichert sind, die in einem Abgaben- oder Monopolverfahren oder in einem verwaltungsbehördlichen Finanzstrafverfahren angelegt oder anerkannt wurden, so verändert, daß die Verschlußsicherheit nicht mehr gegeben ist;
 - c) Beförderungsmittel, die nach den zollrechtlichen Vorschriften zur Beförderung von Waren unter Zollverschluß zugelassen wurden, so verändert, daß die Voraussetzungen für eine solche Zulassung nicht mehr gegeben sind;
 - d) Beförderungsmittel, die mit geheimen oder schwer zu entdeckenden, zur Aufnahme von Waren geeigneten Räumen oder mit geheimen oder schwer zu entdeckenden Zugängen versehen sind, entgegen den zollrechtlichen Vorschriften verwendet.
-(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 14 500 Euro, bei fahrlässiger Begehung 3 625 Euro beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 272 StGB.
+(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 20 000 Euro, bei fahrlässiger Begehung 5 000 Euro beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 272 StGB.
 
 ## Art. 1 § 48a
-<!-- {"label":"Art. 1 § 48a","id":"NOR40024960","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 48a","id":"NOR40093323","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-Herbeiführung unrichtiger Präferenznachweise
+**Herbeiführung unrichtiger Präferenznachweise**
 § 48a. (1) Der Herbeiführung unrichtiger Präferenznachweise macht sich schuldig, wer
 - 1. in einem Verfahren zur Erteilung eines Präferenznachweises oder
 - 2. bei Ausstellung eines Präferenznachweises oder einer Lieferantenerklärung oder
 - 3. in einem Nachprüfungsverfahren
 vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder unrichtige oder unvollständige Unterlagen vorlegt.
-(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 29 000 Euro, bei fahrlässiger Begehung 2 900 Euro beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 228 StGB.
+(2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 40 000 Euro, bei fahrlässiger Begehung 4 000 Euro beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 228 StGB.
 
 ## Art. 1 § 48b
-<!-- {"label":"Art. 1 § 48b","id":"NOR40051392","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"Art. 1 § 48b","id":"NOR40093324","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-Verletzung der Auskunftspflicht im Bargeldverkehr
-§ 48b. (1) Der Verletzung der Auskunftspflicht im Bargeldverkehr macht sich schuldig, wer bei der zollamtlichen Überwachung des Bargeldverkehrs vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht.
-(2) Die Tat wird mit Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 10.000 Euro, bei fahrlässiger Begehung 5.000 Euro beträgt.
+**Verletzung von Verpflichtungen im Bargeldverkehr**
+§ 48b. (1) Der Verletzung von Verpflichtungen im Bargeldverkehr macht sich schuldig, wer bei der zollamtlichen Überwachung des Bargeldverkehrs vorsätzlich oder fahrlässig eine Anmeldepflicht verletzt oder sonst unrichtige oder unvollständige Angaben macht.
+(2) Die Tat wird mit Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 50 000 Euro, bei fahrlässiger Begehung 5.000 Euro beträgt.
 
 ## Art. 1 § 49
 <!-- {"label":"Art. 1 § 49","id":"NOR12043080","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -494,13 +494,13 @@ Verletzung der Auskunftspflicht im Bargeldverkehr
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe geahndet, deren Höchstmaß die Hälfte des nicht oder verspätet entrichteten oder abgeführten Abgabenbetrages oder der geltend gemachten Abgabengutschrift beträgt.
 
 ## Art. 1 § 50
-<!-- {"label":"Art. 1 § 50","id":"NOR40024963","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 50","id":"NOR40093325","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 § 50. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer vorsätzlich unter Verletzung der abgabenrechtlichen Offenlegungs- oder Wahrheitspflicht für die Entrichtung von Abgabenschuldigkeiten ungerechtfertigt Zahlungserleichterungen erwirkt.
-(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 3 625 Euro geahndet.
+(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 5 000 Euro geahndet.
 
 ## Art. 1 § 51
-<!-- {"label":"Art. 1 § 51","id":"NOR40024964","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 51","id":"NOR40093326","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 § 51. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer, ohne hiedurch den Tatbestand eines anderen Finanzvergehens zu erfüllen, vorsätzlich
 - a) eine abgaben- oder monopolrechtliche Anzeige-, Offenlegungs- oder Wahrheitspflicht verletzt,
@@ -509,14 +509,14 @@ Verletzung der Auskunftspflicht im Bargeldverkehr
 - d) eine abgaben- oder monopolrechtliche Pflicht zur Ausstellung oder Aufbewahrung von Belegen verletzt,
 - e) Maßnahmen der in den Abgaben- oder Monopolvorschriften vorgesehenen Zollaufsicht oder sonstigen amtlichen Aufsicht erschwert oder verhindert oder die Pflicht, an solchen Maßnahmen mitzuwirken, verletzt,
 - f) eine zollrechtliche Gestellungspflicht verletzt.
-(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 3 625 Euro geahndet.
+(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 5 000 Euro geahndet.
 
 ## Art. 1 § 52
-<!-- {"label":"Art. 1 § 52","id":"NOR40024966","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 52","id":"NOR40093327","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-Selbstverschuldete Berauschung.
+**Selbstverschuldete Berauschung.**
 § 52. (1) Der selbstverschuldeten Berauschung macht sich schuldig, wer sich vorsätzlich oder fahrlässig durch den Genuß von Alkohol oder den Gebrauch eines anderen berauschenden Mittels in einen die Zurechnungsfähigkeit ausschließenden Rausch versetzt und im Rausch eine Handlung begeht, die ihm außer diesem Zustand als Finanzvergehen zugerechnet würde.
-(2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 1 450 Euro geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
+(2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 2 000 Euro geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
 <!-- {"label":"Art. 1 § 53","id":"NOR40018922","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
@@ -1145,7 +1145,7 @@ Gang des Verfahrens.
 § 126. Kommt der Beschuldigte oder ein Nebenbeteiligter einer Vorladung zu einer gemäß § 125 anberaumten mündlichen Verhandlung oder einer sonstigen amtlichen Aufforderung nicht nach, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis abgehalten zu sein, so hindert dies nicht die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses auf Grund der Verfahrensergebnisse. Der Beschuldigte kann jedoch unter den Voraussetzungen des § 117 Abs. 2 vorgeführt werden, wobei die Unterstützung durch die Organe des öffentlichen Sicherheitsdienstes in Anspruch genommen werden kann.
 
 ## Art. 1 § 127
-<!-- {"label":"Art. 1 § 127","id":"NOR40032077","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 127","id":"NOR40093328","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 § 127. (1) Die mündliche Verhandlung wird vom Vorsitzenden des Spruchsenates, in den Fällen des § 125 Abs. 2 von einem Einzelbeamten der Finanzstrafbehörde erster Instanz geleitet (Verhandlungsleiter). Der mündlichen Verhandlung ist ein Schriftführer und, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert ist, ein Dolmetscher beizuziehen. Der Verhandlungsleiter kann, wenn er es für notwendig erachtet, die mündliche Verhandlung vertagen.
 (2) Die mündliche Verhandlung vor dem Spruchsenat ist öffentlich.
@@ -1156,7 +1156,7 @@ Die Öffentlichkeit ist auszuschließen:
 (4) Ist die mündliche Verhandlung nicht öffentlich oder ist die Öffentlichkeit ausgeschlossen, so haben der Beschuldigte und die Nebenbeteiligten das Recht, zur Verhandlung zwei an der Sache nicht beteiligte Personen ihres Vertrauens beizuziehen. Personen, die im Verfahren als Zeugen oder Sachverständige in Betracht kommen, dürfen als Vertrauenspersonen nicht beigezogen werden.
 (5) Sachverständige können, wenn es zur Erforschung der Wahrheit zweckdienlich erscheint, der Verhandlung schon vor Erstattung ihres Gutachtens zugezogen werden.
 (6) Der Verhandlungsleiter hat dafür zu sorgen, daß Erörterungen, die das Verfahren ohne Nutzen für die Aufklärung der Sache verzögern würden, unterbleiben. Er erteilt das Wort und kann es bei Mißbrauch entziehen; ihm obliegt die Erhaltung der Ruhe und Ordnung im Verhandlungsraum. Dabei ist er befugt, den Beschuldigten ausnahmsweise während der Vernehmung eines Mitbeschuldigten oder eines Zeugen aus dem Verhandlungssaal zu entfernen. Er muß ihn aber, sobald er ihn nach seiner Wiederzulassung über den in seiner Abwesenheit verhandelten Gegenstand vernommen hat, von allem in Kenntnis setzen, was in seiner Abwesenheit vorgebracht wurde, insbesondere von den Aussagen, die inzwischen gemacht worden sind. Der Verhandlungsleiter kann die vorübergehende oder endgültige Entfernung eines Zeugen gestatten oder anordnen.
-(7) Personen, die die mündliche Verhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Verhandlungsleiter zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung aus dem Verhandlungsraum verfügt und über sie eine Ordnungsstrafe bis zu 145 Euro verhängt werden. Wird die Ordnungsstrafe vom Vorsitzenden des Spruchsenates verhängt, ist ein Rechtsmittel nicht zulässig. Bei Entfernung eines Beschuldigten kann die Verhandlung in seiner Abwesenheit fortgesetzt werden. Bei Entfernung eines Verteidigers oder Bevollmächtigten ist dem Beschuldigten oder den Nebenbeteiligten auf Antrag eine angemessene Frist zur Bestellung eines anderen Verteidigers oder Bevollmächtigten einzuräumen.
+(7) Personen, die die mündliche Verhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Verhandlungsleiter zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung aus dem Verhandlungsraum verfügt und über sie eine Ordnungsstrafe bis zu 700 Euro verhängt werden. Wird die Ordnungsstrafe vom Vorsitzenden des Spruchsenates verhängt, ist ein Rechtsmittel nicht zulässig. Bei Entfernung eines Beschuldigten kann die Verhandlung in seiner Abwesenheit fortgesetzt werden. Bei Entfernung eines Verteidigers oder Bevollmächtigten ist dem Beschuldigten oder den Nebenbeteiligten auf Antrag eine angemessene Frist zur Bestellung eines anderen Verteidigers oder Bevollmächtigten einzuräumen.
 (8) Macht sich ein Parteienvertreter, der der Disziplinargewalt einer Standesbehörde unterliegt, des im Abs. 7 umschriebenen Verhaltens schuldig, so ist keine Ordnungsstrafe zu verhängen, sondern die Anzeige an die zuständige Standesbehörde zu erstatten. Die sonstigen im Abs. 7 vorgesehenen Maßnahmen können auch in diesen Fällen vom Verhandlungsleiter getroffen werden.
 (9) Fernseh- und Hörfunkaufnahmen und -übertragungen sowie Film- und Fotoaufnahmen von Verhandlungen sind unzulässig. Tonaufnahmen sind nur über Anordnung des Verhandlungsleiters für die Abfassung der Niederschrift zulässig.
 
@@ -2252,7 +2252,7 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40093050","since":"2007-12-05","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40093330","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2266,6 +2266,7 @@ ARTIKEL III.
 (1i) Die §§ 58 Abs. 1 lit. a, b und 65 Abs. 1 lit. b sowie 146 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. März 2007 in Kraft. § 58 Abs. 1 lit. g in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 tritt mit Ablauf des 28. Februar 2007 außer Kraft.
 (1j) Die §§ 5 Abs. 3, 6, 24 Abs. 1, 31 Abs. 3 und 4, 32 Abs. 3, 53 Abs. 1 und 4, 54, 57, 77 Abs. 1, 78 Abs. 3, 82 Abs. 2, 83 Abs. 2, 84, 85 Abs. 2, 87 Abs. 7, 89 Abs. 4, 114 Abs. 3, 124 Abs. 2, 195 Abs. 1, 196, 196a, 199 Abs. 2, 200, 201, 202, 202a, 205, 206 Abs. 1, 207 Abs. 1, 207a, 209, 212, 220, 221 Abs. 1 und 2, 233 und 251 Abs. 1 sowie die Überschriften vor den §§ 25, 196a, 199, 200, 200a, 201, 202, 202a, 205, 206, 208, 209, 210 und 220 und die Überschrift des Dritten Unterabschnittes jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2007 treten mit 1. Jänner 2008 in Kraft. Die §§ 6 Abs. 2, 25 Abs. 3, 54 Abs. 3, 197, 198, 203, 204 und 214 Abs. 3 sowie die Überschriften vor den §§ 197 und 203 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 (1k) § 232 sowie die Überschriften vor den §§ 220, 231 und 246 treten mit 1. Jänner 2008 in Kraft.
+(1k) § 176 Abs. 4 lit. a in der Fassung BGBl. I Nr. 99/2007 tritt mit 1. Jänner 2008 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (4) (Verfassungsbestimmung). Soweit die Regelung der Abs. 1 und 3 den § 429 Abs. 1 der Abgabenordnung vom 22. Mai 1931, Deutsches RGBl. I S. 161 (in Österreich eingeführt durch die Verordnung vom 14. April 1938, Deutsches RGBl. I S. 389), in der Fassung des Bundesgesetzes vom 17. Dezember 1956, BGBl. Nr. 248, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geändert wird, betrifft, gilt sie als Verfassungsbestimmung.
