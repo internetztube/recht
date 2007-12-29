@@ -415,7 +415,7 @@ Sparkassenrat
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40020794","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 42","id":"NOR40094688","since":"2007-12-29","amended_by":"BGBl. I Nr. 108/2007"} -->
 
 Inkrafttreten
 § 42. (1) Dieses Bundesgesetz tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
@@ -426,6 +426,7 @@ Inkrafttreten
 (5) § 22 Abs. 4, § 24 Abs. 1 zweiter Satz, der Entfall von Abs. 5, Abs. 8 Z 1 und Abs. 12 Z 4, § 27a Abs. 4 Z 3, § 27c Abs. 2, § 42 Abs. 5 und § 2 Abs. 2 der Anlage zu § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2001 treten mit 1. April 2001 in Kraft.
 (6) § 24 Abs. 13 und § 31 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. Jänner 2002 in Kraft.
 (7) § 1 Abs. 1, § 2 Abs. 2a, § 5 Abs. 1 und 3 bis 6, § 9 Abs. 1, § 10 Abs. 1, § 12, § 13 Abs. 4, § 16 Abs. 10, § 18 Abs. 1 und 3, § 20, § 22 Abs. 4, § 24 Abs. 8 Z 1 und 2, Abs. 12 Z 1, Abs. 16 und der Entfall des Abs. 15, § 24a, § 26 Abs. 2 bis 4, § 27 Abs. 1 bis 3 und Abs. 6 bis 8, § 27a Abs. 3 und 6, § 27b Abs. 4, § 28 Abs. 1 und 2, § 29, § 30, § 31 Abs. 1, § 38, § 39 Abs. 2, § 43 Z 1, § 44 und die Anlage zu § 24, § 6, § 9 Abs. 3, § 10 und § 11 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
+(8) § 17 Abs. 7 und 8 und § 44 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40020795","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2002"} -->
