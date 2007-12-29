@@ -791,13 +791,13 @@ Geheimschutzordnung
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40060696","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 56","id":"NOR40093242","since":"2007-12-29","amended_by":"BGBl. I Nr. 114/2007"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten nur übermitteln
 - 1. wenn der Betroffene der Übermittlung – bei sensiblen Daten ausdrücklich – zugestimmt hat, wobei ein Widerruf jederzeit möglich ist und die Unzulässigkeit der weiteren Verwendung der Daten bewirkt;
 - 2. inländischen Behörden, soweit dies ausdrücklich gesetzlich vorgesehen ist oder für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung einer ihm gesetzlich übertragenen Aufgabe bildet;
-- 3. an geeignete Opferschutzeinrichtungen (§ 25 Abs. 3), soweit dies zum Schutz gefährdeter Menschen erforderlich ist;
+- 3. an geeignete Opferschutzeinrichtungen (§ 25 Abs. 3), soweit dies zum Schutz gefährdeter Menschen erforderlich ist, wobei personenbezogene Daten nur zu Gefährder und gefährdeten Personen sowie die Dokumentation (§ 38a Abs. 5) zu übermitteln sind;
 - 4. an einen Menschen, dessen Rechtsgut durch einen gefährlichen Angriff bedroht ist, soweit dies für seine Kenntnis von Art und Umfang der Bedrohung erforderlich ist (§ 22 Abs. 4);
 - 5. wenn lebenswichtige Interessen eines Menschen die Übermittlung erfordern, sensible Daten nur, soweit die Zustimmung des Betroffenen nicht rechtzeitig eingeholt werden kann;
 - 6. für die Zwecke des § 71 Abs. 3 Z 1 an Medienunternehmen oder durch Veröffentlichung durch die Sicherheitsbehörde selbst;
@@ -1252,7 +1252,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40077324","since":"2006-05-09","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 94","id":"NOR40093250","since":"2007-12-29","amended_by":"BGBl. I Nr. 114/2007"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1277,7 +1277,9 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (18) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005 tritt am 1. Jänner 2006 in Kraft.
 (19) Die §§ 35 Abs. 1 Z 8 und 9, 36b und 36c, 53 Abs. 1 Z 2a, 3 und Abs. 5, 53a samt Überschrift, 54 Abs. 3, 4 und 7, 57 Abs. 1 Z 11a und Abs. 3, 58 Abs. 1 Z 9 und 10, 58a bis c samt Überschriften, 59 samt Überschrift, 84 Abs. 1 Z 4 und 5, 91b bis d sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2005 treten mit 1. Jänner 2006 in Kraft. Die §§ 53 Abs. 4 letzter Satz, 62, 62a sowie 80a und b treten mit Ablauf des 31. Dezember 2005 außer Kraft.
 (20) (Verfassungsbestimmung) § 91a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2005 tritt mit 1. Jänner 2006 in Kraft. Der zu diesem Zeitpunkt bestellte Rechtsschutzbeauftragte und seine Stellvertreter gelten bis zur Neu- oder Wiederbestellung als nach § 91a bestellt; bis spätestens 1. Jänner 2007 ist eine Neu- oder Wiederbestellung des Rechtsschutzbeauftragten und seiner Stellvertreter gemäß § 91a Abs. 2 vorzunehmen.
-§ 25 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2006 tritt mit 1. Juli 2006 in Kraft. § 91c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2006 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(21) § 25 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2006 tritt mit 1. Juli 2006 in Kraft. § 91c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2006 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(22) Die §§ 35 Abs. 1 Z 9, 49a, b und c samt Überschriften, 57 Abs. 1 Z 11a, 84 Abs. 1 Z 5 und Abs. 1a, 96 Abs. 5, die Abschnittsbezeichnungen sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2007 treten mit 1. Jänner 2008 in Kraft. Die §§ 36b und c samt Überschriften treten mit Ablauf des 31. Dezember 2007 außer Kraft.
+(24) (Anm.: (23)) Die §§ 11 Abs. 2, 15b Abs. 1, 22 Abs. 3, 23 Abs. 1 Z 2, 39 Abs. 7, 45 Abs. 2, 53 Abs. 2, 3a, 3b und 3c, 53a samt Überschrift, 53b samt Überschrift, 54a Abs. 1 und 2, 55 Abs. 4, 55a Abs. 2 Z 4 und Abs. 4, 55c, 57 Abs. 1 Z 2 und 12 sowie Abs. 2, 58 Abs. 1 Z 8, 10 und 11, 58d samt Überschrift, 65 Abs. 1, 5 und 6, 75 Abs. 1, 91c Abs. 1 und 2, 96, sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
