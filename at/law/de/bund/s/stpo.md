@@ -4248,12 +4248,12 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40050447","since":"2004-03-02"} -->
+<!-- {"label":"Art. 7","id":"NOR40093947","since":"2007-12-29"} -->
 
 **Artikel VII**
 **Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 15/2004, zu den §§ 9, 13, 38a und 393, BGBl. Nr. 631/1975)**
-Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**(Anm.: aus BGBl. I Nr. 109/2007, zu den §§ 19, 20a, 28a, 31, 82, 83, 100a, 133, 139, 153, 265, 285e, 288, 381, 390, 409, 470, 475, 502 und 516, BGBl. Nr. 631/1975)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033870","since":"2002-08-14"} -->
