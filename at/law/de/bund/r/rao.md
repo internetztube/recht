@@ -115,52 +115,103 @@ Rechte und Pflichten der Rechtsanwälte.
 (5) Wird ein Rechtsanwalt als Mediator tätig, so hat er auch dabei die ihn als Rechtsanwalt treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40045398","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 8a","id":"NOR40094719","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 8a. (1) Der Rechtsanwalt ist verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, deren Art es besonders nahe legt, dass sie mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen könnten, und bei denen er
-- 1. für seine Partei an der Planung oder Durchführung mitwirkt und die Folgendes betreffen:
-  - a) den Kauf oder den Verkauf von Immobilien oder Unternehmen;
-  - b) die Verwaltung von Geld, Wertpapieren oder sonstigen Vermögenswerten, die Eröffnung oder Verwaltung von Bank-, Spar- oder Wertpapierkonten;
-  - c) die Gründung, den Betrieb oder die Verwaltung von Treuhandgesellschaften, Gesellschaften oder ähnlichen Strukturen einschließlich der Beschaffung der zur Gründung, zum Betrieb oder zur Verwaltung von Gesellschaften erforderlichen Mittel; oder
-- 2. in Vertretung seiner Partei Finanz- oder Immobilientransaktionen durchführt.
-(2) Der Rechtsanwalt hat geeignete Kontroll- und Mitteilungsverfahren innerhalb seiner Kanzlei einzuführen, um in den Fällen des Abs. 1 Z 1 und 2 der Durchführung von Geschäften vorzubeugen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen könnten.
+§8a. (1) Der Rechtsanwalt ist verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, deren Art es besonders nahe legt, dass sie mit Geldwäscherei (§165 StGB) oder Terrorismusfinanzierung (§278d StGB) zusammenhängen könnten, und bei denen er im Namen und auf Rechnung seiner Partei Finanz- oder Immobilientransaktionen durchführt oder für seine Partei an deren Planung oder Durchführung mitwirkt, die Folgendes betreffen:
+- 1. den Kauf oder den Verkauf von Immobilien oder Unternehmen,
+- 2. die Verwaltung von Geld, Wertpapieren oder sonstigen Vermögenswerten, die Eröffnung oder Verwaltung von Bank-, Spar- oder Wertpapierkonten oder
+- 3. die Gründung, den Betrieb oder die Verwaltung von Treuhandgesellschaften, Gesellschaften oder ähnlichen Strukturen, wie etwa Trusts oder Stiftungen, einschließlich der Beschaffung der zur Gründung, zum Betrieb oder zur Verwaltung von Gesellschaften erforderlichen Mittel.
+(2) Der Rechtsanwalt hat angemessene und geeignete Strategien und Verfahren zur Erfüllung der ihm im Rahmen der Bekämpfung von Geldwäscherei (§165 StGB) und Terrorismusfinanzierung (§278d StGB) auferlegten Sorgfaltspflichten in Ansehung von Parteien, Verdachtsmeldungen, der Aufbewahrung von Aufzeichnungen, interner Kontrolle, Risikobewertung und Risikomanagement sowie zur Sicherstellung der Einhaltung der einschlägigen Vorschriften und der Kommunikation innerhalb seiner Kanzlei einzuführen und aufrechtzuerhalten, um Transaktionen, die mit Geldwäscherei (§165 StGB) oder Terrorismusfinanzierung (§278d StGB) zusammenhängen, vorzubeugen und diese zu verhindern.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40045399","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 8b","id":"NOR40094720","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 8b. (1) Bei Vorliegen eines der in § 8a Abs. 1 Z 1 und 2 angeführten Geschäfte ist der Rechtsanwalt verpflichtet, die Identität seiner Partei jedenfalls festzustellen
-- 1. bei Anknüpfung eines auf Dauer angelegten Auftragsverhältnisses;
-- 2. bei allen sonstigen Geschäften, bei denen die Auftragssumme (die Bemessungsgrundlage nach den Autonomen Honorar-Richtlinien für Rechtsanwälte) mindestens 15 000 Euro beträgt, und zwar unabhängig davon, ob das Geschäft in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, getätigt wird; ist die Auftragssumme (die Höhe der Bemessungsgrundlage) zunächst nicht bekannt, so ist die Identität festzustellen, sobald absehbar ist oder fest steht, dass die Auftragssumme (die Höhe der Bemessungsgrundlage) voraussichtlich mindestens 15 000 Euro beträgt; oder
-- 3. wenn er den begründeten Verdacht hat, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient.
-Hegt der Rechtsanwalt Zweifel, ob die Partei auf eigene Rechnung handelt, oder hat er Gewissheit, dass sie nicht auf eigene Rechnung handelt, so hat er angemessene Maßnahmen zur Einholung von Informationen über die tatsächliche Identität der Personen zu setzen, für deren Rechnung die Partei handelt. Kommt die Partei einem Auskunftsverlangen des Rechtsanwalts im Rahmen seiner Identifizierungsverpflichtung nicht nach, so ist der Bundesminister für Inneres (Bundeskriminalamt) zu verständigen.
-(2) Die Identität einer Partei oder eines Treugebers ist durch persönliche Vorlage eines amtlichen Lichtbildausweises oder - wo dies nicht möglich ist - einen amtlich dokumentierten, in gleicher Weise beweiskräftigen Vorgang festzustellen. Als amtlicher Lichtbildausweis in diesem Sinne gelten von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren, erkennbaren Kopfbild der betreffenden Person versehen sind und den Namen, die Unterschrift und - soweit dies nach dem Recht des ausstellenden Staates vorgesehen ist - auch das Geburtsdatum der Person sowie die ausstellende Behörde enthalten. Schreitet für die Partei ein Vertreter ein, so ist dessen Identität in gleicher Weise festzustellen. Die Vertretungsbefugnis ist anhand geeigneter Bescheinigungen zu überprüfen. Ist die Partei in den Fällen des § 8a Abs. 1 Z 1 und 2 bei Anknüpfung eines auf Dauer angelegten Auftragsverhältnisses oder bei der Durchführung eines Geschäfts nicht physisch anwesend (Ferngeschäft), so hat der Rechtsanwalt geeignete und beweiskräftige Maßnahmen zu ergreifen, um die Identität der Partei verlässlich festzustellen.
-(3) Die Feststellung der Identität kann unterbleiben, wenn die Partei ein Kredit- oder Finanzinstitut ist, das den Vorschriften der Richtlinie 91/308/EWG in der Fassung der Richtlinie 2001/97/EG unterliegt oder welches in einem Drittland ansässig ist, das den Anforderungen dieser Richtlinie gleichwertige Anforderungen stellt.
-(4) Der Rechtsanwalt hat die nach Abs. 2 zur Feststellung der Identität vorgelegten Unterlagen soweit als möglich im Original aufzubewahren. Bei amtlichen Lichtbildausweisen und anderen Unterlagen, deren Aufbewahrung im Original nicht möglich oder nicht tunlich ist, sind Kopien anzufertigen und aufzubewahren.
+§8b. (1) Bei Vorliegen eines der in §8a Abs.1 angeführten Geschäfte ist der Rechtsanwalt verpflichtet, die Identität seiner Partei und jene des wirtschaftlichen Eigentümers (§8d) festzustellen und zu prüfen:
+- 1. bei Anknüpfung eines auf gewisse Dauer angelegten Auftragsverhältnisses (Geschäftsbeziehung) vor Annahme des Auftrags,
+- 2. bei allen sonstigen Geschäften, bei denen die Auftragssumme (die Bemessungsgrundlage nach den Autonomen Honorar-Kriterien für Rechtsanwälte im Verein mit dem RATG) mindestens 15000Euro beträgt, und zwar unabhängig davon, ob das Geschäft in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, getätigt wird, vor Durchführung des Geschäfts; ist die Auftragssumme (die Höhe der Bemessungsgrundlage) zunächst nicht bekannt, so ist die Identität festzustellen, sobald absehbar ist oder fest steht, dass die Auftragssumme (die Höhe der Bemessungsgrundlage) voraussichtlich mindestens 15000Euro beträgt,
+- 3. wenn er weiß, den Verdacht oder berechtigten Grund zu der Annahme hat, dass das Geschäft der Geldwäscherei (§165 StGB) oder der Terrorismusfinanzierung (§278d StGB) dient oder
+- 4. wenn er Zweifel an der Echtheit oder Angemessenheit der erhaltenen Identitätsnachweise hat.
+(2) Die Identität der Partei ist durch persönliche Vorlage eines amtlichen Lichtbildausweises oder, wo dies nicht möglich und die Vornahme einer Transaktion zur Sicherung der Verteidigungsrechte oder des Rechts auf effektive Rechtsdurchsetzung im Sinn des Art.6 EMRK geboten ist, einen amtlich dokumentierten, in gleicher Weise beweiskräftigen Vorgang festzustellen. Als amtlicher Lichtbildausweis in diesem Sinne gelten von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren, erkennbaren Kopfbild der betreffenden Person versehen sind und den Namen, die Unterschrift und, soweit dies nach dem Recht des ausstellenden Staates vorgesehen ist, auch das Geburtsdatum der Person sowie die ausstellende Behörde enthalten. Schreitet für die Partei ein Vertreter ein, so ist dessen Identität in gleicher Weise festzustellen. Die Vertretungsbefugnis ist anhand geeigneter Bescheinigungen zu überprüfen.
+(3) Ist die Partei bei Anknüpfung der Geschäftsbeziehung oder Durchführung des Geschäfts nicht physisch anwesend (Ferngeschäft), so hat der Rechtsanwalt zusätzlich geeignete und beweiskräftige Maßnahmen zu ergreifen, um die Identität der Partei verlässlich festzustellen und zu prüfen und dafür zu sorgen, dass die erste Zahlung der Partei im Rahmen des Geschäfts über ein Konto abgewickelt wird, das im Namen des Kunden bei einem Kreditinstitut eröffnet wurde, das in den Anwendungsbereich der Richtlinie 2005/60/EG fällt.
+(4) Der Rechtsanwalt hat risikobasierte und angemessene Maßnahmen zur Feststellung und Überprüfung der Identität des wirtschaftlichen Eigentümers zu setzen. Der Nachweis der Identität des jeweiligen Auftraggebers hat bei natürlichen Personen durch Vorlage des Originals oder einer Kopie des amtlichen Lichtbildausweises des jeweiligen Auftraggebers zu erfolgen, bei juristischen Personen durch beweiskräftige Urkunden.
+(5) Der Rechtsanwalt hat die nach Abs.2 bis 4 zur Feststellung der Identität vorgelegten Unterlagen soweit als möglich im Original aufzubewahren. Bei amtlichen Lichtbildausweisen und anderen Unterlagen, deren Aufbewahrung im Original nicht möglich oder nicht tunlich ist, sind Kopien anzufertigen und aufzubewahren.
+(6) Der Rechtsanwalt hat Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung einzuholen und die Geschäftsbeziehung laufend zu überwachen. Die Überwachung schließt eine Überprüfung der im Verlauf der Geschäftsbeziehung abgewickelten Transaktionen mit ein, um sicherzustellen, dass diese mit den Kenntnissen des Rechtsanwalts über die Partei, deren Geschäftstätigkeit und Risikoprofil einschließlich erforderlichenfalls der Quelle der Mittel zusammenpassen. Der Rechtsanwalt hat dafür zu sorgen, dass die jeweiligen Dokumente, Daten oder Informationen stets aktualisiert werden.
+(7) Ist der Rechtsanwalt nicht oder nicht mehr in der Lage, die Identität der Partei und jene des wirtschaftlichen Eigentümers festzustellen und zu prüfen oder Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung einzuholen, darf das Auftragsverhältnis nicht begründet und die Transaktion nicht durchgeführt werden; eine bereits bestehende Geschäftsbeziehung ist zu beenden. Überdies ist eine Meldung an den Bundesminister für Inneres (Bundeskriminalamt) in Erwägung zu ziehen. Kommt die Partei mutwillig einem berechtigten Auskunftsverlangen des Rechtsanwalts im Rahmen seiner Identifizierungsverpflichtung nicht nach, so ist der Bundesminister für Inneres (Bundeskriminalamt) zu verständigen. §8c Abs.1 zweiter Satz gilt sinngemäß.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40045400","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 8c","id":"NOR40094721","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 8c. (1) Besteht in den Fällen des § 8a Abs. 1 Z 1 und 2 der begründete Verdacht, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient, so hat der Rechtsanwalt hievon unverzüglich den Bundesminister für Inneres (Bundeskriminalamt) in Kenntnis zu setzen (Verdachtsmeldung). Der Rechtsanwalt ist aber nicht zur Verdachtsmeldung hinsichtlich solcher Tatsachen verpflichtet, die er von einer oder über eine Partei im Rahmen der Rechtsberatung oder im Zusammenhang mit ihrer Vertretung vor einem Gericht oder einer diesem vorgeschalteten Behörde oder Staatsanwaltschaft erfahren hat, es sei denn, dass die Partei für den Rechtsanwalt erkennbar die Rechtsberatung offenkundig zum Zweck der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) in Anspruch nimmt. Von einer Verdachtsmeldung oder einer Meldung an den Bundesminister für Inneres (Bundeskriminalamt) nach § 8b darf der Rechtsanwalt seine Partei in Kenntnis setzen, soweit dies notwendig ist, um die Partei von der Vornahme verbotener Handlungen und Unterlassungen abzuhalten, die mit Geldwäsche zusammenhängen könnten.
-(2) Hat der Rechtsanwalt eine Verdachtsmeldung nach Abs. 1 zu erstatten, so darf er das Geschäft nicht vornehmen, bevor er den Bundesminister für Inneres (Bundeskriminalamt) benachrichtigt hat. Der Rechtsanwalt ist berechtigt, vom Bundesminister für Inneres (Bundeskriminalamt) zu verlangen, dass dieser entscheidet, ob gegen die unverzügliche Durchführung des Geschäfts Bedenken bestehen; äußert sich der Bundesminister für Inneres (Bundeskriminalamt) nicht bis zum Ende des folgenden Werktags, so darf das Geschäft unverzüglich durchgeführt werden. Falls der Verzicht auf die Durchführung des Geschäfts aber nicht möglich ist oder durch einen solchen Verzicht die Ermittlung des Sachverhalts oder die Sicherstellung der Vermögenswerte erschwert oder verhindert würde, so hat der Rechtsanwalt dem Bundesminister für Inneres (Bundeskriminalamt) unmittelbar danach die nötige Information zu erteilen.
-(3) Der Bundesminister für Inneres (Bundeskriminalamt) ist ermächtigt, anzuordnen, dass die Durchführung eines solchen Geschäfts zu unterbleiben hat oder vorläufig aufzuschieben ist. Der Bundesminister für Inneres (Bundeskriminalamt) hat den Rechtsanwalt, die Partei und die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Mit der Verständigung des Rechtsanwalts gilt diese Anordnung als erlassen. Die Verständigung der Partei hat den Hinweis zu enthalten, dass sie oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung ihrer Rechte an den unabhängigen Verwaltungssenat zu erheben; auf die in § 67c AVG enthaltenen Bestimmungen für solche Beschwerden ist hinzuweisen. Sobald die Partei von einer solchen Anordnung zu verständigen wäre, darf der Rechtsanwalt seine Partei jedenfalls davon in Kenntnis setzen.
-(4) Der Bundesminister für Inneres (Bundeskriminalamt) hat die Anordnung nach Abs. 3 aufzuheben, sobald die Voraussetzungen für die Erlassung weggefallen sind oder die Staatsanwaltschaft erklärt, dass die Voraussetzungen für die Erlassung einer einstweiligen Verfügung nach § 144a StPO nicht bestehen. Die Anordnung tritt im Übrigen außer Kraft,
+§8c. (1) In den Fällen des §8a Abs.1 hat der Rechtsanwalt unverzüglich den Bundesminister für Inneres (Bundeskriminalamt) zu informieren, wenn er weiß, den Verdacht oder berechtigten Grund zu der Annahme hat, dass das Geschäft der Geldwäscherei (§165 StGB) oder der Terrorismusfinanzierung (§278d StGB) dient (Verdachtsmeldung). Der Rechtsanwalt ist aber nicht zur Verdachtsmeldung hinsichtlich solcher Tatsachen verpflichtet, die er von einer oder über eine Partei im Rahmen der Rechtsberatung oder im Zusammenhang mit ihrer Vertretung vor einem Gericht oder einer diesem vorgeschalteten Behörde oder Staatsanwaltschaft erfahren hat, es sei denn, dass die Partei für den Rechtsanwalt erkennbar die Rechtsberatung offenkundig zum Zweck der Geldwäscherei (§165 StGB) oder der Terrorismusfinanzierung (§278d StGB) in Anspruch nimmt.
+(1a) Von einer Verdachtsmeldung oder einer Meldung an den Bundesminister für Inneres (Bundeskriminalamt) nach §8b darf der Rechtsanwalt nur die zur Bekämpfung der Geldwäscherei und Terrorismusfinanzierung zuständigen Behörden, die Rechtsanwaltskammer und die Strafverfolgungsbehörden in Kenntnis setzen (Verbot der Informationsweitergabe). Die Weitergabe dieser Information innerhalb der Rechtsanwaltskanzlei sowie gegebenenfalls der Rechtsanwalts-Gesellschaft ist zulässig. Das Verbot der Informationsweitergabe steht Bemühungen des Rechtsanwalts nicht entgegen, die Partei davon abzuhalten, eine rechtswidrige Handlung zu begehen. Ist die Partei auch Auftraggeber eines anderen Rechtsanwalts aus einem Mitgliedstaat der Europäischen Union oder einem Drittland, in dem der Richtlinie 2005/60/EG gleichwertige Anforderungen sowie gleichwertige Verschwiegenheits- und Datenschutzpflichten gelten, oder ist ein solcher Rechtsanwalt sonst an der Transaktion der Partei beteiligt, so können Informationen, die sich auf diese Transaktion beziehen, zwischen den Rechtsanwälten weitergegeben werden. Die ausgetauschten Informationen dürfen jedoch ausschließlich zur Verhinderung der Geldwäscherei (§165 StGB) oder Terrorismusfinanzierung (§278d StGB) verwendet werden.
+(2) Hat der Rechtsanwalt eine Verdachtsmeldung nach Abs.1 zu erstatten, so darf er das Geschäft nicht vornehmen, bevor er den Bundesminister für Inneres (Bundeskriminalamt) benachrichtigt hat. Der Rechtsanwalt ist berechtigt, vom Bundesminister für Inneres (Bundeskriminalamt) zu verlangen, dass dieser entscheidet, ob gegen die unverzügliche Durchführung des Geschäfts Bedenken bestehen; äußert sich der Bundesminister für Inneres (Bundeskriminalamt) nicht bis zum Ende des folgenden Werktags, so darf das Geschäft unverzüglich durchgeführt werden. Falls der Verzicht auf die Durchführung des Geschäfts aber nicht möglich ist oder durch einen solchen Verzicht die Ermittlung des Sachverhalts oder die Sicherstellung der Vermögenswerte erschwert oder verhindert würde, so hat der Rechtsanwalt dem Bundesminister für Inneres (Bundeskriminalamt) unmittelbar danach die nötige Information zu erteilen.
+(3) Der Bundesminister für Inneres (Bundeskriminalamt) ist ermächtigt, anzuordnen, dass die Durchführung eines solchen Geschäfts zu unterbleiben hat oder vorläufig aufzuschieben ist. Der Bundesminister für Inneres (Bundeskriminalamt) hat den Rechtsanwalt, die Partei und die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Mit der Verständigung des Rechtsanwalts gilt diese Anordnung als erlassen. Die Verständigung der Partei hat den Hinweis zu enthalten, dass sie oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung ihrer Rechte an den unabhängigen Verwaltungssenat zu erheben; auf die in §67c AVG enthaltenen Bestimmungen für solche Beschwerden ist hinzuweisen. Sobald die Partei von einer solchen Anordnung zu verständigen wäre, darf der Rechtsanwalt seine Partei jedenfalls davon in Kenntnis setzen.
+(4) Der Bundesminister für Inneres (Bundeskriminalamt) hat die Anordnung nach Abs.3 aufzuheben, sobald die Voraussetzungen für die Erlassung weggefallen sind oder die Staatsanwaltschaft erklärt, dass die Voraussetzungen für die Beschlagnahme nach §115 Abs.1 Z3 StPO nicht bestehen. Die Anordnung tritt im Übrigen außer Kraft,
 - 1. wenn seit ihrer Erlassung sechs Monate vergangen sind, oder
-- 2. sobald das Gericht über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 144a StPO rechtskräftig entschieden hat.
+- 2. sobald das Gericht über einen Antrag auf Erlassung einer einstweiligen Verfügung nach §144a StPO rechtskräftig entschieden hat.
+
+## § 8d
+<!-- {"label":"§ 8d","id":"NOR40094722","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 8d. Wirtschaftliche Eigentümer sind die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle die Partei letztlich steht oder in deren Auftrag sie handelt. Der Begriff des wirtschaftlichen Eigentümers umfasst insbesondere:
+- 1. bei Gesellschaften:
+  - a) die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle eine Rechtsperson über das direkte oder indirekte Halten oder Kontrollieren eines ausreichenden Anteils von Aktien oder Stimmrechten jener Rechtsperson, einschließlich über Beteiligungen in Form von Inhaberaktien, letztlich steht, bei der es sich nicht um eine auf einem geregelten Markt notierte Gesellschaft handelt, die dem Gemeinschaftsrecht entsprechenden Offenlegungsanforderungen oder gleichwertigen internationalen Standards unterliegt;
+ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriterium erfüllt wird;
+  - b) die natürlichen Personen, die auf andere Weise die Kontrolle über die Geschäftsleitung einer Rechtsperson ausüben;
+- 2. bei Rechtspersonen, wie beispielsweise Stiftungen, und bei Trusts, die Gelder verwalten oder verteilen:
+  - a) sofern die künftigen Begünstigten bereits bestimmt wurden, jene natürlichen Personen, die die Begünstigten von 25% oder mehr der Zuwendungen eines Trusts oder einer Rechtsperson sind;
+  - b) sofern die Einzelpersonen, die Begünstigte des Trusts oder der Rechtsperson sind, noch nicht bestimmt wurden, die Gruppe von Personen, in deren Interesse hauptsächlich der Trust oder die Rechtsperson wirksam ist oder errichtet wurde;
+  - c) die natürlichen Personen, die eine Kontrolle über 25% oder mehr des Vermögens eines Trusts oder einer Rechtsperson ausüben.
+
+## § 8e
+<!-- {"label":"§ 8e","id":"NOR40094723","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 8e. (1) Ausgenommen im Fall des § 8b Abs. 1 Z 3 entfallen die in § 8b angeführten Pflichten zur Feststellung und Prüfung der Identität der Partei und jener des wirtschaftlichen Eigentümers, zur Einholung von Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung, zu deren Überwachung und zur Aktualisierung der Informationen, wenn die Partei
+- 1. ein Kredit- oder Finanzinstitut ist, das in den Anwendungsbereich der Richtlinie 2005/60/EG fällt,
+- 2. ein in einem Drittland ansässiges Kredit- oder Finanzinstitut ist, das dort Anforderungen unterworfen ist, die den in der Richtlinie 2005/60/EG vorgesehenen Anforderungen gleichwertig sind, und einer Aufsicht in Bezug auf deren Einhaltung unterliegt,
+- 3. eine börsennotierte Gesellschaft ist, deren Wertpapiere zum Handel auf einem geregelten Markt gemäß § 2 Z 37 Bankwesengesetz in einem oder mehreren Mitgliedstaaten zugelassen sind, oder eine börsennotierte Gesellschaft aus Drittländern ist, die gemäß einer auf Basis der Verordnungsermächtigung gemäß § 85 Abs. 10 Börsegesetz durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegt, die dem Gemeinschaftsrecht entsprechen oder mit diesem vergleichbar sind,
+- 4. eine inländische Behörde ist oder
+- 5. eine sonstige Behörde oder öffentliche Einrichtung ist,
+  - a) die auf Grundlage des Vertrags über die Europäische Union, der Verträge zur Gründung der Europäischen Gemeinschaften oder des Sekundärrechts der Gemeinschaft mit öffentlichen Aufgaben betraut wurde und
+  - b) deren Identität öffentlich nachprüfbar und transparent ist und zweifelsfrei feststeht und
+  - c) deren Tätigkeiten und Rechnungslegungspraktiken transparent sind und
+  - d) die gegenüber einem Organ der Gemeinschaft oder den Behörden eines Mitgliedstaats rechenschaftspflichtig ist oder in Ansehung derer anderweitige Kontroll- und Gegenkontrollmechanismen zur Überprüfung ihrer Tätigkeit bestehen, oder
+- 6. eine sonstige juristische Person ist,
+  - a) die in einem Mitgliedstaat ansässig ist, der ihre Tätigkeit den Bestimmungen der Richtlinie 2005/60/EG gemäß deren Art. 4 unterstellt hat, und die gemäß deren Art. 37 Abs. 3 der Aufsicht durch die zuständigen Behörden unterliegt, wobei die Nichteinhaltung der Anforderungen der Richtlinie wirksame, verhältnismäßige und abschreckende Sanktionen nach sich zieht, und
+  - b) deren Identität öffentlich nachprüfbar und transparent ist und zweifelsfrei feststeht und
+  - c) die nach einzelstaatlichem Recht für die Aufnahme des Finanzgeschäfts zwingend einer Genehmigung bedarf, welche bei mangelnder Zuverlässigkeit und fachlicher Eignung der die Geschäfte führenden natürlichen Personen oder der wirtschaftlichen Eigentümer verweigert werden kann und die einer umfassenden Aufsicht (einschließlich von eingehenden Prüfungen vor Ort) durch die zuständigen Behörden unterliegt, oder
+- 7. eine Zweigniederlassung einer unter Z 6 fallenden Person ist, wenn und soweit der Mitgliedstaat auch die Tätigkeit dieser Zweigniederlassung den Bestimmungen der Richtlinie 2005/60/EG unterstellt hat.
+(2) Der Rechtsanwalt hat aber jedenfalls ausreichende Informationen zu sammeln, um verlässlich feststellen zu können, dass die Ausnahmebestimmung auf die Partei Anwendung findet.
+
+## § 8f
+<!-- {"label":"§ 8f","id":"NOR40094724","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 8f. (1) Bei Vorliegen eines der in § 8a Abs. 1 angeführten Geschäfte hat der Rechtsanwalt im Rahmen seiner Identifizierungspflicht zu prüfen, ob die Partei eine in einem anderen Mitgliedstaat oder in einem Drittstaat ansässige politisch exponierte Person im Sinne von Abs. 2 ist. Zu diesem Zweck muss er über angemessene, risikobasierte Verfahren verfügen, an Hand derer dies bestimmt werden kann.
+(2) Politisch exponierte Personen sind
+- 1. natürliche Personen, die folgende öffentliche Ämter auf nationaler Ebene, Gemeinschaftsebene oder internationaler Ebene ausüben oder innerhalb des letzten Jahres ausgeübt haben:
+  - a) Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre,
+  - b) Parlamentsmitglieder,
+  - c) Mitglieder von obersten Gerichten, Verfassungsgerichten oder sonstigen hochrangigen Institutionen der Justiz, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel eingelegt werden kann, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
+  - d) Mitglieder der Rechnungshöfe oder Vorstände von Zentralbanken, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
+  - e) Botschafter, Geschäftsträger und hochrangige Offiziere der Streitkräfte (insbesondere im Rang eines Generals oder Admirals), es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr, oder
+  - f) Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatlicher Unternehmen, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
+- 2. der Ehepartner oder die Ehepartnerin beziehungsweise bei Gleichstellung im einzelstaatlichen Recht der Lebensgefährte oder die Lebensgefährtin, die Kinder und deren Ehepartner oder Ehepartnerinnen beziehungsweise Lebengefährten oder Lebensgefährtinnen sowie die Eltern der in Z 1 genannten Person oder
+- 3. natürliche Personen, die bekanntermaßen mit einer in Z 1 genannten Person gemeinsam wirtschaftlicher Eigentümer (§ 8d) von Rechtspersonen oder Rechtsvereinbarungen sind oder mit dieser Person sonstige enge Geschäftsbeziehungen unterhalten, sowie natürliche Personen, die alleinige wirtschaftliche Eigentümer (§ 8d) von Rechtspersonen oder Rechtsvereinbarungen sind, die bekanntermaßen tatsächlich zum Nutzen einer in Z 1 genannten Person errichtet wurden.
+(3) Ein Auftragsverhältnis mit einer in einem anderen Mitgliedstaat oder in einem Drittstaat ansässigen politisch exponierten Person darf nur nach vorheriger Zustimmung des Rechtsanwalts (eines zur Geschäftsführung befugten Rechtsanwalts der Rechtsanwaltsgesellschaft) eingegangen werden. Ist die Partei oder der wirtschaftliche Eigentümer eine in einem anderen Mitgliedstaat oder in einem Drittstaat ansässige, politisch exponierte Person, so hat der Rechtsanwalt angemessene Maßnahmen zu ergreifen, um die Herkunft der Mittel zu prüfen, die im Rahmen der Geschäftsbeziehung oder der Transaktion eingesetzt werden, und die Geschäftsbeziehung einer verstärkten fortlaufenden Überwachung zu unterziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40045401","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40094725","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 9. (1) Der Rechtsanwalt ist verpflichtet, die übernommenen Vertretungen dem Gesetz gemäß zu führen und die Rechte seiner Partei gegen jedermann mit Eifer, Treue und Gewissenhaftigkeit zu vertreten. Er ist befugt, alles, was er nach dem Gesetz zur Vertretung seiner Partei für dienlich erachtet, unumwunden vorzubringen, ihre Angriffs- und Verteidigungsmittel in jeder Weise zu gebrauchen, welche seinem Auftrag, seinem Gewissen und den Gesetzen nicht widerstreiten.
-(1a) Der Rechtsanwalt ist entsprechend den technischen und organisatorischen Möglichkeiten und den Erfordernissen einer geordneten Rechtspflege nach Maßgabe von Richtlinien gemäß § 37 Z 6 verpflichtet, für die zur Wahrung, Verfolgung und Durchsetzung der ihm anvertrauten Interessen notwendigen Einrichtungen, insbesondere um sich im Verkehr mit Gerichten des elektronischen Rechtsverkehrs (§ 89a GOG) zu bedienen, Sorge zu tragen.
+§9. (1) Der Rechtsanwalt ist verpflichtet, die übernommenen Vertretungen dem Gesetz gemäß zu führen und die Rechte seiner Partei gegen jedermann mit Eifer, Treue und Gewissenhaftigkeit zu vertreten. Er ist befugt, alles, was er nach dem Gesetz zur Vertretung seiner Partei für dienlich erachtet, unumwunden vorzubringen, ihre Angriffs- und Verteidigungsmittel in jeder Weise zu gebrauchen, welche seinem Auftrag, seinem Gewissen und den Gesetzen nicht widerstreiten.
+(1a) Der Rechtsanwalt ist entsprechend den technischen und organisatorischen Möglichkeiten und den Erfordernissen einer geordneten Rechtspflege nach Maßgabe von Richtlinien gemäß §37 Z6 verpflichtet, für die zur Wahrung, Verfolgung und Durchsetzung der ihm anvertrauten Interessen notwendigen Einrichtungen, insbesondere um sich im Verkehr mit Gerichten des elektronischen Rechtsverkehrs (§89a GOG) zu bedienen, Sorge zu tragen.
 (2) Der Rechtsanwalt ist zur Verschwiegenheit über die ihm anvertrauten Angelegenheiten und die ihm sonst in seiner beruflichen Eigenschaft bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse seiner Partei gelegen ist, verpflichtet. Er hat in gerichtlichen und sonstigen behördlichen Verfahren nach Maßgabe der verfahrensrechtlichen Vorschriften das Recht auf diese Verschwiegenheit.
-(3) Das Recht des Rechtsanwaltes auf Verschwiegenheit nach Abs. 2 zweiter Satz darf durch gerichtliche oder sonstige behördliche Maßnahmen, insbesondere durch Vernehmung von Hilfskräften des Rechtsanwaltes oder dadurch, daß die Herausgabe von Schriftstücken, Bild-, Ton- oder Datenträgern aufgetragen wird oder diese beschlagnahmt werden, nicht umgangen werden; besondere Regelungen zur Abgrenzung dieses Verbotes bleiben unberührt.
-(4) Bei Vorliegen eines der im § 8a Abs. 1 Z 1 und 2 angeführten Geschäfte hat der Rechtsanwalt dem Bundesminister für Inneres (Bundeskriminalamt) auf Anfrage über alle ihm bekannten Umstände Auskunft zu erteilen, soweit dies zur Klärung eines gegen die Partei gerichteten Verdachts auf Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) erforderlich ist. Diese Verpflichtung entfällt unter den in § 8c Abs. 1 zweiter Satz genannten Voraussetzungen.
-(5) Die gutgläubige Mitteilung an den Bundesminister für Inneres (Bundeskriminalamt) gemäß §§ 8b und 8c gilt nicht als Verletzung der Verschwiegenheitspflicht sowie anderer vertraglicher oder durch Rechts- und Verwaltungsvorschriften geregelter Bekanntmachungsbeschränkungen (Geheimhaltungspflichten) und zieht für den Rechtsanwalt keinerlei nachteilige Rechtsfolgen nach sich.
+(3) Das Recht des Rechtsanwaltes auf Verschwiegenheit nach Abs.2 zweiter Satz darf durch gerichtliche oder sonstige behördliche Maßnahmen, insbesondere durch Vernehmung von Hilfskräften des Rechtsanwaltes oder dadurch, daß die Herausgabe von Schriftstücken, Bild-, Ton- oder Datenträgern aufgetragen wird oder diese beschlagnahmt werden, nicht umgangen werden; besondere Regelungen zur Abgrenzung dieses Verbotes bleiben unberührt.
+(4) Bei Vorliegen eines der im §8a Abs.1 angeführten Geschäfte hat der Rechtsanwalt dem Bundesminister für Inneres (Bundeskriminalamt) auf Anfrage über alle ihm bekannten Umstände Auskunft zu erteilen, soweit dies zur Klärung eines gegen die Partei gerichteten Verdachts auf Geldwäscherei (§165 StGB) oder Terrorismusfinanzierung (§278d StGB) erforderlich ist. Diese Verpflichtung entfällt unter den in §8c Abs.1 zweiter Satz genannten Voraussetzungen.
+(5) Die gutgläubige Mitteilung an den Bundesminister für Inneres (Bundeskriminalamt) gemäß §§8b und 8c gilt nicht als Verletzung der Verschwiegenheitspflicht sowie anderer vertraglicher oder durch Rechts- und Verwaltungsvorschriften geregelter Bekanntmachungsbeschränkungen (Geheimhaltungspflichten) und zieht für den Rechtsanwalt keinerlei nachteilige Rechtsfolgen nach sich.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40045402","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 9a","id":"NOR40094726","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 9a. Abweichend von § 40 Abs. 2 BWG gilt bei Anderkonten von Rechtsanwälten, dass die Identität der Personen, auf deren Rechnung die Gelder erliegen, vom Rechtsanwalt festzustellen ist (§ 8b Abs. 2). Informationen über die tatsächliche Identität dieser Personen sind dem Kreditinstitut auf Anforderung bekannt zu geben. Die Unterlagen zum Nachweis von deren Identität sind vom Rechtsanwalt aufzubewahren (§ 8b Abs. 4).
+§9a. Abweichend von §40a Abs.5 BWG gilt bei Anderkonten von Rechtsanwälten, dass die Identität der Personen, auf deren Rechnung die Gelder erliegen, vom Rechtsanwalt festzustellen ist (§8b Abs.2). Informationen über die tatsächliche Identität dieser Personen sind dem Kreditinstitut auf Anforderung bekannt zu geben. Die Unterlagen zum Nachweis von deren Identität sind vom Rechtsanwalt aufzubewahren (§8b Abs.5).
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40078519","since":"2006-06-24","amended_by":"BGBl. I Nr. 93/2006"} -->
@@ -178,12 +229,12 @@ Hegt der Rechtsanwalt Zweifel, ob die Partei auf eigene Rechnung handelt, oder h
 (3) Diese Verpflichtung entfällt, wenn die Partei dem Rechtsanwalt das Mandat widerruft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40045403","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40094732","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§. 12. (1) Wenn die Vertretung aufgehört hat, ist der Rechtsanwalt verpflichtet, der Partei über Verlangen die ihr gehörigen Urkunden und Acten im Originale auszuhändigen, ist aber berechtigt, falls seine Vertretungskosten nicht berichtigt wären, die zu deren Feststellung nöthigen Abschriften der auszufolgenden Schriftstücke auf Kosten der Partei anzufertigen und zurückzubehalten.
+§ 12. (1) Wenn die Vertretung aufgehört hat, ist der Rechtsanwalt verpflichtet, der Partei über Verlangen die ihr gehörigen Urkunden und Acten im Originale auszuhändigen, ist aber berechtigt, falls seine Vertretungskosten nicht berichtigt wären, die zu deren Feststellung nöthigen Abschriften der auszufolgenden Schriftstücke auf Kosten der Partei anzufertigen und zurückzubehalten.
 (2) Schriftenentwürfe, Briefe der Partei an den Rechtsanwalt und andere Handacten, endlich Nachweise über geleistete und ihm noch nicht rückersetzte Zahlungen der Partei auszufolgen, ist der Rechtsanwalt niemals verpflichtet, wohl aber gehalten, derselben auf ihr Verlangen und ihre Kosten Abschriften hievon auszuhändigen. Diese Verpflichtungen, sowie die Verbindlichkeit zur Aufbewahrung der Acten erlöschen nach fünf Jahren, von dem Zeitpuncte an gerechnet, als die Vertretung aufgehört hat.
-(3) Die Verpflichtung zur Aufbewahrung von Unterlagen nach § 8b Abs. 4 endet frühestens nach fünf Jahren von dem Zeitpunkt an gerechnet, an dem das Auftragsverhältnis mit der Partei beendet worden ist.
-(4) Belege und Aufzeichnungen über eines der in § 8a Abs. 1 Z 1 und 2 angeführten Geschäfte sind mindestens fünf Jahre ab Abschluss des betreffenden Geschäfts aufzubewahren.
+(3) Die Verpflichtung zur Aufbewahrung von Unterlagen nach § 8b Abs. 4 endet frühestens nach fünf Jahren von dem Zeitpunkt an gerechnet, an dem das Auftragsverhältnis mit der Partei beendet worden ist. Das Gleiche gilt für Belege und Aufzeichnungen über die von § 8a Abs. 1 erfassten Geschäfte.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 111/2007)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40012443","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
@@ -196,10 +247,10 @@ Hegt der Rechtsanwalt Zweifel, ob die Partei auf eigene Rechnung handelt, oder h
 § 14. Der Rechtsanwalt ist berechtigt, im Verhinderungsfalle einen andern Rechtsanwalt unter gesetzlicher Haftung zu substituiren; in Fällen von andauernder Verhinderung oder längerer Abwesenheit ist die Substitution dem Ausschusse der Rechtsanwaltskammer anzuzeigen, welcher dieß auch dem betreffenden Oberlandesgerichte zur Verständigung an die ihm unterstehenden Gerichte mitzutheilen hat. Einer Urlaubsbewilligung zu einer längeren Abwesenheit bedarf der Rechtsanwalt nicht.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40012445","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40094737","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 15. (1) Ist die Beiziehung eines Rechtsanwalts gesetzlich vorgeschrieben, so kann sich der Rechtsanwalt vor allen Gerichten und Behörden auch durch einen bei ihm in Verwendung stehenden, substitutionsberechtigten Rechtsanwaltsanwärter unter seiner Verantwortung vertreten lassen; die Unterfertigung von Eingaben an Gerichte und Behörden durch einen Rechtsanwaltsanwärter ist jedoch unzulässig.
-(2) Substitutionsberechtigt ist ein Rechtsanwaltsanwärter, der die Rechtsanwaltsprüfung mit Erfolg abgelegt hat. Das Erfordernis der Rechtsanwaltsprüfung kann auf Ansuchen eines Rechtsanwalts vom Ausschuß der Rechtsanwaltskammer aus rücksichtswürdigen Gründen denjenigen bei ihm in Verwendung stehenden Rechtsanwaltsanwärtern erlassen werden, die an einer inländischen Universität das Doktorat der Rechte oder, für Absolventen des Diplomstudiums nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften, den akademischen Grad eines Magisters der Rechtswissenschaften erlangt haben und mindestens eine neunmonatige zivil- und strafgerichtliche Praxis bei einem Gerichtshof erster Instanz und bei einem Bezirksgericht sowie eine achtzehnmonatige praktische Verwendung bei einem Rechtsanwalt oder bei der Finanzprokuratur nachzuweisen vermögen. Die Nachsicht der Rechtsanwaltsprüfung gilt jedoch nur für die Dauer der Verwendung des Rechtsanwaltsanwärters bei demjenigen Rechtsanwalt, auf dessen Ansuchen sie bewilligt wurde.
+(2) Substitutionsberechtigt ist ein Rechtsanwaltsanwärter, der die Rechtsanwaltsprüfung mit Erfolg abgelegt hat. Das Erfordernis der Rechtsanwaltsprüfung kann auf Ansuchen eines Rechtsanwalts vom Ausschuß der Rechtsanwaltskammer aus rücksichtswürdigen Gründen denjenigen bei ihm in Verwendung stehenden Rechtsanwaltsanwärtern erlassen werden, die ein Studium des österreichischen Rechts (§ 3) abgeschlossen haben und mindestens eine neunmonatige zivil- und strafgerichtliche Praxis bei einem Gerichtshof erster Instanz und bei einem Bezirksgericht sowie eine achtzehnmonatige praktische Verwendung bei einem Rechtsanwalt oder bei der Finanzprokuratur nachzuweisen vermögen. Die Nachsicht der Rechtsanwaltsprüfung gilt jedoch nur für die Dauer der Verwendung des Rechtsanwaltsanwärters bei demjenigen Rechtsanwalt, auf dessen Ansuchen sie bewilligt wurde.
 (3) Ist die Beiziehung eines Rechtsanwalts gesetzlich nicht vorgeschrieben, so kann sich der Rechtsanwalt vor allen Gerichten und Behörden auch durch einen anderen bei ihm in Verwendung stehenden Rechtsanwaltsanwärter unter seiner Verantwortung vertreten lassen; die Unterfertigung von Eingaben an Gerichte und Behörden durch einen Rechtsanwaltsanwärter ist jedoch unzulässig.
 (4) Der Ausschuß der Rechtsanwaltskammer hat den bei einem Rechtsanwalt in Verwendung stehenden Rechtsanwaltsanwärtern Legitimationsurkunden auszustellen, aus denen die Substitutionsberechtigung nach Abs. 2 (große Legitimationsurkunde) oder die Vertretungsbefugnis nach Abs. 3 (kleine Legitimationsurkunde) ersichtlich ist.
 
@@ -838,18 +889,62 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 § 13. § 34 Abs. 2 Z 3 RAO (Art. II) ist auch in Ansehung von am 31. Dezember 2005 bereits anhängigen Gerichtsverfahren anwendbar.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR40058244","since":"2005-01-01"} -->
+<!-- {"label":"Art. 16","id":"NOR40094771","since":"2007-12-29"} -->
 
 **Artikel XVI**
-**In-Kraft-Treten und Vollziehung**
-**(Anm.: aus BGBl. I Nr. 128/2004, zu den §§ 1 und 45, RGBl. Nr. 96/1868)**
-(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
-(Anm.: Abs. 2 betrifft andere Rechtsvorschrift)
-(3) Art. II Z 3 bis 8 und 11 (§§ 64, 64a, 64b, 68, 70, 71, 72 und 224 ZPO) sowie Art. VI Z 3 (§ 45 RAO) treten mit 1. Dezember 2004 in Kraft. Der Inhalt der gewährten Begünstigungen richtet sich –
-mit Ausnahme des § 64 Abs. 1 Z 5 ZPO – ab diesem Zeitpunkt auch dann nach den Bestimmungen in der Fassung dieses Bundesgesetzes, wenn die Verfahrenshilfe schon vor dem In-Kraft-Treten bewilligt wurde. Die in § 64 Abs. 1 Z 5 ZPO genannte Begünstigung muss in einem solchen Fall ergänzend beantragt werden. § 72 ZPO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das Datum der Entscheidung nach dem 30. November 2004 liegt.
-(4) Art. VI Z 1 (§ 1 Abs. 2 lit. f RAO) tritt mit 1. Juli 2005 in Kraft und ist nur auf Rechtsanwälte anzuwenden, die nach dem 30. Juni 2005 erstmals in die Liste der Rechtsanwälte eingetragen werden.
-(Anm.: Abs. 5 betrifft andere Rechtsvorschrift)
-(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 1, 1a, 2, 3, 5, 5a, 7a – 10, 12, 15, 16, 21, 21c, 25, 27, 30, 34, 37, 45a, 47, 56a und 57, RGBl. Nr. 96/1868)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
+- 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
+
+## Art. 17 § 3
+<!-- {"label":"Art. 17 § 3","id":"NOR40094776","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 34, RGBl. Nr. 96/1868)**
+§ 3. § 34 Abs. 4 RAO (Art. I) tritt am 1. April 2008 in Kraft und ist auf Mitteilungen anzuwenden, die nach dem 31. März 2008 beim Firmenbuchgericht einlangen. Die Rechtsanwaltskammer kann dem Firmenbuchgericht dabei auch bereits vor diesem Zeitpunkt erfolgte, noch nicht abgelaufene Bestellungen zum mittlerweiligen Stellvertreter zur Eintragung melden.
+
+## Art. 17 § 5
+<!-- {"label":"Art. 17 § 5","id":"NOR40094777","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 1a, RGBl. Nr. 96/1868)**
+§ 5. § 1a Abs. 5 RAO (Art. I) ist auf Anträge anzuwenden, die nach dem 31. Dezember 2007 beim Firmenbuchgericht einlangen.
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40094778","since":"2007-12-29"} -->
+
+**(Anm.: Zu den §§1, 2, 3, 5, 15 und 30, RGBl. Nr.96/1868)**
+§6. §§1 Abs.2, 2 Abs.4, 3, 5 Abs.1a, 15 Abs.2 und 30 Abs.1, 1a und 3 RAO (Art.I), §§6 Abs.1, 6a, 11 und 117a NO (Art.II), §7 Notariatsprüfungsgesetz (Art.X) sowie §2 Abs.1 und §7 Rechtsanwaltsprüfungsgesetz (Art.XI) sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31.August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnen Fristenlauf hat.
+
+## Art. 17 § 7
+<!-- {"label":"Art. 17 § 7","id":"NOR40094779","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 3, RGBl. Nr. 96/1868)**
+§ 7. § 3 Abs. 4 RAO (Art. I), § 6a Abs. 4 NO (Art. II) und Art. III Z 4 (erster Abschnitt des ABAG) sind auf Studienabschlüsse, die zur Berufsausübung dienen sollen, anzuwenden, wenn der Antrag des Berufswerbers nach dem 31. August 2009 bei der jeweils zuständigen Kammer beziehungsweise bei der Ausbildungsprüfungskommission eingebracht wird.
+
+## Art. 17 § 8
+<!-- {"label":"Art. 17 § 8","id":"NOR40094780","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 2, RGBl. Nr. 96/1868)**
+§ 8. § 2 Abs. 3 Z 1 RAO (Art. I) und § 6 Abs. 3 Z 3 NO (Art. II) sind erst auf universitäre Ausbildungen, mit denen ein weiterer rechtswissenschaftlicher akademischer Grad erlangt wurde, anzuwenden, wenn diese nach dem 31. August 2009 begonnen wurden.
+
+## Art. 17 § 9
+<!-- {"label":"Art. 17 § 9","id":"NOR40094781","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 2, RGBl. Nr. 96/1868)**
+§ 9. § 2 Abs. 1 RAO (Art. I) sowie § 6 Abs. 3 Z 4 und Abs. 3a NO (Art. II) sind erst auf Ausbildungszeiten anzuwenden, die nach dem 31. Dezember 2007 liegen.
+
+## Art. 17 § 10
+<!-- {"label":"Art. 17 § 10","id":"NOR40094782","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 16, RGBl. Nr. 96/1868)**
+§ 10. § 16 Abs. 4 dritter Satz RAO (Art. I) ist auf Anträge anzuwenden, die nach dem 31. März 2008 bei der Rechtsanwaltskammer eingebracht werden.
+
+## Art. 17 § 11
+<!-- {"label":"Art. 17 § 11","id":"NOR40094783","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 57, RGBl. Nr. 96/1868)**
+§ 11. § 57 Abs. 1 und 2 RAO (Art. I) und § 186 NO (Art. II) sind auf Verhaltensweisen anzuwenden, die nach dem 31. Dezember 2007 gesetzt werden.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022111","since":"2002-01-01"} -->
