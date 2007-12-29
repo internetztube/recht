@@ -231,11 +231,11 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 (3) Kann das Verfahren gegen den belangten Verband nicht gemeinsam mit jenem gegen die natürliche Person geführt werden, so hat der Ankläger einen selbstständigen Antrag auf Verhängung einer Verbandsgeldbuße zu stellen. Über einen solchen Antrag hat das Gericht in einem selbstständigen Verfahren nach öffentlicher mündlicher Verhandlung durch Urteil zu entscheiden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40071353","since":"2006-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40095486","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Hauptverhandlung und Urteil**
 § 22. (1) Wird die Hauptverhandlung gegen den belangten Verband und eine natürliche Person gemeinsam geführt (§ 15 Abs. 1), so hat das Gericht im Anschluss an das Beweisverfahren, das für beide Verfahren gemeinsam durchgeführt wird, zunächst nur die Schlussvorträge betreffend die natürliche Person zuzulassen und dann das Urteil über die natürliche Person zu verkünden.
-(2) Im Fall eines Schuldspruches sind in fortgesetzter Hauptverhandlung Schlussvorträge zu den Voraussetzungen einer Verantwortlichkeit des Verbandes sowie den für die Bemessung einer Geldbuße und die Festsetzung anderer Sanktionen maßgeblichen Umstände zu halten. Danach verkündet das Gericht das Urteil über den Verband.
+(2) Im Fall eines Schuldspruches sind in fortgesetzter Hauptverhandlung Schlussvorträge zu den Voraussetzungen einer Verantwortlichkeit des Verbandes sowie den für die Bemessung einer Geldbuße und die Festsetzung anderer Sanktionen maßgeblichen Umständen zu halten. Danach verkündet das Gericht das Urteil über den Verband.
 (3) Im Fall des Freispruchs muss der Ankläger binnen drei Tagen bei Verlust des Verfolgungsrechts erklären, ob in einem selbstständigen Verfahren über die Verhängung einer Verbandsgeldbuße entschieden werden soll. Stellt der Ankläger diesen Antrag, so hat das Gericht nach Abs. 2 vorzugehen.
 (4) Das Urteil über den Verband hat im Fall einer Verurteilung bei sonstiger Nichtigkeit auszusprechen, für welche Straftat der Verband auf Grund welcher Umstände für verantwortlich befunden wird; im Übrigen ist § 260 Abs. 1 Z 3 bis 5 StPO anzuwenden.
 (5) Die Urteilsausfertigung muss die in § 270 Abs. 2 StPO sowie in Abs. 4 angeführten Inhalte haben.
@@ -259,12 +259,12 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 § 25. Für einen Widerruf der bedingten Nachsicht nach § 9 Abs. 1 ist § 494a StPO mit der Maßgabe anzuwenden, dass das Bezirksgericht als erkennendes Gericht nur zuständig ist, wenn die Buße oder deren Teil 55 Tagessätze nicht übersteigt; der Einzelrichter beim Gerichtshof erster Instanz nur, wenn die Buße oder deren Teil 100 Tagessätze nicht übersteigt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40071357","since":"2006-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40095494","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Verständigung der zuständigen Verwaltungs- oder Aufsichtsbehörde**
 § 26. (1) Von der Einleitung und der Beendigung eines Verfahrens gegen einen Verband hat das Gericht die für den betroffenen Tätigkeitsbereich zuständige Verwaltungs- oder Aufsichtsbehörde zu verständigen und ihr eine Ausfertigung des Beschlusses, mit dem das Verfahren eingestellt wird, oder des Urteils zu übermitteln.
 (2) Das Gericht kann die Behörde (Abs. 1) ersuchen, an der Überwachung der Einhaltung einer Weisung oder einer Maßnahme nach § 19 Abs. 1 Z 2 mitzuwirken.
-(3) Beabsichtigt die Staatsanwaltschaft, von der Verfolgung nach § 19 Abs. 1 Z 2 zurückzutreten, so sind Abs. 1 und 2 sinngemäß anzuwenden.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 112/2007)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40071358","since":"2006-01-01"} -->
@@ -275,12 +275,13 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 (3) Träfe die unverzügliche Zahlung der Verbandsgeldbuße den Verband unbillig hart, so kann der Vorsitzende auf Antrag mit Beschluss angemessenen Aufschub durch Raten gewähren, wobei die letzte Rate spätestens nach zwei Jahren zu zahlen ist und alle noch offenen Teilbeträge fällig werden, wenn der Verband mit zwei Raten im Verzug ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40071359","since":"2006-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40095497","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
 **In-Kraft-Treten**
-§ 28. Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+§ 28. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+(2) Die Bestimmungen der §§ 1 Abs. 2, 13 Abs. 2, 14 Abs. 3, 15 Abs. 1 und 2, 16 Abs. 1, 17 Abs. 1, 19 Abs. 1 und 2, 20, 21 Abs. 2, 23, 25 und 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40071360","since":"2006-01-01"} -->
@@ -294,3 +295,11 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 
 **Vollziehung**
 § 30. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095500","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 1, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 25 und 26, BGBl. I Nr. 151/2005)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
