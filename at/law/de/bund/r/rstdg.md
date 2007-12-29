@@ -750,25 +750,25 @@ Allgemeine Pflichten
 
 **Gehalt des Richters**
 §66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-______________________________________________________________
+__________________________________________________
 in der in der Gehaltsgruppe
-Gehalts- ______________________________________________
+Gehalts - ______________________________________
 stufe R 1a R 1b R 2 R 3
-______________________________________________
+______________________________________
 Euro
-______________________________________________________________
-1 3172,3 3172,3 -- --
-2 3641,0 3641,0 -- --
-3 4067,1 4067,1 -- --
-4 4493,2 4493,2 5004,4 --
-5 4919,1 5047,1 5515,8 6708,7
-6 5302,8 5430,6 6027,1 7305,4
-7 5601,0 5728,8 6538,5 7902,0
-8 5856,7 5984,5 7007,2 8862,3
+__________________________________________________
+1 3 258,0 3 258,0 -- --
+2 3 739,3 3 739,3 -- --
+3 4 176,9 4 176,9 -- --
+4 4 614,5 4 614,5 5 139,5 --
+5 5 051,9 5 183,4 5 664,7 6 889,8
+6 5 446,0 5 577,2 6 189,8 7 502,6
+7 5 752,2 5 883,5 6 715,0 8 115,4
+8 6 014,8 6 146,1 7 196,4 9 101,6
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 9 795,2€,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 9 760,0€,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 10 772,0€.
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 10 059,7€,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 10 023,5€,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 11 062,8€.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 des Gehaltsgesetzes1956 gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 des Gehaltsgesetzes1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -1998,29 +1998,28 @@ Vizepräsident des Oberlandesgerichtes
 III Hofrat des Obersten Gerichtshofes
 Senatspräsident des Obersten Gerichtshofes
 (2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-_________________________________________________
-in der Gehaltsgruppe
-in der ____________________________________
-Gehalts- I II III
-stufe ____________________________________
+in der in der Gehaltsgruppe
+Gehalts- _______________________________________
+stufe I II III
+_______________________________________
 Euro
-_________________________________________________
-1 2180,6 -- --
-2 2409,1 -- --
-3 2638,1 -- --
-4 2866,5 -- --
-5 3095,3 -- --
-6 3324,2 -- --
-7 3553,2 -- --
-8 3703,2 3895,1 --
-9 3920,5 4123,8 4177,2
-10 4138,1 4352,5 4405,9
-11 4356,0 4581,3 4863,7
-12 4573,4 4810,2 5549,9
-13 4790,8 5038,6 5778,6
-14 5019,6 5496,1 6007,5
-15 5248,4 5953,5 6236,1
-16 5477,3 6182,5 6464,9
+__________________________________________________
+1 2 239,5 -- --
+2 2 474,1 -- --
+3 2 709,3 -- --
+4 2 943,9 -- --
+5 3 178,9 -- --
+6 3 414,0 -- --
+7 3 649,1 -- --
+8 3 803,2 4000,3 --
+9 4 026,4 4 235,1 4 290,0
+10 4 249,8 4 470,0 4 524,9
+11 4 473,6 4 705,0 4 995,0
+12 4 696,9 4 940,1 5 699,7
+13 4 920,2 5 174,6 5 934,6
+14 5 155,1 5 644,5 6 169,7
+15 5 390,1 6 114,2 6 404,5
+16 5 625,2 6 349,4 6 639,5
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 des Gehaltsgesetzes1956 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 des Gehaltsgesetzes1956 anzuwenden.
 (4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
