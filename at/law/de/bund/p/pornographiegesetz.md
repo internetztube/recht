@@ -133,3 +133,11 @@ language_status: "official"
 <!-- {"label":"Art. 4 § 19","id":"NOR12058564","since":"1952-08-31","amended_by":"BGBl. Nr. 158/1952"} -->
 
 § 19. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der §§ 1 bis 4, 6 bis 9 und 15, 16 lit. a und 17 das Bundesministerium für Justiz, hinsichtlich des § 5 das Bundesministerium für Justiz und das Bundesministerium für Handel und Wiederaufbau, je nach ihrem Wirkungskreis, hinsichtlich der §§ 10 bis 12 und 18 das Bundesministerium für Inneres im Einvernehmen mit dem Bundesministerium für Unterricht, hinsichtlich der §§ 13 und 14 das Bundesministerium für Inneres und hinsichtlich des § 16 lit. b die Bundesregierung betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095517","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: Zu § 8, BGBl. Nr. 97/1950)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
