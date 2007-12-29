@@ -5609,7 +5609,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40089016","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 175","id":"NOR40093558","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5773,8 +5773,7 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
 - 6. § 30 Abs. 3a, § 31 Abs. 3 Z 1, § 64b samt Überschrift, § 74 Abs. 3a, § 83a Abs. 1a und Abs. 4, § 87 Abs. 3 Z 1, § 91 Abs. 3a, § 103 Abs. 1 und 5, § 105 Abs. 2, Abs. 3 Z 2 und Abs. 4 und § 113b Abs. 1 Z 4 sowie die Aufhebung des § 118 Abs. 9 bis 11 und des § 138 Abs. 3 bis 5 mit 1. Jänner 1998,
 - 7. § 24a Abs. 4, 4a und 5 in der Fassung des Art. II Z 15, die §§ 112c bis 112e in der Fassung des Art. II Z 46, 47, 49, 51 lit. a, 52 lit. a und 53 und § 112g mit 1. April 1998,
   - 8. a) § 13 Abs. 10 und 11, § 16 Abs. 5 bis 8, § 16a Abs. 5, § 17 Abs. 5, § 21 Abs. 6, § 40a Abs. 1, § 112f und § 113 Überschrift und Abs. 1 und 2 und
-  - b) § 24a Abs. 3 bis 7 in der Fassung des Art. II Z 16, § 112c Abs. 1 in der Fassung des Art. II Z 48, § 112c Abs. 4 in der Fassung des Art. II Z 50, § 112d in der Fassung des Art. II Z 51 lit. b, § 112e Abs. 2 in der Fassung des Art. II Z 52 lit. b und § 112e Abs. 5 in der Fassung des Art. II Z 54
-mit 1. Juli 1998,
+  - b) § 24a Abs. 3 bis 7 in der Fassung des Art. II Z 16, § 112c Abs. 1 in der Fassung des Art. II Z 48, § 112c Abs. 4 in der Fassung des Art. II Z 50, § 112d in der Fassung des Art. II Z 51 lit. b, § 112e Abs. 2 in der Fassung des Art. II Z 52 lit. b und § 112e Abs. 5 in der Fassung des Art. II Z 54 mit 1. Juli 1998,
 - 9. § 13 Abs. 12, § 59b Abs. 6 in der Fassung des Art. II Z 25a und § 61 Abs. 6 mit 1. September 1998,
 - 10. § 59b Abs. 6 in der Fassung des Art. II Z 25b, § 59e, § 71a Abs. 2, § 113c und die Aufhebung des § 64b samt Überschrift, des § 71 Abs. 3 und des § 71a Abs. 3 mit 1. Jänner 2003.
 § 112g tritt mit Ablauf des 31. März 2005 außer Kraft.
@@ -5798,8 +5797,7 @@ Die Aufhebung des § 48 Abs. 5 letzter Satz tritt mit 1. März 1998 in Kraft.
 - 10. § 113c Abs. 1 Z 1 mit 1. Jänner 2003.
 Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Mit Ablauf des 31. August 1999 tritt § 68 samt Überschrift in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. Mit Ablauf des 30. Juni 2001 tritt § 160 Abs. 1 letzter Satz in der bis zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 113a Abs. 6 bis 8 tritt mit Ablauf des 31. Dezember 2003 außer Kraft. § 113a Abs. 6 bis 8 ist jedoch auch noch im Jahr 2004 anzuwenden, wenn damit Leistungen abgegolten werden, die vor dem Ablauf des 31. Dezember 2003 gemäß § 113a Abs. 6 erbracht worden sind.
 (33) In der Fassung des Bundesgesetzes BGBl. I Nr. 9/1999 treten in Kraft:
-- 1. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a
-Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 74 Abs. 1, § 81 Abs. 2, § 82a Abs. 1, § 82b Abs. 4, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 103 Abs. 2, 3 und 5, § 105 Abs. 1, 2 und 4, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 Z 1 bis 6 und Abs. 3, § 115 Abs. 1, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Abs. 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 156b Abs. 2, § 156c und § 156e Abs. 1 mit 1. Jänner 1999,
+- 1. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 74 Abs. 1, § 81 Abs. 2, § 82a Abs. 1, § 82b Abs. 4, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 103 Abs. 2, 3 und 5, § 105 Abs. 1, 2 und 4, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 Z 1 bis 6 und Abs. 3, § 115 Abs. 1, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Abs. 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 156b Abs. 2, § 156c und § 156e Abs. 1 mit 1. Jänner 1999,
 - 2. § 63b Abs. 1 und 5 mit 1. April 1999.
 (34) § 2, § 12a Abs. 2 Z 1, § 103 Abs. 1, § 104 Abs. 1 und 2, § 105 Abs. 1 und 3, der Unterabschnitt D des XI. Abschnittes und die Änderung der Bezeichnungen der Unterabschnitte D bis H des XI. Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 161/1999 treten mit 1. September 1999 in Kraft. Gleichzeitig tritt § 105 Abs. 2 in der bis dahin geltenden Fassung außer Kraft.
 (35) In der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten in Kraft:
@@ -5897,7 +5895,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 4. § 22 Abs. 9a, § 22a Abs. 5, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2 in der Fassung des Artikels 2 Z 8c, § 59a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2 in der Fassung des Artikels 2 Z 13a, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1 und § 165 Abs. 1, 3 und 4 mit 1. Jänner 2006,
 - 5. § 59a Abs. 4 Z 4 mit 1. September 2006,
 - 6. § 12 Abs. 2 Z 8, § 12a Abs. 2 Z 3, § 55 Abs. 1, § 57 Abs. 2, § 59 Abs. 2, 3 und 4 in der Fassung des Artikels 2 Z 9 und Z 10, § 59d, § 61 Abs. 8, § 61a Abs. 2, § 61b Abs. 1 Z 1 bis 3, § 62 Abs. 1 und 2 in der Fassung des Artikels 2 Z 3, § 63 Abs. 1, § 63a, § 63b Abs. 1 und 5, § 114 Abs. 2 Z 4, § 116b samt Überschrift und § 116c samt Überschrift sowie der Entfall der §§ 58 Abs. 3 und 59e mit 1. Oktober 2007.
-(52) § 30 Abs. 4a, § 74 Abs. 4a und § 91 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. Jänner 2006 in Kraft und mit Ablauf des 31. Dezember 2007 außer Kraft. Erklärungen für das Kalenderjahr 2006 können bis zum 31. März 2006 abgegeben werden.
+(52) § 30 Abs. 4a, § 74 Abs. 4a und § 91 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. Jänner 2006 in Kraft und mit Ablauf des 31. Dezember 2009 außer Kraft. Erklärungen für das Kalenderjahr 2008 können bis zum 31. März 2008 abgegeben werden.
 (53) In der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 treten in Kraft:
 - 1. § 40b Abs. 2 Z 6 mit 1. Jänner 2006,
 - 2. § 113h samt Überschrift mit 1. Juli 2006,
@@ -5907,12 +5905,21 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 (56) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
 - 1. § 21b in der Fassung des Art. 2 Z 7 mit 1. Jänner 2005,
 - 2. § 167 mit 1. März 2007,
-- 3. § 12 Abs. 2, § 12 Abs. 2f Z 4, § 21c Abs. 2, § 21e, § 21g Abs. 3, 4, 6 und 8, § 21h, § 27 Abs. 4, § 90 Abs. 4, § 101a Abs. 11a und § 113a Abs. 1 Z 4 mit 1. Juli 2007,
-- 4. § 21b in der Fassung des Art. 2 Z 8 mit 1. August 2007,
+- 3. § 12 Abs. 2, § 12 Abs. 2f Z 4, § 21c Abs. 2, § 21e, § 21g Abs. 6, § 21h, § 27 Abs. 4, § 90 Abs. 4, § 101a Abs. 11a und § 113a Abs. 1 Z 4 mit 1. Juli 2007,
+- 4. § 21b in der Fassung des Art. 2 Z 8 und § 21g Abs. 3, 4 und 8 mit 1. August 2007,
 - 5. § 12g samt Überschrift und § 22 Abs. 12 mit 1. September 2007,
 - 6. § 50a Abs. 4 Z 1, § 58 Abs. 8, § 59 Abs. 2 und Abs. 5 Z 1, § 59a Abs. 4, 5 und 5a Z 3, § 60 Abs. 7 und 8, § 61a Abs. 2, § 61b Abs. 1 Z 3, § 116b Abs. 1 sowie Anlage 2 lit. A Z 4 mit 1. Oktober 2007,
 - 7. die Aufhebung des § 114a mit Ablauf des 30. September 2010.
 (57) § 12g ist ab 1. Jänner 2013 nur mehr auf Lehrer anzuwenden.
+(58) In der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten in Kraft:
+- 1. § 77a, § 112 Abs. 4 mit 1. Jänner 2007,
+- 2. § 12a Abs. 4, § 12a Abs. 5, § 40 Abs. 3, § 102 Abs. 3, § 102 Abs. 4, § 112k samt Überschrift mit 1. Juli 2007,
+- 3. § 12g Abs. 1 und die Aufhebung des § 12g Abs. 7 mit 1. September 2007,
+- 4. § 116b Abs. 4 und Anlage 4 lit. A mit 1. Oktober 2007,
+- 5. der Entfall der §§ 43 bis 47 sowie des Unterabschnitts H in Abschnitt XI samt Überschriften mit den §§ 157 bis 163 mit Ablauf des 31. Dezember 2007,
+- 6. § 6 Abs. 6, § 10 Abs. 1 Z 3, § 10 Abs. 4 Z 2 lit. b, § 42, § 12 Abs. 10 und 11, § 12b Abs. 3 Z 4, § 15 Abs. 5, § 15a Abs. 3, § 16, § 17 Abs. 2a und 6, § 20c Abs. 3 Z 2, § 20c Abs. 5, § 20b samt Überschrift, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 36b Abs. 6, § 40a Abs. 1, § 40b Abs. 2 und 3, § 40c Abs. 1 und 2, § 41, § 42, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1 und 2, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8 und 12, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 100 Abs. 3 Z 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1 und 3, § 113h Abs. 6, § 113i samt Überschrift, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 165 Abs. 1, 3 und 4 und § 170a und die Aufhebung des § 15 Abs. 1 Z 12 und 13 mit 1. Jänner 2008,
+- 7. § 61 Abs. 9 sowie der Entfall des § 61 Abs. 10 erster Satz mit 1. September 2008.
+§ 16, § 17 Abs. 2a und § 61 Abs. 12 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 sind nur auf ab 1. Jänner 2008 erbrachte zusätzliche Dienstleistungen nach § 23 Abs. 10 MSchG, nach § 10 Abs. 12 VKG und nach § 50c Abs. 3 dieses Bundesgesetzes anzuwenden.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -6131,7 +6138,7 @@ Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nac
 - 6. fraulich-lebenskundliche Unterrichtsgegenstände an wirtschaftskundlichen Realgymnasien für Mädchen (Frauenoberschulen), an Handelsakademien und Handelsschulen, an den für Mädchen bestimmten gewerblichen, technischen und kunstgewerblichen Fachschulen, an Fachschulen für wirtschaftliche Frauenberufe und an berufspädagogischen Lehranstalten, sowie an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung landwirtschaftliche Frauenberufe.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40093560","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"Anl. 4","id":"NOR40093561","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Anlage 4
 ------------
