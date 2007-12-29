@@ -156,11 +156,12 @@ Sonderbestimmungen für Jugendstrafsachen
 § 19. Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind auf das Verfahren der Verwaltungsbehörden nach diesem Bundesgesetz die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950, auf das gerichtliche Verfahren die Bestimmungen der Strafprozeßordnung 1975 anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40059313","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40095567","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Schluß- und Übergangsbestimmungen
+**Schluß- und Übergangsbestimmungen**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft. Seine Bestimmungen treten jedoch insoweit schon mit 1. Juli 1990 in Kraft, als sie auf die Erstellung der Verzeichnisse und Listen für die Jahre 1991 und 1992 sowie auf die Berufung der Geschworenen und Schöffen, die in diesen Jahren tätig sein sollen, anzuwenden sind.
 (1a) § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit 1. Jänner 2005 in Kraft.
+(1b) Die Bestimmungen der §§ 12 Abs. 1, 13 Abs. 1 und Abs. 6, 14 Abs. 2 und 18 Abs. 1 (Anm.: richtig: Abs. 2)in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 13. Juni 1946, BGBl. Nr. 135, über die Bildung der Geschwornen- und Schöffenlisten (Geschwornen- und Schöffenlistengesetz) in seiner geltenden Fassung außer Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit 1. Jänner 1991, soweit sie sich aber auf die Erstellung der Verzeichnisse und Listen beziehen, frühestens mit 1. Juli 1990 in Kraft treten.
 (4) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
@@ -181,3 +182,11 @@ Schluß- und Übergangsbestimmungen
 **(Anm.: Zu § 16, BGBl. Nr. 256/1990)**
 (1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 (2) (Anm.: betrifft das Strafgesetzbuch)
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095568","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: Zu den §§ 12, 13, 14 und 18, BGBl. Nr. 256/1990)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.

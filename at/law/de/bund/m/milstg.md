@@ -337,12 +337,13 @@ ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht 
 (6) Einem verwerflichen Beweggrund steht es gleich, wenn der Täter aus Furcht vor persönlicher Gefahr handelt, obwohl er nach seinen soldatischen Pflichten dazu verhalten ist, sich der Gefahr auszusetzen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12059561","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 39","id":"NOR40095509","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-III. HAUPTSTÜCK
-Schluß- und Übergangsbestimmungen
-Inkrafttreten
-§ 39. § 2 Z 1 und 2, § 5, § 6 Abs. 1, § 7, § 9, § 10 Abs. 2, § 11 Abs. 2 und § 38 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+**III. HAUPTSTÜCK**
+**Schluß- und Übergangsbestimmungen**
+**Inkrafttreten**
+§ 39. (1) § 2 Z 1 und 2, § 5, § 6 Abs. 1, § 7, § 9, § 10 Abs. 2, § 11 Abs. 2 und § 38 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+(2) Die Bestimmungen der §§ 3 Abs. 2 und Abs. 5 (Anm.: gemeint ist § 5), 6 Abs. 1, und 7 in der Fassung des BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12059554","since":"1971-01-01"} -->
@@ -395,3 +396,11 @@ Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im 
 **(Anm.: Zu den §§ 2 und 32, BGBl. Nr. 344/1970)**
 (1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 (2) (Anm.: betrifft das Strafgesetzbuch)
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095511","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: Zu den §§ 3, 5, 6 und 7, BGBl. Nr. 344/1970)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
