@@ -759,10 +759,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Die Mitteilung des Inhalts von Erledigungen in der durch Verordnung vorgesehenen Weise ist überdies nur zulässig, wenn ihr der Empfänger ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinn des Datenschutzgesetzes 2000. § 96 letzter Satz gilt sinngemäß.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12043871","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 98","id":"NOR40093314","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 **G. Zustellungen.**
-§98. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr.200/1982, vorzunehmen.
+§ 98. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr. 200/1982, ausgenommen Abschnitt III (Elektronische Zustellung), vorzunehmen.
+(2) Elektronisch zugestellte Dokumente gelten als zugestellt, sobald sie in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel hat die Behörde die Tatsache und den Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt als nicht bewirkt, wenn sich ergibt, dass der Empfänger wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40078617","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
@@ -814,27 +815,27 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) Gegen die Ablehnung eines Antrages auf Verlängerung einer Frist ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40047404","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 111","id":"NOR40093315","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 **J. Zwangs-, Ordnungs- und Mutwillensstrafen**
-§111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen. Zu solchen Leistungen gehört auch die elektronische Übermittlung von Anbringen und Unterlagen, wenn eine diesbezügliche Verpflichtung besteht.
+§ 111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen. Zu solchen Leistungen gehört auch die elektronische Übermittlung von Anbringen und Unterlagen, wenn eine diesbezügliche Verpflichtung besteht.
 (2) Bevor eine Zwangsstrafe festgesetzt wird, muß der Verpflichtete unter Androhung der Zwangsstrafe mit Setzung einer angemessenen Frist zur Erbringung der von ihm verlangten Leistung aufgefordert werden. Die Aufforderung und die Androhung müssen schriftlich erfolgen, außer wenn Gefahr im Verzug ist.
-(3) Die einzelne Zwangsstrafe darf den Betrag von 2 200Euro nicht übersteigen.
+(3) Die einzelne Zwangsstrafe darf den Betrag von 5 000 Euro nicht übersteigen.
 (4) Gegen die Androhung einer Zwangsstrafe ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40047405","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 112","id":"NOR40093316","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-§112. (1) Das Organ einer Abgabenbehörde, das eine Amtshandlung leitet, hat für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes zu sorgen.
-(2) Personen, die die Amtshandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung verfügt und ihnen die Bestellung eines Bevollmächtigten aufgetragen oder gegen sie eine Ordnungsstrafe bis 400Euro verhängt werden.
+§ 112. (1) Das Organ einer Abgabenbehörde, das eine Amtshandlung leitet, hat für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes zu sorgen.
+(2) Personen, die die Amtshandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung verfügt und ihnen die Bestellung eines Bevollmächtigten aufgetragen oder gegen sie eine Ordnungsstrafe bis 700 Euro verhängt werden.
 (3) Die gleiche Ordnungsstrafe kann die Abgabenbehörde gegen Personen verhängen, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen.
 (4) Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
 (5) Gegen öffentliche Organe, die in Ausübung ihres Amtes als Vertreter einschreiten, und gegen Bevollmächtigte, die zur berufsmäßigen Parteienvertretung befugt sind, ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern die Anzeige an die Disziplinarbehörde zu erstatten.
 
 ## § 112a
-<!-- {"label":"§ 112a","id":"NOR40047406","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 112a","id":"NOR40093317","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-§112a. Gegen Personen, die offenbar mutwillig die Tätigkeit der Abgabenbehörde in Anspruch nehmen oder in der Absicht der Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Abgabenbehörde eine Mutwillensstrafe bis 400Euro verhängen.
+§ 112a. Gegen Personen, die offenbar mutwillig die Tätigkeit der Abgabenbehörde in Anspruch nehmen oder in der Absicht der Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Abgabenbehörde eine Mutwillensstrafe bis 700 Euro verhängen.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12043886","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1125,7 +1126,7 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40087547","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 158","id":"NOR40093318","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 **E. Beistandspflicht.**
 §158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1133,9 +1134,9 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (3) Die Dienststellen der Gebietskörperschaften sind ferner verpflichtet, den Abgabenbehörden jede zur Durchführung der Abgabenerhebung dienliche Hilfe zu leisten. Insbesondere haben die Gerichte Abschriften von abgabenrechtlich bedeutsamen Urteilen, Beschlüssen oder sonstigen Aktenstücken nach näherer Anordnung des Bundesministeriums für Justiz, die im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen ist, den zuständigen Abgabenbehörden zu übermitteln.
 (4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das automationsunterstützt geführte Firmenbuch, in das
 automationsunterstützt geführte zentrale Melderegister, in das
-automationsunterstützt geführte zentrale Gewerberegister in das
-automationsunterstützt geführte zentrale Vereinsregister, und in das
-automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß §47 Abs.4 des Kraftfahrgesetzes1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen. Die Berechtigung zur Einsicht in das Zentrale Melderegister umfasst auch Verknüpfungsabfragen im Sinne des §16a Abs.3 Meldegesetz1991.
+automationsunterstützt geführte zentrale Gewerberegister, in das
+automationsunterstützt geführte zentrale Vereinsregister, in das
+automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß §47 Abs.4 und §47 Abs.4a des Kraftfahrgesetzes1967 und in die automationsunterstützt geführten KFZ Genehmigungs- und Informationsregister der Landesregierungen oder der von den Landesregierungen beauftragten Stellen für Fahrzeuge gemäß §§28, 28a, 28b, 29, 31 bis 35 des Kraftfahrgesetzes1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfasst auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen. Die Berechtigung zur Einsicht in das Zentrale Melderegister umfasst auch Verknüpfungsabfragen im Sinne des §16a Abs.3 Meldegesetz1991. Die Einsichtnahme in die KFZ Genehmigungs- und Informationsregister der Landesregierungen oder der von ihnen beauftragten Stellen umfasst auch eine automationsunterstützte Weitergabe der Bescheiddaten (Name, Adresse, KFZ-Marke, Type, Fahrgestellnummer und Fahrzeugidentifikationsnummer).
 (4a) Dem Bundesministerium für Finanzen sind in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser Daten zu übermitteln. Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung dieses Bundesgesetzes nicht mehr benötigt werden, sind im Datenbestand des Bundesministeriums für Finanzen sofort zu löschen.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
