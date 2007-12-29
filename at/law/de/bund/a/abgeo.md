@@ -214,13 +214,13 @@ language_status: "official"
 (2) Ist der Abgabenschuldner blind oder hochgradig sehbehindert und nicht vertreten (§§ 80 ff BAO), so ist ihm auf Verlangen der Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40072311","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 26","id":"NOR40093331","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 **Gebühren und Auslagenersätze.**
 § 26. (1) Der Abgabenschuldner hat für Amtshandlungen des Vollstreckungsverfahrens nachstehende Gebühren zu entrichten:
 - a) Die Pfändungsgebühr anläßlich einer Pfändung im Ausmaß von 1% vom einzubringenden Abgabenbetrag; wird jedoch an Stelle einer Pfändung lediglich Bargeld abgenommen, dann nur 1% vom abgenommenen Geldbetrag.
 - b) Die Versteigerungsgebühr anläßlich einer Versteigerung (eines Verkaufes) im Ausmaß von 1½% vom einzubringenden Abgabenbetrag.
-Das Mindestmaß dieser Gebühren beträgt 7,20 Euro.
+Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (2) Die im Abs. 1 genannten Gebühren sind auch dann zu entrichten, wenn die Amtshandlung erfolglos verlief oder nur deshalb unterblieb, weil der Abgabenschuldner die Schuld erst unmittelbar vor Beginn der Amtshandlung an den Vollstrecker bezahlt hat.
 (3) Außer den gemäß Abs. 1 zu entrichtenden Gebühren hat der Abgabenschuldner auch die durch die Vollstreckungsmaßnahmen verursachten Barauslagen zu ersetzen. Zu diesen zählen auch die Entlohnung der bei der Durchführung des Vollstreckungsverfahrens verwendeten Hilfspersonen, wie Schätzleute und Verwahrer, ferner bei Durchführung der Versteigerung in einer öffentlichen Versteigerungsanstalt (§ 43 Abs. 2) die dieser Anstalt zukommenden Gebühren und Kostenersätze.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 161/2005)
@@ -704,7 +704,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40072319","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 90a","id":"NOR40093332","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 § 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
@@ -713,6 +713,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (5) § 68 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn das Arbeitsverhältnis oder sonstige Rechtsverhältnis, das einer in fortlaufenden Bezügen bestehenden Forderung zugrunde liegt, nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 beendet wird oder die Karenz nach diesem Zeitpunkt beginnt.
 (6) § 68 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn das Arbeitseinkommen nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 absinkt.
 (7) § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn die Zustellung des Zahlungsverbotes nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 161/2005 erfolgt.
+(8) § 26 Abs. 1 in der Fassung BGBl. I Nr. 99/2007 ist anzuwenden, wenn die gebührenpflichtige Amtshandlung nach dem 31. Dezember 2007 vorgenommen worden ist.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
