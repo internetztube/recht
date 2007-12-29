@@ -192,13 +192,13 @@ language_status: "official"
 § 23. Niedergelassene europäische Rechtsanwälte, die gemäß den Bestimmungen dieses Hauptstücks in die Liste der Rechtsanwälte eingetragen wurden, sind berechtigt, neben der Berufsbezeichnung „Rechtsanwalt“ auch die Berufsbezeichnung des Herkunftsstaats (§ 12) zu führen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40021395","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40094948","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **3. Hauptstück**
 **Eintragung in die Liste der Rechtsanwälte nach Ablegung einer Eignungsprüfung**
 **Voraussetzungen**
-§ 24. (1) Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft, die ein Diplom erlangt haben, aus dem hervorgeht, dass der Inhaber über die beruflichen Voraussetzungen verfügt, die für den unmittelbaren Zugang zu einem in der Anlage zu diesem Bundesgesetz angeführten Beruf erforderlich sind, sind auf Antrag in die Liste der Rechtsanwälte (§ 1 Abs. 1 der Rechtsanwaltsordnung) einzutragen, wenn sie mit Erfolg eine Eignungsprüfung abgelegt haben.
-(2) Diplome im Sinn des Abs. 1 sind Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise im Sinn der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (ABl. Nr. L 19 vom 24. 1. 1989, S 16). Ein Diplom auf Grund einer Ausbildung, die nicht überwiegend in der Europäischen Union oder im Europäischen Wirtschaftsraum stattgefunden hat, berechtigt zur Niederlassung im Sinn des Abs. 1, wenn der Inhaber einen in der Anlage zu diesem Bundesgesetz angeführten Beruf tatsächlich und rechtmäßig mindestens drei Jahre ausgeübt hat und dies vom Mitgliedstaat der Europäischen Union oder vom Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum bescheinigt wird, der das Diplom ausgestellt oder anerkannt hat.
+§ 24. (1) Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft, die einen Ausbildungsnachweis erlangt haben, aus dem hervorgeht, dass der Inhaber über die beruflichen Voraussetzungen verfügt, die für den unmittelbaren Zugang zu einem in der Anlage zu diesem Bundesgesetz angeführten Beruf erforderlich sind, sind auf Antrag in die Liste der Rechtsanwälte (§ 1 Abs. 1 der Rechtsanwaltsordnung) einzutragen, wenn sie mit Erfolg eine Eignungsprüfung abgelegt haben.
+(2) Ausbildungsnachweise im Sinn des Abs. 1 sind Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise im Sinn der Richtlinie 2005/36/EG. Ein Ausbildungsnachweis auf Grund einer Ausbildung, die nicht überwiegend in der Europäischen Union oder im Europäischen Wirtschaftsraum stattgefunden hat, berechtigt zur Niederlassung im Sinn des Abs. 1, wenn der Inhaber einen in der Anlage zu diesem Bundesgesetz angeführten Beruf tatsächlich und rechtmäßig mindestens drei Jahre ausgeübt hat und dies vom Mitgliedstaat der Europäischen Union oder vom Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum bescheinigt wird, der den Ausbildungsnachweis ausgestellt oder anerkannt hat.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40007642","since":"2000-05-24"} -->
@@ -207,14 +207,14 @@ language_status: "official"
 § 25. Die Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse des Bewerbers betreffende staatliche Prüfung, mit der seine Fähigkeit, den Beruf eines Rechtsanwalts in Österreich auszuüben, beurteilt werden soll. Die Eignungsprüfung muß dem Umstand Rechnung tragen, dass der Bewerber in einem Staat, der Mitglied der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, über eine berufliche Qualifikation zur Ausübung eines Anwaltsberufs verfügt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40052464","since":"2004-05-01","amended_by":"BGBl. I Nr. 59/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40094949","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Prüfungskommission**
 § 26. (1) Die Eignungsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission (§ 3 des Rechtsanwaltsprüfungsgesetzes - RAPG, BGBl. Nr. 556/1985) abzulegen.
 (2) Die Zuständigkeit der Rechtsanwaltsprüfungskommission richtet sich nach dem Herkunftsstaat des Bewerbers. Danach sind zuständig:
 - 1. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Wien für Bewerber aus dem Königreich Dänemark, aus der Bundesrepublik Deutschland, aus der Republik Finnland, aus der Republik Polen, aus dem Königreich Schweden, aus der Republik Ungarn, aus der Republik Island und aus dem Königreich Norwegen;
 - 2. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Graz für Bewerber aus der Griechischen Republik, aus der Italienischen Republik, aus der Republik Malta, aus der Portugiesischen Republik, aus der Republik Slowenien, aus dem Königreich Spanien und aus der Republik Zypern;
-- 3. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Linz für Bewerber aus der Republik Estland, aus der Französischen Republik, aus der Republik Lettland, aus der Republik Litauen, aus der Slowakischen Republik, aus dem Vereinigten Königreich Großbritannien und Nordirland und aus Irland;
+- 3. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Linz für Bewerber aus der Republik Bulgarien, aus der Republik Estland, aus der Französischen Republik, aus der Republik Lettland, aus der Republik Litauen, aus Rumänien, aus der Slowakischen Republik, aus dem Vereinigten Königreich Großbritannien und Nordirland und aus Irland;
 - 4. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Innsbruck für Bewerber aus dem Königreich Belgien, dem Großherzogtum Luxemburg, dem Königreich der Niederlande, der Tschechischen Republik, dem Fürstentum Liechtenstein und der Schweizerischen Eidgenossenschaft.
 
 ## § 27
@@ -249,27 +249,27 @@ language_status: "official"
 § 30. Die Eignungsprüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie ist in deutscher Sprache abzulegen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40007648","since":"2000-05-24"} -->
+<!-- {"label":"§ 31","id":"NOR40094950","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Schriftliche Prüfung**
 § 31. (1) Die schriftliche Prüfung umfasst zwei Arbeiten.
-(2) Eine Arbeit ist zwingend auf dem Gebiet des Zivilrechts abzulegen. Dabei hat der Prüfungswerber entweder an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz oder auf Grund einer schriftlichen Information Klage, Klagebeantwortung und Entscheidung auszuarbeiten.
-(3) Die andere Arbeit ist nach Wahl des Bewerbers entweder auf dem Gebiet des Strafrechts oder auf dem Gebiet des Verwaltungsrechts abzulegen. Bei Wahl des Gebietes Strafrecht ist an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz, bei Wahl des Gebietes Verwaltungsrecht auf Grund eines Bescheides eine Rechtsmittelschrift oder eine Beschwerde an den Verfassungs- oder an den Verwaltungsgerichtshof auszuarbeiten.
+(2) Eine Arbeit ist zwingend auf dem Gebiet des österreichischen Zivilrechts abzulegen. Dabei hat der Prüfungswerber entweder an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz oder auf Grund einer schriftlichen Information Klage, Klagebeantwortung und Entscheidung auszuarbeiten.
+(3) Die andere Arbeit ist nach Wahl des Bewerbers entweder auf dem Gebiet des österreichischen Strafrechts oder auf dem Gebiet des österreichischen Verwaltungsrechts abzulegen. Bei Wahl des Gebietes österreichisches Strafrecht ist an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz, bei Wahl des Gebietes österreichisches Verwaltungsrecht auf Grund eines Bescheides eine Rechtsmittelschrift oder eine Beschwerde an den Verfassungs- oder an den Verwaltungsgerichtshof auszuarbeiten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40007649","since":"2000-05-24"} -->
+<!-- {"label":"§ 32","id":"NOR40094951","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Mündliche Prüfung**
 § 32. (1) Gegenstand der mündlichen Prüfung sind zwingend
-- 1. bürgerliches Recht sowie Grundzüge des Arbeitsrechts und des Sozialrechts;
-- 2. Handelsrecht;
-- 3. Berufs- und Standesrecht der Rechtsanwälte sowie rechtsanwaltliches Kostenrecht.
-(2) Außerdem hat der Bewerber ein Wahlfach aus den folgenden Gebieten auszuwählen:
-- 1. Strafrecht;
-- 2. Verfassungs- und Verwaltungsrecht;
-- 3. Abgabenrecht.
-(3) Der Bewerber darf nicht dasselbe Wahlfach für die schriftliche und die mündliche Prüfung wählen. Hat der Bewerber keine schriftliche Prüfung auf dem Gebiet des Strafrechts abgelegt, so muss er dieses Fach für die mündliche Prüfung wählen.
-(4) Gegenstand der Prüfungsfächer ist auch das jeweils zugehörige Verfahrensrecht.
+- 1. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen bürgerlichen Rechts einschließlich von Fällen aus dem Arbeits- und Sozialrecht,
+- 2. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Unternehmens- und Gesellschaftsrechts und
+- 3. Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht.
+(2) Außerdem hat der Bewerber eines der folgenden Wissensgebiete auszuwählen:
+- 1. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Strafrechts,
+- 2. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen öffentlichen Rechts oder
+- 3. Falllösung und Vertretung im österreichischen Abgabenrecht.
+(3) Der Bewerber darf nicht dasselbe Wissensgebiet für die schriftliche und die mündliche Prüfung wählen. Hat der Bewerber keine schriftliche Prüfung auf dem Gebiet des österreichischen Strafrechts abgelegt, so muss er dieses Wissensgebiet für die mündliche Prüfung wählen.
+(4) Gegenstand der Prüfungsgebiete sind auch die jeweils zugehörigen Verfahrensrechte.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40007650","since":"2000-05-24"} -->
@@ -298,11 +298,11 @@ language_status: "official"
 § 36. Bei dem nach § 7 der Rechtsanwaltsordnung vor Eintragung in die Liste der Rechtsanwälte abzulegenden Gelöbnis entfallen für Personen ohne österreichische Staatsangehörigkeit der Hinweis auf die staatsbürgerliche Ehre sowie das Treuegelöbnis auf die Republik Österreich. Dies gilt auch für die Eintragung in die Liste der niedergelassenen europäischen Rechtsanwälte.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40007654","since":"2000-05-24"} -->
+<!-- {"label":"§ 37","id":"NOR40094952","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **5. Hauptstück**
 **Zusammenarbeit mit den zuständigen Stellen in anderen Staaten**
-§ 37. Die Rechtsanwaltskammern haben Amtshilfe zu leisten, wenn die zuständige Stelle des Herkunftsstaats hierum unter Berufung auf die Richtlinie 98/5/EG des Europäischen Parlaments und des Rates vom 16. Februar 1998 zur Erleichterung der ständigen Ausübung des Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die Qualifikation erworben wurde (ABl. Nr. L 77 vom 14. 3. 1998, S 36), ersucht.
+§ 37. Die Rechtsanwaltskammern haben Amtshilfe zu leisten, wenn die zuständige Stelle des Herkunftsstaats hierum unter Berufung auf die Richtlinie 98/5/EG, auf die Richtlinie 77/249/EWG, auf die Richtlinie 2005/36/EG, auf die Richtlinie 2005/60/EG oder auf die Richtlinie 2006/123/EG ersucht.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40007655","since":"2000-05-24"} -->
@@ -325,6 +325,24 @@ language_status: "official"
 **Umsetzung von Gemeinschaftsrecht**
 **(Anm.: aus BGBl. I Nr. 59/2004, zu § 26 und Anlage 1, BGBl. I Nr. 27/2000)**
 Durch Artikel I (Änderung des § 26 sowie der Anlage zu § 1 des Bundesgesetzes über den freien Dienstleistungsverkehr und die Niederlassung von europäischen Rechtsanwälten in Österreich) werden die Richtlinien 98/5/EG und 77/249/EWG des Europäischen Parlaments und des Rates in der Fassung des Beitrittsvertrages zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten mit der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik umgesetzt.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40094961","since":"2007-12-29"} -->
+
+**Artikel XVI**
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 1, 16, 24, 26, 31, 32 und 37 – 43, BGBl. I Nr. 27/2000)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
+- 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG umgesetzt.
+
+## Art. 17 § 14
+<!-- {"label":"Art. 17 § 14","id":"NOR40094962","since":"2007-12-29"} -->
+
+**Artikel XVII**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 32, BGBl. I Nr. 27/2000)**
+§ 14. § 32 EIRAG (Art. V Z 6) ist auf Anträge anzuwenden, die nach dem 30. Juni 2008 bei der Rechtsanwaltsprüfungskommission eingebracht werden.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021397","since":"2002-01-01"} -->
