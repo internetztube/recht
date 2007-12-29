@@ -933,7 +933,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40080848","since":"2006-07-28","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40095448","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1023,9 +1023,17 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (87) § 15 Abs. 3 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2005 tritt mit 1. Jänner 2006 in Kraft.
 (88) § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 tritt mit 1. Jänner 2006 in Kraft.
 (89) § 15 Abs. 3, § 40 Abs. 3 und § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006 treten mit 1. Juli 2006 in Kraft.
+(90) § 15 Abs. 3 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt rückwirkend mit 1. Juli 2006 in Kraft. § 23 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt rückwirkend mit 1. Jänner 2005 in Kraft.
+(91) § 1 Abs. 2 lit. e und Abs. 8, § 7 Abs. 7, § 9 Abs. 1, 2, 7 und 8, § 10 Abs. 1 Z 1, § 12 mit Ausnahme des Abs. 1, § 14 Abs. 1, § 17 Abs. 3 und § 66a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft. Auf vor dem 1. Jänner 2008 geltend gemachte Ansprüche ist § 14 Abs. 1 in der bis zum Ablauf des 31. Dezember 2007 geltenden Fassung weiter anzuwenden.
+(92) § 1 Abs. 1 lit. e und h, § 20, § 25 Abs. 2 und § 41 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft und gelten für Sachverhalte, die nach Ablauf des 31. Dezember 2007 eintreten.
+(93) § 26 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und gilt hinsichtlich der Höhe des Weiterbildungsgeldes auch für laufende Bezüge, hinsichtlich der geänderten Anspruchsvoraussetzungen jedoch nur für Geltendmachungen nach dem 31. Dezember 2007.
+(94) Die §§ 3, 4, 11, 12 Abs. 1, 14 Abs. 4 lit. a, 15 Abs. 1, 2, 5 und 8, 19 Abs. 1 lit. a, 21 Abs. 1 und 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2009 in Kraft und gelten für nach dem Ablauf des 31. Dezember 2008 geltend gemachte Ansprüche. Auf vor dem 1. Jänner 2009 geltend gemachte Ansprüche sind diese Bestimmungen in der bis zum Ablauf des 31. Dezember 2008 geltenden Fassung weiter anzuwenden.
+(95) Es treten in Kraft:
+- 1. mit 1. Jänner 2008 die §§ 32 Abs. 1 in der Fassung der Z 1 und Abs. 6 sowie 42 Abs. 1 in der Fassung der Z 1 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
+- 2. mit 1. Jänner 2014 die §§ 32 Abs. 1 in der Fassung der Z 2 sowie 42 Abs. 1 in der Fassung der Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40080849","since":"2006-07-28","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1037,12 +1045,14 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (7) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 (8) Die §§ 6, 27, 28, 40 Abs. 1, 44 Abs. 1 Z 3 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit Ablauf des 31. Dezember 1999 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden. Für die Bemessung des Grundbetrages des Arbeitslosengeldes nach dem Bezug einer Solidaritätsprämie gilt § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997.
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 71/2003)
-(10) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit Ablauf des 31. Dezember 2007 außer Kraft; er ist jedoch auf laufende Fälle weiter anzuwenden.
+(10) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit Ablauf des 31. Dezember 2008 außer Kraft; er ist jedoch auf laufende Fälle weiter anzuwenden.
 (11) Abschnitt 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 31. Dezember 2001 außer Kraft; auf Ansprüche auf Sondernotstandshilfe, die bereits vor dem 1. Jänner 2002 zuerkannt wurden oder Elternteile betreffen, deren Kind vor dem 1. Juli 2000 geboren wurde, sind die §§ 6 und 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 weiter anzuwenden.
 (12) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
+(13) § 26a tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
+(14) Die Verordnung des Bundesministers für Arbeit und Soziales über die Zulassung von Personen, die im Interesse Österreichs Hilfe im Ausland leisten, zur freiwilligen Selbstversicherung in der Arbeitslosenversicherung, BGBl. Nr. 519/1989, tritt mit Ablauf des 31. Dezember 2008 außer Kraft. Personen, die am 31. Dezember 2008 gemäß dieser Verordnung in der Arbeitslosenversicherung versichert sind, sind ab 1. Jänner 2009 gemäß § 3 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 in der Arbeitslosenversicherung versichert.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40022454","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40095450","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1060,6 +1070,8 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 - 1. Fortbezug von Arbeitslosengeld gemäß § 19 nach einem Unterbrechungs- oder Ruhenszeitraum von mehr als 62 Tagen oder
 - 2. Zuerkennung von Notstandshilfe oder Fortbezug von Notstandshilfe gemäß § 37 nach einem Unterbrechungs- oder Ruhenszeitraum von mehr als 62 Tagen
 nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 im Jahr 2001 festgesetzte Grundbetrag des Arbeitslosengeldes neu festzusetzen. Dabei ist von dem im Jahr 2001 herangezogenen monatlichen Bruttoeinkommen und den zum Zeitpunkt der Geltendmachung nach dem 31. Dezember 2001 maßgeblichen steuer- und abgabenrechtlichen Bestimmungen auszugehen.
+(10) Für Personen, die vor dem 1. Jänner 2009 sowohl Versicherungszeiten in der Arbeitslosenversicherung erworben haben als auch Zeiträume einer krankenversicherungspflichtigen Erwerbstätigkeit nach dem GSVG oder BSVG aufweisen, verlängert sich die Rahmenfrist um Zeiträume einer krankenversicherungspflichtigen Erwerbstätigkeit nach dem GSVG oder BSVG.
+(11) Für Personen, die die Voraussetzungen des § 3 Abs. 1 im Jahr 2009 erfüllen und deren Erwerbstätigkeit bereits vor dem 1. Jänner 2009 begonnen hat, endet die Frist gemäß § 3 Abs. 3 erster Satz mit Ablauf des Jahres 2009.
 
 ## Art. 7 § 82
 <!-- {"label":"Art. 7 § 82","id":"NOR40059671","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -1090,10 +1102,12 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (5) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters auf Grund des § 4 Abs. 2 oder 3 APG vor und wird eine derartige Korridorpension oder Schwerarbeitspension aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld nicht entgegen, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
 
 ## Art. 7 § 83
-<!-- {"label":"Art. 7 § 83","id":"NOR40059672","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 7 § 83","id":"NOR40095451","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
 
-Evaluierung
-§ 83. Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Änderung des § 22 Abs. 1 durch das Bundesgesetz BGBl. I Nr. 142/2004 bis zum Ende des Jahres 2007 evaluiert werden.
+**Evaluierung**
+§ 83. (1) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Änderung des § 22 Abs. 1 durch das Bundesgesetz BGBl. I Nr. 142/2004 bis zum Ende des Jahres 2007 evaluiert werden.
+(2) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der unbefristeten Rahmenfristerstreckung gemäß § 15 Abs. 5 zwei Jahre nach Inkrafttreten dieser Bestimmung in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 evaluiert werden.
+(3) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Neuregelung des § 12 Abs. 4 durch das Bundesgesetz BGBl. I Nr. 104/2007 ein Jahr nach dem Inkrafttreten evaluiert werden.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
