@@ -578,6 +578,11 @@ ________________________
 
 § 44g. § 4 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
 
+## § 44h
+<!-- {"label":"§ 44h","id":"NOR40094359","since":"2007-12-29","amended_by":"BGBl. I Nr. 105/2007"} -->
+
+§ 44h. § 4 Abs. 1 Z 1 und § 44f Abs. 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2007 treten mit 1. Jänner 2008 in Kraft.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 
