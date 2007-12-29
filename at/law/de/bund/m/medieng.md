@@ -620,7 +620,7 @@ ARTIKEL VI
 (8) Mit Inkrafttreten dieses Bundesgesetzes sind Strafverfahren, die nach dem § 19 Abs. 2 oder § 22 (im Hinblick auf eine Verletzung des § 20) des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse geführt werden, ohne Rücksicht auf den Stand des Verfahrens einzustellen.
 
 ## Art. 6a
-<!-- {"label":"Art. 6a","id":"NOR40071363","since":"2005-12-24","amended_by":"BGBl. I Nr. 151/2005"} -->
+<!-- {"label":"Art. 6a","id":"NOR40095094","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Artikel VIa
 Schlussbestimmungen zu Novellen
@@ -628,6 +628,7 @@ Schlussbestimmungen zu Novellen
 (2) Art. I § 27 Abs. 1, § 44 Abs. 3 und 4, § 45 Abs. 2, § 46 Abs. 4, § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (3) Die §§ 1, 5, 6, 7, 7a, 7b, 7c, 8, 8a, 11, 12, 13, 14, 18, 20, 21, 24, 25, 27, 29, 31, 33, 34, 35, 36, 36a, 37, 38a, 39, 40, 41, 43, 44, 46, 50 und 51 des Art. I, Art. VIa, VIb und Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2005 treten mit 1. Juli 2005 in Kraft.
 (4) Art. I § 35 tritt mit 1.Jänner 2006 außer Kraft. Art. I § 41 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
+(5) Art. I § 7c Abs. 1, § 8 Abs. 1, § 8a Abs. 3, § 10 Abs. 1 und 3, § 14 Abs. 3, § 15 Abs. 1, § 18 Abs. 2, § 20 Abs. 4, § 23, § 29 Abs. 2 und 3 (Anm.: § 29 Abs. 2 von Novelle nicht betroffen), § 31 Abs. 1 und 3, § 34 Abs. 2 und 6, § 36 Abs. 1, 2 und 4, § 36a Abs. 2, § 38a Abs. 2, § 40 Abs. 1 und 3, § 41 Abs. 2 bis 6 und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## Art. 6b
 <!-- {"label":"Art. 6b","id":"NOR40065039","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
@@ -695,3 +696,11 @@ zuständig.
 **(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 6, 7 7c, 18 und 20, BGBl. Nr. 314/1981)**
 (1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 (Anm.: Abs. 2 betrifft das Strafgesetzbuch)
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095095","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 7c, 8, 8a, 10, 14, 15, 18, 20, 23, 29, 31, 34, 36, 36a, 38a, 40, 41, und 42, BGBl. Nr. 314/1981)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
