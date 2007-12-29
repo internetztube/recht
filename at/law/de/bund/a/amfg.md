@@ -321,7 +321,7 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40052746","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 53","id":"NOR40094342","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 Inkrafttreten und Vollziehung
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
@@ -340,6 +340,7 @@ Inkrafttreten und Vollziehung
 (14) Die Abschnitte 1 bis 3 (§§ 1 bis 9) sowie die §§ 47, 48 und 49 in der Fassung des Konjunkturbelebungsgesetzes 2002, BGBl. I Nr. 68, treten mit 1. Juli 2002 in Kraft.
 (15) § 34 Abs. 1 und § 39 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2002 treten mit 1. Oktober 2002 in Kraft.
 (16) § 26 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 tritt mit 1. Juli 2004 in Kraft.
+(17) § 5 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
