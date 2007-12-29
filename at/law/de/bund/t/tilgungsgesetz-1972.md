@@ -105,7 +105,7 @@ Ausländische Verurteilungen
 (3) Auf Verurteilungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach den durch § 9 Abs. 2 Z 1 aufgehobenen bundesgesetzlichen Bestimmungen tilgbar sind, sind die dort genannten Bestimmungen weiterhin anzuwenden, falls im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits ein Tilgungsantrag gestellt war oder ein solcher Antrag binnen einem Jahr nach diesem Zeitpunkt gestellt wird und die Verurteilung nach diesem Bundesgesetz noch nicht getilgt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40076237","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40095522","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Inkrafttreten und Aufhebung von Rechtsvorschriften
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1974 in Kraft.
@@ -114,6 +114,7 @@ Inkrafttreten und Aufhebung von Rechtsvorschriften
 (1c) § 6 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005 tritt mit 1. Jänner 2006 in Kraft.
 (1d) § 6 Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2005 tritt mit 1.Jänner 2006 in Kraft.
 (1e) § 6 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2006 tritt mit 1. Jänner 2006 in Kraft.
+(1f) Die Bestimmung des § 4 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt mit 1. Jänner 2008 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1973 verlieren die folgenden bundesgesetzlichen Bestimmungen ihre Wirksamkeit:
 - 1. nach Maßgabe der Bestimmungen des § 8 das Tilgungsgesetz 1951, BGBl. Nr. 155, sowie alle Bestimmungen über die Tilgung von Verurteilungen durch Richterspruch in anderen Bundesgesetzen,
 - 2. der letzte Satz im § 45 Abs. 6 und § 48 des Jugendgerichtsgesetzes 1961, BGBl. Nr. 278.
@@ -138,3 +139,11 @@ Inkrafttreten und Aufhebung von Rechtsvorschriften
 (6) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit denjenigen Bestimmungen dieses Bundesgesetzes in Kraft treten, auf die sie sich gründen.
 (8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095523","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu § 4, BGBl. Nr. 68/1972)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
