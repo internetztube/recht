@@ -13,11 +13,9 @@ language_status: "official"
 # Sonderregelungen zur Mittelstandsfinanzierung auf dem Gebiet der Gebühren sowie der Verkehrsteuern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40027357","since":"2002-01-09","amended_by":"BGBl. I Nr. 18/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40093359","since":"2007-12-29","amended_by":"BGBl. I Nr. 100/2007"} -->
 
-**Artikel XXVII**
-Sonderregelungen zur Mittelstandsfinanzierung auf dem Gebiet der Gebühren sowie der Verkehrsteuern
-§ 1. Die Ausgabe von Aktien und Genussrechten (§ 174 des Aktiengesetzes) durch Mittelstandsfinanzierungsgesellschaften (§ 5 Z 14 des Körperschaftsteuergesetzes 1988) sowie sonstige bei diesen als Steuerschuldner (§ 9 Abs. 1 Kapitalverkehrsteuergesetz) verwirklichte Rechtsvorgänge gemäß § 2 des Kapitalverkehrsteuergesetzes sind von der Gesellschaftsteuer befreit.
+§ 1. Die Ausgabe von Aktien und Anteilen an Gesellschaften mit beschränkter Haftung sowie Genussrechten (§ 174 des Aktiengesetzes) durch Mittelstandsfinanzierungsgesellschaften (§ 5 Z 14 des Körperschaftsteuergesetzes 1988) sowie sonstige bei diesen als Steuerschuldner (§ 9 Abs. 1 Kapitalverkehrsteuergesetz) verwirklichte Rechtsvorgänge gemäß § 2 des Kapitalverkehrsteuergesetzes sind von der Gesellschaftsteuer befreit.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12052748","since":"1993-12-01"} -->
