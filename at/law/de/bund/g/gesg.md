@@ -332,7 +332,7 @@ Ausscheiden aus dem Dienstverhältnis
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40081035","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40095652","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Schlussbestimmungen
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -359,6 +359,7 @@ Schlussbestimmungen
 (20) Die Geschäftsführung hat bis 1. Jänner 2006 ein im Hinblick auf die weiteren Aufgaben nach § 6a und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2005 ein ergänztes Unternehmenskonzept vorzulegen, das der Genehmigung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf. Dieses hat insbesondere die in § 10 Abs. 1 letzter Satz enthaltenen Elemente zu enthalten und vorzusehen, dass die Aufgaben nach § 8 Abs. 2 Z 13 bis 15 in einem eigenen Bereich zusammenzufassen sind, der unter der fachlichen Leitung einer fachlich geeigneten Person steht.
 (21) § 6a Abs. 4 letzter Satz, § 6a Abs. 5 letzter Satz, § 6a Abs. 6, § 8 Abs. 2 Z 13 bis 15 und § 18 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2005 treten mit 2. Jänner 2006 in Kraft.
 (22) § 6a Abs. 1, 4 und 8, § 8 Abs. 2 Z 4, 6 und 7, § 8 Abs. 3 Z 2, § 8a, § 12, § 13 Abs. 3a und § 20 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2006 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(23) Die Bestimmung des § 18 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt mit 1. Jänner 2008 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40087604","since":"2007-05-24","amended_by":"BGBl. I Nr. 25/2007"} -->
@@ -369,3 +370,11 @@ Schlussbestimmungen
 (3) Mit der Vollziehung der §§6 - hinsichtlich des Abs.4 im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen -, 8 Abs.2 Z8 bis 12, 10 Abs.2 dritter Satz, 10 Abs.3 Z2, 11 Abs.4, 5 und 7, 13 Abs.1 Z1, 13 Abs.2, 13 Abs.3, 13 Abs.4, 13 Abs.5, 13 Abs.6, 13 Abs.8, 13 Abs.9, 13 Abs.10, 13 Abs.11, 13 Abs.14 erster Satz, 18 Abs.2 und 19 Abs.2 dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (4) Mit der Vollziehung der §§12, 13 Abs.13, 14 Abs.1 dritter Satz, 14 Abs.2 dritter Satz und 15 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Gesundheit und Frauen betraut.
 (5) Mit der Vollziehung des §10 Abs.3 Z3 ist der Bundesminister für Finanzen betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu § 18, BGBl. I Nr. 63/2002)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
