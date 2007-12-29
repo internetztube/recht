@@ -1027,7 +1027,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 § 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40059675","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 100","id":"NOR40093108","since":"2007-12-29","amended_by":"BGBl. I Nr. 97/2007"} -->
 
 **Abschnitt 13**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
@@ -1044,6 +1044,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (10) §§ 71 Abs. 3, 73, 74, 75, 83 Z 7, 85 Z 4 und 91 Abs. 2 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2000 treten mit 1. Juli 2000 in Kraft. Die in § 73 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2000 vorgesehenen Funktionsgebührenordnungen sind bis 31. Dezember 2000 zu erlassen; bis zur Erlassung ist hinsichtlich der Regelung von Funktionsgebühren und Aufwandersatz für gewählte Funktionäre einer Arbeiterkammer jeweils die Richtlinie der Bundesarbeitskammer für Funktionsgebühren, für die Pensionsregelung der Präsidenten, für Entgeltregelungen und Pensionszusagen der Direktoren sowie über pauschalierten Aufwandersatz (RILF 1998) in der von der Hauptversammlung beschlossenen Fassung vom 17. Juni 1998 weiterhin anzuwenden. Mit Erlassung der Funktionsgebührenordnungen, jedenfalls aber mit 31. Dezember 2000, tritt die Richtlinie der Bundesarbeitskammer für Funktionsgebühren, für die Pensionsregelung der Präsidenten, für Entgeltregelungen und Pensionszusagen der Direktoren sowie über pauschalierten Aufwandersatz (RILF 1998) in der von der Hauptversammlung beschlossenen Fassung vom 17. Juni 1998 mit Ausnahme der Regelungen nach § 77 Abs. 6 außer Kraft.
 (11) § 37 Abs. 2 und § 98 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (12) Die §§ 45 Abs. 1 und 92 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
+(13) §§ 10 Abs. 1 Z 7, 17a Abs. 2 und 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12105873","since":"1992-01-01"} -->
