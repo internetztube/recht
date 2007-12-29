@@ -175,9 +175,9 @@ behandelt, so kann Österreich, unbeschadet der internationalen Verpflichtungen 
 (2) Die Genehmigungsbehörde stellt diese Daten der Kommission der Europäischen Gemeinschaften zur Erstellung eines Berichts über die Anwendung der Richtlinie 96/67/EG des Rates zur Verfügung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40081283","since":"2006-08-12","amended_by":"BGBl. I Nr. 149/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40093124","since":"2007-12-29","amended_by":"BGBl. I Nr. 98/2007"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 15. (1) Die Bestimmungen dieses Bundesgesetzes treten für
 - 1. Flughäfen, die jährlich weniger als zwei Millionen Fluggäste oder 50 000 t Fracht zu verzeichnen haben, mit Ausnahme des § 3 Abs. 1 Z 2, mit 1. Jänner 1998 in Kraft;
 - 2. Flughäfen, die jährlich mindestens zwei Millionen Fluggäste oder 50 000 t Fracht zu verzeichnen haben, mit Ausnahme des § 3 Abs. 1 Z 2, mit 1. Jänner 1998 in Kraft. § 3 Abs. 1 Z 2 tritt für diese Flughäfen mit 1. Jänner 2001 in Kraft;
@@ -188,6 +188,8 @@ mit Ausnahme des § 3 Abs. 1 Z 2, mit 1. Jänner 1998 in Kraft.
 § 3 Abs. 1 Z 2 tritt für diese Flughäfen mit 1. Jänner 1999 in Kraft.
 (2) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2006 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(4) § 1, § 2 Abs. 2, § 3 Abs. 1, 2 und 4, § 4 Abs. 3, § 5 Abs. 2 und 3, die Überschrift zu § 6, § 6 Abs. 3, 4, 4a bis 4c und 5, § 7 Abs. 1, 2, 2a und 5 bis 8, § 8 Abs. 1, § 9 Abs. 1, § 10 Abs. 2, § 11 Abs. 4, § 12, die §§ 14a bis 14c jeweils samt Überschrift und § 17a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2007, treten mit 1. Jänner 2008 in Kraft.
+(5) Am 1. Jänner 2008 wirksame Infrastrukturtarife, für die keine Genehmigung gemäß § 10 vorliegt, sind bis längstens 1. Februar 2008 der Genehmigungsbehörde zur Bewilligung vorzulegen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40081284","since":"2006-08-12","amended_by":"BGBl. I Nr. 149/2006"} -->
