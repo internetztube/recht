@@ -555,3 +555,8 @@ des Nettopreises.
 <!-- {"label":"§ 47b","id":"NOR40043961","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 47b. Die §§ 6 Abs. 2 Z 3, 24 Abs. 3, 38 Abs. 5 und 40 Abs. 1 in der Fasssung des BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
+
+## § 47c
+<!-- {"label":"§ 47c","id":"NOR40094364","since":"2007-12-29","amended_by":"BGBl. I Nr. 105/2007"} -->
+
+§ 47c. § 8 Abs. 5, zweiter Satz, § 14a, § 36 Abs. 10 und § 38a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2007, treten mit 1. Jänner 2008 in Kraft.
