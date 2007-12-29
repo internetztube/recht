@@ -290,15 +290,26 @@ Schluß- und Übergangsbestimmungen
 § 2. Die Artikel 4 und 5 sind auf Eingaben anzuwenden, die nach dem 31. Dezember 2006 bei Gericht eingebracht werden.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR40058258","since":"2005-01-01"} -->
+<!-- {"label":"Art. 16","id":"NOR40095127","since":"2007-12-29"} -->
 
 **Artikel XVI**
-**In-Kraft-Treten und Vollziehung**
-**(Anm.: aus BGBl. I Nr. 128/2004, zu § 23, BGBl. Nr. 189/1969)**
-(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
-(Anm.: Abs. 2 bis 4 betrifft andere Rechtsvorschriften)
-(5) Art. XII Z 2 (§ 23 Abs. 6 RATG) und Art. XIV (§ 44 DSt) treten mit 1. Dezember 2004 in Kraft. § 44 DSt in der Fassung dieses Bundesgesetzes gilt für alle Zustellungen, die nach dem In-Kraft-Treten bewirkt werden.
-(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 111/2009, zu den §§ 11, 23 und Anlage 1, BGBl. Nr. 189/1969)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
+- 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
+
+## Art. 17 § 16
+<!-- {"label":"Art. 17 § 16","id":"NOR40095128","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 11, BGBl. Nr. 189/1969)**
+§ 16. § 11 RATG (Art. XII) ist auf alle Kostenbestimmungsverfahren beziehungsweise alle Kostenrekursverfahren anzuwenden, in denen der Antrag auf Kostenbestimmung beziehungsweise der Kostenrekurs nach dem 31. Dezember 2007 bei Gericht eingebracht worden ist.
+
+## Art. 17 § 17
+<!-- {"label":"Art. 17 § 17","id":"NOR40095129","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu Anlage 1, BGBl. Nr. 189/1969)**
+§ 17. §§ 3 Abs. 1, 4, 8 Abs. 1, 9, 12 bis 14 und 16 bis 22 GKTG (Art. VII) sind auf Gebühren für Tätigkeiten anzuwenden, die nach dem 31. Dezember 2007 erbracht worden sind; Tarifpost 2 Abschnitt I Z 1 lit. c und Tarifpost 3 A Abschnitt III RATG (Art. XII) sind auf Anwaltsleistungen anzuwenden, die nach dem 31. Dezember 2007 erbracht worden sind.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022114","since":"2002-01-01"} -->
