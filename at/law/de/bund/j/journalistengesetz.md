@@ -170,16 +170,17 @@ Die Vorschriften dieses Gesetzes finden auch auf die am Tage des Wirksamkeitsbeg
 § 23. Die Rechtswirkungen des Gesamtvertrages bleiben nach seinem Erlöschen für Vertragsverhältnisse, die unmittelbar vor seinem Erlöschen durch ihn erfaßt waren, so lange aufrecht, als für diese Vertragsverhältnisse nicht ein neuer Gesamtvertrag wirksam oder nicht ein neuer Einzelvertrag abgeschlossen wird.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40033217","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40094083","since":"2007-12-29","amended_by":"BGBl. I Nr. 102/2007"} -->
 
-Abschnitt 3
-Inkrafttreten und Vollziehung
-§ 24.
+**Abschnitt 3**
+**Inkrafttreten und Vollziehung**
+**§ 24.**
 (1) Dieses Gesetz tritt mit dem Tage seiner Kundmachung in Wirksamkeit.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Gesundheit und Soziales betraut.
 (3) Die Bezeichnung Abschnitt 1, die Überschrift zu § 1, die Bezeichnung Abschnitt 2 samt den §§ 16 bis 23 sowie die Bezeichnung Abschnitt 3, die Überschrift zu § 24 und § 24 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 178/1999, treten mit 1. September 1999 in Kraft. (Anm.: In der Aufzählung fehlt der Entfall der Überschrift des § 13 sowie die Bezeichnung § 24 Abs. 1.)
 (4) § 12 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (5) § 8 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
+(6) § 8 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 tritt mit 1. Jänner 2008 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12160959","since":"1984-01-01"} -->
