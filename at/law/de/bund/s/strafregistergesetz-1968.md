@@ -156,7 +156,7 @@ Zwecken
 § 13a. Die Bundespolizeidirektion Wien hat über die Bestimmungen der §§ 9 und 10 hinaus, soweit dies mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, und nach Maßgabe der technischen Erfordernisse der Führung des Strafregisters den inländischen Hochschulen und den Bundesministerien auf Verlangen im Strafregister enthaltene Daten zur Auswertung bei nicht personenbezogenen wissenschaftlichen Arbeiten bekanntzugeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12036668","since":"1993-04-21","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 14","id":"NOR40095519","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Schlußbestimmungen
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
@@ -166,9 +166,18 @@ Schlußbestimmungen
 - 3. § 8 Abs. 3 der Durchführungsverordnung zum Arbeitshausgesetz, BGBl. Nr. 232/1933;
 - 4. Abs. 2 und 3 des § 22 der Verordnung der Bundesministerien für Justiz, für Inneres und für soziale Verwaltung vom 4. August 1960, BGBl. Nr. 172, über die bedingte Entlassung.
 (3) § 10 Abs. 4 und die Bezeichnung des früheren Abs. 4 als Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
+(4) § 2 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt am 1. Jänner 2008 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12027829","since":"1974-01-01","amended_by":"BGBl. Nr. 101/1972"} -->
 
 **Vollziehungsklausel**
 § 15. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerien für Inneres und für Justiz, je nach ihrem Wirkungskreis, betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095520","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu § 2, BGBl. Nr. 277/1968)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
