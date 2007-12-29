@@ -441,6 +441,14 @@ V 56-63/05-9, BGBl. II Nr. 380/2005, aufgehobenen Verordnungen nicht mehr anzuwe
 (3) Die Träger der Krankenversicherung haben die Rückerstattungen nach Abs. 2 innerhalb von drei Monaten, nachdem ihnen der neu erlassene Bescheid zugestellt wurde, zu leisten.
 (4) Die Träger der Krankenversicherung sind berechtigt, die rückerstatteten Zuschläge einschließlich der gesetzlichen Zinsen von der Summe der an den Insolvenz-Ausfallgeld-Fonds abzuführenden Zuschläge abzuziehen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR40094352","since":"2007-12-29"} -->
+
+**Inkrafttreten**
+§ 20. (1) § 1b, die Überschrift vor § 13d und § 13d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
+(2) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 anzuwenden, die nach dem 31. Dezember 2007 gefasst werden.
+(3) Der Zuschlag gemäß § 12 Abs. 1 Z 4 ist für freie Dienstnehmer ab dem Beitragsjahr 2008 zu entrichten.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
 
