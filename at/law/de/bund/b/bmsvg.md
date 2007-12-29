@@ -194,23 +194,23 @@ verlangen.
 (3) Gibt der Anwartschaftsberechtigte binnen zwei Monaten nach Beendigung des Arbeitsverhältnisses infolge Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung keine Erklärung über die Verwendung des Abfertigungsbetrages ab, so ist die Abfertigung als Kapitalbetrag auszuzahlen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40033034","since":"2002-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40094102","since":"2007-12-29","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **2. Teil**
 **1. Abschnitt**
 **Organisation der Mitarbeitervorsorgekasse**
 **Mitarbeitervorsorgekassen**
-§ 18. (1) Wer berechtigt ist, Abfertigungsbeiträge hereinzunehmen und zu veranlagen (§ 1 Abs. 1 Z 21 Bankwesengesetz - BWG, BGBl. Nr. 532/1993; Mitarbeitervorsorgekassengeschäft) ist eine Mitarbeitervorsorgekasse (MV-Kasse) und unterliegt den Vorschriften dieses Bundesgesetzes.
+§ 18. (1) Wer berechtigt ist, Abfertigungsbeiträge und Selbstständigenvorsorgebeiträge hereinzunehmen und zu veranlagen (§ 1 Abs. 1 Z 21 Bankwesengesetz – BWG, BGBl. Nr. 532/1993; Betriebliches Vorsorgekassengeschäft) ist eine Betriebliche Vorsorgekasse (BV-Kasse) und unterliegt den Vorschriften dieses Bundesgesetzes.
 (2) Die der MV-Kasse überwiesenen Abfertigungsbeiträge stehen im Eigentum der MV-Kasse, die diese treuhändig für die Anwartschaftsberechtigten hält und verwaltet (offene Verwaltungstreuhand).
 (3) Die gesetzliche Interessenvertretung der MV-Kassen hat für jede MV-Kasse eine MVK-Leitzahl zu vergeben und diese sowie die Firma der MV-Kasse und allfällige Änderungen dieser Daten dem Hauptverband der Sozialversicherungsträger bekannt zu geben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40033035","since":"2002-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40094103","since":"2007-12-29","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Rechtsform und Geschäftsbeschränkungen**
-§ 19. (1) Das Mitarbeitervorsorgekassengeschäft darf nur von Aktiengesellschaften oder von Gesellschaften mit beschränkter Haftung betrieben werden.
+§ 19. (1) Das Betriebliche Vorsorgekassengeschäft darf nur von Aktiengesellschaften oder von Gesellschaften mit beschränkter Haftung betrieben werden.
 (2) MV-Kassen dürfen nur die in § 1 Abs. 1 Z 21 BWG angeführten Geschäftstätigkeiten ausüben.
-(3) MV-Kassen dürfen keine Beteiligungen an anderen Unternehmen halten, sofern diese Unternehmen nicht operative oder sonstige mit dem Mitarbeitervorsorgekassengeschäft verbundene Aufgaben wahrnehmen.
+(3) MV-Kassen dürfen keine Beteiligungen an anderen Unternehmen halten, sofern diese Unternehmen nicht operative oder sonstige mit dem Betrieblichen Vorsorgekassengeschäft verbundene Aufgaben wahrnehmen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40064752","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
