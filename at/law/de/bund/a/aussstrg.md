@@ -1759,10 +1759,10 @@ Durchführung der freiwilligen Feilbietung
 § 207a. § 82 Abs. 3 und § 101 Abs. 5 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2006 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft. Diese Bestimmungen sind auch auf Verfahren anzuwenden, die vor ihrem In-Kraft-Treten anhängig geworden sind und zum Zeitpunkt ihres In-Kraft-Tretens noch anhängig sind; § 64 Abs. 3 ZPO bleibt unberührt.
 
 ## § 207b
-<!-- {"label":"§ 207b","id":"NOR40072372","since":"2005-12-31","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 207b","id":"NOR40095165","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 164/2005
-§ 207b. §§ 187, 188, 189 und 190 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2005 treten mit 1. Jänner 2008 in Kraft und sind auf Beglaubigungen anzuwenden, die nach dem 1. Jänner 2008 erfolgen.
+**Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 164/2005**
+§ 207b. §§ 187, 188, 189 und 190 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2005 treten mit 1. Jänner 2010 in Kraft und sind auf Beglaubigungen anzuwenden, die nach dem 1. Jänner 2010 erfolgen.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
@@ -1776,3 +1776,13 @@ Durchführung der freiwilligen Feilbietung
 **Personenbezogene Bezeichnungen**
 **(Anm.: aus BGBl. I Nr. 92/2006, zu den §§ 122, 123, 124, 126, 127, 130 und 204, BGBl. I Nr. 111/2003)**
 § 2. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40095166","since":"2007-12-29"} -->
+
+**Artikel XVI**
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 111/2007, zu § 207b, BGBl. I Nr. 111/2003)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
+- 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
