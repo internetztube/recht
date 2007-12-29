@@ -135,7 +135,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 (10) § 41c des Beamten-Dienstrechtsgesetzes 1979 gilt mit der Maßgabe, dass für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren als Vertreter des Dienstgebers bestellte Senatsmitglieder dem jeweiligen Unternehmen zugewiesene Beamte sein müssen. Diese Senatsmitglieder sollen nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40043525","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 17a","id":"NOR40094817","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 **Dienstrecht für Beamte**
 § 17a. (1) Für die gemäß § 17 Abs. 1a zugewiesenen Beamten bleibt der Anwendungsbereich von Rechtsvorschriften des Bundes, die auf Rechtsverhältnisse der Beamten abstellen, in ihrer jeweils geltenden Fassung mit den in den folgenden Absätzen enthaltenen Abweichungen unberührt.
@@ -143,7 +143,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 (3) (Verfassungsbestimmung) Der nach § 17 Abs. 2 jeweils zuständige Vorsitzende des Vorstands hat für die dem jeweiligen Unternehmen nach § 17 Abs. 1a zugewiesenen Beamten durch Verordnung zu regeln:
 - 1. alle Dienstrechtsangelegenheiten, die auf Grund der Dienstrechtsgesetze durch Verordnung zu regeln sind, und
 - 2. die wiederkehrende Anpassung der in Geldbeträgen ausgedrückten Bezugs- und Zulagenansätze unter Bedachtnahme auf die für die Arbeitnehmer des betreffenden Unternehmens geltende kollektivvertragliche Lohn- und Gehaltsanpassung.
-(4) Verordnungen nach Abs. 3 sind als Verordnungen des nach § 17 Abs. 2 zuständigen Vorstandsvorsitzenden zu bezeichnen und im offiziellen Nachrichtenorgan des Unternehmens vom Vorstandsvorsitzenden mit rechtsverbindlicher Wirkung kundzumachen.
+(4) Verordnungen nach Abs. 3 sind als Verordnungen des nach § 17 Abs. 2 zuständigen Vorstandsvorsitzenden zu bezeichnen und im Bundesgesetzblatt II kundzumachen.
 (5) Bis zum Inkrafttreten der jeweiligen Verordnung nach Abs. 3 gilt die auf der jeweils entsprechenden Verordnungsermächtigung beruhende Verordnung als Bundesgesetz.
 (6) Verordnungen nach Abs. 3 können ab dem der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle folgenden Tag erlassen werden. Sie dürfen frühestens mit dem Tag in Kraft gesetzt werden, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 (7) Die in den Dienstrechtsgesetzen vorgesehene Mitwirkung (Genehmigung, Zustimmung) eines obersten Organes bei der Vollziehung von Dienstrechtsangelegenheiten oder bei der Erlassung einer Verordnung entfällt.
@@ -216,7 +216,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40043526","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40093826","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -228,3 +228,4 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 (5) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
 - 1. § 17 Abs. 6a mit 1. Mai 1996,
 - 2. § 17 Abs. 7 bis 7c mit dem Tag nach der Kundmachung des Bundesgesetzes BGBl. I Nr. 71/2003.
+(6) § 17a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 tritt am 1. Jänner 2008 in Kraft und gilt für ab diesem Datum erlassene Verordnungen.
