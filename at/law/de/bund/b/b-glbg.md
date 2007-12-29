@@ -754,7 +754,7 @@ tritt.
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40089100","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 47","id":"NOR40093851","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Inkrafttreten
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -778,6 +778,7 @@ Inkrafttreten
 (15) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
 - 1. (Anm.: in der Aufzählung fehlt die den § 12 betreffende Zeile des Inhaltsverzeichnisses) § 12 samt Überschrift, § 22 Abs. 1, Abs. 2 Z 1 und Abs. 4 (Anm.: in der Aufzählung fehlt § 22 Abs. 5), § 22b Abs. 2 Z 1 und Abs. 3, § 23a Abs. 10, § 24 Abs. 6 und 7, § 30 Abs. 2 und § 32 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 mit 1. März 2007 und
 - 2. die Überschrift zu den §§ 35 und 36 des Inhaltsverzeichnisses, die die §§ 35 und 36 betreffenden Zeilen des Inhaltsverzeichnisses, § 21 Z 5, § 27 Abs. 3, § 35 samt Überschriften, § 36 samt Überschrift, § 37, § 38 und § 39 mit 1. Juli 2007.
+(16) § 23a Abs. 9 und § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
