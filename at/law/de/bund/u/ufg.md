@@ -42,7 +42,7 @@ language_status: "official"
 - 2. Ansprüche auf Emissionsreduktionseinheiten gemäß § 35ff angekauft werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40087628","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40094269","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
@@ -57,10 +57,13 @@ language_status: "official"
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
 - 1. in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt 283,424 Millionen Euro,
-- 2. im Jahr 2001 einem Barwert von insgesamt 254,355 Millionen Euro und
-- 3. in den Jahren 2002 bis 2008 jeweils einem Barwert von insgesamt 218,019 Millionen Euro
-entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2008 neuerlich zugesagt oder vergeben werden. Für Wiederinstandsetzungs- oder Ersatzmaßnahmen zur Beseitigung von Schäden auf Grund der Hochwasser im Sommer 2005 an Maßnahmen gemäß § 17 Abs. 1 Z 1 bis 3 können zu Lasten der Zusagerahmen 2005 bis 2007 bis zu insgesamt 20 Millionen Euro zugesagt oder vergeben werden.
-(2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2008 neuerlich zugesagt oder vergeben werden.
+- 2. im Jahr 2001 einem Barwert von insgesamt 254,355 Millionen Euro,
+- 3. in den Jahren 2002 bis 2007 jeweils einem Barwert von insgesamt 218,019 Millionen Euro,
+- 4. in den Jahren 2008 und 2009 jeweils einem Barwert von insgesamt 215 Millionen Euro,
+- 5. in den Jahren 2010 und 2011 jeweils einem Barwert von insgesamt 180 Millionen Euro und
+- 6. in den Jahren 2012 und 2013 jeweils einem Barwert von insgesamt 135 Millionen Euro
+entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2013 neuerlich zugesagt oder vergeben werden. Der Bundesminister für Land und Forstwirtschaft, Umwelt- und Wasserwirtschaft hat nach Befassung der Kommission gemäß § 7 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen für die gesamte Periode 2008 bis 2013 jenen Barwert festzulegen, der maximal für Maßnahmen der Sanierung gemäß § 17 Abs. 1 Z 4 zugesagt oder vergeben werden kann. Für Wiederinstandsetzungs- oder Ersatzmaßnahmen zur Beseitigung von Schäden auf Grund der Hochwasser im Sommer 2005 an Maßnahmen gemäß § 17 Abs. 1 Z 1 bis 3 können zu Lasten der Zusagerahmen 2005 bis 2007 bis zu insgesamt 20 Millionen Euro zugesagt oder vergeben werden.
+(2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2013 neuerlich zugesagt oder vergeben werden.
 (2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
 (2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro und im Jahr 2008 zusätzlich 20 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
@@ -207,7 +210,7 @@ herzustellen.
 - 4. die Berücksichtigung der künftigen Bedarfsentwicklung neben dem bestehenden Ver- und Entsorgungsbedarf.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40058511","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40094295","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 **Förderungsgegenstand**
 § 17. (1) Im Rahmen der Siedlungswasserwirtschaft können gefördert werden
@@ -216,9 +219,8 @@ herzustellen.
 - 2a. Maßnahmen zur Strukturverbesserung im Bereich der Wasserver- und Abwasserentsorgung, die zu Effizienzsteigerungen führen;
 - 3. Maßnahmen zur Verwertung oder Nutzung der in Anlagen anfallenden und dort benötigten Energie;
 - 4. Maßnahmen zur Erneuerung und Sanierung von
-  - a) Wasserversorgungsanlagen, deren Baubeginn vor mehr als 30 Jahren erfolgte;
-  - b) von Abwasserentsorgungsanlagen, deren Baubeginn vor mehr als 20 Jahren erfolgte;
-  - c) Wasserversorgungs- und Abwasserentsorgungsanlagen, die noch nie gefördert wurden.
+  - a) Wasserversorgungs- und Abwasserentsorgungsanlagen, deren Baubeginn vor dem 1. April 1973 erfolgte;
+  - b) Wasserversorgungs- und Abwasserentsorgungsanlagen, die noch nie gefördert wurden.
 - 5. Maßnahmen zur Sanierung von Abwasserbehandlungsanlagen und Anpassung an den Stand der Technik;
 - 6. Grundsatzkonzepte, Untersuchungen, Studien, generelle Planungen sowie Gutachten, die im Zusammenhang mit Maßnahmen gemäß Z 1 bis 5 notwendig sind.
 (2) Weiters können Maßnahmen zur betrieblichen Abwasserentsorgung und sonstige innerbetriebliche abwasserbezogene Maßnahmen gefördert werden.
@@ -265,11 +267,11 @@ herzustellen.
 § 22. Die gemäß § 7 Z 1 (Siedlungswasserwirtschaft) eingerichtete Kommission besteht aus 13 Mitgliedern. Elf der Mitglieder werden vom Bundesminister für Umwelt, Jugend und Familie nach dem Stärkeverhältnis der im Nationalrat vertretenen politischen Parteien und nach deren Anhörung bestellt. Auf jede im Hauptausschuß des Nationalrates vertretene politische Partei entfällt zumindest ein Mitglied; für die Ermittlung, wieviele der übrigen Mitglieder auf die im Nationalrat vertretene politische Partei entfallen, sind die Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992 in der jeweils geltenden Fassung, über die Berechnung der Mandate im dritten Ermittlungsverfahren sinngemäß anzuwenden. Je ein weiterer Vertreter sind auf Vorschlag des Städtebundes und des Gemeindebundes zu bestellen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40007796","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 22a","id":"NOR40094302","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 **Gemeinsamer Arbeitskreis des Bundes und der Länder**
 § 22a. (1) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, einen gemeinsamen Arbeitskreis des Bundes und der Länder für die Förderungsangelegenheiten der Siedlungswasserwirtschaft einzurichten. Dieser Arbeitskreis hat Vorschläge für die Organisation der Förderungsabwicklung zu behandeln und insbesondere bei der Erarbeitung von Richtlinien (§ 13) mitzuwirken.
-(2) Diesem Arbeitskreis werden zwei Vertreter des Bundesministeriums für Umwelt, Jugend und Familie und je ein Vertreter der gemäß § 11 Abs. 1 mit der Förderungsabwicklung betrauten Abwicklungsstelle, des Bundesministeriums für Finanzen, des Bundesministeriums für wirtschaftliche Angelegenheiten, eines jeden Bundeslandes sowie des österreichischen Städtebundes und des Österreichischen Gemeindebundes anzugehören haben.
+(2) Diesem Arbeitskreis werden zwei Vertreter des Bundesministeriums für Umwelt, Jugend und Familie und je ein Vertreter der gemäß § 11 Abs. 1 mit der Förderungsabwicklung betrauten Abwicklungsstelle, des Bundesministeriums für wirtschaftliche Angelegenheiten, eines jeden Bundeslandes sowie des österreichischen Städtebundes und des Österreichischen Gemeindebundes anzugehören haben.
 (3) Den Vorsitz dieses Arbeitskreises hat ein Vertreter des Bundesministeriums für Umwelt, Jugend und Familie zu führen.
 (4) Bei der Besorgung seiner Aufgaben hat sich der Arbeitskreis der Verbindungsstelle der Bundesländer zu bedienen.
 
