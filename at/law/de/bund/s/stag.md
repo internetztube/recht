@@ -429,7 +429,7 @@ Staatsanwälte im Bundesministerium für Justiz
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40088930","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 42","id":"NOR40094833","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Inkrafttreten
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -442,6 +442,9 @@ Inkrafttreten
 (5) § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, tritt mit 1. Jänner 2005 in Kraft.
 (6) Die §§ 13 Abs. 2, 34a und 34b in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2005 treten mit 1. Jänner 2006 in Kraft. § 13 Abs. 2 tritt mit 31. Dezember 2007 wieder außer Kraft. Mit dem Außer-Kraft-Treten tritt § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, wieder in Kraft.
 (7) § 19 Abs. 4 und 5 und § 21 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten mit 1. Jänner 2008 in Kraft.
+(8) § 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007, § 42 Abs. 6 letzter Satz, der Entfall des § 42 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 und der Abschnitte IV und IX jeweils samt Überschrift treten mit 1. Jänner 2008 in Kraft.
+(8) Die Überschriften der Abschnitte I bis III und VIII und die Bestimmungen der §§ 1 bis 2, 3 bis 8a, 10 Abs. 2, 10a, 29 bis 32, 34, 34a, 34c, 35 und 38 sowie der Entfall der Bestimmungen der §§ 10 Abs. 1 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2008 in Kraft.
+(9) Die Bestimmungen des § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2009 in Kraft. Administrative Vorbereitungsmaßnahmen für die Einrichtung der KStA können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
