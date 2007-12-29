@@ -132,11 +132,11 @@ festzusetzen. Mit der Verordnung kann die Sicherheitsdirektion ermächtigt werde
 - 3. die für die zweckmäßige und rasche Abwicklung der Grenzkontrolle getroffenen Anordnungen zu befolgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40060723","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 12","id":"NOR40093360","since":"2007-12-29","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Durchführung der Grenzkontrolle
+**Durchführung der Grenzkontrolle**
 § 12. (1) Die Grenzkontrolle obliegt der Behörde. Sie ist - soweit sie durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt zu besorgen ist - Organen des öffentlichen Sicherheitsdienstes vorbehalten. Amtshandlungen im Rahmen der Grenzkontrolle sind entsprechend den Erfordernissen der Zweckmäßigkeit, Einfachheit, Raschheit und Kostenersparnis innerhalb des Grenzkontrollbereiches möglichst an der Grenzübergangsstelle vorzunehmen.
-(1a) Die Behörde ist ermächtigt, im Bereich von Grenzübergangsstellen zur Durchführung der Grenzkontrolle Bild- und Tonaufzeichnungsgeräte einzusetzen. Diese Maßnahme ist gut sichtbar anzukündigen. Die Behörde hat vom beabsichtigten Einsatz der Bild- und Tonaufzeichnungsgeräte unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten (§ 62a SPG) Gelegenheit zur Äußerung binnen drei Tagen zu geben. Mit dem Einsatz der Bild- und Tonaufzeichnungsgeräte darf erst nach Ablauf dieser Frist oder nach Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten begonnen werden, es sei denn, es wären zur Abwehr schwerer Gefahr sofortige Ermittlungen erforderlich.
+(1a) Die Behörde ist ermächtigt, im Bereich von Grenzübergangsstellen zur Durchführung der Grenzkontrolle Bild- und Tonaufzeichnungsgeräte einzusetzen. Diese Maßnahme ist gut sichtbar anzukündigen. Die Behörde hat vom beabsichtigten Einsatz der Bild- und Tonaufzeichnungsgeräte unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten (§ 91a SPG) Gelegenheit zur Äußerung binnen drei Tagen zu geben. Mit dem Einsatz der Bild- und Tonaufzeichnungsgeräte darf erst nach Ablauf dieser Frist oder nach Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten begonnen werden, es sei denn, es wären zur Abwehr schwerer Gefahr sofortige Ermittlungen erforderlich.
 (2) Der Bundesminister für Inneres kann mit Rücksicht auf die geringe Frequenz und Bedeutung des Grenzverkehrs an einzelnen Grenzübergangsstellen innerhalb der Europäischen Union die Grenzkontrolle im Zuge des Streifendienstes an der Grenze durchführen lassen, wenn öffentliche Interessen oder völkerrechtliche Verpflichtungen dem nicht entgegenstehen.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Menschen einer Grenzkontrolle zu unterziehen, sofern Grund zur Annahme besteht, daß diese grenzkontrollpflichtig sind oder daß sie den Grenzübertritt unbefugt außerhalb von Grenzübergangsstellen vornehmen wollen oder vorgenommen haben. Diese Ermächtigung besteht bei Grenzübertritten an Grenzübergangsstellen innerhalb des Grenzkontrollbereiches, sonst an jener Stelle, an der ein Grenzkontrollpflichtiger angetroffen wird; sie besteht auch an jener Stelle, an der ein Mensch, der den Grenzübertritt unbefugt außerhalb einer Grenzübergangsstelle vornehmen will oder vorgenommen hat, auf frischer Tat betreten wird.
 (4) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, zum Zwecke der Grenzkontrolle die Identität der Betroffenen festzustellen, sowie deren Fahrzeuge und sonst mitgeführte Behältnisse von außen und innen zu besichtigen; sofern ein Zollorgan anwesend ist, haben die Organe des öffentlichen Sicherheitsdienstes diesem die Möglichkeit einzuräumen, eine Zollkontrolle zusammen mit diesem vorzunehmen. Jeder Betroffene ist verpflichtet, an der Identitätsfeststellung (§ 35 des Sicherheitspolizeigesetzes - SPG, BGBl. Nr. 566/1991) mitzuwirken und die unmittelbare Durchsetzung dieser Maßnahme zu dulden; er hat außerdem dafür zu sorgen, daß die Fahrzeuge und Behältnisse für die Besichtigung zugänglich sind. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die von ihnen getroffenen Anordnungen - nach Maßgabe des § 50 Abs. 2 und 3 SPG - mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen.
@@ -202,15 +202,16 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Die im Abs. 2 genannten und die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund zwischenstaatlicher Vereinbarungen bestehenden Grenzübergänge sind, soweit dies gemäß § 5 in Betracht kommt, innerhalb von zwei Jahren ab dem Inkrafttreten dieses Bundesgesetzes mit den hiefür vorgesehenen Tafeln zu kennzeichnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40060725","since":"2004-12-31","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 18","id":"NOR40093361","since":"2007-12-29","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt am 1. September 1996 in Kraft.
 (1a) § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (1b) Die Aufhebung des § 9 Absätze 3, 4 und 5 tritt mit Ablauf des 30. April 2004 in Kraft.
 (2) Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden; sie treten frühestens mit diesem Bundesgesetz in Kraft.
 (3) Wird das Beitrittsübereinkommen für einen Staat in Kraft gesetzt, so hat der Bundesminister für Inneres dies unverzüglich im Bundesgesetzblatt kundzumachen.
 (4) Die §§ 12 Abs. 1a und 15 Abs. 3 des BGBl. I Nr. 151/2004 treten mit 1. Jänner 2005 in Kraft.
+(5) § 12 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2007 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12065631","since":"1996-09-01"} -->
