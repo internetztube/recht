@@ -85,14 +85,15 @@ Verfügung über Jahresüberschüsse
 § 10. (Anm.: Änderung des Bundesgesetzes, mit dem Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds getroffen sowie das Wohnbauförderungsgesetz 1984 und das Bundesfinanzgesetz 1988 geändert werden, BGBl. Nr. 373/1988)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40045902","since":"2003-12-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40094204","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
 
-VI. ABSCHNITT
-Schlußbestimmungen
+**VI. ABSCHNITT**
+**Schlußbestimmungen**
 § 11. (1) Dieses Bundesgesetz tritt, soweit Abs. 2 und 3 nicht anderes bestimmen, mit 1. Jänner 1989 in Kraft.
 (2) § 3 tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1990 in Kraft.
-(3) (aufgehoben durch BGBl. I Nr. 100/2003)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 100/2003)
 (4) § 2 Abs. 3 und § 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 14/1992 treten mit dem Ablauf des Tages in Kraft an dem das zuletzt genannte Bundesgesetz kundgemacht worden ist.
+(5) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2007 tritt mit 1. Jänner 2008 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12151576","since":"1989-01-01"} -->
