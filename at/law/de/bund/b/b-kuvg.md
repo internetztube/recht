@@ -2562,6 +2562,16 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 (3) Mit dem (der) Versicherten nicht verwandte, andersgeschlechtliche Personen, die nach § 56 Abs. 6 in der am 30. Juni 2007 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt bereits das 27. Lebensjahr vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert.
 (4) Mit dem (der) Versicherten nicht verwandte, andersgeschlechtliche Personen, die nach § 56 Abs. 6 in der am 30. Juni 2007 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt das 27. Lebensjahr noch nicht vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert, längstens jedoch bis zum Ablauf des 31. Dezember 2010.
 
+## § 218
+<!-- {"label":"§ 218","id":"NOR40094927","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+
+**Schlussbestimmungen zu Art. 7 des Bundesgesetzes BGBl. I Nr. 101/2007 (34. Novelle)**
+§ 218. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2008 die §§ 20 Abs. 1 in der Fassung der Z 1, 22 Abs. 1 in der Fassung der Z 4 und Abs. 6, 55 Abs. 1a, 58 Abs. 1, 64 Abs. 6, 70, die Überschrift zum 3. Unterabschnitt des Abschnittes II im Zweiten Teil, §§ 84 Abs. 3 sowie 211 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
+- 2. mit 1. Jänner 2014 die §§ 20 Abs. 1 in der Fassung der Z 2 und 22 Abs. 1 in der Fassung der Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
+- 3. rückwirkend mit 1. Jänner 2006 § 21 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
+(2) Die §§ 22 Abs. 3, 151 Abs. 4 sowie 212 Abs. 3 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
