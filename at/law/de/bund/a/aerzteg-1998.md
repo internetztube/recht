@@ -2681,3 +2681,11 @@ in Kraft.
 <!-- {"label":"§ 227","id":"NOR40107078","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
 
 § 227. Verweise auf die §§ 4, 5, oder 5a in den §§ 207, 210 Abs. 7 sowie 223 beziehen sich, soweit nicht anders angegeben, auf das Ärztegesetz 1998, in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 62/2009.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 62, 67, 137, 146, 148, 152, 153, 156, 163, 166, 167, 170 und 171, BGBl. I Nr. 169/1998)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
