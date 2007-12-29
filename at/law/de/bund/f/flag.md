@@ -771,9 +771,9 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 42a. Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12109690","since":"1994-07-13","amended_by":"BGBl. Nr. 511/1994"} -->
+<!-- {"label":"§ 43","id":"NOR40093334","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
-§ 43. (1) Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das Finanzamt zu entrichten. Arbeitslöhne, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für das vorangegangene Kalendermonat gewährt werden, sind dem vorangegangenen Kalendermonat zuzurechnen. Die sachliche Zuständigkeit richtet sich nach den für die Abfuhr der Lohnsteuer maßgebenden Vorschriften. Für die örtliche Zuständigkeit gilt § 57 Abs. 2 der Bundesabgabenordnung, wobei der Dienstgeberbeitrag in den Fällen, in denen der Dienstgeber im Bundesgebiet keine Betriebsstätte (§ 81 des Einkommensteuergesetzes 1988) hat, an das Finanzamt zu leisten ist, in dessen Bereich der Dienstnehmer überwiegend beschäftigt ist.
+§ 43. (1) Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das Finanzamt zu entrichten. Arbeitslöhne, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für das vorangegangene Kalendermonat gewährt werden, sind dem vorangegangenen Kalendermonat zuzurechnen. Werden Arbeitslöhne für das Vorjahr nach dem 15. Jänner bis zum 15. Februar ausgezahlt, ist der Dienstgeberbeitrag bis zum 15. Februar abzuführen. Die sachliche Zuständigkeit richtet sich nach den für die Abfuhr der Lohnsteuer maßgebenden Vorschriften. Für die örtliche Zuständigkeit gilt § 57 Abs. 2 der Bundesabgabenordnung, wobei der Dienstgeberbeitrag in den Fällen, in denen der Dienstgeber im Bundesgebiet keine Betriebsstätte (§ 81 des Einkommensteuergesetzes 1988) hat, an das Finanzamt zu leisten ist, in dessen Bereich der Dienstnehmer überwiegend beschäftigt ist.
 (2) Die Bestimmungen über den Steuerabzug vom Arbeitslohn (Lohnsteuer) finden sinngemäß Anwendung.
 
 ## § 44
@@ -1081,7 +1081,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40092591","since":"2007-12-05","amended_by":"BGBl. I Nr. 90/2007"} -->
+<!-- {"label":"§ 55","id":"NOR40093962","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
