@@ -947,17 +947,19 @@ ab dem Tag der Befassung zu übermitteln.
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40089066","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 83","id":"NOR40093855","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Ausnahmen von der Anwendung des Abschnittes VII
-§ 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
+**Ausnahmen von der Anwendung des Abschnittes VII**
+§83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
 - 1. Funktionen, die dem Abschnitt II unterliegen,
 - 2. Höherer und Gehobener Dienst im Verwaltungsgerichtshof, im Rechnungshof und in der Volksanwaltschaft,
 - 3. Höherer, Gehobener und Mittlerer Dienst im Bundesministerium für europäische und internationale Angelegenheiten sowie Hilfsdienst und handwerklicher Dienst an österreichischen Dienststellen im Ausland,
 - 4. Seelsorger,
-- 5. Tätigkeiten im Sinne des § 3 Abs. 1 und 2 des Ärztegesetzes 1998, BGBl. I Nr. 169 und
+- 5. Tätigkeiten im Sinne des §3 Abs.1 und 2 des Ärztegesetzes1998, BGBl.I Nr.169 und
 - 6. Piloten und Pilotinnen sowie Flugverkehrsleiter und Flugverkehrsleiterinnen.
-(2) Abschnitt VII ist ferner auf die Besetzung von Planstellen nicht anzuwenden, die vom Ressort ausschließlich für begünstigte Behinderte im Sinne des § 2 Abs. 1 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, vorgesehen sind.
+(2) Abschnitt VII ist ferner nicht anzuwenden
+- 1. auf die Besetzung von Planstellen, die vom Ressort ausschließlich für begünstigte Behinderte im Sinne des §2 Abs.1 des Behinderteneinstellungsgesetzes, BGBl. Nr.22/1970, vorgesehen sind, und
+- 2. bei der Aufnahme von Lehrlingen zur integrativen Berufsausbildung gemäß §8b des Berufsausbildungsgesetzes1969.
 (3) Unter den nachstehend angeführten Voraussetzungen ist außerdem die Besetzung von Planstellen für folgende Verwendungen von der Anwendung des Abschnittes VII ausgenommen:
 - 1. Militärpersonen (mit Ausnahme der Verwendungsgruppen M BO 1 und M ZO 1),
   - a) deren letzte Verwendung im Bundesdienst oder
@@ -965,13 +967,13 @@ Ausnahmen von der Anwendung des Abschnittes VII
 - 2. Verwendung als Zivilbediensteter in einer handwerklichen Tätigkeit oder in einer technischen Tätigkeit des mittleren Dienstes oder des Fachdienstes
   - a) in einer Anstalt oder einem Lager des Heeres-Materialamtes oder
   - b) bei einer Fliegerwerft,
-wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs. 5 zutreffen, und
+wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs.5 zutreffen, und
 - 3. Lehrlinge, wenn für sie spezifische Aufnahmetests vorgesehen sind.
-(4) Streben die im Abs. 3 Z 1 angeführten Bediensteten, die ohne Ausschreibung in den Bundesdienst aufgenommen wurden, innerhalb ihres Ressorts eine Verwendung der Verwendungsgruppe A 1 oder eine Verwendung in einem anderen Ressort an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
-(5) Für die Anwendung des Abs. 3 Z 2 kommen nur Personen in Betracht, die
+(4) Streben die im Abs.3 Z1 angeführten Bediensteten, die ohne Ausschreibung in den Bundesdienst aufgenommen wurden, innerhalb ihres Ressorts eine Verwendung der Verwendungsgruppe A 1 oder eine Verwendung in einem anderen Ressort an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
+(5) Für die Anwendung des Abs.3 Z2 kommen nur Personen in Betracht, die
 - 1. einen mindestens vierjährigen Wehrdienst als Zeitsoldat geleistet haben, wenn dieser Wehrdienst noch aufrecht ist oder - ausgehend vom Tag der Aufnahme - vor nicht mehr als drei Monaten geendet hat, und
 - 2. die für die vorgesehene Tätigkeit erforderliche Ausbildung aufweisen.
-(6) Soll eine Planstelle oder sollen Planstellen besetzt werden, die für im Abs. 3 Z 3 angeführte Lehrlinge vorgesehen sind, ist dies zuvor öffentlich bekanntzumachen. Die §§ 21 und 23 sind auf diese Bekanntmachungen anzuwenden.
+(6) Soll eine Planstelle oder sollen Planstellen besetzt werden, die für im Abs.3 Z3 angeführte Lehrlinge vorgesehen sind, ist dies zuvor öffentlich bekanntzumachen. Die §§21 und 23 sind auf diese Bekanntmachungen anzuwenden.
 
 ## § 83a
 <!-- {"label":"§ 83a","id":"NOR12116662","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
