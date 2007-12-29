@@ -159,12 +159,12 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (3) Hält der Vertragsbedienstete eine Weisung eines Vorgesetzten aus einem anderen Grund für rechtswidrig, hat er, wenn es sich nicht wegen Gefahr im Verzug um eine unaufschiebbare Maßnahme handelt, vor Befolgung der Weisung seine Bedenken dem Vorgesetzten mitzuteilen. Der Vorgesetzte hat eine solche Weisung schriftlich zu erteilen, widrigenfalls sie als zurückgezogen gilt.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12116806","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 5b","id":"NOR40093675","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Dienstpflichten des Vorgesetzten und des Dienststellenleiters
+**Dienstpflichten des Vorgesetzten und des Dienststellenleiters**
 § 5b. (1) Der Vorgesetzte hat darauf zu achten, daß seine Mitarbeiter ihre dienstlichen Aufgaben gesetzmäßig und in zweckmäßiger, wirtschaftlicher und sparsamer Weise erfüllen. Er hat seine Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Mißstände abzustellen und für die Einhaltung der Dienstzeit zu sorgen. Er hat das dienstliche Fortkommen seiner Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, daß sie ihren Fähigkeiten weitgehend entspricht.
 (2) Der Leiter einer Dienststelle oder eines Dienststellenteiles hat außerdem für ein geordnetes Zusammenwirken der einzelnen ihm unterstehenden Organisationseinheiten zum Zwecke der Sicherstellung einer gesetzmäßigen Vollziehung sowie einer zweckmäßigen, wirtschaftlichen und sparsamen Geschäftsgebarung zu sorgen.
-(3) Wird dem Leiter einer Dienststelle in Ausübung seines Dienstes der begründete Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung bekannt, die den Wirkungsbereich der von ihm geleiteten Dienststelle betrifft, hat er dies unverzüglich der zur Anzeige berufenen Stelle zu melden oder, wenn er selbst hiezu berufen ist, die Anzeige zu erstatten. Die Anzeigepflicht richtet sich nach § 84 der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631.
+(3) Wird dem Leiter einer Dienststelle in Ausübung seines Dienstes der begründete Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung bekannt, die den Wirkungsbereich der von ihm geleiteten Dienststelle betrifft, hat er dies unverzüglich der zur Anzeige berufenen Stelle zu melden oder, wenn er selbst hiezu berufen ist, die Anzeige zu erstatten. Die Anzeigepflicht richtet sich nach § 78 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631.
 (4) Keine Pflicht zur Meldung nach Abs. 3 besteht,
 - 1. wenn die Meldung eine amtliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, oder
 - 2. wenn und solange hinreichende Gründe für die Annahme vorliegen, die Strafbarkeit der Tat werde binnen kurzem durch schadenbereinigende Maßnahmen entfallen.
@@ -558,17 +558,18 @@ tritt.
 (4) Eine Dienstfreistellung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40034667","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40093682","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Vorschuß und Geldaushilfe
+**Vorschuß und Geldaushilfe**
 § 25. (1) Dem Vertragsbediensteten kann auf Ansuchen ein Vorschuss bis zur Höhe von höchstens 7 300 € gewährt werden, wenn er
 - 1. unverschuldet in Notlage geraten ist oder
-- 2. sonst berücksichtigungswürdige Gründe vorliegen. Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht werden.
+- 2. sonst berücksichtigungswürdige Gründe vorliegen.
+Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht werden.
 (2) Der Vorschuss ist durch Abzug vom gebührenden Monatsentgelt längstens binnen 120 Monaten hereinzubringen. Scheidet der Vertragsbedienstete vor Tilgung des Vorschusses aus dem Dienstverhältnis aus, so sind zur Rückzahlung die dem ausscheidenden Vertragsbediensteten zustehenden Geldleistungen heranzuziehen.
 (3) Die Abs. 1 und 2 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
 (4) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 (5) Dem Vertragsbediensteten, gegen den Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, ist für die ihm nachweislich zu seiner zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf seinen Antrag eine Geldaushilfe bis zur Höhe des dreifachen Gehalts (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu gewähren, wenn
-- 1. nach Mitteilung des Staatsanwaltes die Anzeige zurückgelegt oder
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
 - 2. das Strafverfahren eingestellt oder
 - 3. der Vertragsbedienstete freigesprochen
 worden ist.
@@ -1126,12 +1127,12 @@ nach Anhörung der Gewerkschaft Öffentlicher Dienst.
 (3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme der §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50d BDG 1979 bezieht, §§ 21 bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40089032","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 36b","id":"NOR40093684","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Rechte des Verwaltungspraktikanten
+**Rechte des Verwaltungspraktikanten**
 § 36b. (1) Dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt 50% des Monatsentgelts eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2, v3 oder v4, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzunehmen:
-- 1. Universitätsabsolventen und Absolventen eines Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges gemäß § 5 Abs. 2 des Fachhochschul-Studiengesetzes zur Entlohnungsgruppe v1,
-- 2. sonstige Fachhochschulabsolventen und Maturanten zur Entlohnungsgruppe v2,
+- 1. Absolventen eines Diplom-, Master- oder Doktoratsstudiums gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 und Absolventen eines Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges gemäß § 5 Abs. 2 des Fachhochschul-Studiengesetzes zur Entlohnungsgruppe v1,
+- 2. sonstige Universitätsabsolventen gemäß § 87 Abs. 1 des Universitätsgesetzes 2002, sonstige Fachhochschulabsolventen gemäß § 5 Abs. 2 des Fachhochschul-Studiengesetzes und Absolventen einer höheren Schule (Reife- und Diplomprüfung bzw. Reifeprüfung) zur Entlohnungsgruppe v2,
 - 3. Absolventen einer mittleren Schule oder nach Erlernung eines Lehrberufes zur Entlohnungsgruppe v3 und
 - 4. sonstige Verwaltungspraktikanten zur Entlohnungsgruppe v4.
 (2) Außer dem monatlichen Ausbildungsbeitrag gebührt dem Verwaltungspraktikanten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50% des Ausbildungsbeitrages und der Kinderzulage, die ihm für den Monat der Auszahlung zustehen. Steht der Verwaltungspraktikant während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuss des vollen Ausbildungsbeitrages und der vollen Kinderzulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Beendigung des Verwaltungspraktikums jedenfalls der Monat des Ausscheidens.
@@ -3234,7 +3235,7 @@ Sonderverträge und Teuerungszulage
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40093710","since":"2007-08-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 100","id":"NOR40093711","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
