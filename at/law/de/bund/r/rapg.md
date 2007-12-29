@@ -207,3 +207,25 @@ Verwaltungsverfahrensrecht und Verwaltungsstrafrecht;
 (8) Art. IV Z 5 dritter Satz des Gesetzes vom 1. August 1895, RGBl. Nr. 112, betreffend die Einführung der Zivilprozeßordnung bleibt unberührt.
 (9) Die im Art. I § 28 dieses Bundesgesetzes vorgesehene Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Ab diesem Zeitpunkt können auch nach Art. I dieses Bundesgesetzes erforderliche organisatorische Maßnahmen getroffen werden. Die Verordnung und die Maßnahmen können jedoch frühestens mit 1. Juli 1986 in Kraft beziehungsweise in Wirksamkeit gesetzt werden.
 (10) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des Art. I § 27 der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern, des Art. I § 28 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, des Art. II Z 10 und des Art. VI Abs. 2 lit. b Z 1 und Abs. 6 der Bundesminister für Inneres, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz betraut.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40095121","since":"2007-12-29"} -->
+
+**Artikel XVI**
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 2, 6, 7, 12 und 20, BGBl. Nr. 556/1985)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
+- 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40095122","since":"2007-12-29"} -->
+
+**(Anm.: Zu den §§2 und 7, BGBl. Nr.556/1985)**
+§6. §§1 Abs.2, 2 Abs.4, 3, 5 Abs.1a, 15 Abs.2 und 30 Abs.1, 1a und 3 RAO (Art.I), §§6 Abs.1, 6a, 11 und 117a NO (Art.II), §7 Notariatsprüfungsgesetz (Art.X) sowie §2 Abs.1 und §7 Rechtsanwaltsprüfungsgesetz (Art.XI) sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31.August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnen Fristenlauf hat.
+
+## Art. 17 § 18
+<!-- {"label":"Art. 17 § 18","id":"NOR40095123","since":"2007-12-29"} -->
+
+**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 12, 20 und 21, BGBl. Nr. 556/1985)**
+§ 18. Art. III Z 7 und 8 (§§ 12 und 13 ABAG), Art. X Z 3 lit. b (§ 12 Abs. 2 NPG), Art. X Z 4 bis 6 (§§ 13, 20 und 21 NPG) sowie Art. XI Z 4 bis 6 (§§ 12, 20 und 21 RAPG) sind anzuwenden, wenn der Antrag auf Zulassung zur Prüfung beziehungsweise zur ersten Teilprüfung nach dem 30. September 2012 bei der Prüfungskommission eingebracht wird. Im Fall der Wiederholung der Prüfung ist insoweit der Zeitpunkt der erstmaligen Antragstellung maßgeblich.
