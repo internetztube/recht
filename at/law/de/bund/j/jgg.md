@@ -480,6 +480,14 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 **(Anm.: aus BGBl. I Nr. 93/2007, zu den §§ 4, 5, 6, 7, 8, 27, 29, 32, 33, 34, 35, 36, 37, 38, 39, 40, 43, 44, 45, 46, 48, 49 und 50, BGBl. Nr. 599/1988)**
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40093672","since":"2007-12-29"} -->
+
+**Artikel VII**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 109/2007, zu § 17, BGBl. Nr. 599/1988)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40093043","since":"2007-12-05","amended_by":"BGBl. I Nr. 93/2007"} -->
 
