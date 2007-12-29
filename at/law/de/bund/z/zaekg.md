@@ -1483,16 +1483,25 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40078174","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+<!-- {"label":"§ 126","id":"NOR40095692","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 2. Abschnitt
 Schlussbestimmungen
 In-Kraft-Treten
 § 126. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2012 tritt § 20 Abs. 1 Z 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 außer Kraft.
+(3) Mit 1. Jänner 2008 treten § 9, § 56 Abs. 2 Z 1, § 69 Abs. 3 und 5, § 70 Abs. 2 Z 1 und Abs. 3, § 73 Abs. 3, § 74 Abs. 2 und 3, § 79 Abs. 1, § 82 Abs. 5, § 84, § 87 Abs. 2 und § 89 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40071959","since":"2006-01-01"} -->
 
 Vollziehung
 § 127. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit und Frauen, hinsichtlich § 62 Abs. 3 letzter Satz, § 66 Abs. 2 und § 119 Abs. 4 Z 1 im Einvernehmen mit dem/der Bundesminister/Bundesministerin für Justiz, betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR40095694","since":"2007-12-29"} -->
+
+**Artikel XXIV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 9, 56, 69, 70, 73, 74, 79, 82, 84, 87 und 89, BGBl. I Nr. 154/2005)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
