@@ -13,9 +13,9 @@ language_status: "official"
 # Anlage zum Prüfungsbericht
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40069356","since":"2005-09-29"} -->
+<!-- {"label":"§ 1","id":"NOR40091318","since":"2007-12-30","amended_by":"BGBl. II Nr. 269/2007"} -->
 
-§ 1. Das Ergebnis der Prüfung gemäß § 63 Abs. 4 und 6 BWG ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss beziehungsweise in einer Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG nach Maßgabe der Anlage zu dieser Verordnung darzustellen. Dabei ist das von der Oesterreichischen Nationalbank aufgelegte Formular zur automationsunterstützten Verarbeitung der Anlage zum Prüfungsbericht über den Jahresabschluss zu verwenden.
+§ 1. Das Ergebnis der Prüfung gemäß § 63 Abs. 4 und 6 BWG ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss beziehungsweise in einer Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG nach Maßgabe der Anlage zu dieser Verordnung darzustellen. Die Übermittlung ist unbeschadet der Vorlagepflicht an die FMA gemäß § 44 Abs. 1 BWG in standardisierter Form im Wege einer elektronischen Datenübertragung an die Oesterreichische Nationalbank durchzuführen. Die elektronische Übermittlung an die FMA ist nur auf deren Verlangen erforderlich.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40069358","since":"2005-09-29"} -->
