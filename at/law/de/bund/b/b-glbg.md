@@ -477,18 +477,15 @@ behauptet,
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40100106","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-**Geschäftsführung der Gleichbehandlungskommission**
+Geschäftsführung der Gleichbehandlungskommission
 § 24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
 (2) Ein Mitglied des Senates, das verhindert ist, seine Funktion auszuüben, ist durch sein Ersatzmitglied zu vertreten.
 (3) Der Senat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 (4) Der Senat hat seine Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
-(4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates
-auch sonstige Fachleute mit beratender Stimme beziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
-(5) (Verfassungsbestimmung) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig
-und unabhängig.
+(4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
+(5) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 (6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundesministerin oder des Bundesministers für Frauen, Medien und öffentlichen Dienst näher zu regeln.
-(7) Für die Sacherfordernisse der Kommission und für die Besorgung
-ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
+(7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40066921","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
@@ -629,7 +626,7 @@ Aufgaben der Kontaktfrauen (Frauenbeauftragten)
 **2. Hauptstück**
 **Verfahren**
 **Rechtsstellung**
-§ 37. (1) (Verfassungsbestimmung) Die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) sind in Ausübung ihrer Tätigkeit selbständig und unabhängig.
+§ 37. (1) Die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) sind in Ausübung ihrer Tätigkeit selbständig und unabhängig.
 (2) Die Tätigkeit als Kontaktfrau (Frauenbeauftragte) ist ein unbesoldetes Ehrenamt, das neben den Berufspflichten und möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben ist. Dabei ist auf die zusätzliche Belastung aus dieser Tätigkeit Rücksicht zu nehmen.
 (3) Den Gleichbehandlungsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
 (4) Die Leiterinnen und Leiter der Dienststellen dürfen die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in ihrem beruflichen Fortkommen kein Nachteil erwachsen.

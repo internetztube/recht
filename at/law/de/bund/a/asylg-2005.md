@@ -918,12 +918,12 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 § 72. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 39 Abs. 5 und 57 Abs. 9 die Bundesregierung, hinsichtlich des § 70, soweit es sich um Gebühren handelt, der Bundesminister für Finanzen, hinsichtlich des § 68 der jeweils sachlich zuständige Bundesminister, hinsichtlich der §§ 35 Abs. 1 und 57 Abs. 7 der Bundesminister für auswärtige Angelegenheiten, hinsichtlich des § 57 Abs. 5, soweit die Zivilgerichte betroffen sind, und des Abs. 6 der Bundesminister für Justiz, im übrigen der Bundesminister für Inneres, und zwar hinsichtlich des § 35 Abs. 3 2. Halbsatz im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und hinsichtlich der §§ 60 Abs. 6 letzter Satz und 66 Abs. 4 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40067775","since":"2006-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR40093917","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Das Bundesgesetz über die Gewährung von Asyl (Asylgesetz 1997 - AsylG), BGBl. I Nr. 76/1997 tritt mit Ausnahme des § 42 Abs. 1 mit Ablauf des 31. Dezember 2005 außer Kraft.
-(3) (Verfassungsbestimmung) § 42 Abs. 1 des Asylgesetzes 1997 tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
+(3) (Anm.: Durch Art. 2 § 2 Abs. 1 Z 31, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
 
 ## § 74
