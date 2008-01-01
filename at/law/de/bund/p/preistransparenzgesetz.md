@@ -13,13 +13,13 @@ language_status: "official"
 # Preistransparenzgesetz
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12160909","since":"1995-01-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40096642","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
-(Anm.: zu BGBl. Nr. 761/1992)
+**(Anm.: zu BGBl. Nr. 761/1992)**
 (1) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in Artikel II dieses Bundesgesetzes enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
-(2) Dieser Artikel tritt gleichzeitig mit dem Vertrag über den Beitritt Österreichs zur Europäischen Union in Kraft.
+(2) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 56, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
