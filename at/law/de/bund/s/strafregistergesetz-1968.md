@@ -20,7 +20,7 @@ language_status: "official"
 (2) Die Führung des Strafregisters obliegt der Bundespolizeidirektion Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12027814","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 2","id":"NOR40095518","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Gegenstand der Aufnahme in das Strafregister**
 § 2. (1) In das Strafregister sind aufzunehmen:
@@ -47,7 +47,7 @@ language_status: "official"
 - a) alle vor dem 27. April 1945 erfolgten Verurteilungen durch inländische oder ausländische Strafgerichte, sofern sie nicht auf Todesstrafe oder lebenslange Freiheitsstrafe lauten;
 - b) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Strafgerichte zu nicht mehr als fünf Jahren Freiheitsstrafe;
 - c) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Militärgerichte.
-(3) Als Verurteilung im Sinne dieses Bundesgesetzes ist jedes Erkenntnis anzusehen, mit dem wegen einer nach österreichischem Recht von den Gerichten nach der Strafprozeßordnung 1960 abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht.
+(3) Als Verurteilung im Sinne dieses Bundesgesetzes ist jedes Erkenntnis anzusehen, mit dem wegen einer nach österreichischem Recht von den Gerichten nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631 abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12027815","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
