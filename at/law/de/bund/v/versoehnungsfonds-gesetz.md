@@ -170,11 +170,6 @@ language_status: "official"
 
 § 16. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR40010382","since":"2000-11-27"} -->
-
-§ 17. (Verfassungsbestimmung) Dieses Bundesgesetz tritt in Kraft, sobald sichergestellt ist, dass die in § 6 erwähnten Mittel in vollem Umfang zur Verfügung stehen und die Abkommen mit den Staaten, in denen Partnerorganisationen gemäß § 7 Abs. 4 eingerichtet sind, sowie mit den Vereinigten Staaten unterzeichnet sind. Die Bundesregierung gibt den Tag des Inkrafttretens dieses Bundesgesetzes im Bundesgesetzblatt I bekannt.
-
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40010383","since":"2000-11-27"} -->
 
