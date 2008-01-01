@@ -13,58 +13,139 @@ language_status: "official"
 # Ausbildungs- und Berufsprüfungs-Anrechnungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12034217","since":"1988-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40094928","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 1. Die Notariats-, die Rechtsanwalts- und die Richteramtsprüfung sind nach Maßgabe der folgenden Bestimmungen wechselseitig anrechenbar.
+**1. Abschnitt**
+**Anrechenbarkeit von Ausbildungen**
+§ 1. Die Prüfung der Gleichwertigkeit eines von einem Staatsangehörigen der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft an einer Universität zurückgelegten und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenen Studiums eines anderen als des österreichischen Rechts sowie einer allfälligen, der Vorbereitung auf einen Rechtsberuf dienlichen praktischen Ausbildung mit einem Studium des österreichischen Rechts nach § 3 RAO, § 6a NO und § 2a RStDG hat nach Maßgabe der folgenden Bestimmungen zu erfolgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12034218","since":"1988-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40094929","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 2. (1) Wer eine der im § 1 genannten Berufsprüfungen nach den im Zeitpunkt der Ablegung geltenden Bestimmungen bestanden hat und eine andere dieser Prüfungen ablegen will, kann im Antrag auf Zulassung zu dieser Prüfung verlangen, daß die bereits bestandene Berufsprüfung angerechnet werde. In diesem Fall ist nur noch eine mündliche Ergänzungsprüfung über die im § 4 angeführten Gegenstände abzulegen.
-(2) Hat der Prüfungswerber die andere Berufsprüfung oder Teilprüfungen derselben nicht bestanden und kann er sie auch nicht mehr wiederholen, so ist ein Antrag gemäß Abs. 1 unzulässig.
+§ 2. Eine Prüfung der Gleichwertigkeit nach § 1 erfolgt nur auf Antrag. Dem Antrag sind vom Bewerber das rechtswissenschaftliche Universitätsdiplom, Prüfungszeugnisse, sämtliche sonstigen Befähigungsnachweise und Nachweise über eine berufsbezogene praktische Ausbildung sowie der Beleg über die Einzahlung der Antragsgebühr anzuschließen. Soweit erforderlich hat der Bewerber Auskünfte über den Inhalt der praktischen Ausbildung und sonstige für die Antragstellung maßgebliche Umstände zu erteilen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12034219","since":"1988-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40094930","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 3. (1) Für die Zulassung zu einer Ergänzungsprüfung gemäß § 2 gelten sinngemäß die Bestimmungen über die Zulassung zu der betreffenden Berufsprüfung beziehungsweise gegebenenfalls zu deren erster Teilprüfung, ausgenommen jene über das Ausmaß der praktischen Verwendung sowie über die Teilnahme an Ausbildungsveranstaltungen.
+§ 3. (1) Darüber, ob und inwieweit eine Gleichwertigkeit der vom Bewerber aufgrund der von ihm bereits absolvierten Ausbildung und ihrer Inhalte erworbenen Kenntnisse und Fähigkeiten mit jenen Kenntnissen und Fähigkeiten besteht, die durch den Abschluss eines Studiums des österreichischen Rechts nach § 3 RAO, § 6a NO und § 2a RStDG bescheinigt sind, hat der Präses der Ausbildungsprüfungskommission (§ 5 Abs. 2) mit Bescheid zu entscheiden.
+(2) Auf das Verfahren sind die Vorschriften des AußStrG mit den nachstehend angeführten Besonderheiten anzuwenden.
+(3) Die Prüfung der erworbenen Kenntnisse und Fähigkeiten hat sich auf das abgeschlossene rechtswissenschaftliche Studium sowie auf allfällige weitere Befähigungsnachweise und Nachweise über eine für die Ausübung eines Rechtsberufs dienliche praktische Ausbildung zu beziehen. Soweit erforderlich kann der Präses der Ausbildungsprüfungskommission vor seiner Entscheidung ein Gutachten eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren einholen. Die Gebühren (§ 8) hat der Bewerber vorweg zu entrichten.
+(4) Soweit nicht die volle Gleichwertigkeit festzustellen ist, ist gleichzeitig auszusprechen, über welche Wissensgebiete oder Teile von Wissensgebieten eine ergänzende, positiv beurteilte Prüfung abzulegen ist, um die Gleichwertigkeit herzustellen (Ergänzungsprüfung).
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40094931","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 4. (1) Gegen die Entscheidung des Präses der Ausbildungsprüfungskommission steht dem Bewerber das Recht zu, binnen zwei Wochen Berufung an die Oberste Berufungs- und Disziplinarkommission (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu erheben. Die Oberste Berufungs- und Disziplinarkommission hat durch Erkenntnis in der Sache selbst zu entscheiden oder die angefochtene Entscheidung aufzuheben und die Sache zur neuerlichen Entscheidung an den Präses der Ausbildungsprüfungskommission zurückzuverweisen. Die Entscheidungen der Obersten Berufungs- und Disziplinarkommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
+(2) Die Oberste Berufungs- und Disziplinarkommission entscheidet in Senaten, die aus drei Mitgliedern aus dem Kreis der Richter (§ 59 DSt) bestehen. Die Mitglieder der Obersten Berufungs- und Disziplinarkommission sind in Ausübung ihres Amts an keine Weisungen gebunden.
+(3) Umstände, die geeignet sind, die Unbefangenheit von Mitgliedern der Obersten Berufungs- und Disziplinarkommission dem Bewerber gegenüber in Zweifel zu ziehen, haben diese und der Bewerber unverzüglich dem Präsidenten der Obersten Berufungs- und Disziplinarkommission anzuzeigen. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Präsident. Ist der Präsident selbst betroffen, entscheidet das an Lebensjahren älteste nicht betroffene richterliche Mitglied der Obersten Berufungs- und Disziplinarkommission.
+(4) Die Kanzleigeschäfte der Obersten Berufungs- und Disziplinarkommission werden vom Oberlandesgericht Wien geführt. Die hiefür beigezogenen Kanzleibediensteten und Schriftführer sind in dieser Eigenschaft an die Weisungen des Präsidenten der Obersten Berufungs- und Disziplinarkommission gebunden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40094932","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 5. (1) Die für die festgelegten Wissensgebiete erforderliche Ergänzungsprüfung ist vor einem Senat der Ausbildungsprüfungskommission abzulegen. Der Antrag auf Durchführung der Ergänzungsprüfung kann nicht vor Rechtskraft der Entscheidung nach § 3 Abs. 4 gestellt werden. Ihm ist der Beleg über die Einzahlung der Prüfungsgebühr anzuschließen.
+(2) Die Ausbildungsprüfungskommissionen bestehen bei den Oberlandesgerichten. Ihr gehören der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses zu bestimmende Anzahl von Richtern sowie von Universitätsprofessoren mit einer Lehrbefugnis an einer österreichischen Universität (Fakultät) für ein Fach aus einem der in § 3 Abs. 2 RAO, § 6a Abs. 2 NO beziehungsweise § 2a Abs. 2 RStDG genannten rechtswissenschaftlichen Wissensgebiete an.
+(3) Die Prüfungskommissäre aus dem Kreis der Richter werden vom Präsidenten des Oberlandesgerichts für jeweils fünf Jahre bestellt. Die Prüfungskommissäre aus dem Kreis der Universitätsprofessoren werden auf Vorschlag der für die Erlassung der curricula zuständigen Kollegialorgane jener Universitäten nach dem Universitätsgesetz 2002, die ein Studium des österreichischen Rechts (§ 3 RAO, § 6a NO und § 2a RStDG) eingerichtet haben, von der Rektorenkonferenz für jedes der vier Oberlandesgerichte für den gleichen Zeitraum bestellt, wobei jeweils zumindest ein Prüfungskommissär dem Bereich des Zivilrechts, ein Prüfungskommissär dem Bereich des Strafrechts und ein Prüfungskommissär dem Bereich des öffentlichen Rechts zuzuordnen sein muss.
+(4) Die Zuständigkeit der Ausbildungsprüfungskommission richtet sich nach dem Staat, über dessen Recht der Bewerber sein Universitätsdiplom erworben hat. Danach sind zuständig:
+- 1. die Ausbildungsprüfungskommission beim Oberlandesgericht Graz für die Griechische Republik, die Italienische Republik, die Republik Malta, die Portugiesische Republik, die Republik Slowenien, das Königreich Spanien und die Republik Zypern;
+- 2. die Ausbildungsprüfungskommission beim Oberlandesgericht Innsbruck für das Königreich Belgien, die Französische Republik, das Großherzogtum Luxemburg, das Königreich der Niederlande, das Fürstentum Liechtenstein und die Schweizerische Eidgenossenschaft;
+- 3. die Ausbildungsprüfungskommission beim Oberlandesgericht Linz für die Republik Bulgarien, die Republik Estland, die Republik Lettland, die Republik Litauen, Rumänien, die Slowakische Republik und die Tschechische Republik;
+- 4. die Ausbildungsprüfungskommission beim Oberlandesgericht Wien für das Königreich Dänemark, die Bundesrepublik Deutschland, die Republik Finnland, Irland, die Republik Island, das Königreich Norwegen, die Republik Polen, das Königreich Schweden, die Republik Ungarn, das Vereinigte Königreich Großbritannien und Nordirland sowie für alle sonstigen, nicht in den Z 1 bis 4 genannten Staaten.
+(5) Die Kanzleigeschäfte der Ausbildungsprüfungskommissionen werden von den Oberlandesgerichten geführt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40094933","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 6. (1) Der Präses der Ausbildungsprüfungskommission bestimmt für jede Ergänzungsprüfung die Prüfungskommissäre (Prüfungssenat) und verständigt diese sowie den Prüfungswerber mindestens vier Wochen vor Beginn der Ergänzungsprüfung vom Prüfungstermin unter gleichzeitiger Bekanntgabe der Prüfungskommissäre und des Prüfungswerbers. Bei der Bestimmung der Prüfungskommissäre hat der Präses auf eine möglichst gleichmäßige Heranziehung und Belastung zu achten.
+(2) Umstände, die geeignet sind, die Unbefangenheit von Mitgliedern des Prüfungssenats dem Prüfungswerber gegenüber in Zweifel zu ziehen, sowie eine Verhinderung aus anderen Gründen haben diese und der Prüfungswerber unverzüglich dem Präses anzuzeigen, der darüber entscheidet. Der Präses hat in begründeten Fällen einen anderen Prüfungskommissär zu bestimmen. Ist der Präses selbst betroffen, so hat diese Entscheidung sein Stellvertreter zu treffen.
+(3) Der Prüfungssenat besteht aus vier Mitgliedern, davon drei aus dem Kreis der Universitätsprofessoren und einem aus dem Kreis der Richter. Den Vorsitz führt der Prüfungskommissär aus dem Kreis der Richter.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40094934","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 7. (1) Der Vorsitzende hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Ein schriftlicher Prüfungsteil ist nur auf Antrag des Bewerbers vorzusehen. Im Übrigen ist die Ergänzungsprüfung als mündliche Gesamtprüfung vor dem Prüfungssenat abzulegen. Aus Gründen der Zweckmäßigkeit kann der Vorsitzende im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats anordnen, dass die Ergänzungsprüfung über einzelne Wissensgebiete von einem Mitglied des Prüfungssenats als Einzelprüfer abgenommen wird.
+(2) Die Mitglieder des Prüfungssenats haben in geheimer Beratung ihre Beurteilung über das Ergebnis der Ergänzungsprüfung abzugeben. Der Prüfungssenat entscheidet mit Stimmenmehrheit darüber, ob die Prüfung als „bestanden“ oder „nicht bestanden“ zu qualifizieren ist. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Das Ergebnis der Prüfung ist dem Geprüften umgehend bekannt zu geben. Dem Geprüften ist ein Zeugnis über das Ergebnis der Ergänzungsprüfung auszufolgen.
+(3) Hat der Prüfungswerber die Prüfung nicht bestanden, so hat der Prüfungssenat einen Zeitraum von wenigstens zwei und höchstens sechs Monaten zu bestimmen, vor dessen Ablauf der Prüfungswerber nicht erneut die Zulassung zur Ergänzungsprüfung beantragen kann.
+(4) Die Ergänzungsprüfung darf zweimal wiederholt werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40094935","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 8. (1) Die Mitglieder der Ausbildungsprüfungskommission und der Obersten Berufungs- und Disziplinarkommission erhalten für ihre Tätigkeiten Vergütungen. Soweit die Ergänzungsprüfung auch einen schriftlichen Prüfungsteil umfasst, gilt dies auch für die insoweit beizuziehenden Aufsichtspersonen und die den Bewerbern beizustellenden Schreibkräfte.
+(2) Die Höhe der Gebühren (§ 2, § 3 Abs. 2, § 5 Abs. 1) und der Vergütungen im Sinn des Abs. 1 ist durch Verordnung der Bundesministerin für Justiz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bei der Festsetzung der Höhe der Vergütungen für die Mitglieder der Ausbildungsprüfungskommission, die Aufsichtspersonen und die Schreibkräfte ist auf Art und Umfang ihrer Tätigkeit, bei der Festsetzung der Antrags- und Prüfungsgebühren auf den mit dem Verfahren, der Gutachtenserstattung sowie der Vorbereitung und Durchführung der Prüfungen verbundenen Aufwand, insbesondere auch auf die Höhe der Vergütungen, Bedacht zu nehmen.
+(3) Die Bundesministerin für Justiz hat zur Abgeltung der Inflation durch Verordnung die Gebühren (§ 2, § 3 Abs. 2, § 5 Abs. 1) und Vergütungen im Sinn des Abs. 1 neu festzusetzen, sobald und soweit sich der von der Bundesanstalt Statistik Austria verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index gegenüber der der ersten Festsetzung oder der letztmaligen Neufestsetzung zugrunde gelegten Indexzahl um mehr als 10vH geändert hat. Die neu berechneten Gebühren und Vergütungen sind auf volle Eurobeträge auf- oder abzurunden, wobei Beträge bis einschließlich 50 Cent abgerundet und Beträge über 50 Cent aufgerundet werden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Austria folgenden übernächsten Monatsersten.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40094936","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+**2. Abschnitt**
+**Wechselseitige Anrechenbarkeit der Berufsprüfungen der Rechtsberufe**
+§ 9. Die Notariats-, die Rechtsanwalts- und die Richteramtsprüfung sind nach Maßgabe der folgenden Bestimmungen wechselseitig anrechenbar.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40094937","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 10. (1) Wer eine der im § 9 genannten Berufsprüfungen nach den im Zeitpunkt der Ablegung geltenden Bestimmungen bestanden hat und eine andere dieser Prüfungen ablegen will, kann im Antrag auf Zulassung zu dieser Prüfung verlangen, daß die bereits bestandene Berufsprüfung angerechnet werde. In diesem Fall ist nur noch eine mündliche Ergänzungsprüfung über die im § 12 angeführten Gegenstände abzulegen.
+(2) Hat der Prüfungswerber die andere Berufsprüfung oder Teilprüfungen derselben nicht bestanden und kann er sie auch nicht mehr wiederholen, so ist ein Antrag gemäß Abs. 1 unzulässig.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40094938","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 11. (1) Für die Zulassung zu einer Ergänzungsprüfung gemäß § 10 gelten sinngemäß die Bestimmungen über die Zulassung zu der betreffenden Berufsprüfung beziehungsweise gegebenenfalls zu deren erster Teilprüfung, ausgenommen jene über das Ausmaß der praktischen Verwendung sowie über die Teilnahme an Ausbildungsveranstaltungen.
 (2) Für die Zulassung zur Ergänzungsprüfung ist nicht erforderlich, daß der Prüfungswerber Notariatskandidat, Rechtsanwaltsanwärter oder Richteramtsanwärter ist. In diesem Fall richtet sich die örtliche Zuständigkeit zur Entscheidung über die Zulassung zur Ergänzungsprüfung nach dem Wohnsitz des Prüfungswerbers.
 (3) Dem Antrag auf Zulassung zur Ergänzungsprüfung sind das Zeugnis über die bestandene andere Berufsprüfung, der Staatsbürgerschaftsnachweis sowie der Beleg über die Einzahlung der Prüfungsgebühr beizuschließen.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12036527","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+## § 12
+<!-- {"label":"§ 12","id":"NOR40094939","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 4. Gegenstand der Ergänzungsprüfung sind für einen Prüfungswerber,
+§ 12. Gegenstand der Ergänzungsprüfung sind für einen Prüfungswerber,
 - 1. der die Notariatsprüfung bestanden hat und die Rechtsanwaltsprüfung ablegen will:
-Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht (§ 20 Z 8 RAPG);
+  - a) Vertretung vor österreichischen Gerichten im Zivilprozess (§ 20 Z 2 RAPG);
+  - b) Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Strafrechts sowie Verteidigung und Vertretung vor österreichischen Strafgerichten (§ 20 Z 3 RAPG);
+  - c) Vertretung im Anwendungsbereich des österreichischen Strafvollzugsgesetzes (§ 20 Z 4 RAPG);
+  - d) Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Immaterialgüterrechts sowie Vertretung im Verfahren über den gewerblichen Rechtsschutz (§ 20 Z 5 RAPG);
+  - e) Vertretung im österreichischen Insolvenzverfahren (§ 20 Z 6 RAPG);
+  - f) Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht (§ 20 Z 10 RAPG);
 - 2. der die Rechtsanwaltsprüfung bestanden hat und die Notariatsprüfung ablegen will:
-notarielles Beurkundungsrecht; Berufs- und Standesrecht der Notare sowie Grundzüge des Tarifrechts; Vorschriften über die Amtsführung der Notare sowie Tarifrecht (§ 20 Abs. 1 Z 3 und 6 sowie Abs. 2 Z 6 NPG);
+  - a) Falllösung im Rahmen der Tätigkeit des Notars als Gerichtskommissär (§ 20 Abs. 1 Z 1 NPG);
+  - b) Falllösung im Bereich des notariellen Beurkundungsrechts (§ 20 Abs. 1 Z 3 NPG);
+  - c) Berufs- und Standesrecht der Notare (§ 20 Abs. 1 Z 6 NPG);
+  - d) Vorschriften über die Amtsführung der Notare sowie Tarifrecht (§ 20 Abs. 2 Z 7 NPG);
 - 3. der die Notariats- oder die Rechtsanwaltsprüfung bestanden hat und die Richteramtsprüfung ablegen will:
-die Verfassung und die innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz; das Dienstrecht der Richter unter Berücksichtigung der Grundzüge des Dienstrechts der anderen Bundesbediensteten; Verfahrensleitung und Verhandlungsführung durch den Richter sowie Gestaltung richterlicher Entscheidungen (§ 16 Abs. 4 Z 5, 7 und 8 RDG).
-- 4. der die Richteramtsprüfung bestanden hat und
-  - a) die Notariatsprüfung ablegen will:
-notarielles Beurkundungsrecht; Berufs- und Standesrecht der Notare sowie Grundzüge des Tarifrechts; Abgabenrecht unter besonderer Berücksichtigung der Gebühren- und Verkehrssteuern, einschließlich Finanzstrafrecht und Verfahrensrecht;
-Vorschriften über die Amtsführung der Notare sowie Tarifrecht;
-Pflichten des Notars als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung (§ 20 Abs. 1 Z 3 und 6 sowie Abs. 2 Z 4, 6 und 7 NPG);
-  - b) die Rechtsanwaltsprüfung ablegen will:
-Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht;
-Abgabenrecht einschließlich Finanzstrafrecht und Verfahrensrecht; Pflichten des Rechtsanwalts als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung (§ 20 Z 6 und 8 RAPG).
+  - a) Verfassung und innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz (§ 16 Abs. 4 Z 5 RStDG);
+  - b) Dienstrecht der Richter und Staatsanwälte unter Berücksichtigung der Grundzüge des Dienstrechts der anderen Bundesbediensteten (§ 16 Abs. 4 Z 7 RStDG);
+  - c) Verfahrensleitung und Verhandlungsführung durch den Richter einschließlich der Gestaltung richterlicher Entscheidungen und Verfügungen, die Besorgung der Aufgaben der Staatsanwaltschaft, die Zusammenarbeit und Koordination zwischen Justiz- und Exekutivorganen sowie Opferschutzeinrichtungen und Interventionsstellen sowie die Gewaltprävention und das Gewaltschutzrecht (§ 16 Abs. 4 Z 8 RStDG);
+  - d) für einen Prüfungswerber, der die Notariatsprüfung bestanden hat, zusätzlich Strafverfahrensrecht im Bereich des schöffen- und geschworenengerichtlichen Verfahrens und Strafvollzugsrecht.
+- 4. der die Richteramtsprüfung bestanden hat und die Notariatsprüfung ablegen will:
+  - a) Falllösung im Bereich des notariellen Beurkundungsrechts (§ 20 Abs. 1 Z 3 NPG);
+  - b) Berufs- und Standesrecht der Notare (§ 20 Abs. 1 Z 6 NPG);
+  - c) Falllösung im Rahmen der Rechtsberatung und Vertretung vor österreichischen Verwaltungsbehörden einschließlich der Vertretung vor den österreichischen Gerichten des öffentlichen Rechts (§ 20 Abs. 2 Z 4 NPG);
+  - d) Falllösung und Vertretung im österreichischen Abgabenrecht einschließlich des Finanzstrafverfahrens (§ 20 Abs. 2 Z 5 NPG);
+  - e) Maßnahmen zur Verhinderung von Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) im Notariat (§ 20 Abs. 2 Z 6 NPG);
+  - f) Vorschriften über die Amtsführung der Notare sowie Tarifrecht (§ 20 Abs. 2 Z 7 NPG);
+  - g) Pflichten des Notars als Unternehmer und Dienstgeber (§ 20 Abs. 2 Z 8 NPG);
+- 5. der die Richteramtsprüfung bestanden hat und die Rechtsanwaltsprüfung ablegen will:
+  - a) Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen öffentlichen Rechts sowie Vertretung im Verwaltungsverfahren einschließlich der Vertretung vor den österreichischen Gerichten des öffentlichen Rechts und internationalen Gerichtshöfen (§ 20 Z 7 RAPG);
+  - b) Falllösung und Vertretung im österreichischen Abgabenrecht einschließlich des Finanzstrafverfahrens (§ 20 Z 8 RAPG);
+  - c) Vertragsgestaltung und Urkundenverfassung (§ 20 Z 9 RAPG);
+  - d) Berufs- und Standesrecht der Rechtsanwälte, Pflichten als Unternehmer und Dienstgeber Maßnahmen zur Verhinderung von Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) sowie Kostenrecht (§ 20 Z 10 RAPG).
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12034221","since":"1988-01-01"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR40094940","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 5. (1) Will ein Ordentlicher Universitätsprofessor, ein Außerordentlicher Universitätsprofessor oder ein Universitätsdozent einer inländischen Universität (Fakultät) mit einer Lehrbefugnis für ein Fach, das einem der im § 20 NPG, § 20 RAPG oder § 16 Abs. 4 RDG angeführten Gegenstände im wesentlichen entspricht, die Notariats-, die Rechtsanwalts- oder die Richteramtsprüfung ablegen, so ist er auf seinen Antrag von der Ablegung der schriftlichen und der mündlichen Prüfung über diejenigen Gegenstände, für die er die Lehrbefugnis hat, zu befreien.
-(2) Im übrigen sind die Bestimmungen für die jeweilige Berufsprüfung mit der Maßgabe anzuwenden, daß anstelle von Teilprüfungen nur eine einheitliche Prüfung abzuhalten ist und § 3 Abs. 1 letzter Satzteil sowie Abs. 2 und § 6 Abs. 2 dieses Bundesgesetzes sinngemäß gelten. Dem Antrag auf Zulassung zur Prüfung ist auch der Nachweis über die Lehrbefugnis beizuschließen.
+§ 13. (1) Will eine Person, die an einer Universität (Fakultät) über eine Lehrbefugnis für ein Wissensgebiet verfügt, das einem der im § 16 Abs. 4 RDG angeführten Gegenstände im Wesentlichen entspricht, die Richteramtsprüfung ablegen, so ist er auf Antrag von der Ablegung der mündlichen Prüfung über diejenigen Gegenstände, für die er die Lehrbefugnis hat, zu befreien. Ebenso ist eine solche Person, die über eine Lehrbefugnis für Strafrecht und Strafprozessrecht verfügt, auf Antrag bei der Rechtsanwaltsprüfung von den Prüfungsfächern des § 20 Z 3 und 4 RAPG zu befreien.
+(2) Im Übrigen sind für eine in Abs. 1 genannte Person, die die Notariats-, die Rechtsanwalts- oder die Richteramtsprüfung ablegen will, die Bestimmungen für die jeweilige Berufsprüfung mit der Maßgabe anzuwenden, dass an Stelle von Teilprüfungen eine einheitliche Prüfung abzuhalten ist und § 11 Abs. 1 letzter Satzteil und Abs. 2 sowie § 14 Abs. 2 sinngemäß gelten. Dem Antrag auf Zulassung zur Prüfung ist der Nachweis über die Lehrbefugnis anzuschließen.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR12034222","since":"1988-01-01"} -->
+## § 14
+<!-- {"label":"§ 14","id":"NOR40094941","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 6. (1) Die Ergänzungsprüfung ist vor dem für die betreffende Berufsprüfung zuständigen Prüfungssenat abzulegen. Der § 3 Abs. 2 gilt sinngemäß.
+§ 14. (1) Die Ergänzungsprüfung ist vor dem für die betreffende Berufsprüfung zuständigen Prüfungssenat abzulegen. Der § 11 Abs. 2 gilt sinngemäß.
 (2) Die Ergänzungsprüfung darf nur einmal wiederholt werden. Im übrigen sind auf sie die für die betreffende Berufsprüfung geltenden Bestimmungen mit Ausnahme solcher über die Ablegung in Teilprüfungen sinngemäß anzuwenden. Dies gilt insbesondere auch hinsichtlich der Vergütungen und Gebühren für die Prüfung.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR12034223","since":"1988-01-01"} -->
+## § 15
+<!-- {"label":"§ 15","id":"NOR40094942","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 7. Wurde die Ergänzungsprüfung bestanden, so gilt auch die betreffende Berufsprüfung als bestanden.
+§ 15. Wurde die Ergänzungsprüfung bestanden, so gilt auch die betreffende Berufsprüfung als bestanden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12034225","since":"1988-01-01"} -->
