@@ -1690,7 +1690,7 @@ Notariatsarchive.
 ## § 152a
 <!-- {"label":"§ 152a","id":"NOR40094864","since":"2008-01-01"} -->
 
-§ 152a. Die nach diesem Hauptstück verwahrten Beurkundungsregister und Vermerkblätter können nach Ablauf von 40 Jahren, Anerkennungserklärungen und Protestvermerke nach Ablauf von zehn Jahren ab ihrer Errichtung ausgeschieden werden.
+§ 152a. Die nach diesem Hauptstück verwahrten Urkunden nach § 110 Abs. 3, die nach dem 31.12.1999 errichtet wurden, sowie Beurkundungsregister, Vermerkblätter, Anerkennungserklärungen und Protestvermerke können nach Ablauf von zehn Jahren ab ihrer Errichtung vernichtet werden.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40015832","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
