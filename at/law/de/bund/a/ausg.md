@@ -139,19 +139,19 @@ Ausschreibung
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40093904","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-**Abschnitt IV**
-**Arten und Zusammensetzung der Begutachtungskommissionen**
-**Gemeinsame Bestimmungen**
+Abschnitt IV
+Arten und Zusammensetzung der Begutachtungskommissionen
+Gemeinsame Bestimmungen
 § 7. (1) Bei den für die Ausschreibung zuständigen Stellen (§ 5 Abs. 1 und Abs. 1a) sind Begutachtungskommissionen, und zwar
 - 1. für Ausschreibungen gemäß den §§ 2 und 3 Begutachtungskommissionen im Einzelfall und
 - 2. für Ausschreibungen gemäß § 4 ständige Begutachtungskommissionen,
 einzurichten.
-(2) Die Begutachtungskommissionen haben aus vier Mitgliedern zu bestehen. Zwei Mitglieder sind vom Leiter der zuständigen Zentralstelle zu bestellen, je eines ist von der in Betracht kommenden Gewerkschaft des öffentlichen Dienstes und eines vom zuständigen Zentralausschuß zu entsenden.
+(2) Die Begutachtungskommissionen haben aus vier Mitgliedern zu bestehen. Die Leiterin/der Leiter der zuständigen Zentralstelle hat ein weibliches und ein männliches Mitglied zu bestellen. Die Gewerkschaft Öffentlicher Dienst und der zuständige Zentralausschuss haben je ein Mitglied zu entsenden.
 (2a) Wird eine Funktion oder eine Arbeitsplatz in einer Dienststelle mit mehreren Dienststellenausschüssen ausgeschrieben und ist die Bewerbung von Personen unterschiedlicher Besoldungsgruppen zulässig, so ist von mehreren zuständigen Zentralausschüssen jener Zentralausschuss zur Entsendung eines Mitgliedes nach Abs. 2 berufen, zu dessen Vertretungsbereich der Dienststellenausschuss gehört, der am Tag der Ausschreibung der letzten Wahl die größte Zahl der wahlberechtigten Bediensteten aufgewiesen hat.
 (3) Jeder Bundesbedienstete hat einer Bestellung zum Mitglied einer Begutachtungskommission Folge zu leisten.
 (4) Der Leiter der zuständigen Zentralstelle hat eines der von ihm bestellten Mitglieder mit dem Vorsitz der Begutachtungskommission zu betrauen.
 (5) Bedienstete, die außer Dienst gestellt wurden, und Bedienstete, gegen die ein Disziplinarverfahren eingeleitet wurde, dürfen einer Begutachtungskommission nicht angehören.
-(6) (Verfassungsbestimmung) Die Mitglieder der Begutachtungskommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
+(6) Die Mitglieder der Begutachtungskommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40089058","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -287,10 +287,10 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 <!-- {"label":"§ 18","id":"NOR40093905","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Weiterbestellungskommission**
-§ 18. (1) Auf die Zusammensetzung der Weiterbestellungskommission ist § 7 Abs. 2 bis 5 anzuwenden.
+§18. (1) Auf die Zusammensetzung der Weiterbestellungskommission ist §7 Abs.2 bis 5 anzuwenden.
 (2) Die Mitglieder der Weiterbestellungskommission sind unter Bedachtnahme auf ihre Fähigkeit zur Beurteilung der Bewährung des Antragstellers in der Funktion sowie seiner Eignung zu deren weiteren Ausübung und insbesondere hinsichtlich der fachlichen Qualifikation, der Fähigkeit zur Menschenführung und der organisatorischen Fähigkeiten auszuwählen. Sie müssen nicht dem Personalstand des Ressorts des zu beurteilenden Funktionsträgers angehören.
-(3) (Verfassungsbestimmung) Die Mitglieder der Weiterbestellungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-(4) Auf die Tätigkeit der Weiterbestellungskommission und die Rechtsstellung des Antragstellers sind die §§ 9 bis 15 mit folgenden Abweichungen anzuwenden:
+(3) Die Mitglieder der Weiterbestellungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
+(4) Auf die Tätigkeit der Weiterbestellungskommission und die Rechtsstellung des Antragstellers sind die §§9 bis 15 mit folgenden Abweichungen anzuwenden:
 - 1. Gegenstand des Verfahrens ist der vom Inhaber der Funktion gestellte Antrag.
 - 2. Die Weiterbestellungskommission hat ihr Gutachten innerhalb von zehn Wochen ab der Antragstellung zu erstatten.
 
@@ -457,7 +457,7 @@ entspricht.
 <!-- {"label":"§ 34","id":"NOR40093906","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Mitgliedschaft zur Aufnahmekommission**
-§ 34. (1) (Verfassungsbestimmung) Die Mitglieder der Aufnahmekommission sind in Ausübung dieses Amtes selbständig und unabhängig.
+§34. (1) Die Mitglieder der Aufnahmekommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 (2) Die Mitgliedschaft zur Aufnahmekommission ruht
 - 1. ab der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß und
 - 2. während der Zeit
@@ -471,7 +471,7 @@ entspricht.
 - 3. mit der Versetzung ins Ausland,
 - 4. mit dem Wechsel der Dienstbehörde,
 - 5. mit dem Ausscheiden des Mitgliedes aus dem Dienststand oder aus dem Personalstand des Ressorts,
-- 6. sobald die Wählergruppe, die das betreffende Mitglied entsendet hat, nicht mehr zu den zwei stimmenstärksten Wählergruppen nach § 30 Abs. 3 oder 5 zählt.
+- 6. sobald die Wählergruppe, die das betreffende Mitglied entsendet hat, nicht mehr zu den zwei stimmenstärksten Wählergruppen nach §30 Abs.3 oder 5 zählt.
 (4) Die Wählergruppe kann ein von ihr bestelltes Mitglied der Aufnahmekommission jederzeit abberufen und ersetzen.
 (5) Bei Bedarf ist die Aufnahmekommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
@@ -1036,7 +1036,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 <!-- {"label":"§ 90","id":"NOR40093907","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Inkrafttreten**
-§ 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
+§ 90. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Ferner treten in Kraft:
 - 1. die übrigen Bestimmungen des Ausschreibungsgesetzes 1989 in seiner Stammfassung mit 1. Jänner 1990,
 - 2. die Aufhebung des § 3 Z 5 lit. g durch das Bundesgesetz BGBl. Nr. 344/1991 mit 1. April 1991,

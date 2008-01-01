@@ -18,7 +18,7 @@ language_status: "official"
 §1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40072854","since":"2006-09-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40094028","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
@@ -55,7 +55,7 @@ des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - q) bei teilbeschäftigten Landesvertragslehrern bei der Anwendung der lit.o und p das Gehalt bzw. Entgelt zu Grunde zu legen ist, welches bei Vollbeschäftigung gebühren würde.
 (3) Bei der Besetzung von Leiterstellen ist das in den §§26 und 26a des Landeslehrer-Dienstrechtsgesetzes1984 vorgesehene Auswahl- und Besetzungsverfahren auf Landesvertragslehrer mit der Maßgabe anzuwenden, dass Bewerbungen von Landesvertragslehrern, die die Ernennungserfordernisse für die betreffende Stelle erfüllen, zulässig sind. An die Stelle des Reihungskriteriums “Leistungsfeststellung” tritt für Landesvertragslehrer die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
 (4) Auf den Schutz der Sicherheit, des Lebens und der Gesundheit der Landesvertragslehrer ist der 10. Abschnitt des Landeslehrer-Dienstrechtsgesetzes1984 mit Ausnahme von §113d Abs.5 und §113e Abs.6 anzuwenden.
-(5) (Verfassungsbestimmung) Hinsichtlich der Weisungsfreiheit der Sicherheitsvertrauenspersonen bei der Ausübung ihrer Aufgaben ist §113d Abs.5 und hinsichtlich der Weisungsfreiheit der Sicherheitsfachkräfte bei der Anwendung ihrer Fachkunde ist §113e Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden.
+(5) Hinsichtlich der Weisungsfreiheit der Sicherheitsvertrauenspersonen bei der Ausübung ihrer Aufgaben ist §113d Abs.5 und hinsichtlich der Weisungsfreiheit der Sicherheitsfachkräfte bei der Anwendung ihrer Fachkunde ist §113e Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40018215","since":"2001-09-01","amended_by":"BGBl. I Nr. 47/2001"} -->
@@ -88,22 +88,22 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40072856","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40094029","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§6. (1) Dieses Bundesgesetz tritt am 1.September 1966 in Kraft.
-(2) Der Titel sowie §1, §2 Abs.2 lit.d bis i und §4 in der Fassung des Bundesgesetzes BGBl. Nr.644/1994 treten mit 1.September 1994 in Kraft.
-(3) In der Fassung des Bundesgesetzes BGBl.I Nr.61/1997 treten in Kraft:
-- 1. §7 Abs.2 erster Satz mit 15.Februar 1997,
-- 2. §2 Abs.2 mit 1.September 1997.
-(4) §7 in der Fassung des Bundesgesetzes BGBl.I Nr.94/2000 tritt mit 1.April 2000 in Kraft.
-(5) §2 Abs.2 lit.k und §2a in der Fassung des Bundesgesetzes BGBl.I Nr.47/2001 treten mit 1.September 2001 in Kraft.
-(6) §2 Abs.1 lit.a und Abs.2 lit.a und f in der Fassung des Bundesgesetzes BGBl.I Nr.87/2002 tritt mit 1.September 2002 in Kraft.
-(7) §2 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.100/2002 tritt mit 1.Juli 2002 in Kraft.
-(8) §2 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.69/2004 tritt mit 1.September 2004 in Kraft.
-(9) (Verfassungsbestimmung) §2 Abs.5 in der Fassung des Bundesgesetzes BGBl.I Nr.69/2004 tritt mit 1.September 2004 in Kraft.
-(10) §2 Abs.2 lit.a und §2b in der Fassung des Bundesgesetzes BGBl.I Nr.176/2004 treten mit 1.September 2004 in Kraft.
-(11) §2 in der Fassung des Bundesgesetzes BGBl.I Nr.80/2005 tritt mit 1.September 2005 in Kraft.
-(12) §2 Abs.2 lit.h und n bis q sowie §2b in der Fassung des Bundesgesetzes BGBl.I Nr.165/2005 treten mit 1.September 2006 in Kraft.
+§ 6. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
+(2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
+(3) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. § 7 Abs. 2 erster Satz mit 15. Februar 1997,
+- 2. § 2 Abs. 2 mit 1. September 1997.
+(4) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
+(5) § 2 Abs. 2 lit. k und § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2001 treten mit 1. September 2001 in Kraft.
+(6) § 2 Abs. 1 lit. a und Abs. 2 lit. a und f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 tritt mit 1. September 2002 in Kraft.
+(7) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
+(8) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2004 tritt mit 1. September 2004 in Kraft.
+(9) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 8, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(10) § 2 Abs. 2 lit. a und § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. September 2004 in Kraft.
+(11) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. September 2005 in Kraft.
+(12) § 2 Abs. 2 lit. h und n bis q sowie § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. September 2006 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40035503","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
