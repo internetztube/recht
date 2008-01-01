@@ -294,10 +294,10 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 § 24. Die Wiederaufnahme eines Verleihungsverfahrens darf aus den im § 69 Abs. 1 Z 2 und 3 AVG, BGBl. Nr. 51/1991, genannten Gründen nur bewilligt oder verfügt werden, wenn der Betroffene hiedurch nicht staatenlos wird.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12066731","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 25","id":"NOR40093606","since":"2008-01-01"} -->
 
 **Dienstantritt als Universitäts(Hochschul)professor**
-§ 25. (1) (Verfassungsbestimmung) Ein Fremder, der nicht die Staatsangehörigkeit eines Landes besitzt, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern, erwirbt die Staatsbürgerschaft durch den Eintritt in ein öffentlich-rechtliches Dienstverhältnis als Universitäts(Hochschul)professor (§ 154 Z 1 lit. a und Z 2 lit. a des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333) an einer inländischen Universität, an der Akademie der bildenden Künste in Wien oder an einer inländischen Kunsthochschule.
+§ 25. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 3 Z 11, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8 erwerben durch die Erklärung, der Republik als getreue Staatsbürger angehören zu wollen, vom Dienstantritt des Universitäts-(Hochschul)Professors an die Staatsbürgerschaft
 - 1. sein Ehegatte, wenn die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist und dieser nicht infolge der Entziehung der Staatsbürgerschaft nach § 33 Fremder ist;
 - 2. seine Kinder, wenn im Falle einer Verleihung der Staatsbürgerschaft diese nach § 17 auf sie hätte erstreckt werden können.
@@ -559,11 +559,11 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 § 56. Alle natürlichen Personen, alle Behörden und Ämter und die für die wirtschaftlichen, administrativen und technischen Angelegenheiten verantwortlichen Leiter der Krankenanstalten sind verpflichtet, den Gemeinden (Gemeindeverbänden) die von diesen verlangten, für die Staatsbürgerschaftsevidenz erforderlichen Auskünfte, wenn notwendig an Hand von amtlichen Urkunden, vollständig und wahrheitsgetreu zu erteilen.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40076038","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 58c","id":"NOR40093604","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 58c. (1) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, sich als Staatsbürger vor dem 9. Mai 1945 in das Ausland begeben zu haben, weil er Verfolgungen durch Organe der NSDAP oder der Behörden des Dritten Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Eintretens für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche zu befürchten hatte.
 (2) Liegen die Voraussetzungen des Abs. 1 vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, daß der Einschreiter die Staatsbürgerschaft mit dem Tag des Einlangens der Anzeige bei der Behörde (§ 39) wiedererworben hat.
-(3) (Verfassungsbestimmung) Die Anzeige (Abs. 1) kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
+(3) Die Anzeige (Abs. 1) kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
 (4) Die Anzeige (Abs. 1), der Bescheid (Abs. 2) und im Verfahren beizubringende Unterlagen wie insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen sind von den Stempelgebühren befreit.
 
 ## § 61
@@ -604,12 +604,12 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (BGBl. Nr.703/1974, Art.I Z8)
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40076041","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 64a","id":"NOR40093605","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (2) Die §§ 4, 5, 10 Abs. 1 bis 5, 10a, 11, 11a, 12, 13, 15, 16, 17, 19, 20, 24, 28, 34, 36, 38, 41, 46 und 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/1998 treten mit 1. Jänner 1999 in Kraft.
-(3) (Verfassungsbestimmung) Die §§ 10 Abs. 6 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/1998 treten mit 1. Jänner 1999 in Kraft.
+(Anm.: Abs. 3 durch Art. 2 § 2 Abs. 2 Z 20, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (4) Verfahren auf Grund eines vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 37/2006 erlassenen Zusicherungsbescheides nach § 20 Abs. 1 sind nach den Bestimmungen dieses Bundesgesetzes in der vor der durch das Bundesgesetz BGBl. I Nr. 37/2006 geänderten Fassung zu Ende zu führen.
 (5) Für Staatsbürgerschaftswerber, die vor dem 1. Jänner 2006 die Integrationsvereinbarung nach § 50a FrG 1997 eingegangen sind und diese entsprechend § 50c Abs. 1 FrG 1997, in der am 31. Dezember 2005 geltenden Fassung erfüllt haben, gilt der Nachweis nach § 10a Abs. 1 Z 1 als erbracht.
 
@@ -626,11 +626,3 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
   - e) des §58c Abs.4 der Bundesminister für Finanzen;
   - f) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres;
 - 2. soweit die Vollziehung dem Land zukommt, die Landesregierung.
-
-## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160764","since":"1989-01-01"} -->
-
-Artikel III
-(zu § 1, BGBl. Nr. 311/1985)
-(1) § 1 des Staatsbürgerschaftsgesetzes 1985, BGBl. Nr. 311, ist aufgehoben.
-(2) Eine Unterteilung der Staatsbürgerschaft in eine Bundes- und eine Landesbürgerschaft unter Beibehaltung der in Art. 6 B-VG in der Fassung der Kundmachung BGBl. Nr. 1/1930 festgelegten Zielsetzungen bleibt einer besonderen bundesverfassungsrechtlichen Regelung vorbehalten.
