@@ -1474,9 +1474,13 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40050605","since":"2008-01-01"} -->
 
-**IV. Beschlagnahme und Öffnung von Briefen und anderen Sendungen**
-§ 146. (1) Befindet sich der Beschuldigte bereits wegen einer vorsätzlich begangenen, mit mehr als einjähriger Freiheitsstrafe bedrohten strafbaren Handlung in Haft oder ist wegen einer solchen ein Vorführungs- oder Haftbefehl gegen ihn erlassen, so kann der Untersuchungsrichter Telegramme, Briefe oder andere Sendungen, die der Beschuldigte abschickt oder die an ihn gerichtet werden, in Beschlag nehmen und von den Post- oder Telegraphenämtern und sonstigen Beförderungsanstalten deren Auslieferung verlangen. (BGBl. Nr. 423/1974, Art. I Z. 42)
-(2) Diese sind ferner verpflichtet, auf Verlangen des Staatsanwaltes solche Sendungen bis zum Eintreffen einer gerichtlichen Verfügung zurückzuhalten; ergeht jedoch eine solche Verfügung des Untersuchungsrichters nicht binnen drei Tagen, so dürfen sie die Beförderung nicht weiter verschieben.
+**Rechtsschutz**
+§ 146. (1) Der Bundesminister für Justiz hat zur Wahrnehmung besonderen Rechtsschutzes nach diesem Abschnitt nach Einholung eines gemeinsamen Vorschlages des Präsidenten des Verfassungsgerichtshofes, des Vorsitzenden der Volksanwaltschaft und des Präsidenten des Österreichischen Rechtsanwaltskammertages einen Rechtsschutzbeauftragten sowie die erforderliche Anzahl von Stellvertretern mit deren Zustimmung für die Dauer von drei Jahren zu bestellen; Wiederbestellungen sind zulässig. Der Vorschlag hat zumindest doppelt so viele Namen zu enthalten wie Personen zu bestellen sind.
+(2) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf dem Gebiet der Grund- und Freiheitsrechte aufweisen und mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist und dessen Ausübung Erfahrungen im Straf- und Strafverfahrensrecht mit sich brachte. Richter und Staatsanwälte des Dienststandes, Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht zu berufen sind (§§ 2 und 3 des Geschworenen- und Schöffengesetzes 1990), dürfen nicht bestellt werden.
+(3) Die Bestellung des Rechtsschutzbeauftragten und seiner Stellvertreter erlischt bei Verzicht, im Fall des Todes, mit Ende der Bestellungsdauer oder wegen nachträglicher Unvereinbarkeit gemäß Abs. 2; im Fall des Endes der Bestellungsdauer jedoch nicht vor der neuerlichen Bestellung eines Rechtsschutzbeauftragten. In den Fällen des § 43 Abs. 1 hat sich der Rechtsschutzbeauftragte von dem Zeitpunkt, zu dem ihm der Grund bekannt geworden ist, des Einschreitens in der Sache zu enthalten.
+(4) Der Rechtsschutzbeauftragte ist in Ausübung seines Amtes unabhängig und an keine Weisungen gebunden. Er unterliegt der Amtsverschwiegenheit. Seine Stellvertreter haben gleiche Rechte und Pflichten.
+(5) Zustellungen an den Rechtsschutzbeauftragten sind im Wege der Geschäftsstelle des Obersten Gerichtshofes vorzunehmen; diese hat auch die Kanzleigeschäfte des Rechtsschutzbeauftragten wahrzunehmen.
+(6) Dem Rechtsschutzbeauftragten gebührt als Entschädigung für die Erfüllung seiner Aufgaben nach diesem Abschnitt für jede, wenn auch nur begonnene Stunde ein Zehntel der Entschädigung eines Ersatzmitgliedes des Verfassungsgerichtshofes für einen Sitzungstag (§ 4 Abs. 3 des Verfassungsgerichtshofgesetzes). Für die Vergütung seiner Reisekosten gelten die Bestimmungen der Reisegebührenvorschrift für Bundesbedienstete sinngemäß mit der Maßgabe, dass sein Wohnsitz als Dienstort gilt und dass ihm die Reisezulage in der Gebührenstufe 3 gebührt. Für die Bemessung der dem Rechtsschutzbeauftragten zustehenden Gebühren ist der Bundesminister für Justiz zuständig.
 
 ## § 147
 <!-- {"label":"§ 147","id":"NOR40050606","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -3171,7 +3175,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 ## § 347
 <!-- {"label":"§ 347","id":"NOR40093397","since":"2008-01-01"} -->
 
-§ 347. Werden die Nichtigkeitsbeschwerde oder die Berufung oder beide Rechtsmittel nicht schon in der Sitzung des Geschworenengerichtes angemeldet, so sind sie beim Gerichtshof erster Instanz einzubringen. Diesem steht das weitere Verfahren und die Vorlage der Akten an den Obersten Gerichtshof oder an den Gerichtshof zweiter Instanz zu.
+§ 347. Werden die Nichtigkeitsbeschwerde oder die Berufung oder beide Rechtsmittel nicht schon in der Sitzung des Geschworenengerichtes angemeldet, so sind sie beim Landesgericht einzubringen. Diesem steht das weitere Verfahren und die Vorlage der Akten an den Obersten Gerichtshof oder an das Oberlandesgericht zu.
 
 ## § 348
 <!-- {"label":"§ 348","id":"NOR12030670","since":"1975-12-31"} -->
@@ -3752,8 +3756,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 ## § 436
 <!-- {"label":"§ 436","id":"NOR40093531","since":"2008-01-01"} -->
 
-§ 436. (1) Die Anordnung der Unterbringung in einer der in den §§ 21 Abs. 2 und 23 StGB vorgesehenen Anstalten darf nur erfolgen, wenn eine Voruntersuchung stattgefunden hat.
-(2) Für diese Voruntersuchung gelten im Falle des § 21 Abs. 2 StGB die im § 429 Abs. 2 Z. 1 bis 3 erwähnten Besonderheiten.
+§ 436. Für das Ermittlungsverfahren gelten im Fall des § 21 Abs. 2 StGB die im § 429 Abs. 2 Z 1 bis 3 geregelten Besonderheiten.
 
 ## § 437
 <!-- {"label":"§ 437","id":"NOR40093532","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
