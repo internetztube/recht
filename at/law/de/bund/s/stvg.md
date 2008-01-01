@@ -32,16 +32,26 @@ language_status: "official"
 § 2. Für den Jugendstrafvollzug und für den Vollzug der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen an Jugendlichen gilt dieses Bundesgesetz nur insoweit, als das Jugendgerichtsgesetz 1988 nicht etwas anderes bestimmt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12028163","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 3","id":"NOR40093779","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **ZWEITER TEIL**
 **Anordnung des Vollzuges der auf Freiheitsstrafe lautenden Strafurteile**
 **Anordnung des Vollzuges**
-§ 3. (1) Ist an einem Verurteilten eine Freiheitsstrafe zu vollziehen, so ist der Strafvollzug anzuordnen und die nach § 9 zur Einleitung oder Durchführung des Strafvollzuges zuständige Anstalt von der Anordnung zu verständigen. Zugleich mit dieser Verständigung oder so bald wie möglich ist der Anstalt auch eine Ausfertigung des Strafurteiles zu übersenden. Ist der psychische Zustand des Verurteilten oder sein sonstiger Gesundheitszustand im Zuge des Strafverfahrens durch sachverständige Personen untersucht worden, so ist der Verständigung auch eine Abschrift des Gutachtens anzuschließen.
+§ 3. (1) Ist an einem Verurteilten eine Freiheitsstrafe zu vollziehen, so ist der Strafvollzug anzuordnen und die nach § 9 zur Einleitung oder Durchführung des Strafvollzuges zuständige Anstalt von der Anordnung zu verständigen. Zugleich mit dieser Verständigung oder so bald wie möglich ist der Anstalt auch eine Ausfertigung des Strafurteiles zu übersenden. Der Vollzug einer Ersatzfreiheitsstrafe hat jedoch zu unterbleiben, soweit der Verurteilte die ausständige Geldstrafe erlegt, durch eine öffentliche Urkunde nachweist, dass sie gezahlt ist, oder gemeinnützige Leistungen (§ 3a) erbringt. Darüber ist er in der Strafvollzugsanordnung und in der Aufforderung zum Strafantritt zu informieren, wobei ihm auch das Ausmaß der zu erbringenden gemeinnützigen Leistungen mitzuteilen ist. Eine Gleichschrift dieser Mitteilung ist auch einer in der Sozialarbeit erfahrenen Person (§ 29b Bewährungshilfegesetz) zu übermitteln. Ist der psychische Zustand des Verurteilten oder sein sonstiger Gesundheitszustand im Zuge des Strafverfahrens durch sachverständige Personen untersucht worden, so ist der Verständigung auch eine Abschrift des Gutachtens anzuschließen.
 (2) Tritt ein Verurteilter, der sich auf freiem Fuße befindet, die Strafe nicht sofort an, so ist er schriftlich aufzufordern, die Strafe binnen einem Monat nach der Zustellung anzutreten. Die Aufforderung hat die Bezeichnung der zuständigen Anstalt und die Androhung zu enthalten, daß der Verurteilte im Falle seines Ausbleibens vorgeführt wird. Kommt der Verurteilte dieser Aufforderung nicht nach, so ist seine Vorführung zum Strafantritt anzuordnen. Die Vorführung ist auch anzuordnen, wenn der Verurteilte versucht, sich dem Vollzuge der Freiheitsstrafe durch die Flucht zu entziehen, wenn begründete Besorgnis besteht, daß er das versuchen werde, oder wenn seine Unterbringung in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher oder für gefährliche Rückfallstäter angeordnet worden ist.
-(3) Ist der Aufenthaltsort des Verurteilten unbekannt, so sind die §§ 414 bis 418 der Strafprozeßordnung 1960 dem Sinne nach anzuwenden.
+(3) Ist der Aufenthaltsort des Verurteilten unbekannt, so sind die § 135 Abs. 2 Z 4 und § 136 Abs. 1 Z 3 und §§ 167 bis 169 der Strafprozessordnung 1975, BGBl. Nr. 631/1975 (StPO) dem Sinne nach anzuwenden.
 (4) Verurteilte, die sich bereits in der zuständigen Anstalt zum Vollzug von Freiheitsstrafen in Haft befinden, sind in den Strafvollzug zu übernehmen. Verurteilte, die sich in einer anderen Anstalt in Haft befinden, sind in die zuständige Anstalt zu überstellen.
-(5) Muß eine der im § 158 der Strafprozeßordnung 1960 genannten Personen zum Vollzug einer Freiheitsstrafe in Haft genommen werden, so ist der Vorstand der Dienstbehörde oder der unmittelbare Vorgesetzte dieser Person davon zu verständigen.
+(5) Muss ein Beamter (§ 74 Abs. 1 Z 4 StGB) zum Vollzug einer Freiheitsstrafe in Haft genommen werden, so ist der Leiter der Dienststelle davon zu verständigen.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40093780","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+
+**Erbringung gemeinnütziger Leistungen**
+§ 3a. (1) Gemeinnützige Leistungen sind in der Freizeit bei einer geeigneten Einrichtung (§ 202 StPO) zu erbringen, mit der das Einvernehmen herzustellen ist. Vier Stunden gemeinnütziger Leistungen entsprechen einem Tag der Freiheitsstrafe. Nach vollständiger Erbringung gilt die Strafe als vollzogen. Der Vermittler erarbeitet gemeinsam mit dem Verurteilten den für die Erbringung der gemeinnützigen Leistung benötigten Zeitraum, wobei auf eine gleichzeitige Aus- und Fortbildung, eine Berufstätigkeit oder eine Verpflichtung aus einer Arbeitsvermittlung Bedacht zu nehmen ist, und unterstützt ihn bei den erforderlichen Eingaben bei Gericht. Der Zeitraum für die Erbringung der gemeinnützigen Leistungen darf nicht länger bemessen werden, als der Verurteilte bei wöchentlich zehn Arbeitsstunden benötigen würde. § 202 Abs. 1 letzter Satz sowie Abs. 3 bis 5 StPO gilt sinngemäß.
+(2) Teilt der Verurteilte innerhalb der Frist des § 3 Abs. 2 dem Gericht mit, dass er sich bereit erkläre, gemeinnützige Leistungen zu erbringen, so wird diese Frist gehemmt. Danach muss der Verurteilte innerhalb eines Monats ein Einvernehmen mit einer geeigneten Einrichtung erreichen und dies dem Gericht mitteilen. Wird innerhalb dieser Frist kein Einvernehmen erzielt, so läuft die Frist des § 3 Abs. 2 fort. Teilt der Verurteilte hingegen die erreichte Einigung rechtzeitig mit, so gilt der Strafvollzug mit dem Tag des Einlangens der Mitteilung bei Gericht bis zum Nachweis der Erbringung der gemeinnützigen Leistungen als aufgeschoben.
+(3) Entspricht die Einigung nicht den gesetzlichen Voraussetzungen, so hat das Gericht dem Verurteilten mitzuteilen, welche Änderungen der Einigung erforderlich wären, und ihm aufzutragen, die geänderte Einigung binnen 14 Tagen vorzulegen, widrigenfalls die Strafe zu vollziehen ist.
+(4) Der Aufschub ist zu widerrufen und die Freiheitsstrafe zu vollziehen, wenn der Verurteilte die gemeinnützigen Leistungen nicht oder nicht vollständig erbringt; bereits erbrachte Leistungen sind entsprechend zu berücksichtigen. Weist der Verurteilte nach, dass er an der vollständigen Erbringung der gemeinnützigen Leistungen durch unvorhersehbare oder unabwendbare Ereignisse gehindert war, so hat das Gericht den Aufschub für die notwendige und angemessene Dauer zu verlängern.
+(5) Für das Verfahren gilt § 7.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12028164","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -86,11 +96,11 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 - 3. wenn dringender Verdacht besteht, daß er aufs neue eine gerichtlich strafbare Handlung begangen hat.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12028167","since":"1972-01-01","amended_by":"BGBl. Nr. 480/1971"} -->
+<!-- {"label":"§ 7","id":"NOR40093781","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Zuständigkeit und Verfahren**
 § 7. (1) Die Anordnung des Vollzuges (§ 3) und die Entscheidungen nach den §§ 4 bis 6 stehen dem Vorsitzenden (Einzelrichter) des erkennenden Gerichtes zu.
-(2) Die in den §§ 4 bis 6 bezeichneten Entscheidungen haben durch Beschluß zu erfolgen. Gegen diesen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die Beschwerde an den übergeordneten Gerichtshof offen. Die Beschwerde ist binnen vierzehn Tagen einzubringen.
+(2) Für das Verfahren nach den §§ 4 bis 6 gelten, soweit im Einzelnen nicht anderes angeordnet wird, die Bestimmungen der StPO sinngemäß. Der Verurteilte hat die Rechte des Beschuldigten.
 (3) Kann über einen Antrag auf eine der Entscheidungen nach den §§ 4 bis 6 nicht sofort entschieden werden oder wird gegen eine dieser Entscheidungen Beschwerde erhoben, so ist die Anordnung des Strafvollzuges bis zur Entscheidung erster oder zweiter Instanz vorläufig zu hemmen, wenn es nicht des unverzüglichen Vollzuges bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken, und der Antrag oder die Beschwerde nicht offenbar aussichtslos ist.
 
 ## § 8
@@ -113,14 +123,16 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (4) Die Anstalten sind als Männer- oder Frauenanstalten oder so zu führen, daß die in derselben Anstalt angehaltenen männlichen und weiblichen Strafgefangenen voneinander getrennt sind. Soweit bestimmte Strafgefangene in besonderen Abteilungen der Anstalten anzuhalten sind, dürfen die Einzelunterbringung in einer besonders gesicherten Zelle (§ 103 Abs. 2 Z. 4), die Anhaltung in einem besonderen Einzelraum (§ 114 Abs. 1) und die Absonderung in einem besonderen Einzelraum (§ 116 Abs. 2) gleichwohl in Räumen vollzogen werden, die sonst auch für andere Strafgefangene bestimmt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40014462","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40093782","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Zuständigkeit**
-§ 9. (1) Freiheitsstrafen, deren Strafzeit achtzehn Monate übersteigt, sind in der nach § 134 zu bestimmenden Strafvollzugsanstalt zu vollziehen; bis zur Bestimmung der zuständigen Strafvollzugsanstalt ist der Strafvollzug jedoch im Gefangenenhaus eines Gerichtshofes einzuleiten.
-(2) Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, sind in den Gefangenenhäusern der Gerichtshöfe oder in Strafvollzugsanstalten, Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, ausschließlich in den Gefangenenhäusern der Gerichtshöfe zu vollziehen. Sind Strafen in einer Strafvollzugsanstalt zu vollziehen, die für die Einleitung des Strafvollzuges nicht eingerichtet ist, so ist der Strafvollzug im Gefangenenhaus eines Gerichtshofes einzuleiten. Das gleiche gilt, wenn es dem Verurteilten im Hinblick auf die Entfernung zwischen seinem Wohnsitz oder Aufenthalt (Abs. 3) und der Strafvollzugsanstalt offenbar nicht zumutbar ist, die Strafe in der Strafvollzugsanstalt anzutreten.
-(3) Ist der Vollzug einer Freiheitsstrafe im Gefangenenhaus eines Gerichtshofes einzuleiten oder durchzuführen, so ist örtlich zuständig das Gefangenenhaus desjenigen Gerichtshofes, in dessen Sprengel der Verurteilte seinen Wohnsitz hat. Hat der Verurteilte keinen inländischen Wohnsitz, so ist der gewöhnliche Aufenthalt des Verurteilten, in Ermangelung eines solchen Aufenthaltes im Inland aber jeder andere Aufenthalt des Verurteilten im Inland maßgebend. Ist der Verurteilte in gerichtlicher Haft, so ist an Stelle des Wohnsitzes, gewöhnlichen Aufenthaltes oder Aufenthaltes der Ort der Haft maßgebend.
+§ 9. (1) Freiheitsstrafen, deren Strafzeit achtzehn Monate übersteigt, sind in der nach § 134 zu bestimmenden Strafvollzugsanstalt zu vollziehen; bis zur Bestimmung der zuständigen Strafvollzugsanstalt ist der Strafvollzug jedoch im Gefangenenhaus (Justizanstalt eines Landesgerichtes) einzuleiten.
+(2) Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, sind in den Gefangenenhäusern oder in Strafvollzugsanstalten, Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, ausschließlich in den Gefangenenhäusern zu vollziehen. Sind Strafen in einer Strafvollzugsanstalt zu vollziehen, die für die Einleitung des Strafvollzuges nicht eingerichtet ist, so ist der Strafvollzug im Gefangenenhaus eines Gerichtshofes einzuleiten. Das gleiche gilt, wenn es dem Verurteilten im Hinblick auf die Entfernung zwischen seinem Wohnsitz oder Aufenthalt (Abs. 3) und der Strafvollzugsanstalt offenbar nicht zumutbar ist, die Strafe in der Strafvollzugsanstalt anzutreten. (Anm. 1)
+(3) Ist der Vollzug einer Freiheitsstrafe im Gefangenenhaus einzuleiten oder durchzuführen, so ist örtlich zuständig das Gefangenenhaus desjenigen Landesgerichtes, in dessen Sprengel der Verurteilte seinen Wohnsitz hat. Hat der Verurteilte keinen inländischen Wohnsitz, so ist der gewöhnliche Aufenthalt des Verurteilten, in Ermangelung eines solchen Aufenthaltes im Inland aber jeder andere Aufenthalt des Verurteilten im Inland maßgebend. Ist der Verurteilte in gerichtlicher Haft, so ist an Stelle des Wohnsitzes, gewöhnlichen Aufenthaltes oder Aufenthaltes der Ort der Haft maßgebend.
 (4) Besteht für einen Verurteilten kein nach Abs. 3 örtlich zuständiges Gefangenenhaus, so ist der Sitz des Gerichtes maßgebend, das in erster Instanz erkannt hat.
 (5) Das Bundesministerium für Justiz hat durch Verordnung die Sprengel der Anstalten zum Vollzug von Freiheitsstrafen unter Bedachtnahme auf die Grundsätze des Strafvollzuges so festzusetzen, daß die zur Verfügung stehenden Einrichtungen am besten ausgenützt werden können.
+(___________
+Anm. 1: Art. III Z 4 lit. b des Strafrechtsänderungsgesetzes 2008, BGBl. I Nr. 109/2007, lautet: „Im Abs. 2 entfallen jeweils die Worte „der Gerichtshöfe“ und die Worte „des Gerichtshofes“.“. Der zweite Teil der Novellierungsanordnung konnte nicht eingearbeitet werden.)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40078620","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
@@ -238,10 +250,10 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (3) Der Bundesminister für Justiz ist ermächtigt, durch Verordnung die nähere Organisation der inneren Revision, insbesondere die Zuordnung und Ausgestaltung der Revisionseinrichtung und die Berufung und Stellung der Revisionsorgane, zu regeln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12040830","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40093783","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Gebühren der Sachverständigen im Verfahren der Vollzugsbehörden**
-§ 15. Sachverständige haben für ihre Tätigkeit im Verfahren der Vollzugsbehörden Anspruch auf Gebühren nach dem Gebührenanspruchsgesetz 1975 und nach der gemäß § 126a der Strafprozeßordnung erlassenen Verordnung.
+§ 15. Sachverständige haben für ihre Tätigkeit im Verfahren der Vollzugsbehörden Anspruch auf Gebühren nach dem Gebührenanspruchsgesetz 1975.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40007680","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
@@ -276,12 +288,12 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (4) Daten von Strafgefangenen, die zu einer lebenslangen Freiheitsstrafe verurteilt wurden, sind erst 80 Jahre nach Beendigung der Strafhaft zu löschen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12037083","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 16","id":"NOR40093799","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Dritter Unterabschnitt**
 **Vollzugsgericht**
 **Zuständigkeit**
-§ 16. (1) Vollzugsgericht ist der in Strafsachen tätige Gerichtshof erster Instanz, in dessen Sprengel die Freiheitsstrafe vollzogen wird. Die Entscheidung steht in den Fällen des Abs. 2 Z. 1 bis 9 einem Einzelrichter zu. Im Fall des Abs. 2 Z. 12 steht sie einer Versammlung von drei Richtern zu, wenn es sich aber ausschließlich um den Vollzug einer Freiheitsstrafe handelt, die in einem Verfahren verhängt worden ist, in dem in erster Instanz ein Einzelrichter erkannt hat, oder ausschließlich um die Erteilung von Weisungen, die Bestellung eines Bewährungshelfers oder die endgültige Entlassung, einem Einzelrichter.
+§ 16. (1) Vollzugsgericht ist das in Strafsachen tätige Landesgericht, in dessen Sprengel die Freiheitsstrafe vollzogen wird. Die Entscheidung steht in den Fällen des Abs. 2 Z 1 bis 9 einem Einzelrichter zu. In den Fällen des Abs. 2 Z 10 und 12 steht sie einem Senat zu, wenn es sich aber ausschließlich um den Vollzug einer Freiheitsstrafe handelt, die in einem Verfahren verhängt worden ist, in dem in erster Instanz ein Einzelrichter erkannt hat, oder ausschließlich um die Erteilung von Weisungen, die Bestellung eines Bewährungshelfers oder die endgültige Entlassung, einem Einzelrichter.
 (2) Das Vollzugsgericht entscheidet
 - 1. über den Beitrag des Verurteilten zu den Kosten des Strafvollzuges (§ 32);
 - 2. über den Verfall von Geld und Gegenständen (§ 37);
@@ -293,19 +305,19 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 - 7. über die Anhaltung eines Strafgefangenen in Einzelhaft gegen seinen Willen, wenn diese mehr als vier Wochen dauert (§ 125);
 (Anm.: Z 8 aufgehoben durch BGBl. Nr. 799/1993)
 - 9. über den nachträglichen Aufschub des Strafvollzuges (§ 133);
-(Anm.: Z 10 aufgehoben durch BGBl. Nr. 605/1987)
+- 10. über das vorläufige Absehen vom Strafvollzug wegen Aufenthaltsverbotes (§ 133a);
 (Anm.: Z 11 aufgehoben durch BGBl. Nr. 799/1993)
 - 12. über die bedingte Entlassung und die damit zusammenhängenden Anordnungen, über den Widerruf der bedingten Entlassung und darüber, daß die bedingte Entlassung endgültig geworden ist, soweit in den §§ 179 und 180 nichts anderes bestimmt wird (§§ 46, 48 bis 53 und 56 des Strafgesetzbuches).
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40014474","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40093800","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Gerichtliches Verfahren**
-§ 17. (1) Das Gericht hat vor jeder Entscheidung eine Äußerung des Anstaltsleiters, des öffentlichen Anklägers sowie des Verurteilten einzuholen.
+§ 17. (1) Das Gericht hat vor jeder Entscheidung eine Äußerung des Anstaltsleiters, der Staatsanwaltschaft sowie des Verurteilten einzuholen.
 (2) Soweit der Sachverhalt im Hinblick auf den Gesundheitszustand oder die Wesensart des Verurteilten nicht genügend geklärt erscheint, sind vor der Entscheidung auch der in der Anstalt tätige Arzt oder Psychologe und erforderlichenfalls auch andere ärztliche oder psychologische Sachverständige zu hören.
-(3) Das Gericht hat durch Beschluß zu entscheiden. Dieser Beschluß ist stets dem Verurteilten selbst bekanntzumachen. Unbeschadet des § 77 Abs. 2 der Strafprozeßordnung 1960 ist auf Verlangen des Verurteilten eine Ausfertigung der Verfügung seinem Verteidiger (§ 44 der Strafprozeßordnung 1975) zuzustellen.
-(4) Gegen den Beschluß steht dem öffentlichen Ankläger und dem Strafgefangenen die Beschwerde offen. Die Beschwerde ist binnen vierzehn Tagen einzubringen; hat der Verurteilte die Zustellung einer Abschrift der Verfügung an seinen Verteidiger verlangt, so läuft die Frist zur Erhebung der Beschwerde für den Verteidiger vom Tage dieser Zustellung.
-(5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos. Die Entscheidung über die Beschwerde steht dem Gerichtshofe zweiter Instanz zu.
+(3) Für das Verfahren des Vollzugsgerichts gelten, soweit im Einzelnen nicht anderes angeordnet wird, die Bestimmungen der StPO sinngemäß. Der Verurteilte hat die Rechte des Beschuldigten. Der Beschluss ist dem Verurteilten stets selbst bekannt zu machen, eine Ausfertigung des Beschlusses jedoch auf sein Verlangen auch seinem Verteidiger zuzustellen, wodurch für diesen die Frist zur Erhebung einer Beschwerde (§ 88 Abs. 1 StPO) ausgelöst wird.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 109/2007)
+(5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40078626","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
@@ -411,13 +423,13 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (2) Soweit die Strafgefangenen sich Sachgüter oder Leistungen gegen Entgelt verschaffen dürfen, können sie dafür außer in den in diesem Bundesgesetze bestimmten Fällen nur das Hausgeld verwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12037088","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 32","id":"NOR40093801","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Kosten des Strafvollzuges**
 § 32. (1) Soweit im folgenden nichts anderes bestimmt wird, hat jeder Verurteilte für seinen Unterhalt (§ 31 Abs. 1) einen Beitrag zu den Kosten des Strafvollzuges zu leisten.
 (2) Der Kostenbeitrag beträgt, wenn der Strafgefangene eine Arbeitsvergütung bezieht, 75 vH der jeweiligen Arbeitsvergütung, sonst das Vierfache der Arbeitsvergütung je Arbeitsstunde in der höchsten Vergütungsstufe (§ 52 Abs. 1) für jeden Tag der Strafzeit.
 (3) Die Einhebung eines Kostenbeitrages nach Abs. 2 erster Fall erfolgt durch Abzug von der Arbeitsvergütung.
-(4) Die Verpflichtung zur Leistung eines Kostenbeitrages nach Abs. 2 zweiter Fall entfällt, soweit den Strafgefangenen daran, daß er keine oder keine zufriedenstellende Arbeitsleistung erbracht hat, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft oder eine Einhebung des Kostenbeitrages unter sinngemäßer Anwendung des § 391 der Strafprozeßordnung 1975 nicht in Betracht kommt.
+(4) Die Verpflichtung zur Leistung eines Kostenbeitrages nach Abs. 2 zweiter Fall entfällt, soweit den Strafgefangenen daran, daß er keine oder keine zufriedenstellende Arbeitsleistung erbracht hat, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft oder eine Einhebung des Kostenbeitrages unter sinngemäßer Anwendung des § 391 StPO nicht in Betracht kommt.
 (5) Ist der Leiter der Anstalt, in der an dem Verurteilten zuletzt die Strafe vollzogen worden ist, der Ansicht, daß die Verpflichtung des Verurteilten zur Leistung eines Kostenbeitrages nach Abs. 2 zweiter Fall nicht gemäß Abs. 4 entfällt, so hat er binnen acht Tagen nach der Entlassung beim Vollzugsgericht den Antrag auf Festsetzung eines Kostenbeitrages zu stellen. Das Vollzugsgericht hat über diesen Antrag binnen einem Monat zu entscheiden (§ 16 Abs. 2 Z 1).
 
 ## § 32a
@@ -688,10 +700,10 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (3) Abs. 1 und 2 gelten dem Sinne nach auch für die Gegenstände, die der Strafgefangene in Ausübung des im § 61 genannten Rechtes für sich oder seine Angehörigen anfertigt.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12028224","since":"1970-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40093803","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Veranstaltungen**
-§ 65. In den Strafvollzugsanstalten und in den Gefangenenhäusern der Gerichtshöfe ist wenigstens einmal im Vierteljahr eine belehrende, künstlerische oder unterhaltende Veranstaltung abzuhalten.
+§ 65. In den Strafvollzugsanstalten und in den Gefangenenhäusern ist wenigstens einmal im Vierteljahr eine belehrende, künstlerische oder unterhaltende Veranstaltung abzuhalten.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR12037110","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1004,7 +1016,7 @@ geöffnet werden. Gelesen werden dürfen solche Schreiben nur in den Fällen der
 (4) Vor und nach jeder Ausführung oder Überstellung ist der Strafgefangene zu durchsuchen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12037128","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 99","id":"NOR40093804","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Unterbrechung der Freiheitsstrafe**
 § 99. (1) Ist ein Strafgefangener nach der Art und dem Beweggrund der strafbaren Handlung, derentwegen er verurteilt worden ist, sowie nach seinem Lebenswandel vor der Anhaltung und seiner Aufführung während dieser weder für die Sicherheit des Staates, noch für die der Person oder des Eigentums besonders gefährlich, so ist ihm auf seinen Antrag eine Unterbrechung der Freiheitsstrafe in der Dauer von höchstens acht Tagen zu gewähren,
@@ -1017,15 +1029,15 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Die Unterbrechung ist zu widerrufen, wenn der Verurteilte versucht, sich dem weiteren Strafvollzug zu entziehen, wenn begründete Besorgnis besteht, daß er dies versuchen werde, oder wenn der dringende Verdacht besteht, daß er aufs neue eine gerichtlich strafbare Handlung begangen habe oder begehen werde.
 (3) Der Verurteilte hat die Strafe spätestens mit Ablauf des Zeitraumes, für den die Unterbrechung bewilligt worden ist, wieder anzutreten. Kommt er dieser Verpflichtung nicht nach, so hat der Anstaltsleiter die Vorführung zu veranlassen.
 (4) Die Zeit der Unterbrechung ist in die Strafzeit einzurechnen. Wird jedoch die Unterbrechung widerrufen oder tritt der Verurteilte die Strafe nicht rechtzeitig wieder an, so ist die außerhalb der Strafhaft verbrachte Zeit in die Strafzeit nicht einzurechnen.
-(5) Die Entscheidung über die Unterbrechung einer Freiheitsstrafe, über den Widerruf und über die Nichteinrechnung der außerhalb der Strafhaft verbrachten Zeit in die Strafzeit steht dem Vollzugsgerichte zu (§ 16 Abs. 2 Z. 3). Wird die Unterbrechung widerrufen, so hat das Gericht zugleich die sofortige Vorführung zu veranlassen.
+(5) Die Entscheidung über die Unterbrechung einer Freiheitsstrafe, über den Widerruf und über die Nichteinrechnung der außerhalb der Strafhaft verbrachten Zeit in die Strafzeit steht dem Vollzugsgerichte zu (§ 16 Abs. 2 Z. 3). Wird die Unterbrechung widerrufen, so hat das Gericht zugleich die sofortige Vorführung zu veranlassen. Soweit dies zur Beurteilung der Voraussetzungen des Abs. 1 erster Satz zweckmäßig erscheint, ist vor der Entscheidung über die Unterbrechung und ihren Widerruf eine Äußerung der Begutachtungs- und Evaluationsstelle für Gewalt- und Sexualstraftäter einzuholen. Soweit dies nach der Person des Strafgefangenen und seiner Entwicklung erforderlich ist, um die Einhaltung der Bestimmungen des Abs. 1 zweiter Satz, Abs. 2 und 3 zu sichern, können nach Maßgabe ihrer Verfügbarkeit in der Anstalt und dem Stand der Technik entsprechende und geeignete Mittel der elektronischen Aufsicht angeordnet werden.
 
 ## § 99a
-<!-- {"label":"§ 99a","id":"NOR12037129","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 99a","id":"NOR40093805","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Ausgang**
 § 99a. (1) Einem im Sinne des § 99 Abs. 1 nicht besonders gefährlichen Strafgefangenen ist auf sein Ansuchen höchstens zweimal im Vierteljahr zu gestatten, die Anstalt in der Dauer von höchstens zwölf Stunden am Tag zu verlassen, wenn die voraussichtlich noch zu verbüßende Strafzeit drei Jahre nicht übersteigt und der Strafgefangene den Ausgang zu einem der im § 93 Abs. 2 genannten Zwecke benötigt. Soweit es nach dem Zweck des Ausganges unter Bedachtnahme auf allfällige Reisebewegungen notwendig erscheint, darf die Dauer der Abwesenheit bis zu 48 Stunden betragen.
 (2) § 99 Abs. 1 zweiter und dritter Satz sowie Abs. 2 bis 4 gilt dem Sinne nach.
-(3) Die Entscheidung über den Ausgang und über den Widerruf steht dem Anstaltsleiter zu.
+(3) Die Entscheidung über den Ausgang und über den Widerruf steht dem Anstaltsleiter zu, der § 99 Abs. 5 dritten und letzten Satz sinngemäß anzuwenden hat.
 (4) Die Entscheidung über die Nichteinrechnung der Zeit des Ausganges oder der außerhalb der Strafe verbrachten Zeit in die Strafzeit (§ 99 Abs. 4) steht dem Vollzugsgericht zu (§ 16 Abs. 2 Z 3a).
 
 ## § 100
@@ -1109,11 +1121,11 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 105a. Die Strafvollzugsbediensteten, die Strafgefangene auszuführen, zu überstellen oder außerhalb der Anstalt zu bewachen haben, sind ermächtigt, Unbeteiligte aus der unmittelbaren Umgebung eines Strafgefangenen wegzuweisen, soweit dies zum Schutz des Strafgefangenen oder zur Hintanhaltung der Behinderung einer Amtshandlung erforderlich ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40078636","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 106","id":"NOR40093806","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Flucht**
-§ 106. (1) Ein Strafgefangener, der flüchtet, ist, soweit dies ohne Vernachlässigung der Aufsicht über andere Strafgefangene geschehen kann, unverzüglich und nachdrücklich zu verfolgen und wieder einzubringen. Die Strafvollzugsbediensteten sind ermächtigt, im Zuge der Nacheile Grundstücke und Räume zu betreten, sofern dies zur Wiedereinbringung des flüchtenden Strafgefangenen erforderlich ist, sowie Grundstücke, Räume und Kraftfahrzeuge nach dem flüchtenden Strafgefangenen zu durchsuchen, sofern auf Grund bestimmter Tatsachen anzunehmen ist, daß dieser sich dort aufhält. Für Durchsuchungen gelten die Bestimmungen der §§ 141 Abs. 3 sowie 142 Abs. 1 und 2 StPO sinngemäß. Auch beim Betreten von Grundstücken und Räumen haben die Strafvollzugsbediensteten mit Vermeidung unnötigen Aufsehens, jeder nicht unumgänglich nötigen Belästigung oder Störung betroffener Personen sowie mit möglichster Schonung ihres Rufes vorzugehen.
-(2) Kann man eines geflohenen Strafgefangenen nicht sogleich habhaft werden, so hat der Anstaltsleiter im Wege der nächsten Sicherheitsbehörde oder -dienststelle die Fahndung zu erwirken und rechtzeitig die Ausschreibung zur Festnahme zu beantragen.
+§ 106. (1) Ein Strafgefangener, der flüchtet, ist, soweit dies ohne Vernachlässigung der Aufsicht über andere Strafgefangene geschehen kann, unverzüglich und nachdrücklich zu verfolgen und wieder einzubringen. Die Strafvollzugsbediensteten sind ermächtigt, im Zuge der Nacheile Grundstücke und Räume zu betreten, sofern dies zur Wiedereinbringung des flüchtenden Strafgefangenen erforderlich ist, sowie Grundstücke, Räume und Kraftfahrzeuge nach dem flüchtenden Strafgefangenen zu durchsuchen, sofern auf Grund bestimmter Tatsachen anzunehmen ist, daß dieser sich dort aufhält. Für Durchsuchungen gelten die Bestimmungen der §§ 122 Abs. 3“ sowie 121 Abs. 2 und 3 sinngemäß. Auch beim Betreten von Grundstücken und Räumen haben die Strafvollzugsbediensteten mit Vermeidung unnötigen Aufsehens, jeder nicht unumgänglich nötigen Belästigung oder Störung betroffener Personen sowie mit möglichster Schonung ihres Rufes vorzugehen.
+(2) Kann man eines geflohenen Strafgefangenen nicht sogleich habhaft werden, so hat der Anstaltsleiter im Wege der nächsten Sicherheitsbehörde oder dienststelle die Fahndung zu erwirken und rechtzeitig die Ausschreibung zur Festnahme zu beantragen.
 (3) Der unmittelbar aufsichtführende Strafvollzugsbedienstete hat jeden Fall einer gelungenen oder versuchten Flucht unverzüglich dem Anstaltsleiter zu melden. Dieser hat den Fall zu untersuchen. Die Untersuchung hat sich insbesondere auch darauf zu erstrecken, ob die Flucht durch ein pflichtwidriges Verhalten einer im Strafvollzug tätigen Person oder durch Mängel der Anstaltseinrichtungen begünstigt worden ist. Über Ausbrüche und aufsehenerregende Fluchtfälle sowie über solche Fluchtfälle, die durch pflichtwidriges Verhalten im Strafvollzug tätiger Personen ermöglicht worden sind, haben die Anstaltsleiter sogleich unmittelbar der Vollzugsdirektion zu berichten und diese hat das Bundesministerium für Justiz zu verständigen.
 
 ## § 107
@@ -1218,12 +1230,12 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 117. Die Strafe des Hausarrestes darf nicht vollzogen werden, wenn und solange nach der Erklärung des Anstaltsarztes die Gesundheit des Strafgefangenen dadurch gefährdet würde.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12028280","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 118","id":"NOR40093807","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-**Gerichtliche Verfolgung**
-§ 118. (1) Es hindert die gerichtliche Ahndung einer Tat nicht, daß sie auch als Ordnungswidrigkeit geahndet werden kann.
-(2) Die Strafvollzugsbehörden haben jeden Verdacht einer mit gerichtlicher Strafe bedrohten Handlung eines Strafgefangenen, die nicht bloß auf Verlangen des Verletzten zu verfolgen ist, unverzüglich dem Staatsanwalt des Gerichtshofes erster Instanz, in dessen Sprengel die Anstalt gelegen ist, anzuzeigen.
-(3) Von der Verfolgung eines Strafgefangenen wegen einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung kann der öffentliche Ankläger absehen oder zurücktreten, wenn die Tat nur geringfügig ist und die verhängte Strafe eine gerichtliche Ahndung entbehrlich macht.
+**Strafrechtliche Verfolgung**
+§ 118. (1) Es hindert die strafrechtliche Verfolgung einer Tat nicht, daß sie auch als Ordnungswidrigkeit geahndet werden kann.
+(2) Die Strafvollzugsbehörden haben jeden Verdacht einer mit gerichtlicher Strafe bedrohten Handlung eines Strafgefangenen, die nicht bloß auf Verlangen des Opfers zu verfolgen ist, unverzüglich der Staatsanwaltschaft am Sitz des Landesgerichts, in dessen Sprengel die Anstalt gelegen ist, anzuzeigen.
+(3) Die Staatsanwaltschaft hat von der Verfolgung einer Straftat eines Strafgefangenen abzusehen und das Ermittlungsverfahren einzustellen, wenn die Tat geringfügig ist und die verhängte Strafe eine strafrechtliche Verfolgung entbehrlich macht.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12028281","since":"1970-01-01"} -->
@@ -1243,12 +1255,12 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 799/1993)
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40078637","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 121","id":"NOR40093808","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Verfahren bei Beschwerden**
 § 121. (1) Über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen hat der Anstaltsleiter zu entscheiden. Richtet sich die Beschwerde gegen den Anstaltsleiter oder gegen eine von ihm getroffene Entscheidung oder Anordnung und hilft er der Beschwerde nicht selbst ab, so steht die Entscheidung der Vollzugskammer zu.
 (2) Soweit eine an eine Vollzugskammer gerichtete Beschwerde die Wahrnehmung des Aufsichtsrechts über die von der Beschwerde betroffene Vollzugseinrichtung erfordert, hat die Vollzugskammer die Beschwerde an die nach den §§ 11 bis 14 zuständige Vollzugsbehörde weiterzuleiten.
-(3) Soweit der Sachverhalt nicht genügend bekannt ist, sind vor der Erledigung Erhebungen anzustellen. Bei der Vorlage von Beschwerden hat der Anstaltsleiter einen kurzen Bericht anzuschließen, soweit sich der Sachverhalt nicht schon aus den etwa mitvorgelegten Akten ergibt. Die Vollzugskammer kann auch den Präsidenten des in Strafsachen tätigen Gerichtshofs erster Instanz, in dessen Sprengel die betroffene Anstalt gelegen ist, um Erhebungen ersuchen. Der Präsident kann die Erledigung eines solchen Ersuchens an einen anderen Richter des Gerichtshofs delegieren.
+(3) Soweit der Sachverhalt nicht genügend bekannt ist, sind vor der Erledigung Erhebungen anzustellen. Bei der Vorlage von Beschwerden hat der Anstaltsleiter einen kurzen Bericht anzuschließen, soweit sich der Sachverhalt nicht schon aus den etwa mitvorgelegten Akten ergibt. Die Vollzugskammer kann auch den Präsidenten des in Strafsachen tätigen Landesgerichts, in dessen Sprengel die betroffene Anstalt gelegen ist, um Erhebungen ersuchen. Der Präsident kann die Erledigung eines solchen Ersuchens an einen anderen Richter des Landesgerichts delegieren.
 (3a) Vor der Entscheidung ist der Beschwerdeführer zu hören, es sei denn, dass eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint, insbesondere weil der Sachverhalt bereits hinreichend geklärt scheint oder der Beschwerde insoweit zur Gänze stattgegeben wird.
 (4) Ein Beschwerdeerkenntnis hat, wenn sich die Beschwerde nicht gegen die Person des Anstaltsleiters gerichtet hat, dieser, sonst sein Stellvertreter dem Strafgefangenen zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer weiteren Beschwerde zu belehren. Auf sein Verlangen ist dem Strafgefangenen auch eine schriftliche Ausfertigung der Entscheidung zuzustellen.
 (5) Entscheidungen der Vollzugskammern unterliegen nicht der Aufhebung oder Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist einschließlich der Fälle des Art. 130 Abs. 1 lit. b des Bundes-Verfassungsgesetzes zulässig. Der Bundesminister für Justiz kann Amtsbeschwerde wegen Rechtswidrigkeit erheben. Die Vollzugsdirektion kann eine solche Amtsbeschwerde beim Bundesministerium für Justiz anregen.
@@ -1284,7 +1296,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Über vier Wochen hinaus darf ein Strafgefangener gegen seinen Willen ununterbrochen in Einzelhaft nur auf Anordnung des Vollzugsgerichtes angehalten werden, das hierüber auf Antrag des Anstaltsleiters zu entscheiden hat (§ 16 Abs. 2 Z 7). Ordnet das Vollzugsgericht die Aufrechterhaltung der Einzelhaft an, so hat es zugleich die Dauer der Aufrechterhaltung zu bestimmen. Über sechs Monate hinaus darf ein Strafgefangener nur auf sein Verlangen und nur mit Zustimmung des Anstaltsarztes ununterbrochen in Einzelhaft angehalten werden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40033874","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 126","id":"NOR40093809","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Strafvollzug in gelockerter Form**
 § 126. (1) Strafgefangene, an denen zeitliche Freiheitsstrafen vollzogen werden, sind im Strafvollzug in gelockerter Form anzuhalten, soweit Einrichtungen für einen solchen Vollzug bestehen, diese Einrichtungen dadurch am besten genützt werden und zu erwarten ist, daß die Strafgefangenen die Lockerungen nicht mißbrauchen werden.
@@ -1295,7 +1307,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 4. ein oder zwei Ausgänge im Sinne des § 99a im Monat auch zu anderen als den dort genannten Zwecken.
 (3) Die Anordnung, daß ein Strafgefangener Arbeiten ohne Bewachung außerhalb der Anstalt und nicht für einen zur Anstalt gehörenden Wirtschaftsbetrieb zu verrichten hat (Freigang), darf nur mit Zustimmung des Strafgefangenen getroffen werden. Hiebei sowie in den Fällen des Abs. 2 Z 3 und 4 ist auch anzuordnen, wann der Strafgefangene in die Anstalt zurückzukehren hat.
 (4) Strafgefangenen, die im Strafvollzug in gelockerter Form angehalten werden, kann auch die Teilnahme an einem Ausgang in kleiner Gruppe und in Begleitung einer im Strafvollzug tätigen Person gestattet werden. Bei diesen Ausgängen dürfen die Strafgefangenen ihre eigene Kleidung tragen. Strafgefangenen, denen Lockerungen nach Abs. 2 Z 2 und 3 gewährt werden, kann auch gestattet werden, die Bewegung im Freien (§ 43) außerhalb der Anstalt vorzunehmen.
-(5) Die Entscheidung darüber, ob ein Strafgefangener im Strafvollzug in gelockerter Form anzuhalten ist, steht unbeschadet des § 134 dem Anstaltsleiter zu.
+(5) Die Entscheidung darüber, ob ein Strafgefangener im Strafvollzug in gelockerter Form anzuhalten ist, steht unbeschadet des § 134 dem Anstaltsleiter zu, der § 99 Abs. 5 dritten Satz sinngemäß anzuwenden und, soweit dies zur Verhinderung eines Missbrauchs der Lockerungen erforderlich ist, Mittel der elektronischen Aufsicht gemäß § 99 Abs. 5 letzter Satz anzuordnen hat.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12037142","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1322,14 +1334,14 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 129. Strafgefangene, die sich wegen psychischer Besonderheiten nicht für den allgemeinen Strafvollzug eignen, sind unbeschadet des § 133 getrennt von anderen Strafgefangenen zu verwahren und entsprechend ihrem Zustand zu betreuen. § 127 Abs. 2 gilt dem Sinne nach. Würde die Durchführung des Strafvollzuges auf die regelmäßige Art einem solchen Strafgefangenen schaden, so hat der Anstaltsleiter die der Eigenart des Strafgefangenen angepaßten Abweichungen von den Vorschriften dieses Bundesgesetzes anzuordnen. Dabei dürfen jedoch die den Strafgefangenen eingeräumten Rechte nicht beeinträchtigt werden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40014486","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 131","id":"NOR40093810","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Dritter Abschnitt**
 **VOLLZUG VON FREIHEITSSTRAFEN, DEREN STRAFZEIT ACHTZEHN MONATE ÜBERSTEIGT**
 **Erster Unterabschnitt**
 **Aufnahme**
 **Aufnahme**
-§ 131. (1) Findet sich jemand zur Einleitung des Vollzuges einer Freiheitsstrafe, deren Strafzeit achtzehn Monate übersteigt, im zuständigen Gefangenenhaus eines Gerichtshofes (§ 9 Abs. 1) während der Amtsstunden ein oder wird er zu diesem Zwecke dorthin vorgeführt oder überstellt, so ist festzustellen, ob er der Verurteilte sei; bejahendenfalls ist er als Strafgefangener aufzunehmen.
+§ 131. (1) Findet sich jemand zur Einleitung des Vollzuges einer Freiheitsstrafe, deren Strafzeit achtzehn Monate übersteigt, im zuständigen Gefangenenhaus (§ 9 Abs. 1) während der Amtsstunden ein oder wird er zu diesem Zwecke dorthin vorgeführt oder überstellt, so ist festzustellen, ob er der Verurteilte sei; bejahendenfalls ist er als Strafgefangener aufzunehmen.
 (2) Die Vorschriften über die Aufnahme gelten dem Sinne nach auch für die Übernahme eines Verurteilten in den Strafvollzug.
 (3) Weibliche Verurteilte, denen das Recht auf die Pflege und Erziehung ihrer Kinder zusteht, dürfen diese nach Maßgabe des § 74 Abs. 2 bei sich behalten. § 74 Abs. 3 gilt auch für diese Fälle.
 
@@ -1351,6 +1363,23 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 133. (1) Stellt sich nachträglich heraus, daß die Einleitung des Strafvollzuges wegen Vollzugsuntauglichkeit aufzuschieben gewesen wäre, und bestehen die dafür maßgebenden Umstände fort, so ist § 5 dem Sinne nach anzuwenden.
 (2) Ebenso ist vorzugehen, wenn ein Strafgefangener während der Haft schwer erkrankt, einen Unfall mit schweren Folgen erleidet oder in einen sonstigen schweren körperlichen oder geistigen Schwächezustand verfällt und anzunehmen ist, daß sein Zustand mit naher Lebensgefahr verbunden ist oder für immer oder für lange Zeit fortbestehen wird.
 (3) Die Entscheidung über den nachträglichen Aufschub steht dem Vollzugsgericht zu (§ 16 Abs. 2 Z 9).
+
+## § 133a
+<!-- {"label":"§ 133a","id":"NOR40093811","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+
+**Vorläufiges Absehen vom Strafvollzug wegen Aufenthaltsverbotes**
+§ 133a. (1) Hat ein Verurteilter die Hälfte der Strafzeit, mindestens aber drei Monate, verbüßt, so kann vom weiteren Vollzug der Strafe vorläufig abgesehen werden, wenn
+- 1. gegen ihn ein Aufenthaltsverbot besteht,
+- 2. er sich bereit erklärt, seiner Ausreiseverpflichtung unverzüglich nachzukommen und zu erwarten ist, dass er dieser Verpflichtung auch nachkommen wird, und
+- 3. der Ausreise keine rechtlichen oder tatsächlichen Hindernisse entgegenstehen.
+(2) Ein Absehen vom Vollzug ist unzulässig, wenn ein Strafgefangener
+- 1. wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung,
+- 2. zu einer Freiheitsstrafe in der Dauer von mehr als fünf Jahren oder
+- 3. wegen einer strafbaren Handlung gegen Leib und Leben zu einer Freiheitsstrafe von mehr als drei Jahren
+verurteilt wurde. Im Übrigen kann vom weiteren Vollzug einer Freiheitsstrafe von mehr als drei Jahren erst nach Verbüßung von zwei Dritteln der Strafzeit vorläufig abgesehen werden.
+(3) Der Anstaltsleiter hat die Überwachung der Ausreise bis zur Grenze sicher zu stellen. Kommt der Verurteilte seiner Ausreiseverpflichtung nicht nach oder kehrt er während der Dauer des Aufenthaltsverbots in das Bundesgebiet zurück, so ist er wieder in Haft zu nehmen und die Reststrafe zu vollziehen. § 106 Abs. 1 und 2 gilt sinngemäß.
+(4) Der Anstaltsleiter hat Verurteilte, die innerhalb des nächsten Vierteljahres die Voraussetzungen gemäß Abs. 1 und 2 erreichen und über die ein Aufenthaltsverbot verhängt wurde, über die sonstigen Voraussetzungen des vorläufigen Absehens zu informieren und die zuständige Fremdenpolizeibehörde um Stellungnahme zu ersuchen, ob einer Ausreise Hindernisse entgegenstehen. Nach erfolgter Ausreise ist die Fremdenpolizeibehörde in Kenntnis zu setzen.
+(5) Die Entscheidung über das vorläufige Absehen vom Strafvollzug wegen Aufenthaltsverbotes steht dem Vollzugsgericht zu (§ 16 Abs. 2 Z 10).
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40078638","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
@@ -1400,11 +1429,11 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (3) Soweit davon eine Förderung der Wiedereingliederung in das Leben in Freiheit, insbesondere der Aussichten auf ein redliches Fortkommen, zu erwarten ist, kann Strafgefangenen im Rahmen der Grundsätze des Strafvollzuges die Benützung von Einrichtungen und die Teilnahme an Veranstaltungen gestattet werden, die andere Rechtsträger als der Bund für vergleichbare Zwecke betreiben oder durchführen. Werden die Kosten dafür nicht von anderer Seite getragen, so kann sie der Bund bis zu dem Ausmaß übernehmen, das für vergleichbare Einrichtungen oder Veranstaltungen des Bundes aufgewendet werden müßte.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12037152","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 147","id":"NOR40093812","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Ausgang**
 § 147. (1) Während des Entlassungsvollzuges sind einem Strafgefangenen auf sein Ansuchen zur Vorbereitung auf das Leben in Freiheit und zur Ordnung seiner Angelegenheiten ein oder mehrere Ausgänge im Inland in der Dauer von jeweils höchstens drei Tagen, bei längeren Reisewegen von jeweils höchstens fünf Tagen, zu gestatten, wenn nach seiner Person, seinem Vorleben und seiner Aufführung während der Anhaltung zu erwarten ist, daß er den Ausgang nicht mißbrauchen werde, und wenn eine Unterkunft und der Unterhalt des Strafgefangenen für die Zeit des Ausganges gesichert sind. Von der Bewilligung eines Ausganges ist die Sicherheitsbehörde des für die Zeit des Ausganges in Aussicht genommenen Aufenthaltsortes des Strafgefangenen zu verständigen.
-(2) § 99 Abs. 2 bis 4 gilt dem Sinne nach.
+(2) § 99 Abs. 2 bis 4 und 5 dritter und letzter Satz gilt dem Sinne nach.
 (3) Die Entscheidung über den Ausgang und über den Widerruf steht dem Anstaltsleiter zu.
 (4) Die Entscheidung über die Nichteinrechnung der Zeit des Ausganges oder der außerhalb der Strafe verbrachten Zeit in die Strafzeit (§ 99 Abs. 4) steht dem Vollzugsgericht zu (§ 16 Abs. 2 Z 3a).
 
@@ -1451,20 +1480,23 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (4) Ist der Verurteilte aus der Strafhaft in eine Anstalt für gefährliche Rückfallstäter zu überstellen, so ist die Überstellung so zeitig vorzunehmen, daß sich der Verurteilte in dem Zeitpunkt, in dem die Strafzeit endet, schon in der Anstalt für gefährliche Rückfallstäter befindet. Zu diesem Zweck kann die Überstellung bis zu zwei Wochen vor dem Ende der Strafzeit eingeleitet werden. Die im Strafvollzug als Eigengeld, Hausgeld oder Rücklage gutgeschriebenen Geldbeträge sind dem Verurteilten mit dem Tag der Überstellung im Vollzug der Unterbringung in einer Anstalt für gefährliche Rückfallstäter gutzuschreiben. Soweit Ordnungsstrafen im Zeitpunkt der Überstellung noch nicht oder noch nicht zur Gänze vollzogen sind, ist ihr Vollzug unbeschadet des § 116 Abs. 6 in der Anstalt für gefährliche Rückfallstäter durchzuführen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12037151","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 152","id":"NOR40093813","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Sechster Unterabschnitt**
 **Entscheidung über eine bedingte Entlassung**
-§ 152. (1) Über die bedingte Entlassung eines Strafgefangenen ist auf dessen Antrag oder auf Antrag des Anstaltsleiters oder des Staatsanwaltes zu entscheiden. Einem Antrag des Verurteilten steht ein Antrag eines Angehörigen gleich. Von Amts wegen ist über die bedingte Entlassung eines Strafgefangenen zu entscheiden, der im übernächsten Monat die zeitlichen Voraussetzungen einer bedingten Entlassung nach § 46 Abs. 2 des Strafgesetzbuches erfüllt haben wird. Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z. 12).
-(2) Vor jeder Entscheidung über eine bedingte Entlassung hat das Gericht in die Akten über das Strafverfahren und in den Personalakt des Strafgefangenen Einsicht zu nehmen. Wenn eine bedingte Entlassung nicht schon mangels Erfüllung der zeitlichen Voraussetzungen ausgeschlossen ist, hat das Gericht ferner eine Äußerung des Strafgefangenen, des Anstaltsleiters und des Staatsanwaltes einzuholen. Der Anstaltsleiter hat in seiner Äußerung insbesondere dazu Stellung zu nehmen, welche Anhaltspunkte sich aus der Person des Strafgefangenen, seiner Aufführung im Vollzug und aus den zu erwartenden äußeren Umständen im Zeitpunkt einer allfälligen Entlassung für die Lebensführung des Verurteilten in Freiheit ergeben. Der Einholung von Äußerungen bedarf es insoweit nicht, als der Strafgefangene, der Anstaltsleiter oder der Staatsanwalt selbst den Entlassungsantrag gestellt und entsprechend begründet haben.
+§ 152. (1) Über die bedingte Entlassung eines Strafgefangenen ist auf dessen Antrag oder auf Antrag des Anstaltsleiters oder der Staatsanwaltschaft zu entscheiden. Einem Antrag des Verurteilten steht ein Antrag eines Angehörigen gleich. Von Amts wegen ist über die bedingte Entlassung eines Strafgefangenen zu entscheiden, der innerhalb des nächsten Vierteljahres
+- 1. die Hälfte der zeitlichen Freiheitsstrafe oder
+- 2. zwei Drittel der zeitlichen Freiheitsstrafe verbüßt haben wird.
+Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12). Das Gericht kann in der Entscheidung aussprechen, dass die bedingte Entlassung erst zu einem späteren, nicht mehr als drei Monate nach der Entscheidung gelegenen Zeitpunkt wirksam wird, wenn das zur Vorbereitung des Strafgefangenen auf das Leben in Freiheit notwendig oder zweckmäßig erscheint. Zu diesem Zweck kann es auch unmittelbar Bewährungshilfe (§ 52 StGB) anordnen.
+(2) Vor jeder Entscheidung über eine bedingte Entlassung hat das Gericht in die Akten über das Strafverfahren und in den Personalakt des Strafgefangenen Einsicht zu nehmen. Wenn eine bedingte Entlassung nicht schon mangels Erfüllung der zeitlichen Voraussetzungen ausgeschlossen ist, hat das Gericht ferner eine Äußerung des Strafgefangenen, des Anstaltsleiters und der Staatsanwaltschaft einzuholen. Der Anstaltsleiter hat in seiner Äußerung insbesondere dazu Stellung zu nehmen, welche Anhaltspunkte sich aus der Person des Strafgefangenen, seiner Aufführung im Vollzug und aus den zu erwartenden äußeren Umständen im Zeitpunkt einer allfälligen Entlassung für die Lebensführung des Verurteilten in Freiheit ergeben. Der Einholung von Äußerungen bedarf es insoweit nicht, als der Strafgefangene, der Anstaltsleiter oder die Staatsanwaltschaft selbst den Entlassungsantrag gestellt und entsprechend begründet haben. Vor jeder Entscheidung über die bedingte Entlassung eines wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung Verurteilten ist eine Äußerung der Begutachtungs- und Evaluationsstelle für Gewalt- und Sexualstraftäter einzuholen.
 (3) Ist die Unterbringung des Strafgefangenen in einer Anstalt für gefährliche Rückfallstäter angeordnet, so ist vor der Entscheidung über eine bedingte Entlassung auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 152a
-<!-- {"label":"§ 152a","id":"NOR12037155","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 152a","id":"NOR40093814","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 152a. (1) Vor der Entscheidung hat das Gericht den Strafgefangenen zu hören, es sei denn, daß eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint. Beantragt der Strafgefangene zum Zwecke einer bedingten Entlassung unter den zeitlichen Voraussetzungen des § 46 Abs. 2 oder 5 des Strafgesetzbuches zum ersten Mal selbst seine Anhörung, so darf diese nur unterbleiben, wenn das Gericht die Entlassung bewilligt. Im Fall seiner Anhörung ist dem Strafgefangenen womöglich auch die Entscheidung durch das Gericht mündlich zu verkünden.
+§ 152a. (1) Vor der Entscheidung hat das Gericht den Strafgefangenen zu hören, es sei denn, daß eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint. Beantragt der Strafgefangene zum Zwecke einer bedingten Entlassung zum ersten Mal selbst seine Anhörung, so darf diese nur unterbleiben, wenn das Gericht die Entlassung bewilligt. Im Fall seiner Anhörung ist dem Strafgefangenen womöglich auch die Entscheidung durch das Gericht mündlich zu verkünden.
 (2) Soweit es zur Vorhersage über das künftige Verhalten des Verurteilten zweckmäßig erscheint, hat das Gericht hiezu geeignete Auskunftspersonen wie den Anstaltsleiter oder einen von diesem dazu besonders bestellten Strafvollzugsbediensteten und andere im Strafvollzug oder in der Bewährungshilfe tätige Personen sowie erforderlichenfalls auch einen ärztlichen oder psychologischen Sachverständigen zu hören.
-(3) Meldet im Falle der mündlichen Verkündung der Entscheidung der Verurteilte oder der Staatsanwalt, sofern er bei der Verkündung anwesend war, binnen drei Tagen nach der Verkündung eine Beschwerde an, so ist dem Beschwerdeführer und auf Verlangen des Verurteilten dessen Verteidiger eine Abschrift des Beschlusses zuzustellen. In diesem Fall kann er die Beschwerde binnen vierzehn Tagen nach Zustellung näher ausführen. Verzichten der Staatsanwalt und der Verurteilte auf Rechtsmittel gegen den Beschluß oder melden sie innerhalb der hiefür offenstehenden Frist kein Rechtsmittel an, so können das Protokoll über die Vernehmungen nach Abs. 1 und 2 und die Ausfertigung des Beschlusses durch einen vom Vorsitzenden und vom Schriftführer zu unterschreibenden Vermerk ersetzt werden, der die Namen der vernommenen und bei der Vernehmung anwesenden Personen sowie in Schlagworten die für die Entscheidung maßgebenden Umstände zu enthalten hat.
+(3) Meldet im Falle der mündlichen Verkündung der Entscheidung der Verurteilte oder die Staatsanwaltschaft, sofern sie bei der Verkündung vertreten war, binnen drei Tagen nach der Verkündung eine Beschwerde an, so ist dem Beschwerdeführer und auf Verlangen des Verurteilten dessen Verteidiger eine Abschrift des Beschlusses zuzustellen. In diesem Fall kann er die Beschwerde binnen vierzehn Tagen nach Zustellung näher ausführen. Verzichten die Staatsanwaltschaft und der Verurteilte auf Rechtsmittel gegen den Beschluß oder melden sie innerhalb der hiefür offenstehenden Frist kein Rechtsmittel an, so können das Protokoll über die Vernehmungen nach Abs. 1 und 2 und die Ausfertigung des Beschlusses durch einen vom Vorsitzenden und vom Schriftführer zu unterschreibenden Vermerk ersetzt werden, der die Namen der vernommenen und bei der Vernehmung anwesenden Personen sowie in Schlagworten die für die Entscheidung maßgebenden Umstände zu enthalten hat.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40014487","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
@@ -1542,10 +1574,10 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 161. Die Entscheidung darüber, in welcher von mehreren Anstalten für geistig abnorme Rechtsbrecher, für entwöhnungsbedürftige Rechtsbrecher und für gefährliche Rückfallstäter der Vollzug allgemein oder im Einzelfall durchzuführen ist, steht der Vollzugsdirektion zu. Ebenso stehen die Entscheidungen darüber, ob ein Vollzug in den Fällen der §§ 158 Abs. 2, 4 und 5, 159 Abs. 1 und 2 und 160 Abs. 1 und 2 in einer der dort genannten Anstalten und in welcher davon durchzuführen ist, der Vollzugsdirektion zu. § 10 Abs. 1 gilt dem Sinne nach.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12037160","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 162","id":"NOR40093815","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Vollzugsgericht**
-§ 162. (1) Vollzugsgericht (§ 16) ist auch der in Strafsachen tätige Gerichtshof erster Instanz, in dessen Sprengel die mit Freiheitsentziehung verbundene vorbeugende Maßnahme vollzogen wird. § 16 Abs. 1 zweiter und dritter Satz gilt dem Sinne nach.
+§ 162. (1) Vollzugsgericht (§ 16) ist auch das in Strafsachen tätige Landesgericht, in dessen Sprengel die mit Freiheitsentziehung verbundene vorbeugende Maßnahme vollzogen wird. § 16 Abs. 1 zweiter und dritter Satz gilt dem Sinne nach.
 (2) Das Vollzugsgericht nach Abs. 1, in den Fällen des § 24 Abs. 2 des Strafgesetzbuches aber das Vollzugsgericht nach § 16, entscheidet auch:
 - 1. über die Notwendigkeit der Unterbringung oder weiteren Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder in einer Anstalt für gefährliche Rückfallstäter (§§ 24, 25 des Strafgesetzbuches), über die bedingte Entlassung aus einer dieser Anstalten und die damit zusammenhängenden Anordnungen, über den Widerruf der bedingten Entlassung und darüber, daß die bedingte Entlassung endgültig geworden ist, soweit in den §§ 179 und 180 nichts anderes bestimmt wird (§§ 47 bis 52, 54 und 56 des Strafgesetzbuches);
 - 2. über die unbedingte Entlassung aus einer Anstalt für entwöhnungsbedürftige Rechtsbrecher, wenn eine Fortsetzung oder Ergänzung der Entwöhnungsbehandlung keinen Erfolg verspräche (§ 47 des Strafgesetzbuches);
@@ -1660,13 +1692,13 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (3) Die Zeit der Anhaltung in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher ist auch auf Strafen anzurechnen, die nicht zugleich mit der Unterbringung angeordnet worden sind.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12028344","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 179","id":"NOR40093816","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **FÜNFTER TEIL**
 **Verfahren nach bedingter Entlassung**
 **Zuständiges Gericht**
-§ 179. (1) Werden einem Verurteilten im Zusammenhang mit einer bedingten Entlassung Weisungen erteilt oder ein Bewährungshelfer bestellt und nimmt der Verurteilte seinen Wohnsitz oder gewöhnlichen Aufenthalt im Sprengel eines Gerichtshofes erster Instanz, der nicht im selben Bundesland liegt wie das Vollzugsgericht, so geht mit dem Eintritt der Rechtskraft der Entscheidung über die bedingte Entlassung und die damit zusammenhängenden Anordnungen die weitere Zuständigkeit auf diesen Gerichtshof über.
-(2) Über den Widerruf einer bedingten Entlassung aus Anlaß einer neuen Verurteilung entscheidet das nach Maßgabe des § 494a der Strafprozeßordnung 1975 zuständige Gericht.
+§ 179. (1) Werden einem Verurteilten im Zusammenhang mit einer bedingten Entlassung Weisungen erteilt oder ein Bewährungshelfer bestellt und nimmt der Verurteilte seinen Wohnsitz oder gewöhnlichen Aufenthalt im Sprengel eines Landesgerichts, das nicht im selben Bundesland liegt wie das Vollzugsgericht, so geht mit dem Eintritt der Rechtskraft der Entscheidung über die bedingte Entlassung und die damit zusammenhängenden Anordnungen die weitere Zuständigkeit auf dieses Landesgericht über.
+(2) Über den Widerruf einer bedingten Entlassung aus Anlaß einer neuen Verurteilung entscheidet das nach Maßgabe des § 494a StPO zuständige Gericht.
 
 ## § 179a
 <!-- {"label":"§ 179a","id":"NOR40033876","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
@@ -1677,12 +1709,12 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (3) Der Bundesminister für Justiz kann mit gemeinnützigen therapeutischen Einrichtungen oder Vereinigungen über die Höhe der nach Abs. 2 vom Bund zu übernehmenden Kosten Verträge nach bürgerlichem Recht abschließen. Die Vereinbarung von verbindlichen Pauschalbeträgen ist zulässig. Der Bundesminister für Justiz kann die Grundsätze der Pauschalierung mit Verordnung festlegen. Dabei ist insbesondere das Betreuungsangebot der gemeinnützigen therapeutischen Einrichtung oder Vereinigung zu berücksichtigen.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR40023084","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 180","id":"NOR40093817","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 Verfahren
 § 180. (1) Für das Verfahren nach einer bedingten Entlassung gilt § 17 dem Sinne nach.
 (2) Vor der Entscheidung über den Widerruf der bedingten Entlassung hat das Gericht stets in die Akten über das Strafverfahren Einsicht zu nehmen und womöglich den Entlassenen, wenn ein Bewährungshelfer bestellt worden ist, auch diesen zu hören. Vor einer beabsichtigten Verlängerung der Probezeit nach den §§ 53 Abs. 4 oder 54 Abs. 3 des Strafgesetzbuches ist ein ärztlicher oder psychologischer Sachverständiger zu hören. Vor dem Ausspruch, daß die Entlassung endgültig geworden ist, ist der Sicherheitsbehörde, in deren Sprengel sich der Entlassene aufhält, Gelegenheit zur Stellungnahme zu geben. Außerdem ist vor dieser Entscheidung eine Strafregisterauskunft einzuholen und, wenn ein Bewährungshelfer bestellt worden ist, auch dieser zu hören.
-(3) Das Gericht und die Sicherheitsbehörden (§ 177 Abs. 2 der Strafprozeßordnung 1960) können den Entlassenen in vorläufige Verwahrung nehmen, wenn dringender Verdacht besteht, daß Grund zum Widerruf der bedingten Entlassung vorhanden sei, und zu befürchten ist, dass der Entlassene fliehen werde oder die Begehung weiterer mit Strafe bedrohter Handlungen unmittelbar bevorstehe. Die Beschwerde gegen eine vorläufige Verwahrung hat keine aufschiebende Wirkung.
+(3) Wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass die bedingte Entlassung widerrufen und der Entlassene aus diesem Grund flüchten werde (§ 173 Abs. 2 Z 1 und Abs. 3 StPO) oder die Begehung weiterer mit Strafe bedrohter Handlungen unmittelbar bevorsteht, ist seine Festnahme zulässig, zu der die Kriminalpolizei von sich aus berechtigt ist, wenn wegen Gefahr im Verzug eine Anordnung der Staatsanwaltschaft nicht rechtzeitig eingeholt werden kann. Für das weitere Verfahren gelten die Bestimmungen des 9. Hauptstücks sinngemäß mit der Maßgabe, dass die Haft bis zur Entscheidung über den Widerruf einen Monat nicht übersteigen darf.
 (4) Davon, daß eine bedingte Entlassung endgültig geworden ist, ist die Sicherheitsbehörde des Aufenthaltsortes des Entlassenen zu benachrichtigen.
 
 ## § 180a
