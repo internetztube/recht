@@ -1869,11 +1869,11 @@ während der Betriebszeiten zu erfolgen.
 (7) Der Bundesminister für Gesundheit und Frauen hat mit Verordnung die in Betracht kommende Untersuchungsanstalt oder die in Betracht kommenden Untersuchungsanstalten gemäß Abs. 6 - sofern es sich um die Vornahme von Untersuchungen auf Stoffe im Sinne des § 5a handelt, im Einvernehmen mit dem Bundeskanzler - festzulegen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40071282","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 76b","id":"NOR40095736","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-§ 76b. (1) Aufsichtsorgane nach § 76a Abs. 2 haben Ware zu beschlagnahmen, wenn der begründete Verdacht besteht, dass diese Stoffe im Sinne des § 5a enthält, oder diese eine Gefahr für das Leben oder die Gesundheit von Mensch oder Tier darstellen.
-(2) Über die Beschlagnahme hat das Aufsichtsorgan dem bisher Verfügungsberechtigten eine Bescheinigung auszuhändigen, in welcher der Ort der Lagerung sowie Art und Menge der beschlagnahmten Waren anzugeben ist.
-(3) Im Falle der Beschlagnahme ist vom Aufsichtsorgan je nachdem, ob der Verdacht einer gerichtlich strafbaren Handlung oder der Verdacht einer Verwaltungsübertretung vorliegt, vom Gericht oder der Bezirksverwaltungsbehörde unverzüglich ein förmlicher Beschlagnahmebeschluss (Beschlagnahmebescheid) einzuholen.
+§ 76b. (1) Aufsichtsorgane nach § 76a Abs. 2 haben Ware vorläufig zu beschlagnahmen bzw. sicherzustellen, wenn der begründete Verdacht besteht, dass diese Stoffe im Sinne des § 5a enthält, oder diese eine Gefahr für das Leben oder die Gesundheit von Mensch oder Tier darstellen.
+(2) Über die vorläufige Beschlagnahme bzw. Sicherstellung hat das Aufsichtsorgan dem bisher Verfügungsberechtigten eine Bescheinigung auszuhändigen, in welcher der Ort der Lagerung sowie Art und Menge der beschlagnahmten oder sichergestellten Waren anzugeben ist.
+(3) Im Fall der vorläufigen Beschlagnahme hat das Aufsichtsorgan unverzüglich Anzeige an die Bezirksverwaltungsbehörde zu erstatten, im Fall der Sicherstellung jedoch der Staatsanwaltschaft über die Sicherstellung zu berichten, je nachdem ob der Verstoß eine gerichtlich strafbare Handlung oder eine Verwaltungsübertretung darstellt. Im Fall einer Verwaltungsübertretung erlischt die vorläufige Beschlagnahme, wenn nicht binnen vier Wochen ein Beschlagnahmebescheid erlassen wird.
 (4) Hinsichtlich der Kosten einer Untersuchung gilt im Strafverfahren § 381 Abs. 1 Z 3 StPO. Im Verwaltungsstrafverfahren ist im Straferkenntnis dem Bestraften der Ersatz der Kosten der Untersuchung an die jeweilige Untersuchungsanstalt vorzuschreiben.
 
 ## § 77
@@ -2226,14 +2226,14 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 § 95a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40051413","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 96","id":"NOR40095738","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 § 96. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in Abs. 2 nicht anderes bestimmt ist, der Bundesminister für Gesundheit und Frauen betraut und zwar
 - 1. hinsichtlich des § 59 Abs. 3 und des § 60 Abs. 7 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und
 - 2. hinsichtlich des § 79 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Mit der Vollziehung
 - 1. des § 5a und § 68a sowie des § 76a Abs. 6 und 7 - soweit es sich um die Untersuchung auf Stoffe im Sinne des § 5a handelt - ist der Bundeskanzler und
-- 2. des § 76b Abs. 3 - sofern es sich um einen Beschlagnahmebeschluss handelt - und der §§ 84a und 85a dieses Bundesgesetzes ist der Bundesminister für Justiz
+- 2. des § 76b Abs. 3 - sofern es sich um eine Sicherstellung oder Beschlagnahme im Verfahren nach der Strafprozessordnung 1975, BGBl. Nr. 631/1975 handelt - und der §§ 84a und 85a dieses Bundesgesetzes ist der Bundesminister für Justiz
 betraut.
 
 ## § 97
