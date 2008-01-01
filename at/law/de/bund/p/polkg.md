@@ -89,16 +89,17 @@ language_status: "official"
 § 6. Die Sicherheitsbehörden sind ermächtigt, zur Wahrnehmung der Aufgaben nach § 1 Abs. 1 Amtshilfe in Anspruch zu nehmen. Sie dürfen hiebei nur um Maßnahmen ersuchen, zu denen sie zur Erfüllung der Aufgabe, die dem Ersuchen zugrunde liegt, auch selbst ermächtigt wären. Ausländische Sicherheitsbehörden, denen ausschließlich Gefahrenerforschung obliegt, dürfen für Zwecke der kriminalpolizeilichen Amtshilfe nicht in Anspruch genommen werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12066125","since":"1997-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR40093362","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
 **Verfahren**
 § 7. (1) Nachgeordnete Sicherheitsbehörden nehmen Amtshilfe im Wege des Bundesministers für Inneres in Anspruch. Dieser ist ermächtigt, die ihm hiefür übermittelten Daten zu verwenden oder von der weiteren Übermittlung auszunehmen, soweit dies erforderlich ist, um die Amtshilfe bindendem Völkerrecht entsprechend in Anspruch nehmen zu können.
 (2) Eine nachgeordnete Sicherheitsbehörde, deren Sprengel an jenen einer regionalen ausländischen Sicherheitsbehörde grenzt, darf von dieser Amtshilfe unmittelbar in Anspruch nehmen, es sei denn, die Inanspruchnahme der Amtshilfe hätte nach bindendem Völkerrecht oder zufolge einer Weisung des Bundesministers für Inneres im Wege einer zentralen Stelle zu geschehen.
 (3) Jede nachgeordnete Sicherheitsbehörde ist ermächtigt, bei Gefahr im Verzug Amtshilfe in Anspruch zu nehmen; hievon ist jedoch der Bundesminister für Inneres unverzüglich zu unterrichten.
 (4) Der Bundesminister kann in diesen Fällen die ausländische Sicherheitsbehörde oder die Sicherheitsorganisation ersuchen, die Amtshilfe direkt einer nachgeordneten Sicherheitsbehörde zu leisten und diese ermächtigen, die Amtshilfe auf diesem Wege anzunehmen.
+(5) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe durch das Verwenden von Daten, die von ausländischen Sicherheitsbehörden und Sicherheitsorganisationen in gemeinsam geführten Informationssammlungen verarbeitet werden, unmittelbar in Anspruch zu nehmen. Besondere Bestimmungen in völkerrechtlichen Verträgen bleiben davon unberührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12066126","since":"1997-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40093363","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
 **3. Abschnitt**
 **Gemeinsame Bestimmungen**
@@ -107,7 +108,7 @@ language_status: "official"
 (2) Wenn Grund zur Annahme besteht, daß
 - 1. hiedurch die öffentliche Ordnung oder andere wesentliche Interessen der Republik Österreich verletzt werden oder
 - 2. überwiegende schutzwürdige Interessen des Betroffenen oder Dritter verletzt werden, insbesondere jene Rechte, die im internationalen Pakt über bürgerliche und politische Rechte (BGBl. Nr. 591/1978) gewährt werden oder
-- 3. die ersuchende Sicherheitsbehörde oder -organisation nicht für den gebotenen Schutz des Privatlebens (Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, und § 1 des Datenschutzgesetzes, BGBl. Nr. 565/1978) des Betroffenen Sorge tragen oder ausdrückliche datenschutzrechtliche Auflagen der ersuchten Behörde mißachten werde,
+- 3. die ersuchende Sicherheitsbehörde oder -organisation nicht für den gebotenen Schutz des Privatlebens (Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, und § 1 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999) des Betroffenen Sorge tragen oder ausdrückliche datenschutzrechtliche Auflagen der ersuchten Behörde mißachten werde,
 hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterbleiben. Für Mitgliedstaaten des Schengener Durchführungsübereinkommens oder des Europol-Übereinkommens sowie bei internationalen Fahndungen über richterlichen Auftrag kommen für eine solche Annahme nur bestimmte Tatsachen des Einzelfalls in Betracht.
 (3) Die Übermittlung personenbezogener Daten an Sicherheitsorganisationen oder ausländische Sicherheitsbehörden ist nur zulässig, wenn ihnen auferlegt ist,
 - 1. die übermittelten Daten ohne Zustimmung der übermittelnden Behörde zu keinen anderen als den der Übermittlung zugrundeliegenden Zwecken zu verwenden,
