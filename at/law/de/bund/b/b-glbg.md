@@ -441,7 +441,7 @@ Zusammensetzung der Senate
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40089090","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 23a","id":"NOR40093849","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Gutachten
 § 23a. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat der damit befasste Senat der Kommission ein Gutachten zu erstatten,
@@ -471,11 +471,11 @@ behauptet,
   - a) die Diskriminierung zu beenden und
   - b) die für die Verletzung des Gebotes verantwortliche Bundesbedienstete oder den für die Verletzung des Gebotes verantwortlichen Bundesbediensteten nach den dienst- oder disziplinarrechtlichen Vorschriften zu verfolgen.
 (9) Betreffen die Vorschläge nach Abs. 7 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
-1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 11a aufzunehmen.
+1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 12a aufzunehmen.
 (10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40089091","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 24","id":"NOR40100106","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 § 24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
@@ -624,7 +624,7 @@ Aufgaben der Kontaktfrauen (Frauenbeauftragten)
 - 3. die Verfolgung von Pflichtverletzungen nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40089097","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 37","id":"NOR40100107","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **2. Hauptstück**
 **Verfahren**
@@ -673,16 +673,26 @@ Aufgaben der Kontaktfrauen (Frauenbeauftragten)
 - 2. die ihnen obliegenden Amtspflichten grob verletzt oder dauernd vernachlässigt haben.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40052872","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 40","id":"NOR40093850","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-III. Teil
-Sonderbestimmungen
-1. Abschnitt
-Sonderbestimmungen für Landeslehrerinnen und Landeslehrer
-Anwendungsbereich
-§ 40. Die §§ 1 bis 9 und 13 bis 20b dieses Bundesgesetzes sind auf Lehrerinnen und Lehrer an öffentlichen Pflichtschulen und an land- und forstwirtschaftlichen Berufs- und Fachschulen (§ 1 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, § 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172 und § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969) mit der Maßgabe anzuwenden, dass
-- 1. soweit darin den Dienstbehörden des Bundes Zuständigkeiten zukommen, an deren Stelle die landesgesetzlich berufenen Organe (Dienstbehörden) treten, und
-- 2. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind.
+**III. Teil**
+**Sonderbestimmungen**
+**1. Abschnitt**
+**Sonderbestimmungen für Landeslehrerinnen und Landeslehrer**
+**Anwendungsbereich**
+§ 40. Die §§ 1 bis 9, 11 bis 11d, 13 bis 20b, 23, 23a Abs. 1 bis 8, 25, 27, 29, 31, 35 und 36 dieses Bundesgesetzes sind auf Lehrerinnen und Lehrer an öffentlichen Pflichtschulen und an land- und forstwirtschaftlichen Berufs- und Fachschulen (§ 1 des Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 302/1984, § 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 296/1985, § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969) mit der Maßgabe anzuwenden, dass
+- 1. sich der enthaltene Verweis auf Bundesbedienstete auf in öffentlichen Pflichtschulen und an land- und forstwirtschaftlichen Berufs- und Fachschulen verwendete Landeslehrerinnen und Landeslehrer bezieht,
+- 2. an die Stelle des Begriffes „Bund“ der Begriff „Land“ im jeweils richtigen grammatikalischen Zusammenhang tritt,
+- 3. an die Stelle der Wortfolge „Dienststellenleiterin oder Dienststellenleiter“ die Wortfolge „Schulleiterin oder Schulleiter“ im jeweils richtigen grammatikalischen Zusammenhang tritt,
+- 4. „Zentralstelle“ im Sinne dieses Bundesgesetzes jeweils jene Behörde ist, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist,
+- 5. „Ressorts“ im Sinne dieses Bundesgesetzes die Zentralstellen mit den ihnen nachgeordneten Dienststellen sind,
+- 6. „Dienststellen“ im Sinne dieses Bundesgesetzes alle öffentlichen Pflichtschulen und land- und forstwirtschaftlichen Berufs- und Fachschulen sind,
+- 7. an Stelle der Verlautbarung im Bundesgesetzblatt II die Verlautbarung im entsprechenden Kundmachungsorgan des Landes vorzunehmen ist,
+- 8. an die Stelle der „Kommission“ bzw. ihrer Senate das landesgesetzlich zur Wahrnehmung der Aufgaben der Gleichbehandlungskommission berufene Organ tritt,
+- 9. die Aufgaben der Gleichbehandlungsbeauftragten von jener Person oder jenen Personen wahrzunehmen sind, die dafür von den landesgesetzlich hiezu berufenen Organen bestellt werden,
+- 10. die Aufgaben der Arbeitsgruppen und deren Vorsitzenden von Organisationseinheiten, die aus den gemäß Z 9 bestellten Personen gebildet werden, oder, sofern nur eine solche Person bestellt worden ist, von dieser wahrzunehmen sind,
+- 11. an Stelle der Veröffentlichung auf der Homepage des Bundeskanzleramtes die Veröffentlichung auf einer entsprechenden Homepage des Landes zu erfolgen hat und
+- 12. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40052873","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
