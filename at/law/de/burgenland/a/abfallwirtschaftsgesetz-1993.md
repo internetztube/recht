@@ -111,13 +111,13 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 (3) Bei Vorliegen der Bedingungen des § 4 Abs. 2 Z 2 hat die Landesregierung durch Verordnung Gebiete zu bezeichnen, in denen bestimmte Abfälle einer Verwertung unter Angabe einer Verwertungsmöglichkeit zuzuführen. sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40000592","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
+<!-- {"label":"§ 7","id":"LBG40008099","since":"2008-01-01","amended_by":"LGBl. Nr. 7/2008"} -->
 
 **III. Abschnitt**
-**Planung und Vollziehung der abfallwirtschaftlichen Aufgaben**
+**Planung und Vollziehung der Abfallwirtschaftlichen Aufgaben**
 **§ 7**
 **Landes-Abfallwirtschaftsplan**
-(1) Zur Umsetzung der in diesem Gesetz vorgegebenen Ziele und Grundsätze (§ 4) hat die Landesregierung nach Anhörung des Burgenländischen Müllverbandes, der Interessenvertretungen der Gemeinden, der Kammer für Arbeiter und Angestellte für das Burgenland, der Wirtschaftskammer Burgenland, der Burgenländischen Landwirtschaftskammer und des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland einen Landes-Abfallwirtschaftsplan unter Bedachtnahme auf die abfallwirtschaftliche Planung des Bundes zu erstellen und zu veröffentlichen. Dieser Plan ist längstens alle drei Jahre nach Anhörung derselben Einrichtungen fortzuschreiben.
+(1) Zur Umsetzung der in diesem Gesetz vorgegebenen Ziele und Grundsätze (§ 4) hat die Landesregierung nach Anhörung des Burgenländischen Müllverbandes, der Interessenvertretungen der Gemeinden, der Kammer für Arbeiter und Angestellte für das Burgenland, der Wirtschaftskammer Burgenland, der Burgenländischen Landwirtschaftskammer und des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland einen Landes-Abfallwirtschaftsplan unter Bedachtnahme auf die abfallwirtschaftliche Planung des Bundes zu erstellen und zu veröffentlichen. Die Landesregierung hat neben der Bestandsaufnahme gemäß Abs. 2 Z 1 längstens alle fünf Jahre zu prüfen, ob der Landes-Abfallwirtschaftsplan aufgrund einer wesentlichen Änderung der für die Abfallwirtschaftsplanung bedeutsamen Verhältnisse anzupassen ist. Erforderlichenfalls ist der Landes-Abfallwirtschaftsplan anzupassen.
 (2) Der Landes-Abfallwirtschaftsplan hat mindestens zu umfassen:
 - 1. eine Bestandsaufnahme der Situation der Abfallwirtschaft im Burgenland
 - 2. die aus § 4 abgeleiteten konkreten Vorgaben
@@ -131,7 +131,8 @@ Bestehen begründete Zweifel, ob eine Sache Abfall im Sinne dieses Gesetzes ist 
 (3) Die Festlegungen und Bezeichnungen gemäß Abs. 2 Z 2, 5 und 6 haben durch Verordnung zu erfolgen. Die Fläche der gemäß Abs. 2 Z 6 festzulegenden Standorte muß in Lageplänen parzellenscharf bezeichnet werden.
 (4) Aus dem Landes-Abfallwirtschaftsplan erwachsen keine Rechtsansprüche; er ersetzt auch nicht die für die Errichtung oder den Betrieb einer Abfallbehandlungsanlage erforderlichen behördlichen Bewilligungen.
 (5) Die Landesregierung hat dem Landtag jeweils anläßlich der Fortschreibung (Absatz 1) des Landes-Abfallwirtschaftsplanes über die auf Grund des Landes-Abfallwirtschaftsplanes getroffenen Maßnahmen zu berichten (Landes-Abfallwirtschaftsplan).
-(6) Der Landes-Abfallwirtschaftsplan ist hinsichtlich Abs. 2 Z 6 für die Gemeinde rechtsverbindlich.
+(6) Bei Vorliegen der sinngemäßen Voraussetzungen des § 10a Burgenländisches Raumplanungsgesetz, LGBl. Nr. 18/1969, in der jeweils geltenden Fassung, sind der Landes-Abfallwirtschaftsplan und die Verordnung gemäß Abs. 3 vor Erlassung oder Änderung einer Umweltprüfung nach den §§ 10a bis 10g Burgenländisches Raumplanungsgesetz und dazu ergangenen Verordnungen der Landesregierung zu unterziehen. Der Entwurf des Landes-Abfallwirtschaftsplans ist beim Amt der Burgenländischen Landesregierung mindestens einen Monat zur allgemeinen Einsicht aufzulegen und im Internet auf der Homepage des Landes Burgenland abrufbar zu halten.
+(7) Der von der Landesregierung beschlossene Landes-Abfallwirtschaftsplan und die Verordnung gemäß Abs. 3 sind beim Amt der Burgenländischen Landesregierung zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf der Homepage des Amtes der Burgenländischen Landesregierung für die Allgemeinheit abrufbar zu halten. Im Amtsblatt für das Land Burgenland ist auf die Auflage beim Amt der Burgenländischen Landesregierung und die Fundstelle im Internet hinzuweisen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40000593","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
@@ -816,8 +817,17 @@ Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach d
 (7) Die erstmalige Einberufung der Verbandsversammlung sowie die Wahl der Verbandsorgane haben ehestmöglich, längstens jedoch innerhalb von drei Monaten nach Inkrafttreten (§ 71) zu erfolgen. Soweit Organe des Verbandes zum Zeitpunkt des Inkrafttretens dieses Gesetzes noch nicht gewählt sind, haben der bisherige Obmann und Obmannstellvertreter des Burgenländischen Müllverbandes einvernehmlich bis zur Beschlußfassung gemäß § 45 Abs. 1 Z 1 die laufenden unaufschiebbaren Geschäfte des Verbandes zu führen.
 (8) Alle im Zeitpunkt des Inkrafttretens dieses Gesetzes anhängigen Verfahren sind nach den bisherigen Rechtsvorschriften weiterzuführen. Strafverfahren nur, wenn dies für den Beschuldigten günstiger ist.
 
+## § 70a
+<!-- {"label":"§ 70a","id":"LBG40008100","since":"2008-01-01","amended_by":"LGBl. Nr. 7/2008"} -->
+
+**§ 70a**
+**Umsetzungshinweise**
+Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften umgesetzt:
+- 1. Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21. 07. 2001 S. 30.
+- 2. Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung und den Zugang zu Gerichten, ABl. Nr. L 156 vom 25. 06. 2003 S. 17.
+
 ## § 71
-<!-- {"label":"§ 71","id":"LBG12005010","since":"1994-01-01"} -->
+<!-- {"label":"§ 71","id":"LBG40008101","since":"2008-01-01","amended_by":"LGBl. Nr. 7/2008"} -->
 
 **§ 71**
 **Schlußbestimmungen**
@@ -826,6 +836,7 @@ Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach d
 - 1. (Verfassungsbestimmung) Müllgesetz 1989, LGBl. Nr. 15,
 - 2. Müllgebührengesetz, LGBl. Nr. 4/1975.
 (3) Der Landes-Abfallwirtschaftsplan (§ 7) ist längstens innerhalb von zwei Jahren ab Inkrafttreten dieses Gesetzes zu erstellen und zu veröffentlichen.
+(4) Die Neufassung des § 7 Abs. 1 und 6 sowie die Einfügung des § 7 Abs. 7 und des § 70a durch die Novelle LGBl. Nr. 7/2008 treten mit 1. Jänner 2008 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007497","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->
