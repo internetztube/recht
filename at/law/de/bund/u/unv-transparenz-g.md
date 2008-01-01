@@ -43,7 +43,7 @@ erteilt werden.
 (BGBl. Nr. 545/1980, Art. I Z 3)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40000017","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"§ 3a","id":"NOR40094036","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 3a. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Landesregierungen und in Wien der Bürgermeister sowie die weiteren Mitglieder des Stadtsenates sind verpflichtet, jedes zweite Jahr sowie innerhalb von drei Monaten nach Amtsantritt und nach Ausscheiden aus ihrem Amt dem Präsidenten des Rechnungshofes ihre Vermögensverhältnisse offenzulegen.
 (2) Offenzulegen sind:
@@ -51,7 +51,7 @@ erteilt werden.
 - 2. das Kapitalvermögen im Sinne des § 69 Abs. 1 Z 1 des Bewertungsgesetzes 1955 in einer Summe;
 - 3. Unternehmen und Anteilsrechte an Unternehmen unter Bezeichnung der Firma;
 - 4. die Verbindlichkeiten in einer Summe.
-(3) Der Präsident des Rechnungshofes hat im Fall außergewöhnlicher Vermögenszuwächse dem Präsidenten des Nationalrates beziehungsweise dem Präsidenten des Landtages zu berichten; diese können auch vom Präsidenten des Rechnungshofes jederzeit eine Berichterstattung verlangen. Zum Zweck der Berichterstattung kann der Präsident des Rechnungshofes die Vorlage des Vermögensteuerbescheides einer der im Abs. 1 genannten Personen verlangen.
+(3) Der Präsident des Rechnungshofes hat im Fall außergewöhnlicher Vermögenszuwächse dem Präsidenten des Nationalrates beziehungsweise dem Präsidenten des Landtages zu berichten; diese können auch vom Präsidenten des Rechnungshofes jederzeit eine Berichterstattung verlangen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12010554","since":"1983-06-24"} -->
@@ -118,8 +118,8 @@ erteilt werden.
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40000019","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"§ 13","id":"NOR40094037","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 13. (Verfassungsbestimmung) (1) § 2 (ausgenommen hinsichtlich der Amtsführenden Präsidenten des Landesschulrates oder des Stadtschulrates für Wien) und § 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft. Hinsichtlich der Amtsführenden Präsidenten des Landesschulrates (des Stadtschulrates für Wien) tritt § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
-(2) § 6a gilt für jene Mitglieder eines allgemeinen Vertretungskörpers, die nach dem 1. August 1997 als solche angelobt werden.
+§ 13. (Verfassungsbestimmung) (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 17, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 17, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) § 11 ist nicht anzuwenden, soweit ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, oder ein Überweisungsbetrag gemäß § 49h Abs. 3 des Bezügegesetzes, BGBl. Nr. 273/1972, oder entsprechender landesgesetzlicher Regelungen zu leisten ist.
