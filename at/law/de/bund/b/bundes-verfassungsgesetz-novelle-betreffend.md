@@ -46,31 +46,6 @@ Auf die Bundes-Gartenbaufachschule in Wien-Schönbrunn, die Bundeslehr- und Vers
 **Artikel V**
 Im Rahmen der Gewährung von Subventionen zum Personalaufwand konfessioneller land- und forstwirtschaftlicher Privatschulen obliegt es nach Maßgabe der gesetzlichen Vorschriften dem zuständigen Bundesminister, die Aufteilung der diesen Schulen zur Verfügung zu stellenden Lehrerdienstposten auf die einzelnen Schulen vorzunehmen. Die Gebietskörperschaft, welche die Diensthoheit über die Lehrer für die entsprechenden öffentlichen Schulen ausübt, ist verpflichtet, nach Maßgabe der bundesgesetzlichen Vorschriften über die Subventionierung die Zuweisung der einzelnen Lehrer an die Schulen durchzuführen.
 
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12008081","since":"1975-04-28"} -->
-
-**Artikel VI**
-(1) Auf die im Zeitpunkt des Inkrafttretens dieses Bundesverfassungsgesetzes geltenden Rechtsvorschriften, die Angelegenheiten betreffen, für die dieses Bundesverfassungsgesetz die Zuständigkeit zur Gesetzgebung und Vollziehung regelt, sind die Bestimmungen der §§ 2 bis 6 des Übergangsgesetzes vom 1. Oktober 1920 in der Fassung des BGBl. Nr. 368 vom Jahre 1925, des BGBl. Nr. 393 vom Jahre 1929 und des BGBl. Nr. 444 vom Jahre 1974 sinngemäß anzuwenden.
-(2) Soweit Rechtsvorschriften im Sinne des Abs. 1 auf Grund des § 42 des Übergangsgesetzes vom 1. Oktober 1920 in seiner jeweiligen Fassung durch übereinstimmende Gesetze des Bundes und der einzelnen Länder oder der einzelnen Länder und des Bundes erlassen worden sind, gelten folgende Bestimmungen:
-- a) Ist in der Angelegenheit, welche die gesetzliche Regelung betrifft, auf Grund des vorliegenden Bundesverfassungsgesetzes die Gesetzgebung Bundessache, so tritt das Landesgesetz außer Kraft. Die Geltung des mit diesem Landesgesetz übereinstimmenden Bundesgesetzes ist von dem außer Kraft tretenden Landesgesetz nicht mehr abhängig.
-- b) Ist in der Angelegenheit, welche die gesetzliche Regelung betrifft, auf Grund des vorliegenden Bundesverfassungsgesetzes die Gesetzgebung ausschließlich oder hinsichtlich der Erlassung von Ausführungsgesetzen Landessache, so tritt das Bundesgesetz außer Kraft. Die Geltung des mit diesem Bundesgesetz übereinstimmenden Landesgesetzes ist von dem außer Kraft tretenden Bundesgesetz nicht mehr abhängig.
-
-## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12008082","since":"1975-04-28"} -->
-
-**Artikel VII**
-Mit dem Wirksamwerden dieses Bundesverfassungsgesetzes treten folgende bundesverfassungsgesetzliche Vorschriften, soweit sie sich auf das land- und forstwirtschaftliche Schulwesen beziehen, außer Kraft:
-- a) § 42 des Übergangsgesetzes vom 1. Oktober 1920 in der Fassung des BGBl. Nr. 368/1925 und des BGBl. Nr. 393/1929;
-- b) das Lehrerdienstrechts-Kompetenzgesetz, BGBl. Nr. 88/1948;
-- c) das Schulerhaltungs-Kompetenzgesetz, BGBl. Nr. 162/1955;
-- d) Art. XII der Bundes-Verfassungsgesetznovelle 1974, BGBl. Nr. 444/1974.
-
-## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12008088","since":"1975-04-28"} -->
-
-**Artikel VIII**
-Dieses Bundesverfassungsgesetz tritt am 28. April 1975 in Kraft.
-
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12008089","since":"1975-04-28"} -->
 

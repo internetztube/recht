@@ -42,27 +42,11 @@ language_status: "official"
 - a) Die gemäß Abs. 2 zu erstellenden Dienstpostenpläne der Länder. Die Zustimmung kann aus dem Grunde einer zu geringen Landesdurchschnittszahl der Schüler je Klasse nicht verweigert werden, wenn sie bei Volks- und Hauptschulen, polytechnischen Lehrgängen und bei gewerblichen, kaufmännischen oder hauswirtschaftlichen Berufsschulen mindestens 30, bei Sonderschulen mindestens 15 beträgt.
 - b) Alle im freien Ermessen liegenden Personalmaßnahmen über die im Abs. 1 genannten Lehrer, die finanzielle Auswirkungen nach sich ziehen. Das zuständige Bundesministerium hat jedoch im Einvernehmen mit dem Bundesministerium für Finanzen jene im freien Ermessen liegenden Personalmaßnahmen festzustellen, die ihrer Geringfügigkeit wegen ohne eine solche Zustimmung getroffen werden können.
 
-## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12006109","since":"1962-07-18"} -->
-
-**Artikel V.**
-Bis zum Inkrafttreten des im Artikel 81b Abs. 3 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung dieses Bundesverfassungsgesetzes genannten Bundesgesetzes sind außer den Vorschriften des Gesetzes vom 28. Juli 1917, RGBl. Nr. 319 (Lehrerdienstpragmatik), über die bei den Landesschulräten einzurichtenden Qualifikations- und Disziplinarkommissionen auch die Bestimmungen der Verordnung vom 4. April 1918, RGBl. Nr. 133, als bundesgesetzliche Vorschriften weiterhin anzuwenden.
-
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12006110","since":"1962-07-18"} -->
 
 **Artikel VI.**
 Im Rahmen der Gewährung von Subventionen zum Personalaufwand konfessioneller Privatschulen obliegt es nach Maßgabe der gesetzlichen Vorschriften dem zuständigen Bundesminister, die Aufteilung der diesen Schulen zur Verfügung zu stellenden Lehrerdienstposten auf die einzelnen Schulen vorzunehmen. Die Gebietskörperschaft, welche die Diensthoheit über die Lehrer für die entsprechenden öffentlichen Schulen ausübt, ist verpflichtet, nach Maßgabe der bundesgesetzlichen Vorschriften über die Subventionierung die Zuweisung der einzelnen Lehrer an die Schulen durchzuführen.
-
-## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12006111","since":"1962-07-18"} -->
-
-**Artikel VII.**
-(1) Auf die im Zeitpunkte des Inkrafttretens dieses Bundesverfassungsgesetzes geltenden Rechtsvorschriften, die Angelegenheiten betreffen, für die dieses Bundesverfassungsgesetz die Zuständigkeit zur Gesetzgebung und Vollziehung regelt, sind die Bestimmungen der §§ 2 bis 6 des Übergangsgesetzes vom 1. Oktober 1920 in der Fassung des BGBl. Nr. 368 vom Jahre 1925 und des BGBl. Nr. 393 vom Jahre 1929 sinngemäß anzuwenden.
-(2) Soweit Rechtsvorschriften im Sinne des Abs. 1 auf Grund des § 42 des Übergangsgesetzes vom 1. Oktober 1920 in seiner jeweiligen Fassung durch übereinstimmende Gesetze des Bundes und der einzelnen Länder oder der einzelnen Länder und des Bundes erlassen worden sind, gelten folgende Bestimmungen:
-- a) Ist in der Angelegenheit, welche die gesetzliche Regelung betrifft, auf Grund des vorliegenden Bundesverfassungsgesetzes die Gesetzgebung Bundessache, so tritt das Landesgesetz außer Kraft. Die Geltung des mit diesem Landesgesetz übereinstimmenden Bundesgesetzes ist von dem außer Kraft tretenden Landesgesetz nicht mehr abhängig.
-- b) Ist in der Angelegenheit, welche die gesetzliche Regelung betrifft, auf Grund des vorliegenden Bundesverfassungsgesetzes die Gesetzgebung ausschließlich oder hinsichtlich der Erlassung von Ausführungsgesetzen Landessache, so tritt das Bundesgesetz außer Kraft. Die Geltung des mit diesem Bundesgesetz übereinstimmenden Landesgesetzes ist von dem außer Kraft tretenden Bundesgesetz nicht mehr abhängig.
-(3) Soweit es sich bei den unter Abs. 2 lit. b fallenden gesetzlichen Regelungen um landesgesetzliche Vorschriften über die Organisation der Schulaufsicht des Bundes in den Ländern handelt, treten sie außer Kraft.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12006112","since":"1962-07-18"} -->
@@ -79,21 +63,6 @@ können Änderungen der Gesetzeslage bis zu einer anderweitigen bundesverfassung
 
 **Artikel IX.**
 Die Kompetenzbestimmungen der §§ 2 und 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, werden durch dieses Bundesverfassungsgesetz nicht berührt.
-
-## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12006114","since":"1962-07-18"} -->
-
-**Artikel X.**
-Mit dem Wirksamwerden dieses Bundesverfassungsgesetzes treten folgende bundesverfassungsgesetzlichen Vorschriften, soweit sie sich nicht auf das land- und forstwirtschaftliche Schulwesen beziehen, außer Kraft:
-- a) § 42 des Übergangsgesetzes vom 1. Oktober 1920 in der Fassung des BGBl. Nr. 368 vom Jahre 1925 und des BGBl. Nr. 393 vom Jahre 1929;
-- b) das Bundesverfassungsgesetz vom 21. April 1948, BGBl. Nr. 88, betreffend den Wirkungsbereich des Bundes und der Länder auf dem Gebiete des Dienstrechtes der Schulaufsichtsbeamten sowie der Lehrer öffentlicher Schulen (Lehrerdienstrechts-Kompetenzgesetz);
-- c) das Bundesverfassungsgesetz vom 13. Juli 1955, BGBl. Nr. 162, womit die Zuständigkeit des Bundes und der Länder zur Gesetzgebung und Vollziehung auf dem Gebiete der Errichtung, Erhaltung und Auflassung öffentlicher Schulen, Kindergärten und Horte geregelt wird (Schulerhaltungs-Kompetenzgesetz).
-
-## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12006115","since":"1962-07-18"} -->
-
-**Artikel XI.**
-Dieses Bundesverfassungsgesetz tritt mit 18. Juli 1962 in Kraft. Jedoch können schon ab dem der Kundmachung dieses Bundesverfassungsgesetzes folgenden Tag gesetzliche Vorschriften erlassen werden, die der in diesem Bundesverfassungsgesetz verfügten Zuständigkeitsverteilung entsprechen.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12006116","since":"1962-07-18"} -->
