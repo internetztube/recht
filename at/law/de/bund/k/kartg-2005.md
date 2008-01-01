@@ -776,19 +776,19 @@ sofern sie keine Preisbindung enthalten und den Wettbewerb nicht ausschließen. 
 § 85. Soweit die Mitgliedstaaten nach Art. 15 Abs. 2 der Verordnung 1/2003 zur Übermittlung einer Kopie schriftlicher Urteile verpflichtet sind, hat das entscheidende Gericht gleichzeitig mit der Zustellung an die Parteien eine Urteilsausfertigung der Bundeswettbewerbsbehörde zwecks Weiterleitung an die Kommission zuzustellen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40065871","since":"2006-01-01"} -->
+<!-- {"label":"§ 86","id":"NOR40093915","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-VII. Hauptstück
-Schlussbestimmungen
-In-Kraft-Treten
-§ 86. (1) (Verfassungsbestimmung) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+**VII. Hauptstück**
+**Schlussbestimmungen**
+**In-Kraft-Treten**
+§ 86. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 83, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie werden jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes wirksam.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40065872","since":"2006-01-01"} -->
+<!-- {"label":"§ 87","id":"NOR40093916","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Außer-Kraft-Treten
-§ 87. (1) (Verfassungsbestimmung) Mit 31. Dezember 2005 tritt das Kartellgesetz 1988, BGBl. Nr. 600/1988, außer Kraft; die Anlage zum Kartellgesetz 1988 (Anm.: es gibt keine Anlage zum Kartellgesetz 1988) gilt jedoch als Anlage zu diesem Bundesgesetz weiter.
+**Außer-Kraft-Treten**
+§ 87. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 1 Z 30 und Art. 2 § 2 Abs. 2 Z 83, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) Die §§ 142 bis 143c KartG 1988 sind auf Sachverhalte, die vor dem In-Kraft-Treten dieses Bundesgesetzes verwirklicht worden sind, weiterhin anzuwenden; die §§ 29 bis 33 sind auf diese Sachverhalte nicht anzuwenden.
 (3) Für Sachverhalte, die vor dem In-Kraft-Treten der Kartellgesetznovelle 2002, BGBl. I Nr. 62/2002, verwirklicht worden sind, gilt weiterhin deren Art. V Abs. 6 und 7.
 
