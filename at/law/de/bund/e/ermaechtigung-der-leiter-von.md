@@ -23,14 +23,15 @@ language_status: "official"
 werden ermächtigt, in den einzelnen Finanzjahren des jeweiligen Projektzeitraumes bis 31.Dezember 2010 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr.213/1986, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.89/2006, zu leisten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40086154","since":"2007-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40094392","since":"2008-01-01","amended_by":"BGBl. II Nr. 399/2007"} -->
 
-§ 2. Die Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheiten
-- 1. Justizanstalt St. Pölten (Verordnung des Bundesministers für Justiz über die Bestimmung der Justizanstalt St. Pölten als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 623/2003),
-- 2. Justizanstalt Sonnberg (Verordnung des Bundesministers für Justiz über die Bestimmung der Justizanstalt Sonnberg als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 624/2003),
-- 3. Justizanstalt Leoben (Verordnung des Bundesministers für Justiz über die Bestimmung der Justizanstalt Leoben als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 625/2003),
-- 4. Justizanstalt Graz-Jakomini (Verordnung der Bundesministerin für Justiz über die Bestimmung der Justizanstalt Graz-Jakomini als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 513/2004),
-werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes vom 1. Jänner 2004 bis 31. Dezember 2007 überplanmäßige Ausgaben nach Maßgabe des § 17a Abs. 3 BHG zu leisten.
+§2. Die Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheiten
+- 1. Justizanstalt St. Pölten (Verordnung der Bundesministerin für Justiz über die Bestimmung der Justizanstalt St. Pölten als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.394/2007),
+- 2. Justizanstalt Sonnberg (Verordnung des Bundesministerin für Justiz über die Bestimmung der Justizanstalt Sonnberg als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.393/2007),
+- 3. Justizanstalt Leoben (Verordnung des Bundesministerin für Justiz über die Bestimmung der Justizanstalt Leoben als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.392/2007),
+- 4. Justizanstalt Graz-Jakomini (Verordnung der Bundesministerin für Justiz über die Bestimmung der Justizanstalt Graz-Jakomini als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.391/2007),
+- 5. Heeresunteroffziersakademie (Verordnung des Bundesministers für Landesverteidigung über die Anwendung der Flexibilisierungsklausel auf die Heeresunteroffiziersakademie, BGBl.II Nr.370/2007),
+werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes vom 1.Jänner 2008 bis 31.Dezember 2010 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 BHG zu leisten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40086155","since":"2007-01-01"} -->
