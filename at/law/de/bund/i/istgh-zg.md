@@ -402,11 +402,11 @@ Ausgenommen sind:
 (3) Rechtskräftige Entscheidungen des Internationalen Strafgerichtshofs auf Rückstellung von Eigentum oder Erträgen aus strafbaren Handlungen gelten als Erkenntnisse auswärtiger Gerichte, die die Bedingungen des § 79 Abs. 2 der Exekutionsordnung erfüllen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40034559","since":"2002-10-01"} -->
+<!-- {"label":"§ 43","id":"NOR40100456","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-SIEBENTER ABSCHNITT
-Wirkung der Entscheidungen des Internationalen Strafgerichtshofs
-§ 43. (Verfassungsbestimmung) Ein rechtskräftiges Urteil des Internationalen Strafgerichtshofs begründet in Verfahren vor den österreichischen Gerichten wegen Schadenersatzes des Opfers gegenüber dem Verurteilten den vollen Beweis dessen, was darin auf Grund eines Beweisverfahrens festgestellt wird. Der Beweis der Unrichtigkeit der Feststellungen ist zulässig.
+**SIEBENTER ABSCHNITT**
+**Wirkung der Entscheidungen des Internationalen Strafgerichtshofs**
+§ 43. Ein rechtskräftiges Urteil des Internationalen Strafgerichtshofs begründet in Verfahren vor den österreichischen Gerichten wegen Schadenersatzes des Opfers gegenüber dem Verurteilten den vollen Beweis dessen, was darin auf Grund eines Beweisverfahrens festgestellt wird. Der Beweis der Unrichtigkeit der Feststellungen ist zulässig.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40034560","since":"2002-10-01"} -->
