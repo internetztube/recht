@@ -167,7 +167,7 @@ Dauer und Ablauf des Ausbildungsdienstes
 § 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist. Im Einrechnungsbescheid ist festzustellen, ob, welche und in welchem Umfang im § 9 Abs. 2 aufgezählte Ausbildungsstationen ersetzt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40048351","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 16","id":"NOR40093723","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Richteramtsprüfung
 § 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
@@ -314,15 +314,18 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40048366","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40089117","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Besetzungsvorschläge
+**Besetzungsvorschläge**
 § 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
 (2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen beim Oberlandesgericht, mit Ausnahme der Planstellen des Vizepräsidenten und des Präsidenten, hat der Personalsenat des Oberlandesgerichtes einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Obersten Gerichtshof vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
 (3) Für die Planstellen der Richter für den Sprengel des Oberlandesgerichtes ist nur vom Außensenat des Oberlandesgerichtes ein Besetzungsvorschlag zu erstatten und dem Bundesministerium für Justiz vorzulegen.
 (4) Für die Planstellen der Vizepräsidenten und der Präsidenten der Oberlandesgerichte und für die Planstellen beim Obersten Gerichtshof, ausgenommen die der Vizepräsidenten und des Präsidenten, ist ein Besetzungsvorschlag vom Personalsenat des Obersten Gerichtshofes zu erstatten und an das Bundesministerium für Justiz weiterzuleiten.
 (5) Jeder Besetzungsvorschlag ist ohne Verzug zu erstatten und weiterzuleiten.
 (6) Bewerbungsgesuche, die nach Ablauf der Bewerbungsfrist oder im Fall des § 31 Abs. 1 nach Ablauf der Nachfrist eingebracht werden, dürfen nicht berücksichtigt werden.
+(7) Unverzüglich nach Einlangen der Besetzungsvorschläge sind auf der Internethomepage des Bundesministeriums für Justiz zu veröffentlichen:
+- 1. geschlechterweise aufgeschlüsselt die Anzahl der für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber und
+- 2. die Namen der Mitglieder des Personalsenates, die an diesem Besetzungsvorschlag mitgewirkt haben.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12107795","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -511,9 +514,9 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 - 3. der Erledigungsvorschlag stimmeneinhellig angenommen wird und nicht einer der Stimmführer die Behandlung des Vorschlages in einer Vollsitzung verlangt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40048371","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 49","id":"NOR40089118","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Geschäftsführung und Beschlußfassung des Personalsenates
+**Geschäftsführung und Beschlußfassung des Personalsenates**
 § 49. (1) Den Vorsitz im Personalsenat hat der Präsident des Gerichtshofes, bei Verhinderung des Präsidenten sein Stellvertreter zu führen.
 (2) Der Personalsenat hat einen oder mehrere Berichterstatter zu bestellen.
 (3) Die Beschlüsse des Personalsenates sind mit absoluter Mehrheit zu fassen. Eine Stimmenthaltung ist unzulässig.
@@ -521,7 +524,8 @@ Geschäftsführung und Beschlußfassung des Personalsenates
 (5) Ist der Vorsitzende des Personalsenates selbst, allein oder mit anderen Mitgliedern des Personalsenates von dem geltend gemachten Ausschlußgrund betroffen, entscheidet der Vorsitzende des Personalsenates des übergeordneten Gerichtshofes.
 (6) Der Berichterstatter hat seine Stimme zuerst, der Vorsitzende seine Stimme zuletzt abzugeben. Die anderen Mitglieder haben nach dem Lebensalter abzustimmen und zwar die älteren vor den jüngeren.
 (7) Die Urschrift jedes Beschlusses des Personalsenates ist vom Vorsitzenden und vom Berichterstatter zu unterschreiben, die damit das ordnungsgemäße Zustandekommen des Beschlusses beurkunden.
-(8) Mitteilungen über Beratung, Abstimmung und Begründung des Besetzungsvorschlages sind untersagt. Die Reihung der in den Besetzungsvorschlag aufgenommenen Personen ist jedem Bewerber und der Gleichbehandlungsbeauftragten, in deren Vertretungsbereich die ausgeschriebene Planstelle systemisiert ist, auf Anfrage formlos mitzuteilen; anderen Personen kann die Reihung mitgeteilt werden.
+(8) Mitteilungen über Beratung und Abstimmung im Zusammenhang mit Besetzungsvorschlägen sind untersagt.
+(9) Das Bundesministerium für Justiz hat die Veröffentlichung gemäß § 32 Abs. 7 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40048372","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -566,7 +570,7 @@ Geschäftsführung und Beschlußfassung des Personalsenates
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40048374","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 54","id":"NOR40093724","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Gesamtbeurteilung
 § 54. (1) Bei der Dienstbeschreibung sind zu berücksichtigen:
@@ -603,7 +607,7 @@ Gesamtbeurteilung
 § 56. Die Dienstbeschreibung der Richter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40048377","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 57","id":"NOR40093725","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 VI. ABSCHNITT
 Pflichten
@@ -899,7 +903,7 @@ Wien .......................................... 1 023,9 €,
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40066789","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 72","id":"NOR40093733","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Urlaubsausmaß
 § 72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
@@ -1832,7 +1836,7 @@ bei besonders erschwerenden Umständen
 (2) Die Fristen beginnen mit dem der Zustellung folgenden Tag. Der Beginn oder Lauf einer Frist wird durch Sonntage und Feiertage nicht gehemmt. Fällt das Ende einer Frist auf einen Samstag, einen Sonntag, einen Feiertag oder den Karfreitag, so endet die Frist mit dem nächsten Werktag. Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR40048469","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 166","id":"NOR40093735","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 3. TEIL
 Übergangs- und Schlußvorschriften
@@ -2120,7 +2124,7 @@ in der Gehaltsstufe 16 .............................. 52,6 €.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40089122","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 173","id":"NOR40093744","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2233,12 +2237,12 @@ der Maßnahme auf insgesamt höchstens neun Monate zu gewähren.
 - 2. § 32 Abs. 7 und § 49 Abs. 8 und 9 mit 1. Jänner 2008.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 174","id":"NOR40093745","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 § 174. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40048339","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"Art. 1","id":"NOR40093715","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 ARTIKEL I
 Anwendungsbereich
