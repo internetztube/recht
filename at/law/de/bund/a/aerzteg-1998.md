@@ -923,19 +923,19 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 § 61. Wenn einem Arzt die Ausübung des ärztlichen Berufes durch Disziplinarerkenntnis mit zeitlicher Beschränkung untersagt ist, so erlangt er mit dem Ablauf der Zeit, auf die sich die Untersagung erstreckt, wieder diese Berechtigung. Er hat vor der Wiederaufnahme der Berufsausübung der Österreichischen Ärztekammer den Ablauf der zeitlichen Beschränkung nachzuweisen. Zeiten, in denen der Arzt den Beruf trotz Verbotes ausgeübt hat, sind bei der Ermittlung des Tages des Ablaufes der zeitlichen Beschränkung ebensowenig zu berücksichtigen wie Zeiten, in denen er nicht in der Lage war, den ärztlichen Beruf tatsächlich auszuüben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40071978","since":"2005-12-29","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 62","id":"NOR40093995","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
-§ 62. (1) In Wahrung des öffentlichen Wohles und bei Gefahr in Verzug hat der Landeshauptmann Ärzten die Ausübung des ärztlichen Berufes bis zum rechtskräftigen Abschluß eines Verfahrens über die Bestellung eines Sachwalters nach § 273 ABGB oder eines Strafverfahrens zu untersagen, wenn gegen sie
-- 1. ein Verfahren über die Bestellung eines Sachwalters nach § 273 ABGB eingeleitet und nach § 238 AußStrG fortgesetzt oder
+§ 62. (1) In Wahrung des öffentlichen Wohles und bei Gefahr in Verzug hat der Landeshauptmann Ärzten die Ausübung des ärztlichen Berufes bis zum rechtskräftigen Abschluss eines Verfahrens über die Bestellung eines Sachwalters nach § 268 ABGB oder eines Strafverfahrens zu untersagen, wenn gegen sie
+- 1. ein Verfahren über die Bestellung eines Sachwalters nach § 268 ABGB eingeleitet und nach §§ 118 und 119 AußStrG fortgesetzt oder
 - 2. ein Strafverfahren wegen grober Verfehlungen bei Ausübung des ärztlichen Berufes, die mit gerichtlicher Strafe bedroht sind, eingeleitet oder
 - 3. ein Strafverfahren wegen grober Verfehlungen bei Ausübung des ärztlichen Berufes, die mit Verwaltungsstrafe bedroht sind, eingeleitet worden ist.
-(2) Ist ein Verfahren über die Bestellung eines Sachwalters nach § 273 ABGB oder ein Strafverfahren im Sinne des Abs. 1 Z 2 oder 3 noch nicht eingeleitet, kann der Landeshauptmann Ärzten, die wegen einer psychischen Krankheit oder Störung oder wegen gewohnheitsmäßigen Mißbrauchs von Alkohol oder von Suchtmitteln zur Ausübung des ärztlichen Berufes nicht fähig sind, bei Gefahr im Verzug die Ausübung des ärztlichen Berufes bis zur Höchstdauer von sechs Wochen untersagen.
-(3) Wurde einem Arzt auf Grund des Abs. 2 die Ausübung des ärztlichen Berufes untersagt, so hat der Landeshauptmann unverzüglich das nach § 109 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung eines Sachwalters nach § 273 ABGB bzw. die Staatsanwaltschaft beim zuständigen Gerichtshof erster Instanz wegen allfälliger Einleitung eines Strafverfahrens in Kenntnis zu setzen.
+(2) Ist ein Verfahren über die Bestellung eines Sachwalters nach § 268 ABGB oder ein Strafverfahren im Sinne des Abs. 1 Z 2 oder 3 noch nicht eingeleitet, kann der Landeshauptmann Ärzten, die wegen einer psychischen Krankheit oder Störung oder wegen gewohnheitsmäßigen Missbrauchs von Alkohol oder von Suchtmitteln zur Ausübung des ärztlichen Berufes nicht fähig sind, bei Gefahr im Verzug die Ausübung des ärztlichen Berufes bis zur Höchstdauer von sechs Wochen untersagen.
+(3) Wurde einem Arzt auf Grund des Abs. 2 die Ausübung des ärztlichen Berufes untersagt, so hat der Landeshauptmann unverzüglich das nach § 109 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung eines Sachwalters nach § 268 ABGB bzw. die Staatsanwaltschaft beim zuständigen Landesgericht wegen allfälliger Einleitung eines Strafverfahrens in Kenntnis zu setzen.
 (4) Die Gerichte sind verpflichtet, dem Landeshauptmann sowie der Österreichischen Ärztekammer
 - 1. die Einleitung, Fortsetzung und den Ausgang von Verfahren über die Bestellung eines Sachwalters sowie
-- 2. die Einleitung und den Ausgang von gerichtlichen Strafverfahren
-unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Ebenso sind die Verwaltungsbehörden verpflichtet, dem Landeshauptmann Anzeigen wegen grober Verfehlungen im Sinne des Abs. 1 Z 3 und die von Amts wegen eingeleiteten Strafverfahren unverzüglich zur Kenntnis zu bringen. Diese Anzeigen sind bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch der vorgesetzten Dienststelle des Arztes zu erstatten.
+- 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975, BGBl. Nr. 631/1975 (StPO)
+unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen einen Arzt als Beschuldigten (§ 48 Abs. 1 Z 1 StPO). Ebenso sind die Verwaltungsbehörden verpflichtet, dem Landeshauptmann Anzeigen wegen grober Verfehlungen im Sinne des Abs. 1 Z 3 und die von Amts wegen eingeleiteten Strafverfahren unverzüglich zur Kenntnis zu bringen. Diese Anzeigen sind bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch der vorgesetzten Dienststelle des Arztes zu erstatten.
 (5) Vor der Untersagung nach den Abs. 1 oder 2 ist die Österreichische Ärztekammer, bei Ärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist ihr in jedem Falle mitzuteilen. Gegen die Untersagung nach Abs. 2 hat die Österreichische Ärztekammer das Recht der Berufung.
 
 ## § 63
@@ -1981,13 +1981,13 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (8) Ein Disziplinarvergehen ist vom Disziplinarrat nicht zu verfolgen, wenn die Schuld des Arztes gering ist und sein Verhalten keine oder nur unbedeutende Folgen nach sich gezogen hat.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12142775","since":"1998-11-11"} -->
+<!-- {"label":"§ 137","id":"NOR40093997","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 § 137. (1) Durch Verjährung wird die Verfolgung eines Arztes oder außerordentlichen Kammerangehörigen ausgeschlossen, wenn
 - 1. innerhalb eines Jahres ab Kenntnis des Disziplinaranwaltes von dem einem Disziplinarvergehen zugrundeliegenden Sachverhalt oder von allfälligen Wiederaufnahmsgründen keine Verfolgungshandlung gesetzt oder
 - 2. innerhalb von fünf Jahren nach der Beendigung eines disziplinären Verhaltens kein Einleitungsbeschluß gefaßt oder ein rechtskräftig beendetes Disziplinarverfahren nicht zu seinem Nachteil wiederaufgenommen worden ist.
 (2) Der Lauf der im Abs. 1 genannten Fristen wird gehemmt, wenn
-- 1. wegen des dem Disziplinarvergehen zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren oder ein Verwaltungsstrafverfahren oder ein Verfahren vor einem anderen Träger der Disziplinargewalt oder vor dem Verfassungs- oder Verwaltungsgerichtshof anhängig ist, für die Dauer dieses Verfahrens,
+- 1. wegen des dem Disziplinarvergehen zugrunde liegenden Sachverhaltes ein Verfahren nach der StPO oder ein Verwaltungsstrafverfahren oder ein Verfahren vor einem anderen Träger der Disziplinargewalt oder vor dem Verfassungs- oder Verwaltungsgerichtshof anhängig ist, für die Dauer dieses Verfahrens,
 - 2. die Berechtigung eines Arztes zur ärztlichen Berufsausübung während des Laufes der Verjährungsfrist erlischt, bis zu seiner allfälligen Wiedereintragung in die Ärzteliste.
 (3) Bildet ein Disziplinarvergehen zugleich eine gerichtlich strafbare Handlung und ist die strafrechtliche Verjährungsfrist länger als die im Abs. 1 Z 2 angeführte Frist, so tritt an deren Stelle die strafrechtliche Verjährungsfrist.
 (4) Begeht ein Arzt innerhalb der Verjährungsfrist erneut ein gleichartiges Disziplinarvergehen, so tritt Verjährung nach Abs. 1 nicht ein, bevor auch für dieses Disziplinarvergehen die Verjährungsfrist abgelaufen ist.
@@ -2072,14 +2072,14 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (6) Der Disziplinarrat und der Disziplinaranwalt haben die zur Belastung und die zur Verteidigung des Beschuldigten dienenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40023189","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 146","id":"NOR40093998","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 § 146. (1) Von der Teilnahme am Disziplinarverfahren ist ein Mitglied des Disziplinarrates ausgeschlossen, wenn
 - 1. das Mitglied durch das Disziplinarvergehen selbst betroffen oder Anzeiger oder
 - 2. gesetzlicher Vertreter des Betroffenen oder des Anzeigers ist oder
 - 3. der Beschuldigte, der Anzeiger oder der Betroffene Angehöriger des Mitglieds im Sinn des § 72 StGB ist.
-(2) Mitglieder des Disziplinarrates und deren Stellvertreter sowie der Disziplinaranwalt und seine Stellvertreter, gegen die ein gerichtliches Strafverfahren wegen einer oder mehrerer Vorsatzstraftaten, die mit Freiheitsstrafe oder mit Geldstrafe von zumindest 360 Tagessätzen oder einer Geldstrafe von mehr als 36 340 Euro bedroht sind, oder ein Disziplinarverfahren nach diesem oder einem anderen Bundesgesetz eingeleitet worden ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Betroffenen und, sofern ein Mitglied des Disziplinarrates betroffen ist, auch des Disziplinaranwaltes, unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, dass der Betroffene sein Amt weiter ausüben kann, sofern keine Suspendierung nach § 146 Abs. 1 des Richterdienstgesetzes verfügt oder in einem gegen den Betroffenen anhängigen Disziplinarverfahren kein Einleitungsbeschluss gefasst worden ist. Gegen einen solchen Beschluss ist ein Rechtsmittel nicht zulässig.
-(3) Der Beschuldigte und der Disziplinaranwalt sind darüber hinaus berechtigt, einzelne Mitglieder der Disziplinarkommission wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des Abzulehnenden in Zweifel zu setzen (§ 72 Abs. 1 StPO).
+(2) Mitglieder des Disziplinarrates und deren Stellvertreter sowie der Disziplinaranwalt und seine Stellvertreter, gegen die ein Verfahren nach der StPO wegen einer oder mehrerer Vorsatzstraftaten, die mit Freiheitsstrafe oder mit Geldstrafe von zumindest 360 Tagessätzen oder einer Geldstrafe von mehr als 36 340 Euro bedroht sind, oder ein Disziplinarverfahren nach diesem oder einem anderen Bundesgesetz eingeleitet worden ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Betroffenen und, sofern ein Mitglied des Disziplinarrates betroffen ist, auch des Disziplinaranwaltes, unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, dass der Betroffene sein Amt weiter ausüben kann, sofern keine Suspendierung nach § 146 Abs. 1 des Richterdienstgesetzes verfügt oder in einem gegen den Betroffenen anhängigen Disziplinarverfahren kein Einleitungsbeschluss gefasst worden ist. Gegen einen solchen Beschluss ist ein Rechtsmittel nicht zulässig.
+(3) Der Beschuldigte und der Disziplinaranwalt sind darüber hinaus berechtigt, einzelne Mitglieder der Disziplinarkommission wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO).
 (4) Die Mitglieder der Disziplinarkommission und der Disziplinaranwalt haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem Vorsitzenden der Disziplinarkommission unverzüglich bekanntzugeben.
 (5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende der Disziplinarkommission. Ist hievon der Vorsitzende der Disziplinarkommission selbst betroffen, so entscheidet der Vorsitzende des Disziplinarsenates. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet die Disziplinarkommission durch Beschluß, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
 (6) Der Untersuchungsführer ist von der Teilnahme an der mündlichen Verhandlung und Entscheidung ausgeschlossen.
@@ -2093,10 +2093,10 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (4) Verspätete oder unzulässige Anträge nach Abs. 2 und 3 sind von der Disziplinarkommission zurückzuweisen. Gegen einen solchen Beschluß ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR12142786","since":"1998-11-11"} -->
+<!-- {"label":"§ 148","id":"NOR40094000","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 § 148. (1) Begründet das einem Kammermitglied angelastete Disziplinarvergehen den Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung, so hat der Vorsitzende der Disziplinarkommission Anzeige an die Staatsanwaltschaft zu erstatten.
-(2) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein gerichtliches Strafverfahren anhängig, so kann bis zu dessen rechtskräftigem Abschluß das Verfahren vor dem Disziplinarrat unterbrochen werden. Gegen die Abweisung des Antrages auf Unterbrechung des Verfahrens ist kein Rechtsmittel zulässig.
+(2) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Verfahren nach der StPO anhängig, so kann bis zu dessen rechtskräftigem Abschluß das Verfahren vor dem Disziplinarrat unterbrochen werden. Gegen die Abweisung des Antrages auf Unterbrechung des Verfahrens ist kein Rechtsmittel zulässig.
 
 ## § 149
 <!-- {"label":"§ 149","id":"NOR12142787","since":"1998-11-11"} -->
@@ -2122,16 +2122,16 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (5) Die Auswahl des Untersuchungsführers hat aus der vom Vorstand der Österreichischen Ärztekammer zu erstellenden Liste zu erfolgen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12142790","since":"1998-11-11"} -->
+<!-- {"label":"§ 152","id":"NOR40093999","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-§ 152. Der Beschuldigte und der Disziplinaranwalt können den Untersuchungsführer wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen (§ 72 Abs. 1 StPO). Die Ausschließungsgründe des § 146 Abs. 1 und 2 sind auf Untersuchungsführer sinngemäß anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende der Disziplinarkommission. Gegen diese Entscheidung steht dem Beschuldigten oder dem Disziplinaranwalt kein abgesondertes Rechtsmittel zu.
+§ 152. Der Beschuldigte und der Disziplinaranwalt können den Untersuchungsführer wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO). Die Ausschließungsgründe des § 146 Abs. 1 und 2 sind auf Untersuchungsführer sinngemäß anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende der Disziplinarkommission. Gegen diese Entscheidung steht dem Beschuldigten oder dem Disziplinaranwalt kein abgesondertes Rechtsmittel zu.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40022962","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 153","id":"NOR40094001","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 § 153. (1) Der Untersuchungsführer hat die erforderlichen Erhebungen zu pflegen und dem Beschuldigten Gelegenheit zur Stellungnahme zu den gegen ihn erhobenen Vorwürfen zu geben. Er kann den Beschuldigten und Zeugen vernehmen, Sachverständige beiziehen und Augenscheine vornehmen.
-(2) Personen, die als Zeugen vorgeladen werden, sind zum Erscheinen verpflichtet. Hinsichtlich der Vernehmung von Zeugen sind die §§ 151 bis 153 StPO sinngemäß anzuwenden. Die Beeidigung von Zeugen und Sachverständigen durch den Untersuchungsführer ist unzulässig.
-(3) Der Untersuchungsführer kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch das jeweils für die Rechtshilfe in Strafsachen zuständige Bezirksgericht ersuchen. Dieses hat hiebei nach den Bestimmungen der Strafprozeßordnung vorzugehen. Die Kosten für die gerichtlichen Erhebungen sind vorläufig von der Österreichischen Ärztekammer zu tragen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Untersuchungsführer, der Disziplinaranwalt, der Beschuldigte und dessen Vertreter (§ 156) zu laden. Diesen Personen steht das Fragerecht nach der Strafprozeßordnung zu.
+(2) Personen, die als Zeugen vorgeladen werden, sind zum Erscheinen verpflichtet. Hinsichtlich der Vernehmung von Zeugen sind die §§ 155 bis 159 StPO sinngemäß anzuwenden. Die Beeidigung von Zeugen und Sachverständigen durch den Untersuchungsführer ist unzulässig.
+(3) Der Untersuchungsführer kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils für Rechtshilfe in Strafsachen zuständige Staatsanwaltschaft ersuchen. Diese hat hiebei nach den Bestimmungen der Strafprozeßordnung vorzugehen. Die Kosten für die Erhebungen sind vorläufig von der Österreichischen Ärztekammer zu tragen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Untersuchungsführer, der Disziplinaranwalt, der Beschuldigte und dessen Vertreter (§ 156) zu laden. Diesen Personen steht das Fragerecht nach der Strafprozeßordnung zu.
 (4) Dem Beschuldigten, seinem Verteidiger sowie dem Disziplinaranwalt steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Der Untersuchungsführer kann jedoch bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch den Beschuldigten und dessen Verteidiger ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, daß durch eine sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet wäre.
 
 ## § 154
@@ -2149,9 +2149,9 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (3) Dem Beschuldigten, seinem Verteidiger sowie dem Disziplinaranwalt ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten gestattet. Ausgenommen von der Akteneinsicht sind neben den im § 153 Abs. 4 genannten Aktenteilen Entwürfe des Vorsitzenden für die Berichterstattung in der Disziplinarkommission. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12142794","since":"1998-11-11"} -->
+<!-- {"label":"§ 156","id":"NOR40094002","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-§ 156. Der Beschuldigte hat das Recht, sich im Disziplinarverfahren eines Verteidigers zu bedienen (§ 39 StPO). Als Verteidiger dürfen auch Berufskollegen des Beschuldigten einschreiten. Die Vertretung durch einen Machthaber (§ 455 Abs. 2 StPO) ist unzulässig.
+§ 156. Der Beschuldigte hat das Recht, sich im Disziplinarverfahren eines Verteidigers zu bedienen (§ 58 StPO). Als Verteidiger dürfen auch Berufskollegen des Beschuldigten einschreiten. Die Vertretung durch einen Machthaber (§ 455 Abs. 2 StPO) ist unzulässig.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12142795","since":"1998-11-11"} -->
@@ -2192,12 +2192,12 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 § 162. Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden; je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens dem Beschuldigten, dem Disziplinaranwalt, der für den Disziplinarbeschuldigten zuständigen Ärztekammer, der Österreichischen Ärztekammer und dem Bundesminister für Gesundheit und Frauen zuzustellen.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR12142801","since":"1998-11-11"} -->
+<!-- {"label":"§ 163","id":"NOR40094003","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-§ 163. (1) Im Falle eines Schuldspruchs ist in der Entscheidung zugleich auszudrücken, daß der Disziplinarbeschuldigte auch die Kosten des Disziplinarverfahrens - einschließlich der Kosten der Veröffentlichung des Disziplinarerkenntnisses (§ 139 Abs. 10) - zu tragen hat. Die Kosten sind unter Berücksichtigung des Verfahrensaufwandes und der besonderen Verhältnisse des Falles unter Bedachtnahme auf die Vermögensverhältnisse des Beschuldigten von der Disziplinarkommission nach freien Ermessen mit einem Pauschalbetrag festzusetzen. Doch sind im Falle, daß sich das Verfahren auf mehrere strafbare Handlungen bezog, die Kosten hinsichtlich jener Handlungen, deren der Disziplinarbeschuldigte nicht für schuldig erkannt wird, soweit es tunlich ist, vom Ersatz auszuscheiden.
+§ 163. (1) Im Falle eines Schuldspruchs ist in der Entscheidung zugleich auszudrücken, daß der Disziplinarbeschuldigte auch die Kosten des Disziplinarverfahrens einschließlich der Kosten der Veröffentlichung des Disziplinarerkenntnisses (§ 139 Abs. 10) zu tragen hat. Die Kosten sind unter Berücksichtigung des Verfahrensaufwandes und der besonderen Verhältnisse des Falles unter Bedachtnahme auf die Vermögensverhältnisse des Beschuldigten von der Disziplinarkommission nach freien Ermessen mit einem Pauschalbetrag festzusetzen. Doch sind im Falle, daß sich das Verfahren auf mehrere strafbare Handlungen bezog, die Kosten hinsichtlich jener Handlungen, deren der Disziplinarbeschuldigte nicht für schuldig erkannt wird, soweit es tunlich ist, vom Ersatz auszuscheiden.
 (2) Wird der Beschuldigte freigesprochen oder sind die Verfahrenskosten uneinbringlich, so hat sie die Österreichische Ärztekammer endgültig zu tragen.
 (3) Die aus der Beiziehung eines Verteidigers erwachsenden Kosten hat in allen Fällen der Disziplinarbeschuldigte zu tragen.
-(4) Die Kosten für gerichtliche Erhebungen gemäß § 153 Abs. 3 sind, soweit sie sich auf Handlungen bezogen, deren der Disziplinarbeschuldigte für schuldig erkannt wurde, im Pauschalbetrag gemäß Abs. 1 zu berücksichtigen. Soweit sich solche Erhebungen auf Handlungen bezogen, deren der Disziplinarbeschuldigte nicht für schuldig erkannt wurde, hat die Österreichische Ärztekammer die Kosten endgültig zu tragen.
+(4) Die Kosten für Erhebungen gemäß § 153 Abs. 3 sind, soweit sie sich auf Handlungen bezogen, deren der Disziplinarbeschuldigte für schuldig erkannt wurde, im Pauschalbetrag gemäß Abs. 1 zu berücksichtigen. Soweit sich solche Erhebungen auf Handlungen bezogen, deren der Disziplinarbeschuldigte nicht für schuldig erkannt wurde, hat die Österreichische Ärztekammer die Kosten endgültig zu tragen.
 
 ## § 164
 <!-- {"label":"§ 164","id":"NOR12142802","since":"1998-11-11"} -->
@@ -2211,14 +2211,14 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 § 165. Zivilrechtliche Ansprüche, die jemand aus dem Disziplinarvergehen des Beschuldigten ableitet, können nicht im Disziplinarverfahren geltend gemacht werden.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12142804","since":"1998-11-11"} -->
+<!-- {"label":"§ 166","id":"NOR40094004","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-§ 166. Zustellungen an den Beschuldigten sind nach Maßgabe des § 77 StPO vorzunehmen. Der Einleitungsbeschluß und das Erkenntnis der Disziplinarkommission sind dem Disziplinarbeschuldigten zu eigenen Handen zuzustellen. Hat der Beschuldigte einen Verteidiger bestellt, so ist, von Ladungen und vom Fall des § 154 Abs. 2 abgesehen, nur an diesen zuzustellen.
+§ 166. Zustellungen an den Beschuldigten sind nach Maßgabe des §§ 81 bis 83 StPO vorzunehmen. Der Einleitungsbeschluß und das Erkenntnis der Disziplinarkommission sind dem Disziplinarbeschuldigten zu eigenen Handen zuzustellen. Hat der Beschuldigte einen Verteidiger bestellt, so ist, von Ladungen und vom Fall des § 154 Abs. 2 abgesehen, nur an diesen zuzustellen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12142805","since":"1998-11-11"} -->
+<!-- {"label":"§ 167","id":"NOR40094005","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-§ 167. (1) Ist der Aufenthalt des Beschuldigten unbekannt oder hält er sich nicht bloß vorübergehend im Ausland auf und hat er keinen Verteidiger bestellt, so sind, soweit nicht die Bestimmungen über die Durchführung der Verhandlung und Fällung des Disziplinarerkenntnisses in Abwesenheit des Beschuldigten (§ 157) anzuwenden sind, die Bestimmungen des § 412 StPO sinngemäß anzuwenden. Zustellungen können jedoch mit Rechtswirksamkeit für den Beschuldigten solange an einen von der Disziplinarkommission von Amts wegen zu bestellenden Angehörigen jener Ärztekammer, welcher der Disziplinarbeschuldigte angehört, vorgenommen werden, bis dieser seinen Aufenthalt im Inland bekannt gibt oder einen Verteidiger bestellt. Mitglieder des Disziplinarrates, des Disziplinarsenates sowie der Disziplinaranwalt und dessen Stellvertreter dürfen mit dieser Aufgabe nicht betraut werden.
+§ 167. (1) Ist der Aufenthalt des Beschuldigten unbekannt oder hält er sich nicht bloß vorübergehend im Ausland auf und hat er keinen Verteidiger bestellt, so sind, soweit nicht die Bestimmungen über die Durchführung der Verhandlung und Fällung des Disziplinarerkenntnisses in Abwesenheit des Beschuldigten (§ 157) anzuwenden sind, die Bestimmungen des § 197 StPO sinngemäß anzuwenden. Zustellungen können jedoch mit Rechtswirksamkeit für den Beschuldigten solange an einen von der Disziplinarkommission von Amts wegen zu bestellenden Angehörigen jener Ärztekammer, welcher der Disziplinarbeschuldigte angehört, vorgenommen werden, bis dieser seinen Aufenthalt im Inland bekannt gibt oder einen Verteidiger bestellt. Mitglieder des Disziplinarrates, des Disziplinarsenates sowie der Disziplinaranwalt und dessen Stellvertreter dürfen mit dieser Aufgabe nicht betraut werden.
 (2) Der gemäß Abs. 1 Bestellte ist verpflichtet, das Interesse des Abwesenden in dieser Disziplinarsache mit allen dem Beschuldigten zustehenden Rechten zu wahren.
 
 ## § 168
@@ -2240,19 +2240,19 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (6) Für die Akteneinsicht der im § 168 Abs. 2 Genannten gilt § 155 Abs. 3 sinngemäß.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR12142808","since":"1998-11-11"} -->
+<!-- {"label":"§ 170","id":"NOR40094006","since":"2008-01-01"} -->
 
 § 170. (1) Auf die Mitglieder des Disziplinarsenates sind die Ausschließungsgründe des § 146 sinngemäß anzuwenden. Ausgeschlossen ist ferner, wer an der angefochtenen Entscheidung teilgenommen oder am vorangegangenen Verfahren als Disziplinaranwalt, Verteidiger des Beschuldigten oder Vertreter eines sonst Beteiligten mitgewirkt hat.
-(2) Der Disziplinaranwalt und der Beschuldigte sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarsenates wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des Abzulehnenden in Zweifel zu setzen (§ 72 Abs. 1 StPO).
+(2) Der Disziplinaranwalt und der Beschuldigte sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarsenates wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO).
 (3) Die Mitglieder des Disziplinarsenates haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem Vorsitzenden des Disziplinarsenates unverzüglich bekanntzugeben.
 (4) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Disziplinarsenat, wobei Mitglieder, die Ausschließungs- oder Befangenheitsgründe bekanntgegeben haben, durch Ersatzmitglieder, auf die dies nicht zutrifft, zu ersetzen sind.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12142809","since":"1998-11-11"} -->
+<!-- {"label":"§ 171","id":"NOR40094007","since":"2008-01-01"} -->
 
 § 171. (1) Nach dem Einlangen der Berufungsakten hat der Vorsitzende des Disziplinarsenates die Berufungsakten zu prüfen.
 (2) Hält der Vorsitzende des Disziplinarsenates die Berufung für unzulässig oder verspätet, so hat er sie vor den Disziplinarsenat zu bringen, ohne daß zunächst eine mündliche Verhandlung anberaumt wird. Ist keiner dieser Fälle gegeben, so ist die Verhandlung anzuberaumen. Dem Beschuldigten sind 14 Tage Zeit zur Vorbereitung zu gewähren.
-(3) Sind zur Vorbereitung der mündlichen Verhandlung Erhebungen notwendig, so hat der Vorsitzende das Erforderliche vorzukehren. Er kann solche Erhebungen von einem beauftragten Senatsmitglied, von der Disziplinarkommission durch ein von deren Vorsitzenden zu bestimmendes Mitglied oder von einem ersuchten Gericht durchführen lassen.
+(3) Sind zur Vorbereitung der mündlichen Verhandlung Erhebungen notwendig, so hat der Vorsitzende das Erforderliche vorzukehren. Er kann solche Erhebungen von einem beauftragten Senatsmitglied, von der Disziplinarkommission durch ein von deren Vorsitzenden zu bestimmendes Mitglied oder von einer ersuchten Staatsanwaltschaft durchführen lassen.
 (4) Zur mündlichen Verhandlung sind der Disziplinaranwalt, der Beschuldigte und sein Verteidiger zu laden.
 (5) Für die Beiziehung eines Verteidigers gilt § 156 erster Satz. Die Bestellung eines Berufskollegen des Beschuldigten ist jedoch unzulässig.
 (6) Hinsichtlich der Übersendung von Akten durch die Gerichte und Verwaltungsbehörden gilt § 149 im Verfahren zweiter Instanz sinngemäß.
