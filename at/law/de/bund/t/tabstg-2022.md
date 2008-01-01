@@ -51,11 +51,12 @@ language_status: "official"
 (6) Als Zigaretten oder Rauchtabak gelten auch Erzeugnisse, die ganz oder teilweise aus anderen Stoffen als Tabak bestehen und die sonstigen Voraussetzungen des Abs. 2 oder 3 erfüllen. Erzeugnisse, die keinen Tabak enthalten, gelten nicht als Tabakwaren, wenn sie ausschließlich medizinischen Zwecken dienen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40060223","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40094357","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
-- 1. für Zigaretten 43% des Kleinverkaufspreises (§ 5) und einen auf zwei Kommastellen aufgerundeten Betrag je 1000 Stück in Höhe von 15,7% des Kleinverkaufspreises der Zigaretten der meistverkauften Preisklasse nach Abs. 3.
+- 1. für Zigaretten 43% des Kleinverkaufspreises (§ 5) und 26,69 €
+je 1 000 Stück;
 - 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 32,7 Euro je 1 000 Stück;
 - 3. für Feinschnitt 47% des Kleinverkaufspreises;
 - 4. für anderen Rauchtabak 34% des Kleinverkaufspreises.
@@ -558,20 +559,17 @@ ________________________
 § 44e. § 4 Abs. 3 in der Fassung des BGBl. I Nr. 71/2003 tritt am 1. Jänner 2004 in Kraft.
 
 ## § 44f
-<!-- {"label":"§ 44f","id":"NOR40047873","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 44f","id":"NOR40094358","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 § 44f. (1) § 4 Abs. 6 in der Fassung des BGBl. I Nr. 124/2003 tritt mit 1. Jänner 2004 in Kraft und ist auf Waren anzuwenden, für die die Tabaksteuerschuld nach dem 31. Dezember 2003 entsteht.
-(2) § 29a in der Fassung des BGBl. I Nr. 124/2003 tritt gleichzeitig mit dem Vertrag über den Beitritt der Tschechischen Republik, der Slowakischen Republik, der Republik Ungarn, der Republik Slowenien, der Republik Polen, der Republik Estland, der Republik Lettland und der Republik Litauen zur Europäischen Union in Kraft und gilt während der Übergangsfristen für
+(2) § 29a in der Fassung des BGBl. I Nr. 124/2003 tritt gleichzeitig mit dem Vertrag über den Beitritt der Tschechischen Republik, der Slowakischen Republik, der Republik Ungarn, der Republik Slowenien, der Republik Polen, der Republik Estland, der Republik Lettland und der Republik Litauen zur Europäischen Union in Kraft und gilt für
 - 1. die Tschechische Republik
-  - a) bis 31. Dezember 2007 für Zigaretten;
-  - b) bis 31. Dezember 2006 für die sonstigen im § 29a Abs. 1 Z 1 und 2 Z 1 genannten Tabakwaren;
-- 2. die Slowakische Republik bis 31. Dezember 2008;
-- 3. die Republik Ungarn bis 31. Dezember 2008;
-- 4. die Republik Slowenien bis 31. Dezember 2007;
-- 5. die Republik Polen bis 31. Dezember 2008;
-- 6. die Republik Estland bis 31. Dezember 2009;
-- 7. die Republik Lettland bis 31. Dezember 2009 und
-- 8. die Republik Litauen bis 31. Dezember 2009.
+  - a) für Zigaretten bis zu dem Zeitpunkt, zu dem dieser Mitgliedstaat erstmals eine globale Verbrauchsteuer gemäß Artikel 2 Absatz 1 der Richtlinie 92/79/EWG, in der Fassung der Richtlinie 2002/10/EG des Rates vom 12. Februar 2002 (ABl. EG Nr. L 46, S 26) anwendet;
+  - b) bis 31. Dezember 2006 für die sonstigen im § 29a Abs. 1 Z 1 und Abs. 2 Z 1 genannten Tabakwaren;
+- 2. die Slowakische Republik, die Republik Ungarn, die Republik Slowenien, die Republik Polen, die Republik Lettland und die Republik Litauen bis zu dem Zeitpunkt, zu dem diese Mitgliedstaaten erstmals eine globale Verbrauchsteuer gemäß Artikel 2 Absatz 1 der Richtlinie 92/79/EWG, in der Fassung der Richtlinie 2002/10/EG, anwenden.
+- 3. die Republik Estland
+  - a) für Zigaretten bis zu dem Zeitpunkt, zu dem dieser Mitgliedstaat erstmals eine globale Verbrauchsteuer gemäß Artikel 2 Absatz 1 der Richtlinie 92/79/EWG, in der Fassung der Richtlinie 2002/10/EG, anwendet;
+  - b) für Rauchtabak bis zu dem Zeitpunkt, zu dem dieser Mitgliedstaat erstmals eine globale Verbrauchsteuer gemäß Artikel 3 Absatz 1 der Richtlinie 92/80/EWG des Rates vom 19. Oktober 1992 zur Annäherung der Verbrauchsteuern auf andere Tabakwaren als Zigaretten (ABl. EG Nr. L 316, S 10), in der Fassung der Richtlinie 2002/10/EG, anwendet.
 
 ## § 44g
 <!-- {"label":"§ 44g","id":"NOR40060224","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
