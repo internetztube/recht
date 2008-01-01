@@ -1689,6 +1689,18 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 (2) Übersteigt der Wert des Vorteils 5 000 Euro, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen lässt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, dass die Tat gewerbsmäßig begangen wird.
 
+## § 168d
+<!-- {"label":"§ 168d","id":"NOR40093656","since":"2008-01-01"} -->
+
+**Bestechung von Bediensteten oder Beauftragten**
+§ 168d. Wer einem Bediensteten oder Beauftragten eines Unternehmens im geschäftlichen Verkehr für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung für ihn oder einen Dritten einen nicht bloß geringfügigen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+
+## § 168e
+<!-- {"label":"§ 168e","id":"NOR40093657","since":"2008-01-01"} -->
+
+**Berechtigung zur Anklage**
+§ 168e. Die strafbaren Handlungen nach § 168c Abs. 1 sowie nach § 168d sind nur auf Verlangen des Verletzten oder eines der nach § 14 Abs. 1 erster Satz des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 - UWG, BGBl. Nr. 448, zur Geltendmachung des Unterlassungsanspruchs Berechtigten zu verfolgen.
+
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12029715","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
 
@@ -2960,6 +2972,12 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 (3) Übersteigt der Wert des Vorteils 3 000 Euro, so ist der Täter im Fall des Abs. 1 mit Freiheitsstrafe bis zu fünf Jahren und im Fall des Abs. 2 mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt, ist nach Abs. 2 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird.
 
+## § 304a
+<!-- {"label":"§ 304a","id":"NOR40093661","since":"2008-01-01"} -->
+
+**Abgeordnetenbestechung**
+§ 304a. Wer es unternimmt, für eine Wahl oder Abstimmung im Nationalrat, Bundesrat, in der Bundesversammlung, in einem Landtag oder Gemeinderat eine Stimme zu kaufen oder zu verkaufen, wird mit Freiheitsstrafe bis zu drei Jahren bestraft.
+
 ## § 306
 <!-- {"label":"§ 306","id":"NOR12040603","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
@@ -2969,9 +2987,11 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 ## § 306a
 <!-- {"label":"§ 306a","id":"NOR40093662","since":"2008-01-01"} -->
 
-Geschenkannahme durch Mitarbeiter und sachverständige Berater
+**Geschenkannahme durch Mitarbeiter und sachverständige Berater**
 § 306a. (1) Wer als Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens die Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen regelmäßig beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer als gegen Entgelt tätiger sachverständiger Berater einen Beamten oder einen leitenden Angestellten eines öffentlichen Unternehmens bei der Führung der Amtsgeschäfte oder bei der Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen maßgebend beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes durch den Beamten oder einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt.
+(3) Als öffentliches Unternehmen gilt jedes Unternehmen, das von einer oder mehreren Gebietskörperschaften selbst betrieben wird oder an dem eine oder mehrere Gebietskörperschaften unmittelbar oder mittelbar mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt sind, jedenfalls aber jedes Unternehmen, dessen Gebarung der Überprüfung durch den Rechnungshof unterliegt.
+(4) Unter leitenden Angestellten sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluss zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
 
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40093663","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
@@ -3140,12 +3160,11 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40093666","since":"2008-01-01"} -->
 
-Artikel III
-Ermittlungsbefugnisse der Finanzstrafbehörden, Zollämter und ihrer
-Organe zur Verfolgung des Sozialbetruges
-(Anm.: Zu den §§ 88, 121, 153c bis 153e und 167, BGBl. Nr. 60/1974)
-(1) Die Gerichte und die Staatsanwaltschaften können bei der Verfolgung strafbarer Handlungen nach den §§ 153c bis 153e StGB die Hilfe der Finanzstrafbehörden, der Zollämter und ihrer Organe in Anspruch nehmen. Der Hilfe der Sicherheitsbehörden und ihrer Organe dürfen sich die Gerichte und Staatsanwaltschaften nur bedienen, wenn die Finanzstrafbehörden, die Zollämter oder ihre Organe nicht rechtzeitig zu erreichen sind; sie können sich aber der Sicherheitsbehörden und ihrer Organe stets bedienen, wenn der aufzuklärende Sozialbetrug zugleich auch den Tatbestand einer anderen gerichtlich strafbaren Handlung erfüllt, die kein Finanzvergehen ist.
-(2) Die im Abs. 1 genannten Behörden und Organe der Bundesfinanzverwaltung haben eine Tätigkeit zur Aufklärung der in Abs. 1 erwähnten strafbaren Handlungen nur so weit zu entfalten, als das Gericht oder die Staatsanwaltschaft darum ersucht oder soweit im Rahmen einer Prüfung gemäß §§ 86, 89 EStG auf Grund bestimmter Tatsachen anzunehmen ist, der Verdächtige habe eine solche strafbare Handlung begangen. In diesem Umfang gelten die Bestimmungen des § 197 Abs. 3 bis 5 FinStrG sinngemäß.
+**Artikel III**
+**Ermittlungsbefugnisse der Finanzstraf- und Abgabenbehörden und ihrer Organe zur Verfolgung des Sozialbetruges**
+**(Anm.: aus BGBl. I Nr. 152/2004, zu den §§ 88, 121, 153c bis 153e und 167, BGBl. Nr. 60/1974)**
+(1) Die Staatsanwaltschaft kann bei der Verfolgung von Straftaten nach den §§ 153c bis 153e StGB die Hilfe der Finanzstraf- und Abgabenbehörden und ihrer Organe in Anspruch nehmen. Ermittlungen der Kriminalpolizei darf die Staatsanwaltschaft in diesen Fällen nur anordnen, wenn die Finanzstraf- und Abgabenbehörden oder ihre Organe nicht rechtzeitig zu erreichen sind. Sie kann sich aber der Kriminalpolizei stets bedienen, wenn der aufzuklärende Sozialbetrug zugleich auch den Tatbestand einer anderen mit gerichtlicher Strafe bedrohten Handlung erfüllt, die kein Finanzvergehen ist.
+(2) Die im Abs. 1 genannten Behörden und Organe der Bundesfinanzverwaltung haben zur Aufklärung der in Abs. 1 erwähnten Straftaten nur im Umfang einer darauf gerichteten Anordnung der Staatsanwaltschaft tätig zu werden oder soweit im Rahmen einer Maßnahme gemäß §§ 86, 89 EStG auf Grund bestimmter Tatsachen anzunehmen ist, der Beschuldigte habe eine solche Straftat begangen. In diesem Umfang werden sie im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 B-VG) tätig und haben die in der Strafprozessordnung der Kriminalpolizei zukommenden Aufgaben und Befugnisse unter sinngemäßer Geltung des § 196 Abs. 4 FinStrG wahrzunehmen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40017156","since":"2001-03-07"} -->
