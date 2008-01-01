@@ -44,7 +44,7 @@ zuerkannt werden.
 - 2. gleichgestellte Ausländer und Staatenlose (§ 4).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40088692","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40094043","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Österreichische Staatsbürger**
 § 3. (1) Folgende österreichische Staatsbürger können Förderungen erhalten:
@@ -58,7 +58,7 @@ zuerkannt werden.
 - 8. Studierende an medizinisch-technischen Akademien und an Hebammenakademien.
 (2) Den im Abs. 1 genannten österreichischen Bildungseinrichtungen sind gleichgestellt:
 - 1. in Österreich gelegene Bildungseinrichtungen, die nach den Bestimmungen des Universitäts-Akkreditierungsgesetzes – UniAkkG, BGBl. I Nr. 168/1999, als Privatuniversitäten akkreditiert sind,
-- 2. (Verfassungsbestimmung) in Südtirol gelegene öffentliche Fachhochschulen und Universitäten.
+- 2. in Südtirol gelegene öffentliche Fachhochschulen und Universitäten.
 (3) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung zu bestimmen, für welche Studiengänge an Privatuniversitäten und an Fachhochschulen und Universitäten in Südtirol Förderungen nach diesem Bundesgesetz gewährt werden können. Voraussetzung hiefür ist jedenfalls, dass diese Studiengänge zu einem akademischen Grad führen, welcher nach internationalem Standard für mindestens dreijährige Vollzeitstudien verliehen wird. Die Verordnung hat insbesondere die Anspruchsdauer auf Studienbeihilfe unter Berücksichtigung der vorgesehenen Studiendauer, den Nachweis des günstigen Studienerfolges unter Berücksichtigung der Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern und die Voraussetzungen für das Erlöschen des Anspruches festzulegen.
 (4) Den im Abs. 1 genannten, mit Öffentlichkeitsrecht ausgestatteten Schulen sind Privatschulen gleichgestellt,
 - 1. die erstmals um das Öffentlichkeitsrecht angesucht haben oder
@@ -1021,7 +1021,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40088706","since":"2007-07-10","amended_by":"BGBl. I Nr. 46/2007"} -->
+<!-- {"label":"§ 78","id":"NOR40094044","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1042,7 +1042,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (16) Der § 4 Abs. 2, der § 15 Abs. 4 (Anm.: vgl. Abs. 15), der § 17 Abs. 4, der § 19 Abs. 3, 4 und 6 Z 2, der § 29, der § 53, der § 56 Abs. 1, 2 und 4, der § 56a Abs. 1, der § 56b, der § 56c, der § 57, der § 58, der § 59, der § 60, der § 61, der § 62 Abs. 1 und 4, der § 66, der § 75 Abs. 17 und 18 sowie der § 78 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. September 1999 in Kraft.
 (17) Der § 3 Abs. 2 Z 1, Abs. 3, 4, 5 und 6, der § 15 Abs. 3, 4 und 5, der § 56 Abs. 4, der § 56a Abs. 1, der § 56b Abs. 1, der § 56c Abs. 1, der § 59, der § 65, der § 67 Abs. 2, der § 75 Abs. 7 und 21 sowie der § 78 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2000 treten mit 1. September 2000 in Kraft.
 (18) Der § 1 Abs. 1 und 2, der § 3 Abs. 1, der § 5 Abs. 1, 2 und 3, der § 11 Abs. 1, der § 17 Abs. 4, der § 18 Abs. 1 und 5, der § 19 Abs. 4 und 6, der § 20 Abs. 1, 3 bis 7, der § 21 Abs. 1, 3 und 4, der § 22a Abs. 1, der § 23 Abs. 5, der § 24, der § 26, der § 27 Abs. 1, der § 28, der § 29, der § 30 Abs. 2, 5 und 6, der § 31 Abs. 1, 3 und 4, der § 32, der § 33 Abs. 2 und 3, der § 34 Abs. 2, der § 35 Abs. 1 und 2, der § 37, der § 38, der § 39 Abs. 2, 4 und 5, der § 40 Abs. 6 und 8, der § 41 Abs. 3, der § 46 Abs. 1, der § 49 Abs. 1, der § 50 Abs. 2, der § 51 Abs. 2, 3, 4 und 6, der § 52a Abs. 1 und 2, der § 52b, der § 55, der § 56 Abs. 1, der § 58 Abs. 1 und 2, der § 61 Abs. 1, der § 62 Abs. 1, 2 und 4, der § 64 Abs. 1 und 2, der § 67 Abs. 1, der § 68, der § 68a Abs. 1 und 2, der § 69, der § 73 sowie der § 76 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2000 treten mit 1. September 2001 in Kraft.
-(19) (Verfassungsbestimmung) § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2000 tritt mit 1. September 2001 in Kraft.
+(Anm.: Abs. 19 durch Art. 2 § 2 Abs. 2 Z 42, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (20) § 1 Abs. 1, § 12 Abs. 3, § 31 Abs. 4, § 32 Abs. 1 Z 4, § 35 Abs. 1, § 40 Abs. 6 und 7, § 49 Abs. 3, § 52b Abs. 1 und 3, § 52c, § 57, § 58 Abs. 1, § 60 Abs. 1, § 61 Abs. 1, § 70 und § 78 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. September 2001 in Kraft. § 8 Abs. 4 tritt mit 31. August 2001 außer Kraft.
 (21) § 19 Abs. 4, § 30 Abs. 2 Z 4 und 5, § 32 Abs. 1 Z 4, § 33 Abs. 2, § 40 Abs. 5 Z 12, § 49 Abs. 1, § 50 Abs. 3, 4 und 5, § 52b Abs. 1, 2, 3 und 6, § 53, § 54, § 56a, § 64 Abs. 2, § 75 Abs. 20, § 76 Abs. 1 Z 1 und § 78 Abs. 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2003 treten mit 1. September 2003 in Kraft. § 75 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 tritt mit 13. Jänner 1999 außer Kraft.
 (22) § 57, § 59 Abs. 1, § 61 Abs. 3 und 5, § 65 Abs. 1, § 67 Abs. 2 und 5 sowie § 78 Abs. 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2003 treten mit 1. Jänner 2004 in Kraft.
