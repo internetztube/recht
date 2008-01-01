@@ -32,11 +32,13 @@ language_status: "official"
 Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40010124","since":"1972-07-08","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 3","id":"LBG40008393","since":"2008-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
 
 **§ 3**
 **Anwendung anderer landesgesetzlicher Vorschriften**
-Soweit dieser Teil des Gesetzes nicht anderes bestimmt, sind auf die Gemeindebeamten die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden. Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
+(1) Soweit dieser Teil des Gesetzes nicht anderes bestimmt, sind auf die Gemeindebeamtinnen und Gemeindebeamten die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamtinnen und Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(2) Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
+(3) § 35a des Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, LGBl. Nr. 67, ist auf Gemeindebeamtinnen und Gemeindebeamte, sowie auf Beamtinnen und Beamte von Gemeindeverbänden mit der Maßgabe anzuwenden, dass zur Erteilung einer Pensionskassenzusage und zum Abschluss einer Vereinbarung im Sinne des § 3 Abs. 2 des Betriebspensionsgesetzes - BPG, BGBl. Nr. 282/1990, der jeweilige Dienstgeber berechtigt aber nicht verpflichtet ist und dass eine solche Vereinbarung mit dem Zentralausschuss, soweit ein solcher nicht eingerichtet ist, dem Personalvertreterausschuss oder der Vertrauensperson, oder, soweit eine Personalvertretung nicht besteht, mit der Beamtin oder dem Beamten abzuschließen ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40008394","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
