@@ -277,8 +277,8 @@ language_status: "official"
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40095349","since":"2008-01-01"} -->
 
-Wiederaufnahme des Übergabeverfahrens
-§ 27. (1) Der Untersuchungsrichter (§ 68 Abs. 3 StPO) hat ohne Durchführung einer Verhandlung den nach § 21 gefassten Beschluss aufzuheben, wenn neue Tatsachen oder Beweismittel hervorkommen, die allein oder in Verbindung mit dem vollstreckten Europäischen Haftbefehl erhebliche Bedenken gegen die Richtigkeit des Beschlusses hervorrufen. Das weitere Verfahren richtet sich nach den §§ 19 und 21. Der Untersuchungsrichter, der über die Wiederaufnahme entscheidet, hat die weiteren Verfügungen in diesem Übergabeverfahren zu treffen.
+**Wiederaufnahme des Übergabeverfahrens**
+§ 27. (1) Das Übergabeverfahren ist auf Antrag der betroffenen Person oder der Staatsanwaltschaft oder von Amts wegen wiederaufzunehmen, wenn sich neue Tatsachen oder Beweismittel ergeben, die geeignet erscheinen, erhebliche Bedenken gegen die Richtigkeit des Beschlusses zu bewirken. Über die Wiederaufnahme entscheidet das Gericht (§ 43 Abs. 4 StPO) in sinngemäßer Anwendung der Bestimmungen des § 357 Abs. 2 zweiter bis fünfter Satz und Abs. 3 StPO. Für das weitere Verfahren nach einem Beschluss, durch den das Übergabeverfahren wiederaufgenommen wird, gelten die Bestimmungen der §§ 19 und 21.
 (2) Wurde die betroffene Person bereits dem Ausstellungsstaat übergeben und wird im wiederaufgenommenen Verfahren eine zunächst bewilligte Übergabe abgelehnt, so sind die Akten dem Bundesministerium für Justiz vorzulegen. Der Bundesminister für Justiz hat den Ausstellungsstaat um die Rücküberstellung der betroffenen Person zu ersuchen.
 
 ## § 28
@@ -432,15 +432,15 @@ Wiederaufnahme des Übergabeverfahrens
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40095353","since":"2008-01-01"} -->
 
-Behandlung einlangender Ersuchen
-§ 43. (1) Ersuchen um Vollstreckung strafgerichtlicher Entscheidungen eines anderen Mitgliedstaats sind vom Bundesministerium für Justiz unmittelbar oder im Wege der Staatsanwaltschaft dem zuständigen Gerichtshof erster Instanz (§ 44 Abs. 1) zuzuleiten.
-(2) Der Bundesminister für Justiz kann in jeder Lage des Verfahrens von sich aus oder auf Antrag des Gerichtshofes erster Instanz von dem um Übernahme der Vollstreckung ersuchenden Staat eine Ergänzung der vorgelegten Unterlagen verlangen.
+**Behandlung einlangender Ersuchen**
+§ 43. (1) Ersuchen um Vollstreckung strafgerichtlicher Entscheidungen eines anderen Mitgliedstaats sind vom Bundesministerium für Justiz unmittelbar oder im Wege der Staatsanwaltschaft dem zuständigen Landesgericht (§ 44 Abs. 1) zuzuleiten.
+(2) Der Bundesminister für Justiz kann in jeder Lage des Verfahrens von sich aus oder auf Antrag des Landesgerichts von dem um Übernahme der Vollstreckung ersuchenden Staat eine Ergänzung der vorgelegten Unterlagen verlangen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40095354","since":"2008-01-01"} -->
 
-Zuständigkeit und Verfahren
-§ 44. (1) Über das Ersuchen um Vollstreckung und die Anpassung der Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme entscheidet der im § 26 Abs. 1 ARHG bezeichnete Gerichtshof erster Instanz durch einen Senat von drei Richtern (§ 13 Abs. 3 StPO) mit Beschluss. Gegen diesen Beschluss steht dem öffentlichen Ankläger und dem Betroffenen die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz offen.
+**Zuständigkeit und Verfahren**
+§ 44. (1) Die Entscheidung über ein Ersuchen um Vollstreckung und die Anpassung der Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme obliegt dem Landesgericht, in dessen Sprengel die betroffene Person ihren Wohnsitz oder Aufenthalt hat, in Ermangelung eines solchen, das Landesgericht, in dessen Sprengel sie betreten wurde. Befindet sie sich in gerichtlicher Haft, so ist der Haftort maßgebend. Kann auch dadurch eine örtliche Zuständigkeit nicht bestimmt werden, so ist das Landesgericht für Strafsachen Wien zuständig. Das Landesgericht entscheidet als Senat von drei Richtern (§ 31 Abs. 5 StPO) mit Beschluss.
 (2) Erweisen sich die vorliegenden Unterlagen für eine inländische Vollstreckungsentscheidung als unzureichend, so hat das Gericht die ausstellende Justizbehörde um die notwendige Ergänzung der Unterlagen zu ersuchen. Für das Einlangen dieser Unterlagen kann das Gericht eine angemessene Frist setzen. Ist das Ersuchen um Vollstreckung der ausländischen Entscheidung im Wege des Bundesministeriums für Justiz eingelangt, so ist die Ergänzung auf diesem Weg zu bewirken.
 (3) Der Bundesminister für Justiz hat dem Ausstellungsstaat den Beschluss über die Übernahme der Vollstreckung auf dem vorgesehenen Weg mitzuteilen und ihn von der erfolgten Vollstreckung zu verständigen. Wurde die Vollstreckung auf Grund eines Europäischen Haftbefehls übernommen, so hat das Gericht die ausstellende Justizbehörde von der Übernahme und vom Abschluss der Vollstreckung im unmittelbaren Behördenverkehr zu verständigen.
 (4) Nach Übernahme der Vollstreckung einer Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme darf ein Strafverfahren wegen der dem Urteil zu Grunde liegenden Tat nicht mehr eingeleitet werden.
