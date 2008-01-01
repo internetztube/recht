@@ -32,10 +32,15 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 (3) Von diesen Hundertsätzen gelten 45 vH als Überstundenzuschlag.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40008992","since":"1999-12-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40115578","since":"2008-01-01","amended_by":"BGBl. II Nr. 47/2010"} -->
 
-§ 3. (1) Die Journaldienstzulage für nicht durch Freizeit ausgeglichene Zeiten eines Journaldienstes beträgt für Ärzte mit herabgesetzter Wochendienstzeit für jede Journaldienststunde 0,71 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
-(2) Für Journaldienststunden, die über eine Wochenarbeitszeit von 40 Stunden hinausgehen, gilt § 2. Werden in einem solchen Fall Journaldienste geleistet, die mit verschieden hohen Journaldienstzulagensätzen abzugelten wären, sind jene als Journaldienststunden im Sinne des ersten Satzes abzugelten, für die die höheren Journaldienstzulagensätze gebühren.
+§ 3. (1) Die Journaldienstzulage für nicht durch Freizeit ausgeglichene Zeiten eines Journaldienstes an Werktagen beträgt für Ärzte und Ärztinnen mit herabgesetzter Wochendienstzeit für jede Journaldienststunde 0,89 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+(2) Die Journaldienstzulage für Zeiten eines Journaldienstes an Sonn- und Feiertagen beträgt für Ärzte und Ärztinnen mit herabgesetzter Wochendienstzeit
+- 1. für jede der ersten bis achten Journaldienststunde………………….0,89 vH,
+- 2. für jede ab der neunten Journaldienststunde………………………..1,07 vH
+des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+(3) Von diesen Hundertsätzen gelten 22,5 vH als Überstundenzuschlag.
+(4) Für Journaldienststunden, die über eine Wochenarbeitszeit von 40 Stunden hinausgehen, gilt § 2. Werden in einem solchen Fall Journaldienste geleistet, die mit verschieden hohen Journaldienstzulagensätzen abzugelten wären, sind jene als Journaldienststunden im Sinne des ersten Satzes abzugelten, für die die höheren Journaldienstzulagensätze gebühren.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR40008993","since":"1999-12-01"} -->
