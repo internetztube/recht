@@ -13,72 +13,61 @@ language_status: "official"
 # Landesgrenze Burgenland, Steiermark - Bereich Lafnitzfluss
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12011954","since":"1987-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40097492","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 1. (1) Die Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark verläuft im Bereich des Lafnitzflusses (burgenländische Gemeinde Deutsch-Kaltenbrunn, politischer Bezirk Jennersdorf - steiermärkische Gemeinde Blumau in Steiermark, politischer Bezirk Fürstenfeld) vom Grenzpunkt Nr. 8957 in der Mitte des Lafnitzflusses geradlinig von einem Grenzpunkt zum nächsten bis zum Grenzpunkt Nr. 20146.
-(2) Der Verlauf der Landesgrenze in der im Abs. 1 genannten Grenzstrecke und die nach Abs. 1 maßgebenden Grenzpunkte sind im Plan im Maßstab 1 : 2 000 (Anlage 1) dargestellt. Die Koordinaten der Grenzpunkte sind im Gauß-Krüger-System (Meridian 34 Grad östlich Ferro) berechnet und im Koordinatenverzeichnis (Anlage 2) ausgewiesen.
+(2) Der Verlauf der Landesgrenze in der im Abs. 1 genannten Grenzstrecke und die nach Abs. 1 maßgebenden Grenzpunkte sind im Plan im Maßstab 1 : 2 000 (Anlage 1) dargestellt. Die Koordinaten der Grenzpunkte sind im Gauß-Krüger-System (Meridian 34° östlich Ferro) berechnet und im Koordinatenverzeichnis (Anlage 2) ausgewiesen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12011955","since":"1987-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR40097493","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 2. Spätere Änderungen der Mittellinie des Lafnitzflusses haben auf den Verlauf der Landesgrenze in der im § 1 genannten Grenzstrecke keinen Einfluß.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12011956","since":"1987-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40097494","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 3. (1) Dieses Bundesverfassungsgesetz tritt gleichzeitig mit den nach Art. 3 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 erforderlichen übereinstimmenden Verfassungsgesetzen des Landes Burgenland und des Landes Steiermark mit dem der Kundmachung des zuletzt verlautbarten Verfassungsgesetzes folgenden Monatsersten in Kraft.
-(2) Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
+§ 3. (1) Dieses Bundesgesetz tritt gleichzeitig mit den nach Art. 3 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 erforderlichen übereinstimmenden Verfassungsgesetzen des Landes Burgenland und des Landes Steiermark mit dem der Kundmachung des zuletzt verlautbarten Verfassungsgesetzes folgenden Monatsersten in Kraft.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12011957","since":"1987-12-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40097495","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Anlage 1
-____________
-(Anm.: Der Plan ist nicht darstellbar.)
+**Anlage 1**
+(Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12011958","since":"1987-12-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40097496","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Anlage 2
-____________
-KOORDINATENVERZEICHNIS
-der Grenzpunkte
-der Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark
-im Bereich des Lafnitzflusses
-(System Gauß-Krüger M 34 Grad östlich Ferro)
----------------------------------------------------------------------
-Nummer -y x
-des +
-Grenz- 5 000 000'00
-punktes m m
----------------------------------------------------------------------
-8957 18 213'91 217 044'91
-25674 18 212'89 217 032'21
-25675 18 214'68 217 023'50
-25676 18 213'13 217 016'63
-25677 18 222'05 216 996'31
-25678 18 224'09 216 985'21
-25679 18 224'57 216 979'37
-25680 18 222'41 216 927'21
-25681 18 223'84 216 907'23
-25682 18 224'27 216 901'77
-25683 18 227'13 216 888'50
-25684 18 232'02 216 875'58
-25685 18 235'00 216 870'17
-25686 18 238'92 216 863'42
-25687 18 247'11 216 851'60
-25688 18 258'07 216 840'21
-25689 18 267'86 216 832'73
-25690 18 280'66 216 825'23
-25691 18 295'75 216 819'09
-25692 18 331'03 216 808'83
-25693 18 339'27 216 804'75
-25694 18 343'10 216 801'87
-25695 18 350'15 216 795'61
-25696 18 366'36 216 775'29
-25697 18 370'73 216 767'86
-25698 18 404'56 216 723'27
-25699 18 407'88 216 719'56
-25700 18 413'28 216 714'66
-25701 18 421'89 216 708'67
-20146 18 428'07 216 704'38
+**Anlage 2**
+| KOORDINATENVERZEICHNIS der Grenzpunkte der Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark im Bereich des Lafnitzflusses (System Gauß-Krüger M 34° östlich Ferro) |
+| Nummer des Grenzpunktes | -y m | x + 5 000 000 00 m |
+| 8957 | 18 213`91 | 217 044`91 |
+| 25674 | 18 212`89 | 217 032`21 |
+| 25675 | 18 214`68 | 217 023`50 |
+| 25676 | 18 213`13 | 217 016`63 |
+| 25677 | 18 222`05 | 216 996`31 |
+| 25678 | 18 224`09 | 216 985`21 |
+| 25679 | 18 224`57 | 216 979`37 |
+| 25680 | 18 222`41 | 216 927`21 |
+| 25681 | 18 223`84 | 216 907`23 |
+| 25682 | 18 224`27 | 216 901`77 |
+| 25683 | 18 227`13 | 216 888`50 |
+| 25684 | 18 232`02 | 216 875`58 |
+| 25685 | 18 235`00 | 216 870`17 |
+| 25686 | 18 238`92 | 216 863`42 |
+| 25687 | 18 247`11 | 216 851`60 |
+| 25688 | 18 258`07 | 216 840`21 |
+| 25689 | 18 267`86 | 216 832`73 |
+| 25690 | 18 280`66 | 216 825`23 |
+| 25691 | 18 295`75 | 216 819`09 |
+| 25692 | 18 331`03 | 216 808`83 |
+| 25693 | 18 339`27 | 216 804`75 |
+| 25694 | 18 343`10 | 216 801`87 |
+| 25695 | 18 350`15 | 216 795`61 |
+| 25696 | 18 366`36 | 216 775`29 |
+| 25697 | 18 370`73 | 216 767`86 |
+| 25698 | 18 404`56 | 216 723`27 |
+| 25699 | 18 407`88 | 216 719`56 |
+| 25700 | 18 413`28 | 216 714`66 |
+| 25701 | 18 421`89 | 216 708`67 |
+| 20146 | 18 428`07 | 216 704`38 |
