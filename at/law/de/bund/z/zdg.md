@@ -68,7 +68,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (7) (Anm.: aufgehoben durch BGBl.I Nr.71/2003)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40068144","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40093628","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Abschnitt II**
 **Befreiung von der Wehrpflicht und Widerruf der Befreiung**
@@ -76,7 +76,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (2) Die Zivildiensterklärung ist in unmittelbarem Anschluß an das Stellungsverfahren bei der Stellungskommission, sonst bei dem nach dem Hauptwohnsitz des Wehrpflichtigen zuständigen Militärkommando schriftlich einzubringen oder mündlich zu Protokoll zu geben. Wird eine Zivildiensterklärung innerhalb der Frist des § 1 Abs. 2 bei der Zivildienstserviceagentur eingebracht, so gilt dies als rechtzeitige Einbringung. Mit dem Eintritt der Zivildienstpflicht wird eine bestehende Einberufung unwirksam. Ab dem Zeitpunkt der Abgabe der Zivildiensterklärung kann ein Wunsch auf Zuweisung zu einer bestimmten gemäß § 4 anerkannten Einrichtung geäußert werden. Dieser Wunsch ist nach Maßgabe der Erfordernisse des Zivildienstes zu berücksichtigen.
 (3) Die Einbringungsbehörde hat die Zivildiensterklärung unverzüglich an den Bundesminister für Inneres weiterzuleiten und mitzuteilen, ob der Wehrpflichtige einberufen ist. In den Fällen, in denen die Zivildiensterklärung erst nach Ablauf eines Jahres wirksam wird, darf ein Wehrpflichtiger, der eine mängelfreie Zivildiensterklärung abgegeben hat, nur zu Einsatzpräsenzdienst oder zu außerordentlichen Übungen einberufen werden. Die Einbringungsbehörde hat solche Zivildiensterklärungen erst mit Eintritt der Wirksamkeit an den Bundesminister für Inneres weiterzuleiten. In beiden Fällen hat die Einbringungsbehörde den Stammdatensatz (§ 57a Abs. 2) des Zivildienstwerbers sowie sein Religionsbekenntnis, die Vornamen seiner Eltern, seine Schulbildung, seinen Beruf sowie seine besonderen Kenntnisse, das Ergebnis des Stellungsverfahrens und die in diesem Verfahren festgestellten Untersuchungsergebnisse (§ 17 Abs. 2 WG 2001) zu übermitteln. In diesen Fällen ist § 17 Abs. 7 Z 1 und 2 WG 2001 über die Weitergabe und Verwendung der dort angeführten Unterlagen auch auf Zivildienstpflichtige anzuwenden.
 (4) Die Zivildienstserviceagentur hat ohne unnötigen Aufschub mit Bescheid festzustellen, ob Zivildienstpflicht eingetreten ist. Für Formgebrechen der Erklärung oder fehlende Angaben zum Lebenslauf gilt § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51. Der Feststellungsbescheid ist innerhalb von zwei Wochen nach Erlassung unter Angabe des Rechtskraftdatums dem Militärkommando (Abs. 2) zur Kenntnis zu bringen.
-(5) (Verfassungsbestimmung) Zivildienstpflichtigen, für die nach dem 30. September 2005 eine Feststellung gemäß Abs. 4 getroffen wird, sind der Erwerb und der Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie das Führen von Schusswaffen für die Dauer von 15 Jahren untersagt. Die Frist beginnt mit Eintritt der Zivildienstpflicht.
+(5) Zivildienstpflichtigen, für die nach dem 30. September 2005 eine Feststellung gemäß Abs. 4 getroffen wird, sind der Erwerb und der Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie das Führen von Schusswaffen für die Dauer von 15 Jahren untersagt. Die Frist beginnt mit Eintritt der Zivildienstpflicht.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40068146","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
@@ -933,9 +933,9 @@ zu wählen.
 § 75a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 75b
-<!-- {"label":"§ 75b","id":"NOR40068486","since":"2005-10-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 75b","id":"NOR40093629","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 75b. (Verfassungsbestimmung) Zivildienstpflichtigen darf innerhalb der Geltung des Verbotes gemäß § 5 Abs. 5 von den zuständigen Behörden keine Erlaubnis zum Erwerb oder Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie zum Führen von Schusswaffen nach dem Waffengesetz 1996 erteilt werden; ausgestellte derartige Urkunden sind zu entziehen.
+§ 75b. Zivildienstpflichtigen darf innerhalb der Geltung des Verbotes gemäß § 5 Abs. 5 von den zuständigen Behörden keine Erlaubnis zum Erwerb oder Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie zum Führen von Schusswaffen nach dem Waffengesetz 1996 erteilt werden; ausgestellte derartige Urkunden sind zu entziehen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12065707","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
@@ -944,38 +944,38 @@ zu wählen.
 (2) Anträge auf Aufschub des Antritts des ordentlichen Zivildienstes, die vor dem 1. Jänner 1997 eingebracht wurden, sind nach den Bestimmungen dieses Bundesgesetzes zu behandeln. Als für den Anspruch auf Aufschub maßgeblicher Zeitpunkt gilt das Datum der Einbringung des Antrages.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12065708","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 76a","id":"NOR40093630","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 76a. (1) (Verfassungsbestimmung) Für Wehrpflichtige, deren Tauglichkeit vor dem 1. Jänner 1994 festgestellt worden ist und seither fortbesteht und die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch keinen Grundwehrdienst geleistet haben, ruht das Recht, eine Zivildiensterklärung abzugeben. Nach Ablauf von fünf Jahren ab Abschluß des Stellungsverfahrens kann in diesen Fällen während eines Zeitraumes von sechs Wochen wieder eine Zivildiensterklärung abgegeben werden.
+§ 76a. (1) Für Wehrpflichtige, deren Tauglichkeit vor dem 1. Jänner 1994 festgestellt worden ist und seither fortbesteht und die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch keinen Grundwehrdienst geleistet haben, ruht das Recht, eine Zivildiensterklärung abzugeben. Nach Ablauf von fünf Jahren ab Abschluß des Stellungsverfahrens kann in diesen Fällen während eines Zeitraumes von sechs Wochen wieder eine Zivildiensterklärung abgegeben werden.
 (2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40076127","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
+<!-- {"label":"§ 76b","id":"NOR40093631","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. § 23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
-(2) (Verfassungsbestimmung) § 2 Abs. 2 und 4 zweiter Satz sowie § 76a sind auch auf vor dem 1. Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
-(3) Die Anerkennung von Trägern gemäß § 12b Abs. 3 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 29/1998, verliert mit Ablauf des 31. Dezember 1997 ihre Gültigkeit. Zivildienstpflichtige, die ihren Dienst vor diesem Zeitpunkt begonnen haben, können ihn nach den bisher geltenden Bedingungen mit der Wirkung des § 12b Abs. 3 beenden; ein Kostenersatz nach § 12b Abs. 5 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 29/1998, kann für die gesamte Dauer der Dienstleistung gewährt werden.
-(4) Die mit Rechtsträgern von Einrichtungen abgeschlossenen Verträge verlieren mit Ablauf des 31. Dezember 1998 insoweit ihre Gültigkeit, als sie den Erfordernissen des § 41 Abs. 1 und 3 nicht entsprechen. Neu abzuschließende Verträge haben diesen Erfordernissen bereits ab 1. Jänner 1998 zu entsprechen.
-(5) Die mit Rechtsträgern gemäß § 41 Abs. 3 abgeschlossenen Verträge verlieren mit dem Ablauf des 31. Mai 2000 insoweit ihre Gültigkeit, als sie § 41 Abs. 2 nicht entsprechen.
-(6) Die mit Rechtsträgern gemäß § 41 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 133/2000, geschlossenen Verträge verlieren mit Ablauf des 31. Dezember 2000 ihre Gültigkeit.
-(7) Sofern der Dienst gemäß § 12b vor dem 1. Jänner 2001 angetreten wurde, ist der Bundesminister für Inneres ermächtigt, anerkannten Trägern die Kosten, die ihnen daraus entstanden sind, bis zum zuletzt mit Verordnung gemäß § 12b Abs. 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 133/2000 festgesetzten Betrag zu ersetzen.
-(8) Vermögensrechtliche Ansprüche auf Grund des § 28 Abs. 1 verjähren, wenn diese nicht bis sechs Monate nach dem Ende der Ableistung des ordentlichen Zivildienstes geltend gemacht werden.
+§76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1.März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. §23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
+(2) §2 Abs.2 und 4 zweiter Satz sowie §76a sind auch auf vor dem 1.Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
+(3) Die Anerkennung von Trägern gemäß §12b Abs.3 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl.I Nr.29/1998, verliert mit Ablauf des 31.Dezember 1997 ihre Gültigkeit. Zivildienstpflichtige, die ihren Dienst vor diesem Zeitpunkt begonnen haben, können ihn nach den bisher geltenden Bedingungen mit der Wirkung des §12b Abs.3 beenden; ein Kostenersatz nach §12b Abs.5 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl.I Nr.29/1998, kann für die gesamte Dauer der Dienstleistung gewährt werden.
+(4) Die mit Rechtsträgern von Einrichtungen abgeschlossenen Verträge verlieren mit Ablauf des 31.Dezember 1998 insoweit ihre Gültigkeit, als sie den Erfordernissen des §41 Abs.1 und 3 nicht entsprechen. Neu abzuschließende Verträge haben diesen Erfordernissen bereits ab 1.Jänner 1998 zu entsprechen.
+(5) Die mit Rechtsträgern gemäß §41 Abs.3 abgeschlossenen Verträge verlieren mit dem Ablauf des 31.Mai 2000 insoweit ihre Gültigkeit, als sie §41 Abs.2 nicht entsprechen.
+(6) Die mit Rechtsträgern gemäß §41 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl.I Nr.133/2000, geschlossenen Verträge verlieren mit Ablauf des 31.Dezember 2000 ihre Gültigkeit.
+(7) Sofern der Dienst gemäß §12b vor dem 1.Jänner 2001 angetreten wurde, ist der Bundesminister für Inneres ermächtigt, anerkannten Trägern die Kosten, die ihnen daraus entstanden sind, bis zum zuletzt mit Verordnung gemäß §12b Abs.8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl.I Nr.133/2000 festgesetzten Betrag zu ersetzen.
+(8) Vermögensrechtliche Ansprüche auf Grund des §28 Abs.1 verjähren, wenn diese nicht bis sechs Monate nach dem Ende der Ableistung des ordentlichen Zivildienstes geltend gemacht werden.
 (9) Auf vermögensrechtliche Ansprüche auf Grund dieses Bundesgesetzes kann vom Anspruchsberechtigten jederzeit verzichtet werden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40076128","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
+<!-- {"label":"§ 76c","id":"NOR40093632","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 76c. (1) (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 12b Abs. 1 und § 75b in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
+§ 76c. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
-(3) (Verfassungsbestimmung) Die §§ 1, 2 Abs. 1, 12a, 12b, 75b Abs. 1 und 76a Abs. 2 ZDG in der bis 31. Dezember 1993 in Kraft stehenden Fassung sind am 11. März 1994 wieder in Kraft getreten.
+(Anm.: Abs. 3 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (4) Das Zivildienstgesetz in der bis 31. Dezember 1993 in Kraft stehenden Fassung ist mit Ausnahme der §§ 4a und 39a sowie des Abschnittes VIIa am 11. März 1994 wieder in Kraft getreten.
 (5) § 16, § 19a Abs. 1 und 3, § 19b, § 23b Abs. 2, § 25a, § 26, § 28 Abs. 2 bis 4 (Z 24 und 25), § 30 (Z 27), § 32 Abs. 4, § 39 Abs. 4 und § 41 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten mit 1. Juni 1994 in Kraft.
 (6) § 8 Abs. 6 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, tritt mit 1. Jänner 1995 in Kraft.
-(7) (Verfassungsbestimmung) § 1 in der Fassung des Bundesgesetzes BGBl. Nr. 506/1995 tritt mit 1. Juli 1995 in Kraft.
+(Anm.: Abs. 7 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (8) § 34 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 506/1995 tritt mit 1. Juli 1995 in Kraft.
-(9) (Verfassungsbestimmung) Die §§ 1, 2, 6 Abs. 6, 76a Abs. 1 und 76b Abs. 2 in der Fassung des Bundesgesetzes, BGBl. Nr. 788/1996, treten mit 1. Jänner 1997 in Kraft.
+(Anm.: Abs. 9 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (10) Die §§ 3 Abs. 2, 4 Abs. 5a, 5 Abs. 1 bis 3, 5a Abs. 1, 3 und 4, 6 Abs. 1, 7 Abs. 2, 8 Abs. 2, 10, 12b Abs. 5, 13 Abs. 4 und 5, 14, 19 Abs. 2, 19a, 23a, 23b, 23c, 25 Abs. 2, 28 Abs. 3, 30, 31 Abs. 1 Z 6a, 33, 39 Abs. 4, 47 Abs. 3 Z 4, 65, 66, 76, 76a Abs. 2, 76b Abs. 1, 76d und 77 Abs. 1 Z 1, 2 und 5a in der Fassung des Bundesgesetzes BGBl. Nr. 788/1996 treten mit 1. Jänner 1997 in Kraft.
-(11) (Verfassungsbestimmung) Die §§ 5 Abs. 5 und 12b Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 treten mit 1. Jänner 1998 in Kraft.
+(Anm.: Abs. 11 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (12) Die §§ 12b Abs. 2 und 4 bis 8, 41 Abs. 3 sowie 76b Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 treten mit 1. Jänner 1998 in Kraft.
 (13) § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 tritt mit 1. Jänner 1999 in Kraft.
 (14) Die §§ 8 Abs. 1, 25a Abs. 2, 27 Abs. 1 Z 2, 31 Abs. 5, 38 Abs. 1 Z 2, 41 Abs. 1, Abs. 2 Z 1 und Abs. 3, 57a Abs. 2, 65, sowie 76b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2000 sowie der Entfall der §§ 10 Abs. 1 und 2, 18a, 25 Abs. 2 Z 2, 28, 31 Abs. 1 Z 1a und 1b, 38 Abs. 1 Z 3 und 4 sowie Abs. 2 und 41 Abs. 2 Z 2 treten mit 1. Juni 2000 in Kraft.
@@ -987,7 +987,7 @@ zu wählen.
 (20) Mit 1. August 2003 entfallen der letzte Satz des Abs. 16 sowie Abs. 17; gleichzeitig tritt § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 in Kraft.
 (21) Die §§ 2a samt Überschrift, 4 Abs. 4 Z 3 und Abs. 6, 5 Abs. 1 und 2 mit Ausnahme des Klammerzitats (§ 1 Abs. 2), 3 und 4, 5a Abs. 1 Z 1 und Abs. 2, 6 Abs. 1 dritter und vierter Satz sowie Abs. 3 Z 3 samt Schlusssatz und Abs. 4, 8, 8a Abs. 1 und 6, 10 Abs. 3, 11 Abs. 2, 12 Abs. 2, 13 Abs. 1, 3 und 4, 13a Abs. 2, 14 Abs. 1, 2 und 5, 15 Abs. 3, 16 Abs. 1, 17, 18, 19, 19a Abs. 5, 19b Abs. 1 und 2, 21 Abs. 1 und 4, 23 Abs. 3 und 4, 23c Abs. 1, 28a Abs. 2, 31 Abs. 4 und 8, 32 Abs. 1, 2 und 4 bis 6, 32a Abs. 1, 34 Abs. 1 bis 3, 34b Abs. 1 Z 2, Abs. 2 und Abs. 3, 37b, 37c, 37d mit Ausnahme des Abs. 5, 38 Abs. 5, 39 Abs. 1 Z 1, 2 und 3, 40, 51 Abs. 3, 56, 57a Abs. 1, 2 und 4, 75a und 76e in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005, Art. 3, treten mit 1. Oktober 2005 in Kraft. Die Klammerzitate (§ 1 Abs. 2) in § 5 Abs. 1 und 2, die §§ 4 Abs. 5 und 5a, 5a Abs. 1 Z 3 und Abs. 3, 6 Abs. 1 erster und zweiter Satz sowie der erste Halbsatz des Abs. 3, 7a samt Überschrift, 23a Abs. 2, 25a Abs. 2 Z 1, 28 Abs. 2 und 4, 31 Abs. 3, 37, 37d Abs. 5, 41 samt Überschrift, die Überschrift zu Abschnitt VII, 43, 44 Abs. 1 und 2, 45, 46, 47 Abs. 1 bis 4, 49 Abs. 1, 50, 51 Abs. 1, 53, 54 Abs. 1 und 2, 55 Abs. 4 und 5, 57a Abs. 3 und 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005, Art. 3, treten mit 1. Jänner 2006 in Kraft.
 (22) Abschnitt VIIa und § 69a treten mit Ablauf des 30. September 2005 außer Kraft. § 7 Abs. 2 erster Satz und Abs. 6 treten mit Ablauf des 31. Dezember 2005 außer Kraft.
-(23) (Verfassungsbestimmung) Die §§ 5 Abs. 5 und 75b in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005 treten mit 1. Oktober 2005 in Kraft. Der bisherige § 2 (§ 1 neu) und die §§ 12a Abs. 1 und 2 sowie 12b Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005 treten mit 1. Jänner 2006 in Kraft; gleichzeitig tritt § 1 außer Kraft. Die §§ 5 Abs. 5 und 75b in der Fassung vor BGBl. I Nr. 106/2005 (ZDG-Novelle 2005) gelten für vor diesem Zeitpunkt mit Bescheid erlassene Waffenverbote weiter.
+(23) (Verfassungsbestimmung) (Anm.: Erster und zweiter Satz durch Art. 2 § 2 Abs. 1 Z 6 und Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.) Die §§ 5 Abs. 5 und 75b in der Fassung vor BGBl. I Nr. 106/2005 (ZDG-Novelle 2005) gelten für vor diesem Zeitpunkt mit Bescheid erlassene Waffenverbote weiter.
 (24) § 28 Abs. 4 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2006 tritt mit 1. Februar 2006 in Kraft.
 
 ## § 76d
