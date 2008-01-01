@@ -22,15 +22,16 @@ language_status: "official"
 - 2. der Zuschuss zum Kinderbetreuungsgeld.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40085666","since":"2006-07-01","amended_by":"BGBl. I Nr. 168/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40091827","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Abschnitt 2**
 **Kinderbetreuungsgeld**
 **Anspruchsberechtigung**
 § 2. (1) Anspruch auf Kinderbetreuungsgeld hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind), sofern
-- 1. für dieses Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, besteht oder für dieses Kind nur deswegen nicht besteht, weil Anspruch auf eine gleichartige ausländische Leistung besteht,
+- 1. für dieses Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, besteht und Familienbeihilfe für dieses Kind tatsächlich bezogen wird,
 - 2. der Elternteil mit diesem Kind im gemeinsamen Haushalt lebt,
-- 3. der maßgebliche Gesamtbetrag der Einkünfte (§ 8) des Elternteiles im Kalenderjahr den Grenzbetrag von 14 600 Euro nicht übersteigt,
+- 3. der maßgebliche Gesamtbetrag der Einkünfte (§ 8) des Elternteiles im Kalenderjahr den Grenzbetrag von 16 200 €
+nicht übersteigt,
 - 4. der Elternteil und das Kind den Mittelpunkt der Lebensinteressen im Bundesgebiet haben und
 - 5. der Elternteil und das Kind sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich
   - a) um österreichische Staatsbürger oder
@@ -40,22 +41,22 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (2) Für ein Kind ist ein gleichzeitiger Bezug von Kinderbetreuungsgeld durch beide Elternteile ausgeschlossen.
 (3) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
 (4) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
-(5) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden (§ 5 Abs. 6), wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich.
+(5) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden (§ 5 Abs. 6), wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich. Der Verzicht kann widerrufen werden. Ein Widerruf ist nur für ganze Kalendermonate und maximal für sechs Monate rückwirkend möglich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40021454","since":"2002-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40091828","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Höhe**
 § 3. (1) Das Kinderbetreuungsgeld beträgt 14,53 Euro täglich.
-(2) Werden die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so beträgt das Kinderbetreuungsgeld ab dem 21. Lebensmonat des Kindes 7,27 Euro täglich.
+(2) Werden die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so beträgt das Kinderbetreuungsgeld ab dem 25. Lebensmonat des Kindes 7,27 Euro täglich.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40078537","since":"2007-01-01","amended_by":"BGBl. I Nr. 97/2006"} -->
+<!-- {"label":"§ 3a","id":"NOR40091829","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Mehrlingsgeburten**
-§ 3a. (1) Bei Mehrlingsgeburten erhöht sich das Kinderbetreuungsgeld für das zweite und jedes weitere Kind um 50 vH des Betrages gemäß § 3 Abs. 1.
-(2) Bei einem neuen Anspruch auf Kinderbetreuungsgeld für ein weiteres Kind gebührt unbeschadet des § 5 Abs. 5 der Zuschlag nach Abs. 1 bis maximal zur Vollendung des 36. Lebensmonates des Mehrlingskindes weiter.
-(3) Werden für das zweite oder weitere Mehrlingskind die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so reduziert sich der Zuschlag für dieses Mehrlingskind gemäß Abs. 1 ab dem 21. Lebensmonat dieses Kindes um 50 vH.
+§ 3a. (1) Bei Mehrlingsgeburten erhöht sich das Kinderbetreuungsgeld für das zweite und jedes weitere Kind um 50 vH des Betrages gemäß § 3 Abs. 1. Voraussetzung für den Anspruch auf den Erhöhungsbetrag ist, dass ein Anspruch auf Auszahlung des Kinderbetreuungsgeldes besteht.
+(2) Bei einem neuen Anspruch auf Kinderbetreuungsgeld für ein weiteres Kind gebührt unbeschadet des § 5 Abs. 5 der Zuschlag nach Abs. 1 je nach der für die Mehrlingskinder gewählten Leistungsart (§§ 3, 5a oder 5b) bis maximal zur Vollendung des 36., 24. oder 18. Lebensmonates des Mehrlingskindes weiter.
+(3) Werden für das zweite oder weitere Mehrlingskind die im § 7 Abs. 2 bzw. 3 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so reduziert sich der Zuschlag für dieses Mehrlingskind je nach der für die Mehrlingskinder gewählten Leistungsart (§§ 3, 5a oder 5b) gemäß Abs. 1 ab dem 25., 17. oder 13. Lebensmonat dieses Kindes um 50 vH.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40021455","since":"2002-01-01"} -->
@@ -65,44 +66,71 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (2) Wird der Antrag erst später gestellt, so gebührt das Kinderbetreuungsgeld rückwirkend bis zum Höchstausmaß von sechs Monaten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40068117","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40091830","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Anspruchsdauer**
 § 5. (1) Das Kinderbetreuungsgeld gebührt längstens bis zur Vollendung des 36. Lebensmonates des Kindes, soweit im Folgenden nicht anderes bestimmt ist.
 (2) Nimmt nur ein Elternteil Kinderbetreuungsgeld in Anspruch, gebührt dieses längstens bis zur Vollendung des 30. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil Kinderbetreuungsgeld in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 30. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil Kinderbetreuungsgeld beansprucht, höchstens jedoch bis zur Vollendung des 36. Lebensmonates des Kindes.
 (3) Der Bezug von Kinderbetreuungsgeld kann abwechselnd durch beide Elternteile erfolgen, wobei ein zweimaliger Wechsel pro Kind zulässig ist.
 (4) Das Kinderbetreuungsgeld kann jeweils nur in Blöcken von mindestens drei Monaten beansprucht werden, es sei denn, dass der beziehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen. In diesem Fall kann ein Wechsel über das in Abs. 3 angeführte Ausmaß erfolgen.
-(5) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit einem neuen Anspruch für ein weiteres Kind. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
+(5) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
 (6) Der Anspruch auf Kinderbetreuungsgeld endet vorübergehend bzw. vorzeitig mit einem für einen bestimmten Zeitraum ausgesprochenen Verzicht (§ 2 Abs. 5). Zeitpunkt und Dauer müssen im Vorhinein zu Beginn eines Kalendermonats bekanntgegeben werden.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40091831","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+
+**Kurzleistungen**
+§ 5a. (1) Abweichend von § 3 Abs. 1 beträgt das Kinderbetreuungsgeld 20,8 € täglich, sofern es im Zuge der Antragstellung als Kurzleistung im Sinne des Abs. 3 geltend gemacht wird.
+(2) Werden die im § 7 Abs. 3 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, beträgt das Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 ab dem 17. Lebensmonat des Kindes 10,4 € täglich.
+(3) Nimmt nur ein Elternteil Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 in Anspruch, gebührt dieses längstens bis zur Vollendung des 20. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil diese Leistung in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 20. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil beansprucht, höchstens jedoch bis zur Vollendung des 24. Lebensmonates des Kindes.
+(4) Im Falle einer Mehrlingsgeburt ist unabhängig von Abs. 1 § 3a anzuwenden.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40091832","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+
+§ 5b. (1) Abweichend von § 3 Abs. 1 beträgt das Kinderbetreuungsgeld 26,6 € täglich, sofern es im Zuge der Antragstellung als Kurzleistung im Sinne des Abs. 3 geltend gemacht wird.
+(2) Werden die im § 7 Abs. 3 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, beträgt das Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 ab dem 13. Lebensmonat des Kindes 13,3 € täglich.
+(3) Nimmt nur ein Elternteil Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 in Anspruch, gebührt dieses längstens bis zur Vollendung des 15. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil diese Leistung in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 15. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil beansprucht, höchstens jedoch bis zur Vollendung des 18. Lebensmonates des Kindes.
+(4) Im Falle einer Mehrlingsgeburt ist unabhängig von Abs. 1 § 3a anzuwenden.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40068118","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40091833","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Ruhen**
 § 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf Wochengeld gemäß § 162 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, oder gleichartige Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften oder ein Anspruch auf Wochengeld gemäß § 102a des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 98 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, besteht, in der Höhe des Wochengeldes.
 (2) Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspruch gemäß Abs. 1 anlässlich der Geburt eines weiteren Kindes besteht.
+(3) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern Anspruch auf vergleichbare ausländische Familienleistungen besteht, in der Höhe der ausländischen Leistungen. Der Differenzbetrag zwischen den vergleichbaren ausländischen Familienleistungen und dem Kinderbetreuungsgeld wird nach Ende der ausländischen Familienleistungen auf das Kinderbetreuungsgeld angerechnet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40047004","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40091834","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Mutter-Kind-Pass-Untersuchungen**
 § 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat der Bundesminister für soziale Sicherheit und Generationen ein Mutter-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Mutter-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen zu bestimmen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. In der Verordnung sind Untersuchungen der Schwangeren und weitere Untersuchungen des Kindes bis zur Vollendung des 62. Lebensmonats vorzusehen. Für den Nachweis der ärztlichen Untersuchungen hat der Mutter-Kind-Pass einen entsprechenden Vordruck zu enthalten.
-(2) Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1 und § 3a Abs. 1 ab dem 21. Lebensmonat besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere fünf Untersuchungen des Kindes bis zum 14. Lebensmonat nach der im Abs. 1 genannten Verordnung vorgenommen und spätestens bis zum Ende des 18. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
-(3) Ungeachtet des Abs. 2 besteht der Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1 und § 3a Abs. 1, wenn
+(2) Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1 und § 3a Abs. 1 ab dem 25. Lebensmonat besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere fünf Untersuchungen des Kindes bis zum 14. Lebensmonat nach der im Abs. 1 genannten Verordnung vorgenommen und spätestens bis zum Ende des 18. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
+(3) Anspruch auf Kinderbetreuungsgeld als Kurzleistung
+- 1. gemäß § 5a Abs. 1 und § 3a Abs. 1 ab dem 17. Lebensmonat
+- 2. gemäß § 5b Abs. 1 und § 3a Abs. 1 ab dem 13. Lebensmonat besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere fünf Untersuchungen des Kindes bis zum 14. Lebensmonat nach der im Abs. 1 genannten Verordnung vorgenommen werden. Die ersten 9 Untersuchungen müssen spätestens bis zum Ende des 11. Lebensmonates des Kindes und die 10. Untersuchung muss spätestens bis zum Ende des 18. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
+(4) Ungeachtet der Abs. 2 und 3 besteht der Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1, § 5a Abs. 1, § 5b Abs. 1 und § 3a Abs. 1, wenn
 - 1. die Vornahme oder der Nachweis der Untersuchungen aus Gründen, die nicht vom beziehenden Elternteil zu vertreten sind, unterbleibt oder
 - 2. der Nachweis bis spätestens zur Vollendung des dritten Lebensjahres des Kindes nachgebracht wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40068119","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40091835","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Gesamtbetrag der Einkünfte**
 § 8. (1) Der maßgebliche Gesamtbetrag der Einkünfte (§ 2 Abs. 1 Z 3) ist wie folgt zu ermitteln:
-- 1. Soweit im Gesamtbetrag der Einkünfte gemäß § 2 Abs. 2 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, solche aus nichtselbstständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die während der Kalendermonate mit Anspruch auf Auszahlung des Kinderbetreuungsgeldes (Anspruchszeitraum) zugeflossen sind. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30% zu erhöhen und sodann auf einen Jahresbetrag umzurechnen. Besteht der Anspruch auf die Auszahlung des Kinderbetreuungsgeldes für mehr als die Hälfte des Kalendermonates, zählt dieser Kalendermonat zur Gänze zum Anspruchszeitraum, andernfalls ist dieser Kalendermonat nicht in den Anspruchszeitraum einzubeziehen. Das Arbeitslosengeld und die Notstandshilfe gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom vorletzten Satz ist der ermittelte Betrag um 15% zu erhöhen.
+- 1. Soweit im Gesamtbetrag der Einkünfte gemäß § 2 Abs. 2 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, solche aus nichtselbstständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die während der Kalendermonate mit Anspruch auf Auszahlung des Kinderbetreuungsgeldes (Anspruchszeitraum) zugeflossen sind. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30% zu erhöhen und sodann auf einen Jahresbetrag umzurechnen. Besteht der Anspruch auf die Auszahlung des Kinderbetreuungsgeldes für mehr als die Hälfte des Kalendermonates, zählt dieser Kalendermonat zur Gänze zum Anspruchszeitraum, andernfalls ist dieser Kalendermonat nicht in den Anspruchszeitraum einzubeziehen. Das Arbeitslosengeld und die Notstandshilfe gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom vorletzten Satz ist der ermittelte Betrag um 15% zu erhöhen. Dem Wochengeld gleichartige Leistungen bleiben außer Ansatz. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sind bei der Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte wie steuerpflichtige Einkünfte zu behandeln.
 - 2. Andere Einkünfte (§§ 21 bis 23 sowie §§ 27 bis 29 EStG 1988) einschließlich jener, die der Steuerabgeltung nach § 97 EStG 1988 unterliegen, sind mit jenem Betrag zu berücksichtigen, der in die Ermittlung des Einkommens für das betreffende Kalenderjahr eingeht. Einkünfte aus Betätigungen, die Grundlage für Pflichtbeiträge in der gesetzlichen Sozialversicherung darstellen, sind um die darauf entfallenden vorgeschriebenen Beiträge zur gesetzlichen Sozialversicherung zu erhöhen. Wird eine Betätigung vor Beginn des Anspruchszeitraumes (Z 1) beendet oder nach Ablauf des Anspruchszeitraumes begonnen, bleiben die aus einer solchen Betätigung bezogenen Einkünfte außer Ansatz. Wird nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder nach Ende des Anspruchszeitraumes angefallen sind, sind nur jene Einkünfte zu berücksichtigen, die während des Anspruchszeitraumes angefallen sind. Im Falle eines derartigen Nachweises sind die während des Anspruchszeitraumes angefallenen Einkünfte auf einen Jahresbetrag umzurechnen. Z 1 vorletzter Satz ist anzuwenden.
 (2) Wird auf den Anspruch auf Kinderbetreuungsgeld oder auf den Anspruch auf Zuschuss zum Kinderbetreuungsgeld verzichtet (§ 2 Abs. 5 und § 9 Abs. 4), so bleiben die während der Dauer des Verzichtes erzielten Einkünfte bei der Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte gemäß Abs. 1 außer Ansatz.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40091836","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+
+**Einschleifregelung**
+§ 8a. Übersteigt der maßgebliche Gesamtbetrag der Einkünfte gemäß § 8 den Grenzbetrag nach § 2 Abs. 1 Z 3 bzw. § 9 Abs. 3 bzw. § 12, so verringert sich das für das betreffende Kalenderjahr gebührende Kinderbetreuungsgeld bzw. der Zuschuss zum Kinderbetreuungsgeld um den übersteigenden Betrag.
+
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40047007","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40091837","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Abschnitt 3**
 **Zuschuss zum Kinderbetreuungsgeld**
@@ -112,9 +140,10 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 - 2. verheiratete Mütter oder verheiratete Väter nach Maßgabe des § 12,
 - 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 13 und 4. Frauen oder Männer, die allein oder gemeinsam mit dem anderen
 Elternteil ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an Kindes statt angenommen oder in Pflege genommen haben, nach Maßgabe der §§ 11, 12 oder 13.
-(2) Voraussetzung für den Anspruch auf Zuschuss zum Kinderbetreuungsgeld ist, dass ein Anspruch auf Auszahlung des Kinderbetreuungsgeldes besteht.
-(3) Ausgeschlossen vom Zuschuss sind Personen, deren maßgeblicher Gesamtbetrag der Einkünfte (§ 8) einen Grenzbetrag von 5 200 Euro übersteigt.
-(4) Auf den Anspruch auf Zuschuss zum Kinderbetreuungsgeld kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichtes verkürzt.
+(2) Voraussetzung für den Anspruch auf Zuschuss zum Kinderbetreuungsgeld ist, dass ein Anspruch auf Auszahlung des Kinderbetreuungsgeldes besteht. § 4 Abs. 2 gilt sinngemäß auch für den Zuschuss.
+(3) Ausgeschlossen vom Zuschuss sind Personen, deren maßgeblicher Gesamtbetrag der Einkünfte (§ 8) einen Grenzbetrag von 16 200 €
+übersteigt.
+(4) Auf den Anspruch auf Zuschuss zum Kinderbetreuungsgeld kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichtes verkürzt. Die §§ 2 Abs. 5 und 5 Abs. 6 gelten sinngemäß.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40021461","since":"2002-01-01"} -->
@@ -131,11 +160,11 @@ Elternteil ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an 
 (3) Alleinstehende Elternteile, die die Voraussetzungen gemäß Abs. 2 nicht erfüllen, haben dann Anspruch auf Zuschuss zum Kinderbetreuungsgeld, wenn sie sich selbst zur Rückzahlung des Zuschusses verpflichten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40021463","since":"2002-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40091838","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Ehegatten**
-§ 12. (1) Verheiratete Mütter bzw. Väter erhalten einen Zuschuss, sofern ihr Ehegatte kein Einkommen erzielt oder der maßgebliche Gesamtbetrag der Einkünfte (§ 8) nicht mehr als 7 200 Euro (Freigrenze) beträgt. Die Freigrenze erhöht sich für jede weitere Person, für deren Unterhalt der Ehepartner auf Grund einer rechtlichen oder sittlichen Pflicht tatsächlich wesentlich beiträgt, um 3 600 Euro.
-(2) Übersteigt das Einkommen des Ehegatten die Freigrenze, so ist der Unterschiedsbetrag auf den Zuschuss anzurechnen.
+§ 12. Verheiratete Mütter bzw. Väter erhalten einen Zuschuss, sofern ihr Ehegatte kein Einkommen erzielt oder der maßgebliche Gesamtbetrag der Einkünfte (§ 8) nicht mehr als 12 200 €
+(Freigrenze) beträgt. Die Freigrenze erhöht sich für jede weitere Person, für deren Unterhalt der Ehepartner auf Grund einer rechtlichen oder sittlichen Pflicht tatsächlich wesentlich beiträgt, um 4 000 €.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40021464","since":"2002-01-01"} -->
@@ -181,7 +210,7 @@ Elternteil ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an 
 (3) Die Rückzahlung ist eine Abgabe im Sinne des § 1 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40104819","since":"2002-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40091839","since":"2008-01-01"} -->
 
 Höhe der Abgabe
 § 19. (1) Die Abgabe beträgt jährlich
@@ -198,7 +227,7 @@ mehr als 35 000 € ...................................... 5%
 mehr als 40 000 € ...................................... 7%
 mehr als 45 000 € ...................................... 9%
 des Einkommens.
-(2) Als Einkommen für Zwecke der Rückzahlung ausbezahlter Zuschüsse zum Kinderbetreuungsgeld gilt das Einkommen gemäß § 2 Abs. 2 EStG 1988 zuzüglich steuerfreier Einkünfte im Sinne des § 3 Abs. 1 Z 5 lit. a bis d EStG 1988 und Beträge nach den §§ 10 und 12 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezogen wurden. Werden Gewinne nicht nach Führung ordnungsgemäßer Bücher und Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, sind diese Einkünfte zu erhöhen. Die Erhöhung beträgt
+(2) Als Einkommen für Zwecke der Rückzahlung ausbezahlter Zuschüsse zum Kinderbetreuungsgeld gilt das Einkommen gemäß § 2 Abs. 2 EStG 1988 zuzüglich steuerfreier Einkünfte im Sinne des § 3 Abs. 1 Z 5 lit. a, c und d EStG 1988 und Beträge nach den §§ 10 und 12 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezogen wurden. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sind bei der Ermittlung des Einkommens wie steuerpflichtige Einkünfte zu behandeln. Werden Gewinne nicht nach Führung ordnungsgemäßer Bücher und Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, sind diese Einkünfte zu erhöhen. Die Erhöhung beträgt
 - 1. bei Einkünften aus Land- und Forstwirtschaft 40 vH des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
 - 2. bei Einkünften aus Gewerbebetrieben 10 vH dieser Einkünfte.
 
@@ -226,12 +255,12 @@ des Einkommens.
 § 23. Jeder Abgabepflichtige (§ 18) ist verpflichtet, eine Abgabenerklärung über sein im Kalenderjahr erzieltes Einkommen im Sinne des § 19 Abs. 2 bis zum Ende des Monates März des Folgejahres einzureichen. § 134 Abs. 1 zweiter Satz BAO ist anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40021722","since":"2002-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40091840","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Abschnitt 5**
 **Zuständigkeit und Verfahren**
 **Zuständigkeit**
-§ 24. (1) In Angelegenheiten des Kinderbetreuungsgeldes sowie des Zuschusses zu dieser Leistung ist jener Krankenversicherungsträger zuständig, bei dem der Antragsteller versichert ist oder zuletzt versichert war, sonst jene Gebietskrankenkasse, bei der der Antrag auf Kinderbetreuungsgeld gestellt wurde. Als versichert im Sinne des ersten Satzes gelten auch Angehörige, für die Anspruch auf Leistungen der Krankenversicherung besteht oder bestanden hat oder die selbst anspruchsberechtigt sind oder selbst anspruchsberechtigt waren.
+§ 24. (1) In Angelegenheiten des Kinderbetreuungsgeldes sowie des Zuschusses zu dieser Leistung ist jener gesetzliche Krankenversicherungsträger zuständig, dessen Zuständigkeit sich aus § 28 für die Durchführung der Krankenversicherung ergibt.
 (2) Die Krankenversicherungsträger haben die im Abs. 1 genannten Angelegenheiten im übertragenen Wirkungsbereich zu vollziehen.
 (3) Für die finanzielle Abwicklung und die Koordinierung der Krankenversicherungsträger in Angelegenheiten der Leistungen nach diesem Bundesgesetz wird die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum unter Bedachtnahme auf Abs. 4 eingerichtet. Der Niederösterreichischen Gebietskrankenkasse obliegt auch die Auszahlung dieser Leistungen. Die Durchführung des Verfahrens obliegt dem nach Abs. 1 zuständigen Krankenversicherungsträger.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger hat den Betrieb eines entsprechenden Datennetzes bis längstens 1. Oktober 2001 sicherzustellen.
@@ -248,6 +277,12 @@ des Einkommens.
 **Geltendmachung und Prüfung des Anspruches**
 § 26. (1) Für die Geltendmachung des Anspruches ist ein bundeseinheitliches Antragsformular zu verwenden. Der Krankenversicherungsträger hat dem Antragsteller oder seinem Vertreter auf deren Verlangen das Einlangen des Antrages zu bestätigen.
 (2) Wird der Bezug einer Leistung nach diesem Bundesgesetz unterbrochen oder ruht der Anspruch und ist das Ende des Unterbrechungs- oder Ruhenszeitraumes ungewiss, so ist der Fortbezug der Leistung durch Wiedermeldung geltend zu machen. § 4 Abs. 2 gilt auch für die Wiedermeldung.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40091841","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+
+**Wahl der Leistungsart**
+§ 26a. Die Wahl der Leistungsart (§ 3 Abs. 1, § 5a Abs. 1 oder § 5b Abs. 1) ist bei der erstmaligen Antragstellung zu treffen. Diese Entscheidung bindet neben dem antragstellenden Elternteil auch den anderen Elternteil. Eine spätere Änderung der getroffenen Entscheidung ist nicht möglich.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40021478","since":"2002-01-01"} -->
@@ -290,20 +325,20 @@ Als versichert im Sinne der Z 2 gelten auch Angehörige, für die Anspruch auf L
 (2) Wenn sich die Zuerkennung oder die Bemessung einer Leistung nach diesem Bundesgesetz nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40047008","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
+<!-- {"label":"§ 31","id":"NOR40091842","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Rückforderung**
 § 31. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen musste, dass die Leistung nicht oder nicht in dieser Höhe gebührte.
 (2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn rückwirkend eine Tatsache festgestellt wurde, bei deren Vorliegen kein Anspruch besteht oder die zur Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte (§ 8) erforderliche Mitwirkung trotz Aufforderung innerhalb angemessener Frist verweigert wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund des von der Abgabenbehörde an die Niederösterreichische Gebietskrankenkasse übermittelten Gesamtbetrages der Einkünfte ergibt, dass die Leistung nicht oder nicht in diesem Umfang gebührt hat.
 (3) Wenn eine dritte Person eine ihr obliegende Anzeige vorsätzlich oder grob fahrlässig unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht hat, kann sie zum Ersatz verpflichtet werden.
-(4) Rückforderungen, die gemäß den Abs. 1 bis 3 vorgeschrieben wurden, können auf die zu erbringenden Leistungen bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Leistungsanspruch entsprechend. Der Krankenversicherungsträger kann bei Vorliegen berücksichtigungswürdiger Umstände (Härtefälle), insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers,
+(4) Rückforderungen, die gemäß den Abs. 1 bis 3 vorgeschrieben wurden, können auf die zu erbringenden Leistungen bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Leistungsanspruch entsprechend. Der Krankenversicherungsträger kann unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers
 - 1. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen (Ratenzahlungen) zulassen,
 - 2. die Rückforderung stunden,
-- 3. auf die Rückforderung verzichten.
-Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung die Kriterien für Härtefälle sowie Art und Weise der Rückforderung festzulegen.
+- 3. auf die Rückforderung ganz oder teilweise verzichten.
+Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1986, anzuwenden, sofern in diesem Bundesgesetz keine abweichenden Regelungen vorgesehen sind.
 (5) Anlässlich der Vorschreibung von Rückforderungen sind Ratenzahlungen zu gewähren, wenn auf Grund der wirtschaftlichen Verhältnisse des Schuldners die Hereinbringung der Forderung in einem Betrag nicht möglich ist. Die Höhe der Raten ist unter Berücksichtigung der wirtschaftlichen Verhältnisse des Schuldners festzusetzen.
 (6) Werden Ratenzahlungen bewilligt oder Rückforderungen gestundet, so dürfen keine Zinsen ausbedungen werden.
-(7) Eine Verpflichtung zum Ersatz des unberechtigt Empfangenen einschließlich der Aberkennung des Anspruches auf Kinderbetreuungsgeld oder eine Verfügung zur Nachzahlung ist für Zeiträume unzulässig, die länger als fünf Jahre, gerechnet ab der Kenntnis des maßgeblichen Sachverhaltes durch den Krankenversicherungsträger, zurückliegen. Ebenso tritt ein Bescheid über eine Rückforderung von Kinderbetreuungsgeld nach Ablauf von fünf Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde.
+(7) Die Ausstellung von Bescheiden über Rückforderungen von Leistungen nach diesem Bundesgesetz ist nur binnen 7 Jahren, gerechnet ab Ablauf des Kalenderjahres, in welchem diese Leistungen zu Unrecht bezogen wurden, zulässig. Ein Bescheid über eine Rückforderung tritt nach Ablauf von 3 Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde; § 68 Abs. 2 ASVG zweiter und dritter Satz gelten sinngemäß.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40021483","since":"2002-01-01"} -->
@@ -348,7 +383,7 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 (8) Der Hauptverband der österreichischen Sozialversicherungsträger hat auf Verlangen die in seinem Wirkungsbereich befindlichen Daten betreffend das Mutter-Kind-Pass-Untersuchungsprogramm dem Bundesminister für soziale Sicherheit und Generationen oder von diesem Bundesminister beauftragten Experten für den ausschließlichen Zweck der Evaluierung des Mutter-Kind-Pass-Untersuchungsprogrammes zur Verfügung zu stellen. Eine Weitergabe personenbezogener Daten ist untersagt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40042979","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2003"} -->
+<!-- {"label":"§ 36","id":"NOR40091843","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Abschnitt 10**
 **Datenerhebung**
@@ -370,7 +405,7 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 - 2. Dauer des Bezuges;
 - 3. Häufigkeit des Wechsels;
 - 4. Anzahl der Bezieher von Zuschuss;
-- 5. Anzahl der Personen mit Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 2 und § 3a Abs. 2.
+- 5. Anzahl der Personen mit Anspruch auf Kinderbetreuungsgeld gemäß §§ 3 Abs. 2, 3a Abs. 3, 5a Abs. 1, 5b Abs. 1 und 2.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40021488","since":"2002-01-01"} -->
@@ -414,17 +449,17 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 (3) Die Krankenversicherungsträger sind berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das zentrale Gewerberegister und in das automationsunterstützt geführte Firmenbuch zu nehmen, soweit dies zur Erfüllung der Aufgaben nach diesem Bundesgesetz notwendig ist. Die Berechtigung zur Einsicht in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsicht in das Firmenbuch umfasst auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40021493","since":"2002-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40091844","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Unterhaltsanspruch**
-§ 42. Das Kinderbetreuungsgeld gilt nicht als eigenes Einkommen des Kindes und mindert nicht dessen Unterhaltsanspruch.
+§ 42. Das Kinderbetreuungsgeld und der Zuschuss zum Kinderbetreuungsgeld gelten weder als eigenes Einkommen des Kindes noch des beziehenden Elternteils und mindern nicht deren Unterhaltsansprüche.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40021494","since":"2002-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40091845","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Pfändungsverbot und Steuerbefreiung**
-§ 43. (1) Der Anspruch auf Kinderbetreuungsgeld ist gemäß § 290 der Exekutionsordnung, RGBl. Nr. 79/1896, nicht pfändbar.
-(2) Kinderbetreuungsgeld ist von der Einkommensteuer befreit und gehört auch nicht zur Bemessungsgrundlage für sonstige Abgaben und öffentlich-rechtliche Beiträge.
+§ 43. (1) Der Anspruch auf Kinderbetreuungsgeld und der Anspruch auf Zuschuss zum Kinderbetreuungsgeld sind gemäß § 290 der Exekutionsordnung (EO), RGBl. Nr. 79/1896, nicht pfändbar.
+(2) Kinderbetreuungsgeld und Zuschuss zum Kinderbetreuungsgeld sind von der Einkommensteuer befreit und gehören auch nicht zur Bemessungsgrundlage für sonstige Abgaben und öffentlich-rechtliche Beiträge.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40021495","since":"2002-01-01"} -->
@@ -434,10 +469,13 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 (2) Der Ersatz des Aufwandes gemäß § 38 stellt kein Entgelt im Sinne des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. Nr. 663, dar.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40021496","since":"2002-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40091846","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Verwaltungsstrafbestimmung**
-§ 45. Personen, die grob fahrlässig oder vorsätzlich unwahre Angaben gemacht oder maßgebliche Tatsachen verschwiegen und dadurch zu Unrecht Kinderbetreuungsgeld bezogen haben, sind von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 000 Euro zu bestrafen.
+§ 45. Personen, die grob fahrlässig oder vorsätzlich unwahre Angaben gemacht haben oder maßgebliche Tatsachen verschwiegen haben und dadurch
+- 1. zu Unrecht eine Leistung nach diesem Bundesgesetz bezogen haben oder
+- 2. einer anderen Person zum unrechtmäßigen Bezug einer Leistung nach diesem Bundesgesetz verholfen haben
+sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 000 € zu bestrafen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40021497","since":"2002-01-01"} -->
