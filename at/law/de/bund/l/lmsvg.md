@@ -487,18 +487,18 @@ Der Unternehmer hat die Kosten der Maßnahmen zu tragen.
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40095646","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Beschlagnahme
-§ 41. (1) Die Aufsichtsorgane haben Waren vorläufig zu beschlagnahmen, wenn
+**Beschlagnahme**
+§ 41. (1) Die Aufsichtsorgane haben Waren vorläufig zu beschlagnahmen oder sicherzustellen, wenn
 - 1. einer behördlich angeordneten Maßnahme gemäß § 39 nicht oder nicht innerhalb festgesetzter Frist Folge geleistet wurde und dies zum Gesundheitsschutz des Verbrauchers oder zum Schutz des Verbrauchers vor Täuschung erforderlich ist oder
-- 2. Gesundheitsschädlichkeit vorliegt und der Unternehmer seiner Veranwortung gemäß § 38 Abs. 1 Z 5 nicht nachgekommen ist.
-(2) Liegen bei leicht verderblichen Waren die Voraussetzungen für eine Beschlagnahme gemäß Abs. 1 Z 2 vor, kann an Stelle der Beschlagnahme die unschädliche Beseitigung der Ware durch den Unternehmer in Anwesenheit des Aufsichtsorgans erfolgen. Diese Vorgangsweise ist zu dokumentieren.
-(3) Im Fall der vorläufigen Beschlagnahme hat das Aufsichtsorgan unverzüglich Anzeige an die Staatsanwaltschaft oder die Bezirksverwaltungsbehörde zu erstatten, je nachdem ob der Verstoß eine gerichtlich strafbare Handlung oder eine Verwaltungsübertretung darstellt. Die vorläufige Beschlagnahme erlischt, wenn nicht binnen vier Wochen ein Beschlagnahmebefehl (Beschlagnahmebeschluss oder Beschlagnahmebescheid) erlassen wird.
-(4) Das Verfügungsrecht über die vorläufig beschlagnahmten Erzeugnisse steht zunächst der Behörde, der das Aufsichtsorgan angehört, und ab Erlassung des Beschlagnahmebefehls der Stelle, die den Beschlagnahmebefehl erlassen hat, zu.
-(5) Über die vorläufige Beschlagnahme hat das Aufsichtsorgan dem bisherigen Verfügungsberechtigten eine Bescheinigung auszustellen.
-(6) Die vorläufig beschlagnahmten oder die beschlagnahmten Waren sind im Betrieb zu belassen. Sie sind so zu verschließen oder zu kennzeichnen, dass eine Veränderung ohne Verletzung der Behältnisse, der Verpackung oder der Kennzeichnung nicht möglich ist. Der über die Waren bisher Verfügungsberechtigte ist vom Aufsichtsorgan schriftlich auf die strafrechtlichen Folgen der Verbringung oder Veränderung der beschlagnahmten Erzeugnisse sowie der Verletzung des Dienstsiegels aufmerksam zu machen.
+- 2. Gesundheitsschädlichkeit vorliegt und der Unternehmer seiner Verantwortung gemäß § 38 Abs. 1 Z 5 nicht nachgekommen ist.
+(2) Liegen bei leicht verderblichen Waren die Voraussetzungen für eine vorläufige Beschlagnahme oder Sicherstellung gemäß Abs. 1 Z 2 vor, kann an Stelle solcher Maßnahmen die unschädliche Beseitigung der Ware durch den Unternehmer in Anwesenheit des Aufsichtsorgans erfolgen. Diese Vorgangsweise ist zu dokumentieren.
+(3) Im Fall der vorläufigen Beschlagnahme hat das Aufsichtsorgan unverzüglich Anzeige an die Bezirksverwaltungsbehörde zu erstatten, im Fall der Sicherstellung jedoch der Staatsanwaltschaft über die Sicherstellung zu berichten, je nachdem ob der Verstoß eine gerichtlich strafbare Handlung oder eine Verwaltungsübertretung darstellt. Im Fall einer Verwaltungsübertretung erlischt die vorläufige Beschlagnahme, wenn nicht binnen vier Wochen ein Beschlagnahmebescheid erlassen wird.
+(4) Das Verfügungsrecht über die vorläufig beschlagnahmten oder sichergestellten Erzeugnisse steht zunächst der Behörde, der das Aufsichtsorgan angehört, und wenn der Verstoß eine Verwaltungsübertretung darstellt, ab Erlassung des Beschlagnahmebescheides der Behörde, die den Beschlagnahmebescheid erlassen hat, zu. Wenn der Verstoß eine gerichtlich strafbare Handlung darstellt, steht das Verfügungsrecht ab Einlangen des Berichtes bei der Staatsanwaltschaft dieser, ab Einbringen der Anklage dem Gericht zu.
+(5) Über die vorläufige Beschlagnahme oder Sicherstellung hat das Aufsichtsorgan dem bisherigen Verfügungsberechtigten eine Bescheinigung auszustellen.
+(6) Die vorläufig beschlagnahmten, sichergestellten oder die beschlagnahmten Waren sind im Betrieb zu belassen. Sie sind so zu verschließen oder zu kennzeichnen, dass eine Veränderung ohne Verletzung der Behältnisse, der Verpackung oder der Kennzeichnung nicht möglich ist. Der über die Waren bisher Verfügungsberechtigte ist vom Aufsichtsorgan schriftlich auf die strafrechtlichen Folgen der Verbringung oder Veränderung der beschlagnahmten Erzeugnisse sowie der Verletzung des Dienstsiegels aufmerksam zu machen.
 (7) Die Bewahrung der im Betrieb belassenen Erzeugnisse vor Schäden obliegt dem bisherigen Verfügungsberechtigten. Sind hierzu besondere Maßnahmen erforderlich, so hat er die anordnende Stelle vorher zu verständigen; diese hat auf Kosten des Betroffenen erforderlichenfalls Anordnungen hinsichtlich des Verbringens, der Lagerung, Versiegelung oder Kennzeichnung zu treffen. Die Maßnahmen sind, außer bei Gefahr im Verzug, in Anwesenheit eines Aufsichtsorgans zu treffen.
-(8) Während der Beschlagnahme dürfen Proben der Waren nur über Auftrag der zuständigen Behörde oder des zuständigen Gerichts entnommen werden.
-(9) Die Bestimmungen des § 113 StPO sind sinngemäß anzuwenden.
+(8) Während der Sicherstellung oder Beschlagnahme dürfen Proben der Waren nur über Auftrag der zuständigen Behörde, der zuständigen Staatsanwaltschaft oder des zuständigen Gerichts entnommen werden.
+(9) Die Bestimmungen der §§ 87, 106 StPO sind sinngemäß anzuwenden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40074137","since":"2006-01-21"} -->
@@ -816,9 +816,9 @@ Die Zustimmung des Bundesministeriums für Gesundheit und Frauen ist einzuholen.
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40095647","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Kosten der Untersuchung und Begutachtung
+**Kosten der Untersuchung und Begutachtung**
 § 71. (1) Wird von einer Privatperson bei Verdacht einer nicht den lebensmittelrechtlichen Vorschriften entsprechenden Ware um eine Untersuchung angesucht, hat sie die Kosten der Untersuchung nur dann zu erstatten, wenn die Untersuchung nicht Anlass zu einer Anzeige gegeben hat.
-(2) Im gerichtlichen Strafverfahren sind die Kosten der Untersuchung vom Gericht nach dem Gebührentarif (§ 66) zu bestimmen und vorläufig aus den Amtsgeldern zu tragen. Im Fall der Verurteilung ist der zum Kostenersatz verpflichteten Partei der Ersatz der Kosten nach Maßgabe der §§ 389 bis 392 StPO aufzutragen.
+(2) Im Ermittlungsverfahren nach der StPO hat die Staatsanwaltschaft die vorläufige Auszahlung der Kosten der Untersuchung nach dem Gebührentarif (§ 66) aus den Amtsgeldern nach Anhörung des Revisors anzuordnen, wenn dieser nicht binnen 14 Tagen Einwendungen dagegen erhebt. Nach Erhebung von Einwendungen und im gerichtlichen Hauptverfahren sind die Kosten der Untersuchung vom Gericht nach dem Gebührentarif (§ 66) zu bestimmen und vorläufig aus den Amtsgeldern zu tragen. Im Fall der Verurteilung ist der zum Kostenersatz verpflichteten Partei der Ersatz der Kosten nach Maßgabe der §§ 389 bis 391 StPO aufzutragen.
 (3) Im Verwaltungsstrafverfahren ist im Straferkenntnis der zum Kostenersatz verpflichteten Partei der Ersatz der Kosten an die Agentur oder an die jeweilige Untersuchungsanstalt der Länder vorzuschreiben.
 (4) Die Kosten der Untersuchung sind nach dem Gebührentarif (§ 66) zu berechnen.
 (5) Die von einer Partei zu ersetzenden Kosten der Untersuchung können im Verwaltungsweg eingebracht werden.
@@ -996,8 +996,8 @@ bedarf hiezu einer Bewilligung der Bundesministerin für Gesundheit und Frauen.
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40095648","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Örtliche Zuständigkeit
-§ 88. Das Strafverfahren und das selbständige Verfahren wegen aller nach diesem Bundesgesetz den Bezirksgerichten zur Bestrafung zugewiesenen strafbaren Handlungen stehen dem Bezirksgericht zu, in dessen Sprengel das Amtsgebäude des Gerichtshofs gelegen ist, in Wien jedoch dem Bezirksgericht Innere Stadt Wien.
+**Örtliche Zuständigkeit**
+§ 88. Das Hauptverfahren und das selbständige Verfahren wegen aller nach diesem Bundesgesetz den Bezirksgerichten zur Bestrafung zugewiesenen strafbaren Handlungen stehen dem Bezirksgericht zu, in dessen Sprengel das Amtsgebäude des Landesgerichts gelegen ist, in Wien jedoch dem Bezirksgericht Innere Stadt Wien.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40074186","since":"2006-01-21"} -->
