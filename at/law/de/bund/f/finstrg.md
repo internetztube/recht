@@ -1956,12 +1956,12 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 ## Art. 1 § 220
 <!-- {"label":"Art. 1 § 220","id":"NOR40093046","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
-Zum XX. Hauptstück.
+**Zum 16. Hauptstück**
 § 220. (1) Auch wenn die gerichtliche Zuständigkeit zur Ahndung eines Finanzvergehens rechtskräftig abgelehnt oder wegen gerichtlicher Unzuständigkeit der Anklage keine Folge gegeben oder der Angeklagte freigesprochen worden ist, kann das Strafverfahren wegen dieses Vergehens nur nach Wiederaufnahme eingeleitet oder fortgesetzt werden.
 (2) Die Wiederaufnahme ist zu bewilligen, wenn sich neue Tatsachen oder Beweise ergeben, die für die gerichtliche Zuständigkeit sprechen. Auf Finanzvergehen, die der Beschuldigte (Angeklagte) nach der Fällung einer Unzuständigkeitsentscheidung in erster Instanz begangen hat, kann die Wiederaufnahme nicht gegründet werden.
-(3) Der Wiederaufnahme wegen eines Finanzvergehens steht nicht entgegen, daß die Tat als strafbare Handlung anderer Art gerichtlich verfolgt wurde oder noch verfolgt wird.
-(4) Durch die Bewilligung der Wiederaufnahme tritt das Verfahren wegen des Finanzvergehens auch dann in den Stand der Voruntersuchung, wenn die Tat bereits als eine andere strafgerichtliche Handlung gerichtlich verfolgt wird und das Verfahren schon weiter gediehen ist.
-(5) Berechtigt zum Antrag auf Wiederaufnahme sind der Staatsanwalt und die Finanzstrafbehörde.
+(3) Der Wiederaufnahme wegen eines Finanzvergehens steht nicht entgegen, daß die Tat als strafbare Handlung anderer Art verfolgt wurde oder noch verfolgt wird.
+(4) Durch die Bewilligung der Wiederaufnahme tritt das Verfahren wegen des Finanzvergehens auch dann in den Stand des Ermittlungsverfahrens, wenn die Tat bereits als eine andere mit gerichtlicher Strafe bedrohte Handlung verfolgt wird und das Verfahren schon weiter gediehen ist.
+(5) Berechtigt zum Antrag auf Wiederaufnahme sind die Staatsanwaltschaft und die Finanzstrafbehörde.
 
 ## Art. 1 § 221
 <!-- {"label":"Art. 1 § 221","id":"NOR40088808","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
@@ -2031,13 +2031,13 @@ Zum XX. Hauptstück.
 ## Art. 1 § 231
 <!-- {"label":"Art. 1 § 231","id":"NOR40093047","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
-Zum XXIV. Hauptstück.
+**Zu § 197 und zum 20. Hauptstück.**
 § 231. Flüchtig ist, wer sich der inländischen Gerichtsbarkeit dadurch entzieht, daß er sich im Ausland aufhält oder im Inland verbirgt. Wie ein Flüchtiger wird auch behandelt, wer sonst unauffindbar ist.
 
 ## Art. 1 § 232
 <!-- {"label":"Art. 1 § 232","id":"NOR40093048","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
-§ 232. Flüchtigen Beschuldigten ist im Verfahren vor den Strafgerichten von Amts wegen ein Verteidiger zu bestellen.
+§ 232. Flüchtigen Beschuldigten ist im Verfahren von Amts wegen ein Verteidiger zu bestellen.
 
 ## Art. 1 § 233
 <!-- {"label":"Art. 1 § 233","id":"NOR40088809","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
