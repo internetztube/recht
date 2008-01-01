@@ -27,12 +27,12 @@ language_status: "official"
 (2) Die Behörde kann in Einzelfällen durch Bescheid die Ermittlungen gemäß Abs. 1 damit befaßten Klassifikationsgesellschaften, sonstigen hiefür geeigneten Einrichtungen oder österreichischen Ziviltechnikern für Schiffstechnik übertragen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12149181","since":"1982-07-18"} -->
+<!-- {"label":"§ 3","id":"NOR40100450","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Ausstellung von Meßbriefen
+**Ausstellung von Meßbriefen**
 § 3. (1) Die Behörde hat österreichischen Seeschiffen nach Durchführung der gemäß § 2 vorgeschriebenen Ermittlungen einen Internationalen Schiffsmeßbrief (1969), im folgenden kurz Meßbrief genannt, entsprechend dem Muster der Anlage II zum Schiffsvermessungsübereinkommen auszustellen.
 (2) Die Behörde kann in Einzelfällen durch Bescheid die Ausstellung von Meßbriefen inländischen, in § 2 Abs. 2 bezeichneten Einrichtungen bzw. Personen übertragen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
-(3) (Verfassungsbestimmung) Unter den in Abs. 2 genannten Voraussetzungen kann die Ausstellung von Meßbriefen auch ausländischen, in § 2 Abs. 2 bezeichneten Einrichtungen, einschließlich staatlicher Stellen, übertragen werden.
+(3) Unter den in Abs. 2 genannten Voraussetzungen kann die Ausstellung von Meßbriefen auch ausländischen, in § 2 Abs. 2 bezeichneten Einrichtungen, einschließlich staatlicher Stellen, übertragen werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12149182","since":"1982-07-18"} -->
