@@ -582,9 +582,9 @@ Entziehung der Berufsberechtigung
 (4) Eine Person, der die Berechtigung zur Ausübung des zahnärztlichen Berufs entzogen wurde, kann neuerlich die Berufsausübung gemäß § 12 anmelden, sobald das Vorliegen der Berufsausübungserfordernisse nachgewiesen werden kann.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40070419","since":"2006-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40095654","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Vorläufige Untersagung der Berufsausübung
+**Vorläufige Untersagung der Berufsausübung**
 § 46. (1) Der Landeshauptmann hat Angehörigen des zahnärztlichen Berufs, gegen die
 - 1. ein Verfahren über die Bestellung eines Sachwalters nach § 273 allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, eingeleitet und nach § 238 Außerstreitgesetz, RGBl. Nr. 208/1854, fortgesetzt oder
 - 2. ein Strafverfahren wegen grober Verfehlungen bei Ausübung des zahnärztlichen Berufs, die mit gerichtlicher Strafe oder Verwaltungsstrafe bedroht sind, eingeleitet
@@ -595,12 +595,12 @@ worden ist, die Ausübung des zahnärztlichen Berufs bis zum rechtskräftigen Ab
 zur Ausübung des zahnärztlichen Berufs nicht fähig sind, bei Gefahr in Verzug die Ausübung des zahnärztlichen Berufs bis zur Höchstdauer von sechs Wochen zu untersagen. Die Untersagung kann um bis zu weitere sechs Wochen, längstens bis zum Abschluss des Verfahrens betreffend die Entziehung der Berufsberechtigung (§ 45), verlängert werden.
 (3) Über eine Untersagung gemäß Abs. 2 hat der Landeshauptmann unverzüglich
 - 1. das nach § 109 Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung eines/einer Sachwalters/Sachwalterin nach § 273 ABGB bzw.
-- 2. die Staatsanwaltschaft beim zuständigen Gerichtshof erster Instanz wegen allfälliger Einleitung eines Strafverfahrens
+- 2. die Staatsanwaltschaft beim zuständigen Landesgericht wegen allfälliger Einleitung eines Strafverfahrens
 in Kenntnis zu setzen.
 (4) Die Gerichte sind verpflichtet, dem Landeshauptmann sowie der Österreichischen Zahnärztekammer
-- 1. die Einleitung und Fortsetzung von Verfahren über die Bestellung eines/einer Sachwalters/Sachwalterin sowie
-- 2. die Einleitung von gerichtlichen Strafverfahren
-betreffend Angehörige des zahnärztlichen Berufs sowie den Ausgang dieser Verfahren unverzüglich bekannt zu geben.
+- 1. die Einleitung, Fortsetzung und den Ausgang von Verfahren über die Bestellung eines/einer Sachwalters/Sachwalterin sowie
+- 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631,
+unverzüglich bekanntzugeben, soweit Angehörige des zahnärztlichen Berufs hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs als Beschuldigten/Beschuldigte (§ 48 Abs. 1 Z 1 StPO).
 (5) Vor einer Untersagung gemäß Abs. 1 oder 2 ist die Österreichische Zahnärztekammer und bei Angehörigen des zahnärztlichen Berufs, die ihren Beruf im Rahmen eines Dienstverhältnisses ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist der Österreichischen Zahnärztekammer sowie dem/der Dienstgeber/Dienstgeberin in jedem Falle mitzuteilen.
 (6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht dem/der Betroffenen sowie der Österreichischen Zahnärztekammer die Berufung an den/die Bundesminister/Bundesministerin für Gesundheit und Frauen offen. Die Berufung hat keine aufschiebende Wirkung.
 
