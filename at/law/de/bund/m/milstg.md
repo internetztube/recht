@@ -35,11 +35,11 @@ language_status: "official"
 - 8. wichtiger Befehl: ein Befehl, der militärisch bedeutsame Tatsachen, Nachrichten und Vorhaben betrifft und dessen rechtzeitige und richtige Befolgung der Art des Befehles nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres unterbleiben kann.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12059517","since":"1975-01-01","amended_by":"BGBl. Nr. 511/1974"} -->
+<!-- {"label":"§ 3","id":"NOR40095503","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Befolgung strafgesetzwidriger Befehle
+**Befolgung strafgesetzwidriger Befehle**
 § 3. (1) Einem Soldaten sind gerichtlich strafbare Handlungen auch dann zuzurechnen, wenn er sie auf Befehl begangen hat.
-(2) Der Staatsanwalt kann jedoch von der Verfolgung eines Soldaten, der eine Straftat auf Befehl eines Vorgesetzten begangen hat, absehen oder zurücktreten, wenn die Tat keine oder nur unbedeutende Folgen nach sich gezogen hat und die Bestrafung nicht geboten ist, um den Täter von weiteren strafbaren Handlungen abzuhalten. Unter diesen Voraussetzungen kann auch das Gericht das Verfahren jederzeit mit Beschluß einstellen.
+(2) Die Staatsanwaltschaft kann jedoch von der Verfolgung eines Soldaten, der eine Straftat auf Befehl eines Vorgesetzten begangen hat, absehen oder zurücktreten, wenn die Tat keine oder nur unbedeutende Folgen nach sich gezogen hat und die Bestrafung nicht geboten ist, um den Täter von weiteren strafbaren Handlungen abzuhalten. Unter diesen Voraussetzungen kann auch das Gericht das Verfahren jederzeit mit Beschluß einstellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12059518","since":"1971-01-01"} -->
@@ -48,42 +48,39 @@ Befolgung strafgesetzwidriger Befehle
 § 4. Furcht vor persönlicher Gefahr entschuldigt eine Tat nicht, wenn es die soldatische Pflicht verlangt, die Gefahr zu bestehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12059519","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40095505","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Weisungen und Erziehungsmaßnahmen
-§ 5. Während des Präsenz- oder Ausbildungsdienstes sind Weisungen (§ 51 StGB, § 19 JGG 1988) und familien- und jugendwohlfahrtsrechtliche Verfügungen (§ 2 JGG 1988), soweit ihre Durchführung oder Einhaltung mit dem Dienst unvereinbar ist, ohne Rücksicht darauf, ob sie vor oder während des Präsenz- oder Ausbildungsdienstes ausgesprochen worden sind, außer Wirksamkeit gesetzt.
+**Weisungen und Erziehungsmaßnahmen**
+§ 5. Während des Präsenz- oder Ausbildungsdienstes sind Weisungen (§ 51 StGB), soweit ihre Durchführung oder Einhaltung mit dem Dienst unvereinbar ist, ohne Rücksicht darauf, ob sie vor oder während des Präsenz- oder Ausbildungsdienstes ausgesprochen worden sind, außer Wirksamkeit gesetzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12059520","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40095506","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Gesetzliche Wirkungen von Verurteilungen
-§ 6. (1) Mit jeder Verurteilung wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe sind außer den sonst eintretenden nachteiligen Folgen noch folgende Wirkungen kraft Gesetzes verbunden:
+**Gesetzliche Wirkungen von Verurteilungen**
+§ 6. (1) Mit jeder Verurteilung wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe oder einer nicht bedingt nachgesehenen sechs Monate übersteigenden Freiheitsstrafe oder einer Verurteilung auch oder ausschließlich wegen des Vergehens des Missbrauchs eines Autoritätsverhältnisses (§ 212 StGB) sind außer den sonst eintretenden nachteiligen Folgen noch folgende Wirkungen kraft Gesetzes verbunden:
 - 1. bei Soldaten, die in einem Dienstverhältnis zum Bund stehen, die Entlassung aus dem Dienstverhältnis,
-- 2. bei allen Offizieren, Unteroffizieren und Chargen die Zurücksetzung zum „Rekrut'' (Degradierung),
+- 2. bei allen Offizieren, Unteroffizieren und Chargen die Zurücksetzung zum „Rekrut” (Degradierung),
 - 3. die Unfähigkeit zur Beförderung im Bundesheer.
 (2) Die Unfähigkeit zur Beförderung im Bundesheer tritt auch dann ein, wenn der Verurteilte weder Soldat ist noch dem Ruhe- oder Reservestand des Bundesheeres angehört.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12059521","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40095507","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-II. HAUPTSTÜCK
-Besonderer Teil
-I. Straftaten gegen die Wehrpflicht
-Nichtbefolgung des Einberufungsbefehles
+**II. HAUPTSTÜCK**
+**Besonderer Teil**
+**I. Straftaten gegen die Wehrpflicht**
+**Nichtbefolgung des Einberufungsbefehles**
 § 7. (1) Wer der Einberufung
 - 1. zum Grundwehrdienst oder
-- 2. zu einer Truppenübung oder
-- 3. zu einer Kaderübung oder
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 112/2007)
+- 3. zu einer Milizübung oder
 - 4. zu einem Einsatzpräsenzdienst oder
 - 5. zu einer außerordentlichen Übung oder
 - 6. zu einem Aufschubpräsenzdienst
 nicht Folge leistet, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
-(2) Wer der Einberufung
-- 1. zum Grundwehrdienst oder
-- 2. zu einer Truppenübung
-länger als 30 Tage nicht Folge leistet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Wer der Einberufung zum Grundwehrdienst länger als 30 Tage nicht Folge leistet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 (3) Wer der Einberufung
-- 1. zu einer Kaderübung oder
+- 1. zu einer Milizübung oder
 - 2. zu einem Einsatzpräsenzdienst oder
 - 3. zu einer außerordentlichen Übung oder
 - 4. zu einem Aufschubpräsenzdienst

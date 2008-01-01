@@ -96,27 +96,27 @@ language_status: "official"
 § 11. Für Städte mit eigenem Statut gilt § 5 Abs. 1 bis 5, wobei in Wien die ausgelosten Personen nach ihrer Wohnanschrift in Bezirksverzeichnisse aufzunehmen und diese im jeweiligen Gemeindebezirk zur Einsicht aufzulegen sind. Im übrigen sind in allen Städten mit eigenem Statut die Vorschriften der §§ 8 bis 10 sinngemäß mit der Maßgabe anzuwenden, daß die Aufgaben der Bezirksverwaltungsbehörde dem Bürgermeister obliegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12035415","since":"1991-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40095563","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Verfahren bei Gericht
-§ 12. (1) Der Präsident des in Strafsachen tätigen Gerichtshofes erster Instanz entscheidet über Berufungen (§ 9 Abs. 3) endgültig und veranlaßt eine allenfalls erforderliche Berichtigung der Verzeichnisse.
+**Verfahren bei Gericht**
+§ 12. (1) Der Präsident des in Strafsachen tätigen Landesgerichts entscheidet über Berufungen (§ 9 Abs. 3) endgültig und veranlaßt eine allenfalls erforderliche Berichtigung der Verzeichnisse.
 (2) Für eine Geltungsdauer von zwei Jahren bilden die Verzeichnisse der Gemeinden (Gemeindebezirke) der Umgebung des Amtsgebäudes des Gerichtshofes die Jahresergänzungsliste, die übrigen Verzeichnisse die Jahreshauptliste. Näheres hat der Bundesminister für Justiz durch Verordnung in der Weise zu bestimmen, daß die Zahl der in die Ergänzungsliste eingetragenen Personen annähernd einem Drittel der Zahl der in die Hauptliste aufgenommenen entspricht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12035416","since":"1991-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40095564","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-§ 13. (1) Vor Beginn der Geltungsdauer der Jahresliste bildet der Präsident des Gerichtshofes erster Instanz spätestens in der ersten Dezemberwoche in öffentlicher, durch öffentlichen Anschlag kundzumachender Sitzung durch Auslosen (§ 5 Abs. 1) aus den Jahreslisten zunächst die Dienstlisten (Haupt- und Ergänzungsliste) der Geschworenen und sodann jene der Schöffen, die jeweils für das erste Jahresviertel der beiden folgenden Jahre gelten. Die Dienstlisten für die weiteren Jahresviertel sind entweder in derselben oder in weiteren Sitzungen, die spätestens vier Wochen vor Beginn des jeweiligen Jahresviertels des ersten Jahres der Geltungsdauer abzuhalten sind, durch Auslosen zu bilden.
+§ 13. (1) Vor Beginn der Geltungsdauer der Jahresliste bildet der Präsident des Landesgerichts spätestens in der ersten Dezemberwoche in öffentlicher, durch öffentlichen Anschlag kundzumachender Sitzung durch Auslosen (§ 5 Abs. 1) aus den Jahreslisten zunächst die Dienstlisten (Haupt- und Ergänzungsliste) der Geschworenen und sodann jene der Schöffen, die jeweils für das erste Jahresviertel der beiden folgenden Jahre gelten. Die Dienstlisten für die weiteren Jahresviertel sind entweder in derselben oder in weiteren Sitzungen, die spätestens vier Wochen vor Beginn des jeweiligen Jahresviertels des ersten Jahres der Geltungsdauer abzuhalten sind, durch Auslosen zu bilden.
 (2) Von den Sitzungen zur Bildung der Dienstlisten sind der Landeshauptmann, die Staatsanwaltschaft und die Rechtsanwaltskammer wegen der Entsendung von Vertretern zu verständigen. Diese können in der Sitzung gegen die Aufnahme von Personen in eine Dienstliste wegen Fehlens einer persönlichen Voraussetzung Einspruch erheben. Über Einsprüche sowie über Befreiungsanträge, die nach Übersendung der Verzeichnisse gestellt werden, entscheidet der Präsident des Gerichtshofes.
 (3) Der Präsident des Gerichtshofes kann auch von Amts wegen erheben, ob bei einer der für die Jahres- oder Dienstlisten ausgelosten Personen die persönlichen Voraussetzungen der Berufung vorliegen; er hat so vorzugehen, wenn ihm Umstände, die daran zweifeln lassen, auf andere Weise als durch einen Einspruch zur Kenntnis gelangen. Gegebenenfalls hat er die betroffene Person aus der Liste zu streichen.
 (4) Gegen einen Bescheid nach Abs. 2 oder 3 ist ein Rechtsmittel nicht zulässig.
 (5) In die Hauptdienstlisten sollen mindestens um die Hälfte mehr Personen aufgenommen werden als nach der voraussichtlichen Anzahl der Verhandlungstage erforderlich sind, wenn jeder Geschworene und Schöffe an fünf Verhandlungstagen im Jahr zum Dienst herangezogen wird. Die Zahl der in die Ergänzungsdienstlisten eingetragenen Personen soll annähernd der Hälfte der Zahl der in die Hauptdienstlisten aufgenommenen entsprechen. Jede Person darf nur in eine Dienstliste der Geschworenen oder Schöffen (Haupt- oder Ergänzungsliste) aufgenommen werden.
-(6) Enthält eine Dienstliste infolge nachträglicher Streichungen nicht mehr die erforderliche Anzahl an Personen oder ist sie sonst vorzeitig erschöpft, so ist sie vom Präsidenten des Gerichtshofes erster Instanz durch neuerliches Auslosen (Abs. 1) aus der entsprechenden Jahresliste zu ergänzen. Ist auch diese erschöpft, so sind die Geschworenen oder Schöffen nach der ursprünglichen Reihenfolge der Dienstliste neuerlich zum Dienst heranzuziehen.
+(6) Enthält eine Dienstliste infolge nachträglicher Streichungen nicht mehr die erforderliche Anzahl an Personen oder ist sie sonst vorzeitig erschöpft, so ist sie vom Präsidenten des Landesgerichts durch neuerliches Auslosen (Abs. 1) aus der entsprechenden Jahresliste zu ergänzen. Ist auch diese erschöpft, so sind die Geschworenen oder Schöffen nach der ursprünglichen Reihenfolge der Dienstliste neuerlich zum Dienst heranzuziehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12035417","since":"1991-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40095565","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 § 14. (1) Die Geschworenen und Schöffen sind in der Reihenfolge der Dienstlisten mit der Ladung zur ersten Hauptverhandlung zu ihrem Amt zu berufen. Hiebei sind ihnen womöglich auch schon die weiteren Verhandlungstage bekanntzugeben, an denen sie im ersten Jahr zum Dienst herangezogen werden sollen, und eine eingehende Belehrung über die mit dem Amt eines Geschworenen oder Schöffen verbundenen Rechte und Pflichten zu erteilen.
-(2) Ladungen sind den Geschworenen und Schöffen zu eigenen Handen und tunlichst nicht später als vierzehn Tage vor der ersten Verhandlung zuzustellen. In der Ladung sind sie über die persönlichen Voraussetzungen der Berufung (§§ 1 bis 3), die Befreiungsgründe (§ 4) und die gesetzlichen Ausschließungs- und Ablehnungsgründe (§§ 67, 68, 71 erster Satz und 72 StPO) zu belehren. Sie sind aufzufordern, solche Umstände gegebenenfalls sofort dem Gericht schriftlich anzuzeigen. Ferner sind sie auf die Folgen eines Ausbleibens aufmerksam zu machen.
+(2) Ladungen sind den Geschworenen und Schöffen zu eigenen Handen und tunlichst nicht später als vierzehn Tage vor der ersten Verhandlung zuzustellen. In der Ladung sind sie über die persönlichen Voraussetzungen der Berufung (§§ 1 bis 3), die Befreiungsgründe (§ 4) und die gesetzlichen Ausschließungs- und Ablehnungsgründe (§§ 43, 44 Abs. 1 erster Satz und Abs. 3, 46 StPO) zu belehren. Sie sind aufzufordern, solche Umstände gegebenenfalls sofort dem Gericht schriftlich anzuzeigen. Ferner sind sie auf die Folgen eines Ausbleibens aufmerksam zu machen.
 (3) Die Geschworenen und Schöffen sind in jedem der beiden Jahre zum Dienst an höchstens fünf Verhandlungstagen heranzuziehen. Sie sind aber verpflichtet, ihre Tätigkeit nach Beginn einer Verhandlung ungeachtet der Geltungsdauer der Dienstliste bis zur Urteilsfällung fortzusetzen. § 13 Abs. 6 letzter Satz bleibt unberührt.
 (4) Ein Ergänzungsgeschworener oder Ergänzungsschöffe tritt an die Stelle eines Hauptgeschworenen oder Hauptschöffen, wenn dieser der Ladung keine Folge leistet oder sonst an der Verhandlung nicht teilnehmen kann, ohne daß ein anderer Hauptgeschworener oder Hauptschöffe rechtzeitig (Abs. 2) verständigt werden könnte.
 
@@ -141,11 +141,11 @@ Verfahren bei Gericht
 § 17. Die Ansprüche der Geschworenen und Schöffen auf Gebühren sind im Gebührenanspruchsgesetz 1975 geregelt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12035421","since":"1991-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40095566","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Sonderbestimmungen für Jugendstrafsachen
+**Sonderbestimmungen für Jugendstrafsachen**
 § 18. (1) Geschworene und Schöffen in Jugendstrafsachen müssen die Voraussetzungen der §§ 1 bis 3 erfüllen und sollen im Lehrberuf, als Erzieher oder in der öffentlichen oder freien Jugendwohlfahrt oder Jugendbetreuung tätig sein oder tätig gewesen sein (§ 28 JGG).
-(2) Zur Bildung der Jahreslisten für Jugendstrafsachen holen die Präsidenten der mit Jugendstrafsachen befaßten Gerichtshöfe erster Instanz spätestens im September eines jeden zweiten Jahres Vorschläge des Landesschulrates (des Stadtschulrates für Wien) und des mit Angelegenheiten der Jugendwohlfahrt betrauten Mitgliedes der Landesregierung ein.
+(2) Zur Bildung der Jahreslisten für Jugendstrafsachen holen die Präsidenten der mit Jugendstrafsachen befaßten Landesgerichte spätestens im September eines jeden zweiten Jahres Vorschläge des Landesschulrates (des Stadtschulrates für Wien) und des mit Angelegenheiten der Jugendwohlfahrt betrauten Mitgliedes der Landesregierung ein.
 (3) Die Vorschläge sollen insgesamt annähernd dreimal so viele Personen enthalten, wie nach der voraussichtlichen Anzahl der Verhandlungstage erforderlich sind, wenn jeder Geschworene und Schöffe an fünf Verhandlungstagen im Jahr zum Dienst herangezogen wird. Die Vorschläge haben Vor- und Familiennamen, Geburtsdatum, Berufsbezeichnung und Wohnanschrift der namhaft gemachten Personen anzuführen.
 (4) Für das weitere Verfahren gelten die Bestimmungen der §§ 12 Abs. 2 und 13 bis 17 sinngemäß mit der Maßgabe, daß die Vorschläge wie Verzeichnisse zu behandeln sind und daß gemeinsame Dienstlisten für Geschworene und Schöffen zu bilden sind.
 
