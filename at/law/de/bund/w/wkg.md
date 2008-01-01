@@ -1675,11 +1675,11 @@ Sonderleistungen
 (3) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Verordnungen (Satzungen), die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung BGBl. Nr. 661/1994 erlassen wurden, bleiben aufrecht, soweit sie nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12090173","since":"1999-01-01"} -->
+<!-- {"label":"§ 150","id":"NOR40094188","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Inkrafttreten**
 § 150. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
-(2) (Verfassungsbestimmung) § 68 tritt mit 1. Jänner 1999 in Kraft.
+(Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 62, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) Mit Inkrafttreten dieses Bundesgesetzes treten mit Ausnahme der in § 149 Abs. 3 angeführten Bestimmungen das Handelskammergesetz, BGBl. Nr. 182/1946, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 661/1994, und das Handelskammermitgliedergesetz, BGBl. Nr. 161/1947, außer Kraft.
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits mit dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 

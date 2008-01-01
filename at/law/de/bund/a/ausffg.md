@@ -13,10 +13,9 @@ language_status: "official"
 # Ausfuhrförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40009654","since":"2000-07-28","amended_by":"BGBl. I Nr. 63/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40093623","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 1. (Verfassungsbestimmung) (1) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Haftungen für die ordnungsgemäße Erfüllung von Rechtsgeschäften durch ausländische Vertragspartner sowie für den aufrechten Bestand der Rechte von Exportunternehmen zu übernehmen, die direkt oder indirekt der Verbesserung der Leistungsbilanz dienen; diesen Rechtsgeschäften und Rechten sind Projekte im Ausland gleichgestellt, deren Realisierung durch in- oder ausländische Unternehmen von österreichischem Interesse ist;
-es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und Infrastruktur;
+§ 1. (1) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Haftungen für die ordnungsgemäße Erfüllung von Rechtsgeschäften durch ausländische Vertragspartner sowie für den aufrechten Bestand der Rechte von Exportunternehmen zu übernehmen, die direkt oder indirekt der Verbesserung der Leistungsbilanz dienen; diesen Rechtsgeschäften und Rechten sind Projekte im Ausland gleichgestellt, deren Realisierung durch in- oder ausländische Unternehmen von österreichischem Interesse ist; es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und Infrastruktur;
 - 1. betreffend die Lieferung von Gütern einschließlich ihrer Herstellung sowie die Erbringung sonstiger Leistungen;
 - 2. betreffend die Finanzierung von Rechtsgeschäften gemäß Z 1 durch Gewährung von nichttitrierten oder titrierten Krediten oder Darlehen oder den Erwerb von Forderungen aus Rechtsgeschäften gemäß Z 1;
 - 3. betreffend die Unversehrtheit von Gütern, die in Konsignationslager in das Ausland geliefert werden, oder von Maschinen, die für die Herstellung von Gütern oder die Erbringung von Leistungen im Ausland verwendet werden, sowie von Bardepots, Kautionen und anderen Vorleistungen;
@@ -26,9 +25,9 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 (3) Der Bundesminister für Finanzen ist ferner ermächtigt, Haftungen für Forderungen aus Krediten oder aus dem Erwerb von Forderungen zu übernehmen, sofern für diese Forderungen bereits Haftungen gem. Abs. 1 übernommen wurden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12073204","since":"1993-12-31","amended_by":"BGBl. Nr. 961/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40093624","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 2. (Verfassungsbestimmung) Der Bundesminister für Finanzen ist ferner ermächtigt, die Finanzierung von Rechtsgeschäften gemäß § 1 Abs. 1 dadurch zu erleichtern, daß er für den Aussteller oder für den Akzeptanten namens des Bundes die Bürgschaft auf Wechseln übernimmt.
+§ 2. Der Bundesminister für Finanzen ist ferner ermächtigt, die Finanzierung von Rechtsgeschäften gemäß § 1 Abs. 1 dadurch zu erleichtern, daß er für den Aussteller oder für den Akzeptanten namens des Bundes die Bürgschaft auf Wechseln übernimmt.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40067417","since":"2005-08-12","amended_by":"BGBl. I Nr. 95/2005"} -->
@@ -46,9 +45,9 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 (4) Die Haftungen können auf Euro, auf eine im Zeitpunkt des Vertragsabschlusses frei konvertierbare Währung oder auf eine Verrechnungswährung lauten. Werden Haftungen in fremder Währung übernommen, hat die Umrechnung in Euro zu dem von der Europäischen Zentralbank verlautbarten Referenzkurs für Devisen zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12073206","since":"1981-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40093625","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 4. (Verfassungsbestimmung) (1) Der Bundesminister für Finanzen bestimmt mit Zustimmung des Hauptausschusses des Nationalrates durch Verordnung Richtlinien, nach denen Haftungen gemäß §§ 1 und 2 übernommen werden können.
+§ 4. (1) Der Bundesminister für Finanzen bestimmt mit Zustimmung des Hauptausschusses des Nationalrates durch Verordnung Richtlinien, nach denen Haftungen gemäß §§ 1 und 2 übernommen werden können.
 (2) Die Richtlinien haben auf den Förderungszweck der Haftungsübernahmen entsprechend Bedacht zu nehmen.
 
 ## § 5
@@ -91,19 +90,14 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 (2) Wird ein neuer Bevollmächtigter gem. § 5 Abs. 1 beauftragt, sind die bis dahin von der Oesterreichischen Kontrollbank Aktiengesellschaft abgewickelten und noch nicht abgeschlossenen Geschäftsfälle von dieser gegen ein angemessenes Entgelt weiter zu bearbeiten.
 (3) Die Bundesregierung hat die Oesterreichische Kontrollbank Aktiengesellschaft zumindest zwei Jahre vor Einleitung eines geplanten Vergabeverfahrens gemäß § 5 Abs. 1 hievon in Kenntnis zu setzen.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12073211","since":"1981-06-01"} -->
-
-§ 9. (Verfassungsbestimmung) Das Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200/1964, in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 267/1980 tritt am 31. Mai 1981 außer Kraft.
-
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40089509","since":"2007-08-01","amended_by":"BGBl. I Nr. 58/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40093626","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 10. (Verfassungsbestimmung) (1) Diese Bundesgesetz tritt am 1. Juni 1981 in Kraft.
-(2) Die zu seiner Durchführung zu erlassenden Verordnungen können schon an dem auf die Kundmachung folgenden Tag erlassen werden, sie treten jedoch frühestens gleichfalls am 1. Juni 1981 in Kraft.
+§ 10. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 14, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
+(2) (Anm.: Durch Art. 2 § 2 Abs. 3 Z 7, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (3) Das Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der Fassung BGBl. I Nr. 58/2007 tritt mit Ablauf des 31. Dezember 2012 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12073213","since":"1981-06-01"} -->
+<!-- {"label":"§ 11","id":"NOR40093627","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 11. (Verfassungsbestimmung) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
