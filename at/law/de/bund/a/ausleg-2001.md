@@ -23,10 +23,10 @@ Eine Entsendung von Soldaten, die das 18. Lebensjahr noch nicht vollendet haben,
 (2) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40065397","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40096141","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
 
-Auslandseinsatzpräsenzdienst
-§ 2. (1) Auf den Auslandseinsatzpräsenzdienst sind, sofern nicht ausdrücklich anderes bestimmt ist, die Bestimmungen des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, betreffend den Präsenzdienst anzuwenden.
+**Auslandseinsatzpräsenzdienst**
+§ 2. (1) Auf den Auslandseinsatzpräsenzdienst sind, sofern nicht ausdrücklich anderes bestimmt ist, die Bestimmungen des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, betreffend den Präsenzdienst anzuwenden. Für Frauen gilt dabei § 39 Abs. 1 und 2 WG 2001 betreffend die Miliztätigkeiten von Frauen und das Beschäftigungsverbot.
 (2) Zum Auslandseinsatzpräsenzdienst dürfen auf Grund schriftlicher freiwilliger Meldung und nach Maßgabe militärischer Interessen herangezogen werden
 - 1. Wehrpflichtige und
 - 2. Frauen, die zum Ausbildungsdienst heranziehbar sind. Eine freiwillige Meldung darf erst nach Vollendung des 18. Lebensjahres eingebracht werden.
@@ -34,19 +34,19 @@ Auslandseinsatzpräsenzdienst
 (4) Die Eignung von Personen nach Abs. 2 zum Auslandseinsatzpräsenzdienst darf auch außerhalb eines solchen Wehrdienstes auf Grund einer entsprechenden Untersuchung festgestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40047435","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40096142","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
 
-Sonderbestimmungen für den Auslandseinsatzpräsenzdienst
-§ 3. (1) Werden Soldaten während des Auslandseinsatzpräsenzdienstes in einer Funktion verwendet, die im Rahmen dieses Auslandseinsatzes nach der internationalen Übung das Führen eines anderen als jenes Dienstgrades erfordert, den sie unmittelbar vor dieser Verwendung geführt haben, so kann ihnen für die Dauer dieser Verwendung der erforderliche andere Dienstgrad zuerkannt werden. Die Höhe der Besoldung wird von dieser Zuerkennung jedoch nicht berührt.
-(2) Präsenz- oder Ausbildungsdienst leistende Soldaten, die zum Auslandseinsatzpräsenzdienst einberufen werden, gelten mit Ablauf des dem Einberufungstermin vorangehenden Tages als vorzeitig aus dem bis zu diesem Zeitpunkt geleisteten Wehrdienst entlassen.
+**Sonderbestimmungen für den Auslandseinsatzpräsenzdienst**
+§3. (1) Werden Soldaten während des Auslandseinsatzpräsenzdienstes in einer Funktion verwendet, die im Rahmen dieses Auslandseinsatzes nach der internationalen Übung das Führen eines anderen als jenes Dienstgrades erfordert, den sie unmittelbar vor dieser Verwendung geführt haben, so kann ihnen für die Dauer dieser Verwendung der erforderliche andere Dienstgrad zuerkannt werden. Die Höhe der Besoldung wird von dieser Zuerkennung jedoch nicht berührt.
+(2) Präsenz- oder Ausbildungsdienst leistende Soldaten, die zum Auslandseinsatzpräsenzdienst einberufen werden, gelten mit Ablauf des dem Einberufungstermin vorangehenden Tages als vorzeitig aus dem bis zu diesem Zeitpunkt geleisteten Wehrdienst entlassen. Mit Antritt des Auslandseinsatzpräsenzdienstes wird eine bereits rechtswirksam verfügte Einberufung zu einem Präsenz- oder Ausbildungsdienst für die Betroffenen unwirksam. Ist eine Einberufung sowohl zum Auslandseinsatzpräsenzdienst als auch zum Präsenz- oder Ausbildungsdienst für den gleichen Tag rechtswirksam verfügt, so ist jedenfalls der Auslandseinsatzpräsenzdienst, bei sonstiger sofortiger Unwirksamkeit dieser Einberufung, anzutreten.
 (3) Gilt ein Soldat aus dem
 - 1. Grundwehrdienst oder
 - 2. Wehrdienst als Zeitsoldat oder
 - 3. Ausbildungsdienst
-als nach Abs. 2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsenzdienstes auf die Dauer des jeweiligen Wehrdienstes anzurechnen, aus dem der Soldat als vorzeitig entlassen gilt. Sofern die Dauer eines solchen Wehrdienstes nach Beendigung des Auslandseinsatzpräsenzdienstes noch nicht abgelaufen ist, wird dieser Wehrdienst unmittelbar im Anschluss an den Auslandseinsatzpräsenzdienst fortgesetzt. In diesem Fall gelten die Soldaten mit diesem Tag als zu einem solchen Wehrdienst einberufen.
-(4) Soldaten, denen nach Abs. 3 die Dauer des Auslandseinsatzpräsenzdienstes auf den Grundwehrdienst oder auf Verpflichtungszeiträume als Zeitsoldat angerechnet wird, können während des Auslandseinsatzpräsenzdienstes auf Grund freiwilliger Meldung zum Wehrdienst als Zeitsoldat verpflichtet werden. Im Falle einer Anrechnung nach Abs. 3 darf auch eine Verlängerung des Ausbildungsdienstes während des Auslandseinsatzpräsenzdienstes verfügt werden.
-(5) Die Bestätigung einer Feststellung der Dienstunfähigkeit nach § 30 Abs. 1 WG 2001 obliegt hinsichtlich des Auslandseinsatzpräsenzdienstes dem Militärarzt beim Heerespersonalamt.
-(6) Soldaten, die Auslandseinsatzpräsenzdienst leisten, haben Anspruch auf Dienstfreistellung nach § 45 Abs. 1 und 2 WG 2001.
+als nach Abs.2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsenzdienstes auf die Dauer des jeweiligen Wehrdienstes anzurechnen, aus dem der Soldat als vorzeitig entlassen gilt. Sofern die Dauer eines solchen Wehrdienstes nach Beendigung des Auslandseinsatzpräsenzdienstes noch nicht abgelaufen ist, wird dieser Wehrdienst unmittelbar im Anschluss an den Auslandseinsatzpräsenzdienst fortgesetzt. In diesem Fall gelten die Soldaten mit diesem Tag als zu einem solchen Wehrdienst einberufen.
+(4) Soldaten, denen nach Abs.3 die Dauer des Auslandseinsatzpräsenzdienstes auf den Grundwehrdienst oder auf Verpflichtungszeiträume als Zeitsoldat angerechnet wird, können während des Auslandseinsatzpräsenzdienstes auf Grund freiwilliger Meldung zum Wehrdienst als Zeitsoldat verpflichtet werden. Im Falle einer Anrechnung nach Abs.3 darf auch eine Verlängerung des Ausbildungsdienstes während des Auslandseinsatzpräsenzdienstes verfügt werden.
+(5) Die Bestätigung einer Feststellung der Dienstunfähigkeit nach §30 Abs.1 WG2001 obliegt hinsichtlich des Auslandseinsatzpräsenzdienstes dem Militärarzt beim Heerespersonalamt.
+(6) Soldaten, die Auslandseinsatzpräsenzdienst leisten, haben Anspruch auf Dienstfreistellung nach §45 Abs.1 und 2 WG2001.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40065398","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
