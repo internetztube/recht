@@ -41,11 +41,11 @@ language_status: "official"
 (2) Die auf eine Jahresgliederung von Schularten (Klassen, Jahrgänge) abstellenden Bestimmungen dieses Bundesgesetzes finden für in Semester gegliederte Sonderformen sinngemäß Anwendung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40074685","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40096096","since":"2008-01-01","amended_by":"BGBl. I Nr. 27/2008"} -->
 
-2. ABSCHNITT
-AUFNAHME IN DIE SCHULE
-Aufnahme als ordentlicher Schüler
+**2. ABSCHNITT**
+**AUFNAHME IN DIE SCHULE**
+**Aufnahme als ordentlicher Schüler**
 § 3. (1) Als ordentlicher Schüler ist nach Maßgabe des § 5 aufzunehmen, wer
 - a) die gesetzlichen Aufnahmsvoraussetzungen für die betreffende Schulart und Schulstufe erfüllt,
 - b) die Unterrichtssprache der betreffenden Schule soweit beherrscht, daß er dem Unterricht zu folgen vermag, und
@@ -53,7 +53,7 @@ Aufnahme als ordentlicher Schüler
 (2) Abs. 1 lit. b ist nicht anzuwenden auf Schüler, die
 - a) nach den Bestimmungen des § 13 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, zur Aufnahme in eine im § 12 dieses Gesetzes genannte Schule angemeldet werden, und
 - b) in eine in den §§ 3 und 8 des Minderheiten-Schulgesetzes für das Burgenland, BGBl. Nr. 641/1994, genannte Schule aufgenommen werden.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 767/1996)
+(3) Die Erziehungsberechtigten haben dafür Sorge zu tragen, dass ihre Kinder zum Zeitpunkt der Schülereinschreibung die Unterrichtssprache im Sinne des Abs. 1 lit. b soweit beherrschen, dass sie dem Unterricht zu folgen vermögen.
 (4) (Anm.: aufgehoben durch BGBl. Nr. 767/1996)
 (5) Wenn der Aufnahmsbewerber vorher Schüler einer anderen Schule nach österreichischem Lehrplan war, darf eine Aufnahme als ordentlicher Schüler - ausgenommen in Pflichtschulen - nur erfolgen, wenn er ein Abschlußzeugnis oder ein Zeugnis bzw. eine Besuchsbestätigung mit Abgangsklausel der bisher besuchten Schule vorlegt.
 (6) Ein Aufnahmsbewerber, der die Aufnahme in eine Schulstufe anstrebt,
@@ -372,18 +372,18 @@ an Berufsschulen ist ein „Befriedigend” in einem Pflichtgegenstand mit erwei
 (11) Schulpflichtigen außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält. Hiebei ist eine Leistungsbeurteilung in den Fällen des § 4 Abs. 2 lit. a insoweit nicht aufzunehmen, als der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40074698","since":"2006-06-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 23","id":"NOR40096098","since":"2008-01-01","amended_by":"BGBl. I Nr. 27/2008"} -->
 
-Wiederholungsprüfung
+**Wiederholungsprüfung**
 § 23. (1) Ein Schüler darf - ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem - in einem Pflichtgegenstand oder in zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
-- 1. der Schüler in Pflichtgegenständen ohne Leistungsgruppen mit "Nicht genügend" beurteilt worden ist, oder
-- 2. der Schüler in der niedrigsten Leistungsgruppe eingestuft war und mit "Nicht genügend" beurteilt worden ist, oder
-- 3. der Schüler in der letzten Stufe einer Schulart in einer höheren Leistungsgruppe eingestuft war und mit "Nicht genügend" beurteilt worden ist;
-hiebei darf die Gesamtanzahl der Beurteilungen mit "Nicht genügend" gemäß Z 1 bis 3 zwei nicht übersteigen.
-(1a) Die Wiederholungsprüfungen finden - sofern die nachstehenden Abs. nicht anderes anordnen - zwischen Donnerstag der letzten Woche des Schuljahres und Dienstag der ersten Woche des folgenden Schuljahres statt.
+- 1. der Schüler in Pflichtgegenständen ohne Leistungsgruppen mit “Nicht genügend” beurteilt worden ist, oder
+- 2. der Schüler in der niedrigsten Leistungsgruppe eingestuft war und mit “Nicht genügend” beurteilt worden ist, oder
+- 3. der Schüler in der letzten Stufe einer Schulart in einer höheren Leistungsgruppe eingestuft war und mit “Nicht genügend” beurteilt worden ist;
+hiebei darf die Gesamtanzahl der Beurteilungen mit “Nicht genügend” gemäß Z 1 bis 3 zwei nicht übersteigen.
+(1a) Die Wiederholungsprüfungen finden – soweit die nachstehenden Absätze nicht anderes anordnen – an den ersten beiden Unterrichtstagen der ersten Woche des folgenden Schuljahres statt.
 (1b) An ganzjährigen Berufsschulen dürfen die Wiederholungsprüfungen auch zwischen Mittwoch und Freitag der ersten Woche des Schuljahres abgelegt werden. An lehrgangs- und saisonmäßigen Berufsschulen sowie an über kein ganzes Unterrichtsjahr dauernden Berufsschulstufen dürfen die Wiederholungsprüfungen frühestens zwei Wochen nach Abschluss des Lehrganges und spätestens zu Beginn des folgenden, für den Schüler in Betracht kommenden Lehrganges abgelegt werden.
-(1c) Die Festlegung der Tage, an welchen die Wiederholungsprüfungen durchzuführen sind, erfolgt durch das Schulforum (§ 63a) bzw. den Schulgemeinschaftsausschuss (§ 64) oder, wenn ein gültiger Beschluss nicht zustande kommt, durch den Schulleiter. Dabei ist zu beachten, dass es durch die Abhaltung der Wiederholungsprüfungen zu keinem Unterrichtsentfall kommt und der Beginn des lehrplanmäßigen Unterrichtes (§ 10 Abs. 1) nicht verzögert wird.
-(1d) Macht ein Schüler, der gemäß § 25 Abs. 1 letzter Satz sowie Abs. 2 trotz der Note "Nicht genügend" zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist, von dieser Befugnis Gebrauch, so bleibt die Berechtigung zum Aufsteigen ohne Rücksicht auf die Beurteilung seiner Leistungen bei der Wiederholungsprüfung erhalten. Eine Wiederholungsprüfung ist nicht zulässig, wenn die Note auf dem Ergebnis einer Nachtragsprüfung (§ 20 Abs. 3) beruht.
+(1c) Wenn der Beginn des Unterrichts an den ersten beiden Tagen des Schuljahres (§ 10 Abs. 1) durch die Abhaltung der Wiederholungsprüfungen beeinträchtigt wäre oder es aus anderen organisatorischen Gründen, wie insbesondere der Gewährleistung einer ordnungsgemäßen und schülerorientierten Durchführung der Wiederholungsprüfungen, zweckmäßig ist, kann das Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuss (§ 64) beschließen, dass die Wiederholungsprüfungen abweichend von Abs. 1a auch oder nur am Donnerstag und bzw. oder Freitag der letzten Woche des Schuljahres durchzuführen sind. Ein solcher Beschluss unterliegt den Beschlusserfordernissen des § 63a Abs. 12 bzw. des § 64 Abs. 11, jeweils vierter Satz.
+(1d) Macht ein Schüler, der gemäß § 25 Abs. 1 letzter Satz sowie Abs. 2 trotz der Note “Nicht genügend” zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist, von dieser Befugnis Gebrauch, so bleibt die Berechtigung zum Aufsteigen ohne Rücksicht auf die Beurteilung seiner Leistungen bei der Wiederholungsprüfung erhalten. Eine Wiederholungsprüfung ist nicht zulässig, wenn die Note auf dem Ergebnis einer Nachtragsprüfung (§ 20 Abs. 3) beruht.
 (2) Wenn die Leistungen eines Schülers im Jahreszeugnis in mehr als zwei Pflichtgegenständen mit „Nicht genügend” beurteilt worden sind, aber nur höchstens zwei dieser Beurteilungen einem Übertritt in eine andere Schulart gemäß § 29 entgegenstehen, darf der Schüler aus den betreffenden Pflichtgegenständen eine Wiederholungsprüfung ablegen. Die erfolgreiche Ablegung der Wiederholungsprüfung ist mit dem Hinweis auf den beabsichtigten Übertritt in eine andere Schulart auf dem Jahreszeugnis zu vermerken. Dies gilt sinngemäß, wenn die Beurteilung mit „Nicht genügend” in höchstens zwei Pflichtgegenständen einem erfolgreichen Abschluß der 8. Schulstufe im Sinne des § 28 Abs. 3 entgegensteht.
 (3) Die Wiederholungsprüfung darf im Falle eines Schulwechsels an der neuen Schule abgelegt werden, wenn mit dem Schulwechsel ein Wechsel der Schulart oder des Schulortes verbunden ist und es sich um eine Schule gleicher oder größerer Bildungshöhe handelt oder der Wechsel von der allgemeinbildenden höheren Schule in die Hauptschule erfolgt. Die erfolgreiche Ablegung der Wiederholungsprüfung ist auf dem Jahreszeugnis zu vermerken.
 (4) Eine Wiederholungsprüfung darf außer in den Fällen der Abs. 1 bis 3 auch in einem oder zwei Freigegenständen, in denen der Schüler mit „Nicht genügend” beurteilt worden ist, abgelegt werden.
