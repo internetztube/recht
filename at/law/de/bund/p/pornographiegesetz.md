@@ -60,10 +60,10 @@ language_status: "official"
 § 7. Mit der Verurteilung wegen Vergehens nach § 2 sind dieselben Rechtsfolgen verbunden wie mit der Verurteilung wegen Übertretung des Betruges.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12058553","since":"1950-05-14"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR40095514","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 § 8. (1) Unter den im § 5 bezeichneten Voraussetzungen haftet der Unternehmer für Geldstrafen, die vom Gericht gegen einen seiner Angestellten wegen einer im § 1 oder § 2 mit Strafe bedrohten Handlung verhängt worden sind, zur ungeteilten Hand mit dem Verurteilten.
-(2) Über die Haftung ist in dem in der Hauptsache ergehenden Urteil zu erkennen. Personen, die für die Geldstrafe haften, sind zur Hauptverhandlung zu laden. Sie haben in der Hauptverhandlung und dem nachfolgenden Verfahren die Rechte des Angeklagten. Gegen den Ausspruch über die Haftung steht diesen Personen und dem Staatsanwalt das Rechtsmittel der Berufung zu; die Vorschriften der Strafprozeßordnung über die Berufung im Punkte der Strafe sind hiebei dem Sinne nach anzuwenden. Im übrigen gilt § 3 Abs. 3 sinngemäß.
+(2) Über die Haftung ist in dem in der Hauptsache ergehenden Urteil zu erkennen. Personen, die für die Geldstrafe haften, sind zur Hauptverhandlung zu laden. Sie haben in der Hauptverhandlung und dem nachfolgenden Verfahren die Rechte des Angeklagten. Gegen den Ausspruch über die Haftung steht diesen Personen und der Staatsanwaltschaft das Rechtsmittel der Berufung zu; die Vorschriften der Strafprozeßordnung über die Berufung im Punkte der Strafe sind hiebei dem Sinne nach anzuwenden. Im übrigen gilt § 3 Abs. 3 sinngemäß.
 
 ## Art. 2 § 10
 <!-- {"label":"Art. 2 § 10","id":"NOR12058555","since":"1972-02-17","amended_by":"BGBl. Nr. 46/1972"} -->
