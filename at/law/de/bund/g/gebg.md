@@ -840,7 +840,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (3) (Anm.: Aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40069487","since":"2005-07-01","amended_by":"BGBl. I Nr. 112/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40094353","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
@@ -853,6 +853,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
   - a) im Falle der Z 1 der Antrag auf Ausstellung der Schrift innerhalb eines Jahres ab Schadenseintritt bei der die Schrift ausstellenden Stelle einlangt und dieser ein entsprechender Nachweis des Schadens vorgelegt wird,
   - b) im Falle der Z 2 die Rechtsgeschäfte innerhalb von zwei Jahren ab Schadenseintritt abgeschlossen werden und der Eintritt sowie die Höhe des Schadens bei Selbstberechnung dem gemäß § 3 Abs. 4 und 4a zur Selbstberechnung Befugten, bei Selbstberechnung gemäß § 33 TP 5 Abs. 5 Z 1 und 5 dem zur Selbstberechnung Verpflichteten und im Übrigen den für die Erhebung der Gebühren zuständigen Finanzämtern nachgewiesen wird.
 - 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk “Gebührenfrei gemäß § 35 Abs. 5 GebG 1957” anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
+(6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 nicht anzuwenden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40094354","since":"2007-12-29","amended_by":"BGBl. I Nr. 105/2007"} -->
