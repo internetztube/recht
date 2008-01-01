@@ -2301,6 +2301,48 @@ ____________________________________________________________________
 
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
+## § 190
+<!-- {"label":"§ 190","id":"NOR40120932","since":"2008-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+
+**Gehalt des Staatsanwaltes**
+§190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+____________________________________________________
+in der in der Gehaltsgruppe
+Gehalts- _______________________________________
+stufe St 1 St 2 St 3
+_______________________________________
+Euro
+__________________________________________________
+1 3 459,1 -- --
+2 3 940,7 -- --
+3 4 378,2 -- --
+4 4 815,8 5 139,5 --
+5 5 253,5 5 664,7 6 889,8
+6 5 647,2 6 189,8 7 502,6
+7 5 953,5 6 715,0 8 115,4
+8 6 216,2 7 196,4 9 101,6
+Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß
+von 10 240,3€.
+(2) Es haben Anspruch auf ein Gehalt der
+- 1. Gehaltsgruppe St 1:
+  - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
+  - b) Staatsanwälte,
+  - c) Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter),
+  - d) Erste Stellvertreter des Leiters einer Staatsanwaltschaft,
+  - e) Leiter einer Staatsanwaltschaft;
+- 2. Gehaltsgruppe St 2:
+  - a) Stellvertreter des Leiters einer Oberstaatsanwaltschaft,
+  - b) Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft,
+  - c) Leiter einer Oberstaatsanwaltschaft;
+- 3. Gehaltsgruppe St 3:
+  - a) Stellvertreter des Leiters der Generalprokuratur,
+  - b) Erste Stellvertreter des Leiters der Generalprokuratur.
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 GehG gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 GehG mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
+(4) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe St 1 Nebengebühren für Journaldienste, für Rufbereitschaft und für die Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
+(5) Durch die Ernennung eines Staatsanwaltes zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.6 oder 7 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(6) Abweichend vom Abs.5 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe St 2 nach Maßgabe des Abs.3, in der Gehaltsgruppe St 3 nach Maßgabe des §8 Abs.2 GehG vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe St 1 oder St 2 gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
+(7) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 7. Die Vorrückung in die Gehaltsstufe 8 erfolgt nach Maßgabe des Abs.3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Planstelle der Gehaltsgruppen I bis III gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
+
 ## § 192
 <!-- {"label":"§ 192","id":"NOR40093763","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
@@ -2353,6 +2395,71 @@ Generalprokuratur .................................... 271,5 €.
 (2) Wird die Erklärung bis zum Ablauf des Jahres 1999 abgegeben, wird die Überleitung mit 1. Jänner 1999 oder mit dem in der Erklärung angegebenen Monatsersten des Jahres 1999 wirksam. Wird die Erklärung erst nach dem Jahr 1999 abgegeben, wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
 (3) Wird ein Staatsanwalt der Gehaltsgruppen I bis III gemäß Abs. 1 in eine der Gehaltsgruppen St 1 bis St 3 übergeleitet, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung nach § 190 Abs. 3 maßgebend gewesen wäre. Eine (allfällige) Dienstzulage steht dem übergeleiteten Staatsanwalt nur nach Maßgabe des § 192 und eine (allfällige) Ergänzungszulage nur nach Maßgabe des § 191 zu. Die Aufwandsentschädigung des übergeleiteten Staatsanwaltes bestimmt sich nach § 193.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
+
+## § 197
+<!-- {"label":"§ 197","id":"NOR40120935","since":"2008-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+
+**Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
+§197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
+____________________________________________________________________
+Gehaltsgruppe Planstelle
+____________________________________________________________________
+Staatsanwalt für den Sprengel der
+Oberstaatsanwaltschaft (Sprengelstaatsanwalt)
+_________________________________________________
+Staatsanwalt
+I _________________________________________________
+Leiter einer staatsanwaltschaftlichen Gruppe
+(Gruppenleiter)
+_________________________________________________
+Erster Stellvertreter des Leiters einer
+Staatsanwaltschaft
+_________________________________________________
+Leiter einer Staatsanwaltschaft
+____________________________________________________________________
+Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft
+II _______________________________________________
+Erster Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft
+_________________________________________________
+Leiter einer Oberstaatsanwaltschaft
+____________________________________________________________________
+Stellvertreter des Leiters der Generalprokuratur
+III Erster Stellvertreter des Leiters der
+Generalprokuratur
+(2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
+Es beträgt:
+____________________________________________________
+in der in der Gehaltsgruppe
+Gehalts- _______________________________________
+stufe I II III
+_______________________________________
+Euro
+__________________________________________________
+1 2 239,5 -- --
+2 2 474,1 -- --
+3 2 709,3 -- --
+4 2 943,9 -- --
+5 3 178,9 -- --
+6 3 414,0 -- --
+7 3 649,1 -- --
+8 3 803,2 4000,3 --
+9 4 026,4 4 235,1 4 290,0
+10 4 249,8 4 470,0 4 524,9
+11 4 473,6 4 705,0 4 995,0
+12 4 696,9 4 940,1 5 699,7
+13 4 920,2 5 174,6 5 934,6
+14 5 155,1 5 644,5 6 169,7
+15 5 390,1 6 114,2 6 404,5
+16 5 625,2 6 349,4 6 639,5
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 GehG gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 GehG anzuwenden.
+(4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(5) Abweichend vom Abs.4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 GehG zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
+(6) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe
+13. Die Vorrückung in die Gehaltsstufe 14 erfolgt nach Maßgabe des Abs.3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Staatsanwaltsplanstelle gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
+(7) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
+(8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
 ## § 198
 <!-- {"label":"§ 198","id":"NOR40093769","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
