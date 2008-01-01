@@ -93,18 +93,19 @@ ____________________________________________________________________
 *1) LM = Lebendmasse
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40076378","since":"2006-03-14"} -->
+<!-- {"label":"§ 8","id":"NOR40087004","since":"2008-01-01","amended_by":"BGBl. II Nr. 82/2007"} -->
 
-Aufzeichnungen der Schlachttier- und Fleischuntersuchung
-§ 8. (1) Die Ergebnisse der Schlachttier- und Fleischuntersuchungen sind nach den Vorgaben der Bundesministerin für Gesundheit und Frauen aufzuzeichnen und dem Schlachthofbetreiber sowie dem Herkunftsbetrieb der Tiere zu übermitteln. Dabei können bestehende elektronische Meldewege und Systeme genützt werden.
-(2) Jedes Untersuchungsorgan hat Aufzeichnungen in schriftlicher oder elektronischer Form zu führen. Dabei sind zumindest folgende Daten einzutragen:
-- 1. sämtliche zur Untersuchung angemeldeten Tiere,
-- 2. die Ergebnisse der Untersuchungen vor und nach der Schlachtung sowie zusätzlicher Untersuchungen,
-- 3. Art der Verwendung oder Entsorgung von beanstandetem Fleisch oder Tierkörperteilen.
-Die Pflicht zur Aufzeichnung besteht auch für alle sonstigen behördlichen Untersuchungen im Rahmen der Schlachttier- und Fleischuntersuchung.
-(3) Im Falle von § 7 Abs. 6 obliegt dem hauptverantwortlichen amtlichen Tierarzt das Führen der Aufzeichnungen. Die übrigen Untersuchungsorgane haben ihn dabei zu unterstützen.
-(4) Die Eintragungen haben binnen 24 Stunden nach der Untersuchung zu erfolgen.
-(5) Die Aufzeichnungen sind fünf Jahre nach der letzten Eintragung aufzubewahren.
+**Aufzeichnungen der Schlachttier- und Fleischuntersuchung**
+§8. (1) Die Ergebnisse der Schlachttier- und Fleischuntersuchung sind vom amtlichen Tierarzt in einer Datenbank gemäß Anhang I Abschnitt II Kapitel I Z3 der Verordnung (EG) Nr.854/2004 aufzuzeichnen und dem Schlachthofbetreiber, dem Herkunftsbetrieb der Tiere und dem Landeshauptmann zu melden. Weiters ist der Statistik Austria die Anzahl der Schlachtungen aufgegliedert nach einzelnen Tierarten und Tierkategorien zu übermitteln. Die Pflicht zur Aufzeichnung bzw. Meldung besteht auch für alle sonstigen behördlichen Untersuchungen im Rahmen der Kontrollen nach §§51, 54, 56 bis 59 LMSVG. Dabei sind nach den organisatorischen Möglichkeiten elektronische Meldewege und -systeme zu nützen.
+(2) Jedes Untersuchungsorgan hat - allenfalls unter Mithilfe des Schlachthofbetreibers - bei der Schlachttier- und Fleischuntersuchung zumindest folgende Daten aufzuzeichnen und zu melden:
+- 1. Zahl, Herkunft, Alter und Kennzeichnungen sämtlicher zur Untersuchung angemeldeter Tiere,
+- 2. die Ergebnisse der Untersuchungen vor und nach der Schlachtung sowie zusätzlicher Untersuchungen aufgegliedert nach Tierarten und Tierkategorien, wobei die Beanstandungsgründe in Form eines Code-Systems zu erfassen sind,
+- 3. Art der Verwendung oder Entsorgung von als genussuntauglich befundenen Schlachtkörpern, Nebenprodukten der Schlachtung oder Eingeweiden, Schlachtabfällen sowie zwar tauglichen aber nicht für den menschlichen Verzehr bestimmten Teilen gegliedert entsprechend der Verordnung (EG) Nr.1774/2002 vom 3.Oktober 2002 mit Hygienvorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr.L273 vom 10.Oktober 2002S. 1).
+Diese Aufzeichnungs- und Meldepflichten gelten für Wild aus freier Wildbahn sinngemäß, wobei in diesem Fall an Stelle des Schlachthofbetreibers der Inhaber des Wildtierbearbeitungsbetriebes tritt.
+(3) Im Falle von §7 Abs.6 obliegt dem hauptverantwortlichen amtlichen Tierarzt das Zusammenführen der Aufzeichnungen bzw. die Durchführung der Meldungen. Die übrigen Untersuchungsorgane haben ihn dabei zu unterstützen.
+(4) Die Eintragungen haben binnen 24 Stunden nach Vorliegen des jeweiligen Untersuchungsergebnisses zu erfolgen.
+(5) Die Datenbankeintragungen und allfällige schriftliche Aufzeichnungen sind fünf Jahre aufzubewahren.
+(6) Meldungen an ausländische Behörden bzw. Herkunftsbetriebe sind entsprechend der Verordnung (EG) Nr.2074/2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr.853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr.854/2004 des Europäischen Parlaments und des Rates und (EG) Nr.882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr.852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr.853/2004 und (EG) Nr.854/2004 (Text von Bedeutung für den EWR), (ABl Nr.L338 vom 22.12.2005S. 27) über das Bundesministerium für Gesundheit, Familie und Jugend durchzuführen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40076379","since":"2006-03-14"} -->
@@ -188,7 +189,7 @@ Beurteilung nach mikrobiologischen Kriterien
 - 9. Beim Tiefgefrieren bei Temperaturen von nicht wärmer als –18 ºC verkürzt sich die Aufbewahrungsdauer auf 72 Stunden. Eine weitere Verkürzung dieser Aufbewahrungsdauer ist nicht zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40087006","since":"2007-05-01","amended_by":"BGBl. II Nr. 82/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40087007","since":"2008-01-01","amended_by":"BGBl. II Nr. 82/2007"} -->
 
 Verwertung von genussuntauglichem Fleisch und Schlachtabfällen
 § 17. (1) Genussuntaugliches Fleisch und tierische Nebenprodukte, die nicht für den menschlichen Verzehr vorgesehen sind, sind vom Verfügungsberechtigten oder auf dessen Veranlassung unter Einhaltung der Bestimmungen des Tiermaterialiengesetzes, BGBl. I Nr. 141/2003, und der Verordnung (EG) Nr. 1774/2002 vom 3. Oktober 2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr. L 273 vom 10. Oktober 2002) zu beseitigen beziehungsweise zu verwenden.
