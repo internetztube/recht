@@ -21,45 +21,55 @@ language_status: "official"
 (3) Die Bestimmungen dieses Bundesgesetzes gelten auch für die Kleinverkaufsstellen der land- und forstwirtschaftlichen Erwerbs- und Wirtschaftsgenossenschaften, deren Tätigkeit lediglich gemäß § 2 Abs. 1 Z 4 GewO 1994 von deren Bestimmungen ausgenommen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40060669","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40090390","since":"2008-01-01","amended_by":"BGBl. I Nr. 62/2007"} -->
 
 § 2. Von den Bestimmungen dieses Bundesgesetzes sind ausgenommen
 - 1. die Warenabgabe aus Automaten;
-- 2. der Warenverkauf im Rahmen eines Gastgewerbes in dem im § 111 Abs. 4 Z 4 GewO 1994 bezeichneten Umfang;
-- 3. Tankstellen für den Verkauf von Betriebsstoffen für Kraftfahrzeuge sowie für den Kleinverkauf von im § 157 Abs. 1 Z 2 GewO 1994 angeführten Waren;
-- 4. Verkaufsstellen im Kasernenbereich, die Waren nur an Angehörige des Bundesheeres oder der Bundespolizei und an die in der Kaserne tätigen Bediensteten abgeben (“Marketendereien”), und
+- 2. der Warenverkauf im Rahmen eines Gastgewerbes in dem im § 111 Abs. 4 Z 4 GewO 1994 bezeichneten Umfang und eines Konditorgewerbes in dem im § 150 Abs. 11 GewO 1994 bezeichneten Umfang;
+- 3. Tankstellen für den Verkauf von Betriebsstoffen für Kraftfahrzeuge sowie für den Kleinverkauf von im § 157 Abs. 1 Z 2 GewO 1994 angeführten Waren nach Maßgabe des § 157 Abs. 2 GewO 1994;
+- 4. Verkaufsstellen im Kasernenbereich, die Waren nur an Angehörige des Bundesheeres oder der Bundespolizei und an die in der Kaserne tätigen Bediensteten abgeben („Marketendereien“), und
 - 5. der Marktverkehr.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40042360","since":"2003-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40090391","since":"2008-01-01","amended_by":"BGBl. I Nr. 62/2007"} -->
 
-§ 3. Die Bestimmungen dieses Bundesgesetzes regeln das Offenhalten der Verkaufsstellen (§ 1). An Samstagen nach 18 Uhr, an Sonntagen, an Feiertagen (§ 7 Abs. 2 des Arbeitsruhegesetzes) und an Montagen bis 5 Uhr sind die Verkaufsstellen, soweit sich nicht nach den folgenden Bestimmungen anderes ergibt, geschlossen zu halten.
+§ 3. Die Bestimmungen dieses Bundesgesetzes regeln das Offenhalten der Verkaufsstellen (§ 1). An Samstagen nach 18 Uhr, an Sonntagen, an Feiertagen (§ 7 Abs. 2 des Arbeitsruhegesetzes) und an Montagen bis 6 Uhr sind die Verkaufsstellen, soweit sich nicht nach den folgenden Bestimmungen anderes ergibt, geschlossen zu halten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40042361","since":"2003-08-01"} -->
+<!-- {"label":"§ 4","id":"NOR40090392","since":"2008-01-01","amended_by":"BGBl. I Nr. 62/2007"} -->
 
 **Allgemeine Offenhaltezeiten an Werktagen**
-§ 4. (1) Die Verkaufsstellen (§ 1) dürfen, soweit sich nicht nach den folgenden Bestimmungen anderes ergibt, von Montag 5 Uhr bis Samstag 18 Uhr offen gehalten werden.
-(2) Im Rahmen der durch Abs. 1 vorgegebenen Offenhaltezeit kann der Landeshauptmann nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer mit Verordnung unter Berücksichtigung der Einkaufsbedürfnisse der Bevölkerung und der Touristen sowie besonderer regionaler und örtlicher Gegebenheiten die Offenhaltezeiten festlegen. Soweit sich eine Verordnung nicht auf das ganze Land erstreckt, sind die betroffenen Gemeinden anzuhören.
-(3) Sofern durch den Landeshauptmann keine Festlegung der Offenhaltezeiten erfolgt (Abs. 2), dürfen die Verkaufsstellen an Montagen bis Freitagen von 5 Uhr bis 21 Uhr, an Samstagen von 5 Uhr bis 18 Uhr, offen gehalten werden.
-(4) Im Rahmen der durch Abs. 1 vorgegebenen Offenhaltezeit dürfen die Verkaufsstellen pro Woche 66 Stunden offen gehalten werden. Der Landeshauptmann kann unter Berücksichtigung der in Abs. 2 genannten Einkaufsbedürfnisse und regionalen oder örtlichen Gegebenheiten eine wöchentliche Gesamtoffenhaltezeit bis zu 72 Stunden durch Verordnung festlegen. Für Verkaufsstellen von Bäckereibetrieben, Verkaufsstellen für Naturblumen, Verkaufsstellen für Süßwaren und Verkaufsstellen für Obst kann der Landeshauptmann durch Verordnung eine 72 Stunden übersteigende wöchentliche Gesamtoffenhaltezeit festlegen; in einer solchen Verordnung kann der Landeshauptmann auch bestimmen, dass die genannten Verkaufsstellen am Samstag nach 18 Uhr offen gehalten werden können.
-(5) Verordnungen gemäß Abs. 2 und 4 können für das ganze Land oder nur für ein bestimmtes Teilgebiet, für das ganze Jahr oder nur saisonal oder für bestimmte Tage sowie beschränkt auf bestimmte Waren erlassen werden.
+§ 4. (1) Die Verkaufsstellen (§ 1) dürfen, soweit sich nicht nach den folgenden Bestimmungen anderes ergibt, an Montagen bis Freitagen von 6 Uhr bis 21 Uhr, an Samstagen von 6 Uhr bis 18 Uhr offen gehalten werden.
+(2) Bäckereibetriebe dürfen ab 5.30 Uhr offen gehalten werden, soweit der Landeshauptmann keine Festlegung der Offenhaltezeiten gemäß § 4a Abs. 1 Z 1 trifft.
+(3) Die Gesamtoffenhaltezeit gemäß Abs. 1 und 2 darf innerhalb einer Kalenderwoche 72 Stunden nicht überschreiten.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40090393","since":"2008-01-01","amended_by":"BGBl. I Nr. 62/2007"} -->
+
+**Besondere Offenhaltezeiten für Pendler/innen, Tourismusgebiete und Einkaufsevents**
+§ 4a. (1) Der Landeshauptmann kann nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer sowie unter Berücksichtigung der Einkaufsbedürfnisse der Bevölkerung, insbesondere auch der am Pendelverkehr zwischen Wohn- und Arbeitsort teilnehmenden Berufstätigen, und der Einkaufsbedürfnisse der Touristen sowie besonderer regionaler und örtlicher Gegebenheiten mit Verordnung festlegen, dass die Verkaufsstellen an Werktagen ausgenommen Samstag
+- 1. ab 5 Uhr offen gehalten werden dürfen oder
+- 2. in besonders wichtigen Tourismusorten oder touristisch besonders wichtigen Teilen von Orten über 21 Uhr hinaus offen gehalten werden dürfen oder
+- 3. aus Anlass von Orts- und Straßenfesten insbesondere in historischen Orts- oder Stadtkernen oder in Gebieten, in denen bedeutende Veranstaltungen stattfinden, am Tag der Veranstaltung über 21 Uhr hinaus offen gehalten werden dürfen oder
+- 4. sofern sie in unmittelbarer Nähe eines für den Kleinverkauf bestimmten Marktes nach § 286 GewO 1994 gelegen sind, für den Verkauf von Waren, die Gegenstand des Marktverkehrs sind, während der Marktzeit offen gehalten werden dürfen, wobei Markttag, zeit und Gemeinde anzuführen sind.
+(2) Für Verkaufsstellen von Bäckereibetrieben, Verkaufsstellen für Naturblumen, Verkaufsstellen für Süßwaren und Verkaufsstellen für Obst und Gemüse kann der Landeshauptmann durch Verordnung eine 72 Stunden übersteigende wöchentliche Gesamtoffenhaltezeit festlegen; in einer solchen Verordnung kann der Landeshauptmann auch bestimmen, dass die genannten Verkaufsstellen am Samstag nach 18 Uhr offen gehalten werden dürfen.
+(3) Soweit eine gebietsmäßige Abgrenzung nicht erforderlich ist, können Verordnungen gemäß Abs. 1 und 2 sich auf das ganze Land oder auf ein bestimmtes Teilgebiet erstrecken. Soweit sich eine Verordnung nicht auf das ganze Land erstreckt, sind die betroffenen Gemeinden anzuhören. Die Verordnungen können weiters für das ganze Jahr oder nur saisonal oder für bestimmte Tage sowie beschränkt auf bestimmte Waren erlassen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40042362","since":"2003-08-01"} -->
+<!-- {"label":"§ 5","id":"NOR40090394","since":"2008-01-01","amended_by":"BGBl. I Nr. 62/2007"} -->
 
 **Sonderregelung für das Wochenende und für Feiertage**
-§ 5. (1) An Samstagen nach 18 Uhr, an Sonntagen, an Feiertagen und an Montagen bis 5 Uhr dürfen die Verkaufsstellen nur für Verkaufstätigkeiten offen gehalten werden, für die durch Verordnungen gemäß Abs. 2 bis 4 bestimmte Offenhaltezeiten festgelegt wurden.
-(2) Für Verkaufstätigkeiten, für die an Samstagen nach 18 Uhr, an Sonntagen, an Feiertagen oder an Montagen bis 5 Uhr ein besonderer regionaler Bedarf besteht, hat der Landeshauptmann nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung jene Zeiten festzulegen, in denen diese Tätigkeiten an Samstagen nach 18 Uhr, an Sonntagen, an Feiertagen oder an Montagen bis 5 Uhr ausgeübt werden dürfen. Die Verordnung hat auch zu berücksichtigen, ob sich der besondere Bedarf auf das ganze Land oder nur auf ein Teilgebiet erstreckt sowie ob er das ganze Jahr über oder nur saisonal oder nur an bestimmten Tagen besteht. Soweit sich eine Verordnung nicht auf das ganze Land erstreckt, sind auch die betroffenen Gemeinden anzuhören.
+§ 5. (1) An Samstagen nach 18 Uhr, an Sonntagen, an Feiertagen und an Montagen bis 6 Uhr dürfen die Verkaufsstellen nur für Verkaufstätigkeiten offen gehalten werden, für die durch Verordnungen gemäß Abs. 2 bis 4 bestimmte Offenhaltezeiten festgelegt wurden.
+(2) Für Verkaufstätigkeiten, für die an Samstagen nach 18 Uhr, an Sonntagen, an Feiertagen oder an Montagen bis 6 Uhr ein besonderer regionaler Bedarf besteht, hat der Landeshauptmann nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung jene Zeiten festzulegen, in denen diese Tätigkeiten an Samstagen nach 18 Uhr, an Sonntagen, an Feiertagen oder an Montagen bis 6 Uhr ausgeübt werden dürfen. Die Verordnung hat auch zu berücksichtigen, ob sich der besondere Bedarf auf das ganze Land oder nur auf ein Teilgebiet erstreckt sowie ob er das ganze Jahr über oder nur saisonal oder nur an bestimmten Tagen besteht. Soweit sich eine Verordnung nicht auf das ganze Land erstreckt, sind auch die betroffenen Gemeinden anzuhören.
 (3) Durch eine Verordnung nach Abs. 2 kann auch die Beschäftigung von Arbeitnehmern mit Ausnahme von jugendlichen Arbeitnehmern im Sinne des Kinder- und Jugendlichenbeschäftigungsgesetzes zugelassen werden, wenn ein außergewöhnlicher regionaler Bedarf an Versorgungsleistungen gegeben ist. Diese Verordnung hat weiters den örtlichen Geltungsbereich, die Tätigkeiten, die Zeiträume und das maximale Zeitausmaß, während dem die Beschäftigung von Arbeitnehmern zulässig ist, genau zu bezeichnen. Arbeiten, die im unmittelbaren Zusammenhang mit den bezeichneten zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe (§§ 3 und 7 des Arbeitsruhegesetzes) vorgenommen werden können. Die Zulassung der Beschäftigung von Arbeitnehmern ist nicht zulässig, wenn bereits eine Ausnahme durch das Arbeitsruhegesetz oder durch eine Verordnung des zuständigen Bundesministers auf Grund des Arbeitsruhegesetzes festgelegt wurde.
 (4) Verordnungen gemäß Abs. 2 und 3 sind dem Bundesminister für Wirtschaft und Arbeit jeweils zur Kenntnis zu bringen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40042363","since":"2003-08-01"} -->
+<!-- {"label":"§ 6","id":"NOR40090395","since":"2008-01-01","amended_by":"BGBl. I Nr. 62/2007"} -->
 
 **Sonderregelung für den 24. und 31. Dezember**
-§ 6. (1) Am 24. Dezember, sofern dieser auf einen Werktag fällt, dürfen die Verkaufsstellen von 5 Uhr bis 14 Uhr offen gehalten werden. Die Verkaufsstellen für Süßwaren und für Naturblumen dürfen bis 18 Uhr offen gehalten werden; Christbäume dürfen bis 20 Uhr verkauft werden.
-(2) Am 31. Dezember, sofern dieser auf einen Werktag fällt, dürfen die Verkaufsstellen von 5 Uhr bis 17 Uhr offen gehalten werden. Die Verkaufsstellen für Lebensmittel dürfen bis 18 Uhr offen gehalten werden. Die Verkaufsstellen für Süßwaren, für Naturblumen und für Silvesterartikel dürfen bis 20 Uhr offen gehalten werden.
+§ 6. (1) Am 24. Dezember, sofern dieser auf einen Werktag fällt, dürfen die Verkaufsstellen von 6 Uhr bis 14 Uhr offen gehalten werden. Die Verkaufsstellen für Süßwaren und für Naturblumen dürfen bis 18 Uhr offen gehalten werden; Christbäume dürfen bis 20 Uhr verkauft werden.
+(2) Am 31. Dezember, sofern dieser auf einen Werktag fällt, dürfen die Verkaufsstellen von 6 Uhr bis 17 Uhr offen gehalten werden. Die Verkaufsstellen für Lebensmittel dürfen bis 18 Uhr offen gehalten werden. Die Verkaufsstellen für Süßwaren, für Naturblumen und für Silvesterartikel dürfen bis 20 Uhr offen gehalten werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40042364","since":"2003-08-01"} -->
@@ -91,10 +101,10 @@ language_status: "official"
 § 10. Kunden, die am Ende der Ladenöffnungszeit im Laden oder bei der sonstigen Verkaufsstelle anwesend sind, dürfen ungeachtet der vorstehenden Bestimmungen noch bedient werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40042368","since":"2003-08-01"} -->
+<!-- {"label":"§ 11","id":"NOR40090396","since":"2008-01-01","amended_by":"BGBl. I Nr. 62/2007"} -->
 
 **Strafbestimmung**
-§ 11. Wer entgegen den Bestimmungen dieses Bundesgesetzes seine Verkaufsstelle nicht geschlossen hält, Waren verkauft, Bestellungen entgegennimmt oder die für seine Verkaufsstelle geltenden Ladenöffnungszeiten nicht kundmacht, ist nach den Bestimmungen der Gewerbeordnung 1994 zu bestrafen. Übertretungen von Verordnungen nach § 5 Abs. 3 sind nach den Bestimmungen des § 27 des Arbeitsruhegesetzes zu bestrafen.
+§ 11. Wer entgegen den Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen seine Verkaufsstelle nicht geschlossen hält, Waren verkauft, Bestellungen entgegennimmt oder die für seine Verkaufsstelle geltenden Ladenöffnungszeiten nicht kundmacht, ist nach den Bestimmungen der Gewerbeordnung 1994 zu bestrafen. Übertretungen von Verordnungen nach § 5 Abs. 3 sind nach den Bestimmungen des § 27 des Arbeitsruhegesetzes zu bestrafen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40090397","since":"2007-08-01","amended_by":"BGBl. I Nr. 62/2007"} -->
