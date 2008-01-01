@@ -7035,7 +7035,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 <!-- {"label":"§ 471d","id":"NOR40088204","since":"2008-01-01"} -->
 
 **Meldungen**
-§ 471d. Durch die Satzung des Trägers der Krankenversicherung kann aus Gründen der Verwaltungsvereinfachung bestimmt werden, daß die Frist für die An- und Abmeldung fallweise beschäftigter Personen hinsichtlich der innerhalb des Kalendermonates liegenden Beschäftigungstage spätestens mit dem Ersten des nächstfolgenden Kalendermonates beginnt.
+§ 471d. Durch die Satzung des Trägers der Krankenversicherung kann aus Gründen der Verwaltungsvereinfachung bestimmt werden, daß die Frist für die vollständige Anmeldung nach § 33 Abs. 1a Z 2 und für die Abmeldung fallweise beschäftigter Personen hinsichtlich der innerhalb des Kalendermonates liegenden Beschäftigungstage spätestens mit dem Ersten des nächstfolgenden Kalendermonates beginnt.
 
 ## § 471e
 <!-- {"label":"§ 471e","id":"NOR40022003","since":"2002-01-01"} -->
