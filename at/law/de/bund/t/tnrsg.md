@@ -132,6 +132,17 @@ versehen werden.
 (2) Die für Gesundheitsangelegenheiten zuständige Bundesministerin oder der für Gesundheitsangelegenheiten zuständige Bundesminister kann bei Bedarf auf Grund dieses Gesetzes weitere Kennzeichnungen von Tabakerzeugnissen durch Verordnung festsetzen.
 (3) Auf Packungen dürfen keine Begriffe, Namen, Marken und figurative oder sonstige Zeichen verwendet werden, die den Eindruck erwecken, dass ein bestimmtes Tabakerzeugnis weniger schädlich als andere sei.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40094366","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+
+**Private Einfuhr**
+§ 7a. Tabakerzeugnisse, die eine natürliche Person außerhalb des Bundesgebietes erwirbt und nur für private und nicht für gewerbliche Zwecke bestimmt sind, dürfen, sofern die auf diesen Tabakerzeugnissen aufgebrachten Warnhinweise den Bestimmungen dieses Bundesgesetzes nicht entsprechen, nur unter den nachstehenden Beschränkungen in das Inland verbracht und im Inland in Gewahrsame gehalten werden:
+- 1. Zigaretten im Ausmaß von höchstens 200 Stück,
+- 2. Zigarren im Ausmaß von höchstens 50 Stück,
+- 3. Zigarillos im Ausmaß von höchstens 100 Stück,
+- 4. Rauchtabak im Ausmaß von höchstens 250 Gramm oder
+- 5. eine anteilige Zusammenstellung dieser Waren bis zu höchstens 250 Gramm.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40044338","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
@@ -223,13 +234,15 @@ versehen werden.
 (3) Die Rauchverbotshinweise nach Abs. 1 oder die Rauchverbotssymbole nach Abs. 2 sind in ausreichender Zahl und Größe so anzubringen, dass sie überall im Raum oder der Einrichtung klar ersichtlich sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40059202","since":"2004-12-31","amended_by":"BGBl. I Nr. 167/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40094368","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 **Strafbestimmungen**
 § 14. (1) Wer
 - 1. Tabakerzeugnisse entgegen § 2 in Verkehr bringt,
+- 1a. entgegen § 7a Tabakerzeugnisse in das Inland verbringt oder im Inland in Gewahrsame hält,
 - 2. gegen die Meldepflicht gemäß § 8 verstößt oder
-- 3. entgegen § 11 Werbung oder Sponsoring betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
+- 3. entgegen § 11 Werbung oder Sponsoring betreibt,
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
 (2) Tabakerzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen, es sei denn, es ist gewährleistet, daß sie nicht unter Verletzung der Bestimmungen dieses Bundesgesetzes und seiner Verordnungen in Verkehr gebracht werden.
 (3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, daß der Hersteller oder Importeur von Tabakerzeugnissen die Vorschriften der §§ 3 bis 7 oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
 
