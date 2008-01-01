@@ -2088,17 +2088,17 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 §182. Betreibt der Schuldner kein Unternehmen, so ist Konkursgericht das zum Zeitpunkt der Antragstellung örtlich zuständige Bezirksgericht; in Wien das Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist (Schuldenregulierungsverfahren).
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40030208","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 183","id":"NOR40091652","since":"2008-01-01","amended_by":"BGBl. I Nr. 73/2007"} -->
 
 **Antrag des Schuldners**
-§183. (1) Wenn es an einem zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögen fehlt, ist der Konkursantrag aus diesem Grund nicht abzuweisen, wenn der Schuldner
+§ 183. (1) Wenn es an einem zur Deckung der Kosten des Insolvenzverfahrens voraussichtlich hinreichenden Vermögen fehlt, ist der Konkursantrag aus diesem Grund nicht abzuweisen, wenn der Schuldner
 - 1. ein genaues Vermögensverzeichnis vorlegt, das Vermögensverzeichnis eigenhändig unterschrieben hat und sich zugleich bereit erklärt, vor dem Konkursgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand vollständig sind und daß er von seinem Vermögen nichts verschwiegen hat,
 - 2. einen zulässigen Zahlungsplan vorlegt, dessen Annahme beantragt und bescheinigt, daß er den Zahlungsplan erfüllen wird, und
 - 3. bescheinigt, dass seine Einkünfte die Kosten des Verfahrens voraussichtlich decken werden.
-(2) Betreibt der Schuldner kein Unternehmen, so muß er auch bescheinigen, daß ein außergerichtlicher Ausgleich, insbesondere vor einer bevorrechteten Schuldnerberatungsstelle oder einem bevorrechteten Gläubigerschutzverband, gescheitert ist oder gescheitert wäre.
-(3) Die Bescheinigungen nach Abs.1 und 2 müssen in urkundlicher Form erfolgen.
+(2) Betreibt der Schuldner kein Unternehmen, so muss er auch bescheinigen, dass ein außergerichtlicher Ausgleich, insbesondere vor einer anerkannten Schuldenberatungsstelle oder einem bevorrechteten Gläubigerschutzverband, gescheitert ist oder gescheitert wäre.
+(3) Die Bescheinigungen nach Abs. 1 und 2 müssen in urkundlicher Form erfolgen.
 (4) Das Gericht kann dem Schuldner eine Frist zur Vorlage des Vermögensverzeichnisses und des Zahlungsplans bewilligen.
-(5) Solange die Voraussetzungen nach Abs.1 vorliegen, ist §166 nicht anzuwenden.
+(5) Solange die Voraussetzungen nach Abs. 1 vorliegen, ist § 166 nicht anzuwenden.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR40030209","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
@@ -2174,11 +2174,10 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (2) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt §87a Abs.1 Satz 1.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR12037273","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 192","id":"NOR40091655","since":"2008-01-01","amended_by":"BGBl. I Nr. 73/2007"} -->
 
-**Vertretung des Schuldners durch eine bevorrechtete**
-**Schuldnerberatungsstelle**
-§192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine bevorrechtete Schuldnerberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Konkurses und im Verfahren erster Instanz kann sich die bevorrechtete Schuldnerberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Läßt sich ein Schuldner zur Erhebung eines Rekurses durch eine bevorrechtete Schuldnerberatungsstelle vertreten, so muß das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
+**Vertretung des Schuldners durch eine anerkannte Schuldenberatungsstelle**
+§192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine anerkannte Schuldenberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Konkurses und im Verfahren erster Instanz kann sich die anerkannte Schuldenberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Lässt sich ein Schuldner zur Erhebung eines Rekurses durch eine anerkannte Schuldenberatungsstelle vertreten, so muss das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR12037274","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
