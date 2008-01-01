@@ -22,12 +22,12 @@ language_status: "official"
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe der Gemeinden” bezeichnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40002136","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 2","id":"LBG40008283","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
 
 **2. Abschnitt**
 **§ 2**
 **Bezüge und Sonderzahlungen**
-(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.267,30 Euro.
+(1) Der Ausgangsbetrag für die Bezüge der Organe ist der Ausgangsbetrag des monatlichen Bezugs eines Mitglieds des Nationalrats, wie er mit Wirksamkeit zum 1. Juli 2007 vom Präsidenten des Rechnungshofs im Amtsblatt zur Wiener Zeitung kundgemacht wurde.
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
@@ -57,25 +57,23 @@ Außer den Bezügen gebührt dem Organ der Gemeinde für jedes Kalenderviertelja
 (3) Das Organ der Gemeinde hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Der auszuzahlende Nettobetrag ist auf volle 10 Cent zu runden; dabei sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12006983","since":"1998-07-01"} -->
+<!-- {"label":"§ 6","id":"LBG40008284","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
 
-3. Abschnitt
-Höhe der Bezüge der Organe, die nach der
-Burgenländischen Gemeindeordnung,
-LGBl. Nr. 37/1965, vorgesehen sind
-Bezug des Bürgermeisters
-§ 6. Dem Bürgermeister gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrages gemäß § 2:
-in Gemeinden bis 500 Einwohner 10%
-in Gemeinden von 501 bis 750 Einwohner 13%
-in Gemeinden von 75 bis 1000 Einwohner 16%
-in Gemeinden von 1001 bis 1500 Einwohner 18%
-in Gemeinden von 1501 bis 2000 Einwohner 20%
-in Gemeinden von 2001 bis 2500 Einwohner 23%
-in Gemeinden von 2501 bis 3000 Einwohner 27%
-in Gemeinden von 3001 bis 4000 Einwohner 32%
-in Gemeinden von 4001 bis 5000 Einwohner 36%
-in Gemeinden von 5001 bis 7000 Einwohner 41%
-in Gemeinden über 7000 Einwohner 46%
+**3. Abschnitt**
+**Höhe der Bezüge der Organe, die nach der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, vorgesehen sind**
+**§ 6**
+**Bezug der Bürgermeisterin oder des Bürgermeisters**
+Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrags gemäß § 2:
+in Gemeinden bis 500 Einwohnerinnen oder Einwohner 20 %
+in Gemeinden von 501 bis 1000 Einwohnerinnen oder Einwohner 24 %
+in Gemeinden von 1001 bis 1500 Einwohnerinnen oder Einwohner 27 %
+in Gemeinden von 1501 bis 2000 Einwohnerinnen oder Einwohner 30 %
+in Gemeinden von 2001 bis 2500 Einwohnerinnen oder Einwohner 33 %
+in Gemeinden von 2501 bis 3000 Einwohnerinnen oder Einwohner 36 %
+in Gemeinden von 3001 bis 4000 Einwohnerinnen oder Einwohner 39 %
+in Gemeinden von 4001 bis 5000 Einwohnerinnen oder Einwohner 42 %
+in Gemeinden von 5001 bis 7000 Einwohnerinnen oder Einwohner 45 %
+in Gemeinden über 7000 Einwohnerinnen oder Einwohner 50 %
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12006984","since":"1998-07-01"} -->
@@ -99,27 +97,24 @@ Den übrigen Mitgliedern des Gemeindevorstandes und dem Kassenführer, der Mitgl
 Der Gemeinderat kann den mit anderen besonderen Aufgaben betrauten Mitgliedern des Gemeinderates einen Bezug bis jeweils zur Höhe von 10% des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang zu berücksichtigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12006987","since":"1998-07-01"} -->
+<!-- {"label":"§ 10","id":"LBG40008285","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
 
 **§ 10**
-**Bezug des Ortsvorstehers**
-Dem Ortsvorsteher gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrages gemäß § 2:
-in Ortsverwaltungsteilen
-bis 350 Einwohner 3 %
-in Ortsverwaltungsteilen
-von 351 bis 700 Einwohner 4 %
-in Ortsverwaltungsteilen
-von 701 bis 1000 Einwohner 5,5 %
-in Ortsverwaltungsteilen
-über 1000 Einwohner 7 %
+**Bezug der Ortsvorsteherin oder des Ortsvorstehers**
+Der Ortsvorsteherin oder dem Ortsvorsteher gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrags gemäß § 2:
+in Ortsverwaltungsteilen bis 350 Einwohnerinnen oder Einwohner 3,5 %
+in Ortsverwaltungsteilen von 351 bis 700 Einwohnerinnen oder Einwohner 4,5 %
+in Ortsverwaltungsteilen von 701 bis 1000 Einwohnerinnen oder Einwohner 6 %
+in Ortsverwaltungsteilen über 1000 Einwohnerinnen oder Einwohner 7,5 %
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12006988","since":"1998-07-01"} -->
+<!-- {"label":"§ 11","id":"LBG40008286","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
 
 **4. Abschnitt**
 **Höhe der Bezüge der Organe, die nach dem Eisenstädter Stadtrecht, LGBl. Nr. 38/1965, vorgesehen sind**
-**Bezug des Bürgermeisters**
-§ 11. Dem Bürgermeister gebührt ein Bezug in der Höhe von 78% des Ausgangsbetrages gemäß § 2.
+**§ 11**
+**Bezug der Bürgermeisterin oder des Bürgermeisters**
+Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe von 80 % des Ausgangsbetrags gemäß § 2.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12006989","since":"1998-07-01"} -->
@@ -157,12 +152,13 @@ Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitli
 Der Gemeinderat kann dem Stadtbezirksvorsteher einen Bezug bis zur Höhe von 20 % des Bezuges eines Bürgermeisters zuerkennen. Hierbei sind die Einwohnerzahl der Stadtbezirke, sonstige für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12006994","since":"1998-07-01"} -->
+<!-- {"label":"§ 17","id":"LBG40008287","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
 
 **5. Abschnitt**
 **Höhe der Bezüge der Organe, die nach dem Ruster Stadtrecht, LGBl. Nr. 39/1965, vorgesehen sind**
-**Bezug des Bürgermeisters**
-§ 17. Dem Bürgermeister gebührt ein Bezug in der Höhe von 31 % des Ausgangsbetrages gemäß § 2.
+**§ 17**
+**Bezug der Bürgermeisterin oder des Bürgermeisters**
+Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe von 33 % des Ausgangsbetrags gemäß § 2.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12006995","since":"1998-07-01"} -->
@@ -193,13 +189,13 @@ Der Gemeinderat kann den mit anderen besonderen Aufgaben betrauten Mitgliedern d
 Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitlichen Bezug bis jeweils zur Höhe von 2 % des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40002138","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 22","id":"LBG40008288","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
 
 **6. Abschnitt**
 **Gemeinsame Bestimmungen für die Organe der Gemeinden**
 **§ 22**
 **Sitzungsgeld**
-Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sofern sie nicht einen Bezug nach den §§ 6 bis 21 erhalten - für die Teilnahme an einer Sitzung ein Sitzungsgeld in der Höhe von 29,10 Euro.
+Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sofern sie nicht einen Bezug nach den §§ 6 bis 21 erhalten - für die Teilnahme an einer Sitzung ein Sitzungsgeld in der Höhe von 35 Euro.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG12007000","since":"1998-07-01"} -->
@@ -302,10 +298,12 @@ Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG12007009","since":"1998-07-01"} -->
+<!-- {"label":"§ 33","id":"LBG40008289","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
 
-Inkrafttreten
-§ 33. Dieses Gesetz tritt mit 1. Juli 1998 in Kraft.
+**§ 33**
+**Inkrafttreten**
+(1) Dieses Gesetz tritt mit 1. Juli 1998 in Kraft.
+(2) § 2 Abs. 1, §§ 6, 10, 11, 17 und 22 in der Fassung der Novelle LGBl. Nr. 17/2008 treten mit 1. Jänner 2008 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG12007010","since":"1998-07-01"} -->
