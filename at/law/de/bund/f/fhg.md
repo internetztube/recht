@@ -127,13 +127,13 @@ Doppeldiplom-Programme sind Studien, die auf Grund von Vereinbarungen zwischen e
 (5) Entscheidungen des Fachhochschulrates über Anträge auf Akkreditierung und auf Verlängerung der Akkreditierung, über den Widerruf der Akkreditierung von Fachhochschul-Studiengängen sowie über die Verleihung und den Widerruf der Bezeichnung “Fachhochschule” bedürfen der Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers. Die Genehmigung kann versagt werden, wenn die Entscheidung des Fachhochschulrates im Widerspruch zu nationalen bildungspolitischen Interessen steht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40029200","since":"2002-05-01","amended_by":"BGBl. I Nr. 58/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40100455","since":"2008-01-01"} -->
 
 **Zusammensetzung des Fachhochschulrates**
 § 7. (1) Der Fachhochschulrat besteht aus 16 Mitgliedern, wovon mindestens vier Frauen sein müssen. Die Mitglieder müssen Urteilsfähigkeit über pädagogisch-didaktische Angelegenheiten besitzen. Die Hälfte der Mitglieder muß wissenschaftlich durch eine Habilitation oder eine dieser gleichwertige Qualifikation ausgewiesen sein, die Hälfte der Mitglieder muß über den Nachweis einer mehrjährigen Tätigkeit in den für Fachhochschul-Studiengänge relevanten Berufsfeldern verfügen.
 (2) Die Mitglieder des Fachhochschulrates werden von der zuständigen Bundesministerin oder dem zuständigen Bundesminister ernannt, wobei vier Mitglieder auf Grund von Vorschlägen des Beirates für Wirtschafts- und Sozialfragen zu ernennen sind.
 (3) Die Funktionsperiode beträgt drei Jahre. Eine einmalige Weiterbestellung in unmittelbarer Folge für eine weitere Funktionsperiode ist zulässig.
-(4) (Verfassungsbestimmung) Die Mitglieder des Fachhochschulrates sind in Ausübung ihres Amtes (§ 6 Abs. 2) mit Ausnahme der sich aus § 11 ergebenden Verpflichtungen an keine Weisungen gebunden.
+(4) Die Mitglieder des Fachhochschulrates sind in Ausübung ihres Amtes (§ 6 Abs. 2) mit Ausnahme der sich aus § 11 ergebenden Verpflichtungen an keine Weisungen gebunden.
 (5) Die Mitglieder des Fachhochschulrates haben Anspruch auf Vergütung für ihre Tätigkeit, über deren Höhe die zuständige Bundesministerin oder der zuständige Bundesminister entscheidet, und auf den Ersatz der Reisegebühren.
 (6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat ein Mitglied des Fachhochschulrates vor Ablauf dessen Funktionsperiode auf Antrag oder nach Anhörung des Fachhochschulrates abzuberufen, wenn dieses seine Amtspflichten gröblich verletzt oder vernachlässigt hat, oder wenn es nicht mehr in der Lage ist, seine Amtspflichten zu erfüllen.
 
