@@ -92,21 +92,33 @@ language_status: "official"
 (5) Der Bundesminister für Justiz hat das Vorrecht mit Verordnung zu entziehen, wenn die Voraussetzungen wegfallen, unter denen es erteilt worden ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40030033","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40091645","since":"2008-01-01"} -->
 
-Bevorrechtung einer Schuldnerberatungsstelle
-§ 12. (1) Der Bundesminister für Justiz hat eine Schuldnerberatungsstelle auf Antrag mit Bescheid zu bevorrechten, wenn diese
+**Anerkennung einer Schuldenberatungsstelle**
+§12. (1) Eine Schuldenberatungsstelle ist auf Antrag mit Bescheid als anerkannte Schuldenberatungsstelle zu bevorrechten, wenn sie
 - 1. nicht auf Gewinn gerichtet ist,
 - 2. die Beratung unentgeltlich anbietet,
-- 3. verlässlich ist,
-- 4. im Geschäftsjahr durchschnittlich mindestens drei Schuldnerberater ganztägig beschäftigt,
+- 3. verlässlich ist, insbesondere finanziell abgesichert und auf Dauer ausgerichtet,
+- 4. eine ausreichende Anzahl an Schuldnern berät, um im Geschäftsjahr durchschnittlich mindestens drei Schuldenberater ganztägig zu beschäftigen,
 - 5. über eine an den Erfordernissen eines zeitgemäßen Qualitätsmanagements ausgerichtete Organisation verfügt und
-- 6. sich seit mindestens zwei Jahren auf dem Gebiet der Schuldnerberatung erfolgreich betätigt.
-Vor der Entscheidung ist eine Stellungnahme des Dachverbands der Schuldnerberatungsstellen einzuholen.
-(2) Das Vorrecht erlischt mit der Auflösung der Schuldnerberatungsstelle. Der Bundesminister für Justiz hat das Erlöschen mit Bescheid festzustellen.
-(3) Der Bundesminister für Justiz hat das Vorrecht mit Bescheid zu entziehen, wenn die Voraussetzungen wegfallen, unter denen es erteilt worden ist. Der Dachverband der Schuldnerberatungsstellen hat dem Bundesminister für Justiz über den Wegfall der Voraussetzungen nach Abs. 1 zu berichten.
-(4) Der Bundesminister für Justiz hat die Erteilung, die Entziehung oder das Erlöschen des Vorrechts unverzüglich im „Amtsblatt der Österreichischen Justizverwaltung” kundzumachen.
-(5) Die Erteilung, die Entziehung und das Erlöschen des Vorrechts werden mit dem Ablauf des Tages der Kundmachung wirksam.
+- 6. sich seit mindestens zwei Jahren für Schuldner kostenlos auf dem Gebiet der Schuldenberatung erfolgreich betätigt.
+Über die Bevorrechtung hat der Präsident jenes Oberlandesgerichts zu entscheiden, in dessen Sprengel die Schuldenberatungsstelle ihren Sitz hat. Vor der Entscheidung ist eine Stellungnahme der Dachorganisation der Schuldenberatungsstellen einzuholen. Gegen die Bevorrechtung steht auch der Dachorganisation ein Rechtsmittel zu.
+(2) Ist eine Schuldenberatungsstelle als anerkannte Schuldenberatungsstelle bevorrechtet, so hat sie
+- 1. im Rahmen der Überprüfung von Beschwerdefällen der Dachorganisation der Schuldenberatungsstellen mit Zustimmung des Schuldners Einsicht in die zu dem jeweiligen Fall geführten Unterlagen zu gewähren,
+- 2. die Eckdaten ihrer Tätigkeit laufend zu erheben, insbesondere die Anzahl der Erstkontakte und Erstberatungen, die Verteilung nach Geschlecht, die Verschuldungshöhe, die Arbeitssituation, die Anzahl und das Ergebnis außergerichtlicher Ausgleiche sowie beantragter Schuldenregulierungsverfahren, und die Erhebungsergebnisse der Dachorganisation der Schuldenberatungsstellen zur Verfügung zu stellen und
+- 3. das Schuldenberatungszeichen (§12a) zu führen.
+(3) Der Präsident des Oberlandesgerichts hat einer Schuldenberatungsstelle das Vorrecht mit Bescheid zu entziehen, wenn sie die Voraussetzungen des Abs.1 nicht mehr erfüllt oder eine Pflicht des Abs.2 verletzt. Die Dachorganisation der Schuldenberatungsstellen hat dem Präsidenten des Oberlandesgerichts unverzüglich über das Vorliegen von Entziehungsgründen zu berichten.
+(4) Das Vorrecht erlischt mit der Auflösung der Schuldenberatungsstelle. Der Präsident des Oberlandesgerichts hat das Erlöschen mit Bescheid festzustellen.
+(5) Der Präsident des Oberlandesgerichts hat die Erteilung, die Entziehung oder das Erlöschen des Vorrechts nach Eintritt der Rechtskraft unverzüglich dem Bundesministerium für Justiz zur Kundmachung in der Ediktsdatei mitzuteilen.
+(6) Die Erteilung, die Entziehung und das Erlöschen des Vorrechts werden mit dem Ablauf des Tages der Kundmachung wirksam.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40091646","since":"2008-01-01"} -->
+
+**Schuldenberatungszeichen**
+§12a. (1) Das Schuldenberatungszeichen besteht aus dem Wappen der Republik Österreich (Bundeswappen) und der Wortfolge „Staatlich anerkannte Schuldenberatung“; es ist in der Anlage A festgelegt.
+(2) Das Schuldenberatungszeichen darf nur von Schuldenberatungsstellen, die gemäß §12 Abs.1 als anerkannte Schuldenberatungsstellen bevorrechtet sind, und von der Dachorganisation der Schuldenberatungsstellen geführt werden. Die Dachorganisation hat bei Führung des Schuldenberatungszeichens einen Zusatz anzufügen, der auf ihre Funktion als Dachorganisation hinweist.
+(3) Wer ein Schuldenberatungszeichen führt, ohne dazu berechtigt zu sein (Abs.2), begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3000Euro zu bestrafen. Eine Verwaltungsübertretung liegt nicht vor, wenn die Tat den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12039543","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
