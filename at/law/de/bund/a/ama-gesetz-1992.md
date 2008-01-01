@@ -273,7 +273,7 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (2) Auf eingeführte Waren mit Ursprung im Ausland werden keine Beiträge erhoben, wenn vom Beitragsschuldner der Ursprung im Ausland nachgewiesen wird.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40089460","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 21d","id":"NOR40089461","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
 Beitragshöhe
 § 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 Z 1 bis 7 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
@@ -418,14 +418,14 @@ ______________
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsstrafbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieses Abschnitts anhängigen Strafverfahren zu verständigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40023003","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40089465","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2007"} -->
 
-3. Abschnitt
-Personal
+**3. Abschnitt**
+**Personal**
 § 22. (1) Der Vorstand ist berechtigt, im Rahmen des geltenden Personalplans Angestellte in der erforderlichen Anzahl durch Dienstvertrag einzustellen. Auf das Dienstverhältnis der Dienstnehmer ist das Angestelltengesetz, BGBl. Nr. 292/1921, und die für Dienstnehmer in der privaten Wirtschaft geltenden sonstigen Rechtsvorschriften anzuwenden. Der Vorstand ist berechtigt, Dienstverhältnisse nach den arbeitsrechtlichen Bestimmungen, insbesondere durch Kündigung, zu beenden.
 (2) Die Arbeitsverhältnisse der Dienstnehmer der AMA können einheitlich in einem Kollektivvertrag im Sinne des Arbeitsverfassungsgesetzes geregelt werden.
-(3) Dienstverträge von Dienstnehmern der AMA, welche ab 1. April 1995 abgeschlossen werden, haben sich möglichst weitgehend an den für vergleichbare Bundesbedienstete gemäß Gehaltsgesetz 1956, BGBl. Nr. 54, bzw. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, beide jeweils in der geltenden Fassung, geltenden Bestimmungen zu orientieren. Die näheren Bestimmungen hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen.
-(4) (Anm.: aufgehoben durch BGBl. Nr. 298/1995)
+(3) Wenn kein Kollektivvertrag gilt, hat der Verwaltungsrat der AMA Richtlinien für die Gestaltung der Arbeitsverhältnisse neu aufgenommener Arbeitnehmer zu erlassen.
+(4) Der Verwaltungsrat der AMA ist auf Arbeitgeberseite für die Regelung der Arbeitsverhältnisse der Dienstnehmer der AMA kollektivvertragsfähig.
 (5) Ist eine Pensionszusage Teil des Arbeitsvertrages, so kann durch Kollektivvertrag die Möglichkeit der Leistung von Dienstnehmerbeiträgen geregelt werden, wobei gleichzeitig mit dem Betriebspensionsgesetz, BGBl. Nr. 282/1990, übereinstimmende Rahmenbedingungen für die Dienstnehmerbeiträge festzulegen sind. Pensionszusagen, die bei Übernahme von Dienstnehmern des Milchwirtschaftsfonds, des Getreidewirtschaftsfonds und des Mühlenfonds bestehen, bleiben aufrecht.
 (6) Die Dienstnehmer der AMA sind über alle ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen zur Verschwiegenheit verpflichtet, soweit nicht auf Grund anderer gesetzlicher Bestimmungen über solche Tatsachen Auskunft zu erteilen ist. Diese Pflicht besteht auch nach Beendigung des Dienstverhältnisses.
 (7) Die AMA wird ermächtigt, sofern es die dienstlichen Erfordernisse erlauben, Dienstnehmer über deren Ersuchen Unternehmen für Zwecke der Beratung, insbesondere in technischen Angelegenheiten, gegen angemessene Entschädigung an die AMA für einen Zeitraum von höchstens 25 Arbeitstagen pro Jahr und Dienstnehmer zur Verfügung zu stellen.
@@ -662,7 +662,7 @@ zu bestrafen.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40089471","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 43","id":"NOR40094046","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
