@@ -106,7 +106,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung Bedacht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40079524","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 7","id":"NOR40096093","since":"2008-01-01","amended_by":"BGBl. I Nr. 26/2008"} -->
 
 Schulversuche
 § 7. (1) Soweit dem Bund die Vollziehung auf dem Gebiet des Schulwesens zukommt, kann der zuständige Bundesminister oder mit dessen Zustimmung der Landesschulrat (Kollegium) zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen abweichend von den Bestimmungen des II. Hauptstückes Schulversuche an öffentlichen Schulen durchführen. Hiezu zählen auch Schulversuche zur Entwicklung neuer Lehrplaninhalte sowie zur Verbesserung didaktischer und methodischer Arbeitsformen (insbesondere sozialer Arbeitsformen) an einzelnen Schularten.
@@ -1148,7 +1148,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40079544","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 131","id":"NOR40094027","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1189,7 +1189,7 @@ Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits v
 - 2. § 5 Abs. 2 und 3, § 6 Abs. 1 und 4a, § 8, § 8a Abs. 1, § 8d Abs. 1 und 2, § 35 Abs. 5, § 42 Abs. 2a, § 119 Abs. 8a und § 123 Abs. 5 hinsichtlich der Vorschulstufe, der 1. und 5. Schulstufe sowie des Polytechnischen Lehrganges mit 1. September 1994, hinsichtlich der 2. und 6. Schulstufe mit 1. September 1995, hinsichtlich der 3. und 7. Schulstufe mit 1. September 1996 und hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 3. § 9 Abs. 2 und § 10 Abs. 4 hinsichtlich der Vorschulstufe und der 1. Schulstufe mit 1. September 1993, hinsichtlich der 2. Schulstufe mit 1. September 1994, hinsichtlich der 3. Schulstufe mit 1. September 1995 und hinsichtlich der weiteren Schulstufen mit 1. September 1996,
 - 4. § 23, § 95 Abs. 3a, § 96 Abs. 1 und 1a, § 97, § 98 Abs. 1a, § 100, die §§ 102 bis 109, § 125 Abs. 1, § 126 Abs. 1 und § 131c mit 1. September 1993,
-- 5. (Verfassungsbestimmung) § 27a mit 1. September 1993,
+- 5. (Anm.: Durch Art. 2 § 2 Abs. 2 Z 7, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 - 6. § 60 Abs. 3 und § 62 Abs. 4 mit 1. Jänner 1996,
 - 7. die Grundsatzbestimmungen des § 8a Abs. 3, § 8d Abs. 3, § 11 Abs. 5, § 13 Abs. 2a, § 18 Abs. 4, § 20 Abs. 3, § 24 Abs. 3, § 25 Abs. 1, § 30 Abs. 4 und § 32 Abs. 3 gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; die Ausführungsbestimmungen sind entsprechend der Z 2 in Kraft zu setzen,
 - 8. die Grundsatzbestimmungen des § 11 Abs. 4, § 13 Abs. 1 und des § 14 Abs. 1 gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; die Ausführungsbestimmungen sind entsprechend der Z 1 (Anm.: richtig: Z 3) in Kraft zu setzen.
@@ -1202,7 +1202,7 @@ Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits v
 - 1. § 6 Abs. 1 und 3, § 7 Abs. 1 und 4, § 8a Abs. 1 und 2, § 8c Abs. 4 und 7, § 8d Abs. 2, § 41 Abs. 2, § 59 Abs. 1 Z 2 lit. b, § 63 Abs. 3, § 83 Abs. 2, § 84 Abs. 1, § 102, § 113 Abs. 5 und 6, § 114 Abs. 2 und 3, § 117 Abs. 6, § 122 Abs. 1 und 2, § 124 Abs. 7, § 131d Abs. 4 sowie § 133 Abs. 1 und 2 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
 - 2. der Entfall des § 129 Abs. 1 bis 3 und 7 mit 1. September 1996,
 - 3. § 55 Abs. 1, § 58 Abs. 3a, der Entfall des § 62 Abs. 4, § 63 Abs. 2, § 68, § 69 samt Überschrift, § 73 Abs. 1 lit. b, § 75 Abs. 1 lit. b, § 97 Abs. 2, § 98 samt Überschrift, § 105 Abs. 3 sowie § 106 samt Überschrift mit 1. April 1997,
-- 4. (Verfassungsbestimmung) § 27a Abs. 2 und 3 mit 1. September 1997 schulstufenweise aufsteigend,
+- 4. (Anm.: Durch Art. 2 § 2 Abs. 2 Z 7, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 - 5. § 3 Abs. 4 Z 3 und Abs. 6 Z 1, § 10 Abs. 3, § 16 Abs. 1, § 22, § 23 Abs. 1 und 2, die Überschrift des 4. Unterabschnittes des II. Hauptstückes Teil A Abschnitt I, § 28 samt Überschrift, § 29 samt Überschrift, lit. b des Unterabschnittes 4 des II. Hauptstückes Teil A Abschnitt I, § 55a samt Überschrift, § 58 Abs. 4, der Entfall des § 59 Abs. 5, § 60 Abs. 2, § 62 Abs. 3, § 63 Abs. 4, § 68a samt Überschrift, § 72 Abs. 5, § 74 Abs. 2, § 76 Abs. 2, § 77 Abs. 1 lit. b, § 118, § 119 Abs. 1 und 4, § 120 Abs. 3 und 5, § 123 Abs. 1 sowie § 131a Abs. 1 und 6 mit 1. September 1997,
 - 6. § 9 Abs. 3, § 15 Abs. 3, § 16 Abs. 5, § 17 Abs. 1, § 34 Abs. 1 und 2, § 35 Abs. 4a, § 39 Abs. 3, § 40 Abs. 1 und 2, § 42 Abs. 1 sowie § 43 Abs. 1a mit 1. September 1997 schulstufenweise aufsteigend,
 - 7. die Grundsatzbestimmungen des § 14 Abs. 1, § 18 Abs. 3 und 3a, § 20 Abs. 1, § 21, § 24 Abs. 1, § 25 Abs. 1 lit. b und Abs. 3, 4 und 6, die Überschrift des § 30, § 30 Abs. 1, 2, 3 und 4, § 31, § 32 Abs. 1 und 2, § 33 sowie betreffend den Entfall des § 129 Abs. 4 bis 6 gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; die Ausführungsbestimmungen zu § 14 Abs. 1, § 24 Abs. 1, § 25 Abs. 1 lit. b, Abs. 3 und 4, zur Überschrift des § 30, zu § 30 Abs. 1, 2, 3 und 4, § 31, § 32 Abs. 1 und 2 sowie § 33 sind mit 1. September 1997 in Kraft, jene zu § 18 Abs. 3 und 3a, § 20 Abs. 1, § 21 sowie § 25 Abs. 6 sind mit 1. September 1997 schulstufenweise aufsteigend in Kraft, jene auf Grund des § 129 Abs. 4 bis 6 sind mit Ablauf des 31. August 1996 außer Kraft zu setzen.
