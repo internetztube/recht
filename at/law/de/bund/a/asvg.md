@@ -928,9 +928,9 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 **ABSCHNITT IV.**
 **Meldungen und Auskunftspflicht.**
 **An- und Abmeldung der Pflichtversicherten.**
-§ 33. (1) Die Dienstgeber haben jede von ihnen beschäftigte, nach diesem Bundesgesetz in der Krankenversicherung pflichtversicherte Person (Vollversicherte und Teilversicherte) spätestens bei Arbeitsantritt beim zuständigen Krankenversicherungsträger anzumelden und binnen sieben Tagen nach dem Ende der Pflichtversicherung abzumelden. Die An- sowie die Abmeldung durch den Dienstgeber wirkt auch für den Bereich der Unfall- und Pensionsversicherung, soweit die beschäftigte Person in diesen Versicherungen pflichtversichert ist.
+§ 33. (1) Die Dienstgeber haben jede von ihnen beschäftigte, nach diesem Bundesgesetz in der Krankenversicherung pflichtversicherte Person (Vollversicherte und Teilversicherte) vor Arbeitsantritt beim zuständigen Krankenversicherungsträger anzumelden und binnen sieben Tagen nach dem Ende der Pflichtversicherung abzumelden. Die An(Ab)meldung durch den Dienstgeber wirkt auch für den Bereich der Unfall- und Pensionsversicherung, soweit die beschäftigte Person in diesen Versicherungen pflichtversichert ist.
 (1a) Der Dienstgeber kann die Anmeldeverpflichtung so erfüllen, dass er in zwei Schritten meldet, und zwar
-- 1. spätestens bei Arbeitsantritt die Dienstgeberkontonummer, die Namen und Versicherungsnummern bzw. die Geburtsdaten der beschäftigten Personen sowie Ort und Tag der Beschäftigungsaufnahme (Mindestangaben-Anmeldung) und
+- 1. vor Arbeitsantritt die Dienstgeberkontonummer, die Namen und Versicherungsnummern bzw. die Geburtsdaten der beschäftigten Personen sowie Ort und Tag der Beschäftigungsaufnahme (Mindestangaben-Anmeldung) und
 - 2. die noch fehlenden Angaben innerhalb von sieben Tagen ab Beginn der Pflichtversicherung (vollständige Anmeldung).
 (2) Abs. 1 gilt für die nur in der Unfall- und Pensionsversicherung sowie für die nur in der Unfallversicherung nach § 7 Z 3 lit. a Pflichtversicherten mit der Maßgabe, daß die Meldungen beim Träger der Krankenversicherung, der beim Bestehen einer Krankenversicherung nach diesem Bundesgesetz für sie sachlich und örtlich zuständig wäre, zu erstatten sind.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 139/1997)
@@ -1044,15 +1044,15 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 
 **Form der Meldungen**
 § 41. (1) Die Meldungen nach § 33 Abs. 1 und 2 sowie nach § 34 Abs. 1 sind mittels elektronischer Datenfernübertragung in den vom Hauptverband festgelegten einheitlichen Datensätzen (§ 31 Abs. 4 Z 6) zu erstatten.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 152/2004)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 152/2004 und BGBl. I Nr. 31/2004)
 (3) Das Einlangen der Meldungen ist mittels elektronischer Datenfernübertragung zu bestätigen.
 (4) Meldungen dürfen nur dann außerhalb elektronischer Datenfernübertragung ordnungsgemäß erstattet werden, soweit dies in Richtlinien des Hauptverbandes (§ 31 Abs. 5 Z 29) vorgesehen ist. Diese Richtlinien haben
 - 1. andere Meldungsarten insbesondere dann zuzulassen,
   - a) wenn eine Meldung mittels Datenfernübertragung für Betriebe unzumutbar ist;
   - b) wenn die Meldung nachweisbar durch unverschuldeten Ausfall eines wesentlichen Teiles der Datenfernübertragungseinrichtung technisch ausgeschlossen war;
 - 2. eine Reihenfolge anderer Meldungsarten festzulegen, wobei nachrangige Meldungsarten nur dann zuzulassen sind, wenn vorrangige für den Dienstgeber wirtschaftlich unzumutbar sind;
-- 3. für die Mindestangaben-Anmeldung nach § 33 Abs. 1a Z 1 auch die telefonische Meldung vorzusehen.
-(5) Zwei Abschriften der bestätigten vollständigen An(Ab)meldung sind dem Dienstgeber zurückzusenden. Eine Abschrift ist vom Dienstgeber unverzüglich an den Dienstnehmer weiterzugeben.
+- 3. für die Mindestangaben-Anmeldung nach § 33 Abs. 1a Z 1 auch die telefonische Meldung und die Meldung mit Telefax vorzusehen.
+(5) Zwei Abschriften der bestätigten, vollständigen An(Ab)meldung sind dem Dienstgeber zu übermitteln. Eine Abschrift ist vom Dienstgeber unverzüglich an den Dienstnehmer weiterzugeben.
 (6) Die Meldung nach § 35 Abs. 4 lit. c wird bei Personen, die dem Dienstleistungsscheckgesetz unterliegen, durch die Übermittlung des Dienstleistungsschecks sowie eines allfälligen Beiblattes im Sinne des § 3 Abs. 3 DLSG erfüllt.
 
 ## § 41a
@@ -2291,8 +2291,24 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 
 **ABSCHNITT VIII.**
 **Strafbestimmungen.**
-**Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
-§ 111. Dienstgeber und sonstige nach § 36 meldepflichtige Personen (Stellen), im Falle einer Bevollmächtigung nach § 35 Abs. 3 oder § 36 Abs. 2 die Bevollmächtigten, die der ihnen aufgrund dieses Bundesgesetzes obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen bzw. zur Übermittlung von Meldungsabschriften an den Dienstnehmer nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht verweigern, den gehörig ausgewiesenen Bediensteten der Versicherungsträger während der Betriebszeit keine Einsicht in alle Geschäftsbücher und Belege sowie sonstigen Aufzeichnungen, die für das Versicherungsverhältnis von Bedeutung sind, gewähren oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geldstrafe von 730 € bis 2 180 €, im Wiederholungsfall mit Geldstrafe von 2 180 € bis 3 630 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
+**Verstöße gegen melderechtliche Vorschriften**
+§ 111. (1) Ordnungswidrig handelt, wer als Dienstgeber oder sonstige nach § 36 meldepflichtige Person (Stelle) oder als bevollmächtigte Person nach § 35 Abs. 3 entgegen den Vorschriften dieses Bundesgesetzes
+- 1. Meldungen oder Anzeigen nicht oder falsch oder nicht rechtzeitig erstattet oder
+- 2. Meldungsabschriften nicht oder nicht rechtzeitig weitergibt oder
+- 3. Auskünfte nicht oder falsch erteilt oder
+- 4. gehörig ausgewiesene Bedienstete der Versicherungsträger während der Betriebszeiten nicht in Geschäftsbücher, Belege und sonstige Aufzeichnungen, die für das Versicherungsverhältnis bedeutsam sind, einsehen lässt.
+(2) Die Ordnungswidrigkeit nach Abs. 1 ist von der Bezirksverwaltungsbehörde als Verwaltungsübertretung zu bestrafen, und zwar
+- – mit Geldstrafe von 730 € bis zu 2 180 €, im Wiederholungsfall von 2 180 € bis zu 5 000 €,
+- – bei Uneinbringlichkeit der Geldstrafe mit Freiheitsstrafe bis zu zwei Wochen,
+sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist. Unbeschadet der §§ 20 und 21 des Verwaltungsstrafgesetzes 1991 kann die Bezirksverwaltungsbehörde bei erstmaligem ordnungswidrigen Handeln nach Abs. 1 die Geldstrafe bis auf 365 € herabsetzen, wenn das Verschulden geringfügig und die Folgen unbedeutend sind.
+(3) Die Verjährungsfrist bei Verwaltungsübertretungen nach Abs. 2 beträgt ein Jahr.
+(4) Die Versicherungsträger und die Abgabenbehörden des Bundes, deren Prüforgane Personen betreten haben, sind verpflichtet, alle ihnen auf Grund der Betretung zur Kenntnis gelangenden Ordnungswidrigkeiten nach Abs. 1 bei der Bezirksverwaltungsbehörde anzuzeigen.
+
+## § 111a
+<!-- {"label":"§ 111a","id":"NOR40088158","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+
+**Parteistellung im Verwaltungsstrafverfahren**
+§ 111a. Die Abgabenbehörden des Bundes, deren Prüforgane Personen betreten haben, die entgegen § 33 Abs. 1 nicht vor Arbeitsantritt zur Sozialversicherung angemeldet wurden, haben in den Verwaltungsstrafverfahren nach § 111 Parteistellung und sind berechtigt, gegen Entscheidungen Rechtsmittel und Beschwerde an den Verwaltungsgerichtshof zu erheben. Verzichten sie auf die Parteistellung, so tritt der Versicherungsträger in diese Parteistellung ein. Der Verzicht ist gegenüber der Bezirksverwaltungsbehörde ausdrücklich zu erklären; diese hat den Versicherungsträger davon unverzüglich in Kenntnis zu setzen. Der Verzicht bewirkt die Unterbrechung aller in Betracht kommenden Verfahrensfristen.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12093590","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -2305,15 +2321,17 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 <!-- {"label":"§ 113","id":"NOR40088159","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Beitragszuschläge.**
-§ 113. (1) Beitragszuschläge können den in § 111 genannten Personen (Stellen) in folgenden Fällen vorgeschrieben werden:
-- 1. Wenn die vollständige Anmeldung zur Pflichtversicherung nach § 33 Abs. 1a Z 2 nicht erstattet worden ist oder wenn das Entgelt nicht gemeldet worden ist, kann ein Beitragszuschlag bis zum Doppelten jener Beiträge, die auf die Zeit ab Beginn der Pflichtversicherung bis zur Feststellung des Fehlens der Anmeldung bzw. bis zur Feststellung des Entgeltes durch den Versicherungsträger entfallen, vorgeschrieben werden.
-- 2. Wenn die vollständige Anmeldung zur Pflichtversicherung nach § 33 Abs. 1a Z 2 verspätet erstattet worden ist oder wenn das Entgelt verspätet gemeldet worden ist, kann ein Beitragszuschlag bis zum Doppelten jener Beiträge, die auf die Zeit ab Beginn der Pflichtversicherung bis zum Eintreffen der verspäteten Anmeldung bzw. bis zum Eintreffen der verspäteten Meldung des Entgeltes beim Versicherungsträger entfallen, vorgeschrieben werden.
-- 3. Wenn ein zu niedriges Entgelt gemeldet worden ist, kann ein Beitragszuschlag bis zum Doppelten der Differenz zwischen den Beiträgen, die sich aus dem zu niedrig gemeldeten Entgelt ergeben, und den zu entrichtenden Beiträgen vorgeschrieben werden.
-Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbesondere die wirtschaftlichen Verhältnisse des Beitragsschuldners und die Art des Meldeverstoßes zu berücksichtigen. Der Beitragszuschlag darf jedoch die Höhe der Verzugszinsen nicht unterschreiten, die ohne seine Vorschreibung aufgrund des § 59 Abs. 1 für die nachzuzahlenden Beiträge zu entrichten gewesen wären.
-(2) Werden gesetzlich oder satzungsmäßig festgesetzte oder vereinbarte Fristen für die Vorlage von Versicherungs- oder Abrechnungsunterlagen nicht eingehalten, so kann ein Beitragszuschlag bis zum Zehnfachen der Höchstbeitragsgrundlage (§ 45 Abs. 1) vorgeschrieben werden.
-(3) Der Beitragszuschlag wird vom Versicherungsträger, an den die Meldung zu erstatten ist oder dem die Unterlagen vorzulegen sind, vorgeschrieben; er berührt die Verpflichtung zur Bezahlung der fälligen Beiträge nicht.
-(4) Die gemäß Abs. 1 vorgeschriebenen Beitragszuschläge sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen. Die gemäß Abs. 2 vorgeschriebenen Beitragszuschläge fließen dem einhebenden Versicherungsträger zu.
-(5) § 83 und § 112 Abs. 3 gelten entsprechend.
+§ 113. (1) Den in § 111 Abs. 1 genannten Personen (Stellen) können Beitragszuschläge vorgeschrieben werden, wenn
+- 1. die Anmeldung zur Pflichtversicherung nicht vor Arbeitsantritt erstattet wurde oder
+- 2. die vollständige Anmeldung zur Pflichtversicherung nach § 33 Abs. 1a Z 2 nicht oder verspätet erstattet wurde oder
+- 3. das Entgelt nicht oder verspätet gemeldet wurde oder
+- 4. ein zu niedriges Entgelt gemeldet wurde.
+(2) Im Fall des Abs. 1 Z 1 setzt sich der Beitragszuschlag nach einer unmittelbaren Betretung im Sinne des § 111a aus zwei Teilbeträgen zusammen, mit denen die Kosten für die gesonderte Bearbeitung und für den Prüfeinsatz pauschal abgegolten werden. Der Teilbetrag für die gesonderte Bearbeitung beläuft sich auf 500 € je nicht vor Arbeitsantritt angemeldeter Person; der Teilbetrag für den Prüfeinsatz beläuft sich auf 800 €. Bei erstmaliger verspäteter Anmeldung mit unbedeutenden Folgen kann der Teilbetrag für die gesonderte Bearbeitung entfallen und der Teilbetrag für den Prüfeinsatz bis auf 400 € herabgesetzt werden. In besonders berücksichtigungswürdigen Fällen kann auch der Teilbetrag für den Prüfeinsatz entfallen.
+(3) In den Fällen des Abs. 1 Z 2 und 3 darf der Beitragszuschlag das Doppelte jener Beiträge nicht überschreiten, die auf die Zeit ab Beginn der Pflichtversicherung bis zur Feststellung des Fehlens der vollständigen Anmeldung oder bis zum Einlangen der verspäteten vollständigen Anmeldung beim Versicherungsträger bzw. bis zur Feststellung des Entgeltes oder bis zum Einlangen der verspäteten Meldung des Entgeltes beim Versicherungsträger entfallen; im Fall des Abs. 1 Z 4 darf der Beitragszuschlag nicht höher sein als das Doppelte des Unterschiedsbetrages zwischen den sich aus dem zu niedrig gemeldeten Entgelt ergebenden und den zu entrichtenden Beiträgen. Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger die wirtschaftlichen Verhältnisse der die Beiträge schuldenden Person und die Art des Meldeverstoßes zu berücksichtigen; der Beitragszuschlag darf jedoch die Höhe der Verzugszinsen nicht unterschreiten, die ohne seine Vorschreibung auf Grund des § 59 Abs. 1 für die nachzuzahlenden Beiträge zu entrichten gewesen wären.
+(4) Werden gesetzlich oder satzungsmäßig festgesetzte oder vereinbarte Fristen für die Vorlage von Versicherungs- oder Abrechnungsunterlagen nicht eingehalten, so kann ein Beitragszuschlag bis zum Zehnfachen der Höchstbeitragsgrundlage (§ 45 Abs. 1) vorgeschrieben werden.
+(5) Der Beitragszuschlag wird vom Versicherungsträger, an den die Meldung zu erstatten ist oder dem die Unterlagen vorzulegen sind, vorgeschrieben; er berührt die Verpflichtung zur Bezahlung der fälligen Beiträge nicht.
+(6) Die nach den Abs. 2 und 3 vorgeschriebenen Beitragszuschläge sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen. Die nach Abs. 4 vorgeschriebenen Beitragszuschläge fließen dem einhebenden Versicherungsträger zu.
+(7) § 83 und § 112 Abs. 3 gelten entsprechend.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR40023569","since":"2002-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -5529,7 +5547,7 @@ verwendbar sind. Diese Liste samt einer Begründung für die Anführung der Arzn
 <!-- {"label":"§ 351d","id":"NOR40088196","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Entscheidung des Hauptverbandes**
-§ 351d. (1) Der Hauptverband hat über den Antrag (einschließlich des Preises) auf Aufnahme in den gelben oder grünen Bereich des Erstattungskodex, unbeschadet der für den roten Bereich geltenden Befristung, innerhalb von 90 Tagen ab dem Vorliegen einer Empfehlung der Heilmittel-Evaluierungs-Kommission nach deren Einlangen zu entscheiden.
+§ 351d. (1) Der Hauptverband hat über den Antrag auf Aufnahme in den gelben oder grünen Bereich des Erstattungskodex innerhalb von 90 Tagen (wird auch über den Preis entschieden, innerhalb von 180 Tagen) ab Antragstellung auf Grundlage der Empfehlung der Heilmittel-Evaluierungs-Kommission zu entscheiden. Der Fristenlauf wird gehemmt, wenn die vom vertriebsberechtigten Unternehmen vorzulegenden Unterlagen (zB Studien, Gutachten usw.) nicht, nicht vollständig oder nicht in der aktuellen Fassung vorgelegt werden.
 (2) Der Hauptverband hat seine Entscheidung nur dann zu begründen, wenn dem Antrag nicht stattgegeben wird. Der Antragsteller ist über die Möglichkeit der Beschwerde an die Unabhängige Heilmittelkommission sowie über die Rechtsmittelfristen nach § 351i Abs. 3 zu belehren.
 (3) Ist ein Verfahren abgeschlossen, so ist der Hauptverband zur Entscheidung über einen neuerlichen Antrag hinsichtlich ein und der selben Arzneispezialität erst dann verpflichtet, wenn das vertriebsberechtigte Unternehmen dem Hauptverband das Vorliegen wesentlicher neuer Erkenntnisse nachweist.
 
@@ -5589,13 +5607,13 @@ Die Beisitzer(innen) sowie jeweils ein(e) Stellvertreter(in) werden von der Bund
 **Aufgaben der Unabhängigen Heilmittelkommission**
 § 351i. (1) Die Unabhängige Heilmittelkommission entscheidet
 - 1. über Beschwerden des Antragstellers,
-  - a) dessen Antrag auf Aufnahme einer Arzneispezialität in den Erstattungskodex (teilweise) abgelehnt wurde oder
+  - a) dessen Antrag auf Aufnahme einer Arzneispezialität in den Erstattungskodex oder auf Aufnahme in den gelben oder grünen Bereich des Erstattungskodex (teilweise) abgelehnt wurde oder
   - b) über dessen Antrag nicht fristgerecht (§ 351d Abs. 1) entschieden wurde;
 - 2. über Beschwerden des vertriebsberechtigten Unternehmens, dessen Arzneispezialität aus dem Erstattungskodex gestrichen werden soll.
 (2) Die Unabhängige Heilmittelkommission entscheidet auch über Beschwerden des vertriebsberechtigten Unternehmens gegen Entscheidungen des Hauptverbandes, mit denen Forderungen nach einer Änderung der Verschreibbarkeit oder nach einer Preiserhöhung von Arzneispezialitäten abgelehnt wurden, oder wenn über diese Forderungen nicht fristgerecht (§ 351d Abs. 1) entschieden wurde.
 (3) Beschwerden nach den Abs. 1 und 2 sind binnen 30 Tagen nach Zustellung der Entscheidung des Hauptverbandes bei der Unabhängigen Heilmittelkommission einzubringen. Gleichzeitig sind die Beschwerden dem Hauptverband zur Kenntnis zu bringen. Die Beschwerden haben aufschiebende Wirkung; Beschwerden gegen die Streichung einer Arzneispezialität nach § 351c Abs. 10 Z 1 aus dem grünen Bereich des Erstattungskodex haben aufschiebende Wirkung im Ausmaß von 90 Tagen ab Einbringung der Beschwerde. Sie können sich nur auf Sachverhalte und Umstände beziehen, die zum Zeitpunkt der Entscheidung des Hauptverbandes vom vertriebsberechtigten Unternehmen sowie vom Hauptverband bereits eingebracht worden sind. Die Unabhängige Heilmittelkommission darf sich bei ihrer Entscheidungsfindung nicht auf Sachverhalte und Umstände stützen, die nach der Entscheidung des Hauptverbandes vom vertriebsberechtigten Unternehmen sowie vom Hauptverband eingebracht werden. Allfällige Fragen patentrechtlicher Art sind nicht Gegenstand des Verfahrens vor der Unabhängigen Heilmittelkommission.
 (4) Die Unabhängige Heilmittelkommission hat die Entscheidung des Hauptverbandes,
-- 1. mit der der Antrag auf Aufnahme in den Erstattungskodex abgelehnt wurde oder
+- 1. mit der der Antrag auf Aufnahme in den Erstattungskodex oder auf Aufnahme in den gelben oder grünen Bereich des Erstattungskodex abgelehnt wurde oder
 - 2. mit der eine Arzneispezialität aus dem Erstattungskodex gestrichen werden soll oder
 - 3. mit der die Verschreibbarkeit einer Arzneispezialität geändert werden soll,
 aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder nicht nachvollziehbar ausgeübt hat; dabei sind alle in der Beschwerde vorgebrachten Argumente zu würdigen. Der Hauptverband hat sodann innerhalb von 120 Tagen nach Zustellung der Aufhebungsentscheidung neu zu entscheiden, widrigenfalls der Antrag als angenommen gilt oder die Arzneispezialität wieder in den Erstattungskodex aufzunehmen ist oder die Einschränkung der Verschreibbarkeit aufzuheben ist. Für die Zeit der Einholung eines Gutachtens eines/einer unabhängigen Experten/Expertin auf Betreiben des antragstellenden vertriebsberechtigten Unternehmens nach Maßgabe der Verordnung nach § 351g wird der Lauf der Frist von 120 Tagen gehemmt. Wird jedoch eine Feststellung des Hauptverbandes zur Erstattungsfähigkeit einer Arzneispezialität nach § 351c Abs. 1 aufgehoben, beginnen mit dem Tag der Zustellung der Aufhebungsentscheidung an den Hauptverband die Fristen nach den §§ 351c Abs. 1 zweiter Satz und 351c Abs. 7 Z 1 neu zu laufen. Der Hauptverband ist bei seiner neuerlichen Entscheidung an die in der Aufhebungsentscheidung geäußerte Auffassung der Unabhängigen Heilmittelkommission gebunden.
@@ -9393,7 +9411,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 <!-- {"label":"§ 622","id":"NOR40088211","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Schlussbestimmungen zu Art. II des Bundesgesetzes BGBl. I Nr. 152/2004**
-§ 622. (1) Die §§ 33 Abs. 1 und 1a sowie 41 Abs. 4 Z 2 und 3 sowie Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2004 und die Aufhebung des § 41 Abs. 2 treten, sofern die Burgenländische Gebietskrankenkasse für die versicherte Person nach § 30 zuständig ist und der (die) meldepflichtige Dienstgeber(in) seinen (ihren) Betriebssitz im Burgenland hat, mit 1. Jänner 2006, sonst zu dem Zeitpunkt in Kraft, in dem die Bundesministerin für soziale Sicherheit, Generationen und Konsumentenschutz – nach Evaluierung der Auswirkungen dieser Anmeldeverpflichtung – durch Verordnung feststellt, dass die zur Verfügung stehenden technischen Mittel für eine allgemeine Anmeldeverpflichtung geeignet sind. Die Evaluierung hat bis längstens 31. Dezember 2006 zu erfolgen; die Verordnung kann frühestens mit 1. Jänner 2007 erlassen werden. Bis zur Erlassung dieser Verordnung hat der Hauptverband der Bundesministerin für soziale Sicherheit, Generationen und Konsumentenschutz monatlich ab Februar 2006 einen Bericht über die Umsetzung der neuen Meldebestimmungen zu erstatten.
+§ 622. (1) Die §§ 33 Abs. 1 und 1a sowie 41 Abs. 4 Z 2 und 3 sowie Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2004 und die Aufhebung des § 41 Abs. 2 treten, sofern die Burgenländische Gebietskrankenkasse für die versicherte Person nach § 30 zuständig ist und der (die) meldepflichtige Dienstgeber(in) seinen (ihren) Betriebssitz im Burgenland hat, mit 1. Jänner 2006 in Kraft.
 (2) § 114 tritt mit Ablauf des 28. Februar 2005 außer Kraft.
 
 ## § 623
