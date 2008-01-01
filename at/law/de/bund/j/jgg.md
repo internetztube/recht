@@ -24,7 +24,7 @@ language_status: "official"
 - 4. Jugendstrafsache: ein Strafverfahren wegen einer Jugendstraftat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40093103","since":"2007-12-05","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40177396","since":"2008-01-01"} -->
 
 **ZWEITER ABSCHNITT**
 **Familien- und jugendwohlfahrtsrechtliche Verfügungen**
@@ -32,33 +32,19 @@ language_status: "official"
 § 2. (1) (Anm.: aufgehoben durch BGBl. I Nr. 93/2007)
 (2) Ob Verfügungen nach Abs. 1 zu treffen sind, entscheidet das Vormundschafts- oder Pflegschaftsgericht, während eines gegen einen Jugendlichen anhängigen Strafverfahrens jedoch das Strafgericht.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR12034428","since":"1989-01-01"} -->
-
-**Verfahren**
-§ 3. Entscheidet das Strafgericht über Verfügungen nach § 2 Abs. 1, so sind die verfahrensrechtlichen Bestimmungen dieses Bundesgesetzes und die Strafprozeßordnung 1975 mit folgenden Abweichungen und Ergänzungen anzuwenden:
-- 1. Dringend gebotene Verfügungen können sogleich getroffen werden. Jedenfalls anläßlich der das Verfahren erledigenden Entscheidung hat das Gericht durch Beschluß auszusprechen, ob die getroffene Maßnahme aufrecht bleibt, geändert oder durch andere Maßnahmen ersetzt wird.
-- 2. Verfügungen sind mit Beschluß zu treffen. Im Vorverfahren hat der Untersuchungsrichter, in der Hauptverhandlung das erkennende Gericht, sonst der Vorsitzende zu entscheiden.
-- 3. Vor der Verfügung hat das Gericht den Jugendwohlfahrtsträger zu hören. Ferner sind der Jugendliche, die Erziehungsberechtigten, die Pflegeeltern, ein allenfalls bestellter Bewährungshelfer und, wenn eine besondere Einrichtung für Jugendgerichtshilfe (§ 47) besteht, auch diese zu hören, es sei denn, daß durch den damit verbundenen Aufschub der Verfügung das Wohl des Jugendlichen gefährdet wäre.
-- 4. Beschlüsse nach Z 2 sind auch dem Jugendwohlfahrtsträger sowie allen Personen zuzustellen, deren Rechte und Pflichten von der Entscheidung unmittelbar betroffen sind.
-- 5. Gegen Beschlüsse nach Z 2 steht das Rechtsmittel der Beschwerde an den übergeordneten Gerichtshof zu, das binnen vierzehn Tagen nach Zustellung des Beschlusses einzubringen ist. Die Beschwerde steht der Staatsanwaltschaft, dem Jugendwohlfahrtsträger, dem Jugendlichen und allen anderen Personen zu, die zugunsten eines Minderjährigen Nichtigkeitsbeschwerde gegen ein Urteil erheben können oder denen die Entscheidung gemäß Z 4 zuzustellen ist.
-- 6. Die Beschwerde kann mit einer rechtzeitig eingebrachten Nichtigkeitsbeschwerde oder Berufung gegen das Urteil verbunden werden, das zugleich mit dem angefochtenen Beschluß ergangen ist. In diesem Fall oder wenn sonst gegen das zugleich mit dem angefochtenen Beschluß ergangene Urteil Nichtigkeitsbeschwerde oder Berufung erhoben wird, entscheidet der für deren Erledigung zuständige Gerichtshof auch über die Beschwerde.
-- 7. Die Beschwerde hat aufschiebende Wirkung. Bei Gefahr im Verzug kann das Gericht jedoch in seiner Entscheidung aussprechen, daß einer Beschwerde keine aufschiebende Wirkung zukomme und daß die Entscheidung sofort wirksam werde.
-
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12034429","since":"1989-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40093020","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **DRITTER ABSCHNITT**
 **Jugendstrafrecht**
 **Straflosigkeit von Unmündigen und Jugendlichen**
 § 4. (1) Unmündige, die eine mit Strafe bedrohte Handlung begehen, sind nicht strafbar.
 (2) Ein Jugendlicher, der eine mit Strafe bedrohte Handlung begeht, ist nicht strafbar, wenn
-- 1. er aus bestimmten Gründen noch nicht reif genug ist, das Unrecht der Tat einzusehen oder nach dieser Einsicht zu handeln,
-- 2. er vor Vollendung des sechzehnten Lebensjahres ein Vergehen begeht, ihn kein schweres Verschulden trifft und nicht aus besonderen Gründen die Anwendung des Jugendstrafrechts geboten ist, um den Jugendlichen von strafbaren Handlungen abzuhalten, oder
-- 3. die Voraussetzungen des § 42 StGB vorliegen.
+- 1. er aus bestimmten Gründen noch nicht reif genug ist, das Unrecht der Tat einzusehen oder nach dieser Einsicht zu handeln, oder
+- 2. er vor Vollendung des sechzehnten Lebensjahres ein Vergehen begeht, ihn kein schweres Verschulden trifft und nicht aus besonderen Gründen die Anwendung des Jugendstrafrechts geboten ist, um den Jugendlichen von strafbaren Handlungen abzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12034430","since":"1989-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40093021","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Besonderheiten der Ahndung von Jugendstraftaten**
 § 5. Für die Ahndung von Jugendstraftaten gelten die allgemeinen Strafgesetze, soweit im folgenden nichts anderes bestimmt ist:
@@ -70,28 +56,41 @@ language_status: "official"
 - 4. Das Höchstmaß aller sonst angedrohten zeitlichen Freiheitsstrafen wird auf die Hälfte herabgesetzt; ein Mindestmaß entfällt.
 - 5. Das nach Tagessätzen bestimmte Höchstmaß von Geldstrafen wird auf die Hälfte herabgesetzt.
 - 6. Geldstrafen, deren Bemessung sich nach der Höhe eines Wertes, Nutzens oder Schadens richtet, einschließlich Verfallsersatz- und Wertersatzstrafen, sind nur zu verhängen, soweit sie das Fortkommen des Beschuldigten nicht gefährden.
-- 7. Für die Einteilung der strafbaren Handlungen nach § 17 StGB und die Anwendung des § 42 StGB ist nicht von den durch die Z 4 geänderten Strafdrohungen auszugehen.
+- 7. Für die Einteilung der strafbaren Handlungen nach § 17 StGB und die Anwendung des § 191 StPO ist nicht von den durch die Z 4 geänderten Strafdrohungen auszugehen.
 - 8. Die §§ 37 Abs. 2 und 41 Abs. 2 StGB gelten nicht für Jugendstraftaten.
 - 9. Die §§ 43 und 43a StGB können auch angewendet werden, wenn auf eine Freiheitsstrafe von mehr als zwei bzw. drei Jahren erkannt wird oder zu erkennen wäre.
 - 10. In gesetzlichen Bestimmungen vorgesehene Rechtsfolgen treten nicht ein.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12040883","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40093022","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Absehen von der Verfolgung**
-§ 6. (1) Die Staatsanwaltschaft hat von der Verfolgung einer Jugendstraftat abzusehen, die nur mit Geldstrafe oder mit nicht mehr als fünf Jahren Freiheitsstrafe bedroht ist, wenn weitere Maßnahmen, insbesondere solche nach dem IXa. Hauptstück der Strafprozeßordnung 1975 in Verbindung mit § 7, nicht geboten erscheinen, um den Verdächtigen von strafbaren Handlungen abzuhalten. Ein solches Vorgehen ist jedenfalls ausgeschlossen, wenn die Tat den Tod eines Menschen zur Folge gehabt hat.
-(2) Erscheint es geboten, den Verdächtigen über das Unrecht von Taten wie der angezeigten und deren mögliche Folgen förmlich zu belehren, so hat auf Antrag der Staatsanwaltschaft das Vormundschafts- oder Pflegschaftsgericht diese Belehrung vorzunehmen. Unterbleibt eine Belehrung, so ist der Verdächtige zu verständigen, daß von der Verfolgung abgesehen worden ist.
-(3) Unter denselben Voraussetzungen hat das Gericht nach Einleitung der Voruntersuchung oder Erhebung der Anklage bis zum Schluß der Hauptverhandlung ein Verfahren wegen einer von Amts wegen zu verfolgenden strafbaren Handlung mit Beschluß einzustellen.
+§ 6. (1) Von der Verfolgung einer Jugendstraftat, die nur mit Geldstrafe oder mit einer Freiheitsstrafe bedroht ist, deren Höchstmaß fünf Jahre nicht übersteigt, hat die Staatsanwaltschaft abzusehen und das Ermittlungsverfahren einzustellen, wenn ein Vorgehen gemäß den §§ 190 bis 192 StPO nicht in Betracht kommt und weitere Maßnahmen, insbesondere solche nach dem 11. Hauptstück der StPO in Verbindung mit § 7, nicht geboten erscheinen, um den Beschuldigten von der Begehung strafbarer Handlungen abzuhalten. Ein solches Vorgehen ist jedenfalls ausgeschlossen, wenn die Tat den Tod eines Menschen zur Folge gehabt hat.
+(2) Auf Antrag der Staatsanwaltschaft hat das Pflegschaftsgericht den Beschuldigten über das Unrecht von Taten wie der verfolgten und deren mögliche Folgen förmlich zu belehren und danach zu verständigen, dass von der Verfolgung abgesehen worden ist. Unterbleibt ein solcher Antrag, so hat die Staatsanwaltschaft den Beschuldigten unter sinngemäßer Anwendung des § 194 StPO zu verständigen, dass von der Verfolgung abgesehen worden ist.
+(3) Unter denselben Voraussetzungen hat das Gericht nach Erhebung der Anklage bis zum Schluss der Hauptverhandlung ein Verfahren wegen einer von Amts wegen zu verfolgenden strafbaren Handlung mit Beschluss einzustellen. Die Bestimmungen über die Einstellung des Ermittlungsverfahrens auf Antrag des Beschuldigten (§ 108 StPO) bleiben davon unberührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12040884","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40093023","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
-**Rücktritt von der Verfolgung nach dem IXa. Hauptstück der Strafprozeßordnung (Diversion)**
-§ 7. (1) Nach dem IXa. Hauptstück der Strafprozeßordnung 1975 hat die Staatsanwaltschaft bei Jugendstraftaten vorzugehen, die nur mit Geldstrafe oder mit nicht mehr als fünf Jahren Freiheitsstrafe bedroht sind, wenn nicht aus besonderen Gründen die Durchführung des Strafverfahrens oder der Ausspruch einer Strafe unerläßlich erscheint, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken, und die übrigen in der Strafprozeßordnung erwähnten Voraussetzungen vorliegen. Eine Einstellung des Verfahrens durch das Gericht (§ 90b StPO) ist auch bei anderen Jugendstraftaten zulässig.
-(2) Die Zahlung eines Geldbetrages (§ 90c StPO) soll nur vorgeschlagen werden, wenn anzunehmen ist, daß der Geldbetrag aus Mitteln gezahlt wird, über die der Verdächtige selbständig verfügen darf und ohne Beeinträchtigung seines Fortkommens verfügen kann.
-(3) Gemeinnützige Leistungen (§ 90e Abs. 1 StPO) dürfen täglich nicht mehr als sechs Stunden, wöchentlich nicht mehr als 20 Stunden und insgesamt nicht mehr als 120 Stunden in Anspruch nehmen.
-(4) Das Zustandekommen eines außergerichtlichen Tatausgleichs setzt die Zustimmung des Verletzten nicht voraus.
-(5) Bei der Schadensgutmachung und einem sonstigen Tatfolgenausgleich (§§ 90c Abs. 3, 90d Abs. 3, 90f Abs. 2 und 90g Abs. 1 StPO) ist in angemessener Weise auf die Leistungsfähigkeit des Jugendlichen und darauf zu achten, daß sein Fortkommen nicht unbillig erschwert wird.
+**Rücktritt von der Verfolgung (Diversion)**
+§ 7. (1) Die Staatsanwaltschaft hat nach dem 11. Hauptstück der StPO vorzugehen und von der Verfolgung einer Jugendstraftat zurückzutreten, wenn auf Grund hinreichend geklärten Sachverhalts feststeht, dass eine Einstellung des Verfahrens nach den §§ 190 bis 192 StPO nicht in Betracht kommt, eine Bestrafung jedoch im Hinblick auf
+- 1. die Zahlung eines Geldbetrages (§ 200 StPO) oder
+- 2. die Erbringung gemeinnütziger Leistungen (§ 201 StPO) oder
+- 3. die Bestimmung einer Probezeit, in Verbindung mit Bewährungshilfe und der Erfüllung von Pflichten (§ 203 StPO), oder
+- 4. einen Tatausgleich (§ 204 StPO)
+nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlungen abzuhalten.
+(2) Ein Vorgehen gemäß Abs. 1 ist jedoch nur zulässig, wenn
+- 1. die Schuld des Beschuldigten nicht als schwer (§ 32 StGB) anzusehen wäre, und
+- 2. die Tat nicht den Tod eines Menschen zur Folge gehabt hat, es sei denn, dass ein Angehöriger des Beschuldigten fahrlässig getötet worden ist und eine Bestrafung im Hinblick auf die durch den Tod des Angehörigen beim Beschuldigten verursachte schwere psychische Belastung nicht geboten erscheint.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40093024","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+
+**Besonderheiten der Anwendung der Diversion auf Jugendstraftaten**
+§ 8. (1) Die Zahlung eines Geldbetrages (§ 200 StPO) soll nur vorgeschlagen werden, wenn anzunehmen ist, dass der Geldbetrag aus Mitteln gezahlt wird, über die der Beschuldigte selbständig verfügen darf und ohne Beeinträchtigung seines Fortkommens verfügen kann.
+(2) Gemeinnützige Leistungen (§ 202 Abs. 1 StPO) dürfen täglich nicht mehr als sechs Stunden, wöchentlich nicht mehr als 20 Stunden und insgesamt nicht mehr als 120 Stunden in Anspruch nehmen.
+(3) Das Zustandekommen eines Tatausgleichs setzt die Zustimmung des Opfers nicht voraus (§ 204 Abs. 2 StPO).
+(4) Bei der Schadensgutmachung und einem sonstigen Tatfolgenausgleich (§§ 200 Abs. 3, 201 Abs. 3, 202 Abs. 2 und 204 Abs. 1 StPO) ist in angemessener Weise auf die Leistungsfähigkeit des Jugendlichen und darauf zu achten, dass sein Fortkommen nicht unbillig erschwert wird.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12034437","since":"1989-01-01"} -->
@@ -129,7 +128,7 @@ language_status: "official"
 (2) Gegen die Abweisung des Antrages, die Strafe nachträglich auszusprechen, stehen der Staatsanwaltschaft dieselben Rechtsmittel zu wie gegen den Ausspruch der Strafe.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12034442","since":"1989-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40093671","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Bedingte Entlassung aus einer Freiheitsstrafe**
 § 17. Für die bedingte Entlassung aus einer wegen einer Jugendstraftat verhängten Freiheitsstrafe gilt § 46 Abs. 1 bis 4 StGB mit der Maßgabe, daß die mindestens zu verbüßende Strafzeit jeweils einen Monat beträgt und daß außer Betracht bleibt, ob es der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
@@ -154,13 +153,13 @@ language_status: "official"
 § 25. Den die Gerichtsbarkeit in Jugendstrafsachen ausübenden Gerichten obliegt auch die Gerichtsbarkeit über Erwachsene wegen der §§ 198 und 199 StGB, wenn durch die Tat ausschließlich oder überwiegend Minderjährige verletzt oder gefährdet worden sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40016956","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40093025","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Sachliche Zuständigkeit**
-§ 27. (1) In Jugendstrafsachen und in Strafsachen wegen Straftaten, die vor Vollendung des einundzwanzigsten Lebensjahres begangen worden sind, obliegt dem Geschworenengericht die Hauptverhandlung und Urteilsfällung
-- 1. wegen der im § 14 Abs. 1 Z 1 bis 10 StPO angeführten strafbaren Handlungen und
+§ 27. (1) In Jugendstrafsachen und in Strafsachen wegen Straftaten, die vor Vollendung des einundzwanzigsten Lebensjahres begangen worden sind, obliegt dem Landesgericht als Geschworenengericht die Hauptverhandlung und Urteilsfällung
+- 1. wegen der im § 31 Abs. 2 Z 2 bis 12 StPO angeführten strafbaren Handlungen und
 - 2. in den Fällen, in denen auf eine mehr als zehnjährige Freiheitsstrafe erkannt werden kann und das herabgesetzte Mindestmaß der Strafdrohung zumindest ein Jahr beträgt.
-(2) Für die Abgrenzung der Zuständigkeit zwischen Einzelrichter und Schöffengericht sowie zwischen Bezirksgericht und Gerichtshof erster Instanz bleibt die Herabsetzung der Strafdrohungen nach § 5 Z 4 außer Betracht.
+(2) Für die Abgrenzung der Zuständigkeit zwischen dem Landesgericht als Einzelrichter und dem Landesgericht als Schöffengericht sowie zwischen Bezirksgericht und Landesgericht bleibt die Herabsetzung der Strafdrohungen nach § 5 Z 4 außer Betracht.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12040889","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
@@ -170,10 +169,10 @@ language_status: "official"
 (2) Dem Geschworenengericht müssen mindestens zwei Geschworene, dem Schöffengericht muß mindestens ein Schöffe des Geschlechtes des Angeklagten angehören.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40041478","since":"2003-07-01","amended_by":"BGBl. I Nr. 30/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40093026","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Örtliche Zuständigkeit**
-§ 29. Für Jugendstrafsachen ist das Gericht örtlich zuständig, in dessen Sprengel der Beschuldigte zur Zeit der Einleitung des Verfahrens seinen gewöhnlichen Aufenthalt hat.
+§ 29. Für Jugendstrafsachen ist die Staatsanwaltschaft (§ 25 StPO) oder das Gericht (§ 36 StPO) örtlich zuständig, in dessen Sprengel der Beschuldigte zur Zeit des Beginns des Strafverfahrens (§ 1 Abs. 2 StPO) seinen gewöhnlichen Aufenthalt hat oder hatte.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12034455","since":"1989-01-01"} -->
@@ -190,20 +189,20 @@ language_status: "official"
 § 31. Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gelten für Jugendstrafsachen die allgemeinen Vorschriften für das Strafverfahren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40059117","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40093027","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Besondere Verfahrensbestimmungen**
-§ 32. (1) Die §§ 427, 455 Abs. 2, 459 zweiter und dritter Satz und 478 StPO sind bei jugendlichen Beschuldigten nicht anzuwenden; ein trotz Ausbleiben des jugendlichen Beschuldigten von der Hauptverhandlung gefälltes Urteil ist nichtig.
+§ 32. (1) Die Bestimmungen über das Abwesenheitsverfahren sind bei jugendlichen Angeklagten bei sonstiger Nichtigkeit nicht anzuwenden. Ist der Angeklagte zur Hauptverhandlung nicht erschienen, so ist diese zu vertagen und gegebenenfalls die Vorführung des Angeklagten anzuordnen. Ist der Angeklagte jedoch flüchtig oder unbekannten Aufenthalts, so ist gemäß § 197 Abs. 1 StPO vorzugehen.
 (2) Ein Protokollsvermerk (§§ 271a Abs. 3 und 458 Abs. 2 StPO) ist im Falle eines Schuldspruchs unter Vorbehalt der Strafe nicht zulässig.
-(3) Gegen Entscheidungen der Gerichte in Jugendstrafsachen steht den Beteiligten, soweit nicht der Rechtszug ausdrücklich ausgeschlossen oder anders geregelt ist, das binnen vierzehn Tagen einzubringende Rechtsmittel der Beschwerde an den übergeordneten Gerichtshof zu.
+(3) Die Kriminalpolizei hat der Staatsanwaltschaft auch zu berichten (§ 100 StPO), wenn ein Unmündiger im Verdacht steht, eine strafbare Handlung begangen zu haben.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12040892","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 33","id":"NOR40093028","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Verständigungen**
-§ 33. (1) Von der Einleitung des Verfahrens gegen einen Jugendlichen hat das Gericht den Jugendwohlfahrtsträger zu verständigen. Weitere Verständigungen des Jugendwohlfahrtsträgers in derselben Sache sind nur vorzunehmen, wenn dieser darum ersucht. Das Vormundschafts- oder Pflegschaftsgericht ist von der Einleitung und von der Beendigung des Verfahrens gegen einen Jugendlichen zu verständigen. Sind Verfügungen nach § 2 Abs. 1 getroffen worden, so sind dem Vormundschafts- oder Pflegschaftsgericht nach Beendigung des Verfahrens die erforderlichen Abschriften oder Ablichtungen aus den Strafakten zu übermitteln.
-(2) Legt die Staatsanwaltschaft eine Anzeige aus den in den §§ 4 oder 6 genannten Gründen zurück oder sieht sie deshalb oder nach den §§ 90c, 90d, 90f oder 90g StPO von der weiteren Verfolgung ab, so hat sie eine Abschrift oder Ablichtung der Anzeige dem Vormundschafts- oder Pflegschaftsgericht zu übermitteln.
-(3) Erfahren der Jugendwohlfahrtsträger oder der Vormundschafts- oder Pflegschaftsrichter, daß gegen den Beschuldigten bei verschiedenen Gerichten Strafverfahren anhängig sind, so haben sie die beteiligten Gerichte davon zu verständigen.
+§ 33. (1) Die Staatsanwaltschaft hat den Jugendwohlfahrtsträger und das Pflegschaftsgericht von der Einleitung eines Strafverfahrens gegen einen Jugendlichen zu verständigen.
+(2) Von der Beendigung des Strafverfahrens gegen einen Jugendlichen oder einen Unmündigen hat den Jugendwohlfahrtsträger und das Pflegschaftsgericht im Fall der Einstellung oder des Rücktritts von der Verfolgung (§§ 194 und 208 Abs. 4 StPO) die Staatsanwaltschaft, in den übrigen Fällen das Gericht zu verständigen.
+(3) Erfahren der Jugendwohlfahrtsträger oder das Pflegschaftsgericht, dass gegen den Beschuldigten bei verschiedenen Staatsanwaltschaften oder Gerichten Strafverfahren anhängig sind, so haben sie die beteiligten Behörden davon zu verständigen.
 (4) Wird ein Schüler einer öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schule zu einer mehr als sechsmonatigen Freiheitsstrafe verurteilt oder wird seine Unterbringung in einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme angeordnet, so ist davon die zuständige Schulbehörde erster Instanz zu verständigen.
 (5) Weitere in der Strafprozeßordnung 1975 oder in anderen Bundesgesetzen vorgesehene Verständigungen sind nur unter folgenden Voraussetzungen vorzunehmen:
 - 1. soweit sie Zwecken der Strafrechtspflege dienen,
@@ -211,71 +210,69 @@ language_status: "official"
 - 3. daß der Beschuldigte verurteilt worden ist und entweder
   - a) die Verurteilung nicht der beschränkten Auskunft aus dem Strafregister unterliegt oder
   - b) der Verurteilte Angehöriger eines Wachkörpers des Bundes oder Vertragsbediensteter des Bundes ist, der zur Aufnahme in einen solchen Wachkörper ausgebildet wird.
-(6) Die §§ 407, 503 Abs. 1 und 4 StPO, die §§ 3 bis 5 des Strafregistergesetzes 1968, § 25 des Suchtgiftgesetzes 1951 und Art. IV des Verkehrsrecht-Anpassungsgesetzes 1971 bleiben unberührt.
+(6) Die §§ 407, 503 Abs. 1 und 4 StPO, die §§ 3 bis 5 des Strafregistergesetzes 1968, § 24 des Suchtmittelgesetzes (SMG) und Art. IV des Verkehrsrecht-Anpassungsgesetzes 1971 bleiben unberührt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40016959","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40093029","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
-Verbindung von Jugendstrafsachen mit Strafsachen gegen Erwachsene
-§ 34. (1) Eine Jugendstrafsache und eine Strafsache gegen einen Erwachsenen, die sich auf die Beteiligung an derselben strafbaren Handlung beziehen, sind von dem für die Jugendstrafsache zuständigen Gericht gemeinsam zu führen.
+**Verbindung von Jugendstrafsachen mit Strafsachen gegen Erwachsene**
+§ 34. (1) Beziehen sich eine Jugendstrafsache und eine Strafsache gegen einen Erwachsenen auf die Beteiligung an derselben Straftat, sind die Ermittlungsverfahren von der für die Jugendstrafsache zuständigen Staatsanwaltschaft und die Hauptverfahren von dem für die Jugendstrafsache zuständigen Gericht gemeinsam zu führen.
 (2) Wenn aber
-- 1. beide Strafsachen nicht ausschließlich oder überwiegend die Beteiligung an derselben strafbaren Handlung betreffen oder
+- 1. beide Strafsachen nicht ausschließlich oder überwiegend die Beteiligung an derselben Straftat betreffen oder
 - 2. die Strafsache gegen den Erwachsenen vor ein Gericht höherer Ordnung gehört,
 kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12036825","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 35","id":"NOR40093030","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
-Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
-§ 35. (1) Über Jugendliche ist die Verwahrungs- und die Untersuchungshaft (§§ 175, 180 StPO) nicht zu verhängen oder aufrechtzuerhalten, wenn ihr Zweck durch familienrechtliche oder jugendwohlfahrtsrechtliche Verfügungen, allenfalls in Verbindung mit einem gelinderen Mittel (§ 180 Abs. 5 StPO), erreicht werden kann oder bereits erreicht ist. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
+**Festnahme und Untersuchungshaft bei jugendlichen Beschuldigten**
+§ 35. (1) Wenn und sobald der Zweck der Festnahme (§§ 170 bis 172 StPO) oder der Untersuchungshaft (§ 173 StPO) durch familienrechtliche Verfügungen, allenfalls in Verbindung mit einem gelinderen Mittel (§§ 172 Abs. 2 und 173 Abs. 5 StPO), erreicht werden kann oder bereits erreicht ist, ist der Jugendliche freizulassen. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
 (2) Die Ermittlung der für die Entscheidung über die Untersuchungshaft maßgeblichen Umstände kann insbesondere auch durch Organe der Jugendgerichtshilfe erfolgen; diese sind den Haftverhandlungen nach Möglichkeit beizuziehen.
-(3) Ein jugendlicher Beschuldigter ist jedenfalls zu enthaften, wenn er sich schon drei Monate, handelt es sich jedoch um ein Verbrechen, das in die Zuständigkeit des Schöffengerichtes oder des Geschworenengerichtes fällt, schon ein Jahr in Untersuchungshaft befindet, ohne daß die Hauptverhandlung begonnen hat. Im zuletzt genannten Fall darf die Untersuchungshaft über sechs Monate hinaus nur dann aufrechterhalten oder fortgesetzt werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Untersuchung im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist.
-(4) Von der Anhaltung eines Jugendlichen, der nicht sogleich wieder freigelassen werden kann, sind ohne unnötigen Aufschub jedenfalls ein Erziehungsberechtigter oder ein mit dem Jugendlichen in Hausgemeinschaft lebender Angehöriger sowie ein für den Jugendlichen allenfalls bereits bestellter Bewährungshelfer und der Jugendwohlfahrtsträger zu verständigen, es sei denn, daß der Jugendliche dem aus einem triftigen Grund widerspricht.
+(3) Ein jugendlicher Beschuldigter ist jedenfalls zu enthaften, wenn er sich schon drei Monate, handelt es sich jedoch um ein Verbrechen, das in die Zuständigkeit des des Landesgerichts als Schöffen- oder Geschworenengericht fällt, schon ein Jahr in Untersuchungshaft befindet, ohne daß die Hauptverhandlung begonnen hat. Im zuletzt genannten Fall darf die Untersuchungshaft über sechs Monate hinaus nur dann aufrechterhalten oder fortgesetzt werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Untersuchung im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist.
+(4) Von der Festnahme eines Jugendlichen, der nicht sogleich wieder freigelassen werden kann, sind ohne unnötigen Aufschub jedenfalls ein Erziehungsberechtigter oder ein mit dem Jugendlichen in Hausgemeinschaft lebender Angehöriger sowie ein für den Jugendlichen allenfalls bereits bestellter Bewährungshelfer und der Jugendwohlfahrtsträger zu verständigen, es sei denn, daß der Jugendliche dem aus einem triftigen Grund widerspricht.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12034460","since":"1989-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40093031","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
-§ 36. (1) Muß die Haft verhängt werden, so ist sie womöglich in einer besonderen Abteilung des Gefangenenhauses zu vollziehen. Für die Anhaltung gelten, soweit im folgenden nichts anderes bestimmt ist, die allgemeinen Vorschriften.
-(2) Nach Fällung des Urteils durch das in erster Instanz erkennende Gericht kann die Haft mit Zustimmung des Jugendlichen auch in einer Sonderanstalt für Jugendliche vollzogen werden, wenn eine dort zu vollziehende Freiheitsstrafe zu erwarten ist und Nachteile für das Strafverfahren und für den Jugendlichen nicht zu befürchten sind. Die Überstellung hat nach Einholung einer Äußerung des Vorsitzenden auf Anordnung des Bundesministeriums für Justiz zu erfolgen, nachdem dem gesetzlichen Vertreter Gelegenheit zu einer Stellungnahme gegeben worden ist.
+§ 36. (1) Muß die Haft verhängt werden, so ist sie womöglich in einer besonderen Abteilung der Justizanstalt zu vollziehen. Für die Festnahme gelten, soweit im folgenden nichts anderes bestimmt ist, die allgemeinen Vorschriften.
+(2) Nach Fällung des Urteils erster Instanz kann die Vollzugsdirektion anordnen, dass die Haft mit Zustimmung des Jugendlichen auch in einer Sonderanstalt für Jugendliche vollzogen wird, wenn eine dort zu vollziehende Freiheitsstrafe zu erwarten ist und Nachteile für das Strafverfahren und für den Jugendlichen nicht zu befürchten sind. Vor einer Änderung des Haftortes ist der Staatsanwaltschaft, dem Gericht und dem gesetzlichen Vertreter Gelegenheit zur Stellungnahme zu geben.
 (3) Jugendliche Häftlinge sind, soweit nicht wegen ihres körperlichen, geistigen oder seelischen Zustandes eine Ausnahme geboten ist, von erwachsenen Häftlingen abzusondern und jedenfalls von solchen Gefangenen zu trennen, von denen ein schädlicher Einfluß zu befürchten ist. Von der Verwahrung in Einzelhaft ist abzusehen, wenn davon ein Nachteil für den Verhafteten zu besorgen wäre und er ohne Gefahr für seine Mitgefangenen mit anderen gemeinsam verwahrt werden kann.
 (4) Jugendliche Häftlinge sind zu beschäftigen und, soweit es möglich und tunlich ist, zu unterrichten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40016960","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
+<!-- {"label":"§ 37","id":"NOR40093032","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Beiziehung einer Person des Vertrauens**
-§ 37. (1) Der Befragung eines Jugendlichen zur Sache durch ein Organ des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Sicherheitsbehörde oder das Gericht ist auf Verlangen des Jugendlichen eine Vertrauensperson beizuziehen. Über dieses Recht ist der Jugendliche so rechtzeitig zu belehren, dass ihm dessen Ausübung ermöglicht wird, spätestens jedoch vor Beginn der Befragung oder Vernehmung, im Fall der Festnahme bei dieser oder unmittelbar danach. Erforderlichenfalls ist die Befragung oder Vernehmung bis zum Eintreffen der Vertrauensperson aufzuschieben, so lange das mit dem Zweck der Befragung oder Vernehmung vereinbar ist, es sei denn, dass damit eine unangemesse Verlängerung einer Anhaltung verbunden wäre.
+§ 37. (1) Der Vernehmung eines Jugendlichen (§§ 164 und 165 StPO) ist, soweit er nicht durch einen Verteidiger vertreten ist, auf Verlangen des Jugendlichen eine Person seines Vertrauens beizuziehen. Über dieses Recht ist der Jugendliche in der Rechtsbelehrung (§ 50 StPO) und in der Ladung (§ 153 Abs. 2 StPO), spätestens jedoch vor Beginn der Vernehmung (§ 164 Abs. 1 und 2 StPO) zu informieren. Erforderlichenfalls ist die Vernehmung bis zum Eintreffen des Verteidigers oder der Vertrauensperson aufzuschieben, so lange das mit dem Zweck der Vernehmung vereinbar ist, es sei denn, dass damit eine unangemessene Verlängerung einer Anhaltung verbunden wäre. § 164 Abs. 2 dritter Satz StPO gilt nicht.
 (2) Als Vertrauensperson des Jugendlichen kommen sein gesetzlicher Vertreter, ein Erziehungsberechtigter, ein Angehöriger, ein Lehrer, ein Erzieher oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe in Betracht.
-(3) Als Vertrauensperson kann ausgeschlossen werden, wer der Mitwirkung an der strafbaren Handlung verdächtig oder am Verfahren beteiligt ist.
+(3) § 160 Abs. 2 dritter und vierter Satz StPO gilt sinngemäß.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12040893","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 38","id":"NOR40093033","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Mitwirkung des gesetzlichen Vertreters**
-§ 38. (1) Soweit der Beschuldigte das Recht hat, gehört zu werden, Tatsachen vorzubringen und Fragen und Anträge zu stellen oder Untersuchungshandlungen zugezogen zu werden, steht dieses Recht auch dem gesetzlichen Vertreter eines jugendlichen Beschuldigten zu. Soweit der Beschuldigte das Recht hat, Einsicht in die Strafakten zu nehmen und von ihnen Abschriften herzustellen, steht dieses Recht auch dem gesetzlichen Vertreter zu, es sei denn, daß er der Beteiligung an der strafbaren Handlung verdächtig ist. Im Fall eines Rücktritts von der Verfolgung oder einer Einstellung des Strafverfahrens nach dem IXa. Hauptstück der Strafprozeßordnung 1975 soll dem gesetzlichen Vertreter des Verdächtigen Gelegenheit zu einer Stellungnahme gegeben werden, bevor der Verdächtige bestimmte Verpflichtungen übernimmt.
-(2) Mitteilungen nach den §§ 90c Abs. 4, 90d Abs. 4 und 90f Abs. 3 StPO sowie der vorläufige Rücktritt von der Verfolgung und die vorläufige Einstellung des Strafverfahrens nach den §§ 90d Abs. 1 und 90f Abs. 1 StPO, die Anklageschrift, der Strafantrag und gerichtliche Entscheidungen, mit denen der Jugendliche einer strafbaren Handlung schuldig gesprochen, die Strafe bestimmt, die Haft verhängt, fortgesetzt oder aufgehoben oder eine bedingte Strafnachsicht oder bedingte Entlassung widerrufen wird, sind auch dem gesetzlichen Vertreter bekanntzumachen, wenn dessen Aufenthalt bekannt und im Inland gelegen ist. Unter diesen Voraussetzungen ist der gesetzliche Vertreter gegebenenfalls auch nach § 90j StPO zu belehren oder von der Anordnung einer mündlichen Verhandlung mit dem Beifügen zu benachrichtigen, daß seine Teilnahme empfohlen werde.
+§ 38. (1) Soweit der Beschuldigte das Recht hat, gehört zu werden oder bei Ermittlungen oder Beweisaufnahmen anwesend zu sein, steht dieses Recht auch dem gesetzlichen Vertreter eines jugendlichen Beschuldigten zu. Gleiches gilt für das Recht auf Akteneinsicht, es sei denn, dass der gesetzliche Vertreter verdächtig ist, sich an der Straftat beteiligt zu haben.
+(2) Mitteilungen nach den §§ 200 Abs. 4, 201 Abs. 4 und 203 Abs. 3 StPO und nach § 35 des Suchtmittelgesetzes sowie der vorläufige Rücktritt von der Verfolgung und die vorläufige Einstellung des Strafverfahrens nach den §§ 201 Abs. 1, 203 Abs. 1 StPO sowie §§ 35 und 37 des Suchtmittelgesetzes, die Anklageschrift, der Strafantrag und gerichtliche Entscheidungen, mit denen der Jugendliche einer strafbaren Handlung schuldig gesprochen, die Strafe bestimmt, die Haft verhängt, fortgesetzt oder aufgehoben oder eine bedingte Strafnachsicht oder bedingte Entlassung widerrufen wird, sind auch dem gesetzlichen Vertreter bekanntzumachen, wenn dessen Aufenthalt bekannt und im Inland gelegen ist. Unter diesen Voraussetzungen ist der gesetzliche Vertreter gegebenenfalls von der Anordnung einer mündlichen Verhandlung mit dem Beifügen zu benachrichtigen, dass seine Teilnahme empfohlen werde.
 (3) Der gesetzliche Vertreter ist berechtigt, für den Jugendlichen auch gegen dessen Willen Einspruch gegen die Anklageschrift zu erheben und alle Rechtsmittel zu ergreifen, die das Gesetz dem Jugendlichen gewährt. Die Frist zur Erhebung von Rechtsmitteln läuft für den gesetzlichen Vertreter von dem Tag, an dem die Frist für den Jugendlichen beginnt. Ist dem gesetzlichen Vertreter die Entscheidung bekanntzumachen, so läuft sie von dem Tag, an dem sie ihm eröffnet wird, es sei denn, daß die Entscheidung in einer mündlichen Verhandlung ergangen ist, an welcher der gesetzliche Vertreter trotz ordnungsgemäßer Benachrichtigung nicht teilgenommen hat.
 (4) Ist dem Gericht bekannt, daß Pflege und Erziehung des jugendlichen Beschuldigten jemand anderem als dem gesetzlichen Vertreter zukommen, so stehen die in den Abs. 1 bis 3 angeführten Rechte auch diesem zu.
 (5) Die Rechte des gesetzlichen Vertreters mit Ausnahme des Rechtes, auf die Ergreifung von Rechtsmitteln gegen ein Urteil zu verzichten, stehen dem Verteidiger zu,
 - 1. wenn ein gesetzlicher Vertreter der Beteiligung an der strafbaren Handlung des Jugendlichen verdächtig oder überwiesen ist oder wenn kein gesetzlicher Vertreter dem Jugendlichen im Strafverfahren beistehen kann;
-- 2. in der Hauptverhandlung, wenn trotz ordnungsgemäßer Benachrichtigung kein gesetzlicher Vertreter erschienen ist.
-(6) Sind beide Elternteile gesetzliche Vertreter, ist aber trotz ordnungsgemäßer Benachrichtigung nur einer von ihnen zu einer vom Gericht angeordneten Untersuchungshandlung oder zur Hauptverhandlung erschienen, so ist anzunehmen, daß der Nichterschienene in Zukunft auf Zustellungen und Verständigungen verzichtet, es sei denn, daß sich aus seinem Verhalten offenbar etwas anderes ergibt. Anträge und Rechtsmittel kann der nach den vorstehenden Bestimmungen nicht mehr zu verständigende Elternteil nur innerhalb der Frist einbringen, die dem verständigten Elternteil offensteht.
+- 2. zu den in § 49 Z 10 StPO genannten Beweisaufnahmen und Verhandlungen, wenn trotz ordnungsgemäßer Benachrichtigung kein gesetzlicher Vertreter erschienen ist.
+(6) Sind beide Elternteile gesetzliche Vertreter, ist aber trotz ordnungsgemäßer Benachrichtigung nur einer von ihnen zu einer im § 49 Z 10 StPO genannte Beweisaufnahme und Verhandlung erschienen, so ist anzunehmen, daß der Nichterschienene in Zukunft auf Zustellungen und Verständigungen verzichtet, es sei denn, daß sich aus seinem Verhalten offenbar etwas anderes ergibt. Anträge und Rechtsmittel kann der nach den vorstehenden Bestimmungen nicht mehr zu verständigende Elternteil nur innerhalb der Frist einbringen, die dem verständigten Elternteil offensteht.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12040894","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 39","id":"NOR40093034","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Notwendige Verteidigung**
-§ 39. (1) Einem jugendlichen Beschuldigten muß, wenn für seine Verteidigung nicht anderweitig gesorgt ist, von Amts wegen ein Verteidiger, wenn aber die Verpflichtung zur Zahlung der Verteidigungskosten sein Fortkommen erschweren würde oder die Voraussetzungen des § 41 Abs. 2 StPO vorliegen, nach dieser Gesetzesstelle ein Verteidiger beigegeben werden:
-- 1. im Verfahren vor den Gerichtshöfen und den Geschworenengerichten für das gesamte Verfahren;
-- 2. im bezirksgerichtlichen Verfahren, wenn und solange sich der Jugendliche in Untersuchungshaft befindet oder dies sonst im Interesse der Rechtspflege, vor allem zur Wahrung der Rechte des Jugendlichen, notwendig oder zweckmäßig ist.
-(2) Zur Verteidigung im bezirksgerichtlichen Verfahren können, wenn sich der Jugendliche nicht in Untersuchungshaft befindet und die Beigebung eines in die Verteidigerliste eingetragenen Verteidigers nicht möglich oder tunlich ist, auch andere geeignete Personen berufen werden, die zur Übernahme der Verteidigung bereit sind.
-(3) Ein von einem Geschworenengericht oder einem Gerichtshof erster Instanz gefälltes Urteil, mit dem ein Jugendlicher schuldig gesprochen wird, ist nichtig, wenn nicht während der ganzen Hauptverhandlung ein Verteidiger des Jugendlichen anwesend war.
+§ 39. Einem jugendlichen Beschuldigten muß, wenn für seine Verteidigung nicht anderweitig gesorgt ist, von Amts wegen ein Verteidiger, wenn aber die Verpflichtung zur Zahlung der Verteidigungskosten sein Fortkommen erschweren würde oder die Voraussetzungen des § 61 Abs. 2 StPO vorliegen, nach dieser Gesetzesstelle ein Verteidiger beigegeben werden:
+- 1. im Verfahren vor den Landesgerichten für das gesamte Verfahren;
+- 2. im bezirksgerichtlichen Verfahren, wenn dies im Interesse der Rechtspflege, vor allem zur Wahrung der Rechte des Jugendlichen, notwendig oder zweckmäßig ist, jedenfalls aber dann, wenn kein gesetzlicher Vertreter dem Jugendlichen im Strafverfahren beistehen kann oder trotz ordnungsgemäßer Ladung kein gesetzlicher Vertreter zu den in § 49 Z 10 StPO genannten Beweisaufnahmen und Verhandlungen erschienen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12034464","since":"1989-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40093035","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Mitwirkung des Bewährungshelfers**
-§ 40. Ist dem Beschuldigten bereits ein Bewährungshelfer bestellt, so hat dieser das Recht, an der Hauptverhandlung teilzunehmen und dort gehört zu werden.
+§ 40. Ist dem Beschuldigten bereits ein Bewährungshelfer bestellt, so hat dieser das Recht, an den in § 49 Z 10 StPO genannten Beweisaufnahmen und Verhandlungen teilzunehmen und dort gehört zu werden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12034465","since":"1989-01-01"} -->
@@ -292,25 +289,25 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (2) Neben den im § 230 StPO genannten Personen können im Falle eines Ausschlusses der Öffentlichkeit auch der gesetzliche Vertreter des Jugendlichen, die Erziehungsberechtigten, ein dem Jugendlichen bestellter Bewährungshelfer sowie Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe und der Bewährungshilfe der Hauptverhandlung beiwohnen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12034467","since":"1989-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40093036","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Besondere Jugenderhebungen**
-§ 43. (1) Die Lebens- und Familienverhältnisse des Beschuldigten, seine Entwicklung und alle anderen Umstände, die zur Beurteilung seiner körperlichen, geistigen und seelischen Eigenart dienen können, sind zu erforschen. Solche Erhebungen haben zu unterbleiben, soweit unter Berücksichtigung der Art der Tat ein näheres Eingehen auf die Person des Beschuldigten entbehrlich erscheint. In Zweifelsfällen soll der Beschuldigte durch einen Arzt oder Psychologen untersucht werden.
-(2) Von der Verlesung der Schriftstücke über diese Erhebungen in der Hauptverhandlung ist im Interesse des Beschuldigten ganz oder teilweise abzusehen, soweit dieser, sein gesetzlicher Vertreter, der Staatsanwalt und der Verteidiger auf die Verlesung verzichten. In diesem Umfang dürfen die Schriftstücke bei der Urteilsfällung berücksichtigt werden. Im übrigen ist die Verlesung, soweit davon ein nachteiliger Einfluß auf den jugendlichen Beschuldigten zu befürchten ist, in seiner Abwesenheit vorzunehmen (§ 41).
+§ 43. (1) Die Lebens- und Familienverhältnisse des Beschuldigten, seine Entwicklung und alle anderen Umstände, die zur Beurteilung seiner körperlichen, geistigen und seelischen Eigenart dienen können, sind zu erforschen. Solche Erhebungen haben zu unterbleiben, soweit unter Berücksichtigung der Art der Tat ein näheres Eingehen auf die Person des Beschuldigten entbehrlich erscheint. In Zweifelsfällen ist die Untersuchung des Beschuldigten durch einen Arzt, Psychologen oder Psychotherapeuten anzuordnen.
+(2) Von der Verlesung der Schriftstücke über diese Erhebungen in der Hauptverhandlung ist im Interesse des Beschuldigten ganz oder teilweise abzusehen, soweit dieser, sein gesetzlicher Vertreter, die Staatsanwaltschaft und der Verteidiger auf die Verlesung verzichten. In diesem Umfang dürfen die Schriftstücke bei der Urteilsfällung berücksichtigt werden. Im übrigen ist die Verlesung, soweit davon ein nachteiliger Einfluß auf den jugendlichen Beschuldigten zu befürchten ist, in seiner Abwesenheit vorzunehmen (§ 41).
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12034468","since":"1989-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40093037","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Unzulässigkeit einer Privat- oder Subsidiaranklage**
-§ 44. (1) Privatanklagen wegen Jugendstraftaten sind unzulässig. Strafbare Handlungen, die sonst nur auf Verlangen des Verletzten verfolgt werden können, hat auf dessen Antrag die Staatsanwaltschaft zu verfolgen, jedoch nur, wenn dies aus pädagogischen Gründen oder um berechtigter, über das Vergeltungsbedürfnis hinausgehender Interessen des Verletzten willen geboten ist. Der Antrag kann nur binnen der Frist, die zur Erhebung der Privatanklage offenstünde, gestellt werden.
-(2) Der Privatbeteiligte ist nicht berechtigt, statt der Staatsanwaltschaft die Anklage wegen einer Jugendstraftat zu erheben.
+§ 44. (1) Privatanklagen wegen Jugendstraftaten sind unzulässig. Straftaten, die sonst nur auf Verlangen des Opfers verfolgt werden können, hat mit dessen Ermächtigung die Staatsanwaltschaft zu verfolgen, jedoch nur, wenn dies aus pädagogischen Gründen oder um berechtigter, über das Vergeltungsbedürfnis hinausgehender Interessen des Opfers willen geboten ist.
+(2) Die Rechte gemäß §§ 72, 195 und 282 Abs. 2 StPO stehen Privatbeteiligten in Verfahren gegen jugendliche Beschuldigte nicht zu.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12040895","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 45","id":"NOR40093038","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Kosten des Strafverfahrens**
 § 45. (1) Das Gericht hat die vom Verurteilten zu ersetzenden Kosten des Strafverfahrens ganz oder teilweise auch dann für uneinbringlich zu erklären, wenn die Verpflichtung zum Kostenersatz das Fortkommen des Verurteilten erschweren würde.
-(2) Im Fall eines außergerichtlichen Tatausgleichs ist von einem Pauschalkostenbeitrag nach § 388 StPO abzusehen, wenn die Zahlung dieses Beitrags das Fortkommen des Jugendlichen erschweren würde.
+(2) Von einem Pauschalkostenbeitrag gemäß § 388 StPO ist abzusehen, wenn die Zahlung dieses Beitrags das Fortkommen des Jugendlichen erschweren würde.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40093039","since":"2007-12-05","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -335,30 +332,30 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (2) Die in der Jugendgerichtshilfe tätigen Personen erstatten dem Gericht oder der Staatsanwaltschaft mündlich oder schriftlich Bericht. Im Strafverfahren sind sie, wenn sie mündlich berichten, über ihre Wahrnehmungen als Zeugen zu vernehmen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12040898","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 48","id":"NOR40093040","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Aufgaben der Jugendgerichtshilfe**
 § 48. Die Gerichte und Staatsanwaltschaften können die Organe der Jugendgerichtshilfe insbesondere damit betrauen,
 - 1. alle Umstände zu erheben, die für die Beurteilung der Person und der Lebensverhältnisse eines Unmündigen oder Jugendlichen maßgebend sind;
-- 2. an einem außergerichtlichen Tatausgleich oder an der Vermittlung und Durchführung von gemeinnützigen Leistungen, Schulungen und Kursen mitzuwirken;
-- 3. über die Beseitigung bestehender Schäden oder Gefahren für die Erziehung oder Gesundheit eines Unmündigen oder Jugendlichen Vorschläge zu erstatten und bei Gefahr im Verzug unmittelbar erforderliche Maßnahmen zu treffen;
-- 4. die für die Entscheidung über die Verhängung und Aufrechterhaltung der Verwahrungs- und Untersuchungshaft über den Beschuldigten maßgeblichen Umstände zu ermitteln;
+- 2. an einem Tatausgleich oder an der Vermittlung und Durchführung von gemeinnützigen Leistungen, Schulungen und Kursen mitzuwirken;
+- 3. über die Beseitigung bestehender Schäden oder Gefahren für die Erziehung oder Gesundheit eines Unmündigen oder Jugendlichen Vorschläge an das Pflegschaftsgericht oder den Jugendwohlfahrtsträger zu erstatten und bei Gefahr im Verzug unmittelbar erforderliche Maßnahmen zu treffen;
+- 4. die für die Entscheidung über die Freilassung des Beschuldigten gemäß § 35 Abs. 1 maßgeblichen Umstände zu ermitteln;
 - 5. in bezirksgerichtlichen Jugendstrafsachen dem Beschuldigten durch Übernahme der Verteidigung Beistand zu leisten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40041479","since":"2003-07-01","amended_by":"BGBl. I Nr. 30/2003"} -->
+<!-- {"label":"§ 49","id":"NOR40093041","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Organe der Jugendgerichtshilfe**
 § 49. (1) Für das Bundesland Wien besteht die Wiener Jugendgerichtshilfe. Bei Bedarf können weitere besondere Dienststellen der Justiz für Jugendgerichtshilfe eingerichtet werden. Alle Dienststellen der Justiz für Jugendgerichtshilfe können neben den Aufgaben nach dem § 48 auch mit der Betreuung von Untersuchungshäftlingen und Strafgefangenen betraut werden.
-(2) Sonst haben die in Jugendstrafsachen tätigen Gerichtshöfe erster Instanz mit den Behörden, Vereinen und sonstigen Stellen, die sich in ihrem Sprengel der Jugendwohlfahrt widmen, das Einvernehmen zu pflegen und eine Liste der zur Jugendgerichtshilfe geeigneten und bereiten Stellen anzulegen. Die in dieser Liste verzeichneten Stellen bilden die Jugendgerichtshilfe. Die Liste ist auch den Ämtern der Landesregierungen und den Landesschulbehörden mitzuteilen.
+(2) Sonst haben die in Jugendstrafsachen tätigen Landesgerichte mit den Behörden, Vereinen und sonstigen Stellen, die sich in ihrem Sprengel der Jugendwohlfahrt widmen, das Einvernehmen zu pflegen und eine Liste der zur Jugendgerichtshilfe geeigneten und bereiten Stellen anzulegen. Die in dieser Liste verzeichneten Stellen bilden die Jugendgerichtshilfe. Die Liste ist auch den Ämtern der Landesregierungen und den Landesschulbehörden mitzuteilen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12034488","since":"1989-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40093042","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
 **Stellung der Jugendgerichtshilfe**
 § 50. (1) Soweit es möglich und erforderlich ist, sind der Jugendgerichtshilfe im Gerichtsgebäude die nötigen Räumlichkeiten unentgeltlich zur Verfügung zu stellen.
-(2) Den in der Jugendgerichtshilfe tätigen Personen hat das Gericht auf Verlangen einen Ausweis auszustellen. Die Gerichte haben diesen Personen die erforderlichen Auskünfte zu erteilen und, wenn keine wichtigen Bedenken dagegen bestehen, Einsicht in die Akten zu gewähren.
-(3) Bei Wahrnehmung ihrer Aufgaben stehen die in der Jugendgerichtshilfe tätigen Personen den Beamten im Sinne des § 74 Z 4 StGB gleich. Sie sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten, im Interesse eines Beteiligten geheimzuhaltenden Wahrnehmungen verpflichtet. Die Verletzung dieser Pflicht ist als verbotene Veröffentlichung nach § 301 StGB zu ahnden.
+(2) Den in der Jugendgerichtshilfe tätigen Personen hat das Gericht auf Verlangen einen Ausweis auszustellen. Kriminalpolizei, Staatsanwaltschaft und Gerichte haben diesen Personen die erforderlichen Auskünfte zu erteilen und, wenn keine wichtigen Bedenken dagegen bestehen, Einsicht in die Akten zu gewähren.
+(3) Bei Wahrnehmung ihrer Aufgaben stehen die in der Jugendgerichtshilfe tätigen Personen den Beamten im Sinne des § 74 Abs. 1 Z 4 StGB gleich. Sie sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten, im Interesse eines Beteiligten geheimzuhaltenden Wahrnehmungen verpflichtet. Die Verletzung dieser Pflicht ist als verbotene Veröffentlichung nach § 301 StGB zu ahnden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12040899","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
