@@ -979,7 +979,7 @@ der Barwert von Retail-Leasingzahlungen kann dieser Forderungsklasse zugeordnet 
 - 2. Forderungsklasse gemäß Abs. 2 Z 4 zusätzlich eigene Schätzungen der Verlustquote bei Ausfall und der Umrechnungsfaktoren;
 - 3. Forderungsklassen gemäß Abs. 2 Z 1 bis 3 die Verlustquote bei Ausfall und die Umrechnungsfaktoren
 auf Basis von Abs. 10 vorzusehen.
-(8) (Anm.: Tritt mit 1.1.2008 in Kraft)
+(8) Unbeschadet des Abs. 7 können Kreditinstitute und Kreditinstitutsgruppen mit Bewilligung der FMA eigene Schätzungen der Verlustquote bei Ausfall und der Umrechnungsfaktoren bei Forderungen der Forderungsklassen gemäß Abs. 2 Z 1 bis 3 vornehmen.
 (9) Kreditinstitute und Kreditinstitutsgruppen, die das Kreditrisiko nach dem auf internen Ratings basierenden Ansatz berechnen, können mit Bewilligung der FMA die Bemessungsgrundlage für das Kreditrisiko für folgende Forderungen nach dem Kreditrisiko-Standardansatz gemäß § 22a ermitteln:
 - 1. Forderungen der Forderungsklasse gemäß Abs. 2 Z 1 und 2, wenn die Zahl der Forderungen begrenzt ist und die Einrichtung eines Ratingsystems für diese Forderungen mit einem unverhältnismäßig großen Aufwand verbunden wäre;
 - 2. Forderungen mit unerheblichem Risikoprofil in unwesentlichen Geschäftsfeldern und Forderungsklassen von unwesentlichem Umfang, wobei der Umfang dieser Forderungen in der Forderungsklasse Beteiligungen gemäß Abs. 2 Z 5 jedenfalls dann als wesentlich gilt, wenn der Gesamtwert der Beteiligungen abzüglich der unter Z 5 genannten Beteiligungen im Durchschnitt des Vorjahres mehr als 10 vH der anrechenbaren Eigenmittel beträgt; hält das Kreditinstitut oder die Kreditinstitutsgruppe weniger als zehn Beteiligungen gemäß Abs. 2 Z 5, liegt die Grenze bei 5 vH der anrechenbaren Eigenmittel;
