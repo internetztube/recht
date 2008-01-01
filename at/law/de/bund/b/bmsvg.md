@@ -211,20 +211,21 @@ verlangen.
 <!-- {"label":"§ 18","id":"NOR40094099","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **2. Teil**
+**Betriebliches Vorsorgekassenrecht**
 **1. Abschnitt**
-**Organisation der Mitarbeitervorsorgekasse**
-**Mitarbeitervorsorgekassen**
+**Organisation der Betrieblichen Vorsorgekasse**
+**Betriebliche Vorsorgekassen**
 § 18. (1) Wer berechtigt ist, Abfertigungsbeiträge und Selbstständigenvorsorgebeiträge hereinzunehmen und zu veranlagen (§ 1 Abs. 1 Z 21 Bankwesengesetz – BWG, BGBl. Nr. 532/1993; Betriebliches Vorsorgekassengeschäft) ist eine Betriebliche Vorsorgekasse (BV-Kasse) und unterliegt den Vorschriften dieses Bundesgesetzes.
-(2) Die der MV-Kasse überwiesenen Abfertigungsbeiträge stehen im Eigentum der MV-Kasse, die diese treuhändig für die Anwartschaftsberechtigten hält und verwaltet (offene Verwaltungstreuhand).
-(3) Die gesetzliche Interessenvertretung der MV-Kassen hat für jede MV-Kasse eine MVK-Leitzahl zu vergeben und diese sowie die Firma der MV-Kasse und allfällige Änderungen dieser Daten dem Hauptverband der Sozialversicherungsträger bekannt zu geben.
+(2) Die der BV-Kasse überwiesenen Abfertigungsbeiträge stehen im Eigentum der BV-Kasse, die diese treuhändig für die Anwartschaftsberechtigten hält und verwaltet (offene Verwaltungstreuhand).
+(3) Die gesetzliche Interessenvertretung der BV-Kassen hat für jede BV-Kasse eine MVK-Leitzahl zu vergeben und diese sowie die Firma der BV-Kasse und allfällige Änderungen dieser Daten dem Hauptverband der Sozialversicherungsträger bekannt zu geben.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40094100","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Rechtsform und Geschäftsbeschränkungen**
 § 19. (1) Das Betriebliche Vorsorgekassengeschäft darf nur von Aktiengesellschaften oder von Gesellschaften mit beschränkter Haftung betrieben werden.
-(2) MV-Kassen dürfen nur die in § 1 Abs. 1 Z 21 BWG angeführten Geschäftstätigkeiten ausüben.
-(3) MV-Kassen dürfen keine Beteiligungen an anderen Unternehmen halten, sofern diese Unternehmen nicht operative oder sonstige mit dem Betrieblichen Vorsorgekassengeschäft verbundene Aufgaben wahrnehmen.
+(2) BV-Kassen dürfen nur die in § 1 Abs. 1 Z 21 BWG angeführten Geschäftstätigkeiten ausüben.
+(3) BV-Kassen dürfen keine Beteiligungen an anderen Unternehmen halten, sofern diese Unternehmen nicht operative oder sonstige mit dem Betrieblichen Vorsorgekassengeschäft verbundene Aufgaben wahrnehmen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40094101","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
