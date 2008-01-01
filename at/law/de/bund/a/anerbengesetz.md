@@ -223,13 +223,6 @@ language_status: "official"
 (4) Ob in den Fällen der Abs. 2 und 3 ein Erbhof vorliegt, ist nach den Ergebnissen des vorangegangenen Verlassenschaftsverfahrens zu beurteilen.
 (Anm.: Z 3 Vollziehungsklausel)
 
-## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12160229","since":"1975-01-01"} -->
-
-**Artikel XIII**
-**(Anm.: zu § 21, BGBl. Nr. 106/1958)**
-Gleichzeitig mit dem Inkrafttreten eines Bundesgesetzes, das im Sinne des Artikels 10 Absatz 2 des Bundes-Verfassungsgesetzes in der Fassung dieses Bundesverfassungsgesetzes die Länder in Angelegenheiten des bäuerlichen Anerbenrechtes ermächtigt, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen, tritt die Bezeichnung „(Verfassungsbestimmung)“ in § 21 des Anerbengesetzes, BGBl. Nr. 106/1958, außer Kraft. Der Erlassung eines solchen Bundesgesetzes steht die Verfassungsbestimmung in § 21 des Anerbengesetzes nicht entgegen.
-
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40047050","since":"2005-01-01"} -->
 
