@@ -125,13 +125,13 @@ in Verkehr zu bringen.
 (2) Die Verordnung gemäß Abs.1 ist aufzuheben, wenn die Gefahr, die Anlass für die angeordneten Ausnahmen war, nicht mehr besteht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40074101","since":"2006-01-21"} -->
+<!-- {"label":"§ 8","id":"NOR40087575","since":"2008-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
 
-Meldung von diätetischen Lebensmitteln
-§ 8. (1) Es ist verboten, diätetische Lebensmittel, die nicht einer der in Anhang I der Richtlinie 89/398/EWG vom 3. Mai 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Lebensmittel, die für eine besondere Ernährung bestimmt sind (ABl. Nr. L 186 vom 30. Juni 1989), angeführten Gruppen angehören, vor ihrer Meldung beim Bundesministerium für Gesundheit und Frauen in Verkehr zu bringen.
-(2) Mit der Meldung gemäß Abs. 1 ist ein Muster des für das diätetische Lebensmittel verwendeten Etiketts vorzulegen.
-(3) Die Bundesministerin für Gesundheit und Frauen kann mit Verordnung der Agentur die Entgegennahme der Meldungen gemäß Abs. 1 übertragen und im Einvernehmen mit dem Bundesminister für Finanzen kostendeckende Gebühren hierfür festsetzen.
-(4) Eine Meldung gemäß Abs. 1 ist nicht erforderlich für die Zubereitung von Speisen in Krankenanstalten, Kuranstalten und sonstigen Einrichtungen der Gemeinschaftsversorgung sowie in gewerblichen Betrieben zur Verabreichung durch diese Einrichtungen unmittelbar an den Verbraucher, sofern die Zubereitung nach den Vorgaben eines Arztes oder eines Diätassistenten erfolgt oder der diätetische Zweck deutlich deklariert wird.
+**Meldung von diätetischen Lebensmitteln**
+§8. (1) Es ist verboten, diätetische Lebensmittel, die nicht einer der in Anhang I der Richtlinie 89/398/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Lebensmittel, die für eine besondere Ernährung bestimmt sind, ABl. Nr.L186 vom 30.06.1989, angeführten Gruppen angehören, sowie Säuglingsanfangsnahrung, vor ihrer Meldung beim Bundesministerium für Gesundheit, Familie und Jugend in Verkehr zu bringen.
+(2) Mit der Meldung gemäß Abs.1 ist ein Muster des für das diätetische Lebensmittel verwendeten Etiketts vorzulegen.
+(3) Die Bundesministerin für Gesundheit und Frauen kann mit Verordnung der Agentur die Entgegennahme der Meldungen gemäß Abs.1 übertragen und im Einvernehmen mit dem Bundesminister für Finanzen kostendeckende Gebühren hierfür festsetzen.
+(4) Eine Meldung gemäß Abs.1 ist nicht erforderlich für die Zubereitung von Speisen in Krankenanstalten, Kuranstalten und sonstigen Einrichtungen der Gemeinschaftsversorgung sowie in gewerblichen Betrieben zur Verabreichung durch diese Einrichtungen unmittelbar an den Verbraucher, sofern die Zubereitung nach den Vorgaben eines Arztes oder eines Diätassistenten erfolgt oder der diätetische Zweck deutlich deklariert wird.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40074102","since":"2006-01-21"} -->
@@ -485,7 +485,7 @@ Der Unternehmer hat die Kosten der Maßnahmen zu tragen.
 § 40. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die auf der Grundlage von § 39 erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40080940","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 41","id":"NOR40095646","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Beschlagnahme
 § 41. (1) Die Aufsichtsorgane haben Waren vorläufig zu beschlagnahmen, wenn
@@ -723,7 +723,7 @@ zu verstehen.
 § 60. Für die Behandlung oder Beseitigung von Lebensmitteln tierischer Herkunft, die für den menschlichen Verzehr nicht oder nicht mehr geeignet oder bestimmt sind, sowie für nicht zum menschlichen Verzehr bestimmte tierische Nebenprodukte, die bei der Schlachtung und bei der Bearbeitung von Fleisch anfallen, gelten die Vorschriften des Tiermaterialiengesetzes, BGBl. I Nr. 141/2003, sowie die Verordnung (EG) Nr. 1774/2002.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40074156","since":"2006-01-21"} -->
+<!-- {"label":"§ 61","id":"NOR40074157","since":"2008-01-01"} -->
 
 6. Abschnitt
 Gebühren
@@ -749,6 +749,16 @@ zu entrichten haben.
 **Ausfuhrberechtigung**
 §63. (1) Die Bundesministerin für Gesundheit und Frauen hat mit Verordnung unter Bedachtnahme auf die Rechtsakte der Europäischen Gemeinschaft kostendeckende Gebühren für die Erteilung einer Ausfuhrberechtigung gemäß §51 Abs.1 sowie die Höhe von Verwaltungsabgaben für Kontrollen gemäß §51 Abs.1 und 3, soweit diese über die normale Kontrolltätigkeit gemäß diesem Bundesgesetz hinausgehen, im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
 (2) Die Verwaltungsabgaben sind von der in der Sache in erster Instanz zuständigen Behörde einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde zu tragen hat.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40087582","since":"2008-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+**Schlachttier- und Fleischuntersuchung**
+§64. (1) Der Unternehmer hat für die Schlachttier- und Fleischuntersuchung der in der Verordnung (EG) Nr.854/2004 genannten Tierarten und die amtlichen Hygienekontrollen in Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben gemäß Abschnitt 4 sowie für die Rückstandskontrollen gemäß Abschnitt 5 dieses Hauptstückes Gebühren zu entrichten.
+(2) Gebühren gemäß Abs.1 sind Landes(Gemeinde)abgaben.
+(3) (Grundsatzbestimmung) Die Höhe der Gebühren ist, soweit diese nicht gemäß Abs.4 durch die Bundesministerin für Gesundheit und Frauen festgelegt wird, unter Bedachtnahme auf die Art der Tiere und die Rechtsakte der Europäischen Gemeinschaft unter Beachtung des Kapitels VI und der Anhänge IV und VI der Verordnung (EG) Nr.882/2004 festzusetzen. Eine direkte Verrechnung zwischen Unternehmer und Aufsichtsorgan ist unzulässig. Die Durchführung der Schlachttier- und Fleischuntersuchung in Betrieben gemäß Abs.4 kann vom Nachweis der Zahlung eines angemessenen Vorschusses, spätestens am letzten Werktag vor der Untersuchung, abhängig gemacht werden.
+(4) Die Bundesministerin für Gesundheit und Frauen hat im Einvernehmen mit dem Bundesminister für Finanzen, nach Anhörung der Landeshauptmänner, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und der Österreichischen Tierärztekammer, für Betriebe, die mehr als 1000 Großvieheinheiten Säugetiere oder 150.000 Stück Geflügel jährlich schlachten, oder Zerlegungsbetriebe, die jährlich mehr als 250 Tonnen Fleisch zerlegen, die Gebühr für die routinemäßige Schlachttier- und Fleischuntersuchung gemäß §53 Abs.1, die Probenentnahme und Untersuchung gemäß §55 Abs.1 Z1, für die Hygienekontrollen gemäß §54 und für die Rückstandskontrollen gemäß §56 entsprechend dem Kapitel VI und den Anhängen IV und VI der Verordnung (EG) Nr.882/2004 durch Verordnung festzusetzen. Ebenso sind die Gebühren der Probenahme und der Untersuchung der Proben gemäß §55 Abs.1 Z2 unter Berücksichtigung von §61 Abs.1 Z1 durch Verordnung festzusetzen.
+(5) Die Kosten der in mittelbarer Bundesverwaltung durchzuführenden Untersuchungen und Kontrollen gemäß Abs.1 und der sich aus den Abschnitten 4 und 5 dieses Hauptstückes ergebenden damit im Zusammenhang stehenden Untersuchungen und Kontrollen sowie die Kosten der Aus- und Weiterbildung gemäß §29 Abs.1 und 2 Z2 der amtlichen Tierärzte und amtlichen Fachassistenten sind vom Land zu tragen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40074161","since":"2006-01-21"} -->
@@ -804,7 +814,7 @@ Die Zustimmung des Bundesministeriums für Gesundheit und Frauen ist einzuholen.
 (7) Für andere als in Abs.1 genannte Personen, die bei der Untersuchung der amtlichen Proben tätig sind, gilt Abs.2 sinngemäß in Bezug auf das jeweilige Aufgabengebiet.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40074167","since":"2006-01-21"} -->
+<!-- {"label":"§ 71","id":"NOR40095647","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Kosten der Untersuchung und Begutachtung
 § 71. (1) Wird von einer Privatperson bei Verdacht einer nicht den lebensmittelrechtlichen Vorschriften entsprechenden Ware um eine Untersuchung angesucht, hat sie die Kosten der Untersuchung nur dann zu erstatten, wenn die Untersuchung nicht Anlass zu einer Anzeige gegeben hat.
@@ -984,7 +994,7 @@ bedarf hiezu einer Bewilligung der Bundesministerin für Gesundheit und Frauen.
 § 87. Können die §§ 81 und 82 nur deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist dennoch auf die in den §§ 83 bis 85 vorgesehenen Maßnahmen und auf die Haftung zu erkennen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40074185","since":"2006-01-21"} -->
+<!-- {"label":"§ 88","id":"NOR40095648","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 Örtliche Zuständigkeit
 § 88. Das Strafverfahren und das selbständige Verfahren wegen aller nach diesem Bundesgesetz den Bezirksgerichten zur Bestrafung zugewiesenen strafbaren Handlungen stehen dem Bezirksgericht zu, in dessen Sprengel das Amtsgebäude des Gerichtshofs gelegen ist, in Wien jedoch dem Bezirksgericht Innere Stadt Wien.
