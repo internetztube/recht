@@ -156,10 +156,10 @@ Wurde über einen Bereich ein Platzverbot verhängt, so dürfen militärische Or
 (2) Darüber hinaus dürfen militärische Organe im Wachdienst, sofern nicht Abs. 1 anzuwenden ist, Personen, die sich in einem militärischen Bereich oder im unmittelbaren Nahbereich eines Standortes von Heeresgut ohne ausreichende Begründung aufhalten, nach Maßgabe wichtiger militärischer Erfordernisse aus diesem Bereich wegweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40065384","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40096135","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
 
 **Vorläufige Festnahme**
-§ 11. (1) Militärische Organe im Wachdienst dürfen Personen vorläufig festnehmen, wenn hinreichende Gründe für die Annahme vorliegen, dass diese Personen einen Angriff gegen militärische Rechtsgüter ausführen oder unmittelbar vorher ausgeführt haben, der den Verdacht einer mit gerichtlicher Strafe bedrohten Handlung begründet, für deren Verfolgung der Gerichtshof erster Instanz zuständig ist.
+§ 11. (1) Militärische Organe im Wachdienst dürfen Personen vorläufig festnehmen, wenn hinreichende Gründe für die Annahme vorliegen, dass diese Personen einen Angriff gegen militärische Rechtsgüter ausführen oder unmittelbar vorher ausgeführt haben, der den Verdacht einer mit mehr als sechs Monaten Freiheitsstrafe bedrohten gerichtlich strafbaren Handlung begründet.
 (2) Militärische Organe im Wachdienst dürfen Personen zum Zweck ihrer Vorführung vor die für das Verwaltungsstrafverfahren in erster Instanz zuständige Behörde vorläufig festnehmen, sofern diese Personen auf frischer Tat betreten werden
 - 1. bei einer als Verwaltungsübertretung erklärten Nichtbefolgung eines Verbotes betreffend ein Platzverbot nach § 9 oder
 - 2. bei einer Verwaltungsübertretung nach § 5 des Sperrgebietsgesetzes 2002 (SperrGG 2002), BGBl. I Nr. 38.
@@ -170,7 +170,7 @@ Wurde über einen Bereich ein Platzverbot verhängt, so dürfen militärische Or
   - b) eine Wegweisung aus dem betreffenden Bereich zur Verhinderung der Fortsetzung oder Wiederholung der strafbaren Handlung nicht ausreicht.
 (4) Der Festgenommene ist unter Achtung seines Ehrgefühles und seiner Menschenwürde sowie mit möglichster Schonung seiner Person zu behandeln. Bei einer Festnahme ist besonders darauf zu achten, dass Eingriffe in die Rechtssphäre des Betroffenen die Verhältnismäßigkeit wahren.
 (5) Der Festgenommene ist unverzüglich zu überstellen
-- 1. im Fall des Abs. 1 dem zur Verfolgung der gerichtlich strafbaren Handlung zuständigen Gerichtshof erster Instanz oder
+- 1. im Fall des Abs. 1 dem zur Verfolgung der gerichtlich strafbaren Handlung zuständigen Gericht oder
 - 2. im Fall des Abs. 2 der für das Verwaltungsstrafverfahren in erster Instanz zuständigen Behörde.
 Im Falle des Abs. 1 ist vor einer solchen Überstellung unverzüglich der Staatsanwalt zu verständigen. Erklärt dieser, dass er keinen Antrag auf Verhängung der Untersuchungshaft stellen werde, so ist der Festgenommene sogleich freizulassen. In allen Fällen ist der Festgenommene unverzüglich freizulassen, wenn der Grund der Festnahme schon vor der Überstellung wegfällt. Er darf durch militärische Organe in keinem Fall länger als 24 Stunden festgehalten werden.
 (6) Der Festgenommene ist ehestens, wenn möglich bereits bei seiner Festnahme, über die diesbezüglich relevanten Gründe und die gegen ihn erhobenen Anschuldigungen zu unterrichten. Er hat das Recht, dass auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl von der Festnahme verständigt werden
@@ -364,7 +364,7 @@ Bei der Einbeziehung von Daten in eine Verlässlichkeitsprüfung ist die Verhäl
 (3) Im Falle einer Verlässlichkeitsprüfung nach § 23 Abs. 3 Z 1 haben sich die Ermittlungen auf die Überprüfung der Verlässlichkeitserklärung zu beschränken. Widersprechen die Ergebnisse solcher Ermittlungen der Verlässlichkeitserklärung, so ist dem Betroffenen Gelegenheit zu einer Äußerung zu geben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40065385","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
+<!-- {"label":"§ 25","id":"NOR40096136","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
 
 **Übermittlung**
 § 25. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen Daten übermitteln
@@ -374,7 +374,7 @@ Bei der Einbeziehung von Daten in eine Verlässlichkeitsprüfung ist die Verhäl
   - a) auf einer völkerrechtlichen Verpflichtung beruht oder
   - b) eine wesentliche Voraussetzung für die Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr darstellt.
 (1a) Eine Datenübermittlung ist jedenfalls unzulässig, sofern
-- 1. für die übermittelnde Stelle Hinweise bestehen, dass hiedurch der Schutz des Redaktionsgeheimnisses nach § 31 Abs. 1 des Mediengesetzes, BGBl. Nr. 314/1981, umgangen würde, oder
+- 1. für die übermittelnde Stelle Hinweise bestehen, dass hiedurch der Schutz des Redaktionsgeheimnisses nach § 31 Abs. 1 des Mediengesetzes (MedienG), BGBl. Nr. 314/1981, umgangen würde, oder
 - 2. durch ein Bekanntwerden der Daten die nationale Sicherheit oder die Sicherheit von Personen gefährdet würde.
 Die Unzulässigkeit einer Datenübermittlung nach Z 2 gilt nicht hinsichtlich anderer militärischer Dienststellen.
 (2) Eine Übermittlung nach Abs. 1 Z 3 darf, soweit dies zur Gewährleistung der Beachtung von Grundsätzen des Datenschutzes erforderlich ist, unter Auflagen geschehen. Eine solche Übermittlung ist jedenfalls unzulässig, sofern Grund zur Annahme besteht, dass
@@ -536,10 +536,10 @@ Diese allgemeine Bekanntmachung ist nach Maßgabe der jeweiligen militärischen 
 (4) Ein Bereitstellungsbescheid wird durch jegliche Aufhebung einer Leistungsanforderung nicht berührt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40010956","since":"2001-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR40096137","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
 
 **Verfahrensrechtliche Sonderregelungen**
-§ 35. (1) Kann ein Leistungsbescheid oder ein Vollzugsbescheid nach den Bestimmungen des Zustellgesetzes, BGBl. Nr. 200/1982, nicht ohne eine den Zweck der Leistungsanforderung gefährdende Verzögerung zugestellt werden, so ist die rechtswirksame Zustellung eines solchen Bescheides an
+§ 35. (1) Kann ein Leistungsbescheid oder ein Vollzugsbescheid nach den Bestimmungen des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, nicht ohne eine den Zweck der Leistungsanforderung gefährdende Verzögerung zugestellt werden, so ist die rechtswirksame Zustellung eines solchen Bescheides an
 - 1. den Leistungspflichtigen oder
 - 2. den jeweiligen Inhaber des Leistungsgegenstandes oder
 - 3. den Leiter oder Stellvertreter oder einen sonstigen Funktionsträger mit maßgeblichem Einfluss auf die Führung einer Arbeitsstätte eines zu einer Werkleistung herangezogenen Unternehmens
@@ -813,14 +813,14 @@ Davon ausgenommen ist die Beurteilung der Rechtmäßigkeit der Datenermittlung d
 Diese Beschwerdemöglichkeit kann sowohl zugunsten als auch zum Nachteil des Betroffenen ausgeübt werden. Die Beschwerdefrist beginnt mit der Zustellung der anzufechtenden Entscheidung.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40079923","since":"2006-07-25","amended_by":"BGBl. I Nr. 115/2006"} -->
+<!-- {"label":"§ 57","id":"NOR40096138","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
 
 **3. Hauptstück**
 **Rechtsschutz im Bereich der Nachrichtendienste**
 **Rechtsschutzbeauftragter**
-§ 57. (1) (Verfassungsbestimmung) Zur Prüfung der Rechtmäßigkeit von Maßnahmen der nachrichtendienstlichen Aufklärung und Abwehr ist beim Bundesminister für Landesverteidigung ein Rechtsschutzbeauftragter mit zwei Stellvertretern eingerichtet, die bei der Besorgung der ihnen nach diesem Bundesgesetz zukommenden Aufgaben unabhängig und weisungsfrei sind und der Amtsverschwiegenheit unterliegen. Der Rechtsschutzbeauftragte und seine Stellvertreter haben gleiche Rechte und Pflichten. Sie werden vom Bundespräsidenten auf Vorschlag der Bundesregierung nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes auf die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
+§ 57. (1) Zur Prüfung der Rechtmäßigkeit von Maßnahmen der nachrichtendienstlichen Aufklärung und Abwehr ist beim Bundesminister für Landesverteidigung ein Rechtsschutzbeauftragter mit zwei Stellvertretern eingerichtet, die bei der Besorgung der ihnen nach diesem Bundesgesetz zukommenden Aufgaben unabhängig und weisungsfrei sind und der Amtsverschwiegenheit unterliegen. Der Rechtsschutzbeauftragte und seine Stellvertreter haben gleiche Rechte und Pflichten. Sie werden vom Bundespräsidenten auf Vorschlag der Bundesregierung nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes auf die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
 (2) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf den Gebieten der Grund- und Freiheitsrechte sowie der militärischen Landesverteidigung aufweisen. Sie müssen mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Nicht bestellt werden dürfen Soldaten sowie alle im Zuständigkeitsbereich des Bundesministers für Landesverteidigung Dienst versehende Bundesbedienstete außerhalb des Präsenzstandes. Die Bestellung erlischt bei Verzicht oder im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung. Besteht ein Grund die volle Unbefangenheit des Rechtsschutzbeauftragten in Zweifel zu ziehen, so hat sich dieser des Einschreitens in der Sache zu enthalten.
-(3) Der Bundesminister für Landesverteidigung hat dem Rechtsschutzbeauftragten das zur Bewältigung seiner administrativen Tätigkeit notwendige Personal zur Verfügung zu stellen und für seine Sacherfordernisse aufzukommen. Dem Rechtsschutzbeauftragten gebührt für die Erfüllung seiner Aufgaben eine Entschädigung. Der Bundesminister für Landesverteidigung hat mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
+(3) Der Bundesminister für Landesverteidigung hat dem Rechtsschutzbeauftragten das zur Bewältigung seiner administrativen Tätigkeit notwendige Personal zur Verfügung zu stellen und für seine Sacherfordernisse aufzukommen. Das zur Verfügung gestellte Personal ist bei Tätigkeiten in Angelegenheiten des Rechtsschutzbeauftragten ausschließlich an dessen Weisungen gebunden. Dem Rechtsschutzbeauftragten gebührt für die Erfüllung seiner Aufgaben eine Entschädigung. Der Bundesminister für Landesverteidigung hat mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 (4) Dem Rechtsschutzbeauftragten sind zur Wahrnehmung seiner Aufgaben jederzeit Einsicht in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren, auf Verlangen Abschriften oder Kopien einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen. Insofern kann ihm gegenüber Amtsverschwiegenheit nicht geltend gemacht werden. Dies gilt jedoch nicht für Auskünfte und Unterlagen über die Identität von Personen oder über Quellen, deren Bekannt werden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde, und für Abschriften und Kopien, wenn das Bekannt werden der Information die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde.
 (4a) Dem Rechtsschutzbeauftragten ist jederzeit Gelegenheit zu geben, die Durchführung der von ihm zu kontrollierenden Maßnahmen zu überwachen und alle Räume zu betreten, in denen Aufnahmen oder sonstige Überwachungsergebnisse aufbewahrt werden. Darüber hinaus hat er die Einhaltung der Pflicht zur Richtigstellung oder Löschung nach den datenschutzrechtlichen Bestimmungen zu überwachen.
 (5) Der Rechtsschutzbeauftragte hat dem Bundesminister für Landesverteidigung jährlich bis spätestens 31. März einen Bericht über seine Tätigkeit im abgelaufenen Jahr zu erstatten. Diesen Bericht hat der Bundesminister für Landesverteidigung dem ständigen Unterausschuss des Nationalrates zur Prüfung von nachrichtendienstlichen Maßnahmen zur Sicherung der militärischen Landesverteidigung auf dessen Verlangen im Rahmen des Auskunfts- und Einsichtsrechtes nach Art. 52a Abs. 2 B-VG zugänglich zu machen.
@@ -877,10 +877,10 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (4) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40079924","since":"2006-07-25","amended_by":"BGBl. I Nr. 115/2006"} -->
+<!-- {"label":"§ 62","id":"NOR40096140","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
 
 **Übergangsbestimmungen**
-§ 62. (1) Verfahren nach dem Militärleistungsgesetz, die bis zum Ablauf des 30. Juni 2001 noch nicht rechtskräftig abgeschlossen wurden, sind nach der ab diesem Zeitpunkt geltenden Rechtslage fortzuführen.
+§ 62. (1) (Anm.: aufgehoben durch BGBl. I Nr. 18/2008)
 (2) Bescheide nach dem Militärleistungsgesetz, die vor Ablauf des 30. Juni 2001 erlassen wurden, gelten als Bescheide nach diesem Bundesgesetz.
 (3) Ein Ersatz von Schäden nach § 43 gebührt nur für solche Fälle, in denen die Befugnisausübung nach Ablauf des 30. Juni 2001 erfolgte.
 (3a) Der nach § 57 Abs. 1 in der vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 115/2006 geltenden Fassung bestellte Rechtsschutzbeauftragte und seine Stellvertreter gelten bis zur Neu- oder Wiederbestellung als nach § 57 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2006 bestellt. Bis spätestens 1. Jänner 2007 ist eine Neu- oder Wiederbestellung des Rechtsschutzbeauftragten und seiner Stellvertreter nach § 57 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2006 vorzunehmen.
