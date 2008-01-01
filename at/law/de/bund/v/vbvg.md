@@ -13,13 +13,13 @@ language_status: "official"
 # Verbandsverantwortlichkeitsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40071332","since":"2006-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40095468","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich und Begriffsbestimmungen**
 **Verbände**
 § 1. (1) Dieses Bundesgesetz regelt, unter welchen Voraussetzungen Verbände für Straftaten verantwortlich sind und wie sie sanktioniert werden, sowie das Verfahren, nach dem die Verantwortlichkeit festgestellt und Sanktionen auferlegt werden. Straftat im Sinne dieses Gesetzes ist eine nach einem Bundes- oder Landesgesetz mit gerichtlicher Strafe bedrohte Handlung; auf Finanzvergehen ist dieses Bundesgesetz jedoch nur insoweit anzuwenden, als dies im Finanzstrafgesetz, BGBl. Nr. 129/1958, vorgesehen ist.
-(2) Verbände im Sinne dieses Gesetzes sind juristische Personen sowie Personenhandelsgesellschaften, Eingetragene Erwerbsgesellschaften und Europäische wirtschaftliche Interessenvereinigungen.
+(2) Verbände im Sinne dieses Gesetzes sind juristische Personen sowie eingetragene Personengesellschaften und Europäische wirtschaftliche Interessenvereinigungen.
 (3) Keine Verbände im Sinne dieses Gesetzes sind
 - 1. die Verlassenschaft;
 - 2. Bund, Länder, Gemeinden und andere juristische Personen, soweit sie in Vollziehung der Gesetze handeln;
@@ -156,42 +156,42 @@ fünf Jahre
   - – in allen übrigen Fällen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40071344","since":"2006-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40095471","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **3. Abschnitt**
 **Verfahren gegen Verbände**
 **Einleitung des Verfahrens**
 § 13. (1) Sobald sich auf Grund bestimmter Tatsachen der Verdacht ergibt, dass ein Verband für eine von Amts wegen zu verfolgende Straftat verantwortlich sein könnte (§ 3), hat die Staatsanwaltschaft Ermittlungen zur Feststellung dieser Verantwortlichkeit einzuleiten oder einen Antrag auf Verhängung einer Verbandsgeldbuße bei Gericht einzubringen. Der Verband hat im Verfahren die Rechte des Beschuldigten (belangter Verband).
-(2) Ist eine Straftat nur auf Verlangen des Verletzten zu verfolgen, so gilt § 46 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 164/2004, mit der Maßgabe, dass die Frist von sechs Wochen mit dem Tag beginnt, an dem der zur Privatanklage berechtigten Person ein hinlänglicher Verdacht bekannt geworden ist, dass ein Verband für die von ihm zu verfolgende Straftat verantwortlich sein könnte (§ 3).
+(2) Ist eine Straftat nur auf Verlangen des Opfers zu verfolgen, so ist § 71 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40071345","since":"2006-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40095472","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Anwendung der Bestimmungen über das Strafverfahren**
 § 14. (1) Für Verfahren auf Grund dieses Bundesgesetzes gelten die allgemeinen Vorschriften über das Strafverfahren, soweit sie nicht ausschließlich auf natürliche Personen anwendbar sind und sich aus den folgenden Bestimmungen nichts anderes ergibt.
 (2) Verfahren gegen Verbände gelten im Sinne der Bestimmungen des Gerichtsorganisationsgesetzes, des Staatsanwaltschaftsgesetzes und der Geschäftsordnung für die Gerichte I. und II. Instanz als Strafsachen.
-(3) Die Begriffe „strafbare Handlung“, „Vergehen“ und „Verbrechen“ in den in Abs. 1 und 2 genannten Bestimmungen sind als Bezugnahme auf Straftaten zu verstehen, für die der Verband verantwortlich sein könnte (§ 3); die Begriffe „Verdächtiger“, „Beschuldigter“ und „Angeklagter“ als Bezugnahme auf den belangten Verband (§ 13); der Begriff „Strafe“ als Bezugnahme auf die Verbandsgeldbuße.
+(3) Die Begriffe „strafbare Handlung“, „Vergehen“ und „Verbrechen“ in den in Abs. 1 und 2 genannten Bestimmungen sind als Bezugnahme auf Straftaten zu verstehen, für die der Verband verantwortlich sein könnte (§ 3); die Begriffe „Beschuldigter“ und „Angeklagter“ als Bezugnahme auf den belangten Verband (§ 13); der Begriff „Strafe“ als Bezugnahme auf die Verbandsgeldbuße.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40071346","since":"2006-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40095476","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Zuständigkeit**
-§ 15. (1) Die Zuständigkeit des Gerichtes für die der Straftat verdächtige oder beschuldigte natürliche Person begründet auch die Zuständigkeit für das Verfahren gegen den belangten Verband. Die Verfahren sind in der Regel gemeinsam zu führen (§§ 56, 57 StPO). Dem Verband kommen auch im Verfahren gegen die natürliche Person die Rechte des Beschuldigten zu.
-(2) Wird das Verfahren gegen den belangten Verband nicht gemeinsam mit jenem gegen die natürliche Person geführt, so sind die §§ 52 und 54 StPO mit der Maßgabe anzuwenden, dass sich die Zuständigkeit nach dem Sitz des belangten Verbandes, besteht ein solcher im Inland nicht, nach dem Ort des Betriebes oder der Niederlassung richtet. Kann auf diese Weise die Zuständigkeit eines inländischen Gerichtes nicht begründet werden, so ist das Landesgericht für Strafsachen Wien oder das Bezirksgericht Innere Stadt Wien zuständig.
+§ 15. (1) Die Zuständigkeit der Staatsanwaltschaft oder des Gerichts für die der Straftat verdächtige natürliche Person begründet auch die Zuständigkeit für das Verfahren gegen den belangten Verband, wobei die Ermittlungsverfahren von derselben Staatsanwaltschaft und die Hauptverfahren vom selben Gericht gemeinsam zu führen sind (§§ 26, 37 StPO). Dem Verband kommen auch im Verfahren gegen die natürliche Person die Rechte des Beschuldigten zu.
+(2) Unter den Voraussetzungen des § 27 StPO ist auch eine getrennte Führung der Verfahren zulässig. Ist dies der Fall, sind die §§ 25 Abs. 2 und 36 Abs. 3 StPO mit der Maßgabe anzuwenden, dass sich die Zuständigkeit nach dem Sitz des belangten Verbandes, besteht ein solcher im Inland nicht, nach dem Ort des Betriebes oder der Niederlassung richtet. Kann auf diese Weise eine inländische Zuständigkeit nicht begründet werden, so ist für das Ermittlungsverfahren die Staatsanwaltschaft Wien und für das Hauptverfahren das Landesgericht für Strafsachen Wien oder das Bezirksgericht Innere Stadt Wien zuständig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40071347","since":"2006-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40095479","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Zustellung und notwendige Verteidigung**
-§ 16. (1) Die Verständigung von der Einleitung des Verfahrens, der Antrag auf Verhängung einer Geldbuße, die Ladung zur Hauptverhandlung und das Abwesenheitsurteil sind in jedem Fall dem belangten Verband selbst zu eigenen Handen eines Mitglieds des zur Vertretung nach außen berufenen Organs zuzustellen.
+§ 16. (1) Die Verständigung darüber, dass ein Ermittlungsverfahren geführt wird (§ 50 StPO), der Antrag auf Verhängung einer Geldbuße, die Ladung zur Hauptverhandlung in erster Instanz, das Abwesenheitsurteil sowie Verständigungen und Mitteilungen nach den §§ 200 Abs. 4, 201 Abs. 1 und 4 sowie 203 Abs. 1 und 3 StPO sind dem belangten Verband selbst zu eigenen Handen eines Mitglieds des zur Vertretung nach außen berufenen Organs zuzustellen.
 (2) Stehen sämtliche Mitglieder des zur Vertretung nach außen befugten Organs selbst im Verdacht, die Straftat begangen zu haben, so hat das Gericht dem belangten Verband von Amts wegen einen Verteidiger beizugeben. Dieser hat auch die nach der Art des Verbandes erforderlichen Schritte zur Bewirkung einer ordnungsgemäßen Vertretung des Verbandes zu setzen, wie die Verständigung oder Einberufung von geeigneten Organen, Eigentümern oder Mitgliedern. Die Bestellung endet mit dem Einschreiten eines Vertreters oder eines gewählten Verteidigers.
 (3) Wurde einem belangten Verband wirksam zugestellt, so gilt im Anwendungsbereich von § 10 auch die Bekanntgabe an den Rechtsnachfolger als erfolgt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40071348","since":"2006-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40095480","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Vernehmung als Beschuldigter**
-§ 17. (1) Die Entscheidungsträger des Verbandes sowie jene Mitarbeiter, die im Verdacht stehen, die Straftat begangen zu haben, oder wegen der Straftat bereits verurteilt sind, sind als Beschuldigte zu laden und zu vernehmen. § 455 Abs. 2 StPO ist anzuwenden.
+§ 17. (1) Die Entscheidungsträger des Verbandes sowie jene Mitarbeiter, die im Verdacht stehen, die Straftat begangen zu haben, oder wegen der Straftat bereits verurteilt sind, sind als Beschuldigte zu laden und zu vernehmen. § 455 Abs. 2 und 3 StPO ist anzuwenden.
 (2) Dem Entscheidungsträger oder Mitarbeiter ist vor Beginn der Vernehmung mitzuteilen, welche Straftat dem Verband zur Last gelegt wird. Sodann ist er darüber zu belehren, dass er berechtigt sei, sich zur Sache zu äußern oder nicht auszusagen und sich zuvor mit einem Verteidiger zu beraten. Er ist auch darauf aufmerksam zu machen, dass seine Aussage seiner Verteidigung und jener des belangten Verbandes dienen, aber auch als Beweis gegen ihn und gegen den Verband Verwendung finden könne.
 
 ## § 18
@@ -206,28 +206,28 @@ fünf Jahre
 geboten erscheint.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40071350","since":"2006-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40095482","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Rücktritt von der Verfolgung (Diversion)**
-§ 19. (1) Steht auf Grund hinreichend geklärten Sachverhalts fest, dass ein Zurücklegen der Anzeige oder ein Vorgehen nach § 18 nicht in Betracht kommt, und liegen die in § 90a Abs. 2 Z 1 und 3 StPO genannten Voraussetzungen vor, so hat der Staatsanwalt von der Verfolgung eines belangten Verbandes wegen der Verantwortlichkeit für eine Straftat zurückzutreten, wenn der Verband den aus der Tat entstandenen Schaden gut macht sowie andere Tatfolgen beseitigt und dies unverzüglich nachweist und wenn die Verhängung einer Verbandsgeldbuße im Hinblick auf
-- 1. die Zahlung eines Geldbetrages, der in Höhe von bis zu 50 Tagessätzen zuzüglich der im Fall einer Verurteilung zu ersetzenden Kosten des Verfahrens festzusetzen ist (§ 90c StPO),
-- 2. eine zu bestimmende Probezeit von bis zu drei Jahren, soweit möglich und zweckmäßig in Verbindung mit der ausdrücklich erklärten Bereitschaft des Verbandes, eine oder mehrere der in § 8 Abs. 3 genannten Maßnahmen zu ergreifen (§ 90f StPO), oder
-- 3. die ausdrückliche Erklärung des Verbandes, innerhalb einer zu bestimmenden Frist von höchstens sechs Monaten unentgeltlich bestimmte gemeinnützige Leistungen zu erbringen (§ 90d StPO),
-nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband verantwortlich gemacht werden kann (§ 3), und der Begehung von Straftaten im Rahmen der Tätigkeit anderer Verbände entgegenzuwirken. § 90e Abs. 1 StPO ist nicht anzuwenden.
-(2) Das Gericht hat Abs. 1 unter den dort genannten Voraussetzungen sinngemäß anzuwenden und nach Einleitung der Voruntersuchung oder Einbringung des Antrags auf Verhängung einer Verbandsgeldbuße das Verfahren gegen den Verband bis zum Schluss der Hauptverhandlung mit Beschluss einzustellen (§ 90b StPO).
+§ 19. (1) Steht auf Grund hinreichend geklärten Sachverhalts fest, dass eine Einstellung des Verfahrens nach den §§ 190 bis 192 StPO oder ein Vorgehen nach § 18 nicht in Betracht kommt, und liegen die in § 198 Abs. 2 Z 1 und 3 StPO genannten Voraussetzungen vor, so hat die Staatsanwaltschaft von der Verfolgung eines belangten Verbandes wegen der Verantwortlichkeit für eine Straftat zurückzutreten, wenn der Verband den aus der Tat entstandenen Schaden gut macht sowie andere Tatfolgen beseitigt und dies unverzüglich nachweist und wenn die Verhängung einer Verbandsgeldbuße im Hinblick auf
+- 1. die Zahlung eines Geldbetrages, der in Höhe von bis zu 50 Tagessätzen zuzüglich der im Fall einer Verurteilung zu ersetzenden Kosten des Verfahrens festzusetzen ist (§ 200 StPO),
+- 2. eine zu bestimmende Probezeit von bis zu drei Jahren, soweit möglich und zweckmäßig in Verbindung mit der ausdrücklich erklärten Bereitschaft des Verbandes, eine oder mehrere der in § 8 Abs. 3 genannten Maßnahmen zu ergreifen (§ 203 StPO), oder
+- 3. die ausdrückliche Erklärung des Verbandes, innerhalb einer zu bestimmenden Frist von höchstens sechs Monaten unentgeltlich bestimmte gemeinnützige Leistungen zu erbringen (§ 202 StPO),
+nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband verantwortlich gemacht werden kann (§ 3), und der Begehung von Straftaten im Rahmen der Tätigkeit anderer Verbände entgegenzuwirken. § 202 Abs. 1 StPO ist nicht anzuwenden.
+(2) Nach Einbringung des Antrags auf Verhängung einer Verbandsgeldbuße wegen Begehung einer strafbaren Handlung, die von Amts wegen zu verfolgen ist, hat das Gericht Abs. 1 sinngemäß anzuwenden und das Verfahren gegen den Verband unter den für die Staatsanwaltschaft geltenden Voraussetzungen bis zum Schluss der Hauptverhandlung mit Beschluss einzustellen (§ 199 StPO).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40071351","since":"2006-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40095484","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Einstweilige Verfügungen**
-§ 20. Ist ein belangter Verband dringend verdächtig, für eine bestimmte Straftat verantwortlich zu sein, und ist anzunehmen, dass über ihn eine Verbandsgeldbuße verhängt werden wird, so hat der Untersuchungsrichter auf Antrag der Staatsanwaltschaft zur Sicherung der Geldbuße eine einstweilige Verfügung zu erlassen, wenn und soweit auf Grund bestimmter Tatsachen zu befürchten ist, dass andernfalls die Einbringung gefährdet oder wesentlich erschwert wäre. Im Übrigen ist § 144a Abs. 1 letzter Satz und Abs. 2 bis 7 StPO anzuwenden.
+§ 20. Ist ein belangter Verband dringend verdächtig, für eine bestimmte Straftat verantwortlich zu sein, und ist anzunehmen, dass über ihn eine Verbandsgeldbuße verhängt werden wird, so hat das Gericht auf Antrag der Staatsanwaltschaft zur Sicherung der Geldbuße eine Beschlagnahme gemäß §§ 109 Z 2 und 115 Abs. 1 Z 3 StPO anzuordnen, wenn und soweit auf Grund bestimmter Tatsachen zu befürchten ist, dass andernfalls die Einbringung gefährdet oder wesentlich erschwert würde. Im Übrigen ist § 115 Abs. 4 bis 6 StPO anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40071352","since":"2006-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40095485","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Antrag auf Verhängung einer Verbandsgeldbuße**
 § 21. (1) Das Hauptverfahren wird durch den Antrag auf Verhängung einer Verbandsgeldbuße eingeleitet, auf den im Verfahren vor dem Landesgericht als Geschworenen- oder Schöffengericht die Bestimmungen über die Anklageschrift, im Verfahren vor dem Landesgericht als Einzelrichter oder dem Bezirksgericht jedoch die Bestimmungen über den Strafantrag anzuwenden sind. In jedem Fall ist jedoch der Sachverhalt zusammenzufassen und zu beurteilen, aus dem sich die Verantwortlichkeit des Verbandes (§ 3) ergibt.
-(2) Der Antrag auf Verhängung einer Verbandsgeldbuße ist mit der Anklage oder dem Strafantrag gegen natürliche Personen zu verbinden, wenn die Verfahren gemeinsam geführt werden können (§ 15 Abs. 1).
+(2) Der Antrag auf Verhängung einer Verbandsgeldbuße ist mit der Anklageschrift oder dem Strafantrag gegen natürliche Personen zu verbinden, wenn die Verfahren gemeinsam geführt werden können (§ 15 Abs. 1).
 (3) Kann das Verfahren gegen den belangten Verband nicht gemeinsam mit jenem gegen die natürliche Person geführt werden, so hat der Ankläger einen selbstständigen Antrag auf Verhängung einer Verbandsgeldbuße zu stellen. Über einen solchen Antrag hat das Gericht in einem selbstständigen Verfahren nach öffentlicher mündlicher Verhandlung durch Urteil zu entscheiden.
 
 ## § 22
@@ -241,10 +241,10 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 (5) Die Urteilsausfertigung muss die in § 270 Abs. 2 StPO sowie in Abs. 4 angeführten Inhalte haben.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40071354","since":"2006-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40095489","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Hauptverhandlung und Urteil in Abwesenheit**
-§ 23. Ist der belangte Verband in der Hauptverhandlung nicht vertreten, so kann das Gericht die Hauptverhandlung durchführen, die Beweise aufnehmen und das Urteil verkünden, jedoch bei sonstiger Nichtigkeit nur dann, wenn die Vorladung zur Hauptverhandlung wirksam zugestellt wurde und in der Vorladung diese Rechtsfolgen angedroht wurden. Das Urteil ist in diesem Fall dem Verband durch Zustellung einer Ausfertigung bekannt zu machen.
+§ 23. Ist der belangte Verband in der Hauptverhandlung nicht vertreten, so kann das Gericht die Hauptverhandlung durchführen, die Beweise aufnehmen und das Urteil fällen, jedoch bei sonstiger Nichtigkeit nur dann, wenn die Ladung zur Hauptverhandlung wirksam zugestellt wurde und in der Ladung diese Rechtsfolgen angedroht wurden. Das Urteil ist in diesem Fall dem Verband in seiner schriftlichen Ausfertigung zuzustellen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40071355","since":"2006-01-01"} -->
@@ -253,13 +253,13 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 § 24. Gegen Urteile, die über einen Verband ergangen sind, stehen – auch im Falle des selbstständigen Verfahrens – die in der StPO gegen Urteile vorgesehenen Rechtsmittel und Rechtsbehelfe offen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40071356","since":"2006-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40095492","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Verfahren bei Widerruf einer bedingten Nachsicht**
-§ 25. Für einen Widerruf der bedingten Nachsicht nach § 9 Abs. 1 ist § 494a StPO mit der Maßgabe anzuwenden, dass das Bezirksgericht als erkennendes Gericht nur zuständig ist, wenn die Buße oder deren Teil 55 Tagessätze nicht übersteigt; der Einzelrichter beim Gerichtshof erster Instanz nur, wenn die Buße oder deren Teil 100 Tagessätze nicht übersteigt.
+§ 25. Für einen Widerruf der bedingten Nachsicht nach § 9 Abs. 1 ist § 494a StPO mit der Maßgabe anzuwenden, dass das Bezirksgericht als erkennendes Gericht nur zuständig ist, wenn die Buße oder deren Teil 55 Tagessätze nicht übersteigt; der Einzelrichter beim Landesgericht nur, wenn die Buße oder deren Teil 100 Tagessätze nicht übersteigt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40095494","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40095495","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Verständigung der zuständigen Verwaltungs- oder Aufsichtsbehörde**
 § 26. (1) Von der Einleitung und der Beendigung eines Verfahrens gegen einen Verband hat das Gericht die für den betroffenen Tätigkeitsbereich zuständige Verwaltungs- oder Aufsichtsbehörde zu verständigen und ihr eine Ausfertigung des Beschlusses, mit dem das Verfahren eingestellt wird, oder des Urteils zu übermitteln.
