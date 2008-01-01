@@ -39,14 +39,15 @@ language_status: "official"
 § 5. Die Kanzleigeschäfte der Notariatsprüfungskommissionen werden von den Oberlandesgerichten geführt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12034189","since":"1988-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40095108","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 6. Über die Zulassung zu den Teilprüfungen der Notariatsprüfung entscheidet auf Antrag des Prüfungswerbers der Präses der Kommission im Einvernehmen mit der Notariatskammer, in deren Liste der Prüfungswerber eingetragen ist oder zuletzt war. Auf begründeten Antrag ist die Ablegung der Prüfung vor der Notariatsprüfungskommission am Sitz eines anderen Oberlandesgerichts zu bewilligen.
+§ 6. (1) Über die Zulassung zu den Teilprüfungen der Notariatsprüfung entscheidet auf Antrag des Prüfungswerbers der Präses der Kommission im Einvernehmen mit der Notariatskammer, in deren Liste der Prüfungswerber eingetragen ist oder zuletzt war. Auf begründeten Antrag ist die Ablegung der Prüfung vor der Notariatsprüfungskommission am Sitz eines anderen Oberlandesgerichts zu bewilligen.
+(2) Der Antrag auf Zulassung zu den Teilprüfungen kann jeweils frühestens sechs Monate vor Erfüllung der zeitlichen Voraussetzungen nach § 2 Abs. 1 gestellt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12034190","since":"1988-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40095109","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 7. Dem Antrag auf Zulassung zu den Teilprüfungen der Notariatsprüfung sind beizuschließen Geburtsurkunde, Staatsbürgerschaftsnachweis, Nachweis der Zurücklegung des Studiums der Rechtswissenschaften im Sinn des § 6 Abs. 1 lit. b der Notariatsordnung, die Bestätigung der Notariatskammer über die praktische Verwendung des Prüfungswerbers und über die Teilnahme an den für Notariatskandidaten verbindlichen Ausbildungsveranstaltungen, der Beleg über die Einzahlung der Prüfungsgebühr, dem Antrag auf Zulassung zur zweiten Teilprüfung auch das Zeugnis über die erste Teilprüfung.
+§ 7. Dem Antrag auf Zulassung zu den Teilprüfungen der Notariatsprüfung sind beizuschließen Geburtsurkunde, Staatsbürgerschaftsnachweis, Nachweis des Abschlusses eines Studiums des österreichischen Rechts (§ 6a NO), die Bestätigung der Notariatskammer über die praktische Verwendung des Prüfungswerbers und über die Teilnahme an den für Notariatskandidaten verbindlichen Ausbildungsveranstaltungen, der Beleg über die Einzahlung der Prüfungsgebühr, dem Antrag auf Zulassung zur zweiten Teilprüfung auch das Zeugnis über die erste Teilprüfung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12034191","since":"1988-01-01"} -->
@@ -69,22 +70,22 @@ language_status: "official"
 § 11. Der Prüfungssenat besteht aus vier Mitgliedern, und zwar dem Präses oder seinem Stellvertreter als Vorsitzendem, einem weiteren Mitglied aus dem Kreis der Richter und zwei Mitgliedern aus dem Kreis der von der im § 6 genannten Notariatskammer gewählten Notare; sind der Präses und sein Stellvertreter verhindert, so tritt an deren Stelle der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der Richter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12040936","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 12","id":"NOR40095110","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 12. (1) Der Vorsitzende des Prüfungssenats hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Die Aufgabe für die schriftliche Prüfung der ersten Teilprüfung aus dem Strafrecht ist von den Mitgliedern des Prüfungssenats aus dem Kreis der Richter auszuwählen, die anderen Aufgaben für die schriftliche Prüfung der ersten Teilprüfung und die Aufgaben für die schriftliche Prüfung der zweiten Teilprüfung sind von den Mitgliedern des Prüfungssenats aus dem Kreis der Notare auszuwählen.
-(2) Die Rechtsgebiete gemäß § 20 Abs. 1 Z 2, 3 und 6, Abs. 2 Z 2, 4 bis 8 sind jedenfalls von den Notaren zu prüfen.
+§ 12. (1) Der Vorsitzende des Prüfungssenats hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Die Aufgabe für die schriftliche Prüfung der ersten Teilprüfung aus dem österreichischen Grundbuchs- oder Firmenbuchrecht ist von den Mitgliedern des Prüfungssenats aus dem Kreis der Richter auszuwählen, die anderen Aufgaben für die schriftliche Prüfung der ersten Teilprüfung und die Aufgaben für die schriftliche Prüfung der zweiten Teilprüfung sind von den Mitgliedern des Prüfungssenats aus dem Kreis der Notare auszuwählen.
+(2) Die Rechtsgebiete gemäß § 20 Abs. 1 Z 2, 3 und 6, Abs. 2 Z 3 und 5 bis 7 sind jedenfalls von den Notaren zu prüfen.
 (3) Bei den mündlichen Prüfungen sind die Mitglieder des Prüfungssenats berechtigt, Fragen auch aus den von ihnen nicht übernommenen Prüfungsgegenständen zu stellen, sofern sie mit ihrem Prüfungsgegenstand in Zusammenhang stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12034196","since":"1988-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40095111","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 13. (1) Bei der schriftlichen Prüfung der ersten Teilprüfung hat der Prüfungswerber folgende Aufgaben auszuarbeiten:
-- 1. Eine Urkunde aus dem Bereich der Tätigkeit der Notare als Gerichtskommissäre, eine letztwillige Anordnung, einen Wechselprotest und eine weitere notarielle Beurkundung;
-- 2. an Hand eines Gerichtsakts aus dem Strafrecht eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz.
+- 1. eine Urkunde aus dem Bereich der Tätigkeit der Notare als Gerichtskommissäre, eine letztwillige Anordnung, einen Wechselprotest und eine weitere notarielle Beurkundung;
+- 2. an Hand eines Gerichtsakts aus dem österreichischen Grundbuchs- oder Firmenbuchrecht eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz.
 (2) Bei der schriftlichen Prüfung der zweiten Teilprüfung hat der Prüfungswerber folgende Aufgaben auszuarbeiten:
-- 1. Einen Vertrag oder eine sonstige Urkunde aus dem bürgerlichen Recht,
-- 2. einen Vertrag oder eine sonstige Urkunde aus dem Handels- und Gesellschaftsrecht,
-jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durchführung in den öffentlichen Büchern oder solchen Registern erforderlichen Anträgen oder sonstigen Urkunden.
+- 1. Einen Vertrag oder eine sonstige Urkunde aus dem österreichischen bürgerlichen Recht;
+- 2. einen Vertrag oder eine sonstige Urkunde aus dem österreichischen Unternehmens- und Gesellschaftsrecht,
+jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durchführung in den öffentlichen Büchern erforderlichen Anträgen oder sonstigen Urkunden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12034197","since":"1988-01-01"} -->
@@ -117,29 +118,23 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 § 19. Der Zeitpunkt der mündlichen Prüfungen ist mindestens zwei Wochen vorher auch durch Anschlag in den beteiligten Notariatskammern bekanntzugeben. Die mündlichen Prüfungen sind öffentlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12040937","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40095112","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 20. (1) Gegenstand der mündlichen Prüfung der ersten Teilprüfung sind:
-- 1. Zivilgerichtliches Verfahrensrecht unter besonderer Berücksichtigung des Verlassenschafts- und des Grundbuchsverfahrens;
-- 2. Erbrecht, Grundbuchsrecht, Wertpapierrecht, insbesondere Wechsel- und Scheckrecht;
-- 3. notarielles Beurkundungsrecht;
-- 4. Strafrecht, Strafprozeßrecht, Grundzüge der Kriminologie und des Strafvollzugsrechts;
-- 5. Verwaltungsverfahrensrecht und Verwaltungsstrafrecht;
+§ 20. (1) Bei der mündlichen Prüfung der ersten Teilprüfung sind die Kenntnisse und Fähigkeiten des Prüfungswerbers in den folgenden Bereichen zu überprüfen:
+- 1. Falllösung im Rahmen der Tätigkeit des Notars als Gerichtskommissär unter besonderer Berücksichtigung des österreichischen Verfahrens außer Streitsachen,
+- 2. Falllösung im Rahmen der Rechtsberatung und der Errichtung von Urkunden im Bereich des österreichischen Erbrechts und des österreichischen Grundbuchsrechts,
+- 3. Falllösung im Bereich des notariellen Beurkundungsrechts,
+- 4. Vertretung im zivilgerichtlichen Verfahren und Verteidigung in Strafsachen vor österreichischen Bezirksgerichten einschließlich Falllösung,
+- 5. Vertretung im österreichischen Verfahren außer Streitsachen sowie Mediation in Grundzügen und
 - 6. Berufs- und Standesrecht der Notare sowie Grundzüge des Tarifrechts.
-(2) Gegenstand der mündlichen Prüfung der zweiten Teilprüfung sind:
-- 1. Bürgerliches Recht einschließlich des Internationalen Privatrechts sowie Grundzüge des Arbeitsrechts und des Sozialrechts, des Konkurs-, Ausgleichs- und Anfechtungsrechts;
-- 2. Handelsrecht unter besonderer Berücksichtigung des Gesellschaftsrechts, Immaterialgüterrecht, gewerblicher Rechtsschutz sowie Wirtschaftsrecht samt Verfahrensrechten;
-- 3. Grundzüge des Verfassungsrechts, der Verfassungs- und Verwaltungsgerichtsbarkeit und des Verwaltungsrechts;
-- 4. Abgabenrecht unter besonderer Berücksichtigung der Gebühren und Verkehrsteuern, einschließlich Finanzstrafrecht und Verfahrensrecht;
-- 5. Vertragsgestaltung und Urkundenverfassung;
-- 6. Vorschriften über die Amtsführung der Notare sowie Tarifrecht;
-- 7. Pflichten des Notars als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung;
-- 8. Grundzüge des Europarechts.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR12036323","since":"1993-11-01"} -->
-
-§ 21. Hat der Prüfungswerber das Doktorat der Rechtswissenschaften nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Notariatsprüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien. In diesem Fall sind auch die Ergebnisse der Prüfungsfächer des Rigorosums bei der Beurteilung des Prüfungsergebnisses der betreffenden Teilprüfung der Notariatsprüfung zu berücksichtigen.
+(2) Bei der mündlichen Prüfung der zweiten Teilprüfung sind die Kenntnisse und Fähigkeiten des Prüfungswerbers in den folgenden Bereichen zu überprüfen:
+- 1. Falllösung im Rahmen der Rechtsberatung und der Errichtung von Urkunden im Bereich des österreichischen Familienrechts einschließlich von Fällen mit Auslandsbezug,
+- 2. Falllösung im Rahmen der Rechtsberatung und der Errichtung von Urkunden im Bereich des österreichischen Schuldrechts,
+- 3. Falllösung im Rahmen der Rechtsberatung und der Errichtung von Urkunden im Bereich des österreichischen Unternehmens- und Gesellschaftsrechts einschließlich des einschlägigen Europarechts,
+- 4. Falllösung im Rahmen der Rechtsberatung und Vertretung vor Österreichischen Verwaltungsbehörden einschließlich der Vertretung vor den österreichischen Gerichten des öffentlichen Rechts,
+- 5. Falllösung und Vertretung im österreichischen Abgabenrecht einschließlich des Finanzstrafverfahrens,
+- 6. Vorschriften über die Amtsführung der Notare sowie Tarifrecht und
+- 7. Pflichten des Notars als Unternehmer und Dienstgeber, Maßnahmen zur Verhinderung von Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB).
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12034205","since":"1988-01-01"} -->
