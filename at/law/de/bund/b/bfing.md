@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40087569","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40093713","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -32,8 +32,8 @@ language_status: "official"
 - 4. die Bedienung der Kreditoperationen nach Z 1 bis 3 einschließlich der bei Inkrafttreten dieses Bundesgesetzes bestehenden Finanzschulden, Währungstauschverträgen und sonstiger Kreditoperationen,
 - 5. die Besorgung der zentralen Kassenverwaltung des Bundes gemäß § 40 Abs. 1 und 3 BHG,
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 124/1997)
-- 7. die Veranlagung der Mittel des Innovations- und Technologiefonds gemäß dem Innovations- und Technologiefondsgesetz, sowie des Katastrophenfonds gemäß dem Katastrophenfondsgesetz,
-- 8. die Veranlassung von wirtschaftlich sinnvollen Umschuldungsmaßnahmen nach Artikel II § 2 Abs. 1 des Bundesgesetzes über die Regelung finanzieller Beziehungen zwischen dem Bund und der Österreichischen Industrieholding Aktiengesellschaft,
+- 7. die Veranlagung der Mittel des Katastrophenfonds gemäß dem Katastrophenfondsgesetz,
+(Anm.: Z 8 durch Art. 2 § 2 Abs. 3 Z 26, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 - 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
 - 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen für sonstige Rechtsträger und Sonderkonten des Bundes nach Aufforderung des Bundesministers für Finanzen.
 (2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Kreditoperationen mit Auswirkungen auf den Bundeshaushalt sowie zum Risikomanagement und zum Finanzcontrolling beim Bund zu äußern. Alle anderen Teilsektoren des Sektors Staat gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen 95 (ESVG 95) sowie Rechtsträger, die jeweils im überwiegenden unmittelbaren oder mittelbaren Eigentum dieser Teilsektoren oder des Bundes stehen oder jeweils durch von ihnen bestellte Organe verwaltet oder beaufsichtigt werden, können sich nach Befassung des Bundesministers für Finanzen bei Kreditoperationen, dem Risikomanagement und dem Finanzcontrolling von der ÖBFA beraten lassen.
@@ -108,11 +108,11 @@ language_status: "official"
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40043753","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40093714","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-(4) (Verfassungsbestimmung) § 2 Abs. 1 Z 6 tritt mit 1. September 1998 außer Kraft.
+(4) (Anm.: Durch Art. 2 § 2 Abs. 1 Z 14, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (5) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am Tage nach der Kundmachung dieses Bundesgesetzes in Kraft.
 (6) § 2 Abs. 2 und 5, § 4 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
