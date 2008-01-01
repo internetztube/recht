@@ -42,7 +42,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40089053","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40089054","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -111,7 +111,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40078377","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40093852","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
@@ -137,7 +137,7 @@ Ausschreibung
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke, wie zB „Bewerber“, „Beamter“, „Inhaber der Funktion“, „Leiter“, „Vorsitzender“, umfassen Frauen und Männer gleichermaßen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40048699","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40093904","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Abschnitt IV**
 **Arten und Zusammensetzung der Begutachtungskommissionen**
@@ -154,12 +154,12 @@ einzurichten.
 (6) (Verfassungsbestimmung) Die Mitglieder der Begutachtungskommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12115407","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 8","id":"NOR40089058","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Ständige Begutachtungskommission
+**Ständige Begutachtungskommission**
 § 8. Für die ständigen Begutachtungskommissionen (§ 7 Abs. 1 Z 2) gilt ferner:
 - 1. Die Funktionsdauer beträgt fünf Jahre.
-- 2. Für jedes Mitglied ist für den Fall seiner Verhinderung und, um eine dem § 7 Abs. 2 letzter Satz entsprechende Zusammensetzung der Begutachtungskommission zu ermöglichen, die erforderliche Zahl von Ersatzmitgliedern zu bestellen.
+- 2. Für jedes Mitglied ist für den Fall seiner Verhinderung und um eine dem § 7 Abs. 2 zweiter und dritter Satz entsprechende Zusammensetzung der Begutachtungskommission zu ermöglichen die erforderliche Zahl von Ersatzmitgliedern zu bestellen.
 - 3. Die Mitgliedschaft zur Begutachtungskommission ruht von der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes von mehr als drei Monaten und der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 - 4. Die Mitgliedschaft zur Begutachtungskommission endet mit dem Ablauf der Funktionsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland sowie mit dem Ausscheiden aus dem Dienststand oder aus dem Personalstand des Ressorts.
 - 5. Bei Bedarf ist die Begutachtungskommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
@@ -178,7 +178,7 @@ Ständige Begutachtungskommission
 (4) Die Eignung ist insbesondere auf Grund der bisherigen Berufserfahrung und einschlägigen Verwendung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten und wenn der Bewerber bereits in einem öffentlichen Dienstverhältnis steht auf Grund der bisher erbrachten Leistungen festzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12113965","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 10","id":"NOR40093854","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Gutachten
 § 10. Die Begutachtungskommission hat nach den erforderlichen Erhebungen und unter Berücksichtigung ihrer Ergebnisse der ausschreibenden Stelle ein begründetes Gutachten zu erstatten. Das Gutachten hat zu enthalten:
@@ -192,14 +192,15 @@ Gutachten
 § 11. Auf das Verfahren der Begutachtungskommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12113967","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40089061","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Sitzungen der Begutachtungskommission
-§ 12. (1) Die Sitzungen der Begutachtungskommission sind vom Vorsitzenden vorzubereiten und einzuberufen.
-(2) Zur Beschlußfähigkeit der Begutachtungskommission ist die Anwesenheit sämtlicher gemäß § 7 Abs. 2 entsendeter und gegebenenfalls gemäß § 8 Z 2 in Betracht kommender Mitglieder erforderlich. Sind zu einer ordnungsgemäß einberufenen Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei Wochen eine neuerliche Sitzung einzuberufen. Sind auch zu dieser Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei weiteren Wochen eine dritte Sitzung einzuberufen. Auf dieser und auf den folgenden Sitzungen ist die Begutachtungskommission auch dann beschlußfähig, wenn außer dem Vorsitzenden mindestens ein weiteres Mitglied anwesend ist.
+**Sitzungen der Begutachtungskommission**
+§12. (1) Die Sitzungen der Begutachtungskommission sind vom Vorsitzenden vorzubereiten und einzuberufen.
+(1a) Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine von ihr oder ihm namhaft gemachte weibliche Bedienstete hat das Recht, an den Sitzungen der Begutachtungskommission mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
+(2) Zur Beschlußfähigkeit der Begutachtungskommission ist die Anwesenheit sämtlicher gemäß §7 Abs.2 entsendeter und gegebenenfalls gemäß §8 Z2 in Betracht kommender Mitglieder erforderlich. Sind zu einer ordnungsgemäß einberufenen Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei Wochen eine neuerliche Sitzung einzuberufen. Sind auch zu dieser Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei weiteren Wochen eine dritte Sitzung einzuberufen. Auf dieser und auf den folgenden Sitzungen ist die Begutachtungskommission auch dann beschlußfähig, wenn außer dem Vorsitzenden mindestens ein weiteres Mitglied anwesend ist.
 (3) Die Begutachtungskommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (4) Bei der Abstimmung hat der Vorsitzende seine Stimme als letzter abzugeben.
-(5) Die Begutachtungskommission hat ihr Gutachten gemäß § 10 innerhalb von drei Monaten ab dem Ablauf der Bewerbungsfrist (§ 5 Abs. 8) der ausschreibenden Stelle zu erstatten. Das Gutachten hat auch die Meinung jener Kommissionsmitglieder zu enthalten, die bei der Abstimmung in der Minderheit geblieben sind.
+(5) Die Begutachtungskommission hat ihr Gutachten gemäß §10 innerhalb von drei Monaten ab dem Ablauf der Bewerbungsfrist (§5 Abs.8) der ausschreibenden Stelle zu erstatten. Das Gutachten hat auch die Meinung jener Kommissionsmitglieder zu enthalten, die bei der Abstimmung in der Minderheit geblieben sind.
 (6) Hat jedoch bei der Abstimmung wegen Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag gegeben, so können die bei der Abstimmung in der Minderheit gebliebenen Kommissionsmitglieder stattdessen beschließen, der ausschreibenden Stelle gemeinsam ein eigenes Gutachten vorzulegen.
 
 ## § 13
@@ -216,12 +217,13 @@ Sitzungen der Begutachtungskommission
 § 14. Der Inhalt und die Auswertung der Bewerbungsgesuche sowie das Bewerbungsgespräch sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu bewahren. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12113970","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40089062","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Rechtsstellung der Bewerber und Bewerberinnen
+**Rechtsstellung der Bewerber und Bewerberinnen**
 § 15. (1) Der Bewerber hat keinen Rechtsanspruch auf Betrauung mit der ausgeschriebenen Funktion oder dem Arbeitsplatz. Er hat keine Parteistellung.
 (2) Wird ein Bewerber mit der ausgeschriebenen Funktion betraut, der nach dem Gutachten der Kommission eine geringere Eignung aufweist als wenigstens ein anderer Mitbewerber, so sind dem zuständigen Zentralausschuß der Personalvertretung auf dessen Verlangen die Gründe, die für die Betrauung maßgebend waren, mitzuteilen.
 (3) Nach der Vergabe der Funktion (des Arbeitsplatzes) hat die ausschreibende Stelle alle Bewerber, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
+(4) Die ausschreibende Stelle hat auf der Internethomepage der Zentralstelle, in deren (Ressort)Bereich sie eingerichtet ist, die Veröffentlichung gemäß § 10 Abs. 2 durch Angabe des Namens der Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Die Veröffentlichungen gemäß § 10 Abs. 2 und § 15 Abs. 4 erster Satz haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR12114748","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -278,7 +280,7 @@ Rechtsstellung der Bewerber und Bewerberinnen
 (2) Stellt der Bedienstete einen Antrag nach Abs. 1, hat der Leiter der zuständigen Zentralstelle dafür zu sorgen, daß für den Anlaßfall innerhalb von vier Wochen bei der Zentralstelle eine Weiterbestellungskommission eingerichtet wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12109178","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 18","id":"NOR40093905","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Weiterbestellungskommission**
 § 18. (1) Auf die Zusammensetzung der Weiterbestellungskommission ist § 7 Abs. 2 bis 5 anzuwenden.
@@ -414,10 +416,10 @@ entspricht.
 (3) Für die Sacherfordernisse und die Besorgung der Verwaltungsgeschäfte, die mit der Tätigkeit einer Aufnahmekommission verbunden sind, hat die das Aufnahmeverfahren durchführende Dienststelle vorzusorgen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12105052","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 30","id":"NOR40089063","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Bestellung der Mitglieder der Aufnahmekommission
-§ 30. (1) Der Leiter oder die Leiterin der Zentralstelle hat zwei Mitglieder zu bestellen. Er oder sie kann jedoch aus Gründen der Raschheit, Zweckmäßigkeit und Kostenersparnis die Bestellung dieser Mitglieder an den Leiter oder die Leiterin jener Dienststelle delegieren, bei der die Aufnahmekommission errichtet ist.
+**Bestellung der Mitglieder der Aufnahmekommission**
+§ 30. (1) Der Leiter oder die Leiterin der Zentralstelle hat ein weibliches und ein männliches Mitglied zu bestellen. Er oder sie kann jedoch aus Gründen der Raschheit, Zweckmäßigkeit und Kostenersparnis die Bestellung dieser Mitglieder an den Leiter oder die Leiterin jener Dienststelle delegieren, bei der die Aufnahmekommission errichtet ist.
 (2) Das für die Bestellung zuständige Organ hat eines der beiden Mitglieder mit dem Vorsitz der Aufnahmekommission zu betrauen. Eines der beiden Mitglieder muß besondere Kenntnisse zur fachlichen Beurteilung der Bewerber und Bewerberinnen aufweisen.
 (3) Je ein weiteres Mitglied ist von den zwei stimmenstärksten Wählergruppen (Fraktionen) des Zentralausschusses zu bestellen. Es sollte nach Möglichkeit
 - 1. besondere Kenntnisse zur fachlichen Beurteilung der Bewerber und Bewerberinnen aufweisen und
@@ -448,7 +450,7 @@ Bestellung der Mitglieder der Aufnahmekommission
 - 3. gegen wen ein Disziplinarverfahren eingeleitet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12115408","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 34","id":"NOR40093906","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Mitgliedschaft zur Aufnahmekommission**
 § 34. (1) (Verfassungsbestimmung) Die Mitglieder der Aufnahmekommission sind in Ausübung dieses Amtes selbständig und unabhängig.
@@ -470,10 +472,11 @@ Bestellung der Mitglieder der Aufnahmekommission
 (5) Bei Bedarf ist die Aufnahmekommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12105057","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 35","id":"NOR40089064","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Verfahren vor der Aufnahmekommission
+**Verfahren vor der Aufnahmekommission**
 § 35. (1) Die Sitzungen der Aufnahmekommission sind vom Vorsitzenden oder von der Vorsitzenden einzuberufen und vorzubereiten.
+(1a) Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine von ihr oder ihm namhaft gemachte weibliche Bedienstete hat das Recht, an den Sitzungen der Aufnahmekommission mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
 (2) Zur Beschlußfähigkeit der Aufnahmekommission ist die Anwesenheit aller vier Mitglieder (oder entsprechender Ersatzmitglieder) erforderlich.
 (3) Sind zu einer ordnungsgemäß einberufenen Sitzung nicht alle Mitglieder (oder entsprechenden Ersatzmitglieder) erschienen, so hat der oder die Vorsitzende unverzüglich eine neuerliche Sitzung einzuberufen, die nicht später als drei Tage danach stattfinden darf. Auf dieser und auf den folgenden Sitzungen ist die Aufnahmekommission jedenfalls beschlußfähig, wenn außer dem oder der Vorsitzenden mindestens ein weiteres Mitglied (oder Ersatzmitglied) anwesend ist.
 (4) Die Aufnahmekommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des oder der Vorsitzenden. Bei der Abstimmung hat der oder die Vorsitzende seine oder ihre Stimme zuletzt abzugeben.
@@ -1026,7 +1029,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40089067","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 90","id":"NOR40093907","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
