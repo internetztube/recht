@@ -473,7 +473,7 @@ für 2008: 644,05 €
 für 2009: 660,15 €)
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40088286","since":"2006-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 23a","id":"NOR40094835","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Beitragsgrundlage in besonderen Fällen**
 § 23a. Beitragsgrundlage für die nach § 4a Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 350 €, Beitragsgrundlage für die nach § 4a Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 4a Z 1 lit. b pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sind 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie. An die Stelle des Betrages von 1 350 € tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
@@ -489,7 +489,7 @@ für 2009: 660,15 €)
 - 3. nach §2 Abs.1 Z4 bis zum Höchstausmaß von 50% des auf die Nebentätigkeit entfallenden Beitragsgrundlagenteiles zulässig. Die Zurechnung ist hinsichtlich jeder betrieblichen Tätigkeit nur auf jeweils eine Person bis zu deren jeweils maßgeblicher Höchstbeitragsgrundlage zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40061337","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40094900","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
 § 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 6,9% der Beitragsgrundlage zu leisten.
@@ -559,7 +559,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (3) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 hat der Versicherte keine Beiträge zu einer von ihm eingegangenen Weiterversicherung zu entrichten. In diesem Fall ist Abs. 2 entsprechend anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40061339","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40094904","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 4,85% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
@@ -1171,7 +1171,7 @@ gewährt werden.
 (2) Einer Krankheit im Sinne des Abs. 1 Z. 1 ist gleichzuhalten, wenn ein Versicherter (Angehöriger) in nicht auf Gewinn gerichteter Absicht einen Teil seines Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40006099","since":"1979-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR40094906","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Anspruchsberechtigung**
 § 77. Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
@@ -1299,7 +1299,7 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 8,08 €)
 (4) Für Angehörige (§ 78), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40006109","since":"1979-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR40094907","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Dauer der Krankenbehandlung**
 § 84. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
@@ -1325,7 +1325,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40061340","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 86","id":"NOR40094908","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Heilmittel**
 § 86. (1) Die Heilmittel umfassen
@@ -1452,7 +1452,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 96a
-<!-- {"label":"§ 96a","id":"NOR40085918","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 96a","id":"NOR40094734","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 96a. (1) Der Versicherungsträger als Krankenversicherungsträger gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 83 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -1490,7 +1490,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (8) Betriebshilfe oder Wochengeld (§ 98) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40085919","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 98","id":"NOR40094735","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 98. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird.
@@ -1513,7 +1513,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 § 99b. Der Ausgleichsfonds für Familienbeihilfen leistet der Sozialversicherungsanstalt der Bauern einen Beitrag in der Höhe von 70% der Aufwendungen für die Leistungen nach § 98.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40085920","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 100","id":"NOR40094736","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -2126,7 +2126,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40085923","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 136","id":"NOR40094740","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 136. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2253,7 +2253,7 @@ für 2007: 172,19 €
 für 2008: 176,15 €)
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40085931","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 141","id":"NOR40095334","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Richtsätze**
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -2897,7 +2897,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40085937","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 152","id":"NOR40094746","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Medizinische Maßnahmen**
 § 152. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2978,7 +2978,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 160. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40085939","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 161","id":"NOR40094749","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -3289,11 +3289,15 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40080836","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 186","id":"NOR40088314","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
-**Bestellung der Versicherungsvertreter**
-§ 186. (1) Die Versicherungsvertreter sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten im Wege der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, jeweils nach Maßgabe des Abs. 2, unter Bedachtnahme auf ihre fachliche Eignung in die Verwaltungskörper des Versicherungsträgers zu entsenden. Hiebei ist durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Stichtag für die Entsendung ist der 1. Juli des dem Beginn der Funktionsperiode (§ 190) vorangegangenen Kalenderjahres.
-(2) Die Präsidentenkonferenz der Landwirtschaftskammern Österreichs hat die Entsendung in die Verwaltungskörper (Generalversammlung, Vorstand, Kontrollversammlung) auf Vorschlag der jeweils wahlwerbenden Gruppe nach dem System d’Hondt vorzunehmen. Die Wahlzahl ist ungerundet zu errechnen. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf einen Versicherungsvertreter, so entscheidet das Los. Dabei ist die Summe der auf die einzelnen wahlwerbenden Gruppen entfallenden gültigen Stimmen bei den Wahlen zu den satzungsgebenden Organen der gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten zu Grunde zu legen. Die sich infolge der Anwendung des § 191 Abs. 2 ergebende Mandatsverteilung ist bei der jeweiligen wahlwerbenden Gruppe auf das Ergebnis anzurechnen. Auf jene wahlwerbende Gruppe, die auf Grund der Zusammenrechnung der Landesmandatsergebnisse die zweitstärkste ist, hat jedenfalls ein Mandat in der Kontrollversammlung zu entfallen. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in der Kontrollversammlung als auch in die Generalversammlung desselben Versicherungsträgers ist unzulässig.
+**Bestellung der VersicherungsvertreterInnen**
+§ 186. (1) Die VersicherungsvertreterInnen sind nach den Abs. 2 und 2a in die Verwaltungskörper des Versicherungsträgers zu entsenden, und zwar unter Bedachtnahme auf ihre fachliche Eignung und auf das Erreichen der Geschlechterparität in den Verwaltungskörpern durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern. Stichtag für die Entsendung ist der 1. Juli des dem Beginn der Amtsdauer (§ 190) vorangegangenen Kalenderjahres.
+(2) Die örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten haben im Wege der Landwirtschaftskammer Österreich 30 VersicherungsvertreterInnen in die Generalversammlung und acht VersicherungsvertreterInnen in den Vorstand zu entsenden. Dabei sind namhaft zu machen:
+- 1. für die Entsendebereiche Niederösterreich/Wien, Oberösterreich und Steiermark je vier Mitglieder für die Generalversammlung und je ein Mitglied sowohl für die Generalversammlung als auch für den Vorstand;
+- 2. für die Entsendebereiche Salzburg, Tirol, Vorarlberg, Burgenland und Kärnten je zwei Mitglieder für die Generalversammlung und je ein Mitglied sowohl für die Generalversammlung als auch für den Vorstand.
+(2a) Die Landwirtschaftskammer Österreich hat 30 VersicherungsvertreterInnen in die Generalversammlung, sechs VersicherungsvertreterInnen in den Vorstand sowie die Mitglieder der Kontrollversammlung zu entsenden. Die Entsendung ist auf Vorschlag der jeweils wahlwerbenden Gruppen so vorzunehmen, dass diese im jeweiligen Verwaltungskörper insgesamt nach dem System d’Hondt vertreten sind. Dabei ist die Summe der auf die einzelnen wahlwerbenden Gruppen entfallenden gültigen Stimmen bei den Wahlen zu den satzungsgebenden Organen der gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten zugrunde zu legen. § 191 Abs. 2 ist zu beachten. Die Wahlzahl ist ungerundet zu errechnen. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf einen Versicherungsvertreter/eine Versicherungsvertreterin, so entscheidet das Los. Auf die zweitstärkste wahlwerbende Gruppe hat jedenfalls ein Mandat in der Kontrollversammlung zu entfallen. Die gleichzeitige Entsendung ein und derselben Person als VersicherungsvertreterIn sowohl in die Kontrollversammlung als auch in die Generalversammlung ist unzulässig.
+(Anm.: Abs. 2b tritt mit 1.1.2011 in Kraft)
 (3) Die Bundesministerin für Gesundheit und Frauen hat die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Im Falle der Säumigkeit einer entsendeberechtigten Stelle hat die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach dem System d’Hondt unter Zugrundelegung der Mandatsergebnisse der Wahl zum jeweils satzungsgebenden Organ unter Anwendung von Abs. 2 zweiter und dritter Satz zu bestellen, ohne an einen Vorschlag gebunden zu sein.
 (4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Bestellung und auf dieselbe Art ein Stellvertreter zu bestellen. Der bestellte Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen. Ruht die Funktion des Versicherungsvertreters wegen Unvereinbarkeit nach § 441e Abs. 1 ASVG, so ist auch für dessen Stellvertreter auf Dauer ein Stellvertreter zu bestellen.
 (5) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus, so hat die Stelle, die den Ausgeschiedenen bestellt hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu bestellen. Bis zur Bestellung des neuen Mitgliedes gilt Abs. 5 zweiter Satz. Ist die Bestellung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 188) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Bestellung des neuen Mitgliedes (Stellvertreters).
@@ -3306,7 +3310,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Der Versicherungsvertreter (Stellvertreter) hat von der Annahme seiner Bestellung (§ 186) den Versicherungsträger nachweislich in Kenntnis zu setzen und ist unbeschadet des § 190 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung beim Versicherungsträger zur Ausübung seines Amtes ab dem Zeitpunkt, ab dem er bestellt ist, berechtigt.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40043394","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 188","id":"NOR40088317","since":"2008-01-01"} -->
 
 **Enthebung von Versicherungsvertretern (Stellvertretern)**
 § 188. (1) Ein Versicherungsvertreter (Stellvertreter) ist seines Amtes zu entheben:
@@ -3379,10 +3383,10 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Über die im Abs. 1 Z 2 und 4 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluß gefaßt werden. Die Aufsichtsbehörde kann eine vorläufige Verfügung treffen, wenn innerhalb einer von ihr festgesetzten Frist ein gültiger Beschluß der Generalversammlung über die Satzung und deren Änderung nicht zustande kommt. Die vorläufige Verfügung der Aufsichtsbehörde tritt außer Kraft, sobald ein gesetzmäßiger gültiger Beschluß der Generalversammlung über die Satzung bzw. deren Änderung gefaßt und der Aufsichtsbehörde zur Kenntnis gebracht worden ist. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40018049","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 195","id":"NOR40088319","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
 **Aufgaben des Vorstandes und Vertretung des Versicherungsträgers**
-§ 195. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch Gesetz der Generalversammlung zugewiesen ist, sowie die Vertretung des Versicherungsträgers. Er hat für die Bundesländer Niederösterreich und Wien einen gemeinsamen, für jedes weitere Bundesland einen eigenen regionalen Leistungsausschuss aus Mitgliedern der Generalversammlung mit Sitz am jeweiligen Regionalbüro einzurichten. § 186 ist sinngemäß anzuwenden. Die Zahl der Versicherungsvertreter beträgt in den Ausschüssen der Bundesländer Niederösterreich/Wien, Oberösterreich und Steiermark jeweils fünf, in den übrigen jeweils drei. Darüber hinaus kann er unbeschadet seiner eigenen Verantwortlichkeit weitere Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen.
+§ 195. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch Gesetz der Generalversammlung zugewiesen ist, sowie die Vertretung des Versicherungsträgers. Er hat für die Bundesländer Niederösterreich und Wien einen gemeinsamen, für jedes weitere Bundesland einen eigenen regionalen Leistungsausschuss aus Mitgliedern der Generalversammlung mit Sitz am jeweiligen Regionalbüro einzurichten. Die Zahl der Versicherungsvertreter beträgt in den Ausschüssen der Bundesländer Niederösterreich/Wien, Oberösterreich und Steiermark jeweils fünf, in den übrigen jeweils drei. Darüber hinaus kann er unbeschadet seiner eigenen Verantwortlichkeit weitere Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen.
 (2) In jenen Fällen, in denen der Vorstand die Vertretung des Versicherungsträgers übertragen hat, genügt zum Nachweis der Vertretungsbefugnis eine Bescheinigung der Aufsichtsbehörde.
 (3) Der Vorstand ist berechtigt, an den Sitzungen der Kontrollversammlung durch drei Vertreter mit beratender Stimme teilzunehmen. Er ist deshalb von jeder Sitzung der Kontrollversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist er auch mit den den Mitgliedern der Kontrollversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu beteilen.
 
@@ -4637,7 +4641,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Durch die Erstellung eines Psychotherapiekonzeptes nach § 597 Abs. 5 ASVG wird die Gültigkeit bereits bestehender Verträge über die Erbringung psychotherapeutischer Leistungen nicht berührt.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40061350","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 284","id":"NOR40094909","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 142/2002 (26. Novelle)**
 § 284. (1) Es treten in Kraft:
@@ -4966,7 +4970,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 3. rückwirkend mit 31. Dezember 2003 § 284 Abs. 1 Z 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004.
 
 ## § 297
-<!-- {"label":"§ 297","id":"NOR40061342","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 297","id":"NOR40094910","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 156/2004**
 § 297. (1) § 87 Abs. 2a, 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
@@ -4974,7 +4978,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (3) § 86 Abs. 3 vierter und fünfter Satz treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40061358","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 298","id":"NOR40094911","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 179/2004**
 § 298. (1) Die §§ 80 Abs. 2, Überschrift zu 89, 89 Abs. 1, Überschrift zu 90, 90 Abs. 1 und 2, 91 samt Überschrift, 152 Abs. 3, 170a und 178 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
