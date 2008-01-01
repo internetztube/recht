@@ -13,7 +13,7 @@ language_status: "official"
 # Notariatsaktsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40022045","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40095105","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 §.1.
 Die Giltigkeit der nachbezeichneten Verträge und Rechtshandlungen ist durch die Aufnahme eines Notariatsactes über dieselben bedingt:
@@ -21,9 +21,12 @@ Die Giltigkeit der nachbezeichneten Verträge und Rechtshandlungen ist durch die
 - b) zwischen Ehegatten geschlossene Kauf-, Tausch-, Renten- und Darlehensverträge und Schuldbekenntnisse, welche von einem Ehegatten dem anderen abgegeben werden;
 - c) Bestätigungen über den Empfang des Heiratsgutes, auch wenn dieselben anderen Personen, als der Ehegattin, ausgestellt werden;
 - d) Schenkungsverträge ohne wirkliche Uebergabe;
-- e) alle Urkunden über Rechtsgeschäfte unter Lebenden, welche von Blinden, oder welche von Tauben, die nicht lesen, oder von Stummen, die nicht schreiben können, errichtet werden, sofern dieselben das Rechtsgeschäft in eigener Person schließen; dies gilt nicht für von Blinden errichtete Urkunden über Rechtsgeschäfte, wenn das Rechtsgeschäft eine Angelegenheit des täglichen Lebens betrifft und eine von der blinden Person beigezogene Vertrauensperson die Urkunde über das Rechtsgeschäft mit unterfertigt. Gleiches gilt für bankübliche Verträge über die Eröffnung von Girokonten.
+- e) alle von Blinden in eigener Person errichteten Urkunden über Rechtsgeschäfte unter Lebenden.
 An den sonst bestehenden besonderen Bestimmungen, betreffend das Erforderniß der gerichtlichen oder notariellen Errichtung eines Rechtsgeschäftes, wird durch dieses Gesetz nichts geändert.
-(3) Auf die Ungültigkeit eines Rechtsgeschäftes wegen Fehlens des nach § 1 Abs. 1 lit. e erforderlichen Notariatsaktes kann sich nur die behinderte Person berufen.
+(3) Ein Notariatsakt nach Abs. 1 lit. e ist nicht erforderlich
+- 1. für Rechtsgeschäfte des täglichen Lebens und für bankübliche Verträge über die Eröffnung von Girokonten;
+- 2. für andere Rechtsgeschäfte, ausgenommen Bürgschaftserklärungen, wenn der blinde Mensch dem Vertragspartner ausdrücklich erklärt, auf die Einhaltung der Formvorschrift des Abs. 1 lit. e zu verzichten.
+(4) Auf die Ungültigkeit eines Rechtsgeschäftes wegen Fehlens des nach § 1 Abs. 1 lit. e erforderlichen Notariatsaktes kann sich nur die behinderte Person berufen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12019841","since":"1871-11-01"} -->
