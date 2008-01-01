@@ -132,9 +132,9 @@ werden von den Landespolizeikommanden in unmittelbarer Unterstellung unter den B
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40093223","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Sicherheitsakademie
+**Sicherheitsakademie**
 § 11. (1) Die Sicherheitsakademie ist die Bildungs- und Forschungseinrichtung für die Bediensteten des Bundesministeriums für Inneres.
-(2) Der Sicherheitsakademie obliegt die Durchführung der Grundausbildung und der Ausbildung von Lehr- und Führungskräften für die in Abs. 1 genannten Bediensteten. Die Durchführung sonstiger Bildungsmaßnahmen für diese Bediensteten ist der Sicherheitsakademie nur vorbehalten, wenn dies der Bundesminister für Inneres durch Verordnung festlegt. Nach Maßgabe der vorhandenen Mittel ist die Sicherheitsakademie auch berechtigt, Bildungsangebote für Dritte zu erstellen und anzubieten, sofern das Angebot im Zusammenhang mit der Erfüllung der Aufgaben der Sicherheitsakademie steht, sowie solche Bildungsangebote gegen Kostenersatz durchzuführen.
+(2) Der Sicherheitsakademie obliegt die Bereitstellung der Grundausbildung und der Ausbildung von Lehr- und Führungskräften für die in Abs. 1 genannten Bediensteten. Die Bereitstellung sonstiger Bildungsmaßnahmen für diese Bediensteten ist der Sicherheitsakademie nur vorbehalten, wenn dies der Bundesminister für Inneres durch Verordnung festlegt. Nach Maßgabe der vorhandenen Mittel ist die Sicherheitsakademie auch berechtigt, Bildungsangebote für Dritte zu erstellen und anzubieten, sofern das Angebot im Zusammenhang mit der Erfüllung der Aufgaben der Sicherheitsakademie steht, sowie solche Bildungsangebote gegen Kostenersatz durchzuführen.
 (3) Abgesehen von den in Abs. 2 angeführten Aufgaben obliegen der Sicherheitsakademie folgende Aufgaben:
 - 1. die Steuerung und Koordinierung anderer Bildungsangebote für die in Abs. 1 genannten Bediensteten,
 - 2. die Steuerung der Tätigkeit der Bildungszentren,
@@ -281,16 +281,16 @@ handelt, es sei denn um den Erwerb oder Besitz eines Suchtmittels zum eigenen Ge
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40093227","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Vorbeugender Schutz von Rechtsgütern
+**Vorbeugender Schutz von Rechtsgütern**
 § 22. (1) Den Sicherheitsbehörden obliegt der besondere Schutz
 - 1. von Menschen, die tatsächlich hilflos sind und sich deshalb nicht selbst ausreichend vor gefährlichen Angriffen zu schützen vermögen;
 - 2. der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit;
 - 3. der Vertreter ausländischer Staaten, internationaler Organisationen und anderer Völkerrechtssubjekte, der diesen zur Verfügung stehenden amtlichen und privaten Räumlichkeiten sowie des ihnen beigegebenen Personals in dem Umfang, in dem dies jeweils durch völkerrechtliche Verpflichtung vorgesehen ist;
 - 4. von Sachen, die ohne Willen eines Verfügungsberechtigten gewahrsamsfrei wurden und deshalb nicht ausreichend vor gefährlichen Angriffen geschützt sind;
 - 5. von Menschen, die über einen gefährlichen Angriff oder eine kriminelle Verbindung Auskunft erteilen können und deshalb besonders gefährdet sind, sowie von allenfalls gefährdeten Angehörigen dieser Menschen.
-(1a ) Die Entgegennahme, Aufbewahrung und Ausfolgung verlorener oder vergessener Sachen obliegt dem Bürgermeister als Fundbehörde. Der österreichischen Vertretungsbehörde obliegt die Entgegennahme der im Ausland verlorenen oder vergessenen Sachen und deren Übergabe an die Fundbehörde, in deren Wirkungsbereich der Eigentümer oder rechtmäßige Besitzer seinen Wohnsitz oder Aufenthalt hat, zum Zweck der Ausfolgung.
+(1a) Die Entgegennahme, Aufbewahrung und Ausfolgung verlorener oder vergessener Sachen obliegt dem Bürgermeister als Fundbehörde. Der österreichischen Vertretungsbehörde obliegt die Entgegennahme der im Ausland verlorenen oder vergessenen Sachen und deren Übergabe an die Fundbehörde, in deren Wirkungsbereich der Eigentümer oder rechtmäßige Besitzer seinen Wohnsitz oder Aufenthalt hat, zum Zweck der Ausfolgung.
 (2) Die Sicherheitsbehörden haben gefährlichen Angriffen auf Leben, Gesundheit, Freiheit, Sittlichkeit, Vermögen oder Umwelt vorzubeugen, sofern solche Angriffe wahrscheinlich sind.
-(3) Nach einem gefährlichen Angriff haben die Sicherheitsbehörden, unbeschadet ihrer Aufgaben nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, die maßgebenden Umstände, einschließlich der Identität des dafür Verantwortlichen, zu klären, soweit dies zur Vorbeugung weiterer gefährlicher Angriffe erforderlich ist. Sobald ein bestimmter Mensch der strafbaren Handlung verdächtig ist, gelten ausschließlich die Bestimmungen der StPO; die §§ 57 und 58 sowie die Bestimmungen über den Erkennungsdienst bleiben jedoch unberührt.
+(3) Nach einem gefährlichen Angriff haben die Sicherheitsbehörden, unbeschadet ihrer Aufgaben nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, die maßgebenden Umstände, einschließlich der Identität des dafür Verantwortlichen, zu klären, soweit dies zur Vorbeugung weiterer gefährlicher Angriffe erforderlich ist. Sobald ein bestimmter Mensch der strafbaren Handlung verdächtig ist, gelten ausschließlich die Bestimmungen der StPO; die §§ 53 Abs. 1, 53a Abs. 2 bis 4 und 6, 57, 58 und 58a bis d, sowie die Bestimmungen über den Erkennungsdienst bleiben jedoch unberührt.
 (4) Hat die Sicherheitsbehörde Grund zur Annahme, es stehe ein gefährlicher Angriff gegen Leben, Gesundheit, Freiheit oder Vermögen bevor, so hat sie die betroffenen Menschen hievon nach Möglichkeit in Kenntnis zu setzen. Soweit diese das bedrohte Rechtsgut deshalb nicht durch zumutbare Maßnahmen selbst schützen, weil sie hiezu nicht in der Lage sind, haben die Sicherheitsbehörden die erforderlichen Schutzmaßnahmen zu treffen. Verzichtet jedoch derjenige, dessen Rechtsgut gefährdet ist, auf den Schutz ausdrücklich, so kann er unterbleiben, sofern die Hinnahme der Gefährdung nicht gegen die guten Sitten verstößt.
 
 ## § 23
@@ -300,7 +300,7 @@ Vorbeugender Schutz von Rechtsgütern
 § 23. (1) Die Sicherheitsbehörden können davon Abstand nehmen, gefährlichen Angriffen vorzubeugen oder ein Ende zu setzen, soweit ein überwiegendes Interesse
 - 1. an der Abwehr krimineller Verbindungen oder
 - 2. am Verhindern eines von einem bestimmten Menschen geplanten Verbrechens (§ 17 StGB) gegen Leben, Gesundheit, Sittlichkeit, Freiheit oder Vermögen noch während seiner Vorbereitung (§ 16 Abs. 3)
-besteht. § 25 StPO bleibt unberührt.
+besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (2) Auch bei Vorliegen der Voraussetzungen des Abs. 1 dürfen die Sicherheitsbehörden ihr Einschreiten nur aufschieben,
 - 1. solange keine Gefahr für Leben und Gesundheit Dritter besteht und
 - 2. sofern dafür Vorsorge getroffen ist, daß ein aus der Tat entstehender Schaden zur Gänze gutgemacht wird.
@@ -515,7 +515,7 @@ Wegweisung und Betretungsverbot bei Gewalt in Wohnungen
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40093229","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Betreten und Durchsuchen von Grundstücken, Räumen und Fahrzeugen
+**Betreten und Durchsuchen von Grundstücken, Räumen und Fahrzeugen**
 § 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Grundstücke, Räume sowie Luft-, Land- und Wasserfahrzeuge (Fahrzeuge) zu betreten, sofern dies zur Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder zur Abwehr eines gefährlichen Angriffs erforderlich ist.
 (2) Die Organe des öffentlichen Sicherheitsdienstes sind weiters ermächtigt, Grundstücke, Räume und Fahrzeuge zu betreten, sofern dadurch ein zulässiger Waffengebrauch vermieden werden kann.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Grundstücke, Räume und Fahrzeuge zu durchsuchen, soweit dies der Suche
@@ -525,7 +525,7 @@ Betreten und Durchsuchen von Grundstücken, Räumen und Fahrzeugen
 (4) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, entlang der vom internationalen Durchzugsverkehr benützten Verkehrswege oder in unmittelbarer Umgebung eines Flughafens Transportmittel zu durchsuchen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, daß mit derartigen Transportmitteln grenzüberschreitend gerichtlich strafbare Handlungen begangen werden. Ist für die Vornahme dieser Durchsuchung die Öffnung eines Zollverschlusses erforderlich, so haben die einschreitenden Organe des öffentlichen Sicherheitsdienstes gemäß § 27 Abs. 5 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994, vorzugehen.
 (5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Behältnisse, auch wenn sich diese in Räumen befinden, unter den Voraussetzungen des Abs. 1 zu öffnen und unter den Voraussetzungen des Abs. 3 zu durchsuchen.
 (6) In Einrichtungen oder Anlagen, die für gefährliche Angriffe gegen Leben oder Gesundheit einer größeren Zahl von Menschen besonders anfällig sind, sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, Behältnisse zu öffnen, die sich nicht erkennbar in der Gewahrsame eines Menschen befinden.
-(7) Bei Handhabung der Befugnisse der Abs. 3 bis 6 ist besonders darauf zu achten, daß Eingriffe in die Rechtssphäre der Betroffenen die Verhältnismäßigkeit (§ 29) wahren und daß Verletzungen gesetzlich geschützter Berufsgeheimnisse möglichst vermieden werden. Die Bestimmungen der §§ 141 Abs. 3 und 142 Abs. 1, 2 und 4 StPO gelten sinngemäß, es sei denn, es würde der Zweck der Maßnahme dadurch vereitelt.
+(7) Bei Handhabung der Befugnisse der Abs. 3 bis 6 ist besonders darauf zu achten, daß Eingriffe in die Rechtssphäre der Betroffenen die Verhältnismäßigkeit (§ 29) wahren und daß Verletzungen gesetzlich geschützter Berufsgeheimnisse möglichst vermieden werden. Die Bestimmungen der §§ 121, 122 Abs. 2 und 3 und 96 StPO gelten sinngemäß, es sei denn, es würde der Zweck der Maßnahme dadurch vereitelt.
 (8) Nach einem gefährlichen Angriff gelten für die Durchsuchung von Grundstücken, Räumen, Fahrzeugen und Behältnissen ausschließlich die Bestimmungen der StPO.
 
 ## § 40
@@ -595,7 +595,7 @@ zum Zwecke der sofortigen Feststellung des Sachverhaltes festzunehmen, wenn sie 
 (2) Unmündige, die
 - 1. gemäß Abs. 1 festgenommen werden oder
 - 2. in der Zeit zwischen 00.00 und 05.00 Uhr ohne Aufsicht an einem öffentlichen Ort angetroffen werden und gefährlichen Angriffen besonders ausgesetzt wären,
-sind unverzüglich – in den Fällen der Z 1 nach Feststellung des Sachverhaltes – einem Menschen zu übergeben, dem ihre Pflege und Erziehung zukommt; dies gilt in den Fällen der Z 1 nicht, wenn das vom Sachverhalt in Kenntnis gesetzte Vormundschafts- oder Pflegschaftsgericht (§ 2 Abs. 2 des Jugendgerichtsgesetzes 1988, BGBl. Nr. 599) eine andere Verfügung trifft. Ist die Übergabe – aus welchem Grunde immer – nicht möglich, so ist eine Entscheidung des Jugendwohlfahrtsträgers einzuholen und der Unmündige allenfalls diesem zu übergeben.
+sind unverzüglich – in den Fällen der Z 1 nach Feststellung des Sachverhaltes – einem Menschen zu übergeben, dem ihre Pflege und Erziehung zukommt; dies gilt in den Fällen der Z 1 nicht, wenn das vom Sachverhalt in Kenntnis gesetzte Pflegschaftsgericht eine andere Verfügung trifft. Ist die Übergabe – aus welchem Grunde immer – nicht möglich, so ist eine Entscheidung des Jugendwohlfahrtsträgers einzuholen und der Unmündige allenfalls diesem zu übergeben.
 (3) Menschen, die gemäß Abs. 1 Z 1 festgenommen werden, sind, sofern weder gemäß § 9 des Unterbringungsgesetzes (UbG), BGBl. Nr. 155/1990, vorzugehen ist, noch ein richterlicher Beschluß gemäß § 429 StPO ergeht, nach Feststellung des Sachverhaltes zu entlassen. Andernfalls ist die Sicherheitsbehörde ermächtigt, einen Angehörigen, der mit dem Betroffenen wohnt, oder für ihn sorgt, sofern kein solcher bekannt ist, einen Angehörigen aus dem Kreis der Kinder, Ehegatten und Eltern von der Amtshandlung zu verständigen.
 
 ## § 46
@@ -701,7 +701,7 @@ sind die Sicherheitsbehörden ermächtigt, ihm mit Bescheid aufzuerlegen, zu ein
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40093232","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Zulässigkeit der Verarbeitung
+**Zulässigkeit der Verarbeitung**
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten ermitteln und weiterverarbeiten
 - 1. für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht (§ 19);
 - 2. für die Abwehr krimineller Verbindungen (§§ 16 Abs. 1 Z 2 und 21);
@@ -710,18 +710,54 @@ Zulässigkeit der Verarbeitung
 - 4. für die Vorbeugung wahrscheinlicher gefährlicher Angriffe gegen Leben, Gesundheit, Sittlichkeit, Freiheit, Vermögen oder Umwelt (§ 22 Abs. 2 und 3) oder für die Vorbeugung gefährlicher Angriffe mittels Kriminalitätsanalyse, wenn nach der Art des Angriffes eine wiederholte Begehung wahrscheinlich ist;
 - 5. für Zwecke der Fahndung (§ 24);
 - 6. um bei einem bestimmten Ereignis die öffentliche Ordnung aufrechterhalten zu können.
-(2) Die Sicherheitsbehörden dürfen Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet haben, für die Zwecke und unter den Voraussetzungen nach Abs. 1 ermitteln und weiterverarbeiten; ein automationsunterstützter Datenabgleich im Sinne des § 149i StPO ist ihnen jedoch untersagt. Bestehende Übermittlungsverbote bleiben unberührt.
+(2) Die Sicherheitsbehörden dürfen Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet haben, für die Zwecke und unter den Voraussetzungen nach Abs. 1 ermitteln und weiterverarbeiten; ein automationsunterstützter Datenabgleich im Sinne des § 141 StPO ist ihnen jedoch untersagt. Bestehende Übermittlungsverbote bleiben unberührt.
 (3) Die Sicherheitsbehörden sind berechtigt, von den Dienststellen der Gebietskörperschaften, den anderen Körperschaften des öffentlichen Rechtes und den von diesen betriebenen Anstalten Auskünfte zu verlangen, die sie für die Abwehr gefährlicher Angriffe, für die erweiterte Gefahrenerforschung unter den Voraussetzungen nach Abs. 1 oder für die Abwehr krimineller Verbindungen benötigen. Eine Verweigerung der Auskunft ist nur zulässig, soweit andere öffentliche Interessen die Abwehrinteressen überwiegen oder eine über die Amtsverschwiegenheit (Art. 20 Abs. 3 B-VG) hinausgehende sonstige gesetzliche Verpflichtung zur Verschwiegenheit besteht.
-(3a) Die Sicherheitsbehörden sind berechtigt, von den Betreibern öffentlicher Telekommunikationsdienste Auskunft über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses zu verlangen, wenn sie diese Daten als wesentliche Voraussetzung für die Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben benötigen. Die Bezeichnung dieses Anschlusses kann für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder die Abwehr gefährlicher Angriffe auch durch Bezugnahme auf ein von diesem Anschluß geführtes Gespräch durch Bezeichnung des Zeitpunktes und der passiven Teilnehmernummer erfolgen. Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen.
-(3b) Die Sicherheitsbehörden sind zur Vorbeugung und Abwehr gefährlicher Angriffe gegen die Umwelt berechtigt, von Behörden des Bundes, der Länder und Gemeinden Auskünfte über von diesen genehmigte Anlagen und Einrichtungen zu verlangen, bei denen wegen der Verwendung von Maschinen oder Geräten, der Lagerung, Verwendung oder Produktion von Stoffen, der Betriebsweise, der Ausstattung oder aus anderen Gründen besonders zu befürchten ist, dass im Falle einer Abweichung der Anlage oder Einrichtung von dem der Rechtsordnung entsprechenden Zustand eine Gefahr für das Leben, die Gesundheit mehrerer Menschen oder in großem Ausmaß eine Gefahr für Eigentum oder Umwelt entsteht. Die ersuchte Behörde ist verpflichtet, die Auskunft zu erteilen.
+(3a) Die Sicherheitsbehörden sind berechtigt, von Betreibern öffentlicher Telekommunikationsdienste (§ 92 Abs. 3 Z 1 Telekommunikationsgesetz 2003 - TKG 2003, BGBl. I Nr. 70) und sonstigen Diensteanbietern (§ 3 Z 2 E-Commerce-Gesetz - ECG, BGBl. I Nr. 152/2001) Auskunft zu verlangen über
+- 1. Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses,
+- 2. Internetprotokolladresse (IP-Adresse) zu einer bestimmten Nachricht und den Zeitpunkt ihrer Übermittlung sowie
+- 3. Namen und Anschrift eines Benutzers, dem eine IP-Adresse zu einem bestimmten Zeitpunkt zugewiesen war,
+wenn bestimmte Tatsachen die Annahme einer konkreten Gefahrensituation rechtfertigen und sie diese Daten als wesentliche Voraussetzung für die Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben benötigen. Die Bezeichnung eines Anschlusses nach Z 1 kann für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder die Abwehr gefährlicher Angriffe auch durch Bezugnahme auf ein von diesem Anschluss geführtes Gespräch durch Bezeichnung eines möglichst genauen Zeitraumes und der passiven Teilnehmernummer erfolgen. Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen.
+(3b) Ist auf Grund bestimmter Tatsachen anzunehmen, dass eine gegenwärtige Gefahr für das Leben oder die Gesundheit eines Menschen besteht, sind die Sicherheitsbehörden zur Hilfeleistung oder Abwehr dieser Gefahr berechtigt, von Betreibern öffentlicher Telekommunikationsdienste Auskunft über Standortdaten und die internationale Mobilteilnehmerkennung (IMSI) der von dem gefährdeten Menschen mitgeführten Endeinrichtung zu verlangen sowie technische Mittel zu ihrer Lokalisierung zum Einsatz zu bringen. Die Sicherheitsbehörde trifft die Verantwortung für die rechtliche Zulässigkeit des Auskunftsbegehrens, dessen Dokumentation dem Betreiber unverzüglich, spätestens innerhalb von 24 Stunden nachzureichen ist. Die ersuchte Stelle ist verpflichtet, die Auskünfte unverzüglich und gegen Ersatz der Kosten nach § 7 Z 4 der Überwachungskostenverordnung – ÜKVO, BGBl. II Nr. 322/2004, zu erteilen.
+(3c) Die Sicherheitsbehörden sind zur Vorbeugung und Abwehr gefährlicher Angriffe gegen die Umwelt berechtigt, von Behörden des Bundes, der Länder und Gemeinden Auskünfte über von diesen genehmigte Anlagen und Einrichtungen zu verlangen, bei denen wegen der Verwendung von Maschinen oder Geräten, der Lagerung, Verwendung oder Produktion von Stoffen, der Betriebsweise, der Ausstattung oder aus anderen Gründen besonders zu befürchten ist, dass im Falle einer Abweichung der Anlage oder Einrichtung von dem der Rechtsordnung entsprechenden Zustand eine Gefahr für das Leben, die Gesundheit mehrerer Menschen oder in großem Ausmaß eine Gefahr für Eigentum oder Umwelt entsteht. Die ersuchte Behörde ist verpflichtet, die Auskunft zu erteilen.
 (4) Abgesehen von den Fällen der Abs. 2 bis 3b sind die Sicherheitsbehörden für Zwecke des Abs. 1 berechtigt, personenbezogene Daten aus allen anderen verfügbaren Quellen durch Einsatz geeigneter Mittel, insbesondere durch Zugriff auf allgemein zugängliche Daten, zu ermitteln und weiterzuverarbeiten.
 (5) Die Sicherheitsbehörden sind im Einzelfall und unter den Voraussetzungen des § 54 Abs. 3 ermächtigt, für die Abwehr gefährlicher Angriffe und krimineller Verbindungen, wenn bestimmte Tatsachen auf eine schwere Gefahr für die öffentliche Sicherheit schließen lassen, für die erweiterte Gefahrenerforschung (§ 21 Abs. 3) und zur Fahndung personenbezogene Bilddaten zu verwenden, die Rechtsträger des öffentlichen oder privaten Bereichs mittels Einsatz von Bild- und Tonaufzeichnungsgeräten rechtmäßig ermittelt und den Sicherheitsbehörden übermittelt haben. Dabei ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29) zum Anlass wahren. Nicht zulässig ist die Verwendung von Daten über nichtöffentliches Verhalten.
 
 ## § 53a
 <!-- {"label":"§ 53a","id":"NOR40093235","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Zulässigkeit der Verarbeitung durch Fundbehörden
-§ 53a. Die Fundbehörde ist ermächtigt, alle für die Ausfolgung des Fundes an den Eigentümer oder rechtmäßigen Besitzer oder allenfalls an den Finder maßgeblichen personenbezogenen Daten zu ermitteln und weiterzuverarbeiten.
+**Datenanwendungen der Sicherheitsbehörden**
+§ 53a. (1) Die Sicherheitsbehörden dürfen für die Leitung, Administration und Koordination von Einsätzen, insbesondere von sicherheitspolizeilichen Schwerpunktaktionen, Fahndungen oder ordnungsdienstlichen Anlässen sowie für den Personen- und Objektschutz und die Erfüllung der ersten allgemeinen Hilfeleistungspflicht Daten über natürliche und juristische Personen sowie Sachen und Gebäude verarbeiten. Es dürfen zu Personen, die von einer Amtshandlung betroffen sind, zu Einbringern von Anträgen, Anzeigen oder sonstigen Mitteilungen, zu gefährdeten Personen oder Institutionen und zu Zeugen und anderen Personen, die im Zuge einer Amtshandlung zu verständigen sind, die erforderlichen Identifikations- und Erreichbarkeitsdaten verarbeitet werden sowie zu gefahndeten Personen auch Lichtbild und eine allenfalls vorhandene Beschreibung des Aussehens und ihrer Kleidung. Darüber hinaus dürfen die erforderlichen Sachdaten einschließlich KFZ-Kennzeichen, Angaben zu Zeit, Ort, Grund und Art des Einschreitens sowie Verwaltungsdaten verarbeitet werden.
+(2) Die Sicherheitsbehörden dürfen für die Abwehr krimineller Verbindungen oder gefährlicher Angriffe sowie zur Vorbeugung gefährlicher Angriffe, wenn nach der Art des Angriffs eine wiederholte Begehung wahrscheinlich ist, mittels operativer oder strategischer Analyse
+- 1. zu Verdächtigen
+  - a) Namen,
+  - b) frühere Namen,
+  - c) Aliasdaten,
+  - d) Namen der Eltern,
+  - e) Geschlecht,
+  - f) Geburtsdatum und Ort,
+  - g) Staatsangehörigkeit,
+  - h) Wohnanschrift/Aufenthalt,
+  - i) sonstige zur Personenbeschreibung erforderliche Daten,
+  - j) Dokumentendaten,
+  - k) Beruf und Qualifikation/Beschäftigung/Lebensverhältnisse,
+  - l) erkennungsdienstliche Daten,
+  - m) Informationen über wirtschaftliche und finanzielle Verhältnisse einschließlich damit im Zusammenhang stehender Daten juristischer Personen und
+  - n) sachbezogene Daten zu Kommunikations- und Verkehrsmittel sowie Waffen einschließlich Registrierungsnummer/Kennzeichen,
+- 2. zu Opfern oder Personen, bei denen bestimmte Tatsachen die Annahme rechtfertigen, dass sie Opfer einer mit beträchtlicher Strafe bedrohten Handlung werden können, die Datenarten 1. a) bis k) sowie Gründe für die Viktimisierung und eingetretener Schaden,
+- 3. zu Zeugen die Datenarten 1. a) bis j) und zeugenschutzrelevante Daten,
+- 4. zu Kontakt- oder Begleitpersonen, die nicht nur zufällig mit Verdächtigen in Verbindung stehen und bei denen ausreichende Gründe für die Annahme bestehen, dass über sie Informationen zu Verdächtigen beschafft werden können, die Datenarten 1. a) bis n) bis zur möglichst rasch vorzunehmenden Klärung der Beziehung zum Verdächtigen, sowie
+- 5. zu Informanten und sonstigen Auskunftspersonen die Datenarten 1. a) bis j),
+sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, auch wenn es sich um besonders schutzwürdige Daten im Sinne des § 4 Z 2 DSG 2000 handelt.
+(3) Zur Evidenthaltung von Wegweisungen, Betretungsverboten und einstweiligen Verfügungen zum Schutz vor Gewalt in der Familie sind die Sicherheitsbehörden ermächtigt, zu Personen, gegen die eine derartige Maßnahme verfügt wurde, Namen, Geburtsdatum und Ort, Geschlecht, Verhältnis zur gefährdeten Person, Staatsangehörigkeit, Wohnanschrift, zu gefährdeten Personen Namen, Geburtsdatum und Ort, Geschlecht, Staatsangehörigkeit, Beziehung zum Gefährder, Wohnanschrift und Erreichbarkeitsdaten sowie Art der Maßnahme, frühere Maßnahmen, Bereich (Anschrift, nähere Beschreibung), auf den sich die Maßnahme bezieht, bestimmte Tatsachen, auf die sich die Maßnahme stützt (insbesondere vorangegangener gefährlicher Angriff), Geltungsdauer der Maßnahme, Verstöße gegen verfügte Maßnahmen, Abgabestelle für Zwecke der Zustellung der Aufhebung des Betretungsverbotes oder einer einstweiligen Verfügung nach § 382b EO, und Verwaltungsdaten zu verarbeiten. Die Daten von Opfern sind längstens nach einem Jahr zu löschen. Bei mehreren Speicherungen bestimmt sich die Löschung nach dem Zeitpunkt der letzten Speicherung.
+(4) Zur Evidenthaltung von Wegweisungen und Betretungsverboten in Schutzzonen sind die Sicherheitsbehörden ermächtigt, zu Personen, gegen die eine derartige Maßnahme verfügt wurde, Namen, Geburtsdatum und Ort, Geschlecht, Staatsangehörigkeit, Wohnanschrift, sowie Art der Maßnahme, Bereich (Anschrift, nähere Beschreibung), auf den sich die Maßnahme bezieht, bestimmte Tatsachen, auf die sich die Maßnahme stützt (insbesondere vorangegangener gefährlicher Angriff), Geltungsdauer der Maßnahme und Verwaltungsdaten zu verarbeiten.
+(5) Soweit wegen eines sprengelübergreifenden Einsatzes eine gemeinsame Verarbeitung durch mehrere Sicherheitsbehörden erforderlich ist, dürfen Datenanwendungen gemäß Abs. 1 im Informationsverbundsystem geführt werden. Die Daten sind nach Beendigung und Evaluierung des Einsatzes, längstens jedoch nach einem Jahr zu löschen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(6) Soweit eine gemeinsame Verarbeitung durch mehrere Sicherheitsbehörden erforderlich ist, dürfen Datenanwendungen gemäß Abs. 2 im Informationsverbundsystem geführt werden. Daten gemäß Abs. 2 Z 1 sind längstens nach drei Jahren, Daten nach Abs. 2 Z 2 und 3 längstens nach einem Jahr, Daten gemäß Abs. 2 Z 4 bei Wegfall der ausreichenden Gründe für die Annahme nach dieser Ziffer, längstens aber nach drei Jahren und Daten gemäß Abs. 2 Z 5 längstens nach drei Jahren zu löschen. Bei mehreren Speicherungen nach derselben Ziffer bestimmt sich die Löschung nach dem Zeitpunkt der letzten Speicherung. Übermittlungen sind an Sicherheitsbehörden, Staatsanwaltschaften und Gerichte für Zwecke der Strafrechtspflege und im Übrigen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
+
+## § 53b
+<!-- {"label":"§ 53b","id":"NOR40093234","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+
+**Zulässigkeit der Verarbeitung durch Fundbehörden**
+§ 53b. Die Fundbehörde ist ermächtigt, alle für die Ausfolgung des Fundes an den Eigentümer oder rechtmäßigen Besitzer oder allenfalls an den Finder maßgeblichen personenbezogenen Daten zu ermitteln und weiterzuverarbeiten.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40071705","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
@@ -745,9 +781,9 @@ Zulässigkeit der Verarbeitung durch Fundbehörden
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40093237","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Legende
-§ 54a. (1) Soweit Bundesbehörden, Behörden der mittelbaren Bundesverwaltung oder Bürgermeister gesetzlich zur Ausstellung von Urkunden berufen sind, haben sie auf Verlangen des Bundesministers für Inneres zum vorbeugenden Schutz von Menschen nach § 22 Abs. 1 Z 5 und zum Zwecke verdeckter Ermittlungen (§ 54 Abs. 3) Urkunden herzustellen, die über die Identität eines Menschen täuschen.
-(2) Die Urkunden dürfen im Rechtsverkehr nur verwendet werden, soweit es zur Erfüllung der in Abs. 1 genannten Zwecke erforderlich ist. Der Bundesminister für Inneres hat den Zweck der Ausstellung und den Anwendungsbereich der Urkunden im Rechtsverkehr in einem Einsatzauftrag festzulegen. Die Sicherheitsbehörden haben jede Anwendung der Urkunden im Rechtsverkehr zu dokumentieren und diese im Falle missbräuchlicher Verwendung oder, sobald sie zur Aufgabenerfüllung nicht mehr benötigt werden, einzuziehen; Urkunden zum vorbeugenden Schutz von Menschen nach § 22 Abs. 1 Z 5 sind spätestens nach drei Jahren einzuziehen. Der Bundesminister für Inneres hat den Betroffenen vor Ausstattung mit der Legende über den Einsatz der Urkunden sowie darüber zu belehren, dass sie ihm im Fall missbräuchlicher Verwendung unverzüglich entzogen werden.
+**Legende**
+§ 54a. (1) Soweit Bundesbehörden, Behörden der mittelbaren Bundesverwaltung durch Gesetz eingerichtete Körperschaften und Anstalten des öffentlichen Rechts oder Bürgermeister gesetzlich zur Ausstellung von Urkunden berufen sind, haben sie auf Verlangen des Bundesministers für Inneres zum vorbeugenden Schutz von Menschen nach § 22 Abs. 1 Z 5 und zum Zwecke verdeckter Ermittlungen (§ 54 Abs. 3) Urkunden herzustellen, die über die Identität eines Menschen täuschen.
+(2) Die Urkunden dürfen im Rechtsverkehr nur verwendet werden, soweit es zur Erfüllung der in Abs. 1 genannten Zwecke erforderlich ist. Der Bundesminister für Inneres hat den Zweck der Ausstellung und den Anwendungsbereich der Urkunden im Rechtsverkehr in einem Einsatzauftrag festzulegen. Die Sicherheitsbehörden haben jede Anwendung der Urkunden im Rechtsverkehr zu dokumentieren und diese im Falle missbräuchlicher Verwendung oder, sobald sie zur Aufgabenerfüllung nicht mehr benötigt werden, einzuziehen; Urkunden zum vorbeugenden Schutz von Menschen nach § 22 Abs. 1 Z 5 sind nach Maßgabe des im Einzelfall durch den Bundesminister für Inneres festzulegenden Gefährdungszeitraumes einzuziehen. Der Bundesminister für Inneres hat den Betroffenen vor Ausstattung mit der Legende über den Einsatz der Urkunden sowie darüber zu belehren, dass sie ihm im Fall missbräuchlicher Verwendung unverzüglich entzogen werden.
 (3) Urkunden, die über die Identität eines Menschen täuschen, haben die in Abs. 1 genannten Behörden über Verlangen des Bundesministers für Inneres auch zum Zweck der Vorbereitung und Unterstützung der Durchführung von Observationen (§ 54 Abs. 2) und verdeckter Ermittlungen herzustellen. Die Organe der Sicherheitsbehörden dürfen diese Urkunden im Rechtsverkehr für die Beschaffung von Sachmitteln und deren Verwaltung verwenden. Für die Festlegung eines Einsatzauftrages und die Dokumentationspflicht gilt Abs. 2.
 
 ## § 54b
@@ -761,19 +797,19 @@ Legende
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40093238","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Sicherheitsüberprüfung
+**Sicherheitsüberprüfung**
 § 55. (1) Sicherheitsüberprüfung ist die Abklärung der Vertrauenswürdigkeit eines Menschen anhand personenbezogener Daten, die Aufschluß darüber geben, ob Anhaltspunkte dafür bestehen, daß er gefährliche Angriffe begehen werde.
 (2) Bei der Einbeziehung von Daten in eine Sicherheitsüberprüfung ist die Verhältnismäßigkeit zwischen den Interessen des Privat- und Familienlebens des Betroffenen gegenüber den zwingenden öffentlichen Interessen, insbesondere zur erforderlichen Geheimhaltung jener Informationen zu wahren, zu denen der Betroffene bei der Wahrnehmung der Funktion, die er innehat oder anstrebt, Zugang hat oder erhalten würde; soweit diese Funktion auch Zugang zu Information aus dem Bereich ausländischer Behörden, internationaler Organisationen oder sonstiger zwischenstaatlicher Einrichtungen eröffnet, ist bei der Durchführung der Sicherheitsüberprüfung auf Geheimschutzstandards dieser Behörden oder Organisationen Bedacht zu nehmen.
 (3) Eine Information ist
-- 1. „vertraulich'', wenn sie unter strafrechtlichem Geheimhaltungsschutz steht und ihre Geheimhaltung im öffentlichen Interesse gelegen ist;
-- 2. „geheim'', wenn sie vertraulich ist und ihre Preisgabe zudem die Gefahr erheblicher Schädigung volkswirtschaftlicher Interessen einer Gebietskörperschaft oder erheblicher Schädigung der auswärtigen Beziehungen oder der Interessen des Bundes an der Aufrechterhaltung der öffentlichen Sicherheit oder der umfassenden Landesverteidigung schaffen würde;
-- 3. „streng geheim'', wenn sie geheim ist und überdies ihr Bekanntwerden eine schwere Schädigung nach Z 2 wahrscheinlich machen würde.
-(4) Die Sicherheitsüberprüfung bezieht jene personenbezogenen Daten ein, die die Sicherheitsbehörden in Vollziehung von Bundes- oder Landesgesetzen ermittelt haben; darüber hinaus dürfen Daten durch Anfragen an andere Behörden oder sonst ermittelt werden, wenn der Betroffene eine Funktion innehat oder anstrebt, mit der ein Zugang zu geheimer Information oder zu Information verbunden ist, die durch Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO gewonnen worden ist (erweiterte Ermittlungsermächtigung).
+- 1. „vertraulich“, wenn sie unter strafrechtlichem Geheimhaltungsschutz steht und ihre Geheimhaltung im öffentlichen Interesse gelegen ist;
+- 2. „geheim“, wenn sie vertraulich ist und ihre Preisgabe zudem die Gefahr erheblicher Schädigung volkswirtschaftlicher Interessen einer Gebietskörperschaft oder erheblicher Schädigung der auswärtigen Beziehungen oder der Interessen des Bundes an der Aufrechterhaltung der öffentlichen Sicherheit oder der umfassenden Landesverteidigung schaffen würde;
+- 3. „streng geheim“, wenn sie geheim ist und überdies ihr Bekanntwerden eine schwere Schädigung nach Z 2 wahrscheinlich machen würde.
+(4) Die Sicherheitsüberprüfung bezieht jene personenbezogenen Daten ein, die die Sicherheitsbehörden in Vollziehung von Bundes- oder Landesgesetzen ermittelt haben; darüber hinaus dürfen Daten durch Anfragen an andere Behörden oder sonst ermittelt werden, wenn der Betroffene eine Funktion innehat oder anstrebt, mit der ein Zugang zu geheimer Information oder zu Information verbunden ist, die durch Überwachungsmaßnahmen nach § 136 Abs. 1 Z 3 StPO gewonnen worden ist (erweiterte Ermittlungsermächtigung).
 
 ## § 55a
 <!-- {"label":"§ 55a","id":"NOR40093240","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Fälle der Sicherheitsüberprüfung
+**Fälle der Sicherheitsüberprüfung**
 § 55a. (1) Eine Sicherheitsüberprüfung darf erfolgen:
 - 1. zur Sicherung gesetzmäßiger Amtsausübung oder der Geheimhaltung vertraulicher Information;
 - 2. für Zwecke des vorbeugenden Schutzes von Organwaltern verfassungsmäßiger Einrichtungen (§ 22 Abs. 1 Z 2) und von Vertretern ausländischer Staaten, internationaler Organisationen oder anderer Völkerrechtssubjekte (§ 22 Abs. 1 Z 3) hinsichtlich von Menschen, die sich im räumlichen Umfeld des Geschützten aufhalten.
@@ -781,10 +817,10 @@ Fälle der Sicherheitsüberprüfung
 - 1. auf Ersuchen jener Behörde, in deren Planstellenbereich der Betroffene einen Arbeitsplatz wahrnimmt oder anstrebt, bei dem er verwaltungsbehördliche Befehls- und Zwangsgewalt auszuüben oder maßgebenden Einfluß auf das Zustandekommen sonstiger Verwaltungsakte oder anderer wichtiger behördlicher Entscheidungen zu nehmen hat;
 - 2. auf Ersuchen des Bundesministers für auswärtige Angelegenheiten vor der Erteilung eines Exequatur zugunsten des Leiters einer konsularischen Vertretung oder des Agrement zugunsten des Leiters einer diplomatischen Mission;
 - 3. auf Ersuchen jenes Unternehmens, in dem der Betroffene eine Tätigkeit wahrnimmt oder anstrebt, bei der er Zugang zu vertraulicher Information hat, deren Verwertung im Ausland (§ 124 StGB) eine Schädigung des Unternehmens bewirken würde;
-- 4. wenn der Betroffene Zugang zu Informationen erhalten soll, die durch Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO gewonnen worden sind;
+- 4. wenn der Betroffene Zugang zu Informationen erhalten soll, die durch Überwachungsmaßnahmen nach § 136 Abs. 1 Z 3 StPO gewonnen worden sind;
 - 5. wenn der Betroffene mit einem Menschen, der Zugang zu streng geheimer Information hat, im gemeinsamen Haushalt lebt und volljährig ist.
 (3) Überdies hat eine Sicherheitsüberprüfung auf Ersuchen eines Organs der Europäischen Gemeinschaften oder einer anderen internationalen Organisation zu erfolgen, wenn ein österreichischer Staatsbürger oder ein Mensch mit Hauptwohnsitz in Österreich eine Tätigkeit ausüben soll, bei der er Zugang zu vertraulicher Information dieser Organisation erhalten soll.
-(4) Solange die Voraussetzungen nach Abs. 1 bis 3 erfüllt sind, darf eine Sicherheitsüberprüfung nach drei Jahren wiederholt werden. Sicherheitsüberprüfungen gemäß Abs. 2 Z 4 sind nach zwei Jahren zu wiederholen.
+(4) Solange die Voraussetzungen nach Abs. 1 bis 3 erfüllt sind, darf eine Sicherheitsüberprüfung nach drei Jahren wiederholt werden. Sicherheitsüberprüfungen gemäß Abs. 2 Z 4 sind nach zwei Jahren zu wiederholen. Bei Vorliegen von Anhaltspunkten, wonach ein Mensch nicht mehr vertrauenswürdig sein könnte, ist die Sicherheitsüberprüfung vor Ablauf dieser Fristen zu wiederholen.
 
 ## § 55b
 <!-- {"label":"§ 55b","id":"NOR12067208","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
@@ -799,8 +835,8 @@ Fälle der Sicherheitsüberprüfung
 ## § 55c
 <!-- {"label":"§ 55c","id":"NOR40093241","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Geheimschutzordnung
-§ 55c. Der Bundesminister für Inneres hat nach Anhörung des Datenschutzrates für die Handhabung der Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO und des automationsunterstützten Datenabgleichs nach § 149i StPO eine Geheimschutzordnung als generelle Weisung zu erlassen. Diese hat jedenfalls zu enthalten:
+**Geheimschutzordnung**
+§ 55c. Der Bundesminister für Inneres hat nach Anhörung des Datenschutzrates für die Handhabung der Überwachungsmaßnahmen nach § 136 Abs. 1 Z 3 StPO und des automationsunterstützten Datenabgleichs nach § 141 StPO eine Geheimschutzordnung als generelle Weisung zu erlassen. Diese hat jedenfalls zu enthalten:
 - 1. allgemeine Verhaltensregeln für den Umgang mit Informationen, die durch solche Überwachungsmaßnahmen gewonnen worden sind, insbesondere hinsichtlich ihrer Vervielfältigung und Aufbewahrung;
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
@@ -827,7 +863,7 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Die Sicherheitsbehörden dürfen Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden verarbeiten, wenn
 - 1. gegen den Betroffenen ein inländischer richterlicher Befehl oder eine Anordnung des Vorsitzenden eines finanzbehördlichen Spruchsenates zur Ermittlung des Aufenthaltes oder zur Festnahme besteht;
-- 2. gegen den Betroffenen ein sicherheitsbehördlicher Befehl zur Festnahme gemäß § 177 Abs. 1 Z 2 StPO besteht;
+- 2. gegen den Betroffenen ein sicherheitsbehördlicher Befehl zur Festnahme gemäß § 171 Abs. 2 StPO besteht;
 - 3. gegen den Betroffenen ein Vorführbefehl nach dem Strafvollzugsgesetz, BGBl. Nr. 144/1969, besteht;
 - 4. gegen den Betroffenen ein ausländischer richterlicher Befehl zur Festnahme oder eine andere, nach den Formvorschriften des ersuchenden Staates getroffene Anordnung mit gleicher Rechtswirkung besteht, die im Inland wirksam ist;
 - 5. gegen den Betroffenen im Zusammenhang mit der Abwehr oder Aufklärung gefährlicher Angriffe oder mit der Abwehr krimineller Verbindungen ermittelt wird;
@@ -837,9 +873,9 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 - 9. der Betroffene minderjährig und unbekannten Aufenthaltes ist, sofern ein Ersuchen gemäß § 146b ABGB vorliegt;
 - 10. der Betroffene Opfer einer gerichtlich strafbaren Handlung wurde und die Speicherung der Klärung der Tat oder der Verhinderung anderer Taten dient;
 - 11. der Betroffene einen gefährlichen Angriff begangen hat und zu befürchten ist, er werde im Falle einer gegen ihn geführten Amtshandlung einen gefährlichen Angriff gegen Leben, Gesundheit oder Freiheit begehen;
-- 11a. der Betroffene einen gefährlichen Angriff gegen Leben, Gesundheit oder Eigentum im Zusammenhang mit einer Sportgroßveranstaltung begangen hat und auf Grund bestimmter Tatsachen zu befürchten ist, er werde bei künftigen Sportgroßveranstaltungen weitere gefährliche Angriffe gegen Leben, Gesundheit oder Eigentum unter Anwendung von Gewalt begehen und dies für die Zwecke des § 36b erforderlich ist; dies gilt auch bei vergleichbaren Sachverhalten über Mitteilung einer ausländischen Sicherheitsbehörde,
-- 12. dem Betroffenen ein ausländischer Reisepaß oder Paßersatz entfremdet worden ist.
-(2) Wenn der Zweck einer Datenverarbeitung nicht in der Speicherung von Personendatensätzen gemäß Abs. 1 besteht, dürfen die Sicherheitsbehörden Namen, Geschlecht, Geburtsdatum sowie Geburtsort und Wohnanschrift von Menschen erfassen und zusammen mit Sachen oder rechtserheblichen Tatsachen im Rahmen der Zentralen Informationssammlung für Auskünfte auch an andere Behörden speichern, sofern dies für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist. Hiebei darf die Auswählbarkeit dieser personenbezogenen Daten aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen sein.
+- 11a. der Betroffene einen gefährlichen Angriff gegen Leben, Gesundheit oder Eigentum im Zusammenhang mit einer Sportgroßveranstaltung begangen hat und auf Grund bestimmter Tatsachen zu befürchten ist, er werde bei künftigen Sportgroßveranstaltungen weitere gefährliche Angriffe gegen Leben, Gesundheit oder Eigentum unter Anwendung von Gewalt begehen und dies für die Zwecke des § 49a erforderlich ist; dies gilt auch bei vergleichbaren Sachverhalten über Mitteilung einer ausländischen Sicherheitsbehörde,
+- 12. der Betroffene einen ausländischen Reisepass oder Passersatz verloren hat oder ihm ein solcher entfremdet wurde.
+(2) Wenn der Zweck einer Datenverarbeitung nicht in der Speicherung von Personendatensätzen gemäß Abs. 1 besteht, dürfen die Sicherheitsbehörden Namen, Geschlecht, Geburtsdatum sowie Geburtsort und Wohnanschrift von Menschen erfassen und zusammen mit Sachen oder rechtserheblichen Tatsachen im Rahmen der Zentralen Informationssammlung für Auskünfte auch an andere Behörden speichern, sofern dies für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist.
 (3) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 und Abs. 2 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitsverwaltung und der Strafrechtspflege zulässig und Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden in Angelegenheiten der Verleihung (Zusicherung) der Staatsbürgerschaft zulässig. Im Übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 58
@@ -854,9 +890,10 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 - 5. in den Fällen der Z 5, wenn der Angriff abgewehrt oder aufgeklärt worden ist oder wenn der Betroffene sonst für die allgemeine Gefahr nicht mehr maßgeblich ist;
 - 6. in den Fällen der Z 6, wenn gegen den Betroffenen kein Verdacht mehr besteht, eine strafbare Handlung begangen zu haben, spätestens jedoch fünf Jahre nach der Aufnahme in die Zentrale Informationssammlung, im Falle mehrerer Speicherungen gemäß Z 6 fünf Jahre nach der letzten;
 - 7. in den Fällen der Z 7, 8 und 9 fünf Jahre nach Auffinden des Gesuchten;
-- 8. in den Fällen der Z 10, wenn der Betroffene seine Zustimmung widerruft oder die Speicherung ihren Zweck erfüllt hat;
+- 8. in den Fällen der Z 10, wenn die Speicherung ihren Zweck erfüllt hat;
 - 9. in den Fällen der Z 11, wenn die für die Speicherung maßgebliche Gefahr nicht mehr besteht;
-- 10. in den Fällen der Z 11a zwei Jahre nach der Aufnahme in die zentrale Informationssammlung, im Falle mehrerer Speicherungen zwei Jahre nach der letzten; soweit Daten Betroffener von ausländischen Sicherheitsbehörden übermittelt wurden, sind diese unmittelbar nach der für die Speicherung maßgeblichen Sportgroßveranstaltung zu löschen.
+- 10. in den Fällen der Z 11a zwei Jahre nach der Aufnahme in die zentrale Informationssammlung, im Falle mehrerer Speicherungen zwei Jahre nach der letzten; soweit Daten Betroffener von ausländischen Sicherheitsbehörden übermittelt wurden, sind diese unmittelbar nach der für die Speicherung maßgeblichen Sportgroßveranstaltung zu löschen;
+- 11. in den Fällen der Z 12, wenn die Speicherung ihren Zweck erfüllt hat.
 Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. Während dieser Zeit kann die Sperre für Zwecke der Kontrolle der Richtigkeit einer beabsichtigten anderen Speicherung gemäß Abs. 1 aufgehoben werden.
 (2) Die Sicherheitsbehörden sind als Auftraggeber verpflichtet, Personendatensätze gemäß § 57 Abs. 1 Z 10 und 11, die drei Jahre, und Personendatensätze gemäß § 57 Abs. 1 Z 1, 3 bis 5, 7 bis 9 und 12, die sechs Jahre unverändert geblieben sind, und auf die der Zugriff nicht gesperrt ist, in der Zentralen Informationssammlung daraufhin zu überprüfen, ob nicht die in Abs. 1 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Personendatensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 1 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, daß der für die Speicherung maßgebliche Grund weiterhin besteht.
 
@@ -883,6 +920,30 @@ Vollzugsverwaltung
 § 58c. (1) Die Sicherheitsbehörden sind ermächtigt, für den Vollzug von § 38a in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem gemeinsam hinsichtlich Personen, gegen die sich eine Maßnahme nach § 38a richtet, Identifikationsdaten einschließlich der Erreichbarkeitsdaten und Vormerkungen wegen Gewaltdelikten, Angaben zu Grund und Umfang (räumlich und zeitlich) der verhängten Maßnahme einschließlich früherer Maßnahmen gemäß § 38a und Verfahrensdaten, sowie hinsichtlich zu schützender Menschen ausschließlich Alter, Geschlecht, Staatsangehörigkeit sowie Angehörigkeitsverhältnis zum Gefährder zu verarbeiten und im Zusammenhang mit der Beurteilung der Frage, ob ein dem § 38a unterfallender Tatbestand vorliegt, gemeinsam zu benützen.
 (2) Im Übrigen sind Übermittlungen von Daten an Sicherheitsbehörden nur für Zwecke des Vollzugs der §§ 8 und 12 Waffengesetz 1996, BGBl. I Nr. 12/1997, sowie an Staatsanwaltschaften und Gerichte für Zwecke der Strafrechtspflege zulässig.
 (3) Die Daten sind zu löschen, wenn ein Betretungsverbot gemäß § 38a Abs. 6 aufgehoben wurde. Sonst sind die Daten von Personen, gegen die sich eine Maßnahme nach § 38a richtet, und der jeweils Gefährdeteten ein Jahr nach Aufnahme in die zentrale Gewaltschutzdatei zu löschen, im Falle mehrerer Speicherungen ein Jahr nach der letzten.
+
+## § 58d
+<!-- {"label":"§ 58d","id":"NOR40093246","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+
+**Zentrale Analysedatei über mit beträchtlicher Strafe bedrohte Gewaltdelikte, insbesondere sexuell motivierte Straftaten**
+§ 58d. (1) Die Sicherheitsbehörden sind ermächtigt, zur Vorbeugung und Verhinderung von mit Strafe bedrohter Handlungen gegen Leib und Leben sowie gegen die sexuelle Integrität und Selbstbestimmung unter Androhung oder Anwendung von Gewalt sowie zur frühzeitigen Erkennung von diesbezüglichen Serienzusammenhängen mittels Analyse personenbezogene Daten in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem zu verarbeiten. Es dürfen Informationen zu Tötungsdelikten, Sexualstraftaten unter Anwendung von Gewalt, Vermisstenfällen, wenn die Gesamtumstände auf ein Verbrechen hindeuten und zu verdächtigem Ansprechen von Personen, wenn konkrete Anhaltspunkte für eine mit sexuellem Motiv geplante mit Strafe bedrohte Handlung vorliegen, verarbeitet werden. Nachstehende Datenarten dürfen zu den ausgewiesenen Betroffenenkreisen verarbeitet werden, auch wenn es sich um besonders schutzwürdige Daten im Sinne des § 4 Z 2 DSG 2000 handelt:
+- 1. zu Verdächtigen
+  - a) Namen,
+  - b) frühere Namen,
+  - c) Geschlecht,
+  - d) Geburtsdatum und Ort,
+  - e) Staatsangehörigkeit,
+  - f) Wohnanschriften,
+  - g) Aliasdaten,
+  - h) Hinweis auf gerichtliche Verurteilungen und Maßnahmen sowie polizeiliche Vorerkenntnisse,
+  - i) Beruf und Qualifikation/Beschäftigung/Lebensverhältnisse,
+  - j) Personenbeschreibung,
+  - k) erkennungsdienstliche Daten und
+  - l) Verhaltensweisen,
+- 2. zu Vermissten die Datenarten Z 1. a) bis f), i) bis k) und
+- 3. zu Opfern die Datenarten Z 1. c) bis e), i) und j) sowie f) ohne Tür- bzw. Hausnummernbezeichnung, soweit diese Bezeichnungen nicht für den Zweck der Datenanwendung erforderlich sind.
+Darüber hinaus dürfen tat- und fallbezogene Daten inklusive Spuren, Beziehungsdaten und Hinweise, Objektdaten und andere sachbezogene Daten, etwa zu Waffen oder Kraftfahrzeugen sowie Verwaltungsdaten verarbeitet werden. Die Abfrageberechtigungen sind auf jenen Personenkreis zu beschränken, der mit der Bearbeitung der zu erfassenden Deliktsbereiche befasst ist.
+(2) Die Übermittlung von Daten ist an Staatsanwaltschaften und Gerichte für Zwecke der Strafrechtspflege und an Justizanstalten nach Maßgabe des Strafvollzugsgesetzes zulässig. Im Übrigen sind Übermittlungen nur zulässig, soweit hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(3) Die Daten von Vermissten sind zu löschen, wenn der Grund für ihre Speicherung weggefallen ist, längstens aber nach 20 Jahren. Daten von Opfern sind längstens 20 Jahre, von Verdächtigen längstens 30 Jahre nach Aufnahme in die Datei zu löschen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40071709","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
@@ -931,13 +992,13 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40093247","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Erkennungsdienstliche Behandlung
-§ 65. (1) Die Sicherheitsbehörden sind ermächtigt, einen Menschen, der im Verdacht steht, eine mit Strafe bedrohte Handlung begangen zu haben, erkennungsdienstlich zu behandeln, wenn er im Rahmen einer kriminellen Verbindung tätig wurde oder dies sonst auf Grund von Umständen in der Person des Betroffenen oder nach der Art der begangenen mit Strafe bedrohten Handlung zur Vorbeugung gefährlicher Angriffe des Betroffenen erforderlich scheint.
+**Erkennungsdienstliche Behandlung**
+§ 65. (1) Die Sicherheitsbehörden sind ermächtigt, einen Menschen, der im Verdacht steht, eine mit Strafe bedrohte Handlung begangen zu haben, erkennungsdienstlich zu behandeln, wenn er im Rahmen einer kriminellen Verbindung tätig wurde oder dies wegen der Art oder Ausführung der Tat oder der Persönlichkeit des Betroffenen zur Vorbeugung weiterer gefährlicher Angriffe erforderlich scheint.
 (2) Die Sicherheitsbehörden sind ermächtigt, im Zusammenhang mit der Klärung der Umstände eines bestimmten gefährlichen Angriffes Menschen erkennungsdienstlich zu behandeln, wenn diese nicht im Verdacht stehen, den gefährlichen Angriff begangen zu haben, aber Gelegenheit hatten, Spuren zu hinterlassen, soweit dies zur Auswertung vorhandener Spuren notwendig ist.
 (3) Die Sicherheitsbehörden sind ermächtigt, Menschen erkennungsdienstlich zu behandeln, deren Identität gemäß § 35 Abs. 1 Z 3 festgestellt werden muß und die über ihre Identität keine ausreichenden Aussagen machen wollen oder können, sofern eine Anknüpfung an andere Umstände nicht möglich ist oder unverhältnismäßig wäre.
 (4) Wer erkennungsdienstlich zu behandeln ist, hat an den dafür erforderlichen Handlungen mitzuwirken.
-(5) Die Sicherheitsbehörden haben jeden, den sie erkennungsdienstlich behandeln, schriftlich darüber in Kenntnis zu setzen, wie lange erkennungsdienstliche Daten aufbewahrt werden und welche Möglichkeiten vorzeitiger Löschung (§§ 73 und 74) bestehen. In den Fällen des Abs. 1 ist der Betroffene außerdem darauf hinzuweisen, daß die erkennungsdienstliche Behandlung deshalb erfolgte, um der Begehung gefährlicher Angriffe durch sein Wissen um die Möglichkeit seiner Wiedererkennung entgegenzuwirken.
-(6) Die Sicherheitsbehörden sind ermächtigt, Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort, Namen der Eltern und Aliasdaten eines Menschen (erkennungsdienstliche Identitätsdaten), den sie erkennungsdienstlich behandelt haben, zu ermitteln und zusammen mit den erkennungsdienstlichen Daten und mit dem für die Ermittlung maßgeblichen Grund zu verarbeiten. In den Fällen des Abs. 1 sind die Sicherheitsbehörden ermächtigt, eine Personsfeststellung vorzunehmen.
+(5) Die Sicherheitsbehörden haben jeden, den sie erkennungsdienstlich behandeln, schriftlich darüber in Kenntnis zu setzen, wie lange erkennungsdienstliche Daten aufbewahrt werden und welche Möglichkeiten vorzeitiger Löschung (§§ 73 und 74) bestehen. In den Fällen des § 75 Abs. 1 letzter Satz ist der Betroffene über die Verarbeitung seiner Daten in einer den Umständen entsprechenden Weise in Kenntnis zu setzen.
+(6) Die Sicherheitsbehörden sind ermächtigt, Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Namen der Eltern, Ausstellungsbehörde, Ausstellungsdatum und Nummer mitgeführter Dokumente, allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich sensibler Daten, soweit deren Verwendung zur Wahrung lebenswichtiger Interessen anderer notwendig ist und Aliasdaten eines Menschen (erkennungsdienstliche Identitätsdaten), den sie erkennungsdienstlich behandelt haben, zu ermitteln und zusammen mit den erkennungsdienstlichen Daten und mit dem für die Ermittlung maßgeblichen Grund zu verarbeiten. In den Fällen des Abs. 1 sind die Sicherheitsbehörden ermächtigt, eine Personsfeststellung vorzunehmen.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40032763","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
@@ -1038,8 +1099,8 @@ Erkennungsdienstliche Behandlung
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40093248","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Zentrale erkennungsdienstliche Evidenz
-§ 75. (1) Die Sicherheitsbehörden sind ermächtigt, die von ihnen gemäß den §§ 65 Abs. 1, 65a und 66 Abs. 1 ermittelten erkennungsdienstlichen Daten, die allenfalls vorhandenen erkennungsdienstlichen Identitätsdaten (§ 65 Abs. 6) und den für die Ermittlung maßgeblichen Grund im Rahmen einer Zentralen erkennungsdienstlichen Evidenz zu verarbeiten.
+**Zentrale erkennungsdienstliche Evidenz**
+§ 75. (1) Die Sicherheitsbehörden sind ermächtigt, die von ihnen gemäß den §§ 65 Abs. 1, 65a, 66 Abs. 1 und 67 Abs. 1 erster Satz ermittelten erkennungsdienstlichen Daten, die allenfalls vorhandenen erkennungsdienstlichen Identitätsdaten (§ 65 Abs. 6) und den für die Ermittlung maßgeblichen Grund im Rahmen einer Zentralen erkennungsdienstlichen Evidenz zu verarbeiten. Personenbezogene Daten, die Sicherheitsbehörden nach anderen Bestimmungen rechtmäßig ermittelt haben, dürfen sie in der zentralen erkennungsdienstlichen Evidenz weiterverarbeiten, wenn deren Ermittlung und Verarbeitung für sicherheitspolizeiliche Zwecke zu dem Zeitpunkt zulässig wäre, in dem die Daten verwendet werden sollen.
 (2) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen erkennungsdienstlichen Evidenz gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitspolizei, der Strafrechtspflege und in anderen Aufgabenbereichen der Sicherheitsverwaltung, soweit dies für Zwecke der Wiedererkennung erforderlich ist, zulässig. Im Übrigen sind Übermittlungen zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 76
@@ -1216,10 +1277,10 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 ## § 91c
 <!-- {"label":"§ 91c","id":"NOR40093249","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Befassung des Rechtsschutzbeauftragten
-§ 91c. (1) Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten von jeder Ermittlung personenbezogener Daten durch verdeckte Ermittlung (§ 54 Abs. 3), durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§ 54 Abs. 4) oder durch Verarbeiten von Daten, die andere mittels Einsatz von Bild- und Tonaufzeichnungsgeräten er- und übermittelt haben (§ 53 Abs. 5) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen. Für derartige Maßnahmen im Rahmen der erweiterten Gefahrenerforschung gilt Abs. 3. Darüber hinaus ist der Rechtsschutzbeauftragte über den Einsatz von Kennzeichenerkennungsgeräten (§ 54 Abs. 4b) zu informieren.
-(2) Sicherheitsbehörden, die die Überwachung öffentlicher Orte mit Bild- und Tonaufzeichnungsgeräten im Sinne des § 54 Abs. 6 und 7 beabsichtigen, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtschutzbeauftragten Gelegenheit zur Äußerung binnen drei Tagen zu geben. Der tatsächliche Einsatz der Bild- und Tonaufzeichnungsgeräte darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten erfolgen.
-(3) Sicherheitsbehörden, denen sich eine Aufgabe gemäß § 21 Abs. 3 stellt, haben vor der Durchführung der Aufgabe die Ermächtigung des Rechtsschutzbeauftragten im Wege des Bundesministers für Inneres einzuholen. Dasselbe gilt, wenn beabsichtigt ist, im Rahmen der erweiterten Gefahrenerforschung (§ 21 Abs. 3) besondere Ermittlungsmaßnahmen nach § 54 Abs. 3 und 4 zu setzen oder gemäß § 53 Abs. 5 ermittelte Daten weiterzuverarbeiten.
+**Befassung des Rechtsschutzbeauftragten**
+§91c. (1) Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten von jeder Ermittlung personenbezogener Daten durch verdeckte Ermittlung (§54 Abs.3), durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§54 Abs.4), durch Verarbeiten von Daten, die andere mittels Einsatz von Bild- und Tonaufzeichnungsgeräten er- und übermittelt haben (§53 Abs.5) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen. Für derartige Maßnahmen im Rahmen der erweiterten Gefahrenerforschung gilt Abs.3. Darüber hinaus ist der Rechtsschutzbeauftragte über Auskunftsverlangen (§53 Abs.3a Z2 und 3, Abs.3a zweiter Satz und 3b) sowie über den Einsatz von Kennzeichenerkennungsgeräten (§54 Abs.4b) zu informieren.
+(2) Sicherheitsbehörden, die die Überwachung öffentlicher Orte mit Bild- und Tonaufzeichnungsgeräten im Sinne des §54 Abs.6 und 7 oder die Führung einer Datenanwendung gemäß §53a Abs.2 und 6 beabsichtigen, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung binnen drei Tagen zu geben. Der tatsächliche Einsatz der Bild- und Tonaufzeichnungsgeräte oder die Aufnahme der Datenanwendung darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten erfolgen.
+(3) Sicherheitsbehörden, denen sich eine Aufgabe gemäß §21 Abs.3 stellt, haben vor der Durchführung der Aufgabe die Ermächtigung des Rechtsschutzbeauftragten im Wege des Bundesministers für Inneres einzuholen. Dasselbe gilt, wenn beabsichtigt ist, im Rahmen der erweiterten Gefahrenerforschung (§21 Abs.3) besondere Ermittlungsmaßnahmen nach §54 Abs.3 und 4 zu setzen oder gemäß §53 Abs.5 ermittelte Daten weiterzuverarbeiten.
 
 ## § 91d
 <!-- {"label":"§ 91d","id":"NOR40071720","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
@@ -1311,15 +1372,14 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40093251","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 96. (1) Daten, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aus früheren Ermittlungen bei den Sicherheitsbehörden aufbewahrt werden und die nach den Bestimmungen dieses Bundesgesetzes nicht hätten ermittelt werden dürfen, sind spätestens ein Jahr nach dem Inkrafttreten dieses Bundesgesetzes zu löschen.
-(2) Sofern am Tage des Inkrafttretens dieses Bundesgesetzes Sicherheitsdirektionen ihren Sitz außerhalb der Landeshauptstadt haben, kann dieser Zustand ungeachtet § 7 Abs. 1 aufrechterhalten werden.
-(3) Von Menschen, bei denen in bezug auf einen vor dem 1. Oktober 1997 erfolgten gefährlichen Angriff die Voraussetzungen des § 67 Abs. 1 nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 146/1999 vorliegen, darf genetische Information im Rahmen einer erkennungsdienstlichen Behandlung ermittelt werden, wenn
+(2) Von Menschen, bei denen in bezug auf einen vor dem 1. Oktober 1997 erfolgten gefährlichen Angriff die Voraussetzungen des § 67 Abs. 1 nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 146/1999 vorliegen, darf genetische Information im Rahmen einer erkennungsdienstlichen Behandlung ermittelt werden, wenn
 - 1. der Betroffene wegen der dem gefährlichen Angriff entsprechenden gerichtlich strafbaren Handlung verurteilt worden ist, es sich hiebei um ein Verbrechen (§ 17 StGB) handelt und die Verurteilung noch nicht getilgt ist oder wenn
 - 2. eine Strafverfolgung oder Verurteilung des Betroffenen wegen eines Verbrechens infolge mangelnder Zurechnungsfähigkeit des Betroffenen unterblieben ist.
-(4) Die Durchführung der Grundausbildung von Bundesbediensteten der Sicherheitsexekutive sowie der sonstigen Bediensteten des Bundesministeriums für Inneres und des Bundesasylamtes darf auch nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 104/2002 nach Maßgabe des § 19 des Verwaltungsakademiegesetzes, BGBl. Nr. 122/1975, erfolgen.
-(5) § 42a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 gilt nicht, wenn der Finder die verlorene oder vergessene Sache vor In-Kraft-Treten dieses Bundesgesetzes entdeckt und an sich genommen hat.
-(6) Die bis 30. Juni 2005 in Verwendung stehenden Uniformsorten können noch bis längstens 31. Dezember 2007 verwendet werden.
+(3) Die Durchführung der Grundausbildung von Bundesbediensteten der Sicherheitsexekutive sowie der sonstigen Bediensteten des Bundesministeriums für Inneres und des Bundesasylamtes darf auch nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 104/2002 nach Maßgabe des § 19 des Verwaltungsakademiegesetzes, BGBl. Nr. 122/1975, erfolgen.
+(4) § 42a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 gilt nicht, wenn der Finder die verlorene oder vergessene Sache vor In-Kraft-Treten dieses Bundesgesetzes entdeckt und an sich genommen hat.
+(5) Die nach § 36b in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2005 ausgesprochenen Betretungsverbote gelten als nach diesem Bundesgesetz ausgesprochen.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40060711","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
