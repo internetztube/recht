@@ -105,7 +105,7 @@ language_status: "official"
 - 3. die Beschlußfassung über Maßnahmen im Sinne des § 4 Abs. 2, soweit solche Maßnahmen über den Wirkungsbereich einer einzelnen Arbeiterkammer hinausgehen. Soweit solche Maßnahmen finanzielle Auswirkungen haben, sind Beschlüsse nur nach Maßgabe des § 85 Abs. 3 wirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12115759","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40093105","since":"2008-01-01","amended_by":"BGBl. I Nr. 97/2007"} -->
 
 **Abschnitt 3**
 **Zugehörigkeit**
@@ -115,7 +115,8 @@ language_status: "official"
 - 3. Arbeitnehmer von öffentlich-rechtlichen Körperschaften, soweit sie nicht in Z 2 genannt sind, und deren Betrieben, Stiftungen, Anstalten und Fonds;
 - 4. Präsidenten und leitende Angestellte von gesetzlichen Interessenvertretungen und kollektivvertragsfähigen freiwilligen Berufsvereinigungen der Arbeitnehmer, soweit sie kammerzugehörige Berufsgruppen vertreten;
 - 5. Arbeitnehmer in Sägen, Harzverarbeitungsstätten, Mühlen und Molkereien, die von land- und forstwirtschaftlichen Erwerbs- und Wirtschaftsgenossenschaften betrieben werden, sofern in diesen dauernd mehr als fünf Arbeitnehmer beschäftigt sind;
-- 6. Heimarbeiter.
+- 6. Heimarbeiter;
+- 7. freie Dienstnehmer im Sinne des § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, einschließlich geringfügig beschäftigter freier Dienstnehmer im Sinne des § 4 Abs. 4 in Verbindung mit § 5 Abs. 2 ASVG. Hinsichtlich der Kammerzugehörigkeit arbeitslos gewordener freier Dienstnehmer gilt Z 1 sinngemäß.
 (2) Der Arbeiterkammer gehören nicht an:
 - 1. (Verfassungsbestimmung) Arbeitnehmer von Gebietskörperschaften, die
   - a) dem Personalstand einer Dienststelle angehören, die in Vollziehung der Gesetze tätig ist, und bei einer solchen Dienststelle verwendet werden;
@@ -183,11 +184,11 @@ language_status: "official"
 - 2. Arbeitslose gemäß § 10 Abs. 1 Z 1.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12115760","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 17a","id":"NOR40093106","since":"2008-01-01","amended_by":"BGBl. I Nr. 97/2007"} -->
 
 **Mitgliederevidenz**
 § 17a. (1) Jeder kammerzugehörige Arbeitnehmer ist in einer von der Arbeiterkammer zu führenden ständigen Mitgliederevidenz zu verzeichnen. Diese Mitgliederevidenz dient zur Betreuung und Information der Kammerzugehörigen, zur Überprüfung der Kammerzugehörigkeit bei Inanspruchnahme des Rechtsschutzes und anderer Rechte sowie als Grundlage für die Erfassung der Wahlberechtigten.
-(2) Die Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben auf Anfrage in regelmäßigen Abständen auf Grundlage der Versicherungsunterlagen erstellte Listen der Kammerzugehörigen auf Datenträger an die Arbeiterkammer gegen Ersatz der tatsächlichen Kosten zur Erstellung einer ständigen Mitgliederevidenz zu übermitteln. Die Listen haben Namen, Geburtsdatum, Geschlecht, Sozialversicherungsnummern und Wohnanschriften der Kammerzugehörigen, sowie deren Arbeitgeber, dessen Dienstgeberkontonummer beim Sozialversicherungsträger und Wirtschaftsklassenzuordnung sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter) zu enthalten.
+(2) Die Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben auf Anfrage in regelmäßigen Abständen auf Grundlage der Versicherungsunterlagen erstellte Listen der Kammerzugehörigen auf Datenträger an die Arbeiterkammer gegen Ersatz der tatsächlichen Kosten zur Erstellung einer ständigen Mitgliederevidenz zu übermitteln. Die Listen haben Namen, Geburtsdatum, Geschlecht, Sozialversicherungsnummern und Wohnanschriften der Kammerzugehörigen, sowie deren Arbeitgeber, dessen Dienstgeberkontonummer beim Sozialversicherungsträger und Wirtschaftsklassenzuordnung sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder als freier Dienstnehmer oder geringfügig beschäftigt als Arbeiter oder Angestellter oder freier Dienstnehmer) zu enthalten.
 (3) (Verfassungsbestimmung) Auch solche Krankenfürsorgeeinrichtungen, die landesgesetzlichen Vorschriften unterliegen, sind zur Bereitstellung der für die Führung der Mitgliederevidenz erforderlichen Daten der Kammerzugehörigen gegen Ersatz der tatsächlichen Kosten verpflichtet.
 (4) Die Arbeiterkammer ist berechtigt, die Wählerliste (§§ 35 und 36) für die Erstellung oder Bearbeitung der Mitgliederevidenz zu verwenden.
 (5) Den in der Vollversammlung vertretenen wahlwerbenden Gruppen sind auf Verlangen gegen Kostenersatz jene Daten aus der Mitgliederevidenz zu übermitteln, die im Wahlverfahren gemäß § 45 Abs. 3 zu übermitteln sind. Die Daten dürfen nur für Zwecke der Wahlwerbung verwendet werden. Die Datenübermittlung kann auch in Form von elektronisch lesbaren Datenträgern erfolgen. Der Kostenersatz ist vom Vorstand der Arbeiterkammer zu regeln. Den wahlwerbenden Gruppen ist eine Weitergabe dieser Daten untersagt.
@@ -420,10 +421,10 @@ language_status: "official"
 - 2. bei ihm nachträglich Umstände eintreten oder bekannt werden, die seine Wählbarkeit (§ 21) ausschließen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40059673","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 45","id":"NOR40093107","since":"2008-01-01","amended_by":"BGBl. I Nr. 97/2007"} -->
 
 **Datenschutz im Wahlverfahren**
-§ 45. (1) Die Wahlbehörden sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, ermächtigt, die zur Durchführung der Wahl der Vollversammlung notwendigen personenbezogenen Daten, nämlich Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift und Beschäftigungsort (Anschrift der Betriebsstätte) des Kammerzugehörigen sowie den Arbeitgeber, dessen Dienstgeberkontonummer beim Sozialversicherungsträger und Wirtschaftsklassenzuordnung sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter) zu ermitteln und zu verarbeiten.
+§ 45. (1) Die Wahlbehörden sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, ermächtigt, die zur Durchführung der Wahl der Vollversammlung notwendigen personenbezogenen Daten, nämlich Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift und Beschäftigungsort (Anschrift der Betriebsstätte) des Kammerzugehörigen sowie den Arbeitgeber, dessen Dienstgeberkontonummer beim Sozialversicherungsträger und Wirtschaftsklassenzuordnung sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder als freier Dienstnehmer oder geringfügig beschäftigt als Arbeiter oder Angestellter oder freier Dienstnehmer) zu ermitteln und zu verarbeiten.
 (2) Die Wahlbehörden sind berechtigt, die in Abs. 1 genannten Daten, mit Ausnahme der Staatsangehörigkeit, an die Arbeiterkammer zu übermitteln. Die Arbeiterkammer ist verpflichtet, den Wahlbehörden die in der ständigen Mitgliederevidenz der Arbeiterkammer (§ 17a) verzeichneten Daten zur Verfügung zu stellen.
 (3) Das Wahlbüro ist verpflichtet, auf Verlangen und gegen Ersatz der Kosten den wahlwerbenden Gruppen, die einen gültigen Wahlvorschlag eingebracht haben, die Namen der in der vorläufigen Wählerliste enthaltenen Wahlberechtigten, deren Geburtsdaten, Wohnanschriften und Beschäftigungsorte zu übermitteln, auf Verlangen auch in Form von Datenträgern. Eine Weitergabe dieser Daten durch die wahlwerbenden Gruppen ist verboten.
 
@@ -1027,7 +1028,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 § 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40093108","since":"2007-12-29","amended_by":"BGBl. I Nr. 97/2007"} -->
+<!-- {"label":"§ 100","id":"NOR40093634","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Abschnitt 13**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
