@@ -30,6 +30,26 @@ language_status: "official"
 
 § 4. Bei Bedarf können auf die nach diesem Bundesgesetz zu erwartenden Mittel Vorschüsse geleistet werden. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung sämtlicher Mittel zu überprüfen und diese bei widmungswidriger Verwendung zurückzufordern.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40094194","since":"2008-01-01","amended_by":"BGBl. I Nr. 103/2007"} -->
+
+**Schäden an Landesstraßen**
+§ 5a. (1) Ab dem Jahr 2008 sind 10 Millionen Euro jährlich für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden an Straßen, die mit Wirkung vom 1. April 2002 oder zu einem späteren Zeitpunkt vom Bund an die Länder übertragen wurden, zu verwenden. Anzuerkennen sind nur Schäden, die ab dem 1. Jänner 2005 entstanden sind.
+(2) Die Fondsmittel betragen 50 vH der Bemessungsgrundlagen.
+(3) Bemessungsgrundlagen sind die Ausgaben der Länder für die Beseitigung der Schäden, soweit sie den Sockelbetrag des Landes übersteigen. Der Sockelbetrag beträgt 12 Millionen Euro jährlich, wovon auf die Länder folgende Anteile entfallen:
+| Burgenland | 3,4 vH |
+| Kärnten | 15,2 vH |
+| Niederösterreich | 17,0 vH |
+| Oberösterreich | 6,0 vH |
+| Salzburg | 6,0 vH |
+| Steiermark | 21,0 vH |
+| Tirol | 30,1 vH |
+| Vorarlberg | 1,3 vH |
+| Wien | 0,0 vH |
+Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung der Schäden eines Jahres, unabhängig davon, in welchen Jahren die Ausgaben getätigt werden.
+(4) Wenn die vorhandenen Mittel nicht für einen Ersatz in dieser Höhe ausreichen, sind die Ersätze gleichmäßig zu kürzen und die nicht berücksichtigten Bemessungsgrundlagen auf den nächsten Zahlungstermin vorzutragen. Die näheren Grundsätze über die Abwicklung, insbesondere hinsichtlich der Anmeldefristen und der Zahlungstermine, hat der Bundesminister für Finanzen nach Anhörung der Länder festzulegen.
+(5) Soweit die Mittel gemäß Abs. 1 nicht in Anspruch genommen werden, sind sie jährlich gesondert zu verrechnenden Rücklagen zuzuführen. § 5 Abs. 1 zweiter Satz ist anzuwenden. Dieser Teil der Rücklagen ist auf die Begrenzung gemäß § 5 Abs. 1 dritter Satz nicht anzurechnen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12055017","since":"1996-01-01"} -->
 
@@ -53,12 +73,12 @@ language_status: "official"
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
 
 ## Art. 66 § 3
-<!-- {"label":"Art. 66 § 3","id":"NOR40086955","since":"2007-04-03","amended_by":"BGBl. I Nr. 13/2007"} -->
+<!-- {"label":"Art. 66 § 3","id":"NOR40094192","since":"2008-01-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 **Verwendung der Fondsmittel**
-§ 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
+§ 3. Die Mittel des Fonds gemäß § 2, jedoch ab dem Jahr 2008 mit Ausnahme von 10 Millionen Euro jährlich, sind wie folgt zu verwenden:
 - 1. im Jahr 2002: 2,66 vH und in den Jahren ab 2003: 1,23 vH für den Bund, im Jahr 2002: 3,16 vH und in den Jahren ab 2003:
-3,31 vH für die Länder und im Jahr 2002: 8,69 vH und in den Jahren ab 2003: 9,09 vH für die Gemeinden für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden, die durch Hochwasser, Erdrutsch, Vermurung, Lawinen, Erdbeben, Schneedruck, Orkan, Bergsturz und Hagel im Vermögen dieser Gebietskörperschaften eingetreten sind. Schäden an Straßen, die mit Wirkung vom 1. April 2002 oder zu einem späteren Zeitpunkt vom Bund an die Länder übertragen wurden, sind nicht anzuerkennen.
+3,31 vH für die Länder und im Jahr 2002: 8,69 vH und in den Jahren ab 2003: 9,09 vH für die Gemeinden für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden, die durch Hochwasser, Erdrutsch, Vermurung, Lawinen, Erdbeben, Schneedruck, Orkan, Bergsturz und Hagel im Vermögen dieser Gebietskörperschaften eingetreten sind. Fondsmittel für die Behebung von Schäden an Straßen, die mit Wirkung vom 1. April 2002 oder zu einem späteren Zeitpunkt vom Bund an die Länder übertragen wurden, werden ausschließlich gemäß § 5a gewährt.
 - 2. im Jahr 2002: 8,11 vH in den Jahren 2003 und 2004: 8,49 vH und in den Jahren ab 2005: 8,89 vH zur Beschaffung von Einsatzgeräten der Feuerwehren durch die Länder. Die Einsatzgeräte müssen Ausstattungen aufweisen, die entweder zur Beseitigung der in Z 1 genannten Schäden dienen oder zur Beseitigung von Katastrophenschäden im weiteren Sinne geeignet sind. Die Mittel sind den einzelnen Ländern nach der Volkszahl zur Verfügung zu stellen. Die Volkszahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
 - 3. im Jahr 2002: 4,02 vH und in den Jahren ab 2003: 4,21 vH
   - a) zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind. Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadensfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadensfall 60 vH der Beihilfe des Landes nicht übersteigen.
