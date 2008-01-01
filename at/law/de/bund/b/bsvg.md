@@ -492,16 +492,16 @@ für 2009: 660,15 €)
 <!-- {"label":"§ 24","id":"NOR40094900","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
-§ 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 6,9% der Beitragsgrundlage zu leisten.
+§ 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,05% der Beitragsgrundlage zu leisten.
 (2) Die in der Pensionsversicherung Pflichtversicherten haben für die Dauer der Pflichtversicherung als Beitrag 22,8% der Beitragsgrundlage zu leisten. Dieser Beitrag wird aufgebracht
 - 1. durch Leistungen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-– ab 1. Jänner 2005 14,5%,
-– ab 1. Jänner 2006 14,75%,
-– ab 1. Jänner 2007 15%,
+  - – ab 1. Jänner 2005 14,5%,
+  - – ab 1. Jänner 2006 14,75%,
+  - – ab 1. Jänner 2007 15%,
 - 2. durch eine Leistung aus dem Steueraufkommen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-– ab 1. Jänner 2005 8,3%,
-– ab 1. Jänner 2006 8,05%,
-– ab 1. Jänner 2007 7,8%.
+  - – ab 1. Jänner 2005 8,3%,
+  - – ab 1. Jänner 2006 8,05%,
+  - – ab 1. Jänner 2007 7,8%.
 Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 (3) Für die gemäß § 2 Abs. 1 Z. 2 Pflichtversicherten, die das 18. Lebensjahr noch nicht vollendet haben, ist die Hälfte des sich gemäß Abs. 1 bzw. gemäß Abs. 2 Z 1 ergebenden Beitrages zu leisten. Der Prozentsatz nach Abs. 2 Z 2 ist diesfalls so zu erhöhen, dass insgesamt 22,8% erreicht werden.
 (4) In den Fällen des § 2 Abs. 5 ist für alle gemäß § 2 Abs. 1 Z. 1 als pflichtversichert geltenden Personen ein Beitrag zur Krankenversicherung in dem Ausmaß zu leisten, in dem er zuletzt für den verstorbenen Pflichtversicherten fällig wurde. Für die weiterhin als gemäß § 2 Abs. 1 Z. 2 pflichtversichert geltenden Angehörigen sind die Beiträge im gleichen Ausmaß zu leisten, in dem sie vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten fällig wurden. Ändert sich dadurch der Prozentsatz nach Abs. 2 Z 1, so ist der Prozentsatz nach Abs. 2 Z 2 so zu erhöhen, dass insgesamt 22,8% erreicht werden.
@@ -562,7 +562,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 <!-- {"label":"§ 26","id":"NOR40094904","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
-§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 4,85% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
 (1a) Zuzüglich zu den nach Abs. 1 einzubehaltenden Beiträgen ist ein Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung (§ 24d) im Ausmaß von 0,1% einzubehalten.
 (2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 397% der gemäß Abs. 1 einbehaltenen Beträge an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
 
@@ -1174,7 +1174,8 @@ gewährt werden.
 <!-- {"label":"§ 77","id":"NOR40094906","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Anspruchsberechtigung**
-§ 77. Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
+§ 77. (1) Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
+(2) Über die Bestimmungen des Abs. 1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40088289","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
@@ -1303,7 +1304,7 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 8,08 €)
 
 **Dauer der Krankenbehandlung**
 § 84. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
-(2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
+(2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt. Für die Fälle des § 77 Abs. 2 sind die Leistungen der Krankenbehandlung längstens durch 26 Wochen zu gewähren.
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
 ## § 85
@@ -1334,12 +1335,20 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken zu übernehmen. Ein Kostenanteil des Versicherten (§ 80 Abs. 2) ist nicht einzuheben.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, die Rezeptgebühr im Fall des Abs. 5 als verminderte Rezeptgebühr, deren Höchstausmaß 50% der jeweils geltenden Rezeptgebühr nicht übersteigen darf, festsetzen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 4,45 €
-gemäß BGBl. II Nr. 446/2005 für 2006: 4,60 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €
-gemäß BGBl. II Nr. 359/2007 für 2008: 4,80 €)
+Anm. 1: gemäß BGBl. II Nr. 289/2008 für 2009: 4,90 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 5,00 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 5,10 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 5,15 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 5,30 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 5,40 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 5,55 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 5,70 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 5,85 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 6,00 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr dann abzusehen, wenn durch die Satzung gemäß Abs. 3 nichts anderes bestimmt wird.
+(6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Hauptverbandes gemäß § 31 Abs. 5 Z 16 ASVG vorgesehenen Obergrenze abzusehen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40061341","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -2255,22 +2264,29 @@ für 2008: 176,15 €)
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40095334","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
-**Richtsätze**
+Richtsätze
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 1 091,14 €,
-  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 726,00 €,
-- b) für Pensionsberechtigte auf Witwen(Witwer)pension 726,00 €,
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1),
+  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 747,00 € (Anm. 2),
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension 747,00 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 267,04 €,
-falls beide Elternteile verstorben sind 400,94 €,
-  - bb) nach Vollendung des 24. Lebensjahres 474,51 €,
-falls beide Elternteile verstorben sind 726,00 €.
-Der Richtsatz nach lit. a erhöht sich um 76,09 € für jedes Kind (§ 119), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 3),
+falls beide Elternteile verstorben sind 412,54 € (Anm. 4),
+  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 5),
+falls beide Elternteile verstorben sind 747,00 € (Anm. 2).
+Der Richtsatz nach lit. a erhöht sich um 78,29 €(Anm. 6) für jedes Kind (§ 119), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 147a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 147a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 413/1996)
+(________________
+Anm. 1: gemäß BGBl. II Nr. 7/2009 für 2009: 1 158,08 €
+Anm. 2: für 2009: 772,40 €
+Anm. 3: für 2009: 284,10 €
+Anm. 4: für 2009: 426,57 €
+Anm. 5: für 2009: 504,84 €
+Anm. 6: für 2009: 80,95 €)
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40027151","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
@@ -4659,7 +4675,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 2. auf Personen, die bereits am 31. August 2002 in der Pensionsversicherung weiterversichert sind und einen nahen Angehörigen (eine nahe Angehörige) im Sinne der genannten Bestimmung pflegen, wenn sie dies bis zum Ablauf des 31. August 2003 bei der Sozialversicherungsanstalt der Bauern beantragen. Diesfalls trägt der Bund den Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ab dem 1. September 2002; die zuviel gezahlten Beiträge sind den Weiterversicherten zu erstatten. Wird der Antrag später gestellt, so erfolgt die Beitragstragung aus Mitteln des Bundes erst ab dem der Antragstellung folgenden Monatsersten.
 (3a) Die Neuregelung des Beitragsrechts für Nebentätigkeiten durch die §§ 20 Abs. 2 Z 2, 23 Abs. 1 Z 3, Abs. 1b, 4, 4a Z 2, Abs. 4c bis 4e und 10a, 33 Abs. 1 und 217 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002 ist erstmals für das Beitragsjahr 2002 anzuwenden.
 (4) § 99a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001 ist für Geburten ab dem 1. Juli 2000 bis einschließlich 31. Dezember 2001, mit der Maßgabe anzuwenden, dass der Bezug von Kinderbetreuungsgeld eines Elternteils nach dem KBGG, BGBl. I Nr. 103/2001, ab dem 1. Jänner 2002 das Ruhen der Teilzeitbeihilfe dieses Elternteils zur Folge hat.
-(5) Der Versicherungsträger ist ermächtigt, Erlöse aus einem Finanzierungs- und Betreibermodell nach § 41 Abs. 2, aus der Verwertung eines Gesellschaftsanteiles eines solchen Modelles sowie aus einer Verwertung von Liegenschaften, soweit diese bis zum 31. Dezember 2007 realisiert werden, zur Gänze der Krankenversicherung zur Abdeckung der nicht gedeckten allgemeinen Rücklage zuzuordnen.
+(5) Der Versicherungsträger ist ermächtigt, Erlöse aus einem Finanzierungs- und Betreibermodell nach § 41 Abs. 2, aus der Verwertung eines Gesellschaftsanteiles eines solchen Modelles sowie aus einer Verwertung von Liegenschaften, soweit diese bis zum 31. Dezember 2009 realisiert werden, zur Gänze in die allgemeine Rücklage der Krankenversicherung zu übertragen.
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR40038778","since":"2003-02-15","amended_by":"BGBl. I Nr. 8/2003"} -->
@@ -4974,7 +4990,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 156/2004**
 § 297. (1) § 87 Abs. 2a, 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
-(2) Die §§ 24 Abs. 1 sowie 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. Dezember 2008 außer Kraft. Mit Ablauf des 31. Dezember 2008 treten die genannten Bestimmungen in der am 31. Dezember 2004 in Geltung gestandenen Fassung wieder in Kraft.
+(2) Die §§ 24 Abs. 1 sowie 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft.
 (3) § 86 Abs. 3 vierter und fünfter Satz treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
 ## § 298
@@ -4983,7 +4999,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 179/2004**
 § 298. (1) Die §§ 80 Abs. 2, Überschrift zu 89, 89 Abs. 1, Überschrift zu 90, 90 Abs. 1 und 2, 91 samt Überschrift, 152 Abs. 3, 170a und 178 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
 (2) § 277 Abs. 3 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
-(3) Mit Ablauf des 31. Dezember 2008 treten § 170a und die in § 258 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2008 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme des § 170a – wieder in Kraft.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2007)
 (4) Die landesgesetzlichen Ausführungsbestimmungen zu den §§ 91 und 152 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2004 in Kraft zu setzen.
 
 ## § 299
