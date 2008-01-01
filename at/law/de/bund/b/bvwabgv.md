@@ -20,11 +20,11 @@ language_status: "official"
 (2) Im Verwaltungsstrafverfahren und im Verwaltungsvollstreckungsverfahren sind keine Verwaltungsabgaben zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40061804","since":"2005-01-14","amended_by":"BGBl. II Nr. 11/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40096060","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
 
 § 2. (1) Die Pflicht zur Entrichtung der Verwaltungsabgabe tritt in dem Zeitpunkt ein, in dem die Berechtigung rechtskräftig verliehen ist oder die Amtshandlung vorgenommen wird.
 (2) Soweit eine Verwaltungsabgabenschuld nicht besteht oder nachträglich weggefallen ist, sind hierauf entrichtete Beträge zu erstatten.
-(3) Die durch die Folgen eines durch höhere Gewalt ausgelösten Notstandes, vor allem durch Katastrophenschäden (insbesondere Hochwasser-, Erdrutsch-, Vermurungs- und Lawinenschäden) veranlassten Amtshandlungen, die der Ersatzausstellung von Urkunden oder der Schadensfeststellung, Schadensabwicklung oder der Schadensbereinigung dienen, sind von den Verwaltungsabgaben befreit.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 5/2008)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12060864","since":"1983-03-01"} -->
