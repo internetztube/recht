@@ -13,11 +13,13 @@ language_status: "official"
 # Europäisches Rechtsanwaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40021393","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40094946","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **1. Teil**
 **Anwendungsbereich**
-§ 1. Dieses Bundesgesetz regelt die Ausübung des freien Dienstleistungsverkehrs und die Niederlassung zur Ausübung der Rechtsanwaltschaft in Österreich durch Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft, die berechtigt sind, als Rechtsanwalt unter einer der in der Anlage zu diesem Bundesgesetz angeführten Bezeichnungen beruflich tätig zu sein (europäische Rechtsanwälte).
+§ 1. (1) Dieses Bundesgesetz regelt in seinem 2., 3. und 4. Teil die Ausübung des freien Dienstleistungsverkehrs und die Niederlassung zur Ausübung der Rechtsanwaltschaft in Österreich durch Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft, die berechtigt sind, als Rechtsanwältin oder Rechtsanwalt unter einer der in der Anlage zu diesem Bundesgesetz angeführten Bezeichnungen beruflich tätig zu sein (europäische Rechtsanwälte).
+(2) Dieses Bundesgesetz regelt in seinem 5. Teil die Erbringung von Rechtsdienstleistungen durch Rechtsanwältinnen und Rechtsanwälte, die Staatsangehörige eines Mitgliedstaats des Allgemeinen Abkommens über den Handel mit Dienstleistungen (BGBl. Nr. 1/1995) sind und der Berufsorganisation dieses Mitgliedstaats angehören und in diesem Staat (Heimatstaat) zur Ausübung des Rechtsanwaltsberufs berechtigt sind (international tätige Rechtsanwälte).
+(3) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40007619","since":"2000-05-24"} -->
@@ -132,11 +134,13 @@ language_status: "official"
 (2) Niedergelassene europäische Rechtsanwälte haben im Fall des Abs. 1 eine vertragliche Vereinbarung mit dem ausländischen Versicherer oder der ausländischen Berufsgarantiekasse zu schließen, die diese zu den im § 21a Abs. 6 der Rechtsanwaltsordnung geregelten Meldungen an die zuständige Rechtsanwaltskammer bei sonstigem Fortbestand der Deckungspflicht verpflichtet, und dies der Rechtsanwaltskammer nachzuweisen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40007633","since":"2000-05-24"} -->
+<!-- {"label":"§ 16","id":"NOR40094947","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**Rechtsanwalts-Gesellschaft im Herkunftsstaat**
-§ 16. (1) Gehören niedergelassene europäische Rechtsanwälte im Herkunftsstaat einem Zusammenschluss zur gemeinschaftlichen Berufsausübung an, so haben sie dies der Rechtsanwaltskammer mitzuteilen. Sie haben die Bezeichnung des Zusammenschlusses und die Rechtsform anzugeben. Die Rechtsanwaltskammer kann ihnen auferlegen, weitere zweckdienliche Auskünfte über den betreffenden Zusammenschluss zu geben.
-(2) Niedergelassene europäische Rechtsanwälte können im Rechtsverkehr die Bezeichnung eines Zusammenschlusses zur gemeinschaftlichen Berufsausübung verwenden, dem sie im Herkunftsstaat angehören, und die Rechtsanwaltschaft auch im Rahmen einer Zweigniederlassung dieser Gesellschaft ausüben. Sie haben in diesem Fall auch die Rechtsform des Zusammenschlusses im Herkunftsstaat anzugeben.
+**Beteiligung an einer Rechtsanwalts-Gesellschaft**
+§ 16. (1) Gehören niedergelassene europäische Rechtsanwälte keinem Zusammenschluss zur gemeinsamen Berufsausübung an, so können sie die Rechtsanwaltschaft als niedergelassene europäische Rechtsanwälte (§ 12) auch gemeinsam in der Rechtsform einer der in §§ 1a und 21c RAO angeführten Rechtsanwalts-Gesellschaften ausüben; auf diese Gesellschaft sind die §§ 1a, 1b, 21a, 21c bis 21g RAO sinngemäß anzuwenden. Gehören niedergelassene europäische Rechtsanwälte im Herkunftsstaat einem Zusammenschluss zur gemeinschaftlichen Berufsausübung an, so haben sie dies der Rechtsanwaltskammer mitzuteilen. Sie haben die Bezeichnung des Zusammenschlusses und die Rechtsform anzugeben. Die Rechtsanwaltskammer kann ihnen auferlegen, weitere zweckdienliche Auskünfte über den betreffenden Zusammenschluss zu geben.
+(2) Niedergelassene europäische Rechtsanwälte können im Rechtsverkehr auch die Bezeichnung eines Zusammenschlusses zur gemeinschaftlichen Berufsausübung (europäische Rechtsanwalts-Gesellschaft) verwenden, dem sie im Herkunftsstaat angehören, und die Rechtsanwaltschaft auch im Rahmen einer Zweigniederlassung dieser Gesellschaft, der jedoch nur Personen im Sinn des § 21c RAO angehören dürfen, gemeinsam ausüben. Sie haben in diesem Fall auch die Rechtsform des Zusammenschlusses im Herkunftsstaat anzugeben. Nur sie können als Vertretungsbefugte im Firmenbuch eingetragen werden und die Rechtsanwaltschaft in Österreich im Rahmen dieser Zweigniederlassung ausüben. Die Modalitäten der gemeinsamen Ausübung der Rechtsanwaltschaft richten sich nach §§ 21c bis 21g RAO.
+(3) Zur Eintragung einer inländische Zweigniederlassung einer europäischen Rechtsanwalts-Gesellschaft sowie für jede weitere auf diese Zweigniederlassung bezügliche Eintragung in das Firmenbuch bedarf es der Vorlage der Erklärung der zuständigen Rechtsanwaltskammer, dass gegen die Eintragung kein Einwand besteht. Ein Einwand kann nur erhoben werden, wenn die beabsichtigte Eintragung dem Gesetz widerspricht; § 5 Abs. 2 zweiter Satz und § 5a RAO sind sinngemäß anzuwenden.
+(4) Erlischt beim einzigen eingetragenen Vertretungsbefugten die Berechtigung zur Ausübung der Rechtsanwaltschaft in Österreich, ist die Zweigniederlassung von Amts wegen zu löschen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40007634","since":"2000-05-24"} -->
@@ -298,25 +302,53 @@ language_status: "official"
 § 36. Bei dem nach § 7 der Rechtsanwaltsordnung vor Eintragung in die Liste der Rechtsanwälte abzulegenden Gelöbnis entfallen für Personen ohne österreichische Staatsangehörigkeit der Hinweis auf die staatsbürgerliche Ehre sowie das Treuegelöbnis auf die Republik Österreich. Dies gilt auch für die Eintragung in die Liste der niedergelassenen europäischen Rechtsanwälte.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40094952","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 37","id":"NOR40094953","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **5. Hauptstück**
 **Zusammenarbeit mit den zuständigen Stellen in anderen Staaten**
 § 37. Die Rechtsanwaltskammern haben Amtshilfe zu leisten, wenn die zuständige Stelle des Herkunftsstaats hierum unter Berufung auf die Richtlinie 98/5/EG, auf die Richtlinie 77/249/EWG, auf die Richtlinie 2005/36/EG, auf die Richtlinie 2005/60/EG oder auf die Richtlinie 2006/123/EG ersucht.
 
-## § 38
-<!-- {"label":"§ 38","id":"NOR40007655","since":"2000-05-24"} -->
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR40094955","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**6. Hauptstück**
+**Ansprechpartner**
+§ 37a. Rechtsanwälte, die eine Dienstleistung im Sinn des 2. Teils oder eine Niederlassung im Sinn des 3. Teils in Österreich anstreben, haben sich im Zusammenhang mit der Abwicklung von Verfahren und Formalitäten, die für die Aufnahme und Ausübung der Tätigkeit als Rechtsanwalt erforderlich sind, an die für die in Aussicht genommenen Vertretungshandlungen oder den Kanzleisitz zuständige Rechtsanwaltskammer zu wenden, die als Ansprechpartner im Sinn der Richtlinien 98/5/EG und 77/249/EWG die erforderlichen Maßnahmen zu treffen hat. Die Kontaktaufnahme mit dem Ansprechpartner kann per Email erfolgen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40094954","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
 **Verbot der Verwendung der Bezeichnung „europäischer Rechtsanwalt“ als Berufsbezeichnung und in der Werbung**
 § 38. Die in diesem Bundesgesetz verwendete Bezeichnung „europäischer Rechtsanwalt“ darf als Berufsbezeichnung und in der Werbung nicht verwendet werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40007656","since":"2000-05-24"} -->
+<!-- {"label":"§ 39","id":"NOR40094956","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**4. Teil**
 **Verordnungsermächtigung**
 § 39. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung die Anlage zu § 1 anzupassen, wenn sich der Kreis oder die Bezeichnungen der angeführten Berufe oder der Kreis der Mitgliedstaaten der Europäischen Union oder der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ändern.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40094957","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+**5. Teil**
+**Erbringung von Rechtsdienstleistungen durch international tätige Rechtsanwälte**
+§ 40. International tätige Rechtsanwälte dürfen in Österreich gewerbsmäßig Rechtsdienstleistungen nur in Form der Erteilung von Rechtsberatung über das nationale Recht ihres Heimatstaats und internationales Recht, ausgenommen das Recht des Europäischen Wirtschaftsraums und der Europäischen Union, wie ein in die Liste der Rechtsanwälte einer österreichischen Rechtsanwaltskammer eingetragener Rechtsanwalt erbringen, wobei sie den sich aus den Bestimmungen dieses Teils ergebenden Beschränkungen unterliegen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40094958","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 41. Zur Erbringung einer Rechtsdienstleistung nach § 40 dürfen sich international tätige Rechtsanwälte nur auf Ersuchen eines Klienten zeitlich beschränkt zur Erbringung einer genau umgrenzten Dienstleistung in Österreich aufhalten. § 8 ist sinngemäß anzuwenden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40094959","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 42. (1) International tätige Rechtsanwälte haben die Berufsbezeichnung, die sie im Heimatstaat nach dem dort geltenden Recht zu führen berechtigt sind, mit einem Hinweis auf den Zulassungsort zu verwenden und die Berufsorganisation, der sie im Herkunftsstaat angehören, anzugeben.
+(2) Vor der Erbringung einer Rechtsdienstleistung in Österreich im Sinne des § 41 haben international tätige Rechtsanwälte die jeweils zuständige Rechtsanwaltskammer (§ 7 Abs. 1) schriftlich zu verständigen. § 4 Abs. 2 ist sinngemäß auf international tätige Rechtsanwälte anzuwenden.
+(3) § 7 ist sinngemäß auf international tätige Rechtsanwälte anzuwenden. Im Rahmen dieser Aufsichtspflicht kann die zuständige Rechtsanwaltskammer von international tätigen Rechtsanwälten den Nachweis ihrer Berechtigung nach Abs. 1 verlangen.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40094960","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+§ 43. Die in diesem Bundesgesetz verwendete Bezeichnung „international tätiger Rechtsanwalt“ darf als Berufsbezeichnung und in der Werbung nicht verwendet werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40052546","since":"2004-06-22"} -->
