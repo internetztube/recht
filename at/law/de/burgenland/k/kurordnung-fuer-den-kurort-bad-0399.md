@@ -225,11 +225,11 @@ Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung 
 (3) Die Nachsaison beginnt am 16. Oktober und endet am 31. Dezember.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40002205","since":"2002-01-01","amended_by":"LGBl. Nr. 12/2002"} -->
+<!-- {"label":"§ 24","id":"LBG40007986","since":"2008-01-01","amended_by":"LGBl. Nr. 68/2007"} -->
 
 **§ 24**
 **Kurtaxe**
-(1) An Kurtaxe ist für jeden Tag 1,45 Euro zu entrichten.
+(1) An Kurtaxe ist für jeden Tag 2 Euro zu entrichten.
 (2) Bei Vorliegen der Voraussetzungen gemäß §§ 23 und 24 lit. a bis c des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 ist eine Befreiung bzw. eine Ermäßigung der Kurtaxe im festgelegten Ausmaß vorzunehmen.
 (3) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigen Aufenthalt der Ankunfts- und Abreisetag zusammen als ein Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu drei Monaten berechnet werden.
 
@@ -286,9 +286,10 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (4) Für die Ausübung des Aufsichtsrechts sind die Bestimmungen der jeweiligen Burgenländischen Gemeindeordnung mit der Maßgabe sinngemäß anzuwenden, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12005508","since":"1995-11-01"} -->
+<!-- {"label":"§ 30","id":"LBG40007987","since":"2008-01-01","amended_by":"LGBl. Nr. 68/2007"} -->
 
 **§ 30**
 **Inkraftreten; Außerkrafttreten**
 (1) Diese Verordnung tritt mit 1. November 1995 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 31. März 1965, mit der eine Kurordnung für den Kurort Bad Tatzmannsdorf erlassen wurde, LGBl. Nr. 18, in der Fassung der Verordnungen LGBl. Nr. 22/1971, 60/1973, 2/1978, 52/1982, 6/1985, 65/1987, 21/1990 und 80/1992 außer Kraft.
+(3) § 24 Abs. 1 in der Fassung der Novelle LGBl. Nr. 68/2007 tritt mit 1. Jänner 2008 in Kraft.
