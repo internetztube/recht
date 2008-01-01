@@ -173,17 +173,17 @@ Richteramtsprüfung
 § 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
 (2) Die Richteramtsprüfung ist schriftlich und mündlich abzulegen. Sie hat mit der schriftlichen Prüfung zu beginnen.
 (3) Gegenstand der schriftlichen Prüfung sind zwei an Hand von Gerichtsakten unter Aufsicht zu verfassende Klausurarbeiten über je ein Thema aus dem Zivilrecht und dem Strafrecht. Diese Arbeiten sind an zwei verschiedenen Tagen innerhalb eines Zeitraumes von längstens je zehn Stunden anzufertigen. Dem Kandidaten ist die Benützung der Gesetzesausgaben und der literarischen Behelfe gestattet; ausgenommen sind Sammlungen von Musterbeispielen und Formularbücher.
-(4) Gegenstände der mündlichen Prüfung sind:
-- 1. das Bürgerliche Recht einschließlich des Internationalen Privatrechtes sowie das Arbeits- und Sozialrecht;
-- 2. das Handels-, Wechsel- und Scheckrecht, das Immaterialgüterrecht sowie der gewerbliche Rechtsschutz;
-- 3. das zivilgerichtliche Verfahren einschließlich des Konkurs-, Ausgleichs- und Anfechtungsrechtes;
-- 4. das Strafrecht und das Strafverfahrensrecht einschließlich des Strafvollzugsrechtes sowie der Grundzüge der Kriminologie;
-- 5. die Verfassung und die innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz;
-- 6. das Verfassungsrecht, die Verfassungs- und die Verwaltungsgerichtsbarkeit sowie die Grundzüge des Verwaltungs- und des Finanzrechtes;
-- 7. das Dienstrecht der Richter unter Berücksichtigung der Grundzüge des Dienstrechtes der anderen Bundesbediensteten;
-- 8. Verfahrensleitung und Verhandlungsführung durch den Richter sowie Gestaltung richterlicher Entscheidungen.
+(4) Folgende Gebiete der österreichischen Rechtsordnung – jeweils unter Berücksichtigung bestehender europarechtlicher und internationaler Bezüge – sind insbesondere in ihrer praktischen Anwendung durch die Gerichte Gegenstände der mündlichen Prüfung:
+- 1. bürgerliches Recht einschließlich des Internationalen Privatrechts sowie das Arbeits- und Sozialrecht;
+- 2. Unternehmensrecht einschließlich des Wechsel- und Scheckrechts, des Immaterialgüterrechts sowie des gewerblichen Rechtsschutzes;
+- 3. Zivilverfahrensrecht einschließlich des Außerstreitverfahrens-, Exekutions-, Konkurs-, Ausgleichs- und Anfechtungsrechts;
+- 4. Strafrecht und Strafverfahrensrecht einschließlich des Strafvollzugsrechts sowie der Grundzüge der Kriminologie;
+- 5. Verfassung und innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz;
+- 6. Verfassungsrecht, die Grund- und Menschenrechte einschließlich des Gleichbehandlungs- und Antidiskriminierungsrechts, die Verfassungs- und die Verwaltungsgerichtsbarkeit sowie die Grundzüge des Verwaltungs- und des Finanzrechts;
+- 7. Dienstrecht der Richter und Staatsanwälte unter Berücksichtigung der Grundzüge des Dienstrechts der anderen Bundesbediensteten;
+- 8. Verfahrensleitung und Verhandlungsführung durch den Richter einschließlich der Gestaltung richterlicher Entscheidungen und Verfügungen, die Besorgung der Aufgaben der Staatsanwaltschaft, die Zusammenarbeit und Koordination zwischen Justiz- und Exekutivorganen sowie Opferschutzeinrichtungen und Interventionsstellen sowie die Gewaltprävention und das Gewaltschutzrecht.
 (5) Die mündliche Prüfung ist nicht öffentlich und soll mindestens zwei Stunden dauern. Die gleichzeitige Vornahme der Prüfung ist nur mit zwei Kandidaten zulässig; in diesem Falle soll die Prüfung mindestens drei Stunden dauern.
-(6) Hat der Kandidat das Doktorat der Rechtswissenschaften nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Prüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40048352","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -574,7 +574,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 
 Gesamtbeurteilung
 § 54. (1) Bei der Dienstbeschreibung sind zu berücksichtigen:
-- 1. die fachlichen Kenntnisse, insbesondere der zur Amtsführung notwendigen Vorschriften;
+- 1. Umfang und Aktualität der fachlichen Kenntnisse, insbesondere der zur Amtsführung notwendigen Vorschriften;
 - 2. die Fähigkeiten und die Auffassung;
 - 3. der Fleiß, die Ausdauer, Gewissenhaftigkeit, Verläßlichkeit, Entschlußkraft und Zielstrebigkeit;
 - 4. die Kommunikationsfähigkeit und die Eignung für den Parteienverkehr;
@@ -612,7 +612,7 @@ Gesamtbeurteilung
 VI. ABSCHNITT
 Pflichten
 Allgemeine Pflichten
-§ 57. (1) Der Richter ist der Republik Österreich zur Treue verpflichtet und hat die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Er hat sich mit voller Kraft und allem Eifer dem Dienst zu widmen, die Pflichten seines Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die bei Gericht anhängigen Angelegenheiten so rasch wie möglich zu erledigen.
+§ 57. (1) Der Richter ist der Republik Österreich zur Treue verpflichtet und hat die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Er hat sich mit voller Kraft und allem Eifer dem Dienst zu widmen, sich fortzubilden, die Pflichten seines Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die bei Gericht anhängigen Angelegenheiten so rasch wie möglich zu erledigen.
 (2) Soweit sich der Richter nicht in Ausübung seines richterlichen Amtes befindet, hat er den dienstlichen Anordnungen seiner Vorgesetzten Folge zu leisten und bei deren Durchführung die ihm anvertrauten Interessen des Dienstes nach bestem Wissen und Können wahrzunehmen.
 (3) Der Richter hat sich im und außer Dienst vorwurfsfrei zu benehmen und alles zu unterlassen, was das Vertrauen in die richterlichen Amtshandlungen oder die Achtung vor dem Richterstande schmälern könnte. Es ist ihm verboten, einer ausländischen, politische Zwecke verfolgenden Gesellschaft anzugehören.
 (4) Auch im Ruhestand ist der Richter zu einer dem Standesansehen angemessenen Haltung verpflichtet.
@@ -922,6 +922,7 @@ Urlaubsausmaß
 fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht worden ist - in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
 (6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
 (7) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei acht Stunden. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs. 4 oder 5 ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
+(8) Fällt während der Zeit des Erholungsurlaubes ein gesetzlicher Feiertag auf einen Samstag, so besteht Anspruch auf einen zusätzlichen Urlaub von acht Stunden. Dieser Anspruch besteht auch dann, wenn ein Samstagfeiertag an das Ende eines mindestens fünf Arbeitstage dauernden Erholungsurlaubes anschließt.
 
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR40048391","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1838,8 +1839,8 @@ bei besonders erschwerenden Umständen
 ## § 166
 <!-- {"label":"§ 166","id":"NOR40093735","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-3. TEIL
-Übergangs- und Schlußvorschriften
+**3. TEIL**
+**Übergangsvorschriften**
 § 166. Auf Disziplinarverfahren, die vor dem 1. Jänner 1999 eingeleitet worden sind, ist bis zu deren erstinstanzlichem Abschluß § 111 in der bis zum Ablauf des 31. Dezember 1998 geltenden Fassung anzuwenden.
 
 ## § 166a
@@ -2126,128 +2127,344 @@ in der Gehaltsstufe 16 .............................. 52,6 €.
 ## § 173
 <!-- {"label":"§ 173","id":"NOR40093744","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-§ 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
-(2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
-- 1. Das Kaiserliche Patent vom 3. Mai 1853, RGBl. Nr. 81 (Gerichtsinstruktion), soweit es durch das Gerichtsorganisationsgesetz 1945, StGBl. Nr. 47, wieder in Kraft gesetzt worden ist, ausgenommen § 70 zweiter Satz.
-- 2. Das Gesetz vom 21. Mai 1868, RGBl. Nr. 46, betreffend die Disziplinarbehandlung der Richter und die unfreiwillige Versetzung derselben auf eine andere Stelle oder in den Ruhestand.
-- 3. Die §§ 4 bis 15, 17 Abs. 1, 19, 25 Abs. 2, 27 Abs. 2 und 44 bis 46 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896 in der Fassung der Vierten Gerichtsentlastungsnovelle, BGBl. Nr. 532/1922, und der Fünften Gerichtsentlastungsnovelle, BGBl. Nr. 83/1925.
-- 4. Die §§ 1 bis 3, 4 Abs. 1 und 4 erster und zweiter Satz, und 5 der Gerichtsverfassungsnovelle, BGBl. Nr. 422/1921.
-- 5. Der Artikel I Abs. 3 der Dienstpragmatik, RGBl. Nr. 15/1914, mit der Maßgabe, daß die §§ 60 bis 62, 65, 66 und 98 für die Dauer ihrer Geltung weiterhin auf Richter sinngemäß anzuwenden sind.
-- 6. Die §§ 2 und 3 Abs. 1 bis 3 der Gerichtsverfassungsnovelle 1947, BGBl. Nr. 71.
-- 7. Die Verordnung des Justizministers vom 15. August 1897, RGBl. Nr. 192, über den richterlichen Vorbereitungsdienst.
-- 8. Die Verordnung des Justizministers vom 1. November 1900, RGBl. Nr. 182, betreffend die Richteramtsprüfungen, in der Fassung der Verordnung des Justizministers vom 28. Oktober 1901, RGBl. Nr. 177, betreffend die Richteramtsprüfungen.
-- 9. Die Verordnung des Bundesministeriums für Justiz vom 21. Dezember 1921, BGBl. Nr. 748, über die Zusammensetzung und den Wirkungskreis der Personalsenate der Gerichtshöfe erster und zweiter Instanz, ausgenommen § 13 Z 2, 4 bis 6 und § 13 Z 3, soweit diese Vorschrift auf Beamte anzuwenden ist, in der Fassung der Verordnung vom 25. Oktober 1926, BGBl. Nr. 315, über die Zusammensetzung der Personalsenate der Gerichtshöfe erster und zweiter Instanz und des Art. IV der Verordnung des Bundesministers für Justiz vom 1. März 1930, BGBl. Nr. 74, womit im Einvernehmen mit den beteiligten Bundesministern und dem Rechnungshof eine neue Geschäftsordnung für die Gerichte I. und II. Instanz (Geo.) erlassen wird.
-- 10. Die Verordnung des Bundeskanzleramtes vom 18. Juni 1925, BGBl. Nr. 192, über die Zusammensetzung und den Wirkungskreis des Personalsenates beim Obersten Gerichtshof, ausgenommen § 7 Z 3 und § 7 Z 4, soweit diese Vorschrift auf Beamte anzuwenden ist.
-- 11. Die §§ 13 Abs. 1, 2, 5, 6, 8, und 28 Abs. 2, soweit diese Vorschriften auf Richter und Richteramtsanwärter anzuwenden sind, sowie § 28 Abs. 1 lit. A Z 1 bis 7 der Verordnung des Bundesministeriums für Justiz vom 9. Mai 1951, BGBl. Nr. 264, womit die Geschäftsordnung für die Gerichte I. und II. Instanz (Geo.) teilweise geändert und neu verlautbart wird, in der Fassung der Verordnung des Bundesministeriums für Justiz vom 24. Juni 1957, BGBl. Nr. 156, womit das I. Hauptstück der Geschäftsordnung für die Gerichte I. und II. Instanz geändert wird.
-(3) Folgende Vorschriften bleiben für die Dauer ihrer Geltung unberührt:
-- 1. Der § 14b des Gerichtsorganisationsgesetzes 1945, StGBl. Nr. 47 in der Fassung des Bundesgesetzes vom 18. Juni 1946, BGBl. Nr. 99, zur Ergänzung des Gerichtsorganisationsgesetzes 1945.
-- 2. Der § 1 des Bundesgesetzes vom 13. Dezember 1960, BGBl. Nr. 306, zur Ergänzung des Gerichtsorganisationsgesetzes vom 27. November 1896, RGBl. Nr. 217.
-(4) Der § 116 der Dienstpragmatik, RGBl. Nr. 15/1914, ist für die Dauer seiner Geltung auf Richter sinngemäß anzuwenden.
-(5) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2, § 75b samt Überschrift und § 76 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
-(6) Es treten in Kraft:
-- 1. § 171 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Jänner 1993,
-- 2. § 66 Abs. 2 in der Fassung des Art. VII Z 2 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 Z 4 in der Fassung des Art. VII
-Z 4 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 7 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 in der Fassung des Art. VII Z 11 des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Jänner 1993,
-- 3. § 65a samt Überschrift, § 68a Abs. 3 und § 68e samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 ab 1. Juli 1993,
-- 4. § 66 Abs. 2 in der Fassung des Art. VII Z 3 des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 1 in der Fassung des Art. VII Z 5
-des Bundesgesetzes BGBl. Nr. 518/1993, § 68a Abs. 4 in der Fassung des Art. VII Z 8 des Bundesgesetzes BGBl. Nr. 518/1993 und § 171 Abs. 4 und 5 in der Fassung des Art. VII Z 12 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
-(7) § 65a, § 66 Abs. 2, § 67 Abs. 1 und § 68d Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
-(8) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, in Kraft:
-- 1. § 68a Abs. 4 Z 2 lit. a mit 1. Jänner 1994,
-- 2. Art. III Abs. 2, Art. IV und V, § 2 Abs. 1 Z 3, § 26 Abs. 1, § 30 Abs. 3, § 31 Abs. 1, § 32 Abs. 1, 2 und 6, §§ 32a bis 35, § 47, § 48, § 49 Abs. 4 bis 8, § 51, § 55 Abs. 2 bis 4, § 56, § 64b, § 68a Abs. 4 Z 2 lit. b und c, § 69, § 72 Abs. 1 und 4, § 77, § 78, § 82 Abs. 1 Z 2, § 84 Abs. 1, § 92, § 93 Abs. 2, § 121 und § 167 mit 1. Juli 1994;
-- 3. § 7 Abs. 2 Z 3 und 4, § 32 Abs. 3, §§ 36 bis 38, § 39 Abs. 1 und 3, § 40, § 41, § 43, § 44, § 45 Abs. 2, §§ 46 bis 46b, § 52 Abs. 1 Z 2 und § 65 mit 1. Oktober 1995.
-(9) § 52 Abs. 3 und § 79 Abs. 2 treten mit Ablauf des 30. Juni 1994 außer Kraft.
-(10) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2 und § 83 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
-(11) § 106 Abs. 1 und § 150 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
-(12) In der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 treten in Kraft:
-- 1. Art. VI mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag,
-- 2. § 76d Abs. 5 mit 1. Jänner 1996.
-(13) Es treten in Kraft:
-- 1. § 89a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Mai 1996,
-  - 2. a) § 68 letzter Satz in der Fassung des Art. 7 Z 1,
-  - b) § 68a in der Fassung des Art. 7 Z 3
-des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
-  - 3. a) § 68 letzter Satz in der Fassung des Art. 7 Z 2,
-  - b) § 68a in der Fassung des Art. 7 Z 4
-des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
-(14) § 64a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 tritt mit dem der Kundmachung des Bundesgesetzes BGBl Nr. 375/1996 folgenden Tag in Kraft.
-(15) (Verfassungsbestimmung) § 166a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. August 1996 in Kraft.
-(16) § 79 samt Überschrift, § 82 Abs. 1 und 3 und § 83 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
-(16a) (Verfassungsbestimmung) § 82 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 tritt mit 1. Juli 1997 mit der Maßgabe in Kraft, daß er nur für jene Mitglieder des Nationalrates, des Bundesrates oder eines Landtages gilt, die nach dem 30. Juni 1997 als solche angelobt werden.
-(17) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
-- 1. Art. VI Abs. 2 und 3 und § 74 Abs. 4 mit 15. Februar 1997,
-- 2. die §§ 75 bis 75b samt Überschriften, § 75c, § 76 Abs. 2, § 76b, § 76c Abs. 3 bis 5, § 76d Abs. 3 Z 1 und § 166b samt Überschrift sowie die Aufhebung des § 76a Abs. 5 mit 1. Juli 1997.
-(18) § 37 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
-(19) § 65a und § 66 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit 1. Jänner 1998 in Kraft.
-(20) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
-- 1. § 62a Abs. 1 lit. a und Abs. 3 mit 1. Juli 1998,
-- 2. § 89a samt Überschrift mit 1. September 1998.
-(21) Die §§ 76e bis 76g samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 70/1999 treten mit 1. Juni 1999 in Kraft.
-(22) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 in Kraft:
-- 1. Art. I, II, IV Abs. 3 und VII, § 5 letzter Satz, § 9a Abs. 8, § 9b Abs. 1, § 28 Abs. 2, § 29 Abs. 1 zweiter Satz, § 33 Abs. 2, § 57 Abs. 1 erster Satz, §§ 65 bis 68c, § 70a Abs. 2a, § 70a Abs. 3 Z 1, § 70a Abs. 4a, § 70a Abs. 5 letzter Satz, § 76b Abs. 1, § 76d Abs. 1 und 5, § 77 Abs. 3 letzter Satz, § 77 Abs. 8, § 82 Abs. 2, §§ 83 und 84, § 86 Abs. 1, §§ 87 und 88, § 91 Abs. 1 und 2, § 100 Abs. 4 erster Satz, § 101 Abs. 4, § 107, § 108 Abs. 2, § 111, § 114 Abs. 1 letzter Satz, § 115 Abs. 2 letzter Satz, § 120 Abs. 1, § 143, § 166, §§ 167 bis 170b, § 171 Abs. 1 und 2, § 173 Abs. 1, § 174 und die Aufhebung der §§ 53 Abs. 4, 68d und 68e mit 1. Jänner 1999,
-- 2. § 77 Abs. 3 zweiter und dritter Satz sowie Abs. 6 erster Satz mit 1. Februar 2001,
-- 3. § 100 Abs. 1 Z 5 und 6 am ersten Tag des zweiten Monats nach Ablauf des Monats, in dem die Kundmachung des EUB-SVG erfolgt.
-(23) § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1999 treten mit 1. Jänner 1999 in Kraft.
-(24) § 34 Abs. 1, § 69 Abs. 2, § 70 Abs. 4 Z 1, § 72 Abs. 1 Z 4, § 76b Abs. 2, § 77 Abs. 1 und 5, § 125 Abs. 2 und § 169 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 treten mit 1. Jänner 1999 in Kraft. Mit Ablauf des 30. Juni 2001 tritt § 169 Abs. 1 letzter Satz in der bis dahin geltenden Fassung außer Kraft.
-(25) Art. VI Abs. 1, § 9a Abs. 8, § 66 Abs. 1, § 67 Z 1 und 2, § 68, § 75c Abs. 1 Z 2, § 76c Abs. 3, § 76d Abs. 1 Z 2, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten mit 1. Jänner 2000 in Kraft.
-(26) Art. VI Abs. 2 und 3, § 74 Abs. 4 und § 75 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
-(27) § 83 Abs. 1, § 87, § 88 Z 1, § 166c samt Überschriften und § 166d in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 treten mit 1. Oktober 2000 in Kraft.
-(28) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten in Kraft:
-- 1. § 166c Abs. 1, Abs. 2 Z 3 und 4, Abs. 3, Abs. 6 und Abs. 7 sowie § 166d mit 1. Oktober 2000,
-- 2. § 66 Abs. 1, § 67 und § 168 Abs. 2 in der Fassung des Art. 57 Abschnitt 57.1 des in der Einleitung angeführten Bundesgesetzes mit 1. Jänner 2001,
-  - 3. a) § 66 Abs. 1, § 67 und § 168 Abs. 2 in der Fassung des Art. 57 Abschnitt 57.2 des in der Einleitung angeführten Bundesgesetzes,
-  - b) § 68, § 166c Abs. 4, § 168a Abs. 2, § 169a und § 170 Abs. 1
-mit 1. Jänner 2002.
-(29) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten in Kraft:
-- 1. § 166c Abs. 4 in der bis 31. Dezember 2001 geltenden Fassung mit 1. Jänner 2001,
-- 2. § 68c und § 166c Abs. 4 in der ab 1. Jänner 2002 geltenden Fassung mit 1. Jänner 2002.
-(30) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten in Kraft:
-- 1. § 169 Abs. 1 letzter Satz mit 1. Juli 2001,
-- 2. § 9a Abs. 8, § 13 Abs. 2, § 37 Abs. 3, § 72 Abs. 5 Z 1, § 76c Abs. 3 und § 76d Abs. 1 Z 2 mit 1. Jänner 2002,
-- 3. § 74 Abs. 4, § 75d samt Überschrift und die §§ 166d und 166e mit 1. September 2002.
-(31) § 76d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit 1. Jänner 2003 in Kraft.
-(32) § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2003 tritt mit 1. Jänner 2003 in Kraft.
-(33) § 75a Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2003 tritt mit 1. Jänner 2004 in Kraft.
-(34) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
-- 1. § 66 Abs. 1, § 67 und § 168 Abs. 2 mit 1. Juli 2003,
-- 2. § 83 Abs. 1, § 88, § 100 Abs. 1 Z 6, § 166d Abs. 1, 2, 7 und 8 sowie § 166e Abs. 1 mit 1. Jänner 2004,
-- 3. § 99 mit 31. Dezember 2016.
-§ 87 samt Überschrift tritt mit Ablauf des 1. September 2017 außer Kraft.
-(35) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
-- 1. Art. VI Abs. 2 bis 4 mit 1. Mai 2003,
-- 2. § 66 Abs. 1, § 67, § 68, § 72 Abs. 1, 5, 6 und 7, § 72a Abs. 2, § 72b Abs. 1, § 75a Abs. 2 Z 2, § 100 Abs. 4 Z 2, § 166d Abs. 9, § 166e Abs. 1, § 166f, § 168 Abs. 2, § 168a Abs. 2, § 169 und § 170 Abs. 1 mit 1. Jänner 2004.
-(36) § 75b, § 87a samt Überschrift und § 166d Abs. 1 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
-(37) In der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten in Kraft:
-- 1. § 2 Abs. 1 Z 4 und § 69 Abs. 2 Z 6 mit 1. Jänner 2004,
-- 2. § 66 Abs. 1, § 67, § 68, § 75a Abs. 2 Z 2, § 166f, § 166g samt Überschrift, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 mit 1. Jänner 2005.
-(38) In der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten in Kraft:
-- 1. § 166d Abs. 5 und 7 mit 1. Jänner 2005,
-- 2. § 9a Abs. 8, § 72 Abs. 7, § 76c Abs. 3 und § 76d Abs. 1 Z 2 mit 1. Juli 2005.
-(39) § 65a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2005 tritt mit 1. November 2005 in Kraft.
-(40) § 63 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2006 tritt mit 1. Juli 2006 in Kraft.
-(41) § 64 samt Überschrift, § 66 Abs. 1, § 67, § 68, § 75e Abs. 1 und 3, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. Jänner 2006 in Kraft. Gleichzeitig tritt § 64a samt Überschrift außer Kraft. § 75e Abs. 3 in der Fassung des Bundesgesetzes BGBl. I 165/2005 gilt für eine Betreuung von schwersterkrankten Kindern, die
-nach dem 31. Dezember 2005 gewährt wird. Richterinnen und Richtern ist auf ihr Ansuchen bei einer Betreuung von schwersterkrankten Kindern, die vor dem 1. Jänner 2006 gewährt wurde, eine Verlängerung
-der Maßnahme auf insgesamt höchstens neun Monate zu gewähren.
-(42) § 89a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2006 tritt mit 1. Jänner 2007 in Kraft.
-(Anm.: Abs. 43 wurde nicht vergeben)
-(44) § 75e Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2006 tritt mit 1. Juli 2006 in Kraft.
-(45) § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2006 treten mit 1. Jänner 2007 in Kraft.
-(46) In der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten in Kraft:
-- 1. § 63 Abs. 7, § 75c Abs. 1 Z 1 und 2 und § 75c Abs. 4 Z 2 mit 1. Juli 2007 und
-- 2. § 32 Abs. 7 und § 49 Abs. 8 und 9 mit 1. Jänner 2008.
+**4. Teil**
+**Sonderbestimmungen für Staatsanwälte**
+**Staatsanwälte**
+§ 173. Die bei den Staatsanwaltschaften ernannten und ständig tätigen Staatsanwälte sowie die in § 205 genannten Organe arbeiten selbständig und in eigener Verantwortung im Rahmen der Weisungen ihrer Vorgesetzten. Die Staatsanwälte sind der Republik Österreich zur Treue verpflichtet und haben die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Sie haben sich mit voller Kraft und allem Eifer dem Dienst zu widmen, sich fortzubilden, und die Pflichten ihres Amtes so rasch wie möglich, gewissenhaft, unparteiisch und uneigennützig zu erfüllen.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40093745","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-§ 174. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern betraut.
+**Ernennungserfordernisse**
+§ 174. (1) Zum Staatsanwalt kann nur ernannt werden, wer die Ernennungserfordernisse nach § 26 erfüllt und eine zumindest einjährige Praxis als Richter bei einem Gericht oder als Staatsanwalt aufweist.
+(2) Die Nichterfüllung des Erfordernisses einer einjährigen Praxis gemäß Abs. 1 kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist.
+
+## § 175
+<!-- {"label":"§ 175","id":"NOR40093746","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+Planstellen und Amtstitel
+§ 175. (1) Für Staatsanwälte sind nachstehende Planstellen und Amtstitel vorgesehen:
+Planstelle Amtstitel
+____________________________________________________________________
+1. Staatsanwalt für den Sprengel der Staatsanwalt
+Oberstaatsanwaltschaft
+(Sprengelstaatsanwalt)
+____________________________________________________________________
+2. Staatsanwalt Staatsanwalt
+____________________________________________________________________
+3. Leiter einer staatsanwaltschaftlichen Staatsanwalt
+Gruppe (Gruppenleiter)
+____________________________________________________________________
+4. Erster Stellvertreter des Leiters Erster Staatsanwalt
+der Staatsanwaltschaft
+____________________________________________________________________
+5. Leiter der Staatsanwaltschaft Leitender Staatsanwalt
+____________________________________________________________________
+6. Stellvertreter des Leiters der Oberstaatsanwalt
+Oberstaatsanwaltschaft
+____________________________________________________________________
+7. Erster Stellvertreter des Leiters Erster
+der Oberstaatsanwalt Oberstaatsanwaltschaft
+____________________________________________________________________
+8. Leiter der Oberstaatsanwaltschaft Leitender
+Oberstaatsanwalt
+____________________________________________________________________
+9. Stellvertreter des Leiters der Generalanwalt
+Generalprokuratur
+____________________________________________________________________
+10. Erster Stellvertreter des Erster Generalanwalt
+Leiters der Generalprokuratur
+____________________________________________________________________
+11. Leiter der Generalprokuratur Generalprokurator
+(2) Die Zahl der Sprengelstaatsanwälte darf 5 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
+- 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Staatsanwälten,
+- 2. Entlastung von Staatsanwälten, in deren Referaten Rückstände bestehen oder zu entstehen drohen,
+- 3. Vertretung von Staatsanwälten hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
+- 4. Vertretung von suspendierten Staatsanwälten.
+(3) Ein Sprengelstaatsanwalt kann aus den im Abs. 2 angeführten Gründen mit Verfügung des Bundesministers für Justiz bis zu sechs Monate je Kalenderjahr einer Staatsanwaltschaft außerhalb des Oberstaatsanwaltschaftssprengels zur Dienstleistung zugeteilt werden.
+(4) § 38 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, ist auf Staatsanwälte mit der Maßgabe anzuwenden, dass eine Versetzung nur zu einer anderen Staatsanwaltschaft zulässig ist.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR40093747","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Amtskleid**
+§ 176. (1) Dem bei einer Staatsanwaltschaft tätigen Staatsanwalt ist ein Amtskleid aus Bundesmitteln beizustellen. § 70 Abs. 2 und 3 gilt sinngemäß.
+(2) Das Amtskleid besteht aus einem Talar und einem Barett. Es ist in fünf verschiedenen Ausstattungen vorzusehen, und zwar je eine für:
+- 1. den Staatsanwalt der Gehaltsgruppe St 1 oder I mit Ausnahme des Leiters der Staatsanwaltschaft;
+- 2. den Leiter der Staatsanwaltschaft und den Staatsanwalt der Gehaltsgruppe St 2 oder II mit Ausnahme des Leiters der Oberstaatsanwaltschaft;
+- 3. den Leiter der Oberstaatsanwaltschaft;
+- 4. den Staatsanwalt der Gehaltsgruppe St 3 oder III;
+- 5. den Leiter der Generalprokuratur.
+
+## § 177
+<!-- {"label":"§ 177","id":"NOR40093748","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Ausschreibung der Planstellen**
+§ 177. (1) Alle Planstellen von Staatsanwälten sind vor ihrer Besetzung auszuschreiben.
+(2) Die Ausschreibung der Planstelle des Leiters der Generalprokuratur sowie die Ausschreibung der Planstellen der Leiter der Oberstaatsanwaltschaften hat das Bundesministerium für Justiz zu veranlassen.
+(3) Mit Ermächtigung des Bundesministeriums für Justiz haben der Leiter der Generalprokuratur die Ausschreibung der übrigen Planstellen bei der Generalprokuratur und der Leiter der Oberstaatsanwaltschaft die Ausschreibung der übrigen Planstellen im Bereich der Oberstaatsanwaltschaft zu veranlassen.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR40093749","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 178. (1) Die Ausschreibung hat die staatsanwaltschaftliche Planstelle zu bezeichnen und den Hinweis zu enthalten, dass Bewerber die gesetzlichen Voraussetzungen für die Ernennung zum Staatsanwalt erfüllen müssen.
+(2) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
+(3) Die Ausschreibung hat im Amtsblatt zur Wiener Zeitung zu erfolgen. Sie kann daneben auch auf andere geeignete Weise verlautbart werden.
+(4) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen soll.
+(5) Sobald eine Staatsanwältin, die bei Justizbehörden in den Ländern, oder bei der Generalprokuratur verwendet wird, die beabsichtigte Inanspruchnahme einer Karenz nach dem MSchG meldet, kann die Ausschreibung der nach dem Allgemeinen Teil des jährlichen Stellenplans hiefür vorgesehenen Ersatzplanstelle erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Staatsanwältin besetzt werden.
+
+## § 179
+<!-- {"label":"§ 179","id":"NOR40093750","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Bewerbungsgesuche**
+§ 179. (1) Bewerbungsgesuche sind an jene Dienstbehörde zu richten, die die Ausschreibung veranlasst hat. Staatsanwälte, Richter und Beamte des Dienststandes haben ihr Bewerbungsgesuch im Dienstweg einzubringen; die vorgesetzten Dienststellenleiter haben Äußerungen zur Eignung des Bewerbers abzugeben.
+(2) Bewerber, die weder Staatsanwälte noch Richter oder Beamte des Bundesministeriums für Justiz sind, haben in ihrem Bewerbungsgesuch die Erfüllung der Erfordernisse für die Ernennung zum Staatsanwalt nachzuweisen.
+(3) Die Dienstbehörde, von der die Ausschreibung veranlasst wurde, hat das Bewerbungsgesuch an die nach den Bestimmungen dieses Bundesgesetzes zuständige Personalkommission zur Begutachtung der Eignung der Bewerber weiterzuleiten.
+
+## § 180
+<!-- {"label":"§ 180","id":"NOR40093751","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Personalkommissionen**
+§ 180. (1) Beim Bundesministerium für Justiz, bei der Generalprokuratur und bei den Oberstaatsanwaltschaften ist je eine Kommission einzurichten, die die eingelangten Bewerbungsgesuche zu prüfen und sich soweit erforderlich, im Rahmen einer persönlichen Aussprache mit dem Bewerber einen Eindruck von der Gesamtpersönlichkeit des Bewerbers zu verschaffen hat (Personalkommission).
+(2) Die Personalkommission hat nach Durchführung der erforderlichen Erhebungen und unter Berücksichtigung von deren Ergebnissen der Bundesministerin für Justiz einen Vorschlag unter sinngemäßer Anwendung des § 33 zu erstatten.
+(3) Unverzüglich nach Einlangen der Vorschläge sind auf der Internethomepage des Bundesministeriums für Justiz zu veröffentlichen:
+- 1. geschlechterweise aufgeschlüsselt die Anzahl der für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber und
+- 2. die Namen der Mitglieder der Personalkommission, die an diesem Vorschlag mitgewirkt haben.
+(4) Das Bundesministerium für Justiz hat die Veröffentlichung gemäß Abs. 3 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
+(5) Die Mitglieder der Personalkommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR40093752","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 181. (1) Die Personalkommission beim Bundesministerium für Justiz ist mit Wirkung vom 1. Juli auf die Dauer von jeweils zwei Jahren einzurichten. Sie ist zur Erstattung des Vorschlages für die Besetzung der Planstellen des Leiters der Oberstaatsanwaltschaft und des Leiters der Generalprokuratur zuständig.
+(2) Die Personalkommissionen bei der Generalprokuratur und bei der Oberstaatsanwaltschaft sind auf Dauer einzurichten.
+(3) Die Personalkommission bei der Generalprokuratur ist zur Erstattung des Vorschlages für die Besetzung der Planstellen bei der Generalprokuratur mit Ausnahme der Planstelle des Leiters der Generalprokuratur zuständig.
+(4) Die Personalkommission bei der Oberstaatsanwaltschaft ist zur Erstattung des Vorschlages für die Besetzung der gemäß § 177 Abs. 3 vom Leiter der Oberstaatsanwaltschaft auszuschreibenden Planstellen zuständig.
+
+## § 182
+<!-- {"label":"§ 182","id":"NOR40093753","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§182. (1) Jede Personalkommission besteht aus vier Mitgliedern. Alle Mitglieder der Personalkommission müssen die Erfordernisse für die Ernennung zum Staatsanwalt erfüllen.
+(2) Die Bundesministerin für Justiz hat in die Personalkommission beim Bundesministerium für Justiz ein weibliches und ein männliches Mitglied zu entsenden und dabei eines dieser Mitglieder zum Vorsitzenden der Personalkommission zu bestimmen.
+(3) Der Personalkommission bei der Generalprokuratur gehören der Leiter der Generalprokuratur und derjenige Erste Stellvertreter des Leiters der Generalprokuratur kraft Amtes als Mitglieder an, der die längste Dienstzeit auf dieser Planstelle aufweist; bei gleich langer Dauer dieser Dienstzeit entscheidet der für die besoldungsrechtliche Stellung maßgebliche Vorrückungsstichtag. Der Leiter der Generalprokuratur ist Vorsitzender der Personalkommission.
+(4) Der Personalkommission bei der Oberstaatsanwaltschaft gehören der Leiter der Oberstaatsanwaltschaft und derjenige Leiter einer Staatsanwaltschaft kraft Amtes als Mitglieder an, in deren Sprengel die zu besetzende Planstelle systemisiert ist, bei Besetzung der Planstellen eines Sprengelstaatsanwaltes, des Leiters einer Staatsanwaltschaft und eines Stellvertreters des Leiters der Oberstaatsanwaltschaft aber der Behördenleiter, der die längste Dienstzeit als Leiter der Staatsanwaltschaft aufweist; bei gleichlanger Dienstzeit als Leiter entscheidet die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit. Der Leiter der Oberstaatsanwaltschaft ist Vorsitzender der Personalkommission.
+(5) Die Gewerkschaft Öffentlicher Dienst hat je einen Staatsanwalt als Mitglied in jede Personalkommission zu entsenden.
+(6) Je ein weiterer Staatsanwalt ist als Mitglied zu entsenden:
+- 1. vom Zentralausschuss beim Bundesministerium für Justiz für die Staatsanwälte in die Personalkommission beim Bundesministerium für Justiz,
+- 2. von dem bei der Generalprokuratur errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Generalprokuratur und
+- 3. von dem bei der Oberstaatsanwaltschaft errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Oberstaatsanwaltschaft.
+
+## § 183
+<!-- {"label":"§ 183","id":"NOR40093754","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 183. (1) Bedienstete, die außer Dienst gestellt wurden, ferner Bedienstete, gegen die ein Disziplinarverfahren eingeleitet wurde oder in deren Standesausweis eine nicht gelöschte Disziplinarstrafe eingetragen ist, dürfen nicht in die Personalkommission entsendet werden. Die Entsendung eines Mitgliedes in mehr als eine Personalkommission ist zulässig.
+(2) Die Mitgliedschaft zur Personalkommission ruht vom Zeitpunkt der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes von mehr als drei Monaten und der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
+(3) Die Mitgliedschaft zur Personalkommission endet mit dem Ablauf der im § 181 Abs. 1 erster Satz festgesetzten Funktionsdauer, ferner mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit dem Ausscheiden aus dem Dienststand sowie mit dem Ablauf der Funktionsdauer jenes Vertretungskörpers, der das Mitglied in die Personalkommission entsendet hat; die Mitgliedschaft eines von der Gewerkschaft öffentlicher Dienst oder von der gesetzlichen Personalvertretung der Staatsanwälte entsendeten Mitgliedes endet überdies, sobald dieses Mitglied nicht mehr Staatsanwalt ist oder sich im Ruhestand befindet.
+(4) Ein Mitglied der Personalkommission kann vom entsendenden Organ nur dann vorzeitig abberufen werden, wenn sich in der Person oder in der Zusammensetzung dieses Organs seit der Entsendung eine Änderung ergeben hat.
+
+## § 184
+<!-- {"label":"§ 184","id":"NOR40093755","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 184. (1) Ist der Leiter der Generalprokuratur als Vorsitzender der Personalkommission bei der Generalprokuratur verhindert, so wird er durch den dienstältesten Ersten Stellvertreter des Leiters der Generalprokuratur (§ 182 Abs. 3) vertreten. In diesem Fall oder bei Verhinderung des dienstältesten Ersten Stellvertreters des Leiters der Generalprokuratur gehört als weiteres Mitglied kraft Amtes das in sinngemäßer Anwendung des § 182 Abs. 3 nächstberufene Mitglied der Generalprokuratur der Personalkommission an.
+(2) Der Leiter der Oberstaatsanwaltschaft als Vorsitzender der Personalkommission bei der Oberstaatsanwaltschaft wird im Verhinderungsfalle durch seinen Ersten Stellvertreter, ist auch dieser verhindert, durch einen anderen Stellvertreter des Leiters der Oberstaatsanwaltschaft vertreten; unter mehreren für die Vertretung in Frage kommenden Staatsanwälten entscheidet die nach § 182 Abs. 4 zu bestimmende Reihenfolge.
+(3) Von den der Personalkommission bei der Oberstaatsanwaltschaft kraft Amtes angehörenden Leitern einer Staatsanwaltschaft wird im Verhinderungsfalle der Leiter, in dessen Sprengel die zu besetzende Planstelle systemisiert ist, durch seinen Ersten Stellvertreter, der Leiter einer Staatsanwaltschaft mit der längsten Dienstzeit durch den in der Länge der Dienstzeit folgenden, nicht verhinderten Leiter einer Staatsanwaltschaft vertreten.
+
+## § 185
+<!-- {"label":"§ 185","id":"NOR40093756","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 185. (1) Für jedes von der Bundesministerin für Justiz, von der Gewerkschaft Öffentlicher Dienst und von der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission entsendete Mitglied ist je ein Stellvertreter zu entsenden, der im Falle des Ruhens der Mitgliedschaft oder der sonstigen Verhinderung des Mitgliedes in die Kommission einzutreten hat. Die Vorschriften über die Entsendung der Mitglieder und deren Stellung gelten für die Stellvertreter sinngemäß.
+(2) Im Bedarfsfall ist die Personalkommission durch Neuentsendung von Mitgliedern zu ergänzen.
+
+## § 186
+<!-- {"label":"§ 186","id":"NOR40093757","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 186. (1) Auf das Verfahren der Personalkommission sind die Bestimmungen der §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, sinngemäß anzuwenden.
+(2) Die Sitzungen der Personalkommission sind von deren Vorsitzendem einzuberufen und vorzubereiten.
+(3) Zur Beschlussfähigkeit der Personalkommission ist die Anwesenheit sämtlicher vier Mitglieder erforderlich.
+(4) Die Personalkommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+(5) Bei der Abstimmung haben als erstes das von der gesetzlichen Personalvertretung der Staatsanwälte entsendete Mitglied, sodann das von der Gewerkschaft entsendete Mitglied, zuletzt der Vorsitzende seine Stimme abzugeben.
+(6) Die Personalkommission hat ihren Vorschlag innerhalb eines Monats nach Ablauf der Bewerbungsfrist dem Bundesminister für Justiz zu erstatten. Jedes Kommissionsmitglied, das bei der Abstimmung in der Minderheit geblieben ist, kann verlangen, dass auch seine Meinung samt Begründung im Vorschlag festgehalten werde.
+(7) Steht der Bewerber in einem Dienstverhältnis zum Bund, so hat die Personalkommission das Recht, in seinen Standesausweis (Personalakt) sowie in die ihn betreffenden Leistungsfeststellungen und Dienstbeschreibungen Einsicht zu nehmen.
+
+## § 187
+<!-- {"label":"§ 187","id":"NOR40093758","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 187. Für die Sacherfordernisse und die Besorgung der Verwaltungsgeschäfte, die mit der Tätigkeit der Personalkommission verbunden sind, ist bei der Dienstbehörde, bei der die Kommission eingerichtet ist, vorzusorgen.
+
+## § 188
+<!-- {"label":"§ 188","id":"NOR40093759","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 188. Dem Bewerber erwächst durch die Einbringung des Bewerbungsgesuches kein Rechtsanspruch auf Ernennung auf die von ihm angestrebte Planstelle. Er hat keine Parteistellung.
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR40093760","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
+
+## § 192
+<!-- {"label":"§ 192","id":"NOR40093763","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+Dienstzulage
+§ 192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
+1. Leiter einer staatsanwaltschaftlichen
+Gruppe (Gruppenleiter) ............................... 236,3 €,
+2. Erster Stellvertreter des Leiters einer
+Staatsanwaltschaft ................................... 297,5 €,
+3. Leiter einer Staatsanwaltschaft, der nicht
+unter Z 4 oder 5 angeführt ist, ...................... 621,3 €,
+4. a) Leiter einer Staatsanwaltschaft am Sitz eines
+Oberlandesgerichtes, soweit er nicht unter Z 5
+angeführt ist,
+b) Leiter der Staatsanwaltschaft Klagenfurt,
+c) Leiter der Staatsanwaltschaft Salzburg ............ 822,6 €,
+5. Leiter der Staatsanwaltschaft Wien ................. 1 023,9 €,
+6. Erster Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft ............................... 752,7 €,
+7. Leiter einer Oberstaatsanwaltschaft ................... 96,4 €,
+8. Erster Stellvertreter des Leiters der
+Generalprokuratur .................................... 271,5 €.
+
+## § 193
+<!-- {"label":"§ 193","id":"NOR40093764","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Aufwandsentschädigung**
+§ 193. Den Staatsanwälten gebührt eine Aufwandsentschädigung. Sie beträgt für
+- 1. Staatsanwälte der Gehaltsgruppe St 1 36,3 €,
+- 2. alle übrigen Staatsanwälte 45,1 €.
+
+## § 194
+<!-- {"label":"§ 194","id":"NOR40093765","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Ernennung eines Richters zum Staatsanwalt**
+§ 194. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 190 Abs. 1 letzter Satz, Abs. 6 oder 7 anderes ergibt.
+
+## § 195
+<!-- {"label":"§ 195","id":"NOR40093766","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Überstellung**
+§ 195. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung als Staatsanwalt nach § 190 maßgebend gewesen wäre.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR40093767","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Staatsanwälte der Gehaltsgruppen I bis III**
+**Überleitung in die Gehaltsgruppen St 1 bis St 3**
+§ 196. (1) Ein Staatsanwalt des Dienststandes, der einer der Gehaltsgruppen I bis III angehört, kann durch eine schriftliche Erklärung nach Maßgabe der in § 190 Abs. 2 festgelegten Zuordnung seiner Planstelle seine Überleitung in die Gehaltsgruppen St 1 bis St 3 bewirken. Eine solche Erklärung ist rechtsunwirksam, wenn ihr der Staatsanwalt eine Bedingung beifügt.
+(2) Wird die Erklärung bis zum Ablauf des Jahres 1999 abgegeben, wird die Überleitung mit 1. Jänner 1999 oder mit dem in der Erklärung angegebenen Monatsersten des Jahres 1999 wirksam. Wird die Erklärung erst nach dem Jahr 1999 abgegeben, wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
+(3) Wird ein Staatsanwalt der Gehaltsgruppen I bis III gemäß Abs. 1 in eine der Gehaltsgruppen St 1 bis St 3 übergeleitet, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung nach § 190 Abs. 3 maßgebend gewesen wäre. Eine (allfällige) Dienstzulage steht dem übergeleiteten Staatsanwalt nur nach Maßgabe des § 192 und eine (allfällige) Ergänzungszulage nur nach Maßgabe des § 191 zu. Die Aufwandsentschädigung des übergeleiteten Staatsanwaltes bestimmt sich nach § 193.
+(4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
+
+## § 198
+<!-- {"label":"§ 198","id":"NOR40093769","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
+§ 198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 358,6 €. Die §§ 8 und 10 GehG sind sinngemäß anzuwenden.
+
+## § 199
+<!-- {"label":"§ 199","id":"NOR40093770","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Dienstzulage der Staatsanwälte der Gehaltsgruppen I bis III**
+§ 199. (1) Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine ruhegenussfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
+| Hundertsatz |
+| 1. Staatsanwälte der Gehaltsgruppen I und II, soweit sie nicht unter Z 2 bis 5 angeführt sind | 34,06 |
+| 2. a) Leiter einer Staatsanwaltschaft, der nicht unter Z 3 oder 4 angeführt ist, b) Stellvertreter des Leiters einer Oberstaatsanwaltschaft ab der Gehaltsstufe 13 | 40,64 |
+| 3. a) Leiter einer Staatsanwaltschaft am Sitz eines Oberlandesgerichtes mit Ausnahme des Leiters der Staatsanwaltschaft Wien, b) Leiter der Staatsanwaltschaft Klagenfurt, c) Leiter der Staatsanwaltschaft Salzburg, d) Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft | 49,97 |
+| 4. a) Leiter der Staatsanwaltschaft Wien, b) Leiter einer Oberstaatsanwaltschaft, c) Stellvertreter des Leiters der Generalprokuratur | 59,38 |
+| 5. Erste Stellvertreter des Leiters der Generalprokuratur | 68,71 |
+(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 8,58 v. H. des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
+(4) Staatsanwälten der Gehaltsgruppe III gebührt zu ihrer Dienstzulage ein Zuschlag im Ausmaß von 10,07 vH des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
+(5) Folgenden Staatsanwälten gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
+| Hundertsatz |
+| 1. Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) | 8,70 |
+| 2. a) Erste Stellvertreter des Leiters einer Staatsanwaltschaft, b) Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft | 11,35 |
+| 3. Leiter einer Staatsanwaltschaft | 14,12 |
+| 4. Leiter einer Oberstaatsanwaltschaft | 28,24 |
+
+## § 200
+<!-- {"label":"§ 200","id":"NOR40093771","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+Leistungsstrukturzulage für bestimmte Staatsanwälte der
+Gehaltsgruppen I und II
+§ 200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
+1. den Staatsanwälten der Gehaltsgruppe I
+in den Gehaltsstufen 6 bis 10 ............ 109,3 €,
+in der Gehaltsstufe 11 ................... 100,7 €,
+in der Gehaltsstufe 12 .................... 91,9 €,
+in der Gehaltsstufe 13 .................... 83,3 €,
+in der Gehaltsstufe 14 .................... 74,6 €,
+in der Gehaltsstufe 15 .................... 65,7 €,
+in der Gehaltsstufe 16 .................... 56,8 €,
+2. den Staatsanwälten der Gehaltsgruppe II
+in den Gehaltsstufen 10 bis 13 ............ 78,8 €,
+in der Gehaltsstufe 14 .................... 70,2 €,
+in der Gehaltsstufe 15 .................... 61,3 €,
+in der Gehaltsstufe 16 .................... 52,6 €.
+(2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
+
+## § 201
+<!-- {"label":"§ 201","id":"NOR40093772","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Aufwandsentschädigung der Staatsanwälte der Gehaltsgruppen I bis III**
+§ 201. Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
+| Hundertsatz |
+| 1. Staatsanwälte der Gehaltsstufen 1 bis 3 | 1,37 |
+| 2. Staatsanwälte der Gehaltsstufen 4 bis 6 | 1,64 |
+| 3. alle übrigen Staatsanwälte der Gehaltsgruppen I bis III | 2,50 |
+
+## § 202
+<!-- {"label":"§ 202","id":"NOR40093773","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Ernennung eines Richters der Gehaltsgruppen I bis III zum Staatsanwalt**
+§ 202. Wird ein Richter der Gehaltsgruppen I bis III zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 190 Abs. 1 letzter Satz oder § 197 Abs. 5 oder 6 anderes ergibt.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR40093774","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Dienstbeschreibung**
+§ 203. (1) Die Staatsanwälte der Gehaltsgruppen St 1 und St 2 (I und II) mit Ausnahme der Ersten Stellvertreter der Leiter der Oberstaatsanwaltschaften und der Leiter der Staatsanwaltschaften sind für das zweite ihrer Ernennung folgende Kalenderjahr zu beschreiben. Im Übrigen gilt § 51 sinngemäß mit der Maßgabe, dass den Antrag auf Neubeschreibung eines Staatsanwalts im Falle des Vorliegens der Voraussetzungen (§ 51 Abs. 3) der Leiter der Oberstaatsanwaltschaft (der Leiter der Staatsanwaltschaft) zu stellen hat.
+(2) Für die Dienstbeschreibung der Staatsanwälte ist zuständig:
+- 1. die Personalkommission bei der Oberstaatsanwaltschaft hinsichtlich der Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft sowie der bei den unterstellten Staatsanwaltschaften und bei der Oberstaatsanwaltschaft verwendeten Staatsanwälte mit Ausnahme des Leiters und des (der) Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft;
+- 2. die Personalkommission bei der Generalprokuratur hinsichtlich der Mitglieder der Generalprokuratur mit Ausnahme des Leiters und der Ersten Stellvertreter des Leiters der Generalprokuratur;
+- 3. die Personalkommission beim Bundesministerium für Justiz hinsichtlich der Leiter und Ersten Stellvertreter der Leiter der Oberstaatsanwaltschaften, des Leiters und der Ersten Stellvertreter des Leiters der Generalprokuratur sowie der in § 205 genannten Staatsanwälte.
+(3) § 53 gilt mit der Maßgabe, dass vor der Beschlussfassung über die Dienstbeschreibung der bei den Staatsanwaltschaften verwendeten Staatsanwälte eine Äußerung des Leiters der Staatsanwaltschaft einzuholen ist.
+(4) Gegen die Gesamtbeurteilung in einer Dienstbeschreibung der Personalkommission bei einer Oberstaatsanwaltschaft kann der Staatsanwalt binnen zwei Wochen nach Zustellung der Mitteilung Beschwerde an die Personalkommission beim Bundesministerium für Justiz erheben.
+(5) Die zum Standesausweis zu nehmende Ausfertigung der Dienstbeschreibung (§ 55 Abs. 4) ist vom Vorsitzenden der Personalkommission eigenhändig zu unterschreiben.
+(6) Der Staatsanwalt, dessen Gesamtbeurteilung für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet, ist mit der Rechtskraft der zweiten Feststellung entlassen.
+
+## § 205
+<!-- {"label":"§ 205","id":"NOR40093776","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Staatsanwälte im Bundesministerium für Justiz**
+§ 205. (1) In der Zentralstelle des Bundesministeriums für Justiz können die Planstellen der Verwendungsgruppe A 1 nach Maßgabe der folgenden Zuordnung mit Staatsanwälten besetzt werden:
+- 1. Funktionsgruppe 6: Leitender Staatsanwalt nach § 192 Z 4 oder nach § 199 Abs. 2 Z 3,
+- 2. Funktionsgruppe 5: Leitender Staatsanwalt nach § 192 Z 3 oder nach § 199 Abs. 2 Z 2,
+- 3. Funktionsgruppe 4: Oberstaatsanwalt,
+- 4. Funktionsgruppe 3: Staatsanwalt,
+- 5. Funktionsgruppe 2: Staatsanwalt.
+(2) Auf die in Abs. 1 Z 4 genannten Staatsanwälte ist § 199 Abs. 3 mit Ausnahme der Wortfolgen „die bei einer Justizbehörde in den Ländern verwendet werden“ und „beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I“ anzuwenden.
+(3) Auf die Ausschreibung der Planstellen nach Abs. 1 sind § 177 Abs. 1 und 2, § 178 Abs. 1 bis 4, § 179, § 180, § 181 Abs. 1, § 182 Abs. 1, 2, 5, 6 Z 1, § 183 und die §§ 185 bis 189 anzuwenden.
+(4) Die Besetzung einer Planstelle in der Funktionsgruppe 4 mit einem Staatsanwalt hat zur Voraussetzung, dass der Betreffende eine achtjährige Praxis als Richter oder Staatsanwalt aufweist. Die Besetzung einer Planstelle in den Funktionsgruppen 2 und 3 mit einem Staatsanwalt hat zur Voraussetzung, dass der Betreffende eine einjährige Praxis als Richter bei einem Gericht oder als Staatsanwalt bei einer Staatsanwaltschaft und eine zweijährige Praxis in der Zentralleitung aufweist. Die Voraussetzung einer einjährigen Praxis als Richter bei einem Gericht oder als Staatsanwalt bei einer Staatsanwaltschaft entfällt für diejenigen Staatsanwälte und Beamten der Allgemeinen Verwaltung in der Verwendungsgruppe A, die zumindest seit 1. Jänner 1992 ohne Unterbrechung in der Zentralstelle des Bundesministeriums für Justiz ernannt sind.
+(5) Die für die Funktionsgruppen 2 bis 6 der Verwendungsgruppe A 1 in Betracht kommenden Bestimmungen der §§ 35 und 36 des GehG und der §§ 137 und 141a BDG 1979 sind auf die im Abs. 1 angeführten Staatsanwälte mit der Maßgabe anzuwenden, dass Bezugnahmen auf die Funktionsgruppen 2, 3, 4, 5 oder 6 der Verwendungsgruppe A 1 auch die gemäß Abs. 1 der entsprechenden Funktionsgruppe zugeordneten Verwendungen umfassen.
+(6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Justiz ernannt sind, nicht anzuwenden.
+
+## § 206
+<!-- {"label":"§ 206","id":"NOR40093777","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind § 4, § 4a, § 22, § 65 und § 78e BDG 1979.
+
+## § 208
+<!-- {"label":"§ 208","id":"NOR40093743","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+§ 208. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40093715","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-ARTIKEL I
-Anwendungsbereich
-(1) Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
-(2) Auf die Richter des Verwaltungsgerichtshofes sind die in § 7 des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, angeführten Bestimmungen des Richterdienstgesetzes mit der Maßgabe anzuwenden, daß in den §§ 65, 66 und 168 die Worte "des Obersten Gerichtshofes" durch die Worte "des Verwaltungsgerichtshofes" ersetzt werden.
+**ARTIKEL I**
+**Anwendungsbereich**
+(1) Dieses Bundesgesetz ist auf Richter, Staatsanwälte und Richteramtsanwärter anzuwenden.
+(2) Auf die Richter des Verwaltungsgerichtshofes sind die in §7 des Verwaltungsgerichtshofgesetzes1985, BGBl. Nr.10, angeführten Bestimmungen des Richterdienstgesetzes mit der Maßgabe anzuwenden, daß in den §§65, 66 und 168 die Worte “des Obersten Gerichtshofes” durch die Worte “des Verwaltungsgerichtshofes” ersetzt werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40048340","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2255,6 +2472,14 @@ Anwendungsbereich
 **ARTIKEL II**
 **Richter**
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
+
+## Art. 2a
+<!-- {"label":"Art. 2a","id":"NOR40093717","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+Artikel IIa
+Staatsanwälte
+(1) Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art. 90a des Bundes-Verfassungsgesetzes genannten Organe.
+(2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§ 26 und 32b, der IV. Abschnitt, § 52, der VI. Abschnitt mit Ausnahme des § 58a, der VII. Abschnitt mit Ausnahme der §§ 68a, 72 und 76e bis 76g, der VIII. Abschnitt, § 111 sowie der 3. Teil mit Ausnahme des § 170b.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40048341","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
