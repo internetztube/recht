@@ -13,12 +13,12 @@ language_status: "official"
 # Gerichtskommissionstarifgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12028898","since":"1971-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40095045","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
 **Gebührenanspruch**
-§ 1. (1) Die Notare haben für die Amtshandlungen, die sie als Beauftragte des Gerichtes zu besorgen haben, Anspruch auf Gebühren nach diesem Bundesgesetz. Diese Gebühren sind auf ihren Antrag vom Gericht zu bestimmen; im Antrag sind die Gebühren einzeln zu verzeichnen.
+§ 1. (1) Die Notare haben für die Amtshandlungen, die sie als Gerichtskommissäre zu besorgen haben, Anspruch auf Gebühren nach diesem Bundesgesetz. Diese Gebühren sind auf ihren Antrag vom Gericht zu bestimmen; im Antrag sind die Gebühren einzeln zu verzeichnen.
 (2) Die Bestimmungen des ersten Abschnitts gelten nur, soweit in den folgenden Abschnitten nicht ausdrücklich anderes bestimmt ist.
 
 ## § 2
@@ -28,18 +28,18 @@ language_status: "official"
 § 2. Die tarifmäßige Gebühr enthält die Entlohnung für alle gewöhnlich mit Amtshandlungen gleicher Art verbundenen Verrichtungen und Vorarbeiten am Amtssitz des Notars einschließlich der Kanzleiarbeiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40070525","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40095046","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Grundlage der Gebührenbemessung**
-§ 3. (1) Die Gebühr wird nach dem bei der Amtshandlung ermittelten Wert des Gegenstandes bemessen. Hierbei ist vom Vermögen ohne Abzug von Schulden, Barauslagen und Gebühren auszugehen. Betrifft die Amtshandlung ein Unternehmen des Erblassers, so ist der Gebührenbemessung der Wert des Unternehmens nach Abzug der darauf bezüglichen Schulden, mindestens aber ein Viertel des Wertes ohne Abzug dieser Schulden zugrunde zu legen; betrifft sie den Anteil eines Gesellschafters einer Handelsgesellschaft, so ist der Gebührenbemessung der Wert des Gesellschaftsanteils nach Abzug der darauf bezüglichen anteiligen Schulden des Unternehmens, mindestens aber ein Viertel seines Wertes ohne Abzug dieser Schulden zugrunde zu legen. Bei Anteilen an einer Aktiengesellschaft, die in Wertpapieren verbrieft sind, sind nur die Aktien wie andere Wertpapiere der Gebührenbemessung zugrunde zu legen.
+§ 3. (1) Die Gebühr wird nach dem bei der Amtshandlung ermittelten Wert des Gegenstands bemessen. Hierbei ist vom Vermögen ohne Abzug von Schulden, Barauslagen und Gebühren auszugehen. Betrifft die Amtshandlung ein Unternehmen, so ist der Gebührenbemessung der Wert des Unternehmens nach Abzug der darauf bezüglichen Schulden, mindestens aber ein Viertel des Wertes ohne Abzug dieser Schulden zugrunde zu legen; betrifft sie den Anteil eines Gesellschafters, so ist der Gebührenbemessung der Wert des Gesellschaftsanteils nach Abzug der darauf bezüglichen anteiligen Schulden, mindestens aber ein Viertel seines Wertes ohne Abzug dieser Schulden zugrunde zu legen. Bei Anteilen an einer börsenotierten Gesellschaft ist deren Verkehrswert maßgeblich.
 (2) Betrifft eine Amtshandlung nur einen Teil des Vermögens oder nur Einkünfte, so wird die Gebühr nach dem Wert dieses Teiles oder nach der Summe der Einkünfte bemessen.
 (3) Bei freiwilligen Feilbietungen ist ihr Erlös maßgebend; wenn es aber nicht zum Verkauf kommt, der halbe Ausrufspreis.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12028901","since":"1971-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40095049","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Zahlungspflicht**
-§ 4. Zur Entrichtung der Gebühr sind alle als Parteien am Verfahren unmittelbar Beteiligten zur ungeteilten Hand verpflichtet.
+§ 4. Zur Entrichtung der Gebühr sind alle als Parteien am Verfahren unmittelbar Beteiligten zur ungeteilten Hand verpflichtet, für Anträge nach § 182 Abs. 2 AußStrG diejenigen Personen, an deren Stelle der Gerichtskommissär die Anträge einbringt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12028902","since":"1971-04-01"} -->
@@ -66,19 +66,21 @@ language_status: "official"
 § 7. Überschreitet der Wert des Gegenstandes der Amtshandlung 40 Euro nicht, so ist keine Gebühr zu entrichten. Dies gilt nicht, wenn die Amtshandlung einen Teil eines Vermögens betrifft, das den Wert von 40 Euro übersteigt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12028905","since":"1971-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40095050","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Nicht vollendete Amtshandlungen**
-§ 8. (1) Bleiben aufgetragene Amtshandlungen ohne Verschulden des Notars unvollendet, so hat der Notar Anspruch auf eine seiner Tätigkeit und dem Wert des Gegenstandes entsprechende Gebühr.
+§ 8. (1) Bleiben Amtshandlungen ohne Verschulden des Notars unvollendet, so hat der Notar Anspruch auf eine seiner Tätigkeit und dem Wert des Gegenstandes entsprechende Gebühr.
 (2) Für eine aus Verschulden des Notars unwirksam oder unvollendet gebliebene Amtshandlung ist keine Gebühr zu entrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12028906","since":"1971-04-01"} -->
+<!-- {"label":"§ 9","id":"NOR40095052","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**Anspruch nach dem Notariatstarif**
-§ 9. Neben den Gebühren nach diesem Bundesgesetz hat der Notar Anspruch auf Entlohnung nach dem Notariatstarif
-- 1. für die Gebarung mit Geld, Wertpapieren, Sparbüchern und Wertsachen und
-- 2. für die Zeit, die für den Weg bei Amtshandlungen außerhalb der Kanzlei oder außerhalb der für die Abhaltung von Amtstagen bestimmten Räume erforderlich ist, wenn diese Amtshandlungen nur auf Verlangen einer Partei außerhalb der Kanzlei oder der genannten Räume vorgenommen werden.
+**Anspruch nach dem Notariatstarifgesetz und dem Rechtsanwaltstarifgesetz**
+§ 9. Neben den Gebühren nach diesem Bundesgesetz hat der Notar Anspruch auf Entlohnung
+- 1. nach dem Notariatstarifgesetz,
+  - a) für die Gebarung mit Geld, Wertpapieren, Sparbüchern und Wertsachen und
+  - b) für die Zeit, die für den Weg bei Amtshandlungen außerhalb der Kanzlei oder außerhalb der für die Abhandlung von Amtstagen bestimmten Räume erforderlich ist, wenn diese Amtshandlungen nur auf Verlangen einer Partei außerhalb der Kanzlei oder der genannten Räume vorgenommen werden;
+- 2. nach dem Rechtsanwaltstarifgesetz für Verbücherungen gemäß § 182 Abs. 2 AußStrG.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12028907","since":"1971-04-01"} -->
@@ -94,12 +96,12 @@ language_status: "official"
 § 11. Die Gebührenbeträge werden auf volle 10 Cent aufgerundet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40070526","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40095881","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **II. Abschnitt**
 **Amtshandlungen in Verlassenschaftssachen**
 **Grundlage der Gebührenbemessung**
-§ 12. (1) Betrifft die Amtshandlung ein Unternehmen des Erblassers oder den Anteil eines Gesellschafters einer Handelsgesellschaft, so ist für die Gebührenbemessung im Sinn des § 3 Abs. 1 der Wert nicht gesondert zu ermitteln, sondern es ist vom Inventar oder vom eidesstättigen Vermögensbekenntnis auszugehen, soweit diese die im § 3 Abs. 1 geforderten Grundlagen enthalten.
+§ 12. (1) Betrifft die Amtshandlung ein Unternehmen oder einen Gesellschaftsanteil, so ist für die Gebührenbemessung im Sinn des § 3 Abs. 1 der Wert nicht gesondert zu ermitteln, sondern es ist vom Inventar oder von der Vermögenserklärung auszugehen, soweit diese die im § 3 Abs. 1 geforderten Grundlagen enthalten; für die Abhandlung gemäß § 183 Abs. 1 und 2 AußStrG bildet die Bemessungsgrundlage das neu hervorgekommene Vermögen; für die Abhandlung gemäß § 183 Abs. 3 AußStrG bilden hingegen die ergänzten Gesamtwerte die Bemessungsgrundlage.
 (2) Ist in einer Verlassenschaftsabhandlung ein Nachlaßbestandteil nur nach den Angaben der Partei bewertet worden und wird der Bemessung der Verlassenschaftsabgaben ein um mindestens 10 vH höherer Wert zugrunde gelegt, so kann der Notar verlangen, daß der Berechnung der tarifmäßigen Gebühr dieser Wert zugrunde gelegt und die Gebühr nachträglich entsprechend erhöht wird.
 (3) Bei Amtshandlungen nach anerbenrechtlichen Vorschriften sind für die Berechnung der Gebühr der Wert des erbhoffreien Vermögens und der Übernahmspreis zusammenzurechnen.
 
@@ -110,53 +112,85 @@ language_status: "official"
 § 12a. Soweit in den §§ 13 und 14 innerhalb eines betragsmäßig umgrenzten Bemessungsgrundlagenrahmens eine Steigerung der Entlohnung in Abhängigkeit von einem angefangenen weiteren Eurobetrag angeordnet wird, tritt eine weitere Steigerung dann nicht mehr ein, wenn die sich rechnerisch ergebende letzte Steigerungsstufe dieses Rahmens weniger als 50 vH des Steigerungsbetrags ausmacht. In diesem Fall erhöht sich die letzte Bemessungsgrundlagenstufe um den jeweiligen Restbetrag.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40023532","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40095057","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**Durchführung der Verlassenschaftsabhandlung**
-§ 13. (1) Für die Durchführung aller oder doch des größten Teiles der zur Einantwortung, zur Feststellung der Heimfälligkeit, zur kridamäßigen Verteilung des Nachlasses oder zur Ausfolgung des Nachlasses erforderlichen Amtshandlungen oder für die Durchführung einer Nachtragsabhandlung beträgt die Gebühr bei einer Bemessungsgrundlage
-- 1. – vorbehaltlich des § 7 – bis einschließlich 70 Euro 10,90 Euro,
-- 2. über 70 Euro bis einschließlich 110 Euro 16,40 Euro,
-- 3. über 110 Euro bis einschließlich 150 Euro 21,80 Euro,
-- 4. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 8,20 Euro mehr,
-- 5. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 14,20 Euro mehr,
-- 6. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 21,80 Euro mehr,
-- 7. über 4 360 Euro bis einschließlich 5 090 Euro um 29 Euro mehr,
-- 8. über 5 090 Euro bis einschließlich 5 810 Euro um 93,20 Euro und 36,20 Euro mehr,
-- 9. über 5 810 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 36,20 Euro mehr,
-- 10. über 7 270 Euro bis einschließlich 36 340 Euro für je angefangene weitere 1 820 Euro um 45,10 Euro mehr,
-- 11. über 36 340 Euro bis einschließlich 50 870 Euro für je angefangene weitere 3 630 Euro um 37,50 Euro mehr,
-- 12. über 50 870 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 34,80 Euro mehr,
-- 13. über 72 670 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 35,50 Euro mehr,
-- 14. über 363 360 Euro für je angefangene weitere 7 270 Euro um 36,20 Euro mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 3 633 640 Euro entspräche.
+**Durchführung des Verlassenschaftsverfahrens**
+§ 13. (1) Für die Durchführung aller oder doch des größten Teils der zur Einantwortung, zur Feststellung der Erblosigkeit, zur Überlassung an Zahlungs statt an mehrere Gläubiger oder zur Ausfolgung des Nachlasses erforderlichen Amtshandlungen sowie für die Durchführung der Abhandlung gemäß § 183 Abs. 1 bis 3 AußStrG beträgt die Gebühr bei einer Bemessungsgrundlage
+- 1. – vorbehaltlich des § 7 – bis einschließlich 70 Euro 10,90 Euro (Anm. 1),
+- 2. über 70 Euro bis einschließlich 110 Euro 16,40 Euro (Anm. 2),
+- 3. über 110 Euro bis einschließlich 150 Euro 21,80 Euro (Anm. 3),
+- 4. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 8,20 Euro (Anm. 4) mehr,
+- 5. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 14,20 Euro (Anm. 5) mehr,
+- 6. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 21,80 (Anm.3) Euro mehr,
+- 7. über 4 360 Euro bis einschließlich 5 090 Euro um 29 Euro (Anm. 6) mehr,
+- 8. über 5 090 Euro bis einschließlich 5 810 Euro um 93,20 Euro (Anm. 7) und 36,20 Euro (Anm. 8) mehr,
+- 9. über 5 810 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 36,20 Euro (Anm.8) mehr,
+- 10. über 7 270 Euro bis einschließlich 36 340 Euro für je angefangene weitere 1 820 Euro um 45,10 Euro (Anm. 9) mehr,
+- 11. über 36 340 Euro bis einschließlich 50 870 Euro für je angefangene weitere 3 630 Euro um 37,50 Euro (Anm. 10) mehr,
+- 12. über 50 870 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 34,80 Euro (Anm. 11) mehr,
+- 13. über 72 670 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 35,50 Euro (Anm. 12) mehr,
+- 14. über 363 360 Euro für je angefangene weitere 7 270 Euro um 36,20 Euro (Anm. 8) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 3 633 640 Euro entspräche.
 (2) Betrifft jedoch die im Abs. 1 genannte Tätigkeit hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Erblasser selbst bewirtschaftet worden sind, so beträgt die Gebühr bei einer Bemessungsgrundlage
-- 1. – vorbehaltlich des § 7 – bis einschließlich 70 Euro 6,90 Euro,
-- 2. über 70 Euro bis einschließlich 110 Euro 10,30 Euro,
-- 3. über 110 Euro bis einschließlich 150 Euro 13,70 Euro,
-- 4. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 5,50 Euro mehr,
-- 5. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 10,90 Euro mehr,
-- 6. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 16,90 Euro mehr,
-- 7. bei einem Wert über 4 360 Euro bis einschließlich 5 090 Euro die Gebühr nach dem Abs. 1, vermindert um 81,80 Euro,
-- 8. bei einem Wert über 5 090 Euro bis einschließlich 1 090 090 Euro die Gebühr nach dem Abs. 1, vermindert um 102,30 Euro,
-- 9. bei einem Wert über 1 090 090 Euro die Gebühr nach dem Abs. 1, vermindert um 204,40 Euro.
-(3) Die Gebühr erfaßt alle Amtshandlungen einschließlich der Todfallsaufnahme und einer Erbteilung oder der Verfassung eines Endausweises im Zug der Verlassenschaftsabhandlung. Dies gilt auch dann, wenn eine Amtshandlung wegen Gefahr im Verzug oder aus anderen wichtigen Gründen gesondert vorgenommen werden muß. Wird dem Notar nach der Todfallsaufnahme durch ihn die Durchführung der Verlassenschaftsabhandlung aufgetragen, so ist die Todfallsaufnahme nicht gesondert zu entlohnen.
+- 1. – vorbehaltlich des § 7 – bis einschließlich 70 Euro 6,90 Euro (Anm. 13),
+- 2. über 70 Euro bis einschließlich 110 Euro 10,30 Euro (Anm. 14),
+- 3. über 110 Euro bis einschließlich 150 Euro 13,70 Euro (Anm. 15),
+- 4. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 5,50 Euro (Anm. 16) mehr,
+- 5. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 10,90 Euro (Anm. 1) mehr,
+- 6. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 16,90 Euro (Anm. 17) mehr,
+- 7. bei einem Wert über 4 360 Euro bis einschließlich 5 090 Euro die Gebühr nach dem Abs. 1, vermindert um 81,80 Euro (Anm. 18),
+- 8. bei einem Wert über 5 090 Euro bis einschließlich 1 090 090 Euro die Gebühr nach dem Abs. 1, vermindert um 102,30 Euro (Anm. 19),
+- 9. bei einem Wert über 1 090 090 Euro die Gebühr nach dem Abs. 1, vermindert um 204,40 Euro (Anm. 20).
+(3) Die Gebühr erfasst alle Amtshandlungen nach Abs. 1 einschließlich der Todesfallaufnahme und der Erbteilung.
+(_____________
+Anm. 1: gemäß BGBl. II Nr. 217/2010 ab 1.8.2010: 13,10 Euro
+Anm. 2: ab 1.8.2010: 19,70 Euro
+Anm. 3: ab 1.8.2010: 26,20 Euro
+Anm. 4: ab 1.8.2010: 9,90 Euro
+Anm. 5: ab 1.8.2010: 17,10 Euro
+Anm. 6: ab 1.8.2010: 34,80 Euro
+Anm. 7: ab 1.8.2010: 111,90 Euro
+Anm. 8: ab 1.8.2010: 43,50 Euro
+Anm. 9: ab 1.8.2010: 54,20 Euro
+Anm. 10: ab 1.8.2010: 45 Euro
+Anm. 11: ab 1.8.2010: 41,80 Euro
+Anm. 12: ab 1.8.2010: 42,60 Euro
+Anm. 13: ab 1.8.2010: 8,30 Euro
+Anm. 14: ab 1.8.2010: 12,40 Euro
+Anm. 15: ab 1.8.2010: 16,50 Euro
+Anm. 16: ab 1.8.2010: 6,60 Euro
+Anm. 17: ab 1.8.2010: 20,30 Euro
+Anm. 18: ab 1.8.2010: 98,20 Euro
+Anm. 19: ab 1.8.2010: 122,80 Euro
+Anm. 20: ab 1.8.2010: 245,30 Euro)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40021701","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40095059","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**Todfallsaufnahme**
-§ 14. (1) Für die Todfallsaufnahme allein beträgt die Gebühr bei einer Bemessungsgrundlage
-- 1. – vorbehaltlich des § 7 – bis einschließlich 360 Euro 1,70 Euro,
-- 2. über 360 Euro bis einschließlich 730 Euro 2,80 Euro,
-- 3. über 730 Euro bis einschließlich 1 450 Euro 5,50 Euro,
-- 4. über 1 450 Euro bis einschließlich 3 630 Euro 8,20 Euro,
-- 5. über 3 630 Euro bis einschließlich 5 090 Euro 10,40 Euro,
-- 6. über 5 090 Euro bis einschließlich 7 270 Euro 13 Euro,
-- 7. über 7 270 Euro bis einschließlich 10 900 Euro 21,20 Euro,
-- 8. über 10 900 Euro bis einschließlich 14 530 Euro 34,80 Euro,
-- 9. über 14 530 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 17,80 Euro mehr,
-- 10. über 363 360 Euro für je angefangene weitere 7 270 Euro um 9 Euro mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 1 816 820 Euro entspräche.
-(2) Betrifft die Todfallsaufnahme hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Erblasser selbst bewirtschaftet worden sind, so beträgt die Gebühr 75 vH der Gebühr nach dem Abs. 1.
-(3) Hat ein anderer Notar als derjenige, dem die Durchführung der Verlassenschaftsabhandlung aufgetragen worden ist, die Todfallsaufnahme errichtet, so ist die Gebühr des § 13 um die sich für die Todfallsaufnahme allein im Regelfall ergebende Gebühr zu kürzen.
+Todesfallaufnahme
+§ 14. (1) Für die Todesfallaufnahme allein beträgt die Gebühr bei einer Bemessungsgrundlage
+- 1. – vorbehaltlich des § 7 – bis einschließlich 360 Euro 1,70 Euro, (Anm. 1)
+- 2. über 360 Euro bis einschließlich 730 Euro 2,80 Euro, (Anm.2)
+- 3. über 730 Euro bis einschließlich 1 450 Euro 5,50 Euro, (Anm. 3)
+- 4. über 1 450 Euro bis einschließlich 3 630 Euro 8,20 Euro, (Anm. 4)
+- 5. über 3 630 Euro bis einschließlich 5 090 Euro 10,40 Euro, (Anm. 5)
+- 6. über 5 090 Euro bis einschließlich 7 270 Euro 13 Euro, (Anm. 6)
+- 7. über 7 270 Euro bis einschließlich 10 900 Euro 21,20 Euro, (Anm. 7)
+- 8. über 10 900 Euro bis einschließlich 14 530 Euro 34,80 Euro, (Anm. 8)
+- 9. über 14 530 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 17,80 Euro (Anm. 9) mehr,
+- 10. über 363 360 Euro für je angefangene weitere 7 270 Euro um 9 Euro (Anm. 10) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 1 816 820 Euro entspräche.
+(2) Betrifft die Todesfallaufnahme hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Erblasser selbst bewirtschaftet worden sind, so beträgt die Gebühr 75 vH der Gebühr nach dem Abs. 1.
+(3) Hat ein anderer Notar als derjenige, der zur Durchführung des Verlassenschaftsverfahrens zuständig ist, die Todesfallaufnahme errichtet, so ist die Gebühr des § 13 um die sich für die Todesfallaufnahme allein im Regelfall ergebende Gebühr zu kürzen.
+(_____________
+Anm. 1: gemäß BGBl. II Nr. 217/2010 ab 1.8.2010: 2,10 Euro
+Anm. 2: ab 1.8.2010: 3,40 Euro
+Anm. 3: ab 1.8.2010: 6,60 Euro
+Anm. 4: ab 1.8.2010: 9,90 Euro
+Anm. 5: ab 1.8.2010: 12,50 Euro
+Anm. 6: ab 1.8.2010: 15,60 Euro
+Anm. 7: ab 1.8.2010: 25,50 Euro
+Anm. 8: ab 1.8.2010: 41,80 Euro
+Anm. 9: ab 1.8.2010: 21,40 Euro
+Anm. 10: ab 1.8.2010: 10,80 Euro)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12028912","since":"1971-04-01"} -->
@@ -165,60 +199,58 @@ language_status: "official"
 § 15. Für die Sperre oder die Versiegelung allein beträgt die Gebühr das Doppelte der sich nach dem § 14 ergebenden Gebühr.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12028913","since":"1971-04-01"} -->
+<!-- {"label":"§ 16","id":"NOR40095061","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**Kundmachung letztwilliger Anordnungen**
-§ 16. Für die Kundmachung letztwilliger Anordnungen allein beträgt die Gebühr 30 vH der sich nach dem § 14 ergebenden Gebühr. Die Herstellung beglaubigter Abschriften ist gesondert nach dem Notariatstarif zu entlohnen.
+**Übernahmeprotokoll und Amtsbestätigung**
+§ 16. Für das Übernahmeprotokoll nach § 152 Abs. 1 AußStrG allein sowie für die Ausstellung einer Amtsbestätigung nach § 172 AußStrG allein beträgt die Gebühr jeweils 30 vH der sich nach dem § 14 ergebenden Gebühr. Die Herstellung beglaubigter Abschriften ist gesondert nach dem Notariatstarifgesetz zu entlohnen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12028914","since":"1971-04-01"} -->
+<!-- {"label":"§ 17","id":"NOR40095063","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Sonstige Amtshandlungen im Verlassenschaftsverfahren**
-§ 17. Für die Vornahme einer sonstigen Amtshandlung im Verlassenschaftsverfahren allein, wie einer Schätzung, der Aufnahme einer Erbserklärung, der Verfassung eines eidesstättigen Vermögensbekenntnisses, eines Pflichtteils-, eines Substitutions-, eines Erbteilungs- oder eines anderen Ausweises, beträgt die Gebühr 30 vH, für die Errichtung eines Inventars allein aber 40 vH der sich nach dem § 13 ergebenden Gebühr; die mit der Errichtung eines Inventars verbundenen Schätzungen werden nicht gesondert entlohnt.
+§ 17. Für die Vornahme einer sonstigen Amtshandlung im Verlassenschaftsverfahren allein, wie der Schätzung, der Aufnahme einer Erbantrittserklärung, der Verfassung einer Vermögenserklärung, eines Pflichtteils-, eines Substitutions-, eines Erbteilungs- oder eines anderen Nachweises beträgt die Gebühr 30 vH, für die Errichtung eines Inventars allein aber 40 vH der sich nach § 13 ergebenden Gebühr; die mit der Errichtung eines Inventars verbundenen Schätzungen werden nicht gesondert entlohnt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12028915","since":"1971-04-01"} -->
+<!-- {"label":"§ 18","id":"NOR40095065","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**Überlassung an Zahlungsstatt**
-§ 18. Für die Vorbereitung der Überlassung eines Nachlasses an Zahlungsstatt an nur einen Gläubiger beträgt die Gebühr 30 vH der sich nach dem § 13 ergebenden Gebühr. Kann diese Amtshandlung im Zug der Todfallsaufnahme vorgenommen werden, so wird diese nicht gesondert entlohnt.
+**Unterbleiben der Abhandlung, Überlassung an Zahlungs statt**
+§ 18. Für die Vorbereitung eines Beschlusses gemäß § 153 AußStrG sowie zur Überlassung eines Nachlasses an Zahlungs statt an nur einen Gläubiger beträgt die Gebühr 30 vH der sich nach dem § 13 ergebenden Gebühr. Kann diese Amtshandlung im Zuge der Todesfallaufnahme vorgenommen werden, so wird die Todesfallaufnahme nicht gesondert entlohnt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12028916","since":"1971-04-01"} -->
+<!-- {"label":"§ 19","id":"NOR40095067","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Zusammentreffen mehrerer Amtshandlungen**
-§ 19. Werden einem Notar im Zug einer Verlassenschaftsabhandlung mehrere Amtshandlungen gesondert aufgetragen, so darf, vorbehaltlich des § 5, die Summe der Gebühren die sich für die Durchführung der ganzen Verlassenschaftsabhandlung nach dem § 13 ergebende Gebühr nicht übersteigen.
+§ 19. Sind von einem Notar im Zuge eines Verlassenschaftsverfahrens gemäß § 13 Abs. 1 mehrere Amtshandlungen vorzunehmen, so darf, vorbehaltlich des § 5, die Summe der Gebühren die sich für die Durchführung des gesamten Verfahrens nach dem § 13 ergebende Gebühr nicht übersteigen. Dies gilt sinngemäß, wenn bei einem Verlassenschaftsverfahren außer im Fall des § 20 mehr als ein Gerichtskommissär einschreitet.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12028917","since":"1971-04-01"} -->
+<!-- {"label":"§ 20","id":"NOR40095068","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**Teilinventare**
-§ 20. Werden Teilinventare über mehr als ein Drittel des Wertes der Verlassenschaftsmasse von anderen Notaren als dem mit der Errichtung des Hauptinventars beauftragten Notar errichtet, so ist die Gebühr dieses Notars nach dem § 13 beziehungsweise dem § 17 um die Hälfte der sich im Regelfall für die Errichtung der Teilinventare ergebenden Gebühren zu kürzen.
+**Rechtshilfe**
+§ 20. Werden im Rechtshilfeweg Schätzungen von ersuchten Notaren vorgenommen, die mehr als ein Drittel des Wertes der Verlassenschaftsmasse ergeben, so ist die Gebühr des ersuchenden Notars nach dem § 13 beziehungsweise dem § 17 um die Hälfte der sich im Regelfall für die Schätzung ergebenden Gebühren des ersuchten Notars zu kürzen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12028918","since":"1971-04-01"} -->
+<!-- {"label":"§ 21","id":"NOR40095070","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Amtshandlungen zu ungewöhnlichen Zeiten**
-§ 21. Nimmt der Notar im Zug einer ihm aufgetragenen Verlassenschaftsabhandlung eine Amtshandlung zu einer im § 5 Abs. 2 genannten Zeit und unter den dort angeführten Voraussetzungen vor, so hat er außer der Gebühr nach dem § 13 Anspruch auf die Hälfte der sich nach den §§ 14 bis 17 für diese Amtshandlung, wäre sie allein vorgenommen worden, ergebenden Gebühr.
+§ 21. Nimmt der Notar im Zug eines Verlassenschaftsverfahrens eine Amtshandlung zu einer im § 5 Abs. 2 genannten Zeit und unter den dort angeführten Voraussetzungen vor, so hat er außer der Gebühr nach dem § 13 Anspruch auf die Hälfte der sich nach den §§ 14 bis 17 für diese Amtshandlung, wäre sie allein vorgenommen worden, ergebenden Gebühr.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12028919","since":"1971-04-01"} -->
+<!-- {"label":"§ 22","id":"NOR40095071","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **III. Abschnitt**
 **Amtshandlungen in anderen Sachen**
 § 22. Für die nachstehenden Amtshandlungen beträgt die Gebühr die jeweils genannten Hundertsätze der sich nach dem § 13 ergebenden Gebühr:
 - 1. Errichtung eines Inventars, Verfassung einer Rechnung, eines Ausweises, Durchführung einer Vermögensteilung 40 vH;
 der § 17 letzter Halbsatz und der § 20 gelten sinngemäß;
-- 2. Vornahme einer freiwilligen Schätzung oder Feilbietung unbeweglicher Sachen 50 vH;
-- 3. Vornahme einer freiwilligen Schätzung beweglicher Sachen 50 vH;
-- 4. Vornahme einer freiwilligen Feilbietung beweglicher Sachen 100 vH;
-- 5. Überprüfung einer Rechnung oder eines Ausweises 15 vH.
+- 2. Vornahme einer freiwilligen Schätzung oder Feilbietung Unbeweglicher Sachen 50 vH;
+- 3. Überprüfung einer Rechnung oder eines Ausweises 15 vH.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40021702","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40095072","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **IV. Abschnitt**
 **Festsetzung von Zuschlägen**
-§ 23. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrats durch Verordnung zu den in diesem Bundesgesetz angeführten festen Gebührenbeträgen einen Zuschlag festzusetzen, soweit dies notwendig ist, um den Notaren als Beauftragten des Gerichtes eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Gebühr zu sichern. Die sich hiernach ergebenden Gebührenbeträge sind in der Verordnung festzustellen; die Beträge sind auf volle 10 Cent aufzurunden.
+§ 23. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrats durch Verordnung zu den in diesem Bundesgesetz angeführten festen Gebührenbeträgen einen Zuschlag festzusetzen, soweit dies notwendig ist, um den Notaren als Gerichtskommissären eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Gebühr zu sichern. Die sich hiernach ergebenden Gebührenbeträge sind in der Verordnung festzustellen; die Beträge sind auf volle 10 Cent aufzurunden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12028921","since":"1971-04-01"} -->
