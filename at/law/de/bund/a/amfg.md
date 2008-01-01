@@ -70,12 +70,12 @@ Berechtigung zur Arbeitsvermittlung
 (8) Arbeitsuchende, die nicht die Staatsbürgerschaft einer Vertragspartei des EWR-Abkommens besitzen, dürfen, soweit es sich nicht um Künstler handelt, von den Berechtigten gemäß Abs. 1 Z 3 und 4 nur vermittelt werden, wenn die Arbeitsuchenden zur Ausübung einer unselbständigen Beschäftigung in Österreich ohne Beschäftigungsbewilligung nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, nachweislich berechtigt sind oder die Vermittlung im Einvernehmen mit dem Arbeitsmarktservice erfolgt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40029977","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40094340","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
-Durchführung der Arbeitsvermittlung
+**Durchführung der Arbeitsvermittlung**
 § 5. (1) Die Arbeitsvermittlung ist von den Berechtigten gemäß § 4 Abs. 1 Z 1 bis 3 unentgeltlich durchzuführen.
-(2) Inhaber einer Gewerbeberechtigung für das Gewerbe der Arbeitsvermittler oder einer Gewerbeberechtigung für das Gewerbe der Unternehmensberater einschließlich der Unternehmensorganisatoren, die zur Ausübung der auf den Personenkreis der Führungskräfte eingeschränkten Arbeitsvermittlung berechtigt sind, haben die Arbeitsvermittlung für die Arbeitsuchenden, soweit es sich nicht um Künstler handelt, unentgeltlich durchzuführen.
-(3) Bei der Vermittlung von Künstlern darf ein Vermittlungsentgelt verlangt oder entgegengenommen werden, wenn der Arbeitsvertrag durch die Vermittlungstätigkeit zulässig zustande gekommen ist. Das bei der Vermittlung von Künstlern von den Arbeitnehmern (Arbeitnehmerinnen) zu leistende Vermittlungsentgelt muss in einem angemessenen Verhältnis zu den für diesen Arbeitnehmer (diese Arbeitnehmerin) getätigten Vermittlungsaufwendungen stehen und darf eine Obergrenze von 10 vH des gesamten Bruttoarbeitsentgelts nicht übersteigen.
+(2) Inhaber einer Gewerbeberechtigung für das Gewerbe der Arbeitsvermittler oder einer Gewerbeberechtigung für das Gewerbe der Unternehmensberater einschließlich der Unternehmensorganisatoren, die zur Ausübung der auf den Personenkreis der Führungskräfte eingeschränkten Arbeitsvermittlung berechtigt sind, haben die Arbeitsvermittlung für die Arbeitsuchenden, soweit es sich nicht um Künstler oder Sportler handelt, unentgeltlich durchzuführen.
+(3) Bei der Vermittlung von Künstlern und Sportlern darf ein Vermittlungsentgelt verlangt oder entgegengenommen werden, wenn der Arbeitsvertrag durch die Vermittlungstätigkeit zulässig zustande gekommen ist. Das bei der Vermittlung von Künstlern und Sportlern von den Arbeitnehmern (Arbeitnehmerinnen) zu leistende Vermittlungsentgelt muss in einem angemessenen Verhältnis zu den für diesen Arbeitnehmer (diese Arbeitnehmerin) getätigten Vermittlungsaufwendungen stehen und darf eine Obergrenze von 10 vH des gesamten Bruttoarbeitsentgelts nicht übersteigen.
 (4) Alleinvermittlungsaufträge sind nur zulässig, soweit eine sachliche Rechtfertigung hiefür besteht.
 (5) Zur Durchführung der Arbeitsvermittlung sind in dem hiefür erforderlichen Ausmaß insbesondere zu erstellen und zu führen:
 - 1. Vormerkungen über die Arbeitsuchenden, ihre berufliche Befähigung und Erfahrung sowie über die angestrebte Beschäftigung,
