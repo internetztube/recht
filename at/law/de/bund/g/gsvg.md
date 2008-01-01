@@ -345,8 +345,8 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
-- 1. gemäß den §§ 14a Abs. 1 Z 1 sowie 14b Abs. 1 und Abs. 3 als Beitrag 8,5%,
-- 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 8,5%, in allen übrigen Fällen 6,4% und
+- 1. gemäß den §§ 14a Abs. 1 Z 1 sowie 14b Abs. 1 und Abs. 3 als Beitrag 7,05%,
+- 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 7,05%, in allen übrigen Fällen 6,4% und
 - 3. gemäß § 14a Abs 2 als Beitrag 6,4%
 der Beitragsgrundlage zu leisten.
 (2) In den Fällen des Abs. 1 sind die §§ 27a und 27d anzuwenden.
@@ -532,7 +532,7 @@ nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. b, so ist Beitragsgrund
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
-- 1. als Beitrag zur Krankenversicherung 8,5%,
+- 1. als Beitrag zur Krankenversicherung 7,05%,
 - 2. als Beitrag zur Pensionsversicherung 22,8%
 der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger oder aus Mitteln des Künstler-Sozialversicherungsfonds geleistet werden, sind auf den Beitrag anzurechnen.
 (2) Der Beitrag zur Pensionsversicherung nach Abs. 1 Z 2 wird aufgebracht
@@ -612,7 +612,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 <!-- {"label":"§ 29","id":"NOR40094877","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
-§ 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 4,85% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+§ 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
 (1a) Zuzüglich zu den nach Abs. 1 einzubehaltenden Beiträgen ist ein Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung (§ 27d) im Ausmaß von 0,1 % einzubehalten.
 (2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 201% der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
 
@@ -1211,8 +1211,9 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 § 82. (1) Die Anspruchsberechtigung der Pflicht- und Weiterversicherten (§ 2, § 3 Abs. 1 und 2 und § 8) für sich sowie für ihre mitversicherten Familienangehörigen (§ 10) und für ihre Angehörigen (§ 83) auf Pflichtleistungen der Krankenversicherung entsteht, soweit auf Grund des § 58 nichts anderes bestimmt wird, mit dem Beginn der Versicherung.
 (2) Auf Pflichtleistungen aus dem Versicherungsfall der Krankheit besteht auch dann ein Rechtsanspruch, wenn die Krankheit im Zeitpunkt des Entstehens der Anspruchsberechtigung bestanden hat. Das gleiche gilt für Pflichtleistungen aus dem Versicherungsfall der Mutterschaft und bei Bezug von Teilzeitbeihilfe wenn dieser bereits zu einem Zeitpunkt der vor dem Entstehen der Anspruchsberechtigung liegt, eingetreten ist und keine Anspruchsberechtigung gegenüber einem anderen gesetzlichen Krankenversicherungsträger besteht.
 (3) Die Anspruchsberechtigung auf Leistungen für mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) steht, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, den Versicherten (§ 2, § 3 Abs. 1 und 2 und § 8) zu.
-(4) Die Anspruchsberechtigung auf Pflichtleistungen erlischt, soweit im Abs. 5 nichts anderes bestimmt wird, mit dem Ende der Versicherung.
+(4) Die Anspruchsberechtigung auf Pflichtleistungen erlischt, soweit in den Abs. 5 und 6 nichts anderes bestimmt wird, mit dem Ende der Versicherung.
 (5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft und bei Bezug von Teilzeitbeihilfe bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
+(6) Über die Bestimmungen des Abs. 5 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40088272","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
@@ -1395,9 +1396,21 @@ soweit sie von Ärzten/Ärztinnen oder Zahnärzten/Zahnärztinnen (Dentisten/Den
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
-(___________________
-Anm. 1: gemäß BGBl. II Nr. 446/2005 für 2006: 4,60 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
+(6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Hauptverbandes gemäß § 31 Abs. 5 Z 16 ASVG vorgesehenen Obergrenze abzusehen.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 359/2007 für 2008: 4,80 €
+gemäß BGBl. II Nr. 289/2008 für 2009: 4,90 €
+gemäß BGBl. II Nr. 346/2008 für 2009: 4,90 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 5,00 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 5,10 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 5,15 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 5,30 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 5,40 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 5,55 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 5,70 €
+gemäß BGBl. II Nr. 319/2016 für 2017: 5,85 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 6,00 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40061370","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -2375,12 +2388,18 @@ Der Richtsatz nach lit. a erhöht sich um 76,09 € (Anm. 6) für jedes Kind (§
 (4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
 (__________________
-Anm. 1: Art. 2 Z 1 der Novelle BGBl. I Nr. 169/2006 lautet: „Im § 150 Abs. 1 lit. a sublit. aa wird der Ausdruck „1 072,89 €“ durch den Ausdruck „1 091,14 €“ ersetzt.“. Der zu ändernde Betrag lautet jedoch gemäß Art. 74 Z Teil 2 Z 29a der Novelle BGBl. I Nr. 71/2003 „1 000 €“.
-Anm. 2: Art. 2 Z 2 der Novelle BGBl. I Nr. 169/2006 lautet: „Im § 150 Abs. 1 lit. a sublit. bb, lit. b und lit. c sublit. bb wird der Ausdruck „701,04 €“ jeweils durch den Ausdruck „726,00 €“ ersetzt.“. Der zu ändernde Betrag lautet jedoch gemäß Art. 2 Z 32 der Novelle BGBl. I Nr. 132/2005 „690,00 €“.
-Anm. 3: Art. 2 Z 3 der Novelle BGBl. I Nr. 169/2006 lautet: „Im § 150 Abs. 1 lit. c sublit. aa wird der Ausdruck „257,86 €“ durch den Ausdruck „267,04 €“ und ... ersetzt.“. Der zu ändernde Betrag lautet jedoch gemäß Art. 2 Z 50 der Novelle BGBl. I Nr. 67/2001 „228,99 €“.
-Anm. 4: Art. 2 Z 3 der Novelle BGBl. I Nr. 169/2006 lautet: „Im § 150 Abs. 1 lit. c sublit. aa wird ... und der Ausdruck „387,16 €“ durch den Ausdruck „400,94 €“ ersetzt.“. Der zu ändernde Betrag lautet jedoch gemäß Art. 2 Z 50 der Novelle BGBl. I Nr. 67/2001 „343,82 €“.
-Anm. 5: Art. 2 Z 4 der Novelle BGBl. I Nr. 169/2006 lautet: „Im § 150 Abs. 1 lit. c sublit. bb wird der Ausdruck „458,20 €“ durch den Ausdruck „474,51 €“ ersetzt.“. Der zu ändernde Betrag lautet jedoch gemäß Art. 2 Z 51 der Novelle BGBl. I Nr. 67/2001 „406,90 €“.
-Anm. 6: Art. 2 Z 5 der Novelle BGBl. I Nr. 169/2006 lautet: „Im § 150 Abs. 1 zweiter Satz wird der Ausdruck „73,48 €“ durch den Ausdruck „76,09 €“ ersetzt.“. Der zu ändernde Betrag lautet jedoch gemäß Art. 2 Z 52 der Novelle BGBl. I Nr. 67/2001 „65,26 €“.)
+Anm. 1: gemäß BGBl. II Nr. 359/2007 für 2008: 1 120,00 €
+gemäß BGBl. II Nr. 7/2009 für 2009: 1 158,08 €
+Anm. 2: für 2008: 747,00 €
+für 2009: 772,40 €
+Anm. 3: für 2008: 274,76 €
+für 2009: 284,10 €
+Anm. 4: für 2008: 412,54 €
+für 2009: 426,57 €
+Anm. 5: für 2008: 488,24 €
+für 2009: 504,54 €
+Anm. 6: für 2008: 78,29 €
+für 2009: 80,95 €)
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40027125","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
@@ -4572,7 +4591,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 156/2004**
 § 308. (1) § 93 Abs. 2a, 4 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
-(2) Die §§ 14f Abs. 1 Z 1 bis 3, 27 Abs. 1 Z 1, 29 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. Dezember 2008 außer Kraft. Mit Ablauf des 31. Dezember 2008 treten die genannten Bestimmungen in der am 31. Dezember 2004 in Geltung gestandenen Fassung wieder in Kraft.
+(2) Die §§ 14f Abs. 1 Z 1 bis 3, 27 Abs. 1 Z 1, 29 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft.
 (3) § 92 Abs. 3 vierter und fünfter Satz treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
 ## § 309
@@ -4581,7 +4600,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 179/2004**
 § 309. (1) Die §§ 86 Abs. 1, 91 Abs. 2, 97 samt Überschrift, 160 Abs. 3, 182a und 190 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
 (2) § 288 Abs. 3 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
-(3) Mit Ablauf des 31. Dezember 2008 treten § 182a und die in § 269 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2008 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme des § 182a – wieder in Kraft.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2007)
 (4) Die landesgesetzlichen Ausführungsbestimmungen zu den §§ 97 und 160 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2005 in Kraft zu setzen.
 
 ## § 310
