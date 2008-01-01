@@ -689,7 +689,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40093307","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40100454","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -706,7 +706,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
   - b) § 3 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 ist auch auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde liegt.
   - c) § 9 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umwandlungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 1995 zugrunde gelegt wird.
   - d) § 2 Abs. 4, § 3 Abs. 2 und 3, § 8 Abs. 4, § 9 Abs. 3 und 6, § 16 Abs. 5 Z 5, § 18 Abs. 5 und § 34 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
-- 5. (Verfassungsbestimmung) § 4 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
+- 5. § 4 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
   - 6. a) § 2 Abs. 5, § 3 Abs. 4, § 4 Z 1, § 5 Abs. 7 Z 1, § 8 Abs. 5, § 9 Abs. 4 Z 1, § 10 Z 1 lit. a, § 12, § 13 Abs. 1, § 16 Abs. 5 Z 3, § 17 Abs. 2, § 18 Abs. 3, § 18 Abs. 4 Z 1, § 19 Abs. 2 Z 5, § 20 Abs. 7, § 21 Z 1, § 23 Abs. 1, § 24 Abs. 1, § 28 und § 30 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, sind erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 zugrunde gelegt wird.
   - b) Als Teilwertabschreibung im Sinne des § 4 Z 1 lit. d in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 gilt auch jener Betrag, um den sich die gewinnerhöhende Auflösung stiller Reserven im Sinne des § 3 Abs. 3 Z 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 vermindert.
   - c) § 7 Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist bereits auf Umwandlungen auf Grund des Bundesgesetzes über die Umwandlung von Handelsgesellschaften, BGBl. Nr. 304/1996, anzuwenden, die vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 797/1996 im Firmenbuch eingetragen worden sind.
