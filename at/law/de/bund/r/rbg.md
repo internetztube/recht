@@ -61,10 +61,10 @@ Die Restlaufzeit ist von der im Schuldschein festgelegten Darlehenslaufzeit, unb
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten und die Länder können sich zur beschleunigten Erledigung auch juristischer Personen des privaten Rechts im Interesse der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bedienen. Die in Abs. 1 genannten Bundesfonds können den sich aus der Besorgung der Abwicklung dieses Bundesgesetzes ergebenden Sachaufwand unmittelbar aus Fondsmitteln bestreiten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12150877","since":"1987-07-25"} -->
+<!-- {"label":"§ 7","id":"NOR40096952","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Verwendung der rückfließenden Mittel**
-§ 7. (1) (Verfassungsbestimmung) Die auf Grund dieses Abschnittes rückfließenden Beträge aus vorzeitigen Rückzahlungen sind vierteljährlich abzurechnen und jeweils zu einem Drittel am 30. des Folgemonats endgültig an den Bund abzuführen.
+§ 7. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 3 Z 14, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Die restlichen zwei Drittel verbleiben dem Land für bundesgesetzlich geförderten Wohnbau beziehungsweise sind von den Bundesfonds nach § 7 Abs. 2 des Wohnbauförderungsgesetzes 1984 abzuführen.
 
 ## § 8

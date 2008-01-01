@@ -133,12 +133,12 @@ Je ein Vertreter
 (2) Der Bundesminister für Land- und Forstwirtschaft hat zur Durchführung der in Abs. 1 genannten Aufgaben gemäß § 56 Abs. 1 BHV 1989, BGBl. Nr. 570, eine Sondervorschrift im Einvernehmen mit dem Bundesminister für Finanzen und dem Rechnungshof zu erlassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12139790","since":"1996-08-21","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40094045","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Inkrafttreten und Vollziehung
+**Inkrafttreten und Vollziehung**
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Juli 1992 in Kraft.
 (1a) § 1 erster Halbsatz, § 1 Z 7, § 2 Abs. 2 Z 2, § 2 Abs. 4, § 4 Abs. 1, Abs. 2 und 3, § 7 Abs. 1 Z 3, § 7 Abs. 5, § 8 Abs. 1 Z 1 sowie der Entfall von § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 treten mit Ablauf des Tages der Kundmachung, § 3 sowie § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 mit 1. Jänner 1995 in Kraft.
-(1b) (Verfassungsbestimmung) § 2 Abs. 5 tritt in der Fassung dieses Bundesgesetzes mit 1. August 1996 in Kraft und ist auf alle Auszahlungsanträge, die im Rahmen bestehender Vereinbarungen nach diesem Zeitpunkt gestellt werden, anzuwenden. § 9 Abs. 3a in der Fassung dieses Bundesgesetzes tritt mit 1. August 1996 in Kraft.
+(Anm.: Abs. 1b durch Art. 2 § 2 Abs. 2 Z 43, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut
 - 1. hinsichtlich des § 1, soweit er sich auf § 9 Abs. 3 bezieht, sowie des § 9 Abs. 3 die Bundesregierung,
 - 2. hinsichtlich des § 1, soweit er nicht unter Z 1 fällt, die mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes betrauten Bundesminister,
