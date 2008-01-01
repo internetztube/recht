@@ -13,12 +13,12 @@ language_status: "official"
 # Künstler-Sozialversicherungsfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40014212","since":"2001-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40097132","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
 
-1. Abschnitt
-Allgemeines
-Geltungsbereich
-§ 1. Dieses Bundesgesetz regelt die Leistung von Zuschüssen zu den Beiträgen zur Pensionsversicherung der im Inland pflichtversicherten selbstständig erwerbstätigen Künstler.
+**1. Abschnitt**
+**Allgemeines**
+**Geltungsbereich**
+§ 1. Dieses Bundesgesetz regelt die Leistung von Zuschüssen zu den Beiträgen zur gesetzlichen Sozialversicherung der im Inland pflichtversicherten selbstständig erwerbstätigen Künstlerinnen/Künstler.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40014213","since":"2001-01-01"} -->
@@ -28,19 +28,19 @@ Begriffsbestimmungen
 (2) Wer eine künstlerische Hochschulbildung erfolgreich absolviert hat, weist jedenfalls die künstlerische Befähigung für die Ausübung der von der Hochschulbildung umfassten künstlerischen Tätigkeiten auf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40014214","since":"2001-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40097136","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
 
 2. Abschnitt
 Künstler-Sozialversicherungsfonds
 Errichtung
-§ 3. (1) Zur Entlastung von selbstständigen Künstlern bei der Beitragsleistung zur Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, wird ein Fonds eingerichtet.
+§ 3. (1) Zur Entlastung von selbstständigen Künstlerinnen/Künstlern bei der Beitragsleistung zur gesetzlichen Sozialversicherung wird ein Fonds eingerichtet.
 (2) Der Fonds führt die Bezeichnung "Künstler-Sozialversicherungsfonds", besitzt eigene Rechtspersönlichkeit und hat seinen Sitz in Wien. Das Geschäftsjahr des Fonds ist das Kalenderjahr.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40014215","since":"2001-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40097139","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
 
-Aufgaben
-§ 4. Aufgaben des Fonds sind die Leistung von Zuschüssen zu den von den Künstlern zu leistenden Beiträgen zur Pflichtversicherung in der Pensionsversicherung gemäß § 2 Abs. 1 Z 4 GSVG und die Aufbringung der Mittel hiefür.
+**Aufgaben**
+§4. Aufgaben des Fonds sind die Leistung von Zuschüssen zu den von den Künstlerinnen/Künstlern zu leistenden Beiträgen zur Pflichtversicherung gemäß §2 Abs.1 Z4 und §273 Abs.6 des Gewerblichen Sozialversicherungsgesetzes - GSVG, BGBl. Nr.560/1978, §8 Abs.1 Z3 lit.a und §572 Abs.4 in Verbindung mit §581 Abs.1a des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr.189/1955, sowie die Aufbringung der Mittel hiefür.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40014216","since":"2001-01-01"} -->
@@ -201,16 +201,16 @@ Aufsicht
 (5) Vor Genehmigung der Geschäftsordnung des Kuratoriums und des Jahresbudgets hat der Bundeskanzler das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40014227","since":"2001-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40097160","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
 
-3. Abschnitt
-Leistungen des Fonds
-Beitragszuschüsse
-§ 16. (1) Der Fonds leistet Zuschüsse (Beitragszuschüsse) zu den von den Künstlern zu leistenden Beiträgen zur Pflichtversicherung in der Pensionsversicherung gemäß § 2 Abs. 1 Z 4 GSVG.
+**3. Abschnitt**
+**Leistungen des Fonds**
+**Beitragszuschüsse**
+§ 16. (1) Der Fonds leistet Zuschüsse (Beitragszuschüsse) zu den von den Künstlerinnen/den Künstlern zu leistenden Beiträgen zur Pensionsversicherung und Krankenversicherung gemäß § 2 Abs. 1 Z 4 GSVG, zur Unfallversicherung gemäß § 8 Abs. 1 Z 3 lit. a ASVG und zur Kranken- und Unfallversicherung gemäß § 273 Abs. 6 GSVG und § 572 Abs. 4 in Verbindung mit § 581 Abs. 1a ASVG.
 (2) Solange die Beiträge auf der Basis einer vorläufigen Beitragsgrundlage gemäß § 25a GSVG entrichtet werden, leistet der Fonds vorläufige Beitragszuschüsse.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40014228","since":"2001-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40141586","since":"2008-01-01","amended_by":"BGBl. I Nr. 71/2012"} -->
 
 Anspruchsvoraussetzungen
 § 17. (1) Voraussetzung für die Leistung von Beitragszuschüssen sind:
@@ -223,13 +223,16 @@ Anspruchsvoraussetzungen
 (4) Der Fonds ist verpflichtet, bei Bekanntwerden von Anhaltspunkten für den Wegfall der Zuschussberechtigung und regelmäßig stichprobenweise nach dem Zufallsprinzip, das Vorliegen der Zuschussvoraussetzungen bei den Zuschussberechtigten zu überprüfen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40023962","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40097163","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
 
 Höhe des Beitragszuschusses
-§ 18. (1) Der Beitragszuschuss beträgt 872 Euro jährlich.
+§ 18. (1) Der Beitragszuschuss beträgt 1 026 Euro jährlich.
 (2) Der Bundeskanzler hat durch Verordnung den Betrag gemäß Abs. 1 mit Wirksamkeit des jeweils nächstfolgenden Kalenderjahres anzupassen, soweit dies für eine ausgeglichene Bilanzierung des Fonds erforderlich oder möglich ist.
 (3) Besteht ein Anspruch auf Beitragszuschuss nicht während eines vollen Kalenderjahres, so gebührt der Betrag gemäß Abs. 1 und 2 nur in aliquoter Höhe.
-(4) Der Beitragszuschuss gebührt unter Beachtung der Bestimmungen gemäß Abs. 1 bis 3 maximal nur in der Höhe, in der der Künstler auf Grund seines Einkommens aus seiner Tätigkeit gemäß § 17 Abs. 1 Z 2 Beiträge in der Pensionsversicherung gemäß § 2 Abs. 1 Z 4 GSVG zu leisten hat.
+(4) Der Beitragszuschuss gebührt unter Beachtung der Bestimmungen gemäß Abs. 1 bis 3 maximal nur in der Höhe, in der die Künstlerin/der Künstler auf Grund ihrer/seiner Tätigkeit gemäß § 2 Abs. 1 wie folgt Beiträge zur Pflichtversicherung zu leisten hat:
+- 1. zur Pensionsversicherung,
+- 2. zur Krankenversicherung, soweit der Zuschuss für Beiträge gemäß Z 1 nicht ausgeschöpft wurde und
+- 3. zur Unfallversicherung, soweit der Zuschuss für Beiträge gemäß Z 1 und 2 nicht ausgeschöpft wurde.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40014230","since":"2001-01-01"} -->
