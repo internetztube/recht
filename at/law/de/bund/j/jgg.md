@@ -28,9 +28,7 @@ language_status: "official"
 
 **ZWEITER ABSCHNITT**
 **Familien- und jugendwohlfahrtsrechtliche Verfügungen**
-**Allgemeines**
-§ 2. (1) (Anm.: aufgehoben durch BGBl. I Nr. 93/2007)
-(2) Ob Verfügungen nach Abs. 1 zu treffen sind, entscheidet das Vormundschafts- oder Pflegschaftsgericht, während eines gegen einen Jugendlichen anhängigen Strafverfahrens jedoch das Strafgericht.
+(Anm.: § 2 aufgehoben durch BGBl. I Nr. 93/2007)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40093020","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
