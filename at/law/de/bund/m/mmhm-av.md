@@ -816,64 +816,6 @@ Kommissionelle Abschlussprüfung für Spezialqualifikationen
 **Nichtantreten und Wiederholen, Prüfungsgebühren – kommissionelle Abschlussprüfung**
 § 71. §§ 40 bis 42 gelten auch für die Ausbildung in den Spezialqualifikationen.
 
-## § 72
-<!-- {"label":"§ 72","id":"NOR40041134","since":"2003-04-01"} -->
-
-6. Hauptstück
-Aufschulung zum Heilmasseur gemäß § 84 MMHmG
-1. Abschnitt
-Theoretische und praktische Ausbildung
-Allgemeines
-§ 72. Auf die Aufschulung zum Heilmasseur gemäß § 84 MMHmG sind die Bestimmungen des 1. und 2. Abschnittes des 1. Hauptstückes anzuwenden.
-
-## § 73
-<!-- {"label":"§ 73","id":"NOR40041135","since":"2003-04-01"} -->
-
-Ausbildungsinhalt
-§ 73. (1) Die Aufschulung zum Heilmasseur gemäß § 84 MMHmG umfasst
-- 1. eine theoretische Ausbildung in der Dauer von 360 Stunden, die die in der Anlage 8 angeführten Unterrichtsfächer im festgelegten Ausmaß beinhaltet, und
-- 2. eine praktische Ausbildung in der Dauer von 80 Stunden im Bereich der "Massagetechniken zu Heilzwecken".
-(2) Im Rahmen der theoretischen Ausbildung sind die für die berufsmäßige Ausübung der Tätigkeit des Heilmasseurs erforderlichen Kenntnisse und Fertigkeiten zu vermitteln. Im Rahmen der praktischen Ausbildung sind die theoretischen Lehrinhalte in die Praxis umzusetzen, wobei eine umfassende Anleitung, Unterstützung und Kontrolle der Aufschulungsteilnehmer gewährleistet sein muss.
-
-## § 74
-<!-- {"label":"§ 74","id":"NOR40041136","since":"2003-04-01"} -->
-
-Durchführung der theoretischen Ausbildung
-§ 74. (1) Der Unterricht ist von Lehrkräften durchzuführen, die über eine der in der Anlage 8 für das betreffende Unterrichtsfach festgelegten Qualifikationen verfügen.
-(2) Lehrkräfte dürfen bei der Durchführung des Unterrichts andere fachkompetente Personen als Gastvortragende beiziehen, wenn dies zur Erreichung der Ausbildungsziele beiträgt.
-(3) Die Lehrkräfte haben sich laufend vom Ausbildungserfolg der Aufschulungsteilnehmer zu überzeugen.
-(4) Medizinische Masseure und Heilmasseure können im Rahmen der praktischen Übungen der Lehrkräfte herangezogen werden.
-
-## § 75
-<!-- {"label":"§ 75","id":"NOR40041137","since":"2003-04-01"} -->
-
-Durchführung der praktischen Ausbildung
-§ 75. (1) Die praktische Ausbildung hat in Einrichtungen stattzufinden, die die für die Erreichung der Ausbildungsziele erforderliche Sach-, Personal- und Raumausstattung besitzen. Die organisatorische und zeitliche Einteilung der praktischen Ausbildung ist vom fachspezifischen und organisatorischen Leiter der Aufschulungsausbildung festzulegen.
-(2) Die praktische Ausbildung ist unter Anleitung und Aufsicht von Fachkräften durchzuführen.
-(3) Fachkräfte dürfen im Rahmen der praktischen Ausbildung höchstens vier Aufschulungsteilnehmer gleichzeitig anleiten.
-(4) Im Rahmen der praktischen Ausbildung dürfen die Aufschulungsteilnehmer nur zu Tätigkeiten herangezogen werden, die
-- 1. im unmittelbaren Zusammenhang mit der Aufschulung zum Heilmasseur stehen und
-- 2. zur Erreichung der Ausbildungsziele erforderlich sind.
-(5) Die Aufschulungsteilnehmer haben im Rahmen der praktischen Ausbildung Aufzeichnungen über die durchgeführten Tätigkeiten zu führen. Diese sind von der betreffenden Fachkraft schriftlich zu bestätigen.
-(6) Medizinische Masseure können im Rahmen der praktischen Ausbildung zur Unterstützung der Fachkräfte herangezogen werden. Gleiches gilt für Heilmasseure, die im Rahmen der praktischen Ausbildung nicht als Fachkräfte eingesetzt werden.
-
-## § 76
-<!-- {"label":"§ 76","id":"NOR40041138","since":"2003-04-01"} -->
-
-2. Abschnitt
-Kommissionelle Abschlussprüfung
-Kommissionelle Abschlussprüfung zum Heilmasseur
-§ 76. (1) Nach Abschluss der Aufschulung gemäß § 84 MMHmG ist die kommissionelle Abschlussprüfung zum Heilmasseur zu absolvieren.
-(2) Die §§ 45 und 47 bis 54 sind anzuwenden.
-
-## § 77
-<!-- {"label":"§ 77","id":"NOR40041139","since":"2003-04-01"} -->
-
-Zulassung zur kommissionellen Abschlussprüfung
-§ 77. Ein Aufschulungsteilnehmer ist vom fachspezifischen und organisatorischen Leiter der Aufschulungsausbildung zur kommissionellen Abschlussprüfung zuzulassen, wenn
-- 1. alle in der Anlage 8 vorgesehenen Unterrichtsfächer erfolgreich absolviert und
-- 2. die praktische Ausbildung erfolgreich abgeschlossen wurde.
-
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40041146","since":"2003-04-01"} -->
 
