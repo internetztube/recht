@@ -117,13 +117,14 @@ language_status: "official"
 (2) Die/Der Geschäftsführerin/Geschäftsführer ist nach öffentlicher Ausschreibung befristet zu bestellen. Die Bestellung und Abberufung erfolgt durch die/den Bundesministerin/Bundesminister für Gesundheit und Frauen. Weitere Mitarbeiterinnen/Mitarbeiter der Geschäftsführung können von der/vom Geschäftsführerin/Geschäftsführer mit Zustimmung der Fondskommission befristet angestellt und gekündigt bzw. entlassen werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40059179","since":"2005-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40094010","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
-Zusammensetzung der Fondskommission
-§ 12. (1) Die Fondskommission besteht aus zehn Mitgliedern. Als solche gehören ihr an:
+**Zusammensetzung der Fondskommission**
+§ 12. (1) Die Fondskommission besteht aus 11 Mitgliedern. Als solche gehören ihr an:
 - 1. drei vom Hauptverband der österreichischen Sozialversicherungsträger entsandte Vertreterinnen/Vertreter,
-- 2. zwei Vertreterinnen/Vertreter des Bundesministeriums für Gesundheit und Frauen,
-- 3. fünf vom Fachverband der privaten Krankenanstalten und der Kurbetriebe der Wirtschaftskammer Österreichs (im Folgenden kurz Fachverband) entsandte Vertreterinnen/Vertreter.
+- 2. zwei Vertreterinnen/Vertreter des Bundesministeriums für Gesundheit, Familie und Jugend,
+- 3. fünf vom Fachverband der privaten Krankenanstalten und der Kurbetriebe der Wirtschaftskammer Österreichs (im Folgenden kurz Fachverband) entsandte Vertreterinnen/Vertreter,
+- 4. eine/ein von den Ländern nominierte Vertreterin/Vertreter.
 (2) Ist die Entsendung von Mitgliedern in die Fondskommission erforderlich, hat die Geschäftsführung die entsendungsberechtigten Institutionen unter Setzung einer angemessenen Frist hiezu aufzufordern. Machen diese von ihrem Recht keinen Gebrauch, gilt die Fondskommission bis zur nachträglichen Entsendung der fehlenden Mitglieder unbeschadet der Bestimmung des § 13 Abs. 3 auch ohne diese als beschlussfähig.
 (3) Die Funktion als Mitglied der Fondskommission erlischt insbesondere
 - 1. durch Widerruf seitens der entsendungsberechtigten Institution,
@@ -132,12 +133,12 @@ Zusammensetzung der Fondskommission
 (4) Für jedes Mitglied ist von der zur Entsendung des Mitgliedes berufenen Institution ein Ersatzmitglied namhaft zu machen. Das Ersatzmitglied ist berechtigt, bei nicht dauerhafter Verhinderung des Mitgliedes die Vertretung in der Fondskommission wahrzunehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40059180","since":"2005-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40094011","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
-Geschäftsordnung der Fondskommission
+**Geschäftsordnung der Fondskommission**
 § 13. (1) Den Vorsitz führt das von der/dem Bundesministerin/Bundesminister für Gesundheit und Frauen bestimmte Mitglied; bei dessen Verhinderung die/der vom Fachverband bestimmte Stellvertreterin/Stellvertreter.
 (2) Die Einberufung der Fondskommission erfolgt durch die/den Vorsitzende/Vorsitzenden der Fondskommission. In jedem Jahr haben mindestens zwei Sitzungen stattzufinden. Die Fondskommission ist darüber hinaus auch einzuberufen, wenn dies mindestens drei Mitglieder schriftlich verlangen.
-(3) Die Fondskommission ist beschlussfähig, wenn alle Mitglieder ordnungsgemäß eingeladen wurden und mehr als die Hälfte ihrer Mitglieder, darunter mindestens ein vom Hauptverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist. Beschlüsse werden mit der Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit gibt die Stimme der/des Vorsitzenden den Ausschlag. Beschlüsse in Angelegenheiten gemäß § 14 Abs. 1 Z 2 bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen.
+(3) Die Fondskommission ist beschlussfähig, wenn alle Mitglieder ordnungsgemäß eingeladen wurden und mehr als die Hälfte ihrer Mitglieder, darunter mindestens ein vom Hauptverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist. Beschlüsse werden mit der Mehrheit der abgegebenen Stimmen gefasst, wobei der/dem Vertreterin/Vertreter der Länder (§ 12 Abs. 1 Z 4) kein Stimmrecht zukommt. Bei Stimmengleichheit gibt die Stimme der/des Vorsitzenden den Ausschlag. Beschlüsse in Angelegenheiten gemäß § 14 Abs. 1 Z 2 bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen.
 (4) Die Fondskommission hat sich eine Geschäftsordnung zu geben. Die Geschäftsordnung hat insbesondere vorzusehen, dass
 - 1. die Einberufung der Mitglieder zu einer Sitzung unter Anschluss der Tagesordnung und der erforderlichen Unterlagen nachweislich spätestens drei Wochen vor der Sitzung zu erfolgen hat;
 - 2. Anträge, deren zusätzliche Aufnahme in die Tagesordnung gewünscht wird, von jedem Mitglied der Fondskommission unter Anschluss geeigneter schriftlicher Unterlagen bis spätestens zehn Tage vor der Sitzung gestellt werden können, wobei die Wahrung der Frist nach dem Datum des Poststempels zu entscheiden ist.
@@ -262,141 +263,51 @@ Geschäftsordnung der Fondskommission
 (3) Die §§ 12 Abs. 1 und 13 Abs. 3 sowie die Anlage 1 i.d.F. des BGBl. I Nr. 101/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40059192","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40094013","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
-Anlage 1
-____________________________________________________________________
-KA-Nr. PRIKRAF-Krankenanstalten Adresse PLZ Ort
-____________________________________________________________________
-K212 Privatklinik Maria Hilf Radetzkystr. 35 9020 Klagenfurt
-Klagenfurt
-____________________________________________________________________
-K221 Privatklinik Althofen Moorweg 30 9330 Althofen
-____________________________________________________________________
-K223 Privatklinik Villach Dr. Walter- 9504 Warmbad
-Hochsteiner- Villach
-Straße
-____________________________________________________________________
-K224 SKA Althofen Moorweg 30 9330 Althofen
-____________________________________________________________________
-K225 SKA Schrothkur Johann-Schroth- 9821 Obervellach
-Obervellach Weg 137
-____________________________________________________________________
-K365 SKA für Herz- und Am 3920 Groß Gerungs
-Kreislauferkrankungen Kreuzberg 310
-Groß Gerungs
-____________________________________________________________________
-K370 SKA Moorheilbad Harbach 3970 Moorbad
-Harbach
-____________________________________________________________________
-K421 Diakonissen-Krankenhaus Weißenwolff- 4020 Linz
-Linz str. 15
-____________________________________________________________________
-K443 Sanatorium St. Georgen Kogl 4 4880 St. Georgen
-im Attergau
-____________________________________________________________________
-K445 Privatklinik Wels Salzburger 4600 Wels
-St. Stephan Str. 65
-____________________________________________________________________
-K518 Krankenanstalt Obertauern 115 5562 Obertauern
-Obertauern Dr. Aufmesser
-____________________________________________________________________
-K519 Sanatorium Oberthurnhof St. Jakob am 5412 Puch bei
-Hallein Thurn 4 Hallein
-____________________________________________________________________
-K521 Krankenanstalt Radstadt Judenbühel 5550 Radstadt
-Dr. Aufmesser Nr. 3
-____________________________________________________________________
-K526 Diakonissen-Krankenhaus Guggenbichler- 5026 Salzburg
-Salzburg str. 20
-____________________________________________________________________
-K530 Privatklinik Wehrle Haydnstr. 18 5020 Salzburg
-Salzburg
-____________________________________________________________________
-K544 Privatklinik Ritzensee Schmalenberg- 5760 Saalfelden
-ham 4
-____________________________________________________________________
-K546 EMCO Privatklinik Martin-Hell- 5422 Bad
-Str. 7-9 Dürrnberg
-____________________________________________________________________
-K547 Klinik St. Barbara Karl-Röhammer- 5400 Vigaun
-Vigaun weg 91
-____________________________________________________________________
-K549 Sanatorium Pierer Sinnhubstr. 2 5020 Salzburg
-____________________________________________________________________
-K550 Krankenanstalt Schattauerg. 5541 Altenmarkt
-Altenmarkt GmbH Co KG 351
-____________________________________________________________________
-K623 Sanatorium Dr. Hoff Hugo-Wolf-G. 8010 Graz
-2-4
-____________________________________________________________________
-K624 Privatklinik der Kreuzg. 35 8010 Graz
-Kreuzschwestern
-Maria Hilf
-____________________________________________________________________
-K625 Sanatorium St. Leonhard Schanzelg. 42 8010 Graz
-____________________________________________________________________
-K659 Sanatorium Hansa Körblerg. 42 8010 Graz
-____________________________________________________________________
-K661 Sanatorium Feldbach Jahnweg 4 8330 Feldbach
-____________________________________________________________________
-K667 Privatklinik Gritzenweg 16 8052 Graz-
-Kastanienhof Wetzelsdorf
-____________________________________________________________________
-K668 Sanatorium Lassnitzhöhe Miglitz- 8801 Laßnitzhöhe
-promenade 18
-____________________________________________________________________
-K670 Theresienhof Krankenhaus Hauptplatz 3-5 8130 Frohnleiten
-für Orthopädie und
-orthopädische
-Rehabilitation
-____________________________________________________________________
-K674 Privatklinik Graz Berthold- 8047 Graz
-Ragnitz Linder-Weg 15
-____________________________________________________________________
-K708 Sanatorium Kettenbrücke Sennstr. 1 6020 Innsbruck
-der Barmherzigen
-Schwestern
-____________________________________________________________________
-K709 Sanatorium der Lärchenstraße 5063 Rum
-Kreuzschwestern 41
-Gers.m.b.H.
-____________________________________________________________________
-K727 Privatklinik Leopoldstr. 1 6020 Innsbruck
-Triumphpforte Innsbruck
-____________________________________________________________________
-K801 Haus St. Josef in Au Jaghausen 6 5883 Au
-____________________________________________________________________
-K804 Sanatorium Mehrerau, Mehrerauerstr. 6900 Bregenz
-Bregenz 72
-____________________________________________________________________
-K812 Sanatorium Nr. 20a 6793 Gaschurn/
-Dr. Felbermayer, Montafon
-Gaschurn
-____________________________________________________________________
-K838 Sanatorium Oberstubenbach 6764 Lech
-Dr. Rhomberg, Lech 349
-____________________________________________________________________
-K853 Sanatorium Dr. Schenk, Montafonerstr. 6780 Schruns
-Schruns 29
-____________________________________________________________________
-K905 Confraternität - Skodagasse 32 1080 Wien
-Privatklinik Josefstadt
-____________________________________________________________________
-K911 Goldenes Kreuz Lazarettgg. 1090 Wien
-Privatklinik 16-18
-____________________________________________________________________
-K913 Sanatorium Hera Löblichgasse 14 1090 Wien
-____________________________________________________________________
-K949 Rudolfinerhaus Billrothstr. 78 1190 Wien
-____________________________________________________________________
-K951 Sanatorium Liebhartstal Kollburgg. 6-10 1160 Wien
-____________________________________________________________________
-K954 Wiener Privatklinik Pelikangasse 15 1090 Wien
-____________________________________________________________________
-K961 Privatklinik Grinzing Ettingshauseng. 1190 Wien
-10
-____________________________________________________________________
-K963 Privatklinik Döbling Heiligenstädter 1190 Wien
-Str. 63
-____________________________________________________________________
+**Anlage 1**
+| KA-Nr. | PRIKRAF-Krankenanstalten | Adresse | PLZ | Ort |
+| K212 | Privatklinik Maria Hilf Klagenfurt | Radetzkystr. 35 | 9020 | Klagenfurt |
+| K221 | Privatklinik Althofen | Moorweg 30 | 9330 | Althofen |
+| K223 | Privatklinik Villach | Dr. Walter-Hochsteiner-Straße | 9504 | Warmbad Villach |
+| K224 | SKA Althofen | Moorweg 30 | 9330 | Althofen |
+| K225 | SKA Schrothkur Obervellach | Johann-Schroth-Weg 137 | 9821 | Obervellach |
+| K365 | SKA für Herz- und Kreislauferkrankungen Groß Gerungs | Am Kreuzberg 310 | 3920 | Groß Gerungs |
+| K370 | SKA Moorheilbad Harbach | 3970 | Moorbad Harbach |
+| K421 | Diakonissen-Krankenhaus Linz | Weißenwolffstr. 15 | 4020 | Linz |
+| K443 | Sanatorium St. Georgen | Kogl 4 | 4880 | St. Georgen im Attergau |
+| K445 | Privatklinik Wels St. Stephan | Salzburger Str. 65 | 4600 | Wels |
+| K518 | Krankenanstalt Obertauern Dr. Aufmesser | Obertauern 115 | 5562 | Obertauern |
+| K519 | Sanatorium Oberthurnhof Hallein | St. Jakob am Thurn 4 | 5412 | Puch bei Hallein |
+| K521 | Krankenanstalt Radstadt Dr. Aufmesser | Judenbühel Nr. 3 | 5550 | Radstadt |
+| K526 | Diakonissen-Krankenhaus Salzburg | Guggenbichlerstr. 20 | 5026 | Salzburg |
+| K530 | Privatklinik Wehrle Salzburg | Haydnstr. 18 | 5020 | Salzburg |
+| K544 | Privatklinik Ritzensee | Schmalenbergham 4 | 5760 | Saalfelden |
+| K546 | EMCO Privatklinik | Martin-Hell-Str. 7-9 | 5422 | Bad Dürrnberg |
+| K547 | Klinik St. Barbara Vigaun | Karl-Röhammerweg 91 | 5400 | Vigaun |
+| K549 | Sanatorium Pierer | Sinnhubstr. 2 | 5020 | Salzburg |
+| K550 | Krankenanstalt Altenmarkt GmbH Co KG | Schwimmbadgasse 600 | 5541 | Altenmarkt |
+| K623 | Privatklinik Leech | Hugo-Wolf-G. 2-4 | 8010 | Graz |
+| K624 | Privatklinik der Kreuzschwestern Maria Hilf | Kreuzg. 35 | 8010 | Graz |
+| K625 | Sanatorium St. Leonhard | Schanzelg. 42 | 8010 | Graz |
+| K659 | Sanatorium Hansa | Körblerg. 42 | 8010 | Graz |
+| K661 | Sanatorium Feldbach | Jahnweg 4 | 8330 | Feldbach |
+| K667 | Privatklinik Kastanienhof | Gritzenweg 16 | 8052 | Graz-Wetzelsdorf |
+| K668 | Sanatorium Lassnitzhöhe | Miglitzpromenade 18 | 8801 | Laßnitzhöhe |
+| K670 | Theresienhof Krankenhaus für Orthopädie und orthopädische Rehabilitation | Hauptplatz 3-5 | 8130 | Frohnleiten |
+| K674 | Privatklinik Graz Ragnitz | Berthold-Linder-Weg 15 | 8047 | Graz |
+| K708 | Sanatorium Kettenbrücke der Barmherzigen Schwestern | Sennstr. 1 | 6020 | Innsbruck |
+| K709 | Sanatorium der Kreuzschwestern Ges.m.b.H. | Lärchenstraße 41 | 6063 | Rum |
+| K732 | Kursana Sanatorium Wörgl | Fritz-Atzl-Straße 8 | 6300 | Wörgl |
+| K801 | Haus St. Josef in Au | Jaghausen 6 | 6883 | Au |
+| K804 | Sanatorium Mehrerau, Bregenz | Mehrerauerstr. 72 | 6900 | Bregenz |
+| K812 | Sanatorium Dr. Felbermayer, Gaschurn | Nr. 20a | 6793 | Gaschurn/Montafon |
+| K838 | Sanatorium Dr. Rhomberg, Lech | Oberstubenbach 349 | 6764 | Lech |
+| K853 | Sanatorium Dr. Schenk, Schruns | Montafonerstr. 29 | 6780 | Schruns |
+| K905 | Confraternität – Privatklinik Josefstadt | Skodagasse 32 | 1080 | Wien |
+| K911 | Goldenes Kreuz Privatklinik | Lazarettgg. 16-18 | 1090 | Wien |
+| K913 | Sanatorium Hera | Löblichgasse 14 | 1090 | Wien |
+| K949 | Rudolfinerhaus | Billrothstr. 78 | 1190 | Wien |
+| K951 | Sanatorium Liebhartstal | Kollburgg. 6-10 | 1160 | Wien |
+| K954 | Wiener Privatklinik | Pelikangasse 15 | 1090 | Wien |
+| K963 | Privatklinik Döbling | Heiligenstädter Str. 63 | 1190 | Wien |
