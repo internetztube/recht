@@ -78,10 +78,11 @@ language_status: "official"
 (7) Juristische Personen, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften sowie die in Abs. 3 genannten natürlichen Personen haften für die über die zur Vertretung nach außen Berufenen oder über einen verantwortlichen Beauftragten verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12063092","since":"1991-02-01"} -->
+<!-- {"label":"§ 10","id":"NOR40095487","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
 
 **Strafen**
-§ 10. Strafart und Strafsatz richten sich nach den Verwaltungsvorschriften, soweit in diesem Bundesgesetz nicht anderes bestimmt ist.
+§ 10. (1) Strafart und Strafsatz richten sich nach den Verwaltungsvorschriften, soweit in diesem Bundesgesetz nicht anderes bestimmt ist.
+(2) Soweit für Verwaltungsübertretungen, insbesondere auch für die Übertretung ortspolizeilicher Vorschriften, keine besondere Strafe festgesetzt ist, werden sie mit Geldstrafe bis zu 218 Euro oder mit Freiheitsstrafe bis zu zwei Wochen bestraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12063093","since":"1991-02-01"} -->
