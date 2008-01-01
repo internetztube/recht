@@ -368,12 +368,6 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 **Völkerrechtliche Verträge**
 § 42. Völkerrechtliche Abkommen, die sich mit den Folgen der Zeit des Nationalsozialismus oder des Zweiten Weltkrieges befassen, insbesondere der Staatsvertrag betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, sowie der Notenwechsel von 1959 zwischen den Vereinigten Staaten von Amerika und Österreich betreffend die Regelung gewisser Ansprüche nach Art. 26 des österreichischen Staatsvertrages, werden durch dieses Bundesgesetz nicht berührt. Ein Rechtsanspruch auf Leistungen nach diesem Bundesgesetz besteht daher nicht.
 
-## § 43
-<!-- {"label":"§ 43","id":"NOR40016529","since":"2001-05-28"} -->
-
-**In-Kraft-Treten**
-§ 43. (Verfassungsbestimmung) Dieses Bundesgesetz tritt in Kraft, sobald sichergestellt ist, dass die in § 2 erwähnten Mittel in vollem Umfang zur Verfügung stehen werden. Die Bundesregierung gibt den Tag des In-Kraft-Tretens dieses Bundesgesetzes im Bundesgesetzblatt I bekannt.
-
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40016530","since":"2001-05-28"} -->
 
