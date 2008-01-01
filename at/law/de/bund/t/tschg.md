@@ -474,20 +474,20 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (3) Der bisherige Halter hat der Behörde die durch die vorläufige Verwahrung verbundenen Kosten sowie die Kosten der Tötung zu ersetzen. Einen erzielten Erlös hat die Behörde dem bisherigen Eigentümer unter Abzug der für das Tier aufgewendeten Kosten auszufolgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40089290","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
+<!-- {"label":"§ 41","id":"NOR40096421","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Tierschutzombudsmann**
 § 41. (1) Jedes Land hat gegenüber dem Bundesminister für Gesundheit, Familie und Jugend einen Tierschutzombudsmann zu bestellen.
 (2) Zum Tierschutzombudsmann können nur Personen bestellt werden, die über ein abgeschlossenes Studium der Veterinärmedizin, Zoologie oder Agrarwissenschaften oder eine vergleichbare Ausbildung und über eine Zusatzausbildung im Bereich des Tierschutzes verfügen. Die Funktionsperiode des Tierschutzombudsmannes beträgt fünf Jahre; eine Wiederbestellung ist zulässig.
 (3) Der Tierschutzombudsmann hat die Aufgabe, die Interessen des Tierschutzes zu vertreten.
 (4) Der Tierschutzombudsmann hat in Verwaltungsverfahren einschließlich Verwaltungsstrafverfahren nach diesem Bundesgesetz Parteistellung. Er ist berechtigt, in alle Verfahrensakten Einsicht zu nehmen sowie alle einschlägigen Auskünfte zu verlangen. Die Behörden haben den Tierschutzombudsmann bei der Ausübung seines Amtes zu unterstützen.
-(5) (Verfassungsbestimmung) In Ausübung seines Amtes unterliegt der Tierschutzombudsmann keinen Weisungen.
+(5) In Ausübung seines Amtes unterliegt der Tierschutzombudsmann keinen Weisungen.
 (6) Der Tierschutzombudsmann hat der Landesregierung über seine Tätigkeit zu berichten.
 (7) Der Tierschutzombudsmann darf während seiner Funktionsperiode keine Tätigkeiten ausüben, die mit seinen Obliegenheiten unvereinbar oder geeignet sind, den Anschein der Befangenheit hervorzurufen.
 (8) Die Funktionsperiode des Tierschutzombudsmannes endet durch Ablauf der Bestellungsdauer, durch Verzicht oder durch begründete Abberufung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40089291","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
+<!-- {"label":"§ 42","id":"NOR40089292","since":"2008-01-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Tierschutzrat, Tierschutzbericht**
 § 42. (1) Beim Bundesministerium für Gesundheit, Familie und Jugend wird ein Tierschutzrat (im Folgenden: Rat) eingerichtet.
@@ -584,7 +584,7 @@ S. 1,
 § 47. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40089294","since":"2007-08-01","amended_by":"BGBl. I Nr. 54/2007"} -->
+<!-- {"label":"§ 48","id":"NOR40089295","since":"2008-01-01","amended_by":"BGBl. I Nr. 54/2007"} -->
 
 **Vollziehungsklausel**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind

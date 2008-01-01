@@ -1262,9 +1262,9 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 **3. Abschnitt**
 **Rechtsschutzbeauftragter**
 **Rechtsschutzbeauftragter**
-§ 91a. (Verfassungsbestimmung) (1) Zur Wahrnehmung des besonderen Rechtsschutzes im Ermittlungsdienst der Sicherheitsbehörden ist beim Bundesminister für Inneres ein Rechtsschutzbeauftragter mit zwei Stellvertretern eingerichtet, die bei der Besorgung der ihnen nach dem Sicherheitspolizeigesetz zukommenden Aufgaben unabhängig und weisungsfrei sind und der Amtsverschwiegenheit unterliegen.
+§ 91a. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im Ermittlungsdienst der Sicherheitsbehörden ist beim Bundesminister für Inneres ein Rechtsschutzbeauftragter mit zwei Stellvertretern eingerichtet, die bei der Besorgung der ihnen nach dem Sicherheitspolizeigesetz zukommenden Aufgaben unabhängig und weisungsfrei sind und der Amtsverschwiegenheit unterliegen.
 (2) Der Rechtsschutzbeauftragte und seine Stellvertreter haben gleiche Rechte und Pflichten. Sie werden vom Bundespräsidenten auf Vorschlag der Bundesregierung nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes auf die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
-(3) Eine Einschränkung seiner Befugnisse nach § 91c sowie seiner Rechte und Pflichten nach § 91d kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
+(3) (Verfassungsbestimmung) Eine Einschränkung seiner Befugnisse nach § 91c sowie seiner Rechte und Pflichten nach § 91d kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## § 91b
 <!-- {"label":"§ 91b","id":"NOR40071718","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
@@ -1341,7 +1341,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (6) Mit 1. Oktober 1997 treten die §§ 14a, 35 Abs. 1 Z 6, 56 Abs. 1 Z 6 sowie Abs. 3, 57 Abs. 1 Z 10 bis 12, 58 Abs. 2, 71 Abs. 3 bis 5 und 76 Abs. 3 in der Fassung BGBl. I Nr. 104/1997 in Kraft sowie die §§ 56 Abs. 1 Z 6 und 7 sowie Abs. 3 und 5, 67 und 71 Abs. 3 außer Kraft.
 (7) Die §§ 6 Abs. 3, 22 Abs. 1 Z 5, 54a, 62 Abs. 1 und 92 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/1997 treten mit 1. Jänner 1998 in Kraft.
 (8) Die neue Absatzbezeichnung des bisherigen § 88 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft. § 88 Abs. 5 tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
-(9) (Verfassungsbestimmung) § 15a tritt mit 1. September 1999 in Kraft.
+(Anm.: Abs. 9 durch Art. 2 § 2 Abs. 2 Z 35, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (10) Die §§ 9 Abs. 3 und 4, 10a, 14 Abs. 3 und 4, 15b und 15c, 55 bis 55c, 64 Abs. 2, 65 Abs. 1, 5 und 6, 67, 70 Abs. 3, 78 sowie 96 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 treten mit 1. September 1999 in Kraft.
 (11) Die §§ 25 Abs. 3, 35 Abs. 1 Z 6 und 7, 35a, 38 Abs. 4, 38a, 39, 47 Abs. 3, 53 Abs. 1 und 3a, 56 Abs. 1 Z 6 und 7, 84 Abs. 1 Z 2, 86, 89 Abs. 3, 90 Abs. 1, 93, 93a sowie 98 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 treten mit 1. Jänner 2000 in Kraft.
 (12) Die §§ 16 Abs. 1 Z 2 und Abs. 2 Z 1, 17, 21 Abs. 3, 28, 28a, 29 Abs. 1, 35a Abs.1 und Abs. 5, 53 Abs. 1 Z 2a, 54 Abs. 2 bis 4a, 62 Abs. 2 Z 2, 62a sowie 62b in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2000 treten mit 1. Oktober 2000 in Kraft.

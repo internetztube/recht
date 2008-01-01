@@ -1833,13 +1833,13 @@ Strafbestimmungen
 § 148. Nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, sowie des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 erteilte Bewilligungen gelten als Bewilligungen im Sinne dieses Teiles.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40069584","since":"2005-11-01","amended_by":"BGBl. I Nr. 123/2005"} -->
+<!-- {"label":"§ 149","id":"NOR40094186","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
 **Inkrafttreten**
 § 149. (1) Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
-(2) (Verfassungsbestimmung) § 5 Abs. 9 tritt mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 61, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) Abweichend von Abs. 1 treten der 6. und der 7. Teil mit 1. Juli 1997 in Kraft.
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Kraft gesetzt werden.
 (5) § 42 Abs. 1 und Abs. 3, § 72 Abs. 1, § 88 Abs. 1, § 97 Abs. 1, § 114 Abs. 1, § 138 Abs. 1 und § 147 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.

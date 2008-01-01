@@ -807,7 +807,7 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40067176","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 94","id":"NOR40093924","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -819,10 +819,10 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 - 1. § 5b Abs. 2 und § 5c Abs. 1 mit 1. Mai 1996,
 - 2. § 5h mit 1. Juni 1996.
 (6) Auf Mitglieder des Verfassungsgerichtshofes, deren Amtsenthebung vor dem 16. Februar 1996 eingeleitet wurde, ist § 5b Abs. 2 in der bis zum Ablauf des 30. April 1996 geltenden Fassung anzuwenden.
-(7) (Verfassungsbestimmung) § 5i in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. August 1996 in Kraft.
+(Anm.: Abs. 7 durch Art. 2 § 2 Abs. 2 Z 1, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (8) § 5e Abs. 2 und § 5h Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/1997 treten mit 1. Jänner 1997 in Kraft.
 (9) § 4 Abs. 1, 3, 5 und 6, § 5b Abs. 2, § 5c Abs. 1, § 5d, § 5e und § 5h in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 und die Aufhebung des § 5 durch das Bundesgesetz BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft. Soweit Personen mit 1. August 1997 die zeitlichen Voraussetzungen für eine Geldentschädigung nach § 5 erfüllen, ist § 5 weiter anzuwenden.
-(10) (Verfassungsbestimmung) § 5i in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 tritt mit 1. August 1997 in Kraft.
+(Anm.: Abs. 10 durch Art. 2 § 2 Abs. 2 Z 1, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (11) § 17a und § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. August 1997 in Kraft.
 (12) § 5b Abs. 2 und § 5f in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 und die Aufhebung des § 5d durch das Bundesgesetz BGBl. I Nr. 86/2001 treten mit 1. Oktober 2000 in Kraft.
 (13) Es treten in Kraft:

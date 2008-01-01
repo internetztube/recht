@@ -455,11 +455,11 @@ für Zwecke der Denkmalpflege (einschließlich der fachlichen Weiterbildung und 
 § 41. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und kulturelle Angelegenheiten, in Fällen, die Archivalien betreffen, der Bundeskanzler betraut. In Fällen des § 2 Abs. 3, des § 2a Abs. 7 und des § 3 Abs. 3, soweit sie Angelegenheiten des Grundbuchs betreffen, sowie in den Fällen des § 10 Abs. 2 letzter Satz sowie des § 37 Abs. 1 ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Justiz betraut. In den Fällen der §§ 28 Abs. 7, 33 Abs. 3, 34 Abs. 3, 35, 36 Abs. 2, 38 sowie 39 Abs. 1 ist mit der Vollziehung der Bundesminister für Finanzen betraut. In den Fällen des § 32 Abs. 3 ist, soweit sie die Erlassung von Richtlinien betreffen, mit der Vollziehung der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen betraut. In den Fällen des § 34 Abs. 3, soweit die Rückforderung im Zivilrechtsweg geltend gemacht wird, ist mit der Vollziehung der Bundesminister für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161668","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40094209","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Artikel II**
 **(Anm.: aus BGBl. I Nr. 170/1999, zu den §§ 5, 11 und 37, BGBl. Nr. 533/1923)**
-(1) (Verfassungsbestimmung) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
+(Anm. : Abs. 1 durch Art. 2 § 2 Abs. 2 Z 73, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
 - 1. Das Ausfuhrverbotsgesetz für Kulturgut – AusfVKG idF BGBl. Nr. 391/1986.
 - 2. Die Verordnung des Bundeskanzleramtes und des Bundesministeriums für Unterricht vom 25. Juni 1924, zur Durchführung des Bundesgesetzes vom 25. September 1923, BGBl. Nr. 533 (Denkmalschutzgesetz), BGBl. Nr. 299/1924.
