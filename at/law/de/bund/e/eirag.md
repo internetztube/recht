@@ -304,7 +304,8 @@ language_status: "official"
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40094953","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**5. Hauptstück**
+**4. Teil**
+**Zusammenarbeit, Verkehr mit zuständigen Stellen, Bezeichnungen**
 **Zusammenarbeit mit den zuständigen Stellen in anderen Staaten**
 § 37. Die Rechtsanwaltskammern haben Amtshilfe zu leisten, wenn die zuständige Stelle des Herkunftsstaats hierum unter Berufung auf die Richtlinie 98/5/EG, auf die Richtlinie 77/249/EWG, auf die Richtlinie 2005/36/EG, auf die Richtlinie 2005/60/EG oder auf die Richtlinie 2006/123/EG ersucht.
 
