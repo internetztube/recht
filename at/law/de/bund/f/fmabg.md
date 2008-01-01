@@ -21,9 +21,9 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40089472","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40094690","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
 
-§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz - BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz - SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Investmentfondsgesetz, BGBl. Nr. 532/1993 Art. II, im Depotgesetz, BGBl. Nr. 424/1969, im Beteiligungsfondsgesetz, BGBl. Nr. 111/1982, im E-Geldgesetz, BGBl. I Nr. 45/2002, im Betrieblichen Mitarbeitervorsorgegesetz, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, und im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, geregelt und der FMA zugewiesen sind.
+§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz - BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz - SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Investmentfondsgesetz, BGBl. Nr. 532/1993 Art. II, im Depotgesetz, BGBl. Nr. 424/1969, im Beteiligungsfondsgesetz, BGBl. Nr. 111/1982, im E-Geldgesetz, BGBl. I Nr. 45/2002, im Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, und im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz - VAG, BGBl. Nr. 569/1978, im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, im Bundesgesetz vom 2. Juni 1977 über den erweiterten Schutz der Verkehrsopfer, BGBl. Nr. 322/1977,im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998 und im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, im Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Kapitalmarktgesetz, BGBl. Nr. 625/1991, geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Pensionskassengesetz - PKG, BGBl. Nr. 281/1990, und im Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, geregelt und der FMA zugewiesen sind.
@@ -47,11 +47,11 @@ language_status: "official"
 - 2. der Aufsichtsrat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40089473","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40094691","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
 
 **Vorstand**
 § 5. (1) Der Vorstand der FMA besteht aus zwei Mitgliedern.
-(2) Die Mitglieder des Vorstandes werden auf Vorschlag der Bundesregierung vom Bundespräsidenten bestellt; die Wiederbestellung ist zulässig. Die Funktionsperiode beträgt bei der erstmaligen Bestellung einer Person zum Mitglied des Vorstandes drei Jahre, bei einer Wiederbestellung jedoch fünf Jahre.
+(2) Die Mitglieder des Vorstandes werden auf Vorschlag der Bundesregierung vom Bundespräsidenten bestellt; die Wiederbestellung ist zulässig. Die Funktionsperiode beträgt fünf Jahre.
 (3) Vor der Bestellung von Mitgliedern des Vorstandes hat der Bundesminister für Finanzen eine Ausschreibung zu veranlassen; das Stellenbesetzungsgesetz 1998, BGBl. I Nr. 26/1998, ist anzuwenden. Auf Grund der Ergebnisse des Ausschreibungsverfahrens haben für den Vorschlag der Bundesregierung gemäß Abs. 2 aus dem Kreis der Bewerber namhaft zu machen:
 - 1. Bei der Bestellung des ersten Vorstandes der FMA der Bundesminister für Finanzen und die Oesterreichische Nationalbank je eine Person,
 - 2. bei jeder weiteren Bestellung von Mitgliedern des Vorstandes jene Institution, die das Mitglied des Vorstandes namhaft gemacht hat, dessen Funktionsbeendigung (§ 7 Abs. 1) die Bestellung eines neuen Vorstandsmitglieds erfordert, eine Person.
@@ -194,10 +194,10 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates und den kostenpflichtigen Institutionen im Wege von deren gesetzlicher Interessensvertretung aussagekräftige Informationen über die wesentlichen Positionen des Finanzplans und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist. Die kostenpflichtigen Institutionen sind berechtigt, zu den übermittelten Informationen im Wege ihrer gesetzlichen Interessensvertretung sowie durch innerhalb dieser Interessensvertretung bestehende Fachorganisationen Stellung zu nehmen. Der Vorstand ist verpflichtet, solche Stellungnahmen dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40020504","since":"2002-04-01"} -->
+<!-- {"label":"§ 18","id":"NOR40094692","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
 
 **Jahresabschluss**
-§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Handelsgesetzbuches - HGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist.
+§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Handelsgesetzbuches - HGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank gemäß § 79 Abs. 4b BWG mitgeteilten direkten Kosten der Bankenaufsicht sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen, soweit sie vier Millionen Euro nicht übersteigen.
 (2) Der Jahresabschluss und die Kostenabrechnung gemäß § 19 Abs. 1 sind von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen. § 273 HGB ist anzuwenden.
 (3) Der geprüfte Jahresabschluss samt Kostenabrechnung ist vom Vorstand dem Aufsichtsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Aufsichtsrates über die Genehmigung des Jahresabschlusses samt Kostenabrechnung hat so rechtzeitig zu erfolgen, dass der Vorstand den Jahresabschluss samt Kostenabrechnung dem Bundesminister für Finanzen innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln und gemäß Abs. 6 veröffentlichen kann.
 (4) Der Aufsichtsrat hat die Mitglieder des Vorstandes zu entlasten, wenn der Jahresabschluss und die Kostenabrechnung genehmigt wurde, die Geschäftsführung im abgelaufenen Geschäftsjahr jeweils ordnungsgemäß erfolgt ist und der Entlastung keine im abgelaufenen Geschäftsjahr gesetzte Pflichtverletzung entgegensteht, die einen Abberufungsgrund gemäß § 7 Abs. 3 Z 3 oder 5 darstellt.
@@ -205,7 +205,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40089475","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40094693","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -213,11 +213,12 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 - 2. Rechnungskreis 2 für die Kosten der Versicherungsaufsicht;
 - 3. Rechnungskreis 3 für die Kosten der Wertpapieraufsicht;
 - 4. Rechnungskreis 4 für die Kosten der Pensionskassenaufsicht.
-Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Kostenabrechnung zu erstellen.
+Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Kostenabrechnung zu erstellen. Die von der Oesterreichischen Nationalbank gemäß § 79 Abs. 4b BWG mitgeteilten direkten Kosten der Bankenaufsicht sind dem Rechnungskreis 1 zuzuordnen, soweit sie vier Millionen Euro nicht übersteigen.
 (2) Die FMA hat auf Grund der für die Rechnungskreise 1 bis 4 ermittelten direkt zurechenbaren Kosten die Verhältniszahlen der Kosten je Rechnungskreis zueinander zu ermitteln. Unter Anwendung dieser Verhältniszahlen sind die nicht gemäß Abs. 1 direkt einem Rechnungskreis zuordenbaren Kosten auf die einzelnen Rechnungskreise aufzuteilen. Zu den nicht direkt zuordenbaren Kosten zählt auch die gemäß § 20 erlaubte Rücklagendotierung.
 (3) Die Summe der gemäß Abs. 1 direkt und Abs. 2 verhältnismäßig einem Rechnungskreis zugeordneten Kosten bilden die Gesamtkosten des Rechnungskreises. Die Summe der Gesamtkosten der Rechnungskreise 1 bis 4 bilden die Gesamtkosten der FMA.
 (4) Der Bund leistet pro Geschäftsjahr der FMA einen Beitrag von 3,5 Millionen Euro. Dieser Beitrag sowie Erträge, die nicht auf Grund des Ersatzes von Aufsichtskosten oder diesbezüglichen Vorauszahlungen oder gemäß Abs. 10 der FMA zufließen, sind von den Gesamtkosten der FMA abzuziehen. Der verbleibende Differenzbetrag ist in Anwendung der Verhältniszahlen gemäß Abs. 2 auf die Rechnungskreise 1 bis 4 aufzuteilen. Die sich hieraus je Rechnungskreis ergebenden Beträge stellen nach Abzug der auf Grund von Abs. 10 erhaltenen Bewilligungsgebühren jene Kosten dar, die von den der Aufsicht der FMA unterliegenden natürlichen und juristischen Personen gemäß den Bestimmungen des BWG, des VAG, des WAG 2007 und des PKG nach Vorschreibung durch die FMA zu ersetzen sind.
-(5) Die FMA hat auf der Grundlage eines jeden Jahresabschlusses unverzüglich die auf die einzelnen Kostenpflichtigen gemäß Abs. 4 letzter Satz entfallenden Kosten für das vorangegangene Geschäftsjahr zu errechnen. Der errechnete Betrag ist mit den erhaltenen Vorauszahlungen für das vorangegangene Geschäftsjahr gegenzurechnen. Der Differenzbetrag hieraus ist zur Zahlung vorzuschreiben, sofern sich nicht ein Guthaben zugunsten des Kostenpflichtigen ergibt; Guthaben sind auszuzahlen. Für das nächstfolgende FMA-Geschäftsjahr sind den Kostenpflichtigen Vorauszahlungen in Höhe von 105 vH des gemäß dem ersten Satz jeweils errechneten Betrages vorzuschreiben. Auf Grund dieser Vorschreibungen haben die Kostenpflichtigen den vorgeschriebenen Betrag in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Jahres zu leisten.
+(5) Die FMA hat auf der Grundlage eines jeden Jahresabschlusses unverzüglich die auf die einzelnen Kostenpflichtigen gemäß Abs. 4 letzter Satz entfallenden Kosten für das vorangegangene Geschäftsjahr zu errechnen. Der errechnete Betrag ist mit den erhaltenen Vorauszahlungen für das vorangegangene Geschäftsjahr gegenzurechnen. Der Differenzbetrag hieraus ist zur Zahlung vorzuschreiben, sofern sich nicht ein Guthaben zugunsten des Kostenpflichtigen ergibt; Guthaben sind auszuzahlen. Für das nächstfolgende FMA-Geschäftsjahr sind den Kostenpflichtigen Vorauszahlungen in Höhe von 105 vH des gemäß dem ersten Satz jeweils errechneten Betrages vorzuschreiben; soferne die von der Oesterreichischen Nationalbank gemäß § 79 Abs. 4b BWG mitgeteilten und im Jahresabschluss der FMA gesondert ausgewiesenen direkten Kosten der Bankenaufsicht den Betrag von vier Millionen Euro erreicht haben, ist abweichend vom ersten Satzteil dieser Teilbetrag in der Vorauszahlung mit 100 vH vorzuschreiben. Auf Grund dieser Vorschreibungen haben die Kostenpflichtigen den vorgeschriebenen Betrag in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Jahres zu leisten.
+(5a) Die FMA hat der Oesterreichischen Nationalbank für die direkten Kosten der Vor-Ort-Prüfung und der Einzelbankanalyse Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 79 Abs. 4b BWG mitgeteilten direkten Kosten der Bankenaufsicht zu bemessen und betragen höchstens vier Millionen Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (6) Die FMA hat in den Kostenbescheiden gemäß Abs. 5 abzusprechen über:
 - 1. die Höhe der auf den einzelnen Kostenpflichtigen im jeweiligen Rechnungskreis entfallenden Kosten aus der Jahresabrechnung für das vorangegangene Geschäftsjahr;
 - 2. die für das vorangegangene Geschäftsjahr von ihm geleisteten Vorauszahlungen;
@@ -383,6 +384,17 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 
 § 26a. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 726 Euro der Betrag von 30 000 Euro.
 
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40094694","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+
+§ 26b.
+- 1. (zu § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007) § 5 Abs. 2 ist erstmals auf Bestellungen anwendbar, die nach dem 31. Dezember 2007 erfolgen.
+- 2. (zu § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007) Beamten gemäß § 15, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 108/2007 bei der FMA im Bereich Bankenaufsicht mit Aufgaben der Vor-Ort-Prüfung oder der Analyse betraut sind, kann eine Dienstfreistellung für die Ausübung einer Tätigkeit bei der Oesterreichischen Nationalbank gewährt werden. Auf diese Dienstfreistellung ist § 78c Beamten-Dienstrechtsgesetz 1979 – BDG 1979, BGBl. Nr. 333/1979, mit folgenden Maßgaben anzuwenden:
+  - a) es kann ausschließlich eine volle Dienstfreistellung gewährt werden;
+  - b) der Antrag auf Dienstfreistellung muss innerhalb von drei Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 108/2007 gestellt werden;
+  - c) die OeNB hat für die betreffenden Beamten die in § 78c Abs. 4 Beamten-Dienstrechtsgesetz 1979 genannten Leistungen an die FMA zu entrichten. § 15 Abs. 4 ist auf diese Beamten weiterhin anzuwenden.
+- 3. (zu § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007) Der Erstattungsbetrag ist der Oesterreichischen Nationalbank erstmals für das Geschäftsjahr 2008 auf Grund der im Jahr 2009 gemäß § 79 Abs. 4b BWG mitgeteilten direkten Kosten im Geschäftsjahr 2010 zu erstatten.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40020513","since":"2001-08-08"} -->
 
@@ -390,7 +402,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40094695","since":"2007-12-29","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40095335","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
