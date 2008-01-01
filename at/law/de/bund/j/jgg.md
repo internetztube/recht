@@ -131,7 +131,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 <!-- {"label":"§ 17","id":"NOR40093671","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 **Bedingte Entlassung aus einer Freiheitsstrafe**
-§ 17. Für die bedingte Entlassung aus einer wegen einer Jugendstraftat verhängten Freiheitsstrafe gilt § 46 Abs. 1 bis 4 StGB mit der Maßgabe, daß die mindestens zu verbüßende Strafzeit jeweils einen Monat beträgt und daß außer Betracht bleibt, ob es der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
+§ 17. Für die bedingte Entlassung aus einer wegen einer Jugendstraftat verhängten Freiheitsstrafe gilt § 46 Abs. 1 bis 5 StGB mit der Maßgabe, daß die mindestens zu verbüßende Strafzeit jeweils einen Monat beträgt und daß außer Betracht bleibt, ob es der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12034443","since":"1989-01-01"} -->
