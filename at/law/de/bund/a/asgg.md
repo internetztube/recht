@@ -36,7 +36,7 @@ language_status: "official"
 § 3. In erster Instanz sind die Landesgerichte, für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Arbeits- und Sozialgericht Wien zur Entscheidung in Arbeits- und Sozialrechtssachen zuständig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40064879","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40094084","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **2. Örtliche Zuständigkeiten**
 **1. Unterabschnitt – Arbeitsrechtssachen**
@@ -51,8 +51,8 @@ language_status: "official"
   - a) die juristische Person ihren Sitz hat,
   - b) die Ruhegenüsse oder sonstigen Leistungen auszuzahlen sind oder
   - c) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat;
-- 3. in den Fällen der Z 5 und 6 nur das Gericht, in dessen Sprengel
-  - a) die Bauarbeiter-Urlaubskasse beziehungsweise die Gehaltskasse ihren Sitz oder
+- 3. in den Fällen der Z 5 bis 7 nur das Gericht, in dessen Sprengel
+  - a) die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Gehaltskasse, die Betriebliche Vorsorgekasse (BV-Kasse) oder der gleichartige Leistungsträger ihren Sitz oder
   - b) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat;
 - 4. in den Fällen der Z 8 nur das Gericht, in dessen Sprengel
   - a) die Gebietskrankenkasse ihren Sitz oder
