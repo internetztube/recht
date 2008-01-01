@@ -24,7 +24,7 @@ language_status: "official"
 - 4. die Wiedereinstellungsbeihilfe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40044005","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40091848","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Abschnitt 2**
 **Karenzgeld**
@@ -53,7 +53,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (4) Als Nettoeinkommen im Sinne des Abs. 3 gilt das auf der Lohnbestätigung bzw. auf der Honorarnote ausgewiesene Einkommen abzüglich der abgeführten Steuern und Sozialversicherungsbeiträge.
 (5) Bei der Anwendung des Abs. 3 ist der tägliche Anrechnungsbetrag in der Weise zu ermitteln, daß das Nettoeinkommen um den der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrag zu vermindern und 50 vH des verbleibenden Betrages durch die Zahl der Tage im Kalendermonat zu teilen ist.
 (6) Für Ansprüche auf Grund von Geburten vom 1. Juli 2000 bis 31. Dezember 2001 gilt ab 1. Jänner 2002, dass abweichend von Abs. 2 bis 5 vom Anspruch auf Karenzgeld ausgeschlossen ist, wer ein Einkommen gemäß § 8 des Kinderbetreuungsgeldgesetzes (KBGG), BGBl. I Nr. 103/2001, erzielt, das den Grenzbetrag gemäß § 2 Abs. 1 Z 3 KBGG übersteigt.
-(7) Die §§ 2 Abs. 7, 5 Abs. 6 und 8 Abs. 2 KBGG sind mit der Maßgabe anzuwenden, dass an die Stelle des Kinderbetreuungsgeldes das Karenzgeld tritt.
+(7) Die § 2 Abs. 5, § 5 Abs. 6, § 8 Abs. 2 und § 8a KBGG sind mit der Maßgabe anzuwenden, dass an die Stelle des Kinderbetreuungsgeldes das Karenzgeld tritt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12115816","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
@@ -102,7 +102,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (7) Zeiten, die gemäß § 3 anwartschaftsbegründend wirken, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40044006","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40091849","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Anspruch des Vaters**
 § 5. (1) Anspruch auf Karenzgeld hat ein Mann, dessen Kind (Adoptivkind, Pflegekind), abgesehen von einer allfälligen Pflege in einer Krankenanstalt, mit ihm im gemeinsamen Haushalt lebt und von ihm selbst betreut wird, wenn er
@@ -111,7 +111,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 - 3. binnen zwölf Wochen nach dem Ende des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz als Mutter einen Anspruch auf Wochengeld erworben hätte oder
 - 4. während des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder binnen zwölf Wochen nach dem Ende des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz ein Kind an Kindes Statt angenommen oder in Pflege genommen hat.
 (2) In allen Fällen ist weiters Voraussetzung, daß die Mutter (§ 2 Abs. 1), wenn auch sie Anspruch auf Karenz(urlaubs)geld nach bundes- oder landesgesetzlichen Vorschriften oder auf Teilzeitbeihilfe nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach dem Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, hat, auf die vorrangige (alleinige) Inanspruchnahme zur Gänze oder für einen bestimmten Zeitraum verzichtet hat und daß keine Ausschließungsgründe gemäß § 2 Abs. 2 bis 6 vorliegen.
-(3) Die §§ 2 Abs. 7, 5 Abs. 6 und 8 Abs. 2 KBGG sind mit der Maßgabe anzuwenden, dass an die Stelle des Kinderbetreuungsgeldes das Karenzgeld tritt.
+(3) Die § 2 Abs. 5, § 5 Abs. 6, § 8 Abs. 2 und § 8a KBGG sind mit der Maßgabe anzuwenden, dass an die Stelle des Kinderbetreuungsgeldes das Karenzgeld tritt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12117733","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
@@ -224,13 +224,13 @@ ASVG;
 (3) Alleinstehende Elternteile, die die Voraussetzungen gemäß Abs. 2 nicht erfüllen, haben dann Anspruch auf Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe, wenn sie sich selbst zur Rückzahlung des Zuschusses verpflichten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40022399","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40091850","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
 **Ehegatten**
 § 17. (1) Verheiratete Mütter bzw. Väter erhalten einen Zuschuß, sofern ihr Ehegatte kein oder nur ein Einkommen bis 427 Euro im Monat (Freigrenze) erzielt. Die Freigrenze ist für jede weitere Person, für deren Unterhalt der Ehepartner auf Grund einer rechtlichen oder sittlichen Pflicht tatsächlich wesentlich beiträgt, um 215 Euro zu erhöhen.
 (2) Übersteigt das Einkommen des Ehegatten die Freigrenze, so ist der Unterschiedsbetrag auf den Zuschuß anzurechnen.
 (3) Die Abs. 1 und 2 sind auch im Falle des § 15 Abs. 1 Z 4 anzuwenden.
-(4) Für Ansprüche auf Grund von Geburten vom 1. Juli 2000 bis 31. Dezember 2001 gilt ab 1. Jänner 2002, dass an die Stelle des Einkommens gemäß § 40 das Einkommen gemäß § 8 KBGG und an die Stelle der Freigrenzen gemäß Abs. 1 die Freigrenzen gemäß § 12 Abs. 1 KBGG treten.
+(4) Für Ansprüche auf Grund von Geburten vom 1. Juli 2000 bis 31. Dezember 2001 gilt ab 1. Jänner 2002, dass an die Stelle des Einkommens gemäß § 40 das Einkommen gemäß § 8 KBGG und an die Stelle der Freigrenzen gemäß Abs. 1 die Freigrenzen gemäß § 12 KBGG treten.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12113741","since":"1997-07-01"} -->
