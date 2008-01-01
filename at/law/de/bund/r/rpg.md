@@ -41,28 +41,28 @@ language_status: "official"
 (2) Die Gerichtspraxis gilt auch dann als an einem Monatsersten angetreten, wenn sie am ersten Arbeitstag des Monats angetreten wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40019915","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40095558","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Angelobung
-§ 4. (1) Der Rechtspraktikant hat bei Antritt der Gerichtspraxis gegenüber dem Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen wurde, folgende Angelobung zu leisten: "Ich gelobe, dass ich die in der Republik Österreich geltende Rechtsordnung befolgen und alle mit der Gerichtspraxis verbundenen Pflichten treu und gewissenhaft erfüllen sowie insbesondere die Pflicht zur Verschwiegenheit wahren werde."
-(2) Die Angelobung ersetzt den Schriftführereid nach § 15 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, und nach § 23 der Strafprozeßordnung 1975, BGBl. Nr. 631.
+**Angelobung**
+§ 4. (1) Der Rechtspraktikant hat bei Antritt der Gerichtspraxis gegenüber dem Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen wurde, folgende Angelobung zu leisten: „Ich gelobe, dass ich die in der Republik Österreich geltende Rechtsordnung befolgen und alle mit der Gerichtspraxis verbundenen Pflichten treu und gewissenhaft erfüllen sowie insbesondere die Pflicht zur Verschwiegenheit wahren werde.“
+(2) Die Angelobung ersetzt den Schriftführereid nach § 15 der Jurisdiktionsnorm, RGBl. Nr. 111/1895.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12034230","since":"1988-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40095559","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Ablauf der Ausbildung
+**Ablauf der Ausbildung**
 § 5. (1) Der Präsident des Oberlandesgerichtes führt die Oberaufsicht über die Gerichtspraxis. Er hat zu bestimmen, bei welchen Gerichten, in welcher Dauer und in welchen Geschäftssparten ein Rechtspraktikant auszubilden ist (Ausbildungsplan).
-(2) Die Ausbildung beim Bezirksgericht und beim Gerichtshof erster Instanz hat zumindest je vier Monate zu umfassen, wovon der Ausbildung in Zivilprozeßsachen zumindest drei Monate und der Ausbildung in Strafsachen zumindest zwei Monate vorzubehalten sind. Die Ausbildung in Strafsachen darf im ersten Ausbildungsjahr nur mit Zustimmung des Rechtspraktikanten mehr als drei Monate umfassen. Bei der Auswahl der Bezirksgerichte ist tunlichst den Bezirksgerichten der Vorzug zu geben, bei denen nicht mehr als zwölf Richterplanstellen systemisiert sind.
+(2) Die Ausbildung beim Bezirksgericht und beim Landesgericht hat zumindest je drei Monate zu umfassen, wovon der Ausbildung in Zivilprozesssachen zumindest drei Monate und der Ausbildung in Strafsachen zumindest zwei Monate vorzubehalten sind. Einer Ausbildung in Strafsachen bei Gericht steht jene bei einer Staatsanwaltschaft unter sinngemäßer Anwendung dieses Bundesgesetzes gleich. Die Ausbildung in Strafsachen darf in den ersten neun Ausbildungsmonaten nur mit Zustimmung des Rechtspraktikanten mehr als drei Monate umfassen. Bei der Auswahl der Bezirksgerichte ist tunlichst den Bezirksgerichten der Vorzug zu geben, bei denen nicht mehr als zwölf Richterplanstellen systemisiert sind.
 (3) Der Vorsteher des Gerichtes führt die Aufsicht über die Gerichtspraxis. Er hat den Rechtspraktikanten gegebenenfalls einzelnen Gerichtsabteilungen zuzuweisen. Der Vorsteher des Gerichtes und der Leiter der Gerichtsabteilung haben für eine dem Zweck der Gerichtspraxis entsprechende Ausbildung des Rechtspraktikanten Sorge zu tragen.
 (4) Wünschen des Rechtspraktikanten zu der vom Präsidenten des Oberlandesgerichtes und vom Vorsteher des Gerichtes zu treffenden Auswahl soll nach Maßgabe der Erfordernisse der Ausbildung und der dienstlichen Interessen tunlichst entsprochen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40034562","since":"2002-09-01","amended_by":"BGBl. I Nr. 136/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40095560","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Gestaltung der Ausbildung
+**Gestaltung der Ausbildung**
 § 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist - soweit dies mit dem Zweck der Ausbildung vereinbar ist - auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
 (2) Bei fortgeschrittener Ausbildung ist der Rechtspraktikant unter Anleitung des Richters auch zur Entgegennahme mündlichen Anbringens und zu Vernehmungen außerhalb von Streit- und Hauptverhandlungen heranzuziehen.
-(3) Rechtspraktikanten können nach einer neunmonatigen Ausbildung bei Gericht unter sinngemäßer Anwendung dieses Bundesgesetzes auch bei einer Staatsanwaltschaft oder einer Justizanstalt ausgebildet werden.
+(3) Rechtspraktikanten können nach einer neunmonatigen Ausbildung bei Gericht unter sinngemäßer Anwendung dieses Bundesgesetzes auch bei einer Justizanstalt ausgebildet werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12034232","since":"1988-01-01"} -->
