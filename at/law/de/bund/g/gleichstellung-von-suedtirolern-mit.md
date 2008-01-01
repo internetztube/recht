@@ -19,16 +19,6 @@ language_status: "official"
 (2) Dieses Bundesgesetz gilt bei Zutreffen der übrigen im Abs. 1 genannten Voraussetzungen auch für Personen, die zwar nicht im Gebiet der Provinz Bozen geboren wurden, aber von Eltern stammen, bei denen wenigstens ein Teil deutscher oder ladinischer Muttersprache ist oder war und die sich bei einer in der Provinz Bozen durchgeführten Volkszählung zur deutschen oder ladinischen Sprachgruppe bekannt haben.
 (3) Das Zutreffen der in Abs. 1 und 2 enthaltenen Voraussetzungen ist glaubhaft zu machen.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12060387","since":"1979-02-15"} -->
-
-§ 2. (Verfassungsbestimmung) Personen nach § 1 können zu Außerordentlichen Universitätsprofessoren und zu Universitäts(Hochschul)-assistenten ernannt werden.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12060388","since":"1979-02-15"} -->
-
-§ 3. (Verfassungsbestimmung) § 21 Abs. 3 des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975, steht einer Bestellung von Personen nach § 1 zu Vertretern in einem Kollegialorgan nicht entgegen.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12060389","since":"1979-02-15"} -->
 
