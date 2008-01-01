@@ -255,7 +255,40 @@ language_status: "official"
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40093930","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 31. Zum Geschäftskreise des Staatsanwaltes beim Gerichtshof erster Instanz gehört die Beteiligung an allen diesem zustehenden Vorerhebungen, Voruntersuchungen und Hauptverhandlungen wegen Verbrechen und Vergehen sowie an den beim Gerichtshof erster Instanz stattfindenden Berufungsverhandlungen über Entscheidungen der Bezirksgerichte und an den im Sprengel des Gerichtshofes erster Instanz abzuhaltenden Tagungen des Geschworenengerichtes. Er ist befugt, sich auch an den vor die Bezirksgerichte gehörigen Verhandlungen persönlich oder durch einen Stellvertreter zu beteiligen.
+**Landesgericht**
+§ 31. (1) Dem Einzelrichter des Landesgerichts obliegt im Ermittlungsverfahren
+- 1. die Aufnahme von Beweisen gemäß § 104,
+- 2. das Verfahren zur Entscheidung über Anträge auf Verhängung und Fortsetzung der Untersuchungshaft sowie über Anträge auf Bewilligung anderer Zwangsmittel (§ 105),
+- 3. die Entscheidung über Einsprüche wegen behaupteter Verletzung eines subjektiven Rechts durch die Staatsanwaltschaft oder die Kriminalpolizei (§§ 106 und 107),
+- 4. die Entscheidung über Anträge auf Einstellung des Ermittlungsverfahrens (§ 108).
+(2) Dem Landesgericht als Geschworenengericht obliegt das Hauptverfahren wegen
+- 1. Straftaten, die mit lebenslanger oder einer Freiheitsstrafe bedroht sind, deren Untergrenze mindestens fünf Jahre und deren Obergrenze mehr als zehn Jahre beträgt,
+- 2. des Verbrechens der Überlieferung an eine ausländische Macht (§ 103 StGB),
+- 3. der Verbrechen des Hochverrats (§ 242 StGB) und der Vorbereitung des Hochverrats (§ 244 StGB),
+- 4. des Verbrechens oder Vergehens staatsfeindlicher Verbindungen (§ 246 StGB),
+- 5. des Vergehens der Herabwürdigung des Staates und seiner Symbole (§ 248 StGB),
+- 6. der Verbrechen des Angriffs auf oberste Staatsorgane (§§ 249 bis 251 StGB),
+- 7. der Verbrechen und Vergehen des Landesverrats (§§ 252 bis 258 StGB),
+- 8. des Vergehens bewaffneter Verbindungen (§ 279 StGB),
+- 9. des Vergehens des Ansammelns von Kampfmitteln (§ 280 StGB),
+- 10. der Verbrechen und Vergehen der Störung der Beziehungen zum Ausland (§§ 316 bis 320 StGB),
+- 11. des Vergehens der Aufforderung zu mit Strafe bedrohten Handlungen und der Gutheißung mit Strafe bedrohter Handlungen (§ 282 StGB) sowie des Vergehens der Unterlassung der Verhinderung einer mit Strafe bedrohten Handlung (§ 286 StGB), wenn die Tat mit Beziehung auf eine der unter Z 2 bis 10 angeführten strafbaren Handlungen begangen worden ist, und
+- 12. strafbarer Handlungen, für die es auf Grund besonderer Bestimmungen zuständig ist.
+(3) Dem Landesgericht als Schöffengericht obliegt, soweit es nicht als Geschworenengericht zuständig ist, das Hauptverfahren wegen
+- 1. Straftaten, die mit einer fünf Jahre übersteigenden Freiheitsstrafe bedroht sind,
+- 2. der Verbrechen der Tötung auf Verlangen (§ 77 StGB), der Mitwirkung am Selbstmord (§ 78 StGB) und der Tötung eines Kindes bei der Geburt (§ 79 StGB),
+- 3. der Verbrechen des räuberischen Diebstahls (§ 131 StGB), der Gewaltanwendung eines Wilderers (§ 140 StGB) und des minderschweren Raubes (§ 142 Abs. 2 StGB),
+- 4. der Verbrechen der geschlechtlichen Nötigung (§ 202 StGB), des sexuellen Missbrauchs einer wehrlosen Person (§ 205 StGB) und des sexuellen Missbrauchs von Unmündigen (§ 207 StGB),
+- 5. des Vergehens des Landfriedensbruchs und des Verbrechens oder Vergehens des Landzwangs (§§ 274 und 275 StGB),
+- 6. des Verbrechens des Missbrauchs der Amtsgewalt (§ 302 StGB) und
+- 7. strafbarer Handlungen, für die es auf Grund besonderer Bestimmungen zuständig ist.
+(4) Dem Einzelrichter des Landesgerichts obliegt, soweit nicht das Landesgericht als Geschworenen- oder Schöffengericht zuständig ist, das Hauptverfahren wegen
+- 1. Straftaten, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht sind,
+- 2. der im § 30 Abs. 1 Z 1 bis 9 angeführten Vergehen,
+- 3. Straftaten, für die der Einzelrichter des Landesgerichts auf Grund besonderer Bestimmungen zuständig ist.
+(5) Dem Landesgericht als Senat von drei Richtern obliegen
+- 1. die Entscheidung über Rechtsmittel und Rechtsbehelfe gegen Urteile und Beschlüsse des Bezirksgerichts und
+- 2. die Entscheidungen nach § 32 Abs. 3 zweiter Satz.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40092919","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -759,12 +792,19 @@ language_status: "official"
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40093931","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 82. Der Beurteilung der Gerichte ist es überlassen, ob es zulässig erscheine, einer Partei oder ihrem ausgewiesenen Vertreter auch außer den in dieser Strafprozeßordnung insbesondere bezeichneten Fällen die Einsicht in strafgerichtliche Akten oder die Ausfolgung von Abschriften aus solchen zu bewilligen, sofern diese Personen glaubwürdig dartun, daß sie ihnen zur Ausführung eines Entschädigungsanspruches oder zum Zwecke des Begehrens um Wiederaufnahme oder aus anderen Gründen notwendig sei.
+**Zustellung**
+§ 82. (1) Soweit in diesem Gesetz nichts anderes bestimmt wird, gelten für Zustellungen das Zustellgesetz, BGBl. Nr. 200/1982, und die §§ 87, 89, 91 und 100 der Zivilprozessordnung sinngemäß.
+(2) Die §§ 8, 9 Abs. 2 erster Satz und Abs. 3 sowie 10 des Zustellgesetzes sind außer im Fall des § 180 Abs. 4 nur auf Subsidiarankläger, Privatankläger, Opfer, Privatbeteiligte, Haftungsbeteiligte und auf Bevollmächtigte dieser Personen anzuwenden.
+(3) Zustellungen haben durch unmittelbare Übergabe oder durch Zustelldienste (§ 2 Zustellgesetz) zu erfolgen. Die Kriminalpolizei ist nur dann um eine Zustellung zu ersuchen, wenn dies im Interesse der Strafrechtspflege unbedingt erforderlich ist.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40093932","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 83. Von der Einleitung und von der Beendigung des Strafverfahrens gegen Personen, die in einem Bundes- oder anderen öffentlichen, daher auch in einem Landes- oder Gemeindeamte oder -dienste stehen, Mitglieder einer Gemeinde- oder einer anderen zur Besorgung öffentlicher Angelegenheiten berufenen Vertretung sind, oder denen öffentliche Titel oder in- oder ausländische Orden oder Ehrenzeichen verliehen sind, ist ihrer vorgesetzten Behörde, dem Vorstande des Vertretungskörpers oder den betreffenden Ordenskanzleien Mitteilung zu machen.
+**Arten der Zustellung**
+§ 83. (1) Soweit im Einzelnen nichts anderes bestimmt wird, kann ohne Zustellnachweis zugestellt werden.
+(2) Eine Übermittlung durch Telefax oder im elektronischen Rechtsverkehr nach Maßgabe des § 89a GOG ist einer Zustellung mit Zustellnachweis gleichzuhalten. Durch Telefax übermittelte Dokumente gelten als zugestellt, sobald seine Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel sind die Tatsache und der Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt nicht als bewirkt, wenn sich ergibt, dass der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 ZustG wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
+(3) Ladungen und Aufforderungen, deren Befolgung durch Beugemittel oder auf andere Weise durchgesetzt werden kann, Erledigungen, deren Zustellung die Frist zur Einbringung eines Rechtsmittels oder eines Rechtsbehelfs an das Gericht auslöst, sowie Ladungen von Privatbeteiligten, Privatanklägern und Subsidiaranklägern zur Hauptverhandlung sind zu eigenen Handen (§ 21 des Zustellgesetzes) zuzustellen. Verteidigern und Rechtsanwälten kann anstatt zu eigenen Handen immer auch mit Zustellnachweis (§§ 13 bis 20 des Zustellgesetzes) zugestellt werden.
+(4) Soweit der Beschuldigte oder ein anderer Beteiligter des Verfahrens durch einen Verteidiger oder eine andere Person vertreten wird, ist diesem Verteidiger oder Vertreter zuzustellen. Die Ladung zur Hauptverhandlung in erster Instanz, das Abwesenheitsurteil sowie Verständigungen und Mitteilungen nach den §§ 200 Abs. 4, 201 Abs. 1 und 4 sowie 203 Abs. 1 und 3 sind dem Angeklagten oder Beschuldigten jedoch immer selbst und zu eigenen Handen zuzustellen.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40050543","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1287,7 +1327,11 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40093934","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 133. Ist die körperliche Besichtigung einer Frauensperson nötig, so ist womöglich eine Ärztin damit zu beauftragen.
+**Gemeinsame Bestimmungen**
+§ 133. (1) Observation nach § 130 Abs. 1 und verdeckte Ermittlung nach § 131 Abs. 1 kann die Kriminalpolizei von sich aus durchführen. Observation nach § 130 Abs. 3 und verdeckte Ermittlung nach § 131 Abs. 2 sowie der Abschluss eines Scheingeschäfts nach § 132 sind von der Staatsanwaltschaft anzuordnen.
+(2) Observation nach § 130 Abs. 3 und verdeckte Ermittlung nach § 131 Abs. 2 dürfen nur für jenen Zeitraum angeordnet oder genehmigt werden, der zur Erreichung ihres Zweckes voraussichtlich erforderlich ist, längstens jedoch für einen Monat, im Fall einer verdeckten Ermittlung längstens für drei Monate. Eine neuerliche Anordnung ist jeweils zulässig, soweit die Voraussetzungen fortbestehen und auf Grund bestimmter Tatsachen anzunehmen ist, dass die weitere Observation oder die weitere Durchführung verdeckter Ermittlungen Erfolg haben werde; § 99 Abs. 2 ist jedoch nicht anzuwenden. Observation und verdeckte Ermittlung sind zu beenden, wenn ihre Voraussetzungen wegfallen, wenn ihr Zweck erreicht ist oder voraussichtlich nicht mehr erreicht werden kann oder wenn die Staatsanwaltschaft die Einstellung anordnet.
+(3) Observation, verdeckte Ermittlungen und Scheingeschäft sind durch die Kriminalpolizei durchzuführen. Die Verwendung technischer Mittel zur optischen oder akustischen Überwachung von Personen im Zuge dieser Ermittlungsmaßnahmen ist nur unter den Voraussetzungen des § 136 zulässig.
+(4) Nach Beendigung der Observation nach § 130 Abs. 3 und der verdeckten Ermittlung nach § 131 Abs. 2 und nach Abschluss des Scheingeschäfts sind dem Beschuldigten und den Betroffenen, sofern ihre Identität bekannt oder ohne besonderen Verfahrensaufwand feststellbar ist, die Anordnungen und Genehmigungen nach Abs. 1 und 2 zuzustellen. Diese Zustellung kann jedoch aufgeschoben werden, solange durch sie der Zweck der Ermittlungen in diesem oder in einem anderen Verfahren gefährdet wäre.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40050593","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1361,11 +1405,10 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 ## § 139
 <!-- {"label":"§ 139","id":"NOR40093935","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-**XII. Hauptstück**
-**Von der Haus- und Personsdurchsuchung, der Beschlagnahme, der Überwachung einer Telekommunikation, der optischen und akustischen Überwachung von Personen unter Verwendung technischer Mittel und dem automationsunterstützten Datenabgleich**
-**I. Haus- und Personsdurchsuchung**
-§ 139. (1) Eine Hausdurchsuchung, das ist die Durchsuchung der Wohnung oder sonstiger zum Hauswesen gehöriger Räumlichkeiten, darf nur dann vorgenommen werden, wenn gegründeter Verdacht vorliegt, daß sich darin eine eines Verbrechens oder Vergehens verdächtige Person verborgen halte oder daß sich daselbst Gegenstände befinden, deren Besitz oder Besichtigung für eine bestimmte Untersuchung von Bedeutung sein könne.
-(2) Gegen Personen, bei denen eine hohe Wahrscheinlichkeit für den Besitz solcher Gegenstände spricht oder die eines Verbrechens oder Vergehens verdächtig oder sonst übel berüchtigt sind, ist auch die Durchsuchung der Person und ihrer Kleidung zulässig.
+§ 139. (1) Dem Beschuldigten ist zu ermöglichen, die gesamten Ergebnisse (§ 134 Z 5) einzusehen und anzuhören. Soweit berechtigte Interessen Dritter dies erfordern, hat die Staatsanwaltschaft jedoch Teile der Ergebnisse, die nicht für das Verfahren von Bedeutung sind, von der Kenntnisnahme durch den Beschuldigten auszunehmen. Dies gilt nicht, soweit während der Hauptverhandlung von den Ergebnissen Gebrauch gemacht wird.
+(2) Die von der Durchführung der Ermittlungsmaßnahme betroffenen Personen haben das Recht, die Ergebnisse insoweit einzusehen, als ihre Daten einer Nachrichtenübermittlung, für sie bestimmte oder von ihnen ausgehende Nachrichten oder von ihnen geführte Gespräche oder Bilder, auf denen sie dargestellt sind, betroffen sind. Über dieses und das ihnen nach Abs. 4 zustehende Recht sind diese Personen, sofern ihre Identität bekannt oder ohne besonderen Verfahrensaufwand feststellbar ist, von der Staatsanwaltschaft zu informieren.
+(3) Auf Antrag des Beschuldigten sind weitere Ergebnisse in Bild- oder Schriftform zu übertragen, wenn diese für das Verfahren von Bedeutung sind und ihre Verwendung als Beweismittel zulässig ist (§§ 140 Abs. 1, 144, 157 Abs. 2).
+(4) Auf Antrag des Beschuldigten oder von Amts wegen sind Ergebnisse der Ermittlungsmaßnahme zu vernichten, wenn diese für ein Strafverfahren nicht von Bedeutung sein können oder als Beweismittel nicht verwendet werden dürfen. Dieses Antragsrecht steht auch den von der Ermittlungsmaßnahme Betroffenen zu, insoweit für sie bestimmte oder von ihnen ausgehende Nachrichten oder Bilder, auf denen sie dargestellt sind, oder von ihnen geführte Gespräche betroffen sind.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR40050599","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1495,9 +1538,11 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40093936","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 153. (1) Wenn die Ablegung des Zeugnisses oder die Beantwortung einer Frage für den Zeugen oder einen seiner Angehörigen (§ 152 Abs. 1 Z 2) Schande oder die Gefahr eines unmittelbaren und bedeutenden vermögensrechtlichen Nachteils mit sich brächte, und er deshalb das Zeugnis verweigert, so soll er nur zum Zeugnis verhalten werden, wenn dies wegen der besonderen Bedeutung seiner Aussage unerläßlich ist.
-(2) Eine durch eine strafbare Handlung in ihrer Geschlechtssphäre verletzte Person kann die Beantwortung von Fragen nach Umständen aus ihrem höchstpersönlichen Lebensbereich sowie nach Einzelheiten der strafbaren Handlung, deren Schilderung sie für unzumutbar hält, verweigern. In diesem Fall ist nach Abs. 1 vorzugehen.
-(3) Sobald sich Anhaltspunkte für die Möglichkeit einer Zeugnisverweigerung nach Abs. 1 oder 2 zeigen, hat der Untersuchungsrichter den Zeugen hierüber zu belehren.
+**Vernehmungen**
+§ 153. (1) Vernehmungen dienen der Aufklärung einer Straftat und der Beweisaufnahme.
+(2) Eine Person, die vernommen werden soll, ist in der Regel schriftlich vorzuladen. Die Ladung muss den Gegenstand des Verfahrens und der Vernehmung sowie den Ort, den Tag und die Stunde ihres Beginns enthalten. Der Beschuldigte und das Opfer sind darin über ihre wesentlichen Rechte im Verfahren (§§ 50 und 70) zu informieren, soweit dies nicht bereits zuvor geschehen ist. Jedermann ist verpflichtet, eine solche Ladung zu befolgen und kann im Fall seines ungerechtfertigten Ausbleibens vorgeführt werden, wenn dies in der Ladung ausdrücklich angedroht wurde.
+(3) Die Staatsanwaltschaft, in den Fällen der §§ 104, 105 und 107 das Gericht, kann die Vorführung des Beschuldigten zur sofortigen Vernehmung anordnen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass der Beschuldigte sich andernfalls dem Verfahren entziehen oder Beweismittel beeinträchtigen werde. Wenn eine solche Anordnung wegen Gefahr im Verzug nicht eingeholt werden kann oder wenn der Beschuldigte auf frischer Tat oder mit Gegenständen betreten wird, die auf eine Tatbegehung schließen lassen, kann die Kriminalpolizei ihn von sich aus vorführen.
+(4) Ist der Aufenthaltsort eines Zeugen oder Beschuldigten außerhalb des Sprengels der zuständigen Staatsanwaltschaft oder des zuständigen Landesgerichts gelegen, so ist es zulässig, dass die Ladung durch die Staatsanwaltschaft oder das Gericht veranlasst wird, in deren oder dessen Sprengel sich der Zeuge oder der Beschuldigte befindet, und die Vernehmung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung erfolgt.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR40050613","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -2451,8 +2496,8 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 ## § 265
 <!-- {"label":"§ 265","id":"NOR40093937","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 265. (1) Liegen die zeitlichen Voraussetzungen für die bedingte Entlassung aus einer Freiheitsstrafe infolge Anrechnung einer Vorhaft oder einer im Ausland verbüßten Strafe schon im Zeitpunkt des Urteils vor, so hat das Gericht dem Angeklagten den Rest der Strafe unter Bestimmung einer Probezeit mit Beschluß bedingt nachzusehen, wenn auch die übrigen im § 46 StGB genannten Voraussetzungen vorliegen. In diesem Beschluß hat das Gericht gegebenenfalls auch Weisungen zu erteilen und die Bewährungshilfe anzuordnen (§ 50 StGB).
-(2) Für den Beschluß nach Abs. 1 und für das Verfahren nach einer solchen bedingten Entlassung gelten die Bestimmungen des XXVIII. Hauptstückes dem Sinne nach.
+§ 265. (1) Liegen die zeitlichen Voraussetzungen für die bedingte Entlassung aus einer Freiheitsstrafe infolge Anrechnung einer Vorhaft, einer im Ausland verbüßten Strafe oder des verbüßten Teils einer Freiheitsstrafe, auf die nach §§ 31, 40 StGB Bedacht zu nehmen ist, schon im Zeitpunkt des Urteils vor, so hat das Gericht dem Angeklagten den Rest der Strafe unter Bestimmung einer Probezeit mit Beschluss bedingt nachzusehen, wenn auch die übrigen im § 46 StGB genannten Voraussetzungen vorliegen. Gleiches gilt, wenn die Voraussetzungen im Zeitpunkt der Entscheidung über die Nichtigkeitsbeschwerde oder Berufung vorliegen.
+(2) Für den Beschluß nach Abs. 1 und für das Verfahren nach einer solchen bedingten Entlassung gelten die Bestimmungen des 24. Hauptstückes dem Sinne nach.
 
 ## § 265a
 <!-- {"label":"§ 265a","id":"NOR12030573","since":"1975-12-31"} -->
@@ -2681,7 +2726,7 @@ ein Gesetz verletzt oder unrichtig angewendet wurde;
 ## § 285e
 <!-- {"label":"§ 285e","id":"NOR40093938","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 285e. Bei der nichtöffentlichen Beratung über eine zum Vorteile des Angeklagten ergriffene Nichtigkeitsbeschwerde kann dieser,, sofort Folge gegeben werden, wenn sich zeigt, daß die Anordnung einer neuen Hauptverhandlung nicht zu vermeiden ist, eine Entscheidung des Obersten Gerichtshofes in der Sache selbst aber noch nicht einzutreten hat. Gleiches gilt, wenn nach dem IXa. Hauptstück vorzugehen sein wird.
+§ 285e. Bei der nichtöffentlichen Beratung über eine zum Vorteile des Angeklagten ergriffene Nichtigkeitsbeschwerde kann dieser,, sofort Folge gegeben werden, wenn sich zeigt, daß die Anordnung einer neuen Hauptverhandlung nicht zu vermeiden ist, eine Entscheidung des Obersten Gerichtshofes in der Sache selbst aber noch nicht einzutreten hat. Gleiches gilt, wenn nach dem 11. Hauptstück oder § 37 SMG vorzugehen sein wird.
 
 ## § 285f
 <!-- {"label":"§ 285f","id":"NOR12030603","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -2723,10 +2768,10 @@ ein Gesetz verletzt oder unrichtig angewendet wurde;
 
 § 288. (1) Findet der Oberste Gerichtshof die Nichtigkeitsbeschwerde unbegründet, so hat er sie zu verwerfen.
 (2) Ist die Nichtigkeitsbeschwerde begründet, so ist das Urteil, soweit es angefochten und durch den Nichtigkeitsgrund berührt ist, aufzuheben und nach Verschiedenheit der Nichtigkeitsgründe gemäß den folgenden Vorschriften zu erkennen und weiter zu verfahren:
-- 1. Liegt einer der im § 281 Abs. 1 unter Z. 1 bis 5a angeführten Nichtigkeitsgründe vor, so ordnet der Oberste Gerichtshof eine neue Hauptverhandlung an und verweist die Sache nach seinem Ermessen entweder an denselben oder an einen anderen Gerichtshof erster Instanz.
-- 2. Hat der Gerichtshof mit Unrecht seine Nichtzuständigkeit ausgesprochen oder die Anklage nicht erledigt (§ 281 Abs. 1 Z. 6 und 7), so trägt ihm der Oberste Gerichtshof auf, sich der Verhandlung und Urteilsfällung zu unterziehen, die sich im Falle der Z. 7 auf die unerledigt gebliebenen Anklagepunkte zu beschränken hat.
-- 2a. Hat der Gerichtshof erster Instanz das Vorliegen der Voraussetzungen einer Einstellung des Verfahrens nach dem IXa. Hauptstück zu Unrecht nicht angenommen, so verweist der Oberste Gerichtshof die Sache an denselben oder an einen anderen Gerichtshof, erforderlichenfalls auch an das zuständige Bezirksgericht, mit dem Auftrag, nach den Bestimmungen dieses Hauptstückes vorzugehen.
-- 3. In allen anderen Fällen erkennt der Oberste Gerichtshof in der Sache selbst, indem er seiner Entscheidung die Tatsachen zugrunde legt, die der Gerichtshof erster Instanz ohne Überschreitung der Anklage (§ 281 Abs. 1 Z. 8) festgestellt hat. Findet der Oberste Gerichtshof jedoch im Urteil und dessen Entscheidungsgründen die Tatsachen nicht festgestellt, die bei richtiger Anwendung des Gesetzes dem Erkenntnisse zugrunde zu legen wären, so verweist er die Sache zu neuer Verhandlung und Entscheidung an denselben oder an einen anderen Gerichtshof erster Instanz, geeignetenfalls auch an das zuständige Bezirksgericht.
+- 1. Liegt einer der im § 281 Abs. 1 unter Z. 1 bis 5a angeführten Nichtigkeitsgründe vor, so ordnet der Oberste Gerichtshof eine neue Hauptverhandlung an und verweist die Sache nach seinem Ermessen entweder an dasselbe oder an ein anderes Landesgericht.
+- 2. Hat das Schöffengericht mit Unrecht seine Unzuständigkeit ausgesprochen oder die Anklage nicht erledigt (§ 281 Abs. 1 Z. 6 und 7), so trägt ihm der Oberste Gerichtshof auf, sich der Verhandlung und Urteilsfällung zu unterziehen, die sich im Falle der Z. 7 auf die unerledigt gebliebenen Anklagepunkte zu beschränken hat.
+- 2a. Hat das Schöffengericht das Vorliegen der Voraussetzungen einer Einstellung des Verfahrens nach dem 11. Hauptstück oder § 37 SMG zu Unrecht nicht angenommen, so verweist der Oberste Gerichtshof die Sache an dasselbe oder an ein anderes Landesgericht, erforderlichenfalls auch an das zuständige Bezirksgericht, mit dem Auftrag, nach den Bestimmungen dieses Hauptstückes vorzugehen.
+- 3. In allen anderen Fällen erkennt der Oberste Gerichtshof in der Sache selbst, indem er seiner Entscheidung die Tatsachen zugrunde legt, die das Schöffengericht ohne Überschreitung der Anklage (§ 281 Abs. 1 Z. 8) festgestellt hat. Findet der Oberste Gerichtshof jedoch im Urteil und dessen Entscheidungsgründen die Tatsachen nicht festgestellt, die bei richtiger Anwendung des Gesetzes dem Erkenntnisse zugrunde zu legen wären, so verweist er die Sache zu neuer Verhandlung und Entscheidung an dasselbe oder an ein anderes Landesgericht, geeignetenfalls auch an das zuständige Bezirksgericht.
 
 ## § 288a
 <!-- {"label":"§ 288a","id":"NOR40093285","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -3386,25 +3431,26 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 <!-- {"label":"§ 381","id":"NOR40093940","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 § 381. (1) Die Kosten des Strafverfahrens, die von der zum Kostenersatze verpflichteten Partei zu ersetzen sind, umfassen:
-- 1. einen Pauschalbetrag als Anteil an den im folgenden nicht besonders angeführten Kosten der Strafrechtspflege einschließlich der Kosten von Amtshandlungen der Sicherheitsbehörden und ihrer Organe im Dienste der Strafjustiz (Pauschalkostenbeitrag);
+- 1. einen Pauschalkostenbeitrag als Anteil an den im Folgenden nicht besonders angeführten Kosten des Strafverfahrens, einschließlich der Kosten der Ermittlungen der Kriminalpolizei und der zur Durchführung von Anordnungen der Staatsanwaltschaft oder des Gerichts notwendigen Amtshandlungen;
 - 2. die Gebühren der Sachverständigen;
 - 3. eine Vergütung für Auskünfte, Befunde und Gutachten von Behörden (Ämtern, Anstalten) in der Höhe, wie sie für solche Auskünfte, Befunde und Gutachten in Privatangelegenheiten zu entrichten wäre;
 - 4. die Kosten der Beförderung und Bewachung des Beschuldigten im Zusammenhang mit seiner Überstellung aus einem anderen Staat sowie die Kosten aus dem Ausland geladener Zeugen;
-- 5. die durch die Beschlagnahme von Sachen oder Durchsuchung von Papieren, ein Vorgehen gemäß § 145a oder die Mitwirkung eines Betreibers an der Überwachung einer Telekommunikation verursachten Kosten (§ 149c Abs. 1 zweiter Satz), es sei denn, dass dies im Hinblick auf die Tat oder die Strafe eine unverhältnismäßige Härte bedeuten würde;
+- 5. die Kosten einer Sicherstellung, einer Auskunft über Bankkonten und über Bankgeschäfte oder der Beschlagnahme von Briefen, der Auskunft über Daten einer Nachrichtenübermittlung und der Überwachung von Nachrichten gemäß §§ 111 Abs. 3, 116 Abs. 6 letzter Satz und 138 Abs. 3, es sei denn, dass dies im Hinblick auf die Tat oder die Strafe eine unverhältnismäßige Härte bedeuten würde;
 - 6. die Kosten der Vollstreckung des Strafurteiles, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe;
 - 7. die im Strafverfahren zu entrichtenden Gerichtsgebühren;
-- 8. die Kosten der Verteidiger und anderer Parteienvertreter;
-- 9. die Kosten der Prozessbegleitung (§ 49a) in der Höhe, wie sie durch das Bundesministerium für Justiz abgegolten werden.
+- 8. die Kosten der Verteidiger und anderer Vertreter;
+- 9. einen Pauschalbetrag als Anteil an den Kosten der Prozessbegleitung (§ 66 Abs. 2) bis zu 1 000 Euro.
 (2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3 und 7 bis 9 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391.
 (3) Der Pauschalkostenbeitrag (Abs. 1 Z 1) darf folgende Beträge nicht übersteigen:
-- 1. im Verfahren vor den Geschworenengerichten 5 000 Euro,
-- 2. im Verfahren vor den Schöffengerichten 2 500 Euro,
-- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 1 500 Euro,
-- 4. im Verfahren vor den Bezirksgerichten 500 Euro.
-(4) Spricht ein Gerichtshof lediglich eine Verurteilung wegen einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung aus, so darf der Pauschalkostenbeitrag den für das Verfahren vor den Bezirksgerichten vorgesehenen Betrag nicht übersteigen. Im Verfahren vor den Bezirksgerichten auf Grund einer Privatanklage ist ein Pauschalkostenbeitrag nicht zu bestimmen, wenn keine Hauptverhandlung stattgefunden hat und auch keine Zeugen- oder Sachverständigengebühren aufgelaufen sind.
-(5) Bei Bemessung des Pauschalkostenbeitrages sind die Belastung der im Strafverfahren tätigen Behörden und Dienststellen und das Ausmaß der diesen erwachsenen, nicht besonders zu vergütenden Auslagen sowie das Vermögen, das Einkommen und die anderen für die wirtschaftliche Leistungsfähigkeit des Ersatzpflichtigen maßgebenden Umstände zu berücksichtigen.
+- 1. im Verfahren vor den dem Landesgericht als Geschworenengericht 5 000 Euro,
+- 2. im Verfahren vor den dem Landesgericht als Schöffengericht 2 500 Euro,
+- 3. Im Verfahren vor dem Einzelrichter des Landesgerichts 1 500 Euro,
+- 4. im Verfahren vor dem Bezirksgericht 500 Euro.
+(4) Spricht ein Landesgericht lediglich eine Verurteilung wegen einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung aus, so darf der Pauschalkostenbeitrag den für das Verfahren vor den Bezirksgerichten vorgesehenen Betrag nicht übersteigen. Im Verfahren vor den Bezirksgerichten auf Grund einer Privatanklage ist ein Pauschalkostenbeitrag nicht zu bestimmen, wenn keine Hauptverhandlung stattgefunden hat und auch keine Zeugen- oder Sachverständigengebühren aufgelaufen sind.
+(5) Bei Bemessung des Pauschalkostenbeitrages gemäß Abs. 3 sind die Belastung der im Strafverfahren tätigen Behörden und Dienststellen und das Ausmaß der diesen erwachsenen, nicht besonders zu vergütenden Auslagen sowie das Vermögen, das Einkommen und die anderen für die wirtschaftliche Leistungsfähigkeit des Ersatzpflichtigen maßgebenden Umstände zu berücksichtigen.
+(5a) Bei Bemessung des Pauschalbetrages gemäß Abs. 1 Z 9 sind die Belastung der mit der Prozessbegleitung beauftragten Einrichtung und das Ausmaß ihrer Aufwendungen sowie die im Abs. 5 bezeichneten Umstände der wirtschaftlichen Leistungsfähigkeit des Ersatzpflichtigen zu berücksichtigen.
 (6) Die Kosten für die Beiziehung eines Dolmetschers sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Angeklagte der Gerichtssprache nicht hinreichend kundig ist. Das gleiche gilt für Kosten, die daraus erwachsen, daß der Angeklagte wegen eines Gebrechens nicht fähig ist, sich mit dem Gericht zu verständigen, und eine Person zugezogen werden muß, die fähig ist, die Verständigung zwischen dem Gericht und dem Angeklagten zu vermitteln. Weitergehende Rechte, die sprachlichen Minderheiten bundesgesetzlich eingeräumt sind, bleiben unberührt.
-(7) Die Kosten der Verwahrungs- und Untersuchungshaft sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen.
+(7) Die durch eine Festnahme verursachten Kosten und die Kosten der Untersuchungshaft sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen.
 
 ## § 382
 <!-- {"label":"§ 382","id":"NOR40093448","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -3453,7 +3499,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 ## § 390
 <!-- {"label":"§ 390","id":"NOR40093941","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 390. (1) Wird das Strafverfahren auf andere Weise als durch ein verurteilendes Erkenntnis beendigt, so sind die Kosten in der Regel vom Bunde zu tragen. Soweit aber das Strafverfahren auf Begehren eines Privatanklägers oder gemäß § 48 lediglich auf Antrag des Privatbeteiligten stattgefunden hat, ist diesen der Ersatz aller infolge ihres Einschreitens aufgelaufenen Kosten in der das Verfahren für die Instanz erledigenden Entscheidung aufzutragen. Den Privatbeteiligten trifft jedoch kein Kostenersatz, wenn das Strafverfahren nach dem IXa. Hauptstück beendet wird.
+§ 390. (1) Wird das Strafverfahren auf andere Weise als durch einen Schuldspruch beendigt, so sind die Kosten in der Regel vom Bunde zu tragen. Soweit aber das Strafverfahren auf Begehren eines Privatanklägers oder gemäß § 72 lediglich auf Antrag des Privatbeteiligten stattgefunden hat, ist diesen der Ersatz aller infolge ihres Einschreitens aufgelaufenen Kosten in der das Verfahren für die Instanz erledigenden Entscheidung aufzutragen. Den Privatbeteiligten trifft jedoch kein Kostenersatz, wenn das Strafverfahren nach dem 11. Hauptstück beendet wird.
 (2) Haben mehrere Privatankläger oder Privatbeteiligte wegen derselben Handlung erfolglos Bestrafung derselben Personen begehrt, so haften sie für die Kosten des Strafverfahrens zur ungeteilten Hand. Haben sie erfolglos die Bestrafung verschiedener Personen oder die Bestrafung derselben Personen wegen verschiedener Handlungen begehrt, so haftet jeder für die besonderen Kosten, die nur durch seinen Antrag entstanden sind, und für den Pauschalkostenbeitrag, der zu entrichten gewesen wäre, wenn seine Anklage den einzigen Gegenstand des Verfahrens gebildet hätte; die Anteile der einzelnen Ankläger an den gemeinsamen Kosten hat das Gericht nach dem Maß ihrer Beteiligung am Verfahren zu bestimmen.
 (3) Die Staatsanwaltschaft kann nie zum Ersatze der Kosten verurteilt werden.
 (4) Wurde endlich das Strafverfahren durch eine wissentlich falsche Anzeige veranlaßt, so hat die Kosten der Anzeiger zu ersetzen.
@@ -3596,7 +3642,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 
 § 409. (1) Wenn der Verurteilte eine über ihn verhängte Geldstrafe nicht unverzüglich nach Eintritt der Rechtskraft erlegt, ist er schriftlich aufzufordern, die Strafe binnen vierzehn Tagen zu zahlen, widrigens sie zwangsweise eingetrieben werde. Gleiches gilt für die Abschöpfung der Bereicherung nach § 20 StGB.
 (2) Wie Geldstrafen einzutreiben sind, ist im Gerichtlichen Einbringungsgesetz 1962, in der jeweils geltenden Fassung, bestimmt.
-(3) Ersatzfreiheitsstrafen sind wie andere Freiheitsstrafen zu vollziehen. Der Vollzug hat jedoch zu unterbleiben, soweit der Verurteilte die ausständige Geldstrafe erlegt oder durch eine öffentliche Urkunde nachweist, daß sie gezahlt ist. Darauf ist in der Strafvollzugsanordnung und in der Aufforderung zum Strafantritt hinzuweisen.
+(3) Ersatzfreiheitsstrafen sind wie andere Freiheitsstrafen nach den Bestimmungen des StVG anzuordnen und zu vollziehen.
 
 ## § 409a
 <!-- {"label":"§ 409a","id":"NOR40093502","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -3892,10 +3938,10 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 ## § 470
 <!-- {"label":"§ 470","id":"NOR40093943","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 470. Bei der nichtöffentlichen Beratung kann der Gerichtshof:
+§ 470. Bei der nichtöffentlichen Beratung kann das Landesgericht:
 - 1. die Berufung als unzulässig zurückweisen, wenn sie zu spät angemeldet oder von einer Person ergriffen worden ist, der das Berufungsrecht überhaupt nicht oder nicht in der Richtung zusteht, in der es in Anspruch genommen wird, oder die darauf verzichtet hat; ferner, wenn der Berufungswerber bei der Anmeldung der Berufung oder in ihrer Ausführung die Punkte des Erkenntnisses, durch die er sich beschwert findet, oder die Nichtigkeitsgründe, derentwegen allein die Berufung ergriffen worden ist, nicht deutlich und bestimmt bezeichnet hat;
-- 2. beschließen, Aufklärungen über behauptete Formverletzungen einzuholen, oder seine eigene Unzuständigkeit aussprechen und die Strafsache an den zuständigen Gerichtshof abtreten;
-- 3. wenn schon vor der öffentlichen Verhandlung über die Berufung feststeht, daß das Urteil aufzuheben und die Verhandlung in erster Instanz zu wiederholen oder nach dem IXa. Hauptstück vorzugehen ist, der Berufung stattgeben, das Urteil, soweit es angefochten wird, aufheben und die Sache an das Bezirksgericht, das das Urteil gefällt hat, oder an ein anderes Bezirksgericht seines Sprengels, wenn aber das Urteil wegen örtlicher Unzuständigkeit des Gerichtes aufgehoben wird, an das örtlich zuständige Bezirksgericht zurückweisen.
+- 2. beschließen, Aufklärungen über behauptete Formverletzungen einzuholen, oder seine eigene Unzuständigkeit aussprechen und die Strafsache an das zuständige Landesgericht abtreten;
+- 3. wenn schon vor der öffentlichen Verhandlung über die Berufung feststeht, daß das Urteil aufzuheben und die Verhandlung in erster Instanz zu wiederholen oder nach dem 11. Hauptstück oder § 37 SMG vorzugehen ist, der Berufung stattgeben, das Urteil, soweit es angefochten wird, aufheben und die Sache an das Bezirksgericht, das das Urteil gefällt hat, oder an ein anderes Bezirksgericht seines Sprengels, wenn aber das Urteil wegen örtlicher Unzuständigkeit des Gerichtes aufgehoben wird, an das örtlich zuständige Bezirksgericht zurückweisen.
 
 ## § 471
 <!-- {"label":"§ 471","id":"NOR40093576","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -3919,10 +3965,10 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 ## § 475
 <!-- {"label":"§ 475","id":"NOR40093944","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 475. (1) Wird das Urteil des Bezirksgerichtes wegen eines der im § 468 Abs. 1 unter Z. 1 und 3 angeführten Nichtigkeitsgründe aufgehoben, so verweist der Gerichtshof die Sache zu neuer Verhandlung an das Bezirksgericht, das das Urteil gefällt hat, oder an ein anderes Bezirksgericht seines Sprengels, wenn aber das Urteil wegen örtlicher Unzuständigkeit des Bezirksgerichtes aufgehoben wird, an das örtlich zuständige Bezirksgericht. (BGBl. Nr. 423/1974, Art. I Z. 136)
-(2) Wird das Urteil des Bezirksgerichtes wegen des im § 468 Abs. 1 unter Z. 2 angeführten Nichtigkeitsgrundes aufgehoben, so ist die Sache nicht an das zuständige Gericht zu verweisen. Es obliegt vielmehr dem Ankläger, binnen vierzehn Tagen (§§ 27 und 46) die zur Einleitung des gesetzlichen Verfahrens erforderlichen Anträge zu stellen. (BGBl. Nr. 423/1974, Art. I Z. 136)
-(3) Hat das Bezirksgericht bezüglich einer Tatsache, auf die sich die Anklage bezieht, mit Unrecht seine Nichtzuständigkeit ausgesprochen oder die Anklage nicht vollständig erledigt (§ 281 Abs. 1 Z. 6 und 7), so trägt ihm der Gerichtshof auf, sich der Verhandlung und Urteilsfällung zu unterziehen, die sich in letztem Fall auf die unerledigt gebliebenen Anklagepunkte zu beschränken hat.
-(4) Hat das Bezirksgericht das Vorliegen der Voraussetzungen für eine Einstellung des Strafverfahrens nach dem IXa. Hauptstück (§ 90b) zu Unrecht nicht angenommen, so verweist der Gerichtshof die Sache an dasselbe oder an ein anderes Bezirksgericht mit dem Auftrag, nach diesem Hauptstück vorzugehen.
+§ 475. (1) Wird das Urteil des Bezirksgerichtes wegen eines der im § 468 Abs. 1 unter Z. 1 und 3 angeführten Nichtigkeitsgründe aufgehoben, so verweist das Landesgericht die Sache zu neuer Verhandlung an das Bezirksgericht, das das Urteil gefällt hat, oder an ein anderes Bezirksgericht seines Sprengels, wenn aber das Urteil wegen örtlicher Unzuständigkeit des Bezirksgerichtes aufgehoben wird, an das örtlich zuständige Bezirksgericht.
+(2) Wird das Urteil des Bezirksgerichtes wegen des im § 468 Abs. 1 unter Z. 2 angeführten Nichtigkeitsgrundes aufgehoben, so ist die Sache nicht an das zuständige Gericht zu verweisen. Für das weitere Verfahren gilt § 263 Abs. 4 sinngemäß.
+(3) Hat das Bezirksgericht bezüglich einer Tatsache, auf die sich die Anklage bezieht, mit Unrecht seine Nichtzuständigkeit ausgesprochen oder die Anklage nicht vollständig erledigt (§ 281 Abs. 1 Z. 6 und 7), so trägt ihm das Landesgericht auf, sich der Verhandlung und Urteilsfällung zu unterziehen, die sich in letztem Fall auf die unerledigt gebliebenen Anklagepunkte zu beschränken hat.
+(4) Hat das Bezirksgericht das Vorliegen der Voraussetzungen für eine Einstellung des Strafverfahrens nach dem 11. Hauptstück (§ 199) oder § 37 SMG zu Unrecht nicht angenommen, so verweist das Landesgericht die Sache an dasselbe oder an ein anderes Bezirksgericht mit dem Auftrag, nach den entsprechenden Bestimmungen vorzugehen.
 
 ## § 476
 <!-- {"label":"§ 476","id":"NOR12030809","since":"1975-12-31"} -->
@@ -4090,10 +4136,10 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 ## § 502
 <!-- {"label":"§ 502","id":"NOR40093945","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-§ 502. (1) Auch militärische Kommanden sowie jene Soldaten, die dem für die militärische Sicherheit und Ordnung im Standort oder in der Unterkunft verantwortlichen Kommandanten (Ortskommandanten oder Unterkunftskommandanten) zum Zwecke der Besorgung dieser Aufgaben unterstellt sind, und, soweit sie nicht schon zu diesem Personenkreis zählen, Wachen können die vorläufige Verwahrung (§ 177) des einer strafbaren Handlung Verdächtigen zum Zwecke der Vorführung vor den Untersuchungsrichter vornehmen,
-- 1. wenn der Verdächtige auf einer militärischen Liegenschaft auf frischer Tat betreten wird oder
-- 2. wenn der Verdächtige Soldat ist, einer der im § 175 Abs. 1 Z. 2 bis 4 angeführten Umstände vorliegt und die vorläufige Einholung des richterlichen Befehls wegen Gefahr im Verzug nicht tunlich ist.
-(2) § 177 Abs. 2 bis 4 gilt dem Sinne nach.
+§ 502. (1) Auch militärische Kommanden sowie jene Soldaten, die dem für die militärische Sicherheit und Ordnung im Standort oder in der Unterkunft verantwortlichen Kommandanten (Garnisonskommandanten oder Kasernkommandanten) zum Zwecke der Besorgung dieser Aufgaben unterstellt sind, und, soweit sie nicht schon zu diesem Personenkreis zählen, Wachen können die Festnahme (§ 170) des Beschuldigten vornehmen,
+- 1. wenn der Beschuldigte auf einer militärischen Liegenschaft auf frischer Tat betreten wird oder
+- 2. wenn der Beschuldigte Soldat ist, einer der in § 170 Abs. 1 Z. 2 bis 4 angeführten Umstände vorliegt und wegen Gefahr im Verzug eine vom Gericht bewilligte Anordnung der Staatsanwaltschaft nicht rechtzeitig eingeholt werden kann.
+(2) §§ 170 Abs. 3 und 172 gelten dem Sinne nach.
 
 ## § 503
 <!-- {"label":"§ 503","id":"NOR40093596","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -4179,6 +4225,18 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 **Verweisungen**
 § 515. (1) Verweisungen in diesem Gesetz auf andere Rechtsvorschriften des Bundes oder auf unmittelbar anwendbare Rechtsakte der Europäischen Gemeinschaft sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten des Strafprozessreformgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 (2) Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 516
+<!-- {"label":"§ 516","id":"NOR40093946","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+
+**Übergangsbestimmungen**
+§ 516. (1) Die durch das Strafprozessreformgesetz und das Bundesgesetz, BGBl. I Nr. 93/2007, geänderten Verfahrensbestimmungen dieses Bundesgesetzes sind in Strafverfahren nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
+(1a) Die Bestimmungen der §§ 31 Abs. 3, 82 Abs. 3, 83 Abs. 2, 133 Abs. 2, 139 Abs. 2, 153 Abs. 4, 265 Abs. 1, 285e, 288 Abs. 2 Z 2a, 381 Abs. 3 Z 3, 390 Abs. 1, 409 Abs. 3, 470 Z 3, 475 Abs. 4 und 502 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 109/2007 treten mit 1. Jänner 2008 in Kraft.
+(1b) Die Bestimmungen der §§ 19 Abs. 1 Z 3, 21a (Anm.: richtig: § 20a), 28a und 100a in der Fassung des Bundesgesetzes, BGBl. I Nr. 109/2007 treten mit 1. Jänner 2009 in Kraft, wobei die Regelungen über die Zuständigkeit der KStA für die Verfolgung von strafbaren Handlungen gemäß § 21a Abs. 1 (Anm.: richtig: § 20a Abs. 1) gelten, die nach diesem Zeitpunkt begangen werden.
+(2) Zum Zeitpunkt des In-Kraft-Tretens des Strafprozessreformgesetzes bei Gericht anhängige Anträge auf gerichtliche Vorerhebungen sind nach den durch das Strafprozessreformgesetz aufgehobenen Verfahrensbestimmungen zu erledigen. Wäre für die Erledigung nach den durch das Strafprozessreformgesetz aufgehobenen Bestimmungen eine Anordnung oder Genehmigung der Ratskammer erforderlich, so tritt an ihre Stelle der gemäß § 31 Abs. 1 Z 2 zuständige Einzelrichter des Landesgerichts. Über sonstige Anträge, Entscheidungen und Beschwerden, für deren Erledigung die Ratskammer gemäß den durch das Strafprozessreformgesetz und das Strafprozessreformbegleitgesetz I geänderten Verfahrensbestimmungen zuständig wäre, obliegt an ihrer Stelle dem Landesgericht als Senat von drei Richtern gemäß § 31 Abs. 5, das nach den neuen Verfahrensbestimmungen vorzugehen hat. Voruntersuchungen werden mit dem In-Kraft-Treten des Strafprozessreformgesetzes von Gesetzes wegen beendet. Das Gericht hat die Akten, nachdem es die allenfalls zur Entscheidung über die Fortsetzung der Untersuchungshaft erforderlichen Verfügungen und Entscheidungen getroffen hat, der Staatsanwaltschaft zu übersenden. In Verfahren, die nur auf Verlangen des Verletzten zu verfolgen sind, ist der Privatankläger vom Gericht mit Beschluss aufzufordern, binnen angemessen festzusetzender Frist die Anklageschrift oder einen selbstständigen Antrag auf Erlassung vermögensrechtlicher Anordnungen nach § 445 einzubringen (§ 71 Abs. 6).
+(3) An die Stelle eines Antrags auf Strafverfolgung tritt die Ermächtigung nach § 92. Diese gilt als erteilt, wenn ein Antrag auf Strafverfolgung gestellt wurde.
+(4) Am 31. 12. 2007 bestehende Eintragungen von Personen im Sinne des § 39 Abs. 3 dritter Satz in der vor Inkrafttreten des Strafprozessreformgesetzes geltenden Fassung in die Verteidigerliste bleiben aufrecht; die dort eingetragenen Personen gelten bis zur Vollendung ihres 70. Lebensjahres im Sinne des § 48 Abs. 1 Z 4 als gesetzlich zur Vertretung im Strafverfahren berechtigte Personen. Vor diesem Zeitpunkt erteilte Mandate berechtigen bis zur rechtskräftigen Beendigung des zu Grunde liegenden Verfahrens zur Ausübung der Verteidigung in diesem Verfahren. § 39 Abs. 3 in der vor Inkrafttreten des Strafprozessreformgesetzes geltenden Fassung ist für diese Eintragungen weiterhin anzuwenden.
+(5) Verfahren, in denen Anträge auf gerichtliche Vorerhebungen anhängig gemacht wurden und die zum Zeitpunkt des Inkrafttretens des Strafprozessreformgesetzes gemäß den durch das Strafprozessreformbegleitgesetz I, BGBl. I Nr. 93/2007, aufgehobenen Bestimmungen der §§ 412 oder 452 Z 2 abgebrochen wurden, sind nach Ausforschung eines Beschuldigten der Staatsanwaltschaft zu übertragen, die sodann das Verfahren gemäß § 197 nach den neuen Verfahrensbestimmungen fortzusetzen hat.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

@@ -211,15 +211,15 @@ sind auch diese Vermögensvorteile bei der Festsetzung des abzuschöpfenden Betr
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40093636","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Unterbringung in einer Anstalt für gefährliche Rückfallstäter
+**Unterbringung in einer Anstalt für gefährliche Rückfallstäter**
 § 23. (1) Wird jemand nach Vollendung des vierundzwanzigsten Lebensjahres zu einer mindestens zweijährigen Freiheitsstrafe verurteilt, so hat das Gericht zugleich seine Unterbringung in einer Anstalt für gefährliche Rückfallstäter anzuordnen,
-- 1. wenn die Verurteilung ausschließlich oder überwiegend wegen einer oder mehrerer vorsätzlicher strafbarer Handlungen gegen Leib und Leben, gegen die Freiheit, gegen fremdes Vermögen unter Anwendung oder Androhung von Gewalt gegen eine Person, gegen die Sittlichkeit, nach § 28 Abs. 2 bis 5 des Suchtmittelgesetzes oder wegen einer oder mehrerer vorsätzlicher gemeingefährlicher strafbarer Handlungen erfolgt,
-- 2. wenn er bereits zweimal ausschließlich oder überwiegend wegen Handlungen der in Z. 1 genannten Art zu Freiheitsstrafen in der Dauer von jeweils mehr als sechs Monaten verurteilt worden ist und deshalb vor Begehung der nunmehr abgeurteilten Handlungen, jedoch nach Vollendung des neunzehnten Lebensjahres mindestens achtzehn Monate in Strafhaft zugebracht hat und
-- 3. wenn zu befürchten ist, daß er wegen seines Hanges zu strafbaren Handlungen der in Z. 1 genannten Art oder weil er seinen Lebensunterhalt überwiegend durch solche strafbare Handlungen zu gewinnen pflegt, sonst weiterhin solche strafbare Handlungen mit schweren Folgen begehen werde.
+- 1. wenn die Verurteilung ausschließlich oder überwiegend wegen einer oder mehrerer vorsätzlicher strafbarer Handlungen gegen Leib und Leben, gegen die Freiheit, gegen fremdes Vermögen unter Anwendung oder Androhung von Gewalt gegen eine Person, gegen die sexuelle Integrität und Selbstbestimmung, nach § 28a des Suchtmittelgesetzes oder wegen einer oder mehrerer vorsätzlicher gemeingefährlicher strafbarer Handlungen erfolgt,
+- 2. wenn er bereits zweimal ausschließlich oder überwiegend wegen Handlungen der in Z 1 genannten Art zu Freiheitsstrafen in der Dauer von jeweils mehr als sechs Monaten verurteilt worden ist und deshalb vor Begehung der nunmehr abgeurteilten Handlungen, jedoch nach Vollendung des neunzehnten Lebensjahres mindestens achtzehn Monate in Strafhaft zugebracht hat und
+- 3. wenn zu befürchten ist, daß er wegen seines Hanges zu strafbaren Handlungen der in Z 1 genannten Art oder weil er seinen Lebensunterhalt überwiegend durch solche strafbare Handlungen zu gewinnen pflegt, sonst weiterhin solche strafbare Handlungen mit schweren Folgen begehen werde.
 (2) Von der Unterbringung ist abzusehen, wenn die Voraussetzungen für die Unterbringung des Rechtsbrechers in einer Anstalt für geistig abnorme Rechtsbrecher vorliegen.
-(3) Die Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 oder in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher steht der Strafhaft (Abs. 1 Z. 2) insoweit gleich, als die Zeit der Anhaltung auf die Strafe anzurechnen ist.
+(3) Die Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 oder in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher steht der Strafhaft (Abs. 1 Z 2) insoweit gleich, als die Zeit der Anhaltung auf die Strafe anzurechnen ist.
 (4) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrer Verbüßung bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist erst mit Rechtskraft des Urteils.
-(5) Ausländische Verurteilungen sind zu berücksichtigen, wenn die Voraussetzungen des § 73 vorliegen und anzunehmen ist, daß der Täter auch von einem inländischen Gericht zu einer Freiheitsstrafe von mehr als sechs Monaten verurteilt worden wäre und die zur Erfüllung der Voraussetzungen des Abs. 1 Z. 2 erforderliche Zeit in Strafhaft zugebracht hätte.
+(5) Ausländische Verurteilungen sind zu berücksichtigen, wenn die Voraussetzungen des § 73 vorliegen und anzunehmen ist, daß der Täter auch von einem inländischen Gericht zu einer Freiheitsstrafe von mehr als sechs Monaten verurteilt worden wäre und die zur Erfüllung der Voraussetzungen des Abs. 1 Z 2 erforderliche Zeit in Strafhaft zugebracht hätte.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12029566","since":"1975-01-01"} -->
@@ -446,13 +446,13 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40093637","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Bedingte Entlassung aus einer Freiheitsstrafe
-§ 46. (1) Hat ein Rechtsbrecher die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, wenn anzunehmen ist, daß es nicht der Vollstreckung des Strafrestes bedarf, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten.
-(2) Hat ein Rechtsbrecher zwei Drittel der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, es sei denn, daß besondere Gründe befürchten lassen, der Rechtsbrecher werde in Freiheit weitere strafbare Handlungen begehen.
-(2a) Ist die Freiheitsstrafe wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden, so beträgt die mindestens zu verbüßende Strafzeit (Abs. 1 und 2) einen Monat.
-(3) Bei jeder Entscheidung über eine bedingte Entlassung sind die Person des Rechtsbrechers, sein Vorleben, seine Aussichten auf ein redliches Fortkommen und seine Aufführung während der Vollstreckung sowie der Umstand zu berücksichtigen, ob es aus besonderen Gründen der Vollstreckung des Strafrestes bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Gegebenenfalls ist die bedingte Entlassung nur in Verbindung mit anderen Maßnahmen auszusprechen.
-(4) Verbüßt ein Rechtsbrecher mehrere Freiheitsstrafen, so ist ihre Gesamtdauer maßgebend, sofern sie unmittelbar nacheinander verbüßt oder lediglich durch Zeiten unterbrochen werden, in denen er sonst auf behördliche Anordnung angehalten wird. Nach § 43a Abs. 3 und 4 nicht bedingt nachgesehene Teile einer Strafe bleiben jedoch außer Betracht. Eine bedingte Entlassung aus einem solchen Strafteil ist ausgeschlossen.
-(5) Ein Rechtsbrecher, der zu einer lebenslangen Freiheitsstrafe verurteilt worden ist, darf nicht bedingt entlassen werden, bevor er fünfzehn Jahre verbüßt hat. Trifft diese Voraussetzung zu, so ist er gleichwohl nur dann bedingt zu entlassen, wenn nach seiner Person, seinem Vorleben, seinen Aussichten auf ein redliches Fortkommen und seiner Aufführung während der Vollstreckung anzunehmen ist, daß er in Freiheit keine weiteren strafbaren Handlungen begehen werde und es trotz der Schwere der Tat nicht der weiteren Vollstreckung bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
+**Bedingte Entlassung aus einer Freiheitsstrafe**
+§46. (1) Hat ein Verurteilter die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe oder des nicht bedingt nachgesehenen Teils einer solchen Strafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, sobald unter Berücksichtigung der Wirkung von Maßnahmen gemäß §§50 bis 52 anzunehmen ist, dass der Verurteilte durch die bedingte Entlassung nicht weniger als durch die weitere Verbüßung der Strafe von der Begehung strafbarer Handlungen abgehalten wird.
+(2) Hat ein Verurteilter die Hälfte, aber noch nicht zwei Drittel einer Freiheitsstrafe verbüßt, so ist er trotz Vorliegens der Voraussetzungen nach Abs.1 solange nicht bedingt zu entlassen, als es im Hinblick auf die Schwere der Tat ausnahmsweise des weiteren Vollzuges der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
+(3) Ist die Freiheitsstrafe wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden, so beträgt die mindestens zu verbüßende Strafzeit (Abs.1) einen Monat.
+(4) Bei Entscheidungen nach Abs.1 ist auf den Umstand Bedacht zu nehmen, inwieweit durch den bisherigen Vollzug der Strafe, insbesondere auch durch eine während des Vollzugs begonnene freiwillige Behandlung im Sinne von §51 Abs.3, die der Verurteilte in Freiheit fortzusetzen bereit ist, eine Änderung der Verhältnisse, unter denen die Tat begangen wurde, eingetreten ist, oder durch Maßnahmen gemäß §§50 bis 52 erreicht werden kann.
+(5) Verbüßt ein Verurteilter mehrere Freiheitsstrafen, Strafteile oder Strafreste, so ist ihre Gesamtdauer maßgebend, sofern sie unmittelbar nacheinander verbüßt oder lediglich durch Zeiten unterbrochen werden, in denen er sonst auf behördliche Anordnung angehalten wird. Nach spätestens fünfzehn Jahren ist jedoch in jedem Fall über die bedingte Entlassung zu entscheiden. Wurde auf eine Zusatzstrafe erkannt (§§31, 40), so sind auch bei unterbrochenem Vollzug alle Strafen maßgebend, auf die beim Ausspruch der Zusatzstrafe Bedacht zu nehmen war; wurde der Verurteilte aus einer dieser Strafen bedingt entlassen, so ist die tatsächlich in Haft zugebrachte Zeit maßgebend.
+(6) Ein zu einer lebenslangen Freiheitsstrafe Verurteilter darf nur bedingt entlassen werden, wenn er mindestens fünfzehn Jahre verbüßt hat und anzunehmen ist, dass er keine weiteren strafbaren Handlungen begehen werde.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12029590","since":"1975-01-01"} -->
@@ -467,23 +467,28 @@ Bedingte Entlassung aus einer Freiheitsstrafe
 <!-- {"label":"§ 48","id":"NOR40093638","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 Probezeiten
-§ 48. (1) Die Probezeit bei der bedingten Entlassung aus einer Freiheitsstrafe ist mit mindestens einem Jahr und höchstens drei Jahren zu bemessen. Übersteigt der bedingt erlassene Strafrest drei Jahre, so beträgt die Probezeit fünf Jahre. Bei der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe beträgt die Probezeit zehn Jahre.
+§ 48. (1) Die Probezeit bei der bedingten Entlassung aus einer Freiheitsstrafe ist mit mindestens einem Jahr und höchstens drei Jahren zu bemessen. Übersteigt der bedingt erlassene Strafrest drei Jahre, so beträgt die Probezeit fünf Jahre. Bei der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe beträgt die Probezeit zehn Jahre. Erweist sich die Fortsetzung einer Behandlung im Sinne von § 51 Abs. 3, zu der sich der Verurteilte bereit erklärt hat, als notwendig, um eine bedingte Entlassung rechtfertigen zu können (§ 46 Abs. 4), so ist die Probezeit mit mindestens einem und höchstens fünf Jahren zu bemessen.
 (2) Die Probezeit bei der Entlassung aus einer Anstalt für geistig abnorme Rechtsbrecher und aus einer Anstalt für gefährliche Rückfallstäter beträgt zehn Jahre, ist die der Unterbringung zugrunde liegende strafbare Handlung aber mit keiner strengeren Strafe als einer Freiheitsstrafe von zehn Jahren bedroht, nur fünf Jahre. Bei der Entlassung aus einer Anstalt für entwöhnungsbedürftige Rechtsbrecher ist die Probezeit mindestens mit einem und höchstens mit fünf Jahren zu bestimmen.
 (3) Wird die bedingte Nachsicht des Strafrestes oder die bedingte Entlassung aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nicht widerrufen, so ist sie für endgültig zu erklären. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt oder die vorbeugende Maßnahme vollzogen ist, sind in einem solchen Fall ab der bedingten Entlassung aus der Strafe oder aus der vorbeugenden Maßnahme zu berechnen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40093639","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Berechnung der Probezeiten
-§ 49. Die Probezeit beginnt mit der Rechtskraft der Entscheidung, mit der die bedingte Nachsicht (§§ 43 bis 45) oder die bedingte Entlassung (§§ 46 und 47) ausgesprochen worden ist. Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, werden in die Probezeit nicht eingerechnet.
+**Berechnung der Probezeiten**
+§ 49. Die Probezeit beginnt mit der Rechtskraft der Entscheidung, mit der die bedingte Nachsicht (§§ 43 bis 45) oder die bedingte Entlassung (§§ 46 und 47) ausgesprochen worden ist. Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, werden in die Probezeit nicht eingerechnet. Wird ein Verurteilter aus dem nicht bedingt nachgesehenen Teil einer Freiheitsstrafe vor Ablauf der für den bedingt nachgesehenen Strafteil bestimmten Probezeit bedingt entlassen, so laufen beide Probezeiten nur gemeinsam ab.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40093640","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 Erteilung von Weisungen und Anordnung der Bewährungshilfe
-§ 50. (1) Wird einem Rechtsbrecher die Strafe oder die mit Freiheitsentziehung verbundene vorbeugende Maßnahme bedingt nachgesehen oder wird er aus einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen, so hat das Gericht ihm Weisungen zu erteilen oder die Bewährungshilfe anzuordnen, soweit das notwendig oder zweckmäßig ist, um den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Wird ein Rechtsbrecher wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat bedingt entlassen, so ist stets Bewährungshilfe anzuordnen, es sei denn, dass nach der Art der Tat, der Person des Rechtsbrechers und seinem Vorleben anzunehmen ist, dass er auch ohne eine solche Anordnung keine weiteren strafbaren Handlungen begehen werde. Ordnet das Gericht die Bewährungshilfe an, so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für Bewährungshilfe dem Rechtsbrecher einen Bewährungshelfer zu bestellen und diesen dem Gericht bekanntzugeben.
-(1a) Abs. 1 gilt entsprechend, wenn der Ausspruch der Strafe für eine Probezeit vorbehalten wird (§ 13 des Jugendgerichtsgesetzes 1988) oder die Einleitung des Vollzuges einer Freiheitsstrafe, die wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden ist, nach § 6 Abs. 1 Z 2 lit. a des Strafvollzugsgesetzes oder nach § 52 des Jugendgerichtsgesetzes 1988 für die Dauer von mehr als drei Monaten aufgeschoben wird.
-(2) Weisungen sowie die Anordnung der Bewährungshilfe gelten für die Dauer des vom Gericht bestimmten Zeitraumes, höchstens jedoch bis zum Ende der Probezeit, soweit sie nicht vorher aufgehoben oder gegenstandslos werden.
+§ 50. (1) Wird einem Rechtsbrecher die Strafe oder die mit Freiheitsentziehung verbundene vorbeugende Maßnahme bedingt nachgesehen oder wird er aus einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen, so hat das Gericht ihm Weisungen zu erteilen oder Bewährungshilfe anzuordnen, soweit das notwendig oder zweckmäßig ist, um den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Dasselbe gilt, wenn der Ausspruch der Strafe für eine Probezeit vorbehalten wird (§ 13 des Jugendgerichtsgesetzes 1988) oder die Einleitung des Vollzuges einer Freiheitsstrafe, die wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden ist, nach § 6 Abs. 1 Z 2 lit. a des Strafvollzugsgesetzes oder nach § 52 des Jugendgerichtsgesetzes 1988 für die Dauer von mehr als drei Monaten aufgeschoben wird.
+(2) Bewährungshilfe ist stets anzuordnen, wenn ein Verurteilter
+- 1. vor Verbüßung von zwei Dritteln einer Freiheitsstrafe (§ 46 Abs. 1),
+- 2. aus einer Freiheitsstrafe wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat,
+- 3. aus einer mehr als fünfjährigen Freiheitsstrafe oder
+- 4. aus lebenslanger Freiheitsstrafe
+bedingt entlassen wird. In den Fällen der Z 1 bis 2 ist von der Anordnung der Bewährungshilfe nur abzusehen, wenn nach der Art der Tat, der Person des Rechtsbrechers und seiner Entwicklung angenommen werden kann, dass er auch ohne eine solche Anordnung keine weiteren strafbaren Handlungen begehen werde.
+(3) Weisungen sowie die Anordnung der Bewährungshilfe gelten für die Dauer des vom Gericht bestimmten Zeitraums, höchstens jedoch bis zum Ende der Probezeit, soweit sie nicht vorher aufgehoben oder gegenstandslos werden. Im Fall des Abs. 2 Z 3 ist Bewährungshilfe zumindest für das erste Jahr und im Fall der Abs. 2 Z 4 zumindest für die ersten drei Jahre nach der Entlassung anzuordnen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12039041","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -500,20 +505,20 @@ einer medizinischen Behandlung zu unterziehen, die einen operativen Eingriff umf
 <!-- {"label":"§ 52","id":"NOR40093641","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 Bewährungshilfe
-§ 52. (1) Der Bewährungshelfer hat sich mit Rat und Tat darum zu bemühen, dem Rechtsbrecher zu einer Lebensführung und Einstellung zu verhelfen, die diesen in Zukunft von der Begehung mit Strafe bedrohter Handlungen abzuhalten vermag. Soweit es dazu nötig ist, hat er ihn auf geeignete Weise bei seinen Bemühungen zu unterstützen, wesentliche Lebensbedürfnisse zu decken, insbesondere Unterkunft und Arbeit zu finden.
+§ 52. (1) Ordnet das Gericht die Bewährungshilfe an, so hat der Leiter der zuständigen Geschäftsstelle für Bewährungshilfe dem Rechtsbrecher einen Bewährungshelfer zu bestellen und diesen dem Gericht bekanntzugeben. Der Bewährungshelfer hat sich mit Rat und Tat darum zu bemühen, dem Rechtsbrecher zu einer Lebensführung und Einstellung zu verhelfen, die diesen in Zukunft von der Begehung mit Strafe bedrohter Handlungen abzuhalten vermag. Soweit es dazu nötig ist, hat er ihn auf geeignete Weise bei seinen Bemühungen zu unterstützen, wesentliche Lebensbedürfnisse zu decken, insbesondere Unterkunft und Arbeit zu finden.
 (2) Der Bewährungshelfer hat dem Gericht über seine Tätigkeit und seine Wahrnehmungen zu berichten,
 - 1. soweit dies das Gericht verlangt oder es erforderlich oder zweckmäßig ist, um den Zweck der Bewährungshilfe zu erreichen,
 - 2. wenn Anlaß besteht, die Bewährungshilfe aufzuheben,
 - 3. in jedem Fall aber sechs Monate nach Anordnung der Bewährungshilfe sowie bei deren Beendigung.
-(3) Das Gericht hat während der Probezeit die Bewährungshilfe auch nachträglich anzuordnen oder sie aufzuheben, soweit dies nach § 50 geboten erscheint.
+(3) Das Gericht hat während der Probezeit die Bewährungshilfe auch nachträglich anzuordnen oder sie aufzuheben, soweit dies nach § 50 geboten erscheint. In den Fällen des § 50 Abs. 2 Z 1 bis 3 ist jedenfalls nach Ablauf eines Jahres seit der Entlassung nach Einholung eines Berichtes des Bewährungshelfers und einer Stellungnahme des Leiters der zuständigen Geschäftsstelle für Bewährungshilfe zu entscheiden, ob die Anordnung der Bewährungshilfe weiterhin notwendig oder zweckmäßig ist.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40093642","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 Widerruf der bedingten Strafnachsicht und der bedingten Entlassung
 aus einer Freiheitsstrafe
-§ 53. (1) Wird der Rechtsbrecher wegen einer während der Probezeit begangenen strafbaren Handlung verurteilt, so hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung aus einer Freiheitsstrafe zu widerrufen und die Strafe, den Strafteil oder den Strafrest vollziehen zu lassen, wenn dies in Anbetracht der neuerlichen Verurteilung zusätzlich zu dieser geboten erscheint, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten. Eine strafbare Handlung, die der Rechtsbrecher in der Zeit zwischen der Entscheidung erster Instanz und der Rechtskraft der Entscheidung über die Gewährung der bedingten Strafnachsicht oder der bedingten Entlassung oder während einer behördlichen Anhaltung, die in die Probezeit nicht einzurechnen ist (§ 49), begangen hat, steht einer in der Probezeit verübten strafbaren Handlung gleich.
-(2) Wenn der Rechtsbrecher während des vom Gericht bestimmten Zeitraumes eine Weisung trotz förmlicher Mahnung mutwillig nicht befolgt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht, hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung zu widerrufen und die Strafe oder den Strafrest vollziehen zu lassen, wenn dies nach den Umständen geboten erscheint, um den Rechtsbrecher von der Begehung strafbarer Handlungen abzuhalten.
+§ 53. (1) Wird der Rechtsbrecher wegen einer während der Probezeit begangenen strafbaren Handlung verurteilt, so hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung aus einer Freiheitsstrafe zu widerrufen und die Strafe, den Strafteil oder den Strafrest vollziehen zu lassen, wenn dies in Anbetracht der neuerlichen Verurteilung zusätzlich zu dieser geboten erscheint, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten. Die bedingte Nachsicht des Teiles einer Freiheitsstrafe und die bedingte Entlassung aus dem nicht bedingt nachgesehenen Strafteil können nur gemeinsam widerrufen werden. Im Fall des Widerrufs der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe steht der Strafrest hinsichtlich der zeitlichen Voraussetzungen für eine abermalige bedingte Entlassung einer Freiheitsstrafe von zehn Jahren gleich. Eine strafbare Handlung, die der Rechtsbrecher in der Zeit zwischen der Entscheidung erster Instanz und der Rechtskraft der Entscheidung über die Gewährung der bedingten Strafnachsicht oder der bedingten Entlassung oder während einer behördlichen Anhaltung, die in die Probezeit nicht einzurechnen ist (§ 49), begangen hat, steht einer in der Probezeit verübten strafbaren Handlung gleich.
+(2) Wenn der Rechtsbrecher während des vom Gericht bestimmten Zeitraumes eine Weisung trotz förmlicher Mahnung mutwillig nicht befolgt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht, hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung zu widerrufen und die Strafe oder den Strafrest vollziehen zu lassen, wenn dies nach den Umständen geboten erscheint, um den Rechtsbrecher von der Begehung strafbarer Handlungen abzuhalten. Abs. 1 Satz 2 und 3 gilt entsprechend.
 (3) Wird in den Fällen der Abs. 1 und 2 die bedingte Strafnachsicht oder Entlassung nicht widerrufen, so kann das Gericht die Probezeit, falls sie kürzer bestimmt war, bis auf höchstens fünf Jahre verlängern; im Falle der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe kann das Gericht die Probezeit bis auf höchstens fünfzehn Jahre verlängern. Zugleich hat es zu prüfen, ob und welche Weisungen neu zu erteilen sind und ob, falls das noch nicht geschehen sein sollte, Bewährungshilfe anzuordnen ist.
 (4) Bestehen gegen Ende der ursprünglichen oder verlängerten Probezeit nach bedingter Entlassung aus einer lebenslangen Freiheitsstrafe sonst besondere Gründe zur Annahme, dass es einer weiteren Erprobung des Rechtsbrechers bedarf, so kann das Gericht die Probezeit um höchstens drei Jahre verlängern. Eine wiederholte Verlängerung ist zulässig.
 
@@ -632,13 +637,13 @@ in allen übrigen Fällen.
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40093643","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze
-des Tatorts bestraft werden
+**Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze**
+**des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
 - 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§ 124), Hochverrat (§ 242), Vorbereitung eines Hochverrats (§ 244), staatsfeindliche Verbindungen (§ 246), Angriffe auf oberste Staatsorgane (§§ 249 bis 251), Landesverrat (§§ 252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§ 259 und 260);
-- 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Z. 4) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter begeht;
-- 3. falsche Beweisaussage vor Gericht (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
-- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), grenzüberschreitender Prostitutionshandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28 Abs. 2 bis 5, 31 Abs. 2 sowie 32 Abs. 2 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Z 4) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter begeht;
+- 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
+- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), grenzüberschreitender Prostitutionshandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
 - 4a. schwerer sexueller Mißbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen nach § 207b Abs. 2 und 3 und Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
 - 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
 - 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
@@ -738,15 +743,15 @@ des Tatorts bestraft werden
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40093644","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Andere Begriffsbestimmungen
+**Andere Begriffsbestimmungen**
 § 74. (1) Im Sinn dieses Bundesgesetzes ist
 - 1. unmündig: wer das vierzehnte Lebensjahr noch nicht vollendet hat;
 - 2. (Anm.: aufgehoben durch BGBl. I Nr. 19/2001)
 - 3. minderjährig: wer das achtzehnte Lebensjahr noch nicht vollendet hat;
 - 4. Beamter: jeder, der bestellt ist, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes, ausgenommen einer Kirche oder Religionsgesellschaft, als deren Organ allein oder gemeinsam mit einem anderen Rechtshandlungen vorzunehmen, oder sonst mit Aufgaben der Bundes-, Landes- oder Gemeindeverwaltung betraut ist; als Beamter gilt auch, wer nach einem anderen Bundesgesetz oder auf Grund einer zwischenstaatlichen Vereinbarung bei einem Einsatz im Inland einem österreichischen Beamten gleichgestellt ist;
-- 4a. Beamter eines anderen Mitgliedstaates der Europäischen Union: jeder, der nach dem Strafrecht eines anderen Mitgliedstaates der Europäischen Union Beamter oder Amtsträger ist und auch bei sinngemäßer Anwendung der Z 4 Beamter wäre;
-- 4b. Gemeinschaftsbeamter: jeder, der Beamter oder Vertragsbediensteter im Sinne des Statuts der Beamten der Europäischen Gemeinschaften oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften ist oder der den Europäischen Gemeinschaften von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Gemeinschaften entsprechen; Gemeinschaftsbeamte sind auch die Mitglieder von Einrichtungen, die nach den Verträgen zur Gründung der Europäischen Gemeinschaften errichtet wurden, und die Bediensteten dieser Einrichtungen, die Mitglieder der Kommission, des Gerichtshofs und des Rechnungshofs der Europäischen Gemeinschaften sowie die Organwalter und Bediensteten des Europäischen Polizeiamtes (Europol);
-- 4c. ausländischer Beamter: jeder, der in einem anderen Staat ein Amt in der Gesetzgebung, Verwaltung oder Justiz innehat, der eine öffentliche Aufgabe für einen anderen Staat oder eine Behörde oder ein öffentliches Unternehmen eines solchen wahrnimmt oder der Beamter oder Bevollmächtigter einer internationalen Organisation ist;
+- 4a. Amtsträger: jeder, der für Österreich, für einen anderen Staat oder für eine internationale Organisation ein Amt in der Gesetzgebung, Verwaltung oder Justiz innehat oder sonst mit öffentlichen Aufgaben, einschließlich in öffentlichen Untenehmen, betraut ist mit Ausnahme von Mitgliedern inländischer verfassungsmäßiger Vertretungskörper;
+- 4b. Gemeinschaftsbeamter: jeder, der Beamter oder Vertragsbediensteter im Sinne des Statuts der Beamten der Europäischen Gemeinschaften oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften ist oder der den Europäischen Gemeinschaften von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Gemeinschaften entsprechen; Gemeinschaftsbeamte sind auch die Mitglieder von Einrichtungen, die nach den Verträgen zur Gründung der Europäischen Gemeinschaften errichtet wurden, und die Bediensteten dieser Einrichtungen, die Mitglieder der Kommission, des Europäischen Parlaments, des Gerichtshofs und des Rechnungshofs der Europäischen Gemeinschaften sowie die Organwalter und Bediensteten des Europäischen Polizeiamtes (Europol);
+- 4c. Schiedsrichter: jeder Entscheidungsträger eines Schiedsgerichtes im Sinne der §§ 577 ff ZPO mit Sitz im Inland oder noch nicht bestimmtem Sitz (österreichischer Schiedsrichter) oder mit Sitz im Ausland;
 - 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre oder Vermögen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
 - 6. Entgelt: jede einer Bewertung in Geld zugängliche Gegenleistung, auch wenn sie einer anderen Person zugute kommen soll als der, der sie angeboten oder gegeben wird;
 - 7. Urkunde: eine Schrift, die errichtet worden ist, um ein Recht oder ein Rechtsverhältnis zu begründen, abzuändern oder aufzuheben oder eine Tatsache von rechtlicher Bedeutung zu beweisen;
@@ -888,6 +893,7 @@ so ist der Täter nach Abs. 1 nicht zu bestrafen.
 Raufhandel
 § 91. (1) Wer an einer Schlägerei tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn die Schlägerei eine schwere Körperverletzung (§ 84 Abs. 1) eines anderen verursacht, wenn sie aber den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
 (2) Wer an einem Angriff mehrerer tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn der Angriff eine Körperverletzung eines anderen verursacht, wenn er aber eine schwere Körperverletzung eines anderen verursacht, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen, wenn er den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
+(2a) Wer an einer Schlägerei oder einem Angriff mehrerer in einem Sicherheitsbereich bei einer Sportgroßveranstaltung (§ 36b SPG) tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (3) Der Täter, dem aus der Teilnahme kein Vorwurf gemacht werden kann, ist nicht zu bestrafen.
 
 ## § 92
@@ -1144,9 +1150,10 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 ## § 118a
 <!-- {"label":"§ 118a","id":"NOR40093646","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Widerrechtlicher Zugriff auf ein Computersystem
-§ 118a. (1) Wer sich in der Absicht, sich oder einem anderen Unbefugten von in einem Computersystem gespeicherten und nicht für ihn bestimmten Daten Kenntnis zu verschaffen und dadurch, dass er die Daten selbst benützt, einem anderen, für den sie nicht bestimmt sind, zugänglich macht oder veröffentlicht, sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, zu einem Computersystem, über das er nicht oder nicht allein verfügen darf, oder zu einem Teil eines solchen Zugang verschafft, indem er spezifische Sicherheitsvorkehrungen im Computersystem verletzt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+**Widerrechtlicher Zugriff auf ein Computersystem**
+§ 118a. (1) Wer sich in der Absicht, sich oder einem anderen Unbefugten von in einem Computersystem gespeicherten und nicht für ihn bestimmten Daten Kenntnis zu verschaffen und dadurch, dass er die Daten selbst benützt, einem anderen, für den sie nicht bestimmt sind, zugänglich macht oder veröffentlicht, sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, zu einem Computersystem, über das er nicht oder nicht allein verfügen darf, oder zu einem Teil eines solchen Zugang verschafft, indem er spezifische Sicherheitsvorkehrungen im Computersystem überwindet, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
+(3) Wer die Tat als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR40077298","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
@@ -1231,15 +1238,16 @@ Widerrechtlicher Zugriff auf ein Computersystem
 ## § 126a
 <!-- {"label":"§ 126a","id":"NOR40093647","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Datenbeschädigung
+**Datenbeschädigung**
 § 126a. (1) Wer einen anderen dadurch schädigt, daß er automationsunterstützt verarbeitete, übermittelte oder überlassene Daten, über die er nicht oder nicht allein verfügen darf, verändert, löscht oder sonst unbrauchbar macht oder unterdrückt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer durch die Tat an den Daten einen 3 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer einen 50 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Wer durch die Tat an den Daten einen 3 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer einen 50 000 Euro übersteigenden Schaden herbeiführt oder die Tat als Mitglied einer kriminellen Vereinigung begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 126b
 <!-- {"label":"§ 126b","id":"NOR40093648","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Störung der Funktionsfähigkeit eines Computersystems
-§ 126b. Wer die Funktionsfähigkeit eines Computersystems, über das er nicht oder nicht allein verfügen darf, dadurch schwer stört, dass er Daten eingibt oder übermittelt, ist, wenn die Tat nicht nach § 126a mit Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+**Störung der Funktionsfähigkeit eines Computersystems**
+§ 126b. (1) Wer die Funktionsfähigkeit eines Computersystems, über das er nicht oder nicht allein verfügen darf, dadurch schwer stört, dass er Daten eingibt oder übermittelt, ist, wenn die Tat nicht nach § 126a mit Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer durch die Tat eine längere Zeit andauernde Störung der Funktionsfähigkeit eines Computersystems herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer die Tat als Mitglied einer kriminellen Vereinigung begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 126c
 <!-- {"label":"§ 126c","id":"NOR40050382","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
@@ -1480,9 +1488,9 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 ## § 153b
 <!-- {"label":"§ 153b","id":"NOR40093650","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Förderungsmißbrauch
+**Förderungsmißbrauch**
 § 153b. (1) Wer eine ihm gewährte Förderung mißbräuchlich zu anderen Zwecken als zu jenen verwendet, zu denen sie gewährt wurde, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Nach Abs. 1 ist auch zu bestrafen, wer die Tat als leitender Angestellter (§ 309) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, der die Förderung gewährt wurde, oder zwar ohne Einverständnis mit demjenigen, dem die Förderung gewährt wurde, aber als dessen leitender Angestellter (§ 309) begeht.
+(2) Nach Abs. 1 ist auch zu bestrafen, wer die Tat als leitender Angestellter (§ 306a) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, der die Förderung gewährt wurde, oder zwar ohne Einverständnis mit demjenigen, dem die Förderung gewährt wurde, aber als dessen leitender Angestellter (§ 306a) begeht.
 (3) Wer die Tat in bezug auf einen 3 000 Euro übersteigenden Betrag begeht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (4) Wer die Tat in bezug auf einen 50 000 Euro übersteigenden Betrag begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (5) Eine Förderung ist eine Zuwendung, die zur Verfolgung öffentlicher Interessen aus öffentlichen Haushalten gewährt wird und für die keine angemessene geldwerte Gegenleistung erbracht wird; ausgenommen sind Zuwendungen mit Sozialleistungscharakter und Zuschüsse nach § 12 des Finanz-Verfassungsgesetzes 1948. Öffentliche Haushalte sind die Haushalte der Gebietskörperschaften, anderer Personen des öffentlichen Rechts, mit Ausnahme der Kirchen und Religionsgesellschaften, sowie der Gesamthaushaltsplan der Europäischen Gemeinschaften und die Haushalte, die von den Europäischen Gemeinschaften oder in deren Auftrag verwaltet werden.
@@ -1501,22 +1509,21 @@ Förderungsmißbrauch
 ## § 153d
 <!-- {"label":"§ 153d","id":"NOR40093651","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Betrügerisches Vorenthalten von Sozialversicherungsbeiträgen und
-Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz
+**Betrügerisches Vorenthalten von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz**
 § 153d. (1) Wer als Dienstgeber Beiträge zur Sozialversicherung dem berechtigten Versicherungsträger oder Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz der Bauarbeiter-Urlaubs- und Abfertigungskasse betrügerisch vorenthält, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Betrügerisch handelt, wer schon die Anmeldung zur Sozialversicherung oder die Meldung bei der Bauarbeiter-Urlaubs- und Abfertigungskasse mit dem Vorsatz vorgenommen hat, keine ausreichenden Beiträge oder Zuschläge zu leisten.
 (2) Wer Beiträge oder Zuschläge in einem 50 000 Euro übersteigenden Ausmaß vorenthält, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(3) Nach Abs. 1 und 2 ist gleich einem Dienstgeber zu bestrafen, wer die Tat als leitender Angestellter (§ 309) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, oder zwar ohne Einverständnis mit dem Dienstgeber, aber als dessen leitender Angestellter (§ 309) begeht.
+(3) Nach Abs. 1 und 2 ist gleich einem Dienstgeber zu bestrafen, wer die Tat als leitender Angestellter (§ 306a) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, oder zwar ohne Einverständnis mit dem Dienstgeber, aber als dessen leitender Angestellter (§ 306a) begeht.
 
 ## § 153e
 <!-- {"label":"§ 153e","id":"NOR40093652","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Organisierte Schwarzarbeit
+**Organisierte Schwarzarbeit**
 § 153e. (1) Wer gewerbsmäßig
 - 1. Personen zur selbstständigen oder unselbstständigen Erwerbstätigkeit ohne die erforderliche Anmeldung zur Sozialversicherung oder ohne die erforderliche Gewerbeberechtigung anwirbt, vermittelt oder überlässt,
 - 2. eine größere Zahl illegal erwerbstätiger Personen (Z 1) beschäftigt oder mit der selbstständigen Durchführung von Arbeiten beauftragt oder
 - 3. in einer Verbindung einer größeren Zahl illegal erwerbstätiger Personen (Z 1) führend tätig ist,
 ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Nach Abs. 1 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 309 StGB) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht.
+(2) Nach Abs. 1 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 306a StGB) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12029700","since":"1975-01-01"} -->
@@ -1586,10 +1593,10 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 ## § 161
 <!-- {"label":"§ 161","id":"NOR40093653","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Gemeinsame Bestimmungen über die Verantwortlichkeit leitender
-Angestellter
-§ 161. (1) Nach den §§ 156, 158, 159 und 162 ist gleich einem Schuldner, nach § 160 gleich einem Gläubiger zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 309) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht. Ebenso ist nach den genannten Bestimmungen zu bestrafen, wer zwar ohne Einverständnis mit dem Schuldner oder Gläubiger, aber als dessen leitender Angestellter (§ 309) handelt.
-(2) Nach § 160 Abs. 2 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 309) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht, der eine der dort bezeichneten Aufgaben übertragen worden ist.
+**Gemeinsame Bestimmungen über die Verantwortlichkeit leitender**
+**Angestellter**
+§ 161. (1) Nach den §§ 156, 158, 159 und 162 ist gleich einem Schuldner, nach § 160 gleich einem Gläubiger zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 306a) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht. Ebenso ist nach den genannten Bestimmungen zu bestrafen, wer zwar ohne Einverständnis mit dem Schuldner oder Gläubiger, aber als dessen leitender Angestellter (§ 306a) handelt.
+(2) Nach § 160 Abs. 2 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 306a) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht, der eine der dort bezeichneten Aufgaben übertragen worden ist.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR40059233","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
@@ -1616,12 +1623,12 @@ Angestellter
 ## § 165
 <!-- {"label":"§ 165","id":"NOR40093654","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Geldwäscherei
-§ 165. (1) Wer Vermögensbestandteile, die aus einem Verbrechen, einem Vergehen nach den §§ 223, 224, 225, 229, 230, 269, 278, 278d, 288, 289, 293, 295 oder 304 bis 308 oder einem in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben eines anderen herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+**Geldwäscherei**
+§165. (1) Wer Vermögensbestandteile, die aus einem Verbrechen, einem Vergehen nach den §§168c, 168d, 223, 224, 225, 229, 230, 269, 278, 278d, 288, 289, 293, 295 oder 304 bis 308 oder einem in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben eines anderen herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer wissentlich solche Vermögensbestandteile an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt.
-(3) Wer die Tat in bezug auf einen 50 000 Euro übersteigenden Wert oder als Mitglied einer kriminellen Vereinigung begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Wer die Tat in bezug auf einen 50000Euro übersteigenden Wert oder als Mitglied einer kriminellen Vereinigung begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (4) Ein Vermögensbestandteil rührt aus einer strafbaren Handlung her, wenn ihn der Täter der strafbaren Handlung durch die Tat erlangt oder für ihre Begehung empfangen hat oder wenn sich in ihm der Wert des ursprünglich erlangten oder empfangenen Vermögenswertes verkörpert.
-(5) Wer wissentlich Bestandteile des Vermögens einer kriminellen Organisation (§ 278a) oder einer terroristischen Vereinigung (§ 278b) in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat in Bezug auf einen 50 000 Euro übersteigenden Wert begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(5) Wer wissentlich Bestandteile des Vermögens einer kriminellen Organisation (§278a) oder einer terroristischen Vereinigung (§278b) in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat in Bezug auf einen 50000Euro übersteigenden Wert begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 165a
 <!-- {"label":"§ 165a","id":"NOR12036318","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
@@ -1673,6 +1680,14 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 **Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren**
 § 168b. (1) Wer bei einem Vergabeverfahren einen Teilnahmeantrag stellt, ein Angebot legt oder Verhandlungen führt, die auf einer rechtswidrigen Absprache beruhen, die darauf abzielt, den Auftraggeber zur Annahme eines bestimmten Angebots zu veranlassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig verhindert, dass der Auftraggeber das Angebot annimmt oder dieser seine Leistung erbringt. Wird ohne Zutun des Täters das Angebot nicht angenommen oder die Leistung des Auftraggebers nicht erbracht, so wird er straflos, wenn er sich freiwillig und ernsthaft bemüht, die Annahme des Angebots oder das Erbringen der Leistung zu verhindern.
+
+## § 168c
+<!-- {"label":"§ 168c","id":"NOR40093655","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+
+**Geschenkannahme durch Bedienstete oder Beauftragte**
+§ 168c. (1) Ein Bediensteter oder Beauftragter eines Unternehmens, der im geschäftlichen Verkehr für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Übersteigt der Wert des Vorteils 5 000 Euro, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen lässt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, dass die Tat gewerbsmäßig begangen wird.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12029715","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -2465,9 +2480,8 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 ## § 251
 <!-- {"label":"§ 251","id":"NOR40093658","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Nötigung von Mitgliedern eines verfassungsmäßigen
-Vertretungskörpers, einer Regierung, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs oder des Obersten Gerichtshofs oder des Präsidenten oder Vizepräsidenten des Rechnungshofs
-§ 251. Wer ein Mitglied des Nationalrats, des Bundesrats, der Bundesversammlung, der Bundesregierung, eines Landtags, einer Landesregierung, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs oder des Obersten Gerichtshofs oder den Präsidenten oder Vizepräsidenten des Rechnungshofs mit Gewalt oder durch gefährliche Drohung nötigt oder hindert, seine Befugnisse überhaupt oder in einem bestimmten Sinn auszuüben, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren und im Fall einer schweren Nötigung (§ 106) mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+**Nötigung von Mitgliedern eines verfassungsmäßigen Vertretungskörpers, einer Regierung, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs oder des Obersten Gerichtshofs oder des Präsidenten des Rechnungshofs oder des Leiters eines Landesrechnungshofs**
+§ 251. Wer ein Mitglied des Nationalrats, des Bundesrats, der Bundesversammlung, der Bundesregierung, eines Landtags, einer Landesregierung, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs oder des Obersten Gerichtshofs oder den Präsidenten des Rechnungshofs, den Leiter eines Landesrechnungshofs oder deren Stellvertreter mit Gewalt oder durch gefährliche Drohung nötigt oder hindert, seine Befugnisse überhaupt oder in einem bestimmten Sinn auszuüben, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren und im Fall einer schweren Nötigung (§ 106) mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 252
 <!-- {"label":"§ 252","id":"NOR12029801","since":"1975-01-01"} -->
@@ -2671,8 +2685,8 @@ so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 ## § 277
 <!-- {"label":"§ 277","id":"NOR40093659","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Verbrecherisches Komplott
-§ 277. (1) Wer mit einem anderen die gemeinsame Ausführung eines Mordes (§ 75), einer erpresserischen Entführung (§ 102), einer Überlieferung an eine ausländische Macht (§ 103), eines Sklavenhandels (§ 104), eines Raubes (§ 142), einer gemeingefährlichen strafbaren Handlung nach den §§ 169, 171, 173, 176, 185 oder 186, eines grenzüberschreitenden Prostitutionshandels (§ 217) oder einer nach den §§ 28 Abs. 2 bis 5 oder 31 Abs. 2 des Suchtmittelgesetzes strafbaren Handlung verabredet, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+**Verbrecherisches Komplott**
+§ 277. (1) Wer mit einem anderen die gemeinsame Ausführung eines Mordes (§ 75), einer erpresserischen Entführung (§ 102), einer Überlieferung an eine ausländische Macht (§ 103), eines Sklavenhandels (§ 104), eines Raubes (§ 142), einer gemeingefährlichen strafbaren Handlung nach den §§ 169, 171, 173, 176, 185 oder 186, eines grenzüberschreitenden Prostitutionshandels (§ 217) oder einer nach den §§ 28a oder 31a des Suchtmittelgesetzes strafbaren Handlung verabredet, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
@@ -2940,19 +2954,11 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 ## § 304
 <!-- {"label":"§ 304","id":"NOR40093660","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Geschenkannahme durch Beamte
-§ 304. (1) Ein Beamter, ein Beamter eines anderen Mitgliedstaates der Europäischen Union oder ein Gemeinschaftsbeamter, der für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ein Beamter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäftes von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+**Geschenkannahme durch Amtsträger oder Schiedsrichter**
+§ 304. (1) Ein Amtsträger oder Schiedsrichter, der für eine Handlung oder Unterlassung im Zusammenhang mit seiner Amtsführung von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ein österreichischer Amtsträger oder Schiedsrichter, ein Amtsträger oder Schiedsrichter eines anderen Mitgliedstaates der Europäischen Union oder ein Gemeinschaftsbeamter, der außer dem Fall des Abs. 1 im Hinblick auf seine Amtsführung von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 (3) Übersteigt der Wert des Vorteils 3 000 Euro, so ist der Täter im Fall des Abs. 1 mit Freiheitsstrafe bis zu fünf Jahren und im Fall des Abs. 2 mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt, ist nach Abs. 2 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird.
-
-## § 305
-<!-- {"label":"§ 305","id":"NOR40110131","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
-
-Geschenkannahme durch leitende Angestellte eines öffentlichen
-Unternehmens
-§ 305. (1) Wer für die Vornahme oder Unterlassung einer Rechtshandlung, die er als leitender Angestellter eines öffentlichen Unternehmens vornehmen kann, von einem anderen einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr, ist jedoch sein Vorsatz auf eine pflichtwidrige Vornahme oder Unterlassung der Rechtshandlung gerichtet, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Erfolgt die Vornahme oder Unterlassung der Rechtshandlung pflichtgemäß, so ist der Täter nach Abs. 1 nicht zu bestrafen, wenn er lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt und nicht gewerbsmäßig handelt.
 
 ## § 306
 <!-- {"label":"§ 306","id":"NOR12040603","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
@@ -2970,34 +2976,22 @@ Geschenkannahme durch Mitarbeiter und sachverständige Berater
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40093663","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Bestechung
+**Bestechung**
 § 307. (1) Wer
-- 1. einem Beamten, einem Beamten eines anderen Mitgliedstaates der Europäischen Union oder einem Gemeinschaftsbeamten für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes (§ 304 Abs. 1),
-- 2. einem leitenden Angestellten eines öffentlichen Unternehmens für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung (§ 305 Abs. 1),
-- 3. einem Sachverständigen für die Erstattung eines unrichtigen Befundes oder Gutachtens (§ 306),
-- 4. einem Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 1),
-- 5. einem gegen Entgelt tätigen sachverständigen Berater für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes oder einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 2) oder
-- 6. außer dem Fall der Z 1 einem ausländischen Beamten für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes, um im internationalen Geschäftsverkehr einen Auftrag oder sonst einen unbilligen Vorteil zu erlangen oder zu behalten,
-für ihn oder einen Dritten einen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Wer
-- 1. einem Beamten für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäftes (§ 304 Abs. 2) oder
-- 2. einem leitenden Angestellten eines öffentlichen Unternehmens für die pflichtgemäße Vornahme oder Unterlassung einer Rechtshandlung (§ 305 Abs. 2)
-für ihn oder einen Dritten einen nicht bloß geringfügigen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, es sei denn, daß dem Täter daraus, daß er diesen Vorteil angeboten, versprochen oder gewährt hat, nach den Umständen kein Vorwurf gemacht werden kann.
+- 1. einem Amtsträger oder Schiedsrichter für eine Handlung oder Unterlassung im Zusammenhang mit dessen Amtsführung (§ 304 Abs. 1),
+- 2. einem Sachverständigen für die Erstattung eines unrichtigen Befundes oder Gutachtens (§ 306),
+- 3. einem Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 1) oder
+- 4. einem gegen Entgelt tätigen sachverständigen Berater für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes oder einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 2)
+für ihn oder einen Dritten einen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Wer einem österreichischen Amtsträger oder Schiedsrichter, einem Amtsträger oder Schiedsrichter eines anderen Mitgliedstaates der Europäischen Union oder einem Gemeinschaftsbeamten außer dem Fall des Abs. 1 im Hinblick auf dessen Amtsführung für ihn oder einen Dritten einen nicht bloß geringfügigen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 308
 <!-- {"label":"§ 308","id":"NOR40093664","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
-Verbotene Intervention
-§ 308. (1) Wer wissentlich unmittelbar oder mittelbar darauf Einfluß nimmt, daß ein Beamter, ein leitender Angestellter eines öffentlichen Unternehmens, ein Mitglied eines allgemeinen Vertretungskörpers oder ein ausländischer Beamter eine in seinen Aufgabenbereich fallende Dienstverrichtung oder Rechtshandlung parteilich vornehme oder unterlasse und für diese Einflußnahme für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+**Verbotene Intervention**
+§ 308. (1) Wer wissentlich unmittelbar oder mittelbar darauf Einfluss nimmt, dass ein Amtsträger, ein Mitglied eines inländischen verfassungsmäßigen Vertretungskörpers oder ein Schiedsrichter eine in seinen Aufgabenbereich fallende Dienstverrichtung parteilich vornehme oder unterlasse und für diese Einflussnahme für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird.
 (3) Nach Abs. 1 ist nicht zu bestrafen, wer im Rahmen seiner Befugnisse zu entgeltlicher Vertretung handelt.
-
-## § 309
-<!-- {"label":"§ 309","id":"NOR40140770","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
-
-Öffentliche Unternehmen; leitende Angestellte
-§ 309. (1) Als öffentliches Unternehmen im Sinne der §§ 305 bis 308 gilt jedes Unternehmen, das von einer oder mehreren Gebietskörperschaften selbst betrieben wird oder an dem eine oder mehrere Gebietskörperschaften unmittelbar oder mittelbar mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt sind, jedenfalls aber jedes Unternehmen, dessen Gebarung der Überprüfung durch den Rechnungshof unterliegt.
-(2) Unter leitenden Angestellten im Sinne der §§ 305 bis 308 sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluß zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
 
 ## § 310
 <!-- {"label":"§ 310","id":"NOR12040607","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
@@ -3187,8 +3181,8 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 
 **Artikel VII**
 **Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 152/2004, zu den §§ 20c, 58, 64, 74, 100, 101, 104a, 106, 126c, 147, 148a, 194 201, 202, 205, 207a, 208, 212 218, 224a, 227, 232, 233, 241a 241g, 277 und 278, BGBl. Nr. 60/1974)**
-Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**(Anm.: aus BGBl. I Nr. 109/2007, zu den §§ 23, 46, 48 50, 52, 53, 64, 74, 91, 118a, 126a, 126b, 153b, 153d, 153e, 161, 165, 168c 168e, 251, 277, 304, 304a und 306a 308, BGBl. Nr. 60/1974)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12160230","since":"1989-01-01"} -->
