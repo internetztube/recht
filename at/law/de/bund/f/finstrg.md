@@ -2117,7 +2117,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 ## Art. 1 § 246
 <!-- {"label":"Art. 1 § 246","id":"NOR40093049","since":"2008-01-01"} -->
 
-Zum XXVII. Hauptstück.
+**Zum 23. Hauptstück.**
 § 246. Die Vorschriften über das Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz sind auf Finanzvergehen nicht anzuwenden.
 
 ## Art. 2 § 2
@@ -2154,8 +2154,8 @@ Zum XXVII. Hauptstück.
 ## Art. 2 § 251
 <!-- {"label":"Art. 2 § 251","id":"NOR40088810","since":"2008-01-01"} -->
 
-Verletzung der abgabenrechtlichen Geheimhaltungspflicht
-§ 251. (1) Wer als Beamter (§ 74 Z 4 StGB) oder als ehemaliger Beamter die abgabenrechtliche Geheimhaltungspflicht verletzt (§ 48a Abs. 2 BAO), ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht nach § 310 StGB zu bestrafen.
+**Verletzung der abgabenrechtlichen Geheimhaltungspflicht**
+§ 251. (1) Wer als Beamter (§ 74 Abs. 1 Z 4 StGB) oder als ehemaliger Beamter die abgabenrechtliche Geheimhaltungspflicht verletzt (§ 48a Abs. 2 BAO), ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht nach § 310 StGB zu bestrafen.
 (2) Vor der Entscheidung, ob die Offenbarung oder Verwertung im zwingenden öffentlichen Interesse gelegen war (§ 48a Abs. 4 lit. b BAO), hat das Gericht das Bundesministerium für Finanzen zu hören.
 
 ## Art. 2 § 252
