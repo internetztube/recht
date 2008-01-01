@@ -20,13 +20,13 @@ language_status: "official"
 (2) (Verfassungsbestimmung) Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie im Art. II des Behinderteneinstellungsgesetzes und im Art. II des vorliegenden Bundesgesetzes enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das BundesVerfassungsgesetz in der Fassung von 1929 etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten des Kündigungsschutzes begünstigter Behinderter können unmittelbar von Bundesbehörden versehen werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40167710","since":"1989-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40220633","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Artikel IV**
 **Schlußbestimmungen**
-(1) (Verfassungsbestimmung) Der Art. I Abs. 2 dieses Bundesgesetzes tritt mit 1. Jänner 1989 in Kraft.
+(Anm.: Abs. 1 durch BGBl. I Nr. 2/2008 als nicht mehr geltend festgestellt.)
 (2) Die Art. I Abs. 1, II und III dieses Bundesgesetzes treten mit 1. Jänner 1989 in Kraft.
-(3) (Verfassungsbestimmung) Der Art. I des Bundesgesetzes vom 11. Dezember 1969 über die Einstellung und Beschäftigung Invalider (Invalideneinstellungsgesetz 1969), BGBl. Nr. 22/1970, tritt mit Ablauf des 31. Dezember 1988 außer Kraft.
+(Anm.: Abs. 3 durch BGBl. I Nr. 2/2008 als nicht mehr geltend festgestellt.)
 (4) § 24 tritt mit Ablauf des 31. Dezember 1988 außer Kraft.
 (5) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - a) hinsichtlich des Art. I Abs. 2 die Bundesregierung,
