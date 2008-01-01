@@ -12,22 +12,22 @@ language_status: "official"
 
 # Amtshilfe der Sozialversicherungsträger für die Sicherheitsbehörden
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40095554","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+
+**Amtshilfe der Sozialversicherungsträger für die Sicherheitsbehörden im Dienste der Strafrechtspflege**
+**Auskunft**
+§ 1. (1) Die Sicherheitsbehörden sind ermächtigt, bei den Sozialversicherungsträgern und deren Hauptverband (Anm. 1) Auskunft über Daten einzuholen, die sie für die Erfüllung ihrer Aufgaben im Dienste der Strafrechtspflege (§§ 18 und 76 StPO) benötigen. Die Sozialversicherungsträger und deren Hauptverband (Anm. 1) sind in dem Umfang zur Auskunft verpflichtet, in dem sie die maßgeblichen Daten jeweils selbst verarbeiten.
+(2) Die Anfragen der Sicherheitsbehörden dürfen sich nur auf die Namen, Anschriften, Geburtsdaten, Geburtsorte und Arbeits- oder Betriebsstätten der Versicherten, sonst Geschützten sowie der Arbeitgeber, den Beginn und das Ende der laufenden oder wenn solche nicht bestehen auch der letzten Versicherungsverhältnisse sowie die Bezeichnung einer sonstigen meldepflichtigen Stelle beziehen.
+(3) Anfragen an die Sozialversicherungsträger sind nach Möglichkeit automationsunterstützt, Anfragen an deren Hauptverband (Anm. 1) jedenfalls automationsunterstützt zu stellen; Auskünfte sind nach Möglichkeit automationsunterstützt zu erteilen. § 31 Abs. 4 Z 3 lit. b ASVG ist sinngemäß anzuwenden.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12039005","since":"1997-03-01"} -->
 
 **Kostenersatz**
 § 2. Der Bund hat dem Hauptverband der österreichischen Sozialversicherungsträger die Kosten zu ersetzen, die durch die Übermittlung von Daten an die Sicherheitsbehörden nach § 1 entstehen. Dieser Kostenersatz ist von den Bundesministern für Inneres, für Justiz und für Arbeit und Soziales nach Anhörung des Hauptverbandes einvernehmlich festzusetzen; er kann mit einem Pauschalbetrag festgesetzt werden.
-
-## Art. 10 § 1
-<!-- {"label":"Art. 10 § 1","id":"NOR12039004","since":"1997-03-01"} -->
-
-Artikel X
-Amtshilfe der Sozialversicherungsträger für die
-Sicherheitsbehörden im Dienste der Strafrechtspflege
-Auskunft
-§ 1. (1) Die Sicherheitsbehörden sind ermächtigt, bei den Sozialversicherungsträgern und deren Hauptverband Auskunft über Daten einzuholen, die sie für die Erfüllung ihrer Aufgaben im Dienste der Strafrechtspflege (§§ 24, 26, 36 und 88 StPO) benötigen. Die Sozialversicherungsträger und deren Hauptverband sind in dem Umfang zur Auskunft verpflichtet, in dem sie die maßgeblichen Daten jeweils selbst verarbeiten.
-(2) Die Anfragen der Sicherheitsbehörden dürfen sich nur auf die Namen, Anschriften, Geburtsdaten, Geburtsorte und Arbeits- oder Betriebsstätten der Versicherten, sonst Geschützten sowie der Arbeitgeber, den Beginn und das Ende der laufenden oder - wenn solche nicht bestehen - auch der letzten Versicherungsverhältnisse sowie die Bezeichnung einer sonstigen meldepflichtigen Stelle beziehen.
-(3) Anfragen an die Sozialversicherungsträger sind nach Möglichkeit automationsunterstützt, Anfragen an deren Hauptverband jedenfalls automationsunterstützt zu stellen; Auskünfte sind nach Möglichkeit automationsunterstützt zu erteilen. § 31 Abs. 4 Z 3 lit. b ASVG ist sinngemäß anzuwenden.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12039006","since":"1996-12-31"} -->
