@@ -22,18 +22,18 @@ language_status: "official"
 (3) Im übrigen obliegt die standesrechtliche Aufsicht dem Ausschuß der Rechtsanwaltskammer (§ 23 der Rechtsanwaltsordnung).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12040923","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40094890","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 2. (1) Durch Verjährung wird die Verfolgung eines Rechtsanwalts wegen eines Disziplinarvergehens ausgeschlossen, wenn
 - 1. innerhalb eines Jahres ab Kenntnis des Kammeranwalts (§ 22 Abs. 1) von dem einem Disziplinarvergehen zugrunde liegenden Sachverhalt oder von allfälligen Wiederaufnahmsgründen kein Untersuchungskommissär bestellt oder
 - 2. innerhalb von fünf Jahren nach der Beendigung eines disziplinären Verhaltens kein Einleitungsbeschluß gefaßt oder ein rechtskräftig beendetes Disziplinarverfahren nicht zu seinem Nachteil wiederaufgenommen oder
 - 3. innerhalb von zehn Jahren nach der Beendigung eines disziplinären Verhaltens kein Disziplinarerkenntnis gefällt worden ist.
 (2) Der Lauf der im Abs. 1 genannten Fristen wird gehemmt,
-- 1. wenn wegen des dem Disziplinarvergehen zugrunde liegenden Sachverhalts ein gerichtliches Strafverfahren anhängig ist oder von der Staatsanwaltschaft Vorerhebungen durch die Sicherheitsbehörden geführt werden, für die Dauer dieses Verfahrens;
+- 1. wenn wegen des dem Disziplinarvergehen zu Grunde liegenden Sachverhalts ein Strafverfahren nach der StPO geführt wird, für die Dauer dieses Verfahrens;
 - 2. wenn die Berechtigung eines Rechtsanwalts zur Ausübung der Rechtsanwaltschaft während des Laufes der Verjährungsfrist erlischt, bis zu seiner allfälligen Wiedereintragung in die Liste der Rechtsanwälte.
 (3) Bildet ein Disziplinarvergehen zugleich eine gerichtlich strafbare Handlung und ist die strafrechtliche Verjährungsfrist länger als die im Abs. 1 Z 2 und 3 angeführten Fristen, so tritt an deren Stelle die strafrechtliche Verjährungsfrist.
 (4) Begeht der Rechtsanwalt innerhalb der Verjährungsfrist erneut ein gleichartiges Disziplinarvergehen, so tritt Verjährung nach Abs. 1 nicht ein, bevor auch für dieses Disziplinarvergehen die Verjährungsfrist abgelaufen ist.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 71/1999)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/1999)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12035244","since":"1991-01-01"} -->
@@ -66,13 +66,13 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 (3) Ist ein gemeinsamer Disziplinarrat errichtet, so sind die Beitragsleistungen der beteiligten Rechtsanwaltskammern zu den Kosten des Disziplinarrats, sofern zwischen ihnen nichts anderes vereinbart wird, nach dem Verhältnis der Anzahl der in die Liste dieser Kammern eingetragenen Rechtsanwälte zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12035248","since":"1991-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40094891","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 7. (1) Der Präsident und die übrigen Mitglieder des Disziplinarrats sowie der Kammeranwalt und dessen Stellvertreter werden von der Vollversammlung auf dieselbe Art wie der Ausschuß (§ 24 der Rechtsanwaltsordnung) auf drei Jahre gewählt. Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
 (2) Ein Rechtsanwalt, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden.
 (3) Ein Mitglied des Ausschusses darf nicht zugleich Mitglied des Disziplinarrats sein.
 (4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei und bei 35 Mitgliedern vier Vizepräsidenten zu wählen.
-(5) Das Ergebnis der Wahlen ist binnen einem Monat dem Präsidenten des Oberlandesgerichts, dem Präsidenten der Obersten Berufungs- und Disziplinarkommission für Rechtsanwälte und Rechtsanwaltsanwärter sowie dem Bundesminister für Justiz mitzuteilen.
+(5) Das Ergebnis der Wahlen ist binnen einem Monat dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen und im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12035249","since":"1991-01-01"} -->
@@ -97,9 +97,9 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 (2) Nach Ablauf der Amtsperiode kann für die nächste Amtsperiode eine Wahl abgelehnt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12035253","since":"1991-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40094892","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 12. Mitglieder des Disziplinarrats, Kammeranwälte und deren Stellvertreter, gegen die ein gerichtliches Strafverfahren oder ein Disziplinarverfahren anhängig ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Kammeranwalts und des Betroffenen unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, daß der Betroffene sein Amt weiter ausüben kann, solange im Disziplinarverfahren ein Einleitungsbeschluß nicht gefaßt wird. Gegen einen solchen Beschluß ist ein Rechtsmittel nicht zulässig.
+§ 12. Mitglieder des Disziplinarrats, Kammeranwälte und deren Stellvertreter, gegen die ein Strafverfahren nach der StPO oder ein Disziplinarverfahren anhängig ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Kammeranwalts und des Betroffenen unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, daß der Betroffene sein Amt weiter ausüben kann, solange im Disziplinarverfahren ein Einleitungsbeschluß nicht gefaßt wird. Gegen einen solchen Beschluß ist ein Rechtsmittel nicht zulässig.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12035254","since":"1991-01-01"} -->
@@ -150,12 +150,12 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 § 18. Nach Verhängung der Disziplinarstrafe der Streichung von der Liste kann ein Rechtsanwalt erst dann erneut in die Liste einer Rechtsanwaltskammer eingetragen werden, wenn er seit der Streichung die Rechtsanwaltschaft insgesamt drei Jahre nicht ausgeübt hat. Wegen Vertrauensunwürdigkeit kann die erneute Eintragung auch nach Ablauf dieses Zeitraums von jeder Rechtsanwaltskammer verweigert werden (§ 5 Abs. 2 der Rechtsanwaltsordnung).
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40072345","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40094893","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Vierter Abschnitt**
 **Einstweilige Maßnahmen**
 § 19. (1) Der Disziplinarrat kann gegen einen Rechtsanwalt einstweilige Maßnahmen beschließen, wenn
-- 1. gegen den Rechtsanwalt ein gerichtliches Strafverfahren anhängig ist oder von der Staatsanwaltschaft Vorerhebungen durch die Sicherheitsbehörden geführt werden oder
+- 1. gegen den Rechtsanwalt als Beschuldigten oder Angeklagten (§ 48 Abs. 1 Z 1 und Z 2 StPO) ein Strafverfahren nach der StPO geführt wird oder
 - 2. der Rechtsanwalt wegen einer strafbaren Handlung vom Gericht rechtskräftig verurteilt oder
 - 3. die Disziplinarstrafe der Streichung von der Liste ausgesprochen worden ist oder
 - 4. gegen den Rechtsanwalt ein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt wird
@@ -198,15 +198,15 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (5) Solange der Angezeigte keine Äußerung erstattet hat, kann der Kammeranwalt unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Bestellung eines Untersuchungskommissärs stellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12040926","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 23","id":"NOR40094894","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 23. (1) Begründet das einem Rechtsanwalt angelastete Disziplinarvergehen den Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung, so hat der Disziplinarrat Anzeige an die Staatsanwaltschaft zu erstatten.
-(2) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein gerichtliches Strafverfahren anhängig, so darf bis zu dessen rechtskräftigem Abschluß wegen dieses Vergehens kein Disziplinarerkenntnis gefällt werden. Dies gilt sinngemäß, solange von der Staatsanwaltschaft sicherheitsbehördliche Vorerhebungen durchgeführt werden.
+(2) Wird wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Strafverfahren nach der StPO geführt, so darf bis zu dessen rechtskräftigem Abschluss wegen dieses Vergehens kein Disziplinarerkenntnis gefällt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12040927","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 24","id":"NOR40094895","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 24. (1) Die Strafgerichte sind verpflichtet, den Kammeranwalt von der Einleitung und Beendigung eines gerichtlichen Strafverfahrens gegen sowie von der Verhängung und Aufhebung der Untersuchungshaft über einen Rechtsanwalt oder Rechtsanwaltsanwärter zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils oder der rechtskräftigen Strafverfügung zu übersenden. Die Staatsanwaltschaften sind verpflichtet, den Kammeranwalt von der Veranlassung und Beendigung von Vorerhebungen durch die Sicherheitsbehörden zu verständigen.
+§ 24. (1) Die Staatsanwaltschaften und die Strafgerichte sind verpflichtet, den Kammeranwalt von der Einleitung eines Ermittlungsverfahrens nach der StPO und von der Verhängung der Haft gegen einen Rechtsanwalt oder Rechtsanwaltsanwärter zu verständigen, und ihm nach Beendigung des Strafverfahrens eine Ausfertigung der das Verfahren abschließenden Entscheidung zu übersenden.
 (2) Der Disziplinarrat und die Gerichte sowie die Verwaltungsbehörden sind zur wechselseitigen Hilfeleistung im Rahmen ihres gesetzmäßigen Wirkungsbereichs verpflichtet.
 
 ## § 25
@@ -219,24 +219,24 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (5) Wurde die Durchführung eines Disziplinarverfahrens gemäß Abs. 1 einem anderen Disziplinarrat übertragen, so ist zur Verfolgung der Kammeranwalt derjenigen Rechtsanwaltskammer berufen, an deren Disziplinarrat das Verfahren übertragen worden ist. Allfällige Aufträge im Sinn des § 21 sind ihm jedoch vom Ausschuß derjenigen Rechtsanwaltskammer zu erteilen, die gemäß §20 Abs. 1 zur Ausübung der Disziplinargewalt zuständig war.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12035267","since":"1991-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40094896","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 26. (1) Von der Teilnahme am Disziplinarverfahren ist ein Mitglied des Disziplinarrats ausgeschlossen, wenn
 - 1. das Mitglied durch das Disziplinarvergehen selbst betroffen oder Anzeiger oder
 - 2. Rechtsfreund oder gesetzlicher Vertreter des Betroffenen oder Anzeigers ist oder
-- 3. der Beschuldigte, der Anzeiger oder der Betroffene Angehöriger des Mitglieds im Sinn des § 152 Abs. 1 Z 1 StPO ist.
+- 3. der Beschuldigte, der Anzeiger oder der Betroffene Angehöriger des Mitglieds im Sinn des § 157 Abs. 1 Z 1 StPO ist.
 (2) Der Untersuchungskommissär ist von der Teilnahme an der mündlichen Verhandlung und Entscheidung ausgeschlossen.
 (3) Der Beschuldigte und der Kammeranwalt sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarrats unter Angabe bestimmter Gründe wegen Befangenheit abzulehnen.
 (4) Die Mitglieder des Disziplinarrats haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem Präsidenten des Disziplinarrats unverzüglich bekanntzugeben.
 (5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Präsident des Disziplinarrats. Ist hievon der Präsident des Disziplinarrats selbst betroffen, so entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission. Gegen diese Entscheidungen ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet der erkennende Senat (§ 30) durch Beschluß, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12035268","since":"1991-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40094897","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 27. (1) Beantragt der Kammeranwalt die Bestellung eines Untersuchungskommissärs, so hat der Präsident, wenn nicht nach § 29 vorgegangen wird, ein Mitglied des Disziplinarrats als Untersuchungskommissär zu bestellen und hievon den Beschuldigten unter Bekanntgabe der wesentlichen Verdachtsgründe sowie den Kammeranwalt zu verständigen. Der Anzeiger ist von der Anordnung einer Untersuchung zu benachrichtigen.
 (2) Der Untersuchungskommissär hat die erforderlichen Erhebungen zu pflegen und dem Beschuldigten Gelegenheit zur Stellungnahme zu geben. Er kann den Beschuldigten und Zeugen vernehmen, Sachverständige beiziehen und Augenscheine vornehmen.
 (3) Rechtsanwälte und Rechtsanwaltsanwärter sind zur Zeugenaussage vor dem Untersuchungskommissär verpflichtet; andere Personen können hiezu nicht verhalten werden. Die Beeidigung von Zeugen und Sachverständigen durch den Untersuchungskommissär ist unzulässig.
-(4) Der Untersuchungskommissär kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch das jeweils für die Rechtshilfe in Strafsachen zuständige Bezirksgericht ersuchen. Dieses hat hiebei nach den Bestimmungen der Strafprozeßordnung vorzugehen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Untersuchungskommissär, der Kammeranwalt, der Beschuldigte und dessen Verteidiger zu laden. Diesen Personen steht das Fragerecht nach der Strafprozeßordnung zu.
+(4) Der Untersuchungskommissär kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils zuständige Staatsanwaltschaft um Rechtshilfe ersuchen. Dieses hat hiebei nach den Bestimmungen der Strafprozeßordnung vorzugehen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Untersuchungskommissär, der Kammeranwalt, der Beschuldigte und dessen Verteidiger zu laden. Diesen Personen steht das Fragerecht nach der Strafprozeßordnung zu.
 (5) Dem Beschuldigten, seinem Verteidiger sowie dem Kammeranwalt steht das Recht auf Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind die Entwürfe des Untersuchungskommissärs und Beratungsprotokolle. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 28
@@ -433,14 +433,14 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 58. Gegen prozeßleitende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12040930","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 59","id":"NOR40094898","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Siebenter Abschnitt**
-**Oberste Berufungs- und Disziplinarkommission für Rechtsanwälte und Rechtsanwaltsanwärter**
-§ 59. (1) Die Oberste Berufungs- und Disziplinarkommission für Rechtsanwälte und Rechtsanwaltsanwärter besteht einschließlich des Präsidenten und des Vizepräsidenten aus mindestens 8 und höchstens 16 Richtern des Obersten Gerichtshofs und aus 32 Rechtsanwälten (Anwaltsrichtern). Sie hat ihren Sitz in Wien.
-(2) Die Richter werden vom Bundesminister für Justiz nach Anhörung des Präsidenten des Obersten Gerichtshofs und des Präsidenten der Obersten Berufungs- und Disziplinarkommission jeweils zum 1. Jänner auf die Dauer von fünf Jahren ernannt. Die Anwaltsrichter werden von den Rechtsanwaltskammern für fünf Kalenderjahre gewählt. Eine neuerliche Ernennung oder Wiederwahl ist zulässig. Die Rechtsanwaltskammern haben das Ergebnis der Wahl dem Bundesminister für Justiz, dem Österreichischen Rechtsanwaltskammertag und dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen.
+**Oberste Berufungs- und Disziplinarkommission**
+§ 59. (1) Die Oberste Berufungs- und Disziplinarkommission besteht einschließlich des Präsidenten und des Vizepräsidenten aus mindestens 8 und höchstens 16 Richtern des Obersten Gerichtshofs und aus 32 Rechtsanwälten (Anwaltsrichtern). Sie hat ihren Sitz in Wien.
+(2) Die Richter werden vom Bundesminister für Justiz nach Anhörung des Präsidenten des Obersten Gerichtshofs und des Präsidenten der Obersten Berufungs- und Disziplinarkommission jeweils zum 1. Jänner auf die Dauer von fünf Jahren ernannt. Die Anwaltsrichter werden von den Rechtsanwaltskammern für fünf Kalenderjahre gewählt. Eine neuerliche Ernennung oder Wiederwahl ist zulässig. Die Rechtsanwaltskammern haben das Ergebnis der Wahl dem Österreichischen Rechtsanwaltskammertag und dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen und im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
 (3) Wählbar sind nur Rechtsanwälte, die seit wenigstens zehn Jahren in die Liste der Rechtsanwälte einer Rechtsanwaltskammer eingetragen sind. Ein Mitglied der Obersten Berufungs- und Disziplinarkommission darf nicht zugleich Mitglied des Ausschusses oder Disziplinarrats, Kammeranwalt oder Stellvertreter des Kammeranwalts einer Rechtsanwaltskammer sein.
-(4) Im übrigen gelten für die Wählbarkeit der Anwaltsrichter, für den Wahlvorgang und für die Ablehnung, Rücklegung sowie das Erlöschen des Amtes sinngemäß die Bestimmungen für den Disziplinarrat (§§ 7, 11 und 13). Über Ablehnung und Rücklegung des Amtes entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission. Das Amt der Mitglieder der Obersten Berufungs- und Disziplinarkommission aus dem Kreis der Richter erlischt jedenfalls auch dann, wenn der Richter aus dem Personalstand des Obersten Gerichtshofs ausscheidet.
+(4) Im übrigen gelten für die Wählbarkeit der Anwaltsrichter, für den Wahlvorgang und für die Ablehnung, Rücklegung sowie das Erlöschen des Amtes sinngemäß die Bestimmungen für den Disziplinarrat (§§ 7, 11 und 13). Über die Ablehnung und Rücklegung des Amtes durch ein Mitglied der Obersten Berufungs- und Disziplinarkommission entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission. Das Amt eines Mitglieds aus dem Kreis der Richter erlischt jedenfalls, wenn der Richter aus dem Personalstand des Obersten Gerichtshofs ausscheidet.
 (5) Scheidet ein Mitglied während der Amtsdauer aus, so ist für den Rest der Amtsdauer ein neues Mitglied nach Abs. 2 zu ernennen beziehungsweise in der nächsten Plenarversammlung zu wählen.
 
 ## § 60
@@ -454,9 +454,9 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 61. Die Rechtsanwaltskammer Wien wählt zwölf, die Rechtsanwaltskammern für Steiermark und Oberösterreich wählen je vier, die übrigen Rechtsanwaltskammern je zwei Anwaltsrichter der Obersten Berufungs- und Disziplinarkommission. Die Kammern können auch Anwaltsrichter wählen, die einer anderen Kammer angehören.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12035303","since":"1991-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40094899","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 62. (1) Die Vollversammlung der Mitglieder der Obersten Berufungs- und Disziplinarkommission wählt aus ihren Mitgliedern in geheimer Wahl mittels Stimmzettel auf die Dauer von fünf Jahren den Präsidenten aus dem Kreis der Richter und den Vizepräsidenten aus dem Kreis der Rechtsanwälte. Als gewählt gilt jeweils diejenige Person, die die meisten abgegebenen Stimmen erhält.
+§ 62. (1) Die Vollversammlung der Mitglieder der Obersten Berufungs- und Disziplinarkommission wählt aus ihren Mitgliedern in geheimer Wahl mittels Stimmzettel auf die Dauer von fünf Jahren den Präsidenten aus dem Kreis der Richter und den Vizepräsidenten aus dem Kreis der Rechtsanwälte. Als gewählt gilt jeweils diejenige Person, die die meisten abgegebenen Stimmen und jeweils zusätzlich auch die Mehrheit der Stimmen der Mitglieder aus dem Kreis der Richter erhält.
 (2) Bei der Wahl ist die Vertretung durch ein anderes, schriftlich hiezu bevollmächtigtes Mitglied zulässig.
 (3) Der Präsident hat das Ergebnis der Wahl dem Bundesminister für Justiz und dem Österreichischen Rechtsanwaltskammertag mitzuteilen.
 (4) Bei Verhinderung des Präsidenten übt dessen Amt der Vizepräsident aus, bei dessen Verhinderung das Mitglied der Obersten Berufungs- und Disziplinarkommission aus dem Kreis der Richter mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich.

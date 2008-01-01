@@ -13,32 +13,33 @@ language_status: "official"
 # Gebührenanspruchsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12030087","since":"1975-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40095130","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-I. ABSCHNITT
-Anspruch
-§ 1. Zeugen, Sachverständige, Dolmetscher, Geschworne und Schöffen haben für ihre Tätigkeit in gerichtlichen Verfahren, Vertrauenspersonen für ihre Tätigkeit in den im Geschwornen- und Schöffenlistengesetz vorgesehenen Kommissionen Anspruch auf Gebühren nach diesem Bundesgesetz.
+**I. ABSCHNITT**
+**Anspruch**
+§1. (1) Natürliche Personen, die als Zeuginnen, Zeugen, Sachverständige, Dolmetscherinnen, Dolmetscher, Geschworene, Schöffinnen und Schöffen in gerichtlichen Verfahren und in einem Ermittlungsverfahren der Staatsanwaltschaft (§103 Abs.2 StPO) tätig sind, haben Anspruch auf Gebühren nach diesem Bundesgesetz.
+(2) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12035036","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 2","id":"NOR40095131","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-II. ABSCHNITT
-Zeugen
-Begriff. Anspruchsberechtigung
+**II. ABSCHNITT**
+**Zeugen**
+**Begriff. Anspruchsberechtigung**
 § 2. (1) Als Zeuge im Sinn dieses Bundesgesetzes ist jede Person anzusehen, die innerhalb oder außerhalb eines förmlichen gerichtlichen Beweisverfahrens zu Beweiszwecken, aber nicht als Sachverständiger, Partei oder Parteienvertreter gerichtlich vernommen oder durch einen gerichtlich bestellten Sachverständigen der Befundaufnahme beigezogen wird.
 (2) Eine Begleitperson des Zeugen ist einem Zeugen gleichzuhalten, wenn der Zeuge wegen seines Alters oder wegen eines Gebrechens der Begleitung bedurft hat; das Gericht (der Vorsitzende), vor dem die Beweisaufnahme stattgefunden hat, hat die Notwendigkeit der Begleitperson zu bestätigen.
 (3) Keinen Anspruch auf die Gebühr haben
 - 1. der Zeuge, der die Aussage ungerechtfertigt verweigert,
-- 2. im Strafverfahren der Privatbeteiligte, der statt des öffentlichen Anklägers einschreitet, und der Privatankläger.
+- 2. im Strafverfahren Subsidiarankläger (§ 72 StPO) und Privatankläger.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12035037","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 3","id":"NOR40095132","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Umfang der Gebühr
+**Umfang der Gebühr**
 § 3. (1) Die Gebühr des Zeugen umfaßt
 - 1. den Ersatz der notwendigen Kosten, die durch die Reise an den Ort der Vernehmung, durch den Aufenthalt an diesem Ort und durch die Rückreise verursacht werden;
 - 2. die Entschädigung für Zeitversäumnis, soweit er durch die Befolgung der Zeugenpflicht einen Vermögensnachteil erleidet.
-(2) Zeugen, die im öffentlichen Dienst stehen, haben anstatt des Anspruchs nach Abs. 1 Z. 1 Anspruch auf eine Gebühr, wie sie ihnen nach den für sie geltenden Reisegebührenvorschriften zustände, wenn sie über dienstliche Wahrnehmungen vernommen worden sind; das Gericht (der Vorsitzende), vor dem die Beweisaufnahme stattgefunden hat, hat diese Tatsache zu bestätigen. Sie haben keinen Anspruch auf Entschädigung für Zeitversäumnis.
+(2) Zeuginnen und Zeugen, die im öffentlichen Dienst stehen und über dienstliche Wahrnehmungen vernommen worden sind, haben anstatt des Anspruchs nach Abs. 1 Z 1 Anspruch auf eine Gebühr, wie sie ihnen nach den für sie geltenden Reisegebührenvorschriften zustände; das Gericht, vor dem die Beweisaufnahme stattgefunden hat, (der oder die Vorsitzende) hat diese Tatsache zu bestätigen. Sie haben keinen Anspruch auf Entschädigung für Zeitversäumnis.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12030090","since":"1975-05-01"} -->
@@ -193,17 +194,14 @@ gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 20,60 Euro)
 (3) Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40021648","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40095133","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Bekanntgabe der Gebühr. Zustellung
+**Bekanntgabe der Gebühr. Zustellung**
 § 21. (1) Die bestimmte Gebühr ist dem Zeugen mündlich bekanntzugeben; eine schriftliche Ausfertigung, binnen einer Woche, hat an ihn nur zu ergehen, wenn es der Zeuge bei der mündlichen Bekanntgabe verlangt; über dieses Recht ist der Zeuge bei der mündlichen Bekanntgabe zu belehren. Hat der Zeuge seine Gebühr schriftlich geltend gemacht oder kann über den Antrag nicht sofort entschieden werden, so entfällt die mündliche Bekanntgabe und es ist dem Zeugen, binnen einer Woche nach dem Einlangen des Begehrens bzw. dem Abschluß der Ermittlungen, eine schriftliche Ausfertigung zuzustellen.
-(2) Übersteigt die bestimmte Gebühr 100 Euro, so ist eine schriftliche Ausfertigung der Entscheidung über die Gebührenbestimmung außerdem zuzustellen
-- 1. in Zivilsachen
-  - a) den Parteien und
-  - b) dem Revisor, sofern diese Gebühr nicht ganz aus einem bereits erlegten Vorschuß gezahlt werden kann,
-- 2. in Strafsachen
-  - a) dem Revisor,
-  - b) wenn die Gebühr eines aus dem Ausland geladenen Zeugen bestimmt wurde, überdies dem Privatankläger oder dem gemäß § 48 StPO einschreitenden Privatbeteiligten und dem Beschuldigten (Verdächtigen, Angeklagten, Verurteilten), falls dieser aber vertreten ist, seinem Vertreter bzw. Verteidiger.
+(2) Übersteigt die bestimmte Gebühr 200 Euro, so ist eine schriftliche Ausfertigung der Entscheidung über die Gebührenbestimmung außerdem zuzustellen:
+- 1. in Zivilsachen den Parteien;
+- 2. in Strafsachen, soweit sie zum Ersatz der Kosten verpflichtet werden können, der Anklagevertretung sowie jenen Personen, gegen die sich das Verfahren richtet;
+- 3. den Revisorinnen oder Revisoren, wenn die Gebühr nicht zur Gänze aus einem bereits erlegten Vorschuss bezahlt werden kann.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12035041","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -221,6 +219,12 @@ Bekanntgabe der Gebühr. Zustellung
 (2) Wird die zunächst bestimmte Gebühr durch eine Rechtsmittelentscheidung erhöht, so ist der Mehrbetrag dem Zeugen kostenfrei nachzuzahlen.
 (3) Wird die Gebühr durch eine Rechtsmittelentscheidung herabgesetzt oder übersteigt der dem Zeugen gezahlte Vorschuß die rechtskräftig bestimmte Gebühr, so hat der Zeuge den zuviel gezahlten Betrag zurückzuzahlen. Hierzu ist er unter Setzung einer Frist von 14 Tagen aufzufordern. Bei nicht rechtzeitiger Zurückzahlung ist der Betrag vom Zeugen nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften einzubringen.
 
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40095134","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+**Besonderheiten im Ermittlungsverfahren der Staatsanwaltschaft (§ 103 Abs. 2 StPO)**
+§ 23a. (1) Die Bestimmungen des II. Abschnitts sind auf Zeuginnen und Zeugen, die durch die Staatsanwaltschaft (§ 103 Abs. 2 StPO) vernommen werden, mit der Maßgabe anzuwenden, dass an die Stelle des Gerichts die Staatsanwaltschaft, und an die Stelle des übergeordneten Gerichtshofs die übergeordnete Oberstaatsanwaltschaft tritt; falls die Gebühr durch den Leiter der Oberstaatsanwaltschaft bestimmt wurde, hat über eine Beschwerde die Bundesministerin für Justiz zu entscheiden. Gerichtlich bestellten Sachverständigen sind von der Staatsanwaltschaft gemäß § 126 Abs. 3 StPO bestellte Sachverständige gleichzuhalten.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12030110","since":"1975-05-01"} -->
 
@@ -234,10 +238,11 @@ Bekanntgabe der Gebühr. Zustellung
 - 4. die Gebühr für Mühewaltung einschließlich der Gebühr für die Teilnahme an einer Verhandlung und der Gebühr für Aktenstudium.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12037746","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 25","id":"NOR40095135","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Anspruchsvoraussetzungen
-§ 25. (1) Der Anspruch auf die Gebühr richtet sich nach dem dem Sachverständigen erteilten gerichtlichen Auftrag; hat der Sachverständige Zweifel über den Umfang und Inhalt des gerichtlichen Auftrags, so hat er die Weisung des Gerichtes einzuholen. Ist der bekanntgegebene Zweck der Untersuchung erreicht, so hat der Sachverständige für darüber hinaus erbrachte Leistungen keinen Gebührenanspruch. Ist zu erwarten oder stellt sich bei der Sachverständigentätigkeit heraus, daß die tatsächlich entstehende Gebühr des Sachverständigen den Wert des Streitgegenstandes oder erheblich die Höhe eines erlegten Kostenvorschusses übersteigen wird, so hat der Sachverständige das Gericht darauf hinzuweisen. Unterläßt der Sachverständige dies, so hat er für seine Leistungen insoweit keinen Gebührenanspruch.
+**Anspruchsvoraussetzungen**
+§ 25. (1) Der Anspruch auf die Gebühr richtet sich nach dem dem Sachverständigen erteilten gerichtlichen Auftrag; hat der Sachverständige Zweifel über den Umfang und Inhalt des gerichtlichen Auftrags, so hat er die Weisung des Gerichtes einzuholen. Ist der bekanntgegebene Zweck der Untersuchung erreicht, so hat der Sachverständige für darüber hinaus erbrachte Leistungen keinen Gebührenanspruch.
+(1a) Ist zu erwarten oder stellt sich bei der Sachverständigentätigkeit heraus, dass die tatsächlich entstehende Gebühr die Höhe des Kostenvorschusses, mangels eines solchen den Wert des Streitgegenstands oder 2 000 Euro, in Verfahren vor dem Landesgericht und im Ermittlungsverfahren der Staatsanwaltschaft aber 4 000 Euro übersteigt, so hat die oder der Sachverständige das Gericht beziehungsweise die Staatsanwaltschaft rechtzeitig auf die voraussichtlich entstehende Gebührenhöhe hinzuweisen, wenn das Gericht oder die Staatsanwaltschaft den oder die Sachverständige nicht anlässlich des Auftrags von dieser Verpflichtung befreit hat. Unterlässt der oder die Sachverständige diesen Hinweis, so entfällt insoweit der Gebührenanspruch. In dringenden Fällen können unaufschiebbare Tätigkeiten auch schon vor der Warnung oder dem Zugang einer Reaktion darauf begonnen werden.
 (2) Werden zu einer Amtshandlung mehrerer Sachverständige zugezogen, so hat jeder von ihnen Anspruch auf die volle Gebühr, sofern im folgenden nicht anderes bestimmt ist.
 (3) Ist die Tätigkeit des Sachverständigen aus seinem Verschulden unvollendet geblieben, so hat er keinen, sonst nur einen Anspruch auf die seiner unvollendeten Tätigkeit entsprechende Gebühr. Hat der Sachverständige aus seinem Verschulden seine Tätigkeit nicht innerhalb der vom Gericht festgelegten Frist erbracht oder sein Gutachten so mangelhaft abgefaßt, daß es nur deshalb einer Erörterung bedarf, so ist die Gebühr für Mühewaltung nach richterlichem Ermessen unter Bedachtnahme auf das den Sachverständigen treffende Verschulden, die Dringlichkeit des Verfahrens, das Ausmaß der Verzögerung und den Umfang der erforderlichen Erörterungen um insgesamt bis zu einem Viertel zu mindern.
 
@@ -278,25 +283,23 @@ Reisekosten
 - 2. die Reise- und Aufenthaltskosten der Hilfskräfte unter sinngemäßer Anwendung der Bestimmungen über die Gebühr der Zeugen (§§ 6 bis 15).
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40021651","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40095136","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Sonstige Kosten**
-§ 31. Dem Sachverständigen sind die sonst mit seiner Tätigkeit notwendigerweise verbundenen Kosten zu ersetzen. Dazu zählen besonders
-- 1. die Kosten für die Anfertigung von Lichtbildern, Ablichtungen, Lichtpausen, Zeichnungen und für Röntgenuntersuchungen;
-- 2. die Kosten für die bei der Untersuchung verbrauchten Stoffe;
-- 3. die Kosten für das Reinschreiben von Befund und Gutachten einschließlich der Beilagen hierzu und für die Beistellung der Schreibmittel im Betrag von 1,70 Euro (Anm. 1) für jede Seite der Urschrift und von 0,50 Euro (Anm. 2) einer Durchschrift; der § 54 Abs. 3 ist hierbei anzuwenden;
-- 4. die vom Sachverständigen zu entrichtenden Kosten für die Benützung der von ihm nicht selbst beigestellten Werkzeuge und Geräte, die eine dauernde Verwendung zulassen;
-- 5. die Stempel- und Postgebühren;
+§ 31. (1) Den Sachverständigen sind ausschließlich folgende mit der Erfüllung ihres jeweiligen Gutachtensauftrags notwendigerweise verbundene variable Kosten, nicht aber Fixkosten zu ersetzen:
+- 1. die Materialkosten für die Anfertigung von Kopien, Ausdrucken, Fotos, Zeichnungen, Modellen, Röntgenaufnahmen, sonstige Dokumentationen und Vervielfältigungen;
+- 2. die Kosten für die bei der Untersuchung verbrauchten Materialien (insbesondere Filmmaterial, Reagenzien, Chemikalien, Farbstoffe, Präparate, Injektionsmittel);
+- 3. die Kosten für die Übertragung bzw. das Reinschreiben von Befund und Gutachten einschließlich der Beilagen hierzu sowie der von den Sachverständigen im Zuge ihrer Tätigkeit auszufertigenden Schriftstücke im Betrag von 2 Euro für jede Seite der Urschrift und von 60 Cent einer Ausfertigung, wobei eine Seite als voll gilt, wenn sie mindestens 25 Zeilen mit durchschnittlich mindestens 40 Schriftzeichen enthält; bei geringerem Umfang ist die Gebühr für den entsprechenden Teil zu bestimmen; mit diesen Kosten sind auch die hierfür verwendeten Schreibkräfte, Schreibmittel und Geräte abgegolten;
+- 4. die Kosten für die Benützung der von ihnen nicht selbst beigestellten, besonderen fallspezifischen Hilfsmittel, Werkzeuge, Programme und Geräte, die nicht zur üblichen Grundausstattung von in diesem Fachgebiet tätigen Sachverständigen gehören;
+- 5. die von den Sachverständigen zu entrichtenden Entgelte und Gebühren für Leistungen und Dienste, die für Befundaufnahme und Gutachtenserstattung durch die Sachverständigen notwendig sind und welche die Sachverständigen üblicherweise nicht selbst erbringen und die auch nicht zur üblichen Grundausstattung und Infrastruktur der in diesem Fachgebiet tätigen Sachverständigen gehören (insbesondere Porto, Transportkosten, Kosten für Fremduntersuchungen und –analysen, Pflegegebühren, durch die Besonderheit des Auftrags zusätzlich erforderliche Versicherungsprämien, Kosten für Großräumlichkeiten, für den Erwerb rein fallspezifischen Zusatzwissens und für Übersetzungen);
 - 6. die von der Sachverständigengebühr zu entrichtende Umsatzsteuer; sie ist gesondert an- und zuzusprechen.
-(_______________
-Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 2,00 €
-Anm. 2: ab 1.7.2007: 0,60 €)
+(2) Alle anderen Aufwendungen sind mit der Gebühr für Mühewaltung abgegolten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40021652","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40095137","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Entschädigung für Zeitversäumnis**
-§ 32. (1) Der Sachverständige hat für die Zeit, die er wegen seiner Tätigkeit im gerichtlichen Verfahren außerhalb seiner Wohnung oder seiner gewöhnlichen Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit besonders aufwenden muß, Anspruch auf eine Entschädigung für Zeitversäumnis im Ausmaß von 19,40 Euro (Anm. 1), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3, von 13 Euro (Anm. 2) für jede, wenn auch nur begonnene Stunde.
+§ 32. (1) Der Sachverständige hat für die Zeit, die er wegen seiner Tätigkeit im gerichtlichen Verfahren außerhalb seiner Wohnung oder seiner gewöhnlichen Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit besonders aufwenden muß, Anspruch auf eine Entschädigung für Zeitversäumnis im Ausmaß von 19,40 Euro (Anm. 1), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3 Z 1, von 13 Euro (Anm. 2) für jede, wenn auch nur begonnene Stunde.
 (2) Der Anspruch auf Entschädigung für Zeitversäumnis besteht so weit nicht,
 - 1. als der Sachverständige Anspruch auf eine Gebühr für Mühewaltung hat,
 - 2. als für die Nachtzeit (22 Uhr bis 6 Uhr),
@@ -307,41 +310,44 @@ Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 22,70 €
 Anm. 2: ab 1.7.2007: 15,20 €)
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40021653","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40095138","since":"2008-01-01"} -->
 
 **Erhöhung der Entschädigung für Zeitversäumnis. Aufteilung**
-§ 33. (1) Liegt der Ort, der für die Bestimmung der Reisekosten maßgebend ist (§§ 6 und 27 Abs. 1), mehr als 30 km vom Ort der Tätigkeit des Sachverständigen im gerichtlichen Verfahren entfernt, so erhöht sich die Entschädigung für Zeitversäumnis auf 24,10 Euro (Anm. 1), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3, auf 16,20 Euro (Anm. 2).
+§ 33. (1) Liegt der Ort, der für die Bestimmung der Reisekosten maßgebend ist (§§ 6 und 27 Abs. 1), mehr als 30 km vom Ort der Tätigkeit des Sachverständigen im gerichtlichen Verfahren entfernt, so erhöht sich die Entschädigung für Zeitversäumnis auf 24,10 Euro (Anm. 1), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3 Z 1, auf 16,20 Euro (Anm. 2).
 (2) Nimmt ein Sachverständiger in zumindest annähernd zeitlichem und räumlichem Zusammenhang an einem Tag an mehreren Verhandlungen oder Ermittlungen teil, so ist bei der Bestimmung der Entschädigung für Zeitversäumnis die insgesamt versäumte Zeit auf die mehreren Fälle zu gleichen Teilen aufzuteilen.
 (___________________
 Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 28,20 €
 Anm. 2: ab 1.7.2007: 19 €)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40021654","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40095139","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Gebühr für Mühewaltung**
-§ 34. (1) Die Gebühr für Mühewaltung steht dem Sachverständigen für die Aufnahme des Befundes und die Erstattung des Gutachtens zu. Soweit im folgenden nicht anderes bestimmt ist, ist die Gebühr nach richterlichem Ermessen nach der aufgewendeten Zeit und Mühe und nach den Einkünften, die der Sachverständige für eine gleiche oder ähnliche Tätigkeit im außergerichtlichen Erwerbsleben üblicherweise bezöge, zu bestimmen.
-(2) In Verfahren, in denen eine der zur Zahlung verpflichteten Parteien Verfahrenshilfe genießt oder der Sachverständige nicht auf Zahlung der gesamten Gebühr aus den Amtsgeldern des Gerichtes verzichtet, sowie in Strafsachen, Arbeitsrechtssachen nach § 50 Abs. 2 ASGG, Sozialrechtssachen nach § 65 ASGG, BGBl. Nr. 104/1985, in Insolvenzverfahren, in Verfahren außer Streitsachen und insoweit, als in anderen Vorschriften auf die Bestimmungen dieses Bundesgesetzes verwiesen wird, ist die Gebühr für Mühewaltung nach den Tarifen dieses Bundesgesetzes zu bestimmen. Soweit es sich dabei um Leistungen handelt, die nicht in diesen Tarifen genannt sind, und soweit im Abs. 3 und im § 49 Abs. 1 und 2 nicht anderes bestimmt ist, ist bei der Bemessung der Gebühr nach Abs. 1 mit der Maßgabe vorzugehen, daß dabei einerseits auch auf die öffentliche Aufgabe der Rechtspflege zum Wohl der Allgemeinheit Bedacht zu nehmen und andererseits eine weitgehende Annäherung an die außergerichtlichen Einkünfte (Abs. 1) anzustreben ist. Die Bestimmung der Gebühr in der vollen Höhe dieser außergerichtlichen Einkünfte ist aber auch in diesen Fällen zulässig, wenn
-- 1. das Gutachten eine besonders ausführliche wissenschaftliche Begründung enthält und außergewöhnliche Kenntnisse auf wissenschaftlichem oder künstlerischem Gebiet voraussetzt oder
-- 2. das Gutachten trotz hoher fachlicher Schwierigkeit mit besonderer Verständlichkeit erstattet wurde oder
-- 3. der Sachverständige durch die besondere Raschheit, mit der das Gutachten zu erstatten war, oder den besonders großen Umfang der dafür zu erbringenden Arbeitsleistung in seiner sonstigen Erwerbstätigkeit wesentlich beeinträchtigt wurde.
-(3) Genügen in den Fällen des Abs. 2 erster Satz im Einzelfall einfache gewerbliche oder geschäftliche Erfahrungen, die bei einem Sachverständigen dieses Faches für seine außergerichtliche Berufstätigkeit gewöhnlich vorausgesetzt werden, so gebührt dem Sachverständigen, soweit die Tarife dieses Bundesgesetzes keine Gebühr für die Mühewaltung dieses Sachverständigen vorsehen und auch für seine außergerichtlichen Einkünfte Gebührenordnungen, Richtlinien oder Empfehlungen der im Abs. 4 genannten Art nicht bestehen, für jede, wenn auch nur begonnene Stunde 16,20 Euro (Anm. 1).
-(4) Bezieht der Sachverständige für die gleichen oder ähnlichen außergerichtlichen Tätigkeiten sein Honorar nach gesetzlich zulässigen Gebührenordnungen, solchen Richtlinien oder solchen Empfehlungen, so sind die darin enthaltenen Sätze in der Regel als das anzusehen, was der Sachverständige im Sinn des Abs. 1 im außergerichtlichen Erwerbsleben üblicherweise bezieht. Die im § 40 Abs. 1 Z 1 und 2 genannten Personen können etwas anderes nachweisen.
-(5) Würde die Feststellung der für eine gleiche oder ähnliche außergerichtliche Tätigkeit vom Sachverständigen üblicherweise bezogenen Einkünfte einen unverhältnismäßigen Verfahrensaufwand erfordern, so ist § 273 ZPO sinngemäß anzuwenden.
+§ 34. (1) Die Gebühr für Mühewaltung steht den Sachverständigen für die Aufnahme des Befundes und die Erstattung des Gutachtens zu und deckt alle damit im Zusammenhang entstandenen Kosten, soweit dafür nicht nach den Bestimmungen dieses Bundesgesetzes ein gesonderter Ersatz vorgesehen ist. Die Gebühr ist nach richterlichem Ermessen nach der aufgewendeten Zeit und Mühe und nach den Einkünften zu bestimmen, die die oder der Sachverständige für eine gleiche oder ähnliche Tätigkeit im außergerichtlichen Erwerbsleben üblicherweise bezöge, mindestens aber mit 20 Euro (Anm. 1) für jede wenn auch nur begonnene Stunde.
+(2) In Verfahren, in denen eine der zur Zahlung verpflichteten Parteien Verfahrenshilfe genießt oder die oder der Sachverständige nicht auf Zahlung der gesamten Gebühr aus Amtsgeldern verzichtet, sowie in Strafsachen, Arbeitsrechtssachen nach § 50 Abs. 2 ASGG, Sozialrechtssachen nach § 65 ASGG, in Insolvenzverfahren, in Verfahren außer Streitsachen mit Ausnahme des Verfahrens über das Erbrecht und insoweit, als in anderen Vorschriften auf die Bestimmungen dieses Bundesgesetzes verwiesen wird, ist die Gebühr für Mühewaltung nach den Tarifen dieses Bundesgesetzes zu bestimmen. Soweit es sich dabei um Leistungen handelt, die nicht nach Tarif zu entlohnen sind, ist bei der Bemessung der Gebühr nach Abs. 1 im Hinblick auf die öffentliche Aufgabe der Rechtspflege zum Wohl der Allgemeinheit ein Abschlag von 20% vorzunehmen.
+(3) Soweit nicht anderes nachgewiesen wird und vorbehaltlich des Abs. 4, gelten für die Einkünfte, die Sachverständige im außergerichtlichen Erwerbsleben für ihre Gutachtenstätigkeit üblicherweise beziehen, folgende Gebührenrahmen, innerhalb derer die Gebühr je nach der konkret erforderlichen Qualifikation der oder des beauftragten Sachverständigen, der Schwierigkeit des aufgetragenen Befundes oder Gutachtens und der Ausführlichkeit der notwendigen Begründung zu bestimmen ist:
+- 1. für Tätigkeiten, die keine nach Z 2 oder 3 qualifizierten fachlichen Kenntnisse erfordern, eine Gebühr für Mühewaltung von 20 bis 60 Euro (Anm. 2) für jede, wenn auch nur begonnene Stunde;
+- 2. für Tätigkeiten, die hohe fachliche Kenntnisse erfordern, welche durch den Abschluss einer berufsbildenden höheren Schule oder eine gleichwertige Berufsvorbildung vermittelt werden, eine Gebühr für Mühewaltung von 50 bis 100 Euro (Anm. 3) für jede, wenn auch nur begonnene Stunde;
+- 3. für Tätigkeiten, die besonders hohe fachliche Kenntnisse erfordern, welche durch ein Universitätsstudium oder eine gleichwertige Vorbildung vermittelt werden, eine Gebühr für Mühewaltung von 80 bis 150 Euro (Anm. 4) für jede, wenn auch nur begonnene Stunde.
+(4) Beziehen Sachverständige für gleiche oder ähnliche außergerichtliche Tätigkeiten Honorar nach einer gesetzlich vorgesehenen Gebührenordnung, so sind die darin enthaltenen Sätze als das anzusehen, was die Sachverständigen im außergerichtlichen Erwerbsleben üblicherweise beziehen, soweit nicht anderes nachgewiesen wird.
+(5) Würde die Feststellung der für eine gleiche oder ähnliche außergerichtliche Tätigkeit von Sachverständigen üblicherweise bezogenen Einkünfte einen unverhältnismäßigen Verfahrensaufwand erfordern, so ist § 273 ZPO sinngemäß anzuwenden.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 19,00 €)
+Anm. 1: gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 29 Euro
+Anm. 2: ab 1.1.2024: 29 bis 87 Euro
+Anm. 3: ab 1.1.2024: 72,50 bis 145 Euro
+Anm. 4: ab 1.1.2024: 116 bis 217,50 Euro)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40021655","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 35","id":"NOR40095140","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Gebühr für die Teilnahme an einer Verhandlung**
-§ 35. (1) Für die Zeit der Teilnahme an einer Verhandlung, einem gerichtlichen Augenschein oder einer im Auftrag des Gerichts durchgeführten Ermittlung hat der Sachverständige, soweit er für diese Zeit nicht eine Gebühr für Mühewaltung nach Abs. 2 oder § 34 geltend macht, Anspruch auf eine besondere Gebühr für Mühewaltung für jede, wenn auch nur begonnene Stunde in der Höhe von 28,90 Euro (Anm. 1), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3, in der Höhe von 19,40 Euro (Anm. 2); fällt die Teilnahme in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so erhöht sich die besondere Gebühr für Mühewaltung für jede, wenn auch nur begonnene Stunde auf 44,90 Euro (Anm. 3), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3, auf 32 Euro (Anm. 4).
+§ 35. (1) Für die Zeit der Teilnahme an einer Verhandlung, einem gerichtlichen Augenschein oder einer im Auftrag des Gerichts durchgeführten Ermittlung hat der Sachverständige, soweit er für diese Zeit nicht eine Gebühr für Mühewaltung nach Abs. 2 oder § 34 geltend macht, Anspruch auf eine besondere Gebühr für Mühewaltung für jede, wenn auch nur begonnene Stunde in der Höhe von 28,90 Euro (Anm. 1), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3 Z 1, in der Höhe von 19,40 Euro (Anm. 2); fällt die Teilnahme in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so erhöht sich die besondere Gebühr für Mühewaltung für jede, wenn auch nur begonnene Stunde auf 44,90 Euro (Anm. 3), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3 Z 1, auf 32 Euro (Anm. 4).
 (2) Ergänzt der Sachverständige das schriftlich erstattete Gutachten in der Verhandlung oder gibt er darüber wesentliche Aufklärungen oder Erläuterungen, so hat er Anspruch auf eine weitere Gebühr für Mühewaltung; sie ist in einem je nach der aufgewendeten Zeit und Mühe entsprechend niedrigeren Verhältnis zu der Gebühr für die Grundleistung nach richterlichem Ermessen zu bestimmen.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 33,80 €
-Anm. 2: ab 1.7.2007: 22,70 €
-Anm. 3: ab 1.7.2007: 52,50 €
-Anm. 4: ab 1.7.2007: 37,40 €)
+Anm. 1: gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 49 Euro
+Anm. 2: ab 1.1.2024: 32,90 Euro
+Anm. 3: ab 1.1.2024: 76,10 Euro
+Anm. 4: ab 1.1.2024: 54,20 Euro)
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40021656","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -364,39 +370,38 @@ ab 1.1.2024: 57,60 Euro)
 (2) Verzichtet der Sachverständige auf die Zahlung der Gebühr aus den Amtsgeldern, so steht ihm in zivilgerichtlichen Verfahren eine höhere als die vorgesehene Gebühr dann zu, wenn die Parteien einvernehmlich der Bestimmung der Gebühr in dieser Höhe zustimmen oder wenn die Parteien durch einen Rechtsanwalt oder Notar vertreten sind und innerhalb der gemäß § 39 Abs. 1 letzter Satz festgesetzten Frist gegen die vom Sachverständigen verzeichnete Gebühr keine Einwendungen erheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12037751","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 38","id":"NOR40095141","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Geltendmachung der Gebühr
-§ 38. (1) Der Sachverständige hat den Anspruch auf seine Gebühr binnen 14 Tagen nach Abschluß seiner Tätigkeit bei sonstigem Verlust schriftlich oder mündlich, unter Aufgliederung der einzelnen Gebührenbestandteile, bei dem Gericht, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte, geltend zu machen. Er hat hierbei so viele weitere Ausfertigungen eines schriftlichen Antrags vorzulegen, daß jeder der im § 40 Abs. 1 Z 1 und 2 genannten Personen eine Ausfertigung zugestellt werden kann. Hierauf ist der Sachverständige in der Ladung aufmerksam zu machen. Schriftliche Anträge bedürfen nicht der Unterschrift eines Rechtsanwalts.
+**Geltendmachung der Gebühr**
+§ 38. (1) Der Sachverständige hat den Anspruch auf seine Gebühr binnen 14 Tagen nach Abschluß seiner Tätigkeit bei sonstigem Verlust schriftlich oder mündlich, unter Aufgliederung der einzelnen Gebührenbestandteile, bei dem Gericht, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte, geltend zu machen. Er hat hierbei so viele weitere Ausfertigungen eines schriftlichen Antrags vorzulegen, daß jeder der im § 40 Abs. 1 Z 1 bis 3 genannten Personen eine Ausfertigung zugestellt werden kann. Hierauf ist der Sachverständige in der Ladung aufmerksam zu machen. Schriftliche Anträge bedürfen nicht der Unterschrift eines Rechtsanwalts.
 (2) Der Sachverständige hat die Umstände, die für die Gebührenbestimmung bedeutsam sind, zu bescheinigen.
 (3) Auf seine Ansprüche und die allfällige Notwendigkeit der Bescheinigung ist der Sachverständige in der Ladung aufmerksam zu machen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40021657","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 39","id":"NOR40095142","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 Bestimmung der Gebühr
-§ 39. (1) Die Gebühr ist von dem Gericht (dem Vorsitzenden) zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte. Das Gericht (der Vorsitzende) hat auch über die Gewährung eines Vorschusses zu entscheiden. Vor der Gebührenbestimmung kann das Gericht (der Vorsitzende) den Sachverständigen auffordern, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen über seine Kosten vorzulegen. Den im § 40 Abs. 1 Z 1 Buchstabe a und Z 2 genannten Personen sowie in Zivilsachen auch dem Revisor, sofern die Gebühr nicht ganz aus einem bereits erlegten Vorschuß bezahlt oder nach § 34 Abs. 1 oder § 37 Abs. 2 bestimmt werden kann, ist unter Aushändigung oder Beischluß einer Ausfertigung des schriftlichen Gebührenantrags Gelegenheit zur Äußerung binnen einer angemessenen, 14 Tage nicht übersteigenden Frist zu geben.
+§ 39. (1) Die Gebühr ist von dem Gericht (dem Vorsitzenden) zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte. Das Gericht (der Vorsitzende) hat auch über die Gewährung eines Vorschusses zu entscheiden. Vor der Gebührenbestimmung kann das Gericht (der Vorsitzende) den Sachverständigen auffordern, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen über seine Kosten vorzulegen. Den im § 40 Abs. 1 Z 1 bis 3 genannten Personen ist der Gebührenantrag zur Äußerung binnen einer angemessenen, 14 Tage nicht übersteigenden Frist zu übermitteln.
 (2) Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
-(3) Der Beschluß, mit dem die Gebühr bestimmt oder über die Gewährung eines Vorschusses entschieden wird, ist zu begründen. Haben die im § 40 Abs. 1 Z 1 oder 2 genannten Personen gegen die Bestimmung der Gebühr in der vom Sachverständigen beantragten Höhe keine Einwendungen erhoben, so kann das Gericht, wenn es die Gebühr in dieser Höhe bestimmt, zur Begründung des Beschlusses auf den diesen Personen zugestellten Gebührenantrag verweisen.
-(4) Hat der Sachverständige seine Gebühr nach § 34 Abs. 1 geltend gemacht und wird nachträglich hinsichtlich dieser Sachverständigengebühr die Verfahrenshilfe bewilligt, so wird der zuvor abgegebene Verzicht des Sachverständigen auf Zahlung seiner Gebühr aus Amtsgeldern unwirksam. Wurde bereits die Gebühr bestimmt und der Beschluß über die Verpflichtung zur Bezahlung dieser Gebühr nach § 42 Abs. 1 erster Satz gefaßt, so ist mit dem Beschluß über die Bewilligung der Verfahrenshilfe auch auszusprechen, daß der Gebührenbestimmungsbeschluß und der nach § 42 Abs. 1 erster Satz gefaßte Beschluß aufgehoben werden. Der Sachverständige ist vom Gericht aufzufordern, binnen 14 Tagen seine Gebühr nach § 34 Abs. 2 oder 3 geltend zu machen. Das Gericht hat dann erneut die Gebühr des Sachverständigen zu bestimmen.
+(3) Der Beschluß, mit dem die Gebühr bestimmt oder über die Gewährung eines Vorschusses entschieden wird, ist zu begründen. Haben die im § 40 Abs. 1 Z 1 bis 3 genannten Personen gegen die Bestimmung der Gebühr in der vom Sachverständigen beantragten Höhe keine Einwendungen erhoben, so kann das Gericht, wenn es die Gebühr in dieser Höhe bestimmt, zur Begründung des Beschlusses auf den diesen Personen zugestellten Gebührenantrag verweisen.
+(4) Hat der Sachverständige seine Gebühr nach § 34 Abs. 1 geltend gemacht und wird nachträglich hinsichtlich dieser Sachverständigengebühr die Verfahrenshilfe bewilligt, so wird der zuvor abgegebene Verzicht des Sachverständigen auf Zahlung seiner Gebühr aus Amtsgeldern unwirksam. Wurde bereits die Gebühr bestimmt und der Beschluß über die Verpflichtung zur Bezahlung dieser Gebühr nach § 42 Abs. 1 erster Satz gefaßt, so ist mit dem Beschluß über die Bewilligung der Verfahrenshilfe auch auszusprechen, daß der Gebührenbestimmungsbeschluß und der nach § 42 Abs. 1 erster Satz gefaßte Beschluß aufgehoben werden. Der Sachverständige ist vom Gericht aufzufordern, binnen 14 Tagen seine Gebühr nach § 34 Abs. 2 geltend zu machen. Das Gericht hat dann erneut die Gebühr des Sachverständigen zu bestimmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12037753","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 40","id":"NOR40095143","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 Zustellung
-§ 40. (1) Der Beschluß, mit dem die Gebühr bestimmt wird, ist zuzustellen
-- 1. in Zivilsachen
-  - a) den Parteien und
-  - b) dem Revisor, sofern nicht die Gebühr ganz aus einem bereits erlegten Vorschuß bezahlt werden kann oder nach § 34 Abs. 1 oder § 37 Abs. 2 bestimmt worden ist;
-- 2. in Strafsachen dem Ankläger und dem Beschuldigten (Verdächtigen, Angeklagten, Verurteilten), falls dieser aber vertreten ist, seinem Vertreter bzw. Verteidiger;
-- 3. dem Sachverständigen.
+§ 40. (1) Der Beschluss, mit dem die Gebühr bestimmt wird, ist zuzustellen
+- 1. in Zivilsachen den Parteien;
+- 2. in Strafsachen der Anklagevertretung mit Ausnahme der Staatsanwaltschaft sowie jenen Personen, gegen die sich das Verfahren richtet;
+- 3. in Zivil- und Strafsachen den Revisorinnen und Revisoren, wenn die Gebühr nicht zur Gänze aus einem bereits erlegten Vorschuss bezahlt werden kann oder nach § 34 Abs. 1 oder § 37 Abs. 2 bestimmt worden ist;
+- 4. den Sachverständigen.
 (2) Der Beschluß über die Gewährung eines Vorschusses ist nur dem Sachverständigen zuzustellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40021658","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 41","id":"NOR40095144","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 Rechtsmittel
-§ 41. (1) Gegen jeden Beschluß, mit dem eine Sachverständigengebühr bestimmt wird, können die im § 40 genannten Personen binnen 14 Tagen nach der Zustellung dieses Beschlusses an sie in Zivilsachen den Rekurs, in Strafsachen die Beschwerde an den übergeordneten Gerichtshof erheben. Übersteigt die Gebühr, deren Zuspruch oder Aberkennung beantragt wird, 300 Euro, so ist die Rechtsmittelschrift oder eine Abschrift des sie ersetzenden Protokolls in Zivilsachen den in § 40 Abs. 1 Z 1 und 3 und in Strafsachen den in § 40 Abs. 1 Z 2 und 3 genannten Personen zuzustellen. Diese Personen können binnen 14 Tagen nach Zustellung eine Rekurs- beziehungsweise Beschwerdebeantwortung anbringen.
+§ 41. (1) Gegen jeden Beschluß, mit dem eine Sachverständigengebühr bestimmt wird, können die im § 40 genannten Personen binnen 14 Tagen nach der Zustellung dieses Beschlusses an sie in Zivilsachen den Rekurs, in Strafsachen die Beschwerde an den übergeordneten Gerichtshof erheben. Übersteigt die Gebühr, deren Zuspruch oder Aberkennung beantragt wird, 300 Euro, so ist die Rechtsmittelschrift oder eine Abschrift des sie ersetzenden Protokolls den in § 40 Abs. 1 genannten Personen zuzustellen. Diese Personen können binnen 14 Tagen nach Zustellung eine Rekursbeziehungsweise Beschwerdebeantwortung anbringen.
 (2) Gegen den Beschluß, mit dem ein Antrag des Sachverständigen auf Gewährung eines Vorschusses ganz oder teilweise abgewiesen worden ist, kann nur der Sachverständige das im Abs. 1 genannte Rechtsmittel erheben. Gegen die Gewährung eines Vorschusses ist ein Rechtsmittel nicht zulässig.
 (3) Parteien, die nicht durch einen Rechtsanwalt vertreten oder verteidigt sind, können Rechtsmittel oder Rechtsmittelbeantwortungen auch mündlich zu Protokoll erklären; ihre schriftlichen Rechtsmittel oder Rechtsmittelbeantwortungen bedürfen nicht der Unterschrift eines Rechtsanwalts. Ein Kostenersatz findet nicht statt.
 
@@ -409,96 +414,97 @@ Zahlung. Zurückzahlung
 (3) Wird die Gebühr vor ihrer rechtskräftigen Bestimmung gezahlt und durch eine Rechtsmittelentscheidung herabgesetzt oder übersteigt der dem Sachverständigen gezahlte Vorschuß die rechtskräftig bestimmte Gebühr, so hat der Sachverständige den zuviel gezahlten Betrag zurückzuzahlen. Hierzu ist er vom Gericht (vom Vorsitzenden) unter Setzung einer Frist von 14 Tagen aufzufordern. Bei nicht rechtzeitiger Zurückzahlung ist der Betrag vom Sachverständigen nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften einzubringen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40021681","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40095145","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **TARIFE**
-Ärzte
+**Ärzte**
 § 43. (1) Die Gebühr für Mühewaltung beträgt
 - 1. für die Untersuchung samt Befund und Gutachten
-  - a) bei einer einfachen körperlichen Untersuchung 25,90 (Anm. 1)
+  - a) bei einer einfachen körperlichen Untersuchung 25,90 Euro (Anm. 1)
   - b) bei einer einfachen körperlichen Untersuchung mit eingehender Begründung des Gutachtens oder Einbeziehung eines oder mehrerer Nebengutachten oder bei einer besonders zeitaufwendigen körperlichen Untersuchung oder bei einer neurologischen oder psychiatrischen Untersuchung 33,90 Euro (Anm. 2)
-  - c) bei einer einfachen körperlichen Untersuchung mit besonders eingehender, sich mit widersprüchlichen Ergebnissen von Befundaufnahmen ausführlich auseinandersetzender oder besonders ausführlicher und außergewöhnliche Kenntnisse auf dem Fachgebiet des Sachverständigen voraussetzender Begründung des Gutachtens 50,50 Euro (Anm. 3)
-  - d) bei einer besonders zeitaufwendigen körperlichen Untersuchung oder bei einer neurologischen oder psychiatrischen Untersuchung, je mit eingehender Begründung des Gutachtens 99,30 Euro (Anm. 4)
-  - e) bei einer besonders zeitaufwendigen körperlichen Untersuchung oder bei einer neurologischen oder psychiatrischen Untersuchung, je mit besonders eingehender, sich mit widersprüchlichen Ergebnissen von Befundaufnahmen ausführlich auseinandersetzender oder besonders ausführlicher und außergewöhnliche Kenntnisse auf dem Fachgebiet des Sachverständigen voraussetzender Begründung des Gutachtens 167 Euro (Anm. 5)
-  - f) bei einer Untersuchung im Zug von Reihenuntersuchungen im Anhalteverfahren bei offenbarer Geisteskrankheit oder Geistesschwäche 12,20 Euro (Anm. 6)
+  - c) bei einer einfachen körperlichen Untersuchung mit besonders eingehender, sich mit widersprüchlichen Ergebnissen von Befundaufnahmen ausführlich auseinandersetzenderoder besonders ausführlicher und außergewöhnliche Kenntnisse auf dem Fachgebiet des Sachverständigen voraussetzender Begründung des Gutachtens 50,50 Euro (Anm. 3)
+  - d) bei einer besonders zeitaufwändigen körperlichen, neurologischen, psychiatrischen Untersuchung oder einer Untersuchung zur Beurteilung, ob eine psychisch kranke Person ohne Gefahr in anderer Weise als durch Unterbringung in einer Anstalt behandelt oder betreut werden kann, je mit eingehender Begründung des Gutachtens 116,20 Euro;
+  - e) bei einer besonders zeitaufwändigen körperlichen, neurologischen, psychiatrischen Untersuchung oder einer Untersuchung zur Beurteilung, ob eine psychisch kranke Person ohne Gefahr in anderer Weise als durch Unterbringung in einer Anstalt behandelt oder betreut werden kann, je mit besonders eingehender, sich mit widersprüchlichen Ergebnissen von Befundaufnahmen ausführlich auseinandersetzender oder besonders ausführlicher und außergewöhnliche Kenntnisse auf dem Fachgebiet des Sachverständigen voraussetzender Begründung des Gutachtens 195,40 Euro
+(Anm.: lit. f aufgehoben durch BGBl. I Nr. 111/2007)
 - 2. für die Leichenöffnung (Untersuchung von Leichenresten oder -teilen) samt Befund und Gutachten
-  - a) in einfachen Fällen 79,90 Euro (Anm. 7)
-  - b) mit eingehender Begründung des Gutachtens 111,90 Euro (Anm.8)
-  - c) mit besonders eingehender, sich mit widersprüchlichen Ergebnissen von Befundaufnahmen ausführlich auseinandersetzender oder besonders ausführlicher und außergewöhnliche Kenntnisse auf dem Fachgebiet des Sachverständigen voraussetzender Begründung des Gutachtens 159,80 Euro (Anm. 9)
+  - a) in einfachen Fällen 79,90 Euro (Anm. 4)
+  - b) mit eingehender Begründung des Gutachtens 111,90 Euro (Anm. 5)
+  - c) mit besonders eingehender, sich mit widersprüchlichen Ergebnissen von Befundaufnahmen ausführlich auseinandersetzender oder besonders ausführlicher und außergewöhnliche Kenntnisse auf dem Fachgebiet des Sachverständigen voraussetzender Begründung des Gutachtens 159,80 Euro (Anm. 6)
   - d) bei erschwerenden äußeren Umständen, wie etwa bei großer Kälte oder sonstigen widrigen Wetterverhältnissen, bei einer Veränderung der Leiche durch Fäulnis oder nach Enterdigung, das Eineinhalbfache der in den Buchstaben a bis c festgesetzten Gebühren
-- 3. für eine äußere Besichtigung einer Leiche odereiner unreifen menschlichen Frucht samt Befund und Gutachten 12,20 Euro (Anm. 6)
-- 4. für eine Untersuchung von Werkzeugen, Kleidung und dergleichen mit oder ohne Handlupe samt Befund und Gutachten 12,20 Euro (Anm. 6)
-  - 5. a) für eine einfache chemische, mikroskopische oder spektroskopische Untersuchung von Harn, Haaren, Sekret oder Exkret und dergleichen samt Befund und Gutachten für jede Untersuchungsart 14,30 Euro (Anm. 10)
-  - b) für eine histologische Untersuchung samt Befund und Gutachten für jedes Organ und jede Färbung 17,90 Euro (Anm. 11)
-  - c) für eine histochemische oder neuropathologische Untersuchung samt Befund und Gutachten für jedes Schnittpräparat und jede Färbung 40 Euro (Anm. 12)
-  - d) für eine makroskopische Untersuchung eines Operationspräparates samt Befund und Gutachten 32 Euro (Anm. 13)
+  - e) für die Nutzung von externen Untersuchungsräumlichkeiten (einschließlich Infrastruktur) 130 Euro
+    - bei Veränderung der Leiche in den Fällen der lit. d 180 Euro
+- 3. für eine äußere Besichtigung einer Leiche oder einer unreifen menschlichen Frucht samt Befund und Gutachten 12,20 Euro (Anm. 7)
+- 4. für eine Untersuchung von Werkzeugen, Kleidung und dergleichen mit oder ohne Handlupe samt Befund und Gutachten 12,20 Euro (Anm. 7)
+  - 5. a) für eine einfache chemische, mikroskopische oder spektroskopische Untersuchung von Harn, Haaren, Sekret oder Exkret und dergleichen samt Befund und Gutachten für jede Untersuchungsart 14,30 Euro (Anm. 8)
+  - b) für eine histologische Untersuchung samt Befund und Gutachten für jedes Organ und jede Färbung 17,90 Euro (Anm. 9)
+  - c) für eine histochemische oder neuropathologische Untersuchung samt Befund und Gutachten für jedes Schnittpräparat und jede Färbung 40 Euro (Anm. 10)
+  - d) für eine makroskopische Untersuchung eines Operationspräparates samt Befund und Gutachten 32 Euro (Anm. 11)
   - e) für eine makroskopische Untersuchung eines Skeletteils einschließlich Präparation, Mazeration und Rekonstruktion samt Befund und Gutachten
-    - aa) bis zu drei Bruchstücken 32 Euro (Anm. 13)
-    - bb) für jedes weitere Bruchstück 3,40 Euro (Anm. 14)
+    - aa) bis zu drei Bruchstücken 32 Euro (Anm. 11)
+    - bb) für jedes weitere Bruchstück 3,40 Euro (Anm. 12)
 - 6. für eine Untersuchung von Blutflecken samt Befund und Gutachten
   - a) auf Zugehörigkeit zu Blut einer bestimmten Art
-    - aa) bei Anwendung der Präzipationsmethode nach Uhlenhut 23 Euro (Anm. 15)
-    - bb) bei Anwendung der Präzipationsmethode nach Ouchterlony 35,30 Euro (Anm. 16)
-    - cc) sonst 12,40 Euro (Anm. 17)
-  - b) auf Gruppenzugehörigkeit 32 Euro (Anm. 13)
-  - c) auf Blutmerkmale für jedes Merkmal 35,30 Euro (Anm. 16)
+    - aa) bei Anwendung der Präzipationsmethode nach Uhlenhut 23 Euro (Anm. 13)
+    - bb) bei Anwendung der Präzipationsmethode nach Ouchterlony 35,30 Euro (Anm. 14)
+    - cc) sonst 12,40 Euro (Anm. 15)
+  - b) auf Gruppenzugehörigkeit 32 Euro (Anm. 11)
+  - c) auf Blutmerkmale für jedes Merkmal 35,30 Euro (Anm. 14)
 - 7. für eine Blutentnahme
-  - a) bei Kindern über drei Jahren und bei Erwachsenen sowie bei Leichen durch Punktion einer Vene 7,20 Euro (Anm. 18)
-  - b) bei Kindern unter drei Jahren 12,40 Euro (Anm. 17)
-  - c) bei Leichen durch Eröffnung einer großen Vene 17,90 Euro (Anm. 11)
-  - d) bei Kindern und Erwachsenen für eine Untersuchung der in der Z 8 Buchstabe g genannten Merkmale 21,40 Euro (Anm. 19)
+  - a) bei Kindern über drei Jahren und bei Erwachsenen sowie bei Leichen durch Punktion einer Vene 7,20 Euro (Anm. 16)
+  - b) bei Kindern unter drei Jahren 12,40 Euro (Anm. 15)
+  - c) bei Leichen durch Eröffnung einer großen Vene 17,90 Euro (Anm. 9)
+  - d) bei Kindern und Erwachsenen für eine Untersuchung der in der Z 8 Buchstabe g genannten Merkmale 21,40 Euro (Anm. 17)
   - e) in der Zeit von 20 Uhr bis 6 Uhr das Doppelte der in den Buchstaben a bis c festgesetzten Gebühren
 - 8. für eine Untersuchung von flüssigem Blut (auch Leichenblut) samt Befund und Gutachten
-  - a) auf Zugehörigkeit zu Blut einer bestimmten Art 20,10 Euro (Anm. 20)
+  - a) auf Zugehörigkeit zu Blut einer bestimmten Art . 20,10 Euro (Anm. 18)
   - b) im System der Blutgruppen der roten Blutkörperchen
-    - aa) zur Bestimmung der Blutgruppe 12,40 Euro (Anm. 17)
-    - bb) zur Bestimmung der Blutuntergruppen A1 und A2 12,40 Euro (Anm. 17)
+    - aa) zur Bestimmung der Blutgruppe 12,40 Euro (Anm. 15)
+    - bb) zur Bestimmung der Blutuntergruppen A1 und A2 12,40 Euro (Anm. 15)
   - c) im System der Blutfaktoren der roten Blutkörperchen
-    - aa) zur Bestimmung der Blutfaktoren für jedes Merkmal 12,40 Euro (Anm. 17)
-    - bb) Absorptions-Elutions-Untersuchungen zur Differenzierung zwischen Rein- und Mischerbigkeit für jede Untersuchung 35,30 Euro (Anm. 16)
-  - d) im System der Enzymmerkmale zur Bestimmung jedes Merkmals 21,40 Euro (Anm. 19)
-  - e) im System der Serumgruppen zur Bestimmung jedes Merkmals 21,40 Euro (Anm. 19)
-  - f) zur Bestimmung der Ausscheidereigenschaften in Körperflüssigkeiten für jedes Merkmal 12,40 Euro (Anm. 17)
-  - g) im System der Merkmale der weißen Blutkörperchen aa) zur Bestimmung jedes Merkmals 21,40 Euro (Anm. 19)
-    - bb) zur Gewinnung der weißen Blutkörperchen zur unmittelbaren Untersuchung oder Versendung 21,40 Euro (Anm. 19)
+    - aa) zur Bestimmung der Blutfaktoren für jedes Merkmal 12,40 Euro (Anm. 15)
+    - bb) Absorptions-Elutions-Untersuchungen zur Differenzierung zwischen Rein- und Mischerbigkeit für jede Untersuchung 35,30 Euro (Anm. 14)
+  - d) im System der Enzymmerkmale zur Bestimmung jedes Merkmals 21,40 Euro (Anm. 17)
+  - e) im System der Serumgruppen zur Bestimmung jedes Merkmals 21,40 Euro (Anm. 17)
+  - f) zur Bestimmung der Ausscheidereigenschaften in Körperflüssigkeiten für jedes Merkmal 12,40 Euro (Anm. 15)
+  - g) im System der Merkmale der weißen Blutkörperchen
+    - aa) zur Bestimmung jedes Merkmals 21,40 Euro (Anm. 17)
+    - bb) zur Gewinnung der weißen Blutkörperchen zur unmittelbaren Untersuchung oder Versendung 21,40 Euro (Anm. 17)
 - 9. für eine bakteriologische Untersuchung samt Befund und Gutachten
-  - a) für jeden Kultur- oder Tierversuch 21,40 Euro (Anm. 19)
-  - b) sonst 10,80 Euro (Anm. 21)
-  - 10. a) für jede virologische Untersuchung (zB Eikultur, Gewebekultur, Tierversuch) samt Befund und Gutachten 44,20 Euro (Anm. 22)
-  - b) für jede Untersuchung nach Buchstabe a mit Blindpassagen oder Neutralisationsproben samt Befund und Gutachten 88,10 Euro (Anm. 23)
-- 11. für eine Abnahme von Abdrucken zurNämlichkeitssicherung für jeden Abdruck 8,20 Euro (Anm. 24)
-- 12. für eine Röntgenuntersuchung samt Befund undGutachten
+  - a) für jeden Kultur- oder Tierversuch 21,40 Euro (Anm. 17)
+  - b) sonst 10,80 Euro (Anm. 19)
+  - 10. a) für jede virologische Untersuchung (zB Eikultur, Gewebekultur, Tierversuch) samt Befund und Gutachten 44,20 Euro (Anm. 20)
+  - b) für jede Untersuchung nach Buchstabe a mit Blindpassagen oder Neutralisationsproben samt Befund und Gutachten 88,10 Euro (Anm. 21)
+- 11. für eine Abnahme von Abdrucken zur Nämlichkeitssicherung für jeden Abdruck 8,20 Euro (Anm. 22)
+- 12. für eine Röntgenuntersuchung samt Befund und Gutachten
   - a) bei Röntgenaufnahme für jede Aufnahme 25,90 Euro (Anm. 1)
-  - b) bei Durchleuchtung 16,20 Euro (Anm. 25)
+  - b) bei Durchleuchtung 16,20 Euro (Anm. 23)
   - c) bei Verwendung eines Kontrastmittels das Eineinhalbfache der in den Buchstaben a und b festgesetzten Gebühren
-- 13. für eine biostatistische Berechnung der Vaterschaftsausschlußmöglichkeit oder der Vaterschaftswahrscheinlichkeit 40 Euro (Anm. 12)
+- 13. für eine biostatistische Berechnung der Vaterschaftsausschlussmöglichkeit oder der Vaterschaftswahrscheinlichkeit 40 Euro (Anm. 10)
 (2) Soweit sich dies nicht bereits aus dem Abs. 1 ergibt, hat der Sachverständige für die Untersuchung mehrerer Personen oder Gegenstände Anspruch je auf die volle Gebühr.
 (_______________
 Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 30,30 €
 Anm. 2: ab 1.7.2007: 39,70 €
 Anm. 3: ab 1.7.2007: 59,10 €
-Anm. 4: ab 1.7.2007: 116,20 €
-Anm. 5: ab 1.7.2007: 195,40 €
-Anm. 6: ab 1.7.2007: 14,30 €
-Anm. 7: ab 1.7.2007: 93,50 €
-Anm. 8: ab 1.7.2007: 130,90 €
-Anm. 9: ab 1.7.2007: 187,20 €
-Anm. 10: ab 1.7.2007: 16,70 €
-Anm. 11: ab 1.7.2007: 20,90 €
-Anm. 12: ab 1.7.2007: 46,80 €
-Anm. 13: ab 1.7.2007: 37,40 €
-Anm. 14: ab 1.7.2007: 4,00 €
-Anm. 15: ab 1.7.2007: 26,90 €
-Anm. 16: ab 1.7.2007: 41,30 €
-Anm. 17: ab 1.7.2007: 14,50 €
-Anm. 18: ab 1.7.2007: 8,40 €
-Anm. 19: ab 1.7.2007: 25,00 €
-Anm. 20: ab 1.7.2007: 23,50 €
-Anm. 21: ab 1.7.2007: 12,60 €
-Anm. 22: ab 1.7.2007: 51,70 €
-Anm. 23: ab 1.7.2007: 103,10 €
-Anm. 24: ab 1.7.2007: 9,60 €
-Anm. 25: ab 1.7.2007: 19,00 €)
+Anm. 4: ab 1.7.2007: 93,50 €
+Anm. 5: ab 1.7.2007: 130,90 €
+Anm. 6: ab 1.7.2007: 187,20 €
+Anm. 7: ab 1.7.2007: 14,30 €
+Anm. 8: ab 1.7.2007: 16,70 €
+Anm. 9: ab 1.7.2007: 20,90 €
+Anm. 10: ab 1.7.2007: 46,80 €
+Anm. 11: ab 1.7.2007: 37,40 €
+Anm. 12: ab 1.7.2007: 4 €
+Anm. 13: ab 1.7.2007: 26,90 €
+Anm. 14: ab 1.7.2007: 41,30 €
+Anm. 15: ab 1.7.2007: 14,50 €
+Anm. 16: ab 1.7.2007: 8,40 €
+Anm. 17: ab 1.7.2007: 25,00 €
+Anm. 18: ab 1.7.2007: 23,50 €
+Anm. 19: ab 1.7.2007: 12,60 €
+Anm. 20: ab 1.7.2007: 51,70 €
+Anm. 21: ab 1.7.2007: 103,10 €
+Anm. 22: ab 1.7.2007: 9,60 €
+Anm. 23: ab 1.7.2007: 19,00 €)
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40021683","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -851,42 +857,44 @@ ab 1.1.2024: 211,80 Euro
 Anm. 6: ab 1.7.2007: 22,70 €
 ab 1.1.2024: 32,90 Euro)
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR40095146","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+Besonderheiten im Ermittlungsverfahren der
+Staatsanwaltschaft (§ 103 Abs. 2 StPO)
+§ 52. (1) Die Bestimmungen des III. Abschnitts sind auf von der Staatsanwaltschaft gemäß § 126 Abs. 3 StPO bestellte Sachverständige mit der Maßgabe anzuwenden, dass an Stelle des Gerichts außer in Ansehung des Gebührenbestimmungsverfahrens die Staatsanwaltschaft tritt, vor der die Beweisaufnahme stattgefunden hat.
+(2) Die Staatsanwaltschaft hat der Revisorin oder dem Revisor sowie jenen Personen, gegen die sich das Verfahren richtet, den Gebührenantrag zur Äußerung binnen einer angemessenen, 14 Tage nicht übersteigenden Frist zu übermitteln. Davor kann die Staatsanwaltschaft die Sachverständigen auffordern, sich über Umstände, die zur Prüfung des Gebührenanspruchs maßgeblich sind, zu äußern und innerhalb einer bestimmten Frist noch fehlende Bestätigungen über ihren Aufwand vorzulegen.
+(3) Werden innerhalb der Frist keine Einwendungen erhoben oder verzichten die in Abs. 2 genannten Personen auf Einwendungen, und hegt die Staatsanwaltschaft selbst keine Bedenken gegen die Höhe der Gebühren, ordnet sie die Auszahlung der verzeichneten Gebühren aus Amtsgeldern an. Andernfalls stellt sie bei dem für das Ermittlungsverfahren zuständigen Gericht den Antrag auf Bestimmung der Gebühr (§§ 39 ff; § 101 StPO). Das Gericht kann von einer neuerlichen Zustellung des Gebührenantrags an die in Abs. 2 genannten Personen absehen.
+(4) Auf Antrag kann die Staatsanwaltschaft einen angemessenen Vorschuss auszahlen.
+
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12037759","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 53","id":"NOR40095147","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 IV. ABSCHNITT
 Dolmetscher
 Umfang. Geltendmachung und Bestimmung der Gebühr
-§ 53. (1) Auf den Umfang, die Geltendmachung und Bestimmung der Gebühr des Dolmetschers sind die §§ 24 bis 33, 34 Abs. 1 in Verbindung mit Abs. 2 erster Satz, Abs. 4 und 5, 36, 37 Abs. 2, 38 bis 42 sinngemäß anzuwenden.
+§ 53. (1) Auf den Umfang, die Geltendmachung und Bestimmung der Gebühr der Dolmetscherinnen und Dolmetscher sind die §§ 24 bis 34, 36, 37 Abs. 2, 38 bis 42 und 52 sinngemäß anzuwenden; § 34 Abs. 3 Z 1 bis 3 mit der Maßgabe, dass für schriftliche Übersetzungen je nach konkret erforderlichem Ausbildungsgrad Gebührenrahmen von 1,40 bis 1,60 Euro (Z 1), von 1,50 bis 1,70 Euro (Z 2) und von 1,60 bis 1,80 Euro je Zeile anzuwenden sind, wobei als Zeile 55 Anschläge (einschließlich Leerzeichen) der Übersetzung gelten.
 (2) Unter dem Dolmetscher im Sinn dieses Bundesgesetzes ist auch der Übersetzer zu verstehen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40021689","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 54","id":"NOR40095148","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Gebühr für Mühewaltung
-§ 54. (1) Die Gebühr des Dolmetschers beträgt
+**Gebühr für Mühewaltung**
+§ 54. (1) Die Gebühr der Dolmetscherinnen und Dolmetscher beträgt
 - 1. bei schriftlicher Übersetzung
-  - a) für jede volle Seite der Übersetzung 13 Euro (Anm. 1)
-  - b) wenn das zu übersetzende Schriftstück in anderen als lateinischen oder deutschen Schriftzeichen geschrieben ist, für die Übersetzung andere als lateinische oder deutsche Schriftzeichen zu verwenden sind oder wenn das zu übersetzende Schriftstück schwer lesbar ist, jeweils um 3,40 Euro (Anm. 2) mehr als die Grundgebühr
-  - c) wenn die Übersetzung wegen besonderer sprachlicher oder fachlicher Schwierigkeiten einen erhöhten Zeitaufwand erfordert oder wenn die Übersetzung auf Anordnung des Gerichts in der Zeit von 20 Uhr bis 6 Uhr oder an einem Samstag, Sonntag oder gesetzlichen Feiertag zu erfolgen hat, jeweils das Eineinhalbfache der Grundgebühr
-- 2. für eine gesetzmäßige Beurkundung der genauen Übereinstimmung einer schriftlichen Übersetzung mit der Urschrift 2,70 Euro (Anm. 3)
-- 3. für die Zuziehung zu einer gerichtlichen Vernehmung oder Verhandlung für die erste, wenn auch nur begonnene halbe Stunde 20,90 Euro (Anm. 4)
-  - für jede weitere, wenn auch nur begonnene halbe Stunde 10,60 Euro (Anm. 5)
-    - handelt es sich um eine besonders schwierige Dolmetschertätigkeit, so erhöhen sich diese Beträge auf 26,20 Euro (Anm. 6)
-    - bzw. 13,20 Euro (Anm. 7)
+  - a) für je 1 000 Schriftzeichen (ohne Leerzeichen) 15,20 Euro;
+  - b) wenn das zu übersetzende Schriftstück in anderen als lateinischen oder deutschen Schriftzeichen geschrieben ist, für die Übersetzung andere als lateinische oder deutsche Schriftzeichen zu verwenden sind oder wenn das zu übersetzende Schriftstück schwer lesbar ist, jeweils um 4 Euro mehr als die Grundgebühr;
+  - c) wenn die Übersetzung wegen besonderer sprachlicher oder fachlicher Schwierigkeiten einen erhöhten Zeitaufwand erfordert oder wenn die Übersetzung auf Anordnung des Gerichts in der Zeit von 20 Uhr bis 6 Uhr oder an einem Samstag, Sonntag oder gesetzlichen Feiertag zu erfolgen hat, jeweils das Eineinhalbfache der Grundgebühr;
+- 2. für eine gesetzmäßige Beurkundung der genauen Übereinstimmung einer schriftlichen Übersetzung mit der Urschrift 3,20 Euro;
+- 3. für die Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung für die erste, wenn auch nur begonnene halbe Stunde 24,50 Euro;
+für jede weitere, wenn auch nur begonnene halbe Stunde 12,40 Euro;
+handelt es sich um eine besonders schwierige Dolmetschtätigkeit, so erhöhen sich diese Beträge auf 30,70 Euro
+bzw. 15,40 Euro;
 fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so beträgt die Gebühr insoweit das Eineinhalbfache dieser Beträge;
-- 4. für jede während einer gerichtlichen Vernehmung oder Verhandlung übersetzte Seite eines Schriftstücks neben der Gebühr nach Z 3 die Gebühr für die Übersetzung eines Schriftstücks, sofern das zu übersetzende Schriftstück mehr als eine volle Seite umfaßt;
+- 4. für jede während einer Vernehmung oder gerichtlichen Verhandlung übersetzte Seite eines Schriftstücks neben der Gebühr nach Z 3 die Gebühr für die Übersetzung eines Schriftstücks;
 - 5. für die Überprüfung einer Übersetzung das Eineinhalbfache der für die Übersetzung festgesetzten Gebühr.
-(2) Ist zur Vorbereitung für die Zuziehung zu einer gerichtlichen Vernehmung oder Verhandlung das Studium von Akten auf Anordnung des Gerichtes erforderlich, so hat der Dolmetscher Anspruch auf die Gebühr nach § 36.
-(3) Eine Seite im Sinn des Abs. 1 Z 1 gilt als voll, wenn sie mindestens 25 Zeilen mit durchschnittlich mindestens 40 Schriftzeichen enthält. Bei geringerem Umfang ist die Gebühr für den entsprechenden Teil zu bestimmen. Sperrungen sind nur dort gestattet, wo sie auch in der Urschrift vorkommen. Bei Übersetzungen von Dokumenten gilt eine Seite auch dann als voll, wenn sie einer Seite des zu übersetzenden Dokuments entspricht und zur Wahrung der Übersichtlichkeit die Übersetzung auf einer eigenen Seite erforderlich ist.
-(_______________
-Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 15,20 €
-Anm. 2: ab 1.7.2007: 4,00 €
-Anm. 3: ab 1.7.2007: 3,20 €
-Anm. 4: ab 1.7.2007: 24,50 €
-Anm. 5: ab 1.7.2007: 12,40 €
-Anm. 6: ab 1.7.2007: 30,70 €
-Anm. 7: ab 1.7.2007: 15,40 €)
+(2) Ist zur Vorbereitung für die Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung das Studium von Akten auf Anordnung des Gerichts oder der Staatsanwaltschaft erforderlich, so haben die Dolmetscherinnen und Dolmetscher Anspruch auf die Gebühr nach § 36.
+(3) Zur Ermittlung der Gebühr ist die Anzahl der Schriftzeichen der Übersetzung (ohne Leerzeichen) durch 1 000 zu dividieren und das Ergebnis mit der Gebühr nach Abs. 1 zu multiplizieren. Bei Übersetzungen von Dokumenten steht die Gebühr nach Abs. 1 ungeachtet der darin enthaltenen Schriftzeichen auch für jede Seite zu, die einer Seite des zu übersetzenden Dokuments entspricht und zur Wahrung der Übersichtlichkeit auf einer eigenen Seite übersetzt wurde.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12037761","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
@@ -955,10 +963,10 @@ Anm. 7: ab 1.7.2007: 15,40 €)
 § 69. Dieses Bundesgesetz ist auf alle Gebühren für eine Tätigkeit anzuwenden, die nach seinem Inkrafttreten beendet worden ist.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12030156","since":"1975-05-01"} -->
+<!-- {"label":"§ 70","id":"NOR40095149","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Vollziehung
-§ 70. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 59 bis 63 ist der Bundesminister für Justiz, dieser hinsichtlich des § 64 im Einvernehmen mit dem Bundesminister für Finanzen, mit der Vollziehung der §§ 59 bis 63 der Bundesminister für Inneres, dieser hinsichtlich des § 63 im gemeinsamen Vorgehen mit dem Bundesminister für Justiz, betraut.
+**Vollziehung**
+§ 70. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz, hinsichtlich des § 64 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160294","since":"1995-01-01"} -->
