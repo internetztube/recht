@@ -78,9 +78,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40019302","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40092586","since":"2008-01-01","amended_by":"BGBl. I Nr. 90/2007"} -->
 
-§ 5. (1) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 18. Lebensjahr vollendet hat und in dem es ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 8 725 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens des Kindes bleiben außer Betracht:
+§ 5. (1) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 18. Lebensjahr vollendet hat und in dem es ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 9 000 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens des Kindes bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht; hiebei bleibt das zu versteuernde Einkommen für Zeiträume nach § 2 Abs. 1 lit. d unberücksichtigt,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse.
@@ -89,7 +89,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40092587","since":"2007-12-05","amended_by":"BGBl. I Nr. 90/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40092588","since":"2008-01-01","amended_by":"BGBl. I Nr. 90/2007"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -119,11 +119,15 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40032733","since":"2003-01-01","amended_by":"BGBl. I Nr. 105/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40092589","since":"2008-01-01","amended_by":"BGBl. I Nr. 90/2007"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Ab 1. Jänner 2003 beträgt die Familienbeihilfe für jedes Kind monatlich 105,4 €; sie erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 3. Lebensjahr vollendet, um monatlich 7,3 €; sie erhöht sich weiters für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 10. Lebensjahr vollendet, um monatlich 18,2 €; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 21,8 €. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
-(3) Wird ab 1. Jänner 2002 für zwei Kinder die Familienbeihilfe bezogen, erhöht sich der Gesamtbetrag an Familienbeihilfe um monatlich 12,8 € und erhöht sich darüber hinaus ab dem dritten Kind, für das Familienbeihilfe bezogen wird, um monatlich 25,5 € pro Kind.
+(3) Ab 1. Jänner 2008 erhöht sich der monatliche Gesamtbetrag an Familienbeihilfe
+- a) für zwei Kinder um 12,8 €,
+- b) für drei Kinder um 47,8 €,
+- c) für vier Kinder um 97,8 €, und
+- d) für jedes weitere Kind um 50 €.
 (4) Ab 1. Jänner 2003 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 138,3 €.
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152 in der jeweils geltenden Fassung, und die diesbezügliche Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150 in der jeweils geltenden Fassung, anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
@@ -136,9 +140,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 2002 beträgt der Mehrkindzuschlag 36,4 € monatlich für das dritte und jedes weitere Kind.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12114292","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 9a","id":"NOR40092590","since":"2008-01-01","amended_by":"BGBl. I Nr. 90/2007"} -->
 
-§ 9a. (1) Der Anspruch auf Mehrkindzuschlag ist abhängig vom Anspruch auf Familienbeihilfe und vom Einkommen des Kalenderjahres, das vor dem Kalenderjahr liegt, für das der Antrag auf Gewährung des Mehrkindzuschlages gestellt wird. Der Mehrkindzuschlag steht nur zu, wenn das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) des anspruchsberechtigten Elternteils und seines im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten insgesamt das Zwölffache der Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 ASVG) für einen Kalendermonat nicht übersteigt. Das Einkommen des Ehegatten oder Lebensgefährten ist nur dann zu berücksichtigen, wenn dieser im Kalenderjahr, das vor dem Kalenderjahr liegt, für das der Mehrkindzuschlag beantragt wird, mehr als sechs Monate im gemeinsamen Haushalt gelebt hat.
+§ 9a. (1) Der Anspruch auf Mehrkindzuschlag ist abhängig vom Anspruch auf Familienbeihilfe und vom Einkommen des Kalenderjahres, das vor dem Kalenderjahr liegt, für das der Antrag auf Gewährung des Mehrkindzuschlages gestellt wird. Der Mehrkindzuschlag steht nur zu, wenn das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) des anspruchsberechtigten Elternteils und seines im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten 55 000 € nicht übersteigt. Das Einkommen des Ehegatten oder Lebensgefährten ist nur dann zu berücksichtigen, wenn dieser im Kalenderjahr, das vor dem Kalenderjahr liegt, für das der Mehrkindzuschlag beantragt wird, mehr als sechs Monate im gemeinsamen Haushalt gelebt hat.
 (2) Ein Verlustausgleich zwischen den Einkünften der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig.
 
 ## § 9b
@@ -680,7 +684,7 @@ gewährleisten, auf Ansuchen fördern.
 § 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen insbesondere an das österreichische Institut für Familienforschung oder dessen Rechtsnachfolger sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39j
-<!-- {"label":"§ 39j","id":"NOR40059690","since":"2005-01-01","amended_by":"BGBl. I Nr. 157/2004"} -->
+<!-- {"label":"§ 39j","id":"NOR40093948","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 § 39j. (1) Der Aufwand für das Kinderbetreuungsgeld sowie die Kosten für den diesbezüglichen Verwaltungsaufwand nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 (2) Der Aufwand für Zeiten der Kindererziehung in der Pensionsversicherung nach Maßgabe der §§ 52 Abs. 4 Z 3 ASVG, 27e Z 2 GSVG und 24e Z 2 BSVG in Verbindung mit den §§ 617 Abs. 5 ASVG, 306 Abs. 4 GSVG und 295 Abs. 5 BSVG sowie der Aufwand für diesbezügliche Informationsmaßnahmen ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
@@ -700,7 +704,7 @@ gewährleisten, auf Ansuchen fördern.
 (2) Der Aufwand für Informationsmaßnahmen betreffend das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, sowie Informationsmaßnahmen zur Sicherung der Inanspruchnahme von Mutter-Kind-Pass-Untersuchungen ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39l
-<!-- {"label":"§ 39l","id":"NOR40032736","since":"2002-07-01","amended_by":"BGBl. I Nr. 106/2002"} -->
+<!-- {"label":"§ 39l","id":"NOR40093951","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 § 391. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der Krankenversicherung die Abfertigungsbeiträge für Arbeitnehmer oder ehemalige Arbeitnehmer, soweit diese bei Beginn des Kinderbetreuungsgeldbezuges abgesehen vom Geschlecht die Anspruchsvoraussetzungen für Wochengeld gemäß § 162 ASVG (fiktiv) erfüllt haben, für Zeiten des Kinderbetreuungsgeldbezuges im Sinne des § 7 Abs. 4 des Betrieblichen Mitarbeitervorsorgegesetzes, BGBl. I Nr. 100/2002, oder gleichartiger österreichischer Rechtsvorschriften, zu ersetzen. Gleiches gilt für Arbeitnehmer für die Dauer einer Bildungskarenz, einer Freistellung gegen Entfall des Entgelts oder einer Herabsetzung der Normalarbeitszeit nach den §§ 11, 14a oder 14b des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, oder gleichartigen österreichischen Rechtsvorschriften.
 
