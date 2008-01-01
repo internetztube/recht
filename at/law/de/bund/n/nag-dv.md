@@ -21,7 +21,7 @@ language_status: "official"
 §1. Aufenthaltstitel (§8 Abs.1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr.1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr.L157 vom 15.06.2002S. 1, erteilt und sind nach dem Muster der Anlage A (Anm.: Anlage nicht darstellbar) auszustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073041","since":"2006-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40093163","since":"2008-01-01","amended_by":"BGBl. II Nr. 385/2007"} -->
 
 Aufenthaltszwecke
 § 2. (1) Eine Niederlassungsbewilligung kann nur für folgende Aufenthaltszwecke erteilt werden:
@@ -43,7 +43,13 @@ Aufenthaltszwecke
 - 10. „Familiengemeinschaft“ (§ 69 NAG);
 - 11. „Humanitäre Gründe“ (§ 72 NAG).
 (3) Der Bezeichnung der Aufenthaltstitel „Niederlassungsbewilligung“ und „Aufenthaltsbewilligung“ sind der jeweilige Aufenthaltszweck (Abs. 1 oder 2) und eine diesem entsprechende Information über den Zugang zum Arbeitsmarkt beizufügen.
-(4) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“ ist an Stelle der Information über den Zugang zum Arbeitsmarkt ein Hinweis auf den Aufenthaltszweck der Aufenthaltsbewilligung des Drittstaatsangehörigen, von der die Aufenthaltsbewilligung „Familiengemeinschaft“ abgeleitet wird (§ 69 NAG), beizufügen.
+(4) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“ ist – unbeschadet des Abs. 5 – an Stelle der Information über den Zugang zum Arbeitsmarkt ein Hinweis auf den Aufenthaltszweck der Aufenthaltsbewilligung des Drittstaatsangehörigen, von der die Aufenthaltsbewilligung „Familiengemeinschaft“ abgeleitet wird (§ 69 NAG), beizufügen.
+(5) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“, die vom Inhaber
+- 1. einer Aufenthaltsbewilligung „Forscher“ oder
+- 2. einer Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“
+  - a) hinsichtlich seiner Tätigkeit als besondere Führungskraft oder
+  - b) hinsichtlich seiner wissenschaftlichen Tätigkeit in der Forschung und Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst in öffentlichen und privaten Einrichtungen und Unternehmen
+abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenführenden auch eine Information über den Zugang zum Arbeitsmarkt beizufügen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40073042","since":"2006-01-01"} -->
