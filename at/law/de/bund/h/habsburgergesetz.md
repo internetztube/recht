@@ -72,9 +72,3 @@ Als hofärarisches Vermögen gilt das bisher von den Hofstäben und deren Ämter
 
 **§ 8.**
 Mit dem Vollzuge dieses Gesetzes sind der Staatskanzler, der Staatssekretär für Finanzen und der Staatssekretär für soziale Verwaltung betraut.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR12000698","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->
-
-§ 9.
-Dieses Gesetz tritt am Tage seiner Kundmachung in Kraft.
