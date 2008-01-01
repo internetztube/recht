@@ -49,23 +49,12 @@ Regelungen, die eine auf Gewinn gerichtete Tätigkeit in Verbindung mit Sammlung
 Die Zuständigkeit der Länder zur Regelung der beruflichen Vertretungen auf dem Gebiet des Berg- und Schiführerwesens sowie des in den selbständigen Wirkungsbereich der Länder fallenden Sportunterrichtswesens berührt weder § 1 des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung des Bundesgesetzes BGBl. Nr. 183/1954 noch § 5 des Arbeiterkammergesetzes, BGBl. Nr. 105/1954, in der Fassung des Bundesgesetzes BGBl. Nr. 202/1982.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12012656","since":"1989-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR40093512","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Artikel VII
-(1) Die Länder sind auch befugt, die für die Regelung der Förderung des Wohnbaues und der Wohnhaussanierung notwendigen Bestimmungen auf dem Gebiet des Zivilrechts - mit Ausnahme von solchen über die Auflösung von Bestandverhältnissen - zu treffen.
-(2) Die folgenden Bestimmungen gelten in jedem Land als Landesgesetze:
-- 1. Das Wohnbauförderungsgesetz 1984, BGBl. Nr. 482, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 373/1988, mit Ausnahme der §§ 12 bis 15, § 21 Abs. 3, § 28, § 48, § 49 Abs. 4 letzter Satz, § 50, § 52 Abs. 1, § 53, §§ 56 bis 59, § 60 Abs. 1, soweit er sich auf weiterhin Bundesrecht bleibende Bestimmungen bezieht, und Abs. 2 bis 7, § 60 Abs. 8, soweit er sich auf weiterhin Bundesrecht bleibende Bestimmungen des WFG 1984 bezieht, und § 61;
-- 2. das Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967, zuletzt geändert durch das Bundesverfassungsgesetz BGBl. Nr. 640/1987, soweit es auf Grund § 60 Abs. 8 Wohnbauförderungsgesetz 1984 noch in Geltung steht, mit Ausnahme des § 20, § 22 Abs. 2 zweiter und dritter Satz, § 26 Abs. 1, § 31, § 32 Abs. 6 und 8 und § 35;
-- 3. das Wohnhaussanierungsgesetz, BGBl. Nr. 483/1984, zuletzt geändert durch das Bundesverfassungsgesetz BGBl. Nr. 640/1987, mit Ausnahme der §§ 20, 40, 41 Abs. 1 und § 42;
-- 4. das Wohnungsverbesserungsgesetz, BGBl. Nr. 426/1969, zuletzt geändert durch das Bundesverfassungsgesetz BGBl. Nr. 640/1987, soweit es auf Grund des § 48 Abs. 2 des Wohnhaussanierungsgesetzes noch in Geltung steht, mit Ausnahme des § 6 Abs. 6, § 6 b Abs. 4, § 8 Abs. 1 und der §§ 14 und 15;
-- 5. das Startwohnungsgesetz, BGBl. Nr. 264/1982, zuletzt geändert durch das Bundesverfassungsgesetz BGBl. Nr. 640/1987, mit Ausnahme des § 5 Abs. 1 letzter Satz und Abs. 4, des § 8 Abs. 6, § 11 und des § 13.
-(3) Soweit Bestimmungen, die gemäß Abs. 2 als landesgesetzliche Regelungen gelten, eine Zuständigkeit des Bundesministers für Bauten und Technik (Bundesminister für wirtschaftliche Angelegenheiten), des Bundes-Wohn- und Siedlungsfonds oder des Landeshauptmannes vorsehen, tritt an deren Stelle die Landesregierung. Verordnungen, die auf Grundlage dieser Bestimmungen erlassen wurden, gelten als Verordnungen der Landesregierung.
-
-## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12012657","since":"1989-01-01"} -->
-
-Artikel VIII
-Landesrechtliche Vorschriften über die Luftreinhaltung, soweit sie sich nicht auf Heizungsanlagen beziehen, sowie landesrechtliche Vorschriften über die Abfallwirtschaft, soweit sie sich auf gefährliche Abfälle beziehen, werden bundesrechtliche Vorschriften für das Land, in dem sie erlassen worden sind.
+**Artikel VII**
+(1) Die Länder sind auch befugt, die für die Regelung der Förderung des Wohnbaues und der Wohnhaussanierung notwendigen Bestimmungen auf dem Gebiet des Zivilrechts – mit Ausnahme von solchen über die Auflösung von Bestandverhältnissen – zu treffen.
+(Anm.: Abs. 2 durch Art. 2 § 1 Abs. 2 Z 21, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(3) Soweit Bestimmungen, die gemäß Abs. 2 als landesgesetzliche Regelungen gelten, eine Zuständigkeit des Bundesministers für Bauten und Technik (Bundesminister für wirtschaftliche Angelegenheiten), des Bundes-Wohn- und Siedlungsfonds oder des Landeshauptmannes vorsehen, tritt an deren Stelle die Landesregierung. (Anm.: Zweiter Satz durch Art. 2 § 1 Abs. 2 Z 1, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12012658","since":"1989-01-01"} -->

@@ -37,16 +37,10 @@ Das Erfordernis des Adels als Bedingung für den Genuß von Stiftungen entfällt
 Die Entscheidung darüber, welche Titel und Würden nach § 1 als aufgehoben anzusehen sind, steht dem Staatssekretär für Inneres und Unterricht zu.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12000685","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->
+<!-- {"label":"§ 5","id":"NOR40093252","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 5.
-Die in Österreich bestehenden weltlichen Ritter- und Damenorden werden aufgehoben. Die bisher verliehenen Orden und Ehrenzeichen dürfen weitergetragen werden.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12000686","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->
-
-§ 6.
-Alle mit diesem Gesetz in Widerspruch stehenden Vorschriften treten außer Geltung.
+**§ 5.**
+Die in Österreich bestehenden weltlichen Ritter- und Damenorden werden aufgehoben. (Anm.: Der zweite Satz wurde durch Art. 2 § 1 Abs. 3 Z 1, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12000687","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->

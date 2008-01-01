@@ -79,11 +79,11 @@ language_status: "official"
 Jedermann, der rechtswidrig festgenommen oder angehalten wurde, hat Anspruch auf volle Genugtuung einschließlich des Ersatzes nicht vermögensrechtlichen Schadens.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12012293","since":"1991-01-01"} -->
+<!-- {"label":"Art. 8","id":"NOR40093298","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Artikel 8
-(1) Dieses Bundesverfassungsgesetz tritt mit 1. Jänner 1991 in Kraft.
-(2) Art. 8 des Staatsgrundgesetzes vom 21. Dezember 1867, RGBl. Nr. 142, über die allgemeinen Rechte der Staatsbürger für die im Reichsrate vertretenen Königreiche und Länder sowie das Gesetz vom 27. Oktober 1862, RGBl. Nr. 87, zum Schutze der persönlichen Freiheit sind, einschließlich ihrer Erwähnung in Art. 149 Abs. 1 B-VG, aufgehoben.
+**Artikel 8**
+(Anm.: Abs. 1 durch Art. 2 § 1 Abs. 2 Z 20, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 2 durch Art. 2 § 1 Abs. 1 Z 14, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) Die Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, bleibt unberührt.
-(4) Im Zeitpunkt des Inkrafttretens dieses Bundesverfassungsgesetzes anhängige Verfahren, die in diesem Bundesverfassungsgesetz geregelte Angelegenheiten betreffen, sind nach der bisherigen Rechtslage zu Ende zu führen; dies gilt auch für Verfahren vor dem Verwaltungsgerichtshof und vor dem Verfassungsgerichtshof.
+(Anm.: Abs. 4 durch Art. 2 § 1 Abs. 3 Z 16, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (5) Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.

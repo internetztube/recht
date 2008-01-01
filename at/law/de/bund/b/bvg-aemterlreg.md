@@ -13,9 +13,9 @@ language_status: "official"
 # Ämter-der-Landesregierungen-Bundesverfassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12001918","since":"1925-08-15"} -->
+<!-- {"label":"§ 1","id":"NOR40093612","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 1. (1) Der Landeshauptmann ist der Vorstand des Amtes der Landesregierung. Die Bestimmung des letzten Satzes des § 9, Absatz 3, des Übergangsgesetzes bleibt unberührt.
+§ 1. (1) Der Landeshauptmann ist der Vorstand des Amtes der Landesregierung. (Anm.: Zweiter Satz durch Art. 2 § 1 Abs. 3 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Der Landeshauptmann wird auch in allen ihm in dieser Eigenschaft zukommenden Obliegenheiten durch das gemäß Artikel 105, Absatz 1, des Bundes-Verfassungsgesetzes berufene Mitglied der Landesregierung (Landeshauptmann-Stellvertreter) vertreten.
 (3) Unter der unmittelbaren Aufsicht des Landeshauptmannes (Landeshauptmann-Stellvertreters) obliegt die Leitung des inneren Dienstes des Amtes der Landesregierung dem Landesamtsdirektor, in dessen Verhinderung dem in der gleichen Weise wie der Landesamtsdirektor zu bestellenden, den gesetzlichen Voraussetzungen für die Bestellung zum Landesamtsdirektor entsprechenden Beamten des Amtes der Landesregierung.
 
@@ -39,11 +39,6 @@ language_status: "official"
 <!-- {"label":"§ 4","id":"NOR12001921","since":"1925-08-15"} -->
 
 § 4. Soweit das Amt der Landesregierung Angelegenheiten der mittelbaren Bundesverwaltung zu führen hat, gelten für dieses die jeweiligen Vorschriften über die Einrichtung des Buchhaltungsdienstes sowie über die Gebarung und Verrechnung bei den Behörden des Bundes.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12001922","since":"1925-10-01"} -->
-
-§ 5. Die Einrichtung der Ämter der Landesregierungen gemäß den Bestimmungen dieses Bundesverfassungsgesetzes ist mit dem Zeitpunkte des Inkrafttretens der Artikel 10 bis 12 und 15 des Bundes-Verfassungsgesetzes (1. Oktober 1925) durchzuführen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12001923","since":"1925-08-15"} -->
