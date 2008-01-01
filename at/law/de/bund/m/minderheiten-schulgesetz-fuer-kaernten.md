@@ -40,15 +40,10 @@ language_status: "official"
 § 4. (1) Hinsichtlich der im § 3 angeführten Angelegenheiten finden die Bestimmungen des Artikels 16 Abs. 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 dem Sinne nach mit der näheren Maßgabe Anwendung, daß das Land Kärnten innerhalb von drei Jahren nach dem Inkrafttreten dieses Bundesgesetzes die notwendige ausführungsgesetzliche Regelung zu treffen hat. Wird diese Frist vom Lande Kärnten nicht eingehalten, so geht die Zuständigkeit zur ausführungsgesetzlichen Regelung auf den Bund über. Sobald das Land Kärnten das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft.
 (2) Die dem Bund gemäß Artikel 102a Abs. 1 erster Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehende oberste Leitung und Aufsicht über das gesamte Erziehungs- und Unterrichtswesen wird hinsichtlich der im § 3 angeführten Angelegenheiten durch sinngemäße Anwendung der Bestimmungen des Artikels 15 Abs. 8 und des Artikels 16 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ausgeübt.
 
-## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12118247","since":"1959-04-15"} -->
-
-§ 5. Die Bestimmungen des § 42 des Übergangsgesetzes vom 1. Oktober 1920 in der Fassung des BGBl. Nr. 368 vom Jahre 1925 und in der Fassung des Bundesverfassungsgesetzes vom 7. Dezember 1929, BGBl. Nr. 393, werden hinsichtlich der in den §§ 2 und 3 angeführten Angelegenheiten außer Kraft gesetzt.
-
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12118248","since":"1959-04-15"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40093613","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 6. (1) Die Bestimmungen des Lehrerdienstrechts-Kompetenzgesetzes, BGBl. Nr. 88/1948, und des Schulerhaltungs-Kompetenzgesetzes, BGBl. Nr. 162/1955, sowie die für die Schulen mit deutscher Unterrichtssprache geltenden verfassungsgesetzlichen Kompetenzvorschriften werden durch die Verfassungsbestimmungen des Artikels I dieses Bundesgesetzes nicht berührt.
+§ 6. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 3 Z 1, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Inwieweit der Bund an der Kostentragung des personellen und des sachlichen Mehraufwandes, der sich auf Grund dieses Bundesgesetzes hinsichtlich der für die slowenische Minderheit im besonderen in Betracht kommenden öffentlichen Volks- und Hauptschulen ergibt, mitzuwirken hat, ist durch Bundesgesetz zu regeln. Dieses Bundesgesetz ist bis zum 30. Juni 1960 zu erlassen.
 
 ## Art. 1 § 7
@@ -265,11 +260,11 @@ einzurichten.
 § 33. Im übrigen regelt sich die Ausübung der Schulaufsicht über die im § 31 lit. a und c genannten Schulen und über den in den §§ 31 lit. b und 32 genannten Unterricht nach den für die Schulaufsicht allgemein geltenden Bestimmungen.
 
 ## Art. 7 § 34
-<!-- {"label":"Art. 7 § 34","id":"NOR40019365","since":"2001-07-13","amended_by":"BGBl. I Nr. 76/2001"} -->
+<!-- {"label":"Art. 7 § 34","id":"NOR40093614","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Artikel VII.**
 **Schlußbestimmungen.**
-§ 34. (1) (Verfassungsbestimmung.) Dieses Bundesgesetz tritt mit der im Abs. 2 vorgesehenen Ausnahme an dem der Kundmachung folgenden Tag in Kraft.
+§ 34. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 3, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Die Bestimmungen des Artikels III treten in dem Zeitpunkt in Kraft, in dem die gemäß § 3 zu erlassende gesetzliche Regelung im Sinne des § 4 Abs. 1 in Kraft tritt.
 (2a) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 137/1998 treten wie folgt in Kraft:
 - 1. § 19, § 23, § 29 und § 36 Abs. 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
@@ -277,11 +272,6 @@ einzurichten.
 - 3. der Entfall des § 11 Abs. 1 Z 1 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsbestimmungen sind mit 1. September 1999 in Kraft zu setzen.
 (2b) § 16 Abs. 1 und 2a, § 16a Z 1 bis 3 und § 36 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2001 treten mit 1. September 2001 in Kraft.
 (3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie können jedoch frühestens mit dem Tage des Inkrafttretens jener Bestimmungen dieses Bundesgesetzes, auf Grund deren sie erlassen werden, in Kraft gesetzt werden.
-
-## Art. 7 § 35
-<!-- {"label":"Art. 7 § 35","id":"NOR12118278","since":"1959-04-15"} -->
-
-§ 35. Die Verordnung der Provisorischen Kärntner Landesregierung vom 3. Oktober 1945 in der Fassung des Beschlusses vom 31. Oktober 1945 zur Neugestaltung der zweisprachigen Volksschulen im südlichen Gebiete Kärntens, Verordnungsblatt für das Schulwesen in Kärnten Nr. 1/1946, und unter Berücksichtigung der Erlässe des Landesschulrates für Kärnten vom 22. September 1958, Z. 4337, vom 27. Oktober 1958, Z. 4964, und vom 11. November 1958, Z. 5468, tritt an dem der Kundmachung dieses Bundesgesetzes folgenden Tag insoweit außer Kraft, als sie zu den an diesem Tage wirksam werdenden Bestimmungen dieses Bundesgesetzes in Widerspruch steht; mit dem Wirksamwerden des Artikels III dieses Bundesgesetzes tritt sie zur Gänze außer Kraft.
 
 ## Art. 7 § 36
 <!-- {"label":"Art. 7 § 36","id":"NOR40019366","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2001"} -->
