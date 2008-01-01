@@ -39,10 +39,19 @@ erforderlich ist.
 (4) Der geprüfte und mit einem Bestätigungsvermerk versehene Jahresabschluß sowie der Prüfungsbericht sind bis zum 30. Juni des Folgejahres dem Bundesminister für Finanzen und den Ländern zur Kenntnis zu bringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12152929","since":"1992-01-11","amended_by":"BGBl. Nr. 14/1992"} -->
+<!-- {"label":"§ 3","id":"NOR40094203","since":"2008-01-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
-Verfügung über Jahresüberschüsse
-§ 3. Ein sich aus dem jeweiligen Jahresabschluß gemäß § 2 ergebender Jahresüberschuß ist nach Ausgleich mit einem allfälligen Verlustvortrag bis längstens 31. Juli eines jeden Jahres zu einem Drittel an den Bund und zu zwei Dritteln an die Länder zu überweisen. Der auf die Länder entfallende Betrag ist nach dem im Jahr der Überweisung geltenden Schlüssel gemäß § 2 Abs. 2 des Wohnbauförderungs-Zweckzuschußgesetzes 1989, BGBl. Nr. 691/1988, auf die Länder aufzuteilen. Ab dem Geschäftsjahr 1992 gebühren die Jahresüberschüsse zur Gänze den Ländern.
+**Verfügung über Jahresüberschüsse**
+§ 3. Ein sich aus dem jeweiligen Jahresabschluss gemäß § 2 ergebender Jahresüberschuss ist nach Ausgleich mit einem allfälligen Verlustvortrag bis längstens 31. Juli eines jeden Jahres in folgendem Verhältnis an die Länder zu überweisen:
+| Burgenland | 2,88% |
+| Kärnten | 6,43% |
+| Niederösterreich | 16,84% |
+| Oberösterreich | 16,04% |
+| Salzburg | 6,32% |
+| Steiermark | 13,38% |
+| Tirol | 7,80% |
+| Vorarlberg | 4,24% |
+| Wien | 26,07% |
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12151568","since":"1989-01-01"} -->
