@@ -2116,6 +2116,13 @@ oder
 (2) Art. 5 der Verordnung (EG) Nr. 1781/2006 über die Übermittlung von Angaben zum Auftraggeber bei Geldtransfers findet keine Anwendung auf die in Art. 18 der Verordnung (EG) Nr. 1781/2006 genannten Geldtransfers innerhalb Österreichs von Zahlungsverkehrsdienstleistern mit Sitz in Österreich über den Betrag von maximal 150 Euro an Einrichtungen und Vereine, die Tätigkeiten ohne Erwerbszweck für mildtätige, religiöse, kulturelle, erzieherische, soziale oder wissenschaftliche Zwecke oder zur Förderung gemeinsamer Zwecke ausüben. Als Begünstigte dieser Geldtransfers kommen nur Vereine oder sonstige Einrichtungen in Frage, die auf Grund gesetzlicher Bestimmungen oder freiwillig einen Jahresabschluss veröffentlichen, deren letzter Jahresabschluss mit einem uneingeschränkten Bestätigungsvermerk durch einen Abschlussprüfer versehen ist, und die im Besitz einer Bescheinigung der Kammer der Wirtschaftstreuhänder über das Vorliegen dieser Voraussetzungen sind.
 (3) Die FMA hat quartalsweise eine Liste der Begünstigten zu veröffentlichen, an die Geldtransfers gemäß Abs. 2 vom Anwendungsbereich des Art. 5 der Verordnung (EG) Nr. 1781/2006 über die Übermittlung von Angaben zum Auftraggeber bei Geldtransfers ausgenommen sind. Die Liste ist auf Basis einer entsprechenden quartalsweisen Mitteilung der Kammer der Wirtschaftstreuhänder an die FMA zu erstellen und zu aktualisieren, bei welchen Vereinen oder sonstigen Einrichtungen die Voraussetzungen gemäß Abs. 2 zweiter Satz vorliegen. Diese Mitteilung der Kammer der Wirtschaftstreuhänder hat neben den Vereinen und sonstigen Einrichtungen die Namen der natürlichen Personen, die die Einrichtungen und Vereine letztlich kontrollieren, sowie Erläuterungen zur Aktualisierung zu enthalten. Die FMA hat auch die Europäische Kommission gemäß Art. 18 Abs. 2 der Verordnung (EG) Nr. 1781/2006 zu informieren.
 
+## § 40d
+<!-- {"label":"§ 40d","id":"NOR40094668","since":"2008-01-01"} -->
+
+**Unzulässige Geschäftsbeziehungen**
+§ 40d. (1) Die Kreditinstitute haben die Aufnahme oder Fortführung einer Korrespondenzbankbeziehung mit einer Bank-Mantelgesellschaft (shell bank) gemäß § 2 Z 74 zu unterlassen und haben angemessene Maßnahmen zu ergreifen, um dafür zu sorgen, dass sie nicht eine Korrespondenzbankbeziehung mit einem Kreditinstitut eingehen oder fortführen, von dem bekannt ist, dass es zulässt, dass seine Konten von einer Bank-Mantelgesellschaft genutzt werden.
+(2) Jedenfalls ist den Kredit- und Finanzinstituten das Führen anonymer Konten und die Entgegennahme anonymer Spareinlagen untersagt; § 40 Abs. 5 bis 7 sind anzuwenden.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40094669","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
 
