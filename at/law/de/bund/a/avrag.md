@@ -165,7 +165,7 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 Für Arbeitnehmer, die mit Bauarbeiten, die der Errichtung, der Instandsetzung, der Instandhaltung, dem Umbau oder dem Abriß von Bauwerken dienen, insbesondere mit Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltung (Maler- und Reinigungsarbeiten), Sanierung, Reparaturen und Installationen an Anlagen in Kraftwerken beschäftigt sind, gelten die Abs. 1 und 3 jedenfalls ab dem ersten Tag der Beschäftigung in Österreich.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR40068121","since":"2006-01-01","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"§ 7b","id":"NOR40091872","since":"2008-01-01","amended_by":"BGBl. I Nr. 78/2007"} -->
 
 **Ansprüche gegen ausländische Arbeitgeber mit Sitz in einem**
 **EWR-Mitgliedstaat**
@@ -188,19 +188,21 @@ zu übermitteln. Der in Abs. 1 Z 4 bezeichnete Beauftragte oder der Arbeitnehmer
 - 1. Name und Anschrift des Arbeitgebers,
 - 2. Name des im Abs. 1 Z 4 bezeichneten Beauftragten,
 - 3. Name und Anschrift des inländischen Auftraggebers (Generalunternehmers),
-- 4. die Namen, Geburtsdaten und Sozialversicherungsnummern der nach Österreich entsandten Arbeitnehmer,
+- 4. die Namen, Geburtsdaten und Sozialversicherungsnummern sowie die Staatsangehörigkeit der nach Österreich entsandten Arbeitnehmer,
 - 5. Beginn und voraussichtliche Dauer der Beschäftigung in Österreich,
 - 6. die Höhe des dem einzelnen Arbeitnehmer gebührenden Entgelts,
 - 7. Ort der Beschäftigung in Österreich (auch andere Einsatzorte in Österreich),
-- 8. sofern es sich um Bauarbeiten im Sinne des Abs. 2 letzter Satz handelt, die Art der Tätigkeit und Verwendung des Arbeitnehmers.
-(5) Arbeitgeber im Sinne des Abs. 1 oder in Abs. 1 Z 4 bezeichnete Beauftragte oder der Arbeitnehmer (Abs. 3) haben, sofern für den entsandten Arbeitnehmer in Österreich keine Sozialversicherungspflicht besteht, Unterlagen über die Anmeldung des Arbeitnehmers zur Sozialversicherung (Sozialversicherungsdokument E 101 nach der Verordnung (EWG) Nr. 1408/71) sowie eine Abschrift der Meldung gemäß den Abs. 3 und 4 am Arbeits(Einsatz)ort im Inland bereitzuhalten.
+- 8. sofern es sich um Bauarbeiten im Sinne des Abs. 2 letzter Satz handelt, die Art der Tätigkeit und Verwendung des Arbeitnehmers,
+- 9. sofern für die Beschäftigung der entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine behördliche Genehmigung erforderlich ist, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung,
+- 10. sofern die entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
+(5) Arbeitgeber im Sinne des Abs. 1 oder in Abs. 1 Z 4 bezeichnete Beauftragte oder der Arbeitnehmer (Abs. 3) haben, sofern für den entsandten Arbeitnehmer in Österreich keine Sozialversicherungspflicht besteht, Unterlagen über die Anmeldung des Arbeitnehmers zur Sozialversicherung (Sozialversicherungsdokument E 101 nach der Verordnung (EWG) Nr. 1408/71) sowie eine Abschrift der Meldung gemäß den Abs. 3 und 4 am Arbeits(Einsatz)ort im Inland bereitzuhalten. Sofern für die Beschäftigung der entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine behördliche Genehmigung erforderlich ist, ist auch die Genehmigung bereitzuhalten.
 (6) Die Organe der Abgabenbehörden sind berechtigt, die Arbeitsstelle zu betreten, das Bereithalten der Unterlagen nach Abs. 5 zu überwachen sowie Abschriften von diesen Unterlagen anzufertigen. Bei innerhalb eines Arbeitstages wechselnden Arbeits (Einsatz)orten sind die erforderlichen Unterlagen am ersten Arbeits (Einsatz)ort bereitzuhalten. Erfolgt eine Kontrolle an einem der anderen Arbeits(Einsatz)orte, sind die Unterlagen binnen 24 Stunden dem Kontrollorgan nachweislich zu übermitteln.
 (7) Die Behörden haben nach Maßgabe der datenschutzrechtlichen Vorschriften auch mit Behörden anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes, die für die Kontrolle der Einhaltung arbeits- und sozialrechtlicher Vorschriften oder für die Bekämpfung illegaler Erwerbstätigkeit zuständig sind oder Auskünfte geben können, ob ein Arbeitgeber die Arbeitsbedingungen nach Abs. 1 einhält, zusammenzuarbeiten sowie Auskünfte bei begründeten Anfragen von Behörden anderer Mitgliedstaaten zu geben. Die Gewährung von Amtshilfe an diese Behörden ist von Stempel- und sonstigen Gebühren befreit.
 (8) Die Kollektivvertragsparteien haben die von ihnen abgeschlossenen Kollektivverträge in geeigneter Form zugänglich zu machen. Sofern es sich um Bautätigkeiten handelt, wird die Informations- und Auskunftstätigkeit nach Maßgabe des BUAG von der Bauarbeiter-Urlaubs- und Abfertigungskasse wahrgenommen.
 (9) Wer als Arbeitgeber oder als in Abs. 1 Z 4 bezeichneter Beauftragter oder Arbeitnehmer (Abs. 3)
 - 1. die Meldung nach Abs. 3 nicht rechtzeitig erstattet oder
 - 2. die erforderlichen Unterlagen entgegen Abs. 5 nicht bereithält,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von bis zu 726 Euro, im Wiederholungsfall von 360 Euro bis zu 1 450 Euro zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1 200 Euro, im Wiederholungsfall von 800 Euro bis 2 400 Euro zu bestrafen.
 
 ## § 7c
 <!-- {"label":"§ 7c","id":"NOR12117632","since":"1999-10-01"} -->
@@ -235,7 +237,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 (2) Die Zustimmung des Arbeitnehmers kann, sofern keine schriftliche Vereinbarung mit dem Arbeitgeber über deren Dauer vorliegt, jederzeit ohne Einhaltung einer Frist schriftlich gekündigt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40031560","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40094347","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **Bildungskarenz**
 § 11. (1) Sofern das Arbeitsverhältnis ununterbrochen drei Jahre gedauert hat, kann zwischen Arbeitnehmer und Arbeitgeber eine Bildungskarenz gegen Entfall des Arbeitsentgeltes unter Rücksichtnahme auf die Interessen des Arbeitnehmers und auf die Erfordernisse des Betriebes für die Dauer von mindestens drei Monaten bis zu einem Jahr vereinbart werden. In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen beizuziehen. Eine neuerliche Bildungskarenz kann erst drei Jahre nach Rückkehr aus einer Bildungskarenz vereinbart werden.
