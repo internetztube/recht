@@ -26,7 +26,7 @@ language_status: "official"
 5. Abschnitt dieser Verordnung keine Abweichungen vorsieht.
 (5) Die Bestimmungen der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
 (6) Der 7. Abschnitt dieser Verordnung ist nicht anzuwenden auf Arbeitsmittel, die nach den im Anhang A angeführten Vorschriften der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, in Verkehr gebracht wurden oder nach den im Anhang B angeführten Vorschriften der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, aufgestellt wurden oder betrieben werden.
-(7) (Anm.: tritt mit 1.1.2008 in Kraft)
+(7) Die Bestimmungen der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
 (8) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
@@ -552,10 +552,13 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40091418","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
 
-**Inkrafttreten**
-§ 49. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
-(2) Die Bestimmungen der §§ 1 Abs. 5 und Abs. 6, 26 sowie 38 bis 47 treten am 1. Jänner 2005 in Kraft.
-(3) Die Bestimmungen der §§ 1 Abs. 7 und 48 bis 52 sowie die Anhänge 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007 treten am 1. Jänner 2008 in Kraft.
+**Fachkenntnisausbildung**
+§ 49. Die Ausbildung für die unter § 48 angeführten Arbeiten muss je nach Ausbildungsgebiet mindestens die nachfolgend angeführte Gesamtzahl an Unterrichtseinheiten (einschließlich praktischer Übungen) umfassen:
+- 1. Arbeiten als Sicherungsposten: mindestens
+24 Unterrichtseinheiten (Anhang 1),
+- 2. Arbeiten als Sicherungsaufsicht: mindestens
+24 Unterrichtseinheiten (Anhang 2),
+- 3. Arbeiten als Betriebsleiter auf Anschlussbahnen: mindestens 28 Unterrichtseinheiten (Anhang 3).
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40091419","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
