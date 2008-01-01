@@ -441,6 +441,157 @@ ____________________________________________________________
 § 6. (1) Die für die theoretische Fahrprüfung (§ 11 Abs. 2 des Führerscheingesetzes, BGBl. I Nr. 120/1997, in der geltenden Fassung) erforderliche Ausbildung und die praktische Fahrgrundausbildung sind im Rahmen eines Ausbildungsverbunds mit einer Fahrschule durchzuführen, sofern der Ausbildungsbetrieb keine Ermächtigung gemäß § 122a Abs. 4 des Kraftfahrgesetzes 1967 besitzt.
 (2) Die praktische Fahrausbildung (Berufsbildpositionen 22, 23 des allgemeinen Teils, Berufsbildposition 9 des Schwerpunktes Güterbeförderung bzw. Berufsbildposition 8 des Schwerpunktes Personenbeförderung) kann zur Gänze oder teilweise im Rahmen eines Ausbildungsverbunds von einer Fahrschule oder von einem anderen hiefür geeigneten Lehrbetrieb durchgeführt werden. Dies ist im Lehrvertrag zu vereinbaren.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40090469","since":"2008-01-01"} -->
+
+Lehrabschlussprüfung
+Gliederung
+§ 7. (1) Die Lehrabschlussprüfung im Lehrberuf Berufskraftfahrer/Berufskraftfahrerin gliedert sich in eine theoretische und in eine praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Angewandte Mathematik und Fachkunde.
+(3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule für den Lehrberuf Berufskraftfahrer oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit, Beförderungs-Geschäftsfall und Grundqualifikation – Theoretischer Teil I und II gemäß der Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates (Richtlinie über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- und Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates) in der jeweils gültigen Fassung.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40090470","since":"2008-01-01"} -->
+
+Besondere Voraussetzungen für die Zulassung zur Lehrabschlussprüfung
+§ 8. (1) Vom Prüfungskandidat ist als besondere Voraussetzung für die Zulassung zur Lehrabschlussprüfung die erfolgreiche Ablegung der praktischen Fahrprüfung zumindest für die Klasse C (Schwerpunkt Güterbeförderung) oder zumindest für die Klasse D (Schwerpunkt Personenbeförderung) nachzuweisen. Erfüllt ein Prüfungskandidat diese Voraussetzung deswegen nicht, weil er das zur Ablegung der Fahrprüfung erforderliche Mindestalter nicht erreicht hat, so gilt die Verpflichtung des Lehrberechtigten gemäß § 9 Abs. 7 des Berufsausbildungsgesetzes zum Ersatz der Prüfungstaxe auch dann, wenn dadurch das erstmalige Antreten zur Lehrabschlussprüfung erst nach der Zeit der Weiterverwendung erfolgt.
+(2) Die beim verkehrsrechtlichen Teil der Fahrprüfung abgenommenen Fertigkeiten und Kenntnisse sind im Rahmen der Lehrabschlussprüfung nicht mehr zu prüfen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40090471","since":"2008-01-01"} -->
+
+Theoretische Prüfung
+Allgemeine Bestimmungen
+§ 9. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüflingen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
+(4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40090472","since":"2008-01-01"} -->
+
+Angewandte Mathematik
+§ 10. (1) Die Prüfung hat nach Angabe je eine Aufgabe aus vier der nachstehenden Bereiche zu umfassen:
+- 1. Transportspezifische Volumsberechnung und Masseberechnung,
+- 2. Berechnung zur Achslast,
+- 3. Steigungsberechnung und Neigungsberechnung in Prozenten,
+- 4. Berechnung des Kraftstoffverbrauchs,
+- 5. Bremswegberechnung, auch unter besonderen Bedingungen,
+- 6. fachbezogene Devisenrechnung und Valutenrechnung.
+(2) Das Verwenden von Rechenbehelfen und Tabellen ist zulässig.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 90 Minuten zu beenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40090473","since":"2008-01-01"} -->
+
+Fachkunde
+§ 11. (1) Die Prüfung hat die stichwortartige Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Beförderungsverträge,
+- 2. Transportgüter,
+- 3. Personenbeförderung,
+- 4. Verkehrsgeographie,
+- 5. Kraftfahrzeugkunde,
+- 6. Motorenkunde,
+- 7. Wartungskunde,
+- 8. facheinschlägige Werkzeuge, Arbeitsbehelfe, Prüfeinrichtungen und Messgeräte,
+- 9. Ladehilfen und Lademittel.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 90 Minuten zu beenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40090474","since":"2008-01-01"} -->
+
+Praktische Prüfung
+Prüfarbeit
+§ 12. (1) Die Prüfarbeit umfasst das Prüfen und Feststellen der Fahrbereitschaft, der Betriebssicherheit und der Verkehrssicherheit eines Kraftfahrzeuges sowie Beheben einer einfachen Störung und Vornahme einer einfachen Wartungsarbeit oder Instandsetzungsarbeit an einem Kraftfahrzeug.
+(2) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und die Schwerpunktausbildung jedem Prüfling eine Prüfarbeit zu stellen, die in der Regel in 70 Minuten ausgeführt werden kann. Dabei haben beim Schwerpunkt Güterbeförderung 30 Minuten auf die Bereiche Sicherung der Ladung und Sicherheitsvorschriften, Vorbeugung von Kriminalität und Schleusung illegaler Einwanderer, Gesundheitsschutz und Notfälle gemäß der Richtlinie 2003/59/EG, Anhang 1, Abschnitt 2,1 Z 2.2. lit. b sublit. ii zu entfallen. Beim Schwerpunkt Personenbeförderung haben 30 Minuten auf die Bereiche Sicherheit und Komfort der Fahrgäste, Sicherung der Ladung und Sicherheitsvorschriften, Vorbeugung von Kriminalität und Schleusung illegaler Einwanderer, Gesundheitsschutz und Notfälle gemäß der Richtlinie 2003/59/EG; Anhang 1, Abschnitt 2, Z 2.2. lit. B sublit. ii zu entfallen.
+(3) Die Prüfung ist nach 100 Minuten zu beenden.
+(4) Für die Bewertung der Prüfarbeit sind folgende Kriterien maßgebend:
+- 1. Übereinstimmung mit den kraftfahrrechtlichen, verkehrsrechtlichen und kraftfahrtechnischen Vorschriften,
+- 2. nachhaltige Funktionsfähigkeit,
+- 3. fachgerechtes Verwenden der richtigen Werkzeuge, Hilfsmittel und Materialien,
+- 4. fachgerechtes Verwenden der richtigen Messgeräte, Prüfgeräte und Kontrollgeräte zur Eingrenzung und Behebung der Störungen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40090475","since":"2008-01-01"} -->
+
+Beförderungs-Geschäftsfall
+§ 13. (1) Die Prüfung hat schriftlich zu erfolgen.
+(2) Die Prüfung hat nach Angabe der Prüfungskommission einen Beförderungs-Geschäftsfall unter Verwendung von Formularen, Tabellen, Straßenkarten und Rechenbehelfen zu umfassen, wobei sämtliche nachstehenden Fertigkeiten nachzuweisen sind:
+- 1. praxisgerechte Ausfertigung von zB EU-Dokumenten, Frachtpapieren, Zollpapieren und Speditionspapieren,
+- 2. den auf die Abwicklung des Transportgeschäfts Bezug habenden Schriftverkehr und Zahlungsverkehr,
+- 3. Streckenplanung und Terminplanung.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und die Schwerpunktausbildung jedem Prüfling eine Aufgabe zu stellen, die in der Regel in 60 Minuten ausgearbeitet werden kann. Die schriftliche Arbeit kann auch in rechnergestützter Form durchgeführt werden, wobei jedoch alle wesentlichen Arbeitsschritte für die Prüfungskommission nachvollziehbar sein müssen.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40090476","since":"2008-01-01"} -->
+
+Grundqualifikation - Theoretischer Teil I
+gemäß der Richtlinie 2003/59/EG
+§ 14. (1) Die Prüfung hat gemäß der Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- und Personenkraftverkehr, Anhang 1, Abschnitt 2, Z 2.2. lit. a sublit. i, schriftlich mit Multiple-Choice-Fragen oder Fragen mit direkter Antwort oder mit einer Kombination beider Systeme zu erfolgen.
+(2) Die Prüfung hat unter Berücksichtigung der Schwerpunktausbildung Aufgaben aus den nachstehenden Bereichen zu umfassen:
+- 1. Schwerpunkt Güterbeförderung:
+  - a) Eigenschaften der kinematischen Kette für eine optimierte Nutzung,
+  - b) Technische Merkmale und Funktionsweise der Sicherheitsausstattung für die Fahrzeugbeherrschung, Verschleißminimierung und Verhinderung von Fehlfunktionen,
+  - c) Optimierung des Kraftstoffverbrauchs,
+  - d) Sicherung der Ladung und Sicherheitsvorschriften,
+  - e) Sozialrechtliche Rahmenbedingungen und Vorschriften für den Straßenverkehr,
+  - f) Vorschriften für den Güterverkehr,
+  - g) Risiken des Straßenverkehrs und Verhinderung von Arbeitsunfällen,
+  - h) Vorbeugung von Kriminalität und Schleusung illegaler Einwanderer,
+  - i) Gesundheitsschutz,
+  - j) Körperliche und geistige Verfassung,
+  - k) Notfälle,
+  - l) imagesteigerndes Verhalten,
+  - m) wirtschaftliches Umfeld des Güterkraftverkehrs und der Marktordnung.
+- 2. Schwerpunkt Personenbeförderung:
+  - a) Eigenschaften der kinematischen Kette für eine optimierte Nutzung,
+  - b) Technische Merkmale und Funktionsweise der Sicherheitsausstattung für die Fahrzeugbeherrschung, Verschleißminimierung und Verhinderung von Fehlfunktionen,
+  - c) Optimierung des Kraftstoffverbrauchs,
+  - d) Sicherheit und Komfort der Fahrgäste,
+  - e) Sicherung der Ladung und Sicherheitsvorschriften,
+  - f) Sozialrechtliche Rahmenbedingungen und Vorschriften für den Straßenverkehr,
+  - g) Vorschriften für den Personenverkehr,
+  - h) Risiken des Straßenverkehrs und Verhinderung von Arbeitsunfällen,
+  - i) Vorbeugung von Kriminalität und Schleusung illegaler Einwanderer,
+  - j) Gesundheitsschutz,
+  - k) Körperliche und geistige Verfassung,
+  - l) Notfälle,
+  - m) imagesteigerndes Verhalten,
+  - n) wirtschaftliches Umfeld des Personenkraftverkehrs und der Marktordnung.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis jedem Prüfling Aufgaben zu stellen, die in der Regel in 220 Minuten ausgearbeitet werden können. Die schriftliche Arbeit kann auch in rechnergestützter Form durchgeführt werden, wobei jedoch alle wesentlichen Arbeitsschritte für die Prüfungskommission nachvollziehbar sein müssen.
+(4) Die Prüfung ist nach 240 Minuten zu beenden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40090477","since":"2008-01-01"} -->
+
+Grundqualifikation - Theoretischer Teil II gemäß
+der Richtlinie 2003/59/EG
+§ 15. (1) Die Prüfung hat gemäß der Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- und Personenkraftverkehr, Anhang 1, Abschnitt 2, Z 2.2. lit. a sublit. ii, in Form eines Fachgespräches zu erfolgen.
+(2) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(3) Das Fachgespräch hat sich aus der praktischen Tätigkeit im Rahmen der Prüfarbeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
+(4) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung, den Anforderungen der Berufspraxis und der Schwerpunktausbildung zu entsprechen. Hiebei sind einschlägige Demonstrationsgegenstände, Werkzeuge oder Schautafeln heranzuziehen. Fragen über Fahrdynamik, wesentliche arbeitsrechtliche Vorschriften im Straßentransport, einschlägige Sicherheitsvorschriften und Unfallverhütung sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Erörterung von Praxissituationen oder Problemen zu führen.
+(5) Das Fachgespräch soll für jeden Prüfling 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungsergebnisses nicht möglich ist.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40090478","since":"2008-01-01"} -->
+
+Wiederholungsprüfung
+§ 16. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
+(3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40090479","since":"2008-01-01"} -->
+
+Eingeschränkte Zusatzprüfung
+§ 17. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Baumaschinentechnik, Kraftfahrzeugelektriker, Kraftfahrzeugtechnik oder Landmaschinentechniker kann eine Zusatzprüfung im Lehrberuf Berufskraftfahrer/Berufskraftfahrerin abgelegt werden. Diese erstreckt sich auf die Gegenstände Prüfarbeit im Umfang des § 12 Abs. 1 ohne die Bereiche „Beheben einer einfachen Störung und Vornahme einer einfachen Wartungs- oder Instandsetzungsarbeit an einem Kraftfahrzeug“, Beförderungs-Geschäftsfall sowie auf die Gegenstände Grundqualifikation – Theoretischer Teil I und II gemäß der Richtlinie 2003/59/EG. Für diese Zusatzprüfung gelten die §§ 8 und 12 bis 16 sinngemäß.
+(2) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Speditionskaufmann/Speditionskauffrau kann eine Zusatzprüfung im Lehrberuf Berufskraftfahrer/Berufskraftfahrerin abgelegt werden. Diese erstreckt sich auf den Gegenstand Prüfarbeit sowie auf die Gegenstände Grundqualifikation – Theoretischer Teil I und II gemäß der Richtlinie 2003/59/EG. Für diese Zusatzprüfung gelten die §§ 8, 12, 14, 15 und 16 sinngemäß.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40090480","since":"2007-07-01"} -->
 
