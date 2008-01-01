@@ -324,9 +324,9 @@ Ab 1.1.2009 beträgt die Höchstbeitragsgrundlage 4 020,00 € (V, BGBl. II Nr. 
 <!-- {"label":"§ 20","id":"NOR40094914","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Allgemeine Beiträge**
-§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,7% der Beitragsgrundlage (§ 19) zu leisten.
+§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 7,05% der Beitragsgrundlage (§ 19) zu leisten.
 (2) Versicherte gemäß § 1 Abs. 1 Z 7, 12 und 14 lit. b haben zusätzlich 0,8 % der Beitragsgrundlage (Abs. 1) als Beitrag zu leisten.
-(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 13,65 €; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
+(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 13,96 €; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12095483","since":"1992-01-01"} -->
@@ -376,12 +376,12 @@ der Beitragsgrundlage.
 <!-- {"label":"§ 22","id":"NOR40094917","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Aufteilung der Beitragslast**
-§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,95% der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
+§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 3,3% der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
 (2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
-(3) Der Dienstgeber hat überdies zur Bestreitung von Ausgaben der erweiterten Heilbehandlung (§ 70) sowie der medizinischen Maßnahmen der Rehabilitation (§ 65a) einen Zuschlag zu diesen Beiträgen in der Höhe von 0,4 vH der Beitragsgrundlage (§ 19) beziehungsweise der beitragspflichtigen Sonderzahlungen zu entrichten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2007)
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/2005)
-(6) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind auf Cent zu runden. Das gleiche gilt für die Zuschläge des Dienstgebers nach Abs. 3.
+(6) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind auf Cent zu runden.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR12115512","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
@@ -777,6 +777,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 
 **Anspruchsberechtigung während der Versicherung und nach dem Ausscheiden aus der Versicherung**
 § 55. (1) Versicherte und deren Angehörige (§ 56) haben Anspruch auf die Leistungen der Krankenversicherung, wenn der Versicherungsfall während der Versicherung eingetreten ist oder die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung beziehungsweise über das Ende der Angehörigeneigenschaft hinaus weiterzugewähren, solange es sich um ein und denselben Versicherungsfall handelt.
+(1a) Über die Bestimmungen des Abs. 1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 (2) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die in Abs. 1 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 (3) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 (4) Für die Zeit der Aufrechterhaltung der Krankenversicherung gemäß § 7 Abs. 2 Z 3 besteht kein Anspruch auf Kranken- oder Wochengeld.
@@ -844,7 +845,7 @@ Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r
 <!-- {"label":"§ 58","id":"NOR40094920","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Erkrankung im Ausland**
-§ 58. (1) Hält sich ein Versicherter im dienstlichen Auftrag im Ausland auf, so erhält er für die Dauer des Auslandsaufenthaltes die ihm nach diesem Bundesgesetz zustehenden Sachleistungen vom Dienstgeber. Dies gilt – unbeschadet einer Pflichtversicherung nach § 1 Abs. 1 Z 20 – auch für Angehörige (§ 56), wenn und solange sie sich aus einem der in § 56 Abs. 1 Z. 1 und 2 angeführten Gründe im Ausland aufhalten.
+§ 58. (1) Hält sich eine in der Krankenversicherung pflichtversicherte Person im dienstlichen Auftrag im Ausland auf, so erhält sie für die Dauer des Auslandsaufenthaltes die ihr nach diesem Bundesgesetz zustehenden Leistungen vom Dienstgeber. Dies gilt auch für Angehörige, wenn und solange sie sich aus einem der im § 56 Abs. 1 Z 1 und 2 angeführten Gründe im Ausland aufhalten, unbeschadet einer Pflichtversicherung in der Krankenversicherung in Folge eines Kinderbetreuungsgeldbezuges oder hinsichtlich der Sachleistungen unbeschadet einer Anspruchsberechtigung nach § 122 Abs. 3 ASVG in Verbindung mit § 84 Abs. 1. Solange der Dienstgeber das Entgelt im Sinne des § 49 Abs. 1, 3 und 4 ASVG weiter gewährt, beschränkt sich die vorstehende Verpflichtung des Dienstgebers auf die Sachleistungen.
 (2) Der Dienstgeber hat binnen einem Monat den Eintritt des Versicherungsfalles der Versicherungsanstalt mitzuteilen; diese kann die Leistungen auch selbst erbringen.
 (3) Die Versicherungsanstalt erstattet dem Dienstgeber höchstens jene Kosten, die ihr bei Inanspruchnahme im Inland erwachsen wären. Für die Unterbringung in einer Krankenanstalt leistet die Versicherungsanstalt einen Pflegekostenzuschuß gemäß § 68a.
 (4) Zwischen der Versicherungsanstalt und dem Dienstgeber kann, wenn dies der Verwaltungsvereinfachung dient, eine Vereinbarung getroffen werden, wonach der Anspruch des Dienstgebers nach Abs. 3 durch einen von der Versicherungsanstalt zu leistenden Pauschbetrag abgegolten wird. Die Vereinbarung hat auch sonstige die Kostenerstattung betreffende Fragen, wie die Fälligkeit der Pauschbeträge, die Geltungsdauer der Vereinbarung und die Auflösungsgründe zu regeln.
@@ -934,10 +935,20 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung der Versicherungsanstalt bezogene Heilmittel ist, soweit im Folgenden nicht anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung der Versicherungsanstalt zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden.
 (5) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der Anspruchsberechtigten nach Maßgabe der Richtlinien des Hauptverbandes von der Einhebung der Rezeptgebühr abzusehen oder eine bereits entrichtete Rezeptgebühr rückzuerstatten.
+(6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Hauptverbandes gemäß § 31 Abs. 5 Z 16 ASVG vorgesehenen Obergrenze abzusehen.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 4,45 €
-gemäß BGBl. II Nr. 446/2005 für 2006: 4,60 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
+Anm. 1: gemäß BGBl. II Nr. 359/2007 für 2008: 4,80 €
+gemäß BGBl. II Nr. 289/2008 für 2009: 4,90 €
+gemäß BGBl. II Nr. 450/2009 für 2009: 5,00 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 5,10 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 5,15 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 5,30 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 5,40 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 5,55 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 5,70 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 5,85 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 6,00 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40062239","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -1029,7 +1040,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 <!-- {"label":"§ 70","id":"NOR40094922","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Erweiterte Heilbehandlung**
-§ 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
+§ 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
 <!-- {"label":"§ 70a","id":"NOR40094716","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
@@ -1138,7 +1149,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 <!-- {"label":"§ 84","id":"NOR40094923","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **3. Unterabschnitt**
-**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
+**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 22 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
 **Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
 § 84. (1) Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 und 22 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verwirkung des Leistungsanspruches gemäß § 88,
@@ -1158,6 +1169,7 @@ Dauer der Krankenbehandlung gemäß § 134,
 Krankengeld gemäß den §§ 138 bis 143 und
 Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (2) Für Selbstversicherte nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen ist Abs. 1 mit der Maßgabe anzuwenden, dass der Höhe nach Krankengeld nach § 141 Abs. 5 ASVG und Wochengeld nach § 162 Abs. 3a Z 1 ASVG gebührt.
+(3) Auf Personen nach § 1 Abs. 1 Z 20 sind die Bestimmungen über das Wochengeld nach den §§ 162 bis 168 ASVG anzuwenden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12117808","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
@@ -1938,7 +1950,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 § 151. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Bundesministerium für soziale Verwaltung vorzulegen.
 (2) Die Versicherungsanstalt hat statistische Nachweisungen zu verfassen.
 (3) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung des Hauptverbandes im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) zu erlassen. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nach Anhörung des Hauptverbandes im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen Weisungen für die statistischen Nachweisungen (Abs. 2) zu erlassen.
-(4) Soweit die Einnahmen nach § 22 Abs. 3 die Aufwendungen eines Geschäftsjahres für die erweiterte Heilbehandlung sowie die medizinischen Maßnahmen der Rehabilitation übersteigen, sind sie einer gesonderten Rücklage zuzuführen. Diese Rücklage darf nur zur Anschaffung oder Herstellung abnutzbarer Wirtschaftsgüter für die Zwecke der erweiterten Heilbehandlung verwendet werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 101/2007)
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 152
@@ -2514,7 +2526,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 156/2004**
 § 211. (1) § 65 Abs. 2a, 4 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
-(2) Die §§ 20 Abs. 1 sowie 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. Dezember 2008 außer Kraft. Mit Ablauf des 31. Dezember 2008 treten die genannten Bestimmungen in der am 31. Dezember 2004 in Geltung gestandenen Fassung wieder in Kraft.
+(2) Die §§ 20 Abs. 1 sowie 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft.
 (3) § 64 Abs. 3 vierter und fünfter Satz tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
 (4) Im Jahr 2005 beträgt für Versicherte nach § 1 Abs. 1 Z 7, 12 und 14 lit. b
 - 1. abweichend von § 20 Abs. 1 der Prozentsatz 6,65, wobei abweichend von § 22 auf den Versicherten/die Versicherte 3,7% und auf den Dienstgeber/die Dienstgeberin 2,95% entfallen, und
@@ -2527,7 +2539,7 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 179/2004**
 § 212. (1) Die §§ 63 Abs. 4, 68 Abs. 1, 96 Abs. 4 und 118a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 (Anm.: richtig: BGBl. I Nr. 179/2004) treten mit 1. Jänner 2005 in Kraft.
 (2) § 198 Abs. 4 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
-(3) Mit Ablauf des 31. Dezember 2008 treten § 118a und die in § 184 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2008 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme der lit. c des § 68 Z 3 und des § 118a – wieder in Kraft.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2007)
 (4) Die landesgesetzlichen Ausführungsbestimmungen zu § 96 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2004 in Kraft zu setzen.
 
 ## § 213
