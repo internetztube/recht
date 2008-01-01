@@ -262,9 +262,9 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 <!-- {"label":"§ 26","id":"NOR40095495","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Verständigung der zuständigen Verwaltungs- oder Aufsichtsbehörde**
-§ 26. (1) Von der Einleitung und der Beendigung eines Verfahrens gegen einen Verband hat das Gericht die für den betroffenen Tätigkeitsbereich zuständige Verwaltungs- oder Aufsichtsbehörde zu verständigen und ihr eine Ausfertigung des Beschlusses, mit dem das Verfahren eingestellt wird, oder des Urteils zu übermitteln.
-(2) Das Gericht kann die Behörde (Abs. 1) ersuchen, an der Überwachung der Einhaltung einer Weisung oder einer Maßnahme nach § 19 Abs. 1 Z 2 mitzuwirken.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 112/2007)
+§ 26. (1) Die Staatsanwaltschaft hat die für den betroffenen Tätigkeitsbereich eines Verbandes zuständige Verwaltungs- oder Aufsichtsbehörde von einem Ermittlungsverfahren gegen einen Verband und dessen Beendigung durch Einstellung oder Rücktritt von der Verfolgung zu verständigen (§§ 194 und 208 Abs. 4 StPO); im Übrigen hat das Gericht die Behörde über die Beendigung des Strafverfahrens zu verständigen und eine Ausfertigung des Beschlusses, mit dem das Verfahren eingestellt wird, oder des Urteils zu übermitteln.
+(2) Die Staatsanwaltschaft oder das Gericht kann die Behörde (Abs. 1) ersuchen, an der Überwachung der Einhaltung einer Weisung oder einer Maßnahme nach § 19 Abs. 1 Z 2 mitzuwirken.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 112/2007)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40071358","since":"2006-01-01"} -->
