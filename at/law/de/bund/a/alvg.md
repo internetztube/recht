@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40163660","since":"2004-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40163661","since":"2008-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -110,7 +110,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und bei Begleitung von schwerst erkrankten Kindern nach Maßgabe der §§ 29 bis 32.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40068073","since":"2005-08-01","amended_by":"BGBl. I Nr. 102/2005"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40095430","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 Abschnitt 1
 Arbeitslosengeld
@@ -137,7 +137,7 @@ Voraussetzungen des Anspruches
 (3) Die ärztlichen Gutachten der regionalen Geschäftsstellen einerseits und der Sozialversicherungsträger anderseits sind, soweit es sich um die Beurteilung der Arbeitsfähigkeit handelt, gegenseitig anzuerkennen. Die erforderlichen Maßnahmen trifft der Bundesminister für soziale Verwaltung nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40053729","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40095431","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **Arbeitswilligkeit**
 § 9. (1) Arbeitswillig ist, wer bereit ist, eine durch die regionale Geschäftsstelle vermittelte zumutbare Beschäftigung anzunehmen, sich zum Zwecke beruflicher Ausbildung nach- oder umschulen zu lassen, an einer Maßnahme zur Wiedereingliederung in den Arbeitsmarkt teilzunehmen, von einer sonst sich bietenden Arbeitsmöglichkeit Gebrauch zu machen und von sich aus alle gebotenen Anstrengungen zur Erlangung einer Beschäftigung zu unternehmen, soweit dies entsprechend den persönlichen Fähigkeiten zumutbar ist.
@@ -148,7 +148,7 @@ Voraussetzungen des Anspruches
 (6) Wenn in Folge eines Wiedereinstellungsvertrages oder einer Wiedereinstellungszusage Ansprüche aus dem beendeten Arbeitsverhältnis nicht oder nicht zur Gänze erfüllt worden sind, so werden diese spätestens zu jenem Zeitpunkt fällig, zu dem die arbeitslose Person ihre Beschäftigung gemäß dem Wiedereinstellungsvertrag (der Wiedereinstellungszusage) hätte aufnehmen müssen, sofern durch Gesetz nicht anderes bestimmt ist. Verjährungs- und Verfallfristen verlängern sich um den Zeitraum zwischen Beendigung des Arbeitsverhältnisses und dem vereinbarten Zeitpunkt der Wiederaufnahme der Beschäftigung.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40053730","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40095432","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 § 10. (1) Wenn die arbeitslose Person
 - 1. sich weigert, eine ihr von der regionalen Geschäftsstelle zugewiesene zumutbare Beschäftigung anzunehmen oder die Annahme einer solchen Beschäftigung vereitelt, oder
@@ -165,7 +165,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 § 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB bei freiwilliger Beendigung eines Dienstverhältnisses aus gesundheitlichen Gründen oder wegen Aufnahme einer anderen Beschäftigung, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40053732","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40095434","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -202,7 +202,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40053733","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40095436","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 Anwartschaft
 § 14. (1) Bei der erstmaligen Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft erfüllt, wenn
@@ -276,7 +276,7 @@ Anwartschaft
 (5) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung für bestimmte Wirtschaftszweige festlegen, dass das Arbeitslosengeld im Anschluss an die Beendigung des Dienstverhältnisses für längstens 14 Tage ruht, wenn beschäftigungsverlängernde Maßnahmen zum Ausgleich von Saisonschwankungen durch den Verbrauch eines Teiles der im laufenden Urlaubsjahr erworbenen Urlaubsanspruches und den Ausgleich eines Teiles der geleisteten Überstunden jeweils am Ende des Dienstverhältnisses möglich sind und eine Aufwands-/Ertragsrechnung im Periodenvergleich keine oder nur eine unzureichende Erhöhung des Deckungsgrades zwischen Auszahlungen und Beitragseinnahmen in der Gebarung Arbeitsmarktpolitik ergibt. In der Verordnung ist weiters festzulegen, dass sich der Ruhenszeitraum um zur Verlängerung des Dienstverhältnisses herangezogene Urlaubs- und Zeitausgleichstage und um einen allfälligen Ruhenszeitraum gemäß Abs. 1 lit. l verringert. Bei der Umrechnung von Überstunden in Tage ist davon auszugehen, dass acht Überstunden einem Tag entsprechen und Teile von Tagen außer Betracht bleiben. Der Ruhenszeitraum hat mit dem Ende des Dienstverhältnisses, bei Vorliegen anderer Ruhensgründe nach dem Ende der anderen Ruhenszeiträume, zu beginnen.
 
 ## Art. 2 § 17
-<!-- {"label":"Art. 2 § 17","id":"NOR40053736","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 17","id":"NOR40095438","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 Beginn des Bezuges
 § 17. (1) Das Arbeitslosengeld gebührt ab dem Eintritt der Arbeitslosigkeit, wenn die Arbeitslosmeldung bei der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice unverzüglich nach der Kenntnis der Kündigung oder sonstigen Auflösung oder Nichtverlängerung des Arbeitsverhältnisses oder von der Beendigung der Beschäftigung und die Geltendmachung des Anspruches auf Arbeitslosengeld binnen einer Woche nach dem Eintritt der Arbeitslosigkeit erfolgt, sämtliche Voraussetzungen für den Anspruch auf Arbeitslosengeld erfüllt sind und der Anspruch auf Arbeitslosengeld nicht gemäß § 16 ruht. Die Frist zur Geltendmachung verlängert sich um Zeiträume, während denen der Anspruch auf Arbeitslosengeld gemäß § 16 Abs. 1 ruht, ausgenommen bei Auslandsaufenthalt gemäß lit. g. Bei späterer Meldung gebührt das Arbeitslosengeld frühestens ab dem Tag der Geltendmachung. Bei Vorliegen der Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag, während dem der Anspruch nicht geruht hat, und Geltendmachung am darauf folgenden Werktag, gebührt das Arbeitslosengeld rückwirkend ab diesem Tag. Ruht der Anspruch oder ist der Bezug des Arbeitslosengeldes unterbrochen, so gebührt das Arbeitslosengeld ab dem Tag der Wiedermeldung oder neuerlichen Geltendmachung nach Maßgabe des § 46 Abs. 5.
@@ -324,7 +324,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40013499","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40095441","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen sowie einem allfälligen Ergänzungsbetrag.
@@ -399,7 +399,7 @@ Einstellung und Berichtigung des Arbeitslosengeldes
 (2) Wenn sich die Zuerkennung oder die Bemessung des Arbeitslosengeldes als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR40053740","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40095444","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 § 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund eines nachträglich vorgelegten Einkommensteuer- oder Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in diesem Umfang gebührte; in diesem Fall darf jedoch der Rückforderungsbetrag das erzielte Einkommen nicht übersteigen. Ebenso ist der Empfänger des Arbeitslosengeldes (der Notstandshilfe) zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn nachträglich festgestellt wird, daß auf Grund einer Anrechnung von Einkommen aus vorübergehender Erwerbstätigkeit gemäß § 21a keine oder nur eine niedrigere Leistung gebührt. Die Verpflichtung zum Rückersatz besteht auch hinsichtlich jener Leistungen, die wegen Zuerkennung der aufschiebenden Wirkung eines Rechtsmittels weiter gewährt wurden, wenn das Verfahren mit der Entscheidung geendet hat, daß die Leistungen nicht oder nicht in diesem Umfang gebührten.
 (2) Wird ein Empfänger von Arbeitslosengeld (Notstandshilfe) bei einer Tätigkeit gemäß § 12 Abs. 3 lit. a, b oder d durch öffentliche Organe, insbesondere Organe von Behörden oder Sozialversicherungsträgern oder Exekutivorgane, betreten, die er nicht unverzüglich der zuständigen regionalen Geschäftsstelle angezeigt hat (§ 50), so gilt die unwiderlegliche Rechtsvermutung, daß diese Tätigkeit über der Geringfügigkeitsgrenze entlohnt ist. Das Arbeitslosengeld (die Notstandshilfe) für zumindest zwei Wochen ist rückzufordern. Erfolgte in einem solchen Fall keine zeitgerechte Meldung durch den Dienstgeber an den zuständigen Träger der Krankenversicherung, so ist dem Dienstgeber von der regionalen Geschäftsstelle des Arbeitsmarktservice ein Sonderbeitrag in der doppelten Höhe des Dienstgeber- und des Dienstnehmeranteiles zur Arbeitslosenversicherung (§ 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) für die Dauer von sechs Wochen vorzuschreiben. Als Bemessungsgrundlage dient der jeweilige Kollektivvertragslohn bzw., falls kein Kollektivvertrag gilt, der Anspruchslohn. Die Vorschreibung gilt als vollstreckbarer Titel und ist im Wege der gerichtlichen Exekution eintreibbar.
@@ -411,7 +411,7 @@ Einstellung und Berichtigung des Arbeitslosengeldes
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 77/2004)
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40059655","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40095445","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 Abschnitt 2
 Leistungen zur Beschäftigungsförderung
@@ -428,7 +428,7 @@ Weiterbildungsgeld
 (8) Das Weiterbildungsgeld gilt als Ersatzleistung gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 26a
-<!-- {"label":"Art. 2 § 26a","id":"NOR40030002","since":"2002-07-01"} -->
+<!-- {"label":"Art. 2 § 26a","id":"NOR40154004","since":"2013-07-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 26a. Personen, die das 45. Lebensjahr vollendet haben, gebührt ein Weiterbildungsgeld gemäß § 26 in der Höhe des Arbeitslosengeldes, mindestens jedoch in der gemäß § 26 Abs. 1 gebührenden Höhe.
 
@@ -491,13 +491,13 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Aufwandes für die Leistungen der Krankenfürsorge oder eines gleichartigen Beitrages.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR40075987","since":"2006-01-01","amended_by":"BGBl. I Nr. 36/2006"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR40094786","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 Kranken- und Pensionsversicherung für Arbeitslose
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich
 - 1. der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG oder
 - 2. der Begleitung eines schwersterkrankten Kindes im Sinne des § 14b AVRAG
-zu widmen, sind im Fall der Z 1 für längstens sechs Monate und im Fall der Z 2 für längstens neun Monate kranken- und pensionsversichert, wenn und so lange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 7,4 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG, der Beitrag zur Pensionsversicherung 22,8 vH des im § 44 Abs. 1 Z 18 ASVG genannten Betrages. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
+zu widmen, sind im Fall der Z 1 für längstens sechs Monate und im Fall der Z 2 für längstens neun Monate kranken- und pensionsversichert, wenn und so lange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 7,55 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG, der Beitrag zur Pensionsversicherung 22,8 vH des im § 44 Abs. 1 Z 18 ASVG genannten Betrages. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
 (2) Die Arbeitslosen haben der zuständigen regionalen Geschäftsstelle den Grund für die Abmeldung gemäß Abs. 1 glaubhaft zu machen; auf Verlangen der regionalen Geschäftsstelle ist eine entsprechende Bescheinigung vorzulegen.
 (3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Arbeitsmarktservice der auf Grund des Leistungsbezuges zuständige Kranken- bzw. Pensionsversicherungsträger.
 (4) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind,
@@ -505,7 +505,7 @@ zu widmen, sind im Fall der Z 1 für längstens sechs Monate und im Fall der Z 2
 - 2. soweit es sich um Pensionsversicherungsbeiträge handelt, vom Bund
 zu tragen und jährlich im Nachhinein abzurechnen.
 (5) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
-(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2008 7,5 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
+(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH, im Jahr 2008 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR40053742","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
@@ -641,7 +641,7 @@ Fortbezug der Notstandshilfe
 § 40a. Während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme oder gemäß § 18 Abs. 8 infolge Teilnahme an einer Ausbildung im Rahmen der Arbeitsmarktförderung gelten die Bezieher von Arbeitslosengeld als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes. Gleiches gilt für Bezieher von Arbeitslosengeld (Notstandshilfe) während der Teilnahme an Maßnahmen gemäß § 12 Abs. 5. Abweichend von § 74 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt als Beitragsgrundlage das bezogene Arbeitslosengeld (Notstandshilfe). Abweichend von § 74 Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes werden die Beiträge aus den Mitteln der Arbeitslosenversicherung bestritten. Im übrigen gilt § 42 Abs. 4 sinngemäß. Die vorstehenden Bestimmungen gelten für Bezieher von Weiterbildungsgeld gemäß § 26 Abs. 1 Z 1 mit der Maßgabe, daß als Beitragsgrundlage das bezogene Weiterbildungsgeld gilt.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR40080847","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR40095446","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 § 41. (1) Das Krankengeld gebührt in der Höhe des letzten Leistungsbezuges nach diesem Bundesgesetz. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld vorangeht. Wenn es für die Bezieherinnen einer Notstandshilfe günstiger ist, ist das Wochengeld mit der Maßgabe nach § 162 Abs. 3 ASVG zu berechnen, dass für Zeiten des Bezuges einer Leistung nach dem KBGG, diesem Bundesgesetz oder dem Karenzgeldgesetz die jeweils bezogene Leistung als Arbeitsverdienst heranzuziehen ist. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
 (2) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gelten die Leistungen nach diesem Bundesgesetz als Entgelt.
@@ -655,13 +655,13 @@ Fortbezug der Notstandshilfe
 Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antragsberechtigt ist der Arbeitslose oder der Krankenversicherungsträger. Die Zahlung erfolgt an die Stelle, welche den Kostenersatz begehrt.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40059664","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40094789","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
-§ 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,4 vH der bezogenen Leistung abzugelten.
+§ 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,55 vH der bezogenen Leistung abzugelten.
 (2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
-(5) Abweichend von Abs. 1 beträgt der Krankenversicherungbeitrag in den Jahren 2005 bis 2008 7,5 vH der bezogenen Leistung.
+(5) Abweichend von Abs. 1 beträgt der Krankenversicherungbeitrag in den Jahren 2005 bis 2007 7,5 vH, im Jahr 2008 7,65 vH der bezogenen Leistung.
 
 ## Art. 2 § 43
 <!-- {"label":"Art. 2 § 43","id":"NOR12112134","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -813,7 +813,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 § 58. Auf das Verfahren in Angelegenheiten der Notstandshilfe ist dieser Artikel mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 5 § 66a
-<!-- {"label":"Art. 5 § 66a","id":"NOR40053749","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 5 § 66a","id":"NOR40095447","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 **ARTIKEL V**
 **Sonderbestimmungen für Strafgefangene**
