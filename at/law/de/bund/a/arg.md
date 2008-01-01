@@ -52,11 +52,12 @@ language_status: "official"
 (2) Während der Wochenend- und Feiertagsruhe darf im Rahmen der §§10 bis 18 nur die unumgänglich notwendige Anzahl von Arbeitnehmern beschäftigt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12113676","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40090346","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
 
-Wochenendruhe
+**Wochenendruhe**
 § 3. (1) Der Arbeitnehmer hat in jeder Kalenderwoche Anspruch auf eine ununterbrochene Ruhezeit von 36 Stunden, in die der Sonntag zu fallen hat (Wochenendruhe). Während dieser Zeit darf der Arbeitnehmer nur beschäftigt werden, wenn dies auf Grund der §§ 2 Abs. 2, 10 bis 18 zulässig ist.
 (2) Die Wochenendruhe hat für alle Arbeitnehmer spätestens Samstag um 13 Uhr, für Arbeitnehmer, die mit unbedingt notwendigen Abschluß-, Reinigungs-, Instandhaltungs- oder Instandsetzungsarbeiten beschäftigt sind, spätestens Samstag um 15 Uhr zu beginnen.
+(2a) Bei nicht durchlaufender mehrschichtiger Arbeitsweise hat die Wochenendruhe spätestens Samstag um 24 Uhr zu beginnen.
 (3) In Betrieben mit einer werktags durchlaufenden mehrschichtigen Arbeitsweise hat die Wochenendruhe spätestens mit Ende der Nachtschicht zum Sonntag zu beginnen und darf frühestens mit Beginn der Nachtschicht zum Montag enden.
 (4) Wird in Verbindung mit Feiertagen eingearbeitet und die ausfallende Arbeitszeit auf die Werktage der die Ausfallstage einschließenden Wochen verteilt (§ 4 Abs. 2 und 3 des Arbeitszeitgesetzes, BGBl. Nr. 461/1969), so kann der Beginn der Wochenendruhe im Einarbeitungszeitraum bis spätestens Samstag 18 Uhr aufgeschoben werden.
 
@@ -402,11 +403,12 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (4) Anzeigen gemäß §10 Abs.2, §11 Abs.2 und 4 und §12 Abs.3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40081025","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 27","id":"NOR40090347","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
 
 Strafbestimmungen
-§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22f sowie 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
-(2) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 8 Abs. 6 und 7 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 nicht gewähren.
+§ 27. (1) Arbeitgeber, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22f sowie 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 2 180 Euro, im Wiederholungsfall von 145 Euro bis 2 180 Euro zu bestrafen.
+(2) Ebenso sind Arbeitgeber zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 8 Abs. 6 und 7 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 nicht gewähren.
+(2a) Abweichend von Abs. 1 bis 2 sind Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218 Euro bis 3 600 Euro zu bestrafen, wenn die wöchentliche Ruhezeit weniger als 24 Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
 (3) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (4) Im Falle des § 22a Abs. 1 zweiter Satz genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
 (5) Für Verstöße gegen die in Abs. 2 genannten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
