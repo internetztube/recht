@@ -192,42 +192,6 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um den er den gebührenden 
 (5) Besteht neben dem Anspruch auf Fortzahlung der Bezüge nach § 14 Abs. 1 ein Anspruch auf Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so gebührt die Fortzahlung der Bezüge nur in der Höhe, um den sie den gebührenden Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften übersteigt.
 (6) Stehen einem Mitglied der Kommission der Europäischen Gemeinschaften auch Ansprüche nach diesem Bundesgesetz zu, so hat es allen zur Auszahlung der Ansprüche nach diesem Bundesgesetz zuständigen Stellen sämtliche Ansprüche, die ihm als Mitglied der Kommission der Europäischen Gemeinschaften zustehen, zu melden.
 
-## Art. 3 § 16a
-<!-- {"label":"Art. 3 § 16a","id":"NOR12015567","since":"1997-04-01","amended_by":"BGBl. Nr. 392/1996"} -->
-
-§ 16a. (Verfassungsbestimmung) (1) Die Summe von
-- 1. Bezügen,
-- 2. Auslagenersätzen,
-- 3. Aufwandsentschädigungen – mit Ausnahme der konkret verrechneten Dienstreisen und Dienstautobenützung sowie des Ersatzes der nachgewiesenen Miet- und Betriebskosten für die Nichtinanspruchnahme einer Amtswohnung –,
-- 4. Zuwendungen und
-- 5. sonstigen Ansprüchen,
-auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Funktionen oder früheren Funktionen darf insgesamt den Höchstbezug eines Bundesministers zuzüglich des Auslagenersatzes gemäß § 9 nicht übersteigen, wenn zwei oder mehrere Tätigkeiten, frühere Tätigkeiten, Funktionen oder frühere Funktionen gemäß Abs. 2 Z 1 bis 7 zusammenfallen beziehungsweise wenn eine oder mehrere Tätigkeiten, frühere Tätigkeiten, Funktionen oder frühere Funktionen gemäß Abs. 2 Z 1 bis 7 mit einer oder mehreren Tätigkeiten, früheren Tätigkeiten, Funktionen oder früheren Funktionen gemäß Abs. 2 Z 8 bis 11 zusammenfallen, für die ein Entgelt bezahlt wird.
-(2) Tätigkeiten, frühere Tätigkeiten, Funktionen oder frühere Funktionen im Sinne des Abs. 1 sind jene
-- 1. als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft und als Präsident des Rechnungshofes,
-- 2. als Mitglied des Nationalrates, des Bundesrates oder des Europäischen Parlaments,
-- 3. als Mitglied einer Landesregierung,
-- 4. als Mitglied eines Landtages,
-- 5. als Mitglied einer Einrichtung gemäß Art. 148i Abs. 2 B-VG oder als Funktionär einer Einrichtung zur Kontrolle der Landesgebarung,
-- 6. als Bürgermeister, als Mitglied eines Stadtsenates, eines Gemeindevorstandes (Stadtrates) oder eines Gemeinderates bzw. in vergleichbaren Organstellungen eines Gemeindeverbandes und
-- 7. als Bezirksvorsteher oder Bezirksvorsteher-Stellvertreter,
-- 8. in einem Vertretungsorgan einer gesetzlichen beruflichen Vertretung,
-- 9. in einem Vertretungsorgan eines Sozialversicherungsträgers,
-- 10. als (Amtsführender) Präsident oder Vizepräsident eines Landesschulrates (des Stadtschulrates für Wien) und
-- 11. im Aufsichtsrat oder in Vertretungsorganen einer sonstigen Einrichtung, die der Kontrolle des Rechnungshofes unterliegt.
-(3) Für die Bundeshauptstadt Wien gelten die Funktionen als Mitglied des Gemeinderates und als Mitglied des Landtages, als Mitglied des Stadtsenates und als Mitglied der Landesregierung sowie als Bürgermeister und als Landeshauptmann jeweils als eine Funktion im Sinne dieses Bundesgesetzes (Art. 108 B-VG).
-(4) Jede für die Auszahlung von Entgelten gemäß Abs. 1 und 2 zuständige Stelle hat dem Bezieher eine Aufstellung über die von ihr auszuzahlenden Entgelte zu übermitteln und den Bezieher auf die Meldepflicht gemäß Abs. 5 hinzuweisen.
-(5) Sämtliche Entgelte gemäß Abs. 1 und 2 sowie Änderungen derselben hat der Bezieher allen auszahlenden Stellen gemäß Abs. 1 und 2 zu melden.
-(6) Soweit nach Abs. 1 Kürzungen erforderlich sind, sind diese jeweils in der Reihenfolge der Entgelte aus den Tätigkeiten, früheren Tätigkeiten, Funktionen oder früheren Funktionen nach Abs. 2 vorzunehmen. Bei der Kürzung dieser Entgelte ist in der Reihenfolge der im Abs. 1 angeführten Teile vorzugehen. Der zu kürzende Betrag ist im Verhältnis der Höhe der jeweils für die Kürzung maßgebenden Entgelte gemäß Abs. 1 und 2 aufzuteilen. Die zur Durchführung der Kürzung zuständige Stelle hat sodann den in Betracht kommenden anderen Stellen den auf sie entfallenden Anteil zu erstatten. Solange dieser Absatz für den Geltungsbereich landesbezügerechtlicher Vorschriften nicht gilt, werden Entgelte, deren Festsetzung in die Landeszuständigkeit fällt, nicht gekürzt.
-(7) Bezieht ein Organ während der aktiven Ausübung einer im Abs. 2 angeführten Tätigkeit oder Funktion eine Versehrtenrente auf Grund der Ausübung oder früheren Ausübung solcher Tätigkeiten oder Funktionen, so vermindert sich die Summe der Entgelte aus Abs. 1 und 2 um diese Versehrtenrente.
-(7a) (Verfassungsbestimmung) Bezieht ein Organ während der Ausübung oder auf Grund der früheren Ausübung einer im Abs. 2 angeführten Tätigkeit, früheren Tätigkeit, Funktion oder früheren Funktion eine dem § 14 Abs. 2 vergleichbare monatliche Vergütung oder Übergangsvergütung vom Europäischen Parlament als Mitglied des Europäischen Parlaments, so vermindert sich die Summe der Entgelte aus Abs. 1 und 2 um diese monatliche Vergütung oder Übergangsvergütung.
-(7b) (Verfassungsbestimmung) Die Abs. 4 und 5 sind auch auf die die monatliche Vergütung oder Übergangsvergütung für die Mitglieder des Europäischen Parlaments regelnden Vorschriften des Europäischen Parlaments anzuwenden.
-(8) (Verfassungsbestimmung) Die Abs. 1 bis 3 sowie 6, 7 bis 7b und 9 sind auch auf die bezügerechtlichen Vorschriften der einzelnen Bundesländer jeweils ab Neukonstituierung des Landtages, die Abs. 4 und 5 ab Inkrafttreten dieses Bundesgesetzes anzuwenden. Dies gilt nicht für Zeiträume, in denen die einzelnen Bundesländer – in finanzieller Hinsicht – gleiche oder strengere landesgesetzliche Bestimmungen oder auf Grund einer Vereinbarung mit dem Bund gemäß Art. 15a B-VG gleichlautende Bestimmungen anwenden.
-(9) Die Abs. 1 bis 8 sind dann anzuwenden, wenn von den Entgelten gemäß Abs. 2 mindestens eines auf Grund einer aktiven Tätigkeit bezogen wird.
-(10) Auf Personen, auf die sowohl die Abs. 1 bis 9 als auch § 38 anzuwenden wären, sind
-- 1. ausschließlich die Bestimmungen des § 38 anzuwenden, wenn deren Anwendung – verglichen mit der Anwendung der Abs. 1 bis 9 – in finanzieller Hinsicht zum gleichen oder zu einem strengeren Ergebnis führt,
-- 2. ansonsten ausschließlich die Abs. 1 bis 9 anzuwenden.
-(11) Ist gemäß § 49a die bis zum Ablauf des 31. August 1990 geltende Fassung des § 38 anzuwenden, so gilt Abs. 10 mit der Maßgabe, daß an die Stelle des geltenden § 38 die bis zum Ablauf des 31. August 1990 geltende Fassung des § 38 tritt.
-
 ## Art. 3 § 17
 <!-- {"label":"Art. 3 § 17","id":"NOR12015310","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
@@ -728,13 +692,12 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
   - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen um jeweils 11,7 Prozentpunkte.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40089070","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40094031","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 ABSCHNITT III
 **Artikel VII**
 **Übergangsbestimmungen**
-§ 45. (1) Dieses Bundesgesetz tritt am 1. Juli 1972 in Kraft. In diesem Zeitpunkt treten die Bundesgesetze vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes und vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden und das Bundesgesetz vom 29.
-Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird, außer Kraft.
+§ 45. (1) Dieses Bundesgesetz tritt am 1. Juli 1972 in Kraft. In diesem Zeitpunkt treten die Bundesgesetze vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes und vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird, außer Kraft.
 (2) Es treten in Kraft:
 - 1. Die §§ 44a, 45a und 45b in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
 - 2. die §§ 29 bis 29b, § 34 Abs. 3, § 43 und § 49b in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
@@ -742,16 +705,15 @@ Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und
 (4) Es treten in Kraft:
 - 1. § 28 Abs. 2 in der Fassung des Art. VI Z 1 lit. a des Bundesgesetzes BGBl. Nr. 665/1994, § 31 in der Fassung des Art. VI Z 2 lit. a des Bundesgesetzes BGBl. Nr. 665/1994 und § 44 Abs. 1 in der Fassung des Art. VI Z 4 lit. a des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Jänner 1994,
 - 2. § 28 Abs. 2 in der Fassung des Art. VI Z 1 lit. b des Bundesgesetzes BGBl. Nr. 665/1994, § 31 in der Fassung des Art. VI Z 2 lit. b des Bundesgesetzes BGBl. Nr. 665/1994, § 34 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 und § 44 Abs. 1 in der Fassung des Art. VI Z 4 lit. b des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994.
-(5) (Verfassungsbestimmung) § 16a Abs. 2 Z 1 und 2 und Abs. 7a bis 8 und § 50 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 treten mit 1. Jänner 1995 in Kraft.
+(5) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (6) Es treten in Kraft:
-- 1. hinsichtlich der obersten Organe nach § 1: § 14 Abs. 1 bis 3 und 5 bis 10 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 Mit 9. Oktober 1994,
+- 1. hinsichtlich der obersten Organe nach § 1: § 14 Abs. 1 bis 3 und 5 bis 10 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 9. Oktober 1994,
 - 2. der Titel, § 1 Abs. 1, § 6, § 7 Abs. 2 bis 4, § 9 Abs. 2, § 10 Abs. 1 bis 3, § 16 Abs. 3, § 17 Abs. 2, § 18 Abs. 1, § 19 Abs. 1, § 19a, Art. IIIa (§§ 23a bis 23i), § 25 Abs. 2 lit. a, § 25 Abs. 4 und 5, § 29, § 29a Abs. 3 und 6, § 35 Abs. 1 und 4, § 38, § 41 Abs. 3 Art. VIa (§§ 44a bis 44l), Art. VIb, § 44m und § 47a in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
 - 3. hinsichtlich des Entfalls des Vizepräsidenten des Rechnungshofes: § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
 - 4. hinsichtlich der Mitglieder des Europäischen Parlaments: § 10 Abs. 3, § 14 Abs. 1 bis 3 und 5 bis 10 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
 - 5. § 27 Abs. 1 und 3, § 39 Abs. 1 und 3, § 44d Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1996.
 (7) Es treten in Kraft:
-- 1. § 7 Abs. 2, § 10 Abs. 1 und 4 bis 6, § 14 Abs. 1, 2, 6 bis 8 und 10 bis 12, § 16 Abs. 4 bis 6, § 23e Abs. 2, § 23h Abs. 3, § 25 Abs. 2 lit. a, § 35 Abs. 3, § 41 Abs. 3, § 44b Abs. 2 Z 1, § 44k
-und § 47c in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Jänner 1995,
+- 1. § 7 Abs. 2, § 10 Abs. 1 und 4 bis 6, § 14 Abs. 1, 2, 6 bis 8 und 10 bis 12, § 16 Abs. 4 bis 6, § 23e Abs. 2, § 23h Abs. 3, § 25 Abs. 2 lit. a, § 35 Abs. 3, § 41 Abs. 3, § 44b Abs. 2 Z 1, § 44k und § 47c in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Jänner 1995,
 - 2. § 12 Abs. 2 und 3, § 23g Abs. 2 und 3 und § 45a in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Mai 1995.
 (8) Mit Ablauf des 30. April 1995 treten außer Kraft:
 - 1. § 31 zweiter Satz,
@@ -765,10 +727,7 @@ und § 47c in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Jänner 1
 - 1. § 26 Abs. 1 und 3, § 37, § 44c Abs. 1 und 3 und § 49 mit 1. Mai 1996,
 - 2. § 44m mit 1. Juni 1996.
 (12) Die §§ 29a Abs. 2, 29b, 36 Abs. 2, 44g Abs. 2 und 44h in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten mit 1. Mai 1996 in Kraft.
-(13) (Verfassungsbestimmung) Es treten in Kraft:
-- 1. § 36 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996
-mit 1. Jänner 1997,
-- 2. § 16a Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 mit 1. April 1997.
+(13) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (14) Es treten in Kraft:
 - 1. § 10 Abs. 1, § 12 Abs. 1, § 23g Abs. 1, Art. IIIb (§ 23j) samt Überschrift, § 31, § 34, § 44 Abs. 1, § 44j und § 49c in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 mit 1. Jänner 1997,
 - 2. § 2 Abs. 5 und § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 und die Aufhebung des § 23c Abs. 5, des § 23h Abs. 2 und 3 und des § 23i durch das Bundesgesetz BGBl. Nr. 392/1996 mit 1. April 1997.
