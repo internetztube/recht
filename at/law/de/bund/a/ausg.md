@@ -44,8 +44,8 @@ beinhalten.
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40089054","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
-Leitung von nachgeordneten Dienststellen
-§ 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
+**Leitung von nachgeordneten Dienststellen**
+§3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes: Österreichisches Staatsarchiv,
 - 2. im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten: Kulturforen,
 - 3. im Bereich des Bundesministeriums für Wirtschaft und Arbeit:
@@ -56,7 +56,7 @@ Leitung von nachgeordneten Dienststellen
   - a) Bundessozialamt,
   - b) Landesstellen des Bundessozialamtes,
 - 5. im Bereich des Bundesministeriums für Finanzen:
-  - a) (Anm.: aufgehoben durch BGBl. I Nr. 89/2006)
+  - a) (Anm.: aufgehoben durch BGBl.I Nr.89/2006)
   - b) Finanzprokuratur,
   - c) Unabhängiger Finanzsenat,
 - 6. im Bereich des Bundesministeriums für Inneres:
@@ -66,19 +66,16 @@ Leitung von nachgeordneten Dienststellen
   - d) Bildungszentrum Traiskirchen,
   - e) das Bundesasylamt,
 - 7. im Bereich des Bundesministeriums für Justiz:
-  - a) Vollzugsdirektion nach § 12 des Strafvollzugsgesetzes,
+  - a) Vollzugsdirektion nach §12 des Strafvollzugsgesetzes,
   - b) Justizanstalten;
 - 8. im Bereich des Bundesministeriums für Landesverteidigung:
-  - a) Kommando Landstreitkräfte,
-  - b) Kommando Luftstreitkräfte,
-  - c) Kommando Internationale Einsätze,
-  - d) Kommando Einsatzunterstützung,
-  - e) Brigadekommanden,
-  - f) Heeresbauverwaltungen,
-  - g) Landesverteidigungsakademie,
-  - h) Theresianische Militärakademie,
-  - i) Militärkommanden,
-  - j) Heeresgeschichtliches Museum,
+  - a) Streitkräfteführungskommando,
+  - b) Kommando Einsatzunterstützung,
+  - c) Brigadekommanden,
+  - d) Landesverteidigungsakademie,
+  - e) Theresianische Militärakademie,
+  - f) Militärkommanden,
+  - g) Heeresgeschichtliches Museum,
 - 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unmittelbar unterstellten Dienststellen,
 - 10. im Bereich des Bundesministeriums für Unterricht, Kunst und Kultur: Bundesdenkmalamt,
 - 11. im Bereich des Bundesministeriums für Wissenschaft und Forschung:
@@ -88,7 +85,7 @@ Leitung von nachgeordneten Dienststellen
   - a) Österreichisches Patentamt,
   - b) Bundesanstalt für Verkehr,
 - 13. im Bereich sämtlicher Ressorts:
-Leitung einer in den Z 1 bis 12 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
+Leitung einer in den Z1 bis 12 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des §82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40078376","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
