@@ -132,7 +132,7 @@ vor ihrer Zulassung zum Auswahlverfahren für den höheren Dienst neben dem erfo
 (4) Die Abs. 1 bis 3 sind auf die für einen befristeten Einsatz nach dem KSE-BVG aufgenommenen Personen nicht anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12017260","since":"1999-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40094205","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Mitgliedschaft zur Auswahl-Kommission**
 § 14. (1) Die Mitglieder und Ersatzmitglieder jeder Auswahl-Kommission für ein Auswahlverfahren gemäß § 13 sind vom Bundesminister für auswärtige Angelegenheiten nach Anhörung der Personalvertretung auf vier Jahre zu bestellen.
@@ -151,7 +151,7 @@ vor ihrer Zulassung zum Auswahlverfahren für den höheren Dienst neben dem erfo
 - 1. über das Mitglied rechtskräftig eine Disziplinarstrafe verhängt wurde oder
 - 2. das Mitglied aus dem Dienststand ausscheidet.
 (9) Scheidet ein Mitglied aus der Auswahl-Kommission aus oder ist es aus anderen Gründen notwendig, die Auswahl-Kommission zu ergänzen, so sind die neuen Mitglieder für den Rest der Funktionsdauer zu bestellen.
-(10) (Verfassungsbestimmung) Die Mitglieder der Auswahl-Kommission sind in Ausübung dieses Amtes selbständig und unabhängig.
+(10) Die Mitglieder der Auswahl-Kommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 (11) Der Bundesminister für auswärtige Angelegenheiten hat in der gemäß § 13 Abs. 2 zu erlassenden Verordnung Näheres zu bestimmen.
 
 ## § 15
@@ -317,11 +317,11 @@ im Rahmen seiner diesbezüglichen Möglichkeiten zu unterstützen.
 § 32. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12017279","since":"1999-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40094206","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Inkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1999 in Kraft.
-(2) (Verfassungsbestimmung) § 14 Abs. 10 tritt mit 1. Juli 1999 in Kraft.
+(2) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 70, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12017280","since":"1999-07-01"} -->
