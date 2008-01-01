@@ -13,11 +13,12 @@ language_status: "official"
 # Sachverständigen- und Dolmetschergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40047096","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40095154","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-I. ABSCHNITT
-Anwendungsbereich
-§ 1. Dieses Bundesgesetz bezieht sich auf die allgemeine Beeidigung und Zertifizierung von Sachverständigen und Dolmetschern für ihre Tätigkeit vor Gerichten und auf ihre Erfassung in Listen (in der elektronischen Liste der allgemein beeideten und gerichtlich zertifizierten Sachverständigen und Dolmetscher sowie in den Listen der allgemein beeideten gerichtlichen Sachverständigen für nur einen Bezirksgerichtssprengel).
+**I. ABSCHNITT**
+**Anwendungsbereich**
+§ 1. (1) Dieses Bundesgesetz bezieht sich auf die allgemeine Beeidigung und Zertifizierung von Sachverständigen und Dolmetschern für ihre Tätigkeit vor Gerichten und auf ihre Erfassung in Listen (in der elektronischen Liste der allgemein beeideten und gerichtlich zertifizierten Sachverständigen und Dolmetscher sowie in den Listen der allgemein beeideten gerichtlichen Sachverständigen für nur einen Bezirksgerichtssprengel).
+(2) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40047097","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
@@ -90,13 +91,20 @@ eingetragen werden.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 115/2003)
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40047107","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"§ 4a","id":"NOR40095155","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 4a. (1) Den Vorsitz der in § 4 Abs. 2 genannten Kommission führt ein vom entscheidenden Präsidenten zu bestimmender - allenfalls auch im Ruhestand befindlicher - Richter, der auch einem anderen Gerichtssprengel angehören kann. Erforderlichenfalls hat der entscheidende Präsident mehrere Richter zu bestellen, welche in gleichmäßiger Reihenfolge heranzuziehen sind. Der Vorsitzende hat unter Beachtung allfälliger Befangenheitsgründe in ausgewogener Weise mindestens zwei weitere qualifizierte und unabhängige Fachleute in die Kommission zu berufen, die
+§ 4a. (1) Den Vorsitz der in § 4 Abs. 2 genannten Kommission führt ein vom entscheidenden Präsidenten zu bestimmender – allenfalls auch im Ruhestand befindlicher – Richter, der auch einem anderen Gerichtssprengel angehören kann. Erforderlichenfalls hat der entscheidende Präsident mehrere Richter zu bestellen, welche in gleichmäßiger Reihenfolge heranzuziehen sind. Der Vorsitzende hat unter Beachtung allfälliger Befangenheitsgründe in ausgewogener Weise mindestens zwei weitere qualifizierte und unabhängige Fachleute in die Kommission zu berufen, die
 - 1. nach Möglichkeit für das betreffende Fachgebiet in die Gerichtssachverständigen- und Gerichtsdolmetscherliste eingetragen sind und
 - 2. von der Kammer (gesetzlichen Interessensvertretung), zu der das betreffende Fachgebiet gehört, sowie vom Hauptverband der allgemein beeideten und gerichtlich zertifizierten Sachverständigen Österreichs (Hauptverband der Gerichtssachverständigen) oder von einer anderen Vereinigung, die sich die Wahrnehmung der Belange der allgemein beeideten und gerichtlich zertifizierten Sachverständigen zahlreicher Fachgebiete zur Aufgabe macht und eine große Anzahl dieser Sachverständigen für das Fachgebiet des Bewerbers als Mitglieder in sich vereinigt, namhaft gemacht wurden.
-(2) Die Kommissionsmitglieder haben ihre Tätigkeit unparteiisch auszuüben. Die Kommission hat den Bewerber grundsätzlich mündlich zu prüfen. Wenn dies zweckmäßig ist, ist der Bewerber auch schriftlich zu prüfen, wobei ihm insbesondere die Erstattung eines Probegutachtens aufgetragen werden kann. Die Kommission hat die Prüfungsschritte zu dokumentieren und ein Gutachten zu erstatten. Sie entscheidet mit Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Hat ein Bewerber eine Lehrbefugnis für das betreffende wissenschaftliche Fach an einer in einem Mitgliedstaat der Europäischen Union, einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft gelegenen Hochschule oder ist er befugt, einen Beruf auszuüben, zu dem nach der gesetzlichen Berufsordnung auch die Erstattung von Gutachten gehört, so ist das Vorliegen der Voraussetzung der Sachkunde nach § 2 Abs. 2 Z 1 Buchstabe a nicht zu prüfen.
+(2) Die Kommissionsmitglieder haben ihre Tätigkeit unparteiisch auszuüben. Die Kommission hat den Bewerber grundsätzlich mündlich zu prüfen. Wenn dies zweckmäßig ist, ist der Bewerber auch schriftlich zu prüfen, wobei ihm insbesondere die Erstattung eines Probegutachtens aufgetragen werden kann. Die Kommission hat die Prüfungsschritte zu dokumentieren und ein Gutachten zu erstatten. Sie entscheidet mit Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Hat eine Bewerberin oder ein Bewerber eine Lehrbefugnis für das betreffende wissenschaftliche Fach an einer Hochschule eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder die Befugnis, einen Beruf auszuüben, dessen Zugangs- und Ausübungsvoraussetzungen in einer österreichischen Berufsordnung umfassend gesetzlich festgelegt sind und zu dem auch die Erstattung von Gutachten gehört, so ist die Sachkunde nach § 2 Abs. 2 Z1 lit. a nicht zu prüfen.
 (3) Beauftragt der entscheidende Präsident die Kommission mit der Erstattung eines Gutachtens, so hat der Bewerber oder der Verlängerungswerber (§ 6) vor Ablegung der Prüfung Prüfungsgebühren (Justizverwaltungsgebühren) zu entrichten. Die Mitglieder der Kommission erhalten für ihre Tätigkeit Vergütungen. Die Höhe der Prüfungsgebühren und der Vergütungen hat der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Dabei ist auf die Art und den Umfang der Tätigkeit der Kommissionsmitglieder sowie auf den mit der Vorbereitung und Durchführung der Prüfungen verbundenen Aufwand Bedacht zu nehmen.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40095156","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+**Gutachten über den Zertifizierungsumfang**
+§ 4b. (1) Ergeben sich durch spätere Änderungen des Fachgebiets, für das die oder der Sachverständige in die Gerichtssachverständigen- und Gerichtsdolmetscherliste eingetragen ist, begründete Zweifel, ob die Eintragung den Zertifizierungsumfang (noch) korrekt wiedergibt oder ob eine beantragte Eintragung in weitere Fachgebiete dem Zertifizierungsumfang entspricht, so kann das Entscheidungsorgan darüber ein Gutachten der Kommission (§ 4a) oder eine schriftliche Äußerung eines qualifizierten Mitglieds dieser Kommission einholen. Wird das Gutachten oder die Äußerung auf Antrag einer oder eines Sachverständigen eingeholt, so hat diese oder dieser vor Ablegung einer Prüfung Prüfungsgebühren (§ 4a Abs. 3) zu entrichten, ansonsten aber die Vergütung für die schriftliche Äußerung des einzelnen Mitglieds zu tragen.
+(2) Ergibt das Gutachten oder die Äußerung, dass sich der Zertifizierungsumfang mit der Bezeichnung des Fachgebiets nicht (mehr) deckt, so hat das Entscheidungsorgan eine entsprechende Einschränkung einzutragen oder die Eintragung in weitere Fachgebiete von der Durchführung des Eintragungsverfahrens (§§ 4 und 4a) abhängig zu machen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12030168","since":"1975-05-01"} -->
@@ -106,12 +114,12 @@ eingetragen werden.
 (2) Die Ablegung dieses Eides hat die Wirkung, daß der Sachverständige, solange er in der Sachverständigenliste eingetragen ist, bei seiner Tätigkeit vor den Gerichten nicht besonders zu beeiden ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40047109","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40095157","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Befristung des Eintrags**
 § 6. (1) Die Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste ist zunächst mit dem Ende des fünften auf die Eintragung für das jeweilige Fachgebiet folgenden Kalenderjahres befristet und kann danach auf Antrag um jeweils zehn Jahre verlängert werden (Rezertifizierung).
 (2) Der Antrag auf Rezertifizierung ist frühestens ein Jahr und spätestens drei Monate vor Ablauf der jeweiligen Frist zu stellen (§ 4 Abs. 1 erster Satz). Der allgemein beeidete und gerichtlich zertifizierte Sachverständige bleibt über den Fristablauf hinaus jedenfalls bis zur Entscheidung über einen fristgerecht gestellten Verlängerungsantrag in die Liste eingetragen. Die Rezertifizierung kann erfolgen, wenn die Voraussetzungen nach § 2 Abs. 2, mit Ausnahme der Z 1 lit. b und der Z 2, sowie nach § 2a weiterhin gegeben sind. Auf Rezertifizierung besteht kein Anspruch.
-(3) Im Antrag sind die gerichtlichen Verfahren, in denen der Sachverständige seit seiner Eintragung, bei häufiger Heranziehung in einem maßgeblichen Zeitraum unmittelbar vor der Antragstellung, tätig geworden ist, mit Aktenzeichen und Gericht anzuführen. Ist der Sachverständige dem entscheidenden Präsidenten hinsichtlich seiner Eignung nicht ohnehin - besonders wegen seiner häufigen Heranziehung als Sachverständiger - bekannt, so sind Kopien des Antrags zur Erhebung von Stichproben Leitern von Gerichtsabteilungen, denen die vom Sachverständigen angeführten Verfahren zur Erledigung zugewiesen sind oder waren, zur schriftlichen Stellungnahme über die Eignung des Sachverständigen, besonders zur Äußerung über die Sorgfalt der Befundaufnahme, über die Rechtzeitigkeit der Gutachtenserstattung sowie über die Schlüssigkeit, die Nachvollziehbarkeit und den richtigen Aufbau seiner Gutachten, zu übermitteln. Der entscheidende Präsident hat auf Grund der ihm vorgelegten Berichte die weitere Eignung des Sachverständigen zu prüfen. Zu diesem Zweck kann er weitere Ermittlungen anstellen und ein Gutachten der Kommission (§ 4a) einholen.
+(3) Im Antrag sind die gerichtlichen Verfahren, in denen der oder die Sachverständige seit der Eintragung, bei häufiger Heranziehung in einem maßgeblichen Zeitraum unmittelbar vor der Antragstellung, tätig geworden ist, mit Aktenzeichen und Gericht anzuführen. Weiters hat der Antrag einen Hinweis auf die absolvierten Fortbildungsaktivitäten zu enthalten. Ist die Eignung der oder des Sachverständigen dem Entscheidungsorgan nicht ohnehin - besonders wegen der häufigen Heranziehung in Gerichtsverfahren - bekannt, so sind Kopien des Antrags zur Erhebung von Stichproben Leitern von Gerichtsabteilungen, denen die von der oder dem Sachverständigen angeführten Verfahren zur Erledigung zugewiesen sind oder waren, zur schriftlichen Stellungnahme über die Eignung der oder des Sachverständigen, besonders zur Äußerung über die Sorgfalt der Befundaufnahme, über die Rechtzeitigkeit der Gutachtenserstattung sowie über die Schlüssigkeit, die Nachvollziehbarkeit und den richtigen Aufbau der Gutachten, zu übermitteln. Das Entscheidungsorgan hat auf Grund der vorgelegten Berichte und der Nachweise über die Fortbildung die weitere Eignung der oder des Sachverständigen zu prüfen. Für diese Prüfung kann das Entscheidungsorgan weitere Ermittlungen anstellen und ein Gutachten der Kommission (§ 4a) oder eine Äußerung eines qualifizierten Mitglieds dieser Kommission einholen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40047110","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
@@ -144,9 +152,9 @@ eingetragen werden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 115/2003)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40047113","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40095158","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Entziehung der Eigenschaft
+**Entziehung der Eigenschaft**
 § 10. (1) Die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger ist vom Präsidenten des Landesgerichts (§ 3) durch Bescheid zu entziehen,
 - 1. wenn sich herausstellt, dass die Voraussetzungen für die Eintragung, mit Ausnahme der nach § 2 Abs. 2 Z 2, seinerzeit nicht gegeben gewesen oder später weggefallen sind,
 - 2. wenn sich der Sachverständige wiederholt ungerechtfertigt weigert, zum Sachverständigen bestellt zu werden,
@@ -154,7 +162,7 @@ Entziehung der Eigenschaft
 - 4. wenn er beharrlich gegen das Verbot des § 3a Abs. 7 verstößt oder Inhalte öffentlich zugänglich macht, die geeignet sind, das Ansehen der Justiz zu schädigen.
 (2) Ergibt sich in einem bestimmten Verfahren der Verdacht, daß einer der im Abs. 1 genannten Entziehungstatbestände gegeben ist, so hat das Gericht oder die staatsanwaltschaftliche Behörde hiervon dem zur Entziehung berufenen Präsidenten Mitteilung zu machen.
 (3) Der § 9 Abs. 2 gilt für die Fälle der Entziehung sinngemäß.
-(4) Im Entziehungsverfahren wegen Wegfalls der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstabe a und Z 1a kann der Präsident auch ein Gutachten der Kommission (§ 4a) einholen.
+(4) Im Entziehungsverfahren wegen Wegfalls der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstabe a und Z 1a kann der Präsident auch ein Gutachten der Kommission (§ 4a) oder eine Äußerung eines qualifizierten Mitglieds dieser Kommission einholen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12040651","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
@@ -179,14 +187,13 @@ Entziehung der Eigenschaft
 § 13. Unter dem Dolmetscher im Sinn dieses Bundesgesetzes ist auch der Übersetzer zu verstehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40047116","since":"2005-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"§ 14","id":"NOR40095159","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-**Sinngemäße Anwendung von Bestimmungen über die allgemein**
-**beeideten und gerichtlich zertifizierten Sachverständigen**
+**Sinngemäße Anwendung von Bestimmungen über die allgemein beeideten und gerichtlich zertifizierten Sachverständigen**
 § 14. Für den Dolmetscher gilt der II. Abschnitt mit Ausnahme des § 2 Abs. 2 Z 1 Buchstaben b, f und i sowie des § 2a mit den Besonderheiten sinngemäß,
-- 1. daß der Bewerber eine fünfjährige Übersetzer- und Dolmetschertätigkeit unmittelbar vor der Eintragung nachzuweisen hat; eine zweijährige Tätigkeit solcher Art genügt, wenn der Bewerber das Diplomstudium der Studienrichtung “Übersetzer- und Dolmetscherausbildung” oder ein gleichwertiges ausländisches Studium absolviert hat;
-- 2. daß an die Stelle des im § 4a genannten “Hauptverbands der allgemein beeideten und gerichtlich zertifizierten Sachverständigen Österreichs (Hauptverband der Gerichtssachverständigen)” der “Österreichische Verband der allgemein beeideten und gerichtlich zertifizierten Dolmetscher” tritt;
-- 3. daß der vom Bewerber zu leistende Eid den folgenden Wortlaut hat: “Ich schwöre bei Gott dem Allmächtigen und Allwissenden einen reinen Eid, daß ich aus der ...... Sprache in die deutsche und aus der deutschen Sprache in die ...... Sprache stets nach bestem Wissen und Gewissen dolmetschen und übersetzen werde; so wahr mir Gott helfe!”;
+- 1. daß der Bewerber eine fünfjährige Übersetzer- und Dolmetschertätigkeit unmittelbar vor der Eintragung nachzuweisen hat; eine zweijährige Tätigkeit solcher Art genügt, wenn der Bewerber das Diplomstudium der Studienrichtung „Übersetzer- und Dolmetscherausbildung“ oder ein gleichwertiges ausländisches Studium absolviert hat;
+- 2. dass an die Stelle des im § 4a genannten „Hauptverbands der allgemein beeideten und gerichtlich zertifizierten Sachverständigen Österreichs (Hauptverband der Gerichtssachverständigen)“ der „Österreichische Verband der allgemein beeideten und gerichtlich zertifizierten Dolmetscher“ tritt und dass von den zwei qualifizierten und unabhängigen Fachleuten zumindest einer für die betreffende Sprache in die Sachverständigen- und Dolmetscherliste eingetragen sein muss oder dessen Sprachkenntnisse anderwärtig erwiesen sein müssen;
+- 3. daß der vom Bewerber zu leistende Eid den folgenden Wortlaut hat: „Ich schwöre bei Gott dem Allmächtigen und Allwissenden einen reinen Eid, daß ich aus der ...... Sprache in die deutsche und aus der deutschen Sprache in die ...... Sprache stets nach bestem Wissen und Gewissen dolmetschen und übersetzen werde; so wahr mir Gott helfe!“;
 - 4. dass jegliche Anführung von Sprachkenntnissen, welche von der Zertifizierung des Dolmetschers nicht umfasst sind, jedenfalls verbotene Inhalte im Sinne des § 3a Abs. 7 darstellen, gleiches gilt für das Anbot zur (entgeltlichen) Vermittlung von Gerichtsaufträgen;
 - 5. dass die allgemein beeideten und gerichtlich zertifizierten Dolmetscher nach Sprachen geordnet in die Gerichtssachverständigen- und Gerichtsdolmetscherliste einzutragen sind; eine Beschränkung des sachlichen Wirkungsbereichs ist ausgeschlossen;
 - 6. dass auf der Ausweiskarte gemäß § 8 Abs. 2 neben Vor- und Familiennamen sowie dem Datum der Geburt die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Dolmetscher sowie die Sprachen, für die der Dolmetscher zertifiziert ist, anzuführen sind.
@@ -203,6 +210,14 @@ Entziehung der Eigenschaft
 - 4. der zuständige Präsident dem Sachverständigen anlässlich seiner Eintragung eine Legitimationsurkunde ausstellt; diese hat der Sachverständige bei seiner Tätigkeit mit sich zu führen und auf Verlangen vorzuweisen;
 - 5. der Sachverständige bei der Unterfertigung schriftlicher Gutachten kein Siegel zu verwenden hat; unter der Unterschrift hat er seinen Namen und seine Eigenschaft zu bezeichnen;
 - 6. die Listen der allgemein beeideten gerichtlichen Sachverständigen der einzelnen Bezirksgerichte nicht allgemein zugänglich zu veröffentlichen sind; diese Listen sind den jeweils betroffenen Bezirksgerichten für deren Wirkungsbereich bis zum 31. Dezember eines jeden Jahres mitzuteilen.
+
+## § 14b
+<!-- {"label":"§ 14b","id":"NOR40095160","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+**V. Abschnitt**
+**Bezeichnungsschutz**
+§ 14b. (1) Als Gerichtssachverständige, Gerichtsdolmetscherinnen und Gerichtsdolmetscher sowie als allgemein beeidet und gerichtlich zertifiziert dürfen sich nur jene Sachverständigen, Dolmetscherinnen und Dolmetscher bezeichnen, die in der Gerichtssachverständigen- und Gerichtsdolmetscherliste eingetragen sind. Andere Personen dürfen auf eine gerichtliche Bestellung als Sachverständige, Dolmetscherinnen oder Dolmetscher nur im unmittelbaren Zusammenhang mit jenem Verfahren hinweisen, in dem sie bestellt sind. Jedes Verhalten, das geeignet ist, die Berechtigung zur Führung dieser Bezeichnung vorzutäuschen, ist untersagt.
+(2) Wer eine in Abs. 1 angeführte Bezeichnung führt, ohne dazu berechtigt zu sein, oder sonst eine Berechtigung dazu vortäuscht, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen. Eine Verwaltungsübertretung liegt nicht vor, wenn die Tat den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40095161","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->

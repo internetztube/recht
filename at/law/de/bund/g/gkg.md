@@ -124,10 +124,10 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 § 8. Wird nach der Notariatsordnung für einen Notar ein Substitut bestellt oder die erledigte Notarstelle neu besetzt, so tritt der Substitut oder der Amtsnachfolger bezüglich der dem Notar durch Gesetz oder Auftrag übertragenen und künftig zu übertragenden Amtshandlungen als Gerichtskommissär ein. § 1 Abs. 3 zweiter Halbsatz gilt dabei auch für denjenigen Substituten, der nicht Notar ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40047062","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40094963","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 **Sinngemäße Anwendung gesetzlicher Vorschriften**
-§ 9. (1) Der Notar kann als Gerichtskommissär im gesamten Bundesgebiet Erhebungen pflegen und alle Beweise selbst aufnehmen, Zustellungen selbst durch die Post oder die Gerichte vornehmen lassen und öffentliche Verlautbarungen veranlassen.
+§ 9. (1) Der Notar kann als Gerichtskommissär im gesamten Bundesgebiet Erhebungen pflegen und alle Beweise selbst aufnehmen, Zustellungen selbst durch die Post oder die Gerichte vornehmen lassen und öffentliche Verlautbarungen veranlassen. Soweit der Gerichtskommissär mit der Wahrheitsermittlung und der Ausforschung von Tatsachen in Verlassenschaftssachen betraut ist, stehen ihm dieselben Auskunftsrechte und Einsichtsbefugnisse wie dem Verlassenschaftsgericht zu. Dies gilt insbesondere für die gebührenfreie Inanspruchnahme der elektronischen Einsicht in Geschäftsregister der Verfahrensautomation Justiz, mit Ausnahme der Register in Unterbringungssachen, der staatsanwaltschaftlichen Behörden und des obersten Gerichtshofs.
 (2) Alle Personen, deren Aussagen oder Auskünfte Beweismittel sind, treffen dem Gerichtskommissär gegenüber die gleichen Rechte und Pflichten wie dem Gericht gegenüber.
 (3) Gerichte, Verwaltungsbehörden und nach ihrer Verteilungsordnung zuständige Notare sind dem Gerichtskommissär gegenüber zur Amtshilfe verpflichtet. Der ersuchte Notar ist insoweit Gerichtskommissär.
 (4) Stellt der Gerichtskommissär eine Amtsbestätigung aus, so ist diese mit dem Amtssiegel zu versehen.
