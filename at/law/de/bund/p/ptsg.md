@@ -135,7 +135,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 (10) § 41c des Beamten-Dienstrechtsgesetzes 1979 gilt mit der Maßgabe, dass für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren als Vertreter des Dienstgebers bestellte Senatsmitglieder dem jeweiligen Unternehmen zugewiesene Beamte sein müssen. Diese Senatsmitglieder sollen nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40094817","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 17a","id":"NOR40093825","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 **Dienstrecht für Beamte**
 § 17a. (1) Für die gemäß § 17 Abs. 1a zugewiesenen Beamten bleibt der Anwendungsbereich von Rechtsvorschriften des Bundes, die auf Rechtsverhältnisse der Beamten abstellen, in ihrer jeweils geltenden Fassung mit den in den folgenden Absätzen enthaltenen Abweichungen unberührt.
@@ -154,7 +154,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 - 1. jeweils an die Stelle des Dienstgebers das Unternehmen tritt, dem der Beamte zur Dienstleistung zugewiesen ist, und
 - 2. daß das Verbot, ohne Bewilligung des Dienstgebers ein selbständiges kaufmännisches Unternehmen zu betreiben, nur für die Geschäftszweige gilt, die von einem Unternehmen nach § 17 Abs. 1a betrieben werden.
 (11) Soweit dienstrechtliche Vorschriften für die Bemessung von Geldleistungen die Anwendung des Gehaltsansatzes V/2 eines Beamten der Allgemeinen Verwaltung vorsehen, ist der Bemessung der in Verordnungen nach Abs. 3 Z 2 jeweils vorgesehene Gehaltsansatz zugrunde zu legen.
-(12) Abweichend von Abs. 11 ist im Anwendungsbereich des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sowie für die Bemessung des Todesfallbeitrages nach § 43 des Pensionsgesetzes 1965, BGBl. Nr. 340, der in § 118 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, vorgesehene Gehaltsansatz V/2 heranzuziehen.
+(12) Abweichend von Abs. 11 ist im Anwendungsbereich des Abschnitts IX des Pensionsgesetzes 1965 sowie bei der Bemessung der Zuwendung nach § 20c Abs. 6 des Gehaltsgesetzes 1956 und des besonderen Sterbekostenbeitrags nach § 42 des Pensionsgesetzes 1965 der in § 118 Abs. 5 des Gehaltsgesetzes 1956 vorgesehene Gehaltsansatz V/2 heranzuziehen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12156878","since":"1996-05-01"} -->
