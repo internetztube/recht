@@ -20,9 +20,9 @@ language_status: "official"
 § 1. Der Abschnitt I gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen mittleren Schulen und höheren Schulen, für die im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten, für die land- und forstwirtschaftlichen Fachschulen des Bundes im Sinne des Art. 14a Abs. 2 lit. c B-VG sowie für die im Forstgesetz 1975, BGBl. Nr. 440, geregelte Forstfachschule. Ferner gilt der Abschnitt I für öffentliche Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40074668","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40096106","since":"2008-01-01","amended_by":"BGBl. I Nr. 29/2008"} -->
 
-Schuljahr
+**Schuljahr**
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
 (2) Das Schuljahr besteht aus dem Unterrichtsjahr (Z 1) und den Hauptferien (Z 2).
 - 1. Das Unterrichtsjahr umfaßt
@@ -40,10 +40,8 @@ Schuljahr
 - 5. die Tage vom Montag bis einschließlich Samstag der Semesterferien (Abs. 2);
 - 6. die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern (Osterferien);
 - 7. die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
-(5) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß höchstens fünf Tage in jedem Unterrichtsjahr schulfrei erklären. Ferner kann die Schulbehörde erster Instanz in besonderen Fällen des schulischen oder sonstigen öffentlichen Lebens einen weiteren Tag durch Verordnung schulfrei erklären. Eine Freigabe durch die Schulbehörde aus dem Grund, daß ein Schultag zwischen unterrichtsfreie Tage fällt, ist nicht zulässig.
-(6) Wenn die für die Durchführung von kommissionellen Prüfungen notwendige Anzahl von aufeinanderfolgenden Schultagen in der in Betracht kommenden Zeit des Unterrichtsjahres nicht zur Verfügung steht oder die Durchführung solcher Prüfungen den Unterrichtsbetrieb wesentlich erschwert, können diese Prüfungen auch an sonst schulfreien Tagen - ausgenommen die in Abs. 4 Z 1 genannten Tage, der
-24. und der 31. Dezember und die letzten drei Tage der Karwoche -
-abgehalten werden.
+(5) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß höchstens fünf Tage in jedem Unterrichtsjahr schulfrei erklären. Ferner kann die Schulbehörde erster Instanz in besonderen Fällen des schulischen oder sonstigen öffentlichen Lebens einen weiteren Tag durch Verordnung schulfrei erklären. Für öffentliche Praxisschulen sowie für jene mit Unter- und Oberstufe geführten allgemein bildenden höheren Schulen, an denen für alle Klassen und Schulstufen der Samstag schulfrei ist, hat die Schulbehörde erster Instanz zwei zwischen unterrichtsfreie Tage fallende Schultage in jedem Unterrichtsjahr durch Verordnung schulfrei zu erklären. Diese schulfrei erklärten Tage vermindern die im ersten Satz für die Schulfreierklärung durch das Klassen- oder Schulforum bzw. den Schulgemeinschaftsausschuss vorgesehenen Tage. Verordnungen gemäß dem dritten Satz sind bis spätestens 30. September des vorangehenden Schuljahres zu erlassen.
+(6) Wenn die für die Durchführung von kommissionellen Prüfungen notwendige Anzahl von aufeinanderfolgenden Schultagen in der in Betracht kommenden Zeit des Unterrichtsjahres nicht zur Verfügung steht oder die Durchführung solcher Prüfungen den Unterrichtsbetrieb wesentlich erschwert, können diese Prüfungen auch an sonst schulfreien Tagen - ausgenommen die in Abs. 4 Z 2 genannten Tage, der 24. und der 31. Dezember und die letzten drei Tage der Karwoche - abgehalten werden.
 (7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die Schulbehörde erster Instanz höchstens drei Tage oder der zuständige Bundesminister die unumgänglich notwendige Zeit durch Verordnung schulfrei erklären. Hiebei ist zu verordnen, daß die über sechs hinausgehenden schulfreien Tage durch Verringerung der in den Abs. 2, 4, 5 und 8 vorgesehenen schulfreien Tage - ausgenommen die im Abs. 4 Z 1 genannten Tage, der 24. und 31. Dezember und die letzten drei Tage der Karwoche - einzubringen sind, wobei die ersten sechs Tage in die Einbringung einbezogen werden können; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage sechs oder weniger, so kann die nach dem ersten Satz dieses Absatzes zuständige Behörde eine derartige Verfügung treffen.
 (8) Das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuss kann auf Grund besonderer regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen zum Schultag erklären. An Schulen, an denen der Samstag ein Schultag ist, kann der Schulgemeinschaftsausschuss auf Grund regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen schulfrei erklären.
 (9) (Anm.: aufgehoben durch BGBl. Nr. 467/1995)
@@ -66,13 +64,13 @@ abgehalten werden.
 (4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule oder der Polytechnischen Schule geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche dem im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40079568","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40096108","since":"2008-01-01","amended_by":"BGBl. I Nr. 29/2008"} -->
 
-Sonderbestimmungen für einzelne Schularten
+**Sonderbestimmungen für einzelne Schularten**
 § 5. (1) Für das Werkschulheim, für Schulen, deren Lehrplan Praktika (ausgenommen Ferialpraktika) vorsieht, für die mittleren und höheren Schulen für Berufstätige sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich sind die den §§ 2 bis 4 entsprechenden Regelungen durch Verordnung des zuständigen Bundesministers zu treffen, wobei vom Inhalt der genannten Bestimmungen nur insofern abgewichen werden darf, als es im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart zweckmäßig und unter Berücksichtigung des Alters der Schüler vertretbar ist.
 (2) Für Schulen, deren Bildungsgang lehrplanmäßig eine Ferialpraxis einschließt und die nicht unter Abs. 1 fallen, ist durch Verordnung des zuständigen Bundesministers eine vom § 2 abweichende Regelung zu treffen, soweit dies wegen der Dauer der Ferialpraxis erforderlich ist; dabei sind mindestens vier nach Möglichkeit zusammenhängende Wochen der Hauptferien von Ferialpraxis freizuhalten.
 (3) Für Schulen für Fremdenverkehrsberufe ist durch Verordnung des zuständigen Bundesministers eine vom § 3 Abs. 2 abweichende Regelung insoweit zu treffen, als es den Erfordernissen dieser Schularten entspricht.
-(4) Für Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, für das Bundes-Blindenerziehungsinstitut in Wien und das Bundesinstitut für Gehörlosenbildung in Wien gelten über die §§ 2 bis 4 hinaus folgende Bestimmungen: Die Zahl der Unterrichtsstunden an einem Schultag darf einschließlich der Freigegenstände und unverbindlichen Übungen für Schüler der Vorschulstufe sowie der 1. und 2. Schulstufe höchstens fünf, für Schüler der 3. und 4. Schulstufe höchstens sechs betragen; für Schüler von Vorschulgruppen sind auch jene Tage schulfrei im Sinne des § 2 Abs. 4, an denen auf Grund schulorganisationsgesetzlicher Bestimmungen kein Unterricht stattfindet.
+(4) Für Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, für das Bundes-Blindenerziehungsinstitut in Wien und das Bundesinstitut für Gehörlosenbildung in Wien gelten über die §§ 2 bis 4 hinaus folgende Bestimmungen: Die Zahl der Unterrichtsstunden an einem Schultag darf einschließlich der Freigegenstände und unverbindlichen Übungen für Schüler der Vorschulstufe sowie der 1. und 2. Schulstufe höchstens fünf, für Schüler der 3. und 4. Schulstufe höchstens sechs betragen.
 (5) Für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich gelten über die §§ 2 bis 4 hinaus folgende Bestimmungen: Die Zahl der Unterrichtsstunden in den Pflichtgegenständen an einem Tag darf neun nicht übersteigen; die Zahl der im Lehrplan vorgesehenen Unterrichtsstunden für eine Schulstufe darf durch schulfreie Tage um nicht mehr als ein Zehntel unterschritten werden.
 (6) An ganztägigen Schulformen ist der Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr und längstens 18.00 Uhr anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörigen Pausen) für die zum Betreuungsteil angemeldeten Schüler entfällt die Betreuung. Eine Stunde des Betreuungsteiles umfaßt 50 Minuten und die Dauer einer allenfalls vorangehenden Pause.
 
@@ -208,9 +206,10 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (6) § 1 samt Überschrift sowie § 5 Abs. 1 und 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Oktober 2007 in Kraft.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR12125985","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
+<!-- {"label":"§ 16b","id":"NOR40096114","since":"2008-01-01","amended_by":"BGBl. I Nr. 29/2008"} -->
 
 § 16b. (1) Verordnungen auf Grund der Änderungen durch die in § 16a genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in § 16a genannten Zeitpunkt in Kraft.
+(1a) Verordnungen gemäß § 2 Abs. 5 dritter Satz dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2008 sind für das Schuljahr 2008/09 frühestmöglich, spätestens jedoch bis Ende des 1. Semesters des Schuljahres 2007/08 zu erlassen.
 (2) Ausführungsgesetze auf Grund der Änderungen von Grundsatzbestimmungen durch die in § 16a genannten Bundesgesetze sind innerhalb von einem Jahr zu erlassen.
 
 ## § 16c
