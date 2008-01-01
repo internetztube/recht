@@ -73,14 +73,14 @@ language_status: "official"
 (6) Das Bundesministerium für Finanzen hat dem Bundesgremium der Tabaktrafikanten und der Monopolverwaltung GmbH über jede erteilte Bewilligung, ausgenommen jene, die nicht zur Belieferung von Tabaktrafikanten mit Tabakerzeugnissen berechtigen, Name und die für Zustellungen maßgebliche Geschäftsanschrift des Bewilligungsinhabers sowie jede diesbezügliche Änderung und das Erlöschen der Bewilligung bekanntzugeben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40076152","since":"2006-03-31","amended_by":"BGBl. I Nr. 47/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40094360","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 **Pflichten des Großhändlers**
 § 8. (1) Der Großhändler hat Tabakerzeugnisse, die er im Monopolgebiet an Tabaktrafikanten abgeben will, nach Maßgabe der vorhandenen Bestände auf Bestellung allen Tabaktrafikanten zu den gleichen Bedingungen zu liefern. Für alle Bestellungen in üblichen Gebindegrößen besteht eine Lieferverpflichtung. Die Lieferungen haben spätestens innerhalb von drei Wochen ab Bestellungseingang zu erfolgen.
 (2) Die entgeltliche Abgabe von Tabakerzeugnissen durch Großhändler an Verbraucher ist verboten, ausgenommen in den Fällen, in denen eine tabaksteuerfreie Abgabe zulässig ist.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 186/1998)
 (4) Der Großhändler hat, ausgenommen im Falle der Selbstabholung, auf seine Kosten und auf seine Gefahr die Lieferung an Tabaktrafikanten an den Standort der Tabaktrafik auszuführen. Kosten für die Zustellung dürfen dann in Rechnung gestellt werden, wenn die Summe der Kleinverkaufspreise der jeweiligen Bestellung weniger als 400 Euro beträgt; die Zustellkosten dürfen die tatsächlichen Lieferkosten nicht überschreiten. Verlangt der zu beliefernde Tabaktrafikant eine bestimmte Art der Zustellung, so dürfen jedenfalls nur die für diese Art der Zustellung üblichen Lieferkosten in Rechnung gestellt werden. Werden Tabakerzeugnisse durch den Tabaktrafikanten abgeholt, so darf der Großhändler keine Vergütungen für ersparte Transportkosten gewähren.
-(5) Der Lieferpreis ohne Umsatzsteuer errechnet sich aus dem Kleinverkaufspreis (§ 9) vermindert um die jeweilige Handelsspanne (§ 38) und die auf den Kleinverkaufspreis entfallende Umsatzsteuer. Das Anbieten und Gewähren direkter und indirekter Vorteile, wie Rabatte, Skonti, Zugaben jeder Art und Zahlungsziele, durch Großhändler oder Dritte ist im Zusammenhang mit der Lieferung von Tabakwaren oder mit der nach § 39 Abs. 1 zulässigen Werbung in der Tabaktrafik verboten.
+(5) Der Lieferpreis ohne Umsatzsteuer errechnet sich aus dem Kleinverkaufspreis (§ 9) vermindert um die jeweilige Handelsspanne (§ 38) und die auf den Kleinverkaufspreis entfallende Umsatzsteuer. Das Anbieten und Gewähren direkter und indirekter Vorteile, wie Rabatte, Skonti, Zugaben jeder Art und Zahlungsziele, durch Großhändler oder Dritte ist im Zusammenhang mit der Lieferung von Tabakwaren verboten.
 (6) Dem Tabaktrafikanten steht eine Handelsspanne gemäß § 38 zu.
 (7) Der Großhändler hat über jede Lieferung von Tabakerzeugnissen einen Beleg zu erteilen, aus dem folgende Angaben zu ersehen sein müssen:
 - 1. Name und Anschrift des Großhändlers;
@@ -144,6 +144,19 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (4) Die Gesellschaft hat ihre Geschäfte nach den Grundsätzen der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu führen.
 (5) Die Gesellschaft darf weder rechtlich noch faktisch kontrollierend an einem Unternehmen beteiligt sein, das Tabakerzeugnisse herstellt oder mit Tabakerzeugnissen handelt.
 (6) Die Gesellschaft kann sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40094361","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+
+§ 14a. (1) Bei der Monopolverwaltung GmbH wird ein Solidaritätsfonds zur Erbringung von Leistungen an in wirtschaftliche Schwierigkeiten geratene Tabaktrafikanten eingerichtet.
+(2) Der Solidaritätsfonds dient der Einhebung, Verwaltung und Ausschüttung der gemäß § 38a Abs. 1 während des Zeitraumes vom 1. Jänner 2008 bis zum 31. Dezember 2010 eingehobenen Zuschläge. Er erlangt mit der Veröffentlichung der Solidaritätsfondsordnung (§ 38a Abs. 2) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
+(3) Die Monopolverwaltung GmbH hat für die Aufgaben des Solidaritätsfonds einen Beirat zu bilden. Diesem Beirat gehören je ein Vertreter
+- 1. des Bundesministeriums für Finanzen, der rechtskundig sein muss,
+- 2. der Monopolverwaltung GmbH und
+- 3. des Bundesgremiums der Tabaktrafikanten
+an.
+Den Vorsitz führt das vom Bundesministerium für Finanzen namhaft gemachte Mitglied.
+(4) Die Monopolverwaltung GmbH dient als Geschäftsstelle des Solidaritätsfonds. Sie hat für ihre Leistungen als Geschäftsstelle Entgelte zu erhalten. Die Bestimmungen des § 16 Abs. 1 und 2 sind sinngemäß anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12054696","since":"1996-01-01"} -->
@@ -425,7 +438,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (8) Ein Bestellungsvertrag zur vorläufigen Führung einer Tabaktrafik (§ 32 Abs. 3) kann von der Monopolverwaltung GmbH ohne Angabe von Gründen und ohne Anhörung des Landesgremiums der Tabaktrafikanten und vom Tabaktrafikanten jederzeit gekündigt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40076154","since":"2006-03-31","amended_by":"BGBl. I Nr. 47/2006"} -->
+<!-- {"label":"§ 36","id":"NOR40094362","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 **Rechte und Pflichten des Tabaktrafikanten**
 § 36. (1) Tabaktrafikanten haben ihre Tätigkeit so auszuüben, dass der durch § 24 gewährte Gebietsschutz und das Monopolinteresse an der Nahversorgung gewahrt bleiben. Sie haben stets das Standesansehen zu wahren. Bei der Sortimentsgestaltung der Tabakwaren ist auf ein ausgewogenes und den jeweiligen Erfordernissen der Nahversorgung entsprechendes Angebot an verschiedenen Tabakwaren zu achten. Jede Einflussnahme Dritter, die auf eine Nichtanwendung der angeführten Grundsätze abzielt, ist verboten. Insbesondere ist dem Tabaktrafikanten die Annahme von Geld oder geldwerten Vorteilen in diesem Zusammenhang verboten.
@@ -437,7 +450,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (7) Tabaktrafikanten dürfen den Handel mit Tabakerzeugnissen nur in dem im Bestellungsvertrag angegebenen Geschäftslokal (Standort) ausüben. Das Aufsuchen zwecks Entgegennahme von Bestellungen außerhalb des Standortes, die Zustellung und der Versand von Tabakerzeugnissen sind verboten. Die Monopolverwaltung GmbH kann einen Verkauf von Tabakerzeugnissen außerhalb des Standortes für kurze Zeit bei Bedarf genehmigen.
 (8) Tabaktrafikanten sind berechtigt, für den Verkauf von Tabakerzeugnissen auch Automaten zu verwenden, die im Geschäftslokal oder an dessen Außenfront angebracht sind. Das Bereitstellen und Betreiben von Automaten an anderen Standorten ist nur mit Bewilligung der Monopolverwaltung GmbH gestattet; § 24 gilt sinngemäß. Der Bestellungsvertrag ist auf den Standort des Automaten zu erweitern. Für das Bereitstellen und Betreiben von Automaten gilt § 36 Abs. 1 sinngemäß.
 (9) Tabaktrafikanten dürfen Tabakerzeugnisse nur von Großhändlern zu den Lieferpreisen gemäß § 8 Abs. 5 beziehen. Dies gilt nicht im Fall einer Geschäftsnachfolge für vom vorigen Geschäftsinhaber bezogene Tabakerzeugnisse. Der Handel mit anderen Tabakerzeugnissen ist verboten. Der wissentliche Verkauf von Tabakerzeugnissen an Wiederverkäufer, ausgenommen in den Fällen des § 40, ist verboten.
-(10) Tabaktrafikanten dürfen von Großhändlern oder von Dritten die Gewährung von direkten oder indirekten Vorteilen, wie Rabatte, Skonti, unzulässige Zahlungsziele und Zugaben jeder Art, wenn diese im Zusammenhang mit der Lieferung von Tabakerzeugnissen oder der nach § 39 Abs. 1 zulässigen Werbung für Tabakerzeugnisse stehen, weder fordern noch dürfen sie diesbezügliche Angebote annehmen.
+(10) Tabaktrafikanten dürfen von Großhändlern oder von Dritten die Gewährung von direkten oder indirekten Vorteilen, wie Rabatte, Skonti, unzulässige Zahlungsziele und Zugaben jeder Art, wenn diese im Zusammenhang mit der Lieferung von Tabakerzeugnissen stehen, weder fordern noch dürfen sie diesbezügliche Angebote annehmen.
 (11) Tabakerzeugnisse dürfen von den Tabaktrafikanten nur zu den veröffentlichten Kleinverkaufspreisen (§ 9) verkauft werden.
 (12) Inhaber von Tabakverkaufsstellen dürfen ihren Kunden keine direkten oder indirekten Vorteile, wie Rabatte, Skonti, Zahlungsziele und Zugaben jeder Art, die mit dem Verkauf von Tabakerzeugnissen im Zusammenhang stehen, anbieten oder gewähren.
 (13) Inhaber von Tabakfachgeschäften dürfen ausnahmslos keine direkten oder indirekten Vorteile gewähren.
@@ -477,6 +490,14 @@ des Nettopreises.
 (5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als jene Spanne, die sich bei der niedrigsten Preisklasse mit einem Marktanteil von mehr als 10% ergibt. Hinsichtlich der Kriterien zur Ermittlung dieser Preisklasse finden die Bestimmungen der Preisklassenfeststellungsverordnung, BGBl. II Nr. 225/2003, sinngemäß Anwendung.
 (6) Der Bundesminister für Finanzen hat jährlich nach Vorliegen der Meldungen für ein Kalenderjahr gemäß § 11 Abs. 1 im Amtsblatt zur Wiener Zeitung jene Preisklasse kundzumachen, die der Berechnung der Mindesthandelsspanne gemäß Abs. 5 zugrunde zu legen ist. Die neue Mindesthandelsspanne gilt jeweils ab dem der Kundmachung zweitfolgenden Monatsersten.
 (7) Abweichend von Abs. 5 darf die Handelsspanne bei Zigaretten ab dem 1. September 2005 nicht niedriger sein als jene Spanne, die sich bei einem Preis von 0,1650 Euro je Stück ergibt.
+
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR40094363","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+
+§ 38a. (1) Für Tabakwareneinkäufe der Tabaktrafikanten beim Großhandel im Zeitraum vom 1. Jänner 2008 bis zum 31. Dezember 2010 hat der Großhändler einen Zuschlag, der 10% der auf diese Einkäufe entfallenden Handelsspannen gemäß § 38 entspricht, spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, abzuführen. Dieser Zuschlag ist dem Solidaritätsfonds für Tabaktrafikanten (§ 14a) gewidmet und an diesen abzuführen.
+(2) Die Einhebung, die Verwaltung und die Ausschüttung des Solidaritätszuschlags sowie die Aufgaben des Beirats gemäß § 14a Abs. 3 sind in einer vom Solidaritätsfonds mit Zustimmung des Bundesministers für Finanzen zu erlassenden Solidaritätsfondsordnung so festzulegen, dass der Fonds seine gesetzlichen Aufgaben erfüllen kann. Die Solidaritätsfondsordnung und jede Änderung sind vom Solidaritätsfonds im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Darin sind auch die für den Großhändler verbindlichen Bestimmungen über die Form der Abfuhr des Solidaritätszuschlags zu regeln.
+(3) Auf Zuwendungen aus dem Solidaritätsfonds besteht kein Rechtsanspruch.
+(4) Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen des Solidaritätsfonds die erforderlichen Auskünfte zu erteilen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12054719","since":"1996-01-01"} -->
