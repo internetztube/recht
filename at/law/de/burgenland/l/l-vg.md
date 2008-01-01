@@ -45,11 +45,11 @@ Die Existenz und Vielfalt politischer Parteien sind wesentliche Bestandteile der
 (2) Gebietsänderungen bedürfen übereinstimmender Verfassungsgesetze des Landes und des Bundes.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"LBG12005898","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 5","id":"LBG40008209","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 5
-Landesbürger
-Österreichische Staatsbürger, die in einer Gemeinde des Burgenlandes ihren Wohnsitz haben, sind Burgenländische Landesbürger.
+**Artikel 5**
+**Landesbürgerinnen und Landesbürger**
+Österreichische Staatsbürgerinnen und Staatsbürger, die in einer Gemeinde des Burgenlandes ihren Wohnsitz haben, sind Burgenländische Landesbürgerinnen und Landesbürger.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"LBG12002354","since":"1982-10-04"} -->
@@ -59,12 +59,12 @@ Landesbürger
 Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheiten bundesgesetzlich eingeräumten Rechte, die Landessprache.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"LBG12002355","since":"1982-10-04"} -->
+<!-- {"label":"Art. 7","id":"LBG40008210","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 7
-Landeshauptstadt und Sitz der obersten Organe
+**Artikel 7**
+**Landeshauptstadt und Sitz der obersten Organe**
 (1) Landeshauptstadt und Sitz des Landtages und der Landesregierung ist die Freistadt Eisenstadt.
-(2) Für die Dauer außerordentlicher Verhältnisse kann der Landeshauptmann den Sitz der Landesregierung und mit Zustimmung des Präsidenten des Landtages den Sitz des Landtages an einen anderen Ort verlegen.
+(2) Für die Dauer außerordentlicher Verhältnisse kann die Landeshauptfrau oder der Landeshauptmann den Sitz der Landesregierung und mit Zustimmung der Präsidentin oder des Präsidenten des Landtages den Sitz des Landtages an einen anderen Ort verlegen.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"LBG12002356","since":"1982-10-04"} -->
@@ -87,43 +87,42 @@ Landeshauptstadt und Sitz der obersten Organe
 Der Landtag übt die Gesetzgebung des Landes aus.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"LBG40005284","since":"2005-06-22","amended_by":"LGBl. Nr. 42/2005"} -->
+<!-- {"label":"Art. 10","id":"LBG40008211","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 10
-Zusammensetzung und Wahl des Landtages
+**Artikel 10**
+**Zusammensetzung und Wahl des Landtages**
 (1) Der Landtag besteht aus 36 Mitgliedern (Landtagsabgeordneten). Bei Abstimmungen und Anträgen im Landtag ist von dieser Zahl auszugehen.
-(2) Die Mitglieder des Landtages werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes gewählt.
-(3) Wahlberechtigt sind alle Landesbürgerinnen und Landesbürger, die spätestens mit Ablauf des Tages der Wahl das 16. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
-(4) Wählbar sind alle Wahlberechtigten, die spätestens mit Ablauf des Tages der Wahl das 18. Lebensjahr vollendet haben.
+(2) Die Mitglieder des Landtages werden auf Grund des gleichen, unmittelbaren, freien, geheimen und persönlichen Verhältniswahlrechtes gewählt.
+(3) Wahlberechtigt sind alle Landesbürgerinnen und Landesbürger, die am Wahltag das 16. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
+(4) Wählbar sind alle Wahlberechtigten, die am Wahltag das 18. Lebensjahr vollendet haben.
 (5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung oder Verfügung sein.
 (6) Der Wahltag muß ein Sonntag oder ein anderer öffentlicher Ruhetag sein.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"LBG12005900","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 11","id":"LBG40008212","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 11
-Wahlkreise
+**Artikel 11**
+**Wahlkreise**
 (1) Für die Wahl in den Landtag wird das Burgenland in sieben Wahlkreise eingeteilt.
 (2) Die Wahlkreise umfassen folgende Gebiete:
 Wahlkreis 1: den politischen Bezirk Neusiedl am See;
-Wahlkreis 2: die Städte mit eigenem Statut Eisenstadt und Rust sowie
-den politischen Bezirk Eisenstadt-Umgebung;
+Wahlkreis 2: die Städte mit eigenem Statut Eisenstadt und Rust sowie den politischen Bezirk Eisenstadt-Umgebung;
 Wahlkreis 3: den politischen Bezirk Mattersburg;
 Wahlkreis 4: den politischen Bezirk Oberpullendorf;
 Wahlkreis 5: den politischen Bezirk Oberwart;
 Wahlkreis 6: den politischen Bezirk Güssing;
 Wahlkreis 7: den politischen Bezirk Jennersdorf.
-(3) Die Zahl der Mitglieder des Landtages ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörper) im Verhältnis der Bürgerzahl der Wahlkreise zu verteilen. Die Bürgerzahl der Wahlkreise ist die Zahl der Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung im Burgenland ihren Hauptwohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
-(4) Die näheren Bestimmungen über die Verteilung der Mitglieder des Landtages auf die Wahlkreise, über die Wahlberechtigten und die Wählbarkeit sowie das Wahlverfahren sind (einschließlich Regelungen über den Wohnsitz) durch die Landtagswahlordnung zu treffen.
+(3) Die Zahl der Mitglieder des Landtages ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörper) im Verhältnis der Bürgerinnen- und Bürgerzahl der Wahlkreise zu verteilen. Die Bürgerinnen- und Bürgerzahl der Wahlkreise ist die Zahl der Staatsbürgerinnen und Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung im Burgenland ihren Hauptwohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
+(4) Die näheren Bestimmungen über die Verteilung der Mitglieder des Landtages auf die Wahlkreise, über die Wahlberechtigten und die Wählbarkeit sowie das Wahlverfahren sind (einschließlich Regelungen über den Wohnsitz und die Briefwahl) durch die Landtagswahlordnung zu treffen.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"LBG12002358","since":"1982-10-04"} -->
+<!-- {"label":"Art. 12","id":"LBG40008213","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 12
-Gesetzgebungsperiode
+**Artikel 12**
+**Gesetzgebungsperiode**
 (1) Die Gesetzgebungsperiode des Landtages dauert fünf Jahre vom Tage seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tage, an dem der neue Landtag zusammentritt. Die Landesregierung hat die Wahl des Landtages so anzuordnen, daß der neue Landtag am Tage nach dem Ablauf des fünften Jahres der Gesetzgebungsperiode zusammentreten kann.
 (2) Der neue Landtag ist so einzuberufen, daß die Abhaltung seiner ersten Sitzung innerhalb von vier Wochen nach der Wahl möglich ist.
-(3) Den neuen Landtag hat der Präsident des alten Landtages zur ersten Sitzung einzuberufen, in der er den einstweiligen Vorsitz führt. Für die Vertretung des Präsidenten ist Artikel 18 sinngemäß anzuwenden.
+(3) Den neuen Landtag hat die Präsidentin oder der Präsident des alten Landtages zur ersten Sitzung einzuberufen, in der sie oder er den einstweiligen Vorsitz führt. Für die Vertretung der Präsidentin oder des Präsidenten ist Artikel 18 sinngemäß anzuwenden.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"LBG12002359","since":"1982-10-04"} -->
@@ -134,73 +133,73 @@ Gesetzgebungsperiode
 (2) Die Landesregierung hat binnen drei Wochen nach der Auflösung des Landtages Neuwahlen auszuschreiben und den Wahltag so festzusetzen, daß die Wahl zum frühestmöglichen Zeitpunkt durchgeführt werden kann. Artikel 12 Absätze 2 und 3 sind anzuwenden.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"LBG12002360","since":"1982-10-04"} -->
+<!-- {"label":"Art. 14","id":"LBG40008214","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
 **Artikel 14**
 **Landtagsklubs**
-Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Die Konstituierung eines Klubs ist dem Präsidenten des Landtages schriftlich mitzuteilen.
+Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Die Konstituierung eines Klubs ist der Präsidentin oder dem Präsidenten des Landtages schriftlich mitzuteilen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"LBG12005901","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 15","id":"LBG40008215","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
 **Artikel 15**
-**Wahl der Präsidenten des Landtages**
-(1) Der Landtag wählt aus seiner Mitte den Präsidenten, den Zweiten Präsidenten und den Dritten Präsidenten. Die Präsidenten des Landtages bleiben auch nach Ablauf der Gesetzgebungsperiode oder nach Auflösung des Landtages im Amt, bis der neue Landtag die neuen Präsidenten gewählt hat.
-(2) Der Präsident, der Zweite Präsident und der Dritte Präsident werden vom Landtag mit einfacher Stimmenmehrheit auf Grund eines gemeinsamen Wahlvorschlages jener Parteien gewählt, denen nach den Grundsätzen der Verhältniswahl ein Präsident zukommt; der Wahlvorschlag muß jeweils von mehr als der Hälfte der Landtagsabgeordneten dieser Parteien unterfertigt sein.
-(3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Präsident, der Zweite Präsident und der Dritte Präsident nach den Bestimmungen der Absätze 4 bis 8 zu wählen.
-(4) Der Präsident wird vom Landtag mit einfacher Stimmenmehrheit gewählt. Wahlvorschlagsberechtigt sind dabei - bis zur Erzielung der erforderlichen Stimmenanzahl - diejenigen Parteien, denen nach dem Grundsatz der Verhältniswahl (Methode nach d`Hondt) ein Präsident zukommt, in der Reihenfolge absteigender Mandatsstärke; bei gleicher Mandatsstärke ist die Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl maßgeblich. Dieses Verfahren ist im Falle der Nichterzielung der erforderlichen Stimmenanzahl einmal zu wiederholen. Erhält auch keiner dieser Wahlvorschläge die erforderliche Stimmenanzahl, dann wird der Präsident in einem weiteren Wahlgang aufgrund eines Wahlvorschlages der mandatsstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei mit einfacher Stimmenmehrheit gewählt.
-(5) Der Zweite Präsident wird auf Grund eines Wahlvorschlages der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Der Zweite Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Zweite Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
-(6) Die Erstattung des Wahlvorschlages für den Zweiten Präsidenten obliegt jedoch der an Mandaten stärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei, sofern sie nicht den Präsidenten stellt. Für das Wahlverfahren ist Absatz 5 anzuwenden.
-(7) Der Dritte Präsident wird in sinngemäßer Anwendung des Artikels 53 Absatz 7 gewählt.
-(8) Erstattet eine Partei, der nach den Bestimmungen dieses Artikels ein Präsident zukommt, keinen oder nur einen ungültigen Wahlvorschlag, dann wird der betreffende Präsident auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
-(9) Gehört ein nach den Bestimmungen dieses Artikels gewählter Präsident nicht derjenigen Partei an, aufgrund deren Wahlvorschlag er gewählt wurde, so wird sein Amt dieser Partei zugerechnet.
+**Wahl der Präsidentinnen und der Präsidenten des Landtages**
+(1) Der Landtag wählt aus seiner Mitte die Präsidentin oder den Präsidenten, die Zweite Präsidentin oder den Zweiten Präsidenten und die Dritte Präsidentin oder den Dritten Präsidenten. Die Präsidentinnen und Präsidenten des Landtages bleiben auch nach Ablauf der Gesetzgebungsperiode oder nach Auflösung des Landtages im Amt, bis der neue Landtag die neuen Präsidentinnen und Präsidenten gewählt hat.
+(2) Die Präsidentin oder der Präsident, die Zweite Präsidentin oder der Zweite Präsident und die Dritte Präsidentin oder der Dritte Präsident werden vom Landtag mit einfacher Stimmenmehrheit auf Grund eines gemeinsamen Wahlvorschlags jener Parteien gewählt, denen nach den Grundsätzen der Verhältniswahl eine Präsidentin oder ein Präsident zukommt; der Wahlvorschlag muss jeweils von mehr als der Hälfte der Landtagsabgeordneten dieser Parteien unterfertigt sein.
+(3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind die Präsidentin oder der Präsident, die Zweite Präsidentin oder der Zweite Präsident und die Dritte Präsidentin oder der Dritte Präsident nach den Bestimmungen der Absätze 4 bis 8 zu wählen.
+(4) Die Präsidentin oder der Präsident wird vom Landtag mit einfacher Stimmenmehrheit gewählt. Wahlvorschlagsberechtigt sind dabei - bis zur Erzielung der erforderlichen Stimmenanzahl - diejenigen Parteien, denen nach dem Grundsatz der Verhältniswahl (Methode nach d’Hondt) eine Präsidentin oder ein Präsident zukommt, in der Reihenfolge absteigender Mandatsstärke; bei gleicher Mandatsstärke ist die Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl maßgeblich. Dieses Verfahren ist im Falle der Nichterzielung der erforderlichen Stimmenanzahl einmal zu wiederholen. Erhält auch keiner dieser Wahlvorschläge die erforderliche Stimmenanzahl, dann wird die Präsidentin oder der Präsident in einem weiteren Wahlgang aufgrund eines Wahlvorschlags der mandatsstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei mit einfacher Stimmenmehrheit gewählt.
+(5) Die Zweite Präsidentin oder der Zweite Präsident wird auf Grund eines Wahlvorschlags der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Die Zweite Präsidentin oder der Zweite Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird die Zweite Präsidentin oder der Zweite Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
+(6) Die Erstattung des Wahlvorschlags für die Zweite Präsidentin oder den Zweiten Präsidenten obliegt jedoch der an Mandaten stärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei, sofern sie nicht die Präsidentin oder den Präsidenten stellt. Für das Wahlverfahren ist Absatz 5 anzuwenden.
+(7) Die Dritte Präsidentin oder der Dritte Präsident wird in sinngemäßer Anwendung des Artikels 53 Absatz 7 gewählt.
+(8) Erstattet eine Partei, der nach den Bestimmungen dieses Artikels eine Präsidentin oder ein Präsident zukommt, keinen oder nur einen ungültigen Wahlvorschlag, dann wird die betreffende Präsidentin oder der betreffende Präsident auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
+(9) Gehört eine oder ein nach den Bestimmungen dieses Artikels gewählte Präsidentin oder gewählter Präsident nicht derjenigen Partei an, aufgrund deren Wahlvorschlag sie oder er gewählt wurde, so wird ihr bzw. sein Amt dieser Partei zugerechnet.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"LBG12005902","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 16","id":"LBG40008216","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
 **Artikel 16**
-**Abberufung der Präsidenten des Landtages**
-(1) Der Landtag kann den Präsidenten, den Zweiten Präsidenten sowie den Dritten Präsidenten durch Beschluß abberufen.
-(2) Ein Antrag auf Abberufung des Präsidenten kann gültig nur von mindestens der Hälfte der Mitglieder des Landtages gestellt werden. Ein Antrag auf Abberufung des Zweiten und Dritten Präsidenten kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
-(3) Ein Beschluß, mit dem der Präsident abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem der Zweite und Dritte Präsident abberufen wird, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
-(4) Wurde der Zweite oder der Dritte Präsident in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag gewählt, kann ein Beschluß, mit dem ein so gewählter Präsident abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
+**Abberufung der Präsidentinnen und der Präsidenten des Landtages**
+(1) Der Landtag kann die Präsidentin oder den Präsidenten, die Zweite Präsidentin oder den Zweiten Präsidenten sowie die Dritte Präsidentin oder den Dritten Präsidenten durch Beschluss abberufen.
+(2) Ein Antrag auf Abberufung der Präsidentin oder des Präsidenten kann gültig nur von mindestens der Hälfte der Mitglieder des Landtages gestellt werden. Ein Antrag auf Abberufung der Zweiten oder Dritten Präsidentin oder des Zweiten und Dritten Präsidenten kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
+(3) Ein Beschluss, mit dem die Präsidentin oder der Präsident abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfacher Mehrheit der abgegebenen Stimmen gefasst werden. Ein Beschluss, mit dem die Zweite und die Dritte Präsidentin oder der Zweite und Dritte Präsident abberufen werden, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefasst werden.
+(4) Wurde die Zweite oder die Dritte Präsidentin oder der Zweite oder der Dritte Präsident in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag gewählt, kann ein Beschluss, mit dem eine so gewählte Präsidentin oder ein so gewählter Präsident abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen Stimmen gefasst werden.
 
 ## Art. 17
-<!-- {"label":"Art. 17","id":"LBG12002361","since":"1982-10-04"} -->
+<!-- {"label":"Art. 17","id":"LBG40008217","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 17
-Aufgaben des Präsidenten des Landtages
-(1) Der Präsident beruft den Landtag in jedem Jahr zu einer ordentlichen Tagung und innerhalb der Tagung zu den einzelnen Sitzungen ein. Die ordentliche Tagung soll nicht vor dem 15. September beginnen und nicht länger als bis zum 1. August des folgenden Jahres währen. Der Präsident kann den Landtag auch zu außerordentlichen Tagungen einberufen.
-(2) Wenn die Landesregierung oder mindestens ein Sechstel der Mitglieder des Landtages es verlangen, so hat der Präsident den Landtag binnen einer Woche so einzuberufen, daß er innerhalb einer weiteren Woche zusammentreten kann. Sofern diese in die tagungsfreie Zeit fällt, hat der Präsident zugleich auch eine außerordentliche Tagung einzuberufen.
-(3) Der Präsident führt den Vorsitz im Landtag; sein Stimmrecht bleibt gewahrt.
+**Artikel 17**
+**Aufgaben der Präsidentin und des Präsidenten des Landtages**
+(1) Die Präsidentin oder der Präsident beruft den Landtag in jedem Jahr zu einer ordentlichen Tagung und innerhalb der Tagung zu den einzelnen Sitzungen ein. Die ordentliche Tagung soll nicht vor dem 15. September beginnen und nicht länger als bis zum 1. August des folgenden Jahres währen. Die Präsidentin oder der Präsident kann den Landtag auch zu außerordentlichen Tagungen einberufen.
+(2) Wenn die Landesregierung oder mindestens ein Sechstel der Mitglieder des Landtages es verlangen, so hat die Präsidentin oder der Präsident den Landtag binnen einer Woche so einzuberufen, dass er innerhalb einer weiteren Woche zusammentreten kann. Sofern diese in die tagungsfreie Zeit fällt, hat die Präsidentin oder der Präsident zugleich auch eine außerordentliche Tagung einzuberufen.
+(3) Die Präsidentin oder der Präsident führt den Vorsitz im Landtag, ihr bzw. sein Stimmrecht bleibt gewahrt.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"LBG12002362","since":"1982-10-04"} -->
+<!-- {"label":"Art. 18","id":"LBG40008218","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 18
-Vertretung der Präsidenten des Landtages
-(1) Im Falle der Verhinderung wird der Präsident durch den Zweiten Präsidenten und bei dessen Verhinderung durch den Dritten Präsidenten vertreten.
-(2) Der Präsident kann sich bei der Führung des Vorsitzes im Landtag durch den Zweiten Präsidenten oder den Dritten Präsidenten vertreten lassen.
-(3) Wenn die gewählten Präsidenten an der Ausübung ihres Amtes verhindert oder ihre Ämter erledigt sind, führt das an Jahren älteste Mitglied des Landtages den Vorsitz, sofern es an der Ausübung seiner Funktionen nicht gehindert ist und einer Partei angehört, die im Zeitpunkt der Verhinderung der Gewählten oder der Erledigung der Ämter im Präsidium des Landtages vertreten war; dieses Mitglied hat den Landtag sofort einzuberufen und nach Eröffnung der Sitzung die Wahl von drei Vorsitzenden, welche die Funktionen der verhinderten Präsidenten übernehmen oder im Falle der Erledigung der Ämter, die Wahl der Präsidenten vornehmen zu lassen.
-(4) Wenn das Mitglied des Landtages dieser Pflicht binnen drei Tagen, vom Eintritt der Verhinderung der Präsidenten oder der Erledigung der Ämter an gerechnet, nicht nachkommt, gehen die vorher genannten Rechte an das nächste jeweils älteste Mitglied des Landtages über, bei dem die in Absatz 3 angeführten Voraussetzungen zutreffen.
-(5) Die so gewählten Vorsitzenden bleiben im Amt, bis mindestens einer der an der Ausübung ihrer Funktionen verhinderten Präsidenten sein Amt wieder ausüben kann.
+**Artikel 18**
+**Vertretung der Präsidentinnen und der Präsidenten des Landtages**
+(1) Im Falle der Verhinderung wird die Präsidentin oder der Präsident durch die Zweite Präsidentin oder den Zweiten Präsidenten und bei deren oder dessen Verhinderung durch die Dritte Präsidentin oder den Dritten Präsidenten vertreten.
+(2) Die Präsidentin oder der Präsident kann sich bei der Führung des Vorsitzes im Landtag durch die Zweite Präsidentin oder den Zweiten Präsidenten oder die Dritte Präsidentin oder den Dritten Präsidenten vertreten lassen.
+(3) Wenn die gewählten Präsidentinnen und Präsidenten an der Ausübung ihres Amtes verhindert oder ihre Ämter erledigt sind, führt das an Jahren älteste Mitglied des Landtages den Vorsitz, sofern es an der Ausübung seiner Funktionen nicht gehindert ist und einer Partei angehört, die im Zeitpunkt der Verhinderung der Gewählten oder der Erledigung der Ämter im Präsidium des Landtages vertreten war; dieses Mitglied hat den Landtag sofort einzuberufen und nach Eröffnung der Sitzung die Wahl von drei Vorsitzenden, welche die Funktionen der verhinderten Präsidentin oder Präsidenten übernehmen oder im Falle der Erledigung der Ämter, die Wahl der Präsidentin oder Präsidenten vornehmen zu lassen.
+(4) Wenn das Mitglied des Landtages dieser Pflicht binnen drei Tagen, vom Eintritt der Verhinderung der Präsidentinnen oder der Präsidenten oder der Erledigung der Ämter an gerechnet, nicht nachkommt, gehen die vorher genannten Rechte an das nächste jeweils älteste Mitglied des Landtages über, bei dem die in Absatz 3 angeführten Voraussetzungen zutreffen.
+(5) Die so gewählten Vorsitzenden bleiben im Amt, bis mindestens eine oder einer der an der Ausübung ihrer Funktionen verhinderten Präsidentinnen oder Präsidenten ihr bzw. sein Amt wieder ausüben kann.
 
 ## Art. 19
-<!-- {"label":"Art. 19","id":"LBG12005903","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 19","id":"LBG40008219","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 19
-Landtagsdirektion
-(1) Die Landtagsdirektion ist die Geschäftsstelle des Landtages. Diese besteht aus dem Landtagsdirektor, dem Landtagsdirektor-Stellvertreter und den übrigen Bediensteten.
-(2) Der Präsident bestellt nach Maßgabe der Bestimmungen der Geschäftsordnung des Landtages den Landtagsdirektor, den Landtagsdirektor-Stellvertreter und die Bediensteten der Landtagsdirektion.
-(3) Dem Landtagsdirektor obliegt die Leitung des inneren Dienstes der Landtagsdirektion. Der Landtagsdirektor und sein Stellvertreter müssen rechtskundige Verwaltungsbeamte sein.
+**Artikel 19**
+**Landtagsdirektion**
+(1) Die Landtagsdirektion ist die Geschäftsstelle des Landtages. Diese besteht aus der Landtagsdirektorin oder dem Landtagsdirektor, deren oder dessen Stellvertreterin oder Stellvertreter und den übrigen Bediensteten.
+(2) Die Präsidentin oder der Präsident bestellt nach Maßgabe der Bestimmungen der Geschäftsordnung des Landtages die Landtagsdirektorin oder den Landtagsdirektor, deren oder dessen Stellvertreterin oder Stellvertreter und die Bediensteten der Landtagsdirektion.
+(3) Der Landtagsdirektorin oder dem Landtagsdirektor obliegt die Leitung des inneren Dienstes der Landtagsdirektion. Die Landtagsdirektorin oder der Landtagsdirektor und deren oder dessen Stellvertreterin oder Stellvertreter müssen rechtskundige Verwaltungsbeamtinnen oder Verwaltungsbeamte sein.
 
 ## Art. 20
-<!-- {"label":"Art. 20","id":"LBG12002363","since":"1982-10-04"} -->
+<!-- {"label":"Art. 20","id":"LBG40008220","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 20
-Öffentlichkeit der Sitzungen und sachliche Immunität
+**Artikel 20**
+**Öffentlichkeit der Sitzungen und sachliche Immunität**
 (1) Die Sitzungen des Landtages sind öffentlich.
-(2) Die Öffentlichkeit wird ausgeschlossen, wenn es vom Vorsitzenden oder von mindestens einem Sechstel der anwesenden Mitglieder des Landtages verlangt und vom Landtag nach Entfernung der Zuhörer beschlossen wird.
+(2) Die Öffentlichkeit wird ausgeschlossen, wenn es von der oder von dem Vorsitzenden oder von mindestens einem Sechstel der anwesenden Mitglieder des Landtages verlangt und vom Landtag nach Entfernung der Zuhörerinnen und Zuhörer beschlossen wird.
 (3) Wahrheitsgetreue Berichte über die Verhandlungen in den öffentlichen Sitzungen des Landtages und seiner Ausschüsse bleiben von jeder rechtlichen Verantwortung frei.
 
 ## Art. 21
@@ -955,9 +954,10 @@ Akte der Vollziehung und sonstige Rechtsakte auf Grund des Landes-Verfassungsges
 Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbefragung oder Bürgerinitiative und Bürgerbegutachtung erforderlichen Eingaben, Bestätigungen und sonstigen Schriften sind von Landes- und Gemeindeverwaltungsabgaben befreit.
 
 ## Art. 90
-<!-- {"label":"Art. 90","id":"LBG40002506","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 90","id":"LBG40008221","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
 
-Artikel 90
-Inkrafttreten
+**Artikel 90**
+**Inkrafttreten**
 (1) Dieses Landes-Verfassungsgesetz tritt am 4. Oktober 1982 in Kraft. Gleichzeitig tritt das Landes-Verfassungsgesetz vom 15. Jänner 1926 über die Verfassung des Burgenlandes, LGBl. Nr. 3, zuletzt geändert durch die Landes-Verfassungsgesetznovelle 1979, LGBl. Nr. 32, außer Kraft.
 (2) Die Bestimmungen über die Zusammensetzung der Landesregierung (Artikel 51 Absatz 1) und die Wahl ihrer Mitglieder (Artikel 53 Absätze 2 und 7) sowie über die Gebarungskontrolle (Artikel 74 bis 80) treten mit Beginn der nach dem 30. September 1982 neu anlaufenden Gesetzgebungsperiode des Landtages in Kraft.
+(3) Die Änderung des Inhaltsverzeichnisses, der Art. 5, 7 Abs. 2, Art. 10 Abs. 2, 3 und 4, Art. 11 Abs. 3 erster und zweiter Satz, Art. 11 Abs. 4, Art. 12 Abs. 3, Art. 14 zweiter Satz und die Neuerlassung der Art. 15 bis 19 und die Änderung des Art. 20 Abs. 2 durch die Novelle LGBl. Nr. 10/2008 treten mit 1. Jänner 2008 in Kraft.
