@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Die Rechtsanwaltsprüfung soll die für die Ausübung des Rechtsanwaltsberufs notwendigen Fähigkeiten und Kenntnisse des Prüfungswerbers, im besonderen seine Gewandtheit bei der Einleitung und Besorgung der einem Rechtsanwalt übertragenen öffentlichen und privaten Angelegenheiten sowie seine Eignung zur Abfassung von Rechtsurkunden und Rechtsgutachten sowie zum geordneten schriftlichen und mündlichen Vortrag einer Rechts- und Sachlage nachweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12036528","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40095116","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 2. (1) Die Rechtsanwaltsprüfung kann nach Erlangung des Doktorates der Rechte oder, für Absolventen des Diplomstudiums nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften, des Magisteriums der Rechtswissenschaften und einer praktischen Verwendung im Ausmaß von drei Jahren, hievon mindestens neun Monate bei Gericht und mindestens zwei Jahre bei einem Rechtsanwalt, abgelegt werden.
+§ 2. (1) Die Rechtsanwaltsprüfung kann nach Abschluss eines Studiums des österreichischen Rechts (§ 3 RAO) und einer praktischen Verwendung im Ausmaß von drei Jahren, hievon mindestens neun Monate bei Gericht und mindestens zwei Jahre bei einem Rechtsanwalt, abgelegt werden.
 (2) Voraussetzung für die Ablegung der Rechtsanwaltsprüfung ist überdies die Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
 
 ## § 3
@@ -39,14 +39,15 @@ language_status: "official"
 § 5. Die Kanzleigeschäfte der Rechtsanwaltsprüfungskommissionen werden von den Oberlandesgerichten geführt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12036529","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 6","id":"NOR40095117","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 6. Über die Zulassung zur Rechtsanwaltsprüfung entscheidet auf Antrag des Prüfungswerbers der Präses der Kommission im Einvernehmen mit der Rechtsanwaltskammer, in deren Liste der Prüfungswerber eingetragen ist oder zuletzt war. Auf begründeten Antrag ist die Ablegung der Prüfung vor der Rechtsanwaltsprüfungskommission am Sitz eines anderen Oberlandesgerichts zu bewilligen.
+§ 6. (1) Über die Zulassung zur Rechtsanwaltsprüfung entscheidet auf Antrag des Prüfungswerbers der Präses der Kommission im Einvernehmen mit der Rechtsanwaltskammer, in deren Liste der Prüfungswerber eingetragen ist oder zuletzt war. Auf begründeten Antrag ist die Ablegung der Prüfung vor der Rechtsanwaltsprüfungskommission am Sitz eines anderen Oberlandesgerichts zu bewilligen.
+(2) Der Antrag auf Zulassung zur Rechtsanwaltsprüfung kann frühestens sechs Monate vor Erfüllung der zeitlichen Voraussetzungen nach § 2 Abs. 1 gestellt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12036530","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 7","id":"NOR40095118","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 7. Dem Antrag auf Zulassung zur Rechtsanwaltsprüfung sind beizuschließen Geburtsurkunde, Staatsbürgerschaftsnachweis, Promotionsurkunde beziehungsweise Magisterdiplom, die Zeugnisse über die praktische Verwendung des Prüfungswerbers, der Beleg über die Einzahlung der Prüfungsgebühr und der Nachweis der Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
+§ 7. Dem Antrag auf Zulassung zur Rechtsanwaltsprüfung sind beizuschließen Geburtsurkunde, Staatsbürgerschaftsnachweis, rechtswissenschaftliches Universitätsdiplom, die Zeugnisse über die praktische Verwendung des Prüfungswerbers, der Beleg über die Einzahlung der Prüfungsgebühr und der Nachweis der Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12036531","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
@@ -69,10 +70,10 @@ language_status: "official"
 § 11. Der Prüfungssenat besteht aus vier Mitgliedern, davon zwei aus dem Kreis der Richter und zwei aus dem Kreis der Rechtsanwälte; den Vorsitz führt der Präses oder sein Stellvertreter, bei deren Verhinderung der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der Richter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12040921","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 12","id":"NOR40095119","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 12. (1) Der Vorsitzende des Prüfungssenats hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Die Aufgaben für die schriftliche Prüfung gemäß § 13 Z 1 und 2 sind jedenfalls von den Prüfungskommissären aus dem Kreis der Rechtsanwälte auszuwählen.
-(2) Die Rechtsgebiete gemäß § 20 Z 4 bis 9 sind jedenfalls von den Rechtsanwälten zu prüfen.
+(2) Die Rechtsgebiete gemäß § 20 Z 4 bis 10 sind jedenfalls von den Rechtsanwälten zu prüfen.
 (3) Bei den mündlichen Prüfungen sind die Mitglieder des Prüfungssenats berechtigt, Fragen auch aus den von ihnen nicht übernommenen Prüfungsgegenständen zu stellen, sofern sie mit ihrem Prüfungsgegenstand in Zusammenhang stehen.
 
 ## § 13
@@ -114,24 +115,20 @@ language_status: "official"
 § 19. Der Zeitpunkt der mündlichen Prüfungen ist mindestens zwei Wochen vorher auch durch Anschlag in den beteiligten Rechtsanwaltskammern bekanntzugeben. Die mündlichen Prüfungen sind öffentlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12040922","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40095120","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 20. Gegenstand der mündlichen Prüfung sind:
-- 1. Bürgerliches Recht einschließlich des Internationalen Privatrechts sowie Grundzüge des Arbeitsrechts und des Sozialrechts;
-- 2. zivilgerichtliches Verfahrensrecht;
-- 3. Strafrecht, Strafprozeßrecht, Grundzüge der Kriminologie und des Strafvollzugsrechts;
-- 4. Handels- und Wertpapierrecht, Immaterialgüterrecht, gewerblicher Rechtsschutz sowie Wirtschaftsrecht samt Verfahrensrechten, Konkurs-, Ausgleichs- und Anfechtungsrecht;
-- 5. Verfassungsrecht, Verfassungs- und Verwaltungsgerichtsbarkeit;
-Verwaltungsverfahrensrecht und Verwaltungsstrafrecht;
-- 6. Abgabenrecht einschließlich Finanzstrafrecht und Verfahrensrecht;
-- 7. Vertragsgestaltung und Urkundenverfassung;
-- 8. Berufs- und Standesrecht der Rechtsanwälte, Pflichten des Rechtsanwalts als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung, sowie Kostenrecht;
-- 9. Grundzüge des Europarechts.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR12033874","since":"1986-07-01"} -->
-
-§ 21. Hat der Prüfungswerber das Doktorat der Rechtswissenschaften nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Rechtsanwaltsprüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien.
+§ 20. Bei der mündlichen Prüfung sind die Kenntnisse und Fähigkeiten des Prüfungswerbers in den folgenden Bereichen zu überprüfen:
+- 1. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen bürgerlichen Rechts einschließlich von Fällen mit Auslandsbezug und Fällen aus dem Arbeits- und Sozialrecht,
+- 2. Vertretung vor österreichischen Gerichten im zivilgerichtlichen Verfahren einschließlich von Verfahren nach dem AußStrG und der EO,
+- 3. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Strafrechts sowie Verteidigung und Vertretung vor Österreichischen Strafgerichten,
+- 4. Vertretung im Anwendungsbereich des österreichischen Strafvollzugsgesetzes,
+- 5. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Unternehmens- und Gesellschaftsrechts einschließlich des Wertpapier- und des Immaterialgüterrechts sowie Vertretung in Verfahren über den gewerblichen Rechtsschutz,
+- 6. Vertretung im österreichischen Insolvenzverfahren,
+- 7. Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen öffentlichen Rechts sowie Vertretung im Verwaltungsverfahren einschließlich der Vertretung vor den österreichischen Gerichten des öffentlichen Rechts und internationalen Gerichtshöfen,
+- 8. Falllösung und Vertretung im österreichischen Abgabenrecht einschließlich des Finanzstrafverfahrens,
+- 9. Vertragsgestaltung und Urkundenverfassung und
+- 10. Berufs- und Standesrecht der Rechtsanwälte, Pflichten als Unternehmer und Dienstgeber, Maßnahmen zur Verhinderung von Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung
+(§ 278d StGB) sowie Kostenrecht.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12036536","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
