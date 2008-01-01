@@ -54,35 +54,33 @@ language_status: "official"
 - 10. „Eurojust“ die durch Beschluss des Rates der Europäischen Union vom 28. Februar 2002 zur Verstärkung der Bekämpfung der schweren Kriminalität eingerichtete Stelle mit eigener Rechtspersönlichkeit.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40051978","since":"2004-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40095336","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-II. Hauptstück
-Europäischer Haftbefehl und Übergabeverfahren zwischen den
-Mitgliedstaaten
-Erster Abschnitt
-Allgemeine Voraussetzungen
-Grundlagen
-§ 3. (1) Die Übergabe von Personen zwischen den Mitgliedstaaten erfolgt nach dem Grundsatz der gegenseitigen Anerkennung gerichtlicher Entscheidungen in Strafsachen durch Festnahme und Übergabe der gesuchten Person nach Maßgabe der Bestimmungen dieses Hauptstücks durch die vollstreckende Justizbehörde.
+**II. Hauptstück**
+**Europäischer Haftbefehl und Übergabeverfahren zwischen den Mitgliedstaaten**
+**Erster Abschnitt**
+**Allgemeine Voraussetzungen**
+**Grundlagen**
+§ 3. (1) Die Übergabe von Personen zwischen den Mitgliedstaaten erfolgt nach dem Grundsatz der gegenseitigen Anerkennung justizieller Entscheidungen in Strafsachen durch Festnahme und Übergabe der gesuchten Person nach Maßgabe der Bestimmungen dieses Hauptstücks durch die vollstreckende Justizbehörde.
 (2) Die im Geltungsbereich dieses Hauptstücks unmittelbar anwendbaren völkerrechtlichen Vereinbarungen sind nur insoweit anzuwenden, als in diesem Bundesgesetz nichts anderes angeordnet wird.
 (3) Bestimmungen über die Auslieferung in anderen Bundesgesetzen beziehen sich auch auf die in diesem Bundesgesetz geregelte Übergabe zwischen den Mitgliedstaaten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40088404","since":"2007-06-30","amended_by":"BGBl. I Nr. 38/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40095337","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Anwendungsbereich des Europäischen Haftbefehls
+**Anwendungsbereich des Europäischen Haftbefehls**
 § 4. (1) Ein Europäischer Haftbefehl kann zur Strafverfolgung wegen einer Handlung erlassen oder vollstreckt werden, deren Begehung nach dem Recht des Ausstellungsstaats mit einer Freiheitsstrafe, deren Obergrenze mindestens ein Jahr beträgt, oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in dieser Dauer bedroht ist, wenn sie unabhängig von ihrer gesetzlichen Bezeichnung auch nach dem Recht des Vollstreckungsstaats eine mit gerichtlicher Strafe bedrohte Handlung darstellt. Ob in einem anderen Ausstellungsstaat ein nach österreichischem Recht zur Verfolgung notwendiger Antrag oder eine solche Ermächtigung vorliegt, ist unbeachtlich.
-(2) Ein Europäischer Haftbefehl kann zur Vollstreckung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme erlassen oder vollstreckt werden, wenn das Urteil wegen einer der in Abs. 1 angeführten mit Strafe bedrohten Handlungen ergangen ist und noch mindestens vier Monate zu vollstrecken sind. Mehrere Freiheitsstrafen oder ihre zu vollstreckenden Reste sind zusammenzurechnen.
+(2) Ein Europäischer Haftbefehl kann zur Vollstreckung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme erlassen oder vollstreckt werden, wenn noch mindestens vier Monate zu vollstrecken sind und die zugrunde liegende Handlung unabhängig von ihrer gesetzlichen Bezeichnung auch nach dem Recht des Vollstreckungsstaats eine mit gerichtlicher Strafe bedrohte Handlung darstellt. Mehrere Freiheitsstrafen oder ihre zu vollstreckenden Reste sind zusammenzurechnen.
 (3) Für eine Entscheidung nach Abs. 1 oder 2 ist die beiderseitige Strafbarkeit nicht zu prüfen, wenn die dem Europäischen Haftbefehl zu Grunde liegende mit Strafe bedrohte Handlung von der ausstellenden Justizbehörde einer der in Anhang I, Teil A, angeführten Kategorie von Straftaten zugeordnet wurde und nach dem Recht des Ausstellungsstaats mit einer Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in dieser Dauer bedroht ist.
 (4) Für die Einordnung einer Handlung in eine der Kategorien von Straftaten nach Anhang I, Teil A, durch die ausstellende Justizbehörde ist die wörtliche Übereinstimmung mit Begriffen des Rechts des Vollstreckungsstaats nicht erforderlich.
 (5) Ist nach Abs. 1 oder 2 die Vollstreckung eines Europäischen Haftbefehls zulässig, so erfolgt die Übergabe auf Grund dieses Europäischen Haftbefehls zusätzlich auch zur Verfolgung wegen anderer Straftaten oder zur Vollstreckung anderer Freiheitsstrafen oder anderer mit Freiheitsentziehung verbundener vorbeugender Maßnahmen, wenn die Vollstreckung sonst wegen der Höhe der Strafdrohung (Abs. 1) oder des Ausmaßes der Strafe oder Maßnahme (Abs. 2) unzulässig wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40051980","since":"2004-05-01"} -->
+<!-- {"label":"§ 5","id":"NOR40095338","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Zweiter Abschnitt
-Vollstreckung eines Europäischen Haftbefehls
-Vollstreckung eines Europäischen Haftbefehls gegen österreichische
-Staatsbürger
+**Zweiter Abschnitt**
+**Vollstreckung eines Europäischen Haftbefehls**
+**Vollstreckung eines Europäischen Haftbefehls gegen österreichische Staatsbürger**
 § 5. (Verfassungsbestimmung) (1) Die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger durch eine österreichische Justizbehörde ist nur nach Maßgabe der folgenden Bestimmungen zulässig.
 (2) Die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger wegen Taten, die dem Geltungsbereich der österreichischen Strafgesetze unterliegen, ist unzulässig.
 (3) Die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger ist unzulässig, wenn
@@ -90,7 +88,7 @@ Staatsbürger
 - 2. nach österreichischem Recht außerhalb des Bundesgebiets begangene Taten gleicher Art nicht dem Geltungsbereich der österreichischen Strafgesetze unterlägen.
 (4) Die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger zum Vollzug einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist unzulässig. Wird eine österreichische Justizbehörde um die Vollstreckung eines solchen Haftbefehls ersucht, so ist die im Ausstellungsstaat verhängte Strafe oder Maßnahme nach den §§ 39 bis 44 auch ohne gesonderten Antrag der ausstellenden Justizbehörde in Österreich zu vollziehen, wenn sonst die Vollstreckung dieses Europäischen Haftbefehls zulässig wäre.
 (5) Die Vollstreckung eines Europäischen Haftbefehls durch Übergabe eines österreichischen Staatsbürgers zur Strafverfolgung ist stets nur unter der Bedingung zulässig, dass der von der Übergabe Betroffene nach Gewährung des rechtlichen Gehörs zum Vollzug der vom Gericht des Ausstellungsstaats verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nach Österreich rücküberstellt wird.
-(6) Befindet sich der betroffene österreichische Staatsbürger in Untersuchungs- oder Übergabehaft, so kann er auf Ablehnungsgründe und Bedingungen nach diesem Bundesgesetz nur ausdrücklich und frühestens in der in § 20 Abs. 1 (§§ 32 Abs. 1 ARHG, 181 Abs. 2 Z 1 StPO) bezeichneten Haftverhandlung verzichten. Ein solcher Verzicht wird jedenfalls nur dann wirksam, wenn er gerichtlich zu Protokoll gegeben wird.
+(6) Befindet sich der betroffene österreichische Staatsbürger in Untersuchungs- oder Übergabehaft, so kann er auf Ablehnungsgründe und Bedingungen nach diesem Bundesgesetz nur ausdrücklich und frühestens in der in § 20 Abs. 1 (§§ 32 Abs. 1 ARHG, 175 Abs. 2 Z 1 StPO) bezeichneten Haftverhandlung verzichten. Ein solcher Verzicht wird jedenfalls nur dann wirksam, wenn er gerichtlich zu Protokoll gegeben wird.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40051981","since":"2004-05-01"} -->
@@ -99,14 +97,14 @@ Staatsbürger
 § 6. Die Vollstreckung eines Europäischen Haftbefehls durch eine österreichische Justizbehörde ist unzulässig, wenn er sich auf Taten bezieht, die im Inland (§ 62 StGB) oder an Bord eines österreichischen Schiffs oder Luftfahrzeugs (§ 63 StGB) begangen worden sind (§ 67 Abs. 2 StGB). Dies gilt auch, wenn die Taten nach österreichischem Recht nicht gerichtlich strafbar sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40051982","since":"2004-05-01"} -->
+<!-- {"label":"§ 7","id":"NOR40095339","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Österreichische Gerichtsbarkeit
+**Österreichische Gerichtsbarkeit**
 § 7. (1) Die Vollstreckung eines Europäischen Haftbefehls ist jedenfalls unzulässig, wenn gegen die gesuchte Person im Inland wegen derselben Tat eine endgültige Entscheidung ergangen ist, die nur unter den Voraussetzungen der ordentlichen Wiederaufnahme aufgehoben werden kann und der weiteren Strafverfolgung im Ausstellungsstaat entgegensteht.
 (2) Die Vollstreckung eines Europäischen Haftbefehls wegen Taten, die dem Geltungsbereich der österreichischen Strafgesetze unterliegen, ist überdies unzulässig, wenn
 - 1. gegen die gesuchte Person wegen derselben Tat ein Strafverfahren anhängig ist oder bis zur Entscheidung des Gerichts über die Vollstreckung des Europäischen Haftbefehls eingeleitet wird, oder
 - 2. die Staatsanwaltschaft entschieden hat, eine Anzeige oder das Verfahren wegen derselben Tat zurückzulegen oder einzustellen oder die gesuchte Person sonst außer Verfolgung zu setzen.
-(3) Abs. 2 steht der Vollstreckung eines Europäischen Haftbefehls gegen eine Person, die nicht österreichischer Staatsbürger ist, nicht entgegen, wenn
+(3) § 6 und Abs. 2 stehen der Vollstreckung eines Europäischen Haftbefehls gegen eine Person, die nicht österreichischer Staatsbürger ist, nicht entgegen, wenn
 - 1. der Durchführung des Strafverfahrens im Ausstellungsstaat mit Rücksicht auf die besonderen Umstände des Falles, insbesondere aus Gründen der Wahrheitsfindung und eines fairen Verfahrens, des Schutzes der berechtigten Interessen der durch die Tat verletzten Personen, der Strafbemessung oder der Vollstreckung, der Vorzug zu geben ist, oder
 - 2. die Verfahrensbeendigung aus Mangel an Beweisen oder wegen fehlenden Antrags oder fehlender Ermächtigung des Verletzten vorgenommen wurde, oder
 - 3. sich die Geltung der österreichischen Strafgesetze ausschließlich auf § 65 StGB gründet.
@@ -151,11 +149,11 @@ Staatsbürger
 § 12. In Steuer-, Zoll- und Währungsangelegenheiten darf die Vollstreckung eines Europäischen Haftbefehls durch eine österreichische Justizbehörde nicht mit der Begründung abgelehnt werden, dass das österreichische Recht keine gleichartigen Steuern vorschreibt oder keine gleichartigen Steuer-, Zoll- und Währungsbestimmungen enthält wie das Recht des Ausstellungsstaats.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40051988","since":"2004-05-01"} -->
+<!-- {"label":"§ 13","id":"NOR40095340","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Dritter Abschnitt
-Verfahren zur Bewilligung der Übergabe
-Zuständigkeit des Gerichtshofs erster Instanz
+**Dritter Abschnitt**
+**Verfahren zur Bewilligung der Übergabe**
+**Zuständigkeit**
 § 13. Die Zuständigkeit für das Verfahren und die Entscheidung über die Vollstreckung eines Europäischen Haftbefehls und die Verhängung der Übergabehaft durch eine österreichische Justizbehörde sowie für das Anbot der Übergabe richtet sich nach § 26 ARHG.
 
 ## § 14
@@ -176,19 +174,19 @@ Zuständigkeit des Gerichtshofs erster Instanz
 § 15. Liegt ein Europäischer Haftbefehl eines anderen Mitgliedstaats oder sonst ein hinreichender Grund vor, einem anderen Mitgliedstaat die Übergabe anzubieten, so ist es unzulässig, die betroffene Person auf Grund anderer gesetzlicher Bestimmungen außer Landes zu bringen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40051991","since":"2004-05-01"} -->
+<!-- {"label":"§ 16","id":"NOR40095341","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Einleitung des Übergabeverfahrens
-§ 16. (1) Der Untersuchungsrichter hat auf Antrag der Staatsanwaltschaft ein Übergabeverfahren einzuleiten, wenn ein Übergabeersuchen eines Mitgliedstaats unmittelbar bei Gericht einlangt oder auf Grund bestimmter Tatsachen anzunehmen ist, dass sich eine Person im Inland aufhält, gegen die ein Europäischer Haftbefehl erlassen wurde oder die im Schengener Informationssystem zur Verhaftung ausgeschrieben ist. Die ausstellende Justizbehörde ist zur Vorlage eines Europäischen Haftbefehls aufzufordern, wenn sich die gesuchte Person im Inland aufhält.
-(2) In allen anderen Fällen hat das Bundesministerium für Inneres zu prüfen, ob im Weg eines automationsunterstützt geführten Fahndungssystems, im Weg der Internationalen Kriminalpolizeilichen Organisation – INTERPOL oder sonst im Weg der kriminalpolizeilichen Amtshilfe eingelangte Ersuchen anderer Mitgliedstaaten um Übergabe einer Person Anlass für deren Ausschreibung in den Fahndungsbehelfen zur Ausforschung zum Zwecke der vorläufigen Verwahrung und Vorführung vor den zuständigen Untersuchungsrichter geben.
+**Einleitung des Übergabeverfahrens**
+§ 16. (1) Die Staatsanwaltschaft hat ein Übergabeverfahren einzuleiten, wenn ein Übergabeersuchen eines Mitgliedstaats einlangt oder auf Grund bestimmter Tatsachen anzunehmen ist, dass sich eine Person im Inland aufhält, gegen die ein Europäischer Haftbefehl erlassen wurde oder die im Schengener Informationssystem zur Festnahme ausgeschrieben ist. Die ausstellende Justizbehörde ist zur Vorlage eines Europäischen Haftbefehls aufzufordern, wenn sich die gesuchte Person im Inland aufhält.
+(2) In allen anderen Fällen hat das Bundesministerium für Inneres zu prüfen, ob im Weg eines automationsunterstützt geführten Fahndungssystems, im Weg der Internationalen Kriminalpolizeilichen Organisation – INTERPOL oder sonst im Weg der kriminalpolizeilichen Amtshilfe eingelangte Ersuchen anderer Mitgliedstaaten um Übergabe einer Person Anlass für deren Ausschreibung in den Fahndungsbehelfen zur Ausforschung zum Zwecke der Festnahme und Einlieferung in die Justizanstalt des zuständigen Gerichts geben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40051992","since":"2004-05-01"} -->
+<!-- {"label":"§ 17","id":"NOR40095342","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Anbot der Übergabe
+**Anbot der Übergabe**
 § 17. (1) Die Staatsanwaltschaft hat auch ohne, dass ihr ein Europäischer Haftbefehl vorliegt, zu prüfen, ob Anlass für ein Anbot der Übergabe einer im Inland betretenen Person an den in Betracht kommenden Mitgliedstaat besteht, wenn auf Grund bestimmter Tatsachen anzunehmen ist, diese habe Taten begangen, die der Vollstreckung eines solchen Haftbefehls unterliegen.
-(2) Besteht Anlass für ein Anbot der Übergabe, so hat die Staatsanwaltschaft die Einleitung eines Übergabeverfahrens, die Vernehmung der betroffenen Person durch den Untersuchungsrichter und die Befragung der Justizbehörde des in Betracht kommenden Mitgliedstaats zu beantragen.
-(3) Der Untersuchungsrichter hat auf Antrag der Staatsanwaltschaft nach § 18 die Übergabehaft über die betroffene Person unter sinngemäßer Anwendung der Bestimmungen des § 29 ARHG zu verhängen, soweit dies nicht unzulässig erscheint, und die Justizbehörde des in Betracht kommenden Mitgliedstaats unter Anschluss einer Sachverhaltsdarstellung zu befragen, ob gegen die betroffene Person ein Europäischer Haftbefehl erlassen werden wird. Für die Erlassung eines solchen Haftbefehls ist eine angemessene Frist mit dem Hinweis zu setzen, dass bei deren fruchtlosem Ablauf ein Verzicht auf die Übergabe angenommen und die betroffene Person freigelassen werden wird. Die Frist darf in keinem Fall 40 Tage ab Festnahme der betroffenen Person überschreiten. Nach ungenütztem Ablauf der Frist ist die betroffene Person unverzüglich freizulassen, es sei denn, dass die Staatsanwaltschaft sogleich die Verhängung der Untersuchungshaft beantragt.
+(2) Besteht Anlass für ein Anbot der Übergabe, so hat die Staatsanwaltschaft die Einleitung eines Übergabeverfahrens, die Vernehmung der betroffenen Person durch das Gericht und die Befragung der Justizbehörde des in Betracht kommenden Mitgliedstaats zu beantragen.
+(3) Das Gericht hat auf Antrag der Staatsanwaltschaft nach § 18 die Übergabehaft über die betroffene Person unter sinngemäßer Anwendung der Bestimmungen des § 29 ARHG zu verhängen, soweit dies nicht unzulässig erscheint, und die Justizbehörde des in Betracht kommenden Mitgliedstaats unter Anschluss einer Sachverhaltsdarstellung zu befragen, ob gegen die betroffene Person ein Europäischer Haftbefehl erlassen werden wird. Für die Erlassung eines solchen Haftbefehls ist eine angemessene Frist mit dem Hinweis zu setzen, dass bei deren fruchtlosem Ablauf ein Verzicht auf die Übergabe angenommen und die betroffene Person freigelassen werden wird. Die Frist darf in keinem Fall 40 Tage ab Festnahme der betroffenen Person überschreiten. Nach ungenütztem Ablauf der Frist ist die betroffene Person unverzüglich freizulassen, es sei denn, dass die Staatsanwaltschaft sogleich die Verhängung der Untersuchungshaft beantragt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40051993","since":"2004-05-01"} -->
@@ -198,31 +196,31 @@ Anbot der Übergabe
 (2) Für die Übergabehaft gelten die Bestimmungen über die Auslieferungshaft nach § 29 ARHG sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40088405","since":"2007-06-30","amended_by":"BGBl. I Nr. 38/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40095343","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Prüfung des Europäischen Haftbefehls
+**Prüfung des Europäischen Haftbefehls**
 § 19. (1) Die Voraussetzungen für eine Übergabe sind an Hand des Inhalts des Europäischen Haftbefehls zu prüfen. Eine Verdachtsprüfung ist nur im Umfang des § 33 Abs. 2 ARHG vorzunehmen.
-(2) Ist der Untersuchungsrichter der Ansicht, dass der Inhalt des Europäischen Haftbefehls und die sonst von der ausstellenden Justizbehörde zur Verfügung gestellten Angaben nicht ausreichen, um über die Übergabe entscheiden zu können, so hat er von der ausstellenden Justizbehörde unverzüglich die erforderlichen zusätzlichen Angaben zu verlangen. Für das Einlangen der zusätzlichen Angaben ist eine angemessene Frist zu bestimmen. Die Entscheidungsfristen nach den §§ 20 und 21 bleiben dadurch unverändert.
-(3) Ist die rechtliche Würdigung als Straftat nach Anhang I, Teil A, offensichtlich fehlerhaft oder hat die betroffene Person dagegen begründete Einwände erhoben, so hat der Untersuchungsrichter nach Abs. 2 vorzugehen, wenn sonst die Übergabe unzulässig wäre.
+(2) Ist das Gericht der Ansicht, dass der Inhalt des Europäischen Haftbefehls und die sonst von der ausstellenden Justizbehörde zur Verfügung gestellten Angaben nicht ausreichen, um über die Übergabe entscheiden zu können, so hat es von der ausstellenden Justizbehörde unverzüglich die erforderlichen zusätzlichen Angaben zu verlangen. Für das Einlangen der zusätzlichen Angaben ist eine angemessene Frist zu bestimmen. Die Entscheidungsfristen nach den §§ 20 und 21 bleiben dadurch unverändert.
+(3) Ist die rechtliche Würdigung als Straftat nach Anhang I, Teil A, offensichtlich fehlerhaft oder hat die betroffene Person dagegen begründete Einwände erhoben, so hat das Gericht nach Abs. 2 vorzugehen, wenn sonst die Übergabe unzulässig wäre.
 (4) Die Vollstreckung des Europäischen Haftbefehls ist auf Grund von Einwänden der betroffenen Person abzulehnen, wenn ihre Übergabe die in Art. 6 des Vertrags über die Europäische Union anerkannten Grundsätze verletzen würde oder objektive Anhaltspunkte dafür vorliegen, dass der Haftbefehl zum Zweck der Verfolgung oder Bestrafung der betroffenen Person aus Gründen ihres Geschlechts, ihrer Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache oder politischen Überzeugung oder sexuellen Ausrichtung erlassen worden ist oder die Stellung dieser Person aus einem dieser Gründe sonst beeinträchtigt würde. Eine Prüfung der Einwände kann unterbleiben, wenn die betroffene Person die Einwände vor den zuständigen Justizbehörden des Ausstellungsstaats, vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Gemeinschaften hätte geltend machen können.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40051995","since":"2004-05-01"} -->
+<!-- {"label":"§ 20","id":"NOR40095344","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Vereinfachte Übergabe
-§ 20. (1) Der Untersuchungsrichter hat die betroffene Person bei der Vernehmung zum Europäischen Haftbefehl über die Möglichkeit einer vereinfachten Übergabe zu belehren. Im Übrigen gilt § 32 Abs. 1 bis 3 ARHG sinngemäß.
-(2) Hat sich die betroffene Person zu gerichtlichem Protokoll mit der Vollstreckung des Europäischen Haftbefehls einverstanden erklärt und eingewilligt, ohne Durchführung eines förmlichen Verfahrens übergeben zu werden, so hat der Untersuchungsrichter, soweit die Voraussetzungen für eine Übergabe vorliegen, sogleich den Beschluss über die Anordnung der Übergabe zu verkünden und eine schriftliche Ausfertigung unverzüglich dem Betroffenen und der Staatsanwaltschaft zuzustellen. Die Ausfertigung hat den zu Grunde liegenden Europäischen Haftbefehl zu bezeichnen und darauf hinzuweisen, dass mit dieser vereinfachten Übergabe keine Spezialitätswirkungen verbunden sind. In diesem Beschluss ist auch über einen allfälligen Aufschub der Übergabe zu entscheiden. Liegen die Voraussetzungen für eine Übergabe nicht vor, so ist nach § 21 vorzugehen.
-(3) Gegen einen Beschluss nach Abs. 2 steht der betroffenen Person und der Staatsanwaltschaft die binnen 3 Tagen ab Bekanntmachung des Beschlusses einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu (§ 114 StPO). Die Beschwerde hat aufschiebende Wirkung. Über eine Beschwerde gegen den Beschluss auf Übergabe hat der Gerichtshof zweiter Instanz binnen 40 Tagen nach Einwilligung der betroffenen Person zu entscheiden.
-(4) Der Untersuchungsrichter hat die ausstellende Justizbehörde binnen 10 Tagen nach Einwilligung der betroffenen Person über den Verfahrensstand zu unterrichten oder ihr unverzüglich eine Ausfertigung des rechtskräftigen Beschlusses als Entscheidung über den Europäischen Haftbefehl zu übermitteln.
+**Vereinfachte Übergabe**
+§ 20. (1) Das Gericht hat die betroffene Person bei der Vernehmung zum Europäischen Haftbefehl über die Möglichkeit einer vereinfachten Übergabe zu belehren. Im Übrigen gilt § 32 Abs. 1 bis 3 ARHG sinngemäß.
+(2) Hat sich die betroffene Person zu gerichtlichem Protokoll mit der Vollstreckung des Europäischen Haftbefehls einverstanden erklärt und eingewilligt, ohne Durchführung eines förmlichen Verfahrens übergeben zu werden, so hat das Gericht, soweit die Voraussetzungen für eine Übergabe vorliegen, sogleich den Beschluss über die Anordnung der Übergabe zu verkünden und eine schriftliche Ausfertigung unverzüglich dem Betroffenen und der Staatsanwaltschaft zuzustellen. Die Ausfertigung hat den zu Grunde liegenden Europäischen Haftbefehl zu bezeichnen und darauf hinzuweisen, dass mit dieser vereinfachten Übergabe keine Spezialitätswirkungen verbunden sind. In diesem Beschluss ist auch über einen allfälligen Aufschub der Übergabe zu entscheiden. Liegen die Voraussetzungen für eine Übergabe nicht vor, so ist nach § 21 vorzugehen.
+(3) Gegen einen Beschluss nach Abs. 2 steht der betroffenen Person und der Staatsanwaltschaft die binnen 3 Tagen ab Bekanntmachung des Beschlusses einzubringende Beschwerde an das Oberlandesgericht zu. Die Beschwerde hat aufschiebende Wirkung. Über eine Beschwerde gegen den Beschluss auf Übergabe hat das Oberlandesgericht binnen 40 Tagen nach Einwilligung der betroffenen Person zu entscheiden.
+(4) Das Gericht hat die ausstellende Justizbehörde binnen 10 Tagen nach Einwilligung der betroffenen Person über den Verfahrensstand zu unterrichten oder ihr unverzüglich eine Ausfertigung des rechtskräftigen Beschlusses als Entscheidung über den Europäischen Haftbefehl zu übermitteln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40051996","since":"2004-05-01"} -->
+<!-- {"label":"§ 21","id":"NOR40095345","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Entscheidung über die Übergabe
-§ 21. (1) Der Untersuchungsrichter hat über die Bewilligung oder Ablehnung der Übergabe der betroffenen Person binnen 30 Tagen nach deren Festnahme durch Beschluss zu entscheiden, der schriftlich auszufertigen ist. Die Verfahrensvorschriften über die Zulässigkeit der Auslieferung nach § 31 Abs. 1 erster Satz, Abs. 2 bis 5 und Abs. 6 erster bis fünfter Satz ARHG gelten sinngemäß.
-(2) Wurde über die betroffene Person auf Grund eines Europäischen Haftbefehls die Übergabehaft nach § 18 verhängt, so ist über die Vollstreckung des Europäischen Haftbefehls binnen 60 Tagen rechtskräftig zu entscheiden. Kann diese Frist insbesondere auf Grund der besonderen Schwierigkeiten des Falles nicht eingehalten werden, so hat der Untersuchungsrichter die ausstellende Justizbehörde darüber vor Ablauf der Frist in Kenntnis zu setzen. In diesem Fall verlängert sich die Entscheidungsfrist um weitere 30 Tage.
+**Entscheidung über die Übergabe**
+§ 21. (1) Das Gericht hat über die Bewilligung oder Ablehnung der Übergabe der betroffenen Person binnen 30 Tagen nach deren Festnahme durch Beschluss zu entscheiden, der schriftlich auszufertigen ist. Die Verfahrensvorschriften über die Zulässigkeit der Auslieferung nach § 31 Abs. 1 erster Satz, Abs. 2 bis 5 und Abs. 6 erster bis fünfter Satz ARHG gelten sinngemäß.
+(2) Wurde über die betroffene Person auf Grund eines Europäischen Haftbefehls die Übergabehaft nach § 18 verhängt, so ist über die Vollstreckung des Europäischen Haftbefehls binnen 60 Tagen rechtskräftig zu entscheiden. Kann diese Frist insbesondere auf Grund der besonderen Schwierigkeiten des Falles nicht eingehalten werden, so hat das Gericht die ausstellende Justizbehörde darüber vor Ablauf der Frist in Kenntnis zu setzen. In diesem Fall verlängert sich die Entscheidungsfrist um weitere 30 Tage.
 (3) Über die nach Abs. 2 letzter Satz verlängerte Frist hinaus darf die Übergabehaft nur aufrecht erhalten werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Prüfung der Voraussetzungen einer Vollstreckung des Haftbefehls im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist. Die Fristen nach § 18 Abs. 2 bleiben unberührt.
-(4) Eine Ausfertigung des rechtskräftigen Beschlusses hat der Untersuchungsrichter der ausstellenden Justizbehörde unverzüglich als Entscheidung über den Europäischen Haftbefehl zu übermitteln.
+(4) Eine Ausfertigung des rechtskräftigen Beschlusses hat das Gericht der ausstellenden Justizbehörde unverzüglich als Entscheidung über den Europäischen Haftbefehl zu übermitteln.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40051997","since":"2004-05-01"} -->
@@ -233,34 +231,33 @@ Entscheidung über die Übergabe
 (3) Diese Entscheidungen sind allen beteiligten Mitgliedstaaten bekannt zu geben.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40051998","since":"2004-05-01"} -->
+<!-- {"label":"§ 23","id":"NOR40095346","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Zusammentreffen eines Europäischen Haftbefehls mit einem
-Auslieferungsersuchen
+**Zusammentreffen eines Europäischen Haftbefehls mit einem Auslieferungsersuchen**
 § 23. (1) Liegen ein Europäischer Haftbefehl und zumindest ein Auslieferungsersuchen eines Drittstaats vor, so hat der Bundesminister für Justiz unter Abwägung aller Umstände nach § 22 Abs. 1 und nach Maßgabe der anwendbaren völkerrechtlichen Vereinbarungen zu entscheiden, ob dem Europäischen Haftbefehl oder dem Auslieferungsersuchen der Vorrang einzuräumen ist.
-(2) Das Gericht hat über die Vollstreckung des Europäischen Haftbefehls zu entscheiden und den Beschluss der ausstellenden Justizbehörde mit dem Hinweis zu übermitteln, dass über den Vorrang des Europäischen Haftbefehls der Bundesminister für Justiz entscheiden wird. Das Gericht hat die Akten zusammen mit dem nach den Bestimmungen des ARHG zu fassenden Beschluss über die Zulässigkeit der Auslieferung oder der Zustimmung zur vereinfachten Auslieferung dem Bundesministerium für Justiz vorzulegen. Die Verständigung des Ausstellungsstaats von der Entscheidung des Bundesministers für Justiz erfolgt durch den Untersuchungsrichter.
+(2) Das Gericht hat über die Vollstreckung des Europäischen Haftbefehls zu entscheiden und den Beschluss der ausstellenden Justizbehörde mit dem Hinweis zu übermitteln, dass über den Vorrang des Europäischen Haftbefehls der Bundesminister für Justiz entscheiden wird. Das Gericht hat die Akten zusammen mit dem nach den Bestimmungen des ARHG zu fassenden Beschluss über die Zulässigkeit der Auslieferung oder der Zustimmung zur vereinfachten Auslieferung dem Bundesministerium für Justiz vorzulegen. Die Verständigung des Ausstellungsstaats von der Entscheidung des Bundesministers für Justiz erfolgt durch das Gericht.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40059164","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40095347","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Durchführung der Übergabe
+**Durchführung der Übergabe**
 § 24. (1) Für die Durchführung der Übergabe der betroffenen Person gilt § 36 ARHG nach Maßgabe der folgenden Bestimmungen. Hinsichtlich der Notwendigkeit von Reisedokumenten gilt § 7 ARHG.
-(2) Erfolgt die Übergabe an einen Nachbarstaat oder liegen bereits die erforderlichen Durchlieferungsbewilligungen vor, so hat der Untersuchungsrichter unter gleichzeitiger Verständigung der ausstellenden Justizbehörde anzuordnen, dass die betroffene Person binnen 10 Tagen nach Rechtskraft der Bewilligung der Übergabe an einem bestimmten Grenzübergang oder vereinbarten Übergabeort den Behörden des Nachbarstaats übergeben wird. In allen übrigen Fällen hat der Untersuchungsrichter die ausstellende Justizbehörde unverzüglich schriftlich aufzufordern, die betroffene Person binnen 10 Tagen ab Rechtskraft der Bewilligung der Übergabe zu übernehmen sowie Zeitpunkt und Ort der Abholung vorzuschlagen. Diese Aufforderung ist auch dem Bundesministerium für Inneres (Bundeskriminalamt) unverzüglich zu übermitteln.
-(3) Wird die betroffene Person nicht binnen 10 Tagen ab Rechtskraft der Bewilligung der Übergabe übernommen, so ist sie freizulassen, es sei denn, dass binnen dieser Frist ein späterer Übergabetermin vereinbart wurde oder Umstände vorliegen, die sich dem Einfluss der beteiligten Mitgliedstaaten entziehen. Liegen solche Umstände vor, so hat der Untersuchungsrichter die ausstellende Justizbehörde abermals im Sinne des Abs. 2 schriftlich aufzufordern, die betroffene Person binnen 10 Tagen ab Wegfall des Hindernisses zu übernehmen und einen Vorschlag für die Übergabe zu erstatten. Wird die Person nicht binnen dieser Frist übernommen, so ist sie freizulassen.
-(4) Die Ausfolgung von Gegenständen im Zusammenhang mit der Vollstreckung eines Europäischen Haftbefehls richtet sich nach § 25 ARHG, soweit diese Gegenstände nicht zur persönlichen Habe der betroffenen Person gehören. Unterliegen im Inland befindliche Gegenstände dem Verfall oder der Einziehung, so dürfen diese Gegenstände dem Ausstellungsstaat nur unter der Bedingung übergeben werden, dass sie spätestens nach Abschluss des Strafverfahrens kostenlos zurückgegeben werden.
+(2) Erfolgt die Übergabe an einen Nachbarstaat oder liegen bereits die erforderlichen Durchlieferungsbewilligungen vor, so hat das Gericht unter gleichzeitiger Verständigung der ausstellenden Justizbehörde anzuordnen, dass die betroffene Person binnen 10 Tagen nach Rechtskraft der Bewilligung der Übergabe an einem bestimmten Grenzübergang oder vereinbarten Übergabeort den Behörden des Nachbarstaats übergeben wird. In allen übrigen Fällen hat das Gericht die ausstellende Justizbehörde unverzüglich schriftlich aufzufordern, die betroffene Person binnen 10 Tagen ab Rechtskraft der Bewilligung der Übergabe zu übernehmen sowie Zeitpunkt und Ort der Abholung vorzuschlagen. Diese Aufforderung ist auch dem Bundesministerium für Inneres (Bundeskriminalamt) unverzüglich zu übermitteln.
+(3) Wird die betroffene Person nicht binnen 10 Tagen ab Rechtskraft der Bewilligung der Übergabe übernommen, so ist sie freizulassen, es sei denn, dass binnen dieser Frist ein späterer Übergabetermin vereinbart wurde oder Umstände vorliegen, die sich dem Einfluss der beteiligten Mitgliedstaaten entziehen. Liegen solche Umstände vor, so hat das Gericht die ausstellende Justizbehörde abermals im Sinne des Abs. 2 schriftlich aufzufordern, die betroffene Person binnen 10 Tagen ab Wegfall des Hindernisses zu übernehmen und einen Vorschlag für die Übergabe zu erstatten. Wird die Person nicht binnen dieser Frist übernommen, so ist sie freizulassen.
+(4) Die Ausfolgung von Gegenständen im Zusammenhang mit der Vollstreckung eines Europäischen Haftbefehls richtet sich nach §§ 25 und 41 ARHG, soweit diese Gegenstände nicht zur persönlichen Habe der betroffenen Person gehören. Unterliegen im Inland befindliche Gegenstände dem Verfall oder der Einziehung, so dürfen diese Gegenstände dem Ausstellungsstaat nur unter der Bedingung übergeben werden, dass sie spätestens nach Abschluss des Strafverfahrens kostenlos zurückgegeben werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40052000","since":"2004-05-01"} -->
+<!-- {"label":"§ 25","id":"NOR40095348","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Aufschub der Übergabe
-§ 25. (1) Der Untersuchungsrichter hat die Übergabe der betroffenen Person aufzuschieben, wenn
+**Aufschub der Übergabe**
+§ 25. (1) Das Gericht hat auf Antrag der betroffenen Person oder der Staatsanwaltschaft oder von Amts wegen die Übergabe aufzuschieben, wenn
 - 1. die betroffene Person nicht transportfähig ist oder ernsthafte Gründe für die Annahme vorliegen, dass die Durchführung der Übergabe eine Gefährdung für Leib oder Leben der betroffenen Person nach sich ziehen könnte,
-- 2. die Wiederaufnahme des Übergabeverfahrens bewilligt wurde,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 112/2007)
 - 3. sich die betroffene Person in Untersuchungshaft befindet,
 - 4. die Anwesenheit der auf freiem Fuß befindlichen Person für ein inländisches Strafverfahren unbedingt erforderlich ist,
 - 5. die betroffene Person in finanzbehördlicher Untersuchungshaft zu halten ist, oder
 - 6. an der betroffenen Person eine von einem Gericht oder einer Verwaltungsbehörde verhängte Freiheitsstrafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme zu vollziehen ist.
-(2) Wird von der Verfolgung oder von der Vollstreckung wegen Übergabe abgesehen (§ 34 Abs. 2 Z 2 StPO, §§ 4 und 157 Abs. 1 des Strafvollzugsgesetzes) und sind alle Aufschubsgründe nach Abs. 1 weggefallen, so ist die Person nach Maßgabe des § 24 unverzüglich zu übergeben.
+(2) Wird von der Verfolgung oder von der Vollstreckung wegen Übergabe abgesehen (§ 192 Abs. 1 Z 2 StPO, §§ 4 und 157 Abs. 1 des Strafvollzugsgesetzes) und sind alle Aufschubsgründe nach Abs. 1 weggefallen, so ist die Person nach Maßgabe des § 24 unverzüglich zu übergeben.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40052001","since":"2004-05-01"} -->
@@ -278,7 +275,7 @@ Aufschub der Übergabe
 (4) Besteht Anlass eine bedingte Übergabe aus einem anderen Mitgliedstaat zu erwirken, hat das Gericht auf Antrag der Staatsanwaltschaft mit der vollstreckenden Justizbehörde eine schriftliche Vereinbarung nach Abs. 3 abzuschließen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40052002","since":"2004-05-01"} -->
+<!-- {"label":"§ 27","id":"NOR40095349","since":"2008-01-01"} -->
 
 Wiederaufnahme des Übergabeverfahrens
 § 27. (1) Der Untersuchungsrichter (§ 68 Abs. 3 StPO) hat ohne Durchführung einer Verhandlung den nach § 21 gefassten Beschluss aufzuheben, wenn neue Tatsachen oder Beweismittel hervorkommen, die allein oder in Verbindung mit dem vollstreckten Europäischen Haftbefehl erhebliche Bedenken gegen die Richtigkeit des Beschlusses hervorrufen. Das weitere Verfahren richtet sich nach den §§ 19 und 21. Der Untersuchungsrichter, der über die Wiederaufnahme entscheidet, hat die weiteren Verfügungen in diesem Übergabeverfahren zu treffen.
@@ -291,14 +288,14 @@ Wiederaufnahme des Übergabeverfahrens
 § 28. Kosten, die durch die Vollstreckung des Europäischen Haftbefehls im Inland entstehen, hat die Republik Österreich zu tragen. Alle sonstigen Kosten, einschließlich der Kosten der bedingten Übergabe, gehen zu Lasten des Ausstellungsstaats.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40059165","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40095350","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Vierter Abschnitt
-Erwirkung der Vollstreckung eines Europäischen Haftbefehls
-Fahndung
-§ 29. (1) Das Gericht entscheidet auf Antrag der Staatsanwaltschaft über die Erlassung eines Europäischen Haftbefehls und hat gegebenenfalls die Ausschreibung der gesuchten Person im Schengener Informationssystem nach Art. 95 SDÜ im Weg der zuständigen Sicherheitsbehörden zu veranlassen, wenn Anlass für die Einleitung einer Fahndung zur Festnahme einer gesuchten Person in zumindest einem Mitgliedstaat besteht. Kann durch eine Ausschreibung im Schengener Informationssystem die Fahndung nicht in allen Mitgliedstaaten erreicht werden, so sind auch die Dienste der Internationalen Kriminalpolizeilichen Organisation- INTERPOL in Anspruch zu nehmen.
-(2) Das Gericht hat auf Antrag der Staatsanwaltschaft den Europäischen Haftbefehl unmittelbar der zuständigen vollstreckenden Justizbehörde zu übermitteln, wenn der Aufenthaltsort der gesuchten Person in einem Mitgliedstaat bekannt ist oder bestimmte Anhaltspunkte für einen solchen Aufenthaltsort bestehen.
-(3) Macht ein Mitgliedstaat die Vollstreckung eines Europäischen Haftbefehls, der von einer österreichischen Justizbehörde gegen eine Person erlassen wird, die Staatsangehörige dieses Mitgliedstaats ist oder ihren Wohnsitz oder ständigen Aufenthalt in diesem Mitgliedstaat hat, von der Zusicherung abhängig, dass die von der Übergabe betroffene Person nach ihrer Anhörung zum Vollzug einer vom österreichischen Gericht verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in diesen Mitgliedstaat rücküberstellt wird, so hat der Untersuchungsrichter auf Antrag der Staatsanwaltschaft diese Zusicherung abzugeben, wenn weiterhin Anlass besteht, den Europäischen Haftbefehl in diesem Mitgliedstaat zu vollstrecken. Diese Zusicherung ist für die österreichischen Justizbehörden bindend.
+**Vierter Abschnitt**
+**Erwirkung der Vollstreckung eines Europäischen Haftbefehls**
+**Fahndung**
+§ 29. (1) Die Staatsanwaltschaft ordnet auf Grund einer gerichtlichen Bewilligung die Festnahme mittels eines Europäischen Haftbefehls an und veranlasst gegebenenfalls die Ausschreibung der gesuchten Person im Schengener Informationssystem gemäß Art. 95 SDÜ im Wege der zuständigen Sicherheitsbehörden, wenn Anlass für die Einleitung einer Personenfahndung zur Festnahme in zumindest einem Mitgliedstaat besteht. Kann durch eine Ausschreibung im Schengener Informationssystem die Fahndung nicht in allen Mitgliedstaaten erreicht werden, so sind auch die Dienste der Internationalen Kriminalpolizeilichen Organisation- INTERPOL in Anspruch zu nehmen.
+(2) Die Staatsanwaltschaft hat den Europäischen Haftbefehl unmittelbar der zuständigen vollstreckenden Justizbehörde zu übermitteln, wenn der Aufenthaltsort der gesuchten Person in einem Mitgliedstaat bekannt ist oder bestimmte Anhaltspunkte für einen solchen Aufenthaltsort bestehen.
+(3) Macht ein Mitgliedstaat die Vollstreckung eines Europäischen Haftbefehls, der von einer österreichischen Justizbehörde gegen eine Person erlassen wird, die Staatsangehörige dieses Mitgliedstaats ist oder ihren Wohnsitz oder ständigen Aufenthalt in diesem Mitgliedstaat hat, von der Zusicherung abhängig, dass die von der Übergabe betroffene Person nach ihrer Anhörung zum Vollzug einer vom österreichischen Gericht verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in diesen Mitgliedstaat rücküberstellt wird, so hat das Gericht auf Antrag der Staatsanwaltschaft diese Zusicherung abzugeben, wenn weiterhin Anlass besteht, den Europäischen Haftbefehl in diesem Mitgliedstaat zu vollstrecken. Diese Zusicherung ist für die österreichischen Justizbehörden bindend.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40052005","since":"2004-05-01"} -->
@@ -309,7 +306,7 @@ Fahndung
 (3) Wenn Mitgliedstaaten den Europäischen Haftbefehl auch in anderen als ihren eigenen Amtssprachen akzeptieren, hat der Bundesminister für Justiz dies durch Verordnung zu verlautbaren.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40095351","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 31","id":"NOR40095352","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
 **Spezialität und weitere Übergabe oder Weiterlieferung**
 § 31. (1) Eine Person, die auf Grund eines von einer österreichischen Justizbehörde erlassenen Europäischen Haftbefehls an Österreich übergeben wurde, darf ohne die Zustimmung des Vollstreckungsstaats wegen einer vor ihrer Übergabe begangenen anderen Handlung, auf die sich der Europäische Haftbefehl nicht erstreckt hat, weder verfolgt noch verurteilt noch einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme unterworfen noch auf Grund eines weiteren Europäischen Haftbefehls an einen anderen Mitgliedstaat übergeben werden. Eine Weiterlieferung an einen Drittstaat bedarf immer der Zustimmung des Vollstreckungsstaats.
@@ -433,14 +430,14 @@ Fahndung
 (4) Die §§ 38 und 66 des Strafgesetzbuches gelten sinngemäß.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40052018","since":"2004-05-01"} -->
+<!-- {"label":"§ 43","id":"NOR40095353","since":"2008-01-01"} -->
 
 Behandlung einlangender Ersuchen
 § 43. (1) Ersuchen um Vollstreckung strafgerichtlicher Entscheidungen eines anderen Mitgliedstaats sind vom Bundesministerium für Justiz unmittelbar oder im Wege der Staatsanwaltschaft dem zuständigen Gerichtshof erster Instanz (§ 44 Abs. 1) zuzuleiten.
 (2) Der Bundesminister für Justiz kann in jeder Lage des Verfahrens von sich aus oder auf Antrag des Gerichtshofes erster Instanz von dem um Übernahme der Vollstreckung ersuchenden Staat eine Ergänzung der vorgelegten Unterlagen verlangen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40052019","since":"2004-05-01"} -->
+<!-- {"label":"§ 44","id":"NOR40095354","since":"2008-01-01"} -->
 
 Zuständigkeit und Verfahren
 § 44. (1) Über das Ersuchen um Vollstreckung und die Anpassung der Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme entscheidet der im § 26 Abs. 1 ARHG bezeichnete Gerichtshof erster Instanz durch einen Senat von drei Richtern (§ 13 Abs. 3 StPO) mit Beschluss. Gegen diesen Beschluss steht dem öffentlichen Ankläger und dem Betroffenen die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz offen.
@@ -462,11 +459,11 @@ Zuständigkeit und Verfahren
 (4) Die Sicherstellungsentscheidung wird nur vollstreckt, wenn sie von einer Bescheinigung in der im Anhang III bezeichneten Form begleitet ist. Ist die Bescheinigung unvollständig oder entspricht sie offensichtlich nicht der Sicherstellungsentscheidung, so kann der ausstellenden Justizbehörde eine Frist zur Vervollständigung oder Berichtigung gesetzt werden, sofern die vorhandenen Unterlagen für die Entscheidung über die Vollstreckung der Sicherstellungsentscheidung nicht ausreichend sind.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40052021","since":"2005-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40095414","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Zuständigkeit und Verfahren
-§ 46. (1) Über die Vollstreckung der Sicherstellungsentscheidung eines anderen Mitgliedstaats entscheidet der Gerichtshof erster Instanz, in dessen Sprengel sich der Vermögensgegenstand oder das Beweismittel befindet. Gegen diesen Beschluss steht dem öffentlichen Ankläger und den Betroffenen die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz offen. Der Beschwerde kommt keine aufschiebende Wirkung zu. Die ausstellende Justizbehörde ist von der Einbringung einer Beschwerde sowie vom Ausgang des Beschwerdeverfahrens zu verständigen.
-(2) Das Verfahren richtet sich nach den Vorschriften der Strafprozessordnung. Einem Ersuchen um Einhaltung bestimmter, davon abweichender Formvorschriften und Verfahren ist jedoch zu entsprechen, wenn diese mit den Grundsätzen des österreichischen Strafverfahrensrechts vereinbar sind.
+**Zuständigkeit und Verfahren**
+§ 46. (1) Über die Vollstreckung der Sicherstellungsentscheidung eines anderen Mitgliedstaats entscheidet das Landesgericht, in dessen Sprengel sich der Vermögensgegenstand oder das Beweismittel befindet. Die ausstellende Justizbehörde ist von der Einbringung einer Beschwerde sowie vom Ausgang des Beschwerdeverfahrens zu verständigen.
+(2) Einem Ersuchen um Vollstreckung einer Sicherstellungsentscheidung, das ein vom österreichischen Strafverfahrensrecht abweichendes Vorgehen erfordert, ist zu entsprechen, wenn dies mit dem Strafverfahren und seinen Grundsätzen gemäß den Bestimmungen des 1. Hauptstückes der StPO vereinbar ist.
 (3) Das Gericht entscheidet so bald wie möglich über die Sicherstellungsentscheidung, nach Möglichkeit innerhalb von 24 Stunden nach deren Erhalt, und teilt seine Entscheidung der ausstellenden Justizbehörde mit.
 
 ## § 47
@@ -480,10 +477,10 @@ Zuständigkeit und Verfahren
 (2) In Abgaben-, Steuer-, Zoll- und Devisenstrafsachen kann die Vollstreckung der Sicherstellungsentscheidung nicht mit der Begründung abgelehnt werden, dass nach österreichischem Recht nicht dieselbe Art von Abgaben oder Steuern oder keine Abgaben-, Steuern-, Zoll- oder Devisenbestimmungen derselben Art wie nach dem Recht des Ausstellungsstaats vorgesehen sind.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40052023","since":"2005-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40095415","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Aufschub der Vollstreckung
-§ 48. (1) Die Vollstreckung einer Sicherstellungsentscheidung ist aufzuschieben, wenn der Vermögensgegenstand oder das Beweismittel bereits im Zuge eines im Inland anhängigen Verfahrens beschlagnahmt oder mittels einstweiliger Verfügung sichergestellt worden ist.
+**Aufschub der Vollstreckung**
+§ 48. (1) Die Vollstreckung einer Sicherstellungsentscheidung ist aufzuschieben, wenn der Vermögensgegenstand oder das Beweismittel bereits im Zuge eines im Inland anhängigen Verfahrens beschlagnahmt oder sichergestellt worden ist.
 (2) Wird die Beschlagnahme oder Sicherstellung im inländischen Verfahren aufgehoben, so ist unverzüglich über die Vollstreckung der Sicherstellungsentscheidung zu entscheiden.
 (3) Die Vollstreckung einer Sicherstellungsentscheidung kann aufgeschoben werden, solange der Zweck laufender Ermittlungen durch sie gefährdet wäre.
 
@@ -494,10 +491,10 @@ Aufschub der Vollstreckung
 § 49. Ist der Sicherstellungsentscheidung kein Ersuchen um Übergabe des Beweismittels oder um Vollstreckung einer Verfalls- oder Einziehungsentscheidung unter Anschluss der zu vollstreckenden Entscheidung angeschlossen, so ist die Beschlagnahme oder Sicherstellung bis zur Entscheidung über ein das Beweismittel oder den Vermögensgegenstand betreffendes Rechtshilfeersuchen des Ausstellungsstaats aufrecht zu erhalten, soweit die Voraussetzungen für die Beschlagnahme oder Sicherstellung nach diesem Abschnitt fortbestehen. Im Übrigen ist nach § 58 dritter Satz ARHG vorzugehen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40052025","since":"2005-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40095416","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Verständigungspflicht
-§ 50. Erweist sich die Vollstreckung einer Sicherstellungsentscheidung als unzulässig, tatsächlich unmöglich oder ist die Vollstreckung aufzuschieben, so hat der Untersuchungsrichter die ausstellende Justizbehörde davon unverzüglich zu verständigen. Gleiches gilt für die Erhebung eines Rechtsmittels gegen die Vollstreckung und für die vollzogene Vollstreckung der Sicherstellungsentscheidung.
+**Verständigungspflicht**
+§ 50. Erweist sich die Vollstreckung einer Sicherstellungsentscheidung als unzulässig, tatsächlich unmöglich oder ist die Vollstreckung aufzuschieben, so hat das Gericht die ausstellende Justizbehörde davon unverzüglich zu verständigen. Gleiches gilt für die Erhebung eines Rechtsmittels gegen die Vollstreckung und für die vollzogene Vollstreckung der Sicherstellungsentscheidung.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40052026","since":"2005-01-01"} -->
@@ -895,13 +892,14 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (3) Das Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe kann von jedem Mitgliedstaat gestellt werden und hat die im Formblatt Anhang IV angeführten Angaben zu enthalten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40052036","since":"2004-05-01"} -->
+<!-- {"label":"§ 61","id":"NOR40095417","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Bildung einer gemeinsamen Ermittlungsgruppe im Inland
-§ 61. (1) Erweist sich in einem inländischen Strafverfahren die Bildung einer gemeinsamen Ermittlungsgruppe als erforderlich (§ 60 Abs. 2) und sollen im Inland Erhebungen durchgeführt werden, an denen die Beteiligung von Beamten anderer Mitgliedstaaten zweckmäßig ist, so hat der Untersuchungsrichter auf Antrag der Staatsanwaltschaft den in Betracht kommenden Justizbehörden der anderen Mitgliedstaaten im unmittelbaren Geschäftsverkehr die Bildung einer gemeinsamen Ermittlungsgruppe vorzuschlagen. Dieser Vorschlag hat auch an die zuständige österreichische Sicherheitsbehörde zu ergehen, die weitere Mitglieder vorschlagen kann, und ist dem Leiter der Staatsanwaltschaft und dem Präsidenten des Gerichtshofs erster Instanz sowie dem zu Eurojust entsandten nationalen Mitglied zur Kenntnis zu bringen.
-(2) Über ein Ersuchen eines Mitgliedstaats um Bildung einer gemeinsamen Ermittlungsgruppe entscheidet der Untersuchungsrichter auf Antrag der Staatsanwaltschaft.
-(3) Eine im Inland tätig werdende gemeinsame Ermittlungsgruppe ist vom Untersuchungsrichter zu leiten und organisatorisch zu unterstützen. Ihre Befugnisse richten sich nach den im Inland geltenden Vorschriften über das strafgerichtliche Verfahren.
+**Bildung einer gemeinsamen Ermittlungsgruppe im Inland**
+§ 61. (1) Erweist sich in einem inländischen Strafverfahren die Bildung einer gemeinsamen Ermittlungsgruppe als erforderlich (§ 60 Abs. 2) und sollen im Inland Ermittlungen durchgeführt werden, an denen die Beteiligung von Beamten anderer Mitgliedstaaten zweckmäßig ist, so hat die Staatsanwaltschaft den in Betracht kommenden Justizbehörden der anderen Mitgliedstaaten im unmittelbaren Geschäftsverkehr die Bildung einer gemeinsamen Ermittlungsgruppe vorzuschlagen. Dieser Vorschlag hat auch an die zuständige österreichische Sicherheitsbehörde zu ergehen, die weitere Mitglieder vorschlagen kann, und ist dem Leiter der Staatsanwaltschaft und dem zu Eurojust entsandten nationalen Mitglied zur Kenntnis zu bringen.
+(2) Über ein Ersuchen eines Mitgliedstaats um Bildung einer gemeinsamen Ermittlungsgruppe entscheidet die Staatsanwaltschaft.
+(3) Eine im Inland tätig werdende gemeinsame Ermittlungsgruppe ist von der Staatsanwaltschaft zu leiten und organisatorisch zu unterstützen. Ihre Befugnisse richten sich nach den im Inland geltenden Vorschriften über das Strafverfahren.
 (4) Personen, die nicht Vertreter der zuständigen Behörden eines Mitgliedstaats sind, ist die Teilnahme an einer gemeinsamen Ermittlungsgruppe im Inland zu gestatten, wenn alle Mitglieder der gemeinsamen Ermittlungsgruppe zustimmen und sonst die Voraussetzungen für eine Rechtshilfeleistung in Anwesenheit dieser Personen vorliegen. Der Leiter kann ausländische Beamte von der Anwesenheit bei bestimmten Ermittlungshandlungen ausschließen, wenn die Durchführung ansonsten erheblich erschwert oder der Erfolg gefährdet wäre.
+(5) Von Anordnungen auf Bildung einer gemeinsamen Ermittlungsgruppe im Inland und deren Ergebnis hat die Staatsanwaltschaft dem Bundesministerium für Justiz unter Anschluss einer Darstellung des zugrunde liegenden Sachverhalts zu berichten.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40052037","since":"2004-05-01"} -->
@@ -951,10 +949,10 @@ Bildung einer gemeinsamen Ermittlungsgruppe im Inland
 § 67. Das nationale Mitglied darf an Eurojust und andere nationale Mitglieder Informationen in jenem Umfang weitergeben, in dem die Leistung von Rechtshilfe in Strafsachen nach den geltenden österreichischen Bestimmungen und völkerrechtlichen Vereinbarungen zulässig ist.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40052043","since":"2004-05-01"} -->
+<!-- {"label":"§ 68","id":"NOR40095418","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Ersuchen von Eurojust
-§ 68. (1) Beabsichtigt die Staatsanwaltschaft, einem begründeten Ersuchen des Kollegiums von Eurojust um Übernahme oder Übertragung der Strafverfolgung, um Vornahme einer Koordinierung zwischen den zuständigen Behörden der Mitgliedstaaten, um Bildung einer gemeinsamen Ermittlungsgruppe oder um Übermittlung von erforderlichen Informationen nicht stattzugeben, so ist nach § 8 Abs. 1 des Staatsanwaltschaftsgesetzes (StAG), BGBl. Nr. 164/1986, vorzugehen. Das Gericht hat eine solche Ablehnung mit Beschluss auszusprechen, gegen den der Staatsanwaltschaft die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zusteht. Eine rechtskräftige Ablehnung ist dem Bundesministerium für Justiz mitzuteilen.
+**Ersuchen von Eurojust**
+§ 68. (1) Beabsichtigt die Staatsanwaltschaft, einem begründeten Ersuchen des Kollegiums von Eurojust um Übernahme oder Übertragung der Strafverfolgung, um Vornahme einer Koordinierung zwischen den zuständigen Behörden der Mitgliedstaaten, um Bildung einer gemeinsamen Ermittlungsgruppe oder um Übermittlung von erforderlichen Informationen nicht stattzugeben, so ist nach § 8 Abs. 1 des Staatsanwaltschaftsgesetzes (StAG), BGBl. Nr. 164/1986, vorzugehen. Das Gericht hat auf Antrag der Staatsanwaltschaft eine solche Ablehnung mit Beschluss auszusprechen. Eine rechtskräftige Ablehnung ist dem Bundesministerium für Justiz mitzuteilen.
 (2) Die Ablehnung eines Ersuchens ist gegenüber Eurojust immer zu begründen, sofern dies nicht österreichische Sicherheitsinteressen beeinträchtigen oder den Zweck laufender Ermittlungen oder die Sicherheit von Personen gefährden würde.
 
 ## § 69
@@ -966,57 +964,57 @@ Ersuchen von Eurojust
 § 69. Das Europäische Justizielle Netz (EJN) dient der Erleichterung des unmittelbaren Behördenverkehrs und der Zusammenarbeit zwischen Justizbehörden der Mitgliedstaaten durch aktive Vermittlung und Herstellung von direkten Kontakten unter Einschaltung der zuständigen Kontaktstellen anderer Mitgliedstaaten.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40052045","since":"2004-05-01"} -->
+<!-- {"label":"§ 70","id":"NOR40095419","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Einrichtung von Kontaktstellen
-§ 70. (1) Bei den Gerichtshöfen erster Instanz am Sitz der Oberlandesgerichte und beim Bundesministerium für Justiz werden Kontaktstellen des Europäischen Justiziellen Netzes eingerichtet.
-(2) Die Präsidenten der Oberlandesgerichte haben dem Bundesministerium für Justiz jeweils Richter bekannt zu geben, die für die Erfüllung der Aufgaben einer Kontaktstelle geeignet sind. Die Namhaftmachung der österreichischen Kontaktstellen beim Europäischen Justiziellen Netz erfolgt durch den Bundesminister für Justiz.
+**Einrichtung von Kontaktstellen**
+§ 70. (1) Bei den Staatsanwaltschaften am Sitz der Oberstaatsanwaltschaft oder bei den Landesgerichten am Sitz der Oberlandesgerichte und beim Bundesministerium für Justiz werden Kontaktstellen des Europäischen Justiziellen Netzes eingerichtet.
+(2) Die Oberstaatsanwaltschaften und die Präsidenten der Oberlandesgerichte haben dem Bundesministerium für Justiz jeweils Staatsanwälte oder Richter bekannt zu geben, die für die Erfüllung der Aufgaben einer Kontaktstelle geeignet sind. Die Namhaftmachung der österreichischen Kontaktstellen beim Europäischen Justiziellen Netz erfolgt durch den Bundesminister für Justiz.
 (3) Die Gerichte und Staatsanwaltschaften haben die Kontaktstellen in ihrer Arbeit zu unterstützen und sich der Kontaktstellen zur Erleichterung der justiziellen Zusammenarbeit, insbesondere zur Einholung kurzer Auskünfte über die ausländische Rechtslage sowie von Informationen über den Fortgang ausländischer Straf- und Rechtshilfeverfahren zu bedienen, soweit diese Auskünfte nicht im unmittelbaren Behördenverkehr mit der befassten ausländischen Behörde erlangt werden konnten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40052046","since":"2004-05-01"} -->
+<!-- {"label":"§ 71","id":"NOR40095420","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Fünfter Abschnitt
-Kontrollierte Lieferung
-Allgemeiner Grundsatz
-§ 71. Die kontrollierte Lieferung ist der Transport von verkehrsbeschränkten oder verbotenen Waren aus dem oder durch das Bundesgebiet, ohne dass die Staatsanwaltschaft verpflichtet wäre, nach § 34 Abs. 1 StPO vorzugehen.
+**Fünfter Abschnitt**
+**Kontrollierte Lieferung**
+**Allgemeiner Grundsatz**
+§ 71. Die kontrollierte Lieferung ist der Transport von verkehrsbeschränkten oder verbotenen Waren aus dem oder durch das Bundesgebiet, soweit die Staatsanwaltschaft berechtigt wäre, gemäß § 99 Abs. 4 StPO vorzugehen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40052047","since":"2004-05-01"} -->
+<!-- {"label":"§ 72","id":"NOR40095421","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Zuständigkeit und Verfahren
-§ 72. (1) Zur Entscheidung über eine kontrollierte Lieferung durch Österreich ist die Staatsanwaltschaft zuständig, in deren Sprengel die Grenze voraussichtlich überschritten wird oder von deren Sprengel die kontrollierte Lieferung ausgehen soll.
+**Zuständigkeit und Verfahren**
+§ 72. (1) Zur Entscheidung über eine kontrollierte Lieferung durch Österreich ist die Staatsanwaltschaft zuständig, in deren Sprengel die Grenze voraussichtlich überschritten wird oder von deren Sprengel die kontrollierte Lieferung ausgehen soll. Bestehen keine Anhaltspunkte im Hinblick auf den Ort des geplanten Grenzübertritts, so ist die Staatsanwaltschaft Wien zuständig. Die Kriminalpolizei hat die zuständige Staatsanwaltschaft unverzüglich von einer geplanten kontrollierten Lieferung zu verständigen.
 (2) Auf Ersuchen eines Mitgliedstaats oder im Einvernehmen mit einem anderen Mitgliedstaat ist eine kontrollierte Lieferung durch Österreich oder aus Österreich in einen Mitgliedstaat zu bewilligen, wenn
 - 1. die der kontrollierten Lieferung oder dem ausländischen Strafverfahren zu Grunde liegenden Taten die Voraussetzungen für die Erlassung eines Europäischen Haftbefehls erfüllen, und
 - 2. durch die kontrollierte Lieferung die Aufklärung solcher Straftaten oder die Ausforschung eines an der Begehung der strafbaren Handlungen nicht bloß untergeordnet Beteiligten gefördert wird.
 (3) Eine kontrollierte Lieferung ist zu untersagen, wenn
 - 1. sie wegen der besonderen Beschaffenheit der Waren oder der Tätergruppe eine ernste Gefahr für Leben, Gesundheit, körperliche Unversehrtheit oder Freiheit einer Person bewirken könnte,
-- 2. sie gegen § 25 StPO verstoßen würde, oder
+- 2. sie gegen § 5 Abs. 3 StPO verstoßen würde, oder
 - 3. die weitere Überwachung des Transports sowie ein Zugriff im anderen Staat nicht sichergestellt erscheint.
-(4) Die kontrollierte Lieferung durch das oder aus dem Bundesgebiet ist von österreichischen Behörden zu übernehmen und zu leiten. Sie ist so zu gestalten, dass ein Zugriff auf die Verdächtigen und die Waren jederzeit möglich ist. Die Durchführung einer kontrollierten Lieferung durch oder in Begleitung von Beamten ist nur unter Beachtung der Grundsätze des § 25 StPO zu bewilligen.
+(4) Die kontrollierte Lieferung durch das oder aus dem Bundesgebiet ist von österreichischen Behörden zu übernehmen und zu leiten. Sie ist so zu gestalten, dass ein Zugriff auf die Verdächtigen und die Waren jederzeit möglich ist. Die Durchführung einer kontrollierten Lieferung durch oder in Begleitung von Beamten ist nur unter Beachtung der Grundsätze des § 5 Abs. 3 StPO zu bewilligen.
 (5) Nach Abschluss der kontrollierten Lieferung hat die Staatsanwaltschaft zu prüfen, ob Anlass besteht, jenen Staat, in dem die Verdächtigen betreten wurden, um die Übernahme der Strafverfolgung zu ersuchen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40052048","since":"2004-05-01"} -->
+<!-- {"label":"§ 73","id":"NOR40095422","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Sechster Abschnitt
-Verdeckte Ermittlungen
-Voraussetzungen
-§ 73. (1) Der Einsatz eines verdeckt oder unter falscher Identität handelnden Beamten eines Mitgliedstaats im Inland ist nur auf Grund einer vor Beginn des Einsatzes erteilten Bewilligung jenes Gerichtshofes erster Instanz, in dessen Sprengel der Einsatz voraussichtlich beginnen soll, und nur auf Grund eines Ersuchens einer Justizbehörde eines Mitgliedstaats zulässig, die diesen Einsatz in einem bereits eingeleiteten Strafverfahren oder Ermittlungsverfahren bewilligt hat.
-(2) Der Einsatz eines ausländischen verdeckten Ermittlers im Inland ist zu bewilligen, wenn
+**Sechster Abschnitt**
+**Verdeckte Ermittlungen**
+**Voraussetzungen**
+§ 73. (1) Der Einsatz eines verdeckt oder unter falscher Identität handelnden Beamten eines Mitgliedstaats im Inland ist nur auf Grund einer vor Beginn des Einsatzes erfolgten Anordnung jener Staatsanwaltschaft, in deren Sprengel der Einsatz voraussichtlich beginnen soll, und nur auf Grund eines Ersuchens einer Justizbehörde eines Mitgliedstaats zulässig, die diesen Einsatz in einem bereits eingeleiteten Strafverfahren oder Ermittlungsverfahren bewilligt hat.
+(2) Der Einsatz eines ausländischen verdeckten Ermittlers im Inland ist anzuordnen, wenn
 - 1. die dem ausländischen Strafverfahren zu Grunde liegenden Taten die Voraussetzungen für die Erlassung eines Europäischen Haftbefehls erfüllen, und
 - 2. die Aufklärung der Taten ohne die geplanten Ermittlungshandlungen aussichtslos oder wesentlich erschwert wäre.
 (3) Der Einsatz darf nur für jenen Zeitraum angeordnet werden, der zur Erreichung seines Zwecks voraussichtlich erforderlich ist, längstens jedoch für einen Monat. Eine neuerliche Anordnung ist nur zulässig, soweit die Voraussetzungen fortbestehen und auf Grund bestimmter Tatsachen anzunehmen ist, dass die weitere Durchführung Erfolg haben werde. Sobald die Voraussetzungen für die weitere Durchführung wegfallen oder der Zweck der Ermittlungshandlungen nicht mehr erreicht wird oder voraussichtlich nicht mehr erreicht werden kann, ist der Einsatz sofort zu beenden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40052049","since":"2004-05-01"} -->
+<!-- {"label":"§ 74","id":"NOR40095423","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Durchführung der verdeckten Ermittlung
-§ 74. (1) Der ausländische verdeckte Ermittler ist ausschließlich durch das Bundesministerium für Inneres (Bundeskriminalamt) zu führen und zu überwachen. Dieser Behörde ist der Beschluss über die Bewilligung nach den Bestimmungen der Verschlusssachenordnung, BGBl. II Nr. 256/1998, zu übermitteln.
-(2) Der verdeckte Ermittler hat die österreichischen Rechtsvorschriften, insbesondere § 25 StPO zu beachten und allen Anordnungen österreichischer Behörden Folge zu leisten. Die näheren Bedingungen seines Einsatzes sowie die erteilten Anordnungen (Abs. 1) sind in enger Zusammenarbeit mit der ersuchenden Behörde festzulegen und in den bewilligenden Beschluss des Gerichts aufzunehmen.
-(3) Der verdeckte Ermittler ist berechtigt, Informationen zu sammeln und Kontakt zu Tatverdächtigen oder anderen Personen in deren Umfeld herzustellen. Ergibt sich im Rahmen der verdeckten Ermittlung der Verdacht neuer Straftaten, so hat der verdeckte Ermittler ehest möglich, jedoch unter Bedachtnahme auf seine eigene Sicherheit und den Fortgang der Ermittlungen, Anzeige (§§ 24, 84 Abs. 3 StPO) an die den Einsatz leitende Behörde zu erstatten. Die durch den Einsatz erlangten Ermittlungsergebnisse sind in einem Bericht festzuhalten, der dem bewilligenden Gericht vorzulegen ist; darin ist auch auszuführen, welche Scheingeschäfte der verdeckte Ermittler vorgenommen hat.
-(4) Soweit es für die Aufklärung der Straftat unerlässlich ist, ist der verdeckte Ermittler berechtigt, Urkunden, die über seine Identität als Beamter täuschen, im Rechtsverkehr zur Erfüllung des Ermittlungszwecks zu gebrauchen. Ein solcher Gebrauch ist zu dokumentieren. Wohnungen oder andere vom Hausrecht geschützte Räume dürfen verdeckte Ermittler nur im Einverständnis mit dem Inhaber betreten. Dieses Einverständnis darf nicht durch Täuschung über eine Zutrittsberechtigung herbeigeführt werden.
-(5) Die Vornahme eines Scheingeschäftes, das ist der Versuch oder die scheinbare Ausführung von Straftaten durch einen verdeckten Ermittler, soweit diese im Erwerben, Ansichbringen, Besitzen, Ein-, Aus- oder Durchführen von Gegenständen oder Vermögenswerten bestehen, die entfremdet wurden, aus einem Verbrechen herrühren oder der Begehung eines solchen gewidmet sind oder deren Besitz absolut verboten ist, ist nur zur Aufklärung eines Verbrechens (§ 17 Abs. 1 StGB) und nur insoweit zulässig, als dadurch weder der Beschuldigte noch andere Personen zur Unternehmung, Fortsetzung oder Vollendung einer Straftat verleitet werden (§ 25 StPO).
+**Durchführung der verdeckten Ermittlung**
+§ 74. (1) Der ausländische verdeckte Ermittler ist ausschließlich durch das Bundesministerium für Inneres (Bundeskriminalamt) zu führen und zu überwachen. Die Staatsanwaltschaft hat dieser Behörde die Anordnung einer verdeckten Ermittlung nach den Bestimmungen der Verschlusssachenordnung, BGBl. II Nr. 256/1998, zu übermitteln.
+(2) Der verdeckte Ermittler darf nur auf Grund der österreichischen Gesetze handeln. Er hat das Prinzip der Gesetz- und Verhältnismäßigkeit (§ 5 StPO) zu wahren. Eine Tatprovokation (§ 5 Abs. 3 StPO) ist unzulässig. Die näheren Bedingungen für den Einsatz eines verdeckten Ermittlers sind in enger Zusammenarbeit mit der ersuchenden Behörde festzulegen und in die Anordnung der Staatsanwaltschaft aufzunehmen. Sie sind ebenso wie Auskünfte und Mitteilungen, die durch die verdeckte Ermittlung erlangt werden, in einem Bericht (§ 100 StPO) oder einem Amtsvermerk (§ 95 StPO) festzuhalten.
+(3) Der verdeckte Ermittler ist berechtigt, Informationen zu sammeln und Kontakt zu Tatverdächtigen oder anderen Personen in deren Umfeld herzustellen. Ergibt sich im Rahmen der verdeckten Ermittlung der Verdacht neuer Straftaten, so hat der verdeckte Ermittler ehest möglich, jedoch unter Bedachtnahme auf seine eigene Sicherheit und den Fortgang der Ermittlungen, Anzeige (§§ 2 Abs. 1, 78 Abs. 1 StPO) an die den Einsatz leitende Behörde zu erstatten. Die durch den Einsatz erlangten Ermittlungsergebnisse sind in einem Bericht festzuhalten, der der anordnenden Staatsanwaltschaft vorzulegen ist; darin ist auch auszuführen, welche Scheingeschäfte der verdeckte Ermittler vorgenommen hat.
+(4) Für ausländische verdeckte Ermittler, die kriminalpolizeiliche Organe (§ 129 Z 2 StPO) sind, gelten die Bestimmungen der §§ 131 Abs. 2 letzter Satz, Abs. 4 und 132 StPO.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 112/2007)
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40052050","since":"2004-05-01"} -->
@@ -1034,11 +1032,12 @@ Durchführung der verdeckten Ermittlung
 (4) Soweit dem zuzustellenden Schriftstück eine Rechtsbelehrung nicht angeschlossen ist, muss im Schriftstück oder in einem beigefügten Vermerk jene Stelle bezeichnet werden, die dem Zustellempfänger auf sein Verlangen Auskünfte über seine Rechte und Pflichten im Zusammenhang mit der Zustellung des Schriftstücks erteilen kann.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40052051","since":"2004-05-01"} -->
+<!-- {"label":"§ 76","id":"NOR40095424","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
-Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe
-§ 76. (1) Sind im Rahmen eines inländischen Strafverfahrens Ermittlungen in einem oder mehreren Mitgliedstaaten durchzuführen, die Anlass zur Bildung einer gemeinsamen Ermittlungsgruppe geben, so kann der Untersuchungsrichter auf Antrag der Staatsanwaltschaft nach Maßgabe des § 60 Abs. 2 die zuständigen Justizbehörden dieser Mitgliedstaaten um die Bildung einer gemeinsamen Ermittlungsgruppe ersuchen.
+**Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe**
+§ 76. (1) Sind im Rahmen eines inländischen Strafverfahrens Ermittlungen in einem oder mehreren Mitgliedstaaten durchzuführen, die Anlass zur Bildung einer gemeinsamen Ermittlungsgruppe geben, so kann die Staatsanwaltschaft nach Maßgabe des § 60 Abs. 2 die zuständigen Justizbehörden dieser Mitgliedstaaten um die Bildung einer gemeinsamen Ermittlungsgruppe ersuchen.
 (2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Mitgliedstaat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zu Grunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter die Geltung der österreichischen Gesetze fallenden Straftat dient.
+(3) Über das Ergebnis der Teilnahme hat die Staatsanwaltschaft dem Bundesministerium für Justiz unter Anschluss einer Darstellung des zugrunde liegenden Sachverhalts zu berichten.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40095425","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
