@@ -3632,14 +3632,14 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 **Außerkrafttreten**
 § 106. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
 - 1. Das Kreditwesengesetz, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 407/1993, mit Ausnahme des § 35a;
-- 2. (Verfassungsbestimmung) § 35a des Kreditwesengesetzes, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 407/1993;
+- 2. (Anm.: Durch Art. 2 § 2 Abs. 1 Z 16, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 - 3. die Artikel II und III des Bundesgesetzes BGBl. Nr. 325/1986;
 - 4. das Bankagentengesetz BGBl. Nr. 251/1932;
 - 5. das Geldinstitutezentralegesetz, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 10/1991;
 - 6. das Bundesgesetz über die Geschäftsaufsicht, BGBl. Nr. 204/1934;
 - 7. das Rekonstruktionsgesetz, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 325/1986;
 - 8. das Bundesgesetz betreffend den Verkauf von Aktien verstaatlichter Banken, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 323/1987, mit Ausnahme des § 3;
-- 9. (Verfassungsbestimmung) § 3 des Bundesgesetzes betreffend den Verkauf von Aktien verstaatlichter Banken, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 323/1987;
+- 9. (Anm.: Durch Art. 2 § 2 Abs. 1 Z 16, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 - 10. Artikel XVII und Artikel XVIII § 1 Abs. 1, § 6 und § 9 Abs. 2 Z 6 des Bundesgesetzes über die Neuordnung des Kindschaftsrechts BGBl. Nr. 403/1977;
 - 11. die Eventualverpflichtungsverordnung, BGBl. Nr. 676/1986;
 - 12. die Liquiditätsverordnung, BGBl. Nr. 677/1986;
@@ -3661,7 +3661,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
 (2) § 1 Abs. 4, § 2 Z 6, 7 und 9, § 8 Abs. 1 bis 4, 6 und 7, § 9 bis § 19, § 20 Abs. 8, § 22 Abs. 3 Z 1 lit. b letzter Halbsatz, Z 2 lit. g letzter Halbsatz, Z 6 zweiter und dritter Halbsatz, Z 7 letzter Halbsatz, Abs. 9 und 10, § 23 Abs. 9 Z 3 lit. a und b, § 77 Abs. 4, § 93 Abs. 7, § 94 Abs. 10, § 98 Abs. 2 Z 1 und 2, § 99 Z 1 und 2 und § 103 Z 7, 8 und 9 lit. a sublit. cc treten mit Inkrafttreten des EWR-Abkommens *1), frühestens mit dem 1. Jänner 1994, in Kraft.
-(3) (Verfassungsbestimmung) § 38 Abs. 5 tritt mit dem 1. Jänner 1994 in Kraft.
+(3) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 49, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (3a) § 97 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 445/1996 tritt mit 1. Jänner 1994 in Kraft.
 (4) § 76 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 tritt mit 31. Dezember 1994 in Kraft.
 (5) § 2 Z 5, § 8, § 10 Abs. 8, § 12 Abs. 7, § 14 Abs. 7, § 15 Abs. 2 und 3, § 17 Abs. 2, § 22 Abs. 3 Z 1 lit. b, Z 2 lit. g, Z 6 und 7, Abs. 9 Z 2 und Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 treten mit Inkrafttreten des Beitritts zur Europäischen Union *2) in Kraft.
@@ -3693,7 +3693,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (27) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 2 Z 57, § 4 Abs. 1, 3 und 5 bis 7, § 5, § 6, § 7 Abs. 1 und 2, § 8 Abs. 1, 2, 3 und 5, § 9 Abs. 2, 3 und 5 bis 8, § 9a Abs. 3 und 4, § 10 Abs. 2 bis 8, § 11 Abs. 1, 3 und 4, § 13 Abs. 2 und 3, § 15, § 16, § 17, § 20 Abs. 1 bis 3 und 5 bis 8, § 21 Abs. 1 und 3, § 22 Abs. 3, 6b, 6c, 7, 9 und 10, § 22b Abs. 4, § 22e Abs. 3 bis 5, § 25 Abs. 1 Z 5, Abs. 7 Z 1 und 2, Abs. 10 Z 9, Abs. 12 und 14, § 26 Abs. 3 Z 1 und 5, § 26a Abs. 4 und 6, § 26b Abs. 2 Z 2 und Abs. 3 bis 7, § 27 Abs. 3 Z 1, Abs. 10 und 11, § 30 Abs. 8 und 8a, § 41 Abs. 5 und 8, § 42 Abs. 3 und 4 Z 1, § 43 Abs. 2, § 44, § 59a Abs. 2, § 60 Abs. 3, § 61 Abs. 2, § 63a, § 65 Abs. 4, § 69, § 69a, § 70, § 70a, § 71 Abs. 1 und 2, § 73, § 74 Abs. 1 bis 3 und 5 bis 8, § 75 Abs. 1 und 3 bis 6, § 76, § 77 Abs. 1, 2, 4 bis 6 und der Entfall von Abs. 8, § 77a Abs. 1, 2 und Abs. 3 Z 1, § 78 Abs. 4, § 79, § 80, der Entfall von § 81, § 82 Abs. 2, 3, 5 und 6, § 83 Abs. 1, § 90 Abs. 2 Z 2 und Abs. 5, § 91, § 92 Abs. 10, § 93 Abs. 3, 9 und 10, § 93a Abs. 8, § 93b Abs. 5, § 93c, § 94 Abs. 1 und 2, § 97 Abs. 1, § 98, § 99, § 99a Abs. 1 und 2 und § 103c Z 1 bis 12, Anlage 2 zu § 43 Teil 1 Z 7 unter dem Strich passivseitig sowie die Anlage zu § 73 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
 (28) § 26b Abs. 3 und Abs. 4, § 70 Abs. 1 Z 3 und Z 4 letzter Halbsatz, § 70a Abs. 2, § 77a Abs. 1 erster Satz und § 79 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten nicht in Kraft.
 (29) § 26b Abs. 3 und Abs. 4, § 70 Abs. 1 Z 3 und Z 4 letzter Halbsatz, § 70a Abs. 2, § 77a Abs. 1 erster Satz, § 78 Abs. 8 und 9 und § 79 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 1. April 2002 in Kraft.
-(30) (Verfassungsbestimmung) § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 1. April 2002 in Kraft.
+(30) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 49, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (31) § 1 Abs. 1 Z 20, § 2 Z 58, § 3 Abs. 6, § 5 Abs. 4, § 9 Abs. 1, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 2. April 2002 in Kraft und § 103 Z 21 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 außer Kraft.
 (32) § 1 Abs. 1 Z 21, § 2 Z 59, § 3 Abs. 6 und 7, § 5 Abs. 5, § 69, § 70 Abs. 4, § 93 Abs. 2a Z 3 und 4 und § 93 Abs. 3d Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (33) Die Bestimmungen der §§ 30 Abs. 2a und 5 sowie 73 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2002 treten mit 1. September 2002 in Kraft.
