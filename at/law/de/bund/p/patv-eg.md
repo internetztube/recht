@@ -96,10 +96,10 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 175/1998)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12031413","since":"1979-02-15"} -->
+<!-- {"label":"§ 11","id":"NOR40093510","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Unterbrechung des Anfechtungsverfahrens**
-§ 11. (Verfassungsbestimmung) Ein vor dem Österreichischen Patentamt anhängiges Verfahren auf Nichtigerklärung eines europäischen Patentes ist von Amts wegen insoweit zu unterbrechen, als ein dieselbe Sache betreffendes Einspruchsverfahren (Art. 99 EPÜ) vor dem Europäischen Patentamt anhängig ist oder anhängig gemacht wird. Das unterbrochene Verfahren ist nach rechtskräftigem Abschluß des Einspruchsverfahrens auf Antrag fortzusetzen, wenn vom Europäischen Patentamt eine Entscheidung in der Sache selbst nicht gefällt wurde. Andernfalls ist das Verfahren auf Antrag oder von Amts wegen einzustellen.
+§ 11. Ein vor dem Österreichischen Patentamt anhängiges Verfahren auf Nichtigerklärung eines europäischen Patentes ist von Amts wegen insoweit zu unterbrechen, als ein dieselbe Sache betreffendes Einspruchsverfahren (Art. 99 EPÜ) vor dem Europäischen Patentamt anhängig ist oder anhängig gemacht wird. Das unterbrochene Verfahren ist nach rechtskräftigem Abschluß des Einspruchsverfahrens auf Antrag fortzusetzen, wenn vom Europäischen Patentamt eine Entscheidung in der Sache selbst nicht gefällt wurde. Andernfalls ist das Verfahren auf Antrag oder von Amts wegen einzustellen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12031414","since":"1979-02-15"} -->
@@ -114,12 +114,6 @@ language_status: "official"
 § 13. (1) Jedermann kann beim Österreichischen Patentamt den Antrag auf Durchführung einer ergänzenden Recherche zu einer veröffentlichten europäischen Patentanmeldung oder zu einem europäischen Patent stellen. Die Recherche hat sich auf jene österreichischen Patentschriften zu erstrecken, die im Prüfstoff des Europäischen Patentamtes nicht enthalten sind, und hat vom Österreichischen Patentamt erteilte Patente zu ermitteln, die gegenüber der europäischen Patentanmeldung oder dem europäischen Patent einen älteren Anmeldetag aufweisen.
 (2) Im Patentregister ist die Durchführung einer ergänzenden Recherche anzumerken. Jedermann kann in den Recherchenbericht Einsicht nehmen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 149/2004)
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12031416","since":"1979-02-15"} -->
-
-**Übertragung europäischer Patentanmeldungen zur Bearbeitung an das Österreichische Patentamt**
-§ 14. (Verfassungsbestimmung) In Verträgen betreffend die Bearbeitung europäischer Patentanmeldungen durch das Österreichische Patentamt, die gemäß Abschnitt IV Nr. 1 und 2 des Zentralisierungsprotokolles zwischen dem Präsidenten des Europäischen Patentamtes und dem Bundesminister für Handel, Gewerbe und Industrie abgeschlossen werden, können insbesondere die Art, der Ursprung und die Anzahl der europäischen Patentanmeldungen, die bearbeitet werden sollen, der Zeitraum der Übertragung, das Verfahren zur Feststellung der dem Österreichischen Patentamt für die Bearbeitung der europäischen Patentanmeldungen zu ersetzenden Kosten und die Verpflichtung des Österreichischen Patentamtes festgelegt werden, die Richtlinien des Europäischen Patentamtes für europäische Recherchen und Prüfungen zu beachten.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40059585","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -155,13 +149,11 @@ language_status: "official"
 (4) § 16 Abs. 1 zweiter Satz, Abs. 4 und 5 ist sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12031421","since":"1979-02-15"} -->
+<!-- {"label":"§ 18","id":"NOR40093511","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Internationale Recherchenbehörde und mit der internationalen vorläufigen Prüfung beauftragte Behörde**
-§ 18. (1) (Verfassungsbestimmung) Die Zustimmung zur Einsetzung des Österreichischen Patentamtes als Internationale Recherchenbehörde (Art. 16 Abs. 3 lit. b PCT) oder als mit der internationalen vorläufigen Prüfung beauftragten Behörde (Art. 32 Abs. 3 PCT) erteilt der Bundesminister für Handel, Gewerbe und Industrie.
-(2) Nach dem Inkrafttreten des EPÜ für die Republik Österreich kann der Bundesminister für Handel, Gewerbe und Industrie die Zustimmung erteilen, wenn die Voraussetzungen nach Abs. 3 oder nach dem Zentralisierungsprotokoll gegeben sind.
-(3) (Verfassungsbestimmung) In einem Vertrag zwischen dem Präsidenten des Europäischen Patentamtes und dem Bundesminister für Handel, Gewerbe und Industrie kann dem Österreichischen Patentamt die selbständige Durchführung von internationalen Recherchen und internationalen vorläufigen Prüfungen nach dem PCT zugunsten von Entwicklungsländern übertragen werden.
-(4) (Verfassungsbestimmung) In den zwischen dem Generaldirektor der Weltorganisation für geistiges Eigentum und dem Bundesminister für Handel, Gewerbe und Industrie abzuschließenden Verträgen (Art. 16 Abs. 3 lit. b und Art. 32 Abs. 3 PCT) sind die die Durchführung der internationalen Recherche und der internationalen vorläufigen Prüfung betreffenden Rechte und Pflichten der Vertragsparteien, insbesondere die ausdrückliche Verpflichtung zur Anwendung und Beachtung der gemeinsamen Regeln für die Durchführung internationaler Recherchen und internationaler vorläufiger Prüfungen, festzulegen.
+§ 18. (1) Vereinbarungen gemäß Art. 16 Abs. 3 lit. b PCT dürfen nur abgeschlossen werden, wenn sie die Einsetzung des Österreichischen Patentamtes als Internationale Recherchenbehörde zugunsten von Entwicklungsländern zum Inhalt haben.
+(2) Auf die Beauftragung des Österreichischen Patentamtes mit der internationalen vorläufigen Prüfung gemäß Art. 32 Abs. 3 PCT ist Abs. 1 sinngemäß anzuwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40059589","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
