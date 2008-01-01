@@ -13,15 +13,15 @@ language_status: "official"
 # Bundesgesetz, mit dem im Zivilrecht begleitende Maßnahmen für die Einführung des Euro getroffen werden
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12040555","since":"1999-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40097083","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Erster Abschnitt**
 **Allgemeine zivil- und zivilprozeßrechtliche Begleitmaßnahmen**
 **Ersetzung des Diskont- und Lombardzinssatzes**
-§ 1. (Verfassungsbestimmung) (1) Soweit der Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (im folgenden: Diskontsatz) in dieser oder einer anderen Bezeichnung als Bezugsgröße in Bundesgesetzen oder in Verordnungen von mit Aufgaben der Bundesverwaltung betrauten Organen verwendet wird, tritt mit 1. Jänner 1999 an seine Stelle der Basiszinssatz. Der Basiszinssatz entspricht der Höhe nach zunächst dem mit 31. Dezember 1998 maßgeblichen Diskontsatz. Er verändert sich in dem Ausmaß, in dem sich der Zinssatz eines von der Bundesregierung mit Verordnung (Abs. 3) bestimmten währungspolitischen Instruments der Europäischen Zentralbank verändert, wobei Veränderungen von insgesamt weniger als 0,5 Prozentpunkten seit 1. Jänner 1999 und in der Folge seit der jeweils letzten Änderung des Basiszinssatzes außer Betracht bleiben. Die Oesterreichische Nationalbank hat solche Änderungen des Basiszinssatzes im Amtsblatt zur Wiener Zeitung unverzüglich zu verlautbaren.
-(2) Soweit der Lombardsatz der Oesterreichischen Nationalbank als Bezugsgröße in Bundesgesetzen oder in Verordnungen von mit Aufgaben der Bundesverwaltung betrauten Organen verwendet wird, tritt mit 1. Jänner 1999 an seine Stelle der Referenzzinssatz. Der Referenzzinssatz entspricht der Höhe nach zunächst dem mit 31. Dezember 1998 maßgeblichen Lombardsatz. Er verändert sich in dem Ausmaß, in dem sich der Zinssatz eines von der Bundesregierung mit Verordnung (Abs. 3) bestimmten währungspolitischen Instruments der Europäischen Zentralbank verändert, wobei Veränderungen von insgesamt weniger als 0,5 Prozentpunkten seit dem 1. Jänner 1999 und in der Folge seit der letzten Änderung des Referenzzinssatzes außer Betracht bleiben. Abs. 1 letzter Satz ist sinngemäß anzuwenden.
+§ 1. (1) Der Basiszinssatz entspricht der Höhe nach zunächst dem mit 31. Dezember 1998 maßgeblichen Diskontsatz. Er verändert sich in dem Ausmaß, in dem sich der Zinssatz eines von der Bundesregierung mit Verordnung (Abs. 3) bestimmten währungspolitischen Instruments der Europäischen Zentralbank verändert, wobei Veränderungen von insgesamt weniger als 0,5 Prozentpunkten seit 1. Jänner 1999 und in der Folge seit der jeweils letzten Änderung des Basiszinssatzes außer Betracht bleiben. Die Oesterreichische Nationalbank hat solche Änderungen des Basiszinssatzes im Amtsblatt zur Wiener Zeitung unverzüglich zu verlautbaren.
+(2) Soweit der Lombardsatz der Oesterreichischen Nationalbank als Bezugsgröße in Bundesgesetzen oder in Verordnungen von mit Aufgaben der Bundesverwaltung betrauten Organen verwendet wird, tritt mit 1. Jänner 1999 an seine Stelle der Referenzzinssatz. Er verändert sich in dem Ausmaß, in dem sich der Zinssatz eines von der Bundesregierung mit Verordnung (Abs. 3) bestimmten währungspolitischen Instruments der Europäischen Zentralbank verändert, wobei Veränderungen von insgesamt weniger als 0,5 Prozentpunkten seit dem 1. Jänner 1999 und in der Folge seit der letzten Änderung des Referenzzinssatzes außer Betracht bleiben. Abs. 1 letzter Satz ist sinngemäß anzuwenden.
 (3) Die Bundesregierung hat zur Feststellung von Veränderungen des Basis- und des Referenzzinssatzes solche währungspolitische Instrumente der Europäischen Zentralbank zu bestimmen, die nach ihrer Funktion und ihrer voraussichtlichen Entwicklung der Funktion und der Entwicklung des Diskont- bzw. Lombardsatzes am ehesten entsprechen. Vor der Erlassung der Verordnung ist die Oesterreichische Nationalbank zu hören.
-(4) Die Abs. 1 und 2 sind nicht anzuwenden, wenn die Ersetzung des Diskont- oder Lombardsatzes in Bundesgesetzen oder in Verordnungen von mit Aufgaben der Bundesverwaltung betrauten Organen anders geregelt wird.
+(4) (Anm.: Durch Art. 2 § 2 Abs. 3 Z 30, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12040556","since":"1999-01-01"} -->
@@ -147,12 +147,12 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 10 § 1
-<!-- {"label":"Art. 10 § 1","id":"NOR40023431","since":"2001-11-28","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 10 § 1","id":"NOR40094189","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Artikel X**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
 **Inkrafttreten**
-§ 1. (1) (Verfassungsbestimmung) Art. I § 1 dieses Bundesgesetzes tritt mit 1. Jänner 1999 in Kraft.
+§ 1. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 63, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes angeordnet ist, mit 1. Jänner 1999 in Kraft.
 (3) Die Aufhebung des Artikels X § 2 Abs. 3 durch das Bundesgesetz BGBl. I Nr. 41/2001 tritt rückwirkend mit 1. Jänner 1999 in Kraft.
 (3) Art. I § 9 Abs. 1 letzter Satz, §§ 14 und 15 sowie Art. X § 7 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft.
