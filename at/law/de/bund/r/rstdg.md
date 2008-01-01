@@ -1843,11 +1843,6 @@ bei besonders erschwerenden Umständen
 **Übergangsvorschriften**
 § 166. Auf Disziplinarverfahren, die vor dem 1. Jänner 1999 eingeleitet worden sind, ist bis zu deren erstinstanzlichem Abschluß § 111 in der bis zum Ablauf des 31. Dezember 1998 geltenden Fassung anzuwenden.
 
-## § 166a
-<!-- {"label":"§ 166a","id":"NOR12111936","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
-
-§ 166a. (Verfassungsbestimmung) Ein Richter, der vor dem 1. August 1996 gemäß § 83 Abs. 2 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung in den zeitlichen Ruhestand versetzt worden ist, ist nach Einholung von Besetzungsvorschlägen der Personalsenate für die Zeit ab 1. Jänner 1997 durch Ernennung zu reaktivieren. Wenn der Richter zustimmt, kann die Reaktivierung schon zu einem früheren Monatsersten, frühestens jedoch mit 1. August 1996, erfolgen. § 85 Abs. 3 zweiter Satz ist anzuwenden.
-
 ## § 166b
 <!-- {"label":"§ 166b","id":"NOR40020411","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
@@ -2343,6 +2338,13 @@ von 10 240,3€.
 (6) Abweichend vom Abs.5 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe St 2 nach Maßgabe des Abs.3, in der Gehaltsgruppe St 3 nach Maßgabe des §8 Abs.2 GehG vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe St 1 oder St 2 gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
 (7) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 7. Die Vorrückung in die Gehaltsstufe 8 erfolgt nach Maßgabe des Abs.3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Planstelle der Gehaltsgruppen I bis III gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
 
+## § 191
+<!-- {"label":"§ 191","id":"NOR40093762","since":"2008-01-01"} -->
+
+**Ergänzungszulage**
+§ 191. (1) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 2.
+(2) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 3.
+
 ## § 192
 <!-- {"label":"§ 192","id":"NOR40093763","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
@@ -2538,6 +2540,18 @@ in der Gehaltsstufe 16 .................... 52,6 €.
 (4) Gegen die Gesamtbeurteilung in einer Dienstbeschreibung der Personalkommission bei einer Oberstaatsanwaltschaft kann der Staatsanwalt binnen zwei Wochen nach Zustellung der Mitteilung Beschwerde an die Personalkommission beim Bundesministerium für Justiz erheben.
 (5) Die zum Standesausweis zu nehmende Ausfertigung der Dienstbeschreibung (§ 55 Abs. 4) ist vom Vorsitzenden der Personalkommission eigenhändig zu unterschreiben.
 (6) Der Staatsanwalt, dessen Gesamtbeurteilung für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet, ist mit der Rechtskraft der zweiten Feststellung entlassen.
+
+## § 204
+<!-- {"label":"§ 204","id":"NOR40093775","since":"2008-01-01"} -->
+
+**Disziplinarverfahren**
+§ 204. (1) Als Disziplinargericht ist zuständig:
+- 1. das Oberlandesgericht Wien für alle im Sprengel der Oberstaatsanwaltschaft Graz ernannten Staatsanwälte mit Ausnahme des Leiters und des Ersten Stellvertreters des Leiters der Oberstaatsanwaltschaft,
+- 2. das Oberlandesgericht Graz für alle im Sprengel der Oberstaatsanwaltschaft Wien ernannten Staatsanwälte mit Ausnahme des Leiters und des Ersten Stellvertreters des Leiters der Oberstaatsanwaltschaft,
+- 3. das Oberlandesgericht Linz für alle im Sprengel der Oberstaatsanwaltschaft Innsbruck ernannten Staatsanwälte mit Ausnahme des Leiters und des Ersten Stellvertreters des Leiters der Oberstaatsanwaltschaft,
+- 4. das Oberlandesgericht Innsbruck für alle im Sprengel der Oberstaatsanwaltschaft Linz ernannten Staatsanwälte mit Ausnahme des Leiters und des Ersten Stellvertreters des Leiters der Oberstaatsanwaltschaft,
+- 5. der Oberste Gerichtshof für die Mitglieder der Generalprokuratur und die Leiter sowie die Ersten Stellvertreter der Leiter der Oberstaatsanwaltschaften und die in § 205 genannten Staatsanwälte.
+(2) § 120 gilt mit der Maßgabe, dass für einen Staatsanwalt auch ein Staatsanwalt des Dienst- oder Ruhestandes als Verteidiger beigezogen oder bestellt werden kann.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40093776","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
