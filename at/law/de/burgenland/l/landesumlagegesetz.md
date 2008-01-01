@@ -19,10 +19,10 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40007597","since":"2007-01-01","amended_by":"LGBl. Nr. 10/2007"} -->
+<!-- {"label":"§ 2","id":"LBG40008456","since":"2008-01-01","amended_by":"LGBl. Nr. 38/2008"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für das Jahr 2007 mit 7,8 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe festgesetzt.
+Die Höhe der Landesumlage wird für das Jahr 2008 mit 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe und des Ausgleichs für die Abschaffung der Selbstträgerschaft festgesetzt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40005283","since":"2005-01-01","amended_by":"LGBl. Nr. 40/2005"} -->
@@ -40,9 +40,10 @@ Die Höhe der Landesumlage wird für das Jahr 2007 mit 7,8 % der ungekürzten re
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40007650","since":"2007-03-22","amended_by":"LGBl. Nr. 20/2007"} -->
+<!-- {"label":"§ 5","id":"LBG40008457","since":"2008-01-01","amended_by":"LGBl. Nr. 38/2008"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes verliert das Gesetz vom 13. Dezember 1988, LGBl. Nr. 20/1989, über die Einhebung der Landesumlage (Landesumlagegesetz) seine Wirksamkeit.
 (3) § 2 in der Fassung der Novelle LGBl. Nr. 10/2007 tritt mit 1. Jänner 2007 in Kraft.
+(4) § 2 in der Fassung der Novelle LGBl. Nr. 38/2008 tritt mit 1. Jänner 2008 in Kraft.
