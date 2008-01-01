@@ -131,7 +131,7 @@ zu leisten.
 (2) Wenn auf Grund der Bestimmung des § 2 Abs. 1 lit. c Z 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 die für die Zeit vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 zuerkannte und unter Berücksichtigung der jährlichen fiktiven Anpassungen erhöhte Leistung ab dem In-Kraft-Treten dieses Bundesgesetzes zu mindern wäre, ist der Unterschiedsbetrag als Ausgleich zu belassen. Dieser Ausgleich ist bei künftigen Erhöhungen der Leistung gemäß § 2 Abs. 1 lit. c Z 1 zweiter Satz entsprechend zu mindern. Tritt eine Änderung in der Sach- oder Rechtslage ein, die die Minderung oder Einstellung jener Leistung, an deren Stelle der Ausgleich gewährt wurde, zur Folge hätte, ist der Ausgleich entsprechend zu mindern oder einzustellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40065046","since":"2005-06-10","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40094033","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 9. (1) Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
 (2) § 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
@@ -140,7 +140,7 @@ zu leisten.
 - 1. mit 1. Dezember 2001 § 8d;
 - 2. mit 1. Jänner 2002 die §§ 2 Abs. 1 lit. c Z 1, 2a Abs. 2, 3 Abs. 2 und 4, 8b und 8c in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2001.
 (5)
-- 1. (Verfassungsbestimmung) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 tritt mit 1. Jänner 2003 in Kraft.
+(Anm.: Z 1 durch Art. 2 § 2 Abs. 2 Z 12, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 - 2. § 3 Abs. 2 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 tritt mit 1. Jänner 2003 in Kraft.
 (6) Die §§ 2 Abs. 1 lit. c Z 1, 3 Abs. 3 und 5, 8e und 8f in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 und die Aufhebung der §§ 4 und 4a treten mit 1. Juli 2005 in Kraft.
 

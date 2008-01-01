@@ -159,7 +159,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (9) Die Bestellung von Sicherheitsvertrauenspersonen berührt nicht die Verantwortlichkeit des Dienstgebers für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen. Den Sicherheitsvertrauenspersonen kann diese Verantwortlichkeit nicht rechtswirksam übertragen werden. § 15 gilt auch für Sicherheitsvertrauenspersonen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40089104","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40094198","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Aufgaben und Beteiligung der Sicherheitsvertrauenspersonen**
 § 11. (1) Die Sicherheitsvertrauenspersonen haben in allen Fragen der Sicherheit und des Gesundheitsschutzes
@@ -170,7 +170,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 - 5. auf das Vorhandensein der entsprechenden Einrichtungen und Vorkehrungen zu achten und den Dienstgeber über bestehende Mängel zu informieren,
 - 6. auf die Anwendung der gebotenen Schutzmaßnahmen zu achten,
 - 7. mit den Sicherheitsfachkräften und den Arbeitsmedizinern zusammenzuarbeiten.
-(2) (Verfassungsbestimmung) Die Sicherheitsvertrauenspersonen sind bei Ausübung ihrer in diesem Bundesgesetz geregelten Aufgaben an keine Weisungen gebunden.
+(2) Die Sicherheitsvertrauenspersonen sind bei Ausübung ihrer in diesem Bundesgesetz geregelten Aufgaben an keine Weisungen gebunden.
 (3) Die Sicherheitsvertrauenspersonen sind berechtigt, in allen Fragen der Sicherheit und des Gesundheitsschutzes beim Dienstgeber die notwendigen Maßnahmen zu verlangen, Vorschläge für die Verbesserung der Arbeitsbedingungen zu erstatten und die Beseitigung von Mängeln zu verlangen.
 (4) Der Dienstgeber ist verpflichtet, die Sicherheitsvertrauenspersonen in allen Angelegenheiten der Sicherheit und des Gesundheitsschutzes anzuhören.
 (5) Die Sicherheitsvertrauenspersonen sind zur etwaigen Hinzuziehung externer Präventivdienste im Voraus zu hören und vor der Bestellung und Abberufung von Sicherheitsfachkräften, von Arbeitsmedizinern sowie von für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständigen Personen zu informieren. Die beabsichtigte Bestellung oder Abberufung ist mit den Sicherheitsvertrauenspersonen zu beraten, außer wenn Personalvertretungsorgane errichtet sind.
@@ -937,7 +937,7 @@ zu erbringen.
 - 6. die Tätigkeiten und Bedingungen, bei denen Arbeitskleidung zur Verfügung gestellt werden muß.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40089108","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 73","id":"NOR40094199","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
@@ -947,7 +947,7 @@ zu erbringen.
 - 2. durch Inanspruchnahme externer Sicherheitsfachkräfte oder
 - 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren des Bundesministers für Wirtschaft und Arbeit enthalten ist.
 (2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse in Form einer vom Bundesminister für Wirtschaft und Arbeit gemäß § 74 ASchG anerkannten Fachausbildung nachweisen.
-(3) (Verfassungsbestimmung) Sicherheitsfachkräfte sind bei Anwendung ihrer Fachkunde weisungsfrei.
+(3) Sicherheitsfachkräfte sind bei Anwendung ihrer Fachkunde weisungsfrei.
 (4) Der Dienstgeber ist verpflichtet, den Sicherheitsfachkräften das für die Durchführung ihrer Aufgaben notwendige Hilfspersonal sowie die erforderlichen Räume, Ausstattung und Mittel zur Verfügung zu stellen.
 (5) Bei Inanspruchnahme eines sicherheitstechnischen Zentrums nach § 75 ASchG entfällt die Verpflichtung des Dienstgebers zur Beistellung des Hilfspersonals, der Ausstattung und der Mittel. Bei Inanspruchnahme externer Sicherheitsfachkräfte entfällt diese Verpflichtung des Dienstgebers insoweit, als die externen Sicherheitsfachkräfte nachweislich das erforderliche Hilfspersonal, die erforderliche Ausstattung und die erforderlichen Mittel beistellen.
 
@@ -1385,19 +1385,17 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40089116","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 107","id":"NOR40094200","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Inkrafttreten**
-§ 107. (1) (Verfassungsbestimmung) § 11 Abs. 2 und § 73 Abs. 3 treten mit 1. Juni 1999 in Kraft.
+§ 107. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juni 1999 in Kraft, soweit im 9. Abschnitt nicht anderes bestimmt wird.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor dem in Abs. 1 und 2 genannten Zeitpunkt erlassen werden, sie treten aber frühestens mit diesem Zeitpunkt in Kraft.
 (4) § 56 Abs. 1 und 2, § 63 Abs. 1 Z 2 und 3, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 2, § 90 Abs. 1 und 2, § 91 Abs. 4, § 92, § 99 Abs. 3 und § 108 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 (5) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 tritt mit 30. September 2001 in Kraft.
 (6) Es treten
 - 1. mit Ablauf des 31. Dezember 2003 außer Kraft: §§ 10 Abs. 2 zweiter Satz, 40 Abs. 6 Z 1, 2 und 5, 58 Abs. 3, 79 Abs. 3 sowie 85 Abs. 1 Z 3 und 4;
-- 2. mit 1. Jänner 2004 in Kraft: das Inhaltsverzeichnis zum
-- 7. Abschnitt, §§ 1 Abs. 3, 2 Abs. 2 und 12, 4 Abs. 2, 8 Abs. 2 Z 3 und 4 und Abs. 3, 10 Abs. 3, 14 Abs. 2 und 3, 15 Abs. 3, 30
-Abs. 2, 35 Abs. 1 Z 3, 4 und 5, Abs. 2, Abs. 4 Z 2 und 3 und Abs. 5, 40 Abs. 3 Z 1 und 2, Abs. 4 und 5, 41 Abs. 4 Z 1 und 2, 62 Abs. 5, 68 Abs. 6, 73 Abs. 1, 75 Abs. 1 bis 4 samt Überschrift, 77 Abs. 3 Z 1, 78 Abs. 1 bis 4 samt Überschrift, 80 Abs. 1 bis 3 und Abs. 4 Z 3, 84 samt Überschrift, 84a samt Überschrift, 86 Abs. 1, 87 Abs. 3, 89 Abs. 7 bis 9 (Anm.: richtig: § 89 Abs. 7), 101 Abs. 2, 104 Abs. 3 sowie 106 in der Fassung BGBl. I Nr. 131/2003.
+- 2. mit 1. Jänner 2004 in Kraft: das Inhaltsverzeichnis zum 7. Abschnitt, §§ 1 Abs. 3, 2 Abs. 2 und 12, 4 Abs. 2, 8 Abs. 2 Z 3 und 4 und Abs. 3, 10 Abs. 3, 14 Abs. 2 und 3, 15 Abs. 3, 30 Abs. 2, 35 Abs. 1 Z 3, 4 und 5, Abs. 2, Abs. 4 Z 2 und 3 und Abs. 5, 40 Abs. 3 Z 1 und 2, Abs. 4 und 5, 41 Abs. 4 Z 1 und 2, 62 Abs. 5, 68 Abs. 6, 73 Abs. 1, 75 Abs. 1 bis 4 samt Überschrift, 77 Abs. 3 Z 1, 78 Abs. 1 bis 4 samt Überschrift, 80 Abs. 1 bis 3 und Abs. 4 Z 3, 84 samt Überschrift, 84a samt Überschrift, 86 Abs. 1, 87 Abs. 3, 89 Abs. 7 bis 9 (Anm.: richtig: § 89 Abs. 7), 101 Abs. 2, 104 Abs. 3 sowie 106 in der Fassung BGBl. I Nr. 131/2003.
 (7) Das Inhaltsverzeichnis zum 7. Abschnitt, § 4 Abs. 6, § 11 Abs. 5 und 6, § 15 Abs. 2, § 25 Abs. 4, § 26 Abs. 3, § 73 Abs. 1, § 76 Abs. 2 bis 8, die Überschriften der §§ 77 und 78, § 77 Abs. 1 bis 4, § 78 Abs. 1 und 4, § 79 Abs. 1, § 84 Abs. 3 Z 4, § 85 samt Überschrift und § 102 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten mit 1. September 2007 in Kraft.
 
 ## § 108
