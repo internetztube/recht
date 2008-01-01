@@ -365,6 +365,13 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 (14) Die Oesterreichische Nationalbank ist berechtigt, den Inhalt einer gemäß Abs. 11 oder 12 verhängten Aufsichtsmaßnahme im ,Amtsblatt zur Wiener Zeitung` oder in einem sonstigen bundesweit verbreiteten Bekanntmachungsblatt zu veröffentlichen, sofern dies im Interesse der Systemsicherheit oder der Kunden von Zahlungssystemen erforderlich und nach Art und Schwere des rechtswidrigen Verhaltens gerechtfertigt ist.
 (15) Die Oesterreichische Nationalbank hat nachvollziehbar jene organisatorischen Vorkehrungen zu treffen, die zur Vermeidung von Interessenskollisionen auf Grund eigener wirtschaftlicher Tätigkeiten erforderlich sind. Insbesondere sind aus der Aufsichtstätigkeit herrührende Informationen auf die damit befassten Bediensteten einzuschränken.
 
+## Art. 8 § 44b
+<!-- {"label":"Art. 8 § 44b","id":"NOR40094696","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+
+§ 44b. (1) Die Oesterreichische Nationalbank hat im öffentlichen Interesse das Vorliegen aller jener Umstände zu beobachten, die für die Sicherung der Finanzmarktstabilität in Österreich von Bedeutung sind.
+(2) Die FMA hat Daten aller Unternehmen der Finanzbranche (§ 2 Z 7 Finanzkonglomerategesetz – FKG, BGBl. I Nr. 70/2004) sowie der Pensionskassen, die die Oesterreichische Nationalbank zur Wahrnehmung der Aufgabe gemäß Abs. 1 benötigt, dieser auf ihr Verlangen zur Verfügung zu stellen. Die Oesterreichische Nationalbank hat diese Daten in die Datenbank gemäß § 79 Abs. 4a BWG einzustellen und kann diese auch verarbeiten. Soweit dies zweckmäßig ist, können diese Daten seitens der FMA auch direkt in die Datenbank aufgenommen werden. Sind die von der Oesterreichischen Nationalbank angeforderten Daten bei der FMA nicht verfügbar, so sind sie von der FMA zu erheben, in die Datenbank gemäß § 79 Abs. 4a BWG einzustellen und ist die Oesterreichische Nationalbank hievon zu verständigen. Liegen benötigte Daten bei der FMA nicht vor, so können sie von Kreditinstituten auch durch die Oesterreichische Nationalbank direkt erhoben werden und sind diese Daten in die Datenbank gemäß § 79 Abs. 4a BWG einzustellen.
+(3) Die Oesterreichische Nationalbank hat auf dem Gebiet der Finanzmarktstabilität dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
+
 ## Art. 9 § 45
 <!-- {"label":"Art. 9 § 45","id":"NOR12056994","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
 
