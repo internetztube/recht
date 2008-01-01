@@ -168,9 +168,9 @@ einzurichten.
 (2) (Grundsatzbestimmung) Soweit § 7 des Burgenländischen Landesschulgesetzes 1937 Bestimmungen der äußeren Schulorganisation enthält, ist er außer Kraft zu setzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12127959","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
+<!-- {"label":"§ 19","id":"NOR40094122","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-§ 19. (1) (Verfassungsbestimmung) § 1 dieses Bundesgesetzes tritt mit 1. September 1994 in Kraft.
+§ 19. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 53, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Der § 2 Abs. 1, die §§ 3 bis 5, 8, 9, 12 bis 17 und der § 18 Abs. 1 treten mit 1. September 1994 in Kraft.
 (3) Der § 2 Abs. 2, die §§ 6, 7, 10, 11 und der § 18 Abs. 2 dieses Bundesgesetzes treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Die Ausführungsgesetze sind innerhalb von sechs Monaten zu erlassen.
 (4) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 136/1998 treten wie folgt in Kraft:
