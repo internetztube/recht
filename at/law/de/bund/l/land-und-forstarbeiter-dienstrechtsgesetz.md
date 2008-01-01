@@ -37,9 +37,9 @@ language_status: "official"
 § 3. Der Abschluß des Dienstvertrages ist an keine bestimmte Form gebunden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12114052","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 4","id":"NOR40093834","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Dienstschein
+**Dienstschein**
 § 4. (1) Der Dienstgeber hat dem Dienstnehmer unverzüglich nach Beginn des Dienstverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Dienstvertrag (Dienstschein) auszuhändigen.
 (2) Der Dienstschein hat folgende Angaben zu enthalten:
 - 1. Name und Anschrift des Dienstgebers,
@@ -52,7 +52,7 @@ Dienstschein
 - 8. vorgesehene Verwendung,
 - 9. Anfangsbezug (Grundlohn, weitere Entgeltbestandteile wie zB Sonderzahlungen), Fälligkeit des Entgelts,
 - 10. Ausmaß des jährlichen Erholungsurlaubes,
-- 11. vereinbarte Tagesarbeitszeit oder regelmäßige Wochenarbeitszeit des Dienstnehmers und
+- 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit des Dienstnehmers,
 - 12. Bezeichnung der auf den Dienstvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen.
 (3) Keine Verpflichtung zur Aushändigung eines Dienstscheines besteht, wenn
 - 1. die Dauer des Dienstverhältnisses höchstens einen Monat beträgt oder
@@ -90,15 +90,15 @@ Dienstschein
 (2) Läuft die Probezeit ohne Lösung des Dienstverhältnisses ab, so geht das Probedienstverhältnis mangels einer anderweitigen Vereinbarung in ein Dienstverhältnis auf unbestimmte Zeitdauer über.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40031410","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 7a","id":"NOR40093835","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Teilzeitarbeit
+**Teilzeitarbeit**
 § 7a. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit im Durchschnitt
-- 1. die gesetzliche regelmäßige Wochenarbeitszeit (§ 37 Abs. 2) oder
-- 2. eine kollektivvertraglich festgelegte kürzere regelmäßige Wochenarbeitszeit oder
-- 3. eine durch Dienstvertrag im Betrieb üblicherweise allgemein festgelegte regelmäßige Wochenarbeitszeit, die kürzer als die regelmäßige Wochenarbeitszeit gemäß Z 1 oder 2 ist,
+- 1. die gesetzliche wöchentliche Normalarbeitszeit (§ 37 Abs. 2) oder
+- 2. eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere wöchentliche Normalarbeitszeit oder
+- 3. eine durch Dienstvertrag im Betrieb üblicherweise allgemein festgelegte wöchentliche Normalarbeitszeit, die kürzer als die wöchentliche Normalarbeitszeit gemäß Z 1 oder 2 ist,
 unterschreitet.
-(2) Ausmaß und Lage der Arbeitszeit gemäß Abs. 1 und ihre Änderung sind zu vereinbaren, sofern sie nicht durch Betriebsvereinbarung festgesetzt werden.
+(2) Ausmaß und Lage der Arbeitszeit gemäß Abs. 1 und ihre Änderung sind zu vereinbaren, sofern sie nicht durch Betriebsvereinbarung festgesetzt werden. Die Änderung des Ausmaßes der Arbeitszeit bedarf der Schriftform. Eine ungleichmäßige Verteilung der Arbeitszeit auf einzelne Tage und Wochen kann im Vorhinein vereinbart werden.
 (3) Abweichend von Abs. 2 kann die Lage der Arbeitszeit vom Dienstgeber geändert werden, wenn
 - 1. dies aus objektiven, in der Art der Arbeitsleistung gelegenen Gründen sachlich gerechtfertigt ist,
 - 2. dem Dienstnehmer die Lage der Arbeitszeit für die jeweilige Woche mindestens zwei Wochen im vorhinein mitgeteilt wird, sofern Normen der kollektiven Rechtsgestaltung nicht anderes bestimmen,
@@ -108,11 +108,19 @@ unterschreitet.
 - 1. gesetzliche Regelungen, Normen der kollektiven Rechtsgestaltung oder der Dienstvertrag dies vorsehen,
 - 2. ein erhöhter Arbeitsbedarf vorliegt und
 - 3. berücksichtigungswürdige Interessen des Dienstnehmers nicht entgegenstehen.
+(4a) Für Mehrarbeitsstunden gemäß Abs. 4 gebührt ein Zuschlag von 25%. § 46 Abs. 2 ist anzuwenden.
+(4b) Mehrarbeitsstunden sind nicht zuschlagspflichtig, wenn
+- 1. sie innerhalb des Kalendervierteljahres oder eines anderen festgelegten Zeitraumes von drei Monaten, in dem sie angefallen sind, durch Zeitausgleich im Verhältnis 1:1 ausgeglichen werden;
+- 2. bei gleitender Arbeitszeit die vereinbarte Arbeitszeit innerhalb der Gleitzeitperiode im Durchschnitt nicht überschritten wird. § 42 Abs. 6 ist anzuwenden.
+(4c) Sieht der Kollektivvertrag für Vollzeitbeschäftigte eine kürzere wöchentliche Normalarbeitszeit als 40 Stunden vor und wird für die Differenz zwischen kollektivvertraglicher und gesetzlicher Normalarbeitszeit kein Zuschlag oder ein geringerer Zuschlag als nach Abs. 4a festgesetzt, sind Mehrarbeitsstunden von Teilzeitbeschäftigten im selben Ausmaß zuschlagsfrei bzw. mit dem geringeren Zuschlag abzugelten.
+(4d) Sind neben dem Zuschlag nach Abs. 4a auch andere gesetzliche oder kollektivvertragliche Zuschläge für diese zeitliche Mehrleistung vorgesehen, gebührt nur der höchste Zuschlag.
+(4e) Abweichend von Abs. 4a kann eine Abgeltung von Mehrarbeitsstunden durch Zeitausgleich vereinbart werden. Der Mehrarbeitszuschlag ist bei der Bemessung des Zeitausgleiches zu berücksichtigen oder gesondert auszuzahlen. Die Abs. 4b bis 4d sind auch auf die Abgeltung durch Zeitausgleich anzuwenden.
+(4f) Der Kollektivvertrag kann Abweichungen von Abs. 4a bis 4e zulassen.
 (5) Bei Leistung von Mehrarbeit über das vereinbarte Ausmaß findet Abs. 4 Z 3 in den Fällen des § 42 Abs. 5 keine Anwendung.
 (6) Teilzeitbeschäftigte Dienstnehmer dürfen wegen der Teilzeitarbeit gegenüber vollzeitbeschäftigten Dienstnehmern nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
 (7) Sofern in Normen der kollektiven Rechtsgestaltung oder in Dienstverträgen Ansprüche nach dem Ausmaß der Arbeitszeit bemessen werden, ist bei Teilzeitbeschäftigung die regelmäßig geleistete Mehrarbeit zu berücksichtigen, dies insbesondere bei der Bemessung der Sonderzahlungen.
 (8) Durch Normen der kollektiven Rechtsgestaltung können für spezifisch wetterabhängige Erfordernisse abweichende Regelungen von den Bestimmungen des Abs. 2 und Abs. 3 Z 2 getroffen werden.
-(9) Die Abs. 2 bis 5, 7 und 8 gelten nicht für Teilzeitbeschäftigungen nach Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221, und Väter-Karenzgesetz - VKG, BGBl. Nr. 651/1989.
+(9) Die Abs. 2 bis 4, 5 und 8 gelten nicht für Teilzeitbeschäftigungen nach Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 221, und Väter-Karenzgesetz – VKG, BGBl. Nr. 651/1989.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12099421","since":"1980-07-01"} -->
@@ -160,13 +168,13 @@ unterschreitet.
 (3) Dem Dienstnehmer, dessen Arbeitszeit beim Bund wegen Inanspruchnahme der Gleitpension auf ein im § 253c Abs. 2 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, genanntes Ausmaß vermindert wird, gebühren Urlaubszuschuß und Weihnachtsgeld in dem der Vollbeschäftigung und der Beschäftigung mit verminderter Arbeitszeit entsprechenden Ausmaß im Kalenderjahr.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12107452","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 14","id":"NOR40093836","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Deputate
+**Deputate**
 § 14. (1) Die als Teil des Entgeltes zu leistenden Naturalien (Deputate) sind in Waren einwandfreier Beschaffenheit und ortsüblicher Art und Güte zu gewähren. Die Deputate sind, sofern nicht anderes vereinbart wurde oder sofern nicht deren Art und Gebrauch eine frühere oder spätere Ausfolgung erfordern, in der Regel monatlich im vorhinein zu entrichten. Die Deputate können im Einvernehmen mit dem Dienstnehmer in Geld abgelöst werden.
 (2) Bei Gewährung von Deputaten an Landarbeiterfamilien ist auf die Anzahl der mitbeschäftigten und auch der arbeitsunfähigen Familienangehörigen sowie der noch nicht arbeitsfähigen Kinder des Dienstnehmers entsprechend Rücksicht zu nehmen.
 (3) Bei Lösung des Dienstverhältnisses vor Ablauf der vereinbarten Dauer sind die Deputate im Verhältnis der zurückgelegten Dienstzeit zu leisten; können die Deputate nicht in natura geleistet werden, so sind sie mit dem entsprechenden Geldwert zu vergüten.
-(4) Die Deputate sind den teilbeschäftigten Dienstnehmern in jenem Verhältnis zu gewähren, das dem Verhältnis der regelmäßig geleisteten Arbeitszeit zur regelmäßigen Wochenarbeitszeit entspricht.
+(4) Die Deputate sind den teilbeschäftigten Dienstnehmern in jenem Verhältnis zu gewähren, das dem Verhältnis der regelmäßig geleisteten Arbeitszeit zur wöchentlichen Normalarbeitszeit entspricht.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12099428","since":"1980-07-01"} -->
@@ -293,10 +301,10 @@ Deputate
 (2) Für Arbeiter der Österreichischen Bundesforste AG, die gemäß §13 Abs.5 des Bundesforstegesetzes, BGBl. Nr.793/1996, diesem Bundesgesetz unterliegen, ist das BMVG ohne die Maßgaben der Z1 und 2 des Abs.1 anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40061715","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40093837","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Freizeit während der Kündigungsfrist
-§ 29. (1) Bei Kündigung durch den Dienstgeber ist dem Dienstnehmer während der Kündigungsfrist auf sein Verlangen wöchentlich mindestens ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit ohne Schmälerung des Entgelts freizugeben.
+**Freizeit während der Kündigungsfrist**
+§ 29. (1) Bei Kündigung durch den Dienstgeber ist dem Dienstnehmer während der Kündigungsfrist auf sein Verlangen wöchentlich mindestens ein Fünftel der wöchentlichen Normalarbeitszeit ohne Schmälerung des Entgelts freizugeben.
 (2) Ansprüche nach Abs. 1 bestehen nicht, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
 (3) Durch Normen der kollektiven Rechtsgestaltung können abweichende Regelungen getroffen werden.
 
@@ -383,98 +391,118 @@ Freizeit während der Kündigungsfrist
 § 36a. (1) Geht ein land- und forstwirtschaftlicher Betrieb oder Betriebsteil des Bundes auf einen anderen Inhaber über, so tritt dieser als Arbeitgeber mit allen Rechten und Pflichten in die im Zeitpunkt des Überganges bestehenden Arbeitsverhältnisse ein.
 (2) Bei Betriebsübergang nach Abs. 1 sind § 3 Abs. 3 bis 6, §§ 4 bis 6 und § 16 des Arbeitsvertragsrechts-Anpassungsgesetzes-AVRAG, BGBl. Nr. 459/1993, anzuwenden.
 
-## § 37
-<!-- {"label":"§ 37","id":"NOR12117598","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40093838","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-3. ABSCHNITT
-Arbeitsschutz
-Arbeitszeit
+**3. ABSCHNITT**
+**Arbeitsschutz**
+**Regelung durch Betriebsvereinbarung**
+§ 36b. Soweit im Folgenden nicht anderes bestimmt wird, können Regelungen, zu denen der Kollektivvertrag nach diesem Bundesgesetz ermächtigt ist, durch Betriebsvereinbarung zugelassen werden, wenn der Kollektivvertrag die Betriebsvereinbarung dazu ermächtigt.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40094812","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Arbeitszeit**
 § 37. (1) Tagesarbeitszeit ist die Arbeitszeit innerhalb eines ununterbrochenen Zeitraumes von 24 Stunden. Wochenarbeitszeit ist die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
-(2) Die regelmäßige Wochenarbeitszeit darf 40 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
-(3) Die Tagesarbeitszeit darf neun Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
-(4) Der Kollektivvertrag kann zulassen, daß die Tagesarbeitszeit bei regelmäßiger Verteilung der gesamten Wochenarbeitszeit auf vier zusammenhängende Tage auf zehn Stunden ausgedehnt wird.
-(5) Wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt, kann die regelmäßige Wochenarbeitszeit durch Kollektivvertrag auf höchstens 60 Stunden, die Tagesarbeitszeit auf höchstens zwölf Stunden verlängert werden. § 42 ist nicht anzuwenden.
+(2) Die wöchentliche Normalarbeitszeit darf 40 Stunden nicht überschreiten, soweit im Folgenden nicht anderes bestimmt wird.
+(3) Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten. Der Kollektivvertrag kann eine tägliche Normalarbeitszeit von bis zu zehn Stunden zulassen. Darüber hinaus gehende Verlängerungsmöglichkeiten bleiben unberührt.
+(3a) Fällt in Verbindung mit Feiertagen die Arbeitszeit an Werktagen aus, um den Dienstnehmern eine längere zusammenhängende Freizeit zu ermöglichen, so kann die ausfallende Normalarbeitszeit auf die Werktage von höchstens 13 zusammenhängenden, die Ausfallstage einschließenden Wochen verteilt werden. Der Kollektivvertrag kann den Einarbeitungszeitraum verlängern. Die tägliche Normalarbeitszeit darf bei einem Einarbeitungszeitraum von bis zu 13 Wochen zehn Stunden nicht überschreiten.
+(4) Die Betriebsvereinbarung kann eine tägliche Normalarbeitszeit von bis zu zehn Stunden zulassen, wenn die gesamte Wochenarbeitszeit regelmäßig auf vier Tage verteilt wird. In Betrieben, in denen kein Betriebsrat errichtet ist, kann eine solche Arbeitszeiteinteilung schriftlich vereinbart werden.
+(5) Wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt, kann durch Kollektivvertrag eine wöchentliche Normalarbeitszeit von bis zu 60 Stunden und eine tägliche Normalarbeitszeit von bis zu zwölf Stunden zugelassen werden. § 42 ist nicht anzuwenden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR12117599","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 37a","id":"NOR40093839","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Durchrechnung der Arbeitszeit
-§ 37a. (1) Der Kollektivvertrag kann zulassen, daß in einzelnen Wochen eines Durchrechnungszeitraumes von bis zu 52 Wochen die regelmäßige Wochenarbeitszeit
+**Durchrechnung der Arbeitszeit**
+§ 37a. (1) Der Kollektivvertrag kann zulassen, dass in einzelnen Wochen eines Durchrechnungszeitraumes von bis zu 52 Wochen die wöchentliche Normalarbeitszeit
 - 1. bei einem Durchrechnungszeitraum von bis zu acht Wochen auf höchstens 50 Stunden,
 - 2. bei einem längeren Durchrechnungszeitraum auf höchstens 48 Stunden
-ausgedehnt wird, wenn sie innerhalb dieses Zeitraumes im Durchschnitt die in § 37 Abs. 2 festgelegte regelmäßige Wochenarbeitszeit nicht überschreitet. Der Kollektivvertrag kann einen längeren Durchrechnungszeitraum unter der Bedingung zulassen, daß der zur Erreichung der durchschnittlichen regelmäßigen Wochenarbeitszeit erforderliche Zeitausgleich jedenfalls in mehrwöchigen zusammenhängenden Zeiträumen verbraucht wird. Der Kollektivvertrag kann eine Übertragung von Zeitguthaben in den nächsten Durchrechnungszeitraum zulassen.
-(2) Der Kollektivvertrag kann zu Regelungen gemäß Abs. 1 ermächtigen
-- 1. die Betriebsvereinbarung,
-- 2. die Einzelvereinbarung zwischen Dienstnehmer und Dienstgeber in Betrieben mit weniger als fünf dauernd beschäftigten Dienstnehmern. Diese Vereinbarung bedarf der Schriftform.
-(3) Der Kollektivvertrag kann zulassen, daß die Tagesarbeitszeit bei Durchrechnung der regelmäßigen Wochenarbeitszeit mit einem Durchrechnungszeitraum von 1. bis zu 52 Wochen, wenn der Zeitausgleich in mehrtägigen,
-2. mehr als 52 Wochen, wenn der Zeitausgleich in mehrwöchigen zusammenhängenden Zeiträumen verbraucht wird, auf zehn Stunden ausgedehnt wird.
+ausgedehnt wird, wenn sie innerhalb dieses Zeitraumes im Durchschnitt die in § 37 Abs. 2 festgelegte wöchentliche Normalarbeitszeit nicht überschreitet. Der Kollektivvertrag kann einen längeren Durchrechnungszeitraum unter der Bedingung zulassen, dass der zur Erreichung der durchschnittlichen wöchentlichen Normalarbeitszeit erforderliche Zeitausgleich jedenfalls in mehrwöchigen zusammenhängenden Zeiträumen verbraucht wird. Der Kollektivvertrag kann eine Übertragung von Zeitguthaben in den nächsten Durchrechnungszeitraum zulassen.
+(2) Abweichend von § 36b kann der Kollektivvertrag für Betriebe mit dauernd weniger als fünf Dienstnehmern zulassen, dass eine Arbeitszeiteinteilung nach Abs. 1 schriftlich vereinbart wird.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12117600","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 38","id":"NOR40093840","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-§ 38. (1) Während der Arbeitsspitzen darf die regelmäßige Wochenarbeitszeit in der Landwirtschaft um drei Stunden verlängert werden; sie ist in der arbeitsschwachen Zeit so zu verkürzen, daß die im § 37 Abs. 2 festgelegte regelmäßige Wochenarbeitszeit im Jahresdurchschnitt nicht überschritten wird.
-(2) Die Verteilung der regelmäßigen Wochenarbeitszeit auf die Zeiten der Arbeitsspitzen kann durch Kollektivvertrag bestimmt werden.
+**Arbeitsspitzen**
+§ 38. (1) Während der Arbeitsspitzen darf die wöchentliche Normalarbeitszeit in der Landwirtschaft um drei Stunden verlängert werden; sie ist in der arbeitsschwachen Zeit so zu verkürzen, dass die im § 37 Abs. 2 festgelegte wöchentliche Normalarbeitszeit im Jahresdurchschnitt nicht überschritten wird.
+(2) Die Verteilung der wöchentlichen Normalarbeitszeit auf die Zeiten der Arbeitsspitzen kann durch Kollektivvertrag bestimmt werden.
 (3) Die Abs. 1 und 2 gelten nicht in den Fällen des § 37a.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12117601","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 39","id":"NOR40093841","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Gleitende Arbeitszeit
-§ 39. (1) Gleitende Arbeitszeit liegt vor, wenn der Arbeitnehmer innerhalb eines vereinbarten zeitlichen Rahmens Beginn und Ende seiner Tagesarbeitszeit selbst bestimmen kann.
+**Gleitende Arbeitszeit**
+§ 39. (1) Gleitende Arbeitszeit liegt vor, wenn der Arbeitnehmer innerhalb eines vereinbarten zeitlichen Rahmens Beginn und Ende seiner täglichen Normalarbeitszeit selbst bestimmen kann.
 (2) Die gleitende Arbeitszeit muß durch Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, durch schriftliche Vereinbarung geregelt werden (Gleitzeitvereinbarung).
 (3) Die Gleitzeitvereinbarung hat zu enthalten:
 - 1. die Dauer der Gleitzeitperiode,
 - 2. den Gleitzeitrahmen,
 - 3. das Höchstausmaß allfälliger Übertragungsmöglichkeiten von Zeitguthaben und Zeitschulden in die nächste Gleitzeitperiode und
-- 4. Dauer und Lage der fiktiven Tagesarbeitszeit.
-(4) Der Kollektivvertrag kann eine Verlängerung der Tagesarbeitszeit bis auf zehn Stunden zulassen oder die Betriebsvereinbarung zur Verlängerung ermächtigen. Bei gleitender Arbeitszeit darf die Wochenarbeitszeit innerhalb der Gleitzeitperiode die regelmäßige Wochenarbeitszeit gemäß § 37 Abs. 2 im Durchschnitt nur insoweit überschreiten, als Übertragungsmöglichkeiten von Zeitguthaben nach der Gleitzeitvereinbarung vorgesehen sind.
+- 4. Dauer und Lage der fiktiven täglichen Normalarbeitszeit.
+(4) Die tägliche Normalarbeitszeit darf zehn Stunden nicht überschreiten. Die wöchentliche Normalarbeitszeit darf innerhalb der Gleitzeitperiode die wöchentliche Normalarbeitszeit gemäß § 37 Abs. 2 im Durchschnitt nur insoweit überschreiten, als Übertragungsmöglichkeiten von Zeitguthaben nach der Gleitzeitvereinbarung vorgesehen sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12117602","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 40","id":"NOR40093842","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-§ 40. (1) Die auf Grund ihres Dienstverhältnisses neben ihrer übrigen Tätigkeit auch mit Viehpflege, Melken oder mit regelmäßigen Verrichtungen im Haushalt beschäftigten Dienstnehmer haben diese Arbeiten und die üblichen Früh- und Abendarbeiten auch über die Wochenarbeitszeit (§§ 37 bis 39) hinaus bis zu einem Ausmaß von sechs Stunden wöchentlich zu verrichten. Hiefür gebührt ihnen ein Freizeitausgleich im Verhältnis 1:1 innerhalb eines Monates. Über dieses Ausmaß hinaus geleistete Arbeiten unterliegen den Bestimmungen des § 42.
+§ 40. (1) Die auf Grund ihres Dienstverhältnisses neben ihrer übrigen Tätigkeit auch mit Viehpflege, Melken oder mit regelmäßigen Verrichtungen im Haushalt beschäftigten Dienstnehmer haben diese Arbeiten und die üblichen Früh- und Abendarbeiten auch über die wöchentliche Normalarbeitszeit (§§ 37 bis 39) hinaus bis zu einem Ausmaß von sechs Stunden wöchentlich zu verrichten. Hiefür gebührt ihnen ein Freizeitausgleich im Verhältnis 1:1 innerhalb eines Monates. Über dieses Ausmaß hinaus geleistete Arbeiten unterliegen den Bestimmungen des § 42.
 (2) Wenn ein Freizeitausgleich nicht gewährt wird, ist für die Mehrarbeiten im Sinne des Abs. 1 eine besondere Vergütung zu leisten, deren Ausmaß durch Kollektivvertrag bestimmt werden kann.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12117603","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 41","id":"NOR40093843","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Arbeitszeit bei Schichtarbeit
-§ 41. Bei mehrschichtiger Arbeitsweise ist ein Schichtplan zu erstellen. Die regelmäßige Wochenarbeitszeit darf
+**Arbeitszeit bei Schichtarbeit**
+§ 41. Bei mehrschichtiger Arbeitsweise ist ein Schichtplan zu erstellen. Die wöchentliche Normalarbeitszeit darf
 - 1. innerhalb des Schichtturnusses oder
-- 2. bei Durchrechnung der regelmäßigen Wochenarbeitszeit gemäß § 37a innerhalb des Durchrechnungszeitraumes
+- 2. bei Durchrechnung der wöchentlichen Normalarbeitszeit gemäß § 37a innerhalb des Durchrechnungszeitraumes
 im Durchschnitt die nach § 37 Abs. 2 zulässige Dauer nicht überschreiten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12117604","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 42","id":"NOR40093844","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Überstundenarbeit
-§ 42. (1) Überstundenarbeit liegt vor, wenn die Grenzen der nach §§ 37 bis 41 zulässigen
-1. regelmäßigen Wochenarbeitszeit oder 2. Tagesarbeitszeit
-überschritten werden, die sich aus einer zulässigen Verteilung der Wochenarbeitszeit auf die einzelnen Arbeitstage ergibt.
+**Überstundenarbeit**
+§ 42. (1) Überstundenarbeit liegt vor, wenn
+- 1. die Grenzen der nach §§ 37 bis 41 zulässigen wöchentlichen Normalarbeitszeit oder
+- 2. die Grenzen der nach §§ 37 bis 41 zulässigen täglichen Normalarbeitszeit
+überschritten werden, die sich aus einer zulässigen Verteilung der wöchentlichen Normalarbeitszeit auf die einzelnen Arbeitstage ergibt.
 (2) Soweit im folgenden nicht anderes bestimmt wird, dürfen
 - 1. an einem Wochentag höchstens zwei,
 - 2. an einem sonst arbeitsfreien Werktag höchstens acht,
-- 3. insgesamt in einer Arbeitswoche höchstens zwölf Überstunden geleistet werden. Die in § 42a festgelegten Höchstgrenzen der Wochenarbeitszeit dürfen jedoch nicht überschritten werden.
+- 3. insgesamt in einer Arbeitswoche höchstens zwölf
+Überstunden geleistet werden. Die in § 42a festgelegten Höchstgrenzen der Wochenarbeitszeit dürfen jedoch nicht überschritten werden.
 (3) Besteht eine Arbeitszeiteinteilung nach § 38 Abs. 1 dürfen während der Zeit der Arbeitsspitzen durch höchstens 13 Wochen innerhalb des Kalenderjahres
 - 1. an einem Wochentag höchstens drei,
 - 2. an einem sonst arbeitsfreien Werktag höchstens neun,
-- 3. insgesamt in einer Arbeitswoche höchstens 15
+- 3. insgesamt in einer Arbeitswoche höchstens 17
 Überstunden geleistet werden. Die in § 42a Abs. 2 festgelegte durchschnittliche Höchstgrenze der Wochenarbeitszeit darf jedoch nicht überschritten werden.
 (4) Ist eine Arbeitszeiteinteilung nach § 38 Abs. 1 zulässig, machen aber landwirtschaftliche Betriebe davon keinen Gebrauch, dürfen während der Zeit der Arbeitsspitzen durch höchstens 13 Wochen innerhalb des Kalenderjahres
 - 1. an einem Wochentag höchstens vier,
 - 2. an einem sonst arbeitsfreien Werktag höchstens zehn,
-- 3. insgesamt in einer Arbeitswoche höchstens 18
+- 3. insgesamt in einer Arbeitswoche höchstens 20
 Überstunden geleistet werden. Die in § 42a Abs. 2 festgelegte durchschnittliche Höchstgrenze der Wochenarbeitszeit darf jedoch nicht überschritten werden.
 (5) Die Leistung von Überstunden über die normale Arbeitszeit darf nicht verweigert werden, wenn außergewöhnliche Umstände, wie drohende Wetterschläge und sonstige Elementarereignisse, ferner Gefahren für das Vieh oder drohendes Verderben der Produkte sowie Gefährdung des Waldbestandes eine Verlängerung der Arbeitszeit dringend notwendig machen.
 (6) Am Ende einer Gleitzeitperiode bestehende Zeitguthaben, die nach einer Gleitzeitvereinbarung in die nächste Gleitzeitperiode übertragen werden können, gelten nicht als Überstunden.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR12117605","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 42a","id":"NOR40093845","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Höchstgrenzen der Wochenarbeitszeit
-§ 42a. (1) Die Wochenarbeitszeit darf einschließlich Überstunden 52 Stunden nicht überschreiten. Dies gilt nicht für Arbeitszeitverlängerungen gemäß § 42 Abs. 3 oder 4. Diese Höchstgrenze darf auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Arbeitszeit mit Arbeitszeitverlängerungen keinesfalls überschritten werden.
+**Höchstgrenzen der Wochenarbeitszeit**
+§ 42a. (1) Die Wochenarbeitszeit darf einschließlich Überstunden 52 Stunden, in den Fällen des § 42 Abs. 3 oder 4 60 Stunden nicht überschreiten. Diese Höchstgrenze darf auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Normalarbeitszeit mit Arbeitszeitverlängerungen keinesfalls überschritten werden.
 (2) Die Wochenarbeitszeit darf einschließlich Überstunden in einem Zeitraum von vier Monaten im Durchschnitt 48 Stunden nicht überschreiten.
 (3) Abweichend von Abs. 1 und 2 darf bei Verlängerung der Arbeitszeit bei Arbeitsbereitschaft gemäß § 37 Abs. 5 die Wochenarbeitszeit 60 Stunden nicht überschreiten.
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40093846","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Abbau von Zeitguthaben**
+§ 42b. (1) Wird bei Durchrechnung der Normalarbeitszeit (§ 37a) mit einem Durchrechnungszeitraum von mehr als 26 Wochen der Zeitpunkt des Ausgleichs von Zeitguthaben nicht im Vorhinein festgelegt, und bestehen
+- 1. bei einem Durchrechnungszeitraum von bis zu 52 Wochen nach Ablauf des halben Durchrechnungszeitraumes
+- 2. bei einem längeren Durchrechnungszeitraum nach Ablauf von 26 Wochen
+Zeitguthaben, ist der Ausgleichszeitpunkt binnen vier Wochen festzulegen oder der Ausgleich binnen 13 Wochen zu gewähren. Andernfalls kann der Dienstnehmer den Zeitpunkt des Ausgleichs mit einer Vorankündigungsfrist von vier Wochen selbst bestimmen, sofern nicht zwingende betriebliche Erfordernisse diesem Zeitpunkt entgegen stehen, oder eine Abgeltung in Geld verlangen. Durch Kollektivvertrag oder Betriebsvereinbarung können abweichende Regelungen getroffen werden.
+(2) Wird bei Überstundenarbeit, für die Zeitausgleich gebührt, der Zeitpunkt des Ausgleichs nicht im Vorhinein vereinbart, ist
+- 1. der Zeitausgleich für noch nicht ausgeglichene Überstunden, die bei der Durchrechnung der Normalarbeitszeit (§ 37a) oder gleitender Arbeitszeit (§ 39) durch Überschreitung der durchschnittlichen Normalarbeitszeit entstehen, binnen sechs Monaten nach Ende des Durchrechnungszeitraumes bzw. der Gleitzeitperiode zu gewähren;
+- 2. in sonstigen Fällen der Zeitausgleich für sämtliche in einem Kalendermonat geleistete und noch nicht ausgeglichene Überstunden binnen sechs Monaten nach Ende des Kalendermonats zu gewähren.
+Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
+(3) Wird der Zeitausgleich für Überstunden nicht innerhalb der Frist nach Abs. 2 gewährt, kann der Dienstnehmer den Zeitpunkt des Zeitausgleiches mit einer Vorankündigungsfrist von vier Wochen einseitig bestimmen, sofern nicht zwingende betriebliche Erfordernisse diesem Zeitpunkt entgegen stehen, oder eine Abgeltung in Geld verlangen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12117606","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -613,12 +641,11 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 § 57. Der Dienstgeber ist verpflichtet, hinsichtlich der Wohn- und Arbeitsräume, Maschinen, Betriebseinrichtungen und Arbeitsgeräte auf seine Kosten alle sanitären und sonstigen notwendigen Vorkehrungen zu treffen, die mit Rücksicht auf die Art der Beschäftigung und Einrichtung der Arbeitsstätte zum Schutze des Lebens, der Sittlichkeit und der Gesundheit des Dienstnehmers erforderlich sind. Wenn es die Besonderheit der Arbeit erfordert, ist dem Dienstnehmer eine entsprechende Schutzkleidung zur Verfügung zu stellen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12117612","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 60","id":"NOR40093847","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Schutz der Jugendlichen
+**Schutz der Jugendlichen**
 § 60. (1) Jugendliche im Sinne dieses Bundesgesetzes sind Personen, die nicht als Kinder im Sinne des § 61 Abs. 6 gelten, bis zur Vollendung des 18. Lebensjahres. Abweichend davon gilt § 60a Abs. 3 auch für Lehrlinge, die das 18. Lebensjahr vollendet haben.
-(2) Die regelmäßige Wochenarbeitszeit der Jugendlichen darf 40 Stunden, die Tagesarbeitszeit acht Stunden nicht überschreiten.
-§ 38 Abs. 1 und 2 ist anzuwenden.
+(2) Die Wochenarbeitszeit der Jugendlichen darf 40 Stunden, die Tagesarbeitszeit acht Stunden nicht überschreiten. § 38 Abs. 1 und 2 ist anzuwenden.
 (3) Werden Jugendliche von mehreren Dienstgebern beschäftigt, so darf die Gesamtdauer der einzelnen Beschäftigungen zusammengerechnet die in Abs. 2 vorgesehenen Höchstgrenzen der Arbeitszeit nicht überschreiten.
 (4) Für Personen unter 15 Jahren, die im Rahmen eines Pflicht- oder Ferialpraktikums beschäftigt werden (§ 61 Abs. 7 Z 2 und 3), gilt Abs. 2 mit der Abweichung, daß während der Hauptferien und schulfreier Zeiten, die eine Woche überschreiten, die tägliche Arbeitszeit sieben Stunden und die Wochenarbeitszeit 35 Stunden nicht überschreiten darf. In dieser Zeit ist eine abweichende Verteilung der Arbeitszeit gemäß § 38 nicht zulässig. Beträgt die Unterrichtszeit an einem Schultag mindestens sieben Stunden, ist eine Beschäftigung nicht mehr zulässig. Beträgt die Unterrichtszeit weniger als sieben Stunden, darf die im Betrieb zu verbringende Zeit zwei Stunden nicht überschreiten.
 (5) Während jedes Zeitraumes von 24 Stunden ist
