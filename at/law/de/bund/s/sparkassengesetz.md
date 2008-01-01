@@ -181,9 +181,9 @@ Satzung der Sparkasse
 (10) Jede Änderung in der Person der Mitglieder des Vorstandes sowie die Einhaltung von § 15 Abs. 1 und 2 sind der FMA unverzüglich schriftlich anzuzeigen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12047010","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
+<!-- {"label":"§ 17","id":"NOR40094687","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
 
-Sparkassenrat
+**Sparkassenrat**
 § 17. (1) Der Sparkassenrat hat die Tätigkeit des Vorstands zu überwachen.
 (2) Dem Sparkassenrat obliegen weiters:
 - 1. die Beschlußfassung über Änderungen der Satzung;
@@ -202,8 +202,8 @@ Sparkassenrat
 (4) Maßnahmen der Geschäftsführung können dem Sparkassenrat nicht übertragen werden. Die Satzung kann jedoch bestimmen, daß bestimmten Arten von Geschäften nur mit Zustimmung des Sparkassenrats oder eines dazu gemäß § 18 Abs. 5 eingesetzten Ausschusses durchgeführt werden dürfen.
 (5) Die Beschlüsse gemäß Abs. 2 Z 11 und Abs. 3 über die Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs in eine Sparkasse Aktiengesellschaft (§ 92 BWG) bedürfen bei Gemeindesparkassen der Zustimmung der Haftungsgemeinden, bei Vereinssparkassen der Zustimmung der Vereinsversammlung.
 (6) Der Sparkassenrat besteht aus dem Vorsitzenden und mindestens drei weiteren Mitgliedern sowie den vom Betriebsrat (Zentralbetriebsrat) entsendeten Mitgliedern. Die Gesamtzahl der Mitglieder des Sparkassenrats darf insgesamt dreißig nicht übersteigen.
-(7) Vorsitzender des Sparkassenrats ist bei Gemeindesparkassen der Bürgermeister der Haftungsgemeinde (§ 13 Abs. 2 Z. 5), bei Vereinssparkassen der Vereinsvorsteher. Die Gemeindevertretung kann anstelle des Bürgermeisters ein Mitglied des Gemeinderats zum Vorsitzenden des Sparkassenrats bestellen.
-(8) Die weiteren Mitglieder des Sparkassenrats sind bei Gemeindesparkassen vom Gemeinderat der Haftungsgemeinden, bei Vereinssparkassen von der Vereinsversammlung (§ 9 Abs. 2) zu wählen.
+(7) Der Vorsitzende des Sparkassenrats ist von den Mitgliedern des Sparkassenrats aus ihren eigenen Reihen zu wählen. § 28a Abs. 3 und 4 BWG ist anzuwenden.
+(8) Die Mitglieder des Sparkassenrats sind bei Gemeindesparkassen vom Gemeinderat der Haftungsgemeinden, bei Vereinssparkassen von der Vereinsversammlung (§ 9 Abs. 2) zu wählen.
 (9) Die Mitglieder des Sparkassenrats können ihre Aufgaben nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Sparkassenratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 (10) Die Mitglieder des Sparkassenrats können nicht zugleich dem Vorstand der Sparkasse angehören.
 
@@ -437,10 +437,12 @@ Inkrafttreten
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40020796","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 44","id":"NOR40094689","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
 
-Übergangsbestimmungen zu § 29
-§ 44. Die bei In-Kraft-Treten dieses Bundesgesetzes vom Landeshauptmann bestellten Staatskommissäre (Stellvertreter) bei Sparkassen gelten als vom Bundesminister für Finanzen im Sinne des ersten Satzes des § 29 Abs. 1 bestellt.
+**Übergangsbestimmungen**
+§44. (1) Die bei In-Kraft-Treten dieses Bundesgesetzes vom Landeshauptmann bestellten Staatskommissäre (Stellvertreter) bei Sparkassen gelten als vom Bundesminister für Finanzen im Sinne des ersten Satzes des §29 Abs.1 bestellt.
+(2) Stellvertreter von Staatskommissären gemäß §29 Abs.1, die bei Sparkassen bestellt sind, deren Bilanzsumme zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl.I Nr.108/2007 eine MilliardeEuro nicht übersteigt, sind zum 31.Dezember 2010 von ihrer Funktion abzuberufen, wenn die Bilanzsumme der betreffenden Sparkasse im Vermögens-, Erfolgs- und Risikoausweis gemäß §74 Abs.1 zum 30.September 2010 eine MilliardeEuro nicht übersteigt. Endet die bescheidmäßig festgesetzte Funktionsperiode eines Stellvertreters vor diesem Zeitpunkt, so verlängert sich die Funktionsperiode bis zum 31.Dezember 2010.
+(3) §17 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.108/2007 ist auf Vorsitzende eines Sparkassenrates, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl.I Nr.108/2007 diese Funktion ausüben, bis zum Ablauf ihrer Funktionsperiode, längstens jedoch bis zum Ablauf des 31.Dezember 2010, nicht anzuwenden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12047038","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
