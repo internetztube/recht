@@ -3165,7 +3165,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 <!-- {"label":"§ 101","id":"NOR40089800","since":"2008-01-01","amended_by":"BGBl. I Nr. 60/2007"} -->
 
 § 101. (1) Wer Tatsachen des Bankgeheimnisses offenbart oder verwertet, um sich oder einem anderen einen Vermögensvorteil zu verschaffen oder um einem anderen einen Nachteil zuzufügen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Der Täter ist im Falle des Abs. 1 nur auf Antrag des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
+(2) Der Täter ist im Falle des Abs. 1 nur mit Ermächtigung des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12056784","since":"1999-01-01"} -->
