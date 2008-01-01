@@ -13,7 +13,7 @@ language_status: "official"
 # Eisenbahn-ArbeitnehmerInnenschutzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091411","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40091412","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -538,12 +538,44 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (4) Führerstände von Triebfahrzeugen und Steuerwagen müssen so gebaut sein, dass sie im Notfall rasch verlassen werden können.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40060825","since":"2004-12-22","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 48","id":"NOR40091417","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
 
 **8. Abschnitt**
+**Nachweis der Fachkenntnisse**
+**Beschäftigung der Arbeitnehmer mit Fachkenntnissen**
+§ 48. (1) Zusätzlich zu den in § 2 der Fachkenntnisnachweis-Verordnung genannten Tätigkeiten dürfen Arbeitgeber mit nachfolgenden Arbeiten nur Arbeitnehmer beschäftigen, die die entsprechenden Fachkenntnisse durch ein Zeugnis gemäß § 4 der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, nachweisen:
+- 1. Arbeiten als Sicherungsposten (§ 30),
+- 2. Arbeiten als Sicherungsaufsicht (§ 27),
+- 3. Arbeiten als Betriebsleiter auf Anschlussbahnen (§ 7 Z 1 und Z 2 sowie § 21 Abs. 1 und Abs. 5 des Eisenbahngesetzes 1957, BGBl. Nr. 60/1957).
+(2) Die Ausnahme des § 3 Abs. 3 der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, gilt nicht für die unter Abs. 1 angeführten Arbeiten.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40091418","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+
+**Inkrafttreten**
+§ 49. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
+(2) Die Bestimmungen der §§ 1 Abs. 5 und Abs. 6, 26 sowie 38 bis 47 treten am 1. Jänner 2005 in Kraft.
+(3) Die Bestimmungen der §§ 1 Abs. 7 und 48 bis 52 sowie die Anhänge 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007 treten am 1. Jänner 2008 in Kraft.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40091419","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+
+**Ausbildungsteilnahme**
+§ 50. Zur Ausbildung für Arbeiten als Sicherungsaufsicht (§ 49 Z 2) dürfen Ausbildungseinrichtungen nur Personen als Kursteilnehmer zulassen, die bereits über einen Nachweis der Fachkenntnisse für Arbeiten als Sicherungsposten (§ 49 Z 1) verfügen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40091420","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+
+**Ermächtigung von Ausbildungseinrichtungen**
+§ 51. Die Bestimmungen des § 14 der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, gelten über die in § 14 Abs. 1 Z 1 der Fachkenntnisnachweis-Verordnung angeführten Ausbildungen hinaus auch für die in §§ 48 und 49 sowie Anhang 1 bis Anhang 3 dieser Verordnung angeführten Ausbildungen.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR40091421","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+
+**9. Abschnitt**
 **Schlußbestimmungen**
 **Übergangsbestimmungen**
-§ 48. (1) Die Bestimmungen der § 5 Abs. 1 erster Satz, Abs. 2, Abs. 3 zweiter und dritter Satz und Abs. 4, § 6 Abs. 1 und Abs. 2 erster Satz, § 7 Abs. 6 sowie § 8 gelten nicht für Verkehrswege und Arbeitsplätze im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde. Dies gilt nicht für jene Bestimmungen, denen die genehmigte Ausführung bereits entspricht.
+§ 52. (1) Die Bestimmungen der § 5 Abs. 1 erster Satz, Abs. 2, Abs. 3 zweiter und dritter Satz und Abs. 4, § 6 Abs. 1 und Abs. 2 erster Satz, § 7 Abs. 6 sowie § 8 gelten nicht für Verkehrswege und Arbeitsplätze im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde. Dies gilt nicht für jene Bestimmungen, denen die genehmigte Ausführung bereits entspricht.
 (2) Bei Verkehrswegen und Arbeitsplätzen im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde und deren Ausführung in Abs. 1 angeführten Bestimmungen nicht entspricht, hat der Arbeitgeber durch andere Maßnahmen zu gewährleisten, daß für die Sicherheit und Gesundheit der Arbeitnehmer der gleiche Schutz erreicht wird wie bei Einhaltung der Bestimmungen dieser Verordnung.
 (3) Werden unter Abs. 1 erfaßte Teile von Verkehrswegen oder Arbeitsplätzen im Bereich von Gleisen erneuert oder verändert, so ist die Erneuerung oder Veränderung dieser Teile entsprechend den Bestimmungen dieser Verordnung vorzunehmen.
 (4) Abweichend von Abs. 3 dürfen bei Verkehrswegen und Arbeitsplätzen im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde, Einbauten in den Bedienungsraum erfolgen, wenn
@@ -559,11 +591,67 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (8) Die Bestimmungen der Abs. 1 bis Abs. 7 gelten auch für tunnelähnliche Bauwerke, beispielsweise Kreuzungsbauwerke.
 (9) Die Bestimmungen der Abs. 5 bis Abs. 7 gelten nicht für Straßenbahnen.
 (10) Die Bestimmungen der §§ 43 Abs. 2, 44, 46 Abs. 2, Abs. 3, Abs. 7 und Abs. 11 sowie 47 Abs. 1 letzter Satz und Abs. 3 dieser Verordnung gelten nicht für Arbeitsmittel, für die vor dem 1. Juli 2005 die eisenbahnrechtliche Baugenehmigung gemäß § 36 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde.
+(11) Arbeitnehmer, die vor dem 1. Jänner 2008 nachweislich mit Arbeiten gemäß § 48 Z 1 und Z 2 in der Fassung der Verordnung BGBl. II Nr. 281/2007 beschäftigt wurden, dürfen mit diesen Arbeiten uneingeschränkt ohne Nachweis der Fachkenntnisse weiter beschäftigt werden. Dies gilt jeweils auch im Falle eines Wechsels des Arbeitgebers.
+(12) Bescheide zur Bestellung von Betriebsleitern gemäß § 48 Z 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007, die vor dem 1. Jänner 2008 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
 
-## § 49
-<!-- {"label":"§ 49","id":"NOR40091556","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
+## § 53
+<!-- {"label":"§ 53","id":"NOR40091422","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
 
 **Inkrafttreten**
-§ 49. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
+§ 53. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
 (2) Die Bestimmungen der §§ 1 Abs. 5 und Abs. 6, 26 sowie 38 bis 47 treten am 1. Jänner 2005 in Kraft.
 (3) Die Bestimmungen der §§ 1 Abs. 7 und 48 bis 52 sowie die Anhänge 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007 treten am 1. Jänner 2008 in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40091423","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+
+**Anhang 1**
+**Fachkenntnisse Ausbildungsgebiet gemäß § 49 Z 1**
+**SICHERUNGSPOSTEN**
+| Ausbildungsinhalte | Unterrichtseinheiten |
+| Verhalten im Gefahrenraum der Gleise (Bedeutung der Signale, Gestaltung der Bahn- und Gleisanlagen, Elektroschutz bei elektrischen Bahnen, Eisenbahn-ArbeitnehmerInnenschutzverordnung) | 8 UE |
+| Grundlagen der Betriebsabwicklung (Organisation des Eisenbahnbetriebes, Grundlagen des Vorschriftenwesens) | 4 UE |
+| Arbeitnehmerschutzvorschriften für Sicherungsposten (Eisenbahn-ArbeitnehmerInnenschutzverordnung) | 4 UE |
+| Betriebsvorschriften für Sicherungsposten (einschließlich Signalvorschriften) | 8 UE |
+| Gesamtzahl der Unterrichtseinheiten | 24 UE |
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40091424","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+
+**Anhang 2**
+**Fachkenntnisse Ausbildungsgebiet gemäß § 49 Z 2**
+**SICHERUNGSAUFSICHT**
+Zulassungsvoraussetzung gemäß § 50 ist der Fachkenntnisnachweis gemäß § 48 Z 1 (Sicherungsposten)
+| Ausbildungsinhalte | Unterrichtseinheiten |
+| Arbeitnehmerschutzvorschriften für die Sicherungsaufsicht (Eisenbahn-ArbeitnehmerInnenschutzverordnung) | 4 UE |
+| Betriebsvorschriften für die Sicherungsaufsicht (einschließlich Signalvorschriften) | 10 UE |
+| Eisenbahntechnik für die Sicherungsaufsicht (Bautechnik, Maschinentechnik einschließlich Fahrzeugtechnik, Elektrotechnik) | 10 UE |
+| Gesamtzahl der Unterrichtseinheiten | 24 UE |
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40091425","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+
+Anhang 3
+Fachkenntnisse Ausbildungsgebiet gemäß § 49 Z 3
+BETRIEBSLEITER ANSCHLUSSBAHN
+____________________________________________________________________
+Ausbildungsinhalte Unterrichtseinheiten
+____________________________________________________________________
+Arbeitnehmerschutzvorschriften für
+Anschlussbahnen (Grundzüge des ASchG,
+Eisenbahn-ArbeitnehmerInnenschutzverordnung, 4 UE
+Betriebsvorschrift für Anschlussbahnen,
+Unfalluntersuchung)
+____________________________________________________________________
+Eisenbahnbetrieb auf Anschlussbahnen
+(Betriebsführung, Baustellen, Umschlag, 12 UE
+Ausbildung und Einsatz der
+Betriebsbediensteten)
+____________________________________________________________________
+Eisenbahntechnik für Anschlussbahnen
+(Bautechnik, Maschinentechnik einschließlich 12 UE
+Fahrzeugtechnik, Elektrotechnik,
+Instandhaltung)
+____________________________________________________________________
+Gesamtzahl der Unterrichtseinheiten 28 UE
+____________________________________________________________________
